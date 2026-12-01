@@ -41,6 +41,14 @@ lfm3/evo_state/*/gen_*.png
 lfm3/evo_state/*/_cand.png
 lfm3/evo_state/*/*_blind.png
 lfm3/evo_state/*/evolved_preview.png
+lfm3/style_state/*/stage_*.png
+lfm3/style_state/*/style_sim_*.png
+lfm3/style_state/*/practiced_clean.png
+lfm3/style_state/*/style_real_board_clean.png
+lfm3/style_state/*/reference_normalized.png
+lfm3/style_state/*/_polish.png
+lfm3/style_state/*/hand_fast_weights_sim.json
+lfm3/style_state/*/sim_session.json
 lfm3/memory_state/
 hybrid-circuit-model/hybrid-circuit-model/runs/ear/
 hybrid-circuit-model/hybrid-circuit-model/runs/motor/

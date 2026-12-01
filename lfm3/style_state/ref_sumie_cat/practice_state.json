@@ -1,0 +1,673 @@
+{
+  "slug": "ref_sumie_cat",
+  "ref_path": "lfm3/references/ref_sumie_cat.png",
+  "ref_norm_path": "lfm3/style_state/ref_sumie_cat/reference_normalized.png",
+  "style_profile": {
+    "reference_source": "lfm3/references/ref_sumie_cat.png",
+    "reference_normalized": "lfm3/style_state/ref_sumie_cat/reference_normalized.png",
+    "paper_rgb": [
+      240.0,
+      235.0,
+      223.0
+    ],
+    "ink_rgb": [
+      28.0,
+      27.0,
+      21.0
+    ],
+    "ink_coverage": 0.0429,
+    "mean_ink_darkness": 0.8593,
+    "thickness_p50_px": 1.0,
+    "thickness_p90_px": 2.0,
+    "aspect_ratio": 1.095,
+    "grid_n": 192,
+    "margin_uv": 11.0
+  },
+  "strokes": [
+    {
+      "name": "s00",
+      "points": [
+        [
+          39.63,
+          40.1
+        ],
+        [
+          36.27,
+          51.38
+        ],
+        [
+          37.2,
+          60.84
+        ],
+        [
+          33.64,
+          69.79
+        ],
+        [
+          42.71,
+          75.15
+        ],
+        [
+          60.34,
+          71.42
+        ]
+      ],
+      "weight": 2.5,
+      "opacity": 0.922,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s01",
+      "points": [
+        [
+          35.41,
+          74.48
+        ],
+        [
+          43.69,
+          75.9
+        ],
+        [
+          53.8,
+          73.75
+        ],
+        [
+          59.38,
+          70.47
+        ],
+        [
+          71.26,
+          72.84
+        ],
+        [
+          73.82,
+          74.21
+        ]
+      ],
+      "weight": 1.249,
+      "opacity": 0.984,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s02",
+      "points": [
+        [
+          57.47,
+          21.87
+        ],
+        [
+          55.35,
+          29.66
+        ],
+        [
+          51.63,
+          32.51
+        ],
+        [
+          44.34,
+          35.09
+        ],
+        [
+          39.34,
+          41.26
+        ]
+      ],
+      "weight": 0.932,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s03",
+      "points": [
+        [
+          56.03,
+          45.04
+        ],
+        [
+          56.23,
+          53.52
+        ],
+        [
+          58.93,
+          62.78
+        ],
+        [
+          55.88,
+          66.72
+        ],
+        [
+          43.82,
+          66.71
+        ],
+        [
+          36.83,
+          63.72
+        ]
+      ],
+      "weight": 0.271,
+      "opacity": 0.885,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s04",
+      "points": [
+        [
+          72.23,
+          14.82
+        ],
+        [
+          68.35,
+          18.05
+        ],
+        [
+          61.74,
+          18.05
+        ],
+        [
+          57.69,
+          15.17
+        ]
+      ],
+      "weight": 0.427,
+      "opacity": 0.976,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s05",
+      "points": [
+        [
+          36.26,
+          67.78
+        ],
+        [
+          36.87,
+          62.12
+        ],
+        [
+          33.36,
+          67.09
+        ],
+        [
+          35.42,
+          65.95
+        ],
+        [
+          35.0,
+          72.25
+        ],
+        [
+          44.85,
+          76.1
+        ]
+      ],
+      "weight": 2.5,
+      "opacity": 0.963,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s06",
+      "points": [
+        [
+          58.92,
+          15.69
+        ],
+        [
+          61.71,
+          20.08
+        ],
+        [
+          61.78,
+          18.89
+        ]
+      ],
+      "weight": 0.248,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s07",
+      "points": [
+        [
+          69.61,
+          33.53
+        ],
+        [
+          70.1,
+          39.35
+        ],
+        [
+          67.93,
+          44.73
+        ],
+        [
+          65.65,
+          47.9
+        ],
+        [
+          64.2,
+          56.38
+        ]
+      ],
+      "weight": 0.353,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s08",
+      "points": [
+        [
+          47.37,
+          48.91
+        ],
+        [
+          51.92,
+          48.4
+        ],
+        [
+          56.55,
+          52.93
+        ],
+        [
+          56.73,
+          59.01
+        ],
+        [
+          53.43,
+          63.26
+        ]
+      ],
+      "weight": 0.451,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s09",
+      "points": [
+        [
+          63.38,
+          47.29
+        ],
+        [
+          61.98,
+          51.31
+        ],
+        [
+          61.75,
+          55.04
+        ]
+      ],
+      "weight": 0.28,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s10",
+      "points": [
+        [
+          66.93,
+          64.14
+        ],
+        [
+          63.88,
+          64.8
+        ],
+        [
+          63.17,
+          66.36
+        ],
+        [
+          61.49,
+          66.46
+        ]
+      ],
+      "weight": 0.3,
+      "opacity": 0.859,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s11",
+      "points": [
+        [
+          69.17,
+          25.15
+        ],
+        [
+          68.85,
+          25.74
+        ],
+        [
+          68.5,
+          26.57
+        ]
+      ],
+      "weight": 0.941,
+      "opacity": 0.988,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s12",
+      "points": [
+        [
+          41.84,
+          64.81
+        ],
+        [
+          37.03,
+          65.57
+        ],
+        [
+          35.59,
+          69.73
+        ],
+        [
+          38.03,
+          75.49
+        ]
+      ],
+      "weight": 1.348,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s13",
+      "points": [
+        [
+          62.76,
+          26.22
+        ],
+        [
+          63.36,
+          26.13
+        ],
+        [
+          62.74,
+          25.38
+        ]
+      ],
+      "weight": 1.07,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s14",
+      "points": [
+        [
+          61.93,
+          71.57
+        ],
+        [
+          66.97,
+          70.56
+        ],
+        [
+          72.12,
+          73.51
+        ],
+        [
+          71.97,
+          72.52
+        ],
+        [
+          68.5,
+          70.31
+        ]
+      ],
+      "weight": 2.5,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "s15",
+      "points": [
+        [
+          72.25,
+          26.7
+        ],
+        [
+          72.15,
+          27.56
+        ],
+        [
+          71.19,
+          29.31
+        ],
+        [
+          69.61,
+          30.07
+        ]
+      ],
+      "weight": 0.248,
+      "opacity": 0.849,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s16",
+      "points": [
+        [
+          62.18,
+          29.87
+        ],
+        [
+          63.62,
+          30.24
+        ],
+        [
+          61.6,
+          30.81
+        ]
+      ],
+      "weight": 0.283,
+      "opacity": 0.675,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s17",
+      "points": [
+        [
+          70.16,
+          16.6
+        ],
+        [
+          69.77,
+          18.65
+        ],
+        [
+          67.56,
+          18.89
+        ]
+      ],
+      "weight": 0.283,
+      "opacity": 0.989,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s18",
+      "points": [
+        [
+          65.44,
+          62.32
+        ],
+        [
+          66.32,
+          62.46
+        ],
+        [
+          67.2,
+          63.55
+        ]
+      ],
+      "weight": 0.244,
+      "opacity": 0.974,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s19",
+      "points": [
+        [
+          51.83,
+          63.89
+        ],
+        [
+          52.27,
+          63.87
+        ],
+        [
+          52.9,
+          63.39
+        ]
+      ],
+      "weight": 0.332,
+      "opacity": 0.96,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s20",
+      "points": [
+        [
+          69.6,
+          41.98
+        ],
+        [
+          65.06,
+          48.39
+        ],
+        [
+          63.37,
+          50.17
+        ]
+      ],
+      "weight": 0.234,
+      "opacity": 0.932,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "s21",
+      "points": [
+        [
+          40.05,
+          39.65
+        ],
+        [
+          45.71,
+          34.65
+        ],
+        [
+          49.75,
+          32.64
+        ],
+        [
+          53.88,
+          32.44
+        ]
+      ],
+      "weight": 0.315,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    }
+  ],
+  "milestones": [
+    {
+      "stage": "00_blank",
+      "n_strokes": 0,
+      "loss": 0.08913,
+      "ink_iou": 0.0,
+      "ink_cos": 0.0,
+      "edge_cos": 0.0,
+      "lfm3_global_cos": 0.8139,
+      "lfm3_spatial_cos": 0.4344,
+      "blind_caption": "No animal or object depicted \u2014 it is blank.",
+      "top_class": "scribble",
+      "top_prob": 1.0,
+      "subject_margin": -25.3621,
+      "subject_prob": 0.0
+    },
+    {
+      "stage": "stage_07_strokes",
+      "n_strokes": 7,
+      "loss": 0.04571,
+      "ink_iou": 0.582,
+      "ink_cos": 0.9321,
+      "edge_cos": 0.8894,
+      "lfm3_global_cos": 0.9331,
+      "lfm3_spatial_cos": 0.5637,
+      "blind_caption": "A crouching cat",
+      "top_class": "person",
+      "top_prob": 0.9808,
+      "subject_margin": -22.1893,
+      "subject_prob": 0.0
+    },
+    {
+      "stage": "stage_14_strokes",
+      "n_strokes": 14,
+      "loss": 0.03883,
+      "ink_iou": 0.6343,
+      "ink_cos": 0.9703,
+      "edge_cos": 0.9403,
+      "lfm3_global_cos": 0.9674,
+      "lfm3_spatial_cos": 0.6317,
+      "blind_caption": "A cat",
+      "top_class": "cat",
+      "top_prob": 1.0,
+      "subject_margin": 13.276,
+      "subject_prob": 1.0
+    },
+    {
+      "stage": "joint_harmonized",
+      "n_strokes": 22,
+      "loss": 0.0313,
+      "ink_iou": 0.6632,
+      "ink_cos": 0.9903,
+      "edge_cos": 0.9704,
+      "lfm3_global_cos": 0.9742,
+      "lfm3_spatial_cos": 0.6497,
+      "blind_caption": "A cat",
+      "top_class": "cat",
+      "top_prob": 1.0,
+      "subject_margin": 13.6874,
+      "subject_prob": 1.0
+    },
+    {
+      "stage": "final_practiced",
+      "n_strokes": 22,
+      "polish_accepted": 3,
+      "ink_iou": 0.6592,
+      "ink_cos": 0.9896,
+      "edge_cos": 0.9701,
+      "lfm3_global_cos": 0.9771,
+      "lfm3_spatial_cos": 0.6555,
+      "blind_caption": "A cat",
+      "top_class": "cat",
+      "top_prob": 1.0,
+      "subject_margin": 13.7485,
+      "subject_prob": 1.0
+    }
+  ],
+  "title": "Whispering Cat in Circuit",
+  "critique": "The ink strokes are loose and uneven, sacrificing the delicate gradation of sumi-e for the jagged, analog noise of a real circuit.",
+  "polish_accepted": 3,
+  "elapsed_s": 79.9,
+  "practiced_preview": "lfm3/style_state/ref_sumie_cat/practiced_preview.png",
+  "practice_progression": "lfm3/style_state/ref_sumie_cat/practice_progression.png"
+}

@@ -1,0 +1,21 @@
+{
+  "reference_source": "lfm3/references/ref_sumie_cat.png",
+  "reference_normalized": "lfm3/style_state/ref_sumie_cat/reference_normalized.png",
+  "paper_rgb": [
+    240.0,
+    235.0,
+    223.0
+  ],
+  "ink_rgb": [
+    28.0,
+    27.0,
+    21.0
+  ],
+  "ink_coverage": 0.0429,
+  "mean_ink_darkness": 0.8593,
+  "thickness_p50_px": 1.0,
+  "thickness_p90_px": 2.0,
+  "aspect_ratio": 1.095,
+  "grid_n": 192,
+  "margin_uv": 11.0
+}

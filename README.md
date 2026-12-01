@@ -1,22 +1,35 @@
 # Hybrid Circuit AI
 
-An open research project by **Bosonoo** exploring a **hybrid virtual–physical analog circuit neural network** coupled to real hardware (a Lattice ECP5 FPGA board) and connected as a continuous-time sense, motor, and memory organ to a frozen multimodal language model.
+An open research project by **Bosonoo** (licensed under **GNU AGPL-3.0**) exploring a **hybrid virtual–physical analog circuit neural network** coupled to real hardware (a Lattice ECP5 FPGA board) and connected as a continuous-time sense, motor, and memory organ to a frozen multimodal language model.
 
 > **Base Model Notice (Not Included):** No pretrained LLM weights or third-party model files are included in this repository. Local multimodal integration, tool calling, vision critique, identity checks, and held-state experiments were tested using **Liquid AI's `LFM3-Omni-2B`** (downloaded separately from [Hugging Face](https://huggingface.co/LiquidAI/LFM3-Omni-2B) under the LFM Open License v1.0) running fully offline with its base weights kept 100% frozen behind zero-initialized PyTorch forward hooks.
+>
+> **Companion Memory Repository:** The persistent latent-memory research spun out into its own dedicated repository: **[Bosonoo/held-state-memory](https://github.com/Bosonoo/held-state-memory)** (`88.6%` recall across **10 wiped sessions**, `97.1%` overwrite recall with `0%` stale bleed, and `91.4%` honest abstention inside a fixed **128 KB** state with zero transcripts).
 
 ---
 
 ## Live Real-Hardware Showcase
 
-### *"The Cat Who Smiled Through the Wire"*
-Drawn live on the real **ULX3S FPGA** board (`W1` 14-node analog circuit → 1 kHz USB frames → 4-bit audio DAC → two real wires → PC Blue Line-In) using the online-adaptive stroke hand ([stroke_hand.py](hybrid-circuit-model/hybrid-circuit-model/hil/stroke_hand.py)) with zero hardcoded step lookup tables, directed and visually aligned in two closed-loop stages by `LFM3-Omni-2B` ([cat_artist.py](lfm3/cat_artist.py)):
+### 1. Reference-Guided Practicing Sumi-e Painter — *"Silent Ink Still Life"* (Zero Hardcoded Templates)
+Given *any* reference artwork (`lfm3/references/ref_sumie_cat.png`), [style_artist.py](lfm3/style_artist.py) practices painting it **stroke-by-stroke from a blank canvas** (`79.9 s`, 22 calligraphic Catmull-Rom strokes, **zero hardcoded cat geometry**), aligns brushwork directly against `LFM3-Omni-2B`'s internal Vision Cortex embeddings (`get_image_features`), and then paints the practiced piece **live on the real ULX3S FPGA board (`COM5` → real DAC → real wires → Blue Line-In)**:
+
+![Reference -> Practiced Brush Plan -> Live ULX3S Circuit Ink](lfm3/style_state/ref_sumie_cat/style_real_board_triptych.png)
+
+| Stroke-by-Stroke Practice Progression | Live ULX3S Final Gallery Piece |
+|---|---|
+| ![Practice Progression](lfm3/style_state/ref_sumie_cat/practice_progression.png) | ![Silent Ink Still Life](lfm3/style_state/ref_sumie_cat/style_real_board_final.png) |
+
+- **Practice (`79.9 s`, 22 strokes):** `97.7%` LFM3 Vision Cortex global similarity (`0.656` spatial), `97.0%` edge cosine, **`100%` blind `"cat"` recognition** (`+13.75` log-odds over 9 distractors).
+- **Live ULX3S Hardware (`COM5`):** **`137.6 s`**, **`991 fps`**, **`205` commands**, **`110` online fast-weight updates** (starting from neutral `1.0` prior), **`6.54 px` mean tracking error**, **`93.8%` LFM3 Vision Cortex similarity**, caption-free blind recognition: **`"A cat"`** ([real_board_session.json](lfm3/style_state/ref_sumie_cat/real_board_session.json)).
+
+### 2. Visually-Closed 2-Stage Guided Sumi-e Cat — *"The Cat Who Smiled Through the Wire"*
+Drawn live on the real **ULX3S FPGA** board using the online-adaptive stroke hand ([stroke_hand.py](hybrid-circuit-model/hybrid-circuit-model/hil/stroke_hand.py)), directed and visually aligned in two closed-loop stages by `LFM3-Omni-2B` ([cat_artist.py](lfm3/cat_artist.py)):
 
 | Final Gallery Render (Real ULX3S Wires) | Planned Curves vs. Real Physical Wires |
 |---|---|
 | ![The Cat Who Smiled Through the Wire](lfm3/artist_state/cat_real_board_final.png) | ![Diagnostic Overlay](lfm3/artist_state/cat_real_board_diagnostic.png) |
 
-- **213.0 s** total live hardware time (977–984 frames/s), **268 circuit commands**, zero cursor teleportation.
-- **132 online fast-weight updates** starting from a neutral `1.0` prior — automatically discovering the real board's asymmetric up/down step response live during drawing (saved atomically in [hand_fast_weights_real.json](lfm3/artist_state/hand_fast_weights_real.json)).
+- **213.0 s** total live hardware time (977–984 frames/s), **268 circuit commands**, **132 online fast-weight updates** ([hand_fast_weights_real.json](lfm3/artist_state/hand_fast_weights_real.json)).
 
 ---
 
@@ -41,9 +54,9 @@ Drawn live on the real **ULX3S FPGA** board (`W1` 14-node analog circuit → 1 k
 | **Zero-gate identity check** | PASS | 208/208 exact logits, tokens, and speech codes with side branch (Layer 14), motor head, and body-token door attached at zero. |
 | **Ear test & Body sense** | PASS | Frozen audio encoder reads real lines at R² 0.986 / 0.948; trained 2-token body door answers live line questions at **100%** on held-out real sessions (99.6% unseen phrasings). |
 | **Online-adaptive stroke hand + visual artist** | PASS | Multi-stroke curve following with online fast-weight adaptation (no `STEP_TABLE`) + 2-stage live visual closing on real ULX3S. |
-| **Step 5: Cross-session held-state memory (`T1` & `T5`)** | **T1 & T5 PASS** *(1,500 steps)* | Re-injecting 16 memory slots before the turn (`place=question`) reached **99.0%** recall on held-out unseen phrasings (`floor`: `0%`, `notes_16`: `49%`, `notes_32`: `41%`, full-transcript `ceiling`: `92%`, `held/ceiling = 107.6%`), wired with crash-proof atomic persistence into **LFM3 Chat** ([memory_store.py](lfm3/memory_store.py), [app.py](lfm3/app.py)). |
+| **Step 5: Cross-session held-state memory (`T1`–`T6`)** | **T1, T2, T3, T5, T6 PASS** | Spun out to **[Bosonoo/held-state-memory](https://github.com/Bosonoo/held-state-memory)**: V1 reached **99.0%** on T1/T5 (`107.6%` of full-transcript ceiling); V2 reached **82.9% / 85.7% / 88.6%** across **3 / 6 / 10 wiped sessions**, **97.1%** overwrite (`0%` stale bleed), and **91.4%** honest abstention inside a fixed **128 KB** state — wired atomically into **LFM3 Chat** ([memory_store.py](lfm3/memory_store.py), [app.py](lfm3/app.py)). |
 | **Step 6: Native Layer-14 liquid circuit** | **PASS (prototype)** | Real differentiable 14-node W1 circuit + capacitor bank hooked natively into Layer 14 ([liquid_layer.py](lfm3/liquid_layer.py)): **30/30** bit-exact identity at `α = 0`; bias-free equilibrium-centered readout (`v - v_rest`) achieved **100% (24/24)** held-out proprioception (`0%` floor), **10/10** exact character-for-character text regression with `α = -0.141` open, **96% train / 70% strict held-out motor** (`10/10` exact direction, `0.0000` crosstalk), and **4/4** live 1 kHz real ULX3S wire shifts (`982 fps`, `+0.65` vs `+0.65 Hz`, `-0.30` vs `-0.31 Hz`). |
-| **Template-free vision-guided evolutionary artist** | **PASS (abstract gestural)** | Multi-view 10-way contrastive logit evolution ([evo_artist.py](lfm3/evo_artist.py)) evolved random blank-slate strokes over 160 gens (blocking ViT patch hacking) and drew live on the real ULX3S board (`976 fps`, `104.4 s`, `162 cmds`): blind recognition on the caption-free real-board ink image returned **`"Cat"`** (`+12.58` log-odds, `100%` class probability). Raw zero-shot `(x,y)` JSON ([freehand_artist.py](lfm3/freehand_artist.py)) failed cleanly and is kept as a negative baseline. |
+| **Template-free evolutionary & style-practicing artists** | **PASS** | Multi-view 10-way logit evolution ([evo_artist.py](lfm3/evo_artist.py)) evolved abstract gestural art live on ULX3S (`"Cat"`, `+12.58` log-odds); reference-guided practicing painter ([style_artist.py](lfm3/style_artist.py)) learns *any* artwork stroke-by-stroke from a blank canvas (`97.7%` LFM3 vision similarity) and executes live on ULX3S (`6.54 px` err, `93.8%` vision similarity, blind `"A cat"`). Raw zero-shot `(x,y)` JSON ([freehand_artist.py](lfm3/freehand_artist.py)) kept as an honest negative baseline. |
 | **Hardware J2 ADC tie-in & Step 7 on-board training** | Planned | Solder J2 pin 14 (`GN14`/`GP14`) to close the 1 kHz real-current feedback loop (`hil/tie.py`) and train directly through physical loads/LEDs. |
 
 ---
@@ -73,10 +86,18 @@ lfm3/           Multimodal LLM attachment & experiment harness (tested locally w
   motor_train.py     Closed-loop motor head & DAgger experiments
   draw_probe.py      Visual drawing reasoning benchmark
   cat_artist.py      Iterative visual artist studio + 2-stage real-board closing loop
-  held_state.py      Cross-session held-state memory benchmark (T1)
+  evo_artist.py      Template-free multi-view 10-way logit evolutionary artist + ULX3S execution
+  style_artist.py    Reference-guided stroke-by-stroke practicing painter + LFM3 Vision Cortex polish + ULX3S
+  held_state.py      Cross-session held-state memory core (see also Bosonoo/held-state-memory)
+  memory_store.py    Crash-proof versioned atomic state store wired into LFM3 Chat
+  liquid_layer.py    Native Layer-14 differentiable W1 circuit branch + live ULX3S hardware streaming
   board_agent.py     MCP client loop connecting the LLM to hil/board_server.py
-  app.py             Local voice + text desktop chat app with live board tools
-  artist_state/      Saved real-board artwork, session metrics, and online-adapted fast weights
+  app.py             Local voice + text desktop chat app with live board tools & held-state memory
+  references/        Reference artwork inputs (e.g. ref_sumie_cat.png)
+  artist_state/      Guided 2-stage real-board artwork & adapted fast weights
+  evo_state/         Blank-slate evolved real-board artwork & metrics
+  style_state/       Reference-guided practice progression, triptych, live ULX3S renders & fast weights
+LICENSE              GNU Affero General Public License v3.0 (AGPL-3.0)
 ```
 
 ---
@@ -113,6 +134,6 @@ Download `LiquidAI/LFM3-Omni-2B` separately into `models/LFM3-Omni-2B/` (see [lf
 cd lfm3
 python test_lfm3.py
 python identity_check.py --limit 5
-python cat_artist.py studio --rounds 2
-python cat_artist.py real --port COM5 --browser
+python style_artist.py practice --ref references/ref_sumie_cat.png --strokes 28
+python style_artist.py real --slug ref_sumie_cat --port COM5
 ```

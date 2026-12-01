@@ -1,0 +1,234 @@
+{
+  "slug": "ref_sumie_cat",
+  "sim": false,
+  "port": "COM5",
+  "elapsed_s": 137.6,
+  "finished": true,
+  "problem": null,
+  "frames_per_s": 991,
+  "worst_lag_ms": 15.0,
+  "resting_duty_pct": 44.36,
+  "resting_rate_hz": 11.27,
+  "total_commands": 205,
+  "adaptive_updates": 110,
+  "mean_err_px": 6.54,
+  "stroke_results": [
+    {
+      "stroke": "s00",
+      "category": "body",
+      "seconds": 7.66,
+      "commands": 17,
+      "points": 189,
+      "mean_err_px": 4.4,
+      "max_err_px": 12.6
+    },
+    {
+      "stroke": "s14",
+      "category": "body",
+      "seconds": 3.86,
+      "commands": 8,
+      "points": 65,
+      "mean_err_px": 5.5,
+      "max_err_px": 10.2
+    },
+    {
+      "stroke": "s01",
+      "category": "body",
+      "seconds": 5.55,
+      "commands": 15,
+      "points": 137,
+      "mean_err_px": 7.1,
+      "max_err_px": 19.1
+    },
+    {
+      "stroke": "s12",
+      "category": "detail",
+      "seconds": 2.71,
+      "commands": 9,
+      "points": 67,
+      "mean_err_px": 4.8,
+      "max_err_px": 9.0
+    },
+    {
+      "stroke": "s05",
+      "category": "body",
+      "seconds": 2.06,
+      "commands": 9,
+      "points": 51,
+      "mean_err_px": 4.1,
+      "max_err_px": 12.1
+    },
+    {
+      "stroke": "s13",
+      "category": "detail",
+      "seconds": 1.74,
+      "commands": 10,
+      "points": 43,
+      "mean_err_px": 8.4,
+      "max_err_px": 14.0
+    },
+    {
+      "stroke": "s02",
+      "category": "body",
+      "seconds": 3.32,
+      "commands": 8,
+      "points": 82,
+      "mean_err_px": 8.8,
+      "max_err_px": 13.9
+    },
+    {
+      "stroke": "s11",
+      "category": "detail",
+      "seconds": 0.73,
+      "commands": 12,
+      "points": 18,
+      "mean_err_px": 8.7,
+      "max_err_px": 10.5
+    },
+    {
+      "stroke": "s15",
+      "category": "detail",
+      "seconds": 4.05,
+      "commands": 5,
+      "points": 100,
+      "mean_err_px": 4.3,
+      "max_err_px": 7.3
+    },
+    {
+      "stroke": "s07",
+      "category": "body",
+      "seconds": 3.45,
+      "commands": 8,
+      "points": 85,
+      "mean_err_px": 5.8,
+      "max_err_px": 14.0
+    },
+    {
+      "stroke": "s09",
+      "category": "detail",
+      "seconds": 1.34,
+      "commands": 7,
+      "points": 33,
+      "mean_err_px": 5.7,
+      "max_err_px": 9.2
+    },
+    {
+      "stroke": "s20",
+      "category": "detail",
+      "seconds": 1.82,
+      "commands": 7,
+      "points": 45,
+      "mean_err_px": 6.9,
+      "max_err_px": 13.6
+    },
+    {
+      "stroke": "s16",
+      "category": "detail",
+      "seconds": 1.01,
+      "commands": 8,
+      "points": 25,
+      "mean_err_px": 6.7,
+      "max_err_px": 9.2
+    },
+    {
+      "stroke": "s21",
+      "category": "body",
+      "seconds": 1.86,
+      "commands": 11,
+      "points": 46,
+      "mean_err_px": 7.2,
+      "max_err_px": 12.0
+    },
+    {
+      "stroke": "s08",
+      "category": "body",
+      "seconds": 3.0,
+      "commands": 11,
+      "points": 74,
+      "mean_err_px": 7.7,
+      "max_err_px": 15.1
+    },
+    {
+      "stroke": "s19",
+      "category": "detail",
+      "seconds": 0.93,
+      "commands": 12,
+      "points": 23,
+      "mean_err_px": 6.2,
+      "max_err_px": 9.0
+    },
+    {
+      "stroke": "s10",
+      "category": "body",
+      "seconds": 1.14,
+      "commands": 8,
+      "points": 28,
+      "mean_err_px": 4.5,
+      "max_err_px": 6.6
+    },
+    {
+      "stroke": "s18",
+      "category": "detail",
+      "seconds": 0.85,
+      "commands": 8,
+      "points": 21,
+      "mean_err_px": 5.8,
+      "max_err_px": 9.7
+    },
+    {
+      "stroke": "s03",
+      "category": "body",
+      "seconds": 5.54,
+      "commands": 15,
+      "points": 137,
+      "mean_err_px": 6.6,
+      "max_err_px": 17.7
+    },
+    {
+      "stroke": "s06",
+      "category": "body",
+      "seconds": 0.97,
+      "commands": 7,
+      "points": 24,
+      "mean_err_px": 5.3,
+      "max_err_px": 8.4
+    },
+    {
+      "stroke": "s04",
+      "category": "body",
+      "seconds": 2.19,
+      "commands": 6,
+      "points": 54,
+      "mean_err_px": 11.6,
+      "max_err_px": 19.3
+    },
+    {
+      "stroke": "s17",
+      "category": "detail",
+      "seconds": 0.97,
+      "commands": 4,
+      "points": 24,
+      "mean_err_px": 7.7,
+      "max_err_px": 11.8
+    }
+  ],
+  "vision_metrics": {
+    "lfm3_global_cos": 0.9377,
+    "lfm3_spatial_cos": 0.5917
+  },
+  "blind_recognition": {
+    "blind_caption": "A cat",
+    "top_class": "scribble",
+    "top_prob": 0.608,
+    "subject_margin": -16.7702,
+    "subject_prob": 0.0
+  },
+  "title": "Silent Ink Still Life",
+  "critique": "The ink strokes are loose and gestural, sacrificing fine detail for the expressive, calligraphic line that defines the piece.",
+  "outputs": {
+    "final": "lfm3/style_state/ref_sumie_cat/style_real_board_final.png",
+    "diagnostic": "lfm3/style_state/ref_sumie_cat/style_real_board_diagnostic.png",
+    "triptych": "lfm3/style_state/ref_sumie_cat/style_real_board_triptych.png",
+    "fast_weights": "lfm3/style_state/ref_sumie_cat/hand_fast_weights_real.json"
+  }
+}

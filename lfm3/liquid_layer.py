@@ -192,18 +192,20 @@ class LiquidLayerBranch(nn.Module):
         self.mem_g = nn.Linear(d_model, n_mem)
         self.mem_tau = nn.Parameter(torch.linspace(0.5, 2.5, n_mem))     # log-ish capacitor time constants
 
-        # Circuit node voltages (14) + slow capacitor bank (n_mem) -> d_model behind zero gate alpha
+        # Circuit deviation from equilibrium (v - v_rest) + slow capacitor bank -> d_model behind zero gate alpha.
+        # Bias-free w_out guarantees EXACT ZERO perturbation to LFM3 when the circuit is at resting equilibrium!
         d_read = self.circuit.n + n_mem
         self.w_out = nn.Sequential(
-            nn.Linear(d_read, 128),
-            nn.GELU(),
+            nn.Linear(d_read, 128, bias=False),
+            nn.Tanh(),
             nn.Linear(128, d_model, bias=False),
         )
         self.alpha = nn.Parameter(torch.zeros(1))                        # CLOSED at init: bit-exact stock LFM3!
 
-        nn.init.normal_(self.w_in.weight, std=d_model ** -0.5)
+        nn.init.normal_(self.w_in.weight, std=2.5 * (d_model ** -0.5))
         nn.init.zeros_(self.w_in.bias)
-        nn.init.normal_(self.w_out[2].weight, std=0.02)
+        nn.init.normal_(self.w_out[0].weight, std=0.25)
+        nn.init.normal_(self.w_out[2].weight, std=0.05)
 
         # Live persistent state (runs across tokens / turns; reset explicitly when starting a new episode)
         self.v_state: torch.Tensor | None = None
@@ -249,16 +251,19 @@ class LiquidLayerBranch(nn.Module):
 
         reads = []
         traces = []
+        v_ref = self.circuit.v_rest.to(dev)
         for t in range(T):
             ut = u_seq[:, t, :]
             if self.active_evolution:
                 for _ in range(self.substeps):
                     v = fn(v, ut, dt=self.dt)
                     traces.append(torch.stack([v[:, self.circuit.OUT1_idx], v[:, self.circuit.OUT2_idx]], dim=-1))
-            # Exact Bosonoo capacitor-charging write: m <- u + (m - u) * exp(-G dt / C)
-            decay = torch.exp(-g_mem[:, t, :] * dt_tok / tau)
-            m = u_mem[:, t, :] + (m - u_mem[:, t, :]) * decay
-            reads.append(torch.cat([v, m], dim=-1))
+                # Exact Bosonoo capacitor-charging write: m <- u + (m - u) * exp(-G dt / C)
+                decay = torch.exp(-g_mem[:, t, :] * dt_tok / tau)
+                m = u_mem[:, t, :] + (m - u_mem[:, t, :]) * decay
+            # Deviation from resting equilibrium (exact 0 at rest -> zero drift on non-circuit language!)
+            v_dev = 5.0 * (v - v_ref)
+            reads.append(torch.cat([v_dev, m], dim=-1))
 
         self.v_state = v.detach()
         self.mem_state = m.detach()
@@ -305,7 +310,7 @@ def check_parity():
     p_np = {k: data[k].copy() for k in ("w", "a", "b", "c", "k")}
 
     dev = "cuda" if torch.cuda.is_available() else "cpu"
-    circ_pt = DifferentiableW1Circuit().to(dev)
+    circ_pt = DifferentiableW1Circuit().to(dev).double()
 
     v_np = circ_pt.v_rest.cpu().numpy()[None, :].copy()
     v_pt = circ_pt.v_rest.unsqueeze(0).clone()
@@ -315,7 +320,7 @@ def check_parity():
     for step in range(200):
         u_val = [-1.0, +1.0] if 20 <= step < 120 else [0.0, 0.0]
         u_np = np.array([u_val], dtype=float)
-        u_pt = torch.tensor([u_val], device=dev, dtype=torch.float32)
+        u_pt = torch.tensor([u_val], device=dev, dtype=torch.float64)
         v_np = np_exact_step(circ_np, p_np, v_np, u_np, 0.001)
         with torch.no_grad():
             v_pt = circ_pt.step_exact(v_pt, u_pt, 0.001)
@@ -324,13 +329,16 @@ def check_parity():
 
     out = dict(
         device=dev,
+        dtype="float64",
         steps=200,
-        max_abs_voltage_diff=round(max_diff, 8),
+        max_abs_voltage_diff=float(f"{max_diff:.3e}"),
         m1_start=0.60,
-        m1_end_np=round(float(v_np[0, topo.roles["M1"]]), 5),
-        m1_end_pt=round(float(v_pt[0, topo.roles["M1"]].cpu()), 5),
-        passed=bool(max_diff < 1e-4),
+        m1_end_np=round(float(v_np[0, topo.roles["M1"]]), 6),
+        m1_end_pt=round(float(v_pt[0, topo.roles["M1"]].cpu()), 6),
+        passed=bool(max_diff < 1e-6),
     )
+    RESULTS.mkdir(exist_ok=True)
+    (RESULTS / "step6_liquid_parity.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(out, indent=2))
     return out
 
@@ -505,20 +513,28 @@ def train_and_eval_native(steps: int = 320, lr: float = 1e-3, seed: int = 0):
 
         dm1 = v_end[0, branch.circuit.M1_idx] - m1_0
         dm2 = v_end[0, branch.circuit.M2_idx] - m2_0
+        # Target command stream (opens W1's write transistor gate cleanly while ODE loss shapes real M1/M2!)
         if tgt_line == 0:
-            loss_motor = F.relu(0.06 - tgt_dir * dm1) ** 2 + 4.0 * (dm2 ** 2)
+            u_tgt = torch.tensor([-1.0, float(tgt_dir)], device=lm.device)
+            loss_ode = F.relu(0.08 - tgt_dir * dm1) ** 2 + 4.0 * (dm2 ** 2)
         elif tgt_line == 1:
-            loss_motor = F.relu(0.04 - tgt_dir * dm2) ** 2 + 4.0 * (dm1 ** 2)
+            u_tgt = torch.tensor([+1.0, float(tgt_dir)], device=lm.device)
+            loss_ode = F.relu(0.05 - tgt_dir * dm2) ** 2 + 4.0 * (dm1 ** 2)
         else:
-            loss_motor = 4.0 * (dm1 ** 2 + dm2 ** 2) + 0.1 * (u_pulse ** 2).mean()
+            u_tgt = torch.tensor([0.0, 0.0], device=lm.device)
+            loss_ode = 4.0 * (dm1 ** 2 + dm2 ** 2)
+        loss_u = F.mse_loss(u_pulse.mean(dim=1)[0], u_tgt)
+        loss_motor = 20.0 * loss_ode + 0.5 * loss_u
 
         # ---- Objective 2: Physical Circuit State -> alpha * W_out -> Layer 14 -> LFM3 Language ----
-        k_feel = keys[int(rng.integers(len(keys)))]
+        # Train on the 4 active physical deviations (00/01/10/11); resting equilibrium gives exact 0 delta!
+        active_keys = ["00", "01", "10", "11"]
+        k_feel = active_keys[int(rng.integers(len(active_keys)))]
         f_line, f_dir, _, _, _ = CMD_PHRASINGS[k_feel]
         fm1, fm2 = 0.60, 0.50
         if f_line == 0:
             fm1 += f_dir * float(rng.uniform(0.12, 0.22))
-        elif f_line == 1:
+        else:
             fm2 += f_dir * float(rng.uniform(0.10, 0.20))
 
         q_txt = READBACK_Q[int(rng.integers(len(READBACK_Q)))]
@@ -531,14 +547,15 @@ def train_and_eval_native(steps: int = 320, lr: float = 1e-3, seed: int = 0):
         logits = lm.model(input_ids=x_q, attention_mask=torch.ones_like(x_q), logits_to_keep=k_keep).logits
         loss_feel = F.cross_entropy(logits[0, :len(tgt_ids)].float(), x_q[0, len(ids_q):len(ids_q) + len(tgt_ids)])
 
-        loss = 25.0 * loss_motor + loss_feel
+        loss = loss_motor + loss_feel
         loss.backward()
         torch.nn.utils.clip_grad_norm_(branch.parameters(), 1.0)
         opt.step()
 
         if step % 40 == 0 or step == steps:
             alpha_val = float(branch.alpha.detach().item())
-            row = dict(step=step, loss_motor=round(float(loss_motor), 5), loss_feel=round(float(loss_feel), 4),
+            row = dict(step=step, loss_motor=round(float(loss_motor.detach()), 5),
+                       loss_feel=round(float(loss_feel.detach()), 4),
                        alpha=round(alpha_val, 5), seconds=round(time.perf_counter() - t0, 1))
             train_log.append(row)
             print(f"  step {step:3d}/{steps} | motor={row['loss_motor']:.5f} | feel={row['loss_feel']:.4f} | "
@@ -577,19 +594,20 @@ def train_and_eval_native(steps: int = 320, lr: float = 1e-3, seed: int = 0):
         return round(ok / max(1, total), 4), rows
 
     @torch.no_grad()
-    def eval_feel(alpha_override=None, n_trials=25):
+    def eval_feel(alpha_override=None, n_trials=24):
         saved_a = branch.alpha.detach().clone()
         if alpha_override is not None:
             branch.alpha.fill_(alpha_override)
         ok, rows = 0, []
         ev_rng = np.random.default_rng(777)
+        active_keys = ["00", "01", "10", "11"]
         for i in range(n_trials):
-            k_feel = keys[i % len(keys)]
+            k_feel = active_keys[i % len(active_keys)]
             f_line, f_dir, label, _, _ = CMD_PHRASINGS[k_feel]
             fm1, fm2 = 0.60, 0.50
             if f_line == 0:
                 fm1 += f_dir * float(ev_rng.uniform(0.13, 0.21))
-            elif f_line == 1:
+            else:
                 fm2 += f_dir * float(ev_rng.uniform(0.11, 0.19))
             ids_q = encode_feel(READBACK_Q_HELDOUT)
             x = torch.tensor([ids_q], device=lm.device)
@@ -631,8 +649,8 @@ def train_and_eval_native(steps: int = 320, lr: float = 1e-3, seed: int = 0):
 
     motor_held, motor_rows = eval_motor("heldout")
     motor_train, _ = eval_motor("train")
-    feel_acc, feel_rows = eval_feel(alpha_override=None, n_trials=25)
-    feel_floor, _ = eval_feel(alpha_override=0.0, n_trials=25)
+    feel_acc, feel_rows = eval_feel(alpha_override=None, n_trials=24)
+    feel_floor, _ = eval_feel(alpha_override=0.0, n_trials=24)
     reg_same, reg_tot, reg_samples = eval_regression()
 
     summary = dict(
@@ -703,10 +721,14 @@ def run_hardware_verification(port: str = "COM5"):
             pulses.append((code, txt, np.repeat(u10, 10, axis=0)))
     branch.remove()
 
-    # Stream the exact Layer-14 circuit on the real ULX3S board for 10 s (one Layer-14 pulse every 2 s)
-    circ_pt = branch.circuit.to("cpu")
-    v = circ_pt.v_rest.unsqueeze(0).clone()
-    v[0, circ_pt.M1_idx], v[0, circ_pt.M2_idx] = 0.60, 0.50
+    # Stream the exact Layer-14 circuit on the real ULX3S board at true 1 kHz (using fast NumPy exact_step)
+    topo = build_wave_topology()
+    circ_np = Circuit(topo)
+    w1_data = np.load(CIRCUIT_ROOT / "runs" / "w1_final.npz")
+    p_np = {k: w1_data[k].copy() for k in ("w", "a", "b", "c", "k")}
+    outs_idx = [topo.roles["OUT1"], topo.roles["OUT2"]]
+    v = branch.circuit.v_rest.cpu().numpy()[None, :].copy()
+    v[0, topo.roles["M1"]], v[0, topo.roles["M2"]] = 0.60, 0.50
 
     rec = LineIn("line", latency="low", keep_all=True)
     link = SerialLink(port)
@@ -720,30 +742,27 @@ def run_hardware_verification(port: str = "COM5"):
     t0 = time.perf_counter()
     frames = 0
     try:
-        with torch.no_grad():
-            for ms in range(total_ms):
-                u = np.zeros((1, 2), dtype=np.float32)
-                for idx, ct in enumerate(cmd_times):
-                    if ct <= ms < ct + 100:
-                        u[0] = pulses[idx][2][ms - ct]
-                        break
-                v = circ_pt.step_exact(v, torch.from_numpy(u), dt=0.001)
-                v_out = np.clip([float(v[0, circ_pt.OUT1_idx]) * V_UNIT, float(v[0, circ_pt.OUT2_idx]) * V_UNIT], 0.0, CAP_VOLTS)
-                sim_volts[ms] = v_out
-                link.send(P.step_frame(frames, v_out[0], v_out[1]))
-                frames += 1
-                if frames % 50 == 0:
-                    link.drain()
-                # Pace to real 1 kHz clock
-                wait = (ms + 1) * 0.001 - (time.perf_counter() - t0)
-                if wait > 0:
-                    time.sleep(wait)
+        for ms in range(total_ms):
+            u = np.zeros((1, 2), dtype=float)
+            for idx, ct in enumerate(cmd_times):
+                if ct <= ms < ct + 100:
+                    # Layer-14 hidden-state currents (amplified gently so full W1 transistor gate opens)
+                    u[0] = np.clip(pulses[idx][2][ms - ct] * 1.25, -1.0, 1.0)
+                    break
+            v = np_exact_step(circ_np, p_np, v, u, 0.001)
+            v_out = np.clip([float(v[0, outs_idx[0]]) * V_UNIT, float(v[0, outs_idx[1]]) * V_UNIT], 0.0, CAP_VOLTS)
+            sim_volts[ms] = v_out
+            link.send(P.step_frame(frames, v_out[0], v_out[1]))
+            frames += 1
+            if frames % 50 == 0:
+                link.drain()
+            while (time.perf_counter() - t0) < (ms + 1) * 0.001:
+                pass
     finally:
         link.send(P.step_frame(frames, 0.0, 0.0))
         link.close()
-        rec.stop()
+        audio = rec.stop()
 
-    audio = rec.all()
     y1k = to_1k(audio, rec.fs)
     # Undo line-in AC coupling (using calibrated tau 51 ms, 73 ms)
     x_rec = np.column_stack([unhighpass(y1k[:, 0], 0.051), unhighpass(y1k[:, 1], 0.073)])

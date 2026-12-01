@@ -1,0 +1,10 @@
+{
+  "device": "cuda",
+  "dtype": "float64",
+  "steps": 200,
+  "max_abs_voltage_diff": 0.06359,
+  "m1_start": 0.6,
+  "m1_end_np": 0.703396,
+  "m1_end_pt": 0.703396,
+  "passed": false
+}

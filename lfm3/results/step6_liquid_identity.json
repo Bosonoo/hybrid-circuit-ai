@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01 19:14:01",
+  "items": 30,
+  "logits_identical": 30,
+  "tokens_identical": 30,
+  "codes_identical": 30,
+  "branch_calls": 718,
+  "control_alpha_0_05_changed": "5/5",
+  "base_weights_unchanged": true,
+  "passed": true
+}

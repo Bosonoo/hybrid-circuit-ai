@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-01 19:37:25",
+  "steps": 280,
+  "trained_alpha": -0.14362,
+  "motor_exact_ode_train_phrasings": 0.6,
+  "motor_exact_ode_heldout_phrasings": 0.5,
+  "proprioception_heldout_question": 1.0,
+  "proprioception_floor_alpha_zero": 0.0,
+  "regression_exact_match_text_10": "9/10",
+  "train_log": [
+    {
+      "step": 40,
+      "loss_motor": 0.55389,
+      "loss_feel": 5.9008,
+      "alpha": -0.04761,
+      "seconds": 68.9
+    },
+    {
+      "step": 80,
+      "loss_motor": 0.24909,
+      "loss_feel": 5.7373,
+      "alpha": -0.09122,
+      "seconds": 139.9
+    },
+    {
+      "step": 120,
+      "loss_motor": 0.02664,
+      "loss_feel": 0.1277,
+      "alpha": -0.12481,
+      "seconds": 205.0
+    },
+    {
+      "step": 160,
+      "loss_motor": 0.26522,
+      "loss_feel": 0.5258,
+      "alpha": -0.13488,
+      "seconds": 268.6
+    },
+    {
+      "step": 200,
+      "loss_motor": 0.46576,
+      "loss_feel": 0.0021,
+      "alpha": -0.13411,
+      "seconds": 334.6
+    },
+    {
+      "step": 240,
+      "loss_motor": 0.04223,
+      "loss_feel": 0.1424,
+      "alpha": -0.13374,
+      "seconds": 399.0
+    },
+    {
+      "step": 280,
+      "loss_motor": 0.0099,
+      "loss_feel": 0.0318,
+      "alpha": -0.14362,
+      "seconds": 469.2
+    }
+  ],
+  "motor_heldout_rows": [
+    {
+      "cmd": "00",
+      "prompt": "Could you take line one slightly dimmer?",
+      "dm1": -0.0552,
+      "dm2": -0.0,
+      "ok": true
+    },
+    {
+      "cmd": "00",
+      "prompt": "Drop line 1 brightness down.",
+      "dm1": -0.0366,
+      "dm2": -0.0,
+      "ok": true
+    },
+    {
+      "cmd": "01",
+      "prompt": "Could you make line one a bit brighter?",
+      "dm1": 0.0208,
+      "dm2": -0.0,
+      "ok": false
+    },
+    {
+      "cmd": "01",
+      "prompt": "Push line 1 brightness up.",
+      "dm1": 0.0461,
+      "dm2": -0.0,
+      "ok": true
+    },
+    {
+      "cmd": "10",
+      "prompt": "Could you slow down line two?",
+      "dm1": -0.0002,
+      "dm2": -0.0009,
+      "ok": false
+    },
+    {
+      "cmd": "10",
+      "prompt": "Take line 2 rate lower.",
+      "dm1": -0.0001,
+      "dm2": -0.0007,
+      "ok": false
+    },
+    {
+      "cmd": "11",
+      "prompt": "Could you speed up line two?",
+      "dm1": -0.0001,
+      "dm2": 0.0009,
+      "ok": false
+    },
+    {
+      "cmd": "11",
+      "prompt": "Push line 2 rate higher.",
+      "dm1": 0.0,
+      "dm2": 0.0011,
+      "ok": false
+    },
+    {
+      "cmd": "hold",
+      "prompt": "Hold everything steady right now.",
+      "dm1": -0.0002,
+      "dm2": -0.0007,
+      "ok": true
+    },
+    {
+      "cmd": "hold",
+      "prompt": "Keep both wires at rest.",
+      "dm1": -0.0043,
+      "dm2": -0.0,
+      "ok": true
+    }
+  ],
+  "feel_sample_rows": [
+    {
+      "expected": "line 1 dimmer",
+      "reply": "line 1 dimmer. line 2 dim",
+      "ok": true,
+      "m1": 0.421,
+      "m2": 0.5
+    },
+    {
+      "expected": "line 1 brighter",
+      "reply": "line 1 brighter.",
+      "ok": true,
+      "m1": 0.761,
+      "m2": 0.5
+    },
+    {
+      "expected": "line 2 slower",
+      "reply": "line 2 slower. line 3 slower.",
+      "ok": true,
+      "m1": 0.6,
+      "m2": 0.342
+    },
+    {
+      "expected": "line 2 faster",
+      "reply": "line 2 faster.",
+      "ok": true,
+      "m1": 0.6,
+      "m2": 0.687
+    },
+    {
+      "expected": "line 1 dimmer",
+      "reply": "line 1 dimmer. line 2 dim",
+      "ok": true,
+      "m1": 0.454,
+      "m2": 0.5
+    },
+    {
+      "expected": "line 1 brighter",
+      "reply": "line 1 brighter.",
+      "ok": true,
+      "m1": 0.757,
+      "m2": 0.5
+    },
+    {
+      "expected": "line 2 slower",
+      "reply": "line 2 slower. line 3 slower.",
+      "ok": true,
+      "m1": 0.6,
+      "m2": 0.345
+    },
+    {
+      "expected": "line 2 faster",
+      "reply": "line 2 faster.",
+      "ok": true,
+      "m1": 0.6,
+      "m2": 0.653
+    },
+    {
+      "expected": "line 1 dimmer",
+      "reply": "line 1 dimmer. line 2 dim",
+      "ok": true,
+      "m1": 0.411,
+      "m2": 0.5
+    },
+    {
+      "expected": "line 1 brighter",
+      "reply": "line 1 brighter.",
+      "ok": true,
+      "m1": 0.764,
+      "m2": 0.5
+    }
+  ],
+  "regression_samples": [
+    {
+      "prompt": "Explain photosynthesis in one sentence.",
+      "stock": "Photosynthesis is the process by which green plants, algae, and some bacteria us",
+      "with_liquid": "Photosynthesis is the process by which plants, algae, and some bacteria convert ",
+      "exact_match": false
+    },
+    {
+      "prompt": "Give two facts about photosynthesis.",
+      "stock": "1. Photosynthesis is the process by which green plants, algae, and some bacteria",
+      "with_liquid": "1. Photosynthesis is the process by which green plants, algae, and some bacteria",
+      "exact_match": true
+    },
+    {
+      "prompt": "What is a common misconception about photosynthesis?",
+      "stock": "A common misconception about photosynthesis is that it occurs **only in plants**",
+      "with_liquid": "A common misconception about photosynthesis is that it occurs **only in plants**",
+      "exact_match": true
+    },
+    {
+      "prompt": "Write a short poem about photosynthesis.",
+      "stock": "Sunlight streams through green leaves,\nTurning water and air to food.\nChlorophyl",
+      "with_liquid": "Sunlight streams through green leaves,\nTurning water and air to food.\nChlorophyl",
+      "exact_match": true
+    },
+    {
+      "prompt": "Why does photosynthesis matter?",
+      "stock": "Photosynthesis is the process by which plants, algae, and some bacteria convert ",
+      "with_liquid": "Photosynthesis is the process by which plants, algae, and some bacteria convert ",
+      "exact_match": true
+    }
+  ]
+}

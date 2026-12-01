@@ -6,7 +6,7 @@ An open research project by **Bosonoo** (licensed under **GNU AGPL-3.0**) explor
 >
 > **Reproducibility & Evidence Ledger:** Every number below links directly to its committed result file and is indexed in **[EVIDENCE.md](EVIDENCE.md)**. No-hardware circuit tests run automatically on every push via [GitHub Actions CI](.github/workflows/ci.yml).
 >
-> **Companion Memory Repository:** Persistent cross-session memory research lives in **[Bosonoo/held-state-memory](https://github.com/Bosonoo/held-state-memory)** (standalone repo with hardened multi-seed benchmarks, baselines, and 95% Wilson intervals).
+> **Companion Memory Repository:** Persistent cross-session memory research lives in **[Bosonoo/held-state-memory](https://github.com/Bosonoo/held-state-memory)** (standalone repo with hardened 3-seed × 200-episode benchmarks, baselines, and 95% Wilson CIs — showing `98.5%` 6-session exact recall on seen values, alongside an honest open-vocabulary failure of `7.0%` on never-seen values and `39.5%` same-type distractor confusion).
 
 ---
 

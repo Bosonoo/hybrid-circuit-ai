@@ -1,0 +1,48 @@
+# Base model weights & third-party checkpoints (NOT included in this repo)
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Python virtual environments & caches
+.venv/
+lfm3/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local duplicates, archives, and temporary files
+Claudes Folder/
+*.zip
+*.tmp
+*.lock
+*.ico
+
+# Personal/private local session notes & raw logs (may contain local paths)
+CLAUDE.md
+HANDOFF.md
+docs/step1_review.md
+lfm3/logs/
+hybrid-circuit-model/hybrid-circuit-model/logs/
+hybrid-circuit-model/hybrid-circuit-model/app/sessions/
+
+# Large raw recordings, generated probe datasets, and binary checkpoints
+lfm3/parts/
+lfm3/identity/
+lfm3/draw_probe/
+lfm3/artist_state/studio_round_*.png
+lfm3/artist_state/real_stage1*.png
+lfm3/artist_state/cat_real_board_raw.png
+hybrid-circuit-model/hybrid-circuit-model/runs/ear/
+hybrid-circuit-model/hybrid-circuit-model/runs/motor/
+*.wav
+*.npy
+
+# FPGA build intermediates (rebuilt cleanly via fpga/build.py or run.bat build)
+hybrid-circuit-model/hybrid-circuit-model/fpga/bridge.bit
+hybrid-circuit-model/hybrid-circuit-model/fpga/bridge.json
+hybrid-circuit-model/hybrid-circuit-model/fpga/bridge.config
+hybrid-circuit-model/hybrid-circuit-model/fpga/tb.vvp

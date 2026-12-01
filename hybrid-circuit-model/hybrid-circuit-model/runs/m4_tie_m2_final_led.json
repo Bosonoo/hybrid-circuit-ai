@@ -1,0 +1,22 @@
+{
+  "run": "runs/m2_final.npz",
+  "where": "simulated board, led load",
+  "trained_with": "fixed 0.5 loads (a 220 ohm resistor)",
+  "commands": 36,
+  "tie_direction": 1.0,
+  "tie_independence": 0.3333333333333333,
+  "tie_median_move_pct": 4.20705738045601,
+  "tie_p95_other_pct": 1.9754154444950556,
+  "model_direction": 1.0,
+  "model_independence": 1.0,
+  "max_gap_tie_vs_model_pct_of_range": 53.0779302594842,
+  "hold_drift_per_10s_pct": {
+    "max": 33.26020070947569,
+    "median": 21.188071937438345
+  },
+  "line_current_range_mA": [
+    -0.002281139491504547,
+    4.295701835668393
+  ],
+  "seconds": 53.2
+}

@@ -1,0 +1,76 @@
+{
+  "run": "runs/w1_waves_ft_d.npz",
+  "random": {
+    "n": 192,
+    "line1": {
+      "n": 90,
+      "direction": 1.0,
+      "right_way": 1.0,
+      "median_move_pct": 5.482960024316221
+    },
+    "line2": {
+      "n": 102,
+      "direction": 1.0,
+      "right_way": 1.0,
+      "median_move_pct": 9.29289552835994
+    },
+    "direction": 1.0,
+    "independence": 1.0,
+    "other_p95_pct": 0.03321155984851026,
+    "peak_within_0.01": 1.0,
+    "waves_present": 1.0
+  },
+  "repeats_reversals": {
+    "n": 96,
+    "line1": {
+      "n": 48,
+      "direction": 1.0,
+      "right_way": 1.0,
+      "median_move_pct": 5.682650593866311
+    },
+    "line2": {
+      "n": 48,
+      "direction": 1.0,
+      "right_way": 1.0,
+      "median_move_pct": 8.886821879207654
+    },
+    "direction": 1.0,
+    "independence": 1.0,
+    "other_p95_pct": 0.02548087416185188,
+    "peak_within_0.01": 1.0,
+    "waves_present": 1.0
+  },
+  "holding": {
+    "brightness_max_pct_per_10s": 0.7592496263054971,
+    "brightness_median": 0.5147814344298209,
+    "rate_max_pct_per_10s": 0.5877987980378436,
+    "rate_median": 0.4405962409335903,
+    "peak_max_change": 7.332102313828415e-05,
+    "waves_after_10s": 1.0
+  },
+  "continuous_state": {
+    "reference": "SciPy DOP853 (adaptive, rtol 1e-9)",
+    "worst_pct_of_range": {
+      "half_step": {
+        "b": 0.1101651724343955,
+        "f": 0.27176807891416893,
+        "duty": 1.3333333333333308
+      },
+      "reference": {
+        "b": 0.15510129405350848,
+        "f": 0.3636045463587411,
+        "duty": 1.3333333333333308
+      }
+    }
+  },
+  "seconds": 42.2,
+  "checks": {
+    "Direction >= 99% (each line moves the right way by >= 2% of its range)": true,
+    "Independence: other line within 1% of its range, >= 95% of commands": true,
+    "Line 1 peak voltage within 0.01 per command, >= 95%": true,
+    "Waves present in every window": true,
+    "Holding drift <= 1% of range per 10 s (brightness and rate)": true,
+    "Repeats and reversals >= 97%": true,
+    "Continuous state: halving the step or using the reference solver changes features by <= 1% of range": true
+  }
+}

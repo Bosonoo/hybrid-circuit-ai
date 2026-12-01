@@ -1,0 +1,26 @@
+{
+  "args": {
+    "iters": 500,
+    "batch": 32,
+    "lr": 0.008,
+    "seed": 31,
+    "wiring": 0,
+    "holdout": "",
+    "init": "runs/m2_all_ft2.npz",
+    "out": "runs/m2_all_ft3.npz",
+    "designed": false,
+    "ramp_start": 0,
+    "ramp_len": 1,
+    "slope_weight": 1.5,
+    "hold_weight": 1.0,
+    "margin": 0.045
+  },
+  "seconds": 178.8,
+  "final": {
+    "loss": 1.4098061283472467,
+    "direction": 0.23958333333333334,
+    "independence": 0.9479166666666666,
+    "hold_drift": 0.001613112655695359,
+    "grad_norm": 7.66261121235358
+  }
+}

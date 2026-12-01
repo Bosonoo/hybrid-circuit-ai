@@ -1,0 +1,6 @@
+wave circuit: 14 nodes, 42 links (21 learned, 19 gated, 2 fixed); start: runs/w1_waves_pp.npz
+iter     1  loss    3.321  direction 0.744  independence 1.000  hold drift 0.2593  |g| 28.20       1s
+iter    10  loss    3.788  direction 0.747  independence 1.000  hold drift 0.2691  |g| 23.45      14s
+iter    20  loss    3.573  direction 0.748  independence 1.000  hold drift 0.2293  |g| 5.58      27s
+iter    30  loss    3.159  direction 0.719  independence 1.000  hold drift 0.2005  |g| 8.17      40s
+iter    40  loss    2.761  direction 0.678  independence 1.000  hold drift 0.1918  |g| 5.89      52s

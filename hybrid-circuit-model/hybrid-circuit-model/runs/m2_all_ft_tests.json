@@ -1,0 +1,72 @@
+{
+  "run": "runs/m2_all_ft.npz",
+  "holdout": "",
+  "random": {
+    "n": 288,
+    "direction": 1.0,
+    "right_way": 1.0,
+    "independence": 1.0,
+    "other_p95_pct": 0.488320718052182,
+    "median_step_pct": 5.323933344911056,
+    "in_band": 0.996095524761472
+  },
+  "holding": {
+    "settled": {
+      "drift_max_pct_per_10s": 1.0809135470385238,
+      "drift_median_pct_per_10s": 0.36049627891299174
+    },
+    "random_start": {
+      "drift_max_pct_per_10s": 1.1549967603554832,
+      "drift_median_pct_per_10s": 0.40448921501709534
+    }
+  },
+  "repeats_reversals": {
+    "n": 24,
+    "direction": 1.0,
+    "right_way": 1.0,
+    "independence": 1.0,
+    "other_p95_pct": 0.2843766125389673,
+    "median_step_pct": 4.860109106069886
+  },
+  "range_edges": {
+    "lines": [
+      {
+        "sequence": "line 1",
+        "min": 0.3198063164939609,
+        "max": 0.523333193103177
+      },
+      {
+        "sequence": "line 2",
+        "min": 0.3020416869161858,
+        "max": 0.5248008188885038
+      }
+    ],
+    "overshoot": false
+  },
+  "extreme_starts": {
+    "n": 95,
+    "direction": 0.9789473684210527,
+    "right_way": 1.0,
+    "independence": 0.9894736842105263,
+    "other_p95_pct": 0.6467156006243947,
+    "median_step_pct": 4.224518200832749,
+    "start_levels_pct": [
+      13.98504000790522,
+      92.8355504893697
+    ]
+  },
+  "step_invariance": {
+    "half_step_pct": 0.0004045637331528962,
+    "vs_reference_pct": 0.0005393917165604408
+  },
+  "seconds": 45.4,
+  "checks": {
+    "Direction >= 99%": true,
+    "Independence: other line within 1% of range, >= 95% of commands": true,
+    "Holding drift <= 1% of range per 10 s": false,
+    "Range edges: no overshoot": true,
+    "Repeats and reversals >= 97%": true,
+    "Extreme starting levels >= 97%": true,
+    "Step invariance <= 1% of range": true
+  }
+}

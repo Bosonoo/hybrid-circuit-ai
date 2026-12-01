@@ -1,0 +1,16 @@
+{
+  "run": "runs/w1_final.npz",
+  "lines": "resistor",
+  "line1_commands": 24,
+  "line1_right_way": 1.0,
+  "line1_median_brightness_change_pct": 8.707751411424173,
+  "line1_other_line_rate_change_p95_pct": 0.01704488243152057,
+  "line2_commands": 24,
+  "line2_right_way": 1.0,
+  "line2_median_rate_change_pct": 6.488917316768017,
+  "line2_other_line_brightness_change_p95_pct": 0.054044014072564164,
+  "line_current_peak_mA": [
+    6.841162410074913,
+    6.446111262179788
+  ]
+}

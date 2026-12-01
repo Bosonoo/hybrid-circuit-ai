@@ -1,0 +1,41 @@
+wiring 0: 16 nodes, 79 links (57 learned, 20 gated, 2 fixed); commands trained: 00, 01, 10, 11
+line loads: line 1: LED: 1.90 V at 10 mA, 52 mV per e-fold, 0 ohm in series; line 2: LED: 1.90 V at 10 mA, 52 mV per e-fold, 0 ohm in series
+learner: backprop
+iter     1  loss   80.040  direction 1.000  independence 0.031  hold drift 0.1302  |g| 31.84       1s
+iter    25  loss   54.108  direction 0.991  independence 0.010  hold drift 0.1600  |g| 26.57      20s
+iter    50  loss   31.822  direction 0.819  independence 0.001  hold drift 0.1997  |g| 16.66      40s
+iter    75  loss   20.153  direction 0.644  independence 0.002  hold drift 0.1860  |g| 9.66      60s
+iter   100  loss   13.198  direction 0.588  independence 0.004  hold drift 0.1587  |g| 6.31      81s
+iter   125  loss   15.782  direction 0.534  independence 0.012  hold drift 0.1294  |g| 6.48     102s
+iter   150  loss   17.478  direction 0.535  independence 0.104  hold drift 0.0953  |g| 8.21     122s
+iter   175  loss   12.854  direction 0.507  independence 0.332  hold drift 0.0634  |g| 7.26     142s
+iter   200  loss    8.311  direction 0.469  independence 0.496  hold drift 0.0400  |g| 5.55     162s
+iter   225  loss    4.936  direction 0.473  independence 0.616  hold drift 0.0270  |g| 3.37     177s
+iter   250  loss    3.701  direction 0.473  independence 0.694  hold drift 0.0236  |g| 2.56     203s
+iter   275  loss    3.083  direction 0.427  independence 0.738  hold drift 0.0213  |g| 2.04     228s
+iter   300  loss    2.778  direction 0.407  independence 0.796  hold drift 0.0197  |g| 1.80     254s
+iter   325  loss    2.293  direction 0.417  independence 0.844  hold drift 0.0176  |g| 1.60     278s
+iter   350  loss    2.448  direction 0.388  independence 0.860  hold drift 0.0175  |g| 1.63     293s
+iter   375  loss    2.395  direction 0.394  independence 0.880  hold drift 0.0159  |g| 1.56     306s
+iter   400  loss    2.086  direction 0.361  independence 0.913  hold drift 0.0149  |g| 1.29     318s
+iter   425  loss    1.929  direction 0.389  independence 0.913  hold drift 0.0145  |g| 1.23     332s
+iter   450  loss    1.691  direction 0.388  independence 0.930  hold drift 0.0141  |g| 1.07     344s
+iter   475  loss    1.496  direction 0.409  independence 0.935  hold drift 0.0141  |g| 0.92     357s
+iter   500  loss    1.433  direction 0.417  independence 0.942  hold drift 0.0135  |g| 0.91     370s
+iter   525  loss    1.431  direction 0.426  independence 0.948  hold drift 0.0131  |g| 0.91     383s
+iter   550  loss    1.290  direction 0.438  independence 0.957  hold drift 0.0134  |g| 0.75     396s
+iter   575  loss    1.306  direction 0.446  independence 0.948  hold drift 0.0129  |g| 0.82     409s
+iter   600  loss    1.286  direction 0.423  independence 0.957  hold drift 0.0128  |g| 0.86     422s
+iter   625  loss    1.206  direction 0.458  independence 0.961  hold drift 0.0128  |g| 0.70     435s
+iter   650  loss    1.179  direction 0.463  independence 0.956  hold drift 0.0126  |g| 0.76     449s
+iter   675  loss    1.070  direction 0.470  independence 0.967  hold drift 0.0121  |g| 0.77     462s
+iter   700  loss    1.067  direction 0.485  independence 0.967  hold drift 0.0119  |g| 0.73     475s
+iter   725  loss    0.996  direction 0.476  independence 0.972  hold drift 0.0116  |g| 0.67     489s
+iter   750  loss    1.028  direction 0.471  independence 0.968  hold drift 0.0121  |g| 0.67     501s
+iter   775  loss    0.978  direction 0.493  independence 0.967  hold drift 0.0118  |g| 0.66     513s
+iter   800  loss    1.005  direction 0.449  independence 0.965  hold drift 0.0119  |g| 0.60     526s
+iter   825  loss    1.049  direction 0.474  independence 0.966  hold drift 0.0120  |g| 0.66     539s
+iter   850  loss    1.035  direction 0.454  independence 0.974  hold drift 0.0117  |g| 0.63     553s
+iter   875  loss    0.941  direction 0.495  independence 0.973  hold drift 0.0118  |g| 0.60     566s
+iter   900  loss    1.010  direction 0.488  independence 0.973  hold drift 0.0117  |g| 0.67     579s
+saved runs/m5_led_band_c.npz after 578.5s

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Drawing app</title>
+<style>
+  :root { --ink: #191919; --quiet: #666; --line: #d9d9d9; --accent: #257de0; --ref: #f47230; }
+  body { margin: 0; font: 15px system-ui, sans-serif; color: var(--ink); background: #fafafa; }
+  header { display: flex; gap: 12px; align-items: center; padding: 10px 16px; border-bottom: 1px solid var(--line); background: #fff; flex-wrap: wrap; }
+  header label { color: var(--quiet); }
+  select, input, button { font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+  button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  #status { margin-left: auto; color: var(--quiet); }
+  canvas { display: block; width: 100vw; height: calc(100vh - 58px); background: #fff; cursor: crosshair; }
+</style>
+</head>
+<body>
+<header>
+  <label>Mode
+    <select id="mode">
+      <option value="demonstrate">Demonstrate (you draw)</option>
+      <option value="watch">Watch (the model draws)</option>
+    </select>
+  </label>
+  <label>Shape <input id="shape" value="circle" size="10"></label>
+  <button id="start" class="primary">Start recording</button>
+  <button id="clear">Clear</button>
+  <span id="status">Not recording</span>
+</header>
+<canvas id="c"></canvas>
+<script>
+// Records strokes as pointer events and sends them to server.py in small batches.
+// Demonstrate: you draw with your own mouse; positions are recorded.
+// Watch: the Pico mouse moves the pointer; pointer lock gives raw, unaccelerated
+// movement (Chrome), and the app draws its own cursor from it.
+const canvas = document.getElementById("c");
+const ctx = canvas.getContext("2d");
+const modeEl = document.getElementById("mode");
+const shapeEl = document.getElementById("shape");
+const statusEl = document.getElementById("status");
+let recording = false, session = null, buffer = [], points = [], down = false;
+let pos = { x: 0, y: 0 };
+
+function resize() {
+  canvas.width = canvas.clientWidth * devicePixelRatio;
+  canvas.height = canvas.clientHeight * devicePixelRatio;
+  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+  redraw();
+}
+window.addEventListener("resize", resize);
+
+function redraw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.lineWidth = 2; ctx.lineCap = "round"; ctx.strokeStyle = "#257de0";
+  ctx.beginPath();
+  let pen = false;
+  for (const p of points) {
+    if (p.down && pen) ctx.lineTo(p.x, p.y); else ctx.moveTo(p.x, p.y);
+    pen = p.down;
+  }
+  ctx.stroke();
+  if (modeEl.value === "watch" && recording) {
+    ctx.fillStyle = "#191919";
+    ctx.beginPath(); ctx.arc(pos.x, pos.y, 4, 0, 2 * Math.PI); ctx.fill();
+  }
+}
+
+function record(x, y, dx, dy) {
+  const ev = { t: performance.now() / 1000, x, y, dx, dy, down };
+  points.push(ev);
+  if (recording) buffer.push(ev);
+  redraw();
+}
+
+canvas.addEventListener("pointerdown", e => {
+  down = true;
+  if (modeEl.value === "demonstrate") record(e.offsetX, e.offsetY, 0, 0);
+});
+canvas.addEventListener("pointerup", () => { down = false; record(pos.x, pos.y, 0, 0); });
+canvas.addEventListener("pointermove", e => {
+  if (modeEl.value === "watch" && document.pointerLockElement === canvas) {
+    pos.x = Math.min(Math.max(pos.x + e.movementX, 0), canvas.clientWidth);
+    pos.y = Math.min(Math.max(pos.y + e.movementY, 0), canvas.clientHeight);
+    record(pos.x, pos.y, e.movementX, e.movementY);
+  } else if (modeEl.value === "demonstrate") {
+    pos = { x: e.offsetX, y: e.offsetY };
+    if (down) record(pos.x, pos.y, e.movementX, e.movementY);
+  }
+});
+canvas.addEventListener("mousedown", () => { down = true; });
+canvas.addEventListener("mouseup", () => { down = false; });
+
+async function post(path, body) {
+  try {
+    await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  } catch (err) { statusEl.textContent = "Server not reachable"; }
+}
+
+setInterval(() => {
+  if (!recording || buffer.length === 0) return;
+  const batch = buffer; buffer = [];
+  post("/events", { session, events: batch });
+}, 20);
+
+document.getElementById("start").addEventListener("click", async () => {
+  const btn = document.getElementById("start");
+  if (!recording) {
+    session = `${new Date().toISOString().replace(/[:.]/g, "-")}_${modeEl.value}_${shapeEl.value || "shape"}`;
+    points = []; buffer = [];
+    pos = { x: canvas.clientWidth / 2, y: canvas.clientHeight / 2 };
+    await post("/start", { session, mode: modeEl.value, shape: shapeEl.value,
+                          width: canvas.clientWidth, height: canvas.clientHeight });
+    if (modeEl.value === "watch") {
+      try { await canvas.requestPointerLock({ unadjustedMovement: true }); }
+      catch (err) { await canvas.requestPointerLock(); }
+    }
+    recording = true; btn.textContent = "Stop recording"; statusEl.textContent = `Recording ${session}`;
+  } else {
+    recording = false;
+    if (document.pointerLockElement) document.exitPointerLock();
+    if (buffer.length) { await post("/events", { session, events: buffer }); buffer = []; }
+    await post("/stop", { session });
+    btn.textContent = "Start recording"; statusEl.textContent = `Saved ${session}`;
+  }
+  redraw();
+});
+document.getElementById("clear").addEventListener("click", () => { points = []; redraw(); });
+resize();
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+{
+  "run": "runs/m2_holdout_10.npz",
+  "holdout": "10",
+  "random": {
+    "n": 284,
+    "direction": 0.9964788732394366,
+    "right_way": 1.0,
+    "independence": 0.9929577464788732,
+    "other_p95_pct": 0.7417428497581274,
+    "median_step_pct": 5.5925475610112265,
+    "in_band": 0.9762655232470089
+  },
+  "holding": {
+    "drift_max_pct_per_10s": 2.8085969243819564,
+    "drift_median_pct_per_10s": 0.3376824411645783
+  },
+  "repeats_reversals": {
+    "n": 16,
+    "direction": 1.0,
+    "right_way": 1.0,
+    "independence": 1.0,
+    "other_p95_pct": 0.5932034664958725,
+    "median_step_pct": 5.506971130975721
+  },
+  "range_edges": {
+    "lines": [
+      {
+        "sequence": "line 1",
+        "min": 0.3243727334561847,
+        "max": 0.5492863290983641
+      },
+      {
+        "sequence": "line 2",
+        "min": 0.349590333265906,
+        "max": 0.5901383095946947
+      }
+    ],
+    "overshoot": false
+  },
+  "extreme_starts": {
+    "n": 81,
+    "direction": 1.0,
+    "right_way": 1.0,
+    "independence": 0.9876543209876543,
+    "other_p95_pct": 0.8667797023066786,
+    "median_step_pct": 4.881480092033828,
+    "start_levels_pct": [
+      19.897717552421735,
+      98.2060734540333
+    ]
+  },
+  "step_invariance": {
+    "half_step_pct": 0.00029535443083853846,
+    "vs_reference_pct": 0.0003926184051576224
+  },
+  "transfer": {
+    "n": 64,
+    "direction": 0.6875,
+    "right_way": 1.0,
+    "independence": 0.984375,
+    "other_p95_pct": 0.9164418493959643,
+    "median_step_pct": 2.3945451548300496
+  },
+  "transfer_seen_commands": {
+    "n": 96,
+    "direction": 0.9895833333333334,
+    "right_way": 1.0,
+    "independence": 0.65625,
+    "other_p95_pct": 1.7068328092324365,
+    "median_step_pct": 5.416943138496194
+  },
+  "seconds": 35.0,
+  "checks": {
+    "Direction >= 99%": true,
+    "Independence: other line within 1% of range, >= 95% of commands": true,
+    "Holding drift <= 1% of range per 10 s": false,
+    "Range edges: no overshoot": true,
+    "Repeats and reversals >= 97%": true,
+    "Extreme starting levels >= 97%": true,
+    "Step invariance <= 1% of range": true,
+    "Transfer: unseen command >= 90%": false
+  }
+}

@@ -1,0 +1,7 @@
+numpy>=1.26
+# optional: a faster, adaptive reference solver for the tests
+scipy>=1.11
+matplotlib>=3.8
+# from M4 onwards
+pyserial>=3.5
+websockets>=12

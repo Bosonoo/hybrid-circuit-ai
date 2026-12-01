@@ -1,0 +1,23 @@
+wiring 0: 16 nodes, 79 links (57 learned, 20 gated, 2 fixed); commands trained: 00, 01, 10, 11
+iter     1  loss    0.606  direction 0.104  independence 1.000  hold drift 0.0022  |g| 1.19       0s
+iter    25  loss    1.579  direction 0.159  independence 0.986  hold drift 0.0021  |g| 15.45      10s
+iter    50  loss    1.742  direction 0.255  independence 0.988  hold drift 0.0021  |g| 14.72      20s
+iter    75  loss    1.446  direction 0.326  independence 0.990  hold drift 0.0024  |g| 13.54      29s
+iter   100  loss    1.421  direction 0.379  independence 0.985  hold drift 0.0026  |g| 11.61      38s
+iter   125  loss    1.406  direction 0.397  independence 0.985  hold drift 0.0024  |g| 8.88      47s
+iter   150  loss    1.304  direction 0.415  independence 0.987  hold drift 0.0025  |g| 11.93      58s
+iter   175  loss    1.263  direction 0.440  independence 0.983  hold drift 0.0025  |g| 12.87      67s
+iter   200  loss    1.276  direction 0.451  independence 0.990  hold drift 0.0025  |g| 11.01      77s
+iter   225  loss    1.332  direction 0.462  independence 0.984  hold drift 0.0025  |g| 10.28      86s
+iter   250  loss    1.467  direction 0.431  independence 0.987  hold drift 0.0027  |g| 11.88      96s
+iter   275  loss    1.336  direction 0.456  independence 0.988  hold drift 0.0026  |g| 13.27     106s
+iter   300  loss    1.308  direction 0.448  independence 0.983  hold drift 0.0026  |g| 10.42     116s
+iter   325  loss    1.221  direction 0.444  independence 0.988  hold drift 0.0025  |g| 7.18     125s
+iter   350  loss    1.406  direction 0.449  independence 0.987  hold drift 0.0024  |g| 9.32     134s
+iter   375  loss    1.431  direction 0.466  independence 0.983  hold drift 0.0024  |g| 8.71     143s
+iter   400  loss    1.248  direction 0.468  independence 0.989  hold drift 0.0025  |g| 9.26     152s
+iter   425  loss    1.208  direction 0.463  independence 0.988  hold drift 0.0025  |g| 7.67     161s
+iter   450  loss    1.378  direction 0.455  independence 0.990  hold drift 0.0025  |g| 8.39     171s
+iter   475  loss    1.239  direction 0.433  independence 0.982  hold drift 0.0026  |g| 7.62     180s
+iter   500  loss    1.326  direction 0.450  independence 0.983  hold drift 0.0025  |g| 8.13     189s
+saved runs/m2_all_ft4.npz after 188.7s

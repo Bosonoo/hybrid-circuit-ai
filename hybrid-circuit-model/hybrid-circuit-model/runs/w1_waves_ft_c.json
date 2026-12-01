@@ -1,0 +1,25 @@
+{
+  "args": {
+    "iters": 400,
+    "batch": 24,
+    "lr": 0.004,
+    "seed": 21,
+    "init": "runs/w1_waves_ft_b.npz",
+    "out": "runs/w1_waves_ft_c.npz",
+    "ramp_start": 0,
+    "ramp_len": 1,
+    "ind": 0.5,
+    "hold": 0.5,
+    "slope": 3.0
+  },
+  "seconds": 523.2,
+  "final": {
+    "loss": 0.09707709565182492,
+    "direction": 0.8169014084507042,
+    "dir_line1": 0.7142857142857143,
+    "dir_line2": 0.9166666666666666,
+    "independence": 1.0,
+    "hold_drift": 0.0356932344410162,
+    "grad_norm": 0.47647884837379134
+  }
+}

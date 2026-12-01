@@ -1,0 +1,56 @@
+{
+  "final": "runs/w1_final.npz (copy of w1_waves_ft_c.npz)",
+  "steps": [
+    {
+      "file": "w1_designed.npz",
+      "from": "designed wave circuit (model/wave.py)",
+      "result": "3 of 7: direction 55%, holding 7.7% of range per 10 s (runs/w1_designed_tests.json)"
+    },
+    {
+      "file": "w1_waves.npz",
+      "from": "designed start, before push-pull outputs",
+      "iters": 600,
+      "lr": 0.01
+    },
+    {
+      "file": "w1_waves_pp.npz",
+      "from": "w1_waves.npz, carried onto the wiring with push-pull outputs",
+      "result": "direction 100%, but line 2 drifted below the measurable rate range; holding 3.9-5.9%"
+    },
+    {
+      "file": "w1_waves_ft_b.npz",
+      "from": "w1_waves_pp.npz",
+      "iters": 500,
+      "lr": 0.006,
+      "slope": 1.5,
+      "note": "rate range 6-20 Hz, push for too-slow waves",
+      "result": "6 of 7; holding 1.2%"
+    },
+    {
+      "file": "w1_waves_ft_a.npz",
+      "from": "w1_waves_pp.npz",
+      "iters": 500,
+      "lr": 0.006,
+      "slope": 0.5,
+      "result": "6 of 7; holding 1.8%"
+    },
+    {
+      "file": "w1_waves_ft_c.npz",
+      "from": "w1_waves_ft_b.npz",
+      "iters": 400,
+      "lr": 0.004,
+      "slope": 3.0,
+      "hold": 0.5,
+      "result": "7 of 7; holding 0.66% / 0.57%"
+    },
+    {
+      "file": "w1_waves_ft_d.npz",
+      "from": "w1_waves_ft_b.npz",
+      "iters": 400,
+      "lr": 0.004,
+      "slope": 2.0,
+      "hold": 1.0,
+      "result": "7 of 7; holding 0.76% / 0.59%"
+    }
+  ]
+}

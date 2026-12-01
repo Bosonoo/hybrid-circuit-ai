@@ -1,0 +1,48 @@
+{
+  "final": "runs/m2_final.npz (copy of m2_all_ft4.npz)",
+  "steps": [
+    {
+      "file": "m2_all.npz",
+      "from": "designed starting point",
+      "iters": 1500,
+      "lr": 0.03,
+      "margin": 0.05,
+      "slope_weight": 0.2,
+      "result": "6/7 pass; holding 1.38% per 10 s"
+    },
+    {
+      "file": "m2_all_ft.npz",
+      "from": "m2_all.npz",
+      "iters": 500,
+      "lr": 0.01,
+      "margin": 0.05,
+      "slope_weight": 0.6,
+      "result": "6/7 pass; holding 1.08%"
+    },
+    {
+      "file": "m2_all_ft2.npz",
+      "from": "m2_all_ft.npz",
+      "iters": 800,
+      "lr": 0.01,
+      "margin": 0.035,
+      "slope_weight": 1.5,
+      "result": "6/7 pass; extreme starts 95.8%"
+    },
+    {
+      "file": "m2_all_ft3.npz",
+      "from": "m2_all_ft2.npz",
+      "iters": 500,
+      "note": "edge-pushing warm-ups; worse (extreme starts 93.8%), not used"
+    },
+    {
+      "file": "m2_all_ft4.npz",
+      "from": "m2_all_ft2.npz",
+      "iters": 500,
+      "lr": 0.008,
+      "margin": 0.05,
+      "slope_weight": 1.5,
+      "result": "7/7 pass"
+    }
+  ],
+  "random_start_ablation": "training from init_params instead of the designed start reached ~37% direction (5% margin) after 1200 iterations"
+}

@@ -1,0 +1,27 @@
+{
+  "args": {
+    "iters": 1500,
+    "batch": 32,
+    "lr": 0.03,
+    "seed": 0,
+    "wiring": 0,
+    "holdout": "",
+    "init": "",
+    "out": "runs/m3_eprop_local.npz",
+    "designed": true,
+    "learner": "eprop-local",
+    "ramp_start": 150,
+    "ramp_len": 300,
+    "slope_weight": 0.2,
+    "hold_weight": 0.5,
+    "margin": 0.05
+  },
+  "seconds": 1167.0,
+  "final": {
+    "loss": 7.441549194379727,
+    "direction": 0.010416666666666666,
+    "independence": 0.96875,
+    "hold_drift": 0.004761306960883681,
+    "grad_norm": 30.653334003049153
+  }
+}

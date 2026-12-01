@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-01 18:17:01",
+  "title": "The Cat Who Smiled Through the Wire",
+  "reflection": "The ink traced the cat's face with a single, confident stroke, the eyes narrowed into half-lidded smiles and the whiskers fanned out like tiny antennae, yet the whole figure is held in a single trembling line that trembles with the very act of being drawn. It is honest in its simplicity: a living creature rendered not by observation but by the pulse of the circuit, a quiet, wobbly portrait of a ca",
+  "mid_draw_vision_check": "Yes\u2014the head and ears are drawn cleanly, with the two pointed ear shapes sitting neatly at the top of the body (the left ear angled down toward the face, the right ear rising as a sharp point) and the head outline closing smoothly into the body without gaps. The eyes and nose should be placed in the small gap between the two ear shapes, roughly at the upper\u2011middle of the head, just below the ear tips and",
+  "physical_head_alignment": {
+    "shift_uv": [
+      -0.52,
+      0.62
+    ],
+    "face_scale": 1.136
+  },
+  "params": {
+    "head_tilt": 0.1,
+    "ear_height": 1.05,
+    "ear_spread": 1.0,
+    "cheek_fullness": 1.05,
+    "back_arch": 1.15,
+    "tail_curl": 1.2,
+    "tail_height": 1.2,
+    "eye_slant": 1.15,
+    "eye_scale": 1.15,
+    "whisker_sweep": 1.2,
+    "ink_boldness": 1.2,
+    "ground_stroke": 1.0
+  },
+  "total_seconds": 213.0,
+  "total_commands": 268,
+  "stage1": {
+    "seconds": 123.8,
+    "frames_per_s": 977,
+    "worst_lag_ms": 150.0,
+    "resting_duty_pct": 44.29,
+    "resting_rate_hz": 11.27,
+    "commands": 151,
+    "stroke_results": [
+      {
+        "stroke": "crown_and_ears",
+        "category": "body",
+        "seconds": 4.82,
+        "commands": 18,
+        "points": 119,
+        "mean_err_px": 6.6,
+        "max_err_px": 11.6
+      },
+      {
+        "stroke": "left_ear_outer_cheek",
+        "category": "body",
+        "seconds": 6.36,
+        "commands": 13,
+        "points": 157,
+        "mean_err_px": 7.6,
+        "max_err_px": 20.3
+      },
+      {
+        "stroke": "right_ear_and_back",
+        "category": "body",
+        "seconds": 10.46,
+        "commands": 20,
+        "points": 258,
+        "mean_err_px": 4.6,
+        "max_err_px": 13.0
+      },
+      {
+        "stroke": "chest_and_paw",
+        "category": "body",
+        "seconds": 7.55,
+        "commands": 27,
+        "points": 164,
+        "mean_err_px": 9.2,
+        "max_err_px": 25.0
+      },
+      {
+        "stroke": "inner_leg",
+        "category": "body",
+        "seconds": 4.66,
+        "commands": 9,
+        "points": 115,
+        "mean_err_px": 7.0,
+        "max_err_px": 13.1
+      },
+      {
+        "stroke": "haunch_fold",
+        "category": "body",
+        "seconds": 2.92,
+        "commands": 11,
+        "points": 72,
+        "mean_err_px": 10.5,
+        "max_err_px": 22.8
+      },
+      {
+        "stroke": "flowing_tail",
+        "category": "body",
+        "seconds": 11.22,
+        "commands": 24,
+        "points": 277,
+        "mean_err_px": 8.8,
+        "max_err_px": 20.9
+      },
+      {
+        "stroke": "left_ear_fold",
+        "category": "body",
+        "seconds": 1.91,
+        "commands": 12,
+        "points": 47,
+        "mean_err_px": 13.0,
+        "max_err_px": 19.4
+      },
+      {
+        "stroke": "right_ear_fold",
+        "category": "body",
+        "seconds": 1.42,
+        "commands": 8,
+        "points": 35,
+        "mean_err_px": 5.8,
+        "max_err_px": 8.1
+      },
+      {
+        "stroke": "ground_wash",
+        "category": "body",
+        "seconds": 11.02,
+        "commands": 9,
+        "points": 272,
+        "mean_err_px": 2.6,
+        "max_err_px": 7.4
+      }
+    ]
+  },
+  "stage2": {
+    "seconds": 89.3,
+    "frames_per_s": 984,
+    "worst_lag_ms": 16.0,
+    "resting_duty_pct": 43.92,
+    "resting_rate_hz": 11.27,
+    "commands": 117,
+    "stroke_results": [
+      {
+        "stroke": "left_eye",
+        "category": "detail",
+        "seconds": 3.09,
+        "commands": 17,
+        "points": 76,
+        "mean_err_px": 16.5,
+        "max_err_px": 25.6
+      },
+      {
+        "stroke": "left_pupil",
+        "category": "detail",
+        "seconds": 1.01,
+        "commands": 6,
+        "points": 25,
+        "mean_err_px": 6.8,
+        "max_err_px": 8.8
+      },
+      {
+        "stroke": "right_eye",
+        "category": "detail",
+        "seconds": 2.15,
+        "commands": 9,
+        "points": 53,
+        "mean_err_px": 9.2,
+        "max_err_px": 17.2
+      },
+      {
+        "stroke": "right_pupil",
+        "category": "detail",
+        "seconds": 1.01,
+        "commands": 4,
+        "points": 25,
+        "mean_err_px": 2.6,
+        "max_err_px": 4.3
+      },
+      {
+        "stroke": "nose",
+        "category": "detail",
+        "seconds": 0.69,
+        "commands": 4,
+        "points": 17,
+        "mean_err_px": 6.7,
+        "max_err_px": 11.0
+      },
+      {
+        "stroke": "mouth",
+        "category": "detail",
+        "seconds": 2.43,
+        "commands": 12,
+        "points": 60,
+        "mean_err_px": 8.9,
+        "max_err_px": 15.2
+      },
+      {
+        "stroke": "whisker_l1",
+        "category": "detail",
+        "seconds": 3.53,
+        "commands": 10,
+        "points": 87,
+        "mean_err_px": 9.7,
+        "max_err_px": 15.2
+      },
+      {
+        "stroke": "whisker_l2",
+        "category": "detail",
+        "seconds": 3.24,
+        "commands": 8,
+        "points": 80,
+        "mean_err_px": 7.4,
+        "max_err_px": 10.5
+      },
+      {
+        "stroke": "whisker_l3",
+        "category": "detail",
+        "seconds": 2.92,
+        "commands": 9,
+        "points": 72,
+        "mean_err_px": 11.3,
+        "max_err_px": 18.1
+      },
+      {
+        "stroke": "whisker_r1",
+        "category": "detail",
+        "seconds": 4.5,
+        "commands": 14,
+        "points": 111,
+        "mean_err_px": 11.1,
+        "max_err_px": 15.5
+      },
+      {
+        "stroke": "whisker_r2",
+        "category": "detail",
+        "seconds": 4.38,
+        "commands": 12,
+        "points": 108,
+        "mean_err_px": 6.1,
+        "max_err_px": 13.9
+      },
+      {
+        "stroke": "whisker_r3",
+        "category": "detail",
+        "seconds": 3.52,
+        "commands": 12,
+        "points": 87,
+        "mean_err_px": 4.4,
+        "max_err_px": 12.1
+      }
+    ]
+  },
+  "adapted_fast_weights": {
+    "knots": [
+      -2.0,
+      0.0,
+      2.0
+    ],
+    "updates": 132,
+    "weights": {
+      "0_-1": [
+        1.2077,
+        1.0957,
+        1.0761
+      ],
+      "0_1": [
+        1.0258,
+        0.807,
+        0.7862
+      ],
+      "1_-1": [
+        1.0581,
+        1.284,
+        1.1686
+      ],
+      "1_1": [
+        1.1357,
+        1.0293,
+        1.02
+      ]
+    }
+  },
+  "images": {
+    "final": "cat_real_board_final.png",
+    "diagnostic": "cat_real_board_diagnostic.png",
+    "stage1": "real_stage1.png"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "args": {
+    "iters": 1000,
+    "batch": 32,
+    "lr": 0.01,
+    "seed": 61,
+    "wiring": 0,
+    "holdout": "",
+    "init": "runs/m5_led_sim.npz",
+    "out": "runs/m5_led_band_a.npz",
+    "designed": false,
+    "learner": "backprop",
+    "ramp_start": 100,
+    "ramp_len": 250,
+    "slope_weight": 1.0,
+    "hold_weight": 1.0,
+    "margin": 0.05,
+    "band": "0.5,0.25",
+    "load": "sim-led"
+  },
+  "seconds": 520.9,
+  "final": {
+    "loss": 4.735399059365592,
+    "direction": 0.12087912087912088,
+    "independence": 0.9479166666666666,
+    "hold_drift": 0.00316048285477466,
+    "grad_norm": 1.6129728170388509
+  }
+}

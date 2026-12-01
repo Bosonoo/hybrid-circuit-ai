@@ -1,0 +1,27 @@
+{
+  "args": {
+    "iters": 600,
+    "batch": 32,
+    "lr": 0.03,
+    "seed": 0,
+    "wiring": 0,
+    "holdout": "",
+    "init": "",
+    "out": "runs/m3_eprop_random.npz",
+    "designed": true,
+    "learner": "eprop-random",
+    "ramp_start": 150,
+    "ramp_len": 300,
+    "slope_weight": 0.2,
+    "hold_weight": 0.5,
+    "margin": 0.05
+  },
+  "seconds": 392.2,
+  "final": {
+    "loss": 7.327746034391399,
+    "direction": 0.0,
+    "independence": 0.6979166666666667,
+    "hold_drift": 0.012204722554469602,
+    "grad_norm": 39.25614371740101
+  }
+}

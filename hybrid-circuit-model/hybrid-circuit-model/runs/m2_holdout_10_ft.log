@@ -1,0 +1,35 @@
+wiring 0: 16 nodes, 79 links (57 learned, 20 gated, 2 fixed); commands trained: 00, 01, 11
+iter     1  loss    0.176  direction 0.726  independence 0.958  hold drift 0.0028  |g| 0.13       0s
+iter    25  loss    1.034  direction 0.701  independence 0.976  hold drift 0.0031  |g| 4.83      10s
+iter    50  loss    1.023  direction 0.625  independence 0.975  hold drift 0.0029  |g| 5.33      19s
+iter    75  loss    0.939  direction 0.627  independence 0.974  hold drift 0.0029  |g| 4.67      28s
+iter   100  loss    0.969  direction 0.589  independence 0.973  hold drift 0.0030  |g| 4.49      38s
+iter   125  loss    0.845  direction 0.577  independence 0.975  hold drift 0.0028  |g| 7.81      47s
+iter   150  loss    0.881  direction 0.530  independence 0.979  hold drift 0.0028  |g| 3.82      57s
+iter   175  loss    0.805  direction 0.564  independence 0.975  hold drift 0.0029  |g| 3.89      66s
+iter   200  loss    0.854  direction 0.524  independence 0.977  hold drift 0.0029  |g| 4.65      76s
+iter   225  loss    0.759  direction 0.576  independence 0.980  hold drift 0.0029  |g| 5.35      85s
+iter   250  loss    0.732  direction 0.574  independence 0.976  hold drift 0.0029  |g| 3.63      94s
+iter   275  loss    0.714  direction 0.587  independence 0.981  hold drift 0.0029  |g| 4.16     104s
+iter   300  loss    0.762  direction 0.588  independence 0.980  hold drift 0.0029  |g| 4.21     114s
+iter   325  loss    0.690  direction 0.563  independence 0.981  hold drift 0.0028  |g| 3.68     123s
+iter   350  loss    0.667  direction 0.602  independence 0.977  hold drift 0.0029  |g| 4.81     132s
+iter   375  loss    0.722  direction 0.589  independence 0.977  hold drift 0.0029  |g| 4.36     142s
+iter   400  loss    0.749  direction 0.587  independence 0.973  hold drift 0.0029  |g| 4.12     151s
+iter   425  loss    0.740  direction 0.571  independence 0.978  hold drift 0.0030  |g| 5.55     160s
+iter   450  loss    0.722  direction 0.584  independence 0.976  hold drift 0.0029  |g| 4.37     170s
+iter   475  loss    0.690  direction 0.570  independence 0.976  hold drift 0.0029  |g| 4.44     179s
+iter   500  loss    0.673  direction 0.596  independence 0.978  hold drift 0.0030  |g| 4.43     188s
+iter   525  loss    0.682  direction 0.591  independence 0.977  hold drift 0.0029  |g| 3.62     198s
+iter   550  loss    0.725  direction 0.601  independence 0.977  hold drift 0.0030  |g| 3.33     207s
+iter   575  loss    0.687  direction 0.576  independence 0.981  hold drift 0.0029  |g| 3.46     216s
+iter   600  loss    0.676  direction 0.604  independence 0.974  hold drift 0.0028  |g| 3.26     226s
+iter   625  loss    0.600  direction 0.595  independence 0.980  hold drift 0.0029  |g| 3.26     236s
+iter   650  loss    0.638  direction 0.609  independence 0.970  hold drift 0.0028  |g| 2.90     246s
+iter   675  loss    0.664  direction 0.585  independence 0.973  hold drift 0.0030  |g| 3.22     256s
+iter   700  loss    0.700  direction 0.568  independence 0.970  hold drift 0.0029  |g| 2.86     265s
+iter   725  loss    0.654  direction 0.584  independence 0.975  hold drift 0.0030  |g| 2.98     275s
+iter   750  loss    0.663  direction 0.616  independence 0.975  hold drift 0.0029  |g| 3.65     285s
+iter   775  loss    0.649  direction 0.594  independence 0.978  hold drift 0.0029  |g| 2.58     294s
+iter   800  loss    0.700  direction 0.584  independence 0.971  hold drift 0.0029  |g| 3.48     303s
+saved runs/m2_holdout_10_ft.npz after 303.0s

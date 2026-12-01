@@ -1,0 +1,22 @@
+{
+  "run": "runs/m5_led_sim.npz",
+  "where": "simulated board, led load",
+  "trained_with": "sim-led",
+  "commands": 36,
+  "tie_direction": 0.9722222222222222,
+  "tie_independence": 1.0,
+  "tie_median_move_pct": 4.952033660394993,
+  "tie_p95_other_pct": 0.5171613216734632,
+  "model_direction": 0.9722222222222222,
+  "model_independence": 1.0,
+  "max_gap_tie_vs_model_pct_of_range": 0.008087009004213257,
+  "hold_drift_per_10s_pct": {
+    "max": 1.4302771594389754,
+    "median": 0.44137506684892724
+  },
+  "line_current_range_mA": [
+    -0.0022495409558320745,
+    0.9014853864594574
+  ],
+  "seconds": 56.1
+}

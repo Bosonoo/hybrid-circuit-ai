@@ -1,0 +1,23 @@
+{
+  "args": {
+    "iters": 1500,
+    "batch": 32,
+    "lr": 0.03,
+    "seed": 0,
+    "wiring": 0,
+    "holdout": "10",
+    "init": "",
+    "out": "runs/m2_holdout_10.npz",
+    "designed": true,
+    "ramp_start": 150,
+    "ramp_len": 300
+  },
+  "seconds": 542.2,
+  "final": {
+    "loss": 0.2614674428501092,
+    "direction": 0.65625,
+    "independence": 0.96875,
+    "hold_drift": 0.003142500804824052,
+    "grad_norm": 0.5635258959954883
+  }
+}

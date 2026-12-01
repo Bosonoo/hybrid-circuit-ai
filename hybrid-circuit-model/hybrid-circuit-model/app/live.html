@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Drawing test: the board draws</title>
+<style>
+  :root { --ink: #191919; --quiet: #666; --line: #d9d9d9; --path: #1f6feb; --move: #c9d7ee; --target: #9a9a9a; --good: #1a7f37; --bad: #b42318; }
+  body { margin: 0; font: 15px system-ui, sans-serif; color: var(--ink); background: #fafafa; }
+  header { padding: 10px 16px; border-bottom: 1px solid var(--line); background: #fff; }
+  h1 { font-size: 17px; margin: 0 0 4px; font-weight: 600; }
+  #status { color: var(--quiet); font-variant-numeric: tabular-nums; }
+  #scores { margin-top: 4px; }
+  .pass { color: var(--good); font-weight: 600; }
+  .fail { color: var(--bad); font-weight: 600; }
+  canvas { display: block; width: 100vw; height: calc(100vh - 92px); background: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Drawing test: the circuit steers this cursor through the board's real lines</h1>
+  <div id="status">Waiting for the board...</div>
+  <div id="scores"></div>
+</header>
+<canvas id="c"></canvas>
+<script>
+// Polls the drawing test (hil/draw.py) for new cursor points and draws them.
+// Line 1's pulse width moves the cursor left/right, line 2's rate up/down.
+const canvas = document.getElementById("c");
+const ctx = canvas.getContext("2d");
+const statusEl = document.getElementById("status");
+const scoresEl = document.getElementById("scores");
+let pts = [], targets = [], cursor = null, fails = 0, done = false, drawingId = null;
+
+function resize() {
+  canvas.width = canvas.clientWidth * devicePixelRatio;
+  canvas.height = canvas.clientHeight * devicePixelRatio;
+  draw();
+}
+window.addEventListener("resize", resize);
+
+function bounds() {
+  let xs = [], ys = [];
+  for (const t of targets) for (const [x, y] of t.path) { xs.push(x); ys.push(y); }
+  for (const [x, y] of pts) { xs.push(x); ys.push(y); }
+  if (cursor) { xs.push(cursor[0]); ys.push(cursor[1]); }
+  if (!xs.length) return [-200, -200, 200, 200];
+  const pad = 40;
+  return [Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) + pad, Math.max(...ys) + pad];
+}
+
+function draw() {
+  const W = canvas.clientWidth, H = canvas.clientHeight;
+  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  const [x0, y0, x1, y1] = bounds();
+  const s = Math.min(W / (x1 - x0), H / (y1 - y0));
+  const ox = (W - s * (x1 - x0)) / 2, oy = (H - s * (y1 - y0)) / 2;
+  const X = x => ox + s * (x - x0), Y = y => H - (oy + s * (y - y0));   // y up
+  ctx.lineCap = "round"; ctx.lineJoin = "round";
+  ctx.setLineDash([6, 6]); ctx.strokeStyle = getComputedStyle(document.body).getPropertyValue("--target"); ctx.lineWidth = 1.5;
+  for (const t of targets) {
+    ctx.beginPath();
+    t.path.forEach(([x, y], i) => i ? ctx.lineTo(X(x), Y(y)) : ctx.moveTo(X(x), Y(y)));
+    ctx.stroke();
+  }
+  ctx.setLineDash([]);
+  for (let i = 1; i < pts.length; i++) {
+    const [ax, ay] = pts[i - 1], [bx, by, down] = pts[i];
+    ctx.strokeStyle = down ? "#1f6feb" : "#c9d7ee"; ctx.lineWidth = down ? 2.5 : 1.5;
+    ctx.beginPath(); ctx.moveTo(X(ax), Y(ay)); ctx.lineTo(X(bx), Y(by)); ctx.stroke();
+  }
+  if (cursor) {
+    ctx.fillStyle = "#191919";
+    ctx.beginPath(); ctx.arc(X(cursor[0]), Y(cursor[1]), 5, 0, 2 * Math.PI); ctx.fill();
+  }
+}
+
+function fmt(v, unit) { return v === null || v === undefined ? "-" : `${v}${unit}`; }
+
+async function tick() {
+  if (done) return;
+  try {
+    const r = await fetch(`/state?since=${pts.length}`, { cache: "no-store" });
+    const st = await r.json();
+    fails = 0;
+    if (st.drawing !== undefined && st.drawing !== drawingId) {   // the board server started a new drawing
+      const first = drawingId === null;
+      drawingId = st.drawing;
+      if (!first) { pts = []; return; }                            // fetch it from the start next time
+    }
+    pts = pts.concat(st.points);
+    targets = st.targets || [];
+    cursor = st.cursor || cursor;
+    const rest = st.rest ? ` (rest ${st.rest[0]}%)` : "";
+    const rest2 = st.rest ? ` (rest ${st.rest[1]} Hz)` : "";
+    statusEl.textContent = `${st.problem ? "Problem: " + st.problem : st.phase} · ${fmt(st.t, " s")} · line 1 duty ${fmt(st.duty, "%")}${rest}` +
+      ` · line 2 rate ${fmt(st.rate, " Hz")}${rest2} · steps from rest ${st.steps ? st.steps.join(", ") : "-"} · last command ${st.last || "-"}`;
+    scoresEl.innerHTML = (st.scores || []).map(sc => {
+      const ok = sc.passed ? '<span class="pass">PASS</span>' : '<span class="fail">FAIL</span>';
+      const d = sc.shape === "circle"
+        ? `closure gap ${sc.closure_gap_pct?.toFixed(1)}%, radius spread ${sc.radius_spread_pct?.toFixed(1)}%`
+        : (sc.corner_angles ? `corners ${sc.corner_angles.join("°, ")}°, side ratio ${sc.side_ratio}` : `${sc.corners_found} corners found`);
+      return `${sc.shape}: ${ok} ${d} (${sc.seconds} s, ${sc.commands} commands)`;
+    }).join(" &nbsp;·&nbsp; ");
+    if (st.finished) { done = true; statusEl.textContent = "Finished. " + statusEl.textContent; }
+    draw();
+  } catch (e) {
+    if (++fails > 40) { done = true; statusEl.textContent = "Finished (the drawing program has closed)."; }
+  }
+}
+setInterval(tick, 50);
+resize();
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "seed": 0,
+      "before": [
+        0.337,
+        0.377,
+        0.286
+      ],
+      "after": [
+        0.5982,
+        0.3007,
+        0.1012
+      ],
+      "max_error_pts": 0.183,
+      "steps": 37,
+      "passed": true
+    },
+    {
+      "seed": 1,
+      "before": [
+        0.357,
+        0.366,
+        0.277
+      ],
+      "after": [
+        0.5987,
+        0.2993,
+        0.102
+      ],
+      "max_error_pts": 0.2,
+      "steps": 191,
+      "passed": true
+    },
+    {
+      "seed": 2,
+      "before": [
+        0.347,
+        0.349,
+        0.304
+      ],
+      "after": [
+        0.5987,
+        0.2993,
+        0.102
+      ],
+      "max_error_pts": 0.198,
+      "steps": 216,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,76 @@
+{
+  "run": "runs/w1_designed.npz",
+  "random": {
+    "n": 181,
+    "line1": {
+      "n": 90,
+      "direction": 0.4777777777777778,
+      "right_way": 0.7555555555555555,
+      "median_move_pct": 1.1023535245811515
+    },
+    "line2": {
+      "n": 91,
+      "direction": 0.6153846153846154,
+      "right_way": 0.8461538461538461,
+      "median_move_pct": 2.8299407566566175
+    },
+    "direction": 0.5469613259668509,
+    "independence": 1.0,
+    "other_p95_pct": 0.48299415557607334,
+    "peak_within_0.01": 0.9337016574585635,
+    "waves_present": 1.0
+  },
+  "repeats_reversals": {
+    "n": 94,
+    "line1": {
+      "n": 48,
+      "direction": 0.4791666666666667,
+      "right_way": 0.875,
+      "median_move_pct": 1.7501835011397415
+    },
+    "line2": {
+      "n": 46,
+      "direction": 0.782608695652174,
+      "right_way": 0.9565217391304348,
+      "median_move_pct": 2.994875984577268
+    },
+    "direction": 0.6276595744680851,
+    "independence": 1.0,
+    "other_p95_pct": 0.47723875762747314,
+    "peak_within_0.01": 0.8723404255319149,
+    "waves_present": 1.0
+  },
+  "holding": {
+    "brightness_max_pct_per_10s": 7.7157159582310895,
+    "brightness_median": 6.616426716331355,
+    "rate_max_pct_per_10s": 7.66159370907907,
+    "rate_median": 6.49873326884318,
+    "peak_max_change": 0.09321274627919596,
+    "waves_after_10s": 1.0
+  },
+  "continuous_state": {
+    "reference": "SciPy DOP853 (adaptive, rtol 1e-9)",
+    "worst_pct_of_range": {
+      "half_step": {
+        "b": 0.4381455986754504,
+        "f": 0.3110921003709931,
+        "duty": 1.88888888888889
+      },
+      "reference": {
+        "b": 0.5967188108368173,
+        "f": 0.416110219410394,
+        "duty": 2.2222222222222254
+      }
+    }
+  },
+  "seconds": 40.6,
+  "checks": {
+    "Direction >= 99% (each line moves the right way by >= 2% of its range)": false,
+    "Independence: other line within 1% of its range, >= 95% of commands": true,
+    "Line 1 peak voltage within 0.01 per command, >= 95%": false,
+    "Waves present in every window": true,
+    "Holding drift <= 1% of range per 10 s (brightness and rate)": false,
+    "Repeats and reversals >= 97%": false,
+    "Continuous state: halving the step or using the reference solver changes features by <= 1% of range": true
+  }
+}

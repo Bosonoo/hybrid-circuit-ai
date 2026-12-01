@@ -220,9 +220,10 @@ class Memory:
             tgt = tok.encode(f"{ans}.<|im_end|>", add_special_tokens=False)
             x = torch.tensor([ids + tgt], device=self.lm.device)
             self.door.read = self.mem.read(s1_state)[None]
-            logits = self.lm.model(input_ids=x, attention_mask=torch.ones_like(x)).logits
+            k = len(tgt) + 1
+            logits = self.lm.model(input_ids=x, attention_mask=torch.ones_like(x), logits_to_keep=k).logits
             a = len(ids)
-            losses.append(F.cross_entropy(logits[0, a - 1:a - 1 + len(tgt)].float(), x[0, a:a + len(tgt)]))
+            losses.append(F.cross_entropy(logits[0, :len(tgt)].float(), x[0, a:a + len(tgt)]))
         return torch.stack(losses).mean()
 
     @torch.no_grad()

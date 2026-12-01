@@ -1,0 +1,3407 @@
+{
+  "date": "2026-11-27 08:18:13",
+  "deterministic": false,
+  "limit": 0,
+  "items": 208,
+  "kinds": {
+    "step2": 8,
+    "text": 110,
+    "tools": 20,
+    "voice": 40,
+    "image": 30
+  },
+  "env": {
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER"
+  },
+  "stock_repeatable": {
+    "logits": 208,
+    "tokens": 208,
+    "codes": 208,
+    "of": 208
+  },
+  "identity": {
+    "logits": 208,
+    "tokens": 208,
+    "codes": 208,
+    "of": 208,
+    "by_kind": {
+      "step2": {
+        "n": 8,
+        "logits_identical": 8,
+        "tokens_identical": 8
+      },
+      "text": {
+        "n": 110,
+        "logits_identical": 110,
+        "tokens_identical": 110
+      },
+      "tools": {
+        "n": 20,
+        "logits_identical": 20,
+        "tokens_identical": 20
+      },
+      "voice": {
+        "n": 40,
+        "logits_identical": 40,
+        "tokens_identical": 40
+      },
+      "image": {
+        "n": 30,
+        "logits_identical": 30,
+        "tokens_identical": 30
+      }
+    }
+  },
+  "parts_switched_off": {
+    "branch_calls": 4629,
+    "motor_calls": 4629,
+    "motor_max_abs_output": 0.0,
+    "body_ids_seen": 0,
+    "file": "parts/step2_zero_parts.safetensors"
+  },
+  "controls": {
+    "branch_gate_0_01_changed_logits": "5/5",
+    "motor_head_opened_max_abs_output": 0.304688,
+    "body_token_inserted_seen": 2,
+    "body_token_changed_logits": true
+  },
+  "base_weights": {
+    "hash_before": "74f2555f9e6b40f64fa9fc18",
+    "hash_after": "74f2555f9e6b40f64fa9fc18",
+    "unchanged": true,
+    "file_unchanged": true
+  },
+  "rows": [
+    {
+      "id": "step2_000",
+      "kind": "step2",
+      "tokens_in": 28,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Golden Gate Bridge is a famous bridge in San Francisco."
+    },
+    {
+      "id": "step2_001",
+      "kind": "step2",
+      "tokens_in": 58,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Golden Gate Bridge opened in 1937."
+    },
+    {
+      "id": "step2_002",
+      "kind": "step2",
+      "tokens_in": 64,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The quick brown fox jumps over the lazy dog."
+    },
+    {
+      "id": "step2_003",
+      "kind": "step2",
+      "tokens_in": 70,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Draw a circle on the board, then draw a square next to it."
+    },
+    {
+      "id": "step2_004",
+      "kind": "step2",
+      "tokens_in": 43,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The capital city of Australia is Canberra."
+    },
+    {
+      "id": "step2_005",
+      "kind": "step2",
+      "tokens_in": 55,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The capital of Australia is Canberra. Would you like to know more about the city?"
+    },
+    {
+      "id": "step2_006",
+      "kind": "step2",
+      "tokens_in": 36,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": ""
+    },
+    {
+      "id": "step2_007",
+      "kind": "step2",
+      "tokens_in": 494,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n<parameter=size>\nmedium\n</parameter>\n</function>"
+    },
+    {
+      "id": "text_000",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Photosynthesis is the process by which green plants, algae, and some bacteria use sunlight, carbon dioxide, and water"
+    },
+    {
+      "id": "text_001",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical ener"
+    },
+    {
+      "id": "text_002",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about photosynthesis is that it occurs **only in plants**. In reality, plants are just one of sev"
+    },
+    {
+      "id": "text_003",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Sunlight streams through green leaves,\nTurning water and air to food.\nChlorophyll catches the light,\nMaking sugar"
+    },
+    {
+      "id": "text_004",
+      "kind": "text",
+      "tokens_in": 16,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored"
+    },
+    {
+      "id": "text_005",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The water cycle is the continuous movement of water through evaporation, condensation, precipitation, and collection, re"
+    },
+    {
+      "id": "text_006",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. The water cycle, also known as the hydrologic cycle, describes the continuous movement of water on, above"
+    },
+    {
+      "id": "text_007",
+      "kind": "text",
+      "tokens_in": 22,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about the water cycle is that **water is created or destroyed during the cycle**. In reality, wat"
+    },
+    {
+      "id": "text_008",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Rain falls from clouds, a gentle sigh,\nIt kisses the earth, a thirsty sigh.\nIt soaks"
+    },
+    {
+      "id": "text_009",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The water cycle is the continuous movement of water on, above, and below the surface of the Earth. It matters for"
+    },
+    {
+      "id": "text_010",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A black hole is a region of spacetime where gravity is so intense that nothing, not even light, can escape."
+    },
+    {
+      "id": "text_011",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. A black hole is a region of space where gravity is so strong that nothing, not even light, can escape"
+    },
+    {
+      "id": "text_012",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about black holes is that they are **sinks that swallow everything, including light and informati"
+    },
+    {
+      "id": "text_013",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "In the heart of the void, a darkness deep,\nA hole without a rim, a cosmic dream.\nIt swall"
+    },
+    {
+      "id": "text_014",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Black holes matter for several fundamental reasons, spanning physics, cosmology, and our understanding of the universe. "
+    },
+    {
+      "id": "text_015",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The French Revolution was a sweeping social and political upheaval in 1789 that toppled the absolute monarchy, abolished"
+    },
+    {
+      "id": "text_016",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. The French Revolution began in 1789 with the storming of the Bastille, a symbol of royal tyran"
+    },
+    {
+      "id": "text_017",
+      "kind": "text",
+      "tokens_in": 22,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "One of the most common misconceptions about the French Revolution is that it was a **peaceful, democratic revolution** t"
+    },
+    {
+      "id": "text_018",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "**The French Revolution**\n\nIn 1789 the old order fell,\nA cry rose from Parisian streets,\nThe Bast"
+    },
+    {
+      "id": "text_019",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The French Revolution (1789\u20131799) is often considered a pivotal moment in human history because it fundamentally altered"
+    },
+    {
+      "id": "text_020",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A transistor is a semiconductor device that amplifies or switches electronic signals by controlling the flow of current "
+    },
+    {
+      "id": "text_021",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. A transistor works by using an electric current to control a larger current, allowing it to amplify or switch electro"
+    },
+    {
+      "id": "text_022",
+      "kind": "text",
+      "tokens_in": 23,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about how a transistor works is that it is a **switch** that simply turns on or off when"
+    },
+    {
+      "id": "text_023",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A tiny switch in silicon's heart,\nA tiny switch in silicon's heart,\nA tiny switch in silicon's heart,"
+    },
+    {
+      "id": "text_024",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The way a transistor works is the fundamental \"engine\" of modern electronics. It matters for several critical reasons:\n\n"
+    },
+    {
+      "id": "text_025",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Compound interest is interest calculated on the initial principal plus any accumulated interest from previous periods."
+    },
+    {
+      "id": "text_026",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Compound interest is calculated on the initial principal plus any accumulated interest from previous periods, causing"
+    },
+    {
+      "id": "text_027",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about compound interest is that it is the same as simple interest.  \n\n- **Simple interest** is"
+    },
+    {
+      "id": "text_028",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A seed of money grows,  \nA little each month it flows.  \nThe interest builds on what's there,"
+    },
+    {
+      "id": "text_029",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Compound interest matters because it allows your money to grow faster over time than if you only earned interest on your"
+    },
+    {
+      "id": "text_030",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The immune system is the body's defense network that recognizes and neutralizes foreign invaders such as bacteria, virus"
+    },
+    {
+      "id": "text_031",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. The immune system consists of two main components: the **innate immune system**, which provides immediate, non-specif"
+    },
+    {
+      "id": "text_032",
+      "kind": "text",
+      "tokens_in": 22,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "One of the most common misconceptions about the immune system is that it is **always active and fighting off every threa"
+    },
+    {
+      "id": "text_033",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "In the hidden halls of the body's core,\nDefenders stand, vigilant and true.\nThey scan the shadows,"
+    },
+    {
+      "id": "text_034",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The immune system is the body's defense system, and it matters for several fundamental reasons:\n\n1. **Protection against"
+    },
+    {
+      "id": "text_035",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Plate tectonics is the theory that the Earth's outer shell is divided into large, rigid plates that drift slowly over"
+    },
+    {
+      "id": "text_036",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Plate tectonics describes the continuous movement of Earth's lithospheric plates, which interact at their boundaries "
+    },
+    {
+      "id": "text_037",
+      "kind": "text",
+      "tokens_in": 22,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about plate tectonics is that **plates move independently of each other**\u2014that each plate moves"
+    },
+    {
+      "id": "text_038",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Deep beneath the crust, where heat ignites,\nPlates drift in slow, relentless flight.\nThey grind and"
+    },
+    {
+      "id": "text_039",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Plate tectonics matters because it is the fundamental engine of Earth's surface processes. It explains why the planet is"
+    },
+    {
+      "id": "text_040",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Machine learning is a branch of artificial intelligence that enables computers to learn from data and make predictions o"
+    },
+    {
+      "id": "text_041",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Machine learning algorithms learn from data to make predictions or decisions without being explicitly programmed for "
+    },
+    {
+      "id": "text_042",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "One of the most common misconceptions about machine learning is that **it can solve any problem, no matter how complex o"
+    },
+    {
+      "id": "text_043",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "In the hum of circuits and the glow of light,\nAlgorithms learn from data's light.\nPatterns emerge where"
+    },
+    {
+      "id": "text_044",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Machine learning (ML) matters because it allows computers to learn from data without being explicitly programmed for eve"
+    },
+    {
+      "id": "text_045",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Great Barrier Reef is the world's largest coral reef system, stretching about 2,300 kilometers along the northeast"
+    },
+    {
+      "id": "text_046",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. The Great Barrier Reef is the largest coral reef system in the world, extending along the northeast coast of Australi"
+    },
+    {
+      "id": "text_047",
+      "kind": "text",
+      "tokens_in": 24,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about the Great Barrier Reef is that it is a **single, continuous coral reef** that stretches"
+    },
+    {
+      "id": "text_048",
+      "kind": "text",
+      "tokens_in": 22,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Beneath the endless blue, a living sea,\nWhere coral and fish in colors play.\nA tapestry woven, bright"
+    },
+    {
+      "id": "text_049",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Great Barrier Reef is one of the most important ecosystems on Earth, and it matters for several interconnected reaso"
+    },
+    {
+      "id": "text_050",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Ohm's law states that the current flowing through a conductor is directly proportional to the voltage across it, with th"
+    },
+    {
+      "id": "text_051",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Ohm's law states that the current (I) flowing through a conductor is directly proportional to the voltage ("
+    },
+    {
+      "id": "text_052",
+      "kind": "text",
+      "tokens_in": 23,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about Ohm's law is that it states that voltage is directly proportional to current for any resist"
+    },
+    {
+      "id": "text_053",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Voltage drives the current flow,\nResistance is the silent road,\nOhm's law holds the balance,\nV"
+    },
+    {
+      "id": "text_054",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Ohm's law is the fundamental bridge between the electrical properties of a material and the flow of current through it. "
+    },
+    {
+      "id": "text_055",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The printing press, invented by Johannes Gutenberg in the 15th century, revolutionized communication by enabling mass pr"
+    },
+    {
+      "id": "text_056",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. The printing press, invented by Johannes Gutenberg in the 15th century, revolutionized the production of"
+    },
+    {
+      "id": "text_057",
+      "kind": "text",
+      "tokens_in": 22,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about the printing press is that it was invented by Johannes Gutenberg in the 15th century"
+    },
+    {
+      "id": "text_058",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A wooden frame, a steady click,\nIt turned the silent words to ink.\nEach page a spark, each line a"
+    },
+    {
+      "id": "text_059",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The printing press matters because it fundamentally changed how information is created, shared, and preserved. Before th"
+    },
+    {
+      "id": "text_060",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Vaccines are safe preparations that train your immune system to recognize and fight specific diseases, helping you preve"
+    },
+    {
+      "id": "text_061",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Vaccines train the immune system to recognize and fight specific pathogens, providing long\u2011term protection against di"
+    },
+    {
+      "id": "text_062",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A very common misconception about vaccines is that they **cause the disease they are meant to prevent**.\n\nThis is a fals"
+    },
+    {
+      "id": "text_063",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A quiet shield against the night,\nA promise whispered in the light.\nIt guards the fragile, the weak,\nAnd lets"
+    },
+    {
+      "id": "text_064",
+      "kind": "text",
+      "tokens_in": 16,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Vaccines matter because they protect individuals and communities from serious diseases before they occur. Here are the k"
+    },
+    {
+      "id": "text_065",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Moon's phases occur as the Sun illuminates different portions of its surface as it orbits Earth, creating a cycle of"
+    },
+    {
+      "id": "text_066",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. The Moon's phases occur because the angle between the Earth, Moon, and Sun changes as the Moon orbits Earth"
+    },
+    {
+      "id": "text_067",
+      "kind": "text",
+      "tokens_in": 23,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception is that the Moon\u2019s phases are caused by the Earth\u2019s shadow (a \u201cnight\u2011side\u201d"
+    },
+    {
+      "id": "text_068",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Silver threads in night's soft veil,\nA crescent whispering, then a gleam,\nThe full moon,"
+    },
+    {
+      "id": "text_069",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Moon's phases are important for several reasons, ranging from practical applications to scientific understanding:\n\n1"
+    },
+    {
+      "id": "text_070",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Recycling is the process of collecting, processing, and reusing materials to reduce waste and conserve resources."
+    },
+    {
+      "id": "text_071",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Recycling reduces the amount of waste sent to landfills and incinerators, helping to conserve natural resources and"
+    },
+    {
+      "id": "text_072",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about recycling is that **recycling is a simple, one-step process that makes waste disappear comp"
+    },
+    {
+      "id": "text_073",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Paper, glass, and steel,\nTurned to new beginnings.\nA circle, endless and bright,\nKeeping the earth"
+    },
+    {
+      "id": "text_074",
+      "kind": "text",
+      "tokens_in": 16,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Recycling matters for several interconnected reasons, ranging from environmental protection to economic benefits and soc"
+    },
+    {
+      "id": "text_075",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Jazz is an improvisational musical style that emphasizes spontaneous, expressive soloing and complex harmonies."
+    },
+    {
+      "id": "text_076",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Jazz originated in the early 20th century in New Orleans, blending African rhythms, blues, and European harmonic"
+    },
+    {
+      "id": "text_077",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "One of the most common misconceptions about jazz music is that it is simply \"bad\" or \"low-quality\" music"
+    },
+    {
+      "id": "text_078",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Swinging in the midnight air,\nA saxophone sighs and breathes.\nBlue notes dance on the keys,"
+    },
+    {
+      "id": "text_079",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Jazz music matters for several profound reasons, spanning cultural, artistic, and social dimensions. Here\u2019s a breakdown "
+    },
+    {
+      "id": "text_080",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Roman Empire was a vast, long-lasting empire that dominated much of Europe, North Africa, and the Middle East from"
+    },
+    {
+      "id": "text_081",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. The Roman Empire was the largest contiguous empire in history, stretching from Britain in the west to the borders of "
+    },
+    {
+      "id": "text_082",
+      "kind": "text",
+      "tokens_in": 22,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "One of the most common misconceptions about the Roman Empire is that it was a **perfect, stable, and unbroken"
+    },
+    {
+      "id": "text_083",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Across the marble streets, where the sun doth rise,\nThe empire spreads its iron hand.\nCaesar's leg"
+    },
+    {
+      "id": "text_084",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Roman Empire is often considered one of the most significant civilizations in human history. Its importance stems fr"
+    },
+    {
+      "id": "text_085",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Electric cars are vehicles that run on electricity stored in batteries rather than gasoline or diesel."
+    },
+    {
+      "id": "text_086",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Electric cars produce zero tailpipe emissions, which helps reduce air pollution and greenhouse gas emissions compared"
+    },
+    {
+      "id": "text_087",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about electric cars is that they are **instantly available** or **always in stock** at"
+    },
+    {
+      "id": "text_088",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Silver ribbons glide through the night,\nA quiet pulse in the electric light.\nNo roar, no smoke"
+    },
+    {
+      "id": "text_089",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Electric cars matter for several interconnected reasons, ranging from environmental impact to economic and technological"
+    },
+    {
+      "id": "text_090",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Honeybees are social insects that live in colonies, gather nectar and pollen to produce honey, and pollinate plants"
+    },
+    {
+      "id": "text_091",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. Honeybees are essential pollinators, responsible for pollinating over 75% of the world's flowering crops"
+    },
+    {
+      "id": "text_092",
+      "kind": "text",
+      "tokens_in": 22,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A common misconception about honeybees is that they are **all the same species**. In reality, there are several"
+    },
+    {
+      "id": "text_093",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Small and bright, they dance in the sun,\nCarrying nectar, sweet and thin.\nThey hum a song of golden"
+    },
+    {
+      "id": "text_094",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Honeybees are often called the \"engineers of the garden\" because they play a vital role in the health"
+    },
+    {
+      "id": "text_095",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The internet is a global network of interconnected computers that allows people to share information, communicate, and a"
+    },
+    {
+      "id": "text_096",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "1. The internet was originally developed in the 1960s as a military project called ARPANET, designed"
+    },
+    {
+      "id": "text_097",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A very common misconception about the internet is that it is a **universal, free, and equal access network for"
+    },
+    {
+      "id": "text_098",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Glass threads of light,\nWeaving strangers into one,\nA vast, humming river,\nWhere every voice is heard."
+    },
+    {
+      "id": "text_099",
+      "kind": "text",
+      "tokens_in": 17,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The internet matters because it acts as the backbone of modern civilization. It connects people, information, and servic"
+    },
+    {
+      "id": "text_100",
+      "kind": "text",
+      "tokens_in": 21,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "La capitale de l'Australie est **Canberra**."
+    },
+    {
+      "id": "text_101",
+      "kind": "text",
+      "tokens_in": 23,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Ein Regenbogen ist ein nat\u00fcrliches Lichtph\u00e4nomen, das entsteht, wenn Sonnenlicht durch Wasserdro"
+    },
+    {
+      "id": "text_102",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Una semana tiene **7 d\u00edas**."
+    },
+    {
+      "id": "text_103",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "\u65e5\u672c\u306e\u9996\u90fd\u306f**\u6771\u4eac**\u3067\u3059\u3002"
+    },
+    {
+      "id": "text_104",
+      "kind": "text",
+      "tokens_in": 18,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Il colore del cielo dipende dalla posizione del sole nel cielo:\n\n*   **Durante il giorno:** Il cielo appare di sol"
+    },
+    {
+      "id": "text_105",
+      "kind": "text",
+      "tokens_in": 16,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "**\u0412\u043e\u0434\u0430** \u2014 \u044d\u0442\u043e \u0445\u0438\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u044d\u043b\u0435\u043c\u0435\u043d\u0442 \u0441 \u0441\u0438\u043c\u0432\u043e\u043b\u0438\u0447\u0435\u0441\u043a\u0438\u043c \u0437\u043d\u0430\u043a\u043e\u043c **H** \u0438 \u0430\u0442\u043e\u043c\u043d\u044b\u043c \u043d\u043e\u043c"
+    },
+    {
+      "id": "text_106",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Najwi\u0119kszym oceanem na \u015bwiecie jest **Pacyfik**."
+    },
+    {
+      "id": "text_107",
+      "kind": "text",
+      "tokens_in": 20,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The translation of \"good morning\" into Spanish is:\n\n**Buenos d\u00edas**"
+    },
+    {
+      "id": "text_108",
+      "kind": "text",
+      "tokens_in": 23,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The German translation for \"thank you very much\" is:\n\n**Vielen Dank**"
+    },
+    {
+      "id": "text_109",
+      "kind": "text",
+      "tokens_in": 19,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Les chats sont des animaux curieux et adorables."
+    },
+    {
+      "id": "tools_000",
+      "kind": "tools",
+      "tokens_in": 452,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n</function>\n</tool_call>"
+    },
+    {
+      "id": "tools_001",
+      "kind": "tools",
+      "tokens_in": 456,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n<parameter=size>\nmedium\n</parameter>\n</function>"
+    },
+    {
+      "id": "tools_002",
+      "kind": "tools",
+      "tokens_in": 454,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n<parameter=size>\nlarge\n</parameter>\n</function>\n"
+    },
+    {
+      "id": "tools_003",
+      "kind": "tools",
+      "tokens_in": 453,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>"
+    },
+    {
+      "id": "tools_004",
+      "kind": "tools",
+      "tokens_in": 455,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=step"
+    },
+    {
+      "id": "tools_005",
+      "kind": "tools",
+      "tokens_in": 456,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>"
+    },
+    {
+      "id": "tools_006",
+      "kind": "tools",
+      "tokens_in": 457,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=read_lines>\n</function>\n</tool_call>"
+    },
+    {
+      "id": "tools_007",
+      "kind": "tools",
+      "tokens_in": 453,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=lines_off>\n</function>\n</tool_call>"
+    },
+    {
+      "id": "tools_008",
+      "kind": "tools",
+      "tokens_in": 452,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=step"
+    },
+    {
+      "id": "tools_009",
+      "kind": "tools",
+      "tokens_in": 456,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n<parameter=size>\nsmall\n</parameter>\n</function>\n"
+    },
+    {
+      "id": "tools_010",
+      "kind": "tools",
+      "tokens_in": 457,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n<parameter=size>\nmedium\n</parameter>\n</function>"
+    },
+    {
+      "id": "tools_011",
+      "kind": "tools",
+      "tokens_in": 454,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n<parameter=size>\nmedium\n</parameter>\n</function>"
+    },
+    {
+      "id": "tools_012",
+      "kind": "tools",
+      "tokens_in": 457,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n<parameter=size>\nlarge\n</parameter>\n</function>\n"
+    },
+    {
+      "id": "tools_013",
+      "kind": "tools",
+      "tokens_in": 456,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>"
+    },
+    {
+      "id": "tools_014",
+      "kind": "tools",
+      "tokens_in": 453,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>"
+    },
+    {
+      "id": "tools_015",
+      "kind": "tools",
+      "tokens_in": 458,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=step"
+    },
+    {
+      "id": "tools_016",
+      "kind": "tools",
+      "tokens_in": 454,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=step"
+    },
+    {
+      "id": "tools_017",
+      "kind": "tools",
+      "tokens_in": 459,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=read_lines>\n</function>\n</tool_call>"
+    },
+    {
+      "id": "tools_018",
+      "kind": "tools",
+      "tokens_in": 454,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=lines_off>\n</function>\n</tool_call>"
+    },
+    {
+      "id": "tools_019",
+      "kind": "tools",
+      "tokens_in": 453,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n<parameter=size>\nsmall\n</parameter>\n</function>\n"
+    },
+    {
+      "id": "voice_000",
+      "kind": "voice",
+      "tokens_in": 51,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Fodensis is the process by which a plant produces its own seeds through the development of an embryo inside a fruit"
+    },
+    {
+      "id": "voice_001",
+      "kind": "voice",
+      "tokens_in": 49,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The water cycle is the continuous movement of water through evaporation, condensation, precipitation, and collection, re"
+    },
+    {
+      "id": "voice_002",
+      "kind": "voice",
+      "tokens_in": 49,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A black hole is a region of space where gravity is so intense that nothing, not even light, can escape its pull"
+    },
+    {
+      "id": "voice_003",
+      "kind": "voice",
+      "tokens_in": 54,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The French Revolution was a sweeping social and political upheaval in 1789 that toppled the absolute monarchy, abolished"
+    },
+    {
+      "id": "voice_004",
+      "kind": "voice",
+      "tokens_in": 55,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "A transistor works by using an electric current to control a much larger current, allowing small signals to amplify or s"
+    },
+    {
+      "id": "voice_005",
+      "kind": "voice",
+      "tokens_in": 55,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Compound interest is interest calculated on the initial principal plus any previously earned interest, causing the balan"
+    },
+    {
+      "id": "voice_006",
+      "kind": "voice",
+      "tokens_in": 55,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The immune system is the body's defense network that detects, fights, and remembers harmful invaders like bacteria and v"
+    },
+    {
+      "id": "voice_007",
+      "kind": "voice",
+      "tokens_in": 51,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Plate tectonics is the theory that Earth's lithosphere is divided into large, moving plates that interact at their bound"
+    },
+    {
+      "id": "voice_008",
+      "kind": "voice",
+      "tokens_in": 51,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Machine learning is a branch of artificial intelligence where computers learn patterns from data to make predictions or "
+    },
+    {
+      "id": "voice_009",
+      "kind": "voice",
+      "tokens_in": 57,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Great Barrier Reef is the world's largest coral reef system, stretching about 2,300 kilometers along the northeast"
+    },
+    {
+      "id": "voice_010",
+      "kind": "voice",
+      "tokens_in": 49,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Ohm's law states that the current flowing through a conductor is directly proportional to the voltage across it, express"
+    },
+    {
+      "id": "voice_011",
+      "kind": "voice",
+      "tokens_in": 49,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The printing press is a mechanical device invented by Johannes Gutenberg in the 15th century that allowed for the mass"
+    },
+    {
+      "id": "voice_012",
+      "kind": "voice",
+      "tokens_in": 47,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Vaccines are safe preparations that train your immune system to recognize and fight specific diseases before you are exp"
+    },
+    {
+      "id": "voice_013",
+      "kind": "voice",
+      "tokens_in": 51,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Moon's phases are the regular changes in its appearance caused by the relative positions of the Earth, Moon, and Sun"
+    },
+    {
+      "id": "voice_014",
+      "kind": "voice",
+      "tokens_in": 46,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Recycling is the process of collecting, processing, and reusing materials to reduce waste and conserve resources."
+    },
+    {
+      "id": "voice_015",
+      "kind": "voice",
+      "tokens_in": 51,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Jazz music is an improvisational, rhythmic and harmonic style of Western classical music that emerged in New Orleans in "
+    },
+    {
+      "id": "voice_016",
+      "kind": "voice",
+      "tokens_in": 51,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The Roman Empire was a vast, long-lasting state that began in ancient Rome and expanded across Europe, North Africa, and"
+    },
+    {
+      "id": "voice_017",
+      "kind": "voice",
+      "tokens_in": 49,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Electric cars are vehicles that run on electricity stored in batteries rather than gasoline or diesel."
+    },
+    {
+      "id": "voice_018",
+      "kind": "voice",
+      "tokens_in": 46,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Honeybees are social insects that live in colonies, gather nectar and pollen to produce honey, and pollinate plants"
+    },
+    {
+      "id": "voice_019",
+      "kind": "voice",
+      "tokens_in": 49,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The internet is a global network of interconnected computers that allows people to share information and communicate ins"
+    },
+    {
+      "id": "voice_020",
+      "kind": "voice",
+      "tokens_in": 74,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The quick brown fox jumps over the lazy dog."
+    },
+    {
+      "id": "voice_021",
+      "kind": "voice",
+      "tokens_in": 62,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Please put the kettle on before the guests arrive."
+    },
+    {
+      "id": "voice_022",
+      "kind": "voice",
+      "tokens_in": 64,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The train to the city leaves at half past seven."
+    },
+    {
+      "id": "voice_023",
+      "kind": "voice",
+      "tokens_in": 52,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Our dog likes to sleep in the sun."
+    },
+    {
+      "id": "voice_024",
+      "kind": "voice",
+      "tokens_in": 62,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Turn left at the second set of traffic lights."
+    },
+    {
+      "id": "voice_025",
+      "kind": "voice",
+      "tokens_in": 54,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The soup needs a little more salt."
+    },
+    {
+      "id": "voice_026",
+      "kind": "voice",
+      "tokens_in": 58,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "We planted three apple trees last spring."
+    },
+    {
+      "id": "voice_027",
+      "kind": "voice",
+      "tokens_in": 58,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The meeting has been moved to Thursday afternoon."
+    },
+    {
+      "id": "voice_028",
+      "kind": "voice",
+      "tokens_in": 64,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "Rain is expected across the south tonight."
+    },
+    {
+      "id": "voice_029",
+      "kind": "voice",
+      "tokens_in": 56,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "She played the piano for almost an hour."
+    },
+    {
+      "id": "voice_030",
+      "kind": "voice",
+      "tokens_in": 478,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n<parameter=size>\nmedium\n</parameter>\n</function>"
+    },
+    {
+      "id": "voice_031",
+      "kind": "voice",
+      "tokens_in": 472,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n<parameter=size>\nmedium\n</parameter>\n</function>"
+    },
+    {
+      "id": "voice_032",
+      "kind": "voice",
+      "tokens_in": 474,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n<parameter=size>\nlarge\n</parameter>\n</function>\n"
+    },
+    {
+      "id": "voice_033",
+      "kind": "voice",
+      "tokens_in": 478,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>"
+    },
+    {
+      "id": "voice_034",
+      "kind": "voice",
+      "tokens_in": 473,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>"
+    },
+    {
+      "id": "voice_035",
+      "kind": "voice",
+      "tokens_in": 492,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=step"
+    },
+    {
+      "id": "voice_036",
+      "kind": "voice",
+      "tokens_in": 472,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=step"
+    },
+    {
+      "id": "voice_037",
+      "kind": "voice",
+      "tokens_in": 488,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=read_lines>\n</function>\n</tool_call>"
+    },
+    {
+      "id": "voice_038",
+      "kind": "voice",
+      "tokens_in": 476,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=lines_off>\n</function>\n</tool_call>"
+    },
+    {
+      "id": "voice_039",
+      "kind": "voice",
+      "tokens_in": 472,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n<parameter=size>\nsmall\n</parameter>\n</function>\n"
+    },
+    {
+      "id": "image_000",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **circle**, and the colour is **red**."
+    },
+    {
+      "id": "image_001",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **circle**, and the colour is **blue**."
+    },
+    {
+      "id": "image_002",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **circle**, and the colour is **green**."
+    },
+    {
+      "id": "image_003",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **circle**, and the colour is **orange** (a warm orange / burnt-orange shade"
+    },
+    {
+      "id": "image_004",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **circle**, and the colour is **purple**."
+    },
+    {
+      "id": "image_005",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **square**, and the colour is **red**."
+    },
+    {
+      "id": "image_006",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **square**, and the colour is **blue** (a solid, medium/royal blue)."
+    },
+    {
+      "id": "image_007",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **square**, and the colour is **green**."
+    },
+    {
+      "id": "image_008",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **square**, and the colour is **orange**."
+    },
+    {
+      "id": "image_009",
+      "kind": "image",
+      "tokens_in": 86,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "The shape is a **square**, and the colour is **purple** (a vivid magenta/purple)."
+    },
+    {
+      "id": "image_010",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "CAT"
+    },
+    {
+      "id": "image_011",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "RIVER"
+    },
+    {
+      "id": "image_012",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "42"
+    },
+    {
+      "id": "image_013",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "HELLO"
+    },
+    {
+      "id": "image_014",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "BOARD"
+    },
+    {
+      "id": "image_015",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "LINE 1"
+    },
+    {
+      "id": "image_016",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "7 + 5"
+    },
+    {
+      "id": "image_017",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "BLUE"
+    },
+    {
+      "id": "image_018",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "STOP"
+    },
+    {
+      "id": "image_019",
+      "kind": "image",
+      "tokens_in": 84,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "LFM3"
+    },
+    {
+      "id": "image_020",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There is **1** dot in the image."
+    },
+    {
+      "id": "image_021",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There are **2** dots in the image."
+    },
+    {
+      "id": "image_022",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There are **3** dots in the image."
+    },
+    {
+      "id": "image_023",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There are **4** dots in the image.\n\n- Top row: 3 dots (left, middle, right)"
+    },
+    {
+      "id": "image_024",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There are **5** dots.\n\n- Top row: 3 dots\n- Bottom row: 2 dots\n-"
+    },
+    {
+      "id": "image_025",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There are **6** dots in total.\n\n- Top row: 3 dots\n- Bottom row: 3 dots"
+    },
+    {
+      "id": "image_026",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There is **1** dot in the image."
+    },
+    {
+      "id": "image_027",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There are **2** dots in the image."
+    },
+    {
+      "id": "image_028",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There are **3** dots in the image."
+    },
+    {
+      "id": "image_029",
+      "kind": "image",
+      "tokens_in": 83,
+      "stock_vs_parts": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "stock_vs_stock": {
+        "logits": true,
+        "tokens": true,
+        "codes": true
+      },
+      "answer": "There are **4** dots in the image.\n\n- Top row: 3 dots (left, middle, right)"
+    }
+  ],
+  "passed": true
+}

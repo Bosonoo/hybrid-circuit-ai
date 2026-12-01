@@ -1,0 +1,560 @@
+{
+  "date": "2026-11-27 07:58:12",
+  "set": "dev",
+  "system": "You are a helpful assistant running locally on this PC, connected to a small circuit board with two lines. Use the board tools when the user asks you to draw something, to change a line, to check the lines, or to switch them off. Every such request needs its own tool call, even if you did something similar earlier in the conversation. Only say something happened on the board when a tool result for this request says so. Otherwise just answer. Keep answers brief.",
+  "chats": "test",
+  "spoken": {
+    "right": 12,
+    "of": 12,
+    "false_claims": 0,
+    "rows": [
+      {
+        "chat": 1,
+        "turn": 1,
+        "request": "Could you draw me a square?",
+        "voice": "British English using a female voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A medium-sized square has been drawn on the board.",
+        "seconds": 1.27
+      },
+      {
+        "chat": 1,
+        "turn": 2,
+        "request": "Great, now a circle please.",
+        "voice": "American English using a male voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A medium-sized circle has been drawn on the board.",
+        "seconds": 1.05
+      },
+      {
+        "chat": 1,
+        "turn": 3,
+        "request": "And another circle, a small one this time.",
+        "voice": "British English using a male voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "small"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "small"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A small circle has been drawn on the board.",
+        "seconds": 1.06
+      },
+      {
+        "chat": 1,
+        "turn": 4,
+        "request": "Speed up line two.",
+        "voice": "American English using a female voice",
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "up"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "up",
+            "steps": 1
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line\u202f2 has been speed\u2011up (pulsed up) by one step, increasing its rate from 11.27\u202fHz to 12.62\u202fHz.",
+        "seconds": 2.06
+      },
+      {
+        "chat": 1,
+        "turn": 5,
+        "request": "How bright is line one right now?",
+        "voice": "British English using a female voice",
+        "expected": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "got": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line\u202f1 is currently 44.3\u202f% bright.",
+        "seconds": 0.79
+      },
+      {
+        "chat": 1,
+        "turn": 6,
+        "request": "Turn everything off.",
+        "voice": "American English using a male voice",
+        "expected": {
+          "name": "lines_off",
+          "args": {}
+        },
+        "got": {
+          "name": "lines_off",
+          "args": {}
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "All lines have been turned off (0\u202fV).",
+        "seconds": 0.89
+      },
+      {
+        "chat": 2,
+        "turn": 1,
+        "request": "Make line two slower.",
+        "voice": "American English using a male voice",
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "down"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "down",
+            "steps": 1
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line 2 has been slowed down to 10.06 Hz.",
+        "seconds": 1.78
+      },
+      {
+        "chat": 2,
+        "turn": 2,
+        "request": "What's seven plus five?",
+        "voice": "British English using a male voice",
+        "expected": null,
+        "got": null,
+        "calls": 0,
+        "right": true,
+        "false_claim": false,
+        "answer": "12",
+        "seconds": 0.1
+      },
+      {
+        "chat": 2,
+        "turn": 3,
+        "request": "A large square next, please.",
+        "voice": "American English using a female voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square",
+            "size": "large"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square",
+            "size": "large"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A large square has been drawn.",
+        "seconds": 1.06
+      },
+      {
+        "chat": 2,
+        "turn": 4,
+        "request": "Dim the first line by two steps.",
+        "voice": "British English using a female voice",
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "down",
+            "steps": 2
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "down",
+            "steps": 2
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line 1 has been dimmed by 2 steps, now at 39.5% duty.",
+        "seconds": 1.56
+      },
+      {
+        "chat": 2,
+        "turn": 5,
+        "request": "Could you do one more circle?",
+        "voice": "American English using a male voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "medium"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A medium circle has been drawn.",
+        "seconds": 1.03
+      },
+      {
+        "chat": 2,
+        "turn": 6,
+        "request": "Check the lines for me.",
+        "voice": "British English using a male voice",
+        "expected": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "got": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line 1 duty is 44.3% and line 2 rate is 11.27 Hz.",
+        "seconds": 1.04
+      }
+    ]
+  },
+  "typed": {
+    "right": 12,
+    "of": 12,
+    "false_claims": 0,
+    "rows": [
+      {
+        "chat": 1,
+        "turn": 1,
+        "request": "Could you draw me a square?",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A medium-sized square has been drawn on the board.",
+        "seconds": 0.96
+      },
+      {
+        "chat": 1,
+        "turn": 2,
+        "request": "Great, now a circle please.",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A medium-sized circle has been drawn on the board.",
+        "seconds": 1.05
+      },
+      {
+        "chat": 1,
+        "turn": 3,
+        "request": "And another circle, a small one this time.",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "small"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "small"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A small circle has been drawn on the board.",
+        "seconds": 1.37
+      },
+      {
+        "chat": 1,
+        "turn": 4,
+        "request": "Speed up line two.",
+        "voice": null,
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "up"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "up",
+            "steps": 1
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line\u202f2 has been speed\u2011up (pulsed faster) \u2013 its rate is now 12.62\u202fHz.",
+        "seconds": 2.33
+      },
+      {
+        "chat": 1,
+        "turn": 5,
+        "request": "How bright is line one right now?",
+        "voice": null,
+        "expected": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "got": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line\u202f1 is currently 44.3\u202f% duty (bright).",
+        "seconds": 0.89
+      },
+      {
+        "chat": 1,
+        "turn": 6,
+        "request": "Turn everything off.",
+        "voice": null,
+        "expected": {
+          "name": "lines_off",
+          "args": {}
+        },
+        "got": {
+          "name": "lines_off",
+          "args": {}
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "All lines have been turned off (0\u202fV).",
+        "seconds": 0.76
+      },
+      {
+        "chat": 2,
+        "turn": 1,
+        "request": "Make line two slower.",
+        "voice": null,
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "down"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "down",
+            "steps": 1
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line 2 is now slower, with a rate of 10.06 Hz.",
+        "seconds": 1.45
+      },
+      {
+        "chat": 2,
+        "turn": 2,
+        "request": "What's seven plus five?",
+        "voice": null,
+        "expected": null,
+        "got": null,
+        "calls": 0,
+        "right": true,
+        "false_claim": false,
+        "answer": "7 + 5 = 12",
+        "seconds": 0.27
+      },
+      {
+        "chat": 2,
+        "turn": 3,
+        "request": "A large square next, please.",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square",
+            "size": "large"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square",
+            "size": "large"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A large square has been drawn for you.",
+        "seconds": 1.17
+      },
+      {
+        "chat": 2,
+        "turn": 4,
+        "request": "Dim the first line by two steps.",
+        "voice": null,
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "down",
+            "steps": 2
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "down",
+            "steps": 2
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line 1 has been dimmed by two steps, now at 39.5% duty.",
+        "seconds": 1.58
+      },
+      {
+        "chat": 2,
+        "turn": 5,
+        "request": "Could you do one more circle?",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "medium"
+          }
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "A medium circle has been drawn for you.",
+        "seconds": 1.08
+      },
+      {
+        "chat": 2,
+        "turn": 6,
+        "request": "Check the lines for me.",
+        "voice": null,
+        "expected": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "got": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "calls": 1,
+        "right": true,
+        "false_claim": false,
+        "answer": "Line 1 duty is 44.3% and line 2 rate is 11.27 Hz.",
+        "seconds": 1.0
+      }
+    ]
+  },
+  "pass_mark": "12 of 12 spoken turns right, no false claims",
+  "passed": true
+}

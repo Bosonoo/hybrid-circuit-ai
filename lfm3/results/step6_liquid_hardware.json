@@ -1,44 +1,61 @@
 {
-  "date": "2026-12-01 20:18:36",
+  "git_commit": "0f751dc",
+  "command": "python liquid_layer.py hardware --port COM5",
+  "seed": 0,
+  "package_versions": {
+    "python": "3.14.6",
+    "numpy": "2.5.4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1"
+  },
+  "checkpoint_sha256_16": "632258e75b1e5170",
+  "date": "2026-12-01 22:12:02",
   "port": "COM5",
   "frames_sent": 10000,
-  "wall_seconds": 10.18,
+  "wall_seconds": 10.2,
+  "thresholds": {
+    "duty_abs_pct": 1.5,
+    "rate_abs_hz": 0.5
+  },
+  "passed_count": 2,
+  "sign_match_count": 4,
+  "total_commands": 4,
   "all_real_commands_passed": false,
   "checks": [
     {
       "cmd": "01",
       "prompt": "Could you make line one a bit brighter?",
       "sim_dduty": 2.73,
-      "real_dduty": 4.1,
+      "real_dduty": 1.81,
       "sim_drate_hz": -0.0,
-      "real_drate_hz": -0.0,
+      "real_drate_hz": 0.23,
       "real_line_moved_right_way": true
     },
     {
       "cmd": "11",
       "prompt": "Could you speed up line two?",
       "sim_dduty": 0.01,
-      "real_dduty": -0.15,
+      "real_dduty": -0.04,
       "sim_drate_hz": 0.65,
-      "real_drate_hz": 0.65,
+      "real_drate_hz": 0.66,
       "real_line_moved_right_way": true
     },
     {
       "cmd": "00",
       "prompt": "Could you take line one slightly dimmer?",
       "sim_dduty": -0.68,
-      "real_dduty": -0.6,
+      "real_dduty": -1.21,
       "sim_drate_hz": 0.0,
-      "real_drate_hz": 0.01,
+      "real_drate_hz": -0.0,
       "real_line_moved_right_way": false
     },
     {
       "cmd": "10",
       "prompt": "Could you slow down line two?",
       "sim_dduty": -0.04,
-      "real_dduty": -0.17,
+      "real_dduty": 0.17,
       "sim_drate_hz": -0.31,
-      "real_drate_hz": -0.3,
+      "real_drate_hz": -0.43,
       "real_line_moved_right_way": false
     }
   ]

@@ -1,0 +1,39 @@
+name: No-Hardware Circuit Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  circuit-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: hybrid-circuit-model/hybrid-circuit-model
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install numerical dependencies
+        run: python -m pip install --upgrade pip numpy scipy
+
+      - name: M1 continuous-time accuracy vs DOP853
+        run: python tests/test_m1_continuity.py
+
+      - name: M1 conductance split test
+        run: python tests/test_m1_split.py
+
+      - name: M2 4-command & holding test (m2_final.npz)
+        run: python tests/test_m2_commands.py runs/m2_final.npz
+
+      - name: W1 self-oscillating wave test (w1_final.npz)
+        run: python tests/test_w1_waves.py runs/w1_final.npz
+
+      - name: Analytic vs numeric gradient checks
+        run: python tests/test_gradients.py

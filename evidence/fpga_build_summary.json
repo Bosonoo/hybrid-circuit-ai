@@ -1,0 +1,14 @@
+{
+  "source_log": "hybrid-circuit-model/logs/build.txt (sanitized extract)",
+  "device": "Lattice ECP5-85F (ULX3S)",
+  "trellis_ff": 849,
+  "trellis_ff_total": 83640,
+  "lut4_total_used": 872,
+  "lut4_logic": 568,
+  "lut4_capacity": 83640,
+  "trellis_io": 23,
+  "fmax_pre_route_mhz": 121.76,
+  "fmax_post_route_mhz": 115.17,
+  "target_clock_mhz": 25.0,
+  "passed": true
+}

@@ -1,0 +1,82 @@
+{
+  "run": "runs/w1_final.npz",
+  "board": "COM5",
+  "device": "Line In (Realtek(R) Audio) (MME)",
+  "recording_gaps": 0,
+  "frames_per_s": 999,
+  "worst_lag_ms": 26.0,
+  "fs": 48000,
+  "seconds_recorded": 46.28,
+  "clipped_pct": [
+    0.0,
+    0.0
+  ],
+  "peak_level_pct": [
+    93.9,
+    80.1
+  ],
+  "edge_correlation": [
+    0.969,
+    0.979
+  ],
+  "input_inverts": [
+    false,
+    false
+  ],
+  "line_in_time_constant_ms": [
+    51.0,
+    72.7
+  ],
+  "line_in_fit_quality": [
+    0.9927,
+    0.9953
+  ],
+  "recording_full_scale_volts": [
+    1.94,
+    1.93
+  ],
+  "lines_reach_the_recording_ms_after_the_circuit": 688.8,
+  "circuit_edges_found_on_the_real_line_pct": [
+    99.8,
+    99.9
+  ],
+  "edge_timing_spread_ms": [
+    0.3,
+    0.3
+  ],
+  "edges_per_second_circuit": [
+    21.8,
+    12.2
+  ],
+  "real_line1": {
+    "commands": 20,
+    "right_way_pct": 100.0,
+    "median_duty_change_points": 3.31,
+    "other_line_rate_change_p95_pct": 0.07
+  },
+  "real_line2": {
+    "commands": 23,
+    "right_way_pct": 100.0,
+    "median_rate_change_pct": 12.37,
+    "other_line_duty_change_p95_points": 0.22
+  },
+  "circuit_line1": {
+    "commands": 20,
+    "right_way_pct": 100.0,
+    "median_duty_change_points": 3.45,
+    "other_line_rate_change_p95_pct": 0.03
+  },
+  "circuit_line2": {
+    "commands": 23,
+    "right_way_pct": 100.0,
+    "median_rate_change_pct": 12.37,
+    "other_line_duty_change_p95_points": 0.01
+  },
+  "real_vs_circuit": {
+    "windows": 86,
+    "line1_duty_difference_points_median": 0.17,
+    "line1_duty_difference_points_p95": 0.3,
+    "line2_rate_difference_pct_median": 0.01,
+    "line2_rate_difference_pct_p95": 0.05
+  }
+}

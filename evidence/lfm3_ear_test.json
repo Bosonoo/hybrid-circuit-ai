@@ -1,0 +1,229 @@
+{
+  "date": "2026-11-27 09:29:10",
+  "train": [
+    "s1",
+    "s2"
+  ],
+  "test": [
+    "s3"
+  ],
+  "window_s": 2.0,
+  "hop_s": 0.5,
+  "settle_s": 1.0,
+  "sessions": {
+    "s1": {
+      "session": "s1",
+      "seed": 1,
+      "board": "COM5",
+      "device": "Line In (Realtek(R) Audio) (MME)",
+      "fs": 48000,
+      "recording_gaps": 0,
+      "seconds": 240.0,
+      "hold_s": 4.0,
+      "limits": [
+        2,
+        4
+      ],
+      "frames_per_s": 1000,
+      "worst_lag_ms": 4.0,
+      "commands": 83,
+      "offset_s": 0.6868,
+      "input_inverts": [
+        false,
+        false
+      ],
+      "line_in_time_constant_ms": [
+        72.7,
+        86.8
+      ],
+      "edges_found_pct": [
+        100.0,
+        100.0
+      ],
+      "peak_level_pct": [
+        92.6,
+        80.0
+      ],
+      "edge_correlation": [
+        0.809,
+        0.956
+      ]
+    },
+    "s2": {
+      "session": "s2",
+      "seed": 2,
+      "board": "COM5",
+      "device": "Line In (Realtek(R) Audio) (MME)",
+      "fs": 48000,
+      "recording_gaps": 0,
+      "seconds": 240.0,
+      "hold_s": 4.0,
+      "limits": [
+        2,
+        4
+      ],
+      "frames_per_s": 1000,
+      "worst_lag_ms": 3.0,
+      "commands": 100,
+      "offset_s": 0.6827000000000001,
+      "input_inverts": [
+        false,
+        false
+      ],
+      "line_in_time_constant_ms": [
+        72.7,
+        86.8
+      ],
+      "edges_found_pct": [
+        100.0,
+        100.0
+      ],
+      "peak_level_pct": [
+        94.9,
+        79.8
+      ],
+      "edge_correlation": [
+        0.808,
+        0.957
+      ]
+    },
+    "s3": {
+      "session": "s3",
+      "seed": 3,
+      "board": "COM5",
+      "device": "Line In (Realtek(R) Audio) (MME)",
+      "fs": 48000,
+      "recording_gaps": 0,
+      "seconds": 240.0,
+      "hold_s": 4.0,
+      "limits": [
+        2,
+        4
+      ],
+      "frames_per_s": 1000,
+      "worst_lag_ms": 4.0,
+      "commands": 92,
+      "offset_s": 0.684,
+      "input_inverts": [
+        false,
+        false
+      ],
+      "line_in_time_constant_ms": [
+        103.7,
+        86.8
+      ],
+      "edges_found_pct": [
+        100.0,
+        100.0
+      ],
+      "peak_level_pct": [
+        94.5,
+        80.1
+      ],
+      "edge_correlation": [
+        0.816,
+        0.958
+      ]
+    }
+  },
+  "targets": {
+    "duty": {
+      "channel": "left (line 1)",
+      "encoder": {
+        "alpha": 100.0,
+        "train_cross_session_r2": 0.9786,
+        "held_out_r2": {
+          "s3": 0.9858
+        }
+      },
+      "floor_shuffled": {
+        "alpha": 1000000.0,
+        "held_out_r2": {
+          "s3": -0.0511
+        }
+      },
+      "held_out_error": {
+        "s3": {
+          "mean_abs": 0.544,
+          "unit": "duty points"
+        }
+      },
+      "log_mel": {
+        "alpha": 1.0,
+        "train_cross_session_r2": 0.9983,
+        "held_out_r2": {
+          "s3": 0.9993
+        }
+      },
+      "ceiling_listen_py": {
+        "held_out_r2": {
+          "s3": 0.9969
+        }
+      },
+      "label_range": {
+        "s1": [
+          0.2861,
+          0.4763
+        ],
+        "s2": [
+          0.2803,
+          0.4982
+        ],
+        "s3": [
+          0.2764,
+          0.4913
+        ]
+      }
+    },
+    "rate": {
+      "channel": "right (line 2)",
+      "encoder": {
+        "alpha": 1.0,
+        "train_cross_session_r2": 0.9773,
+        "held_out_r2": {
+          "s3": 0.9476
+        }
+      },
+      "floor_shuffled": {
+        "alpha": 100000.0,
+        "held_out_r2": {
+          "s3": -0.5791
+        }
+      },
+      "held_out_error": {
+        "s3": {
+          "mean_abs": 0.331,
+          "unit": "Hz"
+        }
+      },
+      "log_mel": {
+        "alpha": 10.0,
+        "train_cross_session_r2": 0.9924,
+        "held_out_r2": {
+          "s3": 0.9973
+        }
+      },
+      "ceiling_listen_py": {
+        "held_out_r2": {
+          "s3": 1.0
+        }
+      },
+      "label_range": {
+        "s1": [
+          5.5583,
+          12.1295
+        ],
+        "s2": [
+          5.4393,
+          12.7229
+        ],
+        "s3": [
+          5.616,
+          15.7312
+        ]
+      }
+    }
+  },
+  "pass_mark": "held-out R^2 >= 0.9 for line 1's duty and line 2's rate (encoder features, linear probe)",
+  "passed": true
+}

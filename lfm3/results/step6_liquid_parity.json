@@ -1,10 +1,22 @@
 {
+  "git_commit": "0f751dc",
+  "command": "python liquid_layer.py parity",
+  "seed": 0,
+  "package_versions": {
+    "python": "3.14.6",
+    "numpy": "2.5.4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1"
+  },
+  "checkpoint_sha256_16": "625453b9fd618be8",
+  "date": "2026-12-01 22:10:59",
   "device": "cuda",
   "dtype": "float64",
   "steps": 200,
-  "max_abs_voltage_diff": 0.06359,
+  "threshold_v": 1e-06,
+  "max_abs_voltage_diff": 9.204e-14,
   "m1_start": 0.6,
   "m1_end_np": 0.703396,
   "m1_end_pt": 0.703396,
-  "passed": false
+  "passed": true
 }

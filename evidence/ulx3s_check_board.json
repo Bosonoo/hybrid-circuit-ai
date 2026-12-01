@@ -1,0 +1,14 @@
+{
+  "port": "COM5",
+  "answered": 500,
+  "lost": 0,
+  "garbled": 0,
+  "round_trip_ms_median": 15.99679997889325,
+  "round_trip_ms_p95": 16.175199998542666,
+  "answered_after_pause": 50,
+  "adc_mean_codes": [
+    0.0,
+    0.0
+  ],
+  "passed": true
+}

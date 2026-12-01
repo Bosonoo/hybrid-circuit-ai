@@ -1,6 +1,6 @@
 """Step 6 (Native Merge): Real differentiable W1 analog circuit inside LFM3-Omni-2B Layer 14.
 
-    .venv\\Scripts\\python.exe liquid_layer.py parity       # verify PyTorch circuit matches NumPy exact_step (<1e-5)
+    .venv\\Scripts\\python.exe liquid_layer.py parity       # verify PyTorch circuit matches NumPy exact_step (<1e-6)
     .venv\\Scripts\\python.exe liquid_layer.py identity     # verify bit-exact stock LFM3 match at alpha=0
     .venv\\Scripts\\python.exe liquid_layer.py train        # train bidirectional Layer-14 liquid branch (LFM3 frozen)
     .venv\\Scripts\\python.exe liquid_layer.py hardware     # stream trained Layer-14 circuit live onto real ULX3S board
@@ -15,8 +15,10 @@ Architecture (attached via PyTorch forward hook on backbone layer 14; zero Liqui
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -52,7 +54,7 @@ class DifferentiableW1Circuit(nn.Module):
     differentiable midpoint/semi-implicit steps for end-to-end GPU training.
     """
 
-    def __init__(self, npz_path: Path | None = None, trainable_circuit: bool = False):
+    def __init__(self, npz_path: Path | None = None, trainable_circuit: bool = False, dtype: torch.dtype = torch.float32):
         super().__init__()
         topo = build_wave_topology()
         self.topo = topo
@@ -66,9 +68,9 @@ class DifferentiableW1Circuit(nn.Module):
         self.OUT2_idx = topo.roles["OUT2"]
 
         M = topo.incidence()
-        Mf = torch.tensor(M[: topo.n], dtype=torch.float32)            # (n, E)
-        Mb = torch.tensor(M[topo.n :], dtype=torch.float32)            # (2, E)
-        vb = torch.tensor([V_S, 0.0], dtype=torch.float32)
+        Mf = torch.tensor(M[: topo.n], dtype=dtype)                    # (n, E)
+        Mb = torch.tensor(M[topo.n :], dtype=dtype)                    # (2, E)
+        vb = torch.tensor([V_S, 0.0], dtype=dtype)
         bdrop = vb @ Mb                                                # (E,)
 
         self.register_buffer("Mf", Mf)
@@ -76,19 +78,19 @@ class DifferentiableW1Circuit(nn.Module):
         self.register_buffer("fixed_mask", torch.tensor(topo.kind == FIXED, dtype=torch.bool))
         self.register_buffer("gated_mask", torch.tensor(topo.kind == GATED, dtype=torch.bool))
         self.register_buffer("gate_nodes", torch.tensor(topo.gate[topo.kind == GATED], dtype=torch.long))
-        self.register_buffer("fixed_g", torch.tensor(topo.fixed_g, dtype=torch.float32))
-        cap_min = np.broadcast_to(topo.cap_min, (topo.n,)).astype(np.float32)
-        self.register_buffer("cap_min", torch.tensor(cap_min, dtype=torch.float32))
+        self.register_buffer("fixed_g", torch.tensor(topo.fixed_g, dtype=dtype))
+        cap_min = np.broadcast_to(topo.cap_min, (topo.n,)).astype(np.float64)
+        self.register_buffer("cap_min", torch.tensor(cap_min, dtype=dtype))
         self.cap_max = float(topo.cap_max)
 
         path = Path(npz_path) if npz_path is not None else (CIRCUIT_ROOT / "runs" / "w1_final.npz")
         data = np.load(path)
         req = bool(trainable_circuit)
-        self.w = nn.Parameter(torch.tensor(data["w"], dtype=torch.float32), requires_grad=req)
-        self.a = nn.Parameter(torch.tensor(data["a"], dtype=torch.float32), requires_grad=req)
-        self.b = nn.Parameter(torch.tensor(data["b"], dtype=torch.float32), requires_grad=req)
-        self.c = nn.Parameter(torch.tensor(data["c"], dtype=torch.float32), requires_grad=req)
-        self.k = nn.Parameter(torch.tensor(data["k"], dtype=torch.float32), requires_grad=req)
+        self.w = nn.Parameter(torch.tensor(data["w"], dtype=dtype), requires_grad=req)
+        self.a = nn.Parameter(torch.tensor(data["a"], dtype=dtype), requires_grad=req)
+        self.b = nn.Parameter(torch.tensor(data["b"], dtype=dtype), requires_grad=req)
+        self.c = nn.Parameter(torch.tensor(data["c"], dtype=dtype), requires_grad=req)
+        self.k = nn.Parameter(torch.tensor(data["k"], dtype=dtype), requires_grad=req)
 
         # Precompute a settled resting state v_rest (M1=0.60, M2=0.50)
         circ_np = Circuit(topo)
@@ -98,7 +100,7 @@ class DifferentiableW1Circuit(nn.Module):
         quiet = np.zeros((1, 2))
         for _ in range(300):
             v0 = np_exact_step(circ_np, p_np, v0, quiet, 0.001)
-        self.register_buffer("v_rest", torch.tensor(v0[0], dtype=torch.float32))
+        self.register_buffer("v_rest", torch.tensor(v0[0], dtype=dtype))
 
     def capacitance(self) -> torch.Tensor:
         return self.cap_min + (self.cap_max - self.cap_min) * torch.sigmoid(self.c)
@@ -137,7 +139,9 @@ class DifferentiableW1Circuit(nn.Module):
         lam = torch.clamp(lam, min=0.0)
         z = -lam * dt
         ex = torch.exp(z)
-        phi = torch.where(z.abs() < 1e-6, 1.0 + 0.5 * z + (z * z) / 6.0, torch.expm1(z) / torch.where(z.abs() < 1e-6, torch.ones_like(z), z))
+        small = z.abs() < 1e-8
+        zs = torch.where(small, torch.ones_like(z), z)
+        phi = torch.where(small, 1.0 + 0.5 * z, torch.expm1(zs) / zs)
         x0 = v * sC
         rhs = r * inv_sC
         qt_x = torch.einsum("bij,bi->bj", Q, x0)
@@ -146,9 +150,9 @@ class DifferentiableW1Circuit(nn.Module):
         return x_new * inv_sC
 
     def step_exact(self, v: torch.Tensor, u: torch.Tensor, dt: float = 0.001) -> torch.Tensor:
-        """Exact midpoint-gate modal update matching model/update.py:exact_step."""
-        v_half = self._linear_exact_one(v, v, u, 0.5 * dt)
-        return self._linear_exact_one(v, v_half, u, dt)
+        """Exact midpoint-gate modal update matching model/update.py:exact_step identically."""
+        v1 = self._linear_exact_one(v, v, u, dt)
+        return self._linear_exact_one(v, 0.5 * (v + v1), u, dt)
 
     def step_midpoint(self, v: torch.Tensor, u: torch.Tensor, dt: float = 0.001) -> torch.Tensor:
         """Fast differentiable explicit-midpoint ODE step (matches W1 training solver)."""
@@ -302,15 +306,38 @@ class LiquidLayerBranch(nn.Module):
 
 # ---------------------------------------------------------------- Check 1: Physics Parity
 
+def _provenance(command: str, seed: int | None = None, ckpt_path: Path | None = None) -> dict:
+    try:
+        commit = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"], cwd=HERE.parent, text=True).strip()
+    except Exception:
+        commit = "unknown"
+    try:
+        import transformers
+        tf_ver = transformers.__version__
+    except Exception:
+        tf_ver = None
+    h = None
+    if ckpt_path and Path(ckpt_path).exists():
+        h = hashlib.sha256(Path(ckpt_path).read_bytes()).hexdigest()[:16]
+    return dict(
+        git_commit=commit,
+        command=command,
+        seed=seed,
+        package_versions=dict(python=sys.version.split()[0], numpy=np.__version__, torch=torch.__version__, transformers=tf_ver),
+        checkpoint_sha256_16=h,
+    )
+
+
 def check_parity():
-    """Verify PyTorch DifferentiableW1Circuit.step_exact matches NumPy exact_step to < 1e-5."""
+    """Verify PyTorch DifferentiableW1Circuit.step_exact matches NumPy exact_step to < 1e-6 V."""
     topo = build_wave_topology()
     circ_np = Circuit(topo)
-    data = np.load(CIRCUIT_ROOT / "runs" / "w1_final.npz")
+    npz_path = CIRCUIT_ROOT / "runs" / "w1_final.npz"
+    data = np.load(npz_path)
     p_np = {k: data[k].copy() for k in ("w", "a", "b", "c", "k")}
 
     dev = "cuda" if torch.cuda.is_available() else "cpu"
-    circ_pt = DifferentiableW1Circuit().to(dev).double()
+    circ_pt = DifferentiableW1Circuit(npz_path=npz_path, dtype=torch.float64).to(dev)
 
     v_np = circ_pt.v_rest.cpu().numpy()[None, :].copy()
     v_pt = circ_pt.v_rest.unsqueeze(0).clone()
@@ -328,9 +355,12 @@ def check_parity():
         max_diff = max(max_diff, diff)
 
     out = dict(
+        **_provenance("python liquid_layer.py parity", seed=0, ckpt_path=npz_path),
+        date=time.strftime("%Y-%m-%d %H:%M:%S"),
         device=dev,
         dtype="float64",
         steps=200,
+        threshold_v=1e-6,
         max_abs_voltage_diff=float(f"{max_diff:.3e}"),
         m1_start=0.60,
         m1_end_np=round(float(v_np[0, topo.roles["M1"]]), 6),
@@ -812,10 +842,21 @@ def run_hardware_verification(port: str = "COM5"):
         ))
 
     res = dict(
+        **_provenance(f"python liquid_layer.py hardware --port {port}", seed=0, ckpt_path=ckpt),
         date=time.strftime("%Y-%m-%d %H:%M:%S"),
         port=port,
         frames_sent=frames,
         wall_seconds=round(time.perf_counter() - t0, 2),
+        thresholds=dict(duty_abs_pct=1.5, rate_abs_hz=0.5),
+        passed_count=sum(1 for c in checks if c["real_line_moved_right_way"]),
+        sign_match_count=sum(
+            1 for c in checks
+            if (c["cmd"] == "01" and c["real_dduty"] > 0)
+            or (c["cmd"] == "00" and c["real_dduty"] < 0)
+            or (c["cmd"] == "11" and c["real_drate_hz"] > 0)
+            or (c["cmd"] == "10" and c["real_drate_hz"] < 0)
+        ),
+        total_commands=len(checks),
         all_real_commands_passed=all(c["real_line_moved_right_way"] for c in checks),
         checks=checks,
     )

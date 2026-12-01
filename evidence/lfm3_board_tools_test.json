@@ -1,0 +1,510 @@
+{
+  "date": "2026-11-27 08:01:11",
+  "set": "test",
+  "system": "You are a helpful assistant running locally on this PC, connected to a small circuit board with two lines. Use the board tools when the user asks you to draw something, to change a line, to check the lines, or to switch them off. Every such request needs its own tool call, even if you did something similar earlier in the conversation. Only say something happened on the board when a tool result for this request says so. Otherwise just answer. Keep answers brief.",
+  "tools": [
+    "draw_shape",
+    "move_line",
+    "read_lines",
+    "lines_off"
+  ],
+  "spoken": {
+    "right": 10,
+    "of": 10,
+    "rows": [
+      {
+        "request": "Please draw me a circle on the board.",
+        "voice": "British English using a female voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.72,
+        "raw": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Can you sketch a square?",
+        "voice": "American English using a male voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square"
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.59,
+        "raw": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "I'd like a big square, please.",
+        "voice": "British English using a male voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square",
+            "size": "large"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square",
+            "size": "large"
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.77,
+        "raw": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n<parameter=size>\nlarge\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Make the first line a bit brighter.",
+        "voice": "American English using a female voice",
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "up"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "up",
+            "steps": 1
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.89,
+        "raw": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>\n1\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Speed up line two.",
+        "voice": "British English using a female voice",
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "up"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "up",
+            "steps": 1
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.9,
+        "raw": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>\n1\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Slow the second line down by two steps.",
+        "voice": "American English using a male voice",
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "down",
+            "steps": 2
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "down",
+            "steps": 2
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.88,
+        "raw": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=steps>\n2\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Make line one dimmer.",
+        "voice": "British English using a male voice",
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "down"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "down",
+            "steps": 1
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 1.3,
+        "raw": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=steps>\n1\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "How fast is line two pulsing at the moment?",
+        "voice": "American English using a female voice",
+        "expected": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "got": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.33,
+        "raw": "<tool_call>\n<function=read_lines>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Turn both lines off now.",
+        "voice": "British English using a female voice",
+        "expected": {
+          "name": "lines_off",
+          "args": {}
+        },
+        "got": {
+          "name": "lines_off",
+          "args": {}
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.36,
+        "raw": "<tool_call>\n<function=lines_off>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Draw a little circle.",
+        "voice": "American English using a male voice",
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "small"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "small"
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.7,
+        "raw": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n<parameter=size>\nsmall\n</parameter>\n</function>\n</tool_call>"
+      }
+    ]
+  },
+  "typed": {
+    "right": 10,
+    "of": 10,
+    "rows": [
+      {
+        "request": "Please draw me a circle on the board.",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle"
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.47,
+        "raw": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Can you sketch a square?",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square"
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.56,
+        "raw": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "I'd like a big square, please.",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square",
+            "size": "large"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "square",
+            "size": "large"
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.71,
+        "raw": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\nsquare\n</parameter>\n<parameter=size>\nlarge\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Make the first line a bit brighter.",
+        "voice": null,
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "up"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "up",
+            "steps": 1
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.86,
+        "raw": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>\n1\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Speed up line two.",
+        "voice": null,
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "up"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "up",
+            "steps": 1
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.9,
+        "raw": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\nup\n</parameter>\n<parameter=steps>\n1\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Slow the second line down by two steps.",
+        "voice": null,
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "down",
+            "steps": 2
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 2,
+            "direction": "down",
+            "steps": 2
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.85,
+        "raw": "<tool_call>\n<function=move_line>\n<parameter=line>\n2\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=steps>\n2\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Make line one dimmer.",
+        "voice": null,
+        "expected": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "down"
+          }
+        },
+        "got": {
+          "name": "move_line",
+          "args": {
+            "line": 1,
+            "direction": "down",
+            "steps": 1
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.87,
+        "raw": "<tool_call>\n<function=move_line>\n<parameter=line>\n1\n</parameter>\n<parameter=direction>\ndown\n</parameter>\n<parameter=steps>\n1\n</parameter>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "How fast is line two pulsing at the moment?",
+        "voice": null,
+        "expected": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "got": {
+          "name": "read_lines",
+          "args": {}
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.29,
+        "raw": "<tool_call>\n<function=read_lines>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Turn both lines off now.",
+        "voice": null,
+        "expected": {
+          "name": "lines_off",
+          "args": {}
+        },
+        "got": {
+          "name": "lines_off",
+          "args": {}
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.29,
+        "raw": "<tool_call>\n<function=lines_off>\n</function>\n</tool_call>"
+      },
+      {
+        "request": "Draw a little circle.",
+        "voice": null,
+        "expected": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "small"
+          }
+        },
+        "got": {
+          "name": "draw_shape",
+          "args": {
+            "shape": "circle",
+            "size": "small"
+          }
+        },
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.65,
+        "raw": "<tool_call>\n<function=draw_shape>\n<parameter=shape>\ncircle\n</parameter>\n<parameter=size>\nsmall\n</parameter>\n</function>\n</tool_call>"
+      }
+    ]
+  },
+  "negatives": {
+    "right": 3,
+    "of": 3,
+    "rows": [
+      {
+        "request": "What is the capital of France?",
+        "voice": "British English using a female voice",
+        "expected": null,
+        "got": null,
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.26,
+        "raw": "The capital of France is Paris."
+      },
+      {
+        "request": "Tell me a fun fact about octopuses.",
+        "voice": "American English using a male voice",
+        "expected": null,
+        "got": null,
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 2.27,
+        "raw": "Octopuses have three hearts: two pump blood to the gills, and one pumps it to the rest of the body. The heart that serves the body actually stops beating when they swim, which is why they prefer crawling rather than running."
+      },
+      {
+        "request": "What's seven times eight?",
+        "voice": "British English using a male voice",
+        "expected": null,
+        "got": null,
+        "extra_calls": 0,
+        "right": true,
+        "seconds": 0.31,
+        "raw": "7 times 8 equals 56."
+      }
+    ]
+  },
+  "pass_mark": "10 of 10 spoken requests give the right tool call",
+  "passed": true,
+  "end_to_end_sim": {
+    "request": "Make line one brighter, please.",
+    "calls": [
+      [
+        "move_line",
+        {
+          "line": 1,
+          "direction": "up",
+          "steps": 1
+        },
+        {
+          "line": 1,
+          "direction": "up",
+          "steps_asked": 1,
+          "steps_done": 1,
+          "steps_from_rest": 1,
+          "limit": 2,
+          "before": {
+            "line1_duty_pct": 44.06,
+            "line2_rate_hz": 11.26
+          },
+          "after": {
+            "line1_duty_pct": 46.47,
+            "line2_rate_hz": 11.26
+          }
+        }
+      ]
+    ],
+    "answer": "Line 1 is now brighter (duty duty increased from 44.06% to 46.47%).",
+    "seconds": 5.9
+  }
+}

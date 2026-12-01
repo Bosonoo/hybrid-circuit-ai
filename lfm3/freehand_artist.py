@@ -277,6 +277,7 @@ def run_freehand_studio(subject: str, rounds: int = 5, resume: bool = False):
               f"err={mean_err:.1f}px | online_updates={sim_res['adaptive_updates']}")
 
         img_path = sdir / f"round_{r:02d}.png"
+        blind_path = sdir / f"round_{r:02d}_blind.png"
         grid_path = sdir / f"round_{r:02d}_grid.png"
         render_ink_artwork(
             sim_res["drawn_strokes"], img_path,
@@ -284,12 +285,14 @@ def run_freehand_studio(subject: str, rounds: int = 5, resume: bool = False):
             subtitle=f"Template-Free Round {r} · Invented by LFM3-Omni-2B · Drawn by W1 Circuit ({sim_res['total_commands']} cmds)",
             size=1024,
         )
+        # Clean caption-free image for honest blind recognition (so vision cannot read the title text)
+        render_ink_artwork(sim_res["drawn_strokes"], blind_path, size=768)
         render_ink_artwork(
             sim_res["drawn_strokes"], grid_path,
             grid=True, planned_specs=specs, show_planned=True, size=768,
         )
 
-        edit = lfm3_visual_critique_and_edit(lm, subject, img_path, grid_path, cur_strokes, r)
+        edit = lfm3_visual_critique_and_edit(lm, subject, blind_path, grid_path, cur_strokes, r)
         print(f"  [Blind Recognition] {edit['blind_recognition']!r} | Score: {edit['score']}/10")
         print(f"  [Critique] {edit['critique']}")
         print(f"  [Raw Edits] replace={len(edit['replace'])}, add={len(edit['add'])}, delete={len(edit['delete'])}")

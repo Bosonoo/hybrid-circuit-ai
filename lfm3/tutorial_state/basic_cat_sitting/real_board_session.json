@@ -1,0 +1,26 @@
+{
+  "slug": "basic_cat_sitting",
+  "sim": false,
+  "port": "COM5",
+  "elapsed_s": 159.6,
+  "finished": true,
+  "problem": null,
+  "frames_per_s": 976,
+  "worst_lag_ms": 38.0,
+  "total_commands": 256,
+  "adaptive_updates": 162,
+  "mean_err_px": 6.83,
+  "vision_vs_plan": {
+    "lfm3_global_cos": 0.9774,
+    "lfm3_spatial_cos": 0.6807
+  },
+  "blind_recognition": {
+    "blind_caption": "A cat",
+    "top_class": "cat",
+    "top_prob": 1.0,
+    "subject_margin": 13.5505,
+    "subject_prob": 1.0
+  },
+  "title": "Silent Sumi-E Ink",
+  "critique": "The ink lines are too thin and jagged, losing the soft gradation and deliberate brushwork of traditional sumi-e."
+}

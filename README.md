@@ -22,7 +22,15 @@ Given *any* reference artwork (`lfm3/references/ref_sumie_cat.png`), [style_arti
 - **Practice (`79.9 s`, 22 strokes):** `97.7%` LFM3 Vision Cortex global similarity (`0.656` spatial), `97.0%` edge cosine, **`100%` blind `"cat"` recognition** (`+13.75` log-odds over 9 distractors).
 - **Live ULX3S Hardware (`COM5`):** **`137.6 s`**, **`991 fps`**, **`205` commands**, **`110` online fast-weight updates** (starting from neutral `1.0` prior), **`6.54 px` mean tracking error**, **`93.8%` LFM3 Vision Cortex similarity**, caption-free blind recognition: **`"A cat"`** ([real_board_session.json](lfm3/style_state/ref_sumie_cat/real_board_session.json)).
 
-### 2. Visually-Closed 2-Stage Guided Sumi-e Cat — *"The Cat Who Smiled Through the Wire"*
+### 2. Video Tutorial Follow-Along Studio (Audio ASR + Vision + Pencil / Ink / Eraser)
+[tutorial_artist.py](lfm3/tutorial_artist.py) lets `LFM3-Omni-2B` **watch AND listen** (native audio ASR + vision) to a human drawing tutorial video, sketching erasable light-pencil construction guides (`PENCIL`), inking contours over them (`INK`), wiping the guides when the teacher says *"take my eraser"* (`ERASE_PENCIL` + self-correcting stroke eraser), and painting the final post-eraser cat **live on the real ULX3S board (`COM5`)**:
+
+![Tutorial Follow-Along Progression: Pencil -> Ink -> Eraser -> Live ULX3S Ink](lfm3/tutorial_state/basic_cat_sitting/tutorial_real_board_showcase.png)
+
+- **Follow-along:** 6 hand-free steps (`hand=0.000`), **9 pencil guides erased**, **16 ink strokes self-corrected**, `96.6%` vision similarity.
+- **Live ULX3S Hardware (`COM5`):** **`159.6 s`**, **`976 fps`**, **`256` commands**, **`162` online fast-weight updates**, **`6.83 px` mean error**, blind caption-free recognition on the finished hardware drawing: **`"A cat"` (`100.0%` class probability)** ([real_board_session.json](lfm3/tutorial_state/basic_cat_sitting/real_board_session.json)). *(Only AI-drawn snapshots are stored in this repo; source tutorial frames are gitignored.)*
+
+### 3. Visually-Closed 2-Stage Guided Sumi-e Cat — *"The Cat Who Smiled Through the Wire"*
 Drawn live on the real **ULX3S FPGA** board using the online-adaptive stroke hand ([stroke_hand.py](hybrid-circuit-model/hybrid-circuit-model/hil/stroke_hand.py)), directed and visually aligned in two closed-loop stages by `LFM3-Omni-2B` ([cat_artist.py](lfm3/cat_artist.py)):
 
 | Final Gallery Render (Real ULX3S Wires) | Planned Curves vs. Real Physical Wires |
@@ -88,6 +96,7 @@ lfm3/           Multimodal LLM attachment & experiment harness (tested locally w
   cat_artist.py      Iterative visual artist studio + 2-stage real-board closing loop
   evo_artist.py      Template-free multi-view 10-way logit evolutionary artist + ULX3S execution
   style_artist.py    Reference-guided stroke-by-stroke practicing painter + LFM3 Vision Cortex polish + ULX3S
+  tutorial_artist.py Video tutorial follow-along studio (ASR + Vision + Pencil/Ink/Eraser + ULX3S)
   held_state.py      Cross-session held-state memory core (see also Bosonoo/held-state-memory)
   memory_store.py    Crash-proof versioned atomic state store wired into LFM3 Chat
   liquid_layer.py    Native Layer-14 differentiable W1 circuit branch + live ULX3S hardware streaming

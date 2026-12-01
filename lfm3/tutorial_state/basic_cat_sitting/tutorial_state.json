@@ -1,0 +1,873 @@
+{
+  "slug": "basic_cat_sitting",
+  "video_meta": {
+    "video_name": "how_to_draw_a_basic_cat_sitting.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 431.9,
+    "roi_box": [
+      403,
+      22,
+      1439,
+      1058
+    ]
+  },
+  "elapsed_s": 173.1,
+  "title": "Whispering Cat in Circuit",
+  "critique": "The ink lines are too thin and jagged, losing the soft, flowing brushwork of sumi-e and rendering the cat's form as a sketchy outline rather than a delicate ink wash.",
+  "total_erased_pencil": 9,
+  "total_erased_ink": 16,
+  "final_ink_count": 28,
+  "final_structure": {
+    "ink_iou": 0.5888,
+    "ink_cos": 0.9732,
+    "edge_cos": 0.9341
+  },
+  "final_vision": {
+    "lfm3_global_cos": 0.9659,
+    "lfm3_spatial_cos": 0.5945
+  },
+  "final_blind": {
+    "blind_caption": "A cat",
+    "top_class": "cat",
+    "top_prob": 1.0,
+    "subject_margin": 13.3574,
+    "subject_prob": 1.0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "timestamp_s": 112.2,
+      "tool": "PENCIL",
+      "heard_transcript": "So we have two circles about the same shape and then one that's a little bit larger offset about halfway. So it's only halfway underneath there. So those are your shapes that you're going to use to draw a cat sitting up. Now we're going to begin kind of making these shapes not look like a snowman falling over, but actually make it look like a cat sitting. So we're going to put in some defining features. We're going to put in some",
+      "lesson": "The teacher added a third, larger circle positioned about halfway below the other two, offset so it sits roughly halfway underneath them.",
+      "pencil_count": 4,
+      "ink_count": 0,
+      "erased_ink_this_step": 0,
+      "lfm3_global_cos": 0.8575,
+      "lfm3_spatial_cos": 0.4665,
+      "blind_caption": "A face (two eyes and a mouth).",
+      "top_class": "scribble",
+      "subject_prob": 0.0,
+      "subject_margin": -25.4369
+    },
+    {
+      "step": 2,
+      "timestamp_s": 142.2,
+      "tool": "PENCIL",
+      "heard_transcript": "And the spinal cord will come from the back of the cat's head and will come down over the shoulders and then across the back and down to the rump area. Okay, and then I'm going to come and fill in the chest area here and then make it nice and sleek. Now some cats are very sleek, some are a little bit more sturdy. So we get this.",
+      "lesson": "The teacher added the spinal cord line running from the back of the head down over the shoulders, across the back, and down to the rump area, and began to fill in the chest area.",
+      "pencil_count": 9,
+      "ink_count": 0,
+      "erased_ink_this_step": 0,
+      "lfm3_global_cos": 0.9145,
+      "lfm3_spatial_cos": 0.5067,
+      "blind_caption": "A person (human figure)",
+      "top_class": "scribble",
+      "subject_prob": 0.0,
+      "subject_margin": -23.1898
+    },
+    {
+      "step": 3,
+      "timestamp_s": 211.2,
+      "tool": "INK",
+      "heard_transcript": "Tail coming up, you could have it wrapping around, I'm going to actually have my wrap around and up. And again, I'm just drawing that really loosely, lightly, uhm, and you can draw a couple different shapes of it, you decide which one you want to go with. I might go with this one, it looks a little bit, or I could have a curl up around the cat's foot. So kind of decide which one you want. Actually",
+      "lesson": "The teacher added a wrap\u2011around tail that loops up around the cat's body, drawing it loosely and lightly.",
+      "pencil_count": 9,
+      "ink_count": 7,
+      "erased_ink_this_step": 0,
+      "lfm3_global_cos": 0.9263,
+      "lfm3_spatial_cos": 0.5194,
+      "blind_caption": "A person (human figure)",
+      "top_class": "scribble",
+      "subject_prob": 0.0,
+      "subject_margin": -20.5486
+    },
+    {
+      "step": 4,
+      "timestamp_s": 232.2,
+      "tool": "ERASE_PENCIL",
+      "heard_transcript": "I kind of like in that one. So I'm going to take my eraser and I'll just erase those other lines so I don't get confused. Just like that. Okay, so now we have the basic shape. We've been using really fast movements, just sketching, going over, making tons of different lines. Now we can",
+      "lesson": "The teacher erased the extra construction lines, leaving only the basic outline of the sitting cat's shape.",
+      "pencil_count": 0,
+      "ink_count": 16,
+      "erased_ink_this_step": 0,
+      "lfm3_global_cos": 0.9256,
+      "lfm3_spatial_cos": 0.5168,
+      "blind_caption": "A bird",
+      "top_class": "bird",
+      "subject_prob": 0.0,
+      "subject_margin": -17.1056
+    },
+    {
+      "step": 5,
+      "timestamp_s": 331.2,
+      "tool": "INK",
+      "heard_transcript": "Just like that. Alright, so we have all our lines in, so now we take our trusty little eraser and we're going to kind of clean the cell up. And that's why it's so important when you're gesturing or drawing that you use a light hand.",
+      "lesson": "The teacher introduced the eraser and explained that it's important to clean the cell up when gesturing or drawing.",
+      "pencil_count": 0,
+      "ink_count": 16,
+      "erased_ink_this_step": 7,
+      "lfm3_global_cos": 0.9148,
+      "lfm3_spatial_cos": 0.5141,
+      "blind_caption": "A person (human figure)",
+      "top_class": "scribble",
+      "subject_prob": 0.0,
+      "subject_margin": -21.7036
+    },
+    {
+      "step": 6,
+      "timestamp_s": 385.2,
+      "tool": "INK",
+      "heard_transcript": "Leave a comment in the box below, but for now I'm just going to really quickly sketch that in. So there we go. We have our finished cat drawing and so I hope you found this video helpful and if you'd like to",
+      "lesson": "The teacher added a call to action, asking viewers to leave a comment in the box below.",
+      "pencil_count": 0,
+      "ink_count": 28,
+      "erased_ink_this_step": 9,
+      "lfm3_global_cos": 0.9511,
+      "lfm3_spatial_cos": 0.5796,
+      "blind_caption": "Cat",
+      "top_class": "cat",
+      "subject_prob": 1.0,
+      "subject_margin": 13.2886
+    }
+  ],
+  "ink_strokes": [
+    {
+      "name": "i3_s06",
+      "points": [
+        [
+          30.83,
+          15.43
+        ],
+        [
+          31.61,
+          18.21
+        ],
+        [
+          31.84,
+          19.09
+        ],
+        [
+          31.86,
+          19.15
+        ],
+        [
+          31.84,
+          19.1
+        ]
+      ],
+      "weight": 0.293,
+      "opacity": 0.45,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "e4_s09",
+      "points": [
+        [
+          54.91,
+          24.11
+        ],
+        [
+          55.56,
+          26.65
+        ],
+        [
+          54.91,
+          28.89
+        ],
+        [
+          55.09,
+          28.55
+        ]
+      ],
+      "weight": 0.26,
+      "opacity": 0.45,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "e4_s12",
+      "points": [
+        [
+          50.22,
+          33.58
+        ],
+        [
+          51.83,
+          31.94
+        ],
+        [
+          52.35,
+          31.38
+        ]
+      ],
+      "weight": 0.252,
+      "opacity": 0.664,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "i5_s09",
+      "points": [
+        [
+          38.08,
+          35.7
+        ],
+        [
+          37.83,
+          36.18
+        ],
+        [
+          36.01,
+          41.24
+        ],
+        [
+          33.7,
+          45.86
+        ],
+        [
+          35.88,
+          53.93
+        ],
+        [
+          39.58,
+          59.85
+        ]
+      ],
+      "weight": 0.252,
+      "opacity": 0.907,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i5_s12",
+      "points": [
+        [
+          38.76,
+          75.48
+        ],
+        [
+          36.44,
+          74.63
+        ],
+        [
+          37.07,
+          76.64
+        ],
+        [
+          38.95,
+          81.3
+        ],
+        [
+          41.72,
+          84.25
+        ],
+        [
+          44.58,
+          86.43
+        ]
+      ],
+      "weight": 0.3,
+      "opacity": 0.843,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i5_s13",
+      "points": [
+        [
+          48.46,
+          69.47
+        ],
+        [
+          53.55,
+          73.11
+        ],
+        [
+          53.18,
+          72.73
+        ],
+        [
+          53.78,
+          72.58
+        ]
+      ],
+      "weight": 0.583,
+      "opacity": 0.97,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i5_s15",
+      "points": [
+        [
+          40.33,
+          72.92
+        ],
+        [
+          39.36,
+          78.99
+        ],
+        [
+          39.57,
+          79.58
+        ],
+        [
+          41.18,
+          81.54
+        ]
+      ],
+      "weight": 0.307,
+      "opacity": 0.912,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s07",
+      "points": [
+        [
+          36.65,
+          23.59
+        ],
+        [
+          38.46,
+          26.53
+        ],
+        [
+          40.65,
+          31.56
+        ]
+      ],
+      "weight": 0.81,
+      "opacity": 0.973,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s08",
+      "points": [
+        [
+          47.25,
+          24.71
+        ],
+        [
+          44.9,
+          27.02
+        ],
+        [
+          40.19,
+          28.16
+        ],
+        [
+          36.06,
+          24.53
+        ]
+      ],
+      "weight": 0.244,
+      "opacity": 0.841,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s09",
+      "points": [
+        [
+          67.38,
+          68.7
+        ],
+        [
+          63.4,
+          80.37
+        ],
+        [
+          64.6,
+          83.33
+        ],
+        [
+          63.58,
+          89.54
+        ]
+      ],
+      "weight": 0.543,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s10",
+      "points": [
+        [
+          54.31,
+          43.3
+        ],
+        [
+          59.05,
+          50.64
+        ],
+        [
+          64.45,
+          57.03
+        ],
+        [
+          67.01,
+          61.94
+        ],
+        [
+          67.36,
+          66.34
+        ],
+        [
+          65.94,
+          73.23
+        ]
+      ],
+      "weight": 0.496,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s11",
+      "points": [
+        [
+          39.76,
+          69.61
+        ],
+        [
+          45.2,
+          68.12
+        ],
+        [
+          45.48,
+          72.91
+        ],
+        [
+          46.26,
+          75.42
+        ],
+        [
+          46.09,
+          79.93
+        ],
+        [
+          45.85,
+          86.37
+        ]
+      ],
+      "weight": 0.29,
+      "opacity": 0.886,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s12",
+      "points": [
+        [
+          49.82,
+          63.29
+        ],
+        [
+          42.03,
+          61.85
+        ],
+        [
+          37.01,
+          64.37
+        ],
+        [
+          32.72,
+          67.49
+        ],
+        [
+          30.92,
+          74.43
+        ],
+        [
+          31.95,
+          82.22
+        ]
+      ],
+      "weight": 0.298,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s13",
+      "points": [
+        [
+          57.57,
+          17.3
+        ],
+        [
+          53.99,
+          29.73
+        ],
+        [
+          51.46,
+          32.77
+        ],
+        [
+          55.12,
+          42.76
+        ]
+      ],
+      "weight": 0.326,
+      "opacity": 0.988,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s14",
+      "points": [
+        [
+          30.62,
+          28.28
+        ],
+        [
+          37.42,
+          34.53
+        ],
+        [
+          36.75,
+          39.11
+        ],
+        [
+          34.66,
+          44.71
+        ],
+        [
+          35.1,
+          52.1
+        ],
+        [
+          39.43,
+          59.57
+        ]
+      ],
+      "weight": 0.247,
+      "opacity": 0.893,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s15",
+      "points": [
+        [
+          31.49,
+          12.1
+        ],
+        [
+          38.2,
+          17.18
+        ],
+        [
+          42.31,
+          15.77
+        ],
+        [
+          49.43,
+          15.98
+        ],
+        [
+          54.03,
+          17.0
+        ]
+      ],
+      "weight": 0.284,
+      "opacity": 0.854,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s16",
+      "points": [
+        [
+          45.05,
+          74.12
+        ],
+        [
+          45.55,
+          73.49
+        ],
+        [
+          47.8,
+          79.77
+        ],
+        [
+          51.19,
+          83.25
+        ]
+      ],
+      "weight": 0.234,
+      "opacity": 0.951,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s17",
+      "points": [
+        [
+          44.98,
+          25.25
+        ],
+        [
+          46.75,
+          24.78
+        ],
+        [
+          47.1,
+          25.48
+        ],
+        [
+          46.4,
+          26.43
+        ]
+      ],
+      "weight": 1.541,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s18",
+      "points": [
+        [
+          40.14,
+          75.58
+        ],
+        [
+          39.6,
+          70.08
+        ],
+        [
+          36.72,
+          73.55
+        ],
+        [
+          37.19,
+          77.18
+        ],
+        [
+          38.87,
+          81.23
+        ],
+        [
+          38.81,
+          81.21
+        ]
+      ],
+      "weight": 0.248,
+      "opacity": 0.752,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s19",
+      "points": [
+        [
+          45.55,
+          40.33
+        ],
+        [
+          43.81,
+          43.25
+        ],
+        [
+          40.91,
+          45.71
+        ]
+      ],
+      "weight": 0.256,
+      "opacity": 0.831,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "i6_s20",
+      "points": [
+        [
+          35.64,
+          17.27
+        ],
+        [
+          32.77,
+          19.8
+        ],
+        [
+          31.99,
+          25.51
+        ],
+        [
+          31.92,
+          29.81
+        ]
+      ],
+      "weight": 0.227,
+      "opacity": 0.788,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s21",
+      "points": [
+        [
+          44.35,
+          30.85
+        ],
+        [
+          44.05,
+          31.02
+        ],
+        [
+          43.4,
+          31.84
+        ]
+      ],
+      "weight": 0.25,
+      "opacity": 0.862,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "i6_s22",
+      "points": [
+        [
+          32.91,
+          84.1
+        ],
+        [
+          36.75,
+          87.86
+        ],
+        [
+          40.19,
+          89.76
+        ]
+      ],
+      "weight": 0.258,
+      "opacity": 0.614,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "i6_s23",
+      "points": [
+        [
+          46.86,
+          68.46
+        ],
+        [
+          49.03,
+          69.92
+        ],
+        [
+          49.15,
+          70.37
+        ]
+      ],
+      "weight": 0.249,
+      "opacity": 0.939,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "i6_s24",
+      "points": [
+        [
+          53.96,
+          23.51
+        ],
+        [
+          55.61,
+          25.89
+        ],
+        [
+          55.07,
+          28.57
+        ]
+      ],
+      "weight": 0.355,
+      "opacity": 0.99,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "i6_s25",
+      "points": [
+        [
+          52.43,
+          65.93
+        ],
+        [
+          51.77,
+          64.57
+        ],
+        [
+          53.37,
+          67.39
+        ],
+        [
+          54.55,
+          70.7
+        ],
+        [
+          53.72,
+          73.33
+        ]
+      ],
+      "weight": 0.228,
+      "opacity": 0.874,
+      "closed": false,
+      "category": "body"
+    },
+    {
+      "name": "i6_s26",
+      "points": [
+        [
+          39.62,
+          77.69
+        ],
+        [
+          39.74,
+          77.23
+        ],
+        [
+          39.83,
+          76.37
+        ],
+        [
+          39.72,
+          77.24
+        ]
+      ],
+      "weight": 0.257,
+      "opacity": 0.712,
+      "closed": false,
+      "category": "detail"
+    },
+    {
+      "name": "i6_s27",
+      "points": [
+        [
+          37.64,
+          57.4
+        ],
+        [
+          37.7,
+          60.28
+        ],
+        [
+          38.64,
+          63.0
+        ]
+      ],
+      "weight": 0.264,
+      "opacity": 0.94,
+      "closed": false,
+      "category": "detail"
+    }
+  ]
+}

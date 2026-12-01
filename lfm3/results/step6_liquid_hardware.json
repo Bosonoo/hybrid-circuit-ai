@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-01 19:39:24",
+  "date": "2026-12-01 20:18:36",
   "port": "COM5",
   "frames_sent": 10000,
-  "wall_seconds": 10.19,
+  "wall_seconds": 10.18,
   "all_real_commands_passed": false,
   "checks": [
     {
       "cmd": "01",
       "prompt": "Could you make line one a bit brighter?",
-      "sim_dduty": 0.79,
-      "real_dduty": -0.04,
+      "sim_dduty": 2.73,
+      "real_dduty": 4.1,
       "sim_drate_hz": -0.0,
-      "real_drate_hz": -0.02,
-      "real_line_moved_right_way": false
+      "real_drate_hz": -0.0,
+      "real_line_moved_right_way": true
     },
     {
       "cmd": "11",
       "prompt": "Could you speed up line two?",
-      "sim_dduty": 0.03,
-      "real_dduty": 0.58,
-      "sim_drate_hz": 0.07,
-      "real_drate_hz": 0.06,
-      "real_line_moved_right_way": false
+      "sim_dduty": 0.01,
+      "real_dduty": -0.15,
+      "sim_drate_hz": 0.65,
+      "real_drate_hz": 0.65,
+      "real_line_moved_right_way": true
     },
     {
       "cmd": "00",
       "prompt": "Could you take line one slightly dimmer?",
-      "sim_dduty": -1.01,
-      "real_dduty": -0.94,
-      "sim_drate_hz": -0.0,
+      "sim_dduty": -0.68,
+      "real_dduty": -0.6,
+      "sim_drate_hz": 0.0,
       "real_drate_hz": 0.01,
       "real_line_moved_right_way": false
     },
     {
       "cmd": "10",
       "prompt": "Could you slow down line two?",
-      "sim_dduty": -0.06,
-      "real_dduty": -0.16,
-      "sim_drate_hz": -0.05,
-      "real_drate_hz": -0.05,
+      "sim_dduty": -0.04,
+      "real_dduty": -0.17,
+      "sim_drate_hz": -0.31,
+      "real_drate_hz": -0.3,
       "real_line_moved_right_way": false
     }
   ]

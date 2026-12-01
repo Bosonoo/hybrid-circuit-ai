@@ -37,6 +37,11 @@ lfm3/artist_state/studio_round_*.png
 lfm3/artist_state/real_stage1*.png
 lfm3/artist_state/cat_real_board_raw.png
 lfm3/freehand_state/*/round_*.png
+lfm3/evo_state/*/gen_*.png
+lfm3/evo_state/*/_cand.png
+lfm3/evo_state/*/*_blind.png
+lfm3/evo_state/*/evolved_preview.png
+lfm3/memory_state/
 hybrid-circuit-model/hybrid-circuit-model/runs/ear/
 hybrid-circuit-model/hybrid-circuit-model/runs/motor/
 *.wav

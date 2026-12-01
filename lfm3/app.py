@@ -98,6 +98,7 @@ class App:
         self.root = root
         self.lm = None
         self.board = None             # BoardClient once started; False if it couldn't start
+        self.memory = None            # PersistentHeldMemory once loaded; False if weights absent
         self.history: list[dict] = []
         self.jobs: queue.Queue = queue.Queue()
         self.ui: queue.Queue = queue.Queue()
@@ -141,11 +142,13 @@ class App:
         ttk.Checkbutton(opts, text="Show what it heard", variable=self.show_heard).pack(side="left", padx=(12, 0))
         self.use_board = tk.BooleanVar(value=True)
         ttk.Checkbutton(opts, text="Board tools", variable=self.use_board).pack(side="left", padx=(12, 0))
-        ttk.Label(opts, text="Mic:").pack(side="left", padx=(16, 4))
+        self.use_mem = tk.BooleanVar(value=(HERE / "parts" / "held_state_question.safetensors").exists())
+        ttk.Checkbutton(opts, text="Held memory", variable=self.use_mem).pack(side="left", padx=(12, 0))
+        ttk.Label(opts, text="Mic:").pack(side="left", padx=(12, 4))
         self.mics = self._list_mics()
         self.mic = tk.StringVar(value=next(iter(self.mics), ""))
         ttk.Combobox(opts, textvariable=self.mic, values=list(self.mics), state="readonly",
-                     width=34).pack(side="left")
+                     width=28).pack(side="left")
         ttk.Button(opts, text="New chat", command=self.new_chat).pack(side="right")
         ttk.Button(opts, text="Stop audio", command=self.stop_audio).pack(side="right", padx=6)
 
@@ -211,7 +214,19 @@ class App:
         from lfm3_core import Lfm3
         t0 = time.perf_counter()
         self.lm = Lfm3().load()
-        msg = f"Ready on {self.lm.device.upper()} ({self.lm.vram_gb():.1f} GB). Type, or hold the button / F9 and speak."
+        mem_note = ""
+        if (HERE / "parts" / "held_state_question.safetensors").exists():
+            try:
+                from memory_store import PersistentHeldMemory
+                self.memory = PersistentHeldMemory(self.lm)
+                mem_note = f" | Held memory v{self.memory.version}"
+                log(f"held memory loaded v{self.memory.version}")
+            except Exception as exc:
+                self.memory = False
+                log(f"held memory load failed: {exc!r}")
+        else:
+            self.memory = False
+        msg = f"Ready on {self.lm.device.upper()} ({self.lm.vram_gb():.1f} GB){mem_note}. Type, or hold F9 and speak."
         log(f"loaded in {time.perf_counter() - t0:.1f}s, vram {self.lm.vram_gb():.2f} GB")
         self.ui.put(("status", msg))
 
@@ -248,7 +263,7 @@ class App:
                 self._play(spoken.audio)
         self.ui.put(("status", f"Ready. Last reply took {r.seconds:.1f} s."))
 
-    def _reply(self, speak: bool, board: bool = False):
+    def _reply(self, speak: bool, board: bool = False, use_mem: bool = False):
         if board and self._board_client() is not None:
             return self._board_reply(speak)
         mode = "interleaved" if speak else "text"
@@ -256,8 +271,11 @@ class App:
         plain = [m for m in self.history if m.get("role") != "tool" and "tool_calls" not in m]  # board tools off
         conv = [{"role": "system", "content": f"{SYSTEM} {MODE_PROMPT[mode]}"}] + trim_history(plain, MAX_HISTORY)
         self.ui.put(("status", "Thinking..."))
-        r = self.lm.generate(conv, mode=mode, max_new_tokens=1024)
-        log(f"reply mode={mode} tokens={r.new_tokens} {r.seconds:.2f}s audio={r.audio_seconds:.1f}s")
+        if use_mem and self.memory:
+            r = self.memory.generate_with_memory(conv, mode=mode, max_new_tokens=1024)
+        else:
+            r = self.lm.generate(conv, mode=mode, max_new_tokens=1024)
+        log(f"reply mode={mode} mem={bool(use_mem and self.memory)} tokens={r.new_tokens} {r.seconds:.2f}s audio={r.audio_seconds:.1f}s")
         self.history.append({"role": "assistant", "content": r.text})
         self.ui.put(("bot", r.text or "(no text)"))
         if r.audio is not None and speak:
@@ -265,7 +283,7 @@ class App:
             self._play(r.audio)
         self.ui.put(("status", f"Ready. Last reply took {r.seconds:.1f} s."))
 
-    def _voice_turn(self, audio16k: np.ndarray, speak: bool, show_heard: bool, board: bool = False):
+    def _voice_turn(self, audio16k: np.ndarray, speak: bool, show_heard: bool, board: bool = False, use_mem: bool = False):
         from lfm3_core import Lfm3
         if show_heard:
             heard = self.lm.asr(audio16k, max_new_tokens=256).text
@@ -273,7 +291,7 @@ class App:
         else:
             self.ui.put(("you", f"🎤 voice message, {len(audio16k) / 16000:.1f} s"))
         self.history.append({"role": "user", "content": [Lfm3.audio_part(audio16k)]})
-        self._reply(speak, board)
+        self._reply(speak, board, use_mem)
 
     def _play(self, audio: np.ndarray):
         import sounddevice as sd
@@ -328,8 +346,8 @@ class App:
         self._add("you", text)
         self.history.append({"role": "user", "content": text})
         self._set_busy(True)
-        speak, board = self.speak.get(), self.use_board.get()
-        self.jobs.put(lambda: self._reply(speak, board))
+        speak, board, use_mem = self.speak.get(), self.use_board.get(), self.use_mem.get()
+        self.jobs.put(lambda: self._reply(speak, board, use_mem))
 
     def start_rec(self):
         if self.recording or self.busy or self.lm is None:
@@ -376,8 +394,8 @@ class App:
         audio16k = to_16k(audio, self.rec_rate)
         self._set_busy(True)
         self.status.set("Listening done. Thinking...")
-        speak, show, board = self.speak.get(), self.show_heard.get(), self.use_board.get()
-        self.jobs.put(lambda: self._voice_turn(audio16k, speak, show, board))
+        speak, show, board, use_mem = self.speak.get(), self.show_heard.get(), self.use_board.get(), self.use_mem.get()
+        self.jobs.put(lambda: self._voice_turn(audio16k, speak, show, board, use_mem))
 
     def stop_audio(self):
         try:
@@ -389,11 +407,25 @@ class App:
     def new_chat(self):
         if self.busy:
             return
+        old_hist = list(self.history)
         self.history.clear()
         self.view.configure(state="normal")
         self.view.delete("1.0", "end")
         self.view.configure(state="disabled")
-        self.status.set("New chat. Ready.")
+        if self.use_mem.get() and self.memory and old_hist:
+            self._set_busy(True)
+            self.status.set("Committing session to held-state memory (no transcript saved)...")
+            def _commit():
+                info = self.memory.commit_session(old_hist)
+                log(f"held memory commit: {info}")
+                if info.get("committed"):
+                    self.ui.put(("note", f"🧠 Committed session to held-state memory v{info['version']} (mean gate {info['mean_gate']}; transcript wiped)."))
+                    self.ui.put(("status", f"New chat (held memory v{info['version']}). Ready."))
+                else:
+                    self.ui.put(("status", "New chat. Ready."))
+            self.jobs.put(_commit)
+        else:
+            self.status.set("New chat. Ready.")
 
     def close(self):
         self.stop_audio()

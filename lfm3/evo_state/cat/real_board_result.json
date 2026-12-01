@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01 20:28:02",
+  "subject": "cat",
+  "generations": 160,
+  "real_board_fitness": 12.5833,
+  "real_board_rec_margin": 1.0,
+  "real_board_art_margin": -0.0,
+  "blind_recognition_real_board": "Cat",
+  "seconds": 104.4,
+  "frames_per_s": 976,
+  "worst_lag_ms": 12.0,
+  "commands": 162,
+  "online_updates": 79,
+  "stroke_results": [
+    {
+      "stroke": "s1",
+      "category": "body",
+      "seconds": 4.13,
+      "commands": 17,
+      "points": 74,
+      "mean_err_px": 3.6,
+      "max_err_px": 10.4
+    },
+    {
+      "stroke": "s2",
+      "category": "body",
+      "seconds": 3.81,
+      "commands": 14,
+      "points": 94,
+      "mean_err_px": 6.5,
+      "max_err_px": 13.9
+    },
+    {
+      "stroke": "s3",
+      "category": "body",
+      "seconds": 5.43,
+      "commands": 23,
+      "points": 134,
+      "mean_err_px": 8.8,
+      "max_err_px": 28.4
+    },
+    {
+      "stroke": "s4",
+      "category": "body",
+      "seconds": 3.89,
+      "commands": 19,
+      "points": 96,
+      "mean_err_px": 7.1,
+      "max_err_px": 12.1
+    },
+    {
+      "stroke": "s6",
+      "category": "body",
+      "seconds": 4.46,
+      "commands": 16,
+      "points": 110,
+      "mean_err_px": 8.2,
+      "max_err_px": 17.0
+    },
+    {
+      "stroke": "s759",
+      "category": "detail",
+      "seconds": 4.51,
+      "commands": 15,
+      "points": 111,
+      "mean_err_px": 6.7,
+      "max_err_px": 14.8
+    },
+    {
+      "stroke": "s441",
+      "category": "detail",
+      "seconds": 4.29,
+      "commands": 12,
+      "points": 81,
+      "mean_err_px": 7.9,
+      "max_err_px": 15.3
+    },
+    {
+      "stroke": "s442",
+      "category": "body",
+      "seconds": 4.87,
+      "commands": 20,
+      "points": 120,
+      "mean_err_px": 5.9,
+      "max_err_px": 20.3
+    },
+    {
+      "stroke": "s782",
+      "category": "body",
+      "seconds": 3.78,
+      "commands": 16,
+      "points": 93,
+      "mean_err_px": 9.3,
+      "max_err_px": 17.5
+    },
+    {
+      "stroke": "s249",
+      "category": "detail",
+      "seconds": 2.85,
+      "commands": 10,
+      "points": 70,
+      "mean_err_px": 3.8,
+      "max_err_px": 7.9
+    }
+  ],
+  "final_image": "cat_evo_real_board.png",
+  "diagnostic_image": "cat_evo_real_diagnostic.png"
+}

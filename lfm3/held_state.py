@@ -166,9 +166,9 @@ class Door:
         if not (r.any() or w.any()):
             return None
         out = output.clone()
-        if r.any():
+        if r.any() and self.read is not None:
             out[r] = self.read.reshape(-1, out.shape[-1]).to(out.dtype)
-        if w.any():
+        if w.any() and self.write is not None:
             out[w] = self.write.reshape(-1, out.shape[-1]).to(out.dtype)
         return out
 
@@ -287,16 +287,25 @@ def load_lm():
 def train(args):
     lm = load_lm()
     memory = Memory(lm)
+    ckpt = PARTS / f"held_state_{args.place}.safetensors"
+    if args.resume and ckpt.exists():
+        memory.load(ckpt)
+        print(f"Resumed weights from {ckpt}", flush=True)
     opt = torch.optim.AdamW(memory.mem.parameters(), lr=args.lr, weight_decay=0.0)
     rng = np.random.default_rng(args.seed)
     torch.manual_seed(args.seed)
     log, best = [], (-1.0, None)
+    if args.resume and ckpt.exists():
+        dev0, _ = evaluate(memory, args.place, "train", 60, seed=10_000)
+        best = (dev0["held"], 0)
+        print(f"  baseline resumed dev: {dev0}", flush=True)
     t0 = time.perf_counter()
     for step in range(1, args.steps + 1):
         lives = [make_life(rng, "train") for _ in range(args.batch)]
         loss = memory.loss(lives, args.place)
+        warmup = 1.0 if args.resume else min(1.0, step / 100)
         for g in opt.param_groups:
-            g["lr"] = args.lr * min(1.0, step / 100) * (0.1 + 0.9 * (1 - step / args.steps))
+            g["lr"] = args.lr * warmup * (0.1 + 0.9 * (1 - step / args.steps))
         opt.zero_grad()
         loss.backward()
         torch.nn.utils.clip_grad_norm_(memory.mem.parameters(), 1.0)
@@ -342,6 +351,7 @@ if __name__ == "__main__":
     ap.add_argument("--lr", type=float, default=3e-4)
     ap.add_argument("--check-every", type=int, default=300)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--resume", action="store_true")
     ap.add_argument("--phrasings", choices=["train", "heldout"], default="heldout")
     ap.add_argument("--n", type=int, default=200)
     a = ap.parse_args()

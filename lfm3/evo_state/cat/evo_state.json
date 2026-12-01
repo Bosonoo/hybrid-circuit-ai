@@ -1,0 +1,596 @@
+{
+  "updated_at": "2026-12-01 20:26:04",
+  "subject": "cat",
+  "slug": "cat",
+  "generations": 160,
+  "best_fitness": 13.4834,
+  "best_rec_margin": 1.0,
+  "best_art_margin": -0.0,
+  "blind_recognition_final": "Cat",
+  "best_genome": [
+    {
+      "name": "s1",
+      "points": [
+        [
+          29.0,
+          77.5
+        ],
+        [
+          29.2,
+          74.5
+        ],
+        [
+          35.8,
+          75.6
+        ],
+        [
+          39.3,
+          71.7
+        ],
+        [
+          50.6,
+          69.0
+        ]
+      ],
+      "weight": 1.25,
+      "closed": false
+    },
+    {
+      "name": "s2",
+      "points": [
+        [
+          47.7,
+          28.9
+        ],
+        [
+          65.1,
+          20.8
+        ],
+        [
+          70.9,
+          23.6
+        ],
+        [
+          73.6,
+          32.1
+        ]
+      ],
+      "weight": 0.96,
+      "closed": false
+    },
+    {
+      "name": "s3",
+      "points": [
+        [
+          65.7,
+          73.9
+        ],
+        [
+          64.6,
+          42.3
+        ],
+        [
+          51.9,
+          29.6
+        ]
+      ],
+      "weight": 1.3,
+      "closed": false
+    },
+    {
+      "name": "s4",
+      "points": [
+        [
+          25.4,
+          47.3
+        ],
+        [
+          27.1,
+          60.6
+        ],
+        [
+          43.4,
+          66.5
+        ]
+      ],
+      "weight": 0.91,
+      "closed": false
+    },
+    {
+      "name": "s6",
+      "points": [
+        [
+          26.3,
+          38.1
+        ],
+        [
+          37.3,
+          45.4
+        ],
+        [
+          49.0,
+          42.0
+        ],
+        [
+          60.3,
+          46.8
+        ]
+      ],
+      "weight": 0.99,
+      "closed": false
+    },
+    {
+      "name": "s759",
+      "points": [
+        [
+          76.7,
+          81.6
+        ],
+        [
+          74.8,
+          73.0
+        ],
+        [
+          63.5,
+          78.5
+        ]
+      ],
+      "weight": 0.95,
+      "closed": false
+    },
+    {
+      "name": "s441",
+      "points": [
+        [
+          25.7,
+          60.1
+        ],
+        [
+          29.7,
+          60.1
+        ],
+        [
+          34.1,
+          69.5
+        ],
+        [
+          23.3,
+          67.2
+        ]
+      ],
+      "weight": 1.07,
+      "closed": false
+    },
+    {
+      "name": "s442",
+      "points": [
+        [
+          57.0,
+          79.2
+        ],
+        [
+          56.0,
+          71.1
+        ],
+        [
+          62.1,
+          66.7
+        ],
+        [
+          61.9,
+          52.9
+        ],
+        [
+          60.0,
+          51.7
+        ]
+      ],
+      "weight": 1.45,
+      "closed": false
+    },
+    {
+      "name": "s782",
+      "points": [
+        [
+          38.2,
+          51.7
+        ],
+        [
+          32.2,
+          63.9
+        ],
+        [
+          38.4,
+          70.7
+        ],
+        [
+          44.3,
+          70.0
+        ]
+      ],
+      "weight": 0.85,
+      "closed": false
+    },
+    {
+      "name": "s249",
+      "points": [
+        [
+          46.1,
+          56.8
+        ],
+        [
+          37.8,
+          61.4
+        ],
+        [
+          40.2,
+          70.7
+        ]
+      ],
+      "weight": 1.09,
+      "closed": false
+    }
+  ],
+  "history": [
+    {
+      "gen": 0,
+      "fitness": -23.3652,
+      "min_prob": 0.0,
+      "mean_margin": -19.1741,
+      "n_strokes": 8,
+      "blind": "Bird"
+    },
+    {
+      "gen": 1,
+      "fitness": -23.2414,
+      "rec_margin": 0.0,
+      "art_margin": -20.0884,
+      "n_strokes": 8,
+      "blind": "Bird"
+    },
+    {
+      "gen": 2,
+      "fitness": -17.9198,
+      "rec_margin": 0.0,
+      "art_margin": -17.4281,
+      "n_strokes": 8,
+      "blind": "Bird"
+    },
+    {
+      "gen": 3,
+      "fitness": -17.5448,
+      "rec_margin": 0.0,
+      "art_margin": -17.1859,
+      "n_strokes": 8,
+      "blind": "Bird"
+    },
+    {
+      "gen": 6,
+      "fitness": -16.2964,
+      "rec_margin": 0.0,
+      "art_margin": -16.0064,
+      "n_strokes": 8,
+      "blind": "Bird"
+    },
+    {
+      "gen": 9,
+      "fitness": -15.7237,
+      "rec_margin": 0.0,
+      "art_margin": -15.7045,
+      "n_strokes": 8,
+      "blind": "Bird"
+    },
+    {
+      "gen": 10,
+      "fitness": -15.4981,
+      "rec_margin": 0.0,
+      "art_margin": -15.1528,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 11,
+      "fitness": -15.4822,
+      "rec_margin": 0.0,
+      "art_margin": -15.3872,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 15,
+      "fitness": -15.2498,
+      "rec_margin": 0.0,
+      "art_margin": -15.1955,
+      "n_strokes": 8,
+      "blind": "Bird"
+    },
+    {
+      "gen": 16,
+      "fitness": -15.2454,
+      "rec_margin": 0.0,
+      "art_margin": -15.1371,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 17,
+      "fitness": -14.585,
+      "rec_margin": 0.0,
+      "art_margin": -14.5579,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 25,
+      "fitness": -14.2642,
+      "rec_margin": 0.0,
+      "art_margin": -14.2187,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 32,
+      "fitness": -13.7806,
+      "rec_margin": 0.0,
+      "art_margin": -13.6556,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 43,
+      "fitness": -13.544,
+      "rec_margin": 0.0,
+      "art_margin": -12.8925,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 50,
+      "fitness": -13.4432,
+      "rec_margin": 0.0,
+      "art_margin": -12.5089,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 57,
+      "fitness": -13.2633,
+      "rec_margin": 0.0,
+      "art_margin": -12.5101,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 58,
+      "fitness": -13.0763,
+      "rec_margin": 0.0,
+      "art_margin": -12.2251,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 63,
+      "fitness": -12.5604,
+      "rec_margin": 0.0,
+      "art_margin": -11.9672,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 74,
+      "fitness": -10.4658,
+      "rec_margin": 0.0,
+      "art_margin": -9.6636,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 77,
+      "fitness": -8.2491,
+      "rec_margin": 0.0003,
+      "art_margin": -6.726,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 79,
+      "fitness": -4.8217,
+      "rec_margin": 0.008,
+      "art_margin": -4.2987,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 86,
+      "fitness": -4.2328,
+      "rec_margin": 0.0143,
+      "art_margin": -4.0905,
+      "n_strokes": 8,
+      "blind": null
+    },
+    {
+      "gen": 89,
+      "fitness": -2.0964,
+      "rec_margin": 0.1094,
+      "art_margin": -1.9183,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 94,
+      "fitness": -1.6876,
+      "rec_margin": 0.1561,
+      "art_margin": -1.261,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 95,
+      "fitness": -0.6192,
+      "rec_margin": 0.35,
+      "art_margin": 4.5949,
+      "n_strokes": 9,
+      "blind": null
+    },
+    {
+      "gen": 96,
+      "fitness": -0.1732,
+      "rec_margin": 0.4568,
+      "art_margin": 6.5089,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 98,
+      "fitness": -0.0034,
+      "rec_margin": 0.4992,
+      "art_margin": 6.0847,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 99,
+      "fitness": 6.1868,
+      "rec_margin": 0.9979,
+      "art_margin": 8.7767,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 100,
+      "fitness": 10.4278,
+      "rec_margin": 1.0,
+      "art_margin": 11.3978,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 103,
+      "fitness": 10.6087,
+      "rec_margin": 1.0,
+      "art_margin": 11.2551,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 106,
+      "fitness": 10.7363,
+      "rec_margin": 1.0,
+      "art_margin": 11.3388,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 108,
+      "fitness": 11.3925,
+      "rec_margin": 1.0,
+      "art_margin": 11.4776,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 112,
+      "fitness": 11.7032,
+      "rec_margin": 1.0,
+      "art_margin": 12.4276,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 117,
+      "fitness": 12.3253,
+      "rec_margin": 1.0,
+      "art_margin": 12.9058,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 118,
+      "fitness": 12.3609,
+      "rec_margin": 1.0,
+      "art_margin": 12.9108,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 119,
+      "fitness": 12.7922,
+      "rec_margin": 1.0,
+      "art_margin": 13.1426,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 120,
+      "fitness": 13.0621,
+      "rec_margin": 1.0,
+      "art_margin": 13.1547,
+      "n_strokes": 9,
+      "blind": "Cat"
+    },
+    {
+      "gen": 126,
+      "fitness": 13.3349,
+      "rec_margin": 1.0,
+      "art_margin": 13.3494,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 127,
+      "fitness": 13.5128,
+      "rec_margin": 1.0,
+      "art_margin": 13.5409,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 129,
+      "fitness": 13.5169,
+      "rec_margin": 1.0,
+      "art_margin": 13.5294,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 132,
+      "fitness": 13.6353,
+      "rec_margin": 1.0,
+      "art_margin": 13.6498,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 138,
+      "fitness": 13.7135,
+      "rec_margin": 1.0,
+      "art_margin": 13.7305,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 150,
+      "fitness": 13.7784,
+      "rec_margin": 1.0,
+      "art_margin": 13.8529,
+      "n_strokes": 10,
+      "blind": "Cat"
+    },
+    {
+      "gen": 154,
+      "fitness": 13.8087,
+      "rec_margin": 1.0,
+      "art_margin": 13.8222,
+      "n_strokes": 10,
+      "blind": null
+    },
+    {
+      "gen": 158,
+      "fitness": 13.873,
+      "rec_margin": 1.0,
+      "art_margin": 13.9038,
+      "n_strokes": 10,
+      "blind": null
+    }
+  ]
+}

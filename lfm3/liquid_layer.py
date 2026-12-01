@@ -437,7 +437,7 @@ READBACK_Q = [
 READBACK_Q_HELDOUT = "From your internal circuit voltages, what just happened to your lines?"
 
 
-def train_and_eval_native(steps: int = 320, lr: float = 1e-3, seed: int = 0):
+def train_and_eval_native(steps: int = 320, lr: float = 1e-3, seed: int = 0, resume: bool = False):
     """Train bidirectional Layer-14 LiquidCircuit inside frozen LFM3-Omni-2B!
 
     Two simultaneous native objectives (ZERO extra body tokens in the prompt!):
@@ -456,6 +456,10 @@ def train_and_eval_native(steps: int = 320, lr: float = 1e-3, seed: int = 0):
     tok = lm.processor.tokenizer
 
     branch = LiquidLayerBranch(substeps=10, dt=0.001, trainable_circuit=False).install(lm.model)
+    ckpt = PARTS / "step6_liquid_layer14.safetensors"
+    if resume and ckpt.exists():
+        branch.load(ckpt)
+        print(f"Resumed Layer-14 liquid circuit from {ckpt}", flush=True)
     opt = torch.optim.AdamW([p for p in branch.parameters() if p.requires_grad], lr=lr, weight_decay=1e-4)
     rng = np.random.default_rng(seed)
     torch.manual_seed(seed)
@@ -519,12 +523,13 @@ def train_and_eval_native(steps: int = 320, lr: float = 1e-3, seed: int = 0):
             loss_ode = F.relu(0.08 - tgt_dir * dm1) ** 2 + 4.0 * (dm2 ** 2)
         elif tgt_line == 1:
             u_tgt = torch.tensor([+1.0, float(tgt_dir)], device=lm.device)
-            loss_ode = F.relu(0.05 - tgt_dir * dm2) ** 2 + 4.0 * (dm1 ** 2)
+            # Line 2's M2 has smaller step gain than M1 -> weight dm2 harder so W=+1 opens cleanly
+            loss_ode = 3.0 * (F.relu(0.055 - tgt_dir * dm2) ** 2) + 4.0 * (dm1 ** 2)
         else:
             u_tgt = torch.tensor([0.0, 0.0], device=lm.device)
             loss_ode = 4.0 * (dm1 ** 2 + dm2 ** 2)
         loss_u = F.mse_loss(u_pulse.mean(dim=1)[0], u_tgt)
-        loss_motor = 20.0 * loss_ode + 0.5 * loss_u
+        loss_motor = 25.0 * loss_ode + 1.2 * loss_u
 
         # ---- Objective 2: Physical Circuit State -> alpha * W_out -> Layer 14 -> LFM3 Language ----
         # Train on the 4 active physical deviations (00/01/10/11); resting equilibrium gives exact 0 delta!
@@ -764,8 +769,13 @@ def run_hardware_verification(port: str = "COM5"):
         audio = rec.stop()
 
     y1k = to_1k(audio, rec.fs)
-    # Undo line-in AC coupling (using calibrated tau 51 ms, 73 ms)
-    x_rec = np.column_stack([unhighpass(y1k[:, 0], 0.051), unhighpass(y1k[:, 1], 0.073)])
+    # Undo line-in AC coupling (using calibrated tau 51 ms, 73 ms) and align start offset via cross-correlation
+    x_raw = np.column_stack([unhighpass(y1k[:, 0], 0.051), unhighpass(y1k[:, 1], 0.073)])
+    s_ref = sim_volts[:2000, 0] - sim_volts[:2000, 0].mean()
+    r_win = x_raw[:min(len(x_raw), 2800), 0]
+    r_win = r_win - r_win.mean()
+    lag = int(np.argmax(np.correlate(r_win, s_ref, mode="valid"))) if len(r_win) >= len(s_ref) else 0
+    x_rec = x_raw[lag:]
     r1_sim, f1_sim = crossings(sim_volts[:, 0])
     r2_sim, f2_sim = crossings(sim_volts[:, 1])
     r1_real, f1_real = crossings(x_rec[:, 0])
@@ -821,6 +831,7 @@ def main():
     ap.add_argument("--limit", type=int, default=10)
     ap.add_argument("--steps", type=int, default=320)
     ap.add_argument("--lr", type=float, default=1e-3)
+    ap.add_argument("--resume", action="store_true")
     ap.add_argument("--port", default="COM5")
     a = ap.parse_args()
     if a.cmd == "parity":
@@ -828,7 +839,7 @@ def main():
     elif a.cmd == "identity":
         check_identity(limit=a.limit)
     elif a.cmd == "train":
-        train_and_eval_native(steps=a.steps, lr=a.lr)
+        train_and_eval_native(steps=a.steps, lr=a.lr, resume=a.resume)
     elif a.cmd == "hardware":
         run_hardware_verification(port=a.port)
     return 0

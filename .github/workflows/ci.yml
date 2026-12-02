@@ -37,3 +37,6 @@ jobs:
 
       - name: Analytic vs numeric gradient checks
         run: python tests/test_gradients.py
+
+      - name: Fast exact CPU block solver parity & W1 suite
+        run: python tests/test_block_update.py

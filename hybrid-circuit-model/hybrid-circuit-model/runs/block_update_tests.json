@@ -1,0 +1,178 @@
+{
+  "tolerances": {
+    "one_step_V": 1e-12,
+    "free_run_V": 1e-09,
+    "report": 1e-06
+  },
+  "w1": {
+    "structure": "14 nodes: 11 solved alone, 1 coupled blocks (largest 3)",
+    "links": 42,
+    "rows": 8,
+    "steps": 5900,
+    "one_step_max_V": 1.5543122344752192e-15,
+    "free_run_max_V": 8.244571692017644e-12,
+    "voltage_span": [
+      -1.4102168938264261,
+      2.0387848393341432
+    ]
+  },
+  "grown_trial_1": {
+    "structure": "40 nodes: 25 solved alone, 7 coupled blocks (largest 3)",
+    "links": 220,
+    "rows": 8,
+    "steps": 4500,
+    "one_step_max_V": 3.219646771412954e-15,
+    "free_run_max_V": 4.226452521294277e-12,
+    "voltage_span": [
+      -1.410216574920304,
+      2.1059536559263394
+    ]
+  },
+  "random_circuits": {
+    "build_topology(seed=0)": {
+      "structure": "16 nodes: 0 solved alone, 1 coupled blocks (largest 16)",
+      "links": 79,
+      "rows": 4,
+      "steps": 1200,
+      "one_step_max_V": 4.884981308350689e-15,
+      "free_run_max_V": 5.4511950509095186e-14,
+      "voltage_span": [
+        0.0021577781794834827,
+        0.9676279024466845
+      ]
+    },
+    "build_topology(seed=1)": {
+      "structure": "16 nodes: 0 solved alone, 1 coupled blocks (largest 16)",
+      "links": 94,
+      "rows": 4,
+      "steps": 1200,
+      "one_step_max_V": 4.551914400963142e-15,
+      "free_run_max_V": 6.167288901792745e-14,
+      "voltage_span": [
+        0.015714535725255052,
+        0.9739700411195548
+      ]
+    },
+    "build_topology(seed=2)": {
+      "structure": "16 nodes: 0 solved alone, 1 coupled blocks (largest 16)",
+      "links": 93,
+      "rows": 4,
+      "steps": 1200,
+      "one_step_max_V": 4.884981308350689e-15,
+      "free_run_max_V": 5.939693181744587e-14,
+      "voltage_span": [
+        0.01847702724973921,
+        0.9863273880403983
+      ]
+    },
+    "build_topology(seed=3)": {
+      "structure": "16 nodes: 0 solved alone, 1 coupled blocks (largest 16)",
+      "links": 92,
+      "rows": 4,
+      "steps": 1200,
+      "one_step_max_V": 5.218048215738236e-15,
+      "free_run_max_V": 4.9404924595819466e-14,
+      "voltage_span": [
+        0.005259683233191148,
+        0.9809676559690529
+      ]
+    },
+    "rail-heavy, 60 nodes": {
+      "structure": "60 nodes: 45 solved alone, 7 coupled blocks (largest 3)",
+      "links": 668,
+      "rows": 4,
+      "steps": 1500,
+      "one_step_max_V": 4.107825191113079e-15,
+      "free_run_max_V": 1.6542323066914832e-14,
+      "voltage_span": [
+        -0.38495584881457473,
+        0.9874714548191245
+      ]
+    }
+  },
+  "w1_seven_tests": {
+    "seconds": {
+      "exact_step": 55.3,
+      "block_step": 57.7
+    },
+    "checks_on_block_step": {
+      "Direction >= 99% (each line moves the right way by >= 2% of its range)": true,
+      "Independence: other line within 1% of its range, >= 95% of commands": true,
+      "Line 1 peak voltage within 0.01 per command, >= 95%": true,
+      "Waves present in every window": true,
+      "Holding drift <= 1% of range per 10 s (brightness and rate)": true,
+      "Repeats and reversals >= 97%": true,
+      "Continuous state: halving the step or using the reference solver changes features by <= 1% of range": true
+    },
+    "holding_on_block_step": {
+      "brightness_max_pct_per_10s": 0.6594298526911985,
+      "brightness_median": 0.4999479164621082,
+      "rate_max_pct_per_10s": 0.5706080779779542,
+      "rate_median": 0.4312437133917182,
+      "peak_max_change": 4.6408463218128304e-05,
+      "waves_after_10s": 1.0
+    },
+    "max_difference_from_exact_step": 2.2620794126737565e-12,
+    "max_difference_from_stored_report": 1.8433352066971054e-08
+  },
+  "speed": {
+    "W1 (14 nodes)": {
+      "links": 42,
+      "structure": "14 nodes: 11 solved alone, 1 coupled blocks (largest 3)",
+      "block_step_uses": "exact_step",
+      "block_step_ms": 0.1502306000329554,
+      "block_path_ms": 0.16916925000259653,
+      "exact_step_ms": 0.3087859000079334,
+      "one_step_max_V": 1.1102230246251565e-16,
+      "times_faster": 2.1
+    },
+    "Grown Trial 1 (40 nodes)": {
+      "links": 220,
+      "structure": "40 nodes: 25 solved alone, 7 coupled blocks (largest 3)",
+      "block_step_uses": "block path",
+      "block_step_ms": 0.5305421999655664,
+      "block_path_ms": 0.5869670999236405,
+      "exact_step_ms": 1.085346599924378,
+      "one_step_max_V": 4.440892098500626e-16,
+      "times_faster": 2.0
+    },
+    "rail-heavy (100 nodes)": {
+      "links": 1114,
+      "structure": "100 nodes: 74 solved alone, 12 coupled blocks (largest 3)",
+      "block_step_uses": "block path",
+      "block_step_ms": 0.6625506000127643,
+      "block_path_ms": 0.6077355998568237,
+      "exact_step_ms": 29.932802502298728,
+      "one_step_max_V": 3.3306690738754696e-16,
+      "times_faster": 45.2
+    },
+    "rail-heavy (400 nodes)": {
+      "links": 4460,
+      "structure": "400 nodes: 290 solved alone, 50 coupled blocks (largest 3)",
+      "block_step_uses": "block path",
+      "block_step_ms": 0.8526563333968322,
+      "block_path_ms": 1.0943320001630732,
+      "exact_step_ms": 1562.0052500162274,
+      "one_step_max_V": 4.6074255521944e-15,
+      "times_faster": 1831.9
+    },
+    "rail-heavy (1600 nodes)": {
+      "links": 17844,
+      "structure": "1600 nodes: 1154 solved alone, 202 coupled blocks (largest 3)",
+      "block_step_uses": "block path",
+      "block_step_ms": 2.6447145000565797,
+      "block_path_ms": 2.423787000006996,
+      "exact_step_ms": null
+    }
+  },
+  "checks": {
+    "W1: one step within 1e-12 V of exact_step": true,
+    "W1: whole run within 1e-9 V of exact_step": true,
+    "Grown Trial 1 circuit: one step within 1e-12 V": true,
+    "Grown Trial 1 circuit: whole run within 1e-9 V": true,
+    "Random circuits: one step within 1e-12 V": true,
+    "W1's seven tests all pass on block_step": true,
+    "W1's test report matches exact_step's within 1e-6": true,
+    "block_step is faster on the grown circuit and at 400 nodes": true
+  }
+}

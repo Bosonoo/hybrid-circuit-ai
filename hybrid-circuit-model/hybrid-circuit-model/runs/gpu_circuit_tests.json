@@ -1,0 +1,228 @@
+{
+  "tolerances": {
+    "one_step_V": 1e-12,
+    "free_run_V": 1e-09,
+    "gradient_rel": 1e-05,
+    "feature_pct_of_range": 0.1,
+    "held_drift_rel": 0.01
+  },
+  "torch": "2.14.1+cu130",
+  "w1_wave_part": {
+    "links_left_out": [
+      "write_M1",
+      "write_M2"
+    ],
+    "step_1ms": {
+      "nodes": 14,
+      "links": 40,
+      "gate_signals": 17,
+      "rows": 8,
+      "steps": 3000,
+      "step_ms": 1.0,
+      "one_step_max_V": 1.9984014443252818e-15,
+      "free_run_max_V": 4.7979398232200765e-12,
+      "voltage_span": [
+        -3.7338927268931283,
+        2.6751383501955193
+      ]
+    },
+    "step_half_ms": {
+      "nodes": 14,
+      "links": 40,
+      "gate_signals": 17,
+      "rows": 8,
+      "steps": 2000,
+      "step_ms": 0.5,
+      "one_step_max_V": 1.0824674490095276e-15,
+      "free_run_max_V": 2.779776409056467e-12,
+      "voltage_span": [
+        -2.205369628896909,
+        2.205369628896909
+      ]
+    }
+  },
+  "random_rail_only": {
+    "nodes": 60,
+    "links": 720,
+    "gate_signals": 600,
+    "rows": 4,
+    "steps": 1500,
+    "step_ms": 1.0,
+    "one_step_max_V": 3.3306690738754696e-16,
+    "free_run_max_V": 1.887379141862766e-15,
+    "voltage_span": [
+      -0.14801205359902803,
+      0.9986210417453705
+    ]
+  },
+  "dense_written_out": {
+    "nodes": 24,
+    "links": 2352,
+    "gate_signals": 48,
+    "rows": 4,
+    "steps": 1000,
+    "step_ms": 1.0,
+    "one_step_max_V": 2.220446049250313e-16,
+    "free_run_max_V": 1.3322676295501878e-15,
+    "voltage_span": [
+      0.00038794823535448497,
+      0.9648434635216683
+    ]
+  },
+  "gradients": {
+    "worst_rel_err": 9.597209899294107e-08,
+    "checked": 35,
+    "parameters": [
+      "a",
+      "b",
+      "c",
+      "w_bias",
+      "w_dn",
+      "w_leak",
+      "w_up"
+    ],
+    "largest_gradient": 0.07321852632269724,
+    "smallest_gradient_checked": 0.0013916797717499604
+  },
+  "weights_32bit_state_64bit": {
+    "brightness_pct_of_range": 2.414423952434852e-06,
+    "rate_pct_of_range": 1.3060720400449053e-06,
+    "rows_with_a_rate": 8,
+    "max_state_diff_V": 4.207721566840128e-06
+  },
+  "held_node": {
+    "leak_conductance": [
+      0.0006660317912377041,
+      7.424853455114979e-07
+    ],
+    "exact_drift_V": [
+      0.007939385268675376,
+      8.909757992326834e-06
+    ],
+    "drift_V": {
+      "64-bit weights, 64-bit state": [
+        0.007939385268677768,
+        8.909756293085103e-06
+      ],
+      "32-bit weights, 64-bit state": [
+        0.007939385237080265,
+        8.909756401109803e-06
+      ],
+      "32-bit weights, 32-bit state": [
+        0.007748579978942849,
+        -2.384185793236071e-08
+      ]
+    },
+    "rel_error": {
+      "64-bit weights, 64-bit state": [
+        3.0130590624066465e-13,
+        1.9071693452817102e-07
+      ],
+      "32-bit weights, 64-bit state": [
+        3.979541128118385e-09,
+        1.785926208948423e-07
+      ],
+      "32-bit weights, 32-bit state": [
+        0.02403275357921521,
+        1.0026759265462535
+      ]
+    },
+    "isolated_node": {
+      "exact_charge_V": 0.02,
+      "charge_V": {
+        "64-bit weights, 64-bit state": 0.020000000000020002,
+        "32-bit weights, 64-bit state": 0.020000000000020002,
+        "32-bit weights, 32-bit state": 0.019967558979988087
+      },
+      "rel_error": {
+        "64-bit weights, 64-bit state": 1.0000680839006293e-12,
+        "32-bit weights, 64-bit state": 1.0000680839006293e-12,
+        "32-bit weights, 32-bit state": 0.0016220510005956687
+      }
+    }
+  },
+  "gpu": {
+    "device": "NVIDIA GeForce RTX 4080 SUPER",
+    "same_step_max_V": 1.1102230246251565e-16,
+    "w1_wave_part_16bit_weights": {
+      "brightness_pct_of_range": 0.01981796311793793,
+      "rate_pct_of_range": 0.02546035431696108,
+      "rows_with_a_rate": 8,
+      "max_state_diff_V": 0.0719616461708048
+    },
+    "inference": [
+      {
+        "nodes": 4096,
+        "links": 33562624,
+        "weights": "float32",
+        "ms_per_step": 0.5614350006605189,
+        "voltage_span": [
+          0.4420257454170428,
+          0.5581411200654819
+        ]
+      },
+      {
+        "nodes": 8192,
+        "links": 134234112,
+        "weights": "float32",
+        "ms_per_step": 1.8221616667384903,
+        "voltage_span": [
+          0.4405826088806165,
+          0.558677771993281
+        ]
+      },
+      {
+        "nodes": 8192,
+        "links": 134234112,
+        "weights": "float16",
+        "ms_per_step": 1.006071667264526,
+        "voltage_span": [
+          0.44069049740677557,
+          0.5578763516308316
+        ]
+      },
+      {
+        "nodes": 16384,
+        "links": 536903680,
+        "weights": "float16",
+        "ms_per_step": 3.4817149998464934,
+        "voltage_span": [
+          0.44603443234218987,
+          0.5576663523508931
+        ]
+      }
+    ],
+    "training_update": [
+      {
+        "nodes": 4096,
+        "links": 33562624,
+        "rows": 32,
+        "steps": 100,
+        "state": "float64",
+        "seconds": 0.5317293000407517,
+        "peak_MiB": 2277.5009765625,
+        "gradient_reached_weights": true
+      },
+      {
+        "nodes": 4096,
+        "links": 33562624,
+        "rows": 32,
+        "steps": 100,
+        "state": "float32",
+        "seconds": 0.4026738000102341,
+        "peak_MiB": 1481.8759765625,
+        "gradient_reached_weights": true
+      }
+    ]
+  },
+  "checks": {
+    "W1's wave part: one step within 1e-12 V of exact_step (1 ms and 0.5 ms steps)": true,
+    "W1's wave part: whole 3 s run within 1e-9 V of exact_step": true,
+    "Random rail-only circuit and dense circuit: one step within 1e-12 V": true,
+    "Gradients match finite differences within 1e-5": true,
+    "32-bit weights, 64-bit state: W1's wave features within 0.1% of range": true,
+    "32-bit weights, 64-bit state: a held node's drift within 1% of exact": true,
+    "A node with no links charges from a steady current exactly (within 1e-9)": true,
+    "The GPU takes the same step as the CPU within 1e-12 V": true
+  }
+}

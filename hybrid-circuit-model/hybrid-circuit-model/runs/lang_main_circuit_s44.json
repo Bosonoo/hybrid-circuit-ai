@@ -1,0 +1,66 @@
+{
+  "name": "main_circuit_s44",
+  "kind": "circuit",
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "nodes": 4096,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 44,
+    "vocab": 64
+  },
+  "nodes": 4096,
+  "links": 33038272,
+  "trainable": 33050626,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.359503014087677,
+      "held_out_bits": 1.4319805611846268,
+      "seconds": 1249.613777599996
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.2527003574371338,
+      "held_out_bits": 1.329701110880862,
+      "seconds": 2530.631165800034
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.2223119199275971,
+      "held_out_bits": 1.2982356394490888,
+      "seconds": 3835.9241357999854
+    }
+  ],
+  "held_out_bits": 1.2982356394490888,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 3835.9241357999854,
+  "finished": true,
+  "chars_per_second": 14435.321982313384,
+  "peak_GB": 6.654303073883057,
+  "gpu_free_GB_at_start": 14.7080078125,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "held_out_by_steps_per_char": {
+    "2": 1.3305502937686058,
+    "4": 1.2982356394490888,
+    "8": 1.4007413336025771
+  },
+  "held_out_bits_half_step": 1.4007413336025771,
+  "sample": "Once upon a time he was not a few so lonely. It was how to put it back to something new. She thought it was so big and he was surprised.\nBut then, the plane didn't listen to his friend again. She saw a great classroon, when she saw a big hole in the garden. She was brave and they were doing and proud. \n\"Stops, plea"
+}

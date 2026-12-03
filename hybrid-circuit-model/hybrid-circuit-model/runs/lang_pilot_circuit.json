@@ -1,0 +1,66 @@
+{
+  "name": "pilot_circuit",
+  "kind": "circuit",
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "nodes": 2048,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 42,
+    "vocab": 64
+  },
+  "nodes": 2048,
+  "links": 8130496,
+  "trainable": 8136706,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.4363078045845032,
+      "held_out_bits": 1.5024852778321953,
+      "seconds": 520.1901856999611
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.3416218638420105,
+      "held_out_bits": 1.4100531019190305,
+      "seconds": 1018.2994974999456
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.3114482140541077,
+      "held_out_bits": 1.3805953866692,
+      "seconds": 1514.7365278999787
+    }
+  ],
+  "held_out_bits": 1.3805953866692,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 1514.7365278999787,
+  "finished": true,
+  "chars_per_second": 36556.060397360656,
+  "peak_GB": 3.086691379547119,
+  "gpu_free_GB_at_start": 14.7080078125,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "held_out_by_steps_per_char": {
+    "2": 1.4193930100369196,
+    "4": 1.3805953866692,
+    "8": 1.5215218823443177
+  },
+  "held_out_bits_half_step": 1.5215218823443177,
+  "sample": "Once upon a time come home. \"Where dad will me!\" Lily said.\nAt the bus in the stars - he was about.\nThe sun said goodbye and fell to the pond. They both did not feel the tree and ran to the puppy. They sat down the store. They see a big ball and could help her. They were happy and a cake and felt the treat, but the"
+}

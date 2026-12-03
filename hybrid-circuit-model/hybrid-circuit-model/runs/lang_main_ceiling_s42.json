@@ -1,0 +1,50 @@
+{
+  "name": "main_ceiling_s42",
+  "kind": "ceiling",
+  "hidden": 3276,
+  "trainable": 33054904,
+  "matches_circuit_nodes": 4096,
+  "circuit_trainable": 33050626,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 2.087092492580414,
+      "held_out_bits": 2.4567369081640757,
+      "seconds": 107.22979980008677
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.9598636162281036,
+      "held_out_bits": 2.1149539063053746,
+      "seconds": 216.7766624999931
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.9187018311023711,
+      "held_out_bits": 2.026704583116757,
+      "seconds": 321.53869830002077
+    }
+  ],
+  "held_out_bits": 2.026704583116757,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 321.53917210001964,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 42,
+    "vocab": 64
+  },
+  "sample": "Once upon a time could said, \"She love him and cally. You reating for. Sug dom said. \"You's mom's they was make she was sai,\" Tom at the soung. She loved the smiled and Max closer. But it day on a back. He had and said, \"I don's name he taky want to he yould said, \"I want. They ad at the each way the old the fix to"
+}

@@ -1,0 +1,27 @@
+main_ceiling_s44: GRU with 3276 hidden units, 33,054,904 trainable (the circuit has 33,050,626); 1442 updates per pass, 4326 planned; floor 3.334 bits/char
+update    200/4326  pass  0.14  train 3.784 bits/char    0.3 min
+update    400/4326  pass  0.28  train 2.716 bits/char    0.5 min
+update    600/4326  pass  0.42  train 2.428 bits/char    0.7 min
+update    800/4326  pass  0.55  train 2.294 bits/char    1.0 min
+update   1000/4326  pass  0.69  train 2.225 bits/char    1.2 min
+update   1200/4326  pass  0.83  train 2.175 bits/char    1.5 min
+update   1400/4326  pass  0.97  train 2.137 bits/char    1.7 min
+after 1.00 passes: held-out 2.451 bits/char
+update   1600/4326  pass  1.11  train 2.108 bits/char    2.0 min
+update   1800/4326  pass  1.25  train 2.080 bits/char    2.2 min
+update   2000/4326  pass  1.39  train 2.059 bits/char    2.5 min
+update   2200/4326  pass  1.53  train 2.043 bits/char    2.7 min
+update   2400/4326  pass  1.66  train 2.034 bits/char    3.0 min
+update   2600/4326  pass  1.80  train 2.016 bits/char    3.2 min
+update   2800/4326  pass  1.94  train 2.007 bits/char    3.5 min
+after 2.00 passes: held-out 2.101 bits/char
+update   3000/4326  pass  2.08  train 1.989 bits/char    3.7 min
+update   3200/4326  pass  2.22  train 1.985 bits/char    4.0 min
+update   3400/4326  pass  2.36  train 1.981 bits/char    4.2 min
+update   3600/4326  pass  2.50  train 1.976 bits/char    4.5 min
+update   3800/4326  pass  2.64  train 1.968 bits/char    4.7 min
+update   4000/4326  pass  2.77  train 1.964 bits/char    5.0 min
+update   4200/4326  pass  2.91  train 1.959 bits/char    5.2 min
+update   4326/4326  pass  3.00  train 1.951 bits/char    5.4 min
+after 3.00 passes: held-out 2.048 bits/char
+done: held-out 2.048 bits/char in 5.4 min

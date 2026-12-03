@@ -1,0 +1,66 @@
+{
+  "name": "main_circuit_s43",
+  "kind": "circuit",
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "nodes": 4096,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 43,
+    "vocab": 64
+  },
+  "nodes": 4096,
+  "links": 33038272,
+  "trainable": 33050626,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.3473001039028167,
+      "held_out_bits": 1.4159678066930463,
+      "seconds": 1275.2441964999307
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.2463011586666106,
+      "held_out_bits": 1.3188972473144531,
+      "seconds": 2554.1551418999443
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.2225369727611541,
+      "held_out_bits": 1.2898593692369358,
+      "seconds": 3826.917015600018
+    }
+  ],
+  "held_out_bits": 1.2898593692369358,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 3826.917015600018,
+  "finished": true,
+  "chars_per_second": 14469.297289248421,
+  "peak_GB": 6.654303073883057,
+  "gpu_free_GB_at_start": 14.7080078125,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "held_out_by_steps_per_char": {
+    "2": 1.322374297726539,
+    "4": 1.2898593692369358,
+    "8": 1.378050979747567
+  },
+  "held_out_bits_half_step": 1.378050979747567,
+  "sample": "Once upon a time. Anna thanked her toy balloons and splashed the roof. They go. The dog is a bit of noise. They want to buy a cake named Tim.\nHe wished she had so much mailing to their toys. They thought they were back on his jar. Brown comes and singing that such a gift in the sun.\n<|endoftext|>\nOnce upon a time, "
+}

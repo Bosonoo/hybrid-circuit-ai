@@ -1,0 +1,50 @@
+{
+  "name": "pilot_ceiling_b",
+  "kind": "ceiling",
+  "hidden": 1604,
+  "trainable": 8138760,
+  "matches_circuit_nodes": 2048,
+  "circuit_trainable": 8136706,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 2.596311693191528,
+      "held_out_bits": 2.752306035769883,
+      "seconds": 30.437568600056693
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 2.5147036647796632,
+      "held_out_bits": 2.6107560306467037,
+      "seconds": 60.52730890002567
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 2.3904626429080964,
+      "held_out_bits": 2.494539676174041,
+      "seconds": 91.78872840001713
+    }
+  ],
+  "held_out_bits": 2.494539676174041,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 91.78899460006505,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.005,
+    "seed": 42,
+    "vocab": 64
+  },
+  "sample": "Once upon a time. \"Yerss, the. Whend cook the said son not that kake so ford the pound askin abe they. She mack she dears and the to go fame girl and big the said. Timmy flock. She rre slodfes. It was hed he wanged to plays.\nThey and he baly wanned the thell. Ben he watle. The sad a neirred to brot's the tree! She "
+}

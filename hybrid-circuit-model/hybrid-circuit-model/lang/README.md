@@ -49,8 +49,13 @@ Use the LFM3 environment's Python (it has PyTorch), with `-I`:
 `--download` fetches the text the first time: `TinyStories-valid.txt`, 19,447,282 bytes, from the Hugging Face dataset `roneneldan/TinyStories` (licence CDLA-Sharing-1.0; short stories written by GPT-3.5 and GPT-4). Without that flag the launcher refuses to start if the text is missing. The size is checked after the download.
 
 - **Stopping and carrying on:** stop it at any time. The same command carries on: finished stages are skipped, and a circuit run restarts from its latest checkpoint (saved every 10 minutes and after each pass).
+- **One copy at a time:** a second start while one is running is refused and changes nothing.
+- **Progress:** `run_all.py --status` shows each stage's state and runs nothing. `runs/lang_logs/launcher.log` records what the launcher did and when.
+- **The report:** `runs/lang_report.md` is written by the launcher after every stage, from the result files. It has the pass marks, every score, the step check, the text each model wrote, and fingerprints of the code.
+- **Sleep:** while the launcher runs it asks Windows not to go to sleep. That ends when it ends.
 - **Where things go:** results in `runs/lang_<stage>.json` and `runs/lang_summary.json`; each stage's output in `runs/lang_logs/<stage>.log`. The text and the checkpoints go beside the git repo, in `data/tinystories/` and `data/lang_runs/` (about 0.4 GB per main run).
 - **Options:** `--passes 2` shortens every stage; `--keep-going` runs the main stages even if the pilot fails; `--scale tiny --text FILE` runs everything in a few minutes on any text file, to test the plumbing.
+- **Handing the run to someone else:** `lang/RUN_HANDOFF.md` has the full instructions.
 
 ## What was tested on 2 Dec 2026
 

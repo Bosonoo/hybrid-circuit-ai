@@ -1,0 +1,50 @@
+{
+  "name": "main_ceiling_s43",
+  "kind": "ceiling",
+  "hidden": 3276,
+  "trainable": 33054904,
+  "matches_circuit_nodes": 4096,
+  "circuit_trainable": 33050626,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 2.091453542709351,
+      "held_out_bits": 2.386476529541836,
+      "seconds": 104.72973770007957
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.963036956191063,
+      "held_out_bits": 2.067750346276068,
+      "seconds": 209.11610220000148
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.9222803527116776,
+      "held_out_bits": 2.047118326669098,
+      "seconds": 313.4622267000377
+    }
+  ],
+  "held_out_bits": 2.047118326669098,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 313.46247060003225,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 43,
+    "vocab": 64
+  },
+  "sample": "Once upon a time, they they went to pot clost said a put to stoptes, and Lily saw other was to to be and day, an Ben you name a be named Lily's friends and the on the small to the the can bugh and alon. They want to go on he was a broat could someting and saw a but the with and said, buttek bearning the man becked "
+}

@@ -1,0 +1,70 @@
+{
+  "runs": {
+    "pilot": {
+      "floor": 3.333954770732224,
+      "circuit": 1.3805953866692,
+      "ceiling": 1.5794246465929094,
+      "ceiling_learning_rate": 0.002,
+      "gap_closed": 1.1133233662894475,
+      "beats_floor": true,
+      "closes_half_the_gap": true,
+      "step_halving_change": 0.14092649567511772,
+      "step_halving_allowed": 0.19533593840630242,
+      "step_halving_ok": true,
+      "nodes": 2048,
+      "links": 8130496,
+      "minutes": 25.245608798332977,
+      "sample": "Once upon a time come home. \"Where dad will me!\" Lily said.\nAt the bus in the stars - he was about.\nThe sun said goodbye and fell to the pond. They both did not feel the tree and ran to the puppy. They sat down the store. They see a big ball and could help her. They were happy and a cake and felt the treat, but the"
+    },
+    "main seed 42": {
+      "floor": 3.333954770732224,
+      "circuit": 1.283094443300719,
+      "ceiling": 2.026704583116757,
+      "ceiling_learning_rate": 0.002,
+      "gap_closed": 1.5688353666809909,
+      "beats_floor": true,
+      "closes_half_the_gap": true,
+      "step_halving_change": 0.09387624135581385,
+      "step_halving_allowed": 0.20508603274315051,
+      "step_halving_ok": true,
+      "nodes": 4096,
+      "links": 33038272,
+      "minutes": 63.1223902933319,
+      "sample": "Once upon a time with her dreams on a thind and soon.\nLila and Tom are happy to see the sun before.\n<|endoftext|>\n\nOnce upon a time there was a little girl named Lily. She loved to play with it all day. They were both very much for the stars and watch her lots of fun. They were very happy. They played together and "
+    },
+    "main seed 43": {
+      "floor": 3.333954770732224,
+      "circuit": 1.2898593692369358,
+      "ceiling": 2.047118326669098,
+      "ceiling_learning_rate": 0.002,
+      "gap_closed": 1.588465582340171,
+      "beats_floor": true,
+      "closes_half_the_gap": true,
+      "step_halving_change": 0.08819161051063129,
+      "step_halving_allowed": 0.20440954014952883,
+      "step_halving_ok": true,
+      "nodes": 4096,
+      "links": 33038272,
+      "minutes": 63.7819502600003,
+      "sample": "Once upon a time. Anna thanked her toy balloons and splashed the roof. They go. The dog is a bit of noise. They want to buy a cake named Tim.\nHe wished she had so much mailing to their toys. They thought they were back on his jar. Brown comes and singing that such a gift in the sun.\n<|endoftext|>\nOnce upon a time, "
+    },
+    "main seed 44": {
+      "floor": 3.333954770732224,
+      "circuit": 1.2982356394490888,
+      "ceiling": 2.0475485683769308,
+      "ceiling_learning_rate": 0.002,
+      "gap_closed": 1.5824854758597384,
+      "beats_floor": true,
+      "closes_half_the_gap": true,
+      "step_halving_change": 0.10250569415348831,
+      "step_halving_allowed": 0.20357191312831355,
+      "step_halving_ok": true,
+      "nodes": 4096,
+      "links": 33038272,
+      "minutes": 63.93206892999976,
+      "sample": "Once upon a time he was not a few so lonely. It was how to put it back to something new. She thought it was so big and he was surprised.\nBut then, the plane didn't listen to his friend again. She saw a great classroon, when she saw a big hole in the garden. She was brave and they were doing and proud. \n\"Stops, plea"
+    }
+  },
+  "all_main_seeds_done": true,
+  "all_marks_on_all_seeds": true
+}

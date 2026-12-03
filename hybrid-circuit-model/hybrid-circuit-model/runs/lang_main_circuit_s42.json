@@ -1,0 +1,66 @@
+{
+  "name": "main_circuit_s42",
+  "kind": "circuit",
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "nodes": 4096,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 42,
+    "vocab": 64
+  },
+  "nodes": 4096,
+  "links": 33038272,
+  "trainable": 33050626,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.3411490607261658,
+      "held_out_bits": 1.411802775116377,
+      "seconds": 1278.338689199998
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.2396160638332367,
+      "held_out_bits": 1.3148791546462684,
+      "seconds": 2523.314176599961
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.2076784479618072,
+      "held_out_bits": 1.283094443300719,
+      "seconds": 3787.3434175999137
+    }
+  ],
+  "held_out_bits": 1.283094443300719,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 3787.3434175999137,
+  "finished": true,
+  "chars_per_second": 14620.485626595337,
+  "peak_GB": 6.654303073883057,
+  "gpu_free_GB_at_start": 14.7080078125,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "held_out_by_steps_per_char": {
+    "2": 1.310557860200123,
+    "4": 1.283094443300719,
+    "8": 1.3769706846565328
+  },
+  "held_out_bits_half_step": 1.3769706846565328,
+  "sample": "Once upon a time with her dreams on a thind and soon.\nLila and Tom are happy to see the sun before.\n<|endoftext|>\n\nOnce upon a time there was a little girl named Lily. She loved to play with it all day. They were both very much for the stars and watch her lots of fun. They were very happy. They played together and "
+}

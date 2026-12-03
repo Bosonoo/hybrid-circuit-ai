@@ -1,0 +1,50 @@
+{
+  "name": "main_ceiling_s44",
+  "kind": "ceiling",
+  "hidden": 3276,
+  "trainable": 33054904,
+  "matches_circuit_nodes": 4096,
+  "circuit_trainable": 33050626,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 2.127496379613876,
+      "held_out_bits": 2.450841834468226,
+      "seconds": 108.0896448000567
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.9986118543148041,
+      "held_out_bits": 2.1011776821587675,
+      "seconds": 215.8971528999973
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.9514751821756362,
+      "held_out_bits": 2.0475485683769308,
+      "seconds": 323.68829140008893
+    }
+  ],
+  "held_out_bits": 2.0475485683769308,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 323.6885776000563,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 44,
+    "vocab": 64
+  },
+  "sample": "Once upon a time hew the could, she hlade was to saw this was thee help.\n\"Wook on him.\nMommy that huging of the pally the sky. The bandgay other some and huggs gon the couds.\"\nThe to the unttles the was so enjoying got to mocket was very happy to have to they thank. They witht happy and Lily specight be Saras a mig"
+}

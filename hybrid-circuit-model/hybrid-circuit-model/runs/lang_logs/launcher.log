@@ -1,0 +1,44 @@
+2026-12-03 17:10:26  === launcher started (process 45376); scale full; passes 3; sleep held off: yes ===
+2026-12-03 17:10:26  fetching https://huggingface.co/datasets/roneneldan/TinyStories/resolve/main/TinyStories-valid.txt
+2026-12-03 17:13:31  === launcher started (process 38004); scale full; passes 3; sleep held off: yes ===
+2026-12-03 17:13:31  text: ../../../data/tinystories/TinyStories-valid.txt (19,447,282 bytes)
+2026-12-03 17:13:31  [dryrun] started 17:13; log: runs\lang_logs\dryrun.log
+2026-12-03 17:15:38  === launcher started (process 34404); scale full; passes 3; sleep held off: yes ===
+2026-12-03 17:15:38  text: ../../../data/tinystories/TinyStories-valid.txt (19,447,282 bytes)
+2026-12-03 17:15:38  [dryrun] started 17:15; log: runs\lang_logs\dryrun.log
+2026-12-03 17:16:40  [dryrun] finished in 1.0 min: held-out 3.767 bits/char
+2026-12-03 17:16:40  [dryrun] 33,793 characters a second, 3.1 GB used on the GPU (14.7 GB was free); the pilot should take about 27 min
+2026-12-03 17:16:40  [pilot_circuit] started 17:16; log: runs\lang_logs\pilot_circuit.log
+2026-12-03 17:43:02  [pilot_circuit] finished in 26.4 min: held-out 1.381 bits/char
+2026-12-03 17:43:02  [pilot_ceiling] started 17:43; log: runs\lang_logs\pilot_ceiling.log
+2026-12-03 17:44:37  [pilot_ceiling] finished in 1.6 min: held-out 1.579 bits/char
+2026-12-03 17:44:37  [pilot_ceiling_b] started 17:44; log: runs\lang_logs\pilot_ceiling_b.log
+2026-12-03 17:46:13  [pilot_ceiling_b] finished in 1.6 min: held-out 2.495 bits/char
+2026-12-03 17:46:13  
+2026-12-03 17:46:13    run            nodes   floor  circuit  ceiling  gap closed  beats floor  half the gap  step check
+2026-12-03 17:46:13    pilot           2048   3.334    1.381    1.579      111.3%          yes           yes         yes
+2026-12-03 17:46:13    (bits per character on held-out text: lower is better; n/a = the ceiling did not get below the floor)
+2026-12-03 17:46:13  [dryrun_main] started 17:46; log: runs\lang_logs\dryrun_main.log
+2026-12-03 17:47:37  [dryrun_main] finished in 1.4 min: held-out 4.343 bits/char
+2026-12-03 17:47:37  [dryrun_main] 13,024 characters a second, 6.7 GB used on the GPU (14.7 GB was free); each main run should take about 71 min
+2026-12-03 17:47:37  [main_circuit_s42] started 17:47; log: runs\lang_logs\main_circuit_s42.log
+2026-12-03 18:52:16  [main_circuit_s42] finished in 64.6 min: held-out 1.283 bits/char
+2026-12-03 18:52:16  [main_ceiling_s42] started 18:52; log: runs\lang_logs\main_ceiling_s42.log
+2026-12-03 18:57:43  [main_ceiling_s42] finished in 5.5 min: held-out 2.027 bits/char
+2026-12-03 18:57:43  [main_circuit_s43] started 18:57; log: runs\lang_logs\main_circuit_s43.log
+2026-12-03 20:03:00  [main_circuit_s43] finished in 65.3 min: held-out 1.290 bits/char
+2026-12-03 20:03:00  [main_ceiling_s43] started 20:03; log: runs\lang_logs\main_ceiling_s43.log
+2026-12-03 20:08:18  [main_ceiling_s43] finished in 5.3 min: held-out 2.047 bits/char
+2026-12-03 20:08:18  [main_circuit_s44] started 20:08; log: runs\lang_logs\main_circuit_s44.log
+2026-12-03 21:13:44  [main_circuit_s44] finished in 65.4 min: held-out 1.298 bits/char
+2026-12-03 21:13:44  [main_ceiling_s44] started 21:13; log: runs\lang_logs\main_ceiling_s44.log
+2026-12-03 21:19:12  [main_ceiling_s44] finished in 5.5 min: held-out 2.048 bits/char
+2026-12-03 21:19:12  
+2026-12-03 21:19:12    run            nodes   floor  circuit  ceiling  gap closed  beats floor  half the gap  step check
+2026-12-03 21:19:12    pilot           2048   3.334    1.381    1.579      111.3%          yes           yes         yes
+2026-12-03 21:19:12    main seed 42    4096   3.334    1.283    2.027      156.9%          yes           yes         yes
+2026-12-03 21:19:12    main seed 43    4096   3.334    1.290    2.047      158.8%          yes           yes         yes
+2026-12-03 21:19:12    main seed 44    4096   3.334    1.298    2.048      158.2%          yes           yes         yes
+2026-12-03 21:19:12    (bits per character on held-out text: lower is better; n/a = the ceiling did not get below the floor)
+2026-12-03 21:19:12  
+2026-12-03 21:19:12  all stages done; report: runs\lang_report.md

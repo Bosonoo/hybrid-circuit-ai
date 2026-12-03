@@ -1,0 +1,52 @@
+{
+  "name": "dryrun",
+  "kind": "circuit",
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "nodes": 2048,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 42,
+    "vocab": 64
+  },
+  "nodes": 2048,
+  "links": 8130496,
+  "trainable": 8136706,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 0.027739251040221916,
+      "updates": 40,
+      "train_bits": 4.431364771723747,
+      "held_out_bits": 3.7674723543146604,
+      "seconds": 15.151093699969351
+    }
+  ],
+  "held_out_bits": 3.7674723543146604,
+  "updates": 40,
+  "planned_updates": 4326,
+  "seconds": 15.151093699969351,
+  "finished": false,
+  "chars_per_second": 33792.93997772819,
+  "peak_GB": 3.086691379547119,
+  "gpu_free_GB_at_start": 14.7080078125,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "held_out_by_steps_per_char": {
+    "2": 3.7717954702274774,
+    "4": 3.7674723543146604,
+    "8": 3.7685685670504006
+  },
+  "held_out_bits_half_step": 3.7685685670504006,
+  "sample": "Once upon a time  s erhly the. h o dad hind atsas. s.urnsare tkn a t s  an dtt s  ssnd asun bebist. t.  s pone kigimoug sn ,eek ly tt b f  w giclily w hof ano  id.f  theed c  a ft arrd sledfeurinve ct hod ar s gghed ftr soon ersnd at hd t sy w and t hlhy. ld. acd  ber t thtweerdadlat alede ar w p\" cghole te se  cto"
+}

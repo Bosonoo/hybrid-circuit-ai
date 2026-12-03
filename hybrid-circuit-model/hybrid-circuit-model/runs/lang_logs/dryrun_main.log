@@ -1,0 +1,4 @@
+dryrun_main: 4096 nodes, 33,038,272 links, 33,050,626 trainable; 18,461,330 training characters, 64 symbols; 1442 updates per pass, 20 planned; floor 3.334 bits/char
+update     20/20  pass  0.01  train 4.854 bits/char    13,028 chars/s     0.3 min
+after 0.01 passes: held-out 4.343 bits/char (floor 3.334)
+done: held-out bits/char by steps per character: 2: 4.353, 4: 4.343, 8: 4.343 (the last is a step it never trained on); 0.3 min of training

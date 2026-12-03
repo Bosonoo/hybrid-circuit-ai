@@ -1,0 +1,50 @@
+{
+  "name": "pilot_ceiling",
+  "kind": "ceiling",
+  "hidden": 1604,
+  "trainable": 8138760,
+  "matches_circuit_nodes": 2048,
+  "circuit_trainable": 8136706,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.6306614142656326,
+      "held_out_bits": 3.4641999659999723,
+      "seconds": 30.384470500051975
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.5033654457330703,
+      "held_out_bits": 1.6836647013182282,
+      "seconds": 60.58986930001993
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.4633858925104142,
+      "held_out_bits": 1.5794246465929094,
+      "seconds": 90.66107160004321
+    }
+  ],
+  "held_out_bits": 1.5794246465929094,
+  "updates": 4326,
+  "planned_updates": 4326,
+  "seconds": 90.66132430010475,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 42,
+    "vocab": 64
+  },
+  "sample": "Once upon a time they had don. When they went out, Mom nodded and was being happily saw some fish touch them in inparse flowers and thought family about the old made the tree and requestled a big crack. He hopped and walked too flying. She started to letter that he was so two lovely and decided to covered it from t"
+}

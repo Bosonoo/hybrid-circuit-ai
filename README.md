@@ -68,7 +68,7 @@ Full claim-by-claim table with exact commands: **[EVIDENCE.md](EVIDENCE.md)**.
 | **Fast exact CPU block solver (`model/block_update.py`)** | **PASS** *(CI)* | Drop-in NumPy replacement for `exact_step` exploiting rail-only nodes + tiny coupled blocks: `8/8` checks (`5.2e-15 V` worst 1-step / `8.2e-12 V` free-run parity; `7/7` `W1` tests identical to `2.26e-12`); `2.0×` faster on 40-node Trial 1 (`0.53 ms`), `45.2×` at 100 nodes (`0.66 ms`), `1,831.9×` at 400 nodes (`0.85 ms`), `2.64 ms` at 1,600 nodes (`17,844` links) ([block_update_tests.json](hybrid-circuit-model/hybrid-circuit-model/runs/block_update_tests.json)). |
 | **GPU dense gate-coupled circuit (`model/gpu_circuit.py`)** | **PASS** | Matrix-form exact conductance solver (`8/8` checks): `2.0e-15 V` 1-step / `4.8e-12 V` 3 s parity on W1 wave part, `1.1e-16 V` CPU/GPU parity, `9.6e-8` grad check; RTX 4080 SUPER `4,096` nodes / `33.6M` links in `0.56 ms` (fp32), `8,192` / `134M` in `1.01 ms` (fp16), `16,384` / `537M` in `3.48 ms` (fp16), and `0.40 s` / `1,482 MiB` per 100-step B=32 training update at `4,096` nodes ([gpu_circuit_tests.json](hybrid-circuit-model/hybrid-circuit-model/runs/gpu_circuit_tests.json)). |
 | **Trial 1: Grown raw-tone sensory cluster around frozen `W1` (`grow/`)** | **PARTIAL** *(stopped at Run 5, seed 42)* | **Headline (Run 5):** clean far-enough `direction = 46.2%` (`37.9–46.2%` across 7 conditions, `right_way = 99.2%`), per-command shift `dM = {00: 16.7, 01: 4.9, 10: 29.5, 11: 45.7} mV` (fails `>= 20 mV` validity gate on `00`/`01` → `10/17` valid marks passed, `12/17` raw, vs `7/17` baseline; [grow_run5_locked_resonators_s42_eval.json](hybrid-circuit-model/hybrid-circuit-model/runs/grow_run5_locked_resonators_s42_eval.json)). Verified wins: bit-exact frozen `W1`, exact `W1` old-path holding (`0.66%` / `0.57%`), `0.04 mV` off-band & `50/60 Hz` hum rejection via 3-stage gated harmonic resonators, `0.30%` `DOP853` / `0.87%` halved-step parity. Stopped after Run 5 per [TRIAL1_TIGHTEN_BRIEF.md](hybrid-circuit-model/hybrid-circuit-model/grow/TRIAL1_TIGHTEN_BRIEF.md); next round freezes step-0 resonators & one-shots to train only the decision stage. |
-| **Character-level language harness (`lang/`)** | **PLUMBING READY** | TinyStories testbed comparing letter-pair floor, dense `gpu_circuit` (`2,048` / `4,096` nodes), and matched-size GRU ceiling with mixed-step training and 8-step generalization check; plumbing verified on synthetic stand-in, not yet run on real English ([lang/README.md](hybrid-circuit-model/hybrid-circuit-model/lang/README.md)). |
+| **Character-level language experiment (`lang/`, TinyStories)** | **PASS** *(4/4 locked marks, 3/3 seeds)* | Pure dense conductance circuit (`model/gpu_circuit.py`, `20 ms`/char current-in, max-voltage node out) trained on `TinyStories-valid.txt` (`19.4 MB`, 3 passes, mixed 2/4 exact steps/char). **Held-out bits/char (lower is better; letter-pair floor `3.334`):** pilot `2,048` nodes (`8.1M` links) **`1.381`** vs matched GRU ceiling `1.579` (`111.3%` gap closed); main `4,096` nodes (`33.0M` links) **`1.283 / 1.290 / 1.298`** across seeds `42 / 43 / 44` vs GRU ceiling `2.027 / 2.047 / 2.048` (`156.9–158.8%` gap closed; note main GRU reused pilot `lr=0.002` per locked protocol). Untrained 8-step check passed on all runs (`+0.088–0.103` vs `0.204–0.205` allowed at 4,096 nodes) ([lang_report.md](hybrid-circuit-model/hybrid-circuit-model/runs/lang_report.md), [lang_summary.json](hybrid-circuit-model/hybrid-circuit-model/runs/lang_summary.json)). |
 | **Hardware J2 ADC tie-in & Step 7 on-board training** | Planned | Solder J2 pin 14 (`GN14`/`GP14`) to close the 1 kHz real-current feedback loop (`hil/tie.py`) and train directly through physical loads/LEDs. |
 
 ---
@@ -99,7 +99,17 @@ run.bat listen
 run.bat draw
 ```
 
-### 3. Multimodal LLM Integration (Tested Locally with `LFM3-Omni-2B`)
+### 3. Reproduce the Character-Level Language Experiment (`lang/`, CUDA GPU)
+Requires PyTorch with CUDA (`~7 GB` VRAM for 4,096 nodes; ~4 hours total on an RTX 4080 SUPER, or `--passes 2` for ~3 hours). Full protocol and pass marks in [lang/README.md](hybrid-circuit-model/hybrid-circuit-model/lang/README.md) and [lang/RUN_HANDOFF.md](hybrid-circuit-model/hybrid-circuit-model/lang/RUN_HANDOFF.md).
+
+```bash
+cd hybrid-circuit-model/hybrid-circuit-model
+python -I lang/run_all.py --status      # inspect committed results & verify code fingerprints
+python -I lang/run_all.py --download    # downloads TinyStories-valid.txt outside the repo and runs unfinished stages
+```
+*(Note: trained `.pt` checkpoints are ~103–408 MB each and are saved beside the repo in `data/lang_runs/`, outside git. Delete `runs/lang_*.json` on a fresh machine if you want to re-run all 11 stages from scratch.)*
+
+### 4. Multimodal LLM Integration (Tested Locally with `LFM3-Omni-2B`)
 Download `LiquidAI/LFM3-Omni-2B` separately into `models/LFM3-Omni-2B/` (see [lfm3/requirements.lock.txt](lfm3/requirements.lock.txt); keep `transformers < 5.40`), then run:
 
 ```bash

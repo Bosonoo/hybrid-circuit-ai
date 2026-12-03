@@ -276,7 +276,7 @@ def write_report(out_dir, scale, passes, text, lock):
     first = next((r for _, r, _ in pairs(out_dir, scale) if r), None) or load(out_dir, "dryrun") or {}
     L += ["## Settings and files", "",
           f"- Text: `{Path(text).name}`, {Path(text).stat().st_size:,} bytes" if Path(text).exists() else f"- Text: `{Path(text).name}` (not on disk)",
-          f"- Scale `{scale}`: pilot {s['pilot']:,} nodes, main {s['main']:,} nodes, {passes or s['passes']:g} passes, seeds {list(s['seeds'])}",
+          f"- Scale `{scale}`: pilot {s['pilot']:,} nodes, main {s['main']:,} nodes, passes over the text: {passes or s['passes']:g}, seeds {list(s['seeds'])}",
           f"- PyTorch {first.get('torch', 'n/a')} on {first.get('gpu', 'n/a')}",
           "- Code fingerprints (first 16 characters of each file's SHA-256):"]
     L += [f"  - `{f}`: `{h}`" for f, h in code_hashes().items()]

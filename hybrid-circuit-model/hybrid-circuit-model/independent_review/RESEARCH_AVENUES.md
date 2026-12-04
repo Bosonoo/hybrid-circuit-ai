@@ -67,6 +67,13 @@ Scores are per cent right at toy size (256 inner points) unless stated. The numb
 24. **A paid cloud run.** Not yet. A text run gives a better small text model and none of the abilities above. It becomes worth paying for when the pause test and the pointer test pass at toy size, and then for pointer and drawing practice, not for text.
 25. **Running the toy bench faster.** Setting `KMP_BLOCKTIME=0` made a practice update take 2.9 s instead of 4.0 s on a busy PC and changes no number.
 
+## H. Does the circuit grok? (owner's question, 5 December)
+
+26. **Late, sudden generalisation after long practice ("grokking").** Not tested, so not known.
+    In standard networks it is not a matter of size. It was first seen in networks about as small as the toy circuit (which has about 280,000 adjustable values), on small rule-based tasks. It needs three things: a limited set of practice examples that can be learned by heart, practice that continues long after those are all right (often 10 to 1,000 times longer), and a steady pressure toward simpler solutions (weight decay).
+    The toy runs here cannot show it. Their pools of practice examples are large and they stop after 1,500 to 4,000 updates. What they show is gradual gain with practice: copy-typing reaches 70 to 83% at 1,500 updates and 93 to 95% at 4,000.
+    First test: the pointer test, because it has a fixed set of practised positions and is the main goal. Run it 20 to 50 times longer, with and without weight decay, circuit and standard network side by side, recording the practised and the never-practised scores throughout. A late jump on never-practised positions would be grokking. Marks and predictions first. Check first whether the training recipe already contains any such pressure; I have not seen one in it.
+
 ## Settled, for reference
 
 - **Saving and reloading a circuit is exact.**

@@ -2,11 +2,11 @@
 STEP 2: never-practised 3-symbol words typed back after a silence. MARK: at least 90% after 2 s, on all three seeds
 ======================================================================================================================
 
-standard network   => 1 of 3 finished
+standard network   => PASSES (3 of 3 seeds)
    seed | silence:   0    0.2s   0.5s    1s     2s     5s  |  10s    20s    60s  | 2s at 8 steps | no silence, during practice: first 90% | 2s: first 90%, largest fall | minutes
    1    |         100.0  100.0  100.0  100.0  100.0  100.0  | 100.0  100.0  100.0  |         -     |               700                  |      700       0       |    30
-   2    | -
-   3    | -
+   2    |         100.0  100.0  100.0  100.0  100.0  100.0  | 100.0  100.0  100.0  |         -     |               700                  |      700       0       |    31
+   3    |         100.0  100.0  100.0  100.0  100.0  100.0  | 100.0  100.0  100.0  |         -     |               800                  |      700       1       |    31
 
 ======================================================================================================================
 WHERE THE WORD IS HELD (circuits; 2 s test): the score, then with the 64 points reset at the end of the silence, then with the other 192 reset

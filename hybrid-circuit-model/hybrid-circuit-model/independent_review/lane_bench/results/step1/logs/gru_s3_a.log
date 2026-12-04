@@ -63,3 +63,32 @@
     upd  1100/1500 loss=0.1459 {'words_right_pct': 98.44, 'symbols_right_pct': 99.48} | 259s
     upd  1200/1500 loss=0.0932 {'words_right_pct': 96.88, 'symbols_right_pct': 98.96} | 285s
     upd  1300/1500 loss=0.1000 {'words_right_pct': 93.75, 'symbols_right_pct': 97.92} | 309s
+    upd  1400/1500 loss=0.0199 {'words_right_pct': 99.61, 'symbols_right_pct': 99.87} | 336s
+    upd  1500/1500 loss=0.0103 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 359s
+  => [e2 pulse/gru s3] 359s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "3": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "4": {"words_right_pct": 97.85, "symbols_right_pct": 99.46, "n": 512}, "pooled_symbols_right_pct_unseen_words": 99.82}}
+[e3 labelled16/gru s3] lanes in 17, out 16, size 215,312
+    upd   100/1500 loss=0.9088 {'words_right_pct': 1.17, 'symbols_right_pct': 49.12} | 4s
+    upd   200/1500 loss=0.6443 {'words_right_pct': 6.25, 'symbols_right_pct': 57.32} | 7s
+    upd   300/1500 loss=0.4145 {'words_right_pct': 27.73, 'symbols_right_pct': 75.39} | 9s
+    upd   400/1500 loss=0.2781 {'words_right_pct': 51.17, 'symbols_right_pct': 85.74} | 13s
+    upd   500/1500 loss=0.1556 {'words_right_pct': 75.39, 'symbols_right_pct': 93.26} | 18s
+    upd   600/1500 loss=0.0677 {'words_right_pct': 87.5, 'symbols_right_pct': 96.58} | 21s
+    upd   700/1500 loss=0.0256 {'words_right_pct': 93.75, 'symbols_right_pct': 98.44} | 23s
+    upd   800/1500 loss=0.0139 {'words_right_pct': 97.66, 'symbols_right_pct': 99.41} | 27s
+    upd   900/1500 loss=0.0053 {'words_right_pct': 98.05, 'symbols_right_pct': 99.51} | 31s
+    upd  1000/1500 loss=0.0050 {'words_right_pct': 98.83, 'symbols_right_pct': 99.71} | 37s
+    upd  1100/1500 loss=0.0045 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 40s
+    upd  1200/1500 loss=0.0016 {'words_right_pct': 99.22, 'symbols_right_pct': 99.8} | 42s
+    upd  1300/1500 loss=0.0011 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 47s
+    upd  1400/1500 loss=0.0011 {'words_right_pct': 99.61, 'symbols_right_pct': 99.9} | 50s
+    upd  1500/1500 loss=0.0009 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 53s
+  => [e3 labelled16/gru s3] 53s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "3": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "4": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "pooled_symbols_right_pct_unseen_words": 100.0}}
+[e3 dials4x4/gru s3] lanes in 17, out 2, size 211,714
+    upd   100/1500 loss=0.6269 {'words_right_pct': 0.0, 'symbols_right_pct': 15.04} | 3s
+    upd   200/1500 loss=0.2492 {'words_right_pct': 7.03, 'symbols_right_pct': 34.67} | 7s
+    upd   300/1500 loss=0.0339 {'words_right_pct': 82.03, 'symbols_right_pct': 95.31} | 10s
+    upd   400/1500 loss=0.0049 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 14s
+    upd   500/1500 loss=0.0024 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 19s
+    upd   600/1500 loss=0.0018 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 24s
+    upd   700/1500 loss=0.0014 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 27s
+    upd   800/1500 loss=0.0007 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 32s

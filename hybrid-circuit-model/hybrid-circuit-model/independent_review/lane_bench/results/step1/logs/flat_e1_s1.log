@@ -1,0 +1,2 @@
+[e1 s1 start=flat] lanes in 17, out 16, size 298,626, 1500 updates, start worked out once
+    upd   100/1500 loss=2.5777 words_right_pct=0.0 avg=0.0 grad med 0.0221 max 0.1011 clipped 0.0% | 74s

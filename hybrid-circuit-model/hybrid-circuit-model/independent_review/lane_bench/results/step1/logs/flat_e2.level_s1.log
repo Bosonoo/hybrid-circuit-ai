@@ -5,3 +5,4 @@
     upd   400/1500 loss=1.5700 words_right_pct=2.34 avg=0.39 grad med 0.3375 max 1.2547 clipped 6.0% | 834s
     upd   500/1500 loss=1.4896 words_right_pct=3.52 avg=0.39 grad med 0.6593 max 7.112 clipped 38.0% | 1067s
     upd   600/1500 loss=1.3155 words_right_pct=0.39 avg=1.95 grad med 0.6159 max 3.3023 clipped 25.0% | 1277s
+    upd   700/1500 loss=1.2336 words_right_pct=0.78 avg=0.78 grad med 0.6944 max 9.3598 clipped 35.0% | 1472s

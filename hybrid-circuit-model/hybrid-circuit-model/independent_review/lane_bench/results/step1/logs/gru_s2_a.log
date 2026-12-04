@@ -47,3 +47,7 @@
     upd  1200/1500 loss=0.0893 {'words_right_pct': 93.75, 'symbols_right_pct': 97.92} | 497s
     upd  1300/1500 loss=0.0513 {'words_right_pct': 87.5, 'symbols_right_pct': 95.83} | 538s
     upd  1400/1500 loss=0.0060 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 581s
+    upd  1500/1500 loss=0.0025 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 620s
+  => [e2 level/gru s2] 620s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "3": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "4": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "pooled_symbols_right_pct_unseen_words": 100.0}}
+[e2 pulse/gru s2] lanes in 2, out 8, size 201,736
+    upd   100/1500 loss=1.8272 {'words_right_pct': 0.39, 'symbols_right_pct': 22.66} | 38s

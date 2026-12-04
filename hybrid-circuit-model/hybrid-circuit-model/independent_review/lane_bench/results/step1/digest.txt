@@ -27,7 +27,7 @@ MARK  3  E2 four shared on/off lanes: unseen 3-symbol words   (mark: at least 90
 MARK  4  E2 one lane, by level: unseen 3-symbol words   (mark: at least 90%)
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network
    1         3.3  miss            0.0             -            7                 -               100.0
-   2         1.6  miss            0.0             -            4                 -                   -
+   2         1.6  miss            0.0             -            4                 -               100.0
    3         2.5  miss            2.1             -            7                 -               100.0
    => FAILED (0 of 3 seeds)
 
@@ -35,7 +35,7 @@ MARK  5  E2 one lane, by pulse length: unseen 3-symbol words   (mark: at least 9
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network
    1         3.5  miss            2.9             -            2                 -                98.6
    2         3.1  miss            3.5             -            3                 -                   -
-   3         3.3  miss            1.9             -            2                 -                   -
+   3         3.3  miss            1.9             -            2                 -               100.0
    => FAILED (0 of 3 seeds)
 
 MARK  6  E3a two dials, 16 keys: symbols right (pooled)   (mark: at least 95%)
@@ -84,7 +84,7 @@ no mark  E3 one output per key, 16 keys: symbols right (pooled)
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network
    1        98.1                 94.1         87>75           34                 -               100.0
    2        98.6                    -         89>80           34                 -                   -
-   3        96.8                    -         84>72           29                 -                   -
+   3        96.8                    -         84>72           29                 -               100.0
 
 no mark  E3 one output per key, 64 keys: symbols right (pooled)
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network

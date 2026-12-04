@@ -39,3 +39,5 @@
     upd  3800/4000 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 1767s
     upd  3900/4000 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 1817s
     upd  4000/4000 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 1857s
+  => [step2 gru s2] 1857s hold curve (words right): 0:100 10:100 25:100 50:100 100:100 250:100 500:100 1000:100 3000:100
+exit=0

@@ -74,6 +74,8 @@ python -I -B independent_review/verification/champion_probe.py "$PWD" <results j
 python -I -B independent_review/verification/probe_digest.py <results json>
 ```
 
+`ctx_probe.py` tests three older saved models that exist only on the owner's PC. Its results are in `verification/ctx_probe_results.json`.
+
 The corrections need only git and Python. These commands change nothing: they confirm that each of the four corrected pages is its first published version with exactly the corrections listed in the two scripts.
 
 ```bash
@@ -85,10 +87,8 @@ python -I -B independent_review/corrections/apply_page_corrections.py --check   
 
 Each script reads the first published version from the repository's history itself, so git must be installed and the commands must be run inside the repository.
 
-`ctx_probe.py` tests three older saved models that exist only on the owner's PC. Its results are in `verification/ctx_probe_results.json`.
-
 ## About these copies
 
-- **Local folder names are replaced** in the reports, pass-mark files, logs and results: `<project>` is `hybrid-circuit-model/hybrid-circuit-model/` in this repository, `<repo>` is the repository's top folder, `<review>` is this folder, `<data>` is the data folder the project keeps outside the repository, and `<work>` was my working folder. Personal names are replaced by "the owner" and "the other agent". Nothing else in those files was changed.
+- **Local folder names are replaced** in the reports, pass-mark files, logs and results: `<project>` is `hybrid-circuit-model/hybrid-circuit-model/` in this repository, `<repo>` is the repository's top folder, `<review>` is this folder, `<data>` is the data folder the project keeps outside the repository, and `<work>` was my working folder. Personal names are replaced by "the owner" and "the other agent". The only other changes made for the public copies are these: the opening line of reports 01 and 02; three remarks in them that would be wrong here (that nothing had been written into the project folder, and where two saved toy circuits are); and the line in `lane_bench/lane_bench.py` that names the project folder (with one added import), which now finds it from the file's own place or from the setting `CIRCUIT_PROJECT`.
 - **Saved models are not included,** because this repository excludes model files: the re-run champion (331 MB) and the two small toy circuits from the stop-and-resume test. The commands above rebuild them.
 - **Most results are from one to three seeds at toy size.** Each report says which, and has a section on its limits.

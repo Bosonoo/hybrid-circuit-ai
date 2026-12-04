@@ -1,0 +1,499 @@
+{
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "chance_exact_acc": 0.0156,
+  "variants": {
+    "no_highz_long": {
+      "name": "no_highz_long",
+      "use_highz": false,
+      "use_fp64": false,
+      "train_D": [
+        10,
+        220
+      ],
+      "train_seconds": 517.2,
+      "recall_by_dist_4step": {
+        "0": {
+          "exact_acc": 0.0156,
+          "color_acc": 0.0781,
+          "animal_acc": 0.1094,
+          "samples": [
+            {
+              "target": "lime ant.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "blue cat.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "red ant.",
+              "pred": "pink bat."
+            }
+          ]
+        },
+        "40": {
+          "exact_acc": 0.0156,
+          "color_acc": 0.0781,
+          "animal_acc": 0.1094,
+          "samples": [
+            {
+              "target": "gray ant.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "pink bat.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "blue ant.",
+              "pred": "pink bat."
+            }
+          ]
+        },
+        "100": {
+          "exact_acc": 0.0312,
+          "color_acc": 0.125,
+          "animal_acc": 0.1875,
+          "samples": [
+            {
+              "target": "blue fox.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "gray ant.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "plum elk.",
+              "pred": "pink bat."
+            }
+          ]
+        },
+        "300": {
+          "exact_acc": 0.0312,
+          "color_acc": 0.0938,
+          "animal_acc": 0.1406,
+          "samples": [
+            {
+              "target": "red dog.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "plum elk.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "lime bee.",
+              "pred": "pink bat."
+            }
+          ]
+        },
+        "600": {
+          "exact_acc": 0.0625,
+          "color_acc": 0.2188,
+          "animal_acc": 0.2031,
+          "samples": [
+            {
+              "target": "pink bat.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "gold dog.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "red bee.",
+              "pred": "gray bat."
+            }
+          ]
+        },
+        "1200": {
+          "exact_acc": 0.0156,
+          "color_acc": 0.1094,
+          "animal_acc": 0.0938,
+          "samples": [
+            {
+              "target": "lime ant.",
+              "pred": "gray bat."
+            },
+            {
+              "target": "gold cat.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "gold fox.",
+              "pred": "pink bat."
+            }
+          ]
+        },
+        "2000": {
+          "exact_acc": 0.0,
+          "color_acc": 0.1719,
+          "animal_acc": 0.1562,
+          "samples": [
+            {
+              "target": "cyan bee.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "red cat.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "pink ant.",
+              "pred": "pink bat."
+            }
+          ]
+        }
+      },
+      "recall_D300_8step": {
+        "exact_acc": 0.0,
+        "color_acc": 0.0938,
+        "animal_acc": 0.1406,
+        "samples": [
+          {
+            "target": "red dog.",
+            "pred": "pink bee."
+          },
+          {
+            "target": "plum elk.",
+            "pred": "pink bee."
+          },
+          {
+            "target": "lime bee.",
+            "pred": "pink bee."
+          }
+        ]
+      }
+    },
+    "highz_fp64_long": {
+      "name": "highz_fp64_long",
+      "use_highz": true,
+      "use_fp64": true,
+      "train_D": [
+        10,
+        220
+      ],
+      "train_seconds": 777.4,
+      "recall_by_dist_4step": {
+        "0": {
+          "exact_acc": 0.0938,
+          "color_acc": 0.4531,
+          "animal_acc": 0.1719,
+          "samples": [
+            {
+              "target": "lime ant.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "blue cat.",
+              "pred": "blue bat."
+            },
+            {
+              "target": "red ant.",
+              "pred": "red bat."
+            }
+          ]
+        },
+        "40": {
+          "exact_acc": 0.0469,
+          "color_acc": 0.3125,
+          "animal_acc": 0.1562,
+          "samples": [
+            {
+              "target": "gray ant.",
+              "pred": "gold cat."
+            },
+            {
+              "target": "pink bat.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "blue ant.",
+              "pred": "pink bat."
+            }
+          ]
+        },
+        "100": {
+          "exact_acc": 0.0938,
+          "color_acc": 0.25,
+          "animal_acc": 0.2188,
+          "samples": [
+            {
+              "target": "blue fox.",
+              "pred": "pink bee."
+            },
+            {
+              "target": "gray ant.",
+              "pred": "gold cat."
+            },
+            {
+              "target": "plum elk.",
+              "pred": "pink bee."
+            }
+          ]
+        },
+        "300": {
+          "exact_acc": 0.0156,
+          "color_acc": 0.2188,
+          "animal_acc": 0.2031,
+          "samples": [
+            {
+              "target": "red dog.",
+              "pred": "gold dog."
+            },
+            {
+              "target": "plum elk.",
+              "pred": "pink owl."
+            },
+            {
+              "target": "lime bee.",
+              "pred": "pink bee."
+            }
+          ]
+        },
+        "600": {
+          "exact_acc": 0.0781,
+          "color_acc": 0.3438,
+          "animal_acc": 0.2188,
+          "samples": [
+            {
+              "target": "pink bat.",
+              "pred": "pink owl."
+            },
+            {
+              "target": "gold dog.",
+              "pred": "gold fox."
+            },
+            {
+              "target": "red bee.",
+              "pred": "gold fox."
+            }
+          ]
+        },
+        "1200": {
+          "exact_acc": 0.0625,
+          "color_acc": 0.1875,
+          "animal_acc": 0.1875,
+          "samples": [
+            {
+              "target": "lime ant.",
+              "pred": "pink owl."
+            },
+            {
+              "target": "gold cat.",
+              "pred": "gold cat."
+            },
+            {
+              "target": "gold fox.",
+              "pred": "gold dog."
+            }
+          ]
+        },
+        "2000": {
+          "exact_acc": 0.0625,
+          "color_acc": 0.2656,
+          "animal_acc": 0.125,
+          "samples": [
+            {
+              "target": "cyan bee.",
+              "pred": "gold cat."
+            },
+            {
+              "target": "red cat.",
+              "pred": "gold cat."
+            },
+            {
+              "target": "pink ant.",
+              "pred": "pink cat."
+            }
+          ]
+        }
+      },
+      "recall_D300_8step": {
+        "exact_acc": 0.0625,
+        "color_acc": 0.2188,
+        "animal_acc": 0.2031,
+        "samples": [
+          {
+            "target": "red dog.",
+            "pred": "gold owl."
+          },
+          {
+            "target": "plum elk.",
+            "pred": "pink owl."
+          },
+          {
+            "target": "lime bee.",
+            "pred": "pink bee."
+          }
+        ]
+      }
+    },
+    "highz_fp64_short_bptt": {
+      "name": "highz_fp64_short_bptt",
+      "use_highz": true,
+      "use_fp64": true,
+      "train_D": [
+        0,
+        25
+      ],
+      "train_seconds": 321.2,
+      "recall_by_dist_4step": {
+        "0": {
+          "exact_acc": 0.4844,
+          "color_acc": 0.6875,
+          "animal_acc": 0.6875,
+          "samples": [
+            {
+              "target": "lime ant.",
+              "pred": "lime cat."
+            },
+            {
+              "target": "blue cat.",
+              "pred": "blue bat."
+            },
+            {
+              "target": "red ant.",
+              "pred": "red cat."
+            }
+          ]
+        },
+        "40": {
+          "exact_acc": 0.2656,
+          "color_acc": 0.5781,
+          "animal_acc": 0.4531,
+          "samples": [
+            {
+              "target": "gray ant.",
+              "pred": "gray cat."
+            },
+            {
+              "target": "pink bat.",
+              "pred": "pink bat."
+            },
+            {
+              "target": "blue ant.",
+              "pred": "blue bat."
+            }
+          ]
+        },
+        "100": {
+          "exact_acc": 0.1875,
+          "color_acc": 0.4375,
+          "animal_acc": 0.5,
+          "samples": [
+            {
+              "target": "blue fox.",
+              "pred": "gray bee."
+            },
+            {
+              "target": "gray ant.",
+              "pred": "gray cat."
+            },
+            {
+              "target": "plum elk.",
+              "pred": "pink fox."
+            }
+          ]
+        },
+        "300": {
+          "exact_acc": 0.1406,
+          "color_acc": 0.4219,
+          "animal_acc": 0.375,
+          "samples": [
+            {
+              "target": "red dog.",
+              "pred": "gold dog."
+            },
+            {
+              "target": "plum elk.",
+              "pred": "plum owl."
+            },
+            {
+              "target": "lime bee.",
+              "pred": "plum bee."
+            }
+          ]
+        },
+        "600": {
+          "exact_acc": 0.1719,
+          "color_acc": 0.3438,
+          "animal_acc": 0.375,
+          "samples": [
+            {
+              "target": "pink bat.",
+              "pred": "plum bee."
+            },
+            {
+              "target": "gold dog.",
+              "pred": "gray fox."
+            },
+            {
+              "target": "red bee.",
+              "pred": "gold bee."
+            }
+          ]
+        },
+        "1200": {
+          "exact_acc": 0.0625,
+          "color_acc": 0.3281,
+          "animal_acc": 0.2344,
+          "samples": [
+            {
+              "target": "lime ant.",
+              "pred": "plum owl."
+            },
+            {
+              "target": "gold cat.",
+              "pred": "gray cat."
+            },
+            {
+              "target": "gold fox.",
+              "pred": "gold dog."
+            }
+          ]
+        },
+        "2000": {
+          "exact_acc": 0.0938,
+          "color_acc": 0.1875,
+          "animal_acc": 0.3438,
+          "samples": [
+            {
+              "target": "cyan bee.",
+              "pred": "blue bat."
+            },
+            {
+              "target": "red cat.",
+              "pred": "gray bat."
+            },
+            {
+              "target": "pink ant.",
+              "pred": "plum cat."
+            }
+          ]
+        }
+      },
+      "recall_D300_8step": {
+        "exact_acc": 0.1406,
+        "color_acc": 0.4219,
+        "animal_acc": 0.3281,
+        "samples": [
+          {
+            "target": "red dog.",
+            "pred": "gold dog."
+          },
+          {
+            "target": "plum elk.",
+            "pred": "plum owl."
+          },
+          {
+            "target": "lime bee.",
+            "pred": "plum be."
+          }
+        ]
+      }
+    }
+  },
+  "total_seconds": 1617.9
+}

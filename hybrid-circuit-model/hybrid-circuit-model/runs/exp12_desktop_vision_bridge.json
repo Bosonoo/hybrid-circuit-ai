@@ -1,0 +1,35 @@
+{
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "frozen_vision_encoder": "LFM3-Omni-2B (vision_tower + multimodal_projector, 0 trainable params)",
+  "patch_grid": [
+    64,
+    2048
+  ],
+  "vision_encoder_med_ms": 13.23,
+  "circuit_full_query_ms": 13.52,
+  "n_train_uis": 180,
+  "n_heldout_uis": 60,
+  "heldout_seen_verbs_4step": {
+    "n_queries": 240,
+    "xy_rmse": 0.0476,
+    "button_hit_acc": 0.8875
+  },
+  "heldout_seen_verbs_8step": {
+    "n_queries": 240,
+    "xy_rmse": 0.0475,
+    "button_hit_acc": 0.8875
+  },
+  "heldout_unseen_verbs_4step": {
+    "n_queries": 240,
+    "xy_rmse": 0.0675,
+    "button_hit_acc": 0.8417
+  },
+  "heldout_unseen_verbs_8step": {
+    "n_queries": 240,
+    "xy_rmse": 0.068,
+    "button_hit_acc": 0.8417
+  },
+  "step_4to8_xy_mae": 7e-05,
+  "passed": true,
+  "total_seconds": 69.9
+}

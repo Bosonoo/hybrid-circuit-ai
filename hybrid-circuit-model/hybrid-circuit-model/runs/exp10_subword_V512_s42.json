@@ -1,0 +1,74 @@
+{
+  "name": "exp10_subword_V512_s42",
+  "vocab_size": 512,
+  "chars_per_token": 1.535,
+  "hidden_nodes": 1536,
+  "cmos_gates": 3072,
+  "active_links": 10719232,
+  "per_pass_updates": 933,
+  "total_updates": 4326,
+  "total_passes": 4.64,
+  "at_3_passes_equal_data": {
+    "held_out_bpc_4step": 1.1439,
+    "held_out_bpc_8step": 1.1506,
+    "step_delta": 0.0067,
+    "seconds": 1248.2
+  },
+  "held_out_bpc_by_steps": {
+    "2": 1.0795,
+    "4": 1.0773,
+    "6": 1.0814,
+    "8": 1.084
+  },
+  "held_out_bpc": 1.0773,
+  "held_out_bpc_half_step": 1.084,
+  "step_delta": 0.0067,
+  "step_allowed": 0.2257,
+  "step_check_passed": true,
+  "raw_chars_per_second": 44423.0,
+  "seconds": 1913.4,
+  "peak_GB": 6.92,
+  "sample": "Once upon a time, there was a little girl named Lily. She had a screen with a pink field. She loved to play with it and always sharp it with her ball.\nOne day, Sally had an ide",
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 933,
+      "train_bpc": 1.2755,
+      "held_out_bpc": 1.3396,
+      "held_out_bpt": 2.0563,
+      "seconds": 381.6
+    },
+    {
+      "passes": 2.0,
+      "updates": 1866,
+      "train_bpc": 1.1226,
+      "held_out_bpc": 1.201,
+      "held_out_bpt": 1.8436,
+      "seconds": 877.9
+    },
+    {
+      "passes": 3.0,
+      "updates": 2799,
+      "train_bpc": 1.0569,
+      "held_out_bpc": 1.1439,
+      "held_out_bpt": 1.7559,
+      "seconds": 1248.2
+    },
+    {
+      "passes": 4.0,
+      "updates": 3732,
+      "train_bpc": 1.0144,
+      "held_out_bpc": 1.1057,
+      "held_out_bpt": 1.6972,
+      "seconds": 1636.1
+    },
+    {
+      "passes": 4.64,
+      "updates": 4326,
+      "train_bpc": 0.9889,
+      "held_out_bpc": 1.0773,
+      "held_out_bpt": 1.6537,
+      "seconds": 1870.5
+    }
+  ]
+}

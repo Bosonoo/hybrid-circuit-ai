@@ -1,0 +1,82 @@
+{
+  "name": "exp10_subword_V512_gptbpe_s42",
+  "vocab_size": 512,
+  "chars_per_token": 2.6939,
+  "hidden_nodes": 1536,
+  "cmos_gates": 3072,
+  "active_links": 10719232,
+  "per_pass_updates": 519,
+  "total_updates": 2800,
+  "total_passes": 5.39,
+  "at_3_passes_equal_data": {
+    "held_out_bpc_4step": 1.168,
+    "held_out_bpc_8step": 1.1727,
+    "step_delta": 0.0047,
+    "seconds": 2544.2
+  },
+  "held_out_bpc_by_steps": {
+    "2": 1.0898,
+    "4": 1.0844,
+    "6": 1.0871,
+    "8": 1.0887
+  },
+  "held_out_bpc": 1.0844,
+  "held_out_bpc_half_step": 1.0887,
+  "step_delta": 0.0043,
+  "step_allowed": 0.225,
+  "step_check_passed": true,
+  "raw_chars_per_second": 22917.0,
+  "seconds": 4212.9,
+  "peak_GB": 6.92,
+  "sample": "Once upon a time,\" he said.\n\"It's okay, Lily,\" her mommy said. \"Sometimes there's a robot together.\"\nMommy smiled and said, \"Oh no, Lily. Rain is been outside for you to do something for fighting over - it is. You can balance to your friend.\" \nLily felt sorry for being kind and pre",
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 519,
+      "train_bpc": 1.368,
+      "held_out_bpc": 1.3987,
+      "held_out_bpt": 3.7679,
+      "seconds": 1191.7
+    },
+    {
+      "passes": 2.0,
+      "updates": 1038,
+      "train_bpc": 1.1817,
+      "held_out_bpc": 1.2371,
+      "held_out_bpt": 3.3326,
+      "seconds": 1876.4
+    },
+    {
+      "passes": 3.0,
+      "updates": 1557,
+      "train_bpc": 1.1026,
+      "held_out_bpc": 1.168,
+      "held_out_bpt": 3.1465,
+      "seconds": 2544.2
+    },
+    {
+      "passes": 4.0,
+      "updates": 2076,
+      "train_bpc": 1.0553,
+      "held_out_bpc": 1.1304,
+      "held_out_bpt": 3.0453,
+      "seconds": 3230.9
+    },
+    {
+      "passes": 5.0,
+      "updates": 2595,
+      "train_bpc": 1.0127,
+      "held_out_bpc": 1.0951,
+      "held_out_bpt": 2.9502,
+      "seconds": 3889.4
+    },
+    {
+      "passes": 5.39,
+      "updates": 2800,
+      "train_bpc": 0.9938,
+      "held_out_bpc": 1.0844,
+      "held_out_bpt": 2.9214,
+      "seconds": 4163.0
+    }
+  ]
+}

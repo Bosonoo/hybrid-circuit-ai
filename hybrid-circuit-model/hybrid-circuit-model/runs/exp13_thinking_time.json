@@ -1,0 +1,63 @@
+{
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "task": "6-node random permutation 1/2/3-hop pointer chasing (autonomous silent ODE settling)",
+  "chance_acc": 0.25,
+  "v1_negative_note": "Un-curriculumed reverse-order ASCII mod-10 arithmetic stalled at 10% chance in 700 steps.",
+  "results": {
+    "1_hop": {
+      "acc_by_think_beats_4step": {
+        "0": 0.7852,
+        "1": 0.9844,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "10": 1.0,
+        "12": 1.0
+      },
+      "acc_K8_8step": 1.0,
+      "step_4to8_agreement_K8": 1.0
+    },
+    "2_hop": {
+      "acc_by_think_beats_4step": {
+        "0": 0.6855,
+        "1": 0.7939,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "10": 1.0,
+        "12": 1.0
+      },
+      "acc_K8_8step": 1.0,
+      "step_4to8_agreement_K8": 1.0
+    },
+    "3_hop": {
+      "acc_by_think_beats_4step": {
+        "0": 0.7119,
+        "1": 0.9199,
+        "2": 0.9658,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "10": 1.0,
+        "12": 1.0
+      },
+      "acc_K8_8step": 1.0,
+      "step_4to8_agreement_K8": 1.0
+    }
+  },
+  "thinking_time_gain_K0_to_K8": {
+    "hop_1": 0.2148,
+    "hop_2": 0.3145,
+    "hop_3": 0.2881
+  },
+  "passed": true,
+  "total_seconds": 55.2
+}

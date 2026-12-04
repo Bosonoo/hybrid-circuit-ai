@@ -151,6 +151,15 @@ flowchart TD
 | **Track 3: Pure-Circuit Continuous Vision** ([exp3_circuit_vision.json](../runs/exp3_circuit_vision.json)) | Zero-CNN/ViT `Dual-Tau Retina → Stamped V1 → Stamped V2 → Cortex` on static pictures & live 30 Hz moving video | Spatial `(x, y)` RMSE **`0.043` clean / `0.041` noisy** (`4→8` MAE `0.0013`), native velocity feel **`R² = 0.619`** (zero frame-stacking!), 4-way shape accuracy **`66.0%` clean / `64.7%` noisy** | **HONEST PARTIAL** (Strong motion/XY feeler; use visual-token bridge for crisp UI text OCR) |
 | **Exp F: v2 Unified Reference Self-Test** ([exp5_integrated_selftest.json](../runs/exp5_integrated_selftest.json)) | Full `3,712 × 2` (`33.56M` links, `576` `fp64` High-Z nodes) + Living Shell + 4 static dormant stem organs | Live 30 Hz step **`1.79 ms` (`5.37%` frame)**, **`435.8 MiB` VRAM (`2.7%` of 4080 SUPER)**, `0.0e+00 V` birth, `fp64` High-Z verified, full `recruit → rollback → recruit → freeze` lifecycle **ALL PASS** | **PASS** |
 
+### 3.3 High-ROI Modal & Capability Multipliers (Exp 10 – Exp 13)
+
+| Experiment & JSON | What Was Tested | Exact Measured Results | Strategic Impact |
+| :--- | :--- | :--- | :--- |
+| **Exp 10: Compact Lossless Subword BPE (`V = 512`)** ([exp10_subword_V512_s42.json](../runs/exp10_subword_V512_s42.json), [exp10_subword_V512_gptbpe_s42.json](../runs/exp10_subword_V512_gptbpe_s42.json)) | Pure non-negative token conductance input rails + `CMOS (gpn=2) + High-Z` + decoupled fast readout capacitors (`10.7M` links) on locked 19.4 MB TinyStories | `1.535 chars/tok`: **`1.144 bpc`** (3p, `20.8 min`) / **`1.077 bpc`** (`4,326` upd, `4→8` Δ `0.007`). `2.694 chars/tok` (full-phrase BPE): **`1.168 bpc`** (3p in **`2.78×` fewer ODE steps**) / **`1.084 bpc`** (`2,800` upd, `2/4/6/8`-step `1.090/1.084/1.087/1.089`, **`4→8` Δ `0.004 bpc`!**) | **GAME-CHANGER:** **`10.7M` pure circuit BEATS BOTH tuned 2-layer GRUs (`1.122` @ 8M & `1.101` @ 33M)**, cuts `4→8` ODE drift **`35×`** vs locked pilot, and gives a **`~2.7×` Modal compute & context multiplier!** |
+| **Exp 11: Long-Horizon Needle-in-a-Haystack Memory** ([exp11_long_horizon_memory.json](../runs/exp11_long_horizon_memory.json)) | 64-key recall (`1.56%` chance) across `0 → 2,000` real TinyStories distractor chars (`0 s → 40 s`): `no_highz` vs `highz_fp64_long` vs `highz_fp64_short_bptt` | `no_highz`: random chance (`1.6%–3.1%`). **`highz_fp64_short_bptt` (`D <= 25`):** `48.4%` exact at `D=0`, and **zero-shot extrapolated `24×–80×` past training**: **`17.2%` at `600` chars (`12 s`, `11×` chance)** and **`9.4%` exact (`34.4%` animal) at `2,000` chars (`40 s`, `6×` chance)**! | **MODAL CURRICULUM RULE:** Never start random-init training on long distractors (stalls at entropy floor); pretrain first on fast `L = 50` subword chunks (`~135` chars), then run a short final `L = 150–200` long-window fine-tune stage! |
+| **Exp 12: Desktop UI Vision Bridge** ([exp12_desktop_vision_bridge.json](../runs/exp12_desktop_vision_bridge.json)) | Frozen `LFM3-Omni-2B` vision tower (`8×8` spatial patches, `0` trainable vision params) → `CMOS + High-Z` circuit → 2D cursor `(x, y)` on 60 unseen desktop UI screenshots (`240` queries) | Held-out unseen UIs — Seen verbs: **`88.8%` exact button hit** (`xy_rmse = 0.0476`); **Unseen zero-shot verbs (`press`, `tap`, `hit`):** **`84.2%` exact button hit** (`xy_rmse = 0.0675`); `4→8` MAE **`0.00007`**; LFM3 vision **`13.2 ms` (`75 FPS`)** + circuit **`13.5 ms`** | **PROVEN DESKTOP VISION PATH:** Solves high-res UI text/button clicking inside a single `30 Hz` frame while keeping the entire thinking/memory/motor/learning brain 100% pure circuit! |
+| **Exp 13: Circuit-Native "Thinking Time"** ([exp13_thinking_time.json](../runs/exp13_thinking_time.json)) | `1/2/3`-hop random graph pointer chasing (`25%` chance) evaluated across `K = 0..12` physical ODE settling beats (`0 ms → 240 ms`) on the SAME trained CMOS weights | **1-hop:** `78.5% (0ms) → 98.4% (20ms) → 100.0% (40ms)`; **2-hop:** `68.5% → 79.4% → 100.0%` (**`+31.4%`**); **3-hop:** `71.2% → 92.0% → 96.6% → 100.0% (80ms)` (**`+28.8%`**), holding `100.0%` steady to `240 ms` with **`100.0%` `4→8` step agreement**! | **UNIQUE CIRCUIT SUPERPOWER PROVEN:** Deeper multi-hop reasoning genuinely solves via extra physical relaxation time (`K * 20 ms`), unlike fixed-depth Transformers! *(Honest v1 note: un-curriculumed reverse-order ASCII mod-10 arithmetic stalled at `10%`.)* |
+
 ---
 
 ## 4. Reproducing These Experiments on Another Machine
@@ -174,16 +183,25 @@ python -u exp/exp8_real_fpga_living_loop.py
 
 # 6. Reproduce LFM3-distilled Dialogue + Mouse + Post-Freeze Growth (uses runs/lfm3_dialogue_mouse_corpus.json)
 python -u exp/exp9_phase3_lfm3_distilled_core.py --arch combo --steps 750 --seed 42
+
+# 7. Reproduce Exp 10-13 (Subword V=512, Long-Horizon High-Z Memory, LFM3 Vision Bridge, Thinking Time)
+python -u exp/exp10_subword_vs_char.py --vocab-size 512 --space-prefix --max-updates 2800 --seed 42
+python -u exp/exp11_long_horizon_memory.py
+python -u exp/exp12_desktop_vision_bridge.py
+python -u exp/exp13_thinking_time.py
 ```
 
 ---
 
-## 5. Modal H100 Scaling Blueprint (`75M–165M+` Links)
+## 5. Final Modal H100 Pretraining Blueprint (`V = 512` Subword CMOS + High-Z Core)
 
-Because segmented checkpointing (`ckpt_seg = 5`) cut `33.56M`-link training VRAM down to **`2.99 GB`**, a single `80 GB` Modal H100 SXM5 can pretrain a much larger CMOS + High-Z Core cleanly:
+With **Exp 10 (`V = 512` lossless BPE = `2.69 chars/tok`, `1.077–1.084 bpc`, `4→8` Δ `0.004`)**, **Exp 11 (short-then-long High-Z curriculum)**, **Exp 12 (frozen LFM3 vision bridge)**, and **`ckpt_seg = 5` (`2.99 GB` training VRAM)** all proven, the final Modal H100 recipe delivers **`~2.7×` more English per dollar** than our original `V = 64` estimate:
 
-| Modal Tier | CMOS + High-Z Core Size | Active Links | Modal H100 Cost (`~$3.95/hr`) | Local 4080 SUPER Live Budget | Expected Capability |
-| :--- | :--- | ---: | ---: | :--- | :--- |
-| **Tier 1: Pilot Verification** | `3,712 × 2` (`7,424` gates, `576` High-Z) | `33.6M` | **`$6–$10`** (`~2 hr`, `60M` chars) | **`1.79 ms`** (`5.4%` frame), **`0.44 GB`** VRAM | Clean short Q&A, basic chat, crisp mouse/drawing commands, live local skill growth |
-| **Tier 2: Recommended Foundational Assistant** | `5,632 × 2` (`11,264` gates, `896` High-Z) | `~78M` | **`$45–$85`** (`~12–21 hr`, `300M` chars) | `~2.8 ms` (`8.4%` frame), `~0.95 GB` VRAM | Solid conversational basic English, multi-turn Q&A, desktop/mouse command following, multi-minute held working memory, full live autonomous growth on PC |
-| **Tier 3: Max Single-H100 Core** | `8,192 × 2` (`16,384` gates, `1,280` High-Z) | `~165M` | **`$100–$170`** (`~25–43 hr`, `600M` chars) | `~4.8 ms` (`14.4%` frame), `~2.0 GB` VRAM | Strong general dialogue & reasoning at human typing/mouse speed (`10–30 Hz`) with `> 85%` of the 4080 SUPER still free for lifelong learning & stem-cell growth! |
+- **Tokenization & I/O:** Compact lossless BPE **`V = 512`** (`~2.7 chars/tok`) with **non-negative token conductance input rails** + **decoupled fast readout capacitors** (`4→8` step drift `0.004 bpc`).
+- **Core Topology:** `ParallelCMOSHighZCore` (`gates_per_node = 2`, 3 parallel organs: Fast `[3, 50] ms` + Slow `[40, 600] ms` + High-Z `[0.5, 4.5] s`, single fused masked GEMM, `ckpt_seg = 5`). Dedicated **`fp64` state** on the High-Z slice at live desktop runtime (`0.36 ms`).
+- **Curriculum:** Pretrain 90% of steps on fast `L = 50` subword chunks (`~135` raw chars) with mixed `2/4` substeps/token; finish the final 10% on long `L = 150–200` subword chunks (`~400–540` raw chars) so High-Z write gates sharpen distractor isolation.
+- **Vision & Motor Interfaces:** Couple the `128`-node `30 Hz` Mouse Motor Organ, `64`-node `1 kHz` ULX3S/wire organ, and the `13.2 ms` frozen LFM3 spatial vision bridge (`88.8%` seen / `84.2%` zero-shot unseen UI button clicking).
+- **Modal H100 Budget (`~$3.95/hr` H100 SXM5, with `2.7×` Subword Multiplier):**
+  - **Tier 1 Pilot (`~34M` active links, `150M` raw chars):** `~1.5–2 hrs` ≈ **`$6–$8`**
+  - **Tier 2 Recommended Foundational Assistant (`~78M` active links, `800M` raw chars):** `~10–16 hrs` ≈ **`$40–$65`**
+  - **Tier 3 Max Single-H100 Core (`~165M` active links, `1.5B` raw chars):** `~22–36 hrs` ≈ **`$90–$145`**

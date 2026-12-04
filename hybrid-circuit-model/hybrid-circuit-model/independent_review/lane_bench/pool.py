@@ -1,9 +1,9 @@
 """Run the jobs in a list file a few at a time. Lines can be added to the file while the pool runs.
 
-usage: python -I -B -u pool.py <jobs file> [--slots 9]
+usage: python -I -B -u pool.py <jobs file> [--slots 9] [--logs <folder>]
 Each line:  <job name> | <arguments for "python -I -B -u", run from this folder>
 A line that says END tells the pool to stop once everything listed has finished.
-Each job's output goes to results/recipe/logs/<job name>.log.
+Each job's output goes to <logs folder>/<job name>.log (results/recipe/logs unless --logs is given).
 """
 import shlex
 import subprocess
@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 def main():
     jobs_file = Path(sys.argv[1])
     slots = int(sys.argv[sys.argv.index("--slots") + 1]) if "--slots" in sys.argv else 9
-    logs = HERE / "results" / "recipe" / "logs"
+    logs = Path(sys.argv[sys.argv.index("--logs") + 1]) if "--logs" in sys.argv else HERE / "results" / "recipe" / "logs"
     logs.mkdir(parents=True, exist_ok=True)
     started, running = set(), {}
     while True:

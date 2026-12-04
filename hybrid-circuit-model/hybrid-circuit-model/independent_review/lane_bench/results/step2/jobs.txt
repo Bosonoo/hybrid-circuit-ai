@@ -1,0 +1,86 @@
+# Step 2 (pass_marks_step2.txt). Started 5 December 2026, 10:22 am. Run by: pool.py results/step2/jobs.txt --slots 11
+# with KMP_BLOCKTIME=0 in the environment (idle threads sleep instead of spinning; it changes no number).
+s2_gru_s1 | step2.py gru --seed 1
+s2_gru_s2 | step2.py gru --seed 2
+s2_gru_s3 | step2.py gru --seed 3
+s2_A_s1 | step2.py A --seed 1
+s2_B_s1 | step2.py B --seed 1
+s2_C_s1 | step2.py C --seed 1
+s2_A_s2 | step2.py A --seed 2
+s2_B_s2 | step2.py B --seed 2
+s2_C_s2 | step2.py C --seed 2
+s2_A_s3 | step2.py A --seed 3
+s2_B_s3 | step2.py B --seed 3
+s2_C_s3 | step2.py C --seed 3
+# second pass, declared in pass_marks_step1.txt: 4,000 updates for the runs that missed a mark, and their partners
+rest4000_e2.binary_s1 | step1.py e2.binary --seed 1 --start rest --updates 4000
+rest4000_e2.binary_s2 | step1.py e2.binary --seed 2 --start rest --updates 4000
+rest4000_e2.binary_s3 | step1.py e2.binary --seed 3 --start rest --updates 4000
+rest4000_e2.level_s1 | step1.py e2.level --seed 1 --start rest --updates 4000
+rest4000_e2.level_s2 | step1.py e2.level --seed 2 --start rest --updates 4000
+rest4000_e2.level_s3 | step1.py e2.level --seed 3 --start rest --updates 4000
+rest4000_e2.pulse_s1 | step1.py e2.pulse --seed 1 --start rest --updates 4000
+rest4000_e2.pulse_s2 | step1.py e2.pulse --seed 2 --start rest --updates 4000
+rest4000_e2.pulse_s3 | step1.py e2.pulse --seed 3 --start rest --updates 4000
+rest4000_e5.both_always_s1 | step1.py e5.both_always --seed 1 --start rest --updates 4000
+rest4000_e5.both_always_s2 | step1.py e5.both_always --seed 2 --start rest --updates 4000
+rest4000_e5.both_always_s3 | step1.py e5.both_always --seed 3 --start rest --updates 4000
+rest4000_e5.port_dropout_s1 | step1.py e5.port_dropout --seed 1 --start rest --updates 4000
+rest4000_e5.port_dropout_s2 | step1.py e5.port_dropout --seed 2 --start rest --updates 4000
+rest4000_e5.port_dropout_s3 | step1.py e5.port_dropout --seed 3 --start rest --updates 4000
+rest4000_e5.general_only_s1 | step1.py e5.general_only --seed 1 --start rest --updates 4000
+rest4000_e5.general_only_s2 | step1.py e5.general_only --seed 2 --start rest --updates 4000
+rest4000_e5.general_only_s3 | step1.py e5.general_only --seed 3 --start rest --updates 4000
+rest4000_e4_s1 | step1.py e4 --seed 1 --start rest --updates 4000
+rest4000_e4_s2 | step1.py e4 --seed 2 --start rest --updates 4000
+rest4000_e4_s3 | step1.py e4 --seed 3 --start rest --updates 4000
+rest4000_e6_s1 | step1.py e6 --seed 1 --start rest --updates 4000
+rest4000_e6_s2 | step1.py e6 --seed 2 --start rest --updates 4000
+rest4000_e6_s3 | step1.py e6 --seed 3 --start rest --updates 4000
+rest4000_e7_s1 | step1.py e7 --seed 1 --start rest --updates 4000
+rest4000_e7_s2 | step1.py e7 --seed 2 --start rest --updates 4000
+rest4000_e7_s3 | step1.py e7 --seed 3 --start rest --updates 4000
+rest4000_e3.labelled16_s1 | step1.py e3.labelled16 --seed 1 --start rest --updates 4000
+rest4000_e3.labelled16_s2 | step1.py e3.labelled16 --seed 2 --start rest --updates 4000
+rest4000_e3.labelled16_s3 | step1.py e3.labelled16 --seed 3 --start rest --updates 4000
+rest4000_e3.dials4x4_s1 | step1.py e3.dials4x4 --seed 1 --start rest --updates 4000
+rest4000_e3.dials4x4_s2 | step1.py e3.dials4x4 --seed 2 --start rest --updates 4000
+rest4000_e3.dials4x4_s3 | step1.py e3.dials4x4 --seed 3 --start rest --updates 4000
+rest4000_e3.labelled64_s1 | step1.py e3.labelled64 --seed 1 --start rest --updates 4000
+rest4000_e3.labelled64_s2 | step1.py e3.labelled64 --seed 2 --start rest --updates 4000
+rest4000_e3.labelled64_s3 | step1.py e3.labelled64 --seed 3 --start rest --updates 4000
+rest4000_e3.dials8x8_s1 | step1.py e3.dials8x8 --seed 1 --start rest --updates 4000
+rest4000_e3.dials8x8_s2 | step1.py e3.dials8x8 --seed 2 --start rest --updates 4000
+rest4000_e3.dials8x8_s3 | step1.py e3.dials8x8 --seed 3 --start rest --updates 4000
+# side question, no mark: the flat start, seeds 2 and 3
+flat_e2.labelled_s2 | step1.py e2.labelled --seed 2 --start flat
+flat_e2.labelled_s3 | step1.py e2.labelled --seed 3 --start flat
+flat_e2.binary_s2 | step1.py e2.binary --seed 2 --start flat
+flat_e2.binary_s3 | step1.py e2.binary --seed 3 --start flat
+flat_e2.level_s2 | step1.py e2.level --seed 2 --start flat
+flat_e2.level_s3 | step1.py e2.level --seed 3 --start flat
+flat_e2.pulse_s2 | step1.py e2.pulse --seed 2 --start flat
+flat_e2.pulse_s3 | step1.py e2.pulse --seed 3 --start flat
+flat_e5.both_always_s2 | step1.py e5.both_always --seed 2 --start flat
+flat_e5.both_always_s3 | step1.py e5.both_always --seed 3 --start flat
+flat_e5.port_dropout_s2 | step1.py e5.port_dropout --seed 2 --start flat
+flat_e5.port_dropout_s3 | step1.py e5.port_dropout --seed 3 --start flat
+flat_e5.general_only_s2 | step1.py e5.general_only --seed 2 --start flat
+flat_e5.general_only_s3 | step1.py e5.general_only --seed 3 --start flat
+flat_e1_s2 | step1.py e1 --seed 2 --start flat
+flat_e1_s3 | step1.py e1 --seed 3 --start flat
+flat_e4_s2 | step1.py e4 --seed 2 --start flat
+flat_e4_s3 | step1.py e4 --seed 3 --start flat
+flat_e6_s2 | step1.py e6 --seed 2 --start flat
+flat_e6_s3 | step1.py e6 --seed 3 --start flat
+flat_e7_s2 | step1.py e7 --seed 2 --start flat
+flat_e7_s3 | step1.py e7 --seed 3 --start flat
+flat_e3.labelled16_s2 | step1.py e3.labelled16 --seed 2 --start flat
+flat_e3.labelled16_s3 | step1.py e3.labelled16 --seed 3 --start flat
+flat_e3.dials4x4_s2 | step1.py e3.dials4x4 --seed 2 --start flat
+flat_e3.dials4x4_s3 | step1.py e3.dials4x4 --seed 3 --start flat
+flat_e3.labelled64_s2 | step1.py e3.labelled64 --seed 2 --start flat
+flat_e3.labelled64_s3 | step1.py e3.labelled64 --seed 3 --start flat
+flat_e3.dials8x8_s2 | step1.py e3.dials8x8 --seed 2 --start flat
+flat_e3.dials8x8_s3 | step1.py e3.dials8x8 --seed 3 --start flat
+END

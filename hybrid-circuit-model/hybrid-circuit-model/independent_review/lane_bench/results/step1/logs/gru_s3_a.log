@@ -1,0 +1,12 @@
+[e2 labelled/gru s3] lanes in 9, out 8, size 207,112
+    upd   100/1500 loss=1.1152 {'words_right_pct': 5.08, 'symbols_right_pct': 53.39} | 28s
+    upd   200/1500 loss=0.4577 {'words_right_pct': 41.02, 'symbols_right_pct': 73.18} | 60s
+    upd   300/1500 loss=0.2275 {'words_right_pct': 85.16, 'symbols_right_pct': 93.36} | 88s
+    upd   400/1500 loss=0.1267 {'words_right_pct': 98.05, 'symbols_right_pct': 99.35} | 115s
+    upd   500/1500 loss=0.0801 {'words_right_pct': 92.58, 'symbols_right_pct': 97.27} | 140s
+    upd   600/1500 loss=0.0350 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 171s
+    upd   700/1500 loss=0.0495 {'words_right_pct': 98.05, 'symbols_right_pct': 99.35} | 199s
+    upd   800/1500 loss=0.0150 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 224s
+    upd   900/1500 loss=0.0113 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 252s
+    upd  1000/1500 loss=0.0166 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 281s
+    upd  1100/1500 loss=0.0047 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 312s

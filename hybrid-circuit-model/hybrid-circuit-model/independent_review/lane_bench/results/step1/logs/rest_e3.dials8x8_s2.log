@@ -1,0 +1,18 @@
+[e3.dials8x8 s2 start=rest] lanes in 65, out 2, size 331,934, 1500 updates, start worked out once
+    upd   100/1500 loss=2.3292 symbols_right_pct=5.66 avg=3.52 grad med 0.1316 max 0.3294 clipped 0.0% | 17s
+    upd   200/1500 loss=1.0568 symbols_right_pct=12.11 avg=4.3 grad med 0.1822 max 0.3943 clipped 0.0% | 48s
+    upd   300/1500 loss=0.6709 symbols_right_pct=37.7 avg=13.09 grad med 0.2395 max 0.4078 clipped 0.0% | 79s
+    upd   400/1500 loss=0.4690 symbols_right_pct=47.85 avg=35.16 grad med 0.2859 max 0.6084 clipped 0.0% | 112s
+    upd   500/1500 loss=0.3227 symbols_right_pct=51.17 avg=48.44 grad med 0.2476 max 0.8653 clipped 0.0% | 139s
+    upd   600/1500 loss=0.1707 symbols_right_pct=54.1 avg=53.12 grad med 0.1767 max 0.5299 clipped 0.0% | 171s
+    upd   700/1500 loss=0.1219 symbols_right_pct=66.8 avg=58.4 grad med 0.1205 max 0.4407 clipped 0.0% | 203s
+    upd   800/1500 loss=0.0897 symbols_right_pct=75.0 avg=66.99 grad med 0.0847 max 0.2168 clipped 0.0% | 248s
+    upd   900/1500 loss=0.0685 symbols_right_pct=76.95 avg=75.2 grad med 0.0607 max 0.1903 clipped 0.0% | 285s
+    upd  1000/1500 loss=0.0526 symbols_right_pct=81.84 avg=79.1 grad med 0.0459 max 0.1168 clipped 0.0% | 322s
+    upd  1100/1500 loss=0.0436 symbols_right_pct=84.38 avg=83.01 grad med 0.0388 max 0.0799 clipped 0.0% | 358s
+    upd  1200/1500 loss=0.0365 symbols_right_pct=86.33 avg=84.18 grad med 0.0343 max 0.1334 clipped 0.0% | 389s
+    upd  1300/1500 loss=0.0321 symbols_right_pct=87.89 avg=86.52 grad med 0.0291 max 0.0644 clipped 0.0% | 425s
+    upd  1400/1500 loss=0.0266 symbols_right_pct=88.87 avg=87.5 grad med 0.0246 max 0.0473 clipped 0.0% | 454s
+    upd  1500/1500 loss=0.0278 symbols_right_pct=88.87 avg=88.67 grad med 0.0222 max 0.0382 clipped 0.0% | 491s
+  => [e3.dials8x8 s2 start=rest] 491s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 76.95, "symbols_right_pct": 88.48, "n": 512}, "pooled_symbols_right_pct_unseen_words": 88.48, "at_8_steps_per_beat": {"words_right_pct": 62.3, "symbols_right_pct": 81.15, "n": 512}}}
+exit=0

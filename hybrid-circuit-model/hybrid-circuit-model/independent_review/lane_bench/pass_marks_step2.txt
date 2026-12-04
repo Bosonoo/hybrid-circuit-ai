@@ -1,0 +1,89 @@
+PASS MARKS FOR STEP 2: READ A WORD, WAIT IN SILENCE, THEN TYPE IT
+Written Saturday 5 December 2026, 10:02 am, before the test script (step2.py) exists and before any run.
+Step 1 was still running when this was written; none of its results had been looked at.
+
+WHY
+The champion cannot use what its capacitors hold after a pause of a few seconds, and nothing in the project
+trains for that. The plan's step 2 asks what the circuit needs in order to read something, wait in silence, and
+then use it. The other agent proposed a third version beside my two, and I agreed: its own memory test (exp11)
+never ran large capacitors without the separate memory part, so it cannot tell the two apart.
+
+THE TASK
+Copy-typing with a silence in the middle, built on the bench's CopyTask: 8 symbols, one lane per symbol in, one
+output per key out, words of 1 to 4 symbols, one symbol per 20 ms beat, one word in five (of 2 symbols or more)
+never practised. The word arrives; then every input lane is quiet for the length of the silence; then the
+"your turn" lane goes high and the word must be typed back, one symbol per beat. With a silence of 0 this is the
+bench's ordinary copy task.
+Practice silences: on one update in five there is no silence. On the others one silence is drawn for the whole
+batch, spread evenly on a log scale from 0.2 s to 5 s (10 to 250 beats). The draws come from a fixed list per
+seed, the same list for every version.
+Practice: 4,000 updates, 128 words per update. Recipe: the champion's recipe with the one fixed start
+(recipe.py --rest-every 0), a mix of 2 and 4 steps per beat in practice, scored at 4.
+Seeds: 1, 2, 3. Nothing is chosen between versions on any seed, so all three count the same.
+
+THE VERSIONS (256 inner points each; everything not named here is identical, including the starting weights)
+ A  small    The toy circuit exactly as in every test so far. Capacitors from 3 ms to 1.8 s; none can grow
+             past 2 s.
+ B  large    The same circuit, but the last 64 of the 256 inner points get large capacitors, spread evenly on a
+             log scale from 2 s to 18 s (they can move between 0.02 s and 20 s). Nothing else is changed. The
+             other 192 points are exactly as in A.
+ C  memory   B, and those 64 points are also isolated the way the project's exp11 isolates its memory part: every
+             link into them starts weaker (1.8 taken off the weight, about six times less conductance), they
+             start with almost no fixed pull-up and no leak (-12), and the circuit's voltages are kept as
+             64-bit numbers. As in B they sit in the one inner pool: they listen to the input lanes and to
+             every inner point, and every inner point and output listens to them. (exp11 also wires its memory
+             part through narrow "buses"; that layout is not copied, so that B and C differ only in isolation.)
+ Standard network: a GRU with 256 units on the same signals, 4,000 updates, seeds 1 to 3, as the ceiling.
+ C32, run only if needed (rule below): C with ordinary 32-bit voltages.
+
+THE MARK (the plan's)
+At least 90% of never-practised 3-symbol words typed back with no mistake after a 2-second silence (100 beats).
+Final test: 512 words, 4 steps per beat. Each seed is judged by itself. A version PASSES if it meets the mark on
+all three seeds, PARTLY on one or two, FAILS on none.
+The standard network must pass too. If it does not, the task as built is not shown to be learnable from these
+signals in this much practice, and I will say the test is not valid as designed rather than read anything into
+the circuit's scores.
+
+WHAT THE RESULT DECIDES (fixed now)
+ 1. A passes                      -> at this size a 2-second pause needs neither large capacitors nor a memory part.
+ 2. A does not pass, B passes     -> large capacitors are enough. No isolated memory part is needed.
+ 3. B does not pass, C passes     -> the isolated memory part earns its place.
+ 4. No version passes             -> second round (below). If that fails too: stop and rethink, as the plan says.
+"Does not pass" here means PARTLY or FAILS. If two versions pass, the simpler one (A before B before C) is the
+one the design takes; the others are reported.
+
+C32 RULE (fixed now)
+C32 is run on three seeds only if C does better than B: C passes on more seeds than B, or C is at least 10
+points above B at 2 s or at 5 s on at least two seeds. Otherwise the 64-bit question does not arise.
+
+REPORTED WITH NO MARK
+- The hold curve of every finished circuit and standard network: words right after silences of 0, 0.2, 0.5, 1,
+  2 and 5 s (all inside the practised range) and 10, 20 and 60 s (never practised).
+- The 2-second score again at 8 steps per beat.
+- Largest fall during training (as in pass_marks_recipe.txt) and the first check at 90%.
+- For every circuit, before and after training: the 64 points' total conductance and time constant
+  (capacitor size divided by total conductance) in the middle of a silence, and the same for the other 192.
+- Two reset tests on the 2-second test: at the end of the silence, (i) the 64 points are put back to their
+  starting voltages, (ii) the other 192 inner points are. They show where the word was being held.
+  In A the same two groups of points are used, although they are all ordinary points there.
+
+SECOND ROUND, ONLY IF NO CIRCUIT VERSION PASSES (the plan's "one honest revision")
+One more round on the same three seeds, with at most two changes from this set-up, chosen from what the first
+round's records show. The changes, the versions it is run on and new predictions are written into this file,
+with the clock time, before it starts. No third round.
+
+MY PREDICTIONS (written now)
+The thing I am least sure of: a symbol is on its lane for one 20 ms beat. A capacitor of several seconds moves
+by about 1% in that time, and an isolated one by far less. So I expect the large capacitors to be hard to WRITE
+in the time available, and the circuit to need fast points that catch the symbol and then either hold it as a
+pattern or keep charging the slow points during the silence.
+ 1. The standard network passes the mark on all three seeds: 85%.
+ 2. At least one circuit version PASSES (all three seeds): 35%.
+ 3. A at 2 s: between 20 and 80% on each seed (60% sure). A PASSES: 15%.
+ 4. B is above A at 2 s on at least two seeds: 65%. B PASSES: 30%.
+ 5. C is no higher than B at 2 s on at least two seeds: 55%, because isolation slows the writing. C PASSES: 25%.
+ 6. At 5 s every circuit version is at least 15 points below its own 2 s score on at least two seeds: 60%.
+ 7. At 20 s (never practised) every circuit version is under 50% on every seed: 75%.
+ 8. The reset tests: in B and C the word is held mostly in the 64 points (resetting them costs more than
+    resetting the other 192): 50%. I do not know.
+ 9. With no silence, every version passes 90% on all three seeds (it is the ordinary copy task): 80%.

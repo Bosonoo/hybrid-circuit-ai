@@ -1,0 +1,18 @@
+[e3.labelled64 s2 start=rest] lanes in 65, out 64, size 428,034, 1500 updates, start worked out once
+    upd   100/1500 loss=3.5052 words_right_pct=15.62 avg=0.0 grad med 0.0416 max 0.1352 clipped 0.0% | 19s
+    upd   200/1500 loss=0.3352 words_right_pct=38.28 avg=4.3 grad med 0.1502 max 0.2333 clipped 0.0% | 37s
+    upd   300/1500 loss=0.0809 words_right_pct=99.22 avg=27.73 grad med 0.0584 max 0.0963 clipped 0.0% | 55s
+    upd   400/1500 loss=0.0296 words_right_pct=100.0 avg=96.09 grad med 0.0314 max 0.0593 clipped 0.0% | 73s
+    upd   500/1500 loss=0.0156 words_right_pct=100.0 avg=100.0 grad med 0.0216 max 0.0357 clipped 0.0% | 90s
+    upd   600/1500 loss=0.0097 words_right_pct=100.0 avg=100.0 grad med 0.0113 max 0.0226 clipped 0.0% | 106s
+    upd   700/1500 loss=0.0071 words_right_pct=100.0 avg=100.0 grad med 0.0098 max 0.0319 clipped 0.0% | 125s
+    upd   800/1500 loss=0.0055 words_right_pct=100.0 avg=100.0 grad med 0.0079 max 0.0162 clipped 0.0% | 167s
+    upd   900/1500 loss=0.0044 words_right_pct=100.0 avg=100.0 grad med 0.006 max 0.0159 clipped 0.0% | 206s
+    upd  1000/1500 loss=0.0034 words_right_pct=100.0 avg=100.0 grad med 0.0049 max 0.0094 clipped 0.0% | 245s
+    upd  1100/1500 loss=0.0028 words_right_pct=100.0 avg=100.0 grad med 0.004 max 0.007 clipped 0.0% | 288s
+    upd  1200/1500 loss=0.0024 words_right_pct=100.0 avg=100.0 grad med 0.0038 max 0.0084 clipped 0.0% | 329s
+    upd  1300/1500 loss=0.0021 words_right_pct=100.0 avg=100.0 grad med 0.0034 max 0.0072 clipped 0.0% | 365s
+    upd  1400/1500 loss=0.0019 words_right_pct=100.0 avg=100.0 grad med 0.0029 max 0.0044 clipped 0.0% | 411s
+    upd  1500/1500 loss=0.0018 words_right_pct=100.0 avg=100.0 grad med 0.0027 max 0.0041 clipped 0.0% | 457s
+  => [e3.labelled64 s2 start=rest] 457s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "pooled_symbols_right_pct_unseen_words": 100.0, "at_8_steps_per_beat": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}}}
+exit=0

@@ -1,0 +1,15 @@
+[step2 gru s2] lanes in 9, out 8, size 207,112, 4000 updates, practice silences: none on 808, mean 60.1 beats, longest 250
+    upd   100/4000 loss=2.0839 {'words_right_pct': 0.0, 'symbols_right_pct': 8.98, 'gap0_words_right_pct': 2.73} | 55s
+    upd   200/4000 loss=1.0872 {'words_right_pct': 1.17, 'symbols_right_pct': 46.22, 'gap0_words_right_pct': 2.34} | 100s
+    upd   300/4000 loss=0.8796 {'words_right_pct': 1.17, 'symbols_right_pct': 44.4, 'gap0_words_right_pct': 5.47} | 152s
+    upd   400/4000 loss=0.8635 {'words_right_pct': 1.17, 'symbols_right_pct': 45.05, 'gap0_words_right_pct': 5.08} | 204s
+    upd   500/4000 loss=0.8084 {'words_right_pct': 1.17, 'symbols_right_pct': 47.14, 'gap0_words_right_pct': 29.3} | 250s
+    upd   600/4000 loss=0.7261 {'words_right_pct': 20.31, 'symbols_right_pct': 69.01, 'gap0_words_right_pct': 65.62} | 292s
+    upd   700/4000 loss=0.1508 {'words_right_pct': 94.92, 'symbols_right_pct': 98.31, 'gap0_words_right_pct': 90.23} | 343s
+    upd   800/4000 loss=0.0163 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 392s
+    upd   900/4000 loss=0.0043 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 429s
+    upd  1000/4000 loss=0.0021 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 465s
+    upd  1100/4000 loss=0.0015 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 506s
+    upd  1200/4000 loss=0.0011 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 547s
+    upd  1300/4000 loss=0.0008 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 585s
+    upd  1400/4000 loss=0.0006 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 631s

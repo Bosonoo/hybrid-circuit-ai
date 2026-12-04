@@ -1,0 +1,100 @@
+09:34:29 started rest_e2.labelled_s1
+09:34:29 started rest_e2.labelled_s2
+09:34:29 started rest_e2.labelled_s3
+09:34:29 started rest_e2.binary_s1
+09:34:29 started rest_e2.binary_s2
+09:34:29 started rest_e2.binary_s3
+09:34:29 started rest_e2.level_s1
+09:34:29 started rest_e2.level_s2
+09:34:29 started rest_e2.level_s3
+09:34:29 started rest_e2.pulse_s1
+09:47:33 finished rest_e2.pulse_s1 exit=0
+09:47:33 started rest_e2.pulse_s2
+09:47:36 finished rest_e2.level_s1 exit=0
+09:47:36 finished rest_e2.level_s3 exit=0
+09:47:36 started rest_e2.pulse_s3
+09:47:36 started rest_e5.both_always_s1
+09:47:39 finished rest_e2.level_s2 exit=0
+09:47:39 started rest_e5.both_always_s2
+09:47:45 finished rest_e2.binary_s3 exit=0
+09:47:45 started rest_e5.both_always_s3
+09:47:51 finished rest_e2.binary_s1 exit=0
+09:47:51 started rest_e5.port_dropout_s1
+09:47:54 finished rest_e2.binary_s2 exit=0
+09:47:54 started rest_e5.port_dropout_s2
+09:47:57 finished rest_e2.labelled_s1 exit=0
+09:47:57 finished rest_e2.labelled_s3 exit=0
+09:47:57 started rest_e5.port_dropout_s3
+09:47:57 started rest_e5.general_only_s1
+09:48:06 finished rest_e2.labelled_s2 exit=0
+09:48:06 started rest_e5.general_only_s2
+10:00:39 finished rest_e2.pulse_s2 exit=0
+10:00:39 started rest_e5.general_only_s3
+10:00:45 finished rest_e2.pulse_s3 exit=0
+10:00:45 started rest_e1_s1
+10:01:33 finished rest_e5.both_always_s1 exit=0
+10:01:33 finished rest_e5.both_always_s2 exit=0
+10:01:33 started rest_e1_s2
+10:01:33 started rest_e1_s3
+10:01:36 finished rest_e5.port_dropout_s1 exit=0
+10:01:36 started rest_e4_s1
+10:01:39 finished rest_e5.both_always_s3 exit=0
+10:01:39 started rest_e4_s2
+10:01:48 finished rest_e5.port_dropout_s3 exit=0
+10:01:48 started rest_e4_s3
+10:01:51 finished rest_e5.port_dropout_s2 exit=0
+10:01:51 started rest_e6_s1
+10:01:54 finished rest_e5.general_only_s1 exit=0
+10:01:54 finished rest_e5.general_only_s2 exit=0
+10:01:54 started rest_e6_s2
+10:01:54 started rest_e6_s3
+10:10:03 finished rest_e1_s1 exit=0
+10:10:03 started rest_e7_s1
+10:10:45 finished rest_e1_s2 exit=0
+10:10:45 finished rest_e1_s3 exit=0
+10:10:45 started rest_e7_s2
+10:10:45 started rest_e7_s3
+10:12:36 finished rest_e4_s1 exit=0
+10:12:36 started rest_e3.labelled16_s1
+10:12:39 finished rest_e4_s3 exit=0
+10:12:39 started rest_e3.labelled16_s2
+10:12:45 finished rest_e4_s2 exit=0
+10:12:45 started rest_e3.labelled16_s3
+10:15:36 finished rest_e6_s3 exit=0
+10:15:36 started rest_e3.dials4x4_s1
+10:15:42 finished rest_e6_s2 exit=0
+10:15:42 started rest_e3.dials4x4_s2
+10:15:48 finished rest_e6_s1 exit=0
+10:15:48 started rest_e3.dials4x4_s3
+10:18:09 finished rest_e5.general_only_s3 exit=0
+10:18:09 started rest_e3.labelled64_s1
+10:20:21 finished rest_e3.labelled16_s1 exit=0
+10:20:21 finished rest_e3.labelled16_s3 exit=0
+10:20:21 started rest_e3.labelled64_s2
+10:20:21 started rest_e3.labelled64_s3
+10:20:33 finished rest_e3.labelled16_s2 exit=0
+10:20:33 started rest_e3.dials8x8_s1
+10:22:12 finished rest_e3.dials4x4_s1 exit=0
+10:22:12 started rest_e3.dials8x8_s2
+10:22:15 finished rest_e3.dials4x4_s3 exit=0
+10:22:15 started rest_e3.dials8x8_s3
+10:22:24 finished rest_e3.dials4x4_s2 exit=0
+10:22:24 started gru_s2_a
+10:23:01 finished rest_e3.labelled64_s1 exit=0
+10:23:01 started gru_s2_b
+10:26:25 finished rest_e3.dials8x8_s1 exit=0
+10:26:25 started gru_s3_a
+10:27:07 finished rest_e7_s1 exit=0
+10:27:07 started gru_s3_b
+10:28:04 finished rest_e3.labelled64_s3 exit=0
+10:28:04 started flat_e2.labelled_s1
+10:28:10 finished rest_e3.labelled64_s2 exit=0
+10:28:10 started flat_e2.binary_s1
+10:29:07 finished rest_e7_s3 exit=0
+10:29:07 started flat_e2.level_s1
+10:29:13 finished rest_e7_s2 exit=0
+10:29:13 started flat_e2.pulse_s1
+10:30:34 finished rest_e3.dials8x8_s2 exit=0
+10:30:34 started flat_e5.both_always_s1
+10:31:19 finished rest_e3.dials8x8_s3 exit=0
+10:31:19 started flat_e5.port_dropout_s1

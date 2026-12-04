@@ -1,0 +1,18 @@
+[e2.level s3 start=rest] lanes in 2, out 8, size 273,236, 1500 updates, start worked out once
+    upd   100/1500 loss=2.0451 words_right_pct=0.39 avg=0.39 grad med 0.0207 max 0.0872 clipped 0.0% | 52s
+    upd   200/1500 loss=1.8425 words_right_pct=1.56 avg=0.39 grad med 0.1173 max 0.4321 clipped 0.0% | 106s
+    upd   300/1500 loss=1.7261 words_right_pct=0.39 avg=0.39 grad med 0.1914 max 0.7513 clipped 0.0% | 158s
+    upd   400/1500 loss=1.5606 words_right_pct=4.69 avg=0.39 grad med 0.3266 max 0.9531 clipped 0.0% | 210s
+    upd   500/1500 loss=1.5678 words_right_pct=2.73 avg=0.39 grad med 0.5238 max 6.9011 clipped 26.0% | 261s
+    upd   600/1500 loss=1.3097 words_right_pct=1.95 avg=3.52 grad med 0.8149 max 4.8535 clipped 38.0% | 313s
+    upd   700/1500 loss=1.2629 words_right_pct=2.73 avg=1.95 grad med 0.5381 max 3.8866 clipped 23.0% | 364s
+    upd   800/1500 loss=1.2765 words_right_pct=4.69 avg=1.95 grad med 0.9849 max 8.8118 clipped 49.0% | 416s
+    upd   900/1500 loss=1.1701 words_right_pct=0.78 avg=0.78 grad med 0.5343 max 3.1554 clipped 20.0% | 468s
+    upd  1000/1500 loss=1.1260 words_right_pct=1.95 avg=0.78 grad med 0.5812 max 3.5278 clipped 21.0% | 519s
+    upd  1100/1500 loss=1.1068 words_right_pct=4.3 avg=0.78 grad med 0.4087 max 3.1043 clipped 8.0% | 571s
+    upd  1200/1500 loss=1.0853 words_right_pct=2.73 avg=2.34 grad med 0.4484 max 6.8525 clipped 22.0% | 623s
+    upd  1300/1500 loss=1.0469 words_right_pct=7.81 avg=2.34 grad med 0.3649 max 4.8005 clipped 6.0% | 675s
+    upd  1400/1500 loss=1.0331 words_right_pct=6.25 avg=2.34 grad med 0.281 max 1.1107 clipped 1.0% | 727s
+    upd  1500/1500 loss=1.0412 words_right_pct=1.17 avg=2.34 grad med 0.2131 max 0.8619 clipped 0.0% | 779s
+  => [e2.level s3 start=rest] 779s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 0.0, "symbols_right_pct": 50.0, "n": 512}, "3": {"words_right_pct": 2.54, "symbols_right_pct": 47.07, "n": 512}, "4": {"words_right_pct": 0.0, "symbols_right_pct": 41.46, "n": 512}, "pooled_symbols_right_pct_unseen_words": 46.18}}
+exit=0

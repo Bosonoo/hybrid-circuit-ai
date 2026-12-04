@@ -1,0 +1,18 @@
+[e4 s2 start=rest] lanes in 17, out 17, size 299,852, 1500 updates, start worked out once
+    upd   100/1500 loss=3.5323 words_right_pct=0.0 avg=0.0 grad med 0.1041 max 1.1731 clipped 10.0% | 39s
+    upd   200/1500 loss=2.6702 words_right_pct=0.0 avg=0.0 grad med 0.0826 max 0.1574 clipped 0.0% | 80s
+    upd   300/1500 loss=1.6114 words_right_pct=0.0 avg=0.0 grad med 0.1008 max 0.1572 clipped 0.0% | 120s
+    upd   400/1500 loss=1.0130 words_right_pct=1.17 avg=0.0 grad med 0.0791 max 0.1291 clipped 0.0% | 164s
+    upd   500/1500 loss=0.6613 words_right_pct=7.03 avg=0.0 grad med 0.1013 max 0.1997 clipped 0.0% | 211s
+    upd   600/1500 loss=0.5099 words_right_pct=14.84 avg=5.08 grad med 0.0966 max 0.1961 clipped 0.0% | 250s
+    upd   700/1500 loss=0.3733 words_right_pct=21.88 avg=10.16 grad med 0.159 max 0.2874 clipped 0.0% | 299s
+    upd   800/1500 loss=0.3366 words_right_pct=32.81 avg=14.84 grad med 0.1395 max 0.246 clipped 0.0% | 342s
+    upd   900/1500 loss=0.2965 words_right_pct=38.67 avg=25.39 grad med 0.1414 max 0.2928 clipped 0.0% | 381s
+    upd  1000/1500 loss=0.2526 words_right_pct=45.31 avg=38.67 grad med 0.1767 max 0.5065 clipped 0.0% | 425s
+    upd  1100/1500 loss=0.1938 words_right_pct=52.34 avg=45.31 grad med 0.1941 max 0.4288 clipped 0.0% | 469s
+    upd  1200/1500 loss=0.1744 words_right_pct=53.12 avg=52.34 grad med 0.1923 max 0.8938 clipped 0.0% | 516s
+    upd  1300/1500 loss=0.1427 words_right_pct=59.38 avg=58.98 grad med 0.1966 max 0.6112 clipped 0.0% | 564s
+    upd  1400/1500 loss=0.1265 words_right_pct=66.02 avg=61.33 grad med 0.172 max 0.9291 clipped 0.0% | 611s
+    upd  1500/1500 loss=0.1238 words_right_pct=65.23 avg=64.45 grad med 0.1494 max 0.4481 clipped 0.0% | 654s
+  => [e4 s2 start=rest] 654s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512, "mean_presses": 1.0, "first_press_beat": 0.060546875, "beats_between_presses": null}, "2": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512, "mean_presses": 2.0, "first_press_beat": 0.0, "beats_between_presses": 3.046875}, "3": {"words_right_pct": 88.48, "symbols_right_pct": 94.21, "n": 512, "mean_presses": 2.85546875, "first_press_beat": 0.0, "beats_between_presses": 1.6589473684210527}, "4": {"words_right_pct": 60.55, "symbols_right_pct": 77.15, "n": 512, "mean_presses": 3.45703125, "first_press_beat": 0.033203125, "beats_between_presses": 1.2655007949125596}, "pooled_symbols_right_pct_unseen_words": 90.45, "at_8_steps_per_beat": {"words_right_pct": 61.13, "symbols_right_pct": 76.46, "n": 512, "mean_presses": 3.44921875, "first_press_beat": 0.048828125, "beats_between_presses": 1.230462519936
+exit=0

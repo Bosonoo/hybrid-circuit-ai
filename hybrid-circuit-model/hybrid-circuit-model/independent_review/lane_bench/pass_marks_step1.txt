@@ -1,0 +1,100 @@
+PASS MARKS FOR STEP 1: THE FIRST SET OF LANE TESTS AGAIN, WITH ONE FIXED START
+Written Saturday 5 December 2026, 9:32 am, before the runner script (step1.py) existed and before any run.
+(Only change since: the time in the line above, which I first wrote as "9:35 am"; corrected at 9:35 from the
+file's own time stamp, 09:32:22. The runner was written at 09:33 and the first run started after that.)
+
+WHY
+The first set (pass_marks.txt, 4 December) reached none of its eleven marks. On 5 December I found that my bench
+worked out the circuit's starting pattern again every 10 updates, that the pattern sometimes flipped, and that the
+flips caused the collapses (report section 6). Only copy-typing, one lane per symbol and the pointer have been
+run again since, and those at two to nearly three times the practice. Question for this step: with the start
+fixed and nothing else changed, which of the eleven marks does the toy circuit reach at the original practice?
+
+WHAT IS FIXED BEFORE THE RUNS
+Tasks: the 15 circuit runs of the first set, exactly as lane_bench.conditions() builds them:
+  e1; e2 labelled, binary, level, pulse; e3 labelled16, dials4x4, labelled64, dials8x8; e4;
+  e5 both_always, port_dropout, general_only; e6; e7.
+Circuit: 256 inner points, 128 words (or pointer tries) per update, as before.
+Practice: 1,500 updates, as before.
+Recipe: the champion's recipe exactly as lane_bench.train runs it, with ONE change: the starting pattern is worked
+  out once, before the first update, and never again (recipe.py --rest-every 0). This is the recipe that was
+  picked by rule and confirmed on held-out seeds in section 6. Nothing else is altered.
+Device: the processor, two threads per run, for every run.
+Scores: the same final tests as the first set (task.final_eval), at 4 steps per beat, on words or pointer
+  positions that were never practised.
+Seeds: 1, 2 and 3. Nothing is chosen in this step, so no seed is a "choosing" seed and all three count the same.
+Self-check before the runs: step1.py with the OLD start must train exactly as lane_bench.py does (same weights
+  to the last digit) on every one of the 15 runs at small size. If it does not, the runs do not start.
+
+THE ELEVEN MARKS (unchanged from pass_marks.txt; the score is the one the first report used for that row)
+ 1. E1  copy-typing                      at least 90% of never-practised 4-symbol words with no mistake
+ 2. E2  one lane per symbol              at least 90% of never-practised 3-symbol words
+ 3. E2  four shared on/off lanes         the same
+ 4. E2  one lane, by level               the same
+ 5. E2  one lane, by pulse length        the same
+ 6. E3a two dials, 16 keys               at least 95% of symbols right (pooled over never-practised words)
+ 7. E3b two dials, 64 keys               at least 90% of symbols right (pooled over never-practised words)
+ 8. E4  typing at its own pace           at least 90% of never-practised 4-symbol words
+ 9. E5b general lane, labelled lanes switched off on half the practice; tested with them off
+                                         at least 90% of never-practised 3-symbol words
+10. E6  pointer from raw pixels          on target (within 0.75 of a cell) at least 90% of the time at
+                                         never-practised positions
+11. E7  go to the named target           on the named target at least 85% of the time at never-practised positions
+
+HOW A MARK IS JUDGED
+Each seed is judged by itself. A mark is PASSED if it is met on all three seeds, PARTLY if on one or two,
+FAILED if on none. A score that is short by any amount is a miss.
+
+REPORTED WITH NO MARK
+- E5a (both always on, tested with the labelled lanes off) and E5c (general lane only).
+- E3's partners with one output per key (labelled16, labelled64), for the keys-against-dials comparison.
+- Every final score again at 8 steps per beat, where the first set did that.
+- "Largest fall" of each run, as defined in pass_marks_recipe.txt (the biggest gap, at any check, between the
+  best check so far and that check). No mark: the first set had none.
+- The first check at which each run reached its mark.
+- Beside every score: the first set's score for the same run and seed, where there is one.
+
+THE STANDARD NETWORK
+It has no starting pattern to work out (its start is all zeros and the bench's "work out the start" does nothing
+for it), so its first-set results stand as they are. It was run on three seeds for E1 and E6 and on seed 1 for
+the rest. So that every row has three seeds beside the circuit, its missing runs (E2, E3, E4, E5 and E7 on seeds
+2 and 3) are run now with lane_bench.py unchanged, on the processor.
+
+SECOND PASS, DECLARED NOW (the plan's "one honest revision")
+Every marked run that misses its mark on at least one seed at 1,500 updates is run once more with 4,000 updates
+(the practice the copy-typing study used), on the same three seeds, same start, nothing else changed. The no-mark
+partners are run with it whenever the marked run they are compared with is (labelled16 with dials4x4, labelled64
+with dials8x8, E5a and E5c with E5b). It is reported separately as "with more practice" and judged against the
+same marks. For E1 that run already exists (results/recipe/e1_rest0_s1..3.json: 95.3, 94.5, 93.0%) and is not
+repeated. There is no third pass. A mark that is still missed after 4,000 updates is reported as missed, and that
+part goes to "stop and rethink", as the plan says.
+
+SIDE QUESTION, NO PASS MARK: THE SIMPLEST FIXED START
+Section 6 showed on copy-typing only that a flat start (every inner and output point at 0.5 V, in hardware a
+reset line) does as well as the picked start (the untrained circuit's own resting pattern). Here all 15 runs are
+also made with the flat start (recipe.py --start flat), three seeds, 1,500 updates. Measure, fixed now: on a
+run, flat counts as "as good" if its final score is no more than 5 points below the picked start's on at least
+two of the three seeds. These runs have no part in the eleven marks and are queued after the main runs.
+
+MY PREDICTIONS (written now)
+From section 6 I know three mid-run readings with the fixed start at update 1,500 of longer runs (so at a higher
+learning rate than a 1,500-update run ends on): copy-typing 81 / 86 / 77%, one lane per symbol 98 / 98 / 93%,
+and the pointer about where it was. Everything else below is a guess.
+ 1. E1 copy-typing: 75 to 92% on each seed; misses 90% on at least two seeds (60% sure). First set: 27 / 35 / 39.
+ 2. E2 one lane per symbol: passes on all three seeds (80% sure). First set: 83 / 84 / 67.
+ 3. E2 four shared lanes: well up from 31 to 34%, to somewhere in 50 to 85%; misses on at least two seeds (70%).
+ 4. E2 level and 5. E2 pulse: still under 30% on every seed (85% sure each). The single squeezed lane is hard
+    for a different reason than the start.
+ 6. E3a dials, 16 keys: misses 95% on every seed (85% sure). First set 72%; its curve was smooth, not collapsing,
+    so the fixed start should help it less.
+ 7. E3b dials, 64 keys: misses 90% on at least two seeds (65% sure). First set 81%.
+ 8. E4 own pace: 65 to 88%; misses on at least two seeds (70% sure). First set 66%, flat for its last 800 updates.
+ 9. E5b general lane with switching-off: under 30% with the labelled lanes off, on every seed (85% sure).
+    E5a (no mark): 0 to 2% with the labelled lanes off, again (95% sure).
+10. E6 pointer: 62 to 80% on every seed, a miss on all three (90% sure). The fix made no difference to it before.
+11. E7 named target: 45 to 70%; a miss on all three (80% sure). First set 52%.
+Overall: one to three of the eleven marks PASSED at 1,500 updates (my single best guess: one, the one lane per
+symbol). After the second pass: E1 is known to pass already; I expect the four shared lanes (55%) and the own-pace
+typing (50%) to be the next most likely, and level, pulse, E5b and the pointer to stay missed.
+Steadiness: no fixed-start run falls by more than 25 points from a check that was above 50% (75% sure).
+Flat start: "as good" on at least 12 of the 15 runs (70% sure).

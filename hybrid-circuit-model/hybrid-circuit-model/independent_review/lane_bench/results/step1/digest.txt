@@ -20,7 +20,7 @@ MARK  2  E2 one lane per symbol: unseen 3-symbol words   (mark: at least 90%)
 MARK  3  E2 four shared on/off lanes: unseen 3-symbol words   (mark: at least 90%)
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network
    1        42.6  miss           30.9             -           12                 -               100.0
-   2        39.8  miss           32.8             -           11                 -                   -
+   2        39.8  miss           32.8             -           11                 -               100.0
    3        41.6  miss           34.0             -           14                 -               100.0
    => FAILED (0 of 3 seeds)
 
@@ -125,7 +125,7 @@ no mark  E5b switching-off, general lane off in the test
 no mark  E5c general lane only
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network
    1         2.9                  0.0             -            4                 -                96.9
-   2         2.7                    -             -            4                 -                   -
+   2         2.7                    -             -            4                 -               100.0
    3         1.9                    -             -            2                 -                   -
 
 SUMMARY: 1: FAILED; 2: PASSED; 3: FAILED; 4: FAILED; 5: FAILED; 6: FAILED; 7: FAILED; 8: FAILED; 9: FAILED; 10: FAILED; 11: FAILED

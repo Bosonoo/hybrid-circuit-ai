@@ -35,3 +35,11 @@
 [e2 level/gru s3] lanes in 2, out 8, size 201,736
     upd   100/1500 loss=1.8613 {'words_right_pct': 0.39, 'symbols_right_pct': 22.4} | 22s
     upd   200/1500 loss=1.2618 {'words_right_pct': 7.81, 'symbols_right_pct': 51.56} | 46s
+    upd   300/1500 loss=0.8569 {'words_right_pct': 12.5, 'symbols_right_pct': 64.06} | 73s
+    upd   400/1500 loss=0.5997 {'words_right_pct': 21.88, 'symbols_right_pct': 72.66} | 100s
+    upd   500/1500 loss=0.5146 {'words_right_pct': 36.33, 'symbols_right_pct': 74.61} | 128s
+    upd   600/1500 loss=0.2776 {'words_right_pct': 55.08, 'symbols_right_pct': 84.51} | 157s
+    upd   700/1500 loss=0.1493 {'words_right_pct': 98.05, 'symbols_right_pct': 99.35} | 185s
+    upd   800/1500 loss=0.1340 {'words_right_pct': 98.44, 'symbols_right_pct': 99.48} | 210s
+    upd   900/1500 loss=0.0523 {'words_right_pct': 92.19, 'symbols_right_pct': 97.4} | 240s
+    upd  1000/1500 loss=0.0243 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 266s

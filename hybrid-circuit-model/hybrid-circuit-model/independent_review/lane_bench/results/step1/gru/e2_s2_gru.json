@@ -129,6 +129,131 @@
      "pooled_symbols_right_pct_unseen_words": 100.0
     }
    }
+  },
+  "binary/gru": {
+   "network": "gru",
+   "size": 204040,
+   "lanes_in": 5,
+   "lanes_out": 8,
+   "seconds": 662.2,
+   "updates": 1500,
+   "curve": [
+    {
+     "update": 100,
+     "loss": 1.3559,
+     "words_right_pct": 5.47,
+     "symbols_right_pct": 51.56
+    },
+    {
+     "update": 200,
+     "loss": 0.6076,
+     "words_right_pct": 47.27,
+     "symbols_right_pct": 78.52
+    },
+    {
+     "update": 300,
+     "loss": 0.2221,
+     "words_right_pct": 94.53,
+     "symbols_right_pct": 97.4
+    },
+    {
+     "update": 400,
+     "loss": 0.0878,
+     "words_right_pct": 95.7,
+     "symbols_right_pct": 98.57
+    },
+    {
+     "update": 500,
+     "loss": 0.0069,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 600,
+     "loss": 0.0115,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 700,
+     "loss": 0.0005,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 800,
+     "loss": 0.0003,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 900,
+     "loss": 0.0003,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 1000,
+     "loss": 0.0002,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 1100,
+     "loss": 0.0001,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 1200,
+     "loss": 0.0001,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 1300,
+     "loss": 0.0001,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 1400,
+     "loss": 0.0001,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    },
+    {
+     "update": 1500,
+     "loss": 0.0001,
+     "words_right_pct": 100.0,
+     "symbols_right_pct": 100.0
+    }
+   ],
+   "final": {
+    "test": {
+     "1": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "2": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "3": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "4": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "pooled_symbols_right_pct_unseen_words": 100.0
+    }
+   }
   }
  }
 }

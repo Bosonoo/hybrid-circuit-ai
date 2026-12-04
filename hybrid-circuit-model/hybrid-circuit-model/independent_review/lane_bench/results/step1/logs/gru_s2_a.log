@@ -45,3 +45,5 @@
     upd  1000/1500 loss=0.1265 {'words_right_pct': 84.38, 'symbols_right_pct': 94.79} | 412s
     upd  1100/1500 loss=0.1033 {'words_right_pct': 86.33, 'symbols_right_pct': 94.53} | 458s
     upd  1200/1500 loss=0.0893 {'words_right_pct': 93.75, 'symbols_right_pct': 97.92} | 497s
+    upd  1300/1500 loss=0.0513 {'words_right_pct': 87.5, 'symbols_right_pct': 95.83} | 538s
+    upd  1400/1500 loss=0.0060 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 581s

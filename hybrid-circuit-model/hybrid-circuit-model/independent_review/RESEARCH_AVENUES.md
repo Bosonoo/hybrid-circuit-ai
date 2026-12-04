@@ -39,7 +39,7 @@ Scores are per cent right at toy size (256 inner points) unless stated. The numb
 
 ## D. Holding something in mind across a pause
 
-12. **Read, wait in silence, then act** (plan step 2; three-way test agreed with the other agent). Running when this was written; see [HANDOFF.md](HANDOFF.md).
+12. **Read, wait in silence, then act** (plan step 2; three-way test agreed with the other agent). Running when this was written; see [CONTINUE_HERE.md](CONTINUE_HERE.md).
     If no version passes, candidates for the one allowed second round: a fully settled starting state, and showing each symbol for longer than one 20 ms beat.
 13. **Recalling a stated fact.** The re-run champion holds charge for minutes but cannot use it after a pause of a few seconds and cannot recall a stated fact. The project's exp11 scored 2 to 9% with its memory part against 0 to 6% without, where guessing is 1.6%. No test has passed.
 
@@ -63,7 +63,7 @@ Scores are per cent right at toy size (256 inner points) unless stated. The numb
 
 ## G. Hardware and scale
 
-23. **The board.** One narrow test: repeat the board loop test that missed its mark (44% against 50%), unchanged, five times. See [HANDOFF.md](HANDOFF.md).
+23. **The board.** One narrow test: repeat the board loop test that missed its mark (44% against 50%), unchanged, five times. See [CONTINUE_HERE.md](CONTINUE_HERE.md).
 24. **A paid cloud run.** Not yet. A text run gives a better small text model and none of the abilities above. It becomes worth paying for when the pause test and the pointer test pass at toy size, and then for pointer and drawing practice, not for text.
 25. **Running the toy bench faster.** Setting `KMP_BLOCKTIME=0` made a practice update take 2.9 s instead of 4.0 s on a busy PC and changes no number.
 

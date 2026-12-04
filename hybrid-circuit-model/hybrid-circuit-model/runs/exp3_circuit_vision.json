@@ -1,0 +1,30 @@
+{
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "task_3a_static_pictures": {
+    "clean_4step_acc": 0.6599999666213989,
+    "clean_4step_xy_rmse": 0.04305180872052863,
+    "clean_8step_acc": 0.6574999690055847,
+    "clean_8step_xy_rmse": 0.042800393331008685,
+    "step_4to8_cls_agreement": 0.9424999952316284,
+    "step_4to8_xy_mae": 0.0013275932287797332,
+    "noisy_sigma010_acc": 0.6474999785423279,
+    "noisy_sigma010_xy_rmse": 0.0405248172960665,
+    "train_seconds": 118.0,
+    "passed": false
+  },
+  "task_3b_moving_video_to_mouse": {
+    "pos_rmse_4step": 0.2405211047882381,
+    "pos_rmse_8step": 0.23659240510956606,
+    "com_brightness_floor_rmse": 0.22845233953836774,
+    "vel_rmse_4step": 0.7941477612476415,
+    "vel_r2_4step": 0.6191661533389543,
+    "vel_r2_8step": 0.6429231158208488,
+    "closed_loop_mouse_err": 0.49737824574112893,
+    "step_4to8_pos_mae": 0.028854643926024437,
+    "live_30hz_vision_step_ms": 6.334652000005008,
+    "train_seconds": 361.8,
+    "passed": false
+  },
+  "all_passed": false,
+  "total_seconds": 481.3
+}

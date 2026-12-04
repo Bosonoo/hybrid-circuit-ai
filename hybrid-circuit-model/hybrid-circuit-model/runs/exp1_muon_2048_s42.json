@@ -1,0 +1,98 @@
+{
+  "name": "exp1_muon_2048_s42",
+  "mode": "muon_2048",
+  "nodes": 2048,
+  "trainable_params": 8398850,
+  "gemm_dtype": "torch.float32",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.7493885147571564,
+      "held_out_bits": 1.789627335404837,
+      "seconds": 459.61364819999835,
+      "diag": {
+        "beta": 22.644910940479114,
+        "in_gain_k": 1.7244778779866796,
+        "mean_G": 0.023068420588970184,
+        "frac_gt_1e2": 0.06281575560569763,
+        "C_ms": {
+          "p10": 4.241354942321777,
+          "p50": 19.125530242919922,
+          "p90": 377.51092529296875,
+          "p99": 1061.2911376953125
+        }
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.5874681639671326,
+      "held_out_bits": 1.6314811578360937,
+      "seconds": 912.7944915999979,
+      "diag": {
+        "beta": 28.939758823659776,
+        "in_gain_k": 1.8082565422909822,
+        "mean_G": 0.026616180315613747,
+        "frac_gt_1e2": 0.06210154667496681,
+        "C_ms": {
+          "p10": 4.159117698669434,
+          "p50": 19.879501342773438,
+          "p90": 451.3227844238281,
+          "p99": 1122.89306640625
+        }
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.5214948952198029,
+      "held_out_bits": 1.576091593311679,
+      "seconds": 1369.867456799997,
+      "diag": {
+        "beta": 31.892744733624163,
+        "in_gain_k": 1.8274130664035488,
+        "mean_G": 0.027697820216417313,
+        "frac_gt_1e2": 0.0634848028421402,
+        "C_ms": {
+          "p10": 4.118852615356445,
+          "p50": 20.080469131469727,
+          "p90": 477.3189392089844,
+          "p99": 1149.565185546875
+        }
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.6662565046741116,
+    "4": 1.576091593311679,
+    "8": 1.8237584675512006
+  },
+  "held_out_bits": 1.576091593311679,
+  "held_out_bits_half_step": 1.8237584675512006,
+  "step_delta": 0.2476668742395216,
+  "step_allowed": 0.17578631774205453,
+  "step_check_passed": false,
+  "seconds": 1369.867456799997,
+  "chars_per_second": 40422.012892656465,
+  "peak_GB": 2.957785129547119,
+  "final_diag": {
+    "beta": 31.892744733624163,
+    "in_gain_k": 1.8274130664035488,
+    "mean_G": 0.027697820216417313,
+    "frac_gt_1e2": 0.0634848028421402,
+    "C_ms": {
+      "p10": 4.118852615356445,
+      "p50": 20.080469131469727,
+      "p90": 477.3189392089844,
+      "p99": 1149.565185546875
+    }
+  },
+  "sample": "Once upon a time there was a little girl. She saw a surprised in a bush and the cassure sun better.\nThe sun said, \"I'm so my fast it. We are going to be friend.\" So They say she couldn't before the cream. He wanted to play outside and dog with an were he clape. \nThe rubber when a lot of fun to brone. It liked to pl"
+}

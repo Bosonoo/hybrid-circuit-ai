@@ -1,0 +1,98 @@
+{
+  "name": "exp1_flat_4096_bf16_s42",
+  "mode": "flat_4096_bf16",
+  "nodes": 4096,
+  "trainable_params": 33574914,
+  "gemm_dtype": "torch.bfloat16",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.375784970521927,
+      "held_out_bits": 1.4450196322574411,
+      "seconds": 602.9938553000011,
+      "diag": {
+        "beta": 18.986642192560577,
+        "in_gain_k": 1.5340365740109245,
+        "mean_G": 0.008137378841638565,
+        "frac_gt_1e2": 0.0426003634929657,
+        "C_ms": {
+          "p10": 4.278738021850586,
+          "p50": 18.546152114868164,
+          "p90": 179.3398895263672,
+          "p99": 857.1033325195312
+        }
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.2776909375190735,
+      "held_out_bits": 1.35088332750464,
+      "seconds": 1189.9994102000019,
+      "diag": {
+        "beta": 22.195638602538434,
+        "in_gain_k": 1.5471365169755924,
+        "mean_G": 0.008266963995993137,
+        "frac_gt_1e2": 0.043013107031583786,
+        "C_ms": {
+          "p10": 4.270164966583252,
+          "p50": 18.415790557861328,
+          "p90": 212.0784149169922,
+          "p99": 927.0282592773438
+        }
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.24808091878891,
+      "held_out_bits": 1.3218859793037496,
+      "seconds": 1784.248152500002,
+      "diag": {
+        "beta": 23.848245784842913,
+        "in_gain_k": 1.5527862360736646,
+        "mean_G": 0.008284994401037693,
+        "frac_gt_1e2": 0.04309360682964325,
+        "C_ms": {
+          "p10": 4.290919303894043,
+          "p50": 18.676176071166992,
+          "p90": 235.49142456054688,
+          "p99": 973.8104858398438
+        }
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.3529620157775057,
+    "4": 1.3218859793037496,
+    "8": 1.4301115607702604
+  },
+  "held_out_bits": 1.3218859793037496,
+  "held_out_bits_half_step": 1.4301115607702604,
+  "step_delta": 0.10822558146651073,
+  "step_allowed": 0.20120687914284746,
+  "step_check_passed": true,
+  "seconds": 1784.248152500002,
+  "chars_per_second": 31034.248191550214,
+  "peak_GB": 6.593756198883057,
+  "final_diag": {
+    "beta": 23.848245784842913,
+    "in_gain_k": 1.5527862360736646,
+    "mean_G": 0.008284994401037693,
+    "frac_gt_1e2": 0.04309360682964325,
+    "C_ms": {
+      "p10": 4.290919303894043,
+      "p50": 18.676176071166992,
+      "p90": 235.49142456054688,
+      "p99": 973.8104858398438
+    }
+  },
+  "sample": "Once upon a time to eat the truck. It is not sock.\" They are singing and gave her a sad so he became a bad man. They were very happy. He saw a closet back in the grass and colorful trunk. She was so excited to go back to the sky. He showed the bright little bird for her to wear. She was so excited and learned her t"
+}

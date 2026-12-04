@@ -1,0 +1,98 @@
+{
+  "name": "exp1_parallel_2organ_s42",
+  "mode": "parallel_2organ",
+  "nodes": 2560,
+  "trainable_params": 7811586,
+  "gemm_dtype": "torch.float32",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.402669014930725,
+      "held_out_bits": 1.474734906227358,
+      "seconds": 485.8437769000011,
+      "diag": {
+        "beta": 19.045362889515886,
+        "in_gain_k": 1.6485247766309818,
+        "mean_G": 0.012761184945702553,
+        "frac_gt_1e2": 0.06728194653987885,
+        "C_ms": {
+          "p10": 3.948453903198242,
+          "p50": 20.154769897460938,
+          "p90": 404.5817565917969,
+          "p99": 1417.4122314453125
+        }
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.3042725610733032,
+      "held_out_bits": 1.377347828239523,
+      "seconds": 959.7574258000022,
+      "diag": {
+        "beta": 22.542532205515975,
+        "in_gain_k": 1.686479553033037,
+        "mean_G": 0.013012578710913658,
+        "frac_gt_1e2": 0.067820705473423,
+        "C_ms": {
+          "p10": 3.9834277629852295,
+          "p50": 19.459314346313477,
+          "p90": 474.1825256347656,
+          "p99": 1492.0928955078125
+        }
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.273667368888855,
+      "held_out_bits": 1.3468050931089668,
+      "seconds": 1437.0112506000023,
+      "diag": {
+        "beta": 24.304346326061676,
+        "in_gain_k": 1.6810047503132302,
+        "mean_G": 0.01305011659860611,
+        "frac_gt_1e2": 0.06792046874761581,
+        "C_ms": {
+          "p10": 4.029401779174805,
+          "p50": 19.45734977722168,
+          "p90": 515.6931762695312,
+          "p99": 1524.69189453125
+        }
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.3828923753512803,
+    "4": 1.3468050931089668,
+    "8": 1.4559899401921097
+  },
+  "held_out_bits": 1.3468050931089668,
+  "held_out_bits_half_step": 1.4559899401921097,
+  "step_delta": 0.10918484708314291,
+  "step_allowed": 0.19871496776232575,
+  "step_check_passed": true,
+  "seconds": 1437.0112506000023,
+  "chars_per_second": 38533.310004970335,
+  "peak_GB": 3.8657169342041016,
+  "final_diag": {
+    "beta": 24.304346326061676,
+    "in_gain_k": 1.6810047503132302,
+    "mean_G": 0.01305011659860611,
+    "frac_gt_1e2": 0.06792046874761581,
+    "C_ms": {
+      "p10": 4.029401779174805,
+      "p50": 19.45734977722168,
+      "p90": 515.6931762695312,
+      "p99": 1524.69189453125
+    }
+  },
+  "sample": "Once upon a time warm slide. She was very sad and saw an arms. The bunny loved to speak out of the music. He was happy and put the tree for her to the hospital. The little girl started to dress in the rod and held out the sky.\nLily was so proud of herself loudy. He saw a big prove and soon that it was the little bo"
+}

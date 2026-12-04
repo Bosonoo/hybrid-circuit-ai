@@ -1,0 +1,152 @@
+{
+  "name": "exp6_highz_3organ_s42",
+  "mode": "highz_3organ",
+  "nodes": 2560,
+  "gates": 2560,
+  "gates_per_node": 1,
+  "active_links": 8238080,
+  "sparse_prior_wd": 0.0,
+  "w_off": -8.5,
+  "lr_1d_ratio": 0.5,
+  "gemm_dtype": "torch.float32",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.441840772628784,
+      "held_out_bits": 1.5331003268559773,
+      "seconds": 488.4994177000008,
+      "diag": {
+        "beta": 17.889,
+        "in_gain_k": 0.6688,
+        "mean_G": 0.016047,
+        "frac_gt_1e2": 0.09268,
+        "C_ms": {
+          "p10": 3.1,
+          "p50": 12.9,
+          "p90": 677.7,
+          "p99": 2952.9
+        },
+        "tau_rest_ms": {
+          "p10": 1.0,
+          "p50": 8.8,
+          "p90": 3491.4,
+          "p99": 113658.8
+        },
+        "highz_tau_rest_ms": {
+          "p50": 7542.9,
+          "p90": 87147.9,
+          "p99": 163421.1
+        },
+        "highz_mean_gtot": 0.22082
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.3141381311416627,
+      "held_out_bits": 1.4027455929786927,
+      "seconds": 962.5693812999998,
+      "diag": {
+        "beta": 21.16,
+        "in_gain_k": 0.7394,
+        "mean_G": 0.016657,
+        "frac_gt_1e2": 0.09344,
+        "C_ms": {
+          "p10": 3.1,
+          "p50": 12.8,
+          "p90": 607.7,
+          "p99": 2628.6
+        },
+        "tau_rest_ms": {
+          "p10": 0.9,
+          "p50": 7.8,
+          "p90": 3433.4,
+          "p99": 128304.5
+        },
+        "highz_tau_rest_ms": {
+          "p50": 7093.9,
+          "p90": 95357.7,
+          "p99": 212397.1
+        },
+        "highz_mean_gtot": 0.28858
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.2494509363174437,
+      "held_out_bits": 1.329445977364817,
+      "seconds": 1439.2560922000011,
+      "diag": {
+        "beta": 23.26,
+        "in_gain_k": 0.7652,
+        "mean_G": 0.016922,
+        "frac_gt_1e2": 0.09394,
+        "C_ms": {
+          "p10": 3.2,
+          "p50": 12.7,
+          "p90": 695.2,
+          "p99": 2805.7
+        },
+        "tau_rest_ms": {
+          "p10": 1.0,
+          "p50": 8.4,
+          "p90": 5797.7,
+          "p99": 180371.3
+        },
+        "highz_tau_rest_ms": {
+          "p50": 14750.6,
+          "p90": 138836.1,
+          "p99": 264518.3
+        },
+        "highz_mean_gtot": 0.20797
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.3370557241542365,
+    "4": 1.329445977364817,
+    "6": 1.3782709811323433,
+    "8": 1.4125835164900749
+  },
+  "held_out_bits": 1.329445977364817,
+  "held_out_bits_half_step": 1.4125835164900749,
+  "step_delta": 0.08313753912525779,
+  "step_allowed": 0.2004508793367407,
+  "step_check_passed": true,
+  "seconds": 1483.6313717999983,
+  "chars_per_second": 37322.47851622307,
+  "peak_GB": 7.796890112,
+  "final_diag": {
+    "beta": 23.26,
+    "in_gain_k": 0.7652,
+    "mean_G": 0.016922,
+    "frac_gt_1e2": 0.09394,
+    "C_ms": {
+      "p10": 3.2,
+      "p50": 12.7,
+      "p90": 695.2,
+      "p99": 2805.7
+    },
+    "tau_rest_ms": {
+      "p10": 1.0,
+      "p50": 8.4,
+      "p90": 5797.7,
+      "p99": 180371.3
+    },
+    "highz_tau_rest_ms": {
+      "p50": 14750.6,
+      "p90": 138836.1,
+      "p99": 264518.3
+    },
+    "highz_mean_gtot": 0.20797
+  },
+  "sample": "Once upon a time can show her. When they were scared.\nLily and Tom are hug.\nThey pushed some fun. Ben pushed and headed for help. He said, \"Let's go close too?\" asked her mom and Lily. They are sad and sad.\nBut then the storm can ask her arms. They hugged Tom.\n\"Yes, I'm sorry, sadly. You are a big cave. It is brave"
+}

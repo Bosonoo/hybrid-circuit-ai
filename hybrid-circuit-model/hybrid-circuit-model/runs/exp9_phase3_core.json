@@ -1,0 +1,201 @@
+{
+  "arch": "combo",
+  "core_nodes": 1856,
+  "core_gates": 3712,
+  "core_active_links": 8323968,
+  "motor_nodes": 128,
+  "teacher": "LFM3-Omni-2B (sequence-level hard targets)",
+  "n_train_examples": 126,
+  "seen_qa_exact_acc": 1.0,
+  "seen_qa_samples": [
+    {
+      "q": "Hi, who are you?",
+      "target": "I am LFM, a Liquid Foundation Model built by Liquid AI.",
+      "reply": "I am LFM, a Liquid Foundation Model built by Liquid AI.",
+      "exact": true
+    },
+    {
+      "q": "Hello! How are you today?",
+      "target": "I am doing well, thank you for asking.",
+      "reply": "I am doing well, thank you for asking.",
+      "exact": true
+    },
+    {
+      "q": "What can you help me with?",
+      "target": "I can answer questions, give advice, and help with tasks.",
+      "reply": "I can answer questions, give advice, and help with tasks.",
+      "exact": true
+    },
+    {
+      "q": "Tell me a short fact about the sun.",
+      "target": "The sun is a star that produces energy through nuclear fusion.",
+      "reply": "The sun is a star that produces energy through nuclear fusion.",
+      "exact": true
+    },
+    {
+      "q": "Why is the sky blue?",
+      "target": "The sky looks blue because molecules scatter blue light more than other colors.",
+      "reply": "The sky looks blue because molecules scatter blue light more than other colors.",
+      "exact": true
+    },
+    {
+      "q": "What is water made of?",
+      "target": "Water is made of hydrogen and oxygen molecules.",
+      "reply": "Water is made of hydrogen and oxygen molecules.",
+      "exact": true
+    }
+  ],
+  "heldout_qa_samples": [
+    {
+      "q": "Hi there, how are you?",
+      "lfm3_ref": "I am doing well, thank you.",
+      "circuit_reply": "I am LFM, a Liquid Foundation Model built by Liquid AI."
+    },
+    {
+      "q": "What is the opposite of cold?",
+      "lfm3_ref": "Warm is the opposite of cold.",
+      "circuit_reply": "Slow is the opposite of fast."
+    },
+    {
+      "q": "What color is the sky?",
+      "lfm3_ref": "The sky is blue.",
+      "circuit_reply": "The stars shine in the night sky."
+    },
+    {
+      "q": "What is three plus two?",
+      "lfm3_ref": "Three plus two equals five.",
+      "circuit_reply": "A cat meows."
+    },
+    {
+      "q": "Thank you very much!",
+      "lfm3_ref": "You're welcome!",
+      "circuit_reply": "Mover suni water ice."
+    },
+    {
+      "q": "Tell me a short fact about trees.",
+      "lfm3_ref": "Trees absorb carbon dioxide from the air.",
+      "circuit_reply": "Practice a little each day to build consistency."
+    }
+  ],
+  "unseen_mouse_4step_text_acc": 1.0,
+  "unseen_mouse_4step_motor_acc": 1.0,
+  "unseen_mouse_8step_text_acc": 1.0,
+  "unseen_mouse_8step_motor_acc": 1.0,
+  "unseen_mouse_4step_rows": [
+    {
+      "prompt": "U: pull left\nB:",
+      "reply": "Moving left.",
+      "expected": "Moving left.",
+      "text_ok": true,
+      "motor": [
+        -1.005,
+        0.002
+      ],
+      "target": [
+        -1.0,
+        0.0
+      ],
+      "motor_ok": true
+    },
+    {
+      "prompt": "U: pull right\nB:",
+      "reply": "Moving right.",
+      "expected": "Moving right.",
+      "text_ok": true,
+      "motor": [
+        1.003,
+        0.011
+      ],
+      "target": [
+        1.0,
+        0.0
+      ],
+      "motor_ok": true
+    },
+    {
+      "prompt": "U: pull up\nB:",
+      "reply": "Moving up.",
+      "expected": "Moving up.",
+      "text_ok": true,
+      "motor": [
+        -0.007,
+        1.009
+      ],
+      "target": [
+        0.0,
+        1.0
+      ],
+      "motor_ok": true
+    },
+    {
+      "prompt": "U: pull down\nB:",
+      "reply": "Moving down.",
+      "expected": "Moving down.",
+      "text_ok": true,
+      "motor": [
+        -0.014,
+        -1.003
+      ],
+      "target": [
+        0.0,
+        -1.0
+      ],
+      "motor_ok": true
+    },
+    {
+      "prompt": "U: bring left\nB:",
+      "reply": "Moving left.",
+      "expected": "Moving left.",
+      "text_ok": true,
+      "motor": [
+        -0.974,
+        -0.01
+      ],
+      "target": [
+        -1.0,
+        0.0
+      ],
+      "motor_ok": true
+    },
+    {
+      "prompt": "U: bring right\nB:",
+      "reply": "Moving right.",
+      "expected": "Moving right.",
+      "text_ok": true,
+      "motor": [
+        0.987,
+        0.001
+      ],
+      "target": [
+        1.0,
+        0.0
+      ],
+      "motor_ok": true
+    },
+    {
+      "prompt": "U: stop here\nB:",
+      "reply": "Stopping.",
+      "expected": "Stopping.",
+      "text_ok": true,
+      "motor": [
+        -0.0,
+        0.015
+      ],
+      "target": [
+        0.0,
+        0.0
+      ],
+      "motor_ok": true
+    }
+  ],
+  "post_freeze_living_shell": {
+    "birth_perturbation": 0.0,
+    "core_hash_initial": "8231da3627954494",
+    "core_hash_final": "8231da3627954494",
+    "core_bit_exact_unchanged": true,
+    "new_inverted_mode_acc": 1.0,
+    "old_normal_mode_acc": 1.0,
+    "english_dialogue_bit_exact_preserved_pct": 100.0
+  },
+  "total_seconds": 1294.7
+}

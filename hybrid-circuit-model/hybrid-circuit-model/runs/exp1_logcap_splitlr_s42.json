@@ -1,0 +1,98 @@
+{
+  "name": "exp1_logcap_splitlr_s42",
+  "mode": "logcap_splitlr",
+  "nodes": 2048,
+  "trainable_params": 8398850,
+  "gemm_dtype": "torch.float32",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.4561174619197845,
+      "held_out_bits": 1.5218023407843806,
+      "seconds": 465.0177285000002,
+      "diag": {
+        "beta": 19.287981917417603,
+        "in_gain_k": 1.6602362262007047,
+        "mean_G": 0.01680608280003071,
+        "frac_gt_1e2": 0.10485199838876724,
+        "C_ms": {
+          "p10": 3.9849765300750732,
+          "p50": 13.119317054748535,
+          "p90": 167.7424774169922,
+          "p99": 890.6762084960938
+        }
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.3555200695991516,
+      "held_out_bits": 1.4209434281113327,
+      "seconds": 932.7522223000003,
+      "diag": {
+        "beta": 22.863074538640394,
+        "in_gain_k": 1.7024493569216859,
+        "mean_G": 0.017118366435170174,
+        "frac_gt_1e2": 0.10525943338871002,
+        "C_ms": {
+          "p10": 3.9794015884399414,
+          "p50": 12.852720260620117,
+          "p90": 192.47784423828125,
+          "p99": 988.2227783203125
+        }
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.3249762666225433,
+      "held_out_bits": 1.393447106884372,
+      "seconds": 1366.8181890000003,
+      "diag": {
+        "beta": 24.643823780342366,
+        "in_gain_k": 1.7140136277045244,
+        "mean_G": 0.017161283642053604,
+        "frac_gt_1e2": 0.10533067584037781,
+        "C_ms": {
+          "p10": 4.007432460784912,
+          "p50": 12.740859985351562,
+          "p90": 212.42404174804688,
+          "p99": 1080.2774658203125
+        }
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.4390598791901783,
+    "4": 1.393447106884372,
+    "8": 1.5189127691330448
+  },
+  "held_out_bits": 1.393447106884372,
+  "held_out_bits_half_step": 1.5189127691330448,
+  "step_delta": 0.12546566224867295,
+  "step_allowed": 0.19405076638478524,
+  "step_check_passed": true,
+  "seconds": 1366.8181890000003,
+  "chars_per_second": 40512.19134017538,
+  "peak_GB": 2.989035129547119,
+  "final_diag": {
+    "beta": 24.643823780342366,
+    "in_gain_k": 1.7140136277045244,
+    "mean_G": 0.017161283642053604,
+    "frac_gt_1e2": 0.10533067584037781,
+    "C_ms": {
+      "p10": 4.007432460784912,
+      "p50": 12.740859985351562,
+      "p90": 212.42404174804688,
+      "p99": 1080.2774658203125
+    }
+  },
+  "sample": "Once upon a time to each other. She acts on a scale surprise tree with his dolls and again. She started to make it back snapped of the park with her mom. He opened it and locked the rope. She was so excited to go back to the sky. He shouted and ran to her lets of how to play. \n\"By and Ben. You are broken that we ca"
+}

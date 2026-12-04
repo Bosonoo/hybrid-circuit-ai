@@ -1,0 +1,128 @@
+{
+  "name": "exp6_cmos_multigate_s42",
+  "mode": "cmos_multigate",
+  "nodes": 1824,
+  "gates": 3648,
+  "gates_per_node": 2,
+  "active_links": 7960128,
+  "sparse_prior_wd": 0.0,
+  "w_off": -8.5,
+  "lr_1d_ratio": 0.5,
+  "gemm_dtype": "torch.float32",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.4045289182662963,
+      "held_out_bits": 1.4954508427650697,
+      "seconds": 535.9391767000016,
+      "diag": {
+        "beta": 18.052,
+        "in_gain_k": 0.6734,
+        "mean_G": 0.013063,
+        "frac_gt_1e2": 0.06196,
+        "C_ms": {
+          "p10": 3.0,
+          "p50": 15.7,
+          "p90": 298.7,
+          "p99": 1267.2
+        },
+        "tau_rest_ms": {
+          "p10": 1.6,
+          "p50": 10.6,
+          "p90": 242.6,
+          "p99": 1606.2
+        }
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.2474107885360717,
+      "held_out_bits": 1.3450062403114893,
+      "seconds": 1052.0996268999988,
+      "diag": {
+        "beta": 21.206,
+        "in_gain_k": 0.7523,
+        "mean_G": 0.013847,
+        "frac_gt_1e2": 0.06405,
+        "C_ms": {
+          "p10": 2.9,
+          "p50": 15.1,
+          "p90": 317.5,
+          "p99": 1281.5
+        },
+        "tau_rest_ms": {
+          "p10": 1.6,
+          "p50": 9.7,
+          "p90": 256.1,
+          "p99": 1963.2
+        }
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.172818922996521,
+      "held_out_bits": 1.2634817156740414,
+      "seconds": 1571.5638395000024,
+      "diag": {
+        "beta": 23.235,
+        "in_gain_k": 0.78,
+        "mean_G": 0.01425,
+        "frac_gt_1e2": 0.06519,
+        "C_ms": {
+          "p10": 2.9,
+          "p50": 14.9,
+          "p90": 327.6,
+          "p99": 1348.1
+        },
+        "tau_rest_ms": {
+          "p10": 1.5,
+          "p50": 9.0,
+          "p90": 258.3,
+          "p99": 2047.2
+        }
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.267652952542869,
+    "4": 1.2634817156740414,
+    "6": 1.2988692368230512,
+    "8": 1.3242497700516895
+  },
+  "held_out_bits": 1.2634817156740414,
+  "held_out_bits_half_step": 1.3242497700516895,
+  "step_delta": 0.060768054377648095,
+  "step_allowed": 0.2070473055058183,
+  "step_check_passed": true,
+  "seconds": 1616.3310471000004,
+  "chars_per_second": 34258.32851466235,
+  "peak_GB": 7.41897472,
+  "final_diag": {
+    "beta": 23.235,
+    "in_gain_k": 0.78,
+    "mean_G": 0.01425,
+    "frac_gt_1e2": 0.06519,
+    "C_ms": {
+      "p10": 2.9,
+      "p50": 14.9,
+      "p90": 327.6,
+      "p99": 1348.1
+    },
+    "tau_rest_ms": {
+      "p10": 1.5,
+      "p50": 9.0,
+      "p90": 258.3,
+      "p99": 2047.2
+    }
+  },
+  "sample": "Once upon a time? Are you doing? Can we go back to the park?\" Ben said, and then said.\n\"Wow, littumble for my olives,\" said her mom.\n\"What was this?\" His mom smiled and said, \"Thank you, Lily. I will not take our birthday?\"\nMary and Mia said, \"What are you doing?\" Lily asked.\nThey put it in the patch. They could no"
+}

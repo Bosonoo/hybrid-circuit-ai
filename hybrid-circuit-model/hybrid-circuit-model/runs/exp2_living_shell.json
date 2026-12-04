@@ -1,0 +1,173 @@
+{
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "stage1_frozen_core": {
+    "core_hash": "6bd4f3780e4db654",
+    "regime_A_motor_rmse": 0.2400457448005949,
+    "regime_A_closed_loop_err": 0.6625334505240122,
+    "step_2to4_mae": 0.04210919886827469,
+    "dormant_birth_perturbation_V": 0.0
+  },
+  "stage3_growth_trigger": {
+    "thresholds": {
+      "E_pred_rmse": 0.4,
+      "P_short": 0.05,
+      "shadow_val_r2": 0.08
+    },
+    "regime_A": {
+      "E_pred_rmse": 0.22878390645878016,
+      "val_rmse_after_shadow": 0.28253926044437666,
+      "shadow_val_r2": 0.9160898776399653,
+      "shadow_val_gain": -0.23496124560522402,
+      "P_short": 0.41573568992316723,
+      "rho_coh": 0.14493379170693238,
+      "triggered": false
+    },
+    "pure_noise": {
+      "E_pred_rmse": 1.1387672449809825,
+      "val_rmse_after_shadow": 0.8718422381080544,
+      "shadow_val_r2": -0.023566763206045893,
+      "shadow_val_gain": 0.23439821061362162,
+      "P_short": 0.40035626478493214,
+      "rho_coh": 0.22497910452821462,
+      "triggered": false
+    },
+    "regime_B": {
+      "E_pred_rmse": 1.6355256532285802,
+      "val_rmse_after_shadow": 0.5184343561188681,
+      "shadow_val_r2": 0.765443407955286,
+      "shadow_val_gain": 0.6830166730031849,
+      "P_short": 0.41766759008169174,
+      "rho_coh": 0.5993320086252217,
+      "triggered": true
+    },
+    "noise_rejected_cleanly": true
+  },
+  "stage2_realtime_latency": {
+    "frame_budget_ms": 33.33,
+    "live_frame_step_ms": 2.480567000020528,
+    "micro_bptt_update_ms": 481.045250002353,
+    "live_step_under_2ms": false
+  },
+  "stage4_regime_B_and_replay_ablation": {
+    "before": {
+      "motor_rmse": 1.5894700719530392,
+      "closed_loop_err": 1.4041561794281006
+    },
+    "after": {
+      "motor_rmse": 0.27328252487801297,
+      "closed_loop_err": 0.650600532318155
+    },
+    "regime_A_after_B": {
+      "motor_rmse": 0.24868727789420972,
+      "delta": 0.008641533093614817
+    },
+    "organ0_vel_hist": [
+      0.18800100666942368,
+      0.23644791926827255,
+      0.13277732115375446,
+      0.033511596057871615
+    ],
+    "working_memory_replay_ablation": {
+      "cold_v0_rmse": 0.43642823890169885,
+      "stateful_vt0_rmse": 0.16728154149022068,
+      "stateful_beats_cold": true
+    }
+  },
+  "stage5_sleep_and_myelination": {
+    "organ0_sleep_gate": {
+      "passed": false,
+      "step_2to4_mae": 0.07446292042732239,
+      "step_4to8_mae": 0.013825206086039543,
+      "step_ok": true,
+      "anchor_checks": {
+        "A": {
+          "rmse": 0.24868727789420972,
+          "baseline": 0.2400457448005949,
+          "delta": 0.008641533093614817,
+          "passed": true
+        }
+      },
+      "anchor_ok": true,
+      "hold_drift_V": 0.41144418716430664,
+      "hold_ok": false,
+      "active_rmse_2": 0.2903017338131,
+      "active_rmse_4": 0.23626243844919265,
+      "active_rmse_8": 0.2286966291686892
+    },
+    "bad_adapter_negative_test": {
+      "gate_passed": false,
+      "A_delta": 2.0275528828723814,
+      "rollback_triggered": true,
+      "A_rmse_restored": 0.24868727789420972
+    },
+    "organ0_myelinated_hash": "25844289cbcadf2f"
+  },
+  "stage6_regime_C_second_growth": {
+    "probe": {
+      "E_pred_rmse": 1.0287464849103758,
+      "val_rmse_after_shadow": 0.6936394783855924,
+      "shadow_val_r2": 0.12166800420570989,
+      "shadow_val_gain": 0.32574303599836607,
+      "P_short": 0.5541013926267624,
+      "rho_coh": 0.26740231160037675,
+      "triggered": true
+    },
+    "before": {
+      "motor_rmse": 0.9839972422123078,
+      "closed_loop_err": 0.4372022216220697
+    },
+    "after": {
+      "motor_rmse": 0.3535139916313753,
+      "closed_loop_err": 0.4325943414370218
+    },
+    "sleep_gate": {
+      "passed": false,
+      "step_2to4_mae": 0.025822365656495094,
+      "step_4to8_mae": 0.005070553161203861,
+      "step_ok": true,
+      "anchor_checks": {
+        "A": {
+          "rmse": 0.23983969483069364,
+          "baseline": 0.2400457448005949,
+          "delta": -0.00020604996990125635,
+          "passed": true
+        },
+        "B": {
+          "rmse": 0.3166447552934663,
+          "baseline": 0.27328252487801297,
+          "delta": 0.04336223041545334,
+          "passed": true
+        }
+      },
+      "anchor_ok": true,
+      "hold_drift_V": 0.41144418716430664,
+      "hold_ok": false,
+      "active_rmse_2": 0.7770595318487428,
+      "active_rmse_4": 0.7716863440262962,
+      "active_rmse_8": 0.7710281761601987
+    },
+    "core_bit_exact_unchanged": true,
+    "organ0_bit_exact_unchanged": true,
+    "final_stem_states": [
+      "FROZEN",
+      "PLASTIC",
+      "DORMANT",
+      "DORMANT"
+    ]
+  },
+  "total_seconds": 370.3,
+  "checks": {
+    "zero_birth_perturbation_exact": true,
+    "core_bit_exact_frozen": true,
+    "organ0_bit_exact_frozen_after_myelination": true,
+    "realtime_30hz_live_step_under_5ms_15pct_frame": true,
+    "growth_trigger_rejects_noise_and_known_fires_on_novel": true,
+    "stateful_replay_beats_cold_v0_working_memory": true,
+    "regime_B_error_cut_over_60pct": true,
+    "regime_C_error_cut_over_50pct": true,
+    "sleep_gate_passes_organ0_and_organ1": false,
+    "sleep_gate_catches_and_rolls_back_bad_adapter": true
+  },
+  "n_checks_passed": 9,
+  "n_checks_total": 10
+}

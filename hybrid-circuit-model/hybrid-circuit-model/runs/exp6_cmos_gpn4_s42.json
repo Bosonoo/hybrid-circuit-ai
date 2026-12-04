@@ -1,0 +1,128 @@
+{
+  "name": "exp6_cmos_gpn4_s42",
+  "mode": "cmos_gpn4",
+  "nodes": 1280,
+  "gates": 5120,
+  "gates_per_node": 4,
+  "active_links": 7735808,
+  "sparse_prior_wd": 0.0,
+  "w_off": -8.5,
+  "lr_1d_ratio": 0.5,
+  "gemm_dtype": "torch.float32",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.4227647829055785,
+      "held_out_bits": 1.5101750307185675,
+      "seconds": 516.9028636999974,
+      "diag": {
+        "beta": 18.451,
+        "in_gain_k": 0.6054,
+        "mean_G": 0.010286,
+        "frac_gt_1e2": 0.04761,
+        "C_ms": {
+          "p10": 3.0,
+          "p50": 17.3,
+          "p90": 177.4,
+          "p99": 928.7
+        },
+        "tau_rest_ms": {
+          "p10": 1.6,
+          "p50": 11.8,
+          "p90": 133.6,
+          "p99": 836.4
+        }
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.2596184539794921,
+      "held_out_bits": 1.360481422434571,
+      "seconds": 1022.124130199998,
+      "diag": {
+        "beta": 22.045,
+        "in_gain_k": 0.666,
+        "mean_G": 0.011457,
+        "frac_gt_1e2": 0.05293,
+        "C_ms": {
+          "p10": 3.0,
+          "p50": 16.8,
+          "p90": 201.6,
+          "p99": 955.4
+        },
+        "tau_rest_ms": {
+          "p10": 1.6,
+          "p50": 11.0,
+          "p90": 148.4,
+          "p99": 802.9
+        }
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.1821713638305664,
+      "held_out_bits": 1.2728668861491705,
+      "seconds": 1529.534346299999,
+      "diag": {
+        "beta": 24.255,
+        "in_gain_k": 0.6921,
+        "mean_G": 0.01204,
+        "frac_gt_1e2": 0.05544,
+        "C_ms": {
+          "p10": 3.0,
+          "p50": 16.3,
+          "p90": 210.9,
+          "p99": 1002.7
+        },
+        "tau_rest_ms": {
+          "p10": 1.4,
+          "p50": 8.9,
+          "p90": 158.9,
+          "p99": 784.4
+        }
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.2780177695776826,
+    "4": 1.2728668861491705,
+    "6": 1.3077179360133346,
+    "8": 1.3323821406210623
+  },
+  "held_out_bits": 1.2728668861491705,
+  "held_out_bits_half_step": 1.3323821406210623,
+  "step_delta": 0.059515254471891765,
+  "step_allowed": 0.20610878845830538,
+  "step_check_passed": true,
+  "seconds": 1579.302438499999,
+  "chars_per_second": 35061.555437470466,
+  "peak_GB": 7.342929408,
+  "final_diag": {
+    "beta": 24.255,
+    "in_gain_k": 0.6921,
+    "mean_G": 0.01204,
+    "frac_gt_1e2": 0.05544,
+    "C_ms": {
+      "p10": 3.0,
+      "p50": 16.3,
+      "p90": 210.9,
+      "p99": 1002.7
+    },
+    "tau_rest_ms": {
+      "p10": 1.4,
+      "p50": 8.9,
+      "p90": 158.9,
+      "p99": 784.4
+    }
+  },
+  "sample": "Once upon a time with some castle. It was so much.\" \nLily realized that Lucy told her how they wanted to go back home. Then, the mother felt good friends. She lifted the truck and said it was time to go down.\n\"Now you can see the cat?\" She said, \"Let's go look at the ball.\"\nMolly laughed and said, \"This is my branc"
+}

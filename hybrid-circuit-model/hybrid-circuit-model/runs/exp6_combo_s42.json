@@ -1,0 +1,152 @@
+{
+  "name": "exp6_combo_s42",
+  "mode": "combo",
+  "nodes": 1856,
+  "gates": 3712,
+  "gates_per_node": 2,
+  "active_links": 8302208,
+  "sparse_prior_wd": 0.0,
+  "w_off": -8.5,
+  "lr_1d_ratio": 0.5,
+  "gemm_dtype": "torch.float32",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.3872418451309203,
+      "held_out_bits": 1.4874994459972586,
+      "seconds": 544.0457593000028,
+      "diag": {
+        "beta": 17.929,
+        "in_gain_k": 0.6913,
+        "mean_G": 0.011344,
+        "frac_gt_1e2": 0.05477,
+        "C_ms": {
+          "p10": 3.0,
+          "p50": 14.1,
+          "p90": 603.7,
+          "p99": 2995.5
+        },
+        "tau_rest_ms": {
+          "p10": 1.7,
+          "p50": 11.7,
+          "p90": 2028.7,
+          "p99": 120731.2
+        },
+        "highz_tau_rest_ms": {
+          "p50": 13774.4,
+          "p90": 109321.3,
+          "p99": 187566.5
+        },
+        "highz_mean_gtot": 0.11144
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.2394708490371704,
+      "held_out_bits": 1.3430491442321448,
+      "seconds": 1082.4982283000027,
+      "diag": {
+        "beta": 21.059,
+        "in_gain_k": 0.7662,
+        "mean_G": 0.012075,
+        "frac_gt_1e2": 0.05699,
+        "C_ms": {
+          "p10": 2.9,
+          "p50": 13.7,
+          "p90": 639.9,
+          "p99": 2996.4
+        },
+        "tau_rest_ms": {
+          "p10": 1.5,
+          "p50": 9.9,
+          "p90": 2018.3,
+          "p99": 165474.0
+        },
+        "highz_tau_rest_ms": {
+          "p50": 19325.5,
+          "p90": 144767.3,
+          "p99": 261779.0
+        },
+        "highz_mean_gtot": 0.12364
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.1657133293151856,
+      "held_out_bits": 1.261240892512824,
+      "seconds": 1619.6690293000029,
+      "diag": {
+        "beta": 23.15,
+        "in_gain_k": 0.8044,
+        "mean_G": 0.01244,
+        "frac_gt_1e2": 0.05811,
+        "C_ms": {
+          "p10": 2.9,
+          "p50": 13.4,
+          "p90": 686.1,
+          "p99": 3132.3
+        },
+        "tau_rest_ms": {
+          "p10": 1.7,
+          "p50": 11.4,
+          "p90": 1825.8,
+          "p99": 177598.1
+        },
+        "highz_tau_rest_ms": {
+          "p50": 19367.6,
+          "p90": 162561.3,
+          "p99": 282299.5
+        },
+        "highz_mean_gtot": 0.1429
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.2667300624232138,
+    "4": 1.261240892512824,
+    "6": 1.2967414625229374,
+    "8": 1.3208150043282458
+  },
+  "held_out_bits": 1.261240892512824,
+  "held_out_bits_half_step": 1.3208150043282458,
+  "step_delta": 0.059574111815421826,
+  "step_allowed": 0.20727138782194002,
+  "step_check_passed": true,
+  "seconds": 1669.3748046,
+  "chars_per_second": 33169.78299146423,
+  "peak_GB": 7.434108928,
+  "final_diag": {
+    "beta": 23.15,
+    "in_gain_k": 0.8044,
+    "mean_G": 0.01244,
+    "frac_gt_1e2": 0.05811,
+    "C_ms": {
+      "p10": 2.9,
+      "p50": 13.4,
+      "p90": 686.1,
+      "p99": 3132.3
+    },
+    "tau_rest_ms": {
+      "p10": 1.7,
+      "p50": 11.4,
+      "p90": 1825.8,
+      "p99": 177598.1
+    },
+    "highz_tau_rest_ms": {
+      "p50": 19367.6,
+      "p90": 162561.3,
+      "p99": 282299.5
+    },
+    "highz_mean_gtot": 0.1429
+  },
+  "sample": "Once upon a time they saw the big box. They were playing around the beach and share them with big truck and say. One day, they decided to go get it. They went to the table and saw a big, birdie flower and adventures. They saw a new toy car together. They played together in when it was forever.\nThey got there from t"
+}

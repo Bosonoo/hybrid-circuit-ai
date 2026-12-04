@@ -1,0 +1,55 @@
+{
+  "hardware": {
+    "port": "COM5",
+    "calibration": {
+      "line_in_device": "Line In (Realtek(R) Audio) (MME)",
+      "noise_floor_rms": [
+        6.2e-05,
+        6.2e-05
+      ],
+      "full_scale_rms": [
+        0.6104,
+        0.6113
+      ],
+      "mid_scale_norm": [
+        0.4744,
+        0.4739
+      ]
+    },
+    "total_fpga_frames_sent": 708,
+    "total_fpga_frames_ok": 708,
+    "frame_success_pct": 100.0,
+    "rtt_median_ms": 15.98
+  },
+  "birth_perturbation_V": 0.0,
+  "core_hash_initial": "7e75150998397fa6",
+  "core_hash_final": "7e75150998397fa6",
+  "core_bit_exact_unchanged": true,
+  "live_ulx3s_regime_A_rmse_before": 0.0796,
+  "live_ulx3s_regime_A_rmse_after": 0.0683,
+  "live_ulx3s_regime_A_delta": -0.0113,
+  "live_ulx3s_regime_B_rmse_before": 0.2947,
+  "live_ulx3s_regime_B_rmse_after": 0.1645,
+  "live_ulx3s_regime_B_reduction_pct": 44.2,
+  "growth_probe_real_hw_noise": {
+    "E_pred_rmse": 0.2523,
+    "P_short": 0.6903,
+    "shadow_val_r2": 0.0431,
+    "triggered": false
+  },
+  "growth_probe_real_hw_regime_B": {
+    "E_pred_rmse": 0.3994,
+    "P_short": 0.6886,
+    "shadow_val_r2": 0.0278,
+    "triggered": false
+  },
+  "sleep_gate_4to8_mae": 0.00112,
+  "sleep_gate_passed": true,
+  "organ0_frozen_hash": "7be6fcd1be5407e2",
+  "final_stem_states": [
+    "FROZEN",
+    "DORMANT"
+  ],
+  "passed": false,
+  "total_seconds": 243.3
+}

@@ -1,0 +1,16 @@
+{
+  "version": "v2_cmos_gpn2_fp64_highz",
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "core_nodes": 3712,
+  "core_cmos_gates": 7424,
+  "gates_per_node": 2,
+  "highz_fp64_nodes": 576,
+  "core_active_links": 33561792,
+  "birth_perturbation_V": 0.0,
+  "live_step_ms": 1.79,
+  "pct_of_30hz_frame": 5.37,
+  "peak_vram_MiB": 435.8,
+  "core_hash_preserved": true,
+  "fp64_highz_state_verified": true,
+  "lifecycle_test_passed": true
+}

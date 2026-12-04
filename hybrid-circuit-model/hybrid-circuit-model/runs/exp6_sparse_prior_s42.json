@@ -1,0 +1,128 @@
+{
+  "name": "exp6_sparse_prior_s42",
+  "mode": "sparse_prior",
+  "nodes": 2560,
+  "gates": 2560,
+  "gates_per_node": 1,
+  "active_links": 7803904,
+  "sparse_prior_wd": 0.015,
+  "w_off": -8.5,
+  "lr_1d_ratio": 0.333,
+  "gemm_dtype": "torch.float32",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.4353184747695922,
+      "held_out_bits": 1.5219249545886953,
+      "seconds": 484.91871710000123,
+      "diag": {
+        "beta": 18.739,
+        "in_gain_k": 0.7676,
+        "mean_G": 0.00409,
+        "frac_gt_1e2": 0.04317,
+        "C_ms": {
+          "p10": 2.7,
+          "p50": 8.0,
+          "p90": 460.3,
+          "p99": 1535.1
+        },
+        "tau_rest_ms": {
+          "p10": 2.1,
+          "p50": 10.2,
+          "p90": 307.8,
+          "p99": 1229.7
+        }
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.345597505569458,
+      "held_out_bits": 1.4286578406569779,
+      "seconds": 957.9191112000008,
+      "diag": {
+        "beta": 28.904,
+        "in_gain_k": 1.1921,
+        "mean_G": 0.001299,
+        "frac_gt_1e2": 0.01494,
+        "C_ms": {
+          "p10": 2.2,
+          "p50": 6.2,
+          "p90": 489.0,
+          "p99": 1567.0
+        },
+        "tau_rest_ms": {
+          "p10": 3.3,
+          "p50": 13.6,
+          "p90": 440.7,
+          "p99": 1558.6
+        }
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.3075692081451415,
+      "held_out_bits": 1.3844541106172787,
+      "seconds": 1432.6999386999996,
+      "diag": {
+        "beta": 40.352,
+        "in_gain_k": 1.5075,
+        "mean_G": 0.00079,
+        "frac_gt_1e2": 0.00639,
+        "C_ms": {
+          "p10": 2.1,
+          "p50": 6.0,
+          "p90": 522.2,
+          "p99": 1612.3
+        },
+        "tau_rest_ms": {
+          "p10": 4.0,
+          "p50": 15.3,
+          "p90": 512.8,
+          "p99": 1706.0
+        }
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.4078471558068388,
+    "4": 1.3844541106172787,
+    "6": 1.400474388112304,
+    "8": 1.4045171737670898
+  },
+  "held_out_bits": 1.3844541106172787,
+  "held_out_bits_half_step": 1.4045171737670898,
+  "step_delta": 0.0200630631498111,
+  "step_allowed": 0.19495006601149456,
+  "step_check_passed": true,
+  "seconds": 1473.1806257000026,
+  "chars_per_second": 37587.244248266456,
+  "peak_GB": 7.79667712,
+  "final_diag": {
+    "beta": 40.352,
+    "in_gain_k": 1.5075,
+    "mean_G": 0.00079,
+    "frac_gt_1e2": 0.00639,
+    "C_ms": {
+      "p10": 2.1,
+      "p50": 6.0,
+      "p90": 522.2,
+      "p99": 1612.3
+    },
+    "tau_rest_ms": {
+      "p10": 4.0,
+      "p50": 15.3,
+      "p90": 512.8,
+      "p99": 1706.0
+    }
+  },
+  "sample": "Once upon a time, she was a little girl named Lily. She had a snack before down a special way, they had a pony and bought it falling. He saw a closet ball and his family flowers and running fur the course and her friend.\nBob said, \"Good job, Sam! That's the best friend. I will say a new feeling vet's our tree! I wo"
+}

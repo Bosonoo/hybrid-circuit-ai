@@ -1,0 +1,49 @@
+{
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "test_7a_fp64_memory": {
+    "nodes": 512,
+    "hold_drift_60s_fp64_V": 0.0011946582645936399,
+    "max_err_60s_fp32_vs_fp64_V": 5.2571737455653356e-05,
+    "max_err_60s_bf16_vs_fp64_V": 0.012793084866308146,
+    "max_err_10m_fp32_vs_fp64_V": 0.0005196154117752538,
+    "max_err_10m_bf16_vs_fp64_V": 0.1244893461381506,
+    "tiny_current_true_delta_60s_V": 0.006012810070949868,
+    "tiny_current_fp32_delta_60s_V": 0.006013325266876908,
+    "tiny_current_bf16_delta_60s_V": 0.0007077187648089404,
+    "bf16_stagnation_pct_error": 88.22981673364016,
+    "fp64_512node_step_ms": 0.35763899999437854,
+    "pct_of_30hz_frame": 1.073024302413377,
+    "passed": true
+  },
+  "test_7b_dual_cuda_streams": {
+    "n_frames": 150,
+    "target_frame_ms": 33.333,
+    "live_exec_p50_ms": 3.740499996638391,
+    "live_exec_p95_ms": 5.460329999550595,
+    "live_exec_p99_ms": 11.018300999348863,
+    "live_exec_max_ms": 13.876700002583675,
+    "dropped_frames": 0,
+    "bg_micro_bptt_updates_in_5s": 86,
+    "bg_updates_per_second": 17.2,
+    "core_hash_preserved": true,
+    "passed": true
+  },
+  "test_7c_multirate_1khz": {
+    "freqs_hz": [
+      18.0,
+      42.0,
+      85.0,
+      155.0
+    ],
+    "acc_clean_1ms": 1.0,
+    "acc_clean_05ms_halfstep": 0.98828125,
+    "acc_noisy_sigma020": 0.984375,
+    "step_1ms_to_05ms_agreement": 0.98828125,
+    "realtime_33steps_plus_cortex_ms": 17.212736000074074,
+    "pct_of_30hz_frame": 51.64337233745597,
+    "train_seconds": 147.4,
+    "passed": true
+  },
+  "all_passed": true,
+  "total_seconds": 175.9
+}

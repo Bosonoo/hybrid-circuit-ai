@@ -1,0 +1,161 @@
+{
+  "text": "TinyStories-valid.txt",
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "locked_circuit_reference": {
+    "pilot_2048_bpc": 1.381,
+    "main_4096_bpc": [
+      1.283,
+      1.29,
+      1.298
+    ]
+  },
+  "runs": [
+    {
+      "name": "gru2_8m_lr1e3",
+      "arch": "2layer_gru",
+      "hidden": 936,
+      "trainable": 8135776,
+      "match_nodes": 2048,
+      "lr": 0.001,
+      "passes": 3.0,
+      "history": [
+        {
+          "passes": 1.0,
+          "updates": 1442,
+          "train_bits": 1.1834570890665055,
+          "held_out_bits": 1.2637170527570991,
+          "seconds": 28.351547400001436
+        },
+        {
+          "passes": 2.0,
+          "updates": 2884,
+          "train_bits": 1.0620523425936699,
+          "held_out_bits": 1.1578732370048441,
+          "seconds": 56.43143550003879
+        },
+        {
+          "passes": 3.0,
+          "updates": 4326,
+          "train_bits": 1.0102284687757492,
+          "held_out_bits": 1.1215712703684324,
+          "seconds": 84.50206690002233
+        }
+      ],
+      "held_out_bits": 1.1215712703684324,
+      "seconds": 84.50211470003705,
+      "sample": "Once upon a time to eat. She loved to watch all the sunny days near the flowers and sang all the things she saw. One day, the kind man gave him a hug and a kiss, but they could see the slide in the sky. They were both very happy and proud of her work.\nShe looked up, she saw a large tree in the big cave. It was scar"
+    },
+    {
+      "name": "gru2_8m_lr5e4",
+      "arch": "2layer_gru",
+      "hidden": 936,
+      "trainable": 8135776,
+      "match_nodes": 2048,
+      "lr": 0.0005,
+      "passes": 3.0,
+      "history": [
+        {
+          "passes": 1.0,
+          "updates": 1442,
+          "train_bits": 1.30006527364254,
+          "held_out_bits": 1.3798045727514452,
+          "seconds": 28.2612907999428
+        },
+        {
+          "passes": 2.0,
+          "updates": 2884,
+          "train_bits": 1.1586469596624374,
+          "held_out_bits": 1.2526477857302594,
+          "seconds": 56.339383400045335
+        },
+        {
+          "passes": 3.0,
+          "updates": 4326,
+          "train_bits": 1.1098881840705872,
+          "held_out_bits": 1.2144921274595364,
+          "seconds": 84.53680829994846
+        }
+      ],
+      "held_out_bits": 1.2144921274595364,
+      "seconds": 84.53685519995634,
+      "sample": "Once upon a time to eat yummy. When they got to the sunny day, the bunny got to see the sun better.\nThe bird was happy and pretty to go for a moment. He said, \"I want to take a friend?\" He felt sad and sad. He grabbed the soup and started to walk with his friend Ben.\nThe bird loved to see the ball again. He said to"
+    },
+    {
+      "name": "gru2_33m_lr5e4",
+      "arch": "2layer_gru",
+      "hidden": 1901,
+      "trainable": 33033741,
+      "match_nodes": 4096,
+      "lr": 0.0005,
+      "passes": 3.0,
+      "history": [
+        {
+          "passes": 1.0,
+          "updates": 1442,
+          "train_bits": 1.1757648926973343,
+          "held_out_bits": 1.2536341310829244,
+          "seconds": 112.56899649999104
+        },
+        {
+          "passes": 2.0,
+          "updates": 2884,
+          "train_bits": 1.0419638207554818,
+          "held_out_bits": 1.1396123260580084,
+          "seconds": 225.07934189995285
+        },
+        {
+          "passes": 3.0,
+          "updates": 4326,
+          "train_bits": 0.9843592274188996,
+          "held_out_bits": 1.1014238025552483,
+          "seconds": 337.6211220000405
+        }
+      ],
+      "held_out_bits": 1.1014238025552483,
+      "seconds": 337.6211783000035,
+      "sample": "Once upon a time. After a while, Lily was so excited. She realized that it would be safe and still making her own parents and they thought it was so cool. \nBob and his friend went to the park to play with the big box from the car. They were so encouraging lots of things they could and look at the tree. They learned"
+    },
+    {
+      "name": "tx_6L_384d_ctx256",
+      "arch": "causal_transformer",
+      "d_model": 384,
+      "n_head": 6,
+      "n_layer": 6,
+      "ctx_len": 256,
+      "trainable": 10795072,
+      "lr": 0.001,
+      "passes": 3.0,
+      "history": [
+        {
+          "passes": 1.0,
+          "updates": 1442,
+          "train_bits": 1.2564801967144013,
+          "held_out_bits": 1.2936506403817072,
+          "seconds": 35.7099955000449
+        },
+        {
+          "passes": 2.0,
+          "updates": 2884,
+          "train_bits": 1.0522552779316903,
+          "held_out_bits": 1.1169415248764887,
+          "seconds": 71.26227580010891
+        },
+        {
+          "passes": 3.0,
+          "updates": 4326,
+          "train_bits": 0.9629432651400566,
+          "held_out_bits": 1.0680953462918599,
+          "seconds": 106.79209670005366
+        }
+      ],
+      "held_out_bits": 1.0680953462918599,
+      "held_out_bits_ctx50": 1.2812326005710069,
+      "seconds": 107.18110110005364,
+      "sample": "Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big slide window. She wanted to buy one of Lily. She wanted to resist, but it was too slide.\n\"Now it's too slice, Max. The slide is still too slide off. You will say sorry to each other.\" They said to"
+    }
+  ],
+  "total_minutes": 10.29
+}

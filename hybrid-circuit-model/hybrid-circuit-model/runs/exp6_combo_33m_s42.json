@@ -1,0 +1,152 @@
+{
+  "name": "exp6_combo_33m_s42",
+  "mode": "combo_33m",
+  "nodes": 3712,
+  "gates": 7424,
+  "gates_per_node": 2,
+  "active_links": 33561856,
+  "sparse_prior_wd": 0.0,
+  "w_off": -8.5,
+  "lr_1d_ratio": 0.5,
+  "gemm_dtype": "torch.bfloat16",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.3283484983444214,
+      "held_out_bits": 1.4328787698540637,
+      "seconds": 1088.0163236000008,
+      "diag": {
+        "beta": 17.646,
+        "in_gain_k": 0.7215,
+        "mean_G": 0.005481,
+        "frac_gt_1e2": 0.02265,
+        "C_ms": {
+          "p10": 3.4,
+          "p50": 19.7,
+          "p90": 603.4,
+          "p99": 3180.3
+        },
+        "tau_rest_ms": {
+          "p10": 2.2,
+          "p50": 18.9,
+          "p90": 14487.4,
+          "p99": 152514.6
+        },
+        "highz_tau_rest_ms": {
+          "p50": 30413.6,
+          "p90": 134679.9,
+          "p99": 193278.1
+        },
+        "highz_mean_gtot": 0.05198
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.1714574909210205,
+      "held_out_bits": 1.2873004303183606,
+      "seconds": 2157.137191500002,
+      "diag": {
+        "beta": 20.325,
+        "in_gain_k": 0.7977,
+        "mean_G": 0.00582,
+        "frac_gt_1e2": 0.02416,
+        "C_ms": {
+          "p10": 3.4,
+          "p50": 19.6,
+          "p90": 664.9,
+          "p99": 3204.2
+        },
+        "tau_rest_ms": {
+          "p10": 2.2,
+          "p50": 19.6,
+          "p90": 20463.9,
+          "p99": 209686.6
+        },
+        "highz_tau_rest_ms": {
+          "p50": 45594.6,
+          "p90": 182673.2,
+          "p99": 257536.9
+        },
+        "highz_mean_gtot": 0.06323
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.0965114545822143,
+      "held_out_bits": 1.2025753105840375,
+      "seconds": 3222.2938531,
+      "diag": {
+        "beta": 22.036,
+        "in_gain_k": 0.8315,
+        "mean_G": 0.005995,
+        "frac_gt_1e2": 0.02494,
+        "C_ms": {
+          "p10": 3.4,
+          "p50": 19.5,
+          "p90": 816.1,
+          "p99": 3260.5
+        },
+        "tau_rest_ms": {
+          "p10": 2.2,
+          "p50": 20.2,
+          "p90": 26599.8,
+          "p99": 244344.5
+        },
+        "highz_tau_rest_ms": {
+          "p50": 65047.8,
+          "p90": 214769.1,
+          "p99": 311440.4
+        },
+        "highz_mean_gtot": 0.05955
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.2059316135221911,
+    "4": 1.2025753105840375,
+    "6": 1.227681670137631,
+    "8": 1.2427749569698046
+  },
+  "held_out_bits": 1.2025753105840375,
+  "held_out_bits_half_step": 1.2427749569698046,
+  "step_delta": 0.04019964638576701,
+  "step_allowed": 0.21313794601481867,
+  "step_check_passed": true,
+  "seconds": 3279.6964612000047,
+  "chars_per_second": 16883.51365898651,
+  "peak_GB": 2.992647168,
+  "final_diag": {
+    "beta": 22.036,
+    "in_gain_k": 0.8315,
+    "mean_G": 0.005995,
+    "frac_gt_1e2": 0.02494,
+    "C_ms": {
+      "p10": 3.4,
+      "p50": 19.5,
+      "p90": 816.1,
+      "p99": 3260.5
+    },
+    "tau_rest_ms": {
+      "p10": 2.2,
+      "p50": 20.2,
+      "p90": 26599.8,
+      "p99": 244344.5
+    },
+    "highz_tau_rest_ms": {
+      "p50": 65047.8,
+      "p90": 214769.1,
+      "p99": 311440.4
+    },
+    "highz_mean_gtot": 0.05955
+  },
+  "sample": "Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, Lily's mommy asked her to take a big closet back in the grass. Lily was so happy. She wanted to see her grandma. She said nothing to come and started looking for her.\nLily said, \"Do you want to go to the shore,"
+}

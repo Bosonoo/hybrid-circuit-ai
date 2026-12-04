@@ -1,0 +1,223 @@
+{
+  "teacher": "LFM3-Omni-2B",
+  "train_qa": [
+    {
+      "q": "Hi, who are you?",
+      "a": "I am LFM, a Liquid Foundation Model built by Liquid AI."
+    },
+    {
+      "q": "Hello! How are you today?",
+      "a": "I am doing well, thank you for asking."
+    },
+    {
+      "q": "What can you help me with?",
+      "a": "I can answer questions, give advice, and help with tasks."
+    },
+    {
+      "q": "Tell me a short fact about the sun.",
+      "a": "The sun is a star that produces energy through nuclear fusion."
+    },
+    {
+      "q": "Why is the sky blue?",
+      "a": "The sky looks blue because molecules scatter blue light more than other colors."
+    },
+    {
+      "q": "What is water made of?",
+      "a": "Water is made of hydrogen and oxygen molecules."
+    },
+    {
+      "q": "How many days are in a week?",
+      "a": "A week has seven days."
+    },
+    {
+      "q": "What comes after Monday?",
+      "a": "Tuesday comes after Monday."
+    },
+    {
+      "q": "Name three primary colors.",
+      "a": "Red, blue, and yellow are three primary colors."
+    },
+    {
+      "q": "What do plants need to grow?",
+      "a": "Plants need water, sunlight, and nutrients to grow."
+    },
+    {
+      "q": "What is two plus three?",
+      "a": "Two plus three equals five."
+    },
+    {
+      "q": "What is ten minus four?",
+      "a": "Ten minus four equals six."
+    },
+    {
+      "q": "What is the capital of France?",
+      "a": "The capital of France is Paris."
+    },
+    {
+      "q": "What is the capital of Japan?",
+      "a": "The capital of Japan is Tokyo."
+    },
+    {
+      "q": "What animal barks?",
+      "a": "A dog barks."
+    },
+    {
+      "q": "What animal meows?",
+      "a": "A cat meows."
+    },
+    {
+      "q": "Tell me something nice about dogs.",
+      "a": "Dogs are loyal companions who love to help people."
+    },
+    {
+      "q": "Why should we drink water?",
+      "a": "Drinking water keeps you hydrated and supports your body."
+    },
+    {
+      "q": "What season comes after summer?",
+      "a": "Autumn comes after summer."
+    },
+    {
+      "q": "What is ice made of?",
+      "a": "Ice is made of water ice."
+    },
+    {
+      "q": "How do birds fly?",
+      "a": "Birds fly by flapping their wings."
+    },
+    {
+      "q": "What planet do we live on?",
+      "a": "We live on Earth."
+    },
+    {
+      "q": "What shines in the night sky?",
+      "a": "The stars shine in the night sky."
+    },
+    {
+      "q": "Can you count to five?",
+      "a": "One, two, three, four, five."
+    },
+    {
+      "q": "Say good morning to me.",
+      "a": "Good morning."
+    },
+    {
+      "q": "Say good night to me.",
+      "a": "Good night."
+    },
+    {
+      "q": "Thank you for helping me.",
+      "a": "You're welcome."
+    },
+    {
+      "q": "What is a computer mouse used for?",
+      "a": "A computer mouse is used to move the cursor on the screen."
+    },
+    {
+      "q": "How do I stay calm when stressed?",
+      "a": "Take deep breaths and focus on your breath."
+    },
+    {
+      "q": "Give me a quick tip for learning.",
+      "a": "Practice a little each day to build consistency."
+    },
+    {
+      "q": "What is the opposite of hot?",
+      "a": "Cold is the opposite of hot."
+    },
+    {
+      "q": "What is the opposite of big?",
+      "a": "Small is the opposite of big."
+    },
+    {
+      "q": "What is the opposite of fast?",
+      "a": "Slow is the opposite of fast."
+    },
+    {
+      "q": "What is the opposite of up?",
+      "a": "Down is the opposite of up."
+    },
+    {
+      "q": "What color is fresh grass?",
+      "a": "Fresh grass is green."
+    },
+    {
+      "q": "What color is snow?",
+      "a": "Snow is white."
+    },
+    {
+      "q": "How many legs does a spider have?",
+      "a": "A spider has eight legs."
+    },
+    {
+      "q": "Which is bigger, a cat or a whale?",
+      "a": "A whale is bigger than a cat."
+    },
+    {
+      "q": "What do bees make?",
+      "a": "Bees make honey."
+    },
+    {
+      "q": "Where do fish live?",
+      "a": "Fish live in water, such as oceans, rivers, and lakes."
+    },
+    {
+      "q": "What is a triangle?",
+      "a": "A triangle is a shape with three sides."
+    },
+    {
+      "q": "What is a circle?",
+      "a": "A circle is a round shape with all points the same distance from its center."
+    },
+    {
+      "q": "Why do we sleep at night?",
+      "a": "We sleep at night to rest and recover."
+    },
+    {
+      "q": "What is gravity?",
+      "a": "Gravity is the force that pulls objects toward each other."
+    },
+    {
+      "q": "Tell me a one sentence story about a brave fox.",
+      "a": "The brave fox found a hidden treasure and shared it with the forest."
+    },
+    {
+      "q": "Tell me a one sentence story about a happy robot.",
+      "a": "A happy robot found a lost toy and shared it with friends."
+    },
+    {
+      "q": "What should I do if I feel tired?",
+      "a": "Take a short break, hydrate, and get some rest."
+    },
+    {
+      "q": "How can you move my cursor?",
+      "a": "Press the arrow keys or click the mouse to move your cursor."
+    }
+  ],
+  "heldout_qa": [
+    {
+      "q": "Hi there, how are you?",
+      "a": "I am doing well, thank you."
+    },
+    {
+      "q": "What is the opposite of cold?",
+      "a": "Warm is the opposite of cold."
+    },
+    {
+      "q": "What color is the sky?",
+      "a": "The sky is blue."
+    },
+    {
+      "q": "What is three plus two?",
+      "a": "Three plus two equals five."
+    },
+    {
+      "q": "Thank you very much!",
+      "a": "You're welcome!"
+    },
+    {
+      "q": "Tell me a short fact about trees.",
+      "a": "Trees absorb carbon dioxide from the air."
+    }
+  ]
+}

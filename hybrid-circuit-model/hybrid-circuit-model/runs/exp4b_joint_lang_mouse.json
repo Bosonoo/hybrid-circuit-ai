@@ -1,0 +1,472 @@
+{
+  "seen_4step": {
+    "text_acc": 1.0,
+    "motor_acc": 1.0,
+    "rows": [
+      {
+        "prompt": "go left>",
+        "reply": "ok left.",
+        "expected": "ok left.",
+        "text_ok": true,
+        "motor_v": [
+          -1.005,
+          0.006
+        ],
+        "target_v": [
+          -1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "move left>",
+        "reply": "ok left.",
+        "expected": "ok left.",
+        "text_ok": true,
+        "motor_v": [
+          -0.998,
+          0.003
+        ],
+        "target_v": [
+          -1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "slide left>",
+        "reply": "ok left.",
+        "expected": "ok left.",
+        "text_ok": true,
+        "motor_v": [
+          -0.997,
+          0.002
+        ],
+        "target_v": [
+          -1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "head left>",
+        "reply": "ok left.",
+        "expected": "ok left.",
+        "text_ok": true,
+        "motor_v": [
+          -1.0,
+          0.003
+        ],
+        "target_v": [
+          -1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "go right>",
+        "reply": "ok right.",
+        "expected": "ok right.",
+        "text_ok": true,
+        "motor_v": [
+          0.993,
+          -0.001
+        ],
+        "target_v": [
+          1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "move right>",
+        "reply": "ok right.",
+        "expected": "ok right.",
+        "text_ok": true,
+        "motor_v": [
+          1.0,
+          -0.002
+        ],
+        "target_v": [
+          1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "slide right>",
+        "reply": "ok right.",
+        "expected": "ok right.",
+        "text_ok": true,
+        "motor_v": [
+          1.001,
+          -0.002
+        ],
+        "target_v": [
+          1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "head right>",
+        "reply": "ok right.",
+        "expected": "ok right.",
+        "text_ok": true,
+        "motor_v": [
+          1.002,
+          0.0
+        ],
+        "target_v": [
+          1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "go up>",
+        "reply": "ok up.",
+        "expected": "ok up.",
+        "text_ok": true,
+        "motor_v": [
+          -0.005,
+          1.001
+        ],
+        "target_v": [
+          0.0,
+          1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "move up>",
+        "reply": "ok up.",
+        "expected": "ok up.",
+        "text_ok": true,
+        "motor_v": [
+          0.001,
+          1.001
+        ],
+        "target_v": [
+          0.0,
+          1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "slide up>",
+        "reply": "ok up.",
+        "expected": "ok up.",
+        "text_ok": true,
+        "motor_v": [
+          0.004,
+          1.0
+        ],
+        "target_v": [
+          0.0,
+          1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "head up>",
+        "reply": "ok up.",
+        "expected": "ok up.",
+        "text_ok": true,
+        "motor_v": [
+          -0.001,
+          1.005
+        ],
+        "target_v": [
+          0.0,
+          1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "go down>",
+        "reply": "ok down.",
+        "expected": "ok down.",
+        "text_ok": true,
+        "motor_v": [
+          -0.005,
+          -1.001
+        ],
+        "target_v": [
+          0.0,
+          -1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "move down>",
+        "reply": "ok down.",
+        "expected": "ok down.",
+        "text_ok": true,
+        "motor_v": [
+          -0.001,
+          -1.005
+        ],
+        "target_v": [
+          0.0,
+          -1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "slide down>",
+        "reply": "ok down.",
+        "expected": "ok down.",
+        "text_ok": true,
+        "motor_v": [
+          0.004,
+          -1.006
+        ],
+        "target_v": [
+          0.0,
+          -1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "head down>",
+        "reply": "ok down.",
+        "expected": "ok down.",
+        "text_ok": true,
+        "motor_v": [
+          0.003,
+          -1.006
+        ],
+        "target_v": [
+          0.0,
+          -1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "stop now>",
+        "reply": "ok stop.",
+        "expected": "ok stop.",
+        "text_ok": true,
+        "motor_v": [
+          0.005,
+          0.001
+        ],
+        "target_v": [
+          0.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "hold still>",
+        "reply": "ok stop.",
+        "expected": "ok stop.",
+        "text_ok": true,
+        "motor_v": [
+          -0.002,
+          -0.002
+        ],
+        "target_v": [
+          0.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "stay put>",
+        "reply": "ok stop.",
+        "expected": "ok stop.",
+        "text_ok": true,
+        "motor_v": [
+          -0.005,
+          -0.006
+        ],
+        "target_v": [
+          0.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "stop all>",
+        "reply": "ok stop.",
+        "expected": "ok stop.",
+        "text_ok": true,
+        "motor_v": [
+          0.001,
+          -0.002
+        ],
+        "target_v": [
+          0.0,
+          0.0
+        ],
+        "motor_ok": true
+      }
+    ]
+  },
+  "unseen_4step": {
+    "text_acc": 0.8,
+    "motor_acc": 0.8,
+    "rows": [
+      {
+        "prompt": "pull left>",
+        "reply": "ok left.",
+        "expected": "ok left.",
+        "text_ok": true,
+        "motor_v": [
+          -0.979,
+          0.027
+        ],
+        "target_v": [
+          -1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "pull right>",
+        "reply": "ok right.",
+        "expected": "ok right.",
+        "text_ok": true,
+        "motor_v": [
+          1.0,
+          0.028
+        ],
+        "target_v": [
+          1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "pull up>",
+        "reply": "ok up.",
+        "expected": "ok up.",
+        "text_ok": true,
+        "motor_v": [
+          -0.012,
+          1.031
+        ],
+        "target_v": [
+          0.0,
+          1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "pull down>",
+        "reply": "ok down.",
+        "expected": "ok down.",
+        "text_ok": true,
+        "motor_v": [
+          -0.202,
+          -0.855
+        ],
+        "target_v": [
+          0.0,
+          -1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "stop here>",
+        "reply": "ok up..o",
+        "expected": "ok stop.",
+        "text_ok": false,
+        "motor_v": [
+          -0.007,
+          0.916
+        ],
+        "target_v": [
+          0.0,
+          0.0
+        ],
+        "motor_ok": false
+      }
+    ]
+  },
+  "unseen_8step": {
+    "text_acc": 0.8,
+    "motor_acc": 0.6,
+    "rows": [
+      {
+        "prompt": "pull left>",
+        "reply": "ok left.",
+        "expected": "ok left.",
+        "text_ok": true,
+        "motor_v": [
+          -0.969,
+          0.041
+        ],
+        "target_v": [
+          -1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "pull right>",
+        "reply": "ok right.",
+        "expected": "ok right.",
+        "text_ok": true,
+        "motor_v": [
+          0.992,
+          0.033
+        ],
+        "target_v": [
+          1.0,
+          0.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "pull up>",
+        "reply": "ok up.",
+        "expected": "ok up.",
+        "text_ok": true,
+        "motor_v": [
+          -0.015,
+          1.018
+        ],
+        "target_v": [
+          0.0,
+          1.0
+        ],
+        "motor_ok": true
+      },
+      {
+        "prompt": "pull down>",
+        "reply": "ok down.",
+        "expected": "ok down.",
+        "text_ok": true,
+        "motor_v": [
+          -0.239,
+          -0.813
+        ],
+        "target_v": [
+          0.0,
+          -1.0
+        ],
+        "motor_ok": false
+      },
+      {
+        "prompt": "stop here>",
+        "reply": "ok up..o",
+        "expected": "ok stop.",
+        "text_ok": false,
+        "motor_v": [
+          0.002,
+          0.905
+        ],
+        "target_v": [
+          0.0,
+          0.0
+        ],
+        "motor_ok": false
+      }
+    ]
+  },
+  "train_seconds": 235.6,
+  "passed": false
+}

@@ -1,0 +1,98 @@
+{
+  "name": "exp1_parallel_2organ_33m_s42",
+  "mode": "parallel_2organ_33m",
+  "nodes": 5120,
+  "trainable_params": 31351810,
+  "gemm_dtype": "torch.bfloat16",
+  "seed": 42,
+  "passes": 3.0,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.3521498954296112,
+      "held_out_bits": 1.4258011566695346,
+      "seconds": 814.0206393999997,
+      "diag": {
+        "beta": 18.835174655282866,
+        "in_gain_k": 1.5904292471973214,
+        "mean_G": 0.0060799033381044865,
+        "frac_gt_1e2": 0.02577837184071541,
+        "C_ms": {
+          "p10": 4.488739013671875,
+          "p50": 29.328590393066406,
+          "p90": 378.9263916015625,
+          "p99": 1397.8883056640625
+        }
+      }
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.2514028501510621,
+      "held_out_bits": 1.3267381652708976,
+      "seconds": 1603.0878882999987,
+      "diag": {
+        "beta": 21.971988000607553,
+        "in_gain_k": 1.5890129046955812,
+        "mean_G": 0.006169946864247322,
+        "frac_gt_1e2": 0.026112809777259827,
+        "C_ms": {
+          "p10": 4.418872356414795,
+          "p50": 29.765695571899414,
+          "p90": 457.8819274902344,
+          "p99": 1453.6046142578125
+        }
+      }
+    },
+    {
+      "passes": 3.0,
+      "updates": 4326,
+      "train_bits": 1.2180530393123628,
+      "held_out_bits": 1.2962679721975838,
+      "seconds": 2401.3901948000002,
+      "diag": {
+        "beta": 23.70267504008915,
+        "in_gain_k": 1.5993071269300763,
+        "mean_G": 0.006182713899761438,
+        "frac_gt_1e2": 0.02618064358830452,
+        "C_ms": {
+          "p10": 4.412533760070801,
+          "p50": 30.17037010192871,
+          "p90": 491.8911437988281,
+          "p99": 1485.4007568359375
+        }
+      }
+    }
+  ],
+  "held_out_by_steps_per_char": {
+    "2": 1.3230897739369383,
+    "4": 1.2962679721975838,
+    "8": 1.3924747256822483
+  },
+  "held_out_bits": 1.2962679721975838,
+  "held_out_bits_half_step": 1.3924747256822483,
+  "step_delta": 0.09620675348466445,
+  "step_allowed": 0.20376867985346403,
+  "step_check_passed": true,
+  "seconds": 2401.3901948000002,
+  "chars_per_second": 23058.64333081102,
+  "peak_GB": 8.66767692565918,
+  "final_diag": {
+    "beta": 23.70267504008915,
+    "in_gain_k": 1.5993071269300763,
+    "mean_G": 0.006182713899761438,
+    "frac_gt_1e2": 0.02618064358830452,
+    "C_ms": {
+      "p10": 4.412533760070801,
+      "p50": 30.17037010192871,
+      "p90": 491.8911437988281,
+      "p99": 1485.4007568359375
+    }
+  },
+  "sample": "Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshiness. One day, Lily went to the park with her mommy and dad. She said, \"Thank you something sleepy. I will not take it.\" Anna said.\nThey laughed and said, \"Why don't take the ball. They are too our and branch. It is a bird."
+}

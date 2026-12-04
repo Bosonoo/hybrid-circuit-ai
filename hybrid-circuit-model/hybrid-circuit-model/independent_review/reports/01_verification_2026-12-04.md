@@ -2,6 +2,8 @@
 
 4 December 2026. Written for the project owner ("you" below). Plain language first; file names and raw numbers are at the end.
 
+**Update, 5 December 2026.** After this report was written, the four public pages it checks were corrected: the report (`reports/FINAL_CIRCUIT_ARCHITECTURE.md`), the front page (`README.md`), the evidence page (`EVIDENCE.md`) and `exp/README.md`. Where this report says what a public page states, it describes the page as it stood on 4 December. Those first versions are still in the repository's history, and the line numbers given here are theirs.
+
 ## The short answer
 
 1. **The language scores in the report are real.** I re-scored the three trained models saved on this PC and got their reported scores exactly. I then re-ran the champion from nothing and got its score to every digit. The idea of two gates per capacitor is a genuine improvement.

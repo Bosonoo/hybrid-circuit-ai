@@ -2,14 +2,14 @@
 
 Added on 5 December 2026 at the project owner's request, to sit beside the original work in `exp/`, `runs/` and `reports/`. Written by Claude (an AI assistant made by Anthropic), working as an independent reviewer. The reports are written for the owner in plain language, and "you" in them means the owner.
 
-Nothing in the original files was changed. This folder only adds to the repository. The seven locked files in `lang/`, `model/` and `tests/` are untouched.
+When this folder was added (commit `0c4527b`), nothing in the original files was changed. Later the same day, at the owner's request, the corrections were applied to the four public pages that carried the statements: `reports/FINAL_CIRCUIT_ARCHITECTURE.md`, the front-page `README.md`, `EVIDENCE.md` and `exp/README.md`. Their first published versions are still in the repository's history (commits `ff2ffb9` and `595ad1d`), and `corrections/` lists every changed line. Nothing else in the original work was changed. The seven locked files in `lang/`, `model/` and `tests/` are untouched.
 
 ## Start here
 
 1. **[ARCHITECTURE_AND_PLAN.md](ARCHITECTURE_AND_PLAN.md)**: the architecture I would proceed with, what I would leave out, and a staged plan.
 2. **[reports/01_verification_2026-12-04.md](reports/01_verification_2026-12-04.md)**: a check of `reports/FINAL_CIRCUIT_ARCHITECTURE.md` against the result files, a re-run of the champion from nothing, and memory tests on it.
 3. **[reports/02_lane_experiments_2026-12-04.md](reports/02_lane_experiments_2026-12-04.md)**: small tests of the owner's lane ideas, and the cause of the unsteady training with its fix (section 6).
-4. **[reports/03_corrections_to_public_report_2026-12-05.md](reports/03_corrections_to_public_report_2026-12-05.md)**: 20 corrections to the public report, with a corrected copy of the whole report in `corrections/`.
+4. **[reports/03_corrections_to_public_report_2026-12-05.md](reports/03_corrections_to_public_report_2026-12-05.md)**: the 20 corrections to the public report. They are now applied to the report itself and to the three other pages that repeated the same statements.
 
 ## The findings in short
 
@@ -34,7 +34,7 @@ Nothing in the original files was changed. This folder only adds to the reposito
 | Folder | Contents |
 |---|---|
 | `reports/` | The three reports |
-| `corrections/` | The corrected copy of the public report, a diff of every changed line, and the script that builds both from the published file |
+| `corrections/` | `apply_corrections.py` builds the corrected public report from its first published version, and `corrections.diff` lists every changed line, old and new. `apply_page_corrections.py` and `other_pages.diff` do the same for the front page, the evidence page and `exp/README.md`. Both scripts can also check that the pages in the repository are exactly the result |
 | `verification/` | `ctx_probe.py` (memory tests on the three older saved models), `rerun_champion.py` (re-runs the champion with the project's unmodified training code, saving outside the project), `champion_probe.py` and `probe_digest.py` (memory tests on the re-run champion), their pass marks and raw results, and the logs of the re-run in `champion_rerun/` |
 | `lane_bench/` | The toy bench. `lane_bench.py` (first set of lane tests), `build_on.py` (stop and resume, growing, the prune test), `extras.py` (checks added afterwards), `recipe.py` (the training-recipe study), `collapse_autopsy.py` (replays a collapse update by update), `pool.py` (runs a list of jobs), `digest.py`, `recipe_digest.py` and `confirm_digest.py` (print the results) |
 | `lane_bench/results/` | Every raw result and training log. `results/recipe/` holds the recipe study, with the list of runs in `jobs.txt` |
@@ -72,10 +72,18 @@ python -I -B -u independent_review/verification/rerun_champion.py "$PWD" <out fo
 # the memory tests on it, then the pass marks applied as written
 python -I -B independent_review/verification/champion_probe.py "$PWD" <results json> <out folder>/runs/verify_combo_33m_s42.pt <out folder>/runs/verify_combo_33m_s42.json
 python -I -B independent_review/verification/probe_digest.py <results json>
-
-# rebuild the corrected copy of the public report from the published one
-python -I -B independent_review/corrections/apply_corrections.py reports/FINAL_CIRCUIT_ARCHITECTURE.md
 ```
+
+The corrections need only git and Python. These commands change nothing: they confirm that each of the four corrected pages is its first published version with exactly the corrections listed in the two scripts.
+
+```bash
+cd hybrid-circuit-model/hybrid-circuit-model
+
+python -I -B independent_review/corrections/apply_corrections.py --check        # the report (first version: commit ff2ffb9)
+python -I -B independent_review/corrections/apply_page_corrections.py --check   # the front page, the evidence page and exp/README.md (first versions: commit 595ad1d)
+```
+
+Each script reads the first published version from the repository's history itself, so git must be installed and the commands must be run inside the repository.
 
 `ctx_probe.py` tests three older saved models that exist only on the owner's PC. Its results are in `verification/ctx_probe_results.json`.
 

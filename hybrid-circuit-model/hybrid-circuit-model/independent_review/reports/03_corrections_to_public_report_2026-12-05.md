@@ -4,18 +4,19 @@
 
 ## The short answer
 
-- **The original report has not been changed.** The owner asked for this review to sit beside the original work. A corrected copy of the whole report is in [`corrections/FINAL_CIRCUIT_ARCHITECTURE_corrected_DRAFT.md`](../corrections/FINAL_CIRCUIT_ARCHITECTURE_corrected_DRAFT.md).
-- **The corrected copy keeps the original layout, tables and every score that checks out,** which includes all the language scores. It changes 32 lines and adds 34: a correction notice at the top, corrected wording in 20 places where the report says more than its own result files do, and a numbered list of every change at the end.
+- **The corrections are now in the public report itself.** This review was first added beside the original work, with a corrected copy of the report (commit `0c4527b`). The owner then asked for the corrections to be applied. Since later on 5 December, `reports/FINAL_CIRCUIT_ARCHITECTURE.md` is the corrected report, and the three other pages that repeated the same statements are corrected too. They are listed further down.
+- **The corrected report keeps the original layout, tables and every score that checks out,** which includes all the language scores. It changes 32 lines and adds 34: a correction notice at the top, corrected wording in 20 places where the report said more than its own result files do, and a numbered list of every change at the end.
 - **Every correction rests on a result file or a line of code that is already in this repository,** so anyone can check it.
+- **The first published versions are still in the repository's history** (commit `ff2ffb9` for the report, commit `595ad1d` for the three other pages). Every changed line, old and new, is in `corrections/`.
 - **The four corrections that matter most:**
   1. "Proven on real silicon": the board test's own result file says it did not pass.
   2. "10/10 invariants proven": the result file says 9 of 10.
   3. "5.2 minutes of memory": that is a calculated leak rate, not a tested memory.
-  4. The three late results (memory, screen pointing, thinking time) and the paid-run plan are described as proven. They are not.
+  4. The three late results (memory, screen pointing, thinking time) and the paid-run plan were described as proven. They are not.
 
 ## The 20 corrections
 
-| # | Where in the report | What it says now | What the result files show | What the draft says instead |
+| # | Where in the report | What it said | What the result files show | What it says now |
 |---|---|---|---|---|
 | 1 | Top box, third point | "Verified live desktop and real-hardware silicon": 5.2 minutes of memory, 100% on unseen mouse commands, learning verified on the real board | The speed was measured on an untrained network. "5.2 minutes" is a calculated leak rate. The mouse test is 7 phrases that each contain a direction word it was trained on. The board test's own file says `"passed": false` | Says what each number measures, and that the board experiment did not pass its own marks |
 | 2 | Section 1 and the diagram | "65 seconds to 5.2 minutes hold times" | Calculated from how slowly idle capacitors leak. No test in the repository stores something and reads it back minutes later | "Computed resting time constants, not a measured memory span", with a pointer to the one recall test (48% right with no gap, 9% after 40 seconds) |
@@ -41,20 +42,26 @@
 ## What I left alone
 
 - **The language scores (table 3.1).** Every row that has a result file matches it. The two-gate result, the champion's score, its speed and its memory use all stand.
-- **The design description and the diagram,** apart from the points above. They describe the intended design, and the draft now says so.
+- **The design description and the diagram,** apart from the points above. They describe the intended design, and the report now says so.
 - **The other agent's style** in the parts I did not touch. I corrected facts, not tone. Words such as "breakthrough" are still there.
 
-## The same statements in three other files
+## The same statements in three other pages
 
-On 5 December (commit `595ad1d`) the same statements were added to three more files. They are not corrected there. The table above applies to them as it stands.
+On 5 December (commit `595ad1d`) the same statements were added to three more pages. They are corrected there too, from the same result files. The table shows which rows of the table above apply to each place. The words in quotation marks are from the first published versions.
 
-| File | Where | Rows of the table above that apply |
+| Page | Where | Rows of the table above that apply |
 |---|---|---|
-| `README.md` (the repository's front page) | The row "Circuit-Native CMOS + High-Z Core & Living Shell (`exp/`, Exp 0–13)", marked "PASS (full blueprint + real ULX3S HW)" | 2, 7, 9, 10, 11, 13, 16, 18, 19, 20 |
-| `EVIDENCE.md` | The rows added for Exp 2 to Exp 13 | Exp 6 "5.2 min p99 hold": 2. Exp 10 "PASS (beats 33M 2L GRU)": 16. Exp 2 and 5 "PASS": 12, 15. Exp 7 "PASS (3/3)": 3, 9, 10. Exp 8 "PASS (real silicon)", with the detector values −0.3415 and +0.4820: 11. Exp 9 and 4B "PASS": 13. Exp 3 and 12: 14, 18. Exp 11 and 13 "PASS": 17, 19 |
-| `exp/README.md` | Section 2, "Physics Guardrails & Engineering Rules (Verified by Experiment)" | Guardrail 4 "the physical optimum": 4. Guardrail 5: 2, 3, 17. Guardrail 6 "beating BOTH": 16. Guardrail 7: 7, 9. Guardrail 8, where the detector is said to reject real board noise at −0.3415: 11, 12. Guardrail 9: 13, 17, 20. Guardrail 10: 10, 11, 14, 18, 19 |
+| `README.md` (the repository's front page) | The row "Circuit-Native CMOS + High-Z Core & Living Shell (`exp/`, Exp 0–13)", first marked "PASS (full blueprint + real ULX3S HW)" | 2, 7, 9, 10, 11, 13, 16, 18, 19, 20 |
+| `EVIDENCE.md` | The rows for Exp 2 to Exp 13 | Exp 6 "5.2 min p99 hold": 2. Exp 10 "PASS (beats 33M 2L GRU)": 16. Exp 2 and 5 "PASS": 12, 15. Exp 7 "PASS (3/3)": 3, 9, 10. Exp 8 "PASS (real silicon)", with the detector values −0.3415 and +0.4820: 11. Exp 9 and 4B "PASS": 13. Exp 3 and 12: 14, 18. Exp 11 and 13 "PASS": 17, 19 |
+| `exp/README.md` | Section 2, first headed "Physics Guardrails & Engineering Rules (Verified by Experiment)" | Guardrail 4 "the physical optimum": 4. Guardrail 5: 2, 3, 17. Guardrail 6 "beating BOTH": 16. Guardrail 7: 7, 9. Guardrail 8, where the detector was said to reject real board noise at −0.3415: 11, 12. Guardrail 9: 13, 17, 20. Guardrail 10: 10, 11, 14, 18, 19 |
 
-One older line on the front page also needs a sentence. The language row says the locked circuit closed "156.9–158.8%" of the gap to a standard model (a GRU). That GRU reused an untuned setting, as the row itself notes. Tuned in the project's own later run (`runs/phase0_strong_baselines.json`), the same-size GRU scores 1.101 and beats the circuit, which then closes about 91 to 92% of the gap.
+What changed on each page:
+
+- **The front page.** The row's status went from "PASS" to "MIXED". The row now separates what holds (the language scores, the speed of an untrained network, the 708 of 708 messages exchanged with the board) from what does not hold as first stated.
+- **The evidence page.** Eight rows now give the values in the result files, with verdicts to match. The board test reads "FAIL". The living shell reads "9/10". The pure-circuit vision test reads "FAIL".
+- **`exp/README.md`.** The word "verified" was taken out of the opening line. The verdicts of guardrails 4 to 10 were rewritten, and four descriptions in the list of experiments were corrected. Guardrails 1 to 3 are unchanged, because their scores match the result files.
+
+One older line on the front page also got a sentence. The language row says the locked circuit closed "156.9–158.8%" of the gap to a standard model (a GRU). That GRU reused a setting chosen at the smaller pilot size, as the row itself notes. The project's own later and stronger baseline (`runs/phase0_strong_baselines.json`) scores 1.101 at the same size and beats the circuit, which then closes about 91 to 92% of the gap (88% for the smaller pilot). The front page and the evidence page now say so. The locked pass marks stand as they were recorded.
 
 ## Stronger evidence on memory
 
@@ -62,11 +69,8 @@ My own memory test on the re-run champion is stronger evidence against "5.2 minu
 
 ## Where everything is
 
-- **The corrected report, whole:** [`corrections/FINAL_CIRCUIT_ARCHITECTURE_corrected_DRAFT.md`](../corrections/FINAL_CIRCUIT_ARCHITECTURE_corrected_DRAFT.md)
-- **Every changed line, old and new:** [`corrections/corrections.diff`](../corrections/corrections.diff)
-- **The script that builds the corrected copy from the published one:** `corrections/apply_corrections.py`. From the project folder: `python -I -B independent_review/corrections/apply_corrections.py reports/FINAL_CIRCUIT_ARCHITECTURE.md`. It stops if the published report is not the version the corrections were written for (commit `ff2ffb9`).
+- **The corrected report:** [`reports/FINAL_CIRCUIT_ARCHITECTURE.md`](../../reports/FINAL_CIRCUIT_ARCHITECTURE.md). Its section 6 lists every change.
+- **Every changed line, old and new:** [`corrections/corrections.diff`](../corrections/corrections.diff) for the report, and [`corrections/other_pages.diff`](../corrections/other_pages.diff) for the three other pages.
+- **The scripts that make the corrections:** `corrections/apply_corrections.py` for the report, and `corrections/apply_page_corrections.py` for the three other pages. Each takes the first published version from the repository's history and applies the corrections listed inside it. Each can also confirm that the page in the repository is exactly the result. The commands are in the [README of this folder](../README.md).
 - **The evidence behind each correction:** sections 2, 2b and 2c of [the verification report](01_verification_2026-12-04.md).
-
-## To put the corrections into the original report
-
-Replace `reports/FINAL_CIRCUIT_ARCHITECTURE.md` with the corrected copy. Only that one file changes. The three files in the table above would then need the same corrections by hand.
+- **The first published versions:** in the repository's history, at commit `ff2ffb9` for the report and commit `595ad1d` for the front page, the evidence page and `exp/README.md`.

@@ -1,20 +1,31 @@
-"""Build the corrected DRAFT of the public report from the published copy. Nothing in the project is changed.
+"""Apply the corrections of 5 December 2026 to the public report, or check the report against them.
 
-usage: python -I -B apply_corrections.py <path to the published FINAL_CIRCUIT_ARCHITECTURE.md>
+The report is reports/FINAL_CIRCUIT_ARCHITECTURE.md in the project folder. Its first published version is in the
+repository's history at commit ff2ffb9 (4 December 2026, 11:31 pm), which is where this script reads it from, so
+it needs git and must be run inside the repository.
 
-Reads the published file, applies the corrections listed below, and writes two files next to this script:
-  FINAL_CIRCUIT_ARCHITECTURE_corrected_DRAFT.md   the whole report with the corrections in
-  corrections.diff                                every changed line, old and new
-Every correction names the line of the published file it applies to and is checked against that line's text, so
-the script stops instead of guessing if the published file is not the one the corrections were written for
-(commit ff2ffb9, 4 December 2026, 11:31 pm).
+usage:
+  python -I -B apply_corrections.py --check
+      writes nothing: says whether the report is exactly its first published version with the corrections below
+  python -I -B apply_corrections.py --write
+      writes the corrected report in place, and corrections.diff (every changed line, old and new) next to this
+      script
+  add "--repo <folder>" to either one if the current folder is not inside the repository
+
+Every correction names the line of the first published report it applies to and is checked against that line's
+text, so the script stops instead of guessing if that version is not the one it was written for.
+The three other public pages that carried the same statements are handled by apply_page_corrections.py.
 """
 import difflib
+import subprocess
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SRC = Path(sys.argv[1])
+BASE = "ff2ffb9"
+PAGE = "hybrid-circuit-model/hybrid-circuit-model/reports/FINAL_CIRCUIT_ARCHITECTURE.md"
+if hasattr(sys.stdout, "reconfigure"):   # a console that cannot show every character must not stop the check
+    sys.stdout.reconfigure(errors="backslashreplace")
 
 # ("sub", line, old fragment, new fragment)   the fragment must occur exactly once in that line
 # ("line", line, start of the old line, new line)
@@ -27,7 +38,10 @@ OPS = [
         "> **Correction notice, 5 December 2026.** The first published version of this report (commits `2ea4a78` "
         "and `ff2ffb9`) made several statements that went beyond, or contradicted, the result files in `runs/`. "
         "They are corrected in this version, and every change is listed in section 6. The language scores in "
-        "table 3.1 were checked against their result files and are unchanged.",
+        "table 3.1 were checked against their result files and are unchanged. The check behind each correction is "
+        "in the [independent review](../independent_review/README.md) (sections 2, 2b and 2c of its "
+        "[verification report](../independent_review/reports/01_verification_2026-12-04.md)), and every changed "
+        "line, old and new, is in [corrections.diff](../independent_review/corrections/corrections.diff).",
     ]),
 
     # ------------------------------------------------------------------ the summary box
@@ -58,9 +72,10 @@ OPS = [
     # ------------------------------------------------------------------ section 1
     ("sub", 22, "while `gpn = 4` (`1.273`) confirmed **`gpn = 2` is the exact physical optimum** (balancing gate "
                 "expressivity against capacitor state count).",
-     "while `gpn = 4` scored `1.273`, `0.012` worse in a single-seed comparison. That is inside the `0.015` "
-     "seed-to-seed spread of the locked `4,096`-node runs, so `gpn = 2` is the better-supported choice here, not a "
-     "proven optimum."),
+     "while `gpn = 4` scored `1.273`: `0.009` worse than two gates without the High-Z organ (`1.263`) and `0.012` "
+     "worse than with it, each a single-seed comparison. Both differences are inside the `0.015` seed-to-seed "
+     "spread of the locked `4,096`-node runs, so `gpn = 2` is the better-supported choice here, not a proven "
+     "optimum."),
     ("sub", 26, "achieving **`65.0 s` median, `3.6 min` p90, and `5.2 min` p99** resting hold times!",
      "giving *computed* resting time constants (`tau = C / g_tot` with the circuit idle) of **`65.0 s` median, "
      "`3.6 min` p90, and `5.2 min` p99**. These say how slowly the capacitors leak when nothing is happening. They "
@@ -268,8 +283,8 @@ OPS = [
         "3. **`fp64` and the `88.2%` error (section 1, item 2; Exp B row).** The error belongs to `bf16` state, which "
         "the design does not use; `fp32` was within `0.00052 V` of `fp64` over 10 minutes "
         "(`runs/exp7_physics_runtime.json`).",
-        "4. **\"`gpn = 2` is the exact physical optimum\" (section 1, item 1).** One single-seed comparison with a "
-        "`0.012` difference, inside the `0.015` seed-to-seed spread.",
+        "4. **\"`gpn = 2` is the exact physical optimum\" (section 1, item 1).** Single-seed comparisons with "
+        "differences of `0.009` and `0.012`, inside the `0.015` seed-to-seed spread.",
         "5. **First summary bullet.** Added that the High-Z organ adds `0.002` on top of the two-gate design "
         "(`1.263 → 1.261`); the gain comes from the second gate.",
         "6. **Second summary bullet.** Added that the same-size GRU still scores better (`1.101` against `1.203`), "
@@ -311,8 +326,25 @@ OPS = [
 ]
 
 
+def git(args, cwd):
+    r = subprocess.run(["git", *args], cwd=cwd, capture_output=True)
+    if r.returncode != 0:
+        sys.exit(f"git {' '.join(args)} failed: {r.stderr.decode('utf-8', 'replace').strip()}")
+    return r.stdout.decode("utf-8")
+
+
 def main():
-    raw = SRC.read_text(encoding="utf-8")
+    args = sys.argv[1:]
+    cwd = Path.cwd()
+    if "--repo" in args:
+        k = args.index("--repo")
+        cwd = Path(args[k + 1])
+        del args[k:k + 2]
+    if args not in (["--check"], ["--write"]):
+        sys.exit(__doc__)
+    top = Path(git(["rev-parse", "--show-toplevel"], cwd).strip())
+    page = top / PAGE
+    raw = git(["show", f"{BASE}:{PAGE}"], top).replace("\r\n", "\n")
     old = raw.split("\n")
     trailing = raw.endswith("\n")
     if trailing:
@@ -342,18 +374,31 @@ def main():
         out.append(text)
         out.extend(inserts.get(i, []))
     new_text = "\n".join(out) + ("\n" if trailing else "")
-    (HERE / "FINAL_CIRCUIT_ARCHITECTURE_corrected_DRAFT.md").write_text(new_text, encoding="utf-8", newline="\n")
-    diff = list(difflib.unified_diff(old, out, "published (commit ff2ffb9)", "corrected draft", n=0, lineterm=""))
-    (HERE / "corrections.diff").write_text("\n".join(diff) + "\n", encoding="utf-8", newline="\n")
     changed = sum(1 for a, b in zip(old, lines) if a != b)
     added = sum(len(v) for v in inserts.values())
-    print(f"published file: {len(old)} lines; lines changed: {changed}; lines added: {added}; "
-          f"corrected draft: {len(out)} lines")
+    print(f"{PAGE}: first published {len(old)} lines; lines changed: {changed}; lines added: {added}; "
+          f"corrected: {len(out)} lines")
     # every table row must keep its number of columns
     for i, (a, b) in enumerate(zip(old, lines), start=1):
         if a.startswith("|") and a.count("|") != b.count("|"):
             print(f"  WARNING line {i}: column separators {a.count('|')} -> {b.count('|')}")
+    if args == ["--check"]:
+        have = page.read_text(encoding="utf-8")
+        if have == new_text:
+            print("  identical: the report is its first published version with exactly these corrections")
+            return 0
+        other = list(difflib.unified_diff(new_text.split("\n"), have.split("\n"), "first published + corrections",
+                                          PAGE, n=0, lineterm=""))
+        print("  DIFFERENT: the report is not its first published version with exactly these corrections")
+        print("\n".join("    " + line[:200] for line in other[:12]))
+        return 1
+    page.write_text(new_text, encoding="utf-8", newline="\n")
+    diff = list(difflib.unified_diff(old, out, f"{PAGE}  first published (commit {BASE})",
+                                     f"{PAGE}  corrected (5 December 2026)", n=0, lineterm=""))
+    (HERE / "corrections.diff").write_text("\n".join(diff) + "\n", encoding="utf-8", newline="\n")
+    print(f"wrote {page} and {HERE / 'corrections.diff'}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -1,1 +1,4 @@
 [e2.pulse s1 start=flat] lanes in 2, out 8, size 273,236, 1500 updates, start worked out once
+    upd   100/1500 loss=2.0508 words_right_pct=0.39 avg=0.0 grad med 0.0219 max 0.0979 clipped 0.0% | 188s
+    upd   200/1500 loss=1.8388 words_right_pct=0.39 avg=0.39 grad med 0.0968 max 0.4627 clipped 0.0% | 408s
+    upd   300/1500 loss=1.7342 words_right_pct=0.39 avg=0.39 grad med 0.1915 max 0.7504 clipped 0.0% | 643s

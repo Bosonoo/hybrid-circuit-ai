@@ -1,2 +1,6 @@
 [e2.binary s1 start=flat] lanes in 5, out 8, size 276,410, 1500 updates, start worked out once
     upd   100/1500 loss=1.7063 words_right_pct=1.17 avg=0.39 grad med 0.0309 max 0.1333 clipped 0.0% | 128s
+    upd   200/1500 loss=1.1295 words_right_pct=18.36 avg=3.52 grad med 0.121 max 0.2991 clipped 0.0% | 264s
+    upd   300/1500 loss=1.0060 words_right_pct=28.12 avg=32.81 grad med 0.1573 max 0.3319 clipped 0.0% | 408s
+    upd   400/1500 loss=0.8690 words_right_pct=30.47 avg=32.81 grad med 0.1956 max 0.4022 clipped 0.0% | 546s
+    upd   500/1500 loss=0.7436 words_right_pct=23.05 avg=31.25 grad med 0.2492 max 0.7083 clipped 0.0% | 674s

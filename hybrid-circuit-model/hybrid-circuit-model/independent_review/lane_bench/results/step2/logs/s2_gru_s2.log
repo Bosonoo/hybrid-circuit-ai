@@ -13,3 +13,14 @@
     upd  1200/4000 loss=0.0011 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 547s
     upd  1300/4000 loss=0.0008 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 585s
     upd  1400/4000 loss=0.0006 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 631s
+    upd  1500/4000 loss=0.0005 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 676s
+    upd  1600/4000 loss=0.0005 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 723s
+    upd  1700/4000 loss=0.0004 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 775s
+    upd  1800/4000 loss=0.0003 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 815s
+    upd  1900/4000 loss=0.0003 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 867s
+    upd  2000/4000 loss=0.0002 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 917s
+    upd  2100/4000 loss=0.0002 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 956s
+    upd  2200/4000 loss=0.0002 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 1006s
+    upd  2300/4000 loss=0.0002 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 1057s
+    upd  2400/4000 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 1099s
+    upd  2500/4000 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'gap0_words_right_pct': 100.0} | 1141s

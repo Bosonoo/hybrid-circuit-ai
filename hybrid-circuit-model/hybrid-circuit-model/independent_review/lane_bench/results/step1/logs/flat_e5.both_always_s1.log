@@ -1,1 +1,3 @@
 [e5.both_always s1 start=flat] lanes in 10, out 8, size 281,700, 1500 updates, start worked out once
+    upd   100/1500 loss=1.1422 port_off_words_right_pct=0.0 avg=0.0 grad med 0.0367 max 0.1816 clipped 0.0% | 197s
+    upd   200/1500 loss=0.5907 port_off_words_right_pct=0.0 avg=0.0 grad med 0.0935 max 0.2406 clipped 0.0% | 412s

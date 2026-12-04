@@ -1,3 +1,4 @@
 [step2 A s3] lanes in 9, out 8, size 280,642, 4000 updates, practice silences: none on 815, mean 59.7 beats, longest 249
   before practice: {"the_64": {"capacitor_s": {"min": 0.0031, "median": 0.1007, "max": 1.4794}, "total_conductance": {"p10": 3.0454, "median": 3.2239, "p90": 3.333}, "time_constant_s": {"p10": 0.0027, "median": 0.0312, "p90": 0.2732, "max": 0.4576}}, "the_192": {"capacitor_s": {"min": 0.003, "median": 0.0878, "max": 1.7006}, "total_conductance": {"p10": 3.0437, "median": 3.2053, "p90": 3.3699}, "time_constant_s": {"p10": 0.0018, "median": 0.0281, "p90": 0.3162, "max": 0.562}}}
     upd   100/4000 loss=2.0787 words_right_pct=0.0 avg=0.0 grad med 0.0192 max 0.0434 clipped 0.0% | 573s
+    upd   200/4000 loss=1.8814 words_right_pct=1.17 avg=0.0 grad med 0.027 max 0.1315 clipped 0.0% | 1149s

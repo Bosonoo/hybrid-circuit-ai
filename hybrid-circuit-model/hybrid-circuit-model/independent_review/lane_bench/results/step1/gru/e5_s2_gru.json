@@ -235,6 +235,237 @@
      "pooled_symbols_right_pct_unseen_words": 89.66
     }
    }
+  },
+  "port_dropout/gru": {
+   "network": "gru",
+   "size": 207880,
+   "lanes_in": 10,
+   "lanes_out": 8,
+   "seconds": 398.6,
+   "updates": 1500,
+   "curve": [
+    {
+     "update": 100,
+     "loss": 1.7299,
+     "port_off_words_right_pct": 1.56,
+     "port_off_symbols_right_pct": 27.34,
+     "both_on_words_right_pct": 2.73,
+     "both_on_symbols_right_pct": 44.27,
+     "general_off_words_right_pct": 0.39,
+     "general_off_symbols_right_pct": 25.78
+    },
+    {
+     "update": 200,
+     "loss": 1.0756,
+     "port_off_words_right_pct": 6.25,
+     "port_off_symbols_right_pct": 40.1,
+     "both_on_words_right_pct": 24.61,
+     "both_on_symbols_right_pct": 69.01,
+     "general_off_words_right_pct": 3.52,
+     "general_off_symbols_right_pct": 40.49
+    },
+    {
+     "update": 300,
+     "loss": 0.6879,
+     "port_off_words_right_pct": 25.39,
+     "port_off_symbols_right_pct": 64.19,
+     "both_on_words_right_pct": 61.33,
+     "both_on_symbols_right_pct": 86.07,
+     "general_off_words_right_pct": 0.78,
+     "general_off_symbols_right_pct": 43.36
+    },
+    {
+     "update": 400,
+     "loss": 0.4236,
+     "port_off_words_right_pct": 42.19,
+     "port_off_symbols_right_pct": 79.95,
+     "both_on_words_right_pct": 90.23,
+     "both_on_symbols_right_pct": 96.74,
+     "general_off_words_right_pct": 6.25,
+     "general_off_symbols_right_pct": 45.31
+    },
+    {
+     "update": 500,
+     "loss": 0.2878,
+     "port_off_words_right_pct": 67.97,
+     "port_off_symbols_right_pct": 88.28,
+     "both_on_words_right_pct": 86.33,
+     "both_on_symbols_right_pct": 95.44,
+     "general_off_words_right_pct": 2.34,
+     "general_off_symbols_right_pct": 42.58
+    },
+    {
+     "update": 600,
+     "loss": 0.1833,
+     "port_off_words_right_pct": 89.45,
+     "port_off_symbols_right_pct": 96.35,
+     "both_on_words_right_pct": 96.88,
+     "both_on_symbols_right_pct": 98.96,
+     "general_off_words_right_pct": 1.95,
+     "general_off_symbols_right_pct": 38.15
+    },
+    {
+     "update": 700,
+     "loss": 0.1242,
+     "port_off_words_right_pct": 86.72,
+     "port_off_symbols_right_pct": 95.18,
+     "both_on_words_right_pct": 98.83,
+     "both_on_symbols_right_pct": 99.61,
+     "general_off_words_right_pct": 0.78,
+     "general_off_symbols_right_pct": 39.32
+    },
+    {
+     "update": 800,
+     "loss": 0.0756,
+     "port_off_words_right_pct": 85.16,
+     "port_off_symbols_right_pct": 95.05,
+     "both_on_words_right_pct": 98.05,
+     "both_on_symbols_right_pct": 99.35,
+     "general_off_words_right_pct": 0.39,
+     "general_off_symbols_right_pct": 27.34
+    },
+    {
+     "update": 900,
+     "loss": 0.0683,
+     "port_off_words_right_pct": 89.45,
+     "port_off_symbols_right_pct": 96.48,
+     "both_on_words_right_pct": 100.0,
+     "both_on_symbols_right_pct": 100.0,
+     "general_off_words_right_pct": 2.34,
+     "general_off_symbols_right_pct": 41.41
+    },
+    {
+     "update": 1000,
+     "loss": 0.0575,
+     "port_off_words_right_pct": 92.97,
+     "port_off_symbols_right_pct": 97.66,
+     "both_on_words_right_pct": 95.7,
+     "both_on_symbols_right_pct": 98.57,
+     "general_off_words_right_pct": 0.39,
+     "general_off_symbols_right_pct": 32.55
+    },
+    {
+     "update": 1100,
+     "loss": 0.046,
+     "port_off_words_right_pct": 96.09,
+     "port_off_symbols_right_pct": 98.7,
+     "both_on_words_right_pct": 100.0,
+     "both_on_symbols_right_pct": 100.0,
+     "general_off_words_right_pct": 0.39,
+     "general_off_symbols_right_pct": 32.03
+    },
+    {
+     "update": 1200,
+     "loss": 0.0325,
+     "port_off_words_right_pct": 96.88,
+     "port_off_symbols_right_pct": 98.96,
+     "both_on_words_right_pct": 98.05,
+     "both_on_symbols_right_pct": 99.35,
+     "general_off_words_right_pct": 0.39,
+     "general_off_symbols_right_pct": 34.51
+    },
+    {
+     "update": 1300,
+     "loss": 0.0249,
+     "port_off_words_right_pct": 94.53,
+     "port_off_symbols_right_pct": 98.18,
+     "both_on_words_right_pct": 100.0,
+     "both_on_symbols_right_pct": 100.0,
+     "general_off_words_right_pct": 0.39,
+     "general_off_symbols_right_pct": 31.25
+    },
+    {
+     "update": 1400,
+     "loss": 0.0081,
+     "port_off_words_right_pct": 100.0,
+     "port_off_symbols_right_pct": 100.0,
+     "both_on_words_right_pct": 100.0,
+     "both_on_symbols_right_pct": 100.0,
+     "general_off_words_right_pct": 0.39,
+     "general_off_symbols_right_pct": 31.25
+    },
+    {
+     "update": 1500,
+     "loss": 0.0014,
+     "port_off_words_right_pct": 100.0,
+     "port_off_symbols_right_pct": 100.0,
+     "both_on_words_right_pct": 100.0,
+     "both_on_symbols_right_pct": 100.0,
+     "general_off_words_right_pct": 0.39,
+     "general_off_symbols_right_pct": 31.25
+    }
+   ],
+   "final": {
+    "port_off": {
+     "1": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "2": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "3": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "4": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "pooled_symbols_right_pct_unseen_words": 100.0
+    },
+    "both_on": {
+     "1": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "2": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "3": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "4": {
+      "words_right_pct": 100.0,
+      "symbols_right_pct": 100.0,
+      "n": 512
+     },
+     "pooled_symbols_right_pct_unseen_words": 100.0
+    },
+    "general_off": {
+     "1": {
+      "words_right_pct": 39.06,
+      "symbols_right_pct": 39.06,
+      "n": 512
+     },
+     "2": {
+      "words_right_pct": 0.0,
+      "symbols_right_pct": 23.54,
+      "n": 512
+     },
+     "3": {
+      "words_right_pct": 0.39,
+      "symbols_right_pct": 30.14,
+      "n": 512
+     },
+     "4": {
+      "words_right_pct": 0.0,
+      "symbols_right_pct": 25.68,
+      "n": 512
+     },
+     "pooled_symbols_right_pct_unseen_words": 26.45
+    }
+   }
   }
  }
 }

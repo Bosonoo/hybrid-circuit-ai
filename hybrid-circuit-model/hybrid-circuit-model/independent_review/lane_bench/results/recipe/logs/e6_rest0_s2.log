@@ -1,0 +1,33 @@
+[e6 rest0 s2] lanes in 128, out 2, size 397,076, 3000 updates, {'decay_start': 0.8, 'floor': 0.1, 'lr_mult': '1,1,1', 'beta1': 0.9, 'beta2': 0.999, 'eps': 1e-08, 'amsgrad': False, 'clip': 1.0, 'rel_clip': 0.0, 'substeps': 'mix', 'rest_every': 0, 'avg': 0.99, 'batch': 128}
+    upd   100/3000 loss=0.1420 on_target_pct=63.28 avg=41.8 grad med 0.0651 max 0.236 clipped 0.0% | 40s
+    upd   200/3000 loss=0.0569 on_target_pct=69.14 avg=75.0 grad med 0.0073 max 0.059 clipped 0.0% | 80s
+    upd   300/3000 loss=0.0378 on_target_pct=74.22 avg=74.22 grad med 0.0057 max 0.0182 clipped 0.0% | 122s
+    upd   400/3000 loss=0.0302 on_target_pct=71.48 avg=72.27 grad med 0.0047 max 0.02 clipped 0.0% | 165s
+    upd   500/3000 loss=0.0274 on_target_pct=70.7 avg=71.88 grad med 0.0045 max 0.0369 clipped 0.0% | 207s
+    upd   600/3000 loss=0.0246 on_target_pct=73.05 avg=73.05 grad med 0.0036 max 0.0231 clipped 0.0% | 246s
+    upd   700/3000 loss=0.0242 on_target_pct=73.83 avg=73.05 grad med 0.003 max 0.016 clipped 0.0% | 291s
+    upd   800/3000 loss=0.0215 on_target_pct=75.39 avg=73.44 grad med 0.003 max 0.013 clipped 0.0% | 334s
+    upd   900/3000 loss=0.0219 on_target_pct=75.0 avg=75.0 grad med 0.0025 max 0.0197 clipped 0.0% | 385s
+    upd  1000/3000 loss=0.0204 on_target_pct=75.39 avg=76.17 grad med 0.0027 max 0.0227 clipped 0.0% | 442s
+    upd  1100/3000 loss=0.0202 on_target_pct=75.39 avg=75.39 grad med 0.0022 max 0.038 clipped 0.0% | 499s
+    upd  1200/3000 loss=0.0186 on_target_pct=77.34 avg=76.17 grad med 0.0018 max 0.0067 clipped 0.0% | 556s
+    upd  1300/3000 loss=0.0185 on_target_pct=79.69 avg=77.73 grad med 0.0017 max 0.025 clipped 0.0% | 615s
+    upd  1400/3000 loss=0.0191 on_target_pct=75.0 avg=78.52 grad med 0.0016 max 0.0364 clipped 0.0% | 669s
+    upd  1500/3000 loss=0.0195 on_target_pct=77.34 avg=79.69 grad med 0.0017 max 0.0473 clipped 0.0% | 725s
+    upd  1600/3000 loss=0.0202 on_target_pct=59.38 avg=80.86 grad med 0.0018 max 0.1104 clipped 0.0% | 782s
+    upd  1700/3000 loss=0.0175 on_target_pct=82.81 avg=80.86 grad med 0.0019 max 0.0379 clipped 0.0% | 836s
+    upd  1800/3000 loss=0.0179 on_target_pct=84.38 avg=82.42 grad med 0.0012 max 0.01 clipped 0.0% | 890s
+    upd  1900/3000 loss=0.0168 on_target_pct=87.11 avg=85.16 grad med 0.0011 max 0.0039 clipped 0.0% | 947s
+    upd  2000/3000 loss=0.0180 on_target_pct=85.94 avg=86.33 grad med 0.0014 max 0.0223 clipped 0.0% | 999s
+    upd  2100/3000 loss=0.0171 on_target_pct=85.94 avg=86.33 grad med 0.0011 max 0.0267 clipped 0.0% | 1055s
+    upd  2200/3000 loss=0.0167 on_target_pct=86.33 avg=86.33 grad med 0.0012 max 0.0169 clipped 0.0% | 1110s
+    upd  2300/3000 loss=0.0173 on_target_pct=86.33 avg=86.72 grad med 0.0008 max 0.0102 clipped 0.0% | 1163s
+    upd  2400/3000 loss=0.0171 on_target_pct=83.59 avg=86.72 grad med 0.0016 max 0.0485 clipped 0.0% | 1220s
+    upd  2500/3000 loss=0.0157 on_target_pct=82.81 avg=84.77 grad med 0.001 max 0.0064 clipped 0.0% | 1271s
+    upd  2600/3000 loss=0.0162 on_target_pct=83.2 avg=83.59 grad med 0.0012 max 0.0114 clipped 0.0% | 1327s
+    upd  2700/3000 loss=0.0169 on_target_pct=82.81 avg=83.2 grad med 0.0008 max 0.0108 clipped 0.0% | 1385s
+    upd  2800/3000 loss=0.0162 on_target_pct=83.2 avg=83.2 grad med 0.0006 max 0.0068 clipped 0.0% | 1441s
+    upd  2900/3000 loss=0.0155 on_target_pct=82.81 avg=82.81 grad med 0.0007 max 0.0177 clipped 0.0% | 1495s
+    upd  3000/3000 loss=0.0159 on_target_pct=82.81 avg=82.81 grad med 0.0006 max 0.0067 clipped 0.0% | 1538s
+  => [e6 rest0 s2] 1538s final: {"unseen_cells": {"mean_end_distance_cells": 0.439, "on_target_pct": 79.98, "n": 1024, "floor_not_moving_pct": 2.64, "hand_written_controller_pct": 100.0, "examples": [{"start": [2.7, 0.67], "goal": [2.29, 5.83], "path": [[2.65, 2.6], [2.64, 4.51], [2.56, 5.91], [2.44, 5.89], [2.44, 5.9], [2.45, 5.88], [2.44, 5.92], [2.46, 5.84], [2.42, 5.98], [2.5, 5.68], [2.37, 6.08], [2.53, 5.53]]}, {"start": [5.38, 5.15], "goal": [7.0, 5.11], "path": [[6.69, 5.23], [7.0, 5.21], [7.0, 5.29], [7.0, 5.35], [7.0, 5.39], [7.0, 5.42], [7.0, 5.44], [7.0, 5.46], [7.0, 5.47], [7.0, 5.48], [7.0, 5.49], [7.0, 5.5]]}, {"start": [1.44, 0.04], "goal": [5.26, 4.8], "path": [[3.34, 1.96], [5.09, 3.82], [5.39, 5.0], [5.4
+exit=0

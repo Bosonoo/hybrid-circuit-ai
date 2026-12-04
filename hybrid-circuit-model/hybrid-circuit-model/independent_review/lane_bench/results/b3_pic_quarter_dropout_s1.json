@@ -1,0 +1,181 @@
+{
+ "job": "b3_pic_quarter_dropout",
+ "seed": 1,
+ "updates": 1500,
+ "lanes_in": 136,
+ "dedicated_lanes": 128,
+ "general_lanes": 8,
+ "curve": [
+  {
+   "update": 100,
+   "loss": 0.2239,
+   "port_off_on_target_pct": 21.48,
+   "port_off_end_distance": 1.528,
+   "both_on_on_target_pct": 39.84
+  },
+  {
+   "update": 200,
+   "loss": 0.1127,
+   "port_off_on_target_pct": 11.91,
+   "port_off_end_distance": 1.63,
+   "both_on_on_target_pct": 59.18
+  },
+  {
+   "update": 300,
+   "loss": 0.1017,
+   "port_off_on_target_pct": 16.6,
+   "port_off_end_distance": 1.655,
+   "both_on_on_target_pct": 60.55
+  },
+  {
+   "update": 400,
+   "loss": 0.0885,
+   "port_off_on_target_pct": 18.16,
+   "port_off_end_distance": 1.442,
+   "both_on_on_target_pct": 67.58
+  },
+  {
+   "update": 500,
+   "loss": 0.081,
+   "port_off_on_target_pct": 31.25,
+   "port_off_end_distance": 1.21,
+   "both_on_on_target_pct": 59.18
+  },
+  {
+   "update": 600,
+   "loss": 0.0726,
+   "port_off_on_target_pct": 28.91,
+   "port_off_end_distance": 1.1,
+   "both_on_on_target_pct": 54.69
+  },
+  {
+   "update": 700,
+   "loss": 0.0651,
+   "port_off_on_target_pct": 31.05,
+   "port_off_end_distance": 1.015,
+   "both_on_on_target_pct": 62.3
+  },
+  {
+   "update": 800,
+   "loss": 0.06,
+   "port_off_on_target_pct": 32.23,
+   "port_off_end_distance": 0.974,
+   "both_on_on_target_pct": 64.84
+  },
+  {
+   "update": 900,
+   "loss": 0.056,
+   "port_off_on_target_pct": 28.12,
+   "port_off_end_distance": 0.978,
+   "both_on_on_target_pct": 68.55
+  },
+  {
+   "update": 1000,
+   "loss": 0.0532,
+   "port_off_on_target_pct": 26.37,
+   "port_off_end_distance": 1.03,
+   "both_on_on_target_pct": 71.88
+  },
+  {
+   "update": 1100,
+   "loss": 0.0483,
+   "port_off_on_target_pct": 29.49,
+   "port_off_end_distance": 1.004,
+   "both_on_on_target_pct": 69.92
+  },
+  {
+   "update": 1200,
+   "loss": 0.0485,
+   "port_off_on_target_pct": 34.38,
+   "port_off_end_distance": 0.979,
+   "both_on_on_target_pct": 71.48
+  },
+  {
+   "update": 1300,
+   "loss": 0.0444,
+   "port_off_on_target_pct": 29.88,
+   "port_off_end_distance": 1.018,
+   "both_on_on_target_pct": 71.48
+  },
+  {
+   "update": 1400,
+   "loss": 0.0427,
+   "port_off_on_target_pct": 36.52,
+   "port_off_end_distance": 0.941,
+   "both_on_on_target_pct": 70.7
+  },
+  {
+   "update": 1500,
+   "loss": 0.0422,
+   "port_off_on_target_pct": 34.38,
+   "port_off_end_distance": 0.935,
+   "both_on_on_target_pct": 70.12
+  }
+ ],
+ "seconds": 662.3,
+ "score_name": "on_target_pct",
+ "before_cut_everything_on": {
+  "mean_end_distance_cells": 0.553,
+  "on_target_pct": 67.87,
+  "n": 1024,
+  "floor_not_moving_pct": 2.54,
+  "hand_written_controller_pct": 100.0
+ },
+ "dedicated_lanes_switched_off": {
+  "mean_end_distance_cells": 0.947,
+  "on_target_pct": 33.4,
+  "n": 1024,
+  "floor_not_moving_pct": 2.54,
+  "hand_written_controller_pct": 100.0
+ },
+ "dedicated_lanes_cut_out": {
+  "mean_end_distance_cells": 1.013,
+  "on_target_pct": 30.37,
+  "n": 1024,
+  "floor_not_moving_pct": 2.54,
+  "hand_written_controller_pct": 100.0
+ },
+ "links_before_cut": 404560,
+ "links_deleted": 132096,
+ "links_kept": 272464,
+ "after_top_up": {
+  "mean_end_distance_cells": 0.957,
+  "on_target_pct": 32.03,
+  "n": 1024,
+  "floor_not_moving_pct": 2.54,
+  "hand_written_controller_pct": 100.0
+ },
+ "top_up": {
+  "updates": 150,
+  "seconds": 45.8,
+  "curve": [
+   {
+    "update": 50,
+    "loss": 0.0685,
+    "port_off_on_target_pct": 31.05,
+    "port_off_end_distance": 1.0,
+    "both_on_on_target_pct": 31.05
+   },
+   {
+    "update": 100,
+    "loss": 0.0633,
+    "port_off_on_target_pct": 30.47,
+    "port_off_end_distance": 0.985,
+    "both_on_on_target_pct": 30.47
+   },
+   {
+    "update": 150,
+    "loss": 0.0636,
+    "port_off_on_target_pct": 33.79,
+    "port_off_end_distance": 0.948,
+    "both_on_on_target_pct": 33.79
+   }
+  ],
+  "mean_conductance_of_kept_links": 0.009495092269079885,
+  "mean_change_of_kept_links": 0.000441744789807685,
+  "kept_links_changed_by_more_than_0p01_pct": 0.385,
+  "match_before_after": 0.99917
+ },
+ "kept_after_cut_pct_of_score": 44.7,
+ "after_top_up_minus_before_points": -35.84
+}

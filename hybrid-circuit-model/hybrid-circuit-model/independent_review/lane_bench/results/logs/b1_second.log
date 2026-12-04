@@ -1,0 +1,19 @@
+[b1_second s1] device cpu
+  loaded: same symbols True, largest voltage difference 0
+    upd   800/1500 loss=0.7133 {'words_right_pct': 0.78, 'symbols_right_pct': 41.41} | 13s
+    upd   850/1500 loss=0.6723 {'words_right_pct': 1.56, 'symbols_right_pct': 50.29} | 26s
+    upd   900/1500 loss=0.6477 {'words_right_pct': 4.3, 'symbols_right_pct': 47.85} | 39s
+    upd   950/1500 loss=0.6952 {'words_right_pct': 4.69, 'symbols_right_pct': 60.16} | 52s
+    upd  1000/1500 loss=0.6107 {'words_right_pct': 5.08, 'symbols_right_pct': 50.68} | 65s
+    upd  1050/1500 loss=0.6132 {'words_right_pct': 16.8, 'symbols_right_pct': 66.11} | 77s
+    upd  1100/1500 loss=0.5640 {'words_right_pct': 6.25, 'symbols_right_pct': 59.77} | 91s
+    upd  1150/1500 loss=0.5207 {'words_right_pct': 12.89, 'symbols_right_pct': 69.92} | 103s
+    upd  1200/1500 loss=0.4853 {'words_right_pct': 7.03, 'symbols_right_pct': 62.99} | 116s
+    upd  1250/1500 loss=0.5520 {'words_right_pct': 12.5, 'symbols_right_pct': 64.45} | 129s
+    upd  1300/1500 loss=0.6755 {'words_right_pct': 28.12, 'symbols_right_pct': 75.49} | 143s
+    upd  1350/1500 loss=0.4811 {'words_right_pct': 36.33, 'symbols_right_pct': 81.35} | 156s
+    upd  1400/1500 loss=0.4271 {'words_right_pct': 30.86, 'symbols_right_pct': 79.0} | 170s
+    upd  1450/1500 loss=0.4174 {'words_right_pct': 35.16, 'symbols_right_pct': 81.15} | 183s
+    upd  1500/1500 loss=0.4053 {'words_right_pct': 37.5, 'symbols_right_pct': 82.13} | 197s
+  => [b1_second s1] {"job": "b1_second", "seed": 1, "updates": 1500, "loaded_circuit_types_the_same_symbols": true, "largest_output_voltage_difference": 0.0, "test_symbols_compared": 4096, "seconds": 197.2, "final": {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "3": {"words_right_pct": 80.27, "symbols_right_pct": 93.42, "n": 512}, "4": {"words_right_pct": 37.89, "symbols_right_pct": 82.37, "n": 512}, "5": {"words_right_pct": 39.65, "symbols_right_pct": 84.84, "n": 512}, "6": {"words_right_pct": 5.27, "symbols_right_pct": 69.66, "n": 512}, "8": {"words_right_pct": 0.0, "symbols_right_pct": 21.58, "n": 512}, "10": {"words_right_pct": 0.0, "symbols_right_pct": 17.38, "n": 512}, "pooled_symbols_right_pct_unseen_words": 86.06, "at_8_steps_per_beat": {"words_right_pct": 40.43, "symbols_right_pct": 82.76, "n": 512}}}}
+exit=0

@@ -1,0 +1,22 @@
+[b3_text4_control s1] device cpu
+[b3 text4 control s1] lanes in 13, dedicated lanes 8, links 284,874
+    upd   100/1500 loss=1.1264 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 8.59} | 56s
+    upd   200/1500 loss=0.6596 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 3.91} | 109s
+    upd   300/1500 loss=0.5800 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 10.74} | 163s
+    upd   400/1500 loss=0.5041 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 22.07} | 217s
+    upd   500/1500 loss=0.4361 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 25.0} | 270s
+    upd   600/1500 loss=0.3706 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 28.12} | 323s
+    upd   700/1500 loss=0.3177 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 47.66} | 375s
+    upd   800/1500 loss=0.2914 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 70.12} | 427s
+    upd   900/1500 loss=0.2485 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 70.7} | 480s
+    upd  1000/1500 loss=0.2184 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 62.89} | 531s
+    upd  1100/1500 loss=0.1791 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 83.98} | 580s
+    upd  1200/1500 loss=0.1434 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 85.74} | 625s
+    upd  1300/1500 loss=0.1439 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 69.53} | 669s
+    upd  1400/1500 loss=0.1003 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 56.45} | 717s
+    upd  1500/1500 loss=0.0689 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 84.38} | 764s
+    upd    50/150 loss=5.7548 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 0.0} | 24s
+    upd   100/150 loss=4.4268 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 0.0} | 51s
+    upd   150/150 loss=2.0525 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 0.0} | 80s
+  => [b3_text4_control s1] {"job": "b3_text4_control", "seed": 1, "updates": 1500, "lanes_in": 13, "dedicated_lanes": 8, "general_lanes": 4, "seconds": 763.9, "score_name": "words_right_pct", "before_cut_everything_on": {"words_right_pct": 84.38, "symbols_right_pct": 94.79, "n": 512}, "dedicated_lanes_switched_off": {"words_right_pct": 0.0, "symbols_right_pct": 15.56, "n": 512}, "dedicated_lanes_cut_out": {"words_right_pct": 0.0, "symbols_right_pct": 12.24, "n": 512}, "links_before_cut": 284320, "links_deleted": 8448, "links_kept": 275872, "after_top_up": {"words_right_pct": 0.0, "symbols_right_pct": 18.55, "n": 512}, "kept_after_cut_pct_of_score": 0.0, "after_top_up_minus_before_points": -84.38}
+exit=0

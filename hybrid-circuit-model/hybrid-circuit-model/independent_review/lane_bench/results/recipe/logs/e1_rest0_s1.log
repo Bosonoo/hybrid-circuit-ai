@@ -1,0 +1,43 @@
+[e1 rest0 s1] lanes in 17, out 16, size 298,626, 4000 updates, {'decay_start': 0.8, 'floor': 0.1, 'lr_mult': '1,1,1', 'beta1': 0.9, 'beta2': 0.999, 'eps': 1e-08, 'amsgrad': False, 'clip': 1.0, 'rel_clip': 0.0, 'substeps': 'mix', 'rest_every': 0, 'avg': 0.99, 'batch': 128}
+    upd   100/4000 loss=2.5766 words_right_pct=0.0 avg=0.0 grad med 0.0221 max 0.1009 clipped 0.0% | 39s
+    upd   200/4000 loss=1.1000 words_right_pct=1.17 avg=1.56 grad med 0.1016 max 0.156 clipped 0.0% | 77s
+    upd   300/4000 loss=0.9503 words_right_pct=0.39 avg=15.62 grad med 0.1081 max 0.1832 clipped 0.0% | 116s
+    upd   400/4000 loss=0.8690 words_right_pct=0.0 avg=0.39 grad med 0.1283 max 0.2349 clipped 0.0% | 153s
+    upd   500/4000 loss=0.8051 words_right_pct=1.56 avg=0.0 grad med 0.1391 max 0.267 clipped 0.0% | 194s
+    upd   600/4000 loss=0.7306 words_right_pct=1.56 avg=0.78 grad med 0.1633 max 0.3636 clipped 0.0% | 231s
+    upd   700/4000 loss=0.6691 words_right_pct=2.34 avg=1.17 grad med 0.1691 max 0.3613 clipped 0.0% | 268s
+    upd   800/4000 loss=0.6264 words_right_pct=7.03 avg=2.34 grad med 0.1977 max 0.5494 clipped 0.0% | 307s
+    upd   900/4000 loss=0.5634 words_right_pct=15.62 avg=4.3 grad med 0.2174 max 0.5179 clipped 0.0% | 348s
+    upd  1000/4000 loss=0.4404 words_right_pct=40.23 avg=16.8 grad med 0.2388 max 0.6261 clipped 0.0% | 387s
+    upd  1100/4000 loss=0.3567 words_right_pct=58.98 avg=41.02 grad med 0.2888 max 0.7572 clipped 0.0% | 427s
+    upd  1200/4000 loss=0.2923 words_right_pct=69.92 avg=60.16 grad med 0.2993 max 0.7754 clipped 0.0% | 468s
+    upd  1300/4000 loss=0.2295 words_right_pct=65.62 avg=71.09 grad med 0.353 max 0.89 clipped 0.0% | 510s
+    upd  1400/4000 loss=0.1832 words_right_pct=77.73 avg=78.52 grad med 0.3469 max 1.0281 clipped 2.0% | 551s
+    upd  1500/4000 loss=0.1552 words_right_pct=81.25 avg=80.86 grad med 0.3392 max 1.0927 clipped 1.0% | 591s
+    upd  1600/4000 loss=0.1344 words_right_pct=86.72 avg=84.38 grad med 0.3397 max 1.2253 clipped 1.0% | 631s
+    upd  1700/4000 loss=0.1058 words_right_pct=87.89 avg=86.72 grad med 0.2784 max 1.3903 clipped 1.0% | 671s
+    upd  1800/4000 loss=0.0911 words_right_pct=88.67 avg=88.67 grad med 0.2343 max 0.9388 clipped 0.0% | 715s
+    upd  1900/4000 loss=0.0897 words_right_pct=91.41 avg=90.23 grad med 0.2424 max 0.9354 clipped 0.0% | 754s
+    upd  2000/4000 loss=0.0758 words_right_pct=89.45 avg=91.8 grad med 0.2068 max 0.6973 clipped 0.0% | 794s
+    upd  2100/4000 loss=0.0643 words_right_pct=92.58 avg=91.02 grad med 0.1777 max 0.4962 clipped 0.0% | 834s
+    upd  2200/4000 loss=0.0578 words_right_pct=93.36 avg=91.41 grad med 0.1464 max 0.3854 clipped 0.0% | 876s
+    upd  2300/4000 loss=0.0503 words_right_pct=91.8 avg=91.41 grad med 0.1361 max 0.3618 clipped 0.0% | 918s
+    upd  2400/4000 loss=0.0540 words_right_pct=92.19 avg=91.41 grad med 0.1396 max 0.3482 clipped 0.0% | 956s
+    upd  2500/4000 loss=0.0485 words_right_pct=91.41 avg=92.97 grad med 0.1607 max 0.4823 clipped 0.0% | 1000s
+    upd  2600/4000 loss=0.0470 words_right_pct=93.36 avg=92.19 grad med 0.1299 max 0.3806 clipped 0.0% | 1037s
+    upd  2700/4000 loss=0.0454 words_right_pct=94.92 avg=93.36 grad med 0.1406 max 0.5913 clipped 0.0% | 1073s
+    upd  2800/4000 loss=0.0475 words_right_pct=92.97 avg=93.36 grad med 0.1812 max 0.7956 clipped 0.0% | 1108s
+    upd  2900/4000 loss=0.0451 words_right_pct=92.97 avg=93.75 grad med 0.144 max 0.4628 clipped 0.0% | 1142s
+    upd  3000/4000 loss=0.0434 words_right_pct=93.36 avg=94.92 grad med 0.1453 max 0.8282 clipped 0.0% | 1178s
+    upd  3100/4000 loss=0.0464 words_right_pct=93.36 avg=94.53 grad med 0.1351 max 0.6139 clipped 0.0% | 1212s
+    upd  3200/4000 loss=0.0352 words_right_pct=94.53 avg=95.31 grad med 0.1784 max 0.8114 clipped 0.0% | 1248s
+    upd  3300/4000 loss=0.0360 words_right_pct=93.36 avg=95.31 grad med 0.1222 max 0.5476 clipped 0.0% | 1285s
+    upd  3400/4000 loss=0.0356 words_right_pct=96.09 avg=94.53 grad med 0.1199 max 0.4603 clipped 0.0% | 1319s
+    upd  3500/4000 loss=0.0309 words_right_pct=94.53 avg=95.7 grad med 0.0994 max 0.4364 clipped 0.0% | 1354s
+    upd  3600/4000 loss=0.0305 words_right_pct=96.88 avg=96.48 grad med 0.0983 max 0.3895 clipped 0.0% | 1388s
+    upd  3700/4000 loss=0.0279 words_right_pct=96.88 avg=96.48 grad med 0.0851 max 0.3192 clipped 0.0% | 1424s
+    upd  3800/4000 loss=0.0268 words_right_pct=96.48 avg=96.09 grad med 0.0814 max 0.3365 clipped 0.0% | 1458s
+    upd  3900/4000 loss=0.0241 words_right_pct=97.66 avg=97.27 grad med 0.0748 max 0.379 clipped 0.0% | 1493s
+    upd  4000/4000 loss=0.0263 words_right_pct=95.7 avg=96.48 grad med 0.0764 max 0.3837 clipped 0.0% | 1529s
+  => [e1 rest0 s1] 1529s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "3": {"words_right_pct": 94.73, "symbols_right_pct": 98.24, "n": 512}, "4": {"words_right_pct": 95.31, "symbols_right_pct": 98.83, "n": 512}, "5": {"words_right_pct": 96.68, "symbols_right_pct": 99.3, "n": 512}, "6": {"words_right_pct": 91.8, "symbols_right_pct": 98.47, "n": 512}, "8": {"words_right_pct": 0.0, "symbols_right_pct": 32.2, "n": 512}, "10": {"words_right_pct": 0.0, "symbols_right_pct": 26.43, "n": 512}, "pooled_symbols_right_pct_unseen_words": 98.97, "at_8_steps_per_beat": {"words_right_pct": 94.92, "symbols_right_pct": 98.73, "n
+exit=0

@@ -1,0 +1,70 @@
+Second set: "can I keep building on a model I have paid for?"
+Pass marks and my predictions, written 4 December 2026, 21:55 AEDT.
+At this time the first set (pass_marks.txt) had just been started on seed 1 and I had not
+seen any of its results. None of the code for this second set had been written.
+(Only change since: the time in the line above, which I first wrote as "about 22:10" by
+mistake; corrected at 21:58 from the computer's clock.)
+
+Same toy-size circuit as the first set (256 inner points, the project's own equations).
+All scores are on words or target positions never used in training.
+
+B1. In and out of the oven (stop, save, start again later)
+    Skill: copy-typing (16 symbols, words of 1 to 6), as in E1.
+    1. A trained circuit is saved to a file, the program closes, a new program loads the file.
+       PASS if the loaded circuit gives exactly the same answers on the same test words.
+    2. One sitting of 1,500 updates, against two sittings of 750 with a save, a closed
+       program and a load in between (the trainer's own notes saved too).
+       PASS if the two-sitting circuit ends within 3 points of the one-sitting circuit
+       (unseen 4-symbol words typed back right, in percent).
+    3. Same, but the trainer's notes are thrown away at the break. No pass mark.
+       My prediction: a dip right after the break, the same place by the end.
+
+B2. Add a new port and new inner points to a trained circuit
+    Start: the typing circuit from B1. Surgery: add a 128-lane picture port, two pointer
+    dials and 128 new inner points. Links from the new parts into the old parts start
+    switched off.
+    1. Straight after the surgery, nothing retrained: PASS if the typing score is within
+       2 points of the score before the surgery.
+    Then the new skill (move the pointer onto a target seen as raw pixels, as in E6) is
+    taught three ways, 1,000 updates each:
+    2. New skill only, everything free to change. No pass mark.
+       My prediction: the pointer skill is learned and the typing score falls by more than
+       20 points (new training overwrites old).
+    3. New skill with the old skill practised alongside in every update.
+       PASS if typing stays within 5 points of its before-surgery score AND the pointer
+       ends on target at least 80% of the time on unseen cells.
+    4. Old part frozen, only the new parts learn.
+       Check: typing must be exactly what it was straight after the surgery.
+       PASS if the pointer ends on target at least 80% of the time on unseen cells.
+    (If the first set shows that a fresh circuit cannot learn the pointer skill at all in
+    this budget, the pointer marks in 3 and 4 cannot be judged and I will say so.)
+
+B3. Prune the dedicated lanes once the general lane has learned (the owner's idea)
+    Pass marks as given in the owner's message:
+      a. cut the dedicated lanes out, no retraining: keeps at least 80% of its score;
+      b. after a short top-up (150 updates): back to within 5 points of the score before the cut;
+      c. control, trained with the dedicated lanes always on: should collapse when cut
+         (below 20% of its score). If the control does not collapse, the test is too easy
+         to tell anything.
+    Two things are measured separately: the dedicated lanes held silent ("switched off"),
+    and their links deleted from the circuit ("cut out"). Mark a is judged on "cut out".
+    Also reported: how many links are deleted, how many are kept, and how far the kept
+    links move during the top-up.
+
+    Text version: copy-typing with 8 symbols. Dedicated port = one lane per symbol.
+    General lane = the squeezed copy used in E5 (one lane, pulse length). Training has the
+    port switched off on half the episodes; the control never switches it off.
+    Rule fixed now: if E2 and E5 (seed 1) show that the one-lane pulse code cannot be
+    learned at all in 1,500 updates, the general copy for this test becomes 4 on/off lanes
+    instead, and I will say so.
+
+    Picture version: the pointer skill of E6. Dedicated port = 128 pixel lanes.
+    General lanes = a lower-detail copy of the same two pictures, at two strengths:
+      half detail (each picture 4 x 4, 32 lanes in all) and
+      quarter detail (each picture 2 x 2, 8 lanes in all).
+    My prediction: half detail passes a and b. Quarter detail fails a on exact hits (fine
+    position is not in an 8-lane copy) but keeps the coarse skill: it ends less than half
+    as far from the target as a pointer that never moves.
+
+One seed (seed 1) for this set unless time allows more; I will say which.
+Negative results are kept and reported.

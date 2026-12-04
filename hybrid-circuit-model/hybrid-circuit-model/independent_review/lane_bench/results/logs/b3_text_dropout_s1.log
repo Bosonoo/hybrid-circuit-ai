@@ -1,0 +1,22 @@
+[b3_text_dropout s1] device cpu
+[b3 text dropout s1] lanes in 10, dedicated lanes 8, links 281,700
+    upd   100/1500 loss=1.7912 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 3.52} | 40s
+    upd   200/1500 loss=1.3755 {'port_off_words_right_pct': 0.59, 'both_on_words_right_pct': 5.66} | 81s
+    upd   300/1500 loss=1.3168 {'port_off_words_right_pct': 1.56, 'both_on_words_right_pct': 21.68} | 121s
+    upd   400/1500 loss=1.2623 {'port_off_words_right_pct': 0.78, 'both_on_words_right_pct': 22.85} | 157s
+    upd   500/1500 loss=1.2193 {'port_off_words_right_pct': 0.78, 'both_on_words_right_pct': 20.31} | 197s
+    upd   600/1500 loss=1.1856 {'port_off_words_right_pct': 0.98, 'both_on_words_right_pct': 13.48} | 245s
+    upd   700/1500 loss=1.0879 {'port_off_words_right_pct': 0.39, 'both_on_words_right_pct': 20.31} | 298s
+    upd   800/1500 loss=1.0714 {'port_off_words_right_pct': 3.91, 'both_on_words_right_pct': 17.19} | 351s
+    upd   900/1500 loss=0.9445 {'port_off_words_right_pct': 5.66, 'both_on_words_right_pct': 32.62} | 403s
+    upd  1000/1500 loss=0.9207 {'port_off_words_right_pct': 2.54, 'both_on_words_right_pct': 19.53} | 457s
+    upd  1100/1500 loss=0.8806 {'port_off_words_right_pct': 4.69, 'both_on_words_right_pct': 19.53} | 508s
+    upd  1200/1500 loss=0.8496 {'port_off_words_right_pct': 9.18, 'both_on_words_right_pct': 21.68} | 559s
+    upd  1300/1500 loss=0.9096 {'port_off_words_right_pct': 7.23, 'both_on_words_right_pct': 35.16} | 612s
+    upd  1400/1500 loss=0.9384 {'port_off_words_right_pct': 2.54, 'both_on_words_right_pct': 27.73} | 663s
+    upd  1500/1500 loss=0.8497 {'port_off_words_right_pct': 5.47, 'both_on_words_right_pct': 20.7} | 715s
+    upd    50/150 loss=1.3056 {'port_off_words_right_pct': 6.05, 'both_on_words_right_pct': 6.05} | 25s
+    upd   100/150 loss=1.2818 {'port_off_words_right_pct': 9.57, 'both_on_words_right_pct': 9.57} | 50s
+    upd   150/150 loss=1.2627 {'port_off_words_right_pct': 12.3, 'both_on_words_right_pct': 12.3} | 74s
+  => [b3_text_dropout s1] {"job": "b3_text_dropout", "seed": 1, "updates": 1500, "lanes_in": 10, "dedicated_lanes": 8, "general_lanes": 1, "seconds": 714.5, "score_name": "words_right_pct", "before_cut_everything_on": {"words_right_pct": 20.7, "symbols_right_pct": 66.41, "n": 512}, "dedicated_lanes_switched_off": {"words_right_pct": 5.47, "symbols_right_pct": 51.04, "n": 512}, "dedicated_lanes_cut_out": {"words_right_pct": 0.98, "symbols_right_pct": 25.0, "n": 512}, "links_before_cut": 281152, "links_deleted": 8448, "links_kept": 272704, "after_top_up": {"words_right_pct": 12.3, "symbols_right_pct": 55.47, "n": 512}, "kept_after_cut_pct_of_score": 4.7, "after_top_up_minus_before_points": -8.4}
+exit=0

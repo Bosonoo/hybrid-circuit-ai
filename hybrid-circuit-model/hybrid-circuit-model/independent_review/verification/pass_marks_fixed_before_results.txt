@@ -1,0 +1,49 @@
+Pass marks for the champion re-run and its memory tests
+Written 4 December 2026, 20:47 to 20:52 AEDT, while the re-run was at update ~1,200 of 4,326
+(first pass not yet finished). No result of the re-run or of any test on it existed when this
+was written.
+
+1. Does the score reproduce?
+   The original run reported 1.2026 bits per character (4 steps per character).
+   PASS if the re-run lands within 0.02 of that (1.1826 to 1.2226).
+   (0.02 is a little more than the project's own run-to-run wobble of 0.015.)
+
+2. Fact recall (same test as on the three other saved models; guessing scores 20%)
+   "One day, Tom had a red car. <about 150 characters of other text> Tom's car was ..."
+   PASS if the right colour is picked at least 60% of the time after ~150 characters.
+   Run two ways: from a cold start (as for the other models), and after the model has
+   already been reading other stories for 3,000 characters (one minute of circuit time).
+   Either way counts.
+
+3. Memory while it keeps reading (distance test)
+   Two copies read different stories, then the same text.
+   PASS if, 201 to 500 characters later (4 to 10 seconds of circuit time, far less than
+   the claimed 65 seconds), the copy that read the wrong story is still worse by at least
+   0.01 bits per character, and that is at least 3 standard errors above zero.
+   Run two ways: with 300 and with 3,000 characters of different stories. Either counts.
+
+4. Memory across silence (hold test) - the direct test of "holds for 65 s to 5.2 minutes"
+   Read the right story or a wrong one, then nothing for 60 seconds, then the same next
+   100 characters. Run two ways: 300 and 3,000 characters read before the silence.
+   Either counts.
+   a. "The capacitors hold": PASS if at least 30% of the difference between the two
+      stories is still in the memory part's voltages after 60 seconds of silence.
+      (A median hold time of 65 s, as claimed, predicts roughly 40%.)
+   b. "The model uses what is held": PASS if, after 60 seconds of silence, having read the
+      right story still improves the next 50 characters by at least 0.02 bits per
+      character over having read a wrong story, at least 3 standard errors above zero.
+      (With no silence at all the same gain is expected to be around 0.5.)
+
+5. Is the memory part doing a job? (transplant and freeze tests)
+   PASS if either of these costs at least 0.01 bits per character, at least 3 standard
+   errors above zero:
+   a. swapping the memory part's voltages with those from an unrelated story (after 300
+      or after 3,000 characters), measured over the next 50 characters;
+   b. holding the memory part's voltages fixed at their average while the model reads.
+
+The "5.2 minutes of memory" claim counts as confirmed only if 4a and 4b both pass.
+4a alone means: the capacitors leak slowly, but the model does not use what they hold.
+
+Note on the text itself: the stories in this file are about 800 characters long (16 seconds
+of circuit time) and unrelated to each other, so nothing in the training text could reward
+remembering for a minute. That is a limit of the benchmark, not of my tests.

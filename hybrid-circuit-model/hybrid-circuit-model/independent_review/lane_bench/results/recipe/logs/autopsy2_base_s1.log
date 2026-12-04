@@ -1,0 +1,141 @@
+    upd   100/4000 loss=2.5772 words_right_pct=0.0 avg=0.0 grad med 0.0221 max 0.0987 clipped 0.0% | 41s
+    upd   200/4000 loss=1.1038 words_right_pct=0.39 avg=1.56 grad med 0.1021 max 0.159 clipped 0.0% | 84s
+    upd   300/4000 loss=0.9634 words_right_pct=0.0 avg=18.36 grad med 0.1158 max 0.18 clipped 0.0% | 125s
+    upd   400/4000 loss=0.8999 words_right_pct=0.78 avg=0.78 grad med 0.134 max 0.2575 clipped 0.0% | 167s
+    upd   500/4000 loss=0.8500 words_right_pct=1.56 avg=1.17 grad med 0.1621 max 0.2784 clipped 0.0% | 209s
+    upd   600/4000 loss=0.7745 words_right_pct=0.39 avg=0.0 grad med 0.1726 max 0.4321 clipped 0.0% | 247s
+    upd   700/4000 loss=0.7218 words_right_pct=1.56 avg=0.78 grad med 0.1666 max 0.4163 clipped 0.0% | 286s
+    upd   800/4000 loss=0.7133 words_right_pct=0.78 avg=0.78 grad med 0.1915 max 0.4222 clipped 0.0% | 325s
+    upd   900/4000 loss=0.6477 words_right_pct=4.3 avg=2.34 grad med 0.2041 max 0.4458 clipped 0.0% | 368s
+    upd  1000/4000 loss=0.6107 words_right_pct=5.08 avg=3.12 grad med 0.2347 max 0.6621 clipped 0.0% | 409s
+    upd  1100/4000 loss=0.5640 words_right_pct=6.25 avg=6.64 grad med 0.2638 max 0.5945 clipped 0.0% | 451s
+    upd  1200/4000 loss=0.4853 words_right_pct=7.03 avg=16.8 grad med 0.255 max 0.496 clipped 0.0% | 490s
+    upd  1300/4000 loss=0.7150 words_right_pct=18.75 avg=37.89 grad med 0.3286 max 0.9581 clipped 0.0% | 532s
+    upd  1400/4000 loss=0.4500 words_right_pct=25.0 avg=44.14 grad med 0.2424 max 0.4629 clipped 0.0% | 569s
+    upd  1500/4000 loss=0.4285 words_right_pct=25.39 avg=50.39 grad med 0.2643 max 0.6044 clipped 0.0% | 614s
+    upd  1600/4000 loss=0.3730 words_right_pct=17.19 avg=58.98 grad med 0.3252 max 1.019 clipped 1.0% | 652s
+    upd  1700/4000 loss=0.3792 words_right_pct=8.98 avg=62.11 grad med 0.3456 max 1.0575 clipped 1.0% | 691s
+    upd  1800/4000 loss=0.3387 words_right_pct=50.78 avg=56.25 grad med 0.3253 max 1.298 clipped 4.0% | 739s
+    upd  1900/4000 loss=1.0968 words_right_pct=0.39 avg=0.78 grad med 0.3119 max 0.9984 clipped 0.0% | 808s
+    upd  2000/4000 loss=0.9198 words_right_pct=1.56 avg=0.78 grad med 0.1734 max 0.3634 clipped 0.0% | 881s
+    upd  2100/4000 loss=0.4745 words_right_pct=1.56 avg=1.17 grad med 0.2795 max 1.5133 clipped 2.0% | 949s
+replay of e1 base s1: 2125 updates in 969s; every update's loss matches the stored run
+update  recomputed steps | loss: old start, new start | gap between starts: max, points >0.05, >0.2 | new start moved since last update: max, >0.05
+  1781  yes        2     | 0.357  0.476 | 0.188  22   0 | 0.000   0   [true rest is up to 0.326 away, 76 points >0.05]
+  1791  yes        4     | 0.331  0.384 | 0.216  26   1 | 0.008   0   [true rest is up to 0.322 away, 71 points >0.05]
+  1801  yes        4     | 0.314  0.314 | 0.000   0   0 | 0.043   0   [true rest is up to 0.310 away, 79 points >0.05]
+  1802  no         2     | 0.334  0.338 | 0.086   2   0 | 0.086   2
+  1803  no         2     | 0.323  0.332 | 0.185   4   0 | 0.099   1
+  1804  no         4     | 0.269  0.274 | 0.248   7   1 | 0.063   1
+  1805  no         4     | 0.280  0.288 | 0.316   8   1 | 0.068   1
+  1806  no         2     | 0.280  0.289 | 0.381  13   1 | 0.065   1
+  1808  no         4     | 0.307  0.312 | 0.470  22   2 | 0.054   1
+  1809  no         2     | 0.257  0.279 | 0.532  38   2 | 0.062   1
+  1811  yes        2     | 0.303  0.338 | 0.580  48   4 | 0.013   0   [true rest is up to 0.657 away, 113 points >0.05]
+  1818  no         4     | 0.288  0.302 | 0.107   4   0 | 0.058   1
+  1819  no         4     | 0.287  0.299 | 0.066   1   0 | 0.053   1
+  1821  yes        4     | 0.277  0.305 | 0.091  14   0 | 0.046   0   [true rest is up to 0.749 away, 142 points >0.05]
+  1825  no         4     | 0.289  0.293 | 0.124  28   0 | 0.055   1
+  1826  no         2     | 0.281  0.297 | 0.180  42   0 | 0.056   1
+  1829  no         4     | 0.297  0.338 | 0.145  37   0 | 0.056   1
+  1830  no         2     | 0.276  0.308 | 0.091  14   0 | 0.084   3
+  1831  yes        4     | 0.270  0.288 | 0.068   3   0 | 0.092  10   [true rest is up to 0.760 away, 151 points >0.05]
+  1832  no         2     | 0.298  0.356 | 0.138  59   0 | 0.138  59
+  1833  no         2     | 0.317  1.407 | 0.365 171  28 | 0.293 152
+  1834  no         2     | 0.302  1.786 | 0.826 218 158 | 0.762 188
+  1835  no         4     | 0.305  1.780 | 0.835 218 159 | 0.183  10
+  1841  yes        2     | 0.307  1.683 | 0.835 222 161 | 0.007   0   <== loss more than doubles on the new start   [true rest is up to 0.360 away, 66 points >0.05]
+          point 270 (inner point, capacitor 0.0173): 0.054 -> 0.889
+          point  33 (inner point, capacitor 0.0115): 0.130 -> 0.956
+          point 163 (inner point, capacitor 0.0021): 0.057 -> 0.871
+          point 260 (inner point, capacitor 0.0035): 0.051 -> 0.863
+          point 265 (inner point, capacitor 0.0259): 0.137 -> 0.945
+          point 100 (inner point, capacitor 0.0021): 0.841 -> 0.037
+          point  25 (inner point, capacitor 0.002): 0.049 -> 0.849
+          point 238 (inner point, capacitor 0.0063): 0.851 -> 0.057
+          point 110 (inner point, capacitor 0.0064): 0.132 -> 0.918
+          point 223 (inner point, capacitor 0.002): 0.118 -> 0.901
+          point  46 (inner point, capacitor 0.0197): 0.093 -> 0.867
+          point 115 (inner point, capacitor 0.0025): 0.110 -> 0.883
+  1851  yes        2     | 1.599  1.595 | 0.227  22   1 | 0.022   0   [true rest is up to 0.362 away, 62 points >0.05]
+  1857  no         2     | 1.317  1.315 | 0.183  14   0 | 0.053   1
+  1858  no         4     | 1.283  1.283 | 0.251  17   1 | 0.068   1
+  1859  no         4     | 1.317  1.313 | 0.322  22   1 | 0.071   1
+  1860  no         4     | 1.300  1.297 | 0.392  24   2 | 0.070   1
+  1861  yes        4     | 1.238  1.231 | 0.455  25   4 | 0.063   1   [true rest is up to 0.349 away, 59 points >0.05]
+  1871  yes        4     | 1.150  1.149 | 0.158  20   0 | 0.013   0   [true rest is up to 0.356 away, 53 points >0.05]
+  1881  yes        2     | 1.123  1.124 | 0.108   6   0 | 0.007   0   [true rest is up to 0.357 away, 52 points >0.05]
+  1891  yes        4     | 1.091  1.091 | 0.052   1   0 | 0.009   0   [true rest is up to 0.358 away, 53 points >0.05]
+  1901  yes        4     | 1.105  1.105 | 0.000   0   0 | 0.067   1   [true rest is up to 0.366 away, 58 points >0.05]
+  1902  no         4     | 1.103  1.103 | 0.115   3   0 | 0.115   3
+  1903  no         4     | 1.072  1.072 | 0.224   4   1 | 0.108   2
+  1904  no         4     | 1.049  1.050 | 0.321   4   1 | 0.098   1
+  1905  no         2     | 1.091  1.090 | 0.405   4   1 | 0.084   1
+  1906  no         4     | 1.070  1.068 | 0.475   4   1 | 0.071   1
+  1911  yes        4     | 1.028  1.028 | 0.584   4   1 | 0.006   0   [true rest is up to 0.367 away, 53 points >0.05]
+  1921  yes        2     | 1.052  1.052 | 0.062   1   0 | 0.005   0   [true rest is up to 0.363 away, 53 points >0.05]
+  1931  yes        2     | 1.007  1.007 | 0.065   1   0 | 0.009   0   [true rest is up to 0.363 away, 52 points >0.05]
+  1941  yes        4     | 1.015  1.015 | 0.094   4   0 | 0.011   0   [true rest is up to 0.359 away, 49 points >0.05]
+  1951  yes        2     | 1.002  1.001 | 0.101   4   0 | 0.011   0   [true rest is up to 0.358 away, 47 points >0.05]
+  1961  yes        2     | 1.003  1.003 | 0.119   6   0 | 0.015   0   [true rest is up to 0.353 away, 46 points >0.05]
+  1971  yes        2     | 0.973  0.973 | 0.086   2   0 | 0.013   0   [true rest is up to 0.342 away, 49 points >0.05]
+  1981  yes        2     | 0.956  0.955 | 0.091   4   0 | 0.013   0   [true rest is up to 0.337 away, 49 points >0.05]
+  1991  yes        2     | 0.953  0.953 | 0.070   2   0 | 0.011   0   [true rest is up to 0.344 away, 54 points >0.05]
+  2001  yes        4     | 0.906  0.906 | 0.000   0   0 | 0.031   0   [true rest is up to 0.334 away, 54 points >0.05]
+  2011  yes        4     | 0.836  0.832 | 0.171  29   0 | 0.017   0   [true rest is up to 0.337 away, 54 points >0.05]
+  2021  yes        2     | 0.837  0.840 | 0.214  34   1 | 0.041   0   [true rest is up to 0.341 away, 63 points >0.05]
+  2022  no         4     | 0.810  0.809 | 0.065   1   0 | 0.065   1
+  2023  no         2     | 0.854  0.850 | 0.162  18   0 | 0.098   4
+  2024  no         4     | 0.856  0.893 | 0.595 157  47 | 0.544 148
+  2025  no         2     | 0.850  0.999 | 0.750 218 135 | 0.610 196
+  2026  no         2     | 0.823  1.031 | 0.753 226 161 | 0.170  95
+  2027  no         4     | 0.817  1.134 | 0.744 227 169 | 0.086  35
+  2028  no         2     | 0.842  1.067 | 0.747 227 173 | 0.051   1
+  2031  yes        2     | 0.767  1.074 | 0.749 230 170 | 0.018   0   [true rest is up to 0.250 away, 28 points >0.05]
+  2041  yes        4     | 0.791  0.800 | 0.107  40   0 | 0.017   0   [true rest is up to 0.216 away, 31 points >0.05]
+  2051  yes        4     | 0.578  0.614 | 0.127  36   0 | 0.016   0   [true rest is up to 0.227 away, 28 points >0.05]
+  2061  yes        2     | 0.421  0.452 | 0.180  57   0 | 0.016   0   [true rest is up to 0.317 away, 51 points >0.05]
+  2071  yes        4     | 0.393  0.404 | 0.186  26   0 | 0.028   0   [true rest is up to 0.373 away, 74 points >0.05]
+  2072  no         2     | 0.395  0.409 | 0.058   2   0 | 0.058   2
+  2073  no         2     | 0.369  0.396 | 0.168   6   0 | 0.113   2
+  2074  no         2     | 0.333  0.361 | 0.303  29   1 | 0.135   3
+  2075  no         4     | 0.377  0.466 | 0.422  51   2 | 0.119   3
+  2076  no         4     | 0.358  0.408 | 0.520  75   3 | 0.098   2
+  2077  no         4     | 0.303  0.448 | 0.601 104   5 | 0.081   3
+  2079  no         2     | 0.309  0.661 | 0.673 147  14 | 0.059   2
+  2080  no         2     | 0.357  0.756 | 0.687 157  22 | 0.055   3
+  2081  yes        2     | 0.312  0.868 | 0.694 173  32 | 0.045   0   <== loss more than doubles on the new start   [true rest is up to 0.702 away, 182 points >0.05]
+          point  94 (inner point, capacitor 0.0075): 0.893 -> 0.199
+          point  65 (inner point, capacitor 0.0144): 0.593 -> 0.151
+          point 168 (inner point, capacitor 0.011): 0.146 -> 0.511
+          point  44 (inner point, capacitor 0.0047): 0.084 -> 0.423
+          point 189 (inner point, capacitor 0.013): 0.096 -> 0.431
+          point  56 (inner point, capacitor 0.0101): 0.872 -> 0.538
+          point  46 (inner point, capacitor 0.0126): 0.046 -> 0.360
+          point 128 (inner point, capacitor 0.0033): 0.466 -> 0.777
+          point 184 (inner point, capacitor 0.4106): 0.625 -> 0.327
+          point 160 (inner point, capacitor 0.0126): 0.196 -> 0.478
+          point 210 (inner point, capacitor 0.1459): 0.320 -> 0.600
+          point  97 (inner point, capacitor 0.2309): 0.440 -> 0.705
+  2082  no         4     | 0.756  0.434 | 0.153  91   0 | 0.153  91
+  2083  no         2     | 0.459  0.395 | 0.443 169  29 | 0.403 115
+  2084  no         2     | 0.418  0.563 | 0.736 180  50 | 0.293  54
+  2085  no         2     | 0.347  0.573 | 0.741 185  66 | 0.080   6
+  2091  yes        2     | 0.433  0.619 | 0.743 186  63 | 0.030   0   [true rest is up to 0.305 away, 52 points >0.05]
+  2093  no         4     | 0.594  0.568 | 0.099  14   0 | 0.056   2
+  2094  no         4     | 0.528  0.474 | 0.168  59   0 | 0.069   4
+  2095  no         4     | 0.489  0.445 | 0.243 112   2 | 0.116  20
+  2096  no         2     | 0.407  0.415 | 0.498 146  16 | 0.396  45
+  2097  no         4     | 0.406  0.649 | 0.694 181  39 | 0.196  55
+  2098  no         2     | 0.418  0.944 | 0.750 197  71 | 0.136  75
+  2099  no         2     | 0.458  1.346 | 0.763 211  87 | 0.130  65
+  2100  no         2     | 0.437  1.600 | 0.770 216 107 | 0.136  26
+  2101  yes        4     | 1.602  1.602 | 0.000   0   0 | 0.094   6   [true rest is up to 0.774 away, 219 points >0.05]
+  2102  no         4     | 1.701  1.276 | 0.319 140   3 | 0.319 140
+  2103  no         4     | 1.404  0.577 | 0.510 199  64 | 0.294 152
+  2104  no         4     | 1.244  0.459 | 0.780 218 105 | 0.520  95
+  2105  no         2     | 0.917  0.493 | 0.784 221 109 | 0.109  24
+  2106  no         4     | 0.789  0.801 | 0.785 225 115 | 0.072   5
+  2111  yes        4     | 0.636  1.050 | 0.788 231 120 | 0.017   0   [true rest is up to 0.245 away, 31 points >0.05]
+  2121  yes        2     | 0.629  0.740 | 0.131  63   0 | 0.018   0   [true rest is up to 0.235 away, 32 points >0.05]
+exit=0

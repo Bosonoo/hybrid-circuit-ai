@@ -1,0 +1,3 @@
+"python" -I -B -u extras.py x4_lanes_labelled --lr-scale 0.3 --tag _lr03 --seed 1 --device cpu > results/logs/x4_lanes_labelled_lr03_s1.log 2>&1
+"python" -I -B -u extras.py x4_typing --lr-scale 0.3 --tag _lr03 --seed 1 --device cuda > results/logs/x4_typing_lr03_s1.log 2>&1
+"python" -I -B -u extras.py x4_pointer --lr-scale 0.3 --tag _lr03 --seed 1 --device cuda > results/logs/x4_pointer_lr03_s1.log 2>&1

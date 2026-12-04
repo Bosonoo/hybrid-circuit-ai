@@ -1,0 +1,18 @@
+[x4_typing s1] lanes in 17, out 16, size 298,626, updates 1500
+    upd   100/1500 loss=2.7671 {'words_right_pct': 0.0, 'symbols_right_pct': 16.41} | 42s
+    upd   200/1500 loss=2.7019 {'words_right_pct': 0.0, 'symbols_right_pct': 23.44} | 83s
+    upd   300/1500 loss=1.8322 {'words_right_pct': 0.0, 'symbols_right_pct': 40.92} | 125s
+    upd   400/1500 loss=1.2765 {'words_right_pct': 0.39, 'symbols_right_pct': 47.56} | 170s
+    upd   500/1500 loss=1.0977 {'words_right_pct': 0.39, 'symbols_right_pct': 49.71} | 212s
+    upd   600/1500 loss=1.0229 {'words_right_pct': 0.0, 'symbols_right_pct': 44.34} | 253s
+    upd   700/1500 loss=0.9852 {'words_right_pct': 0.0, 'symbols_right_pct': 41.21} | 300s
+    upd   800/1500 loss=0.9582 {'words_right_pct': 0.0, 'symbols_right_pct': 41.7} | 347s
+    upd   900/1500 loss=0.9283 {'words_right_pct': 0.39, 'symbols_right_pct': 37.3} | 395s
+    upd  1000/1500 loss=0.9161 {'words_right_pct': 0.0, 'symbols_right_pct': 38.87} | 435s
+    upd  1100/1500 loss=0.8876 {'words_right_pct': 0.39, 'symbols_right_pct': 38.67} | 469s
+    upd  1200/1500 loss=0.8709 {'words_right_pct': 0.39, 'symbols_right_pct': 36.82} | 503s
+    upd  1300/1500 loss=0.8458 {'words_right_pct': 0.39, 'symbols_right_pct': 37.11} | 537s
+    upd  1400/1500 loss=0.8295 {'words_right_pct': 0.39, 'symbols_right_pct': 37.3} | 569s
+    upd  1500/1500 loss=0.8219 {'words_right_pct': 0.39, 'symbols_right_pct': 36.43} | 602s
+  => [x4_typing s1] 602s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 8.2, "symbols_right_pct": 54.1, "n": 512}, "3": {"words_right_pct": 1.17, "symbols_right_pct": 38.41, "n": 512}, "4": {"words_right_pct": 0.59, "symbols_right_pct": 36.96, "n": 512}, "5": {"words_right_pct": 15.43, "symbols_right_pct": 72.7, "n": 512}, "6": {"words_right_pct": 0.0, "symbols_right_pct": 46.22, "n": 512}, "8": {"words_right_pct": 0.0, "symbols_right_pct": 26.76, "n": 512}, "10": {"words_right_pct": 0.0, "symbols_right_pct": 18.63, "n": 512}, "pooled_symbols_right_pct_unseen_words": 49.68, "at_8_steps_per_beat": {"words_right_pct": 0.59, "symbols_right_pct": 38.18, "n": 512}}}
+exit=0

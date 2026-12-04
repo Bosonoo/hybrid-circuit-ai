@@ -1,0 +1,181 @@
+{
+ "job": "b3_pic_half_alone",
+ "seed": 1,
+ "updates": 1500,
+ "lanes_in": 160,
+ "dedicated_lanes": 128,
+ "general_lanes": 32,
+ "curve": [
+  {
+   "update": 100,
+   "loss": 0.246,
+   "port_off_on_target_pct": 39.84,
+   "port_off_end_distance": 1.117,
+   "both_on_on_target_pct": 37.89
+  },
+  {
+   "update": 200,
+   "loss": 0.0999,
+   "port_off_on_target_pct": 35.35,
+   "port_off_end_distance": 0.975,
+   "both_on_on_target_pct": 35.55
+  },
+  {
+   "update": 300,
+   "loss": 0.0751,
+   "port_off_on_target_pct": 39.26,
+   "port_off_end_distance": 0.884,
+   "both_on_on_target_pct": 40.43
+  },
+  {
+   "update": 400,
+   "loss": 0.0619,
+   "port_off_on_target_pct": 42.97,
+   "port_off_end_distance": 0.838,
+   "both_on_on_target_pct": 41.6
+  },
+  {
+   "update": 500,
+   "loss": 0.0563,
+   "port_off_on_target_pct": 46.29,
+   "port_off_end_distance": 0.807,
+   "both_on_on_target_pct": 38.67
+  },
+  {
+   "update": 600,
+   "loss": 0.0555,
+   "port_off_on_target_pct": 54.88,
+   "port_off_end_distance": 0.74,
+   "both_on_on_target_pct": 42.58
+  },
+  {
+   "update": 700,
+   "loss": 0.0459,
+   "port_off_on_target_pct": 63.67,
+   "port_off_end_distance": 0.64,
+   "both_on_on_target_pct": 54.1
+  },
+  {
+   "update": 800,
+   "loss": 0.0425,
+   "port_off_on_target_pct": 57.81,
+   "port_off_end_distance": 0.712,
+   "both_on_on_target_pct": 47.07
+  },
+  {
+   "update": 900,
+   "loss": 0.041,
+   "port_off_on_target_pct": 58.98,
+   "port_off_end_distance": 0.626,
+   "both_on_on_target_pct": 52.93
+  },
+  {
+   "update": 1000,
+   "loss": 0.0387,
+   "port_off_on_target_pct": 51.17,
+   "port_off_end_distance": 0.735,
+   "both_on_on_target_pct": 45.31
+  },
+  {
+   "update": 1100,
+   "loss": 0.0385,
+   "port_off_on_target_pct": 49.02,
+   "port_off_end_distance": 0.727,
+   "both_on_on_target_pct": 55.47
+  },
+  {
+   "update": 1200,
+   "loss": 0.0329,
+   "port_off_on_target_pct": 69.73,
+   "port_off_end_distance": 0.506,
+   "both_on_on_target_pct": 58.2
+  },
+  {
+   "update": 1300,
+   "loss": 0.0291,
+   "port_off_on_target_pct": 73.83,
+   "port_off_end_distance": 0.468,
+   "both_on_on_target_pct": 55.47
+  },
+  {
+   "update": 1400,
+   "loss": 0.0293,
+   "port_off_on_target_pct": 75.2,
+   "port_off_end_distance": 0.495,
+   "both_on_on_target_pct": 57.03
+  },
+  {
+   "update": 1500,
+   "loss": 0.0295,
+   "port_off_on_target_pct": 75.98,
+   "port_off_end_distance": 0.446,
+   "both_on_on_target_pct": 68.16
+  }
+ ],
+ "seconds": 513.8,
+ "score_name": "on_target_pct",
+ "before_cut_everything_on": {
+  "mean_end_distance_cells": 0.564,
+  "on_target_pct": 67.09,
+  "n": 1024,
+  "floor_not_moving_pct": 2.54,
+  "hand_written_controller_pct": 100.0
+ },
+ "dedicated_lanes_switched_off": {
+  "mean_end_distance_cells": 0.463,
+  "on_target_pct": 74.12,
+  "n": 1024,
+  "floor_not_moving_pct": 2.54,
+  "hand_written_controller_pct": 100.0
+ },
+ "dedicated_lanes_cut_out": {
+  "mean_end_distance_cells": 0.593,
+  "on_target_pct": 63.67,
+  "n": 1024,
+  "floor_not_moving_pct": 2.54,
+  "hand_written_controller_pct": 100.0
+ },
+ "links_before_cut": 429328,
+ "links_deleted": 132096,
+ "links_kept": 297232,
+ "after_top_up": {
+  "mean_end_distance_cells": 0.465,
+  "on_target_pct": 72.75,
+  "n": 1024,
+  "floor_not_moving_pct": 2.54,
+  "hand_written_controller_pct": 100.0
+ },
+ "top_up": {
+  "updates": 150,
+  "seconds": 36.4,
+  "curve": [
+   {
+    "update": 50,
+    "loss": 0.0297,
+    "port_off_on_target_pct": 79.88,
+    "port_off_end_distance": 0.456,
+    "both_on_on_target_pct": 79.88
+   },
+   {
+    "update": 100,
+    "loss": 0.0292,
+    "port_off_on_target_pct": 75.0,
+    "port_off_end_distance": 0.513,
+    "both_on_on_target_pct": 75.0
+   },
+   {
+    "update": 150,
+    "loss": 0.0279,
+    "port_off_on_target_pct": 74.02,
+    "port_off_end_distance": 0.443,
+    "both_on_on_target_pct": 74.02
+   }
+  ],
+  "mean_conductance_of_kept_links": 0.013904101216101276,
+  "mean_change_of_kept_links": 0.0004984940449715209,
+  "kept_links_changed_by_more_than_0p01_pct": 0.81,
+  "match_before_after": 0.99937
+ },
+ "kept_after_cut_pct_of_score": 94.9,
+ "after_top_up_minus_before_points": 5.66
+}

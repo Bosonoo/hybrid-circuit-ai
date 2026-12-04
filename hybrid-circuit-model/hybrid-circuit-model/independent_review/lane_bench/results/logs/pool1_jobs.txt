@@ -1,0 +1,6 @@
+"python" -I -B -u build_on.py b1_straight --device cpu > results/logs/b1_straight.log 2>&1 && "python" -I -B -u build_on.py b2_c --device cuda > results/logs/b2_c.log 2>&1 && "python" -I -B -u build_on.py b2_a --device cuda > results/logs/b2_a.log 2>&1 && "python" -I -B -u build_on.py b2_b --device cuda > results/logs/b2_b.log 2>&1
+"python" -I -B -u build_on.py b1_first --device cpu > results/logs/b1_first.log 2>&1 && "python" -I -B -u build_on.py b1_second --device cpu > results/logs/b1_second.log 2>&1 && "python" -I -B -u build_on.py b1_second_no_notes --device cpu > results/logs/b1_second_no_notes.log 2>&1
+"python" -I -B -u build_on.py b3_pic_half_dropout --device cuda > results/logs/b3_pic_half_dropout.log 2>&1
+"python" -I -B -u build_on.py b3_pic_half_control --device cuda > results/logs/b3_pic_half_control.log 2>&1
+"python" -I -B -u build_on.py b3_pic_quarter_dropout --device cuda > results/logs/b3_pic_quarter_dropout.log 2>&1
+"python" -I -B -u build_on.py b3_pic_quarter_control --device cuda > results/logs/b3_pic_quarter_control.log 2>&1

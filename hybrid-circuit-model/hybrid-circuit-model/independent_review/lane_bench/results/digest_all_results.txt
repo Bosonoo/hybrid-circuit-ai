@@ -1,0 +1,360 @@
+
+==== E1 copy-typing, 16 symbols, words 1-6 (8 and 10 never trained)   (per length: words right % / symbols right %)
+  s1 circuit                test        1:100/100  2:98/99  3:81/94  4:27/77  5:28/81  6:5/68  8:0/22  10:0/16 | at 8 steps: 28/78 | pooled symbols 83.8
+                              first 90% at None | curve(words_right_pct): 0 0 0 0 0 0 0 2 2 5 9 7 4 24 27 | 342s size 298,626
+  s1 gru                    test        1:100/100  2:100/100  3:100/100  4:100/100  5:100/100  6:100/100  8:1/73  10:0/57 | pooled symbols 100.0
+                              first 90% at 600 | curve(words_right_pct): 0 5 32 69 86 94 98 100 100 100 100 100 100 100 100 | 51s size 215,312
+  s2 circuit                test        1:100/100  2:100/100  3:81/94  4:35/82  5:32/83  6:4/70  8:0/25  10:0/18 | at 8 steps: 37/82 | pooled symbols 85.7
+                              first 90% at None | curve(words_right_pct): 0 0 1 0 0 0 1 1 1 4 7 18 30 39 36 | 467s size 298,626
+  s2 gru                    test        1:100/100  2:100/100  3:100/100  4:100/100  5:100/100  6:100/100  8:2/74  10:0/58 | pooled symbols 100.0
+                              first 90% at 600 | curve(words_right_pct): 1 9 29 65 88 95 98 100 100 100 100 100 100 100 100 | 41s size 215,312
+  s3 circuit                test        1:100/100  2:97/99  3:81/94  4:39/82  5:31/82  6:6/70  8:0/25  10:0/19 | at 8 steps: 39/82 | pooled symbols 85.3
+                              first 90% at None | curve(words_right_pct): 1 0 0 0 1 0 2 2 2 6 8 14 14 25 34 | 463s size 298,626
+  s3 gru                    test        1:100/100  2:100/100  3:100/100  4:100/100  5:100/100  6:100/100  8:3/75  10:0/60 | pooled symbols 100.0
+                              first 90% at 600 | curve(words_right_pct): 0 6 33 55 84 95 99 99 99 100 100 100 100 100 100 | 43s size 215,312
+
+==== E2 lanes in, 8 symbols, words 1-4, mark on 3   (per length: words right % / symbols right %)
+  s1 labelled/circuit       test        1:100/100  2:100/100  3:83/94  4:83/95 | pooled symbols 96.6
+                              first 90% at None | curve(words_right_pct): 25 20 20 29 27 40 36 70 30 51 57 43 84 86 82 | 601s size 280,642
+  s1 labelled/gru           test        1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0
+                              first 90% at 400 | curve(words_right_pct): 2 64 75 96 97 98 100 100 100 100 100 100 100 100 100 | 204s size 207,112
+  s1 binary/circuit         test        1:100/100  2:36/57  3:31/70  4:14/68 | pooled symbols 65.0
+                              first 90% at None | curve(words_right_pct): 2 15 18 21 13 18 21 22 30 25 39 14 25 10 32 | 568s size 276,410
+  s1 binary/gru             test        1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0
+                              first 90% at 300 | curve(words_right_pct): 5 38 92 94 97 100 99 100 95 100 100 100 100 100 100 | 177s size 204,040
+  s1 level/circuit          test        1:88/88  2:22/52  3:0/26  4:0/21 | pooled symbols 33.0
+                              first 90% at None | curve(words_right_pct): 0 0 0 1 2 1 0 1 1 0 0 0 2 0 0 | 634s size 273,236
+  s1 level/gru              test        1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0
+                              first 90% at 800 | curve(words_right_pct): 0 0 33 51 70 78 88 100 98 99 100 100 100 100 100 | 210s size 201,736
+  s1 pulse/circuit          test        1:100/100  2:11/41  3:3/33  4:1/34 | pooled symbols 36.0
+                              first 90% at None | curve(words_right_pct): 1 0 0 1 1 0 0 0 0 1 0 2 0 0 1 | 575s size 273,236
+  s1 pulse/gru              test        1:100/100  2:100/100  3:99/100  4:100/100 | pooled symbols 99.8
+                              first 90% at 1100 | curve(words_right_pct): 0 4 11 15 36 68 58 74 77 85 91 80 96 98 99 | 179s size 201,736
+  s2 labelled/circuit       test        1:100/100  2:90/95  3:84/95  4:88/97 | pooled symbols 95.6
+                              first 90% at None | curve(words_right_pct): 20 11 20 16 32 27 30 49 54 72 67 86 64 64 84 | 990s size 280,642
+  s2 binary/circuit         test        1:100/100  2:29/64  3:33/71  4:16/68 | pooled symbols 67.9
+                              first 90% at None | curve(words_right_pct): 8 9 9 12 14 13 16 20 9 12 39 29 31 27 33 | 725s size 276,410
+  s2 level/circuit          test        1:88/88  2:0/22  3:0/27  4:0/23 | pooled symbols 23.9
+                              first 90% at None | curve(words_right_pct): 0 1 0 0 0 1 1 0 0 1 0 0 0 2 0 | 984s size 273,236
+  s2 pulse/circuit          test        1:100/100  2:18/45  3:4/32  4:0/33 | pooled symbols 36.9
+                              first 90% at None | curve(words_right_pct): 0 1 0 0 0 1 0 0 0 0 0 1 1 0 1 | 695s size 273,236
+  s3 labelled/circuit       test        1:100/100  2:72/86  3:67/87  4:78/94 | pooled symbols 89.2
+                              first 90% at None | curve(words_right_pct): 28 20 11 20 16 32 19 47 73 64 61 84 82 43 69 | 1019s size 280,642
+  s3 binary/circuit         test        1:100/100  2:29/64  3:34/73  4:19/73 | pooled symbols 69.9
+                              first 90% at None | curve(words_right_pct): 4 10 15 11 13 22 30 32 39 35 11 8 24 29 37 | 671s size 276,410
+  s3 level/circuit          test        1:88/88  2:14/22  3:2/27  4:0/23 | pooled symbols 23.7
+                              first 90% at None | curve(words_right_pct): 0 1 1 0 1 0 0 0 0 0 0 0 1 0 2 | 1022s size 273,236
+  s3 pulse/circuit          test        1:62/62  2:0/26  3:2/29  4:0/26 | pooled symbols 27.0
+                              first 90% at None | curve(words_right_pct): 0 1 0 0 1 0 0 0 0 0 0 1 0 1 2 | 604s size 273,236
+
+==== E3 lanes out (dials read by a typing function)   (per length: words right % / symbols right %)
+  s1 labelled16/circuit     test        1:100/100  2:97/99  3:88/96  4:60/88 | at 8 steps: 46/83 | pooled symbols 94.1
+                              first 90% at None | curve(symbols_right_pct): 45 54 64 65 73 79 78 65 86 83 84 86 84 88 89 | 205s size 298,626
+  s1 labelled16/gru         test        1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0
+                              first 90% at 500 | curve(symbols_right_pct): 48 58 75 82 92 97 99 100 100 100 100 100 100 100 100 | 23s size 215,312
+  s1 dials4x4/circuit       test        1:100/100  2:84/89  3:40/69  4:7/59 | at 8 steps: 6/55 | pooled symbols 72.5
+                              first 90% at None | curve(symbols_right_pct): 13 21 25 30 28 34 34 41 47 49 49 50 55 57 59 | 219s size 282,302
+  s1 dials4x4/gru           test        1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0
+                              first 90% at 300 | curve(symbols_right_pct): 17 33 93 100 100 100 100 100 100 100 100 100 100 100 100 | 27s size 211,714
+  s1 labelled64/circuit     test        1:100/100  2:100/100 | at 8 steps: 100/100 | pooled symbols 100.0
+                              first 90% at 300 | curve(symbols_right_pct): 56 67 97 99 100 100 100 100 100 100 100 100 100 100 100 | 155s size 428,034
+  s1 labelled64/gru         test        1:100/100  2:99/100 | pooled symbols 99.7
+                              first 90% at 100 | curve(symbols_right_pct): 91 99 99 100 99 100 100 100 100 100 100 100 100 100 100 | 14s size 264,512
+  s1 dials8x8/circuit       test        1:100/100  2:62/81 | at 8 steps: 46/73 | pooled symbols 80.8
+                              first 90% at None | curve(symbols_right_pct): 6 14 20 30 40 51 55 61 66 70 74 75 79 80 81 | 132s size 331,934
+  s1 dials8x8/gru           test        1:100/100  2:100/100 | pooled symbols 100.0
+                              first 90% at 300 | curve(symbols_right_pct): 31 84 98 100 100 99 100 100 100 100 100 100 100 100 100 | 17s size 248,578
+
+==== E4 typing at its own pace (no-press output)   (per length: words right % / symbols right %)
+  s1 circuit                test        1:100/100  2:92/96  3:83/91  4:66/80 | at 8 steps: 66/80 | pooled symbols 89.2 | presses 1:1.00 2:1.92 3:2.78 4:3.41 first press beat 0.0 gap 1.1369529983792546
+                              first 90% at None | curve(words_right_pct): 0 0 0 9 36 50 52 58 64 64 65 66 64 66 67 | 466s size 299,852
+  s1 gru                    test        1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0 | presses 1:1.00 2:2.00 3:3.00 4:4.00 first press beat 0.0 gap 1.9250814332247557
+                              first 90% at 600 | curve(words_right_pct): 0 6 27 70 84 92 95 98 97 98 98 99 100 100 100 | 83s size 215,569
+
+==== E5 general lane, 8 symbols, mark on 3   (per length: words right % / symbols right %)
+  s1 both_always/circuit    port_off    1:10/10  2:0/6  3:0/9  4:0/13 | pooled symbols 9.5
+                              first 90% at None | curve(port_off_words_right_pct): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | 656s size 281,700
+  s1 both_always/circuit    both_on     1:100/100  2:65/82  3:81/93  4:83/95 | pooled symbols 90.4
+                              first 90% at None | curve(both_on_words_right_pct): 29 18 17 30 30 30 29 58 66 55 70 47 66 60 84 | 656s size 281,700
+  s1 both_always/circuit    general_off 1:100/100  2:82/91  3:44/76  4:26/73 | pooled symbols 80.1
+                              first 90% at None | curve(general_off_words_right_pct): 29 19 17 27 33 32 54 48 45 30 47 42 53 43 47 | 656s size 281,700
+  s1 both_always/gru        port_off    1:24/24  2:8/28  3:0/20  4:1/18 | pooled symbols 22.1
+                              first 90% at None | curve(port_off_words_right_pct): 0 2 0 1 0 1 0 0 0 0 0 0 0 0 0 | 215s size 207,880
+  s1 both_always/gru        both_on     1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0
+                              first 90% at 400 | curve(both_on_words_right_pct): 5 37 82 99 99 100 100 100 100 100 100 100 100 100 100 | 215s size 207,880
+  s1 both_always/gru        general_off 1:87/87  2:92/96  3:80/93  4:55/83 | pooled symbols 90.8
+                              first 90% at None | curve(general_off_words_right_pct): 4 21 41 59 89 88 88 84 84 83 83 83 80 82 79 | 215s size 207,880
+  s1 port_dropout/circuit   port_off    1:90/90  2:34/61  3:5/51  4:1/44 | pooled symbols 52.3
+                              first 90% at None | curve(port_off_words_right_pct): 0 1 2 1 1 1 0 3 5 3 5 7 5 2 7 | 605s size 281,700
+  s1 port_dropout/circuit   both_on     1:100/100  2:21/60  3:21/66  4:32/78 | pooled symbols 68.3
+                              first 90% at None | curve(both_on_words_right_pct): 4 7 22 25 20 12 18 21 34 20 18 22 34 24 20 | 605s size 281,700
+  s1 port_dropout/circuit   general_off 1:100/100  2:21/60  3:18/65  4:32/78 | pooled symbols 67.5
+                              first 90% at None | curve(general_off_words_right_pct): 2 9 12 24 20 11 16 13 20 18 14 19 26 17 14 | 605s size 281,700
+  s1 port_dropout/gru       port_off    1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0
+                              first 90% at 800 | curve(port_off_words_right_pct): 0 13 39 60 59 84 83 93 92 100 98 98 99 100 100 | 184s size 207,880
+  s1 port_dropout/gru       both_on     1:100/100  2:100/100  3:100/100  4:100/100 | pooled symbols 100.0
+                              first 90% at 500 | curve(both_on_words_right_pct): 3 36 75 84 95 96 100 100 100 100 100 100 100 100 100 | 184s size 207,880
+  s1 port_dropout/gru       general_off 1:26/26  2:0/29  3:0/30  4:0/24 | pooled symbols 27.6
+                              first 90% at None | curve(general_off_words_right_pct): 0 3 4 0 0 0 0 0 0 0 0 0 0 0 0 | 184s size 207,880
+  s1 general_only/circuit   port_off    1:88/88  2:0/24  3:0/25  4:0/28 | pooled symbols 25.4
+                              first 90% at None | curve(port_off_words_right_pct): 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 | 723s size 281,700
+  s1 general_only/circuit   both_on     1:88/88  2:0/18  3:1/25  4:0/25 | pooled symbols 22.9
+                              first 90% at None | curve(both_on_words_right_pct): 1 0 0 1 1 0 0 0 0 0 0 0 0 1 1 | 723s size 281,700
+  s1 general_only/circuit   general_off 1:11/11  2:0/4  3:1/19  4:0/13 | pooled symbols 11.8
+                              first 90% at None | curve(general_off_words_right_pct): 0 0 0 0 0 0 0 0 0 3 3 0 0 3 3 | 723s size 281,700
+  s1 general_only/gru       port_off    1:100/100  2:100/100  3:97/99  4:97/99 | pooled symbols 99.4
+                              first 90% at 1300 | curve(port_off_words_right_pct): 1 2 9 7 41 61 62 81 89 64 88 85 95 98 97 | 256s size 207,880
+  s1 general_only/gru       both_on     1:100/100  2:100/100  3:97/99  4:95/99 | pooled symbols 99.3
+                              first 90% at 1300 | curve(both_on_words_right_pct): 1 1 8 9 33 54 54 73 87 59 87 78 92 98 98 | 256s size 207,880
+  s1 general_only/gru       general_off 1:11/11  2:0/7  3:0/13  4:0/12 | pooled symbols 10.9
+                              first 90% at None | curve(general_off_words_right_pct): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | 256s size 207,880
+
+==== E6 pointer from raw pixels (within 0.75 of a cell)
+  s1 circuit  unseen cells: 75.8% (end distance 0.47) | seen cells: 99.7% | floor 2.5% | hand-written 100% | at 8 steps 75.2%
+       first 90% at None | curve: 66 70 71 71 70 73 70 70 71 73 76 74 76 75 78 | 380s size 397,076
+       example: start [5.32, 4.57] goal [0.0, 3.97] path [[3.48, 4.15], [1.68, 3.96], [0.6, 3.87], [0.41, 4.09], [0.57, 3.89], [0.5, 4.05], [0.57, 3.93], [0.51, 4.02], [0.56, 3.95], [0.52, 4.0], [0.55, 3.96], [0.53, 4.0]]
+       example: start [3.63, 3.64] goal [0.0, 1.21] path [[1.77, 1.89], [0.32, 0.73], [0.0, 0.79], [0.0, 0.17], [0.0, 0.04], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0]]
+  s1 gru      unseen cells: 93.8% (end distance 0.12) | seen cells: 100.0% | floor 2.5% | hand-written 100%
+       first 90% at 300 | curve: 88 88 91 91 91 92 93 93 94 94 94 94 95 95 95 | 85s size 296,962
+  s2 circuit  unseen cells: 64.8% (end distance 0.56) | seen cells: 99.7% | floor 2.5% | hand-written 100% | at 8 steps 64.7%
+       first 90% at None | curve: 52 59 59 64 61 60 60 59 59 58 62 64 64 64 66 | 295s size 397,076
+       example: start [5.32, 4.57] goal [0.0, 3.97] path [[3.48, 4.02], [1.65, 3.88], [0.3, 4.03], [0.12, 3.84], [0.0, 3.88], [0.0, 3.83], [0.0, 3.86], [0.0, 3.85], [0.0, 3.85], [0.0, 3.85], [0.0, 3.85], [0.0, 3.85]]
+       example: start [3.63, 3.64] goal [0.0, 1.21] path [[1.81, 1.9], [0.34, 0.97], [0.0, 0.81], [0.0, 0.79], [0.0, 0.77], [0.0, 0.77], [0.0, 0.77], [0.0, 0.77], [0.0, 0.77], [0.0, 0.77], [0.0, 0.77], [0.0, 0.77]]
+  s2 gru      unseen cells: 94.3% (end distance 0.13) | seen cells: 100.0% | floor 2.5% | hand-written 100%
+       first 90% at 500 | curve: 86 88 89 89 90 92 92 93 94 94 95 95 95 95 95 | 53s size 296,962
+  s3 circuit  unseen cells: 74.4% (end distance 0.49) | seen cells: 99.9% | floor 2.5% | hand-written 100% | at 8 steps 74.1%
+       first 90% at None | curve: 60 62 66 70 74 72 77 75 72 73 75 69 76 76 76 | 290s size 397,076
+       example: start [5.32, 4.57] goal [0.0, 3.97] path [[3.45, 3.9], [1.64, 3.98], [0.82, 4.07], [0.95, 4.19], [0.99, 4.25], [0.91, 4.26], [0.92, 4.22], [0.95, 4.24], [0.94, 4.26], [0.92, 4.24], [0.94, 4.24], [0.94, 4.25]]
+       example: start [3.63, 3.64] goal [0.0, 1.21] path [[1.81, 1.85], [0.61, 0.76], [0.89, 1.25], [0.57, 0.64], [0.87, 1.16], [0.6, 0.79], [0.91, 1.25], [0.57, 0.65], [0.88, 1.17], [0.6, 0.78], [0.91, 1.25], [0.57, 0.66]]
+  s3 gru      unseen cells: 94.9% (end distance 0.12) | seen cells: 100.0% | floor 2.5% | hand-written 100%
+       first 90% at 500 | curve: 86 86 89 90 92 92 92 93 94 95 95 95 95 95 95 | 47s size 296,962
+
+==== E7 go to the named target
+  s1 circuit  unseen cells: 52.0% (end distance 1.42) | seen cells: 91.4% | floor 5.5% | hand-written 100% | at 8 steps 51.7% | on the other 4.5% | told big 75% told small 27%
+       first 90% at None | curve: 9 10 13 14 17 20 28 34 32 40 41 45 46 49 52 | 588s size 399,144
+       example: start [5.32, 4.57] goal [0.0, 3.97] path [[3.55, 4.7], [1.88, 4.61], [0.96, 4.44], [0.5, 4.25], [1.0, 4.07], [0.54, 4.06], [0.84, 3.98], [0.82, 3.95], [0.79, 3.94], [0.8, 3.93], [0.79, 3.93], [0.79, 3.93]]
+       example: start [3.63, 3.64] goal [0.0, 1.21] path [[3.71, 2.24], [3.09, 1.34], [2.56, 1.11], [2.52, 0.87], [2.57, 1.08], [2.58, 0.9], [2.59, 1.05], [2.57, 0.94], [2.57, 1.02], [2.56, 0.95], [2.56, 1.02], [2.56, 0.95]]
+  s1 gru      unseen cells: 78.9% (end distance 0.76) | seen cells: 100.0% | floor 5.5% | hand-written 100% | on the other 1.2% | told big 98% told small 58%
+       first 90% at None | curve: 31 50 66 62 70 71 71 72 74 75 76 68 75 76 78 | 133s size 298,498
+
+==== x1_long_typing_s1: x1_long_typing seed 1, 6000 updates, lr scale 1.0, 1920s
+  final: 1:100/100  2:100/100  3:91/97  4:78/94  5:63/92  6:56/91  8:0/24  10:0/17 | pooled symbols 94.82
+  curve(words right, mark length): 0 0 0 0 0 0 0 2 2 5 9 7 2 37 31 31 30 52 45 60 30 46 0 5 58 66 59 78 80 84 42 27 75 86 88 87 87 89 83 88 2 7 10 34 1 35 49 50 37 52 53 67 70 78 78 79 84 83 81 79
+
+==== x2_level_ladder_s1: x2_level_ladder seed 1, 1500 updates, lr scale 1.0, 1041s
+  final: 1:100/100  2:29/59  3:13/58  4:4/53 | pooled symbols 56.7
+  curve(words right, mark length): 0 1 1 2 6 10 6 4 8 4 8 5 4 9 15
+
+==== x3_soft_pixels_s1: x3_soft_pixels seed 1, 1500 updates, lr scale 1.0, 272s
+  final: unseen cells 71.48% (end distance 0.475) | seen cells 99.9% | at 8 steps 71.39%
+  curve(on target, unseen cells): 58 68 73 69 68 63 65 65 67 69 70 72 72 73 73
+
+==== x4_lanes_labelled_lr03_s1: x4_lanes_labelled seed 1, 1500 updates, lr scale 0.3, 606s
+  final: 1:100/100  2:21/60  3:41/77  4:38/80 | pooled symbols 72.61
+  curve(words right, mark length): 0 6 48 52 41 21 12 15 20 15 21 23 44 46 43
+
+==== x4_pointer_lr03_s1: x4_pointer seed 1, 1500 updates, lr scale 0.3, 520s
+  final: unseen cells 72.46% (end distance 0.489) | seen cells 98.83% | at 8 steps 73.05%
+  curve(on target, unseen cells): 11 55 66 73 68 73 75 70 71 70 71 71 73 73 74
+
+==== x4_typing_lr03_s1: x4_typing seed 1, 1500 updates, lr scale 0.3, 602s
+  final: 1:100/100  2:8/54  3:1/38  4:1/37  5:15/73  6:0/46  8:0/27  10:0/19 | pooled symbols 49.68
+  curve(words right, mark length): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+==== b1_first s1  (189.2 s)
+  saved_file_mb: 5.06
+  curve(words right, 4-symbol): 50:0.0 100:0.0 150:0.4 200:0.4 250:0.4 300:0.0 350:1.2 400:0.8 450:0.4 500:1.6 550:1.2 600:0.4 650:1.6 700:1.6 750:1.2
+  curve(loss): 2.7691 2.5772 1.4993 1.1038 1.0065 0.9634 0.9286 0.8999 0.8767 0.8500 0.8165 0.7745 0.7542 0.7218 0.7026
+
+==== b1_second_no_notes s1  (196.6 s)
+  loaded_circuit_types_the_same_symbols: True
+  largest_output_voltage_difference: 0.0
+  test_symbols_compared: 4096
+  curve(words right, 4-symbol): 800:1.6 850:2.3 900:3.1 950:3.5 1000:4.7 1050:5.9 1100:5.5 1150:7.4 1200:4.7 1250:5.9 1300:9.4 1350:26.6 1400:23.4 1450:27.7 1500:28.9
+  curve(loss): 0.6951 0.6688 0.6470 0.6710 0.6139 0.6255 0.5816 0.5535 0.5258 0.8277 0.5382 0.4985 0.4591 0.4513 0.4415
+  final: 1:100/100  2:100/100  3:77/92  4:30/79  5:33/82  6:2/66  8:0/21  10:0/18
+
+==== b1_second s1  (197.2 s)
+  loaded_circuit_types_the_same_symbols: True
+  largest_output_voltage_difference: 0.0
+  test_symbols_compared: 4096
+  curve(words right, 4-symbol): 800:0.8 850:1.6 900:4.3 950:4.7 1000:5.1 1050:16.8 1100:6.2 1150:12.9 1200:7.0 1250:12.5 1300:28.1 1350:36.3 1400:30.9 1450:35.2 1500:37.5
+  curve(loss): 0.7133 0.6723 0.6477 0.6952 0.6107 0.6132 0.5640 0.5207 0.4853 0.5520 0.6755 0.4811 0.4271 0.4174 0.4053
+  final: 1:100/100  2:100/100  3:80/93  4:38/82  5:40/85  6:5/70  8:0/22  10:0/17
+
+==== b1_straight s1  (389.1 s)
+  curve(words right, 4-symbol): 50:0.0 100:0.0 150:0.4 200:0.4 250:0.4 300:0.0 350:1.2 400:0.8 450:0.4 500:1.6 550:1.2 600:0.4 650:1.6 700:1.6 750:1.2 800:0.8 850:1.6 900:4.3 950:4.7 1000:5.1 1050:16.8 1100:6.2 1150:12.9 1200:7.0 1250:12.5 1300:28.1 1350:36.3 1400:30.9 1450:35.2 1500:37.5
+  curve(loss): 2.7691 2.5772 1.4993 1.1038 1.0065 0.9634 0.9286 0.8999 0.8767 0.8500 0.8165 0.7745 0.7542 0.7218 0.7026 0.7133 0.6723 0.6477 0.6952 0.6107 0.6132 0.5640 0.5207 0.4853 0.5520 0.6755 0.4811 0.4271 0.4174 0.4053
+  final: 1:100/100  2:100/100  3:80/93  4:38/82  5:40/85  6:5/70  8:0/22  10:0/17
+
+==== b2_a s1  (487.6 s)
+  links 298,626 -> 853,022; new links start at -8.5
+  typing before surgery : 1:100/100  2:100/100  3:82/94  4:37/82  5:39/85  6:7/71  8:0/24  10:0/18 | pooled symbols 86.2
+  typing after surgery  : 1:100/100  2:100/100  3:80/93  4:41/82  5:41/85  6:4/69  8:0/24  10:0/17 | pooled symbols 85.97   same typed symbols 98.9%
+  typing at the end     : 1:94/94  2:22/59  3:5/47  4:1/28  5:0/16  6:0/15  8:0/14  10:0/13 | pooled symbols 32.89   same typed symbols as after surgery 42.77%
+  pointer after surgery : 2.05% (end distance 3.595)
+  pointer at the end    : unseen 48.54% (end distance 0.729) seen 99.51%
+  curve: 100:52/3 200:51/1 300:52/0 400:50/0 500:48/0 600:47/0 700:41/0 800:52/0 900:44/0 1000:51/0   (pointer on target / typing 4-symbol words)
+
+==== b2_b s1  (614.6 s)
+  links 298,626 -> 853,022; new links start at -8.5
+  typing before surgery : 1:100/100  2:100/100  3:82/94  4:37/82  5:39/85  6:7/71  8:0/24  10:0/18 | pooled symbols 86.2
+  typing after surgery  : 1:100/100  2:100/100  3:80/93  4:41/82  5:41/85  6:4/69  8:0/24  10:0/17 | pooled symbols 85.97   same typed symbols 98.9%
+  typing at the end     : 1:100/100  2:100/100  3:91/97  4:74/93  5:73/94  6:48/89  8:0/28  10:0/21 | pooled symbols 94.6   same typed symbols as after surgery 93.33%
+  pointer after surgery : 2.05% (end distance 3.595)
+  pointer at the end    : unseen 55.27% (end distance 0.707) seen 99.71%
+  curve: 100:48/20 200:49/26 300:49/55 400:50/46 500:46/49 600:46/57 700:52/54 800:54/65 900:60/71 1000:59/78   (pointer on target / typing 4-symbol words)
+
+==== b2_c s1  (435.9 s)
+  links 298,626 -> 853,022; new links start at -30.0
+  typing before surgery : 1:100/100  2:100/100  3:82/94  4:37/82  5:39/85  6:7/71  8:0/24  10:0/18 | pooled symbols 86.2
+  typing after surgery  : 1:100/100  2:100/100  3:82/94  4:37/82  5:39/85  6:7/71  8:0/24  10:0/18 | pooled symbols 86.2   same typed symbols 100.0%
+  typing at the end     : 1:100/100  2:100/100  3:82/94  4:37/82  5:39/85  6:7/71  8:0/24  10:0/18 | pooled symbols 86.2   same typed symbols as after surgery 100.0%
+  pointer after surgery : 1.95% (end distance 3.595)
+  pointer at the end    : unseen 51.17% (end distance 0.731) seen 99.51%
+  curve: 100:50/39 200:50/39 300:50/39 400:41/39 500:51/39 600:43/39 700:40/39 800:50/39 900:50/39 1000:52/39   (pointer on target / typing 4-symbol words)
+
+==== b3_pic_half_alone s1  (513.8 s)
+  lanes: 128 dedicated + 32 general; links 429,328, deleted 132,096, kept 297,232
+  before the cut, everything on : 67.09 (end distance 0.564, not moving 2.54%)
+  dedicated lanes switched off  : 74.12 (end distance 0.463, not moving 2.54%)
+  dedicated lanes cut out       : 63.67 (end distance 0.593, not moving 2.54%)   => keeps 94.9% of its score
+  after the top-up              : 72.75 (end distance 0.465, not moving 2.54%)   => +5.66 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.01390, mean change 0.00050, changed by > 0.01: 0.81%, match 0.99937
+  curve(port_off_on_target_pct): 40 35 39 43 46 55 64 58 59 51 49 70 74 75 76
+  curve(port_off_end_distance): 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+  curve(both_on_on_target_pct): 38 36 40 42 39 43 54 47 53 45 55 58 55 57 68
+
+==== b3_pic_half_control s1  (661.7 s)
+  lanes: 128 dedicated + 32 general; links 429,328, deleted 132,096, kept 297,232
+  before the cut, everything on : 87.3 (end distance 0.315, not moving 2.54%)
+  dedicated lanes switched off  : 35.55 (end distance 1.043, not moving 2.54%)
+  dedicated lanes cut out       : 27.34 (end distance 1.119, not moving 2.54%)   => keeps 31.3% of its score
+  after the top-up              : 34.86 (end distance 1.037, not moving 2.54%)   => -52.44 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.01159, mean change 0.00043, changed by > 0.01: 0.751%, match 0.99895
+  curve(port_off_on_target_pct): 29 26 23 30 31 29 27 29 33 36 34 36 36 36 37
+  curve(port_off_end_distance): 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+  curve(both_on_on_target_pct): 68 74 71 74 79 81 83 84 85 86 88 88 89 89 89
+
+==== b3_pic_half_dropout s1  (618.2 s)
+  lanes: 128 dedicated + 32 general; links 429,328, deleted 132,096, kept 297,232
+  before the cut, everything on : 77.15 (end distance 0.467, not moving 2.54%)
+  dedicated lanes switched off  : 35.45 (end distance 0.869, not moving 2.54%)
+  dedicated lanes cut out       : 32.62 (end distance 0.9, not moving 2.54%)   => keeps 42.3% of its score
+  after the top-up              : 35.55 (end distance 0.896, not moving 2.54%)   => -41.6 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.01372, mean change 0.00056, changed by > 0.01: 0.947%, match 0.99929
+  curve(port_off_on_target_pct): 40 23 41 39 39 45 40 44 33 15 8 36 17 36 38
+  curve(port_off_end_distance): 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+  curve(both_on_on_target_pct): 60 65 69 75 78 80 79 78 79 40 68 71 69 80 80
+
+==== b3_pic_quarter_control s1  (466.9 s)
+  lanes: 128 dedicated + 8 general; links 404,560, deleted 132,096, kept 272,464
+  before the cut, everything on : 80.96 (end distance 0.452, not moving 2.54%)
+  dedicated lanes switched off  : 4.0 (end distance 2.442, not moving 2.54%)
+  dedicated lanes cut out       : 4.59 (end distance 2.445, not moving 2.54%)   => keeps 5.7% of its score
+  after the top-up              : 24.22 (end distance 1.462, not moving 2.54%)   => -56.74 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.00882, mean change 0.00067, changed by > 0.01: 0.885%, match 0.9947
+  curve(port_off_on_target_pct): 16 8 12 8 5 4 4 2 3 3 3 3 3 3 3
+  curve(port_off_end_distance): 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+  curve(both_on_on_target_pct): 56 73 74 73 72 73 76 78 86 83 77 81 82 82 82
+
+==== b3_pic_quarter_dropout s1  (662.3 s)
+  lanes: 128 dedicated + 8 general; links 404,560, deleted 132,096, kept 272,464
+  before the cut, everything on : 67.87 (end distance 0.553, not moving 2.54%)
+  dedicated lanes switched off  : 33.4 (end distance 0.947, not moving 2.54%)
+  dedicated lanes cut out       : 30.37 (end distance 1.013, not moving 2.54%)   => keeps 44.7% of its score
+  after the top-up              : 32.03 (end distance 0.957, not moving 2.54%)   => -35.84 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.00950, mean change 0.00044, changed by > 0.01: 0.385%, match 0.99917
+  curve(port_off_on_target_pct): 21 12 17 18 31 29 31 32 28 26 29 34 30 37 34
+  curve(port_off_end_distance): 2 2 2 1 1 1 1 1 1 1 1 1 1 1 1
+  curve(both_on_on_target_pct): 40 59 61 68 59 55 62 65 69 72 70 71 71 71 70
+
+==== b3_text4_alone s1  (903.3 s)
+  lanes: 8 dedicated + 4 general; links 284,320, deleted 8,448, kept 275,872
+  before the cut, everything on : 15.43 (symbols 55.86)
+  dedicated lanes switched off  : 32.23 (symbols 70.9)
+  dedicated lanes cut out       : 32.81 (symbols 71.09)   => keeps 212.6% of its score
+  after the top-up              : 28.12 (symbols 67.06)   => +12.69 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.02216, mean change 0.00111, changed by > 0.01: 2.569%, match 0.99882
+  curve(port_off_words_right_pct): 4 17 20 19 16 16 25 32 11 8 25 32 28 38 32
+  curve(both_on_words_right_pct): 4 9 13 17 18 11 15 17 11 9 14 13 10 22 15
+
+==== b3_text4_control s1  (763.9 s)
+  lanes: 8 dedicated + 4 general; links 284,320, deleted 8,448, kept 275,872
+  before the cut, everything on : 84.38 (symbols 94.79)
+  dedicated lanes switched off  : 0.0 (symbols 15.56)
+  dedicated lanes cut out       : 0.0 (symbols 12.24)   => keeps 0.0% of its score
+  after the top-up              : 0.0 (symbols 18.55)   => -84.38 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.01927, mean change 0.00185, changed by > 0.01: 4.098%, match 0.99644
+  curve(port_off_words_right_pct): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  curve(both_on_words_right_pct): 9 4 11 22 25 28 48 70 71 63 84 86 70 56 84
+
+==== b3_text4_control s2  (1053.1 s)
+  lanes: 8 dedicated + 4 general; links 284,320, deleted 8,448, kept 275,872
+  before the cut, everything on : 86.33 (symbols 95.44)
+  dedicated lanes switched off  : 0.0 (symbols 19.01)
+  dedicated lanes cut out       : 0.39 (symbols 13.35)   => keeps 0.5% of its score
+  after the top-up              : 0.0 (symbols 22.85)   => -86.33 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.02124, mean change 0.00312, changed by > 0.01: 6.618%, match 0.99295
+  curve(port_off_words_right_pct): 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0
+  curve(both_on_words_right_pct): 10 21 22 28 37 44 38 40 58 63 67 53 83 58 86
+
+==== b3_text4_control s3  (1048.4 s)
+  lanes: 8 dedicated + 4 general; links 284,320, deleted 8,448, kept 275,872
+  before the cut, everything on : 85.55 (symbols 95.18)
+  dedicated lanes switched off  : 0.0 (symbols 19.34)
+  dedicated lanes cut out       : 0.0 (symbols 14.26)   => keeps 0.0% of its score
+  after the top-up              : 0.0 (symbols 18.49)   => -85.55 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.01863, mean change 0.00152, changed by > 0.01: 3.323%, match 0.99749
+  curve(port_off_words_right_pct): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  curve(both_on_words_right_pct): 4 11 11 16 11 25 50 63 68 45 50 62 51 66 86
+
+==== b3_text4_dropout s1  (894.1 s)
+  lanes: 8 dedicated + 4 general; links 284,320, deleted 8,448, kept 275,872
+  before the cut, everything on : 42.77 (symbols 79.04)
+  dedicated lanes switched off  : 29.69 (symbols 69.08)
+  dedicated lanes cut out       : 28.71 (symbols 68.88)   => keeps 67.1% of its score
+  after the top-up              : 33.79 (symbols 70.9)   => -8.98 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.02015, mean change 0.00077, changed by > 0.01: 1.63%, match 0.99936
+  curve(port_off_words_right_pct): 5 1 10 15 14 12 17 21 18 20 11 30 30 31 30
+  curve(both_on_words_right_pct): 15 8 27 34 33 33 22 24 28 33 23 42 39 46 43
+
+==== b3_text4_dropout s2  (1055.7 s)
+  lanes: 8 dedicated + 4 general; links 284,320, deleted 8,448, kept 275,872
+  before the cut, everything on : 45.51 (symbols 79.17)
+  dedicated lanes switched off  : 35.55 (symbols 70.31)
+  dedicated lanes cut out       : 34.77 (symbols 70.51)   => keeps 76.4% of its score
+  after the top-up              : 35.55 (symbols 70.05)   => -9.96 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.02038, mean change 0.00086, changed by > 0.01: 1.903%, match 0.99919
+  curve(port_off_words_right_pct): 4 6 8 6 10 16 11 19 18 22 26 19 27 30 36
+  curve(both_on_words_right_pct): 5 13 21 21 37 38 30 36 23 25 28 17 39 45 46
+
+==== b3_text4_dropout s3  (1045.6 s)
+  lanes: 8 dedicated + 4 general; links 284,320, deleted 8,448, kept 275,872
+  before the cut, everything on : 46.68 (symbols 79.49)
+  dedicated lanes switched off  : 27.15 (symbols 69.4)
+  dedicated lanes cut out       : 28.52 (symbols 69.86)   => keeps 61.1% of its score
+  after the top-up              : 31.84 (symbols 70.7)   => -14.84 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.01999, mean change 0.00100, changed by > 0.01: 2.18%, match 0.99882
+  curve(port_off_words_right_pct): 2 1 4 11 6 14 14 24 18 23 23 33 35 27 27
+  curve(both_on_words_right_pct): 6 8 16 21 23 25 24 34 29 38 40 54 48 41 47
+
+==== b3_text_control s1  (730.4 s)
+  lanes: 8 dedicated + 1 general; links 281,152, deleted 8,448, kept 272,704
+  before the cut, everything on : 80.86 (symbols 93.29)
+  dedicated lanes switched off  : 0.0 (symbols 9.24)
+  dedicated lanes cut out       : 0.0 (symbols 16.47)   => keeps 0.0% of its score
+  after the top-up              : 0.0 (symbols 9.77)   => -80.86 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.01721, mean change 0.00115, changed by > 0.01: 2.445%, match 0.99843
+  curve(port_off_words_right_pct): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  curve(both_on_words_right_pct): 27 18 15 30 29 27 32 54 65 52 73 53 64 55 81
+
+==== b3_text_dropout s1  (714.5 s)
+  lanes: 8 dedicated + 1 general; links 281,152, deleted 8,448, kept 272,704
+  before the cut, everything on : 20.7 (symbols 66.41)
+  dedicated lanes switched off  : 5.47 (symbols 51.04)
+  dedicated lanes cut out       : 0.98 (symbols 25.0)   => keeps 4.7% of its score
+  after the top-up              : 12.3 (symbols 55.47)   => -8.4 points against before the cut
+  top-up: 150 updates; kept links' mean conductance 0.01449, mean change 0.00089, changed by > 0.01: 1.714%, match 0.99818
+  curve(port_off_words_right_pct): 0 1 2 1 1 1 0 4 6 3 5 9 7 3 5
+  curve(both_on_words_right_pct): 4 6 22 23 20 13 20 17 33 20 20 22 35 28 21

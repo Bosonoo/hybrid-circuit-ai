@@ -1,0 +1,265 @@
+{
+  "held_chars": 300000,
+  "steps_per_char": 4,
+  "models": {
+    "transformer_10.8M_ctx256": {
+      "reported_bits": 1.0699,
+      "rescored_bits": 1.0699,
+      "loss_by_position_after_fresh_start": {
+        "1-5": 2.2844,
+        "6-10": 1.3911,
+        "11-20": 1.2247,
+        "21-50": 1.127,
+        "51-100": 1.0621,
+        "101-200": 1.0078,
+        "201-256": 0.993
+      },
+      "swap_test_context_chars": 156,
+      "swap_test_bits_by_true_context_kept": {
+        "0": 1.4319,
+        "10": 1.2108,
+        "25": 1.1506,
+        "50": 1.0965,
+        "100": 1.0317,
+        "156": 0.9954
+      },
+      "fact_tests": {
+        "right away": {
+          "recall": {
+            "right": 131,
+            "of": 600,
+            "pct": 21.8
+          },
+          "bind_first": {
+            "right": 152,
+            "of": 292,
+            "pct": 52.1
+          },
+          "bind_second": {
+            "right": 164,
+            "of": 308,
+            "pct": 53.2
+          },
+          "binding_overall_pct": 52.7
+        },
+        "after ~55 characters": {
+          "recall": {
+            "right": 139,
+            "of": 600,
+            "pct": 23.2
+          },
+          "bind_first": {
+            "right": 124,
+            "of": 285,
+            "pct": 43.5
+          },
+          "bind_second": {
+            "right": 146,
+            "of": 315,
+            "pct": 46.3
+          },
+          "binding_overall_pct": 45.0
+        },
+        "after ~150 characters": {
+          "recall": {
+            "right": 115,
+            "of": 600,
+            "pct": 19.2
+          },
+          "bind_first": {
+            "right": 157,
+            "of": 305,
+            "pct": 51.5
+          },
+          "bind_second": {
+            "right": 141,
+            "of": 295,
+            "pct": 47.8
+          },
+          "binding_overall_pct": 49.7
+        }
+      },
+      "samples": [
+        "Once upon a time there was a little girl called Susie. She was three years old and loved to explore the world. Every day, Susie would go near the world, but she wanted to see what would happen.\nSusie was still caught up with the world! Susie was so excited she had started lou",
+        "Once upon a time, there was a house named Papa. Papa was very tall, but she knew she had to come back soon. She carefully burned her best to go away. Every day, Jack and his new friend went home with the ladder and Lucy was so happy.\nOne day, Jack saw some other animals and p",
+        "One day, Tom had a red car. Mia had a blue car. Tom's car was very important. Tom wanted to play with Mia, but he couldn't get the flower. Tom and Mia started to cry. Mia was angry "
+      ],
+      "seconds": 15.1
+    },
+    "locked_flat_4096_33.0M": {
+      "reported_bits": 1.2831,
+      "rescored_bits": 1.2831,
+      "loss_by_position_after_fresh_start": {
+        "1-5": 3.4716,
+        "6-10": 1.5701,
+        "11-20": 1.433,
+        "21-50": 1.3184,
+        "51-100": 1.304,
+        "101-200": 1.2908,
+        "201-300": 1.2715,
+        "301-450": 1.2695,
+        "451-600": 1.2865
+      },
+      "swap_test_context_chars": 500,
+      "swap_test_bits_by_true_context_kept": {
+        "0": 1.54,
+        "10": 1.3499,
+        "25": 1.3297,
+        "50": 1.3112,
+        "100": 1.2942,
+        "200": 1.2863,
+        "500": 1.2851
+      },
+      "fact_tests": {
+        "right away": {
+          "recall": {
+            "right": 123,
+            "of": 600,
+            "pct": 20.5
+          },
+          "bind_first": {
+            "right": 143,
+            "of": 292,
+            "pct": 49.0
+          },
+          "bind_second": {
+            "right": 158,
+            "of": 308,
+            "pct": 51.3
+          },
+          "binding_overall_pct": 50.2
+        },
+        "after ~55 characters": {
+          "recall": {
+            "right": 121,
+            "of": 600,
+            "pct": 20.2
+          },
+          "bind_first": {
+            "right": 127,
+            "of": 285,
+            "pct": 44.6
+          },
+          "bind_second": {
+            "right": 147,
+            "of": 315,
+            "pct": 46.7
+          },
+          "binding_overall_pct": 45.7
+        },
+        "after ~150 characters": {
+          "recall": {
+            "right": 120,
+            "of": 600,
+            "pct": 20.0
+          },
+          "bind_first": {
+            "right": 156,
+            "of": 305,
+            "pct": 51.1
+          },
+          "bind_second": {
+            "right": 144,
+            "of": 295,
+            "pct": 48.8
+          },
+          "binding_overall_pct": 50.0
+        }
+      },
+      "samples": [
+        "Once upon a time and jump into the sky.\nSara and Ben were happy. She pointed to the park and danced around the park. They pull the cars together in the living fun together. Lily's mom hugged the boy and said, \"I do!\" Ben said. \"You are patient and a snuck until the ball took ",
+        "Once upon a time that he did not spin.\nOne day, Jack was scared along better. The man was having a new friend. \nSuddenly, the girl smiled and said, \"I don't know what it was now.\"\nBen was sad even too fast and too clean up the top. He put a cold bag to find a delicious puppy ",
+        "One day, Tom had a red car. Mia had a blue car. Tom's car was going to meet the store. He took her store, and the truck has to be helping him and mixed it all the calm and tell. She"
+      ],
+      "seconds": 85.5
+    },
+    "parallel_2organ_5120_31.3M": {
+      "reported_bits": 1.2963,
+      "rescored_bits": 1.2963,
+      "loss_by_position_after_fresh_start": {
+        "1-5": 3.3878,
+        "6-10": 1.5626,
+        "11-20": 1.4412,
+        "21-50": 1.3345,
+        "51-100": 1.3187,
+        "101-200": 1.3007,
+        "201-300": 1.2805,
+        "301-450": 1.2862,
+        "451-600": 1.3027
+      },
+      "swap_test_context_chars": 500,
+      "swap_test_bits_by_true_context_kept": {
+        "0": 1.5491,
+        "10": 1.3611,
+        "25": 1.3407,
+        "50": 1.3246,
+        "100": 1.3116,
+        "200": 1.3036,
+        "500": 1.3019
+      },
+      "fact_tests": {
+        "right away": {
+          "recall": {
+            "right": 125,
+            "of": 600,
+            "pct": 20.8
+          },
+          "bind_first": {
+            "right": 150,
+            "of": 292,
+            "pct": 51.4
+          },
+          "bind_second": {
+            "right": 165,
+            "of": 308,
+            "pct": 53.6
+          },
+          "binding_overall_pct": 52.5
+        },
+        "after ~55 characters": {
+          "recall": {
+            "right": 133,
+            "of": 600,
+            "pct": 22.2
+          },
+          "bind_first": {
+            "right": 128,
+            "of": 285,
+            "pct": 44.9
+          },
+          "bind_second": {
+            "right": 140,
+            "of": 315,
+            "pct": 44.4
+          },
+          "binding_overall_pct": 44.7
+        },
+        "after ~150 characters": {
+          "recall": {
+            "right": 115,
+            "of": 600,
+            "pct": 19.2
+          },
+          "bind_first": {
+            "right": 153,
+            "of": 305,
+            "pct": 50.2
+          },
+          "bind_second": {
+            "right": 147,
+            "of": 295,
+            "pct": 49.8
+          },
+          "binding_overall_pct": 50.0
+        }
+      },
+      "samples": [
+        "Once upon a time there was a nice duck. She was very happy and he loved the jar. \nThe park was very sad and ready. The people in the house could protect. \nThe family hugged the bee to build a special friend. But then the sun be safe that said that about it said to Lily. \nSue ",
+        "Once upon a time, there was a house had never listen to her. One day, she started to play with her new friends.\nShe wanted to go home to explore and be so curious. She tried to tea water. It helped the colorful tree and the captain came, so he knew she felt much fun.\nAs they ",
+        "One day, Tom had a red car. Mia had a blue car. Tom's car was eaten and missed her and saw a big dog name-house. He knew he was hurt. When he realized she would never see where she "
+      ],
+      "seconds": 75.7
+    }
+  },
+  "total_seconds": 177.8
+}

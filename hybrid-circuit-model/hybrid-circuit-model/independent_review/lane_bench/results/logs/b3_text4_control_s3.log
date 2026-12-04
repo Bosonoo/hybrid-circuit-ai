@@ -1,0 +1,22 @@
+[b3_text4_control s3] device cpu
+[b3 text4 control s3] lanes in 13, dedicated lanes 8, links 284,874
+    upd   100/1500 loss=1.2981 {'port_off_words_right_pct': 0.39, 'both_on_words_right_pct': 4.49} | 95s
+    upd   200/1500 loss=0.6903 {'port_off_words_right_pct': 0.39, 'both_on_words_right_pct': 10.55} | 191s
+    upd   300/1500 loss=0.5845 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 10.74} | 283s
+    upd   400/1500 loss=0.4907 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 16.21} | 376s
+    upd   500/1500 loss=0.4109 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 11.13} | 468s
+    upd   600/1500 loss=0.3606 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 24.61} | 528s
+    upd   700/1500 loss=0.3164 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 50.39} | 588s
+    upd   800/1500 loss=0.2567 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 62.7} | 648s
+    upd   900/1500 loss=0.1964 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 67.58} | 708s
+    upd  1000/1500 loss=0.1953 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 45.12} | 768s
+    upd  1100/1500 loss=0.2945 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 49.8} | 828s
+    upd  1200/1500 loss=0.2524 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 61.91} | 885s
+    upd  1300/1500 loss=0.1719 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 51.17} | 944s
+    upd  1400/1500 loss=0.1374 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 66.21} | 997s
+    upd  1500/1500 loss=0.0913 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 85.55} | 1048s
+    upd    50/150 loss=5.7357 {'port_off_words_right_pct': 0.98, 'both_on_words_right_pct': 0.98} | 26s
+    upd   100/150 loss=2.9757 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 0.0} | 53s
+    upd   150/150 loss=1.9593 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 0.0} | 79s
+  => [b3_text4_control s3] {"job": "b3_text4_control", "seed": 3, "updates": 1500, "lanes_in": 13, "dedicated_lanes": 8, "general_lanes": 4, "seconds": 1048.4, "score_name": "words_right_pct", "before_cut_everything_on": {"words_right_pct": 85.55, "symbols_right_pct": 95.18, "n": 512}, "dedicated_lanes_switched_off": {"words_right_pct": 0.0, "symbols_right_pct": 19.34, "n": 512}, "dedicated_lanes_cut_out": {"words_right_pct": 0.0, "symbols_right_pct": 14.26, "n": 512}, "links_before_cut": 284320, "links_deleted": 8448, "links_kept": 275872, "after_top_up": {"words_right_pct": 0.0, "symbols_right_pct": 18.49, "n": 512}, "kept_after_cut_pct_of_score": 0.0, "after_top_up_minus_before_points": -85.55}
+exit=0

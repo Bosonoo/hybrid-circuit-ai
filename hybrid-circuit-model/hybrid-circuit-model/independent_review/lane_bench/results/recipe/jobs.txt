@@ -1,0 +1,39 @@
+# round 1 (seed 1, E1 copy-typing, 4,000 updates) - listed in pass_marks_recipe.txt before any run
+e1_base_s1 | recipe.py base --task e1 --seed 1 --updates 4000
+e1_wind0_s1 | recipe.py wind0 --task e1 --seed 1 --updates 4000 --decay-start 0.0
+e1_wind30_s1 | recipe.py wind30 --task e1 --seed 1 --updates 4000 --decay-start 0.3
+e1_wind50_s1 | recipe.py wind50 --task e1 --seed 1 --updates 4000 --decay-start 0.5
+e1_beta2_s1 | recipe.py beta2 --task e1 --seed 1 --updates 4000 --beta2 0.95
+e1_relclip_s1 | recipe.py relclip --task e1 --seed 1 --updates 4000 --rel-clip 1.5
+e1_batch256_s1 | recipe.py batch256 --task e1 --seed 1 --updates 4000 --batch 256
+e1_steps4_s1 | recipe.py steps4 --task e1 --seed 1 --updates 4000 --substeps 4
+e1_slowrest_s1 | recipe.py slowrest --task e1 --seed 1 --updates 4000 --lr-mult 1,0.5,0.5
+# the champion's recipe at the same practice on the other seeds and tests (needed whatever is picked)
+e2_base_s1 | recipe.py base --task e2 --seed 1 --updates 3000
+e1_base_s2 | recipe.py base --task e1 --seed 2 --updates 4000
+e1_base_s3 | recipe.py base --task e1 --seed 3 --updates 4000
+e6_base_s1 | recipe.py base --task e6 --seed 1 --updates 3000
+autopsy_base_s1 | collapse_autopsy.py --name base --seed 1 --from 1780 --stop 2125
+e1_rest1_s1 | recipe.py rest1 --task e1 --seed 1 --updates 4000 --rest-every 1
+e1_rest0_s1 | recipe.py rest0 --task e1 --seed 1 --updates 4000 --rest-every 0
+e1_rest1_steps4_s1 | recipe.py rest1_steps4 --task e1 --seed 1 --updates 4000 --rest-every 1 --substeps 4
+e1_rest0_steps4_s1 | recipe.py rest0_steps4 --task e1 --seed 1 --updates 4000 --rest-every 0 --substeps 4
+e1_rest1_fast_s1 | recipe.py rest1_fast --task e1 --seed 1 --updates 4000 --rest-every 1 --lr-mult 2,2,2
+e1_rest0_fast_s1 | recipe.py rest0_fast --task e1 --seed 1 --updates 4000 --rest-every 0 --lr-mult 2,2,2
+e2_base_s2 | recipe.py base --task e2 --seed 2 --updates 3000
+e2_base_s3 | recipe.py base --task e2 --seed 3 --updates 3000
+e6_base_s2 | recipe.py base --task e6 --seed 2 --updates 3000
+e6_base_s3 | recipe.py base --task e6 --seed 3 --updates 3000
+# the pick (rest0 = frozen start), unchanged: confirmation on seeds 2 and 3, then "does it carry" on E2 and E6
+e1_rest0_s2 | recipe.py rest0 --task e1 --seed 2 --updates 4000 --rest-every 0
+e1_rest0_s3 | recipe.py rest0 --task e1 --seed 3 --updates 4000 --rest-every 0
+e2_rest0_s1 | recipe.py rest0 --task e2 --seed 1 --updates 3000 --rest-every 0
+e2_rest0_s2 | recipe.py rest0 --task e2 --seed 2 --updates 3000 --rest-every 0
+e2_rest0_s3 | recipe.py rest0 --task e2 --seed 3 --updates 3000 --rest-every 0
+e6_rest0_s1 | recipe.py rest0 --task e6 --seed 1 --updates 3000 --rest-every 0
+e6_rest0_s2 | recipe.py rest0 --task e6 --seed 2 --updates 3000 --rest-every 0
+e6_rest0_s3 | recipe.py rest0 --task e6 --seed 3 --updates 3000 --rest-every 0
+# added afterwards, not a candidate: the simplest fixed start (inner and output points all at 0.5 V)
+e1_flat0_s1 | recipe.py flat0 --task e1 --seed 1 --updates 4000 --rest-every 0 --start flat
+e1_flat0_s2 | recipe.py flat0 --task e1 --seed 2 --updates 4000 --rest-every 0 --start flat
+END

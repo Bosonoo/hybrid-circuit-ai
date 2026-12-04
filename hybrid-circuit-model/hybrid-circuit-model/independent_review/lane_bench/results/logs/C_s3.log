@@ -1,0 +1,35 @@
+[e2 labelled/circuit s3] lanes in 9, out 8, size 280,642
+    upd   100/1500 loss=1.1209 {'words_right_pct': 28.12, 'symbols_right_pct': 69.92} | 48s
+    upd   200/1500 loss=0.6133 {'words_right_pct': 19.92, 'symbols_right_pct': 66.28} | 98s
+    upd   300/1500 loss=0.5209 {'words_right_pct': 10.94, 'symbols_right_pct': 61.33} | 147s
+    upd   400/1500 loss=0.4363 {'words_right_pct': 19.92, 'symbols_right_pct': 67.06} | 204s
+    upd   500/1500 loss=0.3738 {'words_right_pct': 16.02, 'symbols_right_pct': 58.59} | 260s
+    upd   600/1500 loss=0.3453 {'words_right_pct': 31.64, 'symbols_right_pct': 71.88} | 319s
+    upd   700/1500 loss=0.3247 {'words_right_pct': 18.75, 'symbols_right_pct': 67.58} | 389s
+    upd   800/1500 loss=0.2875 {'words_right_pct': 46.88, 'symbols_right_pct': 80.73} | 483s
+    upd   900/1500 loss=0.2458 {'words_right_pct': 72.66, 'symbols_right_pct': 89.32} | 576s
+    upd  1000/1500 loss=0.2006 {'words_right_pct': 64.06, 'symbols_right_pct': 87.37} | 669s
+    upd  1100/1500 loss=0.2312 {'words_right_pct': 60.55, 'symbols_right_pct': 84.51} | 763s
+    upd  1200/1500 loss=0.1267 {'words_right_pct': 83.98, 'symbols_right_pct': 93.88} | 842s
+    upd  1300/1500 loss=0.0972 {'words_right_pct': 81.64, 'symbols_right_pct': 93.88} | 901s
+    upd  1400/1500 loss=0.2302 {'words_right_pct': 42.97, 'symbols_right_pct': 71.74} | 960s
+    upd  1500/1500 loss=0.1132 {'words_right_pct': 69.14, 'symbols_right_pct': 88.15} | 1019s
+  => [e2 labelled/circuit s3] 1019s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 72.46, "symbols_right_pct": 86.23, "n": 512}, "3": {"words_right_pct": 66.8, "symbols_right_pct": 87.24, "n": 512}, "4": {"words_right_pct": 78.12, "symbols_right_pct": 94.19, "n": 512}, "pooled_symbols_right_pct_unseen_words": 89.22}}
+[e2 binary/circuit s3] lanes in 5, out 8, size 276,410
+    upd   100/1500 loss=1.7128 {'words_right_pct': 3.52, 'symbols_right_pct': 39.32} | 58s
+    upd   200/1500 loss=1.2485 {'words_right_pct': 9.77, 'symbols_right_pct': 46.48} | 115s
+    upd   300/1500 loss=1.1113 {'words_right_pct': 14.84, 'symbols_right_pct': 58.46} | 172s
+    upd   400/1500 loss=1.0095 {'words_right_pct': 10.55, 'symbols_right_pct': 57.81} | 228s
+    upd   500/1500 loss=0.9082 {'words_right_pct': 13.28, 'symbols_right_pct': 56.64} | 283s
+    upd   600/1500 loss=0.8112 {'words_right_pct': 22.27, 'symbols_right_pct': 64.19} | 333s
+    upd   700/1500 loss=0.7101 {'words_right_pct': 30.08, 'symbols_right_pct': 70.57} | 383s
+    upd   800/1500 loss=0.5997 {'words_right_pct': 31.64, 'symbols_right_pct': 69.14} | 433s
+    upd   900/1500 loss=0.5180 {'words_right_pct': 39.45, 'symbols_right_pct': 73.96} | 477s
+    upd  1000/1500 loss=0.5242 {'words_right_pct': 35.16, 'symbols_right_pct': 68.62} | 510s
+    upd  1100/1500 loss=1.1697 {'words_right_pct': 11.33, 'symbols_right_pct': 55.86} | 544s
+    upd  1200/1500 loss=1.1290 {'words_right_pct': 7.81, 'symbols_right_pct': 41.8} | 578s
+    upd  1300/1500 loss=0.7219 {'words_right_pct': 24.22, 'symbols_right_pct': 69.53} | 611s
+    upd  1400/1500 loss=0.7197 {'words_right_pct': 28.91, 'symbols_right_pct': 69.79} | 642s
+    upd  1500/1500 loss=0.6182 {'words_right_pct': 36.72, 'symbols_right_pct': 74.35} | 671s
+  => [e2 binary/circuit s3] 671s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 28.71, "symbols_right_pct": 64.36, "n": 512}, "3": {"words_right_pct": 33.98, "symbols_right_pct": 72.72, "n": 512}, "4": {"words_right_pct": 18.55, "symbols_right_pct": 72.56, "n": 512}, "pooled_symbols_right_pct_unseen_words": 69.88}}
+exit=0

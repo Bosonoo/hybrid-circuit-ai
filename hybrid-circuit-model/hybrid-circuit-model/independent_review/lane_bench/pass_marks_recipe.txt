@@ -1,0 +1,253 @@
+PASS MARKS FOR THE CALMER-RECIPE TEST
+Written Friday 4 December 2026, 11:32 pm, before the test script exists and before any run.
+
+WHY
+The champion's training recipe, used on the toy circuit, bounces and sometimes collapses. In the long typing run
+(results/x1_long_typing_s1.json) never-practised 4-symbol words went 60% -> 0% at update 2,300 and 88% -> 2% at
+update 4,100. The training loss jumped at the same moments (0.23 -> 1.01, 0.08 -> 0.92), so the falls are real and
+not a quirk of the test. A learning rate cut to 0.3 from the start was much slower, not better.
+Question: is there a simple change to the recipe that makes training steady and reaches the copy-typing mark?
+
+THE TEST
+Task: E1 copy-typing exactly as before (16 symbols, words of 1 to 6 symbols, one word in five never practised,
+256 inner points, 128 words per update unless the recipe says otherwise, circuit only).
+Practice: 4,000 updates for every recipe (the first test had 1,500; the long run reached 89% at 3,800, between collapses).
+Device: the same for every run (the processor, unless the speed check shows the graphics card is needed).
+Checks: every 100 updates on the same 256 never-practised 4-symbol words, as before.
+Final score: the full test at the end, 512 never-practised 4-symbol words, at 4 steps per beat.
+
+MARK 1 (the copy-typing mark, unchanged): final score at least 90%.
+MARK 2 (steady): "largest fall" at most 15 points. Largest fall = the biggest gap, at any check, between the best
+  check so far and that check. (The long run's largest fall was 87 points.)
+A recipe passes only with both.
+
+Reported beside every final score: the same test at 8 steps per beat. A candidate whose 8-step score is more than
+20 points below its 4-step score is set aside as depending on the step size.
+
+WHICH WEIGHTS COUNT
+Every run also keeps a running average of its weights (each update the average moves 1% towards the current
+weights), and that averaged circuit is checked at the same moments and given the same final test.
+"Recipe X" means its ordinary weights. "Recipe X, averaged" is a separate candidate with one more change.
+
+ROUND 1 CANDIDATES (seed 1 only; seed 1 is the development seed)
+R0 base      the champion's recipe unchanged: Adam, rate 0.02 on link weights, 0.01 on gates and capacitors, 0.02 on
+             bias, leak, input gain and output scale; full rate for the first 80% of the run, then a cosine wind-down
+             to 10%; gradient clipped at 1.0; Adam memory 0.9 / 0.999; 2 or 4 steps per beat picked at random.
+R1 wind0     wind-down from the first update (cosine from 100% to 10% across the whole run).
+R2 wind30    full rate for the first 30% of the run, then the same wind-down to 10%.
+R3 wind50    full rate for the first 50%, then the wind-down.
+R4 beta2     Adam's second memory shortened from 0.999 to 0.95 (it then reacts to one unusually large gradient
+             within about 20 updates instead of about 1,000).
+R5 relclip   no update's gradient may be larger than 1.5 times the middle gradient size of the last 100 updates
+             (and never above 1.0).
+R6 batch256  256 words per update instead of 128 (twice the computing).
+R7 steps4    always 4 steps per beat in training, no 2 / 4 mix (about a third more computing).
+R8 slowrest  half rate on everything except the link weights (gates, capacitors, bias, leak, input gain, output scale).
+R1 to R8 each change one thing against R0.
+
+ROUND 2
+At most one more round on seed 1, at most 9 runs, built from what round 1 shows: combinations or strengths of the
+round-1 changes, or one change aimed at what the update-by-update records show happens just before a collapse.
+The list is added to this file, with the clock time, before those runs start.
+
+PICK RULE (fixed now)
+1. Among candidates on seed 1 that pass mark 2, take the highest final score.
+2. Candidates within 3 points of the highest count as tied. A tie goes to the one with fewer changes from the
+   champion's recipe, then to the one that costs less computing.
+3. If nothing passes mark 2: take the smallest largest-fall among candidates whose final score is at least the
+   baseline's, and say plainly that nothing was steady.
+
+CONFIRMATION (the part that counts)
+The picked recipe, unchanged, on seeds 2 and 3, same practice, with the champion's recipe at the same practice on
+those seeds beside it. PASS = both marks on both seeds. Nothing is tuned between seeds. Seed 1 results are
+development results and are reported as such.
+
+DOES IT CARRY (no further tuning)
+The picked recipe on two other tests at twice their original practice (3,000 updates), seeds 1 to 3, with the
+champion's recipe at the same practice beside it:
+ a. E2, one lane per symbol: mark 90% of never-practised 3-symbol words (was 83 / 84 / 67% at 1,500 updates);
+ b. E6, pointer from raw pixels: mark 90% on target at never-practised positions (was 76 / 65 / 74%).
+Steadiness is reported with the same largest-fall measure.
+
+MY PREDICTIONS (written now)
+1. The champion's recipe at 4,000 updates on seed 1 collapses at least once (largest fall over 40 points) and ends
+   between 70 and 90%.
+2. Starting the wind-down earlier removes the collapses but slows learning. My guess: wind30 is the best of the
+   three and ends between 80 and 92%.
+3. Shortening Adam's memory (R4) or capping the step size (R5): an even chance that one of them removes the
+   collapses without costing speed.
+4. batch256: fewer collapses, not none. steps4: no real difference. Averaged weights: a few points better at the
+   end and smoother checks, but they do not prevent a collapse.
+5. Some candidate passes both marks on seed 1: 60%. The pick then passes both marks on both held-out seeds: 40%.
+6. Carry-over: with the calmer recipe E2 one-lane-per-symbol passes 90% on at least two of three seeds; the pointer
+   stays where it was (65 to 76%), because its trouble was new positions, not unsteady training.
+
+
+================================================================================
+ROUND 2 (written at 00:13 on 5 December 2026, before any round-2 run was started)
+================================================================================
+
+What round 1 showed (all nine runs finished; nothing else has been run on this question):
+- Nothing passed mark 1. Finals: base 89.7, steps4 88.7, slowrest 87.9, wind50 87.3, relclip 86.3, wind0 67.2,
+  batch256 66.2, wind30 30.9, beta2 0.2.
+- Only "steps4, averaged" passed mark 2 (largest fall 12); it ended at 88.7. Every other candidate, raw or
+  averaged, had a largest fall of 28 or more. The baseline's was 60.
+- The update-by-update records: of the 16 collapse starts I could find by eye in base, slowrest, wind0 and
+  relclip, 15 fall on an update where the bench recomputes the circuit's resting state. It does that every 10
+  updates, and the resting state is where every word starts from. In the baseline, on those updates the loss is
+  typically 16% above the five updates before it; on all other updates it is typically 3% below. The updates
+  just before a collapse have ordinary losses and ordinary gradients.
+- This recomputing every 10 updates is how my toy bench was written. The champion's own training script takes
+  the resting state once at the start of a stream of text and then carries the state along.
+
+The one new change for round 2 is aimed at that: how often the resting start is recomputed.
+  --rest-every 1   recomputed before every update, so the start always matches the current settings
+  --rest-every 0   never recomputed after the first update ("frozen start"): every word, in practice and in
+                   every test, starts from the resting state of the untrained circuit
+I count these as two strengths of ONE change. The option was in the script before round 1 (value 10 = the bench
+as it was); the value 0 needs a few lines added to the script, and the self-check is re-run after adding them.
+
+The runs: seed 1, E1, 4,000 updates, same device, same checks and same final test as round 1. Six runs:
+  R10 rest1          --rest-every 1
+  R11 rest0          --rest-every 0
+  R12 rest1_steps4   --rest-every 1 --substeps 4
+  R13 rest0_steps4   --rest-every 0 --substeps 4
+  R14 rest1_fast     --rest-every 1 --lr-mult 2,2,2     (all three learning rates doubled: is there headroom?)
+  R15 rest0_fast     --rest-every 0 --lr-mult 2,2,2
+No further runs on seed 1 after these six.
+
+For the tie rule, changes from the champion's recipe are counted like this: rest1 and rest0 are one change each;
+rest*_steps4 and rest*_fast are two; "X, averaged" adds one to X.
+
+Also started now, NOT a candidate and with no part in the pick: an "autopsy" that replays the baseline run on
+seed 1 as far as update 2,125 (past its first two collapses) and records the resting state at every update from
+1,780 on. It is there to explain the cause. It must reproduce the stored loss of every update of the original
+run, or its findings are void.
+
+A flaw in mark 2 that round 1 exposed, left as written: the averaged curve of most runs scores 8 to 18% at update
+300 and about 1% at update 400 (the raw curve is at 0 to 1% at both). That early blip alone can use up the 15
+points and has nothing to do with collapses. The mark stays as it was written. Where an averaged twin fails mark
+2 only because of that blip, I will say so and still count it as a fail.
+
+Predictions for round 2, written before the runs:
+  1. rest0 removes the collapses (largest fall of the raw curve at most 15): 70%.
+  2. rest1 removes them: 40%. If the resting state can jump on a small change of the settings, recomputing it
+     more often does not stop the jump, it only shows it sooner.
+  3. The steady candidates end at 87 to 91%, like round 1's good runs. At least one round-2 candidate passes
+     both marks on seed 1: 45%.
+  4. Doubled rates (fast): reaches 80% sooner; 50% that it stays steady.
+  5. The autopsy shows a few points whose resting value moves by more than 0.2 at the collapse update, rather
+     than a small drift spread over many points: 60%.
+
+Not decided by round 2 and unchanged from above: the pick rule, the confirmation on seeds 2 and 3, and the
+"does it carry" check on E2 and E6.
+
+
+================================================================================
+ROUND 2 JUDGED AND THE PICK MADE (written at 00:49 on 5 December 2026, before any run on seeds 2 or 3
+has been looked at and before any confirmation run was started)
+================================================================================
+
+Seed 1, E1, 4,000 updates. Final % (512 words, 4 steps per beat) / the same at 8 steps / largest fall,
+then the averaged twin:
+  rest0          95.3 / 94.9 /  4     averaged 95.9 / 95.5 / 16
+  rest0_fast     96.9 / 96.9 /  6     averaged 96.9 / 96.5 / 23
+  rest0_steps4   96.3 / 95.3 /  3     averaged 96.1 / 95.7 / 12
+  rest1          95.1 / 94.3 / 27     averaged 94.5 / 93.8 / 19
+  rest1_fast     96.1 / 94.7 / 70     averaged 95.5 / 94.7 / 48
+  rest1_steps4   92.0 / 92.8 /  7     averaged 92.2 / 91.8 / 14
+"rest0, averaged" and "rest0_fast, averaged" fail mark 2 on the early blip alone (16% and 24% at update 300,
+then 0% and 1% at update 400; after that neither is ever more than 2 points below its best). They count as fails.
+
+Pass both marks on seed 1: rest0, rest0_fast, rest0_steps4, rest1_steps4, "rest0_steps4, averaged",
+"rest1_steps4, averaged". From round 1 only "steps4, averaged" passed mark 2, and it failed mark 1 (88.7).
+No candidate is set aside for the 8-step score.
+
+Pick rule, step 1: the highest final among those that pass mark 2 is rest0_fast, 96.9.
+Step 2: within 3 points of it (93.9 or more) are rest0 (95.3), rest0_steps4 (96.3) and "rest0_steps4, averaged"
+(96.1). The one with the fewest changes from the champion's recipe is rest0 (one change).
+
+PICK: rest0. The champion's recipe with the frozen start (--rest-every 0) and nothing else changed.
+
+The autopsy reproduced every stored loss of the baseline run up to update 2,125, so its findings stand. Between
+updates 1,832 and 1,834 the start the current settings would give moved by up to 0.83 V on 218 of the 289 points
+(158 of them by more than 0.2 V). The circuit still worked from the old start (loss 0.30) and not from the new
+one (loss 1.79). The bench adopted the new start at its next recompute, update 1,841, and the score fell to 0%.
+
+Round-2 predictions against what happened:
+  1. Right. rest0 has a largest fall of 4.
+  2. I gave "rest1 removes them" 40%. It did not: largest falls of 27 (rest1) and 70 (rest1_fast).
+  3. Wrong on the level: the steady candidates end at 92 to 97%, not 87 to 91%. Right that at least one passes
+     both marks (four do, before counting averaged twins).
+  4. Right that doubled rates get there sooner (80% at update 1,100 against 1,500 with the frozen start, 1,400
+     against 1,600 with rest1). Steady with the frozen start (fall 6), not with rest1 (fall 70).
+  5. Wrong in its detail. Not a few points and not a small drift: more than half of all points flipped.
+
+Started now, with nothing tuned from here on:
+  confirmation    e1 rest0 on seeds 2 and 3, 4,000 updates
+  does it carry   e2 rest0 on seeds 1, 2, 3 and e6 rest0 on seeds 1, 2, 3, 3,000 updates
+The champion's-recipe runs they will be read beside are already finished. Not looked at so far: e1 base s2 and
+s3, e2 base s2 and s3, e6 base s2 and s3. Seen already: e2 base s1 (95.9%, largest fall 44, read during round 1)
+and one log line of e6 base s1 (86.7% at update 2,900).
+
+
+================================================================================
+ADDED AFTERWARDS: the flat start (written at 00:55 on 5 December 2026, before these runs were started)
+================================================================================
+NOT a candidate. No part in the pick or in the confirmation, and to be reported as "added afterwards".
+Question: is it the freezing that matters, or the particular pattern the pick freezes? The pick starts every word
+from the resting pattern of the untrained circuit. The simplest fixed start is every inner and output point at the
+middle voltage, 0.5 V (input wires at their own rest). In hardware that is a single reset line.
+Runs: E1, 4,000 updates, seeds 1, 2 and 3:   recipe.py flat0 --rest-every 0 --start flat
+The option --start was added to the script for this; the self-check was re-run and passed.
+Prediction: the flat start is as steady as the pick (largest fall at most 15 on all three seeds): 75%.
+Its final score is within 3 points of the pick's on each seed: 60%.
+At the time of writing the confirmation runs of the pick are still running and none has been looked at.
+
+
+================================================================================
+CONFIRMATION, CARRY-OVER AND THE FLAT START: JUDGED (written at 01:22 on 5 December 2026, all runs finished)
+================================================================================
+Printed by confirm_digest.py. Final % on the final test of 512 / largest fall of the checks.
+
+CONFIRMATION (E1, 4,000 updates). The pick (rest0) beside the bench as it was (base):
+  seed 2   rest0 94.5 / 2     base 82.4 / 62
+  seed 3   rest0 93.0 / 2     base 88.5 / 66
+  (seed 1, development: rest0 95.3 / 4, base 89.7 / 60)
+RESULT: PASS. The pick passes both marks on both held-out seeds. The bench as it was fails both marks on all
+three seeds. At 8 steps per beat the pick scores 94.7 and 93.2 on seeds 2 and 3. Its averaged twins end at 94.5
+and 92.6 with largest falls of 9 and 9.
+
+DOES IT CARRY (3,000 updates, seeds 1 / 2 / 3; mark 90%):
+  E2 one lane per symbol   rest0 100.0 / 100.0 / 99.6   largest fall 16 / 12 / 20   first check at 90: 800 / 800 / 800
+                           base   95.9 /  96.5 / 95.5   largest fall 44 / 39 / 51   first check at 90: 2,100 / 2,300 / 1,700
+  E6 pointer, new places   rest0  84.9 /  80.0 / 80.0   largest fall  4 / 20 /  9   never at 90
+                           base   84.4 /  80.9 / 82.8   largest fall  4 /  9 /  6   never at 90
+E2: the 90% mark is passed on all three seeds by both. By the largest-fall measure as written (15 points) rest0
+is over the limit on seeds 1 and 3. Those falls are in the first 500 updates, before the task is learned (51 to 36
+at update 500; 36 to 16 at update 300; on seed 2, 21 to 9 at update 400). After first reaching 90% the largest
+fall is 6 / 7 / 6 and the lowest check is 89 / 92 / 91. With base, seed 3 fell from 91 to 40 after reaching 90%.
+E6: fails the 90% mark on all three seeds with both. The frozen start changes nothing (+0.5, -0.9, -2.8). The
+pointer was not collapsing with base. rest0 on seed 2 has one dip (80 to 59 at update 1,600, 83 at the next
+check). At practised positions: 99.9 to 100.0 for all six runs.
+
+THE FLAT START (added afterwards; E1, 4,000 updates; flat0 beside the pick):
+  seed 1   flat0 95.5 / 5     rest0 95.3 / 4
+  seed 2   flat0 94.9 / 2     rest0 94.5 / 2
+  seed 3   flat0 92.6 / 3     rest0 93.0 / 2
+Both predictions held: largest fall at most 15 on all three seeds, and the final within 3 points of the pick's
+on each seed (+0.2, +0.4, -0.4).
+
+Predictions 5 and 6 of the first list against what happened:
+  5. I gave "the pick passes both marks on both held-out seeds" 40%. It did.
+  6. E2: right (three of three seeds at 90% or more), though base passes that mark at this practice too.
+     Pointer: wrong on the number (I wrote "stays at 65 to 76%"; with twice the practice it is at 80 to 85% with
+     either start), right that the calmer recipe makes no difference to it.
+
+Score at update 1,500 of these runs (one check of 256; the first set's runs ended at 1,500 updates):
+  E1   rest0 81.2 / 86.3 / 77.3    flat0 78.9 / 84.8 / 77.3    base 25.4 / 28.9 / 26.2    (first set: 27 / 35 / 39)
+  E2   rest0 98.0 / 97.7 / 93.0    base 89.1 / 47.7 / 62.1                                (first set: 83 / 84 / 67)
+  E6   rest0 87.1 / 77.3 / 78.1    base 84.4 / 77.3 / 79.3                                (first set: 76 / 65 / 74)
+First check at 90% or more, E1: rest0 1,900 / 1,900 / 2,500; flat0 1,800 / 2,200 / 2,400. The standard network
+of the first set: 600 on all three seeds (E1) and 400 (E2, seed 1).
+No further runs.

@@ -1,0 +1,35 @@
+text file : <data>/tinystories/TinyStories-valid.txt
+outputs to: <data>/verify_2026-12-04/runs
+[verify_combo_33m_s42] mode=combo_33m N=3712 D=7424 (gpn=2) active_links=33,561,856 sparse_wd=0.0 lr_1d_ratio=0.5 dtype=torch.bfloat16 planned=4326
+  init diag: {'beta': 8.0, 'in_gain_k': 0.3, 'mean_G': 0.004991, 'frac_gt_1e2': 0.01671, 'C_ms': {'p10': 5.4, 'p50': 63.5, 'p90': 1075.9, 'p99': 3902.4}, 'tau_rest_ms': {'p10': 0.4, 'p50': 4.6, 'p90': 495.4, 'p99': 1850.3}, 'highz_tau_rest_ms': {'p50': 677.6, 'p90': 1658.5, 'p99': 2150.5}, 'highz_mean_gtot': 2.13408}
+  [verify_combo_33m_s42] upd  200/4326 (0.14p) train=3.096 bpc | 17,137 c/s | 149s
+  [verify_combo_33m_s42] upd  400/4326 (0.28p) train=2.043 bpc | 14,806 c/s | 346s
+  [verify_combo_33m_s42] upd  600/4326 (0.42p) train=1.700 bpc | 14,211 c/s | 540s
+  [verify_combo_33m_s42] upd  800/4326 (0.55p) train=1.558 bpc | 13,633 c/s | 751s
+  [verify_combo_33m_s42] upd 1000/4326 (0.69p) train=1.448 bpc | 13,280 c/s | 964s
+  [verify_combo_33m_s42] upd 1200/4326 (0.83p) train=1.399 bpc | 13,097 c/s | 1173s
+  [verify_combo_33m_s42] upd 1400/4326 (0.97p) train=1.333 bpc | 12,820 c/s | 1398s
+  >>> [verify_combo_33m_s42] pass 1.00: held_out=1.433 bpc (1469s) | {'beta': 17.646, 'in_gain_k': 0.7215, 'mean_G': 0.005481, 'frac_gt_1e2': 0.02265, 'C_ms': {'p10': 3.4, 'p50': 19.7, 'p90': 603.4, 'p99': 3180.3}, 'tau_rest_ms': {'p10': 2.2, 'p50': 18.9, 'p90': 14487.4, 'p99': 152514.6}, 'highz_tau_rest_ms': {'p50': 30413.6, 'p90': 134679.9, 'p99': 193278.1}, 'highz_mean_gtot': 0.05198}
+  [verify_combo_33m_s42] upd 1600/4326 (1.11p) train=1.293 bpc | 11,916 c/s | 1719s
+  [verify_combo_33m_s42] upd 1800/4326 (1.25p) train=1.282 bpc | 11,509 c/s | 2002s
+  [verify_combo_33m_s42] upd 2000/4326 (1.39p) train=1.264 bpc | 11,256 c/s | 2274s
+  [verify_combo_33m_s42] upd 2200/4326 (1.53p) train=1.238 bpc | 11,006 c/s | 2559s
+  [verify_combo_33m_s42] upd 2400/4326 (1.66p) train=1.218 bpc | 10,871 c/s | 2826s
+  [verify_combo_33m_s42] upd 2600/4326 (1.80p) train=1.211 bpc | 10,770 c/s | 3090s
+  [verify_combo_33m_s42] upd 2800/4326 (1.94p) train=1.182 bpc | 10,623 c/s | 3374s
+  >>> [verify_combo_33m_s42] pass 2.00: held_out=1.287 bpc (3513s) | {'beta': 20.325, 'in_gain_k': 0.7977, 'mean_G': 0.00582, 'frac_gt_1e2': 0.02416, 'C_ms': {'p10': 3.4, 'p50': 19.6, 'p90': 664.9, 'p99': 3204.2}, 'tau_rest_ms': {'p10': 2.2, 'p50': 19.6, 'p90': 20463.9, 'p99': 209686.6}, 'highz_tau_rest_ms': {'p50': 45594.6, 'p90': 182673.2, 'p99': 257536.9}, 'highz_mean_gtot': 0.06323}
+  [verify_combo_33m_s42] upd 3000/4326 (2.08p) train=1.161 bpc | 10,445 c/s | 3676s
+  [verify_combo_33m_s42] upd 3200/4326 (2.22p) train=1.152 bpc | 10,366 c/s | 3951s
+  [verify_combo_33m_s42] upd 3400/4326 (2.36p) train=1.148 bpc | 10,282 c/s | 4233s
+  [verify_combo_33m_s42] upd 3600/4326 (2.50p) train=1.144 bpc | 10,230 c/s | 4504s
+  [verify_combo_33m_s42] upd 3800/4326 (2.64p) train=1.130 bpc | 10,278 c/s | 4732s
+  [verify_combo_33m_s42] upd 4000/4326 (2.77p) train=1.116 bpc | 10,314 c/s | 4964s
+  [verify_combo_33m_s42] upd 4200/4326 (2.91p) train=1.109 bpc | 10,307 c/s | 5216s
+  [verify_combo_33m_s42] upd 4326/4326 (3.00p) train=1.097 bpc | 10,232 c/s | 5412s
+  >>> [verify_combo_33m_s42] pass 3.00: held_out=1.203 bpc (5436s) | {'beta': 22.036, 'in_gain_k': 0.8315, 'mean_G': 0.005995, 'frac_gt_1e2': 0.02494, 'C_ms': {'p10': 3.4, 'p50': 19.5, 'p90': 816.1, 'p99': 3260.5}, 'tau_rest_ms': {'p10': 2.2, 'p50': 20.2, 'p90': 26599.8, 'p99': 244344.5}, 'highz_tau_rest_ms': {'p50': 65047.8, 'p90': 214769.1, 'p99': 311440.4}, 'highz_mean_gtot': 0.05955}
+
+=== DONE [verify_combo_33m_s42] 2/4/6/8-step: 1.206 / 1.203 / 1.228 / 1.243 bpc | 4->8 delta=0.040 (<= 0.213: PASS) | 92.7 min | peak 2.99 GB ===
+Sample:
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, Lily's mommy asked her to take a big closet back in the grass. Lily was so happy. She wanted to see her grandma. She said nothing to c
+
+exit=0 

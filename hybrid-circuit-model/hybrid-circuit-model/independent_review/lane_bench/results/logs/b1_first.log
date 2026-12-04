@@ -1,0 +1,18 @@
+[b1_first s1] device cpu
+    upd    50/1500 loss=2.7691 {'words_right_pct': 0.0, 'symbols_right_pct': 6.54} | 12s
+    upd   100/1500 loss=2.5772 {'words_right_pct': 0.0, 'symbols_right_pct': 34.28} | 25s
+    upd   150/1500 loss=1.4993 {'words_right_pct': 0.39, 'symbols_right_pct': 44.53} | 39s
+    upd   200/1500 loss=1.1038 {'words_right_pct': 0.39, 'symbols_right_pct': 47.95} | 51s
+    upd   250/1500 loss=1.0065 {'words_right_pct': 0.39, 'symbols_right_pct': 43.46} | 64s
+    upd   300/1500 loss=0.9634 {'words_right_pct': 0.0, 'symbols_right_pct': 41.02} | 76s
+    upd   350/1500 loss=0.9286 {'words_right_pct': 1.17, 'symbols_right_pct': 42.09} | 90s
+    upd   400/1500 loss=0.8999 {'words_right_pct': 0.78, 'symbols_right_pct': 42.77} | 102s
+    upd   450/1500 loss=0.8767 {'words_right_pct': 0.39, 'symbols_right_pct': 39.65} | 115s
+    upd   500/1500 loss=0.8500 {'words_right_pct': 1.56, 'symbols_right_pct': 39.55} | 128s
+    upd   550/1500 loss=0.8165 {'words_right_pct': 1.17, 'symbols_right_pct': 44.43} | 139s
+    upd   600/1500 loss=0.7745 {'words_right_pct': 0.39, 'symbols_right_pct': 39.84} | 152s
+    upd   650/1500 loss=0.7542 {'words_right_pct': 1.56, 'symbols_right_pct': 44.14} | 165s
+    upd   700/1500 loss=0.7218 {'words_right_pct': 1.56, 'symbols_right_pct': 42.77} | 177s
+    upd   750/1500 loss=0.7026 {'words_right_pct': 1.17, 'symbols_right_pct': 49.12} | 189s
+  => [b1_first s1] {"job": "b1_first", "seed": 1, "updates": 1500, "seconds": 189.2, "saved_file_mb": 5.06}
+exit=0

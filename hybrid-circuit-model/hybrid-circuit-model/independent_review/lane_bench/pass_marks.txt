@@ -1,0 +1,59 @@
+Lane experiments: pass marks and my predictions
+Written 4 December 2026, 21:37 AEDT, before any of these experiments had run
+(the test bench itself was not yet written).
+(Only change since: the time in the line above, which I first wrote as "about 21:50" by
+mistake; corrected at 21:58 from the file's own time stamp.)
+
+All experiments are toy-sized: a circuit with 256 inner points using the project's own
+equations (non-negative conductances, capacitors, two gates per capacitor, exact step),
+trained for at most 1,500 updates. Every score is on words or targets that never appeared
+in training. "Ceiling" = a standard GRU network with 256 units given the same raw signals.
+"Floor" = guessing, or not moving.
+
+E1. Copy-typing (16 symbols, one lane per symbol in and out).
+    A word of 1 to 6 symbols arrives, then a "your turn" cue, then it must type the word back.
+    PASS if at least 90% of unseen 4-symbol words are typed back with no mistake.
+    Also reported, no mark: every length 1 to 6, and lengths 8 and 10 that it was never trained on.
+
+E2. Lanes in (8 symbols). Same copy task, input encoded four ways:
+    one lane per symbol / 4 generic on-off lanes / one lane by level / one lane by pulse length.
+    Each PASSES if at least 90% of unseen 3-symbol words are typed back with no mistake.
+    Also reported: how many updates each needed to first reach 90%.
+    My prediction: per-symbol lanes and the 4 generic lanes pass and learn fastest;
+    the single-lane versions learn slower and may not pass in 1,500 updates.
+
+E3. Lanes out. Copy task with the answer read off two output "dials" by a fixed typing
+    function (nearest level), compared with one output lane per symbol.
+    a. 16 symbols = 4 levels on each of 2 dials, words of 1 to 4: PASS if 95% of symbols right.
+    b. 64 symbols = 8 levels on each of 2 dials, words of 1 to 2: PASS if 90% of symbols right.
+    My prediction: a passes, b is doubtful (8 levels 0.1 V apart on a settling voltage).
+
+E4. Typing at its own pace (16 symbols, a "no press" output, words of 1 to 4).
+    The circuit is given more time than it needs and chooses when to press.
+    PASS if at least 90% of unseen 4-symbol words are typed with no mistake.
+
+E5. General lane (8 symbols). Input arrives on the per-symbol lanes AND as a squeezed copy
+    (pulse length) on one general lane.
+    a. Both always on in training; tested with the per-symbol lanes switched off.
+       My prediction: fails badly (under 20% of 3-symbol words), because nothing forces it
+       to read the copy. No pass mark; this is the "it will not happen on its own" claim.
+    b. Per-symbol lanes switched off on half the training episodes; tested with them off.
+       PASS if at least 90% of unseen 3-symbol words are right with the lanes off.
+    c. General lane only, per-symbol lanes never on.
+       Compared with b: does having the clean lanes around help it learn the general lane
+       faster? My prediction: no real help. (I told the owner the clean port "acts as the
+       teacher"; in this kind of training the answer key is the teacher, so I expect that
+       remark not to hold up here.)
+
+E6. Pointer from raw pixels, closed loop. An 8 x 8 brightness grid shows a target dot, a
+    second grid shows the pointer. Two output dials move the pointer. 12 beats.
+    PASS if the pointer ends within 0.75 of a cell of the target on at least 90% of
+    targets in cells it never trained on. Floor (not moving) and the GRU ceiling reported.
+
+E7. Go to the named target. Two targets (a big blob and a small one); two text lanes say
+    which, only during the first two beats. PASS if it ends on the named target at least
+    85% of the time (going to either at random scores about 50%).
+
+Seeds: everything runs once on seed 1 first. The comparisons that matter most (E1, E2, E5, E6)
+are then repeated on seeds 2 and 3, time allowing. Nothing is tuned between seeds.
+Negative results are kept and reported.

@@ -1,0 +1,22 @@
+[b3_text_control s1] device cpu
+[b3 text control s1] lanes in 10, dedicated lanes 8, links 281,700
+    upd   100/1500 loss=1.1505 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 26.76} | 43s
+    upd   200/1500 loss=0.6200 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 18.36} | 83s
+    upd   300/1500 loss=0.5305 {'port_off_words_right_pct': 0.39, 'both_on_words_right_pct': 14.84} | 119s
+    upd   400/1500 loss=0.4409 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 29.69} | 159s
+    upd   500/1500 loss=0.4086 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 29.49} | 205s
+    upd   600/1500 loss=0.3472 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 26.76} | 259s
+    upd   700/1500 loss=0.3006 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 32.03} | 311s
+    upd   800/1500 loss=0.3431 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 53.52} | 366s
+    upd   900/1500 loss=0.2164 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 64.65} | 420s
+    upd  1000/1500 loss=0.2014 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 52.34} | 473s
+    upd  1100/1500 loss=0.1558 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 72.66} | 525s
+    upd  1200/1500 loss=0.3358 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 52.73} | 577s
+    upd  1300/1500 loss=0.1473 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 64.26} | 629s
+    upd  1400/1500 loss=0.1458 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 55.08} | 679s
+    upd  1500/1500 loss=0.0855 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 80.86} | 730s
+    upd    50/150 loss=2.6343 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 0.0} | 24s
+    upd   100/150 loss=2.6329 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 0.0} | 47s
+    upd   150/150 loss=2.0913 {'port_off_words_right_pct': 0.0, 'both_on_words_right_pct': 0.0} | 71s
+  => [b3_text_control s1] {"job": "b3_text_control", "seed": 1, "updates": 1500, "lanes_in": 10, "dedicated_lanes": 8, "general_lanes": 1, "seconds": 730.4, "score_name": "words_right_pct", "before_cut_everything_on": {"words_right_pct": 80.86, "symbols_right_pct": 93.29, "n": 512}, "dedicated_lanes_switched_off": {"words_right_pct": 0.0, "symbols_right_pct": 9.24, "n": 512}, "dedicated_lanes_cut_out": {"words_right_pct": 0.0, "symbols_right_pct": 16.47, "n": 512}, "links_before_cut": 281152, "links_deleted": 8448, "links_kept": 272704, "after_top_up": {"words_right_pct": 0.0, "symbols_right_pct": 9.77, "n": 512}, "kept_after_cut_pct_of_score": 0.0, "after_top_up_minus_before_points": -80.86}
+exit=0

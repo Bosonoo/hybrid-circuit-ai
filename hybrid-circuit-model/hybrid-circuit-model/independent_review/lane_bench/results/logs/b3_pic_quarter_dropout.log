@@ -1,0 +1,22 @@
+[b3_pic_quarter_dropout s1] device cuda
+[b3 pic_quarter dropout s1] lanes in 136, dedicated lanes 128, links 405,348
+    upd   100/1500 loss=0.2239 {'port_off_on_target_pct': 21.48, 'port_off_end_distance': 1.528, 'both_on_on_target_pct': 39.84} | 44s
+    upd   200/1500 loss=0.1127 {'port_off_on_target_pct': 11.91, 'port_off_end_distance': 1.63, 'both_on_on_target_pct': 59.18} | 88s
+    upd   300/1500 loss=0.1017 {'port_off_on_target_pct': 16.6, 'port_off_end_distance': 1.655, 'both_on_on_target_pct': 60.55} | 132s
+    upd   400/1500 loss=0.0885 {'port_off_on_target_pct': 18.16, 'port_off_end_distance': 1.442, 'both_on_on_target_pct': 67.58} | 199s
+    upd   500/1500 loss=0.0810 {'port_off_on_target_pct': 31.25, 'port_off_end_distance': 1.21, 'both_on_on_target_pct': 59.18} | 242s
+    upd   600/1500 loss=0.0726 {'port_off_on_target_pct': 28.91, 'port_off_end_distance': 1.1, 'both_on_on_target_pct': 54.69} | 284s
+    upd   700/1500 loss=0.0651 {'port_off_on_target_pct': 31.05, 'port_off_end_distance': 1.015, 'both_on_on_target_pct': 62.3} | 328s
+    upd   800/1500 loss=0.0600 {'port_off_on_target_pct': 32.23, 'port_off_end_distance': 0.974, 'both_on_on_target_pct': 64.84} | 379s
+    upd   900/1500 loss=0.0560 {'port_off_on_target_pct': 28.12, 'port_off_end_distance': 0.978, 'both_on_on_target_pct': 68.55} | 431s
+    upd  1000/1500 loss=0.0532 {'port_off_on_target_pct': 26.37, 'port_off_end_distance': 1.03, 'both_on_on_target_pct': 71.88} | 485s
+    upd  1100/1500 loss=0.0483 {'port_off_on_target_pct': 29.49, 'port_off_end_distance': 1.004, 'both_on_on_target_pct': 69.92} | 522s
+    upd  1200/1500 loss=0.0485 {'port_off_on_target_pct': 34.38, 'port_off_end_distance': 0.979, 'both_on_on_target_pct': 71.48} | 558s
+    upd  1300/1500 loss=0.0444 {'port_off_on_target_pct': 29.88, 'port_off_end_distance': 1.018, 'both_on_on_target_pct': 71.48} | 594s
+    upd  1400/1500 loss=0.0427 {'port_off_on_target_pct': 36.52, 'port_off_end_distance': 0.941, 'both_on_on_target_pct': 70.7} | 630s
+    upd  1500/1500 loss=0.0422 {'port_off_on_target_pct': 34.38, 'port_off_end_distance': 0.935, 'both_on_on_target_pct': 70.12} | 662s
+    upd    50/150 loss=0.0685 {'port_off_on_target_pct': 31.05, 'port_off_end_distance': 1.0, 'both_on_on_target_pct': 31.05} | 16s
+    upd   100/150 loss=0.0633 {'port_off_on_target_pct': 30.47, 'port_off_end_distance': 0.985, 'both_on_on_target_pct': 30.47} | 31s
+    upd   150/150 loss=0.0636 {'port_off_on_target_pct': 33.79, 'port_off_end_distance': 0.948, 'both_on_on_target_pct': 33.79} | 46s
+  => [b3_pic_quarter_dropout s1] {"job": "b3_pic_quarter_dropout", "seed": 1, "updates": 1500, "lanes_in": 136, "dedicated_lanes": 128, "general_lanes": 8, "seconds": 662.3, "score_name": "on_target_pct", "before_cut_everything_on": {"mean_end_distance_cells": 0.553, "on_target_pct": 67.87, "n": 1024, "floor_not_moving_pct": 2.54, "hand_written_controller_pct": 100.0}, "dedicated_lanes_switched_off": {"mean_end_distance_cells": 0.947, "on_target_pct": 33.4, "n": 1024, "floor_not_moving_pct": 2.54, "hand_written_controller_pct": 100.0}, "dedicated_lanes_cut_out": {"mean_end_distance_cells": 1.013, "on_target_pct": 30.37, "n": 1024, "floor_not_moving_pct": 2.54, "hand_written_controller_pct": 100.0}, "links_before_cut": 404560, "links_deleted": 132096, "links_kept": 272464, "after_top_up": {"mean_end_distance_cells": 0.957, "on_target_pct": 32.03, "n": 1024, "floor_not_moving_pct": 2.54, "hand_written_controller_pct": 100.0}, "kept_after_cut_pct_of_score": 44.7, "after_top_up_minus_before_points": -35.84}
+exit=0

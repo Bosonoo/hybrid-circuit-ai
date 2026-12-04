@@ -1,0 +1,12 @@
+"python" -I -B -u build_on.py b3_text_dropout --seed 1 --device cpu > results/logs/b3_text_dropout_s1.log 2>&1
+"python" -I -B -u build_on.py b3_text_control --seed 1 --device cpu > results/logs/b3_text_control_s1.log 2>&1
+"python" -I -B -u lane_bench.py e1,e6 --seed 2 --device cuda > results/logs/A_s2.log 2>&1
+"python" -I -B -u lane_bench.py e1,e6 --seed 3 --device cuda > results/logs/A_s3.log 2>&1
+"python" -I -B -u lane_bench.py e2 --only labelled/circuit,binary/circuit --tag _a --seed 2 --device cpu > results/logs/C_s2.log 2>&1
+"python" -I -B -u lane_bench.py e2 --only level/circuit,pulse/circuit --tag _b --seed 2 --device cpu > results/logs/D_s2.log 2>&1
+"python" -I -B -u lane_bench.py e2 --only labelled/circuit,binary/circuit --tag _a --seed 3 --device cpu > results/logs/C_s3.log 2>&1
+"python" -I -B -u lane_bench.py e2 --only level/circuit,pulse/circuit --tag _b --seed 3 --device cpu > results/logs/D_s3.log 2>&1
+"python" -I -B -u build_on.py b3_text_dropout --seed 2 --device cpu > results/logs/b3_text_dropout_s2.log 2>&1
+"python" -I -B -u build_on.py b3_text_control --seed 2 --device cpu > results/logs/b3_text_control_s2.log 2>&1
+"python" -I -B -u build_on.py b3_text_dropout --seed 3 --device cpu > results/logs/b3_text_dropout_s3.log 2>&1
+"python" -I -B -u build_on.py b3_text_control --seed 3 --device cpu > results/logs/b3_text_control_s3.log 2>&1

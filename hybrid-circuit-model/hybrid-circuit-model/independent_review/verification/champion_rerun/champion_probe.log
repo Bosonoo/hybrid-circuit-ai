@@ -1,0 +1,3827 @@
+rescored 1.2026 run said 1.2026
+context and fact tests done 148 s
+distance test after 300 characters done 173 s
+distance test after 3000 characters done 218 s
+hold test after 300 characters done 346 s
+hold test after 3000 characters done 503 s
+transplant, activity and freeze tests done 707 s
+comparison circuit 1 (locked, 4,096 nodes) done 1033 s
+comparison circuit 2 (two organs, 5,120 nodes) done 1222 s
+{
+ "saved_model": "<data>/verify_2026-12-04/runs/verify_combo_33m_s42.pt",
+ "mode": "combo_33m",
+ "nodes": 3712,
+ "active_links": 33561856,
+ "organs": {
+  "fast": [
+   64,
+   1536
+  ],
+  "slow": [
+   1536,
+   3072
+  ],
+  "highz": [
+   3072,
+   3648
+  ]
+ },
+ "original_report_bits": 1.2026,
+ "this_run_bits": 1.2026,
+ "this_run_by_steps": {
+  "2": 1.2059,
+  "4": 1.2026,
+  "6": 1.2277,
+  "8": 1.2428
+ },
+ "this_run_seconds": 5562.9,
+ "rescored_bits": 1.2026,
+ "loss_by_position_after_fresh_start": {
+  "1-5": 3.7686,
+  "6-10": 1.843,
+  "11-20": 1.5448,
+  "21-50": 1.3775,
+  "51-100": 1.304,
+  "101-200": 1.2778,
+  "201-300": 1.2284,
+  "301-450": 1.2103,
+  "451-600": 1.2274
+ },
+ "swap_test_bits_by_true_context_kept": {
+  "0": 1.5633,
+  "10": 1.3675,
+  "25": 1.3367,
+  "50": 1.3091,
+  "100": 1.2802,
+  "200": 1.2505,
+  "500": 1.2276
+ },
+ "fact_tests": {
+  "right away": {
+   "recall": {
+    "right": 125,
+    "of": 600,
+    "pct": 20.8
+   },
+   "bind_first": {
+    "right": 146,
+    "of": 292,
+    "pct": 50.0
+   },
+   "bind_second": {
+    "right": 161,
+    "of": 308,
+    "pct": 52.3
+   },
+   "binding_overall_pct": 51.2
+  },
+  "after ~55 characters": {
+   "recall": {
+    "right": 133,
+    "of": 600,
+    "pct": 22.2
+   },
+   "bind_first": {
+    "right": 128,
+    "of": 285,
+    "pct": 44.9
+   },
+   "bind_second": {
+    "right": 151,
+    "of": 315,
+    "pct": 47.9
+   },
+   "binding_overall_pct": 46.5
+  },
+  "after ~150 characters": {
+   "recall": {
+    "right": 115,
+    "of": 600,
+    "pct": 19.2
+   },
+   "bind_first": {
+    "right": 161,
+    "of": 305,
+    "pct": 52.8
+   },
+   "bind_second": {
+    "right": 140,
+    "of": 295,
+    "pct": 47.5
+   },
+   "binding_overall_pct": 50.2
+  }
+ },
+ "fact_tests_after_reading_3000_chars_first": {
+  "right away": {
+   "recall": {
+    "right": 138,
+    "of": 600,
+    "pct": 23.0
+   },
+   "bind_first": {
+    "right": 150,
+    "of": 292,
+    "pct": 51.4
+   },
+   "bind_second": {
+    "right": 159,
+    "of": 308,
+    "pct": 51.6
+   },
+   "binding_overall_pct": 51.5
+  },
+  "after ~55 characters": {
+   "recall": {
+    "right": 118,
+    "of": 600,
+    "pct": 19.7
+   },
+   "bind_first": {
+    "right": 124,
+    "of": 285,
+    "pct": 43.5
+   },
+   "bind_second": {
+    "right": 151,
+    "of": 315,
+    "pct": 47.9
+   },
+   "binding_overall_pct": 45.8
+  },
+  "after ~150 characters": {
+   "recall": {
+    "right": 125,
+    "of": 600,
+    "pct": 20.8
+   },
+   "bind_first": {
+    "right": 161,
+    "of": 305,
+    "pct": 52.8
+   },
+   "bind_second": {
+    "right": 140,
+    "of": 295,
+    "pct": 47.5
+   },
+   "binding_overall_pct": 50.2
+  }
+ },
+ "distance_test_after_300_chars": {
+  "context_chars": 300,
+  "windows": 128,
+  "loss_with_right_story": {
+   "1-10": {
+    "mean": 1.1675,
+    "se": 0.054
+   },
+   "11-25": {
+    "mean": 1.1813,
+    "se": 0.0492
+   },
+   "26-50": {
+    "mean": 1.1842,
+    "se": 0.0399
+   },
+   "51-100": {
+    "mean": 1.1836,
+    "se": 0.0326
+   },
+   "101-200": {
+    "mean": 1.1317,
+    "se": 0.0311
+   },
+   "201-500": {
+    "mean": 1.1683,
+    "se": 0.0183
+   },
+   "501-1000": {
+    "mean": 1.1506,
+    "se": 0.0152
+   },
+   "1001-2000": {
+    "mean": 1.1703,
+    "se": 0.0123
+   },
+   "2001-3000": {
+    "mean": 1.1612,
+    "se": 0.0134
+   }
+  },
+  "extra_loss_from_wrong_story": {
+   "1-10": {
+    "mean": 1.9569,
+    "se": 0.0945
+   },
+   "11-25": {
+    "mean": 0.2884,
+    "se": 0.0329
+   },
+   "26-50": {
+    "mean": 0.1368,
+    "se": 0.0165
+   },
+   "51-100": {
+    "mean": 0.0689,
+    "se": 0.0116
+   },
+   "101-200": {
+    "mean": 0.0251,
+    "se": 0.0043
+   },
+   "201-500": {
+    "mean": 0.0102,
+    "se": 0.0021
+   },
+   "501-1000": {
+    "mean": 0.0014,
+    "se": 0.001
+   },
+   "1001-2000": {
+    "mean": 0.0004,
+    "se": 0.0006
+   },
+   "2001-3000": {
+    "mean": -0.0001,
+    "se": 0.0002
+   }
+  },
+  "by_distance": {
+   "1": {
+    "prediction_difference_bits": 6.77945,
+    "voltage_difference_fast": 0.08978,
+    "voltage_difference_slow": 0.09247,
+    "voltage_difference_highz": 0.05484
+   },
+   "5": {
+    "prediction_difference_bits": 1.36976,
+    "voltage_difference_fast": 0.03375,
+    "voltage_difference_slow": 0.03366,
+    "voltage_difference_highz": 0.031
+   },
+   "10": {
+    "prediction_difference_bits": 0.62629,
+    "voltage_difference_fast": 0.01944,
+    "voltage_difference_slow": 0.01816,
+    "voltage_difference_highz": 0.02296
+   },
+   "25": {
+    "prediction_difference_bits": 0.10575,
+    "voltage_difference_fast": 0.01012,
+    "voltage_difference_slow": 0.0088,
+    "voltage_difference_highz": 0.01585
+   },
+   "50": {
+    "prediction_difference_bits": 0.09805,
+    "voltage_difference_fast": 0.00711,
+    "voltage_difference_slow": 0.00576,
+    "voltage_difference_highz": 0.01228
+   },
+   "100": {
+    "prediction_difference_bits": 0.06685,
+    "voltage_difference_fast": 0.00463,
+    "voltage_difference_slow": 0.00351,
+    "voltage_difference_highz": 0.00912
+   },
+   "200": {
+    "prediction_difference_bits": 0.01129,
+    "voltage_difference_fast": 0.00251,
+    "voltage_difference_slow": 0.00188,
+    "voltage_difference_highz": 0.00616
+   },
+   "500": {
+    "prediction_difference_bits": 0.00397,
+    "voltage_difference_fast": 0.00152,
+    "voltage_difference_slow": 0.00111,
+    "voltage_difference_highz": 0.00307
+   },
+   "1000": {
+    "prediction_difference_bits": 0.0011,
+    "voltage_difference_fast": 0.00114,
+    "voltage_difference_slow": 0.00086,
+    "voltage_difference_highz": 0.00148
+   },
+   "2000": {
+    "prediction_difference_bits": 0.00044,
+    "voltage_difference_fast": 0.00052,
+    "voltage_difference_slow": 0.00039,
+    "voltage_difference_highz": 0.00047
+   },
+   "3000": {
+    "prediction_difference_bits": 0.00012,
+    "voltage_difference_fast": 0.00026,
+    "voltage_difference_slow": 0.00021,
+    "voltage_difference_highz": 0.00017
+   }
+  }
+ },
+ "distance_test_after_3000_chars": {
+  "context_chars": 3000,
+  "windows": 128,
+  "loss_with_right_story": {
+   "1-10": {
+    "mean": 1.2821,
+    "se": 0.0645
+   },
+   "11-25": {
+    "mean": 1.1336,
+    "se": 0.0437
+   },
+   "26-50": {
+    "mean": 1.1331,
+    "se": 0.0375
+   },
+   "51-100": {
+    "mean": 1.1005,
+    "se": 0.0326
+   },
+   "101-200": {
+    "mean": 1.138,
+    "se": 0.0246
+   },
+   "201-500": {
+    "mean": 1.1432,
+    "se": 0.0188
+   },
+   "501-1000": {
+    "mean": 1.1615,
+    "se": 0.0145
+   },
+   "1001-2000": {
+    "mean": 1.1506,
+    "se": 0.013
+   },
+   "2001-3000": {
+    "mean": 1.1373,
+    "se": 0.0123
+   }
+  },
+  "extra_loss_from_wrong_story": {
+   "1-10": {
+    "mean": 1.8966,
+    "se": 0.0904
+   },
+   "11-25": {
+    "mean": 0.3509,
+    "se": 0.0389
+   },
+   "26-50": {
+    "mean": 0.2063,
+    "se": 0.0216
+   },
+   "51-100": {
+    "mean": 0.1213,
+    "se": 0.0128
+   },
+   "101-200": {
+    "mean": 0.0721,
+    "se": 0.0098
+   },
+   "201-500": {
+    "mean": 0.0421,
+    "se": 0.0053
+   },
+   "501-1000": {
+    "mean": 0.0196,
+    "se": 0.0035
+   },
+   "1001-2000": {
+    "mean": 0.0083,
+    "se": 0.0017
+   },
+   "2001-3000": {
+    "mean": 0.0027,
+    "se": 0.001
+   }
+  },
+  "by_distance": {
+   "1": {
+    "prediction_difference_bits": 6.14149,
+    "voltage_difference_fast": 0.09334,
+    "voltage_difference_slow": 0.09576,
+    "voltage_difference_highz": 0.05817
+   },
+   "5": {
+    "prediction_difference_bits": 1.09714,
+    "voltage_difference_fast": 0.03307,
+    "voltage_difference_slow": 0.03239,
+    "voltage_difference_highz": 0.03288
+   },
+   "10": {
+    "prediction_difference_bits": 0.46597,
+    "voltage_difference_fast": 0.02025,
+    "voltage_difference_slow": 0.01821,
+    "voltage_difference_highz": 0.02514
+   },
+   "25": {
+    "prediction_difference_bits": 0.27505,
+    "voltage_difference_fast": 0.01313,
+    "voltage_difference_slow": 0.01088,
+    "voltage_difference_highz": 0.01891
+   },
+   "50": {
+    "prediction_difference_bits": 0.26138,
+    "voltage_difference_fast": 0.00975,
+    "voltage_difference_slow": 0.0078,
+    "voltage_difference_highz": 0.01541
+   },
+   "100": {
+    "prediction_difference_bits": 0.15192,
+    "voltage_difference_fast": 0.00802,
+    "voltage_difference_slow": 0.00606,
+    "voltage_difference_highz": 0.01246
+   },
+   "200": {
+    "prediction_difference_bits": 0.05783,
+    "voltage_difference_fast": 0.00632,
+    "voltage_difference_slow": 0.00469,
+    "voltage_difference_highz": 0.00936
+   },
+   "500": {
+    "prediction_difference_bits": 0.02349,
+    "voltage_difference_fast": 0.00424,
+    "voltage_difference_slow": 0.00321,
+    "voltage_difference_highz": 0.00537
+   },
+   "1000": {
+    "prediction_difference_bits": 0.00986,
+    "voltage_difference_fast": 0.00261,
+    "voltage_difference_slow": 0.00198,
+    "voltage_difference_highz": 0.00275
+   },
+   "2000": {
+    "prediction_difference_bits": 0.00295,
+    "voltage_difference_fast": 0.00108,
+    "voltage_difference_slow": 0.00078,
+    "voltage_difference_highz": 0.00094
+   },
+   "3000": {
+    "prediction_difference_bits": 0.00111,
+    "voltage_difference_fast": 0.00066,
+    "voltage_difference_slow": 0.00048,
+    "voltage_difference_highz": 0.00046
+   }
+  }
+ },
+ "hold_test_after_300_chars": {
+  "context_chars": 300,
+  "windows": 128,
+  "chars_read_after_the_silence": 100,
+  "loss_with_nothing_read_before": {
+   "1-10": {
+    "mean": 2.7012,
+    "se": 0.0936
+   },
+   "11-50": {
+    "mean": 1.3792,
+    "se": 0.0365
+   },
+   "51-100": {
+    "mean": 1.2734,
+    "se": 0.0331
+   },
+   "1-50": {
+    "mean": 1.6436,
+    "se": 0.0345
+   }
+  },
+  "by_silence_seconds": {
+   "0": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 1.2916,
+      "se": 0.0637
+     },
+     "11-50": {
+      "mean": 1.1858,
+      "se": 0.0342
+     },
+     "51-100": {
+      "mean": 1.1974,
+      "se": 0.0322
+     },
+     "1-50": {
+      "mean": 1.207,
+      "se": 0.0298
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 1.9293,
+      "se": 0.1069
+     },
+     "11-50": {
+      "mean": 0.1893,
+      "se": 0.0174
+     },
+     "51-100": {
+      "mean": 0.0599,
+      "se": 0.0099
+     },
+     "1-50": {
+      "mean": 0.5373,
+      "se": 0.0253
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": 1.4096,
+      "se": 0.0888
+     },
+     "11-50": {
+      "mean": 0.1933,
+      "se": 0.0152
+     },
+     "51-100": {
+      "mean": 0.076,
+      "se": 0.0087
+     },
+     "1-50": {
+      "mean": 0.4366,
+      "se": 0.0212
+     }
+    },
+    "story_difference_volts_fast": 0.1425,
+    "story_difference_left_pct_fast": 100.0,
+    "drift_since_reading_stopped_volts_fast": 0.0,
+    "story_difference_volts_slow": 0.13692,
+    "story_difference_left_pct_slow": 100.0,
+    "drift_since_reading_stopped_volts_slow": 0.0,
+    "story_difference_volts_highz": 0.06768,
+    "story_difference_left_pct_highz": 100.0,
+    "drift_since_reading_stopped_volts_highz": 0.0
+   },
+   "1": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 2.7967,
+      "se": 0.0975
+     },
+     "11-50": {
+      "mean": 1.2636,
+      "se": 0.0367
+     },
+     "51-100": {
+      "mean": 1.2211,
+      "se": 0.0327
+     },
+     "1-50": {
+      "mean": 1.5702,
+      "se": 0.0351
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.3527,
+      "se": 0.0797
+     },
+     "11-50": {
+      "mean": 0.1401,
+      "se": 0.0186
+     },
+     "51-100": {
+      "mean": 0.0546,
+      "se": 0.0112
+     },
+     "1-50": {
+      "mean": 0.1826,
+      "se": 0.0238
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.0955,
+      "se": 0.0768
+     },
+     "11-50": {
+      "mean": 0.1156,
+      "se": 0.0147
+     },
+     "51-100": {
+      "mean": 0.0523,
+      "se": 0.0079
+     },
+     "1-50": {
+      "mean": 0.0733,
+      "se": 0.0197
+     }
+    },
+    "story_difference_volts_fast": 0.08808,
+    "story_difference_left_pct_fast": 61.8,
+    "drift_since_reading_stopped_volts_fast": 0.15212,
+    "story_difference_volts_slow": 0.08135,
+    "story_difference_left_pct_slow": 59.4,
+    "drift_since_reading_stopped_volts_slow": 0.14692,
+    "story_difference_volts_highz": 0.0564,
+    "story_difference_left_pct_highz": 83.3,
+    "drift_since_reading_stopped_volts_highz": 0.06012
+   },
+   "2": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 2.9677,
+      "se": 0.1034
+     },
+     "11-50": {
+      "mean": 1.3072,
+      "se": 0.0365
+     },
+     "51-100": {
+      "mean": 1.2462,
+      "se": 0.0333
+     },
+     "1-50": {
+      "mean": 1.6393,
+      "se": 0.0357
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.2129,
+      "se": 0.0787
+     },
+     "11-50": {
+      "mean": 0.1264,
+      "se": 0.0193
+     },
+     "51-100": {
+      "mean": 0.0481,
+      "se": 0.0109
+     },
+     "1-50": {
+      "mean": 0.1437,
+      "se": 0.0249
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.2665,
+      "se": 0.0733
+     },
+     "11-50": {
+      "mean": 0.0719,
+      "se": 0.0157
+     },
+     "51-100": {
+      "mean": 0.0272,
+      "se": 0.0076
+     },
+     "1-50": {
+      "mean": 0.0042,
+      "se": 0.0186
+     }
+    },
+    "story_difference_volts_fast": 0.08726,
+    "story_difference_left_pct_fast": 61.2,
+    "drift_since_reading_stopped_volts_fast": 0.15378,
+    "story_difference_volts_slow": 0.08401,
+    "story_difference_left_pct_slow": 61.4,
+    "drift_since_reading_stopped_volts_slow": 0.15041,
+    "story_difference_volts_highz": 0.05815,
+    "story_difference_left_pct_highz": 85.9,
+    "drift_since_reading_stopped_volts_highz": 0.06575
+   },
+   "5": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.2478,
+      "se": 0.1039
+     },
+     "11-50": {
+      "mean": 1.4563,
+      "se": 0.0412
+     },
+     "51-100": {
+      "mean": 1.3095,
+      "se": 0.0343
+     },
+     "1-50": {
+      "mean": 1.8146,
+      "se": 0.0405
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": -0.1035,
+      "se": 0.0686
+     },
+     "11-50": {
+      "mean": 0.0291,
+      "se": 0.0237
+     },
+     "51-100": {
+      "mean": 0.0242,
+      "se": 0.012
+     },
+     "1-50": {
+      "mean": 0.0026,
+      "se": 0.0247
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.5466,
+      "se": 0.0836
+     },
+     "11-50": {
+      "mean": -0.0771,
+      "se": 0.0177
+     },
+     "51-100": {
+      "mean": -0.0361,
+      "se": 0.0114
+     },
+     "1-50": {
+      "mean": -0.171,
+      "se": 0.0231
+     }
+    },
+    "story_difference_volts_fast": 0.08739,
+    "story_difference_left_pct_fast": 61.3,
+    "drift_since_reading_stopped_volts_fast": 0.15496,
+    "story_difference_volts_slow": 0.08132,
+    "story_difference_left_pct_slow": 59.4,
+    "drift_since_reading_stopped_volts_slow": 0.15181,
+    "story_difference_volts_highz": 0.05725,
+    "story_difference_left_pct_highz": 84.6,
+    "drift_since_reading_stopped_volts_highz": 0.07557
+   },
+   "10": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.1255,
+      "se": 0.0985
+     },
+     "11-50": {
+      "mean": 1.4992,
+      "se": 0.039
+     },
+     "51-100": {
+      "mean": 1.3335,
+      "se": 0.0333
+     },
+     "1-50": {
+      "mean": 1.8244,
+      "se": 0.0384
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.1795,
+      "se": 0.0756
+     },
+     "11-50": {
+      "mean": -0.0081,
+      "se": 0.0202
+     },
+     "51-100": {
+      "mean": 0.0073,
+      "se": 0.0109
+     },
+     "1-50": {
+      "mean": 0.0294,
+      "se": 0.0247
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.4243,
+      "se": 0.0753
+     },
+     "11-50": {
+      "mean": -0.12,
+      "se": 0.0193
+     },
+     "51-100": {
+      "mean": -0.0602,
+      "se": 0.0122
+     },
+     "1-50": {
+      "mean": -0.1809,
+      "se": 0.024
+     }
+    },
+    "story_difference_volts_fast": 0.08875,
+    "story_difference_left_pct_fast": 62.3,
+    "drift_since_reading_stopped_volts_fast": 0.15478,
+    "story_difference_volts_slow": 0.08393,
+    "story_difference_left_pct_slow": 61.3,
+    "drift_since_reading_stopped_volts_slow": 0.15206,
+    "story_difference_volts_highz": 0.05736,
+    "story_difference_left_pct_highz": 84.8,
+    "drift_since_reading_stopped_volts_highz": 0.08329
+   },
+   "20": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.2962,
+      "se": 0.1095
+     },
+     "11-50": {
+      "mean": 1.5258,
+      "se": 0.04
+     },
+     "51-100": {
+      "mean": 1.3388,
+      "se": 0.0341
+     },
+     "1-50": {
+      "mean": 1.8799,
+      "se": 0.0399
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": -0.0802,
+      "se": 0.0895
+     },
+     "11-50": {
+      "mean": 0.0042,
+      "se": 0.0236
+     },
+     "51-100": {
+      "mean": 0.0102,
+      "se": 0.0119
+     },
+     "1-50": {
+      "mean": -0.0127,
+      "se": 0.0279
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.595,
+      "se": 0.0717
+     },
+     "11-50": {
+      "mean": -0.1466,
+      "se": 0.0201
+     },
+     "51-100": {
+      "mean": -0.0655,
+      "se": 0.012
+     },
+     "1-50": {
+      "mean": -0.2363,
+      "se": 0.0224
+     }
+    },
+    "story_difference_volts_fast": 0.08856,
+    "story_difference_left_pct_fast": 62.1,
+    "drift_since_reading_stopped_volts_fast": 0.15495,
+    "story_difference_volts_slow": 0.08469,
+    "story_difference_left_pct_slow": 61.9,
+    "drift_since_reading_stopped_volts_slow": 0.15268,
+    "story_difference_volts_highz": 0.05785,
+    "story_difference_left_pct_highz": 85.5,
+    "drift_since_reading_stopped_volts_highz": 0.09296
+   },
+   "60": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.3802,
+      "se": 0.1093
+     },
+     "11-50": {
+      "mean": 1.5391,
+      "se": 0.0415
+     },
+     "51-100": {
+      "mean": 1.3635,
+      "se": 0.0358
+     },
+     "1-50": {
+      "mean": 1.9073,
+      "se": 0.0403
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": -0.1043,
+      "se": 0.0877
+     },
+     "11-50": {
+      "mean": 0.0128,
+      "se": 0.0201
+     },
+     "51-100": {
+      "mean": -0.0073,
+      "se": 0.012
+     },
+     "1-50": {
+      "mean": -0.0106,
+      "se": 0.0265
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.679,
+      "se": 0.0794
+     },
+     "11-50": {
+      "mean": -0.1599,
+      "se": 0.0195
+     },
+     "51-100": {
+      "mean": -0.0901,
+      "se": 0.0127
+     },
+     "1-50": {
+      "mean": -0.2637,
+      "se": 0.0237
+     }
+    },
+    "story_difference_volts_fast": 0.08561,
+    "story_difference_left_pct_fast": 60.1,
+    "drift_since_reading_stopped_volts_fast": 0.15493,
+    "story_difference_volts_slow": 0.08255,
+    "story_difference_left_pct_slow": 60.3,
+    "drift_since_reading_stopped_volts_slow": 0.15327,
+    "story_difference_volts_highz": 0.05502,
+    "story_difference_left_pct_highz": 81.3,
+    "drift_since_reading_stopped_volts_highz": 0.10925
+   },
+   "120": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.4527,
+      "se": 0.1162
+     },
+     "11-50": {
+      "mean": 1.5935,
+      "se": 0.0451
+     },
+     "51-100": {
+      "mean": 1.3771,
+      "se": 0.037
+     },
+     "1-50": {
+      "mean": 1.9654,
+      "se": 0.0446
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": -0.0597,
+      "se": 0.0889
+     },
+     "11-50": {
+      "mean": -0.0219,
+      "se": 0.0258
+     },
+     "51-100": {
+      "mean": -0.0091,
+      "se": 0.0122
+     },
+     "1-50": {
+      "mean": -0.0295,
+      "se": 0.0311
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.7515,
+      "se": 0.0945
+     },
+     "11-50": {
+      "mean": -0.2144,
+      "se": 0.0223
+     },
+     "51-100": {
+      "mean": -0.1038,
+      "se": 0.0139
+     },
+     "1-50": {
+      "mean": -0.3218,
+      "se": 0.03
+     }
+    },
+    "story_difference_volts_fast": 0.08338,
+    "story_difference_left_pct_fast": 58.5,
+    "drift_since_reading_stopped_volts_fast": 0.15451,
+    "story_difference_volts_slow": 0.08178,
+    "story_difference_left_pct_slow": 59.7,
+    "drift_since_reading_stopped_volts_slow": 0.15293,
+    "story_difference_volts_highz": 0.05466,
+    "story_difference_left_pct_highz": 80.8,
+    "drift_since_reading_stopped_volts_highz": 0.11892
+   },
+   "300": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.316,
+      "se": 0.1175
+     },
+     "11-50": {
+      "mean": 1.5758,
+      "se": 0.0439
+     },
+     "51-100": {
+      "mean": 1.3619,
+      "se": 0.0359
+     },
+     "1-50": {
+      "mean": 1.9239,
+      "se": 0.0428
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.0297,
+      "se": 0.0894
+     },
+     "11-50": {
+      "mean": 0.0193,
+      "se": 0.0246
+     },
+     "51-100": {
+      "mean": 0.019,
+      "se": 0.0127
+     },
+     "1-50": {
+      "mean": 0.0214,
+      "se": 0.0297
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.6148,
+      "se": 0.0902
+     },
+     "11-50": {
+      "mean": -0.1967,
+      "se": 0.0224
+     },
+     "51-100": {
+      "mean": -0.0885,
+      "se": 0.0116
+     },
+     "1-50": {
+      "mean": -0.2803,
+      "se": 0.027
+     }
+    },
+    "story_difference_volts_fast": 0.08307,
+    "story_difference_left_pct_fast": 58.3,
+    "drift_since_reading_stopped_volts_fast": 0.15461,
+    "story_difference_volts_slow": 0.08094,
+    "story_difference_left_pct_slow": 59.1,
+    "drift_since_reading_stopped_volts_slow": 0.1526,
+    "story_difference_volts_highz": 0.05298,
+    "story_difference_left_pct_highz": 78.3,
+    "drift_since_reading_stopped_volts_highz": 0.12591
+   }
+  }
+ },
+ "hold_test_after_3000_chars": {
+  "context_chars": 3000,
+  "windows": 128,
+  "chars_read_after_the_silence": 100,
+  "loss_with_nothing_read_before": {
+   "1-10": {
+    "mean": 2.8288,
+    "se": 0.0948
+   },
+   "11-50": {
+    "mean": 1.3629,
+    "se": 0.0382
+   },
+   "51-100": {
+    "mean": 1.307,
+    "se": 0.0376
+   },
+   "1-50": {
+    "mean": 1.6561,
+    "se": 0.0352
+   }
+  },
+  "by_silence_seconds": {
+   "0": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 1.0546,
+      "se": 0.0526
+     },
+     "11-50": {
+      "mean": 1.0887,
+      "se": 0.0339
+     },
+     "51-100": {
+      "mean": 1.1783,
+      "se": 0.0348
+     },
+     "1-50": {
+      "mean": 1.0819,
+      "se": 0.0321
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 2.2724,
+      "se": 0.1103
+     },
+     "11-50": {
+      "mean": 0.2828,
+      "se": 0.0248
+     },
+     "51-100": {
+      "mean": 0.1425,
+      "se": 0.0156
+     },
+     "1-50": {
+      "mean": 0.6807,
+      "se": 0.0318
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": 1.7742,
+      "se": 0.0927
+     },
+     "11-50": {
+      "mean": 0.2742,
+      "se": 0.0212
+     },
+     "51-100": {
+      "mean": 0.1286,
+      "se": 0.0125
+     },
+     "1-50": {
+      "mean": 0.5742,
+      "se": 0.0269
+     }
+    },
+    "story_difference_volts_fast": 0.14092,
+    "story_difference_left_pct_fast": 100.0,
+    "drift_since_reading_stopped_volts_fast": 0.0,
+    "story_difference_volts_slow": 0.13478,
+    "story_difference_left_pct_slow": 100.0,
+    "drift_since_reading_stopped_volts_slow": 0.0,
+    "story_difference_volts_highz": 0.06875,
+    "story_difference_left_pct_highz": 100.0,
+    "drift_since_reading_stopped_volts_highz": 0.0
+   },
+   "1": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 2.8618,
+      "se": 0.1102
+     },
+     "11-50": {
+      "mean": 1.1626,
+      "se": 0.0356
+     },
+     "51-100": {
+      "mean": 1.1875,
+      "se": 0.0347
+     },
+     "1-50": {
+      "mean": 1.5024,
+      "se": 0.0339
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.2848,
+      "se": 0.0998
+     },
+     "11-50": {
+      "mean": 0.2341,
+      "se": 0.0237
+     },
+     "51-100": {
+      "mean": 0.1339,
+      "se": 0.0154
+     },
+     "1-50": {
+      "mean": 0.2443,
+      "se": 0.0305
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.033,
+      "se": 0.0906
+     },
+     "11-50": {
+      "mean": 0.2003,
+      "se": 0.0205
+     },
+     "51-100": {
+      "mean": 0.1194,
+      "se": 0.0119
+     },
+     "1-50": {
+      "mean": 0.1536,
+      "se": 0.0244
+     }
+    },
+    "story_difference_volts_fast": 0.08691,
+    "story_difference_left_pct_fast": 61.7,
+    "drift_since_reading_stopped_volts_fast": 0.15515,
+    "story_difference_volts_slow": 0.08342,
+    "story_difference_left_pct_slow": 61.9,
+    "drift_since_reading_stopped_volts_slow": 0.1491,
+    "story_difference_volts_highz": 0.05893,
+    "story_difference_left_pct_highz": 85.7,
+    "drift_since_reading_stopped_volts_highz": 0.06168
+   },
+   "2": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.0565,
+      "se": 0.1128
+     },
+     "11-50": {
+      "mean": 1.2007,
+      "se": 0.0363
+     },
+     "51-100": {
+      "mean": 1.2124,
+      "se": 0.0352
+     },
+     "1-50": {
+      "mean": 1.5718,
+      "se": 0.0358
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.1364,
+      "se": 0.0999
+     },
+     "11-50": {
+      "mean": 0.2016,
+      "se": 0.0242
+     },
+     "51-100": {
+      "mean": 0.1184,
+      "se": 0.0161
+     },
+     "1-50": {
+      "mean": 0.1886,
+      "se": 0.0318
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.2277,
+      "se": 0.0936
+     },
+     "11-50": {
+      "mean": 0.1622,
+      "se": 0.0208
+     },
+     "51-100": {
+      "mean": 0.0945,
+      "se": 0.0116
+     },
+     "1-50": {
+      "mean": 0.0842,
+      "se": 0.0256
+     }
+    },
+    "story_difference_volts_fast": 0.08344,
+    "story_difference_left_pct_fast": 59.2,
+    "drift_since_reading_stopped_volts_fast": 0.15733,
+    "story_difference_volts_slow": 0.07916,
+    "story_difference_left_pct_slow": 58.7,
+    "drift_since_reading_stopped_volts_slow": 0.1516,
+    "story_difference_volts_highz": 0.05888,
+    "story_difference_left_pct_highz": 85.7,
+    "drift_since_reading_stopped_volts_highz": 0.06801
+   },
+   "5": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.1745,
+      "se": 0.1108
+     },
+     "11-50": {
+      "mean": 1.3486,
+      "se": 0.0372
+     },
+     "51-100": {
+      "mean": 1.3161,
+      "se": 0.0379
+     },
+     "1-50": {
+      "mean": 1.7138,
+      "se": 0.036
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.1046,
+      "se": 0.0931
+     },
+     "11-50": {
+      "mean": 0.1055,
+      "se": 0.0231
+     },
+     "51-100": {
+      "mean": 0.062,
+      "se": 0.0167
+     },
+     "1-50": {
+      "mean": 0.1053,
+      "se": 0.0272
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.3457,
+      "se": 0.0764
+     },
+     "11-50": {
+      "mean": 0.0143,
+      "se": 0.0222
+     },
+     "51-100": {
+      "mean": -0.0092,
+      "se": 0.0138
+     },
+     "1-50": {
+      "mean": -0.0577,
+      "se": 0.0247
+     }
+    },
+    "story_difference_volts_fast": 0.08721,
+    "story_difference_left_pct_fast": 61.9,
+    "drift_since_reading_stopped_volts_fast": 0.15857,
+    "story_difference_volts_slow": 0.08138,
+    "story_difference_left_pct_slow": 60.4,
+    "drift_since_reading_stopped_volts_slow": 0.15427,
+    "story_difference_volts_highz": 0.06003,
+    "story_difference_left_pct_highz": 87.3,
+    "drift_since_reading_stopped_volts_highz": 0.07856
+   },
+   "10": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.2269,
+      "se": 0.1062
+     },
+     "11-50": {
+      "mean": 1.3976,
+      "se": 0.037
+     },
+     "51-100": {
+      "mean": 1.3565,
+      "se": 0.0381
+     },
+     "1-50": {
+      "mean": 1.7635,
+      "se": 0.0352
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.0849,
+      "se": 0.0829
+     },
+     "11-50": {
+      "mean": 0.083,
+      "se": 0.024
+     },
+     "51-100": {
+      "mean": 0.032,
+      "se": 0.0156
+     },
+     "1-50": {
+      "mean": 0.0834,
+      "se": 0.0272
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.3981,
+      "se": 0.0718
+     },
+     "11-50": {
+      "mean": -0.0347,
+      "se": 0.0214
+     },
+     "51-100": {
+      "mean": -0.0495,
+      "se": 0.0138
+     },
+     "1-50": {
+      "mean": -0.1074,
+      "se": 0.0244
+     }
+    },
+    "story_difference_volts_fast": 0.09037,
+    "story_difference_left_pct_fast": 64.1,
+    "drift_since_reading_stopped_volts_fast": 0.15852,
+    "story_difference_volts_slow": 0.08442,
+    "story_difference_left_pct_slow": 62.6,
+    "drift_since_reading_stopped_volts_slow": 0.15417,
+    "story_difference_volts_highz": 0.06012,
+    "story_difference_left_pct_highz": 87.4,
+    "drift_since_reading_stopped_volts_highz": 0.08763
+   },
+   "20": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.3752,
+      "se": 0.1113
+     },
+     "11-50": {
+      "mean": 1.4771,
+      "se": 0.0397
+     },
+     "51-100": {
+      "mean": 1.3856,
+      "se": 0.0406
+     },
+     "1-50": {
+      "mean": 1.8567,
+      "se": 0.0368
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": -0.0659,
+      "se": 0.0932
+     },
+     "11-50": {
+      "mean": 0.0204,
+      "se": 0.0219
+     },
+     "51-100": {
+      "mean": 0.0124,
+      "se": 0.014
+     },
+     "1-50": {
+      "mean": 0.0031,
+      "se": 0.0289
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.5464,
+      "se": 0.0868
+     },
+     "11-50": {
+      "mean": -0.1142,
+      "se": 0.0219
+     },
+     "51-100": {
+      "mean": -0.0787,
+      "se": 0.0141
+     },
+     "1-50": {
+      "mean": -0.2007,
+      "se": 0.0259
+     }
+    },
+    "story_difference_volts_fast": 0.08684,
+    "story_difference_left_pct_fast": 61.6,
+    "drift_since_reading_stopped_volts_fast": 0.15856,
+    "story_difference_volts_slow": 0.08338,
+    "story_difference_left_pct_slow": 61.9,
+    "drift_since_reading_stopped_volts_slow": 0.15432,
+    "story_difference_volts_highz": 0.05853,
+    "story_difference_left_pct_highz": 85.1,
+    "drift_since_reading_stopped_volts_highz": 0.10196
+   },
+   "60": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.4474,
+      "se": 0.1158
+     },
+     "11-50": {
+      "mean": 1.5169,
+      "se": 0.0429
+     },
+     "51-100": {
+      "mean": 1.4076,
+      "se": 0.0421
+     },
+     "1-50": {
+      "mean": 1.903,
+      "se": 0.0389
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": -0.093,
+      "se": 0.0891
+     },
+     "11-50": {
+      "mean": -0.0002,
+      "se": 0.0272
+     },
+     "51-100": {
+      "mean": -0.0137,
+      "se": 0.0143
+     },
+     "1-50": {
+      "mean": -0.0187,
+      "se": 0.0317
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.6186,
+      "se": 0.083
+     },
+     "11-50": {
+      "mean": -0.154,
+      "se": 0.0214
+     },
+     "51-100": {
+      "mean": -0.1007,
+      "se": 0.015
+     },
+     "1-50": {
+      "mean": -0.2469,
+      "se": 0.0253
+     }
+    },
+    "story_difference_volts_fast": 0.08758,
+    "story_difference_left_pct_fast": 62.2,
+    "drift_since_reading_stopped_volts_fast": 0.15876,
+    "story_difference_volts_slow": 0.08477,
+    "story_difference_left_pct_slow": 62.9,
+    "drift_since_reading_stopped_volts_slow": 0.15483,
+    "story_difference_volts_highz": 0.05973,
+    "story_difference_left_pct_highz": 86.9,
+    "drift_since_reading_stopped_volts_highz": 0.13052
+   },
+   "120": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.5444,
+      "se": 0.1169
+     },
+     "11-50": {
+      "mean": 1.5444,
+      "se": 0.0433
+     },
+     "51-100": {
+      "mean": 1.4032,
+      "se": 0.0418
+     },
+     "1-50": {
+      "mean": 1.9444,
+      "se": 0.0429
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": 0.0107,
+      "se": 0.0862
+     },
+     "11-50": {
+      "mean": 0.0187,
+      "se": 0.0245
+     },
+     "51-100": {
+      "mean": 0.0026,
+      "se": 0.0142
+     },
+     "1-50": {
+      "mean": 0.0171,
+      "se": 0.0299
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.7155,
+      "se": 0.0814
+     },
+     "11-50": {
+      "mean": -0.1815,
+      "se": 0.0219
+     },
+     "51-100": {
+      "mean": -0.0962,
+      "se": 0.0141
+     },
+     "1-50": {
+      "mean": -0.2883,
+      "se": 0.0262
+     }
+    },
+    "story_difference_volts_fast": 0.07851,
+    "story_difference_left_pct_fast": 55.7,
+    "drift_since_reading_stopped_volts_fast": 0.15876,
+    "story_difference_volts_slow": 0.07571,
+    "story_difference_left_pct_slow": 56.2,
+    "drift_since_reading_stopped_volts_slow": 0.15509,
+    "story_difference_volts_highz": 0.05146,
+    "story_difference_left_pct_highz": 74.9,
+    "drift_since_reading_stopped_volts_highz": 0.1515
+   },
+   "300": {
+    "loss_after_right_story": {
+     "1-10": {
+      "mean": 3.5269,
+      "se": 0.1141
+     },
+     "11-50": {
+      "mean": 1.5465,
+      "se": 0.0429
+     },
+     "51-100": {
+      "mean": 1.4169,
+      "se": 0.0412
+     },
+     "1-50": {
+      "mean": 1.9426,
+      "se": 0.0421
+     }
+    },
+    "gain_over_wrong_story": {
+     "1-10": {
+      "mean": -0.0574,
+      "se": 0.0828
+     },
+     "11-50": {
+      "mean": 0.0412,
+      "se": 0.0255
+     },
+     "51-100": {
+      "mean": -0.0122,
+      "se": 0.0127
+     },
+     "1-50": {
+      "mean": 0.0215,
+      "se": 0.0291
+     }
+    },
+    "gain_over_nothing_read": {
+     "1-10": {
+      "mean": -0.698,
+      "se": 0.0805
+     },
+     "11-50": {
+      "mean": -0.1836,
+      "se": 0.0231
+     },
+     "51-100": {
+      "mean": -0.1099,
+      "se": 0.0163
+     },
+     "1-50": {
+      "mean": -0.2865,
+      "se": 0.0257
+     }
+    },
+    "story_difference_volts_fast": 0.08085,
+    "story_difference_left_pct_fast": 57.4,
+    "drift_since_reading_stopped_volts_fast": 0.15786,
+    "story_difference_volts_slow": 0.07735,
+    "story_difference_left_pct_slow": 57.4,
+    "drift_since_reading_stopped_volts_slow": 0.15412,
+    "story_difference_volts_highz": 0.05229,
+    "story_difference_left_pct_highz": 76.1,
+    "drift_since_reading_stopped_volts_highz": 0.16959
+   }
+  }
+ },
+ "transplant_test_after_300_chars": {
+  "context_chars": 300,
+  "windows": 128,
+  "baseline_loss": {
+   "1-5": {
+    "mean": 1.3218,
+    "se": 0.0964
+   },
+   "6-20": {
+    "mean": 1.2443,
+    "se": 0.051
+   },
+   "21-50": {
+    "mean": 1.207,
+    "se": 0.0372
+   },
+   "51-100": {
+    "mean": 1.1818,
+    "se": 0.0306
+   },
+   "101-200": {
+    "mean": 1.1744,
+    "se": 0.0251
+   },
+   "1-50": {
+    "mean": 1.2297,
+    "se": 0.0321
+   }
+  },
+  "extra_loss_after_swapping_fast": {
+   "1-5": {
+    "mean": 0.2808,
+    "se": 0.0481
+   },
+   "6-20": {
+    "mean": 0.0061,
+    "se": 0.0025
+   },
+   "21-50": {
+    "mean": 0.0006,
+    "se": 0.0003
+   },
+   "51-100": {
+    "mean": -0.0001,
+    "se": 0.0001
+   },
+   "101-200": {
+    "mean": -0.0001,
+    "se": 0.0001
+   },
+   "1-50": {
+    "mean": 0.0302,
+    "se": 0.0049
+   }
+  },
+  "extra_loss_after_swapping_slow": {
+   "1-5": {
+    "mean": 0.3805,
+    "se": 0.0569
+   },
+   "6-20": {
+    "mean": 0.0075,
+    "se": 0.003
+   },
+   "21-50": {
+    "mean": 0.0007,
+    "se": 0.0004
+   },
+   "51-100": {
+    "mean": -0.0001,
+    "se": 0.0002
+   },
+   "101-200": {
+    "mean": 0.0,
+    "se": 0.0001
+   },
+   "1-50": {
+    "mean": 0.0407,
+    "se": 0.0056
+   }
+  },
+  "extra_loss_after_swapping_highz": {
+   "1-5": {
+    "mean": 0.7062,
+    "se": 0.077
+   },
+   "6-20": {
+    "mean": 0.3439,
+    "se": 0.0363
+   },
+   "21-50": {
+    "mean": 0.1247,
+    "se": 0.0162
+   },
+   "51-100": {
+    "mean": 0.0844,
+    "se": 0.0134
+   },
+   "101-200": {
+    "mean": 0.0345,
+    "se": 0.0058
+   },
+   "1-50": {
+    "mean": 0.2486,
+    "se": 0.0173
+   }
+  },
+  "extra_loss_after_swapping_everything": {
+   "1-5": {
+    "mean": 3.1255,
+    "se": 0.2087
+   },
+   "6-20": {
+    "mean": 0.4595,
+    "se": 0.048
+   },
+   "21-50": {
+    "mean": 0.1309,
+    "se": 0.0164
+   },
+   "51-100": {
+    "mean": 0.0865,
+    "se": 0.0135
+   },
+   "101-200": {
+    "mean": 0.0347,
+    "se": 0.0058
+   },
+   "1-50": {
+    "mean": 0.5289,
+    "se": 0.029
+   }
+  }
+ },
+ "transplant_test_after_3000_chars": {
+  "context_chars": 3000,
+  "windows": 128,
+  "baseline_loss": {
+   "1-5": {
+    "mean": 1.1196,
+    "se": 0.0703
+   },
+   "6-20": {
+    "mean": 1.1668,
+    "se": 0.041
+   },
+   "21-50": {
+    "mean": 1.1279,
+    "se": 0.0391
+   },
+   "51-100": {
+    "mean": 1.1382,
+    "se": 0.0323
+   },
+   "101-200": {
+    "mean": 1.1716,
+    "se": 0.0264
+   },
+   "1-50": {
+    "mean": 1.1388,
+    "se": 0.0299
+   }
+  },
+  "extra_loss_after_swapping_fast": {
+   "1-5": {
+    "mean": 0.2834,
+    "se": 0.0427
+   },
+   "6-20": {
+    "mean": 0.0036,
+    "se": 0.0021
+   },
+   "21-50": {
+    "mean": 0.0007,
+    "se": 0.0003
+   },
+   "51-100": {
+    "mean": -0.0001,
+    "se": 0.0002
+   },
+   "101-200": {
+    "mean": -0.0,
+    "se": 0.0001
+   },
+   "1-50": {
+    "mean": 0.0298,
+    "se": 0.0043
+   }
+  },
+  "extra_loss_after_swapping_slow": {
+   "1-5": {
+    "mean": 0.4977,
+    "se": 0.0652
+   },
+   "6-20": {
+    "mean": 0.0127,
+    "se": 0.005
+   },
+   "21-50": {
+    "mean": 0.0001,
+    "se": 0.0005
+   },
+   "51-100": {
+    "mean": -0.0003,
+    "se": 0.0002
+   },
+   "101-200": {
+    "mean": 0.0,
+    "se": 0.0001
+   },
+   "1-50": {
+    "mean": 0.0536,
+    "se": 0.0065
+   }
+  },
+  "extra_loss_after_swapping_highz": {
+   "1-5": {
+    "mean": 0.8494,
+    "se": 0.083
+   },
+   "6-20": {
+    "mean": 0.3364,
+    "se": 0.034
+   },
+   "21-50": {
+    "mean": 0.1925,
+    "se": 0.0179
+   },
+   "51-100": {
+    "mean": 0.1284,
+    "se": 0.0139
+   },
+   "101-200": {
+    "mean": 0.0654,
+    "se": 0.0088
+   },
+   "1-50": {
+    "mean": 0.3014,
+    "se": 0.0202
+   }
+  },
+  "extra_loss_after_swapping_everything": {
+   "1-5": {
+    "mean": 3.4694,
+    "se": 0.1792
+   },
+   "6-20": {
+    "mean": 0.4128,
+    "se": 0.0375
+   },
+   "21-50": {
+    "mean": 0.1947,
+    "se": 0.0178
+   },
+   "51-100": {
+    "mean": 0.1293,
+    "se": 0.0139
+   },
+   "101-200": {
+    "mean": 0.0657,
+    "se": 0.0088
+   },
+   "1-50": {
+    "mean": 0.5876,
+    "se": 0.0241
+   }
+  }
+ },
+ "activity_test": {
+  "fast": {
+   "nodes": 1472,
+   "time_constant_at_rest_ms": {
+    "p50": 9.5,
+    "p90": 244.0
+   },
+   "time_constant_while_reading_ms": {
+    "p10": 1.2,
+    "p50": 6.2,
+    "p90": 127.4
+   },
+   "voltage_change_per_character": 0.11274,
+   "voltage_spread_over_time": 0.12512,
+   "voltage_spread_between_stories": 0.01275,
+   "mean_voltage_rest": 0.6019,
+   "mean_voltage_reading": 0.596
+  },
+  "slow": {
+   "nodes": 1536,
+   "time_constant_at_rest_ms": {
+    "p50": 20.6,
+    "p90": 680.0
+   },
+   "time_constant_while_reading_ms": {
+    "p10": 2.1,
+    "p50": 12.1,
+    "p90": 297.1
+   },
+   "voltage_change_per_character": 0.10094,
+   "voltage_spread_over_time": 0.11959,
+   "voltage_spread_between_stories": 0.01219,
+   "mean_voltage_rest": 0.5856,
+   "mean_voltage_reading": 0.596
+  },
+  "highz": {
+   "nodes": 576,
+   "time_constant_at_rest_ms": {
+    "p50": 65193.6,
+    "p90": 214769.1
+   },
+   "time_constant_while_reading_ms": {
+    "p10": 37.6,
+    "p50": 6728.7,
+    "p90": 34043.3
+   },
+   "voltage_change_per_character": 0.02331,
+   "voltage_spread_over_time": 0.05423,
+   "voltage_spread_between_stories": 0.01822,
+   "mean_voltage_rest": 0.5073,
+   "mean_voltage_reading": 0.6085
+  }
+ },
+ "freeze_test": {
+  "windows": 64,
+  "normal": 1.1895,
+  "fast_held_at_its_average_reading_voltage": {
+   "score": 2.7216,
+   "cost": 1.5322,
+   "se": 0.0196
+  },
+  "slow_held_at_its_average_reading_voltage": {
+   "score": 3.2366,
+   "cost": 2.0471,
+   "se": 0.0227
+  },
+  "highz_held_at_its_average_reading_voltage": {
+   "score": 2.398,
+   "cost": 1.2086,
+   "se": 0.0169
+  },
+  "highz_held_at_its_rest_voltage": {
+   "score": 3.7352,
+   "cost": 2.5458,
+   "se": 0.0244
+  }
+ },
+ "compare_locked_flat_4096": {
+  "distance_test_after_300_chars": {
+   "context_chars": 300,
+   "windows": 128,
+   "loss_with_right_story": {
+    "1-10": {
+     "mean": 1.2724,
+     "se": 0.0588
+    },
+    "11-25": {
+     "mean": 1.2392,
+     "se": 0.0576
+    },
+    "26-50": {
+     "mean": 1.2543,
+     "se": 0.0414
+    },
+    "51-100": {
+     "mean": 1.2253,
+     "se": 0.0323
+    },
+    "101-200": {
+     "mean": 1.1963,
+     "se": 0.0309
+    },
+    "201-500": {
+     "mean": 1.246,
+     "se": 0.0184
+    },
+    "501-1000": {
+     "mean": 1.2274,
+     "se": 0.0141
+    },
+    "1001-2000": {
+     "mean": 1.2645,
+     "se": 0.0122
+    },
+    "2001-3000": {
+     "mean": 1.255,
+     "se": 0.0128
+    }
+   },
+   "extra_loss_from_wrong_story": {
+    "1-10": {
+     "mean": 1.8813,
+     "se": 0.0968
+    },
+    "11-25": {
+     "mean": 0.1928,
+     "se": 0.0246
+    },
+    "26-50": {
+     "mean": 0.056,
+     "se": 0.0107
+    },
+    "51-100": {
+     "mean": 0.0318,
+     "se": 0.0071
+    },
+    "101-200": {
+     "mean": 0.0037,
+     "se": 0.0013
+    },
+    "201-500": {
+     "mean": -0.0,
+     "se": 0.0001
+    },
+    "501-1000": {
+     "mean": 0.0,
+     "se": 0.0
+    },
+    "1001-2000": {
+     "mean": 0.0,
+     "se": 0.0
+    },
+    "2001-3000": {
+     "mean": -0.0,
+     "se": 0.0
+    }
+   },
+   "by_distance": {
+    "1": {
+     "prediction_difference_bits": 7.09,
+     "voltage_difference_all_inner": 0.04241
+    },
+    "5": {
+     "prediction_difference_bits": 1.05985,
+     "voltage_difference_all_inner": 0.01338
+    },
+    "10": {
+     "prediction_difference_bits": 0.37843,
+     "voltage_difference_all_inner": 0.00644
+    },
+    "25": {
+     "prediction_difference_bits": 0.07654,
+     "voltage_difference_all_inner": 0.00303
+    },
+    "50": {
+     "prediction_difference_bits": 0.04422,
+     "voltage_difference_all_inner": 0.00185
+    },
+    "100": {
+     "prediction_difference_bits": 0.02807,
+     "voltage_difference_all_inner": 0.00093
+    },
+    "200": {
+     "prediction_difference_bits": 0.0006,
+     "voltage_difference_all_inner": 0.00017
+    },
+    "500": {
+     "prediction_difference_bits": 0.0,
+     "voltage_difference_all_inner": 1e-05
+    },
+    "1000": {
+     "prediction_difference_bits": 0.0,
+     "voltage_difference_all_inner": 0.0
+    },
+    "2000": {
+     "prediction_difference_bits": 0.0,
+     "voltage_difference_all_inner": 0.0
+    },
+    "3000": {
+     "prediction_difference_bits": 0.0,
+     "voltage_difference_all_inner": 0.0
+    }
+   }
+  },
+  "hold_test_after_300_chars": {
+   "context_chars": 300,
+   "windows": 128,
+   "chars_read_after_the_silence": 100,
+   "loss_with_nothing_read_before": {
+    "1-10": {
+     "mean": 2.5324,
+     "se": 0.083
+    },
+    "11-50": {
+     "mean": 1.3255,
+     "se": 0.0353
+    },
+    "51-100": {
+     "mean": 1.2557,
+     "se": 0.0327
+    },
+    "1-50": {
+     "mean": 1.5669,
+     "se": 0.0325
+    }
+   },
+   "by_silence_seconds": {
+    "0": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 1.3484,
+       "se": 0.0665
+      },
+      "11-50": {
+       "mean": 1.2519,
+       "se": 0.0343
+      },
+      "51-100": {
+       "mean": 1.247,
+       "se": 0.0326
+      },
+      "1-50": {
+       "mean": 1.2712,
+       "se": 0.031
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 1.7705,
+       "se": 0.1015
+      },
+      "11-50": {
+       "mean": 0.1009,
+       "se": 0.0139
+      },
+      "51-100": {
+       "mean": 0.0233,
+       "se": 0.0056
+      },
+      "1-50": {
+       "mean": 0.4348,
+       "se": 0.023
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": 1.184,
+       "se": 0.0717
+      },
+      "11-50": {
+       "mean": 0.0736,
+       "se": 0.0102
+      },
+      "51-100": {
+       "mean": 0.0087,
+       "se": 0.0033
+      },
+      "1-50": {
+       "mean": 0.2956,
+       "se": 0.017
+      }
+     },
+     "story_difference_volts_all_inner": 0.07004,
+     "story_difference_left_pct_all_inner": 100.0,
+     "drift_since_reading_stopped_volts_all_inner": 0.0
+    },
+    "1": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.1683,
+       "se": 0.1115
+      },
+      "11-50": {
+       "mean": 1.338,
+       "se": 0.0344
+      },
+      "51-100": {
+       "mean": 1.2619,
+       "se": 0.0324
+      },
+      "1-50": {
+       "mean": 1.704,
+       "se": 0.0354
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": -0.019,
+       "se": 0.0913
+      },
+      "11-50": {
+       "mean": 0.0392,
+       "se": 0.0153
+      },
+      "51-100": {
+       "mean": 0.0085,
+       "se": 0.0061
+      },
+      "1-50": {
+       "mean": 0.0276,
+       "se": 0.0243
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.636,
+       "se": 0.0824
+      },
+      "11-50": {
+       "mean": -0.0124,
+       "se": 0.0129
+      },
+      "51-100": {
+       "mean": -0.0061,
+       "se": 0.0044
+      },
+      "1-50": {
+       "mean": -0.1371,
+       "se": 0.0202
+      }
+     },
+     "story_difference_volts_all_inner": 0.04193,
+     "story_difference_left_pct_all_inner": 59.9,
+     "drift_since_reading_stopped_volts_all_inner": 0.07238
+    },
+    "5": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.3629,
+       "se": 0.1131
+      },
+      "11-50": {
+       "mean": 1.3868,
+       "se": 0.0358
+      },
+      "51-100": {
+       "mean": 1.2713,
+       "se": 0.033
+      },
+      "1-50": {
+       "mean": 1.7821,
+       "se": 0.0377
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": -0.1744,
+       "se": 0.0825
+      },
+      "11-50": {
+       "mean": 0.0036,
+       "se": 0.0125
+      },
+      "51-100": {
+       "mean": 0.0056,
+       "se": 0.0048
+      },
+      "1-50": {
+       "mean": -0.032,
+       "se": 0.0205
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.8306,
+       "se": 0.0826
+      },
+      "11-50": {
+       "mean": -0.0613,
+       "se": 0.011
+      },
+      "51-100": {
+       "mean": -0.0156,
+       "se": 0.0046
+      },
+      "1-50": {
+       "mean": -0.2152,
+       "se": 0.0201
+      }
+     },
+     "story_difference_volts_all_inner": 0.04162,
+     "story_difference_left_pct_all_inner": 59.4,
+     "drift_since_reading_stopped_volts_all_inner": 0.0723
+    },
+    "20": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.2942,
+       "se": 0.1135
+      },
+      "11-50": {
+       "mean": 1.4021,
+       "se": 0.0366
+      },
+      "51-100": {
+       "mean": 1.2769,
+       "se": 0.033
+      },
+      "1-50": {
+       "mean": 1.7805,
+       "se": 0.0368
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 0.0624,
+       "se": 0.1009
+      },
+      "11-50": {
+       "mean": -0.0051,
+       "se": 0.0117
+      },
+      "51-100": {
+       "mean": 0.0008,
+       "se": 0.0042
+      },
+      "1-50": {
+       "mean": 0.0084,
+       "se": 0.0221
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.7618,
+       "se": 0.0871
+      },
+      "11-50": {
+       "mean": -0.0766,
+       "se": 0.0117
+      },
+      "51-100": {
+       "mean": -0.0212,
+       "se": 0.0047
+      },
+      "1-50": {
+       "mean": -0.2136,
+       "se": 0.0198
+      }
+     },
+     "story_difference_volts_all_inner": 0.04524,
+     "story_difference_left_pct_all_inner": 64.6,
+     "drift_since_reading_stopped_volts_all_inner": 0.07277
+    },
+    "60": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.3056,
+       "se": 0.119
+      },
+      "11-50": {
+       "mean": 1.3962,
+       "se": 0.0363
+      },
+      "51-100": {
+       "mean": 1.2746,
+       "se": 0.0332
+      },
+      "1-50": {
+       "mean": 1.7781,
+       "se": 0.0385
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 0.0121,
+       "se": 0.0814
+      },
+      "11-50": {
+       "mean": 0.0041,
+       "se": 0.012
+      },
+      "51-100": {
+       "mean": 0.001,
+       "se": 0.0056
+      },
+      "1-50": {
+       "mean": 0.0057,
+       "se": 0.0189
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.7732,
+       "se": 0.0833
+      },
+      "11-50": {
+       "mean": -0.0707,
+       "se": 0.0127
+      },
+      "51-100": {
+       "mean": -0.0189,
+       "se": 0.0046
+      },
+      "1-50": {
+       "mean": -0.2112,
+       "se": 0.0199
+      }
+     },
+     "story_difference_volts_all_inner": 0.04266,
+     "story_difference_left_pct_all_inner": 60.9,
+     "drift_since_reading_stopped_volts_all_inner": 0.07299
+    }
+   }
+  },
+  "distance_test_after_3000_chars": {
+   "context_chars": 3000,
+   "windows": 128,
+   "loss_with_right_story": {
+    "1-10": {
+     "mean": 1.374,
+     "se": 0.0664
+    },
+    "11-25": {
+     "mean": 1.2515,
+     "se": 0.0445
+    },
+    "26-50": {
+     "mean": 1.2309,
+     "se": 0.0387
+    },
+    "51-100": {
+     "mean": 1.1863,
+     "se": 0.033
+    },
+    "101-200": {
+     "mean": 1.2315,
+     "se": 0.0241
+    },
+    "201-500": {
+     "mean": 1.2403,
+     "se": 0.0193
+    },
+    "501-1000": {
+     "mean": 1.2558,
+     "se": 0.0148
+    },
+    "1001-2000": {
+     "mean": 1.2502,
+     "se": 0.0132
+    },
+    "2001-3000": {
+     "mean": 1.2349,
+     "se": 0.012
+    }
+   },
+   "extra_loss_from_wrong_story": {
+    "1-10": {
+     "mean": 1.7235,
+     "se": 0.0913
+    },
+    "11-25": {
+     "mean": 0.1425,
+     "se": 0.0244
+    },
+    "26-50": {
+     "mean": 0.0589,
+     "se": 0.0098
+    },
+    "51-100": {
+     "mean": 0.0178,
+     "se": 0.0038
+    },
+    "101-200": {
+     "mean": 0.0033,
+     "se": 0.0013
+    },
+    "201-500": {
+     "mean": 0.0003,
+     "se": 0.0002
+    },
+    "501-1000": {
+     "mean": 0.0,
+     "se": 0.0
+    },
+    "1001-2000": {
+     "mean": 0.0,
+     "se": 0.0
+    },
+    "2001-3000": {
+     "mean": -0.0,
+     "se": 0.0
+    }
+   },
+   "by_distance": {
+    "1": {
+     "prediction_difference_bits": 5.94797,
+     "voltage_difference_all_inner": 0.04381
+    },
+    "5": {
+     "prediction_difference_bits": 0.87724,
+     "voltage_difference_all_inner": 0.01217
+    },
+    "10": {
+     "prediction_difference_bits": 0.25337,
+     "voltage_difference_all_inner": 0.00557
+    },
+    "25": {
+     "prediction_difference_bits": 0.09039,
+     "voltage_difference_all_inner": 0.00267
+    },
+    "50": {
+     "prediction_difference_bits": 0.02873,
+     "voltage_difference_all_inner": 0.00134
+    },
+    "100": {
+     "prediction_difference_bits": 0.01149,
+     "voltage_difference_all_inner": 0.00083
+    },
+    "200": {
+     "prediction_difference_bits": 0.00076,
+     "voltage_difference_all_inner": 0.00022
+    },
+    "500": {
+     "prediction_difference_bits": 0.0,
+     "voltage_difference_all_inner": 1e-05
+    },
+    "1000": {
+     "prediction_difference_bits": 0.0,
+     "voltage_difference_all_inner": 0.0
+    },
+    "2000": {
+     "prediction_difference_bits": 0.0,
+     "voltage_difference_all_inner": 0.0
+    },
+    "3000": {
+     "prediction_difference_bits": 0.0,
+     "voltage_difference_all_inner": 0.0
+    }
+   }
+  },
+  "hold_test_after_3000_chars": {
+   "context_chars": 3000,
+   "windows": 128,
+   "chars_read_after_the_silence": 100,
+   "loss_with_nothing_read_before": {
+    "1-10": {
+     "mean": 2.4848,
+     "se": 0.0794
+    },
+    "11-50": {
+     "mean": 1.2853,
+     "se": 0.0346
+    },
+    "51-100": {
+     "mean": 1.2869,
+     "se": 0.0335
+    },
+    "1-50": {
+     "mean": 1.5252,
+     "se": 0.0315
+    }
+   },
+   "by_silence_seconds": {
+    "0": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 1.145,
+       "se": 0.0596
+      },
+      "11-50": {
+       "mean": 1.1864,
+       "se": 0.0353
+      },
+      "51-100": {
+       "mean": 1.2757,
+       "se": 0.0336
+      },
+      "1-50": {
+       "mean": 1.1782,
+       "se": 0.0334
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 2.1305,
+       "se": 0.1175
+      },
+      "11-50": {
+       "mean": 0.154,
+       "se": 0.0193
+      },
+      "51-100": {
+       "mean": 0.0315,
+       "se": 0.0064
+      },
+      "1-50": {
+       "mean": 0.5493,
+       "se": 0.0301
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": 1.3397,
+       "se": 0.0802
+      },
+      "11-50": {
+       "mean": 0.0989,
+       "se": 0.014
+      },
+      "51-100": {
+       "mean": 0.0112,
+       "se": 0.0038
+      },
+      "1-50": {
+       "mean": 0.3471,
+       "se": 0.0214
+      }
+     },
+     "story_difference_volts_all_inner": 0.07047,
+     "story_difference_left_pct_all_inner": 100.0,
+     "drift_since_reading_stopped_volts_all_inner": 0.0
+    },
+    "1": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.2041,
+       "se": 0.1141
+      },
+      "11-50": {
+       "mean": 1.3048,
+       "se": 0.0348
+      },
+      "51-100": {
+       "mean": 1.2974,
+       "se": 0.0338
+      },
+      "1-50": {
+       "mean": 1.6846,
+       "se": 0.035
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 0.0024,
+       "se": 0.0851
+      },
+      "11-50": {
+       "mean": 0.0719,
+       "se": 0.0189
+      },
+      "51-100": {
+       "mean": 0.012,
+       "se": 0.0065
+      },
+      "1-50": {
+       "mean": 0.058,
+       "se": 0.0249
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.7194,
+       "se": 0.0854
+      },
+      "11-50": {
+       "mean": -0.0194,
+       "se": 0.0129
+      },
+      "51-100": {
+       "mean": -0.0105,
+       "se": 0.0056
+      },
+      "1-50": {
+       "mean": -0.1594,
+       "se": 0.021
+      }
+     },
+     "story_difference_volts_all_inner": 0.0417,
+     "story_difference_left_pct_all_inner": 59.2,
+     "drift_since_reading_stopped_volts_all_inner": 0.07424
+    },
+    "5": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.2836,
+       "se": 0.1119
+      },
+      "11-50": {
+       "mean": 1.3816,
+       "se": 0.0391
+      },
+      "51-100": {
+       "mean": 1.3204,
+       "se": 0.0347
+      },
+      "1-50": {
+       "mean": 1.762,
+       "se": 0.039
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": -0.0042,
+       "se": 0.083
+      },
+      "11-50": {
+       "mean": 0.008,
+       "se": 0.0156
+      },
+      "51-100": {
+       "mean": 0.0021,
+       "se": 0.0079
+      },
+      "1-50": {
+       "mean": 0.0055,
+       "se": 0.0216
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.7989,
+       "se": 0.0846
+      },
+      "11-50": {
+       "mean": -0.0962,
+       "se": 0.0129
+      },
+      "51-100": {
+       "mean": -0.0335,
+       "se": 0.0061
+      },
+      "1-50": {
+       "mean": -0.2368,
+       "se": 0.0203
+      }
+     },
+     "story_difference_volts_all_inner": 0.04399,
+     "story_difference_left_pct_all_inner": 62.4,
+     "drift_since_reading_stopped_volts_all_inner": 0.0744
+    },
+    "20": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.3276,
+       "se": 0.1116
+      },
+      "11-50": {
+       "mean": 1.3666,
+       "se": 0.0387
+      },
+      "51-100": {
+       "mean": 1.3085,
+       "se": 0.0337
+      },
+      "1-50": {
+       "mean": 1.7588,
+       "se": 0.0366
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": -0.0454,
+       "se": 0.0891
+      },
+      "11-50": {
+       "mean": 0.0045,
+       "se": 0.014
+      },
+      "51-100": {
+       "mean": 0.009,
+       "se": 0.0063
+      },
+      "1-50": {
+       "mean": -0.0055,
+       "se": 0.0226
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.8428,
+       "se": 0.0759
+      },
+      "11-50": {
+       "mean": -0.0813,
+       "se": 0.0134
+      },
+      "51-100": {
+       "mean": -0.0216,
+       "se": 0.0053
+      },
+      "1-50": {
+       "mean": -0.2336,
+       "se": 0.0181
+      }
+     },
+     "story_difference_volts_all_inner": 0.04149,
+     "story_difference_left_pct_all_inner": 58.9,
+     "drift_since_reading_stopped_volts_all_inner": 0.07507
+    },
+    "60": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.2838,
+       "se": 0.1147
+      },
+      "11-50": {
+       "mean": 1.3839,
+       "se": 0.0389
+      },
+      "51-100": {
+       "mean": 1.3231,
+       "se": 0.0338
+      },
+      "1-50": {
+       "mean": 1.7638,
+       "se": 0.0391
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 0.0895,
+       "se": 0.0953
+      },
+      "11-50": {
+       "mean": -0.0029,
+       "se": 0.0121
+      },
+      "51-100": {
+       "mean": -0.0037,
+       "se": 0.0097
+      },
+      "1-50": {
+       "mean": 0.0156,
+       "se": 0.0209
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.799,
+       "se": 0.0812
+      },
+      "11-50": {
+       "mean": -0.0985,
+       "se": 0.0137
+      },
+      "51-100": {
+       "mean": -0.0363,
+       "se": 0.0093
+      },
+      "1-50": {
+       "mean": -0.2386,
+       "se": 0.0198
+      }
+     },
+     "story_difference_volts_all_inner": 0.04173,
+     "story_difference_left_pct_all_inner": 59.2,
+     "drift_since_reading_stopped_volts_all_inner": 0.0743
+    }
+   }
+  }
+ },
+ "compare_two_organ_5120": {
+  "distance_test_after_300_chars": {
+   "context_chars": 300,
+   "windows": 128,
+   "loss_with_right_story": {
+    "1-10": {
+     "mean": 1.2552,
+     "se": 0.0563
+    },
+    "11-25": {
+     "mean": 1.2407,
+     "se": 0.0548
+    },
+    "26-50": {
+     "mean": 1.2591,
+     "se": 0.0418
+    },
+    "51-100": {
+     "mean": 1.2398,
+     "se": 0.0337
+    },
+    "101-200": {
+     "mean": 1.2158,
+     "se": 0.0312
+    },
+    "201-500": {
+     "mean": 1.2514,
+     "se": 0.0179
+    },
+    "501-1000": {
+     "mean": 1.2423,
+     "se": 0.0144
+    },
+    "1001-2000": {
+     "mean": 1.2757,
+     "se": 0.0119
+    },
+    "2001-3000": {
+     "mean": 1.2672,
+     "se": 0.0131
+    }
+   },
+   "extra_loss_from_wrong_story": {
+    "1-10": {
+     "mean": 1.8362,
+     "se": 0.0949
+    },
+    "11-25": {
+     "mean": 0.1818,
+     "se": 0.0238
+    },
+    "26-50": {
+     "mean": 0.0601,
+     "se": 0.0116
+    },
+    "51-100": {
+     "mean": 0.0352,
+     "se": 0.0083
+    },
+    "101-200": {
+     "mean": 0.0053,
+     "se": 0.0017
+    },
+    "201-500": {
+     "mean": 0.0005,
+     "se": 0.0003
+    },
+    "501-1000": {
+     "mean": -0.0,
+     "se": 0.0001
+    },
+    "1001-2000": {
+     "mean": 0.0,
+     "se": 0.0
+    },
+    "2001-3000": {
+     "mean": 0.0,
+     "se": 0.0
+    }
+   },
+   "by_distance": {
+    "1": {
+     "prediction_difference_bits": 7.02653,
+     "voltage_difference_all_inner": 0.03929
+    },
+    "5": {
+     "prediction_difference_bits": 1.21579,
+     "voltage_difference_all_inner": 0.01221
+    },
+    "10": {
+     "prediction_difference_bits": 0.34833,
+     "voltage_difference_all_inner": 0.00577
+    },
+    "25": {
+     "prediction_difference_bits": 0.06428,
+     "voltage_difference_all_inner": 0.00251
+    },
+    "50": {
+     "prediction_difference_bits": 0.07896,
+     "voltage_difference_all_inner": 0.00158
+    },
+    "100": {
+     "prediction_difference_bits": 0.03773,
+     "voltage_difference_all_inner": 0.00079
+    },
+    "200": {
+     "prediction_difference_bits": 0.00364,
+     "voltage_difference_all_inner": 0.00019
+    },
+    "500": {
+     "prediction_difference_bits": 6e-05,
+     "voltage_difference_all_inner": 6e-05
+    },
+    "1000": {
+     "prediction_difference_bits": 4e-05,
+     "voltage_difference_all_inner": 5e-05
+    },
+    "2000": {
+     "prediction_difference_bits": 4e-05,
+     "voltage_difference_all_inner": 5e-05
+    },
+    "3000": {
+     "prediction_difference_bits": 3e-05,
+     "voltage_difference_all_inner": 5e-05
+    }
+   }
+  },
+  "hold_test_after_300_chars": {
+   "context_chars": 300,
+   "windows": 128,
+   "chars_read_after_the_silence": 100,
+   "loss_with_nothing_read_before": {
+    "1-10": {
+     "mean": 2.4778,
+     "se": 0.0794
+    },
+    "11-50": {
+     "mean": 1.3344,
+     "se": 0.0363
+    },
+    "51-100": {
+     "mean": 1.2761,
+     "se": 0.0331
+    },
+    "1-50": {
+     "mean": 1.5631,
+     "se": 0.0335
+    }
+   },
+   "by_silence_seconds": {
+    "0": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 1.3376,
+       "se": 0.0649
+      },
+      "11-50": {
+       "mean": 1.2562,
+       "se": 0.0355
+      },
+      "51-100": {
+       "mean": 1.2649,
+       "se": 0.0332
+      },
+      "1-50": {
+       "mean": 1.2725,
+       "se": 0.0309
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 1.8358,
+       "se": 0.1039
+      },
+      "11-50": {
+       "mean": 0.1174,
+       "se": 0.0136
+      },
+      "51-100": {
+       "mean": 0.0307,
+       "se": 0.0072
+      },
+      "1-50": {
+       "mean": 0.4611,
+       "se": 0.0239
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": 1.1402,
+       "se": 0.0668
+      },
+      "11-50": {
+       "mean": 0.0782,
+       "se": 0.0093
+      },
+      "51-100": {
+       "mean": 0.0112,
+       "se": 0.0033
+      },
+      "1-50": {
+       "mean": 0.2906,
+       "se": 0.0158
+      }
+     },
+     "story_difference_volts_all_inner": 0.06551,
+     "story_difference_left_pct_all_inner": 100.0,
+     "drift_since_reading_stopped_volts_all_inner": 0.0
+    },
+    "1": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.1003,
+       "se": 0.1005
+      },
+      "11-50": {
+       "mean": 1.3678,
+       "se": 0.0375
+      },
+      "51-100": {
+       "mean": 1.2993,
+       "se": 0.034
+      },
+      "1-50": {
+       "mean": 1.7143,
+       "se": 0.0363
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 0.1625,
+       "se": 0.0851
+      },
+      "11-50": {
+       "mean": 0.0461,
+       "se": 0.0177
+      },
+      "51-100": {
+       "mean": 0.0108,
+       "se": 0.0095
+      },
+      "1-50": {
+       "mean": 0.0694,
+       "se": 0.0224
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.6226,
+       "se": 0.085
+      },
+      "11-50": {
+       "mean": -0.0334,
+       "se": 0.0146
+      },
+      "51-100": {
+       "mean": -0.0232,
+       "se": 0.0085
+      },
+      "1-50": {
+       "mean": -0.1512,
+       "se": 0.0214
+      }
+     },
+     "story_difference_volts_all_inner": 0.04047,
+     "story_difference_left_pct_all_inner": 61.8,
+     "drift_since_reading_stopped_volts_all_inner": 0.06594
+    },
+    "5": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.1862,
+       "se": 0.099
+      },
+      "11-50": {
+       "mean": 1.4151,
+       "se": 0.0369
+      },
+      "51-100": {
+       "mean": 1.3338,
+       "se": 0.0345
+      },
+      "1-50": {
+       "mean": 1.7693,
+       "se": 0.0352
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": -0.0784,
+       "se": 0.0835
+      },
+      "11-50": {
+       "mean": 0.0292,
+       "se": 0.0162
+      },
+      "51-100": {
+       "mean": 0.0041,
+       "se": 0.0094
+      },
+      "1-50": {
+       "mean": 0.0077,
+       "se": 0.0227
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.7084,
+       "se": 0.0769
+      },
+      "11-50": {
+       "mean": -0.0807,
+       "se": 0.0152
+      },
+      "51-100": {
+       "mean": -0.0577,
+       "se": 0.009
+      },
+      "1-50": {
+       "mean": -0.2062,
+       "se": 0.0211
+      }
+     },
+     "story_difference_volts_all_inner": 0.04138,
+     "story_difference_left_pct_all_inner": 63.2,
+     "drift_since_reading_stopped_volts_all_inner": 0.06641
+    },
+    "20": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.0727,
+       "se": 0.0946
+      },
+      "11-50": {
+       "mean": 1.4473,
+       "se": 0.0362
+      },
+      "51-100": {
+       "mean": 1.3636,
+       "se": 0.035
+      },
+      "1-50": {
+       "mean": 1.7724,
+       "se": 0.0347
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 0.1916,
+       "se": 0.0768
+      },
+      "11-50": {
+       "mean": 0.0216,
+       "se": 0.0114
+      },
+      "51-100": {
+       "mean": 0.0002,
+       "se": 0.0053
+      },
+      "1-50": {
+       "mean": 0.0556,
+       "se": 0.0204
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.5949,
+       "se": 0.0751
+      },
+      "11-50": {
+       "mean": -0.1129,
+       "se": 0.0157
+      },
+      "51-100": {
+       "mean": -0.0875,
+       "se": 0.0104
+      },
+      "1-50": {
+       "mean": -0.2093,
+       "se": 0.0226
+      }
+     },
+     "story_difference_volts_all_inner": 0.04067,
+     "story_difference_left_pct_all_inner": 62.1,
+     "drift_since_reading_stopped_volts_all_inner": 0.06681
+    },
+    "60": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.1441,
+       "se": 0.0895
+      },
+      "11-50": {
+       "mean": 1.4582,
+       "se": 0.0364
+      },
+      "51-100": {
+       "mean": 1.3584,
+       "se": 0.0353
+      },
+      "1-50": {
+       "mean": 1.7954,
+       "se": 0.0335
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": -0.0496,
+       "se": 0.0733
+      },
+      "11-50": {
+       "mean": 0.0022,
+       "se": 0.0087
+      },
+      "51-100": {
+       "mean": 0.0028,
+       "se": 0.0048
+      },
+      "1-50": {
+       "mean": -0.0082,
+       "se": 0.0172
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.6663,
+       "se": 0.077
+      },
+      "11-50": {
+       "mean": -0.1238,
+       "se": 0.0156
+      },
+      "51-100": {
+       "mean": -0.0823,
+       "se": 0.0106
+      },
+      "1-50": {
+       "mean": -0.2323,
+       "se": 0.0208
+      }
+     },
+     "story_difference_volts_all_inner": 0.04058,
+     "story_difference_left_pct_all_inner": 61.9,
+     "drift_since_reading_stopped_volts_all_inner": 0.06626
+    }
+   }
+  },
+  "distance_test_after_3000_chars": {
+   "context_chars": 3000,
+   "windows": 128,
+   "loss_with_right_story": {
+    "1-10": {
+     "mean": 1.3878,
+     "se": 0.07
+    },
+    "11-25": {
+     "mean": 1.2904,
+     "se": 0.0459
+    },
+    "26-50": {
+     "mean": 1.2619,
+     "se": 0.0405
+    },
+    "51-100": {
+     "mean": 1.1992,
+     "se": 0.034
+    },
+    "101-200": {
+     "mean": 1.2423,
+     "se": 0.024
+    },
+    "201-500": {
+     "mean": 1.2556,
+     "se": 0.0191
+    },
+    "501-1000": {
+     "mean": 1.2673,
+     "se": 0.0142
+    },
+    "1001-2000": {
+     "mean": 1.2602,
+     "se": 0.0131
+    },
+    "2001-3000": {
+     "mean": 1.2496,
+     "se": 0.012
+    }
+   },
+   "extra_loss_from_wrong_story": {
+    "1-10": {
+     "mean": 1.7599,
+     "se": 0.098
+    },
+    "11-25": {
+     "mean": 0.1479,
+     "se": 0.0277
+    },
+    "26-50": {
+     "mean": 0.054,
+     "se": 0.0099
+    },
+    "51-100": {
+     "mean": 0.0216,
+     "se": 0.0048
+    },
+    "101-200": {
+     "mean": 0.0035,
+     "se": 0.0011
+    },
+    "201-500": {
+     "mean": 0.0006,
+     "se": 0.0003
+    },
+    "501-1000": {
+     "mean": -0.0001,
+     "se": 0.0001
+    },
+    "1001-2000": {
+     "mean": 0.0001,
+     "se": 0.0
+    },
+    "2001-3000": {
+     "mean": -0.0,
+     "se": 0.0
+    }
+   },
+   "by_distance": {
+    "1": {
+     "prediction_difference_bits": 6.76341,
+     "voltage_difference_all_inner": 0.04075
+    },
+    "5": {
+     "prediction_difference_bits": 0.94215,
+     "voltage_difference_all_inner": 0.01065
+    },
+    "10": {
+     "prediction_difference_bits": 0.22272,
+     "voltage_difference_all_inner": 0.00474
+    },
+    "25": {
+     "prediction_difference_bits": 0.08422,
+     "voltage_difference_all_inner": 0.00214
+    },
+    "50": {
+     "prediction_difference_bits": 0.09332,
+     "voltage_difference_all_inner": 0.00112
+    },
+    "100": {
+     "prediction_difference_bits": 0.01043,
+     "voltage_difference_all_inner": 0.00061
+    },
+    "200": {
+     "prediction_difference_bits": 0.00069,
+     "voltage_difference_all_inner": 0.00023
+    },
+    "500": {
+     "prediction_difference_bits": 6e-05,
+     "voltage_difference_all_inner": 6e-05
+    },
+    "1000": {
+     "prediction_difference_bits": 3e-05,
+     "voltage_difference_all_inner": 4e-05
+    },
+    "2000": {
+     "prediction_difference_bits": 5e-05,
+     "voltage_difference_all_inner": 5e-05
+    },
+    "3000": {
+     "prediction_difference_bits": 4e-05,
+     "voltage_difference_all_inner": 5e-05
+    }
+   }
+  },
+  "hold_test_after_3000_chars": {
+   "context_chars": 3000,
+   "windows": 128,
+   "chars_read_after_the_silence": 100,
+   "loss_with_nothing_read_before": {
+    "1-10": {
+     "mean": 2.3743,
+     "se": 0.0754
+    },
+    "11-50": {
+     "mean": 1.2893,
+     "se": 0.034
+    },
+    "51-100": {
+     "mean": 1.3078,
+     "se": 0.0355
+    },
+    "1-50": {
+     "mean": 1.5063,
+     "se": 0.0312
+    }
+   },
+   "by_silence_seconds": {
+    "0": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 1.1743,
+       "se": 0.0609
+      },
+      "11-50": {
+       "mean": 1.2031,
+       "se": 0.0352
+      },
+      "51-100": {
+       "mean": 1.2909,
+       "se": 0.0352
+      },
+      "1-50": {
+       "mean": 1.1973,
+       "se": 0.0333
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 2.0622,
+       "se": 0.1065
+      },
+      "11-50": {
+       "mean": 0.1373,
+       "se": 0.0167
+      },
+      "51-100": {
+       "mean": 0.0311,
+       "se": 0.0069
+      },
+      "1-50": {
+       "mean": 0.5223,
+       "se": 0.0278
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": 1.2,
+       "se": 0.066
+      },
+      "11-50": {
+       "mean": 0.0862,
+       "se": 0.0114
+      },
+      "51-100": {
+       "mean": 0.017,
+       "se": 0.0046
+      },
+      "1-50": {
+       "mean": 0.309,
+       "se": 0.0179
+      }
+     },
+     "story_difference_volts_all_inner": 0.066,
+     "story_difference_left_pct_all_inner": 100.0,
+     "drift_since_reading_stopped_volts_all_inner": 0.0
+    },
+    "1": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.1185,
+       "se": 0.1148
+      },
+      "11-50": {
+       "mean": 1.3022,
+       "se": 0.0358
+      },
+      "51-100": {
+       "mean": 1.3075,
+       "se": 0.0351
+      },
+      "1-50": {
+       "mean": 1.6655,
+       "se": 0.0351
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 0.1225,
+       "se": 0.0832
+      },
+      "11-50": {
+       "mean": 0.0958,
+       "se": 0.0196
+      },
+      "51-100": {
+       "mean": 0.0292,
+       "se": 0.0095
+      },
+      "1-50": {
+       "mean": 0.1012,
+       "se": 0.0225
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.7442,
+       "se": 0.0854
+      },
+      "11-50": {
+       "mean": -0.0129,
+       "se": 0.0142
+      },
+      "51-100": {
+       "mean": 0.0003,
+       "se": 0.0063
+      },
+      "1-50": {
+       "mean": -0.1591,
+       "se": 0.0211
+      }
+     },
+     "story_difference_volts_all_inner": 0.04169,
+     "story_difference_left_pct_all_inner": 63.2,
+     "drift_since_reading_stopped_volts_all_inner": 0.06814
+    },
+    "5": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.3236,
+       "se": 0.119
+      },
+      "11-50": {
+       "mean": 1.3691,
+       "se": 0.0363
+      },
+      "51-100": {
+       "mean": 1.3416,
+       "se": 0.0351
+      },
+      "1-50": {
+       "mean": 1.76,
+       "se": 0.0358
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": -0.107,
+       "se": 0.0924
+      },
+      "11-50": {
+       "mean": 0.0231,
+       "se": 0.0166
+      },
+      "51-100": {
+       "mean": 0.0155,
+       "se": 0.0092
+      },
+      "1-50": {
+       "mean": -0.0029,
+       "se": 0.0228
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.9493,
+       "se": 0.0867
+      },
+      "11-50": {
+       "mean": -0.0797,
+       "se": 0.0177
+      },
+      "51-100": {
+       "mean": -0.0337,
+       "se": 0.0091
+      },
+      "1-50": {
+       "mean": -0.2536,
+       "se": 0.0234
+      }
+     },
+     "story_difference_volts_all_inner": 0.04257,
+     "story_difference_left_pct_all_inner": 64.5,
+     "drift_since_reading_stopped_volts_all_inner": 0.06812
+    },
+    "20": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.1788,
+       "se": 0.1159
+      },
+      "11-50": {
+       "mean": 1.418,
+       "se": 0.0355
+      },
+      "51-100": {
+       "mean": 1.3719,
+       "se": 0.0356
+      },
+      "1-50": {
+       "mean": 1.7702,
+       "se": 0.0349
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": 0.0892,
+       "se": 0.078
+      },
+      "11-50": {
+       "mean": 0.0064,
+       "se": 0.0093
+      },
+      "51-100": {
+       "mean": 0.0027,
+       "se": 0.0061
+      },
+      "1-50": {
+       "mean": 0.023,
+       "se": 0.0173
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.8045,
+       "se": 0.0902
+      },
+      "11-50": {
+       "mean": -0.1287,
+       "se": 0.0179
+      },
+      "51-100": {
+       "mean": -0.0641,
+       "se": 0.0108
+      },
+      "1-50": {
+       "mean": -0.2638,
+       "se": 0.0247
+      }
+     },
+     "story_difference_volts_all_inner": 0.04114,
+     "story_difference_left_pct_all_inner": 62.3,
+     "drift_since_reading_stopped_volts_all_inner": 0.06842
+    },
+    "60": {
+     "loss_after_right_story": {
+      "1-10": {
+       "mean": 3.2375,
+       "se": 0.1145
+      },
+      "11-50": {
+       "mean": 1.4345,
+       "se": 0.0359
+      },
+      "51-100": {
+       "mean": 1.3766,
+       "se": 0.0345
+      },
+      "1-50": {
+       "mean": 1.7951,
+       "se": 0.0371
+      }
+     },
+     "gain_over_wrong_story": {
+      "1-10": {
+       "mean": -0.0039,
+       "se": 0.0781
+      },
+      "11-50": {
+       "mean": -0.0026,
+       "se": 0.0103
+      },
+      "51-100": {
+       "mean": -0.0007,
+       "se": 0.0045
+      },
+      "1-50": {
+       "mean": -0.0029,
+       "se": 0.0189
+      }
+     },
+     "gain_over_nothing_read": {
+      "1-10": {
+       "mean": -0.8632,
+       "se": 0.0852
+      },
+      "11-50": {
+       "mean": -0.1452,
+       "se": 0.0175
+      },
+      "51-100": {
+       "mean": -0.0687,
+       "se": 0.0105
+      },
+      "1-50": {
+       "mean": -0.2888,
+       "se": 0.0246
+      }
+     },
+     "story_difference_volts_all_inner": 0.04012,
+     "story_difference_left_pct_all_inner": 60.8,
+     "drift_since_reading_stopped_volts_all_inner": 0.06837
+    }
+   }
+  }
+ },
+ "total_seconds": 1222.1
+}
+SAMPLE: Once upon a time, there was an otter named Jim. Timmy liked to play with his toys. They were bald and so much fun.  / One day, Jim and his mommy went to the park. Daddy saw a toy bear that it made a new shiny chair from each other. / One day, Sam finished his friends very upset. 
+SAMPLE: Once upon a time, there was a little girl named Jack. John wanted to touch the butterfly and her scooter was so cool. As she waved her mom to buy it, she would always be happy with her best fresh. / One day, Lily was so happy to have to be careful. Jim slipped back home and the
+SAMPLE: One day, Tom had a red car. Mia had a blue car. Tom's car was very important. She said she could do that she was at the baseball. She looked out the water and she walked to it. The 
+
+DONE in 1222.1 s -> <data>/verify_2026-12-04/champion_probe_results.json
+exit=0 

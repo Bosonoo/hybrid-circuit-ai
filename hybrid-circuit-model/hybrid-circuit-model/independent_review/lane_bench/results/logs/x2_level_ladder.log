@@ -1,0 +1,18 @@
+[x2_level_ladder s1] lanes in 9, out 8, size 280,642, updates 1500
+    upd   100/1500 loss=1.9407 {'words_right_pct': 0.0, 'symbols_right_pct': 15.76} | 57s
+    upd   200/1500 loss=1.7706 {'words_right_pct': 1.17, 'symbols_right_pct': 27.73} | 114s
+    upd   300/1500 loss=1.5708 {'words_right_pct': 1.17, 'symbols_right_pct': 35.42} | 172s
+    upd   400/1500 loss=1.4547 {'words_right_pct': 1.95, 'symbols_right_pct': 42.84} | 244s
+    upd   500/1500 loss=1.2937 {'words_right_pct': 5.86, 'symbols_right_pct': 51.82} | 335s
+    upd   600/1500 loss=1.2530 {'words_right_pct': 10.16, 'symbols_right_pct': 51.95} | 428s
+    upd   700/1500 loss=1.2663 {'words_right_pct': 5.86, 'symbols_right_pct': 50.52} | 519s
+    upd   800/1500 loss=1.1433 {'words_right_pct': 4.3, 'symbols_right_pct': 46.22} | 609s
+    upd   900/1500 loss=1.1567 {'words_right_pct': 7.81, 'symbols_right_pct': 50.65} | 690s
+    upd  1000/1500 loss=1.1259 {'words_right_pct': 4.3, 'symbols_right_pct': 45.05} | 748s
+    upd  1100/1500 loss=1.1785 {'words_right_pct': 8.2, 'symbols_right_pct': 50.26} | 807s
+    upd  1200/1500 loss=1.1476 {'words_right_pct': 5.47, 'symbols_right_pct': 46.35} | 866s
+    upd  1300/1500 loss=1.0789 {'words_right_pct': 3.52, 'symbols_right_pct': 46.74} | 925s
+    upd  1400/1500 loss=1.0081 {'words_right_pct': 8.59, 'symbols_right_pct': 50.78} | 983s
+    upd  1500/1500 loss=0.9842 {'words_right_pct': 15.23, 'symbols_right_pct': 57.81} | 1041s
+  => [x2_level_ladder s1] 1041s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 28.71, "symbols_right_pct": 59.38, "n": 512}, "3": {"words_right_pct": 13.48, "symbols_right_pct": 58.07, "n": 512}, "4": {"words_right_pct": 3.91, "symbols_right_pct": 52.64, "n": 512}, "pooled_symbols_right_pct_unseen_words": 56.7}}
+exit=0

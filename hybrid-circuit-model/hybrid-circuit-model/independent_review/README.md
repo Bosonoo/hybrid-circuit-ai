@@ -6,7 +6,7 @@ When this folder was added (commit `0c4527b`), nothing in the original files was
 
 ## Start here
 
-**Picking this work up? Read [HANDOFF.md](HANDOFF.md) first.** It says what was finished on 5 December 2026, what was still running, how to run the rest on any computer, and the rules fixed in advance for scoring it.
+**Picking this work up? Read [HANDOFF.md](HANDOFF.md) first.** It says what was finished on 5 December 2026, what was still running, how to run the rest on any computer, and the rules fixed in advance for scoring it. Every idea still to be tried is listed in [RESEARCH_AVENUES.md](RESEARCH_AVENUES.md).
 
 1. **[ARCHITECTURE_AND_PLAN.md](ARCHITECTURE_AND_PLAN.md)**: the architecture I would proceed with, what I would leave out, and a staged plan.
 2. **[reports/01_verification_2026-12-04.md](reports/01_verification_2026-12-04.md)**: a check of `reports/FINAL_CIRCUIT_ARCHITECTURE.md` against the result files, a re-run of the champion from nothing, and memory tests on it.

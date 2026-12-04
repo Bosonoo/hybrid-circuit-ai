@@ -98,3 +98,7 @@
 10:30:34 started flat_e5.both_always_s1
 10:31:19 finished rest_e3.dials8x8_s3 exit=0
 10:31:19 started flat_e5.port_dropout_s1
+10:49:07 finished gru_s2_b exit=0
+10:49:07 started flat_e5.general_only_s1
+10:52:28 finished gru_s3_b exit=0
+10:52:28 started flat_e1_s1

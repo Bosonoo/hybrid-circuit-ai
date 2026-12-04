@@ -43,3 +43,21 @@
     upd   800/1500 loss=0.1340 {'words_right_pct': 98.44, 'symbols_right_pct': 99.48} | 210s
     upd   900/1500 loss=0.0523 {'words_right_pct': 92.19, 'symbols_right_pct': 97.4} | 240s
     upd  1000/1500 loss=0.0243 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 266s
+    upd  1100/1500 loss=0.0343 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 294s
+    upd  1200/1500 loss=0.0110 {'words_right_pct': 96.88, 'symbols_right_pct': 98.96} | 317s
+    upd  1300/1500 loss=0.0012 {'words_right_pct': 97.27, 'symbols_right_pct': 99.09} | 338s
+    upd  1400/1500 loss=0.0003 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 367s
+    upd  1500/1500 loss=0.0002 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 392s
+  => [e2 level/gru s3] 392s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "3": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "4": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "pooled_symbols_right_pct_unseen_words": 100.0}}
+[e2 pulse/gru s3] lanes in 2, out 8, size 201,736
+    upd   100/1500 loss=1.8531 {'words_right_pct': 0.39, 'symbols_right_pct': 21.74} | 24s
+    upd   200/1500 loss=1.4480 {'words_right_pct': 4.69, 'symbols_right_pct': 50.0} | 46s
+    upd   300/1500 loss=1.2652 {'words_right_pct': 4.69, 'symbols_right_pct': 32.29} | 68s
+    upd   400/1500 loss=0.8330 {'words_right_pct': 22.27, 'symbols_right_pct': 63.41} | 90s
+    upd   500/1500 loss=0.6506 {'words_right_pct': 57.81, 'symbols_right_pct': 83.59} | 113s
+    upd   600/1500 loss=0.4278 {'words_right_pct': 52.34, 'symbols_right_pct': 82.81} | 136s
+    upd   700/1500 loss=0.3238 {'words_right_pct': 76.56, 'symbols_right_pct': 92.19} | 161s
+    upd   800/1500 loss=0.2311 {'words_right_pct': 70.31, 'symbols_right_pct': 89.97} | 181s
+    upd   900/1500 loss=0.2000 {'words_right_pct': 90.62, 'symbols_right_pct': 96.35} | 205s
+    upd  1000/1500 loss=0.1821 {'words_right_pct': 94.14, 'symbols_right_pct': 97.66} | 233s
+    upd  1100/1500 loss=0.1459 {'words_right_pct': 98.44, 'symbols_right_pct': 99.48} | 259s

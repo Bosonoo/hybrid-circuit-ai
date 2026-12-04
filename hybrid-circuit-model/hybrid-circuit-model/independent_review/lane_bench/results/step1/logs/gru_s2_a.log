@@ -36,3 +36,12 @@
     upd   100/1500 loss=1.8535 {'words_right_pct': 0.39, 'symbols_right_pct': 29.04} | 45s
     upd   200/1500 loss=1.4844 {'words_right_pct': 4.3, 'symbols_right_pct': 41.41} | 82s
     upd   300/1500 loss=1.0840 {'words_right_pct': 13.28, 'symbols_right_pct': 58.2} | 126s
+    upd   400/1500 loss=0.7213 {'words_right_pct': 15.23, 'symbols_right_pct': 60.55} | 163s
+    upd   500/1500 loss=0.5678 {'words_right_pct': 64.06, 'symbols_right_pct': 86.33} | 208s
+    upd   600/1500 loss=0.3290 {'words_right_pct': 56.64, 'symbols_right_pct': 84.11} | 250s
+    upd   700/1500 loss=0.2530 {'words_right_pct': 66.41, 'symbols_right_pct': 88.8} | 290s
+    upd   800/1500 loss=0.1910 {'words_right_pct': 76.17, 'symbols_right_pct': 91.93} | 335s
+    upd   900/1500 loss=0.1679 {'words_right_pct': 95.31, 'symbols_right_pct': 98.44} | 375s
+    upd  1000/1500 loss=0.1265 {'words_right_pct': 84.38, 'symbols_right_pct': 94.79} | 412s
+    upd  1100/1500 loss=0.1033 {'words_right_pct': 86.33, 'symbols_right_pct': 94.53} | 458s
+    upd  1200/1500 loss=0.0893 {'words_right_pct': 93.75, 'symbols_right_pct': 97.92} | 497s

@@ -1,0 +1,74 @@
+# Further research avenues
+
+Written 5 December 2026. This page lists every idea raised so far that is not settled: the owner's, the other agent's and the reviewing agent's. "Not settled" means no test of it has passed a mark that was fixed in advance. Each entry says whose idea it is, where it stands, and the first test I would run. The order follows the owner's priorities: natural mouse control and drawing first, language only as far as needed to communicate.
+
+Scores are per cent right at toy size (256 inner points) unless stated. The numbers come from `lane_bench/results/` and the project's `runs/` files.
+
+## A. The main goal: natural mouse control and drawing
+
+1. **A pointer that works at positions it never practised** (plan step 3; owner's goal).
+   Stands at 74 to 82% after 1,500 updates and 80 to 85% in the earlier recipe study, against a mark of 90%. A same-size standard network reaches 94%. The fixed start did not move it.
+   First test: flat pixel lanes against weight-shared local patches (the other agent's idea). Marks first.
+2. **Pointing at a named target** (a word selects where to go).
+   Stands at 28 to 47% against a mark of 85%. The standard network reached 79% on the one seed run so far, so the task itself may need more practice. A 4,000-update run was queued.
+3. **Following a path and drawing a smooth stroke between shown points.** Not started.
+   First test: closeness to the path, and a speed profile compared with recorded human strokes.
+4. **Natural movement learned from human examples** (reviewing agent's suggestion).
+   Recordings of the owner drawing with a mouse or pen would be the best source. Not started. Any recordings stay private unless the owner decides otherwise.
+5. **Drawing while seeing its own canvas** (closed loop, raw pixels in, pointer out). Not started.
+   The project's one vision test (exp3) failed its own marks: on a moving target it did worse than simply finding the bright spot (0.241 against 0.228). So the seeing part is open.
+6. **Drawing a named simple shape, then a recognisable doodle, stroke by stroke.** Not started.
+   This is the realistic first drawing milestone. Research models trained on millions of human sketches do it (for example Sketch-RNN on the Quick, Draw! collection). Using such a collection is a download the owner would have to approve.
+7. **"Genuinely artistic."** No automatic test can judge it.
+   Avenue: the owner, a designer, chooses the better of two attempts, and those choices become the training signal (see C).
+
+## B. Common sense
+
+8. **Where the common sense comes from** (open decision for the owner).
+   - A pretrained model as a teacher during training only. The circuit still does all the seeing and moving.
+   - A pretrained model that also hands the circuit an "idea" signal while it works. The project's exp12 is close to this: the pretrained model reads the screen and a standard attention layer finds the button.
+   - No outside model. Nothing so far suggests a small circuit can pick up common sense from toy runs or from text training at this size.
+
+## C. Teaching it by feedback, so that corrections stick (owner's wish)
+
+9. **Feedback by showing and by better-or-worse choices.** Not started.
+   The owner draws the stroke as it should be, or picks the better of two tries. A short practice session after each correction makes it permanent. Earlier tests showed new learning can be added without losing old skills if the old part is frozen or rehearsed, and not otherwise.
+   Needs: a way to undo the last correction, and a check after each one that older skills still pass.
+10. **A small set of practised correction words** (smoother, bigger, slower, further left). Not started. It is the same kind of ability as entry 2.
+11. **Free sentences.** Last. They need a language model to turn a sentence into the corrections of entry 10, which is the same teacher question as entry 8.
+
+## D. Holding something in mind across a pause
+
+12. **Read, wait in silence, then act** (plan step 2; three-way test agreed with the other agent). Running when this was written; see [HANDOFF.md](HANDOFF.md).
+    If no version passes, candidates for the one allowed second round: a fully settled starting state, and showing each symbol for longer than one 20 ms beat.
+13. **Recalling a stated fact.** The re-run champion holds charge for minutes but cannot use it after a pause of a few seconds and cannot recall a stated fact. The project's exp11 scored 2 to 9% with its memory part against 0 to 6% without, where guessing is 1.6%. No test has passed.
+
+## E. Signals in and out (the owner's lane ideas)
+
+14. **How a symbol arrives.** One lane per symbol: 97 to 99% (passed). Four shared on/off lanes: about 41%. One lane by level or by pulse length: at guessing.
+    Avenue: whether the squeezed forms work with more practice (queued) or with each symbol shown for longer.
+15. **A general lane that gets a copy of everything.** It only learns when the labelled lanes are switched off part of the time, and then reaches 18 to 34% with those lanes off (mark 90%). With no labelled lanes at all the circuit stays at 2 to 3%, where the standard network reaches 97%.
+    Avenue: other switching-off schedules, and a wider general lane.
+16. **Keys or dials on the way out.** One output per key reads 97 to 100% of symbols. Two dials read 71 to 75% for 16 keys and 88 to 89% for 64 keys.
+17. **Typing through a function at its own pace.** 61 to 67% against a mark of 90%. The fixed start did not move it.
+18. **Rising gates only on the input ports** (the other agent). Untested. Sound and cheap to try. A closed gate is still slightly open, so "zero current" is too strong.
+19. **A separate fast readout** (the other agent). The bench's outputs already do not feed the inner pool. The project's files show 6 to 14 times less drift per step with it, but that experiment changed other things at the same time.
+20. **Pruning the dedicated lanes after training** (the owner's prune test). Kept 61 to 76% of the skill against a mark of 80%.
+
+## F. Building on a model you already have
+
+21. **Growing a trained circuit** (new port, new inner points, new outputs). Works if the old part is frozen or rehearsed.
+    Avenue: growing many times in a row, which is what learning from feedback (C) would need.
+22. **Whether toy findings hold at larger size.** Not tested. The champion's own training was steady. The unsteadiness found at toy size was a fault in the reviewing agent's bench (the start was recomputed during training), so the fixed start is a rule for the bench and a check to make on any new training script.
+
+## G. Hardware and scale
+
+23. **The board.** One narrow test: repeat the board loop test that missed its mark (44% against 50%), unchanged, five times. See [HANDOFF.md](HANDOFF.md).
+24. **A paid cloud run.** Not yet. A text run gives a better small text model and none of the abilities above. It becomes worth paying for when the pause test and the pointer test pass at toy size, and then for pointer and drawing practice, not for text.
+25. **Running the toy bench faster.** Setting `KMP_BLOCKTIME=0` made a practice update take 2.9 s instead of 4.0 s on a busy PC and changes no number.
+
+## Settled, for reference
+
+- **Saving and reloading a circuit is exact.**
+- **The unsteady toy training** was the bench's fault and is fixed by one fixed start.
+- **Copy-typing** passes at toy size with 4,000 updates (93 to 95% on three seeds).

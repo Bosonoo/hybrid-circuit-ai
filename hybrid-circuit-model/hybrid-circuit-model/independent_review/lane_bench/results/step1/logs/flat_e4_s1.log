@@ -1,2 +1,6 @@
 [e4 s1 start=flat] lanes in 17, out 17, size 299,852, 1500 updates, start worked out once
     upd   100/1500 loss=3.5143 words_right_pct=0.0 avg=0.0 grad med 0.0682 max 1.1352 clipped 5.0% | 124s
+    upd   200/1500 loss=2.5811 words_right_pct=0.0 avg=0.0 grad med 0.0842 max 0.1603 clipped 0.0% | 247s
+    upd   300/1500 loss=1.6252 words_right_pct=0.0 avg=0.0 grad med 0.093 max 0.1437 clipped 0.0% | 357s
+    upd   400/1500 loss=0.8043 words_right_pct=1.95 avg=0.0 grad med 0.0995 max 0.1517 clipped 0.0% | 480s
+    upd   500/1500 loss=0.4972 words_right_pct=19.53 avg=2.34 grad med 0.1178 max 0.1769 clipped 0.0% | 590s

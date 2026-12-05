@@ -104,3 +104,7 @@
 10:52:28 started flat_e1_s1
 10:57:16 finished gru_s3_a exit=0
 10:57:16 started flat_e4_s1
+11:03:41 finished flat_e2.binary_s1 exit=0
+11:03:41 started flat_e6_s1
+11:08:11 finished gru_s2_a exit=0
+11:08:11 started flat_e7_s1

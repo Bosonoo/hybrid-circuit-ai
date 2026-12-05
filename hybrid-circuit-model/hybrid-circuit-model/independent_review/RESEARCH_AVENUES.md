@@ -63,7 +63,11 @@ Scores are per cent right at toy size (256 inner points) unless stated. The numb
 
 ## G. Hardware and scale
 
-23. **The board.** One narrow test: repeat the board loop test that missed its mark (44% against 50%), unchanged, five times. See [CONTINUE_HERE.md](CONTINUE_HERE.md).
+23. **The board.** Its place is at the end of each skill, not the start. It is where a circuit that already works in simulation is run with real wires and real timing. It does not help the circuit learn.
+    - Now: one narrow test. Repeat the board loop test that missed its mark (44% against 50%), unchanged, five times.
+    - First real milestone: take a toy skill that has passed in simulation (the pointer or the pause test) and run the same trained circuit through the board. The mark is the same score, within a small margin fixed in advance.
+    - Later: the pointer's output wave leaves through the board in real time. The main goal does not require this, because the pointer can also be driven by a function in software. It matters for the wider aim that any signal on a wire can go straight into the circuit.
+    - To check: whether the board runs a digital copy of the circuit's equations or has real analog parts. The reviewing agent did not inspect the board's design files. What the result files show is that messages to and from the board work (708 of 708) and that the "rewiring" in the one recorded test was done by the program on the PC. See [CONTINUE_HERE.md](CONTINUE_HERE.md).
 24. **A paid cloud run.** Not yet. A text run gives a better small text model and none of the abilities above. It becomes worth paying for when the pause test and the pointer test pass at toy size, and then for pointer and drawing practice, not for text.
 25. **Running the toy bench faster.** Setting `KMP_BLOCKTIME=0` made a practice update take 2.9 s instead of 4.0 s on a busy PC and changes no number.
 

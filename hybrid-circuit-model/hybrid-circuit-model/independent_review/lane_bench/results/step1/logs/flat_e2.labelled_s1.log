@@ -9,3 +9,5 @@
     upd   800/1500 loss=0.0832 words_right_pct=95.31 avg=92.97 grad med 0.2014 max 0.5726 clipped 0.0% | 1702s
     upd   900/1500 loss=0.0409 words_right_pct=88.28 avg=96.48 grad med 0.1416 max 0.5506 clipped 0.0% | 1857s
     upd  1000/1500 loss=0.0247 words_right_pct=91.41 avg=96.48 grad med 0.1014 max 0.2885 clipped 0.0% | 2046s
+    upd  1100/1500 loss=0.0162 words_right_pct=91.02 avg=94.92 grad med 0.0768 max 0.2531 clipped 0.0% | 2214s
+    upd  1200/1500 loss=0.0122 words_right_pct=97.27 avg=94.92 grad med 0.0591 max 0.1265 clipped 0.0% | 2386s

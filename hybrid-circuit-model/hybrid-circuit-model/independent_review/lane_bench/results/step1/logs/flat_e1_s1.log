@@ -5,3 +5,9 @@
     upd   400/1500 loss=0.8694 words_right_pct=0.0 avg=0.39 grad med 0.1272 max 0.2341 clipped 0.0% | 314s
     upd   500/1500 loss=0.8065 words_right_pct=1.56 avg=0.39 grad med 0.1396 max 0.2672 clipped 0.0% | 401s
     upd   600/1500 loss=0.7316 words_right_pct=1.95 avg=1.17 grad med 0.1625 max 0.3534 clipped 0.0% | 486s
+    upd   700/1500 loss=0.6693 words_right_pct=2.34 avg=1.56 grad med 0.1686 max 0.36 clipped 0.0% | 569s
+    upd   800/1500 loss=0.6276 words_right_pct=4.69 avg=1.95 grad med 0.1955 max 0.5484 clipped 0.0% | 647s
+    upd   900/1500 loss=0.5661 words_right_pct=12.89 avg=4.69 grad med 0.2119 max 0.5091 clipped 0.0% | 720s
+    upd  1000/1500 loss=0.4454 words_right_pct=42.58 avg=17.19 grad med 0.2369 max 0.5949 clipped 0.0% | 792s
+    upd  1100/1500 loss=0.3658 words_right_pct=60.16 avg=41.02 grad med 0.2851 max 0.7088 clipped 0.0% | 870s
+    upd  1200/1500 loss=0.3003 words_right_pct=71.09 avg=62.89 grad med 0.2928 max 0.7819 clipped 0.0% | 950s

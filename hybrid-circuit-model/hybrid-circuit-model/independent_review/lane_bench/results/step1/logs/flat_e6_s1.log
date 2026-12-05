@@ -1,0 +1,3 @@
+[e6 s1 start=flat] lanes in 128, out 2, size 397,076, 1500 updates, start worked out once
+    upd   100/1500 loss=0.1101 on_target_pct=62.11 avg=46.09 grad med 0.058 max 0.257 clipped 0.0% | 130s
+    upd   200/1500 loss=0.0493 on_target_pct=67.97 avg=68.75 grad med 0.0074 max 0.0187 clipped 0.0% | 238s

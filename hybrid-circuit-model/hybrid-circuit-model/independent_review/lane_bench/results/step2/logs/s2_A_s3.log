@@ -4,3 +4,4 @@
     upd   200/4000 loss=1.8814 words_right_pct=1.17 avg=0.0 grad med 0.027 max 0.1315 clipped 0.0% | 1149s
     upd   300/4000 loss=1.2523 words_right_pct=1.17 avg=0.0 grad med 0.1216 max 0.6066 clipped 0.0% | 1717s
     upd   400/4000 loss=0.9482 words_right_pct=1.17 avg=1.17 grad med 0.2449 max 0.7371 clipped 0.0% | 2357s
+    upd   500/4000 loss=0.9071 words_right_pct=1.17 avg=1.17 grad med 0.1472 max 0.8079 clipped 0.0% | 2878s

@@ -13,3 +13,6 @@
     upd  1200/1500 loss=0.4053 words_right_pct=47.27 avg=41.41 grad med 0.3355 max 0.7042 clipped 0.0% | 1612s
     upd  1300/1500 loss=0.4054 words_right_pct=55.47 avg=43.75 grad med 0.2711 max 0.9065 clipped 0.0% | 1748s
     upd  1400/1500 loss=0.3774 words_right_pct=43.75 avg=42.97 grad med 0.2141 max 0.593 clipped 0.0% | 1896s
+    upd  1500/1500 loss=0.3864 words_right_pct=46.48 avg=43.75 grad med 0.1624 max 0.3109 clipped 0.0% | 2046s
+  => [e2.binary s1 start=flat] 2046s final: {"test": {"1": {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "n": 512}, "2": {"words_right_pct": 40.04, "symbols_right_pct": 70.02, "n": 512}, "3": {"words_right_pct": 43.16, "symbols_right_pct": 73.7, "n": 512}, "4": {"words_right_pct": 41.02, "symbols_right_pct": 80.13, "n": 512}, "pooled_symbols_right_pct_unseen_words": 74.62}}
+exit=0

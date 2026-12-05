@@ -42,14 +42,14 @@ MARK  6  E3a two dials, 16 keys: symbols right (pooled)   (mark: at least 95%)
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network
    1        75.2  miss           72.5           6>4            0                 -               100.0
    2        71.0  miss              -           7>4            2                 -                   -
-   3        73.8  miss              -           7>4            1                 -                   -
+   3        73.8  miss              -           7>4            1                 -               100.0
    => FAILED (0 of 3 seeds)
 
 MARK  7  E3b two dials, 64 keys: symbols right (pooled)   (mark: at least 90%)
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network
    1        89.0  miss           80.8         78>60            0                 -               100.0
    2        88.5  miss              -         77>62            0                 -                   -
-   3        88.4  miss              -         77>62            0                 -                   -
+   3        88.4  miss              -         77>62            0                 -               100.0
    => FAILED (0 of 3 seeds)
 
 MARK  8  E4 typing at its own pace: unseen 4-symbol words   (mark: at least 90%)
@@ -90,7 +90,7 @@ no mark  E3 one output per key, 64 keys: symbols right (pooled)
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network
    1       100.0                100.0       100>100            0                 -                99.7
    2       100.0                    -       100>100            0                 -                   -
-   3       100.0                    -       100>100            0                 -                   -
+   3       100.0                    -       100>100            0                 -                99.8
 
 no mark  E5a both always on, labelled lanes off in the test
    seed   fixed start          first set   at 8 steps   largest fall   first check at mark   standard network

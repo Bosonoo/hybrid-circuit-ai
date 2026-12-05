@@ -74,6 +74,14 @@ Scores are per cent right at toy size (256 inner points) unless stated. The numb
     The toy runs here cannot show it. Their pools of practice examples are large and they stop after 1,500 to 4,000 updates. What they show is gradual gain with practice: copy-typing reaches 70 to 83% at 1,500 updates and 93 to 95% at 4,000.
     First test: the pointer test, because it has a fixed set of practised positions and is the main goal. Run it 20 to 50 times longer, with and without weight decay, circuit and standard network side by side, recording the practised and the never-practised scores throughout. A late jump on never-practised positions would be grokking. Marks and predictions first. Check first whether the training recipe already contains any such pressure; I have not seen one in it.
 
+## I. Language for communication (owner's question, 5 December)
+
+27. **Conversation text instead of story text.** Not tested. It fits the aim better than stories, since language is only for communication.
+    Cheapest first test: continue the champion's training on a small public collection of everyday conversations. That is about an hour or less per try on a desktop graphics card, so no cloud run is needed. Then score two things: replies to openings it never practised, and whether it can use something said two turns earlier.
+    Expect chat-shaped replies without understanding. The champion cannot recall a stated fact or use what it holds after a pause of a few seconds (see D).
+28. **A small command-and-correction language tied to the pointer** (reviewing agent's suggestion). A few hundred request and correction phrases, each tied to an action it has practised: "draw a circle", "bigger", "further left", "what are you drawing?". This serves the main goal more directly than general conversation and can be tested at toy size. It builds on entries 2 and 10.
+29. **Letting a pretrained model do the talking.** The project's original plan pairs a pretrained language model with the circuit: the model understands and speaks, the circuit sees and moves. It is the quickest route to something the owner can talk to, and it is the same decision as entry 8.
+
 ## Settled, for reference
 
 - **Saving and reloading a circuit is exact.**

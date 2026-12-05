@@ -2,3 +2,6 @@
     upd   100/1500 loss=2.0494 port_off_words_right_pct=0.78 avg=0.0 grad med 0.021 max 0.0798 clipped 0.0% | 93s
     upd   200/1500 loss=1.8429 port_off_words_right_pct=0.39 avg=0.39 grad med 0.11 max 0.5462 clipped 0.0% | 178s
     upd   300/1500 loss=1.7565 port_off_words_right_pct=0.39 avg=0.39 grad med 0.2092 max 0.7058 clipped 0.0% | 263s
+    upd   400/1500 loss=1.6538 port_off_words_right_pct=0.39 avg=0.39 grad med 0.2652 max 1.4653 clipped 4.0% | 349s
+    upd   500/1500 loss=1.5404 port_off_words_right_pct=4.69 avg=1.95 grad med 0.4247 max 2.1868 clipped 3.0% | 431s
+    upd   600/1500 loss=1.5149 port_off_words_right_pct=0.39 avg=0.39 grad med 0.5635 max 6.9032 clipped 29.0% | 509s

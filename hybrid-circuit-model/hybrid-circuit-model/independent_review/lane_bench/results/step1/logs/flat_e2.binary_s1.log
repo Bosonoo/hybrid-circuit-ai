@@ -12,3 +12,4 @@
     upd  1100/1500 loss=0.4176 words_right_pct=47.27 avg=41.41 grad med 0.2828 max 1.114 clipped 1.0% | 1483s
     upd  1200/1500 loss=0.4053 words_right_pct=47.27 avg=41.41 grad med 0.3355 max 0.7042 clipped 0.0% | 1612s
     upd  1300/1500 loss=0.4054 words_right_pct=55.47 avg=43.75 grad med 0.2711 max 0.9065 clipped 0.0% | 1748s
+    upd  1400/1500 loss=0.3774 words_right_pct=43.75 avg=42.97 grad med 0.2141 max 0.593 clipped 0.0% | 1896s

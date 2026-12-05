@@ -60,3 +60,7 @@
     upd   800/1500 loss=0.2477 {'words_right_pct': 63.28, 'symbols_right_pct': 87.76} | 305s
     upd   900/1500 loss=0.1881 {'words_right_pct': 80.08, 'symbols_right_pct': 93.36} | 345s
     upd  1000/1500 loss=0.1524 {'words_right_pct': 69.14, 'symbols_right_pct': 89.71} | 384s
+    upd  1100/1500 loss=0.0882 {'words_right_pct': 97.27, 'symbols_right_pct': 99.09} | 423s
+    upd  1200/1500 loss=0.0869 {'words_right_pct': 95.31, 'symbols_right_pct': 98.44} | 455s
+    upd  1300/1500 loss=0.0583 {'words_right_pct': 95.31, 'symbols_right_pct': 98.44} | 491s
+    upd  1400/1500 loss=0.0134 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0} | 526s

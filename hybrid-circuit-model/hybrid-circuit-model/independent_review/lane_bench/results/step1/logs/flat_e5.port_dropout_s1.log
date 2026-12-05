@@ -7,3 +7,4 @@
     upd   600/1500 loss=1.0867 port_off_words_right_pct=1.95 avg=1.56 grad med 0.1451 max 0.3063 clipped 0.0% | 1234s
     upd   700/1500 loss=1.0007 port_off_words_right_pct=10.16 avg=1.56 grad med 0.2405 max 0.6252 clipped 0.0% | 1437s
     upd   800/1500 loss=0.9293 port_off_words_right_pct=4.3 avg=3.12 grad med 0.2423 max 0.7308 clipped 0.0% | 1601s
+    upd   900/1500 loss=0.8359 port_off_words_right_pct=7.03 avg=7.81 grad med 0.367 max 0.7927 clipped 0.0% | 1775s

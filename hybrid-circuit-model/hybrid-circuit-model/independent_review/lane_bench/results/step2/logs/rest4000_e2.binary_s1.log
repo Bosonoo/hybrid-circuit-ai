@@ -1,3 +1,4 @@
 [e2.binary s1 start=rest] lanes in 5, out 8, size 276,410, 4000 updates, start worked out once
     upd   100/4000 loss=1.7060 words_right_pct=1.17 avg=0.39 grad med 0.0307 max 0.1327 clipped 0.0% | 130s
     upd   200/4000 loss=1.1300 words_right_pct=18.36 avg=3.52 grad med 0.1217 max 0.2989 clipped 0.0% | 256s
+    upd   300/4000 loss=1.0063 words_right_pct=28.12 avg=27.73 grad med 0.1583 max 0.3361 clipped 0.0% | 387s

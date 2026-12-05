@@ -82,6 +82,13 @@ Scores are per cent right at toy size (256 inner points) unless stated. The numb
 28. **A small command-and-correction language tied to the pointer** (reviewing agent's suggestion). A few hundred request and correction phrases, each tied to an action it has practised: "draw a circle", "bigger", "further left", "what are you drawing?". This serves the main goal more directly than general conversation and can be tested at toy size. It builds on entries 2 and 10.
 29. **Letting a pretrained model do the talking.** The project's original plan pairs a pretrained language model with the circuit: the model understands and speaks, the circuit sees and moves. It is the quickest route to something the owner can talk to, and it is the same decision as entry 8.
 
+## J. Words about itself (owner's question, 5 December)
+
+30. **Asked "what does the circuit feel like?" after text-only training.** It would type whatever the training text makes likely, or nonsense. The words would not be connected to its own signals, because nothing in text-only training makes that connection. This is not cross-domain thinking: only one kind of signal ever went in.
+31. **Grounded self-report** (the testable version of the idea). Teach it words for a few of its own measurable states: where its pointer is, which lane is active, whether it is holding a word. Then ask about states and combinations it was never taught to describe, and check the answers against the recorded signals. Correct answers there would be language tied to its own senses and actions. It is the reverse of entry 2 (a word selects an action), and "what are you drawing?" in entry 28 needs it. Not started.
+32. **Crossing between two kinds of signal.** Cross-domain ability can only be shown when two kinds of signal are learned and the test pairs them in a way that was never practised. For example: shapes learned by drawing and shape words learned from text, then a request in words for a pairing never practised. Not started.
+    Whether the circuit feels anything is not something a test can show. What can be shown is whether what it says about itself is true.
+
 ## Settled, for reference
 
 - **Saving and reloading a circuit is exact.**

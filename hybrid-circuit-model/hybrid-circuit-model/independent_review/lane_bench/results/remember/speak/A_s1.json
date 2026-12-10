@@ -1,0 +1,240 @@
+{
+ "name": "speak_A_s1",
+ "layout": "skip_top",
+ "score": {
+  "keys_registered": 7798,
+  "keys_as_chosen_pct": 99.974,
+  "keys_per_second": 8.123,
+  "keys_per_second_lowest_row": 8.067,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 84.38,
+ "names_subject_pct": 0.0,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a cabbage is made of green called a lot of the strong, and make us the wood, strong has a big ball and shine.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "A pear is a big body and small sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "A banana is a great pets, and forests, and a special people who help fun that live in the sun walning plants to cats and the work from the stard of they sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "A map is a big, strong and have a big body and we grasses. They are a lot of the sky. They are small animal and play color. They are like a beting things that can swim.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "A crown is a friendly and the sea. They live in a hot of we eaten strong lears. It's like a special place where the sky. It's like a big, thin make special that live in the drink for animals, and hot. It's like a special us us a big, furry i",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "A crown is a good pet. It's like a big bus like a piece of a green because the work, furry and some friendly and a fish.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "A bear is a friendly and a lot of the study that take the sun they are a big potatoes and can be vegetable that can swim, and flowers, and can be a sweet and it is a big ball and a big proteries like shelle the ground, green that can swim. It'",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "A mango comes from the sun and some food and can a lot of you help the small and trees, and can make a big, \"sounds.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "A cup is a big, sweet and buildry. It's like a big grass that can wear to get and can be people where the sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "A police of a good pet from the sun. They are lot of the sky. It's a big sky food to the sun and helps us big, fruit that is a long the sun. They are a big, small animals that play sounds like a long and a lot of the sun make sometimes that so",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "A clown is rope the ground and they are shelp to green that strong and small and small and a type of the streeful and someting to teeth and has a big, but the start of they can swim.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "A banana is a forest by plants.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "A crow is a great and strong shirt that live in the sunal and small and sold in a special made from the ground.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "A bee a good pet and small and a special that can be a great pet, but the stop.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "A camel is a shop, like big, like a big ball animals that can make sound, and siggh that are made of lets of the wear the with lots of long to make a long and space and make care of your eat for you tell and can grow in the good for your water,",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A pair is a yummy that is a type of the see they have a loud the wood. It's like a big, round plants, and eat food for makes a big, station and learn in the work and a cool to grow on your have the duce to play with eat.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "A seal is a big bananas, and fish.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "A spoon is a big birds that delic, so it can swim.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "A baker is white great and sugar has a lot of they are any plant for need and sometimes and have a big red to eat for even water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "The farmer is a big, big boat of they healthy that live in the seass like a big blooket like a loud to 10 to make sun. It's a green that are fun and eat parts.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "A crab is a big, fluffy flowers, and it's farm and you can be a great and can also help you help people to the sun take the work or a big body. It's like a big body and make your even the ground that legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a seal is a big, so four legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "A cherry is a vegetable.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A spider is a toy that can be animals and find fruits, cold.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "The sun is a special colors. They are also the with a special that is green.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "Yes, a butterfish have a special in the sun in the sun to eat for your flear that plants for homes from the size of the sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "A bear is a pepper when you food that lives in the sun and small and work the sweet and can be people who the seature or a special place where to can be a good pet, furry for your and can be green and the sun and smoothies that can be good for",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "Snow is a fruit to eat poled to make the sky. It's a big, run carry big, like a person with us see the long the size of the sun metal and they are all that live in the sun.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "We need they are have to take sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "Cake is a good pet, fluffy and the sun legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "I ams a raccoon and into care of the sun animals that can be up up other are a color.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "You can realthy are play happy of big has a big, fun work for people who like the suning things like a house. They are a big, sight and healthy and sure the ground.",
+   "answer_finished": true,
+   "names_subject": false
+  }
+ ]
+}

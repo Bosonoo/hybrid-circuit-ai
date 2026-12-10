@@ -1,0 +1,200 @@
+{
+ "name": "loop_circuit_s2",
+ "seed": 2,
+ "typist": "circuit",
+ "lm": {
+  "text": "TinyStories-valid.txt",
+  "text_chars": 19432979,
+  "nodes": 1024,
+  "batch": 256,
+  "chunk": 50,
+  "steps_per_char": [
+   2,
+   4
+  ],
+  "char_ms": 20.0,
+  "lr": 0.02,
+  "seed": 2,
+  "vocab": 64
+ },
+ "temperature": 0.8,
+ "beats": 1500,
+ "score": {
+  "keys_registered": 7877,
+  "keys_as_chosen_pct": 42.745,
+  "keys_per_second": 8.205,
+  "keys_per_second_lowest_row": 8.133,
+  "stalls": 0,
+  "rows": 32
+ },
+ "stories": [
+  {
+   "opening": "One day, a powerful wizard was in the ma",
+   "typed": "n.eedederous.eedeneredeeeeereeeer,\"ereeeeereeeeereeeeerseeereer.eededieeraereeeeeperedereeeeee,eree,ereerouse.eed!eeddered,eeredere-creame!\"eereeeeeeer.eeeeyeeeee!eeetedeerouseeereeeeseeepateeeeeeeeperhouderederede!\"eeereeeereeeeeee.eeeenseeeephi",
+   "chosen": "n.  d d rous.  d n r d     r    r,\" r     r     r     rs   r  r.  d die ra r     per d r      , r  , r  rous .  d!  ddered,  r d r -cream !\"  r       r.    y     !   t d  rous   r    s   pate       perhoud r d r d !\"   r    r       .    ns    phi"
+  },
+  {
+   "opening": "\nMama and Papa were having a discussion.",
+   "typed": "eeeeyeeeeeeredereseeereseeereseee.eeedeneeereeeereeeeeeeereetandereeeredereeeeepereder,ereder,eiredetha.eene!\"eereeeerereeeeeredeerseeeseeereenedeeeeeeeereeeeeeeereeeenyeeeenesseleerooms,ereeeator.\"\n<|endoftext|>\nOnceeveredeetedeeen,ereeed,eer,er",
+   "chosen": "    y      r d r s   r s   r s   .   d n   r    r        r  tand r   r d r     per d r, red r, ir d tha.  n !\"  r    r r     r d  rs   s   r  n d        r        r    ny    n ss le rooms, re  ator.\"\n<|endoftext|>\nOnce ver d  t d   n, r   d,  r, r"
+  },
+  {
+   "opening": "\nMaggie was so excited to go explore the",
+   "typed": "ereder.\n<|endoftext|>\n\nLily'seeeereeeeeeseeereeeeeenederedereeeenesseeeerepteredeeroseeereeeee.eedederedeereeeeeerereeteened,ereeeroon,er,emorious!\"\nHeedereder,ereeeer,er,ereeroon,ered,ere,ere,\"eseereeeeeeereeee,ereer.eeeeyeeeeeee,ereeroaeseere",
+   "chosen": " r d r.\n<|endoftext|>\n\nLily's    r      s   r      n d r d r    n ss    r pter d  ros   r     .  d d r d  r      r r  t  n d, re  roon, r, morious!\"\nHe d r d r, r    r, r, r  roon, r d, re, re,\" s  r       r    , re r.    y       , r  roa s  r "
+  },
+  {
+   "opening": "\nPeggy and her mom were at the park. Peg",
+   "typed": "aneetseeeree,ere,eringe,eredereeee.eeneee,erseerouse.eeneeedered,ere?eeeeeseeerederyeeeseeeleereeeeereeeeeedereesereee.eed.eederedederedeereeeeeeroatereeeeepers.eedeneyseeen.\"\nAliceeseeereseefuleyeeereeeeredereeeeredereredereeepentse!\"eerseeee.\n<",
+   "chosen": "an  ts   r  , re, ring , r d r    .  n   , rs  rous .  n   d r d, re?     s   r d ry   s   l  r     r      d r  s r   .  d.  d red d r d  r      roat r     pers.  d n ys   n.\"\nAlice s   r s  ful y   r    r d r    r d r r d r   pents !\"  rs    .\n<"
+  },
+  {
+   "opening": "\nOnce upon a time there was a little boy",
+   "typed": ".eeeeeyeeer,er.\"eeeredeereeeseereredereee.eeeeereeese.eeeeyereeeeropereereeeeereeeerereeeeeeerouseeereees.\"\nLilyeees,erereeeereeeeeeeroatereeeeepeter!\"ee,eerederedereeeereeeeereenesselfeleerereeeeerous,ees,ereeryereereredereeeeerederedera!\"\nHereer",
+   "chosen": ".     y   r, r.\"   r d  r   s  r r d r   .     r   s .    y r    roper  r     r    r r       rous   r   s.\"\nLily   s, r r    r       roat r     pet r!\"  ,  r d r d r    r     r  n ss lf l  r r     rous,  s, re ry r  r r d r     r d r d ra!\"\nHer  r"
+  },
+  {
+   "opening": "\nAnna and Ben were playing on the beach.",
+   "typed": "eerede!\"\nTomeedyeeeseeerereseeereereeeeeeeeredeereeeeeeeryereeeeeeeeee,ereeryeeeptered,ementedeerouse,er,ere,eroughereed.\"eeered.eeeeeeereeeereeeereeeeeereeeeseerereleree,ere,erse,ereeeperse?ee!\"eeeeeeeer.eeeeyeeeeeethyeeeeseearseeeseeerederedeee",
+   "chosen": "  r d !\"\nTom  dy   s   r r s   r  r        r d  r       ry r          , re ry   pter d, ment d  rous , r, re, rough r  d.\"   r d.       r    r    r      r    s  r r l r  , r , rs , re  pers ?  !\"        r.    y      thy    s  ars   s   r d r d   "
+  },
+  {
+   "opening": "Once upon a time, there was a loyal dog ",
+   "typed": "andeededeenedederedeepenededenededened?\"eeereeeeeee.eeeeerederedereeeeeeereereeeeeeer,ereese,ere,ereeeyeeeeeredereeepa!\"eeereeeeerouseeeeredereeeeeeeeyeeeerederederedereeeeereerseereeeterenedeeroateeeeper?\"eeeeeeeeerederedereeeeeeereeeeeeeeee,eree",
+   "chosen": "and  d d  ned d red  pen d d n d d n d?\"   r       .     r d r d r       r  r       r, r  s , r , r   y     r d r   pa!\"   r     rous    r d r        y    r d r d r d r     r  rs  r   t r n d  roat    per?\"         r d r d r       r          , r  "
+  },
+  {
+   "opening": "\nOnce upon a time, there was a lonely bo",
+   "typed": "yes,eredered.eeneeouseeeous?\"eerseeeeeeeeeeenesseseeeee,ereeeerederedereeeeeeere,ereeeeree,ereer,ere,ereerouseeered,ere,eringee,\"eerseeeeeeederederedererededered.eeeeeyeeeeeereeeenedeereeeeeseeereeeseeerseereleryeeeseeeres,\"eereeeeeeree.\n\"Itement.",
+   "chosen": "y s, red r d.  n  ous   ous?\"  rs           n ss s     , r    r d r d r       r , r    r  , re r, r , re rous   r d, re, ring  ,\"  rs       d r d r d r r d d r d.     y      r    n d  r     s   r   s   rs  r lery   s   r s,\"  r      r  .\n\"It ment."
+  },
+  {
+   "opening": "Once upon a time, there was a nosy littl",
+   "typed": "eerederryee,\"esee.eeeederedeeredereeeeeeereeneder,ereeeereeeeenessiveeseefuleeyeerereeteenedeetedeereder!\"eeereeeeeereeeeeeperseeeseeeredereeeeseeeeseeeeeeredereder,eteeeereeeeee,ereery,ereerousee!\u201d\nTheereereeeseeereere,ereder,eeredereseeer!eeede",
+   "chosen": "e r d rry  ,\" s  .    d r d  r d r       r  n d r, r    r     n ssive s  ful  y  r r  t  n d  t d  r d r!\"   r      r      pers   s   r d r    s    s      r d r d r, t    r      , re ry, re rous  !\u201d\nThe r  r   s   r  r , r d r,  r d r s   r!   d "
+  },
+  {
+   "opening": "\nMama and Daddy were examining their bac",
+   "typed": "kfuleenes.eeneeyeeeeenedeeredereeeeereereeeeerouseeereeeeeredeereereee!eedethiveredereee.eeden'seeeeseeeeeees,er?eeedeneeyeeeeeeredere,ereeryeeeeseederedereeeper?\"eeeereseeerederedeener.eeeeeeeeeeeereeereeeeereeeeere,ereereereeeeer!\"eeereeeseeeere",
+   "chosen": "kful  n s.  n  y     n d  r d r     r  r     rous   r     r d  r  r   !  d thiver d r   .  d n's    s       s, r?   d n  y      r d r , r  ry    s  d r d r   per?\"    r s   r d r d  n r.            r   r     r     r , r  r  r     r!\"   r   s    r "
+  },
+  {
+   "opening": "\nOnce upon a time, there was a little bo",
+   "typed": "yeeeeeeous.eededeneseeenedederedeerouse!\"\nSaraereeterederyeeeyeeeredered,ereer.\"\nAnnaereeeeeroperener,ereeroaeseeeredered.eedeneeey,ere?\"\nTheyereeroseeererefuleephanter,ereereeeeeredered,\"eeeereeeeeeereder,ers,er,eer,ereer,\"eeeeeeeeredere.eeeeye",
+   "chosen": "y      ous.  d d n s   n d d r d  rous !\"\nSara r  t r d ry   y   r d r d, r  r.\"\nAnna r     roper n r, re roa s   r d r d.  d n   y, re?\"\nThey r  ros   r r ful  phant r, r  r     r d r d,\"    r       r d r, rs, r,  r, r  r,\"        r d r .    y "
+  },
+  {
+   "opening": "\nAlice had a dream. She wanted to play c",
+   "typed": "allinge.eeetedeeredereeeeereeeeeeeee?eeerseeereetereeeee,ereeeedereeeereeeereeeeeredeeredeereeerouse,ere,ere,er?\"\nJusten,eereeeeerereeeeseeeeeeper?\"eeeereeeeeereerseeeleerooeeeeeeeeeee,ereee,ereerereeenseeeseeeered,ering,ere,ere.\"\n\"Hie,ere,ere,e",
+   "chosen": "alling .   t d  r d r     r         ?   rs   r  t r     , r    d r    r    r     r d  r d  r   rous , r , r , r?\"\nJust n,  r     r r    s      per?\"    r      r  rs   l  roo           , r   , r  r r   ns   s    r d, ring, re, re.\"\n\"Hi , re, r , "
+  },
+  {
+   "opening": "\nOnce upon a time there was a hairy bear",
+   "typed": ".eeneeyeeeepotered!\"\nAnnaereereeeeeerouse!eedoderatereeet,emeedient!\"eeereeeeeeereeeeeeerseeereerederederedereeeeseeesaleyeeseeeeeedeeroaseeseeeseeeredereeeeeeedereeeseel,eeredere,ereeroseeereereredereeeeese,ereeryeees,ere,ers,erederaered,ereerede",
+   "chosen": ".  n  y    pot r d!\"\nAnna r  r      rous !  dod rater   t, m  dient!\"   r       r       rs   r  r d r d r d r    s   sal y  s      d  roas  s   s   r d r       d r   s  l,  r d r , r  ros   r  r r d r     s , re ry   s, re, rs, red ra r d, r  r d "
+  },
+  {
+   "opening": "Once upon a time, there was a little boy",
+   "typed": "esele!eedingered,ere,ere,erese,ere,ereee,ers!\"e.eeeeyeeerenedereeeeeeeeeeredereeeeeeseeereeteredereeeeeerouseeeee,ers.\"\nTheereeenyeeeeenedeeropeeenedereeeeter.eedederastered,ereeeeeredereeee.\"eeereeeeereeeseeereeeeeeetederee,ere,ereersereeseefulee",
+   "chosen": " s le!  ding r d, r , r , res , re, re  , rs!\" .    y   r n d r          r d r      s   r  t r d re     rous     , rs.\"\nThe r   ny     n d  rope  n d r    t r.  d d rast r d, re    r d r    .\"   r     r   s   r       t d r  , r , r  rs r  s  ful  "
+  },
+  {
+   "opening": "\nJohn was a popular boy. He was always p",
+   "typed": "rouderedeeeper.\n<|endoftext|>\nOnceeediceeteeeeeperseeenseeersee.eededer.eedenereeeeere,er.eedederomentereeesseeeereeeerederedereeederederederedeenedeepere,ereerasoseredeer.eededeerouseeese,er,ereeryeees.\"eeeereseeeeeeredereeeeeeeseeeeeenedeeenesee",
+   "chosen": "roud r d   per.\n<|endoftext|>\nOnce  dice t     pers   ns   rs  .  d d r.  d n r     r , r.  d d roment r   ss    r    r d r d r   d r d r d r d  n d  per , re rasos r d  r.  d d  rous   s , r, re ry   s.\"    r s      r d r       s      n d   n s  "
+  },
+  {
+   "opening": "\nOnce upon a time there were two sibling",
+   "typed": "eeear.eedederederederedereederee!\"ee,eereeeereeeeereseeereereeeeseeer.eedenederyee,ere?\"\nTheereeeeyeeeeeeperseeepingeedederous,\"eeereeeee.eeeeseeeeredeereeeeeeerederedereeeeeeeeeerooeseeeeeredereder,eer,eredereeeyeereder,\"eseeeseeeseee.\n<|endofte",
+   "chosen": "   ar.  d d red r d r d r  d r  !\"  ,  r    r     r s   r  r    s   r.  d n d ry  , re?\"\nThe r    y      pers   ping  d d rous,\"   r     .    s    r d  r       r d r d r          roo s     r d r d r,  r, r d r   y  r d r,\" s   s   s   .\n<|endofte"
+  },
+  {
+   "opening": "Once upon a time, there was a little gir",
+   "typed": "lened,ere,ere?\"\nTheyereeeeerereeeeereereeeeen,ere,erveeyeer,\u201dereeeeerereeeereeeeeereeredereeeer!\"eeeeeeeereeeeredereeeeeeeereeeerepteredeereeeeeeereeeeeeeerereereeeepers.een,eerseereeeedereeeneseereeredereeeter.eedenedereement?\"eeeeeeeeeeereeeeee",
+   "chosen": "l n d, re, r ?\"\nThey r     r r     r  r     n, re, rve y  r,\u201d r     r r    r      r  r d r    r!\"        r    r d r        r    r pter d  r       r        r r  r    pers.  n,  rs  r    d r   n s  r  r d r   t r.  d n d r  m nt?\"           r      "
+  },
+  {
+   "opening": "Once upon a time, in a big park, there w",
+   "typed": "aseeeederedered,\"eeereeeeeered.eeeepereseeereee.eeeeyeseeleeereeeeereere,ereeer,eerereeeeee,ereeee?,eroodse!\"eeeeeeeeeerereeeereeeeeeeeeeplaereerseereeentse,ere,ere,ere,ere,ere.eededayededlyeeen.eedederedeeroateeteement!\"\nButerflyeeeerouseeerede",
+   "chosen": "as    d red r d,\"   r      r d.    p r s   r   .    y s  l   r     r  r , r   r,  r r      , re   ?, roods !\"          r r    r          pla r  rs  r   nts , r , re, re, re, re.  d day d dly   n.  d d red  roate t  ment!\"\nBut rfly    rous   r d "
+  },
+  {
+   "opening": "Once upon a time, in a lovely little for",
+   "typed": "est?\"eeereeeeeeereeeeeeederederederedeened,eeredeeeeeeeeereeeeredereeeereeeerereeeerederederyeeese?\"\nBenededereeeenseeeeenedeeeyeeeer,ereerseeereeredered,er,ere,erous,emont.eededayededertantededeeredeereder!\"\n\"Iele!\"e.eeeeeyereeeeeetederedeereeee",
+   "chosen": "est?\"   r       r       d r d r d r d  n d,  r d         r    r d r    r    r r    r d r d ry   s ?\"\nBen d d r    ns     n d   y    r, r  rs   r  r d r d, r, re, rous, mont.  d day d d rtant d d  r d  r d r!\"\n\"I le!\" .     y r      t d r d  r    "
+  },
+  {
+   "opening": "\nTom and Anna are brother and sister. Th",
+   "typed": "eyereererseeeepress,ereeeyeeeeenedeseee.eeneeyeeeeeeredeereeeeeeeereeder,ere,ers!\"eeeeeeeereereeeeeenesselmentereder.eeeeyeeeereeeeeeeeeyeeeereeeeredereeeeeeeeyeeeeened.ee.eeneeyeeeereerselsereere,ers.eeneeyeee,er!\"eeereeeeereeeeseeperedereeeeeeese",
+   "chosen": "ey r  r rs    press, r   y     n d s   .  n  y      r d  r        r  d r, re, rs!\"        r  r      n ss lm nt r d r.    y    r         y    r    r d r        y     n d.  .  n  y    r  rs ls r  r , rs.  n  y   , r!\"   r     r    s  per d r       s "
+  },
+  {
+   "opening": "\nLily liked to play with her phone. It w",
+   "typed": "aseeeeeeperseeeeeeeeeepotee.eedederouseeeee.\"eereeeeeredeereee!eeetederedereeeereeeeereeeeenseeeseeereere,ereeeeyeeeepters.eededered,ereer,\"eeeeeeeer,eerederedeereeeeenseeeeeepere.eeeeyeeeenseeeredereeeereeeeeeeerer,ereeree,ere,ere,erious!\"eeeeree",
+   "chosen": "as      pers          pote .  d d rous     .\"  r     r d  r   !   t d r d r    r     r     ns   s   r  r , r    y    pters.  d d r d, re r,\"        r,  r d r d  r     ns      per .    y    ns   r d r    r        r r, r  r  , r , r , rious!\"    r  "
+  },
+  {
+   "opening": "\nSara likes to write. She writes with he",
+   "typed": "re.eeneeyeeeeeeeeeereeepere,ereeroueee.eeneeyeeederedereeeaeeperse?\"eeeer.eeeeeredereeeereeeeeerederaeseeseeereseeereeeeederedereeeeeeeeeereeetereree,er,ere?\"\nAnnaereereeeeereeeeerereeeeer,\"eeereseeeee.eeeeeeeeeeereeeeeereeeeeerereeeereeeeereeeeee",
+   "chosen": "r .  n  y          r   per , r  rou   .  n  y   d r d r   a  pers ?\"    r.     r d r    r      r d ra se s   r s   r     d r d r          r   t r r  , r, re?\"\nAnna r  r     r     r r     r,\"   r s     .           r      r      r r    r     r      "
+  },
+  {
+   "opening": "Once upon a time, there was a little bea",
+   "typed": "te.\"\n\"Heyereeeouse?\"\nLilyeeeetereederedereeeeerseeeeterederederedeere,ereeroatee.\"eeeereeeeereeeeereseeerseeeereeeeeeeeeeredereeeeeeseeeeeseeereeeeen,ere.eed.eeneredereeeerseeeeeteeaeeeeseeetede.\"\n\"Okay,ere,er,ereerooeseeeesage,ere?\"e.eeeeeereee",
+   "chosen": "t .\"\n\"Hey r   ous ?\"\nLily    t r  d r d r     rs    t r d r d r d  r , r  roate .\"    r     r     r s   rs    r          r d r      s     s   r     n, re.  d.  n r d r    rs     t  a    s   t d .\"\n\"Okay, re, r, re roo s    sage, r ?\" .      r   "
+  },
+  {
+   "opening": "\nOnce there was a classroom full of chil",
+   "typed": "dren.eeeeeyeeeeeredereeeedereeeeeereeeey'seeeleereeeereeenedeerouseeeredereedereederedeered,erees,eredereted,\"ereeeee.eeeeeeeeenesseeesself.eeeeyeeeeteenedeereeeeerereeeerederedere,er'seeeereeeeredereedereere,ere,er,erederamedeera?\"eeereeeeereeeee",
+   "chosen": "dren.     y     r d r    d r      r    y's   l  r    r   n d  rous   r d r  d r  d r d  r d, re s, red r t d,\" r     .         n ss   ss lf.    y    t  n d  r     r r    r d r d r , r's    r    r d r  d r  r , re, r, r d ramed  ra?\"   r     r     "
+  },
+  {
+   "opening": "\nCharlie walked along the beach. He saw ",
+   "typed": "theerederedeeereeeeederer,eeeeyereereeeepereeeeperseeryerederedereeeepered!\"eeereeeeseeeer,eeseeereeeeseeeeredereeeeredere,eererseereereereeeeeereeeeeepenedeereeperedered,eer,ere?\"eeereeeeeeredereeeseeeeereder,ereeereeeeeeeeeeer,ereeree!\"\nTheeree",
+   "chosen": "the r d r d   r     d r r,    y r  r    per    pers  ry r d r d r    per d!\"   r    s    r,  s   r    s    r d r    r d r ,  r rs  r  r  r      r      pen d  r  per d r d,  r, r ?\"   r      r d r   s     r d r, r   r           r, r  r  !\"\nThe r  "
+  },
+  {
+   "opening": "\nMum said it was time to go outside and ",
+   "typed": "sprinkedeeenessetereder.eeeenederedereeeeeeer,ereeeerseeseerelseleereeeter!eeseeeeeeeeeredereeeeerederereeeese,ere,er!\"\nLatereeevereseeereeeeseeer?\"\nTheere,ere,ere,ereedereeese,er,ereeryereeeen,e'reeerouse.eedingerseeeereees.eedederededer,ere,er",
+   "chosen": "sprink d   n ss t r d r.    n d r d r       r, r    rs  se r ls l  r   t r!  s         r d r     r d r r    s , re, r!\"\nLater   ver s   r    s   r?\"\nThe r , re, r , r  d r   s , r, re ry r    n, 're  rous .  ding rs    r   s.  d d red d r, re, r"
+  },
+  {
+   "opening": "Once upon a time there was a little boy ",
+   "typed": "andeededeered!eed.eeneredeereeeeredereeesseeereseeentereee,ereeredeereeeerseereeereeeese.eedeveredereeee!\u201d\nTheeeeeens,eeees,er.eededereeeeereeereder,erseeerereeeese,ereeeder!eedederseeeseeereeets,\"ese,eerederedereeeeerereeeeeereeeeeeer,ereerooeen",
+   "chosen": "and  d d  r d!  d.  n r d  r    r d r   ss   r s   nt r   , r  r d  r    rs  r   r    s .  d ver d r    !\u201d\nThe     ns,    s, r.  d d r     r   r d r, rs   r r    s , r   d r!  d d rs   s   r   ts,\" s ,  r d r d r     r r      r       r, r  roo  n"
+  },
+  {
+   "opening": "\nJohn went swimming in the pool. He love",
+   "typed": "dethededenedeeter,eeredeer?\"\nTheyereer,eredereeeeere,ereeeyeereereeeeeredereeeeewerseler,ereerederedereee.\"\nLatereeeeeeeeyeeeeeeprees!eedingersee.\"\nLilyeeeenteeredereeee,ereeredereeenederederedereeerouse,ere,ere,ervyeee,ereerouse?eeed,erous,emor",
+   "chosen": "d thed d n d  t r,  r d  r?\"\nThey r  r, r d r     r , re  y  r  r     r d r     wers l r, re r d r d r   .\"\nLater        y      prees!  ding rs  .\"\nLily    nt  r d r    , r  r d r   n d r d r d r   rous , r , r , rvy   , re rous ?   d, rous, mor"
+  },
+  {
+   "opening": "\nSanta and his elves were very jolly. Th",
+   "typed": "eereedereeeeenesseefuleeyeselferederyeeeeredereerooe!\u201deeeerseereephanceseeeleeredereeeeeeereseeereeeerseeeereeeeeeperseeeeseeeredeeryeeeseer.eeneeyee,ere,er,ere,ero,eeringeetereder!\"\nLilyeeeseeereeeeseeeeseeeeerseeeeredereeeeeper!\"\nTheyereerseeer",
+   "chosen": "e re d r     n ss  ful  y s lf r d ry    r d r  roo !\u201d    rs  r  phances   l  r d r       r s   r    rs    r      pers    se  r d  ry   s  r.  n  y  , re, r, re, ro,  ring  t r d r!\"\nLily   s   r    s    s     rs    r d r     per!\"\nThey r  rs   r"
+  },
+  {
+   "opening": "\nOnce upon a time, there was a driver. H",
+   "typed": "eepes.eedeneyseeefullyeeseeleereeeeeeraereereeee.eededayededertandedeer.eenees!\"e,eeeeyeereees.eedederweredereeeseeerederedeeereeeeereeeeper.eedereeeerese,ereereseeereeeeredere.eenee,er,erve,ereerouseee\",eeeeeees.eedederouseeeredered,ereerooeseeet",
+   "chosen": "e p s.  d n ys   fully  s  l  r      ra r  r    .  d day d d rtand d  r.  n  s!\" ,    y  r   s.  d d rwer d re  s   r d r d   r     r    per.  d re   r s , r  r s   r    r d r .  n  , r, rve, re rous   \",       s.  d d rous   r d r d, r  roo s   t"
+  },
+  {
+   "opening": "Once upon a time there was a dark oak tr",
+   "typed": "umiedetimes.eerowneeeseeerederederederedere,ere,ereery!\"\nSuddenly,eeethingerseereeree,ereerooeeryereeeereedereedere,ers,ereer,er!\"eeereeeeereeeepreteereeeeeeeaneeseererpoter.eedederouseeereeeeeeper!eed!eedeneyedederee,ereereerepereeeeeeeeeepers!",
+   "chosen": "umied times.  rown   s   r d r d r d r d r , re, r  ry!\"\nSuddenly,   thing rs  r  r  , re roo  ry r    r  d r  d r , rs, re r, r!\"   r     r    pret  r       an  s  r rpot r.  d d rous   r      per!  d!  d n y d d re , r  r  r per          pers!"
+  },
+  {
+   "opening": "\nOnce there was a little girl named Sara",
+   "typed": "eepted.eeetingeeropakeereeeereeeeereeerereereeeeerouseeer?\"eereeeeeereee'seeneseeeeeeeenedereeeeseeeeeeeedered,eereeesseeeerenedeeeeepereeeeee!eedister,erious,emedinge?\"eeeeredeer.eeeeeeeereereeeeeeeenesselseereetereeeseeerederedereeeereeeeereeeey",
+   "chosen": "  pted.   ting  ropake r    r     r   r r  r     rous   r?\"  r      r   's  n s        n d r    s        d r d,  r   ss    r n d     per      !  dister, rious, meding ?\"    r d  r.        r  r        n ss ls  r  t r   s   r d r d r    r     r    y"
+  }
+ ],
+ "score_at_8_steps_per_beat": {
+  "keys_registered": 7877,
+  "keys_as_chosen_pct": 42.745,
+  "keys_per_second": 8.205,
+  "keys_per_second_lowest_row": 8.133,
+  "stalls": 0,
+  "rows": 32
+ }
+}

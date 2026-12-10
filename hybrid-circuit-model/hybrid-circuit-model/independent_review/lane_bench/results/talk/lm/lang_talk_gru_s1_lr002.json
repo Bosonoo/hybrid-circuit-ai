@@ -1,0 +1,43 @@
+{
+  "name": "talk_gru_s1_lr002",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.4514662969112395,
+      "held_out_bits": 16.135130174698368,
+      "seconds": 302.12881920000655
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.325063369870186,
+      "held_out_bits": 1.4451059513194586,
+      "seconds": 611.4452248000016
+    }
+  ],
+  "held_out_bits": 1.4451059513194586,
+  "updates": 2884,
+  "planned_updates": 2884,
+  "seconds": 611.4458522000059,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 1,
+    "vocab": 64
+  },
+  "sample": "Once upon a time to make him find the restralls on the sun with her to catch the woods. Every may said it was in different else to carrat on the park.\n<|endoftext|>\nOnce upon a time there was a kind girl. Every san! Every martis just spet a tree. Sarah was so happy that the feeliver was friends wheard something spe"
+}

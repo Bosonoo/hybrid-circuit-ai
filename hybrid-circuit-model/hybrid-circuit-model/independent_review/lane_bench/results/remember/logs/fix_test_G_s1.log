@@ -1,0 +1,18 @@
+22:05:01 test G seed 1
+[G s1] new pairing: {"n": 265, "own_cheaper_pct": 98.49, "bits_per_char_own": 0.9066, "bits_per_char_other": 1.3068, "subject_saving_bits": 16.387, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 97.36, "names_subject_pct": 51.32, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 64.91, "real_words_pct": 93.17, "answer_chars_median": 60.0}
+[G s1] new subject: {"n": 228, "own_cheaper_pct": 98.25, "bits_per_char_own": 1.2657, "bits_per_char_other": 1.6964, "subject_saving_bits": 17.626, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 96.49, "names_subject_pct": 0.44, "names_subject_when_asked_about_another_pct": 0.44, "names_the_other_subject_when_asked_about_it_pct": 61.4, "real_words_pct": 91.58, "answer_chars_median": 59.5}
+[G s1] new pairing, 1 s of silence: {"own_cheaper_pct": 98.11, "bits_per_char_own": 0.9073, "bits_per_char_other": 1.3106, "subject_saving_bits": 16.466, "n_subject": 261, "names_subject_pct": 50.94, "names_subject_when_asked_about_another_pct": 0.38}
+[G s1] new pairing, 2 s of silence: {"own_cheaper_pct": 98.11, "bits_per_char_own": 0.9079, "bits_per_char_other": 1.3105, "subject_saving_bits": 16.448, "n_subject": 261, "names_subject_pct": 49.81, "names_subject_when_asked_about_another_pct": 0.38}
+[G s1] new pairing, 5 s of silence: {"own_cheaper_pct": 98.11, "bits_per_char_own": 0.91, "bits_per_char_other": 1.3097, "subject_saving_bits": 16.356, "n_subject": 261, "names_subject_pct": 47.55, "names_subject_when_asked_about_another_pct": 0.38}
+  Q: Is an ant a good pet?
+  A: Yes, an astara can be a good pet.
+  Q: How big is a bat?
+  A: A bat is about the size of a small bus and the size of a person who are the sea.
+  Q: Can a bear swim?
+  A: Yes, a beaver can swim.
+  Q: How many legs does a beaver have?
+  A: A beat has four legs.
+  Q: What sound does a bee make?
+  A: A bee makes a squeak.
+tested
+exit=0

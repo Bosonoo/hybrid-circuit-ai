@@ -1,0 +1,240 @@
+{
+ "name": "speak_H_s3",
+ "layout": "skip_top",
+ "score": {
+  "keys_registered": 7763,
+  "keys_as_chosen_pct": 99.923,
+  "keys_per_second": 8.086,
+  "keys_per_second_lowest_row": 7.867,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 96.88,
+ "names_subject_pct": 100.0,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, an ant is a good pet! They are very tangy, chickens, and can be very toy.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "A bat is about the size of a small dog.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "A bear can swim, but it need to don't want a lot of tools to be for hold.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "A beaver has 10 legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "A bee makes a \"book \"hook\" sound.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "A butterfly is a black color.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "A camel makes a camela called \"w\"ice.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "A cat lives in a farm.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "A cheetah is a green color.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "A chicken has 10 legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "A cow makes a chirping sound.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "A crab is black.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "A crocodile lives in the wild.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "A crow lives in the ocean and helps pares food and forests.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "A deer is about the size of a small dog.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a dog can be a good pet.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "A dolphin has four legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "A donkey lives in a pand.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "A dragonfly is about the size of a small apple.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "Ducks are small, furry animals that live in the ocean. They are green and have a long neckater for the long to eat. They are their and they are usually eaten and creatures of the liver on the sun. They are a type of place where they are usuall",
+   "answer_finished": false,
+   "names_subject": true
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "An eagle is about 1-2 inches long and 1-5 inches to long.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, an elephant can swim.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "A fish has four legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a flamingo is a good pet.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "Good areennon!",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "I'm day?",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "To eat your your to live on a fleery to live or animals and a wand or a strange.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "I am hungy.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "Hellos are friendly and can be friendly and to help you wing.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "Yes, I do. I like rain?",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "Yes, pictures are tood to brown.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "You can make games from games and seeds.",
+   "answer_finished": true,
+   "names_subject": false
+  }
+ ]
+}

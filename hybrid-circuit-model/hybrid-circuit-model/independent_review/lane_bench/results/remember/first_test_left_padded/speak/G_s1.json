@@ -1,0 +1,240 @@
+{
+ "name": "speak_G_s1",
+ "layout": "skip_top",
+ "score": {
+  "keys_registered": 7811,
+  "keys_as_chosen_pct": 99.987,
+  "keys_per_second": 8.136,
+  "keys_per_second_lowest_row": 8.067,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 96.88,
+ "names_subject_pct": 4.17,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a tiger is a big box that helps us stay where with strown.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "I can see a lot of things like water, and it's usually made of wood. It's like a big box that you see and to can hold them with your head. It's a big hot of down in the water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "See, where you can see the son the water, but it's made by buildings, and it has a soft for you. It's also made of materials like water, you can have food, makes the sun when you be should is sumen in the water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "A bear has  ond hold.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "A shoe is made of a soft, whith where you can see by some the water. It's also made of metal, and it can make you to also sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "It's a big, round in my box that helps us cares or and corn how to store the sun. It's like a big hot with your materials. It's made of water that has a soft, cloud to make it to so pory and have fun.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "A camer eats make a sturch, and a small mammal and a \"chirp\" sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "A pig carr in a geep water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "At the school is the cateright salad with a bady, and it has a handle with a bugles or home.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "A cheetah has four legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "A spoon is made of materials like when you want to sit on a hand.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "The crays is made of water, which is a big drink ball of rice called a building called a big house.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "A clach is like a big, strong house when the sky and is usually made of libetries and the water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "A chair is like a big toy that is used by people who like to clean their food.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "A shiendich is a big box that helps you stay with your hands and then you have a long tail.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "The coon is a big, fluffy black that with motture as a place where it can help keep there to travel and have a long tasty and have for a long tasty.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "A dolphin has four legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "A plane is a place where people grow in the ground and and play. They play with to store to eat from the ground and and other things.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "I can see little balls of special toys op toys and water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "Pionuse is like a big, cloud that you can put in the sun in the ware, which is a strong and can go worm. It's like a big, house with a big body on the brash. It's like a big spock that is made of good and cocks. It's like a big, blue cheet h",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "You can be a time when you play with up to an the basky.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "The sky is like a big but that do strong and gardens you want to find or hold.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "A wolf lives in the ocean.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "The sky is made of many people who have food and feel fas. It's like a big the mountains that mive ar used in the water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "Honey is a type of found inge that can fill warm and have a soft to telp you with and then you help you with a strong taste.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "You can pea be a great source of yummy then get in out it in the ocea. You can also make a special body, and they can be fuen in shapes in the sky. They are sweet and water to special people.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "You people a tay a cold with lots of plays gates. You can play with other starts office to other planets and play.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "I can see and creamuse they are usually made of the but or when it's often wearing when we can help you with your home.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "When is bus swim.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "You can be a your by the toy shopery, day and eat your food.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "It's a person water to carry things to play with they armund. It's like a big house where you'se the roat of the morners.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "Plowes are important for making canshere with water. They are made of many things like brown, or nocks.",
+   "answer_finished": true,
+   "names_subject": false
+  }
+ ]
+}

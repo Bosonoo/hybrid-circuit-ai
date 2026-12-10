@@ -1,0 +1,240 @@
+{
+ "name": "speak_H_s1",
+ "layout": "skip_top",
+ "score": {
+  "keys_registered": 7774,
+  "keys_as_chosen_pct": 99.974,
+  "keys_per_second": 8.098,
+  "keys_per_second_lowest_row": 7.967,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 100.0,
+ "names_subject_pct": 95.83,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, an ant is a good pet.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "A bat is about the size of a small dog.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a bear can swim!",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "A beaver has four legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "A bee makes a loud, ruinling sound.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "A butterfly is a color that is beather.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "A camel makes a soft sound.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "A cat lives in a big catelalow.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "A cheetah is a big bird.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "A chicken has four legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "A cow makes a cown insoctsice sound.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "A crab is a big color.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "A crocodile lives in a mouse in a candle.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "A crow lives in the ocean.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "A deer is a big, red fruit that grows on a tree or a cozy bear.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a dog is a good pet.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "A dolphin has  in the size of a good where it has sweet and has a big hair.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "A donkey lives in the ocean.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "A dragonfly is about the size of a bragh.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "Rucks are a type of fruit that comes from a roon, sound called a room. They are usually red or orange color. They are round and can be found in many a room.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "An eagle is about the size of a small cotton.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, an elephant can swim.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "A fish has  inn in sife.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a flamingo is a good pet.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "I'm so rood sorey!",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "I'm doing great, thanks for askings, anding the sunty, and you can help you with a pinches.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "You can like to eat in the sky and eat fun and a plant or a special many their comping or a big eater.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "I am hea.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "Ferris, can ow mela comes from the beet of the forest and can be used in space.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "Yes, I do! Bica like to eat.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "You need today!",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "I like a special that's usually made from papty samed and enjoyenting samewieg to fill and same for making food.",
+   "answer_finished": true,
+   "names_subject": false
+  }
+ ]
+}

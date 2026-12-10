@@ -1,0 +1,22 @@
+lm_c_s1 | ../../lang/train.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_circuit_s1 --nodes 1024 --seed 1 --passes 2 --out-dir results/talk/lm --ckpt-dir ~/Documents/data/talk_runs --device cuda
+lm_c_s2 | ../../lang/train.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_circuit_s2 --nodes 1024 --seed 2 --passes 2 --out-dir results/talk/lm --ckpt-dir ~/Documents/data/talk_runs --device cuda
+lm_c_s3 | ../../lang/train.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_circuit_s3 --nodes 1024 --seed 3 --passes 2 --out-dir results/talk/lm --ckpt-dir ~/Documents/data/talk_runs --device cuda
+ty_c_s1 | talk.py typist circuit --seed 1 --updates 3000 --device cuda
+ty_c_s2 | talk.py typist circuit --seed 2 --updates 3000 --device cuda
+ty_c_s3 | talk.py typist circuit --seed 3 --updates 3000 --device cuda
+lm_g_s1_lr002 | ../../lang/baselines.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_gru_s1_lr002 --match-nodes 1024 --seed 1 --lr 0.002 --passes 2 --out-dir results/talk/lm --device cuda
+lm_g_s1_lr005 | ../../lang/baselines.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_gru_s1_lr005 --match-nodes 1024 --seed 1 --lr 0.005 --passes 2 --out-dir results/talk/lm --device cuda
+lm_g_s2_lr002 | ../../lang/baselines.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_gru_s2_lr002 --match-nodes 1024 --seed 2 --lr 0.002 --passes 2 --out-dir results/talk/lm --device cuda
+lm_g_s2_lr005 | ../../lang/baselines.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_gru_s2_lr005 --match-nodes 1024 --seed 2 --lr 0.005 --passes 2 --out-dir results/talk/lm --device cuda
+lm_g_s3_lr002 | ../../lang/baselines.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_gru_s3_lr002 --match-nodes 1024 --seed 3 --lr 0.002 --passes 2 --out-dir results/talk/lm --device cuda
+lm_g_s3_lr005 | ../../lang/baselines.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_gru_s3_lr005 --match-nodes 1024 --seed 3 --lr 0.005 --passes 2 --out-dir results/talk/lm --device cuda
+lm_c_s1_resume | ../../lang/train.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_circuit_s1 --nodes 1024 --seed 1 --passes 2 --out-dir results/talk/lm --ckpt-dir ~/Documents/data/talk_runs --device cuda
+lm_c_s2_resume | ../../lang/train.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_circuit_s2 --nodes 1024 --seed 2 --passes 2 --out-dir results/talk/lm --ckpt-dir ~/Documents/data/talk_runs --device cuda
+lm_c_s3_resume | ../../lang/train.py --text ~/Documents/data/tinystories/TinyStories-valid.txt --name talk_circuit_s3 --nodes 1024 --seed 3 --passes 2 --out-dir results/talk/lm --ckpt-dir ~/Documents/data/talk_runs --device cuda
+loop_s1 | talk.py loop --seed 1 --wait --device cuda
+loop_s2 | talk.py loop --seed 2 --wait --device cuda
+loop_s3 | talk.py loop --seed 3 --wait --device cuda
+loop_s1_skip_top | talk.py loop --seed 1 --wait --layout skip_top --device cuda
+loop_s2_skip_top | talk.py loop --seed 2 --wait --layout skip_top --device cuda
+loop_s3_skip_top | talk.py loop --seed 3 --wait --layout skip_top --device cuda
+END

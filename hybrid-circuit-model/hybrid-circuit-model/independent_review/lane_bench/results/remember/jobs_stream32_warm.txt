@@ -1,0 +1,2 @@
+stream32_H_s1_warm | stream.py test --seed 1 --run stream32 --warm --gpu-mem-gb 1.5
+END

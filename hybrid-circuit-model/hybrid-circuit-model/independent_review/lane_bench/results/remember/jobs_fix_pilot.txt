@@ -1,0 +1,11 @@
+fix_rem_G_test | remember.py test --arm G --seed 1 --device cpu
+fix_rem_G_speak | remember.py speak --arm G --seed 1 --device cpu
+fix_rem_C_test | remember.py test --arm C --seed 1
+fix_rem_D_test | remember.py test --arm D --seed 1
+fix_rem_A_test | remember.py test --arm A --seed 1
+fix_rem_B_test | remember.py test --arm B --seed 1
+fix_rem_C_speak | remember.py speak --arm C --seed 1
+fix_rem_D_speak | remember.py speak --arm D --seed 1
+fix_rem_A_speak | remember.py speak --arm A --seed 1
+fix_rem_B_speak | remember.py speak --arm B --seed 1
+END

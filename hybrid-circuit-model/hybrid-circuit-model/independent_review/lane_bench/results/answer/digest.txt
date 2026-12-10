@@ -1,0 +1,16 @@
+﻿held-out bits per character (floor = letter pairs)
+  seed 1: circuit 1.3027956548490023  (8 steps 1.4553513715141697)  GRU 1.1680850135652643  floor 3.235659632340107
+  seed 2: circuit 1.2885639071464539  (8 steps 1.44888321663204)  GRU 1.3077587830392938  floor 3.235659632340107
+  seed 3: circuit 1.3109928432263827  (8 steps 1.4690794944763184)  GRU 1.19900843971654  floor 3.235659632340107
+
+marks (seeds 1, 2, 3)
+  A1, below the letter-pair floor: PASS
+  A2, half the gap closed: [0.935, 1.01, 0.945] -> PASS
+  A3, own question cheaper in 75%: [46.27, 52.99, 54.1] -> FAIL
+  A4, names the subject in 50% and 3x the control: [0.37, 0.75, 0.0] vs [0.37, 0.37, 0.75] -> FAIL
+     new subjects named: [0.0, 0.0, 0.44]; teacher names the subject in 98.51% (new pairings)
+  A3 (GRU, reported), own question cheaper in 75%: [83.58, 59.7, 72.01] -> FAIL
+  A4 (GRU, reported), names the subject in 50% and 3x the control: [4.1, 0.75, 1.87] vs [0.75, 1.49, 1.49] -> FAIL
+     new subjects named (GRU, reported): [0.44, 0.0, 0.0]; teacher names the subject in 98.51% (new pairings)
+  A5, through the line: keys as chosen [77.849, 59.293, 60.096], keys a second [8.309, 8.222, 8.285] -> FAIL
+  reported apart, not counted for A5 (layout skip_top, added after the typists finished: the top key, which no circuit typist reaches, carries the rarest symbol): s1: 100.0% as chosen, 8.134 keys/s, 87.5% of answers finished; s2: 100.0% as chosen, 8.14 keys/s, 90.6% of answers finished; s3: 100.0% as chosen, 8.113 keys/s, 96.9% of answers finished

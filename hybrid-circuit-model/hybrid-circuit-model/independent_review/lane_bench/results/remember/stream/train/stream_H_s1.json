@@ -1,0 +1,183 @@
+{
+ "config": {
+  "kind": "stream",
+  "arm": "H",
+  "seed": 1,
+  "V": 64,
+  "H": 729,
+  "batch": 128,
+  "window": 1024,
+  "passes": 10.0,
+  "lr": 0.002,
+  "timing": {
+   "gaps": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "gap_p": [
+    0.6,
+    0.25,
+    0.1,
+    0.02,
+    0.02,
+    0.01
+   ],
+   "hesitation": [
+    0.15,
+    [
+     6,
+     9
+    ]
+   ],
+   "reply": [
+    8,
+    16
+   ],
+   "next_turn": [
+    25,
+    150
+   ],
+   "new_conversation": [
+    100,
+    750
+   ],
+   "max_answer": 150
+  },
+  "text": "qa.txt",
+  "planned": 444
+ },
+ "trainable": 2019525,
+ "history": [
+  {
+   "update": 222,
+   "answer": 3.0443,
+   "quiet": 0.0073,
+   "heard": 2.8147
+  },
+  {
+   "update": 444,
+   "answer": 5.2727,
+   "quiet": 0.0372,
+   "heard": 3.5263
+  }
+ ],
+ "log": [
+  {
+   "update": 25,
+   "answer": 7.1277,
+   "quiet": 1.0159,
+   "heard": 4.5449
+  },
+  {
+   "update": 50,
+   "answer": 5.0843,
+   "quiet": 0.1918,
+   "heard": 4.1237
+  },
+  {
+   "update": 75,
+   "answer": 3.7959,
+   "quiet": 0.016,
+   "heard": 3.6222
+  },
+  {
+   "update": 100,
+   "answer": 3.4498,
+   "quiet": 0.011,
+   "heard": 3.2794
+  },
+  {
+   "update": 125,
+   "answer": 4.1811,
+   "quiet": 1.6874,
+   "heard": 4.1783
+  },
+  {
+   "update": 150,
+   "answer": 3.164,
+   "quiet": 0.0086,
+   "heard": 3.0011
+  },
+  {
+   "update": 175,
+   "answer": 3.0021,
+   "quiet": 0.008,
+   "heard": 2.8119
+  },
+  {
+   "update": 200,
+   "answer": 2.8851,
+   "quiet": 0.0078,
+   "heard": 2.6544
+  },
+  {
+   "update": 225,
+   "answer": 2.7885,
+   "quiet": 0.0075,
+   "heard": 2.5266
+  },
+  {
+   "update": 250,
+   "answer": 2.7011,
+   "quiet": 0.0074,
+   "heard": 2.4062
+  },
+  {
+   "update": 275,
+   "answer": 2.6239,
+   "quiet": 0.0074,
+   "heard": 2.306
+  },
+  {
+   "update": 300,
+   "answer": 2.5639,
+   "quiet": 0.0074,
+   "heard": 2.2101
+  },
+  {
+   "update": 325,
+   "answer": 2.5142,
+   "quiet": 0.0074,
+   "heard": 2.1213
+  },
+  {
+   "update": 350,
+   "answer": 2.4719,
+   "quiet": 0.0075,
+   "heard": 2.0616
+  },
+  {
+   "update": 375,
+   "answer": 2.4366,
+   "quiet": 0.0074,
+   "heard": 2.0157
+  },
+  {
+   "update": 400,
+   "answer": 2.4109,
+   "quiet": 0.0072,
+   "heard": 1.9656
+  },
+  {
+   "update": 425,
+   "answer": 2.3951,
+   "quiet": 0.0073,
+   "heard": 1.9312
+  },
+  {
+   "update": 444,
+   "answer": 2.3824,
+   "quiet": 0.0073,
+   "heard": 1.9015
+  }
+ ],
+ "updates": 444,
+ "seconds": 2984.4920347000007,
+ "finished": true,
+ "turns_seen": 225397,
+ "peak_GB": 1.8214077949523926
+}

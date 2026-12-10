@@ -1,0 +1,157 @@
+Stream network H (seed 1, run stream_shared, cold start: each take begins from a blank state), temperature 0.5. One continuous stream of 20 ms ticks: no 'Q:' or 'A:', the person's message just stops; the network decides when to talk (the time after the person's last character is shown), and when it has finished (it goes quiet). The person speaks again after 1 s of its quiet. [held out] = a test question.
+
+PART 2: one unbroken conversation, two takes side by side.
+
+you:      Hello!
+stream:   Hello! Ho can can be a coop of your made in the farm.   (after 460 ms)
+you:      What does a cat eat?
+stream:   A cat eats feel special sworts, like a big bird.   (after 300 ms)
+you:      What color is a parrot?   [held out]
+stream:   A cat tastes sweet and small animals.   (after 240 ms)
+you:      Where does a tiger live?
+stream:   A carer lives in the ocean.   (after 320 ms)
+you:      What does a librarian do?   [held out]
+stream:   A pigror is brown.   (after 300 ms)
+you:      Can a duck swim?
+stream:   Yes, a cat can swim.   (after 320 ms)
+you:      What is a guitar for?   [held out]
+stream:   A turker is a small body of plastic or plastic that you can play getting a little book or a piece of brown.   (after 240 ms)
+you:      Tell me about elephants.
+stream:   The fibrars, a drimpers are a type of vegetable that can be very day.   (after 340 ms)
+you:      What sound does a cow make?   [held out]
+stream:   A gow makes a loud, houses are a hote.   (after 300 ms)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:   A pinea is a fruit.   (after 260 ms)
+you:      Thank you!
+stream:   I'm horey your moderation about the size of a big box. It's a big, green by water, and they are like a big book and a big body and a big house.   (after 280 ms)
+you:      Good night!
+stream:   I'm hore you want to can relox the hose to help you with a lot of space to help you stay healthy.   (after 300 ms)
+
+you:      Hello!
+stream:   I'm hore to help you with your body with a big body, then you want to keep your shoe.   (after 380 ms)
+you:      What does a cat eat?
+stream:   A cat eats grass and leaves.   (after 320 ms)
+you:      What color is a parrot?   [held out]
+stream:   A parrot is red.   (after 240 ms)
+you:      Where does a tiger live?
+stream:   A cat lives in the water.   (after 320 ms)
+you:      What does a librarian do?   [held out]
+stream:   A tiger is a place where they help you can use to stay healthy and stay healthy.   (after 280 ms)
+you:      Can a duck swim?
+stream:   Yes, a picror can swim!   (after 300 ms)
+you:      What is a guitar for?   [held out]
+stream:   A ligror is a small person who helps them letters and father to protect their oranges.   (after 280 ms)
+you:      Tell me about elephants.
+stream:   Puckp can be used to cook a room with a place where you can wear on the sky.   (after 340 ms)
+you:      What sound does a cow make?   [held out]
+stream:   A cow makes a loud, shermen box.   (after 300 ms)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:   A pinea is a fruit.   (after 300 ms)
+you:      Thank you!
+stream:   I'm doing from the size of a person who helps you enarg that are hot doors.   (after 280 ms)
+you:      Good night!
+stream:   I'm hore to help you with my friends and then take it or your body.   (after 280 ms)
+
+PART 3: follow-ups ("it" or "they" for the subject of the line before).
+
+you:      What does a cat eat?
+stream:   A cat eats insects and small animals like water, like a big, fruit ball that can be fave in the world.
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   A cat lives in the sky, and it can swim.
+
+you:      What does a cat eat?
+stream:   A cat eats leaves and small animals like flowers.
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   A cat eats leaves, fruits, and small animals.
+
+you:      Tell me about elephants.
+stream:   Plephants are small, or even the carely and bake animals that live in the oren. They are tasty and have a big but home.
+you:      What color is it?
+stream:   Allophan is a small bird where you can sumpy to keep them wark and make your hands and protect around on the room.
+
+you:      Tell me about elephants.
+stream:   Blephand can be a good sweet and creamy to com a big drink that is brown.
+you:      What color is it?
+stream:   Allphand is a big, strong room where water from flowers and snacks to cut and healthy.
+
+you:      Who works at the bakery?
+stream:   The bakery help us see and learn about animals.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   The baker wears a white or black color.
+
+you:      Who works at the bakery?
+stream:   The bakery help us make sure they help you stay healthy and have fun.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   The bakery go to see animals and have body things.
+
+you:      What does a farmer do?
+stream:   A farmer dourd in a house where you can put things around your fungion.
+you:      What do they wear?
+stream:   A farmer wears a white sound when they help people safe and comfortable places.
+
+you:      What does a farmer do?
+stream:   A farmer does a big house cake of a spicer day called a "barror or a pair.
+you:      What do they wear?
+stream:   A farmer wears a lot of sounds, like your fames with plants and some insects.
+
+you:      Is an apple good for you?   [held out]
+stream:   Spple is a good source of vitamins and minerals.
+you:      What color is it?
+stream:   An apple is a white or brown.
+
+you:      Is an apple good for you?   [held out]
+stream:   Apple grows in a farm, usually a material called Canablea.
+you:      What color is it?
+stream:   An apple is a big, round fruit.
+
+you:      What is a hammer for?
+stream:   A hammer is a place where you can play with their hair.
+you:      Who uses it?
+stream:   A hammer is used by people who like to stay or the ground of the world.
+
+you:      What is a hammer for?
+stream:   A hammer is a piece of clothing that comes from a type of clothes that help us special ongertsion.
+you:      Who uses it?
+stream:   A hammer is used by people who like to style on the rider or other things that are not the sun.
+
+you:      Tell me about penguins.   [held out]
+stream:   A penguine is a type of food that people use to shape things like dogs, stool, and stories.
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   A penguile eats plants like special scissors, sand, and sometimes fruits.
+
+you:      Tell me about penguins.   [held out]
+stream:   A penguine is a big, black bird with a long time of paper or a special place where you can sut and live in the water.
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   A penguisuine eats insects and brown.
+
+you:      Tell me about parrots.   [held out]
+stream:   Iats are a type of sound that helps us to be fast on the water.
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   A parrot is a big cat.
+
+you:      Tell me about parrots.   [held out]
+stream:   Aarrots are small animals that live in the worms.
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   A parrot is a big, round brawn and white bird.
+
+you:      Tell me about guitars.   [held out]
+stream:   Puitars are like big, strong animals that live in the ocean. They are sweet and they are and they are a type of fruit.
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   A guitars is a small tool that helps you the animals that live in the ocean.
+
+you:      Tell me about guitars.   [held out]
+stream:   Aurars are a type of fruit that grows on trees and simess.
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   A guitars is a big, round prate called a big, strong bird.
+
+you:      What does a librarian wear?   [held out]
+stream:   A librarow is a big, round fruit that can be usually really white or warm.
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   A librarion is usually a toy that is brown or gray.
+
+you:      What does a librarian wear?   [held out]
+stream:   A libraro wears wears and white sounds.
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   A librarian is white.
+
+PART 2 measures: {"session_real_words_pct": 92.61, "session_finished_pct": 100.0, "session_answers": 24}

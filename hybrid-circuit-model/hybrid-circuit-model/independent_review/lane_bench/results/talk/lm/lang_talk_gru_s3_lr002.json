@@ -1,0 +1,43 @@
+{
+  "name": "talk_gru_s3_lr002",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.4795551025867462,
+      "held_out_bits": 16.508534328911892,
+      "seconds": 310.5879457000119
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.3493156003952027,
+      "held_out_bits": 1.4823904601476525,
+      "seconds": 611.9829561000224
+    }
+  ],
+  "held_out_bits": 1.4823904601476525,
+  "updates": 2884,
+  "planned_updates": 2884,
+  "seconds": 611.9836456000048,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 3,
+    "vocab": 64
+  },
+  "sample": "Once upon a time the cistlem's twirs was just comfled and he felt hurtly. He was hervelugh and more put when he had an idea. He went to the cat but every dinner thanked him that chaires we have fun.\n<|endoftext|>\n\nOnce upon a time, there was a big ball to the door. The bird was very happy that it was so happy.\nMitt"
+}

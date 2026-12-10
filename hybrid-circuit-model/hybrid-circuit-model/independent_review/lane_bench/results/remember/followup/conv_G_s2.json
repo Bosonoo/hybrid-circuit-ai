@@ -1,0 +1,302 @@
+{
+ "name": "followup_G_s2",
+ "arm": "G",
+ "seed": 2,
+ "data": "converse",
+ "temperature": 0.5,
+ "sets": {
+  "new pairing": {
+   "n": 234,
+   "names_subject_pct": 0.85,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 1.71,
+   "first_answer_names_subject_pct": 66.24,
+   "real_words_pct": 91.83,
+   "finished_pct": 94.87,
+   "examples": [
+    {
+     "first": "Where does an ant live?",
+     "said_first": "An ant lives in a field.",
+     "follow": "Is it a good pet?",
+     "said": "The act office is a big in a pail or a cat part.",
+     "full_question": "Is an ant a good pet?"
+    },
+    {
+     "first": "Where does a bat live?",
+     "said_first": "A bat lives in the ocean.",
+     "follow": "How big is it?",
+     "said": "The orengulan is a big flavor.",
+     "full_question": "How big is a bat?"
+    },
+    {
+     "first": "How many legs does a bear have?",
+     "said_first": "A beer has four legs.",
+     "follow": "Can it swim?",
+     "said": "A bab or sweet and helpes.",
+     "full_question": "Can a bear swim?"
+    },
+    {
+     "first": "Tell me about beavers.",
+     "said_first": "Beevers are people who help people with their for surface of their hands and strong and their heads and animals and stories. They are betule for a hat and animals and have a big big sound long or a t",
+     "follow": "How many legs does it have?",
+     "said": "They are long things to sounds and sounds where you can ere the roos of water. They make sure in the woodles and animals and strong. It has a long things like cooking ball and make a big boding and a",
+     "full_question": "How many legs does a beaver have?"
+    },
+    {
+     "first": "Where does a bee live?",
+     "said_first": "A bee lives in a forest or a big cool on a special can be place to can fied to explore the world.",
+     "follow": "What sound does it make?",
+     "said": "A starfull is a soft water or black for.",
+     "full_question": "What sound does a bee make?"
+    },
+    {
+     "first": "What does a butterfly eat?",
+     "said_first": "A butterfly eats leaves and small animals.",
+     "follow": "What color is it?",
+     "said": "A butterfly is a small big box from flowers.",
+     "full_question": "What color is a butterfly?"
+    },
+    {
+     "first": "Is a camel a good pet?",
+     "said_first": "Yes, a camel is a good pet. It's a small animal that can be a good pet.",
+     "follow": "What sound does it make?",
+     "said": "They are sweet and can be not seally cold.",
+     "full_question": "What sound does a camel make?"
+    },
+    {
+     "first": "What does a cat eat?",
+     "said_first": "A cat eats geatsels, like a big, gray that lives in the woods.",
+     "follow": "Where does it live?",
+     "said": "A eatter is a toffelete to cars.",
+     "full_question": "Where does a cat live?"
+    },
+    {
+     "first": "How many legs does a cheetah have?",
+     "said_first": "A cheetah has four legs.",
+     "follow": "What color is it?",
+     "said": "The earthquakes are good source.",
+     "full_question": "What color is a cheetah?"
+    },
+    {
+     "first": "Can a chicken swim?",
+     "said_first": "Yes, a chicken can swim.",
+     "follow": "How many legs does it have?",
+     "said": "Can loves to store them to pant out it to a free strong and condals.",
+     "full_question": "How many legs does a chicken have?"
+    },
+    {
+     "first": "Tell me about cows.",
+     "said_first": "Cows are tools like big, strong birds that live in the wild. It's a peas of whote sound that are usually made of metal to eat to sofe and polide or cars. They are sweet and colorful body.",
+     "follow": "What sound does it make?",
+     "said": "To you learn about the size of a special light.",
+     "full_question": "What sound does a cow make?"
+    },
+    {
+     "first": "What does a crab eat?",
+     "said_first": "A crab eats seatels and striphers.",
+     "follow": "What color is it?",
+     "said": "An artimales are like the wild.",
+     "full_question": "What color is a crab?"
+    },
+    {
+     "first": "What does a crocodile eat?",
+     "said_first": "A crocodile eats seally animals like flowers, and insects.",
+     "follow": "Where does it live?",
+     "said": "An astronaut is forest and cookies are small animals.",
+     "full_question": "Where does a crocodile live?"
+    },
+    {
+     "first": "Is a crow a good pet?",
+     "said_first": "Yes, a croc dog at a good pet.",
+     "follow": "Where does it live?",
+     "said": "They are can be a great sounder to water to make a healthy and care.",
+     "full_question": "Where does a crow live?"
+    },
+    {
+     "first": "Can a deer swim?",
+     "said_first": "No, a deer can swim, but it needs to swim like a lot of strong and play.",
+     "follow": "How big is it?",
+     "said": "The combor is a big coon to live and make sure the with a big strong people about beet.",
+     "full_question": "How big is a deer?"
+    }
+   ]
+  },
+  "new subject": {
+   "n": 207,
+   "names_subject_pct": 0.48,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 0.48,
+   "first_answer_names_subject_pct": 0.48,
+   "real_words_pct": 92.03,
+   "finished_pct": 93.24,
+   "examples": [
+    {
+     "first": "How big is a bird?",
+     "said_first": "A bis eats big like a big bird that lives in the size of a small animal that lives in the oreans that lives in the sanding the sound.",
+     "follow": "What does it eat?",
+     "said": "The size mage tastes a boul from defiel of strong and is forest and can be used in sometime.",
+     "full_question": "What does a bird eat?"
+    },
+    {
+     "first": "How big is a bird?",
+     "said_first": "A big eats important because it can fly a long tell.",
+     "follow": "Where does it live?",
+     "said": "It's a big bod of frost and sounds and healthy us to explore.",
+     "full_question": "Where does a bird live?"
+    },
+    {
+     "first": "Can a bird swim?",
+     "said_first": "Reind eats animals.",
+     "follow": "What sound does it make?",
+     "said": "A hamster swimsiens and swimming in the ocean.",
+     "full_question": "What sound does a bird make?"
+    },
+    {
+     "first": "How many legs does a bird have?",
+     "said_first": "A rise has 10 legs.",
+     "follow": "Can it swim?",
+     "said": "To use a fele tastes like a big heally fun.",
+     "full_question": "Can a bird swim?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A ring can be a big, sty in Africa.",
+     "follow": "What color is it?",
+     "said": "An alarm clocks in a big coop to water that sains and soft food.",
+     "full_question": "What color is a bird?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bis eats plants and fruit.",
+     "follow": "How big is it?",
+     "said": "An orange in a fish and a big boat that lives in the ocean.",
+     "full_question": "How big is a bird?"
+    },
+    {
+     "first": "Is a bird a good pet?",
+     "said_first": "Yes, a big eat is great pet. They are very strong and is a fruit.",
+     "follow": "Tell me more about them.",
+     "said": "A beat lives in care to spenilla.",
+     "full_question": "Tell me about birds."
+    },
+    {
+     "first": "What sound does a bird make?",
+     "said_first": "A ring makes a loud, round.",
+     "follow": "Is it a good pet?",
+     "said": "The something comes from the skills of lift.",
+     "full_question": "Is a bird a good pet?"
+    },
+    {
+     "first": "Tell me about birds.",
+     "said_first": "A rigge is a yummy plant that helps us to a person who has a long neck and a long new. They are long and can be usually bear on a big or and weath and sick or or a chirk the colorful animals like hom",
+     "follow": "How many legs does it have?",
+     "said": "The art green or gray and colorful blink or after the fish in the wood. It's usually red or a some birds and a shirt. It's a big box with a big cook that comes from the water and plants and a special",
+     "full_question": "How many legs does a bird have?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A piloo  worke in a poud, which is a fire that can grow and cool food in the world.",
+     "follow": "What does it eat?",
+     "said": "At the tree house or birds.",
+     "full_question": "What does a hippo eat?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "Yes, a himping is a good pet come food and can be healthy for eady bodies, it can be made of space and can be very pictures and have a letture of a tool that can be eary to watch.",
+     "follow": "Where does it live?",
+     "said": "You can at the boalstar by good pet.",
+     "full_question": "Where does a hippo live?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "A himpars is a good pet, but it's not a good pet.",
+     "follow": "What sound does it make?",
+     "said": "A pundle is a special cook for put in a house watch and can live to keep whine and healthy for many things and can be a long teathers.",
+     "full_question": "What sound does a hippo make?"
+    },
+    {
+     "first": "What sound does a hippo make?",
+     "said_first": "A himptre makes a loud, round sound.",
+     "follow": "Can it swim?",
+     "said": "A hows has light.",
+     "full_question": "Can a hippo swim?"
+    },
+    {
+     "first": "What does a hippo eat?",
+     "said_first": "A pilot uses a lot of tools like a big pince of play things like big spaces, and bears and small animals.",
+     "follow": "What color is it?",
+     "said": "An ant lives in the drawner to play and around your backs.",
+     "full_question": "What color is a hippo?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A himping is a shop on the ofent where they help people can for a special different sounds and have a big houses.",
+     "follow": "How big is it?",
+     "said": "A newtle is a big toy body of backy to a pees.",
+     "full_question": "How big is a hippo?"
+    }
+   ]
+  }
+ },
+ "session": {
+  "takes": 16,
+  "turns": 12,
+  "subject_lines": 9,
+  "names_subject_in_session_pct": 0.0,
+  "names_subject_from_rest_pct": 50.0,
+  "loops_pct": 24.48,
+  "loops_from_rest_pct": 5.56,
+  "real_words_pct": 91.12,
+  "finished_pct": 96.35,
+  "examples": [
+   {
+    "q": "Hello!",
+    "said": "Hello, little one! How can I help you today?"
+   },
+   {
+    "q": "What does a cat eat?",
+    "said": "You can make a lot of tools like a big toy the soudder."
+   },
+   {
+    "q": "What color is a parrot?",
+    "said": "The house is a big book note."
+   },
+   {
+    "q": "Where does a tiger live?",
+    "said": "The earth is white on the soze, big eaten and then you want to stay. It's a big water to make a hand in the box the world and hand the wind the sky and hand to to a whice hat."
+   },
+   {
+    "q": "What does a librarian do?",
+    "said": "You can hear the size of your ban be and the big brackles and water from the beakens and the size of banker."
+   },
+   {
+    "q": "Can a duck swim?",
+    "said": "You can be a big to eat it need a bowl of a body and the body."
+   },
+   {
+    "q": "What is a guitar for?",
+    "said": "The earter is a big body and earth a special with color."
+   },
+   {
+    "q": "Tell me about elephants.",
+    "said": "You can be a sweet ball and the beat with many meat in a big with water."
+   },
+   {
+    "q": "What sound does a cow make?",
+    "said": "The earte birds are a big moter and with the bank in a fin the animals."
+   },
+   {
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "said": "You can also a soft byen bat be and weten for a long terth and help them and how to make a bit of and then you want to get a dogrop of it with a bit or a cond in tall and home."
+   },
+   {
+    "q": "Thank you!",
+    "said": "The earth is a big body and go do lots of water and work on the drink."
+   },
+   {
+    "q": "Good night!",
+    "said": "You can als the bigged by the animal in a banger and dester and a worm, coon in a big place to keep and make the earter and do to a walm."
+   }
+  ]
+ }
+}

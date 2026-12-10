@@ -1,0 +1,43 @@
+{
+  "name": "talk_gru_s3_lr005",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.7564410859346389,
+      "held_out_bits": 1.8630115793597313,
+      "seconds": 310.5204611000081
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.6648547750711442,
+      "held_out_bits": 1.8958120051250662,
+      "seconds": 611.9629276999913
+    }
+  ],
+  "held_out_bits": 1.8958120051250662,
+  "updates": 2884,
+  "planned_updates": 2884,
+  "seconds": 611.9637334000145,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.005,
+    "seed": 3,
+    "vocab": 64
+  },
+  "sample": "Once upon a time, the mant did no did you saw.\nThe little girl pap it look the try.\n<|endoftext|>\n\nLily was her has never. She tell of mange of put, \"I the next day on his stary dift.\"\nBut, \"What time to have be with him?\"\n\"What when her say!\" \nLily was soment and they coloured to diff he flole.\n<|endoftext|>\n\nMurk"
+}

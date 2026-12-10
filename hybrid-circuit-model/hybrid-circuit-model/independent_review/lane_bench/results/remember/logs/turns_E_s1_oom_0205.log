@@ -1,0 +1,18 @@
+02:00:53 all E seed 1
+the checkpoint was made with other settings: starting again
+starting from the trained network conv_E_s1 (its held-out 1.2566 bits/char)
+E s1: 2,102,278 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 262 planned; lr 0.005
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 1432, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 1417, in main
+    rc = train(o.arm, o.seed, dev, o.batch, o.passes, o.max_updates)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 587, in train
+    b = net.seq_loss(x[i:i + CHUNK, :Tc], y[i:i + CHUNK, :Tc], mc[:, :Tc], S, talk.CHAR_S / S)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 329, in seq_loss
+    st = self.char(st, x[:, t], S, dt, P, ckpt)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 308, in char
+    vals=torch.where(w[:, None, None], vals, st["vals"]),
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 782.62 MiB is free. Process 20984 has 17179869184.00 GiB memory in use. Process 26328 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 4.50 GiB allowed; Of the allocated memory 3.87 GiB is allocated by PyTorch, and 627.46 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

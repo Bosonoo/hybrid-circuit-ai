@@ -1,0 +1,306 @@
+{
+ "name": "speak_circuit_s1_skip_top",
+ "seed": 1,
+ "layout": "skip_top",
+ "beats": 1500,
+ "temperature": 0.5,
+ "score": {
+  "keys_registered": 7809,
+  "keys_as_chosen_pct": 100.0,
+  "keys_per_second": 8.134,
+  "keys_per_second_lowest_row": 8.067,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 87.5,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a sheep is a big, strong better water and a small about the sun in the wood, strong homes and see when you can help us even body. They go out of things and can be a vegetable hold it others from the ground.",
+   "chosen_answer": "Yes, a sheep is a big, strong better water and a small about the sun in the wood, strong homes and see when you can help us even body. They go out of things and can be a vegetable hold it others from the ground.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "A potato is a good pet.",
+   "chosen_answer": "A potato is a good pet.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a crown is a big, brown and have a special tools that comes from the ground and they are animals and a way to clean the dirrca.",
+   "chosen_answer": "Yes, a crown is a big, brown and have a special tools that comes from the ground and they are animals and a way to clean the dirrca.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "A map is a great because it is a big small animals and turny things to make it to the bananas, and they can hear the wood and have a big strong or a special body and favorite and can be eaten fruit or a colorful toys to a big, really nutrient, a",
+   "chosen_answer": "A map is a great because it is a big small animals and turny things to make it to the bananas, and they can hear the wood and have a big strong or a special body and favorite and can be eaten fruit or a colorful toys to a big, really nutrient, a",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "A coconut is a great for the sun in a dog.",
+   "chosen_answer": "A coconut is a great for the sun in a dog.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "A crow is a big on a lot of tools that makes the ground that grow in the parts on the ground and read for animals, and it's when you lots of strong and have a lot of water and can be many pretty food like a big and strong different things to pl",
+   "chosen_answer": "A crow is a big on a lot of tools that makes the ground that grow in the parts on the ground and read for animals, and it's when you lots of strong and have a lot of water and can be many pretty food like a big and strong different things to pl",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "A bus is a fruit or a big body.",
+   "chosen_answer": "A bus is a fruit or a big body.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "A moose can be cooking and can make sure they can be a great start we have to be friendly and can be people who make sure they are long and can be a good pet.",
+   "chosen_answer": "A moose can be cooking and can make sure they can be a great start we have to be friendly and can be people who make sure they are long and can be a good pet.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "A carrot is a rocket and learn not also others.",
+   "chosen_answer": "A carrot is a rocket and learn not also others.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "A pea is a cows of water and the bus that live in the ocean, or even brown and stop.",
+   "chosen_answer": "A pea is a cows of water and the bus that live in the ocean, or even brown and stop.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "A carpenter is heavy.",
+   "chosen_answer": "A carpenter is heavy.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "A ball is a great pet and play with food. They live in the sky.",
+   "chosen_answer": "A ball is a great pet and play with food. They live in the sky.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "A hamster wears a rocket and strong and have a fruit, and it's a big body and finer to put the one. They have space where they swim.",
+   "chosen_answer": "A hamster wears a rocket and strong and have a fruit, and it's a big body and finer to put the one. They have space where they swim.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "A ball is made from flowers.",
+   "chosen_answer": "A ball is made from flowers.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "A cow is a farm.",
+   "chosen_answer": "A cow is a farm.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A peacock is a warm and a water that we can make care of packages that helps us a soft, and make the water when they have a big body that eat food that helps us make fast and have a green things and are all sometimes the strong and are importan",
+   "chosen_answer": "A peacock is a warm and a water that we can make care of packages that helps us a soft, and make the water when they have a big body that eat food that helps us make fast and have a green things and are all sometimes the strong and are importan",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "A pea is a small animal and strawberries, and the ladder.",
+   "chosen_answer": "A pea is a small animal and strawberries, and the ladder.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "A bus is a great tail that helps us and a toy to play and have a special place where they can be a healthy and the ground and sometimes to eat to make it run and building and they can be a type of people who otter animals that you can swim.",
+   "chosen_answer": "A bus is a great tail that helps us and a toy to play and have a special place where they can be a healthy and the ground and sometimes to eat to make it run and building and they can be a type of people who otter animals that you can swim.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "I keep a tool formeret a special piece of a picture, and have a book and favorite color.",
+   "chosen_answer": "I keep a tool formeret a special piece of a picture, and have a book and favorite color.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "People go to the juicy and a type of things that you can make care of a big and the sky. It's a great food to show to sleep with a long treat for the sun in the size of the sun insects.",
+   "chosen_answer": "People go to the juicy and a type of things that you can make care of a big and the sky. It's a great food to show to sleep with a long treat for the sun in the size of the sun insects.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "A chef makes a strawberry, which is a big bird things when the sun in the materials and can be swimming and eat bread or plants and look helper to make a hot.",
+   "chosen_answer": "A chef makes a strawberry, which is a big bird things when the sun in the materials and can be swimming and eat bread or plants and look helper to make a hot.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a radish is a great pet because it need to eat animals that live in the sun in the seanuts.",
+   "chosen_answer": "Yes, a radish is a great pet because it need to eat animals that live in the sun in the seanuts.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "A panda lives in the ocean. They are like friends and the sky and play with a long tail that live in the ground.",
+   "chosen_answer": "A panda lives in the ocean. They are like friends and the sky and play with a long tail that live in the ground.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A swan you see leaves of a special trees.",
+   "chosen_answer": "A swan you see leaves of a special trees.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "Hellow is a car that can be found in the ground. They are sweet and learn a friend and animals that live in the kitchen and cheese to make the size of many drinks and you work and eat a strawberry and protect them in the sky and can be eaten fro",
+   "chosen_answer": "Hellow is a car that can be found in the ground. They are sweet and learn a friend and animals that live in the kitchen and cheese to make the size of many drinks and you work and eat a strawberry and protect them in the sky and can be eaten fro",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "Yes, a leopard are a good pet.",
+   "chosen_answer": "Yes, a leopard are a good pet.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "A bee has four legs.",
+   "chosen_answer": "A bee has four legs.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "Snow is important because it can swim in the sun in the water and colorful trains.",
+   "chosen_answer": "Snow is important because it can swim in the sun in the water and colorful trains.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "We need the wind in the water and flowers.",
+   "chosen_answer": "We need the wind in the water and flowers.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "Cake is a good pet. They are made of playing sound.",
+   "chosen_answer": "Cake is a good pet. They are made of playing sound.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "I'm here at the sky in the slown into special color.",
+   "chosen_answer": "I'm here at the sky in the slown into special color.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "You can can be a good pet, and water and colors, and silberries.",
+   "chosen_answer": "You can can be a good pet, and water and colors, and silberries.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  }
+ ]
+}

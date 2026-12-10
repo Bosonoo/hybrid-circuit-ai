@@ -1,0 +1,7 @@
+fix_test_H_s1 | remember.py test --arm H --seed 1 --data converse --device cpu
+fix_test_G_s1 | remember.py test --arm G --seed 1 --data converse --device cpu
+fix_speak_H_s1 | remember.py speak --arm H --seed 1 --data converse --device cpu
+fix_speak_G_s1 | remember.py speak --arm G --seed 1 --data converse --device cpu
+fix_conv_H_s1 | remember.py converse --arm H --seed 1 --data converse --device cpu
+fix_conv_G_s1 | remember.py converse --arm G --seed 1 --data converse --device cpu
+END

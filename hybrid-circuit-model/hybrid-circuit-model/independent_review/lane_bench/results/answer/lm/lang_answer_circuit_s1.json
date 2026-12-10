@@ -1,0 +1,115 @@
+{
+  "name": "answer_circuit_s1",
+  "kind": "circuit",
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "nodes": 1024,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 1,
+    "vocab": 64
+  },
+  "nodes": 1024,
+  "links": 1968064,
+  "trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 2.4607680892944335,
+      "held_out_bits": 2.294029198194805,
+      "seconds": 435.7796178999997
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 1.8182694256305694,
+      "held_out_bits": 1.7491538085435565,
+      "seconds": 774.2613943000033
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.582884726524353,
+      "held_out_bits": 1.5528761085711027,
+      "seconds": 1093.2776008000073
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.451113394498825,
+      "held_out_bits": 1.454409354611447,
+      "seconds": 1402.819916700013
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.3769335925579071,
+      "held_out_bits": 1.3920996847905611,
+      "seconds": 1727.7061514000234
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.3245973563194275,
+      "held_out_bits": 1.3539868812812001,
+      "seconds": 2068.3009832000243
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.303162578344345,
+      "held_out_bits": 1.33256091883308,
+      "seconds": 2392.6605123000336
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.2823269355297089,
+      "held_out_bits": 1.316178654369555,
+      "seconds": 2746.865776700026
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.2728502941131592,
+      "held_out_bits": 1.309145080415826,
+      "seconds": 3094.3428169000254
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.2668189918994903,
+      "held_out_bits": 1.3027956548490023,
+      "seconds": 3445.027952500037
+    }
+  ],
+  "held_out_bits": 1.3027956548490023,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 3445.027952500037,
+  "finished": true,
+  "chars_per_second": 6873.674271007166,
+  "peak_GB": 1.4903855323791504,
+  "gpu_free_GB_at_start": 6.9609375,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "held_out_by_steps_per_char": {
+    "2": 1.3601452802356921,
+    "4": 1.3027956548490023,
+    "8": 1.4553513715141697
+  },
+  "held_out_bits_half_step": 1.4553513715141697,
+  "sample": "Once upon a time by tools and soft like buhty and shape, like a soft people work.\n\nQ: What can you make a fire through away dong at any birds and can fee to keep you.\n\nQ: Tell me about the busts and juicy and a lot!\n\nQ: Is a pillow make?\nA: A fish are many legs that become are animals to help them and make the brok"
+}

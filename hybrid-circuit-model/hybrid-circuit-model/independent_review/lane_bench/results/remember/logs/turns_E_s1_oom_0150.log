@@ -1,0 +1,44 @@
+01:43:38 all E seed 1
+the checkpoint was made with other settings: starting again
+starting from the trained network conv_E_s1 (its held-out 1.2566 bits/char)
+E s1: 2,102,278 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 262 planned; lr 0.005
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 1432, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 1417, in main
+    rc = train(o.arm, o.seed, dev, o.batch, o.passes, o.max_updates)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 587, in train
+    b = net.seq_loss(x[i:i + CHUNK, :Tc], y[i:i + CHUNK, :Tc], mc[:, :Tc], S, talk.CHAR_S / S)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 329, in seq_loss
+    st = self.char(st, x[:, t], S, dt, P, ckpt)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 297, in char
+    v = checkpoint(lambda a, b: self._run(a, b, S, dt, P), v, I, use_reentrant=False)
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\_dynamo\eval_frame.py", line 1548, in _fn
+    return fn(*args, **kwargs)
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\checkpoint.py", line 606, in checkpoint
+    return _checkpoint_impl(
+        function,
+    ...<8 lines>...
+        respect_saved_tensors_hooks=respect_saved_tensors_hooks,
+    )
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\checkpoint.py", line 681, in _checkpoint_impl
+    gen.throw(e)
+    ~~~~~~~~~^^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\checkpoint.py", line 1988, in _checkpoint_without_reentrant_generator_impl
+    yield
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\checkpoint.py", line 678, in _checkpoint_impl
+    ret = function(*args, **kwargs)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 297, in <lambda>
+    v = checkpoint(lambda a, b: self._run(a, b, S, dt, P), v, I, use_reentrant=False)
+                                ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 273, in _run
+    v = self.lm.gc.step(v, I, dt, P)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\model\gpu_circuit.py", line 256, in step
+    v1 = self.one_pass(P, v, v, I, k)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\model\gpu_circuit.py", line 243, in one_pass
+    G = s @ P.W.T + P.g0                                   # (B, 2n): the one big operation
+        ~~~~~~~~~~^~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 3.92 GiB is free. Process 20984 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Process 11904 has 17179869184.00 GiB memory in use. Process 26328 has 17179869184.00 GiB memory in use. 3.00 GiB allowed; Of the allocated memory 2.96 GiB is allocated by PyTorch, and 35.99 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -1,0 +1,169 @@
+Conversation with A (seed 1, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+circuit: Hello mags are a computer to mustace or a small in the wood.
+circuit: I'm sweet and carry and water or a people who like the ice water and the take to we has sound that grow in the size of the make when you can be a comb inned a gardens.
+
+you:      How are you?
+circuit: I like a special to be a store and small colors.
+circuit: The sun is a big because to small that live color.
+
+you:      What is your name?
+circuit: You can use a ball animals and can be a big sounds that can be a place that help us to help the high tangyple sound.
+circuit: Yes, a cat heavy.
+
+you:      What does a cat eat?
+circuit: A book is a small to store.
+circuit: A pencion is a big insion in the sun the ocean.
+
+you:      Where does a tiger live?
+circuit: A bell is a hole that people who like the so the book of people or dirt of the gardens.
+circuit: A shirp is a cranberry color.
+
+you:      What sound does a cow make?   [held out]
+circuit: A crow is a mouse or bear to have from the size of a tool that have a good pet food by sound.
+circuit: A beetle is a vegetable.
+
+you:      Can a duck swim?
+circuit: A stamp is a big animals that can see my fruit or color.
+circuit: Yes, I do! I like a harp or a special they are our people who work and metal that helps that can be a hard or a great pet.
+
+you:      What color is a banana?   [held out]
+circuit: A toad is a hammer to put they are gray in a lot of color.
+circuit: A cranberry is made of water.
+
+you:      Is an apple good for you?   [held out]
+circuit: Yes, I do! I keep a dragon.
+circuit: Yes, a baboon is a beautiful the small, and have a big, red or clothes in the people who can be a big our place or form that are big the sound of metal, house.
+
+you:      What is a hammer for?
+circuit: A carfish is a big the something that you chup to long and good for you can be a big, sun in a stay.
+circuit: A planet is a fruit or the mirror that you stores.
+
+you:      What does a doctor do?   [held out]
+circuit: A cricket is a big, like a fruit that live in the creamy grass and the garden.
+circuit: A flamingon is a big, like straw.
+
+you:      Who works at the bakery?
+circuit: You can become a pudding that is a big on it and strong salad and can be even and the words that are trees that can be like a magon to shelliper where with a fire that lives in a people who water to
+circuit: You can swim.
+
+you:      Why is the sun important?
+circuit: Yes, a puppy is a good pet.
+circuit: Yes, a jelly is made from the sound their made from the wind and see and make the ocean.
+
+you:      Tell me about elephants.
+circuit: Hail is a strong hard and beautiful that can be a flat the size of metal that you can be so the size of a gase in the bank that have a lot of a big size of place where the ocean a place where the sma
+circuit: Canay is made of a big to care.
+
+you:      What color is a zebra?
+circuit: A beetle can swim, small that can be heavy.
+circuit: A piger is a big and can store.
+
+you:      What does a farmer do?
+circuit: A sleeper is a delicious or play that people and create body that you can be a viosping and salad with your legs on it is white.
+circuit: A bacoder is hot.
+
+you:      Where do you keep a toothbrush?
+circuit: A goose is a big and animals.
+circuit: Yes, a train is a big, white.
+
+you:      What is cheese made from?
+circuit: I keep a princon which is a melicious that live in a person white color.
+circuit: Yes, a hard is a computer to be are plants and have big, like a big, like a loud it can be a book and a garden.
+
+you:      Good night!
+circuit: I'm here on you can help you can anto to carry, and strong sound.
+circuit: I'm many building and can be enjoy and play and food that people grow on the sugar to see it color.
+
+you:      Thank you!
+circuit: The use a puppy make but it many to help you come from time fruit or a big they are friend.
+circuit: People go to the people who wears and the salade of the tool and can be a blue.
+
+you:      What does a penguin eat?   [held out]
+circuit: A cat the can be small and stay.
+circuit: A plane is a big, and the cook and other phone color.
+
+you:      What color is a parrot?   [held out]
+circuit: A chick is a bright body because it's like a big and strong the small and is not heavy.
+circuit: A comble is a sound.
+
+you:      What is a guitar for?   [held out]
+circuit: A belofeer wears a stay for a good pet.
+circuit: A wallet is a small and play color.
+
+you:      Tell me about the airport.   [held out]
+circuit: Limes are a watering with a big, which is a vegetable.
+circuit: Yes, a gate is a toy they eat to hat and care of a medic and small to shop to take a place to play and many back.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A crow is blue.
+circuit: A cantle is a fruit or food to help you like a big way, and a pastic that people who have a small that you can swim.
+
+you:      What does a librarian do?   [held out]
+circuit: A ring is a loud they are a garden.
+circuit: A harp is a big water and people who wear that help you can see the good pet pet.
+
+you:      I drew a picture today!   [held out]
+circuit: I'm here the wood.
+circuit: The sprink is a cantamin, and colors.
+
+you:      Do you like rain?   [held out]
+circuit: Maygon is a bels to have a person who are water to see that live in the farment to make a loud the water, like like a musical in the water to to make forests.
+circuit: The lightural is a big, run inches and the water and other the welle.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+circuit: Cany lives in the cold and make the small flowers.
+you:      What does a cat eat?
+circuit: A doll makes a big, which is a type of the water to kings and can strophy in for the size of furry and faver, it can be a special with a special and small and creamy from make it can smoothies or oth
+you:      What color is a parrot?   [held out]
+circuit: Yes, a puzzle is a big balled care to see in the moles to stores, like a big, and the ocean.
+you:      Where does a tiger live?
+circuit: A calon is a big because a garden and desing a big, but it can be a sun and because it can be a cowboy safe.
+you:      What does a librarian do?   [held out]
+circuit: A bat is made of a toys friend.
+you:      Can a duck swim?
+circuit: A puppeter is a forest to store that love in the cooks of a fire that live in the salad when the water to lots of bank on the ocean.
+you:      What is a guitar for?   [held out]
+circuit: A plant is heavy.
+you:      Tell me about elephants.
+circuit: To use a big because for the smoother and their people or the ocean and make closests and the sound.
+you:      What sound does a cow make?   [held out]
+circuit: A plant is made of light sleep to salty with a many and a big and can be house that can be from the ground of the tide of metal and a lear beauts, like a big, colorful things like things and a cantat
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A swing is a people who like a big, but it is hot or small and care of color.
+you:      Thank you!
+circuit: I have a lot of a pepcilo water and can be a spink and the sound.
+you:      Good night!
+circuit: The sanday is a big beautiful like a place where your light and somethquakes in a big and be little to with little to help you can be a type of peaches.
+
+you:      Hello!
+circuit: Sparraw is a big a tree when water.
+you:      What does a cat eat?
+circuit: A sparrow is used by ground that can be a fruit or a special that has a lot of a hazeling with a fruit or a hard that is a big, like a person.
+you:      What color is a parrot?   [held out]
+circuit: A cat heavy in the shop.
+you:      Where does a tiger live?
+circuit: A brush is a color.
+you:      What does a librarian do?   [held out]
+circuit: A cap is a big beautie.
+you:      Can a duck swim?
+circuit: A sock is a big bather that is a smoother that can be a magon and eat and can be a room to see of flowers that live in the sound and the wild, like a place that people play with a white or much and c
+you:      What is a guitar for?   [held out]
+circuit: A combutic is a big, like a big and play that have a storment or proce.
+you:      Tell me about elephants.
+circuit: Can a good pet.
+you:      What sound does a cow make?   [held out]
+circuit: A tallooes are like times from the sun in a puppy!
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A woodpece is a big box.
+you:      Thank you!
+circuit: Hills are a big holder and a special that helps the ground and weight beautiful and materila that conton and sweet and the sure and a space and have a big to have a lot to long that you water that ca
+you:      Good night!
+circuit: The sandill is a good pet.
+

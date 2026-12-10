@@ -1,0 +1,31 @@
+hold_L16_noise0_s1 | hold_points.py hold --load 16 --seed 1 --updates 4000 --threads 1
+hold_L16_noise0_s2 | hold_points.py hold --load 16 --seed 2 --updates 4000 --threads 1
+hold_L16_noise0_s3 | hold_points.py hold --load 16 --seed 3 --updates 4000 --threads 1
+plain_L16_noise0_s1 | hold_points.py plain --load 16 --seed 1 --updates 4000 --threads 1
+plain_L16_noise0_s2 | hold_points.py plain --load 16 --seed 2 --updates 4000 --threads 1
+plain_L16_noise0_s3 | hold_points.py plain --load 16 --seed 3 --updates 4000 --threads 1
+hold_L8_noise0_s1 | hold_points.py hold --load 8 --seed 1 --updates 4000 --threads 1
+hold_L8_noise0_s2 | hold_points.py hold --load 8 --seed 2 --updates 4000 --threads 1
+hold_L8_noise0_s3 | hold_points.py hold --load 8 --seed 3 --updates 4000 --threads 1
+plain_L8_noise0_s1 | hold_points.py plain --load 8 --seed 1 --updates 4000 --threads 1
+plain_L8_noise0_s2 | hold_points.py plain --load 8 --seed 2 --updates 4000 --threads 1
+plain_L8_noise0_s3 | hold_points.py plain --load 8 --seed 3 --updates 4000 --threads 1
+hold_L4_noise0_s1 | hold_points.py hold --load 4 --seed 1 --updates 4000 --threads 1
+hold_L4_noise0_s2 | hold_points.py hold --load 4 --seed 2 --updates 4000 --threads 1
+hold_L4_noise0_s3 | hold_points.py hold --load 4 --seed 3 --updates 4000 --threads 1
+plain_L4_noise0_s1 | hold_points.py plain --load 4 --seed 1 --updates 4000 --threads 1
+plain_L4_noise0_s2 | hold_points.py plain --load 4 --seed 2 --updates 4000 --threads 1
+plain_L4_noise0_s3 | hold_points.py plain --load 4 --seed 3 --updates 4000 --threads 1
+hold_L16_noise0.01_s1 | hold_points.py hold --load 16 --noise 0.01 --seed 1 --updates 4000 --threads 1
+hold_L16_noise0.01_s2 | hold_points.py hold --load 16 --noise 0.01 --seed 2 --updates 4000 --threads 1
+hold_L16_noise0.01_s3 | hold_points.py hold --load 16 --noise 0.01 --seed 3 --updates 4000 --threads 1
+hold_L8_noise0.01_s1 | hold_points.py hold --load 8 --noise 0.01 --seed 1 --updates 4000 --threads 1
+hold_L8_noise0.01_s2 | hold_points.py hold --load 8 --noise 0.01 --seed 2 --updates 4000 --threads 1
+hold_L8_noise0.01_s3 | hold_points.py hold --load 8 --noise 0.01 --seed 3 --updates 4000 --threads 1
+hold_L4_noise0.01_s1 | hold_points.py hold --load 4 --noise 0.01 --seed 1 --updates 4000 --threads 1
+hold_L4_noise0.01_s2 | hold_points.py hold --load 4 --noise 0.01 --seed 2 --updates 4000 --threads 1
+hold_L4_noise0.01_s3 | hold_points.py hold --load 4 --noise 0.01 --seed 3 --updates 4000 --threads 1
+hold_L24_noise0_s1 | hold_points.py hold --load 24 --seed 1 --updates 4000 --threads 1
+hold_L24_noise0_s2 | hold_points.py hold --load 24 --seed 2 --updates 4000 --threads 1
+hold_L24_noise0_s3 | hold_points.py hold --load 24 --seed 3 --updates 4000 --threads 1
+END

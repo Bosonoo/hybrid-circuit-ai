@@ -1,0 +1,157 @@
+Stream network H (seed 99), temperature 0.5. One continuous stream of 20 ms ticks: no 'Q:' or 'A:', the person's message just stops; the network decides when to talk (the time after the person's last character is shown), and when it has finished (it goes quiet). The person speaks again after 1 s of its quiet. [held out] = a test question.
+
+PART 2: one unbroken conversation, two takes side by side.
+
+you:      Hello!
+stream:      (never answered)
+you:      What does a cat eat?
+stream:      (never answered)
+you:      What color is a parrot?   [held out]
+stream:      (never answered)
+you:      Where does a tiger live?
+stream:      (never answered)
+you:      What does a librarian do?   [held out]
+stream:      (never answered)
+you:      Can a duck swim?
+stream:      (never answered)
+you:      What is a guitar for?   [held out]
+stream:      (never answered)
+you:      Tell me about elephants.
+stream:      (never answered)
+you:      What sound does a cow make?   [held out]
+stream:      (never answered)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:      (never answered)
+you:      Thank you!
+stream:      (never answered)
+you:      Good night!
+stream:      (never answered)
+
+you:      Hello!
+stream:      (never answered)
+you:      What does a cat eat?
+stream:      (never answered)
+you:      What color is a parrot?   [held out]
+stream:      (never answered)
+you:      Where does a tiger live?
+stream:      (never answered)
+you:      What does a librarian do?   [held out]
+stream:      (never answered)
+you:      Can a duck swim?
+stream:      (never answered)
+you:      What is a guitar for?   [held out]
+stream:      (never answered)
+you:      Tell me about elephants.
+stream:      (never answered)
+you:      What sound does a cow make?   [held out]
+stream:      (never answered)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:      (never answered)
+you:      Thank you!
+stream:      (never answered)
+you:      Good night!
+stream:      (never answered)
+
+PART 3: follow-ups ("it" or "they" for the subject of the line before).
+
+you:      What does a cat eat?
+stream:   
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   
+
+you:      What does a cat eat?
+stream:   
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   
+
+you:      Tell me about elephants.
+stream:   
+you:      What color is it?
+stream:   
+
+you:      Tell me about elephants.
+stream:   
+you:      What color is it?
+stream:   
+
+you:      Who works at the bakery?
+stream:   
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   
+
+you:      Who works at the bakery?
+stream:   
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   
+
+you:      What does a farmer do?
+stream:   
+you:      What do they wear?
+stream:   
+
+you:      What does a farmer do?
+stream:   
+you:      What do they wear?
+stream:   
+
+you:      Is an apple good for you?   [held out]
+stream:   
+you:      What color is it?
+stream:   
+
+you:      Is an apple good for you?   [held out]
+stream:   
+you:      What color is it?
+stream:   
+
+you:      What is a hammer for?
+stream:   
+you:      Who uses it?
+stream:   
+
+you:      What is a hammer for?
+stream:   
+you:      Who uses it?
+stream:   
+
+you:      Tell me about penguins.   [held out]
+stream:   
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   
+
+you:      Tell me about penguins.   [held out]
+stream:   
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   
+
+you:      Tell me about parrots.   [held out]
+stream:   
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   
+
+you:      Tell me about parrots.   [held out]
+stream:   
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   
+
+you:      Tell me about guitars.   [held out]
+stream:   
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   
+
+you:      Tell me about guitars.   [held out]
+stream:   
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   
+
+you:      What does a librarian wear?   [held out]
+stream:   
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   
+
+you:      What does a librarian wear?   [held out]
+stream:   
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   
+
+PART 2 measures: {"session_real_words_pct": null, "session_finished_pct": 0.0, "session_answers": 24}

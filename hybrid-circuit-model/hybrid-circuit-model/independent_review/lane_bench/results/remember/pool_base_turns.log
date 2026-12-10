@@ -1,0 +1,9 @@
+22:27:19 started base_follow_H_s1
+22:27:19 started base_follow_G_s1
+22:30:11 finished base_follow_G_s1 exit=0
+22:30:11 started base_conv_H_s1
+22:31:38 finished base_follow_H_s1 exit=0
+22:31:38 started base_conv_G_s1
+22:33:00 finished base_conv_G_s1 exit=0
+22:33:09 finished base_conv_H_s1 exit=0
+22:33:09 pool done

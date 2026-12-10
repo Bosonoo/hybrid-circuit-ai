@@ -1,0 +1,3 @@
+turns_H_s1 | remember.py all --arm H --seed 1 --data turns --gpu-mem-gb 1.8
+turns_G_s1 | remember.py all --arm G --seed 1 --data turns --gpu-mem-gb 1.8
+END

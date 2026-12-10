@@ -1,0 +1,117 @@
+{
+ "system_prompt": "You are a friendly helper talking with a young child. Answer in one short, simple sentence.",
+ "samples": 5,
+ "small_talk_samples": 10,
+ "max_new_tokens": 40,
+ "practice_questions": 4421,
+ "small_talk_lines": 120,
+ "answers": 23154,
+ "dropped": 91,
+ "record_chars_median": 98.0,
+ "record_chars_p95": 187.0,
+ "records_over_129_pct": 27.91,
+ "text_chars": 2474367,
+ "test_questions": 501,
+ "test_share": 0.02,
+ "teacher_names_subject_pct": {
+  "new pairing": 98.5,
+  "new subject": 96.5
+ },
+ "minutes": 19.4,
+ "examples": [
+  "Q: How are you?\nA: I'm doing great, thanks for asking!\n\n",
+  "Q: How big is a gerbil?\nA: Gerbils are small, furry animals that are about the size of a mouse.\n\n",
+  "Q: Is a heron a good pet?\nA: A heron is a good pet, but it needs a lot of space and water.\n\n",
+  "Q: Who works at the church?\nA: The church's pastor.\n\n",
+  "Q: What sound does a woodpecker make?\nA: A woodpecker makes a loud pecking sound.\n\n",
+  "Q: Where do you keep a motorcycle?\nA: You know, a motorcycle is usually kept in a garage or a place where it can be safely stored.\n\n",
+  "Q: Can a moose swim?\nA: Yes, a moose can swim.\n\n",
+  "Q: What sounds can you hear at the kitchen?\nA: You can hear the sound of pots clanging and the clinking of dishes.\n\n",
+  "Q: How big is a gorilla?\nA: A gorilla is about the same size as a big cat, like a lion or a tiger.\n\n",
+  "Q: Tell me about avocados.\nA: Avocados are green, round fruits that grow on a vine. They're tasty and nutritious, packed with vitamins and healthy fats.\n\n",
+  "Q: Is a wagon heavy?\nA: A wagon is heavy if it is big and strong.\n\n",
+  "Q: How do you use an oven?\nA: You heat the oven by turning the dial, then turning the handle, and finally, placing the oven door open.\n\n",
+  "Q: What does jelly taste like?\nA: It's like a big, creamy drink!\n\n",
+  "Q: What is a hurricane?\nA: A hurricane is a big storm that forms over the ocean in the Atlantic, Pacific, and Indian Oceans. It's strong enough to cause damage and flooding.\n\n",
+  "Q: Where do you keep a piggy bank?\nA: You keep a piggy bank in your house!\n\n"
+ ],
+ "test_examples": [
+  {
+   "q": "Is an ant a good pet?",
+   "a": "Yes, an ant is a good pet.",
+   "old": "Yes, an ant is a good pet. They are small, friendly, and can be very helpful."
+  },
+  {
+   "q": "Can a monkey swim?",
+   "a": "Yes, a monkey can swim.",
+   "old": "Yes, a monkey can swim."
+  },
+  {
+   "q": "Where do corn grow?",
+   "a": "Corn grows in fields, like a big garden.",
+   "old": "Corn grows in fields, like a big garden where lots of people work together to make it grow."
+  },
+  {
+   "q": "Is popcorn good for you?",
+   "a": "Popcorn is not bad for you, but it's high in salt and sugar.",
+   "old": "Popcorn is a type of snack that is high in fiber and low in calories. It's also a good source of antioxidants."
+  },
+  {
+   "q": "What color is a mirror?",
+   "a": "A mirror is a shiny, reflective surface that can show us our reflection.",
+   "old": "A mirror is a shiny, reflective surface that can show us what's behind it."
+  },
+  {
+   "q": "What do people do at the restaurant?",
+   "a": "People at the restaurant eat food.",
+   "old": "People at the restaurant eat food and sometimes have fun with games."
+  },
+  {
+   "q": "Where do clouds come from?",
+   "a": "Clouds come from the water vapor in the air.",
+   "old": "Clouds come from the water vapor in the air. When the sun heats the ground, the water vapor turns into water droplets and forms clouds."
+  },
+  {
+   "q": "Tell me about hippos.",
+   "a": "Hippos are big, friendly animals that live in rivers and lakes. They are called hippos because they have a big, round body and a long, flat tail.",
+   "old": "Hippos are big, friendly animals that live in rivers and lakes. They are called hippos because they have a big, round body and a long, flat tail. They are also known for their big ears and their big teeth."
+  },
+  {
+   "q": "Where does a shark live?",
+   "a": "A shark lives in the ocean.",
+   "old": "A shark lives in the ocean."
+  },
+  {
+   "q": "Tell me about pineapples.",
+   "a": "Pineapples are a fruit that comes from a plant called a pineapple plant. They are bright green and have a sweet taste.",
+   "old": "Pineapples are a fruit that comes from a plant called a pineapple plant. They are bright green and have a sweet taste. They are usually eaten fresh, but they can also be used in cooking and baking."
+  },
+  {
+   "q": "Is a bridge heavy?",
+   "a": "A bridge is heavy when it's carrying a lot of people or things.",
+   "old": "A bridge is heavy when it's carrying a lot of people or things."
+  },
+  {
+   "q": "Who works at the cave?",
+   "a": "The cave has a friendly helper named Mr. Caveman who works there.",
+   "old": "The cave has a very special helper named Mr. Caveman. He is the one who helps us explore the cave and find treasures."
+  },
+  {
+   "q": "Where do leaves come from?",
+   "a": "They come from trees.",
+   "old": "Leaves come from plants, like trees and flowers. They are made from a special kind of food called chlorophyll."
+  }
+ ],
+ "purged": {
+  "records": 60,
+  "questions": [
+   "Are you a robot?",
+   "Do you like ice cream?",
+   "I can ride a bike now!",
+   "Let's go to the park!",
+   "What color is a banana?",
+   "Why do birds sing?"
+  ],
+  "note": "test questions found among the small-talk lines; taken out before any training"
+ }
+}

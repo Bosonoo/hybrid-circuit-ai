@@ -1,0 +1,5 @@
+base_follow_H_s1 | remember.py followup --arm H --seed 1 --data converse --device cpu
+base_follow_G_s1 | remember.py followup --arm G --seed 1 --data converse --device cpu
+base_conv_H_s1 | remember.py converse --arm H --seed 1 --data converse --device cpu
+base_conv_G_s1 | remember.py converse --arm G --seed 1 --data converse --device cpu
+END

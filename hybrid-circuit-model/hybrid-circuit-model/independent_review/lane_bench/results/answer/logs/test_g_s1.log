@@ -1,0 +1,15 @@
+[gru s1] new pairing: {"n": 268, "own_question_cheaper_than_other_subject_pct": 83.58, "own_question_cheaper_than_other_pattern_pct": 81.34, "bits_per_char_own": 1.1142, "bits_per_char_other_subject": 1.1568, "bits_per_char_other_pattern": 1.2185, "names_subject_pct": 4.1, "names_subject_when_asked_about_another_pct": 0.75, "names_the_other_subject_when_asked_about_it_pct": 6.34, "teacher_names_subject_pct": 98.51}
+[gru s1] new subject: {"n": 228, "own_question_cheaper_than_other_subject_pct": 74.56, "own_question_cheaper_than_other_pattern_pct": 87.72, "bits_per_char_own": 1.5093, "bits_per_char_other_subject": 1.5662, "bits_per_char_other_pattern": 1.6191, "names_subject_pct": 0.44, "names_subject_when_asked_about_another_pct": 0.44, "names_the_other_subject_when_asked_about_it_pct": 8.77, "teacher_names_subject_pct": 98.68}
+  Q: Is an ant a good pet?
+  A: Yes, a con a good pet, is heavy.
+  Q: How big is a bat?
+  A: A bear is a good pet bear that is made of metal and seals.
+  Q: Can a bear swim?
+  A: Yes, a balloon is a big, blue backpack that we can see things.
+  Q: How many legs does a beaver have?
+  A: A pea ow a special roce and a lot of food that can be a great sound.
+  Q: What sound does a bee make?
+  A: A prane makes a loud, also makes a loud, chickens, and chickens that can be very feel how to the way and sweet.
+  Q: What color is a butterfly?
+  A: A balloon is a big, colorful animal that lives in the ground, and the sounds of the water and has a bild.
+exit=0

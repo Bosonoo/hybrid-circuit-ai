@@ -1,0 +1,59 @@
+{
+  "name": "talk_circuit_s2",
+  "kind": "circuit",
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "nodes": 1024,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 2,
+    "vocab": 64
+  },
+  "nodes": 1024,
+  "links": 1968064,
+  "trainable": 1971202,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.5532086181640625,
+      "held_out_bits": 1.6135520806876562,
+      "seconds": 3034.848717899993
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.4677450346946717,
+      "held_out_bits": 1.5343140568784488,
+      "seconds": 4718.7558778999955
+    }
+  ],
+  "held_out_bits": 1.5343140568784488,
+  "updates": 2884,
+  "planned_updates": 2884,
+  "seconds": 4718.7558778999955,
+  "finished": true,
+  "chars_per_second": 7823.078996921642,
+  "peak_GB": 1.4992713928222656,
+  "gpu_free_GB_at_start": 6.9609375,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "held_out_by_steps_per_char": {
+    "2": 1.5867327938797653,
+    "4": 1.5343140568784488,
+    "8": 1.6941336982993669
+  },
+  "held_out_bits_half_step": 1.6941336982993669,
+  "sample": "Once upon a time that help, Ben can his new talk back to the park of they, that?\" The little girl cheese and said, \"Lily. You are so excited of a big pison, the picture to closere to the car teddy boots old. We can play! You will be mark came, he ask Mommy and that day, the piece laughed and was a scary!\n<|endoftex"
+}

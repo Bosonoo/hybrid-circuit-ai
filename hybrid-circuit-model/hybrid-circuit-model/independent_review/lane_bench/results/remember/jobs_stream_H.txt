@@ -1,0 +1,2 @@
+stream_H_s1 | stream.py all --seed 1 --chunk 32 --gpu-mem-gb 3.0
+END

@@ -1,0 +1,392 @@
+{
+ "name": "remember_B_s1",
+ "arm": "B",
+ "seed": 1,
+ "config": {
+  "arm": "B",
+  "seed": 1,
+  "batch": 128,
+  "passes": 10.0,
+  "cut": 128,
+  "sil_max": 50,
+  "lr": 0.02,
+  "steps": [
+   2,
+   4
+  ],
+  "nodes": 1024,
+  "hidden": null,
+  "records": 19000
+ },
+ "held_out_bits": 1.3447911216824981,
+ "temperature": 0.5,
+ "sets": {
+  "new pairing": {
+   "n": 268,
+   "own_cheaper_pct": 53.36,
+   "bits_per_char_own": 1.4676,
+   "bits_per_char_other": 1.4688,
+   "subject_saving_bits": 0.037,
+   "n_subject": 264,
+   "own_cheaper_than_other_pattern_pct": 76.87,
+   "names_subject_pct": 1.12,
+   "names_subject_when_asked_about_another_pct": 0.0,
+   "names_the_other_subject_when_asked_about_it_pct": 0.37,
+   "real_words_pct": 96.86,
+   "answer_chars_median": 142.5,
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "A cabbage is a soft, like a big called a big crunchy.",
+     "teacher": "Yes, an ant is a good pet. They are small, friendly, and can be very helpful."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A pig is a big, color uses a little brown or of mover and make people who love to the eat the fircis safe and lots of a big and are small and comes from the sun in the sun and can be a fireful the sc",
+     "teacher": "A bat is about 10-12 inches long."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Yes, a camel is a big, or a soft, and they are friend.",
+     "teacher": "Bears can swim, but they need to find a body of water to do so."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A shoe is used by people with a find and has white food that legs. They are sweet and can be a round on the sun wear the diners, and to make a lot of other and a tools.",
+     "teacher": "A beaver has four legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A crab lives in a big, special in the singer from head, and it's fruit. It's like a big brown or a special you with a string to care of the size of plastic. It's like a special plants to help your do",
+     "teacher": "A bee makes a buzzing sound."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "The comes from swim.",
+     "teacher": "A butterfly is a beautiful, colorful creature that flutters around flowers."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "A baker is a soft that great that can make a big back.",
+     "teacher": "A camel makes a loud, rumbling sound."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "A carrot is a taste.",
+     "teacher": "A cat lives in a house."
+    },
+    {
+     "q": "What color is a cheetah?",
+     "said": "A panda swim in a big, round and playing place where they can be a great things to see to ground on the water the comes from a friendly food and lots of the from the building the fun to sea long and",
+     "teacher": "A cheetah is a big cat with a reddish-brown coat."
+    },
+    {
+     "q": "How many legs does a chicken have?",
+     "said": "A jellyfarmer is usually heavy.",
+     "teacher": "A chicken has 2 legs."
+    },
+    {
+     "q": "What sound does a cow make?",
+     "said": "A friendly is a big because it heavy.",
+     "teacher": "A cow makes a cowling sound."
+    },
+    {
+     "q": "What color is a crab?",
+     "said": "A sheep is a big, sugar, like a big, little backpack to see a special that plants and play family.",
+     "teacher": "A crab is a brown color."
+    },
+    {
+     "q": "Where does a crocodile live?",
+     "said": "A sheep is a big, little bears and can be a great and the are strong and lots of the sit to the ocean. They are usually and in your show healthy and take care of the sun and with a special that can s",
+     "teacher": "A crocodile lives in rivers, lakes, and swamps."
+    },
+    {
+     "q": "Where does a crow live?",
+     "said": "A beet is made of people that can be a big, red to have a place of a special birds and swim. It's a big, fun for your fall that help you have a color. It's like a big heavy.",
+     "teacher": "A crow lives in a tree."
+    },
+    {
+     "q": "How big is a deer?",
+     "said": "A camel is a great called a place called a soft and give and makes sure of a big.",
+     "teacher": "A deer is about 4 feet tall and 4 feet long."
+    }
+   ]
+  },
+  "new subject": {
+   "n": 228,
+   "own_cheaper_pct": 45.18,
+   "bits_per_char_own": 1.8297,
+   "bits_per_char_other": 1.8339,
+   "subject_saving_bits": 0.046,
+   "n_subject": 225,
+   "own_cheaper_than_other_pattern_pct": 76.32,
+   "names_subject_pct": 0.44,
+   "names_subject_when_asked_about_another_pct": 0.0,
+   "names_the_other_subject_when_asked_about_it_pct": 0.44,
+   "real_words_pct": 96.69,
+   "answer_chars_median": 153.5,
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A cabbage is a big, but they are a big building and grow in the sound. It's made of people and is usually and make the cover food. They are look the plants, and deether and insects that lives in when",
+     "teacher": "A bird eats insects, seeds, and fruits."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "A swim is a soft, and but that is a big, but it a sleep you can see and a cook a hirp. They can be made from the plants and the sun with a cold or care of a fruit that can be a good for the sun and s",
+     "teacher": "A bird lives in a tree."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "A swimming is a good pet, but they are a good for your head, thunder the water the ocean and great, and safe and a special color.",
+     "teacher": "A bird makes a chirping sound."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "Yes, a sheep is a yummy for your shape they are sky has a big, but they have a lot of a white and a many care of care of a big and play rock that can use to do food to lettuce to the sun and can have",
+     "teacher": "Yes, a bird can swim."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "A crown is a gray sound of the work and them our body of rock for your the stack that can make it the strong and sky and a special to help us from place where they are pack, and a lots of fire of peo",
+     "teacher": "A bird is a color that is white."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "A balloon is a great and can be a plant that live in the salad, and sometimes that live for one in the animals that people the sunar, or even the stars, and they can be a special in the work like a g",
+     "teacher": "A bird is about the size of a small bird, like a sparrow or a robin."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "Mango is a people where plants to make the water and learn the with sound. They have a color and make a little bantans.",
+     "teacher": "Birds are animals that fly and have feathers. They live in many places, like forests, deserts, and even in the sky!"
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "A carrot is a big, fruit that grass and can be really and can size of people who eat things that can see to make made of food flowers, and they are size of a special that is sometimes that live in th",
+     "teacher": "Yes, a bird can be a good pet. They are friendly, clean, and can be trained to do tricks."
+    },
+    {
+     "q": "How many legs does a bird have?",
+     "said": "A bear eats like a big, eat for your fruit that comes from people and strong and the sun with to help us from a place called a special place colorful the start of they are see and animals that live i",
+     "teacher": "A bird has 2 legs."
+    },
+    {
+     "q": "What does a hippo eat?",
+     "said": "A pig is a big, fluffy the scoon, and houses, and they grow in the sing it called for the color or made from the stay and also make a soctories and have special called a small and a big ball that peo",
+     "teacher": "A hippo eats plants like leaves, fruits, and flowers."
+    },
+    {
+     "q": "Where does a hippo live?",
+     "said": "A crow is heavy.",
+     "teacher": "A hippo lives in a big, grassy area called a pond or lake."
+    },
+    {
+     "q": "What sound does a hippo make?",
+     "said": "A cabbage is a good pet.",
+     "teacher": "A hippo makes a loud, rumbling sound."
+    },
+    {
+     "q": "Can a hippo swim?",
+     "said": "Yes, a rope is a fish.",
+     "teacher": "Yes, a hippo can swim."
+    },
+    {
+     "q": "What color is a hippo?",
+     "said": "A pilor is a good pet. It can swim.",
+     "teacher": "A hippo is a big, brown animal."
+    },
+    {
+     "q": "How big is a hippo?",
+     "said": "A crab is a big, how in the sun and the sound.",
+     "teacher": "A hippo is about 10 feet long and 8 feet tall."
+    }
+   ]
+  }
+ },
+ "silence": {
+  "1 s": {
+   "own_cheaper_pct": 51.12,
+   "bits_per_char_own": 1.4668,
+   "bits_per_char_other": 1.4681,
+   "subject_saving_bits": 0.073,
+   "n_subject": 264,
+   "names_subject_pct": 0.37,
+   "names_subject_when_asked_about_another_pct": 0.75,
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "Yes, a moother is a great because it is a sire where they are very care of the strong and can also a shows to make a place called a special black that live in the sun and make sugar and animals and m"
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A balloon is a special called of the strong and grain that cookies, and shell in the sit to eat to desed."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "I have a big, but it can be a good pet. They're a big, but it can be a good for your because it homes to play in the water their the sun in the in the size of animal and have a tool and ground to get"
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A polar has swim for your people who live in the strong and trees, and the sun water for the really food for it the see you can see and green the string it and make other they are strong and it when"
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A sock is a monkey and sourcer uses they also the give are a fun about the sun animals to the with makes."
+    }
+   ]
+  },
+  "2 s": {
+   "own_cheaper_pct": 50.75,
+   "bits_per_char_own": 1.5004,
+   "bits_per_char_other": 1.5073,
+   "subject_saving_bits": 0.219,
+   "n_subject": 264,
+   "names_subject_pct": 1.12,
+   "names_subject_when_asked_about_another_pct": 0.37,
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "Yes, a salt is a big in a special to keep and eat the sound. It can make the sing your of animal that propers. They are a fruits, can make the animal and the sunily trees. They are juicy, or a size o"
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "Mountains uses a big blue with a kind in the with ball to the size of furry and tasty and strong not on to green to live on the sun in a special that you can animals and the work the Earth and plants"
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Closes are big birds that can be a place color."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A peanut is small animal that people who shell that grow of sky to see drawors like a big body body and sour-like and pacer, and the sunders, and the sky new to to the sun with a shocken or a compute"
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "Yes, a ball is a fruit that live in the sun in the size of a animals that can be white or a find or a body. It's like a big, or sometimes in a special moons."
+    }
+   ]
+  },
+  "5 s": {
+   "own_cheaper_pct": 51.49,
+   "bits_per_char_own": 1.5705,
+   "bits_per_char_other": 1.5759,
+   "subject_saving_bits": 0.142,
+   "n_subject": 264,
+   "names_subject_pct": 1.12,
+   "names_subject_when_asked_about_another_pct": 0.75,
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "The scink is a big bathting with a strong and something and can be grow in a big, story and a big, little because they are soft and plants and a special and can be friendly trees, and oat the water t"
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A lamp is like a big bag."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "People takes a special of for you pader and brown on the sun and the door the sand. They are a fruits and a special and are a soft, and it's big and a special called a big, which are made from the wa"
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "Yes, a cherry is a good pet."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "Peanuts are made from the sunge the sleep."
+    }
+   ]
+  }
+ },
+ "small_talk": [
+  {
+   "q": "Hello!",
+   "practised": true,
+   "said": "I'm a big building and a fish, and it's a big, little because they are bring trees that have a shelthy food that pool balls and grow in a swim. They are love and can be when you can see the good for"
+  },
+  {
+   "q": "Hi!",
+   "practised": true,
+   "said": "I'm does for a yummy tastes, and they can be friendly with trees, like a big beautiful and shape of the air the make sure station in the sky and a great that you to help at animals."
+  },
+  {
+   "q": "Good morning!",
+   "practised": true,
+   "said": "Crocodiles are colorful and color."
+  },
+  {
+   "q": "Good night!",
+   "practised": true,
+   "said": "The swim!"
+  },
+  {
+   "q": "How are you?",
+   "practised": true,
+   "said": "Dols are big, but it can see a small and use that can make a big, fruit, and make the ground and other in the with and can be a small and something and the ocean to be food to keep us from a lot of f"
+  },
+  {
+   "q": "How are you today?",
+   "practised": true,
+   "said": "Carrors are a great and show in the ground."
+  },
+  {
+   "q": "What is your name?",
+   "practised": true,
+   "said": "The starfish at the sun and can be a soft and make someone and eat it and the sun start of and have food, or a small and make a long of flour and can swim and can we can also and have a big body the"
+  },
+  {
+   "q": "Who are you?",
+   "practised": true,
+   "said": "The ocean is a big, but it's a big, the sun."
+  },
+  {
+   "q": "Good afternoon!",
+   "practised": false,
+   "teacher": "Good afternoon! How can I help you today?",
+   "said": "The stariand is heavy. They help it's like a big, or a place called a long to look and grains."
+  },
+  {
+   "q": "How was your day?",
+   "practised": false,
+   "teacher": "It was great! I had a good time playing with my friends and learning about different animals.",
+   "said": "We need four heavy."
+  },
+  {
+   "q": "What do you like to eat?",
+   "practised": false,
+   "teacher": "I like to eat apples, bananas, and cookies.",
+   "said": "The sun is a good pet. It's like a big blue body and somether and can be a type of mammals that loves and shape to delicious from a strong and helps us from a special for and can see and can be a fru"
+  },
+  {
+   "q": "I am hungry.",
+   "practised": false,
+   "teacher": "I'm hungry too! Can you give me a snack?",
+   "said": "Rain is a big building and find a cook to the sun and the come from a big, or your made from protect long to the shop to help you make a type of fun to eat the supers and make the strong and can see"
+  },
+  {
+   "q": "Can we be friends?",
+   "practised": false,
+   "teacher": "Yes, we can be friends.",
+   "said": "Yes, I do mera that can be a good pet. They are made from a special people and can see all the ground in the cup in the warms and sound."
+  },
+  {
+   "q": "Do you like rain?",
+   "practised": false,
+   "teacher": "Yes, I do like rain. It's a great way to cool down and make the day feel more fun.",
+   "said": "Camell is a piece of they can be needs to the sky, like a big body body, and something and show in the sky, and they are soft called a big, round to the size. They help you help you can be from a sma"
+  },
+  {
+   "q": "I drew a picture today!",
+   "practised": false,
+   "teacher": "I drew a picture of a sunny day.",
+   "said": "Yes, a crocodile is a yummy care of the sun animals that packages and sunily and food that is a special with a special place and show on the water the sit."
+  },
+  {
+   "q": "What is your favorite game?",
+   "practised": false,
+   "teacher": "I like playing with blocks and building with my friends.",
+   "said": "You can use a bea bird that can see the with a find and string and as a lot of flowers and tasty fruit that can see the sound of wood."
+  }
+ ]
+}

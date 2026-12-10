@@ -1,0 +1,50 @@
+11:42:18 starting: ~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\lang\train.py --text ~\Documents\data\answer\qa.txt --name answer_circuit_s2 --nodes 1024 --seed 2 --passes 10 --out-dir ~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\results\answer\lm --ckpt-dir ~\Documents\data\answer --device cuda
+answer_circuit_s2: 1024 nodes, 1,968,064 links, 1,971,202 trainable; 2,369,157 training characters, 64 symbols; 185 updates per pass, 1850 planned; floor 3.236 bits/char
+update     50/1850  pass  0.27  train 4.386 bits/char     4,030 chars/s     2.6 min
+update    100/1850  pass  0.54  train 3.130 bits/char     4,581 chars/s     4.7 min
+update    150/1850  pass  0.81  train 2.694 bits/char     5,162 chars/s     6.2 min
+after 1.00 passes: held-out 2.314 bits/char (floor 3.236)
+update    200/1850  pass  1.08  train 2.393 bits/char     5,567 chars/s     7.7 min
+update    250/1850  pass  1.35  train 2.169 bits/char     5,802 chars/s     9.2 min
+update    300/1850  pass  1.62  train 1.988 bits/char     5,936 chars/s    10.8 min
+update    350/1850  pass  1.89  train 1.858 bits/char     6,053 chars/s    12.3 min
+after 2.00 passes: held-out 1.754 bits/char (floor 3.236)
+update    400/1850  pass  2.16  train 1.762 bits/char     6,166 chars/s    13.8 min
+update    450/1850  pass  2.43  train 1.674 bits/char     6,256 chars/s    15.3 min
+update    500/1850  pass  2.70  train 1.623 bits/char     6,361 chars/s    16.8 min
+update    550/1850  pass  2.97  train 1.566 bits/char     6,472 chars/s    18.1 min
+after 3.00 passes: held-out 1.540 bits/char (floor 3.236)
+update    600/1850  pass  3.24  train 1.535 bits/char     6,611 chars/s    19.4 min
+update    650/1850  pass  3.51  train 1.484 bits/char     6,648 chars/s    20.9 min
+update    700/1850  pass  3.78  train 1.457 bits/char     6,692 chars/s    22.3 min
+after 4.00 passes: held-out 1.425 bits/char (floor 3.236)
+update    750/1850  pass  4.05  train 1.431 bits/char     6,717 chars/s    23.8 min
+update    800/1850  pass  4.32  train 1.403 bits/char     6,742 chars/s    25.3 min
+update    850/1850  pass  4.59  train 1.395 bits/char     6,773 chars/s    26.8 min
+update    900/1850  pass  4.86  train 1.365 bits/char     6,779 chars/s    28.3 min
+after 5.00 passes: held-out 1.374 bits/char (floor 3.236)
+update    950/1850  pass  5.14  train 1.369 bits/char     6,821 chars/s    29.7 min
+update   1000/1850  pass  5.41  train 1.335 bits/char     6,806 chars/s    31.3 min
+update   1050/1850  pass  5.68  train 1.344 bits/char     6,850 chars/s    32.7 min
+update   1100/1850  pass  5.95  train 1.310 bits/char     6,846 chars/s    34.3 min
+after 6.00 passes: held-out 1.338 bits/char (floor 3.236)
+update   1150/1850  pass  6.22  train 1.319 bits/char     6,849 chars/s    35.8 min
+update   1200/1850  pass  6.49  train 1.303 bits/char     6,856 chars/s    37.3 min
+update   1250/1850  pass  6.76  train 1.297 bits/char     6,854 chars/s    38.9 min
+after 7.00 passes: held-out 1.315 bits/char (floor 3.236)
+update   1300/1850  pass  7.03  train 1.290 bits/char     6,870 chars/s    40.4 min
+update   1350/1850  pass  7.30  train 1.288 bits/char     6,875 chars/s    41.9 min
+update   1400/1850  pass  7.57  train 1.284 bits/char     6,868 chars/s    43.5 min
+update   1450/1850  pass  7.84  train 1.277 bits/char     6,877 chars/s    45.0 min
+after 8.00 passes: held-out 1.301 bits/char (floor 3.236)
+update   1500/1850  pass  8.11  train 1.275 bits/char     6,872 chars/s    46.6 min
+update   1550/1850  pass  8.38  train 1.274 bits/char     6,878 chars/s    48.1 min
+update   1600/1850  pass  8.65  train 1.270 bits/char     6,875 chars/s    49.6 min
+update   1650/1850  pass  8.92  train 1.261 bits/char     6,879 chars/s    51.2 min
+after 9.00 passes: held-out 1.293 bits/char (floor 3.236)
+update   1700/1850  pass  9.19  train 1.272 bits/char     6,878 chars/s    52.7 min
+update   1750/1850  pass  9.46  train 1.260 bits/char     6,882 chars/s    54.3 min
+update   1800/1850  pass  9.73  train 1.261 bits/char     6,882 chars/s    55.8 min
+update   1850/1850  pass 10.00  train 1.252 bits/char     6,888 chars/s    57.3 min
+after 10.00 passes: held-out 1.289 bits/char (floor 3.236)
+done: held-out bits/char by steps per character: 2: 1.347, 4: 1.289, 8: 1.449 (the last is a step it never trained on); 57.3 min of training

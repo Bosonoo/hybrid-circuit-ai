@@ -1,0 +1,34 @@
+carrying on from update 1442
+talk_circuit_s2: 1024 nodes, 1,968,064 links, 1,971,202 trainable; 18,461,330 training characters, 64 symbols; 1442 updates per pass, 2884 planned; floor 3.334 bits/char
+update   1450/2884  pass  1.01  train 1.583 bits/char     6,102 chars/s    50.7 min
+update   1500/2884  pass  1.04  train 1.552 bits/char     6,214 chars/s    51.5 min
+update   1550/2884  pass  1.07  train 1.533 bits/char     6,309 chars/s    52.4 min
+update   1600/2884  pass  1.11  train 1.535 bits/char     6,393 chars/s    53.4 min
+update   1650/2884  pass  1.14  train 1.543 bits/char     6,474 chars/s    54.4 min
+update   1700/2884  pass  1.18  train 1.538 bits/char     6,550 chars/s    55.4 min
+update   1750/2884  pass  1.21  train 1.526 bits/char     6,627 chars/s    56.3 min
+update   1800/2884  pass  1.25  train 1.530 bits/char     6,698 chars/s    57.3 min
+update   1850/2884  pass  1.28  train 1.517 bits/char     6,763 chars/s    58.4 min
+update   1900/2884  pass  1.32  train 1.526 bits/char     6,840 chars/s    59.3 min
+update   1950/2884  pass  1.35  train 1.514 bits/char     6,909 chars/s    60.2 min
+update   2000/2884  pass  1.39  train 1.520 bits/char     6,975 chars/s    61.2 min
+update   2050/2884  pass  1.42  train 1.506 bits/char     7,029 chars/s    62.2 min
+update   2100/2884  pass  1.46  train 1.503 bits/char     7,093 chars/s    63.2 min
+update   2150/2884  pass  1.49  train 1.511 bits/char     7,154 chars/s    64.1 min
+update   2200/2884  pass  1.53  train 1.499 bits/char     7,208 chars/s    65.1 min
+update   2250/2884  pass  1.56  train 1.505 bits/char     7,261 chars/s    66.1 min
+update   2300/2884  pass  1.60  train 1.506 bits/char     7,321 chars/s    67.0 min
+update   2350/2884  pass  1.63  train 1.486 bits/char     7,370 chars/s    68.0 min
+update   2400/2884  pass  1.66  train 1.509 bits/char     7,423 chars/s    69.0 min
+update   2450/2884  pass  1.70  train 1.491 bits/char     7,477 chars/s    69.9 min
+update   2500/2884  pass  1.73  train 1.497 bits/char     7,533 chars/s    70.8 min
+update   2550/2884  pass  1.77  train 1.482 bits/char     7,580 chars/s    71.8 min
+update   2600/2884  pass  1.80  train 1.492 bits/char     7,617 chars/s    72.8 min
+update   2650/2884  pass  1.84  train 1.483 bits/char     7,655 chars/s    73.8 min
+update   2700/2884  pass  1.87  train 1.482 bits/char     7,699 chars/s    74.8 min
+update   2750/2884  pass  1.91  train 1.492 bits/char     7,744 chars/s    75.8 min
+update   2800/2884  pass  1.94  train 1.474 bits/char     7,771 chars/s    76.9 min
+update   2850/2884  pass  1.98  train 1.471 bits/char     7,801 chars/s    77.9 min
+update   2884/2884  pass  2.00  train 1.468 bits/char     7,823 chars/s    78.6 min
+after 2.00 passes: held-out 1.534 bits/char (floor 3.334)
+done: held-out bits/char by steps per character: 2: 1.587, 4: 1.534, 8: 1.694 (the last is a step it never trained on); 78.6 min of training

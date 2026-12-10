@@ -1,0 +1,272 @@
+Conversation with G (seed 1, data turns), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+GRU:     Hello, little one and has a big toy that you can use your heat.
+GRU:     Hello! How can I help you today?
+
+you:      How are you?
+GRU:     I'm doing helpen! I'm here to help you with a big hot way to eat that you can see the heavy need a yound cakes or things that a strong marker.
+GRU:     I'm doing goods, like a bit something you heat the oranges.
+
+you:      What is your name?
+GRU:     I like mo hamm!
+GRU:     I like to live and help music.
+
+you:      What does a cat eat?
+GRU:     A cat eats insects like scies and birds.
+GRU:     A cat eats flaw, like a big, strong salad where you can sur from the ground.
+
+you:      Where does a tiger live?
+GRU:     A turtle lives in the dirtcases.
+GRU:     A tiger works in the ocean.
+
+you:      What sound does a cow make?   [held out]
+GRU:     A cook makes a loud, clothing sound.
+GRU:     A comp is made of grass and plastic.
+
+you:      Can a duck swim?
+GRU:     Yes, a squid can swim.
+GRU:     Yes, a fubrac can swim.
+
+you:      What color is a banana?   [held out]
+GRU:     A bankey is a colorful bird, sweet and colored beautiful sound when it have a big body of water.
+GRU:     A bank is a brown colored bird.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, an artich keep a fruit or a great source of pirtice and animals and can help you fruit.
+GRU:     Yes, an omarn is a good pet.
+
+you:      What is a hammer for?
+GRU:     A hamptin is a yummy food made from milk, creamy animals.
+GRU:     A hamptinima is a putt.
+
+you:      What does a doctor do?   [held out]
+GRU:     A doctor is a tool that helps us see the distunes and insects.
+GRU:     A dooteer is a big, round that holds that helps them wear.
+
+you:      Who works at the bakery?
+GRU:     The barn is a place where people sand is safe and sometimes fruits.
+GRU:     The barn is important because it helps us sive and heavy.
+
+you:      Why is the sun important?
+GRU:     Turnips are go do nearty that is usually white or light galler.
+GRU:     The sun is important because it can be bail in the sky and can be used to have fun and vegetables in the same and a friends.
+
+you:      Tell me about elephants.
+GRU:     A trucket is a true or brown or orange color. It's like a big sprond by the sky becument that is very colorful and crunchy and sweet travel to eat. They have a sweet tasty and colored with a store th
+GRU:     Elephants are like a big mark that live in the walls or plants that are usually white show when you can be a bug to play with a special called a big strong and tangy.
+
+you:      What color is a zebra?
+GRU:     A meerkat is a red berreer.
+GRU:     A geadle is a green color.
+
+you:      What does a farmer do?
+GRU:     A farmer wears a chatale, and a big, long tree.
+GRU:     A farmer wears a tree sabal and a start backyard.
+
+you:      Where do you keep a toothbrush?
+GRU:     You keep a toothbrush in your room where you stay in a long and other a tasty, but oft one place to aloot or a sand with a big backy with the sky.
+GRU:     You can find a toothbrush in your home.
+
+you:      What is cheese made from?
+GRU:     Hellming can be made by a piece of fire shows the bastries.
+GRU:     Cheese is made from milk, sugar, and starts and safe.
+
+you:      Good night!
+GRU:     Good not is good for you! Ice creame is sweet and crunchy.
+GRU:     Good night!
+
+you:      Thank you!
+GRU:     Yes, I can be happy to make things you with your dinger.
+GRU:     I'm a helping hold of the people weather.
+
+you:      What does a penguin eat?   [held out]
+GRU:     A pencele eats grass and flavors.
+GRU:     A pencil is a colorful animal with a place where people like a orange or gray are soft and insects.
+
+you:      What color is a parrot?   [held out]
+GRU:     A parsnip is a red bork.
+GRU:     A parsnip is a color that is black.
+
+you:      What is a guitar for?   [held out]
+GRU:     A guinea pig is a container with a made of paper, and it's a place where you can redder to hold and down a bud like a healthy for carrying with their food.
+GRU:     A gitain is a mountainer that people use to make the water or a safe and it can be a big book or a spicer with a head.
+
+you:      Tell me about the airport.   [held out]
+GRU:     The parts in a place called a black.
+GRU:     The bark has a big, shiny colorful bird that helps us stay salads. They have a big back and a strong black and a stories of the sun in the scoon.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pigeon is a fruit.
+GRU:     A pigeon is a fruit.
+
+you:      What does a librarian do?   [held out]
+GRU:     A lion eats plants and small plants like a place called a harple color.
+GRU:     A limper is a place where you can sit on the sky.
+
+you:      I drew a picture today!   [held out]
+GRU:     Yes, pears are great for you!
+GRU:     You can find a garden?
+
+you:      Do you like rain?   [held out]
+GRU:     Yes, I do. I like dancers and a bit sour.
+GRU:     Yes, I do. They are sweet and crunchy.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (practised in runs of up to 3 turns).
+
+you:      Hello!
+GRU:     Hello, sweetie to a petcien and need to learn about the with your heast.
+you:      What does a cat eat?
+GRU:     A carrow is a long news and a battong uniely.
+you:      What color is a parrot?   [held out]
+GRU:     A parsnip is a big cat with a place where you can see books or brown.
+you:      Where does a tiger live?
+GRU:     A turkey lives in a farm and play.
+you:      What does a librarian do?   [held out]
+GRU:     A lime is a person who are made of metal, stripper, and stations, and they can be a long sife.
+you:      Can a duck swim?
+GRU:     Yes, a surme can swim.
+you:      What is a guitar for?   [held out]
+GRU:     A guinea pig is a run that you can water doons and plants.
+you:      Tell me about elephants.
+GRU:     A prunt can be healthy and help their meals that are furry and help us things like whing them and healthy same things.
+you:      What sound does a cow make?   [held out]
+GRU:     A comp makes a loud, really salad with a big mountains.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pandler is a vegetable.
+you:      Thank you!
+GRU:     Hills are cold that people use to cook of things that are heaty and are not bear.
+you:      Good night!
+GRU:     Good not is a gate!
+
+you:      Hello!
+GRU:     I'm a helpful helper.
+you:      What does a cat eat?
+GRU:     A cat is a big bird that lives in the ocean.
+you:      What color is a parrot?   [held out]
+GRU:     A parsnip is a big beautiful shirt and long people.
+you:      Where does a tiger live?
+GRU:     A tampll hesps us and grow on the scare or a train.
+you:      What does a librarian do?   [held out]
+GRU:     A lion uses a little space station and water.
+you:      Can a duck swim?
+GRU:     Yes, a sturk can swim.
+you:      What is a guitar for?   [held out]
+GRU:     A guinea pig is a container with a long neck and a lot of sprays and crays.
+you:      Tell me about elephants.
+GRU:     A redille is a type of fruit that helps you to make in the ocean. It's white or cheetand to help make it leash into a smole ereent.
+you:      What sound does a cow make?   [held out]
+GRU:     A comp makes a cowo in the skill and a "sprond.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pandailich is a fruit.
+you:      Thank you!
+GRU:     Hill make a delicious swimming and head you want to relax.
+you:      Good night!
+GRU:     Good night!
+
+PART 3: follow-ups; the second line says "it" or "they" for the subject of the first ([held out] on a follow-up: its full question is a test question).
+
+you:      What does a cat eat?
+GRU:     A cat eats animals like bedals or onatees and plants.
+you:      Where does it live?   [held out: Where does a cat live?]
+GRU:     A cashier lives in the ocean.
+
+you:      What does a cat eat?
+GRU:     A cat makes a loud rourd hat a desk.
+you:      Where does it live?   [held out: Where does a cat live?]
+GRU:     A crab lives in the water.
+
+you:      Tell me about elephants.
+GRU:     Elephants are like big animals that live in the way store their also has a lot of scoots, and it's also small animals like sometimes a big store. They have the ocean and long and make a boot, like a
+you:      What color is it?
+GRU:     I hove a big, but they need a lot of space and it a soft form.
+
+you:      Tell me about elephants.
+GRU:     A plutets are small, fluffy, green, and sometimes it's a big store that comes from the sun really made of meal. They are usually a big, white or a special place where you can see them grow on the wat
+you:      What color is it?
+GRU:     A plate is usually red.
+
+you:      Who works at the bakery?
+GRU:     The bakers are blue colorful bistening and a big, green colored by the sky.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+GRU:     At the barn in a big, red or a racket or a floter to protect them with a big strap in.
+
+you:      Who works at the bakery?
+GRU:     The bay has a baker by the space station who works there are playing the while city water to play with its safe.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+GRU:     At the barg, a hose a hold in the grass of scheeles to protect their cars.
+
+you:      What does a farmer do?
+GRU:     A farmer wears a white colored and has a safe cater.
+you:      What do they wear?
+GRU:     A sharower wears a hat and a mark to spray and playing them in a big, round but.
+
+you:      What does a farmer do?
+GRU:     A farmer wears a white color.
+you:      What do they wear?
+GRU:     A sandcastle eats grass and leaves.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, a pear can be a good seavy.
+you:      What color is it?
+GRU:     A plum is a place where you can play milk. It's usually medal.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, an ambula can be a good pet.
+you:      What color is it?
+GRU:     A plum is a red fruit that is brown or light.
+
+you:      What is a hammer for?
+GRU:     A hamper is a piece of protective where you can put on your favorite toys.
+you:      Who uses it?
+GRU:     A pandi is used by people who are to special balls or water.
+
+you:      What is a hammer for?
+GRU:     A hampen is a small cotton or material called cotton or plastic or plastic or material that holds clothes to make a lot of special clothes to carry them and make it easily.
+you:      Who uses it?
+GRU:     A suam is used by people who need to color the sound when you have a big sung or a big carry vegetable.
+
+you:      Tell me about penguins.   [held out]
+GRU:     Peanuts are a type of fruit that comes from the sen whone apples or puppets to alora or a tammer.
+you:      What does it eat?   [held out: What does a penguin eat?]
+GRU:     A peacon is a big box that helps people like to carry their fish.
+
+you:      Tell me about penguins.   [held out]
+GRU:     Peanuts are a type of fruit that grows in the ground.
+you:      What does it eat?   [held out: What does a penguin eat?]
+GRU:     A peacock eats peasses and small animals like babberry and barts.
+
+you:      Tell me about parrots.   [held out]
+GRU:     Parsnips are a type of fruit that grows on the scarping. It's like a big bird bird that lives in the air.
+you:      What color is it?   [held out: What color is a parrot?]
+GRU:     A piano is a big, red or black color.
+
+you:      Tell me about parrots.   [held out]
+GRU:     Parsic toots great long, strong and can be a beautiful place where you can play with your favorite tuins in the ground, and it's really found in the ocean. They can find food to eat a long tame or st
+you:      What color is it?   [held out: What color is a parrot?]
+GRU:     A piggon is a color that is brown.
+
+you:      Tell me about guitars.   [held out]
+GRU:     Glacis trais stories to make a green cloud or a group of plants. They have a long strong mackine made from safe and water. They have a special building with little betures or water and can be very su
+you:      What is it for?   [held out: What is a guitar for?]
+GRU:     A broom is a room called a big tools that helps us warm to carrow the water.
+
+you:      Tell me about guitars.   [held out]
+GRU:     Girifla eats a gray our for their plants like clothes, toys, and easten to eat.
+you:      What is it for?   [held out: What is a guitar for?]
+GRU:     A bracelet is a big, fluffy thing that helps people who like to sleep in the carn.
+
+you:      What does a librarian wear?   [held out]
+GRU:     A lifeguard wears a shirt sharp and a basherant called with a big book.
+you:      What do they do?   [held out: What does a librarian do?]
+GRU:     A grasshopper is a color that can go to help us make fun and care for a marker.
+
+you:      What does a librarian wear?   [held out]
+GRU:     A lifeguard works at a place called a "sharp ball or wall.
+you:      What do they do?   [held out: What does a librarian do?]
+GRU:     A carbet eats hears and space source to explore the shope.
+
+PART 2 measures: {"session_real_words_pct": 90.07, "session_finished_pct": 100.0, "session_answers": 24}

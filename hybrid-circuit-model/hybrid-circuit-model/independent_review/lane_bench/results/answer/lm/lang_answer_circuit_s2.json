@@ -1,0 +1,115 @@
+{
+  "name": "answer_circuit_s2",
+  "kind": "circuit",
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "nodes": 1024,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 2,
+    "vocab": 64
+  },
+  "nodes": 1024,
+  "links": 1968064,
+  "trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 2.4709146308898924,
+      "held_out_bits": 2.3140625451740466,
+      "seconds": 433.5001438000181
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 1.8184685969352723,
+      "held_out_bits": 1.7543705419490212,
+      "seconds": 772.6189754999941
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.5654066228866577,
+      "held_out_bits": 1.5402158310538845,
+      "seconds": 1093.8211478999874
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.4296560394763946,
+      "held_out_bits": 1.425317623113331,
+      "seconds": 1411.3064076999726
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.3654226076602936,
+      "held_out_bits": 1.3737359203790362,
+      "seconds": 1739.9396279999637
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.318172686100006,
+      "held_out_bits": 1.3376594625021283,
+      "seconds": 2069.818987699953
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.289150241613388,
+      "held_out_bits": 1.3147940541568555,
+      "seconds": 2411.061164099956
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.2690358591079711,
+      "held_out_bits": 1.3007663488388062,
+      "seconds": 2755.139437899983
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.2600245726108552,
+      "held_out_bits": 1.2932517904984324,
+      "seconds": 3099.4029918999586
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.2523406672477722,
+      "held_out_bits": 1.2885639071464539,
+      "seconds": 3437.8088140999607
+    }
+  ],
+  "held_out_bits": 1.2885639071464539,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 3437.8088140999607,
+  "finished": true,
+  "chars_per_second": 6888.10846690425,
+  "peak_GB": 1.4903855323791504,
+  "gpu_free_GB_at_start": 6.9609375,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "held_out_by_steps_per_char": {
+    "2": 1.3470772222468728,
+    "4": 1.2885639071464539,
+    "8": 1.44888321663204
+  },
+  "held_out_bits_half_step": 1.44888321663204,
+  "sample": "Once upon a time of plant the strapes using them some we can eat the ocean food, ruck and clean.\n\nQ: Why is made from?\nA: I like to be used by people. It can be a garden to 2i-colore.\n\nQ: How do you use a people?\nA: The circus swim. It works to hear the sun it office.\n\nQ: Tell me about planks at a friends.\nA: The a"
+}

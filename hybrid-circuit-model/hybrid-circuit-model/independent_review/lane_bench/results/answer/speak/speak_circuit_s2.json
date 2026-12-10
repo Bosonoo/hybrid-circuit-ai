@@ -1,0 +1,306 @@
+{
+ "name": "speak_circuit_s2",
+ "seed": 2,
+ "layout": "rank",
+ "beats": 1500,
+ "temperature": 0.5,
+ "score": {
+  "keys_registered": 7893,
+  "keys_as_chosen_pct": 59.293,
+  "keys_per_second": 8.222,
+  "keys_per_second_lowest_row": 7.967,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 84.4,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "eeeeaseeeteeeeteeeeteeeeeeeeeereeeteedeedeedeedereeteedeenerseetereetees,en,en,en,en,echanects,en,ecomes,ens,en?",
+   "chosen_answer": "as   t    t    t          r   t  d  d  d  d r  te d  n rs  ter  te s, n, n, n, n, chanects, n, comes, ns, n?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeaeeeeeeeeeeeeeeseeteeeteeeteeeteeseeteeses,en,echames,en,ecomes?",
+   "chosen_answer": "a              s  t   t   t   t  s  t  s s, n, chames, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeateeeeateeeeeteeeeeeseeteeeeteeeeteeeeteeethes,en,en,en,ecomes,en,en,ecomes?",
+   "chosen_answer": "at    at     t      s  t    t    t    te  thes, n, n, n, comes, n, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeateeeeateeeeeteeeeteeeeteeeeereeeteeeteedeedendendereeteeeeeeeeeeetes,e,en?",
+   "chosen_answer": "at    at     t    t    t     r   t   t  d  d nd nd r  te          t s, , n?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeateeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeereeeeteeeeteeeteeeteeeteet?",
+   "chosen_answer": "at                          e  eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeere   t    t   t   t   t  t?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeathorseeeteeteedeedeedeeedeetedeeteeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeseeteeeteeeeteeeetestes?",
+   "chosen_answer": "athors   t  t  d  d  d   d  ted  te   eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee eeeeeeeeeeeeeeeeeeeeeeeeeeees  t   t    t    t st s?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeadeeetaheseeeteeteeeteeseseeteeteetees,e,en,ecomese,en,en,en,en?",
+   "chosen_answer": "ad   tah s   t  t   t  s s  t  t  t  s, , n, comes , n, n, n, n?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeateeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeseeteeeeteeeteeeetes?",
+   "chosen_answer": "at                e  e       eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeees  t    t   t    t s?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeeaeeeeeebereeeteeeteeeeteeeeteeeeteeteedeeedenerseetereetees,e,e,en,en,en,ecomes,en,ecomes,e,e,en,e,e,en,en,en,en,en,ecomese,en,en,echames,en,echanist,en,en,en,ecomes,e,en,en,en,en,en,en,en,en,en,en,en,e,en,en,en,en,en,en,ecomese,en,en,",
+   "chosen_answer": "a   e  ber   t   t    t    t    t  t  d   d n rs  t r  te s, , , n, n, n, comes, n, comes, , , n, , , n, n, n, n, n, comes , n, n, chames, n, chanist, n, n, n, comes, , n, n, n, n, n, n, n, n, n, n, n, , n, n, n, n, n, n, comes , n, n,",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeaeeeeeeeeeeeeeeeeeeefisheseeteeteedereeteereetee.",
+   "chosen_answer": "a               e   fish s  t  t  d r  t  r  t  .",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeateeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeigheree",
+   "chosen_answer": "at              e              eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee ee eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeigh r",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeaeeeeeeeeeeeeeeeeeeeeeeeteeseseseeteedeedenerseeteres,e,e,en,en,ecomes,en,en,e,e,en,en,ecomese,en,en,en,e,en,en,ecomes,en,e,en,en,ecomes,en,en,en,ecomes,en,en,en,en,en,en,ecomeses,en,en,en,ecomes,en,ecomes?",
+   "chosen_answer": "a               e eeee  t  s s s  t  d  d n rs  ter s, , , n, n, comes, n, n, , , n, n, comes , n, n, n, , n, n, comes, n, , n, n, comes, n, n, n, comes, n, n, n, n, n, n, comes s, n, n, n, comes, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "eeeeathereeeeereeteeteeeteeeteeeteeseeteeteeeteees,e,e,e,en,ecomese?",
+   "chosen_answer": "ather     r  t  t   t   t   t  s  t  t   t   s, , , , n, comes ?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeateeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeteeeeteeeeteeeeteseleeed?",
+   "chosen_answer": "at                 e          e eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee eeeeeeeeeeeeeeeeeeeee eeeeeeeeet    t    t    t s l   d?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "eeeeealeeeeeeedeeedeeedeeeeeeeeeteeteeeteeteedeedeederedeederederedeedendereesesest,e,e,e,e,en,en,en,e,en,e,en,e,en,en,en,echanists,en,en,echanistic,en,en,encers,e,en,en,en,en,en,en,en,en,ecomes?",
+   "chosen_answer": "al       d   d   d   eeeeeet  t   t  t  d  d  d r d  d r d r d  d nd r  s s st, , , , , n, n, n, , n, , n, , n, n, n, chanists, n, n, chanistic, n, n, ncers, , n, n, n, n, n, n, n, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeathereenteereeteeeeeeeteeeteeeteedeedeenerseetereeteeeeeees,e,e,e,e,en,en,en,ecomesers,e,en,e,en,en,en,en,en,e,en,en,ecomeses,en,en,en,en,en,e,e,en,e,en,echanists,en,en,en,en,ecomes,en,en,ecomes,en,en,en,en,echames,en,en,e,e,en,e,en,e,e",
+   "chosen_answer": "ather  nt  r  t       t   t   t  d  d  n rs  t r  t       s, , , , , n, n, n, comes rs, , n, , n, n, n, n, n, , n, n, comes s, n, n, n, n, n, , , n, , n, chanists, n, n, n, n, comes, n, n, comes, n, n, n, n, chames, n, n, , , n, , n, ,",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeathbrangeeeteeeteeteeteeseeteeteeteeeteeenteededenereeses,e,e,e,e,e,e,e,en,e,en,en,en,e,en,en,en,e,en,e,en,e,e,en,e,en,e,e,e,e,e,e,e,e,e,ee,e,e,e,e,e,e,ee,e,e,e,e,e,e,e,e,ee,eeeaseeeteeeteeteeteeeteeseeseetee,e,e,e,en,en,en,en,en,en,e",
+   "chosen_answer": "athbrang   t   t  t  t  s  t  t  t   t   nte d d n r  s s, , , , , , , , n, , n, n, n, , n, n, n, , n, , n, , , n, , n, , , , , , , , , ,  , , , , , , ,  , , , , , , , , ,  ,   as   t   t  t  t   t  s  s  t  , , , , n, n, n, n, n, n,",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "ee,eeeaeeeeeeeeeeeeeeeeeeeeeeeeeiseeeteeteedeedendenderseeteeteedeedendereedereederedereerseeteet,e,e,e,en,e,en,echanols,en,ecomeses,en,en,en,ecomes?",
+   "chosen_answer": ",   a            e            is   t  t  d  d nd nd rs  te t  d  d nd r  d r  d r d r  rs  te t, , , , n, , n, chanols, n, comes s, n, n, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeadeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeseeteeeeteeeeteeeetes?",
+   "chosen_answer": "ad    eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeees  t    t    t    t s?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "eelledeereetedereeteeseeteeteeeteedeeedenseeteeteededenerseetses.",
+   "chosen_answer": "ll d  r  ted r  te s  t  t   t  d   d ns  t  t  d d n rs  ts s.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeateeeeeateeeeeteeeteeeeteeeeteeeeteeeeteeeeteeffish,e,e,en,e,en,en,en,en,en,en,e,en,en,en,en,en,en,en,en,en,en,en,ecomese,e,en,en,en,en,en,en,en,en,en,ecomeses,en,en,en,en,e,en,en,en,en,en,en,ecomes,en,en,en,en,encle?",
+   "chosen_answer": "at     at     t   t    t    t    t    t    te ffish, , , n, , n, n, n, n, n, n, , n, n, n, n, n, n, n, n, n, n, n, comes , , n, n, n, n, n, n, n, n, n, comes s, n, n, n, n, , n, n, n, n, n, n, comes, n, n, n, n, ncle?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "eeeeatherseetereeteeeeeeeeeeeeeeteeseeteeetees,e,en,en,en,ecomes?",
+   "chosen_answer": "athers  t r  t              t  s  t   t  s, , n, n, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeateeeeateeeeeteeeetionseeteeteedeedeedereedeeedeedeedeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeteeteeteeeteeeteet?",
+   "chosen_answer": "at    at     t    tions  t  t  d  d  d r  d   d  d  d   eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeet  t  t   t   t  t?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "eeeeeatoeseeteeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeseeteeeeteeeeteneeeteetee?",
+   "chosen_answer": "ato s  t     eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeees  t    t    t n   t  t  ?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "eedealledeeredeeedeeeteeteeteeteeeteeseeteeeteeseses,e,e,e,en,en,ecomes?",
+   "chosen_answer": "d all d  r d   d   t  te t  t   t  s  t   t  s s s, , , , n, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "eeeeaseeeteeeeteeeeteeeeteeeeteeeeteeeeeteeeeteeeetee,e,en,e,en,en,en,en,e,en,ecomeser,ends?",
+   "chosen_answer": "as   t    t    t    t    t    t     t    te   te , , n, , n, n, n, n, , n, comes r, nds?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "eeelepereaeeedeeeedeeeeeeeteeeeteeeteedeedeedeedeedeeeeeeeeeeeeseeeteeseseetses,e,en,en,ecomes,en,en,en,ecomes?",
+   "chosen_answer": "l p r a   d    d      et    t   t  d  d  d  d  d   eeeeeeeees   t  s s  ts s, , n, n, comes, n, n, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "eeeeaeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeoeneerseeeteeeeeeeeeeteetees.",
+   "chosen_answer": "a                                  eo n  rs   t          t  t  s.",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "eeeeaseeeteeeeteeeeeeeeeeeeeeeeeeereeteedeedenerseetereeteeses,en,en,en,en,ecomes?",
+   "chosen_answer": "as   t    t               e   r  t  d  d n rs  t r  te s s, n, n, n, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "eeeleedeeeteeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeseeteeeeteeeeteeeeteeeethbrakeseeeteeteeete?",
+   "chosen_answer": "l  d   te   eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeees  t    t    t    t    thbrakes   t  t   te?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "eelledeeedereeteeeeeeeedeeedeeedeeedeeeteeeteeeteeeeeeeenteedeedendereeedereedeedenerseetereetees,e,en,en,ences,en,e,en,ecomes,en,en,en,echanaces,en,en,en,en,ecomes,en,en,ecomes,en,ecie,en,ecomes,en,en,e,en,e,en,en,en,en,ecomes,en,en,en,en,ecom",
+   "chosen_answer": "ll d   d r  te       d   d   d   d   t   t   t        nte d  d nd r   d r  d  d n rs  ter  te s, , n, n, nces, n, , n, comes, n, n, n, chanaces, n, n, n, n, comes, n, n, comes, n, cie, n, comes, n, n, , n, , n, n, n, n, comes, n, n, n, n, com",
+   "answer_finished": false,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "eeelephanteeteeteeseeeteeteeseseeteeteeses,e,e,en,en,ecomes?",
+   "chosen_answer": "l phant  te t  s   t  t  s s  t  t  s s, , , n, n, comes?",
+   "answer_finished": true,
+   "seconds_to_first_key": 0.1,
+   "names_subject": false
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+ans_c_s1 | answer.py circuit --seed 1 --passes 10 --after-story
+ans_c_s2 | answer.py circuit --seed 2 --passes 10 --after-story
+ans_c_s3 | answer.py circuit --seed 3 --passes 10 --after-story
+ans_g_s1_lr002 | answer.py gru --seed 1 --lr 0.002 --passes 10
+ans_g_s1_lr005 | answer.py gru --seed 1 --lr 0.005 --passes 10
+ans_g_s2_lr002 | answer.py gru --seed 2 --lr 0.002 --passes 10
+ans_g_s2_lr005 | answer.py gru --seed 2 --lr 0.005 --passes 10
+ans_g_s3_lr002 | answer.py gru --seed 3 --lr 0.002 --passes 10
+ans_g_s3_lr005 | answer.py gru --seed 3 --lr 0.005 --passes 10
+test_c_s1 | answer.py test --seed 1 --wait
+test_c_s2 | answer.py test --seed 2 --wait
+test_c_s3 | answer.py test --seed 3 --wait
+test_g_s1 | answer.py test --kind gru --seed 1 --wait
+test_g_s2 | answer.py test --kind gru --seed 2 --wait
+test_g_s3 | answer.py test --kind gru --seed 3 --wait
+speak_s1 | answer.py speak --seed 1 --wait
+speak_s2 | answer.py speak --seed 2 --wait
+speak_s3 | answer.py speak --seed 3 --wait
+speak_s1_skip_top | answer.py speak --seed 1 --wait --layout skip_top
+speak_s2_skip_top | answer.py speak --seed 2 --wait --layout skip_top
+speak_s3_skip_top | answer.py speak --seed 3 --wait --layout skip_top
+END

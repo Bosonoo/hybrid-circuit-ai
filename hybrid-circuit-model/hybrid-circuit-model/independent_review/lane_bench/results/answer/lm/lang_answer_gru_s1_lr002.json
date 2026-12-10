@@ -1,0 +1,99 @@
+{
+  "name": "answer_gru_s1_lr002",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 3.304983966414993,
+      "held_out_bits": 2.4473858444314254,
+      "seconds": 23.80481729999883
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 2.175203765630722,
+      "held_out_bits": 1.864983357881245,
+      "seconds": 47.07150960000581
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.7120376873016356,
+      "held_out_bits": 1.562415317485207,
+      "seconds": 70.70253050001338
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.4658554989099501,
+      "held_out_bits": 1.4114248093805815,
+      "seconds": 93.70964640000602
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.3287158924341202,
+      "held_out_bits": 1.3233425648588883,
+      "seconds": 116.89098520000698
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.244211070537567,
+      "held_out_bits": 1.2636711220992238,
+      "seconds": 139.92937920000986
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.1868516498804091,
+      "held_out_bits": 1.2215588971188194,
+      "seconds": 162.79553910001414
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.146765364408493,
+      "held_out_bits": 1.1951722408595837,
+      "seconds": 186.1036168000137
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.1193199098110198,
+      "held_out_bits": 1.1783268671286733,
+      "seconds": 209.15406810000422
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.1012259775400162,
+      "held_out_bits": 1.1680850135652643,
+      "seconds": 231.78803630001494
+    }
+  ],
+  "held_out_bits": 1.1680850135652643,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 231.7887030999991,
+  "finished": true,
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 1,
+    "vocab": 64
+  },
+  "sample": "Once upon a time when the sun is in a home, in, birds clothes, and make sure often stapting.\n\nQ: What is a farmer?\nA: A walming is game of a walking them that flews and colors in cakes.\n\nQ: What do people do at the lood?\nA: Poppor is a polder that are made from glass water to make it some help wish stored drink fro"
+}

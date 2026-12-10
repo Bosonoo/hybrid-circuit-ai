@@ -1,0 +1,18 @@
+[circuit_copy_k4_own_typed_s1] {'task': 'copy', 'keys': 4, 'lens': [1, 2, 3], 'echo': 'own', 'typed': True, 'window': 40, 'lanes_in': 21}, size 77,188, 1500 updates, 64 words, 2 threads
+    upd   100/1500 loss=1.2858 words_right_pct=0.0 avg=0.0 grad med 0.0726 max 0.2416 clipped 0.0% | 44s
+    upd   200/1500 loss=0.8412 words_right_pct=0.0 avg=0.0 grad med 0.0502 max 0.2655 clipped 0.0% | 89s
+    upd   300/1500 loss=0.7914 words_right_pct=0.0 avg=0.0 grad med 0.0614 max 0.1634 clipped 0.0% | 134s
+    upd   400/1500 loss=0.5713 words_right_pct=0.0 avg=0.0 grad med 0.092 max 0.2773 clipped 0.0% | 179s
+    upd   500/1500 loss=0.3367 words_right_pct=0.0 avg=0.0 grad med 0.1822 max 0.7045 clipped 0.0% | 226s
+    upd   600/1500 loss=0.2215 words_right_pct=0.0 avg=0.0 grad med 0.1657 max 1.0138 clipped 1.0% | 268s
+    upd   700/1500 loss=0.1989 words_right_pct=0.0 avg=0.0 grad med 0.2094 max 1.0077 clipped 1.0% | 307s
+    upd   800/1500 loss=0.1715 words_right_pct=0.0 avg=0.0 grad med 0.1447 max 0.8026 clipped 0.0% | 345s
+    upd   900/1500 loss=0.1576 words_right_pct=0.0 avg=0.0 grad med 0.1398 max 0.5708 clipped 0.0% | 383s
+    upd  1000/1500 loss=0.1302 words_right_pct=0.0 avg=0.0 grad med 0.1457 max 0.8888 clipped 0.0% | 420s
+    upd  1100/1500 loss=0.0823 words_right_pct=0.0 avg=0.0 grad med 0.1557 max 0.9465 clipped 0.0% | 456s
+    upd  1200/1500 loss=0.0874 words_right_pct=5.47 avg=0.0 grad med 0.1503 max 0.7059 clipped 0.0% | 492s
+    upd  1300/1500 loss=0.1072 words_right_pct=0.0 avg=0.0 grad med 0.1239 max 0.4219 clipped 0.0% | 529s
+    upd  1400/1500 loss=0.0736 words_right_pct=10.94 avg=5.47 grad med 0.0912 max 0.3057 clipped 0.0% | 566s
+    upd  1500/1500 loss=0.0559 words_right_pct=5.47 avg=5.47 grad med 0.0633 max 0.2377 clipped 0.0% | 602s
+  => [circuit_copy_k4_own_typed_s1] 602s unseen: {"words_right_pct": 6.64, "symbols_right_pct": 38.74, "key_before_cue_pct": 0.0, "too_few_keys_pct": 0.0, "too_many_keys_pct": 0.0, "keys_per_second_on_right_words": 7.14, "n": 512}
+exit=0

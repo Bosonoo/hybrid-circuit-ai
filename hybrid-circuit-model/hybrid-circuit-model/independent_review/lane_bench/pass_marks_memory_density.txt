@@ -1,0 +1,94 @@
+PASS MARKS AND PREDICTIONS: HOW DENSELY THE CIRCUIT CAN HOLD WHAT IT HAS SEEN
+Written Thursday 10 December 2026, 5:53 am, by Claude (an AI assistant made by Anthropic), before memory_density.py
+exists. The owner asked: "can we work on increasing the actual density of the thought vector store? Its a wave so it
+should be able to be made close to infinatly dense shoult it?", and chose to measure the memory first.
+
+THE QUESTION
+How many bits can the circuit hold per inner point, and how much does noise take away? A voltage is continuous, so
+with no noise at all one point could in principle hold any number of levels. In practice the number of levels it can
+tell apart is set by noise, by leaks, and by how precisely practice can set a level and read it back. Nothing in the
+project has measured this yet (reports/01_verification_2026-12-04.md: no experiment stores something and reads it
+back later). This test measures before anything tries to raise it.
+
+THE TEST: STORE AND READ BACK
+- A string of L symbols, each one of 16 (4 bits), arrives one symbol per beat on 16 lanes. Then 10 quiet beats
+  (0.2 s). Then a read-back lane comes on for 3 beats; at the end of the third, the network names every symbol of
+  the string at once: L groups of 16 readout points, and the highest point in each group is its answer.
+- Every string is equally likely, and practice and test strings are drawn fresh, so remembering which strings came
+  up in practice cannot help.
+- The readout points hear only the inner points: not the input lanes, not each other. Whatever crosses the gap is
+  held by the inner points. (On the bench the output points normally hear everything, which would let a large
+  readout layer hold the string itself.) The standard network's readout is likewise one layer reading its state.
+- 16 inner points; the standard network (GRU) has 16 units. One state value per point in both.
+- Loads: L = 2, 4, 8, 12 and 16, offering 8, 16, 32, 48 and 64 bits (0.5 to 4 bits per inner point).
+- Noise: none, and 0.01 V per beat (1% of the 1 V range), added to every inner and readout point in practice and in
+  test, spread evenly over the beat's steps, voltages kept between 0 and 1 V. The GRU gets the same share of its
+  range: 0.02 per beat on its -1 to 1 state.
+- Bits held, per position: from the share p of right answers over 16 choices, the least information that accuracy
+  can carry (Fano's inequality): 4 - h(p) - (1 - p) log2(15) bits, where h is the binary entropy; never below 0.
+  Summed over the positions. Scored on 2,048 fresh strings at 4 steps per beat.
+- Capacity: the most bits held at any load. Bits per inner point: capacity / 16.
+- Seeds 1, 2 and 3; circuit and GRU at every load and noise level. Practice budget: written below after a timing
+  check, before the runs.
+- Also reported, no marks: the same networks tested at 8 steps per beat, and with the gap stretched to 1 s (50 beats)
+  without further practice.
+
+MARKS
+ Validity: with no noise, the GRU holds at least 90% of the offered bits at L = 2 on all three seeds. If it does not,
+   the test says nothing about the circuit.
+ M1 (denser than one bit a point): with no noise, the circuit's capacity is more than 16 bits on all three seeds.
+ M2 (much denser): with no noise, more than 32 bits (2 bits per inner point) on all three seeds.
+ M3 (noise): with 0.01 V of noise, the circuit keeps at least half its noise-free capacity, on all three seeds.
+ Reported beside the marks: circuit against GRU, capacity per point, seed by seed.
+
+PREDICTIONS
+ 1. M1 passes: 40%.
+ 2. M2 passes: 15%.
+ 3. M3 passes: 60%.
+ 4. The GRU's noise-free capacity beats the circuit's on all three seeds: 75%.
+ 5. The GRU holds more than 2 bits per unit with no noise (mean of the seeds): 50%.
+ 6. Noise takes a larger share of the circuit's capacity than of the GRU's (mean of the seeds): 45%.
+
+BUDGET (added 6:05 am, after the self-test and a timing check, before any run)
+- 4,000 updates of 64 strings for every run. Learning rates and schedule as on the bench: the circuit through
+  recipe.py with the fixed start (--rest-every 0), as in freq_dev.py; the GRU through lane_bench.train.
+- To save time, the circuit's readout points are stepped on their own (memory_density.py, NoisyCircuit._step): the
+  same sums as exp6's step_exact, leaving out the links that are always zero, because nothing hears the readout
+  points and they hear only the inner points. The self-test checks it against the bench's own step: the loss is
+  identical and the gradients agree to within 5 parts in a million. This made the 16-symbol load about 3 times
+  faster. Timing, with round 3 of the keyboard work still running: 0.2 to 0.7 s per update, about 15 to 50 minutes
+  a run.
+- The GRU also runs at loads 24 and 32 (96 and 128 bits), so that its ceiling shows if it holds more than 64 bits;
+  about a minute each. These can only raise the GRU's capacity, which makes predictions 4 and 5 easier to come true;
+  the circuit's marks are not affected.
+- 2 threads a run, 8 runs at a time; the longest runs first.
+
+RESULT (all 72 runs finished 7:45 am; table and marks: results/memory_density/digest.txt, from
+python -I -B memory_density.py digest results/memory_density)
+Capacity, the most bits held at any load (Fano, from the share of right answers), seeds 1 / 2 / 3:
+ circuit, no noise      9.6 / 11.7 / 10.7   (0.60 to 0.73 bits per inner point; best at load 4, 16 bits offered)
+ circuit, 0.01 V noise  8.0 / 10.9 / 10.2
+ GRU, no noise         12.0 /  8.5 /  9.7   (best at load 4 too)
+ GRU, 0.02 noise        9.4 /  7.3 /  8.9
+Marks:
+ Validity FAILS. The GRU held 6.8 / 7.6 / 7.0 of the 8 bits at load 2 (92.6 / 98.1 / 93.7% of symbols right); the
+   mark asked for 7.2 on every seed. By the rule written above, the test says nothing about the circuit's density as
+   such: with this practice, even the standard network does not reliably hold two symbols.
+ M1 fails, M2 fails (the circuit's best is 9.6 to 11.7 bits, not more than 16).
+ M3 passes: noise takes 9% of the circuit's capacity on average (16, 7 and 5% by seed).
+Predictions: 1 right (leaned no), 2 right, 3 right, 4 wrong (the GRU beat the circuit on seed 1 only), 5 wrong (0.63
+bits per unit; leaned even), 6 right (the circuit lost 9%, the GRU 15%).
+What else the table shows:
+ - Both networks hold LESS in total as the load grows past 16 bits (the circuit falls from about 11 bits at load 4
+   to 4 to 5 bits at load 16; the GRU to about 5 bits at loads 16 to 32). A store with a fixed capacity would stay
+   at its capacity, so this is the practice failing to find a code for a long string, not a fixed size of store.
+ - Counting partial knowledge (bits_from_probabilities: what the network's own probabilities give away), the circuit
+   holds 19 to 22 bits at loads 12 and 16, the GRU 11 to 13. The circuit narrows symbols down more than the GRU,
+   but this measure was not named in the marks.
+ - Stretching the wait from 0.2 s to 1 s, without further practice, leaves 0 to 3 bits in both networks. Neither
+   holds anything still; both keep it as activity tuned to the practised timing.
+ - 8 steps per beat changes nothing for the circuit (within 0.2 bits).
+Reading: the density measured here is set by how these networks learn, not by noise and not by anything particular
+to the circuit; the standard network does no better. The test cannot show how dense a circuit could be until
+something in it can hold a level still and the practice can find a dense code. Next: hold points (a point that a
+switch can cut off, so it keeps its charge), tested on this same task.

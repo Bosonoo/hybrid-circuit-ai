@@ -1,0 +1,99 @@
+{
+  "name": "answer_gru_s2_lr002",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 3.3900718186352705,
+      "held_out_bits": 2.54420616752223,
+      "seconds": 24.13445209999918
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 2.2846173644065857,
+      "held_out_bits": 1.9869210751433122,
+      "seconds": 47.22596360000898
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.839564061164856,
+      "held_out_bits": 1.6951168618704144,
+      "seconds": 70.10042020000401
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.6070144522190093,
+      "held_out_bits": 1.5438889421914752,
+      "seconds": 93.3226192999864
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.4745543211698533,
+      "held_out_bits": 1.4503006903748763,
+      "seconds": 116.23224109999137
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.3914837962388993,
+      "held_out_bits": 1.3929427297491777,
+      "seconds": 139.1232960000052
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.3372121095657348,
+      "held_out_bits": 1.3555061754427458,
+      "seconds": 162.28699409999535
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.3013026422262193,
+      "held_out_bits": 1.3319234440201206,
+      "seconds": 186.23337159998482
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.2779628801345826,
+      "held_out_bits": 1.3177274967494763,
+      "seconds": 209.55683809999027
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.262465364933014,
+      "held_out_bits": 1.3077587830392938,
+      "seconds": 232.03069469999173
+    }
+  ],
+  "held_out_bits": 1.3077587830392938,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 232.0313710999908,
+  "finished": true,
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 2,
+    "vocab": 64
+  },
+  "sample": "Once upon a time of plays of ant like to eat and sometimes easillated to go to the peperies.\n\nQ: What does a crob heavy?\nA: A poal is made of to 20 meanation. They are a tree with milk metal sere food, and it can live in when water. It warms to hear others and parts up and animals and make sure the givers.\n\nQ: Wher"
+}

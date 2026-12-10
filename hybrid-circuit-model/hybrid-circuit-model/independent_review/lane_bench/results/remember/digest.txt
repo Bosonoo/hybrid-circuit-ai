@@ -1,0 +1,55 @@
+Can the circuit learn to use a memory? (pass_marks_remember.txt)
+M1: own question cheaper than another subject's in >= 75% of new pairings.  M2: names the subject in >= 50% and >= 3x the control.
+
+A today's circuit, seed 1: held-out 1.3613800549859845 bits/char; 249 min of training; 0 updates skipped
+  M1 50.75% -> FAIL;  M2 1.12% vs 0.37% -> FAIL;  subject word saves 0.037 bits
+  answers: 97.06% real words (C1, mark 90%), median 111.5 characters
+  new subjects: own cheaper 47.37%, named 0.0%;  other pattern: own cheaper 71.27%
+  silence before "A:": 1 s: M1 52.24%, named 0.0%, saves 0.02 bits; 2 s: M1 52.61%, named 0.0%, saves 0.02 bits; 5 s: M1 49.63%, named 0.37%, saves 0.023 bits
+  typed through the line: 99.974% keys as chosen, 8.123 keys/s, 84.38% finished, subject named in 0.0%
+    Q: Is an ant a good pet?  ->  You can use the fire that can kitains that sometimes and a big, but the sun animals that makes a loud, and a big singy.
+    Q: How big is a bat?  ->  A teach is a big body and maching to see to eating things treats that we a green store that help the size of they are a big body bread things to do.
+    Q: Can a bear swim?  ->  The sun is a little big ball.
+
+B High-Z memory, seed 1: held-out 1.3447911216824981 bits/char; 250 min of training; 0 updates skipped
+  M1 53.36% -> FAIL;  M2 1.12% vs 0.0% -> FAIL;  subject word saves 0.037 bits
+  answers: 96.86% real words (C1, mark 90%), median 142.5 characters
+  new subjects: own cheaper 45.18%, named 0.44%;  other pattern: own cheaper 76.87%
+  silence before "A:": 1 s: M1 51.12%, named 0.37%, saves 0.073 bits; 2 s: M1 50.75%, named 1.12%, saves 0.219 bits; 5 s: M1 51.49%, named 1.12%, saves 0.142 bits
+  typed through the line: 99.987% keys as chosen, 8.146 keys/s, 81.25% finished, subject named in 0.0%
+    Q: Is an ant a good pet?  ->  A cabbage is a soft, like a big called a big crunchy.
+    Q: How big is a bat?  ->  A pig is a big, color uses a little brown or of mover and make people who love to the eat the fircis safe and lots of a big and are small and comes from the sun in the sun and can be a fireful the sc
+    Q: Can a bear swim?  ->  Yes, a camel is a big, or a soft, and they are friend.
+
+C notebook, seed 1: held-out 1.3544602511841004 bits/char; 409 min of training; 0 updates skipped
+  M1 63.06% -> FAIL;  M2 0.75% vs 0.37% -> FAIL;  subject word saves 0.513 bits
+  answers: 95.36% real words (C1, mark 90%), median 136.0 characters
+  new subjects: own cheaper 50.88%, named 2.19%;  other pattern: own cheaper 86.94%
+  silence before "A:": 1 s: M1 64.55%, named 1.12%, saves 0.492 bits; 2 s: M1 62.69%, named 1.12%, saves 0.465 bits; 5 s: M1 60.45%, named 0.75%, saves 0.415 bits
+  typed through the line: 100.0% keys as chosen, 8.149 keys/s, 87.5% finished, subject named in 0.0%
+    Q: Is an ant a good pet?  ->  Yes, a chicken is a small high and strupping with the water or a lot of fun and make it can be a shover that helps you can be a strong, in the sun it or something them in the sky.
+    Q: How big is a bat?  ->  A pig is a big sound in the sometem and a special and the creamy fruits and sour store that helps us seeday fish that live in the resting and also starful and animals and they can be a fire or the sc
+    Q: Can a bear swim?  ->  Yes, a camel is a big dog and it work and can see it need that can swim. We need they're lot of the sand.
+
+D held letters, seed 1: held-out 1.3265344529270995 bits/char; 262 min of training; 0 updates skipped
+  M1 72.01% -> FAIL;  M2 2.61% vs 0.75% -> FAIL;  subject word saves 1.487 bits
+  answers: 96.29% real words (C1, mark 90%), median 111.0 characters
+  new subjects: own cheaper 62.28%, named 0.0%;  other pattern: own cheaper 86.19%
+  silence before "A:": 1 s: M1 72.76%, named 2.24%, saves 1.525 bits; 2 s: M1 72.39%, named 1.12%, saves 1.506 bits; 5 s: M1 70.15%, named 1.49%, saves 1.466 bits
+  typed through the line: 100.0% keys as chosen, 8.102 keys/s, 87.5% finished, subject named in 4.17%
+    Q: Is an ant a good pet?  ->  A pairor a good pet and can be a good pet. They are good for you, to see a good pet because that is a good pet.
+    Q: How big is a bat?  ->  A turt is a great to 12 inches. They need to the ocean.
+    Q: Can a bear swim?  ->  Yes, a staron is a swim.
+
+G GRU, seed 1: held-out 0.992896145413244 bits/char; 4 min of training; 0 updates skipped
+  M1 98.88% -> PASS;  M2 44.78% vs 0.37% -> FAIL;  subject word saves 13.149 bits
+  answers: 94.95% real words (C1, mark 90%), median 90.0 characters
+  new subjects: own cheaper 95.61%, named 0.88%;  other pattern: own cheaper 93.66%
+  silence before "A:": 1 s: M1 98.88%, named 47.01%, saves 13.182 bits; 2 s: M1 99.25%, named 45.15%, saves 13.147 bits; 5 s: M1 99.25%, named 46.27%, saves 12.997 bits
+  typed through the line: 99.962% keys as chosen, 8.13 keys/s, 96.88% finished, subject named in 58.33%
+    Q: Is an ant a good pet?  ->  Yes, an ant is a good pet. They are gentle, and easy to learn about and strong.
+    Q: How big is a bat?  ->  A bat is about 100 conse the world, and then you because ot even sounds.
+    Q: Can a bear swim?  ->  Yes, a beaver can swim!
+
+What seed 1 decides (rule fixed in pass_marks_remember.txt):
+  2. G passes, D fails: the circuit cannot use even a signal held in front of it.

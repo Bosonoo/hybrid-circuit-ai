@@ -1,0 +1,270 @@
+18:24:02 all H seed 1
+H s1: 2,019,970 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 1750 planned; lr 0.002
+18:29:34 update    25/1750  pass  0.14  train 4.919 bits/char  7.30 s/update     3.0 min
+18:32:25 update    50/1750  pass  0.29  train 4.132 bits/char  7.08 s/update     5.9 min
+18:35:53 update    75/1750  pass  0.43  train 3.426 bits/char  7.49 s/update     9.4 min
+18:39:23 update   100/1750  pass  0.57  train 3.006 bits/char  7.72 s/update    12.9 min
+18:42:47 update   125/1750  pass  0.71  train 2.814 bits/char  7.81 s/update    16.3 min
+18:45:58 update   150/1750  pass  0.86  train 2.632 bits/char  7.78 s/update    19.4 min
+18:49:22 update   175/1750  pass  1.00  train 2.479 bits/char  7.83 s/update    22.8 min
+18:52:30 update   200/1750  pass  1.14  train 2.367 bits/char  7.80 s/update    26.0 min
+18:55:11 update   225/1750  pass  1.29  train 2.239 bits/char  7.64 s/update    28.7 min
+18:58:47 update   250/1750  pass  1.43  train 2.199 bits/char  7.74 s/update    32.3 min
+19:02:08 update   275/1750  pass  1.57  train 2.064 bits/char  7.77 s/update    35.6 min
+19:05:34 update   300/1750  pass  1.71  train 2.023 bits/char  7.81 s/update    39.0 min
+19:08:06 update   325/1750  pass  1.86  train 1.872 bits/char  7.68 s/update    41.6 min
+19:10:59 update   350/1750  pass  2.00  train 1.877 bits/char  7.62 s/update    44.5 min
+19:13:43 update   375/1750  pass  2.14  train 1.834 bits/char  7.55 s/update    47.2 min
+19:16:08 update   400/1750  pass  2.29  train 1.658 bits/char  7.44 s/update    49.6 min
+19:18:46 update   425/1750  pass  2.43  train 1.765 bits/char  7.38 s/update    52.2 min
+19:21:11 update   450/1750  pass  2.57  train 1.629 bits/char  7.29 s/update    54.7 min
+19:24:41 update   475/1750  pass  2.71  train 1.555 bits/char  7.35 s/update    58.2 min
+19:27:21 update   500/1750  pass  2.86  train 1.376 bits/char  7.30 s/update    60.8 min
+19:30:00 update   525/1750  pass  3.00  train 1.451 bits/char  7.25 s/update    63.5 min
+19:32:44 update   550/1750  pass  3.14  train 1.295 bits/char  7.22 s/update    66.2 min
+19:34:42 update   575/1750  pass  3.29  train 1.272 bits/char  7.11 s/update    68.2 min
+19:36:32 update   600/1750  pass  3.43  train 1.174 bits/char  7.00 s/update    70.0 min
+19:38:34 update   625/1750  pass  3.57  train 1.187 bits/char  6.92 s/update    72.0 min
+19:42:00 update   650/1750  pass  3.71  train 1.169 bits/char  6.97 s/update    75.5 min
+19:45:20 update   675/1750  pass  3.86  train 1.112 bits/char  7.01 s/update    78.8 min
+19:49:01 update   700/1750  pass  4.00  train 1.123 bits/char  7.07 s/update    82.5 min
+19:52:40 update   725/1750  pass  4.14  train 1.096 bits/char  7.13 s/update    86.1 min
+19:56:31 update   750/1750  pass  4.29  train 1.015 bits/char  7.20 s/update    90.0 min
+20:00:29 update   775/1750  pass  4.43  train 1.070 bits/char  7.27 s/update    94.0 min
+20:04:04 update   800/1750  pass  4.57  train 1.002 bits/char  7.32 s/update    97.5 min
+20:07:53 update   825/1750  pass  4.71  train 1.003 bits/char  7.37 s/update   101.4 min
+20:11:00 update   850/1750  pass  4.86  train 0.987 bits/char  7.38 s/update   104.5 min
+20:13:41 update   875/1750  pass  5.00  train 0.998 bits/char  7.35 s/update   107.2 min
+  held out: 1.0372 bits/char
+20:17:01 update   900/1750  pass  5.14  train 0.954 bits/char  7.35 s/update   110.2 min
+20:19:22 update   925/1750  pass  5.29  train 0.934 bits/char  7.30 s/update   112.6 min
+20:21:57 update   950/1750  pass  5.43  train 0.945 bits/char  7.27 s/update   115.2 min
+20:24:21 update   975/1750  pass  5.57  train 0.907 bits/char  7.23 s/update   117.6 min
+20:26:40 update  1000/1750  pass  5.71  train 0.936 bits/char  7.19 s/update   119.9 min
+20:29:12 update  1025/1750  pass  5.86  train 0.876 bits/char  7.17 s/update   122.4 min
+20:31:26 update  1050/1750  pass  6.00  train 0.896 bits/char  7.12 s/update   124.7 min
+20:33:47 update  1075/1750  pass  6.14  train 0.875 bits/char  7.09 s/update   127.0 min
+20:36:05 update  1100/1750  pass  6.29  train 0.896 bits/char  7.05 s/update   129.3 min
+20:38:06 update  1125/1750  pass  6.43  train 0.838 bits/char  7.00 s/update   131.3 min
+20:39:51 update  1150/1750  pass  6.57  train 0.849 bits/char  6.94 s/update   133.1 min
+20:41:37 update  1175/1750  pass  6.71  train 0.833 bits/char  6.88 s/update   134.8 min
+20:43:25 update  1200/1750  pass  6.86  train 0.853 bits/char  6.83 s/update   136.6 min
+20:45:21 update  1225/1750  pass  7.00  train 0.850 bits/char  6.79 s/update   138.6 min
+20:47:35 update  1250/1750  pass  7.14  train 0.814 bits/char  6.76 s/update   140.8 min
+20:50:04 update  1275/1750  pass  7.29  train 0.817 bits/char  6.74 s/update   143.3 min
+20:52:09 update  1300/1750  pass  7.43  train 0.839 bits/char  6.71 s/update   145.4 min
+20:54:30 update  1325/1750  pass  7.57  train 0.796 bits/char  6.69 s/update   147.7 min
+20:56:51 update  1350/1750  pass  7.71  train 0.821 bits/char  6.67 s/update   150.1 min
+20:59:00 update  1375/1750  pass  7.86  train 0.814 bits/char  6.64 s/update   152.2 min
+21:00:55 update  1400/1750  pass  8.00  train 0.780 bits/char  6.61 s/update   154.1 min
+21:02:54 update  1425/1750  pass  8.14  train 0.804 bits/char  6.57 s/update   156.1 min
+21:04:42 update  1450/1750  pass  8.29  train 0.740 bits/char  6.53 s/update   157.9 min
+21:06:40 update  1475/1750  pass  8.43  train 0.816 bits/char  6.50 s/update   159.9 min
+21:08:28 update  1500/1750  pass  8.57  train 0.786 bits/char  6.47 s/update   161.7 min
+21:10:17 update  1525/1750  pass  8.71  train 0.776 bits/char  6.43 s/update   163.5 min
+21:12:10 update  1550/1750  pass  8.86  train 0.776 bits/char  6.40 s/update   165.4 min
+21:14:17 update  1575/1750  pass  9.00  train 0.783 bits/char  6.38 s/update   167.5 min
+21:15:55 update  1600/1750  pass  9.14  train 0.760 bits/char  6.34 s/update   169.1 min
+21:17:32 update  1625/1750  pass  9.29  train 0.797 bits/char  6.30 s/update   170.7 min
+21:19:06 update  1650/1750  pass  9.43  train 0.732 bits/char  6.27 s/update   172.3 min
+21:20:41 update  1675/1750  pass  9.57  train 0.787 bits/char  6.23 s/update   173.9 min
+21:22:22 update  1700/1750  pass  9.71  train 0.793 bits/char  6.20 s/update   175.6 min
+21:23:53 update  1725/1750  pass  9.86  train 0.741 bits/char  6.16 s/update   177.1 min
+21:25:20 update  1750/1750  pass 10.00  train 0.742 bits/char  6.12 s/update   178.6 min
+  held out: 0.8766 bits/char
+trained
+[H s1] new pairing: {"n": 265, "own_cheaper_pct": 99.25, "bits_per_char_own": 1.0702, "bits_per_char_other": 1.4198, "subject_saving_bits": 16.01, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 85.66, "names_subject_pct": 20.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 20.0, "real_words_pct": 93.84, "answer_chars_median": 68.0}
+[H s1] new subject: {"n": 228, "own_cheaper_pct": 97.81, "bits_per_char_own": 1.1887, "bits_per_char_other": 1.7065, "subject_saving_bits": 21.803, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 87.72, "names_subject_pct": 17.11, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 19.74, "real_words_pct": 92.21, "answer_chars_median": 63.0}
+[H s1] new pairing, 1 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 1.0282, "bits_per_char_other": 1.401, "subject_saving_bits": 16.943, "n_subject": 261, "names_subject_pct": 27.17, "names_subject_when_asked_about_another_pct": 0.0}
+[H s1] new pairing, 2 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 1.0259, "bits_per_char_other": 1.4031, "subject_saving_bits": 17.129, "n_subject": 261, "names_subject_pct": 31.7, "names_subject_when_asked_about_another_pct": 0.0}
+[H s1] new pairing, 5 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 1.0252, "bits_per_char_other": 1.4075, "subject_saving_bits": 17.331, "n_subject": 261, "names_subject_pct": 26.42, "names_subject_when_asked_about_another_pct": 0.38}
+  Q: Is an ant a good pet?
+  A: I allo drewer in the sky.
+  Q: How big is a bat?
+  A: I can call a bat that you can use in one clouds or a peace of a peace of a peace of a pear. It's usually green and can be used in many from the baty.
+  Q: Can a bear swim?
+  A: Can comes from a plant called a magic thick can be beather.
+  Q: How many legs does a beaver have?
+  A: We can be your favorite strunking your comping dessire they are some often soup.
+  Q: What sound does a bee make?
+  A: The lee sounds, a bee lives and a bee liver.
+tested
+[speak H s1] {"keys_registered": 7795, "keys_as_chosen_pct": 100.0, "keys_per_second": 8.12, "keys_per_second_lowest_row": 8.0, "stalls": 0, "rows": 32}  names the subject 33.33%
+  Q: Is an ant a good pet?
+  typed: It's a good source of vegetable that can help you wear or cooking food.
+  Q: How big is a bat?
+  typed: I can has a big hot.
+  Q: Can a bear swim?
+  typed: You can play with my friendly and help you with then make it something and can be used in staring by the air in a spice called a chird by treat.
+spoken
+Conversation with H (seed 1, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+GRU:     Hello! I'm here to help you with your questions and something?
+GRU:     Hello! I help you to and your bodies your questions. You can be and you want to antoy and help you with your favorite toy.
+
+you:      How are you?
+GRU:     I'm doing great, thanks that are a sweet and crunchy.
+GRU:     I'm doing great, thanks for asking your friends.
+
+you:      What is your name?
+GRU:     I like eaging about the sine sing our feet.
+GRU:     I'm here to help you toy the fish some fruit something in the sky.
+
+you:      What does a cat eat?
+GRU:     A cat eats fruits, leaves, and small animals.
+GRU:     A cat eats heavy fach that are from the song on the seave from the sea.
+
+you:      Where does a tiger live?
+GRU:     A tiger lives in a field.
+GRU:     A tiger lives in a field.
+
+you:      What sound does a cow make?   [held out]
+GRU:     A cow makes a soft, sound like a loud.
+GRU:     A cow makes a soft, colorfly sound.
+
+you:      Can a duck swim?
+GRU:     Yes, a duck can swim.
+GRU:     Yes, a duck can swim.
+
+you:      What color is a banana?   [held out]
+GRU:     A banana is a red color.
+GRU:     A banana is a big, round ball or brown color.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, an apple is a fruit that is good for you.
+GRU:     Yes, an apple is a good source of care and salads, and care too sutars to help you fun to the hasty and fun to allond to help you stay healthy.
+
+you:      What is a hammer for?
+GRU:     A hammer is a tasty thing that helps us so preser their hamms long noise, playing other playing a hammers.
+GRU:     A hammer is a small beak that helps you travel and get to special or and cook.
+
+you:      What does a doctor do?   [held out]
+GRU:     A doctor is a big, fruit that has a strong animal that can help us stey and make strong miterals.
+GRU:     A doctor is a person who likes to build and create a bakery or a home.
+
+you:      Who works at the bakery?
+GRU:     The baker works at the bakery people who help us like the bakery, and the some fealing it the bakery.
+GRU:     The bakery works at the bakery space and the bakery, who works there staring the animals and the make the leaves.
+
+you:      Why is the sun important?
+GRU:     The sun is important because it can make the sun and the sun is the big pees. They are long things that people go to eat your feet and the sun.
+GRU:     The sun is important because it helps us see the sun and the sun is the wind.
+
+you:      Tell me about elephants.
+GRU:     A elephant is a big bark and wands to play with a strong. They are food like a size or a special tool that some is a small deep. It's a special tool to play with mall things like tiny peach from one
+GRU:     Lleppers are people who help us take care of the trephing the animals, like toys, and toys. They are usually red or other things that are special dark or a special care of a special stup your hands.
+
+you:      What color is a zebra?
+GRU:     A zebra is a blue color.
+GRU:     A zebra is a big colored fruit.
+
+you:      What does a farmer do?
+GRU:     A farmer is a person who helps people be your feet and control and them the farm with its often farm.
+GRU:     A farmer is a person who helps people and animals and comfortable.
+
+you:      Where do you keep a toothbrush?
+GRU:     You keep a toothbrush in your pocket or a pocket or a packet come.
+GRU:     You keep a toothbrush in your kitchen.
+
+you:      What is cheese made from?
+GRU:     Cheese is made from milk, which are green creamy dilnow the sart of in to play and in the milk and the sun.
+GRU:     Cheese is made from sugar and water.
+
+you:      Good night!
+GRU:     Good night, sweetie. I'm harp not the same the same with a big hot.
+GRU:     Good night! How was your day for you?
+
+you:      Thank you!
+GRU:     I'm here to help you with your questions.
+GRU:     I'm helpy for you.
+
+you:      What does a penguin eat?   [held out]
+GRU:     A penguin eats fluts and small animals.
+GRU:     A penguin eats fruits like peapute, and arearst called a pencil called a teacher tall.
+
+you:      What color is a parrot?   [held out]
+GRU:     A parrot is a big, red bary with a big, round animal.
+GRU:     A parrot is a brown color.
+
+you:      What is a guitar for?   [held out]
+GRU:     A guitar is a special toy that helps people fun things like pust and sungy places like a car or a roon or feel cares.
+GRU:     A guitar is a piece of plastic that helps you find our homes and sounds, like a big box with a special toy to make share ald them play with a lot of daste cloud.
+
+you:      Tell me about the airport.   [held out]
+GRU:     The airport is a place where people go to scare we can see things with your famo in the air. It's like a big spoter that can be playing a sun. It's like a big for that you can play with the store sho
+GRU:     The airport is a big black with a little animal that comes from a lot of things. They are bag black and water that shows eat it to be the big store body. It's a big black dishing that is soll who hel
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pinea os a fruit.
+GRU:     A pinea is a fruit.
+
+you:      What does a librarian do?   [held out]
+GRU:     A librarini does an mick on their beants and plays.
+GRU:     A librarian bay signto to seed things that are not water and explore the sun around a lot of dear things that have a long hands and wearh homes.
+
+you:      I drew a picture today!   [held out]
+GRU:     That's a picture today.
+GRU:     I drew a picture today.
+
+you:      Do you like rain?   [held out]
+GRU:     Yes, I do! Rain is a friendly and string.
+GRU:     Yes, I do like rain!
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+GRU:     :::::::::::::!:::!:::G::::::::::::::::::G:::::::::::::::::C:::::::::F::::::::::::::::::R::::::::GG:::::::::::::G:::::::::::::::C:::::::::::::::::::G::::::::::::::::::::::::::::::::::::::::::::::::::::
+you:      What does a cat eat?
+GRU:     :::::::G::::::::::RRFGRGNG!G2GGGGGGGR!JFNGGGHGR335GGFGGGGGG1GGP!RFGGGGGGGGGG!GSGGG!NFGGFG!N!G!CFGFGCLGG!GGNG!GG!GNNGG!FGNGGCNGGG!NG!GG!GGGGNGGLGGGGGG!GGGGGG3GGGGGGGRFGGG3GNGGGNP!LGGGGG!GG!NGSGDNNGGGGG
+you:      What color is a parrot?   [held out]
+GRU:     GGGNFGG33GGGGG!RRYRFGFRGN!3RGGGLGGGGRLGGGRGGGGRGGGG1LGN3GGGGRGGG!FGGGRGRNGGGGGGGGLGNGLG!NGGGGGGGGGGGGGGG!GGGRGGGGG!FNGNGNGGGGGGNCGGGLRGFGGGGGGGGGGGGGGGG!GGGRGGC!GGG3GGGGGGGGGGNGGGGGGGGGGGGGG2GGGGGGGGG
+you:      Where does a tiger live?
+GRU:     GGGGGGGFGGGRGGGGGFFRGGGGNGGGGGGGGGGGGGGGGGGGGGGGGGLGGGGGGGG!GGG!GRGGLNGG3GGGG3RGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGGGNNGGGGGG!GGGGGGGGGGGGGGGGGCGGGGFGGG3GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+you:      What does a librarian do?   [held out]
+GRU:     GGGRGGGGGGGGGGGGGGGGGGGGGGG!LGGGG3GGGGGGLGGGGGFGGGGPGG4GGGGGGGGGGGGGGGGGGGGGGGGGGGRLFGGGGGGGGGGGGGGGGGGFGNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG4GGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGG3GGGGG3GGGGGGGGGGGG2GNGGGG
+you:      Can a duck swim?
+GRU:     GGGGGGGGGRGGGG3P3GGGGGGGGGGGGGGGGGGGGGGGGGGGGGPGG1RGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGLGGGGGGGG3GGGGGGGRFGGGGGGGGGGGG!GGGGGGGGGGNNGGGGGLGGGGGGGGGGGGGGGGGGGGGGGGGGFGGG!
+you:      What is a guitar for?   [held out]
+GRU:     GGFGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGFGGGGPGGGGGGGGGGGGGGGGGGGGGGGGFGGGGGGGPGG3GGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGG!GGGGGGGGGGGFGGNGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+you:      Tell me about elephants.
+GRU:     GGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGG!GGRGGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG!GGGGGGGGGGGGGGLGGGGGGGGGGGGGGGFGGGG4GGGGGGGGGGGGGGGGGGGGGGGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGGGGGLRRGG
+you:      What sound does a cow make?   [held out]
+GRU:     GGGGGGNGGGGGGGGGGGGGGGGGC2GGGGGGGGGGGGGGGGGGGGGG1GGGGGGGGGGLGGGGGGL3GGGGGGGGGGGGGGGGGGGGGGGGGRGGGGGGGGGGRGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGNGGGGG3GGGGGGGGGGGGGGGGGGGGGGMGGNG3LGGGGGGGGGGG!GGGGGGG
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     FGGGGGGRGGGG2LGGGGGGGGGGGGGGG3GGGGGG!GGGGGGGRGRGGGGGGGGLGGGGGGGGGGG2NGGGGLGGGGGGGGGRRGGGGGGGGGGG2GGGGGGGGGGGGGGGGGGGGGRGGGGGGGGGGLGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGRGGGGGGGG
+you:      Thank you!
+GRU:     GGGGGGGGGR43GG3GGGGGPGGGG2GGGGLRGGGGGGGGGGGGGGGGGGRGG3GG3GGGGGGGGGGGGGGGGLGGGGGGGGNGGGGGGGGGGGGGGGGGGGGRRGGGGGGGGPGGGGGGGGGGGGGGGGGGGGGGGGG2GG!GGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGGGGG2
+you:      Good night!
+GRU:     GGGGGGGGLGGGGGGGGGRRGGGGGGGGGGNGGGGRGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGG2GGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGFGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGGGGGG
+
+you:      Hello!
+GRU:     :::::::::::::::::::::N:::::::::G:::::::::::::::::::::::::::::::::::::::C::::::::::::::::::::::::3:::::::::::::::::::::::::G:::::::::R:::::GG:::::::G::::::::::::::N:::::::::::::::R:::::::::::::::G:::::
+you:      What does a cat eat?
+GRU:     ::::::::::::::::::RFRNGGGGGGGGGG1GG!GGGGGPGGG!RGG!NG!GRGG!RGN!GGGNN!R!!NFGGGG!GG!3GGGNG!GGGCGGGGGGGGNGGG!FNNGY!NGGGGGNG!GNGGGGG3RNGGGGGGGGGRzFNNGGGGGGGG!GGNGG!LFGGLFLGGGGGGGGGNGGGGGFGGG!GNGGGGGGGG!GFG
+you:      What color is a parrot?   [held out]
+GRU:     GGGG3FCGGGGGGGRGGGGGGGGG2RGG!RGGGGGGGGGGGGGNGGGGGGGGG!GGGGGGGGGGGGGGGGRGGG!GGGGGGGGGGFGGG!GGGGGGGNGGGGGG3GGRGGGGGG2GGGGGFGGGGGGGGGGGGFCGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGNGGGGGGGG1FG3LGGMRGGGGGGGGGGG
+you:      Where does a tiger live?
+GRU:     GNGGGG!NGGGGGPGGGG!PGGGGLGFSGGGGRNGGGGGGGGGGGGGGGGGGGGGPGGG!GGGGGGGGGGG!GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGRGGGSGGGGGGGGGG3GRGGGGGNG2GGGGGGGGRRGGGGGGGGGGGGGGGGRGGGGGGGGGGGG
+you:      What does a librarian do?   [held out]
+GRU:     GGGGGG!GGGNGGGGGRGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGNGG!GGGGGGGGGFGGGGGGGGGGGGGG33GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGGGGGGGGGLGGPGGGGGGGGGGGGGGGGGGGG
+you:      Can a duck swim?
+GRU:     NGGRFFFG2RRFGGGGGGGGGGGGG5GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGNGGGGGGGGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GRGGFGGGGGNGGGGGGGG3RG1FGGGGGGGGGGGGGG
+you:      What is a guitar for?   [held out]
+GRU:     3GGGGGGLGGGGGGRGGGGGGGGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGLGGGGGGGGGGG3GGGGGGGGGGGG3LLGGGGGFGGGGGGNGGGGGGGGGGGGGGFNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GLGGGGGGGGGGGGGG3GGGGGGGGGGGNG
+you:      Tell me about elephants.
+GRU:     GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGG3GGGG3G4GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGLGGGGGGGGGGFGGGGGGGGJG1GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGG
+you:      What sound does a cow make?   [held out]
+GRU:     RFGCGGGGGGGGGGGGGGGGGG2GGGGGGGGGGGGGGGNGG!GGGGGGGGGGGGGGGGGGGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGLGGGGGGGGGGLGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3RGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGLGGGGGGGGGG
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     GGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGLGGGGGGGGGGGGGGGGGGGGGGGGG!GGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGG3G3GGRRSGGGGGGGGGPFRGGGRGGGGGGGGGGG3RGGGGGGGGGGGGGGGGGG1GGRGGGGG2GGGGG!GGGGG3GGGGGGGGGGGGGGG!GGGG
+you:      Thank you!
+GRU:     G2GGRGGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGGGRGGLGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+you:      Good night!
+GRU:     GG2GGGGFGGGGGGGGGGGGGGGGGGGGGGGGGRGGGGGGGGGGGGG3GGGG2GGGGGGGGGGGGGGRGGGGG2GGGGGGGGGGGNGGGGGGGGGGGGGGRGGGRGGGGGGGGGGGGGGGGGGPGGGGGGGGGGGGGGGG3GGGGGGGGGGGG33GRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+
+
+exit=0

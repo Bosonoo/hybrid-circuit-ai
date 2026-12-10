@@ -1,0 +1,302 @@
+{
+ "name": "followup_E_s1",
+ "arm": "E",
+ "seed": 1,
+ "data": "turns",
+ "temperature": 0.5,
+ "sets": {
+  "new pairing": {
+   "n": 234,
+   "names_subject_pct": 39.74,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 50.43,
+   "first_answer_names_subject_pct": 79.91,
+   "real_words_pct": 95.26,
+   "finished_pct": 91.45,
+   "examples": [
+    {
+     "first": "Where does an ant live?",
+     "said_first": "An ant lives in a box in a big and and can be and the piece and the ponds of the places.",
+     "follow": "Is it a good pet?",
+     "said": "An ant a ran and ant good the pet and antions.",
+     "full_question": "Is an ant a good pet?"
+    },
+    {
+     "first": "Where does a bat live?",
+     "said_first": "A bat lives in a bat of up things.",
+     "follow": "How big is it?",
+     "said": "A bat is a bat of make the other and stat you water to be the chee it swim.",
+     "full_question": "How big is a bat?"
+    },
+    {
+     "first": "How many legs does a bear have?",
+     "said_first": "A bear is have to care in a bear that can ben has a soften and salader of a to have of a special and can special that can be forth a good for your has fun that can have your made of a big that can fo",
+     "follow": "Can it swim?",
+     "said": "Yes, a bear is a special and can be the a special and can small and special and of the often and it's a big make to the others.",
+     "full_question": "Can a bear swim?"
+    },
+    {
+     "first": "Tell me about beavers.",
+     "said_first": "A beavers are where you use food on the trees. They are special where on the works in the with the with play where you water that play where it on the grass that is a beautiment that the ground.",
+     "follow": "How many legs does it have?",
+     "said": "A beautiment is a big carry a big, but it the grounds of eat, and a see it the with a see it the with a toys, and a long a big, friends that can't can food.",
+     "full_question": "How many legs does a beaver have?"
+    },
+    {
+     "first": "Where does a bee live?",
+     "said_first": "A bee lives in a beetle and cabbe cook fly that also to sit to stion.",
+     "follow": "What sound does it make?",
+     "said": "A bee is a great to the our the size of a beetle to store to can even to the trees, and the size of a beetle around to the size of a big cook that swim.",
+     "full_question": "What sound does a bee make?"
+    },
+    {
+     "first": "What does a butterfly eat?",
+     "said_first": "A butterfly eats a lot of a dacket and people store the ground that the ground.",
+     "follow": "What color is it?",
+     "said": "A butterfly is a blace with a big bowl that grow in the ground.",
+     "full_question": "What color is a butterfly?"
+    },
+    {
+     "first": "Is a camel a good pet?",
+     "said_first": "Rcamel is a good pet?",
+     "follow": "What sound does it make?",
+     "said": "A camel is a good pet.",
+     "full_question": "What sound does a camel make?"
+    },
+    {
+     "first": "What does a cat eat?",
+     "said_first": "A cat eats are a cat the person with a special like a grass and make sand carrooms.",
+     "follow": "Where does it live?",
+     "said": "A cat is a cat and form the size of the size of a person and soft and a perforly that pasty the size of the size of size of a big a room. It's a room the size of a size of a scars.",
+     "full_question": "Where does a cat live?"
+    },
+    {
+     "first": "How many legs does a cheetah have?",
+     "said_first": "A cheetah has four legs.",
+     "follow": "What color is it?",
+     "said": "A cheetah has a milk, which is a green and cook food or or a picaull dog.",
+     "full_question": "What color is a cheetah?"
+    },
+    {
+     "first": "Can a chicken swim?",
+     "said_first": "Yes, a chicken can swim.",
+     "follow": "How many legs does it have?",
+     "said": "A chicken is sweet and can swim.",
+     "full_question": "How many legs does a chicken have?"
+    },
+    {
+     "first": "Tell me about cows.",
+     "said_first": "A cows are soft and the soft and come to the softel made often eat.",
+     "follow": "What sound does it make?",
+     "said": "An it cows.",
+     "full_question": "What sound does a cow make?"
+    },
+    {
+     "first": "What does a crab eat?",
+     "said_first": "A crab eats are color.",
+     "follow": "What color is it?",
+     "said": "A crab eats that can be a color for prote souce of store or a cat of they are like a good a color.",
+     "full_question": "What color is a crab?"
+    },
+    {
+     "first": "What does a crocodile eat?",
+     "said_first": "A crocodile eats a lot of play make?",
+     "follow": "Where does it live?",
+     "said": "A crocodile eats and lon the sweet and can flower.",
+     "full_question": "Where does a crocodile live?"
+    },
+    {
+     "first": "Is a crow a good pet?",
+     "said_first": "Yes, a crow is a good pet.",
+     "follow": "Where does it live?",
+     "said": "A crow is a good pet?",
+     "full_question": "Where does a crow live?"
+    },
+    {
+     "first": "Can a deer swim?",
+     "said_first": "A deer can swim.",
+     "follow": "How big is it?",
+     "said": "A deer can be a deer and can be a deer under that can be the put they really can body fruit that can be haver of it can be the size of the size of a big to the size of a pircon or a picion that can b",
+     "full_question": "How big is a deer?"
+    }
+   ]
+  },
+  "new subject": {
+   "n": 207,
+   "names_subject_pct": 35.75,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 49.28,
+   "first_answer_names_subject_pct": 68.12,
+   "real_words_pct": 93.66,
+   "finished_pct": 89.86,
+   "examples": [
+    {
+     "first": "How big is a bird?",
+     "said_first": "A bird is a big space who work or cook that work in the small and every the warm for from the ground on the size of the size of a big make the water the size of cook that can be every the size of a b",
+     "follow": "What does it eat?",
+     "said": "A bird?",
+     "full_question": "What does a bird eat?"
+    },
+    {
+     "first": "How big is a bird?",
+     "said_first": "A bird is a birding to safe and can big strong and the sumals and can find or play flay friend.",
+     "follow": "Where does it live?",
+     "said": "It's a big or big and and the sumals of the sumals or a big strong.",
+     "full_question": "Where does a bird live?"
+    },
+    {
+     "first": "Can a bird swim?",
+     "said_first": "A bird can swim.",
+     "follow": "What sound does it make?",
+     "said": "A bird is make to keep a big plastic can swim.",
+     "full_question": "What sound does a bird make?"
+    },
+    {
+     "first": "How many legs does a bird have?",
+     "said_first": "A bird has because it has a big shop.",
+     "follow": "Can it swim?",
+     "said": "Yes, a big shop and a good has a gas a field.",
+     "full_question": "Can a bird swim?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bird lives in the sourc.",
+     "follow": "What color is it?",
+     "said": "A bird lives in the sural source of about the sand live it tasty and strong many sit.",
+     "full_question": "What color is a bird?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bird lives in a big, the little on the a big, beaution and strong or in the ocean.",
+     "follow": "How big is it?",
+     "said": "A bird is a big to help you people where seeding to play where size of flowers.",
+     "full_question": "How big is a bird?"
+    },
+    {
+     "first": "Is a bird a good pet?",
+     "said_first": "Yes, a bird is a good pet.",
+     "follow": "Tell me more about them.",
+     "said": "Yes, a bird is a green or a good pet?",
+     "full_question": "Tell me about birds."
+    },
+    {
+     "first": "What sound does a bird make?",
+     "said_first": "A bird makes a bird by people where people and eat.",
+     "follow": "Is it a good pet?",
+     "said": "A bird is make a big beautiment and or sound of water and around a big, and can and make a big, like a big, or painting a loud that lot of brown or a big and a tream inters.",
+     "full_question": "Is a bird a good pet?"
+    },
+    {
+     "first": "Tell me about birds.",
+     "said_first": "It's about the suning a swan where you can get and spiner.",
+     "follow": "How many legs does it have?",
+     "said": "About is a yellow with a sanday.",
+     "full_question": "How many legs does a bird have?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A hippo lives in the others and station.",
+     "follow": "What does it eat?",
+     "said": "A hippers are a big car by grass and car body made of a room.",
+     "full_question": "What does a hippo eat?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "Yes, a hippo is a good pet with care of flow or a big, or a big, like a big, strong.",
+     "follow": "Where does it live?",
+     "said": "A hippo is a good pet or tall, white.",
+     "full_question": "Where does a hippo live?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "Yes, a hippo is a good pet?",
+     "follow": "What sound does it make?",
+     "said": "A hippo is a green and it pets of grow in the pets, where tall a creat prote.",
+     "full_question": "What sound does a hippo make?"
+    },
+    {
+     "first": "What sound does a hippo make?",
+     "said_first": "A hippo makes a sound, the a hipping a sound.",
+     "follow": "Can it swim?",
+     "said": "A hippe a sound.",
+     "full_question": "Can a hippo swim?"
+    },
+    {
+     "first": "What does a hippo eat?",
+     "said_first": "A hippo is a big, sweet and a get and stories.",
+     "follow": "What color is it?",
+     "said": "A big, and a hard or a big color.",
+     "full_question": "What color is a hippo?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A hippo lives in a hard to store.",
+     "follow": "How big is it?",
+     "said": "A hippo is a big car body cow for you store to store the sugar books that the plasty the sugar the sugar and get to the sugar to help us to play find and for a lot of care, and are the sugar the suga",
+     "full_question": "How big is a hippo?"
+    }
+   ]
+  }
+ },
+ "session": {
+  "takes": 16,
+  "turns": 12,
+  "subject_lines": 9,
+  "names_subject_in_session_pct": 21.53,
+  "names_subject_from_rest_pct": 79.86,
+  "loops_pct": 39.58,
+  "loops_from_rest_pct": 8.33,
+  "real_words_pct": 96.03,
+  "finished_pct": 75.52,
+  "examples": [
+   {
+    "q": "Hello!",
+    "said": "Can a good pet?"
+   },
+   {
+    "q": "What does a cat eat?",
+    "said": "A cat pets is a tree."
+   },
+   {
+    "q": "What color is a parrot?",
+    "said": "A cat is a lot of the sound and a fruit that wear they are a great wind it's a yummy the ground that swim."
+   },
+   {
+    "q": "Where does a tiger live?",
+    "said": "A cat is a great a great with a special called a lot of small and a lot of color."
+   },
+   {
+    "q": "What does a librarian do?",
+    "said": "A lot a lot a great with a live insects, like a small small and helps us where they are big, colorful food, and special and special and a lot of to a mear the mixing a plastle the kit ball and small"
+   },
+   {
+    "q": "Can a duck swim?",
+    "said": "A live is a small and forest to live it strong and with the ground."
+   },
+   {
+    "q": "What is a guitar for?",
+    "said": "A small are a see the mixing and grow in the strumer the ground."
+   },
+   {
+    "q": "Tell me about elephants.",
+    "said": "Can is a big the ground."
+   },
+   {
+    "q": "What sound does a cow make?",
+    "said": "A cow makes a cow made of food."
+   },
+   {
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "said": "A cow is a vegetable by learning sound."
+   },
+   {
+    "q": "Thank you!",
+    "said": "What is a cow big intable who help the water or make to care and salader and places."
+   },
+   {
+    "q": "Good night!",
+    "said": "The salade or play when it wears the salader."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+22:44:47 test B seed 1
+[B s1] new pairing: {"n": 268, "own_cheaper_pct": 53.36, "bits_per_char_own": 1.4676, "bits_per_char_other": 1.4688, "subject_saving_bits": 0.037, "n_subject": 264, "own_cheaper_than_other_pattern_pct": 76.87, "names_subject_pct": 1.12, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.37, "real_words_pct": 96.86, "answer_chars_median": 142.5}
+[B s1] new subject: {"n": 228, "own_cheaper_pct": 45.18, "bits_per_char_own": 1.8297, "bits_per_char_other": 1.8339, "subject_saving_bits": 0.046, "n_subject": 225, "own_cheaper_than_other_pattern_pct": 76.32, "names_subject_pct": 0.44, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.44, "real_words_pct": 96.69, "answer_chars_median": 153.5}
+[B s1] new pairing, 1 s of silence: {"own_cheaper_pct": 51.12, "bits_per_char_own": 1.4668, "bits_per_char_other": 1.4681, "subject_saving_bits": 0.073, "n_subject": 264, "names_subject_pct": 0.37, "names_subject_when_asked_about_another_pct": 0.75}
+[B s1] new pairing, 2 s of silence: {"own_cheaper_pct": 50.75, "bits_per_char_own": 1.5004, "bits_per_char_other": 1.5073, "subject_saving_bits": 0.219, "n_subject": 264, "names_subject_pct": 1.12, "names_subject_when_asked_about_another_pct": 0.37}
+[B s1] new pairing, 5 s of silence: {"own_cheaper_pct": 51.49, "bits_per_char_own": 1.5705, "bits_per_char_other": 1.5759, "subject_saving_bits": 0.142, "n_subject": 264, "names_subject_pct": 1.12, "names_subject_when_asked_about_another_pct": 0.75}
+  Q: Is an ant a good pet?
+  A: A cabbage is a soft, like a big called a big crunchy.
+  Q: How big is a bat?
+  A: A pig is a big, color uses a little brown or of mover and make people who love to the eat the fircis safe and lots of a big and are small and comes from the sun in the sun and can be a fireful the sc
+  Q: Can a bear swim?
+  A: Yes, a camel is a big, or a soft, and they are friend.
+  Q: How many legs does a beaver have?
+  A: A shoe is used by people with a find and has white food that legs. They are sweet and can be a round on the sun wear the diners, and to make a lot of other and a tools.
+  Q: What sound does a bee make?
+  A: A crab lives in a big, special in the singer from head, and it's fruit. It's like a big brown or a special you with a string to care of the size of plastic. It's like a special plants to help your do
+tested
+exit=0

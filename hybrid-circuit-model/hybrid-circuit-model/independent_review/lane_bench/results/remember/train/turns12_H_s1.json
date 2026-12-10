@@ -1,0 +1,104 @@
+{
+ "config": {
+  "arm": "H",
+  "seed": 1,
+  "batch": 128,
+  "passes": 2.0,
+  "cut": 128,
+  "sil_max": 50,
+  "lr": 0.0005,
+  "steps": [
+   2,
+   4
+  ],
+  "nodes": null,
+  "hidden": 768,
+  "records": 22444,
+  "data": "turns12",
+  "init_from": "turns_H_s1",
+  "turns": {
+   "max_turns": 12,
+   "follow_share": 0.5,
+   "max_heard": 1536,
+   "group": 20
+  }
+ },
+ "trainable": 2019970,
+ "history": [
+  {
+   "update": 175,
+   "passes": 1.0,
+   "held_out_bits": 0.8819354460014613
+  },
+  {
+   "update": 350,
+   "passes": 2.0,
+   "held_out_bits": 0.8734033030693223
+  }
+ ],
+ "log": [
+  {
+   "update": 25,
+   "train_bits": 0.7312
+  },
+  {
+   "update": 50,
+   "train_bits": 0.7257
+  },
+  {
+   "update": 75,
+   "train_bits": 0.7083
+  },
+  {
+   "update": 100,
+   "train_bits": 0.7087
+  },
+  {
+   "update": 125,
+   "train_bits": 0.7054
+  },
+  {
+   "update": 150,
+   "train_bits": 0.6772
+  },
+  {
+   "update": 175,
+   "train_bits": 0.7056
+  },
+  {
+   "update": 200,
+   "train_bits": 0.6827
+  },
+  {
+   "update": 225,
+   "train_bits": 0.6867
+  },
+  {
+   "update": 250,
+   "train_bits": 0.6906
+  },
+  {
+   "update": 275,
+   "train_bits": 0.6803
+  },
+  {
+   "update": 300,
+   "train_bits": 0.6751
+  },
+  {
+   "update": 325,
+   "train_bits": 0.6792
+  },
+  {
+   "update": 350,
+   "train_bits": 0.6734
+  }
+ ],
+ "updates": 350,
+ "planned": 350,
+ "seconds": 1873.8003026999995,
+ "skipped": 0,
+ "finished": true,
+ "peak_GB": 1.8857264518737793,
+ "held_out_bits": 0.8734033030693223
+}

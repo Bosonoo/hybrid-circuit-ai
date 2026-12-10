@@ -1,0 +1,18 @@
+[circuit_see_k4_none_typed_s1] {'task': 'see', 'keys': 4, 'lens': [1, 2, 3], 'echo': 'none', 'typed': True, 'window': 40, 'lanes_in': 25}, size 79,260, 1500 updates, 64 words, 2 threads
+    upd   100/1500 loss=1.1619 words_right_pct=0.0 avg=0.0 grad med 0.1252 max 0.311 clipped 0.0% | 44s
+    upd   200/1500 loss=0.8397 words_right_pct=0.0 avg=0.0 grad med 0.2271 max 0.9158 clipped 0.0% | 89s
+    upd   300/1500 loss=0.7117 words_right_pct=0.0 avg=0.0 grad med 0.2583 max 0.763 clipped 0.0% | 135s
+    upd   400/1500 loss=0.3451 words_right_pct=0.0 avg=0.0 grad med 0.2322 max 0.9894 clipped 0.0% | 180s
+    upd   500/1500 loss=0.1955 words_right_pct=19.53 avg=5.47 grad med 0.2086 max 0.6378 clipped 0.0% | 228s
+    upd   600/1500 loss=0.1586 words_right_pct=0.0 avg=5.47 grad med 0.3538 max 1.0307 clipped 2.0% | 270s
+    upd   700/1500 loss=0.0844 words_right_pct=41.02 avg=45.31 grad med 0.4515 max 1.0856 clipped 1.0% | 309s
+    upd   800/1500 loss=0.0605 words_right_pct=51.95 avg=64.84 grad med 0.379 max 0.9974 clipped 0.0% | 347s
+    upd   900/1500 loss=0.0643 words_right_pct=75.0 avg=64.84 grad med 0.3415 max 0.8968 clipped 0.0% | 385s
+    upd  1000/1500 loss=0.0274 words_right_pct=75.0 avg=75.0 grad med 0.2088 max 0.7211 clipped 0.0% | 422s
+    upd  1100/1500 loss=0.0168 words_right_pct=82.81 avg=75.0 grad med 0.1883 max 0.7577 clipped 0.0% | 458s
+    upd  1200/1500 loss=0.0177 words_right_pct=89.45 avg=75.0 grad med 0.2077 max 0.7918 clipped 0.0% | 494s
+    upd  1300/1500 loss=0.0126 words_right_pct=81.64 avg=86.72 grad med 0.1633 max 0.8415 clipped 0.0% | 531s
+    upd  1400/1500 loss=0.0122 words_right_pct=94.92 avg=91.8 grad med 0.1462 max 0.9559 clipped 0.0% | 568s
+    upd  1500/1500 loss=0.0103 words_right_pct=100.0 avg=91.8 grad med 0.1588 max 0.3302 clipped 0.0% | 604s
+  => [circuit_see_k4_none_typed_s1] 604s unseen: {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "key_before_cue_pct": 0.0, "too_few_keys_pct": 0.0, "too_many_keys_pct": 0.0, "keys_per_second_on_right_words": 7.24, "n": 512}
+exit=0

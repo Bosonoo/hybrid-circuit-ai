@@ -1,0 +1,109 @@
+{
+ "practice_questions": 40,
+ "small_talk_lines": 50,
+ "practice_answers": 276,
+ "dropped_answers": 4,
+ "test_questions": 28,
+ "by_set": {
+  "new pairing": 10,
+  "new subject": 10,
+  "small talk new": 8
+ },
+ "text_chars": 29463,
+ "test_chars": 2220,
+ "test_share": 0.0753,
+ "teacher_names_subject_pct": {
+  "new pairing": 100.0,
+  "new subject": 100.0
+ },
+ "minutes": 1.9,
+ "teacher": "SmolLM2-360M-Instruct",
+ "system_prompt": "You are a friendly helper talking with a young child. Answer in one or two short, simple sentences.",
+ "samples_per_question": 10,
+ "examples": [
+  "Q: What color is a bear?\nA: A bear is brown.\n\n",
+  "Q: What does a bee eat?\nA: A bee eats nectar, which is like a sweet juice from flowers.\n\n",
+  "Q: I am sad.\nA: I'm really sad.\n\n",
+  "Q: What color is a beaver?\nA: A beaver is a brown animal.\n\n",
+  "Q: What does an ant eat?\nA: An ant eats food, like leaves, seeds, and insects, to grow strong and healthy.\n\n",
+  "Q: Where does a beaver live?\nA: A beaver lives in a forest. They have tunnels and dams to make their homes.\n\n",
+  "Q: Why do we sleep?\nA: Sleep is when we rest and our bodies heal. It helps us feel rested and ready to play.\n\n",
+  "Q: I am bored.\nA: I'm feeling bored, but I'm not sure what to do. Can you help me come up with some ideas?\n\n",
+  "Q: Who are you?\nA: I am a helpful assistant. I can help you with any questions you have. What would you like to ask?\n\n",
+  "Q: Can you count to five?\nA: Yes, I can count to five. Can you please count to five with me?\n\n",
+  "Q: I am scared of the dark.\nA: I'm really scared of the dark, sweetie. I know you can't see anything, so I'm afraid that I won't be able to find you.\n\n",
+  "Q: Good night!\nA: Good night, sweetie! Bedtime is coming.\n\n"
+ ],
+ "test_examples": [
+  {
+   "q": "Is an ant a good pet?",
+   "a": "Yes, an ant is a good pet. They are small, friendly, and can be very helpful.",
+   "set": "new pairing"
+  },
+  {
+   "q": "Can a bear swim?",
+   "a": "Bears can swim, but they need to find a body of water to do so.",
+   "set": "new pairing"
+  },
+  {
+   "q": "What sound does a bee make?",
+   "a": "A bee makes a buzzing sound.",
+   "set": "new pairing"
+  },
+  {
+   "q": "What sound does a camel make?",
+   "a": "A camel makes a loud, rumbling sound.",
+   "set": "new pairing"
+  },
+  {
+   "q": "What color is a cheetah?",
+   "a": "A cheetah is a color that is a deep, rich brown.",
+   "set": "new pairing"
+  },
+  {
+   "q": "What does a bird eat?",
+   "a": "A bird eats insects, seeds, and fruits.",
+   "set": "new subject"
+  },
+  {
+   "q": "What sound does a bird make?",
+   "a": "A bird makes a chirping sound.",
+   "set": "new subject"
+  },
+  {
+   "q": "What color is a bird?",
+   "a": "A bird is a color that is white.",
+   "set": "new subject"
+  },
+  {
+   "q": "Tell me about birds.",
+   "a": "Birds are animals that fly and have feathers. They live in many places, like forests, deserts, and even in the sky!",
+   "set": "new subject"
+  },
+  {
+   "q": "How many legs does a bird have?",
+   "a": "A bird has 2 legs.",
+   "set": "new subject"
+  },
+  {
+   "q": "Good afternoon!",
+   "a": "Good afternoon! How can I help you today?",
+   "set": "small talk new"
+  },
+  {
+   "q": "What do you like to eat?",
+   "a": "I like to eat apples, bananas, and cookies.",
+   "set": "small talk new"
+  },
+  {
+   "q": "Can we be friends?",
+   "a": "Yes, we can be friends.",
+   "set": "small talk new"
+  },
+  {
+   "q": "I drew a picture today!",
+   "a": "I drew a picture of a sunny day.",
+   "set": "small talk new"
+  }
+ ]
+}

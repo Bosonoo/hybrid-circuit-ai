@@ -1,0 +1,59 @@
+{
+  "name": "talk_circuit_s1",
+  "kind": "circuit",
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "nodes": 1024,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 1,
+    "vocab": 64
+  },
+  "nodes": 1024,
+  "links": 1968064,
+  "trainable": 1971202,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.5657077431678772,
+      "held_out_bits": 1.6304134245841735,
+      "seconds": 3025.8442815999733
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.4863777494430541,
+      "held_out_bits": 1.5487091759199738,
+      "seconds": 5666.519589799951
+    }
+  ],
+  "held_out_bits": 1.5487091759199738,
+  "updates": 2884,
+  "planned_updates": 2884,
+  "seconds": 5666.519589799951,
+  "finished": true,
+  "chars_per_second": 6514.616143999468,
+  "peak_GB": 1.4992713928222656,
+  "gpu_free_GB_at_start": 6.9609375,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "held_out_by_steps_per_char": {
+    "2": 1.6040439874895158,
+    "4": 1.5487091759199738,
+    "8": 1.7175743592682706
+  },
+  "held_out_bits_half_step": 1.7175743592682706,
+  "sample": "Once upon a time there was a nice and realry and like their friendly for a with the one. One day, she loved to play back, and they can use the stick to look for Daddy and said, \"No, they went outside the store came! He has a big jar that she went to the skull. So very used but he was so happy and laughed. She was n"
+}

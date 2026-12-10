@@ -1,0 +1,2 @@
+turns_H_s1 | remember.py all --arm H --seed 1 --data turns --chunk 32 --gpu-mem-gb 1.8
+END

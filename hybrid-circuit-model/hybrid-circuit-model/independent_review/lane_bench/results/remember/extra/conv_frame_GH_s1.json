@@ -1,0 +1,78 @@
+{
+ "G": {
+  "new pairing": {
+   "n": 261,
+   "next_word_is_subject_pct": 44.06,
+   "examples": [
+    "Yes, an ~ astron is a good pet. Th",
+    "A ~ bat is about the size of",
+    "Yes, a ~ beaver can swim!",
+    "A ~ beaver has four legs.",
+    "A ~ bea hemp makes a shor \"p",
+    "A ~ butterfly is a brown col",
+    "A ~ camel makes a chirping s",
+    "A ~ cat lives in a forest.",
+    "A ~ cheetah is a black box w",
+    "A ~ chicken has four legs.",
+    "A ~ com tas eot louds on a f",
+    "A ~ crab is red."
+   ]
+  },
+  "new subject": {
+   "n": 220,
+   "next_word_is_subject_pct": 0.0,
+   "examples": [
+    "A ~ bison eats granseas and ",
+    "A ~ bison lives in a fig bec",
+    "A ~ bison makes a loud, shar",
+    "Yes, a ~ bison can swim.",
+    "A ~ bison is a white book wh",
+    "A ~ bison is small, but you ",
+    " ~ Bistrich is a place wher",
+    "Yes, a ~ bison is a good pet.",
+    "A ~ bison has ? legs.",
+    "A ~ heron eats fish.",
+    "A ~ hime lives in a hame a l",
+    "A ~ heron makes a \"mooth, sh"
+   ]
+  }
+ },
+ "H": {
+  "new pairing": {
+   "n": 261,
+   "next_word_is_subject_pct": 81.99,
+   "examples": [
+    "Yes, an ~ ant a good pet because i",
+    "A ~ bat is about the size of",
+    "Yes, a ~ bear can swim.",
+    "A ~ beaver has four legs.",
+    "A ~ bee makes a loud, thumpi",
+    "A ~ butterfly is red.",
+    "A ~ camel makes a soft sound",
+    "A ~ cat lives in the ocean.",
+    "A ~ cheetah is a big, rud br",
+    "A ~ chicken has four legs.",
+    "A ~ cow makes a color, shiny",
+    "A ~ crab is a big, round bla"
+   ]
+  },
+  "new subject": {
+   "n": 220,
+   "next_word_is_subject_pct": 67.73,
+   "examples": [
+    "A ~ bird eats grass and heal",
+    "A ~ bird lives in the ground",
+    "A ~ bird makes a loud \"hoool",
+    "Yes, a ~ bird can swim.",
+    "A ~ bird is a big cotton bir",
+    "A ~ big birds is about 10-15",
+    " ~ Birds are like big, stro",
+    "Yes, a ~ bird is a good pet.",
+    "A ~ bird has 4 legs.",
+    "A ~ hippo eats grass and pig",
+    "A ~ hippo lives in the ocean",
+    "A ~ hippo makes a soft, clic"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2 @@
+conv_C_s1 | remember.py all --arm C --seed 1 --data converse --bucket --gpu-mem-gb 2.4
+END

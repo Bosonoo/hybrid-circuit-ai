@@ -1,0 +1,6 @@
+rem_C_s1 | remember.py all --arm C --seed 1
+rem_A_s1 | remember.py all --arm A --seed 1
+rem_B_s1 | remember.py all --arm B --seed 1
+rem_D_s1 | remember.py all --arm D --seed 1
+rem_G_s1 | remember.py all --arm G --seed 1
+END

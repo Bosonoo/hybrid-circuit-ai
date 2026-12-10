@@ -1,0 +1,19 @@
+4421 practice questions (269 new pairings and 230 new subjects held out), 120 small-talk lines
+  32/4541 questions, 159 answers kept, 1 dropped, 0.2 min
+  672/4541 questions, 3337 answers kept, 23 dropped, 2.5 min
+  1312/4541 questions, 6532 answers kept, 28 dropped, 5.2 min
+  1952/4541 questions, 9725 answers kept, 35 dropped, 7.8 min
+  2592/4541 questions, 12893 answers kept, 67 dropped, 10.3 min
+  3232/4541 questions, 16092 answers kept, 68 dropped, 12.9 min
+  3872/4541 questions, 19287 answers kept, 73 dropped, 15.4 min
+  4512/4541 questions, 22936 answers kept, 79 dropped, 18.1 min
+{"system_prompt": "You are a friendly helper talking with a young child. Answer in one short, simple sentence.", "samples": 5, "small_talk_samples": 10, "max_new_tokens": 40, "practice_questions": 4421, "small_talk_lines": 120, "answers": 23214, "dropped": 91, "record_chars_median": 98.0, "record_chars_p95": 187.0, "records_over_129_pct": 27.91, "text_chars": 2478772, "test_questions": 501, "test_share": 0.02, "teacher_names_subject_pct": {"new pairing": 98.5, "new subject": 96.5}, "minutes": 19.4}
+  Q: How are you? | A: I'm doing great, thanks for asking!
+  Q: How big is a gerbil? | A: Gerbils are small, furry animals that are about the size of a mouse.
+  Q: Is a heron a good pet? | A: A heron is a good pet, but it needs a lot of space and water.
+  Q: Who works at the church? | A: The church's pastor.
+  Q: What sound does a woodpecker make? | A: A woodpecker makes a loud pecking sound.
+  Q: Where do you keep a motorcycle? | A: You know, a motorcycle is usually kept in a garage or a place where it can be safely stored.
+  Q: Can a moose swim? | A: Yes, a moose can swim.
+  Q: What sounds can you hear at the kitchen? | A: You can hear the sound of pots clanging and the clinking of dishes.
+exit=0

@@ -1,0 +1,120 @@
+ANSWERING: a small AI model taught into the circuit (10 December 2026, written before any code, by 8:30 am.
+Clock times in this file were corrected at 9:16 am from the files' own timestamps: the times first written here,
+9:15 and 9:50, were guesses, not read from the clock. The order of events is as written.)
+
+WHAT IS ASKED
+"Download and distil a little AI model into it and see if you can get it talking and answering." The circuit is
+taught by a real language model's answers (sequence-level distillation: the teacher writes the text, the circuit
+learns to write like it), then asked questions it has never seen, and its answers are typed out through the
+frequency line.
+
+THE TEACHER
+SmolLM2-360M-Instruct (Hugging Face, Apache-2.0; 362 million numbers, 724 MB, weights only, kept outside the
+repository at ~/Documents/data/models). Run on the graphics card in half precision with the system
+prompt "You are a friendly helper talking with a young child. Answer in one or two short, simple sentences."
+
+THE QUESTIONS (made by answer.py from word lists and question patterns, nothing downloaded)
+- Everyday subjects (animals, food, things, nature, places, people's jobs), each with the question patterns that
+  make sense for its kind ("What does a {x} eat?", "Where does a {x} live?", "What is a {x} for?", ...), plus a few
+  dozen small-talk lines ("Hello!", "How are you?", "Tell me a joke.").
+- About a tenth of the subjects are held out entirely ("new subjects"). For every other subject, one of its patterns
+  is held out ("new pairings": the subject and the pattern were both seen in practice, never together).
+- Practice text: 6 sampled answers per practice question (temperature 0.7, top-p 0.9), as
+  "Q: <question>\nA: <answer>\n\n". Test text: the teacher's single most likely answer (greedy) to every held-out
+  question, written after the practice text, inside the last 5% of the file that lang/train.py never trains on.
+
+THE STUDENT
+lang/circuit_lm.py's circuit, 1,024 nodes, trained by lang/train.py unchanged (vocabulary 64, 2 and 4 steps a
+character, 20 ms a character), seeds 1 to 3; passes set after a timing check (BUDGET, below).
+Ceiling: lang/baselines.py's GRU of the same size, lr 0.002 and 0.005, the better per seed, run unchanged; its weights
+are kept by answer.py (it replaces the name GRULM in baselines.py's module with a subclass that remembers the network
+it builds; the training is baselines.py's own code) so the GRU can take the same answering tests.
+
+MARKS (every seed must pass)
+- A1, it learns the text: held-out bits per character below the letter-pair floor.
+- A2: it closes at least half the gap between the floor and the GRU ceiling.
+- A3, it listens to the question: on the new pairings, the teacher's answer costs fewer bits after its own question
+  than after the same question about another subject of the same kind, in at least 75% of the questions.
+- A4, it answers what was asked: its own answers to the new-pairing questions (temperature 0.5, up to 200
+  characters, ending at the line break) name the question's subject in at least 50% of answers, and at least 3 times
+  as often as when it is asked the same question about another subject (the control: how often the subject turns up
+  when it was not asked about).
+- A5, it talks through the line: answers typed through the frequency keyboard (talk.py's closed loop and its
+  64-key circuit typist, same seed), at least 98% of keys as chosen and at least 3.3 keys a second.
+Reported, no mark: the same tests on the new subjects (it would have to copy a word it never practised); the teacher's
+own rate of naming the subject; the GRU on A3 and A4; 8 steps a character; 30 question-and-answer pairs verbatim, and
+the small-talk lines.
+
+BUDGET (added 8:38 am, after the self-test and a 40-question trial of the teacher, before the full text or any
+training)
+- The trial showed float16 breaks the teacher's sampling (invalid odds); it runs in bfloat16, its own format.
+- Text: about 1,855 practice questions x 10 answers + 50 small-talk lines x 20, about 2 million characters (the
+  exact count goes in the result). Test: about 270 new pairings, 230 new-subject questions and 8 new small-talk lines.
+- Circuits: 10 passes over the practice text. They start only after the story test's three language circuits finish,
+  as six at once do not fit in the card's 8 GB. GRU ceilings: 10 passes too, running meanwhile.
+- The tests and the typing through the line run as each seed's parts finish, on the card.
+
+PREDICTIONS
+- A1: 95%. A2: 60%. A3: 85%. A4: 50%. A5: 50% (it rests on the story test's typist, whose mark C1 is still open).
+- New subjects named in at least a quarter of answers: 20%.
+- The GRU beats the circuit on A4: 70%.
+- The answers read as on-topic, simple English with some broken words, and some wrong facts: no number.
+- 9:40 am: the story test's typists cannot reach their top key, where talk.py's registered layout puts the space
+  (pass_marks_talk.txt, same time). The typing test (A5) runs as registered and is judged on it; a second run per seed
+  with the "skip_top" layout is reported apart and counts for no mark. answer.py chat uses skip_top.
+- 11:12 am: the story test's language circuits for seeds 2 and 3 failed on the card at 8:35 am (pass_marks_talk.txt,
+  same time), so the answering circuits, which wait for all three, have not started. The GRU ceilings finished at
+  9:23 am. Nothing here changes: the answering circuits start on their own once the two story circuits finish
+  (about 40 minutes from now).
+
+RESULT (everything finished at 12:45 pm, every job exit 0; digest: answer.py digest, saved as results/answer/digest.txt;
+examples: results/answer/examples.txt; written down at 12:48 pm)
+
+The text: 19,523 practice answers from the teacher (27 dropped as empty or broken), 504 test questions (268 new
+pairings, 228 new subjects, 8 new small-talk lines), 2,493,850 characters; the teacher's own answers name the
+subject 98.5% of the time on the new pairings. The circuits trained 10 passes (1,850 updates) in about 61 minutes,
+three at once.
+
+Seeds 1 / 2 / 3:
+- Held-out bits per character (floor 3.236): circuit 1.303 / 1.289 / 1.311 (8 steps 1.455 / 1.449 / 1.469); GRU
+  1.168 / 1.308 / 1.199.
+- A1, below the floor: PASS.
+- A2, half the gap closed: 0.94 / 1.01 / 0.95. PASS.
+- A3, listens to the question (new pairings): its own question makes the teacher's answer cheaper than another
+  subject's question in 46.3 / 53.0 / 54.1% of questions; 75% needed. FAIL. This is chance: the answer costs the
+  same after any subject (1.308 against 1.309 bits a character on seed 1, 1.297 against 1.299, 1.317 against 1.318).
+  It does hear the kind of question a little: its own question pattern beats another pattern in 64.6 to 67.5% of
+  questions (bits 1.33 to 1.36 after the wrong pattern).
+- A4, names the subject: 0.37 / 0.75 / 0.00% of its answers; 50% needed. FAIL. The control (asked about another
+  subject) is the same, 0.37 / 0.37 / 0.75%.
+- A5, through the line (registered layout): 77.8 / 59.3 / 60.1% of keys as chosen, 8.31 / 8.22 / 8.29 keys a second.
+  FAIL on keys as chosen (the top key, as in the story test); passes on speed.
+
+Reported, no mark:
+- New subjects: named in 0.0 / 0.0 / 0.44% of answers; A3's test at 45.6 / 51.3 / 43.9%.
+- The GRU: A3 at 83.6 / 59.7 / 72.0% (seed 1 would pass); it names the subject in 4.1 / 0.75 / 1.87% against a control
+  of 0.75 / 1.49 / 1.49%. It hears the subject somewhat (seed 1: 1.114 against 1.157 bits) but does not say it either.
+- Typed through the line with the skip_top layout (reported apart): 100.0 / 100.0 / 100.0% of keys as chosen, 8.13 /
+  8.14 / 8.11 keys a second, no stalls; 87.5 / 90.6 / 96.9% of answers finished within 30 s.
+- Small talk, practised 20 times each: the circuit does not give the practised replies. Seed 1, "Hello!" -> "That is
+  a type of people who help you because it can be eaten fresh or a color and lots of animals..."; "What is your
+  name?" -> "A beaver has a storm. It is a big, strong healthy and flowers."
+- Examples (seed 1, new pairings, circuit): "Is an ant a good pet?" -> "Yes, a cheetah eats a good for your teeth.
+  They are also a big shine that live in the sky..."; "How many legs does a beaver have?" -> "A shoe is used by
+  protect them with a group of strong and round and stay animal and bread..."; "What sound does a bee make?" -> "A
+  crab eat a small take care of the sky." The teacher's: "A bee makes a buzzing sound."
+- answer.py chat, tried at 12:47 pm (seed 2, through the line): "Is a dog a good pet?" -> "Yes, an ostrich is hot."
+  (8.13 keys a second).
+
+Predictions against outcome: A1 95% (passed); A2 60% (passed); A3 85% (failed, at chance); A4 50% (failed, under 1%);
+A5 50% (failed, on the top key); new subjects named in a quarter of answers 20% (no, under 0.5%); the GRU beats the
+circuit on A4 70% (it names the subject more often on seeds 1 and 3 and equally on seed 2, but both are near zero);
+the answers reading as on-topic simple English (no: simple English, off-topic).
+
+What this says. The circuit learned how the teacher talks (the shape of an answer, its words, "Yes," after a yes-or-no
+question) and nothing about what was asked. To name the subject it must carry one word, about 8 bits, from the
+question across the 10 to 25 characters (40 to 100 steps) to where the answer needs it. The store-and-read-back tests
+found these circuits holding 10 to 15 bits only over gaps they practised and losing nearly all of it as the gap grows,
+so this is the same limit showing up in language. That is my reading, not something this test isolates. The GRU,
+which does hear the subject a little, still names it under 5% of the time. Distilling a teacher into text gives the student
+the teacher's style; it does not give it a way to keep hold of the question.

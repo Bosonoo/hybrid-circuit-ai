@@ -1,0 +1,18 @@
+[gru_dictate_k16_none_s1] {'task': 'dictate', 'keys': 16, 'lens': [1, 2, 3], 'echo': 'none', 'typed': False, 'window': 40, 'lanes_in': 17}, size 56,577, 1500 updates, 64 words, 2 threads
+    upd   100/1500 loss=0.2055 {'words_right_pct': 58.59, 'symbols_right_pct': 84.51, 'key_before_cue_pct': 0.0} | 8s
+    upd   200/1500 loss=0.0093 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 17s
+    upd   300/1500 loss=0.0014 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 25s
+    upd   400/1500 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 33s
+    upd   500/1500 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 41s
+    upd   600/1500 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 49s
+    upd   700/1500 loss=0.0087 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 57s
+    upd   800/1500 loss=0.0008 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 65s
+    upd   900/1500 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 73s
+    upd  1000/1500 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 82s
+    upd  1100/1500 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 90s
+    upd  1200/1500 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 98s
+    upd  1300/1500 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 106s
+    upd  1400/1500 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 114s
+    upd  1500/1500 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 122s
+  => [gru_dictate_k16_none_s1] 122s unseen: {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "key_before_cue_pct": 0.0, "too_few_keys_pct": 0.0, "too_many_keys_pct": 0.0, "keys_per_second_on_right_words": 7.51, "n": 512}
+exit=0

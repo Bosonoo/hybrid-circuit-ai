@@ -1,0 +1,9 @@
+c_see_k26_4000      | freq_dev.py circuit --task see --keys 26 --echo own --typed --updates 4000 --name circuit_see_k26_own_typed_4000upd_s1 --out results/freq_dev/round3
+c_see_k26_half_4000 | freq_dev.py circuit --task see --keys 26 --echo own --typed --updates 4000 --lr-mult 0.5,0.5,0.5 --name circuit_see_k26_own_typed_4000upd_halfrate_s1 --out results/freq_dev/round3
+c_copy_k26_4000     | freq_dev.py circuit --task copy --keys 26 --echo own --typed --updates 4000 --name circuit_copy_k26_own_typed_4000upd_s1 --out results/freq_dev/round3
+c_copy_k8_4000      | freq_dev.py circuit --task copy --keys 8 --echo own --typed --updates 4000 --name circuit_copy_k8_own_typed_4000upd_s1 --out results/freq_dev/round3
+c_copy_k4_s2_4000   | freq_dev.py circuit --task copy --keys 4 --echo own --typed --updates 4000 --seed 2 --name circuit_copy_k4_own_typed_4000upd_s2 --out results/freq_dev/round3
+c_see_k8            | freq_dev.py circuit --task see --keys 8 --echo own --typed --out results/freq_dev/round3
+g_copy_k26_4000     | freq_dev.py gru --task copy --keys 26 --echo own --typed --updates 4000 --name gru_copy_k26_own_typed_4000upd_s1 --out results/freq_dev/round3
+g_copy_k8_4000      | freq_dev.py gru --task copy --keys 8 --echo own --typed --updates 4000 --name gru_copy_k8_own_typed_4000upd_s1 --out results/freq_dev/round3
+END

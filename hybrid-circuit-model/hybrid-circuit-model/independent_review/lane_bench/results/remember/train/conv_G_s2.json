@@ -1,0 +1,322 @@
+{
+ "config": {
+  "arm": "G",
+  "seed": 2,
+  "batch": 128,
+  "passes": 10.0,
+  "cut": 128,
+  "sil_max": 50,
+  "lr": 0.002,
+  "steps": [
+   2,
+   4
+  ],
+  "nodes": null,
+  "hidden": 768,
+  "records": 22444,
+  "data": "converse",
+  "bucket": true
+ },
+ "trainable": 1970752,
+ "history": [
+  {
+   "update": 875,
+   "passes": 5.0,
+   "held_out_bits": 1.2065100003405291
+  },
+  {
+   "update": 1750,
+   "passes": 10.0,
+   "held_out_bits": 0.9829175391819941
+  }
+ ],
+ "log": [
+  {
+   "update": 25,
+   "train_bits": 5.0332
+  },
+  {
+   "update": 50,
+   "train_bits": 4.1971
+  },
+  {
+   "update": 75,
+   "train_bits": 3.5109
+  },
+  {
+   "update": 100,
+   "train_bits": 3.0878
+  },
+  {
+   "update": 125,
+   "train_bits": 2.8483
+  },
+  {
+   "update": 150,
+   "train_bits": 2.7167
+  },
+  {
+   "update": 175,
+   "train_bits": 2.578
+  },
+  {
+   "update": 200,
+   "train_bits": 2.4711
+  },
+  {
+   "update": 225,
+   "train_bits": 2.3146
+  },
+  {
+   "update": 250,
+   "train_bits": 2.2541
+  },
+  {
+   "update": 275,
+   "train_bits": 2.1516
+  },
+  {
+   "update": 300,
+   "train_bits": 2.0528
+  },
+  {
+   "update": 325,
+   "train_bits": 2.0137
+  },
+  {
+   "update": 350,
+   "train_bits": 1.9424
+  },
+  {
+   "update": 375,
+   "train_bits": 1.8978
+  },
+  {
+   "update": 400,
+   "train_bits": 1.83
+  },
+  {
+   "update": 425,
+   "train_bits": 1.7673
+  },
+  {
+   "update": 450,
+   "train_bits": 1.705
+  },
+  {
+   "update": 475,
+   "train_bits": 1.6566
+  },
+  {
+   "update": 500,
+   "train_bits": 1.6634
+  },
+  {
+   "update": 525,
+   "train_bits": 1.5618
+  },
+  {
+   "update": 550,
+   "train_bits": 1.5263
+  },
+  {
+   "update": 575,
+   "train_bits": 1.5412
+  },
+  {
+   "update": 600,
+   "train_bits": 1.4839
+  },
+  {
+   "update": 625,
+   "train_bits": 1.3791
+  },
+  {
+   "update": 650,
+   "train_bits": 1.3706
+  },
+  {
+   "update": 675,
+   "train_bits": 1.4067
+  },
+  {
+   "update": 700,
+   "train_bits": 1.3005
+  },
+  {
+   "update": 725,
+   "train_bits": 1.272
+  },
+  {
+   "update": 750,
+   "train_bits": 1.2799
+  },
+  {
+   "update": 775,
+   "train_bits": 1.194
+  },
+  {
+   "update": 800,
+   "train_bits": 1.2114
+  },
+  {
+   "update": 825,
+   "train_bits": 1.1404
+  },
+  {
+   "update": 850,
+   "train_bits": 1.2183
+  },
+  {
+   "update": 875,
+   "train_bits": 1.1089
+  },
+  {
+   "update": 900,
+   "train_bits": 1.0644
+  },
+  {
+   "update": 925,
+   "train_bits": 1.1256
+  },
+  {
+   "update": 950,
+   "train_bits": 1.0532
+  },
+  {
+   "update": 975,
+   "train_bits": 1.0555
+  },
+  {
+   "update": 1000,
+   "train_bits": 1.0095
+  },
+  {
+   "update": 1025,
+   "train_bits": 1.0825
+  },
+  {
+   "update": 1050,
+   "train_bits": 0.9846
+  },
+  {
+   "update": 1075,
+   "train_bits": 0.9834
+  },
+  {
+   "update": 1100,
+   "train_bits": 0.99
+  },
+  {
+   "update": 1125,
+   "train_bits": 0.9789
+  },
+  {
+   "update": 1150,
+   "train_bits": 0.9366
+  },
+  {
+   "update": 1175,
+   "train_bits": 0.9367
+  },
+  {
+   "update": 1200,
+   "train_bits": 1.0012
+  },
+  {
+   "update": 1225,
+   "train_bits": 0.8959
+  },
+  {
+   "update": 1250,
+   "train_bits": 0.8718
+  },
+  {
+   "update": 1275,
+   "train_bits": 0.9682
+  },
+  {
+   "update": 1300,
+   "train_bits": 0.8886
+  },
+  {
+   "update": 1325,
+   "train_bits": 0.9226
+  },
+  {
+   "update": 1350,
+   "train_bits": 0.8911
+  },
+  {
+   "update": 1375,
+   "train_bits": 0.9016
+  },
+  {
+   "update": 1400,
+   "train_bits": 0.8824
+  },
+  {
+   "update": 1425,
+   "train_bits": 0.8376
+  },
+  {
+   "update": 1450,
+   "train_bits": 0.8938
+  },
+  {
+   "update": 1475,
+   "train_bits": 0.8793
+  },
+  {
+   "update": 1500,
+   "train_bits": 0.8655
+  },
+  {
+   "update": 1525,
+   "train_bits": 0.8948
+  },
+  {
+   "update": 1550,
+   "train_bits": 0.8278
+  },
+  {
+   "update": 1575,
+   "train_bits": 0.8802
+  },
+  {
+   "update": 1600,
+   "train_bits": 0.8082
+  },
+  {
+   "update": 1625,
+   "train_bits": 0.8821
+  },
+  {
+   "update": 1650,
+   "train_bits": 0.8451
+  },
+  {
+   "update": 1675,
+   "train_bits": 0.8496
+  },
+  {
+   "update": 1700,
+   "train_bits": 0.8368
+  },
+  {
+   "update": 1725,
+   "train_bits": 0.872
+  },
+  {
+   "update": 1750,
+   "train_bits": 0.8317
+  }
+ ],
+ "updates": 1750,
+ "planned": 1750,
+ "seconds": 11778.300770899992,
+ "skipped": 0,
+ "finished": true,
+ "peak_GB": null,
+ "held_out_bits": 0.9829175391819941
+}

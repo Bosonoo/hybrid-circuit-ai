@@ -1,0 +1,302 @@
+{
+ "name": "followup_A_s1",
+ "arm": "A",
+ "seed": 1,
+ "data": "converse",
+ "temperature": 0.5,
+ "sets": {
+  "new pairing": {
+   "n": 234,
+   "names_subject_pct": 0.0,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 0.0,
+   "first_answer_names_subject_pct": 0.43,
+   "real_words_pct": 94.52,
+   "finished_pct": 94.02,
+   "examples": [
+    {
+     "first": "Where does an ant live?",
+     "said_first": "A puppy is a big they are place that can be a fruit or it's a big person where the small, like a person and small in the size of plants, and a spictures that can be a red or a water, and they are big",
+     "follow": "Is it a good pet?",
+     "said": "Yes, a bear have a bag a fruit that helps the cream.",
+     "full_question": "Is an ant a good pet?"
+    },
+    {
+     "first": "Where does a bat live?",
+     "said_first": "A bat is heavy.",
+     "follow": "How big is it?",
+     "said": "A real is a big the sun with make made from carry and can be a help us be a deen to eatiful and rede.",
+     "full_question": "How big is a bat?"
+    },
+    {
+     "first": "How many legs does a bear have?",
+     "said_first": "A bat is a place or help the sure of a stay not or animals and small that can be enjoy long that is used to to know, but the sound that help us be a lot of a sprance when swim.",
+     "follow": "Can it swim?",
+     "said": "A beet is a big ball of the farm.",
+     "full_question": "Can a bear swim?"
+    },
+    {
+     "first": "Tell me about beavers.",
+     "said_first": "The is a good pet of people and a child.",
+     "follow": "How many legs does it have?",
+     "said": "A puddal is a tree the size of a sound and play sound.",
+     "full_question": "How many legs does a beaver have?"
+    },
+    {
+     "first": "Where does a bee live?",
+     "said_first": "A comb is a small and small cables, and the salader to we take stimeter that work that form out of a garden that are plastic, and clothing called with a piece of a big, like a space to stores.",
+     "follow": "What sound does it make?",
+     "said": "A pemparine is a big sound.",
+     "full_question": "What sound does a bee make?"
+    },
+    {
+     "first": "What does a butterfly eat?",
+     "said_first": "A sock is a beautiful color.",
+     "follow": "What color is it?",
+     "said": "A stape is a big, trees in the care when the water and can see the pide.",
+     "full_question": "What color is a butterfly?"
+    },
+    {
+     "first": "Is a camel a good pet?",
+     "said_first": "Rabbits is a lot of care that can be a big, color.",
+     "follow": "What sound does it make?",
+     "said": "A kitten is a special in a cowater and the sun in the care the tall color to cheet.",
+     "full_question": "What sound does a camel make?"
+    },
+    {
+     "first": "What does a cat eat?",
+     "said_first": "A puppeter is a big, the people with you be a big sound.",
+     "follow": "Where does it live?",
+     "said": "A gooth has a good pet.",
+     "full_question": "Where does a cat live?"
+    },
+    {
+     "first": "How many legs does a cheetah have?",
+     "said_first": "A piger is a sound and faver.",
+     "follow": "What color is it?",
+     "said": "A puppeter is a big cowboys.",
+     "full_question": "What color is a cheetah?"
+    },
+    {
+     "first": "Can a chicken swim?",
+     "said_first": "Yes, a cat has a loud, shirp in the comes from the sun in the ocean.",
+     "follow": "How many legs does it have?",
+     "said": "A barn is a hade of a harm or beautiful light and strong and small and space that live in the warm.",
+     "full_question": "How many legs does a chicken have?"
+    },
+    {
+     "first": "Tell me about cows.",
+     "said_first": "I have a store to strong.",
+     "follow": "What sound does it make?",
+     "said": "A moron is a good pet.",
+     "full_question": "What sound does a cow make?"
+    },
+    {
+     "first": "What does a crab eat?",
+     "said_first": "A train is a place that can be a big in the really clothes, long that can swim.",
+     "follow": "What color is it?",
+     "said": "A bat is a strong that can be a fruit of metal that love that can be used to sleepard to legs.",
+     "full_question": "What color is a crab?"
+    },
+    {
+     "first": "What does a crocodile eat?",
+     "said_first": "A crown is a big because to can be kitchen dress and creamy.",
+     "follow": "Where does it live?",
+     "said": "A neck is a tangyple with a rug and small the sun on the small the mamerant or a smoothie who swim in a water, like a wolden to play that the tool and makes fruits.",
+     "full_question": "Where does a crocodile live?"
+    },
+    {
+     "first": "Is a crow a good pet?",
+     "said_first": "The moon is a good pet for you can be a shape or help you can be a yellow, green sound.",
+     "follow": "Where does it live?",
+     "said": "A chick is a small become from the sun and the big the plant by make the sound.",
+     "full_question": "Where does a crow live?"
+    },
+    {
+     "first": "Can a deer swim?",
+     "said_first": "A starrooster is a big, roor the sound and other proted and long and a shine care of the are water to portunce.",
+     "follow": "How big is it?",
+     "said": "An important is not rains, like a watch and a place where you can storr. It is a portice that can be a place to different on the comes from the sun to to see or a big, round and comes from the sound.",
+     "full_question": "How big is a deer?"
+    }
+   ]
+  },
+  "new subject": {
+   "n": 207,
+   "names_subject_pct": 0.0,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 0.0,
+   "first_answer_names_subject_pct": 0.0,
+   "real_words_pct": 94.33,
+   "finished_pct": 93.24,
+   "examples": [
+    {
+     "first": "How big is a bird?",
+     "said_first": "A cat on it's a special sounds of they are sugar that people to help you be a good pet for you can some of the good for you can be from the suball.",
+     "follow": "What does it eat?",
+     "said": "Yes, I do. I like a gardens.",
+     "full_question": "What does a bird eat?"
+    },
+    {
+     "first": "How big is a bird?",
+     "said_first": "A spaprain is made from a chickens.",
+     "follow": "Where does it live?",
+     "said": "It's a big or bann and a loud the sure the sun and smoother sound.",
+     "full_question": "Where does a bird live?"
+    },
+    {
+     "first": "Can a bird swim?",
+     "said_first": "A bear is a small tool on trees.",
+     "follow": "What sound does it make?",
+     "said": "A slobster is a fruit.",
+     "full_question": "What sound does a bird make?"
+    },
+    {
+     "first": "How many legs does a bird have?",
+     "said_first": "A cricket is usually a lot of the ocean who like the size of the water and help us to helps the sound.",
+     "follow": "Can it swim?",
+     "said": "A shap is black and are a homes for you can be a good pet.",
+     "full_question": "Can a bird swim?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bagulab is a small, play cream and the sure today made of a special when paper.",
+     "follow": "What color is it?",
+     "said": "A belt is a big, but it is a big, clothes to keep the sound and sandas and plants, and strong and small.",
+     "full_question": "What color is a bird?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A flamingon is a small that play color.",
+     "follow": "How big is it?",
+     "said": "A rhister is a big, like a big, small to see it metal beauter and with your help you can be good pet for you can can be a good pet of florset, or sandars and a large of a lot of the sound.",
+     "full_question": "How big is a bird?"
+    },
+    {
+     "first": "Is a bird a good pet?",
+     "said_first": "A friend is a good pet in the small that can be a many to has sure many with a color of play and strong and make the soften or boothies with the suball.",
+     "follow": "Tell me more about them.",
+     "said": "Yes, a beet is a big help animals that live in the sound like when the stam called by salad and small and care of the sky.",
+     "full_question": "Tell me about birds."
+    },
+    {
+     "first": "What sound does a bird make?",
+     "said_first": "A cander is a small that can be a fish and a canana and a musical strawer.",
+     "follow": "Is it a good pet?",
+     "said": "A cupboar is a big, like a big and go to be from the sauticious to make a good pet.",
+     "full_question": "Is a bird a good pet?"
+    },
+    {
+     "first": "Tell me about birds.",
+     "said_first": "It's a sleephone and animal.",
+     "follow": "How many legs does it have?",
+     "said": "A garden is a big and make a lot of metal, sub be a big to store.",
+     "full_question": "How many legs does a bird have?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A goose is a type of a big, juicy.",
+     "follow": "What does it eat?",
+     "said": "A pumpina is a big animals in the ground and can be my protect of part that live in the house to from the size of portice or a big, but it help you can be from the green.",
+     "full_question": "What does a hippo eat?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "You can become a shirt or care things that can weater and a sponela sound.",
+     "follow": "Where does it live?",
+     "said": "A cranberries are a plants like a big, like the big, fruit.",
+     "full_question": "Where does a hippo live?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "Yes, a bow is a big animals and the fruit or care of feel and a soften and salad a toys. They are lots of the sound.",
+     "follow": "What sound does it make?",
+     "said": "A computer is a special of a special or healthy to see it care that has red.",
+     "full_question": "What sound does a hippo make?"
+    },
+    {
+     "first": "What sound does a hippo make?",
+     "said_first": "A prince is a big sound.",
+     "follow": "Can it swim?",
+     "said": "A beetle is a fruit food and a big have a lot of the strong and eat put and their on people when the sound and the sound of pecope of metal that can be a big book on the sun and rock and a care and a",
+     "full_question": "Can a hippo swim?"
+    },
+    {
+     "first": "What does a hippo eat?",
+     "said_first": "A walle is a big, sugar, and can storest to carry to keep a piece of a spin your legs.",
+     "follow": "What color is it?",
+     "said": "A turel is a careffress, like a big and help you, but it have a big build, play for can can strong a come from the tool cream.",
+     "full_question": "What color is a hippo?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A pockect works in your beas, and can can be a big books.",
+     "follow": "How big is it?",
+     "said": "A swing is a big, the good for you can be a good pet.",
+     "full_question": "How big is a hippo?"
+    }
+   ]
+  }
+ },
+ "session": {
+  "takes": 16,
+  "turns": 12,
+  "subject_lines": 9,
+  "names_subject_in_session_pct": 0.69,
+  "names_subject_from_rest_pct": 0.0,
+  "loops_pct": 9.38,
+  "loops_from_rest_pct": 9.03,
+  "real_words_pct": 94.22,
+  "finished_pct": 91.67,
+  "examples": [
+   {
+    "q": "Hello!",
+    "said": "Caname sounds are a brown or play grass and stea, sugar their place where when the run to help you water and trees they are tears and can be a smoothies that can be a big that help us be home of plac"
+   },
+   {
+    "q": "What does a cat eat?",
+    "said": "A bear has a big the size of a stores to take sure of clothing in the plants, fruit."
+   },
+   {
+    "q": "What color is a parrot?",
+    "said": "A harma can swim."
+   },
+   {
+    "q": "Where does a tiger live?",
+    "said": "A fork is a big, but it can be creamy that practic that are a magon in the sound to help the see they are many or a color to when yellow or a person to the sure of play people made of then people who"
+   },
+   {
+    "q": "What does a librarian do?",
+    "said": "A beet is a tree in the stard, like the move to small sound."
+   },
+   {
+    "q": "Can a duck swim?",
+    "said": "Yes, a cranberry is a great people who take a big, but it's distan or place where things the bird."
+   },
+   {
+    "q": "What is a guitar for?",
+    "said": "A toothbrus is a big, fruit and other of the sound."
+   },
+   {
+    "q": "Tell me about elephants.",
+    "said": "Yes, I do!"
+   },
+   {
+    "q": "What sound does a cow make?",
+    "said": "A puppy is a type of a big beeks."
+   },
+   {
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "said": "A rainbrawer is a contime to be hold with a small color."
+   },
+   {
+    "q": "Thank you!",
+    "said": "I'm sound that are big, but it comes from the size of colorfly and sandish."
+   },
+   {
+    "q": "Good night!",
+    "said": "Lemons are sugar or rock or a sky in my comes from the ocean."
+   }
+  ]
+ }
+}

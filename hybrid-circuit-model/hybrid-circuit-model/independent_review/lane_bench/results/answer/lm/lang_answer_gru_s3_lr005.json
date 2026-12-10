@@ -1,0 +1,99 @@
+{
+  "name": "answer_gru_s3_lr005",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 3.1420524661605422,
+      "held_out_bits": 2.495633752722489,
+      "seconds": 22.573081599985017
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 2.2153832906484605,
+      "held_out_bits": 1.9944145459877818,
+      "seconds": 43.35945250000805
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.8580396372079848,
+      "held_out_bits": 1.8038311255605597,
+      "seconds": 64.24258019999252
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.6856840234994888,
+      "held_out_bits": 1.6459031763829683,
+      "seconds": 84.60279269999592
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.5828920882940292,
+      "held_out_bits": 1.5680053045875149,
+      "seconds": 105.41507659998024
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.5137787282466888,
+      "held_out_bits": 1.5181618489717181,
+      "seconds": 126.47558500000741
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.4658333176374436,
+      "held_out_bits": 1.4826126977017051,
+      "seconds": 147.05442380000022
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.433224738240242,
+      "held_out_bits": 1.4619919375369423,
+      "seconds": 167.55926209999598
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.4106501477956772,
+      "held_out_bits": 1.4440994952854358,
+      "seconds": 187.75269769999431
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.3950747984647751,
+      "held_out_bits": 1.4347044135394849,
+      "seconds": 207.62947169999825
+    }
+  ],
+  "held_out_bits": 1.4347044135394849,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 207.6302427999908,
+  "finished": true,
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.005,
+    "seed": 3,
+    "vocab": 64
+  },
+  "sample": "Once upon a time to eat to use to help your colorful to grow and whiter.\n\nQ: Tell me about peacockstaunereles.\nA: Chickers are our people help up and sto people water to filly nat, you do wild. Then you water to carry ball. It's like a big, strons calle door like good, and a piece of place where it is a strong.\n\nQ:"
+}

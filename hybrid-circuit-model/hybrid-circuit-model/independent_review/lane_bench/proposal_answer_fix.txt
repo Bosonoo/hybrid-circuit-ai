@@ -1,0 +1,76 @@
+PROPOSAL: teach the circuit to use a memory, then spread that memory across the hardware
+(10 December 2026, 2:48 pm. Not run; it waits for the owner's go-ahead. If approved, the pass marks and predictions
+for stage 1 go in their own file before any code. This replaces the version written at 1:42 pm, which proposed slow
+nodes with thin wires; it was changed after the owner asked about the repository's long-memory experiments and about
+holding the state on an SD card.)
+
+WHERE WE ARE
+- The answering circuit learned the teacher's way of talking but ignores the question (pass_marks_answer.txt).
+- The analysis (pass_marks_answer_analysis.txt): the subject is in the circuit's state when the answer needs it, but
+  as a trace 3 to 15 times fainter than a GRU's, because the plain language circuit in lang/ has no memory part and
+  its nodes forget in milliseconds. It never learned to use the trace.
+- The repository already holds memory for long: its High-Z memory part kept 81 to 87% of what it held through 60 s
+  of silence (reports/01_verification_2026-12-04.md, 5b). But no model there learned to use what was held after a
+  pause, and Exp 11 recalled a stored item only 48% of the time with no gap. In my hold-point test the switches never
+  learned to shut. Keeping is solved; learning when to write and when to read is not. That is the problem to solve
+  first, wherever the memory physically sits.
+
+THE AIM (the owner's idea, 10 December)
+One model whose memory spans the hardware, used natively, not bolted on:
+- capacitors in the circuit: what is happening now (milliseconds to seconds), used every step;
+- RAM: recent notes and an index of all notes (minutes), searched by content every character;
+- the SD card: everything older, kept through power-off, fetched through the index and arriving a little late.
+"Native" means trained under each tier's rules (delays, block fetches, 8-bit notes), with the rules simulated in
+training so learning can flow through them. Where the bytes sit is then a detail beneath the model.
+
+STAGE 1, NOW: CAN THE CIRCUIT LEARN TO USE A MEMORY? (the answering task, seed 1 first)
+Five versions, all trained the same new way:
+- A, today's circuit, no memory part: does the new training alone help?
+- B, with High-Z working memory: 64 of the inner nodes become memory capacitors of 1 to 9 s with an almost zero leak,
+  written only through the input nodes and a 64-node write bus, read by every other node without being drained (the
+  repository's Exp 11 design, moved into the answering circuit).
+- C, with a notebook (the RAM tier, built so it can later move to the card): for every character heard, the circuit
+  writes a note (32 key voltages and 32 value voltages, stored as 8-bit numbers); at every character, 32 query nodes
+  are compared with every stored key, the closest notes' values are blended and pushed into 32 recall nodes as
+  current. It keeps the last 256 notes. Silence writes no notes. The blend is soft, so learning reaches back to the
+  moment a note was written.
+- D, the control: each character of the question held lit on 64 extra input lanes for the whole record, a memory that
+  cannot fail. It shows whether the training can teach copying at all.
+- The GRU: the reference, trained the same way.
+The new training, for all five: each record from the rest state after a line break, the learning signal reaching
+through the first 128 characters (the answer's subject word ends inside them in 99.9% of records); on half the
+records, a silence of up to 1 s between the question and the answer, so that holding is necessary. Same text, 10
+passes, 2 and 4 steps a character mixed. A new training script in lane_bench; nothing in lang/, model/ or tests/
+changes.
+Tests:
+- the registered answering marks with no silence: A3 (its own question makes the answer cheaper in at least 75% of
+  new pairings) and A4 (names the subject in at least 50% of answers, 3 times the control);
+- "as long as needed", reported: A3 and A4 with silences of 1, 2 and 5 s (practice went up to 1 s);
+- the analysis measures again (the subject word's saving, the trace 12 characters on);
+- typing through the frequency line, and the chat command, for each version.
+What the result decides (fixed now):
+- D fails A3: the training cannot teach copying, whatever the memory. Fix the training (more passes, words instead of
+  letters) before any more memory work.
+- C passes A3 and B does not: the notebook is the way; stage 2 builds the tiers on it.
+- B passes too: capacitors are enough for working memory; keep both, B for seconds and the notebook beyond.
+- Only D passes: the memory parts need rework; one revision round, written down before it runs.
+- B or C at 75% or more on A3: run seeds 2 and 3 to confirm.
+My expectations (they go into the pass-mark file as numbers): D and C pass A3, C most likely of the memory versions;
+B is the native route and may again fail to learn when to write; naming the subject in half the answers is the
+harder mark for everyone. A changes little.
+Cost: about 3 hours to build and self-test; five runs of 1.5 to 2 hours, three at a time on the card, about 4 hours.
+Seeds 2 and 3 afterwards: about 6 to 8 hours more.
+
+STAGE 2, IF STAGE 1 WORKS: THE TIERS, IN SIMULATION
+The notebook split as it would be on the hardware: recent notes and the keys of every note in RAM, older notes on
+the "card" (a fetch takes 1 to 2 characters, at most 4 block fetches a character, notes in 8 bits), and a simulated
+restart that keeps only the card. A task with a long gap: tell it a fact, a minute of other talk, ask about it; and
+the same across a restart. Marks written beforehand.
+
+STAGE 3: THE REAL CARD
+The card tier on a real SD card, with the circuit running on the PC (or the board), under the rules it was trained
+with.
+
+PARKED
+- The unfinished pause test (step 2) and the mixed-gap hold-point test: version B's silences ask the same question.
+- The keyboard work (8,000-update practice, seeds 3 to 5).

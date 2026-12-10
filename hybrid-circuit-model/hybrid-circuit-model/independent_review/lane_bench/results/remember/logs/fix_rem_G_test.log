@@ -1,0 +1,18 @@
+22:08:25 test G seed 1
+[G s1] new pairing: {"n": 268, "own_cheaper_pct": 98.88, "bits_per_char_own": 0.9703, "bits_per_char_other": 1.244, "subject_saving_bits": 13.149, "n_subject": 264, "own_cheaper_than_other_pattern_pct": 93.66, "names_subject_pct": 44.78, "names_subject_when_asked_about_another_pct": 0.37, "names_the_other_subject_when_asked_about_it_pct": 70.15, "real_words_pct": 94.95, "answer_chars_median": 90.0}
+[G s1] new subject: {"n": 228, "own_cheaper_pct": 95.61, "bits_per_char_own": 1.4187, "bits_per_char_other": 1.688, "subject_saving_bits": 13.15, "n_subject": 225, "own_cheaper_than_other_pattern_pct": 96.05, "names_subject_pct": 0.88, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 71.49, "real_words_pct": 94.28, "answer_chars_median": 83.5}
+[G s1] new pairing, 1 s of silence: {"own_cheaper_pct": 98.88, "bits_per_char_own": 0.9701, "bits_per_char_other": 1.2456, "subject_saving_bits": 13.182, "n_subject": 264, "names_subject_pct": 47.01, "names_subject_when_asked_about_another_pct": 0.75}
+[G s1] new pairing, 2 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 0.9708, "bits_per_char_other": 1.2457, "subject_saving_bits": 13.147, "n_subject": 264, "names_subject_pct": 45.15, "names_subject_when_asked_about_another_pct": 0.37}
+[G s1] new pairing, 5 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 0.9731, "bits_per_char_other": 1.2454, "subject_saving_bits": 12.997, "n_subject": 264, "names_subject_pct": 46.27, "names_subject_when_asked_about_another_pct": 1.49}
+  Q: Is an ant a good pet?
+  A: Yes, an ant is a good pet. They are gentle, and easy to learn about and strong.
+  Q: How big is a bat?
+  A: A bat is about 100 conse the world, and then you because ot even sounds.
+  Q: Can a bear swim?
+  A: Yes, a beaver can swim!
+  Q: How many legs does a beaver have?
+  A: A bear has four legs.
+  Q: What sound does a bee make?
+  A: A bear makes a loud roar.
+tested
+exit=0

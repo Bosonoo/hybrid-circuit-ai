@@ -1,0 +1,9 @@
+11:42:11 both parts ready
+[loop seed 2] {"keys_registered": 7877, "keys_as_chosen_pct": 42.745, "keys_per_second": 8.205, "keys_per_second_lowest_row": 8.133, "stalls": 0, "rows": 32}
+  opening: 'One day, a powerful wizard was in the ma'
+  typed:   'n.eedederous.eedeneredeeeeereeeer,"ereeeeereeeeereeeeerseeereer.eededieeraereeeeeperedereeeeee,eree,ereerouse.eed!eeddered,eeredere-creame!"eereeeeeeer.eeeeyeeeee!eeetedeerouseeereeeeseeepateeeeeeeepe'
+  opening: '\nMama and Papa were having a discussion.'
+  typed:   'eeeeyeeeeeeredereseeereseeereseee.eeedeneeereeeereeeeeeeereetandereeeredereeeeepereder,ereder,eiredetha.eene!"eereeeerereeeeeredeerseeeseeereenedeeeeeeeereeeeeeeereeeenyeeeenesseleerooms,ereeeator."\n<'
+  opening: '\nMaggie was so excited to go explore the'
+  typed:   'ereder.\n<|endoftext|>\n\nLily\'seeeereeeeeeseeereeeeeenederedereeeenesseeeerepteredeeroseeereeeee.eedederedeereeeeeerereeteened,ereeeroon,er,emorious!"\nHeedereder,ereeeer,er,ereeroon,ered,ere,ere,"eseere'
+exit=0

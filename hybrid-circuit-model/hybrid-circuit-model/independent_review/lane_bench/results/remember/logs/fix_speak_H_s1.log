@@ -1,0 +1,10 @@
+22:05:00 speak H seed 1
+[speak H s1] {"keys_registered": 7774, "keys_as_chosen_pct": 99.974, "keys_per_second": 8.098, "keys_per_second_lowest_row": 7.967, "stalls": 0, "rows": 32}  names the subject 95.83%
+  Q: Is an ant a good pet?
+  typed: Yes, an ant is a good pet.
+  Q: How big is a bat?
+  typed: A bat is about the size of a small dog.
+  Q: Can a bear swim?
+  typed: Yes, a bear can swim!
+spoken
+exit=0

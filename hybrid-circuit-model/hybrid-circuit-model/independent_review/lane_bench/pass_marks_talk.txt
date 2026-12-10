@@ -1,0 +1,143 @@
+PASS MARKS AND PREDICTIONS: A SMALL LANGUAGE CIRCUIT THAT TYPES ITS OWN STORIES THROUGH ONE FREQUENCY LINE
+Written Thursday 10 December 2026, 7:15 am, by Claude (an AI assistant made by Anthropic), before talk.py exists.
+The owner asked whether to try training a small language model, and said "Yes, go ahead" to downloading the GPU
+build of PyTorch and the story text for it.
+
+THE IDEA
+The language experiment (lang/README.md, runs/lang_report.md) showed a circuit predicting the next character with an
+output line for each character. The keyboard work (freq_dev_log.txt) showed a circuit typing any of 26 keys through
+one frequency line when told which key to type (dictation: 100% in round 2). This joins the two: the language
+circuit chooses each next character, a typist circuit types it through one line, the keyboard hears it, and what the
+keyboard heard is the language circuit's next input. The only output to the world is the one line.
+
+THE PARTS
+ 1. The language circuit: lang/train.py and lang/circuit_lm.py, run as they are (not changed), on
+    TinyStories-valid.txt (19,447,282 bytes, the file the language experiment used), 64 symbols, seeds 1, 2 and 3
+    (the language experiment used 42 to 44). Size and passes: written below after a timing check.
+    Its ceiling: lang/baselines.py as it is (a GRU with as many trainable numbers), at the two learning rates the
+    pilot used (0.002 and 0.005); the better of the two on each seed is the ceiling. The floor: letter-pair counts,
+    as lang/train.py computes them.
+ 2. The typist: a 128-inner-point circuit on the bench (lane_bench.CircuitNet, as in freq_dev.py), trained on
+    dictation with 64 keys: the symbol to type is lit on its lane until the keyboard registers a key, then 3 dark
+    beats, then the next symbol. Words of 1 to 6 symbols. The keyboard's rules are unchanged (quiet below 0.25 V;
+    25 to 100 Hz on a log scale, split into 64 equal bands; a key after 3 beats and 4 cycles in one band). Its
+    ceiling: a GRU of 128 units on the same task. Seeds 1, 2 and 3.
+    Layout: the most common characters get the highest, quickest bands (key = 63 - the character's rank), because a
+    low band needs more time to complete 4 cycles.
+ 3. The closed loop: the language circuit reads a story opening (40 characters of held-out text, given straight to
+    its input nodes), then writes. Each character it picks (temperature 0.8, as in lang/train.py's own sample) is
+    lit for the typist after the usual 3 dark beats; the key the keyboard registers, right or wrong, is fed to the
+    language circuit for one character's time (20 ms, 4 steps), and the language circuit picks again. The language
+    circuit is stepped only when a key arrives (its clock is the keys); the typist runs on the 20 ms beat. The
+    random pick is the one part that is not a circuit; it stands in for a source of noise. 32 openings per seed,
+    30 seconds (1,500 beats) of writing each.
+
+MARKS (all on seeds 1, 2 and 3; the language marks are the language experiment's own marks 1 to 3)
+ L1 beats the floor: held-out bits per character below the letter-pair floor.
+ L2 closes half the gap: (floor - circuit) / (floor - ceiling) at least 0.5.
+ L3 step check: at 8 steps per character the score moves by no more than 10% of what the circuit gained over the
+    floor, against its score at 4.
+ T1 the typist: at least 95% of unseen 6-symbol words typed right with 64 keys (about 99% of keys), at 4 steps
+    per beat.
+ C1 the loop types what the language circuit chose: at least 98% of the keys the keyboard registers are the
+    character the language circuit had picked.
+ C2 human speed: at least 3.3 keys a second on average over the loop's 30 seconds (40 words a minute at 5
+    characters a word).
+ Validity: the GRU typist passes T1 on all three seeds; otherwise T1 says nothing about the circuit.
+ Reported, no marks: the typed stories; the typist at 8 steps per beat; how often the typist stalled (more than
+ 40 beats without a key).
+
+PREDICTIONS
+ 1. L1 on all seeds: 90%.
+ 2. L2 on all seeds: 65% (in the language experiment the circuit beat its ceiling outright).
+ 3. L3 on all seeds: 75%.
+ 4. T1 on all seeds: 55%.
+ 5. C1 on all seeds: 45% (a long stream without any reset is harder than the 6-symbol words it practised).
+ 6. C2 on all seeds: 85%.
+ 7. The typed stories read as English words with some broken ones, at the language circuit's level: no number.
+
+BUDGET (added 7:26 am, after talk.py's self-test and a timing check, before any run)
+- Language circuit: 1,024 nodes (64 in, 896 inner, 64 out; 1,968,064 links), 2 passes over the training text
+  (2,884 updates of 256 readers x 50 characters); every other setting is lang/train.py's own (2 and 4 steps per
+  character mixed, learning rate 0.02, held-out score on 300,000 characters). Checkpoints go to
+  ~/Documents/data/talk_runs, outside the repository.
+  Timing on this laptop's RTX 3070, alone: 16,000 characters a second at 512 and at 1,024 nodes alike (the small
+  circuit is held back by overheads, not by sums), 10,800 at 2,048. About 40 minutes a run alone; longer while
+  several share the card and the memory runs use the processor.
+- Ceilings: lang/baselines.py with --match-nodes 1024 and the same 2 passes, at learning rates 0.002 and 0.005.
+- Typists: 3,000 updates of 64 words each, trained as freq_dev.py trains (the fixed start). 1.5 s an update on the
+  GPU or on the processor while the memory runs use the processor.
+- The three language circuits and three circuit typists start together on the GPU; the GRU runs follow as places
+  free up. Each seed's loop runs once its language circuit and typist are both done.
+- 7:50 am: six runs on the card at once were far too slow (each language circuit at 5,000 characters a second, the
+  typists at 6.6 s an update). The three circuit typists were stopped at update 100 and started again from the
+  beginning on the processor (2 threads each, now free); the GRU typists run there too. Nothing else changed.
+- 7:50 am: at the moment those three were stopped, all three language circuits failed together with "CUDA error:
+  unknown error" in the backward pass, after update 450 of 2,884 (logs/lm_c_s*.log). A fault of the whole card,
+  most likely set off by stopping processes on it. They carry on from their checkpoints of 7:46 (lang/train.py's
+  own resume, same settings), after the six GRU ceilings that had already taken their places on the card.
+- One deviation from the language experiment, decided here: 2 passes, not 3, to fit the laptop. The ceiling gets the
+  same 2 passes, so marks L1 to L3 compare like with like.
+- 9:40 am, after the typists finished (results/talk/typist): all three circuit typists score exactly alike (unseen
+  words 93.16%, symbols 98.83%) and the GRUs 100%. A key-by-key check (each key asked for 400 beats) shows why: no
+  circuit typist reaches the top band, key 63 (v above 0.988 V); asked for it, all three press key 62, every time. All
+  other 63 keys are typed right every time. The registered layout (key = 63 - rank) puts the commonest character,
+  the space, on key 63, so in the loop every space would come out as 'e'. My mistake in the layout, not the typists'.
+  The loops run as registered and marks T1, C1 and C2 are judged on them. A second loop per seed, layout "skip_top"
+  (the top key carries the rarest symbol, the 'other' slot; every character moves down one key), is reported apart
+  and counts for no mark.
+- 11:12 am: the resumed language circuits for seeds 2 and 3 failed at 8:35 am with "CUDA error: an illegal memory
+  access was encountered" (logs/lm_c_s2_resume.log, lm_c_s3_resume.log), each just after its first pass had finished
+  and been saved (held-out after 1 pass: 1.614 for seed 2). Seed 1 ran on and finished. 8:35 am is about when the
+  answering test's teacher, also on the card, finished writing its answers; that, and the first fault coming as
+  processes were stopped, points at the card faulting when a process on it ends, but the cause is not known. I did
+  not see the failure until 11:10 am; the loops for seeds 2 and 3, and the answering circuits, waited on it the whole
+  time. Both carry on from their saved first pass (update 1,442 of 2,884), same settings, two on the card at once
+  (results/talk/jobs_resume2.txt).
+
+RESULT (the last loop finished at 11:46 am; digest: talk.py digest, saved as results/talk/digest.txt; written down
+at 11:47 am)
+
+Language circuit (held-out bits per character, lower is better; floor 3.334), seeds 1 / 2 / 3:
+- circuit at 4 steps:  1.549  1.534  1.548
+- circuit at 8 steps:  1.718  1.694  1.710   (a step count it never practised)
+- GRU ceiling (better learning rate): 1.445 (0.002)  1.784 (0.002)  1.482 (0.002); at 0.005: 1.938, 1.870, 1.896
+- gap closed: 95%  116%  96%. On seed 2 the circuit beats its ceiling outright; the GRU's seed 2 run at 0.002 came
+  out much worse than seeds 1 and 3, so that seed says more about the GRU than about the circuit.
+Typist (64 keys, unseen words): circuit 93.16% of words, 98.83% of symbols, 6.9 keys a second on right words, the
+same on all three seeds and at 8 steps; GRU 100% and 100% on all three. The reason is the one key no circuit typist
+reaches (9:40 am note).
+Closed loop, registered layout (32 openings of 30 s each): 54.4% / 42.7% / 47.8% of keys as chosen; 8.27 / 8.21 /
+8.26 keys a second; slowest opening 8.17 / 8.13 / 8.17; no stalls; the same at 8 steps. Every space the language
+circuit chose came out as 'e', the circuit read its own 'e's back, and the text fell apart into runs of e, d and r
+("gicne,eededeedeeedede...").
+
+Marks:
+- L1, beats the floor: PASS on all three.
+- L2, closes half the gap: 0.95 / 1.16 / 0.96. PASS.
+- L3, 8 steps within 10% of the gain: moved 0.169 / 0.160 / 0.162 against allowances of 0.179 / 0.180 / 0.179.
+  PASS, narrowly.
+- T1, the typist types 95% of words: 93.16% on all three. FAIL.
+- C1, 98% of keys as chosen in the loop: 54.4 / 42.7 / 47.8%. FAIL.
+- C2, at least 3.3 keys a second: 8.27 / 8.21 / 8.26. PASS, about two and a half times the mark.
+- Validity, the GRU typist passes T1: 100% on all three. PASS, so T1's failure is the circuit's (and the layout's).
+
+Reported apart, counted for no mark: the loop with the top key given to the rarest symbol (skip_top):
+- 100.0% / 100.0% / 100.0% of keys as chosen (7,820 / 7,811 / 7,820 keys), 8.15 / 8.14 / 8.15 keys a second, no
+  stalls. Every key the language circuit chose was typed through the one line and heard right.
+- What it typed, seed 1, after "One day, a powerful wizard was in the ma": "gical line and look at some man who was
+  not down. He liked to be tired, but he was very exploring. He saw a cat and went his toys." Seed 2, after "Mama and
+  Papa were having a discussion.": " She felt disappeared that were bucket in the music. They saw a big tree and
+  looked away around them. He was so excited in the park." English words with some broken ones, at the language
+  circuit's own level.
+
+Predictions against outcome: L1 90% (passed); L2 65% (passed); L3 75% (passed, narrowly); T1 55% (failed, on one
+unreachable key); C1 45% (failed, for the same reason; with that key avoided, 100%); C2 85% (passed); the typed
+stories reading as English with some broken words (yes with skip_top; no with the registered layout).
+
+What this says. The language circuit learns the stories about as well as a GRU of its size, as the language
+experiment found. The registered loop failed for one reason: the circuit typists cannot raise the line into the top
+band, and my layout put the space there. Moving every character down one key, with nothing else changed, gives a
+circuit that writes its own story and types every character of it through a single frequency line at 8 keys a second,
+with no errors in 23,451 keys. That result was not registered before the typists ran, so it stands as an observation
+until a run registered in advance repeats it.

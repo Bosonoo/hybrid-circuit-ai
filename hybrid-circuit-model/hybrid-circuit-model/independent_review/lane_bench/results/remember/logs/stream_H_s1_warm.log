@@ -1,0 +1,167 @@
+[stream s1] new pairing: {"n": 265, "own_cheaper_pct": 80.75, "bits_per_char_own": 2.1953, "bits_per_char_other": 2.2087, "subject_saving_bits": 0.591, "n_subject": 261, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.38, "real_words_pct": 74.47, "answer_chars_median": 75.0, "timing": {"onset_in_window_pct": 100.0, "onset_median_ms": 320.0, "no_answer_pct": 0.0, "talked_over_pct": 0.0, "finished_pct": 98.87}}
+[stream s1] new subject: {"n": 228, "own_cheaper_pct": 87.28, "bits_per_char_own": 2.1909, "bits_per_char_other": 2.2075, "subject_saving_bits": 0.656, "n_subject": 220, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.0, "real_words_pct": 74.7, "answer_chars_median": 77.5, "timing": {"onset_in_window_pct": 99.56, "onset_median_ms": 320.0, "no_answer_pct": 0.0, "talked_over_pct": 0.44, "finished_pct": 99.12}}
+[stream s1] hesitation: {"onset_in_window_pct": 99.62, "onset_median_ms": 320.0, "no_answer_pct": 0.0, "talked_over_pct": 0.38, "finished_pct": 98.49, "names_subject_pct": 0.0}
+[stream followup s1] new pairing: {"n": 234, "names_subject_pct": 0.43, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 0.43, "first_answer_names_subject_pct": 0.0, "real_words_pct": 73.69, "timing": {"onset_in_window_pct": 98.29, "onset_median_ms": 320.0, "no_answer_pct": 0.0, "talked_over_pct": 1.71, "finished_pct": 97.44}}
+[stream followup s1] new subject: {"n": 207, "names_subject_pct": 0.0, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 0.0, "first_answer_names_subject_pct": 0.0, "real_words_pct": 73.63, "timing": {"onset_in_window_pct": 97.58, "onset_median_ms": 320.0, "no_answer_pct": 0.0, "talked_over_pct": 2.42, "finished_pct": 99.03}}
+[stream session s1] {"takes": 16, "turns": 12, "subject_lines": 9, "names_subject_in_session_pct": 0.0, "names_subject_fresh_pct": 0.69, "loops_pct": 10.94, "loops_fresh_pct": 13.19, "real_words_pct": 74.17, "timing": {"onset_in_window_pct": 91.15, "onset_median_ms": 340.0, "no_answer_pct": 8.33, "talked_over_pct": 0.52, "finished_pct": 91.15}, "quiet_60s_pct": 100.0, "chars_said_in_60s_mean": 0.0}
+[stream 60 turns s1] [{"names_subject_pct": 0.0, "loops_pct": 15.62, "real_words_pct": 75.29, "finished_pct": 90.62}, {"names_subject_pct": 0.0, "loops_pct": 15.1, "real_words_pct": 74.9, "finished_pct": 92.19}, {"names_subject_pct": 0.0, "loops_pct": 9.9, "real_words_pct": 74.96, "finished_pct": 92.19}, {"names_subject_pct": 0.0, "loops_pct": 10.42, "real_words_pct": 74.74, "finished_pct": 90.1}, {"names_subject_pct": 0.0, "loops_pct": 7.81, "real_words_pct": 75.6, "finished_pct": 91.67}]
+Stream network H (seed 1, run stream, warm start: each take begins from a state training ended in), temperature 0.5. One continuous stream of 20 ms ticks: no 'Q:' or 'A:', the person's message just stops; the network decides when to talk (the time after the person's last character is shown), and when it has finished (it goes quiet). The person speaks again after 1 s of its quiet. [held out] = a test question.
+
+PART 2: one unbroken conversation, two takes side by side.
+
+you:      Hello!
+stream:      (never answered)
+you:      What does a cat eat?
+stream:   A tan is a good peas food to tall that hal shar with a store the soff is a spacious.   (after 360 ms)
+you:      What color is a parrot?   [held out]
+stream:   A box is a small, and a bit like a bat of starich in the with to the canded that the stack.   (after 340 ms)
+you:      Where does a tiger live?
+stream:   I doe sore that is a size of wars and whire shere the size of plonter with a big utert on the sore, and hild or a sof to can peap peace.   (after 260 ms)
+you:      What does a librarian do?   [held out]
+stream:   A beat is a gare to make in a big, and store and backet and help us a wome to live and can be in in's a specian whing brean and in a madling of ploce.   (after 260 ms)
+you:      Can a duck swim?
+stream:   A place is used by mady, and a stare fir you can bet used by shien from and gray hald four things or a dast and cand for take a cand.   (after 340 ms)
+you:      What is a guitar for?   [held out]
+stream:   A barg is made of mase can swim.   (after 320 ms)
+you:      Tell me about elephants.
+stream:   A shope is a grean the good pot.   (after 320 ms)
+you:      What sound does a cow make?   [held out]
+stream:   A hall is used bot good for peas.   (after 320 ms)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:   A slick is a people that can see the can be a sale to the raberien to sofe to prees to in oron can in cainater.   (after 280 ms)
+you:      Thank you!
+stream:   A place has a byouch where they sheat to ase a ling and a bag on the and can be peaple the ware.   (after 460 ms)
+you:      Good night!
+stream:   A torthe is a bog, of places in the buting that plowers and a good pet.   (after 500 ms)
+
+you:      Hello!
+stream:      (never answered)
+you:      What does a cat eat?
+stream:   A swark tasts with a ligst beat in a got thet can be a surcal in a gare tist and a color.   (after 320 ms)
+you:      What color is a parrot?   [held out]
+stream:   A phace is a groun the grown thet in the the store of stare.   (after 340 ms)
+you:      Where does a tiger live?
+stream:   A that is a helpet frow whine are a coler and car of that is a good pet.   (after 280 ms)
+you:      What does a librarian do?   [held out]
+stream:   A bartie like a bit loon and tien a ored for called that you can beep.   (after 320 ms)
+you:      Can a duck swim?
+stream:   I can bear is a greet a lig and eatle, and thet can swe ta the riven and a stich and hald the rigs.   (after 320 ms)
+you:      What is a guitar for?   [held out]
+stream:   Yes, a toring is a special and criching and like corkent white or coother in the plonts.   (after 280 ms)
+you:      Tell me about elephants.
+stream:   You can the size of has a lith sound fur.   (after 280 ms)
+you:      What sound does a cow make?   [held out]
+stream:   A parter is a doun froond bray help to leat on the size.   (after 380 ms)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:   oYou use a big and colong to are a fore that leak is a big peaper.   (after 280 ms)
+you:      Thank you!
+stream:   A beat has cole of mater worn and chear that you can be a great meal and the geed.   (after 520 ms)
+you:      Good night!
+stream:   You can bee sourd.   (after 460 ms)
+
+PART 3: follow-ups ("it" or "they" for the subject of the line before).
+
+you:      What does a cat eat?
+stream:   Yes, I do lith a thee for a bromp color that are stee.
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   A platel is a big, beal and a big, like a big, the hall for a big the with to lake a big theing the it used to like a hole thet the sunching and mater.
+
+you:      What does a cat eat?
+stream:   A sear is a tool whe etter and can celare calerant and sun are and a peating stall and came the really and a tist.
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   A can is uspertalle the wares and leaches that is made te the tlick that is a place the ware.
+
+you:      Tell me about elephants.
+stream:   A peat is a camering the turt in the scoop and colled in the ground.
+you:      What color is it?
+stream:   A plofo is a ground where color and peaple wor heaver and plate.
+
+you:      Tell me about elephants.
+stream:   A can be tast can be a bat can make bood that peaste sear and places and have a mallor and helps and starn.
+you:      What color is it?
+stream:   A shar is a plece or a hole bo dond in the sounds.
+
+you:      Who works at the bakery?
+stream:   A pore is a grope the persen the plound you want on the ploce the are the flound.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   A bortire is a toll called whire shear and the sees and the ground whing the ground the placis.
+
+you:      Who works at the bakery?
+stream:   A sear is a fore that you can be a big the oreen a big big and stick.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   Yes, a but is a beat can and celper and a big beat the reat fround the sere the werther.
+
+you:      What does a farmer do?
+stream:   A squid is a big can be a big of a good per.
+you:      What do they wear?
+stream:   A can is a beat il ta te make waterels.
+
+you:      What does a farmer do?
+stream:   A placker is a good des.
+you:      What do they wear?
+stream:   I good eats to hove a shead.
+
+you:      Is an apple good for you?   [held out]
+stream:   A pethor is a place of a sofe.
+you:      What color is it?
+stream:   A warree is a doun big and it mede that is a big that you can help a ceround the ground.
+
+you:      Is an apple good for you?   [held out]
+stream:   A banter is a reatole, burus a flode and seally and can be a boon the pare the nat that help and place and colorite a bit of plastar in the size of mave of clang.
+you:      What color is it?
+stream:   A seaton is a bor color in a good pet that hous the spucile sound.
+
+you:      What is a hammer for?
+stream:   A black is a bour white in stome the with are toal ertalen like a big mare whore a latres and gards from tall with a bor ending whor can for hand your hald for shick space and the sore.
+you:      Who uses it?
+stream:   A simeninice is a space of in a big peaple whit.
+
+you:      What is a hammer for?
+stream:   A calmanis are or a bood, and it's make a big hat in the ground.
+you:      Who uses it?
+stream:   A suring is a size of mater in the reating make the ground of stare the ground the make a pires.
+
+you:      Tell me about penguins.   [held out]
+stream:   A spabe is a great plays to the sean sallad a sout but help and heaple sound.
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   A sigroce is a gut in the good.
+
+you:      Tell me about penguins.   [held out]
+stream:   A comblat is a great color.
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   A beat is a with in a big the tagerone the pary.
+
+you:      Tell me about parrots.   [held out]
+stream:   A can ast are tastacop on the greats.
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   A placin is a big of the coroun and can ba legs.
+
+you:      Tell me about parrots.   [held out]
+stream:   A plack is a canted in teet and plays.
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   A pichor is a place with your lake a bor on a sofr and romen, or a tart with that can swim.
+
+you:      Tell me about guitars.   [held out]
+stream:   A sead is a delly whith like a big that you can a hastide and the seat that coots.
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   A can is a madir like a ground or the fromer.
+
+you:      Tell me about guitars.   [held out]
+stream:   A parken is made or swoot of start and they can be for in the ground the gars the fore.
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   A main is a chatole and gut in the paront of a soft of carore.
+
+you:      What does a librarian wear?   [held out]
+stream:   A tanthe is a for and a tore thet to the ling of of story and and the wattr in a sore and shear.
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   A barcar is a ground the becimale that is a plast in a tore thet can and clanes.
+
+you:      What does a librarian wear?   [held out]
+stream:   A beck is a beg, and backen in a big, that it a big that can ba keap can bare ther in a for bagr.
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   A longer as a row the rally to lear and shrend and nets of where a plick is a heaving that it use a mond.
+
+PART 2 measures: {"session_real_words_pct": 74.44, "session_finished_pct": 91.67, "session_answers": 24}
+
+tested
+exit=0

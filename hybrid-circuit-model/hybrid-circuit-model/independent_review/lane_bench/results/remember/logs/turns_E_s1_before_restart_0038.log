@@ -1,0 +1,3 @@
+00:13:52 all E seed 1
+starting from the trained network conv_E_s1 (its held-out 1.2566 bits/char)
+E s1: 2,102,278 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 525 planned; lr 0.005

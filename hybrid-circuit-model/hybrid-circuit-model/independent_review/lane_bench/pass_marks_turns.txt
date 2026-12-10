@@ -1,0 +1,192 @@
+PASS MARKS: practice in turns (remember.py --data turns, turns.py)
+Written 10 Dec 2026, about 10:45 pm, before any network has practised in turns.
+
+WHY
+The converse versions answer one question from rest well (corrected test, 9:50 pm note in pass_marks_converse.txt:
+H names the subject in 86% of new pairings, G in 51%). But carried from turn to turn, as a real conversation is,
+H falls apart after the first turn ("the toy the toy the toy..."): no record ever practised a turn with earlier
+turns still in the state. The fix is to practise it.
+
+WHAT CHANGES
+The same text, the same held-out tests. Each training row is a run of 1 to 3 turns (equal chances): "\n", then
+"Q: ...\n" [half the time 1-50 silent characters] "A: ...\n\n", and 1-50 silent characters between turns; at most
+256 characters heard (the stepping notebook's ring). Half of the later turns are follow-ups: the subject of the turn
+before, asked another of its kind's questions with "it"/"they"/"there" in place of the subject ("Where does it
+live?"), answered with the teacher's answer to the full question ("A cat lives in a house."). Only practice
+questions and training records are used (self-test checks 3000 runs). Same networks, same updates (1753, batch
+128, so about twice the records of the converse runs), same learning rates and schedule.
+
+VERSIONS (seed 1 first)
+- H on turns: the GRU with the copy path (the best converse version).
+- G on turns: the plain GRU, same size (the ceiling version without copying).
+They train on the card, one after the other, when the converse A has finished (at most 5 jobs on the card).
+The circuits do not practise in turns tonight: E needs about 8.5 s an update on single turns, so runs of turns
+would take 10 hours or more. That is the next step if the GRUs show that practice in turns works.
+
+MARKS (all from the corrected test: every row from rest after one line break, batches answered as each alone)
+- M1, M2, C1 as in pass_marks_converse.txt (single turns from rest): must still pass.
+- T1 (follow-up): turn 1 is the same subject's other question (for new pairings, a practice question), the
+  network's own answer, 1 s of quiet, then the follow-up form of the held-out question (the new pairing). Pass: the
+  answer names the subject in at least 50% of the new pairings, and at least 3 times as often as when turn 1 was
+  about another subject. Reported, not marked: the same on new subjects (never practised at all).
+- S1 (unbroken conversation, 12 turns, 2 takes, PART 2 of the transcript): at least 90% real words, and at least
+  90% of answers end with their own line break before 200 characters (no endless loops).
+"Talking back and forth properly" = M1, M2, C1, T1 and S1 all pass.
+Baseline: the converse G and H (single-turn practice) are given T1 and S1 too.
+
+PREDICTIONS (seed 1)
+- H on turns: M1 99%, M2 80%, C1 93%; T1 60% (30 to 85) against 3% control; S1 92% real words, 95% finished.
+  New subjects in T1: 40%. Chance of passing everything: 50%.
+- G on turns: M2 45%, T1 35% (15 to 60); S1 92%, 95%. Chance of passing everything: 20%.
+- Converse H and G (never practised in turns): T1 under 15%; S1 under 80% real words for H.
+
+NEXT
+- A turns version passes everything: seeds 2 and 3 (on the card), and it becomes the one to talk with (chat).
+- T1 fails but S1 passes: carrying the state works but the subject is not carried; write down why (look at whether
+  turn 1's answer named the subject: the copy path can only copy what was heard).
+- If the GRUs pass: the circuit E practises in turns from its converse network (a shorter run), as an extra.
+
+NOTE ADDED 10:55 pm, after the converse (single-turn) G and H were given T1 and S1, before any turns result
+(turns H started training at 10:26 pm; nothing of it has been measured)
+- S1 as written cannot tell sense from a loop of real words: the converse H's unbroken conversation ("You the toy
+  toy toy toy toy toy toy back and the ware.") scores 93% real words and 100% finished, so it passes S1. S1 stays,
+  but "talking back and forth properly" now also needs S2:
+- S2 (remember.session_measure): the 12-turn conversation, 16 takes. (a) For its 9 lines about a subject, the
+  answers name the subject at least half as often as the same lines asked from rest (16 answers each). (b) At most
+  10% of answers loop (one word of 3 letters or more said 4 times or more).
+- Predictions for S2: converse H: named in session under a third of from rest, loops 15%. Turns H: in session at
+  least 80% of from rest, loops under 5%. Turns G: 70%, loops under 5%.
+- Baseline results so far (converse, never practised in turns): T1 new pairing H 33.3% (control 0%), G 0.0%; new
+  subject H 28.0%, G 1.0%. My prediction "T1 under 15%" was wrong for H: its notebook still holds the turn before,
+  and copying reaches it without practice.
+
+NOTE ADDED 11 Dec, 12:20 am, before circuit E has practised any turn (turns H and G are half-way; neither has been
+given T1 or S2 yet)
+- Change: circuit E practises in turns NOW, not only "if the GRUs pass". It needs about 3 hours, and waiting for the
+  GRU results (about 1 am) would leave no result by morning. This changes nothing in how the GRUs are judged.
+- What runs: turns_E_s1, starting from the trained converse network conv_E_s1 (remember.py --init-from, added
+  tonight; a dry run in a scratch folder loaded the network and trained 2 updates). 3 passes of the runs of turns
+  (525 updates, batch 128), learning rate starting at 0.005 (a quarter of the circuits' 0.02, as it goes on from a
+  trained network), the same cosine schedule and clipping, a fresh optimiser. On the card, 16 rows at a time inside
+  each update (the same update), memory capped at 1.8 GB.
+- E's baseline, never practised in turns (corrected test, conv_E_s1): M1 99.3%, M2 75.1% (control 0%), C1 94.0%;
+  new subjects 97.4% / 64.0%. T1 44.4% (control 0%); new subjects 39.6%. S2: named in session 16.0% against 71.5%
+  from rest, loops 52.1% (fails both); in those 16 takes 85.2% real words, 68.8% finished (S1 would fail too).
+- Marks: the same (M1, M2, C1, T1, S1, S2), from the corrected test.
+- Predictions (turns E): M1 98%, M2 70%, C1 92%; T1 60% (40 to 80) against under 3% control; S2 in session at least
+  half of from rest: chance 45%; loops 10% (3 to 30); S1 90% real words, 90% finished: chance 40%.
+  Chance of passing everything: 25%.
+- If E passes everything, it is the first circuit that talks back and forth; seeds 2 and 3 follow (from conv_E
+  seeds 2 and 3, which do not exist yet: the converse E would need training first).
+
+NOTE ADDED 11 Dec, 1:45 am, before any turns result has been measured
+- At 12:38 am Windows Update installed two Intel drivers and restarted the computer (twice); every run stopped.
+  Saved checkpoints: turns H at update 1301 of 1750, turns G at 1501, turns E at 6. The runs go on from their
+  checkpoints (same settings, so the same training); logs before the restart are kept as *_before_restart_0038.log.
+- Turns E was far too slow in rows of 16: about 140 s an update (6 updates in 13 minutes), because a circuit's time
+  goes with the number of row groups times the run length, not with the rows. 525 updates would take 20 hours.
+  Change, before any E turns result: rows of 64 at a time (still the same update), memory cap 3.0 GB, and 1.5
+  passes (263 updates) instead of 3, so it can finish by morning. Starts again from conv_E_s1 (the 6 updates are
+  dropped). Predictions unchanged.
+- The laptop is on battery (charger out) since the restart. The two short GRU runs and E go on now on the card;
+  circuit C and the GRU seeds 2-3 on the processor wait for mains power.
+- 1:52 am: turns E in rows of 64 ran out of its 3.0 GB cap before its first update (a clean stop; no result).
+  It starts again when turns G has finished, with the cap at 4.5 GB (rows of 64 still; same training).
+  Circuit C goes back on the card only once E's memory use is known and leaves at least 1 GB spare.
+- 2:10 am: turns E in rows of 64 ran out again at the 4.5 GB cap before its first update (3.9 GB in use plus 0.6 GB
+  held in pieces; turns H was still on the card). It needs the card to itself: it starts when turns H has finished
+  all its tests, cap 6.5 GB, still rows of 64 (same training); circuit C waits until E is done. The charger is back
+  in (2:08 am).
+
+RESULT (seed 1), written 11 Dec, 2:25 am: turns G and turns H, corrected test. (Turns E has not trained yet.)
+                         M1      M2 named/control   C1     T1 named/control   T1 new subj   S2 in session/from rest   loops   S1 (PART 2)
+  turns H  (pred)        99.3%   85.3% / 0.8%       94.4%  73.1% / 0.0% (60)  63.8% (40)    48.6% / 83.3% = 58% (>=80) 28.1% (<5)  84.5% words, 91.7% fin.
+  turns G  (pred)        97.4%   25.7% / 0.4% (45)  92.9%   3.4% / 0.4% (35)   0.5%         20.8% / 34.0% = 61% (70)   3.7% (<5)  90.1% words, 100% fin.
+  converse H (baseline)  99.3%   86.0%              93.8%  33.3% / 0.0%       28.0%          0.7% / 81.3%              ?          93% words
+- Turns H passes M1, M2, C1, T1 and S2 (a); it fails S2 (b), loops 28% (at most 10%), and S1, 84.5% real words in
+  the unbroken conversation (at least 90%). Not everything passes: no seeds 2-3 yet (rule "NEXT").
+- Turns G passes M1, C1, S2 and S1; fails M2 (the practice in turns cost it naming, 51% -> 26%) and T1.
+- Why H fails (rule "write down why"): the unbroken conversation is right for 4 turns ("Hello! How can I help you
+  today?" / "A cat eats grass and plants." / "A parrot is red." / "A tiger lives in the ocean."), then from turn 5
+  on it copies pieces of earlier turns and loops on them ("A librar in a parrot called a parrot called a librar").
+  It practised runs of at most 3 turns; the session has 12. G, without a copy path, does not loop (3.7%) but does
+  not hold the subject either ("A parsnip is..." for a parrot).
+- Typing through the frequency line: turns H 8.09 keys/s, names the subject in 100% of 24 answers; turns G 8.10, 54%.
+
+NOTE ADDED 2:30 am, before it runs: ONE revision round, "turns12" (rule written before any result of it)
+- What changes: runs of 1 to 12 turns (as many as the session), at most 1536 characters heard (turns.py, now
+  arguments). The copy path in training reads only the notes still in the stepping ring, the last 256 heard
+  characters (GRUNet.seq_copy's window; runs of 256 heard or fewer, all earlier training, are unchanged by it).
+  Checked (scratchpad window_probe.py, 2:28 am): stepping one character at a time equals training on runs of
+  400-455 heard characters (largest difference 3.6e-7; without the window 9.3e-2); 2000 runs: 1-12 turns (318
+  of 1 turn ... 67 of 12), heard mean 382, max 1157; steps mean 532, max 1681; follow-ups 40% of later turns;
+  the old "turns" runs are unchanged.
+- Which network: H only (the circuits' training notebook has no ring yet; G cannot copy). turns12_H_s1 starts from
+  turns_H_s1, 2 passes (350 updates), learning rate starting at 0.001 (half of 0.002), cosine, fresh optimiser.
+- Marks: all of them, as written (M1, M2, C1, T1, S1, S2).
+- Predictions: M1 99%, M2 83%, C1 94%; T1 70%; S2 in session at least half of from rest (chance 70%), loops 8%
+  (3 to 25; chance under 10%: 55%); S1 91% real words (chance of 90%: 55%). Chance of passing everything: 35%.
+- If it passes everything: it is the one to talk with; seeds 2 and 3 (from turns H seeds 2 and 3, which would need
+  training first). If it fails: write down why and stop there for tonight.
+- 2:32 am, before it runs: a dry run (scratch folder, batch 16, 2 updates on the processor) worked, and showed the
+  fresh optimiser's first step knocks the network back (held-out single answers 0.89 -> 0.99 bits/char after one
+  update at 0.001). The starting learning rate is lowered to 0.0005 (a quarter of 0.002, as for E). Rows of 16 at
+  a time inside each update, memory cap 2.4 GB. It runs when turns E has finished (E fills the card), beside
+  circuit C. Predictions unchanged.
+- 3:15 am: turns E ran out at its 6.5 GB cap on a long batch after update 190 (saved at 190 of 262). It goes on from
+  the checkpoint in rows of 32 (the same update, half the memory). Nothing of it has been measured.
+
+RESULT, turns E (seed 1; from conv_E_s1, 262 updates of runs of 1-3 turns), written 11 Dec, 3:45 am
+                     M1      M2 named/control   C1     T1 named/control   T1 new subj   S2 in session/from rest     loops   PART 2 words / finished
+  turns E  (pred)    98.5%   80.8% / 0.0% (70)  94.5%  39.7% / 0.0% (60)  35.7%         21.5% / 79.9% = 27% (chance 45%)  39.6% (10)  96.0% / 75.5% (16 takes)
+  converse E (base)  99.3%   75.1% / 0.0%       94.0%  44.4% / 0.0%       39.6%         16.0% / 71.5% = 22%         52.1%   85.2% / 68.8%
+- Passes M1, M2, C1. Fails T1 (40%), S2 (27% of from rest; loops 40%) and S1 (finished 75.5%).
+- Practice in turns helped single answers (named 75 -> 81%, never-seen subjects 64 -> 69%) and a little in a long
+  conversation (16 -> 22% named, loops 52 -> 40%), but did not teach the circuit to carry a subject: follow-ups
+  went from 44 to 40%. The unbroken conversation still falls into a loop by turn 4-6 ("A long a long a long...").
+- Why (as far as can be told from this): the circuit got 262 updates of turn practice against the GRU's 1750 (it is
+  about 5 times slower an update), and its held-out bits got worse, not better (1.257 -> 1.275). So: too little
+  practice for the circuit, and the circuit's state does not settle back after an answer the way the GRU's does.
+  More practice needs the circuit's step made faster first.
+- Typing through the frequency line: 8.14 keys/s, no stalls, names the subject in 92% of answers.
+
+RESULT, turns12 H (seed 1; from turns_H_s1, 350 updates of runs of 1-12 turns, copy window 256), 11 Dec, 4:18 am
+                     M1      M2 named/control   C1     T1 named/control   T1 new subj   S2 in session/from rest     loops   S1 (PART 2)
+  turns12 H (pred)   99.3%   86.8% / 0.0% (83)  95.5%  76.5% / 0.0% (70)  62.3%         73.6% / 88.2% = 83%         1.0% (8)  93.2% words, 100% fin. (91)
+  turns H   (before) 99.3%   85.3% / 0.8%       94.4%  73.1% / 0.0%       63.8%         48.6% / 83.3% = 58%         28.1%   84.5%, 91.7%
+- PASSES EVERYTHING: M1, M2, C1, T1, S1 and S2 (both parts). By the definition written at 10:45 pm and 10:55 pm,
+  turns12 H talks back and forth properly (seed 1). My chance for this was 35%.
+- Held-out single answers 0.873 bits/char (turns H 0.890): the long practice cost nothing on single questions.
+- Typing through the frequency line: 8.10 keys/s, no stalls, names the subject in 95.8% of answers.
+- Still wrong often on facts and on small talk ("Good nightan!", "Tell me about elephants." -> "Guitants are a type
+  of fruit.", copying the guitar from the turn before).
+- Rule: seeds 2 and 3 (turns H from scratch at seeds 2 and 3, then turns12 from them, the same way). Started 4:18 am
+  on the card beside circuit C.
+
+NOTE ADDED 6:38 am: seeds 2 and 3 of turns12 slowed to minutes an update
+- From 5:58 to 6:33 am the card held five of my jobs (the two turns12 runs, two stream runs, one stream test) at
+  7.8 of 8 GB; Windows moved card memory out to the computer's own memory and the turns12 runs made 3 and 8
+  updates in 34 minutes (seed 1 alone: 5 s an update). I stopped the least useful job (stream32's test, in its
+  last part) at 6:33; memory fell to 6.3 GB and both runs went back to about 8 s an update. Nothing else changed;
+  the runs carried on from where they were. My mistake: the rule is "check headroom first", and I let a test start
+  beside four training runs.
+
+RESULT, turns H at seeds 2 and 3 (runs of 1-3 turns, from scratch, the step before turns12), written 6:42 am
+                M1      M2 named/control   C1     T1 named/control   T1 new subj   S2 in session/from rest    loops    S1 words / finished
+  seed 1        99.3%   85.3% / 0.8%       94.4%  73.1% / 0.0%       63.8%         48.6 / 83.3 = 58%  ✔       28.1% ✘  84.5 / 91.7 ✘
+  seed 2        99.6%   82.6% / 0.0%       94.5%  71.8% / 0.0%       61.8%         68.1 / 88.2 = 77%  ✔       13.0% ✘  93.7 / 91.7 ✔
+  seed 3        99.6%   86.4% / 0.4%       95.6%  73.9% / 0.0%       47.3%         52.8 / 66.0 = 80%  ✔        5.7% ✔  91.7 / 91.7 ✔
+- M1, M2, C1, T1 pass at every seed: carrying a subject into a follow-up is not luck of one seed. Seed 3 passes
+  everything already at 3 turns; seeds 1 and 2 loop too often in the 12-turn session. All type at 8.1 keys/s with
+  no stalls. Held-out bits: 0.890 / 0.940 / 0.876.
+
+RESULT, turns12 H at seeds 2 and 3 (the seeds rule of 4:18 am), written 7:17 am
+                M1      M2 named/control   C1     new subj   T1 named/control   T1 new subj   S2 in session/fresh       loops    S1 words / finished
+  seed 1        99.3%   86.8% / 0.0%       95.5%  73.3%      76.5% / 0.0%       62.3%         73.6 / 88.2 = 83%  ✔      1.0% ✔   93.2 / 100 ✔
+  seed 2        100%    86.0% / 0.0%       94.7%  71.1%      77.8% / 0.4%       63.8%         71.5 / 88.2 = 81%  ✔      3.7% ✔   91.5 / 100 ✔
+  seed 3        99.6%   88.3% / 0.0%       95.8%  59.2%      81.6% / 0.0%       48.8%         66.0 / 67.4 = 98%  ✔      2.6% ✔   94.9 / 100 ✔
+- turns12 H passes every mark at all three seeds. Held-out bits 0.873 / 0.918 / 0.864. All type at 8.1 keys/s, no
+  stalls, naming 95.8% through the frequency line. Seeds 2 and 3 lost about 35 minutes to the card slowdown of
+  5:58-6:33 am (note at 6:38 am) and otherwise ran the same recipe.
+- Verdict for the night's goal (back and forth, properly): met by H, the GRU with a copy path, at three seeds. Not
+  yet met by any circuit (E: pass_marks_turns.txt, 3:45 am).

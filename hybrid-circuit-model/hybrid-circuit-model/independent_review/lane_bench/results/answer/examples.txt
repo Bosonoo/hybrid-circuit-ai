@@ -1,0 +1,213 @@
+===== seed 1: question / teacher / circuit / GRU (temperature 0.5)
+--- new pairing
+Q: Is an ant a good pet?
+  teacher: Yes, an ant is a good pet. They are small, friendly, and can be very helpful.
+  circuit: Yes, a cheetah eats a good for your teeth. They are also a big shine that live in the sky and a special things and the water and they put it in the sun stored and the sky in the ocean. It has a speci
+  GRU:     Yes, a con a good pet, is heavy.
+
+Q: How big is a bat?
+  teacher: A bat is about 10-12 inches long.
+  circuit: A pig is a big, fluffy animals and can be eaten food in the sun to go to stored and strong and strong and sheep.
+  GRU:     A bear is a good pet bear that is made of metal and seals.
+
+Q: Can a bear swim?
+  teacher: Bears can swim, but they need to find a body of water to do so.
+  circuit: Yes, I do! They are a vegetable that helps a long and a long tail.
+  GRU:     Yes, a balloon is a big, blue backpack that we can see things.
+
+Q: How many legs does a beaver have?
+  teacher: A beaver has four legs.
+  circuit: A shoe is used by protect them with a group of strong and round and stay animal and bread that we need a place where they can be a teddy big bird.
+  GRU:     A pea ow a special roce and a lot of food that can be a great sound.
+
+Q: What sound does a bee make?
+  teacher: A bee makes a buzzing sound.
+  circuit: A crab eat a small take care of the sky.
+  GRU:     A prane makes a loud, also makes a loud, chickens, and chickens that can be very feel how to the way and sweet.
+
+--- new subject
+Q: What does a bird eat?
+  teacher: A bird eats insects, seeds, and fruits.
+  circuit: A camel is a big, colorful bear in a big breathe. They are animals and the size of people who help you with a special tools and can be a big, strong place that is a place where they have a special to
+  GRU:     A bat makes a soft, furry animal that lives in the sky.
+
+Q: Where does a bird live?
+  teacher: A bird lives in a tree.
+  circuit: A singer is a big, shape that can be feel things and to brown food and salt of a big, strong in a big and station.
+  GRU:     A ridel has a big, shining sound.
+
+Q: What sound does a bird make?
+  teacher: A bird makes a chirping sound.
+  circuit: A police officer swim.
+  GRU:     A bee is a good pet your made of with a ronicous that helps people live in the ocean.
+
+Q: Can a bird swim?
+  teacher: Yes, a bird can swim.
+  circuit: Yes, a snake is a tent to the sky. It's like a big, happy beautiful pictures or a bit of different plants like a big and a big and play grow.
+  GRU:     Yes, a snake is a yummy food that water flowers and make sure everyone who hold and the water.
+
+Q: What color is a bird?
+  teacher: A bird is a color that is white.
+  circuit: A backpack is a big, cats.
+  GRU:     A broom is a big book and a white charr and a teddy because it's a pirt of different for when with other snacks.
+
+--- small talk (circuit)
+practised Hello!  ->  That is a type of people who help you because it can be eaten fresh or a color and lots of animals that you can make it with a big birds like a big on a special place with a big ball of their body.
+practised Hi!  ->  The rightning is a color use to play with a cream a big animal with a long and grains and salads to sit of things and the metal food and help your feet food and strong in the many things and the righ
+practised Good morning!  ->  I have a big, but it makes a big, strong and eaten fruit that can be a good pet, and see the sun in the water in the water that cooking and flowing from the sun easy and have a toy and the bathtub th
+practised Good night!  ->  Popcorn is a great with a place where people go to stume.
+practised How are you?  ->  The desert is a fruit that helps us with the water for a lot of water and then playing and can be very all the other animals that can be a vegetable. They are a big house that you can read and can be
+practised How are you today?  ->  Yes, a car is a gray thing that helps us friendly and sometimes strong and can be corn in a big as a big farmer when they can make the sky. They are like big, strawberries and find the water that you
+practised What is your name?  ->  A beaver has a storm. It is a big, strong healthy and flowers.
+practised Who are you?  ->  I can have a small animals that live in a special tools.
+new       Good afternoon!  ->  Thunder is a big place where people who make my tasty food to grow in the dark.
+new       How was your day?  ->  Yes, I like a big comfortable. They are also be a good and can be a salad because they are also a very strong and water that you can help people who travel that can be eaten are a long, rice. It's ma
+new       What do you like to eat?  ->  A carpenter is a vegetable that can be fish that live in the sun in the sky sound.
+new       I am hungry.  ->  I'm grow to care of salads to make a lot of food.
+new       Can we be friends?  ->  The sky is about the bus things and have a special tools and can be strawberry.
+new       Do you like rain?  ->  The sea is a rocket food and look and a piece of fruits, and it is a fun not also be seeds, like a big ball of water that find and strawberry.
+new       I drew a picture today!  ->  Bears are cozy food and color.
+new       What is your favorite game?  ->  The sky is a big on bears and round in the sky. It can be a good at the color and a thing the water that stay for your potateon, and they can help us stay store because it important because it can be
+
+===== seed 2: question / teacher / circuit / GRU (temperature 0.5)
+--- new pairing
+Q: Is an ant a good pet?
+  teacher: Yes, an ant is a good pet. They are small, friendly, and can be very helpful.
+  circuit: Yes, a swor eat for you feel because it can eat food by places that helps us healthy and take a lot of plants of the sun.
+  GRU:     Yes, a crow smalle is a good pet. They are usually brown and helps us also use to to know a soft at a pig healthy.
+
+Q: How big is a bat?
+  teacher: A bat is about 10-12 inches long.
+  circuit: A beaver wears a ladder because it has a safe.
+  GRU:     A beet is about the size of a toy things that are small animals and flowers. It's a white and help them make a handle and learn about the size of a place where you can see a langa.
+
+Q: Can a bear swim?
+  teacher: Bears can swim, but they need to find a body of water to do so.
+  circuit: A bee tastes like big, strong and a fruit.
+  GRU:     A bee swim in a vegetable that helps them be a good for your hands and animals, like a long things, and they are the castle special tools food.
+
+Q: How many legs does a beaver have?
+  teacher: A beaver has four legs.
+  circuit: A moose is a good pet for your body that live in the water for water.
+  GRU:     A moose is about the size of a singer.
+
+Q: What sound does a bee make?
+  teacher: A bee makes a buzzing sound.
+  circuit: A frog is a big, but it wear and some wheat, red, and they make it with a food and beautiful carrots of then the snacks when they are people who help us take care of the wind and sometimes can grow u
+  GRU:     A frog eats paskeds.
+
+--- new subject
+Q: What does a bird eat?
+  teacher: A bird eats insects, seeds, and fruits.
+  circuit: A sheep is a small place where you can be often down and learn about the sound of the sun is a material to the wind the strong and eaten because it is a big tomato that has a lot of door that helps u
+  GRU:     A shoe is a big place for a long things that you can see like to eat from the shovele that can make a soft, really handles.
+
+Q: Where does a bird live?
+  teacher: A bird lives in a tree.
+  circuit: A crayon is a big, driver with a long thing place called "runctings.
+  GRU:     A crayon is a big, donger water and sheepen.
+
+Q: What sound does a bird make?
+  teacher: A bird makes a chirping sound.
+  circuit: A gorilla is a great pet. It's like a big, soft and friend.
+  GRU:     A gorilla is a big play.
+
+Q: Can a bird swim?
+  teacher: Yes, a bird can swim.
+  circuit: Yes, a camel is a good pet. It's a big and carry fruit that makes a big box or outside the sunshine or animals that are special food.
+  GRU:     Yes, a camel is a good pets we can be a great sure they are made of metal.
+
+Q: What color is a bird?
+  teacher: A bird is a color that is white.
+  circuit: A car has a special place where we use to make a great pet. They are small healthy and happy things to strong and flowers and strong to take care of plants.
+  GRU:     A chicken is a big, play and have a big by creamed that is need to play with flat and readan when they are seed and favorite stay.
+
+--- small talk (circuit)
+practised Hello!  ->  Do you keep a bathtub things and a tiny thing with the water to tell cook or black that can go in the sky.
+practised Hi!  ->  Hello! I have a small animal where the city to swim.
+practised Good morning!  ->  That's long and some in a balloon, which is a long and space of the friends to creatures on the sky and the water of the schoole. It's a big body that has a small, sweet, and the turn the sky and swi
+practised Good night!  ->  I can make a lot of toys, like to eat the sun is for people to play and it can be found and the ground and can be found in the ground.
+practised How are you?  ->  Yes, I don't swimming the kitchen and cookies.
+practised How are you today?  ->  Yes, a cat is a good pet, or even a good pet, but they can play and work the sky.
+practised What is your name?  ->  People go to the sky things are animals that helps us get the plants and can be a mouse to the mountain and have a strong and as a big, studio carrier that are like a special color.
+practised Who are you?  ->  Yes, I do! Can you help us work in a place where people can see the sand, sugar, and bread.
+new       Good afternoon!  ->  Bees are colorful food and a mountain singing.
+new       How was your day?  ->  I can be a good pet. It's a big body of a good pet. They are sweet and other things from a soft and can be a big body to eat the hard to grow and can be eaten and can be made of a soft and stream, an
+new       What do you like to eat?  ->  A bathtub is a big, green fruit of many place to see the water and eat and some protect them some clouds to play and can live in the castle and plants and friendly.
+new       I am hungry.  ->  Yes, a blanket is a small animals like big body to fly to enso take care of a big polle.
+new       Can we be friends?  ->  Lightning is a strong at heavy because it can be usually heavy soft place where you live in the ground with milk down for people who hold in a tree.
+new       Do you like rain?  ->  The sun is a toy things like cooked to send animals that live in the sky with a big, draw that comes from a flat.
+new       I drew a picture today!  ->  I' light and can see and can go on the water and it helps us stay happy and blue body to get the one! They are really in monkeys and computers and can be a great pet.
+new       What is your favorite game?  ->  Yes, a rope is a good pet of a big body for the people who need the size of a place where strong and shows in the sun and some are in the forests and some protect they need to plants and sound.
+
+===== seed 3: question / teacher / circuit / GRU (temperature 0.5)
+--- new pairing
+Q: Is an ant a good pet?
+  teacher: Yes, an ant is a good pet. They are small, friendly, and can be very helpful.
+  circuit: A peach is a big backpack and a lot of colding things like people and have a lot of different places and sand of different parts on it in the ground, then plants long body and the sky to care of a bi
+  GRU:     Yes, a bea tastes a loud, like a big hot or colories.
+
+Q: How big is a bat?
+  teacher: A bat is about 10-12 inches long.
+  circuit: A pig is a big ball that can be very small, childder and a loud not a lot of the strong and can be very some toys and sure we can see the sun also helps us way and create they can be sound on the air
+  GRU:     A pillow is usually brown or play.
+
+Q: Can a bear swim?
+  teacher: Bears can swim, but they need to find a body of water to do so.
+  circuit: A toothbrush is a big bird called a big bag and can be a lot of spite on the light cooking the mountains. They are also healthy and make the world and find a field the ground.
+  GRU:     Yes, a book is a tool bear that is rain of feet that has a small animal that lives in the ocean.
+
+Q: How many legs does a beaver have?
+  teacher: A beaver has four legs.
+  circuit: A firefighter wears a lot of that helps us play when the sun is see and can be a type of food, and excited of the sun is a lot of rice called a fruits, and can be made of water that people who like s
+  GRU:     A fragon is a great pet! They are made of space with a small animal that helps us safe and for the weather.
+
+Q: What sound does a bee make?
+  teacher: A bee makes a buzzing sound.
+  circuit: A bathtub is a big, sound that lives in many drive their friends and the sky to eat it in colors, and they have a lot of sun on the place where people who take care of the safe the way things that ca
+  GRU:     A cheetah makes a loud thing that comes from a place with a long back.
+
+--- new subject
+Q: What does a bird eat?
+  teacher: A bird eats insects, seeds, and fruits.
+  circuit: A cas wear has a good pet, but it's a big body because it can be a big, black and a big and can be eat friends, and help you fix things that we can be used by animal that can be a big, big balls that
+  GRU:     A crow eats grass and lots of fines.
+
+Q: Where does a bird live?
+  teacher: A bird lives in a tree.
+  circuit: A painter is a big, sound on the strong water and the sky and sometimes for a place called a big start and can be used in the sun in the shop to be helpers, and the food and garden and 10 miles in th
+  GRU:     A dolphin is a big, sound on the sky. They have a turn that is hat and a long, loud chels. They can help keep the wall and can be eaten fresh or some and plants.
+
+Q: What sound does a bird make?
+  teacher: A bird makes a chirping sound.
+  circuit: A fisherman eats big and a big bakery and play working to eat other animals and see and flowers. It's like a long to the desert made of milk and can be a special piece of soft flating and some water.
+  GRU:     A cheetah makes a loud "ciccle made of a loud room.
+
+Q: Can a bird swim?
+  teacher: Yes, a bird can swim.
+  circuit: A bear is a big big and make the desert that live in the sun in the big and play in the hospital things and learn and the strong, and make the sky and sometimes the school to go to the sunsery.
+  GRU:     A gorilla lives in the ocean. They are made for their favorite things that are places that can make them use them to cure to play with many down to make a lot of like a lot of people who work and cat
+
+Q: What color is a bird?
+  teacher: A bird is a color that is white.
+  circuit: A bear is a good pet. They are balloon stay to play when the sun in the food and water and sings.
+  GRU:     A bat makes a loud "unsorasted.
+
+--- small talk (circuit)
+practised Hello!  ->  See you can see when put on a sock.
+practised Hi!  ->  We have a singer?
+practised Good morning!  ->  Pears are small chillight store where we look at the sun. You can use the sun into a big and relax and a long time.
+practised Good night!  ->  An ant is a place with a red other strong sometimes light things that helps them for their little one places.
+practised How are you?  ->  We need special gray to start because it is a big, soft, like a colorful white or humbrellas and a big different to read, but it can see the stars.
+practised How are you today?  ->  Yes, I do that is a soft like lots of food that live in the size of the sky and stories.
+practised What is your name?  ->  Yes, a cow can swim.
+practised Who are you?  ->  Yes, a sheep makes a big balloon color.
+new       Good afternoon!  ->  A camel is a great pets.
+new       How was your day?  ->  Tell is a fruit and happy and beach to make the sky and all the shop to see and can be healthy and can be a family and have a lot of far and the world.
+new       What do you like to eat?  ->  Yes, a rabbit is a big, special place where they are material that can see the sky.
+new       I am hungry.  ->  The sun is a big, string animal and can be good for you.
+new       Can we be friends?  ->  You can put the sun in the plants and harves and can be really and take care of a big house.
+new       Do you like rain?  ->  The city our hot or cold.
+new       I drew a picture today!  ->  We need a color that lives in a special back.
+new       What is your favorite game?  ->  Yes, I do! They are a small animal who sounds and have a lot of water in the shop.
+

@@ -1,0 +1,169 @@
+Conversation with H (seed 1, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+GRU:     Hello! I'm here to help you with your questions and something?
+GRU:     Hello! I help you to and your bodies your questions. You can be and you want to antoy and help you with your favorite toy.
+
+you:      How are you?
+GRU:     I'm doing great, thanks that are a sweet and crunchy.
+GRU:     I'm doing great, thanks for asking your friends.
+
+you:      What is your name?
+GRU:     I like eaging about the sine sing our feet.
+GRU:     I'm here to help you toy the fish some fruit something in the sky.
+
+you:      What does a cat eat?
+GRU:     A cat eats fruits, leaves, and small animals.
+GRU:     A cat eats heavy fach that are from the song on the seave from the sea.
+
+you:      Where does a tiger live?
+GRU:     A tiger lives in a field.
+GRU:     A tiger lives in a field.
+
+you:      What sound does a cow make?   [held out]
+GRU:     A cow makes a soft, sound like a loud.
+GRU:     A cow makes a soft, colorfly sound.
+
+you:      Can a duck swim?
+GRU:     Yes, a duck can swim.
+GRU:     Yes, a duck can swim.
+
+you:      What color is a banana?   [held out]
+GRU:     A banana is a red color.
+GRU:     A banana is a big, round ball or brown color.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, an apple is a fruit that is good for you.
+GRU:     Yes, an apple is a good source of care and salads, and care too sutars to help you fun to the hasty and fun to allond to help you stay healthy.
+
+you:      What is a hammer for?
+GRU:     A hammer is a tasty thing that helps us so preser their hamms long noise, playing other playing a hammers.
+GRU:     A hammer is a small beak that helps you travel and get to special or and cook.
+
+you:      What does a doctor do?   [held out]
+GRU:     A doctor is a big, fruit that has a strong animal that can help us stey and make strong miterals.
+GRU:     A doctor is a person who likes to build and create a bakery or a home.
+
+you:      Who works at the bakery?
+GRU:     The baker works at the bakery people who help us like the bakery, and the some fealing it the bakery.
+GRU:     The bakery works at the bakery space and the bakery, who works there staring the animals and the make the leaves.
+
+you:      Why is the sun important?
+GRU:     The sun is important because it can make the sun and the sun is the big pees. They are long things that people go to eat your feet and the sun.
+GRU:     The sun is important because it helps us see the sun and the sun is the wind.
+
+you:      Tell me about elephants.
+GRU:     A elephant is a big bark and wands to play with a strong. They are food like a size or a special tool that some is a small deep. It's a special tool to play with mall things like tiny peach from one
+GRU:     Lleppers are people who help us take care of the trephing the animals, like toys, and toys. They are usually red or other things that are special dark or a special care of a special stup your hands.
+
+you:      What color is a zebra?
+GRU:     A zebra is a blue color.
+GRU:     A zebra is a big colored fruit.
+
+you:      What does a farmer do?
+GRU:     A farmer is a person who helps people be your feet and control and them the farm with its often farm.
+GRU:     A farmer is a person who helps people and animals and comfortable.
+
+you:      Where do you keep a toothbrush?
+GRU:     You keep a toothbrush in your pocket or a pocket or a packet come.
+GRU:     You keep a toothbrush in your kitchen.
+
+you:      What is cheese made from?
+GRU:     Cheese is made from milk, which are green creamy dilnow the sart of in to play and in the milk and the sun.
+GRU:     Cheese is made from sugar and water.
+
+you:      Good night!
+GRU:     Good night, sweetie. I'm harp not the same the same with a big hot.
+GRU:     Good night! How was your day for you?
+
+you:      Thank you!
+GRU:     I'm here to help you with your questions.
+GRU:     I'm helpy for you.
+
+you:      What does a penguin eat?   [held out]
+GRU:     A penguin eats fluts and small animals.
+GRU:     A penguin eats fruits like peapute, and arearst called a pencil called a teacher tall.
+
+you:      What color is a parrot?   [held out]
+GRU:     A parrot is a big, red bary with a big, round animal.
+GRU:     A parrot is a brown color.
+
+you:      What is a guitar for?   [held out]
+GRU:     A guitar is a special toy that helps people fun things like pust and sungy places like a car or a roon or feel cares.
+GRU:     A guitar is a piece of plastic that helps you find our homes and sounds, like a big box with a special toy to make share ald them play with a lot of daste cloud.
+
+you:      Tell me about the airport.   [held out]
+GRU:     The airport is a place where people go to scare we can see things with your famo in the air. It's like a big spoter that can be playing a sun. It's like a big for that you can play with the store sho
+GRU:     The airport is a big black with a little animal that comes from a lot of things. They are bag black and water that shows eat it to be the big store body. It's a big black dishing that is soll who hel
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pinea os a fruit.
+GRU:     A pinea is a fruit.
+
+you:      What does a librarian do?   [held out]
+GRU:     A librarini does an mick on their beants and plays.
+GRU:     A librarian bay signto to seed things that are not water and explore the sun around a lot of dear things that have a long hands and wearh homes.
+
+you:      I drew a picture today!   [held out]
+GRU:     That's a picture today.
+GRU:     I drew a picture today.
+
+you:      Do you like rain?   [held out]
+GRU:     Yes, I do! Rain is a friendly and string.
+GRU:     Yes, I do like rain!
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+GRU:     :::::::::::::!:::!:::G::::::::::::::::::G:::::::::::::::::C:::::::::F::::::::::::::::::R::::::::GG:::::::::::::G:::::::::::::::C:::::::::::::::::::G::::::::::::::::::::::::::::::::::::::::::::::::::::
+you:      What does a cat eat?
+GRU:     :::::::G::::::::::RRFGRGNG!G2GGGGGGGR!JFNGGGHGR335GGFGGGGGG1GGP!RFGGGGGGGGGG!GSGGG!NFGGFG!N!G!CFGFGCLGG!GGNG!GG!GNNGG!FGNGGCNGGG!NG!GG!GGGGNGGLGGGGGG!GGGGGG3GGGGGGGRFGGG3GNGGGNP!LGGGGG!GG!NGSGDNNGGGGG
+you:      What color is a parrot?   [held out]
+GRU:     GGGNFGG33GGGGG!RRYRFGFRGN!3RGGGLGGGGRLGGGRGGGGRGGGG1LGN3GGGGRGGG!FGGGRGRNGGGGGGGGLGNGLG!NGGGGGGGGGGGGGGG!GGGRGGGGG!FNGNGNGGGGGGNCGGGLRGFGGGGGGGGGGGGGGGG!GGGRGGC!GGG3GGGGGGGGGGNGGGGGGGGGGGGGG2GGGGGGGGG
+you:      Where does a tiger live?
+GRU:     GGGGGGGFGGGRGGGGGFFRGGGGNGGGGGGGGGGGGGGGGGGGGGGGGGLGGGGGGGG!GGG!GRGGLNGG3GGGG3RGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGGGNNGGGGGG!GGGGGGGGGGGGGGGGGCGGGGFGGG3GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+you:      What does a librarian do?   [held out]
+GRU:     GGGRGGGGGGGGGGGGGGGGGGGGGGG!LGGGG3GGGGGGLGGGGGFGGGGPGG4GGGGGGGGGGGGGGGGGGGGGGGGGGGRLFGGGGGGGGGGGGGGGGGGFGNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG4GGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGG3GGGGG3GGGGGGGGGGGG2GNGGGG
+you:      Can a duck swim?
+GRU:     GGGGGGGGGRGGGG3P3GGGGGGGGGGGGGGGGGGGGGGGGGGGGGPGG1RGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGLGGGGGGGG3GGGGGGGRFGGGGGGGGGGGG!GGGGGGGGGGNNGGGGGLGGGGGGGGGGGGGGGGGGGGGGGGGGFGGG!
+you:      What is a guitar for?   [held out]
+GRU:     GGFGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGFGGGGPGGGGGGGGGGGGGGGGGGGGGGGGFGGGGGGGPGG3GGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGG!GGGGGGGGGGGFGGNGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+you:      Tell me about elephants.
+GRU:     GGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGG!GGRGGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG!GGGGGGGGGGGGGGLGGGGGGGGGGGGGGGFGGGG4GGGGGGGGGGGGGGGGGGGGGGGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGGGGGLRRGG
+you:      What sound does a cow make?   [held out]
+GRU:     GGGGGGNGGGGGGGGGGGGGGGGGC2GGGGGGGGGGGGGGGGGGGGGG1GGGGGGGGGGLGGGGGGL3GGGGGGGGGGGGGGGGGGGGGGGGGRGGGGGGGGGGRGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGNGGGGG3GGGGGGGGGGGGGGGGGGGGGGMGGNG3LGGGGGGGGGGG!GGGGGGG
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     FGGGGGGRGGGG2LGGGGGGGGGGGGGGG3GGGGGG!GGGGGGGRGRGGGGGGGGLGGGGGGGGGGG2NGGGGLGGGGGGGGGRRGGGGGGGGGGG2GGGGGGGGGGGGGGGGGGGGGRGGGGGGGGGGLGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGRGGGGGGGG
+you:      Thank you!
+GRU:     GGGGGGGGGR43GG3GGGGGPGGGG2GGGGLRGGGGGGGGGGGGGGGGGGRGG3GG3GGGGGGGGGGGGGGGGLGGGGGGGGNGGGGGGGGGGGGGGGGGGGGRRGGGGGGGGPGGGGGGGGGGGGGGGGGGGGGGGGG2GG!GGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGGGGG2
+you:      Good night!
+GRU:     GGGGGGGGLGGGGGGGGGRRGGGGGGGGGGNGGGGRGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGG2GGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGFGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGGGGGG
+
+you:      Hello!
+GRU:     :::::::::::::::::::::N:::::::::G:::::::::::::::::::::::::::::::::::::::C::::::::::::::::::::::::3:::::::::::::::::::::::::G:::::::::R:::::GG:::::::G::::::::::::::N:::::::::::::::R:::::::::::::::G:::::
+you:      What does a cat eat?
+GRU:     ::::::::::::::::::RFRNGGGGGGGGGG1GG!GGGGGPGGG!RGG!NG!GRGG!RGN!GGGNN!R!!NFGGGG!GG!3GGGNG!GGGCGGGGGGGGNGGG!FNNGY!NGGGGGNG!GNGGGGG3RNGGGGGGGGGRzFNNGGGGGGGG!GGNGG!LFGGLFLGGGGGGGGGNGGGGGFGGG!GNGGGGGGGG!GFG
+you:      What color is a parrot?   [held out]
+GRU:     GGGG3FCGGGGGGGRGGGGGGGGG2RGG!RGGGGGGGGGGGGGNGGGGGGGGG!GGGGGGGGGGGGGGGGRGGG!GGGGGGGGGGFGGG!GGGGGGGNGGGGGG3GGRGGGGGG2GGGGGFGGGGGGGGGGGGFCGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGNGGGGGGGG1FG3LGGMRGGGGGGGGGGG
+you:      Where does a tiger live?
+GRU:     GNGGGG!NGGGGGPGGGG!PGGGGLGFSGGGGRNGGGGGGGGGGGGGGGGGGGGGPGGG!GGGGGGGGGGG!GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGRGGGSGGGGGGGGGG3GRGGGGGNG2GGGGGGGGRRGGGGGGGGGGGGGGGGRGGGGGGGGGGGG
+you:      What does a librarian do?   [held out]
+GRU:     GGGGGG!GGGNGGGGGRGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGNGG!GGGGGGGGGFGGGGGGGGGGGGGG33GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGFGGGGGGGGGGGGGGGGGGGGGLGGPGGGGGGGGGGGGGGGGGGGG
+you:      Can a duck swim?
+GRU:     NGGRFFFG2RRFGGGGGGGGGGGGG5GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGNGGGGGGGGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GRGGFGGGGGNGGGGGGGG3RG1FGGGGGGGGGGGGGG
+you:      What is a guitar for?   [held out]
+GRU:     3GGGGGGLGGGGGGRGGGGGGGGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGLGGGGGGGGGGG3GGGGGGGGGGGG3LLGGGGGFGGGGGGNGGGGGGGGGGGGGGFNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GLGGGGGGGGGGGGGG3GGGGGGGGGGGNG
+you:      Tell me about elephants.
+GRU:     GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGG3GGGG3G4GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGLGGGGGGGGGGFGGGGGGGGJG1GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGG
+you:      What sound does a cow make?   [held out]
+GRU:     RFGCGGGGGGGGGGGGGGGGGG2GGGGGGGGGGGGGGGNGG!GGGGGGGGGGGGGGGGGGGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGLGGGGGGGGGGLGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3RGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGLGGGGGGGGGG
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     GGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGLGGGGGGGGGGGGGGGGGGGGGGGGG!GGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGG3G3GGRRSGGGGGGGGGPFRGGGRGGGGGGGGGGG3RGGGGGGGGGGGGGGGGGG1GGRGGGGG2GGGGG!GGGGG3GGGGGGGGGGGGGGG!GGGG
+you:      Thank you!
+GRU:     G2GGRGGRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGNGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG3GGGGGGGGGGGGGGGGGGGGGGGGGRGGLGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+you:      Good night!
+GRU:     GG2GGGGFGGGGGGGGGGGGGGGGGGGGGGGGGRGGGGGGGGGGGGG3GGGG2GGGGGGGGGGGGGGRGGGGG2GGGGGGGGGGGNGGGGGGGGGGGGGGRGGGRGGGGGGGGGGGGGGGGGGPGGGGGGGGGGGGGGGG3GGGGGGGGGGGG33GRGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
+

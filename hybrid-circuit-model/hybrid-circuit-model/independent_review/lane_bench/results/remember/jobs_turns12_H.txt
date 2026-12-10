@@ -1,0 +1,2 @@
+turns12_H_s1 | remember.py all --arm H --seed 1 --data turns12 --init-from turns_H_s1 --lr 0.0005 --passes 2 --chunk 16 --gpu-mem-gb 2.4
+END

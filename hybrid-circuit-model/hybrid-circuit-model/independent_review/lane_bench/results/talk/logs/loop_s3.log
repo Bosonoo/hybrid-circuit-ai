@@ -1,0 +1,9 @@
+11:42:41 both parts ready
+[loop seed 3] {"keys_registered": 7930, "keys_as_chosen_pct": 47.755, "keys_per_second": 8.26, "keys_per_second_lowest_row": 8.167, "stalls": 0, "rows": 32}
+  opening: 'One day, a powerful wizard was in the ma'
+  typed:   'ne."eerevedededieneereeseees,ered.\n"Maybeereflyeeeses,"eeherefedededereebrakeeseeeeeeeeferesebroreeeeefereeseeseefleter,ereeeelfe?"eeeeeeeesees,eededentallyeeerees,eredededereefuleeveeeneeeveeeeeeeeee'
+  opening: '\nMama and Papa were having a discussion.'
+  typed:   'eeeedededederedededederededeedededed.eeeedededitam,eeredered.eeeededededededededer.eeeedeededa,eereded,eeinge,ereded.eeeedeedededededededery,eeredederededereder.eeevereeeedereeeseeneee,erededeereeeCan'
+  opening: '\nMaggie was so excited to go explore the'
+  typed:   'eee,eredederededederedededederederedededededededededededededede.eeeededededededed.eeeededededederedededeeedededederedededededededededederededededededederedededederededededededededede.eeeededededededed'
+exit=0

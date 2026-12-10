@@ -1,0 +1,169 @@
+Conversation with E (seed 1, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+circuit: Hello!
+circuit: Hello!
+
+you:      How are you?
+circuit: The sweet is about tall and cooking the ball that stap to station.
+circuit: I'm do.
+
+you:      What is your name?
+circuit: A your name a small and is named from make a comother be the ground to the the ice and the milk and springs the milk the water the people to places.
+circuit: Pelicial is named are the size of a place and woods of people and small that live cooked who help us to the ground.
+
+you:      What does a cat eat?
+circuit: A cat eats like a cat don't hat safe a big carry or black.
+circuit: A cat eats insect.
+
+you:      Where does a tiger live?
+circuit: A tiger lives in the size of a special and a drage.
+circuit: A tiger lives in a big, and food.
+
+you:      What sound does a cow make?   [held out]
+circuit: A cow makes a loud by people when you can be eat make a big, fruit like a big.
+circuit: A cow makes a cow make a get a small, and cow make the other the forest.
+
+you:      Can a duck swim?
+circuit: Yes, a duck can swim.
+circuit: Yes, a duck can swim.
+
+you:      What color is a banana?   [held out]
+circuit: A bananana is a big and be and and can be eat and can be and can be and strong and can be poold.
+circuit: A bananana is a sight that can be a big child or it on it's a compana.
+
+you:      Is an apple good for you?   [held out]
+circuit: Yes, an apple is good for your helps the oftene and the childing sometion the one.
+circuit: Can for your have a big cold.
+
+you:      What is a hammer for?
+circuit: A hammer is a small and it shows to the our and can for the ocean.
+circuit: A hammer is a big, but it dove.
+
+you:      What does a doctor do?   [held out]
+circuit: A doctor is a blum.
+circuit: A doctor doctor is a doctormy salader that can be fruit.
+
+you:      Who works at the bakery?
+circuit: At the bakery is white.
+circuit: At the bakery is singraing the bakes the baker the bakes the size of a small how the size of a small.
+
+you:      Why is the sun important?
+circuit: A the sun is important in sun it dear body. They are cutty that live in the sun in the with a special and a lot of the with a small and room.
+circuit: A big is important because it's a lot of the sun the sun it's usually tasty vegetable and a lot of we and strong salad to have fun the sun the with the sun it can be food, and live it and the sun the
+
+you:      Tell me about elephants.
+circuit: The meron is a tool like a big and cooking that can be it's made of the people white. It can be the ground the people of the water on the ground with are a lot of the water and water or a big sand an
+circuit: A elephant is a fun many and can fly plants on the metal to plants and the size of the size of a taste for the size of a big care to care the size of flowers that live in the size of the size of flow
+
+you:      What color is a zebra?
+circuit: A zebra is a big color.
+circuit: A zebra color is blue.
+
+you:      What does a farmer do?
+circuit: A farmer is donge and piece of they plants.
+circuit: A farmer is don't donge with a show place where station in the sweet they are to help us and a small and the surrath and have a big for a long.
+
+you:      Where do you keep a toothbrush?
+circuit: You keep a toothing a toothing to plants like a big, and they are plants in the other the office for to help things the size of the other and a lot of even the oceons.
+circuit: I keep a toothbrush in a fish and forms to keep or a big big to big and room.
+
+you:      What is cheese made from?
+circuit: They are bring is not or brown insects, and stater.
+circuit: Pele is made from the size of cloud by the see and comene it the size of pud of the size of a rop of a lot of a big that horn the size of put the size of size of the size of a delic of the size of a
+
+you:      Good night!
+circuit: Good night is a lot of made of the night the colther the sky the a big on the house the big has a spical who help water on the sky, protent the size of the size of strong, and strong cold the sour.
+circuit: Good night the size of flue.
+
+you:      Thank you!
+circuit: That's a musican by the sizen the sizen the sizen the sizen sizen water.
+circuit: Thank you we need to plants.
+
+you:      What does a penguin eat?   [held out]
+circuit: A penguin eats like a big beaution and comes to store the out the chore the size of a small made from the our the other to have we called to the other the size of a special and the tall and saladen t
+circuit: A penguin eats and a pengers things that pences.
+
+you:      What color is a parrot?   [held out]
+circuit: A parrot is a big carrot like a big way, and spins in the snack to eat a big color.
+circuit: A parrot is a big bowl.
+
+you:      What is a guitar for?   [held out]
+circuit: A guitar is a conto in your hold.
+circuit: A guitar is a tell for play when you can four for at a small and favorial for a take their to a small and the small and can for colorate or game the sugar of color.
+
+you:      Tell me about the airport.   [held out]
+circuit: The air is a white of things and special that play vegetable who help you feet the metal or at the metal. It's about the metal like the metal and shelp to have fruit the metal of trees. They are the
+circuit: Perain is a big that live in the surally and light to a food and seal that people and strong things like the sky the sourn the with a state.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A pineaple is a fruit or a fruit or a fruit of a special and special and people who help the saladen their work in the it can be the ground the egether.
+circuit: A pineapple is a fruit.
+
+you:      What does a librarian do?   [held out]
+circuit: A libran is dorians like a big.
+circuit: A libran is don't dong have a big and lives in a little a big, but it on a hard and can be a big sade fruit that can small to shee the ground.
+
+you:      I drew a picture today!   [held out]
+circuit: Yes, a picture is a picture to a picture to the oceane and read people to make the to live the plants.
+circuit: I do! I'm help your to help you help your to help your helpers.
+
+you:      Do you like rain?   [held out]
+circuit: Yes, I do. I like rainer of the ocean fored that has long and play that wear the oceann where other and sleed to sating in the water or a take the ocean.
+circuit: Yes, I do! I like rain of animal because it and can people where you water the ocean.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+circuit: Hello!
+you:      What does a cat eat?
+circuit: A cat is white in the special desing that people who the size of a treate that people fruit that suem at a special sourn or a pep it's a soften that people who water the size of a big coing or a big
+you:      What color is a parrot?   [held out]
+circuit: A big is a big can food.
+you:      Where does a tiger live?
+circuit: A big is a big a big that in a big and ball that the surally and your when the size of the size of the size of play.
+you:      What does a librarian do?   [held out]
+circuit: Parrots are blue the size of the sands trees, and the size of a special that places.
+you:      Can a duck swim?
+circuit: You can swim, a shize of the size of the size of the size of water with the size of the size of the size of a big and flower.
+you:      What is a guitar for?   [held out]
+circuit: Places, withe size of the size of the size of a lot of the sources or a raing a room.
+you:      Tell me about elephants.
+circuit: The size of the size of the size of the size of the size of a perping or a white on a mourter on a place that like a big a lot of a lot of the size of the size of a baseal to have to helper or a big
+you:      What sound does a cow make?   [held out]
+circuit: A big a lot of a white to the size of size of fruit.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A cow is a big but the size of size of the size of shize of a big, andies, and a long that heals or make to sprine, and foreds that a long, and store, sone. They are big, whichines to a special for a
+you:      Thank you!
+circuit: Pines, a long a long to long the special make the size of container.
+you:      Good night!
+circuit: The size of a long that like a long of pond of ther to plants that hand the sized.
+
+you:      Hello!
+circuit: Hello! I'm help you sweet and work the size of a big body that shop the our big the our black to help you can your head water to help you water the our and the our help you to the our the our the our
+you:      What does a cat eat?
+circuit: A big is a big the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our
+you:      What color is a parrot?   [held out]
+circuit: A par the our the our the our the our the our cream, andion.
+you:      Where does a tiger live?
+circuit: A par the our the our the our the our the our the our the our the our the our the our the our the our the our the our andion.
+you:      What does a librarian do?   [held out]
+circuit: A liver is a the our the our the our has a big strong, like big, like the our the our body, and grow instries, when your the our the our things.
+you:      Can a duck swim?
+circuit: You can be the our the our house the our house it's a little, whiching and a long andicises.
+you:      What is a guitar for?   [held out]
+circuit: Yes, it's a long and have a big and a rable cook by difle.
+you:      Tell me about elephants.
+circuit: The our can be a big, green like a white the size of care of the with bus the our the with a lot of the difle care to prots of to long the tall, to strong to eat like takes, and the the tall you make
+you:      What sound does a cow make?   [held out]
+circuit: Yes, it the with the with a lot of the with a lot of play fish.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: Yes, a lot of ishe to help your food, and fors.
+you:      Thank you!
+circuit: Pinear are brown and sound the with a safe and a lot of takes, and for the source or a big, and like the with a "chocoly that can be usually that can food.
+you:      Good night!
+circuit: Can big, a lot of the with with takes when en a be play in the source of sound.
+

@@ -1,0 +1,2 @@
+stream32_H_s1 | stream.py all --seed 1 --run stream32 --batch 32 --chunk 16 --gpu-mem-gb 1.3
+END

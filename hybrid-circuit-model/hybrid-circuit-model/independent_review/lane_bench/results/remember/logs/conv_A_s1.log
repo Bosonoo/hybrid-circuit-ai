@@ -1,0 +1,270 @@
+19:39:37 all A seed 1
+A s1: 2,102,274 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 1750 planned; lr 0.02
+19:44:59 update    25/1750  pass  0.14  train 5.006 bits/char  6.31 s/update     2.6 min
+19:47:09 update    50/1750  pass  0.29  train 4.291 bits/char  5.77 s/update     4.8 min
+19:49:44 update    75/1750  pass  0.43  train 3.791 bits/char  5.91 s/update     7.4 min
+19:52:24 update   100/1750  pass  0.57  train 3.308 bits/char  6.03 s/update    10.0 min
+19:55:06 update   125/1750  pass  0.71  train 3.069 bits/char  6.12 s/update    12.8 min
+19:57:52 update   150/1750  pass  0.86  train 2.902 bits/char  6.21 s/update    15.5 min
+20:00:32 update   175/1750  pass  1.00  train 2.765 bits/char  6.23 s/update    18.2 min
+20:03:05 update   200/1750  pass  1.14  train 2.657 bits/char  6.22 s/update    20.7 min
+20:05:35 update   225/1750  pass  1.29  train 2.533 bits/char  6.20 s/update    23.2 min
+20:08:15 update   250/1750  pass  1.43  train 2.467 bits/char  6.22 s/update    25.9 min
+20:10:49 update   275/1750  pass  1.57  train 2.342 bits/char  6.21 s/update    28.5 min
+20:13:35 update   300/1750  pass  1.71  train 2.303 bits/char  6.25 s/update    31.2 min
+20:16:19 update   325/1750  pass  1.86  train 2.176 bits/char  6.27 s/update    34.0 min
+20:19:08 update   350/1750  pass  2.00  train 2.167 bits/char  6.31 s/update    36.8 min
+20:21:52 update   375/1750  pass  2.14  train 2.129 bits/char  6.32 s/update    39.5 min
+20:24:02 update   400/1750  pass  2.29  train 1.972 bits/char  6.25 s/update    41.7 min
+20:26:47 update   425/1750  pass  2.43  train 2.055 bits/char  6.27 s/update    44.4 min
+20:29:23 update   450/1750  pass  2.57  train 1.929 bits/char  6.27 s/update    47.0 min
+20:31:49 update   475/1750  pass  2.71  train 1.909 bits/char  6.25 s/update    49.5 min
+20:34:13 update   500/1750  pass  2.86  train 1.809 bits/char  6.22 s/update    51.9 min
+20:36:24 update   525/1750  pass  3.00  train 1.882 bits/char  6.18 s/update    54.1 min
+20:38:46 update   550/1750  pass  3.14  train 1.796 bits/char  6.16 s/update    56.4 min
+20:41:27 update   575/1750  pass  3.29  train 1.786 bits/char  6.17 s/update    59.1 min
+20:43:52 update   600/1750  pass  3.43  train 1.711 bits/char  6.15 s/update    61.5 min
+20:46:27 update   625/1750  pass  3.57  train 1.722 bits/char  6.15 s/update    64.1 min
+20:48:43 update   650/1750  pass  3.71  train 1.710 bits/char  6.13 s/update    66.4 min
+20:50:50 update   675/1750  pass  3.86  train 1.666 bits/char  6.09 s/update    68.5 min
+20:53:09 update   700/1750  pass  4.00  train 1.670 bits/char  6.07 s/update    70.8 min
+20:55:40 update   725/1750  pass  4.14  train 1.648 bits/char  6.07 s/update    73.3 min
+20:57:54 update   750/1750  pass  4.29  train 1.588 bits/char  6.05 s/update    75.6 min
+21:00:21 update   775/1750  pass  4.43  train 1.629 bits/char  6.04 s/update    78.0 min
+21:02:45 update   800/1750  pass  4.57  train 1.572 bits/char  6.03 s/update    80.4 min
+21:05:20 update   825/1750  pass  4.71  train 1.570 bits/char  6.04 s/update    83.0 min
+21:07:42 update   850/1750  pass  4.86  train 1.549 bits/char  6.02 s/update    85.3 min
+21:10:06 update   875/1750  pass  5.00  train 1.556 bits/char  6.02 s/update    87.7 min
+  held out: 1.5826 bits/char
+21:12:44 update   900/1750  pass  5.14  train 1.535 bits/char  6.02 s/update    90.3 min
+21:15:11 update   925/1750  pass  5.29  train 1.512 bits/char  6.02 s/update    92.7 min
+21:17:49 update   950/1750  pass  5.43  train 1.518 bits/char  6.02 s/update    95.4 min
+21:20:10 update   975/1750  pass  5.57  train 1.488 bits/char  6.01 s/update    97.7 min
+21:22:54 update  1000/1750  pass  5.71  train 1.503 bits/char  6.03 s/update   100.5 min
+21:25:10 update  1025/1750  pass  5.86  train 1.463 bits/char  6.01 s/update   102.7 min
+21:27:23 update  1050/1750  pass  6.00  train 1.476 bits/char  6.00 s/update   104.9 min
+21:29:37 update  1075/1750  pass  6.14  train 1.466 bits/char  5.98 s/update   107.2 min
+21:32:12 update  1100/1750  pass  6.29  train 1.478 bits/char  5.99 s/update   109.7 min
+21:34:18 update  1125/1750  pass  6.43  train 1.427 bits/char  5.97 s/update   111.8 min
+21:36:35 update  1150/1750  pass  6.57  train 1.440 bits/char  5.95 s/update   114.1 min
+21:39:00 update  1175/1750  pass  6.71  train 1.416 bits/char  5.95 s/update   116.6 min
+21:41:05 update  1200/1750  pass  6.86  train 1.441 bits/char  5.93 s/update   118.6 min
+21:43:22 update  1225/1750  pass  7.00  train 1.438 bits/char  5.92 s/update   120.9 min
+21:45:31 update  1250/1750  pass  7.14  train 1.417 bits/char  5.91 s/update   123.1 min
+21:47:50 update  1275/1750  pass  7.29  train 1.413 bits/char  5.90 s/update   125.4 min
+21:50:09 update  1300/1750  pass  7.43  train 1.440 bits/char  5.89 s/update   127.7 min
+21:52:22 update  1325/1750  pass  7.57  train 1.402 bits/char  5.88 s/update   129.9 min
+21:54:34 update  1350/1750  pass  7.71  train 1.414 bits/char  5.87 s/update   132.1 min
+21:56:55 update  1375/1750  pass  7.86  train 1.410 bits/char  5.87 s/update   134.5 min
+21:59:16 update  1400/1750  pass  8.00  train 1.374 bits/char  5.86 s/update   136.8 min
+22:01:37 update  1425/1750  pass  8.14  train 1.410 bits/char  5.86 s/update   139.2 min
+22:03:48 update  1450/1750  pass  8.29  train 1.352 bits/char  5.85 s/update   141.3 min
+22:06:14 update  1475/1750  pass  8.43  train 1.416 bits/char  5.85 s/update   143.8 min
+22:09:01 update  1500/1750  pass  8.57  train 1.382 bits/char  5.86 s/update   146.6 min
+22:11:19 update  1525/1750  pass  8.71  train 1.388 bits/char  5.86 s/update   148.9 min
+22:13:45 update  1550/1750  pass  8.86  train 1.382 bits/char  5.86 s/update   151.3 min
+22:16:15 update  1575/1750  pass  9.00  train 1.384 bits/char  5.86 s/update   153.8 min
+22:18:37 update  1600/1750  pass  9.14  train 1.380 bits/char  5.86 s/update   156.2 min
+22:21:15 update  1625/1750  pass  9.29  train 1.403 bits/char  5.86 s/update   158.8 min
+22:23:39 update  1650/1750  pass  9.43  train 1.341 bits/char  5.86 s/update   161.2 min
+22:26:23 update  1675/1750  pass  9.57  train 1.395 bits/char  5.87 s/update   163.9 min
+22:29:07 update  1700/1750  pass  9.71  train 1.407 bits/char  5.88 s/update   166.7 min
+22:33:42 update  1725/1750  pass  9.86  train 1.353 bits/char  5.96 s/update   171.2 min
+22:40:25 update  1750/1750  pass 10.00  train 1.359 bits/char  6.10 s/update   178.0 min
+  held out: 1.4358 bits/char
+trained
+[A s1] new pairing: {"n": 265, "own_cheaper_pct": 47.92, "bits_per_char_own": 1.5523, "bits_per_char_other": 1.5531, "subject_saving_bits": 0.032, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 72.08, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.38, "names_the_other_subject_when_asked_about_it_pct": 0.38, "real_words_pct": 93.93, "answer_chars_median": 64.0}
+[A s1] new subject: {"n": 228, "own_cheaper_pct": 53.51, "bits_per_char_own": 1.8045, "bits_per_char_other": 1.8082, "subject_saving_bits": 0.042, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 75.0, "names_subject_pct": 0.44, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.88, "real_words_pct": 94.38, "answer_chars_median": 69.0}
+[A s1] new pairing, 1 s of silence: {"own_cheaper_pct": 53.96, "bits_per_char_own": 1.5533, "bits_per_char_other": 1.5542, "subject_saving_bits": 0.054, "n_subject": 261, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0}
+[A s1] new pairing, 2 s of silence: {"own_cheaper_pct": 52.83, "bits_per_char_own": 1.5607, "bits_per_char_other": 1.56, "subject_saving_bits": 0.031, "n_subject": 261, "names_subject_pct": 0.38, "names_subject_when_asked_about_another_pct": 0.0}
+[A s1] new pairing, 5 s of silence: {"own_cheaper_pct": 50.19, "bits_per_char_own": 1.6168, "bits_per_char_other": 1.6005, "subject_saving_bits": -0.187, "n_subject": 261, "names_subject_pct": 0.38, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: A canyon is a small and make the big sure the creature.
+  Q: How big is a bat?
+  A: A marfore is made of water and stored to help us be a flat read.
+  Q: Can a bear swim?
+  A: A walrus is a big, sun on a stickens, and other the grass, and clock or other person who lots of a fray and small and make a scooter and flower and it live in a lot of a small building sound.
+  Q: How many legs does a beaver have?
+  A: A shoe porcupine is a great pet for flower in the comes from the sounds.
+  Q: What sound does a bee make?
+  A: A shrimp is white.
+tested
+[speak A s1] {"keys_registered": 7814, "keys_as_chosen_pct": 99.987, "keys_per_second": 8.14, "keys_per_second_lowest_row": 8.033, "stalls": 0, "rows": 32}  names the subject 0.0%
+  Q: Is an ant a good pet?
+  typed: A moos is a fruit that live in the water that help you can stat heavy.
+  Q: How big is a bat?
+  typed: A liven is a great that you can see oise and sound.
+  Q: Can a bear swim?
+  typed: A bus is a big and salty and protect where you feel that can be usually made of metal or you see the something a marn because the sound.
+spoken
+Conversation with A (seed 1, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+circuit: Hello mags are a computer to mustace or a small in the wood.
+circuit: I'm sweet and carry and water or a people who like the ice water and the take to we has sound that grow in the size of the make when you can be a comb inned a gardens.
+
+you:      How are you?
+circuit: I like a special to be a store and small colors.
+circuit: The sun is a big because to small that live color.
+
+you:      What is your name?
+circuit: You can use a ball animals and can be a big sounds that can be a place that help us to help the high tangyple sound.
+circuit: Yes, a cat heavy.
+
+you:      What does a cat eat?
+circuit: A book is a small to store.
+circuit: A pencion is a big insion in the sun the ocean.
+
+you:      Where does a tiger live?
+circuit: A bell is a hole that people who like the so the book of people or dirt of the gardens.
+circuit: A shirp is a cranberry color.
+
+you:      What sound does a cow make?   [held out]
+circuit: A crow is a mouse or bear to have from the size of a tool that have a good pet food by sound.
+circuit: A beetle is a vegetable.
+
+you:      Can a duck swim?
+circuit: A stamp is a big animals that can see my fruit or color.
+circuit: Yes, I do! I like a harp or a special they are our people who work and metal that helps that can be a hard or a great pet.
+
+you:      What color is a banana?   [held out]
+circuit: A toad is a hammer to put they are gray in a lot of color.
+circuit: A cranberry is made of water.
+
+you:      Is an apple good for you?   [held out]
+circuit: Yes, I do! I keep a dragon.
+circuit: Yes, a baboon is a beautiful the small, and have a big, red or clothes in the people who can be a big our place or form that are big the sound of metal, house.
+
+you:      What is a hammer for?
+circuit: A carfish is a big the something that you chup to long and good for you can be a big, sun in a stay.
+circuit: A planet is a fruit or the mirror that you stores.
+
+you:      What does a doctor do?   [held out]
+circuit: A cricket is a big, like a fruit that live in the creamy grass and the garden.
+circuit: A flamingon is a big, like straw.
+
+you:      Who works at the bakery?
+circuit: You can become a pudding that is a big on it and strong salad and can be even and the words that are trees that can be like a magon to shelliper where with a fire that lives in a people who water to
+circuit: You can swim.
+
+you:      Why is the sun important?
+circuit: Yes, a puppy is a good pet.
+circuit: Yes, a jelly is made from the sound their made from the wind and see and make the ocean.
+
+you:      Tell me about elephants.
+circuit: Hail is a strong hard and beautiful that can be a flat the size of metal that you can be so the size of a gase in the bank that have a lot of a big size of place where the ocean a place where the sma
+circuit: Canay is made of a big to care.
+
+you:      What color is a zebra?
+circuit: A beetle can swim, small that can be heavy.
+circuit: A piger is a big and can store.
+
+you:      What does a farmer do?
+circuit: A sleeper is a delicious or play that people and create body that you can be a viosping and salad with your legs on it is white.
+circuit: A bacoder is hot.
+
+you:      Where do you keep a toothbrush?
+circuit: A goose is a big and animals.
+circuit: Yes, a train is a big, white.
+
+you:      What is cheese made from?
+circuit: I keep a princon which is a melicious that live in a person white color.
+circuit: Yes, a hard is a computer to be are plants and have big, like a big, like a loud it can be a book and a garden.
+
+you:      Good night!
+circuit: I'm here on you can help you can anto to carry, and strong sound.
+circuit: I'm many building and can be enjoy and play and food that people grow on the sugar to see it color.
+
+you:      Thank you!
+circuit: The use a puppy make but it many to help you come from time fruit or a big they are friend.
+circuit: People go to the people who wears and the salade of the tool and can be a blue.
+
+you:      What does a penguin eat?   [held out]
+circuit: A cat the can be small and stay.
+circuit: A plane is a big, and the cook and other phone color.
+
+you:      What color is a parrot?   [held out]
+circuit: A chick is a bright body because it's like a big and strong the small and is not heavy.
+circuit: A comble is a sound.
+
+you:      What is a guitar for?   [held out]
+circuit: A belofeer wears a stay for a good pet.
+circuit: A wallet is a small and play color.
+
+you:      Tell me about the airport.   [held out]
+circuit: Limes are a watering with a big, which is a vegetable.
+circuit: Yes, a gate is a toy they eat to hat and care of a medic and small to shop to take a place to play and many back.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A crow is blue.
+circuit: A cantle is a fruit or food to help you like a big way, and a pastic that people who have a small that you can swim.
+
+you:      What does a librarian do?   [held out]
+circuit: A ring is a loud they are a garden.
+circuit: A harp is a big water and people who wear that help you can see the good pet pet.
+
+you:      I drew a picture today!   [held out]
+circuit: I'm here the wood.
+circuit: The sprink is a cantamin, and colors.
+
+you:      Do you like rain?   [held out]
+circuit: Maygon is a bels to have a person who are water to see that live in the farment to make a loud the water, like like a musical in the water to to make forests.
+circuit: The lightural is a big, run inches and the water and other the welle.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+circuit: Cany lives in the cold and make the small flowers.
+you:      What does a cat eat?
+circuit: A doll makes a big, which is a type of the water to kings and can strophy in for the size of furry and faver, it can be a special with a special and small and creamy from make it can smoothies or oth
+you:      What color is a parrot?   [held out]
+circuit: Yes, a puzzle is a big balled care to see in the moles to stores, like a big, and the ocean.
+you:      Where does a tiger live?
+circuit: A calon is a big because a garden and desing a big, but it can be a sun and because it can be a cowboy safe.
+you:      What does a librarian do?   [held out]
+circuit: A bat is made of a toys friend.
+you:      Can a duck swim?
+circuit: A puppeter is a forest to store that love in the cooks of a fire that live in the salad when the water to lots of bank on the ocean.
+you:      What is a guitar for?   [held out]
+circuit: A plant is heavy.
+you:      Tell me about elephants.
+circuit: To use a big because for the smoother and their people or the ocean and make closests and the sound.
+you:      What sound does a cow make?   [held out]
+circuit: A plant is made of light sleep to salty with a many and a big and can be house that can be from the ground of the tide of metal and a lear beauts, like a big, colorful things like things and a cantat
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A swing is a people who like a big, but it is hot or small and care of color.
+you:      Thank you!
+circuit: I have a lot of a pepcilo water and can be a spink and the sound.
+you:      Good night!
+circuit: The sanday is a big beautiful like a place where your light and somethquakes in a big and be little to with little to help you can be a type of peaches.
+
+you:      Hello!
+circuit: Sparraw is a big a tree when water.
+you:      What does a cat eat?
+circuit: A sparrow is used by ground that can be a fruit or a special that has a lot of a hazeling with a fruit or a hard that is a big, like a person.
+you:      What color is a parrot?   [held out]
+circuit: A cat heavy in the shop.
+you:      Where does a tiger live?
+circuit: A brush is a color.
+you:      What does a librarian do?   [held out]
+circuit: A cap is a big beautie.
+you:      Can a duck swim?
+circuit: A sock is a big bather that is a smoother that can be a magon and eat and can be a room to see of flowers that live in the sound and the wild, like a place that people play with a white or much and c
+you:      What is a guitar for?   [held out]
+circuit: A combutic is a big, like a big and play that have a storment or proce.
+you:      Tell me about elephants.
+circuit: Can a good pet.
+you:      What sound does a cow make?   [held out]
+circuit: A tallooes are like times from the sun in a puppy!
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A woodpece is a big box.
+you:      Thank you!
+circuit: Hills are a big holder and a special that helps the ground and weight beautiful and materila that conton and sweet and the sure and a space and have a big to have a lot to long that you water that ca
+you:      Good night!
+circuit: The sandill is a good pet.
+
+
+exit=0

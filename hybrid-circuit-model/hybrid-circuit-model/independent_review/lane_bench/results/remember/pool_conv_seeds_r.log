@@ -1,0 +1,9 @@
+01:45:45 started conv_H_s2
+01:45:45 started conv_H_s3
+01:45:45 started conv_G_s2
+01:45:45 started conv_G_s3
+02:43:47 finished conv_G_s3 exit=0
+02:48:41 finished conv_G_s2 exit=0
+02:53:02 finished conv_H_s2 exit=0
+02:53:08 finished conv_H_s3 exit=0
+02:53:08 pool done

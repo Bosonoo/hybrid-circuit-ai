@@ -1,0 +1,18 @@
+22:41:15 test A seed 1
+[A s1] new pairing: {"n": 268, "own_cheaper_pct": 50.75, "bits_per_char_own": 1.4881, "bits_per_char_other": 1.4893, "subject_saving_bits": 0.037, "n_subject": 264, "own_cheaper_than_other_pattern_pct": 71.27, "names_subject_pct": 1.12, "names_subject_when_asked_about_another_pct": 0.37, "names_the_other_subject_when_asked_about_it_pct": 1.49, "real_words_pct": 97.06, "answer_chars_median": 111.5}
+[A s1] new subject: {"n": 228, "own_cheaper_pct": 47.37, "bits_per_char_own": 1.8621, "bits_per_char_other": 1.8659, "subject_saving_bits": 0.037, "n_subject": 225, "own_cheaper_than_other_pattern_pct": 70.61, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.0, "real_words_pct": 97.14, "answer_chars_median": 119.5}
+[A s1] new pairing, 1 s of silence: {"own_cheaper_pct": 52.24, "bits_per_char_own": 1.4901, "bits_per_char_other": 1.4906, "subject_saving_bits": 0.02, "n_subject": 264, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.37}
+[A s1] new pairing, 2 s of silence: {"own_cheaper_pct": 52.61, "bits_per_char_own": 1.4911, "bits_per_char_other": 1.4924, "subject_saving_bits": 0.02, "n_subject": 264, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.37}
+[A s1] new pairing, 5 s of silence: {"own_cheaper_pct": 49.63, "bits_per_char_own": 1.4966, "bits_per_char_other": 1.4971, "subject_saving_bits": 0.023, "n_subject": 264, "names_subject_pct": 0.37, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: You can use the fire that can kitains that sometimes and a big, but the sun animals that makes a loud, and a big singy.
+  Q: How big is a bat?
+  A: A teach is a big body and maching to see to eating things treats that we a green store that help the size of they are a big body bread things to do.
+  Q: Can a bear swim?
+  A: The sun is a little big ball.
+  Q: How many legs does a beaver have?
+  A: A shoe is used by people who help the ground the sun.
+  Q: What sound does a bee make?
+  A: A crabot is a color and stored that lives in the shelp the size of your food that is a big, rice of a place that comes from the see and the size of a slow on the weaten sourds that can be a green tha
+tested
+exit=0

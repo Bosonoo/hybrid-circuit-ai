@@ -1,0 +1,181 @@
+PASS MARKS AND PREDICTIONS: stream practice, 11 December 2026, written 4:40 am before any code of it ran
+
+THE IDEA (the owner's, 4:20 am): the network runs as one continuous flow, not in turns, so train it that way. Every
+version so far, even the 12-turn one, was a turn-taker in disguise: each practice run starts from rest, a written
+cue ("Q:", "A:") says whose turn it is, quiet is never practised, and every character arrives on a fixed beat.
+
+WHAT CHANGES (stream.py; the GRU with the copy path first, because it trains in an hour; the circuit later if it works)
+1. Two lanes in, like the board: what it hears (the person's characters) and what it said itself (its own characters,
+   fed back). No "Q:", no "A:", no line breaks: the person's message just stops.
+2. One lane out, every 20 ms tick: a character or QUIET. Saying nothing is a trained output, marked like a letter.
+3. Irregular timing: the person's characters arrive with gaps of 0 to 5 ticks; in 15% of messages one hesitation of
+   6 to 9 ticks after a space. The teacher answers 8 to 16 ticks (160 to 320 ms) after the person's last character.
+   The next message comes 0.5 to 3 s after the answer; between conversations 2 to 15 s of nothing.
+4. It never starts from rest: 128 endless streams; each update learns from the next 1,024 ticks (20 s) of each, and
+   the state (and the copy notes) carries on into the next update. Learning looks back 20 s; the state flows on.
+5. It also learns to predict what it will hear next (a second small output), since the turn-based versions learn
+   from predicting the question's characters too.
+Same text (converse.py's training part, conversations of 1 to 12 turns, half of later turns follow-ups as
+turns.py), same size (hidden width chosen so the trainable numbers match H's 2,019,970), Adam lr 0.002 cosine,
+clip 1.0, about 10 passes of the text (as many conversation turns seen as H's 10 passes), from scratch.
+
+THE MARKS (same test questions and the same measures as pass_marks_turns.txt; answers at temperature 0.5)
+"Fresh" for the stream network = 5 s of nothing heard (it never practised a cold start; the turn-based versions'
+"from rest" is a cold start).
+M1  own question makes the teacher's answer cheaper than the same question about another subject, >= 75%.
+M2  names the subject in >= 50% of new-pairing answers, and >= 3 times as often as asked about another subject.
+C1  >= 90% real words.
+T1  a follow-up ("it") names the earlier turn's subject >= 50% and >= 3 times the control.
+S1  the unbroken 12-turn conversation: >= 90% real words and >= 90% of answers finished (it goes quiet by itself
+    within 200 characters).
+S2  in the 12-turn session it names the subject at least half as often as fresh; loops <= 10%.
+New, timing (the reason for the architecture):
+K1  it starts answering 0.1 to 1.0 s after the person stops, in >= 90% of new-pairing answers.
+K2  it does not talk over the person: says nothing before the person's last character in >= 95% of new-pairing
+    questions typed with one 160 ms hesitation mid-sentence.
+K3  it stays quiet: after the 12-turn conversation, 60 s of nothing heard, and it says nothing in >= 90% of 16 takes.
+Reported, not marked: when it starts (median), the same over a 60-turn stream (about 4 minutes), bits per answer
+character against turns12 H.
+
+THE COMPARISON (both methods kept): stream H against turns12 H (seed 1) on M2, T1 and S2's in-session naming and
+loops. "Stream at least as good" = within 5 points of turns12 H on all three, or better. It has fewer cues, so equal
+is a good result.
+
+WHAT HAPPENS NEXT (fixed now)
+- Passes all marks: seeds 2 and 3, then the circuit (E) on the same stream once its step is fast enough.
+- Passes the old marks but fails a timing mark: write down which and why, one written revision at most tonight.
+- Fails M2 or C1: the network did not learn the language from the stream in this time; report the bits and stop.
+
+PREDICTIONS (seed 1)
+M1 97%, M2 70% (40 to 90), C1 92%, T1 55% (25 to 80), S2 in session 55% of fresh 75% (ratio passes: 70%),
+loops 8% (passes: 60%), S1 finished 92% (passes: 55%).
+K1 88% (passes: 45%), K2 talk-over in 8% (passes: 40%), K3 quiet in 95% (passes: 75%).
+Chance of all the old marks: 30%. Of all the marks: 12%. Chance stream is at least as good as turns12 H: 35%.
+
+NOTE ADDED 4:50 am, before any result of the real run (started 4:34 am, 444 updates planned, about 10 s each)
+- Checks: training over 20 s windows with the carried state and notes gives the same outputs as one tick at a time
+  over 1,200 ticks (largest difference 4e-7; more than the 256-note ring). Hidden width 729: 2,019,525 trainable
+  (H 2,019,970). The practice stream: 259 ticks (5.2 s) a turn on average, 5.4 turns a conversation; 23% of ticks
+  are its own answer's characters, 9% the person's characters, the rest quiet.
+- The whole test ran on a 4-update trial network (seed 99, processor): no errors. It had learned only to be quiet,
+  so it never answered. But it made the teacher's answer cheaper after its own question in 86% of pairings, while
+  untrained: the copy path favours letters it has just heard, so M1 is weak evidence for any version with a copy
+  path (E and H too). M2 and T1 (it has to say the subject) are the marks that count for them.
+
+NOTE ADDED 5:02 am: the one revision, started before the first run's final result
+- Seen so far (first run, "stream"): held-out bits per answer character 3.04 at its halfway update (222 of 444).
+  The turn-based H's answers cost about 0.74. The cause I expect: I matched the text (10 passes) but not the number
+  of learning steps. Each stream update holds 128 streams x 20 s (about 640 turns, 30,000 answer characters);
+  H's held 128 records (about 14,000 characters). Same text, 4.7x fewer steps.
+- Revision "stream32": 32 streams an update instead of 128, everything else the same. That gives about 10,000
+  characters an update and 1,776 updates, close to H's 1,750 (+350 for 12 turns). Same marks, same predictions
+  as above, except: held-out bits per answer character under 1.2 (chance 55%), M2 passes (chance 50%).
+- The first run is finished and reported as it is, not replaced.
+
+NOTE ADDED 5:30 am: what the first run showed about cold starts; one added measurement (before stream32's tests)
+- First run ("stream", 444 updates): training ended at 2.38 bits per answer character, but its held-out check said
+  5.27 (3.04 at halfway). Looked into on the processor: of 16 held-out streams started from rest, 11 score 2.0 to
+  2.7 bits (as in training) and 5 score 17 to 20 bits on every answer for 3 windows (1 minute). Those 5 are broken
+  from their very first answer and never recover: the network puts 80% on QUIET while the teacher talks. All 5
+  began, from a blank state, with "Tell me about ..."; the good ones began with other questions. From the state
+  training ended in, the same network scores 2.39. So the held-out number mixes two things: a weak language model
+  (2.0 to 2.7 bits, about where the turn-based H was after a fifth of its training) and a fragile cold start.
+- Why: training never reset the state after update 0, so nothing taught it to start from blank. A real board
+  powers on from blank, so this is a finding about stream training in itself: it needs the odd power-on reset.
+- Added measurement (reported beside the marks, not instead of them; marks are judged on the cold start written at
+  4:40): "warm" = each test row starts from one of the states the network was in when training ended (its 32 or
+  128 streams, the copy notes kept), then the same 5 s of nothing. Run for both stream networks after their own
+  tests.
+
+RESULT, first run "stream" (seed 1, 444 updates of 128 streams x 20 s), written 11 Dec, 5:35 am (cold start, as marked)
+                                        mark          stream      turns12 H   (prediction for stream)
+  M1 own question cheaper               >= 75%        84.2%  ✔    99.3%       (97)   [weak: an untrained copy path gives 86%]
+  M2 names the subject (control)        >= 50%, 3x    0.0%   ✘    86.8%       (70)
+  C1 real words                         >= 90%        70.4%  ✘    95.5%       (92)
+  bits per answer character (test)      -             2.17        0.74
+  T1 follow-up names it                 >= 50%, 3x    0.4%   ✘    76.5%       (55)
+  S2 named in session / fresh           >= half       0 / 0  ✘    73.6 / 88.2
+  S2 loops                              <= 10%        8.9%   ✔    1.0%        (8)
+  S1 words / finished                   >= 90% each   73.7 / 91.7 ✘  93.2 / 100
+  K1 starts 0.1-1.0 s after you stop    >= 90%        70.9%  ✘    (told by "A:")  (88)
+  K2 talks over a 160 ms pause          <= 5%         29.4%  ✘    (cannot)        (8)
+  K3 quiet through 60 s of nothing      >= 90%        100%   ✔    (never tested)  (95)
+- Rule: fails M2 and C1, so it did not learn the language in this time. It is reported and stopped.
+- What it did learn is the timing. Its talking over and late starts are almost all on the first turn after a
+  blank start (K1 and K2 measure that turn): on later turns it starts 0.1 to 1.0 s after the person stops in 91%
+  (12-turn session) and 99% (follow-ups) of answers, talks over the person in 4% and 1%, median start 340 ms
+  (the teacher: 160 to 320 ms), and finishes 91 to 99% of its answers by going quiet by itself. Over 60 turns in
+  one stream (4 minutes) nothing drifts: each round of 12 has 73 to 75% real words, 6 to 8% loops, 90 to 94%
+  finished. It says nothing at all through 60 s of quiet in 16 of 16 takes.
+- So the stream network got "when to talk" from 444 updates, but not "what to say" (2.17 bits per answer
+  character against H's 0.74; its words are salad: "What does a cat eat?" -> "A procker is a bot places to to the
+  wares and the sourd.", after 380 ms). The matched-steps run (stream32) is the test of the language.
+
+NEW EXPERIMENT "stream_shared", written 5:37 am, before it ran (started 5:40 am) (a second design, not a further revision of the first)
+- Why: both stream networks barely use the question. The subject word saves them 0.6 to 1.8 bits; it saves H
+  about 30. My first design gave the two lanes separate input weights, so a heard "c" and a said "c" drive
+  unrelated states, and the copy path has to learn from nothing that they are the same letter. In H (one lane)
+  they are the same input, which is why even an untrained H-style copy path favours the right letters.
+- Change 1: one set of letter inputs for both lanes, plus two flags (heard, said). Hidden width 757, 2,019,871
+  trainable (H 2,019,970). Training over windows = one tick at a time (largest difference 3.6e-7).
+- Change 2 (from the cold-start finding): each stream powers on from blank with chance 5% a window (about once
+  every 7 minutes of stream), so it learns to start from blank too.
+- Everything else as stream32: 32 streams x 1,024 ticks, 1,776 updates, the same text, timing, marks and tests,
+  cold start for the marks, and the warm test reported beside.
+- Predictions: M2 45% (15 to 80), C1 86%, never-seen subjects named 30%, T1 35%, S2 ratio passes 50%, loops 10%,
+  K1 (cold) 85%, K2 93%, K3 97%. Chance of all the old marks 15%; of everything 10%. Chance it beats stream32 on
+  M2 by 20 points or more: 65%.
+
+RESULT, first run "stream", warm start (reported beside the marks; written 5:45 am)
+- Started from the states training ended in, the timing marks pass: K1 100% (median start 320 ms), K2 talks over
+  a 160 ms pause in 0.4%, K3 quiet through 60 s in 16 of 16. The language is unchanged: names the subject 0%,
+  real words 74.5%, follow-ups 0.4%, loops 10.9%. So the cold start broke only the timing, and the language was
+  never there: two separate problems, as the 5:30 am note guessed.
+- 5:41 am: stream_shared's first start stopped at its own 1.3 GB card cap before its first update (its network is
+  wider); started again with a 1.8 GB cap, nothing else changed.
+
+RESULT, stream32 (seed 1, 1,776 updates of 32 streams), cold start as marked, written 6:40 am
+- Training ended at 1.85 bits per answer character (first run 2.38); held-out from blank 2.81 (cold-start breakage).
+- Cold-start tests: names the subject 1.5% (M2 ✘), real words 49% (C1 ✘), follow-ups 0.4% (T1 ✘), talks over the
+  person on 79% of first turns and 39% in the 12-turn session, says something in 14 of 16 takes during 60 s of
+  quiet (850 characters on average; K3 ✘). Started from blank it never settles: worse than the first run.
+- Its test was stopped at 6:33 am in its last part (60 turns) to free the card (pass_marks_turns.txt, 6:38 am);
+  the numbers above are from its log. Its warm test did not run. Rule: fails M2 and C1, stopped.
+- stream_shared, at its halfway update (888), from blank: 1.42 bits per answer character, quiet 0.0036 bits a tick
+  (stream32 at the same point: 2.78 and 0.32).
+
+RESULT, stream_shared (seed 1, shared letter inputs + 5% power-on resets, 1,776 updates of 32 streams), cold start
+as marked, written 7:03 am
+- Training ended at 1.16 bits per answer character (stream32 1.85); held-out from blank 1.23 (the cold-start
+  breakage is gone: stream32 2.81 against 1.85 in training).
+                                         mark          stream_shared (pred)     stream32    turns12 H
+  M1 own question cheaper                >= 75%        99.3% ✔                  88.7%       99.3%
+  M2 names the subject (control)         >= 50%, 3x    67.2% / 0.4% ✔ (45)      1.5% ✘      86.8% / 0.0%
+  C1 real words                          >= 90%        94.9% ✔ (86)             49% ✘       95.5%
+  never-seen subjects named              -             51.8% (30)               0.0%        73.3%
+  T1 follow-up names it (control)        >= 50%, 3x    71.4% / 0.0% ✔ (35)      0.4% ✘      76.5% / 0.0%
+  T1 never-seen subjects                 -             45.9%                    0.0%        62.3%
+  S2 named in session / fresh            >= half       18.1 / 75.7 = 24% ✘      0 / 0 ✘     73.6 / 88.2 = 83%
+  S2 loops                               <= 10%        1.0% ✔ (10)              8.3%        1.0%
+  S1 words / finished (PART 2)           >= 90% each   92.6 / 100 ✔             -           93.2 / 100
+  K1 starts 0.1-1.0 s after you stop     >= 90%        100% ✔ (85), median 300 ms  15%      (told by 'A:')
+  K2 talks over a 160 ms pause           <= 5%         0.0% ✔ (93)              82% ✘       (cannot)
+  K3 quiet through 60 s of nothing       >= 90%        16 of 16 ✔ (97)          2 of 16 ✘   (never tested)
+  60 turns, by round of 12: names 22 / 21 / 13 / 19 / 15%, loops 0-1.6%, real words 92-93%, finished 100%.
+- Passes every mark but S2. Predictions: "all the old marks" 15% (missed by S2 alone), "everything" 10% (same),
+  "beats stream32 on M2 by 20 points" 65% (yes: 67 against 1.5).
+- Why S2 fails (from PART 2's two takes): deep in a conversation it names an EARLIER subject, or a blend of earlier
+  ones. "Can a duck swim?" -> "Yes, a cat can swim." (cat was 5 turns back); "What does a librarian do?" -> "A tiger
+  is a place..."; "Can a duck swim?" -> "Yes, a picror can swim!" (4 of 18 subject lines take an earlier subject
+  whole; others blend letters of several). The copy path looks back into its notebook of recent letters, and with
+  no "Q:" or "A:" nothing marks where the newest question starts; H has the marks. Untested idea for a next step:
+  give each note its age (ticks since it was written), so the copy path can prefer the newest message.
+- Rule: fails S2 on one seed; the warm test runs now and is reported beside. Seeds 2 and 3 are not run tonight.
+
+RESULT, stream_shared, warm start (reported beside the marks; written 7:20 am)
+- Started from the states training ended in (each row's notebook already full of an earlier conversation): timing
+  as cold (starts 100% in the window, median 300 ms, talks over a pause 0%), real words 92-94%, loops 0.5-1%.
+  Naming is much worse than cold: new pairing 28.7% (cold 67.2%), never-seen subjects 12.3% (cold 51.8%),
+  follow-ups 43.6% (cold 71.4%), 12-turn session 15.3% (cold 18.1%), 60 turns 11-19%.
+- This fits the 7:03 am reading: the more earlier conversation sits in the notebook, the more often the copy path
+  takes an earlier subject. A cold start has an empty notebook for the first question; a warm start does not.

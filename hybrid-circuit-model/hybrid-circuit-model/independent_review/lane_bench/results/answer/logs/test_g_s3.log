@@ -1,0 +1,15 @@
+[gru s3] new pairing: {"n": 268, "own_question_cheaper_than_other_subject_pct": 72.01, "own_question_cheaper_than_other_pattern_pct": 82.46, "bits_per_char_own": 1.1694, "bits_per_char_other_subject": 1.1863, "bits_per_char_other_pattern": 1.2581, "names_subject_pct": 1.87, "names_subject_when_asked_about_another_pct": 1.49, "names_the_other_subject_when_asked_about_it_pct": 2.61, "teacher_names_subject_pct": 98.51}
+[gru s3] new subject: {"n": 228, "own_question_cheaper_than_other_subject_pct": 66.67, "own_question_cheaper_than_other_pattern_pct": 89.47, "bits_per_char_own": 1.5148, "bits_per_char_other_subject": 1.5303, "bits_per_char_other_pattern": 1.6144, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 1.75, "teacher_names_subject_pct": 98.68}
+  Q: Is an ant a good pet?
+  A: Yes, a bea tastes a loud, like a big hot or colories.
+  Q: How big is a bat?
+  A: A pillow is usually brown or play.
+  Q: Can a bear swim?
+  A: Yes, a book is a tool bear that is rain of feet that has a small animal that lives in the ocean.
+  Q: How many legs does a beaver have?
+  A: A fragon is a great pet! They are made of space with a small animal that helps us safe and for the weather.
+  Q: What sound does a bee make?
+  A: A cheetah makes a loud thing that comes from a place with a long back.
+  Q: What color is a butterfly?
+  A: A cow is a green, round, green, and other things that make it need to eat.
+exit=0

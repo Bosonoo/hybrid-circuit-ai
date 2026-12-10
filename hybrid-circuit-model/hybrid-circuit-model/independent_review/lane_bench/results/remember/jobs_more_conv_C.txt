@@ -1,0 +1,3 @@
+fix_conv_C_follow | remember.py followup --arm C --seed 1 --data converse
+fix_conv_C_conv | remember.py converse --arm C --seed 1 --data converse
+END

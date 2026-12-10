@@ -1,0 +1,358 @@
+01:45:58 all H seed 2
+carrying on from update 875
+H s2: 2,019,970 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 1750 planned; lr 0.002
+01:50:27 update   900/1750  pass  5.14  train 0.905 bits/char  9.51 s/update   142.6 min
+01:52:30 update   925/1750  pass  5.29  train 0.972 bits/char  9.38 s/update   144.6 min
+01:54:25 update   950/1750  pass  5.43  train 0.906 bits/char  9.26 s/update   146.6 min
+01:56:21 update   975/1750  pass  5.57  train 0.914 bits/char  9.14 s/update   148.5 min
+01:58:14 update  1000/1750  pass  5.71  train 0.878 bits/char  9.02 s/update   150.4 min
+02:00:16 update  1025/1750  pass  5.86  train 0.947 bits/char  8.92 s/update   152.4 min
+02:02:11 update  1050/1750  pass  6.00  train 0.860 bits/char  8.82 s/update   154.3 min
+02:04:10 update  1075/1750  pass  6.14  train 0.860 bits/char  8.72 s/update   156.3 min
+02:06:06 update  1100/1750  pass  6.29  train 0.868 bits/char  8.63 s/update   158.2 min
+02:07:59 update  1125/1750  pass  6.43  train 0.863 bits/char  8.54 s/update   160.1 min
+02:09:53 update  1150/1750  pass  6.57  train 0.827 bits/char  8.45 s/update   162.0 min
+02:11:32 update  1175/1750  pass  6.71  train 0.830 bits/char  8.36 s/update   163.7 min
+02:13:11 update  1200/1750  pass  6.86  train 0.888 bits/char  8.27 s/update   165.3 min
+02:14:44 update  1225/1750  pass  7.00  train 0.791 bits/char  8.17 s/update   166.9 min
+02:16:25 update  1250/1750  pass  7.14  train 0.772 bits/char  8.09 s/update   168.6 min
+02:18:26 update  1275/1750  pass  7.29  train 0.860 bits/char  8.03 s/update   170.6 min
+02:20:09 update  1300/1750  pass  7.43  train 0.790 bits/char  7.95 s/update   172.3 min
+02:21:49 update  1325/1750  pass  7.57  train 0.819 bits/char  7.88 s/update   174.0 min
+02:23:26 update  1350/1750  pass  7.71  train 0.791 bits/char  7.80 s/update   175.6 min
+02:25:04 update  1375/1750  pass  7.86  train 0.805 bits/char  7.73 s/update   177.2 min
+02:26:40 update  1400/1750  pass  8.00  train 0.787 bits/char  7.66 s/update   178.8 min
+02:28:28 update  1425/1750  pass  8.14  train 0.745 bits/char  7.60 s/update   180.6 min
+02:30:19 update  1450/1750  pass  8.29  train 0.797 bits/char  7.55 s/update   182.5 min
+02:31:57 update  1475/1750  pass  8.43  train 0.785 bits/char  7.49 s/update   184.1 min
+02:33:33 update  1500/1750  pass  8.57  train 0.771 bits/char  7.43 s/update   185.7 min
+02:35:08 update  1525/1750  pass  8.71  train 0.798 bits/char  7.37 s/update   187.3 min
+02:36:38 update  1550/1750  pass  8.86  train 0.739 bits/char  7.31 s/update   188.8 min
+02:38:16 update  1575/1750  pass  9.00  train 0.789 bits/char  7.25 s/update   190.4 min
+02:39:51 update  1600/1750  pass  9.14  train 0.721 bits/char  7.20 s/update   192.0 min
+02:41:27 update  1625/1750  pass  9.29  train 0.787 bits/char  7.15 s/update   193.6 min
+02:43:02 update  1650/1750  pass  9.43  train 0.754 bits/char  7.10 s/update   195.2 min
+02:44:30 update  1675/1750  pass  9.57  train 0.759 bits/char  7.04 s/update   196.7 min
+02:45:48 update  1700/1750  pass  9.71  train 0.748 bits/char  6.99 s/update   198.0 min
+02:47:10 update  1725/1750  pass  9.86  train 0.782 bits/char  6.93 s/update   199.3 min
+02:48:25 update  1750/1750  pass 10.00  train 0.743 bits/char  6.88 s/update   200.6 min
+  held out: 0.8711 bits/char
+trained
+[H s2] new pairing: {"n": 265, "own_cheaper_pct": 98.87, "bits_per_char_own": 0.7505, "bits_per_char_other": 1.3889, "subject_saving_bits": 28.495, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 98.87, "names_subject_pct": 92.08, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 93.58, "real_words_pct": 94.27, "answer_chars_median": 65.0}
+[H s2] new subject: {"n": 228, "own_cheaper_pct": 98.25, "bits_per_char_own": 0.8123, "bits_per_char_other": 1.6224, "subject_saving_bits": 35.001, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 99.12, "names_subject_pct": 75.0, "names_subject_when_asked_about_another_pct": 0.44, "names_the_other_subject_when_asked_about_it_pct": 90.79, "real_words_pct": 92.53, "answer_chars_median": 54.5}
+[H s2] new pairing, 1 s of silence: {"own_cheaper_pct": 98.87, "bits_per_char_own": 0.7505, "bits_per_char_other": 1.3869, "subject_saving_bits": 28.418, "n_subject": 261, "names_subject_pct": 91.7, "names_subject_when_asked_about_another_pct": 0.0}
+[H s2] new pairing, 2 s of silence: {"own_cheaper_pct": 98.87, "bits_per_char_own": 0.7508, "bits_per_char_other": 1.3869, "subject_saving_bits": 28.393, "n_subject": 261, "names_subject_pct": 90.94, "names_subject_when_asked_about_another_pct": 0.0}
+[H s2] new pairing, 5 s of silence: {"own_cheaper_pct": 98.87, "bits_per_char_own": 0.7519, "bits_per_char_other": 1.387, "subject_saving_bits": 28.319, "n_subject": 261, "names_subject_pct": 89.81, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: Yes, an ant can be good pets.
+  Q: How big is a bat?
+  A: A bat is about the size of a small dog.
+  Q: Can a bear swim?
+  A: A bear can't swim, but it's not as for their hands to be the dist office.
+  Q: How many legs does a beaver have?
+  A: A beaver has four legs.
+  Q: What sound does a bee make?
+  A: A bee makes a loud, shirt sound.
+tested
+[speak H s2] {"keys_registered": 7741, "keys_as_chosen_pct": 99.961, "keys_per_second": 8.064, "keys_per_second_lowest_row": 7.933, "stalls": 0, "rows": 32}  names the subject 100.0%
+  Q: Is an ant a good pet?
+  typed: No, an ant can be good pets.
+  Q: How big is a bat?
+  typed: A bat is about the size of a small boat.
+  Q: Can a bear swim?
+  typed: Yes, a bear can swim.
+spoken
+Conversation with H (seed 2, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+GRU:     Hello the yearo that ask ara about the one help the weather. It's a bit that is so tasty and evenyone is important the sing helper.
+GRU:     Hello!
+
+you:      How are you?
+GRU:     I'm doing great, thanks for a knigh toy wanter.
+GRU:     I'm doing well, thanks for and have fon ournes.
+
+you:      What is your name?
+GRU:     I like your name?
+GRU:     I'm a helpful seed.
+
+you:      What does a cat eat?
+GRU:     A cat eats insects.
+GRU:     A cat eats fish.
+
+you:      Where does a tiger live?
+GRU:     A tiger lives in the ocean.
+GRU:     A tiger lives in a field.
+
+you:      What sound does a cow make?   [held out]
+GRU:     A cow makes a charping sound.
+GRU:     A cow makes a loud, shirk ball on Whals lots of shirt.
+
+you:      Can a duck swim?
+GRU:     Yes, a duck can swim!
+GRU:     Yes, a duck can swim.
+
+you:      What color is a banana?   [held out]
+GRU:     A banana is a brown color.
+GRU:     A banana is brown.
+
+you:      Is an apple good for you?   [held out]
+GRU:     No, an apple is not a good source of not vedy hat handle.
+GRU:     Yes, an apple is a great source of a tasky friendly and has a letting andeshingent of batering for it in a house.
+
+you:      What is a hammer for?
+GRU:     A hammer is a tool that helps you stay with insthument things.
+GRU:     A hammer is a small big for for ham in the wind or in the sky.
+
+you:      What does a doctor do?   [held out]
+GRU:     A doctor is a person who helps cat up to corm on their beals. They can be fun and take care of the body of the animals and makes the markets like corm or our cotton.
+GRU:     A doctor works at the bocket to a person who lives to play and some for watch in the sky.
+
+you:      Who works at the bakery?
+GRU:     The baker works at the bakery.
+GRU:     The baker works at the bakery, helping a printing thing that can play with their for the bakery. It's like a big hand to make the bakery ships and apples.
+
+you:      Why is the sun important?
+GRU:     The sun is important because it helps us wear from the animals and make our homes and make sure every.
+GRU:     The sun is important because it is made with lots of things that are made from and farmets like water, and the earth and the Earth's allothter the Earth.
+
+you:      Tell me about elephants.
+GRU:     Elephants are plants that live in the ocean. They are like big, strong and strong and they can be made of water and flowers. They are usually made of metal and helps are hoats. They can be hoats and
+GRU:     Elephants are people who we can start to animals and enjoy the water. They use it to carry their head and head to carry and have a big part of people who we can planet and mives of their decking. The
+
+you:      What color is a zebra?
+GRU:     A zebra is red.
+GRU:     A zebra is a white black color.
+
+you:      What does a farmer do?
+GRU:     A farmer does many or black buts that are usually made of the clothes and the tomet.
+GRU:     A farmer is a person who goes and farmers and pants day.
+
+you:      Where do you keep a toothbrush?
+GRU:     You can find a toothbrush in a big book.
+GRU:     You can find a toothbrush in a big, round ball of a home.
+
+you:      What is cheese made from?
+GRU:     Cheese is made from froins, sunary, and sometimes from the somet made or a plant called the air.
+GRU:     Cheese is made from sounder when from digger and sugar.
+
+you:      Good night!
+GRU:     Good night, sweetie. How ase hot a sweet and a good and have a not beand.
+GRU:     Good night, sweetie. I'm here to help you with your questions.
+
+you:      Thank you!
+GRU:     I'm graw in the care and have a letter. It's a small forned in a container. It's like a sweet train.
+GRU:     I'm happy to help you with your questions and mell airs. To your head and help you fith, but they can sly things together.
+
+you:      What does a penguin eat?   [held out]
+GRU:     A penguin eats friendly, like a spenil or a group.
+GRU:     A penguin eats semet plants.
+
+you:      What color is a parrot?   [held out]
+GRU:     A parrot is a big bird with a long to that gooss for dirnto things like birds or birds.
+GRU:     A parrot is a white or brown color.
+
+you:      What is a guitar for?   [held out]
+GRU:     A guitar is a special place where you can play or suntor and play.
+GRU:     A guitar is a potter of piece of metal and buit.
+
+you:      Tell me about the airport.   [held out]
+GRU:     The air is like a big, round oralep about the sky and ask is searow and the air like a big big and other planets. They are usually white and take care of the air, and a plane the air to the water and
+GRU:     The air is a big, soft machine that has a lot of sea. It's a special black that can sel on the air that some in a big stories.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pinea is a fruit.
+GRU:     A pinea is a fruit.
+
+you:      What does a librarian do?   [held out]
+GRU:     A librarian is a place where you can put things like carrow bikes, and it to see water for their beather.
+GRU:     A librarian is a person who helps people and has a little building or babing on their head.
+
+you:      I drew a picture today!   [held out]
+GRU:     Yes, dies are a pick!
+GRU:     Yes, deew!
+
+you:      Do you like rain?   [held out]
+GRU:     Yes, I do! I like rain?
+GRU:     Yes, I do. It's a fruit that comes in many different food.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+GRU:     Hello! How can I help you today?
+you:      What does a cat eat?
+GRU:     You can do roon is very colorfio!
+you:      What color is a parrot?   [held out]
+GRU:     You can drink it in your favorite toys.
+you:      Where does a tiger live?
+GRU:     To be a special box to be on the sky.
+you:      What does a librarian do?   [held out]
+GRU:     I hold the tige to keep your day?
+you:      Can a duck swim?
+GRU:     I'm here to help you with powers.
+you:      What is a guitar for?   [held out]
+GRU:     You can also keep your lay or the sky.
+you:      Tell me about elephants.
+GRU:     The sky is the black for your by the botter.
+you:      What sound does a cow make?   [held out]
+GRU:     I have a big tree or play.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     I have a big the bear. It's like a little big ball that comes in the sky.
+you:      Thank you!
+GRU:     I'm hard in many dees.
+you:      Good night!
+GRU:     Yes, a little of the store.
+
+you:      Hello!
+GRU:     Hello! How can I help you today?
+you:      What does a cat eat?
+GRU:     You can find your favorite by a person with your fay.
+you:      What color is a parrot?   [held out]
+GRU:     Can you tell me what you can is got and fand a topat.
+you:      Where does a tiger live?
+GRU:     You can a person in orange doppone.
+you:      What does a librarian do?   [held out]
+GRU:     I have a big rice doprone by the king of the park.
+you:      Can a duck swim?
+GRU:     Yes, like it in your hand.
+you:      What is a guitar for?   [held out]
+GRU:     You can also kies a lot of a big ground in it.
+you:      Tell me about elephants.
+GRU:     You can also kies it in the water and working.
+you:      What sound does a cow make?   [held out]
+GRU:     The sid in orenning, like a big porden on the dast of a gameen a big house.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     The sid is a big botten by liften to do things or the tark.
+you:      Thank you!
+GRU:     I have a big ory the healthy.
+you:      Good night!
+GRU:     You can also keep your favorite toy it to carry and play.
+
+PART 3: follow-ups; the second line says "it" or "they" for the subject of the first ([held out] on a follow-up: its full question is a test question).
+
+you:      What does a cat eat?
+GRU:     A cat eats a great soft, soft flowers, and its people who treats to get them entontakes to play and its it and eat nect. They are made of many people and play.
+you:      Where does it live?   [held out: Where does a cat live?]
+GRU:     They are small, flats, and beetles.
+
+you:      What does a cat eat?
+GRU:     A cat eats a lot of prosting sound.
+you:      Where does it live?   [held out: Where does a cat live?]
+GRU:     They are a big box of fabric and has a lot of grasses.
+
+you:      Tell me about elephants.
+GRU:     Ale ale a type of net and the air like a big, round body and a long toild. They are round and heavy rods that have a long tail. They are a type of space that some heavy to dangered a topled draw or a
+you:      What color is it?
+GRU:     The alephants are a tepe train with a big body of water that is a mountain the Earth's carrots and the earth and water. It's a small animal with a big way to the bear with a big big doy. The earth ar
+
+you:      Tell me about elephants.
+GRU:     Elephants are big and seaving insects that grow on trees. They are furry and swimming and can be field. They are usually for their feet, and they have a special body that helps them to daviget made o
+you:      What color is it?
+GRU:     They are furry and help us wear water and make a special tame. It's a strong tomet beautiful and strong and strong. It's usually made of many things like strong, sending strong and eat a cooking with
+
+you:      Who works at the bakery?
+GRU:     The baker works at the bakery because the works there to fall and still bake who learn new things.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+GRU:     You can also work there in a special place to work and the bakery.
+
+you:      Who works at the bakery?
+GRU:     Bakery work at the bakery.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+GRU:     You can find the bakery and the bakery the bakery.
+
+you:      What does a farmer do?
+GRU:     A farmer helps people bear who helps keep the still farm.
+you:      What do they wear?
+GRU:     They have a big box to carry and people to a farm.
+
+you:      What does a farmer do?
+GRU:     A farmer ase insects and presty tome.
+you:      What do they wear?
+GRU:     The farmer does home.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, a apple is a good source of vitamint on a tellor that can help you feel metal.
+you:      What color is it?
+GRU:     The apple is a tily dessort that can help you stay healthy.
+
+you:      Is an apple good for you?   [held out]
+GRU:     No, an apple is a good source of fith fithing that can be eaten for your everyand seals.
+you:      What color is it?
+GRU:     The apple is a great source of andinger it in some whenely and eat it.
+
+you:      What is a hammer for?
+GRU:     A hammer is a place where you can put things to keep them enjoy the sun and make things to play with the redding in the ocean.
+you:      Who uses it?
+GRU:     The hammer is a special place where you can sun and make your favorite tome.
+
+you:      What is a hammer for?
+GRU:     A hammer is a tool that helps us tell our down a tool the rammers, or water the water and can help people that homes or a car or a tool that you can rush its. It's like a big riger and hamming things
+you:      Who uses it?
+GRU:     The hammer is a special place where a shop or a seal.
+
+you:      Tell me about penguins.   [held out]
+GRU:     Penguins are a type of fruit that grows on a tree of tree. They are crunchy and can be a bit called a pengur.
+you:      What does it eat?   [held out: What does a penguin eat?]
+GRU:     They are a bit of a tree of a bit of the Earth. They are usually a seat that can help your friends and are often by the digh. They are like many trees. It's like a special place with the bit often fo
+
+you:      Tell me about penguins.   [held out]
+GRU:     Penguins are a type of net and the peny and sumer and are sweet and they are healthy and sweet special computers on their bodies and are sweet and read.
+you:      What does it eat?   [held out: What does a penguin eat?]
+GRU:     A penguin is a special pensin where you can gut it to cook food, like a bike or a place where you can sum or a bike orton. You can carry a place wall and a special place where you can grow up the bas
+
+you:      Tell me about parrots.   [held out]
+GRU:     Parrots are a type of fruit that comes from a tasty and are a type of space and carrots. They are great for a big many and trees. They have a sweet taste and can help us trees. They are usually made
+you:      What color is it?   [held out: What color is a parrot?]
+GRU:     They are sweet and stowe. They are usually made of a space and a cownot and a small and a sunty that can be used to do them. It's like a stell box that is very strong and strong machines. They are us
+
+you:      Tell me about parrots.   [held out]
+GRU:     Parrots are small, furry creatures that live in the jungle of the water. They are flaw butter that are a tasty and have a strong sandons and a seal that is the water. They have lots of the park that
+you:      What color is it?   [held out: What color is a parrot?]
+GRU:     The sandots are a small tomet that can be a tasty to the seat.
+
+you:      Tell me about guitars.   [held out]
+GRU:     Guitars are a type of fish that comes from a garden or green powerful and sandy space. They have a sweet sound near the bady of the water and can gam liget enjoy the water. They are usually found in
+you:      What is it for?   [held out: What is a guitar for?]
+GRU:     The sum is a big ball of the store with a space and a space to a fruit or a space and a space and a space to help them plant as a see in dope and expecially de.
+
+you:      Tell me about guitars.   [held out]
+GRU:     Guitars are a type of fruit that grows on a big ball of the deserts of it's usually amporting or a tree. They are sweet and can be used to lot on trees. They are usually found in the distan water for
+you:      What is it for?   [held out: What is a guitar for?]
+GRU:     The suitars are a tree of the world, and a big ball of the water. It's a type of fruit or a tree.
+
+you:      What does a librarian wear?   [held out]
+GRU:     A librarisian wears a white or a hote of the white and a garden.
+you:      What do they do?   [held out: What does a librarian do?]
+GRU:     The librarian wears a carrots and a big spice to cherre and a big surface of big hard.
+
+you:      What does a librarian wear?   [held out]
+GRU:     A librarian wears a white or orface where they can help people shinina salads.
+you:      What do they do?   [held out: What does a librarian do?]
+GRU:     They can be used to help them to be and make a big eper and a little park.
+
+PART 2 measures: {"session_real_words_pct": 90.39, "session_finished_pct": 100.0, "session_answers": 24}
+
+[followup H s2] new pairing: {"n": 234, "names_subject_pct": 55.13, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 55.13, "first_answer_names_subject_pct": 91.88, "real_words_pct": 93.42, "finished_pct": 94.44}
+[followup H s2] new subject: {"n": 207, "names_subject_pct": 43.48, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 55.07, "first_answer_names_subject_pct": 78.74, "real_words_pct": 93.0, "finished_pct": 92.27}
+[session H s2] {"takes": 16, "turns": 12, "subject_lines": 9, "names_subject_in_session_pct": 0.0, "names_subject_from_rest_pct": 84.72, "loops_pct": 3.65, "loops_from_rest_pct": 6.25, "real_words_pct": 89.99, "finished_pct": 100.0}
+  Q: Where does an ant live?
+  A: An ant lives in a field.
+  Q: Is it a good pet?
+  A: The ant lives in a fielding on a big light, can ale anteeder.
+  Q: Where does a bat live?
+  A: A bat lives in a farm.
+  Q: How big is it?
+  A: The bat lives in a bat of really bat with long to find snacks.
+  Q: How many legs does a bear have?
+  A: A bear has four legs.
+  Q: Can it swim?
+  A: Yes, I live legs.
+  Q: Tell me about beavers.
+  A: Beavers are big, fort that people can to the forest and sweet and can carry things love to and can watch for many things.
+  Q: How many legs does it have?
+  A: The see are small and have big balls of can see the sky. They have special things that are played with special things like a strong ball of things like see sounds.
+followed
+exit=0

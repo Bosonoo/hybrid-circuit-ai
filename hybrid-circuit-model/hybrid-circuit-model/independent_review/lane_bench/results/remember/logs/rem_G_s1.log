@@ -1,0 +1,93 @@
+15:12:53 all G seed 1
+G s1: 1,970,752 trainable; 19,000 training records, 1,026 held out; 148 updates a pass, 1480 planned; lr 0.002
+~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py:431: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  recent.append(float(bits))
+15:15:13 update    25/1480  pass  0.17  train 4.861 bits/char  0.14 s/update     0.1 min
+15:15:15 update    50/1480  pass  0.34  train 3.983 bits/char  0.10 s/update     0.1 min
+15:15:17 update    75/1480  pass  0.51  train 3.260 bits/char  0.10 s/update     0.1 min
+15:15:19 update   100/1480  pass  0.68  train 2.911 bits/char  0.10 s/update     0.2 min
+15:15:22 update   125/1480  pass  0.84  train 2.689 bits/char  0.10 s/update     0.2 min
+15:15:24 update   150/1480  pass  1.01  train 2.521 bits/char  0.10 s/update     0.2 min
+15:15:27 update   175/1480  pass  1.18  train 2.389 bits/char  0.10 s/update     0.3 min
+15:15:29 update   200/1480  pass  1.35  train 2.236 bits/char  0.10 s/update     0.3 min
+15:15:32 update   225/1480  pass  1.52  train 2.129 bits/char  0.10 s/update     0.4 min
+15:15:35 update   250/1480  pass  1.69  train 2.027 bits/char  0.10 s/update     0.4 min
+15:15:39 update   275/1480  pass  1.86  train 1.919 bits/char  0.11 s/update     0.5 min
+15:15:42 update   300/1480  pass  2.03  train 1.846 bits/char  0.11 s/update     0.5 min
+15:15:45 update   325/1480  pass  2.20  train 1.768 bits/char  0.11 s/update     0.6 min
+15:15:49 update   350/1480  pass  2.36  train 1.682 bits/char  0.11 s/update     0.7 min
+15:15:52 update   375/1480  pass  2.53  train 1.630 bits/char  0.11 s/update     0.7 min
+15:15:56 update   400/1480  pass  2.70  train 1.574 bits/char  0.12 s/update     0.8 min
+15:16:00 update   425/1480  pass  2.87  train 1.512 bits/char  0.12 s/update     0.8 min
+15:16:04 update   450/1480  pass  3.04  train 1.456 bits/char  0.12 s/update     0.9 min
+15:16:08 update   475/1480  pass  3.21  train 1.399 bits/char  0.12 s/update     1.0 min
+15:16:12 update   500/1480  pass  3.38  train 1.360 bits/char  0.12 s/update     1.0 min
+15:16:16 update   525/1480  pass  3.55  train 1.332 bits/char  0.13 s/update     1.1 min
+15:16:21 update   550/1480  pass  3.72  train 1.303 bits/char  0.13 s/update     1.2 min
+15:16:25 update   575/1480  pass  3.89  train 1.266 bits/char  0.13 s/update     1.3 min
+15:16:29 update   600/1480  pass  4.05  train 1.236 bits/char  0.13 s/update     1.3 min
+15:16:33 update   625/1480  pass  4.22  train 1.193 bits/char  0.13 s/update     1.4 min
+15:16:37 update   650/1480  pass  4.39  train 1.180 bits/char  0.13 s/update     1.5 min
+15:16:42 update   675/1480  pass  4.56  train 1.158 bits/char  0.14 s/update     1.5 min
+15:16:46 update   700/1480  pass  4.73  train 1.132 bits/char  0.14 s/update     1.6 min
+15:16:50 update   725/1480  pass  4.90  train 1.104 bits/char  0.14 s/update     1.7 min
+  held out: 1.1591 bits/char
+15:16:55 update   750/1480  pass  5.07  train 1.088 bits/char  0.14 s/update     1.8 min
+15:16:59 update   775/1480  pass  5.24  train 1.068 bits/char  0.14 s/update     1.8 min
+15:17:03 update   800/1480  pass  5.41  train 1.044 bits/char  0.14 s/update     1.9 min
+15:17:08 update   825/1480  pass  5.57  train 1.032 bits/char  0.14 s/update     2.0 min
+15:17:13 update   850/1480  pass  5.74  train 1.033 bits/char  0.14 s/update     2.0 min
+15:17:17 update   875/1480  pass  5.91  train 1.018 bits/char  0.15 s/update     2.1 min
+15:17:22 update   900/1480  pass  6.08  train 0.991 bits/char  0.15 s/update     2.2 min
+15:17:27 update   925/1480  pass  6.25  train 0.984 bits/char  0.15 s/update     2.3 min
+15:17:32 update   950/1480  pass  6.42  train 0.981 bits/char  0.15 s/update     2.4 min
+15:17:37 update   975/1480  pass  6.59  train 0.968 bits/char  0.15 s/update     2.4 min
+15:17:42 update  1000/1480  pass  6.76  train 0.959 bits/char  0.15 s/update     2.5 min
+15:17:46 update  1025/1480  pass  6.93  train 0.946 bits/char  0.15 s/update     2.6 min
+15:17:51 update  1050/1480  pass  7.09  train 0.934 bits/char  0.15 s/update     2.7 min
+15:17:56 update  1075/1480  pass  7.26  train 0.919 bits/char  0.15 s/update     2.8 min
+15:18:01 update  1100/1480  pass  7.43  train 0.923 bits/char  0.16 s/update     2.8 min
+15:18:06 update  1125/1480  pass  7.60  train 0.916 bits/char  0.16 s/update     2.9 min
+15:18:10 update  1150/1480  pass  7.77  train 0.916 bits/char  0.16 s/update     3.0 min
+15:18:15 update  1175/1480  pass  7.94  train 0.904 bits/char  0.16 s/update     3.1 min
+15:18:20 update  1200/1480  pass  8.11  train 0.908 bits/char  0.16 s/update     3.2 min
+15:18:25 update  1225/1480  pass  8.28  train 0.888 bits/char  0.16 s/update     3.2 min
+15:18:29 update  1250/1480  pass  8.45  train 0.888 bits/char  0.16 s/update     3.3 min
+15:18:34 update  1275/1480  pass  8.61  train 0.890 bits/char  0.16 s/update     3.4 min
+15:18:39 update  1300/1480  pass  8.78  train 0.885 bits/char  0.16 s/update     3.5 min
+15:18:44 update  1325/1480  pass  8.95  train 0.879 bits/char  0.16 s/update     3.6 min
+15:18:49 update  1350/1480  pass  9.12  train 0.869 bits/char  0.16 s/update     3.6 min
+15:18:53 update  1375/1480  pass  9.29  train 0.879 bits/char  0.16 s/update     3.7 min
+15:18:58 update  1400/1480  pass  9.46  train 0.859 bits/char  0.16 s/update     3.8 min
+15:19:03 update  1425/1480  pass  9.63  train 0.874 bits/char  0.16 s/update     3.9 min
+15:19:08 update  1450/1480  pass  9.80  train 0.865 bits/char  0.16 s/update     4.0 min
+15:19:13 update  1475/1480  pass  9.97  train 0.861 bits/char  0.16 s/update     4.0 min
+15:19:14 update  1480/1480  pass 10.00  train 0.831 bits/char  0.16 s/update     4.1 min
+  held out: 0.9929 bits/char
+trained
+[G s1] new pairing: {"n": 268, "own_cheaper_pct": 83.96, "bits_per_char_own": 1.2491, "bits_per_char_other": 1.3119, "subject_saving_bits": 3.709, "n_subject": 264, "own_cheaper_than_other_pattern_pct": 86.94, "names_subject_pct": 1.49, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 4.48}
+[G s1] new subject: {"n": 228, "own_cheaper_pct": 86.4, "bits_per_char_own": 1.6454, "bits_per_char_other": 1.7336, "subject_saving_bits": 3.548, "n_subject": 225, "own_cheaper_than_other_pattern_pct": 88.16, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 1.75}
+[G s1] new pairing, 1 s of silence: {"own_cheaper_pct": 84.7, "bits_per_char_own": 1.2457, "bits_per_char_other": 1.3103, "subject_saving_bits": 3.742, "n_subject": 264, "names_subject_pct": 2.24, "names_subject_when_asked_about_another_pct": 1.49}
+[G s1] new pairing, 2 s of silence: {"own_cheaper_pct": 85.07, "bits_per_char_own": 1.2445, "bits_per_char_other": 1.3092, "subject_saving_bits": 3.75, "n_subject": 264, "names_subject_pct": 1.87, "names_subject_when_asked_about_another_pct": 0.75}
+[G s1] new pairing, 5 s of silence: {"own_cheaper_pct": 84.33, "bits_per_char_own": 1.2443, "bits_per_char_other": 1.3083, "subject_saving_bits": 3.744, "n_subject": 264, "names_subject_pct": 2.24, "names_subject_when_asked_about_another_pct": 0.37}
+  Q: Is an ant a good pet?
+  A: The sky is a big strong animal that lives in the water. It has a lot of sunfaces and can make the live.
+  Q: How big is a bat?
+  A: The size of is made of a small ball of cars.
+  Q: Can a bear swim?
+  A: The sky is blue color.
+  Q: How many legs does a beaver have?
+  A: You can make a little bird with lots of pows with many things like a big, finer your hands of your hands.
+  Q: What sound does a bee make?
+  A: You can hear where there is a tright and have a boon that helps us carry the starts of the animals. There are the sound of other the walls and the sun shines. You can also help your hand to stop.
+tested
+[speak G s1] {"keys_registered": 7811, "keys_as_chosen_pct": 99.987, "keys_per_second": 8.136, "keys_per_second_lowest_row": 8.067, "stalls": 0, "rows": 32}  names the subject 4.17%
+  Q: Is an ant a good pet?
+  typed: Yes, a tiger is a big box that helps us stay where with strown.
+  Q: How big is a bat?
+  typed: I can see a lot of things like water, and it's usually made of wood. It's like a big box that you see and to can hold them with your head. It's a big hot of down in the water.
+  Q: Can a bear swim?
+  typed: See, where you can see the son the water, but it's made by buildings, and it has a soft for you. It's also made of materials like water, you can have food, makes the sun when you be should is sumen in the water.
+spoken
+exit=0

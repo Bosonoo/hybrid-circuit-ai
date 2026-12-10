@@ -1,0 +1,99 @@
+{
+  "name": "answer_gru_s3_lr002",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 3.3310546913662473,
+      "held_out_bits": 2.4807313429681876,
+      "seconds": 22.71536780000315
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 2.208767355084419,
+      "held_out_bits": 1.9211134847841764,
+      "seconds": 43.276081500021974
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.7446466016769409,
+      "held_out_bits": 1.582874147515548,
+      "seconds": 63.92279770001187
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.498061398267746,
+      "held_out_bits": 1.4278932778458846,
+      "seconds": 84.49159680001321
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.3611724108457566,
+      "held_out_bits": 1.345674753189087,
+      "seconds": 105.01108440000098
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.279130140542984,
+      "held_out_bits": 1.2858511209487915,
+      "seconds": 125.49494540001615
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.2238442862033845,
+      "held_out_bits": 1.246540251531099,
+      "seconds": 145.91922470001737
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.1868249845504761,
+      "held_out_bits": 1.223007155092139,
+      "seconds": 166.14529550002771
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.1619566369056702,
+      "held_out_bits": 1.2080580905864113,
+      "seconds": 186.6417285000207
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.1458937978744508,
+      "held_out_bits": 1.19900843971654,
+      "seconds": 207.2220723000064
+    }
+  ],
+  "held_out_bits": 1.19900843971654,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 207.2227300000086,
+  "finished": true,
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.002,
+    "seed": 3,
+    "vocab": 64
+  },
+  "sample": "Once upon a time of eany to 100 peaches and can be drink.\n\nQ: What color is a moose?\nA: A spoon is a big, like the Earth and the sand when you sit wed to stirfile.\n\nQ: Is a pencal hoar a good pet?\nA: No, a chicken are big, hot, ochand is bataning with the ocean and carm.\n\nQ: What does a konace can awe kind?\nA: Cere"
+}

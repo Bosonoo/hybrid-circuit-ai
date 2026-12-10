@@ -1,0 +1,85 @@
+stream32 H s1: hidden 729, 2,019,525 trainable (H: 2,019,970); 22,444 training records; 259 ticks a turn; 1776 updates of 32 x 1024 ticks planned (10.0 passes), 1776 this run; lr 0.002
+~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\stream.py:413: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  parts["answer"] += float(ce[ch].sum()); parts["n_answer"] += int(ch.sum())
+05:04:30 update    25/1776  answer 7.105 bits/char  quiet 0.9936 bits/tick  heard 4.550 bits/char  2.62 s/update    1.1 min  turns seen 3,279
+05:05:29 update    50/1776  answer 5.010 bits/char  quiet 0.1869 bits/tick  heard 4.140 bits/char  2.48 s/update    2.1 min  turns seen 6,409
+05:06:27 update    75/1776  answer 3.786 bits/char  quiet 0.0163 bits/tick  heard 3.671 bits/char  2.44 s/update    3.0 min  turns seen 9,598
+05:07:26 update   100/1776  answer 3.643 bits/char  quiet 0.6307 bits/tick  heard 3.720 bits/char  2.42 s/update    4.0 min  turns seen 12,828
+05:08:18 update   125/1776  answer 7.985 bits/char  quiet 1.8457 bits/tick  heard 6.278 bits/char  2.35 s/update    4.9 min  turns seen 15,973
+05:09:11 update   150/1776  answer 4.361 bits/char  quiet 0.0477 bits/tick  heard 3.923 bits/char  2.31 s/update    5.8 min  turns seen 19,169
+05:10:01 update   175/1776  answer 3.781 bits/char  quiet 0.0133 bits/tick  heard 3.580 bits/char  2.27 s/update    6.6 min  turns seen 22,275
+05:10:50 update   200/1776  answer 3.484 bits/char  quiet 0.0116 bits/tick  heard 3.342 bits/char  2.23 s/update    7.4 min  turns seen 25,456
+05:11:37 update   225/1776  answer 3.324 bits/char  quiet 0.0089 bits/tick  heard 3.152 bits/char  2.19 s/update    8.2 min  turns seen 28,619
+05:12:23 update   250/1776  answer 3.219 bits/char  quiet 0.0080 bits/tick  heard 3.008 bits/char  2.16 s/update    9.0 min  turns seen 31,705
+05:13:12 update   275/1776  answer 3.143 bits/char  quiet 0.0082 bits/tick  heard 2.892 bits/char  2.14 s/update    9.8 min  turns seen 34,837
+05:14:01 update   300/1776  answer 3.062 bits/char  quiet 0.0082 bits/tick  heard 2.772 bits/char  2.12 s/update   10.6 min  turns seen 38,024
+05:14:49 update   325/1776  answer 2.981 bits/char  quiet 0.0081 bits/tick  heard 2.615 bits/char  2.11 s/update   11.4 min  turns seen 41,204
+05:15:36 update   350/1776  answer 2.912 bits/char  quiet 0.0080 bits/tick  heard 2.515 bits/char  2.09 s/update   12.2 min  turns seen 44,416
+05:16:24 update   375/1776  answer 2.861 bits/char  quiet 0.0079 bits/tick  heard 2.425 bits/char  2.08 s/update   13.0 min  turns seen 47,597
+05:17:09 update   400/1776  answer 2.801 bits/char  quiet 0.0073 bits/tick  heard 2.312 bits/char  2.06 s/update   13.7 min  turns seen 50,697
+05:17:48 update   425/1776  answer 2.733 bits/char  quiet 0.0079 bits/tick  heard 2.229 bits/char  2.03 s/update   14.4 min  turns seen 53,865
+05:18:31 update   450/1776  answer 2.672 bits/char  quiet 0.0075 bits/tick  heard 2.150 bits/char  2.02 s/update   15.1 min  turns seen 57,051
+05:19:15 update   475/1776  answer 2.633 bits/char  quiet 0.0077 bits/tick  heard 2.084 bits/char  2.00 s/update   15.8 min  turns seen 60,216
+05:19:55 update   500/1776  answer 2.588 bits/char  quiet 0.0076 bits/tick  heard 2.006 bits/char  1.98 s/update   16.5 min  turns seen 63,403
+05:20:35 update   525/1776  answer 2.549 bits/char  quiet 0.0075 bits/tick  heard 1.967 bits/char  1.96 s/update   17.2 min  turns seen 66,621
+05:21:15 update   550/1776  answer 2.505 bits/char  quiet 0.0076 bits/tick  heard 1.878 bits/char  1.95 s/update   17.8 min  turns seen 69,789
+05:21:58 update   575/1776  answer 2.476 bits/char  quiet 0.0073 bits/tick  heard 1.839 bits/char  1.94 s/update   18.6 min  turns seen 72,976
+05:22:38 update   600/1776  answer 2.432 bits/char  quiet 0.0076 bits/tick  heard 1.747 bits/char  1.92 s/update   19.2 min  turns seen 76,179
+05:23:18 update   625/1776  answer 2.394 bits/char  quiet 0.0073 bits/tick  heard 1.752 bits/char  1.91 s/update   19.9 min  turns seen 79,288
+05:23:59 update   650/1776  answer 2.355 bits/char  quiet 0.0073 bits/tick  heard 1.685 bits/char  1.90 s/update   20.6 min  turns seen 82,500
+05:24:39 update   675/1776  answer 2.326 bits/char  quiet 0.0073 bits/tick  heard 1.650 bits/char  1.89 s/update   21.2 min  turns seen 85,662
+05:25:24 update   700/1776  answer 2.300 bits/char  quiet 0.0073 bits/tick  heard 1.624 bits/char  1.89 s/update   22.0 min  turns seen 88,819
+05:26:09 update   725/1776  answer 2.255 bits/char  quiet 0.0073 bits/tick  heard 1.586 bits/char  1.88 s/update   22.7 min  turns seen 92,046
+05:26:53 update   750/1776  answer 2.243 bits/char  quiet 0.0071 bits/tick  heard 1.551 bits/char  1.88 s/update   23.5 min  turns seen 95,209
+05:27:37 update   775/1776  answer 2.204 bits/char  quiet 0.0074 bits/tick  heard 1.546 bits/char  1.87 s/update   24.2 min  turns seen 98,417
+05:28:18 update   800/1776  answer 2.191 bits/char  quiet 0.0071 bits/tick  heard 1.533 bits/char  1.87 s/update   24.9 min  turns seen 101,544
+05:29:01 update   825/1776  answer 2.173 bits/char  quiet 0.0073 bits/tick  heard 1.516 bits/char  1.86 s/update   25.6 min  turns seen 104,794
+05:29:42 update   850/1776  answer 2.134 bits/char  quiet 0.0073 bits/tick  heard 1.501 bits/char  1.86 s/update   26.3 min  turns seen 107,949
+05:30:25 update   875/1776  answer 2.124 bits/char  quiet 0.0072 bits/tick  heard 1.471 bits/char  1.85 s/update   27.0 min  turns seen 111,078
+  held out: {"answer": 2.7824, "quiet": 0.3174, "heard": 4.1118}
+05:31:24 update   900/1776  answer 2.084 bits/char  quiet 0.0071 bits/tick  heard 1.434 bits/char  1.86 s/update   27.9 min  turns seen 114,224
+05:32:17 update   925/1776  answer 2.068 bits/char  quiet 0.0073 bits/tick  heard 1.413 bits/char  1.86 s/update   28.7 min  turns seen 117,383
+05:33:05 update   950/1776  answer 2.067 bits/char  quiet 0.0072 bits/tick  heard 1.414 bits/char  1.87 s/update   29.5 min  turns seen 120,604
+05:33:47 update   975/1776  answer 2.033 bits/char  quiet 0.0071 bits/tick  heard 1.410 bits/char  1.86 s/update   30.2 min  turns seen 123,767
+05:34:26 update  1000/1776  answer 2.039 bits/char  quiet 0.0072 bits/tick  heard 1.399 bits/char  1.85 s/update   30.9 min  turns seen 126,903
+05:35:05 update  1025/1776  answer 2.018 bits/char  quiet 0.0070 bits/tick  heard 1.402 bits/char  1.85 s/update   31.5 min  turns seen 130,030
+05:35:43 update  1050/1776  answer 2.003 bits/char  quiet 0.0072 bits/tick  heard 1.389 bits/char  1.84 s/update   32.2 min  turns seen 133,221
+05:36:26 update  1075/1776  answer 1.990 bits/char  quiet 0.0072 bits/tick  heard 1.359 bits/char  1.84 s/update   32.9 min  turns seen 136,429
+05:37:09 update  1100/1776  answer 1.969 bits/char  quiet 0.0072 bits/tick  heard 1.362 bits/char  1.83 s/update   33.6 min  turns seen 139,604
+05:38:10 update  1125/1776  answer 1.951 bits/char  quiet 0.0071 bits/tick  heard 1.349 bits/char  1.85 s/update   34.6 min  turns seen 142,719
+05:39:14 update  1150/1776  answer 1.948 bits/char  quiet 0.0074 bits/tick  heard 1.338 bits/char  1.86 s/update   35.7 min  turns seen 145,922
+05:40:04 update  1175/1776  answer 1.940 bits/char  quiet 0.0070 bits/tick  heard 1.325 bits/char  1.86 s/update   36.5 min  turns seen 149,081
+05:40:55 update  1200/1776  answer 1.930 bits/char  quiet 0.0072 bits/tick  heard 1.331 bits/char  1.87 s/update   37.4 min  turns seen 152,293
+05:41:43 update  1225/1776  answer 1.919 bits/char  quiet 0.0072 bits/tick  heard 1.318 bits/char  1.87 s/update   38.2 min  turns seen 155,473
+05:42:34 update  1250/1776  answer 1.908 bits/char  quiet 0.0071 bits/tick  heard 1.311 bits/char  1.87 s/update   39.0 min  turns seen 158,644
+05:43:26 update  1275/1776  answer 1.908 bits/char  quiet 0.0071 bits/tick  heard 1.307 bits/char  1.88 s/update   39.9 min  turns seen 161,786
+05:44:08 update  1300/1776  answer 1.873 bits/char  quiet 0.0072 bits/tick  heard 1.281 bits/char  1.87 s/update   40.6 min  turns seen 165,008
+05:44:54 update  1325/1776  answer 1.896 bits/char  quiet 0.0070 bits/tick  heard 1.295 bits/char  1.87 s/update   41.4 min  turns seen 168,119
+05:45:41 update  1350/1776  answer 1.878 bits/char  quiet 0.0070 bits/tick  heard 1.294 bits/char  1.87 s/update   42.1 min  turns seen 171,212
+05:46:29 update  1375/1776  answer 1.861 bits/char  quiet 0.0072 bits/tick  heard 1.266 bits/char  1.87 s/update   42.9 min  turns seen 174,455
+05:47:10 update  1400/1776  answer 1.879 bits/char  quiet 0.0070 bits/tick  heard 1.296 bits/char  1.87 s/update   43.6 min  turns seen 177,623
+05:47:53 update  1425/1776  answer 1.853 bits/char  quiet 0.0069 bits/tick  heard 1.280 bits/char  1.87 s/update   44.3 min  turns seen 180,780
+05:48:43 update  1450/1776  answer 1.844 bits/char  quiet 0.0072 bits/tick  heard 1.284 bits/char  1.87 s/update   45.2 min  turns seen 183,979
+05:49:21 update  1475/1776  answer 1.861 bits/char  quiet 0.0071 bits/tick  heard 1.275 bits/char  1.86 s/update   45.8 min  turns seen 187,122
+05:50:07 update  1500/1776  answer 1.852 bits/char  quiet 0.0070 bits/tick  heard 1.295 bits/char  1.86 s/update   46.6 min  turns seen 190,313
+05:50:54 update  1525/1776  answer 1.833 bits/char  quiet 0.0072 bits/tick  heard 1.256 bits/char  1.86 s/update   47.4 min  turns seen 193,494
+05:51:40 update  1550/1776  answer 1.833 bits/char  quiet 0.0068 bits/tick  heard 1.281 bits/char  1.86 s/update   48.1 min  turns seen 196,686
+05:52:15 update  1575/1776  answer 1.836 bits/char  quiet 0.0069 bits/tick  heard 1.267 bits/char  1.86 s/update   48.7 min  turns seen 199,827
+05:53:11 update  1600/1776  answer 1.821 bits/char  quiet 0.0073 bits/tick  heard 1.262 bits/char  1.86 s/update   49.6 min  turns seen 203,027
+05:54:01 update  1625/1776  answer 1.824 bits/char  quiet 0.0070 bits/tick  heard 1.263 bits/char  1.86 s/update   50.5 min  turns seen 206,149
+05:54:55 update  1650/1776  answer 1.830 bits/char  quiet 0.0070 bits/tick  heard 1.275 bits/char  1.87 s/update   51.4 min  turns seen 209,278
+05:55:48 update  1675/1776  answer 1.825 bits/char  quiet 0.0072 bits/tick  heard 1.249 bits/char  1.87 s/update   52.2 min  turns seen 212,523
+05:56:44 update  1700/1776  answer 1.808 bits/char  quiet 0.0069 bits/tick  heard 1.236 bits/char  1.88 s/update   53.2 min  turns seen 215,690
+05:57:32 update  1725/1776  answer 1.798 bits/char  quiet 0.0072 bits/tick  heard 1.241 bits/char  1.88 s/update   54.0 min  turns seen 218,844
+05:58:09 update  1750/1776  answer 1.818 bits/char  quiet 0.0070 bits/tick  heard 1.256 bits/char  1.87 s/update   54.6 min  turns seen 222,069
+05:58:51 update  1775/1776  answer 1.807 bits/char  quiet 0.0071 bits/tick  heard 1.248 bits/char  1.87 s/update   55.3 min  turns seen 225,274
+05:58:52 update  1776/1776  answer 1.846 bits/char  quiet 0.0076 bits/tick  heard 1.172 bits/char  1.87 s/update   55.3 min  turns seen 225,383
+  held out: {"answer": 2.8057, "quiet": 0.1247, "heard": 4.4193}
+trained
+[stream s1] new pairing: {"n": 265, "own_cheaper_pct": 88.68, "bits_per_char_own": 2.2336, "bits_per_char_other": 2.3332, "subject_saving_bits": 4.334, "n_subject": 261, "names_subject_pct": 1.51, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.75, "real_words_pct": 49.35, "answer_chars_median": 93.0, "timing": {"onset_in_window_pct": 15.47, "onset_median_ms": 200.0, "no_answer_pct": 5.28, "talked_over_pct": 78.87, "finished_pct": 61.13}}
+[stream s1] new subject: {"n": 228, "own_cheaper_pct": 90.79, "bits_per_char_own": 2.3138, "bits_per_char_other": 2.4388, "subject_saving_bits": 5.061, "n_subject": 220, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 1.32, "real_words_pct": 52.32, "answer_chars_median": 116.0, "timing": {"onset_in_window_pct": 17.11, "onset_median_ms": 200.0, "no_answer_pct": 3.95, "talked_over_pct": 78.07, "finished_pct": 63.6}}
+[stream s1] hesitation: {"onset_in_window_pct": 13.96, "onset_median_ms": 200.0, "no_answer_pct": 3.77, "talked_over_pct": 81.89, "finished_pct": 57.74, "names_subject_pct": 0.75}
+[stream followup s1] new pairing: {"n": 234, "names_subject_pct": 0.43, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 0.85, "first_answer_names_subject_pct": 0.85, "real_words_pct": 58.33, "timing": {"onset_in_window_pct": 46.58, "onset_median_ms": 220.0, "no_answer_pct": 10.68, "talked_over_pct": 41.45, "finished_pct": 64.96}}
+[stream followup s1] new subject: {"n": 207, "names_subject_pct": 0.0, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 0.48, "first_answer_names_subject_pct": 0.0, "real_words_pct": 58.28, "timing": {"onset_in_window_pct": 46.86, "onset_median_ms": 220.0, "no_answer_pct": 13.53, "talked_over_pct": 39.13, "finished_pct": 62.8}}
+[stream session s1] {"takes": 16, "turns": 12, "subject_lines": 9, "names_subject_in_session_pct": 0.0, "names_subject_fresh_pct": 0.0, "loops_pct": 8.33, "loops_fresh_pct": 4.86, "real_words_pct": 61.99, "timing": {"onset_in_window_pct": 60.94, "onset_median_ms": 200.0, "no_answer_pct": 0.0, "talked_over_pct": 38.54, "finished_pct": 67.19}, "quiet_60s_pct": 12.5, "chars_said_in_60s_mean": 850.1875}

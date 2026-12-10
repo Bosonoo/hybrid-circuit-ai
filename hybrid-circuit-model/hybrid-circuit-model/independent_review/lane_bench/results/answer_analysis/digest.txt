@@ -1,0 +1,63 @@
+﻿                                              cir       1  cir       2  cir       3  gru       1  gru       2  gru       3  
+D0
+  vocabulary as lang/train.py built it               True       True       True       True       True       True
+  stepping difference, bits a character               0.0      1e-06        0.0    1.3e-05      9e-06      8e-06
+  A3 % new pairings, line-break padding             46.27      52.99       54.1      83.58       59.7      72.01
+  A3 % new pairings, after a real record            46.27      52.61      55.97      81.72       59.7      72.39
+D1
+  A3 % practised questions                          52.33      51.67      56.33      86.67       63.0       75.0
+  A3 % practised small talk                          74.0       60.0       74.0       86.0       90.0       88.0
+D2 (bits on the answer's subject word)
+  new pairings: bits after own question             9.207      9.112      9.315       7.98     10.266      8.968
+  new pairings: bits after another subject's        9.259       9.17      9.358      9.923     10.418       9.52
+  new pairings: saving                              0.052      0.058      0.042      1.942      0.152      0.552
+  new pairings: rest of the answer, saving         -0.098      0.011     -0.016      0.299      0.008      0.287
+  practised: bits after own question                8.912      8.991      9.046      6.848      9.693      8.237
+  practised: bits after another subject's           8.908      9.013      9.091      9.389      9.819      9.028
+  practised: saving                                -0.004      0.022      0.045      2.541      0.126      0.791
+  practised: rest of the answer, saving              0.08      0.141      0.191      0.644      0.283       0.49
+D5 (saving on the subject word by distance, new pairings + practised)
+  0-14 characters (new/practised)             0.039/-0.0030.091/0.0370.069/0.0632.581/3.2590.199/0.1690.699/0.991
+  15-24 characters (new/practised)            0.083/-0.008-0.018/-0.0220.001/-0.0030.741/0.8120.069/0.0220.283/0.278
+  25-39 characters (new/practised)            0.009/-0.001 0.113/0.02-0.096/0.020.673/0.295-0.004/-0.0010.152/0.486
+  40+ characters (new/practised)              0.031/0.0010.119/0.001-0.013/0.020.174/0.362-0.008/0.0090.265/-0.014
+D3 (a) probe: % of new pairings whose subject it names (chance 0.37%)
+  k = 0 characters after the subject                96.27       95.9      96.27      96.27      95.52       95.9
+  k = 2 characters after the subject                81.34       84.7      85.45      93.28      80.97      86.94
+  k = 4 characters after the subject                 69.4      76.87      73.13      52.24      40.67      47.39
+  k = 6 characters after the subject                51.26       50.0      54.62      38.66      26.05      33.19
+  k = 8 characters after the subject                 35.9      34.36      33.85      28.72      16.92      21.54
+  k = 12 characters after the subject               27.14      24.29      23.57       25.0      16.43      23.57
+  k = 16 characters after the subject                4.29        0.0       2.86       2.86       4.29       2.86
+  k = 20 characters after the subject                 0.0       9.09       9.09        0.0       9.09       3.03
+  k = 24 characters after the subject                None       None       None       None       None       None
+  k = 32 characters after the subject                None       None       None       None       None       None
+  at the character before the answer names it       47.92       48.3      46.79      44.53      32.08      40.75
+D3 (b) state distance, own against another subject, share of k = 0
+  k = 2                                            0.1564     0.1286     0.1602     0.4708      0.403      0.431
+  k = 4                                            0.0651     0.0599     0.0894     0.3007     0.2095     0.2497
+  k = 6                                            0.0334      0.037     0.0423     0.2342     0.1326      0.178
+  k = 8                                              0.02     0.0234     0.0278     0.1788     0.0884     0.1222
+  k = 12                                           0.0111     0.0155     0.0149     0.1608     0.0489     0.1008
+  k = 16                                            0.009     0.0125     0.0125     0.1117     0.0386     0.0804
+  k = 20                                           0.0083      0.008     0.0067     0.0839     0.0272     0.0667
+  k = 24                                             None       None       None       None       None       None
+  k = 32                                             None       None       None       None       None       None
+D4
+  {"median": 13.0, "p10": 6.0, "p90": 23.0, "max": 183, "share_by_bin": {"0-14": 65.3, "15-24": 29.3, "25-39": 4.3, "40+": 1.1}}
+  {"25 (circuit, 4 steps)": 51.0, "50 (circuit, 2 steps; GRU)": 74.5, "circuit, both step sizes mixed": 62.7}
+D6 held-out bits by pass
+  lang_answer_circuit_s1: [2.294, 1.7492, 1.5529, 1.4544, 1.3921, 1.354, 1.3326, 1.3162, 1.3091, 1.3028]
+  lang_answer_circuit_s2: [2.3141, 1.7544, 1.5402, 1.4253, 1.3737, 1.3377, 1.3148, 1.3008, 1.2933, 1.2886]
+  lang_answer_circuit_s3: [2.2977, 1.7748, 1.5615, 1.4497, 1.3941, 1.3568, 1.347, 1.3232, 1.3154, 1.311]
+  lang_answer_gru_s1_lr002: [2.4474, 1.865, 1.5624, 1.4114, 1.3233, 1.2637, 1.2216, 1.1952, 1.1783, 1.1681]
+  lang_answer_gru_s1_lr005: [2.4614, 1.962, 1.7135, 1.5894, 1.5154, 1.4704, 1.4373, 1.4155, 1.4015, 1.3925]
+  lang_answer_gru_s2_lr002: [2.5442, 1.9869, 1.6951, 1.5439, 1.4503, 1.3929, 1.3555, 1.3319, 1.3177, 1.3078]
+  lang_answer_gru_s2_lr005: [2.4545, 1.9659, 1.7736, 1.6464, 1.5961, 1.5167, 1.4741, 1.4508, 1.4364, 1.4257]
+  lang_answer_gru_s3_lr002: [2.4807, 1.9211, 1.5829, 1.4279, 1.3457, 1.2859, 1.2465, 1.223, 1.2081, 1.199]
+  lang_answer_gru_s3_lr005: [2.4956, 1.9944, 1.8038, 1.6459, 1.568, 1.5182, 1.4826, 1.462, 1.4441, 1.4347]
+D7 inner nodes' time constants while reading (added after the first run)
+  circuit_s1: {"inner_nodes": 896, "tau_ms_quantiles": {"10": 0.814, "50": 6.753, "90": 69.604, "99": 211.019}, "share_over_ms": {"20": 25.22, "100": 5.92, "260": 0.33, "500": 0.0}, "max_ms": 323.4}
+  circuit_s2: {"inner_nodes": 896, "tau_ms_quantiles": {"10": 0.851, "50": 5.87, "90": 68.028, "99": 202.151}, "share_over_ms": {"20": 25.22, "100": 5.36, "260": 0.22, "500": 0.11}, "max_ms": 522.3}
+  circuit_s3: {"inner_nodes": 896, "tau_ms_quantiles": {"10": 0.957, "50": 6.629, "90": 71.739, "99": 212.899}, "share_over_ms": {"20": 28.46, "100": 5.69, "260": 0.56, "500": 0.0}, "max_ms": 303.3}
+  circuit_s1_untrained: {"inner_nodes": 896, "tau_ms_quantiles": {"10": 0.874, "50": 2.254, "90": 35.875, "99": 78.999}, "share_over_ms": {"20": 13.28, "100": 0.0, "260": 0.0, "500": 0.0}, "max_ms": 85.5}

@@ -1,0 +1,240 @@
+{
+ "name": "speak_D_s1",
+ "layout": "skip_top",
+ "score": {
+  "keys_registered": 7778,
+  "keys_as_chosen_pct": 100.0,
+  "keys_per_second": 8.102,
+  "keys_per_second_lowest_row": 7.967,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 87.5,
+ "names_subject_pct": 4.17,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A pear is a good pet. They are vegetables and can be vegetable.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "A live is about the size of a special small and the ground in the a big and to the ground to 10 feet. It's a big, but they are the size of a big, there the garden or a big big, but they legs. It's a big bear blue called about 15 feet and t",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "A banana is a type of them swim, but it helps you can swim.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "A legs are a balloon and size of a big, like a big happy.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "A bear a rope makes a big, like a corn tools to help them and beautiful birds, and something that can be use to make a big, but things like a sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "A crocodile is a big, simbolaroomet and sometimeters and all are a big, but it can be a big big, big brown and the are a grow in the sky that can see and the school and the room food some for other and because to keep the sure that you can see t",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "A carrot is a taste, and eats, like a big sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "A dog is a big brown and creamy to help the sure things like lives in the with lives in the sun because it.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "A cucumber is a special and creature and cold.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "A sock is a big a great. It can us to have a big and have food to have small and a lot of the size of legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "A camera is made of water that has a long called a big, but their by plants.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "A banana is a red body.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "A crocodile is a big beautiful animals that comes from office or grow it, and it horse.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "A camel is a big breautiful and can feel colors that lives in the sun or vegtall around.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "A boat is a big bird that can be a big blue, and there you can be a big backen. It is a big source of a big to to 1-2 feet the size of way to see in the air.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A pair a good pet office of a good pet. They are good for you, and a great because it's a good pet because it's a good pet, but it is a good pet. It heavy.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "A plane is a pencil hosping and animal things and a little and singing the sweet and the small and for your animals like a big, and the size of a pet like a toy a long place to help up to legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "A baker wears a lot of the sun our things like your people to help there stat of the sky. It's like a big bus food and soft, and it's a special tastes, and can be ansted of a soft, like a big beautiful makes likes to be take our fivers, orang",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "A ball is brown and on a big to have a big, but and a happy body and bear. It is a special and the tree size of a big become to legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "The farm is a big bus strong and sound. They are a big box and size.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "A bat is a big water and a big juicy tall and animals like a big and sometimeties. It about the size of a big bus a big, small about animal to plants and blue.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a spoon is a struce of the water that swim.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "A chapper is a water and near to fruit of little four legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A peature is a good pet. They are mouse is a hard.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "Good brown and hope you help. Good a gong a garenale! I ded a gingary?",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "Ice is a sition, you can helps you can help you can can help you can help ther your to type of make the to help your take your can be has made of the ocean.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "I celpsian in a big beautiful or place when you can be make the enjoy, and them and clay of the sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "Yes, a fire good for you because it's like you centle fun they have can let a good for you be good for you. They have good for you be cryour the good for you centions, and the good for you be light the go to the good friend it feel for you see",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "Yes, a can't swim, but flowering that for it can swim.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "Yes, I do! I'm a drun is a big be usually many called and celery to make like the sunight.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "I'm hered help you with a pepper have your be into finding and a treace that help you with and to heavy.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "A mouse is made from the grow in the strong the dight to help the sun that have fruit.",
+   "answer_finished": true,
+   "names_subject": false
+  }
+ ]
+}

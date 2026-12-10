@@ -1,0 +1,11 @@
+15:12:48 started rem_C_s1
+15:12:48 started rem_A_s1
+15:12:48 started rem_B_s1
+15:12:48 started rem_D_s1
+15:12:48 started rem_G_s1
+15:22:10 finished rem_G_s1 exit=0
+19:37:42 finished rem_D_s1 exit=1
+19:40:24 finished rem_A_s1 exit=0
+19:40:24 finished rem_B_s1 exit=0
+22:08:06 finished rem_C_s1 exit=0
+22:08:06 pool done

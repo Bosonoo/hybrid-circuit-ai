@@ -1,0 +1,2 @@
+turns_E_s1 | remember.py all --arm E --seed 1 --data turns --init-from conv_E_s1 --lr 0.005 --passes 1.5 --chunk 32 --gpu-mem-gb 6.5
+END

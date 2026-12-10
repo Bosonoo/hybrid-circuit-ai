@@ -1,0 +1,126 @@
+HOLD POINTS: a stored level that stays still (10 December 2026, written before any code, by 8:20 am.
+Clock times in this file were corrected at 9:16 am from the files' own timestamps: the times first written here,
+8:40 and 9:05, were guesses, not read from the clock. The order of events is as written.)
+
+WHY
+The store-and-read-back test (pass_marks_memory_density.txt) found both the circuit and the GRU holding 10 to 12 bits
+in 16 points, with almost nothing left when the wait was stretched from 0.2 s to 1 s. Everything was held as activity
+tuned to the practised timing. A sample-and-hold is the circuit's own answer to that: a capacitor behind a switch.
+While the switch is on, the capacitor follows whatever drives it; when the switch goes off, it keeps its voltage,
+drifting only through its own tiny leak. In principle one such point holds a continuous level, so more than one
+symbol, limited by noise and by how finely the readout can tell levels apart. That is the "dense thought vector"
+question put to an actual test.
+
+WHAT A HOLD POINT IS (in the bench's own circuit equations)
+- 16 ordinary inner points, as before, plus 16 hold points; the readout points hear both (and nothing else).
+- A hold point hears the input lanes and the 16 inner points (not other hold points), through the bench's usual
+  links. Every one of those links passes through the hold point's switch: its conductance is multiplied by
+  sigmoid(a_s * v_c + b_s), where v_c is the voltage of inner point c (inner point j drives the switch of hold point
+  j; a_s and b_s are learned, two numbers a switch). This is a transistor whose gate is wired to point c.
+- Its own leak is fixed, not learned: 0.00006 up and 0.00006 down, so with the switch off it drifts toward 0.5 V with a
+  time constant of C / 0.00012 (100 s at its starting capacitance of 12 ms worth, 0.012). Its capacitance is learned,
+  as for every other point.
+- The inner points hear the hold points as they hear each other.
+- Noise, where used, is the same 0.01 V per beat as before, on every inner, hold and readout point. A held level has
+  nothing pulling it back, so noise walks it: about 0.03 V over the 10-beat gap, 0.07 V over 1 s.
+- Everything else is the store task exactly as before (memory_density.py: 16 symbols, one per beat, 10 quiet beats,
+  3 read-back beats; 4,000 updates of 64 strings, 2 and 4 steps a beat mixed, scored at 4; bits by Fano's bound on
+  2,048 fixed strings; the 1 s gap tested without further practice).
+
+THE COMPARISON
+- Hold circuit: 16 inner + 16 hold points = 32 points; loads 4, 8, 16, 24 with no noise; loads 4, 8, 16 with 0.01 V.
+- Plain circuit of the same count: 32 ordinary inner points (memory_density.py --hid 32); loads 4, 8, 16, no noise.
+- Seeds 1, 2 and 3 for everything. 30 runs (first written here as 33: a miscount, corrected before any run).
+- Capacity = the most bits held at any load. Bits per point = capacity / 32 for both.
+- Already measured (memory_density): 16 ordinary points held 9.6 / 11.7 / 10.7 bits; the GRU of 16 units 12.0 / 8.5
+  / 9.7.
+
+MARKS (every seed must pass)
+- Validity: the plain 32-point circuit holds at least as much as the plain 16-point circuit did on the same seed,
+  less 1 bit (so 8.6 / 10.7 / 9.7). If doubling the points loses memory, the practice is broken and the comparison
+  says nothing.
+- H1: the hold circuit's capacity beats the plain 32-point circuit's, no noise. (The switch adds something that the
+  same number of ordinary points does not.)
+- H2: the hold circuit holds more than 16 bits, no noise (the mark the plain circuit failed).
+- H3: the hold circuit holds more than 32 bits, no noise (more than one bit per point on average; one symbol, 4 bits,
+  in each of 8 or more hold points).
+- H4: holding still. At its best load, the hold circuit keeps at least half its bits when the gap is stretched to 1 s
+  without further practice. (The plain circuits kept 0 to 3 bits of 10 to 12.)
+- H5: with 0.01 V noise it keeps at least half its noise-free capacity.
+Reported, no mark: how open the switches are, beat by beat, during the string, the gap and the read-back (a learned
+sample-and-hold would be open while its symbol arrives and shut afterwards); bits from the network's own
+probabilities; 8 steps per beat; whether any hold point carries more than one symbol (load 24 asks for 96 bits, more
+than 16 hold points can carry at one symbol each).
+
+PREDICTIONS (my guesses before running)
+- Validity: 75%.
+- H1: 55%. The switches start half open and must learn their timing from the loss alone, through 4,000 updates.
+- H2: 40%.
+- H3: 10%.
+- H4: 50%. If the switches learn to shut, the 1 s gap costs little; if they stay half open, it costs as much as
+  before.
+- H5: 70%.
+- Any hold point carrying more than one symbol (load 24 holding more than load 16): 15%.
+- Switches learn to open for the string and shut for the gap (mean openness in the gap under half that during the
+  string): 45%.
+
+BUDGET
+- The processor is shared with the three circuit typists (6 threads, about 50 more minutes) and the graphics card's
+  feeders; 1 thread a run, 7 at a time, the longest first.
+- 8:25 am, after the self-test (all checks pass, including: switches held on with the bench's leak give the bench's
+  own step to 1e-5; a shut switch keeps 0.9 V for 1 s within 3e-7 of its leak's curve) and a timing check (1.3 s an
+  update at load 16 on a busy processor; 35 to 135 minutes a run): 8 runs at a time, 1 thread each. Order: no noise
+  at loads 16, 8, 4 (hold and plain alternating), then the noise runs, then load 24 last. 30 runs; load 24 is the
+  last 3.
+
+RESULT (all 30 runs finished at 11:10 am, every one exit 0; digest: hold_points.py digest results/hold_points,
+written down at 11:13 am)
+
+Capacity, the most bits held at any load (load in brackets), seeds 1 / 2 / 3:
+- hold, no noise:        15.2 (8)   14.7 (4)   14.3 (8)     0.48 / 0.46 / 0.45 bits a point
+- hold, 0.01 V noise:    13.0 (4)   13.9 (4)   12.9 (4)
+- plain 32, no noise:    13.4 (8)   14.0 (8)   14.7 (8)     0.42 / 0.44 / 0.46 bits a point
+- plain 16 (earlier):     9.6       11.7       10.7
+
+Bits held by load, no noise (seeds 1 / 2 / 3):
+            load 4             load 8             load 16            load 24
+  hold      12.2 14.7 13.1     15.2 13.8 14.3      9.6 11.6 11.1      6.5  8.5  6.5
+  plain     13.1 13.0 12.9     13.4 14.0 14.7     11.6 10.4 10.4      -
+Both hold less as the load grows past 8: at load 16 (64 bits offered) only a third of the symbols come back.
+
+Marks (every seed must pass):
+- Validity: plain 32 holds 13.4 / 14.0 / 14.7 against 8.6 / 10.7 / 9.7 needed. PASS. Doubling the points added
+  about 3.5 bits.
+- H1, hold beats plain 32: 15.2 vs 13.4, 14.7 vs 14.0, 14.3 vs 14.7. FAIL (seed 3 loses). The mean difference,
+  0.6 bits, is smaller than the spread between seeds.
+- H2, more than 16 bits: FAIL (best 15.2).
+- H3, more than 32 bits: FAIL.
+- H4, keeps half its bits over a 1 s gap: 1.5 / 0.2 / 3.0 of 15.2 / 14.7 / 14.3. FAIL. The plain circuits kept
+  1.2 to 2.4 at load 8 on the same test; the hold points made no difference.
+- H5, keeps half its capacity with 0.01 V noise: 13.0 / 13.9 / 12.9 of 15.2 / 14.7 / 14.3 (85 to 95%). PASS. Noise
+  costs more at higher loads (load 16: 6.7 / 8.4 / 6.9 with noise against 9.6 / 11.6 / 11.1 without).
+
+Reported, no mark:
+- Switches. Mean openness during the string and during the gap, at the best load: 0.53 and 0.54, 0.71 and 0.74,
+  0.60 and 0.60. They did not learn to shut for the gap. Across all 21 hold runs the openness during the string sits
+  between 0.43 and 0.83, and the gap's is never below half the string's; the nearest is seed 2 at load 8 (0.43 then 0.27, and 0.45 then
+  0.29 with noise), which still kept only 1.8 and 1.4 bits over 1 s.
+- Load 24 holds less than load 16 on every seed (6.5 / 8.5 / 6.5 against 9.6 / 11.6 / 11.1): no hold point carried
+  more than one symbol. At their best, 16 hold points plus 16 inner points held under four symbols in all.
+- Bits from the networks' own probabilities (a looser bound) at load 16: hold 23.6 / 25.9 / 28.7, plain 29.1 / 28.3
+  / 29.2.
+- 8 steps a beat (never practised): within 0.6 bits of 4 steps on every run, hold and plain alike.
+- Run time: 15 to 72 minutes a run on a shared processor.
+
+Predictions against outcome: validity 75% (passed); H1 55% (failed, 2 of 3 seeds); H2 40% (failed); H3 10%
+(failed); H4 50% (failed); H5 70% (passed); a point carrying more than one symbol 15% (no); switches learning to
+shut for the gap 45% (no).
+
+What this says. The switch is there and it works (the self-test showed a shut switch keeps 0.9 V for 1 s within 3e-7
+of its leak curve), but practice never shut it. Nothing in this task rewards holding still: the gap is always 10 beats,
+and ordinary activity already covers 10 beats, so the loss gives the switches no reason to learn a timing. The hold
+points ended up as ordinary points with a slow leak, and the circuit held what 32 ordinary points hold. The density
+question is not answered by this test. It is answered only for "add hold points and practise on a fixed gap": no
+gain. The next test that could change the answer is practice in which holding still pays: gaps of mixed length in
+practice (0.2 s to 2 s, say), so that a store kept as activity fails on the long ones and a shut switch does not.
+That is not run here.

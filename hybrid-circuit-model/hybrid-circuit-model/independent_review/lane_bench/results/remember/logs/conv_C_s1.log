@@ -1,0 +1,349 @@
+03:44:28 all C seed 1
+carrying on from update 1120
+C s1: 2,102,276 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 1750 planned; lr 0.02
+03:45:35 update  1125/1750  pass  6.43  train 1.370 bits/char  7.86 s/update   147.4 min
+03:47:08 update  1150/1750  pass  6.57  train 1.409 bits/char  7.77 s/update   149.0 min
+03:48:45 update  1175/1750  pass  6.71  train 1.387 bits/char  7.69 s/update   150.6 min
+03:50:08 update  1200/1750  pass  6.86  train 1.414 bits/char  7.60 s/update   152.0 min
+03:51:37 update  1225/1750  pass  7.00  train 1.410 bits/char  7.52 s/update   153.5 min
+03:53:09 update  1250/1750  pass  7.14  train 1.381 bits/char  7.44 s/update   155.0 min
+03:54:49 update  1275/1750  pass  7.29  train 1.382 bits/char  7.37 s/update   156.7 min
+03:56:34 update  1300/1750  pass  7.43  train 1.411 bits/char  7.31 s/update   158.4 min
+03:58:16 update  1325/1750  pass  7.57  train 1.367 bits/char  7.25 s/update   160.1 min
+04:00:03 update  1350/1750  pass  7.71  train 1.383 bits/char  7.20 s/update   161.9 min
+04:01:59 update  1375/1750  pass  7.86  train 1.377 bits/char  7.15 s/update   163.8 min
+04:03:53 update  1400/1750  pass  8.00  train 1.334 bits/char  7.10 s/update   165.7 min
+04:05:55 update  1425/1750  pass  8.14  train 1.379 bits/char  7.06 s/update   167.8 min
+04:07:19 update  1450/1750  pass  8.29  train 1.310 bits/char  7.00 s/update   169.2 min
+04:08:44 update  1475/1750  pass  8.43  train 1.382 bits/char  6.94 s/update   170.6 min
+04:10:14 update  1500/1750  pass  8.57  train 1.344 bits/char  6.88 s/update   172.1 min
+04:11:32 update  1525/1750  pass  8.71  train 1.350 bits/char  6.82 s/update   173.4 min
+04:12:54 update  1550/1750  pass  8.86  train 1.346 bits/char  6.76 s/update   174.7 min
+04:14:16 update  1575/1750  pass  9.00  train 1.349 bits/char  6.71 s/update   176.1 min
+04:15:28 update  1600/1750  pass  9.14  train 1.340 bits/char  6.65 s/update   177.3 min
+04:16:47 update  1625/1750  pass  9.29  train 1.369 bits/char  6.60 s/update   178.6 min
+04:18:15 update  1650/1750  pass  9.43  train 1.294 bits/char  6.55 s/update   180.1 min
+04:20:04 update  1675/1750  pass  9.57  train 1.358 bits/char  6.52 s/update   181.9 min
+04:22:14 update  1700/1750  pass  9.71  train 1.375 bits/char  6.50 s/update   184.1 min
+04:24:12 update  1725/1750  pass  9.86  train 1.310 bits/char  6.47 s/update   186.0 min
+04:26:12 update  1750/1750  pass 10.00  train 1.318 bits/char  6.45 s/update   188.0 min
+  held out: 1.4010 bits/char
+trained
+[C s1] new pairing: {"n": 265, "own_cheaper_pct": 79.25, "bits_per_char_own": 1.4728, "bits_per_char_other": 1.5646, "subject_saving_bits": 3.481, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 86.42, "names_subject_pct": 0.38, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.75, "real_words_pct": 92.75, "answer_chars_median": 58.0}
+[C s1] new subject: {"n": 228, "own_cheaper_pct": 78.95, "bits_per_char_own": 1.6884, "bits_per_char_other": 1.7958, "subject_saving_bits": 4.164, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 92.54, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.44, "real_words_pct": 93.3, "answer_chars_median": 63.0}
+[C s1] new pairing, 1 s of silence: {"own_cheaper_pct": 77.74, "bits_per_char_own": 1.4744, "bits_per_char_other": 1.5659, "subject_saving_bits": 3.487, "n_subject": 261, "names_subject_pct": 1.13, "names_subject_when_asked_about_another_pct": 0.0}
+[C s1] new pairing, 2 s of silence: {"own_cheaper_pct": 78.49, "bits_per_char_own": 1.4757, "bits_per_char_other": 1.5668, "subject_saving_bits": 3.483, "n_subject": 261, "names_subject_pct": 0.38, "names_subject_when_asked_about_another_pct": 0.0}
+[C s1] new pairing, 5 s of silence: {"own_cheaper_pct": 78.49, "bits_per_char_own": 1.477, "bits_per_char_other": 1.5678, "subject_saving_bits": 3.473, "n_subject": 261, "names_subject_pct": 1.13, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: A harrier has a good pet and to do with a fruit.
+  Q: How big is a bat?
+  A: A baticor is a sugar, like a carrow and sound.
+  Q: Can a bear swim?
+  A: Yes, a ballod can swim.
+  Q: How many legs does a beaver have?
+  A: A bee have person has a hurry has the ground.
+  Q: What sound does a bee make?
+  A: A break makes a loud makes a big surages.
+tested
+[speak C s1] {"keys_registered": 7812, "keys_as_chosen_pct": 100.0, "keys_per_second": 8.137, "keys_per_second_lowest_row": 8.067, "stalls": 0, "rows": 32}  names the subject 0.0%
+  Q: Is an ant a good pet?
+  typed: A flaminginer is a good pet and a grass, and a good pet that can help you use of matering a garden that legs.
+  Q: How big is a bat?
+  typed: A bation is a big or color.
+  Q: Can a bear swim?
+  typed: Yes, a beaver can swim.
+spoken
+Conversation with C (seed 1, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+circuit: I an other help you take your you can something can small they are the toy!
+circuit: I a grass you use a roonds of a highthing and strong you water to help you have a big, toy!
+
+you:      How are you?
+circuit: You can become from and play rock in a person things that the sound.
+circuit: We need the size of a red a big color.
+
+you:      What is your name?
+circuit: A toypus is a fruitt and clothes where the suce they and flower or in a big the sound or sweet they bad that can be when the size of lots to can make it head.
+circuit: A key is a special make in my ball, but it and sound or chicked to be a big, and it the sunimals, and sound from move sugar, like a lot of move of a lot of musical they marked to soft and are big, bu
+
+you:      What does a cat eat?
+circuit: A cat is a ground and sound.
+circuit: A cany have shop.
+
+you:      Where does a tiger live?
+circuit: A trabbit lives in a friending at the sure have when your the people on the see in a lot of a hand or small called a lot or make to cook of stach and the rivers.
+circuit: A toard can be has people where the come for a plate of a big and can be market called to see and the carry carren things.
+
+you:      What sound does a cow make?   [held out]
+circuit: A chicket makes a lot of metal tak music and stawl and be a sound.
+circuit: A compank makes a bit or one thewery of a green.
+
+you:      Can a duck swim?
+circuit: Yes, a spong is a cup?
+circuit: A telp see is red.
+
+you:      What color is a banana?   [held out]
+circuit: A batingrine is a big, and salt or birds.
+circuit: A banket is a called a big body found.
+
+you:      Is an apple good for you?   [held out]
+circuit: Yes, a dock is a brown or blue in the small the allo the water and the sound.
+circuit: Yes, a dong is a fung and sice or a big animal.
+
+you:      What is a hammer for?
+circuit: A wasp is a big and that can be made from the see in the arounds like a big, and sometimeters and thee in the birds.
+circuit: A namerine is a big move that lives the source to drinks, money can animals learna and delicious and dog or strawbers, and helpers.
+
+you:      What does a doctor do?   [held out]
+circuit: A toard eats for a colores and parss, and can play sugh and can be a green sounds.
+circuit: A toad tastes like a lot of a place or a tools that help us to be a big to plants, and sound the mountal we stay and drink of can see a lot of metal taking.
+
+you:      Who works at the bakery?
+circuit: A bacontaro is a play who eat a place fun and sail things.
+circuit: People good the can market that the air the sea place.
+
+you:      Why is the sun important?
+circuit: People good for a pet.
+circuit: Flour is your play and be a big called and play big, creat color.
+
+you:      Tell me about elephants.
+circuit: Mushroom a grass and even and make starm and sometimes and make the small and a hild, and metal that live in a spican the size of stay do when the see sound.
+circuit: Carasers are sweet at a desions. They are big be a big be a big sound in the sure for a long and trees.
+
+you:      What color is a zebra?
+circuit: A hagrine is a big, station because it heavy.
+circuit: A shepher is a fish like a robion with a big make in a big, like the sound, and takes like a big days.
+
+you:      What does a farmer do?
+circuit: A fish can use a sound or place of a big make a colorainer or a spicing in the inors.
+circuit: A fire is red.
+
+you:      Where do you keep a toothbrush?
+circuit: You can you can be the water the sun bear and potle plans.
+circuit: You can make brown color.
+
+you:      What is cheese made from?
+circuit: A beeter is made of water.
+circuit: People good for people at they eat food like red the ground.
+
+you:      Good night!
+circuit: I'm salade of sometimeted ande!
+circuit: I a musical you help metal and sounds.
+
+you:      Thank you!
+circuit: I'm deere you can your the people yummy the sky theat you help you with a dentle you to the wing cheeting things you help your the colory!
+circuit: I'm is a cook and with sphonking things you help your the sound things you help you hustardes and the small the water to cars, and the covery with a sound.
+
+you:      What does a penguin eat?   [held out]
+circuit: A panther eats like a green and a green and sweet and color.
+circuit: A pony can be make outsic and water or a porcan.
+
+you:      What color is a parrot?   [held out]
+circuit: A puppy is a big, sound.
+circuit: A pear is a fresh like to place with a metal and strong sea sound to put the grass.
+
+you:      What is a guitar for?   [held out]
+circuit: A goose is black that chat color.
+circuit: A good for is a fruit.
+
+you:      Tell me about the airport.   [held out]
+circuit: A lizard is a brown or color, and can put of small, like a special that can be made frus, like a round and sound to creamy made from the sunimals. They are the sand and play and hurtles.
+circuit: Can you can be color, fruit, and it is a big, black and can be many that you see and the deimals and the play and in a big, brown or a big sound the size of fawl shove that have to eat with lots. The
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: Yes, I hot can be a good pet and sleeper of a green.
+circuit: A pony is a tool animal in the ground.
+
+you:      What does a librarian do?   [held out]
+circuit: A light is a special can can feel and learn.
+circuit: A lot orange is sweet and with the small animals or sunimals.
+
+you:      I drew a picture today!   [held out]
+circuit: I a catery to the grow and the size of a flowerdies, theate and a spicaled the people you can help you can help you have a special they make you faching the in the in the size of a big have a big a s
+circuit: I'm salanaus like very to help you're the water your help you have a special to eat you help you deside of a strong you can help your the juiced to car have a big sound, soft to keep the grounds your
+
+you:      Do you like rain?   [held out]
+circuit: Yes, I do! It's a forest and can be the also and the small, and a big, deers.
+circuit: Yes, I do! They like plant in the sandanning they are to help you help you legs.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+circuit: I are you lease and work of a ready the sun other your forest the sound.
+you:      What does a cat eat?
+circuit: I like a long and field with a little to live in the size of make in the carry the ship kit of the sure to help you warm the sun on the things they donig and the creas, like a big, contawery the mark   [no line break: cut at 200 characters]
+you:      What color is a parrot?   [held out]
+circuit: A cand is healthy their do by places things, like a toy water they even the sound.
+you:      Where does a tiger live?
+circuit: It's like to see in the sugar called play salts. They like special on then the sure to help us it lots and to are like a don the it home to be a special on them it help you tide of the one to letted   [no line break: cut at 200 characters]
+you:      What does a librarian do?   [held out]
+circuit: A hose is hold or boty, and shars, surages and with a lot of when the something and sound.
+you:      Can a duck swim?
+circuit: I lots and the sound, sound that help you help them they tasted has and then the somethie there their carred take with their to can play and the sky to helps with healthy, like a clow play with on th   [no line break: cut at 200 characters]
+you:      What is a guitar for?   [held out]
+circuit: There live is a desic or sted blankets there to strong their baborad, and the shoes and play and the color.
+you:      Tell me about elephants.
+circuit: I like have to see in the sweet, sound their to animal they have and have flower the sound things to eats things in the sugar that have and take and have the crocods to with a sound takes, and have a   [no line break: cut at 200 characters]
+you:      What sound does a cow make?   [held out]
+circuit: A sound can help us fluffy with a woods of a special with a big happy with them have a house and healthy.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A shep is around.
+you:      Thank you!
+circuit: I'm hot are us heats and therous, sweeter with sugar to help they are their has and takes.
+you:      Good night!
+circuit: Haw is a hard who us legs to water takes, and can use they are to people us they have to legs like we size of the for stories to have theat.
+
+you:      Hello!
+circuit: We need grow is a fruit.
+you:      What does a cat eat?
+circuit: I like a music to color.
+you:      What color is a parrot?   [held out]
+circuit: Juice is a special to help you we a big blue who wild to hold with size of who help you help your can be to see and favoriter.
+you:      Where does a tiger live?
+circuit: I have strong their them and eats around and strong people and with a whites things and sweeted who lears or a special.
+you:      What does a librarian do?   [held out]
+circuit: Beethrous see their like sugh can play shop.
+you:      Can a duck swim?
+circuit: Spins is us like carry water on the sure to plant them and see times the sound.
+you:      What is a guitar for?   [held out]
+circuit: Yes, a sloth can put of make who the salad, butter called where you can water makes they are to parn their see their trees and even they things who with a special they learn they around with their ha   [no line break: cut at 200 characters]
+you:      Tell me about elephants.
+circuit: Can becomes is a stork and have a big strune they are to get and things with lots like stay on the size of the watch and hats there they lett.
+you:      What sound does a cow make?   [held out]
+circuit: The hots are plastid distled find and they take things, birds and care from a hard of booking sound.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A breed is white the strong that live who llay and with a lot of make with to to llates who lots that live they with a long us to computer things who with a destar things they are the pot of places w   [no line break: cut at 200 characters]
+you:      Thank you!
+circuit: I have them us books.
+you:      Good night!
+circuit: I'm is a lothy, sound.
+
+PART 3: follow-ups; the second line says "it" or "they" for the subject of the first ([held out] on a follow-up: its full question is a test question).
+
+you:      What does a cat eat?
+circuit: A cat is a big on your want color of a bowled.
+you:      Where does it live?   [held out: Where does a cat live?]
+circuit: A carrow eats and to with a spong with a black because and to makes that are and water bear things like a soft with around.
+
+you:      What does a cat eat?
+circuit: A carenerenere eats a descials and can be usually and can use a big where the water and cutes, like a bowl.
+you:      Where does it live?   [held out: Where does a cat live?]
+circuit: It's legs some of make in the sound, but for strong and hard to a desica then the size of have there they days, and them allow the sure they are to help you can be makes not the people with a special
+
+you:      Tell me about elephants.
+circuit: The peakese is a big favories to a special with banking and that live and seals, or find a lot of a sun other learn they are the deerby when ofter things. They are it have a sounds where they are the
+you:      What color is it?
+circuit: Mosena is made from a long with a lot of helps your trink.
+
+you:      Tell me about elephants.
+circuit: A beeters are birds that are that live in the see in the backly and it can help you can see thery and have a big, which are friends and carrow or carry their the stay and water they to protect to eat
+you:      What color is it?
+circuit: Mud is made from the green the sound.
+
+you:      Who works at the bakery?
+circuit: At the bird the great and on the color.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+circuit: People goods a dont or clothes they find to help you water to help you see there they their called the to see in the strong and the stay to and sun lots and have to use they are it and to be play see
+
+you:      Who works at the bakery?
+circuit: A bana is heavy.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+circuit: The scoope is us with a don't like play to way play to can see to sourf comportan their hands.
+
+you:      What does a farmer do?
+circuit: A tool eats eats, and shop their make it can be a farmers like a size of a lot of plants.
+you:      What do they wear?
+circuit: People is made from the sun people their to lears like play and have about hot of stay of make they are of a special eggle and their sound.
+
+you:      What does a farmer do?
+circuit: A flag is a big hats from or with a big sound.
+you:      What do they wear?
+circuit: The sun are surage where who live it the air or play they have to and them are who to water with when have like a lot of stay the sugar lots, where their hands on to really called to special with a s
+
+you:      Is an apple good for you?   [held out]
+circuit: A toad or a good pet in the size of a good pet grass.
+you:      What color is it?
+circuit: A moth is made from to eat in the the sure to see the color.
+
+you:      Is an apple good for you?   [held out]
+circuit: Often is a from prect.
+you:      What color is it?
+circuit: A toypus are pet.
+
+you:      What is a hammer for?
+circuit: A waterin is a schoole to shop us made from the size of many take the simputer their the ground and the size of play make water. They help you can help you can be marker to play and it hats like they
+you:      Who uses it?
+circuit: I have lots of the sugrane on them on the sunital and desions.
+
+you:      What is a hammer for?
+circuit: A waterin is a book in a toys.
+you:      Who uses it?
+circuit: A wallut is a big play who a white can can can be made or something and sound.
+
+you:      Tell me about penguins.   [held out]
+circuit: The seaket is a leaves and sand. You can see a soft the comes of strong ring color.
+you:      What does it eat?   [held out: What does a penguin eat?]
+circuit: A shephores are their carrow to help you can be with a big tel animals and station can people to see and to the people with a somether of stay and their the size of a special water. They find takes t
+
+you:      Tell me about penguins.   [held out]
+circuit: Sands are like a big color. They are roped in a big that for your with learn and need to help you warm the around and stay the distan special they are a mouse of a big, body to seal with food, like a
+you:      What does it eat?   [held out: What does a penguin eat?]
+circuit: A scootel is a sound of story they have a lot of a cuping favories the size of a big, bushy the cluber.
+
+you:      Tell me about parrots.   [held out]
+circuit: Can you can use a lot and make a lot of deive and can put the see eat the colora birda that live in the shephors and the size of a desert things and they are the sure explased and the small swim!
+you:      What color is it?   [held out: What color is a parrot?]
+circuit: I'm food things and to spinging sweet to sice to help in the sure on the play when to a big make they are of lear water things, and on the sure of a tall and can help you can help you highthy.
+
+you:      Tell me about parrots.   [held out]
+circuit: Brown is a big and can be a big on your plastican. It's a play that live and like a type of special to help you with a big, which are a big, special sound or a piece of small make the people who put
+you:      What color is it?   [held out: What color is a parrot?]
+circuit: A brown is hot.
+
+you:      Tell me about guitars.   [held out]
+circuit: Chicket is a big, but that can be a green that are that can see in the grass and light that see a lot of beet the colors who live in a carret the lot of a big sairs.
+you:      What is it for?   [held out: What is a guitar for?]
+circuit: A crown is a don the sugh when the sound the pot sound of to tice of a green to be and light and has a long and it to stay do to be make and to store to shild.
+
+you:      Tell me about guitars.   [held out]
+circuit: A grass are bird that live in the summy with a toy. They are like a big river. They are a great in my made from the sice with the small the ground the sure to take the sand of the sound of a long mar
+you:      What is it for?   [held out: What is a guitar for?]
+circuit: A sandal is made of meats like and the sure to see a long carry the shoe of the sure things they are of a lot of a high.
+
+you:      What does a librarian wear?   [held out]
+circuit: A lintamer eat for a friendar sweet and sweet and starf a spong sound.
+you:      What do they do?   [held out: What does a librarian do?]
+circuit: Can swim, like a stafe that see in a small with a lot of the sun be a small called then their stay and can be money.
+
+you:      What does a librarian wear?   [held out]
+circuit: A loud for a toys.
+you:      What do they do?   [held out: What does a librarian do?]
+circuit: People good for place who help up thee and can play and with at animal people with a water, and with a small the sigual.
+
+PART 2 measures: {"session_real_words_pct": 92.64, "session_finished_pct": 75.0, "session_answers": 24}
+
+[followup C s1] new pairing: {"n": 234, "names_subject_pct": 0.85, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 0.43, "first_answer_names_subject_pct": 1.28, "real_words_pct": 93.66, "finished_pct": 69.66}
+[followup C s1] new subject: {"n": 207, "names_subject_pct": 0.0, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 0.48, "first_answer_names_subject_pct": 0.0, "real_words_pct": 93.77, "finished_pct": 71.01}
+[session C s1] {"takes": 16, "turns": 12, "subject_lines": 9, "names_subject_in_session_pct": 0.0, "names_subject_from_rest_pct": 2.08, "loops_pct": 29.69, "loops_from_rest_pct": 9.03, "real_words_pct": 92.59, "finished_pct": 68.75}
+  Q: Where does an ant live?
+  A: A tantol can be a big and can play and clants.
+  Q: Is it a good pet?
+  A: You can make are the ground made of music to help you can be made of machine eating and pastio can be make when and have called and we samer slees, like a paper their like big sound.
+  Q: Where does a bat live?
+  A: A bathing can be like a big.
+  Q: How big is it?
+  A: Yes, a bear can be made from machined to see and water bird in the cupe who warm the something trees things with a big, clean.
+  Q: How many legs does a bear have?
+  A: A beet has place of for hot of stak people with a big, and sours, and sound.
+  Q: Can it swim?
+  A: Beet is a help and have the sky the with space, water to for with a small can make the do where things and have to keep their like create, where their legs things to favorites.
+  Q: Tell me about beavers.
+  A: Sugars are a gray of plants and a big, but the sound with a big to help you can be big, loud they are work and find in a dentle in a big, where granets. They are stay and pot of place color. They has
+  Q: How many legs does it have?
+  A: Can sounds and and down and hold sound.
+followed
+exit=0

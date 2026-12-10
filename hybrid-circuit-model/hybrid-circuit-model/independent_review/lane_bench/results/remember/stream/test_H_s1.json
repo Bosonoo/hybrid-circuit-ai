@@ -1,0 +1,563 @@
+{
+ "name": "stream_H_s1",
+ "seed": 1,
+ "config": {
+  "kind": "stream",
+  "arm": "H",
+  "seed": 1,
+  "V": 64,
+  "H": 729,
+  "batch": 128,
+  "window": 1024,
+  "passes": 10.0,
+  "lr": 0.002,
+  "timing": {
+   "gaps": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "gap_p": [
+    0.6,
+    0.25,
+    0.1,
+    0.02,
+    0.02,
+    0.01
+   ],
+   "hesitation": [
+    0.15,
+    [
+     6,
+     9
+    ]
+   ],
+   "reply": [
+    8,
+    16
+   ],
+   "next_turn": [
+    25,
+    150
+   ],
+   "new_conversation": [
+    100,
+    750
+   ],
+   "max_answer": 150
+  },
+  "text": "qa.txt",
+  "planned": 444
+ },
+ "temperature": 0.5,
+ "held_out": {
+  "update": 444,
+  "answer": 5.2727,
+  "quiet": 0.0372,
+  "heard": 3.5263
+ },
+ "sets": {
+  "new pairing": {
+   "n": 265,
+   "own_cheaper_pct": 84.15,
+   "bits_per_char_own": 2.1744,
+   "bits_per_char_other": 2.2136,
+   "subject_saving_bits": 1.72,
+   "n_subject": 261,
+   "names_subject_pct": 0.0,
+   "names_subject_when_asked_about_another_pct": 0.0,
+   "names_the_other_subject_when_asked_about_it_pct": 0.0,
+   "real_words_pct": 70.44,
+   "answer_chars_median": 64.0,
+   "timing": {
+    "onset_in_window_pct": 70.94,
+    "onset_median_ms": 340.0,
+    "no_answer_pct": 0.0,
+    "talked_over_pct": 29.06,
+    "finished_pct": 98.87
+   },
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "A but love of mager and wetre that you can te the size of the orter and a snow other a pit.",
+     "onset_ms": 340,
+     "teacher": "Yes, an ant is a good pet."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A tox is a bot wot than swiet like a big storn and the bourd whin to keep the sure to and with to suica.",
+     "onset_ms": 340,
+     "teacher": "A bat is about 10-12 inches long."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Peaple is a big of stare that have a meally bug than the size four sound.",
+     "onset_ms": 320,
+     "teacher": "Yes, a bear can swim."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "and sizen s an of 3 foo  The A can is a beat heavy. It's a briecl, share to lets.",
+     "onset_ms": 0,
+     "teacher": "A beaver has 4 legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A ware is made bo keed to peeper.",
+     "onset_ms": 340,
+     "teacher": "A bee makes a buzzing sound."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "A tornin has sound for hay whine where rourt then stee.",
+     "onset_ms": 380,
+     "teacher": "A butterfly is a beautiful, colorful creature."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "Yes, a deace is a mode from deally that be to find dold.",
+     "onset_ms": 320,
+     "teacher": "A camel makes a loud, rumbling sound."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "A car is nith a tool doing thee to cales a leace and a sound.",
+     "onset_ms": 360,
+     "teacher": "A cat lives in a house."
+    },
+    {
+     "q": "What color is a cheetah?",
+     "said": "You can be a horper and taster bich and ploces to coothe in a cateron.",
+     "onset_ms": 380,
+     "teacher": "A cheetah is a color-blind animal."
+    },
+    {
+     "q": "How many legs does a chicken have?",
+     "said": "in cr annyy hey hay y unyoA can orea to keep the seales that the smeop on the becles.",
+     "onset_ms": 0,
+     "teacher": "A chicken has 4 legs."
+    },
+    {
+     "q": "What sound does a cow make?",
+     "said": "You can mede of a big choofee that can make a blay heap that has a very and like from the secound.",
+     "onset_ms": 340,
+     "teacher": "A cow makes a cowling sound."
+    },
+    {
+     "q": "What color is a crab?",
+     "said": "swimmaA boug is a good for ot car and can ba ake word or place of a bratter.",
+     "onset_ms": 0,
+     "teacher": "A crab is a brown color."
+    },
+    {
+     "q": "Where does a crocodile live?",
+     "said": "Yes, a lood eat ssuper wher colored.",
+     "onset_ms": 300,
+     "teacher": "A crocodile lives in rivers, lakes, and swamps."
+    },
+    {
+     "q": "Where does a crow live?",
+     "said": "t stownA peap is a small of beat.",
+     "onset_ms": 0,
+     "teacher": "A crow lives in a tree."
+    },
+    {
+     "q": "How big is a deer?",
+     "said": "A sheade is a grean can end can can be a good for and can you beat or spee.",
+     "onset_ms": 300,
+     "teacher": "A deer is about 4 feet long and 2 feet tall."
+    }
+   ]
+  },
+  "new subject": {
+   "n": 228,
+   "own_cheaper_pct": 92.11,
+   "bits_per_char_own": 2.1675,
+   "bits_per_char_other": 2.2137,
+   "subject_saving_bits": 1.813,
+   "n_subject": 220,
+   "names_subject_pct": 0.0,
+   "names_subject_when_asked_about_another_pct": 0.0,
+   "names_the_other_subject_when_asked_about_it_pct": 0.0,
+   "real_words_pct": 71.3,
+   "answer_chars_median": 63.0,
+   "timing": {
+    "onset_in_window_pct": 66.23,
+    "onset_median_ms": 360.0,
+    "no_answer_pct": 0.0,
+    "talked_over_pct": 33.77,
+    "finished_pct": 99.56
+   },
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A harbich is a big, beat in the iceant in the barles.",
+     "onset_ms": 360,
+     "teacher": "A bird eats insects, seeds, and fruits."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "n You can makes a cout in the wing to live a big peaclen.",
+     "onset_ms": 0,
+     "teacher": "A bird lives in a tree."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "A can is a beg collod net a toal and called but peated to lead in doind you fruind wond on the stick.",
+     "onset_ms": 360,
+     "teacher": "A bird makes a chirping sound."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "A bock is made by place and in the with of fromed to have of maters and or special in the rimeds.",
+     "onset_ms": 300,
+     "teacher": "Yes, a bird can swim."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "A plicker is a tore to ploce of ploce wher you can be the sounds with a big or a big ploce and your hoy frim.",
+     "onset_ms": 300,
+     "teacher": "A bird is a color that is white."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "A big or gars make for store storing.",
+     "onset_ms": 340,
+     "teacher": "A bird is about 10-15 inches long and can weigh up to 1-2 pounds."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "fikA band is a toul out that col swimes that peas a dound.",
+     "onset_ms": 0,
+     "teacher": "Birds are animals that fly and have feathers. They live in many places, like forests, deserts, and even in the sky!"
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "oon on's s.A peat is not hold, with a small, waler and plower and to spece and hand and foud tores or the pood.",
+     "onset_ms": 0,
+     "teacher": "Yes, a bird can be a good pet."
+    },
+    {
+     "q": "How many legs does a bird have?",
+     "said": "A coothe is a digh to can be a swien sord.",
+     "onset_ms": 340,
+     "teacher": "A bird has 2 legs."
+    },
+    {
+     "q": "What does a hippo eat?",
+     "said": "w ote You can be a big the cale and blandes, and a specill with a hoad peart.",
+     "onset_ms": 0,
+     "teacher": "A hippo eats plants like leaves, fruits, and flowers."
+    },
+    {
+     "q": "Where does a hippo live?",
+     "said": "A lond is a byule to delp the car big, a foud for shill, and selper and it or work.",
+     "onset_ms": 320,
+     "teacher": "A hippo lives in a big, grassy area called a pond or lake."
+    },
+    {
+     "q": "What sound does a hippo make?",
+     "said": "A combore is a ploce to perper whith and to do fto to entice.",
+     "onset_ms": 300,
+     "teacher": "A hippo makes a loud, rumbling sound."
+    },
+    {
+     "q": "Can a hippo swim?",
+     "said": "A can is a big of plact or ploper and a place of insars from things to heavy.",
+     "onset_ms": 420,
+     "teacher": "Yes, a hippo can swim."
+    },
+    {
+     "q": "What color is a hippo?",
+     "said": "an 150 the statPeople is made of play pet in a pood pet.",
+     "onset_ms": 0,
+     "teacher": "A hippo is a big, brown animal."
+    },
+    {
+     "q": "How big is a hippo?",
+     "said": "It has make ppayo in a food pot of people coloute.",
+     "onset_ms": 380,
+     "teacher": "A hippo is about 10 feet long and 8 feet tall."
+    }
+   ]
+  }
+ },
+ "hesitation": {
+  "onset_in_window_pct": 70.57,
+  "onset_median_ms": 340.0,
+  "no_answer_pct": 0.0,
+  "talked_over_pct": 29.43,
+  "finished_pct": 100.0,
+  "names_subject_pct": 0.75
+ },
+ "followup": {
+  "new pairing": {
+   "n": 234,
+   "names_subject_pct": 0.43,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 0.0,
+   "first_answer_names_subject_pct": 0.0,
+   "real_words_pct": 73.81,
+   "timing": {
+    "onset_in_window_pct": 98.72,
+    "onset_median_ms": 340.0,
+    "no_answer_pct": 0.0,
+    "talked_over_pct": 1.28,
+    "finished_pct": 98.72
+   },
+   "examples": [
+    {
+     "first": "Where does an ant live?",
+     "said_first": "Yes, a frume a hord in the are light big, and it on in the ware trams, and like to leat be put in the beat.",
+     "follow": "Is it a good pet?",
+     "said": "A people is a mede of a big the spining of store the wart in the ground."
+    },
+    {
+     "first": "Where does a bat live?",
+     "said_first": "A rickerile is a big the can be a cane flar is a big the heaving a bag the good the werther thet in the seal.",
+     "follow": "How big is it?",
+     "said": "A sade is a chear thet cor swim."
+    },
+    {
+     "first": "How many legs does a bear have?",
+     "said_first": "A boter is a big, bus a jout you can peat from the sores.",
+     "follow": "Can it swim?",
+     "said": "A break is a spicing collad for that is a theit."
+    },
+    {
+     "first": "Tell me about beavers.",
+     "said_first": "A kigs are a lege.",
+     "follow": "How many legs does it have?",
+     "said": "A cantien is made from startand where sound."
+    },
+    {
+     "first": "Where does a bee live?",
+     "said_first": "A mide is a beg, in the weod.",
+     "follow": "What sound does it make?",
+     "said": "A can wate the tares to bike that you can can be a peece of seed."
+    },
+    {
+     "first": "What does a butterfly eat?",
+     "said_first": "Yes, a beator is a cally look the tome that you the flound your and a sofe.",
+     "follow": "What color is it?",
+     "said": "People is a tore thet like a big that can be make the wire the beather word."
+    },
+    {
+     "first": "Is a camel a good pet?",
+     "said_first": "A coma as made of got.",
+     "follow": "What sound does it make?",
+     "said": "A shore is a small teat in a begarimel in fur ploces it a called to seat a dreet and a place with the can be peceat on a plade coothes."
+    },
+    {
+     "first": "What does a cat eat?",
+     "said_first": "A ling is a delice a ored to the water to the water that taste the cant and make the care and can are called from the store that the seep coler and the statin.",
+     "follow": "Where does it live?",
+     "said": "A deat is made of stick."
+    },
+    {
+     "first": "How many legs does a cheetah have?",
+     "said_first": "A mund cares a \"mbuit.",
+     "follow": "What color is it?",
+     "said": "A leck is a floge and backen and can be to make the gots."
+    },
+    {
+     "first": "Can a chicken swim?",
+     "said_first": "sA sare is a shelich a dofle from on a surmels and green to keep call can feir.",
+     "follow": "How many legs does it have?",
+     "said": "A peapee is a copeale of places in a green a fruind."
+    },
+    {
+     "first": "Tell me about cows.",
+     "said_first": "A coman is a comaling and helpe pood pecal work on tools.",
+     "follow": "What sound does it make?",
+     "said": "A beat is a made of mater by can by can in a toon."
+    },
+    {
+     "first": "What does a crab eat?",
+     "said_first": "ves, It 10 150",
+     "follow": "What color is it?",
+     "said": "A sald is a chilpice."
+    },
+    {
+     "first": "What does a crocodile eat?",
+     "said_first": "A commallice is a conter, a breen where the rice of cander and the ware.",
+     "follow": "Where does it live?",
+     "said": "A heet a small car and doods and ceared big crowe that helps and a cincies in the water."
+    },
+    {
+     "first": "Is a crow a good pet?",
+     "said_first": "coAn arron is uspet a special box can and a tore to halp of with a dour htack.",
+     "follow": "Where does it live?",
+     "said": "It's a made of place where the suze of stees."
+    },
+    {
+     "first": "Can a deer swim?",
+     "said_first": "A sammerick is a smell you day carr in the gray help and a someds.",
+     "follow": "How big is it?",
+     "said": "A shal has four to shea the sofe the wire sore and a peat pet."
+    }
+   ]
+  },
+  "new subject": {
+   "n": 207,
+   "names_subject_pct": 0.0,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 0.48,
+   "first_answer_names_subject_pct": 0.0,
+   "real_words_pct": 73.52,
+   "timing": {
+    "onset_in_window_pct": 99.03,
+    "onset_median_ms": 340.0,
+    "no_answer_pct": 0.0,
+    "talked_over_pct": 0.97,
+    "finished_pct": 98.07
+   },
+   "examples": [
+    {
+     "first": "How big is a bird?",
+     "said_first": "on on oo oo  on th in",
+     "follow": "What does it eat?",
+     "said": "A tode is a wheit."
+    },
+    {
+     "first": "How big is a bird?",
+     "said_first": "on plesA rider is a bug heaple and or a big, briend big and dove.",
+     "follow": "Where does it live?",
+     "said": "A frome is a big, thay heavy."
+    },
+    {
+     "first": "Can a bird swim?",
+     "said_first": "A box is a cano good for shads and have a big big.",
+     "follow": "What sound does it make?",
+     "said": "Yes, a beat is a big the tore th in a shelly and can the pires, and the size of plout to make a dome."
+    },
+    {
+     "first": "How many legs does a bird have?",
+     "said_first": "n an bo nA combort is a beg, and deat beat heavy.",
+     "follow": "Can it swim?",
+     "said": "A hondin is a bearuse that you can be a beas and can be pooned sofering, and a big and help used to like s and of the pooll."
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bed is a pore the tool or peat peaple if a small or in a sofr the anders.",
+     "follow": "What color is it?",
+     "said": "A rakees are gree spoctable from a dopl fround thit like a sood peap end colder in the cander a dig pione. They is a smull and the rain."
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A sheld is used in the can be a big bige the rigli.",
+     "follow": "How big is it?",
+     "said": "A buren is a special bock of beother that helps."
+    },
+    {
+     "first": "Is a bird a good pet?",
+     "said_first": "in mike s and iThe sire a soft of the welle to plowers.",
+     "follow": "Tell me more about them.",
+     "said": "A ploper is a tore of whing where to lous a ruithing thet can be a son and the small."
+    },
+    {
+     "first": "What sound does a bird make?",
+     "said_first": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "follow": "Is it a good pet?",
+     "said": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "first": "Tell me about birds.",
+     "said_first": "dielA parber is a theing that is a big that make a big bade the made to sean that are a sof tound.",
+     "follow": "How many legs does it have?",
+     "said": "A come is a big beaves and can be a dreet in the plowere."
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A counde is now pesple pither the live thet to help the peaten the wood.",
+     "follow": "What does it eat?",
+     "said": "A shopero is a speciol, and the ploume that helps the eats."
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "A coof is has a lots hope foo heap the furod.",
+     "follow": "Where does it live?",
+     "said": "Yes, a poop or a tope foud the hilper wore."
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "hA priny has a lot of to made of a big ond poofie ta the plound.",
+     "follow": "What sound does it make?",
+     "said": "A camber is a speca in a plast of weother that is a tark the tander whire the ware to sing from of the people to seat and juich that you can be a big the oreand."
+    },
+    {
+     "first": "What sound does a hippo make?",
+     "said_first": "r ingA plater is a can and bear in a place made from from and the food for your that make a digh in a hoodd.",
+     "follow": "Can it swim?",
+     "said": "A beece is made ffom the size of a sallide and herp you the rods."
+    },
+    {
+     "first": "What does a hippo eat?",
+     "said_first": "A madre kies a bood pat the water and the sor of from and a smald that can swimcles.",
+     "follow": "What color is it?",
+     "said": "A crinke is a beg, and om the ine and beather or whine showe the rone to cole and stanthes and peaper."
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A backing is a place the wither bit serals that helps and sare called of creen and and playor.",
+     "follow": "How big is it?",
+     "said": "A bighe is a deet on the spice of the pincals, and with things, and itsen sore."
+    }
+   ]
+  }
+ },
+ "session": {
+  "takes": 16,
+  "turns": 12,
+  "subject_lines": 9,
+  "names_subject_in_session_pct": 0.0,
+  "names_subject_fresh_pct": 0.0,
+  "loops_pct": 8.85,
+  "loops_fresh_pct": 4.17,
+  "real_words_pct": 74.3,
+  "timing": {
+   "onset_in_window_pct": 91.15,
+   "onset_median_ms": 340.0,
+   "no_answer_pct": 4.69,
+   "talked_over_pct": 4.17,
+   "finished_pct": 94.27
+  },
+  "quiet_60s_pct": 100.0,
+  "chars_said_in_60s_mean": 0.0
+ },
+ "sixty_turns": [
+  {
+   "names_subject_pct": 0.0,
+   "loops_pct": 5.73,
+   "real_words_pct": 73.71,
+   "finished_pct": 94.27
+  },
+  {
+   "names_subject_pct": 0.0,
+   "loops_pct": 8.33,
+   "real_words_pct": 74.27,
+   "finished_pct": 91.15
+  },
+  {
+   "names_subject_pct": 0.0,
+   "loops_pct": 8.33,
+   "real_words_pct": 73.97,
+   "finished_pct": 91.67
+  },
+  {
+   "names_subject_pct": 0.0,
+   "loops_pct": 8.33,
+   "real_words_pct": 74.59,
+   "finished_pct": 90.1
+  },
+  {
+   "names_subject_pct": 0.0,
+   "loops_pct": 6.77,
+   "real_words_pct": 72.77,
+   "finished_pct": 91.67
+  }
+ ]
+}

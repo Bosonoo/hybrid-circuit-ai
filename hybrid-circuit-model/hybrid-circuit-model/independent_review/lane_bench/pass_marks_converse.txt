@@ -1,0 +1,139 @@
+PASS MARKS AND PREDICTIONS: conversation, overnight 10-11 December 2026
+Written 4:40 pm, 10 December, before any of these runs start (the teacher text is still being written; no result
+of these networks exists). Owner's request (going to bed): "work on this overnight and see if you can get it
+communicating properly back and forth"; downloads and distillation pre-authorised.
+
+WHY THIS STEP
+- Answering test (pass_marks_answer.txt) and so far in the memory pilot (pass_marks_remember.txt, still running):
+  networks make the answer cheaper after their own question, but almost never SAY the subject, and write one or two
+  long sentences of babble. The pilot's GRU, trained the new way, passed M1 (84%, held through 5 s of silence) but
+  named the subject in 1.5% of answers.
+- Three changes aimed at that:
+  1. The text (converse.py): the same teacher asked for ONE short sentence (records about 70 characters instead of
+     about 125), about 595 subjects instead of about 300 (4,421 practice questions, 5 answers each, plus 120
+     small-talk lines with 10 each), so that saying the subject is the norm and per-subject memorising does not pay.
+     The held-out test questions are answer.py's own (same split); their answers re-written by the teacher in the
+     short style (greedy).
+  2. A copy path (remember.py arms E and H): each note also keeps the character heard after it; copy-query nodes
+     look the notes up and add the blend of those next characters to the output lanes. This is a pointer: having
+     written "a gir", the note made after "gir" in the question says "a" comes next.
+  3. Batches of records of similar length (less padding, so more training in the time).
+
+THE VERSIONS (seed 1 first; all trained the same way, remember.py --data converse --bucket)
+E  the notebook circuit (C) plus the copy path                       (the main bet)
+C  the notebook circuit, no copy path                                 (what the copy path adds)
+A  today's circuit, no memory part                                    (baseline)
+H  the GRU plus the same copy path (about 2.5% more numbers)          (ceiling for E)
+G  the GRU                                                             (ceiling for C and A)
+Training as pass_marks_remember.txt (whole records from rest, the first 128 characters, half with 1 to 50 silent
+characters before "A:", 10 passes, Adam, lr 0.02 circuits / 0.002 GRUs, cosine, clip 1.0, 2 or 4 steps a
+character, 128 records an update), except: the short-answer text, and batches cut from runs of 20 batches sorted by
+length.
+
+THE MARKS (on converse's test set: answer.py's held-out questions, short-style teacher answers; answers at
+temperature 0.5, 4 steps of 5 ms a character, as before)
+M1  own question makes the answer cheaper than the same question about another subject, in >= 75% of new pairings.
+M2  names the subject in >= 50% of new-pairing answers, and >= 3 times as often as when asked about another subject.
+C1  >= 90% of the words in its new-pairing answers are words the teacher used somewhere in the training text.
+"Communicating properly" for this night = M1, M2 and C1 all pass. Reported: the same at 1, 2 and 5 s of silence;
+new subjects (never practised: naming them needs copying); held-out bits; typing through the frequency line; a
+fixed conversation of 28 lines (20 practised, 8 held out), two answers each, read by me and quoted as they are.
+
+WHAT HAPPENS NEXT (fixed now)
+- Any version meeting all three at seed 1: seeds 2 and 3 for it and its ceiling (or comparison), as time allows.
+- E fails M2 but H passes: the copy path works in principle; the circuit's version needs work (one written round).
+- H fails M2 too: copying is not the missing piece; write down why before trying anything else.
+- If time is left: the best version trained longer (more passes), reported as an extra run, not instead of these.
+
+NOTE ADDED 5:50 pm, still before any result of these networks
+- First start (4:53 pm) stopped at 5:39 pm: nine jobs on the 8 GB card (these five beside the memory pilot's four)
+  filled its memory, and everything slowed to a crawl (A here at 80 s an update; the GRUs not one logged update in
+  45 minutes, against 0.16 s an update alone). Nothing from that start is used: its two saved networks are deleted.
+- While waiting I found 6 small-talk lines of converse.py's own list in the training text that should not have
+  been there: 2 were held-out test questions ("What color is a banana?", "Do you like ice cream?", new pairings), and 4
+  named a held-out new subject. Their 60 records are taken out of the training part of the text (converse.py purge;
+  the source list is fixed and its self-test now checks the text itself). Test set unchanged: 265 new pairings,
+  228 new subjects, 8 new small-talk lines.
+- From now on at most 5 jobs share the card at a time. The GRUs (H, then G) run first, beside the pilot.
+
+NOTE ADDED 6:25 pm, still before any result of these networks
+- The stopped jobs could not finish closing; the card's driver logged errors and since then every NEW process that
+  asks the card anything waits forever (even a --device cpu run: PyTorch's gradient engine asks every device type it
+  was built with on the first backward pass). The pilot's A, B and D keep training on the card they already hold; the
+  pilot's C froze at about update 490 (it saved at about that point).
+- So H and G train on the processor, with PyTorch's CPU-only build (2.14.1+cpu, same version, in its own environment
+  ~\.venvs\hybrid-circuit-cpu), 3 threads each, about 10 s an update: about 4 to 5 hours each. Same
+  settings and marks; only the device differs.
+- The circuits (E, C, A) cannot train on the processor (E: over 90 s an update, 2 days). They wait for the card.
+
+NOTE ADDED 7:40 pm, before any result of E, C or A
+- 7:37 pm: the driver reset the stuck channels (10 events "Error occurred on GPUID: 100" in 12 s, none since). That
+  freed it: the stuck jobs closed, the pilot's C carried on (update 500 at 7:38 pm), and the pilot's D, which had just
+  finished training, lost its test to the reset ("illegal memory access"); D's network was already saved, so its
+  test and typing run again on the processor.
+- E and A started on the card at 7:39 pm (with the pilot's A and B tests and the pilot's C: 5 jobs, about 6 of 8 GB).
+  C starts when the pilot's C has finished (its memory is needed).
+
+PREDICTIONS (seed 1)
+- G: M1 85%, M2 10%, C1 85%.  H: M1 90%, M2 55% (25 to 85), C1 90%; chance of all three: 40%.
+- A: M1 60%, M2 3%, C1 70%.   C: M1 65%, M2 5%, C1 72%.
+- E: M1 80%, M2 35% (10 to 70), C1 80%; chance of all three: 20%.
+- New subjects named: H about 40%, E about 25%, others under 5% (no way to say a word never practised without
+  copying).
+- The copy versions also name the subject after 1 to 5 s of silence nearly as often as without (notes do not fade).
+
+NOTE ADDED 9:50 pm, after G's and H's results as the test was first written; before E, C and A have any result
+1. Two faults in my own test code, not in the networks:
+   a) The batched tests (M1, M2, C1, the typing run) line short questions up with long ones by putting extra line
+      breaks in front of them (answer.left_pad, carried over from the answer pilot). Training never had more than
+      one line break before a question, so most rows were answered from a state never practised. Found by asking
+      the same questions one at a time: H names the subject in 84% of new pairings and 73% of new subjects one at a
+      time, against 18% and 17% batched; G 45% and 0%, against 13% and 0%; the answers open with "A" again (110 of
+      265, the teacher 111) instead of "The", "I", "You".
+   b) The unbroken conversation (PART 2) began with no line break at all; both GRUs then printed only "?" (the
+      symbol for characters outside the alphabet) on every turn.
+2. Fixes: each row now waits at rest (state held, nothing heard) until its own single line break, so a batch is
+   answered exactly as each question alone (new self-test check, all seven versions, differences under 1e-6); the
+   conversation starts with one line break. Training is untouched; no network is retrained.
+3. What counts: the first G and H results (as written, faulty test) stay on record and are reported beside the
+   corrected ones; the marks are judged on the corrected test, for every version, because the pass marks say
+   answers "from rest, as trained" and the faulty test did not do that. E, C and A were trained by processes that
+   began before the fix, so their own end-of-run tests use the faulty test too; they are tested again from their
+   saved networks.
+4. Predictions for the corrected test, written before any corrected result of E, C and A (G and H already seen one
+   at a time above, so no prediction is given for them):
+   - E: M2 40% (15 to 75), new subjects named 30%; C1 85%.
+   - C: M2 12%, A: M2 10% (the plain circuits can only name subjects they practised in other questions).
+   - New subjects named by C and A: under 3%.
+
+RESULT, written 11 Dec, 3:55 am (corrected test for every version; first results kept in
+results/remember/first_test_left_padded/). Circuit C is still training (it lost its place in the 12:38 am restart;
+its line is added when it finishes).
+              M1 (pred)       M2 named / control (pred)   C1 (pred)     new subjects named (pred)   typed: keys/s, named
+  A           51.3% (60)      0.0% / 0.4% (10)            94.0% (70)    0.0% (<3)                   8.14, 0%
+  E           99.3% (80)      75.1% / 0.0% (40)           94.0% (85)    64.0% (30)                  8.21, 92%
+  G  seed 1   98.5% (85)      51.3% / 0.0%                93.2% (85)    0.0%                        -
+     seed 2   98.1%           58.1% / 0.0%                92.6%         0.0%                        8.12, 75%
+     seed 3   98.9%           42.6% / 0.4%                93.2%         0.4%                        8.11, 67%
+  H  seed 1   99.3% (90)      86.0% / 0.0%                93.8% (90)    65.8% (40)                  -, 96%
+     seed 2   98.9%           92.1% / 0.0%                94.3%         75.0%                       8.06, 100%
+     seed 3   99.3%           90.2% / 0.0%                94.6%         67.5%                       8.09, 100%
+- "Communicating properly" for this night (M1, M2, C1 all pass, seed 1): E, G and H pass; A fails M1 and M2.
+- Rule "any version meeting all three: seeds 2 and 3 for it and its ceiling": H and G got seeds 2 and 3 (processor,
+  overnight). H passes all three at every seed; G passes at seeds 1 and 2 and misses M2 at seed 3 (42.6%), so G sits
+  on the line. E's seeds 2 and 3 did not run: the card was taken by the restart, the turns runs and C (next step).
+- Predictions: I underrated every version with a copy path (E M2 75% against 40%; new subjects 64% against 30%; H
+  86% against 55%) and overrated the plain circuit's real words (94% against 70%: it says real words, about the
+  wrong thing).
+- Beyond the marks: the copy versions carry a subject into a follow-up with no practice (H 33/55/45% at seeds 1-3,
+  E 44%), but every version loses it in a 12-turn unbroken conversation (named 0-3% against 42-85% from rest). That
+  is pass_marks_turns.txt's work.
+
+RESULT, circuit C (seed 1; resumed after the 12:38 am restart from update 1120), written 11 Dec, 4:40 am
+              M1 (pred)       M2 named / control (pred)   C1 (pred)     new subjects named (pred)   typed: keys/s, named
+  C           79.3% (65)      0.4% / 0.0% (12)            92.8% (72)    0.0% (<3)                   8.14, 0%
+- Held-out 1.401 bits/char (E 1.257, A 1.311). Passes M1 and C1, fails M2: as the other plain circuit (A), it says
+  real words about the wrong thing. It often has the subject's first letters and not the rest ("How big is a bat?"
+  -> "A baticor is a sugar...", "Can a bear swim?" -> "Yes, a ballod can swim."): the notebook holds the question
+  (pass_marks_remember.txt) but the circuit cannot read it back out letter by letter; the copy path (E) can.
+- Follow-ups 0.9% (control 0.0%); 12-turn session 0.0% named against 2.1% from rest, loops 29.7%.

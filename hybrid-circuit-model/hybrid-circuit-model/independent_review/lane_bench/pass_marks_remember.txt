@@ -1,0 +1,97 @@
+PASS MARKS AND PREDICTIONS: can the circuit learn to use a memory? (stage 1 of proposal_answer_fix.txt)
+Written 10 December 2026, 2:57 pm, before any code for it. Script to be written: remember.py (lane_bench).
+Approved by the owner: "Yes, proceed with your whole plan and let's see if we can get this model working."
+
+THE TASK
+The answering task of pass_marks_answer.txt, unchanged: the teacher's question-and-answer text (DATA/answer/qa.txt),
+the same split (training text = first 95%), the same test set (test.json: new pairings, new subjects, new small
+talk), the same stepping for the tests (4 steps of 5 ms a character, talk.py), the same answer temperature (0.5).
+
+THE FIVE VERSIONS (all 1,024 nodes where a circuit; nothing in lang/, model/ or tests/ changes)
+A  today's circuit: lang/circuit_lm.py's CircuitLM as built for the answering test, no memory part.
+B  High-Z working memory: 64 of the 896 inner nodes are memory capacitors. Their own links (the only way charge
+   reaches them) are gated only by the 64 input nodes, a 64-node write bus (64 other inner nodes) and the memory
+   nodes themselves; every other node reads them through its gates, which draws no current. As in Exp 11: their
+   links start 1.8 lower (logit), their leak and pull-up start at logit -12. Their capacitance is set so that,
+   untrained and at rest, each one's time constant is spread evenly (log scale) over 1 to 9 s; it may learn to
+   change (bounded 0.002 to 10).
+C  Notebook: after every character heard (not in silence) the circuit writes a note: the voltages of 32 key nodes
+   and 32 value nodes, stored as 8-bit numbers (rounded; learning passes through the rounding). At every character
+   32 query nodes are compared with every stored key (centred dot product times a learned sharpness, with one empty
+   note that recalls nothing); the notes' values are blended by that match and pushed as current into 32 recall
+   lanes (nodes built like input nodes). Up to the last 256 notes are kept. Key, value and query nodes are ordinary
+   inner nodes.
+D  Held letters, the control: 64 recall-like lanes, one per symbol; from the moment a symbol is read in the question
+   line ("Q: ..." up to its line break) its lane is lit and stays lit until the next question. This keeps which
+   letters the question had, not their order: a memory that cannot fade, though not a full copy.
+G  The GRU of lang/baselines.py, the same size rule (as many trainable numbers as the 1,024-node circuit).
+
+THE TRAINING (the same for all five)
+- Every question-and-answer record in the training text, each from rest after a line break: "\n" + the record, cut
+  to its first 128 characters (the answer's subject word ends inside them in 99.9% of records).
+- On half the records (chosen afresh each time), a silence of 1 to 50 characters (20 ms each, so up to 1 s) after
+  the question's line break, before "A:". Silence: no input current at all (GRU: an all-zero input). No loss on the
+  silence itself.
+- The learning signal runs back through the whole record (no cut inside it).
+- 10 passes; Adam; circuits at lr 0.02 (lang/train.py's default, used for the answering circuit), the GRU at 0.002 (the
+  better of its two rates at seed 1 last time); lang/train.py's cosine schedule and clipping at 1.0; circuits
+  trained at 2 or 4 steps a character, chosen at random per update.
+- Records per update: 128, unless a timing check (no learning results looked at) shows the card's memory or time
+  needs 64. Fixed and written here before the runs start.
+  Timing check (3:12 pm, remember.py timing, worst-case 228-character batches): 128 fits (card memory at most
+  0.46 GB for A, B, D, 2.1 GB for C, 1.2 GB for G). Real batches are about 178 characters long, so about 2.1 h
+  (A, B, D) and 2.9 h (C) alone for 10 passes (1,480 updates); the GRU 2 min. Fixed: 128 records, all five
+  started at once. Self-test: all checks pass (remember.py selftest, 3:10 pm). Untrained, B's memory nodes have
+  a resting time constant of 3.2 s (median) and 1.6 s with a character present: writing starts slow, as in Exp 11.
+  Also seen in the self-test: 41% of training records are longer than 128 characters, so their answers' ends are
+  not trained.
+
+THE MARKS (seed 1 decides the next step; seeds 2 and 3 confirm)
+M1 (A3, registered in pass_marks_answer.txt): on new pairings, the answer costs fewer bits after its own question
+   than after the same question about another subject, in at least 75% of them.
+M2 (A4, registered): it names the subject in at least 50% of new-pairing answers and at least 3 times as often as
+   when asked about another subject.
+Reported, not marks: M1 and M2 with 1, 2 and 5 s of silence before "A:" (practice went to 1 s); new subjects; the
+bits saved on the answer's subject word; held-out bits per character (whole records from rest); answers typed
+through the frequency line (talk.py's loop and seed-1 typist, layout skip_top); small talk.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. D and G both fail M1: the training cannot teach copying, whatever the memory. Fix the training first.
+2. G passes M1, D fails it: the circuit cannot use even a signal held in front of it. Work on that before memory.
+3. C passes M1, B fails it: the notebook is the way; stage 2 builds the tiers on it.
+4. B passes M1: capacitors are enough for working memory; keep both, B for seconds, the notebook beyond.
+5. Neither B nor C passes, D does: the memory parts need rework; one revision round, written down before it runs.
+6. Any of B or C passes M1 at seed 1: seeds 2 and 3 for all five. Stage 2 starts only if a memory version passes M1
+   at all three seeds.
+
+PREDICTIONS (seed 1; last time, with chunked training: circuit 46 to 54% on M1, GRU 60 to 84%, both 0 to 4% on M2)
+- A: M1 55% (45 to 70). M2 about 2%. Chance of passing M1: 10%.
+- B: M1 60% (45 to 80). M2 about 5%. Chance of passing M1: 25%.
+- C: M1 80% (60 to 95). M2 15% (2 to 50). Chance of passing M1: 55%; M2: 20%.
+- D: M1 85% (70 to 97). M2 10%. Chance of passing M1: 70%.
+- G: M1 80% (65 to 95). M2 10%. Chance of passing M1: 60%.
+- Silence: C within 10 points of its no-silence M1 at every silence (notes are not written or worn in silence);
+  B and A fall toward 50% by 5 s; G within 5 points at 1 s, within 15 at 5 s.
+- Held-out bits per character: all within 0.15 of each other; D and C lowest.
+- Naming the subject in half the answers (M2) is the hardest mark for every version; I expect none to pass it.
+
+RESULT (seed 1), written 10 Dec, 10:58 pm, from the corrected test (see the note in pass_marks_converse.txt, 9:50 pm:
+the first tests lined questions up with extra line breaks never practised; every row now starts from rest after one
+line break, and a batch is answered exactly as each question alone). First results kept in
+results/remember/first_test_left_padded/. Digest: results/remember/digest.txt.
+
+              M1 (pred)        M1 first test   M2 named / control   subject word saves   held-out bits/char
+  A           50.75% (55)      41.04%          1.12% / 0.37%        0.04 bits            1.361
+  B           53.36% (60)      50.00%          1.12% / 0.00%        0.04 bits            1.345
+  C           63.06% (80)      55.22%          0.75% / 0.37%        0.51 bits            1.354
+  D           72.01% (85)      70.52%          2.61% / 0.75%        1.49 bits            1.327
+  G (GRU)     98.88% (80)      83.96%          44.78% / 0.37%       13.15 bits           0.993
+- M1: only G passes. M2: none passes (G nearest: 44.8%, and 47% after 1 s of silence).
+- The fault mattered for the GRU (M1 84 -> 99%, naming 1.5 -> 45%) and hardly for the circuits (within 8 points):
+  the circuits' failure is theirs, not the test's.
+- Silence: G holds through 5 s (99%); B does not use its memory nodes for the question (51% at every length).
+- Held-out bits: the circuits within 0.04 of each other; the GRU 0.35 lower (predicted all within 0.15: wrong).
+- Rule 2 applies: G passes M1, D fails it. The circuit cannot use even the question's letters held in front of it
+  (D's lanes light every letter of the question through the answer, and it saves 1.5 bits on the subject word
+  where the GRU saves 13). The trouble is reading, not holding: work on how the circuit uses what it is given
+  before any memory work (no stage 2; no seeds 2-3 under rule 6, since neither B nor C passes).

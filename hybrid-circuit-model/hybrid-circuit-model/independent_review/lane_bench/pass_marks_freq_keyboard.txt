@@ -1,0 +1,96 @@
+PASS MARKS FOR A QUICK PROBE: A FREQUENCY KEYBOARD, WITH AND WITHOUT AN ECHO OF WHAT WAS TYPED
+Written Wednesday 9 December 2026, 7:25 pm, before the test script (freq_keyboard.py) exists and before any run.
+Written by Claude (an AI assistant made by Anthropic) at the owner's request, on a second computer (a laptop,
+8 cores, no graphics card used). This is a QUICK PROBE, not a plan step: two seeds and a short practice budget.
+It can show whether the idea is worth a proper three-seed test. It cannot settle it.
+
+WHY
+The owner's idea (9 December): the circuit always owns one output line. It keeps the line at a low voltage that
+registers as nothing, then raises it into a frequency band, and a fixed keyboard outside the circuit types the
+key that band stands for. The owner also asked whether what it types should be fed back in through its input.
+Two questions: does a one-line frequency keyboard work at all at toy size, and does an echo of each key help?
+
+THE KEYBOARD (a fixed function outside the network; nothing in it is trained)
+- It reads ONE output voltage, between 0 and 1, at the end of every 20 ms beat.
+- Quiet: below 0.25 V nothing happens.
+- From 0.25 V to 1.0 V the voltage sets the rate of an oscillator on a log scale from 25 Hz to 100 Hz
+  (rate = 25 Hz x 4 ^ ((v - 0.25) / 0.75)). The oscillator is part of the keyboard here. It stands in for the
+  project's wave part (W1), whose rate line does the same job from 4 to 20 Hz. The network sets a level and does
+  not have to learn to oscillate.
+- 4 keys = 4 equal bands of that range (25-35, 35-50, 50-71, 71-100 Hz).
+- A key registers when the line has stayed in one band for at least 3 beats in a row AND the oscillator has
+  completed at least 4 cycles during that stay. One press per stay: to press again the line must first leave the
+  band (go quiet, or move to another band).
+- Held at the middle of its band, a key therefore registers after 7, 5, 4 and 3 beats (lowest to highest band).
+
+THE TASK
+Copy-typing on the bench's own word rules: 4 symbols, words of 1 to 3 symbols, one input lane per symbol, one
+symbol per 20 ms beat, one word in five (of 2 symbols or more) never practised. After the word, the "your turn"
+lane goes high and stays high for 40 beats (0.8 s). 43 beats in all.
+What practice asks for (practice only; scoring does not use it): stay quiet (at or below 0.15 V) while
+listening. From the cue, hold the middle of the next symbol's band until the keyboard registers a key, then go
+quiet for 3 beats, then the next symbol. Quiet after the last one. The keyboard decides when each key has landed.
+
+THE TWO CONDITIONS (same network, same size, same starting weights)
+ echo     On the beat after the keyboard registers a key, that key's own input lane gets a one-beat pulse.
+          It carries what the keyboard heard, not what the network meant, and it comes back at any time,
+          including for a key pressed by mistake while listening.
+ no echo  Nothing comes back.
+
+THE NETWORKS
+The bench's circuit (lane_bench.CircuitNet, unchanged; 5 lanes in, 1 out), trained with the champion's recipe and
+the one fixed start (recipe.py, --rest-every 0), a mix of 2 and 4 steps per beat, scored at 4.
+The standard network (lane_bench.GRUNet) of the same number of inner units on the same signals, as the ceiling.
+Seeds 1 and 2. Inner points, words per update and the number of updates: set by a timing run that prints no
+scores, and written at the bottom of this file, with the clock time, before any scored run starts.
+
+HOW IT IS SCORED (by the keyboard alone)
+512 never-practised 3-symbol words. A word is RIGHT when the keys the keyboard registered over the whole trial
+are exactly the word: a key pressed while listening, a wrong key, a missing key or an extra key all make it wrong.
+
+THE MARKS (each seed judged by itself)
+ M1  The keyboard works: at least 90% of words right, in the echo condition.
+ M2  It stays quiet: a key registered before the cue on no more than 2% of trials, in the echo condition.
+A network PASSES a mark if it meets it on both seeds, PARTLY on one, FAILS on none.
+Speed has no separate mark, because the 0.8 s window forces it: any right 3-symbol word was typed at 3.75 keys
+a second or faster, which is above ordinary human typing (about 3 a second). The measured speed is reported.
+
+THE ECHO QUESTION (fixed now; no mark)
+"The echo helps" = words right is at least 5 points higher with the echo than without, on both seeds.
+"The echo hurts" = at least 5 points lower, on both seeds. Anything else = "no clear difference at this size".
+This is asked of the circuit and of the standard network separately.
+
+VALIDITY (fixed now)
+The standard network must pass M1 in at least one condition on both seeds. If it does not, the task as built
+is not shown to be learnable in this much practice, and nothing is read into the circuit's scores.
+
+REPORTED WITH NO MARK
+Symbols right; trials with a key before the cue; trials with too many and too few keys; keys a second on right
+words; the same test on practised 3-symbol words; the circuit's score at 8 steps per beat; the practice curve.
+
+NO SECOND ROUND
+This probe is run once. If it looks worth pursuing, the next thing is a proper test with three seeds, the full
+practice budget and marks of its own, on one computer.
+
+MY PREDICTIONS (written now, before the script exists)
+The thing I am least sure of is the short budget. The bench's circuit needed 2,000 to 2,500 updates to reach 90%
+on ordinary copy-typing, and this probe will have fewer.
+ 1. The standard network passes M1 with the echo on both seeds: 80%. Without the echo on both seeds: 65%.
+ 2. The circuit passes M1 (both seeds, echo): 15%.
+ 3. The circuit with the echo scores between 10% and 70% of words right on each seed: 60%.
+ 4. The circuit passes M2 (stays quiet while listening) on both seeds: 70%.
+ 5. The echo helps the circuit (5 points or more, both seeds): 45%. It hurts: 10%. No clear difference: 45%.
+    My reason for expecting help: with the echo it can see when a key landed and how many it has typed.
+    Without it, it has to keep its own count.
+ 6. The echo makes no clear difference to the standard network: 70%.
+ 7. Where the circuit goes wrong, the commonest fault is too few keys (it runs out of time or stalls), ahead of
+    wrong keys: 55%.
+
+THE BUDGET (written Wednesday 9 December 2026, 7:29 pm, after the script's selftest passed and after a timing run
+that printed seconds only; no scored run has started)
+Timing on this laptop, 2 threads, one practice update: 256 inner points and 128 words, 0.67 s (2 steps per beat)
+and 1.31 s (4 steps); 128 inner points and 64 words, 0.22 s and 0.38 s. The standard network: 0.11 s and 0.05 s.
+Chosen, to keep the whole probe to about ten minutes: 128 inner points, 64 words per update, 1,500 updates,
+seeds 1 and 2, every run on 2 threads, circuit and standard network alike. 8 runs.
+This is HALF the bench's usual size (256 inner points, 128 words) at the bench's usual 1,500 updates, so the
+scores are not to be set beside the bench's own tables.

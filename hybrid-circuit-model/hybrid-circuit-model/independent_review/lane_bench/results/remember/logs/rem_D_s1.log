@@ -1,0 +1,89 @@
+15:12:53 all D seed 1
+D s1: 2,102,275 trainable; 19,000 training records, 1,026 held out; 148 updates a pass, 1480 planned; lr 0.02
+~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py:431: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  recent.append(float(bits))
+15:21:55 update    25/1480  pass  0.17  train 4.978 bits/char  16.16 s/update     6.7 min
+15:25:45 update    50/1480  pass  0.34  train 4.237 bits/char  12.69 s/update    10.6 min
+15:29:44 update    75/1480  pass  0.51  train 3.700 bits/char  11.64 s/update    14.6 min
+15:34:04 update   100/1480  pass  0.68  train 3.253 bits/char  11.34 s/update    18.9 min
+15:38:13 update   125/1480  pass  0.84  train 3.001 bits/char  11.06 s/update    23.0 min
+15:42:28 update   150/1480  pass  1.01  train 2.830 bits/char  10.92 s/update    27.3 min
+15:46:37 update   175/1480  pass  1.18  train 2.696 bits/char  10.78 s/update    31.4 min
+15:50:31 update   200/1480  pass  1.35  train 2.548 bits/char  10.60 s/update    35.3 min
+15:54:30 update   225/1480  pass  1.52  train 2.427 bits/char  10.48 s/update    39.3 min
+15:58:23 update   250/1480  pass  1.69  train 2.313 bits/char  10.37 s/update    43.2 min
+16:02:23 update   275/1480  pass  1.86  train 2.202 bits/char  10.30 s/update    47.2 min
+16:06:37 update   300/1480  pass  2.03  train 2.121 bits/char  10.29 s/update    51.4 min
+16:10:48 update   325/1480  pass  2.20  train 2.035 bits/char  10.27 s/update    55.6 min
+16:15:07 update   350/1480  pass  2.36  train 1.952 bits/char  10.28 s/update    59.9 min
+16:19:05 update   375/1480  pass  2.53  train 1.904 bits/char  10.23 s/update    63.9 min
+16:22:30 update   400/1480  pass  2.70  train 1.846 bits/char  10.10 s/update    67.3 min
+16:25:57 update   425/1480  pass  2.87  train 1.796 bits/char  9.99 s/update    70.8 min
+16:30:51 update   450/1480  pass  3.04  train 1.741 bits/char  10.09 s/update    75.7 min
+16:37:17 update   475/1480  pass  3.21  train 1.697 bits/char  10.37 s/update    82.1 min
+16:43:29 update   500/1480  pass  3.38  train 1.664 bits/char  10.60 s/update    88.3 min
+16:48:23 update   525/1480  pass  3.55  train 1.643 bits/char  10.65 s/update    93.2 min
+16:52:32 update   550/1480  pass  3.72  train 1.622 bits/char  10.62 s/update    97.4 min
+17:00:10 update   575/1480  pass  3.89  train 1.580 bits/char  10.96 s/update   105.0 min
+17:37:07 update   600/1480  pass  4.05  train 1.557 bits/char  14.19 s/update   141.9 min
+17:43:00 update   625/1480  pass  4.22  train 1.524 bits/char  14.19 s/update   147.8 min
+17:46:10 update   650/1480  pass  4.39  train 1.512 bits/char  13.94 s/update   151.0 min
+17:49:00 update   675/1480  pass  4.56  train 1.499 bits/char  13.67 s/update   153.8 min
+17:52:05 update   700/1480  pass  4.73  train 1.474 bits/char  13.45 s/update   156.9 min
+17:55:20 update   725/1480  pass  4.90  train 1.450 bits/char  13.25 s/update   160.2 min
+  held out: 1.4767 bits/char
+17:58:36 update   750/1480  pass  5.07  train 1.438 bits/char  13.06 s/update   163.3 min
+18:01:49 update   775/1480  pass  5.24  train 1.425 bits/char  12.89 s/update   166.5 min
+18:05:13 update   800/1480  pass  5.41  train 1.406 bits/char  12.74 s/update   169.9 min
+18:09:02 update   825/1480  pass  5.57  train 1.390 bits/char  12.63 s/update   173.7 min
+18:12:26 update   850/1480  pass  5.74  train 1.395 bits/char  12.50 s/update   177.1 min
+18:16:01 update   875/1480  pass  5.91  train 1.382 bits/char  12.39 s/update   180.7 min
+18:19:36 update   900/1480  pass  6.08  train 1.363 bits/char  12.29 s/update   184.3 min
+18:22:49 update   925/1480  pass  6.25  train 1.364 bits/char  12.16 s/update   187.5 min
+18:26:29 update   950/1480  pass  6.42  train 1.354 bits/char  12.07 s/update   191.2 min
+18:29:51 update   975/1480  pass  6.59  train 1.345 bits/char  11.97 s/update   194.5 min
+18:33:25 update  1000/1480  pass  6.76  train 1.337 bits/char  11.89 s/update   198.1 min
+18:36:41 update  1025/1480  pass  6.93  train 1.333 bits/char  11.79 s/update   201.4 min
+18:39:58 update  1050/1480  pass  7.09  train 1.326 bits/char  11.69 s/update   204.7 min
+18:43:20 update  1075/1480  pass  7.26  train 1.316 bits/char  11.61 s/update   208.0 min
+18:47:00 update  1100/1480  pass  7.43  train 1.312 bits/char  11.55 s/update   211.7 min
+18:50:15 update  1125/1480  pass  7.60  train 1.311 bits/char  11.46 s/update   214.9 min
+18:53:37 update  1150/1480  pass  7.77  train 1.309 bits/char  11.39 s/update   218.3 min
+18:57:18 update  1175/1480  pass  7.94  train 1.296 bits/char  11.34 s/update   222.0 min
+19:00:29 update  1200/1480  pass  8.11  train 1.312 bits/char  11.26 s/update   225.2 min
+19:03:53 update  1225/1480  pass  8.28  train 1.296 bits/char  11.19 s/update   228.6 min
+19:07:11 update  1250/1480  pass  8.45  train 1.288 bits/char  11.13 s/update   231.9 min
+19:10:40 update  1275/1480  pass  8.61  train 1.297 bits/char  11.07 s/update   235.3 min
+19:14:13 update  1300/1480  pass  8.78  train 1.289 bits/char  11.03 s/update   238.9 min
+19:17:33 update  1325/1480  pass  8.95  train 1.291 bits/char  10.97 s/update   242.2 min
+19:20:50 update  1350/1480  pass  9.12  train 1.283 bits/char  10.91 s/update   245.5 min
+19:24:35 update  1375/1480  pass  9.29  train 1.290 bits/char  10.88 s/update   249.3 min
+19:27:45 update  1400/1480  pass  9.46  train 1.272 bits/char  10.82 s/update   252.4 min
+19:30:46 update  1425/1480  pass  9.63  train 1.286 bits/char  10.76 s/update   255.4 min
+19:33:43 update  1450/1480  pass  9.80  train 1.275 bits/char  10.69 s/update   258.4 min
+19:36:26 update  1475/1480  pass  9.97  train 1.274 bits/char  10.62 s/update   261.1 min
+19:37:02 update  1480/1480  pass 10.00  train 1.243 bits/char  10.61 s/update   261.7 min
+  held out: 1.3265 bits/char
+trained
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 906, in <module>
+    L = int(mn.sum(1).min())
+             ^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 898, in main
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 559, in run_test
+    bits.backward()
+      ~~~~~~~~~~~^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 519, in generate
+    WORK.mkdir(parents=True, exist_ok=True)
+           ^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuStreamSynchronize
+
+

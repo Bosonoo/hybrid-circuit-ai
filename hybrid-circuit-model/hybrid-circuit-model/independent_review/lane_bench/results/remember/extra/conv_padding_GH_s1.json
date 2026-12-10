@@ -1,0 +1,550 @@
+{
+ "H": {
+  "new pairing, batched": {
+   "names_subject_pct": 18.11,
+   "real_words_pct": 93.46,
+   "first_words": [
+    [
+     "The",
+     89
+    ],
+    [
+     "I",
+     60
+    ],
+    [
+     "You",
+     57
+    ],
+    [
+     "It's",
+     28
+    ],
+    [
+     "They",
+     7
+    ]
+   ],
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "You can put on a starinip part of space and they can help us keep them food for a good for your toy."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "I can help you like a big mat head your food."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Sures are sweet and can be very sift and have a big box that can have bowe and friendly and fly."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "You can play water to make sure your cream and curely."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "They are green leavy hard, shill and can be eaten for turnits."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "The beagh is important because it is a special body of water that can strong and hive food."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "The camel is a really house where you can stard them or with the side of the sky from the sky for a store or store or the aurbers."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "A cat is a pees of cate in mony and has lots of the water."
+    },
+    {
+     "q": "What color is a cheetah?",
+     "said": "The cheetah is a big but that is sceep."
+    },
+    {
+     "q": "How many legs does a chicken have?",
+     "said": "You can play with sweet and tasty sums."
+    }
+   ]
+  },
+  "new pairing, one at a time": {
+   "names_subject_pct": 84.15,
+   "real_words_pct": 94.87,
+   "first_words": [
+    [
+     "A",
+     110
+    ],
+    [
+     "Yes,",
+     34
+    ],
+    [
+     "The",
+     22
+    ],
+    [
+     "You",
+     16
+    ],
+    [
+     "It's",
+     6
+    ]
+   ],
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "Yes, an ant is a good pet."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A bat is about the size of a large ball."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Yes, a bear can swim."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beaver has four legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A bee makes a loud, surffol or mirr."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "A butterfly is a black bird."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "A camel makes a chirping sound."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "A cat lives in a field."
+    },
+    {
+     "q": "What color is a cheetah?",
+     "said": "A cheetah is brown."
+    },
+    {
+     "q": "How many legs does a chicken have?",
+     "said": "A chicken has four legs."
+    }
+   ]
+  },
+  "new subject, batched": {
+   "names_subject_pct": 17.11,
+   "real_words_pct": 92.72,
+   "first_words": [
+    [
+     "The",
+     73
+    ],
+    [
+     "I",
+     52
+    ],
+    [
+     "You",
+     41
+    ],
+    [
+     "It's",
+     24
+    ],
+    [
+     "A",
+     14
+    ]
+   ],
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A bird eats great and has a lot of store."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "The sand is a person who helps us see the fur and stick or the sun."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "I can help you fird and seed in the sky."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "You can put it on our of in a special boat that can be used in special care."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "The birde can be a green clear that is made of a special bable for many delicious and is colled work in the wild in the sky."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "I can help you with your body and simple sinving it in your body."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "I can help you with something you want to stay healthy."
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "The bird can ge wear by stories, and they need to create things and comfortable for their bed."
+    },
+    {
+     "q": "How many legs does a bird have?",
+     "said": "You can play with with my favorite toys, food, and you can play with birds. You can find your favorite toys, birds, and take care of a care of animals and the selars."
+    },
+    {
+     "q": "What does a hippo eat?",
+     "said": "I can help you with toys, like food, like a has and and eat a tasty smooth."
+    }
+   ]
+  },
+  "new subject, one at a time": {
+   "names_subject_pct": 72.81,
+   "real_words_pct": 93.04,
+   "first_words": [
+    [
+     "A",
+     111
+    ],
+    [
+     "Yes,",
+     30
+    ],
+    [
+     "You",
+     17
+    ],
+    [
+     "The",
+     13
+    ],
+    [
+     "An",
+     6
+    ]
+   ],
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A bird eats grass, insects, and small animals."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "A bird lives in a long head where they help them are healthy farms."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "A bird makes a loud, surffol or mird."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "Yes, a bird can swim."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "A bird is a big, big bory what it's soft and red."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "A birdo is about the size of a small dege."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "Birds are things that live in the world or other small animals. They are made of metal and sheep. They are small, but it can help you with your field in the sky."
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "A bird is a good pet."
+    },
+    {
+     "q": "How many legs does a bird have?",
+     "said": "A bird has 4 legs."
+    },
+    {
+     "q": "What does a hippo eat?",
+     "said": "A hippone eats grass and hay and are and small animals like computers."
+    }
+   ]
+  }
+ },
+ "G": {
+  "new pairing, batched": {
+   "names_subject_pct": 12.83,
+   "real_words_pct": 92.36,
+   "first_words": [
+    [
+     "The",
+     96
+    ],
+    [
+     "A",
+     64
+    ],
+    [
+     "You",
+     38
+    ],
+    [
+     "It's",
+     14
+    ],
+    [
+     "Yes,",
+     14
+    ]
+   ],
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "The tose the space souncaule that swom oft nater and have fun to care for a big out in fiber."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "You can be a big, flat big butter to help you with your fabor."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Basters are hat the sun and the sing outs the sungy to shine they are how to your hands and flyer."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beat has four legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A beet makes a loud that works or really sound."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "A bustle is a brown or gray colored whene they conthing the sounds of the sound of the sun."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "A camel has find a hair or really different color."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "A clam is a tool that you can way homes or way and sometimes in or a place to aloon and orange."
+    },
+    {
+     "q": "What color is a cheetah?",
+     "said": "The church is red."
+    },
+    {
+     "q": "How many legs does a chicken have?",
+     "said": "A chicken has 10 legs."
+    }
+   ]
+  },
+  "new pairing, one at a time": {
+   "names_subject_pct": 44.91,
+   "real_words_pct": 93.45,
+   "first_words": [
+    [
+     "A",
+     113
+    ],
+    [
+     "Yes,",
+     32
+    ],
+    [
+     "The",
+     26
+    ],
+    [
+     "You",
+     12
+    ],
+    [
+     "People",
+     8
+    ]
+   ],
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "Yes, an astara can be a good pet."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A bat is about the size of a small bark."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Yes, a beaver can swim."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beaver has four legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A bee makes a sound like a \"moo-hooked \"oo araune."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "A butterfly is a big book what to brown or the rich."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "A camem makes a sound that lives in the sunel with a hard sound."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "A cat lives in a house called a pond."
+    },
+    {
+     "q": "What color is a cheetah?",
+     "said": "A cheetah is a brown color."
+    },
+    {
+     "q": "How many legs does a chicken have?",
+     "said": "A chicken has four legs."
+    }
+   ]
+  },
+  "new subject, batched": {
+   "names_subject_pct": 0.0,
+   "real_words_pct": 91.92,
+   "first_words": [
+    [
+     "The",
+     70
+    ],
+    [
+     "A",
+     57
+    ],
+    [
+     "You",
+     37
+    ],
+    [
+     "It's",
+     13
+    ],
+    [
+     "Yes,",
+     12
+    ]
+   ],
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A bison is a place where people can to eat."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "Bis can be used in a place where they drew up to sheel and the sun."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "A bright has a friendly seats and a long sound."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "You can be a color that you can with your bed, you need to help you want to colle things in the tine their the sky."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "The barke is a place where you can see many playing in the sky and the sound of the water to rain."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "It's a big, fun you for a big food in the ground."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "The bask that have a lot of water and to live and play with to soft and you wind made of a special upet it."
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "The bist's a good pet."
+    },
+    {
+     "q": "How many legs does a bird have?",
+     "said": "A bison has four legs."
+    },
+    {
+     "q": "What does a hippo eat?",
+     "said": "A hesse has four legs."
+    }
+   ]
+  },
+  "new subject, one at a time": {
+   "names_subject_pct": 0.0,
+   "real_words_pct": 92.06,
+   "first_words": [
+    [
+     "A",
+     104
+    ],
+    [
+     "Yes,",
+     32
+    ],
+    [
+     "You",
+     13
+    ],
+    [
+     "The",
+     8
+    ],
+    [
+     "An",
+     6
+    ]
+   ],
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A bison eats bearthy and safe, plants, and strong metal."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "A bifon lives in a place called a lond and a hard."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "A bison makes a loud, round, like a light like a lot of tools like a big, hold in the school."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "Yes, a bison can swim."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "A bison is a big book like a big brown for your feeting the wind the round or a red."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "A bison is about 2-3 inches long and weighs around 1.5 to 12 feet to tang and 10 feet long."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "Bisters are like little boats that help us wear on a big back and salad and fun to make the air. They can be used in the boats, and they live in the forest. It's like a big body of their bodle."
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "Yes, a bison is a great pet."
+    },
+    {
+     "q": "How many legs does a bird have?",
+     "said": "A bison has four legs."
+    },
+    {
+     "q": "What does a hippo eat?",
+     "said": "A herina eats geats that live in the with their flewing and pook and protect them from one place to place to store their paintings."
+    }
+   ]
+  }
+ }
+}

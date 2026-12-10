@@ -1,0 +1,19 @@
+﻿======================================================================================================================
+QUICK PROBE: a one-line frequency keyboard. Never-practised 3-symbol words, 512 trials, scored by the keyboard.
+MARKS: M1 at least 90% of words right (echo). M2 a key before the cue on at most 2% of trials (echo).
+======================================================================================================================
+network  condition seed updates   words  symbols  early  too few  too many  keys/s  practised  8 steps  minutes
+circuit  echo      1    1500        0.0    31.58    0.0     6.45       0.0       -      17.38      0.0      9.6
+circuit  echo      2    1500        0.0    23.18    0.0      0.0      9.57       -       16.8      0.0      9.5
+circuit  noecho    1    1500        0.0    27.93    0.0    57.81       0.0       -       1.37      0.0      9.6
+circuit  noecho    2    1500        0.0    33.92    0.0    75.59       0.0       -        0.0      0.0      9.6
+gru      echo      1    1500      100.0    100.0    0.0      0.0       0.0    7.34      100.0        -      2.1
+gru      echo      2    1500      100.0    100.0    0.0      0.0       0.0    7.34      100.0        -      1.8
+gru      noecho    1    1500       6.45    27.02    0.0     54.1     13.48     6.0       1.95        -      2.1
+gru      noecho    2    1500        0.0    34.64    0.0    77.73      7.62       -       5.08        -      1.8
+hand-written player (told what to press): 100.0% of words, 7.34 keys a second
+======================================================================================================================
+WHAT THE MARKS SAY (rules fixed in pass_marks_freq_keyboard.txt)
+   validity: the standard network passes M1 in at least one condition on both seeds
+   circuit  M1 FAILS ([0.0, 0.0])   M2 PASSES ([0.0, 0.0])   echo minus no echo, per seed: [0.0, 0.0] => no clear difference at this size
+   gru      M1 PASSES ([100.0, 100.0])   M2 PASSES ([0.0, 0.0])   echo minus no echo, per seed: [93.55, 100.0] => the echo helps

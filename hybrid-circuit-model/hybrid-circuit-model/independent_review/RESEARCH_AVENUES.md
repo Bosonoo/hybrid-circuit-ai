@@ -17,6 +17,7 @@ Scores are per cent right at toy size (256 inner points) unless stated. The numb
    Recordings of the owner drawing with a mouse or pen would be the best source. Not started. Any recordings stay private unless the owner decides otherwise.
 5. **Drawing while seeing its own canvas** (closed loop, raw pixels in, pointer out). Not started.
    The project's one vision test (exp3) failed its own marks: on a moving target it did worse than simply finding the bright spot (0.241 against 0.228). So the seeing part is open.
+   Proposal (11 Dec): see the screen as a stream of brighter/darker changes, as an event camera does, beside the owner's "every pixel into one state" idea, on a made-up screen first. See `lane_bench/proposal_event_vision.md`.
 6. **Drawing a named simple shape, then a recognisable doodle, stroke by stroke.** Not started.
    This is the realistic first drawing milestone. Research models trained on millions of human sketches do it (for example Sketch-RNN on the Quick, Draw! collection). Using such a collection is a download the owner would have to approve.
 7. **"Genuinely artistic."** No automatic test can judge it.

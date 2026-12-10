@@ -1,0 +1,3 @@
+rem_D_s1_test_cpu | remember.py test --arm D --seed 1 --device cpu
+rem_D_s1_speak_cpu | remember.py speak --arm D --seed 1 --device cpu
+END

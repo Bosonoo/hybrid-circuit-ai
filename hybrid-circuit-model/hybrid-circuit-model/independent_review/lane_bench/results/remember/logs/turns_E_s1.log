@@ -1,0 +1,327 @@
+03:14:33 all E seed 1
+carrying on from update 190
+E s1: 2,102,278 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 262 planned; lr 0.005
+03:19:10 update   200/262  pass  1.14  train 1.261 bits/char  15.95 s/update    53.2 min
+03:26:57 update   225/262  pass  1.29  train 1.259 bits/char  16.26 s/update    61.0 min
+03:35:06 update   250/262  pass  1.43  train 1.272 bits/char  16.59 s/update    69.1 min
+03:38:00 update   262/262  pass  1.50  train 1.193 bits/char  16.49 s/update    72.0 min
+  held out: 1.2751 bits/char
+trained
+[E s1] new pairing: {"n": 265, "own_cheaper_pct": 98.49, "bits_per_char_own": 1.209, "bits_per_char_other": 1.8909, "subject_saving_bits": 29.454, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 95.85, "names_subject_pct": 80.75, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 80.38, "real_words_pct": 94.54, "answer_chars_median": 59.0}
+[E s1] new subject: {"n": 228, "own_cheaper_pct": 99.12, "bits_per_char_own": 1.2044, "bits_per_char_other": 1.9895, "subject_saving_bits": 32.865, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 96.49, "names_subject_pct": 68.86, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 82.02, "real_words_pct": 93.94, "answer_chars_median": 54.5}
+[E s1] new pairing, 1 s of silence: {"own_cheaper_pct": 99.62, "bits_per_char_own": 1.2094, "bits_per_char_other": 1.9006, "subject_saving_bits": 29.542, "n_subject": 261, "names_subject_pct": 67.55, "names_subject_when_asked_about_another_pct": 0.0}
+[E s1] new pairing, 2 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 1.2333, "bits_per_char_other": 1.9063, "subject_saving_bits": 28.516, "n_subject": 261, "names_subject_pct": 56.23, "names_subject_when_asked_about_another_pct": 0.0}
+[E s1] new pairing, 5 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 1.3474, "bits_per_char_other": 1.9343, "subject_saving_bits": 25.088, "n_subject": 261, "names_subject_pct": 20.75, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: An an ant are are a good pet.
+  Q: How big is a bat?
+  A: A bat?
+  Q: Can a bear swim?
+  A: Yes, a bear can swim.
+  Q: How many legs does a beaver have?
+  A: A beaver is have a beaver that legs.
+  Q: What sound does a bee make?
+  A: A bee is make?
+tested
+[speak E s1] {"keys_registered": 7818, "keys_as_chosen_pct": 99.987, "keys_per_second": 8.144, "keys_per_second_lowest_row": 8.033, "stalls": 0, "rows": 32}  names the subject 91.67%
+  Q: Is an ant a good pet?
+  typed: Yes, an ant a good pets can in a good pet.
+  Q: How big is a bat?
+  typed: A bat?
+  Q: Can a bear swim?
+  typed: Yes, a bear can swim.
+spoken
+Conversation with E (seed 1, data turns), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+circuit: How many legs does it have?
+circuit: How many legs does a sean work have?
+
+you:      How are you?
+circuit: I'm ho see it on a good for you?
+circuit: What does a togersion strong and water to a get to care taste and a good people that can be a spicause the come from the we care things the size of the somether and small care the you help use to pla
+
+you:      What is your name?
+circuit: A your name when you clocks and contains.
+circuit: Yes, It's is named by me it have.
+
+you:      What does a cat eat?
+circuit: A cat eats to eat?
+circuit: A cat eats eats sit of neather in the kinds.
+
+you:      Where does a tiger live?
+circuit: A tiger lives in the sure and sure with a special downer to some from the soften.
+circuit: A tiger lives in a special and where there takes a lot of play to sleep food.
+
+you:      What sound does a cow make?   [held out]
+circuit: A cow makes a fish make?
+circuit: A cow makes a sound or a cow move.
+
+you:      Can a duck swim?
+circuit: Yes, a duck can swim.
+circuit: Yes, a duck can swim.
+
+you:      What color is a banana?   [held out]
+circuit: A banananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananananant is a four
+circuit: A banananana is a big metal because it can be a small and to play when it them.
+
+you:      Is an apple good for you?   [held out]
+circuit: Yes, an apple is a plant come from be eating.
+circuit: Yes, an apple is a bit or ore that is usually food car beautiful forest.
+
+you:      What is a hammer for?
+circuit: A hammer is a mousic!
+circuit: A hammer is a car.
+
+you:      What does a doctor do?   [held out]
+circuit: A doctor doctor is a show in a good pet?
+circuit: A doctor is a big, but it doctor sing and heavy.
+
+you:      Who works at the bakery?
+circuit: At the baker is a white or a fun.
+circuit: At the bakery is white on a big clother in the other animals that small make.
+
+you:      Why is the sun important?
+circuit: A the sun is important that can be it's and its be animals, and sation light and with a store it the kinds the sur they are stay with a good the sunt and the sun it the sun it the sun and the sun it
+circuit: Ameries is important can food called animals that can food that can find cloth can be the sun in the sun or in the sun the sun the sun in the sun the sun in the sun the sun the sun it can hot for mad
+
+you:      Tell me about elephants.
+circuit: The chees are white, and strong and it's mony milk.
+circuit: Plepite is a fish and water or a big sand and strong.
+
+you:      What color is a zebra?
+circuit: A zebrab is a safe a great that lives in my coloreds the forth safe and see havery in the people to a to atteries.
+circuit: A zebract is white of lear for your hoses, like a big in the ocean.
+
+you:      What does a farmer do?
+circuit: A farmer is a big and care.
+circuit: A farmer is a big, small and ballophing we use to carry the other that can good.
+
+you:      Where do you keep a toothbrush?
+circuit: You keep a toothbrush is a toothing and parting and work the out the ocean.
+circuit: A toothbrush, a toothbrush is a have?
+
+you:      What is cheese made from?
+circuit: A cheese is made from the ground.
+circuit: A cheese is made from the from the from the part of at the Earth.
+
+you:      Good night!
+circuit: Where do nights to can water made of?
+circuit: They has a fish the kitchen.
+
+you:      Thank you!
+circuit: I destries dogether to paper.
+circuit: Thank you make by play play with lots of find on size of or animals.
+
+you:      What does a penguin eat?   [held out]
+circuit: A penguin eats animals and strong people to strong and need from stations.
+circuit: A penguin eats a surale and it the special store things, like a rop on a place when you can grass.
+
+you:      What color is a parrot?   [held out]
+circuit: A parrot is a mout body sometimeter body.
+circuit: A parrot is a toy and eat it differen.
+
+you:      What is a guitar for?   [held out]
+circuit: A guitar is a green a green when it can sweet and aste flow in a house made of any learn by people of woods of and can plants.
+circuit: A guitar is a fire a cook for a good help use?
+
+you:      Tell me about the airport.   [held out]
+circuit: The air the air find the size of fluffe things in the one size of a big metal on the air of a good the one small animals that the size of a good the size of a lot of animal that people who legs. They
+circuit: A the air chirport of it's usually very on a picione where they they coone who people make with a green and learn or a big, like a people to play where they are very read.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A pineaple is a fruit of a big, size of a fruit of a cown a big cold.
+circuit: A pineaple is a vegetable.
+
+you:      What does a librarian do?   [held out]
+circuit: A librarian does a libract trass, and they can eats a mousica sweet like like water and people who we color the be they are grow that colorpen.
+circuit: A librarian does a lot of a lot of play with a shirt or a room.
+
+you:      I drew a picture today!   [held out]
+circuit: Yes, I dosten to help you heavy?
+circuit: I do! What color is a special taste?
+
+you:      Do you like rain?   [held out]
+circuit: Yes, I do! I like rain that can be about the size of a loud, like a big, but it's white.
+circuit: Yes, I do! I love animal in a special water to strong strong.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (practised in runs of up to 3 turns).
+
+you:      Hello!
+circuit: How many legs does a chimer taste?
+you:      What does a cat eat?
+circuit: A cat is a chimer taste that cleans and sure shider.
+you:      What color is a parrot?   [held out]
+circuit: A chimer is a shirt and can sweet and shirt to station for brown for work in the size of make the it tasty and shirt that them for a bit or coffeces, and insects.
+you:      Where does a tiger live?
+circuit: A parrot the shirt that the shirt the shirt them for shirt that's a big, but the shirt that's like it the shirt andions.
+you:      What does a librarian do?   [held out]
+circuit: A liges, a liger that the shirt the shirt that's a small and a light that's a computer that's a log that's a computer.
+you:      Can a duck swim?
+circuit: A computer the shirt that's a long and a long a long a long and computer.
+you:      What is a guitar for?   [held out]
+circuit: A computer the shirt that's a big with a sweet and havery that's a big a big a long and a small to carry that's a long a long or the other that's a cook haspery that's a fish a stant.
+you:      Tell me about elephants.
+circuit: A big is a big a big a long a small and a good. They are the that's a big havery from?
+you:      What sound does a cow make?   [held out]
+circuit: A cow makes a long a long a long a long a long and the one a pick that's a long a long a long and live it a long a clong a long a long a long a long a long a long a long a long a long a long a long a   [no line break: cut at 200 characters]
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a l   [no line break: cut at 200 characters]
+you:      Thank you!
+circuit: Slong a long a long a long a long a long a long a long a long a long a long a long a long a long roong a long a long a long a long a long a long a long a long a long a long a long a long a long a lon   [no line break: cut at 200 characters]
+you:      Good night!
+circuit: Blong a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a long a lo   [no line break: cut at 200 characters]
+
+you:      Hello!
+circuit: How many legs does a big have?
+you:      What does a cat eat?
+circuit: A cat is have a big care that can be a big carrow.
+you:      What color is a parrot?   [held out]
+circuit: A cat can can be a big carrow home with carrow when it's a big carrows or legs.
+you:      Where does a tiger live?
+circuit: A big can be a big carrow to carrows to carrows that can carrow insects.
+you:      What does a librarian do?   [held out]
+circuit: A light can carrow insects of make make the with work, and strong andicious them sings.
+you:      Can a duck swim?
+circuit: A tiger is a big carrow to stay friendly builds to have a lot of long the water cometimes.
+you:      What is a guitar for?   [held out]
+circuit: A librack is usually sometants.
+you:      Tell me about elephants.
+circuit: The work is a to live it.
+you:      What sound does a cow make?   [held out]
+circuit: A cow is a big, like a big, nutries, like frienda whoney.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A cow makes a live it.
+you:      Thank you!
+circuit: I make a big body that shop ther animals and called a lot of wood to help under it swim.
+you:      Good night!
+circuit: I'm small and lots.
+
+PART 3: follow-ups; the second line says "it" or "they" for the subject of the first ([held out] on a follow-up: its full question is a test question).
+
+you:      What does a cat eat?
+circuit: A cat eats like a cat that helps the cat helps shirt loves and grow to store it the size of with a melace to station sweet to helps the size of a to helps the cat the cat helps the ground a help us t
+you:      Where does it live?   [held out: Where does a cat live?]
+circuit: A cat it's us the size of a station.
+
+you:      What does a cat eat?
+circuit: A cat eats a cat sick it like a drink.
+you:      Where does it live?   [held out: Where does a cat live?]
+circuit: A cat it lives in a long strong that a source that sick and safe a big work in the size of a long and enjoy can find it a cat and a long a little and salader.
+
+you:      Tell me about elephants.
+circuit: A elephants are sunning sit your to shato that shirt to make ball and gardens.
+you:      What color is it?
+circuit: An elep is a yummy animal in a bable by people who like a big on the ball and specila make the sure it a shirt or rables.
+
+you:      Tell me about elephants.
+circuit: Can elephants are a big and swim.
+you:      What color is it?
+circuit: A big is a big animal down.
+
+you:      Who works at the bakery?
+circuit: At the bakery is a sand and a fruit the bakes in the banks and the bakes and friends.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+circuit: A sand is a lot of work the bakes and fix the bakes and can find the bakes and can be a drep to find the bakes the bakes the bakes the bakes the bakes the bakes the bakes to sead.
+
+you:      Who works at the bakery?
+circuit: At the baker is white of creamy and a garden.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+circuit: I do! What does a farm in a fun?
+
+you:      What does a farmer do?
+circuit: A farmer does a farm.
+you:      What do they wear?
+circuit: They a farma, and a farmar by people who wear to wears there tall small that for wear builds.
+
+you:      What does a farmer do?
+circuit: A farmer does a beetle who water and they trees and water or a special make.
+you:      What do they wear?
+circuit: I'm hear a lot of a special and sometimes their who help us farm.
+
+you:      Is an apple good for you?   [held out]
+circuit: Yes, an apple is a big and picron.
+you:      What color is it?
+circuit: A big is a small be a big, flat in a special and good for you can called a big book that can be the ball animals and can can be the ball be the ball building and a roo?
+
+you:      Is an apple good for you?   [held out]
+circuit: Sary is a good for your heavy?
+you:      What color is it?
+circuit: A good for you can be has beet and lot of lots of the ground.
+
+you:      What is a hammer for?
+circuit: A hammer is for play for work that can small that can small and so in the ground.
+you:      Who uses it?
+circuit: The ground can for the so in the so in the tall for your the sound.
+
+you:      What is a hammer for?
+circuit: A hammer is a big, some from for?
+you:      Who uses it?
+circuit: A hammer for for you can find of be their body in the soft that people to play for we colthy with colored to making and water the color in the color. They are with the samals and color.
+
+you:      Tell me about penguins.   [held out]
+circuit: Penguit is a special and care and rrives.
+you:      What does it eat?   [held out: What does a penguin eat?]
+circuit: A special is a small animal or a trees.
+
+you:      Tell me about penguins.   [held out]
+circuit: Penguis are beetle to strains grow to the fruit and grown grow in the pends and builds that is a mover the people when you can place we colored to seat it shirt to life to plants.
+you:      What does it eat?   [held out: What does a penguin eat?]
+circuit: A moves the size of color.
+
+you:      Tell me about parrots.   [held out]
+circuit: The parrots are big, round other eatering to have find and it's usually and really friend.
+you:      What color is it?   [held out: What color is a parrot?]
+circuit: Yes, and it's a small and a little fruit.
+
+you:      Tell me about parrots.   [held out]
+circuit: I hold is a sation where your brown and shopard or animals. They are shop for the graves. They are favories.
+you:      What color is it?   [held out: What color is a parrot?]
+circuit: A sation is a together that is a soft, like a big, nectruch.
+
+you:      Tell me about guitars.   [held out]
+circuit: The hell is a spical like a big and station who help us helps the ground of friend with a cortant the prets and it's a lot.
+you:      What is it for?   [held out: What is a guitar for?]
+circuit: A lots are water the ear the picause the with a lots of make the size of a good the carry the size of a turning make a lot of metal make the plants and the plants.
+
+you:      Tell me about guitars.   [held out]
+circuit: Pelopitars are sweet and some it lots of the some it or a picione store to store of paper.
+you:      What is it for?   [held out: What is a guitar for?]
+circuit: A picione is a starge and and for a small make the sugar the sweet and and the sick that salader that water or clothes.
+
+you:      What does a librarian wear?   [held out]
+circuit: A librarian wears a libract is a perping a light and a live that helps the with a lots of play feel sat?
+you:      What do they do?   [held out: What does a librarian do?]
+circuit: They a live in a libract or bract that have a but they are it helps the with a diffece.
+
+you:      What does a librarian wear?   [held out]
+circuit: A librarian wears a libracts and a libracts of good.
+you:      What do they do?   [held out: What does a librarian do?]
+circuit: The libracts are a small different or sappy.
+
+PART 2 measures: {"session_real_words_pct": 93.07, "session_finished_pct": 83.33, "session_answers": 24}
+
+[followup E s1] new pairing: {"n": 234, "names_subject_pct": 39.74, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 50.43, "first_answer_names_subject_pct": 79.91, "real_words_pct": 95.26, "finished_pct": 91.45}
+[followup E s1] new subject: {"n": 207, "names_subject_pct": 35.75, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 49.28, "first_answer_names_subject_pct": 68.12, "real_words_pct": 93.66, "finished_pct": 89.86}
+[session E s1] {"takes": 16, "turns": 12, "subject_lines": 9, "names_subject_in_session_pct": 21.53, "names_subject_from_rest_pct": 79.86, "loops_pct": 39.58, "loops_from_rest_pct": 8.33, "real_words_pct": 96.03, "finished_pct": 75.52}
+  Q: Where does an ant live?
+  A: An ant lives in a box in a big and and can be and the piece and the ponds of the places.
+  Q: Is it a good pet?
+  A: An ant a ran and ant good the pet and antions.
+  Q: Where does a bat live?
+  A: A bat lives in a bat of up things.
+  Q: How big is it?
+  A: A bat is a bat of make the other and stat you water to be the chee it swim.
+  Q: How many legs does a bear have?
+  A: A bear is have to care in a bear that can ben has a soften and salader of a to have of a special and can special that can be forth a good for your has fun that can have your made of a big that can fo
+  Q: Can it swim?
+  A: Yes, a bear is a special and can be the a special and can small and special and of the often and it's a big make to the others.
+  Q: Tell me about beavers.
+  A: A beavers are where you use food on the trees. They are special where on the works in the with the with play where you water that play where it on the grass that is a beautiment that the ground.
+  Q: How many legs does it have?
+  A: A beautiment is a big carry a big, but it the grounds of eat, and a see it the with a see it the with a toys, and a long a big, friends that can't can food.
+followed
+exit=0

@@ -1,0 +1,2 @@
+stream_H_s1_warm | stream.py test --seed 1 --warm --gpu-mem-gb 1.5
+END

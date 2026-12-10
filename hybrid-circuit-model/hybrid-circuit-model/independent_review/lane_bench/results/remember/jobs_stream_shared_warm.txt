@@ -1,0 +1,2 @@
+stream_shared_H_s1_warm | stream.py test --seed 1 --run stream_shared --lanes shared --warm --gpu-mem-gb 1.5
+END

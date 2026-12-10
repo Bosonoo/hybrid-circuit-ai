@@ -1,0 +1,18 @@
+[freq_keyboard circuit echo s2] lanes in 5, out 1, size 68,900, 1500 updates, 64 words per update, 2 threads
+    upd   100/1500 loss=2.1965 words_right_pct=0.0 avg=0.0 grad med 0.067 max 0.2764 clipped 0.0% | 56s
+    upd   200/1500 loss=1.6868 words_right_pct=0.0 avg=0.0 grad med 0.1197 max 0.5696 clipped 0.0% | 100s
+    upd   300/1500 loss=1.1249 words_right_pct=0.0 avg=0.0 grad med 0.0897 max 0.2536 clipped 0.0% | 142s
+    upd   400/1500 loss=0.8128 words_right_pct=0.0 avg=0.0 grad med 0.1274 max 0.3629 clipped 0.0% | 183s
+    upd   500/1500 loss=0.6494 words_right_pct=0.0 avg=0.0 grad med 0.3105 max 2.1105 clipped 4.0% | 225s
+    upd   600/1500 loss=0.4874 words_right_pct=0.0 avg=0.0 grad med 0.1954 max 0.8182 clipped 0.0% | 262s
+    upd   700/1500 loss=0.6628 words_right_pct=0.0 avg=0.0 grad med 0.2174 max 1.7736 clipped 5.0% | 301s
+    upd   800/1500 loss=0.5101 words_right_pct=0.0 avg=0.0 grad med 0.2422 max 1.5158 clipped 4.0% | 337s
+    upd   900/1500 loss=0.4495 words_right_pct=0.0 avg=0.0 grad med 0.3016 max 1.6413 clipped 1.0% | 369s
+    upd  1000/1500 loss=0.3286 words_right_pct=0.0 avg=0.0 grad med 0.2344 max 1.9394 clipped 2.0% | 402s
+    upd  1100/1500 loss=0.2800 words_right_pct=0.0 avg=0.0 grad med 0.2384 max 1.7536 clipped 2.0% | 433s
+    upd  1200/1500 loss=0.2418 words_right_pct=0.0 avg=0.0 grad med 0.2595 max 1.3246 clipped 3.0% | 466s
+    upd  1300/1500 loss=0.2985 words_right_pct=0.0 avg=0.0 grad med 0.2429 max 1.1546 clipped 2.0% | 501s
+    upd  1400/1500 loss=0.1802 words_right_pct=0.0 avg=0.0 grad med 0.2324 max 1.2492 clipped 2.0% | 534s
+    upd  1500/1500 loss=0.1643 words_right_pct=0.0 avg=0.0 grad med 0.1516 max 1.2814 clipped 1.0% | 568s
+  => [freq_keyboard circuit echo s2] 568s unseen 3-symbol words: {"words_right_pct": 0.0, "symbols_right_pct": 23.18, "key_before_cue_pct": 0.0, "too_few_keys_pct": 0.0, "too_many_keys_pct": 9.57, "keys_per_second_on_right_words": null, "n": 512}
+exit=0

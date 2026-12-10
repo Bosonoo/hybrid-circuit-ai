@@ -1,0 +1,9 @@
+circuit_echo_s1   | freq_keyboard.py circuit echo   --seed 1 --updates 1500 --hid 128 --batch 64 --threads 2
+circuit_noecho_s1 | freq_keyboard.py circuit noecho --seed 1 --updates 1500 --hid 128 --batch 64 --threads 2
+circuit_echo_s2   | freq_keyboard.py circuit echo   --seed 2 --updates 1500 --hid 128 --batch 64 --threads 2
+circuit_noecho_s2 | freq_keyboard.py circuit noecho --seed 2 --updates 1500 --hid 128 --batch 64 --threads 2
+gru_echo_s1       | freq_keyboard.py gru echo   --seed 1 --updates 1500 --hid 128 --batch 64 --threads 2
+gru_noecho_s1     | freq_keyboard.py gru noecho --seed 1 --updates 1500 --hid 128 --batch 64 --threads 2
+gru_echo_s2       | freq_keyboard.py gru echo   --seed 2 --updates 1500 --hid 128 --batch 64 --threads 2
+gru_noecho_s2     | freq_keyboard.py gru noecho --seed 2 --updates 1500 --hid 128 --batch 64 --threads 2
+END

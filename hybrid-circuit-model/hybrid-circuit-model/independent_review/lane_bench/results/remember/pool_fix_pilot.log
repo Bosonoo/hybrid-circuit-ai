@@ -1,0 +1,21 @@
+22:08:14 started fix_rem_G_test
+22:23:30 finished fix_rem_G_test exit=0
+22:23:30 started fix_rem_G_speak
+22:27:07 finished fix_rem_G_speak exit=0
+22:27:07 started fix_rem_C_test
+22:31:17 finished fix_rem_C_test exit=0
+22:31:17 started fix_rem_D_test
+22:40:56 finished fix_rem_D_test exit=0
+22:40:56 started fix_rem_A_test
+22:44:16 finished fix_rem_A_test exit=0
+22:44:16 started fix_rem_B_test
+22:47:35 finished fix_rem_B_test exit=0
+22:47:35 started fix_rem_C_speak
+22:49:27 finished fix_rem_C_speak exit=0
+22:49:27 started fix_rem_D_speak
+22:50:33 finished fix_rem_D_speak exit=0
+22:50:33 started fix_rem_A_speak
+22:51:28 finished fix_rem_A_speak exit=0
+22:51:28 started fix_rem_B_speak
+22:52:41 finished fix_rem_B_speak exit=0
+22:52:41 pool done

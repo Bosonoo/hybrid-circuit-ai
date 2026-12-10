@@ -1,0 +1,302 @@
+{
+ "name": "followup_G_s3",
+ "arm": "G",
+ "seed": 3,
+ "data": "converse",
+ "temperature": 0.5,
+ "sets": {
+  "new pairing": {
+   "n": 234,
+   "names_subject_pct": 0.0,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 1.71,
+   "first_answer_names_subject_pct": 62.82,
+   "real_words_pct": 91.45,
+   "finished_pct": 94.44,
+   "examples": [
+    {
+     "first": "Where does an ant live?",
+     "said_first": "An ant lives in the scoons.",
+     "follow": "Is it a good pet?",
+     "said": "The stadil the carnival is a big, strong where we can travel the sun and the earth and the fish and care to live and water the sand and have fun. They are sweet and the air from the sing or a place c",
+     "full_question": "Is an ant a good pet?"
+    },
+    {
+     "first": "Where does a bat live?",
+     "said_first": "A bat lives in the wald.",
+     "follow": "How big is it?",
+     "said": "A panther to sailor the carn and stadions to mear the farm and praders and finding their beather.",
+     "full_question": "How big is a bat?"
+    },
+    {
+     "first": "How many legs does a bear have?",
+     "said_first": "A bear has four legs.",
+     "follow": "Can it swim?",
+     "said": "Eelsther has four legs.",
+     "full_question": "Can a bear swim?"
+    },
+    {
+     "first": "Tell me about beavers.",
+     "said_first": "Beavers are bird of water that are very soft and a people who have a lot of ground when they're sick or black or grain. They are usually made of a special material that comes in the ground. It's like",
+     "follow": "How many legs does it have?",
+     "said": "People atter makes a lot of treat part of the ouch. They have a big big maumal, and cheese them and the sife to tell mecheals or a big house. They's also have a long tool that helps us under the sun",
+     "full_question": "How many legs does a beaver have?"
+    },
+    {
+     "first": "Where does a bee live?",
+     "said_first": "A bee lives in a field.",
+     "follow": "What sound does it make?",
+     "said": "The forest has a lot of doffer who work in the sky.",
+     "full_question": "What sound does a bee make?"
+    },
+    {
+     "first": "What does a butterfly eat?",
+     "said_first": "A butterfly eats fruit.",
+     "follow": "What color is it?",
+     "said": "The ocean is a big, fluffy clothes that people use to don't warm food, like when people to take care of the sood and the pelpong or songe.",
+     "full_question": "What color is a butterfly?"
+    },
+    {
+     "first": "Is a camel a good pet?",
+     "said_first": "Yes, a capema is a good pet.",
+     "follow": "What sound does it make?",
+     "said": "It's a sweet tractice and car make you healthy food.",
+     "full_question": "What sound does a camel make?"
+    },
+    {
+     "first": "What does a cat eat?",
+     "said_first": "A cat eats geats and small animals.",
+     "follow": "Where does it live?",
+     "said": "At the ocean us be someone who work to make it to drink make it to the keys all a friend with the fish or to show when it cars to make it to make food and even the homed people to find and sweet to m",
+     "full_question": "Where does a cat live?"
+    },
+    {
+     "first": "How many legs does a cheetah have?",
+     "said_first": "A cheetah has four legs.",
+     "follow": "What color is it?",
+     "said": "It's sweet and crubberry.",
+     "full_question": "What color is a cheetah?"
+    },
+    {
+     "first": "Can a chicken swim?",
+     "said_first": "Yes, a chicken can swim.",
+     "follow": "How many legs does it have?",
+     "said": "At the stadil station, swim, and other alimals that can swim like white around.",
+     "full_question": "How many legs does a chicken have?"
+    },
+    {
+     "first": "Tell me about cows.",
+     "said_first": "Cows are plactice that comes from the ground. They have a special place where you can put it on your favorite stor. They are usually white or out of the ore in a hasparale. They can be used in radion",
+     "follow": "What sound does it make?",
+     "said": "The earth is a small powle made that you can fun the sometimes ento to make our tomato sees. They are usually made of materials like when you play with a mark taste and the alimals and the place to p",
+     "full_question": "What sound does a cow make?"
+    },
+    {
+     "first": "What does a crab eat?",
+     "said_first": "A crab eats grass and small animals like reders.",
+     "follow": "What color is it?",
+     "said": "The earth is a big part of mark that is filled with a strong and can be made of water.",
+     "full_question": "What color is a crab?"
+    },
+    {
+     "first": "What does a crocodile eat?",
+     "said_first": "A crocodile eats fruit.",
+     "follow": "Where does it live?",
+     "said": "The orchard is a big ball of grain that can be used to gat of water and surfaces.",
+     "full_question": "Where does a crocodile live?"
+    },
+    {
+     "first": "Is a crow a good pet?",
+     "said_first": "Yes, a crow is a good pet. It's a tasty and can be used to eat pets. They are colorful and a small for a friendly and can be eaten and sunty.",
+     "follow": "Where does it live?",
+     "said": "The sound has a good pet for many food.",
+     "full_question": "Where does a crow live?"
+    },
+    {
+     "first": "Can a deer swim?",
+     "said_first": "Yes, a deer can swim!",
+     "follow": "How big is it?",
+     "said": "Yes, an eng has four legs.",
+     "full_question": "How big is a deer?"
+    }
+   ]
+  },
+  "new subject": {
+   "n": 207,
+   "names_subject_pct": 0.0,
+   "names_subject_when_turn_before_was_another_pct": 0.48,
+   "names_the_other_subject_then_pct": 0.97,
+   "first_answer_names_subject_pct": 0.0,
+   "real_words_pct": 91.48,
+   "finished_pct": 97.1,
+   "examples": [
+    {
+     "first": "How big is a bird?",
+     "said_first": "A big is about the size of a small build and colors about ? feet tall.",
+     "follow": "What does it eat?",
+     "said": "The spaie santwies is a person warm.",
+     "full_question": "What does a bird eat?"
+    },
+    {
+     "first": "How big is a bird?",
+     "said_first": "A bring is about the size of a small for geat.",
+     "follow": "Where does it live?",
+     "said": "The orcas is a small body and can be used in many tasty and the strong.",
+     "full_question": "Where does a bird live?"
+    },
+    {
+     "first": "Can a bird swim?",
+     "said_first": "Yes, a big can swim!",
+     "follow": "What sound does it make?",
+     "said": "Pears are sweet and can make sure they are hand them and marm source water to stay made the with you need to eat.",
+     "full_question": "What sound does a bird make?"
+    },
+    {
+     "first": "How many legs does a bird have?",
+     "said_first": "A bisen has 10 legs.",
+     "follow": "Can it swim?",
+     "said": "Otter has four legs.",
+     "full_question": "Can a bird swim?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bison lives in a fire.",
+     "follow": "What color is it?",
+     "said": "The orchard is a big called a lot of plant that comes from the carn of the sun.",
+     "full_question": "What color is a bird?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bricked lives in the ocean.",
+     "follow": "How big is it?",
+     "said": "The orchard is a big, found in the sky has.",
+     "full_question": "How big is a bird?"
+    },
+    {
+     "first": "Is a bird a good pet?",
+     "said_first": "Yes, a broom is a good pet, but it needs to find food in a part of a stard.",
+     "follow": "Tell me more about them.",
+     "said": "The stads is a special place where you can be in money.",
+     "full_question": "Tell me about birds."
+    },
+    {
+     "first": "What sound does a bird make?",
+     "said_first": "A breen makes a loud roar sound.",
+     "follow": "Is it a good pet?",
+     "said": "The sounds at the sand as a lot of foud who works there are colorful firefing and the sun and the same to swimming heap the water.",
+     "full_question": "Is a bird a good pet?"
+    },
+    {
+     "first": "Tell me about birds.",
+     "said_first": "Brischries are a big, fruit that is usually made of the ground and are small and roves bedies the round or other beans. They are a special mone that grows on trees. They are small and make them show",
+     "follow": "How many legs does it have?",
+     "said": "People at the sky mall to summy the Earth's and care to the earth and delicious small and start eaten as its people color to a venter.",
+     "full_question": "How many legs does a bird have?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A higgen lives in a field.",
+     "follow": "What does it eat?",
+     "said": "Because they are very sweet and read.",
+     "full_question": "What does a hippo eat?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "Yes, a giteon is a good pet.",
+     "follow": "Where does it live?",
+     "said": "The earth is a fruit.",
+     "full_question": "Where does a hippo live?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "Yes, a hedgehog is a good pet.",
+     "follow": "What sound does it make?",
+     "said": "The samem is a big, special can and has a lot of space and can be eaten as the bask.",
+     "full_question": "What sound does a hippo make?"
+    },
+    {
+     "first": "What sound does a hippo make?",
+     "said_first": "A chippune makes a chirping sound.",
+     "follow": "Can it swim?",
+     "said": "The sound of sweet and makes a loud, playing colors or a little booth.",
+     "full_question": "Can a hippo swim?"
+    },
+    {
+     "first": "What does a hippo eat?",
+     "said_first": "A chippenee is a big ortance where you can store to some playing playing the water, special cars, out it the body and heapty to stell made of tasty and music.",
+     "follow": "What color is it?",
+     "said": "At the ports of cars in rechalions, like strays, the cames and play into the moothie.",
+     "full_question": "What color is a hippo?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A pigeon lives in a box source of a farm.",
+     "follow": "How big is it?",
+     "said": "Blocks are colorful and it can be planting to make the safe places like cook, which is a type of read.",
+     "full_question": "How big is a hippo?"
+    }
+   ]
+  }
+ },
+ "session": {
+  "takes": 16,
+  "turns": 12,
+  "subject_lines": 9,
+  "names_subject_in_session_pct": 0.0,
+  "names_subject_from_rest_pct": 50.69,
+  "loops_pct": 5.73,
+  "loops_from_rest_pct": 4.17,
+  "real_words_pct": 90.88,
+  "finished_pct": 99.48,
+  "examples": [
+   {
+    "q": "Hello!",
+    "said": "He loud beet evenys!"
+   },
+   {
+    "q": "What does a cat eat?",
+    "said": "The sea is sweet and sweet and they now the bany."
+   },
+   {
+    "q": "What color is a parrot?",
+    "said": "The stari eats about bed to dey around the sky."
+   },
+   {
+    "q": "Where does a tiger live?",
+    "said": "The sound the size of you want to help you want to sand around and learn how to make it down."
+   },
+   {
+    "q": "What does a librarian do?",
+    "said": "The sounds at the space stoteds of the hard that you can doing the dark to help you find your hand."
+   },
+   {
+    "q": "Can a duck swim?",
+    "said": "You can swee make the kidd of the sun you can carry that hop you're food."
+   },
+   {
+    "q": "What is a guitar for?",
+    "said": "The stadies has a helper who have a special maderoald link when you heal how to day and swings and destine."
+   },
+   {
+    "q": "Tell me about elephants.",
+    "said": "You can play with surfayes, and the king of playing a lot of fun and the water."
+   },
+   {
+    "q": "What sound does a cow make?",
+    "said": "You can heat the sun im of your happy, sheep or in your hands."
+   },
+   {
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "said": "It's a big pond of your homes and hove."
+   },
+   {
+    "q": "Thank you!",
+    "said": "Becoune the earth you help you see a siend."
+   },
+   {
+    "q": "Good night!",
+    "said": "You can help make a desper to make the maken ad when you around a warm where you need to help you around the kidd pets of the sky."
+   }
+  ]
+ }
+}

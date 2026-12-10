@@ -1,0 +1,130 @@
+WHY THE ANSWERING CIRCUIT DOES NOT ANSWER: the analysis plan (10 December 2026, saved at 1:24 pm by the file's own
+timestamp, before any analysis code or run)
+
+The owner asked, after the answering result (pass_marks_answer.txt): "Full evaluation and analysis of the result, and
+come back with a proposal to fix it." These are analyses of networks already trained; nothing is retrained here.
+The fix is proposed, not run.
+
+WHAT IS KNOWN
+- The circuits learned the teacher's text (1.29 to 1.31 bits a character, floor 3.24, the GRU 1.17 to 1.31), but the
+  teacher's answer costs the same after its own question as after the same question about another subject (1.308
+  against 1.309 bits a character on seed 1), and its answers name the subject under 1% of the time. They hear the
+  kind of question a little (own pattern cheaper in 65 to 68%). The GRU hears the subject somewhat (seed 1: 84%).
+- Practised small talk ("Hello!", seen 20 times) gets no practised reply either.
+
+WHAT I SAW IN THE CODE BEFORE WRITING THIS (read, not run)
+- lang/train.py cuts each reader's 50-character stretch into pieces of 50 x 2 / S characters, S being the steps a
+  character: 50 characters at 2 steps, 25 at 4. The state is carried from piece to piece but the gradient is not
+  (v.detach()). So, at 4 steps a character, the step the tests use, no loss reaches back more than 25 characters,
+  and on average much less. lang/baselines.py gives the GRU 50-character stretches at every update.
+- In a record "Q: What sound does a bee make?\nA: A bee makes a buzzing sound." the answer's "bee" is about 14
+  characters after the question's; in "Q: Is an ant a good pet?\nA: Yes, an ant is ..." about 24.
+- answer.py pads every context on the left with line breaks to a common length; in training a record never follows
+  more than two line breaks.
+
+THE QUESTIONS AND HOW EACH IS MEASURED (seeds 1, 2, 3; circuit and GRU alike unless said)
+D0. Are the tests sound?
+  (a) answer.py's vocabulary is the one lang/train.py built (same characters in the same order).
+  (b) The tests' character-by-character stepping gives the same bits as lang/train.py's own scoring
+      (CircuitLM.chunk_loss from rest at 4 steps) on the same 2,000 held-out characters, within 0.01 bits a
+      character.
+  (c) The left padding: A3's comparison repeated with each context preceded by a real practice record (another
+      subject's question and answer) instead of line breaks.
+D1. Is it generalisation or nothing at all? A3's comparison (the answer's bits after its own question against after
+  the same question about another subject) on 300 practice questions, scoring one of the answers the circuit
+  practised on; and on the 50 practised small-talk lines (own reply against another line's reply).
+D2. Where the bits go. For every answer that names its subject: the bits spent on the subject word itself, after the
+  own question and after the other-subject question. The saving on that word is what copying would buy.
+D3. Does the state carry the subject? Two measures, at positions k characters after the question's subject word
+  ends, up to the character before the answer names it:
+  (a) a linear probe (multinomial logistic regression on the state: the circuit's node voltages, the GRU's hidden
+      units) told to name the subject among the 269 practice subjects; fitted on practice questions, scored on the
+      new pairings (subjects it has seen, in a pattern it has not); chance 0.4%;
+  (b) how far apart the states are when only the subject differs (own against swapped question, same pattern, the
+      same text after the subject), as a share of that distance at k = 0.
+D4. Could practice have taught it? On the practice text as lang/train.py streams it (256 readers, 50-character
+  stretches, pieces of 25 at 4 steps, 50 at 2): for each record whose answer names the subject, whether the answer's
+  first subject character and the question's subject word lie in the same piece (so that the loss on the one can
+  move the weights through the other). For the GRU: the same with 50-character pieces. Also the distance, in
+  characters, from the question's subject to the answer's.
+D5. Distance. D2's saving against that distance (under 15, 15 to 24, 25 to 39, 40 and over characters).
+D6. Was training finished? Held-out bits after each pass.
+
+PREDICTIONS
+- D0 (a) and (b) pass: 95%. (c) the real prefix lifts the circuit's A3 above 60%: 15%.
+- D1: the circuit's A3 on practised questions also under 60%: 75%. On practised small talk under 60%: 60%.
+- D2: the circuit saves under 1 bit on the subject word (seed average): 75%; the GRU saves over 2 bits on seed 1:
+  60%.
+- D3 (a): at k = 0 both probes name the subject in over 80% of new pairings: 75%. At the character before the
+  answer, the circuit's probe under 20%: 55%; the GRU's over 40%: 50%.
+- D4: under half of the subject pairs fall in one 25-character piece: 85%; over half in one 50-character piece: 60%.
+- D5: the circuit saves more at under 15 characters than at 25 and over: 60%.
+- D6: the circuit's held-out bits still falling by more than 0.01 a pass at the end: 50%.
+No marks: this is a diagnosis. Each answer goes in the result, with the predictions against it.
+
+WHAT EACH OUTCOME WOULD POINT TO (written now, so the proposal cannot be fitted to the result afterwards)
+- D0 fails: the tests were wrong; re-test before anything else.
+- The probe finds the subject at the answer (D3) but the answer does not use it (D2), and D4 shows the pairs rarely
+  share a piece: the training window is the cause; fix the window (whole records in one backward pass).
+- The probe loses the subject within a few characters: the circuit's memory is the cause; the window alone will not
+  fix it; the fix must give it a way to hold (slow nodes, hold points practised on long gaps, or the question held
+  on the input).
+- Both: the window first, since without a gradient across the gap no memory can be learned.
+
+RESULT (all six networks done at 1:39 pm; answer_analysis.py digest, saved as results/answer_analysis/digest.txt;
+written down at 1:42 pm). Seeds 1 / 2 / 3; circuit, then GRU.
+
+D0, the tests are sound.
+- Vocabulary: the same as lang/train.py built, all six.
+- Stepping: the tests' character-by-character bits match the training code's own scoring within 0.000013 bits a
+  character (circuit 0.0, 0.000001, 0.0).
+- A real practice record in front of each question instead of line breaks: circuit A3 46.3 / 52.6 / 56.0% (was 46.3
+  / 53.0 / 54.1), GRU 81.7 / 59.7 / 72.4% (was 83.6 / 59.7 / 72.0). The padding changed nothing.
+D1, practised questions fail too. A3 on 300 practised questions, scored on an answer it practised on: circuit 52.3 /
+  51.7 / 56.3%, GRU 86.7 / 63.0 / 75.0%. So the circuit's failure is not generalisation: it never learned to use the
+  subject at all. Practised small talk, where the reply starts 4 to 10 characters after the question: circuit 74 / 60
+  / 74%, GRU 86 / 90 / 88%: the circuit hears a question that sits right before the answer, a little.
+D2, no copying. The answer's subject word (6 characters on average) costs the circuit 9.1 to 9.3 bits after its own
+  question and 0.04 to 0.06 bits more after another subject's: it saves nothing. The GRU saves 1.94 / 0.15 / 0.55 bits
+  (practised: 2.54 / 0.13 / 0.79) of its 8 to 10.
+D3, the trace is there but faint.
+  (a) A linear decoder names the subject (chance 0.37%) from the circuit's state in 96% of new pairings right after
+      the subject, 81 to 85% two characters later, 69 to 77% at four, 34 to 36% at eight, 24 to 27% at twelve, and
+      47 to 48% at the character before the answer names it (a median 12 characters later). From the GRU's state:
+      96%, 81 to 93%, 41 to 52%, 17 to 29%, 16 to 25%, and 32 to 45% before the answer. By this measure the circuit
+      holds the subject at least as well as the GRU.
+  (b) But in size it is tiny. Change only the subject, and the circuit's state differs, two characters later, by 13
+      to 16% of the difference right after the subject; by 6 to 9% at four, 2 to 3% at eight, 1.1 to 1.6% at twelve.
+      The GRU's: 40 to 47%, 21 to 30%, 9 to 18%, 5 to 16%. At the distance the answer needs it, the circuit's trace is
+      3 to 15 times smaller than the GRU's, seed for seed. A decoder fitted for the purpose can still read it; the circuit's own
+      output, with weights sized for everything else it reads, does not.
+D4, the training window cuts some but not most. Distance from the question's subject to the answer's: median 13
+  characters (10% under 6, 10% over 23; 65% under 15, 1% at 40 or more). In one 25-character piece (4 steps): 51.0%
+  of pairs; in one 50-character piece (2 steps, and the GRU): 74.5%; the circuit, with both step sizes mixed: 62.7%.
+D5, distance. The circuit saves nothing at any distance (-0.10 to 0.12 bits in every band, under 15 characters
+  included). The GRU on seed 1 saves 2.6 (3.3 practised) bits under 15 characters, 0.7 to 0.8 at 15 to 24.
+D6, training had flattened. Last pass: circuit held-out fell 0.006 / 0.005 / 0.004 bits; GRU (lr 0.002) 0.010 /
+  0.010 / 0.009, still going.
+D7 (added at about 1:30 pm, after the seed-1 circuit's D3; no prediction): the inner nodes' time constants while
+  reading (capacitance over the conductance on it, geometric mean over 2,000 characters). Trained: median 5.9 to 6.8
+  ms (a third of a character), 90th percentile 68 to 72 ms, 99th 202 to 213 ms; over 260 ms (13 characters): 2 to 5
+  of 896 nodes. Untrained (seed 1): median 2.3 ms, none over 100 ms. Training slowed the nodes, but not to the
+  answer's distance. Each inner node is wired to all 1,024 nodes; every one of those links is a conductance that
+  drains it, so a node that hears much forgets fast, whatever its capacitance.
+
+Predictions against outcome: D0 (a), (b) pass 95% (passed); (c) the real record lifts the circuit above 60% 15% (no);
+D1 practised under 60% 75% (yes); practised small talk under 60% 60% (no: 74 / 60 / 74); D2 circuit saves under 1
+bit 75% (yes); GRU over 2 bits on seed 1 60% (no: 1.94, 2.54 practised); D3 at k = 0 over 80% 75% (yes); circuit
+under 20% before the answer 55% (no: 47 to 48%); GRU over 40% there 50% (2 of 3 seeds); D4 under half in one
+25-character piece 85% (no: 51.0%); over half in one 50-character piece 60% (yes: 74.5%); D5 the circuit saves more
+under 15 characters 60% (no: it saves nothing anywhere); D6 still falling by 0.01 a pass 50% (no).
+
+What this says. Neither outcome written beforehand fits cleanly. The subject is readable in the circuit's state
+when the answer needs it, so it is not simply forgotten; and most question-answer pairs did fall inside one backward
+pass, so the window is not the main cause. What differs from the GRU is the size of the trace: the circuit's nodes
+relax within milliseconds, so the subject survives only as a change of 1 to 2% in the state twelve characters later,
+against 5 to 16% for the GRU. My reading (an inference; it was not measured directly): the gradient that would teach
+the output to use the subject passes back through the same decay, so it arrives at 1 to 2% of its size, and training
+spent its effort on what is near at hand (the letters and words just read), where the circuit does as well as a GRU.
+The fix has to make the trace large: nodes that can hold for hundreds of milliseconds while the rest of the circuit
+reads on. The proposal is in proposal_answer_fix.txt.

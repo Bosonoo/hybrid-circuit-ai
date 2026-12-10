@@ -1,0 +1,18 @@
+22:31:40 test D seed 1
+[D s1] new pairing: {"n": 268, "own_cheaper_pct": 72.01, "bits_per_char_own": 1.434, "bits_per_char_other": 1.4655, "subject_saving_bits": 1.487, "n_subject": 264, "own_cheaper_than_other_pattern_pct": 86.19, "names_subject_pct": 2.61, "names_subject_when_asked_about_another_pct": 0.75, "names_the_other_subject_when_asked_about_it_pct": 1.49, "real_words_pct": 96.29, "answer_chars_median": 111.0}
+[D s1] new subject: {"n": 228, "own_cheaper_pct": 62.28, "bits_per_char_own": 1.7889, "bits_per_char_other": 1.8214, "subject_saving_bits": 1.698, "n_subject": 225, "own_cheaper_than_other_pattern_pct": 87.28, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.44, "names_the_other_subject_when_asked_about_it_pct": 1.75, "real_words_pct": 96.33, "answer_chars_median": 109.0}
+[D s1] new pairing, 1 s of silence: {"own_cheaper_pct": 72.76, "bits_per_char_own": 1.4351, "bits_per_char_other": 1.4672, "subject_saving_bits": 1.525, "n_subject": 264, "names_subject_pct": 2.24, "names_subject_when_asked_about_another_pct": 0.37}
+[D s1] new pairing, 2 s of silence: {"own_cheaper_pct": 72.39, "bits_per_char_own": 1.4414, "bits_per_char_other": 1.4732, "subject_saving_bits": 1.506, "n_subject": 264, "names_subject_pct": 1.12, "names_subject_when_asked_about_another_pct": 0.37}
+[D s1] new pairing, 5 s of silence: {"own_cheaper_pct": 70.15, "bits_per_char_own": 1.4478, "bits_per_char_other": 1.4791, "subject_saving_bits": 1.466, "n_subject": 264, "names_subject_pct": 1.49, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: A pairor a good pet and can be a good pet. They are good for you, to see a good pet because that is a good pet.
+  Q: How big is a bat?
+  A: A turt is a great to 12 inches. They need to the ocean.
+  Q: Can a bear swim?
+  A: Yes, a staron is a swim.
+  Q: How many legs does a beaver have?
+  A: A shoe has four legs.
+  Q: What sound does a bee make?
+  A: A baker wears a loud, and sound.
+tested
+exit=0

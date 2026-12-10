@@ -1,0 +1,167 @@
+[stream s1] new pairing: {"n": 265, "own_cheaper_pct": 98.87, "bits_per_char_own": 0.9573, "bits_per_char_other": 1.5171, "subject_saving_bits": 24.03, "n_subject": 261, "names_subject_pct": 28.68, "names_subject_when_asked_about_another_pct": 0.38, "names_the_other_subject_when_asked_about_it_pct": 33.21, "real_words_pct": 92.64, "answer_chars_median": 70.0, "timing": {"onset_in_window_pct": 100.0, "onset_median_ms": 300.0, "no_answer_pct": 0.0, "talked_over_pct": 0.0, "finished_pct": 100.0}}
+[stream s1] new subject: {"n": 228, "own_cheaper_pct": 97.81, "bits_per_char_own": 1.0921, "bits_per_char_other": 1.7935, "subject_saving_bits": 29.916, "n_subject": 220, "names_subject_pct": 12.28, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 25.88, "real_words_pct": 92.68, "answer_chars_median": 66.0, "timing": {"onset_in_window_pct": 100.0, "onset_median_ms": 300.0, "no_answer_pct": 0.0, "talked_over_pct": 0.0, "finished_pct": 100.0}}
+[stream s1] hesitation: {"onset_in_window_pct": 100.0, "onset_median_ms": 300.0, "no_answer_pct": 0.0, "talked_over_pct": 0.0, "finished_pct": 99.62, "names_subject_pct": 30.57}
+[stream followup s1] new pairing: {"n": 234, "names_subject_pct": 43.59, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 42.31, "first_answer_names_subject_pct": 35.9, "real_words_pct": 94.16, "timing": {"onset_in_window_pct": 100.0, "onset_median_ms": 300.0, "no_answer_pct": 0.0, "talked_over_pct": 0.0, "finished_pct": 99.57}}
+[stream followup s1] new subject: {"n": 207, "names_subject_pct": 25.12, "names_subject_when_turn_before_was_another_pct": 0.48, "names_the_other_subject_then_pct": 44.93, "first_answer_names_subject_pct": 15.46, "real_words_pct": 91.74, "timing": {"onset_in_window_pct": 100.0, "onset_median_ms": 300.0, "no_answer_pct": 0.0, "talked_over_pct": 0.0, "finished_pct": 100.0}}
+[stream session s1] {"takes": 16, "turns": 12, "subject_lines": 9, "names_subject_in_session_pct": 15.28, "names_subject_fresh_pct": 23.61, "loops_pct": 0.52, "loops_fresh_pct": 2.78, "real_words_pct": 93.04, "timing": {"onset_in_window_pct": 100.0, "onset_median_ms": 300.0, "no_answer_pct": 0.0, "talked_over_pct": 0.0, "finished_pct": 100.0}, "quiet_60s_pct": 100.0, "chars_said_in_60s_mean": 0.0}
+[stream 60 turns s1] [{"names_subject_pct": 11.11, "loops_pct": 1.04, "real_words_pct": 92.31, "finished_pct": 100.0}, {"names_subject_pct": 18.75, "loops_pct": 1.04, "real_words_pct": 92.99, "finished_pct": 99.48}, {"names_subject_pct": 15.28, "loops_pct": 0.52, "real_words_pct": 92.18, "finished_pct": 100.0}, {"names_subject_pct": 15.97, "loops_pct": 0.0, "real_words_pct": 93.06, "finished_pct": 99.48}, {"names_subject_pct": 9.72, "loops_pct": 1.04, "real_words_pct": 92.88, "finished_pct": 100.0}]
+Stream network H (seed 1, run stream_shared, warm start: each take begins from a state training ended in), temperature 0.5. One continuous stream of 20 ms ticks: no 'Q:' or 'A:', the person's message just stops; the network decides when to talk (the time after the person's last character is shown), and when it has finished (it goes quiet). The person speaks again after 1 s of its quiet. [held out] = a test question.
+
+PART 2: one unbroken conversation, two takes side by side.
+
+you:      Hello!
+stream:   Hello, but they can be heavy of your head.   (after 300 ms)
+you:      What does a cat eat?
+stream:   A cat tastes sweet and crunchy.   (after 300 ms)
+you:      What color is a parrot?   [held out]
+stream:   A parrot is a place where you can play and drinks.   (after 280 ms)
+you:      Where does a tiger live?
+stream:   A parrot lives in a big, curfowned in a pan and a computer and a big room.   (after 300 ms)
+you:      What does a librarian do?   [held out]
+stream:   A cabrarine is a person who wear by the eatth and heat food.   (after 280 ms)
+you:      Can a duck swim?
+stream:   Yes, a lighr can swim.   (after 220 ms)
+you:      What is a guitar for?   [held out]
+stream:   A giger is a tool used to store things that are good for your hands and a big box that pick or a store or a cold.   (after 320 ms)
+you:      Tell me about elephants.
+stream:   Puitars sweet and juicy fangers and strong animals that live in the wild. They are like big big, strong animals that are very fluffy to a white, and a shoe to help them make it to gardes to come when   (after 340 ms; still talking at 200 characters)
+you:      What sound does a cow make?   [held out]
+stream:   yourshic.A clephant makes a loud, rumbling sound.   (never answered; talked while you typed)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:   A pineapply is a vegetable.   (after 260 ms)
+you:      Thank you!
+stream:   The mode trachs you like to keep your hands with a big bark.   (after 320 ms)
+you:      Good night!
+stream:   I'm light good for you.   (after 300 ms)
+
+you:      Hello!
+stream:   Hello, It's a special big then eat it in your friend.   (after 340 ms)
+you:      What does a cat eat?
+stream:   A cat eats fish and a colorm.   (after 280 ms)
+you:      What color is a parrot?   [held out]
+stream:   A cat tastes sweet and treat.   (after 280 ms)
+you:      Where does a tiger live?
+stream:   A paget lives in the world.   (after 260 ms)
+you:      What does a librarian do?   [held out]
+stream:   A carror is a color that is usually meder and a motho and white or braging.   (after 300 ms)
+you:      Can a duck swim?
+stream:   Yes, a picarn is a big, round fasty to make you want to do.   (after 320 ms)
+you:      What is a guitar for?   [held out]
+stream:   A duck is a big cat that is blue and cook for eating things like food, like a big, open for hard.   (after 300 ms)
+you:      Tell me about elephants.
+stream:   Wuck is a special mase made from flour, water, and other stores that live in the ocean.   (after 320 ms)
+you:      What sound does a cow make?   [held out]
+stream:   A guitar farms are eaten and small animals like meats, sweet and flowers.   (after 300 ms)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:   A clam is a vegetable.   (after 300 ms)
+you:      Thank you!
+stream:   I'm so really big ball of plants that can be a great soup.   (after 320 ms)
+you:      Good night!
+stream:   I'm here to help you with your red when you help you breathe.   (after 320 ms)
+
+PART 3: follow-ups ("it" or "they" for the subject of the line before).
+
+you:      What does a cat eat?
+stream:   A capcorn tastes sweet and trouse where they help people see things on their cars.
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   A cat tastes sweet and a big boat that can be to to the come to help people with their body.
+
+you:      What does a cat eat?
+stream:   A cat eats plants and many toils.
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   A cat eats grass and leaves.
+
+you:      Tell me about elephants.
+stream:   Popchrow is a type of fabric that is made from flour, which is a type of furny and a sweet treat tall and strong and heat fords.
+you:      What color is it?
+stream:   A mophon is a troe to see when you want to be reading and make you want to make to make it can be found in the ocean.
+
+you:      Tell me about elephants.
+stream:   Hlephands are small animals that live in the wild. They are lot of stars and they are some fresh and can be a sound.
+you:      What color is it?
+stream:   Allphanos can be used to make fun to something on the hasple.
+
+you:      Who works at the bakery?
+stream:   The baker water has a big book and a big tround that helps us grow where you can hear the sound.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   The boke starish is a big boat that helps us work and the beautiful spows.
+
+you:      Who works at the bakery?
+stream:   The bakery is fluffy white spriaking on the wrater and the stories of the bear.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   At the bakery, you can see a big, cloud or a crunchy drink.
+
+you:      What does a farmer do?
+stream:   A farcor is a thick material that use to keep your head and help kids in it.
+you:      What do they wear?
+stream:   A farmer wears a carch and a tapty seed and a shoe on their care.
+
+you:      What does a farmer do?
+stream:   A farmer is a color that is usually made of grass.
+you:      What do they wear?
+stream:   A farmer wears a big tools like a special sound when the lives to help them eat food and learn about the water.
+
+you:      Is an apple good for you?   [held out]
+stream:   An apple is a good source of clay in a special kind of a big, morthroom and then kids to carry things to help care of a big, long and a big, round stay hat a long time.
+you:      What color is it?
+stream:   An apple is a big color.
+
+you:      Is an apple good for you?   [held out]
+stream:   Yes, an apple is a great food to eat it in moderation.
+you:      What color is it?
+stream:   An apple is a big, round from a toy that you can put things in a denker.
+
+you:      What is a hammer for?
+stream:   A hammer is a long, strong, slipper, and a big, round fruit that is a small container with a baga.
+you:      Who uses it?
+stream:   A hammer is used by people who are colors and grows on the water.
+
+you:      What is a hammer for?
+stream:   A hammer is a green color.
+you:      Who uses it?
+stream:   A hammer is used by people who are piece of plants and carrition is used to store their hands or the Earth's clicking.
+
+you:      Tell me about penguins.   [held out]
+stream:   A ponguron is a big, fluffy flower made from wheat from the sun. It's usually round or plastic.
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   A penguine eats small animals like plants and plants.
+
+you:      Tell me about penguins.   [held out]
+stream:   A penguine is a big color that can be black and play.
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   A penguish eats plants and small animals like rubbers.
+
+you:      Tell me about parrots.   [held out]
+stream:   A popcort is a place where you can put out in a strong sauce that you can play with your dogs.
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   A parrot is a color that can be fruits and make it makes the water that helps people wook ereplers.
+
+you:      Tell me about parrots.   [held out]
+stream:   Aarrots are big, round, strong animals that live in the water to show them the ocean. They are not all the doy tall and a type of clothes.
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   A parrot is a musical instrument that can be hard holder or strong and has a small dessert that can be eaten food.
+
+you:      Tell me about guitars.   [held out]
+stream:   Goitars are like little sounds where we can play with their body that you can rook a long different sound.
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   A guitars is a place where you can put things around and can grow up to the pord of the water.
+
+you:      Tell me about guitars.   [held out]
+stream:   Cuitars are a type of food that comes from a part of a helper and a safe place to a sweet to help you to your hair.
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   A guitars is a strong mather that holds the weather that we can play in the sun.
+
+you:      What does a librarian wear?   [held out]
+stream:   A librarow is a small barmer who plays the legs of the sun and the sun.
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   A librarion is a big, round ball of clothing that helps us brown on the water.
+
+you:      What does a librarian wear?   [held out]
+stream:   A librarow is a piece of factation or a compantact and screen.
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   A libraro is a big, red or gray color.
+
+PART 2 measures: {"session_real_words_pct": 92.38, "session_finished_pct": 95.83, "session_answers": 24}
+
+tested
+exit=0

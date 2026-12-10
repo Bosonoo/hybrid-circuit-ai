@@ -1,0 +1,2 @@
+stream_shared_H_s1 | stream.py all --seed 1 --run stream_shared --lanes shared --reset 0.05 --batch 32 --chunk 16 --gpu-mem-gb 1.8
+END

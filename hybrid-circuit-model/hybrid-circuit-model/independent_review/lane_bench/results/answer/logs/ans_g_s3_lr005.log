@@ -1,0 +1,23 @@
+answer_gru_s3_lr005: GRU with 768 hidden units, 1,970,752 trainable (the circuit has 1,971,202); 185 updates per pass, 1850 planned; floor 3.236 bits/char
+after 1.00 passes: held-out 2.496 bits/char
+update    200/1850  pass  1.08  train 3.094 bits/char    0.4 min
+after 2.00 passes: held-out 1.994 bits/char
+update    400/1850  pass  2.16  train 2.137 bits/char    0.8 min
+after 3.00 passes: held-out 1.804 bits/char
+update    600/1850  pass  3.24  train 1.805 bits/char    1.2 min
+after 4.00 passes: held-out 1.646 bits/char
+update    800/1850  pass  4.32  train 1.646 bits/char    1.5 min
+after 5.00 passes: held-out 1.568 bits/char
+update   1000/1850  pass  5.41  train 1.551 bits/char    1.9 min
+after 6.00 passes: held-out 1.518 bits/char
+update   1200/1850  pass  6.49  train 1.487 bits/char    2.3 min
+after 7.00 passes: held-out 1.483 bits/char
+update   1400/1850  pass  7.57  train 1.446 bits/char    2.6 min
+after 8.00 passes: held-out 1.462 bits/char
+update   1600/1850  pass  8.65  train 1.417 bits/char    3.0 min
+after 9.00 passes: held-out 1.444 bits/char
+update   1800/1850  pass  9.73  train 1.398 bits/char    3.4 min
+update   1850/1850  pass 10.00  train 1.395 bits/char    3.5 min
+after 10.00 passes: held-out 1.435 bits/char
+done: held-out 1.435 bits/char in 3.5 min
+exit=0

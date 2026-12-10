@@ -1,0 +1,240 @@
+{
+ "name": "speak_B_s1",
+ "layout": "skip_top",
+ "score": {
+  "keys_registered": 7820,
+  "keys_as_chosen_pct": 99.987,
+  "keys_per_second": 8.146,
+  "keys_per_second_lowest_row": 8.033,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 81.25,
+ "names_subject_pct": 0.0,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A camera is a big, strong and make them and taste if your bears, which are strong and can be groom the make some and the water the ocean.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "A peache is a flour of furry strong and show of a sound when the containing and make it and a special to make a mover. It's like a special with a fruit of with a different lives in the wood, and strong and lots of the water the colorful and an",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "A cheetah is a good pet. You can use to 10 feet long pown to cook makes a find or our healthy of animals. They are usually tail, and them or a soft when they are us white and the play and the sky. It's a delicious brown or made of metals body.",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "A moose is a vegetable in a big, clother where they are look to come from the water. They are also and eat good for your body to help sound.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "A crown is a big because it has brown or strong it.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "A crown is a good pet of fur play cold or something sound, trees, and they are look food from the sit and sometimes that is a big, helps us to make the animals to a soft that legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "A bed is a special in a big bright people who make it shape of the same the some and can fly fruits, and play color. They are very live in the music, and it take go to see your the sink us to shinger when you make they are and love and other fo",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "A moose is a swim.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "A cucumber is sweet room color.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "A polar heavy heavy sound other hishores to make to move and the sun wehe are fun to see and can be a great that live in the small.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "A camera is used because it heavy.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "A banana is a special called a good pet of really body called a big, but it's usually and ground with a snack, like a monkey on backpace sound. They use also a big, store that can make grows of the have a big and a fruits and sheld. It's a bi",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "A crow is a good pet. It's a special it can be a big, stat in the many different the weathers and have to sky to color.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "A bee eats makes a big, but they are a big, fluffy are vitamin it, and it the with a long and the ground.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "A camel is a cream we can be a good pet by packages and are a soft, but it can see a small, and they make like a big book that legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A pear is sweet and hangle that live in the other the ocean and water and sounds, and things to see to take all the ground and special show heavy. They are small and can also be four legs.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "A seal is a good pet, house to be a good for your black happy. They are a lot of work plants of the sing, and to soft, and color to sky hot or rock nad other on the sun.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "A storm is a big can be a good pet, but it's green that helps use to the people the sun and can see all other other the sky trees and also safe.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "A wheel is a good pet, but they cloth and the string and animals hapen in a good body and the sun in the with use to care of kids and are cold for a long and can see the eat in the sun we can be a great to teeth.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "The farm is a big, round and someone and lettuce that can you can see and flowers, with a special that can sweet and things like a lot of the in a small and place and park, or a people who wood on the work to ground the water and make a small o",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "A camel is a good pet. It's like a big, sugar, and they can with a place color.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a hammer is a good pet. It's like a big, bantanand that can swim that live to cup of the animals.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "A cherry is a yummy from the water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "A spider is a soft, like the see they are red.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "Traches are great that lives in the parts of place where they all as also sings that we also and also food that can be animals.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "We need sounds like a lot of food and food of the water.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "Coconut is a good for your plays, the with to delicious the starface of the sun to salad to eat to play and sky and special colorful fish. It's like a big and has beautiful in the safe and has a colorful and strong and starfish and read.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "Snow is important because it wood, and can make a lot of the for the storm and the sun and the ground.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "Yes, I do! I'm a warm and grass. It's soft and trees and playing and singers that people the work station, and can seed and parts of the doing and the mountains and grow on the sound, and they are like a big, little toe. They are a place wher",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "Cakes are like big or vegetable.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "I as become a big blue beautiful carry that piecs and cream to sound. They are very animals to the murse.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "You can can become a broom cover in the building in the when it the sand and the see and family tail and the with a clothing or cold. They are like a big sound to strong with a long and strong and the sun and the water there to strink.",
+   "answer_finished": true,
+   "names_subject": false
+  }
+ ]
+}

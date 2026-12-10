@@ -1,0 +1,10 @@
+00:10:16 speak E seed 1
+[speak E s1] {"keys_registered": 7885, "keys_as_chosen_pct": 99.987, "keys_per_second": 8.214, "keys_per_second_lowest_row": 8.1, "stalls": 0, "rows": 32}  names the subject 91.67%
+  Q: Is an ant a good pet?
+  typed: Yes, an ant a good pet.
+  Q: How big is a bat?
+  typed: A bat is big carry about be animal like a special ball animal or parting and special or animals.
+  Q: Can a bear swim?
+  typed: Yes, a bear can swim.
+spoken
+exit=0

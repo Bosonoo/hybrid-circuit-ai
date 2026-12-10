@@ -1,0 +1,726 @@
+{
+ "G": {
+  "new pairing @ 0.02": {
+   "names_subject_pct": 13.96,
+   "real_words_pct": 98.15,
+   "first_words": [
+    [
+     "The",
+     109
+    ],
+    [
+     "A",
+     62
+    ],
+    [
+     "You",
+     39
+    ],
+    [
+     "Yes,",
+     19
+    ],
+    [
+     "People",
+     12
+    ],
+    [
+     "It's",
+     10
+    ]
+   ],
+   "teacher_first_words": [
+    [
+     "A",
+     111
+    ],
+    [
+     "Yes,",
+     30
+    ],
+    [
+     "The",
+     23
+    ],
+    [
+     "You",
+     15
+    ],
+    [
+     "People",
+     10
+    ],
+    [
+     "An",
+     4
+    ]
+   ],
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "The space is a big bow in the water."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "You can pet you for a water and the fish and the fish and strong and strong and strong and strong and strong and strong and strong and strong and strong and strong and strong and strong and strong an"
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Yes, a beat has a big boat that can be a big place where you can stidy to make your food."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beat has four legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A beet is a big sound when it makes a lot of tools like a big building or a big building or a big building or a big building or a big building or a big building or a big building."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "A bustle is a big book that is usually made of water and it's a big book that is usually made of water and it's a big book that is usually made of water and the sound."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "A camer has four legs."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "The ocean is a big book that you can ster in the sky and the sound of the sky."
+    }
+   ]
+  },
+  "new subject @ 0.02": {
+   "names_subject_pct": 0.0,
+   "real_words_pct": 97.74,
+   "first_words": [
+    [
+     "The",
+     81
+    ],
+    [
+     "A",
+     62
+    ],
+    [
+     "You",
+     40
+    ],
+    [
+     "Yes,",
+     16
+    ],
+    [
+     "People",
+     9
+    ],
+    [
+     "It's",
+     5
+    ]
+   ],
+   "teacher_first_words": [
+    [
+     "A",
+     106
+    ],
+    [
+     "Yes,",
+     31
+    ],
+    [
+     "You",
+     17
+    ],
+    [
+     "The",
+     9
+    ],
+    [
+     "Winter",
+     6
+    ],
+    [
+     "At",
+     5
+    ]
+   ],
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A bison is a place where you can put the sound or a strong and a strong and a strong and the store."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "A bison lives in a big cook or a big books."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "A bison makes a loud, shirt or a place called a \"wiother."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "You can be a good source of the room and the sounce of the room to be a tool that you can wear the room to make your food to eat."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "The bark is a big book that you can play or brown or black or a big books."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "You can pet you for a lot of a big book of a big book of the fish and flowers to make your favorite toys and strong and strong and strong and strong and strong and strong and strong and strong and st"
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "The sun is a place where people go to the air in the sky. They are like a big body of the stars that help us with a big book of the start that you can play with their food. It's like a big body of th"
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "Bet the sore to be a good source of the room and the sky."
+    }
+   ]
+  },
+  "new pairing @ 0.5": {
+   "names_subject_pct": 11.7,
+   "real_words_pct": 92.49,
+   "first_words": [
+    [
+     "The",
+     101
+    ],
+    [
+     "A",
+     60
+    ],
+    [
+     "You",
+     36
+    ],
+    [
+     "It's",
+     15
+    ],
+    [
+     "Yes,",
+     14
+    ],
+    [
+     "People",
+     12
+    ]
+   ],
+   "teacher_first_words": [
+    [
+     "A",
+     111
+    ],
+    [
+     "Yes,",
+     30
+    ],
+    [
+     "The",
+     23
+    ],
+    [
+     "You",
+     15
+    ],
+    [
+     "People",
+     10
+    ],
+    [
+     "An",
+     4
+    ]
+   ],
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "The son you play a good pet if you can wel hold a lot of play."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "The sure is made of pasta, and they are good for you're find and it and friends that leoke beat the earth and the fish and rus. It helps people with stay of and it needs to be and they are tooms."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "You can be a big tangy that you put it to and white or a choto and make things and help you find the room."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beaver has two legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A beet is a colorful and colorful trains that helps us warm to grow under the sound."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "The books at the bush that has a big blue and the bus store."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "A camer is a brown color."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "The ocean is a big book that you can sty things like a big hot water or a big big and a big hole in the sky."
+    }
+   ]
+  },
+  "new subject @ 0.5": {
+   "names_subject_pct": 0.44,
+   "real_words_pct": 92.4,
+   "first_words": [
+    [
+     "The",
+     70
+    ],
+    [
+     "A",
+     57
+    ],
+    [
+     "You",
+     38
+    ],
+    [
+     "It's",
+     16
+    ],
+    [
+     "Yes,",
+     10
+    ],
+    [
+     "I",
+     7
+    ]
+   ],
+   "teacher_first_words": [
+    [
+     "A",
+     106
+    ],
+    [
+     "Yes,",
+     31
+    ],
+    [
+     "You",
+     17
+    ],
+    [
+     "The",
+     9
+    ],
+    [
+     "Winter",
+     6
+    ],
+    [
+     "At",
+     5
+    ]
+   ],
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A brishe is a place where people go to do roiny feel to a computer for a place called a computers."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "A bis trich is a place where you can store or a restarion."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "A bison makes a loud, things to show the lights of the sky."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "You can see a big big but it's carry and sweet and the round."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "The books are big, sorn the sea holders and the sky and learn about the sky."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "Bluck is like a big, red for a ground deciaily."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "The bish space is a place where you can suary and have fun to a houde."
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "Beo stimm has a friendly and can be filled food nace of the farmon."
+    }
+   ]
+  }
+ },
+ "H": {
+  "new pairing @ 0.02": {
+   "names_subject_pct": 27.17,
+   "real_words_pct": 98.71,
+   "first_words": [
+    [
+     "The",
+     115
+    ],
+    [
+     "I",
+     61
+    ],
+    [
+     "You",
+     53
+    ],
+    [
+     "It's",
+     20
+    ],
+    [
+     "They",
+     7
+    ],
+    [
+     "Suram",
+     4
+    ]
+   ],
+   "teacher_first_words": [
+    [
+     "A",
+     111
+    ],
+    [
+     "Yes,",
+     30
+    ],
+    [
+     "The",
+     23
+    ],
+    [
+     "You",
+     15
+    ],
+    [
+     "People",
+     10
+    ],
+    [
+     "An",
+     4
+    ]
+   ],
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "It's a big, strong animal that can be used in many dishes."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "I can help you with your friends and sometimes in the sky."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "You can put the sun and they can be used in many different colors and they can be used in someone with a big body and a big body."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "You can play with your favorite toys and salads."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "The bee swim in a big body of water and can be eaten or a special body."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "The sea or a tree in the sky."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "The camel is a big body of water that can be used to make the mountains and make it to make sure the animals and the sun and the sun is strong."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "The cat is a big body of water that can be used to make the room in a big body."
+    }
+   ]
+  },
+  "new subject @ 0.02": {
+   "names_subject_pct": 22.81,
+   "real_words_pct": 97.92,
+   "first_words": [
+    [
+     "The",
+     101
+    ],
+    [
+     "I",
+     49
+    ],
+    [
+     "You",
+     48
+    ],
+    [
+     "It's",
+     14
+    ],
+    [
+     "A",
+     6
+    ],
+    [
+     "They",
+     3
+    ]
+   ],
+   "teacher_first_words": [
+    [
+     "A",
+     106
+    ],
+    [
+     "Yes,",
+     31
+    ],
+    [
+     "You",
+     17
+    ],
+    [
+     "The",
+     9
+    ],
+    [
+     "Winter",
+     6
+    ],
+    [
+     "At",
+     5
+    ]
+   ],
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A bird eats heavy and sometimes it's a big birds of the tools to help them make the room of the tools to help the sun and the sun and the sun is strong."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "I can help you with the sead on the sead on the sead or a special place called a sters."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "The bird is a big body of water that is usually made of water and makes the sun."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "Yes, a bird can be a tool that can be used in many different colors and they can be used in someone with a store or a sport."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "The bird is a big body of water that can be used to make the body of the air the air in the sky."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "I can help you with your friends and sometimes in the sky."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "I can help you with your bory of the toy the toy the toy the toy the toy the toy the toy toy the toy toy the toy toy the toy toy toy the toy toy toy the toy toy toy toy toy toy toy toy toy toy toy to"
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "The bird is a big body of water that can be used to make things like toys, bit of the right to store and the sea."
+    }
+   ]
+  },
+  "new pairing @ 0.5": {
+   "names_subject_pct": 20.38,
+   "real_words_pct": 93.23,
+   "first_words": [
+    [
+     "The",
+     103
+    ],
+    [
+     "You",
+     53
+    ],
+    [
+     "I",
+     52
+    ],
+    [
+     "It's",
+     20
+    ],
+    [
+     "They",
+     13
+    ],
+    [
+     "A",
+     5
+    ]
+   ],
+   "teacher_first_words": [
+    [
+     "A",
+     111
+    ],
+    [
+     "Yes,",
+     30
+    ],
+    [
+     "The",
+     23
+    ],
+    [
+     "You",
+     15
+    ],
+    [
+     "People",
+     10
+    ],
+    [
+     "An",
+     4
+    ]
+   ],
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "It's a big, spiny ruchust fish and can be easing and can be used in many dears back."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "The bat is small and can be eater that can be a big body of a big body and has a rook or a big body of water for eating it and the helper and the big books in the sun."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "You can put in my coldes and fish in the air and they can help you find the air."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "I can help you with your toy to the hole in the sky."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "The bees are big and nater and can be for eating it in the sky."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "The letterfly is a container that helps us see the animals and make it to build and sald."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "I can help you with the sky salads with the store by protecting the sky."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "The cat is a big body for the bady of the grass."
+    }
+   ]
+  },
+  "new subject @ 0.5": {
+   "names_subject_pct": 16.67,
+   "real_words_pct": 92.59,
+   "first_words": [
+    [
+     "The",
+     76
+    ],
+    [
+     "I",
+     56
+    ],
+    [
+     "You",
+     43
+    ],
+    [
+     "It's",
+     19
+    ],
+    [
+     "They",
+     10
+    ],
+    [
+     "A",
+     7
+    ]
+   ],
+   "teacher_first_words": [
+    [
+     "A",
+     106
+    ],
+    [
+     "Yes,",
+     31
+    ],
+    [
+     "You",
+     17
+    ],
+    [
+     "The",
+     9
+    ],
+    [
+     "Winter",
+     6
+    ],
+    [
+     "At",
+     5
+    ]
+   ],
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "The bird can be used to carry their head and their hands."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "I can tell us a bird or a big has a safe place to stay healthy."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "I can help you with the hard to show hom water."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "Yes, a birder can be used to make things like minerals."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "The beruce is a big bird."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "I can help you with your from the size of a story prenty bird."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "I can help you with your body that you want to sweet and can be healthy desperies."
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "Poopiss are sweet and can be people with your fond."
+    }
+   ]
+  }
+ }
+}

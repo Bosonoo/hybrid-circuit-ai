@@ -1,0 +1,18 @@
+[circuit_dictate_k26_none_s1] {'task': 'dictate', 'keys': 26, 'lens': [1, 2, 3], 'echo': 'none', 'typed': False, 'window': 40, 'lanes_in': 27}, size 80,296, 1500 updates, 64 words, 2 threads
+    upd   100/1500 loss=3.9766 words_right_pct=0.0 avg=0.0 grad med 1.3286 max 4.5672 clipped 74.0% | 47s
+    upd   200/1500 loss=0.8062 words_right_pct=0.0 avg=0.0 grad med 0.3815 max 1.4581 clipped 5.0% | 95s
+    upd   300/1500 loss=0.1094 words_right_pct=56.25 avg=1.95 grad med 0.1598 max 0.4391 clipped 0.0% | 142s
+    upd   400/1500 loss=0.0330 words_right_pct=75.78 avg=39.06 grad med 0.0453 max 0.3595 clipped 0.0% | 192s
+    upd   500/1500 loss=0.0156 words_right_pct=87.89 avg=75.78 grad med 0.0206 max 0.062 clipped 0.0% | 241s
+    upd   600/1500 loss=0.0094 words_right_pct=87.89 avg=87.89 grad med 0.0203 max 0.0597 clipped 0.0% | 285s
+    upd   700/1500 loss=0.0076 words_right_pct=87.89 avg=87.89 grad med 0.0175 max 0.0629 clipped 0.0% | 323s
+    upd   800/1500 loss=0.0054 words_right_pct=87.89 avg=87.89 grad med 0.0171 max 0.0464 clipped 0.0% | 362s
+    upd   900/1500 loss=0.0036 words_right_pct=87.89 avg=87.89 grad med 0.0196 max 0.0596 clipped 0.0% | 402s
+    upd  1000/1500 loss=0.0031 words_right_pct=87.89 avg=87.89 grad med 0.0123 max 0.0607 clipped 0.0% | 446s
+    upd  1100/1500 loss=0.0026 words_right_pct=87.89 avg=87.89 grad med 0.0148 max 0.0748 clipped 0.0% | 486s
+    upd  1200/1500 loss=0.0024 words_right_pct=87.89 avg=87.89 grad med 0.0115 max 0.0508 clipped 0.0% | 527s
+    upd  1300/1500 loss=0.0022 words_right_pct=100.0 avg=87.89 grad med 0.0143 max 0.0514 clipped 0.0% | 567s
+    upd  1400/1500 loss=0.0017 words_right_pct=100.0 avg=100.0 grad med 0.0135 max 0.0486 clipped 0.0% | 608s
+    upd  1500/1500 loss=0.0014 words_right_pct=100.0 avg=100.0 grad med 0.0055 max 0.0199 clipped 0.0% | 646s
+  => [circuit_dictate_k26_none_s1] 646s unseen: {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "key_before_cue_pct": 0.0, "too_few_keys_pct": 0.0, "too_many_keys_pct": 0.0, "keys_per_second_on_right_words": 7.48, "n": 512}
+exit=0

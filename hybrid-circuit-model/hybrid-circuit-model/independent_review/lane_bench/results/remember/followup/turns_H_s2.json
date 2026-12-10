@@ -1,0 +1,302 @@
+{
+ "name": "followup_H_s2",
+ "arm": "H",
+ "seed": 2,
+ "data": "turns",
+ "temperature": 0.5,
+ "sets": {
+  "new pairing": {
+   "n": 234,
+   "names_subject_pct": 71.79,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 76.07,
+   "first_answer_names_subject_pct": 87.61,
+   "real_words_pct": 94.76,
+   "finished_pct": 91.88,
+   "examples": [
+    {
+     "first": "Where does an ant live?",
+     "said_first": "An ant lives in a mastery green vegetable.",
+     "follow": "Is it a good pet?",
+     "said": "Yes, an ant lives in a big care and can live for a tone.",
+     "full_question": "Is an ant a good pet?"
+    },
+    {
+     "first": "Where does a bat live?",
+     "said_first": "A bat lives in a forest.",
+     "follow": "How big is it?",
+     "said": "A bat is about the size of a small can weigh up to ?00 pounds.",
+     "full_question": "How big is a bat?"
+    },
+    {
+     "first": "How many legs does a bear have?",
+     "said_first": "A bear has four legs.",
+     "follow": "Can it swim?",
+     "said": "A bear can swim, but it needs to friends to make a door that can help you see strong and can make your fish.",
+     "full_question": "Can a bear swim?"
+    },
+    {
+     "first": "Tell me about beavers.",
+     "said_first": "A beaver is like a big, round bail made of clay or a special place with a hind of the sky. It's like a big, round bag, white sound when the with eats apples.",
+     "follow": "How many legs does it have?",
+     "said": "A beaver has 5 legs.",
+     "full_question": "How many legs does a beaver have?"
+    },
+    {
+     "first": "Where does a bee live?",
+     "said_first": "A bee lives in the ocean.",
+     "follow": "What sound does it make?",
+     "said": "A bee makes a loud really sound.",
+     "full_question": "What sound does a bee make?"
+    },
+    {
+     "first": "What does a butterfly eat?",
+     "said_first": "A butterfly eats grass, and its coms food.",
+     "follow": "What color is it?",
+     "said": "A butterfly is red.",
+     "full_question": "What color is a butterfly?"
+    },
+    {
+     "first": "Is a camel a good pet?",
+     "said_first": "Yes, a camel is a good pet. It's a great shale like a big, colorful place when you can pet but it can be used in many diet and can be cood to or in the butchen.",
+     "follow": "What sound does it make?",
+     "said": "A camel makes a loud roar.",
+     "full_question": "What sound does a camel make?"
+    },
+    {
+     "first": "What does a cat eat?",
+     "said_first": "A cat eats flowers and plastic.",
+     "follow": "Where does it live?",
+     "said": "A cat lives in the ocean.",
+     "full_question": "Where does a cat live?"
+    },
+    {
+     "first": "How many legs does a cheetah have?",
+     "said_first": "A cheetah has 10 legs.",
+     "follow": "What color is it?",
+     "said": "A cheetah is a brown color.",
+     "full_question": "What color is a cheetah?"
+    },
+    {
+     "first": "Can a chicken swim?",
+     "said_first": "Yes, a chicken can swim.",
+     "follow": "How many legs does it have?",
+     "said": "A chicken has four legs.",
+     "full_question": "How many legs does a chicken have?"
+    },
+    {
+     "first": "Tell me about cows.",
+     "said_first": "A cows is a type of blue body with lots of things like water the ground in the ground whell yellows and in the ground.",
+     "follow": "What sound does it make?",
+     "said": "A cows makes a sound when it ress.",
+     "full_question": "What sound does a cow make?"
+    },
+    {
+     "first": "What does a crab eat?",
+     "said_first": "A crab eats small animals like maybe trees.",
+     "follow": "What color is it?",
+     "said": "A crab is a red color.",
+     "full_question": "What color is a crab?"
+    },
+    {
+     "first": "What does a crocodile eat?",
+     "said_first": "A crocodile eats plants like cream!",
+     "follow": "Where does it live?",
+     "said": "A crocodile lives in the ocean.",
+     "full_question": "Where does a crocodile live?"
+    },
+    {
+     "first": "Is a crow a good pet?",
+     "said_first": "A crow is a good pet, but it needs to be crows and can be very tall.",
+     "follow": "Where does it live?",
+     "said": "A crow lives in the warm of strong and can help you grow and fish.",
+     "full_question": "Where does a crow live?"
+    },
+    {
+     "first": "Can a deer swim?",
+     "said_first": "Yes, a deer can swim.",
+     "follow": "How big is it?",
+     "said": "A deer is about the size of a small cat.",
+     "full_question": "How big is a deer?"
+    }
+   ]
+  },
+  "new subject": {
+   "n": 207,
+   "names_subject_pct": 61.84,
+   "names_subject_when_turn_before_was_another_pct": 0.0,
+   "names_the_other_subject_then_pct": 72.95,
+   "first_answer_names_subject_pct": 75.85,
+   "real_words_pct": 93.9,
+   "finished_pct": 93.24,
+   "examples": [
+    {
+     "first": "How big is a bird?",
+     "said_first": "A bird is about the size of a percous around 1-2 inches long.",
+     "follow": "What does it eat?",
+     "said": "A birder eats leaves, furnitaring, and small animals.",
+     "full_question": "What does a bird eat?"
+    },
+    {
+     "first": "How big is a bird?",
+     "said_first": "A bird is about the size of a compariag beavon.",
+     "follow": "Where does it live?",
+     "said": "A bird lives in a bird.",
+     "full_question": "Where does a bird live?"
+    },
+    {
+     "first": "Can a bird swim?",
+     "said_first": "No, a bird can't swim, but it can't swim.",
+     "follow": "What sound does it make?",
+     "said": "A bird makes a loud roar.",
+     "full_question": "What sound does a bird make?"
+    },
+    {
+     "first": "How many legs does a bird have?",
+     "said_first": "A bird has 4 legs.",
+     "follow": "Can it swim?",
+     "said": "Yes, a bird can swim.",
+     "full_question": "Can a bird swim?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bird lives in a fields and when it ress.",
+     "follow": "What color is it?",
+     "said": "A bird is a color that is a big color.",
+     "full_question": "What color is a bird?"
+    },
+    {
+     "first": "Where does a bird live?",
+     "said_first": "A bird lives in the ocean.",
+     "follow": "How big is it?",
+     "said": "A big is about the size of a small care of a marmer.",
+     "full_question": "How big is a bird?"
+    },
+    {
+     "first": "Is a bird a good pet?",
+     "said_first": "Yes, a bird can be a good pet.",
+     "follow": "Tell me more about them.",
+     "said": "A bird can be a good pet bucks that help us carry things like soft, cut into a fire.",
+     "full_question": "Tell me about birds."
+    },
+    {
+     "first": "What sound does a bird make?",
+     "said_first": "A bird makes a loud roar.",
+     "follow": "Is it a good pet?",
+     "said": "Yes, a bird is a great pet.",
+     "full_question": "Is a bird a good pet?"
+    },
+    {
+     "first": "Tell me about birds.",
+     "said_first": "Birds are like big places that live in the ocean. They are small, and in the ground and can be fluir that are grown and have a big has a light things that the kids of a fish.",
+     "follow": "How many legs does it have?",
+     "said": "A birds has four legs.",
+     "full_question": "How many legs does a bird have?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A hippo is like a big box with money in my holes.",
+     "follow": "What does it eat?",
+     "said": "A hippo eats fruit.",
+     "full_question": "What does a hippo eat?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "Yes, a hippo is a good pet.",
+     "follow": "Where does it live?",
+     "said": "A hippo lives in the ocean.",
+     "full_question": "Where does a hippo live?"
+    },
+    {
+     "first": "Is a hippo a good pet?",
+     "said_first": "Yes, a hippo is a good pet.",
+     "follow": "What sound does it make?",
+     "said": "A hippo makes a \"pron-short.",
+     "full_question": "What sound does a hippo make?"
+    },
+    {
+     "first": "What sound does a hippo make?",
+     "said_first": "A hippo makes a creature sound.",
+     "follow": "Can it swim?",
+     "said": "Yes, a hippo can swim.",
+     "full_question": "Can a hippo swim?"
+    },
+    {
+     "first": "What does a hippo eat?",
+     "said_first": "A hippo eats ares, like a big, loug, that is made of plastic on the ground.",
+     "follow": "What color is it?",
+     "said": "A hippo is a white or brown color.",
+     "full_question": "What color is a hippo?"
+    },
+    {
+     "first": "Where does a hippo live?",
+     "said_first": "A hippo lives in the scales on the size and water.",
+     "follow": "How big is it?",
+     "said": "A hippo is about the size of a small dog.",
+     "full_question": "How big is a hippo?"
+    }
+   ]
+  }
+ },
+ "session": {
+  "takes": 16,
+  "turns": 12,
+  "subject_lines": 9,
+  "names_subject_in_session_pct": 68.06,
+  "names_subject_from_rest_pct": 88.19,
+  "loops_pct": 13.02,
+  "loops_from_rest_pct": 3.47,
+  "real_words_pct": 92.49,
+  "finished_pct": 89.58,
+  "examples": [
+   {
+    "q": "Hello!",
+    "said": "Hello! I'm here to help you with any help."
+   },
+   {
+    "q": "What does a cat eat?",
+    "said": "A cat eats plants, like grasses and leaves."
+   },
+   {
+    "q": "What color is a parrot?",
+    "said": "A parrot is a green and white."
+   },
+   {
+    "q": "Where does a tiger live?",
+    "said": "A tiger lives in the ocean."
+   },
+   {
+    "q": "What does a librarian do?",
+    "said": "A librarian is a place where people make them reads to make sure cheese and water."
+   },
+   {
+    "q": "Can a duck swim?",
+    "said": "Yes, a duck can swim."
+   },
+   {
+    "q": "What is a guitar for?",
+    "said": "A guitarian is a place where people can stirron and have food for a finery."
+   },
+   {
+    "q": "Tell me about elephants.",
+    "said": "A guitar is a container who helps the music, like a people who help people for food for your and for a container that can grow or a finer. It's a ster that can be a ster that can be a destar a destar"
+   },
+   {
+    "q": "What sound does a cow make?",
+    "said": "A cow makes a container sound."
+   },
+   {
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "said": "A pinea is a fruit."
+   },
+   {
+    "q": "Thank you!",
+    "said": "I'm fain in the ground."
+   },
+   {
+    "q": "Good night!",
+    "said": "Good night, you need to be a good per."
+   }
+  ]
+ }
+}

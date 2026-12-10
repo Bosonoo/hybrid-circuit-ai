@@ -1,0 +1,32 @@
+﻿
+2354 questions: 1855 practice, 269 new pairings, 230 new subjects; 50 small-talk lines (practice) and 8 new ones
+  practice 16/1905 questions, 160 answers kept, 0 dropped, 0.6 min
+  practice 176/1905 questions, 1757 answers kept, 3 dropped, 3.5 min
+  practice 336/1905 questions, 3357 answers kept, 3 dropped, 6.4 min
+  practice 496/1905 questions, 4951 answers kept, 9 dropped, 9.3 min
+  practice 656/1905 questions, 6547 answers kept, 13 dropped, 12.0 min
+  practice 816/1905 questions, 8144 answers kept, 16 dropped, 14.7 min
+  practice 976/1905 questions, 9743 answers kept, 17 dropped, 17.4 min
+  practice 1136/1905 questions, 11343 answers kept, 17 dropped, 20.2 min
+  practice 1296/1905 questions, 12943 answers kept, 17 dropped, 23.0 min
+  practice 1456/1905 questions, 14541 answers kept, 19 dropped, 25.7 min
+  practice 1616/1905 questions, 16138 answers kept, 22 dropped, 28.4 min
+  practice 1776/1905 questions, 17738 answers kept, 22 dropped, 31.0 min
+{"practice_questions": 1855, "small_talk_lines": 50, "practice_answers": 19523, "dropped_answers": 27, 
+"test_questions": 504, "by_set": {"new pairing": 268, "new subject": 228, "small talk new": 8}, "text_chars": 2493850, 
+"test_chars": 59669, "test_share": 0.0239, "teacher_names_subject_pct": {"new pairing": 98.5, "new subject": 98.7}, 
+"minutes": 37.0, "teacher": "SmolLM2-360M-Instruct", "system_prompt": "You are a friendly helper talking with a young 
+child. Answer in one or two short, simple sentences.", "samples_per_question": 10}
+  Q: Where does a mouse live? | A: A mouse lives in the ground, under the tree, or in a hole.
+  Q: How big is a worm? | A: A worm is about 1/2 inch long.
+  Q: Can a sheep swim? | A: Yes, a sheep can swim, but it's not like a dog or a cat. Sheep are from a different family 
+and have special feet that help them move easily on land and in water.
+  Q: How big is a worm? | A: A worm is about the size of a grain of rice.
+  Q: Tell me about the garden. | A: The garden is a big green place where flowers, fruits, and vegetables grow. It's 
+full of sunshine and feels cozy under the warm sun. You can play there and even help your mommy and daddy plant some 
+seeds.
+  Q: Tell me about worms. | A: Worms are tiny, round animals that live in the ground. They have a long, tube-like body 
+and a special way of moving around.
+exit=0
+
+

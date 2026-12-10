@@ -1,0 +1,18 @@
+22:27:32 test C seed 1
+[C s1] new pairing: {"n": 268, "own_cheaper_pct": 63.06, "bits_per_char_own": 1.4801, "bits_per_char_other": 1.4919, "subject_saving_bits": 0.513, "n_subject": 264, "own_cheaper_than_other_pattern_pct": 86.94, "names_subject_pct": 0.75, "names_subject_when_asked_about_another_pct": 0.37, "names_the_other_subject_when_asked_about_it_pct": 0.37, "real_words_pct": 95.36, "answer_chars_median": 136.0}
+[C s1] new subject: {"n": 228, "own_cheaper_pct": 50.88, "bits_per_char_own": 1.8229, "bits_per_char_other": 1.8232, "subject_saving_bits": 0.056, "n_subject": 225, "own_cheaper_than_other_pattern_pct": 89.47, "names_subject_pct": 2.19, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.0, "real_words_pct": 95.57, "answer_chars_median": 126.0}
+[C s1] new pairing, 1 s of silence: {"own_cheaper_pct": 64.55, "bits_per_char_own": 1.4815, "bits_per_char_other": 1.4927, "subject_saving_bits": 0.492, "n_subject": 264, "names_subject_pct": 1.12, "names_subject_when_asked_about_another_pct": 0.0}
+[C s1] new pairing, 2 s of silence: {"own_cheaper_pct": 62.69, "bits_per_char_own": 1.4838, "bits_per_char_other": 1.4945, "subject_saving_bits": 0.465, "n_subject": 264, "names_subject_pct": 1.12, "names_subject_when_asked_about_another_pct": 0.37}
+[C s1] new pairing, 5 s of silence: {"own_cheaper_pct": 60.45, "bits_per_char_own": 1.4868, "bits_per_char_other": 1.4967, "subject_saving_bits": 0.415, "n_subject": 264, "names_subject_pct": 0.75, "names_subject_when_asked_about_another_pct": 0.75}
+  Q: Is an ant a good pet?
+  A: Yes, a chicken is a small high and strupping with the water or a lot of fun and make it can be a shover that helps you can be a strong, in the sun it or something them in the sky.
+  Q: How big is a bat?
+  A: A pig is a big sound in the sometem and a special and the creamy fruits and sour store that helps us seeday fish that live in the resting and also starful and animals and they can be a fire or the sc
+  Q: Can a bear swim?
+  A: Yes, a camel is a big dog and it work and can see it need that can swim. We need they're lot of the sand.
+  Q: How many legs does a beaver have?
+  A: A shoe you have a big bat in the water. It is small food and a fruit to helps people who make bright of the sure the take water of the small forest to superite and make them sound to see in the sing
+  Q: What sound does a bee make?
+  A: A crabot is a big, take stating that helps they can be a soft place that has like a good of mix the sing them grow the victure to bears.
+tested
+exit=0

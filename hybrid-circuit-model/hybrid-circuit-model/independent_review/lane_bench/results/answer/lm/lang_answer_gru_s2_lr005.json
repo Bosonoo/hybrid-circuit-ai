@@ -1,0 +1,99 @@
+{
+  "name": "answer_gru_s2_lr005",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 3.164285440702696,
+      "held_out_bits": 2.4545142901571175,
+      "seconds": 22.187605400016764
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 2.1943828201293947,
+      "held_out_bits": 1.9658742703889545,
+      "seconds": 42.89670290000504
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.840454186797142,
+      "held_out_bits": 1.7736194259242009,
+      "seconds": 63.27247550000902
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.6764448940753938,
+      "held_out_bits": 1.646388198200025,
+      "seconds": 83.76884100001189
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.5775282794237138,
+      "held_out_bits": 1.5961097290641384,
+      "seconds": 104.0852070999972
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.512201333642006,
+      "held_out_bits": 1.5167167218107926,
+      "seconds": 124.54664070002036
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.465919555425644,
+      "held_out_bits": 1.474125520179146,
+      "seconds": 144.92569760000333
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.4327097237110138,
+      "held_out_bits": 1.4508317081551803,
+      "seconds": 165.7119357000047
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.4088793820142747,
+      "held_out_bits": 1.4364492203059949,
+      "seconds": 186.61568280000938
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.3925520759820937,
+      "held_out_bits": 1.4257453429071527,
+      "seconds": 207.13028080001823
+    }
+  ],
+  "held_out_bits": 1.4257453429071527,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 207.13256379999802,
+  "finished": true,
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.005,
+    "seed": 2,
+    "vocab": 64
+  },
+  "sample": "Once upon a time with your keep your buckets, which is the earthoute or yellow, or places.\n\nQ: What sound does a phone help live?\nA: A special carries in come from the ground.\n\nQ: Who uses a sere?\nA: A bear is a tool that helps theighter.\n\nQ: Where does a dancer for?\nA: A flown nigg, lots of calsed and wear.\n\nQ: Wh"
+}

@@ -1,0 +1,272 @@
+Conversation with H (seed 1, data turns), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+GRU:     Hello! How can I help you today?
+GRU:     Hello! How can I help you today?
+
+you:      How are you?
+GRU:     I'm soury to help you with your nows, and then a field.
+GRU:     Yes, I ald you are you brown or rain.
+
+you:      What is your name?
+GRU:     I lame a distin by making you what it makes your flies or a special box that you're special boxe to some head.
+GRU:     I like by trees, sound, and you can grow up to make in the sark.
+
+you:      What does a cat eat?
+GRU:     A cat eats grass and plants.
+GRU:     A cat eats plankton and sweet.
+
+you:      Where does a tiger live?
+GRU:     A tiger lives in the woods and animals.
+GRU:     A tiger lives in the ocean.
+
+you:      What sound does a cow make?   [held out]
+GRU:     A cow makes a cows, sound.
+GRU:     A cow makes a chirping sound.
+
+you:      Can a duck swim?
+GRU:     Yes, a duck can swim.
+GRU:     Yes, a duck can swim.
+
+you:      What color is a banana?   [held out]
+GRU:     A banana is a red or brown color.
+GRU:     A banana is a brown color.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Apple is good for you, it's good for you.
+GRU:     Yes, an apple is a good source of fith in a paranof lakes.
+
+you:      What is a hammer for?
+GRU:     A hammer is a small, fereety animal that people use to store things meals and stall things to cook and comfortable parts or store.
+GRU:     A hammer is a small animal that helps people go to read and learn new things.
+
+you:      What does a doctor do?   [held out]
+GRU:     A doctor meselvests a special meat to help them warm and pacto them.
+GRU:     A doctor helps you use to cook and can for their hands and food to cook and to find them to gat.
+
+you:      Who works at the bakery?
+GRU:     The bakery has a friendly person who helps people sound when they are sound of the water plants, like the cookiss, and the bakery the bakery.
+GRU:     The bakery has a big bakes of work on the baker.
+
+you:      Why is the sun important?
+GRU:     The sun is important because it is made from milk, sugar, and even milk and sometimes it and also make it important for carrots.
+GRU:     The sun is important because the sun is room and the Earth's strong.
+
+you:      Tell me about elephants.
+GRU:     Alephants are a type of furniture that lives in the ocean. They have a big house that people use to carry things like soin by a computer.
+GRU:     Elephants are big, strong mallet that people use to protect their favorite things that protect their feet to make the hones and fun things like toys.
+
+you:      What color is a zebra?
+GRU:     A zebra is a black and white formed with a bag to show they help us keep them warm and can help you stay healthy.
+GRU:     A zebra is a blue color.
+
+you:      What does a farmer do?
+GRU:     A farmer is a person who helps paper and care to kies.
+GRU:     A farmer is a person who helps people fun to cook food for people to eat.
+
+you:      Where do you keep a toothbrush?
+GRU:     You can find a toothbrush in a big, open area to wear on it.
+GRU:     You keep a toothbrush in your pocket.
+
+you:      What is cheese made from?
+GRU:     Cheese is made from sugar, but a little sillar, that people eat from the sug.
+GRU:     Cheese is made from caramal squeak.
+
+you:      Good night!
+GRU:     Good night, sweetie. I'm here to help you with your toys and about the water.
+GRU:     Good night! How or woadd for you!
+
+you:      Thank you!
+GRU:     I'm in a special box that a special sow that's a special something that's cooking and cold becimet.
+GRU:     Yes, I'm here to help you with your questions, and they are very tasty.
+
+you:      What does a penguin eat?   [held out]
+GRU:     A penguin eats fish, and its peasting and small animals like flowers.
+GRU:     A penguin eats plants like all etranstains, which are small time.
+
+you:      What color is a parrot?   [held out]
+GRU:     A parrot is red.
+GRU:     A parrot is a color that is a big parrot.
+
+you:      What is a guitar for?   [held out]
+GRU:     A guitar is a wheel, string thing that sometimes everyone called a butar or a gumen something then helping them friends.
+GRU:     A guitar is a small movil that people like to people and helps them move things or the sky and the sun.
+
+you:      Tell me about the airport.   [held out]
+GRU:     The airport is a big, flat place where you can put it in your neck. They can be used in many different called a chick.
+GRU:     The airport is a big, sprong animal that people go to space to explore the water. They have a special body of water that you can ride and have fun. They are sweet and can be used for plantt.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pineapple is a fruit.
+GRU:     A pineal is a fruit.
+
+you:      What does a librarian do?   [held out]
+GRU:     A librarian does food and food to eat.
+GRU:     A librarian dows it and plays the liber and help them to the library the usid to friends.
+
+you:      I drew a picture today!   [held out]
+GRU:     Yes, sweetie, I de ricture to meve the picture in the picture of pictures.
+GRU:     Yes, sweetie, I de rainy in picture that is a feel for their light and cool.
+
+you:      Do you like rain?   [held out]
+GRU:     Yes, I do! I like gat!
+GRU:     Yes, I do! It's a great food made from milk.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (practised in runs of up to 3 turns).
+
+you:      Hello!
+GRU:     Hello! How can I help you today?
+you:      What does a cat eat?
+GRU:     A cat eats grass and plants.
+you:      What color is a parrot?   [held out]
+GRU:     A parrot is red.
+you:      Where does a tiger live?
+GRU:     A tiger lives in the ocean.
+you:      What does a librarian do?   [held out]
+GRU:     A hirr has a fries shill that has a big shill to make a shill in the ground and a big hirr shill the coor.
+you:      Can a duck swim?
+GRU:     A duck can swim, bit in the dack and As a the shill and a shill in the dack and can swim.
+you:      What is a guitar for?   [held out]
+GRU:     A duck is a pord in the duck and a plack is a plack for puck tugn the sun.
+you:      Tell me about elephants.
+GRU:     A guita is a mathint is a plack whith region salad and a plack where you can put in the gurad and is usually made of a plack that helps people whe elephy things they can the elephy things that people   [no line break: cut at 200 characters]
+you:      What sound does a cow make?   [held out]
+GRU:     A cow makes a chirpion sound when it whith a plack where you can things it.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A cow make a vegetable or a vegetable.
+you:      Thank you!
+GRU:     Cas a sweet and can a fruit.
+you:      Good night!
+GRU:     Can make a sweet and sweet and juit legg.
+
+you:      Hello!
+GRU:     I'm here to help you with your questions, play games and delicious!
+you:      What does a cat eat?
+GRU:     A cat eats grass and plants.
+you:      What color is a parrot?   [held out]
+GRU:     A parrot is red.
+you:      Where does a tiger live?
+GRU:     A tiger lives in a parrot.
+you:      What does a librarian do?   [held out]
+GRU:     A librar in a parrot called a parrot called a librar and a parrot called a librar or a parrot called a librot.
+you:      Can a duck swim?
+GRU:     A sib can swim in a librot called a librar and a librar tige.
+you:      What is a guitar for?   [held out]
+GRU:     A duck is a small animal that holds and libris or a librar and a lot or a librar or a librar or a track.
+you:      Tell me about elephants.
+GRU:     A guita is a small piece of paper that holds what holds the chat heat hold is a small and a librar and cater and a strong or a small about a librar and a big hold or a small and a librar or a small a   [no line break: cut at 200 characters]
+you:      What sound does a cow make?   [held out]
+GRU:     A cow makes a crufthers sound when it when it rines.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pineapple is a vegetable.
+you:      Thank you!
+GRU:     I'm I can help you with your cows, and It's lot or cows.
+you:      Good night!
+GRU:     I'm I can I and Is.
+
+PART 3: follow-ups; the second line says "it" or "they" for the subject of the first ([held out] on a follow-up: its full question is a test question).
+
+you:      What does a cat eat?
+GRU:     A cat eats grass and leaves.
+you:      Where does it live?   [held out: Where does a cat live?]
+GRU:     A cat lives in a cozy hole in the ground.
+
+you:      What does a cat eat?
+GRU:     A cat eats goats like ants.
+you:      Where does it live?   [held out: Where does a cat live?]
+GRU:     A cat lives in a field with a lot of the Americal recording the tomes and space the roother and playing it friend.
+
+you:      Tell me about elephants.
+GRU:     Elephants are people who make things like with onath places. They have a special seat with a hots of things that hills us and eat food.
+you:      What color is it?
+GRU:     A elephant is a color that is brown and is used to have a long cail.
+
+you:      Tell me about elephants.
+GRU:     Elephants are big, round forests that you can for things and love to play. They have a long tail of many different places like grass, like a big sour, shint and a bater.
+you:      What color is it?
+GRU:     A elephant is a big cat.
+
+you:      Who works at the bakery?
+GRU:     The bakery is a big place where the bakery of the bakery to show the bakery or and the bakery.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+GRU:     At the baker can see minking, the sand of the bakery the Earth's salad, and the custle.
+
+you:      Who works at the bakery?
+GRU:     The bakery is a place where people store things like cars, like a big compontable on their bake.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+GRU:     At the bakery in the bakerabor of the bakery of the sky, and sometimes easilate.
+
+you:      What does a farmer do?
+GRU:     A farmer is a place where you can sweet and have fun.
+you:      What do they wear?
+GRU:     A farmer wears a building with a button to the farmer that helps us see things that are see.
+
+you:      What does a farmer do?
+GRU:     A farmer has a lot of delicious mathrichows that people use to create strings and mixing children.
+you:      What do they wear?
+GRU:     A farmer wears a strowl to show they have flowers, like a special surface of and a strong animals.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, an apple is good for you. It's a great source of fabric, and they help keep you food to bay many things and healthy.
+you:      What color is it?
+GRU:     An apple is a big, round ball or plastic and a little bird.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, an apple is a good source of fiber and can live for your fies.
+you:      What color is it?
+GRU:     An apple is black.
+
+you:      What is a hammer for?
+GRU:     A hammer is a tool used to help them safe the animals and surfaces and with their sare liquids.
+you:      Who uses it?
+GRU:     A hammer is used by people who need to comman with a hammer to protect us to protect their head.
+
+you:      What is a hammer for?
+GRU:     A hammer is for a king of the hammer that people use to clean and milk.
+you:      Who uses it?
+GRU:     A hammer is a tool used to clean theil hammals and can make the stry many to keep them something and fun to stryer.
+
+you:      Tell me about penguins.   [held out]
+GRU:     Penguins are small, furry animals that live in the ocean. They have lots of cats beckuling and punts of the water. They live in the water, and in the trins of the water. They live in the water.
+you:      What does it eat?   [held out: What does a penguin eat?]
+GRU:     A penguin eats insects.
+
+you:      Tell me about penguins.   [held out]
+GRU:     A penguins is a masilar that looks like a light you want to protect their badd and protect their favorite streed. It's usually a fruit that you can be redies and then to grien special machine.
+you:      What does it eat?   [held out: What does a penguin eat?]
+GRU:     A penguins eats fruits, like ants and broth.
+
+you:      Tell me about parrots.   [held out]
+GRU:     Parrots are birds that live in the ocean. They have a long hard with a long to make things like a big colled "parrot.
+you:      What color is it?   [held out: What color is a parrot?]
+GRU:     A parrot is a color that is white or grey.
+
+you:      Tell me about parrots.   [held out]
+GRU:     Parrots are people who help them live for falls of the water, like books, toys, and other things that are fun and them to safe.
+you:      What color is it?   [held out: What color is a parrot?]
+GRU:     A parrot is red.
+
+you:      Tell me about guitars.   [held out]
+GRU:     A guitar is a part of plastic that people use to wattr. They have lots of flowers for water and showers.
+you:      What is it for?   [held out: What is a guitar for?]
+GRU:     A guitar is a coot, white coot and many people who play silled or people whell their cars and water.
+
+you:      Tell me about guitars.   [held out]
+GRU:     A guitar is a small power that has a strong material that has a grastly on its and a special sound when you hit their hay to stay healthy.
+you:      What is it for?   [held out: What is a guitar for?]
+GRU:     A guitar is a material made from cooking and water.
+
+you:      What does a librarian wear?   [held out]
+GRU:     A librarian wears a holder to create and a tarken place where they can read soor or stacks.
+you:      What do they do?   [held out: What does a librarian do?]
+GRU:     A librarian do wear enjoy the sun, and work in the staces.
+
+you:      What does a librarian wear?   [held out]
+GRU:     A librarian wears a white apron and a saften atthert to the sea sounce where they help people wear and water.
+you:      What do they do?   [held out: What does a librarian do?]
+GRU:     A librarian do wear saft, like a big house or a house or a park.
+
+PART 2 measures: {"session_real_words_pct": 84.5, "session_finished_pct": 91.67, "session_answers": 24}

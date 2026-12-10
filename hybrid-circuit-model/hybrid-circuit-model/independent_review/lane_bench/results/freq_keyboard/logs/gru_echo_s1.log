@@ -1,0 +1,18 @@
+[freq_keyboard gru echo s1] lanes in 5, out 1, size 51,969, 1500 updates, 64 words per update, 2 threads
+    upd   100/1500 loss=0.7515 {'words_right_pct': 0.0, 'symbols_right_pct': 34.24, 'key_before_cue_pct': 0.0} | 8s
+    upd   200/1500 loss=0.2004 {'words_right_pct': 0.0, 'symbols_right_pct': 40.36, 'key_before_cue_pct': 0.0} | 17s
+    upd   300/1500 loss=0.0095 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 25s
+    upd   400/1500 loss=0.0017 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 38s
+    upd   500/1500 loss=0.0015 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 49s
+    upd   600/1500 loss=0.0005 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 58s
+    upd   700/1500 loss=0.0003 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 66s
+    upd   800/1500 loss=0.0002 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 74s
+    upd   900/1500 loss=0.0002 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 81s
+    upd  1000/1500 loss=0.0005 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 89s
+    upd  1100/1500 loss=0.0002 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 96s
+    upd  1200/1500 loss=0.0003 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 103s
+    upd  1300/1500 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 111s
+    upd  1400/1500 loss=0.0001 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 118s
+    upd  1500/1500 loss=0.0000 {'words_right_pct': 100.0, 'symbols_right_pct': 100.0, 'key_before_cue_pct': 0.0} | 125s
+  => [freq_keyboard gru echo s1] 125s unseen 3-symbol words: {"words_right_pct": 100.0, "symbols_right_pct": 100.0, "key_before_cue_pct": 0.0, "too_few_keys_pct": 0.0, "too_many_keys_pct": 0.0, "keys_per_second_on_right_words": 7.34, "n": 512}
+exit=0

@@ -1,0 +1,40 @@
+22:07:00 all H seed 2
+H s2: 2,019,970 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 1750 planned; lr 0.002
+22:14:43 update    25/1750  pass  0.14  train 5.039 bits/char  11.70 s/update     4.9 min
+22:19:33 update    50/1750  pass  0.29  train 4.205 bits/char  11.66 s/update     9.7 min
+22:23:57 update    75/1750  pass  0.43  train 3.497 bits/char  11.28 s/update    14.1 min
+22:28:28 update   100/1750  pass  0.57  train 3.073 bits/char  11.17 s/update    18.6 min
+22:33:45 update   125/1750  pass  0.71  train 2.828 bits/char  11.48 s/update    23.9 min
+22:37:21 update   150/1750  pass  0.86  train 2.687 bits/char  11.00 s/update    27.5 min
+22:40:55 update   175/1750  pass  1.00  train 2.548 bits/char  10.65 s/update    31.1 min
+22:45:32 update   200/1750  pass  1.14  train 2.439 bits/char  10.71 s/update    35.7 min
+22:49:19 update   225/1750  pass  1.29  train 2.287 bits/char  10.53 s/update    39.5 min
+22:53:28 update   250/1750  pass  1.43  train 2.223 bits/char  10.47 s/update    43.6 min
+22:58:01 update   275/1750  pass  1.57  train 2.118 bits/char  10.51 s/update    48.2 min
+23:02:28 update   300/1750  pass  1.71  train 2.011 bits/char  10.52 s/update    52.6 min
+23:06:31 update   325/1750  pass  1.86  train 1.951 bits/char  10.46 s/update    56.7 min
+23:10:33 update   350/1750  pass  2.00  train 1.737 bits/char  10.41 s/update    60.7 min
+23:14:39 update   375/1750  pass  2.14  train 1.612 bits/char  10.37 s/update    64.8 min
+23:19:05 update   400/1750  pass  2.29  train 1.521 bits/char  10.39 s/update    69.2 min
+23:22:33 update   425/1750  pass  2.43  train 1.467 bits/char  10.27 s/update    72.7 min
+23:26:04 update   450/1750  pass  2.57  train 1.396 bits/char  10.16 s/update    76.2 min
+23:29:53 update   475/1750  pass  2.71  train 1.348 bits/char  10.11 s/update    80.0 min
+23:33:51 update   500/1750  pass  2.86  train 1.373 bits/char  10.08 s/update    84.0 min
+23:37:35 update   525/1750  pass  3.00  train 1.261 bits/char  10.03 s/update    87.7 min
+23:42:02 update   550/1750  pass  3.14  train 1.232 bits/char  10.06 s/update    92.2 min
+23:45:56 update   575/1750  pass  3.29  train 1.268 bits/char  10.03 s/update    96.1 min
+23:50:01 update   600/1750  pass  3.43  train 1.218 bits/char  10.02 s/update   100.2 min
+23:53:27 update   625/1750  pass  3.57  train 1.105 bits/char  9.95 s/update   103.6 min
+23:57:16 update   650/1750  pass  3.71  train 1.115 bits/char  9.92 s/update   107.4 min
+00:01:09 update   675/1750  pass  3.86  train 1.162 bits/char  9.89 s/update   111.3 min
+00:04:50 update   700/1750  pass  4.00  train 1.071 bits/char  9.86 s/update   115.0 min
+00:09:46 update   725/1750  pass  4.14  train 1.053 bits/char  9.92 s/update   119.9 min
+00:13:40 update   750/1750  pass  4.29  train 1.073 bits/char  9.91 s/update   123.8 min
+00:18:04 update   775/1750  pass  4.43  train 0.990 bits/char  9.93 s/update   128.2 min
+00:21:38 update   800/1750  pass  4.57  train 1.016 bits/char  9.89 s/update   131.8 min
+00:24:44 update   825/1750  pass  4.71  train 0.956 bits/char  9.81 s/update   134.9 min
+00:27:26 update   850/1750  pass  4.86  train 1.043 bits/char  9.71 s/update   137.6 min
+00:30:16 update   875/1750  pass  5.00  train 0.942 bits/char  9.63 s/update   140.4 min
+  held out: 1.0203 bits/char
+00:33:07 update   900/1750  pass  5.14  train 0.905 bits/char  9.53 s/update   143.0 min
+00:35:43 update   925/1750  pass  5.29  train 0.972 bits/char  9.44 s/update   145.6 min

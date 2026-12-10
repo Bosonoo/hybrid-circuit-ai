@@ -1,0 +1,3 @@
+conv_H_s1 | remember.py all --arm H --seed 1 --data converse --bucket --device cpu
+conv_G_s1 | remember.py all --arm G --seed 1 --data converse --bucket --device cpu
+END

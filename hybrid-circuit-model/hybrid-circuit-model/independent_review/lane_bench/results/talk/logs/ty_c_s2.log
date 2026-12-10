@@ -1,0 +1,2 @@
+[typist_circuit_s2] {'task': 'dictate', 'keys': 64, 'lens': [1, 2, 3, 4, 5, 6], 'echo': 'none', 'typed': False, 'window': 80, 'lanes_in': 65}, size 99,980, 3000 updates, 64 words, device cuda
+    upd   100/3000 loss=18.1875 words_right_pct=0.0 avg=0.0 grad med 5.4407 max 22.7244 clipped 100.0% | 662s

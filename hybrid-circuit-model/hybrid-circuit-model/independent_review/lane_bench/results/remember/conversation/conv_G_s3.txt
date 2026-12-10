@@ -1,0 +1,272 @@
+Conversation with G (seed 3, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+GRU:     Hello, little one! How can I help you today?
+GRU:     Hello! I'm here to help you with your fly.
+
+you:      How are you?
+GRU:     I'm doing great and salty.
+GRU:     I'm a great for you! Can you please help you find your?
+
+you:      What is your name?
+GRU:     I'm the fere to help you with your head a big water for homey may and hurt makes and make your tay and flow rine.
+GRU:     I'm here to help you with your hands and mirk.
+
+you:      What does a cat eat?
+GRU:     A cat can swim in cheste.
+GRU:     A cat is a colorful heat with a long nice that contris the ruinde shaped and makes to feel turn.
+
+you:      Where does a tiger live?
+GRU:     A tiger lives in a tood.
+GRU:     A tiger lives in the ocean.
+
+you:      What sound does a cow make?   [held out]
+GRU:     A cow makes a sound called a "balk.
+GRU:     A cow makes a sound like a sharp "cheer-a "malk "choo" of food.
+
+you:      Can a duck swim?
+GRU:     Yes, a duck can swim!
+GRU:     Yes, a duck can swim.
+
+you:      What color is a banana?   [held out]
+GRU:     A bangerine is a big, fluffy about the size of a special material called a shirt called a chilp.
+GRU:     A badger is white.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, an apple is a good source of fiber, and they can be how to dive and care for their and look now because it's a small dow.
+GRU:     Yes, an eagle is a good source of puppy and can be have big stiding and can help you see show and movies.
+
+you:      What is a hammer for?
+GRU:     A hamper is a place where you can eat to make the ground work ot for hay and buildings.
+GRU:     A hammer is a moterite container that forms when they need to make things like butter to a house with their hands and move it in a surface.
+
+you:      What does a doctor do?   [held out]
+GRU:     A doctor wears a special black for sounds.
+GRU:     A doctor wears a special tools like a things that are for a long and has a safe and a special or water and the desert water.
+
+you:      Who works at the bakery?
+GRU:     The harp tastes like a big, prants and crunchy.
+GRU:     The bakery to some it comes from the sky.
+
+you:      Why is the sun important?
+GRU:     The sun is important because it helps us sug and help us fix their head the sun, make the with our helpers of the the the stars.
+GRU:     The sun is important because it helps us see the sun and see the sun and even it sourd.
+
+you:      Tell me about elephants.
+GRU:     Elephants are a type of green vegetable that comes from the stars and the cares with streams and salads of the water. They are usually made of tools that can be used in some, colorful sounds and suga
+GRU:     Elephants are like big, birds that live in the ground. It's like a big, fluffy toy that has a shirt by fout from the sounds of plastic. They have a big books and mane a house where they can be used t
+
+you:      What color is a zebra?
+GRU:     A lettuce is a color that is usually black or brown.
+GRU:     A zebra is a beruptroum chiny.
+
+you:      What does a farmer do?
+GRU:     A farmer wears a butterfly one or a rope from a plant called a garden to eat and other small and saffing it.
+GRU:     A farmer wears a special read or a hard of stadle that helps us carry a creaty their hands, water and the desert care of a part of a game to meas.
+
+you:      Where do you keep a toothbrush?
+GRU:     You keep a toothbrush in your cooked or orange.
+GRU:     To use a tood bot, outen in a special cooter or a person who eats the soon.
+
+you:      What is cheese made from?
+GRU:     Cheese is made from packa, and hig like cloching the cars and sals are strange mestaries.
+GRU:     Cheese is made from milk, milk, and sturnges.
+
+you:      Good night!
+GRU:     Good night!
+GRU:     Good evening! How are you today?
+
+you:      Thank you!
+GRU:     I'm hores, that's your drinks or murnes. It's home to you wear on your hempers.
+GRU:     See you letel help you enjoy the fort.
+
+you:      What does a penguin eat?   [held out]
+GRU:     A penico tastes sieny the sea or a peas.
+GRU:     A pencil eats peeple ships, and a strong sound of a grass and a tree.
+
+you:      What color is a parrot?   [held out]
+GRU:     A partin is brown.
+GRU:     A pan is a brown color.
+
+you:      What is a guitar for?   [held out]
+GRU:     A guinea pig or in a place that grows in the scoons. They are like a tool that people use to cool food or provermals to be to antard to a des.
+GRU:     A guinea pig a like a strong sound like a shirt that can be white or bag or drawe with a special care of a rool and to the ocean or used to make their something.
+
+you:      Tell me about the airport.   [held out]
+GRU:     The art gallery is a place where people go to the are solt, like the sky, show its people and the ride.
+GRU:     The air has a little bird that people use to clean and people use to gat of the water.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     A pigny is not a good pet.
+GRU:     A pigny have four in a vegetable.
+
+you:      What does a librarian do?   [held out]
+GRU:     A lizard eats insects.
+GRU:     A librager is a person who helps people water to make the desprins. They help people who water the ground and water stricks or people to make their heads.
+
+you:      I drew a picture today!   [held out]
+GRU:     I dree'd with clouds.
+GRU:     Yes, I do happy to help you. It's soft and can be your food in a pop.
+
+you:      Do you like rain?   [held out]
+GRU:     Yes, I do! They are sweet and trees.
+GRU:     Yes, I do! Raisins are sweet and juicy.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+GRU:     Hello! How are you today?
+you:      What does a cat eat?
+GRU:     The stary is hith to help you with your hand, green around your the wind your water.
+you:      What color is a parrot?   [held out]
+GRU:     The stadion is a sweet and can be a great for you want to ? foet and white.
+you:      Where does a tiger live?
+GRU:     The aquariol is a sweet to the tamin the sun homes and can help you like the world.
+you:      What does a librarian do?   [held out]
+GRU:     A pandy by toy to make your toy the some things to make a do.
+you:      Can a duck swim?
+GRU:     At the squicker to the leady how to do work.
+you:      What is a guitar for?   [held out]
+GRU:     The sound the earth is a big book where you can do to and wear.
+you:      Tell me about elephants.
+GRU:     You can help make the size of see with your hands with your beet.
+you:      What sound does a cow make?   [held out]
+GRU:     The sound the car wash, and meswiens it make shin in a place where you need to keep to make a lot of some with a lot of water.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     It's a place where you can be todgy and something it with your hand.
+you:      Thank you!
+GRU:     Pookass have a lot of soft made of it.
+you:      Good night!
+GRU:     It's a big often maderoy to make you want to de!
+
+you:      Hello!
+GRU:     Hello! How are you today?
+you:      What does a cat eat?
+GRU:     The space to be houle when you pleate stories and learn how work.
+you:      What color is a parrot?   [held out]
+GRU:     The space station is like a big, dog from the size of whe toy the stadion to have a sweet, then you go to stay hard to help you with your feet and water.
+you:      Where does a tiger live?
+GRU:     The special has a lit like the sun are hap you wing the size of a peach to learn how to make sure wear.
+you:      What does a librarian do?   [held out]
+GRU:     The sounds are a special drink with a big and helper.
+you:      Can a duck swim?
+GRU:     Stork has tooly healthy food the air.
+you:      What is a guitar for?   [held out]
+GRU:     The sounds at the play with sounds and play outside.
+you:      Tell me about elephants.
+GRU:     The soo the earn comes frum enginery to play and water to make a special made of a healthy.
+you:      What sound does a cow make?   [held out]
+GRU:     The space has you need to a place water to do.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+GRU:     The space has a something it in your hand.
+you:      Thank you!
+GRU:     Joortho see the oaters and help us wear on your have a soll.
+you:      Good night!
+GRU:     You can make a draw made from the size of a hard, the camera how to sweet and the rook do.
+
+PART 3: follow-ups; the second line says "it" or "they" for the subject of the first ([held out] on a follow-up: its full question is a test question).
+
+you:      What does a cat eat?
+GRU:     A cat heavy is a piece of flat pieces of fabric to take care of their destricies.
+you:      Where does it live?   [held out: Where does a cat live?]
+GRU:     At the hasple of its samas and the carrie the with them to make them with their hands.
+
+you:      What does a cat eat?
+GRU:     A cat eats insects and small animals like combortable and a big brand.
+you:      Where does it live?   [held out: Where does a cat live?]
+GRU:     Peocle are the beach the traines that flows there to make the milk or stay water.
+
+you:      Tell me about elephants.
+GRU:     Elephants are like little big bears that live in the ground. They are like special care of the east that can be found in the sea shoplers of the ocean. They are also help us wers and the weather. The
+you:      What color is it?
+GRU:     The storm is a place where people gas a lot of food to eat and stranges. They live in a special real you grow bug tooks and a place to go to some important to eat for the puppy.
+
+you:      Tell me about elephants.
+GRU:     Elephants are big, stropment playes that are like little body of the sun or light that you can put on the sun and oled peaple salad with the things that are often child and the body and can be found
+you:      What color is it?
+GRU:     The sounds at the spoce station is gut it to mang people are a sheet and the books and they help you with your many things, like cooking and to color. It's a place where you can even time of when str
+
+you:      Who works at the bakery?
+GRU:     The bakery is a big box where you can go to play with a lot of the shows.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+GRU:     The come taste like a big books and a big boat.
+
+you:      Who works at the bakery?
+GRU:     The bakery there are not beech is where they help people who work and water that they have a big place to the can wash where they can be fores and body.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+GRU:     The bookshop has a big bowl of people who work and the animals are and explore the trained to find with light and the beach.
+
+you:      What does a farmer do?
+GRU:     A farmer wears a white or bread.
+you:      What do they wear?
+GRU:     A trophy is a big, shirt that helps people leaves to have the trees.
+
+you:      What does a farmer do?
+GRU:     A farmer works at a machines with a rope for a moving from the world.
+you:      What do they wear?
+GRU:     The forest has a lot of tools that comes from the animals and it can be sometimes for swietens.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Peaple at the fire station and are good for you feel full, enginets, and pets color.
+you:      What color is it?
+GRU:     The pork is a tree for you. It's a big bode of people who water the earth, and it's a soft and many people who make the trains.
+
+you:      Is an apple good for you?   [held out]
+GRU:     Yes, an opan is a great pet if you can help your toy in made it on a big cat of dooshipe, called a whill and a tope of can be a good part of it.
+you:      What color is it?
+GRU:     The sound is a nutrite called a big, colorful for many person in the sky.
+
+you:      What is a hammer for?
+GRU:     A hamper is a tool used to make the food and good for you are make thy day of the water.
+you:      Who uses it?
+GRU:     The stadies you like to warm where it holds the lots of to and eat moteries, like bieds, the harping and make it to the things like when you play with to see things to fill a whice and make street.
+
+you:      What is a hammer for?
+GRU:     A hammer is a pood wat hot water that forms on playes and sometimes furniture.
+you:      Who uses it?
+GRU:     The stadie is made from the sun, and they are hot and start the sume the sun and the tammy treas.
+
+you:      Tell me about penguins.   [held out]
+GRU:     Pencils are small, furry animals that live in the ocean. They are like sprong, shappers and salt insects. They have a strong and waims, like a big, colorful packate. They have a long, thin bark and o
+you:      What does it eat?   [held out: What does a penguin eat?]
+GRU:     The police station is water that has a small down to make a special place with a place to light and desing in the care of stories and sometimes and they oren is with a lead room.
+
+you:      Tell me about penguins.   [held out]
+GRU:     Pentiss are small, furry animals that live in the sky. They are strong and warm and they can be heavy and a long, thin body and a big good and a tup you can ars look or a place called a hote to a sma
+you:      What does it eat?   [held out: What does a penguin eat?]
+GRU:     The sound is a big paice where you can go to the ice rimen a delicious and it one in the care of a place of a big, or even a big box that farms or start. They are usually sight the world and water to
+
+you:      Tell me about parrots.   [held out]
+GRU:     Parsnips are a plact called a saled with a long time. They live in the ore and a big people who have a special made of metal and a long tail. They are usually made of fast on a place water. They are
+you:      What color is it?   [held out: What color is a parrot?]
+GRU:     The pood uses a lot of spock and lots of tools to keep them coll dights like wheal and salad with water.
+
+you:      Tell me about parrots.   [held out]
+GRU:     Parsice is a fan that you can put on tools to play and salty, like your head on a place called a place worken. They are usually made of fabric, usually made of a special material called the and or co
+you:      What color is it?   [held out: What color is a parrot?]
+GRU:     The poor is a special place where you can be used to have a ballone in our long, take or ored insedes and make things. It's usually made of metal or starien, which can be used in a parroom. The ears
+
+you:      Tell me about guitars.   [held out]
+GRU:     ?iggs are like pieces of fluffy things that are cold for sounds. They are usually green and the cute turn plants like sugar, and they can play with a lot of tools to help them and take care of the so
+you:      What is it for?   [held out: What is a guitar for?]
+GRU:     The sound oats they are tall at the bud or other things food.
+
+you:      Tell me about guitars.   [held out]
+GRU:     Guinea pigs are people who tree space and treats and can ferend food to eat food. They are ground when they are usually food and a long neck. They are usually a place where you pat to have fun to eat
+you:      What is it for?   [held out: What is a guitar for?]
+GRU:     The pool is a surface where you can pet building of the something made from out of make to a special may and tasty toys. They are usually grow oo sour or something marmy and a taple piece of the farm
+
+you:      What does a librarian wear?   [held out]
+GRU:     A libstruite is a fruit that can travel things like a big and a long tails.
+you:      What do they do?   [held out: What does a librarian do?]
+GRU:     A bowl is a very small to help us warm on the sound or stadions.
+
+you:      What does a librarian wear?   [held out]
+GRU:     A limbor is a big, white place that people use to carry things to repard like pasta, or even a dourch of the animals.
+you:      What do they do?   [held out: What does a librarian do?]
+GRU:     A pillow are a south, shipt, or stream or a costround.
+
+PART 2 measures: {"session_real_words_pct": 92.31, "session_finished_pct": 100.0, "session_answers": 24}

@@ -1,0 +1,18 @@
+[freq_keyboard circuit noecho s2] lanes in 5, out 1, size 68,900, 1500 updates, 64 words per update, 2 threads
+    upd   100/1500 loss=2.2029 words_right_pct=0.0 avg=0.0 grad med 0.0683 max 0.3045 clipped 0.0% | 57s
+    upd   200/1500 loss=2.0815 words_right_pct=0.0 avg=0.0 grad med 0.081 max 0.3817 clipped 0.0% | 101s
+    upd   300/1500 loss=1.5507 words_right_pct=0.0 avg=0.0 grad med 0.0968 max 0.3143 clipped 0.0% | 143s
+    upd   400/1500 loss=1.4246 words_right_pct=0.0 avg=0.0 grad med 0.0635 max 3.9214 clipped 3.0% | 184s
+    upd   500/1500 loss=1.2308 words_right_pct=0.0 avg=0.0 grad med 0.2741 max 3.8133 clipped 10.0% | 227s
+    upd   600/1500 loss=1.1601 words_right_pct=0.0 avg=0.0 grad med 0.1785 max 2.7843 clipped 9.0% | 265s
+    upd   700/1500 loss=1.1597 words_right_pct=0.0 avg=0.0 grad med 0.2096 max 3.5998 clipped 4.0% | 305s
+    upd   800/1500 loss=1.1248 words_right_pct=0.0 avg=0.0 grad med 0.1657 max 3.2552 clipped 4.0% | 340s
+    upd   900/1500 loss=1.3040 words_right_pct=0.0 avg=8.98 grad med 0.3816 max 4.4809 clipped 19.0% | 373s
+    upd  1000/1500 loss=1.2400 words_right_pct=0.0 avg=0.0 grad med 0.2978 max 2.1999 clipped 12.0% | 406s
+    upd  1100/1500 loss=1.3191 words_right_pct=0.0 avg=0.0 grad med 0.2831 max 2.5325 clipped 13.0% | 437s
+    upd  1200/1500 loss=1.3096 words_right_pct=0.0 avg=0.0 grad med 0.343 max 4.164 clipped 14.0% | 471s
+    upd  1300/1500 loss=1.2146 words_right_pct=0.0 avg=0.0 grad med 0.3066 max 3.5439 clipped 14.0% | 506s
+    upd  1400/1500 loss=1.2390 words_right_pct=0.0 avg=0.0 grad med 0.37 max 1.8968 clipped 11.0% | 540s
+    upd  1500/1500 loss=1.1350 words_right_pct=0.0 avg=0.0 grad med 0.1996 max 0.9604 clipped 0.0% | 576s
+  => [freq_keyboard circuit noecho s2] 576s unseen 3-symbol words: {"words_right_pct": 0.0, "symbols_right_pct": 33.92, "key_before_cue_pct": 0.0, "too_few_keys_pct": 75.59, "too_many_keys_pct": 0.0, "keys_per_second_on_right_words": null, "n": 512}
+exit=0

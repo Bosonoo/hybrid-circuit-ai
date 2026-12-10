@@ -1,0 +1,192 @@
+stream H s1: hidden 729, 2,019,525 trainable (H: 2,019,970); 22,444 training records; 259 ticks a turn; 444 updates of 128 x 1024 ticks planned (10.0 passes), 444 this run; lr 0.002
+~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\stream.py:408: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  parts["answer"] += float(ce[ch].sum()); parts["n_answer"] += int(ch.sum())
+04:38:57 update    25/444  answer 7.128 bits/char  quiet 1.0159 bits/tick  heard 4.545 bits/char  10.14 s/update    4.2 min  turns seen 13,085
+04:42:22 update    50/444  answer 5.084 bits/char  quiet 0.1918 bits/tick  heard 4.124 bits/char  9.19 s/update    7.7 min  turns seen 25,767
+04:45:46 update    75/444  answer 3.796 bits/char  quiet 0.0160 bits/tick  heard 3.622 bits/char  8.84 s/update   11.1 min  turns seen 38,275
+04:49:01 update   100/444  answer 3.450 bits/char  quiet 0.0110 bits/tick  heard 3.279 bits/char  8.58 s/update   14.3 min  turns seen 50,963
+04:51:59 update   125/444  answer 4.181 bits/char  quiet 1.6874 bits/tick  heard 4.178 bits/char  8.29 s/update   17.3 min  turns seen 63,684
+04:54:54 update   150/444  answer 3.164 bits/char  quiet 0.0086 bits/tick  heard 3.001 bits/char  8.07 s/update   20.2 min  turns seen 76,381
+04:57:19 update   175/444  answer 3.002 bits/char  quiet 0.0080 bits/tick  heard 2.812 bits/char  7.75 s/update   22.6 min  turns seen 89,027
+04:59:29 update   200/444  answer 2.885 bits/char  quiet 0.0078 bits/tick  heard 2.654 bits/char  7.43 s/update   24.8 min  turns seen 101,795
+  held out: {"answer": 3.0443, "quiet": 0.0073, "heard": 2.8147}
+05:01:50 update   225/444  answer 2.788 bits/char  quiet 0.0075 bits/tick  heard 2.527 bits/char  7.21 s/update   27.0 min  turns seen 114,381
+05:04:10 update   250/444  answer 2.701 bits/char  quiet 0.0074 bits/tick  heard 2.406 bits/char  7.05 s/update   29.4 min  turns seen 126,951
+05:06:56 update   275/444  answer 2.624 bits/char  quiet 0.0074 bits/tick  heard 2.306 bits/char  7.01 s/update   32.1 min  turns seen 139,583
+05:09:44 update   300/444  answer 2.564 bits/char  quiet 0.0074 bits/tick  heard 2.210 bits/char  6.99 s/update   34.9 min  turns seen 152,214
+05:12:24 update   325/444  answer 2.514 bits/char  quiet 0.0074 bits/tick  heard 2.121 bits/char  6.94 s/update   37.6 min  turns seen 164,887
+05:15:11 update   350/444  answer 2.472 bits/char  quiet 0.0075 bits/tick  heard 2.062 bits/char  6.93 s/update   40.4 min  turns seen 177,638
+05:17:50 update   375/444  answer 2.437 bits/char  quiet 0.0074 bits/tick  heard 2.016 bits/char  6.89 s/update   43.1 min  turns seen 190,351
+05:20:17 update   400/444  answer 2.411 bits/char  quiet 0.0072 bits/tick  heard 1.966 bits/char  6.83 s/update   45.5 min  turns seen 202,963
+05:22:45 update   425/444  answer 2.395 bits/char  quiet 0.0073 bits/tick  heard 1.931 bits/char  6.77 s/update   48.0 min  turns seen 215,716
+05:24:32 update   444/444  answer 2.382 bits/char  quiet 0.0073 bits/tick  heard 1.901 bits/char  6.72 s/update   49.7 min  turns seen 225,397
+  held out: {"answer": 5.2727, "quiet": 0.0372, "heard": 3.5263}
+trained
+[stream s1] new pairing: {"n": 265, "own_cheaper_pct": 84.15, "bits_per_char_own": 2.1744, "bits_per_char_other": 2.2136, "subject_saving_bits": 1.72, "n_subject": 261, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.0, "real_words_pct": 70.44, "answer_chars_median": 64.0, "timing": {"onset_in_window_pct": 70.94, "onset_median_ms": 340.0, "no_answer_pct": 0.0, "talked_over_pct": 29.06, "finished_pct": 98.87}}
+[stream s1] new subject: {"n": 228, "own_cheaper_pct": 92.11, "bits_per_char_own": 2.1675, "bits_per_char_other": 2.2137, "subject_saving_bits": 1.813, "n_subject": 220, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.0, "real_words_pct": 71.3, "answer_chars_median": 63.0, "timing": {"onset_in_window_pct": 66.23, "onset_median_ms": 360.0, "no_answer_pct": 0.0, "talked_over_pct": 33.77, "finished_pct": 99.56}}
+[stream s1] hesitation: {"onset_in_window_pct": 70.57, "onset_median_ms": 340.0, "no_answer_pct": 0.0, "talked_over_pct": 29.43, "finished_pct": 100.0, "names_subject_pct": 0.75}
+[stream followup s1] new pairing: {"n": 234, "names_subject_pct": 0.43, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 0.0, "first_answer_names_subject_pct": 0.0, "real_words_pct": 73.81, "timing": {"onset_in_window_pct": 98.72, "onset_median_ms": 340.0, "no_answer_pct": 0.0, "talked_over_pct": 1.28, "finished_pct": 98.72}}
+[stream followup s1] new subject: {"n": 207, "names_subject_pct": 0.0, "names_subject_when_turn_before_was_another_pct": 0.0, "names_the_other_subject_then_pct": 0.48, "first_answer_names_subject_pct": 0.0, "real_words_pct": 73.52, "timing": {"onset_in_window_pct": 99.03, "onset_median_ms": 340.0, "no_answer_pct": 0.0, "talked_over_pct": 0.97, "finished_pct": 98.07}}
+[stream session s1] {"takes": 16, "turns": 12, "subject_lines": 9, "names_subject_in_session_pct": 0.0, "names_subject_fresh_pct": 0.0, "loops_pct": 8.85, "loops_fresh_pct": 4.17, "real_words_pct": 74.3, "timing": {"onset_in_window_pct": 91.15, "onset_median_ms": 340.0, "no_answer_pct": 4.69, "talked_over_pct": 4.17, "finished_pct": 94.27}, "quiet_60s_pct": 100.0, "chars_said_in_60s_mean": 0.0}
+[stream 60 turns s1] [{"names_subject_pct": 0.0, "loops_pct": 5.73, "real_words_pct": 73.71, "finished_pct": 94.27}, {"names_subject_pct": 0.0, "loops_pct": 8.33, "real_words_pct": 74.27, "finished_pct": 91.15}, {"names_subject_pct": 0.0, "loops_pct": 8.33, "real_words_pct": 73.97, "finished_pct": 91.67}, {"names_subject_pct": 0.0, "loops_pct": 8.33, "real_words_pct": 74.59, "finished_pct": 90.1}, {"names_subject_pct": 0.0, "loops_pct": 6.77, "real_words_pct": 72.77, "finished_pct": 91.67}]
+Stream network H (seed 1), temperature 0.5. One continuous stream of 20 ms ticks: no 'Q:' or 'A:', the person's message just stops; the network decides when to talk (the time after the person's last character is shown), and when it has finished (it goes quiet). The person speaks again after 1 s of its quiet. [held out] = a test question.
+
+PART 2: one unbroken conversation, two takes side by side.
+
+you:      Hello!
+stream:      (never answered)
+you:      What does a cat eat?
+stream:   A procker is a bot places to to the wares and the sourd.   (after 380 ms)
+you:      What color is a parrot?   [held out]
+stream:   A peare is a canter whor tast.   (after 360 ms)
+you:      Where does a tiger live?
+stream:   A coren is a are flom the grownth.   (after 360 ms)
+you:      What does a librarian do?   [held out]
+stream:   A biggor is a byod pearops.   (after 320 ms)
+you:      Can a duck swim?
+stream:   A wort is made from lith a bramby, and planes, and findal peating that is a spacion.   (after 360 ms)
+you:      What is a guitar for?   [held out]
+stream:   A ghear can swim, blick is a bug that can be a big and called and big the froot and a carper and hally put in or in a small rade.   (after 320 ms)
+you:      Tell me about elephants.
+stream:   A bork is a big the out the big the geat in the bagle to the rabering that fruits.   (after 320 ms)
+you:      What sound does a cow make?   [held out]
+stream:   A came a lows and con heaps.   (after 320 ms)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:   A place is a for peact of places that you can be it a bealler.   (after 340 ms)
+you:      Thank you!
+stream:   A boun is a spacian by peaple that can swim.   (after 320 ms)
+you:      Good night!
+stream:   A sord is a furing that hesput the baing and to for on the ane call make a big to make to plong that is a big heart.   (after 500 ms)
+
+you:      Hello!
+stream:      (never answered)
+you:      What does a cat eat?
+stream:   A can are a big, but the erout a can seat and heave. It's a small or the otien.   (after 260 ms)
+you:      What color is a parrot?   [held out]
+stream:   A corcomathe is a blay bable.   (after 300 ms)
+you:      Where does a tiger live?
+stream:   A cantien is a legstored pelper and can be the coother.   (after 340 ms)
+you:      What does a librarian do?   [held out]
+stream:   A sound is a big, bet it's made of coreer.   (after 340 ms)
+you:      Can a duck swim?
+stream:   A pars is a big, beg, and a place with a frimers.   (after 340 ms)
+you:      What is a guitar for?   [held out]
+stream:   A sear is a glowe from the but can be thais.   (after 340 ms)
+you:      Tell me about elephants.
+stream:   A toun is a reld that like a small and plactar bix it a bug than berous a for and incous and place with a sound in the wind the ground.   (after 360 ms)
+you:      What sound does a cow make?   [held out]
+stream:   A cand is a beg, and a cane made of ploctee in plower ard the rize.   (after 340 ms)
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+stream:   A nabre is a lealed and hat in the wating puts.   (after 320 ms)
+you:      Thank you!
+stream:   A bick is a bug that from dreet.   (after 420 ms)
+you:      Good night!
+stream:   A can is used for of sound and a big to letals.   (after 460 ms)
+
+PART 3: follow-ups ("it" or "they" for the subject of the line before).
+
+you:      What does a cat eat?
+stream:   A beat is a treet that can seed a big of ertare the called to ertals.
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   A parninge to to the tors that peas a sourd.
+
+you:      What does a cat eat?
+stream:   A paline a some and to help the sare the tares and comestet.
+you:      Where does it live?   [held out: Where does a cat live?]
+stream:   A beckee the sheathes thet the sured the wiech thet in the wares, and the small.
+
+you:      Tell me about elephants.
+stream:   A plithice is a doun to people the light and places in the stare.
+you:      What color is it?
+stream:   A chinger is a big, but it nats and the groon that can see the selat, and shimple.
+
+you:      Tell me about elephants.
+stream:   A perone a sald corouse the warts the can and a comeding the peart on free they heaple water.
+you:      What color is it?
+stream:   A come a ithe greal you it feod for and the sur beat ot the sure to help four but in the ored to ket people soon.
+
+you:      Who works at the bakery?
+stream:   A sizer is a big of to the with the peating and the big the cort.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   You can bee sore and can help to the purter food for where celled be plope.
+
+you:      Who works at the bakery?
+stream:   h toolA planies is a stick of a big the work.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+stream:   A can bit the sered for a byou.
+
+you:      What does a farmer do?
+stream:   A pleco hars a dound becant in the rumer from sherm and the helps ard from to tien a beat.
+you:      What do they wear?
+stream:   A lighe is a shall your sound.
+
+you:      What does a farmer do?
+stream:   A can is a dour for made of it a sore that is a toll from fround whine sourd of frseer.
+you:      What do they wear?
+stream:   A hand is made of a for doure white a land food for shite, and can be a sare to can of a freet.
+
+you:      Is an apple good for you?   [held out]
+stream:   nee sheed can or good is a good for hold from white or ore plower.
+you:      What color is it?
+stream:   A can or a small of meotle with a ored beceat poon to peep pood.
+
+you:      Is an apple good for you?   [held out]
+stream:   A bar as a sop.
+you:      What color is it?
+stream:   A tarfin is a fruit.
+
+you:      What is a hammer for?
+stream:   sA harkie is a comorid whine a rigen from daster tire vere and a right.
+you:      Who uses it?
+stream:   A purce is a from rof callod whe bur is hole peaper word.
+
+you:      What is a hammer for?
+stream:   A lander is a frome thet can help your size and a but it the size of plastice and like a bood.
+you:      Who uses it?
+stream:   A bear is a furits and the sured burles and has a bigh in the with of the store in the rabeer and stored in a corey.
+
+you:      Tell me about penguins.   [held out]
+stream:   A sigroco is a gut in the good.
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   A parsan is a great the stace colled that is the wert.
+
+you:      Tell me about penguins.   [held out]
+stream:   inggg, We the goun s andA swimp is a find butt.
+you:      What does it eat?   [held out: What does a penguin eat?]
+stream:   A beat to sweet then back that to seat the stare to lear juich the tares woter and then's a sare.
+
+you:      Tell me about parrots.   [held out]
+stream:   Yes, a cowtre is a swimplot.
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   A doftor is a plact corous a lot of coother that ser and things.
+
+you:      Tell me about parrots.   [held out]
+stream:   A lover is a tood that watre a bare thet leve around on a cood pet.
+you:      What color is it?   [held out: What color is a parrot?]
+stream:   A ploter is a fabled, and a spiciol and the ground.
+
+you:      Tell me about guitars.   [held out]
+stream:   A hasta makes a sortor and plactor from of teat and heavy.
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   A balker is a good for a big of flot coloring store of tole to ffor and and sofle.
+
+you:      Tell me about guitars.   [held out]
+stream:   A mingor is a toll and gut to the parts.
+you:      What is it for?   [held out: What is a guitar for?]
+stream:   A sealling is a bug but that peaple whe the righeres, and the sur can sound hork tastings.
+
+you:      What does a librarian wear?   [held out]
+stream:   A carring are sound and whete to can be a big, reding and can be a big ofr.
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   A peat is a ware thet ir a big pars.
+
+you:      What does a librarian wear?   [held out]
+stream:   A branking is a sprowing and halper a round or a wire, and a sare a biad.
+you:      What do they do?   [held out: What does a librarian do?]
+stream:   A bacron is a ling a big that is net the ward peaple the red and hald whine a reart, sear.
+
+PART 2 measures: {"session_real_words_pct": 73.7, "session_finished_pct": 91.67, "session_answers": 24}
+
+tested
+exit=0

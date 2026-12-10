@@ -1,0 +1,270 @@
+19:39:37 all E seed 1
+E s1: 2,102,278 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 1750 planned; lr 0.02
+19:46:02 update    25/1750  pass  0.14  train 4.851 bits/char  8.87 s/update     3.7 min
+19:49:19 update    50/1750  pass  0.29  train 4.224 bits/char  8.36 s/update     7.0 min
+19:53:04 update    75/1750  pass  0.43  train 3.613 bits/char  8.58 s/update    10.7 min
+19:56:58 update   100/1750  pass  0.57  train 3.103 bits/char  8.77 s/update    14.6 min
+20:00:54 update   125/1750  pass  0.71  train 2.804 bits/char  8.90 s/update    18.5 min
+20:04:44 update   150/1750  pass  0.86  train 2.547 bits/char  8.95 s/update    22.4 min
+20:08:33 update   175/1750  pass  1.00  train 2.384 bits/char  8.99 s/update    26.2 min
+20:12:11 update   200/1750  pass  1.14  train 2.287 bits/char  8.95 s/update    29.8 min
+20:15:56 update   225/1750  pass  1.29  train 2.169 bits/char  8.96 s/update    33.6 min
+20:19:40 update   250/1750  pass  1.43  train 2.133 bits/char  8.96 s/update    37.3 min
+20:23:19 update   275/1750  pass  1.57  train 2.004 bits/char  8.94 s/update    41.0 min
+20:27:10 update   300/1750  pass  1.71  train 1.984 bits/char  8.96 s/update    44.8 min
+20:30:36 update   325/1750  pass  1.86  train 1.840 bits/char  8.91 s/update    48.3 min
+20:34:28 update   350/1750  pass  2.00  train 1.856 bits/char  8.94 s/update    52.1 min
+20:38:10 update   375/1750  pass  2.14  train 1.841 bits/char  8.93 s/update    55.8 min
+20:41:16 update   400/1750  pass  2.29  train 1.657 bits/char  8.84 s/update    58.9 min
+20:45:03 update   425/1750  pass  2.43  train 1.810 bits/char  8.85 s/update    62.7 min
+20:48:39 update   450/1750  pass  2.57  train 1.661 bits/char  8.84 s/update    66.3 min
+20:52:07 update   475/1750  pass  2.71  train 1.655 bits/char  8.81 s/update    69.8 min
+20:55:28 update   500/1750  pass  2.86  train 1.542 bits/char  8.77 s/update    73.1 min
+20:58:39 update   525/1750  pass  3.00  train 1.667 bits/char  8.72 s/update    76.3 min
+21:02:06 update   550/1750  pass  3.14  train 1.571 bits/char  8.70 s/update    79.7 min
+21:05:50 update   575/1750  pass  3.29  train 1.568 bits/char  8.71 s/update    83.5 min
+21:09:17 update   600/1750  pass  3.43  train 1.478 bits/char  8.69 s/update    86.9 min
+21:12:56 update   625/1750  pass  3.57  train 1.509 bits/char  8.70 s/update    90.6 min
+21:16:21 update   650/1750  pass  3.71  train 1.503 bits/char  8.68 s/update    94.0 min
+21:19:29 update   675/1750  pass  3.86  train 1.455 bits/char  8.63 s/update    97.1 min
+21:22:55 update   700/1750  pass  4.00  train 1.477 bits/char  8.62 s/update   100.6 min
+21:26:20 update   725/1750  pass  4.14  train 1.457 bits/char  8.61 s/update   104.0 min
+21:29:23 update   750/1750  pass  4.29  train 1.383 bits/char  8.56 s/update   107.0 min
+21:32:34 update   775/1750  pass  4.43  train 1.440 bits/char  8.53 s/update   110.2 min
+21:35:39 update   800/1750  pass  4.57  train 1.376 bits/char  8.50 s/update   113.3 min
+21:38:59 update   825/1750  pass  4.71  train 1.376 bits/char  8.48 s/update   116.6 min
+21:42:06 update   850/1750  pass  4.86  train 1.353 bits/char  8.45 s/update   119.8 min
+21:45:17 update   875/1750  pass  5.00  train 1.371 bits/char  8.43 s/update   122.9 min
+  held out: 1.3929 bits/char
+21:48:41 update   900/1750  pass  5.14  train 1.346 bits/char  8.41 s/update   126.1 min
+21:51:46 update   925/1750  pass  5.29  train 1.327 bits/char  8.38 s/update   129.2 min
+21:55:08 update   950/1750  pass  5.43  train 1.339 bits/char  8.37 s/update   132.6 min
+21:58:11 update   975/1750  pass  5.57  train 1.305 bits/char  8.35 s/update   135.6 min
+22:01:37 update  1000/1750  pass  5.71  train 1.333 bits/char  8.34 s/update   139.1 min
+22:04:34 update  1025/1750  pass  5.86  train 1.273 bits/char  8.31 s/update   142.0 min
+22:08:07 update  1050/1750  pass  6.00  train 1.296 bits/char  8.32 s/update   145.6 min
+22:11:41 update  1075/1750  pass  6.14  train 1.294 bits/char  8.32 s/update   149.1 min
+22:15:36 update  1100/1750  pass  6.29  train 1.309 bits/char  8.35 s/update   153.1 min
+22:19:01 update  1125/1750  pass  6.43  train 1.246 bits/char  8.35 s/update   156.5 min
+22:22:36 update  1150/1750  pass  6.57  train 1.261 bits/char  8.35 s/update   160.1 min
+22:26:25 update  1175/1750  pass  6.71  train 1.238 bits/char  8.37 s/update   163.9 min
+22:30:22 update  1200/1750  pass  6.86  train 1.265 bits/char  8.39 s/update   167.8 min
+22:40:34 update  1225/1750  pass  7.00  train 1.268 bits/char  8.72 s/update   178.0 min
+22:44:27 update  1250/1750  pass  7.14  train 1.238 bits/char  8.73 s/update   181.9 min
+22:48:22 update  1275/1750  pass  7.29  train 1.242 bits/char  8.75 s/update   185.8 min
+22:51:53 update  1300/1750  pass  7.43  train 1.273 bits/char  8.74 s/update   189.3 min
+22:55:33 update  1325/1750  pass  7.57  train 1.226 bits/char  8.74 s/update   193.0 min
+22:59:21 update  1350/1750  pass  7.71  train 1.246 bits/char  8.75 s/update   196.8 min
+23:03:10 update  1375/1750  pass  7.86  train 1.244 bits/char  8.76 s/update   200.6 min
+23:06:49 update  1400/1750  pass  8.00  train 1.198 bits/char  8.76 s/update   204.3 min
+23:10:28 update  1425/1750  pass  8.14  train 1.247 bits/char  8.75 s/update   207.9 min
+23:13:55 update  1450/1750  pass  8.29  train 1.170 bits/char  8.75 s/update   211.4 min
+23:17:44 update  1475/1750  pass  8.43  train 1.253 bits/char  8.75 s/update   215.2 min
+23:21:31 update  1500/1750  pass  8.57  train 1.214 bits/char  8.76 s/update   219.0 min
+23:24:55 update  1525/1750  pass  8.71  train 1.214 bits/char  8.75 s/update   222.4 min
+23:28:29 update  1550/1750  pass  8.86  train 1.212 bits/char  8.75 s/update   225.9 min
+23:32:02 update  1575/1750  pass  9.00  train 1.216 bits/char  8.74 s/update   229.5 min
+23:35:29 update  1600/1750  pass  9.14  train 1.209 bits/char  8.74 s/update   232.9 min
+23:39:07 update  1625/1750  pass  9.29  train 1.243 bits/char  8.74 s/update   236.6 min
+23:42:32 update  1650/1750  pass  9.43  train 1.159 bits/char  8.73 s/update   240.0 min
+23:46:20 update  1675/1750  pass  9.57  train 1.231 bits/char  8.73 s/update   243.8 min
+23:49:52 update  1700/1750  pass  9.71  train 1.246 bits/char  8.73 s/update   247.3 min
+23:53:13 update  1725/1750  pass  9.86  train 1.179 bits/char  8.72 s/update   250.7 min
+23:56:37 update  1750/1750  pass 10.00  train 1.183 bits/char  8.71 s/update   254.1 min
+  held out: 1.2566 bits/char
+trained
+[E s1] new pairing: {"n": 265, "own_cheaper_pct": 98.49, "bits_per_char_own": 1.4515, "bits_per_char_other": 2.008, "subject_saving_bits": 24.318, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 90.94, "names_subject_pct": 44.53, "names_subject_when_asked_about_another_pct": 0.75, "names_the_other_subject_when_asked_about_it_pct": 44.53, "real_words_pct": 79.41, "answer_chars_median": 44.0}
+[E s1] new subject: {"n": 228, "own_cheaper_pct": 99.12, "bits_per_char_own": 1.4817, "bits_per_char_other": 2.1181, "subject_saving_bits": 25.776, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 90.79, "names_subject_pct": 37.28, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 44.74, "real_words_pct": 80.71, "answer_chars_median": 38.5}
+[E s1] new pairing, 1 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 1.4444, "bits_per_char_other": 2.0057, "subject_saving_bits": 24.413, "n_subject": 261, "names_subject_pct": 42.26, "names_subject_when_asked_about_another_pct": 0.0}
+[E s1] new pairing, 2 s of silence: {"own_cheaper_pct": 99.25, "bits_per_char_own": 1.4435, "bits_per_char_other": 2.0119, "subject_saving_bits": 24.675, "n_subject": 261, "names_subject_pct": 43.4, "names_subject_when_asked_about_another_pct": 0.0}
+[E s1] new pairing, 5 s of silence: {"own_cheaper_pct": 98.87, "bits_per_char_own": 1.4573, "bits_per_char_other": 2.0199, "subject_saving_bits": 24.366, "n_subject": 261, "names_subject_pct": 40.75, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: An good ishes andimes, andimes, drinstures.
+  Q: How big is a bat?
+  A: A bat is blue.
+  Q: Can a bear swim?
+  A: A bear can't lives.
+  Q: How many legs does a beaver have?
+  A: A beaver has 4 legs.
+  Q: What sound does a bee make?
+  A: A bee is makes andicans.
+tested
+[speak E s1] {"keys_registered": 7887, "keys_as_chosen_pct": 100.0, "keys_per_second": 8.216, "keys_per_second_lowest_row": 7.967, "stalls": 0, "rows": 32}  names the subject 79.17%
+  Q: Is an ant a good pet?
+  typed: An good pets creen andy because it's usually light andich.
+  Q: How big is a bat?
+  typed: A bat can't havery vegetable swim.
+  Q: Can a bear swim?
+  typed: A bear can't swim coll swim, andimes.
+spoken
+Conversation with E (seed 1, data converse), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+circuit: Hello!
+circuit: Hello!
+
+you:      How are you?
+circuit: The sweet is about tall and cooking the ball that stap to station.
+circuit: I'm do.
+
+you:      What is your name?
+circuit: A your name a small and is named from make a comother be the ground to the the ice and the milk and springs the milk the water the people to places.
+circuit: Pelicial is named are the size of a place and woods of people and small that live cooked who help us to the ground.
+
+you:      What does a cat eat?
+circuit: A cat eats like a cat don't hat safe a big carry or black.
+circuit: A cat eats insect.
+
+you:      Where does a tiger live?
+circuit: A tiger lives in the size of a special and a drage.
+circuit: A tiger lives in a big, and food.
+
+you:      What sound does a cow make?   [held out]
+circuit: A cow makes a loud by people when you can be eat make a big, fruit like a big.
+circuit: A cow makes a cow make a get a small, and cow make the other the forest.
+
+you:      Can a duck swim?
+circuit: Yes, a duck can swim.
+circuit: Yes, a duck can swim.
+
+you:      What color is a banana?   [held out]
+circuit: A bananana is a big and be and and can be eat and can be and can be and strong and can be poold.
+circuit: A bananana is a sight that can be a big child or it on it's a compana.
+
+you:      Is an apple good for you?   [held out]
+circuit: Yes, an apple is good for your helps the oftene and the childing sometion the one.
+circuit: Can for your have a big cold.
+
+you:      What is a hammer for?
+circuit: A hammer is a small and it shows to the our and can for the ocean.
+circuit: A hammer is a big, but it dove.
+
+you:      What does a doctor do?   [held out]
+circuit: A doctor is a blum.
+circuit: A doctor doctor is a doctormy salader that can be fruit.
+
+you:      Who works at the bakery?
+circuit: At the bakery is white.
+circuit: At the bakery is singraing the bakes the baker the bakes the size of a small how the size of a small.
+
+you:      Why is the sun important?
+circuit: A the sun is important in sun it dear body. They are cutty that live in the sun in the with a special and a lot of the with a small and room.
+circuit: A big is important because it's a lot of the sun the sun it's usually tasty vegetable and a lot of we and strong salad to have fun the sun the with the sun it can be food, and live it and the sun the
+
+you:      Tell me about elephants.
+circuit: The meron is a tool like a big and cooking that can be it's made of the people white. It can be the ground the people of the water on the ground with are a lot of the water and water or a big sand an
+circuit: A elephant is a fun many and can fly plants on the metal to plants and the size of the size of a taste for the size of a big care to care the size of flowers that live in the size of the size of flow
+
+you:      What color is a zebra?
+circuit: A zebra is a big color.
+circuit: A zebra color is blue.
+
+you:      What does a farmer do?
+circuit: A farmer is donge and piece of they plants.
+circuit: A farmer is don't donge with a show place where station in the sweet they are to help us and a small and the surrath and have a big for a long.
+
+you:      Where do you keep a toothbrush?
+circuit: You keep a toothing a toothing to plants like a big, and they are plants in the other the office for to help things the size of the other and a lot of even the oceons.
+circuit: I keep a toothbrush in a fish and forms to keep or a big big to big and room.
+
+you:      What is cheese made from?
+circuit: They are bring is not or brown insects, and stater.
+circuit: Pele is made from the size of cloud by the see and comene it the size of pud of the size of a rop of a lot of a big that horn the size of put the size of size of the size of a delic of the size of a
+
+you:      Good night!
+circuit: Good night is a lot of made of the night the colther the sky the a big on the house the big has a spical who help water on the sky, protent the size of the size of strong, and strong cold the sour.
+circuit: Good night the size of flue.
+
+you:      Thank you!
+circuit: That's a musican by the sizen the sizen the sizen the sizen sizen water.
+circuit: Thank you we need to plants.
+
+you:      What does a penguin eat?   [held out]
+circuit: A penguin eats like a big beaution and comes to store the out the chore the size of a small made from the our the other to have we called to the other the size of a special and the tall and saladen t
+circuit: A penguin eats and a pengers things that pences.
+
+you:      What color is a parrot?   [held out]
+circuit: A parrot is a big carrot like a big way, and spins in the snack to eat a big color.
+circuit: A parrot is a big bowl.
+
+you:      What is a guitar for?   [held out]
+circuit: A guitar is a conto in your hold.
+circuit: A guitar is a tell for play when you can four for at a small and favorial for a take their to a small and the small and can for colorate or game the sugar of color.
+
+you:      Tell me about the airport.   [held out]
+circuit: The air is a white of things and special that play vegetable who help you feet the metal or at the metal. It's about the metal like the metal and shelp to have fruit the metal of trees. They are the
+circuit: Perain is a big that live in the surally and light to a food and seal that people and strong things like the sky the sourn the with a state.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A pineaple is a fruit or a fruit or a fruit of a special and special and people who help the saladen their work in the it can be the ground the egether.
+circuit: A pineapple is a fruit.
+
+you:      What does a librarian do?   [held out]
+circuit: A libran is dorians like a big.
+circuit: A libran is don't dong have a big and lives in a little a big, but it on a hard and can be a big sade fruit that can small to shee the ground.
+
+you:      I drew a picture today!   [held out]
+circuit: Yes, a picture is a picture to a picture to the oceane and read people to make the to live the plants.
+circuit: I do! I'm help your to help you help your to help your helpers.
+
+you:      Do you like rain?   [held out]
+circuit: Yes, I do. I like rainer of the ocean fored that has long and play that wear the oceann where other and sleed to sating in the water or a take the ocean.
+circuit: Yes, I do! I like rain of animal because it and can people where you water the ocean.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (never practised).
+
+you:      Hello!
+circuit: Hello!
+you:      What does a cat eat?
+circuit: A cat is white in the special desing that people who the size of a treate that people fruit that suem at a special sourn or a pep it's a soften that people who water the size of a big coing or a big
+you:      What color is a parrot?   [held out]
+circuit: A big is a big can food.
+you:      Where does a tiger live?
+circuit: A big is a big a big that in a big and ball that the surally and your when the size of the size of the size of play.
+you:      What does a librarian do?   [held out]
+circuit: Parrots are blue the size of the sands trees, and the size of a special that places.
+you:      Can a duck swim?
+circuit: You can swim, a shize of the size of the size of the size of water with the size of the size of the size of a big and flower.
+you:      What is a guitar for?   [held out]
+circuit: Places, withe size of the size of the size of a lot of the sources or a raing a room.
+you:      Tell me about elephants.
+circuit: The size of the size of the size of the size of the size of a perping or a white on a mourter on a place that like a big a lot of a lot of the size of the size of a baseal to have to helper or a big
+you:      What sound does a cow make?   [held out]
+circuit: A big a lot of a white to the size of size of fruit.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A cow is a big but the size of size of the size of shize of a big, andies, and a long that heals or make to sprine, and foreds that a long, and store, sone. They are big, whichines to a special for a
+you:      Thank you!
+circuit: Pines, a long a long to long the special make the size of container.
+you:      Good night!
+circuit: The size of a long that like a long of pond of ther to plants that hand the sized.
+
+you:      Hello!
+circuit: Hello! I'm help you sweet and work the size of a big body that shop the our big the our black to help you can your head water to help you water the our and the our help you to the our the our the our
+you:      What does a cat eat?
+circuit: A big is a big the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our the our
+you:      What color is a parrot?   [held out]
+circuit: A par the our the our the our the our the our cream, andion.
+you:      Where does a tiger live?
+circuit: A par the our the our the our the our the our the our the our the our the our the our the our the our the our the our andion.
+you:      What does a librarian do?   [held out]
+circuit: A liver is a the our the our the our has a big strong, like big, like the our the our body, and grow instries, when your the our the our things.
+you:      Can a duck swim?
+circuit: You can be the our the our house the our house it's a little, whiching and a long andicises.
+you:      What is a guitar for?   [held out]
+circuit: Yes, it's a long and have a big and a rable cook by difle.
+you:      Tell me about elephants.
+circuit: The our can be a big, green like a white the size of care of the with bus the our the with a lot of the difle care to prots of to long the tall, to strong to eat like takes, and the the tall you make
+you:      What sound does a cow make?   [held out]
+circuit: Yes, it the with the with a lot of the with a lot of play fish.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: Yes, a lot of ishe to help your food, and fors.
+you:      Thank you!
+circuit: Pinear are brown and sound the with a safe and a lot of takes, and for the source or a big, and like the with a "chocoly that can be usually that can food.
+you:      Good night!
+circuit: Can big, a lot of the with with takes when en a be play in the source of sound.
+
+
+exit=0

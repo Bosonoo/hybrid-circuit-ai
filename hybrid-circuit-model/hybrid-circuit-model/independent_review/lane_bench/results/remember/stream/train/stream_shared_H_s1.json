@@ -1,0 +1,509 @@
+{
+ "config": {
+  "kind": "stream",
+  "arm": "H",
+  "seed": 1,
+  "V": 64,
+  "H": 757,
+  "batch": 32,
+  "window": 1024,
+  "passes": 10.0,
+  "lr": 0.002,
+  "timing": {
+   "gaps": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "gap_p": [
+    0.6,
+    0.25,
+    0.1,
+    0.02,
+    0.02,
+    0.01
+   ],
+   "hesitation": [
+    0.15,
+    [
+     6,
+     9
+    ]
+   ],
+   "reply": [
+    8,
+    16
+   ],
+   "next_turn": [
+    25,
+    150
+   ],
+   "new_conversation": [
+    100,
+    750
+   ],
+   "max_answer": 150
+  },
+  "text": "qa.txt",
+  "planned": 1776,
+  "lanes": "shared",
+  "reset": 0.05
+ },
+ "trainable": 2019871,
+ "history": [
+  {
+   "update": 888,
+   "answer": 1.4246,
+   "quiet": 0.0036,
+   "heard": 1.4202
+  },
+  {
+   "update": 1776,
+   "answer": 1.2282,
+   "quiet": 0.0036,
+   "heard": 1.2541
+  }
+ ],
+ "log": [
+  {
+   "update": 25,
+   "answer": 7.135,
+   "quiet": 1.0229,
+   "heard": 4.5603
+  },
+  {
+   "update": 50,
+   "answer": 4.6988,
+   "quiet": 0.1065,
+   "heard": 4.1995
+  },
+  {
+   "update": 75,
+   "answer": 3.8572,
+   "quiet": 0.0139,
+   "heard": 3.8282
+  },
+  {
+   "update": 100,
+   "answer": 3.5105,
+   "quiet": 0.0109,
+   "heard": 3.4276
+  },
+  {
+   "update": 125,
+   "answer": 3.3401,
+   "quiet": 0.0091,
+   "heard": 3.181
+  },
+  {
+   "update": 150,
+   "answer": 3.2228,
+   "quiet": 0.033,
+   "heard": 2.9893
+  },
+  {
+   "update": 175,
+   "answer": 3.0526,
+   "quiet": 0.0085,
+   "heard": 2.7834
+  },
+  {
+   "update": 200,
+   "answer": 2.9195,
+   "quiet": 0.008,
+   "heard": 2.5733
+  },
+  {
+   "update": 225,
+   "answer": 2.8027,
+   "quiet": 0.008,
+   "heard": 2.3806
+  },
+  {
+   "update": 250,
+   "answer": 2.6888,
+   "quiet": 0.0078,
+   "heard": 2.2064
+  },
+  {
+   "update": 275,
+   "answer": 2.5889,
+   "quiet": 0.008,
+   "heard": 2.0729
+  },
+  {
+   "update": 300,
+   "answer": 2.4831,
+   "quiet": 0.008,
+   "heard": 1.9271
+  },
+  {
+   "update": 325,
+   "answer": 2.3827,
+   "quiet": 0.0077,
+   "heard": 1.7828
+  },
+  {
+   "update": 350,
+   "answer": 2.3016,
+   "quiet": 0.0081,
+   "heard": 1.7141
+  },
+  {
+   "update": 375,
+   "answer": 2.2316,
+   "quiet": 0.0079,
+   "heard": 1.6387
+  },
+  {
+   "update": 400,
+   "answer": 2.1148,
+   "quiet": 0.0073,
+   "heard": 1.5477
+  },
+  {
+   "update": 425,
+   "answer": 2.025,
+   "quiet": 0.0076,
+   "heard": 1.4984
+  },
+  {
+   "update": 450,
+   "answer": 1.9461,
+   "quiet": 0.0075,
+   "heard": 1.4546
+  },
+  {
+   "update": 475,
+   "answer": 1.8975,
+   "quiet": 0.0076,
+   "heard": 1.4259
+  },
+  {
+   "update": 500,
+   "answer": 1.8331,
+   "quiet": 0.0075,
+   "heard": 1.3801
+  },
+  {
+   "update": 525,
+   "answer": 1.8002,
+   "quiet": 0.0073,
+   "heard": 1.3687
+  },
+  {
+   "update": 550,
+   "answer": 1.7499,
+   "quiet": 0.0073,
+   "heard": 1.3098
+  },
+  {
+   "update": 575,
+   "answer": 1.7197,
+   "quiet": 0.0074,
+   "heard": 1.294
+  },
+  {
+   "update": 600,
+   "answer": 1.6822,
+   "quiet": 0.0074,
+   "heard": 1.2307
+  },
+  {
+   "update": 625,
+   "answer": 1.656,
+   "quiet": 0.0076,
+   "heard": 1.2747
+  },
+  {
+   "update": 650,
+   "answer": 1.5948,
+   "quiet": 0.0073,
+   "heard": 1.224
+  },
+  {
+   "update": 675,
+   "answer": 1.5747,
+   "quiet": 0.0072,
+   "heard": 1.2039
+  },
+  {
+   "update": 700,
+   "answer": 1.5635,
+   "quiet": 0.0072,
+   "heard": 1.202
+  },
+  {
+   "update": 725,
+   "answer": 1.513,
+   "quiet": 0.0074,
+   "heard": 1.1774
+  },
+  {
+   "update": 750,
+   "answer": 1.4925,
+   "quiet": 0.0071,
+   "heard": 1.149
+  },
+  {
+   "update": 775,
+   "answer": 1.4676,
+   "quiet": 0.0075,
+   "heard": 1.1484
+  },
+  {
+   "update": 800,
+   "answer": 1.4605,
+   "quiet": 0.0072,
+   "heard": 1.1417
+  },
+  {
+   "update": 825,
+   "answer": 1.4766,
+   "quiet": 0.0074,
+   "heard": 1.1444
+  },
+  {
+   "update": 850,
+   "answer": 1.4315,
+   "quiet": 0.0071,
+   "heard": 1.129
+  },
+  {
+   "update": 875,
+   "answer": 1.4185,
+   "quiet": 0.0071,
+   "heard": 1.1173
+  },
+  {
+   "update": 900,
+   "answer": 1.3838,
+   "quiet": 0.0071,
+   "heard": 1.0777
+  },
+  {
+   "update": 925,
+   "answer": 1.361,
+   "quiet": 0.007,
+   "heard": 1.0681
+  },
+  {
+   "update": 950,
+   "answer": 1.3612,
+   "quiet": 0.0073,
+   "heard": 1.0673
+  },
+  {
+   "update": 975,
+   "answer": 1.3442,
+   "quiet": 0.0071,
+   "heard": 1.0687
+  },
+  {
+   "update": 1000,
+   "answer": 1.3645,
+   "quiet": 0.0069,
+   "heard": 1.0548
+  },
+  {
+   "update": 1025,
+   "answer": 1.3247,
+   "quiet": 0.0069,
+   "heard": 1.0611
+  },
+  {
+   "update": 1050,
+   "answer": 1.3214,
+   "quiet": 0.0071,
+   "heard": 1.0569
+  },
+  {
+   "update": 1075,
+   "answer": 1.3094,
+   "quiet": 0.0071,
+   "heard": 1.0299
+  },
+  {
+   "update": 1100,
+   "answer": 1.2845,
+   "quiet": 0.0069,
+   "heard": 1.0254
+  },
+  {
+   "update": 1125,
+   "answer": 1.2777,
+   "quiet": 0.0071,
+   "heard": 1.0219
+  },
+  {
+   "update": 1150,
+   "answer": 1.2678,
+   "quiet": 0.007,
+   "heard": 1.0213
+  },
+  {
+   "update": 1175,
+   "answer": 1.2641,
+   "quiet": 0.007,
+   "heard": 1.003
+  },
+  {
+   "update": 1200,
+   "answer": 1.26,
+   "quiet": 0.007,
+   "heard": 1.0078
+  },
+  {
+   "update": 1225,
+   "answer": 1.2412,
+   "quiet": 0.007,
+   "heard": 1.0017
+  },
+  {
+   "update": 1250,
+   "answer": 1.2352,
+   "quiet": 0.0071,
+   "heard": 0.9948
+  },
+  {
+   "update": 1275,
+   "answer": 1.2354,
+   "quiet": 0.0071,
+   "heard": 0.9918
+  },
+  {
+   "update": 1300,
+   "answer": 1.2065,
+   "quiet": 0.0068,
+   "heard": 0.9712
+  },
+  {
+   "update": 1325,
+   "answer": 1.2248,
+   "quiet": 0.007,
+   "heard": 0.9813
+  },
+  {
+   "update": 1350,
+   "answer": 1.2089,
+   "quiet": 0.0069,
+   "heard": 0.9775
+  },
+  {
+   "update": 1375,
+   "answer": 1.1932,
+   "quiet": 0.0072,
+   "heard": 0.961
+  },
+  {
+   "update": 1400,
+   "answer": 1.2208,
+   "quiet": 0.007,
+   "heard": 0.9783
+  },
+  {
+   "update": 1425,
+   "answer": 1.1923,
+   "quiet": 0.0068,
+   "heard": 0.9695
+  },
+  {
+   "update": 1450,
+   "answer": 1.2039,
+   "quiet": 0.0072,
+   "heard": 0.9731
+  },
+  {
+   "update": 1475,
+   "answer": 1.2008,
+   "quiet": 0.0069,
+   "heard": 0.9627
+  },
+  {
+   "update": 1500,
+   "answer": 1.1885,
+   "quiet": 0.0071,
+   "heard": 0.981
+  },
+  {
+   "update": 1525,
+   "answer": 1.1621,
+   "quiet": 0.0072,
+   "heard": 0.9438
+  },
+  {
+   "update": 1550,
+   "answer": 1.1731,
+   "quiet": 0.007,
+   "heard": 0.966
+  },
+  {
+   "update": 1575,
+   "answer": 1.1769,
+   "quiet": 0.0069,
+   "heard": 0.957
+  },
+  {
+   "update": 1600,
+   "answer": 1.1728,
+   "quiet": 0.0071,
+   "heard": 0.9551
+  },
+  {
+   "update": 1625,
+   "answer": 1.1658,
+   "quiet": 0.0069,
+   "heard": 0.9497
+  },
+  {
+   "update": 1650,
+   "answer": 1.1703,
+   "quiet": 0.0069,
+   "heard": 0.9531
+  },
+  {
+   "update": 1675,
+   "answer": 1.1694,
+   "quiet": 0.007,
+   "heard": 0.9387
+  },
+  {
+   "update": 1700,
+   "answer": 1.1471,
+   "quiet": 0.007,
+   "heard": 0.929
+  },
+  {
+   "update": 1725,
+   "answer": 1.1457,
+   "quiet": 0.007,
+   "heard": 0.9332
+  },
+  {
+   "update": 1750,
+   "answer": 1.1584,
+   "quiet": 0.0071,
+   "heard": 0.9365
+  },
+  {
+   "update": 1775,
+   "answer": 1.149,
+   "quiet": 0.0069,
+   "heard": 0.9403
+  },
+  {
+   "update": 1776,
+   "answer": 1.1568,
+   "quiet": 0.0082,
+   "heard": 0.8466
+  }
+ ],
+ "updates": 1776,
+ "seconds": 4527.5768799,
+ "finished": true,
+ "turns_seen": 225383,
+ "peak_GB": 0.9461898803710938
+}

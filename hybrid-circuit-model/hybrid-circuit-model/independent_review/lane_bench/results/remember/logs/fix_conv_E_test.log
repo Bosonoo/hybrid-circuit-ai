@@ -1,0 +1,18 @@
+00:04:19 test E seed 1
+[E s1] new pairing: {"n": 265, "own_cheaper_pct": 99.25, "bits_per_char_own": 1.1881, "bits_per_char_other": 1.907, "subject_saving_bits": 31.049, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 95.47, "names_subject_pct": 75.09, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 77.36, "real_words_pct": 94.03, "answer_chars_median": 69.0}
+[E s1] new subject: {"n": 228, "own_cheaper_pct": 97.37, "bits_per_char_own": 1.1854, "bits_per_char_other": 1.9999, "subject_saving_bits": 34.054, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 97.81, "names_subject_pct": 64.04, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 76.75, "real_words_pct": 93.31, "answer_chars_median": 71.5}
+[E s1] new pairing, 1 s of silence: {"own_cheaper_pct": 99.62, "bits_per_char_own": 1.1873, "bits_per_char_other": 1.9114, "subject_saving_bits": 31.242, "n_subject": 261, "names_subject_pct": 75.09, "names_subject_when_asked_about_another_pct": 0.0}
+[E s1] new pairing, 2 s of silence: {"own_cheaper_pct": 99.62, "bits_per_char_own": 1.188, "bits_per_char_other": 1.917, "subject_saving_bits": 31.439, "n_subject": 261, "names_subject_pct": 70.94, "names_subject_when_asked_about_another_pct": 0.75}
+[E s1] new pairing, 5 s of silence: {"own_cheaper_pct": 99.62, "bits_per_char_own": 1.196, "bits_per_char_other": 1.9193, "subject_saving_bits": 31.241, "n_subject": 261, "names_subject_pct": 69.06, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: Yes, ant a good pets can be a great in a pet crunchy.
+  Q: How big is a bat?
+  A: A bat?
+  Q: Can a bear swim?
+  A: Yes, a bear can swim.
+  Q: How many legs does a beaver have?
+  A: A beaver has 4 legs.
+  Q: What sound does a bee make?
+  A: A bee makes a loud to help you with a big, but it helps the oceans and sound.
+tested
+exit=0

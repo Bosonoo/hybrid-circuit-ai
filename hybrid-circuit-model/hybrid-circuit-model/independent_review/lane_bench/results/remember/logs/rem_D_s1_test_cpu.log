@@ -1,0 +1,18 @@
+19:38:46 test D seed 1
+[D s1] new pairing: {"n": 268, "own_cheaper_pct": 70.52, "bits_per_char_own": 1.4359, "bits_per_char_other": 1.4656, "subject_saving_bits": 1.454, "n_subject": 264, "own_cheaper_than_other_pattern_pct": 84.33, "names_subject_pct": 1.87, "names_subject_when_asked_about_another_pct": 1.12, "names_the_other_subject_when_asked_about_it_pct": 3.73, "real_words_pct": 96.45, "answer_chars_median": 106.0}
+[D s1] new subject: {"n": 228, "own_cheaper_pct": 63.6, "bits_per_char_own": 1.7899, "bits_per_char_other": 1.824, "subject_saving_bits": 1.699, "n_subject": 225, "own_cheaper_than_other_pattern_pct": 86.84, "names_subject_pct": 0.44, "names_subject_when_asked_about_another_pct": 0.44, "names_the_other_subject_when_asked_about_it_pct": 0.88, "real_words_pct": 95.86, "answer_chars_median": 115.5}
+[D s1] new pairing, 1 s of silence: {"own_cheaper_pct": 72.01, "bits_per_char_own": 1.4355, "bits_per_char_other": 1.4674, "subject_saving_bits": 1.505, "n_subject": 264, "names_subject_pct": 2.99, "names_subject_when_asked_about_another_pct": 0.37}
+[D s1] new pairing, 2 s of silence: {"own_cheaper_pct": 72.01, "bits_per_char_own": 1.4407, "bits_per_char_other": 1.4728, "subject_saving_bits": 1.492, "n_subject": 264, "names_subject_pct": 2.61, "names_subject_when_asked_about_another_pct": 0.0}
+[D s1] new pairing, 5 s of silence: {"own_cheaper_pct": 69.78, "bits_per_char_own": 1.4478, "bits_per_char_other": 1.4797, "subject_saving_bits": 1.458, "n_subject": 264, "names_subject_pct": 1.49, "names_subject_when_asked_about_another_pct": 0.75}
+  Q: Is an ant a good pet?
+  A: A pea good pet not a good pet.
+  Q: How big is a bat?
+  A: A bage is a big, but in the sure they are like it many big.
+  Q: Can a bear swim?
+  A: Yes, a can swim.
+  Q: How many legs does a beaver have?
+  A: A lettub is a plant birds of the snack that have to legs.
+  Q: What sound does a bee make?
+  A: A rainbow is a big brown or a big, take sound.
+tested
+exit=0

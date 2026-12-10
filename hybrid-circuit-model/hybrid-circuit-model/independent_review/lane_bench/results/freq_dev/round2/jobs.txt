@@ -1,0 +1,11 @@
+c_copy_full_4000  | freq_dev.py circuit --task copy --echo shared --updates 4000 --hid 256 --batch 128 --name circuit_copy_k4_shared_full_4000upd_s1 --out results/freq_dev/round2
+c_copy_typed_4000 | freq_dev.py circuit --task copy --echo own --typed --updates 4000 --name circuit_copy_k4_own_typed_4000upd_s1 --out results/freq_dev/round2
+c_dict_k8         | freq_dev.py circuit --task dictate --keys 8 --out results/freq_dev/round2
+c_dict_k16        | freq_dev.py circuit --task dictate --keys 16 --out results/freq_dev/round2
+c_dict_k26        | freq_dev.py circuit --task dictate --keys 26 --out results/freq_dev/round2
+c_see_k26         | freq_dev.py circuit --task see --keys 26 --echo own --typed --out results/freq_dev/round2
+g_dict_k8         | freq_dev.py gru --task dictate --keys 8 --out results/freq_dev/round2
+g_dict_k16        | freq_dev.py gru --task dictate --keys 16 --out results/freq_dev/round2
+g_dict_k26        | freq_dev.py gru --task dictate --keys 26 --out results/freq_dev/round2
+g_see_k26         | freq_dev.py gru --task see --keys 26 --echo own --typed --out results/freq_dev/round2
+END

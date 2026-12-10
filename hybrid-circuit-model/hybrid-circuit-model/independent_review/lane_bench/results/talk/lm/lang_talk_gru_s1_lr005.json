@@ -1,0 +1,43 @@
+{
+  "name": "talk_gru_s1_lr005",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.8078167939186096,
+      "held_out_bits": 1.944113605765886,
+      "seconds": 303.28219209998497
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.716942499279976,
+      "held_out_bits": 1.9384907163599485,
+      "seconds": 612.1434632999881
+    }
+  ],
+  "held_out_bits": 1.9384907163599485,
+  "updates": 2884,
+  "planned_updates": 2884,
+  "seconds": 612.144227199984,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.005,
+    "seed": 1,
+    "vocab": 64
+  },
+  "sample": "Once upon a time there was a nix the rack. The think wen the ream loved to play the paply. They should of her mom reboin, a lone go and knee frimment for the happy to drew. Lily's mom had a man was not he said, she loud he went on the pat day.\n<|endoftext|>\nOnce upon a time, there was a little girl name ar and dard"
+}

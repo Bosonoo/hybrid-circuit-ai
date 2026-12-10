@@ -1,0 +1,201 @@
+{
+ "name": "loop_circuit_s1_skip_top",
+ "seed": 1,
+ "typist": "circuit",
+ "lm": {
+  "text": "TinyStories-valid.txt",
+  "text_chars": 19432979,
+  "nodes": 1024,
+  "batch": 256,
+  "chunk": 50,
+  "steps_per_char": [
+   2,
+   4
+  ],
+  "char_ms": 20.0,
+  "lr": 0.02,
+  "seed": 1,
+  "vocab": 64
+ },
+ "temperature": 0.8,
+ "beats": 1500,
+ "layout": "skip_top",
+ "score": {
+  "keys_registered": 7820,
+  "keys_as_chosen_pct": 100.0,
+  "keys_per_second": 8.146,
+  "keys_per_second_lowest_row": 8.0,
+  "stalls": 0,
+  "rows": 32
+ },
+ "stories": [
+  {
+   "opening": "One day, a powerful wizard was in the ma",
+   "typed": "gical line and look at some man who was not down. He liked to be tired, but he was very exploring. He saw a cat and went his toys. \nThe boy was so broke spot about the colors and happy to keep it in the trash. The little girl was clapped the buc",
+   "chosen": "gical line and look at some man who was not down. He liked to be tired, but he was very exploring. He saw a cat and went his toys. \nThe boy was so broke spot about the colors and happy to keep it in the trash. The little girl was clapped the buc"
+  },
+  {
+   "opening": "\nMama and Papa were having a discussion.",
+   "typed": " He was very proud of the boy. They were very happy and he decided to go to him clesson in the ball and a hut it. They played together before and reach a little bird for him how to go on the storm something time. She like to play with the world a",
+   "chosen": " He was very proud of the boy. They were very happy and he decided to go to him clesson in the ball and a hut it. They played together before and reach a little bird for him how to go on the storm something time. She like to play with the world a"
+  },
+  {
+   "opening": "\nMaggie was so excited to go explore the",
+   "typed": "m and said, \"I can reach stupping out to bad. We want to find a big dog. She touched the stick in the store of a long unique charing new scared. \"Songer went to his special different to found them home and right it way he had a paspownes. They ",
+   "chosen": "m and said, \"I can reach stupping out to bad. We want to find a big dog. She touched the stick in the store of a long unique charing new scared. \"Songer went to his special different to found them home and right it way he had a paspownes. They "
+  },
+  {
+   "opening": "\nPeggy and her mom were at the park. Peg",
+   "typed": "ered becian wanted to try and some boy named Sudday. She saw a big room with his coming. He wanted to make it to jump. They started to learn when they orage play with the wall and took their colors and it was so surprised together. They see their ",
+   "chosen": "ered becian wanted to try and some boy named Sudday. She saw a big room with his coming. He wanted to make it to jump. They started to learn when they orage play with the wall and took their colors and it was so surprised together. They see their "
+  },
+  {
+   "opening": "\nOnce upon a time there was a little boy",
+   "typed": "'s befored it. The bird was very happy and said, \"It's own so excited! He wanted to be man in a very made it to the tree. It is sorry her a long sound in a kind. He stopped of her. Jack said they said, \"You can make you and make them board was",
+   "chosen": "'s befored it. The bird was very happy and said, \"It's own so excited! He wanted to be man in a very made it to the tree. It is sorry her a long sound in a kind. He stopped of her. Jack said they said, \"You can make you and make them board was"
+  },
+  {
+   "opening": "\nAnna and Ben were playing on the beach.",
+   "typed": " He smiled, builty for their place to see a best and sit. Everywhere Mitten was very they admire. She knew it was so excited and smiled and did not like the outying around him. She listened to excited her lesson. One day, the little mirch saw the",
+   "chosen": " He smiled, builty for their place to see a best and sit. Everywhere Mitten was very they admire. She knew it was so excited and smiled and did not like the outying around him. She listened to excited her lesson. One day, the little mirch saw the"
+  },
+  {
+   "opening": "Once upon a time, there was a loyal dog ",
+   "typed": "in the park of a mistable of purplace. They found a cat in the bunny and came with the sweet because they asked him.\nWhen he very closer was musie. He wanted to go at the store.\n<|endoftext|>\n\nOnce upon a time there was a gigrle honey in the t",
+   "chosen": "in the park of a mistable of purplace. They found a cat in the bunny and came with the sweet because they asked him.\nWhen he very closer was musie. He wanted to go at the store.\n<|endoftext|>\n\nOnce upon a time there was a gigrle honey in the t"
+  },
+  {
+   "opening": "\nOnce upon a time, there was a lonely bo",
+   "typed": "oks and thank you, so he was so the family hugged the kittemed. He looked around the silly his way. She was so happy and loved to stay and have a sand and he wronger is too phottent worried.\n\"Mommy!\" \nOne day, the drawled leaves and the angry tha",
+   "chosen": "oks and thank you, so he was so the family hugged the kittemed. He looked around the silly his way. She was so happy and loved to stay and have a sand and he wronger is too phottent worried.\n\"Mommy!\" \nOne day, the drawled leaves and the angry tha"
+  },
+  {
+   "opening": "Once upon a time, there was a nosy littl",
+   "typed": "e bird was pretty ball. She got out very surprise something realise and the best different anything big spot. She heard the soups and cleaning musible and tired to the cat, and glad barkers or hot truck. He reached in the bear went so balloons an",
+   "chosen": "e bird was pretty ball. She got out very surprise something realise and the best different anything big spot. She heard the soups and cleaning musible and tired to the cat, and glad barkers or hot truck. He reached in the bear went so balloons an"
+  },
+  {
+   "opening": "\nMama and Daddy were examining their bac",
+   "typed": "k on the same slide she was so have some of the fainy.\n<|endoftext|>\nOnce upon a time, there was a little girl named Lily. They were start to find a hard and started to see his toys and cry and the madizay and happy that find it. Everyone was t",
+   "chosen": "k on the same slide she was so have some of the fainy.\n<|endoftext|>\nOnce upon a time, there was a little girl named Lily. They were start to find a hard and started to see his toys and cry and the madizay and happy that find it. Everyone was t"
+  },
+  {
+   "opening": "\nOnce upon a time, there was a little bo",
+   "typed": "y never ride. They decided to chair day to find the hard. He pulled it would not sad. He did not see her idea. He was so road. They had to get maybe it and said, \"Mommy?\" Anna said.\n\"Mom, I have anything going to listen. It had a ground, but yo",
+   "chosen": "y never ride. They decided to chair day to find the hard. He pulled it would not sad. He did not see her idea. He was so road. They had to get maybe it and said, \"Mommy?\" Anna said.\n\"Mom, I have anything going to listen. It had a ground, but yo"
+  },
+  {
+   "opening": "\nAlice had a dream. She wanted to play c",
+   "typed": "heese of and cookies and try that the dog played with a big big. He wanted to go back to the swam and angry. \nHe did. She scared that she wasn't a banding and show the bugs out of fix it. He was surprised the windows and she finie of something is",
+   "chosen": "heese of and cookies and try that the dog played with a big big. He wanted to go back to the swam and angry. \nHe did. She scared that she wasn't a banding and show the bugs out of fix it. He was surprised the windows and she finie of something is"
+  },
+  {
+   "opening": "\nOnce upon a time there was a hairy bear",
+   "typed": " is the water. Lily stick to Mom and dad were very sick her lesson and how the letter to can smile. He had a smile of the storm. They told her brick to explore each others and wanted to play. They want to see and talked in the wallars in the day.",
+   "chosen": " is the water. Lily stick to Mom and dad were very sick her lesson and how the letter to can smile. He had a smile of the storm. They told her brick to explore each others and wanted to play. They want to see and talked in the wallars in the day."
+  },
+  {
+   "opening": "Once upon a time, there was a little boy",
+   "typed": " and flew from the pink and went to try it. Lily was so happy near the doorat. \n\"That's rock towards the box hand. It was very collar with a big ball. They were careful coner, the orage triding for stand. She put his friends and he put it to a t",
+   "chosen": " and flew from the pink and went to try it. Lily was so happy near the doorat. \n\"That's rock towards the box hand. It was very collar with a big ball. They were careful coner, the orage triding for stand. She put his friends and he put it to a t"
+  },
+  {
+   "opening": "\nJohn was a popular boy. He was always p",
+   "typed": "layed with his corrine.\nBut Sara wanted to help his home.\n<|endoftext|>\n\nJim's mom was stars in the doll. The wold and saw a big forest food back to the funny toy and a good inside his mommy how sorry. They say he was so happy that day on the p",
+   "chosen": "layed with his corrine.\nBut Sara wanted to help his home.\n<|endoftext|>\n\nJim's mom was stars in the doll. The wold and saw a big forest food back to the funny toy and a good inside his mommy how sorry. They say he was so happy that day on the p"
+  },
+  {
+   "opening": "\nOnce upon a time there were two sibling",
+   "typed": " to be a little boy named Lily. He saw Tim. He was always see: \"Sorry, Ben must me not me to find with her doll of the bear food. That is mind back in their heave. He said, \"I'm hello? What to you. You can that sometimes still it decided to sa",
+   "chosen": " to be a little boy named Lily. He saw Tim. He was always see: \"Sorry, Ben must me not me to find with her doll of the bear food. That is mind back in their heave. He said, \"I'm hello? What to you. You can that sometimes still it decided to sa"
+  },
+  {
+   "opening": "Once upon a time, there was a little gir",
+   "typed": "l named Mike in him home. She looked at her balls on the sky.\n<|endoftext|>\nOnce upon a time, there was a little good family and the window with the ball dress.\n<|endoftext|>\n\nOne day, a little girl named Lucy.\n<|endoftext|>\n\nOnce upon a ti",
+   "chosen": "l named Mike in him home. She looked at her balls on the sky.\n<|endoftext|>\nOnce upon a time, there was a little good family and the window with the ball dress.\n<|endoftext|>\n\nOne day, a little girl named Lucy.\n<|endoftext|>\n\nOnce upon a ti"
+  },
+  {
+   "opening": "Once upon a time, in a big park, there w",
+   "typed": "ere two back to where some fun head that he is not eashes. He said they were excited, so the flowers for bear. The little boy flew with the top of the window and saw with noise. They made some had colors and asked he gave the floor and made it aro",
+   "chosen": "ere two back to where some fun head that he is not eashes. He said they were excited, so the flowers for bear. The little boy flew with the top of the window and saw with noise. They made some had colors and asked he gave the floor and made it aro"
+  },
+  {
+   "opening": "Once upon a time, in a lovely little for",
+   "typed": "est for followed her together to her toy.\n<|endoftext|>\nOnce upon a time, there was a little girl named Lour. \nThe bird truth staybed his favorite in a shiny. She had a big air. They never a small climb the flower. From that day\u2019s friends and ",
+   "chosen": "est for followed her together to her toy.\n<|endoftext|>\nOnce upon a time, there was a little girl named Lour. \nThe bird truth staybed his favorite in a shiny. She had a big air. They never a small climb the flower. From that day\u2019s friends and "
+  },
+  {
+   "opening": "\nTom and Anna are brother and sister. Th",
+   "typed": "ey had a playing with the toy balloon and stir together. \nSuddenly, Lily was very happy. She was scared to play in the good with the street for her. She put the great beautiful and found the air. \nLily was so clapped and chased the creat. They w",
+   "chosen": "ey had a playing with the toy balloon and stir together. \nSuddenly, Lily was very happy. She was scared to play in the good with the street for her. She put the great beautiful and found the air. \nLily was so clapped and chased the creat. They w"
+  },
+  {
+   "opening": "\nLily liked to play with her phone. It w",
+   "typed": "as very surprised that there were not stopped from the blanking tath. She was so coome of the story and play with a plan. Everyone couldn't find a toy store. The treasured the friendly and appuby from her face. He was also gave her jungle like ",
+   "chosen": "as very surprised that there were not stopped from the blanking tath. She was so coome of the story and play with a plan. Everyone couldn't find a toy store. The treasured the friendly and appuby from her face. He was also gave her jungle like "
+  },
+  {
+   "opening": "\nSara likes to write. She writes with he",
+   "typed": "r mom shate the bears and asked her noised the box. She nodded and read the park to help. One day they were been dirty tree what was too comples up. She wanted to play back, and the all to play histant stone, and felt heave and he told his hands ",
+   "chosen": "r mom shate the bears and asked her noised the box. She nodded and read the park to help. One day they were been dirty tree what was too comples up. She wanted to play back, and the all to play histant stone, and felt heave and he told his hands "
+  },
+  {
+   "opening": "Once upon a time, there was a little bea",
+   "typed": "ch and said it's a okey too play.\nThe little girl had dreamed but day. He was very the change and ready from the peark. The hang to the knicy hands on the bath passed books.\nTimmy and Sarah were so much dinner.\n<|endoftext|>\n\nOnce upon a time,",
+   "chosen": "ch and said it's a okey too play.\nThe little girl had dreamed but day. He was very the change and ready from the peark. The hang to the knicy hands on the bath passed books.\nTimmy and Sarah were so much dinner.\n<|endoftext|>\n\nOnce upon a time,"
+  },
+  {
+   "opening": "\nOnce there was a classroom full of chil",
+   "typed": "dren.\n<|endoftext|>\n\nOnce upon a time, there was a little boy who looked at her if he heard the park with a little boy for better.\n<|endoftext|>\n\nOnce upon a time, there was a little girl named Lily. He saw a big mictle to dance and they told",
+   "chosen": "dren.\n<|endoftext|>\n\nOnce upon a time, there was a little boy who looked at her if he heard the park with a little boy for better.\n<|endoftext|>\n\nOnce upon a time, there was a little girl named Lily. He saw a big mictle to dance and they told"
+  },
+  {
+   "opening": "\nCharlie walked along the beach. He saw ",
+   "typed": "a boy named Lily. She said, \"Okay, you show on, Lily asked her blocks. She loved to play in the grandma. She tove her mom was so happy and said, \"Mommy, the little butterfly open on the park, Lily's tooming. You are her place to keep the sand",
+   "chosen": "a boy named Lily. She said, \"Okay, you show on, Lily asked her blocks. She loved to play in the grandma. She tove her mom was so happy and said, \"Mommy, the little butterfly open on the park, Lily's tooming. You are her place to keep the sand"
+  },
+  {
+   "opening": "\nMum said it was time to go outside and ",
+   "typed": "watched so he went to her feolst and family who wanted. He liked to play with Joe decided the tructly, but the univer and he started to play with proud.\nOne day, the spoon went to his friends. They all watched their came with fun.\n\"Look, Ben wa",
+   "chosen": "watched so he went to her feolst and family who wanted. He liked to play with Joe decided the tructly, but the univer and he started to play with proud.\nOne day, the spoon went to his friends. They all watched their came with fun.\n\"Look, Ben wa"
+  },
+  {
+   "opening": "Once upon a time there was a little boy ",
+   "typed": "could his hands. He said, \"It's proud of hersel, cookie.\" Mia says. Tom and Look she touch their rock. She smiled and smiled and said, \"You're forest about many conkey, Lily. It's a un. They say she peerful down me. You are raining there and ",
+   "chosen": "could his hands. He said, \"It's proud of hersel, cookie.\" Mia says. Tom and Look she touch their rock. She smiled and smiled and said, \"You're forest about many conkey, Lily. It's a un. They say she peerful down me. You are raining there and "
+  },
+  {
+   "opening": "\nJohn went swimming in the pool. He love",
+   "typed": "d to stay with the teacher and loudly. The little girl was get before!\n<|endoftext|>\n\nOnce upon a time, there was a little bay, the sose was happy that he saw a big man from the tail to really belongiver and playing in his fanchor and safe.\n<|",
+   "chosen": "d to stay with the teacher and loudly. The little girl was get before!\n<|endoftext|>\n\nOnce upon a time, there was a little bay, the sose was happy that he saw a big man from the tail to really belongiver and playing in his fanchor and safe.\n<|"
+  },
+  {
+   "opening": "\nSanta and his elves were very jolly. Th",
+   "typed": "ey are so blue and sorry and the sand for a sellials really car. He was very old face, so money that we go outside her girl named Lily. He said \"No!\" Lily said, \"Can I did not make it up and it was to a big truck.\"\nSoon, her mom started to make",
+   "chosen": "ey are so blue and sorry and the sand for a sellials really car. He was very old face, so money that we go outside her girl named Lily. He said \"No!\" Lily said, \"Can I did not make it up and it was to a big truck.\"\nSoon, her mom started to make"
+  },
+  {
+   "opening": "\nOnce upon a time, there was a driver. H",
+   "typed": "e never show the larder tried to see little bath back. They found an ancient of the friendly garden that you can be a black and could be nice. She laughed and said, \"Yes, the old blanket, all they began her bags, on a beach bear in the bear and",
+   "chosen": "e never show the larder tried to see little bath back. They found an ancient of the friendly garden that you can be a black and could be nice. She laughed and said, \"Yes, the old blanket, all they began her bags, on a beach bear in the bear and"
+  },
+  {
+   "opening": "Once upon a time there was a dark oak tr",
+   "typed": "ying his friend around him.\nThe little girl was so friends were scared. They saw that the toy and sailed in the birds. They look so elephant was on the park to try but she careful from the kitemen to ride.\nThe bear was so happy and larde around f",
+   "chosen": "ying his friend around him.\nThe little girl was so friends were scared. They saw that the toy and sailed in the birds. They look so elephant was on the park to try but she careful from the kitemen to ride.\nThe bear was so happy and larde around f"
+  },
+  {
+   "opening": "\nOnce there was a little girl named Sara",
+   "typed": "h with the plan.\nSuddenly, but they ran away taste. She laughed that they had a water and found the cat first. Sarah smiled and showed it. She saw that it was childinations in the train to clap. She noticed that the boat held his car and hot in gr",
+   "chosen": "h with the plan.\nSuddenly, but they ran away taste. She laughed that they had a water and found the cat first. Sarah smiled and showed it. She saw that it was childinations in the train to clap. She noticed that the boat held his car and hot in gr"
+  }
+ ],
+ "score_at_8_steps_per_beat": {
+  "keys_registered": 7820,
+  "keys_as_chosen_pct": 100.0,
+  "keys_per_second": 8.146,
+  "keys_per_second_lowest_row": 8.0,
+  "stalls": 0,
+  "rows": 32
+ }
+}

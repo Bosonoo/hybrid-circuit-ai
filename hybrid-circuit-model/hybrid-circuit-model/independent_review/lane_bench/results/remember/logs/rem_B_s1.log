@@ -1,0 +1,93 @@
+15:12:53 all B seed 1
+B s1: 2,102,338 trainable; 19,000 training records, 1,026 held out; 148 updates a pass, 1480 planned; lr 0.02
+~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py:431: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  recent.append(float(bits))
+15:21:29 update    25/1480  pass  0.17  train 4.982 bits/char  15.15 s/update     6.3 min
+15:25:06 update    50/1480  pass  0.34  train 4.236 bits/char  11.92 s/update     9.9 min
+15:28:45 update    75/1480  pass  0.51  train 3.718 bits/char  10.86 s/update    13.6 min
+15:32:45 update   100/1480  pass  0.68  train 3.283 bits/char  10.55 s/update    17.6 min
+15:36:35 update   125/1480  pass  0.84  train 3.015 bits/char  10.27 s/update    21.4 min
+15:40:30 update   150/1480  pass  1.01  train 2.833 bits/char  10.13 s/update    25.3 min
+15:44:20 update   175/1480  pass  1.18  train 2.693 bits/char  10.00 s/update    29.2 min
+15:47:54 update   200/1480  pass  1.35  train 2.543 bits/char  9.82 s/update    32.7 min
+15:51:33 update   225/1480  pass  1.52  train 2.422 bits/char  9.70 s/update    36.4 min
+15:55:06 update   250/1480  pass  1.69  train 2.307 bits/char  9.58 s/update    39.9 min
+15:58:45 update   275/1480  pass  1.86  train 2.194 bits/char  9.51 s/update    43.6 min
+16:02:40 update   300/1480  pass  2.03  train 2.112 bits/char  9.50 s/update    47.5 min
+16:06:29 update   325/1480  pass  2.20  train 2.031 bits/char  9.47 s/update    51.3 min
+16:10:31 update   350/1480  pass  2.36  train 1.951 bits/char  9.49 s/update    55.3 min
+16:14:09 update   375/1480  pass  2.53  train 1.905 bits/char  9.44 s/update    59.0 min
+16:17:30 update   400/1480  pass  2.70  train 1.849 bits/char  9.35 s/update    62.3 min
+16:21:14 update   425/1480  pass  2.87  train 1.803 bits/char  9.33 s/update    66.1 min
+16:24:45 update   450/1480  pass  3.04  train 1.750 bits/char  9.28 s/update    69.6 min
+16:27:51 update   475/1480  pass  3.21  train 1.708 bits/char  9.18 s/update    72.7 min
+16:33:07 update   500/1480  pass  3.38  train 1.672 bits/char  9.35 s/update    77.9 min
+16:38:09 update   525/1480  pass  3.55  train 1.650 bits/char  9.48 s/update    83.0 min
+16:43:32 update   550/1480  pass  3.72  train 1.627 bits/char  9.64 s/update    88.4 min
+16:48:59 update   575/1480  pass  3.89  train 1.586 bits/char  9.79 s/update    93.8 min
+16:53:05 update   600/1480  pass  4.05  train 1.562 bits/char  9.79 s/update    97.9 min
+17:02:12 update   625/1480  pass  4.22  train 1.533 bits/char  10.28 s/update   107.0 min
+17:31:47 update   650/1480  pass  4.39  train 1.522 bits/char  12.61 s/update   136.6 min
+17:41:42 update   675/1480  pass  4.56  train 1.509 bits/char  13.03 s/update   146.5 min
+17:44:45 update   700/1480  pass  4.73  train 1.486 bits/char  12.82 s/update   149.6 min
+17:47:47 update   725/1480  pass  4.90  train 1.463 bits/char  12.63 s/update   152.6 min
+  held out: 1.4861 bits/char
+17:50:40 update   750/1480  pass  5.07  train 1.452 bits/char  12.43 s/update   155.4 min
+17:53:45 update   775/1480  pass  5.24  train 1.438 bits/char  12.27 s/update   158.5 min
+17:56:46 update   800/1480  pass  5.41  train 1.423 bits/char  12.11 s/update   161.5 min
+18:00:03 update   825/1480  pass  5.57  train 1.404 bits/char  11.98 s/update   164.8 min
+18:02:59 update   850/1480  pass  5.74  train 1.414 bits/char  11.84 s/update   167.7 min
+18:06:14 update   875/1480  pass  5.91  train 1.399 bits/char  11.72 s/update   170.9 min
+18:09:41 update   900/1480  pass  6.08  train 1.381 bits/char  11.63 s/update   174.4 min
+18:12:48 update   925/1480  pass  6.25  train 1.384 bits/char  11.51 s/update   177.5 min
+18:16:30 update   950/1480  pass  6.42  train 1.371 bits/char  11.44 s/update   181.2 min
+18:19:39 update   975/1480  pass  6.59  train 1.366 bits/char  11.35 s/update   184.4 min
+18:23:06 update  1000/1480  pass  6.76  train 1.356 bits/char  11.27 s/update   187.8 min
+18:26:06 update  1025/1480  pass  6.93  train 1.353 bits/char  11.17 s/update   190.8 min
+18:29:15 update  1050/1480  pass  7.09  train 1.347 bits/char  11.08 s/update   194.0 min
+18:32:21 update  1075/1480  pass  7.26  train 1.335 bits/char  11.00 s/update   197.1 min
+18:35:55 update  1100/1480  pass  7.43  train 1.334 bits/char  10.94 s/update   200.6 min
+18:38:52 update  1125/1480  pass  7.60  train 1.330 bits/char  10.86 s/update   203.6 min
+18:42:06 update  1150/1480  pass  7.77  train 1.334 bits/char  10.79 s/update   206.8 min
+18:45:26 update  1175/1480  pass  7.94  train 1.318 bits/char  10.73 s/update   210.2 min
+18:48:24 update  1200/1480  pass  8.11  train 1.336 bits/char  10.66 s/update   213.1 min
+18:51:31 update  1225/1480  pass  8.28  train 1.318 bits/char  10.59 s/update   216.2 min
+18:54:28 update  1250/1480  pass  8.45  train 1.309 bits/char  10.52 s/update   219.2 min
+18:57:50 update  1275/1480  pass  8.61  train 1.323 bits/char  10.47 s/update   222.5 min
+19:01:08 update  1300/1480  pass  8.78  train 1.309 bits/char  10.42 s/update   225.9 min
+19:04:21 update  1325/1480  pass  8.95  train 1.315 bits/char  10.37 s/update   229.1 min
+19:07:32 update  1350/1480  pass  9.12  train 1.305 bits/char  10.32 s/update   232.3 min
+19:10:51 update  1375/1480  pass  9.29  train 1.315 bits/char  10.28 s/update   235.6 min
+19:14:15 update  1400/1480  pass  9.46  train 1.295 bits/char  10.24 s/update   239.0 min
+19:17:30 update  1425/1480  pass  9.63  train 1.307 bits/char  10.20 s/update   242.2 min
+19:20:45 update  1450/1480  pass  9.80  train 1.299 bits/char  10.16 s/update   245.5 min
+19:24:04 update  1475/1480  pass  9.97  train 1.297 bits/char  10.12 s/update   248.8 min
+19:24:51 update  1480/1480  pass 10.00  train 1.261 bits/char  10.12 s/update   249.6 min
+  held out: 1.3448 bits/char
+trained
+[B s1] new pairing: {"n": 268, "own_cheaper_pct": 50.0, "bits_per_char_own": 1.4744, "bits_per_char_other": 1.4746, "subject_saving_bits": 0.046, "n_subject": 264, "own_cheaper_than_other_pattern_pct": 77.24, "names_subject_pct": 1.49, "names_subject_when_asked_about_another_pct": 0.75, "names_the_other_subject_when_asked_about_it_pct": 0.0}
+[B s1] new subject: {"n": 228, "own_cheaper_pct": 60.53, "bits_per_char_own": 1.8443, "bits_per_char_other": 1.8529, "subject_saving_bits": 0.082, "n_subject": 225, "own_cheaper_than_other_pattern_pct": 71.93, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.44, "names_the_other_subject_when_asked_about_it_pct": 0.44}
+[B s1] new pairing, 1 s of silence: {"own_cheaper_pct": 54.48, "bits_per_char_own": 1.4786, "bits_per_char_other": 1.4821, "subject_saving_bits": 0.134, "n_subject": 264, "names_subject_pct": 0.37, "names_subject_when_asked_about_another_pct": 1.12}
+[B s1] new pairing, 2 s of silence: {"own_cheaper_pct": 55.97, "bits_per_char_own": 1.4897, "bits_per_char_other": 1.4963, "subject_saving_bits": 0.257, "n_subject": 264, "names_subject_pct": 1.12, "names_subject_when_asked_about_another_pct": 0.37}
+[B s1] new pairing, 5 s of silence: {"own_cheaper_pct": 53.73, "bits_per_char_own": 1.5399, "bits_per_char_other": 1.554, "subject_saving_bits": 0.391, "n_subject": 264, "names_subject_pct": 0.75, "names_subject_when_asked_about_another_pct": 0.75}
+  Q: Is an ant a good pet?
+  A: A cabbage is a soft, like a big called a big crunchy.
+  Q: How big is a bat?
+  A: A pig is a big, color uses a little brown or of mover a tree.
+  Q: Can a bear swim?
+  A: The hearther is a big, or a vegetable that are friend.
+  Q: How many legs does a beaver have?
+  A: A shoe is used by people with a find and has white food that legs. They are sweet and can be a round on the sun wear the diners, and to make a lot of other and a tools.
+  Q: What sound does a bee make?
+  A: A crab lives in a big, special in the singer from head, and it's fruit. It's like a big brown or a special you with a string to care of the size of plastic. It's like a special plants to help your do
+tested
+[speak B s1] {"keys_registered": 7834, "keys_as_chosen_pct": 100.0, "keys_per_second": 8.16, "keys_per_second_lowest_row": 8.1, "stalls": 0, "rows": 32}  names the subject 0.0%
+  Q: Is an ant a good pet?
+  typed: A camera is a big banana helps and can be vegetable.
+  Q: How big is a bat?
+  typed: A peach is a green to playground to fly from the us and the ocean place the water, where they are swim sound.
+  Q: Can a bear swim?
+  typed: At the swiming that are sweet and can see a special in a special and to make a special and have furry the take some and animals to eat the sings and different things.
+spoken
+exit=0

@@ -1,0 +1,10 @@
+20:07:58 speak D seed 1
+[speak D s1] {"keys_registered": 7788, "keys_as_chosen_pct": 99.987, "keys_per_second": 8.113, "keys_per_second_lowest_row": 8.033, "stalls": 0, "rows": 32}  names the subject 0.0%
+  Q: Is an ant a good pet?
+  typed: Yes, a pig a good pet.
+  Q: How big is a bat?
+  typed: A ball is about the sky banana big things that have color.
+  Q: Can a bear swim?
+  typed: Yes, a staron are swim.
+spoken
+exit=0

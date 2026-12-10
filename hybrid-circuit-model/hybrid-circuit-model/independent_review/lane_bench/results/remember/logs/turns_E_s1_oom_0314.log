@@ -1,0 +1,49 @@
+02:14:29 all E seed 1
+the checkpoint was made with other settings: starting again
+starting from the trained network conv_E_s1 (its held-out 1.2566 bits/char)
+E s1: 2,102,278 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 262 planned; lr 0.005
+02:26:05 update    25/262  pass  0.14  train 1.473 bits/char  23.83 s/update     9.9 min
+02:34:10 update    50/262  pass  0.29  train 1.403 bits/char  21.60 s/update    18.0 min
+02:41:21 update    75/262  pass  0.43  train 1.316 bits/char  20.16 s/update    25.2 min
+02:48:26 update   100/262  pass  0.57  train 1.300 bits/char  19.37 s/update    32.3 min
+02:54:41 update   125/262  pass  0.71  train 1.300 bits/char  18.50 s/update    38.5 min
+  held out: 1.2854 bits/char
+02:59:04 update   150/262  pass  0.86  train 1.235 bits/char  17.14 s/update    42.8 min
+03:03:18 update   175/262  pass  1.00  train 1.297 bits/char  16.14 s/update    47.1 min
+03:07:14 update   200/262  pass  1.14  train 1.248 bits/char  15.30 s/update    51.0 min
+03:11:45 update   225/262  pass  1.29  train 1.259 bits/char  14.81 s/update    55.5 min
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 1432, in <module>
+    return run_converse(o.arm, o.seed, dev, o.temp) or 0
+         ^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 1417, in main
+    ap.add_argument("--chunk", type=int, default=0, help="rows at a time inside one update (the same update)")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 592, in train
+    bits, msum = 0.0, m.sum()
+        ^^^^^^^^^^^^^^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\autograd\graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 440.00 MiB is free. Process 20984 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 6.50 GiB allowed; Of the allocated memory 6.00 GiB is allocated by PyTorch, and 505.37 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

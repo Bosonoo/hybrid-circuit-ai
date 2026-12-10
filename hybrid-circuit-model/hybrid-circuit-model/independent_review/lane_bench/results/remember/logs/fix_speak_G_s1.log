@@ -1,0 +1,10 @@
+22:05:01 speak G seed 1
+[speak G s1] {"keys_registered": 7780, "keys_as_chosen_pct": 100.0, "keys_per_second": 8.104, "keys_per_second_lowest_row": 8.033, "stalls": 0, "rows": 32}  names the subject 62.5%
+  Q: Is an ant a good pet?
+  typed: Yes, an astree is a good pet.
+  Q: How big is a bat?
+  typed: A bat is about the size of a trumpet.
+  Q: Can a bear swim?
+  typed: Yes, a beaver can swim.
+spoken
+exit=0

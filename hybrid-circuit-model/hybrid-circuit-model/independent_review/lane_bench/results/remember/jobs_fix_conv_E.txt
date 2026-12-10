@@ -1,0 +1,5 @@
+fix_conv_E_test | remember.py test --arm E --seed 1 --data converse
+fix_conv_E_follow | remember.py followup --arm E --seed 1 --data converse
+fix_conv_E_speak | remember.py speak --arm E --seed 1 --data converse
+fix_conv_E_conv | remember.py converse --arm E --seed 1 --data converse
+END

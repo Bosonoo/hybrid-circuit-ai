@@ -1,0 +1,7 @@
+ty_c_s1 | talk.py typist circuit --seed 1 --updates 3000 --device cpu --threads 2
+ty_c_s2 | talk.py typist circuit --seed 2 --updates 3000 --device cpu --threads 2
+ty_c_s3 | talk.py typist circuit --seed 3 --updates 3000 --device cpu --threads 2
+ty_g_s1 | talk.py typist gru --seed 1 --updates 3000 --device cpu --threads 2
+ty_g_s2 | talk.py typist gru --seed 2 --updates 3000 --device cpu --threads 2
+ty_g_s3 | talk.py typist gru --seed 3 --updates 3000 --device cpu --threads 2
+END

@@ -1,0 +1,42 @@
+﻿language (held-out bits per character; lower is better)
+  seed 1: floor 3.334  circuit 1.549 (8 steps 1.718)  ceiling 1.445  gap closed 95%  (94.4 min)
+    sample: 'Once upon a time there was a nice and realry and like their friendly for a with the one. One day, she loved to play back, and they can use the stick to look for Daddy and said, "No, they went outside the store came! He has a big jar that sh'
+  seed 2: floor 3.334  circuit 1.534 (8 steps 1.694)  ceiling 1.784  gap closed 116%  (78.6 min)
+    sample: 'Once upon a time that help, Ben can his new talk back to the park of they, that?" The little girl cheese and said, "Lily. You are so excited of a big pison, the picture to closere to the car teddy boots old. We can play! You will be mark ca'
+  seed 3: floor 3.334  circuit 1.548 (8 steps 1.710)  ceiling 1.482  gap closed 96%  (78.4 min)
+    sample: 'Once upon a time to eailed me it was our jumper. Let\'s go to the park."\n<|endoftext|>\nOnce upon a time, there was a little girl named Lily. Timmy was happy new that she wanted to make sure he had time. "Hello, Tom\'s mommy and Anna and the c'
+typist (64 keys, unseen 6-symbol words)
+  circuit  seed 1: words 93.16%  symbols 98.83%  6.9 keys/s  8 steps: 93.16  (106.3 min)
+  gru      seed 1: words 100.0%  symbols 100.0%  6.92 keys/s  8 steps: -  (14.4 min)
+  circuit  seed 2: words 93.16%  symbols 98.83%  6.9 keys/s  8 steps: 93.16  (106.5 min)
+  gru      seed 2: words 100.0%  symbols 100.0%  6.92 keys/s  8 steps: -  (14.3 min)
+  circuit  seed 3: words 93.16%  symbols 98.83%  6.9 keys/s  8 steps: 93.16  (106.2 min)
+  gru      seed 3: words 100.0%  symbols 100.0%  6.92 keys/s  8 steps: -  (14.3 min)
+closed loop (32 openings, 30 s each)
+  seed 1: 54.398% of 7936 keys as chosen, 8.267 keys/s (slowest opening 8.167), stalls 0; at 8 steps: 54.398%
+    'One day, a powerful wizard was in the ma' -> 'gicne,eededeedeeedederseteeted,eededee,eederedereligenceseses.eeerouseeedederelingerederelingeerse.eeedentedederedederedederedederedederel,eed,eedederedededered'
+    '\nMama and Papa were having a discussion.' -> 'eeerouseeeeseep,eeded,eeededeetadder,eeerederederedederedederedederelederedereleder,eeer,eeeded,eeeredeedederedederederederedederelyeredereltede."\nTheer,eededet'
+  seed 2: 42.745% of 7877 keys as chosen, 8.205 keys/s (slowest opening 8.133), stalls 0; at 8 steps: 42.745%
+    'One day, a powerful wizard was in the ma' -> 'n.eedederous.eedeneredeeeeereeeer,"ereeeeereeeeereeeeerseeereer.eededieeraereeeeeperedereeeeee,eree,ereerouse.eed!eeddered,eeredere-creame!"eereeeeeeer.eeeeyeee'
+    '\nMama and Papa were having a discussion.' -> 'eeeeyeeeeeeredereseeereseeereseee.eeedeneeereeeereeeeeeeereetandereeeredereeeeepereder,ereder,eiredetha.eene!"eereeeerereeeeeredeerseeeseeereenedeeeeeeeereeeeee'
+  seed 3: 47.755% of 7930 keys as chosen, 8.26 keys/s (slowest opening 8.167), stalls 0; at 8 steps: 47.755%
+    'One day, a powerful wizard was in the ma' -> 'ne."eerevedededieneereeseees,ered.\n"Maybeereflyeeeses,"eeherefedededereebrakeeseeeeeeeeferesebroreeeeefereeseeseefleter,ereeeelfe?"eeeeeeeesees,eededentallyeeer'
+    '\nMama and Papa were having a discussion.' -> 'eeeedededederedededederededeedededed.eeeedededitam,eeredered.eeeededededededededer.eeeedeededa,eereded,eeinge,ereded.eeeedeedededededededery,eeredederededereder'
+closed loop with the top key given to the rarest symbol (skip_top; added after the typists finished, reported apart, not counted for C1 or C2)
+  seed 1: 100.0% of 7820 keys as chosen, 8.146 keys/s (slowest opening 8.0), stalls 0
+    'One day, a powerful wizard was in the ma' -> 'gical line and look at some man who was not down. He liked to be tired, but he was very exploring. He saw a cat and went his toys. \nThe boy was so broke spot ab'
+    '\nMama and Papa were having a discussion.' -> ' He was very proud of the boy. They were very happy and he decided to go to him clesson in the ball and a hut it. They played together before and reach a little'
+  seed 2: 100.0% of 7811 keys as chosen, 8.136 keys/s (slowest opening 8.033), stalls 0
+    'One day, a powerful wizard was in the ma' -> 'n. Jack did not like to play with the fire! I am too make top it," shouted, "What share her mom. You have me that spark was ona. And the story on the teat. Mayb'
+    '\nMama and Papa were having a discussion.' -> ' She felt disappeared that were bucket in the music. They saw a big tree and looked away around them. He was so excited in the park. He took the girl finished a'
+  seed 3: 100.0% of 7820 keys as chosen, 8.146 keys/s (slowest opening 8.0), stalls 0
+    'One day, a powerful wizard was in the ma' -> 'n with first. They blocks and you put there? You all doies?" His mom was very earing the grass. She would tower a big bottle. She looked about the turtly togeth'
+    '\nMama and Papa were having a discussion.' -> ' She said, "Yes, you think you let yous own told this eyes. You want to see our book."\nThe bird saw a alone and went to the small car all day. She thought that '
+marks (seeds 1, 2, 3)
+  L1: [True, True, True] -> PASS
+  L2: [True, True, True] -> PASS
+  L3: [True, True, True] -> PASS
+  T1: [False, False, False] -> FAIL
+  C1: [False, False, False] -> FAIL
+  C2: [True, True, True] -> PASS
+  valid: [True, True, True] -> PASS

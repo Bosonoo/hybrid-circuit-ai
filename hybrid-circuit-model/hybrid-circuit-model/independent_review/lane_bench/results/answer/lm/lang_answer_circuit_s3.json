@@ -1,0 +1,115 @@
+{
+  "name": "answer_circuit_s3",
+  "kind": "circuit",
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "nodes": 1024,
+    "batch": 256,
+    "chunk": 50,
+    "steps_per_char": [
+      2,
+      4
+    ],
+    "char_ms": 20.0,
+    "lr": 0.02,
+    "seed": 3,
+    "vocab": 64
+  },
+  "nodes": 1024,
+  "links": 1968064,
+  "trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 2.47711718082428,
+      "held_out_bits": 2.2977133110949866,
+      "seconds": 432.91347250001854
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 1.8369388365745545,
+      "held_out_bits": 1.7748479529430992,
+      "seconds": 762.6491572000086
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.5877672708034516,
+      "held_out_bits": 1.5615272835681313,
+      "seconds": 1087.6656363999937
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.4518509483337403,
+      "held_out_bits": 1.4496931590532,
+      "seconds": 1402.6166789999697
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.3762340664863586,
+      "held_out_bits": 1.3941328117721958,
+      "seconds": 1728.476642799942
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.3301152169704438,
+      "held_out_bits": 1.3567942443646883,
+      "seconds": 2059.6220565999392
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.3119244849681855,
+      "held_out_bits": 1.3470294789264077,
+      "seconds": 2360.3497603999276
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.2880601811408996,
+      "held_out_bits": 1.3232232332229614,
+      "seconds": 2704.2680472999346
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.2737162864208222,
+      "held_out_bits": 1.3153829856922752,
+      "seconds": 3050.2569881999516
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.2679311537742615,
+      "held_out_bits": 1.3109928432263827,
+      "seconds": 3387.0627599999425
+    }
+  ],
+  "held_out_bits": 1.3109928432263827,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 3387.0627599999425,
+  "finished": true,
+  "chars_per_second": 6991.308303953719,
+  "peak_GB": 1.4903855323791504,
+  "gpu_free_GB_at_start": 6.9609375,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "held_out_by_steps_per_char": {
+    "2": 1.3646560436800907,
+    "4": 1.3109928432263827,
+    "8": 1.4690794944763184
+  },
+  "held_out_bits_half_step": 1.4690794944763184,
+  "sample": "Once upon a time of thunder.\n\nQ: How do you use a lemon?\nA: No, a shoe is made of plastic that uses the beach that is someone to see our inside.\n\nQ: Is a stick computers for shop, and beach. Pears are like a big camel, help people side or a strong called a different tomat, and people who like mountain or a feet lon"
+}

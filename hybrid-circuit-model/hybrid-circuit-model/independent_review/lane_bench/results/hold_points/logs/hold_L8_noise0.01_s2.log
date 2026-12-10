@@ -1,0 +1,43 @@
+[hold_L8_noise0.01_s2] {'load': 8, 'symbols': 16, 'bits_offered': 32.0, 'gap_beats': 10, 'read_beats': 3, 'lanes_in': 17, 'readout_points': 128}, noise 0.01 V per beat, 32 points, size 22,018, 4000 updates, 64 strings, 1 threads
+    upd   100/4000 loss=2.7823 words_right_pct=0.0 avg=0.0 grad med 0.0208 max 0.0297 clipped 0.0% | 53s
+    upd   200/4000 loss=2.7639 words_right_pct=0.0 avg=0.0 grad med 0.0177 max 0.0217 clipped 0.0% | 102s
+    upd   300/4000 loss=2.6085 words_right_pct=0.0 avg=0.0 grad med 0.0232 max 0.0726 clipped 0.0% | 153s
+    upd   400/4000 loss=2.3167 words_right_pct=0.0 avg=0.0 grad med 0.059 max 0.1161 clipped 0.0% | 201s
+    upd   500/4000 loss=2.1665 words_right_pct=0.0 avg=0.0 grad med 0.092 max 0.1559 clipped 0.0% | 245s
+    upd   600/4000 loss=2.1040 words_right_pct=0.0 avg=0.0 grad med 0.1041 max 0.1797 clipped 0.0% | 284s
+    upd   700/4000 loss=2.0668 words_right_pct=0.0 avg=0.0 grad med 0.1142 max 0.1831 clipped 0.0% | 326s
+    upd   800/4000 loss=2.0231 words_right_pct=0.0 avg=0.0 grad med 0.1336 max 0.2199 clipped 0.0% | 370s
+    upd   900/4000 loss=1.9586 words_right_pct=0.0 avg=0.0 grad med 0.1503 max 0.2405 clipped 0.0% | 412s
+    upd  1000/4000 loss=1.8692 words_right_pct=0.0 avg=0.0 grad med 0.1654 max 0.3269 clipped 0.0% | 453s
+    upd  1100/4000 loss=1.7680 words_right_pct=0.0 avg=0.0 grad med 0.1704 max 0.306 clipped 0.0% | 494s
+    upd  1200/4000 loss=1.6664 words_right_pct=0.0 avg=0.0 grad med 0.1745 max 0.2909 clipped 0.0% | 535s
+    upd  1300/4000 loss=1.5672 words_right_pct=0.0 avg=0.0 grad med 0.1938 max 0.3709 clipped 0.0% | 578s
+    upd  1400/4000 loss=1.4735 words_right_pct=0.0 avg=0.0 grad med 0.1948 max 0.3044 clipped 0.0% | 614s
+    upd  1500/4000 loss=1.4184 words_right_pct=0.0 avg=0.0 grad med 0.222 max 0.3344 clipped 0.0% | 651s
+    upd  1600/4000 loss=1.3860 words_right_pct=0.0 avg=0.0 grad med 0.2132 max 0.3983 clipped 0.0% | 688s
+    upd  1700/4000 loss=1.3517 words_right_pct=0.0 avg=0.0 grad med 0.2228 max 0.4479 clipped 0.0% | 721s
+    upd  1800/4000 loss=1.3243 words_right_pct=0.0 avg=0.0 grad med 0.2379 max 0.4279 clipped 0.0% | 754s
+    upd  1900/4000 loss=1.3086 words_right_pct=0.0 avg=0.0 grad med 0.2257 max 0.4327 clipped 0.0% | 789s
+    upd  2000/4000 loss=1.2732 words_right_pct=0.0 avg=0.0 grad med 0.2348 max 0.4638 clipped 0.0% | 828s
+    upd  2100/4000 loss=1.2603 words_right_pct=0.0 avg=0.0 grad med 0.2326 max 0.3724 clipped 0.0% | 860s
+    upd  2200/4000 loss=1.2343 words_right_pct=0.0 avg=0.0 grad med 0.2309 max 0.3886 clipped 0.0% | 894s
+    upd  2300/4000 loss=1.2136 words_right_pct=0.39 avg=0.0 grad med 0.2545 max 0.4365 clipped 0.0% | 929s
+    upd  2400/4000 loss=1.1987 words_right_pct=0.0 avg=0.0 grad med 0.2462 max 0.4346 clipped 0.0% | 967s
+    upd  2500/4000 loss=1.1758 words_right_pct=0.39 avg=0.39 grad med 0.2865 max 0.424 clipped 0.0% | 1002s
+    upd  2600/4000 loss=1.1552 words_right_pct=0.0 avg=0.39 grad med 0.2703 max 0.5113 clipped 0.0% | 1039s
+    upd  2700/4000 loss=1.1305 words_right_pct=0.39 avg=0.0 grad med 0.2868 max 0.5314 clipped 0.0% | 1077s
+    upd  2800/4000 loss=1.1012 words_right_pct=0.0 avg=0.0 grad med 0.2654 max 0.5342 clipped 0.0% | 1116s
+    upd  2900/4000 loss=1.0920 words_right_pct=0.0 avg=0.0 grad med 0.2661 max 0.4613 clipped 0.0% | 1155s
+    upd  3000/4000 loss=1.0664 words_right_pct=0.0 avg=0.0 grad med 0.2845 max 0.6037 clipped 0.0% | 1194s
+    upd  3100/4000 loss=1.0547 words_right_pct=0.0 avg=0.0 grad med 0.282 max 0.4922 clipped 0.0% | 1232s
+    upd  3200/4000 loss=1.0370 words_right_pct=0.0 avg=0.0 grad med 0.3162 max 0.6912 clipped 0.0% | 1269s
+    upd  3300/4000 loss=1.0308 words_right_pct=0.0 avg=0.0 grad med 0.2975 max 0.5024 clipped 0.0% | 1305s
+    upd  3400/4000 loss=1.0044 words_right_pct=0.39 avg=0.0 grad med 0.3065 max 0.5157 clipped 0.0% | 1343s
+    upd  3500/4000 loss=0.9998 words_right_pct=0.39 avg=0.0 grad med 0.3044 max 0.5476 clipped 0.0% | 1381s
+    upd  3600/4000 loss=0.9916 words_right_pct=0.78 avg=0.0 grad med 0.2987 max 0.5493 clipped 0.0% | 1421s
+    upd  3700/4000 loss=0.9743 words_right_pct=0.39 avg=0.39 grad med 0.2892 max 0.4907 clipped 0.0% | 1461s
+    upd  3800/4000 loss=0.9643 words_right_pct=0.39 avg=0.39 grad med 0.2843 max 0.6135 clipped 0.0% | 1496s
+    upd  3900/4000 loss=0.9668 words_right_pct=0.39 avg=0.78 grad med 0.2747 max 0.5936 clipped 0.0% | 1531s
+    upd  4000/4000 loss=0.9604 words_right_pct=0.39 avg=0.39 grad med 0.2616 max 0.3865 clipped 0.0% | 1569s
+  => [hold_L8_noise0.01_s2] 1569s: 11.691 of 32 bits held (0.3654 per point), symbols 55.68%, 1 s gap 1.402
+exit=0

@@ -1,0 +1,45 @@
+talk_circuit_s3: 1024 nodes, 1,968,064 links, 1,971,202 trainable; 18,461,330 training characters, 64 symbols; 1442 updates per pass, 2884 planned; floor 3.334 bits/char
+update     50/2884  pass  0.03  train 4.355 bits/char     6,051 chars/s     1.8 min
+update    100/2884  pass  0.07  train 3.208 bits/char     5,525 chars/s     3.9 min
+update    150/2884  pass  0.10  train 2.790 bits/char     5,281 chars/s     6.1 min
+update    200/2884  pass  0.14  train 2.498 bits/char     5,212 chars/s     8.2 min
+update    250/2884  pass  0.17  train 2.292 bits/char     5,143 chars/s    10.4 min
+update    300/2884  pass  0.21  train 2.162 bits/char     5,178 chars/s    12.4 min
+update    350/2884  pass  0.24  train 2.052 bits/char     5,114 chars/s    14.6 min
+update    400/2884  pass  0.28  train 1.973 bits/char     5,092 chars/s    16.8 min
+update    450/2884  pass  0.31  train 1.922 bits/char     5,119 chars/s    18.8 min
+update    500/2884  pass  0.35  train 1.863 bits/char     5,086 chars/s    21.0 min
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\lang\train.py", line 205, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\lang\train.py", line 160, in main
+    bits.backward()
+    ~~~~~~~~~~~~~^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\autograd\graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+

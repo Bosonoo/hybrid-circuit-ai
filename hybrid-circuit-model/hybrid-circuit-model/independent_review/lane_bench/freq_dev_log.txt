@@ -1,0 +1,131 @@
+DEVELOPMENT LOG: GETTING THE CIRCUIT TO TYPE THROUGH THE FREQUENCY KEYBOARD
+Started Thursday 10 December 2026, 3:45 am, by Claude (an AI assistant made by Anthropic) at the owner's request:
+"See if you can get it working ... see if you can get the frequencies method to work." Script: freq_dev.py.
+
+THE RULES FOR THIS LOG
+- The quick probe (pass_marks_freq_keyboard.txt, freq_keyboard.py, results/freq_keyboard/) stands as recorded.
+  freq_keyboard.py is not changed; freq_dev.py imports it.
+- This is a development phase. Changes are chosen freely, on seed 1 (and seed 2 where noted) only, because the
+  probe already used seeds 1 and 2. Every round is written here, with the clock time and a short prediction,
+  before it starts, and its result after.
+- Whatever is chosen is then run unchanged on seeds 3, 4 and 5, which no development run uses, with marks written
+  into this file before those runs start. Only those runs count as the result.
+- The keyboard keeps its rules (quiet below 0.25 V; 25 to 100 Hz, log scale; a key after 3 beats and 4 cycles in
+  one band; one press per stay). What may change: the task, what comes back to the network, the number of keys,
+  the network's size and the practice.
+
+WHAT THE PROBE SHOWED (9 December, seeds 1 and 2, 128 inner points, 1,500 updates)
+The standard network typed every unseen word with the echo. The circuit typed none, stayed quiet while listening,
+and with the echo learned when to press and release (too few keys on 0 to 6% of trials, against 58 to 76% without
+it) but mostly chose the wrong key for the second and third symbols: one-symbol words 74% right, practised
+three-symbol words 17%. Its practice error was still falling. My reading: the output itself is not the main
+problem; holding the word and stepping through it at the keyboard's irregular pace is.
+
+ROUND 1 (written 3:45 am, before freq_dev.py exists)
+Seed 1, 128 inner points, 64 words per update, 4 keys, words of 1 to 3, 1,500 updates unless stated. Circuit and
+standard network side by side.
+ d   dictation: after 3 quiet beats, the next symbol to type is lit on its lane until the keyboard registers a key,
+     then 3 dark beats, then the next symbol. Nothing to remember: this tests the frequency output on its own.
+     Twice: with nothing coming back, and with an echo on lanes of its own.
+ c   copy from memory, the probe's task, at 4,000 updates (does more practice close it?).
+ ct  copy from memory, with the echo on lanes of its own and a window of what has been typed so far (position by
+     position, 3 x 4 lanes). The word still has to be remembered; progress no longer does.
+ s   type what you see: the whole word stays lit on position lanes (3 x 4) for the whole trial, with the typed
+     window. Nothing to remember; the network has to compare the word with what is typed. With and without the
+     echo.
+Predictions:
+ 1. Dictation: the circuit reaches at least 90% of unseen 3-symbol words in both forms: 70%.
+ 2. Copy at 4,000 updates: the circuit reaches 90%: 15%; it beats its probe score (0%) by at least 20 points: 50%.
+ 3. Copy with the typed window beats copy without it (same 1,500 updates) by at least 10 points: 50%.
+ 4. Type what you see: the circuit reaches 90% in at least one form: 45%.
+ 5. The standard network reaches 90% on every task here: 75%.
+
+ROUND 1 RESULT (finished 4:07 am; table: python -I -B freq_dev.py digest results/freq_dev/round1)
+Unseen 3-symbol words right, circuit / standard network:
+ dictation, nothing back             100 / 100   (circuit at 100% from update 300; 100% at 8 steps per beat)
+ dictation, echo on its own lanes    100 / 100
+ copy from memory, probe's task, 4,000 updates   87.1 / -   (practised words 96.7%; still rising: 84 -> 87 over
+                                                 the last 300 updates; 1,500 updates had given 0%)
+ copy, own echo + typed window       6.6 / 100   (2-symbol words 70.7%; loss 0.11 against the probe's 0.21)
+ see, typed window, no echo          100 / 100   (but 2-symbol words 0%: it does not stop after the second key)
+ see, typed window + own echo        100 / 100   (all lengths 100%)
+No network pressed a key before the cue on any trial. Right words were typed at 7.1 to 7.4 keys a second.
+Predictions: 1 right, 2 right on both parts (87%, not 90%; +87 points), 3 wrong (+6.6 points, not 10), 4 right,
+5 right.
+Reading: the frequency output itself is not the obstacle. Given the symbol to type, the circuit drives the one line
+into the right band, holds it, releases it and stays quiet, at about 7 keys a second. Copy from memory is the slow
+part, and it is a matter of practice: the probe's own task reaches 87% with 4,000 updates.
+
+ROUND 2 (written 4:12 am, before it starts)
+Seed 1. Two questions: how many keys one line can carry, and what copy from memory needs to pass.
+ dictation with 8, 16 and 26 keys (128 inner points, 1,500 updates). The bands get narrower: 26 keys leaves
+ 0.029 V per key. Circuit and standard network.
+ see, typed window + own echo, 26 keys (128 inner points, 1,500 updates). Circuit and standard network.
+ copy, probe's task, 4 keys, at the bench's full size (256 inner points, 128 words) and 4,000 updates. Circuit.
+ copy, own echo + typed window, 4 keys, 128 inner points, 4,000 updates. Circuit.
+Predictions (circuit, unseen 3-symbol words):
+ 1. dictation: 8 keys at least 90%: 85%. 16 keys at least 90%: 65%. 26 keys at least 90%: 45%.
+ 2. see with 26 keys at least 90%: 40%.
+ 3. copy at full size, 4,000 updates, at least 90%: 60%.
+ 4. copy with own echo + typed window, 4,000 updates, at least 90%: 50%.
+
+ROUND 2 RESULT (finished about 5:05 am; table: python -I -B freq_dev.py digest results/freq_dev/round2)
+Unseen 3-symbol words right, circuit / standard network:
+ dictation, 8 keys                    100 / 100
+ dictation, 16 keys                   100 / 100
+ dictation, 26 keys                   100 / 100   (88% by update 500; 100% at 8 steps per beat)
+ see, own echo + typed window, 26 keys   18.2 / 99.8   (practised 20.9%; still rising steeply: 4 -> 12 -> 23 -> 19
+                                                       over the last 400 updates; gradients clipped on 97 to 100%
+                                                       of updates between 400 and 1,000)
+ copy, probe's task, 256 inner, 128 words, 4,000 updates   67.0 / -   (practised 100%; still rising; worse than
+                                                       128 inner points in round 1, 87.1%)
+ copy, own echo + typed window, 4,000 updates   100 / -   (0% until update 1,100, 86% by 2,700, 100% from 3,500;
+                                                       93.6% at 8 steps per beat; round 1's 6.6% at 1,500 updates
+                                                       was simply too early)
+No early keys anywhere. Right words at 7.0 to 7.5 keys a second.
+Predictions: 1 right on all three (8, 16 and 26 keys all pass), 2 right (leaned no; 18%), 3 wrong (67%), 4 right
+(leaned even; 100%).
+Reading: one line carries 26 keys; band width is not the limit. Copy from memory passes with the typed window and its
+own echo once it has enough practice. A bigger network learns more slowly in the same number of updates. Type what
+you see with 26 keys is the weak spot so far: 183 input lanes, a word that has to be compared with the typed window
+position by position, and an error measured in band widths that are 6.5 times narrower than at 4 keys (so the early
+error, and the clipping, are large).
+
+ROUND 3 (written 5:15 am, before it starts)
+Seed 1 unless stated; 128 inner points, 64 words per update. Questions: does copy from memory hold up as the key count
+grows; does practice (or a gentler rate) fix see with 26 keys; does the copy recipe repeat on another seed.
+ copy, own echo + typed window, 8 keys, 4,000 updates. Circuit and standard network.
+ copy, own echo + typed window, 26 keys, 4,000 updates. Circuit and standard network.
+ see, own echo + typed window, 26 keys, 4,000 updates. Circuit.
+ see, own echo + typed window, 26 keys, 4,000 updates, every learning rate halved. Circuit.
+ see, own echo + typed window, 8 keys, 1,500 updates. Circuit.
+ copy, own echo + typed window, 4 keys, 4,000 updates, seed 2. Circuit.
+Predictions (circuit, unseen 3-symbol words):
+ 1. copy with 8 keys at least 90%: 50%.
+ 2. copy with 26 keys at least 90%: 20%.
+ 3. see with 26 keys at 4,000 updates at least 90%: 55%.
+ 4. see with 26 keys, halved rate, at least 90%: 50%; and it beats the full-rate run by 5 points or more: 40%.
+ 5. see with 8 keys at 1,500 updates at least 90%: 70%.
+ 6. copy with 4 keys on seed 2 at least 90%: 65%.
+ 7. the standard network reaches 90% on copy with 8 and with 26 keys: 80%.
+
+ROUND 3 RESULT (finished about 6:25 am; table: python -I -B freq_dev.py digest results/freq_dev/round3)
+Unseen 3-symbol words right, circuit / standard network (all with own echo + typed window):
+ copy, 4 keys, seed 2, 4,000 updates      84.0 / -     (still rising: 38 -> 64 -> 89 over the last 1,000 updates;
+                                                        68.8% at 8 steps per beat; seed 1 had 100%)
+ copy, 8 keys, 4,000 updates              90.0 / 100   (still rising: 50 -> 84 -> 89; 77.7% at 8 steps per beat)
+ copy, 26 keys, 4,000 updates              0.6 / 100   (symbols 11.9%; error still falling, 12.1 -> 4.0 in
+                                                        band widths, but far from typing)
+ see, 8 keys, 1,500 updates               82.2 / -
+ see, 26 keys, 4,000 updates              81.5 / -     (18.2% at 1,500 in round 2; still rising: 46 -> 73 -> 82)
+ see, 26 keys, 4,000 updates, half rates  34.6 / -     (the gentler rate is slower, not steadier)
+No early keys anywhere.
+Predictions: 1 right (leaned even; 90.04%), 2 right, 3 wrong (81.5%), 4 right on both parts, 5 wrong (82.2%),
+6 wrong (84.0%), 7 right.
+Reading: every circuit run that is learning is still rising when it stops; the standard network finishes all of them
+well inside the budget. The circuit's limit here is how fast it learns, not where it ends up, except copy from
+memory with 26 keys, which is a much larger job (3 symbols of 26 held, with an error measured in bands 6.5 times
+narrower). Timing robustness is the weak side of copy: 8 steps per beat costs 12 to 15 points where it passes.
+Next for the keyboard (not started): longer practice (8,000 updates) for copy and see at 8 and 26 keys before
+fixing the recipe for seeds 3, 4 and 5. Paused at 6:31 am while the memory-density runs use the machine
+(pass_marks_memory_density.txt), at the owner's choice of what to work on next.

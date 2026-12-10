@@ -1,0 +1,18 @@
+22:53:20 test A seed 1
+[A s1] new pairing: {"n": 265, "own_cheaper_pct": 51.32, "bits_per_char_own": 1.5521, "bits_per_char_other": 1.553, "subject_saving_bits": 0.034, "n_subject": 261, "own_cheaper_than_other_pattern_pct": 72.45, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.38, "names_the_other_subject_when_asked_about_it_pct": 0.38, "real_words_pct": 93.95, "answer_chars_median": 64.0}
+[A s1] new subject: {"n": 228, "own_cheaper_pct": 54.39, "bits_per_char_own": 1.8038, "bits_per_char_other": 1.807, "subject_saving_bits": 0.038, "n_subject": 220, "own_cheaper_than_other_pattern_pct": 74.12, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0, "names_the_other_subject_when_asked_about_it_pct": 0.44, "real_words_pct": 94.27, "answer_chars_median": 71.0}
+[A s1] new pairing, 1 s of silence: {"own_cheaper_pct": 56.23, "bits_per_char_own": 1.5524, "bits_per_char_other": 1.5533, "subject_saving_bits": 0.051, "n_subject": 261, "names_subject_pct": 0.0, "names_subject_when_asked_about_another_pct": 0.0}
+[A s1] new pairing, 2 s of silence: {"own_cheaper_pct": 55.09, "bits_per_char_own": 1.5564, "bits_per_char_other": 1.5572, "subject_saving_bits": -0.019, "n_subject": 261, "names_subject_pct": 0.38, "names_subject_when_asked_about_another_pct": 0.0}
+[A s1] new pairing, 5 s of silence: {"own_cheaper_pct": 54.72, "bits_per_char_own": 1.6007, "bits_per_char_other": 1.5908, "subject_saving_bits": 0.096, "n_subject": 261, "names_subject_pct": 0.38, "names_subject_when_asked_about_another_pct": 0.0}
+  Q: Is an ant a good pet?
+  A: A canyon is a small and make the big sure the creature.
+  Q: How big is a bat?
+  A: A marfore is made of water and stored to help us be a flat read.
+  Q: Can a bear swim?
+  A: A walrus is a big, sun on a stickens, and other the grass, and clock or other person who lots of a fray and small and make a scooter and flower and it live in a lot of a small building sound.
+  Q: How many legs does a beaver have?
+  A: A shoe porcupine is a great pet for flower in the comes from the sounds.
+  Q: What sound does a bee make?
+  A: A shrimp is white.
+tested
+exit=0

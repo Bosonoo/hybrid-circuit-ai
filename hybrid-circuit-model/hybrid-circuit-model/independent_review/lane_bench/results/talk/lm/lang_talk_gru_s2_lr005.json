@@ -1,0 +1,43 @@
+{
+  "name": "talk_gru_s2_lr005",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.442115112895457,
+    "letter_pairs": 3.333954770732224
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 1442,
+      "train_bits": 1.756602925658226,
+      "held_out_bits": 1.9497790080244823,
+      "seconds": 310.3897916999995
+    },
+    {
+      "passes": 2.0,
+      "updates": 2884,
+      "train_bits": 1.678460875749588,
+      "held_out_bits": 1.869543598544213,
+      "seconds": 612.0549979999778
+    }
+  ],
+  "held_out_bits": 1.869543598544213,
+  "updates": 2884,
+  "planned_updates": 2884,
+  "seconds": 612.0558616000053,
+  "finished": true,
+  "config": {
+    "text": "TinyStories-valid.txt",
+    "text_chars": 19432979,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.005,
+    "seed": 2,
+    "vocab": 64
+  },
+  "sample": "Once upon a time that he don't kispen more and grater. Why do to leck bay stung. What worked him and the end, the rubres on the man ball with a big the so lake a new the hug needed of hug. He even to the like at outs. It was to help mat, so could ags the mily. She was and their in the tood and share. The bust the a"
+}

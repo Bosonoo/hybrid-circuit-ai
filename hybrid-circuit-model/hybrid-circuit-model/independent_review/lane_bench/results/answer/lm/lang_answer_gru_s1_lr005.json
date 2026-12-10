@@ -1,0 +1,99 @@
+{
+  "name": "answer_gru_s1_lr005",
+  "kind": "ceiling",
+  "hidden": 768,
+  "trainable": 1970752,
+  "matches_circuit_nodes": 1024,
+  "circuit_trainable": 1971202,
+  "floor": {
+    "letters": 4.500935172366442,
+    "letter_pairs": 3.235659632340107
+  },
+  "history": [
+    {
+      "passes": 1.0,
+      "updates": 185,
+      "train_bits": 3.151801061630249,
+      "held_out_bits": 2.4614493658668115,
+      "seconds": 24.194179799989797
+    },
+    {
+      "passes": 2.0,
+      "updates": 370,
+      "train_bits": 2.2203267794847488,
+      "held_out_bits": 1.9620026381392228,
+      "seconds": 47.545645799982594
+    },
+    {
+      "passes": 3.0,
+      "updates": 555,
+      "train_bits": 1.8271524614095689,
+      "held_out_bits": 1.7135123579125655,
+      "seconds": 70.5942275999987
+    },
+    {
+      "passes": 4.0,
+      "updates": 740,
+      "train_bits": 1.6355025428533554,
+      "held_out_bits": 1.5893636126267283,
+      "seconds": 93.5745700999978
+    },
+    {
+      "passes": 5.0,
+      "updates": 925,
+      "train_bits": 1.5298579621315003,
+      "held_out_bits": 1.5154443665554649,
+      "seconds": 116.48112809998565
+    },
+    {
+      "passes": 6.0,
+      "updates": 1110,
+      "train_bits": 1.4638369035720826,
+      "held_out_bits": 1.4704252010897587,
+      "seconds": 139.794170499983
+    },
+    {
+      "passes": 7.0,
+      "updates": 1295,
+      "train_bits": 1.4192913913726806,
+      "held_out_bits": 1.4372853887708563,
+      "seconds": 162.97487179999007
+    },
+    {
+      "passes": 8.0,
+      "updates": 1480,
+      "train_bits": 1.3875930762290956,
+      "held_out_bits": 1.4155407516579879,
+      "seconds": 185.51104069998837
+    },
+    {
+      "passes": 9.0,
+      "updates": 1665,
+      "train_bits": 1.3658440482616425,
+      "held_out_bits": 1.4014989639583386,
+      "seconds": 208.51853989998926
+    },
+    {
+      "passes": 10.0,
+      "updates": 1850,
+      "train_bits": 1.3514808481931686,
+      "held_out_bits": 1.3925250454952842,
+      "seconds": 231.43640929998946
+    }
+  ],
+  "held_out_bits": 1.3925250454952842,
+  "updates": 1850,
+  "planned_updates": 1850,
+  "seconds": 231.43817589999526,
+  "finished": true,
+  "config": {
+    "text": "qa.txt",
+    "text_chars": 2493850,
+    "batch": 256,
+    "chunk": 50,
+    "lr": 0.005,
+    "seed": 1,
+    "vocab": 64
+  },
+  "sample": "Once upon a time that have a robe can helphy and different warm.\n\nQ: What sound does a dolphin good for?\nA: A worries are people at and birds, long. They are salad, but they're rocket in round about the live in lots of special like a special tools and make their like a big grow up to a sheep, and tasty to drink for"
+}

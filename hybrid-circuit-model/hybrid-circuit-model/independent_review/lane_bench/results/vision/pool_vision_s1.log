@@ -1,0 +1,7 @@
+08:12:03 started vision_frames_s1
+08:12:03 started vision_events_s1
+08:12:03 started vision_look_s1
+08:12:15 finished vision_events_s1 exit=1
+08:12:15 finished vision_look_s1 exit=1
+08:56:22 finished vision_frames_s1 exit=0
+08:56:22 pool done

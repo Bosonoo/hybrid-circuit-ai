@@ -1,0 +1,4 @@
+vision_frames_dagger_s1 | vision.py all --mode frames --seed 1 --dagger --gpu-mem-gb 1.2
+vision_events_dagger_s1 | vision.py all --mode events --seed 1 --dagger --gpu-mem-gb 1.6
+vision_look_dagger_s1 | vision.py all --mode look --seed 1 --dagger --gpu-mem-gb 2
+END

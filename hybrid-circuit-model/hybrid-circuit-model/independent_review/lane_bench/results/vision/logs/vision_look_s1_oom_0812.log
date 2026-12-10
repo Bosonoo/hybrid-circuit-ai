@@ -1,0 +1,32 @@
+08:12:07 all look seed 1
+vision look s1: 3,985,541 trainable; 3000 updates of 32 streams x 512 ticks
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\vision.py", line 524, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\vision.py", line 516, in main
+    train(o.mode, o.seed, dev, o.updates)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\vision.py", line 293, in train
+    lm, lv, lp, hn = net(X, h)
+                     ~~~^^^^^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\vision.py", line 226, in forward
+    o, h = self.gru(x, h)
+           ~~~~~~~~^^^^^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\nn\modules\rnn.py", line 1440, in forward
+    result = _VF.gru(
+        input,
+    ...<7 lines>...
+        self.batch_first,
+    )
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 672.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 5.01 GiB is free. Process 20984 has 17179869184.00 GiB memory in use. Process 29804 has 17179869184.00 GiB memory in use. Process 36996 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Process 15588 has 17179869184.00 GiB memory in use. 1024.00 MiB allowed; Of the allocated memory 423.61 MiB is allocated by PyTorch, and 6.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -1,0 +1,80 @@
+PASS MARKS AND PREDICTIONS: seeing the screen as a stream (vision.py), 11 December, written 8:09 am, before any code
+
+THE IDEA (proposal_event_vision.md, from the owner's notes "Neuromorphic Vision Engineering")
+Three ways for a network to see a screen, compared on the same made-up screen, network and practice:
+  (a) frames: every pixel's brightness, every 20 ms tick (the owner's "every pixel into one state")
+  (b) events: only changes, as an event camera sends them: each pixel takes the logarithm of its brightness and
+      sends a "brighter" or "darker" pulse each time it has moved one step (0.15) from its last pulse level
+      (the level moves by one step, so slow fades still fire); a still screen sends nothing
+  (c) look + events: one full frame at power-on, then changes only (the notes' mix)
+
+THE SCREEN AND THE JOB (one endless stream per row, 20 ms ticks, like stream.py)
+- 32 x 32 grey screen with 2-4 still "windows" (rectangles of other greys), a 3 x 3 white cursor, and sometimes a
+  4 x 4 black target.
+- What happens, at random: nothing for 1-4 s; the person moves the cursor somewhere (0.3-1 s, smooth); a window
+  appears, vanishes or changes shade (a distraction); a target appears.
+- When a target appears, the teacher waits 200-300 ms, then moves the cursor onto it (speed proportional to the
+  distance left, at most 2.5 pixels a tick), holds it there, and the target goes 0.5-1 s after it is reached.
+- The network's outputs every tick: move or stay (a yes/no), how far to move (x, y), and where it thinks the
+  cursor is (x, y). In practice the cursor follows the teacher plus a little random push (so the network also
+  learns to correct from places the teacher would not have gone); in the tests the network's own output moves the
+  cursor whenever it says "move" (closed loop).
+- Power-on: a stream starts from blank with a chance of 5% per practice window, and every test starts from blank.
+  In 30% of power-ons a target is already on the screen.
+
+NETWORK: a GRU (as the stream method's first runs) with 384 inner numbers for all three; the first layer's size
+follows the input (1,024 / 2,048 / 3,072 numbers a tick), so (b) and (c) have more weights in front. The circuit
+follows if a way of seeing passes. 3,000 updates of 32 streams x 512 ticks each. Seed 1 first.
+
+MARKS (all closed loop, from blank, 200 test streams of 30 s)
+- V1 where is the cursor: mean error 1.0 pixel or less (a) while the person moves it, and (b) 2-5 s after it
+  stopped. Beside it: at power-on, before the cursor has moved (a still cursor sends no events), and the
+  "centre of the latest changes" floor.
+- V2 reaching: the cursor is put on the target (its centre within 1.5 pixels of the target's) within 2 s of the
+  target appearing, for 90% of targets. Beside it: median time and how direct the path is (straight distance /
+  path length).
+- V2s the target was already there at power-on: on it within 2 s for 90% (the still-screen blind spot).
+- V3 quiet: in 90% of the stretches with no target (nothing happening, the person moving the cursor, a window
+  changing), it never says "move".
+
+PREDICTIONS (chance of passing)
+                       V1 moving   V1 after stop   V2    V2s   V3
+  (a) frames             85%          85%         75%   75%   80%
+  (b) events             85%          65%         70%    5%   75%
+  (c) look + events      85%          65%         70%   55%   75%
+- (b) cannot see a target that was there before it powered on; (c) can, if it remembers one look for 2 s.
+- Which passes most marks: (a) 55%, (c) 30%, (b) 15%.
+
+NOTE 8:13 am: vision.py check passed (a still screen sends no events; a slow fade sends its pulses; the bench with the
+teacher in the loop hits 100% of targets, 100% at power-on, quiet 100%, position error 0). The three runs started
+at 8:12 am beside circuit E's practice; events and look stopped at once on their 1 GB card-memory caps (no update
+made). Measured: look needs 1.5 GB. Restarted with caps of 1.6 GB (events) and 2 GB (look); nothing else changed.
+
+RESULT first run, seed 1 (9:07 am; results/vision/test/*_s1.json; 200 test streams of 30 s, closed loop from blank)
+                         V1 moving  V1 after stop  V1 power-on  V2 hit in 2 s  V2s at power-on  V3 quiet
+  mark                    <= 1.0       <= 1.0         -            >= 90%         >= 90%          >= 90%
+  floor (latest changes)  1.2-1.7      3.4-4.8        -
+  (a) frames               4.70 x       3.82 x        9.6          19.2% x         0% x           62.1% x
+  (b) events               1.15 x       0.53 ok      10.3          42.0% x         0% x           99.9% ok
+  (c) look + events        1.28 x       0.53 ok       9.4          26.5% x         0% x           98.5% ok
+  (median time to a hit 460-480 ms; paths straight, 0.98-1.00)
+- Predictions were too kind to frames: a plain layer on all 1,024 pixels does not find a 3 x 3 cursor among the
+  windows (its position is 4.7 px off; events, which show only what moved, 0.8). Events remember where the cursor
+  stopped (0.53 px, against 4.3 for the latest-changes floor).
+- Why reaching fails (probes_10_11_dec/vision_why.py, 100 streams): for events and look, on EVERY missed target
+  the network never said "move"; when it did move, 78-81% of first moves pointed at the target and it arrived.
+  Cause: in practice the teacher moved the cursor, so the cursor was already moving whenever the answer was
+  "move"; the networks learned to say "move" when they see the cursor moving (imitation learning's copycat
+  problem). In the test nothing moves until the network says so. Frames also often moved the wrong way (it does
+  not know where the cursor is).
+
+DECLARED REVISION (9:07 am, the experiment's one revision): practice with the network at the controls (DAgger).
+- In each practice window, each stream is driven by the network itself with chance p (0 at the start, rising
+  evenly to 0.8 at update 1,000, then 0.8); otherwise by the teacher as before. The answers are always the
+  teacher's commands for the state actually reached, so the network learns to start, correct and stop from its
+  own positions. While the network drives, the test's rules apply (a hit at 1.5 px; a missed target goes after
+  3 s). Everything else unchanged: the same three ways of seeing, networks, 3,000 updates, seed 1, tests, marks.
+- Predictions (chance of passing):  V1 moving  V1 after stop  V2   V2s   V3
+    (a) frames                        10%         15%        10%   10%   60%
+    (b) events                        45%         85%        60%    2%   85%
+    (c) look + events                 40%         85%        55%   30%   85%

@@ -22,3 +22,8 @@ folder as their first argument (`python -I <script> <path to lane_bench>`), on t
 | stream_diag3.py | which held-out rows make the score huge | pass_marks_stream.txt, 5:30 am |
 | stream_diag4.py | when a row breaks, answer by answer | pass_marks_stream.txt, 5:30 am |
 | warm_check.py | the warm start, tick by tick, equals training's window from the same state | pass_marks_stream.txt |
+| e_speed.py | circuit E's update time for 32, 64 and 128 rows: the same time, so the card waits on launches | pass_marks_turns.txt, 7:49 am |
+| graph_check.py | `--graph` (replayed updates) and the circuits' 256-note training ring give the same numbers; timings. Its second argument is a folder holding remember.py as it was before that change (remember_before_graph.py) | pass_marks_turns.txt, 7:49 am |
+| seg_check.py | `--seg 8` (keep every 8th state, work the rest out again) gives the same loss and gradients, replayed or not; memory and time | pass_marks_turns.txt, 8:08 am |
+| piece_check.py | the replay by 64-character pieces gives the loss and gradients of learning through the whole run; time, card and process memory | pass_marks_turns.txt, 8:38 am |
+| vision_why.py | per target: does the vision network say move at all, first move towards it, how close, stop short, cursor estimate | pass_marks_vision.txt, 9:07 am |

@@ -1,0 +1,35 @@
+08:13:21 all events seed 1
+vision events s1: 2,805,893 trainable; 3000 updates of 32 streams x 512 ticks
+08:15:47 update   100/3000  move 0.2062 (93.98% right)  velocity 0.1520  position 7.16 px  1.44 s/update
+08:18:33 update   200/3000  move 0.1032 (95.47% right)  velocity 0.1023  position 1.86 px  1.55 s/update
+08:21:33 update   300/3000  move 0.0948 (95.76% right)  velocity 0.0488  position 1.69 px  1.63 s/update
+08:25:29 update   400/3000  move 0.0737 (97.17% right)  velocity 0.0297  position 1.44 px  1.82 s/update
+08:28:01 update   500/3000  move 0.0492 (98.24% right)  velocity 0.0223  position 1.27 px  1.76 s/update
+08:29:15 update   600/3000  move 0.0385 (98.53% right)  velocity 0.0167  position 1.16 px  1.59 s/update
+08:30:36 update   700/3000  move 0.0362 (98.57% right)  velocity 0.0147  position 1.03 px  1.48 s/update
+08:32:00 update   800/3000  move 0.0347 (98.61% right)  velocity 0.0131  position 0.95 px  1.40 s/update
+08:33:24 update   900/3000  move 0.0346 (98.61% right)  velocity 0.0123  position 0.92 px  1.33 s/update
+08:35:56 update  1000/3000  move 0.0333 (98.65% right)  velocity 0.0109  position 0.90 px  1.35 s/update
+08:38:06 update  1100/3000  move 0.0332 (98.65% right)  velocity 0.0102  position 0.84 px  1.35 s/update
+08:39:26 update  1200/3000  move 0.0327 (98.66% right)  velocity 0.0091  position 0.83 px  1.30 s/update
+08:40:29 update  1300/3000  move 0.0321 (98.68% right)  velocity 0.0082  position 0.79 px  1.25 s/update
+08:41:41 update  1400/3000  move 0.0317 (98.69% right)  velocity 0.0081  position 0.79 px  1.21 s/update
+08:42:50 update  1500/3000  move 0.0312 (98.72% right)  velocity 0.0076  position 0.78 px  1.18 s/update
+08:44:01 update  1600/3000  move 0.0313 (98.70% right)  velocity 0.0068  position 0.78 px  1.15 s/update
+08:45:15 update  1700/3000  move 0.0310 (98.71% right)  velocity 0.0067  position 0.77 px  1.12 s/update
+08:46:23 update  1800/3000  move 0.0311 (98.71% right)  velocity 0.0058  position 0.76 px  1.10 s/update
+08:47:31 update  1900/3000  move 0.0303 (98.75% right)  velocity 0.0059  position 0.67 px  1.08 s/update
+08:48:47 update  2000/3000  move 0.0305 (98.73% right)  velocity 0.0058  position 0.69 px  1.06 s/update
+08:49:57 update  2100/3000  move 0.0296 (98.76% right)  velocity 0.0056  position 0.66 px  1.04 s/update
+08:51:05 update  2200/3000  move 0.0292 (98.79% right)  velocity 0.0054  position 0.67 px  1.03 s/update
+08:52:20 update  2300/3000  move 0.0291 (98.79% right)  velocity 0.0048  position 0.66 px  1.02 s/update
+08:53:31 update  2400/3000  move 0.0285 (98.82% right)  velocity 0.0044  position 0.61 px  1.00 s/update
+08:54:40 update  2500/3000  move 0.0291 (98.79% right)  velocity 0.0043  position 0.59 px  0.99 s/update
+08:55:52 update  2600/3000  move 0.0293 (98.78% right)  velocity 0.0045  position 0.62 px  0.98 s/update
+08:57:05 update  2700/3000  move 0.0285 (98.81% right)  velocity 0.0046  position 0.63 px  0.97 s/update
+08:58:05 update  2800/3000  move 0.0293 (98.77% right)  velocity 0.0045  position 0.60 px  0.96 s/update
+08:59:05 update  2900/3000  move 0.0287 (98.80% right)  velocity 0.0046  position 0.63 px  0.95 s/update
+09:00:26 update  3000/3000  move 0.0291 (98.79% right)  velocity 0.0041  position 0.62 px  0.94 s/update
+trained
+[vision events s1] {"V1_err_moving_px": 1.145, "V1_err_after_stop_px": 0.525, "V1_err_power_on_px": 10.25, "floor_moving_px": 1.559, "floor_after_stop_px": 4.336, "floor_power_on_px": 0.0, "V2_hit_within_2s_pct": 42.03, "V2_targets": 659, "V2_median_ms": 480.0, "V2_directness": 0.981, "V2s_hit_within_2s_pct": 0.0, "V2s_targets": 53, "V3_quiet_pct": 99.88, "V3_stretches": 814, "mode": "events", "seed": 1, "test_streams": 200, "test_seconds": 30.0, "run_seconds": 22.202842300001066}
+exit=0

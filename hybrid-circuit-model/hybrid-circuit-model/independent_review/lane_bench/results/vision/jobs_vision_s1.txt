@@ -1,0 +1,4 @@
+vision_frames_s1 | vision.py all --mode frames --seed 1 --gpu-mem-gb 1
+vision_events_s1 | vision.py all --mode events --seed 1 --gpu-mem-gb 1
+vision_look_s1 | vision.py all --mode look --seed 1 --gpu-mem-gb 1
+END

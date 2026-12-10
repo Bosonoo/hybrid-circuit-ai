@@ -1,0 +1,3 @@
+turns_g_E_s1 | remember.py all --arm E --seed 1 --data turns --tag g --graph --gpu-mem-gb 2.5
+turns12_g_E_s1 | remember.py all --arm E --seed 1 --data turns12 --tag g --graph --init-from turns_g_E_s1 --lr 0.005 --passes 2 --gpu-mem-gb 2.5
+END

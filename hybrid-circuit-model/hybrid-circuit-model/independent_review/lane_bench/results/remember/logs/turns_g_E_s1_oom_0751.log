@@ -1,0 +1,24 @@
+07:49:57 all E seed 1
+E s1: 2,102,278 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 1750 planned; lr 0.02
+  recorded an update block: 128 rows x 320 characters, 2 steps a character
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 1541, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 1526, in main
+    rc = train(o.arm, o.seed, dev, o.batch, o.passes, o.max_updates)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 657, in train
+    part = rp.run(x[i:i + R, :Tc], y[i:i + R, :Tc], mc[:, :Tc], S, w) * w
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 559, in run
+    self.graphs[key] = self._capture(*key, x.device)
+                       ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 541, in _capture
+    (self.net.seq_loss(sx, sy, sm, S, talk.CHAR_S / S) * sw).backward()
+     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 334, in seq_loss
+    st = self.char(st, x[:, t], S, dt, P, ckpt)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 311, in char
+    vals=torch.where(w[:, None, None], vals, st["vals"]),
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 0 bytes is free. Process 20984 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 7.50 GiB allowed; Of the allocated memory 7.45 GiB is allocated by PyTorch, with 4.62 GiB allocated in private pools (e.g., CUDA Graphs), and 37.24 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -1,0 +1,3 @@
+vision_events_s1b | vision.py all --mode events --seed 1 --gpu-mem-gb 1.6
+vision_look_s1b | vision.py all --mode look --seed 1 --gpu-mem-gb 2
+END

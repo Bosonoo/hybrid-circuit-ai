@@ -61,6 +61,8 @@ TURNS_SHAPE = {"turns": (3, 256),           # runs of 1..3 turns, at most 256 ch
                "turns12": (12, 1536)}       # 11 Dec, 2:30 am: runs of 1..12 turns, as long as the 12-turn session
 INIT_FROM = ""                              # --init-from conv_E_s1: start from that trained network
 LR_OVERRIDE = 0.0                           # --lr: the starting learning rate instead of LR[kind]
+GRAPH = False                               # --graph (11 Dec, 7:45 am): circuits' updates recorded once and replayed
+SEG = 0                                     # --seg K (11 Dec, 8:05 am): circuits keep every K-th state for learning
 
 
 def set_data(name):
@@ -255,8 +257,8 @@ class CircuitNet(nn.Module):
     def start(self, B, ring=NOTES):
         v = self.lm.rest_state(B)
         dev = v.device
-        if len(self.lanes):
-            v[:, self.lanes] = 0.0
+        if len(self.lanes):                    # (11 Dec) index_fill, not v[:, lanes] = 0.0: the same numbers, and
+            v = v.index_fill(1, self.lanes, 0.0)  # no copy from the processor, which a recorded update cannot hold
         st = dict(v=v)
         if self.arm in ("C", "E"):
             st.update(keys=torch.zeros(B, ring, N_NOTE, device=dev), vals=torch.zeros(B, ring, N_NOTE, device=dev),
@@ -325,7 +327,11 @@ class CircuitNet(nn.Module):
     def seq_loss(self, x, y, m, S, dt, ckpt=True, want_logits=False):
         """Bits per counted character over whole records from rest."""
         P = self.physical()
-        st = self.start(x.shape[0], ring=x.shape[1])
+        # (11 Dec, 7:45 am) the ring the circuit has when talking: at most NOTES notes. Runs that write at most NOTES
+        # notes (all circuit training before this) give the same numbers; longer runs now match talking.
+        st = self.start(x.shape[0], ring=min(x.shape[1], NOTES))
+        if ckpt and SEG and not want_logits:
+            return self._seg_loss(x, y, m, S, dt, P, st)
         total, lgs = 0.0, []
         for t in range(x.shape[1]):
             st = self.char(st, x[:, t], S, dt, P, ckpt)
@@ -335,6 +341,28 @@ class CircuitNet(nn.Module):
             total = total + (F.cross_entropy(lg, y[:, t], reduction="none") * m[:, t]).sum()
         bits = total / (m.sum() * LN2)
         return (bits, torch.stack(lgs, 1)) if want_logits else bits
+
+
+    def _seg_loss(self, x, y, m, S, dt, P, st):
+        """--seg K (11 Dec, 8:05 am): the same loss, keeping for learning only the state at every K-th character and
+        working the K characters in between out again when learning needs them. The notebook is copied at every
+        character, and keeping all those copies held most of the card."""
+        names = sorted(st)
+        T = x.shape[1]
+        total = None
+        for t0 in range(0, T, SEG):
+            def part(*flat, t0=t0, t1=min(t0 + SEG, T)):
+                s = dict(zip(names, flat))
+                tot = None
+                for t in range(t0, t1):
+                    s = self.char(s, x[:, t], S, dt, P)
+                    c = (F.cross_entropy(self.logits(s), y[:, t], reduction="none") * m[:, t]).sum()
+                    tot = c if tot is None else tot + c
+                return (tot,) + tuple(s[k] for k in names)
+            out = checkpoint(part, *(st[k] for k in names), use_reentrant=False)
+            total = out[0] if total is None else total + out[0]
+            st = dict(zip(names, out[1:]))
+        return total / (m.sum() * LN2)
 
 
 class GRUNet(nn.Module):
@@ -507,6 +535,129 @@ def held_bits(net, held, dev, NL, B=256):
     return bits / n
 
 
+class Replay:
+    """--graph: a circuit's update recorded once and replayed (CUDA graphs). A circuit update is thousands of small
+    steps one after another, so the card waits on launching them, not on the arithmetic; replayed, it does not.
+    (11 Dec, 7:45 am) The first version recorded each whole update, once per (rows, length, steps a character); a
+    dozen such recordings held 8 GB of the computer's memory and the run stalled (8:17 am). (11 Dec, 8:35 am) Now
+    one piece of PIECE characters is recorded twice per (rows, steps a character): forward only, and forward with
+    learning given the gradient arriving at its end. An update runs the pieces forward keeping the state at each
+    piece's start, then goes back through them, each passing the gradient of its starting state to the one before:
+    the same gradients as learning through the whole run (probes_10_11_dec/piece_check.py). The notebook always has
+    the NOTES notes it has when talking (empty notes take no part, so the numbers do not change). Rows are padded at
+    the end with silence that counts for nothing. Gradients add into the parameters' own .grad, which must not be
+    replaced."""
+
+    PIECE = 64
+
+    def __init__(self, net):
+        self.net = net
+        self.params = [p for p in net.parameters() if p.requires_grad]
+        for p in self.params:
+            p.grad = torch.zeros_like(p)
+        self.graphs, self.pool = {}, None
+
+    def zero(self):
+        torch._foreach_zero_([p.grad for p in self.params])
+
+    def _capture(self, R, S, dev):
+        net, L, dt = self.net, self.PIECE, talk.CHAR_S / S
+        st0 = net.start(R, ring=NOTES)
+        names = sorted(st0)
+        fl = [k for k in names if st0[k].is_floating_point()]
+        g = dict(names=names, fl=fl, s_in={k: st0[k].clone() for k in names},
+                 sx=torch.full((R, L), SIL, dtype=torch.long, device=dev),
+                 sy=torch.zeros((R, L), dtype=torch.long, device=dev),
+                 sm=torch.zeros((R, L), dtype=torch.float32, device=dev), sc=torch.zeros((), device=dev))
+        g["g_out"] = {k: torch.zeros_like(st0[k]) for k in fl}
+
+        def fwd():
+            with torch.no_grad():
+                P = net.physical()
+                s = dict(g["s_in"])
+                for t in range(L):
+                    s = net.char(s, g["sx"][:, t], S, dt, P)
+                return s
+
+        def bwd():
+            leaves = {k: (g["s_in"][k].detach().requires_grad_(True) if k in fl else g["s_in"][k]) for k in names}
+            P = net.physical()
+            s, tot = dict(leaves), None
+            for t in range(L):
+                s = net.char(s, g["sx"][:, t], S, dt, P, ckpt=True)
+                c = (F.cross_entropy(net.logits(s), g["sy"][:, t], reduction="none") * g["sm"][:, t]).sum()
+                tot = c if tot is None else tot + c
+            obj = tot * g["sc"]
+            for k in fl:
+                obj = obj + (s[k] * g["g_out"][k]).sum()
+            gs = torch.autograd.grad(obj, [leaves[k] for k in fl] + self.params, allow_unused=True)
+            gp = [(p.grad, d) for p, d in zip(self.params, gs[len(fl):]) if d is not None]
+            torch._foreach_add_([a for a, _ in gp], [d for _, d in gp])
+            return tot.detach(), {k: (d if d is not None else torch.zeros_like(g["s_in"][k]))
+                                  for k, d in zip(fl, gs[:len(fl)])}
+
+        kept = [p.grad.clone() for p in self.params]
+        side = torch.cuda.Stream()
+        side.wait_stream(torch.cuda.current_stream())
+        with torch.cuda.stream(side):               # warm-up runs, as recording requires
+            for _ in range(2):
+                fwd()
+                bwd()
+        torch.cuda.current_stream().wait_stream(side)
+        g["fwd"] = torch.cuda.CUDAGraph()
+        with torch.cuda.graph(g["fwd"], pool=self.pool):
+            g["s_out"] = fwd()
+        if self.pool is None:
+            self.pool = g["fwd"].pool()
+        g["bwd"] = torch.cuda.CUDAGraph()
+        with torch.cuda.graph(g["bwd"], pool=self.pool):
+            g["tot"], g["g_in"] = bwd()
+        for p, k in zip(self.params, kept):
+            p.grad.copy_(k)
+        print(f"  recorded a piece: {R} rows x {L} characters, {S} steps a character", flush=True)
+        return g
+
+    def run(self, x, y, m, S, w):
+        """Adds w x the gradient of bits per counted character over these rows; returns those bits."""
+        R, T = x.shape
+        L = self.PIECE
+        if (R, S) not in self.graphs:
+            self.graphs[(R, S)] = self._capture(R, S, x.device)
+        g = self.graphs[(R, S)]
+        n = -(-T // L)
+        xp = torch.full((R, n * L), SIL, dtype=x.dtype, device=x.device)
+        yp = torch.zeros((R, n * L), dtype=y.dtype, device=y.device)
+        mp = torch.zeros((R, n * L), dtype=m.dtype, device=m.device)
+        xp[:, :T], yp[:, :T], mp[:, :T] = x, y, m
+        st = self.net.start(R, ring=NOTES)
+        for k in g["names"]:
+            g["s_in"][k].copy_(st[k])
+        starts = []
+        for i in range(n):                          # forward, keeping each piece's starting state
+            starts.append({k: g["s_in"][k].clone() for k in g["names"]})
+            if i < n - 1:
+                g["sx"].copy_(xp[:, i * L:(i + 1) * L])
+                g["fwd"].replay()
+                for k in g["names"]:
+                    g["s_in"][k].copy_(g["s_out"][k])
+        norm = m.sum() * LN2
+        g["sc"].copy_(w / norm)
+        for k in g["fl"]:
+            g["g_out"][k].zero_()
+        tot = torch.zeros((), device=x.device)
+        for i in reversed(range(n)):                # back through the pieces
+            for k in g["names"]:
+                g["s_in"][k].copy_(starts[i][k])
+            g["sx"].copy_(xp[:, i * L:(i + 1) * L])
+            g["sy"].copy_(yp[:, i * L:(i + 1) * L])
+            g["sm"].copy_(mp[:, i * L:(i + 1) * L])
+            g["bwd"].replay()
+            tot = tot + g["tot"]
+            for k in g["fl"]:
+                g["g_out"][k].copy_(g["g_in"][k])
+        return tot / norm
+
+
 def train(arm, seed, dev, batch=128, passes=10.0, max_updates=0):
     vocab = vocab_of_text()
     NL, _ = vocab_ids(vocab)
@@ -530,12 +681,15 @@ def train(arm, seed, dev, batch=128, passes=10.0, max_updates=0):
         config["nodes"] = None
     if INIT_FROM:                                 # go on from a trained network (new optimiser, new schedule)
         config["init_from"] = INIT_FROM
+    if GRAPH and kind == "circuit" and dev == "cuda":
+        config["graph"] = True
+    if SEG and kind == "circuit":
+        config["seg"] = SEG
+    rp = Replay(net) if config.get("graph") else None
     runs = None
     if DATA_NAME in TURNS_SHAPE:
         import turns as tn
         mt, mh = TURNS_SHAPE[DATA_NAME]
-        if mh > NOTES and arm not in ("G", "H"):  # the circuits' training notebook has no 256-note ring yet
-            raise SystemExit(f"{DATA_NAME}: runs hear more than {NOTES} characters; only G and H train on them")
         runs = tn.Turns(split_text(load_text(TEXT))[0], vocab, CUT, SIL_MAX, SIL, max_turns=mt, max_heard=mh)
         config["turns"] = dict(max_turns=mt, follow_share=tn.FOLLOW_SHARE, max_heard=mh, group=tn.GROUP)
     WORK.mkdir(parents=True, exist_ok=True)
@@ -583,12 +737,28 @@ def train(arm, seed, dev, batch=128, passes=10.0, max_updates=0):
         S = steps[int(pick[u])]
         for grp in opt.param_groups:
             grp["lr"] = lr0 * (0.1 + 0.45 * (1.0 + math.cos(math.pi * min(1.0, u / max(1, planned)))))
-        opt.zero_grad(set_to_none=True)
-        if not CHUNK or x.shape[0] <= CHUNK:
+        if rp is not None:                          # the same update, replayed (CHUNK rows at a time if set)
+            rp.zero()
+            R = CHUNK or x.shape[0]
+            bits, msum = 0.0, m.sum()
+            for i in range(0, x.shape[0], R):
+                mc = m[i:i + R]
+                Tc = int(mc.sum(0).nonzero().max()) + 1
+                w = float(mc.sum() / msum)
+                part = rp.run(x[i:i + R, :Tc], y[i:i + R, :Tc], mc[:, :Tc], S, w) * w
+                if not torch.isfinite(part):
+                    bits = part
+                    break
+                bits = bits + part
+            if not torch.isfinite(bits):
+                rp.zero()
+        elif not CHUNK or x.shape[0] <= CHUNK:
+            opt.zero_grad(set_to_none=True)
             bits = net.seq_loss(x, y, m, S, talk.CHAR_S / S)
             if torch.isfinite(bits):
                 bits.backward()
         else:                                       # the same update, CHUNK rows at a time (less memory)
+            opt.zero_grad(set_to_none=True)
             bits, msum = 0.0, m.sum()
             for i in range(0, x.shape[0], CHUNK):
                 mc = m[i:i + CHUNK]
@@ -1417,15 +1587,20 @@ def main():
     ap.add_argument("--chunk", type=int, default=0, help="rows at a time inside one update (the same update)")
     ap.add_argument("--init-from", default="", help="e.g. conv_E_s1: start from that saved network")
     ap.add_argument("--lr", type=float, default=0.0, help="starting learning rate (default: the version's own)")
+    ap.add_argument("--graph", action="store_true", help="circuits: record each update once and replay it (card)")
+    ap.add_argument("--seg", type=int, default=0, help="circuits: keep every K-th state for learning (less memory)")
+    ap.add_argument("--tag", default="", help="a name inside the run's name, so a new recipe keeps the old files")
     o = ap.parse_args()
     sys.stdout.reconfigure(errors="replace")
     dev = o.device if (o.device != "cuda" or torch.cuda.is_available()) else "cpu"
     if o.gpu_mem_gb and dev == "cuda":            # a hard cap: past it this job fails, instead of filling the card
         torch.cuda.set_per_process_memory_fraction(
             min(1.0, o.gpu_mem_gb * 2**30 / torch.cuda.get_device_properties(0).total_memory))
-    global BUCKET, CHUNK, INIT_FROM, LR_OVERRIDE
-    BUCKET, CHUNK, INIT_FROM, LR_OVERRIDE = o.bucket, o.chunk, o.init_from, o.lr
+    global BUCKET, CHUNK, INIT_FROM, LR_OVERRIDE, GRAPH, TAG, SEG
+    BUCKET, CHUNK, INIT_FROM, LR_OVERRIDE, GRAPH, SEG = o.bucket, o.chunk, o.init_from, o.lr, o.graph, o.seg
     set_data(o.data)
+    if o.tag:
+        TAG = TAG + o.tag + "_"
     if o.cmd == "chat":
         return chat(o.arm, o.seed, dev, o.temp) or 0
     if o.cmd == "converse":

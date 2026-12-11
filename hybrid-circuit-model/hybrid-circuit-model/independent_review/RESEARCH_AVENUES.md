@@ -94,6 +94,11 @@ Scores are per cent right at toy size (256 inner points) unless stated. The numb
 32. **Crossing between two kinds of signal.** Cross-domain ability can only be shown when two kinds of signal are learned and the test pairs them in a way that was never practised. For example: shapes learned by drawing and shape words learned from text, then a request in words for a pairing never practised. Not started.
     Whether the circuit feels anything is not something a test can show. What can be shown is whether what it says about itself is true.
 
+## K. Memory across the machine (owner's idea, 11 December)
+
+33. **The circuit as a memory manager for a large model.** A small, always-running network on the bus predicts which weights, memories or device readings a large model will need next, and fetches them from slow storage (an SD card, flash, the PC, other devices) before they are needed. It combines Apple's "LLM in a Flash" (weights kept in flash; only what the next word needs is fetched) with the circuit living on the wire. It can be trained from hindsight: after each step it is known what was actually used, and that, shifted back by the fetch time, is the target, so no gradient has to pass through the storage.
+    Not part of the current line, which is circuit-first: this serves a large model (entry 29's route). Small learned prefetchers for large models are already an active research area (the side chat named MoE-SpeQ, SPICE and SpecMD for mixture-of-experts models, and CacheScout for agents; not checked here). A circuit would have to beat those predictors on stall time to add something. The circuit-first version, the circuit fetching its own notes, is N3 in `lane_bench/proposal_write_and_seal.md`. Kept as an idea. Not started.
+
 ## Settled, for reference
 
 - **Saving and reloading a circuit is exact.**

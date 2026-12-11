@@ -463,3 +463,24 @@ The networks reach targets in a median of 0.44 s, as fast as the teacher, on nea
 
 Seeds 2 and 3 of (b) and (c) are running now. If they agree, the next step is the same test with the circuit
 instead of the GRU, and then one real input: the actual screen through `dxcam`, turned into changes.
+
+### 7.4 Proposals written today in a side chat (written up, not run)
+
+You approved writing these up, not running them. Each states its own order (after circuit E's conversation result
+and the vision rerun):
+
+| file | what it proposes |
+|---|---|
+| `proposal_write_and_seal.md` | Memory that holds: hold switches started shut, switches that reach exactly zero, 1-bit latches, against a GRU ceiling, with tests at 10 s and 60 s; a cheap check of the stream fault (repeated notes outvoting new ones, against the newest note not being known); N1, a learned "write now" node; N2, a 4,096-note notebook; N3, a paged notebook with a map (from your "LLM in a Flash" idea) |
+| `proposal_layered_circuit.md` | Arm L: circuit E in 4 layers, each node's step v' = a·v + b, so practice can work out all time steps at once (a parallel scan) |
+| `proposal_rematch.md` | A fair rematch with H: the conversation circuits used one gate per node, where exp6 found two gates about 4× more efficient; arms E2, ES (a per-node speed switch) and E2S |
+| `proposal_circuit_pointer.md` | The vision task with the circuit instead of the GRU (the "circuit follows" step), on event input with the GRU's DAgger recipe |
+| `proposal_crossing.md` | Crossing from words to drawing: shapes learned by drawing, shape words learned from text, then requests pairing them in ways never practised |
+| `proposal_timing.md` | The circuit on its own ground: irregular time (long pauses, different step rates, skipping silence), against H and H with an elapsed-time input |
+
+The memory-manager idea (the circuit fetching what a large model needs next) is in `RESEARCH_AVENUES.md` as
+entry 33, kept as an idea.
+
+Two of these overlap with my recommendation. The stream-fault check in `proposal_write_and_seal.md` is the cheap
+way to test "notes with their age" before training anything. And the rematch's two-gate finding should come
+before any further circuit-versus-GRU comparison.

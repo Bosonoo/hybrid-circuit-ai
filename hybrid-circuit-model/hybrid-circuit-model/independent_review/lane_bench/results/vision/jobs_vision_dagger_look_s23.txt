@@ -1,0 +1,3 @@
+vision_look_dagger_s2 | vision.py all --mode look --seed 2 --dagger --gpu-mem-gb 2
+vision_look_dagger_s3 | vision.py all --mode look --seed 3 --dagger --gpu-mem-gb 2
+END

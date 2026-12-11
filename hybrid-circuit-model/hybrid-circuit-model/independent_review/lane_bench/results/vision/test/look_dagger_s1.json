@@ -1,0 +1,21 @@
+{
+ "V1_err_moving_px": 0.882,
+ "V1_err_after_stop_px": 0.521,
+ "V1_err_power_on_px": 9.301,
+ "floor_moving_px": 1.114,
+ "floor_after_stop_px": 3.185,
+ "floor_power_on_px": 0.0,
+ "V2_hit_within_2s_pct": 98.7,
+ "V2_targets": 770,
+ "V2_median_ms": 440.0,
+ "V2_directness": 0.993,
+ "V2s_hit_within_2s_pct": 0.0,
+ "V2s_targets": 53,
+ "V3_quiet_pct": 92.77,
+ "V3_stretches": 913,
+ "mode": "look_dagger",
+ "seed": 1,
+ "test_streams": 200,
+ "test_seconds": 30.0,
+ "run_seconds": 18.55198360000213
+}

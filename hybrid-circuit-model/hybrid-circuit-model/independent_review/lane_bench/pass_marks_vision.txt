@@ -78,3 +78,23 @@ DECLARED REVISION (9:07 am, the experiment's one revision): practice with the ne
     (a) frames                        10%         15%        10%   10%   60%
     (b) events                        45%         85%        60%    2%   85%
     (c) look + events                 40%         85%        55%   30%   85%
+
+RESULT revision (practice with the network at the controls), seed 1 (11:48 am; results/vision/test/*_dagger_s1.json)
+                         V1 moving  V1 after stop  V1 power-on  V2 hit in 2 s  V2s at power-on  V3 quiet
+  mark                    <= 1.0       <= 1.0         -            >= 90%         >= 90%          >= 90%
+  floor (latest changes)  1.1-1.2      3.1-3.2        -
+  (a) frames               5.91 x       5.54 x        8.7          19.8% x         3.8% x         65.7% x
+  (b) events               1.02 x       0.50 ok      10.3          99.5% ok        0% x           98.6% ok
+  (c) look + events        0.88 ok      0.52 ok       9.3          98.7% ok        0% x           92.8% ok
+  (median time to a hit 440 ms for (b) and (c), the teacher's own time; paths 0.99 straight)
+- Reaching went from 42% / 26% to 99.5% / 98.7%: the copycat diagnosis was right, and practice with the network
+  at the controls fixed it. Most marks passed: (c) 4 of 5, (b) 3 of 5 (V1 moving misses by 0.02 px), (a) none.
+- Predictions: V2 for (b) and (c) passed against my 60% and 55%; V2s for (c) failed against 30%: one look at
+  power-on does not let a plain layer find a target among the windows, the same weakness as (a).
+- What it says about the owner's idea: on this screen, "every pixel into one state" through a plain layer fails
+  (it cannot find a 3 x 3 cursor among windows); a stream of changes works, and is quiet when nothing changes.
+  The one thing changes cannot see is what was already there and never moves (V2s); a full look needs a layer
+  that can find things in a picture (a convolution), which the plain layer is not.
+- Next (11:48 am): seeds 2 and 3 for (b) and (c), the same recipe; (a) is not repeated (it failed every mark in both
+  runs). The circuit follows once three seeds agree.
+- 11:50 am: the look runs of seeds 2 and 3 stopped at once on a 1.8 GB card-memory cap (seed 1 had 2 GB); restarted at 2 GB, nothing else changed.

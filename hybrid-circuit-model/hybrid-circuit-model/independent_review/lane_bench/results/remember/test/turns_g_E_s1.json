@@ -1,0 +1,400 @@
+{
+ "name": "remember_E_s1",
+ "arm": "E",
+ "seed": 1,
+ "config": {
+  "arm": "E",
+  "seed": 1,
+  "batch": 128,
+  "passes": 10.0,
+  "cut": 128,
+  "sil_max": 50,
+  "lr": 0.02,
+  "steps": [
+   2,
+   4
+  ],
+  "nodes": 1024,
+  "hidden": null,
+  "records": 22444,
+  "data": "turns",
+  "graph": true,
+  "turns": {
+   "max_turns": 3,
+   "follow_share": 0.5,
+   "max_heard": 256,
+   "group": 20
+  }
+ },
+ "held_out_bits": 1.2412472165158759,
+ "temperature": 0.5,
+ "sets": {
+  "new pairing": {
+   "n": 265,
+   "own_cheaper_pct": 98.87,
+   "bits_per_char_own": 1.1607,
+   "bits_per_char_other": 1.8296,
+   "subject_saving_bits": 28.92,
+   "n_subject": 261,
+   "own_cheaper_than_other_pattern_pct": 95.85,
+   "names_subject_pct": 77.36,
+   "names_subject_when_asked_about_another_pct": 0.0,
+   "names_the_other_subject_when_asked_about_it_pct": 76.98,
+   "real_words_pct": 94.21,
+   "answer_chars_median": 64.0,
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "Yes, an ant a good pet.",
+     "teacher": "Yes, an ant is a good pet."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A bat?",
+     "teacher": "A bat is about 10-12 inches long."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "Yes, a bear is swim, but it it's a red with a special and swim.",
+     "teacher": "Yes, a bear can swim."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beaver has 4 legs.",
+     "teacher": "A beaver has 4 legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A bee make it can bee a bee like a big in a big, but bee and a special whon.",
+     "teacher": "A bee makes a buzzing sound."
+    },
+    {
+     "q": "What color is a butterfly?",
+     "said": "The butterfly is red.",
+     "teacher": "A butterfly is a beautiful, colorful creature."
+    },
+    {
+     "q": "What sound does a camel make?",
+     "said": "A camel makes a loud, round long hold made from the size of a special what and babouting ound like a big, white.",
+     "teacher": "A camel makes a loud, rumbling sound."
+    },
+    {
+     "q": "Where does a cat live?",
+     "said": "A cat lives in a lot of intere and special suff in a grast that can see to see by sometimes long suff in a hard fruit.",
+     "teacher": "A cat lives in a house."
+    },
+    {
+     "q": "What color is a cheetah?",
+     "said": "A cheetah is a great and have a chirping the are from fun that is not a big color because the sky bird.",
+     "teacher": "A cheetah is a color-blind animal."
+    },
+    {
+     "q": "How many legs does a chicken have?",
+     "said": "A chicken has four legs.",
+     "teacher": "A chicken has 4 legs."
+    },
+    {
+     "q": "What sound does a cow make?",
+     "said": "A cow makes a fruit that is not a soft and energer that makes a lot of vegetable.",
+     "teacher": "A cow makes a cowling sound."
+    },
+    {
+     "q": "What color is a crab?",
+     "said": "A crab is a color.",
+     "teacher": "A crab is a brown color."
+    },
+    {
+     "q": "Where does a crocodile live?",
+     "said": "A crocodile lives in a store like a big, unimal with a to for a big, like a big with a chird that you special healthy.",
+     "teacher": "A crocodile lives in rivers, lakes, and swamps."
+    },
+    {
+     "q": "Where does a crow live?",
+     "said": "Mrow is a big.",
+     "teacher": "A crow lives in a tree."
+    },
+    {
+     "q": "How big is a deer?",
+     "said": "A deer is about 2-2 inches to fun.",
+     "teacher": "A deer is about 4 feet long and 2 feet tall."
+    }
+   ]
+  },
+  "new subject": {
+   "n": 228,
+   "own_cheaper_pct": 98.25,
+   "bits_per_char_own": 1.1706,
+   "bits_per_char_other": 1.9448,
+   "subject_saving_bits": 32.443,
+   "n_subject": 220,
+   "own_cheaper_than_other_pattern_pct": 93.42,
+   "names_subject_pct": 60.53,
+   "names_subject_when_asked_about_another_pct": 0.88,
+   "names_the_other_subject_when_asked_about_it_pct": 75.0,
+   "real_words_pct": 92.99,
+   "answer_chars_median": 57.5,
+   "examples": [
+    {
+     "q": "What does a bird eat?",
+     "said": "A bird eats from plastic, like a tool build and can be strong.",
+     "teacher": "A bird eats insects, seeds, and fruits."
+    },
+    {
+     "q": "Where does a bird live?",
+     "said": "A bird lives in the salany and water.",
+     "teacher": "A bird lives in a tree."
+    },
+    {
+     "q": "What sound does a bird make?",
+     "said": "A bird makes a great people who help your like a big body.",
+     "teacher": "A bird makes a chirping sound."
+    },
+    {
+     "q": "Can a bird swim?",
+     "said": "Yes, a bird is a big, but the swim.",
+     "teacher": "Yes, a bird can swim."
+    },
+    {
+     "q": "What color is a bird?",
+     "said": "A bird is a bird with a handle where they handle it to and can carf in a grass.",
+     "teacher": "A bird is a color that is white."
+    },
+    {
+     "q": "How big is a bird?",
+     "said": "A bird is about the sandle in your water and water.",
+     "teacher": "A bird is about 10-15 inches long and can weigh up to 1-2 pounds."
+    },
+    {
+     "q": "Tell me about birds.",
+     "said": "The sweetie, and people grass, and plants with plants that can sit that help you tod make the are like people when you can be and can be a hild.",
+     "teacher": "Birds are animals that fly and have feathers. They live in many places, like forests, deserts, and even in the sky!"
+    },
+    {
+     "q": "Is a bird a good pet?",
+     "said": "Yes, a bird is a green where you can be a good pet and a green for a foret to place to make trees and a ground to store or a big, like a big beaution and really a good pet.",
+     "teacher": "Yes, a bird can be a good pet."
+    },
+    {
+     "q": "How many legs does a bird have?",
+     "said": "A bird has four legs.",
+     "teacher": "A bird has 2 legs."
+    },
+    {
+     "q": "What does a hippo eat?",
+     "said": "A hippo eats food.",
+     "teacher": "A hippo eats plants like leaves, fruits, and flowers."
+    },
+    {
+     "q": "Where does a hippo live?",
+     "said": "A hippo lives in the sors, and hold.",
+     "teacher": "A hippo lives in a big, grassy area called a pond or lake."
+    },
+    {
+     "q": "What sound does a hippo make?",
+     "said": "A hippo makes a hippen for youn that can be a soft like a loud, like a babababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababa",
+     "teacher": "A hippo makes a loud, rumbling sound."
+    },
+    {
+     "q": "Can a hippo swim?",
+     "said": "Yes, a hippo can swim!",
+     "teacher": "Yes, a hippo can swim."
+    },
+    {
+     "q": "What color is a hippo?",
+     "said": "A hipport is a music or bat the special and special in the special and sippen with your color on your harm, and other special in my farm or other boat stories or delicious that helps people food that",
+     "teacher": "A hippo is a big, brown animal."
+    },
+    {
+     "q": "How big is a hippo?",
+     "said": "A hippore is about white with a cucup.",
+     "teacher": "A hippo is about 10 feet long and 8 feet tall."
+    }
+   ]
+  }
+ },
+ "silence": {
+  "1 s": {
+   "own_cheaper_pct": 98.49,
+   "bits_per_char_own": 1.1622,
+   "bits_per_char_other": 1.8331,
+   "subject_saving_bits": 29.29,
+   "n_subject": 261,
+   "names_subject_pct": 79.25,
+   "names_subject_when_asked_about_another_pct": 0.38,
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "Yes, an ant are sweet and helps us see and it's a box or people who make your body."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A bat is about the size of a jelly beautiful that helps people with a high to reportant because the size of a stramel that can be of fish, like a tool that helps that can stramelians."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "I have a bear bear by people with swim, sometery."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beaver has a beaver to see animal white strong and clothes to hold and the size of a place for work or contain to legs."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A bee make a bee like a starm that you to sound."
+    }
+   ]
+  },
+  "2 s": {
+   "own_cheaper_pct": 98.87,
+   "bits_per_char_own": 1.1663,
+   "bits_per_char_other": 1.8493,
+   "subject_saving_bits": 30.211,
+   "n_subject": 261,
+   "names_subject_pct": 81.13,
+   "names_subject_when_asked_about_another_pct": 0.0,
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "Yes, an ant ant and a good pet."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A bat?"
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "A bear is swim."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beaver has a beaver to that you can seal and the beaves, sweet to make flowers."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A bee makes a bee and make things and have fish."
+    }
+   ]
+  },
+  "5 s": {
+   "own_cheaper_pct": 99.25,
+   "bits_per_char_own": 1.1862,
+   "bits_per_char_other": 1.89,
+   "subject_saving_bits": 31.326,
+   "n_subject": 261,
+   "names_subject_pct": 88.68,
+   "names_subject_when_asked_about_another_pct": 0.0,
+   "examples": [
+    {
+     "q": "Is an ant a good pet?",
+     "said": "An ant are a good pet because it has a good pet. They are like to see ant."
+    },
+    {
+     "q": "How big is a bat?",
+     "said": "A bat is about 1-2 inches long and other to make fun in the sleep that is a lot of the kitchen."
+    },
+    {
+     "q": "Can a bear swim?",
+     "said": "A bear is a big, and live in my straint that live in my fun be not have a big and live to the size of a big swim."
+    },
+    {
+     "q": "How many legs does a beaver have?",
+     "said": "A beaver has a beaver have a beaver."
+    },
+    {
+     "q": "What sound does a bee make?",
+     "said": "A bee make make the plastic on a small animal used by people with a small and lots of a special and lears a tool white or running house."
+    }
+   ]
+  }
+ },
+ "small_talk": [
+  {
+   "q": "Hello!",
+   "practised": true,
+   "said": "I'm specially with about the soft."
+  },
+  {
+   "q": "Hi!",
+   "practised": true,
+   "said": "I'm air light to help you hen you have fun to the size of at the size of a big, small and be and people with a big, plants like a big, but it helps people with plants."
+  },
+  {
+   "q": "Good morning!",
+   "practised": true,
+   "said": "Smot morning! It's small farm, fruits when you music to eat protects or sandar to sound."
+  },
+  {
+   "q": "Good night!",
+   "practised": true,
+   "said": "The sweet is a big ball and made of the with your dounds and get. It's a small animal when you can strong and show in a doll and a container with a type of sound the size of care of the size of a lot"
+  },
+  {
+   "q": "How are you?",
+   "practised": true,
+   "said": "You can you water in your flies."
+  },
+  {
+   "q": "How are you today?",
+   "practised": true,
+   "said": "You todays."
+  },
+  {
+   "q": "What is your name?",
+   "practised": true,
+   "said": "The is namer and can be and can be and mevine the is a place where you can help your hot and can food that can can be are small like a man be and can surfish."
+  },
+  {
+   "q": "Who are you?",
+   "practised": true,
+   "said": "You can are blue."
+  },
+  {
+   "q": "Good afternoon!",
+   "practised": false,
+   "teacher": "Good afternoon! How can I help you today?",
+   "said": "The ship is about the sky place to protect that is a healthy and have like friendly to make place to make a sweet and contain and the ocean."
+  },
+  {
+   "q": "How was your day?",
+   "practised": false,
+   "teacher": "It was great! We had a lot of fun playing at the park and learning about different animals.",
+   "said": "You can sour to car was called red."
+  },
+  {
+   "q": "What do you like to eat?",
+   "practised": false,
+   "teacher": "I like to eat apples.",
+   "said": "Yes, I do like the place on the sky box like a strong and dairon or a big beautiful and lears."
+  },
+  {
+   "q": "I am hungry.",
+   "practised": false,
+   "teacher": "I'm hungry.",
+   "said": "I'm hungry."
+  },
+  {
+   "q": "Can we be friends?",
+   "practised": false,
+   "teacher": "Yes, we can be friends.",
+   "said": "Yes, a be a be a be and room, special live in size of a be and be harp moth or care of a beautiful with a be and can be and stores that is a mammal but it on the kings long and someter."
+  },
+  {
+   "q": "Do you like rain?",
+   "practised": false,
+   "teacher": "Yes, I do like rain.",
+   "said": "Yes, I don't lots of the sky."
+  },
+  {
+   "q": "I drew a picture today!",
+   "practised": false,
+   "teacher": "I drew a picture of a sunny day.",
+   "said": "I drew in a picture to a picture that can see in the size of air care of today."
+  },
+  {
+   "q": "What is your favorite game?",
+   "practised": false,
+   "teacher": "I like playing with blocks and building towers.",
+   "said": "I have favorite of is not to the saled the ocean."
+  }
+ ]
+}

@@ -376,3 +376,83 @@ of the practice. In order:
 
 What I would not do yet: scale the network up, or add more conversation text. Tonight's failures were wiring
 (padding, separate lanes, no notion of "newest"), not size, and fixing the wiring is cheap.
+
+---
+
+## 7. Later on 11 December (morning): the circuit practises properly, and the vision experiment
+
+### 7.1 The circuit's step made fast (recommendation 1)
+
+A circuit update is thousands of tiny calculations one after another, and the card spent most of its time
+*starting* each one, not doing the arithmetic. Fix: record one stretch of the circuit's work as a CUDA graph and
+replay it, so the thousands of starts become one.
+
+It took three tries, all written down in `pass_marks_turns.txt`:
+
+1. **One recording per whole update.** Ran out of card memory on its second recording.
+2. **The same, with less memory kept for learning.** Recordings for a dozen batch lengths took 8 GB of the
+   computer's own memory, and the run stalled.
+3. **One 64-character piece, recorded once and replayed along the run** (working). Learning passes back from piece
+   to piece. Checked in `probes_10_11_dec/piece_check.py`: the same loss to six decimals and the same gradients to
+   one part in 100,000, using under 0.4 GB of the card.
+
+### 7.2 Circuit E with the GRU's amount of practice (1–3 turn stage)
+
+The recipe is H's: 1,750 updates of 1–3-turn runs from scratch.
+
+| | M1 | M2 named / control | C1 | T1 follow-up named / control | S2 named in session / fresh | loops | S1 words / finished |
+|---|---|---|---|---|---|---|---|
+| **circuit E, now** | 98.9% ✔ | 77.4% / 0.0% ✔ | 94.2% ✔ | **52.1% / 0.4% ✔** | 31.9 / 80.6 = 40% ✘ | **5.7% ✔** | 91.5 / 98.4 ✔ |
+| circuit E, overnight (262 updates) | 98.5% | 80.8% / 0.0% | 94.5% | 39.7% ✘ | 27% ✘ | 39.6% ✘ | 96.0 / 75.5 ✘ |
+| GRU H at the same stage, seed 1 | 99.3% | 85.3% / 0.8% | 94.4% | 73.1% | 58% | 28.1% ✘ | 84.5 / 91.7 ✘ |
+
+- **The circuit itself now carries a subject into a follow-up question.** It names the earlier subject in 52% of
+  follow-ups, against 0.4% when the turn before was about something else.
+- **It no longer falls into loops** in a 12-turn conversation: 40% loops before, 5.7% now. On that mark it is
+  better than H was at the same stage.
+- **One mark still fails:** in a long conversation it names the subject less often (40% of what it manages fresh;
+  the mark is 50%). H also needed the 12-turn stage to pass this.
+- That 12-turn stage (350 updates) is running now.
+
+### 7.3 Vision: seeing a screen as a stream (your document, `vision.py`, `pass_marks_vision.txt`)
+
+**The setup**
+- A made-up 32×32 screen with grey windows, a cursor and occasional targets, in 20 ms ticks.
+- Three ways of seeing it:
+  - (a) every pixel every tick;
+  - (b) changes only, as an event camera sends them;
+  - (c) one full look at power-on, then changes.
+- The same small network (a GRU) for all three. It must:
+  - know where the cursor is;
+  - move it onto a target within 2 s;
+  - stay still otherwise.
+- Every test starts from blank, and the network's own commands move the cursor.
+
+**First run: everyone failed at reaching (19%, 42%, 26%).**
+- The diagnosis (`probes_10_11_dec/vision_why.py`): on every missed target, the network never even started moving.
+- In practice the teacher had moved the cursor, so the moving cursor was always on screen whenever the right
+  answer was "move". The networks learned to say "move" when they see the cursor already moving.
+- This is a known trap in learning by imitation. The fix is too: let the network drive during practice while the
+  teacher still says what it should have done (called DAgger).
+
+**After that one declared revision:**
+
+| | cursor while moving (≤1 px) | cursor after it stops (≤1 px) | reaches target in 2 s (≥90%) | target already there at power-on | stays still (≥90%) |
+|---|---|---|---|---|---|
+| (a) every pixel | 5.9 px ✘ | 5.5 px ✘ | 19.8% ✘ | 3.8% ✘ | 65.7% ✘ |
+| (b) changes only | 1.02 px ✘ (by 0.02) | 0.50 px ✔ | **99.5% ✔** | 0% ✘ | 98.6% ✔ |
+| (c) one look, then changes | 0.88 px ✔ | 0.52 px ✔ | **98.7% ✔** | 0% ✘ | 92.8% ✔ |
+
+The networks reach targets in a median of 0.44 s, as fast as the teacher, on nearly straight paths.
+
+**What this says about your idea**
+- **"Every pixel into one state" through a plain layer does not work.** A plain layer cannot find a 3×3 cursor
+  among the windows. A raw picture needs a layer built for finding things in pictures (a convolution).
+- **A stream of changes works.** It finds the cursor, remembers where it stopped, reaches targets as fast as the
+  teacher, and stays quiet when nothing changes: the "quiet until there's something to act on" behaviour your
+  board needs.
+- **Its one blind spot is real.** Changes cannot show something that was already there and never moves. One plain
+  look at power-on did not fix that, for the same reason (a).
+
+Seeds 2 and 3 of (b) and (c) are running now. If they agree, the next step is the same test with the circuit
+instead of the GRU, and then one real input: the actual screen through `dxcam`, turned into changes.

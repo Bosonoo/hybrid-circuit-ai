@@ -1,0 +1,4 @@
+11:47:43 all E seed 1
+starting from the trained network turns_g_E_s1 (its held-out 1.2412 bits/char)
+E s1: 2,102,278 trainable; 22,444 training records, 1,210 held out; 175 updates a pass, 350 planned; lr 0.005
+  recorded a piece: 128 rows x 64 characters, 2 steps a character

@@ -1,0 +1,171 @@
+# Proposal: crossing from words to drawing (research avenue 32) (11 December 2026, 11:39 am)
+
+Status: **proposal only, not approved to run.** The owner asked for it to be written up.
+
+- When: after circuit E's conversation result and the vision rerun are reported. The order among the waiting
+  proposals is the owner's to set.
+- Before any code: copy the marks and predictions below into a new `pass_marks_crossing.txt`, time-stamped, as
+  usual.
+
+## The question
+
+RESEARCH_AVENUES.md, entry 32, says that ability across domains can only be shown when two kinds of signal are
+learned and the test pairs them in a way that was never practised. Here the two kinds are:
+
+- drawing shapes, a movement signal;
+- words, as text.
+
+The question: **can something that arrived only as words change what it draws?**
+
+## Why now
+
+- **Closed-loop movement practice works.** In the vision rerun the network drove its own cursor during practice.
+  With events it hit 99.5% of targets within 2 s, against 19.8% with frames. These are seed 1's numbers, from
+  `results/vision/logs/vision_events_dagger_s1.log`; seeds 2 and 3, and the main report, are still to come.
+- **Binding a new word inside a conversation works.** The GRU with the copy path (H) named never-seen subjects
+  66-75% of the time; without the copy path (G) it named none.
+- **Nothing so far joins the two.**
+
+## The world
+
+- **Canvas and timing:** 64 × 64 pixels, 20 ms ticks. The cursor moves at most 2.5 pixels a tick, as in `vision.py`.
+- **Shapes:** circle, square and triangle, all 12 pixels in size (the radius, the half-side, and the distance from
+  centre to corner). Each is drawn clockwise from wherever the cursor is when the pen goes down.
+- **The network feels its own hand:**
+  - The cursor's position relative to the centre comes in on 4 lines (right, left, up, down). Each line carries a
+    non-negative current: the distance in that direction ÷ 32.
+  - One more line carries whether the pen is down.
+  - Carrying one smooth number on a pair of lines, as a level, is fine; level coding goes wrong only with many
+    separate symbols.
+- **Outputs:**
+  - Pen down or up.
+  - Velocity, taken from two pairs of output nodes: speed right = VMAX × (v_right − v_left) ÷ V_S, and the same for
+    up.
+  - The pairs work like the Pico bridge: a node's voltage away from rest sets speed, with a small dead band. A
+    trained circuit therefore maps straight onto the board.
+- **Text:**
+  - One line per character, as now.
+  - Heard and said are told apart as in the stream's shared lanes: one set of letter lines, plus flags for who said
+    each letter.
+
+## Practice
+
+There are two kinds of episode, never mixed in one episode.
+
+**Drawing episodes.**
+
+- The request uses real shape words only: "draw a circle." It then draws, lifts the pen, and stays quiet.
+- Practice is closed loop from the start:
+  - the network drives its own cursor, with the chance of it doing so rising to 0.8 (as in the vision rerun);
+  - the teacher's answer for whatever state is reached is the velocity towards a point 3 pixels ahead along the
+    shape, measured from the nearest point past the progress made so far.
+
+**Text episodes.**
+
+- 1-3 definitions with made-up words, in random order, then a question. For example: "a blick is a circle. a dax is
+  a square. what is a dax?" It answers "a square."
+- The made-up words are new in every episode, built from syllables. A held-out set of them never appears in
+  practice.
+- Each seed also gets three **fixed** made-up words, chosen at random:
+  - they are defined in many text episodes;
+  - they are also asked about with no definition present, so the facts have to be learned into the network itself;
+  - they never appear in a drawing episode.
+- A fourth fixed word appears in text but is never defined. It is the control.
+
+**Two practice conditions:**
+
+- **Silent:** in drawing episodes it just draws.
+- **Says first:** in drawing episodes it first says what it will draw ("a circle."), then draws. It hears its own
+  words, as in the stream.
+
+## Tests
+
+All tests run closed loop.
+
+**Scoring a drawing:**
+
+- Take the path drawn while the pen is down, and resample and scale it with `resample` from the project's
+  `app/shapes.py` (unchanged).
+- Compare it with the three shape templates, from every start point and in both directions. Its label is the
+  nearest shape.
+- It is **good** if it closes within 10% of its size, and its mean distance from the template is within 0.15 of unit
+  size.
+
+**The tests:**
+
+- **P (practised):** "draw a circle", "draw a square", "draw a triangle".
+- **T (text):** with held-out made-up words, "what is a dax?". The answer has to name the right shape
+  (`answer.mentions`).
+- **X1 (crossing, in context):** "a blick is a circle. a dax is a square. a wug is a triangle. draw a dax." It uses
+  held-out words, with the definitions in random order. Chance is 33%.
+- **X2 (crossing, from memory):** "draw a [fixed word]." Chance is 33%.
+
+**Controls (reported, not marked):**
+
+- Of the wrong X1 drawings, the share that match the shape defined last, or the shape defined first.
+- What it draws for "draw a [never-defined word]".
+- In the says-first condition, how often what it says matches what it then draws. This checks whether what it says
+  about its own action is true, which is entry 31's question.
+
+## Marks (every seed)
+
+- **V (validity):**
+  - P correct and good at least 90% of the time;
+  - T correct at least 80% of the time.
+  - If V fails, the crossing is not judged.
+- **X1:** correct and good at least 70% of the time.
+- **X2:** correct and good at least 60% of the time.
+
+## Arms and predictions (chance of passing)
+
+Arms:
+
+- circuit E, with the inputs and outputs above, and its notebook and copy path as they are;
+- the GRU with the copy path (H), with the same inputs and outputs, as the ceiling.
+
+Each arm runs in both conditions, silent and says first.
+
+| | V | X1 says first | X1 silent | X2 says first | X2 silent |
+|---|---|---|---|---|---|
+| H | 80% | 50% | 15% | 30% | 10% |
+| circuit E | 45% | 35% | 10% | 20% | 5% |
+
+Why silent is predicted to be so much harder:
+
+- In both E and H, the copy path adds to the output letters, not back into the network's state.
+- So in the silent condition, the network itself has to carry "square" from the definition into the drawing, and it
+  never practised that.
+- Saying first gives a route that was practised on both sides: the text skill produces "a square.", and hearing
+  "a square" just before drawing is the drawing skill's own cue.
+
+If says-first passes and silent fails, the crossing works through the network's own words, a kind of inner speech.
+That would be a real result, and a hint for design: let it talk to itself.
+
+Why the circuit's numbers are lower: drawing with a circuit has not been shown yet. The vision results came from a
+GRU, and circuit E learns more slowly.
+
+## Order, seeds and cost
+
+**Order:**
+
+1. H, silent and says first, seed 1. Under an hour each.
+2. Circuit E, both conditions, seed 1.
+3. Seeds 2 and 3, only for conditions whose seed 1 passes V.
+
+**Cost:** circuit episodes are about 150-300 ticks. Time per update is measured in the selftest; we expect 3-5 h a
+run.
+
+**One declared revision:** if V fails on drawing alone, double the drawing practice, nothing else changed.
+
+## Code plan
+
+- A new `crossing.py`, importing `remember.py`, `answer.py` and the project's `app/shapes.py` unchanged.
+  - The circuit with the extra lines is a subclass inside `crossing.py`.
+  - Networks are kept beside the repository, in `~/Documents/data/crossing`, never in it.
+- Selftest first:
+  - the scorer labels the teacher's drawings correctly 100% of the time, and with small random pushes added, at
+    least 98%;
+  - the teacher, driving in closed loop, scores P = 100%;
+  - held-out words never appear in practice;
+  - fixed words never appear in drawing episodes;
+  - the copy path cannot see ahead (the same check as before).

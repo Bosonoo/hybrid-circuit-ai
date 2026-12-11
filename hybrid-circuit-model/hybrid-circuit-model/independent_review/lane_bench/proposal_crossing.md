@@ -6,6 +6,8 @@ Status: **proposal only, not approved to run.** The owner asked for it to be wri
   proposals is the owner's to set.
 - Before any code: copy the marks and predictions below into a new `pass_marks_crossing.txt`, time-stamped, as
   usual.
+- (1:19 pm) Human-drawn shapes and a second stage taught by PenGPT were added at the end, at the owner's request.
+  The addition changes the practice paths and how the scorer's thresholds are set. Read it before copying the marks.
 
 ## The question
 
@@ -169,3 +171,97 @@ run.
   - held-out words never appear in practice;
   - fixed words never appear in drawing episodes;
   - the copy path cannot see ahead (the same check as before).
+
+## Added 11 December, 1:19 pm: human-drawn shapes and a PenGPT teacher (the owner asked for them)
+
+This comes from the owner's idea of distilling PenGPT into the circuit, or using it to make a cursor dataset.
+
+**What PenGPT is.** A small transformer by Sam Greydanus (November 2026) that draws handwriting and sketches as pen
+movements: steps in 8 directions, plus pen up and pen down.
+
+- Its sketches are guided by a SigLIP 2 embedding of a typed prompt.
+- It was trained on about 478,000 sketches and 496,000 handwritten words from 10 public datasets.
+- Its handwriting strokes were reconstructed from scans, so their order is guessed.
+- Code and weights are public; its datasets are not.
+
+**Not distilled.**
+
+- Teaching the circuit LFM3's answers made it recite its practice pairs and get 0 of 6 new questions right (exp9).
+- Matching a teacher's soft probabilities hurts the circuit (exp4).
+- PenGPT's prompts pass through another model's understanding of words and pictures.
+- A fixed set of its drawings would only be more recordings to copy: the copycat problem the vision bench fixed with
+  closed-loop practice.
+
+So PenGPT appears below only as a teacher during practice, and the circuit draws alone in every test.
+
+### Stage 1 changes: human-drawn circles, squares and triangles
+
+**Data.**
+
+- The raw files of Google's Quick, Draw! dataset for the categories circle, square and triangle. People drew them
+  with a mouse or a finger in a browser, and the raw files keep each stroke's timing.
+- Only drawings the game recognised are used, split at random into practice and test.
+- Before downloading:
+  - the size of each file is stated to the owner, and the download needs the owner's OK;
+  - the licence is checked;
+  - the files are kept beside the repository, in `~/Documents/data/crossing`, never in it.
+- The owner's own mouse drawings, recorded with the project's drawing page (`app/server.py`), form a second test set
+  if the owner wants to make them.
+
+**Practice paths.**
+
+- Half of the drawing episodes follow a human drawing, scaled to the shape's size and drawn from wherever the cursor
+  is, at the human's own speed (from the timestamps, capped at 2.5 pixels a tick). The other half follow the perfect
+  templates, as before.
+- The closed-loop teacher is unchanged: the velocity towards a point 3 pixels ahead along the path, from the nearest
+  point past the progress made so far. It can still answer from any state the circuit reaches, so a human path gives
+  human shape and rhythm without the copycat problem.
+
+**Scorer thresholds.**
+
+- Before any training, the "good" thresholds (how closely a drawing must close, and its mean distance from the
+  template) are set so that 90% of the recognised human practice drawings of each shape count as good.
+- Those numbers are then written into the pass-marks file.
+- A further selftest: the scorer labels the human test drawings with the shape the person was asked for at least 90%
+  of the time.
+
+**Reported:** how close the circuit's drawings come to the human test drawings in speed and smoothness, and to the
+owner's own drawings if recorded.
+
+### Stage 2 (later): recognisable doodles, with PenGPT as the live teacher
+
+- **When:** only after stage 1 passes V, and the circuit has passed the vision bench's pointer marks
+  (`proposal_circuit_pointer.md`). This is research entry 6: "draw a named simple shape, then a recognisable doodle".
+  It is also where the rented GPUs of entry 24 are meant to go.
+- **Categories:** 5 categories that PenGPT draws well, chosen from a sheet of its drawings and fixed in the
+  pass-marks file before any practice. Examples would be house, tree, star, fish and cup.
+- **Practice, closed loop:**
+  - The circuit's strokes so far are turned into PenGPT's steps.
+  - PenGPT, prompted with the category, gives the next step.
+  - The circuit is trained to make that step from the state it actually reached, with the chance of it driving
+    rising to 0.8, as on the vision bench.
+  - The circuit hears the category word through its own text lanes. PenGPT's prompt model is used only by the
+    teacher, during practice.
+- **Output:** velocity, as in stage 1. PenGPT's step becomes a velocity target: its direction × one grid step per
+  tick.
+- **Scoring:**
+  - A small classifier for the 5 categories, trained here on Quick, Draw! drawings, with its accuracy on held-out
+    human drawings reported. It only scores; it is never part of the circuit.
+  - A sheet of 20 drawings per category for the owner to judge (reported).
+- **Marks:**
+  - D0 (the teacher is good enough): PenGPT continuing from human half-drawings that have small random pushes added
+    is recognised at least 80% as often as clean human drawings. A teacher that cannot recover from wobbles cannot
+    correct the circuit, so if D0 fails, stage 2 is not run.
+  - D1: the circuit's own drawings are recognised at least 70% as often as human drawings, averaged over the 5
+    categories.
+  - D2: asked in words, it draws the named category (the classifier's label matches) at least 70% of the time.
+- **Predictions:**
+  - D0: 60%.
+  - D1: 20% for the circuit, 35% for H.
+  - D2: 15% for the circuit, 30% for H.
+- **One declared revision:** if V (drawing alone) fails with velocity outputs, switch to 10 key outputs (8
+  directions, pen up and pen down), PenGPT's own steps.
+  - Research entry 16: the circuit reads out one key per symbol at 97-100%, against 71-89% for dials.
+  - Nothing else changes.
+- **Cost:** PenGPT is queried once per step of its own, with its earlier work cached. The time per practice update is
+  measured in a selftest before the run.

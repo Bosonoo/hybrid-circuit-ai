@@ -41,3 +41,32 @@ NOTE 6:25 pm (H0 selftest PASS before training):
   R alone matches exact exponential rate K*R, existing teacher scores V2=100.0% bell=-0.209 leap=0.922 dj=614.1,
   H0 S-mj teacher PASS (V2=100.0%, bell=0.968, leap=0.112, dj=769.0),
   H0 spring-hand teacher PASS (V2=100.0%, bell=0.964, leap=0.115, dj=720.6).
+
+RESULT Arm S baseline re-eval on PC checkpoints (12 December 2026, 3:23 am; vision_hand.py eval_S; results/spring_hand/test/S_s1..3.json)
+  seed  clean V2   clean V3  bell    leap   dj_med  | 2% noise V2  2% noise dj_med | 2% offset idle drift
+  s1    99.48%     98.59%    -0.222  0.928  1195.1  | 99.48%       7387.2          | 13.666 px
+  s2    99.87%     98.48%    -0.225  0.912  1270.3  | 99.74%       8540.0          | 11.537 px
+  s3    99.61%     98.69%    -0.227  0.925  1269.8  | 99.36%       7464.3          | 11.391 px
+  (Arms S-mj and H seeds 1-3 run on Modal per MODAL_RUNS_12_DEC.md; H1 and H2 will be judged once Modal copies results here.)
+
+RESULT Part A complete (Modal S-mj & H + PC S comparison; 12 December 2026, 3:28 am; results/spring_hand/modal_digest.txt & S_s1..3.json)
+  Modal NVIDIA L4 (3,000 upd, K=50/s; 200 streams x 30 s) vs PC RTX 3070 baseline S (re-eval on existing checkpoints):
+  arm   seed | clean V2  V1stop   V3     bell    leap   dj_med    | 2% noise V2  dj_med       | 2% offset V2  drift px
+  S     1-3  | 99.5-99.9 0.50px   98.5-7 -0.225  0.922    1,245   | 99.4-99.7%       7,797    |  8.2-12.5%    11.4-13.7 px  (PC)
+  S-mj  1-3  | 99.3-99.6 0.49-53  95.2-8 +0.830  0.307   66,447   | 98.8-99.6%     191,417    | 10.3-21.1%    16.1-16.8 px  (Modal)
+  H     1-3  | 99.5-99.7 0.40-44  98.6-9 +0.301  0.368   94,099   | 98.8-99.7%   1,725,926    | 30.3-53.8%    13.9-16.0 px  (Modal)
+
+  FINAL PART A MARKS (all 3 seeds):
+  - H0 (hand can be driven): PASS (selftest 11 Dec 6:25 pm; S-mj bell=0.968, H bell=0.964).
+  - H1 (spring hand points as well): PASS on all 3 seeds (V2 99.47-99.73%, V1_stop 0.395-0.437 px, V3 98.56-98.89%).
+  - H2 (smoother on noisy lines, H dj <= 0.5 * S-mj dj at 2% noise): FAIL ON ALL 3 SEEDS (ratios 4.80x, 12.63x, 9.73x
+       worse than S-mj! Fast springs K=50/s convert 2% line noise straight into position jitter, whereas speed control
+       integrates/smooths it).
+  - Reported comparisons (completing PC vs Modal):
+    - S-mj clean bell (0.830 mean) beats S (-0.225 mean) by +1.055 (prediction >= 0.2: RIGHT! Teaching velocity control
+      with a minimum-jerk teacher gives human-like bell reaches with leap 0.31 vs 0.92 while keeping V2=99.5%).
+    - Clean H bell (0.301 mean) does NOT beat S-mj (0.830 mean; prediction 35%: WRONG).
+    - Constant 2% offset breaks both (14-17 px idle drift), though H retains higher V2 (30-54% vs 10-21%).
+  - Declared revision (K=100/s) does NOT trigger (H1 passed). Part B (circuit spring hand) is NOT recommended given H2's
+    decisive failure unless the owner specifically wants it; velocity control with a minimum-jerk teacher (S-mj) is the
+    clear winner for v1 mouse motion.

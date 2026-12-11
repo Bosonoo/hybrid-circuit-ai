@@ -89,3 +89,29 @@ RESULT H-dt (fair event-driven GRU rival, 3 seeds; 11 December 2026, 10:38 pm; t
   - Honest takeaway: Circuit E's RC settling beats a naive ticking GRU (H) at 60 s, but an event-driven GRU with a
     single log(dt) input (H-dt) beats Circuit E on accuracy (+13 pts), silence compute (0 vs 12,000 steps), and irregular
     typing rhythm (+43-71 pts). Physical time alone does NOT give Circuit E an advantage over H-dt on turn-based conversation.
+
+RESULT layered L2 seed 1 (C1 follow-up on fastest layered circuit; 12 December 2026, 3:55 am; probes_10_11_dec/layered_timing_eval.py; results/timing/timing_layered_L2_s1.json)
+  Note: per proposal_before_v1.md C1, evaluated layered_turns12_L2_s1.pt (7/7 conversation champion, W=262, gpn=2,
+  log-spaced C in [0.002, 2.0] s, zero intra-layer recurrence) unchanged on the exact same timing.py benchmark.
+
+  model / mode                 pause=0s (pair/ns/fol)   pause=1s (pair/ns/fol)   pause=5s (pair/ns/fol)   pause=20s (pair/ns/fol)  pause=60s (pair/ns/fol)  slow_typing(20-200ms)
+  L2_s1 normal (S=4)           85.28 / 70.61 / 66.24    85.28 / 72.81 / 61.97    88.30 / 77.19 / 61.11    84.15 / 75.00 / 52.14    30.57 / 19.30 / 20.51    pair=61.13% (words=93.8%)
+  L2_s1 skip (<=12 steps)      —                        78.87 / 71.05 / 62.39    88.30 / 79.39 / 58.12    87.17 / 80.26 / 49.15    45.66 / 32.02 / 20.94    —
+  L2_s1 rate S=1 (dt=20ms)     11.32 / 10.09 /  2.56    12.83 / 10.96 /  2.56    —                        —                        —                        —
+  L2_s1 rate S=8 (dt=2.5ms)    83.02 / 69.30 / 65.81    84.15 / 75.00 / 64.10    —                        —                        —                        —
+  L2_s1 rate S=16 (dt=1.25ms)  81.89 / 68.86 / 62.39    84.53 / 69.30 / 60.26    —                        —                        —                        —
+
+  Marks judged on L2 seed 1:
+  - R1 (rate, S=8 & S=16 within 3 pts of S=4): FAIL (narrowly at S=16 0s: -3.39 pts [81.89 vs 85.28]; S=8 passes both
+       0s [-2.26] and 1s [-1.13], and S=16 passes at 1s [-0.75]; S=1 collapses to 11.3% / 12.8%).
+  - R2 (skip, within 3 pts of normal at 1s & 5s): FAIL at 1s (-6.41 pts: 78.87% vs 85.28%), though MUCH stronger than
+       dense E (-31.7 pts at 1s) and exact/superior at 5-20s (5s: 88.30% vs 88.30% [0.00 diff]; 20s: 87.17% vs 84.15%
+       [+3.02 pts]; 60s: 45.66% vs 30.57% [+15.09 pts]).
+  - R3 (long pauses, 20s & 60s within 5 pts of 1s): FAIL at 60s. Holds solidly through 20s (84.15% vs 85.28%, -1.13 pts),
+       then collapses to 30.57% at 60s (-54.71 pts) because feedforward L2 has no intra-layer feedback and cap_hi=2.0s,
+       so node voltages relax past ~30-40s of silence.
+  - R4 (beats H-dt by >= 10 pts at 60s): FAIL (30.57% vs H-dt 87.92-91.70%).
+  - Striking bonus on unpractised slow typing (20-200 ms gaps): L2 achieves 61.13% (93.8% real words, 6.0% loops),
+       matching H-dt (46.0-74.3%) and crushing dense Circuit E (3.02%) and plain ticking GRU H (0.00-0.38%) by ~60 pts!
+       Log-spaced capacitances (0.002-2.0s) in feedforward layers make L2 naturally tolerant of irregular typing rhythm,
+       even without practising slow typing — yet H-dt still dominates at 60s pauses with 0 silence steps.

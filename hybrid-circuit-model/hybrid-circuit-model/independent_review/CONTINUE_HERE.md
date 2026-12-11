@@ -1,5 +1,7 @@
 # Hand-over: where the work stood on 5 December 2026, 10:35 am
 
+> **11 December 2026: the newest hand-over is [HANDOFF_GEMINI_11_DEC.md](HANDOFF_GEMINI_11_DEC.md). Read it first.**
+
 Written by the reviewing agent at the end of its session, for whoever continues: the project owner, the other agent, or a new session on another computer. Everything needed is in this folder. Read this page, then [ARCHITECTURE_AND_PLAN.md](ARCHITECTURE_AND_PLAN.md).
 
 ## In short

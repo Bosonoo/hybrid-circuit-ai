@@ -99,3 +99,30 @@ RESULT revision (practice with the network at the controls), seed 1 (11:48 am; r
   runs). The circuit follows once three seeds agree.
 - 11:50 am: the look runs of seeds 2 and 3 stopped at once on a 1.8 GB card-memory cap (seed 1 had 2 GB); restarted at 2 GB, nothing else changed.
 - 12:01 pm: with four vision runs and circuit E's 12-turn stage together, the card was full (7.7 GB) and none of the vision runs reached update 100 in 12 minutes (each tick of practice waits on the card). I stopped the four vision runs (no update kept); they rerun, unchanged, when circuit E has finished.
+
+RESULT revision, seeds 2 and 3 (3:08 pm; results/vision/test/*_dagger_s[123].json; 200 test streams of 30 s, closed loop from blank; seed 1 shown beside)
+  way of seeing      seed  V1 moving   V1 after stop  V1 power-on  V2 hit in 2 s  V2 med / dir    V2s at power-on  V3 quiet
+  mark                     <= 1.0      <= 1.0         -            >= 90%         -               >= 90%           >= 90%
+  floor (latest changes)   1.05-1.11   3.12-3.27      -
+  (b) events          1    1.018 x     0.500 ok       10.275       99.48% ok      440 ms / 0.989  0.0% x           98.59% ok
+  (b) events          2    1.032 x     0.501 ok       10.259       99.87% ok      440 ms / 0.990  0.0% x           98.48% ok
+  (b) events          3    1.033 x     0.503 ok       10.284       99.61% ok      440 ms / 0.988  0.0% x           98.69% ok
+  (c) look + events   1    0.882 ok    0.521 ok        9.301       98.70% ok      440 ms / 0.993  0.0% x           92.77% ok
+  (c) look + events   2    0.953 ok    0.547 ok        9.788       99.35% ok      440 ms / 0.992  0.0% x           95.51% ok
+  (c) look + events   3    0.917 ok    0.506 ok       10.050       99.48% ok      440 ms / 0.993  0.0% x           93.57% ok
+- All four runs finished cleanly without OOM (12:46 pm to 3:05 pm, pool_vision_dagger_s23.log, exit=0 on all four).
+- Marks that hold at ALL THREE SEEDS (rule: every seed must pass):
+  - (b) events passes 3 of 5: V1 after stop (0.500-0.503 px), V2 reaching (99.48-99.87%, mean 99.65%), V3 quiet
+    (98.48-98.69%). Fails 2 of 5 on every seed: V1 moving (1.018-1.033 px, misses 1.0 px narrowly) and V2s at
+    power-on (0.0% on all three seeds).
+  - (c) look + events passes 4 of 5: V1 moving (0.882-0.953 px), V1 after stop (0.506-0.547 px), V2 reaching
+    (98.70-99.48%, mean 99.18%), V3 quiet (92.77-95.51%). Fails 1 of 5 on every seed: V2s at power-on (0.0% on
+    all three seeds).
+- Median time to a hit is 440 ms on every seed of both (b) and (c) (the teacher's own time), and paths are
+  0.988-0.993 straight.
+- Every single mark agrees across all three seeds. (b) events is consistently quieter (98.5-98.7% against
+  92.8-95.5%) and slightly higher on reaching (99.5-99.9% against 98.7-99.5%), while (c) look + events keeps V1
+  moving under 1.0 px on every seed (0.88-0.95 px against 1.02-1.03 px) but still cannot see a target already
+  present at power-on (0.0% on all three seeds).
+- The three-seed agreement condition for the circuit vision step (proposal_circuit_pointer.md) is met; awaiting
+  the owner's go-ahead on which proposal to run next.

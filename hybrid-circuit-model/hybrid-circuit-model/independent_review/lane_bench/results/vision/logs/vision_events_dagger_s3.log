@@ -1,2 +1,35 @@
 12:46:19 all events_dagger seed 3
 vision events s3: 2,805,893 trainable; 3000 updates of 32 streams x 512 ticks
+12:49:00 update   100/3000  move 0.2586 (93.89% right)  velocity 0.2571  position 7.79 px  1.59 s/update
+12:52:29 update   200/3000  move 0.2537 (91.71% right)  velocity 0.2397  position 3.46 px  1.84 s/update
+12:56:06 update   300/3000  move 0.3095 (89.49% right)  velocity 0.1357  position 3.12 px  1.95 s/update
+12:59:35 update   400/3000  move 0.3532 (87.43% right)  velocity 0.1126  position 2.38 px  1.98 s/update
+13:03:00 update   500/3000  move 0.3492 (85.82% right)  velocity 0.1560  position 2.26 px  2.00 s/update
+13:06:28 update   600/3000  move 0.3265 (86.13% right)  velocity 0.1529  position 1.92 px  2.01 s/update
+13:10:07 update   700/3000  move 0.2350 (88.08% right)  velocity 0.1138  position 1.92 px  2.04 s/update
+13:14:00 update   800/3000  move 0.1745 (90.18% right)  velocity 0.0725  position 1.72 px  2.07 s/update
+13:17:58 update   900/3000  move 0.1424 (92.02% right)  velocity 0.0509  position 1.42 px  2.11 s/update
+13:22:12 update  1000/3000  move 0.1339 (92.94% right)  velocity 0.0505  position 1.35 px  2.15 s/update
+13:26:25 update  1100/3000  move 0.1187 (93.73% right)  velocity 0.0425  position 1.19 px  2.19 s/update
+13:30:36 update  1200/3000  move 0.1163 (93.59% right)  velocity 0.0489  position 1.16 px  2.21 s/update
+13:34:40 update  1300/3000  move 0.1122 (93.63% right)  velocity 0.0490  position 1.16 px  2.23 s/update
+13:38:50 update  1400/3000  move 0.1095 (93.58% right)  velocity 0.0475  position 1.10 px  2.25 s/update
+13:43:10 update  1500/3000  move 0.1073 (94.01% right)  velocity 0.0519  position 1.02 px  2.27 s/update
+13:47:01 update  1600/3000  move 0.1062 (93.99% right)  velocity 0.0426  position 0.98 px  2.28 s/update
+13:51:04 update  1700/3000  move 0.0989 (94.72% right)  velocity 0.0376  position 0.86 px  2.28 s/update
+13:54:57 update  1800/3000  move 0.0974 (94.95% right)  velocity 0.0475  position 0.85 px  2.29 s/update
+13:59:55 update  1900/3000  move 0.0963 (94.98% right)  velocity 0.0570  position 0.82 px  2.32 s/update
+14:04:41 update  2000/3000  move 0.0980 (94.77% right)  velocity 0.0362  position 0.85 px  2.35 s/update
+14:09:43 update  2100/3000  move 0.0933 (95.35% right)  velocity 0.0511  position 0.77 px  2.38 s/update
+14:14:15 update  2200/3000  move 0.0880 (95.87% right)  velocity 0.0390  position 0.75 px  2.40 s/update
+14:19:17 update  2300/3000  move 0.0882 (95.74% right)  velocity 0.0422  position 0.73 px  2.42 s/update
+14:25:47 update  2400/3000  move 0.0877 (95.82% right)  velocity 0.0430  position 0.72 px  2.49 s/update
+14:31:55 update  2500/3000  move 0.0886 (95.79% right)  velocity 0.0474  position 0.71 px  2.53 s/update
+14:38:25 update  2600/3000  move 0.0870 (95.83% right)  velocity 0.0427  position 0.70 px  2.59 s/update
+14:43:44 update  2700/3000  move 0.0855 (95.94% right)  velocity 0.0544  position 0.71 px  2.61 s/update
+14:49:48 update  2800/3000  move 0.0821 (96.29% right)  velocity 0.0447  position 0.67 px  2.65 s/update
+14:55:05 update  2900/3000  move 0.0828 (96.25% right)  velocity 0.0471  position 0.66 px  2.66 s/update
+14:59:56 update  3000/3000  move 0.0797 (96.40% right)  velocity 0.0471  position 0.68 px  2.67 s/update
+trained
+[vision events_dagger s3] {"V1_err_moving_px": 1.033, "V1_err_after_stop_px": 0.503, "V1_err_power_on_px": 10.284, "floor_moving_px": 1.058, "floor_after_stop_px": 3.138, "floor_power_on_px": 0.0, "V2_hit_within_2s_pct": 99.61, "V2_targets": 776, "V2_median_ms": 440.0, "V2_directness": 0.988, "V2s_hit_within_2s_pct": 0.0, "V2s_targets": 53, "V3_quiet_pct": 98.69, "V3_stretches": 919, "mode": "events_dagger", "seed": 3, "test_streams": 200, "test_seconds": 30.0, "run_seconds": 26.774996899999678}
+exit=0

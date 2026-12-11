@@ -461,8 +461,26 @@ The networks reach targets in a median of 0.44 s, as fast as the teacher, on nea
 - **Its one blind spot is real.** Changes cannot show something that was already there and never moves. One plain
   look at power-on did not fix that, for the same reason (a).
 
-Seeds 2 and 3 of (b) and (c) are running now. If they agree, the next step is the same test with the circuit
-instead of the GRU, and then one real input: the actual screen through `dxcam`, turned into changes.
+**Three-seed check (finished 3:05 pm):** seeds 2 and 3 agree with seed 1 on every single mark.
+
+| way of seeing | seed | V1 moving (≤1.0 px) | V1 after stop (≤1.0 px) | V2 hit in 2 s (≥90%) | V2 median / straightness | V2s at power-on (≥90%) | V3 quiet (≥90%) |
+|---|---|---|---|---|---|---|---|
+| (b) events | 1 | 1.018 ✘ | 0.500 ✔ | 99.48% ✔ | 440 ms / 0.989 | 0% ✘ | 98.59% ✔ |
+| (b) events | 2 | 1.032 ✘ | 0.501 ✔ | 99.87% ✔ | 440 ms / 0.990 | 0% ✘ | 98.48% ✔ |
+| (b) events | 3 | 1.033 ✘ | 0.503 ✔ | 99.61% ✔ | 440 ms / 0.988 | 0% ✘ | 98.69% ✔ |
+| (c) look + events | 1 | 0.882 ✔ | 0.521 ✔ | 98.70% ✔ | 440 ms / 0.993 | 0% ✘ | 92.77% ✔ |
+| (c) look + events | 2 | 0.953 ✔ | 0.547 ✔ | 99.35% ✔ | 440 ms / 0.992 | 0% ✘ | 95.51% ✔ |
+| (c) look + events | 3 | 0.917 ✔ | 0.506 ✔ | 99.48% ✔ | 440 ms / 0.993 | 0% ✘ | 93.57% ✔ |
+
+- **Marks passing at all three seeds:** `(b) events` passes 3 of 5 (`V1 after stop`, `V2`, `V3`) and misses `V1 moving`
+  narrowly on every seed (1.018–1.033 px) plus `V2s` (0%). `(c) look + events` passes 4 of 5 (`V1 moving`,
+  `V1 after stop`, `V2`, `V3`) and still fails `V2s` (0% on every seed).
+- `(b) events` stays quieter across all three seeds (98.5–98.7% against 92.8–95.5%) and reaches 99.5–99.9% of
+  targets (mean 99.65%), with median hit time 440 ms and 0.988–0.993 path straightness on every run.
+
+Because all three seeds agree, the vision bench is ready for the next step: the same test with the circuit instead
+of the GRU (`proposal_circuit_pointer.md`), and then one real input: the actual screen through `dxcam`, turned into
+changes.
 
 ### 7.4 Proposals written today in a side chat (written up, not run)
 

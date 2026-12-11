@@ -1,2 +1,35 @@
 12:46:19 all look_dagger seed 3
 vision look s3: 3,985,541 trainable; 3000 updates of 32 streams x 512 ticks
+12:49:11 update   100/3000  move 0.2457 (94.05% right)  velocity 0.2560  position 8.06 px  1.70 s/update
+12:52:52 update   200/3000  move 0.2574 (91.81% right)  velocity 0.2578  position 3.32 px  1.96 s/update
+12:56:43 update   300/3000  move 0.3080 (89.62% right)  velocity 0.1309  position 3.01 px  2.07 s/update
+13:00:21 update   400/3000  move 0.3407 (87.85% right)  velocity 0.1079  position 2.31 px  2.10 s/update
+13:03:59 update   500/3000  move 0.3366 (86.21% right)  velocity 0.1455  position 2.09 px  2.12 s/update
+13:07:44 update   600/3000  move 0.3116 (86.55% right)  velocity 0.1618  position 1.93 px  2.14 s/update
+13:11:42 update   700/3000  move 0.2297 (87.72% right)  velocity 0.1154  position 2.01 px  2.17 s/update
+13:15:56 update   800/3000  move 0.1810 (89.48% right)  velocity 0.0875  position 1.69 px  2.22 s/update
+13:20:09 update   900/3000  move 0.1498 (91.81% right)  velocity 0.0583  position 1.47 px  2.25 s/update
+13:24:38 update  1000/3000  move 0.1302 (93.02% right)  velocity 0.0484  position 1.36 px  2.30 s/update
+13:29:05 update  1100/3000  move 0.1195 (93.62% right)  velocity 0.0424  position 1.16 px  2.33 s/update
+13:33:24 update  1200/3000  move 0.1111 (93.90% right)  velocity 0.0300  position 1.05 px  2.35 s/update
+13:37:42 update  1300/3000  move 0.1095 (93.75% right)  velocity 0.0429  position 1.02 px  2.37 s/update
+13:42:19 update  1400/3000  move 0.1143 (93.47% right)  velocity 0.0439  position 1.03 px  2.40 s/update
+13:46:26 update  1500/3000  move 0.1081 (93.75% right)  velocity 0.0379  position 0.97 px  2.40 s/update
+13:50:41 update  1600/3000  move 0.1071 (94.02% right)  velocity 0.0503  position 0.99 px  2.41 s/update
+13:54:46 update  1700/3000  move 0.1024 (94.34% right)  velocity 0.0443  position 0.89 px  2.42 s/update
+13:59:59 update  1800/3000  move 0.0984 (94.68% right)  velocity 0.0309  position 0.87 px  2.45 s/update
+14:05:01 update  1900/3000  move 0.1000 (94.42% right)  velocity 0.0478  position 0.88 px  2.48 s/update
+14:10:17 update  2000/3000  move 0.0929 (95.33% right)  velocity 0.0358  position 0.75 px  2.52 s/update
+14:15:06 update  2100/3000  move 0.0890 (95.42% right)  velocity 0.0321  position 0.77 px  2.54 s/update
+14:21:09 update  2200/3000  move 0.0857 (95.86% right)  velocity 0.0279  position 0.71 px  2.59 s/update
+14:27:33 update  2300/3000  move 0.0896 (95.54% right)  velocity 0.0543  position 0.75 px  2.64 s/update
+14:34:17 update  2400/3000  move 0.0880 (95.65% right)  velocity 0.0402  position 0.71 px  2.70 s/update
+14:40:31 update  2500/3000  move 0.0837 (95.94% right)  velocity 0.0323  position 0.67 px  2.74 s/update
+14:46:28 update  2600/3000  move 0.0833 (96.03% right)  velocity 0.0332  position 0.64 px  2.77 s/update
+14:52:51 update  2700/3000  move 0.0852 (95.90% right)  velocity 0.0360  position 0.66 px  2.81 s/update
+14:57:51 update  2800/3000  move 0.0826 (96.17% right)  velocity 0.0369  position 0.67 px  2.82 s/update
+15:01:55 update  2900/3000  move 0.0812 (96.22% right)  velocity 0.0391  position 0.64 px  2.80 s/update
+15:05:00 update  3000/3000  move 0.0830 (96.15% right)  velocity 0.0395  position 0.63 px  2.77 s/update
+trained
+[vision look_dagger s3] {"V1_err_moving_px": 0.917, "V1_err_after_stop_px": 0.506, "V1_err_power_on_px": 10.05, "floor_moving_px": 1.054, "floor_after_stop_px": 3.166, "floor_power_on_px": 0.0, "V2_hit_within_2s_pct": 99.48, "V2_targets": 776, "V2_median_ms": 440.0, "V2_directness": 0.993, "V2s_hit_within_2s_pct": 0.0, "V2s_targets": 53, "V3_quiet_pct": 93.57, "V3_stretches": 918, "mode": "look_dagger", "seed": 3, "test_streams": 200, "test_seconds": 30.0, "run_seconds": 19.53277109999908}
+exit=0

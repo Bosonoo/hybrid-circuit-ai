@@ -1,0 +1,115 @@
+﻿layered L2 s1: W=262, gpn=2, active=2,087,054, tf32=False, mm=None
+
+=== Stage turns: 1750 updates, lr 0.02, chunk 16 ===
+  22:45:19 turns upd   50/1750 train=4.509 bpc 5.81 s/upd   4.8 min
+  22:49:33 turns upd  100/1750 train=3.292 bpc 5.45 s/upd   9.1 min
+  22:54:43 turns upd  150/1750 train=2.555 bpc 5.70 s/upd  14.2 min
+  22:58:58 turns upd  200/1750 train=2.235 bpc 5.55 s/upd  18.5 min
+  23:03:46 turns upd  250/1750 train=2.003 bpc 5.59 s/upd  23.3 min
+  23:08:00 turns upd  300/1750 train=1.826 bpc 5.51 s/upd  27.5 min
+  23:13:03 turns upd  350/1750 train=1.721 bpc 5.59 s/upd  32.6 min
+  23:17:09 turns upd  400/1750 train=1.640 bpc 5.50 s/upd  36.7 min
+  23:22:01 turns upd  450/1750 train=1.571 bpc 5.54 s/upd  41.6 min
+  23:26:15 turns upd  500/1750 train=1.498 bpc 5.49 s/upd  45.8 min
+  23:30:36 turns upd  550/1750 train=1.446 bpc 5.47 s/upd  50.1 min
+  23:34:52 turns upd  600/1750 train=1.406 bpc 5.44 s/upd  54.4 min
+  23:39:31 turns upd  650/1750 train=1.362 bpc 5.45 s/upd  59.1 min
+  23:43:17 turns upd  700/1750 train=1.333 bpc 5.38 s/upd  62.8 min
+  23:47:29 turns upd  750/1750 train=1.302 bpc 5.36 s/upd  67.0 min
+  23:51:16 turns upd  800/1750 train=1.270 bpc 5.31 s/upd  70.8 min
+  23:55:24 turns upd  850/1750 train=1.246 bpc 5.29 s/upd  74.9 min
+    held out: 1.3226 bits/char
+  23:59:28 turns upd  900/1750 train=1.244 bpc 5.27 s/upd  79.0 min
+  00:03:42 turns upd  950/1750 train=1.217 bpc 5.26 s/upd  83.2 min
+  00:07:21 turns upd 1000/1750 train=1.187 bpc 5.21 s/upd  86.9 min
+  00:11:16 turns upd 1050/1750 train=1.181 bpc 5.19 s/upd  90.8 min
+  00:15:20 turns upd 1100/1750 train=1.169 bpc 5.17 s/upd  94.9 min
+  00:19:11 turns upd 1150/1750 train=1.157 bpc 5.15 s/upd  98.7 min
+  00:22:38 turns upd 1200/1750 train=1.151 bpc 5.11 s/upd 102.2 min
+  00:27:29 turns upd 1250/1750 train=1.139 bpc 5.14 s/upd 107.0 min
+  00:31:29 turns upd 1300/1750 train=1.128 bpc 5.12 s/upd 111.0 min
+  00:36:07 turns upd 1350/1750 train=1.119 bpc 5.14 s/upd 115.6 min
+  00:40:48 turns upd 1400/1750 train=1.114 bpc 5.16 s/upd 120.3 min
+  00:47:07 turns upd 1450/1750 train=1.113 bpc 5.24 s/upd 126.7 min
+  00:52:37 turns upd 1500/1750 train=1.111 bpc 5.29 s/upd 132.2 min
+  00:57:54 turns upd 1550/1750 train=1.123 bpc 5.32 s/upd 137.4 min
+  01:02:14 turns upd 1600/1750 train=1.096 bpc 5.32 s/upd 141.8 min
+  01:07:01 turns upd 1650/1750 train=1.088 bpc 5.33 s/upd 146.6 min
+  01:11:19 turns upd 1700/1750 train=1.106 bpc 5.32 s/upd 150.9 min
+  01:15:33 turns upd 1750/1750 train=1.091 bpc 5.32 s/upd 155.1 min
+    held out: 1.1927 bits/char
+  [turns EVAL] M1=99.25% M2=82.26% (ctrl 0.0%) C1=96.01% new_subj=70.18% T1=57.26% (ctrl 0.43%) S2=48.61/65.28 (74.5%) loops=7.81% S1=93.92/96.88
+
+=== Stage turns12: 350 updates, lr 0.005, chunk 8 ===
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 878, in <module>
+    main()
+    ~~~~^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 873, in main
+    sys.exit(train_and_eval(o.arm, o.seed, dev, o.chunk_t, o.chunk_t12, o.passes_t, o.passes_t12,
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            o.tf32, mm_dt, o.tag))
+                            ^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 753, in train_and_eval
+    part.backward()
+    ~~~~~~~~~~~~~^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\autograd\graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\autograd\function.py", line 366, in apply
+    return user_fn(self, *args)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 108, in backward
+    a, v_all = ctx.saved_tensors
+               ^^^^^^^^^^^^^^^^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\checkpoint.py", line 1369, in unpack_hook
+    _run_fn_with_dynamo_disabled(frame.recompute_fn, *args)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\_dynamo\eval_frame.py", line 1548, in _fn
+    return fn(*args, **kwargs)
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\checkpoint.py", line 1336, in _run_fn_with_dynamo_disabled
+    return fn(*args, **kwargs)
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\checkpoint.py", line 1962, in recompute_fn
+    fn(*args, **kwargs)
+    ~~^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 430, in <lambda>
+    v_4 = (checkpoint(lambda a, b, c, d, e: run_layer(self.L4, [a, b, c, d, e], [0, 1, 2, 3, 4], v0_4),
+                                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 384, in run_layer
+    return layer.forward_scan(s_mid, v0, dt, dtype=dtype, matmul_dtype=self.matmul_dtype)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 218, in forward_scan
+    return parallel_scan(a, b, v0)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 128, in parallel_scan
+    return _ParallelScanFn.apply(a, b, v0, chunk)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 101, in forward
+    v_all = _parallel_scan_raw(a, b, v0, chunk)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 82, in _parallel_scan_raw
+    PA, PB = _hillis_steele(Ac, Bc)
+             ~~~~~~~~~~~~~~^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 62, in _hillis_steele
+    A = torch.cat([A[..., :d, :], A_cur * A_prev], dim=-2)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 4.45 GiB is free. Process 20984 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.50 GiB allowed; Of the allocated memory 2.23 GiB is allocated by PyTorch, and 242.06 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -167,3 +167,32 @@ NOTE PART 1 (8:20 pm, seed 1 circuit runs finished; numerical NaN fix for arms 3
 - Archived NaN logs/JSONs as *_nan_2020.*; replaced _cpass with the exact mathematically identical singularity-free
   phi(x) = (e^x - 1)/x identity (zero 0/0 in forward or backward even at total == 0) and rerunning arm3_s1 & arm4_s1.
   Nothing about the physics, task, or hyperparameters changed.
+
+RESULT PART 1, Write-and-seal hold points (11 December 2026, 11:57 pm; seal.py; results/write_and_seal/seal_*.json)
+
+  arm                 T0(0.2s)  T1(10s)  T2(60s)  T3(2s+20d)  T4(5s+noi)  swGap_med  swStr_max  max_wG / fb
+  armG_s1 (GRU ceil)    31.94    30.45     7.99     31.99       23.70         —          —          —
+  armG_s2 (GRU ceil)    31.96    30.85     9.37     31.96       23.27         —          —          —
+  armG_s3 (GRU ceil)    31.95    31.04     8.56     31.95       24.33         —          —          —
+  arm1_s1 (half-open)    8.59     0.37     0.02     10.38        0.57      0.0190      1.000      —
+  arm2_s1 (start shut)  11.10     2.94     0.25     10.62        1.29      0.0001      0.997      —
+  arm3_s1 (exact zero)   1.02     0.19     0.21      0.38        0.19      0.0000      1.000     39.06 / 0.0
+  arm4_s1 (1-bit latch)  0.14     0.02     0.03      0.06        0.02      0.0000      1.000     30.46 / 0.1
+  arm4c_s1 (ctrl fb=0.1) 0.00     0.00     0.00      0.00        0.00      0.0000      1.000      —
+
+  Marks judged (Validity requires T0 >= 12.0 bits):
+  - Arm G (keep-biased GRU ceiling, 3 seeds): PASSES Validity (31.94-31.96), T1 at 10 s (95.3-97.2% of T0), and S3
+    distractors (100% of T0). FAILS S2 at 60 s (25.0-29.3% vs 65% mark) and S4 noise (72.8-76.1% vs 90% mark).
+  - Arm 2 (shut-init smooth sigmoid switch): best circuit arm by far. PASSES S1 (sealed: swGap=0.0001 < 0.01,
+    swStr=0.997 > 0.5) and blocks 20 distractors at 2 s (T3=10.62 = 95.7% of T0; 12.4 bits held at 2 s quiet).
+    However, it narrowly FAILS Validity (T0=11.10 < 12.0 bits) and FAILS S2 (10 s: 26.5%, 60 s: 2.2%) and S4 (11.7%).
+  - Arm 1 (half-open switch): FAILS Validity (T0=8.59), FAILS S1 (swGap=0.0190 >= 0.01), FAILS S2/S4.
+  - Arm 3 (hard-clamped exact-zero + surrogate grad) & Arm 4 (annealed 1-bit latch): ran cleanly with ZERO NaNs after
+    the exact phi(x) fix, reaching 5.0 bits at gap=10, then collapsed at gap=50-100 (T0=1.02 and 0.14 bits; FAIL Validity).
+    Even with exact singularity-free math, the hard dead-zone + mismatched surrogate gradient destabilizes BPTT over long gaps.
+  - Arm 4c (full feedback from update 0): FAILS to train (0.00 bits), confirming the pre-registered control prediction.
+  - Seeds 2-3 for circuit arms not run (no circuit arm passed Validity on seed 1).
+  - Architectural takeaway for cloud: shut-init smooth sigmoid switches (arm2) strictly improve working-memory sealing
+    and distractor rejection over half-open or hard-clamped switches, but on-chip analog hold points still decay badly
+    between 2 s and 60 s (and even a keep-biased GRU decays by 60 s). Long-term (>2 s) memory in v1 MUST live in an
+    external paged notebook, not solely in recurrent voltages.

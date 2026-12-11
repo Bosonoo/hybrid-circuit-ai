@@ -1,0 +1,66 @@
+[seal_arm3_s1] trainable=23,040, updates=6000, batch=64, threads=1
+  upd  100/6000 stg=0(g=10) loss=2.7838 b0.2=0.0 bCur=0.0 fb=0.000 | 66s
+  upd  200/6000 stg=0(g=10) loss=2.7665 b0.2=0.1 bCur=0.1 fb=0.000 | 125s
+  upd  300/6000 stg=0(g=10) loss=2.7131 b0.2=0.6 bCur=0.6 fb=0.000 | 175s
+  upd  400/6000 stg=0(g=10) loss=2.6054 b0.2=1.0 bCur=1.0 fb=0.000 | 223s
+  upd  500/6000 stg=0(g=10) loss=2.4896 b0.2=1.4 bCur=1.4 fb=0.000 | 269s
+  upd  600/6000 stg=0(g=10) loss=2.3821 b0.2=2.2 bCur=2.2 fb=0.000 | 312s
+  upd  700/6000 stg=0(g=10) loss=2.2434 b0.2=2.5 bCur=2.5 fb=0.000 | 350s
+  upd  800/6000 stg=0(g=10) loss=2.1370 b0.2=3.1 bCur=3.1 fb=0.000 | 388s
+  upd  900/6000 stg=0(g=10) loss=2.0461 b0.2=3.9 bCur=3.9 fb=0.000 | 429s
+  upd 1000/6000 stg=0(g=10) loss=1.9476 b0.2=5.0 bCur=5.0 fb=0.000 | 470s
+    -> advancing to stage 1 (gap=25 beats) at upd 1000
+  upd 1100/6000 stg=1(g=25) loss=2.3650 b0.2=2.9 bCur=3.0 fb=0.000 | 561s
+  upd 1200/6000 stg=1(g=25) loss=2.1222 b0.2=3.6 bCur=3.4 fb=0.000 | 652s
+  upd 1300/6000 stg=1(g=25) loss=2.0396 b0.2=4.3 bCur=4.3 fb=0.000 | 750s
+    -> advancing to stage 2 (gap=50 beats) at upd 1300
+  upd 1400/6000 stg=2(g=50) loss=2.1760 b0.2=3.8 bCur=3.8 fb=0.000 | 924s
+  upd 1500/6000 stg=2(g=50) loss=2.0769 b0.2=4.0 bCur=4.6 fb=0.000 | 1087s
+    -> advancing to stage 3 (gap=100 beats) at upd 1500
+  upd 1600/6000 stg=3(g=100) loss=2.4122 b0.2=3.7 bCur=2.6 fb=0.000 | 1341s
+  upd 1700/6000 stg=3(g=100) loss=2.3936 b0.2=3.0 bCur=2.7 fb=0.000 | 1615s
+  upd 1800/6000 stg=3(g=100) loss=2.2385 b0.2=3.4 bCur=3.7 fb=0.000 | 1867s
+  upd 1900/6000 stg=3(g=100) loss=2.1597 b0.2=2.4 bCur=2.2 fb=0.000 | 2103s
+  upd 2000/6000 stg=3(g=100) loss=2.1857 b0.2=3.1 bCur=3.4 fb=0.000 | 2327s
+  upd 2100/6000 stg=3(g=100) loss=2.1986 b0.2=2.4 bCur=3.0 fb=0.000 | 2559s
+  upd 2200/6000 stg=3(g=100) loss=2.2403 b0.2=2.1 bCur=2.3 fb=0.000 | 2786s
+  upd 2300/6000 stg=3(g=100) loss=2.3643 b0.2=1.8 bCur=2.0 fb=0.000 | 3017s
+  upd 2400/6000 stg=3(g=100) loss=2.4138 b0.2=2.7 bCur=1.9 fb=0.000 | 3263s
+  upd 2500/6000 stg=3(g=100) loss=2.5458 b0.2=0.9 bCur=0.7 fb=0.000 | 3510s
+  upd 2600/6000 stg=3(g=100) loss=2.7266 b0.2=1.4 bCur=1.3 fb=0.000 | 3731s
+  upd 2700/6000 stg=3(g=100) loss=2.3630 b0.2=2.8 bCur=2.8 fb=0.000 | 3963s
+  upd 2800/6000 stg=3(g=100) loss=2.2532 b0.2=2.5 bCur=3.0 fb=0.000 | 4187s
+  upd 2900/6000 stg=3(g=100) loss=2.2901 b0.2=2.0 bCur=2.1 fb=0.000 | 4421s
+  upd 3000/6000 stg=3(g=100) loss=2.3445 b0.2=1.3 bCur=1.3 fb=0.000 | 4666s
+  upd 3100/6000 stg=3(g=100) loss=2.4241 b0.2=1.2 bCur=1.3 fb=0.000 | 4917s
+  upd 3200/6000 stg=3(g=100) loss=2.6091 b0.2=0.6 bCur=1.0 fb=0.000 | 5161s
+  upd 3300/6000 stg=3(g=100) loss=2.3464 b0.2=2.2 bCur=2.5 fb=0.000 | 5396s
+  upd 3400/6000 stg=3(g=100) loss=2.2955 b0.2=2.2 bCur=2.9 fb=0.000 | 5609s
+  upd 3500/6000 stg=3(g=100) loss=2.2838 b0.2=2.2 bCur=2.4 fb=0.000 | 5838s
+  upd 3600/6000 stg=3(g=100) loss=2.2537 b0.2=1.8 bCur=2.5 fb=0.000 | 6055s
+  upd 3700/6000 stg=3(g=100) loss=2.2598 b0.2=1.6 bCur=1.9 fb=0.000 | 6279s
+  upd 3800/6000 stg=3(g=100) loss=2.2977 b0.2=2.1 bCur=2.5 fb=0.000 | 6496s
+  upd 3900/6000 stg=3(g=100) loss=2.2929 b0.2=1.5 bCur=1.6 fb=0.000 | 6726s
+  upd 4000/6000 stg=3(g=100) loss=2.4707 b0.2=1.0 bCur=0.9 fb=0.000 | 6959s
+  upd 4100/6000 stg=3(g=100) loss=3.2510 b0.2=0.7 bCur=0.2 fb=0.000 | 7177s
+  upd 4200/6000 stg=3(g=100) loss=3.2885 b0.2=0.5 bCur=0.5 fb=0.000 | 7391s
+  upd 4300/6000 stg=3(g=100) loss=3.2427 b0.2=0.8 bCur=1.4 fb=0.000 | 7616s
+  upd 4400/6000 stg=3(g=100) loss=2.7938 b0.2=0.4 bCur=0.0 fb=0.000 | 7869s
+  upd 4500/6000 stg=3(g=100) loss=3.5579 b0.2=0.2 bCur=0.0 fb=0.000 | 8110s
+  upd 4600/6000 stg=3(g=100) loss=3.3164 b0.2=0.5 bCur=0.4 fb=0.000 | 8349s
+  upd 4700/6000 stg=3(g=100) loss=2.7457 b0.2=0.7 bCur=0.6 fb=0.000 | 8573s
+  upd 4800/6000 stg=3(g=100) loss=2.6652 b0.2=0.7 bCur=0.5 fb=0.000 | 8798s
+  upd 4900/6000 stg=3(g=100) loss=2.5152 b0.2=0.8 bCur=0.7 fb=0.000 | 9045s
+  upd 5000/6000 stg=3(g=100) loss=2.4406 b0.2=1.5 bCur=1.4 fb=0.000 | 9284s
+  upd 5100/6000 stg=3(g=100) loss=2.3705 b0.2=1.6 bCur=1.5 fb=0.000 | 9529s
+  upd 5200/6000 stg=3(g=100) loss=2.3323 b0.2=1.6 bCur=1.6 fb=0.000 | 9775s
+  upd 5300/6000 stg=3(g=100) loss=2.3288 b0.2=1.4 bCur=1.5 fb=0.000 | 10006s
+  upd 5400/6000 stg=3(g=100) loss=2.3257 b0.2=1.7 bCur=1.8 fb=0.000 | 10258s
+  upd 5500/6000 stg=3(g=100) loss=2.3220 b0.2=1.6 bCur=1.5 fb=0.000 | 10499s
+  upd 5600/6000 stg=3(g=100) loss=2.3509 b0.2=1.6 bCur=1.3 fb=0.000 | 10738s
+  upd 5700/6000 stg=3(g=100) loss=2.4272 b0.2=1.3 bCur=1.2 fb=0.000 | 10943s
+  upd 5800/6000 stg=3(g=100) loss=2.4491 b0.2=1.3 bCur=1.2 fb=0.000 | 11168s
+  upd 5900/6000 stg=3(g=100) loss=2.5088 b0.2=1.1 bCur=1.1 fb=0.000 | 11406s
+  upd 6000/6000 stg=3(g=100) loss=2.5569 b0.2=1.1 bCur=0.9 fb=0.000 | 11629s
+  => [seal_arm3_s1] 11629s (+177s eval): T0=1.023 T1=0.19 T2=0.212 T3=0.377 T4=0.187
+exit=0

@@ -1,0 +1,178 @@
+{
+ "arm": "L2",
+ "tag": "",
+ "seed": 1,
+ "W": 262,
+ "gpn": 2,
+ "active_trainable": 2087054,
+ "tf32": false,
+ "matmul_dtype": "None",
+ "stages": {
+  "turns": {
+   "updates": 1750,
+   "seconds": 9317.0,
+   "sec_per_update": 5.324,
+   "peak_GB": 1.45,
+   "history": [
+    {
+     "update": 875,
+     "held_out_bits": 1.3226
+    },
+    {
+     "update": 1750,
+     "held_out_bits": 1.1927
+    }
+   ],
+   "eval": {
+    "M1": 99.25,
+    "subject_saving_bits": 27.558,
+    "M2": 82.26,
+    "M2_ctrl": 0.0,
+    "C1": 96.01,
+    "new_subj": 70.18,
+    "T1": 57.26,
+    "T1_ctrl": 0.43,
+    "T1_new_subj": 48.31,
+    "S2_in": 48.61,
+    "S2_fresh": 65.28,
+    "S2_ratio": 74.5,
+    "loops": 7.81,
+    "S1_words": 93.92,
+    "S1_fin": 96.88,
+    "session_examples": [
+     {
+      "q": "Hello!",
+      "said": "Can a grow is a blue from fruit people when strong and use it can be for play on the say made from the water."
+     },
+     {
+      "q": "What does a cat eat?",
+      "said": "A cat eat eats as leave and has fun to be a knide of about them and sillands."
+     },
+     {
+      "q": "What color is a parrot?",
+      "said": "A parrot is a color."
+     },
+     {
+      "q": "Where does a tiger live?",
+      "said": "A tiger lives in the build sillars and a breach."
+     },
+     {
+      "q": "What does a librarian do?",
+      "said": "A librian is really made of spart on the from of a part or cool for a part of part of metal."
+     },
+     {
+      "q": "Can a duck swim?",
+      "said": "Yes, a librian in milk."
+     },
+     {
+      "q": "What is a guitar for?",
+      "said": "A librian is a great taste like a big, like a big, rabbit carry and other spart or a good for part of their body things that your for even the dark and special."
+     },
+     {
+      "q": "Tell me about elephants.",
+      "said": "Can a garass are from fabric shand."
+     },
+     {
+      "q": "What sound does a cow make?",
+      "said": "A cow makes a cow make a tource of metal that can be a special called a lot of the music."
+     },
+     {
+      "q": "Is a pineapple a fruit or a vegetable?",
+      "said": "A cow makes a vegetable and a big big big on a vegetable."
+     },
+     {
+      "q": "Thank you!",
+      "said": "Ha in you teetal and live in a cow that can scontion or a vegetable."
+     },
+     {
+      "q": "Good night!",
+      "said": "I'm hem like a big cow in a place where they a lot of the live to with a vegetable."
+     }
+    ]
+   }
+  },
+  "turns12": {
+   "updates": 350,
+   "seconds": 6118.3,
+   "sec_per_update": 17.481,
+   "peak_GB": 1.44,
+   "history": [
+    {
+     "update": 175,
+     "held_out_bits": 1.1803
+    },
+    {
+     "update": 350,
+     "held_out_bits": 1.1755
+    }
+   ],
+   "eval": {
+    "M1": 98.87,
+    "subject_saving_bits": 27.463,
+    "M2": 85.28,
+    "M2_ctrl": 0.0,
+    "C1": 96.27,
+    "new_subj": 72.81,
+    "T1": 64.96,
+    "T1_ctrl": 0.0,
+    "T1_new_subj": 56.04,
+    "S2_in": 62.5,
+    "S2_fresh": 68.06,
+    "S2_ratio": 91.8,
+    "loops": 3.12,
+    "S1_words": 94.27,
+    "S1_fin": 99.48,
+    "session_examples": [
+     {
+      "q": "Hello!",
+      "said": "I help you hear at the see brown not the ground."
+     },
+     {
+      "q": "What does a cat eat?",
+      "said": "A cat eats meat for small animal that can shows you like a big, and a big known that you porride."
+     },
+     {
+      "q": "What color is a parrot?",
+      "said": "A parrot is a when you can be your because it our toy of metal."
+     },
+     {
+      "q": "Where does a tiger live?",
+      "said": "A tiger lives in the ocean the ground."
+     },
+     {
+      "q": "What does a librarian do?",
+      "said": "A librarian is a small animals like a big sugar."
+     },
+     {
+      "q": "Can a duck swim?",
+      "said": "Yes, a duck librarians, and a small, and small animals."
+     },
+     {
+      "q": "What is a guitar for?",
+      "said": "A libraria is a mixidal or black."
+     },
+     {
+      "q": "Tell me about elephants.",
+      "said": "Brarials are a big, scool, and a big, and a big boat the size of a big and other in a big to protect to make read from a for animal that to keep a trees."
+     },
+     {
+      "q": "What sound does a cow make?",
+      "said": "A cow makes a loud, I'm a fention."
+     },
+     {
+      "q": "Is a pineapple a fruit or a vegetable?",
+      "said": "A cow makes a cow make a loud of metal."
+     },
+     {
+      "q": "Thank you!",
+      "said": "I can sweet and fruit."
+     },
+     {
+      "q": "Good night!",
+      "said": "Cow is a vegetable!"
+     }
+    ]
+   }
+  }
+ }
+}

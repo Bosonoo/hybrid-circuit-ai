@@ -1,0 +1,3 @@
+layered_L_s1_t12 | layered.py all --arm L --seed 1 --resume-turns12 --chunk-t12 4 --gpu-mem-gb 2.5
+layered_L2_s1_t12 | layered.py all --arm L2 --seed 1 --resume-turns12 --chunk-t12 4 --gpu-mem-gb 2.5
+END

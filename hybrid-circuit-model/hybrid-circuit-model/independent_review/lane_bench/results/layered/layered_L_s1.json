@@ -1,0 +1,178 @@
+{
+ "arm": "L",
+ "tag": "",
+ "seed": 1,
+ "W": 372,
+ "gpn": 1,
+ "active_trainable": 2085654,
+ "tf32": false,
+ "matmul_dtype": "None",
+ "stages": {
+  "turns": {
+   "updates": 1750,
+   "seconds": 9335.5,
+   "sec_per_update": 5.335,
+   "peak_GB": 1.68,
+   "history": [
+    {
+     "update": 875,
+     "held_out_bits": 1.3896
+    },
+    {
+     "update": 1750,
+     "held_out_bits": 1.2634
+    }
+   ],
+   "eval": {
+    "M1": 99.25,
+    "subject_saving_bits": 28.859,
+    "M2": 70.19,
+    "M2_ctrl": 0.38,
+    "C1": 94.45,
+    "new_subj": 65.79,
+    "T1": 49.15,
+    "T1_ctrl": 0.0,
+    "T1_new_subj": 43.48,
+    "S2_in": 32.64,
+    "S2_fresh": 75.69,
+    "S2_ratio": 43.1,
+    "loops": 6.77,
+    "S1_words": 88.22,
+    "S1_fin": 98.44,
+    "session_examples": [
+     {
+      "q": "Hello!",
+      "said": "Can it swim!"
+     },
+     {
+      "q": "What does a cat eat?",
+      "said": "A cat eats plants are small and small, and seest and somethings like where you feel."
+     },
+     {
+      "q": "What color is a parrot?",
+      "said": "A parrot is a color."
+     },
+     {
+      "q": "Where does a tiger live?",
+      "said": "A parrot is a parrot of the lives int one."
+     },
+     {
+      "q": "What does a librarian do?",
+      "said": "A parrot is a big, likes a light into a fruit offeel."
+     },
+     {
+      "q": "Can a duck swim?",
+      "said": "Yes, a parrot is a parrot offee likes a often plants likes a toy them with a plants grows into a pond."
+     },
+     {
+      "q": "What is a guitar for?",
+      "said": "A likes a libraring care offee reats too trarfish."
+     },
+     {
+      "q": "Tell me about elephants.",
+      "said": "Can a grear stent care offee a big, liken, a house. They are a speciar. It's a plants offee a big, flang, a plants a plants likes, a speciare offee a big, liken, andenting, andents likes, a plants, a"
+     },
+     {
+      "q": "What sound does a cow make?",
+      "said": "A cow makes a cow makes a lots, a big, a big, a big, fruit, andents, a plants likes, a big, a plants, andents, andents, andents, andents, oranges, andents, a big, andents, andents, andents, andents,"
+     },
+     {
+      "q": "Is a pineapple a fruit or a vegetable?",
+      "said": "A pineapples a fruit or a vegetable."
+     },
+     {
+      "q": "Thank you!",
+      "said": "Thank is a small, a house it's like a big, leap into sound."
+     },
+     {
+      "q": "Good night!",
+      "said": "It's a big, sound."
+     }
+    ]
+   }
+  },
+  "turns12": {
+   "updates": 350,
+   "seconds": 5965.1,
+   "sec_per_update": 17.043,
+   "peak_GB": 1.66,
+   "history": [
+    {
+     "update": 175,
+     "held_out_bits": 1.2558
+    },
+    {
+     "update": 350,
+     "held_out_bits": 1.2507
+    }
+   ],
+   "eval": {
+    "M1": 99.25,
+    "subject_saving_bits": 28.228,
+    "M2": 71.32,
+    "M2_ctrl": 0.38,
+    "C1": 94.54,
+    "new_subj": 64.47,
+    "T1": 54.27,
+    "T1_ctrl": 0.0,
+    "T1_new_subj": 44.44,
+    "S2_in": 39.58,
+    "S2_fresh": 86.11,
+    "S2_ratio": 46.0,
+    "loops": 8.85,
+    "S1_words": 94.41,
+    "S1_fin": 97.92,
+    "session_examples": [
+     {
+      "q": "Hello!",
+      "said": "Can it swim!"
+     },
+     {
+      "q": "What does a cat eat?",
+      "said": "A cat eats are big can be a sweet and the gard tasty and the grass of the box."
+     },
+     {
+      "q": "What color is a parrot?",
+      "said": "A parrot is a catching that sweet and come from from the size of a sweet and can sweet and tall."
+     },
+     {
+      "q": "Where does a tiger live?",
+      "said": "A cat eats like a big a big, sweet and for a part of a special."
+     },
+     {
+      "q": "What does a librarian do?",
+      "said": "A parrot is a people plant it of sugar, play, and it's a special because and the sugar, and a people."
+     },
+     {
+      "q": "Can a duck swim?",
+      "said": "A liger is a small, and can swim."
+     },
+     {
+      "q": "What is a guitar for?",
+      "said": "A like is a garden you can farm dros."
+     },
+     {
+      "q": "Tell me about elephants.",
+      "said": "My for is a great some from with a big called and a big called for you can fun and tally strawy head and small and can fish."
+     },
+     {
+      "q": "What sound does a cow make?",
+      "said": "A cow makes a cow make a big, sound."
+     },
+     {
+      "q": "Is a pineapple a fruit or a vegetable?",
+      "said": "A cow makes a cow makes a part of sweet and then your legs."
+     },
+     {
+      "q": "Thank you!",
+      "said": "Thank is a loud, sweetie."
+     },
+     {
+      "q": "Good night!",
+      "said": "Pineas are white can be can help you can be a big, they hold it have a big, that can be music, and can store gloves in the contauring that can be elight."
+     }
+    ]
+   }
+  }
+ }
+}

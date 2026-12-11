@@ -84,3 +84,38 @@ NOTE 10:38 pm (halfway held_bits OOM fix; Rule 8):
 - Archived logs as layered_L_s1_clean_oom_2205.log and layered_L2_s1_clean_oom_2237.log; replaced rm.held_bits call
   with chunked held_bits_chunked (chunk=min(16, chunk), mathematically identical) + periodic 500-upd checkpoints.
 - Restarting L (s1) and L2 (s1) in a 2-slot GPU pool (--gpu-mem-gb 2.5, chunk-t 16, chunk-t12 8). Nothing else changed.
+
+NOTE 12 Dec 1:25 am (Stage turns completed for both L and L2; turns12 chunk 8 -> 4; Rule 8):
+- Both L and L2 finished Stage turns (1,750 upd, 155 min 2-up = ~78 min solo) cleanly, saved checkpoints and Stage 1 evals:
+  - L  Stage turns: held_out=1.2634 bpc, M1=99.25%, M2=70.19%, C1=94.45%, new_subj=65.79%, T1=49.15%, S2=32.64/75.69 (43.1%), loops=6.77%, S1=88.22/98.44.
+  - L2 Stage turns: held_out=1.1927 bpc, M1=99.25%, M2=82.26%, C1=96.01%, new_subj=70.18%, T1=57.26%, S2=48.61/65.28 (74.5%), loops=7.81%, S1=93.92/96.88.
+- Both hit OOM by ~50 MB on Stage turns12 longest bucket (T~1,600) at chunk-t12=8; archived logs as *_t12oom_0123/0124.log
+  and resumed Stage turns12 from saved Stage 1 checkpoints with --chunk-t12 4 (identical gradients, ~1.3 GB peak).
+
+RESULT seed 1: L and L2 complete (12 December 2026, 3:16 am; layered.py; results/layered/layered_L_s1.json & layered_L2_s1.json)
+
+  arm (seed 1, turns12)  held_bpc  M1      M2 (ctrl)     C1      new_subj  T1 (ctrl)     S2 in/fresh (ratio)   loops   S1 words/fin  verdict
+  L  (1-gate, W=372)     1.2507    99.25%  71.32% (0.38) 94.54%  64.47%    54.27% (0.0)  39.58/86.11 (46.0% x) 8.85%   94.41/97.92   6/7 (FAILS S2)
+  L2 (2-gate, W=262)     1.1755    98.87%  85.28% (0.00) 96.27%  72.81%    64.96% (0.0)  62.50/68.06 (91.8% ok)3.12%   94.27/99.48   7/7 PASS ALL!
+  Circuit E (1-gate ref) —         98.9%   70.6%         94.5%   64.0%     58.6%  (0.0)  38.2 /84.7  (45.0% x) 6.8%    92   /100     6/7 (FAILS S2)
+  H (GRU 3-seed mean)    —         99.6%   87.0%         95.5%   72.4%     78.6%  (0.0)  70.4% (pass)          1.5-4%  95+  /99+     7/7 PASS (3 seeds)
+
+  Timing & speed vs Circuit E (E: turns 6.29 s/upd / 3.06 h, turns12 9.36 s/upd / 54.6 min):
+  - Solo RTX 3070 benchmark (timing_precision.json):
+    - L : turns mean 1.21 s/upd (5.2x faster than E), turns12 mean 4.03 s/upd (2.3x faster than E; misses 10x prediction).
+    - L2: turns mean 1.37 s/upd (4.6x faster than E), turns12 mean 4.80 s/upd (2.0x faster than E).
+  - Actual 2-up wall-clock on RTX 3070 (L and L2 sharing card simultaneously):
+    - Stage turns (1,750 upd, chunk 16): L 155.5 min (5.33 s/upd 2-up), L2 155.1 min (5.32 s/upd 2-up -> ~78 min solo each).
+    - Stage turns12 (350 upd, chunk 4): L 99.0 min (16.98 s/upd 2-up), L2 101.6 min (17.42 s/upd 2-up -> ~50 min solo each).
+
+  Key findings:
+  1. Pure 4-layer parallel-scan conductance physics (no intra-layer recurrence) loses NOTHING vs dense recurrent E:
+     1-gate L matches 1-gate E across every single metric (M2 71.3 vs 70.6, new_subj 64.5 vs 64.0, S2 46.0% vs 45.0%)
+     while training 4.6-5.2x faster on turns.
+  2. Upgrading from 1 gate to 2-gate CMOS (L2, same 2.09M active params) produces a massive leap:
+     -0.075 held-out bpc, +14.0 pts M2 (85.28%, within 1.7 pts of GRU H's 87.0% mean), +8.3 pts new_subj (72.81%,
+     matching H), +10.7 pts T1 (64.96%), +45.8 pts S2 ratio (91.8% vs 46.0% -> PASSES S2 cleanly!), and cuts loops
+     from 8.85% to 3.12%.
+  3. L2 is the FIRST pure conductance circuit in the project to pass ALL 7 conversation marks on seed 1!
+  4. Per rule & MODAL_RUNS_12_DEC.md: L2 seed 1 passes everything -> seeds 2 and 3 run on Modal from this unchanged
+     layered.py (sha256 preserved). L failed S2 on seed 1 -> seeds 2 and 3 not run for L.

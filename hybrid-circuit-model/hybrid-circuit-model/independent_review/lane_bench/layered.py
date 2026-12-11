@@ -702,7 +702,7 @@ def held_bits_chunked(net, held, dev, NL, chunk=16):
 
 
 def train_and_eval(arm, seed, dev, chunk_t=128, chunk_t12=64, passes_t=10.0, passes_t12=2.0,
-                   tf32=False, mm_dt=None, tag=""):
+                   tf32=False, mm_dt=None, tag="", resume_turns12=False):
     torch.backends.cuda.matmul.allow_tf32 = tf32
     torch.backends.cudnn.allow_tf32 = tf32
     rm.set_data("turns")
@@ -715,10 +715,21 @@ def train_and_eval(arm, seed, dev, chunk_t=128, chunk_t12=64, passes_t=10.0, pas
     OUT.mkdir(parents=True, exist_ok=True)
 
     stage_stats = {}
-    for stage, data_name, passes, lr0, chunk in (
-        ("turns", "turns", passes_t, 0.02, chunk_t),
-        ("turns12", "turns12", passes_t12, 0.005, chunk_t12),
-    ):
+    out_json = OUT / f"layered_{tag}{arm}_s{seed}.json"
+    if resume_turns12:
+        saved = torch.load(ckpt_path(arm, "turns", seed, tag), map_location=dev, weights_only=False)
+        net.load_state_dict(saved["model"])
+        if out_json.exists():
+            stage_stats = json.loads(out_json.read_text(encoding="utf-8")).get("stages", {})
+        print(f"  resumed from {ckpt_path(arm, 'turns', seed, tag).name}", flush=True)
+        stages_to_run = [("turns12", "turns12", passes_t12, 0.005, chunk_t12)]
+    else:
+        stages_to_run = [
+            ("turns", "turns", passes_t, 0.02, chunk_t),
+            ("turns12", "turns12", passes_t12, 0.005, chunk_t12),
+        ]
+
+    for stage, data_name, passes, lr0, chunk in stages_to_run:
         rm.set_data(data_name)
         tr, held = rm.records(vocab)
         mt, mh = rm.TURNS_SHAPE[data_name]
@@ -853,11 +864,12 @@ def main():
     ap.add_argument("--arm", default="L", choices=("L", "L2"))
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--chunk-t", type=int, default=32)
-    ap.add_argument("--chunk-t12", type=int, default=8)
+    ap.add_argument("--chunk-t12", type=int, default=4)
     ap.add_argument("--passes-t", type=float, default=10.0)
     ap.add_argument("--passes-t12", type=float, default=2.0)
     ap.add_argument("--tf32", action="store_true")
     ap.add_argument("--bf16", action="store_true")
+    ap.add_argument("--resume-turns12", action="store_true")
     ap.add_argument("--tag", default="")
     ap.add_argument("--gpu-mem-gb", type=float, default=4.5)
     o = ap.parse_args()
@@ -871,7 +883,7 @@ def main():
         sys.exit(timing(dev))
     mm_dt = torch.bfloat16 if o.bf16 else None
     sys.exit(train_and_eval(o.arm, o.seed, dev, o.chunk_t, o.chunk_t12, o.passes_t, o.passes_t12,
-                            o.tf32, mm_dt, o.tag))
+                            o.tf32, mm_dt, o.tag, resume_turns12=o.resume_turns12))
 
 
 if __name__ == "__main__":

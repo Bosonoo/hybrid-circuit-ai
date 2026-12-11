@@ -1,0 +1,16 @@
+layered L2 s1: W=262, gpn=2, active=2,087,054, tf32=False, mm=None
+  resumed from layered_turns_L2_s1.pt
+
+=== Stage turns12: 350 updates, lr 0.005, chunk 4 ===
+  01:41:15 turns12 upd   50/350 train=1.071 bpc 16.72 s/upd  13.9 min
+  01:55:38 turns12 upd  100/350 train=1.059 bpc 16.99 s/upd  28.3 min
+  02:09:49 turns12 upd  150/350 train=1.044 bpc 17.00 s/upd  42.5 min
+    held out: 1.1803 bits/char
+  02:22:50 turns12 upd  200/350 train=1.055 bpc 16.65 s/upd  55.5 min
+  02:38:16 turns12 upd  250/350 train=1.051 bpc 17.03 s/upd  71.0 min
+  02:53:28 turns12 upd  300/350 train=1.041 bpc 17.23 s/upd  86.1 min
+  03:08:57 turns12 upd  350/350 train=1.040 bpc 17.42 s/upd 101.6 min
+    held out: 1.1755 bits/char
+  [turns12 EVAL] M1=98.87% M2=85.28% (ctrl 0.0%) C1=96.27% new_subj=72.81% T1=64.96% (ctrl 0.0%) S2=62.5/68.06 (91.8%) loops=3.12% S1=94.27/99.48
+DONE
+exit=0

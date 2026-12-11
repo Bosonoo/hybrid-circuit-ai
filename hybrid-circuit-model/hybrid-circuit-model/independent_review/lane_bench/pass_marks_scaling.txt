@@ -1,0 +1,36 @@
+PASS MARKS AND PREDICTIONS: local data scaling & precision parity before cloud spend (scaling_check.py)
+Written 11 December 2026, 5:26 pm (before writing scaling_check.py or running any scaling job).
+
+WHY THIS EXPERIMENT EXISTS (REPO AUDIT GAP)
+Every language experiment in the repository (lang/, exp1-exp10) trained on the exact same 17.5 MB training split of
+~/Documents/data/tinystories/TinyStories-valid.txt (19.45 MB total, 90/10 train/val split, 70-char vocab). Data scaling
+(Plan Step 6) was never tested before spending a $200 cloud budget. In addition, an overlooked prior run
+(exp1_flat_4096_bf16) ran 2x faster than FP32 (29.7 vs 63.1 min) but lost +0.039 bpc (1.322 vs 1.283 bpc), leaving
+open whether TF32 or BF16 is safe on a rented cloud H100/A100.
+
+DESIGN (strictly local data; zero external downloads; locked lang/ and model/ files imported unchanged)
+- Dataset: ~/Documents/data/tinystories/TinyStories-valid.txt, locked 90/10 split via lang.chars.split_text (val = last
+  1.94 MB, identical across every run; vocab built on full train split = 70 chars, identical across every run).
+- Data subsets: first 25% (4.38 MB), 50% (8.75 MB), and 100% (17.50 MB) of the training split.
+- Arms (matched ~2.09M active trainable params, pure LM without notebook so scaling measures core sequence dynamics):
+  - L2-LM: 4-layer 2-gate CMOS ConductanceLayer stack (layered.py physics, exact parallel scan, W=262, active ~2.06M).
+  - GRU-LM: 1-layer GRU (lang/baselines.py style, H=792, ~2.05M trainable, matching L2-LM within 1%).
+- Fixed compute budget per run: 1,500 updates of 128 x 128 chars (~24.6M chars seen, so 25% sees ~5.6 epochs, 50% ~2.8
+  epochs, 100% ~1.4 epochs), S in {2, 4} mixed for L2-LM, scored on locked held-out val at S=4 (and S=8 step-rate check).
+- Precision parity sub-test (at 100% data, seed 1, L2-LM): compare FP32 vs TF32 vs BF16-GEMM (same seed, same batches,
+  1,500 updates) on held-out val bpc and update time.
+
+MARKS (seed 1 first; if L2-LM passes SC1 and SC2 at seed 1, check seed 2 at 25% and 100% for slope stability)
+- SC0 (validity): GRU-LM held-out val bpc improves monotonically from 25% -> 50% -> 100% data by at least 0.03 bpc
+  total. Otherwise the compute budget is too small to see data scaling and SC1/SC2 are not judged.
+- SC1 (circuit scales with data): L2-LM held-out val bpc improves monotonically from 25% -> 50% -> 100% data, gaining
+  at least 0.03 bpc from 25% to 100%.
+- SC2 (gap does not widen): the held-out bpc gap (L2-LM minus GRU-LM) at 100% data is no more than 0.02 bpc wider than
+  at 25% data.
+- SC3 (precision safety): TF32 held-out val bpc is within 0.005 bpc of FP32; BF16-GEMM penalty is measured and reported
+  honestly (passes as safe for cloud only if within 0.010 bpc of FP32).
+
+PREDICTIONS (chance of passing)
+  SC0 95%, SC1 85%, SC2 65%, SC3 (TF32) 90%, SC3 (BF16) 35% (given exp1's +0.039 bpc penalty).
+  Our guess is that L2-LM will trail GRU-LM by ~0.08-0.15 bpc at 2M params (as layered/no-recurrence trades recurrent
+  capacity for speed), improve cleanly with 4x data, and show TF32 safe (<0.003 bpc diff) while BF16 loses ~0.02-0.04 bpc.

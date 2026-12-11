@@ -1,0 +1,60 @@
+PASS MARKS AND PREDICTIONS: the circuit on its own ground, irregular time (timing.py)
+Written 11 December 2026, 3:20 pm (copied from proposal_timing.md before any code or run).
+
+THE CLAIM
+The circuit keeps its scores at step rates and pause lengths it never practised, where a time-aware GRU does not.
+
+ARMS
+- Circuit E: existing trained network from turns12_g_E_s1, unchanged.
+- H: existing trained GRU with copy path (turns12_H_s1..3), unchanged (ticks every 20 ms, silences included).
+- H-dt (the fair rival): H's network + one input line carrying log(elapsed time / 20 ms) since its last step; steps
+  once per character heard or said (silences take no step of their own, becoming elapsed time on the next character);
+  same size and practice as H (1,750 upd 1-3 turns, then 350 upd 12 turns, silences 1-50 chars), 3 seeds.
+
+TESTS (Part A, turn-based conversations; eval only on E & H; train + eval on H-dt)
+- Pause: silence after the question of 1, 5, 20 and 60 s (20 and 60 s never practised).
+- Rate (circuit only): 1, 8 and 16 steps a character, against its usual 4.
+- Skip (circuit only): every silence covered in steps doubling from 20 ms (20, 40, 80 ms, ..., last cut to fit),
+  at most 12 steps for 60 s instead of 12,000.
+- Slow typing (reported, not marked): gaps between person's characters drawn from 20-200 ms.
+Measures: naming subject on single questions, follow-ups, never-seen subjects, loops, real words, plus steps and
+multiply-adds per second of conversation while talking and during silence.
+
+MARKS (every seed tested)
+- V (validity): at practised timing, H-dt names the subject within 5 points of H. Otherwise weak rival and R4 not judged.
+- R1 (rate): circuit at 8 and 16 steps/char names the subject within 3 points of its own score at 4.
+- R2 (skip): with skipping, circuit's naming at 1 and 5 s pauses is within 3 points of normal stepping.
+- R3 (long pauses): circuit's naming at 20 and 60 s is within 5 points of its score at 1 s.
+- R4 (the advantage): at 60 s, circuit's naming is at least 10 points above H-dt's.
+Reported, not marked: H at every pause, circuit at 1 step/char, slow typing, all costs, follow-ups, never-seen subjects, loops.
+
+PREDICTIONS (chance of passing)
+  V 70%, R1 75%, R2 50%, R3 40%, R4 30%.
+
+ONE DECLARED REVISION: if V fails, train H-dt again with pauses of up to 5 s in practice, nothing else changed.
+
+RESULT existing models: Circuit E (turns12_g_E_s1) and GRU H (turns12_H_s1..3) (11 December 2026, 4:12 pm; timing.py eval_existing; results/timing/timing_existing_eval.json)
+
+  model / mode                 pause=0s (pair/ns/fol)   pause=1s (pair/ns/fol)   pause=5s (pair/ns/fol)   pause=20s (pair/ns/fol)  pause=60s (pair/ns/fol)  slow_typing(20-200ms)
+  E_s1 normal (S=4)            70.57 / 64.04 / 57.69    73.96 / 63.16 / 60.26    77.74 / 69.30 / 59.40    77.74 / 65.79 / 59.40    77.36 / 67.11 / 59.40    pair=3.02% (words=88.0%)
+  E_s1 skip (<=12 steps)       —                        42.26 / 35.53 / 58.12    61.13 / 47.37 / 59.40    66.79 / 54.82 / 59.83    70.19 / 56.58 / 59.83    —
+  E_s1 rate S=1 (dt=20ms)       7.17 /  6.58 /  4.70     5.28 /  7.89 /  4.27    —                        —                        —                        —
+  E_s1 rate S=8 (dt=2.5ms)     68.30 / 60.53 / 55.56    72.08 / 61.84 / 49.57    —                        —                        —                        —
+  E_s1 rate S=16 (dt=1.25ms)   66.04 / 61.40 / 52.56    69.81 / 60.96 / 52.14    —                        —                        —                        —
+  H_s1 (ticks 20ms)            86.79 / 72.37 / 80.34    86.04 / 72.37 / 77.78    81.51 / 68.42 / 74.79    72.45 / 57.46 / 63.68    36.98 / 35.96 / 50.85    pair=0.38% (words=88.6%)
+  H_s2 (ticks 20ms)            92.08 / 75.88 / 55.56    92.08 / 75.00 / 55.98    92.45 / 73.25 / 55.56    90.57 / 73.68 / 54.27    86.04 / 67.98 / 55.98    pair=0.38% (words=91.5%)
+  H_s3 (ticks 20ms)            91.70 / 67.54 / 46.58    93.21 / 67.11 / 44.87    90.19 / 66.23 / 47.01    89.06 / 65.35 / 47.86    87.55 / 63.16 / 49.57    pair=0.00% (words=90.9%)
+
+  Marks judged so far (H-dt not yet run for V and R4):
+  - R1 (rate, S=8 & S=16 within 3 pts of S=4): FAIL (narrowly at S=16). S=8 is within 3 pts (-2.27 at 0s, -1.88 at 1s),
+    but S=16 drifts -4.53 pts at 0s (66.04% vs 70.57%) and -4.15 pts at 1s (69.81% vs 73.96%). S=1 (reported, not marked)
+    collapses completely to 7.17% / 5.28% (words 15.4%).
+  - R2 (skip, within 3 pts of normal at 1s & 5s): FAIL. Skipping drops -31.70 pts at 1s (42.26% vs 73.96%) and -16.61 pts
+    at 5s (61.13% vs 77.74%), recovering partially by 60s (70.19% vs 77.36%). Physical cause: starting skip immediately
+    at dt=20ms exceeds midpoint accuracy for fast nodes (median tau ~6 ms) while transients from the question are still
+    settling — the exact same mechanism that breaks S=1.
+  - R3 (long pauses, 20s & 60s within 5 pts of 1s): PASS for Circuit E (+3.78 pts at 20s, +3.40 pts at 60s: 73.96% -> 77.36%,
+    follow-ups 60.26% -> 59.40%, loops 10.2% -> 7.9%, words 94.8%). By contrast, plain GRU H fails R3 on ALL 3 seeds
+    (60s vs 1s: s1 -49.06 pts [collapses to 36.98%], s2 -6.04 pts, s3 -5.66 pts).
+  - Slow typing (20-200ms mid-sentence gaps, unpractised): BOTH Circuit E (3.02%) and H (0.00-0.38%) collapse completely.
+  - Next: train H-dt (3 seeds) to judge V and R4.

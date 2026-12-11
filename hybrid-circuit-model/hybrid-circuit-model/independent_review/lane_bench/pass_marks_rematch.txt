@@ -1,0 +1,34 @@
+PASS MARKS AND PREDICTIONS: fair rematch, circuit E with two gates per node and a speed switch (rematch.py)
+Written 11 December 2026, 3:37 pm (copied from proposal_rematch.md before any code or run).
+
+WHY
+Circuit E (and arms A-D) used CircuitLM with 1 gate per node, whereas exp6 found 2 gates per node ~4x more
+efficient on text. Also, a plain conductance node's speed and target are tied ((up+dn)/C vs (up+I)/(up+dn)),
+whereas a GRU has a separate update gate for speed.
+
+ARMS (all with E's notebook and copy path, matched to E's trainable count within 2%, and E's turns + turns12 recipe)
+- E (already reported): 1 gate/node, no speed switch, 1,024 nodes (raw 2,102,278 / active 1,905,574).
+- E2: 2 gates/node (exp6 rising + falling init; strong init on RISING gates only for inputs and recall lanes),
+  no speed switch, N = 752 nodes (active trainable ~1,905,000-2,100,000; exact active & raw counts verified in selftest).
+- ES: 1 gate/node, per-node speed switch on inner nodes (1/4 of inner nodes are unswitched controllers, each driving
+  3 switched inner nodes via sigma_i = sigmoid(a_i * v_ctrl + b_i), starting ~0.95 open at rest with a = 8), 1,024 nodes.
+- E2S: 2 gates/node + speed switch, N = 752 nodes.
+- H (three seeds, already passed everything): GRU ceiling.
+
+TESTS AND MARKS (pass_marks_turns.txt tests unchanged: M1, M2, C1, T1, S1, S2 naming & loops)
+- V (validity): selftests pass, and training loss at update 1,750 is no more than 10% above E's.
+- G1 (better than E): passes every mark E passes (M1, M2, C1, T1, S1, S2 loops), and scores >= 5 points above E
+  on M2 (E=70.6% -> >=75.6%) and on T1 follow-ups (E=58.6% -> >=63.6%).
+- G2 (the rematch): within 3 points of H's 3-seed mean (M2 87.0%, T1 78.6%, S2 in-session 70.4%), or above it,
+  on M2, T1, and S2 in-session naming.
+- Reported, not marked: time per update, scores at equal wall-clock time to E, switch openness during talking and silence.
+
+PREDICTIONS (chance of passing on seed 1):
+  E2:  G1 40%, G2 15%
+  ES:  G1 30%, G2 10%
+  E2S: G1 40%, G2 15%
+  At least one arm passes G1: 55%.
+
+SEEDS: Seed 1 for E2, ES, E2S; seeds 2 and 3 only for the best arm passing G1.
+ONE DECLARED REVISION: if switches stay 0.9-1.0 open throughout training (unused), restart ES and E2S with switches
+starting half open. Nothing else changes.

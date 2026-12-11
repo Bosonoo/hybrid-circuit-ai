@@ -1,0 +1,37 @@
+PASS MARKS AND PREDICTIONS: spring hand mouse controller vs speed control (vision_hand.py)
+Written 11 December 2026, 3:37 pm (copied from proposal_spring_hand.md before any code or run).
+
+THE QUESTION
+Should the model's output lines move the cursor by speed control (joystick) or by four pull lines (R, L, U, D)
+pulling a fixed two-stage spring hand (stage 1: dx1/dt = K*[R*(W-1-x1) + L*(0-x1)], K=50/s; stage 2: dx2/dt = k2*(x1-x2),
+k2=25/s; quiet below 0.05 counts as 0; exact exponential steps 4 per 20 ms tick; capped at 2.5 px/tick)?
+
+PART A: CONTROLLER TEST (event GRU, H=384, 3,000 updates of 32 x 512 with DAgger rising to 0.8)
+- Arm S: existing speed-control event GRU runs (vision_events_dagger_s1..3), re-tested with new movement measures.
+- Arm S-mj: speed control trained with a minimum-jerk teacher (fifth-order path, duration 0.15 + 0.1*log2(1 + D/4) s,
+  re-planned each tick, stretched if peak speed > 2.5 px/tick).
+- Arm H: spring hand trained with inverse-dynamics teacher following the same minimum-jerk plan (active logit + 4 lines
+  R, L, U, D in 0..1 via sigmoid + position estimate; loss = active + 4*lines MSE + 4*position MSE).
+
+MEASURES (closed loop from blank, 200 test streams of 30 s)
+- Bench marks: V1, V2, V2s, V3 (for H, "says move" = active output on).
+- Bell score: correlation of each reach's speed profile (resampled to 50 pts, peak-scaled) with minimum-jerk speed.
+- Leap: mean speed over first 60 ms as share of peak speed (~0.1 min-jerk, ~1 existing teacher).
+- Smoothness: dimensionless jerk = integral(jerk^2) * duration^5 / distance^2 (lower is smoother).
+- Noise test: output noise every tick at 1%, 2%, 5% of output full range (velocity range 5 px/tick, lines range 1).
+- Offset test: constant 2% offset on every output; report cursor drift in stretches with no target.
+- Also reported: time to hit, path straightness, time per update.
+
+MARKS (every seed must pass)
+- H0 (hand can be driven — selftest): teacher alone driving spring hand closed loop reaches V2 >= 98% and bell >= 0.95;
+  S-mj teacher must pass the same.
+- H1 (spring hand points as well): Arm H passes V2 >= 90%, V1 after stop <= 1.0 px, V3 >= 90% on all 3 seeds.
+- H2 (smoother on noisy lines): at 2% output noise, on every seed, Arm H's dimensionless jerk is <= half of S-mj's,
+  AND Arm H's V2 stays >= 85%.
+
+PREDICTIONS (chance of passing)
+  H0: 90%, H1: 70%, H2: 80%.
+  Reported only: clean H bell beats S-mj by >= 0.05 (35%); S-mj bell beats S by >= 0.2 (85%).
+
+ONE DECLARED REVISION: if H1 fails because hand lags (reaches time out at 3 s), double firmness K = 100/s.
+PART B (circuit spring hand CH): runs only if Part A passes H0 and H1 (and after Circuit Pointer v1).

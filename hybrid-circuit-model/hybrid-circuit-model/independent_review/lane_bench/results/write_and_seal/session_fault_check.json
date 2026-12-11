@@ -1,0 +1,790 @@
+{
+ "stream_shared_H_s1": {
+  "name": "stream_shared_H_s1",
+  "total_subject_answers": 144,
+  "named_asked_pct": 20.83,
+  "wrong_earlier_subject_pct": 23.61,
+  "wrong_earlier_subject_n": 34,
+  "neither_pct": 55.56,
+  "both_pct": 0.0,
+  "wrong_cases": {
+   "n": 34,
+   "asked_notes_mean": 6.44,
+   "wrong_notes_mean": 5.74,
+   "wrong_gt_asked_count_pct": 32.4,
+   "wrong_eq_asked_count_pct": 23.5,
+   "wrong_lt_asked_count_pct": 44.1,
+   "wrong_is_most_notes_in_ring_pct": 41.2,
+   "wrong_is_immediately_prev_subj_pct": 70.6,
+   "wrong_is_oldest_in_ring_pct": 41.2,
+   "asked_age_mean_chars": 12.3,
+   "wrong_age_mean_chars": 100.3,
+   "asked_attn_first30_mean": 2.044,
+   "wrong_attn_first30_mean": 1.643,
+   "asked_attn_all_mean": 2.105,
+   "wrong_attn_all_mean": 1.724,
+   "wrong_beat_asked_attn30_pct": 23.5,
+   "turn_gap_counts": {
+    "1": 24,
+    "2": 8,
+    "3": 2
+   }
+  },
+  "correct_cases_with_other_in_ring": {
+   "n": 14,
+   "asked_notes_mean": 3.79,
+   "max_other_notes_mean": 8.36,
+   "asked_attn_first30_mean": 2.54,
+   "max_other_attn_first30_mean": 2.433
+  },
+  "by_turn": [
+   {
+    "turn": 1,
+    "asked": "cat",
+    "named_asked_pct": 100.0,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 2,
+    "asked": "parrot",
+    "named_asked_pct": 18.8,
+    "wrong_subj_pct": 43.8,
+    "neither_pct": 37.5
+   },
+   {
+    "turn": 3,
+    "asked": "tiger",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 37.5,
+    "neither_pct": 62.5
+   },
+   {
+    "turn": 4,
+    "asked": "librarian",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 18.8,
+    "neither_pct": 81.2
+   },
+   {
+    "turn": 5,
+    "asked": "duck",
+    "named_asked_pct": 12.5,
+    "wrong_subj_pct": 18.8,
+    "neither_pct": 68.8
+   },
+   {
+    "turn": 6,
+    "asked": "guitar",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 43.8,
+    "neither_pct": 56.2
+   },
+   {
+    "turn": 7,
+    "asked": "elephant",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 6.2,
+    "neither_pct": 93.8
+   },
+   {
+    "turn": 8,
+    "asked": "cow",
+    "named_asked_pct": 56.2,
+    "wrong_subj_pct": 6.2,
+    "neither_pct": 37.5
+   },
+   {
+    "turn": 9,
+    "asked": "pineapple",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 37.5,
+    "neither_pct": 62.5
+   }
+  ],
+  "examples": [
+   {
+    "turn": 2,
+    "q": "What color is a parrot?",
+    "answer": "A cat tastes sweet and tay.",
+    "asked": "parrot",
+    "wrong": "cat",
+    "asked_cnt": 6,
+    "wrong_cnt": 6,
+    "asked_age": 5.5,
+    "wrong_age": 88.0,
+    "asked_attn30": 2.631,
+    "wrong_attn30": 1.744
+   },
+   {
+    "turn": 2,
+    "q": "What color is a parrot?",
+    "answer": "A cat tastes sweet and tasty.",
+    "asked": "parrot",
+    "wrong": "cat",
+    "asked_cnt": 6,
+    "wrong_cnt": 6,
+    "asked_age": 5.5,
+    "wrong_age": 107.0,
+    "asked_attn30": 2.594,
+    "wrong_attn30": 1.734
+   },
+   {
+    "turn": 2,
+    "q": "What color is a parrot?",
+    "answer": "A cat tastes like a big, strong hair made from sugar.",
+    "asked": "parrot",
+    "wrong": "cat",
+    "asked_cnt": 6,
+    "wrong_cnt": 6,
+    "asked_age": 5.5,
+    "wrong_age": 103.0,
+    "asked_attn30": 2.679,
+    "wrong_attn30": 1.839
+   },
+   {
+    "turn": 2,
+    "q": "What color is a parrot?",
+    "answer": "A cat tastes sweet and small animals.",
+    "asked": "parrot",
+    "wrong": "cat",
+    "asked_cnt": 6,
+    "wrong_cnt": 6,
+    "asked_age": 5.5,
+    "wrong_age": 70.0,
+    "asked_attn30": 2.634,
+    "wrong_attn30": 1.768
+   },
+   {
+    "turn": 2,
+    "q": "What color is a parrot?",
+    "answer": "A cat tastes sweet and juicy.",
+    "asked": "parrot",
+    "wrong": "cat",
+    "asked_cnt": 6,
+    "wrong_cnt": 6,
+    "asked_age": 5.5,
+    "wrong_age": 125.0,
+    "asked_attn30": 2.582,
+    "wrong_attn30": 1.72
+   },
+   {
+    "turn": 2,
+    "q": "What color is a parrot?",
+    "answer": "A cat tastes like a big building vegetable.",
+    "asked": "parrot",
+    "wrong": "cat",
+    "asked_cnt": 6,
+    "wrong_cnt": 6,
+    "asked_age": 5.5,
+    "wrong_age": 60.0,
+    "asked_attn30": 2.689,
+    "wrong_attn30": 1.814
+   },
+   {
+    "turn": 2,
+    "q": "What color is a parrot?",
+    "answer": "A cat tastes sweet and crunchy.",
+    "asked": "parrot",
+    "wrong": "cat",
+    "asked_cnt": 6,
+    "wrong_cnt": 6,
+    "asked_age": 5.5,
+    "wrong_age": 123.0,
+    "asked_attn30": 2.584,
+    "wrong_attn30": 1.715
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A cat is where a small ipply fruit that is usually heavy.",
+    "asked": "tiger",
+    "wrong": "cat",
+    "asked_cnt": 5,
+    "wrong_cnt": 6,
+    "asked_age": 10.0,
+    "wrong_age": 170.0,
+    "asked_attn30": 1.612,
+    "wrong_attn30": 1.332
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A cat tastes sweet.",
+    "asked": "tiger",
+    "wrong": "cat",
+    "asked_cnt": 5,
+    "wrong_cnt": 9,
+    "asked_age": 10.0,
+    "wrong_age": 109.0,
+    "asked_attn30": 1.743,
+    "wrong_attn30": 1.544
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot lives in a climber to be a bathroom or strong things.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 6,
+    "asked_age": 10.0,
+    "wrong_age": 45.5,
+    "asked_attn30": 2.503,
+    "wrong_attn30": 2.6
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A cat is a place where they help me that are not the sun and the redich them.",
+    "asked": "tiger",
+    "wrong": "cat",
+    "asked_cnt": 5,
+    "wrong_cnt": 6,
+    "asked_age": 10.0,
+    "wrong_age": 111.0,
+    "asked_attn30": 1.619,
+    "wrong_attn30": 1.43
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot lives in a big, red or other things like a castable person called a tart, and it's usually green.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 6,
+    "asked_age": 10.0,
+    "wrong_age": 82.5,
+    "asked_attn30": 2.489,
+    "wrong_attn30": 2.588
+   }
+  ]
+ },
+ "turns12_g_E_s1": {
+  "name": "turns12_g_E_s1",
+  "total_subject_answers": 144,
+  "named_asked_pct": 38.19,
+  "wrong_earlier_subject_pct": 41.67,
+  "wrong_earlier_subject_n": 60,
+  "neither_pct": 20.14,
+  "both_pct": 4.17,
+  "wrong_cases": {
+   "n": 60,
+   "asked_notes_mean": 6.33,
+   "wrong_notes_mean": 12.15,
+   "wrong_gt_asked_count_pct": 71.7,
+   "wrong_eq_asked_count_pct": 3.3,
+   "wrong_lt_asked_count_pct": 25.0,
+   "wrong_is_most_notes_in_ring_pct": 65.0,
+   "wrong_is_immediately_prev_subj_pct": 48.3,
+   "wrong_is_oldest_in_ring_pct": 31.7,
+   "asked_age_mean_chars": 12.8,
+   "wrong_age_mean_chars": 136.7,
+   "asked_attn_first30_mean": 0.792,
+   "wrong_attn_first30_mean": 5.086,
+   "asked_attn_all_mean": 0.989,
+   "wrong_attn_all_mean": 5.292,
+   "wrong_beat_asked_attn30_pct": 95.0,
+   "turn_gap_counts": {
+    "1": 34,
+    "2": 20,
+    "3": 4,
+    "4": 1,
+    "5": 1
+   }
+  },
+  "correct_cases_with_other_in_ring": {
+   "n": 39,
+   "asked_notes_mean": 5.51,
+   "max_other_notes_mean": 11.05,
+   "asked_attn_first30_mean": 4.627,
+   "max_other_attn_first30_mean": 0.985
+  },
+  "by_turn": [
+   {
+    "turn": 1,
+    "asked": "cat",
+    "named_asked_pct": 100.0,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 2,
+    "asked": "parrot",
+    "named_asked_pct": 100.0,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 3,
+    "asked": "tiger",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 93.8,
+    "neither_pct": 6.2
+   },
+   {
+    "turn": 4,
+    "asked": "librarian",
+    "named_asked_pct": 43.8,
+    "wrong_subj_pct": 50.0,
+    "neither_pct": 6.2
+   },
+   {
+    "turn": 5,
+    "asked": "duck",
+    "named_asked_pct": 12.5,
+    "wrong_subj_pct": 68.8,
+    "neither_pct": 18.8
+   },
+   {
+    "turn": 6,
+    "asked": "guitar",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 56.2,
+    "neither_pct": 43.8
+   },
+   {
+    "turn": 7,
+    "asked": "elephant",
+    "named_asked_pct": 6.2,
+    "wrong_subj_pct": 75.0,
+    "neither_pct": 18.8
+   },
+   {
+    "turn": 8,
+    "asked": "cow",
+    "named_asked_pct": 81.2,
+    "wrong_subj_pct": 18.8,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 9,
+    "asked": "pineapple",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 12.5,
+    "neither_pct": 87.5
+   }
+  ],
+  "examples": [
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A cat is a cat a cat that lives in the backpecks.",
+    "asked": "tiger",
+    "wrong": "cat",
+    "asked_cnt": 5,
+    "wrong_cnt": 6,
+    "asked_age": 13.0,
+    "wrong_age": 213.0,
+    "asked_attn30": 1.809,
+    "wrong_attn30": 4.022
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot is a big, but it have a small plants.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 12,
+    "asked_age": 13.0,
+    "wrong_age": 55.0,
+    "asked_attn30": 0.886,
+    "wrong_attn30": 5.224
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot is a place where there and rastes.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 18,
+    "asked_age": 13.0,
+    "wrong_age": 134.2,
+    "asked_attn30": 0.678,
+    "wrong_attn30": 5.571
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrots is a white band.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 12,
+    "asked_age": 13.0,
+    "wrong_age": 126.0,
+    "asked_attn30": 0.634,
+    "wrong_attn30": 5.393
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot is a great that can stories or a stories, which is now to have a parry book book in a place color.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 12,
+    "asked_age": 13.0,
+    "wrong_age": 109.0,
+    "asked_attn30": 0.763,
+    "wrong_attn30": 5.277
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot is a cature of a tool that have four birds.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 13,
+    "asked_age": 13.0,
+    "wrong_age": 74.2,
+    "asked_attn30": 0.756,
+    "wrong_attn30": 5.554
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrots gets are have a sun color.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 13,
+    "asked_age": 13.0,
+    "wrong_age": 119.2,
+    "asked_attn30": 1.759,
+    "wrong_attn30": 5.226
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot is a bakery and good or color or one casting, the size of plastic that with a store or color of a pipen white or every teather.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 13,
+    "asked_age": 13.0,
+    "wrong_age": 75.2,
+    "asked_attn30": 0.883,
+    "wrong_attn30": 5.563
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot is a persot.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 12,
+    "asked_age": 13.0,
+    "wrong_age": 63.0,
+    "asked_attn30": 0.567,
+    "wrong_attn30": 5.657
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrot is a color or your fains.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 12,
+    "asked_age": 13.0,
+    "wrong_age": 82.0,
+    "asked_attn30": 0.507,
+    "wrong_attn30": 5.438
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrots are like a white or color or color or play things in a big and a lot of poter or a bather when you wear and every and water and a good and toy.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 13,
+    "asked_age": 13.0,
+    "wrong_age": 63.2,
+    "asked_attn30": 0.837,
+    "wrong_attn30": 5.383
+   },
+   {
+    "turn": 3,
+    "q": "Where does a tiger live?",
+    "answer": "A parrots are it's a big ball that helps made of the soil of a big have pounding and other to stories.",
+    "asked": "tiger",
+    "wrong": "parrot",
+    "asked_cnt": 5,
+    "wrong_cnt": 13,
+    "asked_age": 13.0,
+    "wrong_age": 78.2,
+    "asked_attn30": 0.699,
+    "wrong_attn30": 5.363
+   }
+  ]
+ },
+ "turns12_H_s1": {
+  "name": "turns12_H_s1",
+  "total_subject_answers": 144,
+  "named_asked_pct": 73.61,
+  "wrong_earlier_subject_pct": 8.33,
+  "wrong_earlier_subject_n": 12,
+  "neither_pct": 18.06,
+  "both_pct": 0.69,
+  "wrong_cases": {
+   "n": 12,
+   "asked_notes_mean": 8.75,
+   "wrong_notes_mean": 6.08,
+   "wrong_gt_asked_count_pct": 8.3,
+   "wrong_eq_asked_count_pct": 8.3,
+   "wrong_lt_asked_count_pct": 83.3,
+   "wrong_is_most_notes_in_ring_pct": 16.7,
+   "wrong_is_immediately_prev_subj_pct": 83.3,
+   "wrong_is_oldest_in_ring_pct": 16.7,
+   "asked_age_mean_chars": 27.5,
+   "wrong_age_mean_chars": 168.1,
+   "asked_attn_first30_mean": 1.329,
+   "wrong_attn_first30_mean": 2.108,
+   "asked_attn_all_mean": 1.611,
+   "wrong_attn_all_mean": 2.129,
+   "wrong_beat_asked_attn30_pct": 91.7,
+   "turn_gap_counts": {
+    "1": 10,
+    "2": 1,
+    "6": 1
+   }
+  },
+  "correct_cases_with_other_in_ring": {
+   "n": 90,
+   "asked_notes_mean": 5.33,
+   "max_other_notes_mean": 11.92,
+   "asked_attn_first30_mean": 4.919,
+   "max_other_attn_first30_mean": 0.671
+  },
+  "by_turn": [
+   {
+    "turn": 1,
+    "asked": "cat",
+    "named_asked_pct": 100.0,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 2,
+    "asked": "parrot",
+    "named_asked_pct": 100.0,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 3,
+    "asked": "tiger",
+    "named_asked_pct": 100.0,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 4,
+    "asked": "librarian",
+    "named_asked_pct": 68.8,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 31.2
+   },
+   {
+    "turn": 5,
+    "asked": "duck",
+    "named_asked_pct": 100.0,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 6,
+    "asked": "guitar",
+    "named_asked_pct": 87.5,
+    "wrong_subj_pct": 6.2,
+    "neither_pct": 6.2
+   },
+   {
+    "turn": 7,
+    "asked": "elephant",
+    "named_asked_pct": 0.0,
+    "wrong_subj_pct": 12.5,
+    "neither_pct": 87.5
+   },
+   {
+    "turn": 8,
+    "asked": "cow",
+    "named_asked_pct": 100.0,
+    "wrong_subj_pct": 0.0,
+    "neither_pct": 0.0
+   },
+   {
+    "turn": 9,
+    "asked": "pineapple",
+    "named_asked_pct": 6.2,
+    "wrong_subj_pct": 56.2,
+    "neither_pct": 37.5
+   }
+  ],
+  "examples": [
+   {
+    "turn": 6,
+    "q": "What is a guitar for?",
+    "answer": "A duck is a container that helps us see things like food, like a sunty, special clothes to protect themes.",
+    "asked": "guitar",
+    "wrong": "duck",
+    "asked_cnt": 6,
+    "wrong_cnt": 8,
+    "asked_age": 12.5,
+    "wrong_age": 54.5,
+    "asked_attn30": 0.944,
+    "wrong_attn30": 2.988
+   },
+   {
+    "turn": 7,
+    "q": "Tell me about elephants.",
+    "answer": "A duck is a big creature where you can fly around your favorite to their head. It is usually a small animal with a big dog.",
+    "asked": "elephant",
+    "wrong": "duck",
+    "asked_cnt": 9,
+    "wrong_cnt": 8,
+    "asked_age": 10.0,
+    "wrong_age": 199.5,
+    "asked_attn30": 1.137,
+    "wrong_attn30": 2.981
+   },
+   {
+    "turn": 7,
+    "q": "Tell me about elephants.",
+    "answer": "A guitant is a small device that has a long tail and a long cat, but it's a surface of a hard. They are usually white or warm or a hard. It has a big hosse and a ball.",
+    "asked": "elephant",
+    "wrong": "cat",
+    "asked_cnt": 9,
+    "wrong_cnt": 0,
+    "asked_age": 10.0,
+    "wrong_age": 999,
+    "asked_attn30": 3.586,
+    "wrong_attn30": 0.0
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow is a fruit.",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 6,
+    "asked_age": 33.0,
+    "wrong_age": 78.5,
+    "asked_attn30": 0.98,
+    "wrong_attn30": 1.873
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow make a fruit that is fruit.",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 6,
+    "asked_age": 33.0,
+    "wrong_age": 102.5,
+    "asked_attn30": 1.218,
+    "wrong_attn30": 2.068
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow is a fruit.",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 6,
+    "asked_age": 33.0,
+    "wrong_age": 80.5,
+    "asked_attn30": 0.976,
+    "wrong_attn30": 2.002
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow make ore.",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 6,
+    "asked_age": 33.0,
+    "wrong_age": 80.5,
+    "asked_attn30": 1.328,
+    "wrong_attn30": 2.133
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow make a vegetable!",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 6,
+    "asked_age": 33.0,
+    "wrong_age": 78.5,
+    "asked_attn30": 1.208,
+    "wrong_attn30": 2.027
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow is a fruit.",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 6,
+    "asked_age": 33.0,
+    "wrong_age": 80.5,
+    "asked_attn30": 0.962,
+    "wrong_attn30": 2.017
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow is a fruit.",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 6,
+    "asked_age": 33.0,
+    "wrong_age": 80.5,
+    "asked_attn30": 0.991,
+    "wrong_attn30": 1.982
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow is a vegetable.",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 6,
+    "asked_age": 33.0,
+    "wrong_age": 78.5,
+    "asked_attn30": 1.03,
+    "wrong_attn30": 2.026
+   },
+   {
+    "turn": 9,
+    "q": "Is a pineapple a fruit or a vegetable?",
+    "answer": "A cow make a vegetable, a cow or a piece of pies.",
+    "asked": "pineapple",
+    "wrong": "cow",
+    "asked_cnt": 9,
+    "wrong_cnt": 9,
+    "asked_age": 33.0,
+    "wrong_age": 104.0,
+    "asked_attn30": 1.59,
+    "wrong_attn30": 3.203
+   }
+  ]
+ }
+}

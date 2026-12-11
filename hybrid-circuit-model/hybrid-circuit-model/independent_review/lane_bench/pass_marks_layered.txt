@@ -1,0 +1,66 @@
+PASS MARKS AND PREDICTIONS: layered circuit E with parallel scan (layered.py)
+Written 11 December 2026, 3:29 pm (copied from proposal_layered_circuit.md before any code or run).
+
+THE IDEA
+Arrange Circuit E's conductance nodes in 4 layers where each layer's links take their gates ONLY from layers below
+it (input nodes included; no links within a layer, none from above). Every node's exact step becomes
+  v[k+1] = a[k] * v[k] + b[k]
+  a = exp(-(up + dn) * dt / C),  b = (1 - a) * (up * V_S + I) / (up + dn)
+with a in (0, 1] and b >= 0 (pure non-negative conductance physics; midpoint reads the layer below halfway through
+the step). All time steps of each layer are computed together by an exact associative parallel scan (chunked
+Hillis-Steele doubling in PyTorch, no Triton needed), working layers bottom to top.
+
+ARMS
+- Arm L (main proposal): 4 layers of width W = 372, gpn = 1 (1 gate per node, matching Circuit E's 2,102,278
+  trainable count within 1%: ~2,097,000 trainable). Key/val/qry (32 each) sit in layer 3; 32 recall lanes act as
+  inputs to layer 4 (exact causal 256-note notebook computed all at once); 32 copy-query nodes sit in layer 4;
+  output nodes gated by layer 4 and below, p = softmax(beta * (v_out + copy_gain * copy)).
+- Arm L2 (declared side-by-side variant): same 4-layer parallel-scan circuit with gpn = 2 (CMOS rising + falling
+  gates, exp6 init, rising-only input/recall gates), W = 252 (~2,105,000 trainable, matching E within 1%).
+- Precision benchmark (overlooked pre-cloud check from exp1_flat_4096_bf16): measure FP32 vs TF32 vs BF16 GEMM
+  speed, VRAM, and numerical/loss parity on L's parallel scan before cloud GPU selection.
+
+CHECKS BEFORE TRAINING (selftest)
+1. Computing a random layered circuit all at once gives the same voltages as stepping one step at a time: within
+   1e-9 in 64-bit, within 1e-5 in 32-bit.
+2. Training loss computed all at once (notebook + copy path at 256 notes) equals stepping character by character
+   the way tests do: within 1e-5.
+3. Gradients equal those of the step-by-step version within 1e-4.
+4. Wiring allows no link from the same layer or from above (structural by construction, verified).
+5. Timing and card memory for one 1-3-turn update and one 12-turn update of 128 rows at 2 and 4 steps/char
+   (plus FP32 vs TF32 vs BF16 speed/parity).
+
+RECIPE, SEEDS AND MARKS (exact Circuit E turns_g + turns12_g recipe)
+- 1,750 updates of 1-3-turn runs from scratch (batch 128, lr 0.02, 2 & 4 steps/char mixed), then 350 updates of
+  12-turn runs from that network (lr 0.005).
+- Seed 1 first; seeds 2 and 3 only if seed 1 passes everything.
+- Marks: M1, M2, C1, T1, S1, S2 (naming >= 50% of fresh, loops <= 10%), exact remember.py tests.
+- Also reported: time per update, total training time, peak card memory against E's (turns_g E: 3.06 h / 6.29 s/upd;
+  turns12_g E: 54.6 min / 9.36 s/upd; 1.16 GB peak).
+
+PREDICTIONS (chance, from proposal_layered_circuit.md)
+- At least 10x faster per 12-turn update than E's replayed update (9.36 s -> <= 0.94 s): 85%.
+- After 1-3-turn stage, names subject (M2) within 5 points of E's 77.4%: 55%.
+- After 12-turn stage: T1 passes 50%, S2 naming passes 45%, S2 loops passes 40%, passes everything 25%.
+- For L2 (2 gates): higher chance of beating E's M2/T1 (+10% over L's predictions).
+
+ONE DECLARED REVISION: if L trains much faster but scores lower, double the updates (3,500 + 700), nothing else changed.
+
+NOTE 6:18 pm (selftest & timing benchmark completed before training; results/layered/timing_precision.json):
+- Adjusted Arm L2 width from W=252 to W=262 so active trainable count (2,087,054; after masking falling input/recall
+  gates) matches Arm L (W=372, active=2,085,654) and Circuit E (raw 2,102,278) within 1%.
+- Implemented exact analytical reverse-scan custom autograd (_ParallelScanFn) so parallel scan backward uses O(B*N*W)
+  VRAM instead of 12x Hillis-Steele intermediates.
+- selftest PASS on both L and L2:
+  - L : fp64 diff 7.99e-15, fp32 diff 9.06e-06 (290 chars > 256 ring), grad parity 6.93e-05 (loss diff 0.00e+00).
+  - L2: fp64 diff 1.07e-14, fp32 diff 2.38e-06 (290 chars > 256 ring), grad parity 1.89e-05 (loss diff 4.77e-07).
+- Uncontested RTX 3070 timing & precision parity (turns 128x260 chunk=32; turns12 128x700 chunk=8):
+  - L  fp32: turns S2=0.845s (0.98 GB), S4=1.573s (1.84 GB) -> mean 1.21 s/upd (5.2x faster than E's 6.29 s/upd);
+             turns12 S2=3.063s (0.69 GB), S4=5.003s (1.27 GB) -> mean 4.03 s/upd (2.3x faster than E's 9.36 s/upd;
+             misses the 10x turns12 prediction because copy/notebook + chunk=8 scan overhead scales linearly at T=700).
+  - L2 fp32: turns S2=1.016s (0.84 GB), S4=1.728s (1.58 GB) -> mean 1.37 s/upd (4.6x faster than E);
+             turns12 S2=4.738s (0.60 GB), S4=4.858s (1.10 GB) -> mean 4.80 s/upd (2.0x faster than E).
+  - Precision parity (single-step loss): TF32 matches FP32 to 0.00001 on L and 0.00000 on L2; BF16-GEMM within 0.00015
+    single-step (full multi-update parity deferred to scaling_check.py SC3). Neither TF32 nor BF16 speeds up W=262-372
+    on RTX 3070 because elementwise scan ops dominate over small GEMMs.
+- Training L (seed 1) and L2 (seed 1) next in fp32 (chunk-t=32, chunk-t12=8).

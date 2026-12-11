@@ -1,0 +1,5 @@
+seal_arm2_s1 | seal.py arm2 --seed 1 --threads 1
+seal_arm3_s1 | seal.py arm3 --seed 1 --threads 1
+seal_arm4_s1 | seal.py arm4 --seed 1 --threads 1
+seal_arm4c_s1 | seal.py arm4c --seed 1 --threads 1
+END

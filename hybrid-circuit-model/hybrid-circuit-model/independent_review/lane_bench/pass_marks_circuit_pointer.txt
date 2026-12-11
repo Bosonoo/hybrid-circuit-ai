@@ -1,0 +1,44 @@
+PASS MARKS AND PREDICTIONS: Circuit Pointer v1, the circuit on the vision bench (vision_circuit.py)
+Written 11 December 2026, 3:33 pm (copied from proposal_circuit_pointer.md before any code or run).
+
+GATE MET: All three seeds of the event GRU (vision_events_dagger_s1..3) finished at 3:05 pm and agreed on every mark:
+  V1 after stop 0.500-0.503 px (ok), V2 reaching 99.48-99.87% (mean 99.65%, ok), V3 quiet 98.48-98.69% (ok);
+  V1 moving 1.018-1.033 px (x), V2s power-on 0.0% (x).
+
+THE NETWORK (arm C)
+- Body: lane_bench.py's CircuitNet (two gates per node, rising and falling, exp6 starting values, fixed resting start,
+  log-space capacitances 0.002 to 2.0).
+- Inputs: 2,048 event lanes of vision.py (brighter + darker for 32 x 32 pixels), connected through RISING GATES ONLY
+  (research entry 18; falling-bank links of inputs masked off).
+- Outputs: 10 output points, read in pairs as differences:
+  - pair 0: move logit = beta * (v_out[0] - v_out[1])
+  - pairs 1-2: velocity (x, y) = VMAX * tanh(beta * (v_out[2:4] - v_out[4:6]))
+  - pairs 3-4: position (x, y) = (W / 2) * (1 + tanh(beta * (v_out[6:8] - v_out[8:10])))
+- Size: n_hid = 460 inner points (active trainable count ~2,803,000, matching event GRU's 2,805,893 within 0.2%).
+- Timing: 20 ms ticks as in vision.py, mixed 2 and 4 exact steps/tick in practice; tests at 4 steps/tick.
+- Optimization: piecewise CUDA graph Replay (PIECE=64 ticks, mathematically exact gradients verified in selftest).
+
+PRACTICE (the GRU's DAgger recipe, unchanged where it can be)
+- 3,000 updates of 32 streams x 512 ticks.
+- State carries on across windows; power-on reset from fixed resting start with chance 0.05 per window.
+- Closed loop (DAgger): network drives its own cursor with chance rising from 0 to 0.8 over updates 0..1000, then 0.8.
+- Loss: move + 4 * velocity + 4 * position, grad clip 1.0.
+- Learning rates: circuit's own from lane_bench.py (0.02 for links/biases/gains, 0.01 for a, b, c) with vision.py's
+  cosine schedule (1.0 -> 0.1).
+
+TESTS AND MARKS (closed loop from blank, 200 test streams of 30 s, exact vision.py run_bench)
+- CP1 (the circuit can point), on every one of three seeds:
+  - V2 reaching: on target within 2 s for >= 90% of targets;
+  - V1 after stop: <= 1.0 pixel;
+  - V3 quiet: never says "move" in >= 90% of stretches with no target.
+- CP2 (against the GRU): V2 within 5 points of event GRU's 3-seed mean (99.65% -> >= 94.65%).
+- Reported, not marked: V1 while moving, V2s at power-on, median time to hit, path straightness, time per update,
+  scores at equal training time.
+
+PREDICTIONS (chance of passing):
+  CP1 on all three seeds: 35%.
+  CP2: 25%.
+
+SEEDS: Seed 1 first; seeds 2 and 3 at once if seed 1 passes CP1.
+ONE DECLARED REVISION: if V2 lands between 50% and 90% and training loss is still falling at update 3,000,
+run 6,000 updates instead. Nothing else changes.

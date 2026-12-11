@@ -1,0 +1,3610 @@
+{
+ "n_cases": 64,
+ "results": {
+  "turns12_H_s1": {
+   "recall": {
+    "plain_256": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 175.9,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 59.38,
+      "real_words_pct": 93.27,
+      "sample_answers": [
+       "A bird makes a \"poh-\"oo\" sound.",
+       "A hippo eats leaves and flowers.",
+       "A hippo lives in the ocean.",
+       "A hippo makes a loud, rumbling sound."
+      ]
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 263.2,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.43,
+      "sample_answers": [
+       "A celery makes a cule sound.",
+       "A celery eats plants and small animals.",
+       "A celery lives in the water.",
+       "A celery makes a sound like a grass."
+      ]
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 532.5,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.72,
+      "sample_answers": [
+       "A janitor makes a loud, chirping sound when it's salad.",
+       "A janitor eats plants like antseater, and a flat surface.",
+       "A janitor lives in the ocean.",
+       "A janitor makes a soft squeak."
+      ]
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1510.5,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.02,
+      "sample_answers": [
+       "A ring makes a \"moo\" sound.",
+       "A rope eats hay and grass.",
+       "A rope is a spiny colored animal with a room with a farm and a spiny special colored with a bable.",
+       "A ring makes a \"moo\" sound."
+      ]
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3376.8,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.84,
+      "sample_answers": [
+       "At the factory like the factory shop that see spiry and the factory of the factory of time.",
+       "A cap is usually a small animal with a hard sugar.",
+       "A cap lives in a cap or a bark.",
+       "At the factory, like a big house called a factory."
+      ]
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8313.0,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.45,
+      "sample_answers": [
+       "A marker makes a loud, thumping sound.",
+       "A marker eats small animals like reder, and other small insects.",
+       "A marker lives in the ocean.",
+       "A marker makes a loud, rumbling sound."
+      ]
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16201.1,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.89,
+      "sample_answers": [
+       "A scooter makes a store, like a store.",
+       "A scooter eats seeds.",
+       "A scooter lives in the musin.",
+       "A scooter makes a sound like a soft \"roo-roo\" sound."
+      ]
+     }
+    },
+    "flat_4096": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 175.5,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 59.38,
+      "real_words_pct": 93.23,
+      "sample_answers": [
+       "A bird makes a \"poh-\"oo\" sound.",
+       "A hippo eats leaves and flowers.",
+       "A hippo lives in the ocean.",
+       "A hippo makes a loud, rumbling sound."
+      ],
+      "older256_attn_mean": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 263.9,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 1.56,
+      "real_words_pct": 94.04,
+      "sample_answers": [
+       "A celery makes a cule sound.",
+       "A celery eats plants and small animals.",
+       "A celery lives in the water.",
+       "A celery makes a sound like a grass."
+      ],
+      "older256_attn_mean": 0.0333
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 530.7,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.31,
+      "sample_answers": [
+       "A janitor makes a loud, chirping sound when it moves.",
+       "A janitor eats plants like grass and light to a come to mixe.",
+       "A janitor lives in the ocean.",
+       "A janitor makes a soft squeak."
+      ],
+      "older256_attn_mean": 0.1898
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1509.5,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.57,
+      "sample_answers": [
+       "A spinach is a red and carrot with a blue-gray and a has a farm and a hat to people what it make a long to make things around.",
+       "A cashier is a green vegetable.",
+       "A rope is a small, spiny animal with a room, which is a type of grain that go on in a special box to make it move.",
+       "A spinach is a red and small animal with a big sound."
+      ],
+      "older256_attn_mean": 0.5987
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3382.8,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.4,
+      "sample_answers": [
+       "A trap is red.",
+       "A spoon is red.",
+       "A spadal is a color them in the sound of wood and work with the sun and a bakery.",
+       "A spinach is a color that is usually white or gray."
+      ],
+      "older256_attn_mean": 0.831
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8324.3,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.85,
+      "sample_answers": [
+       "A cap is usually black and a lot of carrot.",
+       "A sold is a color that is a long the toy stard on a park or a condains and a long tail.",
+       "A pear is a small piece of clothing that can be a for hands and people for their cars on their called a wame.",
+       "A sold is a brown and a soft place where you can star desicks and a big clothes to make the world."
+      ],
+      "older256_attn_mean": 0.8518
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16215.3,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.2,
+      "sample_answers": [
+       "A cham can be and small animals, like a big clothing that can store a delicious a room.",
+       "A skate is a color use to color the show to protect them and a sarm and sometimes for us to make sure and a building on the books.",
+       "A hel cold makes a \"scarf \"carro\" oa \"whoos.",
+       "A ship can be any doors, which are strong animals."
+      ],
+      "older256_attn_mean": 0.8517
+     }
+    },
+    "paged_map_d1": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 175.9,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 59.38,
+      "real_words_pct": 93.27,
+      "sample_answers": [
+       "A bird makes a \"poh-\"oo\" sound.",
+       "A hippo eats leaves and flowers.",
+       "A hippo lives in the ocean.",
+       "A hippo makes a loud, rumbling sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 263.2,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.43,
+      "sample_answers": [
+       "A celery makes a cule sound.",
+       "A celery eats plants and small animals.",
+       "A celery lives in the water.",
+       "A celery makes a sound like a grass."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 531.4,
+      "n_pages": 1,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.11,
+      "sample_answers": [
+       "A janitor makes a loud, chirping sound when it moves.",
+       "A janitor eats plants like grass and light to a come to mixe.",
+       "A janitor lives in the ocean.",
+       "A janitor makes a soft squeak."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.4835
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1514.2,
+      "n_pages": 5,
+      "t0_named_pct": 73.44,
+      "recall_pct": 1.56,
+      "real_words_pct": 93.45,
+      "sample_answers": [
+       "A spinach is a red and carrot bird.",
+       "A rope is a color that is usually white or gray.",
+       "A rope is a spinach with a hole in the sky.",
+       "A spinach is a red and small animal with a big sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.12,
+      "match_strength_right": 0.0421,
+      "match_strength_wrong": -0.173
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3371.7,
+      "n_pages": 12,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.8,
+      "sample_answers": [
+       "A theatel is a red and ball.",
+       "A cap is usually white.",
+       "A fer holks in a car health of the sine and the sun with the sould when you keep are in a spot to carry the store.",
+       "A sweater works in a sweet special sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0735
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8312.0,
+      "n_pages": 31,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 89.93,
+      "sample_answers": [
+       "A rice makes a \"hooo\" on \" am\" oom.",
+       "A saus noes a stado, blue, so the to lound the big the sife bark of a small picket.",
+       "A rean lives in a pencoum-siled or a pencil can to called people who hold their hands in the distances.",
+       "A cap is usually a bark or black share."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0574
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16206.3,
+      "n_pages": 59,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 90.33,
+      "sample_answers": [
+       "A stam makes a show\" or \" puzzll with a \"spuzzar-placer\" or \" puzzle.",
+       "A ship can be knien like a starform house called a ballet stars.",
+       "A hel can makes a loud, grayish-shipe\" shipler.",
+       "A ship can ship."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0537
+     }
+    },
+    "paged_map_d5": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 263.2,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.43,
+      "sample_answers": [
+       "A celery makes a cule sound.",
+       "A celery eats plants and small animals.",
+       "A celery lives in the water.",
+       "A celery makes a sound like a grass."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1509.6,
+      "n_pages": 5,
+      "t0_named_pct": 73.44,
+      "recall_pct": 1.56,
+      "real_words_pct": 93.06,
+      "sample_answers": [
+       "A spinach is a red and carrot bird.",
+       "A rope is a color that is usually white or gray.",
+       "A rope is a spinach with a hole in the sky.",
+       "A spinach is a red and small animal with a big sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": 0.0421,
+      "match_strength_wrong": -0.173
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3371.5,
+      "n_pages": 12,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.08,
+      "sample_answers": [
+       "A thurter makes a sound like a \"bag\" or a short.",
+       "A cap is usually a sharp to make shape.",
+       "A fringer works at the factoon. They help us heal the bakery safe and a bananas.",
+       "A cap is red."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0735
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16205.4,
+      "n_pages": 59,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.0,
+      "sample_answers": [
+       "A scooter is a white or gray shape.",
+       "A scooter is white.",
+       "A slip is a store, like a box that can be used in solio and makes to make it many them for people to eat.",
+       "A scooter makes a shorp \"chirp."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0537
+     }
+    },
+    "paged_map_d25": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 263.2,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.43,
+      "sample_answers": [
+       "A celery makes a cule sound.",
+       "A celery eats plants and small animals.",
+       "A celery lives in the water.",
+       "A celery makes a sound like a grass."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1511.6,
+      "n_pages": 5,
+      "t0_named_pct": 73.44,
+      "recall_pct": 1.56,
+      "real_words_pct": 93.17,
+      "sample_answers": [
+       "A spinach is a red and carrot bird.",
+       "A cashier is a green color.",
+       "A rope is a spinach with a hole in the sky.",
+       "A spinach is a red and small animal with a big sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.07,
+      "match_strength_right": 0.0421,
+      "match_strength_wrong": -0.173
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3373.3,
+      "n_pages": 12,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.68,
+      "sample_answers": [
+       "A cap is red.",
+       "A cap is usually white.",
+       "A pea langer is a tools to hear the world and well the river.",
+       "A cap is red."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0735
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16204.2,
+      "n_pages": 59,
+      "t0_named_pct": 73.44,
+      "recall_pct": 1.56,
+      "real_words_pct": 92.85,
+      "sample_answers": [
+       "A nip can be alvenstar.",
+       "A scooter is white.",
+       "A heaple live in a big head and smell at the sand.",
+       "A near makes a loud, chirping sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": -0.2189,
+      "match_strength_wrong": -0.0511
+     }
+    },
+    "paged_oracle_d1": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 175.9,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 59.38,
+      "real_words_pct": 93.27,
+      "sample_answers": [
+       "A bird makes a \"poh-\"oo\" sound.",
+       "A hippo eats leaves and flowers.",
+       "A hippo lives in the ocean.",
+       "A hippo makes a loud, rumbling sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 263.2,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.43,
+      "sample_answers": [
+       "A celery makes a cule sound.",
+       "A celery eats plants and small animals.",
+       "A celery lives in the water.",
+       "A celery makes a sound like a grass."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 531.4,
+      "n_pages": 1,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.11,
+      "sample_answers": [
+       "A janitor makes a loud, chirping sound when it moves.",
+       "A janitor eats plants like grass and light to a come to mixe.",
+       "A janitor lives in the ocean.",
+       "A janitor makes a soft squeak."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.4835
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1506.5,
+      "n_pages": 5,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.62,
+      "sample_answers": [
+       "A rope is red.",
+       "A rope is a color that is red or black and white.",
+       "A rope is a small, spiny animal with a room, where they are cold weather and color their favorite tools.",
+       "A spinach is a red and small animal with a big sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.1697
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3364.8,
+      "n_pages": 12,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.18,
+      "sample_answers": [
+       "A cap is red.",
+       "A cap is usually white.",
+       "A rea lastory werrs and leaves and sound.",
+       "A cap is red."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0735
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8314.7,
+      "n_pages": 31,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.34,
+      "sample_answers": [
+       "A kear makes a loud, ther's a soft, naturally white called a \"spale.",
+       "A ricker eats seawers.",
+       "A warker pights and station.",
+       "A car is usually a brown or gray sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0574
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16205.3,
+      "n_pages": 59,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.65,
+      "sample_answers": [
+       "A stams makes a stars when they are soft and strong animals.",
+       "A shop eats scores in the ground.",
+       "A coop is a colorful place called a star with a long nain and the ground.",
+       "A ship can be any short, which is a small box that makes a lood time."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0537
+     }
+    },
+    "paged_oracle_d5": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 263.2,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.43,
+      "sample_answers": [
+       "A celery makes a cule sound.",
+       "A celery eats plants and small animals.",
+       "A celery lives in the water.",
+       "A celery makes a sound like a grass."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1507.8,
+      "n_pages": 5,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.21,
+      "sample_answers": [
+       "A ring is red.",
+       "A rope is a color that is usually white or gray.",
+       "A rope is a special carrit that is red.",
+       "A spinach is a red and small animal with a big color."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.1697
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3369.8,
+      "n_pages": 12,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.39,
+      "sample_answers": [
+       "A cap is red.",
+       "A cap is usually a sharp the toy shape that shows the hose in the factory of the shower or a short.",
+       "A ring is red.",
+       "A cap is red."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0735
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16209.0,
+      "n_pages": 59,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.63,
+      "sample_answers": [
+       "A scooter is a very colored sound.",
+       "A scooter eats seeds.",
+       "A rea livering is a desking a rock and shoped and smooth in a house where they are bear with their favorite the to carry at the toy.",
+       "A roterint can be fruit or orange the sound of sife."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0537
+     }
+    },
+    "paged_oracle_d25": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 263.2,
+      "n_pages": 0,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.43,
+      "sample_answers": [
+       "A celery makes a cule sound.",
+       "A celery eats plants and small animals.",
+       "A celery lives in the water.",
+       "A celery makes a sound like a grass."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1512.2,
+      "n_pages": 5,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.74,
+      "sample_answers": [
+       "A rope is red.",
+       "A rope eat is a spiny color that is small and small animals.",
+       "A rope is a spinach with a houne.",
+       "A spinach is a red and small animal with a big sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.1697
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3368.2,
+      "n_pages": 12,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.38,
+      "sample_answers": [
+       "A cap is red.",
+       "A cap is usually white.",
+       "A river is like a bag, where the lead things in a big building the world tall trees and other things that are very big many people.",
+       "A cap is red."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0735
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16204.3,
+      "n_pages": 59,
+      "t0_named_pct": 73.44,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.51,
+      "sample_answers": [
+       "A noars make a loud, rumbling sound.",
+       "A scooter eats seeds.",
+       "A rooter lives in a field.",
+       "A roar is a white or brown or black show."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -0.0537
+     }
+    }
+   },
+   "crowding_60turn": {
+    "plain_256": [
+     {
+      "round": 1,
+      "names_subject_pct": 72.22,
+      "loops_pct": 1.04,
+      "real_words_pct": 93.0,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 44.44,
+      "loops_pct": 4.17,
+      "real_words_pct": 92.97,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 50.0,
+      "loops_pct": 2.6,
+      "real_words_pct": 93.21,
+      "finished_pct": 98.44
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 41.67,
+      "loops_pct": 2.6,
+      "real_words_pct": 92.61,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 42.36,
+      "loops_pct": 1.56,
+      "real_words_pct": 92.58,
+      "finished_pct": 100.0
+     }
+    ],
+    "flat_4096": [
+     {
+      "round": 1,
+      "names_subject_pct": 71.53,
+      "loops_pct": 1.04,
+      "real_words_pct": 92.43,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 26.39,
+      "loops_pct": 1.04,
+      "real_words_pct": 94.78,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 19.44,
+      "loops_pct": 0.52,
+      "real_words_pct": 94.39,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 14.58,
+      "loops_pct": 6.77,
+      "real_words_pct": 94.27,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 13.89,
+      "loops_pct": 8.85,
+      "real_words_pct": 94.56,
+      "finished_pct": 99.48
+     }
+    ],
+    "paged_map_d1": [
+     {
+      "round": 1,
+      "names_subject_pct": 70.83,
+      "loops_pct": 1.04,
+      "real_words_pct": 92.56,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 33.33,
+      "loops_pct": 3.65,
+      "real_words_pct": 94.09,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 31.94,
+      "loops_pct": 1.56,
+      "real_words_pct": 93.98,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 31.94,
+      "loops_pct": 3.12,
+      "real_words_pct": 93.24,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 38.19,
+      "loops_pct": 1.56,
+      "real_words_pct": 93.44,
+      "finished_pct": 99.48
+     }
+    ]
+   }
+  },
+  "turns12_H_s2": {
+   "recall": {
+    "plain_256": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 184.2,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 64.06,
+      "real_words_pct": 92.28,
+      "sample_answers": [
+       "A bird makes a sound like a \"strooooooooooop.",
+       "A hippo eats grass and seadow.",
+       "A hippo lives in the ocean.",
+       "A hippo makes a loud, loud sound."
+      ]
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 273.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 3.12,
+      "real_words_pct": 95.3,
+      "sample_answers": [
+       "A celery makes a chirping sound.",
+       "A celery eats small animals like fress and small animals.",
+       "A celery lives in a condainer on a special reater or a condarer.",
+       "A celery makes a chirping sound."
+      ]
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 542.0,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.51,
+      "sample_answers": [
+       "A janitor makes a soft materials that sounds of the some head.",
+       "A janitor eats sugar and small animals like food for starts.",
+       "A janitor lives in a field.",
+       "A janitor makes a \"spack\" sound."
+      ]
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1519.3,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.05,
+      "sample_answers": [
+       "A ring makes a soft spingores.",
+       "A ringer eats fruits.",
+       "A ring is a small, white color.",
+       "A ring is a soft who sounds bird."
+      ]
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3380.3,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.78,
+      "sample_answers": [
+       "A cap makes a \"moo\" sound.",
+       "A cap eats areang seat.",
+       "A cap lives in the ocean.",
+       "A cap makes a cap."
+      ]
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8328.0,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.49,
+      "sample_answers": [
+       "A marker makes a soft things to be hounds.",
+       "A marker is a tree of who helps people things to make things like cookies, food to make a buy to make it pases from when they are plant to make it to make sark.",
+       "A marker lives in the ocean and for strong.",
+       "A marker is made of wood."
+      ]
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16215.3,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.78,
+      "sample_answers": [
+       "A scooter makes a sound the things like a spars.",
+       "A stars eats toass and gardens.",
+       "A stars lives in the wild.",
+       "A scooter makes a sound like a sound like a seat sound."
+      ]
+     }
+    },
+    "flat_4096": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 184.4,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 65.62,
+      "real_words_pct": 92.33,
+      "sample_answers": [
+       "A bird makes a sound like a \"strooooooooooop.",
+       "A hippo eats grass and seadow.",
+       "A hippo lives in the ocean.",
+       "A hippo makes a loud, loud sound."
+      ],
+      "older256_attn_mean": 0.0005
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 274.0,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 4.69,
+      "real_words_pct": 95.95,
+      "sample_answers": [
+       "A celery makes a chirping sound.",
+       "A celery eats small animals like fress and small animals.",
+       "A celery lives in a condainer on a special reater or a condarer.",
+       "A celery makes a chirping sound."
+      ],
+      "older256_attn_mean": 0.0147
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 544.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 1.56,
+      "real_words_pct": 95.31,
+      "sample_answers": [
+       "A janitor makes a soft material sound.",
+       "A janitor eats sugar and small animals like food for starts.",
+       "A janitor lives in a field.",
+       "A janitor makes a \"spack\" sound."
+      ],
+      "older256_attn_mean": 0.0798
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1536.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.1,
+      "sample_answers": [
+       "A ring makes a colorful color.",
+       "A rope is a container where is a fail of slage and a toy to do the sky.",
+       "A ring is a small, white color.",
+       "A rope is made of a tape or a colorful corn."
+      ],
+      "older256_attn_mean": 0.4914
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3407.5,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.1,
+      "sample_answers": [
+       "A buttor like a little can work or a colorful carry food to help the sky hot sound.",
+       "A spinge is a pantal or a pananal and sun can be food to go to the air.",
+       "A peach is a spoon where you can eat food or to sea in the sand and a spood or a spood or a police or a spood or a house.",
+       "A stoon is made of a made of carrot who can sea so work on the wind."
+      ],
+      "older256_attn_mean": 0.7773
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8354.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.75,
+      "sample_answers": [
+       "A gar is a fruit of a the trace called a condar or a sound where the what holds the some sounds on the ground.",
+       "A shirt is a container where is a small and where the ore not sound.",
+       "A check is a small, colorful formed who can be found in the ground.",
+       "A gard is a color that is use to ser who ar sound when the sounds on the ground."
+      ],
+      "older256_attn_mean": 0.8426
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16246.0,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.95,
+      "sample_answers": [
+       "A champ is a color to hot we the toy.",
+       "A chectarine is a special colored where you can use to make a start.",
+       "A slow is a big color that you can use to see in the sound where it is a to the to go on a for color.",
+       "A starm is a part of a small container where you can put it or to be trees."
+      ],
+      "older256_attn_mean": 0.8391
+     }
+    },
+    "paged_map_d1": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 184.2,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 64.06,
+      "real_words_pct": 92.28,
+      "sample_answers": [
+       "A bird makes a sound like a \"strooooooooooop.",
+       "A hippo eats grass and seadow.",
+       "A hippo lives in the ocean.",
+       "A hippo makes a loud, loud sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 273.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 3.12,
+      "real_words_pct": 95.3,
+      "sample_answers": [
+       "A celery makes a chirping sound.",
+       "A celery eats small animals like fress and small animals.",
+       "A celery lives in a condainer on a special reater or a condarer.",
+       "A celery makes a chirping sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 543.2,
+      "n_pages": 1,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.72,
+      "sample_answers": [
+       "A janitor makes a soft material sound.",
+       "A janitor eats sugar and small animals like food for starts.",
+       "A janitor lives in a field.",
+       "A janitor makes a \"spack\" sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.7999
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1524.3,
+      "n_pages": 5,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.63,
+      "sample_answers": [
+       "A ring is made of a spical called a carrot called a rool mount.",
+       "A rope is a special colored a insects like a vinaches to make a box of the skall and plants.",
+       "A rope is a mone called a color that is usually where you can play with the sun.",
+       "A rope is made of a thin sound where you can put the sound or a place called a rope for place."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.6619
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3401.3,
+      "n_pages": 12,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.42,
+      "sample_answers": [
+       "A cap makes a \"moo\" called \"moo\" called \"spoo\" \"hooo\" \"orow\" sound.",
+       "A cap is a cap and a sweet and hot can carry white and to see in the ground.",
+       "A chun hesp to make a delice or a store or black or black insert.",
+       "A cap is a seat called a cap."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5904
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8341.5,
+      "n_pages": 31,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.65,
+      "sample_answers": [
+       "A marker makes a soft called \"grow\" or \"roo-hoo\".",
+       "A sarker is a special chots to help the kins or a spoce to work on to hold.",
+       "A marker is a big cat's live in the sky can be fruit on the ground.",
+       "A marker is a soft who can be flat sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5797
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16229.8,
+      "n_pages": 59,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.45,
+      "sample_answers": [
+       "A stamp is a sound where the things to find the sound of the wind.",
+       "A stars is a toy that is used to work and have a star saice.",
+       "A slip is a big, four that can be to the sug and is usually hamp.",
+       "A chirp makes a sound called a \"chorr\" called \"per. \"heoken or \"moot."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5726
+     }
+    },
+    "paged_map_d5": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 273.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 3.12,
+      "real_words_pct": 95.3,
+      "sample_answers": [
+       "A celery makes a chirping sound.",
+       "A celery eats small animals like fress and small animals.",
+       "A celery lives in a condainer on a special reater or a condarer.",
+       "A celery makes a chirping sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1521.4,
+      "n_pages": 5,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.43,
+      "sample_answers": [
+       "A ring is made of a spical called a carrot called a rool mount.",
+       "A rope is a special colored a insects like a big colorful for cars.",
+       "A rope is a mone called a color that is usually where you can play with the sun.",
+       "A rope is made of a small, explore loud or a castle or a sound called a rool."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.06,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.6619
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3398.8,
+      "n_pages": 12,
+      "t0_named_pct": 79.69,
+      "recall_pct": 1.56,
+      "real_words_pct": 92.64,
+      "sample_answers": [
+       "A chap forma the trape can seavy food.",
+       "A speach is a part of a spocy small for a thing that can be used to work on the water.",
+       "A cap is a cap of the seatound special sound when it ress a dollow or a tool that helps you water to stay and heat a part of a spoce to sound when it rood with a port or a spocean.",
+       "A cap is a sound where you can see sond chosed in the ocean."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": -1.8099,
+      "match_strength_wrong": -1.587
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16235.8,
+      "n_pages": 59,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.96,
+      "sample_answers": [
+       "A sanin is a coloring countan who loves to play with when it with a safe and a small toy that you wear or a sword.",
+       "A slide is a tool to lears a shor with a shor do the skirter to make a stars are porken.",
+       "A slifter is a small bird with the see strong and a special house at a store.",
+       "A slirk is made or clothing color."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5726
+     }
+    },
+    "paged_map_d25": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 273.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 3.12,
+      "real_words_pct": 95.3,
+      "sample_answers": [
+       "A celery makes a chirping sound.",
+       "A celery eats small animals like fress and small animals.",
+       "A celery lives in a condainer on a special reater or a condarer.",
+       "A celery makes a chirping sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1520.8,
+      "n_pages": 5,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.74,
+      "sample_answers": [
+       "A ring is made of a spical called a carrot called a rool mount.",
+       "A rope is a special colored a insects like a big colorful for cars.",
+       "A rope is a mone called a color that is usually where you can play with the sun.",
+       "A ring is a soft who sounds bird with a loud car."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 4.61,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.6619
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3391.6,
+      "n_pages": 12,
+      "t0_named_pct": 79.69,
+      "recall_pct": 1.56,
+      "real_words_pct": 92.96,
+      "sample_answers": [
+       "A cap is a soft who can the sound when it makes a loud rice.",
+       "A sanater is a tool that helps people sun and have a heam to work and play.",
+       "A peach is a spoon or clothing that soups of a sport or a sound or a sport.",
+       "A cap is a soft who called snack."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 2.51,
+      "match_strength_right": -1.6448,
+      "match_strength_wrong": -1.5896
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16228.6,
+      "n_pages": 59,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.72,
+      "sample_answers": [
+       "A stars is a person.",
+       "A said is a small, special made from the sky and some in the sail.",
+       "A stars is a show that holds the stars on the gire.",
+       "A slider makes a soft call dows in the sound of a store."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 1.27,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5726
+     }
+    },
+    "paged_oracle_d1": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 184.2,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 64.06,
+      "real_words_pct": 92.28,
+      "sample_answers": [
+       "A bird makes a sound like a \"strooooooooooop.",
+       "A hippo eats grass and seadow.",
+       "A hippo lives in the ocean.",
+       "A hippo makes a loud, loud sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 273.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 3.12,
+      "real_words_pct": 95.3,
+      "sample_answers": [
+       "A celery makes a chirping sound.",
+       "A celery eats small animals like fress and small animals.",
+       "A celery lives in a condainer on a special reater or a condarer.",
+       "A celery makes a chirping sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 543.2,
+      "n_pages": 1,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.72,
+      "sample_answers": [
+       "A janitor makes a soft material sound.",
+       "A janitor eats sugar and small animals like food for starts.",
+       "A janitor lives in a field.",
+       "A janitor makes a \"spack\" sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.7999
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1521.0,
+      "n_pages": 5,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.91,
+      "sample_answers": [
+       "A ring makes a soft color.",
+       "A rope is a special coot or a howe called a big big called a big place to see in the rough.",
+       "A rope is a mooth",
+       "A rope is made of a spinach where you can surf can a spinach or a place called a rope called a material."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.6619
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3385.6,
+      "n_pages": 12,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.87,
+      "sample_answers": [
+       "A cap makes a \"moo\" called \"moo\" called \"soot.",
+       "A cap eats fruit.",
+       "A churter lives in the ocean.",
+       "A cap makes a loud carry sound where who helps us to work or togethes."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5904
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8329.0,
+      "n_pages": 31,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 90.86,
+      "sample_answers": [
+       "A sark is a porture of clothing that can carry to make a long trients.",
+       "A sof is sweet and plantter.",
+       "A marker is a big cat's for chirping and the some of the sun.",
+       "A sarker is made of wood."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5797
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16221.7,
+      "n_pages": 59,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.99,
+      "sample_answers": [
+       "A stars is a portule chocket for make a stars.",
+       "A stars is a tool that takes like a starn and questions.",
+       "A stars lives in the wild.",
+       "A scooter is a tool that sounds like a start."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5726
+     }
+    },
+    "paged_oracle_d5": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 273.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 3.12,
+      "real_words_pct": 95.3,
+      "sample_answers": [
+       "A celery makes a chirping sound.",
+       "A celery eats small animals like fress and small animals.",
+       "A celery lives in a condainer on a special reater or a condarer.",
+       "A celery makes a chirping sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1527.0,
+      "n_pages": 5,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.41,
+      "sample_answers": [
+       "A ring makes a soft crunchy sound called a \"whoolor.",
+       "A rope is a special cool for casting a long teiche with a room or a box that to see shies and or clothes.",
+       "A ring is a small, colorful bird that can be house where the carrot and to be the sould.",
+       "A ring is a soft who sounds bird with a loud cat."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.6619
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3390.2,
+      "n_pages": 12,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.93,
+      "sample_answers": [
+       "A cap makes a \"moo\" or \"moo\" or \"moo\" or \"moo\" or \"moo\".",
+       "A cap is a cap and for things that people tell made of the air.",
+       "A cap is a cap of the sead has a finger or a hasple where it can make the animals and the sead and the toy.",
+       "A cap is a seatoum with a big care of pack and the some head and the sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5904
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16226.5,
+      "n_pages": 59,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.6,
+      "sample_answers": [
+       "A sank is a tool with a sharp sound where you can make do things at a store.",
+       "A sanic eats space and tastes like a sand and the sand and plants.",
+       "A stars lives in the ocean and is a small deging a stores.",
+       "A scooter is a tool that sounds like a shart by a staring sound when it holds when it holds the gion to make it to strong and a soft to protect the room."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5726
+     }
+    },
+    "paged_oracle_d25": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 273.7,
+      "n_pages": 0,
+      "t0_named_pct": 79.69,
+      "recall_pct": 3.12,
+      "real_words_pct": 95.3,
+      "sample_answers": [
+       "A celery makes a chirping sound.",
+       "A celery eats small animals like fress and small animals.",
+       "A celery lives in a condainer on a special reater or a condarer.",
+       "A celery makes a chirping sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1523.6,
+      "n_pages": 5,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.93,
+      "sample_answers": [
+       "A ring makes a soft color.",
+       "A rope is a special coot or a cowny color.",
+       "A rope lives in the ocean.",
+       "A ring is a soft who sounds bird."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.6619
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3384.7,
+      "n_pages": 12,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.22,
+      "sample_answers": [
+       "A cap is a soft who can the soft food that sands a lot of space and car.",
+       "A cap eats around a big can fave tall and the sun and see stinges.",
+       "A chactor lives in the ocean.",
+       "A cap is a soft who called snack."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5904
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16218.4,
+      "n_pages": 59,
+      "t0_named_pct": 79.69,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.88,
+      "sample_answers": [
+       "A pel makes a sound like a short.",
+       "A stars eats toass and gardens.",
+       "A pem is a small box with the see the sourd on the see the show the sound of the sound on the scooter.",
+       "A scootana is a sound called the tometor."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.5726
+     }
+    }
+   },
+   "crowding_60turn": {
+    "plain_256": [
+     {
+      "round": 1,
+      "names_subject_pct": 75.0,
+      "loops_pct": 1.04,
+      "real_words_pct": 93.77,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 52.08,
+      "loops_pct": 2.08,
+      "real_words_pct": 92.45,
+      "finished_pct": 98.44
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 47.22,
+      "loops_pct": 2.6,
+      "real_words_pct": 93.4,
+      "finished_pct": 97.92
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 52.08,
+      "loops_pct": 3.12,
+      "real_words_pct": 92.89,
+      "finished_pct": 98.96
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 47.22,
+      "loops_pct": 1.56,
+      "real_words_pct": 93.77,
+      "finished_pct": 100.0
+     }
+    ],
+    "flat_4096": [
+     {
+      "round": 1,
+      "names_subject_pct": 71.53,
+      "loops_pct": 3.12,
+      "real_words_pct": 92.48,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 23.61,
+      "loops_pct": 13.02,
+      "real_words_pct": 94.63,
+      "finished_pct": 91.15
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 11.11,
+      "loops_pct": 36.98,
+      "real_words_pct": 95.43,
+      "finished_pct": 74.48
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 12.5,
+      "loops_pct": 63.02,
+      "real_words_pct": 94.76,
+      "finished_pct": 57.29
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 11.11,
+      "loops_pct": 76.56,
+      "real_words_pct": 94.97,
+      "finished_pct": 35.94
+     }
+    ],
+    "paged_map_d1": [
+     {
+      "round": 1,
+      "names_subject_pct": 74.31,
+      "loops_pct": 2.08,
+      "real_words_pct": 93.68,
+      "finished_pct": 98.44
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 31.25,
+      "loops_pct": 0.52,
+      "real_words_pct": 92.67,
+      "finished_pct": 98.96
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 32.64,
+      "loops_pct": 2.08,
+      "real_words_pct": 91.06,
+      "finished_pct": 98.44
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 41.67,
+      "loops_pct": 2.6,
+      "real_words_pct": 92.06,
+      "finished_pct": 98.44
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 43.75,
+      "loops_pct": 3.12,
+      "real_words_pct": 92.19,
+      "finished_pct": 98.96
+     }
+    ]
+   }
+  },
+  "turns12_H_s3": {
+   "recall": {
+    "plain_256": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 178.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 34.38,
+      "real_words_pct": 92.47,
+      "sample_answers": [
+       "A biro makes a loud roar.",
+       "A hippor eats nectar from flowers, which is a type of flower of flowers.",
+       "A hippor lives in the water.",
+       "A hippo makes a loud, hippon sound."
+      ]
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 272.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.02,
+      "sample_answers": [
+       "A celery makes a sound like a \"mall, white sound.",
+       "A celery is a place where they can be found on the ware the boat.",
+       "A celery lives in the ocean.",
+       "A celery makes a loud, rumbling sound."
+      ]
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 538.2,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.78,
+      "sample_answers": [
+       "A janitor makes a sound like a grass.",
+       "A janitor eats small animals like jain, like a big, bud worker and a big carr.",
+       "A janitor lives in the ocean.",
+       "A janitor makes a loud, rodring sound."
+      ]
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1515.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.52,
+      "sample_answers": [
+       "A ring makes a loud \"por-\" and color.",
+       "A ring eats spings, like a big, jouster and a computer and a honge.",
+       "A ring lives in a field.",
+       "A ring makes a sound like a spingrach, squeaky, and birds."
+      ]
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3371.2,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.17,
+      "sample_answers": [
+       "A cap makes a loud, thumping sound when it makes a compunery to make the world.",
+       "A cap eats plants and small animals like insects and small animals.",
+       "A cap heavyl sounds and sledis.",
+       "A cap makes a loud roar."
+      ]
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8318.2,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.68,
+      "sample_answers": [
+       "A marker makes a loud, thumping sound.",
+       "A marker eats slightly slightly strawbears, which are and to do the mountains.",
+       "A marker lives in a book.",
+       "A marker makes a \"chico-poo\" sound."
+      ]
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16206.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.71,
+      "sample_answers": [
+       "A scooter makes a scooter and sound.",
+       "A scooter eats seaweed and plankton.",
+       "A scooter lives in the scooter and in the sand.",
+       "A scooter makes a scooter and clems."
+      ]
+     }
+    },
+    "flat_4096": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 178.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 34.38,
+      "real_words_pct": 92.47,
+      "sample_answers": [
+       "A biro makes a loud roar.",
+       "A hippor eats nectar from flowers, which is a type of flower of flowers.",
+       "A hippor lives in the water.",
+       "A hippo makes a loud, hippon sound."
+      ],
+      "older256_attn_mean": 0.0038
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 272.6,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.7,
+      "sample_answers": [
+       "A celery makes a sound like a \"mall, white sound.",
+       "A celery is a place where they can be found on the ware the boat.",
+       "A celery lives in the ocean.",
+       "A celery makes a loud, rumbling sound."
+      ],
+      "older256_attn_mean": 0.0163
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 540.6,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.65,
+      "sample_answers": [
+       "A janitor makes a sound like a grass.",
+       "A janitor eats small animals like jain, like a big hat with a big building with a special juice or a white called a big rock.",
+       "A janitor lives in the ocean.",
+       "A janitor makes a loud, rodring sound."
+      ],
+      "older256_attn_mean": 0.1583
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1507.1,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.3,
+      "sample_answers": [
+       "A cashier makes a loud roar.",
+       "A pencil is a special toy to the fun and orange.",
+       "A ring lives in a forest and a big sping or a big hat.",
+       "A mash makes a shor shor with a carrot or a shor shor doy."
+      ],
+      "older256_attn_mean": 0.5609
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3384.0,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.59,
+      "sample_answers": [
+       "A peach heavys make in a special sound where you can carry the sound on the sky.",
+       "A firefly eats plants like leaves and gorses.",
+       "A leather lives in the waller the world.",
+       "A cashier makes a sound like a the who leades or a special mammal."
+      ],
+      "older256_attn_mean": 0.7687
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8334.0,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.18,
+      "sample_answers": [
+       "A gream makes a loud fruit or a sound called a \"scineco\" or a play.",
+       "A marker wears a white or black and a water where they can be found in the works and play sounds.",
+       "A pear lives in the woods and in the water in the water.",
+       "A cashew makes a shirt in the stars and sounds."
+      ],
+      "older256_attn_mean": 0.8117
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16226.3,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.94,
+      "sample_answers": [
+       "A garlic makes a loud roar.",
+       "A banano is a colorful plant called a shirt and a hone and a banana.",
+       "A slipper lives in the ocean.",
+       "A cherry makes a loud \"wherm colors."
+      ],
+      "older256_attn_mean": 0.8168
+     }
+    },
+    "paged_map_d1": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 178.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 34.38,
+      "real_words_pct": 92.47,
+      "sample_answers": [
+       "A biro makes a loud roar.",
+       "A hippor eats nectar from flowers, which is a type of flower of flowers.",
+       "A hippor lives in the water.",
+       "A hippo makes a loud, hippon sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 272.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.02,
+      "sample_answers": [
+       "A celery makes a sound like a \"mall, white sound.",
+       "A celery is a place where they can be found on the ware the boat.",
+       "A celery lives in the ocean.",
+       "A celery makes a loud, rumbling sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 537.4,
+      "n_pages": 1,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.58,
+      "sample_answers": [
+       "A janitor makes a sound like a grass.",
+       "A janitor eats small animals like jain, like a big hat, but it can fly.",
+       "A janitor lives in the ocean.",
+       "A janitor makes a loud sound of ice sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.3483
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1516.2,
+      "n_pages": 5,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.62,
+      "sample_answers": [
+       "A spinge do what sounds like a buzzy sound where you can suil it things you wear in your but it on a room.",
+       "A peacher is a person who helps people to take care of their hon and antioxidants.",
+       "A rope is live in a forest and a big box to keep them some or a sping.",
+       "A rope makes a spingr or wood."
+      ],
+      "map_hit_before_ans_pct": 1.56,
+      "map_hit_during_ans_pct": 1.19,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.2508
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3381.8,
+      "n_pages": 12,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.93,
+      "sample_answers": [
+       "A flat makes a sound like a small insects.",
+       "A fires eats plants and small animals like latenies and longs.",
+       "A forch lives in a forest for many people.",
+       "A for makes a loud roar."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.44,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1639
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8326.6,
+      "n_pages": 31,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 90.55,
+      "sample_answers": [
+       "A firef you keep a fork is a marker marker and a container used to a form.",
+       "A marker eats slightly slightly strawberries.",
+       "A poa fish a wordary ball and go do the forest and surfaces.",
+       "A marker makes a \"chico-poo\" sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.12,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1871
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16212.9,
+      "n_pages": 59,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.49,
+      "sample_answers": [
+       "A ship makes a loud roar.",
+       "A scooper eats plants and small animals like insects and animals.",
+       "A scooter lives in the ground. They are friendly and lows of the with the time.",
+       "A cap makes a \"oo-loop \"oo\" oo \"oo\" oo \"oo\" oo look."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.12,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1654
+     }
+    },
+    "paged_map_d5": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 272.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.02,
+      "sample_answers": [
+       "A celery makes a sound like a \"mall, white sound.",
+       "A celery is a place where they can be found on the ware the boat.",
+       "A celery lives in the ocean.",
+       "A celery makes a loud, rumbling sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1515.3,
+      "n_pages": 5,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.7,
+      "sample_answers": [
+       "A spinges makes a loud roar.",
+       "A penche is a place where where to go to our boxies and spings.",
+       "A ring lives in a forest and place in a sping or a house.",
+       "A rope makes a spingr or white sound."
+      ],
+      "map_hit_before_ans_pct": 1.56,
+      "map_hit_during_ans_pct": 1.62,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.2508
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3378.8,
+      "n_pages": 12,
+      "t0_named_pct": 60.94,
+      "recall_pct": 1.56,
+      "real_words_pct": 95.03,
+      "sample_answers": [
+       "A pear makes a sound like a small insects.",
+       "A fise eats grass and leaves.",
+       "A spearal lives in the forests and forests.",
+       "A fork makes a soft an alpres and sweet from."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.31,
+      "match_strength_right": -1.1198,
+      "match_strength_wrong": -1.1646
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16210.4,
+      "n_pages": 59,
+      "t0_named_pct": 60.94,
+      "recall_pct": 1.56,
+      "real_words_pct": 90.47,
+      "sample_answers": [
+       "A shipp makes a stars of bird.",
+       "A shil can for a castle, eating stories and a safe place in froits.",
+       "A slipper lives in the sky.",
+       "A caterpillar makes a scooter \"beew\" sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.12,
+      "match_strength_right": -1.2445,
+      "match_strength_wrong": -1.1641
+     }
+    },
+    "paged_map_d25": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 272.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.02,
+      "sample_answers": [
+       "A celery makes a sound like a \"mall, white sound.",
+       "A celery is a place where they can be found on the ware the boat.",
+       "A celery lives in the ocean.",
+       "A celery makes a loud, rumbling sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1518.8,
+      "n_pages": 5,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.14,
+      "sample_answers": [
+       "A spinges makes a loud roar.",
+       "A pencil is a special kentle to take care of the spines and carry their home.",
+       "A rope is live in the ocean.",
+       "A rope makes a spingr or winds that sping energy to buy things you want to move around."
+      ],
+      "map_hit_before_ans_pct": 1.56,
+      "map_hit_during_ans_pct": 2.22,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.2508
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3373.8,
+      "n_pages": 12,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.86,
+      "sample_answers": [
+       "A pear makes a chirping sound.",
+       "A fires eats plants and small animals like latenies and longs.",
+       "A fork lives in the forest.",
+       "A fork makes a soft an apron to spear the for strings."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.56,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1639
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16210.6,
+      "n_pages": 59,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.56,
+      "sample_answers": [
+       "A shorpe makes a \"coope\" sound.",
+       "A shooter eats fruits.",
+       "A scooper works in a staming station.",
+       "A carrow makes a shirt made for propling sound."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.19,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1654
+     }
+    },
+    "paged_oracle_d1": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 178.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 34.38,
+      "real_words_pct": 92.47,
+      "sample_answers": [
+       "A biro makes a loud roar.",
+       "A hippor eats nectar from flowers, which is a type of flower of flowers.",
+       "A hippor lives in the water.",
+       "A hippo makes a loud, hippon sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 272.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.02,
+      "sample_answers": [
+       "A celery makes a sound like a \"mall, white sound.",
+       "A celery is a place where they can be found on the ware the boat.",
+       "A celery lives in the ocean.",
+       "A celery makes a loud, rumbling sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 537.4,
+      "n_pages": 1,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.58,
+      "sample_answers": [
+       "A janitor makes a sound like a grass.",
+       "A janitor eats small animals like jain, like a big hat, but it can fly.",
+       "A janitor lives in the ocean.",
+       "A janitor makes a loud sound of ice sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.3483
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1517.1,
+      "n_pages": 5,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.06,
+      "sample_answers": [
+       "A spinges makes a loud roar.",
+       "A pingo is a place where you can find their food, a people what to eat a carm.",
+       "A rope is live in a forest.",
+       "A rope makes a spingrs, bug in the mountains that make a loud, food to some hands or a big cars."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.2508
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3372.5,
+      "n_pages": 12,
+      "t0_named_pct": 60.94,
+      "recall_pct": 1.56,
+      "real_words_pct": 94.06,
+      "sample_answers": [
+       "A farm makes a chirping sound.",
+       "A chippen eats begs and small animals.",
+       "An aprop is live a friendly head and long liget.",
+       "A farm makes a chirping sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": -1.0885,
+      "match_strength_wrong": -1.1651
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8322.5,
+      "n_pages": 31,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.01,
+      "sample_answers": [
+       "A fork makes a sound like a grain is a cate.",
+       "A marker eats slightly slightly strawberries.",
+       "A mark lives in a farm.",
+       "A mark makes a \"chirp\" sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1871
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16213.6,
+      "n_pages": 59,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 91.47,
+      "sample_answers": [
+       "A shir makes a loud, sharp \"phenk.",
+       "A scooper eats plants.",
+       "A scooper lives in the ground. They are friendly and lows of the wind.",
+       "A scooter makes a scooter and clems."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1654
+     }
+    },
+    "paged_oracle_d5": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 272.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.02,
+      "sample_answers": [
+       "A celery makes a sound like a \"mall, white sound.",
+       "A celery is a place where they can be found on the ware the boat.",
+       "A celery lives in the ocean.",
+       "A celery makes a loud, rumbling sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1514.3,
+      "n_pages": 5,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.96,
+      "sample_answers": [
+       "A carnich makes a loud roar.",
+       "A caterpillar eats leaves, fruits, and smooth.",
+       "A ring lives in a forest and places.",
+       "A ring makes a spingrach with a chilp, but it makes a sping and some place called a room."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.2508
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3371.9,
+      "n_pages": 12,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.03,
+      "sample_answers": [
+       "A cap makes a loud, thumping sound when it makes a compunery to make a loud swidger to make it work.",
+       "A cap has four legs and grass.",
+       "A pea has four lives in a farm.",
+       "A cap makes a loud roar."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1639
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16204.6,
+      "n_pages": 59,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 88.82,
+      "sample_answers": [
+       "A shipp makes a stars where you can stard stars or brown.",
+       "A sholp is a white color.",
+       "A slib lives in a scooter.",
+       "A starfos makes a scooter and can work."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1654
+     }
+    },
+    "paged_oracle_d25": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 272.4,
+      "n_pages": 0,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.02,
+      "sample_answers": [
+       "A celery makes a sound like a \"mall, white sound.",
+       "A celery is a place where they can be found on the ware the boat.",
+       "A celery lives in the ocean.",
+       "A celery makes a loud, rumbling sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1518.8,
+      "n_pages": 5,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 92.06,
+      "sample_answers": [
+       "A spinges makes a spingrach sping a spingrach.",
+       "A carnie eats grass and plants.",
+       "A rope is live in the ocean.",
+       "A rope makes a spingrs, bug in the mountains that make a loud, food and a spingrs."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.2508
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3373.4,
+      "n_pages": 12,
+      "t0_named_pct": 60.94,
+      "recall_pct": 1.56,
+      "real_words_pct": 92.96,
+      "sample_answers": [
+       "A cap makes a loud, thumping sound when it makes a compunery to make a loud swidger.",
+       "A cap has four legs and small plants.",
+       "A fenc lives in a forest and is grown in a ground or a special with its prey where they are like a sand.",
+       "A cap makes a loud roar."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": -1.0885,
+      "match_strength_wrong": -1.1651
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16211.6,
+      "n_pages": 59,
+      "t0_named_pct": 60.94,
+      "recall_pct": 0.0,
+      "real_words_pct": 93.46,
+      "sample_answers": [
+       "A roost makes a sunging sound.",
+       "A shoppery is a red car with a bright animal to stay draw pictures.",
+       "A scooper lives in the scooter and is some for a place with a shirt or a scooter and the store.",
+       "A chind makes a scooter and sound."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": null,
+      "match_strength_wrong": -1.1654
+     }
+    }
+   },
+   "crowding_60turn": {
+    "plain_256": [
+     {
+      "round": 1,
+      "names_subject_pct": 65.28,
+      "loops_pct": 1.04,
+      "real_words_pct": 93.78,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 52.08,
+      "loops_pct": 0.52,
+      "real_words_pct": 93.15,
+      "finished_pct": 98.96
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 51.39,
+      "loops_pct": 2.6,
+      "real_words_pct": 91.86,
+      "finished_pct": 98.96
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 48.61,
+      "loops_pct": 3.12,
+      "real_words_pct": 93.03,
+      "finished_pct": 98.96
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 52.08,
+      "loops_pct": 3.65,
+      "real_words_pct": 93.49,
+      "finished_pct": 100.0
+     }
+    ],
+    "flat_4096": [
+     {
+      "round": 1,
+      "names_subject_pct": 65.97,
+      "loops_pct": 1.56,
+      "real_words_pct": 92.83,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 21.53,
+      "loops_pct": 3.12,
+      "real_words_pct": 92.78,
+      "finished_pct": 98.96
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 16.67,
+      "loops_pct": 9.38,
+      "real_words_pct": 90.67,
+      "finished_pct": 96.88
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 15.28,
+      "loops_pct": 17.71,
+      "real_words_pct": 88.67,
+      "finished_pct": 95.31
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 15.97,
+      "loops_pct": 31.25,
+      "real_words_pct": 85.08,
+      "finished_pct": 85.42
+     }
+    ],
+    "paged_map_d1": [
+     {
+      "round": 1,
+      "names_subject_pct": 63.89,
+      "loops_pct": 3.65,
+      "real_words_pct": 93.82,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 35.42,
+      "loops_pct": 2.6,
+      "real_words_pct": 93.22,
+      "finished_pct": 100.0
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 34.72,
+      "loops_pct": 2.6,
+      "real_words_pct": 92.21,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 45.14,
+      "loops_pct": 1.04,
+      "real_words_pct": 91.79,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 49.31,
+      "loops_pct": 2.08,
+      "real_words_pct": 93.55,
+      "finished_pct": 100.0
+     }
+    ]
+   }
+  },
+  "turns12_g_E_s1": {
+   "recall": {
+    "plain_256": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 199.1,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 45.31,
+      "real_words_pct": 93.28,
+      "sample_answers": [
+       "A bird makes a loud sound.",
+       "A hippo eats restales.",
+       "A hipport lives in a sprice or a special to play where they are brown or animal or live that makes a small animal pastices.",
+       "A hippo makes a sound."
+      ]
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 271.6,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 3.12,
+      "real_words_pct": 96.34,
+      "sample_answers": [
+       "A celery makes a tool or drink or a big, red.",
+       "A celery eats place on a big safe.",
+       "A celery lives in the people with a big sometimeters and air care of a great pet.",
+       "A celery makes a loud sound."
+      ]
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 554.9,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.39,
+      "sample_answers": [
+       "A janitor makes a loud a size of put the drawer, and a small animals like called a big backate with a small animal white and saltures.",
+       "A janitoes eats play animals and the big animal cook or citting that your sasy the water to play to play to the grass.",
+       "A janitor is a big, big, cook or a special that is a small and animal that gets like a big and water when it is a material because it's a big, butter, and wears a house that your can food.",
+       "A janitoes makes a loud, and a special box to playing sound."
+      ]
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1528.4,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.95,
+      "sample_answers": [
+       "A ring is big make it a good pet.",
+       "A ring is a big or a big place color.",
+       "You can tastes like live in the kids, and a special or the buy part on the ground with a big for your can be and vegetable to care of colord.",
+       "A ring is made of the big sound need tool things like black."
+      ]
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3379.0,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 95.19,
+      "sample_answers": [
+       "At the factory is a big body.",
+       "A cap is a small and can be factor that lives to store or clothes.",
+       "Yes, a cap is a big book can be head.",
+       "At the factory is made factory that helps us four long and cutting the souce of cheeticy."
+      ]
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8331.4,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 96.06,
+      "sample_answers": [
+       "A marker is a white.",
+       "A marker is a station birds like a train your because things and dogest that comes fruits.",
+       "A marker is small animals or clothes, and small animals.",
+       "A marker is a big and dose."
+      ]
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16220.5,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.92,
+      "sample_answers": [
+       "A scooter makes a stars and stars and sometimes to make sound.",
+       "A scooter eats from the stars and have a soft and plants and live in the size of a start, and people farm, which is a big and have a strong.",
+       "A scooter is a store it grow.",
+       "You keep a scooter."
+      ]
+     }
+    },
+    "flat_4096": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 200.8,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 46.88,
+      "real_words_pct": 92.89,
+      "sample_answers": [
+       "A bird makes a loud sound.",
+       "A hippo eats restales.",
+       "A hipport lives in a sprice or a special to play where they are brown or animal or live that makes a small animal pastices.",
+       "A hippo makes a sound."
+      ],
+      "older256_attn_mean": 0.0101
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 283.8,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 3.12,
+      "real_words_pct": 95.35,
+      "sample_answers": [
+       "A celery makes a tool or drink or a big, red.",
+       "A celery eats place on a big safe.",
+       "A celery lives in the people with a big sometimeters and air care of a great pet.",
+       "A celery makes a loud sound."
+      ],
+      "older256_attn_mean": 0.0196
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 568.1,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 4.69,
+      "real_words_pct": 94.79,
+      "sample_answers": [
+       "A janito makes a rom cleaning can be a big and body to souse.",
+       "A janitor eats like a little comportant because it eats people stay with eat potace of a comping the ground the grass.",
+       "A janito lives in the spice or a horse when you can be a lot of a grow ther eat with you can be a round or a place to protect that you stay of a place for wear and store in a store or a big body.",
+       "A janitoes make is a good pet."
+      ],
+      "older256_attn_mean": 0.271
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1575.6,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 94.29,
+      "sample_answers": [
+       "A pencil is a big big big box or a high there to made of a farm to be care of a store by seed.",
+       "A cashier is a long that is a special ring them to lears a lun.",
+       "A plate is a good pet.",
+       "A pinach is a big to sound for animal and swing days."
+      ],
+      "older256_attn_mean": 0.5408
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3454.3,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 90.52,
+      "sample_answers": [
+       "A butt is a for a spine a peace or a special or a fish to sound some of there to the oce color to can be head to eat on a small animal and food like thein a lany thin small animal in the so thead to",
+       "A cand is white that can be to the king to sound that is a green where to starm to strophing or a special and sit of raing little color or a them.",
+       "A pea is a special in made of a special and the big bir a heavy.",
+       "Yes, a peace is a green by the to sound to can be pea."
+      ],
+      "older256_attn_mean": 0.6964
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8379.3,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 90.35,
+      "sample_answers": [
+       "Yes, a hat is a big that come of made of the big color that can sound with a grow thew a cand because the a store with are and sweet and fin use a big to be and drumen to the for a the drum to stario",
+       "A sweet can a sockes a lot of for a special and see plast the sing then then to to take a lon to to to make or a they and can sorious who help they and sweet and eat to made of a lot of me food that",
+       "A pean is a fruit that can spine or a made of a smal box that can and can store to seed to the color and theme in a lot of the sound for a hate and some to the big to buy body for animal containe to",
+       "A shepher is a fruit."
+      ],
+      "older256_attn_mean": 0.7546
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16318.5,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 90.15,
+      "sample_answers": [
+       "A coot is what and the stars the sing sound to color that's made of ride and use themen to the so bod and put of me from the like a litter and plate that can and food to can be learn animal and and s",
+       "A pain is a big box that can help us and eat to to to to care color.",
+       "A hand is made to bed to see an and som a staring sit on themen a gare that have some of me fruitause that's a lon the gare then to the on the book that's at the skil the oce and eats people to prote",
+       "Yes, a wate is made of mes a small and salad that are from color and can be do themer to color that's so the other work, or a lon the plate that and a stand color and safe to for a big box to beautif"
+      ],
+      "older256_attn_mean": 0.7566
+     }
+    },
+    "paged_map_d1": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 199.1,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 45.31,
+      "real_words_pct": 93.28,
+      "sample_answers": [
+       "A bird makes a loud sound.",
+       "A hippo eats restales.",
+       "A hipport lives in a sprice or a special to play where they are brown or animal or live that makes a small animal pastices.",
+       "A hippo makes a sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 271.6,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 3.12,
+      "real_words_pct": 96.34,
+      "sample_answers": [
+       "A celery makes a tool or drink or a big, red.",
+       "A celery eats place on a big safe.",
+       "A celery lives in the people with a big sometimeters and air care of a great pet.",
+       "A celery makes a loud sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 560.6,
+      "n_pages": 1,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 94.6,
+      "sample_answers": [
+       "A janito makes a rom the sille.",
+       "A janitor eats like a little and the big that help you head with a big there with with a contain with love stall and make a long to store in a contain where you can be a space that live contain or a",
+       "A janito lives in the spice or a horse when you can be a lot of a grow ther eat with you can be a round or a place to playing safe for sound.",
+       "A janitoes make is a good pet."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": -0.3549,
+      "match_strength_wrong": -0.3906
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1517.4,
+      "n_pages": 5,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 81.7,
+      "sample_answers": [
+       "A spinach is a round a round a round a round.",
+       "A spinacher is a special in a round.",
+       "A spinacher is about the tool in a round a round.",
+       "A spinachin is a round a round."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0961
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3387.5,
+      "n_pages": 12,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 85.41,
+      "sample_answers": [
+       "A pea is a big big, big and poter.",
+       "A cap is a spinachin and a many see a peach a spinach.",
+       "A pea is about see a round a spinach.",
+       "A cap is sound makes a capbery that helps in a big orfish."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.1557
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8346.9,
+      "n_pages": 30,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 82.75,
+      "sample_answers": [
+       "A markery is white.",
+       "A marker eats station in a station that play station a station in othe to the train and makes.",
+       "A markery is a bation orastion used to the train ofly the candy plantions.",
+       "A markery markers makes a loud, a the water the train it makery the buildingggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.06,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.3457
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16232.0,
+      "n_pages": 59,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 84.38,
+      "sample_answers": [
+       "A scooter is a scooter the starld.",
+       "A scooter is a scooter the stars the stars the stars like a scooter.",
+       "A scooter is a scooter the starth sars a small fortar and help things like onderisester the scooter the somether and salans and childings.",
+       "A scooter makes a scooter the stars the size of it's a portato and can be a scooter orcan water pown the sounday."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.06,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.361
+     }
+    },
+    "paged_map_d5": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 271.6,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 3.12,
+      "real_words_pct": 96.34,
+      "sample_answers": [
+       "A celery makes a tool or drink or a big, red.",
+       "A celery eats place on a big safe.",
+       "A celery lives in the people with a big sometimeters and air care of a great pet.",
+       "A celery makes a loud sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1516.0,
+      "n_pages": 5,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 80.87,
+      "sample_answers": [
+       "A spinach is a round a round a round a round.",
+       "A spinacher is a special in a round.",
+       "A spinacher is about the tool in a round a round.",
+       "A spinachin is a round a round."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0961
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3388.9,
+      "n_pages": 12,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 85.19,
+      "sample_answers": [
+       "A pea is a big big, big and poter.",
+       "A cap is a spinachin and a many see a peach a spinach.",
+       "A pea is about see a round a spinach.",
+       "A cap is sound makes a capbery that helps in a big orfish."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.1557
+     }
+    },
+    "paged_map_d25": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 271.6,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 3.12,
+      "real_words_pct": 96.34,
+      "sample_answers": [
+       "A celery makes a tool or drink or a big, red.",
+       "A celery eats place on a big safe.",
+       "A celery lives in the people with a big sometimeters and air care of a great pet.",
+       "A celery makes a loud sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1511.6,
+      "n_pages": 5,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 83.02,
+      "sample_answers": [
+       "A pencier is a round a round a round a round.",
+       "A cashier is about the tool the tool in a rounding, roundy does shop to a pond a round.",
+       "A pencier is about the tool the tool in a round.",
+       "A pencil is about the big in a round."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.9,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.0962
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3388.3,
+      "n_pages": 12,
+      "t0_named_pct": 70.31,
+      "recall_pct": 0.0,
+      "real_words_pct": 85.15,
+      "sample_answers": [
+       "A pea is a big big, big and poter.",
+       "A cap is a spinachin and a many see a peach a spinach.",
+       "A pea is about see a round a spinach.",
+       "A cap is sound makes a capbery that helps in a big orfish."
+      ],
+      "map_hit_before_ans_pct": 0.0,
+      "map_hit_during_ans_pct": 0.0,
+      "match_strength_right": null,
+      "match_strength_wrong": 0.1557
+     }
+    },
+    "paged_oracle_d1": {
+     "0": {
+      "k": 0,
+      "n": 64,
+      "mean_notes": 199.1,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 45.31,
+      "real_words_pct": 93.28,
+      "sample_answers": [
+       "A bird makes a loud sound.",
+       "A hippo eats restales.",
+       "A hipport lives in a sprice or a special to play where they are brown or animal or live that makes a small animal pastices.",
+       "A hippo makes a sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 271.6,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 3.12,
+      "real_words_pct": 96.34,
+      "sample_answers": [
+       "A celery makes a tool or drink or a big, red.",
+       "A celery eats place on a big safe.",
+       "A celery lives in the people with a big sometimeters and air care of a great pet.",
+       "A celery makes a loud sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "4": {
+      "k": 4,
+      "n": 64,
+      "mean_notes": 560.6,
+      "n_pages": 1,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 94.6,
+      "sample_answers": [
+       "A janito makes a rom the sille.",
+       "A janitor eats like a little and the big that help you head with a big there with with a contain with love stall and make a long to store in a contain where you can be a space that live contain or a",
+       "A janito lives in the spice or a horse when you can be a lot of a grow ther eat with you can be a round or a place to playing safe for sound.",
+       "A janitoes make is a good pet."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": -0.3549,
+      "match_strength_wrong": -0.3906
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1523.7,
+      "n_pages": 5,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 84.6,
+      "sample_answers": [
+       "A spinach is a round a celery a round.",
+       "A spinacher is a special is a special round a round a round.",
+       "A spinacher is a round a round a round.",
+       "A spinachin is a round a round."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": -0.0406,
+      "match_strength_wrong": 0.0981
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3394.7,
+      "n_pages": 12,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 86.88,
+      "sample_answers": [
+       "A cap is a big big, big big, orunday and see at the green the sounday.",
+       "A cap is a small the size of a big big head forther and a cat. It's a small factory and grass.",
+       "A cap is a great and healthy see a little can see a white or see a white or cloud, special is a good foreto and a big chirping a small the wear liverss things and helps peoper.",
+       "A cap is sound a can see about the sound a can is a great and the water and eggray."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": 0.1083,
+      "match_strength_wrong": 0.1563
+     },
+     "100": {
+      "k": 100,
+      "n": 64,
+      "mean_notes": 8360.7,
+      "n_pages": 30,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 84.66,
+      "sample_answers": [
+       "A celery is a big, big, small that is a big, but it need to the size of a station and room, so makes the tallend a celery make the train is a verype of cloud a the sounday.",
+       "A celery is a station in a station and contrie.",
+       "A markery is a garden the train station is a crunchy liver the train in mark in a big differen the train onery the station.",
+       "A celery is a markin oras to people a loud, and a markin a carreliner the train stations the sandy wither the train a type of the shilding station and a good and the beacher they are filding store it"
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": 0.4393,
+      "match_strength_wrong": 0.3447
+     },
+     "200": {
+      "k": 200,
+      "n": 64,
+      "mean_notes": 16240.2,
+      "n_pages": 59,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 86.0,
+      "sample_answers": [
+       "A celery is a sound.",
+       "A celery is a scooter the stars the stars ofles.",
+       "A celery is a scooter, and oxe a scooter the star like a scooter, where likery.",
+       "A celery is a stars a store where likery in a stard."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": 0.4389,
+      "match_strength_wrong": 0.3602
+     }
+    },
+    "paged_oracle_d5": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 271.6,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 3.12,
+      "real_words_pct": 96.34,
+      "sample_answers": [
+       "A celery makes a tool or drink or a big, red.",
+       "A celery eats place on a big safe.",
+       "A celery lives in the people with a big sometimeters and air care of a great pet.",
+       "A celery makes a loud sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1523.2,
+      "n_pages": 5,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 84.86,
+      "sample_answers": [
+       "A spinach is a round a celery a round.",
+       "A spinacher is a special is a special round a round a round.",
+       "A spinacher is a round a round a round.",
+       "A spinachin is a round a round."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": -0.0406,
+      "match_strength_wrong": 0.0981
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3399.4,
+      "n_pages": 12,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 86.6,
+      "sample_answers": [
+       "A cap is a big big, big big, orunday that is a small, big, statin is a factory see a big big calle we are factory story and egitenterst and plastants and even in a small fruit and can a big things th",
+       "A cap is a small the size of a big big head forton or a small of water a big big sound.",
+       "A cap is a great and healthy see a little can a can see a healthy a good pet, a spraper or factory.",
+       "A cap is sound a can see about the sound a can is a great and the water and eggray."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": 0.1083,
+      "match_strength_wrong": 0.1563
+     }
+    },
+    "paged_oracle_d25": {
+     "1": {
+      "k": 1,
+      "n": 64,
+      "mean_notes": 271.6,
+      "n_pages": 0,
+      "t0_named_pct": 70.31,
+      "recall_pct": 3.12,
+      "real_words_pct": 96.34,
+      "sample_answers": [
+       "A celery makes a tool or drink or a big, red.",
+       "A celery eats place on a big safe.",
+       "A celery lives in the people with a big sometimeters and air care of a great pet.",
+       "A celery makes a loud sound."
+      ],
+      "map_hit_before_ans_pct": null,
+      "map_hit_during_ans_pct": null,
+      "match_strength_right": 0.0,
+      "match_strength_wrong": 0.0
+     },
+     "16": {
+      "k": 16,
+      "n": 64,
+      "mean_notes": 1533.1,
+      "n_pages": 5,
+      "t0_named_pct": 70.31,
+      "recall_pct": 4.69,
+      "real_words_pct": 84.43,
+      "sample_answers": [
+       "A janit is a color is a special that is a big bird my around and special is a big bird that is a special looking with a big bird with a special color in a special is a big bird that go to care liket.",
+       "A celery is a round.",
+       "A ringo tool is a rounday a rounday.",
+       "A spinachin is a round a round."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": 0.0171,
+      "match_strength_wrong": 0.0998
+     },
+     "40": {
+      "k": 40,
+      "n": 64,
+      "mean_notes": 3397.8,
+      "n_pages": 12,
+      "t0_named_pct": 70.31,
+      "recall_pct": 1.56,
+      "real_words_pct": 86.62,
+      "sample_answers": [
+       "A cap is a big big, big big, orunday and see at the green the sounday.",
+       "A cap is a spictory and a deron head food to dery to put they are factory story to see a to care of water in a story round.",
+       "A cap is a great and healthy see a little can see a special is a special the grounday.",
+       "A cap is sound a can see about the sound a can is a great and the water and eggray."
+      ],
+      "map_hit_before_ans_pct": 100.0,
+      "map_hit_during_ans_pct": 100.0,
+      "match_strength_right": 0.1084,
+      "match_strength_wrong": 0.1563
+     }
+    }
+   },
+   "crowding_60turn": {
+    "plain_256": [
+     {
+      "round": 1,
+      "names_subject_pct": 36.81,
+      "loops_pct": 6.77,
+      "real_words_pct": 93.0,
+      "finished_pct": 99.48
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 31.94,
+      "loops_pct": 6.77,
+      "real_words_pct": 93.5,
+      "finished_pct": 98.44
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 33.33,
+      "loops_pct": 5.73,
+      "real_words_pct": 94.63,
+      "finished_pct": 98.44
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 31.25,
+      "loops_pct": 5.21,
+      "real_words_pct": 93.4,
+      "finished_pct": 97.4
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 29.86,
+      "loops_pct": 5.21,
+      "real_words_pct": 94.12,
+      "finished_pct": 100.0
+     }
+    ],
+    "flat_4096": [
+     {
+      "round": 1,
+      "names_subject_pct": 31.25,
+      "loops_pct": 15.1,
+      "real_words_pct": 94.2,
+      "finished_pct": 90.62
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 18.06,
+      "loops_pct": 26.04,
+      "real_words_pct": 95.35,
+      "finished_pct": 80.21
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 10.42,
+      "loops_pct": 29.69,
+      "real_words_pct": 94.6,
+      "finished_pct": 79.17
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 6.94,
+      "loops_pct": 34.9,
+      "real_words_pct": 94.45,
+      "finished_pct": 84.38
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 6.94,
+      "loops_pct": 31.77,
+      "real_words_pct": 94.63,
+      "finished_pct": 81.25
+     }
+    ],
+    "paged_map_d1": [
+     {
+      "round": 1,
+      "names_subject_pct": 31.25,
+      "loops_pct": 10.94,
+      "real_words_pct": 90.5,
+      "finished_pct": 91.67
+     },
+     {
+      "round": 2,
+      "names_subject_pct": 18.06,
+      "loops_pct": 7.81,
+      "real_words_pct": 80.64,
+      "finished_pct": 95.83
+     },
+     {
+      "round": 3,
+      "names_subject_pct": 23.61,
+      "loops_pct": 9.38,
+      "real_words_pct": 79.98,
+      "finished_pct": 95.83
+     },
+     {
+      "round": 4,
+      "names_subject_pct": 22.22,
+      "loops_pct": 12.5,
+      "real_words_pct": 78.54,
+      "finished_pct": 93.23
+     },
+     {
+      "round": 5,
+      "names_subject_pct": 25.0,
+      "loops_pct": 12.5,
+      "real_words_pct": 71.86,
+      "finished_pct": 91.67
+     }
+    ]
+   }
+  }
+ },
+ "seconds": 4654.7
+}

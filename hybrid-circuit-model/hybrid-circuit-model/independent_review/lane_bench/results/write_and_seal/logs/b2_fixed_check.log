@@ -1,0 +1,23 @@
+﻿=== Training base typing circuit (1,500 upd, fixed rest) ===
+    upd  300/1500 loss=1.7220 {'words_right_pct': 0.39, 'symbols_right_pct': 37.11} | 285s
+    upd  600/1500 loss=0.8283 {'words_right_pct': 1.56, 'symbols_right_pct': 42.29} | 760s
+    upd  900/1500 loss=0.6374 {'words_right_pct': 15.62, 'symbols_right_pct': 68.95} | 1160s
+    upd 1200/1500 loss=0.3977 {'words_right_pct': 69.92, 'symbols_right_pct': 90.23} | 1664s
+    upd 1500/1500 loss=0.2178 {'words_right_pct': 81.64, 'symbols_right_pct': 95.31} | 2180s
+Base fixed-start typing L4: {'words_right_pct': 79.3, 'symbols_right_pct': 94.58, 'n': 512}
+
+=== Surgery variant b_rehearsal (off=-8.5, 1,000 upd, fixed rest) ===
+  after surgery: typing L4=76.17%, same_symbols=99.17%
+    upd  200/1000 loss=0.4069 {'on_target_pct': 59.77, 'mean_end_distance_cells': 0.734, 'typing_L4': 85.16} | 805s
+    upd  400/1000 loss=0.1554 {'on_target_pct': 56.25, 'mean_end_distance_cells': 0.71, 'typing_L4': 87.11} | 1626s
+    upd  600/1000 loss=0.1190 {'on_target_pct': 62.11, 'mean_end_distance_cells': 0.65, 'typing_L4': 88.67} | 2497s
+    upd  800/1000 loss=0.0976 {'on_target_pct': 62.5, 'mean_end_distance_cells': 0.646, 'typing_L4': 91.8} | 3172s
+    upd 1000/1000 loss=0.0775 {'on_target_pct': 62.89, 'mean_end_distance_cells': 0.622, 'typing_L4': 92.19} | 3723s
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\probes_10_11_dec\b2_fixed_check.py", line 131, in <module>
+    main()
+    ~~~~^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\probes_10_11_dec\b2_fixed_check.py", line 123, in main
+    f"pointer unseen={p_fin['test']['unseen']['on_target_pct']}% (seen={p_fin['test']['seen']['on_target_pct']}%)")
+                      ~~~~~^^^^^^^^
+KeyError: 'test'

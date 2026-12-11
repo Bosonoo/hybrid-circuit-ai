@@ -1,0 +1,158 @@
+PASS MARKS AND PREDICTIONS: write-and-seal hold points + notebook tests (seal.py, notebook_tests.py)
+Written 11 December 2026, 3:20 pm (copied from proposal_write_and_seal.md before any code or run).
+
+================================================================================
+PART 0: CHEAPER STREAM-FAULT CHECK (eval only, minutes)
+================================================================================
+Run stream_shared's 12-turn long-session test (and turns12_g E, with turns12 H as passing control) and record, for each
+answer that names the wrong subject:
+- how many notes belong to that wrong subject and to the asked subject;
+- how old each subject's notes are (in characters written since the note was written);
+- how much of the copy path's attention went to each.
+Decision rule:
+- If note count predicts wrong answers better than age does, the fix is merging/deduplicating or write-gating (N1),
+  not note age.
+- If age predicts better (older subject's notes win despite similar or fewer notes, or newer notes get ignored),
+  the fix is note age (counted in characters written, scaled by a query node).
+
+================================================================================
+PART 1: WRITE-AND-SEAL HOLD POINTS (seal.py, CPU, 16 runs)
+================================================================================
+TASK: memory_density.py's store task (16 symbols, 4 bits each, one per 20 ms beat), at load 8 (32 bits offered), with:
+1. A store lane lit with each symbol of the string to keep; symbols without it are distractors on the same 16 lanes.
+2. Distractors in the gap: on half of practice strings, each gap beat carries a random symbol with chance 0.2 (no store lane).
+3. Gaps growing in stages: 0.2 s -> 0.5 s -> 1 s -> 2 s (10 -> 25 -> 50 -> 100 beats).
+   - Advance a stage when held bits at current gap reach 75% of best at 0.2 s, or after 1,500 updates in a stage.
+   - A quarter of each batch repeats earlier stages.
+   - At most 6,000 updates of 64 strings in all, 2 and 4 steps a beat mixed, scored at 4.
+   - Practice stops at 2 s on purpose (no noise in practice; noise tested only without retraining).
+
+ARMS (16 inner + 16 hold points, or matched trainable count; 3 seeds each except 4c seed 1):
+- Arm 1: hold_points.py's circuit as is (switches start ~half open) on the new task.
+- Arm 2: Arm 1, switches start shut (~0.005 open at rest, >= 0.5 when controller is up; e.g., a = 12, thr = 0.94).
+- Arm 3: Arm 2, switch can reach exact zero: clamp(a*v_j + b, 0, 1) with smooth stand-in gradient (1 + gamma*|u|)^-2 below 0.
+- Arm 4: Arm 3 + positive self-feedback on each hold point (pull-up when high, pull-down when low, outside switch),
+  gain 0 for first half of practice then raised steadily until each point snaps to 0 or 1. Report max write conductance
+  against feedback conductance at the end.
+- Arm 4c: Arm 4 with full feedback from update 0, seed 1 only (control: predicted to fail to train).
+- Arm G: NoisyGRU matched trainable count, update gate started at "keep" (bias +3).
+
+TESTS (no retraining; 2,048 strings, or 1,024 for 60 s test; 4 steps/beat; Fano bits):
+- T0: 0.2 s quiet gap (base capacity).
+- T1: 10 s quiet gap (500 beats).
+- T2: 60 s quiet gap (3,000 beats).
+- T3: 2 s gap carrying 20 distractor symbols at random beats.
+- T4: 5 s quiet gap with 0.01 V noise per beat on every point.
+- Switch openness: median during gap beats (quiet and distractor), and largest during store beats.
+
+MARKS (every seed must pass):
+- Validity: every arm holds >= 12 bits at T0. Otherwise new practice broke basic storage and that arm says nothing about sealing.
+- S1 (sealed): median openness during gap < 0.01, and largest openness during store beats > 0.5.
+- S2 (long silence): T1 keeps >= 80% of T0's bits, and T2 keeps >= 65%.
+- S3 (distractors): T3 keeps >= 70% of T0's bits.
+- S4 (noise): T4 keeps >= 90% of T0's bits. Also report loss under 2% for Arm 4 vs Arm 3.
+
+PREDICTIONS (chance every seed passes; proposal's, then review's):
+  Arm 1:  S1 10%, S2 15%, S3 10%, S4 30%  (review: fails, openness 0.05-0.20, <25% distractors)
+  Arm 2:  S1 40%, S2 45%, S3 25%, S4 35%  (review: passes 10 s silence, <40% distractors)
+  Arm 3:  S1 55%, S2 55%, S3 45%, S4 40%  (review: passes S1-S3, loses >=10% to noise)
+  Arm 4:  S1 45%, S2 50%, S3 40%, S4 45%  (review: as Arm 3 + <2% lost to noise, 0.85-0.95 bits/pt)
+  Arm 4c: fails to train
+  Arm G:  S2 35%, S3 40%, S4 50%
+
+================================================================================
+PART 2: NOTEBOOK SCALE & PAGING EVALS (N2 & N3 PART 1; eval only first)
+================================================================================
+Existing trained networks: turns12_g_E_s1 and turns12_H_s1..3, no retraining.
+Tests:
+- 60-turn session (SESSION * 5, 16 takes) measuring crowding.
+- Recall-at-distance test: a never-seen subject, then k other turns (k = 1, 4, 16, 40 for N2; also 100, 200 for N3),
+  then a question pointing back to it. Note: check first whether conversation data has phrasing pointing back past
+  the last turn (e.g., follow-up / reminder phrasing or "What did we talk about earlier?" / pronoun follow-up).
+  Record exact phrasing before running.
+- N2 conditions: plain 256-note ring vs flat 4,096-note ring.
+- N3 Part 1 conditions: plain 256, flat 4,096, paged (pages of 256 notes, mean summary key, top-2 pages fetched + latest
+  256 ring = 768 notes), paged oracle (always includes page holding asked subject's notes), each paged condition tested
+  at fetch delays of 1, 5, and 25 characters.
+
+MARKS N2:
+- B0 (validity): at 256 notes, recall at k = 16 is <= 10%.
+- B1: at 4,096 notes, recall at k = 16 is >= 70% of recall at k = 1.
+- B2: at 4,096 notes, naming & follow-ups at usual distance within 3 pts of 256; last round of 60-turn session within 5 pts.
+PREDICTIONS N2: B0 75%, B1 30%, B2 40%.
+
+MARKS N3 PART 1 (P0-P4 judged at 1-char delay):
+- P0 (validity): plain 256 recalls <= 10% at k = 16.
+- P1 (using fetched page): with oracle, recall at k = 40 is >= 70% of recall at k = 1.
+- P2 (map finds page): for k >= 16, a page holding the subject's notes is in top-2 fetched >= 80% of the time.
+- P3 (recall through map): at k = 40 and k = 200, recall is >= 70% of recall at k = 1.
+- P4 (no harm nearby): at k = 1 within 3 pts of plain 256; 60-turn last-round naming no more than 5 pts lower.
+- P5 (asking ahead; judged only if P3 passes): at 5-char delay, recall through map at k = 40 is >= 80% of 1-char delay.
+PREDICTIONS N3: P0 75%, P1 55%, P2 30%, P3 20%, P4 55%, P5 45% (given P3 passes).
+One declared revision for N3 Part 1 if map fails: pages by topic (join best-matching page above threshold, else new page).
+
+RESULT PART 0, stream-fault and circuit-E session-drift check (3:24 pm; probes_10_11_dec/session_fault_check.py; results/write_and_seal/session_fault_check.json; 12-turn SESSION, 16 takes = 144 subject answers each)
+  network             named_asked  wrong_earlier  neither  | wrong cases: asked_cnt vs wrong_cnt | wrong>asked_cnt | prev_turn | asked_age vs wrong_age | attn30 asked vs wrong (wrong wins%)
+  stream_shared_H_s1     20.83%       23.61% (34)  55.56%  |  6.44 vs  5.74 notes                |  32.4% (lt 44%) |   70.6%   |  12.3 vs 100.3 chars   | 2.044 vs 1.643 (23.5%)
+  turns12_g_E_s1         38.19%       41.67% (60)  20.14%  |  6.33 vs 12.15 notes                |  71.7% (most 65%)|  48.3%   |  12.8 vs 136.7 chars   | 0.792 vs 5.086 (95.0%)
+  turns12_H_s1 (ctrl)    73.61%        8.33% (12)  18.06%  |  8.75 vs  6.08 notes                |   8.3% (lt 83%) |   83.3%   |  27.5 vs 168.1 chars   | 1.329 vs 2.108 (91.7%)
+- Key finding: the two failures are NOT identical in mechanism, and BOTH age and note count matter differently:
+  1. stream_shared_H_s1: note count does NOT explain wrong-subject answers (wrong has FEWER notes on average, 5.74 vs 6.44,
+     and strictly fewer in 44.1% of cases; on turn 2 parrot vs cat both have 6 notes). Instead, 70.6% of wrong-subject
+     answers name the immediately preceding subject (age ~100 chars vs 12 chars), and 55.6% produce neither/blends.
+     Even on turns12_H_s1's rare 12 errors, wrong had fewer notes in 83.3% (e.g. pineapple age 33 losing to cow age 78-102).
+     -> Fix for stream_shared (and H's long-question slips): NOTE AGE (recency counted in characters written).
+  2. turns12_g_E_s1 (Circuit E): BOTH note count AND age hit it hard. On its 60 wrong-subject answers, the wrong older
+     subject has nearly 2x as many notes in the ring (12.15 vs 6.33; strictly more in 71.7%, single most-noted subject in
+     65.0%), stealing 6.4x more copy-path attention (5.086 vs 0.792; beating asked attention in 95.0% of errors).
+     Meanwhile turns12_H_s1 handles identical crowding cleanly (on 90 correct answers with max other notes = 11.92 vs asked
+     5.33, H's GRU query still puts 4.919 attention on asked vs 0.671 on the crowded other subject).
+     -> Circuit E's 1-gate state cannot suppress older repeated notes; fixing E needs both a stronger cell (rematch E2/ES)
+        and/or note age + write-gating/deduplication.
+
+NOTE 3:25 pm (before coding notebook_tests.py for N2 & N3 Part 1):
+- Checked converse.py and turns.py for phrasing that points back past the last turn: the conversation data contains
+  no explicit "earlier/remember" phrasing; the only trained back-referencing phrasing is turns.FOLLOW[cat][pattern]
+  (category-specific pronoun follow-ups such as "What does it eat?", "What sound does it make?", "What tools do they
+  use?", "What can you see there?").
+- Therefore N2/N3 recall-at-distance uses: turn 0 = a never-seen subject from test.json (set == "new subject",
+  cat in FOLLOW, using other_pattern_q + its teacher answer), followed by k intervening real Q&A turns from OTHER
+  categories (no subjects of the target's category; drawn from practice records, ~100 chars/turn so k=200 is ~20,000
+  notes / ~80 pages), followed by the category-specific follow-up question FOLLOW[cat][pattern]. Reported at k = 0
+  (usual immediate follow-up), 1, 4, 16, 40 (and 100, 200 for N3), alongside the 60-turn SESSION*5 crowding test.
+
+RESULT PART 2, N2 (flat 4,096) & N3 Part 1 (paged map + oracle) (11 December 2026, 6:18 pm; notebook_tests.py eval; results/write_and_seal/notebook_n2_n3_eval.json; 64 held-out new-subject cases + 60-turn SESSION*5 x 16 takes)
+
+  model            k=0 (256/4k)  k=1 (256/4k)  k=16 (256/4k/map/orac)  older256_attn (k=40/200)  map_hit (k=16)  60-turn round 5 (plain256 -> flat4096 -> paged_map_d1)
+  turns12_H_s1     59.4 / 59.4   0.00 / 1.56   0.00 / 0.00 / 1.56 / 0.00   0.831 / 0.852           0.12%           42.36% -> 13.89% (-28.5) -> 38.19% (-4.2)
+  turns12_H_s2     64.1 / 65.6   3.12 / 4.69   0.00 / 0.00 / 0.00 / 0.00   0.777 / 0.839           0.00%           47.22% -> 11.11% (-36.1) -> 43.75% (-3.5)
+  turns12_H_s3     34.4 / 34.4   0.00 / 0.00   0.00 / 0.00 / 0.00 / 0.00   0.769 / 0.817           1.19%           52.08% -> 15.97% (-36.1) -> 49.31% (-2.8)
+  turns12_g_E_s1   45.3 / 46.9   3.12 / 3.12   0.00 / 0.00 / 0.00 / 1.56   0.696 / 0.757           0.00%           29.86% ->  6.94% (-22.9) -> 25.00% (-4.9)
+
+  Marks judged (all 4 models agree completely):
+  - B0 / P0 (validity, plain 256 recall <= 10% at k=16): PASS (0.00% across all 4 models).
+  - B1 (flat 4,096 recall at k=16 >= 70% of k=1): FAIL (0.00% at k=16 across all 4 models; also k=1 itself is 0.00-4.69%
+    because turns12 never trained pronoun follow-ups across intervening turns).
+  - B2 (flat 4,096 no harm: k=0 within 3 pts, 60-turn round 5 within 5 pts): FAIL (massive crowding collapse on ALL 4
+    models!). Although k=0 stays within +0.0 to +1.6 pts, copy attention on notes older than 256 climbs to 75.7-85.2%
+    and 60-turn round-5 naming collapses by -22.9 to -36.1 pts (H: 42-52% -> 11-16%; E: 29.9% -> 6.9%).
+  - P1 (oracle recall at k=40 >= 70% of k=1): FAIL (0.00% on H_s1/s2, 1.56% on H_s3 and E_s1 even with 100% oracle page
+    delivery, across delays 1, 5, and 25 chars). Without training to resolve cross-turn references, fetching the right
+    page alone does not make the network query it.
+  - P2 (time-ordered mean page map hit >= 80% for k >= 16): FAIL (0.00-1.19% at k=16, 0.00% at k=40/100/200). Confirms
+    the proposal's prediction: averaging 256 mixed notes blurs subject keys completely.
+  - P3 (map recall): FAIL (P5 not judged).
+  - P4 (paged no harm nearby: k=1 within 3 pts, 60-turn round 5 within 5 pts): PASS ON ALL 4 MODELS! Limiting active
+    notes to 768 (live 256 + top-2 fetched pages) cuts crowding dramatically, restoring round-5 naming to within -2.8 to
+    -4.9 pts of plain 256 (H_s1 -4.17, H_s2 -3.47, H_s3 -2.77, E_s1 -4.86).
+  - Architectural takeaway for cloud: NEVER dump thousands of notes into flat attention; paged/bounded active working
+    sets cure crowding immediately, while true long-range retrieval requires topic-indexed/learned summary keys plus
+    practice on multi-turn recall-at-distance.
+
+NOTE PART 1 (6:18 pm, partial progress on seal.py CPU pool):
+- Arm G (keep-biased GRU ceiling, 3 seeds) finished:
+    s1: T0=31.94, T1(10s)=30.45 (95.3%), T2(60s)=7.99 (25.0%), T3(dist)=31.99 (100%), T4(noise)=23.70 (74.2%)
+    s2: T0=31.96, T1(10s)=30.85 (96.5%), T2(60s)=9.37 (29.3%), T3(dist)=31.96 (100%), T4(noise)=23.27 (72.8%)
+    s3: T0=31.95, T1(10s)=31.04 (97.2%), T2(60s)=8.56 (26.8%), T3(dist)=31.95 (100%), T4(noise)=24.33 (76.1%)
+  Arm G passes Validity, T1 (10 s), and S3 (distractors), and FAILS S2 at 60 s (25-29% vs 65%) and S4 noise (73-76% vs 90%).
+- Circuit arms 1, 2, 3, 4, and 4c (seed 1) are currently running on CPU; full Part 1 RESULT will be appended when done.

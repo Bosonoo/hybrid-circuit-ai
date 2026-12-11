@@ -1,0 +1,240 @@
+{
+ "name": "speak_E_s1",
+ "layout": "skip_top",
+ "score": {
+  "keys_registered": 7787,
+  "keys_as_chosen_pct": 99.987,
+  "keys_per_second": 8.111,
+  "keys_per_second_lowest_row": 8.033,
+  "stalls": 0,
+  "rows": 32
+ },
+ "answers_finished_pct": 96.88,
+ "names_subject_pct": 91.67,
+ "rows": [
+  {
+   "q": "Is an ant a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, an ant ant ant ant and have a big plants and can be food and good pet.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a bat?",
+   "set": "new pairing",
+   "typed_answer": "A bat is brown.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Can a bear swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a bear is swim.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a beaver have?",
+   "set": "new pairing",
+   "typed_answer": "A beaver has four legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a bee make?",
+   "set": "new pairing",
+   "typed_answer": "A bee makes a loud on the sound.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a butterfly?",
+   "set": "new pairing",
+   "typed_answer": "A butterfly is a small and have a person for money called a tree by people to to the place that you can be harm and sometimes to the sometimes to care of with a vegetable.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a camel make?",
+   "set": "new pairing",
+   "typed_answer": "A camel makes a loud.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a cat live?",
+   "set": "new pairing",
+   "typed_answer": "A cat lives in the so the sunider the so they are other for your head to helps us from the so they are often in a special sweet and water that is a small and flavorite.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a cheetah?",
+   "set": "new pairing",
+   "typed_answer": "A cheetah is big or a material that you can be and can be ground that is blue.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a chicken have?",
+   "set": "new pairing",
+   "typed_answer": "A chicken has a chicken to protector the size of pants for cold.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What sound does a cow make?",
+   "set": "new pairing",
+   "typed_answer": "A cow makes a cow make fruit or rinds, and friendly and a cow make you to the small, pudding the salad to the sound.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "What color is a crab?",
+   "set": "new pairing",
+   "typed_answer": "A crabb",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Where does a crocodile live?",
+   "set": "new pairing",
+   "typed_answer": "A crocodile lives in the soft and grow and fun.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a crow live?",
+   "set": "new pairing",
+   "typed_answer": "A crow lives in a little because it lives in the size of a strong, and vegetables.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a deer?",
+   "set": "new pairing",
+   "typed_answer": "A deer is about the play with a long and called a deer in someonies.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Is a dog a good pet?",
+   "set": "new pairing",
+   "typed_answer": "Yes, a dog is a good pet.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a dolphin have?",
+   "set": "new pairing",
+   "typed_answer": "A dolphin has  a dolphin store, nuts, and a lot of a fish.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Where does a donkey live?",
+   "set": "new pairing",
+   "typed_answer": "A donkey lives in the song and flast that helps people and small and container that lives in the source of a special box.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How big is a dragonfly?",
+   "set": "new pairing",
+   "typed_answer": "A dragonfly is about the sky people to carry and crash on the like animals that are special care of wood.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Tell me about ducks.",
+   "set": "new pairing",
+   "typed_answer": "Hap is a fruit or fawer in a trong about the beautiful books.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How big is an eagle?",
+   "set": "new pairing",
+   "typed_answer": "An eagle is about 10-15 feet to protects.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Can an elephant swim?",
+   "set": "new pairing",
+   "typed_answer": "Yes, an elephant is swim.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "How many legs does a fish have?",
+   "set": "new pairing",
+   "typed_answer": "A fish has four legs.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Is a flamingo a good pet?",
+   "set": "new pairing",
+   "typed_answer": "No, a flamingo is a gray and they harm and hard the know to good pet.",
+   "answer_finished": true,
+   "names_subject": true
+  },
+  {
+   "q": "Good afternoon!",
+   "set": "small talk new",
+   "typed_answer": "Good after can be and starm, starm, red.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "How was your day?",
+   "set": "small talk new",
+   "typed_answer": "You can you was on the big can find and anterso and sit on the ocean see it live in a small sweet and sometimes to play in the size of a store in the size of a small and container to cool that you keep a big sit and flavorite in many sometimeste",
+   "answer_finished": false,
+   "names_subject": false
+  },
+  {
+   "q": "What do you like to eat?",
+   "set": "small talk new",
+   "typed_answer": "You can like to can like to eat.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I am hungry.",
+   "set": "small talk new",
+   "typed_answer": "I'm hungry hungry need play tasty ball in a flavoriter by play and can be farm.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Can we be friends?",
+   "set": "small talk new",
+   "typed_answer": "Satifich is a big bowly white bowl.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "Do you like rain?",
+   "set": "small talk new",
+   "typed_answer": "Yes, I do! I like rains and a big buy white strong and fresh and can be fun to cut it tasty and used to can for a starms, paperians and cooking it is green.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "I drew a picture today!",
+   "set": "small talk new",
+   "typed_answer": "I'm horngether.",
+   "answer_finished": true,
+   "names_subject": false
+  },
+  {
+   "q": "What is your favorite game?",
+   "set": "small talk new",
+   "typed_answer": "A cron is a big and healthy favorite plastic.",
+   "answer_finished": true,
+   "names_subject": false
+  }
+ ]
+}

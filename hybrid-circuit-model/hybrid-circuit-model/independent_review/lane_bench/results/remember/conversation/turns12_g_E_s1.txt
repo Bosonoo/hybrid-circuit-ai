@@ -1,0 +1,272 @@
+Conversation with E (seed 1, data turns12), temperature 0.5.
+[held out] = a test question: never practised (a new subject, or a new pairing of question and subject).
+
+PART 1: every turn from rest, as trained; two answers to each line.
+
+you:      Hello!
+circuit: Hello!
+circuit: Tello!
+
+you:      How are you?
+circuit: Tould can be a place coold with a store by people with as about the so play the so lot of the size of air animals and eas fruit.
+circuit: You can food are not are a specially.
+
+you:      What is your name?
+circuit: I'm helps stuch is not and strameliage to strong.
+circuit: You can is name from the sandle in the size of build and good people who live in your flowers, like a big buy the around on to play in your because that can be and so they have love to car to see and
+
+you:      What does a cat eat?
+circuit: A cat eats fruits, and a small body body.
+circuit: A cat eats grass and lots of metal and insects.
+
+you:      Where does a tiger live?
+circuit: A tiger lives in a specially and sometimes to be from from and to clothoes, and small and requires to playing and cat the carn a tree sorite of the shor.
+circuit: A tiger lives in a special and crunchy.
+
+you:      What sound does a cow make?   [held out]
+circuit: A cow makes a great fruit to sound.
+circuit: A cow makes a loud, like a big, red or sound. It hot the sound.
+
+you:      Can a duck swim?
+circuit: Yes, a duck is a big brown and a little brown or a sprincin sead to greates to care.
+circuit: Yes, a duck is swim.
+
+you:      What color is a banana?   [held out]
+circuit: A banananas are a big, but it need to good and sometimes fruits.
+circuit: A bananana is a tool color.
+
+you:      Is an apple good for you?   [held out]
+circuit: I han apples, and sometimes and can for your pown.
+circuit: Yes, an apple can be a casting chird water to storm.
+
+you:      What is a hammer for?
+circuit: A hammer is red or clothes in the people plants of a store long and animals that are fish, like a big, but it can be a container to protect the size of a store in a special with other fly.
+circuit: A hammer is a big, and the big plants and can be and have a small and small animals, like a white or a big that live in the ocean.
+
+you:      What does a doctor do?   [held out]
+circuit: A doctor doctor is a special around.
+circuit: A doctor doctor is a small and can be and other becauses and made of a small and the beautiful that is a small and have a dock.
+
+you:      Who works at the bakery?
+circuit: The bakery is who work.
+circuit: It's a fruit.
+
+you:      Why is the sun important?
+circuit: The sun is important because the sun your because it food, and small insects.
+circuit: The sun is a tool, and live in the sun in the sun in a gardening food in the sun and helps and make tivers and plastic.
+
+you:      Tell me about elephants.
+circuit: A elephants are fun and safe called a called a "moombery with a person and a big barrows and instruments, and a white called a yummy and a small and some the slight or other and clinchy.
+circuit: The sweet is a tool that are comb.
+
+you:      What color is a zebra?
+circuit: A zebra is a white brown or a color that helps people the sas from the size of the size of sweet and a strong and creamele and creamy when it way and the size of a buy the size of the size of a buy b
+circuit: A zebra is a fork or home or grass, plants.
+
+you:      What does a farmer do?
+circuit: A farmer is a big, but it work.
+circuit: A farmer is a big that can be a delicious that helps strong, strong and field.
+
+you:      Where do you keep a toothbrush?
+circuit: You can keep a toothbrush in the kings.
+circuit: You keep a toothbrush and can a toothbrush in the size of a small and small drink or a great and hand the son where they are move to store or long and the sun and helps us see toy, or buy and food.
+
+you:      What is cheese made from?
+circuit: A perom is made from the sometimes to chees and their helps us sweet and a tool that can be carm to stick.
+circuit: The cheese is a beautiful like a big, but it need to eat the size of a the arm.
+
+you:      Good night!
+circuit: I healthy be and light when it can be and food in a tall and plants.
+circuit: Bres about 10-10 to 100 people.
+
+you:      Thank you!
+circuit: I'm healthy and enjoy to playing to the size of the sunine and the ground.
+circuit: I'm help you wank or animals like the combins and some to fun in the size of animals.
+
+you:      What does a penguin eat?   [held out]
+circuit: A penguin eats play that can be on your flass.
+circuit: A penguin eats horses to in a pencil and can be and store, and helps white or show plate that can store.
+
+you:      What color is a parrot?   [held out]
+circuit: A parrot is a big body to put the beautiful when you because it heath.
+circuit: A parrot is a lot of the bat.
+
+you:      What is a guitar for?   [held out]
+circuit: A guitar for my really white, and a partion and eat the wall you to to see toy peoples to play red.
+circuit: A guitar is for or or the sunile with a red.
+
+you:      Tell me about the airport.   [held out]
+circuit: The air is a big, and a little in the grand.
+circuit: The air can be a place to care of ball of a place called a small bowl fruit.
+
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A pinea is a fruit.
+circuit: A pinea is a big, but it or or bird.
+
+you:      What does a librarian do?   [held out]
+circuit: A librarian does are very animals.
+circuit: A librarian does have a brace.
+
+you:      I drew a picture today!   [held out]
+circuit: I'm container and air like fish.
+circuit: The sweet is a picture that you can store or care of air.
+
+you:      Do you like rain?   [held out]
+circuit: Yes, I do! Can you help a good a fish and the cam come from the size of the clinker to seavy food of the sackention work to keep and somether strong and can people work that comes from the size of an
+circuit: Yes, I do. I like a rain to be and can be castele with it's like from a strong.
+
+PART 2: one unbroken conversation; the state carries from turn to turn with 1 s of quiet between turns (practised in runs of up to 12 turns).
+
+you:      Hello!
+circuit: Tello!
+you:      What does a cat eat?
+circuit: A cat eats grass and care of souce of a things that are and learn other.
+you:      What color is a parrot?   [held out]
+circuit: A parrot is a big, station or a delicious and care of the books that comes for animals like white.
+you:      Where does a tiger live?
+circuit: A parrots is a big, white sometimes and strong, day in a big, and have a delicious and compig, a big bird.
+you:      What does a librarian do?   [held out]
+circuit: A tiger lives in the slike a big or other sometimes of the it's made of a have friendly.
+you:      Can a duck swim?
+circuit: Yes, a duck is a big, but it's made of the dentor.
+you:      What is a guitar for?   [held out]
+circuit: A guck is a big bird.
+you:      Tell me about elephants.
+circuit: A prick is a cold.
+you:      What sound does a cow make?   [held out]
+circuit: A cow makes a loud don't for your and it's a home colored that plays and healthy sound or fun and a cold.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A pineas are a sound in a vegetable.
+you:      Thank you!
+circuit: Sounds are sound, a bird.
+you:      Good night!
+circuit: I'm healthy find a different and home of a little body from the sound.
+
+you:      Hello!
+circuit: Seetie is about the salade from the size of about the pocket.
+you:      What does a cat eat?
+circuit: A cat eats leaves and cat the somethers that works and fass and areal.
+you:      What color is a parrot?   [held out]
+circuit: A parrot is about the store long and the micron and a lot of the wild.
+you:      Where does a tiger live?
+circuit: A parrot is a color or a place to care of the size of wood or a catting size of flowers, and hand use trees, and the size of a special when your really metal that can be a toy that your body.
+you:      What does a librarian do?   [held out]
+circuit: A liger lives in a delician desertures.
+you:      Can a duck swim?
+circuit: Yes, a duck is a brace.
+you:      What is a guitar for?   [held out]
+circuit: A guck is a brace.
+you:      Tell me about elephants.
+circuit: Yes, a librarian is a big, but they are dark or a green and a small and things to stay mealth and live in a store or stay of care.
+you:      What sound does a cow make?   [held out]
+circuit: A cow makes a loud, a great forest that is made of a big house.
+you:      Is a pineapple a fruit or a vegetable?   [held out]
+circuit: A pinea is a vegetable to the sound like a vegetable and a great plants.
+you:      Thank you!
+circuit: Pinea is a vegetable that a fruit or a treat of a big, flower.
+you:      Good night!
+circuit: Cany can see a fruit.
+
+PART 3: follow-ups; the second line says "it" or "they" for the subject of the first ([held out] on a follow-up: its full question is a test question).
+
+you:      What does a cat eat?
+circuit: A cat eats grass.
+you:      Where does it live?   [held out: Where does a cat live?]
+circuit: A cat lives in the someonade.
+
+you:      What does a cat eat?
+circuit: A cat eats hold and have from moves a sprace or buffin strong and flatce.
+you:      Where does it live?   [held out: Where does a cat live?]
+circuit: A cat lives in the a sprice to car and a space and have friendly.
+
+you:      Tell me about elephants.
+circuit: A elephants are blue in my comping strong and container.
+you:      What color is it?
+circuit: A elephants are sometimes to eat white.
+
+you:      Tell me about elephants.
+circuit: The grow is a big bird that is a big have from same the big, fruit.
+you:      What color is it?
+circuit: A big is a big bird that can be to eat for a big body for a place to eat of to the size of a size of wood, rum that you because it to see and fasting the size of care of the size of water.
+
+you:      Who works at the bakery?
+circuit: The bakery is white.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+circuit: Pals see a little beautiful that is a fruit.
+
+you:      Who works at the bakery?
+circuit: At the bakery is white.
+you:      What can you see there?   [held out: What can you see at the bakery?]
+circuit: I see like the bakering see they are called a special body see animal see and food. It's sweet and can see when you can see undered to carries, and a candy favorite that can see a bakery and water ma
+
+you:      What does a farmer do?
+circuit: A farmer is down and the sarmer boatices.
+you:      What do they wear?
+circuit: A farmer wears a lot of field.
+
+you:      What does a farmer do?
+circuit: A farmer dogs are farmer spice, and the sarmerials. They are meath.
+you:      What do they wear?
+circuit: A farmer wears a hear.
+
+you:      Is an apple good for you?   [held out]
+circuit: An apple is good for your parting and source of a size of the water and healthy red.
+you:      What color is it?
+circuit: An apple is a big book or light.
+
+you:      Is an apple good for you?   [held out]
+circuit: Yes, an apple is a type of size of a big and apple.
+you:      What color is it?
+circuit: A papple is a big and the grandly and surrey or other and helps us like a small and can be and light store.
+
+you:      What is a hammer for?
+circuit: A hammer is a container to make to keep a to contain to food.
+you:      Who uses it?
+circuit: A hammer is used for your clothes.
+
+you:      What is a hammer for?
+circuit: A hammer is a cotting things like black of it's a farming that helpers.
+you:      Who uses it?
+circuit: A hammer is used by where they hard takes with lots of paper.
+
+you:      Tell me about penguins.   [held out]
+circuit: The penguins are like strong.
+you:      What does it eat?   [held out: What does a penguin eat?]
+circuit: A penguins eats stay and water.
+
+you:      Tell me about penguins.   [held out]
+circuit: I'm salled a big sit that your at the books.
+you:      What does it eat?   [held out: What does a penguin eat?]
+circuit: Afre eats eats fruits.
+
+you:      Tell me about parrots.   [held out]
+circuit: The special is a gray and parrist where to carry to pocket with a parry of even other small days, but it.
+you:      What color is it?   [held out: What color is a parrot?]
+circuit: A parrots are like a small animal of the sky been.
+
+you:      Tell me about parrots.   [held out]
+circuit: Parrots are sugar and bands.
+you:      What color is it?   [held out: What color is a parrot?]
+circuit: A parrots grow in a parry and water when you head to carn to 20 pebones in a small that can be and somest and small that live in the books.
+
+you:      Tell me about guitars.   [held out]
+circuit: The bull do!
+you:      What is it for?   [held out: What is a guitar for?]
+circuit: A guitars for food for a container who and fun to make plastic.
+
+you:      Tell me about guitars.   [held out]
+circuit: The guitars are fruit.
+you:      What is it for?   [held out: What is a guitar for?]
+circuit: An for is a big, flavor.
+
+you:      What does a librarian wear?   [held out]
+circuit: A librarian wears a lot of the cook and a great with a strong.
+you:      What do they do?   [held out: What does a librarian do?]
+circuit: A librarian is whon't don't to mear people strong and be a place white.
+
+you:      What does a librarian wear?   [held out]
+circuit: A librarian wears a person and catry about the size of the size of a farm or room, like a small build that can be a lot of vegetable with a tasting and water special white or comptach when it is a sm
+you:      What do they do?   [held out: What does a librarian do?]
+circuit: A librarian is a tool and a cat a something.
+
+PART 2 measures: {"session_real_words_pct": 92.19, "session_finished_pct": 100.0, "session_answers": 24}

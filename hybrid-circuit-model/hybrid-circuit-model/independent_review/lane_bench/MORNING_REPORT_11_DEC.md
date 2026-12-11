@@ -412,7 +412,14 @@ The recipe is H's: 1,750 updates of 1–3-turn runs from scratch.
   better than H was at the same stage.
 - **One mark still fails:** in a long conversation it names the subject less often (40% of what it manages fresh;
   the mark is 50%). H also needed the 12-turn stage to pass this.
-- That 12-turn stage (350 updates) is running now.
+- **The 12-turn stage (350 updates, finished 12:46 pm) did not close the gap.** Follow-ups rose to 59% and session
+  naming to 45% (the mark is 50%), so the circuit still fails that one mark, narrowly. By the rule written before
+  it ran, seeds 2 and 3 were not run.
+- **What its long conversation looks like.** Sentences start right and name the subject ("A cow makes a loud
+  ...", "A pineapple ... a vegetable"), but the rest is often real words in no sensible order. From about the
+  fourth turn it sometimes answers the *previous* question: "What does a librarian do?" → "A tiger lives in the
+  ...". That is the same fault the stream GRU showed (an older subject beats the newest), so the next fix is the
+  same for both: give each note in the notebook its age, so the copy path can prefer the newest question.
 
 ### 7.3 Vision: seeing a screen as a stream (your document, `vision.py`, `pass_marks_vision.txt`)
 

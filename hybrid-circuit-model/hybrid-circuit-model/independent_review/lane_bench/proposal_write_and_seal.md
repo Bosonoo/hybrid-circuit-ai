@@ -9,7 +9,8 @@ second reply proposed a four-arm test. This proposal adapts that test to this be
 same-size standard network as the ceiling, and marks written before the run. Where we disagree with that review, it
 is noted at the end.
 
-(11:29 am) Two notebook tests were added at the end, N1 and N2, at the owner's request. They are separate
+(11:29 am) Two notebook tests were added at the end, N1 and N2, at the owner's request. (11:58 am) A third, N3,
+a paged notebook with a map, was added the same way. They are separate
 experiments on circuit E's notebook, not part of the seal test.
 
 ## Why
@@ -254,12 +255,121 @@ turns.
   - That fits easily in the board's 32 MB memory chip.
   - If B1 passes, a large store outside the circuit is worth building. If it fails, N1 or merging notes comes first.
 
+### N3. A paged notebook with a map (added 11:58 am, at the owner's request)
+
+This came from the owner's idea of combining Apple's "LLM in a Flash" paper with the wire loop: a constantly
+streamed map of where the model can fetch anything it needs, from the SD card or any other part.
+
+- **The paper:** it runs models too large for working memory by keeping weights in flash and fetching only what the
+  next word needs. It does three things:
+  - predicts which parts will be active, and fetches only those;
+  - keeps recently used parts close;
+  - stores together what is used together, so one read brings it all.
+- **Here, the thing fetched is notes, not weights.** Circuit E's 2.1 million links (about 2-8 MB) already fit in the
+  board's 32 MB memory chip.
+- **Our limit is choosing, not delay.** At 20 ms a character, every store answers within one character if asked one
+  character ahead: the chip's memory, the board's memory chip, its flash chip, an SD card (about 1-5 ms a read), and
+  the PC over the cable. N2 is expected to fail from crowding, and a map that narrows the search first is the answer
+  to crowding.
+
+**The design.** The whole map cannot be streamed into 32 recall lanes, so the map lives in the host (the FPGA's
+logic beside the store), and the circuit streams its query out as now.
+
+- **The store:**
+  - up to 65,536 of the network's own notes;
+  - grouped in pages of 256 notes, in the order written;
+  - each page has a summary key, the mean of its notes' keys, kept by the host.
+- **Each character:**
+  - the query is matched against every page summary;
+  - the 2 best pages arrive one character later, as from an SD card;
+  - the lookup and the copy path then see the usual ring of the latest 256 notes plus those 2 pages, 768 notes in
+    all.
+- **The match-strength line:** the host also returns how strongly the best page matched. This is a "feeling of
+  knowing": something relevant exists, before the details arrive. In part 1 it is logged, not fed in.
+- **For the board:**
+  - a note is about 65 bytes, so a page is about 17 KB, and 65,536 notes about 4.3 MB, which still fits in the
+    memory chip; an SD card is needed beyond about 500,000 notes;
+  - in an SD card's slowest mode, about one page arrives per character;
+  - each page is stored in one piece, so one read brings it whole (the paper's third idea).
+
+**Part 1 (eval only):**
+
+- Use the trained circuit E and H, with no retraining.
+- Run N2's recall-at-distance test, extended to k = 1, 4, 16, 40, 100 and 200 turns back. A 200-turn session is
+  about 20,000 notes, or about 80 pages.
+- Conditions:
+  - the plain 256-note notebook;
+  - N2's flat 4,096 notes;
+  - paged, as above;
+  - paged with an **oracle**, where the host always fetches a page holding the asked subject's notes. The oracle
+    separates "the map chose wrongly" from "the network cannot use an old page".
+- **Fetch delay (added 12:06 pm, at the owner's request):**
+  - Every paged condition, the oracle included, is run with pages arriving 1, 5 and 25 characters after they are
+    asked for. That is about 20 ms (the board's memory chip), 100 ms (a busy SD card or the PC) and 500 ms (a
+    network).
+  - P0-P4 are judged at 1 character.
+  - In a conversation the subject word is heard several characters before the answer starts. A page asked for then
+    can still arrive in time, even though this network never practised asking ahead.
+
+**Marks:**
+
+- P0 (validity): the plain 256-note notebook recalls at most 10% at k = 16 (as N2's B0).
+- P1 (using a fetched page): with the oracle, recall at k = 40 is at least 70% of recall at k = 1. If not, the
+  network cannot use old pages without practice, the map is not judged, and part 2 comes next.
+- P2 (the map finds the page): for questions at k ≥ 16, a page holding the subject's notes is among the 2 fetched at
+  least 80% of the time. Chance is about 2 in 80.
+- P3 (recall through the map): at k = 40 and k = 200, recall is at least 70% of recall at k = 1.
+- P4 (no harm nearby):
+  - at k = 1, within 3 points of the plain notebook;
+  - in the 60-turn session, last-round naming no more than 5 points lower.
+- P5 (asking ahead; judged only if P3 passes): at a 5-character delay, recall through the map at k = 40 is at least
+  80% of the same at 1 character.
+- **Reported, not marked:**
+  - recall at every delay, 25 characters included;
+  - which pages were fetched, by k;
+  - whether the match-strength line separates right answers from wrong ones;
+  - the comparison with N2's flat 4,096 notes.
+
+**Predictions:** P0 75%, P1 55%, P2 30%, P3 20%, P4 55%, P5 45% (given that P3 passes).
+
+- Our guess is that a time-ordered page's mean key is blurred: a subject's few notes are averaged with 250 notes of
+  other text.
+- If N1 shows the network can learn to write only notes that matter, pages would become clearer. That is one reason
+  to run N1 before N3.
+
+**One declared revision:** pages by topic instead of by time.
+
+- Each new note joins the page whose summary it matches best.
+- A new page starts when no page matches above a threshold, fixed in the pass-marks file.
+- Nothing else changes.
+
+**Part 2 (only if P2 passes and P1 fails, or P3 fails):**
+
+- Practise H with the paged store in the loop: 40-turn runs, pages arriving late, and the match-strength line fed in
+  as an input.
+- Then circuit E, if H passes.
+- **The method, training from hindsight** (added 12:06 pm, at the owner's request):
+  - Page choice comes from a separate set of 32 fetch-query nodes, so the lookup's own query is left alone.
+  - After each character, it is known which page the lookup and the copy path actually drew on. In practice this is
+    measured with a lookup that can see the whole store, which is affordable in simulation.
+  - Shifted back by the fetch delay, that page is the target for the fetch query at that earlier moment: "this page
+    should have been asked for then".
+  - The loss is cross-entropy over the page summaries' scores. Characters where the latest 256 notes already held
+    most of the attention are skipped, since there was nothing to fetch.
+  - No gradient has to pass through a store or a fetch. Learned prefetchers are trained this way, from recorded
+    access patterns.
+  - The delay is drawn from 1, 5 and 25 characters, and fed in on one input line, so one network can serve a fast
+    or a slow store. A delay of 10 characters, never practised, is reported.
+- Its marks are written then.
+
 ### Order and cost
 
 - **Order:**
   1. The cheaper check above (minutes).
   2. The N2 eval (under an hour, on the GPU or the processor).
   3. N1.
+  4. N3 part 1 (eval only). On the GPU, circuit E's 200-turn sessions take minutes to an hour a condition; H's
+     take minutes.
 - **N1's cost:**
   - Circuit E's 12-turn updates take 14-26 s, so each 350-update arm is about 1.5-2.5 h.
   - The H pair takes minutes.
@@ -268,3 +378,7 @@ turns.
 - **Code:**
   - A new `notebook_tests.py`, importing `remember.py` and `stream.py` unchanged.
   - N2's first step needs no training code.
+  - N3:
+    - A subclass in `notebook_tests.py` that adds the fetched pages to the notes the lookup and the copy path see.
+    - Selftest: with no pages fetched, it equals `remember.py`'s own step exactly.
+    - Selftest: no page is ever fetched from the future.

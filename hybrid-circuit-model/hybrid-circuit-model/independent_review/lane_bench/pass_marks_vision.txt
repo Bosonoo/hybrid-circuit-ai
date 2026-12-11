@@ -98,3 +98,4 @@ RESULT revision (practice with the network at the controls), seed 1 (11:48 am; r
 - Next (11:48 am): seeds 2 and 3 for (b) and (c), the same recipe; (a) is not repeated (it failed every mark in both
   runs). The circuit follows once three seeds agree.
 - 11:50 am: the look runs of seeds 2 and 3 stopped at once on a 1.8 GB card-memory cap (seed 1 had 2 GB); restarted at 2 GB, nothing else changed.
+- 12:01 pm: with four vision runs and circuit E's 12-turn stage together, the card was full (7.7 GB) and none of the vision runs reached update 100 in 12 minutes (each tick of practice waits on the card). I stopped the four vision runs (no update kept); they rerun, unchanged, when circuit E has finished.

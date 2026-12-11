@@ -1,0 +1,22 @@
+H-dt s3: H=768, 2,022,274 trainable (H target 2,019,970)
+  stage turns: 1750 updates, lr 0.002, chunk 32
+  18:39:07 turns upd  100/1750 train=3.812 bpc 3.58 s/upd
+  18:44:38 turns upd  200/1750 train=2.367 bpc 3.44 s/upd
+  18:49:50 turns upd  300/1750 train=1.758 bpc 3.34 s/upd
+  18:54:47 turns upd  400/1750 train=1.485 bpc 3.25 s/upd
+  19:00:04 turns upd  500/1750 train=1.312 bpc 3.23 s/upd
+  19:05:12 turns upd  600/1750 train=1.180 bpc 3.20 s/upd
+  19:10:33 turns upd  700/1750 train=1.078 bpc 3.21 s/upd
+  19:15:30 turns upd  800/1750 train=1.005 bpc 3.18 s/upd
+  19:21:33 turns upd  900/1750 train=0.943 bpc 3.23 s/upd
+  19:26:43 turns upd 1000/1750 train=0.895 bpc 3.21 s/upd
+  19:33:26 turns upd 1100/1750 train=0.858 bpc 3.29 s/upd
+  19:39:51 turns upd 1200/1750 train=0.825 bpc 3.33 s/upd
+  19:46:09 turns upd 1300/1750 train=0.804 bpc 3.37 s/upd
+  19:52:13 turns upd 1400/1750 train=0.782 bpc 3.39 s/upd
+  19:58:14 turns upd 1500/1750 train=0.766 bpc 3.40 s/upd
+  20:03:50 turns upd 1600/1750 train=0.753 bpc 3.40 s/upd
+  20:09:24 turns upd 1700/1750 train=0.746 bpc 3.40 s/upd
+  20:13:54 turns upd 1750/1750 train=0.742 bpc 3.45 s/upd
+  saved timing_turns_Hdt_s3.pt (6045s)
+  stage turns12: 350 updates, lr 0.0005, chunk 16

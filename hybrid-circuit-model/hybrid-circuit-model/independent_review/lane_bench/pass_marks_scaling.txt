@@ -34,3 +34,9 @@ PREDICTIONS (chance of passing)
   SC0 95%, SC1 85%, SC2 65%, SC3 (TF32) 90%, SC3 (BF16) 35% (given exp1's +0.039 bpc penalty).
   Our guess is that L2-LM will trail GRU-LM by ~0.08-0.15 bpc at 2M params (as layered/no-recurrence trades recurrent
   capacity for speed), improve cleanly with 4x data, and show TF32 safe (<0.003 bpc diff) while BF16 loses ~0.02-0.04 bpc.
+
+NOTE 6:25 pm (selftest PASS before training):
+- lang.chars.split_text uses a 95/5 split on TinyStories-valid.txt: train=18,461,330 chars, val=971,649 chars, V=64
+  (so 25% / 50% / 100% subsets are 4.62M / 9.23M / 18.46M train chars; locked 971,649-char val unchanged across all runs).
+- scaling_check.py selftest PASS: L2LM streaming carry 160 == 80 + 80 (fp64 2.66e-15, fp32 1.43e-06), L2LM active params
+  2,065,866 vs GRULM (H=787) 2,064,365 (rel diff 0.07%).

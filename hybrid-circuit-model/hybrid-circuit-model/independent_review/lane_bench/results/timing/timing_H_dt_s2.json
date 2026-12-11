@@ -1,0 +1,53 @@
+{
+ "name": "H_dt_s2",
+ "S_rate": 4,
+ "skip": false,
+ "pauses": {
+  "0s": {
+   "pause_s": 0,
+   "new_pairing_named_pct": 91.7,
+   "new_subject_named_pct": 70.61,
+   "followup_named_pct": 77.35,
+   "loops_pct": 2.64,
+   "real_words_pct": 95.89
+  },
+  "1s": {
+   "pause_s": 1,
+   "new_pairing_named_pct": 91.7,
+   "new_subject_named_pct": 68.42,
+   "followup_named_pct": 79.06,
+   "loops_pct": 3.4,
+   "real_words_pct": 95.76
+  },
+  "5s": {
+   "pause_s": 5,
+   "new_pairing_named_pct": 92.08,
+   "new_subject_named_pct": 67.54,
+   "followup_named_pct": 79.49,
+   "loops_pct": 3.02,
+   "real_words_pct": 95.72
+  },
+  "20s": {
+   "pause_s": 20,
+   "new_pairing_named_pct": 92.08,
+   "new_subject_named_pct": 67.11,
+   "followup_named_pct": 79.49,
+   "loops_pct": 2.64,
+   "real_words_pct": 95.69
+  },
+  "60s": {
+   "pause_s": 60,
+   "new_pairing_named_pct": 91.32,
+   "new_subject_named_pct": 68.42,
+   "followup_named_pct": 79.91,
+   "loops_pct": 3.02,
+   "real_words_pct": 95.57
+  }
+ },
+ "slow_typing": {
+  "new_pairing_named_pct": 63.4,
+  "loops_pct": 1.89,
+  "real_words_pct": 93.75
+ },
+ "train_seconds": 2107.0
+}

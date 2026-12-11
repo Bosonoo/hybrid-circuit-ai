@@ -42,3 +42,13 @@ PREDICTIONS (chance of passing):
 SEEDS: Seed 1 first; seeds 2 and 3 at once if seed 1 passes CP1.
 ONE DECLARED REVISION: if V2 lands between 50% and 90% and training loss is still falling at update 3,000,
 run 6,000 updates instead. Nothing else changes.
+
+NOTE 6:25 pm (selftest & timing verified before training):
+- vision_circuit.py selftest PASS (all 6 checks): vision.py check PASS, 512-tick == 1-tick (0.00e+00), split step ==
+  CircuitNet.step_exact with falling input bank masked (0.00e+00), quiet from rest drift 9.50e-04 (<1e-3 after 200-step
+  rest settling), active trainable = 2,803,852 (rel 0.07% vs event GRU 2,805,893), VisionReplay CUDA graph == eager BPTT
+  (loss diff 3.28e-07, state 0.00e+00, max rel grad 1.38e-06).
+- Uncontested RTX 3070 timing (32 x 512 with 0.8 DAgger rollout):
+  - n_sub=2: 5.76 s/upd, peak 0.86 GB (~4.80 h for 3,000 upd)
+  - n_sub=4: 12.08 s/upd, peak 1.09 GB (~10.06 h for 3,000 upd)
+  - Mean (50/50 mixed): 8.92 s/upd (~7.43 h for 3,000 upd, under the 10 h threshold -> ready for Wave 3 solo GPU run).

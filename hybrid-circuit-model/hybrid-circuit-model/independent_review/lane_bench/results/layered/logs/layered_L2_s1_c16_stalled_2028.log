@@ -1,0 +1,9 @@
+layered L2 s1: W=262, gpn=2, active=2,087,054, tf32=False, mm=None
+
+=== Stage turns: 1750 updates, lr 0.02, chunk 16 ===
+  19:38:09 turns upd   50/1750 train=4.509 bpc 8.90 s/upd   7.4 min
+  19:44:15 turns upd  100/1750 train=3.292 bpc 8.10 s/upd  13.5 min
+  19:51:21 turns upd  150/1750 train=2.555 bpc 8.25 s/upd  20.6 min
+  19:57:07 turns upd  200/1750 train=2.235 bpc 7.92 s/upd  26.4 min
+  20:03:14 turns upd  250/1750 train=2.003 bpc 7.80 s/upd  32.5 min
+  20:08:20 turns upd  300/1750 train=1.826 bpc 7.52 s/upd  37.6 min

@@ -124,8 +124,13 @@ class SealCircuit(hp.HoldCircuit):
             pad_z = torch.zeros(vg.shape[0], n - nh, device=vg.device, dtype=vg.dtype)
             up = up + torch.cat([pad_z, fb_up], 1)
             dn = dn + torch.cat([pad_z, fb_dn], 1)
-        total = (up + dn).clamp_min(_TINY)
-        return torch.addcmul(v, torch.expm1(total * k), (up + I) / total - v, value=-1.0)
+        total = up + dn
+        x = total * k
+        # Exact singularity-free phi(x) = (e^x - 1) / x (eliminates 0/0 NaN in backward when exact-zero switch shuts!)
+        small = x.abs() < 1e-4
+        x_safe = torch.where(small, torch.ones_like(x), x)
+        phi = torch.where(small, 1.0 + x * (0.5 + x * (1.0 / 6.0)), torch.expm1(x_safe) / x_safe)
+        return v - (k * phi) * ((up + I) - total * v)
 
     def max_write_conductance(self):
         """Largest total write conductance (sum of incoming up+dn links at full openness) on hold points."""

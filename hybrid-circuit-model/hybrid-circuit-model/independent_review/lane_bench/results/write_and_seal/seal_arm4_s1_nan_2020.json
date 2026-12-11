@@ -1,0 +1,667 @@
+{
+ "name": "seal_arm4_s1",
+ "arm": "arm4",
+ "seed": 1,
+ "updates": 6000,
+ "batch": 64,
+ "threads": 1,
+ "trainable": 23040,
+ "seconds": 14535.1,
+ "eval_seconds": 192.6,
+ "task": {
+  "load": 8,
+  "symbols": 16,
+  "bits_offered": 32.0,
+  "stages": [
+   10,
+   25,
+   50,
+   100
+  ],
+  "read_beats": 3,
+  "lanes_in": 18,
+  "readout_points": 128
+ },
+ "stage_transitions": [
+  {
+   "stage": 0,
+   "gap": 10,
+   "at_update": 0
+  },
+  {
+   "stage": 1,
+   "gap": 25,
+   "at_update": 1000,
+   "bits_02": 5.026,
+   "bits_prev": 5.026
+  },
+  {
+   "stage": 2,
+   "gap": 50,
+   "at_update": 1200,
+   "bits_02": 3.588,
+   "bits_prev": 4.35
+  },
+  {
+   "stage": 3,
+   "gap": 100,
+   "at_update": 2700,
+   "bits_02": 0.818,
+   "bits_prev": 0.98
+  }
+ ],
+ "curve": [
+  {
+   "update": 100,
+   "stage": 0,
+   "gap": 10,
+   "loss": 2.7838,
+   "bits_02": 0.011,
+   "bits_cur": 0.011,
+   "fb": 0.0
+  },
+  {
+   "update": 200,
+   "stage": 0,
+   "gap": 10,
+   "loss": 2.7665,
+   "bits_02": 0.13,
+   "bits_cur": 0.13,
+   "fb": 0.0
+  },
+  {
+   "update": 300,
+   "stage": 0,
+   "gap": 10,
+   "loss": 2.7147,
+   "bits_02": 0.542,
+   "bits_cur": 0.542,
+   "fb": 0.0
+  },
+  {
+   "update": 400,
+   "stage": 0,
+   "gap": 10,
+   "loss": 2.6041,
+   "bits_02": 1.016,
+   "bits_cur": 1.016,
+   "fb": 0.0
+  },
+  {
+   "update": 500,
+   "stage": 0,
+   "gap": 10,
+   "loss": 2.4835,
+   "bits_02": 1.602,
+   "bits_cur": 1.602,
+   "fb": 0.0
+  },
+  {
+   "update": 600,
+   "stage": 0,
+   "gap": 10,
+   "loss": 2.3407,
+   "bits_02": 2.116,
+   "bits_cur": 2.116,
+   "fb": 0.0
+  },
+  {
+   "update": 700,
+   "stage": 0,
+   "gap": 10,
+   "loss": 2.2083,
+   "bits_02": 2.753,
+   "bits_cur": 2.753,
+   "fb": 0.0
+  },
+  {
+   "update": 800,
+   "stage": 0,
+   "gap": 10,
+   "loss": 2.0887,
+   "bits_02": 3.419,
+   "bits_cur": 3.419,
+   "fb": 0.0
+  },
+  {
+   "update": 900,
+   "stage": 0,
+   "gap": 10,
+   "loss": 1.9558,
+   "bits_02": 3.916,
+   "bits_cur": 3.916,
+   "fb": 0.0
+  },
+  {
+   "update": 1000,
+   "stage": 0,
+   "gap": 10,
+   "loss": 1.8723,
+   "bits_02": 5.026,
+   "bits_cur": 5.026,
+   "fb": 0.0
+  },
+  {
+   "update": 1100,
+   "stage": 1,
+   "gap": 25,
+   "loss": 2.2084,
+   "bits_02": 3.571,
+   "bits_cur": 4.19,
+   "fb": 0.0
+  },
+  {
+   "update": 1200,
+   "stage": 1,
+   "gap": 25,
+   "loss": 2.0481,
+   "bits_02": 3.588,
+   "bits_cur": 4.35,
+   "fb": 0.0
+  },
+  {
+   "update": 1300,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.4961,
+   "bits_02": 3.292,
+   "bits_cur": 2.362,
+   "fb": 0.0
+  },
+  {
+   "update": 1400,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.3746,
+   "bits_02": 3.247,
+   "bits_cur": 2.955,
+   "fb": 0.0
+  },
+  {
+   "update": 1500,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.3945,
+   "bits_02": 2.554,
+   "bits_cur": 2.188,
+   "fb": 0.0
+  },
+  {
+   "update": 1600,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.4591,
+   "bits_02": 2.516,
+   "bits_cur": 2.291,
+   "fb": 0.0
+  },
+  {
+   "update": 1700,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.479,
+   "bits_02": 2.178,
+   "bits_cur": 2.247,
+   "fb": 0.0
+  },
+  {
+   "update": 1800,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.456,
+   "bits_02": 2.422,
+   "bits_cur": 2.522,
+   "fb": 0.0
+  },
+  {
+   "update": 1900,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.6378,
+   "bits_02": 1.102,
+   "bits_cur": 1.01,
+   "fb": 0.0
+  },
+  {
+   "update": 2000,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.8545,
+   "bits_02": 0.871,
+   "bits_cur": 0.778,
+   "fb": 0.0
+  },
+  {
+   "update": 2100,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.8526,
+   "bits_02": 0.853,
+   "bits_cur": 0.984,
+   "fb": 0.0
+  },
+  {
+   "update": 2200,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.7911,
+   "bits_02": 0.829,
+   "bits_cur": 0.973,
+   "fb": 0.0
+  },
+  {
+   "update": 2300,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.7926,
+   "bits_02": 0.829,
+   "bits_cur": 0.968,
+   "fb": 0.0
+  },
+  {
+   "update": 2400,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.801,
+   "bits_02": 0.733,
+   "bits_cur": 0.874,
+   "fb": 0.0
+  },
+  {
+   "update": 2500,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.7743,
+   "bits_02": 0.814,
+   "bits_cur": 0.989,
+   "fb": 0.0
+  },
+  {
+   "update": 2600,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.7175,
+   "bits_02": 0.793,
+   "bits_cur": 0.9,
+   "fb": 0.0
+  },
+  {
+   "update": 2700,
+   "stage": 2,
+   "gap": 50,
+   "loss": 2.778,
+   "bits_02": 0.818,
+   "bits_cur": 0.98,
+   "fb": 0.0
+  },
+  {
+   "update": 2800,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0
+  },
+  {
+   "update": 2900,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0
+  },
+  {
+   "update": 3000,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0
+  },
+  {
+   "update": 3100,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0033
+  },
+  {
+   "update": 3200,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0066
+  },
+  {
+   "update": 3300,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.01
+  },
+  {
+   "update": 3400,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0133
+  },
+  {
+   "update": 3500,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0166
+  },
+  {
+   "update": 3600,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.02
+  },
+  {
+   "update": 3700,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0233
+  },
+  {
+   "update": 3800,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0266
+  },
+  {
+   "update": 3900,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.03
+  },
+  {
+   "update": 4000,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0333
+  },
+  {
+   "update": 4100,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0366
+  },
+  {
+   "update": 4200,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.04
+  },
+  {
+   "update": 4300,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0433
+  },
+  {
+   "update": 4400,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0466
+  },
+  {
+   "update": 4500,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.05
+  },
+  {
+   "update": 4600,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0533
+  },
+  {
+   "update": 4700,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0567
+  },
+  {
+   "update": 4800,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.06
+  },
+  {
+   "update": 4900,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0633
+  },
+  {
+   "update": 5000,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0667
+  },
+  {
+   "update": 5100,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.07
+  },
+  {
+   "update": 5200,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0733
+  },
+  {
+   "update": 5300,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0767
+  },
+  {
+   "update": 5400,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.08
+  },
+  {
+   "update": 5500,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0833
+  },
+  {
+   "update": 5600,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0867
+  },
+  {
+   "update": 5700,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.09
+  },
+  {
+   "update": 5800,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0933
+  },
+  {
+   "update": 5900,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.0967
+  },
+  {
+   "update": 6000,
+   "stage": 3,
+   "gap": 100,
+   "loss": NaN,
+   "bits_02": 0.016,
+   "bits_cur": 0.005,
+   "fb": 0.1
+  }
+ ],
+ "final": {
+  "T0_02s": {
+   "bits_held": 0.001,
+   "bits_offered": 32.0,
+   "bits_per_inner_point": 0.0,
+   "bits_from_probabilities": 0.0,
+   "symbols_right_pct": 6.48,
+   "words_right_pct": 0.0,
+   "n": 2048
+  },
+  "T1_10s": {
+   "bits_held": 0.003,
+   "bits_offered": 32.0,
+   "bits_per_inner_point": 0.0001,
+   "bits_from_probabilities": 0.0,
+   "symbols_right_pct": 6.64,
+   "words_right_pct": 0.0,
+   "n": 2048
+  },
+  "T2_60s": {
+   "bits_held": 0.0,
+   "bits_offered": 32.0,
+   "bits_per_inner_point": 0.0,
+   "bits_from_probabilities": 0.0,
+   "symbols_right_pct": 6.12,
+   "words_right_pct": 0.0,
+   "n": 1024
+  },
+  "T3_2s_dist20": {
+   "bits_held": 0.0,
+   "bits_offered": 32.0,
+   "bits_per_inner_point": 0.0,
+   "bits_from_probabilities": 0.0,
+   "symbols_right_pct": 6.1,
+   "words_right_pct": 0.0,
+   "n": 2048
+  },
+  "T4_5s_noise": {
+   "bits_held": 0.001,
+   "bits_offered": 32.0,
+   "bits_per_inner_point": 0.0,
+   "bits_from_probabilities": 0.0,
+   "symbols_right_pct": 6.29,
+   "words_right_pct": 0.0,
+   "n": 2048
+  },
+  "T0_8steps": {
+   "bits_held": 0.008,
+   "bits_offered": 32.0,
+   "bits_per_inner_point": 0.0002,
+   "bits_from_probabilities": 0.0,
+   "symbols_right_pct": 6.97,
+   "words_right_pct": 0.0,
+   "n": 1024
+  },
+  "switches_quiet_2s": {
+   "store_max": NaN,
+   "store_mean": NaN,
+   "gap_median": NaN,
+   "gap_mean": NaN,
+   "read_mean": NaN
+  },
+  "switches_dist20_2s": {
+   "store_max": NaN,
+   "store_mean": NaN,
+   "gap_median": NaN,
+   "gap_mean": NaN,
+   "read_mean": NaN
+  },
+  "max_write_conductance": NaN,
+  "final_fb_gain": 0.1
+ }
+}

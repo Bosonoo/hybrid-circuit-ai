@@ -32,3 +32,10 @@ PREDICTIONS (chance of passing on seed 1):
 SEEDS: Seed 1 for E2, ES, E2S; seeds 2 and 3 only for the best arm passing G1.
 ONE DECLARED REVISION: if switches stay 0.9-1.0 open throughout training (unused), restart ES and E2S with switches
 starting half open. Nothing else changes.
+
+NOTE 6:25 pm (selftest PASS before training):
+- Adjusted E2 / E2S width to N=762 so active trainable matches E's 1,905,574 within 0.14% (E2 1,907,244; ES 1,906,966;
+  E2S 1,908,148).
+- All 10 selftest checks PASS: ES switch=1 == GateCircuit.step (0.00e+00), E2 falling masked == 1-gate (0.00e+00),
+  switch=0 holds 60 s (0.00e+00), sigma=0.25 over 4*dt == sigma=1 over dt (0.00e+00), and Replay CUDA graphs run cleanly
+  (E2 0.60s / 1.04 GB, ES 0.67s / 1.08 GB, E2S 0.70s / 1.08 GB for 128x128 S=2).

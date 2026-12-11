@@ -469,7 +469,7 @@ def train_and_eval(arm, seed, dev, init_sw_open=0.95):
                       f"{sec / (u + 1):.2f} s/upd {sec / 60:5.1f} min", flush=True)
                 recent = []
             if (u + 1) in (planned // 2, planned):
-                hb = rm.held_bits(net, held, dev, NL)
+                hb = ly.held_bits_chunked(net, held, dev, NL, chunk=32)
                 history.append(dict(update=u + 1, held_out_bits=round(hb, 4)))
                 print(f"    held out: {hb:.4f} bits/char", flush=True)
         secs = round(time.perf_counter() - t0, 1)

@@ -35,3 +35,9 @@ PREDICTIONS (chance of passing)
 
 ONE DECLARED REVISION: if H1 fails because hand lags (reaches time out at 3 s), double firmness K = 100/s.
 PART B (circuit spring hand CH): runs only if Part A passes H0 and H1 (and after Circuit Pointer v1).
+
+NOTE 6:25 pm (H0 selftest PASS before training):
+- vision_hand.py selftest PASS (all 8 checks): vision.py check PASS, quiet holds still 10 s, R=L gives centre 15.5,
+  R alone matches exact exponential rate K*R, existing teacher scores V2=100.0% bell=-0.209 leap=0.922 dj=614.1,
+  H0 S-mj teacher PASS (V2=100.0%, bell=0.968, leap=0.112, dj=769.0),
+  H0 spring-hand teacher PASS (V2=100.0%, bell=0.964, leap=0.115, dj=720.6).

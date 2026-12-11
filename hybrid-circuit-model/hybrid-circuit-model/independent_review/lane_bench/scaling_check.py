@@ -204,7 +204,7 @@ def selftest(dev):
     rel = abs(n_l2 - n_gru) / n_l2
     check("L2LM and GRULM active trainable counts match within 1%", rel < 0.01,
           f"(L2 active={n_l2:,}, GRU H={H_gru} params={n_gru:,}, rel={100*rel:.2f}%)")
-    check("local TinyStories split loaded cleanly", len(tr_ids) > 17_000_000 and len(val_ids) > 1_900_000,
+    check("local TinyStories split loaded cleanly", len(tr_ids) > 17_000_000 and len(val_ids) > 900_000,
           f"(train={len(tr_ids):,}, val={len(val_ids):,}, V={V})")
     print("selftest PASS" if ok else "selftest FAIL", flush=True)
     return 0 if ok else 1

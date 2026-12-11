@@ -58,3 +58,34 @@ RESULT existing models: Circuit E (turns12_g_E_s1) and GRU H (turns12_H_s1..3) (
     (60s vs 1s: s1 -49.06 pts [collapses to 36.98%], s2 -6.04 pts, s3 -5.66 pts).
   - Slow typing (20-200ms mid-sentence gaps, unpractised): BOTH Circuit E (3.02%) and H (0.00-0.38%) collapse completely.
   - Next: train H-dt (3 seeds) to judge V and R4.
+
+NOTE 8:28 pm (WDDM VRAM stall recovery; Rule 8):
+- All 3 seeds of H-dt completed Stage turns (1,750 upd: s1=0.758, s2=0.712, s3=0.742 bpc) and saved checkpoints.
+- When all 3 entered turns12 (chunk=16) beside layered L and L2, total VRAM reached 7,533 MiB / 8,192 MiB and WDDM
+  paged to system RAM (0 updates in 20 min). Stopped all 5 GPU jobs cleanly, archived logs as *_stalled_2028.log, and
+  resumed H-dt s1..3 turns12 (chunk=8, identical gradients) in a 2-slot GPU pool (<2.5 GB total VRAM).
+
+RESULT H-dt (fair event-driven GRU rival, 3 seeds; 11 December 2026, 10:38 pm; timing.py train_hdt; results/timing/timing_H_dt_s1..3.json)
+  H-dt: H=768, 2,022,274 trainable (vs H's 2,019,970), 0 steps in silence, log(elapsed/20ms) input on each char.
+
+  model      pause=0s (pair/ns/fol)   pause=1s (pair/ns/fol)   pause=5s (pair/ns/fol)   pause=20s (pair/ns/fol)  pause=60s (pair/ns/fol)  slow_typing(20-200ms)
+  H_dt_s1    89.43 / 61.84 / 82.05    87.17 / 60.53 / 80.77    87.17 / 60.53 / 80.77    87.17 / 61.40 / 80.77    87.92 / 60.53 / 79.91    pair=74.34% (words=95.3%)
+  H_dt_s2    91.70 / 70.61 / 77.35    91.70 / 68.42 / 79.06    92.08 / 67.54 / 79.49    92.08 / 67.11 / 79.49    91.32 / 68.42 / 79.91    pair=63.40% (words=93.8%)
+  H_dt_s3    90.94 / 69.74 / 83.76    91.32 / 68.42 / 82.05    91.32 / 69.30 / 80.77    91.32 / 69.74 / 80.77    91.70 / 69.30 / 80.77    pair=46.04% (words=93.3%)
+  E_s1 (ref) 70.57 / 64.04 / 57.69    73.96 / 63.16 / 60.26    77.74 / 69.30 / 59.40    77.74 / 65.79 / 59.40    77.36 / 67.11 / 59.40    pair= 3.02% (words=88.0%)
+  H_s1..3    86.8-92.1                86.0-93.2                81.5-92.5                72.5-90.6                37.0 / 86.0 / 87.6       pair=0.00-0.38%
+
+  FINAL TIMING MARKS (all 5 judged):
+  - V  (validity, H-dt within 5 pts of H at practised timing): PASS ON ALL 3 SEEDS (89.4/91.7/90.9% vs H's 86.8/92.1/91.7%;
+       follow-ups 77.4-83.8% beat H's 46.6-80.3%, loops 1.9-4.5% beat H's 1.9-16.2%).
+  - R1 (circuit rate S=8, S=16 within 3 pts of S=4): FAIL (narrowly at S=16: -4.53 pts at 0s, -4.15 pts at 1s; S=8 passes).
+  - R2 (circuit silence skipping within 3 pts of normal at 1s, 5s): FAIL (-31.7 pts at 1s, -16.6 pts at 5s).
+  - R3 (circuit 20s & 60s within 5 pts of 1s): PASS (+3.78 pts at 20s, +3.40 pts at 60s: 73.96% -> 77.36%; plain H fails R3
+       on all 3 seeds).
+  - R4 (circuit beats H-dt by >= 10 pts at 60 s): FAIL BY A WIDE MARGIN. H-dt holds 87.92%, 91.32%, 91.70% at 60 s
+       (mean 90.31%, zero decay from 1 s) with 0 compute steps during silence — beating Circuit E (77.36%, 12,000 steps)
+       by +10.6 to +14.3 pts! Moreover, on unpractised slow typing (20-200 ms mid-sentence gaps), H-dt holds 46.0-74.3%
+       (93.3-95.3% real words) while both Circuit E (3.02%) and plain H (0.00-0.38%) collapse completely.
+  - Honest takeaway: Circuit E's RC settling beats a naive ticking GRU (H) at 60 s, but an event-driven GRU with a
+    single log(dt) input (H-dt) beats Circuit E on accuracy (+13 pts), silence compute (0 vs 12,000 steps), and irregular
+    typing rhythm (+43-71 pts). Physical time alone does NOT give Circuit E an advantage over H-dt on turn-based conversation.

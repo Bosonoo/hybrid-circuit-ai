@@ -687,6 +687,20 @@ def ckpt_path(arm, stage, seed, tag=""):
     return WORK / f"layered_{stage}_{tag}{arm}_s{seed}.pt"
 
 
+@torch.no_grad()
+def held_bits_chunked(net, held, dev, NL, chunk=16):
+    """Exact remember.held_bits evaluated in small row chunks so S=4 parallel scan never OOMs at 2.2 GB cap."""
+    rng = np.random.default_rng(0)
+    tot, n = 0.0, 0.0
+    for i in range(0, len(held), chunk):
+        x, y, m = (torch.from_numpy(a).to(dev) for a in rm.make_batch(held[i:i + chunk], rng, NL))
+        b = net.seq_loss(x, y, m, talk.LM_STEPS, talk.CHAR_S / talk.LM_STEPS, ckpt=False)
+        w = float(m.sum())
+        tot += float(b) * w
+        n += w
+    return tot / max(1.0, n)
+
+
 def train_and_eval(arm, seed, dev, chunk_t=128, chunk_t12=64, passes_t=10.0, passes_t12=2.0,
                    tf32=False, mm_dt=None, tag=""):
     torch.backends.cuda.matmul.allow_tf32 = tf32
@@ -752,9 +766,13 @@ def train_and_eval(arm, seed, dev, chunk_t=128, chunk_t12=64, passes_t=10.0, pas
                       f"{sec / (u + 1):.2f} s/upd {sec / 60:5.1f} min", flush=True)
                 recent = []
             if (u + 1) in (planned // 2, planned):
-                hb = rm.held_bits(net, held, dev, NL)
+                hb = held_bits_chunked(net, held, dev, NL, chunk=min(16, chunk))
                 history.append(dict(update=u + 1, held_out_bits=round(hb, 4)))
                 print(f"    held out: {hb:.4f} bits/char", flush=True)
+            if (u + 1) % 500 == 0:
+                WORK.mkdir(parents=True, exist_ok=True)
+                torch.save(dict(model=net.state_dict(), arm=arm, seed=seed, stage=stage, update=u + 1, W=net.W, gpn=net.gpn),
+                           ckpt_path(arm, stage, seed, tag))
         secs = round(time.perf_counter() - t0, 1)
         peak = round(torch.cuda.max_memory_allocated() / 2**30, 2) if dev == "cuda" else 0.0
         WORK.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,16 @@
+H-dt s2: H=768, 2,022,274 trainable (H target 2,019,970)
+  resumed from timing_turns_Hdt_s2.pt
+  stage turns12: 350 updates, lr 0.0005, chunk 8
+  20:41:34 turns12 upd  100/350 train=0.695 bpc 6.40 s/upd
+  20:51:19 turns12 upd  200/350 train=0.670 bpc 6.12 s/upd
+  20:59:34 turns12 upd  300/350 train=0.658 bpc 5.73 s/upd
+  21:04:26 turns12 upd  350/350 train=0.653 bpc 5.75 s/upd
+  saved timing_turns12_Hdt_s2.pt (2012s)
+  [H_dt_s2 S=4 skip=False] pause= 0s: pair=91.70% new_subj=70.61% fol=77.35% loops= 2.6% words= 95.9%
+  [H_dt_s2 S=4 skip=False] pause= 1s: pair=91.70% new_subj=68.42% fol=79.06% loops= 3.4% words= 95.8%
+  [H_dt_s2 S=4 skip=False] pause= 5s: pair=92.08% new_subj=67.54% fol=79.49% loops= 3.0% words= 95.7%
+  [H_dt_s2 S=4 skip=False] pause=20s: pair=92.08% new_subj=67.11% fol=79.49% loops= 2.6% words= 95.7%
+  [H_dt_s2 S=4 skip=False] pause=60s: pair=91.32% new_subj=68.42% fol=79.91% loops= 3.0% words= 95.6%
+  [H_dt_s2 S=4 skip=False] slow_typing(20-200ms): pair=63.40% loops= 1.9% words= 93.8%
+saved timing_H_dt_s2.json
+exit=0

@@ -156,3 +156,14 @@ NOTE PART 1 (6:18 pm, partial progress on seal.py CPU pool):
     s3: T0=31.95, T1(10s)=31.04 (97.2%), T2(60s)=8.56 (26.8%), T3(dist)=31.95 (100%), T4(noise)=24.33 (76.1%)
   Arm G passes Validity, T1 (10 s), and S3 (distractors), and FAILS S2 at 60 s (25-29% vs 65%) and S4 noise (73-76% vs 90%).
 - Circuit arms 1, 2, 3, 4, and 4c (seed 1) are currently running on CPU; full Part 1 RESULT will be appended when done.
+
+NOTE PART 1 (8:20 pm, seed 1 circuit runs finished; numerical NaN fix for arms 3 & 4):
+- Seed 1 results so far (seal.py digest):
+    arm1  (half-open):   T0= 8.6, T1(10s)=0.4, T2(60s)=0.0, T3(d20)=10.4, T4(noi)=0.6, swGap=0.0190, swStr=1.000
+    arm2  (start shut):  T0=11.1, T1(10s)=2.9, T2(60s)=0.2, T3(d20)=10.6, T4(noi)=1.3, swGap=0.0001, swStr=0.997
+    arm4c (full fb ctrl):T0= 0.0, T1=0.0, T2=0.0, T3=0.0, T4=0.0 (fails to train, as predicted)
+    arm3, arm4: hit loss=nan at upd 2700-2800 (stg=3) due to 0/0 backward singularity in expm1(total*k)*((up+I)/total-v)
+                when exact-zero switch drives total -> 0.
+- Archived NaN logs/JSONs as *_nan_2020.*; replaced _cpass with the exact mathematically identical singularity-free
+  phi(x) = (e^x - 1)/x identity (zero 0/0 in forward or backward even at total == 0) and rerunning arm3_s1 & arm4_s1.
+  Nothing about the physics, task, or hyperparameters changed.

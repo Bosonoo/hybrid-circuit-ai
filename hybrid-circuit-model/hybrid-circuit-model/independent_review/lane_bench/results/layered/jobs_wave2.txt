@@ -1,0 +1,6 @@
+layered_L_s1 | layered.py all --arm L --seed 1 --chunk-t 32 --chunk-t12 8 --gpu-mem-gb 2.5
+layered_L2_s1 | layered.py all --arm L2 --seed 1 --chunk-t 32 --chunk-t12 8 --gpu-mem-gb 2.5
+timing_hdt_s1 | timing.py train_hdt --seed 1 --gpu-mem-gb 1.8
+timing_hdt_s2 | timing.py train_hdt --seed 2 --gpu-mem-gb 1.8
+timing_hdt_s3 | timing.py train_hdt --seed 3 --gpu-mem-gb 1.8
+END

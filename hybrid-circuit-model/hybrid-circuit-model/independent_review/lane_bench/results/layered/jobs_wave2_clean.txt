@@ -1,0 +1,6 @@
+timing_hdt_s1_t12 | timing.py train_hdt --seed 1 --resume-turns12 --gpu-mem-gb 2.0
+timing_hdt_s2_t12 | timing.py train_hdt --seed 2 --resume-turns12 --gpu-mem-gb 2.0
+timing_hdt_s3_t12 | timing.py train_hdt --seed 3 --resume-turns12 --gpu-mem-gb 2.0
+layered_L_s1_clean | layered.py all --arm L --seed 1 --chunk-t 16 --chunk-t12 8 --gpu-mem-gb 2.2
+layered_L2_s1_clean | layered.py all --arm L2 --seed 1 --chunk-t 16 --chunk-t12 8 --gpu-mem-gb 2.2
+END

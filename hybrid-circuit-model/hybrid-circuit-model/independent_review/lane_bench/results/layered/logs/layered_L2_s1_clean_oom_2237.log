@@ -1,0 +1,57 @@
+﻿layered L2 s1: W=262, gpn=2, active=2,087,054, tf32=False, mm=None
+
+=== Stage turns: 1750 updates, lr 0.02, chunk 16 ===
+  21:49:16 turns upd   50/1750 train=4.509 bpc 5.89 s/upd   4.9 min
+  21:53:14 turns upd  100/1750 train=3.292 bpc 5.32 s/upd   8.9 min
+  21:57:41 turns upd  150/1750 train=2.555 bpc 5.33 s/upd  13.3 min
+  22:01:02 turns upd  200/1750 train=2.235 bpc 5.00 s/upd  16.7 min
+  22:05:34 turns upd  250/1750 train=2.003 bpc 5.09 s/upd  21.2 min
+  22:07:46 turns upd  300/1750 train=1.826 bpc 4.68 s/upd  23.4 min
+  22:10:38 turns upd  350/1750 train=1.721 bpc 4.50 s/upd  26.3 min
+  22:12:51 turns upd  400/1750 train=1.640 bpc 4.27 s/upd  28.5 min
+  22:15:49 turns upd  450/1750 train=1.571 bpc 4.19 s/upd  31.5 min
+  22:18:12 turns upd  500/1750 train=1.498 bpc 4.06 s/upd  33.8 min
+  22:21:04 turns upd  550/1750 train=1.446 bpc 4.00 s/upd  36.7 min
+  22:23:12 turns upd  600/1750 train=1.406 bpc 3.88 s/upd  38.8 min
+  22:26:02 turns upd  650/1750 train=1.362 bpc 3.85 s/upd  41.7 min
+  22:28:18 turns upd  700/1750 train=1.333 bpc 3.77 s/upd  43.9 min
+  22:31:08 turns upd  750/1750 train=1.302 bpc 3.74 s/upd  46.8 min
+  22:33:32 turns upd  800/1750 train=1.270 bpc 3.69 s/upd  49.2 min
+  22:36:34 turns upd  850/1750 train=1.246 bpc 3.68 s/upd  52.2 min
+Traceback (most recent call last):
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 860, in <module>
+    main()
+    ~~~~^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 855, in main
+    sys.exit(train_and_eval(o.arm, o.seed, dev, o.chunk_t, o.chunk_t12, o.passes_t, o.passes_t12,
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            o.tf32, mm_dt, o.tag))
+                            ^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 755, in train_and_eval
+    hb = rm.held_bits(net, held, dev, NL)
+  File "~\.venvs\hybrid-circuit-gpu\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\remember.py", line 532, in held_bits
+    b = net.seq_loss(x, y, m, talk.LM_STEPS, talk.CHAR_S / talk.LM_STEPS, ckpt=False)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 461, in seq_loss
+    lg = self.seq_forward(x, S, dt, dtype=dtype, use_ckpt=ckpt)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 387, in seq_forward
+    v_1 = checkpoint(lambda a: run_layer(self.L1, [a], [0], v0_1), m_in, use_reentrant=False) if use_ckpt else run_layer(self.L1, [m_in], [0], v0_1)
+                                                                                                               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 384, in run_layer
+    return layer.forward_scan(s_mid, v0, dt, dtype=dtype, matmul_dtype=self.matmul_dtype)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 218, in forward_scan
+    return parallel_scan(a, b, v0)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 128, in parallel_scan
+    return _ParallelScanFn.apply(a, b, v0, chunk)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 101, in forward
+    v_all = _parallel_scan_raw(a, b, v0, chunk)
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 82, in _parallel_scan_raw
+    PA, PB = _hillis_steele(Ac, Bc)
+             ~~~~~~~~~~~~~~^^^^^^^^
+  File "~\Documents\Bosonoo AI\hybrid-circuit-model\hybrid-circuit-model\independent_review\lane_bench\layered.py", line 63, in _hillis_steele
+    B = torch.cat([B[..., :d, :], A_cur * B_prev + B_cur], dim=-2)
+                                  ~~~~~~~~~~~~~~~^~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 4.73 GiB is free. Process 20984 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.20 GiB allowed; Of the allocated memory 1.76 GiB is allocated by PyTorch, and 437.51 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -386,8 +386,8 @@ def hdt_ckpt(stage, seed):
     return rm.WORK / f"timing_{stage}_Hdt_s{seed}.pt"
 
 
-def train_hdt(seed, dev):
-    """Train H-dt with H's exact recipe: 1,750 upd of turns (lr 0.002, chunk 32), then 350 upd of turns12 (lr 0.0005, chunk 16)."""
+def train_hdt(seed, dev, resume_turns12=False):
+    """Train H-dt with H's exact recipe: 1,750 upd of turns (lr 0.002, chunk 32), then 350 upd of turns12 (lr 0.0005, chunk 8)."""
     rm.set_data("turns")
     vocab = rm.vocab_of_text()
     NL, _ = rm.vocab_ids(vocab)
@@ -396,10 +396,16 @@ def train_hdt(seed, dev):
     print(f"H-dt s{seed}: H={net.H}, {n_train:,} trainable (H target {H_TARGET_PARAMS:,})", flush=True)
     t_all = time.perf_counter()
 
-    for stage, data_name, passes, lr0, chunk in (
+    stages = [("turns12", "turns12", 2.0, 0.0005, 8)] if resume_turns12 else [
         ("turns", "turns", 10.0, 0.002, 32),
-        ("turns12", "turns12", 2.0, 0.0005, 16),
-    ):
+        ("turns12", "turns12", 2.0, 0.0005, 8),
+    ]
+    if resume_turns12:
+        saved = torch.load(hdt_ckpt("turns", seed), map_location=dev, weights_only=False)
+        net.load_state_dict(saved["model"])
+        print(f"  resumed from {hdt_ckpt('turns', seed).name}", flush=True)
+
+    for stage, data_name, passes, lr0, chunk in stages:
         rm.set_data(data_name)
         tr, held = rm.records(vocab)
         mt, mh = rm.TURNS_SHAPE[data_name]
@@ -581,6 +587,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=("selftest", "eval_existing", "train_hdt", "eval_hdt"))
     ap.add_argument("--seed", type=int, default=1)
+    ap.add_argument("--resume-turns12", action="store_true")
     ap.add_argument("--gpu-mem-gb", type=float, default=2.5)
     o = ap.parse_args()
     dev = "cuda" if torch.cuda.is_available() else "cpu"
@@ -592,7 +599,7 @@ def main():
     if o.cmd == "eval_existing":
         sys.exit(eval_existing(dev))
     if o.cmd == "train_hdt":
-        sys.exit(train_hdt(o.seed, dev))
+        sys.exit(train_hdt(o.seed, dev, resume_turns12=o.resume_turns12))
     if o.cmd == "eval_hdt":
         sys.exit(eval_hdt(o.seed, dev))
 

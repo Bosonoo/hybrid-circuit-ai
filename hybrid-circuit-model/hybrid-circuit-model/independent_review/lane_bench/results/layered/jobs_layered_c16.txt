@@ -1,0 +1,3 @@
+layered_L_s1_c16 | layered.py all --arm L --seed 1 --chunk-t 16 --chunk-t12 8 --gpu-mem-gb 2.2
+layered_L2_s1_c16 | layered.py all --arm L2 --seed 1 --chunk-t 16 --chunk-t12 8 --gpu-mem-gb 2.2
+END

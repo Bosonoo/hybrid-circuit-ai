@@ -445,12 +445,12 @@ class M2HopfieldEngram(M2Base):
         p_w = is_recon * p_recon + (1.0 - is_recon) * p_free
         alpha = g_w * p_w
 
-        # On first recruitment into an empty slot (occ~0), write full k & u scaled by g_w; on reconsolidation overwrite in-place!
+        # On first recruitment into an empty slot (occ~0), write full k & u smoothly without 1e-3 grad blowup!
         K_new = (1.0 - alpha[:, :, None]) * K + alpha[:, :, None] * k[:, None, :]
-        k_norm = torch.sqrt((K_new * K_new).sum(dim=-1, keepdim=True) + 1e-3)
-        K_new = torch.where((occ + alpha)[:, :, None] > 1e-3, K_new / k_norm.clamp_min(0.1), K_new)
-        # Empty slot recruitment blends fully by alpha/(occ+alpha); reconsolidation overwrites cleanly by alpha!
-        v_blend = is_recon * alpha + (1.0 - is_recon) * (alpha / (occ + alpha).clamp_min(1e-3))
+        k_norm = torch.sqrt((K_new * K_new).sum(dim=-1, keepdim=True) + 1e-2)
+        K_new = torch.where((occ + alpha)[:, :, None] > 1e-2, K_new / k_norm.clamp_min(0.2), K_new)
+        # Bounded recruitment blend: 0 when alpha==0 (max grad <= 20, zero 1000x explosion!), ~0.95 on empty write, alpha on reconsolidation
+        v_blend = is_recon * alpha + (1.0 - is_recon) * (alpha / (occ + alpha + 0.05))
         V_new = (1.0 - v_blend[:, :, None]) * V + v_blend[:, :, None] * u[:, None, :]
         occ_new = 1.0 - (1.0 - occ) * (1.0 - alpha)
         rec_new = rec * (1.0 - 0.02 * g_w) + alpha
@@ -710,9 +710,13 @@ def run_m2(arm, scale, seed, dev, updates=2500, batch=64, lr0=4e-3):
         loss = l_val + 0.5 * l_fam + 0.5 * l_fg + atp_w * gw_avg
 
         opt.zero_grad(set_to_none=True)
-        loss.backward()
-        torch.nn.utils.clip_grad_norm_(net.parameters(), 1.0)
-        opt.step()
+        if torch.isfinite(loss):
+            loss.backward()
+            gnorm = torch.nn.utils.clip_grad_norm_(net.parameters(), 1.0)
+            if torch.isfinite(gnorm):
+                opt.step()
+            else:
+                opt.zero_grad(set_to_none=True)
 
         if (u + 1) % 250 == 0 or u + 1 == updates:
             ev16 = eval_m2_cond(net, task, 16, n_overwrite=3, busy_beats=40, held_keys=True, n_episodes=128)
@@ -797,6 +801,7 @@ def main():
     ap.add_argument("--scale", type=int, choices=[1, 2], default=1)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--updates", type=int, default=2500)
+    ap.add_argument("--lr", type=float, default=4e-3)
     ap.add_argument("--gpu-mem-gb", type=float, default=1.5)
     o = ap.parse_args()
     dev = "cuda" if torch.cuda.is_available() else "cpu"
@@ -808,7 +813,7 @@ def main():
     elif o.cmd == "digest":
         digest()
     else:
-        run_m2(o.arm, o.scale, o.seed, dev, updates=o.updates)
+        run_m2(o.arm, o.scale, o.seed, dev, updates=o.updates, lr0=o.lr)
 
 
 if __name__ == "__main__":

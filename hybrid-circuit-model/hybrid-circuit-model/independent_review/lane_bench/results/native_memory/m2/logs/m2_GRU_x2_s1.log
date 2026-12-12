@@ -1,0 +1,8 @@
+[M2 GRU x2 s1] trainable=105,481  updates=1200
+  upd  250/1200 loss=3.1479  HELD N=16: rec=  6.6% ow=6.51/6.51% fg=100.0% auc=0.509 (7s)
+  upd  500/1200 loss=3.0754  HELD N=16: rec=  7.4% ow=8.33/7.03% fg=100.0% auc=0.495 (15s)
+  upd  750/1200 loss=3.0746  HELD N=16: rec=  7.0% ow=7.03/4.17% fg=100.0% auc=0.512 (22s)
+  upd 1000/1200 loss=3.0737  HELD N=16: rec=  6.1% ow=4.95/9.11% fg=100.0% auc=0.507 (31s)
+  upd 1200/1200 loss=3.0720  HELD N=16: rec=  6.6% ow=6.77/7.29% fg=100.0% auc=0.502 (38s)
+[M2 GRU x2 s1] Running full held-out scaling & stress suite...
+[M2 GRU x2 s1 RESULT] cap85=0 | N4=7.23% N16=6.51% N32=6.58% N48=6.77% N58=6.05% | OW16=5.86/5.57% AUC16=0.4864 | B3(60s+200fg)=5.47% (fg=100.0%)

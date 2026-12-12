@@ -1,0 +1,8 @@
+[M2 CascadeCMOS x1 s1] trainable=35,984  updates=1200
+  upd  250/1200 loss=0.5557  HELD N=16: rec= 72.5% ow=98.96/0.26% fg=100.0% auc=0.781 (392s)
+  upd  500/1200 loss=0.3151  HELD N=16: rec= 72.7% ow=97.4/0.52% fg=100.0% auc=0.774 (778s)
+  upd  750/1200 loss=0.6867  HELD N=16: rec= 80.0% ow=98.44/0.52% fg=100.0% auc=0.833 (1173s)
+  upd 1000/1200 loss=0.2802  HELD N=16: rec= 86.5% ow=99.22/0.52% fg=100.0% auc=0.831 (1590s)
+  upd 1200/1200 loss=0.2426  HELD N=16: rec= 86.0% ow=99.22/0.52% fg=100.0% auc=0.832 (1923s)
+[M2 CascadeCMOS x1 s1] Running full held-out scaling & stress suite...
+[M2 CascadeCMOS x1 s1 RESULT] cap85=16 | N4=99.12% N16=88.51% N32=70.64% N48=59.83% N58=55.34% | OW16=98.93/0.49% AUC16=0.8559 | B3(60s+200fg)=57.81% (fg=100.0%)

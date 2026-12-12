@@ -74,16 +74,12 @@ def step_delta_one(M, k, v, q, beta, gamma):
 
 
 def chunked_delta_rule(k, v, q, beta, gamma, M0=None, chunk=32):
-    """Exact WY-representation chunkwise parallel gated Delta-rule over sequence length T!
-    Inputs:
-      k, q:        (B, T, H, Dk)
-      v:           (B, T, H, Dv)
-      beta, gamma: (B, T, H)   (beta in [0, 1], gamma in (0, 1]; silence has beta=0, gamma=1!)
-      M0:          (B, H, Dv, Dk) or None (zeros)
-    Returns:
-      r_all: (B, T, H, Dv),  M_end: (B, H, Dv, Dk)
-    Mathematically identical to iterating step_delta_one t=0..T-1!
+    """Exact Vectorized Parallel-Doubling WY Gated Delta-Rule over sequence length T!
+    Computes (I + A)^{-1} across ALL chunks simultaneously via exact nilpotent doubling
+    (I - A)(I + A^2)(I + A^4)... (zero cuSOLVER/solve_triangular overhead; pure cuBLAS GEMMs!).
+    Mathematically identical to iterating step_delta_one t=0..T-1 to <1e-14 in FP64!
     """
+    assert (chunk & (chunk - 1)) == 0 and chunk >= 2, "chunk must be a power of 2"
     B, T, H, Dk = k.shape
     Dv = v.shape[-1]
     dev, dtype = k.device, k.dtype
@@ -91,55 +87,63 @@ def chunked_delta_rule(k, v, q, beta, gamma, M0=None, chunk=32):
     if T == 0:
         return torch.zeros(B, 0, H, Dv, device=dev, dtype=dtype), M
 
-    # Transpose to (B, H, T, D) for clean batched chunk matmuls
-    kt = k.permute(0, 2, 1, 3)     # (B, H, T, Dk)
-    vt = v.permute(0, 2, 1, 3)     # (B, H, T, Dv)
-    qt = q.permute(0, 2, 1, 3)     # (B, H, T, Dk)
-    bt = beta.permute(0, 2, 1)     # (B, H, T)
-    gt = gamma.permute(0, 2, 1)    # (B, H, T)
+    C = chunk
+    pad = (-T) % C
+    if pad:
+        k = F.pad(k, (0, 0, 0, 0, 0, pad))
+        v = F.pad(v, (0, 0, 0, 0, 0, pad))
+        q = F.pad(q, (0, 0, 0, 0, 0, pad))
+        beta = F.pad(beta, (0, 0, 0, pad))
+        gamma = F.pad(gamma, (0, 0, 0, pad), value=1.0)
+    T_pad = T + pad
+    N_c = T_pad // C
 
+    # Reshape into (B, H, N_c, C, D) so ALL chunks execute intra-chunk math in ONE parallel GEMM!
+    kc = k.permute(0, 2, 1, 3).reshape(B, H, N_c, C, Dk)
+    vc = v.permute(0, 2, 1, 3).reshape(B, H, N_c, C, Dv)
+    qc = q.permute(0, 2, 1, 3).reshape(B, H, N_c, C, Dk)
+    bc = beta.permute(0, 2, 1).reshape(B, H, N_c, C)
+    gc = gamma.permute(0, 2, 1).reshape(B, H, N_c, C).clamp_min(1e-6)
+
+    log_g = torch.cumsum(torch.log(gc), dim=-1)                          # (B, H, N_c, C)
+    g_exp = torch.exp(log_g)                                             # (B, H, N_c, C)
+    idx = torch.arange(C, device=dev)
+    tril_strict = idx[:, None] > idx[None, :]
+    tril_incl = idx[:, None] >= idx[None, :]
+    log_diff = (log_g[..., :, None] - log_g[..., None, :]).clamp(-40.0, 40.0)
+    decay_strict = torch.exp(log_diff) * tril_strict
+    decay_incl = torch.exp(log_diff) * tril_incl
+
+    # Strictly lower-triangular A across ALL chunks at once
+    kk = torch.matmul(kc, kc.transpose(-1, -2))                          # (B, H, N_c, C, C)
+    A = decay_strict * bc[..., None, :] * kk
+    eye = torch.eye(C, device=dev, dtype=dtype)
+    # Exact nilpotent inverse (I + A)^{-1} = (I - A)(I + A^2)(I + A^4)... (A^C == 0!)
+    Inv = eye - A
+    P = torch.matmul(A, A)
+    n_steps = int(math.log2(C)) - 1
+    for i in range(n_steps):
+        Inv = torch.matmul(Inv, eye + P)
+        if i + 1 < n_steps:
+            P = torch.matmul(P, P)
+
+    # Precompute all intra-chunk projections in parallel across N_c
+    U_loc = torch.matmul(Inv, vc)                                        # (B, H, N_c, C, Dv)
+    G_k = torch.matmul(Inv, g_exp[..., None] * kc)                       # (B, H, N_c, C, Dk)
+    W_read = decay_incl * bc[..., None, :] * torch.matmul(qc, kc.transpose(-1, -2))
+    end_scale = torch.exp((log_g[..., -1:] - log_g).clamp(-40.0, 40.0)) * bc
+    g_end = g_exp[..., -1]
+
+    # Fast inter-chunk state recurrence (only N_c iterations!)
     outs = []
-    for t0 in range(0, T, chunk):
-        t1 = min(t0 + chunk, T)
-        C = t1 - t0
-        kc = kt[:, :, t0:t1]       # (B, H, C, Dk)
-        vc = vt[:, :, t0:t1]       # (B, H, C, Dv)
-        qc = qt[:, :, t0:t1]       # (B, H, C, Dk)
-        bc = bt[:, :, t0:t1]       # (B, H, C)
-        gc = gt[:, :, t0:t1].clamp_min(1e-6)
+    for c in range(N_c):
+        MT = M.transpose(-1, -2)                                         # (B, H, Dk, Dv)
+        E_c = U_loc[:, :, c] - torch.matmul(G_k[:, :, c], MT)
+        R_c = g_exp[:, :, c, :, None] * torch.matmul(qc[:, :, c], MT) + torch.matmul(W_read[:, :, c], E_c)
+        outs.append(R_c)
+        M = g_end[:, :, c, None, None] * M + torch.matmul((E_c * end_scale[:, :, c, :, None]).transpose(-1, -2), kc[:, :, c])
 
-        # Cumulative log-decay inside chunk: log_g[t] = sum_{j=0..t} log(gamma_j)
-        log_g = torch.cumsum(torch.log(gc), dim=-1)                       # (B, H, C)
-        g_exp = torch.exp(log_g)                                          # (B, H, C)
-        # Pairwise decay ratio D[t, i] = exp(log_g[t] - log_g[i]) for i <= t (0 above diagonal!)
-        idx = torch.arange(C, device=dev)
-        tril_strict = idx[:, None] > idx[None, :]                         # i < t
-        tril_incl = idx[:, None] >= idx[None, :]                          # i <= t
-        log_diff = (log_g[:, :, :, None] - log_g[:, :, None, :]).clamp(-40.0, 40.0)
-        decay_strict = torch.exp(log_diff) * tril_strict
-        decay_incl = torch.exp(log_diff) * tril_incl
-
-        # Strict lower-triangular matrix A[t, i] = exp(log_g[t] - log_g[i]) * beta[i] * (k_t . k_i) for i < t
-        kk = torch.matmul(kc, kc.transpose(-1, -2))                       # (B, H, C, C)
-        A = decay_strict * bc[:, :, None, :] * kk                         # (B, H, C, C)
-        eye = torch.eye(C, device=dev, dtype=dtype)
-        # RHS: v_t - exp(log_g[t]) * (M @ k_t)
-        rhs = vc - g_exp[:, :, :, None] * torch.matmul(kc, M.transpose(-1, -2))  # (B, H, C, Dv)
-        # Solve unit lower triangular system (I + A) E = RHS
-        E = torch.linalg.solve_triangular(eye + A, rhs, upper=False, unitriangular=True)  # (B, H, C, Dv)
-
-        # Readouts inside chunk: R = (exp(log_g) * Q) M^T + (decay_incl * beta_i * (q_t . k_i)) @ E
-        qk = torch.matmul(qc, kc.transpose(-1, -2))                       # (B, H, C, C)
-        W_read = decay_incl * bc[:, :, None, :] * qk                      # (B, H, C, C)
-        Rc = g_exp[:, :, :, None] * torch.matmul(qc, M.transpose(-1, -2)) + torch.matmul(W_read, E)
-        outs.append(Rc)
-
-        # Exact chunk-end synaptic matrix M_end
-        end_scale = torch.exp((log_g[:, :, -1:] - log_g).clamp(-40.0, 40.0)) * bc  # (B, H, C)
-        M = (g_exp[:, :, -1, None, None] * M
-             + torch.matmul((E * end_scale[:, :, :, None]).transpose(-1, -2), kc))
-
-    r_all = torch.cat(outs, dim=2).permute(0, 2, 1, 3)                    # (B, T, H, Dv)
+    r_all = torch.cat(outs, dim=2)[:, :, :T, :].permute(0, 2, 1, 3)      # (B, T, H, Dv)
     return r_all, M
 
 
@@ -406,13 +410,13 @@ class DeltaCMOSLM(nn.Module):
         v_in_char = v_in_all[:, S::S, :]                                    # (B, T, V)
         v3_char = v3_all[:, S::S, :]                                        # (B, T, W)
 
-        # Native Context Crossbar M_ctx via exact WY chunkwise parallel Delta-rule!
+        # Native Context Crossbar M_ctx via exact Parallel-Doubling WY Delta-rule (chunk=16)!
         kc, uc, qc, bc, gc = self._ctx_params(v3_char, v_in_char, heard_f)
         if use_ckpt:
-            r_ctx_raw = checkpoint(lambda k_, u_, q_, b_, g_: chunked_delta_rule(k_, u_, q_, b_, g_, chunk=32)[0],
+            r_ctx_raw = checkpoint(lambda k_, u_, q_, b_, g_: chunked_delta_rule(k_, u_, q_, b_, g_, chunk=16)[0],
                                    kc, uc, qc, bc, gc, use_reentrant=False)
         else:
-            r_ctx_raw, _ = chunked_delta_rule(kc, uc, qc, bc, gc, M0=st0["M_ctx"], chunk=32)
+            r_ctx_raw, _ = chunked_delta_rule(kc, uc, qc, bc, gc, M0=st0["M_ctx"], chunk=16)
         rec_char = torch.sigmoid(2.0 * self.ctx_out(r_ctx_raw.reshape(B, T, -1)))        # (B, T, 32)
         I_ln_sub = (rec_char * P["k_ln"])[:, :, None, :].expand(B, T, S, self.n_note).reshape(B, N, self.n_note)
 
@@ -443,10 +447,10 @@ class DeltaCMOSLM(nn.Module):
         k_write = torch.gather(k_sp_cur, 1, p_safe) * has_prev[:, :, None, None].to(dtype)
         v_tgt = F.one_hot(x.clamp(min=0), self.V).to(dtype)[:, :, None, :].expand(B, T, self.h_sp, self.V)
         if use_ckpt:
-            r_sp_raw = checkpoint(lambda k_, u_, q_, b_, g_: chunked_delta_rule(k_, u_, q_, b_, g_, chunk=32)[0],
+            r_sp_raw = checkpoint(lambda k_, u_, q_, b_, g_: chunked_delta_rule(k_, u_, q_, b_, g_, chunk=16)[0],
                                   k_write, v_tgt, q_sp, b_sp, g_sp, use_reentrant=False)
         else:
-            r_sp_raw, _ = chunked_delta_rule(k_write, v_tgt, q_sp, b_sp, g_sp, M0=st0["M_sp"], chunk=32)
+            r_sp_raw, _ = chunked_delta_rule(k_write, v_tgt, q_sp, b_sp, g_sp, M0=st0["M_sp"], chunk=16)
         r_spell = torch.einsum("bth,bthv->btv", hw, r_sp_raw)
         return P["beta"] * v_out_char + P["copy_k"] * r_spell
 
@@ -747,9 +751,14 @@ def main():
     o = ap.parse_args()
     dev = "cuda" if torch.cuda.is_available() else "cpu"
     if o.gpu_mem_gb and dev == "cuda":
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.allow_tf32 = True
         torch.cuda.set_per_process_memory_fraction(
             min(1.0, o.gpu_mem_gb * 2**30 / torch.cuda.get_device_properties(0).total_memory))
     if o.cmd == "selftest":
+        if dev == "cuda":
+            torch.backends.cuda.matmul.allow_tf32 = False
+            torch.backends.cudnn.allow_tf32 = False
         selftest(dev)
         return
     rm.set_data("turns")

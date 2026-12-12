@@ -1,0 +1,81 @@
+{
+ "mode": "m2",
+ "arm": "HopfieldEngram",
+ "scale": 1,
+ "seed": 1,
+ "n_facts": 16,
+ "results": {
+  "clean": {
+   "recall_pct": 99.67,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 1.0,
+   "fg_1back_pct": 100.0
+  },
+  "mismatch_5pct": {
+   "recall_pct": 99.52,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 1.0,
+   "fg_1back_pct": 100.0
+  },
+  "mismatch_10pct": {
+   "recall_pct": 99.22,
+   "overwrite_new_pct": 99.83,
+   "fam_auroc": 0.9999,
+   "fg_1back_pct": 100.0
+  },
+  "cap_spread_10pct": {
+   "recall_pct": 99.67,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 1.0,
+   "fg_1back_pct": 100.0
+  },
+  "comp_offset_10mV": {
+   "recall_pct": 99.67,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 1.0,
+   "fg_1back_pct": 100.0
+  },
+  "static_6bit": {
+   "recall_pct": 99.48,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 1.0,
+   "fg_1back_pct": 100.0
+  },
+  "combined_chip": {
+   "recall_pct": 99.48,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 1.0,
+   "fg_1back_pct": 100.0
+  },
+  "rram_write_noise_5pct": {
+   "recall_pct": 99.65,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 1.0,
+   "fg_1back_pct": 100.0
+  },
+  "rram_write_noise_10pct": {
+   "recall_pct": 99.59,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 1.0,
+   "fg_1back_pct": 100.0
+  },
+  "memristor_6bit_state": {
+   "recall_pct": 98.11,
+   "overwrite_new_pct": 100.0,
+   "fam_auroc": 0.9998,
+   "fg_1back_pct": 100.0
+  },
+  "memristor_4bit_state": {
+   "recall_pct": 77.08,
+   "overwrite_new_pct": 90.1,
+   "fam_auroc": 0.9379,
+   "fg_1back_pct": 100.0
+  },
+  "full_analog_memristor_chip": {
+   "recall_pct": 97.89,
+   "overwrite_new_pct": 99.83,
+   "fam_auroc": 0.9996,
+   "fg_1back_pct": 100.0
+  }
+ }
+}

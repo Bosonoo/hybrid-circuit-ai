@@ -1,0 +1,81 @@
+{
+ "mode": "m2",
+ "arm": "DeltaCMOS",
+ "scale": 2,
+ "seed": 3,
+ "n_facts": 32,
+ "results": {
+  "clean": {
+   "recall_pct": 87.24,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.8001,
+   "fg_1back_pct": 100.0
+  },
+  "mismatch_5pct": {
+   "recall_pct": 87.11,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.8011,
+   "fg_1back_pct": 100.0
+  },
+  "mismatch_10pct": {
+   "recall_pct": 86.91,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.801,
+   "fg_1back_pct": 100.0
+  },
+  "cap_spread_10pct": {
+   "recall_pct": 87.24,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.8001,
+   "fg_1back_pct": 100.0
+  },
+  "comp_offset_10mV": {
+   "recall_pct": 87.28,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.8004,
+   "fg_1back_pct": 100.0
+  },
+  "static_6bit": {
+   "recall_pct": 87.7,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.7986,
+   "fg_1back_pct": 100.0
+  },
+  "combined_chip": {
+   "recall_pct": 87.5,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.8003,
+   "fg_1back_pct": 100.0
+  },
+  "rram_write_noise_5pct": {
+   "recall_pct": 87.39,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.7999,
+   "fg_1back_pct": 100.0
+  },
+  "rram_write_noise_10pct": {
+   "recall_pct": 87.3,
+   "overwrite_new_pct": 99.48,
+   "fam_auroc": 0.7989,
+   "fg_1back_pct": 100.0
+  },
+  "memristor_6bit_state": {
+   "recall_pct": 87.04,
+   "overwrite_new_pct": 99.74,
+   "fam_auroc": 0.7652,
+   "fg_1back_pct": 100.0
+  },
+  "memristor_4bit_state": {
+   "recall_pct": 53.97,
+   "overwrite_new_pct": 59.38,
+   "fam_auroc": 0.4113,
+   "fg_1back_pct": 100.0
+  },
+  "full_analog_memristor_chip": {
+   "recall_pct": 86.46,
+   "overwrite_new_pct": 99.39,
+   "fam_auroc": 0.7677,
+   "fg_1back_pct": 100.0
+  }
+ }
+}

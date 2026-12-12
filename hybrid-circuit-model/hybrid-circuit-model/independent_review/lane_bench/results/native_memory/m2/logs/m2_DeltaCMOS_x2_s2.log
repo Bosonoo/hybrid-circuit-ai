@@ -1,0 +1,8 @@
+[M2 DeltaCMOS x2 s2] trainable=52,507  updates=1200
+  upd  250/1200 loss=0.4446  HELD N=16: rec= 86.3% ow=99.22/0.26% fg=100.0% auc=0.914 (292s)
+  upd  500/1200 loss=0.1364  HELD N=16: rec= 93.3% ow=99.74/0.0% fg=100.0% auc=0.937 (625s)
+  upd  750/1200 loss=0.2824  HELD N=16: rec= 94.7% ow=99.74/0.0% fg=100.0% auc=0.934 (1015s)
+  upd 1000/1200 loss=0.0847  HELD N=16: rec= 95.0% ow=99.74/0.0% fg=100.0% auc=0.942 (1406s)
+  upd 1200/1200 loss=0.2218  HELD N=16: rec= 95.4% ow=99.74/0.0% fg=100.0% auc=0.946 (1738s)
+[M2 DeltaCMOS x2 s2] Running full held-out scaling & stress suite...
+[M2 DeltaCMOS x2 s2 RESULT] cap85=32 | N4=99.32% N16=95.74% N32=87.3% N48=78.84% N58=74.32% | OW16=99.32/0.39% AUC16=0.9506 | B3(60s+200fg)=95.18% (fg=100.0%)

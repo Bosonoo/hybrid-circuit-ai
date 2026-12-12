@@ -1,0 +1,8 @@
+[M2 HopfieldEngram x2 s1] trainable=27,180  updates=1200
+  upd  250/1200 loss=0.6662  HELD N=16: rec=100.0% ow=100.0/0.0% fg=99.59% auc=1.000 (538s)
+  upd  500/1200 loss=0.3224  HELD N=16: rec= 99.2% ow=100.0/0.0% fg=99.98% auc=0.998 (1441s)
+  upd  750/1200 loss=nan  HELD N=16: rec=  5.6% ow=4.69/5.47% fg=12.58% auc=0.000 (2094s)
+  upd 1000/1200 loss=nan  HELD N=16: rec=  5.6% ow=4.69/5.47% fg=12.58% auc=0.000 (2693s)
+  upd 1200/1200 loss=nan  HELD N=16: rec=  5.6% ow=4.69/5.47% fg=12.58% auc=0.000 (3155s)
+[M2 HopfieldEngram x2 s1] Running full held-out scaling & stress suite...
+[M2 HopfieldEngram x2 s1 RESULT] cap85=0 | N4=7.81% N16=6.02% N32=5.83% N48=5.79% N58=6.09% | OW16=5.76/7.62% AUC16=0.0 | B3(60s+200fg)=7.81% (fg=12.37%)

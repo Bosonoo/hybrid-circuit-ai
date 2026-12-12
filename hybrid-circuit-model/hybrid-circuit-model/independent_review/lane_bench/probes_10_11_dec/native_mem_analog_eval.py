@@ -162,6 +162,36 @@ def eval_m2_analog(arm, scale, seed, dev):
     return out
 
 
+def _wrap_m3_plastic_nonideal(net, mem_noise=0.0, mem_bits=0, seed=777):
+    """Wrap DeltaCMOSLM.char() to inject real RRAM/PCM write noise & state quantization into M_ctx and M_sp!"""
+    if mem_noise <= 0.0 and mem_bits <= 0:
+        return net
+    orig_char = net.char
+    dev = next(net.parameters()).device
+    gen = torch.Generator(device=dev).manual_seed(seed)
+
+    def _q_mem(T, lo, hi, bits):
+        lv = (1 << bits) - 1
+        return torch.round(((T.clamp(lo, hi) - lo) / (hi - lo)) * lv) / lv * (hi - lo) + lo
+
+    def noisy_char(st, ch, S, dt, P, ckpt=False):
+        st_new = orig_char(st, ch, S, dt, P, ckpt=ckpt)
+        for key in ("M_ctx", "M_sp"):
+            t0, t1 = st[key], st_new[key]
+            delta = t1 - t0
+            if mem_noise > 0.0 and float(delta.abs().max()) > 1e-7:
+                eps = torch.empty_like(delta).normal_(0.0, mem_noise, generator=gen)
+                t1 = t0 + delta * (1.0 + eps)
+            if mem_bits > 0:
+                lo, hi = (-2.0, 2.0) if key == "M_sp" else (-4.0, 4.0)
+                t1 = _q_mem(t1, lo, hi, mem_bits)
+            st_new[key] = t1
+        return st_new
+
+    net.char = noisy_char
+    return net
+
+
 @torch.no_grad()
 def eval_m3_analog(seed, dev):
     import native_mem_lm as nm
@@ -187,11 +217,17 @@ def eval_m3_analog(seed, dev):
         ("comp_offset_10mV", dict(comp_mv=10.0)),
         ("static_6bit", dict(q_bits=6)),
         ("combined_chip", dict(mismatch=0.05, cap_spread=0.10, comp_mv=10.0)),
+        ("rram_write_noise_5pct", dict(mem_noise=0.05)),
+        ("rram_write_noise_10pct", dict(mem_noise=0.10)),
+        ("memristor_6bit_state", dict(mem_bits=6)),
+        ("memristor_4bit_state", dict(mem_bits=4)),
+        ("full_analog_memristor_chip", dict(mismatch=0.05, cap_spread=0.10, comp_mv=10.0, mem_noise=0.05, mem_bits=6)),
     ]
     out = dict(mode="m3", arm="DeltaCMOSLM", seed=seed, results={})
-    print(f"=== M4 Analog Silicon Tolerance: M3 DeltaCMOSLM s{seed} ===", flush=True)
+    print(f"=== M4 Analog Silicon + RRAM Tolerance: M3 DeltaCMOSLM s{seed} ===", flush=True)
     for cname, cfg in conds:
         m = _perturb_model(net, "m3", cfg, seed=601)
+        m = _wrap_m3_plastic_nonideal(m, mem_noise=cfg.get("mem_noise", 0.0), mem_bits=cfg.get("mem_bits", 0), seed=950)
         mk = lambda B, mod=m: nm.NativeStepper(mod, B, dev, an.ANSWER_TEMP)  # noqa: E731
         gen = torch.Generator(device=dev).manual_seed(9100 + seed)
         got_p = rm.generate(mk, vocab, [q["q"] for q in T_p], dev, gen)
@@ -202,21 +238,73 @@ def eval_m3_analog(seed, dev):
             new_subj_pct=rm.pct([an.mentions(a, q["words"]) for a, q in zip(got_s, T_s)]),
         )
         out["results"][cname] = row
-        print(f"  {cname:22s}: M2={row['M2_pct']:5.1f}%  C1={row['C1_pct']:5.1f}%  new_subj={row['new_subj_pct']:5.1f}%", flush=True)
+        print(f"  {cname:28s}: M2={row['M2_pct']:5.1f}%  C1={row['C1_pct']:5.1f}%  new_subj={row['new_subj_pct']:5.1f}%", flush=True)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     (OUT_DIR / f"analog_m3_DeltaCMOSLM_s{seed}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     return out
 
 
+@torch.no_grad()
+def eval_m1_analog(seed, dev):
+    import native_mem_m1 as m1
+    import native_mem_m1_atp as m1a
+    import seal
+    task = seal.SealTask(dev)
+    ck = CK_DIR / f"m1atp_AChThetaDeltaCMOS_s{seed}.pt"
+    assert ck.exists(), f"Missing M1 checkpoint {ck}"
+    net = m1a.AChThetaDeltaCMOS(task.n_in, task.n_out, seed, dev).to(dev)
+    net.load_state_dict(torch.load(ck, map_location=dev, weights_only=False)["model"])
+    net.eval()
+
+    conds = [
+        ("clean", dict()),
+        ("mismatch_5pct", dict(mismatch=0.05)),
+        ("mismatch_10pct", dict(mismatch=0.10)),
+        ("cap_spread_10pct", dict(cap_spread=0.10)),
+        ("comp_offset_10mV", dict(comp_mv=10.0)),
+        ("static_6bit", dict(q_bits=6)),
+        ("combined_chip", dict(mismatch=0.05, cap_spread=0.10, comp_mv=10.0)),
+        ("rram_write_noise_5pct", dict(mem_noise=0.05)),
+        ("rram_write_noise_10pct", dict(mem_noise=0.10)),
+        ("memristor_6bit_state", dict(mem_bits=6)),
+        ("memristor_4bit_state", dict(mem_bits=4)),
+        ("full_analog_memristor_chip", dict(mismatch=0.05, cap_spread=0.10, comp_mv=10.0, mem_noise=0.05, mem_bits=6)),
+    ]
+    out = dict(mode="m1", arm="AChThetaDeltaCMOS", seed=seed, results={})
+    print(f"=== M4 Analog Silicon + RRAM Tolerance: M1 AChThetaDeltaCMOS s{seed} ===", flush=True)
+    for cname, cfg in conds:
+        reps = 3 if (cfg.get("mismatch", 0) or cfg.get("cap_spread", 0) or cfg.get("comp_mv", 0) or cfg.get("mem_noise", 0)) else 1
+        t0s, t2s, t4s = [], [], []
+        for r in range(reps):
+            m = _perturb_model(net, "m1", cfg, seed=400 + r * 31)
+            m = _wrap_plastic_nonideal(m, mem_noise=cfg.get("mem_noise", 0.0), mem_bits=cfg.get("mem_bits", 0), seed=800 + r * 17)
+            t0s.append(m1.eval_m1_point(m, task, 10, n=256, chunk=256)["bits"])
+            t2s.append(m1.eval_m1_point(m, task, 3000, n=128, chunk=128)["bits"])
+            t4s.append(m1.eval_m1_point(m, task, 250, n=256, noise=0.01, chunk=256)["bits"])
+        row = dict(
+            T0_02s_bits=round(float(np.mean(t0s)), 2),
+            T2_60s_bits=round(float(np.mean(t2s)), 2),
+            T4_noise_bits=round(float(np.mean(t4s)), 2),
+        )
+        out["results"][cname] = row
+        print(f"  {cname:28s}: T0={row['T0_02s_bits']:5.2f}  T2(60s)={row['T2_60s_bits']:5.2f}  T4(10mV)={row['T4_noise_bits']:5.2f} / 32 bits", flush=True)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    (OUT_DIR / f"analog_m1_AChThetaDeltaCMOS_s{seed}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["m2", "m3"], required=True)
+    ap.add_argument("--mode", choices=["m1", "m2", "m3"], required=True)
     ap.add_argument("--arm", default="DeltaCMOS")
     ap.add_argument("--scale", type=int, default=2)
     ap.add_argument("--seed", type=int, default=1)
+    ap.add_argument("--device", default=None)
     o = ap.parse_args()
-    dev = "cuda" if torch.cuda.is_available() else "cpu"
-    if o.mode == "m2":
+    dev = o.device or ("cuda" if torch.cuda.is_available() else "cpu")
+    if o.mode == "m1":
+        eval_m1_analog(o.seed, dev)
+    elif o.mode == "m2":
         eval_m2_analog(o.arm, o.scale, o.seed, dev)
     else:
         eval_m3_analog(o.seed, dev)

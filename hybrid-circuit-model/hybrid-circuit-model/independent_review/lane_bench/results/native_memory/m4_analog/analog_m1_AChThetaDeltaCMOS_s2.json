@@ -1,0 +1,67 @@
+{
+ "mode": "m1",
+ "arm": "AChThetaDeltaCMOS",
+ "seed": 2,
+ "results": {
+  "clean": {
+   "T0_02s_bits": 31.18,
+   "T2_60s_bits": 31.25,
+   "T4_noise_bits": 31.2
+  },
+  "mismatch_5pct": {
+   "T0_02s_bits": 30.92,
+   "T2_60s_bits": 31.0,
+   "T4_noise_bits": 30.95
+  },
+  "mismatch_10pct": {
+   "T0_02s_bits": 29.7,
+   "T2_60s_bits": 29.9,
+   "T4_noise_bits": 29.69
+  },
+  "cap_spread_10pct": {
+   "T0_02s_bits": 31.18,
+   "T2_60s_bits": 31.25,
+   "T4_noise_bits": 31.2
+  },
+  "comp_offset_10mV": {
+   "T0_02s_bits": 31.18,
+   "T2_60s_bits": 31.25,
+   "T4_noise_bits": 31.2
+  },
+  "static_6bit": {
+   "T0_02s_bits": 31.16,
+   "T2_60s_bits": 31.24,
+   "T4_noise_bits": 31.19
+  },
+  "combined_chip": {
+   "T0_02s_bits": 30.91,
+   "T2_60s_bits": 31.0,
+   "T4_noise_bits": 30.94
+  },
+  "rram_write_noise_5pct": {
+   "T0_02s_bits": 31.17,
+   "T2_60s_bits": 31.24,
+   "T4_noise_bits": 31.19
+  },
+  "rram_write_noise_10pct": {
+   "T0_02s_bits": 31.15,
+   "T2_60s_bits": 31.22,
+   "T4_noise_bits": 31.17
+  },
+  "memristor_6bit_state": {
+   "T0_02s_bits": 30.95,
+   "T2_60s_bits": 30.97,
+   "T4_noise_bits": 30.96
+  },
+  "memristor_4bit_state": {
+   "T0_02s_bits": 25.61,
+   "T2_60s_bits": 26.03,
+   "T4_noise_bits": 26.09
+  },
+  "full_analog_memristor_chip": {
+   "T0_02s_bits": 30.65,
+   "T2_60s_bits": 30.72,
+   "T4_noise_bits": 30.66
+  }
+ }
+}

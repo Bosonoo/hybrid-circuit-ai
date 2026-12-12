@@ -1,0 +1,378 @@
+{
+ "timestamp": "2026-12-13 10:15:11",
+ "device": "cuda",
+ "region": [
+  160,
+  120,
+  512,
+  512
+ ],
+ "runs": [
+  {
+   "arm": "events",
+   "capture_source": "win32_bitblt_mock_ui (desktop locked)",
+   "ckpt": "vision_events_dagger_s1.pt",
+   "trained": true,
+   "params": 2805893,
+   "cuda_graph": false,
+   "grid_S": 32,
+   "region": [
+    160,
+    120,
+    512,
+    512
+   ],
+   "show_window": true,
+   "stamp_cursor": true,
+   "ticks": 500,
+   "elapsed_s": 10.0,
+   "achieved_hz": 50.0,
+   "pct_under_20ms": 100.0,
+   "overruns": 0,
+   "capture_ms": {
+    "mean": 4.394,
+    "p50": 4.245,
+    "p95": 7.133,
+    "p99": 7.929,
+    "max": 9.06
+   },
+   "preprocess_ms": {
+    "mean": 0.429,
+    "p50": 0.382,
+    "p95": 0.644,
+    "p99": 0.933,
+    "max": 7.051
+   },
+   "gpu_infer_ms": {
+    "mean": 2.675,
+    "p50": 2.473,
+    "p95": 4.376,
+    "p99": 5.755,
+    "max": 6.765
+   },
+   "ui_draw_ms": {
+    "mean": 1.858,
+    "p50": 1.763,
+    "p95": 2.652,
+    "p99": 3.957,
+    "max": 7.327
+   },
+   "total_work_ms": {
+    "mean": 9.356,
+    "p50": 9.138,
+    "p95": 13.575,
+    "p99": 15.49,
+    "max": 16.283
+   },
+   "real_screen_diag": {
+    "mean_on_events": 0.43,
+    "mean_off_events": 0.45,
+    "mean_active_cells_pct": 0.06,
+    "move_ticks_pct": 0.0,
+    "mean_speed_px_tick": 0.0,
+    "net_displacement_px": 0.0,
+    "total_path_px": 0.0
+   }
+  },
+  {
+   "arm": "look",
+   "capture_source": "win32_bitblt_mock_ui (desktop locked)",
+   "ckpt": "vision_look_dagger_s1.pt",
+   "trained": true,
+   "params": 3985541,
+   "cuda_graph": false,
+   "grid_S": 32,
+   "region": [
+    160,
+    120,
+    512,
+    512
+   ],
+   "show_window": true,
+   "stamp_cursor": true,
+   "ticks": 500,
+   "elapsed_s": 10.0,
+   "achieved_hz": 50.0,
+   "pct_under_20ms": 100.0,
+   "overruns": 0,
+   "capture_ms": {
+    "mean": 5.912,
+    "p50": 5.562,
+    "p95": 8.002,
+    "p99": 9.737,
+    "max": 10.701
+   },
+   "preprocess_ms": {
+    "mean": 0.407,
+    "p50": 0.375,
+    "p95": 0.587,
+    "p99": 0.677,
+    "max": 2.13
+   },
+   "gpu_infer_ms": {
+    "mean": 4.159,
+    "p50": 4.197,
+    "p95": 5.089,
+    "p99": 5.91,
+    "max": 6.4
+   },
+   "ui_draw_ms": {
+    "mean": 1.824,
+    "p50": 1.722,
+    "p95": 2.669,
+    "p99": 3.856,
+    "max": 5.005
+   },
+   "total_work_ms": {
+    "mean": 12.302,
+    "p50": 12.066,
+    "p95": 15.161,
+    "p99": 17.744,
+    "max": 19.785
+   },
+   "real_screen_diag": {
+    "mean_on_events": 0.43,
+    "mean_off_events": 0.45,
+    "mean_active_cells_pct": 0.06,
+    "move_ticks_pct": 0.0,
+    "mean_speed_px_tick": 0.0,
+    "net_displacement_px": 0.0,
+    "total_path_px": 0.0
+   }
+  },
+  {
+   "arm": "PFRd",
+   "capture_source": "win32_bitblt_mock_ui (desktop locked)",
+   "ckpt": null,
+   "trained": false,
+   "params": 3988227,
+   "cuda_graph": false,
+   "grid_S": 128,
+   "region": [
+    160,
+    120,
+    512,
+    512
+   ],
+   "show_window": true,
+   "stamp_cursor": true,
+   "ticks": 500,
+   "elapsed_s": 10.0,
+   "achieved_hz": 50.0,
+   "pct_under_20ms": 99.8,
+   "overruns": 1,
+   "capture_ms": {
+    "mean": 5.226,
+    "p50": 4.901,
+    "p95": 7.295,
+    "p99": 8.841,
+    "max": 15.17
+   },
+   "preprocess_ms": {
+    "mean": 0.904,
+    "p50": 0.847,
+    "p95": 1.239,
+    "p99": 1.62,
+    "max": 5.08
+   },
+   "gpu_infer_ms": {
+    "mean": 4.488,
+    "p50": 4.433,
+    "p95": 6.057,
+    "p99": 6.834,
+    "max": 7.79
+   },
+   "ui_draw_ms": {
+    "mean": 1.733,
+    "p50": 1.64,
+    "p95": 2.402,
+    "p99": 2.819,
+    "max": 3.707
+   },
+   "total_work_ms": {
+    "mean": 12.351,
+    "p50": 12.102,
+    "p95": 15.46,
+    "p99": 17.683,
+    "max": 22.293
+   },
+   "real_screen_diag": {
+    "mean_on_events": 0.51,
+    "mean_off_events": 0.92,
+    "mean_active_cells_pct": 0.08,
+    "move_ticks_pct": 0.0,
+    "mean_speed_px_tick": 0.0,
+    "net_displacement_px": 0.0,
+    "total_path_px": 0.0
+   }
+  },
+  {
+   "arm": "PFC",
+   "capture_source": "win32_bitblt_mock_ui (desktop locked)",
+   "ckpt": null,
+   "trained": false,
+   "params": 4114460,
+   "cuda_graph": true,
+   "grid_S": 128,
+   "region": [
+    160,
+    120,
+    512,
+    512
+   ],
+   "show_window": true,
+   "stamp_cursor": true,
+   "ticks": 500,
+   "elapsed_s": 10.0,
+   "achieved_hz": 50.0,
+   "pct_under_20ms": 94.8,
+   "overruns": 26,
+   "capture_ms": {
+    "mean": 3.566,
+    "p50": 3.327,
+    "p95": 5.282,
+    "p99": 6.243,
+    "max": 7.83
+   },
+   "preprocess_ms": {
+    "mean": 0.89,
+    "p50": 0.843,
+    "p95": 1.208,
+    "p99": 1.618,
+    "max": 1.787
+   },
+   "gpu_infer_ms": {
+    "mean": 5.913,
+    "p50": 3.836,
+    "p95": 13.05,
+    "p99": 24.061,
+    "max": 24.534
+   },
+   "ui_draw_ms": {
+    "mean": 1.717,
+    "p50": 1.635,
+    "p95": 2.35,
+    "p99": 2.9,
+    "max": 3.884
+   },
+   "total_work_ms": {
+    "mean": 12.085,
+    "p50": 10.524,
+    "p95": 20.159,
+    "p99": 32.217,
+    "max": 33.332
+   },
+   "real_screen_diag": {
+    "mean_on_events": 0.48,
+    "mean_off_events": 0.52,
+    "mean_active_cells_pct": 0.07,
+    "move_ticks_pct": 0.0,
+    "mean_speed_px_tick": 0.0,
+    "net_displacement_px": 0.0,
+    "total_path_px": 0.0
+   }
+  }
+ ],
+ "closed_loop": [
+  {
+   "arm": "events",
+   "ckpt": "vision_events_dagger_s1.pt",
+   "n_targets": 8,
+   "hits_within_2s": 8,
+   "hit_rate_pct": 100.0,
+   "median_hit_ms": 420.0,
+   "median_stop_err_px": 0.48,
+   "quiet_pct": 100.0,
+   "total_work_ms": {
+    "mean": 11.854,
+    "p50": 11.671,
+    "p95": 15.019,
+    "p99": 16.404,
+    "max": 19.326
+   },
+   "pct_under_20ms": 100.0
+  },
+  {
+   "arm": "look",
+   "ckpt": "vision_look_dagger_s1.pt",
+   "n_targets": 8,
+   "hits_within_2s": 7,
+   "hit_rate_pct": 87.5,
+   "median_hit_ms": 440.0,
+   "median_stop_err_px": 0.44,
+   "quiet_pct": 100.0,
+   "total_work_ms": {
+    "mean": 12.347,
+    "p50": 12.308,
+    "p95": 15.109,
+    "p99": 17.058,
+    "max": 17.478
+   },
+   "pct_under_20ms": 100.0
+  }
+ ],
+ "desktop_capture_available": false,
+ "desktop_capture_err": 6,
+ "ui_domain_gap": [
+  {
+   "arm": "events",
+   "ckpt": "vision_events_dagger_s1.pt",
+   "cases": {
+    "dark_on_white_btn": {
+     "expect_hit": true,
+     "hit": false,
+     "min_dist_px": 3.88,
+     "move_ticks_pct": 11.0
+    },
+    "light_gray_btn": {
+     "expect_hit": true,
+     "hit": false,
+     "min_dist_px": 21.92,
+     "move_ticks_pct": 0.0
+    },
+    "bright_on_dark_mode": {
+     "expect_hit": true,
+     "hit": false,
+     "min_dist_px": 15.57,
+     "move_ticks_pct": 0.0
+    },
+    "scroll_text_distract": {
+     "expect_hit": false,
+     "hit": null,
+     "min_dist_px": null,
+     "move_ticks_pct": 0.0
+    }
+   }
+  },
+  {
+   "arm": "look",
+   "ckpt": "vision_look_dagger_s1.pt",
+   "cases": {
+    "dark_on_white_btn": {
+     "expect_hit": true,
+     "hit": true,
+     "min_dist_px": 0.91,
+     "move_ticks_pct": 14.0
+    },
+    "light_gray_btn": {
+     "expect_hit": true,
+     "hit": false,
+     "min_dist_px": 21.92,
+     "move_ticks_pct": 0.0
+    },
+    "bright_on_dark_mode": {
+     "expect_hit": true,
+     "hit": false,
+     "min_dist_px": 11.54,
+     "move_ticks_pct": 0.0
+    },
+    "scroll_text_distract": {
+     "expect_hit": false,
+     "hit": null,
+     "min_dist_px": null,
+     "move_ticks_pct": 0.0
+    }
+   }
+  }
+ ]
+}

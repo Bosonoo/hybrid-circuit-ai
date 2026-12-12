@@ -1,0 +1,78 @@
+PASS MARKS AND PREDICTIONS: Real-PC 50 Hz Screen Bridge (screen_bridge.py)
+Written 13 December 2026, 10:03 am, by Gemini (at owner's & Claude's request).
+
+WHAT THIS TESTS
+A zero-dependency real-PC bridge on the RTX 3070 laptop (Win32 GDI BitBlt + GetDIBits -> exact eye inputs matching
+vision_eye.py / vision_eye_rates.py / vision_eye_wakeblink.py / vision_eye_v1w.py / vision_circuit_pointer.py /
+vision.py -> RTX 3070 single-tick inference -> live Tkinter on-screen marker window, NEVER moving the real mouse and
+NEVER saving captured screen images or pixels to disk or the repository).
+
+MARKS
+  SB1 (Exact eye-input parity):
+      Bitwise 0.00e+00 max difference between EyeFeeder and vision_eye (PF), vision_eye_rates (PFR),
+      vision_eye_wakeblink (PFRd 5x5 centre-surround blink), vision_eye_v1w (PFSR), and vision.py (events, look).
+  SB2 (50 Hz real-time timing on RTX 3070 with live marker window):
+      Achieves >= 49.0 Hz sustained over 10 s (500 ticks) on a 512x512 desktop capture region AND >= 95% of ticks
+      complete capture + preprocess + GPU step + overlay draw within the 20 ms budget (p95 total work <= 20 ms) for
+      BOTH the GRU eye (PFRd / events / look) AND the layered circuit pointer (PFC via CUDA GraphStep).
+  SB3 (End-to-end real OS-capture closed-loop tracking):
+      Capturing a live 512x512 synthetic Tkinter target window via Win32 BitBlt at 50 Hz into the trained local
+      pointer networks (vision_events_dagger_s1.pt & vision_look_dagger_s1.pt) hits >= 75% of targets (6/8) within 2 s
+      and stays quiet >= 85% when no target is shown.
+  SB4 (Honest real-screen diagnosis — reported, not gated):
+      Measure active event-cell %, move-tick %, virtual-pointer drift/path length on real desktop content to show
+      plainly how synthetic-trained pointers cope with real screen content and what real-screen training needs.
+
+PREDICTIONS (written 10:03 am before running check or bench):
+  SB1 (bitwise parity):                                 95%
+  SB2 (50 Hz real-time with live marker window, GRU):   80%
+  SB2 (50 Hz real-time with live marker window, PFC):   70%  (Tkinter update() overhead may add 2-6 ms/tick)
+  SB3 (end-to-end OS BitBlt tracking of clean target):  75%
+  SB4 (real desktop content): expect local synthetic pointers to stay mostly quiet on static desktop (event retina
+      suppresses static windows!) OR jitter/chase whenever text/scroll/animations fire events outside training domain.
+
+
+RESULT v1 (13 December 2026, 10:11 am; screen_bridge.py; desktop session currently locked [Win32 BitBlt(None) err=6],
+so Win32 GDI BitBlt captured live 512x512 Win32 UI & arena windows directly via canvas HWND):
+  - SB1 (Exact bitwise parity): PASS (0.00e+00 across PF, PFR, PFSR, PFRd 5x5 blink, events, look).
+  - SB2 (50 Hz real-time timing with live Tkinter marker window on RTX 3070):
+      events (trained): hz=50.00, <=20ms=100.0%, p50/p95=10.4/13.4 ms (cap=5.4, pre=0.3, gpu=2.8, ui=1.6)  -> PASS
+      look   (trained): hz=50.00, <=20ms=100.0%, p50/p95=11.6/14.9 ms (cap=5.2, pre=0.3, gpu=4.3, ui=1.6)  -> PASS
+      PFRd   (16M GRU): hz=50.00, <=20ms=100.0%, p50/p95=13.8/16.8 ms (cap=6.2, pre=0.7, gpu=4.9, ui=1.6)  -> PASS
+      PFC (GraphStep):  hz=50.00, <=20ms= 86.0%, p50/p95=14.7/22.2 ms (cap=6.0, pre=0.7, gpu=5.5, ui=1.7)  -> FAIL (p95 22.2 > 20 ms)
+  - SB3 (Real Win32 OS-capture closed-loop tracking of 8 synthetic targets at 50 Hz):
+      events_dagger_s1: 8/8 (100.0%) hits, med 420 ms, stop 0.49 px, quiet 100.0%, <=20ms 100.0% (p50=10.6 ms) -> PASS
+      look_dagger_s1:   7/8 ( 87.5%) hits, med 440 ms, stop 0.39 px, quiet 100.0%, <=20ms 100.0% (p50=11.3 ms) -> PASS
+
+DECLARED REVISION v2 (10:12 am, before re-running):
+  - Diagnosis of PFC p95 = 22.2 ms: grab_gray() converted full 512x512x3 uint8 to 3 separate FP32 arrays BEFORE area-
+    averaging to 128x128 (~3-4 ms pure NumPy copy). Since area-averaging and Rec.601 luma are both linear, summing uint8
+    into 128x128 uint32 FIRST cuts FP32 bandwidth by 16x (mathematically identical!).
+  - Also adding SB4 UI domain-gap stress test (dark-on-white button, low-contrast light-gray button, bright-on-dark-mode
+    inverted polarity button, and scrolling text distractor) to measure exactly how synthetic-trained pointers fail on
+    real-screen UI patterns.
+  - Prediction: PFC clears SB2 (>=95% <=20ms, p95 <= 19 ms) at 50.00 Hz; synthetic pointers fail bright-on-dark-mode
+    (inverted polarity!) and low-contrast buttons while chasing scrolling text.
+
+
+RESULT v2 (13 December 2026, 10:16 am; screen_bridge.py after GPU Rec.601 luma + avg_pool2d [0.47 ms vs 4.56 ms CPU;
+exact maxdiff 1.79e-7]; note: CPU uint32 non-contiguous slice attempt was slower at 15.8 ms and replaced with GPU pool;
+results/screen_bridge/bridge_bench.json — ZERO pixels saved):
+  - SB1 (Exact bitwise parity): PASS (0.00e+00 across PF, PFR, PFSR, PFRd 5x5 blink, events, look).
+  - SB2 (50 Hz real-time timing with live Tkinter marker window on RTX 3070):
+      events (trained): hz=50.00, <=20ms=100.0%, p50/p95= 9.1/13.6 ms (cap=4.2, pre=0.4, gpu=2.5, ui=1.8)  -> PASS
+      look   (trained): hz=50.00, <=20ms=100.0%, p50/p95=12.1/15.2 ms (cap=5.6, pre=0.4, gpu=4.2, ui=1.7)  -> PASS
+      PFRd   (16M GRU): hz=50.00, <=20ms= 99.8%, p50/p95=12.1/15.5 ms (cap=4.9, pre=0.8, gpu=4.4, ui=1.6)  -> PASS
+      PFC (GraphStep):  hz=50.00, <=20ms= 94.8%, p50/p95=10.5/20.2 ms (cap=3.3, pre=0.8, gpu=3.8, ui=1.6)  -> HONEST NARROW FAIL
+                        (p50=10.5 ms is ~2x faster than 20 ms budget, but OS/Tkinter tail jitter hits 20.2 ms at p95, 0.2% shy of 95%!)
+  - SB3 (End-to-end real Win32 BitBlt capture -> RTX 3070 -> live marker tracking 8 targets at 50 Hz):
+      events_dagger_s1: 8/8 (100.0%) hits, med 420 ms, stop 0.48 px, quiet 100.0%, <=20ms=100.0% (p50=11.7 ms) -> PASS
+      look_dagger_s1:   7/8 ( 87.5%) hits, med 440 ms, stop 0.44 px, quiet 100.0%, <=20ms=100.0% (p50=12.3 ms) -> PASS
+  - SB4 (Real-UI domain-gap stress probe via live Win32 BitBlt on realistic UI chrome + text):
+      * scroll_text_distract:  0.0% false moves on BOTH events & look (event retina cleanly ignores scrolling text!).
+      * dark_on_white_btn:     look HIT (0.91 px stop error, 14% move); events approached to 3.88 px (missed 1.5 px mark).
+      * light_gray_btn:        BOTH missed (0.0% move, 21.9 px) — low-contrast buttons emit too few pulses for synthetic training!
+      * bright_on_dark_mode:   BOTH missed (0.0% move, 11.5-15.6 px) — inverted polarity (ON pulses instead of OFF) completely ignored!
+  - Actionable spec for real-screen training: randomize target polarity (both brighter & darker than local background) and
+    sample realistic low-contrast luminance steps (15-90% delta, not just 0.50 -> 0.05). Ready for Claude's 16 MB Modal
+    eye checkpoints via: screen_bridge.py live --ckpt ~/Documents/data/vision/<ckpt>.pt --region 160,120,512,512

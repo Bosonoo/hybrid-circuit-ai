@@ -293,9 +293,98 @@ def eval_m1_analog(seed, dev):
     return out
 
 
+def _wrap_m3v2_plastic_nonideal(net, mem_noise=0.0, mem_bits=0, seed=777):
+    """Wrap HybridMemoryCMOSLM._char_heard() to inject RRAM write noise & quantization into M_ctx, M_sp, E_K, E_Vc, E_Vch!"""
+    if mem_noise <= 0.0 and mem_bits <= 0:
+        return net
+    orig_ch = net._char_heard
+    dev = next(net.parameters()).device
+    gen = torch.Generator(device=dev).manual_seed(seed)
+
+    def _q_mem(T, lo, hi, bits):
+        lv = (1 << bits) - 1
+        return torch.round(((T.clamp(lo, hi) - lo) / (hi - lo)) * lv) / lv * (hi - lo) + lo
+
+    def noisy_ch(st, ch, dt_log, S, dt, P):
+        st_new = orig_ch(st, ch, dt_log, S, dt, P)
+        for key in ("M_ctx", "M_sp", "E_K", "E_Vc", "E_Vch"):
+            t0, t1 = st[key], st_new[key]
+            delta = t1 - t0
+            if mem_noise > 0.0 and float(delta.abs().max()) > 1e-7:
+                eps = torch.empty_like(delta).normal_(0.0, mem_noise, generator=gen)
+                t1 = t0 + delta * (1.0 + eps)
+            if mem_bits > 0:
+                if key == "E_Vch":
+                    lo, hi = 0.0, 1.0  # strictly bounded unipolar [0, 1] memristors!
+                elif key in ("E_K", "E_Vc"):
+                    lo, hi = -1.0, 1.0
+                elif key == "M_sp":
+                    lo, hi = -2.0, 2.0
+                else:
+                    lo, hi = -4.0, 4.0
+                t1 = _q_mem(t1, lo, hi, mem_bits)
+            st_new[key] = t1
+        return st_new
+
+    net._char_heard = noisy_ch
+    return net
+
+
+@torch.no_grad()
+def eval_m3v2_analog(seed, dev):
+    import native_mem_lm_v2 as nm2
+    import remember as rm
+    import answer as an
+    rm.set_data("converse")
+    vocab = rm.vocab_of_text()
+    ck = nm2.ckpt_path("turns12", seed)
+    assert ck.exists(), f"Missing M3 v2 checkpoint {ck}"
+    sv = torch.load(ck, map_location=dev, weights_only=False)
+    net = nm2.HybridMemoryCMOSLM(vocab.size, seed, dev, width=sv.get("W", 236))
+    net.load_state_dict(sv["model"])
+    net.eval()
+    tests = json.loads(rm.TESTSET.read_text(encoding="utf-8"))
+    T_p = [q for q in tests if q["set"] == "new pairing"]
+    T_s = [q for q in tests if q["set"] == "new subject"]
+
+    conds = [
+        ("clean", dict()),
+        ("mismatch_5pct", dict(mismatch=0.05)),
+        ("mismatch_10pct", dict(mismatch=0.10)),
+        ("cap_spread_10pct", dict(cap_spread=0.10)),
+        ("comp_offset_10mV", dict(comp_mv=10.0)),
+        ("static_6bit", dict(q_bits=6)),
+        ("combined_chip", dict(mismatch=0.05, cap_spread=0.10, comp_mv=10.0)),
+        ("rram_write_noise_5pct", dict(mem_noise=0.05)),
+        ("rram_write_noise_10pct", dict(mem_noise=0.10)),
+        ("memristor_6bit_state", dict(mem_bits=6)),
+        ("memristor_4bit_state", dict(mem_bits=4)),
+        ("full_analog_memristor_chip", dict(mismatch=0.05, cap_spread=0.10, comp_mv=10.0, mem_noise=0.05, mem_bits=6)),
+    ]
+    out = dict(mode="m3v2", arm="HybridMemoryCMOSLM", seed=seed, results={})
+    print(f"=== M4 Analog Silicon + RRAM Tolerance: M3 v2 HybridMemoryCMOSLM s{seed} ===", flush=True)
+    for cname, cfg in conds:
+        m = _perturb_model(net, "m3v2", cfg, seed=601)
+        m = _wrap_m3v2_plastic_nonideal(m, mem_noise=cfg.get("mem_noise", 0.0), mem_bits=cfg.get("mem_bits", 0), seed=950)
+        mk = lambda B, mod=m: nm2.NativeStepperV2(mod, B, dev, an.ANSWER_TEMP)  # noqa: E731
+        gen = torch.Generator(device=dev).manual_seed(9100 + seed)
+        got_p = rm.generate(mk, vocab, [q["q"] for q in T_p], dev, gen)
+        got_s = rm.generate(mk, vocab, [q["q"] for q in T_s], dev, gen)
+        row = dict(
+            M2_pct=rm.pct([an.mentions(a, q["words"]) for a, q in zip(got_p, T_p)]),
+            C1_pct=rm.real_words_pct(got_p),
+            new_subj_pct=rm.pct([an.mentions(a, q["words"]) for a, q in zip(got_s, T_s)]),
+        )
+        out["results"][cname] = row
+        print(f"  {cname:28s}: M2={row['M2_pct']:5.1f}%  C1={row['C1_pct']:5.1f}%  new_subj={row['new_subj_pct']:5.1f}%", flush=True)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    (OUT_DIR / f"analog_m3v2_HybridMemoryCMOSLM_s{seed}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["m1", "m2", "m3"], required=True)
+    ap.add_argument("--mode", choices=["m1", "m2", "m3", "m3v2"], required=True)
     ap.add_argument("--arm", default="DeltaCMOS")
     ap.add_argument("--scale", type=int, default=2)
     ap.add_argument("--seed", type=int, default=1)
@@ -306,8 +395,10 @@ def main():
         eval_m1_analog(o.seed, dev)
     elif o.mode == "m2":
         eval_m2_analog(o.arm, o.scale, o.seed, dev)
-    else:
+    elif o.mode == "m3":
         eval_m3_analog(o.seed, dev)
+    else:
+        eval_m3v2_analog(o.seed, dev)
 
 
 if __name__ == "__main__":

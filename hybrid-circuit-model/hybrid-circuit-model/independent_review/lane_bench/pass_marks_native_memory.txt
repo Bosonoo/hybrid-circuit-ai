@@ -450,3 +450,49 @@ RESULT 13 December 2026, 8:57 am — GAUNTLET M4 COMPLETE: 3-SEED M2 + BOUNDED-B
    -> PASSES ALL 5/5 M2 MARKS NEAR 100% PERFECTION WITH ZERO EXTRA WEIGHTS AND ZERO RETRAINING!
       Training at tight capacity (K=24) forces clean reconsolidation & familiarity calibration; physically adding more
       identical engram cells (K=48, 64, ...) scales capacity 1-for-1 zero-shot like biological adult neurogenesis!
+
+
+====================================================================================================================
+NEW EXPERIMENT 13 December 2026, 10:22 am — GAUNTLET M3 v2: COMBINED NATIVE MEMORY (HybridMemoryCMOSLM, 3 SEEDS)
+====================================================================================================================
+Requested by owner & Claude: combine cortical DeltaCMOS crossbars + hippocampal HopfieldEngram memory slots inside
+the 4-layer 2-gate CMOS backbone (layered.py unchanged; ZERO external token ring buffer!) to close M3 v1's two
+conversation gaps (T1 follow-ups & new_subj OOV spelling) and fix the 60 s pause drift, under house rules (pass
+marks first, 3 seeds).
+
+DIAGNOSIS OF M3 v1 (DeltaCMOSLM, 7:35 am) GAPS & EXACT ARCHITECTURAL FIXES IN M3 v2 (native_mem_lm_v2.py):
+  1. new_subj (38.2% vs 50% mark) & T1 follow-ups (33.8% vs 50% mark): M3 v1 compressed all character transitions
+     into a single linear Delta-rule matrix (causing superposition blur like "hippoppoe" and "librighter") and lacked
+     content-addressed episodic slots carrying the previous turn's subject across pronoun follow-ups.
+     -> Fix: Hippocampal DGHopfieldEngram episodic bank (K_eng = 96 neural engram cells, ZERO FIFO tape!): Dentate
+        Gyrus orthogonal spherical lateral-inhibition routing + salience-gated one-shot RC relaxation writes
+        (alpha = g_w * p_dg / max(p_dg) in [0, 1]; automatic in-place overwrite on collision -> zero duplicate crowding!)
+        + native recency capacitor rec[m] + sharp Modern-Hopfield Boltzmann readouts for BOTH Layer-4 context (16 lanes,
+        paired with 16 cortical M_ctx DeltaCMOS lanes) AND crisp character spelling (paired with lightweight 2-head
+        cortical M_spell fallback). Computed in O(log T) via layered.parallel_scan (exact parity with char()).
+  2. 60 s pause drift (-12.45 pts: 66.79% -> 54.34%): M3 v1 froze M_ctx/M_sp during silence, but stepped L1..L4
+     3,000 times on empty air, drifting v3/v4 query projections.
+     -> Fix: Event-driven silence + elapsed-time input node (l2_dt.py physics: silent ticks take zero steps; all
+        voltages, crossbars, and all 96 engrams freeze bit-for-bit across 60 s or 30 min; next character gets
+        k_dt * log(k_sil + 1) / log(51)).
+
+RECIPE & 3-SEED RULE:
+  - Identical to remember.py / layered.py / l2_dt.py: turns (1,750 upd, lr=0.02, B=128) -> turns12 (350 upd,
+    lr=0.005, B=128), active trainable params <= L2's 2,087,054.
+  - Seed 1 runs first; if Seed 1 passes all 4 M3 v2 marks (or closes both gaps cleanly), run Seeds 2 and 3 identically
+    (house rule: a mark passes only if ALL THREE seeds pass it!). Also evaluate M4 analog/RRAM tolerance on M3 v2!
+
+MARKS (Gauntlet M3 v2 — ZERO external token ring buffer; judged across ALL THREE SEEDS):
+  - NM3v2-Conv (7/7): M1 >= 75%, M2 >= 50% & >= 3x ctrl, C1 >= 90%, T1 >= 50% & >= 3x ctrl,
+                      S1 >= 90% words & >= 90% finished, S2_ratio >= 50%, loops <= 10%.
+  - NM3v2-OOV:        new_subj >= 50% (closing M3 v1's 38.2% gap purely from native synaptic/engram memory!).
+  - NM3v2-60s:        60 s pause M2 within 5 pts of 1 s pause (also report 30-min [1,800 s] hold!).
+  - NM3v2-60t:        60-turn continuous session round-5 naming >= 50% (maintaining M3 v1's zero-crowding 58.3% win,
+                      solving the crowding-vs-followup tradeoff that fixed-window L2-dtW failed!).
+
+PREDICTIONS (written 10:22 am BEFORE running selftest or any training):
+  - Passes NM3v2-Conv (all 7/7 including T1 >= 50% across 3 seeds):     70%  (predict M2 78-84%, T1 55-68%)
+  - Passes NM3v2-OOV (new_subj >= 50% across 3 seeds):                  75%  (predict 55-70%)
+  - Passes NM3v2-60s (within 5 pts at 60 s AND holds at 30 min!):       95%  (event-driven silence freezes all states!)
+  - Passes NM3v2-60t (60-turn round 5 >= 50% across 3 seeds):           80%  (predict 58-72% with zero crowding!)
+  - Passes ALL FOUR marks at all 3 seeds:                               55%

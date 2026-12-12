@@ -1,0 +1,7 @@
+~m~1~_~L~a~t~c~h~C~M~O~S~_~s~1~ ~|~ ~n~a~t~i~v~e~_~m~e~m~_~m~1~.~p~y~ ~r~u~n~ ~-~-~a~r~m~ ~L~a~t~c~h~C~M~O~S~ ~-~-~s~e~e~d~ ~1~ ~-~-~g~p~u~-~m~e~m~-~g~b~ ~1~.~2~
+~m~1~_~D~e~l~t~a~C~M~O~S~_~s~1~ ~|~ ~n~a~t~i~v~e~_~m~e~m~_~m~1~.~p~y~ ~r~u~n~ ~-~-~a~r~m~ ~D~e~l~t~a~C~M~O~S~ ~-~-~s~e~e~d~ ~1~ ~-~-~g~p~u~-~m~e~m~-~g~b~ ~1~.~2~
+~m~1~_~H~o~p~f~i~e~l~d~E~n~g~r~a~m~_~s~1~ ~|~ ~n~a~t~i~v~e~_~m~e~m~_~m~1~.~p~y~ ~r~u~n~ ~-~-~a~r~m~ ~H~o~p~f~i~e~l~d~E~n~g~r~a~m~ ~-~-~s~e~e~d~ ~1~ ~-~-~g~p~u~-~m~e~m~-~g~b~ ~1~.~2~
+~m~1~_~D~G~M~e~m~_~s~1~ ~|~ ~n~a~t~i~v~e~_~m~e~m~_~m~1~.~p~y~ ~r~u~n~ ~-~-~a~r~m~ ~D~G~M~e~m~ ~-~-~s~e~e~d~ ~1~ ~-~-~g~p~u~-~m~e~m~-~g~b~ ~1~.~2~
+~m~1~_~C~a~s~c~a~d~e~C~M~O~S~_~s~1~ ~|~ ~n~a~t~i~v~e~_~m~e~m~_~m~1~.~p~y~ ~r~u~n~ ~-~-~a~r~m~ ~C~a~s~c~a~d~e~C~M~O~S~ ~-~-~s~e~e~d~ ~1~ ~-~-~g~p~u~-~m~e~m~-~g~b~ ~1~.~2~
+~E~N~D~
+~

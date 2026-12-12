@@ -1,0 +1,47 @@
+PASS MARKS AND PREDICTIONS: Y6t, A DAY OF TALK (y6_talk.py), EVAL ONLY
+Written Saturday 12 December 2026, 3:00 am, by Claude (an AI assistant made by Anthropic), before y6_talk.py has run
+anywhere. This is the conversation version of Y6 (pass_marks_stream_y6.txt: "The conversation version (the real talk
+data, now also on Modal) comes after it"). Runs on Modal.
+
+WHY
+A pet that is always on talks in bursts: a question, then nothing for five minutes, then a follow-up, then half an
+hour of quiet. Every conversation test so far put 1 s of quiet between turns, and practice never had more than 1 s
+(50 silent characters). Two networks are the candidates for v1's core:
+- H (the GRU with a copy path) steps through every silent character with no input;
+- H-dt takes no step in a silence and reads the time since the last character (log of it) at the next character.
+  Practice gave it at most log(51); a 30-minute silence gives log(90,001), more than twice that.
+Does either still hold a conversation when turns are minutes to half an hour apart?
+
+WHAT RUNS (nothing trains)
+- Networks: remember_turns12_H_s1..3.pt and timing_turns12_Hdt_s1..3.pt, unchanged, through remember.py's own
+  stepping and test code. H-dt goes through y1_hdt.HdtNet (its selftest passed at 2:53 am). Both run on the same
+  kind of computer (Modal, NVIDIA L4: H steps every one of up to 90,000 silent characters in a row).
+- Silences are simulated in full: H steps every silent character; H-dt adds them to its count (the same as stepping
+  them one by one through HdtNet, which takes no step in a silence).
+- Test A, the day session: remember.py's 12-turn SESSION, 16 takes. The quiet before turns 2 to 12, in order:
+  1 s, 5 min, 0.5 s, 20 min, 2 s, 1 min, 30 min, 3 s, 10 min, 1 s, 15 min (81 minutes in all). Against the same
+  session with 1 s before every turn (S2's session). Measured as S2: naming the subject on the 9 subject lines, loops,
+  real words, finished answers.
+- Test B, the follow-up across a silence: T1 (run_followup's new pairings, the same questions and seeds), with the
+  quiet between the first answer and the follow-up at 1 s, 1 min, 5 min and 30 min. Control as T1's: the turn before
+  was about another subject.
+- Test C, a fresh question after a long silence: the network first answers "Hello!", then 30 minutes of quiet, then
+  M2's new-pairing question. Against the same question from rest (M2, the same seeds).
+
+MARKS (per network, on every seed)
+ Y6t-a (a day of talk): in the day session, naming at least 90% of its naming in the 1-s session; loops at most 10%;
+       at least 90% real words.
+ Y6t-b (follow-ups across silences): the follow-up after 30 minutes names the subject at least T1-at-1-s minus 10
+       points, and at least 3 times as often as the control.
+ Y6t-c (after a long silence): naming after "Hello!" and 30 minutes at least M2-from-rest minus 5 points.
+ A network passes Y6t when it passes all three on every seed.
+ Reported, not marked: naming turn by turn in the day session with the quiet before each turn; Test B at 1 and
+ 5 minutes; how far 30 minutes of quiet moves H's state (mean absolute change of its hidden numbers).
+
+PREDICTIONS
+ H passes Y6t:    25%
+ H-dt passes Y6t: 45%
+ H-dt does better than H on Test B at 30 minutes, on every seed: 60%.
+
+ONE DECLARED REVISION
+ None (an eval of finished networks).

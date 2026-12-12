@@ -1,0 +1,66 @@
+PASS MARKS AND PREDICTIONS: Y8, THE MOVING EYE (vision_eye.py)
+Written Saturday 12 December 2026, 2:15 am, by Claude (an AI assistant made by Anthropic), before vision_eye.py has run
+anywhere. The owner asked (1:58 am) "what if you let the mouse move the 32x32 eye? or even let the model move the eye?
+Can you make it bigger?", and (2:08 am) "you can add stuff if you want". Runs on Modal.
+
+WHY
+The pet will live on a real screen that is far bigger than vision.py's 32 x 32 one, and it has to see small things
+there: a button, a word, the tip of its own pen. Seeing the whole screen sharply costs too much. Seeing it coarsely
+cannot place small things. The idea: a coarse view of the whole screen (the periphery) to notice where something
+changed, and a small sharp eye that goes there. Three questions:
+- Does an eye that rides on the pet's own pointer let it find and stop on targets the coarse view cannot place?
+- Does an eye it moves itself (its gaze) work as well?
+- Without the eye, how far does the coarse view get?
+
+THE TEST
+- The screen: vision.py's world four times wider and taller (128 x 128), with 4 x 4 targets.
+  - The pointer moves at most 6 pixels a tick.
+  - No person moves the pointer: in the pet's design it has its own pointer.
+  - Everything else is as in vision.py: windows that come, go and change shade; the teacher reacts after 10-15 ticks.
+- Every arm knows where its own pointer is (hand sense: two lanes).
+- The arms:
+  - P: the periphery only. The whole screen at a quarter of the resolution (32 x 32 blocks), as vision.py's
+    event-camera pulses: 2,048 lanes. About 2.80M trainable numbers.
+  - PF: P plus a sharp 32 x 32 eye at full resolution, centred on the pointer: 1,024 lanes. About 3.99M trainable.
+  - PG: P plus the same eye at a point the network moves itself (up to 16 pixels a tick), and two lanes saying where
+    it is. About 3.99M trainable. The gaze teacher looks at the target once it has reacted, otherwise at the pointer.
+- The network: a GRU of 384 inner numbers, as vision.py's.
+- Practice: vision.py's DAgger recipe, unchanged.
+  - 3,000 updates of 32 streams x 512 ticks, state carried across windows.
+  - The network drives with chance rising to 0.8 by update 1,000.
+  - Loss: move + 4 x velocity (+ 4 x gaze for PG).
+- Seeds 1, 2 and 3 for every arm: 9 runs.
+- Tests: closed loop from blank, 200 streams of 30 s, as vision.py's bench, plus the stop error: the mean distance
+  between the pointer and the target's centre while it holds the target.
+- Selftest first (vision_eye.py check). Nothing trains unless it passes:
+  - a still screen sends nothing;
+  - a new target fires the periphery wherever it lands;
+  - the eye shows the target near the pointer and not far from it;
+  - the teacher in the loop hits every target and stops on it, for every arm;
+  - every arm trains a few updates with a finite loss.
+
+MARKS (every seed)
+ Y8a (finds them): PF hits at least 90% of targets within 2 s.
+ Y8b (stops on them): PF's median stop error is at most 1.0 pixel.
+ Y8c (keeps still): PF says "move" in no stretch without a target at least 90% of the time (V3 >= 90%).
+ Y8d (the eye matters): P misses Y8a or Y8b, or PF's median stop error is at least 0.3 pixels below P's.
+ Y8e (its own gaze): PG passes Y8a, Y8b and Y8c.
+ Reported, not marked: targets already there at power-on (no pulse announces them), median time to hit, directness,
+ time per update.
+
+PREDICTIONS
+ Y8a  75%
+ Y8b  60%
+ Y8c  85%
+ Y8d  70%
+ Y8e  40%
+
+ONE DECLARED REVISION
+ If PF hits 70-90% of targets on some seed and its move loss is still falling at update 3,000, PF and PG run
+ 6,000 updates instead. Nothing else changes.
+
+NOT COMPARABLE
+ vision.py's event GRU (99.65% hits) saw a 32 x 32 screen in full. Here the screen is 16 times larger in area.
+
+COST
+ 9 runs together on one NVIDIA L4: about USD 3-4 of the owner's Modal credit.

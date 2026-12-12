@@ -1,0 +1,44 @@
+PASS MARKS AND PREDICTIONS: B2c, THE REST OF STEP 1 WITH MORE PRACTICE
+Written Saturday 12 December 2026, 12:43 am, by Claude (an AI assistant made by Anthropic), before receptor_b2c.py has
+run anywhere. Runs on Modal (CPU containers), with the owner's go-ahead to run what can be run there to save the PC time.
+
+WHY
+Step 1 (results/step1/digest.txt, 1,500 updates) left the circuit far behind the GRU on most marks. With 4,000 updates
+it passed copy-typing (E1: 79 -> 95%), and B2b (results/receptor_b2b/digest.txt) showed practice length was half of the
+squeezed-input gap: arm 0 went from 2.5% to 23.9% on the level code and to 43.9% on the pulse code, and the receptor
+bank took both to 99%. The other step-1 marks were never run at 4,000 updates. How much of the rest of the gap is
+practice? And does a bank help the general lane of E5, which carries the symbol as a pulse on one lane?
+
+THE TEST
+- receptor_b2c.py (this folder) runs receptor.py's arms (receptor.py unchanged) on the other step-1 tasks and reads
+  each score as step1_digest.py reads it.
+- 4,000 updates; otherwise step 1's recipe exactly (fixed start, batch 128, a check every 100 updates, averaged
+  weights scored too). 256 inner points. Seeds 1, 2 and 3.
+- Arm 0 (lane_bench.CircuitNet as it is) on e3.dials4x4, e3.dials8x8, e4, e5.port_dropout, e6, e7, and
+  e5.general_only (reported, not marked).
+- Arm RB (receptor bank on every input lane, as in B2) on e5.port_dropout and e5.general_only (reported).
+- 27 runs. Step 1's own 1,500-update results (PC) are the comparison; B2 showed arm 0 on Modal matches the PC to the
+  last digit on 10 of 14 runs.
+
+MARKS (step 1's own thresholds, every seed, 4,000 updates)
+ K1: e3.dials4x4 (two dials, 16 keys; pooled symbols right) at least 95%, arm 0.
+ K2: e3.dials8x8 (two dials, 64 keys) at least 90%, arm 0.
+ K3: e4 (typing at its own pace; unseen 4-symbol words) at least 90%, arm 0.
+ K4: e5.port_dropout (general lane, labelled lanes off in the test) at least 90%, by arm 0 or RB.
+ K5: e6 (pointer, on target at unseen positions) at least 90%, arm 0.
+ K6: e7 (named target, unseen positions) at least 85%, arm 0.
+
+PREDICTIONS
+ K1                                                 35%
+ K2                                                 75%
+ K3                                                 30%
+ K4 by arm 0                                        10%
+ K4 by RB                                           55%
+ RB beats arm 0 on e5.port_dropout by 20 points     75%
+ K5                                                 15%
+ K6                                                 10%
+
+NO REVISION.
+
+COST
+ About USD 1.50 (27 CPU runs of 20-60 minutes). Part of the owner's USD 30 Modal credit.

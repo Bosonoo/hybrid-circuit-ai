@@ -1,0 +1,53 @@
+PASS MARKS AND PREDICTION: Y1, H-dt THROUGH EVERY CONVERSATION MARK (y1_hdt.py), EVAL ONLY
+Written Saturday 12 December 2026, 2:50 am, by Claude (an AI assistant made by Anthropic), before y1_hdt.py has run
+anywhere. The mark and the prediction are proposal_before_v1.md's (Y1, written 11-12 December). The owner approved
+running the proposals on Modal (12 December, 2:08 am: "you can add stuff if you want").
+
+WHY
+H-dt (timing.py: H's network with one more input, log of the time since the last character; it steps only when a
+character arrives) is the strongest candidate for v1's core. It beat circuit E on every irregular-time test (R4). It
+has only been scored on the timing tests. A pet must also hold a conversation, so H-dt must keep every mark H keeps.
+
+WHAT RUNS (nothing trains)
+- Networks:
+  - H-dt: timing_turns12_Hdt_s1..3.pt, unchanged.
+  - H: remember_turns12_H_s1..3.pt, unchanged. It is re-tested on the same computer, so that the comparison does not
+    mix computers.
+- Both are tested with remember.py's own test code, unchanged, on the turns12 data (TESTSET, temperature, seeds of
+  the samplers):
+  - run_test: M1, M2, C1 (and the silence tests and new subjects, reported);
+  - run_followup: T1, and the 12-turn session measure S2;
+  - run_converse: S1 (PART 2 of the transcript);
+  - the 60-turn session: notebook_tests.py's eval_60turn_crowding, plain 256-note ring, 16 takes, written out again
+    with remember.Stepper, which steps exactly as notebook_tests.NotebookStepper does in ring mode;
+  - held-out bits a character (remember.held_bits), reported.
+- One adapter, and nothing else new: remember.py's Stepper calls net.char(state, character) once a character time,
+  with a silent character during pauses. For H-dt, a silent character takes no step. It is added to a count of
+  silent characters that rides in the state. The next real character is stepped with log(count + 1), as
+  timing.TimingStepper does and as H-dt was trained (HDeltaT.compress_batch). Rows that wait (masked) keep their
+  state and their count.
+- Selftest first (y1_hdt.py check). Nothing is scored unless it passes:
+  - the adapter in remember.Stepper gives the same logits as timing.TimingStepper on the same characters and silences;
+  - its logits one character at a time match HDeltaT.seq_loss's logits on whole records with silences (training);
+  - remember.load gives H-dt for "Hdt" and H for "H", unchanged;
+  - results go to results/y1_hdt/, never over remember.py's own results.
+- Not run: notebook_tests.py's paged condition. Its paged stepper reaches inside H's GRU (net.m.gru, net._inp), so
+  H-dt would need its own copy of it. It is left for later.
+
+MARKS (as pass_marks_converse.txt and pass_marks_turns.txt define them, from the same result fields)
+- M1: own question cheaper than another subject's in >= 75% of new pairings (sets."new pairing".own_cheaper_pct).
+- M2: names the subject in >= 50% of new-pairing answers, and >= 3 times as often as when asked about another subject.
+- C1: >= 90% real words in its new-pairing answers.
+- T1: the follow-up names the subject in >= 50% of new pairings, and >= 3 times as often as when the turn before was
+  about another subject.
+- S1: in PART 2 (the unbroken 12-turn conversation, 2 takes), >= 90% real words and >= 90% of answers finished.
+- S2: in the 12-turn session (16 takes), naming in session >= half of naming from rest, and loops <= 10%.
+- Y1 (the mark): H-dt passes every one of these that H passes, on every seed, and its 60-turn round-5 naming is
+  within 5 points of H's (each seed, plain ring).
+
+PREDICTION
+ Y1 passes: 70% (the proposal's).
+
+ONE DECLARED REVISION
+ None. This is an eval of finished networks: if a test cannot run on H-dt through the adapter, that test is reported
+ as not run, and Y1 is judged on the rest only if the owner agrees.

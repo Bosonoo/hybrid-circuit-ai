@@ -1,0 +1,30 @@
+LOCAL DATA SCALING AND PRECISION (scaling_check.py, pass_marks_scaling.txt). DIGEST
+Modal, NVIDIA L4 (torch 2.15.0+cu132), repository at de3766b. TinyStories-valid.txt downloaded from Hugging Face (19,447,282 bytes, sha256 94e43181...); the selftest's split
+matches pass_marks_scaling.txt (train 18,461,330 characters, held out 971,649, 64 symbols). 1,500 updates of 128 x 128 characters, seed 1.
+The three L2 runs at 100% (fp32, tf32, bf16) ran one after another on their own card (clean times); the other five ran together on a second card,
+so their s/upd are not comparable with the first three's.
+
+run                     data epochs  held-out bpc (S=4)  at S=8  s/upd peak GB
+GRU_f025_fp32_s1         25%   5.32              1.6683       -  0.229    0.69
+GRU_f050_fp32_s1         50%   2.66              1.6639       -  0.229    0.69
+GRU_f100_fp32_s1        100%   1.33              1.6419       -  0.229    0.69
+L2_f100_bf16_s1         100%   1.33              1.7420  1.7786  0.521    1.72
+L2_f025_fp32_s1          25%   5.32              1.7433  1.7839  1.387    1.62
+L2_f050_fp32_s1          50%   2.66              1.7372  1.7756  1.387    1.62
+L2_f100_fp32_s1         100%   1.33              1.7410  1.7783  0.566    1.62
+L2_f100_tf32_s1         100%   1.33              1.7412  1.7784  0.517    1.62
+
+MARKS (seed 1)
+ SC0 (validity: GRU improves 25 -> 50 -> 100% by >= 0.03 bpc in all): [1.6683, 1.6639, 1.6419] -> FAIL
+ SC1 (L2 improves 25 -> 50 -> 100% by >= 0.03 bpc): [1.7433, 1.7372, 1.741] -> not judged (SC0 failed)
+ SC2 (gap L2 - GRU at 100% no more than 0.02 wider than at 25%): gap at 25% 0.075, at 100% 0.0991 -> not judged (SC0 failed)
+ SC3 (TF32 within 0.005 bpc of FP32): fp32 1.741, tf32 1.7412 (diff 0.0002) -> PASS
+     BF16 (safe for the cloud only if within 0.010): bf16 1.742 (diff 0.001) -> safe; s/upd fp32 / tf32 / bf16: {'fp32': 0.566, 'tf32': 0.517, 'bf16': 0.521}
+
+PREDICTIONS
+ SC0 (95%): wrong
+ SC3 TF32 (90%): right
+ SC3 BF16 (35%): right
+ Their guess, L2 trails the GRU by 0.08-0.15 bpc: gap at 100% 0.0991
+
+Seed 2 (due only if L2 passes SC1 and SC2 at seed 1): not due

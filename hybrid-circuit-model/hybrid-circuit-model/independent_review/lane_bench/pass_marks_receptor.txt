@@ -1,0 +1,82 @@
+PASS MARKS AND PREDICTIONS: A RECEPTOR BANK AND THE CELL'S SETTINGS (B2 of proposal_before_v1.md)
+Written Friday 11 December 2026, 3:54 pm, by Claude (an AI assistant made by Anthropic), before receptor.py has run
+anywhere. The owner connected a Modal cloud account and asked: "Could you try and run some experiemnt in it qickily to
+speed things along. Ther is $30 of credit on there for you to use." This is the first experiment run there.
+
+THE QUESTION
+On squeezed inputs the circuit is far behind a same-size GRU (results/step1/digest.txt, seeds 1 / 2 / 3, 1,500
+updates): one lane carrying a symbol by its level (e2.level) 3.3 / 1.6 / 2.5% against the GRU's 100%; by its pulse
+length (e2.pulse) 3.5 / 3.1 / 3.3%; four shared on/off lanes (e2.binary) 42.6 / 39.8 / 41.6%; typing at its own pace
+(e4) 66.6 / 60.5 / 64.5%; the pointer at unseen positions (e6) 81.5 / 79.1 / 74.1%. Is that the cell's settings, or the
+cell? A likely cause for the level code, read from the code: a node reaches the others only through its own gate
+signals, and lane_bench.CircuitNet gives each node two, so a lane carrying 8 levels reaches the inner points through
+two steep sigmoids. Picking out one level of eight needs a pair of thresholds per level.
+
+WHERE AND HOW
+- Modal (the owner's account), CPU containers of 2 cores and 4 GiB, PyTorch for CPU, Python 3.12, the public
+  repository at commit a45bb6f with receptor.py added. Nothing runs on this PC and nothing here is touched; the
+  results are copied to results/receptor/ afterwards.
+- receptor.py (this folder) imports lane_bench.py, recipe.py and step1.py and changes none of them.
+- Selftest first, on Modal. Nothing else runs unless it passes:
+  - arm 0 starts exactly as lane_bench.CircuitNet and trains exactly as it does (20 updates, on all six tasks);
+  - RB's other numbers are arm 0's, and with its bank shut it steps exactly as arm 0;
+  - the bank's thresholds are 0.0625 to 0.9375, and level k opens the k lowest receptors;
+  - RBm and G4 match arm 0's link count within 2% on every task;
+  - SG's thresholds are arm 0's and its gains 2 to 4.
+- Recipe: step 1's, unchanged. Fixed start (worked out once), 1,500 updates, batch 128, a check every 100 updates,
+  the averaged weights scored as well. 2 threads per run.
+- Scores read as step1_digest.py reads them: unseen 3-symbol words for e2.*, unseen 4-symbol words for e4, on target
+  at unseen cells for e6. Marks use the final weights (as step 1's did); the averaged weights are reported beside them.
+
+ARMS
+ 0    lane_bench.CircuitNet as it is: two gate signals a node, 256 inner points. Rerun on Modal: arms are compared
+      only with arm 0 run on the same computer, seed for seed.
+ RB   receptor bank: each input lane also drives 8 rising gate signals, thresholds evenly spread (k + 0.5) / 8, gain
+      12, learnable; inner and output points listen to them. 256 inner points, as the proposal says, so the bank's
+      links come on top: +3.1% on e2.level and e2.pulse, +7.6% on e2.binary, +13.5% on e2.labelled, +24.8% on e4 and
+      +133% on e6.
+ RBm  RB with fewer inner points, links matched to arm 0's within 2%. Added at writing, because RB on e4 and e6 is
+      much larger than arm 0: run on e4 (224 inner points) and e6 (127 inner points) only.
+ G4   four gate signals a node (two rising banks, two falling, thresholds drawn as arm 0's), links matched within 2%
+      (176 to 180 inner points).
+ SG   soft gains: every gate gain starts at 2 to 4 instead of 6 to 12, thresholds as arm 0's, 256 inner points.
+
+TASKS
+ e2.level, e2.pulse, e2.binary, e4 and e6; e2.labelled as the no-harm check. Seed 1: 26 runs.
+
+MARKS (on every seed run)
+ R1: RB lifts e2.level to at least 90%.
+ R2: some arm lifts e6 (unseen positions) to at least 90%.
+ R3: some arm lifts e4 to at least 90%.
+ N:  no arm loses more than 3 points against arm 0 on e2.labelled.
+ Reading RB on e4 and e6: if RB passes R2 or R3 and RBm does not, the gain is put down to RB's extra size, not to the
+ bank, and the report says so.
+
+PREDICTIONS
+ RB takes e2.level above 60% on all seeds        70%
+ R1 (90%)                                        35%
+ RB leaves e2.pulse under 20%                    80%   (a pulse needs an integrator before a bank)
+ R2                                              20%
+ R3                                              20%
+ N                                               85%
+ RBm on e6 does not beat arm 0 by 5 points       70%   (added at writing; half the inner points)
+
+SEEDS
+ Seeds 2 and 3 for any arm and task where seed 1 beats arm 0's seed 1 by at least 20 points (e2.level, e2.pulse,
+ e2.binary) or at least 5 points (e4, e6). Arm 0 runs the same tasks and seeds, and every arm given seeds 2 and 3 also
+ runs e2.labelled at those seeds, so N is checked on every seed.
+
+ONE DECLARED REVISION
+ If RB reaches 60 to 90% on e2.level at 1,500 updates and its score at 1,500 is above its score at 1,000, RB and arm 0
+ run 4,000 updates on e2.level, seeds 1 to 3, and R1 is judged there.
+
+CROSS-CHECK (no mark)
+ Arm 0 on Modal against the PC's step 1 values above. A difference of more than 10 points on any task is reported as
+ a machine difference.
+
+COST
+ Expected USD 2 to 5. This test stops at USD 10 of the 30, whatever is left unrun.
+
+WHAT FOLLOWS
+ - If R1 passes, every level-carrying input of v1 gets a bank: the board's lines, and the event counts of the eye.
+ - If nothing moves e4 or e6, write down that the gap there is not about these settings.

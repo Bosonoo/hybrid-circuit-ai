@@ -1,0 +1,15 @@
+SPRING HAND DIGEST (vision_hand.py on Modal; 3,000 updates, K = 50/s; 200 test streams of 30 s each)
+arm seed | clean: V2%  V1stop px  V3%   bell   leap  dj_median | 2% noise: V2%  dj_median | 2% offset: V2%  drift px | s/upd
+Smj 1    |  99.34  0.488   98.35  0.840  0.295    65329.0 |  99.60    188551.2 |  10.26  16.142 | 1.61
+Smj 2    |  99.47  0.533   95.24  0.824  0.322    62307.0 |  98.80    179245.5 |  21.09  16.359 | 1.61
+Smj 3    |  99.60  0.530   96.90  0.826  0.304    71706.4 |  99.47    206454.0 |  19.55  16.824 | 1.62
+H   1    |  99.73  0.436   98.56  0.371  0.379    59045.8 |  99.47    904469.9 |  53.80  13.941 | 2.04
+H   2    |  99.73  0.395   98.79  0.205  0.358   142208.7 |  99.73   2264654.7 |  52.66  16.040 | 2.05
+H   3    |  99.47  0.437   98.89  0.328  0.366    81041.2 |  98.81   2008652.2 |  30.31  14.644 | 2.03
+
+H2 seed 1: H dj 904469.9 vs S-mj dj 188551.2 (ratio 4.80; needs <= 0.50), H V2 at 2% noise 99.47% (needs >= 85)
+H2 seed 2: H dj 2264654.7 vs S-mj dj 179245.5 (ratio 12.63; needs <= 0.50), H V2 at 2% noise 99.73% (needs >= 85)
+H2 seed 3: H dj 2008652.2 vs S-mj dj 206454.0 (ratio 9.73; needs <= 0.50), H V2 at 2% noise 98.81% (needs >= 85)
+H1 (spring hand points as well: V2 >= 90, V1 after stop <= 1.0 px, V3 >= 90, all seeds): PASS
+H2 (smoother on noisy lines, every seed): FAIL [False, False, False]
+Reported: clean bell, mean of 3 seeds: H 0.301, S-mj 0.830 (H beats S-mj by >= 0.05: no)

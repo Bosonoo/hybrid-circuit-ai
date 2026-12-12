@@ -1,0 +1,17 @@
+CROWD PROBE 3: CAN THE NOTEBOOK FORGET AT TURN BOUNDARIES? (crowd_probe3.py; pass_marks_crowd_probe3.txt)
+T1: naming the subject in a follow-up / its control (%). 60 turns: naming by round of 12 (60 different questions; none and clear_notes from crowd probe 2).
+arm    seed | T1 none     T1 clear    T1 keep-last | 60 turns none                 | clear_notes                   | keep_last_turn
+H      1    | 76.5/ 0.0   0.0/ 0.0  76.5/ 0.0  |  76.0  42.2  53.1  44.3  50.5 |  84.4  83.3  84.4  86.5  84.4 |  78.1  62.0  63.0  63.5  62.5
+H      2    | 77.8/ 0.4   0.4/ 0.0  77.8/ 0.4  |  76.0  51.6  46.4  42.2  47.9 |  89.1  85.4  81.8  77.6  83.8 |  80.2  65.6  59.9  57.8  60.9
+H      3    | 81.6/ 0.0   0.4/ 0.0  81.6/ 0.0  |  78.7  66.7  70.8  63.5  70.8 |  89.6  85.9  87.5  93.8  88.5 |  80.7  71.3  74.5  79.2  79.2
+Hdt    1    | 78.6/ 0.0   0.0/ 0.4  78.6/ 0.0  |  75.5  55.2  56.2  53.1  54.2 |  87.0  87.0  88.5  87.0  81.8 |  80.7  68.2  70.8  65.1  67.7
+Hdt    2    | 80.8/ 0.0   0.0/ 0.0  80.8/ 0.0  |  75.0  45.3  43.2  43.8  39.1 |  89.6  83.8  85.4  88.0  87.5 |  79.7  58.9  61.5  58.3  61.5
+Hdt    3    | 79.9/ 0.0   0.0/ 0.4  79.9/ 0.0  |  76.0  45.3  49.5  49.0  51.6 |  88.0  84.9  83.8  87.0  84.9 |  79.2  55.2  58.3  60.9  67.2
+L2dtU  1    | 58.1/ 0.0   0.0/ 0.0  58.1/ 0.0  |  58.3  45.3  43.2  44.8  41.7 |  79.7  80.7  76.0  74.5  75.5 |  63.0  53.1  50.5  54.7  55.7
+L2dtU  2    | 56.0/ 0.0   0.4/ 0.0  56.0/ 0.0  |  59.4  38.5  43.8  34.4  39.6 |  79.2  78.1  76.6  76.6  79.7 |  66.2  54.2  56.8  51.6  51.6
+L2dtU  3    | 53.4/ 0.0   0.0/ 0.4  53.4/ 0.0  |  64.6  42.7  43.8  45.8  45.8 |  87.5  78.7  84.4  78.1  79.2 |  65.1  54.2  57.8  54.2  57.3
+
+R1: keep_last_turn passes T1 (>= 50% and >= 3x control).  R2: keep_last_turn, 60-turn rounds 2-5 within 10 points of round 1.  R3: clear_notes passes T1.
+H     : R1 ['yes', 'yes', 'yes']  R2 ['no', 'no', 'yes']  R3 ['no', 'no', 'no']
+Hdt   : R1 ['yes', 'yes', 'yes']  R2 ['no', 'no', 'no']  R3 ['no', 'no', 'no']
+L2dtU : R1 ['yes', 'yes', 'yes']  R2 ['yes', 'no', 'yes']  R3 ['no', 'no', 'no']

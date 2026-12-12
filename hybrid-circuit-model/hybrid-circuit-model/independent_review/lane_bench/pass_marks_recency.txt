@@ -1,0 +1,38 @@
+PASS MARKS AND PREDICTIONS: A2 Step 2, note-age recency fix (recency.py)
+Written 12 December 2026, 4:30 am, by Gemini (from proposal_before_v1.md §A2 & 12 Dec re-aiming before any code or run).
+
+WHY
+- Part 0 session-fault diagnostic (session_fault_check.json) proved that stream_shared_H_s1's S2 long-session drift
+  (18% naming in session vs 76% fresh) is a recency fault: wrong earlier subjects had FEWER notes on average (5.74 vs
+  6.44), and 70.6% named the immediately preceding subject (age ~100 chars vs 12 chars).
+- Y1 (results/y1_hdt/digest.txt) showed H-dt passes all 7 conversation marks across 3 seeds, missing only its 60-turn
+  round-5 ring clause on seeds 2-3 by 1.3-2.6 pts.
+- Adding a learned note-age penalty (-lambda * age / 256, where age counts characters written since the note and
+  lambda = softplus(linear(query)) initialized near 1.0) lets the copy path prefer the newest question while still
+  allowing follow-ups to look further back when needed.
+
+ARMS (all subclass existing stream.py / timing.py / remember.py unchanged; checkpoints saved in ~/Documents/data/answer/remember/)
+- stream_age: continues from stream_shared_H_s1.pt, +400 updates of stream_shared's exact recipe (shared lanes, reset=0.05).
+- Hdt_age:    continues from timing_turns12_Hdt_s1.pt, +350 updates of turns12 (lr=0.0005, chunk=8).
+- H_age:      continues from remember_turns12_H_s1.pt, +350 updates of turns12 (lr=0.0005, chunk=8, no-harm control).
+
+SELFTEST (must PASS before any training)
+1. With lambda forced to 0, StreamAgeNet, HdtAgeNet, and HAgeNet match baseline stream.py / timing.py / remember.py
+   logits to < 1e-6.
+2. With non-zero lambda (~1.0), tick/char ring-buffer logits match all-at-once seq/seq_loss logits (including across
+   carry window boundaries for StreamAgeNet!) to < 1e-5.
+3. All 3 arms run 2 training updates with finite loss and nonzero gradient into w_age.
+
+MARKS (seed 1 first; seeds 2-3 for any arm passing its mark)
+- RC1 (stream fix): stream_age S2 naming >= 50% of fresh, loops <= 10%, AND timing marks K1 >= 90%, K2 <= 5%, K3 >= 90%
+      all still pass.
+- RC2 (H-dt improvement & no harm): Hdt_age passes all 7 conversation marks (M1, M2, C1, T1, S1, S2), keeps 60 s pause
+      naming within 2 pts of H-dt (87.92%), AND improves 60-turn round-5 naming (plain 256 ring) over H-dt's 44.4%.
+- RC3 (H no harm): H_age M2 and T1 stay within 3 pts of H_s1's baseline (84.9-86.8% / 77-78%).
+
+PREDICTIONS (chance of passing)
+  RC1: 55%
+  RC2: 65%
+  RC3: 80%
+
+ONE DECLARED REVISION: none (single declared fix per network per proposal_before_v1.md §A2).

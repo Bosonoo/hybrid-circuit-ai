@@ -1,0 +1,10 @@
+curious_LP_s1 | curious.py run --chooser LP --seed 1
+curious_U_s1 | curious.py run --chooser U --seed 1
+curious_HF_s1 | curious.py run --chooser HF --seed 1
+curious_LP_s2 | curious.py run --chooser LP --seed 2
+curious_U_s2 | curious.py run --chooser U --seed 2
+curious_HF_s2 | curious.py run --chooser HF --seed 2
+curious_LP_s3 | curious.py run --chooser LP --seed 3
+curious_U_s3 | curious.py run --chooser U --seed 3
+curious_HF_s3 | curious.py run --chooser HF --seed 3
+END

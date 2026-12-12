@@ -1,0 +1,13 @@
+Y2, SECOND RECIPE: UNEVEN TYPING ON AN EIGHTH OF TURNS (y2_uneven8.py; pass_marks_y2_uneven8.txt). New-pairing naming, %.
+net    seed | even (0 s)  60 s  | uneven typing | new subjects 0 s | follow-up 0 s | Y2a  Y2b
+Hdt    1    |   89.4       87.9 |   74.3        |   61.8           |   82.0        | 
+HdtU   1    |   88.3       89.1 |   88.3        |   69.7           |   80.3        | 
+HdtU8  1    |   87.5       87.5 |   88.3        |   65.8           |   74.4        | ok   ok
+Hdt    2    |   91.7       91.3 |   63.4        |   70.6           |   77.3        | 
+HdtU   2    |   90.6       88.3 |   89.1        |   68.9           |   77.3        | 
+HdtU8  2    |   90.6       90.9 |   90.9        |   71.0           |   77.3        | ok   ok
+Hdt    3    |   90.9       91.7 |   46.0        |   69.7           |   83.8        | 
+HdtU   3    |   87.5       88.7 |   87.5        |   22.4           |   72.7        | 
+HdtU8  3    |   89.1       88.7 |   88.3        |   71.5           |   79.5        | ok   x
+
+Y2 (an eighth of turns): FAIL (prediction 55%)

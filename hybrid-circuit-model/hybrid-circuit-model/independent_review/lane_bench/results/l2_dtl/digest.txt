@@ -1,0 +1,12 @@
+L2-dtL: L2-dt GIVEN A THIRD PRACTICE STAGE OF 1-36-TURN RUNS (l2_dtl.py; pass_marks_l2dtl.txt)
+
+Y1's 60-turn session, naming the subject by round of 12 turns (%), and the marks.
+net     seed | round 1  2     3     4     5    | rounds 2-5 | M2/ctrl     T1/ctrl     S2 ratio loops | 0 s / 60 s naming | marks C1 C2 C3
+L2-dt   1    |  59.7  31.9  38.9  40.3  43.1 |  38.5      |  73.6/0.00   56.8/0.00   74.8%  1.56 | 73.6 / 74.3       | x  ok  ok
+L2-dtL  1    |  64.6  34.0  27.1  39.6  34.0 |  33.7      |  71.7/0.38   58.5/0.00   71.9%  1.56 | 71.7 / 74.3       | x  ok  ok
+L2-dt   2    |  62.5  36.1  38.2  34.7  36.8 |  36.5      |  73.6/0.00   59.0/0.00   89.3%  8.85 | 73.6 / 72.5       | x  ok  ok
+L2-dtL  2    |  65.3  36.1  41.0  38.2  36.8 |  38.0      |  74.7/0.00   61.1/0.00   90.0%  4.69 | 74.7 / 74.0       | x  ok  ok
+L2-dt   3    |  70.1  42.4  42.4  38.9  43.1 |  41.7      |  75.5/0.00   55.6/0.00   92.3%  7.29 | 75.5 / 74.7       | x  ok  ok
+L2-dtL  3    |  72.9  43.1  41.0  43.8  45.8 |  43.4      |  73.2/0.00   55.6/0.00   98.2%  3.65 | 73.2 / 75.1       | x  ok  ok
+
+L2-dtL: FAIL (prediction 30%)

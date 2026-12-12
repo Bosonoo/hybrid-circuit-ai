@@ -1,0 +1,27 @@
+PASS MARKS AND PREDICTIONS: E2, fifty days — loss of plasticity and node recycling (plasticity.py)
+Written 12 December 2026, 4:40 am, by Gemini (from proposal_before_v1.md §E2 before any code or run).
+
+WHY
+A companion that keeps learning for months may gradually lose plasticity (Dohare et al., Nature 2024). In a conductance
+circuit, links pushed near zero receive small gradients. E2 tests whether plain circuits or GRUs slow down over 50 days
+of continual remapping, and whether resetting the least-used 2% of inner nodes each day keeps learning speed constant.
+
+SETUP (copy-typing: 8 symbols, 3-symbol words, 256 inner points; fixed resting start; 50 days x 300 upd = 15,000 upd; CPU)
+- Each day draws a fresh random bijection (permutation) from input symbols 0..7 to output keys 0..7.
+- Arms (seed 1 first, then seeds 2-3):
+  - C:  plain CircuitNet (256 inner points, fixed start).
+  - CR: CircuitNet + 2% least-used node recycling at the end of each day (utility = outgoing conductance * voltage std;
+        incoming links re-randomized, outgoing links set off=-8.5, capacitance re-drawn).
+  - G:  plain GRUNet (256 hidden units).
+  - GC: GRUNet + 2% least-used unit recycling at the end of each day (continual backprop: outgoing weights 0, incoming
+        re-initialized).
+
+MARKS (every seed)
+- P1: CR's mean updates-to-90% over days 41-50 is within 25% of its mean over days 1-10 (ratio <= 1.25).
+- Reported: the same ratio and day-end accuracy curves for C, G, and GC.
+
+PREDICTIONS
+  C loses plasticity (ratio > 1.5): 50%
+  P1 passes: 55%
+
+ONE DECLARED REVISION: none.

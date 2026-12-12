@@ -1,0 +1,3 @@
+[curious HF s3] blk 10/60 picked=e2_labelled mean5= 46.1% scores=[90.62, 19.14, 93.36, 20.96, 6.64, 4.3] (88s)
+[curious HF s3] blk 20/60 picked=e6_drift    mean5= 14.0% scores=[1.56, 2.73, 57.03, 8.07, 0.78, 2.73] (182s)
+[curious HF s3] blk 30/60 picked=impossible  mean5= 30.3% scores=[41.8, 24.61, 20.31, 63.54, 1.17, 4.69] (283s)

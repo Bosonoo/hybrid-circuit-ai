@@ -1,0 +1,4 @@
+[curious LP s3] blk 10/60 picked=e2_labelled mean5= 33.4% scores=[1.95, 44.53, 94.53, 20.05, 5.86, 3.91] (83s)
+[curious LP s3] blk 20/60 picked=e3_dials4x4 mean5= 77.2% scores=[98.83, 24.61, 62.89, 100.0, 99.61, 3.91] (145s)
+[curious LP s3] blk 30/60 picked=e2_labelled mean5= 37.7% scores=[13.28, 24.22, 99.22, 51.17, 0.39, 2.34] (211s)
+[curious LP s3] blk 40/60 picked=e6_drift    mean5= 29.6% scores=[1.95, 5.86, 97.66, 42.32, 0.39, 2.73] (303s)

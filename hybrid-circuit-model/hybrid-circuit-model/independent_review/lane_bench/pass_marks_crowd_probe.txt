@@ -1,0 +1,37 @@
+PASS MARKS AND PREDICTIONS: CROWD PROBE (crowd_probe.py), WHY NAMING FALLS AFTER 12 TURNS, EVAL ONLY
+Written Saturday 12 December 2026, 2:02 pm, by Claude (an AI assistant made by Anthropic), before crowd_probe.py has
+run anywhere. The owner asked to keep going (11:17 am).
+
+WHY
+In Y1's 60-turn session every network names the subject far less from turn 13 on: H, H-dt, L2 and L2-dt fall from
+56-83% in the first 12 turns to 32-54% after. Practice with longer runs (L2-dtL, 1-36 turns) did not change that. The
+fall is a cliff at turn 13, not a slow slide. But Y1's session asks remember.py's 12 SESSION lines five times over, so
+turn 13 is both "past 12 turns" and "the first question asked again". Which one causes the fall matters for v1: a
+companion's day is long, and people do ask the same things again.
+
+WHAT RUNS (nothing trains; one Modal NVIDIA L4 for all nine runs)
+- Networks: turns12 H and turns12 H-dt (Y1's), and L2-dtU (l2_dtu.py's), seeds 1, 2 and 3.
+- Two 60-turn conversations per network, 16 takes each, 1 s between turns, remember.py's own stepping and scoring
+  (an answer counts when it names its question's subject), questions from M2's new-pairing test set:
+    unique    60 different questions in each take (a different random draw for each take);
+    repeat12  12 different questions asked five times over, in the same order, as Y1's session does.
+- Naming from rest for all the new-pairing questions (M2's measure), and Y1's SESSION x 5 rounds for comparison
+  (already measured).
+- The selftest first (crowd_probe.py check). Nothing is scored unless it passes.
+
+WHAT IS MEASURED, AND HOW IT WILL BE READ
+ P1: with 60 different questions, naming in rounds 2-5 stays within 10 points of round 1.
+ P2: with 12 questions asked again, naming in rounds 2-5 falls more than 15 points below round 1.
+ If P1 and P2 both hold for a network, its fall comes from asking the same questions again, not from the length of
+ the conversation. If neither holds, length (or the state built up over many turns) is the cause. If P2 fails while
+ Y1's SESSION still shows the cliff, something about SESSION's own lines is the cause.
+
+PREDICTIONS (for each network, on every seed)
+ P1 holds: L2-dtU 55%, H 55%, H-dt 55%.
+ P2 holds: L2-dtU 70%, H 70%, H-dt 70%.
+
+ONE DECLARED REVISION
+ None (an eval of finished networks).
+
+COST
+ About 15 minutes of one L4: under USD 0.5.

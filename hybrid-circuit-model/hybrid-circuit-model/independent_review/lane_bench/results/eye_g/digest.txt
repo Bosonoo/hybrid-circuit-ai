@@ -1,0 +1,13 @@
+Y8g: THE MOVING EYE WITH AN EYE-FIRST GAZE TEACHER (vision_eye_g.py; pass_marks_eye_y8g.txt).
+arm        seed | hits in 2 s  stop error (median px)  keeps still (V3)  median time to hit | eye first, lead | marks a b c
+PF         1    |  96.46%     0.491                   89.54%          640.0 ms
+PG (Y8)    1    |   0.00%     None                   67.99%          None ms
+PG eye-1st 1    |   0.00%     None                   82.02%          None ms |   0.0%, None ms | x x x
+PF         2    |  94.91%     0.452                   89.15%          640.0 ms
+PG (Y8)    2    |   0.00%     None                   53.86%          None ms
+PG eye-1st 2    |  57.37%     1.304                   54.20%          920.0 ms |  22.3%, -120.0 ms | x x x
+PF         3    |  93.32%     0.56                   88.76%          640.0 ms
+PG (Y8)    3    |  16.79%     2.929                   59.43%          770.0 ms
+PG eye-1st 3    |   0.00%     None                   95.86%          None ms |   0.0%, None ms | x x ok
+
+Y8g: FAIL (prediction 45%)

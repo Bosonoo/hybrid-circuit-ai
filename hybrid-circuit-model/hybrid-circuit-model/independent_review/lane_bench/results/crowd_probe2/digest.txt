@@ -1,0 +1,17 @@
+CROWD PROBE 2: THE NOTEBOOK OR THE CARRIED STATE? (crowd_probe2.py; pass_marks_crowd_probe2.txt). Eval only.
+Naming the subject, % of answers, by round of 12 turns; 60 different questions, 16 takes, 1 s between turns.
+arm    seed | from rest | nothing changed               | notes forgotten each turn     | state reset each turn
+H      1    |    86.8   |  76.0  42.2  53.1  44.3  50.5 |  84.4  83.3  84.4  86.5  84.4 |   8.3   0.0   0.0   0.5   0.5
+H      2    |    86.0   |  76.0  51.6  46.4  42.2  47.9 |  89.1  85.4  81.8  77.6  83.8 |  60.9  43.2  50.0  43.8  49.5
+H      3    |    88.3   |  78.7  66.7  70.8  63.5  70.8 |  89.6  85.9  87.5  93.8  88.5 |  67.2  62.0  58.9  67.7  66.7
+Hdt    1    |    89.4   |  75.5  55.2  56.2  53.1  54.2 |  87.0  87.0  88.5  87.0  81.8 |  60.4  47.9  47.9  52.1  54.2
+Hdt    2    |    91.7   |  75.0  45.3  43.2  43.8  39.1 |  89.6  83.8  85.4  88.0  87.5 |  45.3  45.3  47.4  42.7  48.4
+Hdt    3    |    90.9   |  76.0  45.3  49.5  49.0  51.6 |  88.0  84.9  83.8  87.0  84.9 |  52.1  42.2  47.9  47.4  57.3
+L2dtU  1    |    73.6   |  58.3  45.3  43.2  44.8  41.7 |  79.7  80.7  76.0  74.5  75.5 |  41.1  40.6  40.1  39.1  41.7
+L2dtU  2    |    73.2   |  59.4  38.5  43.8  34.4  39.6 |  79.2  78.1  76.6  76.6  79.7 |  43.8  39.6  32.8  31.2  42.7
+L2dtU  3    |    80.0   |  64.6  42.7  43.8  45.8  45.8 |  87.5  78.7  84.4  78.1  79.2 |  48.4  41.1  45.3  39.1  38.0
+
+Q1: notes forgotten, rounds 2-5 within 10 points of round 1.  Q2: state reset, the same.  Gain: rounds 2-5 against nothing changed.
+H     : Q1 ['yes', 'yes', 'yes']  Q2 ['yes', 'no', 'yes']  gain notes [37.1, 35.2, 21.0]  gain state [-47.3, -0.4, -4.2]
+Hdt   : Q1 ['yes', 'yes', 'yes']  Q2 ['yes', 'yes', 'yes']  gain notes [31.4, 43.4, 36.3]  gain state [-4.2, 3.1, -0.1]
+L2dtU : Q1 ['yes', 'yes', 'yes']  Q2 ['yes', 'yes', 'yes']  gain notes [32.9, 38.7, 35.5]  gain state [-3.4, -2.5, -3.6]

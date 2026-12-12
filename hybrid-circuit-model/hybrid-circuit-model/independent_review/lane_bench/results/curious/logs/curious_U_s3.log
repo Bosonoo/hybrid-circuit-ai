@@ -1,0 +1,3 @@
+[curious U s3] blk 10/60 picked=e7_named    mean5= 21.7% scores=[8.2, 66.02, 12.5, 20.31, 1.56, 2.73] (94s)
+[curious U s3] blk 20/60 picked=impossible  mean5= 47.9% scores=[45.31, 22.27, 98.44, 38.8, 34.77, 3.91] (166s)
+[curious U s3] blk 30/60 picked=e3_dials4x4 mean5= 38.1% scores=[7.42, 9.77, 73.44, 100.0, 0.0, 3.52] (242s)

@@ -1,0 +1,44 @@
+PASS MARKS AND PREDICTION: Y8g, THE MOVING EYE WITH AN EYE-FIRST GAZE TEACHER (vision_eye_g.py)
+Written Saturday 12 December 2026, 11:53 am, by Claude (an AI assistant made by Anthropic), before vision_eye_g.py has
+run anywhere. The owner asked (1:58 am) "or even let the model move the eye?"; Y8's arm PG was that, and it failed.
+
+WHY
+In Y8 (pass_marks_eye_y8.txt, results/eye/), the eye riding on the pointer (PF) found 93-96% of targets and stopped
+on them within about half a pixel. The eye the network moves itself (PG) did not learn: 0, 0 and 17% hits. PG's gaze
+teacher looked at the target only once the hand's teacher had reacted (10-15 ticks after the target appeared). By
+then the periphery's pulse for the target was long gone, so the network had to remember where it had flashed. A
+person's eyes go to a new thing first, and the hand follows.
+
+WHAT CHANGES (one thing)
+The gaze teacher looks at a target from the tick it appears (otherwise at the pointer, as before). The hand's teacher
+still reacts 10-15 ticks later, so in practice the eye leads the hand by up to 300 ms. Everything else is
+vision_eye.py's arm PG, unchanged: the 128 x 128 screen, the periphery (32 x 32 blocks as event pulses), the sharp
+32 x 32 eye and its two position lanes, the GRU of 384, vision.py's DAgger recipe (3,000 updates of 32 streams x 512
+ticks; loss move + 4 x velocity + 4 x gaze), the bench (200 streams of 30 s from blank) and the stop error.
+
+WHAT RUNS (Modal: one NVIDIA L4 and 8 processor cores, the three seeds side by side)
+- The selftest first (vision_eye_g.py check): a new target draws the eye at once (the old teacher kept it on the
+  pointer); the teachers in the loop hit every target, stop on it and never move without one; with the teachers the
+  eye reaches the target no later than the hand starts on at least 90% of targets; six updates train with a finite
+  loss. Nothing trains unless it passes.
+- PG with the eye-first teacher, seeds 1, 2 and 3; then the bench, and the gaze lead on 100 more streams.
+
+MARKS (every seed)
+ Y8g-a (finds them): hits at least 90% of targets within 2 s (Y8a's mark).
+ Y8g-b (stops on them): median stop error at most 1.0 pixel (Y8b's mark).
+ Y8g-c (keeps still): says "move" with no target in sight no more often than PF of the same seed, give or take 2
+       points (V3 at least PF's minus 2; PF's was 88.8-89.5%, which missed Y8c's 90% narrowly).
+ Y8g passes when it passes all three on every seed.
+ Reported, not marked: how often the eye reaches the target before the hand starts, and by how many ms (closed loop,
+ 100 streams); median time to hit and directness against PF; the move and gaze losses.
+
+PREDICTIONS
+ Y8g-a and Y8g-b on every seed: 60%.
+ Y8g (all three on every seed): 45%.
+
+ONE DECLARED REVISION
+ As Y8's: if PG hits 70-90% of targets on some seed and its move loss is still falling at update 3,000, it runs 6,000
+ updates instead. Nothing else changes.
+
+COST
+ About 1.5-2 hours of one L4 with 8 cores: about USD 2 of the owner's Modal credit.

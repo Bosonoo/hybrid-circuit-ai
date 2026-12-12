@@ -1,0 +1,45 @@
+PASS MARKS AND PREDICTIONS: L2-dtU (l2_dtu.py), L2-dt PRACTISED WITH UNEVEN TYPING ON AN EIGHTH OF TURNS
+Written Saturday 12 December 2026, 12:44 pm, by Claude (an AI assistant made by Anthropic), before l2_dtu.py has run
+anywhere. The owner asked to keep going (11:17 am). L2-dt seeds 1 and 2 have finished; seed 3 has finished training
+and is in its timing card (its conversation marks are in: it passes them).
+
+WHY
+L2-dt (pass_marks_l2dt.txt) keeps every conversation mark on seeds 1-3 and holds after a minute's pause (seed 1:
+73.6% naming with no pause, 74.3% after 60 s; seed 2: 73.6% and 72.5%). But uneven typing breaks it: with 20-200 ms
+between the characters of a question (timing.py's slow-typing test) it names the subject in 3.0% (seed 1) and 8.7%
+(seed 2) of answers, with loops at 13-29%. It never practised gaps inside a question: with no step in a silence, every
+such gap reaches it as an elapsed-time input it has never seen inside a line. Real typing is uneven, so a companion
+needs this. For H-dt the same gap was fixed by practice: an eighth of turns typed unevenly (y2_uneven8.py, HdtU8)
+brought uneven typing to 88-91%, at a cost of 1-3 points elsewhere.
+
+WHAT CHANGES (one thing)
+The practice runs: y2_uneven.UnevenTurns with an eighth of turns typed unevenly (every character of the question line
+followed by 0-9 silent characters), exactly as HdtU8 practised. The network, the recipe (layered.py's L2 recipe through
+l2_dt.py) and the tests (layered.eval_stage after each stage, then timing.py's card and Y1's 60-turn session) are
+l2_dt.py's, unchanged.
+
+WHAT RUNS (Modal, one NVIDIA L4 each)
+- l2_dt.py's selftest (the network), then l2_dtu.py's (the data: UnevenTurns is what train_and_eval builds, about an
+  eighth of turns uneven, short gaps inside lines after compress(), none in plain runs). Nothing trains unless both
+  pass.
+- L2-dtU seeds 1, 2 and 3, each judged on its own, against L2-dt of the same seed.
+
+MARKS (every seed, after the 12-turn stage)
+ U1 Conversation: every mark L2 passed (as D1): M1 >= 75%; M2 >= 50% and >= 3x control; C1 >= 90%; T1 >= 50% and
+    >= 3x control; S1 >= 90% real words and >= 90% finished; S2 naming in session >= half of from rest; loops <= 10%.
+ U2 A minute's pause (as D2): naming after 60 s within 5 points of no pause, for new pairings and for follow-ups.
+ U3 Uneven typing (as Y2a): naming with 20-200 ms between the question's characters within 5 points of naming with
+    even typing (timing.py's slow-typing test against its 0 s pause).
+ L2-dtU passes when it passes all three on every seed.
+ Reported, not marked: the cost of the practice against L2-dt of the same seed (M2, T1, S2, loops, the 60-turn
+ session, held-out bits); new subjects.
+
+PREDICTIONS
+ U1 on every seed: 55%. U2 on every seed: 85%. U3 on every seed: 70%.
+ L2-dtU passes (all three on every seed): 35%.
+
+ONE DECLARED REVISION
+ None.
+
+COST
+ About 1 hour of one L4 per seed: about USD 3.5 in all.

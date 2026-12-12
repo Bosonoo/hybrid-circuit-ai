@@ -1,0 +1,7 @@
+[curious LP s1] blk 10/60 picked=impossible  mean5= 34.0% scores=[41.8, 20.7, 5.86, 99.87, 1.95, 3.91] (81s)
+[curious LP s1] blk 20/60 picked=impossible  mean5= 31.6% scores=[19.53, 25.0, 85.16, 16.02, 12.5, 3.91] (165s)
+[curious LP s1] blk 30/60 picked=e6_drift    mean5= 21.7% scores=[8.2, 9.77, 85.55, 5.21, 0.0, 5.47] (290s)
+[curious LP s1] blk 40/60 picked=e6_drift    mean5= 23.8% scores=[1.17, 6.25, 100.0, 10.68, 0.78, 3.12] (401s)
+[curious LP s1] blk 50/60 picked=e6_reach    mean5= 38.6% scores=[100.0, 27.34, 57.42, 7.03, 1.17, 4.3] (524s)
+[curious LP s1] blk 60/60 picked=e6_reach    mean5= 48.6% scores=[99.61, 25.78, 100.0, 11.85, 5.86, 4.3] (634s)
+DONE curious LP s1: mean5=48.06% imp_after1k=4.0% drift_ret=4 (635.0s)

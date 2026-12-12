@@ -1,0 +1,40 @@
+PASS MARKS AND PREDICTIONS: CROWD PROBE 2 (crowd_probe2.py), THE NOTEBOOK OR THE CARRIED STATE?, EVAL ONLY
+Written Saturday 12 December 2026, 2:39 pm, by Claude (an AI assistant made by Anthropic), before crowd_probe2.py has
+run anywhere. The owner asked to keep going (11:17 am).
+
+WHY
+The crowd probe (results/crowd_probe/, 2:35 pm) found that naming falls over the first 12-16 turns of a long
+conversation even when every question is different, and then levels off near 40-50%. It is the same for H, H-dt and
+L2-dtU, so asking the same questions again is not the cause. A network carries two things from turn to turn:
+- its notebook: the last 256 notes, one per heard character, read by the recall and copy paths;
+- its state: H's hidden numbers, or the circuit's voltages.
+The guess in the crowd probe's README: the slide starts about when 256 heard characters fill the notebook, so old
+notes crowd the reading. This probe tests that guess against the state.
+
+WHAT RUNS (nothing trains; one Modal NVIDIA L4)
+- Networks: turns12 H, turns12 H-dt and L2-dtU, seeds 1-3 (as the crowd probe).
+- crowd_probe.py's "60 different questions" conversation again: the same questions, takes and random draws. It runs
+  three ways. Each change is made before every new turn (after the answer, before the pause and the next question):
+    none         nothing is changed (the crowd probe's conversation run again);
+    clear_notes  every note is forgotten (the notebook is emptied; the state is kept);
+    reset_state  the state goes back to rest (the notebook is kept).
+- The selftest first (crowd_probe2.py check): forgetting empties the notebook and keeps the state; resetting returns
+  the state to rest and keeps the notebook; each way runs a short conversation. Nothing is scored unless it passes.
+
+WHAT IS MEASURED, AND HOW IT WILL BE READ
+ Q1: with notes forgotten, naming in rounds 2-5 within 10 points of round 1.
+ Q2: with the state reset, naming in rounds 2-5 within 10 points of round 1.
+ Reported: the gain in rounds 2-5 against "none" for each change; round 1 against naming from rest; loops.
+ If forgetting the notes removes the fall and resetting the state does not, old notes cause it. In the reverse case,
+ the carried state causes it. If both remove it, either is enough. If neither does, something else causes it, such
+ as answering inside a conversation at all.
+
+PREDICTIONS (for each network, on every seed)
+ Q1 holds: 50%.
+ Q2 holds: 40%.
+
+ONE DECLARED REVISION
+ None (an eval of finished networks).
+
+COST
+ About 45 minutes of one L4: under USD 1.

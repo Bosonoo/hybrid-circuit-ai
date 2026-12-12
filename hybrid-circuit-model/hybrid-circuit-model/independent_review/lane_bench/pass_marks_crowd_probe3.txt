@@ -1,0 +1,41 @@
+PASS MARKS AND PREDICTIONS: CROWD PROBE 3 (crowd_probe3.py), CAN THE NOTEBOOK FORGET AT TURN BOUNDARIES?, EVAL ONLY
+Written Saturday 12 December 2026, 3:06 pm, by Claude (an AI assistant made by Anthropic), before crowd_probe3.py has
+run anywhere. The owner asked to keep going (11:17 am). Crowd probe 2's H and H-dt results are in, and two of its
+three L2-dtU seeds; its digest is not made yet.
+
+WHY
+Crowd probe 2 found that old notes cause the fall in long conversations. With the notebook emptied before every turn,
+naming in a 60-turn conversation of different questions stays near the from-rest level from first turn to last:
+H 78-94%, H-dt 82-90%, L2-dtU 74-81% (so far). Resetting the state instead does not help. A companion cannot simply
+empty its notebook, though, if a follow-up needs the turn before ("Where does it live?" about the cat just
+mentioned). Does emptying it break follow-ups? Does keeping only the previous turn's notes keep both?
+
+WHAT RUNS (nothing trains; one Modal NVIDIA L4)
+- Networks: turns12 H, turns12 H-dt and L2-dtU, seeds 1-3.
+- Three ways, applied before each new turn:
+    none            nothing is changed;
+    clear_notes     every note is forgotten;
+    keep_last_turn  notes older than the previous turn are forgotten (the previous turn's question and answer stay).
+- T1 for each way: remember.py's follow-up test on the new pairings. The turn before asks the same subject's other
+  question, or for the control another subject's; then, after 1 s, the follow-up with "it" or "they".
+- For keep_last_turn, crowd_probe.py's 60-turn conversation of 60 different questions (the same plan and random
+  draws as crowd probes 1 and 2).
+- The selftest first (crowd_probe3.py check): after four turns, keep_last_turn holds exactly the notes written since
+  the turn before began; the slot arithmetic of the 256-note ring is checked by hand; T1 runs. Nothing is scored
+  unless it passes.
+
+WHAT IS MEASURED, AND HOW IT WILL BE READ
+ R1: with keep_last_turn, T1 passes (follow-up naming >= 50% and >= 3x its control).
+ R2: with keep_last_turn, 60-turn naming in rounds 2-5 within 10 points of round 1.
+ R3: with clear_notes, T1 passes.
+ If R1 and R2 hold for a network, keeping only the previous turn's notes is a fix for v1 at no cost to follow-ups.
+ If R3 holds, the turn before is carried by the state alone, and emptying the notebook costs nothing on these tests.
+
+PREDICTIONS (for each network, on every seed)
+ R1: 70%.  R2: 55%.  R3: 35%.
+
+ONE DECLARED REVISION
+ None (an eval of finished networks).
+
+COST
+ About 25 minutes of one L4: under USD 0.5.

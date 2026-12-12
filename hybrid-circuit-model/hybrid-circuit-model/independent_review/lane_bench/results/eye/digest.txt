@@ -1,0 +1,18 @@
+Y8, THE MOVING EYE (vision_eye.py; pass_marks_eye_y8.txt). 128 x 128 screen, 200 test streams of 30 s, on one Modal L4.
+arm seed | V2 hits in 2 s | median stop error px | V3 quiet | V2 median ms | directness | power-on hits | move loss at 2,500 -> 3,000 | s/upd
+P   1    |  92.50         | 1.019                |  72.18   | 620.0        | 0.995      | 0.0           | 0.2039 -> 0.19            | 4.13
+P   2    |  93.10         | 0.945                |  70.56   | 640.0        | 0.996      | 0.0           | 0.199 -> 0.1783            | 4.1
+P   3    |  93.42         | 0.942                |  77.92   | 640.0        | 0.996      | 0.0           | 0.2061 -> 0.1816            | 4.06
+PF  1    |  96.46         | 0.491                |  89.54   | 640.0        | 0.977      | 0.0           | 0.1595 -> 0.1378            | 4.67
+PF  2    |  94.91         | 0.452                |  89.15   | 640.0        | 0.975      | 1.64           | 0.1663 -> 0.1491            | 4.64
+PF  3    |  93.32         | 0.560                |  88.76   | 640.0        | 0.965      | 0.0           | 0.1888 -> 0.1625            | 5.04
+PG  1    |   0.00         |   n/a                |  67.99   | None        | None      | 0.0           | 0.5577 -> 0.5456            | 5.12
+PG  2    |   0.00         |   n/a                |  53.86   | None        | None      | 0.0           | 0.551 -> 0.5591            | 4.81
+PG  3    |  16.79         | 2.929                |  59.43   | 770.0        | 0.896      | 0.0           | 0.427 -> 0.4659            | 4.84
+
+Y8a (PF finds them: >= 90% in 2 s): PASS [True, True, True] (prediction 75%)
+Y8b (PF stops on them: median <= 1.0 px): PASS [True, True, True] (prediction 60%)
+Y8c (PF keeps still: V3 >= 90%): FAIL [False, False, False] (prediction 85%)
+Y8d (the eye matters): PASS [True, True, True] (prediction 70%)
+Y8e (its own gaze: PG passes a-c): FAIL [False, False, False] (prediction 40%)
+Declared revision (PF hits 70-90% on some seed with move loss still falling): not due (PF hits [96.46, 94.91, 93.32])

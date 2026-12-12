@@ -1,0 +1,33 @@
+PASS MARKS AND PREDICTIONS: E3, choosing what to practise / boredom drive (curious.py)
+Written 12 December 2026, 4:20 am, by Gemini (copied from proposal_before_v1.md §E3 before any code or run).
+
+WHY
+The companion needs initiative while alone: deciding what to practise without being told. Learning progress (Oudeyer;
+CURIOUS 2019) practises where scores are changing fastest, leaves alone mastered and unlearnable tasks, and returns to
+drifting skills that are being forgotten.
+
+SETUP (toy GRU H=256, shared network with 6 goal lanes; 6,000 updates in blocks of 100 = 60 blocks; CPU)
+Six goals:
+  0. Reach a dot (e6, practised positions)
+  1. Reach a named dot (e7, practised positions)
+  2. Copy-typing 3 symbols (e2.labelled)
+  3. Two dials, 16 keys (e3.dials4x4)
+  4. Drifting pointer (copy of goal 0 whose target coordinate map shifts every 500 updates, causing forgetting)
+  5. Impossible goal (random target never shown on input pixels; unlearnable floor)
+
+CHOOSERS (3 seeds each = 9 CPU runs)
+- LP (learning progress): picks the goal with largest |score(now) - score(5 blocks ago)|, with 20% uniform exploration.
+- U  (uniform random): picks a goal uniformly at random each block.
+- HF (hardest first): picks the goal with the lowest current score (reported for contrast — expected to trap itself on
+     the impossible goal!).
+
+MARKS (every seed)
+- LP1: LP's final mean over the 5 learnable goals (0..4) is at least 5 points above U's.
+- LP2: after the first 1,000 updates (blocks 10..59), LP spends at most 10% of blocks on the impossible goal (goal 5).
+- Reported: HF's time on impossible goal; whether LP returns to drifting goal 4 after shifts; readable chooser log.
+
+PREDICTIONS (chance of passing)
+  LP1: 40%
+  LP2: 75%
+
+ONE DECLARED REVISION: none (if LP passes, repeat on toy CircuitNet).

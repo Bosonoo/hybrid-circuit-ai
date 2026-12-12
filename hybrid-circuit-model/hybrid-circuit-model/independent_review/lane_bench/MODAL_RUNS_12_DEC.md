@@ -25,7 +25,7 @@ waves**; their results will be copied into the result folders named here, each m
 | New: crowd probe 2, the notebook against the carried state (`crowd_probe2.py`, `pass_marks_crowd_probe2.txt`) | **Done 3:15 pm.** Old notes cause the fall: with the notebook emptied each turn, naming holds near the from-rest level for 60 turns (all networks, all seeds); resetting the state does not help. Results: `results/crowd_probe2/` | Nothing |
 | New: crowd probe 3, forgetting at turn boundaries (`crowd_probe3.py`, `pass_marks_crowd_probe3.txt`) | **Done 3:30 pm.** Emptying the notebook kills follow-ups (0%); keeping only the previous turn's notes keeps them and halves the fall in long conversations. Results: `results/crowd_probe3/` | Nothing |
 | New: crowd probe 4, a shorter notebook with no turn boundaries (`crowd_probe4.py`, `pass_marks_crowd_probe4.txt`) | **Done 4:08 pm.** With the last 128 characters only (about a turn), H and H-dt keep follow-ups (61.5-68.0%) and do better than keep_last_turn in long conversations on every seed: a continuous stream needs no turn tags. L2-dtU's follow-ups fall to 44-47% (under 50%). With 64, no crowding but no follow-ups. Results: `results/crowd_probe4/` | Nothing |
-| New: L2-dtW, L2-dtU practised with a 128-note notebook, against the same practice with 256 (`l2_dtw.py`, `pass_marks_l2dtw.txt`) | Seeds 1-3, both arms, since 4:11 pm (six L4s, about 45 min) | Nothing |
+| New: L2-dtW, L2-dtU practised with a 128-note notebook, against the same practice with 256 (`l2_dtw.py`, `pass_marks_l2dtw.txt`) | **Done 4:52 pm. FAIL:** with 128 notes the circuit's follow-ups stay at 44-53% after practice (control 44-48%); crowding is fixed with or without practice. For the circuit, a fixed window cannot give both. Results: `results/l2_dtw/` | Nothing |
 | New: Y6t for the circuits, a day of talk for L2 and L2-dt (`y6t_circuit.py`, `pass_marks_y6t_circuit.txt`) | **Done 3:35 pm. Both FAIL Y6t**, for different reasons: L2-dt keeps the thread across 30-minute gaps (follow-ups and fresh questions score as after 1 s, every seed) but loops too often in sessions on two seeds; plain L2 loses the thread (follow-ups 10-20% after 30 min). Results: `results/y6t_talk/digest_circuit.txt`, `README_circuit.txt` | L2 seed 1, if wanted (its network is only on this PC) |
 | New: Y8g, the moving eye with an eye-first gaze teacher (`vision_eye_g.py`, `pass_marks_eye_y8g.txt`) | **Done 3:37 pm. FAIL:** 0%, 57% and 0% of targets hit (Y8's PG: 0, 0, 17%). The gaze breaks down once DAgger hands the network control. Results: `results/eye_g/` | Nothing |
 
@@ -53,5 +53,6 @@ How the Modal runs are done:
   - the spring hand's reported-only "S-mj against S" uses arm S, re-tested here.
 - **Networks** stay on the Modal volume `circuit-results` (owner's workspace, environment `Testing`), never in the
   repository.
-- **Spending cap:** the owner raised the limit to USD 100 (2:18 am). Billing: USD 67.78 by 3 pm (full hours), about
-  USD 71 at 3:40 pm. Crowd probe 4 (about USD 1) and L2-dtW (about USD 5, running) bring it to about USD 77.
+- **Spending cap:** the owner raised the limit to USD 100 (2:18 am). Billing: USD 70.57 by 4 pm (full hours); with
+  the last hour's runs (crowd probe 4, L2-dtW) about USD 75. Nothing is running on Modal now (4:55 pm); the owner
+  paused for the night.

@@ -1,0 +1,19 @@
+L2-dtW: L2-dtU PRACTISED WITH A 128-NOTE NOTEBOOK, AGAINST THE SAME PRACTICE WITH 256 (l2_dtw.py; pass_marks_l2dtw.txt)
+
+T1: naming the subject in a follow-up / its control (%). 60 turns: naming in round 1 / mean of rounds 2-5 (%), loops (%). Marks: remember.py's conversation marks with the network's own notebook. Held out: bits/char before / after the practice, with its own notebook.
+net          seed | T1 128 notes  T1 256 notes | 60 turns, 128 notes  | 60 turns, 256 notes  | M2/ctrl     T1 own/ctrl S2 ratio loops marks | held out
+L2-dtU (cp4) 1    |  44.0/ 0.0     58.1/ 0.0   |  61.5/ 58.7 ( 5.3) | (crowd probes 1-2)  | no further practice
+L2-dtU (cp4) 2    |  46.1/ 0.0     56.0/ 0.0   |  66.7/ 58.1 ( 5.8) | (crowd probes 1-2)  | no further practice
+L2-dtU (cp4) 3    |  47.4/ 0.0     53.4/ 0.0   |  75.0/ 59.1 ( 4.0) | (crowd probes 1-2)  | no further practice
+L2-dtW128   1    |  52.6/ 0.0     59.8/ 0.0   |  64.1/ 58.6 ( 5.3) | (not run)            |  74.0/0.00   52.6/0.00   90.2%  2.08 ok   | 1.149 / 1.135
+L2-dtW128   2    |  49.6/ 0.0     59.4/ 0.0   |  64.6/ 59.6 ( 8.8) | (not run)            |  73.2/0.00   49.6/0.00   93.4%  4.69 x    | 1.174 / 1.160
+L2-dtW128   3    |  44.0/ 0.0     57.7/ 0.0   |  71.9/ 61.7 ( 5.1) | (not run)            |  80.8/0.00   44.0/0.00   99.2%  1.56 x    | 1.204 / 1.188
+L2-dtW256   1    |  48.3/ 0.0     62.0/ 0.0   |  69.3/ 58.5 ( 3.4) |  57.3/ 41.5 ( 5.2) |  74.3/0.00   62.0/0.00   80.5%  2.08 ok   | 1.149 / 1.134
+L2-dtW256   2    |  47.4/ 0.0     58.1/ 0.0   |  67.7/ 59.1 ( 4.7) |  60.9/ 43.2 (13.2) |  74.0/0.00   58.1/0.00   95.1%  5.73 ok   | 1.174 / 1.159
+L2-dtW256   3    |  44.4/ 0.0     57.7/ 0.0   |  71.3/ 59.8 ( 3.9) |  65.6/ 42.3 ( 6.6) |  83.0/0.00   57.7/0.00   90.6%  1.04 ok   | 1.204 / 1.187
+
+P1: with 128 notes, T1 passes (>= 50% and >= 3x control).  P2: with 128 notes, 60-turn rounds 2-5 at least keep-last-turn's (crowd probe 3) minus 3 points.  P3: the conversation marks pass with 128 notes, and held-out bits within 0.03 of the control's.  P4: T1 with 128 notes at least 5 points above the control's.
+seed 1: P1 yes  P2 yes  P3 yes  P4 no
+seed 2: P1 no  P2 yes  P3 no  P4 no
+seed 3: P1 no  P2 yes  P3 no  P4 no
+L2-dtW: FAIL (practice makes a 128-note notebook work: P1-P4 on all three seeds; prediction 30%)

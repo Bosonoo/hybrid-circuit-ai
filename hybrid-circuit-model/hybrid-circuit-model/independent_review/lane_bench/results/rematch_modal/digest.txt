@@ -1,0 +1,14 @@
+REMATCH: CIRCUIT E WITH TWO GATES AND A SPEED SWITCH (rematch.py; pass_marks_rematch.txt). Seed 1, on Modal L4s.
+arm  stage    | M1     M2/ctrl      C1     T1/ctrl      S2 in/fresh (ratio)   loops  S1 words/fin  | held-out | train@1750 | s/upd
+E2   turns    |  98.9   74.3/ 0.0   95.1   63.7/ 0.0   37.5/ 62.5 ( 60.0%)  11.98   94.1/ 97.9  | 1.2161 |     1.12 | 1.33
+E2   turns12  |  99.2   72.1/ 0.0   95.7   68.0/ 0.0   43.8/ 61.8 ( 70.8%)   8.85   95.5/ 97.9  | 1.2005 |          | 3.466
+ES   turns    |  99.2   79.2/ 0.0   96.2   61.1/ 0.4   42.4/ 79.2 ( 53.5%)  23.96   96.9/ 82.3  | 1.1868 |    1.099 | 1.527
+ES   turns12  |  99.2   79.2/ 0.0   95.1   60.7/ 0.0   34.0/ 81.9 ( 41.5%)  31.25   98.1/ 76.0  | 1.1756 |          | 4.001
+E2S  turns    |  98.5   77.4/ 0.0   95.9   56.0/ 0.0   34.7/ 67.4 ( 51.5%)   8.85   95.2/ 99.0  | 1.1989 |    1.102 | 1.555
+E2S  turns12  |  98.9   74.7/ 0.0   95.8   57.3/ 0.0   47.2/ 70.1 ( 67.3%)   2.60   94.8/100.0  | 1.1817 |          | 4.069
+E   turns12  |  98.9   70.6/ 0.4   94.5   58.6/ 0.0   36.1/ 80.6 ( 45.0%)   6.80   92.2/100.0  | (from pass_marks_turns.txt; train@1750 = 1.148)
+
+E2: V ok (train 1.12 vs E 1.148, limit 1.263); G1 FAIL (marks E passes: all; M2 72.1 needs >= 75.6; T1 68.0 needs >= 63.6); G2 FAIL; every conversation mark (M1 M2 C1 T1 S1 S2): yes
+ES: V ok (train 1.099 vs E 1.148, limit 1.263); G1 FAIL (marks E passes: ['S1', 'S2l']; M2 79.2 needs >= 75.6; T1 60.7 needs >= 63.6); G2 FAIL; every conversation mark (M1 M2 C1 T1 S1 S2): no: ['S1', 'S2n', 'S2l']
+E2S: V ok (train 1.102 vs E 1.148, limit 1.263); G1 FAIL (marks E passes: all; M2 74.7 needs >= 75.6; T1 57.3 needs >= 63.6); G2 FAIL; every conversation mark (M1 M2 C1 T1 S1 S2): yes
+At least one arm passes G1 (prediction 55%): no. Seeds 2 and 3 run only for the best arm passing G1, so none run.

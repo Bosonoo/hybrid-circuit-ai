@@ -1,0 +1,36 @@
+Y6, A DAY IN THE STREAM (stream_day.py; pass_marks_stream_y6.txt). Toy bench on Modal; 256 streams x 2 hours each.
+C, CS: the circuit; G, GS: the GRU. C and G train on fresh windows, CS and GS on one stream. Figures: words right / hits, %.
+run              | F (fresh)   | whole day   | first 30 min | last 30 min | after <5 s  | after 5-30 min | typing in silent min % | F after 30 min quiet | Y6   a  b  c  d  e
+C_s1             |  86.8/100.0 |  84.6/ 99.6 |  83.5/ 99.6  |  85.8/ 99.6 |  83.2/ 98.9 |  86.4/100.0    |   0.00                 |  86.5/100.0          | fail x  ok ok ok ok
+C_s2             |  87.5/100.0 |  86.7/ 99.6 |  85.5/ 99.7  |  87.4/ 99.5 |  84.8/ 98.9 |  88.6/100.0    |   0.00                 |  87.5/100.0          | fail x  ok ok ok ok
+C_s3             |  89.7/100.0 |  88.0/ 99.7 |  87.2/ 99.8  |  88.7/ 99.5 |  86.5/ 99.2 |  89.2/100.0    |   0.00                 |  89.5/100.0          | fail x  ok ok ok ok
+CS_s1            |  86.5/ 98.0 |  86.5/ 99.6 |  85.5/ 99.7  |  88.3/ 99.5 |  84.8/ 98.9 |  88.1/100.0    |   0.00                 |  88.3/100.0          | fail x  ok ok ok ok
+CS_s2            |  82.3/ 98.8 |  85.5/ 99.4 |  84.7/ 99.5  |  86.2/ 99.5 |  83.9/ 98.4 |  87.1/100.0    |   0.00                 |  86.8/100.0          | fail x  ok ok ok ok
+CS_s3            |  86.3/100.0 |  89.1/ 99.8 |  88.2/ 99.9  |  89.2/ 99.6 |  87.6/ 99.6 |  90.9/100.0    |   0.00                 |  91.5/100.0          | fail x  ok ok ok ok
+G_s1             | 100.0/100.0 | 100.0/100.0 | 100.0/100.0  | 100.0/100.0 | 100.0/100.0 | 100.0/100.0    |   0.00                 | 100.0/100.0          | PASS ok ok ok ok ok
+G_s2             | 100.0/100.0 | 100.0/100.0 | 100.0/100.0  | 100.0/100.0 | 100.0/ 99.9 | 100.0/100.0    |   0.00                 | 100.0/100.0          | PASS ok ok ok ok ok
+G_s3             | 100.0/100.0 | 100.0/100.0 | 100.0/100.0  |  99.9/100.0 |  99.9/ 99.9 | 100.0/100.0    |   0.00                 | 100.0/100.0          | PASS ok ok ok ok ok
+GS_s1            |  88.0/ 84.1 | 100.0/100.0 | 100.0/100.0  | 100.0/100.0 | 100.0/100.0 | 100.0/100.0    |   0.00                 | 100.0/100.0          | fail x  ok ok ok ok
+GS_s2            |  98.3/ 94.6 | 100.0/ 99.9 | 100.0/ 99.9  |  99.9/ 99.9 | 100.0/ 99.7 | 100.0/100.0    |   0.00                 | 100.0/100.0          | PASS ok ok ok ok ok
+GS_s3            |  89.1/ 86.5 | 100.0/100.0 | 100.0/100.0  | 100.0/100.0 | 100.0/100.0 | 100.0/100.0    |   0.00                 | 100.0/100.0          | fail x  ok ok ok ok
+C_s1_u6000       |  98.4/100.0 |  96.3/ 99.4 |  96.2/ 99.4  |  95.9/ 99.4 |  93.5/ 98.5 |  98.2/100.0    |   0.00                 |  98.2/100.0          | PASS ok ok ok ok ok
+C_s2_u6000       |  98.9/100.0 |  75.5/ 86.7 |  77.0/ 88.6  |  73.5/ 84.2 |  73.7/ 86.6 |  78.6/ 84.3    |   0.00                 |  98.7/100.0          | fail ok x  x  x  ok
+C_s3_u6000       |  99.4/100.0 |  97.9/ 99.9 |  98.1/100.0  |  97.7/100.0 |  97.0/ 99.9 |  98.9/100.0    |   0.00                 |  99.4/100.0          | PASS ok ok ok ok ok
+CS_s1_u6000      |  98.5/100.0 |  97.9/ 99.7 |  98.3/ 99.8  |  98.3/ 99.6 |  97.5/ 99.3 |  98.6/100.0    |   0.00                 |  99.2/100.0          | PASS ok ok ok ok ok
+CS_s2_u6000      |  99.0/100.0 |  97.6/ 99.6 |  97.6/ 99.8  |  97.8/ 99.4 |  96.7/ 99.1 |  98.5/100.0    |   0.00                 |  98.9/100.0          | PASS ok ok ok ok ok
+CS_s3_u6000      |  99.4/100.0 |  98.4/ 99.8 |  98.2/ 99.9  |  98.8/100.0 |  97.6/ 99.6 |  99.3/100.0    |   0.00                 |  99.4/100.0          | PASS ok ok ok ok ok
+GS_s1_u6000      |  89.4/ 90.0 |  99.9/100.0 | 100.0/100.0  |  99.9/100.0 |  99.9/ 99.9 | 100.0/100.0    |   0.00                 | 100.0/100.0          | fail x  ok ok ok ok
+GS_s2_u6000      |  98.4/ 97.2 | 100.0/100.0 | 100.0/100.0  | 100.0/100.0 | 100.0/ 99.9 | 100.0/100.0    |   0.00                 | 100.0/100.0          | PASS ok ok ok ok ok
+GS_s3_u6000      |  88.8/ 88.8 | 100.0/100.0 | 100.0/100.0  | 100.0/100.0 | 100.0/100.0 | 100.0/100.0    |   0.00                 | 100.0/100.0          | fail x  ok ok ok ok
+
+C at 3,000 updates: passes Y6 on 0 of 3 seeds
+CS at 3,000 updates: passes Y6 on 0 of 3 seeds
+G at 3,000 updates: passes Y6 on 3 of 3 seeds
+GS at 3,000 updates: passes Y6 on 1 of 3 seeds
+C at 6,000 updates (the declared revision): passes Y6 on 2 of 3 seeds
+CS at 6,000 updates (the declared revision): passes Y6 on 3 of 3 seeds
+GS at 6,000 updates (the declared revision): passes Y6 on 1 of 3 seeds
+circuit, 3,000 updates: one stream minus fresh windows, mean of 3 seeds: {'after_long words': 0.68, 'after_long hits_': 0.0, 'after_short words': 0.63, 'after_short hits_': -0.04}
+GRU, 3,000 updates: one stream minus fresh windows, mean of 3 seeds: {'after_long words': 0.0, 'after_long hits_': 0.0, 'after_short words': 0.01, 'after_short hits_': -0.05}
+Continuous training raises a score after long or short silences by >= 5 points in at least one family (3,000 updates): no (prediction 70%)
+Circuit at 6,000 updates, whole day words/hits, fresh windows vs one stream: seed 1: 96.3/99.4 vs 97.9/99.7; seed 2: 75.5/86.7 vs 97.6/99.6; seed 3: 97.9/99.9 vs 98.4/99.8

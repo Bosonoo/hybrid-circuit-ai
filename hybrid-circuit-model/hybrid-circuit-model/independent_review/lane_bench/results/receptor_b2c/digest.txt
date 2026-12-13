@@ -1,0 +1,57 @@
+B2c: THE REST OF STEP 1 WITH MORE PRACTICE. DIGEST
+Modal CPU (2 cores, torch 2.15.0+cpu), 4,000 updates, step 1's recipe otherwise, 256 inner points. receptor_b2c.py sha256 e0ef6020 (imports receptor.py e065265a).
+Score: the mark's score with the final weights (avg = averaged weights), read as step1_digest.py reads it. PC 1,500 = step 1 on the PC at 1,500 updates;
+GRU = step 1's standard network (PC, 1,500 updates). quick = the check every 100 updates at 1,000 / 2,000 / 3,000 / 4,000 (seed 1).
+Runs read: 27
+
+e3.dials4x4  (PC 1,500: 75.2 / 71.0 / 73.8; GRU: 100.0 / 100.0 / 100.0)
+  0   links   282,302  score 93.19 / 92.41 / 92.00    mean  92.53  avg 93.32 / 92.23 / 92.07
+      quick s1 53.61 / 65.92 / 77.25 / 84.38; 622 s
+
+e3.dials8x8  (PC 1,500: 89.0 / 88.5 / 88.4; GRU: 100.0 / 100.0 / 100.0)
+  0   links   331,934  score 99.51 / 99.12 / 99.41    mean  99.35  avg 99.51 / 99.02 / 99.51
+      quick s1 83.2 / 94.14 / 98.24 / 99.41; 520 s
+
+e4  (PC 1,500: 66.6 / 60.5 / 64.5; GRU: 99.8 / 99.4 / 99.4)
+  0   links   299,852  score 85.16 / 90.62 / 90.43    mean  88.74  avg 85.55 / 90.62 / 90.23
+      quick s1 58.59 / 71.48 / 83.98 / 88.67; 1245 s
+
+e5.port_dropout  (PC 1,500: 18.0 / 27.1 / 34.4; GRU: 100.0 / 100.0 / 100.0)
+  0   links   281,700  score 98.44 / 98.44 / 100.00   mean  98.96  avg 98.44 / 100.00 / 100.00
+      quick s1 3.91 / 30.08 / 76.95 / 98.83; 1296 s
+  RB  links   323,940  score 100.00 / 100.00 / 100.00 mean 100.00  avg 100.00 / 100.00 / 100.00
+      quick s1 11.72 / 66.41 / 78.91 / 100.0; 1334 s
+
+e5.general_only  (PC 1,500: 2.9 / 2.7 / 1.9; GRU: -)
+  0   links   281,700  score 49.41 / 30.66 / 55.86    mean  45.31  avg 49.02 / 32.03 / 53.32
+      quick s1 2.34 / 7.03 / 18.36 / 47.66; 2114 s
+  RB  links   323,940  score 100.00 / 66.02 / 97.27   mean  87.76  avg 100.00 / 64.06 / 98.83
+      quick s1 41.02 / 91.41 / 97.27 / 100.0; 2229 s
+
+e6  (PC 1,500: 81.5 / 79.1 / 74.1; GRU: 93.8 / 94.3 / 94.9)
+  0   links   397,076  score 87.01 / 85.84 / 84.38    mean  85.74  avg 86.91 / 85.74 / 84.08
+      quick s1 84.38 / 83.59 / 88.67 / 90.62; 1887 s
+
+e7  (PC 1,500: 46.8 / 28.0 / 47.2; GRU: 78.9 / 80.8 / 79.2)
+  0   links   399,144  score 66.60 / 47.75 / 58.30    mean  57.55  avg 66.41 / 47.66 / 58.01
+      quick s1 30.86 / 57.03 / 62.89 / 66.8; 1566 s
+
+MARKS (every seed, 4,000 updates)
+ K1 (e3.dials4x4 >= 95%): arm 0 93.19 / 92.41 / 92.00 fail
+ K2 (e3.dials8x8 >= 90%): arm 0 99.51 / 99.12 / 99.41 PASS
+ K3 (e4 >= 90%): arm 0 85.16 / 90.62 / 90.43 fail
+ K4 (e5.port_dropout >= 90%): arm 0 98.44 / 98.44 / 100.00 PASS; arm RB 100.00 / 100.00 / 100.00 PASS
+ K5 (e6 >= 90%): arm 0 87.01 / 85.84 / 84.38 fail
+ K6 (e7 >= 85%): arm 0 66.60 / 47.75 / 58.30 fail
+
+PREDICTIONS
+ K1 (35%): wrong
+ K2 (75%): right
+ K3 (30%): wrong
+ K5 (15%): wrong
+ K6 (10%): wrong
+ K4 by arm 0 (10%): right
+ K4 by RB (55%): right
+ RB beats arm 0 on e5.port_dropout by 20 points (75%): per seed [1.56, 1.56, 0.0] -> wrong
+
+Compute: 27 runs, 11.02 container-hours of training (2 cores, 4 GiB each).

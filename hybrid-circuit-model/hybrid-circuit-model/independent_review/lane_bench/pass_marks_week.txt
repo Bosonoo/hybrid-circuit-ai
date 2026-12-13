@@ -1,0 +1,35 @@
+PASS MARKS AND PREDICTIONS: E1, a week of new skills — rehearsal and grow-on-stall (week.py)
+Written 12 December 2026, 4:40 am, by Gemini (from proposal_before_v1.md §E1, unlocked by b2_fixed_check.py passing fixed-start growth).
+
+WHY
+b2_fixed_check.py proved 1-step fixed-start growth works cleanly (typing 79.3% -> 92.2% with rehearsal while learning
+pointer steering). E1 tests 5 sequential skills in a row (one per day, 1,500 updates/day = 7,500 updates) and replaces
+the failed living-shell detector with a direct measurable trigger: grow 32 silent inner points when the current skill
+improves by < 1 point over 300 updates while still below its mark.
+
+FIVE SKILLS (all fixed resting start; 25% of each batch rehearses earlier skills on rehearsal arms)
+  Day 1: e2.labelled (8 symbols, 2-3 len; mark 90%)
+  Day 2: e3.labelled16 (16 symbols, 2-3 len; mark 95%)
+  Day 3: e1 copy-typing (16 symbols, 1-4 len; mark 90%)
+  Day 4: e6 pointer at practised positions (mark 90%)
+  Day 5: e3.dials8x8 (64 symbols via 2 dials, 2-3 len; mark 90%)
+
+ARMS (seed 1 first; seeds 2-3 for arms needed to judge W1-W4)
+- GR:      Circuit, starts at 64 inner points, adds +32 silent nodes (off=-8.5) on stall (max 256), with rehearsal.
+- F64:     Circuit, fixed at 64 inner points, with rehearsal.
+- F256:    Circuit, fixed at 256 inner points from Day 1 (all ports present), with rehearsal.
+- J:       Circuit, 256 inner points, all 5 skills mixed jointly from Day 1 (ceiling).
+- NR:      Circuit GR WITHOUT rehearsal (catastrophic-forgetting floor).
+- GRU_GR:  GRU equivalent of GR (starts 64, grows +32 silent units with zero outgoing weights on stall, max 256).
+- GRU_F64: GRU fixed at 64 units, with rehearsal.
+
+MARKS (every seed)
+- W1: in GR, each skill ends within 5 points of its score at the end of its own day.
+- W2: GR's final mean across the 5 skills is within 5 points of J's.
+- W3: GR's final mean is at least 5 points above F64's.
+- W4: GR ends with at most 75% of F256's links, within 3 points of F256's mean.
+
+PREDICTIONS
+  W1: 70%, W2: 45%, W3: 55%, W4: 35%.
+
+ONE DECLARED REVISION: if F64 holds all five skills within 5 pts of J (growth never needed), rerun with 32 starting points.

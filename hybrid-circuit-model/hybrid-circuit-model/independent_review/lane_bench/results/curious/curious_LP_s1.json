@@ -1,0 +1,1056 @@
+{
+ "chooser": "LP",
+ "seed": 1,
+ "updates": 6000,
+ "block": 100,
+ "seconds": 635.0,
+ "final_scores": {
+  "e6_reach": 100.0,
+  "e7_named": 23.63,
+  "e2_labelled": 100.0,
+  "e3_dials4x4": 11.59,
+  "e6_drift": 5.08,
+  "impossible": 3.91
+ },
+ "final_mean_learnable": 48.06,
+ "impossible_blocks_after_1k_pct": 4.0,
+ "block_counts": {
+  "e6_reach": 14,
+  "e7_named": 13,
+  "e2_labelled": 9,
+  "e3_dials4x4": 5,
+  "e6_drift": 15,
+  "impossible": 4
+ },
+ "block_counts_after_1k": {
+  "e6_reach": 13,
+  "e7_named": 12,
+  "e2_labelled": 8,
+  "e3_dials4x4": 1,
+  "e6_drift": 14,
+  "impossible": 2
+ },
+ "drift_returns_within_3blk": 4,
+ "diary": [
+  {
+   "block": 0,
+   "upd": 100,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "initial_probe",
+   "loss": 0.0886,
+   "scores": [
+    100.0,
+    17.97,
+    0.0,
+    2.73,
+    98.44,
+    5.08
+   ],
+   "mean_learnable": 43.83
+  },
+  {
+   "block": 1,
+   "upd": 200,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "initial_probe",
+   "loss": 0.5632,
+   "scores": [
+    2.34,
+    13.28,
+    0.0,
+    7.03,
+    2.34,
+    4.3
+   ],
+   "mean_learnable": 5.0
+  },
+  {
+   "block": 2,
+   "upd": 300,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "initial_probe",
+   "loss": 0.6726,
+   "scores": [
+    0.78,
+    5.86,
+    75.39,
+    5.73,
+    0.0,
+    4.69
+   ],
+   "mean_learnable": 17.55
+  },
+  {
+   "block": 3,
+   "upd": 400,
+   "goal": "e3_dials4x4",
+   "goal_idx": 3,
+   "reason": "initial_probe",
+   "loss": 0.5315,
+   "scores": [
+    4.3,
+    10.94,
+    8.98,
+    65.89,
+    7.03,
+    0.39
+   ],
+   "mean_learnable": 19.43
+  },
+  {
+   "block": 4,
+   "upd": 500,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "initial_probe",
+   "loss": 0.0514,
+   "scores": [
+    91.8,
+    20.7,
+    10.55,
+    29.95,
+    8.2,
+    4.3
+   ],
+   "mean_learnable": 32.24
+  },
+  {
+   "block": 5,
+   "upd": 600,
+   "goal": "impossible",
+   "goal_idx": 5,
+   "reason": "initial_probe",
+   "loss": 0.5216,
+   "scores": [
+    19.53,
+    22.66,
+    8.98,
+    27.21,
+    0.78,
+    3.12
+   ],
+   "mean_learnable": 15.83
+  },
+  {
+   "block": 6,
+   "upd": 700,
+   "goal": "e3_dials4x4",
+   "goal_idx": 3,
+   "reason": "explore_20pct",
+   "loss": 0.0588,
+   "scores": [
+    50.78,
+    21.88,
+    5.47,
+    100.0,
+    1.17,
+    4.3
+   ],
+   "mean_learnable": 35.86
+  },
+  {
+   "block": 7,
+   "upd": 800,
+   "goal": "e3_dials4x4",
+   "goal_idx": 3,
+   "reason": "lp=93.0",
+   "loss": 0.0033,
+   "scores": [
+    51.17,
+    21.88,
+    5.47,
+    100.0,
+    1.17,
+    4.3
+   ],
+   "mean_learnable": 35.94
+  },
+  {
+   "block": 8,
+   "upd": 900,
+   "goal": "e3_dials4x4",
+   "goal_idx": 3,
+   "reason": "explore_20pct",
+   "loss": 0.0016,
+   "scores": [
+    51.95,
+    22.27,
+    5.47,
+    100.0,
+    1.17,
+    4.3
+   ],
+   "mean_learnable": 36.17
+  },
+  {
+   "block": 9,
+   "upd": 1000,
+   "goal": "impossible",
+   "goal_idx": 5,
+   "reason": "explore_20pct",
+   "loss": 0.5158,
+   "scores": [
+    41.8,
+    20.7,
+    5.86,
+    99.87,
+    1.95,
+    3.91
+   ],
+   "mean_learnable": 34.04
+  },
+  {
+   "block": 10,
+   "upd": 1100,
+   "goal": "e3_dials4x4",
+   "goal_idx": 3,
+   "reason": "explore_20pct",
+   "loss": 0.003,
+   "scores": [
+    44.92,
+    19.92,
+    4.3,
+    100.0,
+    2.73,
+    2.73
+   ],
+   "mean_learnable": 34.37
+  },
+  {
+   "block": 11,
+   "upd": 1200,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "explore_20pct",
+   "loss": 0.1231,
+   "scores": [
+    25.39,
+    18.75,
+    98.44,
+    35.42,
+    3.91,
+    3.12
+   ],
+   "mean_learnable": 36.38
+  },
+  {
+   "block": 12,
+   "upd": 1300,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "lp=93.0",
+   "loss": 0.0007,
+   "scores": [
+    26.56,
+    18.75,
+    98.44,
+    33.72,
+    3.52,
+    3.12
+   ],
+   "mean_learnable": 36.2
+  },
+  {
+   "block": 13,
+   "upd": 1400,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "lp=93.0",
+   "loss": 0.0003,
+   "scores": [
+    27.34,
+    18.36,
+    98.44,
+    33.2,
+    3.52,
+    3.12
+   ],
+   "mean_learnable": 36.17
+  },
+  {
+   "block": 14,
+   "upd": 1500,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "explore_20pct",
+   "loss": 0.0901,
+   "scores": [
+    7.81,
+    3.91,
+    99.61,
+    17.71,
+    7.42,
+    2.34
+   ],
+   "mean_learnable": 27.29
+  },
+  {
+   "block": 15,
+   "upd": 1600,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "lp=93.8",
+   "loss": 0.0005,
+   "scores": [
+    9.77,
+    3.12,
+    98.44,
+    18.1,
+    9.38,
+    3.12
+   ],
+   "mean_learnable": 27.76
+  },
+  {
+   "block": 16,
+   "upd": 1700,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "explore_20pct",
+   "loss": 0.515,
+   "scores": [
+    2.34,
+    39.06,
+    100.0,
+    18.1,
+    1.95,
+    3.91
+   ],
+   "mean_learnable": 32.29
+  },
+  {
+   "block": 17,
+   "upd": 1800,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=23.1",
+   "loss": 0.0386,
+   "scores": [
+    98.44,
+    22.27,
+    82.81,
+    16.93,
+    0.39,
+    1.95
+   ],
+   "mean_learnable": 44.17
+  },
+  {
+   "block": 18,
+   "upd": 1900,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=71.9",
+   "loss": 0.0189,
+   "scores": [
+    98.44,
+    23.05,
+    84.38,
+    15.23,
+    0.39,
+    2.73
+   ],
+   "mean_learnable": 44.3
+  },
+  {
+   "block": 19,
+   "upd": 2000,
+   "goal": "impossible",
+   "goal_idx": 5,
+   "reason": "explore_20pct",
+   "loss": 0.5196,
+   "scores": [
+    19.53,
+    25.0,
+    85.16,
+    16.02,
+    12.5,
+    3.91
+   ],
+   "mean_learnable": 31.64
+  },
+  {
+   "block": 20,
+   "upd": 2100,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=21.1",
+   "loss": 0.2403,
+   "scores": [
+    16.02,
+    62.11,
+    89.45,
+    12.89,
+    18.36,
+    3.91
+   ],
+   "mean_learnable": 39.77
+  },
+  {
+   "block": 21,
+   "upd": 2200,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=59.0",
+   "loss": 0.0868,
+   "scores": [
+    30.08,
+    80.47,
+    88.67,
+    12.63,
+    28.52,
+    5.47
+   ],
+   "mean_learnable": 48.07
+  },
+  {
+   "block": 22,
+   "upd": 2300,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=41.4",
+   "loss": 0.0569,
+   "scores": [
+    46.88,
+    93.75,
+    91.02,
+    13.28,
+    31.25,
+    3.12
+   ],
+   "mean_learnable": 55.24
+  },
+  {
+   "block": 23,
+   "upd": 2400,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=71.5",
+   "loss": 0.0458,
+   "scores": [
+    53.91,
+    96.88,
+    89.45,
+    11.98,
+    37.11,
+    5.47
+   ],
+   "mean_learnable": 57.87
+  },
+  {
+   "block": 24,
+   "upd": 2500,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=73.8",
+   "loss": 0.0366,
+   "scores": [
+    50.0,
+    96.48,
+    85.55,
+    11.2,
+    1.95,
+    5.86
+   ],
+   "mean_learnable": 49.04
+  },
+  {
+   "block": 25,
+   "upd": 2600,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=71.5",
+   "loss": 0.0332,
+   "scores": [
+    57.81,
+    98.05,
+    87.89,
+    11.85,
+    2.73,
+    6.25
+   ],
+   "mean_learnable": 51.67
+  },
+  {
+   "block": 26,
+   "upd": 2700,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=41.8",
+   "loss": 0.021,
+   "scores": [
+    100.0,
+    42.19,
+    87.5,
+    12.24,
+    7.81,
+    3.12
+   ],
+   "mean_learnable": 49.95
+  },
+  {
+   "block": 27,
+   "upd": 2800,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=69.9",
+   "loss": 0.0162,
+   "scores": [
+    100.0,
+    39.06,
+    87.5,
+    12.5,
+    8.2,
+    3.91
+   ],
+   "mean_learnable": 49.45
+  },
+  {
+   "block": 28,
+   "upd": 2900,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=54.7",
+   "loss": 0.0514,
+   "scores": [
+    78.52,
+    98.05,
+    88.28,
+    11.59,
+    5.86,
+    5.47
+   ],
+   "mean_learnable": 56.46
+  },
+  {
+   "block": 29,
+   "upd": 3000,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=31.2",
+   "loss": 0.0726,
+   "scores": [
+    8.2,
+    9.77,
+    85.55,
+    5.21,
+    0.0,
+    5.47
+   ],
+   "mean_learnable": 21.75
+  },
+  {
+   "block": 30,
+   "upd": 3100,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=86.7",
+   "loss": 0.1994,
+   "scores": [
+    31.25,
+    91.02,
+    58.98,
+    7.16,
+    0.78,
+    5.47
+   ],
+   "mean_learnable": 37.84
+  },
+  {
+   "block": 31,
+   "upd": 3200,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "lp=28.9",
+   "loss": 0.0173,
+   "scores": [
+    25.39,
+    77.34,
+    100.0,
+    13.02,
+    0.78,
+    7.03
+   ],
+   "mean_learnable": 43.31
+  },
+  {
+   "block": 32,
+   "upd": 3300,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "explore_20pct",
+   "loss": 0.0002,
+   "scores": [
+    25.39,
+    76.17,
+    100.0,
+    12.89,
+    0.78,
+    7.03
+   ],
+   "mean_learnable": 43.05
+  },
+  {
+   "block": 33,
+   "upd": 3400,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "explore_20pct",
+   "loss": 0.0873,
+   "scores": [
+    7.42,
+    4.3,
+    100.0,
+    14.84,
+    99.61,
+    1.56
+   ],
+   "mean_learnable": 45.23
+  },
+  {
+   "block": 34,
+   "upd": 3500,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=93.8",
+   "loss": 0.0208,
+   "scores": [
+    8.2,
+    4.3,
+    100.0,
+    14.19,
+    10.16,
+    1.56
+   ],
+   "mean_learnable": 27.37
+  },
+  {
+   "block": 35,
+   "upd": 3600,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "lp=14.5",
+   "loss": 0.0001,
+   "scores": [
+    8.59,
+    4.3,
+    100.0,
+    14.45,
+    10.55,
+    1.95
+   ],
+   "mean_learnable": 27.58
+  },
+  {
+   "block": 36,
+   "upd": 3700,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=86.7",
+   "loss": 0.1945,
+   "scores": [
+    19.92,
+    86.72,
+    100.0,
+    12.24,
+    0.39,
+    4.69
+   ],
+   "mean_learnable": 43.85
+  },
+  {
+   "block": 37,
+   "upd": 3800,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=9.4",
+   "loss": 0.037,
+   "scores": [
+    22.66,
+    98.44,
+    100.0,
+    13.15,
+    1.17,
+    3.91
+   ],
+   "mean_learnable": 47.08
+  },
+  {
+   "block": 38,
+   "upd": 3900,
+   "goal": "e7_named",
+   "goal_idx": 1,
+   "reason": "lp=22.3",
+   "loss": 0.0324,
+   "scores": [
+    16.41,
+    98.83,
+    100.0,
+    13.41,
+    1.17,
+    4.69
+   ],
+   "mean_learnable": 45.96
+  },
+  {
+   "block": 39,
+   "upd": 4000,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=98.4",
+   "loss": 0.0684,
+   "scores": [
+    1.17,
+    6.25,
+    100.0,
+    10.68,
+    0.78,
+    3.12
+   ],
+   "mean_learnable": 23.78
+  },
+  {
+   "block": 40,
+   "upd": 4100,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=9.4",
+   "loss": 0.0929,
+   "scores": [
+    100.0,
+    29.3,
+    100.0,
+    12.76,
+    100.0,
+    3.12
+   ],
+   "mean_learnable": 68.41
+  },
+  {
+   "block": 41,
+   "upd": 4200,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=91.4",
+   "loss": 0.0177,
+   "scores": [
+    100.0,
+    28.52,
+    100.0,
+    11.46,
+    100.0,
+    3.52
+   ],
+   "mean_learnable": 68.0
+  },
+  {
+   "block": 42,
+   "upd": 4300,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=99.6",
+   "loss": 0.0167,
+   "scores": [
+    100.0,
+    27.34,
+    100.0,
+    11.72,
+    100.0,
+    3.12
+   ],
+   "mean_learnable": 67.81
+  },
+  {
+   "block": 43,
+   "upd": 4400,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=98.8",
+   "loss": 0.0156,
+   "scores": [
+    100.0,
+    26.56,
+    100.0,
+    12.11,
+    100.0,
+    3.52
+   ],
+   "mean_learnable": 67.73
+  },
+  {
+   "block": 44,
+   "upd": 4500,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=98.8",
+   "loss": 0.0152,
+   "scores": [
+    100.0,
+    25.78,
+    100.0,
+    12.5,
+    8.2,
+    3.52
+   ],
+   "mean_learnable": 49.3
+  },
+  {
+   "block": 45,
+   "upd": 4600,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=98.8",
+   "loss": 0.0155,
+   "scores": [
+    100.0,
+    26.17,
+    98.05,
+    11.07,
+    7.03,
+    3.91
+   ],
+   "mean_learnable": 48.46
+  },
+  {
+   "block": 46,
+   "upd": 4700,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=93.0",
+   "loss": 0.1468,
+   "scores": [
+    9.38,
+    8.2,
+    100.0,
+    6.77,
+    98.44,
+    5.86
+   ],
+   "mean_learnable": 44.56
+  },
+  {
+   "block": 47,
+   "upd": 4800,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=90.6",
+   "loss": 0.1385,
+   "scores": [
+    98.83,
+    24.22,
+    86.72,
+    8.85,
+    8.98,
+    4.69
+   ],
+   "mean_learnable": 45.52
+  },
+  {
+   "block": 48,
+   "upd": 4900,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=91.0",
+   "loss": 0.1518,
+   "scores": [
+    7.81,
+    6.64,
+    58.2,
+    5.99,
+    95.7,
+    3.52
+   ],
+   "mean_learnable": 34.87
+  },
+  {
+   "block": 49,
+   "upd": 5000,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=92.2",
+   "loss": 0.1193,
+   "scores": [
+    100.0,
+    27.34,
+    57.42,
+    7.03,
+    1.17,
+    4.3
+   ],
+   "mean_learnable": 38.59
+  },
+  {
+   "block": 50,
+   "upd": 5100,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "explore_20pct",
+   "loss": 0.18,
+   "scores": [
+    6.25,
+    1.56,
+    29.69,
+    6.77,
+    96.09,
+    3.12
+   ],
+   "mean_learnable": 28.07
+  },
+  {
+   "block": 51,
+   "upd": 5200,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=93.8",
+   "loss": 0.135,
+   "scores": [
+    100.0,
+    27.34,
+    26.17,
+    6.9,
+    9.38,
+    3.52
+   ],
+   "mean_learnable": 33.96
+  },
+  {
+   "block": 52,
+   "upd": 5300,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=90.6",
+   "loss": 0.0159,
+   "scores": [
+    100.0,
+    28.52,
+    25.78,
+    6.77,
+    9.38,
+    2.73
+   ],
+   "mean_learnable": 34.09
+  },
+  {
+   "block": 53,
+   "upd": 5400,
+   "goal": "e2_labelled",
+   "goal_idx": 2,
+   "reason": "lp=60.9",
+   "loss": 0.0204,
+   "scores": [
+    91.41,
+    29.3,
+    100.0,
+    13.02,
+    7.81,
+    4.3
+   ],
+   "mean_learnable": 48.31
+  },
+  {
+   "block": 54,
+   "upd": 5500,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=87.9",
+   "loss": 0.0944,
+   "scores": [
+    12.5,
+    2.73,
+    100.0,
+    10.68,
+    10.55,
+    1.95
+   ],
+   "mean_learnable": 27.29
+  },
+  {
+   "block": 55,
+   "upd": 5600,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=87.5",
+   "loss": 0.0688,
+   "scores": [
+    100.0,
+    26.95,
+    100.0,
+    12.24,
+    0.78,
+    1.95
+   ],
+   "mean_learnable": 47.99
+  },
+  {
+   "block": 56,
+   "upd": 5700,
+   "goal": "e6_drift",
+   "goal_idx": 4,
+   "reason": "lp=95.3",
+   "loss": 0.1091,
+   "scores": [
+    1.17,
+    2.34,
+    100.0,
+    12.37,
+    98.44,
+    1.56
+   ],
+   "mean_learnable": 42.86
+  },
+  {
+   "block": 57,
+   "upd": 5800,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=98.8",
+   "loss": 0.0593,
+   "scores": [
+    100.0,
+    24.22,
+    100.0,
+    10.03,
+    4.3,
+    4.69
+   ],
+   "mean_learnable": 47.71
+  },
+  {
+   "block": 58,
+   "upd": 5900,
+   "goal": "impossible",
+   "goal_idx": 5,
+   "reason": "explore_20pct",
+   "loss": 0.5154,
+   "scores": [
+    56.64,
+    19.92,
+    100.0,
+    10.94,
+    5.47,
+    3.91
+   ],
+   "mean_learnable": 38.59
+  },
+  {
+   "block": 59,
+   "upd": 6000,
+   "goal": "e6_reach",
+   "goal_idx": 0,
+   "reason": "lp=34.8",
+   "loss": 0.0187,
+   "scores": [
+    99.61,
+    25.78,
+    100.0,
+    11.85,
+    5.86,
+    4.3
+   ],
+   "mean_learnable": 48.62
+  }
+ ]
+}

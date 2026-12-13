@@ -1,0 +1,3 @@
+vision_still_FL_s1 | vision_still.py all --arm FL --seed 1 --gpu-mem-gb 2.8
+vision_still_LKL_s1 | vision_still.py all --arm LKL --seed 1 --gpu-mem-gb 2.8
+END

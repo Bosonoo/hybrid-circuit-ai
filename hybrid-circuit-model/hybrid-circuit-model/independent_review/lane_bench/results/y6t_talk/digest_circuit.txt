@@ -1,0 +1,21 @@
+Y6t FOR THE CIRCUITS: A DAY OF TALK (y6t_circuit.py; pass_marks_y6t_circuit.txt). Eval only, Modal L4.
+H and H-dt from y6_talk.py's runs for reference. L2 seed 1's network is on the PC only (not run here).
+arm  seed | session 1 s: named loops words | day session: named loops words | follow-up named/control at 1 s, 1 min, 5 min, 30 min | after Hello + 30 min / from rest | marks a b c
+H    1    |  72.9   1.6  91.8 |  50.0   3.6  92.9 |  76.5/ 0.0   47.0/ 0.0   38.0/ 0.0   13.7/ 0.0 |  51.3 /  86.8 | x x x
+H    2    |  74.3   1.0  93.0 |  47.2   0.5  92.0 |  77.8/ 0.4   48.3/ 0.0   29.5/ 0.0    0.0/ 0.0 |   1.1 /  86.0 | x x x
+H    3    |  64.6   1.6  94.4 |  56.2   0.5  95.4 |  81.6/ 0.0   76.1/ 0.0   74.8/ 0.0   74.8/ 0.0 |  85.3 /  88.3 | x ok ok
+Hdt  1    |  55.6   3.1  91.1 |  53.5   0.5  91.2 |  78.6/ 0.0   79.5/ 0.0   80.3/ 0.0   79.9/ 0.0 |  91.7 /  89.4 | ok ok ok
+Hdt  2    |  82.6   1.0  95.2 |  84.0   2.1  94.7 |  80.8/ 0.0   79.9/ 0.0   80.3/ 0.0   80.3/ 0.0 |  85.7 /  91.7 | ok ok x
+Hdt  3    |  75.7   4.7  95.4 |  72.2   2.1  94.9 |  79.9/ 0.0   79.9/ 0.0   79.5/ 0.0   79.5/ 0.0 |  86.4 /  90.9 | ok ok ok
+L2   1    | missing
+L2   2    |  63.2   5.7  95.4 |  49.3   4.7  95.6 |  55.6/ 0.0   17.9/ 0.0   10.3/ 0.4   10.3/ 0.4 |  75.5 /  74.3 | x x ok
+L2   3    |  77.1   5.2  95.4 |  47.9   7.3  95.3 |  58.1/ 0.4   29.5/ 0.0   20.1/ 0.0   20.1/ 0.0 |  72.1 /  75.8 | x x ok
+L2dt 1    |  57.6   2.1  95.6 |  64.6   2.1  95.1 |  56.8/ 0.0   56.8/ 0.0   56.8/ 0.0   56.8/ 0.0 |  72.5 /  73.6 | ok ok ok
+L2dt 2    |  61.1  10.4  94.9 |  60.4  13.0  94.9 |  59.0/ 0.0   58.5/ 0.0   58.5/ 0.0   58.5/ 0.0 |  72.8 /  73.6 | x ok ok
+L2dt 3    |  65.3   8.8  94.1 |  70.8  10.4  94.7 |  55.6/ 0.0   54.7/ 0.0   54.7/ 0.0   54.3/ 0.0 |  70.9 /  75.5 | x ok ok
+
+L2dt: Y6t FAIL on seeds (1, 2, 3) (a [True, False, False], b [True, True, True], c [True, True, True])
+L2: Y6t FAIL on seeds (2, 3) (a [False, False], b [False, False], c [True, True])
+L2-dt better than L2 on the follow-up after 30 min, seeds [2, 3]: yes
+L2 s2 layer-voltage change after an answer: 1 s 0.0905, 30 min 0.1177 (mean |v| 0.5408)
+L2 s3 layer-voltage change after an answer: 1 s 0.0971, 30 min 0.1277 (mean |v| 0.5381)

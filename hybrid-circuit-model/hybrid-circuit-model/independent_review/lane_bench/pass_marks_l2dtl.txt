@@ -1,0 +1,51 @@
+PASS MARKS AND PREDICTIONS: L2-dtL (l2_dtl.py), L2-dt GIVEN A THIRD PRACTICE STAGE OF LONG CONVERSATIONS
+Written Saturday 12 December 2026, 1:19 pm, by Claude (an AI assistant made by Anthropic), before l2_dtl.py has run
+anywhere. The owner asked to keep going (11:17 am). L2-dtU (uneven typing) is training at the same time; this run
+does not depend on it.
+
+WHY
+Every network crowds in a long conversation. In Y1's 60-turn session (remember.py's 12-turn SESSION five times, 1 s
+between turns, 16 takes), the share of answers naming the subject, round by round of 12 turns:
+  H     72.2 44.4 45.1 43.8 42.4 | 75.7 53.5 51.4 53.5 50.7 | 66.7 50.0 47.2 52.8 45.8   (seeds 1, 2, 3)
+  H-dt  55.6 45.8 43.8 41.7 44.4 | 82.6 48.6 47.9 45.8 44.4 | 72.2 49.3 43.8 42.4 38.2
+  L2    (seed 1 not run)         | 61.8 36.1 31.9 41.7 39.6 | 70.1 36.8 43.8 41.0 42.4
+  L2-dt 59.7 31.9 38.9 40.3 43.1 | 62.5 36.1 38.2 34.7 36.8 | 70.1 42.4 42.4 38.9 43.1
+Practice never went past 12 turns (1,536 characters heard), and naming falls as soon as the session passes that. A
+companion that talks all day needs long conversations. Is it only practice?
+
+WHAT RUNS (Modal, one NVIDIA L4 each)
+- The selftest first (l2_dtl.py check): remember.py takes the 1-36-turn data; runs reach more than 12 turns and at
+  most 4,608 heard characters; L2-dt's 12-turn networks are there; the longest chunk of a batch trains at S = 4 with a
+  finite loss in under 20 GB. Nothing trains unless it passes. (The network is l2_dt.py's, unchanged; its own
+  selftest passed today.)
+- L2-dtL, seeds 1, 2 and 3: L2-dt's finished 12-turn network of that seed practises one more stage on runs of 1-36
+  turns (up to 4,608 characters heard), with the 12-turn stage's recipe otherwise unchanged: 2 passes (350 updates of
+  128 runs), lr 0.005 with layered.py's cosine, S drawn from 2 and 4, chunks of 4 rows. Then layered.eval_stage,
+  timing.py's card and Y1's 60-turn session, as for L2-dt.
+
+MARKS (every seed)
+ C1 Long conversations: in the 60-turn session, the mean naming over rounds 2-5 is at least round 1's minus 10 points
+    (L2-dt today: 13-28 points below).
+ C2 Conversation: every mark L2 passed, as D1 (M1, M2, C1, T1, S1, S2 naming and loops).
+ C3 A minute's pause: as D2 (naming after 60 s within 5 points of no pause, new pairings and follow-ups).
+ L2-dtL passes when it passes all three on every seed.
+ Reported, not marked: the session round by round against L2-dt; held-out bits; time an update and card memory;
+ uneven typing (L2-dtL did not practise it either).
+
+PREDICTIONS
+ C1 on every seed: 40%. C2 and C3 kept on every seed: 70%. L2-dtL passes: 30%.
+
+ONE DECLARED REVISION
+ None.
+
+COST
+ About an hour of one L4 per seed (the selftest prints the time of the longest chunk): about USD 3.5 in all.
+
+NOTE 1:23 pm (the first selftest, before any training)
+- The first selftest (1:20 pm, l2_dtl.py sha256 b55f9eed...) failed its data check on every seed: "runs of up to 7
+  turns and 512 heard characters". The fault was in the check, not the data. turns.Turns.batch makes 20 batches at a
+  time, sorted by length, and the check looked at only one of them, which happened to hold short runs. The timing
+  check used another single batch (1,028 steps), so it did not test the longest runs either. Nothing trained: each
+  job stops when its selftest fails.
+- Fixed: the check now looks at all 2,560 runs of the first group, and times the longest 4 of them (a second pass,
+  after one to warm up). Nothing else changed (l2_dtl.py sha256 dafa0c23...). The selftest is re-run first in each job.

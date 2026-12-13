@@ -1,0 +1,56 @@
+PASS MARKS AND PREDICTIONS: CROWD PROBE 4 (crowd_probe4.py), A SHORTER NOTEBOOK WITH NO TURN BOUNDARIES, EVAL ONLY
+Written Saturday 12 December 2026, 3:47 pm, by Claude (an AI assistant made by Anthropic), before crowd_probe4.py has
+run anywhere. The owner asked to keep going (11:17 am). Crowd probes 1-3 are finished and their digests are on the PC.
+
+WHY
+Crowd probe 3 found that forgetting at turn boundaries works in part. With only the previous turn's notes kept,
+follow-ups keep working (T1 unchanged) and part of the fall in long conversations goes (rounds 2-5: H 57.8-79.2%,
+against 39.1-70.8% with nothing forgotten and 77.6-93.8% with the notebook emptied). But that needs to know where each
+turn begins, and the owner wants one continuous stream. The simplest notebook whose old notes age out is a shorter
+one: a ring of W slots in place of 256, so at every character only the last W heard characters are kept. A turn
+writes about 100-150 notes (crowd probe 3's selftest: 411-603 notes in 4 turns). Can a plain short notebook stand in
+for the turn tags?
+
+WHAT RUNS (nothing trains; Modal NVIDIA L4s, one for each network, its three seeds side by side)
+- Networks: turns12 H, turns12 H-dt and L2-dtU, seeds 1-3.
+- W = 32, 64 and 128 heard characters (remember.py's notebook is 256). Nothing else changes: the same networks, the
+  same code, and nothing is forgotten at turns.
+- For each W: T1 (remember.py's follow-up test on the new pairings, as in crowd probe 3) and crowd_probe.py's 60-turn
+  conversation of 60 different questions (the same plan and random draws as crowd probes 1-3).
+- T1 also with W = 256, which must give crowd probe 3's numbers for "none" again.
+- The selftest first (crowd_probe4.py check, for each network): the new stepper with 256 slots steps exactly as
+  remember.py's; on a teacher-forced text, a 32-slot notebook holds exactly the last 32 notes, in order, and until
+  the 32nd note steps as the 256-slot one; T1 with W = 256 gives crowd probe 3's numbers (within 0.5 points); a short
+  conversation runs with W = 32. Nothing is scored unless it passes.
+
+WHAT IS MEASURED, AND HOW IT WILL BE READ (for each network, W and seed)
+ F1: T1 passes (follow-up naming >= 50% and >= 3x its control).
+ F2: the 60-turn naming in rounds 2-5 (their mean) recovers at least half of the gap between nothing forgotten and the
+     notebook emptied (crowd probe 2's numbers for the same network and seed).
+ F3: the 60-turn naming in rounds 2-5 is at least keep_last_turn's (crowd probe 3) minus 3 points.
+ Loops in the conversations are reported against Y6t's mark of 10%.
+ If, for one W, F1 and F3 hold on all three seeds of a network, a plain short notebook stands in for the turn tags,
+ and the continuous stream costs nothing on these tests. If F1 fails at every W where F3 holds, the turn boundary
+ carries something a fixed window does not.
+
+PREDICTIONS (for each network, on every seed)
+ W = 32:  F1 10%.  F2 65%.  F3 70%.
+ W = 64:  F1 45%.  F2 40%.  F3 50%.
+ W = 128: F1 90%.  F2 15%.  F3 45%.
+ Some W stands in for the turn tags (F1 and F3 on all seeds): 40% for each network.
+
+ONE DECLARED REVISION
+ None (an eval of finished networks).
+
+COST
+ About 25 minutes of three L4s: about USD 1.
+
+NOTE 12 December 2026, 3:54 pm (after the first launch, before any score)
+ The selftest's first test asked the new stepper with 256 slots to step bit for bit as remember.py's. H and H-dt passed
+ every test and are scoring (crowd_probe4.py sha256 0f664bf6...). L2-dtU failed only that test: its T1 with 256 slots
+ repeated crowd probe 3 exactly (58.12%, 0.0%), the 32-slot notebook test passed with no difference at all, and the
+ short conversation ran; its job stopped there and scored nothing. The two steppers run the same code (only the ring
+ size is passed by name), so the difference is most likely the graphics card's own rounding in the circuit's sums.
+ The test now asks for the same answers, the same whole-number state (notes kept, positions, pauses) and the other
+ numbers within 1e-3, and shows remember.py's own stepper run twice beside it as the yardstick (crowd_probe4.py sha256
+ a2ad2b3e...). Nothing else in the file changes; L2-dtU is relaunched alone.

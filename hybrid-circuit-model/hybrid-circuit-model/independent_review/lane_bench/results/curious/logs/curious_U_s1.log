@@ -1,0 +1,7 @@
+[curious U s1] blk 10/60 picked=e3_dials4x4 mean5= 45.3% scores=[98.44, 19.92, 3.12, 100.0, 5.08, 4.3] (88s)
+[curious U s1] blk 20/60 picked=e6_reach    mean5= 65.8% scores=[100.0, 32.42, 1.56, 96.74, 98.44, 5.47] (201s)
+[curious U s1] blk 30/60 picked=e6_reach    mean5= 53.1% scores=[100.0, 28.91, 100.0, 31.77, 4.69, 4.69] (310s)
+[curious U s1] blk 40/60 picked=e2_labelled mean5= 29.5% scores=[1.56, 4.3, 100.0, 40.89, 0.78, 2.73] (420s)
+[curious U s1] blk 50/60 picked=e2_labelled mean5= 62.7% scores=[80.86, 34.77, 100.0, 96.48, 1.17, 4.3] (513s)
+[curious U s1] blk 60/60 picked=impossible  mean5= 39.5% scores=[2.34, 4.3, 100.0, 90.1, 0.78, 3.52] (615s)
+DONE curious U s1: mean5=39.54% imp_after1k=18.0% drift_ret=4 (615.4s)

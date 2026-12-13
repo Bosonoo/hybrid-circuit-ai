@@ -1,0 +1,14 @@
+Y1: H-dt THROUGH EVERY CONVERSATION MARK (y1_hdt.py; pass_marks_y1_hdt.txt). Both networks re-tested on the same computer.
+arm  seed | M1     M2 named/control  C1     T1 named/control  S1 words/finished  S2 session/rest, loops      | 60-turn naming by round       | new subj  held-out bits
+H    1    |  99.2 ok  84.9/ 0.4 ok      94.7 ok  78.2/ 0.4 ok      92.7/100.0 ok     74.3/ 88.9,  1.0 ok |  72.2  44.4  45.1  43.8  42.4 |  71.9    0.8734
+H    2    | 100.0 ok  88.3/ 0.0 ok      95.0 ok  76.5/ 0.0 ok      90.2/ 95.8 ok     74.3/ 88.9,  0.5 ok |  75.7  53.5  51.4  53.5  50.7 |  72.4    0.9183
+H    3    |  99.6 ok  86.8/ 0.4 ok      96.2 ok  79.1/ 0.0 ok      92.1/100.0 ok     66.0/ 68.1,  1.0 ok |  66.7  50.0  47.2  52.8  45.8 |  63.6    0.8635
+Hdt  1    |  99.6 ok  87.2/ 0.0 ok      95.2 ok  78.6/ 0.0 ok      92.8/100.0 ok     55.6/ 61.8,  0.5 ok |  55.6  45.8  43.8  41.7  44.4 |  60.1    0.8878
+Hdt  2    |  98.5 ok  89.4/ 0.0 ok      95.4 ok  78.2/ 0.0 ok      93.6/100.0 ok     84.7/ 85.4,  1.6 ok |  82.6  48.6  47.9  45.8  44.4 |  66.2    0.8595
+Hdt  3    |  99.2 ok  89.1/ 0.0 ok      95.5 ok  80.3/ 0.0 ok      96.6/ 95.8 ok     71.5/ 84.0,  3.6 ok |  72.2  49.3  43.8  42.4  38.2 |  71.5    0.8706
+
+seed 1: marks H passes that H-dt misses: none; 60-turn round 5: H-dt 44.4 vs H 42.4 (within 5 points)
+seed 2: marks H passes that H-dt misses: none; 60-turn round 5: H-dt 44.4 vs H 50.7 (not within 5 points)
+seed 3: marks H passes that H-dt misses: none; 60-turn round 5: H-dt 38.2 vs H 45.8 (not within 5 points)
+Y1: FAIL (prediction 70%)
+Reported, naming the subject after silences (new pairings): H s1: 1 s 87.2, 2 s 86.0, 5 s 82.3; H s2: 1 s 84.2, 2 s 84.2, 5 s 85.3; H s3: 1 s 88.3, 2 s 92.1, 5 s 88.3; Hdt s1: 1 s 85.7, 2 s 87.9, 5 s 89.8; Hdt s2: 1 s 90.6, 2 s 89.1, 5 s 91.7; Hdt s3: 1 s 88.3, 2 s 89.1, 5 s 89.1

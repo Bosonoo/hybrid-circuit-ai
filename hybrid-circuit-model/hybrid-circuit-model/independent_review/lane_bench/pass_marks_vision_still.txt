@@ -1,0 +1,44 @@
+PASS MARKS AND PREDICTIONS: C4, seeing things that don't move (vision_still.py)
+Written 12 December 2026, 4:20 am, by Gemini (copied from proposal_before_v1.md §C4 before any code or run).
+
+WHY
+- All six vision DAgger runs (vision.py, 3 seeds each of events and look+events) score V2s = 0% on targets already
+  present on screen at power-on: a still screen sends no change events, and one plain dense look cannot find a 4x4
+  target among grey windows.
+- On a real desktop, icons, buttons, and MS Paint tools sit still until interacted with. This must pass before v1.
+
+ARMS (all event GRU H=384, DAgger rising to 0.8 by update 1,000, 3,000 updates of 32 streams x 512 ticks, seed 1 first)
+- LK (look action): 6th output ("look"). When look fires, the retina's reference for the next tick shifts by 1 pixel in
+  a random cardinal direction (a microsaccade) and the per-pixel event cap rises from 4 to 16 on that tick (so a black
+  target 0.05 fires ~13 pulses vs a dark window 0.2 firing ~5-6). Teacher looks on the first 3 ticks after power-on,
+  and whenever 2 s (100 ticks) pass with no event and no target found.
+- LKL (LK + local front layer): LK plus a shared retinal front of 8 filters (5x5 conv + ReLU + 2x2 max-pool -> 2,048
+  features) feeding the GRU.
+- FL (no look action, local front): mode "look" (one full frame at power-on, then events) fed through the same 8 x 5x5
+  local front + 2x2 pool -> 2,048 features into the GRU.
+
+SELFTEST (must PASS before any training)
+1. Still screen with no look sends 0 events.
+2. Triggering look on a screen with a stationary target fires target-edge pulses > 8 (above normal cap 4), clearly
+   above dark-window edges.
+3. Closed-loop teacher on bench scores V2 >= 99%, V2s >= 99%, V3 = 100%, and quiet look rate <= 1.0 per 2 s.
+4. All 3 arms (LK, LKL, FL) match tick-by-tick vs window forward to < 1e-5 and train 2 updates with finite loss.
+
+MARKS (every seed tested; seeds 2 and 3 run for the best arm passing VS1)
+- VS1: V2s (targets present at power-on hit within 2 s) >= 90%.
+- VS2: V2 and V3 within 2 points of the event GRU's three-seed means (99.65% -> >= 97.65%; 98.59% -> >= 96.59%).
+- VS3 (LK and LKL): at most 1.0 look per 2 s in quiet stretches.
+
+PREDICTIONS (chance of passing)
+  LK passes VS1:  20%
+  LKL passes VS1: 45%
+  FL passes VS1:  55%
+  Passing arm keeps VS2: 70%
+
+ONE DECLARED REVISION
+- If LKL or FL reaches V2s = 70-90% with loss still falling at update 3,000, run 6,000 updates, nothing else changed.
+
+NOTE 4:25 am (Rule 8 — cap adjustment for Conv2d arms FL and LKL):
+- FL_s1 and LKL_s1 hit OutOfMemoryError at update 1 under --gpu-mem-gb 2.0 (Conv2d backward over 32x512=16,384 frames
+  needs ~2.4 GB). Archived logs as vision_still_FL_s1_oom_0423.log and vision_still_LKL_s1_oom_0423.log, and restarted
+  FL_s1 and LKL_s1 sequentially (--slots 1) with --gpu-mem-gb 2.8 alongside LK_s1 (~4.0 GB total VRAM). Nothing else changed.

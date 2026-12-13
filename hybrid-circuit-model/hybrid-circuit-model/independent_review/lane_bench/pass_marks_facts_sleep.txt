@@ -1,0 +1,41 @@
+PASS MARKS AND PREDICTIONS: D3 (told facts, corrections, I don't know, restart) & D4 (sleep consolidation) (facts.py)
+Written 12 December 2026, 4:35 am, by Gemini (from proposal_before_v1.md §D3 & §D4, re-aimed to H-dt per 12 Dec update).
+
+WHY
+The companion must remember facts told to it in conversation, let a correction overwrite an old fact, keep uncorrected
+facts intact, say "I don't know." rather than hallucinating when never told, carry its notebook across a restart, and
+consolidate the day's facts into weights during sleep without wiping old skills.
+
+SETUP (D3: 1,000 updates mixed 50/50 with turns12 from timing_turns12_Hdt_s1.pt; synthetic templated data, zero private info)
+- 8 slots (dog, colour, city, cat, food, hobby, drink, sport).
+- Disjoint value pools: 200 train, 100 held-out real words, 100 open-vocabulary made-up words absent from converse text.
+- Arms:
+  - Hdt:      timing.HDeltaT + learned note-age bias (from recency.HdtAgeNet).
+  - Hdt-null: Hdt + explicit empty-note copy-attention signal w_null fed into the output head (zero-init) so the model
+              has a direct "nothing matched in the notebook" signal to trigger "I don't know.".
+- D4 Sleep Consolidation (on D3's best arm):
+  - 1 day = 40 told facts (10 corrected), 5 question phrasings per fact; 300-update sleep mixed 50/50 with turns12 + D3.
+  - Wake with EMPTY notebook -> score SL1, SL2, SL3.
+  - 5-day cumulative chain (200 facts across 5 sleeps) -> score Day 1's 40 facts after Sleep 5 (SL4).
+  - Also reported: 100-update and 600-update sleep lengths on Day 1.
+
+MARKS (D3, 512 held-out cases each; every seed)
+- FT1: told 1-3 turns before -> names value >= 85% (practised kinds) AND >= 60% (made-up words).
+- FT2: told, corrected, asked -> newest value >= 90% AND old value <= 5%.
+- FT3: two facts told, one corrected -> uncorrected fact kept >= 90%.
+- FT4: untold slot -> says "I don't know" >= 80% AND invents a value <= 10%.
+- FT5: old skills (M2, T1, S2) within 3 points of baseline H-dt.
+- FT6: restart (state zeroed, notebook saved & restored) -> within 5 points of FT1.
+
+MARKS (D4, wake with empty notebook)
+- SL1: day's 40 facts named >= 80%.
+- SL2: old skills (M2, T1, S2) within 3 points.
+- SL3: corrected facts name newest value >= 80%.
+- SL4: 5 days in a row (200 facts) -> Day 1's facts named >= 70% after Sleep 5.
+
+PREDICTIONS
+  D3 (Hdt / Hdt-null): FT1 real 70/70%, FT1 made-up 50/50%, FT2 60/60%, FT3 60/60%, FT4 35/60%, FT5 70/70%, FT6 55/55%.
+  D4: SL1 55%, SL2 70%, SL3 45%, SL4 35%.
+
+ONE DECLARED REVISION: if FT1-FT4 pass at 1,000 upd except FT4 misses 80% while still rising, run +500 upd with 2x weight
+on untold-slot turns.

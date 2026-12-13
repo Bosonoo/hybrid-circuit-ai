@@ -1,0 +1,49 @@
+PASS MARKS AND PREDICTIONS: L2-dtW (l2_dtw.py), L2-dtU PRACTISED WITH A 128-NOTE NOTEBOOK
+Written Saturday 12 December 2026, 4:08 pm, by Claude (an AI assistant made by Anthropic), before l2_dtw.py has run
+anywhere. The owner asked to keep going (11:17 am) and said experiments could be added; this one costs about USD 5.
+
+WHY
+Crowd probe 4 (eval only) found that a notebook of just the last 128 heard characters (about one turn), with no turn
+boundaries, removes much of the fall in long conversations: H and H-dt keep follow-ups (T1 61.5-68.0%) and do better
+than keep_last_turn in 60-turn conversations on every seed. L2-dtU, the circuit for v1, was never practised with so
+short a notebook: with 128 notes its follow-ups fall to 44-47% (53-58% with its 256), under the 50% mark, while its
+60-turn naming in rounds 2-5 rises (seed 3: 44.5% -> 59.1%; seeds 1 and 2 still running as this is written). Can a
+little practice with the short notebook bring the follow-ups back, keeping the gain? If so, v1 can have a plain short
+notebook in one continuous stream, with no turn tags.
+
+WHAT RUNS (Modal NVIDIA L4s, one for each run)
+- From L2-dtU's finished 12-turn networks (layered_turns12_dtu_L2_s<seed>.pt), seeds 1-3, two arms:
+    notes = 128  the notebook keeps the last 128 heard characters in practice and in talking (remember.NOTES = 128,
+                 and every remember.Stepper gets 128 slots);
+    notes = 256  the control: the same practice with the plain 256-note notebook.
+- Practice: the 12-turn stage's runs, an eighth of turns typed unevenly (as L2-dtU practised), fresh draws; 350
+  updates of 128 runs (2 passes), lr 0.005 with layered.py's cosine, S drawn from 2 and 4, chunks of 8 rows. The same
+  draws for both arms.
+- Then, for each network: layered.eval_stage with its own notebook (remember.py's conversation marks), held-out bits
+  before and after with its own notebook, and crowd probe 4's T1 and 60-turn conversation of 60 different questions
+  with 128 notes (the control also with 256; T1 with both for both).
+- The selftest first (l2_dtw.py check): with 128 notes, stepping one character at a time matches practice's
+  all-at-once logits on 12-turn runs past 148 heard characters (64-bit, within 1e-9, S = 4 and 2); practice's logits
+  do change with the window; every remember.Stepper has 128 slots; one update of L2-dtU on the longest chunk runs,
+  with its time and memory. Nothing trains unless it passes.
+
+WHAT IS MEASURED, AND HOW IT WILL BE READ (for each seed)
+ P1: the 128-note network passes T1 with 128 notes (follow-up naming >= 50% and >= 3x its control).
+ P2: its 60-turn naming with 128 notes, rounds 2-5 (mean), is at least L2-dtU's keep_last_turn (crowd probe 3) minus
+     3 points.
+ P3: it passes remember.py's conversation marks with its own 128 notes (l2_dt.conversation_marks: M1 >= 75, M2 >= 50
+     and >= 3x control, C1 >= 90, T1 >= 50 and >= 3x control, S1 >= 90/90, S2 naming >= half of fresh, loops <= 10),
+     and its held-out bits are within 0.03 of the control's.
+ P4: its T1 with 128 notes is at least 5 points above the control's T1 with 128 notes (the practice with the short
+     notebook, not more practice alone, brings the follow-ups back).
+ L2-dtW PASSES if P1-P4 hold on all three seeds: a short notebook, practised with, is a fix for v1.
+
+PREDICTIONS (on every seed)
+ P1: 55%.  P2: 65%.  P3: 50%.  P4: 65%.  L2-dtW passes: 25%.
+
+ONE DECLARED REVISION
+ None planned. If one is needed, it is written here, with the time, before it runs.
+
+COST
+ Six runs of about 35-45 minutes on an L4 (practice about 15-25 minutes, the tests about 20): about USD 5. The
+ spending so far is about USD 73 of the owner's USD 100.

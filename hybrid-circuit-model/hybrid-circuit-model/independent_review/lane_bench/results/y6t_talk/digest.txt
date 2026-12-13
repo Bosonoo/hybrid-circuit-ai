@@ -1,0 +1,15 @@
+Y6t: A DAY OF TALK (y6_talk.py; pass_marks_y6t_day_of_talk.txt). Eval only; both networks on Modal CPUs.
+arm  seed | session 1 s: named loops words | day session: named loops words | follow-up named/control at 1 s, 1 min, 5 min, 30 min | after Hello + 30 min / from rest | marks a b c
+H    1    |  72.9   1.6  91.8 |  50.0   3.6  92.9 |  76.5/ 0.0   47.0/ 0.0   38.0/ 0.0   13.7/ 0.0 |  51.3 /  86.8 | x x x
+H    2    |  74.3   1.0  93.0 |  47.2   0.5  92.0 |  77.8/ 0.4   48.3/ 0.0   29.5/ 0.0    0.0/ 0.0 |   1.1 /  86.0 | x x x
+H    3    |  64.6   1.6  94.4 |  56.2   0.5  95.4 |  81.6/ 0.0   76.1/ 0.0   74.8/ 0.0   74.8/ 0.0 |  85.3 /  88.3 | x ok ok
+Hdt  1    |  55.6   3.1  91.1 |  53.5   0.5  91.2 |  78.6/ 0.0   79.5/ 0.0   80.3/ 0.0   79.9/ 0.0 |  91.7 /  89.4 | ok ok ok
+Hdt  2    |  82.6   1.0  95.2 |  84.0   2.1  94.7 |  80.8/ 0.0   79.9/ 0.0   80.3/ 0.0   80.3/ 0.0 |  85.7 /  91.7 | ok ok x
+Hdt  3    |  75.7   4.7  95.4 |  72.2   2.1  94.9 |  79.9/ 0.0   79.9/ 0.0   79.5/ 0.0   79.5/ 0.0 |  86.4 /  90.9 | ok ok ok
+
+H: Y6t FAIL (a [False, False, False], b [False, False, True], c [False, False, True])
+Hdt: Y6t FAIL (a [True, True, True], b [True, True, True], c [True, False, True])
+H-dt better than H on the follow-up after 30 min, every seed: yes
+H s1 hidden-number change after an answer: 1 s 0.4405, 30 min 0.4316 (mean |h| 0.4906)
+H s2 hidden-number change after an answer: 1 s 0.4235, 30 min 0.4191 (mean |h| 0.4927)
+H s3 hidden-number change after an answer: 1 s 0.4593, 30 min 0.469 (mean |h| 0.4654)

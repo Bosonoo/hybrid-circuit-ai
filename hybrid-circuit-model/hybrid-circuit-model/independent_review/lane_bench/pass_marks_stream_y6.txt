@@ -1,0 +1,111 @@
+PASS MARKS AND PREDICTIONS: Y6, A DAY IN THE STREAM (stream_day.py), TOY BENCH
+Written Saturday 12 December 2026, 2:35 am, by Claude (an AI assistant made by Anthropic), before stream_day.py has
+run anywhere. The owner (1:50 am): the pet should live in "a consistent stream" with no data chunking, and time while
+the owner is away should be a goal. Runs on Modal.
+
+WHY
+Every network in this project so far was trained on short windows that start from rest. A pet lives in one stream
+that never restarts. It talks, waits through silences from a fraction of a second to half an hour, and talks again,
+and its state carries everything in between. Two questions:
+- Does a network trained on fresh windows still work in a stream that is never reset: at the end of a day, after
+  long silences, and soon after another exchange?
+- Does training on one continuous stream (state carried from each window into the next) fix whatever breaks?
+
+THE TOY
+- Beats of 20 ms (lane_bench's).
+  - Lanes in (12): 8 symbol lanes (the owner typing), a "your turn" lane, a "point" lane, and the x and y of a target.
+  - Out (11): 8 symbols and quiet (one choice a beat), and two pointer dials.
+- Two skills, mixed in the same stream:
+  - Talk (60% of exchanges): the owner types a word of 2-4 symbols (of 8), one a beat. Then the your-turn lane is high
+    for as many beats as the word has symbols, and the network must type the word back. Right = every symbol right.
+  - Point (40%): a target (x and y between 0.15 and 0.85) is shown for 3 beats with the point lane high. Then the
+    your-turn lane is high for 6 beats and the dials must show the target. Hit = both dials within 0.08 at the 6th
+    beat.
+  - Outside its turns the network must choose quiet.
+- Silences between exchanges, in the test day: 40% short (0.2-5 s), 35% medium (5 s-2 min, log-uniform), 25% long
+  (5-30 min, log-uniform).
+- The day: 256 streams of 2 hours each (360,000 beats), started from rest, never reset, and every beat simulated (no
+  skipping). About 25 exchanges a stream.
+- The fresh test (F): 1,024 exchanges, each in its own window from rest after 0-1 s of silence (how the fresh arms
+  train).
+
+THE ARMS
+- All arms: 256 inner points; lane_bench's CircuitNet and GRUNet; Adam with lane_bench's learning rates, schedule and
+  clipping; 3,000 updates of 64 rows.
+- C: the circuit, fresh windows. Each window starts from rest: 0-1 s of silence, one exchange, 10 quiet beats.
+- CS: the circuit, one stream.
+  - State is carried from window to window.
+  - Before each exchange comes a silence: 50% 0.2-5 s, 30% 5-60 s (log-uniform), 20% 60 s. All rows of an update get
+    the same length.
+  - The last 1 s of silence, the exchange and 10 quiet beats are trained. The rest of the silence is simulated beat by
+    beat without gradients.
+  - Each row restarts from rest with chance 1% an update (a power cycle now and then).
+- G: the GRU, fresh windows (as C).
+- GS: the GRU, one stream (as CS).
+- The circuit takes 2 steps a beat (10 ms each) in training and in testing (lane_bench mixes 2 and 4 in training).
+- Seeds 1, 2 and 3 for every arm: 12 runs.
+- Selftest first (stream_day.py check). Nothing trains unless it passes:
+  - the windows and the day carry the right lanes and answers;
+  - the day's silences follow the mixture above;
+  - scoring gives a perfect player 100% and no typing, a mute player no words and no typing, and a chattering player
+    typing in every silent minute;
+  - every arm trains a few updates with a finite loss, and a stream arm's state carries over between updates.
+
+MARKS (per arm and seed; both skills where a score is named)
+ Y6a (learned the skills): F >= 90% words right and >= 90% hits.
+ Y6b (no drift): exchanges in the day's last 30 minutes score at least the first 30 minutes' score minus 3 points.
+ Y6c (silence-proof): exchanges right after 5-30 min silences score at least F minus 5 points.
+ Y6d (no interference): exchanges right after short silences (under 5 s) score at least F minus 5 points.
+ Y6e (quiet): the network types in no more than 1% of silent minutes (whole minutes of the day without an exchange).
+ An arm passes Y6 on a seed when it passes all five.
+ Reported, not marked: scores by quarter hour and after medium silences; typing beats an hour (in silences, and while
+ the owner types); pointing error; how far the state moves in 30 minutes of silence from rest, and F from there; time
+ per update.
+
+PREDICTIONS (chance that an arm passes Y6 on seed 1)
+ C   25%
+ CS  45%
+ G   30%
+ GS  75%
+ Continuous training (CS against C, GS against G) raises the score after long or after short silences by at least 5
+ points, in at least one of the two families: 70%.
+
+ONE DECLARED REVISION
+ If an arm misses only Y6a, with F between 80% and 90% and its loss still falling at update 3,000, that arm runs 6,000
+ updates. Nothing else changes.
+
+NOT COVERED
+ This is the toy-bench version. The conversation version (the real talk data, now also on Modal) comes after it.
+
+COST
+ 12 runs on Modal NVIDIA L4s: about USD 5-8 of the owner's Modal credit.
+
+NOTE ADDED 3:12 am (the declared revision, triggered as written)
+- Arm C at 3,000 updates, all three seeds: F words right 86.8, 87.5 and 89.7% (hits 100%), loss still falling at
+  update 3,000 (for example 0.22 -> 0.18 -> 0.13 over the last 500 updates on seed 3). On the day, every seed passes
+  Y6b, Y6c, Y6d and Y6e and misses only Y6a.
+- So arm C runs 6,000 updates (seeds 1, 2 and 3; results tagged _u6000). Nothing else changes. The 3,000-update
+  results are kept and reported.
+- Seen so far, for the record: G passes everything on seeds 1 and 3 (99.96-100% all day, no typing in 26,877 silent
+  minutes); GS is still training.
+
+NOTE ADDED 3:22 am (the declared revision, triggered again as written)
+- Arm GS at 3,000 updates, seed 1: F 88.0% words and 84.1% hits (both 80-90%), loss still falling at update 3,000
+  (0.0010 -> 0.0002 over the last 250 updates). On the day it scores 100% on both skills everywhere and never types
+  out of turn, so it misses only Y6a. Seed 2 passes everything (F 98.3 / 94.6; day 99.98 / 99.88). Seed 3 is still
+  running.
+- So arm GS runs 6,000 updates too (seeds 1, 2 and 3; tagged _u6000; on Modal CPUs, as its first runs were).
+  Nothing else changes.
+- Seen for the record: GS's F is measured from a zero state after 0-1 s of silence, which a stream arm meets only
+  after its rare power cycles (1% of rows an update). After 30 minutes of silence from rest, the same network scores
+  100% on F (seed 1). The marks stay as written.
+
+NOTE ADDED 4:10 am (the declared revision, a third time, as written; and a result worth flagging)
+- Arm CS at 3,000 updates, seed 1: F 86.5% words and 98.0% hits, loss still falling (0.23 -> 0.18 over the last 500
+  updates). On the day it passes Y6b-Y6e and misses only Y6a. So arm CS runs 6,000 updates too (seeds 1-3, tagged
+  _u6000). Nothing else changes.
+- Arm C at 6,000 updates so far: seed 1 passes everything. Seed 2 passes Y6a (F 98.9 / 100) but fails Y6b, Y6c and
+  Y6d: the day's exchanges score 75.5% words and 86.7% hits, after long silences 78.6 / 84.3. Yet F from the state
+  that 30 minutes of silence leaves after rest is 98.7 / 100. At 3,000 updates the same seed passed Y6b-Y6e. So the
+  extra training on fresh windows left state that outlasts silences and carries the earlier exchanges into later
+  ones. Training on fresh windows never shows the network such a state.

@@ -1,0 +1,41 @@
+PASS MARKS AND PREDICTIONS: Y6t FOR THE CIRCUITS (y6t_circuit.py), A DAY OF TALK FOR L2 AND L2-dt, EVAL ONLY
+Written Saturday 12 December 2026, 11:48 am, by Claude (an AI assistant made by Anthropic), before y6t_circuit.py has
+run anywhere and before any L2-dt result exists (L2-dt's training started on Modal at 11:45 am).
+
+WHY
+Y6t (pass_marks_y6t_day_of_talk.txt, results/y6t_talk/) found that H-dt keeps the thread across turns minutes to
+half an hour apart and H loses it on two seeds of three. The circuit L2 steps through every silent character as H
+does; L2-dt (pass_marks_l2dt.txt) takes no step in a silence and reads the elapsed time, as H-dt does. Does the
+circuit follow the same pattern over a day of talk? For a companion that is always on, this is the test that matters.
+
+WHAT RUNS (nothing trains; Modal, NVIDIA L4)
+- y6_talk.py's three tests and its stepping, unchanged:
+  A the 12-turn day session (quiet before turns 2-12: 1 s, 5 min, 0.5 s, 20 min, 2 s, 1 min, 30 min, 3 s, 10 min,
+    1 s, 15 min) against the same session with 1 s before every turn;
+  B the follow-up after 1 s, 1 min, 5 min and 30 min of quiet, with T1's control;
+  C a new-pairing question after "Hello!" and 30 minutes of quiet, against the same question from rest.
+- L2 seeds 2 and 3 (layered_turns12_L2_s2/s3.pt, on Modal; seed 1's network is on the PC only): every silent
+  character is stepped, as H's were (up to 90,000 in a row).
+- L2-dt seeds 1, 2 and 3, once trained: a silence is added to its count at once, the same as stepping it one
+  character at a time (the selftest checks this), as for H-dt.
+- The selftest (y6t_circuit.py check) runs first in every job.
+
+MARKS (Y6t's, unchanged; per network, on every seed run)
+ Y6t-a: in the day session, naming at least 90% of its naming in the 1-s session; loops at most 10%; at least 90%
+        real words.
+ Y6t-b: the follow-up after 30 minutes names the subject at least T1-at-1-s minus 10 points, and at least 3 times
+        as often as the control.
+ Y6t-c: naming after "Hello!" and 30 minutes at least M2-from-rest minus 5 points.
+ A network passes when it passes all three on every seed run (L2-dt: 1, 2, 3; L2: 2, 3).
+ Reported, not marked: naming turn by turn in the day session; Test B at 1 and 5 minutes; for L2, how far 1 s and
+ 30 minutes of quiet move its layer voltages (mean absolute change, layers 1 to 4).
+
+PREDICTIONS
+ L2-dt passes Y6t on all three seeds: 45%.
+ L2 fails Y6t on both seeds 2 and 3: 85%.
+ L2-dt names more than L2 in the follow-up after 30 minutes, on both seeds 2 and 3: 85%.
+
+ONE DECLARED REVISION
+ None (an eval of finished networks). L2-dt gets this test whatever its own marks say. If pass_marks_l2dt.txt's
+ declared revision is used (the elapsed-time input capped at 1 s), this test is run both ways and both are reported;
+ these marks judge the network as trained, uncapped.

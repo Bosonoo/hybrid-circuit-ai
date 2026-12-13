@@ -1,0 +1,10 @@
+LAYERED CIRCUIT L2 (two gates a node), SEEDS 2 AND 3 ON MODAL (layered.py, sha256 51fb63fe...; pass_marks_layered.txt)
+seed stage    | M1     M2/ctrl      C1     new subj  T1/ctrl      S2 in/fresh (ratio)  loops  S1 words/fin | held-out | s/upd | peak GB
+2    turns    |  99.2   73.2/0.00   95.1   61.4      49.6/0.00   56.9/ 71.5 ( 79.6%)   7.29   95.4/ 99.5 | 1.2069 | 1.083 | 2.81
+2    turns12  |  99.2   74.3/0.38   96.1   64.9      55.6/0.00   63.9/ 80.6 ( 79.3%)   5.73   95.0/100.0 | 1.1895 | 3.023 | 2.86
+3    turns    |  98.9   77.4/0.00   95.4   66.7      45.7/0.00   62.5/ 85.4 ( 73.2%)   5.73   95.2/ 97.9 | 1.2286 | 1.085 | 2.73
+3    turns12  |  98.9   75.8/0.38   95.4   66.7      58.1/0.43   70.1/ 82.6 ( 84.9%)   6.25   94.9/ 99.5 | 1.2127 | 2.975 | 2.81
+
+seed 2 after the 12-turn stage: M1 ok, M2 ok, C1 ok, T1 ok, S1 ok, S2_naming ok, S2_loops ok -> passes everything
+seed 3 after the 12-turn stage: M1 ok, M2 ok, C1 ok, T1 ok, S1 ok, S2_naming ok, S2_loops ok -> passes everything
+Seed 1 (the PC, 12 Dec 3:17 am): M1 98.87, M2 85.28/0.0, C1 96.27, T1 64.96/0.0, S2 62.5/68.06 (91.8%), loops 3.12, S1 94.27/99.48 -> passes everything.

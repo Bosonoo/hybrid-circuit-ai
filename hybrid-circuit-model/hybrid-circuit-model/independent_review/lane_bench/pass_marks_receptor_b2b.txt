@@ -1,0 +1,49 @@
+PASS MARKS AND PREDICTIONS: B2b, THE RECEPTOR BANK AND FOUR GATES WITH MORE PRACTICE
+Written Friday 11 December 2026, 4:17 pm, by Claude (an AI assistant made by Anthropic), after B2's seed 1 and before
+its seeds 2 and 3 have finished (they are running; no result of theirs has been seen). Runs on Modal, as B2 does, with
+the owner's go-ahead to use the account's credit to speed things along.
+
+WHY
+B2's seed 1 (results/receptor/, 1,500 updates, unseen 3-symbol words, final weights):
+ e2.level    arm 0 3.32   RB 54.69   G4 65.23   SG 2.93
+ e2.pulse    arm 0 1.95   RB 75.39   G4 2.34    SG 1.37
+ e2.binary   arm 0 42.58  RB 87.11   G4 39.65   SG 26.76
+ e2.labelled arm 0 96.68  RB 95.31   G4 93.55   SG 88.09
+The arms that helped were still climbing at the end (the check every 100 updates, at 1,000 and 1,500): RB on e2.level
+25.39 -> 57.03, G4 on e2.level 33.2 -> 65.62, RB on e2.pulse 42.97 -> 73.44, RB on e2.binary 75.78 -> 82.42. B2's own
+declared revision (RB 60-90% on e2.level) did not trigger, at 54.69. The question for v1's input design: with the
+practice copy-typing needed (4,000 updates), does a level-carrying wire with a bank reach the GRU's 98.6-100%, and do
+the bank and four gates add up?
+
+THE TEST
+- receptor_b2b.py (this folder) adds one arm to receptor.py without changing it. Arms:
+   0     lane_bench.CircuitNet as it is, 256 inner points
+   RB    the receptor bank, 256 inner points, as in B2
+   G4    four gate signals a node, links matched to arm 0's within 2%, as in B2
+   RBG4  both: G4's inner points, with the receptor bank on top (8 rising gate signals per input lane, thresholds
+         (k + 0.5) / 8, gain 12, learnable)
+- Tasks: e2.level, e2.pulse, e2.binary, and e2.labelled as the no-harm check.
+- 4,000 updates; otherwise step 1's recipe exactly (fixed start, batch 128, a check every 100 updates, averaged
+  weights scored too). Seeds 1, 2 and 3. 48 runs. Scores as in B2 (unseen 3-symbol words, final weights).
+- Selftest before any run: RBG4's other numbers equal G4's at the same size, its bank's thresholds are (k + 0.5) / 8,
+  and its link count is G4's plus the bank's.
+
+MARKS (every seed, at 4,000 updates)
+ L90:   some arm reaches at least 90% on e2.level.
+ P90:   some arm reaches at least 90% on e2.pulse.
+ B90:   some arm reaches at least 90% on e2.binary.
+ STACK: RBG4 beats both RB and G4 on e2.level.
+ Nb:    every arm that passes L90, P90 or B90 loses no more than 3 points against arm 0 on e2.labelled.
+
+PREDICTIONS
+ L90                                          50%
+ P90                                          45%
+ B90                                          55%
+ STACK                                        40%
+ Nb                                           70%
+ arm 0 stays under 10% on e2.level            85%
+
+NO REVISION. No further arm or longer run is added to this test after its results are seen.
+
+COST
+ 48 runs of about 30 minutes on 2-core CPU containers: about USD 3. This test stops at USD 8.

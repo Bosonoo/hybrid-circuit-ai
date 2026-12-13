@@ -1,0 +1,68 @@
+PASS MARKS AND PREDICTIONS: L2-dt (l2_dt.py), THE LAYERED TWO-GATE CIRCUIT WITH H-dt'S TREATMENT OF TIME
+Written Saturday 12 December 2026, 11:36 am, by Claude (an AI assistant made by Anthropic), before l2_dt.py has run
+anywhere (its selftest included). The owner asked to keep going (11:17 am) and set the Modal limit at $100.
+
+WHY
+L2 (layered.py, two gates a node) passes every conversation mark on three seeds, but after a pause it forgets:
+Gemini's timing card on seed 1 (results/timing/timing_layered_L2_s1.json) has it naming the subject of a new pairing
+in 85.3% of answers with no pause, 84.2% after 20 s and 30.6% after 60 s (follow-ups 66.2% -> 52.1% -> 20.5%).
+Its capacitors reach at most 2 s and it steps through every silent character, so a long pause drains it.
+H-dt, the GRU that takes no step in silence and is told the elapsed time when the next character comes, holds
+87.9-91.7% at 60 s. A companion that waits for its person needs to hold across pauses. L2-dt asks whether the
+circuit, given the same treatment of time, keeps every conversation mark L2 passed and holds after a minute.
+
+WHAT CHANGES FROM L2 (and nothing else)
+1. A silent character takes no step: every voltage, note and pointer is held unchanged until the next heard
+   character. Training takes the silences out of each run exactly as timing.HDeltaT.compress_batch does.
+   (In hardware terms the circuit is clocked by events: between characters nothing charges or leaks.)
+2. One more input node, the elapsed-time input: during the substeps of a heard character it is driven with
+   k_dt * log(k + 1) / log(51), k = silent characters before that character (H-dt's feature, divided by log(51)
+   so the practised 1-50 silent characters, 20 ms to 1 s, span 0 to 1 as a character input does). It joins the
+   character inputs in every layer (rising gates only). k_dt is learned. About 2,300 more active parameters
+   (0.1% of L2's 2,087,054); the selftest prints the exact count.
+Unchanged: layers, width 262, two gates a node, capacitances up to 2 s, the 256-note notebook and copy path, the
+recipe (1,750 updates of 1-3-turn runs at lr 0.02 then 350 of 12-turn runs at lr 0.005, S drawn from 2 and 4,
+batches of 128, chunks of 32 and 8 as for L2 seeds 2 and 3) and the tests (layered.eval_stage after each stage).
+
+WHAT RUNS (Modal, one NVIDIA L4 each)
+- The selftest first (l2_dt.py check): compress() equals HDeltaT.compress_batch; stepping one character at a time
+  (silences counted, not stepped) matches training's all-at-once logits past 256 notes at S = 2 and 4 (64-bit
+  within 1e-9, 32-bit within 1e-3); remember.Stepper and timing.TimingStepper agree; 60 s of silence changes no
+  voltage, note or pointer; the loss is finite and dt_gain gets a gradient. Nothing trains unless it passes.
+- L2-dt seeds 1, 2 and 3 at once, each judged on its own. After training: timing.py's card (pauses 0, 1, 5, 20 and
+  60 s before "A:", follow-ups after the same pauses, slow typing) and Y1's 60-turn session.
+- The comparison: the same card and 60-turn session for the plain L2 networks of seeds 2 and 3 (stepped through
+  every silent character at S = 4, as Gemini's probe did; code copied from probes_10_11_dec/layered_timing_eval.py).
+  Seed 1's L2 card is Gemini's from this PC.
+
+MARKS (every seed, after the 12-turn stage)
+ D1 Conversation: every mark L2 passed, as written: M1 >= 75%; M2 >= 50% and >= 3x its control; C1 >= 90%;
+    T1 >= 50% and >= 3x its control; S1 >= 90% real words and >= 90% finished; S2 naming in session >= half of
+    naming from rest; S2 loops <= 10%.
+ D2 A minute's pause: naming the subject of a new pairing after 60 s within 5 points of naming with no pause, and
+    naming in follow-ups after 60 s within 5 points of follow-ups with no pause (timing.py's card).
+ Reported, not marked: 1, 5 and 20 s; new subjects; slow typing (gaps inside the question were never practised;
+ H-dt fell to 46-74% there and L2 to 61%); the 60-turn session by round; held-out bits (the compressed runs leave
+ out the character after each silence, so not strictly comparable with L2's 1.18-1.21); time an update.
+
+PREDICTIONS
+ D1 on all three seeds: 60%. D2 on all three seeds: 80%. Both on all three (L2-dt passes): 50%.
+ L2 seeds 2 and 3 also lose most of their naming at 60 s (below 50% for new pairings): 80%.
+
+ONE DECLARED REVISION
+ If D2 fails on a seed while naming at 1-20 s holds (within 5 points of 0 s), the elapsed-time input is capped at
+ the practised maximum (50 silent characters, 1 s) inside the network and the card is re-run on the same networks.
+ Training never goes past 1 s, so the cap changes nothing the networks learned; only longer pauses are read as 1 s.
+ Both cards would be reported.
+
+NOTE 11:45 am (the first selftest, before any training)
+- The first selftest (11:38 am, l2_dt.py sha256 c7b3a274...) failed one check: in 64-bit, stepping one character at
+  a time and training's all-at-once pass differed by up to 9.8e-9 (S = 4) and 1.2e-8 (S = 2) in the logits, against
+  the 1e-9 written above. Every other check passed (32-bit gap 2.1e-5; the steppers agree; 60 s of silence changes
+  nothing; dt_gain gets a gradient; 2,089,285 active parameters against L2's 2,087,054, +2,231).
+- A control (l2dt_parity_control.py) ran the same check on layered.py's own L2 on the same runs: 6.2e-15. So the
+  gap was L2-dt's own. Cause: compress() rounded log(k + 1) to 32 bits for training, while stepping takes it in
+  64 bits from its count.
+- Fixed: compress() now hands over the counts k, and both paths take log(k + 1) the same way, in the network's own
+  precision (l2_dt.py sha256 e6f69d8c...). Nothing else changed. The tolerance stays at 1e-9. Each training run
+  re-runs the selftest first and trains only if it passes.

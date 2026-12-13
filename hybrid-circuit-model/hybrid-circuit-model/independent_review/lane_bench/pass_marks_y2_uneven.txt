@@ -1,0 +1,45 @@
+PASS MARKS AND PREDICTION: Y2, UNEVEN TYPING, PRACTISED (y2_uneven.py)
+Written Saturday 12 December 2026, 3:25 am, by Claude (an AI assistant made by Anthropic), before y2_uneven.py has run
+anywhere. The marks and the prediction are proposal_before_v1.md's (Y2). The owner approved running proposals on
+Modal (12 December, 2:08 am: "you can add stuff if you want").
+
+WHY
+A person types unevenly: 100-300 ms between keys is normal. H-dt, the candidate for v1's core (Y1: it keeps every
+conversation mark H keeps), named the subject in only 46-74% of new pairings when the question arrived with
+20-200 ms gaps between characters, against 85-91% when typed evenly. It never practised uneven typing.
+
+WHAT RUNS
+- Arm HdtU: H-dt trained again with timing.py's own recipe (train_hdt), with one change:
+  - on a quarter of practice turns, every character of the question line ("Q: ...\n") is followed by 0-9 silent
+    characters (20-200 ms between characters), drawn uniformly, as timing.py's slow-typing test draws them;
+  - nothing else changes: the same text, runs, stages (1,750 updates of 1-3 turns at lr 0.002, then 350 of 1-12
+    turns at lr 0.0005), batch 128, chunks, clipping and schedule.
+- Seeds 1, 2 and 3.
+- Comparison: the original H-dt checkpoints (timing_turns12_Hdt_s1..3.pt), re-tested on the same kind of computer.
+- Both are tested with timing.py's own test (eval_model_timing, as eval_hdt runs it): new-pairing naming at pauses
+  0, 1, 5, 20 and 60 s, follow-ups, new subjects, and slow typing (0-9 silent characters between the question's
+  characters).
+- Selftest first (y2_uneven.py check). Nothing trains unless it passes:
+  - about a quarter of turns get gaps, only inside question lines, 0-9 at a time;
+  - with the gaps taken out, a run is exactly a run timing.py would make;
+  - H-dt's training view of such a run (compress_batch) reads the gaps as elapsed time;
+  - two updates train with a finite loss.
+
+MARKS (every seed)
+ Y2a: HdtU's naming with uneven typing is within 5 points of its naming with even typing (0 s pause).
+ Y2b: HdtU's naming with even typing (0 s) and after the 60 s pause is at least H-dt's minus 2 points (same seed).
+ Y2 passes when Y2a and Y2b pass on every seed.
+ Reported: follow-ups, new subjects, loops and real words at every pause; time per update.
+
+PREDICTION
+ Y2 passes: 65% (the proposal's).
+
+ONE DECLARED REVISION
+ None.
+
+NOTE ADDED 3:30 am (selftest)
+- The first selftest run failed one check: it compared runs as decoded text, and the vocabulary's decoding does not
+  give back every character exactly. The check now compares the encoded symbols, which is what turns.py builds.
+  Nothing in the training changed. Second run: all checks pass (465 of 1,843 turns uneven, 25.2%; gaps 0-9, mean
+  4.51; no silence inside an answer; two updates train with a finite loss).
+- Training queued on Modal at 3:30 am (three NVIDIA L4s, one per seed). The original H-dt re-test runs alongside.

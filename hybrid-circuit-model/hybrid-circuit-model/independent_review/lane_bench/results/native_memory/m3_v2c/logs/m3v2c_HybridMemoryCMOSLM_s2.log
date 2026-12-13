@@ -1,0 +1,56 @@
+[M3v2c HybridMemoryCMOSLM turns s2] active_params=1,955,878 upd=0->1750 lr=0.02 chunk=32
+  21:44:52 upd   50/1750 bpc=4.5328 5.02s/upd peak=2.84GB
+  21:48:26 upd  100/1750 bpc=3.5302 4.66s/upd peak=2.84GB
+  21:52:48 upd  150/1750 bpc=2.9218 4.85s/upd peak=2.84GB
+  21:56:24 upd  200/1750 bpc=2.5262 4.71s/upd peak=2.84GB
+  22:00:38 upd  250/1750 bpc=2.2415 4.79s/upd peak=2.84GB
+  22:04:36 upd  300/1750 bpc=2.0302 4.78s/upd peak=2.84GB
+  22:08:58 upd  350/1750 bpc=1.8593 4.85s/upd peak=2.84GB
+  22:12:36 upd  400/1750 bpc=1.7211 4.79s/upd peak=2.84GB
+  22:16:49 upd  450/1750 bpc=1.6260 4.82s/upd peak=2.84GB
+  22:20:22 upd  500/1750 bpc=1.5638 4.76s/upd peak=2.84GB
+  22:24:11 upd  550/1750 bpc=1.4830 4.75s/upd peak=2.84GB
+  22:27:17 upd  600/1750 bpc=1.4377 4.66s/upd peak=2.84GB
+  22:30:57 upd  650/1750 bpc=1.4074 4.64s/upd peak=2.84GB
+  22:34:08 upd  700/1750 bpc=1.3468 4.58s/upd peak=2.84GB
+  22:37:53 upd  750/1750 bpc=1.3377 4.58s/upd peak=2.84GB
+  22:40:57 upd  800/1750 bpc=1.2936 4.52s/upd peak=2.84GB
+  22:44:38 upd  850/1750 bpc=1.2840 4.51s/upd peak=2.84GB
+  held_out_bits @ upd 875: 1.3334
+  22:47:51 upd  900/1750 bpc=1.2478 4.48s/upd peak=2.84GB
+  22:51:28 upd  950/1750 bpc=1.2254 4.47s/upd peak=2.84GB
+  22:54:47 upd 1000/1750 bpc=1.2191 4.45s/upd peak=2.84GB
+  22:58:29 upd 1050/1750 bpc=1.2157 4.45s/upd peak=2.84GB
+  23:01:45 upd 1100/1750 bpc=1.1865 4.42s/upd peak=2.84GB
+  23:05:50 upd 1150/1750 bpc=1.1825 4.44s/upd peak=2.84GB
+  23:09:19 upd 1200/1750 bpc=1.1591 4.43s/upd peak=2.84GB
+  23:13:28 upd 1250/1750 bpc=1.1630 4.45s/upd peak=2.84GB
+  23:16:55 upd 1300/1750 bpc=1.1514 4.44s/upd peak=2.84GB
+  23:20:52 upd 1350/1750 bpc=1.1503 4.45s/upd peak=2.84GB
+  23:24:23 upd 1400/1750 bpc=1.1367 4.44s/upd peak=2.84GB
+  23:28:19 upd 1450/1750 bpc=1.1217 4.45s/upd peak=2.84GB
+  23:31:40 upd 1500/1750 bpc=1.1350 4.44s/upd peak=2.84GB
+  23:35:23 upd 1550/1750 bpc=1.1193 4.44s/upd peak=2.84GB
+  23:38:42 upd 1600/1750 bpc=1.1186 4.43s/upd peak=2.84GB
+  23:42:34 upd 1650/1750 bpc=1.1167 4.43s/upd peak=2.84GB
+  23:45:50 upd 1700/1750 bpc=1.1129 4.42s/upd peak=2.84GB
+  23:49:27 upd 1750/1750 bpc=1.1102 4.42s/upd peak=2.84GB
+  held_out_bits @ upd 1750: 1.2070
+[M3v2c turns s2] M1=99.25% M2=70.57% NS=63.16% T1=37.61% S2=68.06/72.22(94.2%) loops=11.98% eng_slots=96.0/96
+[M3v2c HybridMemoryCMOSLM turns12 s2] active_params=1,955,878 upd=0->350 lr=0.005 chunk=8
+  00:04:39 upd   50/350 bpc=1.1345 11.90s/upd peak=3.31GB
+  00:13:32 upd  100/350 bpc=1.0765 11.28s/upd peak=3.32GB
+  00:23:32 upd  150/350 bpc=1.0850 11.52s/upd peak=3.45GB
+  held_out_bits @ upd 175: 1.2001
+  00:32:20 upd  200/350 bpc=1.0638 11.28s/upd peak=3.52GB
+  00:41:55 upd  250/350 bpc=1.0601 11.32s/upd peak=3.52GB
+  00:50:32 upd  300/350 bpc=1.0702 11.16s/upd peak=3.52GB
+  01:00:12 upd  350/350 bpc=1.0597 11.22s/upd peak=3.52GB
+  held_out_bits @ upd 350: 1.1925
+    [M3v2 pause    0s] M2=71.7%
+    [M3v2 pause    1s] M2=70.94%
+    [M3v2 pause    5s] M2=70.57%
+    [M3v2 pause   20s] M2=71.7%
+    [M3v2 pause   60s] M2=71.7%
+    [M3v2 pause 1800s] M2=71.7%
+[M3v2c turns12 s2 DONE] M1=98.87% M2=71.7% NS=62.72% C1=94.88% T1=49.15% T1_ns=30.92% S1=92.6/98.44 S2=68.06/77.08(88.3%) loops=3.65% 60s=71.7% 30m=71.7% 60turn=[68.06, 75.0, 74.31, 68.75, 73.61] eng_slots=96.0/96

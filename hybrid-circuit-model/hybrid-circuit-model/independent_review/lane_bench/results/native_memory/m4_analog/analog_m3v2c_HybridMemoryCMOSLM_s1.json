@@ -1,0 +1,68 @@
+{
+ "mode": "m3v2c",
+ "arm": "HybridMemoryCMOSLM",
+ "rev": "v2c",
+ "seed": 1,
+ "results": {
+  "clean": {
+   "M2_pct": 74.72,
+   "C1_pct": 94.79,
+   "new_subj_pct": 53.95
+  },
+  "mismatch_5pct": {
+   "M2_pct": 70.57,
+   "C1_pct": 93.97,
+   "new_subj_pct": 49.12
+  },
+  "mismatch_10pct": {
+   "M2_pct": 66.42,
+   "C1_pct": 91.83,
+   "new_subj_pct": 42.54
+  },
+  "cap_spread_10pct": {
+   "M2_pct": 73.96,
+   "C1_pct": 94.78,
+   "new_subj_pct": 47.37
+  },
+  "comp_offset_10mV": {
+   "M2_pct": 75.85,
+   "C1_pct": 94.5,
+   "new_subj_pct": 52.63
+  },
+  "static_6bit": {
+   "M2_pct": 67.17,
+   "C1_pct": 94.4,
+   "new_subj_pct": 42.11
+  },
+  "combined_chip": {
+   "M2_pct": 68.3,
+   "C1_pct": 94.29,
+   "new_subj_pct": 49.56
+  },
+  "rram_write_noise_5pct": {
+   "M2_pct": 71.7,
+   "C1_pct": 94.66,
+   "new_subj_pct": 54.82
+  },
+  "rram_write_noise_10pct": {
+   "M2_pct": 70.94,
+   "C1_pct": 94.78,
+   "new_subj_pct": 51.75
+  },
+  "memristor_6bit_state": {
+   "M2_pct": 63.02,
+   "C1_pct": 91.92,
+   "new_subj_pct": 42.11
+  },
+  "memristor_4bit_state": {
+   "M2_pct": 10.57,
+   "C1_pct": 67.05,
+   "new_subj_pct": 6.14
+  },
+  "full_analog_memristor_chip": {
+   "M2_pct": 59.25,
+   "C1_pct": 91.12,
+   "new_subj_pct": 39.91
+  }
+ }
+}

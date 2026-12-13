@@ -1,0 +1,13 @@
+=== M4 Analog Silicon + RRAM Tolerance: M3 v2c HybridMemoryCMOSLM s3 ===
+  clean                       : M2= 64.9%  C1= 94.7%  new_subj= 50.0%
+  mismatch_5pct               : M2= 63.4%  C1= 94.0%  new_subj= 47.8%
+  mismatch_10pct              : M2= 58.9%  C1= 91.3%  new_subj= 47.8%
+  cap_spread_10pct            : M2= 63.4%  C1= 94.3%  new_subj= 50.4%
+  comp_offset_10mV            : M2= 64.5%  C1= 93.9%  new_subj= 46.5%
+  static_6bit                 : M2= 60.4%  C1= 93.4%  new_subj= 49.1%
+  combined_chip               : M2= 65.3%  C1= 93.1%  new_subj= 50.4%
+  rram_write_noise_5pct       : M2= 64.2%  C1= 94.7%  new_subj= 50.4%
+  rram_write_noise_10pct      : M2= 64.9%  C1= 93.8%  new_subj= 47.8%
+  memristor_6bit_state        : M2= 50.6%  C1= 82.5%  new_subj= 42.1%
+  memristor_4bit_state        : M2= 10.2%  C1= 58.6%  new_subj=  6.1%
+  full_analog_memristor_chip  : M2= 46.0%  C1= 80.1%  new_subj= 39.0%

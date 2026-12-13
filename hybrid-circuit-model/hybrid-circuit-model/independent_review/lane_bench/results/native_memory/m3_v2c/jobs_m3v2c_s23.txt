@@ -1,0 +1,6 @@
+analog_m3v2c_s1 | probes_10_11_dec/native_mem_analog_eval.py --mode m3v2 --rev v2c --seed 1 --device cuda
+m3v2c_HybridMemoryCMOSLM_s2 | native_mem_lm_v2.py all --rev v2c --seed 2 --chunk-t 32 --chunk-t12 8 --gpu-mem-gb 4.8
+analog_m3v2c_s2 | probes_10_11_dec/native_mem_analog_eval.py --mode m3v2 --rev v2c --seed 2 --device cuda
+m3v2c_HybridMemoryCMOSLM_s3 | native_mem_lm_v2.py all --rev v2c --seed 3 --chunk-t 32 --chunk-t12 8 --gpu-mem-gb 4.8
+analog_m3v2c_s3 | probes_10_11_dec/native_mem_analog_eval.py --mode m3v2 --rev v2c --seed 3 --device cuda
+END

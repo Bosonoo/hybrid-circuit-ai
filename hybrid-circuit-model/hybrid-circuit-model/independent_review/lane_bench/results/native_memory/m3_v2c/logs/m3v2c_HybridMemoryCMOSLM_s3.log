@@ -1,0 +1,5 @@
+[M3v2c HybridMemoryCMOSLM turns s3] active_params=1,955,878 upd=0->1750 lr=0.02 chunk=32
+  01:23:50 upd   50/1750 bpc=4.5597 5.04s/upd peak=2.84GB
+  01:28:27 upd  100/1750 bpc=3.5500 5.29s/upd peak=2.84GB
+  01:33:42 upd  150/1750 bpc=2.9415 5.63s/upd peak=2.84GB
+  01:38:37 upd  200/1750 bpc=2.5998 5.70s/upd peak=2.84GB

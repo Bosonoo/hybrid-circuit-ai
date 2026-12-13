@@ -110,7 +110,7 @@ The GRU core stays as the bar: each stage gate reports the circuit's numbers bes
 | Evidence | Circuit | GRU, the bar |
 | --- | --- | --- |
 | Names the subject (M2), toy size, three seeds | 74-85% | 86-88% |
-| Follow-up mark T1 | 56-65% (Gemini's memory version: 51.3%) | 78.6% (three-seed mean) |
+| Follow-up mark T1 | 56-65% (Gemini's memory version: 49-51%, two seeds) | 78.6% (three-seed mean) |
 | Held-out bits a character, toy size | 1.18-1.21 | 0.86-0.92 |
 | A fact told just before (D3) | 38-42% | 59-72%; 86-92% with fresh-value practice (D3c) |
 | Training cost at about 27M numbers | About USD 12-18 a billion characters | About a fifth of that |
@@ -126,7 +126,7 @@ These are my estimates, not measurements: each extends a toy or F2 result above,
 | Predicting text, bits a character (lower is better) | About 1.0-1.1 | About 0.85-0.9 | F2 and F2b; the circuit's rate not yet tuned |
 | Naming the subject | 75-85% | 86-90% | L2 and H at toy size |
 | Following up on the last turn (T1) | 55-65% | About 80% | L2-dt 56-59% and H-dt 79-81% at toy size |
-| Late in a long talk, after turn 12 | 32-43%; 57-62% with Gemini's memory parts | Slides too: all four toy networks fell to 32-54% | Y1's 60-turn sessions, crowding probes, M3 v2c |
+| Late in a long talk, after turn 12 | 32-43%; 57-75% with Gemini's memory parts (two seeds) | Slides too: all four toy networks fell to 32-54% | Y1's 60-turn sessions, crowding probes, M3 v2c |
 | A fact told just before | Unknown; 38-42% before fresh-value practice | 86-92% | D3, D3c |
 | Repeating itself (loop rate) | 2-13% | 0.5-5% | Y6t day sessions |
 | After 30 minutes' silence | No loss | No loss | Y6t |
@@ -140,7 +140,7 @@ In plain terms, v1 will talk like a smaller model than its size suggests. At F2'
 ### Gaps it will face, and what closes them
 
 1. **Word prediction, 0.1-0.25 bits a character behind.** This gap feeds most of the others: more odd words and weaker answers. Closers: Stage 0's learning-rate sweep, learning from a GRU teacher (below), the owner's USD 500, and the fused kernel, which makes each of those two to three times cheaper.
-2. **Follow-ups and long talks, 20-25 points behind on T1.** Closers: Gemini's crossbars and engram slots, which held naming at 57-62% through 60-turn talks without sliding.
+2. **Follow-ups and long talks, 20-25 points behind on T1.** Closers: Gemini's crossbars and engram slots, which held naming at 57-75% through 60-turn talks without sliding (two seeds), though their follow-ups were lower (T1 49-51%).
 3. **Told facts, 38-42% just after telling against the GRU's 59-72%.** Closers: fresh-value practice (D3c), not yet tried on the circuit; the fact slots; nightly sleep. A cheap test belongs before Stage 2.
 4. **Loops.** Closers: teacher text filtered for loops, a run-time check that stops a reply repeating itself, and a loop mark in Stage 2's gate.
 5. **Sums.** Closer: a small maths share in the training mix (Data and sources).
@@ -189,7 +189,7 @@ The circuit did worse on every fact mark (38-42% just after telling). Three faul
 
 ### Gemini's native memory so far
 
-Gemini's design adds two parts to a core: crossbars that learn associations with a delta rule while it talks, and engram slots. On the circuit (M3 v2a, one seed) it names the subject 73.6% of the time, the same after silences of 60 s and 30 minutes (74.0% and 72.8%), and keeps 90% of that through 12-turn sessions. It missed the follow-up mark T1 (44.9%, mark 50%). Gemini's revised version (M3 v2c, finished tonight) passes T1 at 51.3% and names the subject 74.3%, the same after 30 minutes' silence. Through 60-turn talks it holds 57-62% without sliding, though from a lower start than the GRU.
+Gemini's design adds two parts to a core: crossbars that learn associations with a delta rule while it talks, and engram slots. On the circuit (M3 v2a, one seed) it names the subject 73.6% of the time, the same after silences of 60 s and 30 minutes (74.0% and 72.8%), and keeps 90% of that through 12-turn sessions. It missed the follow-up mark T1 (44.9%, mark 50%). Gemini's revised version (M3 v2c, finished tonight) passes T1 at 51.3% and names the subject 74.3%, the same after 30 minutes' silence. Through 60-turn talks it holds 57-62% without sliding. A second seed, finished at 1:12 am on 14 December, named the subject 71.7%, held 68-75% through 60-turn talks and scored 49.2% on T1; a third is training on the PC.
 
 ## The eye
 

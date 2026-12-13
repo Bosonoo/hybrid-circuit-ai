@@ -1,0 +1,48 @@
+V9, THE EYE AND POINTER, EVAL ONLY (vision_eye_eval.py; pass_marks_v9_eye_eval.txt). Y8's PF networks, unchanged; bench of vision_eye.py.
+
+PART 1a. Validation (bench seed 8, 200 streams a network), every rule, every frame on time:
+rule  | net 1: V2%  stop px  V3%   ms   | net 2: V2%  stop px  V3%   ms   | net 3: V2%  stop px  V3%   ms
+R0    |  97.07  0.547    90.90   640 |  95.35  0.538    89.61   640 |  93.21  0.520    90.52   640
+R0.5  |  96.57  0.630    95.18   680 |  93.25  0.627    91.89   680 |  89.38  0.597    95.60   680
+R1    |  89.58  0.705    96.39   700 |  82.18  0.708    94.79   720 |  79.30  0.647    97.46   760
+R2    |  26.15  0.914    99.32   720 |  16.30  0.757    99.77   660 |  22.44  0.717    99.77   820
+D2    |  96.59  0.529    92.50   660 |  95.55  0.533    88.92   660 |  91.93  0.504    92.26   680
+D3    |  96.57  0.503    91.49   700 |  95.86  0.528    88.60   680 |  92.82  0.536    91.67   700
+Eligible (V2 >= 92 and stop <= 0.9 px on every network): ['R0', 'D3']. Chosen: R0 (lowest V3 89.61).
+
+PART 1b. Fresh streams (bench seeds 9-11, 600 streams a network), every frame on time:
+net rule  | V2%    stop px  V3%    V2 median ms  directness  V2s%  | quiet stretches broken / all
+ 1  R0    |  97.06  0.505    89.32    640.0      0.976       0.0  | 323 / 3024
+ 2  R0    |  95.97  0.491    87.42    620.0      0.973       0.63  | 380 / 3021
+ 3  R0    |  93.29  0.561    88.83    640.0      0.962       0.63  | 333 / 2980
+K1 (with R0: V3 >= 90, V2 >= 90, stop <= 1.0 px): FAIL [False, False, False] (prediction 60%)
+K2 (with R0: median time to hit at most 40 ms over R0's): PASS [True, True, True] (prediction 75%)
+
+PART 1a. Why it moves: quiet stretches broken by a move, as trained (R0), fresh streams:
+ net 1: 323 broken; after {'target_gone': 169, 'target_missed': 43, 'distract': 87, 'power_on': 24}; first move at tick {'0-4': 209, '5-24': 25, '25-99': 20, '100+': 69} of the stretch; median 0.0 ticks after that event; logit at the first move 0.338; moves 2.0 ticks in a row; travels 1.744 px (quiet stretches: 0.0 px); broken % by how the stretch began {'target_gone': 9.87, 'target_missed': 24.32, 'power_on': 8.16}; with a window change in it 13.72%, without 7.88%
+ net 2: 380 broken; after {'target_gone': 72, 'target_missed': 46, 'distract': 74, 'power_on': 188}; first move at tick {'0-4': 90, '5-24': 214, '25-99': 18, '100+': 58} of the stretch; median 12.0 ticks after that event; logit at the first move 0.113; moves 23.0 ticks in a row; travels 50.725 px (quiet stretches: 0.0 px); broken % by how the stretch began {'target_gone': 5.62, 'target_missed': 21.46, 'power_on': 44.44}; with a window change in it 14.16%, without 11.14%
+ net 3: 333 broken; after {'target_gone': 127, 'target_missed': 58, 'distract': 67, 'power_on': 81}; first move at tick {'0-4': 194, '5-24': 66, '25-99': 19, '100+': 54} of the stretch; median 0.0 ticks after that event; logit at the first move 0.182; moves 10.0 ticks in a row; travels 17.728 px (quiet stretches: 0.0 px); broken % by how the stretch began {'target_gone': 7.94, 'target_missed': 21.61, 'power_on': 20.18}; with a window change in it 13.13%, without 9.37%
+
+PART 2. Real screen rates, fresh streams (600 a network), with R0 (and R0 beside it):
+cond    net | rule   V2%    stop px  V3%    ms     | R0: V2%  stop px  V3%
+E50     1   | R0     97.06 0.505   89.32 640.0  |  97.06 0.505   89.32
+E50     2   | R0     95.97 0.491   87.42 620.0  |  95.97 0.491   87.42
+E50     3   | R0     93.29 0.561   88.83 640.0  |  93.29 0.561   88.83
+E25     1   | R0     96.76 0.646   86.13 660.0  |  96.76 0.646   86.13
+E25     2   | R0     92.15 0.596   82.29 640.0  |  92.15 0.596   82.29
+E25     3   | R0     91.76 0.788   87.28 640.0  |  91.76 0.788   87.28
+E12     1   | R0     90.50 1.256   62.10 720.0  |  90.50 1.256   62.10
+E12     2   | R0     88.62 1.149   63.04 640.0  |  88.62 1.149   63.04
+E12     3   | R0     89.56 1.11   77.85 680.0  |  89.56 1.11   77.85
+DROP20  1   | R0     96.94 0.567   88.81 640.0  |  96.94 0.567   88.81
+DROP20  2   | R0     95.29 0.536   86.29 640.0  |  95.29 0.536   86.29
+DROP20  3   | R0     92.43 0.667   88.10 640.0  |  92.43 0.667   88.10
+LAT1    1   | R0     93.02 0.903   69.93 740.0  |  93.02 0.903   69.93
+LAT1    2   | R0     95.44 0.803   73.13 660.0  |  95.44 0.803   73.13
+LAT1    3   | R0     87.70 1.028   76.20 660.0  |  87.70 1.028   76.20
+LAT2    1   | R0     82.83 3.399   41.08 800.0  |  82.83 3.399   41.08
+LAT2    2   | R0     91.63 3.12   39.64 680.0  |  91.63 3.12   39.64
+LAT2    3   | R0     81.68 2.957   65.45 700.0  |  81.68 2.957   65.45
+RS1 (25 frames a second): V2 >= 90 and stop <= 1.0 px with R0: PASS [True, True, True] (prediction 55%)
+RS2 (a fifth of frames lost): V2 >= 90 and stop <= 1.0 px with R0: PASS [True, True, True] (prediction 55%)
+RS3 (frames a tick late): V2 >= 90 and stop <= 1.0 px with R0: FAIL [True, True, False] (prediction 35%)

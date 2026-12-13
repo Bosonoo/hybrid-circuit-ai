@@ -1,0 +1,60 @@
+PASS MARKS AND PREDICTIONS: V10d, DRAWING WITH A 'WHICH WAY' FRONT END AND PRACTICE AT TURNS (vision_draw_d.py)
+Written Sunday 13 December 2026, 4:45 pm Sydney time, by Claude (an AI assistant made by Anthropic), before
+vision_draw_d.py has run. Part of the owner's overnight request (4:19 pm): experiments for v1, at Claude's discretion.
+Runs on Modal.
+
+WHY
+V10c starts strokes (first press within 2 px on 94-98%) and draws lines, but hardly follows the path once the pen is
+down: draw_diag.py found its velocity pointing along the path with a median cosine of only 0.15-0.25, 1.3-1.75 px off
+it, so arcs reach 67-76% coverage, corners 79-83%, squares and triangles 15-23%, rings 3-4%. Following a path needs
+the local direction of the guide just ahead of the pen, which the GRU has to dig out of 1,024 raw sharp-eye pixels. As
+with V9f's 'where' map (which the networks came to rely on: without its slot lanes they find only 30-39% of new
+targets), a small front end can make that signal explicit, and practice can give more turns to learn from.
+
+THE ARM (seeds 1-3)
+ 1. WhichWay: a small convolution over the sharp eye (1 -> 8 -> 16 -> 16 channels, then 4 outputs; about 7,700
+    weights): a direction (a unit vector), 'path here' and 'end near'. Trained alone on the teacher's own strokes on
+    the staged display (600 updates of 16 streams x 64 ticks, learning rate 3e-3), then frozen. Labels: on ticks where
+    the teacher traces with the pen down, the direction of its velocity and 'path here'; 'end near' where 3 px or less
+    of the path remain. Losses: 1 - cosine on direction, cross-entropy on the other two.
+ 2. Four lanes for the drawing network: p, p x direction (x and y), and the chance that the end is near, with p the
+    chance of a path here.
+ 3. V10c's networks with the four lanes added (weights at zero, so they start as V10c's), fine-tuned 1,000 updates of
+    vision_draw.py's practice on the staged display (32 streams x 512 ticks), learning rate 3e-4 on Y8's cosine
+    schedule, the network driving 80%, with practice at turns: lines 4% of guides, each other shape 16%.
+
+TESTS
+ V10's bench on the staged display (200 streams of 30 s, bench seed 7, every shape equally often, as V10c) and
+ draw_diag.py's diagnosis (40 fresh streams of 900 ticks). V10c's numbers are shown beside them.
+
+MARKS (every seed)
+ D0 (starts): first press within 2 px of the start on >= 90% of strokes.
+ D1 (traces): median coverage >= 90% and median accuracy <= 1.0 px.
+ D2 (clean): median stray ink <= 5%, and the pen never down in >= 95% of stretches with no stroke.
+ D3 (starts and finishes): starts within 2 px and lifts within 3 px of the end on >= 90% of strokes.
+ T1 (follows the path): draw_diag's median aim cosine while tracing >= 0.70 (V10c: 0.15-0.25).
+ T2 (curves): mean coverage over the six shapes other than lines >= 0.70 (V10c: about 0.35).
+ D0-D3 are V10c's marks, unchanged.
+
+PREDICTIONS
+ D0  85%
+ D1  20%
+ D2  30%
+ D3  15%
+ T1  50%
+ T2  35%
+
+SELFTEST FIRST (vision_draw_d.py check). Nothing trains unless it passes:
+ 1. with the four new lanes' weights at zero, the network gives V10c's outputs exactly (float64);
+ 2. WhichWay trained alone for 80 updates reaches a median cosine of at least 0.5 to the teacher's direction on trace
+    ticks of fresh windows;
+ 3. direction labels are unit vectors on trace ticks, 'end near' falls only on trace ticks, and practice draws lines
+    on at most 8% of guides and each other shape on 12-20% (2,000 draws);
+ 4. the bench builds V10c's staged worlds, with every shape equally often;
+ 5. a few updates run with a finite loss, and V10's bench runs.
+
+ONE DECLARED REVISION allowed, before any training result.
+
+COST
+ One Modal L4 with 8 processors: three front ends (minutes), the selftest, then three fine-tunes side by side and their
+ tests, about 2 hours: about USD 2.5-3.

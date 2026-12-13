@@ -1,0 +1,43 @@
+PASS MARKS AND PREDICTIONS: V10b, FIRST STROKES AGAIN, STARTING FROM THE POINTER THAT WORKS (vision_draw_b.py)
+Written Sunday 13 December 2026, 7:20 am Sydney time (20:20 UTC on 12 December), by Claude (an AI assistant made by
+Anthropic), after V10's results and its diagnosis, and before vision_draw_b.py exists or has run. Part of the owner's
+request (2:29 am) to get the vision and cursor working; drawing is the pet's art goal.
+
+WHY
+V10 (pass_marks_v10_first_strokes.txt) failed every mark: trained from scratch, the networks almost never started a
+stroke. The diagnosis (draw_diag.py on the trained networks, 40 fresh streams each; results/draw/diag.json): once a
+guide appears they say "move" 99% of the time but at about a tenth of the teacher's speed and badly aimed (median
+cosine 0.14-0.22 with the teacher's direction), and they never put the pen down, not even the 9-13 times in 40 that
+they drift within 0.5 px of the start dot. No stroke was started, so tracing was never even tried. Two causes are
+likely: the press is taught on a single tick per stroke (only within 0.5 px of the dot), and the networks never learnt
+to find the dot, which Y8's pointer does well (a black square is its target).
+
+THE ARM (two changes from V10, nothing else)
+ 1. Start from Y8's PF networks (eye_PF_s1..3.pt), which already find a black square and stop within half a pixel:
+    the GRU keeps PF's weights, the pen lane's input weights start at zero, and the output layer keeps PF's move and
+    velocity rows and adds a pen row (weights zero, bias -3, so the pen starts up).
+ 2. The teacher presses within 1.5 px of the dot (not 0.5), and likewise when going back to where it left the path; the
+    canvas still accepts a press within 2 px, as before.
+ Practice as V10 (Y8's DAgger recipe), shortened for a network that already points: 1,500 updates of 32 streams x 512
+ ticks, the network driving with chance rising to 0.8 by update 500, learning rate 5e-4 on Y8's cosine schedule. Loss as
+ V10 (move + 4 x velocity + pen). Seeds 1-3 (one per PF network).
+
+TESTS AND MARKS: V10's, unchanged
+ V10's bench (closed loop from blank, 200 streams of 30 s, bench seed 7) and its marks, every seed:
+ D1 (traces the shape): median coverage >= 90% and median accuracy <= 1.0 px.
+ D2 (clean): median stray <= 5%, and the pen never goes down in at least 95% of the stretches with no guide.
+ D3 (starts and finishes): at least 90% of strokes start within 2 px of the dot and finish within 3 px of the end.
+ Reported: the same as V10, and draw_diag.py's numbers on the new networks.
+
+PREDICTIONS
+ D1  40%
+ D2  55%
+ D3  45%
+
+SELFTEST FIRST (vision_draw_b.py check). Nothing trains unless it passes:
+ - the new network on V10's lanes, pen lane at zero, gives PF's move and velocity outputs (float64, within 1e-9);
+ - with the 1.5 px press, the teacher in the loop still traces every stroke (V10's teacher check, 60 streams);
+ - a few updates run with a finite loss.
+
+COST
+ Three runs side by side on one NVIDIA L4, about 2.5 hours with the tests: about USD 3.

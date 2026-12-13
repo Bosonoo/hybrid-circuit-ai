@@ -1,0 +1,21 @@
+V10, FIRST STROKES (vision_draw.py; pass_marks_v10_first_strokes.txt). 200 test streams of 30 s, bench seed 7.
+who      | strokes  coverage  accuracy px  stray   start+finish%  quiet pen%  quiet move%  ms     jerk
+teacher  |   1269   1.0   0.111       0.0  100.0          100.0      100.0      1160.0  12148.694
+seed 1   |    431   0.0   1.8213       0.073  0.0          97.78      93.98      None  9586209420.4335
+seed 2   |    432   0.0   1.4587       0.1262  0.23          99.05      90.03      1640.0  70391.8747
+seed 3   |    432   0.0   1.3433       0.0793  0.46          94.15      90.82      1950.0  39317786.0523
+D1 (traces: median coverage >= 90%, median accuracy <= 1.0 px): FAIL [False, False, False] (prediction 55%)
+D2 (clean: median stray <= 5%, pen never down in >= 95% of stretches with no guide): FAIL [False, False, False] (prediction 65%)
+D3 (starts within 2 px and finishes within 3 px on >= 90% of strokes): FAIL [False, False, False] (prediction 50%)
+
+By shape (coverage / accuracy px / start+finish %), seeds 1-3:
+  line      0.0 / 4.6035 / 0.0 | 0.0 / 3.0881 / 0.0 | 0.0 / 0.676 / 4.35
+  arc       0.0 / 2.0583 / 0.0 | 0.0 / 1.0135 / 0.0 | 0.0 / 1.9247 / 0.0
+  ring      0.0 / None / 0.0 | 0.0 / None / 0.0 | 0.0 / 34.9776 / 0.0
+  corner    0.0 / 1.4111 / 0.0 | 0.0 / 1.4587 / 1.61 | 0.0 / 1.215 / 0.0
+  square    0.0 / None / 0.0 | 0.0 / None / 0.0 | 0.0 / 2.8976 / 0.0
+  triangle  0.0 / None / 0.0 | 0.0 / 1.4969 / 0.0 | 0.0 / None / 0.0
+  zigzag    0.0 / 1.7726 / 0.0 | 0.0 / 54.4275 / 0.0 | 0.0 / 1.7912 / 0.0
+seed 1 training: 14965 s (4.99 s an update); move loss 0.0805 -> 0.1006, pen 0.077 -> 0.0979 over the last 500 updates
+seed 2 training: 14488 s (4.83 s an update); move loss 0.085 -> 0.1171, pen 0.0765 -> 0.1103 over the last 500 updates
+seed 3 training: 14628 s (4.88 s an update); move loss 0.085 -> 0.1017, pen 0.0772 -> 0.1006 over the last 500 updates

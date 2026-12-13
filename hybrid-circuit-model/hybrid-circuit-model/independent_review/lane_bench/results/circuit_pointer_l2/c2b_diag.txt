@@ -1,0 +1,15 @@
+C2b DIAGNOSIS (c2b_diag.py): the circuit pointer (PFC s1) against Y8's GRU (PF s1) on the same 200 fresh streams (bench seed 9), 1,000 ticks on time, targets that appear during the stream.
+gru: 560 targets; hit within 2 s 97.9%; median closest approach 1.8 px
+  hit by distance when it appeared: 0-16 px: 0% of 0; 16-32 px: 96% of 46; 32-64 px: 97% of 222; 64-+ px: 99% of 292
+  appeared inside the sharp eye (within 16 px each way): hit 0% of 0
+  ticks 0-9 after it appeared, target still there: 5600 stream-ticks; moving on 1%; velocity towards it, mean cosine 0.81; mean speed when moving 4.43 px a tick
+  ticks 10-29 after it appeared, target still there: 10260 stream-ticks; moving on 86%; velocity towards it, mean cosine 0.95; mean speed when moving 4.14 px a tick
+  ticks 30-59 after it appeared, target still there: 2698 stream-ticks; moving on 96%; velocity towards it, mean cosine 0.77; mean speed when moving 1.01 px a tick
+  ticks 60-99 after it appeared, target still there: 529 stream-ticks; moving on 56%; velocity towards it, mean cosine 0.00; mean speed when moving 0.38 px a tick
+circuit: 428 targets; hit within 2 s 4.2%; median closest approach 28.1 px
+  hit by distance when it appeared: 0-16 px: 0% of 0; 16-32 px: 0% of 34; 32-64 px: 3% of 152; 64-+ px: 5% of 242
+  appeared inside the sharp eye (within 16 px each way): hit 0% of 0
+  ticks 0-9 after it appeared, target still there: 4280 stream-ticks; moving on 3%; velocity towards it, mean cosine 0.68; mean speed when moving 3.15 px a tick
+  ticks 10-29 after it appeared, target still there: 8557 stream-ticks; moving on 28%; velocity towards it, mean cosine 0.81; mean speed when moving 3.96 px a tick
+  ticks 30-59 after it appeared, target still there: 12527 stream-ticks; moving on 25%; velocity towards it, mean cosine 0.23; mean speed when moving 1.77 px a tick
+  ticks 60-99 after it appeared, target still there: 16489 stream-ticks; moving on 20%; velocity towards it, mean cosine 0.14; mean speed when moving 0.91 px a tick

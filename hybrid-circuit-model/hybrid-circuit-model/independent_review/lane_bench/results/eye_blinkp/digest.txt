@@ -1,0 +1,22 @@
+V9c, THE EYE PRACTISED WITH BLINKS (vision_eye_blinkp.py; pass_marks_v9c_blink_practice.txt).
+PFRb = V9r's networks fine-tuned 1,000 updates with blinks in the practice. V9's fresh streams (bench seeds 9-11, 600 a network), move read as trained (R0). Before = V9r's networks: V9r's test (none) and V9b's (B0, B2).
+net  blink cond | PFRb: V2s%  V2%     stop px  V3%    | before: V2s%  V2%     V3%
+1    B0    E50  |   2.52   98.27   0.516    93.38 |   0.63   97.57   94.31
+1    B2    E50  |   2.52   90.93   0.627    92.73 |   0.63   63.55   95.07
+1    none  E50  |    0.0   98.08   0.512    93.16 |    0.0   97.24   93.67
+1    B0    LAT1 |   1.89    98.1   0.478    91.43 |   (not run)
+2    B0    E50  |   1.26   97.74   0.521    91.16 |   1.26   96.81   94.16
+2    B2    E50  |   1.26   88.26   0.616    91.67 |   1.26    56.9   93.25
+2    none  E50  |   1.89   97.38   0.502    82.23 |    0.0    97.9   90.23
+2    B0    LAT1 |   1.26   97.06   0.466    89.61 |   (not run)
+3    B0    E50  |   2.52   97.51   0.519    92.49 |   2.52   95.86   94.21
+3    B2    E50  |   2.52   87.91   0.624    93.36 |   2.52   53.84   96.72
+3    none  E50  |   0.63   97.38   0.503    87.41 |    0.0   96.01    92.4
+3    B0    LAT1 |   2.52   97.21   0.524    89.95 |   (not run)
+C1 (finds what is already there): B0 E50 V2s >= 80%: FAIL [False, False, False] (prediction 55%)
+C2 (new targets unharmed): B0 E50 V2 >= 90% and stop <= 1.0 px: PASS [True, True, True] (prediction 85%)
+C3 (keeps still): B0 E50 V3 >= 85%: PASS [True, True, True] (prediction 70%)
+C4 (blinks while busy do no harm): B2 E50 V2 >= 90% and V3 >= 85%: FAIL [True, False, False] (prediction 60%)
+seed 1 fine-tune: 4740 s (4.74 s an update); move loss 0.27 at update 100 -> 0.1727 at 1000; 1472 targets at power-on, 82181 random blinks
+seed 2 fine-tune: 4727 s (4.73 s an update); move loss 0.3393 at update 100 -> 0.1906 at 1000; 1467 targets at power-on, 82262 random blinks
+seed 3 fine-tune: 4787 s (4.79 s an update); move loss 0.3393 at update 100 -> 0.1815 at 1000; 1480 targets at power-on, 81111 random blinks

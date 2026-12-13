@@ -1,0 +1,48 @@
+PASS MARKS AND PREDICTIONS: C2c, THE CIRCUIT POINTER WITH V9f'S SLOT (vision_circuit_slot.py)
+Written Sunday 13 December 2026, 4:56 pm Sydney time, by Claude (an AI assistant made by Anthropic), before
+vision_circuit_slot.py has run. Part of the owner's overnight request (4:19 pm). Runs on Modal.
+
+WHY
+C2b's circuit pointer found 3.5-5% of targets (the GRU 83-97%). c2b_diag.py showed why: it sets off the right way
+(aim cosine 0.81) but rarely commits and loses where the target is within a second (cosine 0.23, then 0.14). The
+layered circuit has no loops; its only memory is fading capacitor charge, so it cannot hold "where the target is" while
+its own pointer moves. V9f's slot holds exactly that, explicitly. If the circuit can steer the hand once it is given
+the slot, v1 can use the circuit as its controller with explicit memory parts; if not, v1's hand needs a recurrent
+controller beside the circuit. This run decides between those two designs.
+
+THE ARM (seed 1, as C2b)
+ C2b's circuit (vision_circuit_eye.py's PFC: layered.py's L2 layers, four layers of 144, two gates a node,
+ capacitances 2 ms - 2 s), with five more non-negative input currents from V9f's slot: full, and the slot's offset from
+ the pointer split into its positive and negative parts in x and y, each halved (so 0-1). The slot is V9f's, set by
+ V9f's frozen 'where' front end of seed 1 with V9f's rule (s > 0.9, more than 10 px from the pointer's last 8
+ positions; emptied within 4 px of the pointer, after 150 ticks and at power-on). Everything else is C2b's: Y8's
+ practice and DAgger recipe (the network driving with chance rising to 0.8 by update 1,000), layered.py's learning
+ rate 0.02 on Y8's cosine schedule, here over 1,500 updates (C2b's ran over 3,000), every one-tick step replayed from a
+ recorded CUDA graph.
+
+TESTS
+ V9's fresh streams on time (E50; bench seeds 9-11, 600 streams) and Y8's bench (seed 7, 200 streams), move read as
+ trained, as C2b. The training curve is compared with C2b's at the same updates.
+
+MARKS
+ C1 (learns with the slot): move loss over updates 1,401-1,500 <= 0.35 (C2b: 0.5475 at update 1,500; Y8's GRU 0.3188).
+ C2 (points): E50: V2 >= 80% and median stop error <= 1.5 px (C2b: 3.6% and 5.3 px).
+ C3 (keeps still): E50: V3 >= 80% (C2b: 84.1%).
+
+PREDICTIONS
+ C1  45%
+ C2  35%
+ C3  50%
+
+SELFTEST FIRST (vision_circuit_slot.py check):
+ 1. the input currents are C2b's for the PF lanes, exactly, and the slot's five currents are full, +-x/2 and +-y/2,
+    all within 0-1;
+ 2. the recorded one-tick step gives the plain forward's outputs and state (within 1e-5) over 5 ticks;
+ 3. practice gives PF's lanes plus the slot's three, and the slot lanes equal full x (slot - pointer);
+ 4. one practice update of 32 x 512 ticks with the recorded step runs with a finite loss, and the bench runs.
+
+ONE DECLARED REVISION allowed, before any training result.
+
+COST
+ One Modal L4: C2b took 10.5 s an update, so 1,500 updates take about 4.5 hours, plus about 15 minutes of tests: about
+ USD 5.5.

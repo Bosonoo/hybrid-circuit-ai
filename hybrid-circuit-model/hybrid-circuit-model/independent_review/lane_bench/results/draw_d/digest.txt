@@ -1,0 +1,29 @@
+V10d, DRAWING WITH A 'WHICH WAY' FRONT END AND PRACTICE AT TURNS (vision_draw_d.py; pass_marks_v10d_which_way.txt). V10's bench on the staged display: 200 test streams of 30 s, bench seed 7, every shape equally often. V10c's numbers beside them.
+who        | strokes  started%  coverage  accuracy px  stray   start+finish%  quiet pen%  trace cos  curves cov
+V10c s1   |    495    96.97   0.4095     1.499       0.038    9.29          68.98      0.168     0.393
+V10d s1   |    714    99.02   0.7953    0.8935         0.0   41.04           97.9      0.384     0.684
+V10c s2   |    495    97.58   0.3988    1.6118      0.0407    9.29          59.37       0.15     0.368
+V10d s2   |    724    98.76   0.7803    0.9193         0.0   42.96          97.27      0.316     0.653
+V10c s3   |    514    93.97   0.4585    1.3896      0.0223   12.45          70.17      0.249     0.409
+V10d s3   |    715    97.48   0.7857    0.8977         0.0   40.14          99.12      0.407     0.692
+D0 (starts: first press within 2 px of the start on >= 90% of strokes): PASS [True, True, True] (prediction 85%)
+D1 (traces: median coverage >= 90%, median accuracy <= 1.0 px): FAIL [False, False, False] (prediction 20%)
+D2 (clean: median stray <= 5%, pen never down in >= 95% of stretches with no stroke): PASS [True, True, True] (prediction 30%)
+D3 (starts within 2 px and finishes within 3 px on >= 90% of strokes): FAIL [False, False, False] (prediction 15%)
+T1 (follows the path: draw_diag's median aim cosine while tracing >= 0.70): FAIL [False, False, False] (prediction 50%)
+T2 (curves: mean coverage over the six shapes other than lines >= 0.70): FAIL [False, False, False] (prediction 35%)
+
+By shape, V10d (coverage / accuracy px / start+finish %), seeds 1-3:
+  line      1.0 / 0.4264 / 95.05 | 1.0 / 0.424 / 98.04 | 1.0 / 0.418 / 95.65
+  arc       0.9684 / 0.7062 / 69.31 | 0.9652 / 0.7049 / 73.58 | 0.9676 / 0.6836 / 70.37
+  ring      0.829 / 1.0467 / 31.73 | 0.8288 / 1.0142 / 40.57 | 0.8404 / 1.0642 / 30.77
+  corner    0.9401 / 0.5978 / 82.14 | 0.9251 / 0.6303 / 77.88 | 0.9769 / 0.5532 / 81.08
+  square    0.6022 / 1.3217 / 1.1 | 0.4971 / 1.6784 / 2.17 | 0.601 / 1.5943 / 0.0
+  triangle  0.2556 / 1.9381 / 0.0 | 0.2133 / 1.6686 / 0.0 | 0.2301 / 1.7954 / 0.0
+  zigzag    0.5106 / 1.0595 / 1.03 | 0.487 / 1.0866 / 0.0 | 0.5365 / 0.9499 / 1.03
+seed 1 WhichWay: median cosine 0.9914 on 458 trace ticks (94 s)
+seed 1 fine-tune: 8129 s; move right 96.61% -> 96.15%, pen right 97.65% -> 97.35%, velocity loss 0.0997 -> 0.0847
+seed 2 WhichWay: median cosine 0.9827 on 567 trace ticks (96 s)
+seed 2 fine-tune: 8427 s; move right 96.95% -> 97.06%, pen right 97.84% -> 98.18%, velocity loss 0.1014 -> 0.0881
+seed 3 WhichWay: median cosine 0.9905 on 529 trace ticks (93 s)
+seed 3 fine-tune: 8109 s; move right 95.95% -> 96.59%, pen right 97.3% -> 97.64%, velocity loss 0.1044 -> 0.0888

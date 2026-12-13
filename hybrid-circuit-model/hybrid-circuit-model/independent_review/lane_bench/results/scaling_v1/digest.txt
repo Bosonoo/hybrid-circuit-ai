@@ -1,0 +1,16 @@
+F2 AT v1 SCALE (scaling_v1.py; pass_marks_f2_scaling_v1.txt): L2 (scaling_check.py's L2LM) against the matched one-layer GRU on 400 million characters of TinyStories-train.txt; held-out = scaling_check.py's split of TinyStories-valid.txt, bits per character at S = 4.
+arm   width       params  held-out  at 100M  at 200M  train h card
+L2      262    2,065,866    1.2088   1.3653   1.2707     0.65 NVIDIA H100 80GB HBM3
+L2      524    7,418,002    1.1641   1.3146   1.2232     1.04 NVIDIA H100 80GB HBM3
+L2     1048   28,007,010    1.1523   1.3031   1.2118     1.79 NVIDIA H100 80GB HBM3
+GRU     262    2,064,365    1.1055    1.301   1.1874     0.16 NVIDIA H100 80GB HBM3
+GRU     524    7,414,185    1.0013   1.1745   1.0831     0.30 NVIDIA H100 80GB HBM3
+GRU    1048   28,005,640    1.0851   1.3814   1.2427     0.38 NVIDIA H100 80GB HBM3
+SC0 (validity: the GRU gains >= 0.05 bpc from the smallest to the largest size): FAIL (+0.0204; prediction 90%)
+SC1 (L2 gains >= 0.02 bpc at each step up in size): FAIL (+0.0447, +0.0118; prediction 70%)
+SC2 (L2's gain >= 80% of the GRU's, the v1 gate's item 4): not judged (SC0 failed) (L2 +0.0565, GRU +0.0204, ratio 2.77; prediction 40%)
+   L2: held-out bpc ~ 1.570 x params^-0.0183; at 100M numbers about 1.121 bpc (a straight-line guess on three points)
+   GRU: held-out bpc ~ 1.182 x params^-0.0067; at 100M numbers about 1.045 bpc (a straight-line guess on three points)
+   gap L2 - GRU at width 262: +0.1033 bpc
+   gap L2 - GRU at width 524: +0.1628 bpc
+   gap L2 - GRU at width 1048: +0.0672 bpc

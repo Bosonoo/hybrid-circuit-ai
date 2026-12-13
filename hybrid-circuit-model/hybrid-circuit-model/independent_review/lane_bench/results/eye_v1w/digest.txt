@@ -1,0 +1,28 @@
+V9w, THE TIMING-PRACTISED EYE TAUGHT TO SEE WHAT DOES NOT MOVE (vision_eye_v1w.py; pass_marks_v9w_still_from_pfr.txt).
+V9r's networks + V9s's still picture (weights from zero), fine-tuned 1,000 updates with mixed screen timing and power-ons at 15%. Fresh streams (bench seeds 9-11, 600 a network), R0. V9r = the same networks before.
+cond    net | V2s%    V2%    stop px  V3%    ms     | V9r: V2s%  V2%    stop px  V3%
+E50     1   |   1.26    3.56   1.63    35.68  880.0 |    0.0   97.24  0.539    93.67
+E50     2   |   0.63   96.09   0.55    91.32  600.0 |    0.0   97.90  0.543    90.23
+E50     3   |    0.0   94.99  0.553    90.03  600.0 |    0.0   96.01   0.56    92.40
+E25     1   |   1.26    3.44  1.659    36.09  900.0 |    0.0   97.73  0.518    93.51
+E25     2   |   0.63   96.76  0.518    90.98  620.0 |    0.0   98.00   0.51    89.18
+E25     3   |    0.0   94.77  0.572    89.65  620.0 |    0.0   96.42  0.538    92.14
+E12     1   |   1.89    3.69  2.052    34.91 1000.0 |    0.0   96.94  0.554    92.42
+E12     2   |   1.26   96.34  0.538    90.54  640.0 |    0.0   97.57  0.545    88.74
+E12     3   |    0.0   94.52  0.626    88.75  640.0 |    0.0   95.71  0.546    91.16
+DROP20  1   |   1.26    4.09  1.597    35.03  950.0 |    0.0   97.39  0.542    93.88
+DROP20  2   |   0.63   96.60   0.52    91.36  620.0 |    0.0   98.01  0.526    90.18
+DROP20  3   |    0.0   94.46  0.554    89.99  600.0 |    0.0   96.18  0.548    92.52
+LAT1    1   |   1.26    3.60  1.795    35.73  960.0 |    0.0   97.80  0.535    90.74
+LAT1    2   |   0.63   96.44  0.489    88.50  640.0 |   0.63   97.57  0.487    87.78
+LAT1    3   |    0.0   94.93  0.594    85.98  640.0 |    0.0   96.27  0.566    87.57
+LAT2    1   |   0.63    3.72  2.246    34.96  930.0 |    0.0   97.46  0.579    89.99
+LAT2    2   |   0.63   95.91   0.54    88.12  680.0 |   0.63   97.01  0.542    86.25
+LAT2    3   |    0.0   94.60  0.687    83.95  680.0 |    0.0   95.52  0.684    85.33
+W1 (finds what is already there: E50 V2s >= 90): FAIL [False, False, False] (prediction 45%)
+W2 (new targets unharmed: E50 V2 >= 90, stop <= 1.0 px): FAIL [False, True, True] (prediction 85%)
+W3 (timing kept: LAT1 V2 >= 90, stop <= 1.0 px, V2s >= 90): FAIL [False, False, False] (prediction 60%)
+W4 (keeps still: E50 V3 >= 90): FAIL [False, True, True] (prediction 55%)
+seed 1 fine-tune: 8333 s (8.33 s an update); move loss 0.3416 at update 100 -> 1.0279 at 1000
+seed 2 fine-tune: 8157 s (8.16 s an update); move loss 0.1957 at update 100 -> 0.1535 at 1000
+seed 3 fine-tune: 8142 s (8.14 s an update); move loss 0.2009 at update 100 -> 0.1532 at 1000

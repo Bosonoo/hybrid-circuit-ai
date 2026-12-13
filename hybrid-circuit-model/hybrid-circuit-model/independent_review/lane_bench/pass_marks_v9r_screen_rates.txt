@@ -1,0 +1,53 @@
+PASS MARKS AND PREDICTIONS: V9r, THE EYE PRACTISED AT REAL SCREEN RATES (vision_eye_rates.py)
+Written Sunday 13 December 2026, 3:03 am, by Claude (an AI assistant made by Anthropic), after V9's eval-only results
+and before vision_eye_rates.py exists or has run. Part of the owner's request (2:29 am) to get the vision and cursor
+working. Runs on Modal.
+
+WHY
+V9 (pass_marks_v9_eye_eval.txt, results/eye_eval/digest.txt) tested Y8's PF networks, unchanged, on screens that are
+not always new. They cope with 25 frames a second (RS1 passed) and with a fifth of frames lost (RS2 passed), but not
+with frames that arrive late: one tick late, one network falls to 87.7% of targets and 1.03 px (RS3 failed); two ticks
+late, all three overshoot to about 3 px, and at 12.5 frames a second the stop error passes 1 px. A real screen capture
+arrives about a frame late, so the pet must cope with that.
+
+THE ARM
+ PFR: Y8's PF network, plus one input lane: how old the frame it sees is (ticks since that frame was drawn, divided by
+ 2). On a real computer the pet knows when each frame was captured, so this is information it would have.
+ Fine-tuned from Y8's PF networks (eye_PF_s1..3.pt), the new lane's input weights starting at zero, so it starts as
+ exactly Y8's network:
+ - 1,000 updates of Y8's practice (32 streams x 512 ticks, the teacher's answers for the state reached, the same loss),
+   with the network driving 80% of streams from the start (it already points), learning rate 3e-4 falling on Y8's
+   cosine schedule to a tenth.
+ - In every practice window each stream draws its own screen timing: late by 0 ticks (half the streams), 1 (35%) or
+   2 (15%); a new frame every tick (60%), every 2nd (30%) or every 4th tick (10%); a fifth of frames lost or none
+   (30% / 70%). The eye is cut from the frame it sees, around where its pointer is now; the hand sense is current.
+ Seeds 1, 2 and 3 (one for each of Y8's networks).
+
+TESTS
+ V9's conditions (E50, E25, E12, DROP20, LAT1, LAT2) on V9's fresh streams (bench seeds 9-11, 600 streams a network),
+ move read as trained (logit > 0), so PFR is compared with PF stream for stream. The bench is V9's with the age lane
+ added; the check proves it gives V9's numbers for PF.
+
+MARKS (every seed)
+ R1 (no harm on time): E50: V2 >= 90% and median stop error <= 1.0 px.
+ R2 (a tick late): LAT1: V2 >= 90% and median stop error <= 1.0 px.
+ R3 (two ticks late): LAT2: V2 >= 90% and median stop error <= 1.0 px.
+ R4 (12.5 frames a second): E12: V2 >= 90% and median stop error <= 1.0 px.
+ Reported, not marked: E25, DROP20, V3 under every condition, and PF's numbers beside them.
+
+PREDICTIONS
+ R1  85%
+ R2  70%
+ R3  45%
+ R4  50%
+
+NO DECLARED REVISION.
+
+SELFTEST FIRST (vision_eye_rates.py check). Nothing trains unless it passes:
+ - with the age lane removed, the new bench gives V9's numbers for PF on the same streams and condition;
+ - PFR with its new lane's weights at zero gives exactly PF's outputs;
+ - the mixed timing shows each stream the frame it should (late, repeated or lost as drawn), with the right age;
+ - a few updates train with a finite loss.
+
+COST
+ Three fine-tunes side by side on one NVIDIA L4, about 1.3-1.5 hours: about USD 2 of the owner's Modal credit.

@@ -1,0 +1,19 @@
+C2b, THE CIRCUIT POINTER ON THE LAYERED TWO-GATE ENGINE (vision_circuit_pointer.py; pass_marks_c2b_pointer.txt).
+Seed 1: vision_circuit_eye.py's PFC, Y8's full recipe at layered.py's learning rate. Against Y8's PF seed 1 on the same streams (V9's fresh streams, bench seeds 9-11, 600 streams; move read as trained).
+cond    | circuit: V2%   stop px  V3%    ms    | PF: V2%   stop px  V3%
+E50     |   3.63   5.332    84.08  740.0 |  97.06   0.505    89.32
+E25     |   4.47   6.525    83.38  680.0 |  96.76   0.646    86.13
+E12     |   5.02   8.473    82.09  760.0 |  90.50   1.256    62.10
+DROP20  |   3.48   5.819    84.45  820.0 |  96.94   0.567    88.81
+LAT1    |   3.86   5.667    84.02  740.0 |  93.02   0.903    69.93
+LAT2    |   4.53   6.413    82.97  740.0 |  82.83   3.399    41.08
+CP1b (on time: V2 >= 90%, stop <= 1.0 px, V3 >= 85%): FAIL (prediction 40%)
+CP2b (V2 within 5 points of PF's 97.06%): FAIL (prediction 30%)
+Y8's bench (seed 7, 200 streams): circuit V2 3.8%, stop 6.338 px, V3 84.52% | PF seed 1: V2 96.46%, stop 0.491 px, V3 89.54%
+training: 31634 s (10.54 s an update); move loss / velocity loss, circuit | PF:
+    300: 0.4007 / 0.4088 | 0.3502 / 0.3836
+   1000: 0.5588 / 0.5318 | 0.5577 / 0.4877
+   1500: 0.5475 / 0.3838 | 0.3188 / 0.2525
+   2000: 0.5467 / 0.3485 | 0.1948 / 0.1104
+   2500: 0.5409 / 0.3682 | 0.1595 / 0.0604
+   3000: 0.5339 / 0.361 | 0.1378 / 0.0471

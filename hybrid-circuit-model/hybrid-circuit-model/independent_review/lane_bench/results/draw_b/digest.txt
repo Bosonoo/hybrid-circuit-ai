@@ -1,0 +1,26 @@
+V10b, FIRST STROKES FROM Y8's POINTER (vision_draw_b.py; pass_marks_v10b_strokes_from_pointer.txt). V10's bench: 200 test streams of 30 s, bench seed 7; teacher presses within 1.5 px.
+who      | strokes  coverage  accuracy px  stray   start+finish%  quiet pen%  quiet move%  ms     jerk
+teacher  |   1285   1.0   0.1408       0.0  100.0          100.0      100.0      1080.0  12412.7613
+seed 1   |    431   0.0   2.2373       0.2593  0.0          100.0      34.23      None  602.8416
+seed 2   |    431   0.0   2.5       0.2773  0.0          100.0      35.18      None  1289.6902
+seed 3   |    431   0.0   2.226       0.1441  0.0          100.0      33.44      None  3902.1759
+D1 (traces: median coverage >= 90%, median accuracy <= 1.0 px): FAIL [False, False, False] (prediction 40%)
+D2 (clean: median stray <= 5%, pen never down in >= 95% of stretches with no guide): FAIL [False, False, False] (prediction 55%)
+D3 (starts within 2 px and finishes within 3 px on >= 90% of strokes): FAIL [False, False, False] (prediction 45%)
+
+By shape (coverage / accuracy px / start+finish %), seeds 1-3:
+  line      0.0 / None / 0.0 | 0.0 / 3.1687 / 0.0 | 0.0 / 2.404 / 0.0
+  arc       0.0 / None / 0.0 | 0.0 / None / 0.0 | 0.0 / 2.226 / 0.0
+  ring      0.0 / None / 0.0 | 0.0 / 5.3526 / 0.0 | 0.0 / None / 0.0
+  corner    0.0 / None / 0.0 | 0.0 / 2.6089 / 0.0 | 0.0 / None / 0.0
+  square    0.0 / None / 0.0 | 0.0 / 2.494 / 0.0 | 0.0 / None / 0.0
+  triangle  0.0 / 2.6524 / 0.0 | 0.0 / 3.4325 / 0.0 | 0.0 / 2.9655 / 0.0
+  zigzag    0.0 / 0.9227 / 0.0 | 0.0 / 2.1018 / 0.0 | 0.0 / 2.1126 / 0.0
+
+Diagnosis (draw_diag.py, 40 fresh streams of 900 ticks a network):
+  seed 1: started 0 of 40 strokes; approach: speed 0.064 of the teacher's, aim cosine 0.102, pen down 0.001; trace: 0 ticks, aim cosine None, None px off the path
+  seed 2: started 0 of 40 strokes; approach: speed 0.062 of the teacher's, aim cosine 0.114, pen down 0.002; trace: 0 ticks, aim cosine None, None px off the path
+  seed 3: started 0 of 40 strokes; approach: speed 0.053 of the teacher's, aim cosine 0.083, pen down 0.001; trace: 0 ticks, aim cosine None, None px off the path
+seed 1 training: 7268 s (4.84 s an update); move loss 0.034 -> 0.0315, pen 0.0206 -> 0.0199, velocity 0.3057 -> 0.2945 over the last 500 updates
+seed 2 training: 7221 s (4.81 s an update); move loss 0.039 -> 0.0333, pen 0.0251 -> 0.0174, velocity 0.3145 -> 0.3053 over the last 500 updates
+seed 3 training: 7141 s (4.76 s an update); move loss 0.0366 -> 0.0312, pen 0.02 -> 0.0175, velocity 0.3069 -> 0.2908 over the last 500 updates

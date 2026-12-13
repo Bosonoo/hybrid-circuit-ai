@@ -1,0 +1,56 @@
+PASS MARKS AND PREDICTIONS: V9s, AN EYE THAT ALSO SEES WHAT DOES NOT MOVE (vision_eye_still.py)
+Written Sunday 13 December 2026, 2:41 am, by Claude (an AI assistant made by Anthropic), before vision_eye_still.py
+exists or has run. Part of the owner's request (2:29 am) to get the vision and cursor working. Runs on Modal.
+
+WHY
+Every eye so far sees the screen only as changes (event pulses). A still screen sends nothing, so a target that is
+already there when the pet wakes is invisible unless it happens to sit inside the sharp eye: Y8's PF hit 0%, 1.6% and
+0% of them (V2s). On a real desktop most things sit still (icons, buttons, the paint tools). Gemini's C4
+(vision_still.py, on the older 32 x 32 screen) never finished: two of its arms ran out of memory on the PC's card.
+This tests the plainest fix on the 128 x 128 screen: a coarse still picture of the whole screen, every tick, beside
+the event periphery and the sharp eye.
+
+THE ARM
+ PFS: Y8's PF, plus the whole screen at half resolution as plain brightness (64 x 64 blocks of 2 x 2 pixels, each the
+ block's mean minus the background), every tick: 4,096 more lanes, 7,170 in all. Half resolution, not a quarter,
+ so that a 4 x 4 target always covers at least one whole block wherever it lands, and so is darker there than any
+ window can be; at a quarter it can be smeared over four blocks into a shade a window edge also makes.
+ Everything else is Y8's PF, unchanged: the GRU of 384 inner numbers, vision.py's DAgger recipe (3,000 updates of 32
+ streams x 512 ticks, the network driving with chance rising to 0.8 by update 1,000), the loss, the screen, the
+ teacher. About 8.7M trainable numbers (PF: 4.0M); the GRU's inner size is the same.
+ Seeds 1, 2 and 3, from scratch.
+
+TESTS
+ vision_eye.py's bench (closed loop from blank, streams of 30 s) on bench seeds 9, 10 and 11 (600 streams a network),
+ the same streams as V9's eval-only test of PF (pass_marks_v9_eye_eval.txt), so PF and PFS are compared stream for
+ stream. Seed 7 (Y8's bench, 200 streams) is reported too.
+
+MARKS (every seed; judged on bench seeds 9-11, with the move line read as trained, logit > 0)
+ S1 (finds what is already there): V2s, targets on screen at power-on hit within 2 s, >= 90%.
+ S2 (still finds and stops on new ones): V2 >= 90% and median stop error <= 1.0 px.
+ S3 (keeps still no worse): V3 at least PF's minus 2 points, network for network on the same streams.
+ Reported, not marked: everything again under the decision rule that V9's Part 1 chooses; median time to hit;
+ directness; time per update.
+
+PREDICTIONS
+ S1  50%
+ S2  80%
+ S3  75%
+
+ONE DECLARED REVISION
+ If S1 is between 70% and 90% on some seed and the move loss is still falling at update 3,000, all three seeds run
+ 6,000 updates instead. Nothing else changes.
+
+SELFTEST FIRST (vision_eye_still.py check). Nothing trains unless it passes:
+ - the still picture: a 4 x 4 target anywhere on plain background, and on every window shade, gives at least one
+   block at least 0.40 darker than the background, and no window alone does (400 tries);
+ - with the still lanes zeroed, PFS's inputs equal PF's lane for lane;
+ - the teacher in the loop hits every target, including those there at power-on, and keeps still;
+ - a few updates train with a finite loss.
+
+COST
+ Three runs side by side on one NVIDIA L4, about 3.5-4 hours (Y8g's three seeds took 3.6 hours): about USD 5 of the
+ owner's Modal credit.
+
+NOTE 2:45 am, before any run: the lane count above first said 11,266, an arithmetic slip; PF has 3,074 lanes and PFS
+7,170. Nothing else changed.

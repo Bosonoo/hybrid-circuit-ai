@@ -1,0 +1,36 @@
+PASS MARKS AND PREDICTIONS: D3c, TOLD FACTS PRACTISED WITH FRESH MADE-UP VALUES (d3c_fresh_values.py)
+Written Sunday 13 December 2026, 09:05 UTC (8:05 pm Sydney), by Claude (an AI assistant made by Anthropic), before
+d3c_fresh_values.py has run. Part of the owner's overnight request. Runs on Modal.
+
+WHY
+D3 (1,000 updates) taught the GRU with the copy path to use told facts only partly (59-72% just after telling).
+D3b (4,000 updates, 08:48 UTC) made it worse (36-48%): its examples show the networks answering with names from
+memory instead of copying the name they were told. D3's practice draws values from fixed pools (two thirds of 153
+names, 24 colours, 60 foods and 60 towns), so a network can do well in practice by recalling pool names. If
+practice values are never repeated, recall cannot work and only copying can. This run asks whether that one change to
+the practice data fixes copying. It is a test of the practice recipe; fact slots stay in v1's plan (D3b's rule).
+
+THE CHANGE
+ D3's recipe exactly (d3_facts.py imported unchanged: the 12-turn H networks, seeds 1-3, 1,000 updates, learning
+ rate 0.0005, half fact runs, D3's tests on 512 cases each), except that a practice value is a fresh made-up word 70%
+ of the time (built as D3's made-up words are, from syllables; never a word in the text, a pool value or one of the
+ 100 made-up test words; capitalised for names and towns). The other 30% come from D3's practice pools as before. Tests
+ are D3's: held-out real values and the 100 made-up test words, none of them practised.
+
+MARKS (every seed)
+ D3's: FT1 (held-out >= 85% and made-up >= 60% at d = 0-2), FT2 (newest >= 90%, old <= 5%), FT3 (>= 90%),
+       FT4 ("I don't know" >= 80%, invented <= 10%), FT5 (old skills kept), FT6 (restart within 5 points of FT1)
+ D3c1 (new): FT1's mean over d = 0, 1, 2 at least 10 points above D3's for the same seed
+
+PREDICTIONS
+ D3c1 55%   FT1 20%   FT2 20%   FT3 25%   FT4 5%   FT5 60%   FT6 70%
+ (FT4 should not move: nothing here changes how often "I don't know" is practised.)
+
+WHAT EACH ANSWER CHANGES (fixed now)
+ D3c1 passes: Stage 2 practises told facts with fresh made-up values, with the fact slots as well.
+ D3c1 fails: the practice data is not what limits copying; fact slots carry told facts on their own.
+
+ONE DECLARED REVISION allowed, before any result.
+
+COST
+ One H100-class card, three seeds side by side, about 15 minutes. About USD 1.

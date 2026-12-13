@@ -1,0 +1,28 @@
+V9r, THE EYE PRACTISED AT REAL SCREEN RATES (vision_eye_rates.py; pass_marks_v9r_screen_rates.txt).
+PFR = Y8's PF + the frame's age, fine-tuned 1,000 updates with mixed screen timing. Fresh streams (bench seeds 9-11, 600 a network), move read as trained (R0). PF = the same network before fine-tuning (V9).
+cond    net | PFR: V2%   stop px  V3%    ms    | PF: V2%   stop px  V3%
+E50     1   |  97.24   0.539    93.67  600.0 |  97.06   0.505    89.32
+E50     2   |  97.90   0.543    90.23  580.0 |  95.97   0.491    87.42
+E50     3   |  96.01    0.56    92.40  600.0 |  93.29   0.561    88.83
+E25     1   |  97.73   0.518    93.51  620.0 |  96.76   0.646    86.13
+E25     2   |  98.00    0.51    89.18  600.0 |  92.15   0.596    82.29
+E25     3   |  96.42   0.538    92.14  600.0 |  91.76   0.788    87.28
+E12     1   |  96.94   0.554    92.42  640.0 |  90.50   1.256    62.10
+E12     2   |  97.57   0.545    88.74  620.0 |  88.62   1.149    63.04
+E12     3   |  95.71   0.546    91.16  640.0 |  89.56    1.11    77.85
+DROP20  1   |  97.39   0.542    93.88  600.0 |  96.94   0.567    88.81
+DROP20  2   |  98.01   0.526    90.18  600.0 |  95.29   0.536    86.29
+DROP20  3   |  96.18   0.548    92.52  600.0 |  92.43   0.667    88.10
+LAT1    1   |  97.80   0.535    90.74  640.0 |  93.02   0.903    69.93
+LAT1    2   |  97.57   0.487    87.78  620.0 |  95.44   0.803    73.13
+LAT1    3   |  96.27   0.566    87.57  620.0 |  87.70   1.028    76.20
+LAT2    1   |  97.46   0.579    89.99  660.0 |  82.83   3.399    41.08
+LAT2    2   |  97.01   0.542    86.25  660.0 |  91.63    3.12    39.64
+LAT2    3   |  95.52   0.684    85.33  680.0 |  81.68   2.957    65.45
+R1 (no harm on time): V2 >= 90 and stop <= 1.0 px: PASS [True, True, True] (prediction 85%)
+R2 (a tick late): V2 >= 90 and stop <= 1.0 px: PASS [True, True, True] (prediction 70%)
+R3 (two ticks late): V2 >= 90 and stop <= 1.0 px: PASS [True, True, True] (prediction 45%)
+R4 (12.5 frames a second): V2 >= 90 and stop <= 1.0 px: PASS [True, True, True] (prediction 50%)
+seed 1 fine-tune: 4631 s (4.63 s an update); move loss 0.1663 at update 100 -> 0.1297 at 1000
+seed 2 fine-tune: 4674 s (4.67 s an update); move loss 0.19 at update 100 -> 0.1335 at 1000
+seed 3 fine-tune: 4615 s (4.62 s an update); move loss 0.1848 at update 100 -> 0.1466 at 1000

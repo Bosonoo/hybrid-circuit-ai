@@ -1,0 +1,65 @@
+PASS MARKS AND PREDICTIONS: V11, LEARNING DARK MODE WITHOUT FORGETTING, FOUR WAYS (vision_eye_dark.py)
+Written Sunday 13 December 2026, 4:37 pm Sydney time, by Claude (an AI assistant made by Anthropic), before
+vision_eye_dark.py has run. The owner asked at 4:19 pm for the night's experiments, with the ideas in his document
+(Stateful_Local_AI.docx) to try, and raised the Modal limit to USD 200. Runs on Modal.
+
+WHY
+Two questions in one run. (1) The owner's density-map idea: parts of a network that carry established knowledge
+become dense and hard to change while the rest stays fluid, and dense parts can melt again. Does it let the eye learn
+something new without forgetting the old, and does gathering density into whole units (clumps) do better than giving
+each weight its own? (2) Gemini's screen bridge found that the pointers miss bright buttons on dark backgrounds:
+v1 must see dark mode, and adding skills later without losing old ones is how v1 grows.
+
+SKILLS
+ A (old): Y8's screens, dark targets (0.05) on mid-grey (0.5), as V9r's PFR networks learned them.
+ B (new): dark mode: the same layouts and teacher, recoloured: background 0.12, windows 0.02-0.40 (Y8's 0.2-0.8 mapped
+   linearly), targets bright (0.80), the pointer white (0.95) as before.
+
+THE FOUR ARMS (from V9r's PFR networks, seeds 1 and 2; 800 updates of 32 streams x 512 ticks, learning rate 3e-4 on
+Y8's cosine schedule, mixed screen timing, the network driving 80%: V9r's recipe)
+ plain  : every stream in dark mode.
+ weight : as plain, but every weight's step is scaled by 1 / (1 + K D), K = 10, with D its importance to skill A (the
+          mean squared gradient of skill A's loss over 16 windows of 32 streams x 256 ticks of V9r's practice, scaled
+          to a mean of 1 over all weights): a per-weight density map.
+ clump  : as weight, but every weight of a hidden unit (its three gates' input and recurrent rows and biases), or of an
+          output row, carries that unit's mean importance: density gathered into units. Melting: every 100 updates,
+          if dark-mode move accuracy rose by less than 1 point and is under 92%, the 10% of units with the largest
+          recent dark-mode gradients (a running average) have their density halved.
+ replay : half the streams in dark mode, half on skill A's screens, no density.
+
+TESTS
+ V9r's bench (bench seeds 9-11, 600 streams, on time, move read as trained), on skill A's screens ("grey") and on
+ dark-mode screens ("dark"), for every arm and seed and for the starting networks ("base").
+
+MARKS (both seeds)
+ D1 (dark mode is learnable): plain: dark V2 >= 85%.
+ D2 (forgetting is real): plain: grey V2 at least 10 points below base's grey V2. (If D2 fails there was little to
+    protect, and D4 and D5 say little.)
+ D3 (replay keeps both): replay: grey V2 >= 90% and dark V2 >= 85%.
+ D4 (density helps): weight: grey V2 at least 10 points above plain's, and dark V2 no more than 5 points below plain's.
+ D5 (clumping adds): clump: grey V2 at least 3 points above weight's, and dark V2 no more than 3 points below weight's.
+ Reported: stop error and V3 on both screens, the training curves, when the clump arm melted.
+
+PREDICTIONS
+ D1  75%
+ D2  60%
+ D3  70%
+ D4  45%
+ D5  25%
+
+SELFTEST FIRST (vision_eye_dark.py check). Nothing trains unless it passes:
+ 1. dark mode keeps the layouts of Y8's world with the same random numbers, recolours them, and a new target fires ON
+    pulses (none OFF) in its blocks;
+ 2. the importance map is finite with a mean of 1, and in the clumped map every weight of a unit carries that unit's
+    mean importance;
+ 3. the scaled step equals Adam's step times each weight's factor;
+ 4. practice puts every stream in dark mode for plain and half for replay, and a still screen sends no pulses after
+    the start;
+ 5. melting halves the density of exactly the 10% of units with the largest recent gradients;
+ 6. one update in each arm runs with a finite loss, and the bench runs on both screens.
+
+ONE DECLARED REVISION allowed, before any training result.
+
+COST
+ One Modal L4 with 8 processors: the selftest, then the eight fine-tunes and the two starting networks' tests side by
+ side, about 1.5-2 hours: about USD 3.

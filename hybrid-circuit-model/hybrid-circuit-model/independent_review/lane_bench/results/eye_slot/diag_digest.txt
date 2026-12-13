@@ -1,0 +1,135 @@
+SLOT DIAGNOSES FOR V9f (13 December 2026), run on Modal CPUs after V9f's first selftest failed at 1:42 pm.
+slot_diag.py: V9f's original front end (V9e's labels, 400 updates) with the slot's settings sorted by cause.
+slot_diag2.py: front-end labels old/trail x practice plain/blinky, seeds 1-2; the slot simulated with the trail gate.
+
+### slot_diag.py --seed 1 --threads 2
+02:53:08 front end s1, 400 updates: within one block of the target on 99.2% of 261 target ticks of 4 fresh windows (296 s)
+1542 stream-ticks with pulses; 85 targets on screen
+S_ON  R px | settings  near a target  precision% | targets found  recall%
+0.5      0 |     1171           537       45.9 |            85    100.0
+0.5      6 |      288            73       25.3 |            71     83.5
+0.5      8 |      239            73       30.5 |            71     83.5
+0.5     10 |      208            73       35.1 |            71     83.5
+0.5     12 |      185            72       38.9 |            70     82.4
+0.7      0 |      586           319       54.4 |            82     96.5
+0.7      6 |      197            71       36.0 |            69     81.2
+0.7      8 |      175            71       40.6 |            69     81.2
+0.7     10 |      163            71       43.6 |            69     81.2
+0.7     12 |      149            70       47.0 |            68     80.0
+0.9      0 |      130           112       86.2 |            68     80.0
+0.9      6 |       78            67       85.9 |            65     76.5
+0.9      8 |       76            67       88.2 |            65     76.5
+0.9     10 |       75            67       89.3 |            65     76.5
+0.9     12 |       72            66       91.7 |            64     75.3
+0.97     0 |       66            62       93.9 |            54     63.5
+0.97     6 |       60            56       93.3 |            54     63.5
+0.97     8 |       59            56       94.9 |            54     63.5
+0.97    10 |       59            56       94.9 |            54     63.5
+0.97    12 |       56            55       98.2 |            53     62.4
+false settings at s > 0.5, no gate: 634: near_pointer 468, blink_no_target 73, blink_target_elsewhere 16, no_target 1, target_elsewhere 76
+false settings over 8 px from the pointer: 166; pulse blocks median 8, quartiles 2-42
+true settings: 537; pulse blocks median 1, quartiles 1-2; pointer within 8 px of the target on 464
+wake-up blinks with a power-on target on screen: 5; front end's place within 6 px of it on 2; s median 0.917; slot set near it at s > 0.5: 2, 0.7: 2, 0.9: 2, 0.97: 1
+no target, no blink, place over 8 px from the pointer: 45 ticks; s median 0.092, 90th percentile 0.299, share over 0.5 2.2%
+
+### slot_diag.py --seed 2 --threads 2
+02:53:08 front end s2, 400 updates: within one block of the target on 97.2% of 216 target ticks of 4 fresh windows (296 s)
+1542 stream-ticks with pulses; 85 targets on screen
+S_ON  R px | settings  near a target  precision% | targets found  recall%
+0.5      0 |     1215           548       45.1 |            85    100.0
+0.5      6 |      309            78       25.2 |            75     88.2
+0.5      8 |      254            78       30.7 |            75     88.2
+0.5     10 |      216            78       36.1 |            75     88.2
+0.5     12 |      193            78       40.4 |            75     88.2
+0.7      0 |      573           314       54.8 |            83     97.6
+0.7      6 |      200            74       37.0 |            71     83.5
+0.7      8 |      176            74       42.0 |            71     83.5
+0.7     10 |      167            74       44.3 |            71     83.5
+0.7     12 |      157            74       47.1 |            71     83.5
+0.9      0 |      159           141       88.7 |            68     80.0
+0.9      6 |       74            64       86.5 |            61     71.8
+0.9      8 |       72            64       88.9 |            61     71.8
+0.9     10 |       71            64       90.1 |            61     71.8
+0.9     12 |       68            64       94.1 |            61     71.8
+0.97     0 |       70            68       97.1 |            56     65.9
+0.97     6 |       59            57       96.6 |            54     63.5
+0.97     8 |       58            57       98.3 |            54     63.5
+0.97    10 |       58            57       98.3 |            54     63.5
+0.97    12 |       57            57      100.0 |            54     63.5
+false settings at s > 0.5, no gate: 667: near_pointer 491, blink_no_target 73, blink_target_elsewhere 15, no_target 3, target_elsewhere 85
+false settings over 8 px from the pointer: 176; pulse blocks median 4, quartiles 2-31
+true settings: 548; pulse blocks median 1, quartiles 1-2; pointer within 8 px of the target on 470
+wake-up blinks with a power-on target on screen: 5; front end's place within 6 px of it on 2; s median 0.871; slot set near it at s > 0.5: 2, 0.7: 2, 0.9: 2, 0.97: 1
+no target, no blink, place over 8 px from the pointer: 47 ticks; s median 0.111, 90th percentile 0.385, share over 0.5 6.4%
+
+### slot_diag2.py --seed 1 --labels old --regime plain --threads 2
+03:05:02 old_plain_s1: front end 400 updates in 276 s; 20960 target ticks in its loss, 1746 of them within 5 ticks of a blink
+evaluation: 32768 stream-ticks; 141 targets showed themselves over 10 px from the pointer's trail; 5577 stream-ticks with a target over 10 px from the pointer; cases: wake 80, blink 30, onset 61
+S_ON | settings prec% recall% | slot useful% wrong% | wake near/wrong/empty | blink near/wrong/empty | onset near/wrong/empty
+0.5  |    278  45.7   78.7 |   45.5  32.10 |  54/ 25/  1 |  14/ 11/  4 |  52/  3/  2
+0.7  |    230  53.5   76.6 |   44.3  22.51 |  52/ 22/  6 |  13/ 10/  6 |  51/  4/  2
+0.9  |    140  82.1   71.6 |   41.4   7.22 |  48/ 15/ 17 |  12/ 10/  7 |  48/  1/  8
+0.97 |    104  91.3   58.2 |   34.3   1.90 |  43/  4/ 33 |  11/  5/ 13 |  35/  1/ 21
+
+### slot_diag2.py --seed 2 --labels old --regime plain --threads 2
+03:05:01 old_plain_s2: front end 400 updates in 275 s; 20557 target ticks in its loss, 1750 of them within 5 ticks of a blink
+evaluation: 32768 stream-ticks; 141 targets showed themselves over 10 px from the pointer's trail; 5577 stream-ticks with a target over 10 px from the pointer; cases: wake 80, blink 30, onset 61
+S_ON | settings prec% recall% | slot useful% wrong% | wake near/wrong/empty | blink near/wrong/empty | onset near/wrong/empty
+0.5  |    286  47.2   83.7 |   48.8  33.26 |  57/ 21/  2 |  16/  9/  4 |  56/  1/  0
+0.7  |    238  55.0   80.9 |   47.0  23.95 |  57/ 18/  5 |  16/  7/  6 |  52/  3/  2
+0.9  |    137  89.1   74.5 |   43.5   5.26 |  56/  8/ 16 |  16/  6/  7 |  45/  1/ 11
+0.97 |    105  97.1   61.7 |   36.5   0.77 |  46/  0/ 34 |  14/  2/ 13 |  37/  1/ 19
+
+### slot_diag2.py --seed 1 --labels trail --regime plain --threads 2
+03:04:43 trail_plain_s1: front end 400 updates in 258 s; 3271 target ticks in its loss, 1058 of them within 5 ticks of a blink
+evaluation: 32768 stream-ticks; 141 targets showed themselves over 10 px from the pointer's trail; 5577 stream-ticks with a target over 10 px from the pointer; cases: wake 80, blink 30, onset 61
+S_ON | settings prec% recall% | slot useful% wrong% | wake near/wrong/empty | blink near/wrong/empty | onset near/wrong/empty
+0.5  |    183  87.4   94.3 |   56.2   5.37 |  72/  5/  3 |  22/  2/  5 |  57/  0/  0
+0.7  |    166  92.8   90.8 |   53.8   2.85 |  71/  5/  4 |  21/  2/  6 |  53/  0/  4
+0.9  |    157  96.2   88.7 |   52.5   1.57 |  69/  4/  7 |  21/  2/  6 |  52/  0/  5
+0.97 |    149  97.3   85.8 |   50.3   0.66 |  66/  2/ 12 |  19/  2/  8 |  51/  0/  6
+
+### slot_diag2.py --seed 2 --labels trail --regime plain --threads 2
+03:04:42 trail_plain_s2: front end 400 updates in 257 s; 3151 target ticks in its loss, 1003 of them within 5 ticks of a blink
+evaluation: 32768 stream-ticks; 141 targets showed themselves over 10 px from the pointer's trail; 5577 stream-ticks with a target over 10 px from the pointer; cases: wake 80, blink 30, onset 61
+S_ON | settings prec% recall% | slot useful% wrong% | wake near/wrong/empty | blink near/wrong/empty | onset near/wrong/empty
+0.5  |    209  77.0   95.0 |   57.1  10.77 |  73/  6/  1 |  22/  2/  5 |  57/  0/  0
+0.7  |    189  85.2   95.0 |   57.1   6.76 |  73/  4/  3 |  22/  2/  5 |  57/  0/  0
+0.9  |    165  93.9   90.8 |   54.3   2.08 |  72/  2/  6 |  22/  2/  5 |  52/  0/  5
+0.97 |    152  96.7   87.2 |   51.7   0.98 |  69/  1/ 10 |  19/  2/  8 |  50/  0/  7
+
+### slot_diag2.py --seed 1 --labels old --regime blinky --threads 2
+03:05:04 old_blinky_s1: front end 400 updates in 277 s; 34584 target ticks in its loss, 8274 of them within 5 ticks of a blink
+evaluation: 32768 stream-ticks; 141 targets showed themselves over 10 px from the pointer's trail; 5577 stream-ticks with a target over 10 px from the pointer; cases: wake 80, blink 30, onset 61
+S_ON | settings prec% recall% | slot useful% wrong% | wake near/wrong/empty | blink near/wrong/empty | onset near/wrong/empty
+0.5  |    266  55.6   90.1 |   53.1  24.22 |  66/ 13/  1 |  19/  6/  4 |  57/  0/  0
+0.7  |    214  67.3   87.2 |   51.3  13.69 |  66/ 11/  3 |  19/  5/  5 |  53/  1/  3
+0.9  |    151  92.1   85.1 |   49.8   2.60 |  64/  7/  9 |  17/  5/  7 |  52/  0/  5
+0.97 |    116 100.0   68.8 |   41.0   0.00 |  51/  0/ 29 |  17/  0/ 12 |  43/  0/ 14
+
+### slot_diag2.py --seed 2 --labels old --regime blinky --threads 2
+03:05:04 old_blinky_s2: front end 400 updates in 277 s; 35036 target ticks in its loss, 8404 of them within 5 ticks of a blink
+evaluation: 32768 stream-ticks; 141 targets showed themselves over 10 px from the pointer's trail; 5577 stream-ticks with a target over 10 px from the pointer; cases: wake 80, blink 30, onset 61
+S_ON | settings prec% recall% | slot useful% wrong% | wake near/wrong/empty | blink near/wrong/empty | onset near/wrong/empty
+0.5  |    288  51.7   90.1 |   53.4  28.66 |  66/ 13/  1 |  19/  5/  5 |  57/  0/  0
+0.7  |    247  60.3   90.1 |   53.4  21.37 |  66/ 12/  2 |  19/  5/  5 |  57/  0/  0
+0.9  |    154  92.9   85.8 |   50.6   3.33 |  66/  7/  7 |  19/  4/  6 |  51/  0/  6
+0.97 |    117 100.0   70.2 |   41.6   0.00 |  52/  0/ 28 |  16/  0/ 13 |  43/  0/ 14
+
+### slot_diag2.py --seed 1 --labels trail --regime blinky --threads 2
+03:05:49 trail_blinky_s1: front end 400 updates in 325 s; 6609 target ticks in its loss, 5992 of them within 5 ticks of a blink
+evaluation: 32768 stream-ticks; 141 targets showed themselves over 10 px from the pointer's trail; 5577 stream-ticks with a target over 10 px from the pointer; cases: wake 80, blink 30, onset 61
+S_ON | settings prec% recall% | slot useful% wrong% | wake near/wrong/empty | blink near/wrong/empty | onset near/wrong/empty
+0.5  |    187  88.8   97.2 |   58.5   5.50 |  76/  3/  1 |  24/  0/  5 |  57/  0/  0
+0.7  |    166  97.6   94.3 |   56.7   1.17 |  76/  2/  2 |  24/  0/  5 |  53/  0/  4
+0.9  |    156  99.4   90.1 |   53.8   0.06 |  72/  1/  7 |  23/  0/  6 |  51/  0/  6
+0.97 |    140 100.0   83.0 |   49.3   0.00 |  64/  0/ 16 |  20/  0/  9 |  49/  0/  8
+
+### slot_diag2.py --seed 2 --labels trail --regime blinky --threads 2
+03:05:51 trail_blinky_s2: front end 400 updates in 327 s; 6692 target ticks in its loss, 6058 of them within 5 ticks of a blink
+evaluation: 32768 stream-ticks; 141 targets showed themselves over 10 px from the pointer's trail; 5577 stream-ticks with a target over 10 px from the pointer; cases: wake 80, blink 30, onset 61
+S_ON | settings prec% recall% | slot useful% wrong% | wake near/wrong/empty | blink near/wrong/empty | onset near/wrong/empty
+0.5  |    206  78.2   95.0 |   57.1   9.86 |  73/  5/  2 |  22/  2/  5 |  57/  0/  0
+0.7  |    179  86.6   90.8 |   54.2   5.26 |  72/  5/  3 |  22/  2/  5 |  52/  1/  4
+0.9  |    156  96.8   88.7 |   52.6   1.11 |  70/  3/  7 |  21/  2/  6 |  51/  0/  6
+0.97 |    122 100.0   72.3 |   43.4   0.00 |  56/  0/ 24 |  18/  0/ 11 |  43/  0/ 14

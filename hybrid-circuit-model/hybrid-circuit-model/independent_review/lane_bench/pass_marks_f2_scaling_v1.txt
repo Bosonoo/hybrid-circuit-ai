@@ -1,0 +1,59 @@
+PASS MARKS AND PREDICTIONS: F2 AT v1 SCALE, THE CIRCUIT AGAINST THE GRU AS BOTH GROW (scaling_v1.py)
+Written Sunday 13 December 2026, 5:27 pm Sydney time, by Claude (an AI assistant made by Anthropic), before
+scaling_v1.py has run. Part of the owner's overnight request (4:19 pm). Runs on Modal. It needs TinyStories-train.txt
+(1.92 GB, licence CDLA-Sharing-1.0), which I asked the owner's OK to download onto the Modal volume at 5:25 pm; it
+runs only with that OK.
+
+WHY
+proposal_before_v1.md fixed a v1 gate before any of the work ran. Its item 4 (F2 SC2) asks that the circuit improve with
+size no worse than the GRU. scaling_check.py left it inconclusive: its 18.5 million characters were too few for even the
+GRU to gain from more text (SC0 failed). The cost bench of 13 December shows that USD 200 can train a circuit of
+30-100M numbers on billions of characters, so v1's size is now a question of quality, not money. This run measures how
+the gap between the circuit and the GRU moves from 2M to 29M numbers when neither runs short of text.
+
+THE ARMS (seed 1; imported unchanged)
+ L2   scaling_check.py's L2LM (four of layered.py's two-gate conductance layers, no notebook), widths 262, 524 and 1048
+      (about 2.1M, 7.6M and 28.9M numbers), lr 0.02, matmuls in bf16 (found safe by scaling_check.py)
+ GRU  lang/baselines.py's one-layer GRULM, its hidden size matched to each L2 by matched_hidden, lr 0.002
+ Every run: 24,414 updates of 128 x 128 characters (400 million characters of TinyStories-train.txt, its start, no
+ character seen twice), streams carried and reset every 16 updates, S drawn from {2, 4} each update (L2), Adam on
+ scaling_check.py's cosine schedule, gradients clipped at 1.
+
+HELD-OUT TEXT
+ scaling_check.py's: the last 5% of TinyStories-valid.txt (971,649 characters), with its 64-symbol vocabulary, at S = 4,
+ so these numbers line up with the earlier run. Every 2,000 updates and at the end.
+
+MARKS
+ SC0 (validity): the GRU's held-out bits per character fall by at least 0.05 from the smallest to the largest size.
+ SC1 (the circuit grows): each larger L2 is at least 0.02 bpc below the next smaller one.
+ SC2 (the v1 gate's item 4): L2's fall from the smallest to the largest size is at least 80% of the GRU's.
+ Reported: the gap L2 - GRU at each size; a straight-line fit of log bpc against log size for each, and what it guesses
+ at 100M numbers; held-out bpc at 100M and 200M characters within each run; training time.
+
+PREDICTIONS
+ SC0  90%
+ SC1  70%
+ SC2  40%
+ My guess for the gap at 2.1M: 0.04-0.10 bpc (scaling_check.py: 0.099 at 1,500 updates).
+
+WHAT EACH ANSWER CHANGES (fixed now)
+ SC2 passes: the gate's item 4 is met, and v1's language core can be the circuit at the largest size the budget trains
+             well (the fit gives the expected quality).
+ SC2 fails with SC0 passing: the circuit falls further behind as it grows. v1's language core is then the GRU (with the
+             copy path and the native memory), as the gate already says, and the circuit stays the hardware line.
+ SC0 fails: no verdict; the run says only that 400M characters are still too few at these sizes.
+
+SELFTEST FIRST (scaling_v1.py check):
+ 1. the vocabulary and held-out split are scaling_check.py's (V = 64, 971,649 held-out characters, its training split
+    18,461,330);
+ 2. the training ids are the vocabulary's encoding of TinyStories-train.txt (the first 4,000 compared with
+    Vocab.encode), 400,000,001 of them;
+ 3. streams: y is x one character on, and each update carries on where the last stopped;
+ 4. each GRU is within 2% of its L2's size;
+ 5. one update of each arm runs on the card.
+
+ONE DECLARED REVISION allowed, before any result.
+
+COST
+ H100-class cards, 6 runs side by side. The cost bench gives about 35, 45 and 90 minutes for the three L2 runs and under
+ 15 minutes for each GRU: about 3.3 card-hours, USD 13-15.

@@ -1,0 +1,85 @@
+PASS MARKS AND PREDICTIONS: V9f, THE EYE WITH A "WHERE" MAP AND A ONE-SLOT TARGET MEMORY (vision_eye_slot.py)
+Written Sunday 13 December 2026, 1:38 pm, by Claude (an AI assistant made by Anthropic), before vision_eye_slot.py exists
+or has run. Part of the owner's request (2:29 am) to get the vision and cursor working. Runs on Modal.
+
+WHY
+V9e's small shared front end finds a target among clutter (within one block on 98% of target ticks), but the GRU never
+used its three lanes (blink_diag4.py: with the blink shown only through them, the networks never move). Those lanes
+carried the target's place for a single tick, and the GRU already had its own way to find new targets, so nothing
+pushed it to read them. This run turns the flash into a steady signal: a one-slot memory of "where I am going", set
+when the front end is confident and kept until the pointer gets there, given to the GRU every tick as its offset from
+the pointer. The teacher's velocity is (nearly) that offset times a gain, so a network that reads the slot has an easy
+mapping to learn.
+
+THE ARM (seeds 1-3)
+ 1. The "where" front end: V9e's (2 -> 8 -> 8 -> 1 channels over the periphery's on and off maps, plus a "no target
+    here" score, about 750 weights), trained alone on V9e's labels over V9d's practice driven by the teacher: 400
+    updates of 16 streams x 128 ticks, learning rate 3e-3. Then frozen.
+ 2. The slot, kept for each stream by the pet itself: each tick the front end gives s (the chance a target is showing)
+    and the place it points to. If s > 0.5 the slot is set to that place. The slot empties when the pointer comes
+    within 4 px (one block) of it, after 150 ticks (3 s) unfilled by arrival, and at power-on. Three new lanes: full
+    (0 or 1), and full x (slot - pointer) in x and y, in the hand sense's units.
+ 3. PFRg: V9r's networks with the three slot lanes added (weights at zero, so it starts as exactly V9r's network),
+    fine-tuned with V9d's practice (centre-surround wake-up blink 20-40 ticks after every power-on with the pointer left
+    out, 60% of power-ons with a target that the teacher reaches for only after the blink, power-ons at 15% of streams
+    a window, random blinks in half the streams), 1,000 updates of 32 streams x 512 ticks, learning rate 3e-4 on Y8's
+    cosine schedule, mixed screen timing, the network's share of driving rising from 0 to 0.8 over the first 200
+    updates (as V9e).
+
+TESTS
+ V9d's bench on V9's fresh streams (bench seeds 9-11, 600 a network), move read as trained (logit > 0): W (wake-up
+ blink at tick 25) and W2 (and every 100 ticks) at E50; also reported: no blink at E50, W at LAT1. Also reported: the
+ front end's accuracy after step 1.
+
+MARKS (every seed)
+ G1 (finds what is already there): W: targets on screen at power-on found within 2 s of the wake-up blink >= 80%.
+ G2 (new targets unharmed): W: V2 >= 90% and median stop error <= 1.0 px.
+ G3 (keeps still): W: V3 >= 85%.
+ G4 (blinks while busy do no harm): W2: V2 >= 90% and V3 >= 85%.
+
+PREDICTIONS
+ G1  60%
+ G2  80%
+ G3  65%
+ G4  50%
+
+SELFTEST FIRST (vision_eye_slot.py check). Nothing trains unless it passes:
+ 1. with the slot lanes' weights at zero, the network gives V9r's outputs exactly (float64);
+ 2. the front end trained alone (80 updates, as V9e's selftest) points within one block of the target on at least
+    half of the target ticks of fresh windows;
+ 3. with that front end, in teacher-driven practice: at least 80% of new targets set the slot within 6 px of their
+    centre within 12 ticks of appearing, and at least 80% of slot settings are within 6 px of a target on screen;
+ 4. power-on empties the slot, and the lanes equal full x (slot - pointer);
+ 5. a few updates run with a finite loss, and V9d's bench runs with the new network.
+
+NO DECLARED REVISION.
+
+COST
+ One Modal NVIDIA L4: about 15 minutes for the three front ends, then three fine-tunes side by side and four tests
+ each, about 2 hours in all: about USD 2.5. With it the night comes to about USD 119 of the owner's USD 130 limit.
+
+NOTE 1:39 pm, while writing the script, before anything has run: the front end is trained only on ticks that have
+pulses (V9e's labels leave out ticks without any), so on a tick with no pulses at all its s means nothing. The slot
+therefore treats such a tick as "nothing new to see" (s = 0): the slot is set only on ticks with pulses. Nothing else
+changed.
+
+NOTE 2, 2:11 pm, before any training or testing (declared revision): the run started at 1:41 pm and stopped at its
+selftest at 1:42 pm. Check 3 failed: 82.4% of the targets on screen set the slot near them, but only 11.4% of its
+1,542 settings were within 6 px of a target. Nothing trained or was tested. Diagnosis on CPUs (slot_diag.py and
+slot_diag2.py, teacher driving, results/eye_slot/diag/): V9e's labels count a tick as a target tick whenever the
+target's blocks have pulses, and most of those pulses are the pointer's own as it reaches the target (about 85% of the
+target ticks), so the front end learned to call the pointer's movement a target. With those labels (and the gate in
+(b) below) the slot held the power-on target 8 ticks after only 48-56 of 80 wake-up blinks. Three changes, chosen from
+slot_diag2.py's comparison of four ways:
+ (a) the front end's loss leaves out every target tick whose target lies within 10 px of the pointer's last 8
+     positions (the other ticks with pulses still count as "no target here");
+ (b) the slot is set only when s > 0.9 (was 0.5) and the place is more than 10 px from the pointer's last 8 positions;
+ (c) selftests 2 and 3 use the real run's front end of seed 1 (the three front ends are now trained first, before the
+     selftest): 2 asks that it points within one block of the target on at least half the target ticks of 4 fresh
+     windows; 3 asks, in V9d's practice driven by the teacher (32 streams, 4 windows of 256 ticks, each starting at
+     power-on), that at least 80% of the slot's settings are within 6 px of the target on screen and at least 80% of
+     the targets that showed themselves more than 10 px from the pointer's trail set it so. Check 4 also asks that a
+     confident call 3 px from the pointer leaves the slot empty and one 40 px away sets it.
+In slot_diag2.py (front ends trained there, seeds 1-2) changes (a) and (b) gave settings 94-96% on a target, 89-91% of
+targets found, and the slot on the power-on target 8 ticks after 69-72 of 80 wake-up blinks. The marks, the
+predictions, the fine-tune and the tests are unchanged.

@@ -1,0 +1,11 @@
+C2c, THE CIRCUIT POINTER WITH V9f'S SLOT (vision_circuit_slot.py; pass_marks_c2c_circuit_slot.txt). Seed 1, 1,500 updates of C2b's recipe; V9's fresh streams on time (600 streams) and Y8's bench (seed 7).
+E50: V2 55.42%, stop 1.444 px, V3 67.33%, 620.0 ms (C2b: 3.63%, 5.332 px, 84.08%)
+Y8's bench: V2 56.1%, stop 1.446 px, V3 65.15% (C2b: 3.8%, 6.338 px, 84.52%)
+training: 17142 s (11.43 s an update); move loss / velocity loss, with the slot | C2b at the same update:
+     300: 0.238 / 0.0944 (slot full 9.0%) | 0.4007 / 0.4088
+     500: 0.3026 / 0.1338 (slot full 8.0%) | 0.4731 / 0.462
+    1000: 0.3528 / 0.1698 (slot full 7.0%) | 0.5588 / 0.5318
+    1500: 0.3385 / 0.1401 (slot full 6.9%) | 0.5475 / 0.3838
+C1 (learns with the slot): move loss at update 1,500 <= 0.35: PASS (0.3385; prediction 45%)
+C2 (points): E50 V2 >= 80% and stop <= 1.5 px: FAIL (prediction 35%)
+C3 (keeps still): E50 V3 >= 80%: FAIL (prediction 50%)

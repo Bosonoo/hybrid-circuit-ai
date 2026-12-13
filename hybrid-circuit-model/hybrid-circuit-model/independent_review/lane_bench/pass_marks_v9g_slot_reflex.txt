@@ -1,0 +1,50 @@
+PASS MARKS AND PREDICTIONS: V9g, THE SLOT WITH A REACH REFLEX (vision_eye_servo.py)
+Written Sunday 13 December 2026, 4:51 pm Sydney time, by Claude (an AI assistant made by Anthropic), before
+vision_eye_servo.py has run. Part of the owner's overnight request (4:19 pm). Runs on Modal (processors only).
+
+WHY
+V9f failed G1 (targets on screen at power-on found within 2 s of the wake-up blink: 37.1, 59.1 and 28.3%, against
+12-16% before the slot). Its networks do rely on the slot: fed zeros on the slot lanes, they find only 2.5-7.6% of
+those targets and 30-39% of new ones (slot_diag3.py). The same diagnosis splits the misses:
+ - when the slot holds the target 8 ticks after the blink (77-83% of cases), the networks set off the right way (aim
+   cosine 0.74-0.87) but drift and miss 30-67% of them, ending a median 8.5-16.5 px away with the slot still full;
+ - when the slot is empty (13-19%), the target is almost never found.
+So the memory works and the reaching from it does not. In a body this is a reflex's job: a remembered target drives
+the hand along a fixed rule while the learned controller does everything else. This run tests that design without
+any training, plus a lower confidence threshold right after a blink (the pet knows when it has blinked).
+
+THE ARMS (V9f's PFRg networks and front ends, seeds 1-3, unchanged; no training)
+ Both arms: for the 5 ticks after any blink the slot is set when s > 0.5 (otherwise s > 0.9 as in V9f); the rest of
+ V9f's slot rule stands (more than 10 px from the pointer's last 8 positions; emptied within 4 px of the pointer, after
+ 150 ticks, and at power-on).
+ reflex   : while the slot is full, the move decision is 'move' and the velocity is the teacher's own rule aimed at
+            the slot (0.25 of the remaining distance a tick, at most 6 px a tick). When the pointer comes within 4 px
+            of the slot, the slot empties and the network drives again for the last pixels.
+ noreflex : the networks drive as in V9f, with the new threshold only.
+
+TESTS
+ V9f's: V9d's bench on V9's fresh streams (bench seeds 9-11, 600 a network, the same drop seeds), W (wake-up blink at
+ tick 25), W2 (and every 100 ticks) and N (no blink) at E50, W at LAT1.
+
+MARKS (reflex arm, every seed; V9f's marks unchanged)
+ G1 (finds what is already there): W E50: V2s(wake) >= 80%.
+ G2 (new targets unharmed): W E50: V2 >= 90% and median stop error <= 1.0 px.
+ G3 (keeps still): W E50: V3 >= 85%.
+ G4 (blinks while busy do no harm): W2 E50: V2 >= 90% and V3 >= 85%.
+ Reported: the noreflex arm (what the threshold alone does), and everything else on the bench.
+
+PREDICTIONS
+ G1  55%
+ G2  75%
+ G3  50%
+ G4  35%
+
+SELFTEST FIRST (vision_eye_servo.py check):
+ 1. a blink sets its streams' count of ticks since a blink to 0, once, and the count then rises each tick;
+ 2. within 5 ticks of a blink s > 0.5 sets the slot, later only s > 0.9, and never within 10 px of the pointer's trail;
+ 3. with a full slot the reflex moves at the teacher's velocity towards it; with an empty slot the network's own
+    output stands;
+ 4. V9d's bench runs with both arms.
+
+COST
+ Tests only, on processors: 24 bench runs of about 4-5 minutes, 6 at a time: under USD 0.5.

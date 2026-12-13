@@ -1,0 +1,20 @@
+V9s, AN EYE THAT ALSO SEES WHAT DOES NOT MOVE (vision_eye_still.py; pass_marks_v9s_still_view.txt).
+PFS = PF + the whole screen at half resolution as plain brightness, every tick. Bench seeds 9-11 (600 streams a network), the same streams as V9's test of PF; move read as trained (R0).
+net arm | V2s% (there at power-on)  V2%    stop px  V3%    V2 median ms | targets at power-on
+ 1  PF  |     0.0                   97.06  0.505    89.32    640.0 | 159
+ 1  PFS |    1.89                   33.32  1.172    75.97    760.0 | 159
+ 2  PF  |    0.63                   95.97  0.491    87.42    620.0 | 159
+ 2  PFS |     0.0                   36.92  1.005    73.61    780.0 | 159
+ 3  PF  |    0.63                   93.29  0.561    88.83    640.0 | 159
+ 3  PFS |     0.0                    0.00   None   100.00     None | 159
+S1 (finds what is already there: V2s >= 90%): FAIL [False, False, False] (prediction 50%)
+S2 (new targets: V2 >= 90%, stop <= 1.0 px): FAIL [False, False, False] (prediction 80%)
+S3 (keeps still no worse: V3 >= PF's - 2): FAIL [False, False, True] (prediction 75%)
+
+Reported: bench seed 7 (Y8's streams), and the decision rule V9 chose, where tested:
+ 1  PFS seed 7 | V2s 0.0  V2 32.59  stop 1.167  V3 75.93
+ 2  PFS seed 7 | V2s 1.64  V2 34.75  stop 1.005  V3 74.2
+ 3  PFS seed 7 | V2s 0.0  V2 0.0  stop None  V3 100.0
+ 1  training: 8,705,667 trainable, 7,170 lanes, 15545 s (5.18 s an update); move loss 0.4697 -> 0.4409 over the last 500 updates
+ 2  training: 8,705,667 trainable, 7,170 lanes, 15562 s (5.19 s an update); move loss 0.4627 -> 0.4083 over the last 500 updates
+ 3  training: 8,705,667 trainable, 7,170 lanes, 15604 s (5.20 s an update); move loss 0.5902 -> nan over the last 500 updates

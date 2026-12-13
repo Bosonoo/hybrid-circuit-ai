@@ -1,0 +1,22 @@
+V9d, THE EYE PRACTISED WITH A WAKE-UP BLINK (vision_eye_wakeblink.py; pass_marks_v9d_wake_blink.txt).
+PFRd = V9r's networks fine-tuned 1,000 updates with a centre-surround wake-up blink (pointer left out) 20-40 ticks after each power-on and random blinks. V9's fresh streams (bench seeds 9-11, 600 a network), R0. W = wake-up blink at tick 25; W2 = and every 100 ticks; N = no blink. V2s(wake) = targets on screen at power-on hit within 2 s of the wake-up blink.
+net  blink cond | V2s(wake)% (targets) | V2%     stop px  ms     | V3%    (stretches)
+1    W     E50  |    13.84   (159)     |   94.4    0.57    600.0 |  89.16 (3036)
+1    W2    E50  |    13.84   (159)     |  86.42   0.629    600.0 |  83.86 (2950)
+1    N     E50  |      0.0   (159)     |  94.61   0.572    600.0 |  93.73 (3030)
+1    W     LAT1 |    15.09   (159)     |  94.94   0.466    640.0 |  87.76 (3014)
+2    W     E50  |      0.0   (159)     |   2.23   3.416    980.0 |  63.47 (2505)
+2    W2    E50  |      0.0   (159)     |   1.57   2.789   1120.0 |  46.98 (2486)
+2    N     E50  |      0.0   (159)     |   3.94   2.907    920.0 |  57.05 (2512)
+2    W     LAT1 |     1.26   (159)     |   2.82   3.393    960.0 |   62.8 (2508)
+3    W     E50  |    11.95   (159)     |  92.01   0.604    620.0 |  88.56 (3007)
+3    W2    E50  |    11.95   (159)     |  81.26   0.682    620.0 |  82.38 (2900)
+3    N     E50  |     0.63   (159)     |  92.16    0.58    620.0 |  94.04 (3004)
+3    W     LAT1 |    12.58   (159)     |  91.55   0.573    680.0 |  84.62 (2972)
+E1 (finds what is already there): W E50 V2s(wake) >= 80%: FAIL [False, False, False] (prediction 50%)
+E2 (new targets unharmed): W E50 V2 >= 90% and stop <= 1.0 px: FAIL [True, False, True] (prediction 85%)
+E3 (keeps still): W E50 V3 >= 85%: FAIL [True, False, True] (prediction 70%)
+E4 (blinks while busy do no harm): W2 E50 V2 >= 90% and V3 >= 85%: FAIL [False, False, False] (prediction 65%)
+seed 1 fine-tune: 4646 s (4.65 s an update); move loss 0.3499 at update 100 -> 0.2007 at 1000; 4785 power-ons, 2874 with a target; 81844 random blinks
+seed 2 fine-tune: 4717 s (4.72 s an update); move loss 0.4017 at update 100 -> 0.611 at 1000; 4883 power-ons, 2952 with a target; 81637 random blinks
+seed 3 fine-tune: 4616 s (4.62 s an update); move loss 0.3605 at update 100 -> 0.2135 at 1000; 4788 power-ons, 2878 with a target; 82352 random blinks

@@ -1,0 +1,26 @@
+V11, LEARNING DARK MODE WITHOUT FORGETTING (vision_eye_dark.py; pass_marks_v11_dark_mode.txt).
+From V9r's PFR networks, 800 updates. grey = skill A's screens (dark targets on mid-grey); dark = dark mode (bright targets on near-black). V9r's bench, bench seeds 9-11, 600 streams, on time, R0.
+arm     seed | grey V2%  stop px  V3%   | dark V2%  stop px  V3%
+base    1    |   97.24    0.539   93.67 |     0.0     None    42.3
+base    2    |    97.9    0.543   90.23 |    0.05    1.029   31.38
+plain   1    |    7.03     1.31   84.89 |     0.0     None   15.89
+plain   2    |    0.44    1.541   91.86 |    0.39    9.128   70.87
+weight  1    |   79.45    0.743   89.41 |    0.05   59.231   65.69
+weight  2    |    29.8    0.905   91.45 |    0.39    4.308    44.2
+clump   1    |   45.16    0.912   81.93 |     0.0     None   30.72
+clump   2    |    4.28     1.04   92.05 |     0.0     None   37.48
+replay  1    |   96.27    0.606    90.8 |    0.05     1.35    9.82
+replay  2    |   95.83    0.563    88.2 |     0.0     None   24.05
+D1 (dark mode learned): plain dark V2 >= 85%: FAIL [False, False] (prediction 75%)
+D2 (forgetting is real): plain grey V2 <= base grey V2 - 10: PASS [True, True] (prediction 60%)
+D3 (replay keeps both): replay grey V2 >= 90% and dark V2 >= 85%: FAIL [False, False] (prediction 70%)
+D4 (density helps): weight grey V2 >= plain grey + 10 and weight dark V2 >= plain dark - 5: PASS [True, True] (prediction 45%)
+D5 (clumping adds): clump grey V2 >= weight grey + 3 and clump dark V2 >= weight dark - 3: FAIL [False, False] (prediction 25%)
+plain s1: 4233 s; move right in dark mode 67.29% at update 100 -> 77.65% at 800
+plain s2: 4076 s; move right in dark mode 68.45% at update 100 -> 79.16% at 800
+weight s1: 4178 s; move right in dark mode 65.29% at update 100 -> 71.05% at 800
+weight s2: 4175 s; move right in dark mode 69.17% at update 100 -> 78.08% at 800
+clump s1: 4188 s; move right in dark mode 66.69% at update 100 -> 75.05% at 800; melts [300, 400, 700, 800]
+clump s2: 4272 s; move right in dark mode 68.33% at update 100 -> 76.77% at 800; melts [400, 500, 700, 800]
+replay s1: 4110 s; move right in dark mode 66.93% at update 100 -> 74.69% at 800; on grey 93.13%
+replay s2: 4258 s; move right in dark mode 67.43% at update 100 -> 74.08% at 800; on grey 92.93%

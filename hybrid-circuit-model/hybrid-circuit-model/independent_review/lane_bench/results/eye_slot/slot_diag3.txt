@@ -1,0 +1,25 @@
+V9f DIAGNOSIS (slot_diag3.py): targets on screen at power-on, W E50 (wake-up blink at tick 25), V9's fresh streams. 'slot' = as trained; 'noslot' = the slot lanes fed as zero. Slot state 8 ticks after the blink; hit = within 100 ticks of the blink.
+seed 1 slot: 159 power-on targets; hit 58 (36.5%; the bench says 36.48%)
+  slot on       : 126 targets, hit  45.2% | 0-9: moving 8%, cos 0.84; 10-29: moving 76%, cos 0.84; 30-59: moving 69%, cos 0.59; 60-99: moving 46%, cos 0.17
+      misses 69: closest approach median 12.4 px; slot emptied before the end in 5 (pointer then 4.6 px from the target, median), still full at the end in 64
+  slot elsewhere:   3 targets, hit   0.0% | 0-9: moving 27%, cos 0.95; 10-29: moving 95%, cos 0.79; 30-59: moving 74%, cos 0.52; 60-99: moving 50%, cos -0.21
+      misses 3: closest approach median 21.4 px; slot emptied before the end in 1 (pointer then 13.9 px from the target, median), still full at the end in 2
+  slot empty    :  30 targets, hit   3.3% | 0-9: moving 2%, cos 0.63; 10-29: moving 6%, cos 0.97; 30-59: moving 3%, cos 0.75; 60-99: moving 0%, cos 0.00
+      misses 29: closest approach median 68.1 px; slot emptied before the end in 0 (pointer then nan px from the target, median), still full at the end in 0
+seed 1 noslot: missing
+seed 2 slot: 159 power-on targets; hit 94 (59.1%; the bench says 59.12%)
+  slot on       : 132 targets, hit  70.5% | 0-9: moving 12%, cos 0.92; 10-29: moving 83%, cos 0.87; 30-59: moving 81%, cos 0.57; 60-99: moving 54%, cos 0.36
+      misses 39: closest approach median 8.5 px; slot emptied before the end in 9 (pointer then 5.2 px from the target, median), still full at the end in 30
+  slot elsewhere:   6 targets, hit  16.7% | 0-9: moving 12%, cos 0.96; 10-29: moving 91%, cos 0.88; 30-59: moving 59%, cos 0.69; 60-99: moving 39%, cos 0.19
+      misses 5: closest approach median 17.6 px; slot emptied before the end in 3 (pointer then 21.9 px from the target, median), still full at the end in 2
+  slot empty    :  21 targets, hit   0.0% | 0-9: moving 0%, cos 0.93; 10-29: moving 13%, cos 0.98; 30-59: moving 5%, cos 0.97; 60-99: moving 0%, cos 0.00
+      misses 21: closest approach median 51.7 px; slot emptied before the end in 0 (pointer then nan px from the target, median), still full at the end in 0
+seed 2 noslot: missing
+seed 3 slot: 159 power-on targets; hit 44 (27.7%; the bench says 27.67%)
+  slot on       : 122 targets, hit  32.8% | 0-9: moving 5%, cos 0.89; 10-29: moving 78%, cos 0.74; 30-59: moving 78%, cos 0.46; 60-99: moving 62%, cos 0.28
+      misses 82: closest approach median 16.5 px; slot emptied before the end in 11 (pointer then 5.2 px from the target, median), still full at the end in 70
+  slot elsewhere:   7 targets, hit  14.3% | 0-9: moving 1%, cos 0.98; 10-29: moving 82%, cos 0.85; 30-59: moving 84%, cos -0.10; 60-99: moving 59%, cos 0.20
+      misses 6: closest approach median 19.0 px; slot emptied before the end in 1 (pointer then 10.5 px from the target, median), still full at the end in 5
+  slot empty    :  30 targets, hit  10.0% | 0-9: moving 0%, cos 0.00; 10-29: moving 16%, cos 0.91; 30-59: moving 8%, cos 0.90; 60-99: moving 0%, cos 0.00
+      misses 27: closest approach median 63.9 px; slot emptied before the end in 0 (pointer then nan px from the target, median), still full at the end in 0
+seed 3 noslot: missing

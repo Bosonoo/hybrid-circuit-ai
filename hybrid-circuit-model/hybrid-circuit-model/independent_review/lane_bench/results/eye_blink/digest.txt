@@ -1,0 +1,15 @@
+V9b, A BLINK SO THE EVENT EYE SEES WHAT IS ALREADY THERE (vision_eye_blink.py; pass_marks_v9b_blink.txt).
+V9r's networks (PFR s1-s3) unchanged. V9's fresh streams (bench seeds 9-11, 600 a network), E50, move read as trained (R0). B0 = a blink at power-on; B2 = also every 2 s. 'none' = V9r's test of the same networks.
+net  blink | V2s%    (targets) | V2%     stop px  ms     | V3%    (stretches, broken)
+1    none  |    0.0  (159)     |  97.24   0.539    600.0 |  93.67 (3050, 193)
+1    B0    |   0.63  (159)     |  97.57   0.547    600.0 |  94.31 (3057, 174)
+1    B2    |   0.63  (159)     |  63.55   0.616    600.0 |  95.07 (2820, 139)
+2    none  |    0.0  (159)     |   97.9   0.543    580.0 |  90.23 (3070, 300)
+2    B0    |   1.26  (159)     |  96.81   0.555    580.0 |  94.16 (3047, 178)
+2    B2    |   1.26  (159)     |   56.9   0.721    580.0 |  93.25 (2769, 187)
+3    none  |    0.0  (159)     |  96.01    0.56    600.0 |   92.4 (3028, 230)
+3    B0    |   2.52  (159)     |  95.86   0.562    600.0 |  94.21 (3024, 175)
+3    B2    |   2.52  (159)     |  53.84   0.662    580.0 |  96.72 (2746, 90)
+K1 (finds what is already there): B0 V2s >= 80%: FAIL [False, False, False] (prediction 35%)
+K2 (new targets unharmed): B0 V2 >= 90% and stop <= 1.0 px: PASS [True, True, True] (prediction 90%)
+K3 (keeps still): B0 V3 >= 85%: PASS [True, True, True] (prediction 55%)

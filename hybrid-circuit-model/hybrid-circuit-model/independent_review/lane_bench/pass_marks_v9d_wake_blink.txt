@@ -1,0 +1,67 @@
+PASS MARKS AND PREDICTIONS: V9d, THE EYE PRACTISED WITH A WAKE-UP BLINK (vision_eye_wakeblink.py)
+Written Sunday 13 December 2026, 9:50 am, by Claude (an AI assistant made by Anthropic), before vision_eye_wakeblink.py
+exists or has run. Part of the owner's request (2:29 am) to get the vision and cursor working. Runs on Modal.
+
+WHY
+V9b (a blink, no training) and V9c (practising with blinks) found almost none of the targets already on screen at
+power-on. Three diagnoses afterwards (results/eye_blinkp/README.txt) found two causes:
+ - at power-on the network's inner state has only just started and it does not act on its first ticks: a blink 0.5 s
+   after power-on, on a screen with no windows and with the pointer left out of the blink, finds 99.5% of targets with
+   V9r's network as it is;
+ - when the windows fire in the same burst, the network treats the whole burst as windows changing and finds 3%.
+   A centre-surround blink (each block compared with the 5 x 5 blocks around it) keeps the inside of windows silent and
+   shrinks the burst from about 176 blocks to 38, but still finds only 11% without practice.
+V9c practised the wrong case (blinks at power-on, and random blinks that almost never showed an unknown target). This
+run practises the case that matters: the network wakes up, settles, blinks, and must pick the target out of a burst
+that also holds the windows' outlines.
+
+THE ARM
+ PFRd: V9r's networks (eye_PFR_s1..3.pt), the same lanes, fine-tuned with V9r's recipe (1,000 updates of 32 streams x
+ 512 ticks, the network driving 80% of streams, learning rate 3e-4 on Y8's cosine schedule, mixed screen timing), with
+ these changes to the practice:
+  - every blink is centre-surround over 5 x 5 blocks, and leaves out the blocks the pointer is on (the pet knows where
+    its pointer is);
+  - at power-on the periphery starts as normal (from the first screen); a wake-up blink comes 20-40 ticks later;
+  - 60% of power-ons have a target on screen (30% before), and the teacher starts reaching for it only 10-15 ticks
+    after the wake-up blink (before the blink nothing shows it);
+  - power-ons at 15% of streams a window;
+  - in half of the streams of each window (chosen afresh) random blinks, each tick with a chance of 1 in 100 (as V9c).
+ Seeds 1-3 (one per V9r network).
+
+TESTS
+ V9's fresh streams (bench seeds 9-11, 600 streams of 30 s a network), move read as trained (logit > 0), V9r's bench
+ with the blinks of this run:
+  W   a wake-up blink 25 ticks after power-on, on time (E50);
+  W2  the wake-up blink and then a blink every 100 ticks (2 s), E50;
+  also reported: no blink (E50), and W one tick late (LAT1).
+ Targets on screen at power-on are counted as found if hit within 2 s of the wake-up blink (by tick 125).
+
+MARKS (every seed)
+ E1 (finds what is already there): W: power-on targets found >= 80%.
+ E2 (new targets unharmed): W: V2 >= 90% and median stop error <= 1.0 px.
+ E3 (keeps still): W: V3 >= 85%.
+ E4 (blinks while busy do no harm): W2: V2 >= 90% and V3 >= 85%.
+
+PREDICTIONS
+ E1  50%
+ E2  85%
+ E3  70%
+ E4  65%
+
+SELFTEST FIRST (vision_eye_wakeblink.py check). Nothing trains unless it passes:
+ 1. the blink: on 200 power-on screens with a target, every target whose blocks no window touches fires off pulses at
+    the blink, the pointer's blocks never fire at a blink, and the burst is smaller than the plain-background blink's;
+ 2. the wake-up blink in the practice: no pulses on a power-on target's blocks before it, pulses on them at it, and it
+    comes 20-40 ticks after power-on;
+ 3. the teacher waits: for targets on screen at power-on it does not move before 10 ticks after the wake-up blink, and
+    reaches for them afterwards;
+ 4. 55-65% of power-ons in the practice have a target;
+ 5. random blinks in about half the streams, at 0.7-1.3 in 100 ticks in those, none in the others;
+ 6. with every blink switched off, the bench gives V9r's bench numbers exactly (PFR s1, 20 streams x 300 ticks);
+ 7. the new network starts with V9r's exact weights, and a few updates run with a finite loss.
+
+NO DECLARED REVISION.
+
+COST
+ Three fine-tunes side by side on one Modal NVIDIA L4, then four tests each: about 2 hours, about USD 2.5. With it the
+ night comes to about USD 112-114 of the owner's USD 130 limit.

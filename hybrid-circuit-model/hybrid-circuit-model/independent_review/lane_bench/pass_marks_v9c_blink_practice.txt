@@ -1,0 +1,59 @@
+PASS MARKS AND PREDICTIONS: V9c, THE EYE PRACTISED WITH BLINKS (vision_eye_blinkp.py)
+Written Sunday 13 December 2026, 8:04 am, by Claude (an AI assistant made by Anthropic), before vision_eye_blinkp.py
+exists or has run. Part of the owner's request (2:29 am) to get the vision and cursor working. Runs on Modal.
+
+WHY
+V9b (run 7:50-7:56 am) tried a blink with no training: at power-on the periphery's memory of the
+screen is set to the plain background, so everything on screen fires as if it had just appeared. Its selftest showed
+that a target already on screen then fires exactly the pulses of a new target. Yet V9r's networks still found almost
+none of the targets that were there at power-on (V2s 0.6%, 1.3% and 2.5%), while new targets and keeping still were
+unharmed (V2 96-98%, V3 94%). Blinking every 2 s cut new targets found in time to 54-64%. So the networks see the
+target's pulses but do not act on them when the windows fire at the same moment: in practice a target has always
+appeared alone, and a burst over large areas has always meant windows changing, which the teacher ignores.
+That is learnable without new lanes or new spatial weights: the networks already map a small burst anywhere on the
+screen to a reach towards it. This run practises with blinks, so that a blink's burst (windows and a target at once)
+becomes familiar, and blinks while reaching become harmless.
+A blink cannot show every target: over a dark window (shade below about 0.27) both the window and the target fire the
+most pulses a block can give (4), so the target does not stand out. About a tenth of targets on screen at power-on may
+sit like that, so V2s near 100% is not expected.
+
+THE ARM
+ PFRb: V9r's networks (eye_PFR_s1..3.pt: Y8's PF lanes plus the frame's age), no new lanes, fine-tuned with V9r's
+ recipe (1,000 updates of 32 streams x 512 ticks, the network driving 80% of streams, learning rate 3e-4 on Y8's cosine
+ schedule, mixed screen timing), with three changes to the practice:
+  - every power-on blinks (the periphery starts from the plain background instead of the first screen);
+  - power-ons at 15% of streams a window (V9w's rate, not 5%), so that about 1,400 targets on screen at power-on come up;
+  - in half of the streams of each window, chosen afresh every window, blinks at random moments, each tick with a
+    chance of 1 in 100.
+ Seeds 1-3 (one per V9r network).
+
+TESTS
+ V9's fresh streams (bench seeds 9-11, 600 streams of 30 s a network), move read as trained (logit > 0), through V9b's
+ bench: B0 (a blink at power-on) and B2 (a blink at power-on and every 2 s) on time at 50 frames a second (E50); also
+ reported: no blink at E50, and B0 one tick late (LAT1). V9r's and V9b's numbers for the networks before practice are
+ reported beside them.
+
+MARKS (every seed)
+ C1 (finds what is already there): B0, E50: V2s >= 80%.
+ C2 (new targets unharmed): B0, E50: V2 >= 90% and median stop error <= 1.0 px.
+ C3 (keeps still): B0, E50: V3 >= 85%.
+ C4 (blinks while busy do no harm): B2, E50: V2 >= 90% and V3 >= 85%.
+
+PREDICTIONS
+ C1  55%
+ C2  85%
+ C3  70%
+ C4  60%
+
+SELFTEST FIRST (vision_eye_blinkp.py check). Nothing trains unless it passes:
+ 1. in the practice, a stream that powers on with a target on the plain background shows the target's off pulses on
+    its first tick (counted over a few windows);
+ 2. random blinks come in about half of the streams, at about 1 in 100 ticks in those (between 0.7 and 1.3 in 100), and
+    never in the others;
+ 3. PFRb starts as exactly V9r's network (the same weights), and V9b's bench runs with it;
+ 4. a few updates run with a finite loss.
+
+NO DECLARED REVISION.
+
+COST
+ Three fine-tunes side by side on one Modal NVIDIA L4, then four tests each: about 2 hours, about USD 2.5.

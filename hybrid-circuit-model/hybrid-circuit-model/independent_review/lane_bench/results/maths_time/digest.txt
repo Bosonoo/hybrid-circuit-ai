@@ -1,0 +1,13 @@
+MT, MATHS AND TIME (mt_bench.py; pass_marks_mt_maths_time.txt): L2 (scaling_check.py's L2LM, width 262) and the matched one-layer GRU, from scratch, 4,000 updates of 64 x 512 ticks; 500 cases a test, greedy.
+arm  seed         ADD        ADD4         DUR DUR_within1    DUR_long        WAIT  WAIT_exact  WAIT_never
+GRU     1       19.00        0.00       10.00       45.00        0.00       22.40       22.40        0.00
+GRU     2       68.80        0.00        5.00       40.00        0.00       22.40       11.20        0.00
+L2      1       16.60        0.00      100.00      100.00        0.00       77.60       22.20        0.00
+L2      2       15.40        0.00      100.00      100.00        0.00      100.00       44.40        0.00
+   GRU s1 WAIT by n (within 1 tick): {'1': 100.0, '2': 100.0, '3': 0.0, '4': 0.0, '5': 0.0, '6': 0.0, '7': 0.0, '8': 0.0, '9': 0.0}
+   GRU s2 WAIT by n (within 1 tick): {'1': 100.0, '2': 100.0, '3': 0.0, '4': 0.0, '5': 0.0, '6': 0.0, '7': 0.0, '8': 0.0, '9': 0.0}
+   L2 s1 WAIT by n (within 1 tick): {'1': 100.0, '2': 100.0, '3': 100.0, '4': 0.0, '5': 0.0, '6': 100.0, '7': 100.0, '8': 100.0, '9': 100.0}
+   L2 s2 WAIT by n (within 1 tick): {'1': 100.0, '2': 100.0, '3': 100.0, '4': 100.0, '5': 100.0, '6': 100.0, '7': 100.0, '8': 100.0, '9': 100.0}
+MT1 (sums: the GRU at least 5 points above L2 on both seeds): NO (L2 [16.6, 15.4], GRU [19.0, 68.8]; prediction 60%)
+MT2 (how long was the pause: L2 at least 10 points above the GRU on both seeds): YES (L2 [100.0, 100.0], GRU [10.0, 5.0]; prediction 30%)
+MT3 (say it after n x 0.2 s: L2 at least 10 points above the GRU on both seeds): YES (L2 [77.6, 100.0], GRU [22.4, 22.4]; prediction 30%)

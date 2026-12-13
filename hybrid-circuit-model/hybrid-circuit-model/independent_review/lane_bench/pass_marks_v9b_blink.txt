@@ -1,0 +1,61 @@
+PASS MARKS AND PREDICTIONS: V9b, A BLINK SO THE EVENT EYE SEES WHAT IS ALREADY THERE (vision_eye_blink.py)
+Written Sunday 13 December 2026, 7:47 am, by Claude (an AI assistant made by Anthropic), before vision_eye_blink.py
+exists or has run. Part of the owner's request (2:29 am) to get the vision and cursor working. Runs on Modal.
+
+WHY
+The eye's periphery reports only changes (event pulses), so a target that is already on screen when the pet wakes up is
+invisible to it. Two ways of adding a still picture have now failed to find such targets (targets on screen at
+power-on found within 2 s, V2s): V9s, trained from scratch (0-2%), and V9w, fine-tuned from V9r (0.0% and 0.6% on its
+two healthy seeds at E50, seed 1 collapsed). A dense still picture of 4,096 lanes gives about 1,400 examples of
+targets at power-on to learn a mapping with 1.6 million new weights and no sense of place, so failing to generalise is
+no surprise.
+Animal eyes have the same problem: an image held perfectly still on the retina fades, and small eye movements and
+blinks refresh it. This run tries the blink: at chosen moments the periphery's memory of the screen is set to the
+plain background, so on the next tick everything that differs from the background fires, exactly as if it had just
+appeared. A target already on screen then looks like a new target, which V9r's networks already reach for well. No
+training: V9r's networks as they are.
+
+THE ARMS (V9r's networks PFR s1-s3, unchanged)
+ B0  a blink at power-on only: the periphery starts from the plain background instead of the first screen.
+ B2  a blink at power-on and then every 2 s (every 100 ticks), whatever the pet is doing.
+
+TESTS
+ V9's fresh streams (bench seeds 9-11, 600 streams of 30 s a network), on time at 50 frames a second (E50), through
+ V9r's bench (with the frame's age, 0 here), move read as trained (logit > 0). V9r's numbers for the same networks
+ and streams without a blink are reported beside them.
+
+MARKS (every network, B0)
+ K1 (finds what is already there): V2s >= 80%.
+ K2 (new targets unharmed): V2 >= 90% and median stop error <= 1.0 px.
+ K3 (keeps still): V3 >= 85%.
+ Reported, not marked: everything for B2 (the cost of refreshing while busy or idle).
+ If K1 fails but V2s is well above V9r's (30% or more on every network), the next step is a short fine-tune with blinks
+ in the practice, so that the networks see a blink's burst (several windows and a target appearing at once) while
+ learning.
+
+PREDICTIONS
+ K1  35%
+ K2  90%
+ K3  55%
+
+SELFTEST FIRST (vision_eye_blink.py check). Nothing is tested unless it passes:
+ 1. with the blink switched off, the patched bench gives exactly V9r's bench numbers for PFR s1 (20 streams x 300
+    ticks);
+ 2. a blink makes a target that is already on screen fire exactly the pulses it would fire if it had just appeared
+    on the same screen (its blocks' pulses after the blink = after a reset to the screen without it, then the screen
+    with it), checked on 200 power-on screens with a target, on every block the target touches and no window or
+    pointer touches (over a window the blink compares with the plain background, not the window); and every one of
+    these targets fires at least one off pulse;
+ 3. B2 blinks at ticks 100, 200, ... and nowhere else.
+
+NO DECLARED REVISION.
+
+COST
+ Six runs side by side on one Modal NVIDIA L4 container, about 15-20 minutes: about USD 0.30.
+
+NOTE 7:49 am, while writing the selftest, before anything has run: the last part of selftest 2 was worded too widely.
+A target that sits partly over a window does not always fire an off pulse at a blink (over a bright window its partly
+covered blocks get brighter than the plain background, and fire on pulses or none), so that is no fault. The selftest
+now asks that every target whose blocks no window or pointer touches fires at least one off pulse (a 4 x 4 target
+covers at least a quarter of one block, which always fires at least one off pulse on the plain background), and
+reports, not marks, how many of all the targets fire some pulse. Nothing else changed.

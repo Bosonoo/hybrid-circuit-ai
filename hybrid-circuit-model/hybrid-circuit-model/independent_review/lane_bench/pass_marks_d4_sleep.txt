@@ -1,0 +1,74 @@
+PASS MARKS AND PREDICTIONS: D4, SLEEP: MOVING TOLD FACTS INTO THE WEIGHTS (d4_sleep.py)
+Written Sunday 13 December 2026, 08:40 UTC (7:40 pm Sydney), by Claude (an AI assistant made by Anthropic), before
+d4_sleep.py has run. Part of the owner's overnight request. Design: proposal_before_v1.md's D4 (11 December), adapted
+as noted below. Runs on Modal.
+
+WHY
+The owner wants v1 to remember what it is told and to keep corrections, for good. D3 showed that the notebook keeps a
+told fact for a turn or two at best. v1's plan moves the day's facts into the weights each night, with old skills
+rehearsed alongside, and checks the result before keeping it. That sleep has never been run. This run tests it at
+toy size.
+
+THE NETWORKS
+ H (the GRU with the copy path), seeds 1-3, after D3b's 4,000 updates of told-fact practice. If D3b's networks are
+ missing, after D3's 1,000 (the result file says which).
+
+A DAY (made here, templated, as D3's data)
+ One owner tells eight facts, one for each of D3's slots (their dog's, cat's, sister's, best friend's and teacher's
+ names, favourite colour, favourite food, home town). Six values come from D3's held-out pools and two are made-up
+ words. Three of the eight are corrected later the same day. The day's transcript is three conversation runs: the
+ first four facts told (with ordinary turns between), the other four, then the three corrections.
+ Four owners a seed, each slept separately from the same starting network.
+
+SLEEP
+ 300 updates (100 and 600 reported for the first owner), each of 128 runs:
+  48 practice records of the day's facts at their newest values, 1-3 a record, each asked in one of five question
+     forms (D3's two and three new ones; "proposal: each fact asked in 5 different question forms"), answered as D3
+     answers ("Your dog's name is Rex.");
+  16 replays of the day's transcript runs;
+  64 rows of D3's practice batches (half fact runs, half 12-turn runs), so old skills are rehearsed (the proposal's
+     50/50 with rehearsal).
+ D3's learning rate from the checkpoint (0.0005), its cosine schedule, gradients clipped at 1, a fresh optimiser.
+
+MORNING
+ A fresh start with an empty notebook; each fact asked once in each of D3's two question forms, greedy as in D3.
+
+TWO DAYS (owners 1 and 2 of each seed; this replaces the proposal's five-day SL4, which needs more slots than D3 has)
+ Day 2 changes four of the eight facts (told as corrections). The second sleep, from the first sleep's network, practises
+ only day 2's facts, with day 2's transcript and the same rehearsal; then all eight are asked.
+
+MARKS (every seed; pooled over its owners)
+ SL1  the day's facts, asked next morning with an empty notebook: the newest value named >= 80%
+ SL2  old skills after sleep: naming from rest and in follow-ups within 3 points of before sleep, held-out bits within
+      0.05 (the mean over the seed's four owners)
+ SL3  corrected facts: the newest value named >= 80% and the first value <= 5%
+ SL4' after two days: day-1 facts that day 2 left alone named >= 70%; day 2's changes named >= 80%
+ SL5  told in conversation after sleep, a new fact is still named (D3's FT1 at d = 0) within 10 points of before
+      sleep (the mean over the seed's owners)
+ Reported: SL1b (each fact asked in a sixth form never used in sleep), SL1 at 100 and 600 updates (first owner),
+ and the same questions before sleep (expected near 0).
+
+PREDICTIONS
+ SL1 65%   SL2 60%   SL3 55%   SL4' 40%   SL5 50%
+
+WHAT EACH ANSWER CHANGES (fixed now)
+ SL1, SL2 and SL3 pass: sleep as designed goes into v1's daily cycle; Stage 5 repeats this at v1's size over five days.
+ SL1 passes but SL2 or SL5 fails: sleep works but costs other skills; Stage 5 raises the rehearsal share, and the
+   nightly check keeps guarding.
+ SL1 fails: practice records are not enough at this size (the 600-update report says whether more sleep helps); v1
+   keeps the day's facts in saved fact slots across days until a sleep recipe passes.
+ SL4' fails on facts left alone: facts fade without practice; v1's sleep re-practises a rolling sample of older facts
+   every night.
+
+SELFTEST FIRST (d4_sleep.py check)
+ 1. the new question forms are spelled in the networks' symbols, differ from D3's, and the morning's sixth form is
+    never used in sleep;
+ 2. an owner's day: eight facts, two made-up words, three corrections with values that differ from the first;
+ 3. a sleep batch: 128 runs (48 practice records with the newest values, 16 transcript replays, 64 of D3's rows);
+ 4. the starting network loads and one sleep update runs with a finite loss; a morning test runs.
+
+ONE DECLARED REVISION allowed, before any result.
+
+COST
+ One H100-class card, three seeds side by side: about 2,500 updates a seed at about 0.75 s, plus tests: about an hour,
+ about USD 4-5.

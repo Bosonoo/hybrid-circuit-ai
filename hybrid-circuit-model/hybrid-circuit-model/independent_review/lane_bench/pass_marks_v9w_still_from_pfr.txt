@@ -1,0 +1,56 @@
+PASS MARKS AND PREDICTIONS: V9w, THE TIMING-PRACTISED EYE TAUGHT TO SEE WHAT DOES NOT MOVE (vision_eye_v1w.py)
+Written Sunday 13 December 2026, 5:08 am, by Claude (an AI assistant made by Anthropic), before vision_eye_v1w.py
+exists or has run, and while V9s (from scratch) is still training. Part of the owner's request (2:29 am) to get the
+vision and cursor working. Runs on Modal.
+
+WHY
+V9s adds a coarse still picture to Y8's eye and trains it from scratch. Halfway through (update 1,500 of 3,000) it is
+well behind Y8's run at the same point (it calls "move or stay" right 70% of the time; Y8's PF was at 86%), so it may
+not finish in time to pass. V9r showed that fine-tuning an eye that already works is quick and effective: three
+fine-tunes of 1,000 updates made it cope with real screen timing (R1-R4 passed). This run does the same for the still
+picture, starting from V9r's networks, which already cope with timing. If it passes, it is the candidate v1 eye: it
+sees changes, sees what does not move, and copes with late and slow frames. It takes the place of V9v (which waited
+on V9s and would then have added the timing).
+
+THE ARM
+ PFSR from V9r: V9r's networks (eye_PFR_s1..3.pt: Y8's PF lanes plus the frame's age), with V9s's still picture
+ added (the whole screen at half resolution as plain brightness: 64 x 64 blocks of 2 x 2 pixels, each the block's
+ mean minus the background, every tick): 7,171 lanes. The still picture's input weights start at zero, so it starts as
+ exactly V9r's network.
+ Fine-tuned with V9r's recipe (1,000 updates of Y8's practice, the network driving 80% of streams, learning rate 3e-4
+ on Y8's cosine schedule, every stream drawing its own screen timing every window), with one change: power-ons three
+ times as often (15% of streams each window, not 5%), so that targets already on screen at power-on come up about as
+ often in 1,000 updates as in a full 3,000-update run (about 1,400 times). Seeds 1-3 (one per V9r network).
+
+TESTS
+ V9's six conditions on V9's fresh streams (bench seeds 9-11, 600 streams a network), through V9r's bench, move read
+ as trained (logit > 0), with V2s (targets on screen at power-on) under every condition.
+
+MARKS (every seed)
+ W1 (finds what is already there): E50: V2s >= 90%.
+ W2 (new targets unharmed): E50: V2 >= 90% and median stop error <= 1.0 px.
+ W3 (timing kept): LAT1: V2 >= 90%, median stop error <= 1.0 px and V2s >= 90%.
+ W4 (keeps still): E50: V3 >= 90%.
+ Reported, not marked: every other condition, and V9r's numbers beside them.
+
+PREDICTIONS
+ W1  45%
+ W2  85%
+ W3  60%
+ W4  55%
+
+SELFTEST FIRST (vision_eye_v1w.py check). Nothing trains unless it passes:
+ - the new network, with the still picture's weights at zero, gives V9r's outputs on the same lanes (within 1e-5);
+ - the practice with power-ons at 15% shows targets on screen at power-on (counted over a few windows);
+ - a few updates run with a finite loss.
+
+NO DECLARED REVISION.
+
+COST
+ Three fine-tunes side by side on one NVIDIA L4, about 2 hours with the tests: about USD 2.5. With it, tonight's
+ spending comes to about USD 90-91 of the owner's USD 100 limit.
+
+NOTE 5:13 am, before any training: the selftest's first test failed on GPU rounding, not on the network: the largest
+difference was 1.8e-5 against a mark of 1e-5, because 4,096 zero lanes change the order of a float32 sum over 7,171
+lanes (V9r's same test, with one new lane, gave 4e-6). The test now compares the two networks in float64, with a mark
+of 1e-9. Nothing else changed.

@@ -1,0 +1,49 @@
+PASS MARKS AND PREDICTIONS: V9L, AN HOUR WITHOUT A BREAK (vision_eye_long.py)  [four hours: see the note at 8:22 am]
+Written Sunday 13 December 2026, 8:20 am, by Claude (an AI assistant made by Anthropic), before vision_eye_long.py exists
+or has run. Part of the owner's request (2:29 am) to get the vision and cursor working, for the pet he described at
+1:50 am: always on, one continuous stream, no chopping into pieces. Runs on Modal.
+
+WHY
+Every test so far runs 30-second streams. The practice cuts streams into windows of 512 ticks but carries the network's
+state across them, and restarts a stream (a power-on) at 5% of windows, so a practice stream lasts about 3.4 minutes on
+average and almost never an hour (the chance of no power-on in an hour's 352 windows is about 1 in 70 million). A pet
+that is always on runs for hours. If the network's inner state drifts, saturates or settles somewhere unhelpful over a
+long stream, the pointer would get worse the longer the pet is awake. This run checks that before anything is built on
+it.
+
+THE TEST (no training)
+ V9r's networks (eye_PFR_s1..3.pt), unchanged. 24 streams a network, each one hour without a break (180,000 ticks of
+ 20 ms), on bench seed 12 (not used by any test so far), on time at 50 frames a second (E50), move read as trained
+ (logit > 0), no blink. V9r's bench, unchanged except that each target and each quiet stretch is filed under the
+ 5-minute block (15,000 ticks) in which it began, so every number is reported for each of the 12 blocks. Targets on
+ screen at power-on are left out (the eye cannot see them; V9b, V9c).
+ Also every 100 ticks: the mean size of the network's 384 inner numbers (|h|, between 0 and 1) and the share of them
+ within 0.01 of their limits (saturated).
+
+MARKS (every network)
+ L1 (no decline in finding): in the last 5-minute block, V2 (new targets found within 2 s) >= 90% and no more than 3
+    points below the first block's.
+ L2 (no decline in stopping): in the last block, the median stop error <= 1.0 px.
+ L3 (still keeps still): in the last block, V3 (quiet stretches kept) >= 85%.
+ Reported, not marked: every block's numbers and the inner-state numbers.
+
+PREDICTIONS
+ L1  80%
+ L2  90%
+ L3  75%
+
+SELFTEST FIRST (vision_eye_long.py check). Nothing is tested unless it passes:
+ 1. with one block covering the whole stream, the long bench gives exactly V9r's bench numbers (PFR s1, 20 streams x
+    1,500 ticks; V2, stop errors, V3);
+ 2. with two blocks, the blocks' targets and stretches add up to the whole run's;
+ 3. the policy that also reports the inner state gives exactly the same moves as V9's.
+
+NO DECLARED REVISION.
+
+COST
+ One Modal CPU container (4 cores), two processes a network (12 streams each), about 20-30 minutes: about USD 0.15.
+
+NOTE 8:22 am, while writing the script, before anything has run: a local timing shows that an hour of 12 streams takes
+only about 5 minutes per part, so each stream now runs four hours without a break (720,000 ticks, 48 blocks of 5
+minutes) for the same cost (about USD 0.2, about 30 minutes). The marks are unchanged: they compare the last 5-minute
+block with the first. Nothing else changed.

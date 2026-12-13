@@ -1,0 +1,9 @@
+C2b PROBE (vision_circuit_eye.py; pass_marks_c2b_probe.txt): the layered two-gate circuit on Y8's PF lanes, seed 1, the first 300 of 3000 planned updates of Y8's recipe (lr 0.02).
+active trainable: circuit 4,114,460, PF's GRU 3,987,075
+update | circuit: move loss  right%   velocity loss | PF (Y8, seed 1): move loss  right%   velocity loss
+   100 | 0.3419   89.93   0.4312        | 0.3409  89.58   0.3431
+   200 | 0.3622   88.23   0.5380        | 0.3316  88.42   0.3542
+   300 | 0.4007   86.23   0.4088        | 0.3502  87.55   0.3836
+P1 (move loss over the last 100 updates <= 1.5 x PF's): PASS (ratio 1.14; prediction 45%)
+P2 (velocity loss over the last 100 updates <= 2 x PF's): PASS (ratio 1.07; prediction 40%)
+P3 (at most 8 s an update): FAIL (11.75 s an update; prediction 70%)

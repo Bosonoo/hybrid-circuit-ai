@@ -1,0 +1,50 @@
+PASS MARKS AND PREDICTIONS: MT, MATHS AND TIME, THE CIRCUIT AGAINST A GRU FROM SCRATCH (mt_bench.py)
+Written Sunday 13 December 2026, 07:36 UTC (6:36 pm Sydney), by Claude (an AI assistant made by Anthropic), before
+mt_bench.py has run. The owner asked at 07:15 UTC whether it is worth "teaching it maths and time in particular to see
+if it has advantages learning that". Runs on Modal.
+
+WHY
+The circuit's nodes are capacitors with time constants from 2 ms to 2 s, stepped in physical time. If that physics
+gives it anything a GRU lacks, timing is where it should show: measuring how long a pause was, and saying something
+after a set delay, with no input in between. Arithmetic is the other half of the question (carrying digits needs a
+held state, which the loop-free layered circuit has only in its decaying capacitors). Earlier timing results (C1, R4)
+compared trained conversation networks with a time-aware GRU; this compares the bare cores, from scratch, on clean
+tasks.
+
+TASKS (one stream of 20 ms ticks; a silent tick carries no input at all; "_" is the target before silence)
+ ADD   "a+b=" then the sum, a and b of 1-3 digits. Reported: 4-digit sums, never practised.
+ DUR   "s", k silent ticks (k = 5, 10, ..., 100: 0.1-2 s), "?": say k / 5 (1-20). Reported: k = 105-150, never
+       practised; and answers within one unit.
+ WAIT  "w" and a digit n (1-9): say "!" exactly 10n ticks (0.2-1.8 s) after the digit. Correct within one tick.
+
+ARMS (seeds 1 and 2; from scratch)
+ L2   scaling_check.py's L2LM (four of layered.py's two-gate conductance layers), width 262 (2.07M numbers), lr 0.02,
+      S drawn from {2, 4} each update, bf16 matmuls
+ GRU  lang/baselines.py's one-layer GRULM, matched in size, lr 0.002
+ Both: 4,000 updates of 64 windows x 512 ticks, Adam, cosine schedule, gradients clipped at 1.
+
+TESTS
+ 500 cases a task, greedy, from rest, each prompt run without padding (equal-length prompts together), at updates
+ 1,000, 2,000 and 4,000 (the last is the result).
+
+MARKS (both seeds; each is a yes/no answer to the owner's question, none is required to pass)
+ MT1 (sums): the GRU at least 5 points above L2 on ADD.
+ MT2 (how long was the pause): L2 at least 10 points above the GRU on DUR.
+ MT3 (say it after a set time): L2 at least 10 points above the GRU on WAIT.
+
+PREDICTIONS (the chance each is YES)
+ MT1  60%
+ MT2  30%
+ MT3  30%
+
+SELFTEST FIRST (mt_bench.py check):
+ 1. silent ticks have no input; each tick's target is the next tick's symbol, or "nothing" before silence;
+ 2. WAIT episodes ring exactly 10n ticks after the digit, DUR episodes say k / 5 after k silent ticks;
+ 3. a silent tick's one-hot is all zeros, other symbols' as before;
+ 4. for each arm, stepping tick by tick equals the whole-window forward pass;
+ 5. for each arm, the tests run on an untrained network.
+
+ONE DECLARED REVISION allowed, before any result.
+
+COST
+ One H100-class card, all four runs side by side: about 20-30 minutes, about USD 2.

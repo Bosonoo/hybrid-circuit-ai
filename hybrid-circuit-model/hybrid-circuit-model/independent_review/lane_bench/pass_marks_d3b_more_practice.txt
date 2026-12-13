@@ -1,0 +1,42 @@
+PASS MARKS AND PREDICTIONS: D3b, DO TOLD FACTS IMPROVE WITH FOUR TIMES THE PRACTICE? (d3b_more_practice.py)
+Written Sunday 13 December 2026, 08:02 UTC (7:02 pm Sydney), by Claude (an AI assistant made by Anthropic), before
+d3b_more_practice.py has run. Part of the owner's overnight request. Runs on Modal.
+
+WHY
+D3 (d3_facts.py, results at 07:55 UTC) gave the GRU with the copy path (H) 1,000 updates of practice with told facts.
+It learned some: a fact told just before is named 59-72% of the time, 48-60% after one ordinary turn and 25-31% after
+two; a correction is followed 48-67% of the time. Every fact mark failed, and it almost never says "I don't know"
+(0.0-0.4%): asked about something never told, it invents a value or copies the value of another fact. Old skills held.
+Its examples also show names cut short ("Phoeb" for Phoebe). v1's core is this network, so the question for v1 is
+whether this is a matter of practice, which v1's training can supply, or of design, which needs a different memory
+(the fact slots of Gemini's native memory). This run gives the same networks four times the practice and changes
+nothing else.
+
+THE ARM
+ H, seeds 1-3, from the same 12-turn networks as D3; d3_facts.py imported unchanged (data, learning rate 0.0005 from
+ the checkpoint, cosine schedule, batch 128 with half fact runs, the same tests on 512 cases each); 4,000 updates
+ instead of 1,000. Results go to results/d3b_more_practice/; networks to the volume's work folder under their own name.
+
+MARKS (D3's, unchanged; every seed)
+ FT1 held-out values >= 85% and made-up words >= 60% at d = 0, 1, 2
+ FT2 corrected: the newest value >= 90%, the old <= 5%
+ FT3 two told, one corrected: the other kept >= 90%
+ FT4 never told: "I don't know" >= 80%, invented <= 10%
+ FT5 old skills: held-out bits within 0.05, naming from rest and in follow-ups within 3 points of before
+ FT6 after a restart that keeps the notebook: within 5 points of FT1
+ D3b1 (new): FT1's mean over d = 0, 1, 2 at least 10 points above D3's for the same seed
+
+PREDICTIONS
+ FT1 30%   FT2 30%   FT3 35%   FT4 30%   FT5 60%   FT6 70%   D3b1 75%
+
+WHAT EACH ANSWER CHANGES (fixed now)
+ FT1, FT2 and FT4 pass: told facts are a matter of practice. v1's Stage 2 gives them at least this much practice,
+   and the notebook with the copy path carries facts within a conversation until sleep.
+ D3b1 passes but FT1, FT2 or FT4 fails: practice helps but is not enough at this size. Stage 2 tests the fact slots
+   from Gemini's native memory on the GRU core before scaling up, with these marks.
+ D3b1 fails: more practice alone does not help. The fact slots become a required part of v1's core.
+
+ONE DECLARED REVISION allowed, before any result.
+
+COST
+ One H100-class card, three seeds side by side: about 0.9 s an update, so about an hour, plus tests. About USD 4.5.

@@ -1,0 +1,49 @@
+PASS MARKS AND PREDICTIONS: V9v, A CANDIDATE v1 EYE: THE STILL PICTURE AND REAL SCREEN TIMING TOGETHER (vision_eye_v1.py)
+Written Sunday 13 December 2026, 3:31 am, by Claude (an AI assistant made by Anthropic), while V9s and V9r are still
+running and before either has a result, and before vision_eye_v1.py has run anywhere. Part of the owner's request
+(2:29 am) to get the vision and cursor working.
+
+WHEN IT RUNS
+Only if V9s passes S1 on every seed (it finds targets already on screen) and V9r passes R2 on every seed (it copes
+with frames a tick late). Otherwise it does not run, and this file says so. It needs about USD 2.5, so it also runs only
+if the owner's Modal limit leaves at least USD 3 spare afterwards.
+
+THE ARM
+ PFSR: V9s's PFS (Y8's PF plus the whole screen at half resolution as plain brightness) plus V9r's frame-age lane:
+ 7,171 lanes. Fine-tuned from the V9s networks (eye_PFS_s1..3.pt; the new lane's weights start at zero) with V9r's
+ recipe unchanged: 1,000 updates of Y8's practice, the network driving 80% of streams, learning rate 3e-4 on Y8's
+ cosine schedule, each stream drawing its own screen timing every window (late by 0, 1 or 2 ticks; a new frame every
+ 1, 2 or 4 ticks; a fifth of frames lost or none). Seeds 1-3 (one per V9s network).
+
+TESTS
+ V9's conditions (E50, E25, E12, DROP20, LAT1, LAT2) on V9's fresh streams (bench seeds 9-11, 600 streams a network),
+ through V9r's bench, move read as trained (logit > 0). V2s (targets on screen at power-on) is reported under every
+ condition.
+
+MARKS (every seed)
+ VV1 (on time): E50: V2 >= 90%, median stop error <= 1.0 px, and V2s >= 90%.
+ VV2 (a tick late): LAT1: the same three.
+ VV3 (25 frames a second): E25: the same three.
+ VV4 (two ticks late): LAT2: V2 >= 90% and median stop error <= 1.0 px.
+ Reported, not marked: V3 under every condition, E12, DROP20, and V9s's and V9r's numbers beside them.
+
+PREDICTIONS (given that it runs)
+ VV1  80%
+ VV2  70%
+ VV3  70%
+ VV4  45%
+
+SELFTEST FIRST (vision_eye_v1.py check). Nothing trains unless it passes:
+ - PFSR's inputs are PFS's, lane for lane, then the frame age / 2;
+ - PFSR built from PFS with the new lane at zero gives PFS's outputs (within 1e-5);
+ - a few updates of the fine-tune run with a finite loss.
+
+NO DECLARED REVISION.
+
+COST
+ Three fine-tunes side by side on one NVIDIA L4, about 1.5-2 hours (more lanes than V9r): about USD 2.5.
+
+NOTE 5:12 am: V9v will not run. V9s (from scratch) was lagging well behind Y8 at update 1,500, so instead the still
+picture is being added by fine-tuning V9r's networks, which already cope with screen timing (V9w,
+pass_marks_v9w_still_from_pfr.txt, written 5:08 am before any V9w run). That gives the same combination sooner and
+for the same cost.

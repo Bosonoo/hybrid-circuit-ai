@@ -1,0 +1,25 @@
+V9f, THE EYE WITH A 'WHERE' MAP AND A ONE-SLOT TARGET MEMORY (vision_eye_slot.py; pass_marks_v9f_target_slot.txt).
+PFRg = V9r's networks with three lanes from a one-slot target memory fed by a frozen 'where' front end, fine-tuned 1,000 updates with V9d's practice. V9's fresh streams (bench seeds 9-11, 600 a network), R0. W = wake-up blink at tick 25; W2 = and every 100 ticks; N = no blink. V2s(wake) = targets on screen at power-on hit within 2 s of the wake-up blink.
+net  blink cond | V2s(wake)% (targets) | V2%     stop px  ms     | V3%    (stretches)
+1    W     E50  |    37.11   (159)     |  94.58   0.569    580.0 |  92.33 (3051)
+1    W2    E50  |    37.11   (159)     |  89.79   0.615    580.0 |  86.99 (2998)
+1    N     E50  |      0.0   (159)     |  94.72    0.59    580.0 |  95.97 (3029)
+1    W     LAT1 |    40.25   (159)     |  94.49   0.611    640.0 |  87.55 (3021)
+2    W     E50  |    59.12   (159)     |  92.84   0.596    580.0 |  92.92 (3021)
+2    W2    E50  |    59.12   (159)     |  85.14   0.689    580.0 |  87.24 (2931)
+2    N     E50  |      0.0   (159)     |  93.28   0.584    560.0 |  95.27 (3023)
+2    W     LAT1 |    60.38   (159)     |  93.38   0.511    620.0 |  86.75 (3011)
+3    W     E50  |     28.3   (159)     |  93.23   0.589    580.0 |  91.37 (3014)
+3    W2    E50  |     28.3   (159)     |  86.14   0.706    580.0 |  83.39 (2950)
+3    N     E50  |      0.0   (159)     |  93.62   0.571    580.0 |  94.65 (3029)
+3    W     LAT1 |    27.04   (159)     |  91.92   0.587    640.0 |  87.09 (2974)
+G1 (finds what is already there): W E50 V2s(wake) >= 80%: FAIL [False, False, False] (prediction 60%)
+G2 (new targets unharmed): W E50 V2 >= 90% and stop <= 1.0 px: PASS [True, True, True] (prediction 80%)
+G3 (keeps still): W E50 V3 >= 85%: PASS [True, True, True] (prediction 65%)
+G4 (blinks while busy do no harm): W2 E50 V2 >= 90% and V3 >= 85%: FAIL [False, False, False] (prediction 50%)
+seed 1 front end: within one block of the target on 100.0% of 32 target ticks of fresh windows (214 s); the slot with it (teacher driving, s > 0.9): settings 157, 96.2% on a target; 88.7% of 141 targets found; 8 ticks after a wake-up blink the slot holds the power-on target in 69 of 80, after a random blink 21 of 29, after a new target 52 of 57; slot wrong on 1.57% of stream-ticks
+seed 1 fine-tune: 5516 s (5.52 s an update); move loss 0.1781 at update 100 -> 0.1608 at 1000; slot full on 10.4% of ticks (last 100 updates)
+seed 2 front end: within one block of the target on 97.67% of 43 target ticks of fresh windows (210 s); the slot with it (teacher driving, s > 0.9): settings 164, 94.5% on a target; 90.8% of 141 targets found; 8 ticks after a wake-up blink the slot holds the power-on target in 72 of 80, after a random blink 22 of 29, after a new target 52 of 57; slot wrong on 1.63% of stream-ticks
+seed 2 fine-tune: 5687 s (5.69 s an update); move loss 0.208 at update 100 -> 0.1852 at 1000; slot full on 11.0% of ticks (last 100 updates)
+seed 3 front end: within one block of the target on 100.0% of 36 target ticks of fresh windows (209 s); the slot with it (teacher driving, s > 0.9): settings 147, 96.6% on a target; 83.7% of 141 targets found; 8 ticks after a wake-up blink the slot holds the power-on target in 65 of 80, after a random blink 19 of 29, after a new target 49 of 57; slot wrong on 1.32% of stream-ticks
+seed 3 fine-tune: 5396 s (5.40 s an update); move loss 0.1921 at update 100 -> 0.1757 at 1000; slot full on 10.3% of ticks (last 100 updates)

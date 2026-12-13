@@ -1,0 +1,53 @@
+PASS MARKS AND PREDICTIONS: C2b, THE CIRCUIT POINTER ON THE LAYERED TWO-GATE ENGINE, SEED 1 (vision_circuit_pointer.py)
+Written Sunday 13 December 2026, 6:52 am Sydney time (19:52 UTC on 12 December), by Claude (an AI assistant made by
+Anthropic), before vision_circuit_pointer.py exists or has run. The marks are proposal_c2b_layered_pointer.md's
+(3:10 am), copied here. The owner raised the Modal limit to USD 130 at 6:41 am "so you have more breathing room",
+after being told this run was next (4:55 am) and given the chance to say no (6:50 am).
+
+THE NETWORK AND PRACTICE
+- vision_circuit_eye.py's arm PFC, unchanged (the probe's network): Y8's PF lanes as 3,076 non-negative currents,
+  layered.py's input nodes and four L2 layers of 144 (two gates a node, log capacitances 0.002-2 s), three output pairs
+  (move; velocity x and y), four exact substeps a 20 ms tick, about 4.1M active trainable numbers.
+- Y8's practice and DAgger recipe for the full 3,000 updates (32 streams x 512 ticks, the network driving with
+  chance rising to 0.8 by update 1,000), layered.py's learning rate 0.02 on Y8's cosine schedule. Seed 1, the same
+  start as the probe (the probe's 300 updates are not reused; this run starts from scratch).
+- One change from the probe, for speed only: in the practice loop and the tests, each one-tick step of the circuit
+  runs as a recorded CUDA graph (the same forward function, replayed), as vision_circuit.py did for C2. The check
+  proves the replay gives the same outputs as the plain forward, before and after a learning step.
+
+TESTS
+- Y8's bench (closed loop from blank, 200 streams of 30 s, bench seed 7) and V9's fresh streams (bench seeds 9-11,
+  600 streams) under all six of V9's screen conditions, move read as trained (logit > 0), through vision_eye.py's
+  bench as V9 runs it.
+
+MARKS (seed 1; seeds 2 and 3 only if seed 1 passes CP1b, and only with the owner's word)
+ CP1b (the circuit points), on V9's fresh streams on time (E50): V2 >= 90% of targets within 2 s, median stop error
+   <= 1.0 px, and V3 >= 85% (Y8's PF itself keeps still in 87-89% of these stretches).
+ CP2b (against the GRU): V2 within 5 points of Y8's PF seed 1 on the same streams (97.06%, so at least 92.06%).
+ Reported, not marked: Y8's bench (seed 7), the other five screen conditions (the circuit has not practised them;
+ neither had PF in V9), time per update, the training curve against Y8's.
+
+PREDICTIONS
+ CP1b  40%
+ CP2b  30%
+
+ONE DECLARED REVISION
+ If V2 is between 50% and 90% with the move loss still falling at update 3,000, seed 1 runs to 6,000 updates (as C2's
+ revision), only with the owner's word.
+
+SELFTEST FIRST (vision_circuit_pointer.py check). Nothing trains unless it passes:
+ - the recorded one-tick step gives the plain forward's outputs and state (within 1e-5) over 5 ticks, and again after
+   one learning step has changed the network;
+ - vision_eye.py's bench run with the recorded step gives the plain forward's results on the same few streams;
+ - one practice update runs with a finite loss, and its time is printed.
+
+COST
+ One NVIDIA L4. The probe took 11.75 s an update, about 7 s of it the one-tick steps; with them recorded, about 5-6 s
+ an update, so 3,000 updates in about 5 hours plus about 30 minutes of tests: about USD 6.
+
+NOTE 7:00 am Sydney time, after the selftest and before any training result: the selftest passed (the recorded step
+gave exactly the plain forward's outputs, 0.0 difference, before and after a learning step; the bench gave identical
+results). It saved less time than estimated: one practice update took 7.9 s to practise plus 2.6 s to learn, so the
+run will take about 8.5-9 hours and about USD 9, not 5 hours and USD 6. Most of the remaining time is the screen
+simulation and the input nodes' scan, which is padded from 4 substeps to 64 in a one-tick step. Nothing in the
+experiment changed.

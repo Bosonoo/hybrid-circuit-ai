@@ -1,0 +1,67 @@
+PASS MARKS AND PREDICTIONS: V9e, A SMALL SHARED "WHERE" FRONT END FOR THE EYE (vision_eye_where.py)
+Written Sunday 13 December 2026, 11:35 am, by Claude (an AI assistant made by Anthropic), before vision_eye_where.py
+exists or has run. Part of the owner's request (2:29 am) to get the vision and cursor working. Runs on Modal.
+
+WHY
+V9d practised exactly the case that matters (the network settled, a blink, a target among the windows' outlines) and
+still found only 12-14% of targets already on screen. Its README gives the likely reason: every periphery block reaches
+the GRU through its own weights, so "a small dark spot among other pulses" must be learned separately at every place on
+the screen, and a few thousand examples are not enough. A lone burst is easy, which is why new targets work so well.
+This run adds the smallest front end that uses the same weights everywhere: a three-layer convolution over the
+periphery's on and off maps (32 x 32 blocks; 2 -> 8 -> 8 -> 1 channels, 3 x 3, 3 x 3 and 1 x 1; about 750 weights)
+that scores every block for "a target is here", plus one score for "no target here". A softmax over the 1,025 scores
+gives three numbers that go into the GRU as new lanes: the chance that a target is showing (s), and s times the
+target's x and y (the scores' weighted mean place). The front end also learns from the teacher directly: on every tick
+with pulses, the right answer is the block at the target's centre if the target's own blocks have pulses, and "no
+target here" otherwise (cross-entropy, weight 0.1, target ticks and other ticks averaged separately, the others counting
+half). Everything else is V9d.
+
+THE ARM
+ PFRw: V9r's networks (eye_PFR_s1..3.pt) with the front end added; the GRU's weights for its three new lanes start at
+ zero, so it starts as exactly V9r's network. Fine-tuned with V9d's practice (centre-surround wake-up blink 20-40 ticks
+ after every power-on with the pointer left out, 60% of power-ons with a target that the teacher reaches for only after
+ the blink, power-ons at 15% of streams a window, random blinks in half the streams), 1,000 updates of 32 streams x 512
+ ticks, learning rate 3e-4 for the GRU and 1e-3 for the front end on Y8's cosine schedule, mixed screen timing. One
+ change against V9d, for stability (V9d's seed 2 and V9w's seed 1 collapsed with the network driving 80% of streams
+ from the first update): the network's share of driving rises from 0 to 0.8 over the first 200 updates.
+ Seeds 1-3.
+
+TESTS
+ As V9d: V9's fresh streams (bench seeds 9-11, 600 a network), move read as trained (logit > 0), V9d's bench:
+ W (wake-up blink at tick 25) and W2 (and every 100 ticks) at E50; also reported: no blink at E50, W at LAT1.
+ Also reported: how often the front end's best block is the target's centre block (or next to it) on ticks where the
+ target's blocks have pulses, in the last 100 updates of practice.
+
+MARKS (every seed)
+ F1 (finds what is already there): W: targets on screen at power-on found within 2 s of the wake-up blink >= 80%.
+ F2 (new targets unharmed): W: V2 >= 90% and median stop error <= 1.0 px.
+ F3 (keeps still): W: V3 >= 85%.
+ F4 (blinks while busy do no harm): W2: V2 >= 90% and V3 >= 85%.
+
+PREDICTIONS
+ F1  40%
+ F2  80%
+ F3  70%
+ F4  55%
+
+SELFTEST FIRST (vision_eye_where.py check). Nothing trains unless it passes:
+ 1. the new network gives V9r's network's outputs exactly (float64), whatever the front end says;
+ 2. the front end's answers in the practice: on the tick a new target appears, the answer is its centre block whenever
+    its blocks have pulses (>= 95% of new targets have pulses there on that tick); ticks with pulses elsewhere only are
+    "no target here"; ticks with no pulses are left out;
+ 3. the front end can learn: trained alone (the rest frozen) for 60 updates of 16 streams x 128 ticks on its own
+    loss, its best block is within one block of the target's centre on at least half of the target ticks of 4 fresh
+    windows (chance is about 1 in 100);
+ 4. a few full updates run with a finite loss, and V9d's bench runs with the new network.
+
+NO DECLARED REVISION.
+
+COST
+ Three fine-tunes side by side on one Modal NVIDIA L4, then four tests each: about 2 hours, about USD 2.5. With it the
+ night comes to about USD 116 of the owner's USD 130 limit.
+
+NOTE 11:37 am, while writing the selftest, before anything has run: selftest 2 as written asked for the answer "on the
+tick a new target appears". With the practice's mixed screen timing a new target shows in the frame the pet sees up to
+several ticks after the world puts it there (frames late by up to 2 ticks, new frames every 1, 2 or 4 ticks, a fifth of
+frames lost in some streams), so the selftest now asks that the answer is the target's centre block on some tick within
+12 ticks of its appearing, for >= 95% of new targets. Nothing else changed.

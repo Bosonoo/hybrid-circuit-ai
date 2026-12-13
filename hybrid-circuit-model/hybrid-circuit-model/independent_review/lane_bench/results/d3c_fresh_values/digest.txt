@@ -1,0 +1,15 @@
+D3c: TOLD FACTS PRACTISED WITH FRESH MADE-UP VALUES (d3c_fresh_values.py; pass_marks_d3c_fresh_values.txt). H from the 12-turn networks; d3_facts.py unchanged except that 70% of practice values are fresh made-up words. 1,000 updates, as D3. 512 held-out cases a test.
+run        seed |  FT1 d0     d1     d2 | made d0     d1     d2 | FT2 new   old |    FT3 | FT4 idk  invent |    FT6 |   bits  rest%    T1%
+D3            1 |    62.9   53.3   30.5 |    35.9   34.0   16.0 |    55.1   0.8 |   34.6 |     0.4    99.2 |   70.1 |  0.864   88.0   77.8
+D3c           1 |    91.0   88.1   49.8 |   100.0   98.8   61.9 |    87.3   0.6 |   52.5 |     0.6    99.0 |   91.6 |  0.864   86.8   80.3
+D3            2 |    71.5   59.6   30.7 |    39.8   32.6   14.4 |    67.2   0.6 |   36.1 |     0.2    99.0 |   80.9 |  0.894   89.3   77.8
+D3c           2 |    92.2   87.3   52.1 |   100.0   99.4   65.4 |    88.5   0.6 |   40.2 |     0.0    99.2 |   92.6 |  0.895   89.7   80.8
+D3            3 |    59.0   48.2   24.6 |    30.7   19.9   11.7 |    48.2   1.9 |   29.3 |     0.0    99.4 |   63.1 |  0.864   91.9   79.1
+D3c           3 |    85.7   83.4   48.4 |    99.4   98.6   66.2 |    79.1   1.6 |   39.1 |     0.0    99.4 |   82.4 |  0.862   90.6   79.1
+FT1: FAIL [False, False, False] (prediction 20%)
+FT2: FAIL [False, False, False] (prediction 20%)
+FT3: FAIL [False, False, False] (prediction 25%)
+FT4: FAIL [False, False, False] (prediction 5%)
+FT5: PASS [True, True, True] (prediction 60%)
+FT6: PASS [True, True, True] (prediction 70%)
+D3c1: PASS [True, True, True] (prediction 55%)

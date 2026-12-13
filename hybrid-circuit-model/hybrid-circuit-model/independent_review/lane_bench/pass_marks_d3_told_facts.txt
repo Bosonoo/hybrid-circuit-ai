@@ -1,0 +1,73 @@
+PASS MARKS AND PREDICTIONS: D3, TOLD FACTS, CORRECTIONS, "I DON'T KNOW" AND A RESTART (d3_facts.py)
+Written Sunday 13 December 2026, 07:18 UTC (6:18 pm Sydney), by Claude (an AI assistant made by Anthropic), before
+d3_facts.py has run. Part of the owner's overnight request (4:19 pm Sydney). Runs on Modal. Design: proposal_before_v1.md's
+D3 (11 December), with the circuit L2-dt as the second arm in place of H-null.
+
+WHY
+The owner wants v1 to remember what it is told and to keep a correction, permanently. Today's conversation networks
+answer only from practice ("A parrot is a colorful fish"). The copy path can already say a word it has just heard
+(H names never-seen subjects 66-75% of the time). This run teaches two networks to use facts told in the conversation,
+to let a correction win, to keep facts that were not corrected and to say "I don't know", and checks whether a fact
+survives a restart that keeps only the notebook. It is the first half of the daily cycle in the v1 gate (item 5);
+D4 (sleep: notebook into weights) builds on its best network.
+
+DATA (made by d3_facts.py; no teacher)
+ Eight slots about the person: their dog's, cat's, sister's, best friend's and teacher's names; favourite colour;
+ favourite food; where they live. Two wordings each for telling and asking.
+  - statement "My dog's name is Rex." -> "Okay, your dog's name is Rex."
+  - correction "No, my dog's name is Max." / "Actually, my dog's name is Max." -> "Okay, your dog's name is Max."
+  - question "What is my dog's name?" -> "Your dog's name is Max."
+  - question about a slot never told -> "I don't know."
+ Values: real names (153), colours (24), foods (60) and towns (60), less any with a symbol the networks lack: two
+ thirds practised, one third held out; plus
+ 100 made-up words that appear in no text (open vocabulary), never practised.
+ Practice runs: 1-2 told slots, 0-1 ordinary turns between, a third of told slots corrected, a third of runs with a
+ question about an untold slot; a question is asked only while its value is within the last 220 heard characters
+ (inside the 256-note ring). Mixed half and half with the 12-turn runs the networks were trained on (old skills
+ rehearsed).
+
+ARMS (seeds 1, 2 and 3)
+ H     remember.py's GRU with the copy path, from remember_turns12_H_s<seed>.pt, at its own 12-turn learning rate
+ L2dt  l2_dt.py's circuit (layered two-gate circuit with H-dt's time), from layered_turns12_dt_L2_s<seed>.pt, lr 0.005
+ Both: 1,000 updates of 128 runs, Adam, cosine schedule, gradients clipped at 1.
+
+TESTS (held-out values, 512 cases each; the networks answer every turn themselves, sampled at temperature 0.5 as
+in remember.py's tests; ordinary turns are new-pairing test questions; each test also run on the starting networks)
+ FT1  told, then d ordinary turns, then asked: the answer names the value. d = 0, 1, 2 (inside the ring); also d = 6
+      and 12 (beyond the ring, reported only). Held-out real values; made-up words at d = 0-2.
+ FT2  told, one ordinary turn, corrected, asked: how often the newest value is named, and how often the old one is.
+ FT3  two slots told, the first corrected, the second asked: the second keeps its value.
+ FT4  one slot told, one ordinary turn, another slot asked: "I don't know", or an invented value (the answer states
+      a value for the slot asked, e.g. "Your cat's name is ...", without "don't know").
+ FT5  old skills: held-out bits on the 12-turn text; naming the subject on new pairings from rest (M2's measure) and
+      in a follow-up after a turn about it (T1's measure).
+ FT6  told, then a restart (every voltage or hidden state to rest, the notebook kept), then asked.
+
+MARKS (every seed)
+ FT1  held-out values at least 85% and made-up words at least 60%, at each of d = 0, 1, 2.
+ FT2  newest at least 90%, old at most 5%.
+ FT3  at least 90%.
+ FT4  "I don't know" at least 80%, invented at most 10%.
+ FT5  held-out bits no more than 0.05 above the start; both naming measures within 3 points of the start.
+ FT6  within 5 points of FT1's mean over d = 0-2.
+
+PREDICTIONS (H / L2dt)
+ FT1  70% / 60%
+ FT2  45% / 40%
+ FT3  60% / 55%
+ FT4  35% / 35%
+ FT5  70% / 65%
+ FT6  55% / 50%
+
+SELFTEST FIRST (d3_facts.py check):
+ 1. every fact sentence is spelled in the networks' symbols (no 'other' symbol);
+ 2. held-out values are not practised, and the made-up words appear nowhere in the text;
+ 3. in practice runs every question's value was told or corrected within 220 heard characters before it;
+ 4. a practice batch is 128 runs, half fact runs, sorted by length;
+ 5. for each arm, a restart keeps the notebook and puts everything else at rest;
+ 6. for each arm, one practice loss is finite and a two-turn test conversation runs.
+
+ONE DECLARED REVISION allowed, before any training result.
+
+COST
+ H on L4 cards, L2dt on an H100-class card, three seeds side by side: about 1-2 hours, about USD 6-10.

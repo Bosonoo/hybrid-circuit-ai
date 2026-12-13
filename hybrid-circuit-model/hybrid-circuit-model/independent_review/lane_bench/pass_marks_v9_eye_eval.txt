@@ -1,0 +1,67 @@
+PASS MARKS AND PREDICTIONS: V9, THE EYE AND POINTER, EVAL ONLY (vision_eye_eval.py)
+Written Sunday 13 December 2026, 2:40 am, by Claude (an AI assistant made by Anthropic), before vision_eye_eval.py
+exists or has run. The owner asked (2:29 am) for the vision and the cursor to be made to work, with any other
+experiments needed, while he is away. Runs on Modal processors (no GPU), using networks already trained.
+
+WHAT IS TESTED
+The three PF networks from Y8 (vision_eye.py; the 128 x 128 screen, coarse event periphery, sharp 32 x 32 eye on the
+pet's own pointer), unchanged: eye_PF_s1.pt, eye_PF_s2.pt, eye_PF_s3.pt on the Modal volume. Y8 found that they find
+targets (93-96% within 2 s) and stop on them (0.45-0.56 px), but say "move" with no target in sight in 11% of quiet
+stretches (V3 88.8-89.5%; the mark was 90%).
+
+PART 1: KEEPING STILL
+1a. The diagnosis (reported, not marked). For every quiet stretch where the network says "move", record:
+    - how many ticks after the stretch began the first "move" came;
+    - what last happened on the screen before it (the target went after being held, the target was missed, a window
+      came, went or changed shade, or nothing since power-on), and how long before;
+    - the move line's value (a logit) at that first "move", how many ticks in a row it said "move", and how far the
+      pointer travelled in the stretch.
+1b. Decision rules on the move line, applied in the closed loop:
+    - R0: move when the logit is above 0 (as trained and as Y8 tested);
+    - R0.5, R1, R2: move when the logit is above 0.5, 1 or 2;
+    - D2, D3: start moving only after 2 (or 3) ticks in a row with the logit above 0; once moving, keep moving while
+      it is above 0.
+1c. Choosing the rule, on validation streams only: the bench's 200 streams with seed 8 (Y8 used seed 7). Among the
+    rules under which every network keeps V2 >= 92% and a median stop error <= 0.9 px, the one whose lowest V3 over the
+    three networks is highest. Ties go to the rule earlier in the list above.
+1d. Judging, on fresh streams: bench seeds 9, 10 and 11 (600 streams of 30 s for each network), with the chosen rule,
+    and with R0 beside it.
+
+MARKS, PART 1 (every network)
+ K1 (keeps still, and still works): with the chosen rule, V3 >= 90%, V2 >= 90% and median stop error <= 1.0 px.
+ K2 (at little cost): with the chosen rule, the median time to hit is at most 40 ms (2 ticks) longer than with R0.
+
+PART 2: REAL SCREEN RATES (C3, in its cheapest form: no training)
+The pet ticks every 20 ms, as in practice, but the screen it sees is not always new:
+ - E25: a new frame every second tick (25 frames a second); in between it sees the last frame again;
+ - E12: a new frame every fourth tick;
+ - DROP20: each frame is lost with chance 0.2 (it sees the last frame again);
+ - LAT1, LAT2: every frame arrives 1 (or 2) ticks late.
+The eye is always cut from the frame it sees, around where its pointer is now; the hand sense (where its pointer is)
+is always current. Tested on seeds 9-11 with the chosen rule and with R0.
+
+MARKS, PART 2 (every network, with the chosen rule; R0 reported beside it)
+ RS1 (25 frames a second): V2 >= 90% and median stop error <= 1.0 px.
+ RS2 (a fifth of frames lost): V2 >= 90% and median stop error <= 1.0 px.
+ RS3 (frames a tick late): V2 >= 90% and median stop error <= 1.0 px.
+ Reported, not marked: E12, LAT2, and V3 under every condition.
+
+SELFTEST FIRST (vision_eye_eval.py check). Nothing is judged unless it passes:
+ - with R0 and every frame on time, the new bench gives exactly vision_eye.py's run_bench numbers on the same streams
+   (a few streams, the Y8 PF network seed 1);
+ - each rule behaves as defined on a made-up sequence of logits;
+ - E25 shows a new frame on every second tick and LAT1 the frame of the tick before, checked on a few ticks;
+ - a still screen under every condition sends no periphery events.
+
+PREDICTIONS
+ K1   60%
+ K2   75%
+ RS1  55%
+ RS2  55%
+ RS3  35%
+
+NO DECLARED REVISION. If the selftest fails because of the new code, it is fixed and the fix noted here before
+anything is judged.
+
+COST
+ Processors only, about 110 benches of 1-2 minutes: under USD 1 of the owner's Modal credit.

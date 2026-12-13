@@ -1,0 +1,30 @@
+V9g, THE SLOT WITH A REACH REFLEX (vision_eye_servo.py; pass_marks_v9g_slot_reflex.txt). V9f's networks and front ends, no training; the slot set at s > 0.5 for 5 ticks after a blink (else 0.9); reflex = the teacher's rule towards the slot while it is full. V9's fresh streams, 600 a network. V9f's W E50 numbers: V2s(wake) 37.1 / 59.1 / 28.3%.
+arm      net  blink cond | V2s(wake)% | V2%     stop px | V3%
+reflex   1    W     E50  |     53.46  |  89.77   0.742  |  91.95
+reflex   1    W2    E50  |     53.46  |  87.58   0.781  |  77.42
+reflex   1    N     E50  |       0.0  |  90.37   0.742  |  96.51
+reflex   1    W     LAT1 |     54.09  |  92.03   0.769  |   89.5
+reflex   2    W     E50  |     62.26  |  90.66   0.549  |   90.2
+reflex   2    W2    E50  |     62.26  |  85.45   0.705  |   63.8
+reflex   2    N     E50  |       0.0  |  90.82   0.571  |  96.46
+reflex   2    W     LAT1 |     61.64  |  92.43   0.526  |  82.69
+reflex   3    W     E50  |     30.19  |  91.59    0.88  |  89.77
+reflex   3    W2    E50  |     30.19  |  85.05   0.926  |  62.63
+reflex   3    N     E50  |       0.0  |  91.31   0.893  |  94.95
+reflex   3    W     LAT1 |     28.93  |  89.81   0.947  |  78.91
+noreflex 1    W     E50  |     38.99  |  94.44   0.575  |  90.94
+noreflex 1    W2    E50  |     38.99  |  89.62   0.628  |   78.2
+noreflex 1    N     E50  |       0.0  |  94.66   0.589  |  95.91
+noreflex 1    W     LAT1 |     44.65  |  94.52   0.607  |  86.07
+noreflex 2    W     E50  |     62.89  |  92.68   0.588  |  89.59
+noreflex 2    W2    E50  |     62.89  |   82.5   0.732  |  66.75
+noreflex 2    N     E50  |       0.0  |  93.33   0.595  |  95.51
+noreflex 2    W     LAT1 |     64.78  |   92.7   0.507  |  84.01
+noreflex 3    W     E50  |     30.19  |  92.63   0.577  |  88.01
+noreflex 3    W2    E50  |     30.19  |   84.2   0.726  |  64.98
+noreflex 3    N     E50  |       0.0  |   93.4   0.569  |  94.42
+noreflex 3    W     LAT1 |     29.56  |  91.56   0.591  |  82.76
+G1 (finds what is already there): reflex W E50 V2s(wake) >= 80%: FAIL [False, False, False] (prediction 55%)
+G2 (new targets unharmed): reflex W E50 V2 >= 90% and stop <= 1.0 px: FAIL [False, True, True] (prediction 75%)
+G3 (keeps still): reflex W E50 V3 >= 85%: PASS [True, True, True] (prediction 50%)
+G4 (blinks while busy do no harm): reflex W2 E50 V2 >= 90% and V3 >= 85%: FAIL [False, False, False] (prediction 35%)

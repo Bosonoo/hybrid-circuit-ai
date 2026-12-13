@@ -1,0 +1,48 @@
+PASS MARKS AND PREDICTIONS: V10c, FIRST STROKES WITH THE START SHOWN AS A TARGET (vision_draw_c.py)
+Written Sunday 13 December 2026, 9:30 am, by Claude (an AI assistant made by Anthropic), before vision_draw_c.py exists
+or has run. Part of the owner's request (2:29 am) to get the vision and cursor working, towards drawing. Runs on Modal.
+
+WHY
+V10 (from scratch) and V10b (from Y8's pointer) never started a stroke. draw_dot_check.py, run after V10b, shows why:
+when a guide appears the periphery fires along the whole path, and the 3 x 3 start dot does not stand out (on 44% of
+400 guides a block the guide alone touches fires as many pulses as the dot's strongest block). The networks cannot see
+where to go, so they creep at a twentieth of the teacher's speed in no clear direction. This run changes only what is
+shown, so that each step uses something the eye can see:
+ - a new stroke starts with the start alone, drawn as a pointer target (a black 4 x 4 square centred on the path's
+   start, like Y8's targets), so reaching it is the pointing task the networks already do in about 0.6 s;
+ - the rest of the guide (the grey path) appears only once the pen is down within 2 px of the start, right under the
+   pen, where the sharp eye sees it; ink behind the pen and guide ahead show which way to go.
+Everything else is V10b's: the canvas, the teacher (point to the start, press within 1.5 px, follow the path at 2 px a
+tick looking 3 px ahead, lift within 1 px of the end), the network (Y8's PF network with a pen lane and a pen output
+added at zero), the practice (1,500 updates, the network driving with chance rising to 0.8 by update 500, learning rate
+5e-4 on Y8's cosine schedule) and the bench (200 streams of 30 s, bench seed 7, now with the staged display).
+Seeds 1-3, from Y8's PF networks s1-s3.
+
+MARKS (every seed)
+ D0 (starts): presses within 2 px of the start on >= 90% of strokes.
+ D1 (traces): median coverage >= 90% and median accuracy <= 1.0 px.
+ D2 (clean): median stray ink <= 5%, and the pen never down in >= 95% of stretches with no stroke.
+ D3 (starts and finishes): starts within 2 px and lifts within 3 px of the end on >= 90% of strokes.
+ Reported, not marked: everything else on the bench (by shape, timing, keeping still), and draw_diag.py's diagnosis.
+
+PREDICTIONS
+ D0  70%
+ D1  35%
+ D2  50%
+ D3  30%
+
+SELFTEST FIRST (vision_draw_c.py check). Nothing trains unless it passes:
+ 1. the staged display: before the press only the start shows (a black 4 x 4 square centred within 0.5 px of the
+    path's start; no guide pixels); after the press the guide shows as in V10, plus the square;
+ 2. when a stroke begins, the periphery fires on the start exactly as on a pointer target of Y8's world appearing on the
+    same pixels, and nowhere else (checked on 200 strokes);
+ 3. the teacher in the loop with the staged display traces as in V10b (median coverage >= 98%, accuracy <= 0.5 px,
+    stray <= 1%, every stroke started and finished, the pen never down with no stroke);
+ 4. the network built from PF gives PF's move and velocity exactly (float64), the pen starting at -3;
+ 5. a few updates run with a finite loss.
+
+NO DECLARED REVISION.
+
+COST
+ Three runs side by side on one Modal NVIDIA L4, about 2 hours 20 minutes with the tests: about USD 3. With it the
+ night comes to about USD 110 of the owner's USD 130 limit.

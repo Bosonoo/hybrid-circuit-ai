@@ -1,0 +1,66 @@
+PASS MARKS AND PREDICTIONS: V10, FIRST STROKES: TRACING WITH THE PEN DOWN WHILE THE EYE WATCHES (vision_draw.py)
+Written Sunday 13 December 2026, 2:53 am, by Claude (an AI assistant made by Anthropic), before vision_draw.py exists
+or has run. Part of the owner's request (2:29 am) to get the vision and cursor working; drawing with the mouse is the
+pet's art goal (pet-first order, item 3: "shapes drawn with the button held while the eye watches"). Runs on Modal.
+
+WHY
+Pointing works (Y8's PF). Drawing needs more of the hand: press the button at the right place, move along a path at
+a steady drawing speed while the ink appears under the pen, and lift at the end. This is the first test of that, on
+the same eye that already works (Y8's PF: coarse event periphery, sharp 32 x 32 eye riding on the pen, hand sense).
+
+THE CANVAS
+- Y8's 128 x 128 screen, plain (no windows), 20 ms ticks; the pen moves at most 6 pixels a tick.
+- After 1-4 s of nothing, a guide appears: a dark grey path 2 pixels wide (shade 0.25 on 0.5), with a black 3 x 3 dot
+  at its start. Paths are open, so the dot fixes where to begin and which way to go:
+  - a straight line (16-48 px), an arc (radius 8-20 px, 90-300 degrees), a nearly closed ring (330 degrees), a corner
+    (two strokes of 12-30 px), an open square (three and three-quarter sides of 12-28 px, any turn), an open triangle
+    and a zigzag (3-5 strokes of 8-16 px).
+- When the pen is down it leaves black ink 2 pixels wide along its path. 25-50 ticks after the pen lifts at the end,
+  guide and ink vanish. A guide not finished within 8 s vanishes too (missed).
+- The teacher reacts 10-15 ticks after the guide appears. It moves the pen up to the start with Y8's pointing teacher
+  (gain 0.25, at most 6 px a tick), presses when within 0.5 px, follows the path at 2 px a tick looking 3 px ahead, and
+  lifts within 1 px of the end. From any state the network reaches, it says what to do from there: back to where it
+  left the path if the pen came up early, steer back onto the path if it strayed.
+
+THE NETWORK AND PRACTICE (Y8's PF, with a pen)
+- Inputs: Y8's PF lanes (2,048 periphery, 2 hand, 1,024 eye) and one more: whether the pen is down. 3,075 lanes.
+- A GRU of 384 inner numbers says every tick: move or stay, the velocity, and pen down or up.
+- Y8's DAgger recipe unchanged: 3,000 updates of 32 streams x 512 ticks, the network driving with chance rising to
+  0.8 by update 1,000, the teacher's answers for the state reached. Loss: move + 4 x velocity + pen.
+- Seeds 1, 2 and 3.
+
+TESTS (closed loop from blank, 200 streams of 30 s, bench seed 7; about 1,000 strokes a network)
+For each stroke, from the pen's path while it is down:
+- coverage: the share of the guide (sampled every 0.5 px) within 1.5 px of the pen's path;
+- accuracy: the mean distance from the pen's path (sampled every 0.5 px) to the guide;
+- stray: the share of the pen's path more than 3 px from the guide;
+- start and finish: the first press within 2 px of the start dot; the last lift within 3 px of the end, with coverage
+  at least 80%, before the guide vanishes.
+Between strokes (no guide on the canvas): whether the pen ever went down.
+
+MARKS (every seed)
+ D1 (traces the shape): median coverage >= 90% and median accuracy <= 1.0 px.
+ D2 (clean): median stray <= 5%, and the pen never goes down in at least 95% of the stretches with no guide.
+ D3 (starts and finishes): at least 90% of strokes start within 2 px of the dot and finish within 3 px of the end.
+ Reported, not marked: everything by shape; time from the guide appearing to the lift; smoothness of the drawing
+ movement (dimensionless jerk) against the teacher's; "says move" with no guide (V3 as in Y8).
+
+PREDICTIONS
+ D1  55%
+ D2  65%
+ D3  50%
+
+ONE DECLARED REVISION
+ If D1 fails on some seed with median coverage between 75% and 90% and the move loss still falling at update 3,000,
+ all three seeds run 6,000 updates instead. Nothing else changes.
+
+SELFTEST FIRST (vision_draw.py check). Nothing trains unless it passes:
+ - a guide and ink are drawn 2 px wide where they should be, and a pen that is up leaves no ink;
+ - a new guide fires the periphery (it is not too faint to be noticed);
+ - the teacher in the loop (60 streams) traces with coverage >= 98%, accuracy <= 0.5 px, stray <= 1%, starts and
+   finishes every stroke, and never puts the pen down without a guide;
+ - a pen that never moves draws nothing and keeps quiet;
+ - a few updates train with a finite loss.
+
+COST
+ Three runs side by side on one NVIDIA L4, about 3.5-4 hours: about USD 5 of the owner's Modal credit.

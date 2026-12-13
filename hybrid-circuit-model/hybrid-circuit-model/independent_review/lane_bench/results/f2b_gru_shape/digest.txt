@@ -1,0 +1,10 @@
+F2b: HOW THE GRU CORE SHOULD GROW TO v1's SIZE (f2b_gru_shape.py; pass_marks_f2b_gru_shape.txt). GRUs of about 28.0M numbers on F2's 400 million characters of TinyStories-train.txt, through scaling_v1.run unchanged; held-out = scaling_check.py's split of TinyStories-valid.txt, bits per character.
+arm  shape                          params  held-out  at 100M  at 200M  train h card
+G1h  one layer, lr 0.001        28,005,640    0.9289   1.1354   1.0266     0.37 NVIDIA H100 80GB HBM3
+G1q  one layer, lr 0.0005       28,005,640    0.9178   1.1625   1.0329     0.37 NVIDIA H100 80GB HBM3
+G2   two layers, lr 0.002       27,999,805    1.3422   1.6005   1.4612     0.61 NVIDIA H100 80GB HBM3
+G3   three layers, lr 0.002     27,993,617    1.8584   3.8084   2.6898     0.64 NVIDIA H100 80GB HBM3
+Reference, F2 (13 December): one layer, lr 0.002, 2.06M (F2) 1.1055; one layer, lr 0.002, 7.41M (F2) 1.0013; one layer, lr 0.002, 28.0M (F2) 1.0851
+GB1 (the best arm <= 0.9813, 0.02 below the 7.4M GRU): PASS (best G1q, one layer, lr 0.0005: 0.9178; prediction 70%)
+Best arm: G1q (predictions: G2 40%, G3 25%, G1h 25%, G1q 10%)
+What it changes (fixed before the run): v1's core takes G1q's shape and learning rate for Stage 1.

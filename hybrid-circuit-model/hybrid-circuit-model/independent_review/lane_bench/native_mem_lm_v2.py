@@ -81,9 +81,9 @@ class HybridMemoryCMOSLM(nn.Module):
     Hippocampal DGHopfieldEngram Episodic Bank (K_eng=96) + Event-Driven dt Silence. ZERO token ring!"""
 
     def __init__(self, V, seed, dev, width=236, h_ctx=4, dk_ctx=32, dv_ctx=32,
-                 h_sp=2, dk_sp=32, k_eng=96, de_eng=32, dv_eng=16):
+                 h_sp=2, dk_sp=32, k_eng=96, de_eng=32, dv_eng=16, rev="v2a"):
         super().__init__()
-        self.arm, self.V, self.V_in, self.W = "HybridMemoryCMOSLM", V, V + 1, width
+        self.arm, self.V, self.V_in, self.W, self.rev = "HybridMemoryCMOSLM", V, V + 1, width, rev
         self.gpn = 2
         self.h_ctx, self.dk_ctx, self.dv_ctx = h_ctx, dk_ctx, dv_ctx
         self.h_sp, self.dk_sp = h_sp, dk_sp
@@ -135,17 +135,17 @@ class HybridMemoryCMOSLM(nn.Module):
         self.eng_qs = nn.Linear(W + Vi, de_eng, device=dev)
         self.eng_gw = nn.Linear(W + Vi, 1, device=dev)
         self.eng_P = nn.Parameter(_init_spherical_dg(k_eng, de_eng, seed * 71 + 7, dev))
-        self.eng_log_tau = nn.Parameter(torch.tensor(math.log(16.0), device=dev))
+        self.eng_log_tau = nn.Parameter(torch.tensor(math.log(18.0 if rev == "v2b" else 16.0), device=dev))
         self.eng_log_bqc = nn.Parameter(torch.tensor(math.log(8.0), device=dev))
         self.eng_log_bqs = nn.Parameter(torch.tensor(math.log(10.0), device=dev))
-        self.eng_wrc = nn.Parameter(torch.tensor(1.5, device=dev))
-        self.eng_wrs = nn.Parameter(torch.tensor(2.0, device=dev))
+        self.eng_wrc = nn.Parameter(torch.tensor(1.0 if rev == "v2b" else 1.5, device=dev))
+        self.eng_wrs = nn.Parameter(torch.tensor(1.5 if rev == "v2b" else 2.0, device=dev))
         self.eng_null_c = nn.Parameter(torch.tensor(1.5, device=dev))
         self.eng_null_s = nn.Parameter(torch.tensor(2.0, device=dev))
         self.eng_raw_dec = nn.Parameter(torch.tensor(-1.5, device=dev))  # dec ~ 0.011/write (half-life ~60 salient writes!)
         self.eng_ctx_out = nn.Linear(dv_eng, 16, device=dev)
         with torch.no_grad():
-            self.eng_gw.bias.fill_(0.5)  # open at init for immediate OOV & follow-up binding!
+            self.eng_gw.bias.fill_(1.0 if rev == "v2b" else 0.5)  # open at init for immediate OOV & follow-up binding!
 
         # Fabric 3: Lightweight Cortical DeltaCMOS Spelling Fallback (H=2, Dk=32)
         self.sp_k = nn.Linear(W + Vi, h_sp * dk_sp, device=dev)
@@ -227,7 +227,8 @@ class HybridMemoryCMOSLM(nn.Module):
         )
 
     def _eng_scalars(self, dtype):
-        tau = self.eng_log_tau.exp().clamp(6.0, 28.0).to(dtype)
+        tau_lo = 14.0 if self.rev == "v2b" else 6.0
+        tau = self.eng_log_tau.exp().clamp(tau_lo, 32.0).to(dtype)
         bqc = self.eng_log_bqc.exp().clamp(2.0, 25.0).to(dtype)
         bqs = self.eng_log_bqs.exp().clamp(2.0, 25.0).to(dtype)
         wrc = self.eng_wrc.clamp(0.0, 8.0).to(dtype)
@@ -366,7 +367,11 @@ class HybridMemoryCMOSLM(nn.Module):
         E_Vc_new = (1.0 - a3) * st["E_Vc"] + a3 * st["prev_vc_eng"][:, None, :]
         E_Vch_new = (1.0 - a3) * st["E_Vch"] + a3 * v_ch_tgt[:, None, :]
         E_occ_new = (1.0 - alpha) * st["E_occ"] + alpha
-        E_rec_new = (1.0 - dec * gw_eff) * st["E_rec"] + alpha
+        if self.rev == "v2b":
+            # Physical bounded [0, 1] RC recency capacitor: pure recency, ZERO boilerplate frequency pile-up!
+            E_rec_new = (1.0 - alpha) * (1.0 - dec * gw_eff) * st["E_rec"] + alpha
+        else:
+            E_rec_new = (1.0 - dec * gw_eff) * st["E_rec"] + alpha
         r_eng_c_raw = self._boltzmann_read(E_K_new, E_Vc_new, E_occ_new, E_rec_new, qc_e, bqc, wrc, nc)
         rec_eng = torch.sigmoid(2.0 * self.eng_ctx_out(r_eng_c_raw))              # (B, 16)
 
@@ -424,12 +429,20 @@ class HybridMemoryCMOSLM(nn.Module):
         S1 = ly.parallel_scan(a_mem.expand(B * K_eng, T, D1), b_mem, v0)[:, 1:, :]
         S1 = S1.reshape(B, K_eng, T, D1).transpose(1, 2)                   # (B, T, K_eng, D1)
         E_K, E_Vc, E_occ = S1[..., :De], S1[..., De:De + Dv], S1[..., -1]
-        a_rec = (1.0 - dec * gw_eff).expand(B, T, K_eng)
+        if self.rev == "v2b":
+            # Bounded [0, 1] physical RC recency capacitor via exact O(log T) parallel_scan!
+            a_rec = (1.0 - alpha) * (1.0 - dec * gw_eff)
+        else:
+            a_rec = (1.0 - dec * gw_eff).expand(B, T, K_eng)
         E_rec = ly.parallel_scan(a_rec, alpha, torch.zeros(B, K_eng, device=dev, dtype=dt))[:, 1:, :]
         r_eng_c = self._boltzmann_read(E_K, E_Vc, E_occ, E_rec, qc_e, bqc, wrc, nc)
-        # Dentate Gyrus firing-rate homeostasis (keeps all 96 slots evenly utilized!) + gentle ATP sparsity
-        p_bar = p_dg.mean(dim=(0, 1))
-        reg = 0.02 * (K_eng * (p_bar * p_bar).sum() - 1.0) + 0.005 * gw_eff.mean()
+        if self.rev == "v2b":
+            # Decoupled Dentate Gyrus homeostasis (fixed temp=4.0 -> spreads P_dg cleanly WITHOUT softening tau or choking gw!)
+            p_bal = torch.softmax(4.0 * torch.matmul(k_w, P_norm.t()), dim=-1).mean(dim=(0, 1))
+            reg = 0.01 * (K_eng * (p_bal * p_bal).sum() - 1.0)
+        else:
+            p_bar = p_dg.mean(dim=(0, 1))
+            reg = 0.02 * (K_eng * (p_bar * p_bar).sum() - 1.0) + 0.005 * gw_eff.mean()
         return r_eng_c, alpha, E_K, E_occ, E_rec, reg
 
     def _scan_eng_spell(self, alpha, E_K, E_occ, E_rec, v_ch_tgt, qs_e, bqs, wrs, ns):
@@ -685,11 +698,24 @@ def eval_m3v2(net, vocab, dev, seed, do_pauses=True, do_60turn=True):
     return res
 
 
-def ckpt_path(stage, seed):
-    return WORK / f"native_hybrid_{stage}_s{seed}.pt"
+def ckpt_path(stage, seed, rev="v2a"):
+    tag = "" if rev == "v2a" else f"_{rev}"
+    return WORK / f"native_hybrid{tag}_{stage}_s{seed}.pt"
 
 
-def train_stage(net, stage, seed, dev, updates, lr0, chunk):
+def out_dir(rev="v2a"):
+    return OUT if rev == "v2a" else (HERE / "results" / "native_memory" / f"m3_{rev}")
+
+
+def build_net(V, seed, dev, width=236, rev="v2a"):
+    if rev == "v2b":
+        # v2b: bounded [0,1] RC recency + sharp DG tau>=14 + K_eng=64 + 4-head M_spell (Dk=40) -> ~1.96M params (< L2!)
+        return HybridMemoryCMOSLM(V, seed, dev, width=width, h_ctx=4, dk_ctx=32, dv_ctx=32,
+                                  h_sp=4, dk_sp=40, k_eng=64, de_eng=32, dv_eng=16, rev="v2b")
+    return HybridMemoryCMOSLM(V, seed, dev, width=width, rev="v2a")
+
+
+def train_stage(net, stage, seed, dev, updates, lr0, chunk, rev="v2a"):
     rm.set_data(stage)
     vocab = rm.vocab_of_text()
     NL, _ = rm.vocab_ids(vocab)
@@ -712,7 +738,7 @@ def train_stage(net, stage, seed, dev, updates, lr0, chunk):
     t0 = time.perf_counter()
     if dev == "cuda":
         torch.cuda.reset_peak_memory_stats()
-    ck = ckpt_path(stage, seed)
+    ck = ckpt_path(stage, seed, rev=rev)
     start_u = 0
     hist, recent = [], []
     if ck.exists():
@@ -723,8 +749,8 @@ def train_stage(net, stage, seed, dev, updates, lr0, chunk):
                 opt.load_state_dict(sv["opt"])
             start_u = int(sv.get("upd", 0))
             hist = sv.get("history", [])
-            print(f"  [M3v2 resume] loaded {ck.name} at upd {start_u}/{updates}", flush=True)
-    print(f"[M3v2 HybridMemoryCMOSLM {stage} s{seed}] active_params={net.active_trainable_count():,} upd={start_u}->{updates} lr={lr0} chunk={chunk}", flush=True)
+            print(f"  [M3{rev} resume] loaded {ck.name} at upd {start_u}/{updates}", flush=True)
+    print(f"[M3{rev} HybridMemoryCMOSLM {stage} s{seed}] active_params={net.active_trainable_count():,} upd={start_u}->{updates} lr={lr0} chunk={chunk}", flush=True)
     WORK.mkdir(parents=True, exist_ok=True)
     for u in range(start_u, updates):
         net.train()
@@ -780,16 +806,16 @@ def train_stage(net, stage, seed, dev, updates, lr0, chunk):
                 sec_per_update=round((time.perf_counter() - t0) / updates, 3), history=hist)
 
 
-def selftest(dev):
-    print("=== native_mem_lm_v2.py selftest ===", flush=True)
+def selftest(dev, rev="v2b"):
+    print(f"=== native_mem_lm_v2.py selftest (rev={rev}) ===", flush=True)
     V = 73
-    net = HybridMemoryCMOSLM(V, 1, dev, width=48, h_ctx=2, dk_ctx=12, dv_ctx=16, h_sp=2, dk_sp=16, k_eng=24, de_eng=16, dv_eng=12)
+    net = HybridMemoryCMOSLM(V, 1, dev, width=48, h_ctx=2, dk_ctx=12, dv_ctx=16, h_sp=2, dk_sp=16, k_eng=24, de_eng=16, dv_eng=12, rev=rev)
     x = torch.randint(0, V, (2, 42), device=dev)
     x[:, 7:12] = -1; x[:, 24:31] = -1  # silences!
     y = torch.randint(0, V, (2, 42), device=dev)
     m = (x >= 0).float()
 
-    # 1. Exact parallel vs character-by-character parity (including silences & elapsed-time dt!)
+    # 1. Exact parallel vs character-by-character parity (including silences, elapsed-time dt, & bounded rec!)
     with torch.no_grad():
         xc, k_sil, yc, mc = l2_dt.compress(x, y, m)
         lg_par, _ = net.forward_parallel_dt(xc, k_sil, 2, CHAR_S / 2, dtype=torch.float32, use_ckpt=False)
@@ -806,6 +832,7 @@ def selftest(dev):
         for b in range(2):
             lb = torch.stack(lgs[b], 0)
             d_lm = max(d_lm, float((lg_par[b, :lb.shape[0]] - lb).abs().max()))
+        rec_max = float(st["E_rec"].max())
         # 2. Exact 0.00e+00 drift over 3,000 silent ticks (60 s)!
         st_before = {k: v.clone() for k, v in st.items()}
         sp = NativeStepperV2(net, 2, dev)
@@ -820,35 +847,44 @@ def selftest(dev):
     g_pdg = float(net.eng_P.grad.abs().max())
     g_sp = float(net.sp_k.weight.grad.abs().max())
     g_dt = float(net.dt_gain.grad.abs().max())
-    print(f"  [check 1] fp32 step_vs_par={d_lm:.2e}  60s_silence_drift={d_sil:.2e}", flush=True)
+    print(f"  [check 1] fp32 step_vs_par={d_lm:.2e}  60s_silence_drift={d_sil:.2e}  E_rec_max={rec_max:.4f}", flush=True)
     print(f"  [check 2] grads: ctx={g_ctx:.2e}  eng={g_eng:.2e}  P_dg={g_pdg:.2e}  sp={g_sp:.2e}  dt={g_dt:.2e}", flush=True)
     assert d_lm < 1e-4 and d_sil == 0.0 and min(g_ctx, g_eng, g_pdg, g_sp, g_dt) > 0
+    if rev == "v2b":
+        assert rec_max <= 1.0 + 1e-5, f"E_rec exceeded 1.0: {rec_max}"
 
     # 3. Full-size W=236 active params + real 1-update speed & VRAM check on turns & turns12!
-    full = HybridMemoryCMOSLM(V, 1, dev, width=236)
+    full = build_net(V, 1, dev, width=236, rev=rev)
     ap = full.active_trainable_count()
-    print(f"  [check 3] full W=236 active_trainable={ap:,} (L2 ref: 2,087,054)", flush=True)
+    print(f"  [check 3] full W=236 ({rev}) active_trainable={ap:,} (L2 ref: 2,087,054)", flush=True)
     if dev == "cuda":
-        for label, B_c, T_c in [("turns chunk=32 T=140", 32, 140), ("turns12 chunk=8 T=620", 8, 620)]:
+        for label, B_c, T_c in [("turns chunk=64 T=140", 64, 140), ("turns chunk=32 T=140", 32, 140), ("turns12 chunk=16 T=620", 16, 620), ("turns12 chunk=8 T=620", 8, 620)]:
             torch.cuda.reset_peak_memory_stats()
             full.train()
             xb = torch.randint(0, V, (B_c, T_c), device=dev)
             yb = torch.randint(0, V, (B_c, T_c), device=dev)
             mb = torch.ones(B_c, T_c, device=dev)
-            t0 = time.perf_counter()
-            b_, r_ = full.seq_loss(xb, yb, mb, 4, CHAR_S / 4, with_reg=True)
-            (b_ + r_).backward()
-            torch.cuda.synchronize()
-            sec = time.perf_counter() - t0
-            full.zero_grad(set_to_none=True)
-            print(f"  [bench] {label:24s}: chunk={sec:.2f}s  est_B128={sec*(128/B_c):.2f}s/upd  peak={torch.cuda.max_memory_allocated()/2**30:.2f}GB", flush=True)
+            try:
+                t0 = time.perf_counter()
+                b_, r_ = full.seq_loss(xb, yb, mb, 4, CHAR_S / 4, with_reg=True)
+                (b_ + r_).backward()
+                torch.cuda.synchronize()
+                sec = time.perf_counter() - t0
+                full.zero_grad(set_to_none=True)
+                print(f"  [bench] {label:24s}: chunk={sec:.2f}s  est_B128={sec*(128/B_c):.2f}s/upd  peak={torch.cuda.max_memory_allocated()/2**30:.2f}GB", flush=True)
+            except torch.cuda.OutOfMemoryError:
+                torch.cuda.empty_cache()
+                print(f"  [bench] {label:24s}: OOM", flush=True)
     print("ALL PASS", flush=True)
 
 
-def digest():
-    print("=== GAUNTLET M3 v2 DIGEST (HybridMemoryCMOSLM: DeltaCMOS + DGHopfieldEngram + dt, ZERO TOKEN RING) ===")
+def digest(rev="v2b"):
+    od = out_dir(rev)
+    print(f"=== GAUNTLET M3 {rev} DIGEST (HybridMemoryCMOSLM: DeltaCMOS + DGHopfieldEngram + dt, ZERO TOKEN RING) ===")
     for s in (1, 2, 3):
-        p = OUT / f"m3v2_HybridMemoryCMOSLM_s{s}.json"
+        p = od / f"m3{rev}_HybridMemoryCMOSLM_s{s}.json"
+        if not p.exists():
+            p = od / f"m3v2_HybridMemoryCMOSLM_s{s}.json"
         if not p.exists():
             continue
         r = json.loads(p.read_text(encoding="utf-8"))
@@ -868,6 +904,7 @@ def digest():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["selftest", "all", "eval", "digest"])
+    ap.add_argument("--rev", choices=["v2a", "v2b"], default="v2a")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--width", type=int, default=236)
     ap.add_argument("--chunk-t", type=int, default=32)
@@ -875,7 +912,7 @@ def main():
     ap.add_argument("--gpu-mem-gb", type=float, default=4.5)
     o = ap.parse_args()
     if o.cmd == "digest":
-        digest()
+        digest(o.rev)
         return
     dev = "cuda" if torch.cuda.is_available() else "cpu"
     if o.gpu_mem_gb and dev == "cuda":
@@ -887,42 +924,44 @@ def main():
         if dev == "cuda":
             torch.backends.cuda.matmul.allow_tf32 = False
             torch.backends.cudnn.allow_tf32 = False
-        selftest(dev)
+        selftest(dev, rev=o.rev)
         return
 
     rm.set_data("turns")
     vocab = rm.vocab_of_text()
-    net = HybridMemoryCMOSLM(vocab.size, o.seed, dev, width=o.width)
+    net = build_net(vocab.size, o.seed, dev, width=o.width, rev=o.rev)
+    od = out_dir(o.rev)
+    tag = "v2" if o.rev == "v2a" else o.rev
     if o.cmd == "eval":
-        sv = torch.load(ckpt_path("turns12", o.seed), map_location=dev, weights_only=False)
+        sv = torch.load(ckpt_path("turns12", o.seed, rev=o.rev), map_location=dev, weights_only=False)
         net.load_state_dict(sv["model"])
         ev = eval_m3v2(net, vocab, dev, o.seed, do_pauses=True, do_60turn=True)
-        OUT.mkdir(parents=True, exist_ok=True)
-        (OUT / f"m3v2_HybridMemoryCMOSLM_s{o.seed}_eval.json").write_text(json.dumps(ev, indent=1), encoding="utf-8")
+        od.mkdir(parents=True, exist_ok=True)
+        (od / f"m3{tag}_HybridMemoryCMOSLM_s{o.seed}_eval.json").write_text(json.dumps(ev, indent=1), encoding="utf-8")
         print(json.dumps({k: v for k, v in ev.items() if "examples" not in k}, indent=1), flush=True)
         return
 
-    res = dict(arm="HybridMemoryCMOSLM", seed=o.seed, W=o.width, active_trainable=net.active_trainable_count(), stages={})
-    st1 = train_stage(net, "turns", o.seed, dev, 1750, 0.02, o.chunk_t)
+    res = dict(arm="HybridMemoryCMOSLM", rev=o.rev, seed=o.seed, W=o.width, active_trainable=net.active_trainable_count(), stages={})
+    st1 = train_stage(net, "turns", o.seed, dev, 1750, 0.02, o.chunk_t, rev=o.rev)
     st1["eval"] = eval_m3v2(net, vocab, dev, o.seed, do_pauses=False, do_60turn=False)
     res["stages"]["turns"] = st1
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"m3v2_HybridMemoryCMOSLM_s{o.seed}.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
+    od.mkdir(parents=True, exist_ok=True)
+    (od / f"m3{tag}_HybridMemoryCMOSLM_s{o.seed}.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     e1 = st1["eval"]
-    print(f"[M3v2 turns s{o.seed}] M1={e1['M1']}% M2={e1['M2']}% NS={e1['new_subj']}% "
+    print(f"[M3{tag} turns s{o.seed}] M1={e1['M1']}% M2={e1['M2']}% NS={e1['new_subj']}% "
           f"T1={e1['T1']}% S2={e1['S2_in']}/{e1['S2_fresh']}({e1['S2_ratio']}%) loops={e1['loops']}% "
-          f"eng_slots={e1['engram_diag']['active_slots_of_96']}/96", flush=True)
+          f"eng_slots={e1['engram_diag']['active_slots_of_96']}/{net.k_eng}", flush=True)
 
-    st2 = train_stage(net, "turns12", o.seed, dev, 350, 0.005, o.chunk_t12)
+    st2 = train_stage(net, "turns12", o.seed, dev, 350, 0.005, o.chunk_t12, rev=o.rev)
     st2["eval"] = eval_m3v2(net, vocab, dev, o.seed, do_pauses=True, do_60turn=True)
     res["stages"]["turns12"] = st2
-    (OUT / f"m3v2_HybridMemoryCMOSLM_s{o.seed}.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
+    (od / f"m3{tag}_HybridMemoryCMOSLM_s{o.seed}.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     e2 = st2["eval"]
-    print(f"[M3v2 turns12 s{o.seed} DONE] M1={e2['M1']}% M2={e2['M2']}% NS={e2['new_subj']}% C1={e2['C1']}% "
+    print(f"[M3{tag} turns12 s{o.seed} DONE] M1={e2['M1']}% M2={e2['M2']}% NS={e2['new_subj']}% C1={e2['C1']}% "
           f"T1={e2['T1']}% T1_ns={e2['T1_new_subj']}% S1={e2['S1_words']}/{e2['S1_fin']} "
           f"S2={e2['S2_in']}/{e2['S2_fresh']}({e2['S2_ratio']}%) loops={e2['loops']}% "
           f"60s={e2['pauses']['60s']}% 30m={e2['pauses']['1800s']}% 60turn={e2['rounds_60turn']} "
-          f"eng_slots={e2['engram_diag']['active_slots_of_96']}/96", flush=True)
+          f"eng_slots={e2['engram_diag']['active_slots_of_96']}/{net.k_eng}", flush=True)
 
 
 if __name__ == "__main__":

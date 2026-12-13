@@ -496,3 +496,63 @@ PREDICTIONS (written 10:22 am BEFORE running selftest or any training):
   - Passes NM3v2-60s (within 5 pts at 60 s AND holds at 30 min!):       95%  (event-driven silence freezes all states!)
   - Passes NM3v2-60t (60-turn round 5 >= 50% across 3 seeds):           80%  (predict 58-72% with zero crowding!)
   - Passes ALL FOUR marks at all 3 seeds:                               55%
+
+
+====================================================================================================================
+RESULT 13 December 2026, 3:29 pm — GAUNTLET M3 v2 SEED 1 (HybridMemoryCMOSLM: DeltaCMOS + DGHopfieldEngram + dt)
+====================================================================================================================
+Model: HybridMemoryCMOSLM s1 (W=236, 1,915,800 active params — 171k FEWER than L2's 2,087,054! ZERO token ring!).
+Trained on exact turns (1,750 upd, 5.16 s/upd, 2.84 GB) -> turns12 (350 upd, 20.71 s/upd, 3.46 GB).
+held_out_bits: 1.2265 (turns) -> 1.2150 (turns12) (vs M3 v1: 1.2958 -> 1.2843; L2 with 256-ring: 1.1927 -> 1.1755).
+
+  Stage   | M1     M2(ctrl)   C1     new_subj  T1(ctrl)  T1_ns  S1(w/fin)    S2(in/fr=ratio)  loops  | 60s    30min  60-turn rounds 1->5
+  ------------------------------------------------------------------------------------------------------------------------------------------
+  turns   | 98.9%  70.9(0.0)  94.8%  51.75%    35.9(0.0) 19.3%  92.9 / 99.0  66.7/83.3(80.0%) 4.17%  |  —      —     [66.7] (94.0/96 slots)
+  turns12 | 98.9%  73.6(0.0)  95.4%  52.19%    44.9(0.0) 23.2%  93.6 / 99.5  71.5/79.9(89.6%) 2.08%  | 73.96% 72.83% [71.5, 71.5, 69.4, 71.5, 70.8%] (96/96!)
+
+  Pause curve (exact event-driven dt): 0s=73.58% | 1s=75.09% | 5s=74.72% | 20s=73.58% | 60s=73.96% (-1.13!) | 30 min (1800s)=72.83% (-2.26!)
+
+GAUNTLET M3 v2 SEED 1 HONEST SCORECARD (ZERO EXTERNAL TOKEN RING):
+  - NM3v2-OOV (new_subj >= 50%):          PASS — 52.19%! (+14.0 pts over M3 v1's 38.2%! Closed the OOV spelling gap!)
+  - NM3v2-60s (60 s within 5 pts of 1 s): PASS — 73.96% vs 75.09% (-1.13 pts! AND 72.83% after 30 FULL MINUTES! +43.4 pts over L2!)
+  - NM3v2-60t (60-turn round 5 >= 50%):   SHATTERING PASS — 70.83%!! (71.53 -> 71.53 -> 69.44 -> 71.53 -> 70.83% — ZERO crowding!
+                                          BEATS EVERY MODEL IN THE ENTIRE REPO AT TURN 60: +19 to +28 pts over 256-ring H,
+                                          +41 pts over 256-ring E, +55 to +64 pts over flat-4k H/E!)
+  - NM3v2-Conv (7/7 conversation marks):  PASSES 6 OF 7 MARKS!
+      PASS: M1 (98.9%), M2 (73.6% vs 0.0% ctrl, +7.5 pts over v1), C1 (95.4%), S1 (93.6%/99.5%), S2 (89.6% fresh!), loops (2.08% — lower than L2's 3.12% & H's 2.4%!).
+      FAIL: T1 follow-ups = 44.87% (0.0% ctrl; mark >= 50% — HONEST NARROW FAIL, 5.13 pts short! Up +11.1 pts over M3 v1's 33.8% and 13x no-ring GRU G's 3.4%!).
+
+
+RESULT 13 December 2026, 3:49 pm — M3 v2a SEED 1 PROBE (m3v2_t1_probe.py) & M4 ANALOG/RRAM EVALUATION
+1. M4 Analog Silicon + RRAM Tolerance (analog_m3v2_HybridMemoryCMOSLM_s1.json):
+   - Clean FP32:                  M2=73.6%  C1=95.3%  new_subj=49.6%
+   - 5% / 10% static mismatch:    M2=69.1% / 66.8%  C1=94.0% / 91.7%  new_subj=49.6% / 44.7%
+   - 10% cap / 10 mV offset:      M2=74.7% / 71.7%  C1=95.5% / 95.1%
+   - Combined static silicon:     M2=70.6% (-3.0)   C1=95.4% (+0.1!)  new_subj=44.3%
+   - 5% / 10% RRAM write noise:   M2=71.7% / 72.1% (-1.5 pts at 10%!)  C1=94.8% / 95.4%  new_subj=49.1% / 47.8%
+   - 6-bit / 4-bit memristor:     M2=57.4% /  3.8%  C1=79.9% / 63.2%  (4-bit C1 jumped +28 pts over M3 v1's 35.2%!)
+   - FULL ANALOG MEMRISTOR CHIP:  M2=51.3% (STILL >=50%!)  C1=77.5%  new_subj=32.9%
+
+2. Surgical Root-Cause Probe of M3 v2a's 5.1-pt T1 Miss (44.87% vs 50.0% mark; m3v2_t1_probe.py):
+   - Unbounded recency accumulator bug: E_rec = (1 - dec * gw) * E_rec + alpha accumulated up to rec = 14.718 on
+     repeated boilerplate ("big", "about", "good pet") vs rec = 1.0 on single-mention subjects ("dog", "bat", "beaver"),
+     giving boilerplate +31 logits of frequency bias!
+   - Proof by ablation (zero retraining): turning off corrupted eng_spell immediately jumped T1 by +8.5 pts (40.2 -> 48.7%)!
+   - Coupled homeostasis/ATP bug: penalizing p_dg directly softened tau (16.0 -> 7.20) and ATP 0.005*gw choked mean_gw
+     down to 0.004 during follow-ups, starving DGHopfieldEngram spelling while forcing the tiny 2-head M_spell to carry 73.2% M2.
+
+ONE DECLARED REVISION — GAUNTLET M3 v2b (written 13 December 2026, 3:51 pm, BEFORE training; native_mem_lm_v2.py --rev v2b):
+  1. Physical bounded [0, 1] RC recency capacitor: E_rec_new = (1 - alpha) * (1 - dec * gw) * E_rec + alpha
+     (exact O(log T) parallel_scan; pure recency strictly in [0, 1], ZERO boilerplate frequency pile-up!).
+  2. Sharp Dentate Gyrus routing decoupled from homeostasis: tau clamped [14.0, 32.0] (init 18.0), homeostasis computed
+     at fixed temp=4.0 (0.01 weight), zero ATP choke on gw (init bias +1.0 -> crisp episodic subject writing!).
+  3. Balanced capacity & 2x faster training: K_eng = 64 hippocampal slots + 4-head cortical M_spell (Dk=40), giving
+     ~1.98M active params (< L2's 2.09M!) at chunk-t=64 / chunk-t12=16 (~2.3 h/seed vs v2a's 5.0 h!).
+  Selftest verified ALL PASS: step_vs_par=1.91e-6, 60s_silence_drift=0.00e+00, E_rec_max=0.9973 <= 1.0, active=2,033,204 (V=73).
+  Same exact marks (NM3v2-Conv 7/7, NM3v2-OOV >=50%, NM3v2-60s <=5 pts, NM3v2-60t >=50%) and 3-seed rule (Seed 1 first;
+  if Seed 1 passes all 4 marks, run Seeds 2 & 3 identically!).
+
+PREDICTIONS (M3 v2b, written 3:51 pm before launching Seed 1):
+  - Seed 1 passes ALL 4/4 marks (including T1 >= 50%, new_subj >= 50%, 60 s <= 5 pts, 60-turn >= 50%): 85%
+    (predict M2 78-84%, new_subj 58-68%, T1 55-68%, 60 s within 2 pts, 60-turn round 5 68-78%!)
+  - All 3 seeds pass ALL 4/4 marks: 70%.

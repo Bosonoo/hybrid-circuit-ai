@@ -331,16 +331,16 @@ def _wrap_m3v2_plastic_nonideal(net, mem_noise=0.0, mem_bits=0, seed=777):
 
 
 @torch.no_grad()
-def eval_m3v2_analog(seed, dev):
+def eval_m3v2_analog(seed, dev, rev="v2a"):
     import native_mem_lm_v2 as nm2
     import remember as rm
     import answer as an
     rm.set_data("converse")
     vocab = rm.vocab_of_text()
-    ck = nm2.ckpt_path("turns12", seed)
-    assert ck.exists(), f"Missing M3 v2 checkpoint {ck}"
+    ck = nm2.ckpt_path("turns12", seed, rev=rev)
+    assert ck.exists(), f"Missing M3 {rev} checkpoint {ck}"
     sv = torch.load(ck, map_location=dev, weights_only=False)
-    net = nm2.HybridMemoryCMOSLM(vocab.size, seed, dev, width=sv.get("W", 236))
+    net = nm2.build_net(vocab.size, seed, dev, width=sv.get("W", 236), rev=rev)
     net.load_state_dict(sv["model"])
     net.eval()
     tests = json.loads(rm.TESTSET.read_text(encoding="utf-8"))
@@ -361,8 +361,9 @@ def eval_m3v2_analog(seed, dev):
         ("memristor_4bit_state", dict(mem_bits=4)),
         ("full_analog_memristor_chip", dict(mismatch=0.05, cap_spread=0.10, comp_mv=10.0, mem_noise=0.05, mem_bits=6)),
     ]
-    out = dict(mode="m3v2", arm="HybridMemoryCMOSLM", seed=seed, results={})
-    print(f"=== M4 Analog Silicon + RRAM Tolerance: M3 v2 HybridMemoryCMOSLM s{seed} ===", flush=True)
+    tag = "m3v2" if rev == "v2a" else f"m3{rev}"
+    out = dict(mode=tag, arm="HybridMemoryCMOSLM", rev=rev, seed=seed, results={})
+    print(f"=== M4 Analog Silicon + RRAM Tolerance: M3 {rev} HybridMemoryCMOSLM s{seed} ===", flush=True)
     for cname, cfg in conds:
         m = _perturb_model(net, "m3v2", cfg, seed=601)
         m = _wrap_m3v2_plastic_nonideal(m, mem_noise=cfg.get("mem_noise", 0.0), mem_bits=cfg.get("mem_bits", 0), seed=950)
@@ -378,7 +379,7 @@ def eval_m3v2_analog(seed, dev):
         out["results"][cname] = row
         print(f"  {cname:28s}: M2={row['M2_pct']:5.1f}%  C1={row['C1_pct']:5.1f}%  new_subj={row['new_subj_pct']:5.1f}%", flush=True)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    (OUT_DIR / f"analog_m3v2_HybridMemoryCMOSLM_s{seed}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (OUT_DIR / f"analog_{tag}_HybridMemoryCMOSLM_s{seed}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     return out
 
 
@@ -386,6 +387,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["m1", "m2", "m3", "m3v2"], required=True)
     ap.add_argument("--arm", default="DeltaCMOS")
+    ap.add_argument("--rev", default="v2a")
     ap.add_argument("--scale", type=int, default=2)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--device", default=None)
@@ -398,7 +400,7 @@ def main():
     elif o.mode == "m3":
         eval_m3_analog(o.seed, dev)
     else:
-        eval_m3v2_analog(o.seed, dev)
+        eval_m3v2_analog(o.seed, dev, rev=o.rev)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,361 @@
+{
+ "arm": "HybridMemoryCMOSLM",
+ "rev": "v2c",
+ "seed": 1,
+ "W": 236,
+ "active_trainable": 1955878,
+ "stages": {
+  "turns": {
+   "updates": 1750,
+   "seconds": 8707.7,
+   "sec_per_update": 4.976,
+   "history": [
+    {
+     "update": 875,
+     "held_out_bits": 1.3749
+    },
+    {
+     "update": 1750,
+     "held_out_bits": 1.2408
+    }
+   ],
+   "eval": {
+    "M1": 99.25,
+    "M2": 72.45,
+    "M2_ctrl": 0.0,
+    "C1": 94.49,
+    "new_subj": 51.32,
+    "T1": 36.75,
+    "T1_ctrl": 0.0,
+    "T1_new_subj": 19.32,
+    "S2_in": 54.86,
+    "S2_fresh": 56.25,
+    "S2_ratio": 97.5,
+    "loops": 14.06,
+    "S1_words": 93.12,
+    "S1_fin": 96.35,
+    "rounds_60turn": [
+     54.86
+    ],
+    "engram_diag": {
+     "mean_occ": 0.928,
+     "active_slots_of_96": 96.0
+    },
+    "session_examples": [
+     {
+      "q": "Hello!",
+      "said": "Hello! How an you need ot a good pet?"
+     },
+     {
+      "q": "What does a cat eat?",
+      "said": "A cat eats are small animals that play good for yound the can see leaten by a plant for plants to help you can strong and use their lives."
+     },
+     {
+      "q": "What color is a parrot?",
+      "said": "A parrot is a color clothes and somethings to live on the watering and other of and it in the color."
+     },
+     {
+      "q": "Where does a tiger live?",
+      "said": "A tiger lives in for a long plants and the ocean."
+     },
+     {
+      "q": "What does a librarian do?",
+      "said": "A libric that lives in a big plant the like a lot of a room the water or like to make size of strong old."
+     },
+     {
+      "q": "Can a duck swim?",
+      "said": "Yes, a duck can swim!"
+     },
+     {
+      "q": "What is a guitar for?",
+      "said": "A guitab is a vegetables like a long to the fun of a big, and they and a lot of the pets to make their and a long and of material and the stard."
+     },
+     {
+      "q": "Tell me about elephants.",
+      "said": "Chants are sweet and piece of plant bets of water and a long of water or and metal and a land and the graints that can sleep to strong and water or the sare of and can the big and the water water and"
+     },
+     {
+      "q": "What sound does a cow make?",
+      "said": "A cow makes a white sound a cows on a cool of down and look atsop or on your feet, and they and it it many to see to make a soft of metal and sometimes of the with a box and the glass, and dor."
+     },
+     {
+      "q": "Is a pineapple a fruit or a vegetable?",
+      "said": "A pinea is a vegetable."
+     },
+     {
+      "q": "Thank you!",
+      "said": "Toank you are a lot of cook food to the with a cook food or you can eaterial or a long on the water."
+     },
+     {
+      "q": "Good night!",
+      "said": "Good night!"
+     }
+    ],
+    "new_subj_examples": [
+     {
+      "q": "What does a bird eat?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird eats fly, pets, and it's a larm birds."
+     },
+     {
+      "q": "Where does a bird live?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird lives in the size of with other or lives, and to but the size of a cook food."
+     },
+     {
+      "q": "What sound does a bird make?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird makes a great people who good pets and soment the start and be the seater or a plant the sound."
+     },
+     {
+      "q": "Can a bird swim?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "Yes, a bimand swim."
+     },
+     {
+      "q": "What color is a bird?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird is red."
+     },
+     {
+      "q": "How big is a bird?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A birds in a big, bird or birds and that is sweet to make a big and sping and the size of pain the size of a land a big and gettimate of plastic called them one and the with or stores."
+     },
+     {
+      "q": "Tell me about birds.",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "Abirds are licks in the grass and dock. They are a big bird that plast and and special called a lot of people who wond door."
+     },
+     {
+      "q": "Is a bird a good pet?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "Yes, a bird is a great pet bird plants with a loud can be fun and to move in pander."
+     },
+     {
+      "q": "How many legs does a bird have?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird has 10 legs."
+     },
+     {
+      "q": "What does a hippo eat?",
+      "words": [
+       "hippo",
+       "hippos"
+      ],
+      "said": "A hipppors eats play and have fish."
+     }
+    ]
+   }
+  },
+  "turns12": {
+   "updates": 350,
+   "seconds": 4384.6,
+   "sec_per_update": 12.527,
+   "history": [
+    {
+     "update": 175,
+     "held_out_bits": 1.2338
+    },
+    {
+     "update": 350,
+     "held_out_bits": 1.2294
+    }
+   ],
+   "eval": {
+    "M1": 99.25,
+    "M2": 74.34,
+    "M2_ctrl": 0.0,
+    "C1": 94.75,
+    "new_subj": 53.51,
+    "T1": 51.28,
+    "T1_ctrl": 0.43,
+    "T1_new_subj": 23.19,
+    "S2_in": 57.64,
+    "S2_fresh": 56.94,
+    "S2_ratio": 101.2,
+    "loops": 4.17,
+    "S1_words": 92.59,
+    "S1_fin": 99.48,
+    "rounds_60turn": [
+     57.64,
+     57.64,
+     57.64,
+     62.5,
+     56.94
+    ],
+    "engram_diag": {
+     "mean_occ": 0.998,
+     "active_slots_of_96": 96.0
+    },
+    "session_examples": [
+     {
+      "q": "Hello!",
+      "said": "Hello! How animal is a ground have?"
+     },
+     {
+      "q": "What does a cat eat?",
+      "said": "A cat eats are big, like a big, furry that it grass and a small or make on the size of a special the small places."
+     },
+     {
+      "q": "What color is a parrot?",
+      "said": "A parrot is a small animal because it the Earthnuther water, and other or drink of dog."
+     },
+     {
+      "q": "Where does a tiger live?",
+      "said": "A tiger lives in the size of a treate and and eat, like a tool of safel."
+     },
+     {
+      "q": "What does a librarian do?",
+      "said": "A libribric sugar, and sometimes and travel on the and wears."
+     },
+     {
+      "q": "Can a duck swim?",
+      "said": "Yes, a duck can swim!"
+     },
+     {
+      "q": "What is a guitar for?",
+      "said": "A guitab is a good pet, but it needs and a great forests for eat and animal."
+     },
+     {
+      "q": "Tell me about elephants.",
+      "said": "Sutants are a big, like that can be a gray that you can see to the drink or a big, like a drink of brown."
+     },
+     {
+      "q": "What sound does a cow make?",
+      "said": "A cow makes a cow of make sound at makes a long in that some."
+     },
+     {
+      "q": "Is a pineapple a fruit or a vegetable?",
+      "said": "A pinea is a great plant for stange."
+     },
+     {
+      "q": "Thank you!",
+      "said": "Toank your animals to made of work that plants and small and small and atterion."
+     },
+     {
+      "q": "Good night!",
+      "said": "Good night! It's a small animals like big strong and cooks."
+     }
+    ],
+    "new_subj_examples": [
+     {
+      "q": "What does a bird eat?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird eats for seeds are big, like a big, but they and pets."
+     },
+     {
+      "q": "Where does a bird live?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird lives in a big sugar and a long or body."
+     },
+     {
+      "q": "What sound does a bird make?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird makes a loud \"bird."
+     },
+     {
+      "q": "Can a bird swim?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A birds many swim, but they can be usually lots or a place where them."
+     },
+     {
+      "q": "What color is a bird?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird is made from that color the clothes to water and wear."
+     },
+     {
+      "q": "How big is a bird?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird is about 1-2 inches long."
+     },
+     {
+      "q": "Tell me about birds.",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "It's a big and someth with make a big, round lives, and wear."
+     },
+     {
+      "q": "Is a bird a good pet?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird is a big, flave a great people who at the with water."
+     },
+     {
+      "q": "How many legs does a bird have?",
+      "words": [
+       "bird",
+       "birds"
+      ],
+      "said": "A bird has 10 legs."
+     },
+     {
+      "q": "What does a hippo eat?",
+      "words": [
+       "hippo",
+       "hippos"
+      ],
+      "said": "A hippport eats sweet and enjoy people and eat things on the with a story, and stay."
+     }
+    ],
+    "pauses": {
+     "0s": 74.34,
+     "1s": 74.34,
+     "5s": 73.96,
+     "20s": 72.83,
+     "60s": 72.83,
+     "1800s": 72.08
+    }
+   }
+  }
+ }
+}

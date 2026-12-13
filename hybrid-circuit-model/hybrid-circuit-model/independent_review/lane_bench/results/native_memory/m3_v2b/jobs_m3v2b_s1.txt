@@ -1,0 +1,2 @@
+m3v2b_HybridMemoryCMOSLM_s1 | native_mem_lm_v2.py all --rev v2b --seed 1 --chunk-t 32 --chunk-t12 8 --gpu-mem-gb 4.5
+END

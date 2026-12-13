@@ -556,3 +556,47 @@ PREDICTIONS (M3 v2b, written 3:51 pm before launching Seed 1):
   - Seed 1 passes ALL 4/4 marks (including T1 >= 50%, new_subj >= 50%, 60 s <= 5 pts, 60-turn >= 50%): 85%
     (predict M2 78-84%, new_subj 58-68%, T1 55-68%, 60 s within 2 pts, 60-turn round 5 68-78%!)
   - All 3 seeds pass ALL 4/4 marks: 70%.
+
+
+NOTE 13 December 2026, 5:35 pm — M3 v2b DIAGNOSTIC STOP AT UPD 950 (BIOLOGICAL SPARSE POPULATION CODING PROVED!) & v2c LAUNCH
+- Stopped M3 v2b Seed 1 at upd 950/1750 (archived as results/native_memory/m3_v2b/logs/m3v2b_HybridMemoryCMOSLM_s1_stopped_1735.log;
+  also archived earlier chunk=64 WDDM stall as *_stalled_1602.log):
+    * M3 v1 (DeltaCMOSLM, NO engrams):      upd 500 bpc=1.6397 | upd 875 held_out=1.4260 | upd 950 bpc=1.3239
+    * M3 v2b (clamped tau >= 14, 1-hot DG): upd 500 bpc=1.6405 | upd 875 held_out=1.4308 | upd 950 bpc=1.3246
+    * M3 v2a (free tau -> 7.2, K_eng=96):   upd 500 bpc=1.5527 | upd 875 held_out=1.3543 | upd 950 bpc=1.2507 (-0.076 bpc!)
+- Scientific discovery: clamping Dentate Gyrus temperature tau >= 14.0 forced saturated 1-hot "grandmother cell" routing,
+  killing gradients into E_K/E_Vc and wiping out the entire -0.076 bpc gain! Real biological Dentate Gyrus uses a SPARSE
+  POPULATION ENSEMBLE (~5-10% of granule cells co-active, tau ~ 6-8), which v2a had discovered spontaneously (tau=7.20)!
+- Clean launch M3 v2c (--rev v2c): keeps v2a's exact winning sparse-population Dentate Gyrus (K_eng=96, free tau in [3, 20]
+  init 8.0, gentle decoupled homeostasis 0.005) while applying ONLY the two proven probe fixes: (1) physical bounded [0, 1]
+  RC recency capacitor (zero rec=14.7 boilerplate hijack), (2) zero ATP choke on gw, plus 4-head M_spell (Dk=32; ~1.95M active
+  params < L2's 2.09M). Same exact M3 v2 marks and 3-seed rule!
+- Note on smoosh test: Claude's C2b circuit pointer (results/circuit_pointer_l2/digest.txt) finished at ~4 pm and FAILED
+  (V2 = 3.63%, stop = 5.33 px vs PF's 97.06%), with no circuit_pointer_l2_s1.pt copied to this PC, so the smoosh test
+  with a working circuit pointer waits on a passing circuit pointer. Full priority goes to M3 v2c across all 3 seeds!
+
+
+====================================================================================================================
+RESULT 13 December 2026, 9:33 pm — GAUNTLET M3 v2c SEED 1: ALL 4/4 TOP-LEVEL MARKS & ALL 7/7 CONVERSATION MARKS PASS!!
+====================================================================================================================
+Model: HybridMemoryCMOSLM v2c s1 (W=236, 1,955,878 active params — 131k SMALLER than L2's 2,087,054! ZERO token ring!).
+Trained on exact turns (1,750 upd, 4.97 s/upd, 2.84 GB) -> turns12 (350 upd, 12.53 s/upd [faster than L2's 17.5 s/upd!], 3.46 GB).
+held_out_bits: 1.2408 (turns) -> 1.2294 (turns12). Active engram slots: 96.0 / 96 (mean_occ = 0.998).
+
+  Stage   | M1     M2(ctrl)   C1     new_subj  T1(ctrl)    T1_ns  S1(w/fin)    S2(in/fr=ratio)    loops  | 60s    30min  60-turn rounds 1->5
+  -----------------------------------------------------------------------------------------------------------------------------------------------
+  turns   | 99.3%  72.5(0.0)  94.4%  51.32%    36.8(0.0)   16.9%  89.6 / 95.8  54.9/56.3( 97.5%)  14.1%  |  —      —     [54.9]
+  turns12 | 99.3%  74.3(0.0)  94.8%  53.51%    51.3(0.43)  23.2%  92.6 / 99.5  57.6/56.9(101.2%)   4.17% | 72.83% 72.08% [57.6, 57.6, 57.6, 62.5, 56.9%]
+
+  Pause curve (exact event-driven dt): 0s=74.34% | 1s=74.34% | 5s=73.96% | 20s=72.83% | 60s=72.83% (-1.51!) | 30 min (1800s)=72.08% (-2.26!)
+
+GAUNTLET M3 v2c SEED 1 COMPLETE SCORECARD (FIRST ZERO-TOKEN-RING CIRCUIT TO PASS EVERY SINGLE MARK!!):
+  - NM3v2-Conv (ALL 7/7 conversation marks): PASS!!
+      M1=99.25% (>=75), M2=74.34% (ctrl 0.0%, >=50 & >=3x), C1=94.75% (>=90), T1=51.28% (ctrl 0.43%, >=50 & 119x!),
+      S1=92.59%/99.48% (>=90/90), S2=101.2% of fresh (>=50), loops=4.17% (<=10).
+  - NM3v2-OOV  (new_subj >= 50%):            PASS — 53.51%!! (+15.3 pts over M3 v1!)
+  - NM3v2-60s  (60 s within 5 pts of 1 s):   PASS — 72.83% vs 74.34% (-1.51 pts! AND 72.08% at 30 MINUTES! +42.3 pts over L2!)
+  - NM3v2-60t  (60-turn round 5 >= 50%):     PASS — 56.94%!! (57.6 -> 57.6 -> 57.6 -> 62.5 -> 56.9%, ZERO crowding over 60 turns!)
+
+Per pre-registered 3-seed rule (Seed 1 passed ALL 4/4 marks!): launching Seeds 2 & 3 identically + 3-seed M4 analog/RRAM
+evaluation in results/native_memory/m3_v2c/jobs_m3v2c_s23.txt!

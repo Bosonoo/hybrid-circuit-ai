@@ -42,7 +42,7 @@ After training, v1 should chat, keep the thread through a day, watch the screen,
 | Finds what was already on screen when it wakes | 28-59% (V9f) | Partly |
 | Works in dark mode | 0-0.4% with the present fovea (V11) | Designed: a new fovea |
 | Traces a shape it is shown | Median coverage 0.78-0.80; lines, arcs, corners, rings traced (V10d) | Partly: squares, zigzags and triangles not yet |
-| Knows how long a silence lasted | Feels it as exact decay (L2-dt); times pauses 100% from scratch (MT) | Tested |
+| Knows how long a silence lasted | Told by an elapsed-time input (L2-dt); the clock circuit times pauses 100% from scratch (MT) | Tested |
 | Starts its own activity when alone, and reports it | Y7 | Designed |
 | Talks and acts in one stream | F1 | Designed |
 | Learns a new skill without losing old ones | Growth kept 99.2% of outputs; rehearsal kept old skills at 96% (V11) | Partly tested |
@@ -68,7 +68,7 @@ flowchart LR
   subgraph LAPTOP["Runs on the laptop (RTX 3070, 8 GB)"]
     direction TB
     CLOCK["<b>Circuit clock</b><br/>Steps every 20 ms tick and times delays<br/>Wakes the language core to act"] --> LANG
-    LANG["<b>Language and memory core</b><br/>Event-driven circuit and copy path (L2-dt)<br/>Steps only when a character arrives<br/>Feels each silence as exact decay<br/>Notebook, crossbars and engram fact slots<br/>Writes replies one character at a time"]
+    LANG["<b>Language and memory core</b><br/>Event-driven circuit and copy path (L2-dt)<br/>Steps only when a character arrives<br/>Told how long each silence lasted<br/>Notebook, crossbars and engram fact slots<br/>Writes replies one character at a time"]
     BUS["Bus: requests go down, reports come up"]
     EYE["<b>Eye and hand core</b><br/>Whole-screen view plus a sharp 32 x 32 patch<br/>Where map, and a slot that holds the target<br/>Sees light and dark themes alike<br/>Controller moves the pointer smoothly<br/>Pen down and up for drawing strokes"]
     CYCLE["<b>Daily cycle, acting on both cores</b><br/>Awake: talks, points, draws. Alone: practises<br/>Asleep: learns the notes of the day<br/>A nightly check keeps or undoes the change"]
@@ -82,24 +82,24 @@ flowchart LR
 
 *One 20 ms tick drives a circuit clock and two cores. Every 20 ms the eye, hand and clock step; the language core steps when a character comes or goes.*
 
-Both cores share one 20 ms tick. The eye, the hand and a small circuit clock step every tick; the language core steps only when a character comes in or goes out, and feels the silence between as exact decay.
+Both cores share one 20 ms tick. The eye, the hand and a small circuit clock step every tick; the language core steps only when a character comes in or goes out, and holds its state through the silence between, then reads how long it lasted from an elapsed-time input.
 
 The bus carries requests such as "go to the target" from the language core to the eye and hand, and reports such as "done" back. Each core is trained on its own first and joined in Stage 4, so a fault in one cannot spoil the other's early training.
 
 ## The language and memory core
 
-v1's language core is the circuit: layers of capacitors joined by non-negative conductances, two gates a node, stepped in physical time. The owner chose it on 14 December, over the rule fixed on 12 December that pointed to the GRU, because it is the owner's own design and has a real sense of time.
+v1's language core is the circuit: layers of capacitors joined by non-negative conductances, two gates a node, stepped once for each character heard or written. The owner chose it on 14 December, over the rule fixed on 12 December that pointed to the GRU, because it is the owner's own design and has a real sense of time.
 
 ### What it is
 
 - **The backbone:** the layered two-gate circuit (L2), four layers. Each node is a capacitor; its two gates set how fast it charges and leaks.
-- **Time as physics:** in a silence the core takes no steps. At the next character its state moves on by the exact decay over the gap (L2-dt). It names the subject as often after a 60 s pause as with none (72.5-74.7%), and 30-minute gaps leave its follow-ups as they are after 1 s.
+- **Silences:** in a silence the core takes no steps and holds its state. At the next character an elapsed-time input tells it how long the gap was (L2-dt: the GRU's H-dt input, on the circuit). It names the subject as often after a 60 s pause as with none (72.5-74.7%), and 30-minute gaps leave its follow-ups as they are after 1 s.
 - **Memory parts:** Gemini's delta-rule crossbars and engram slots, built for this backbone (M3 v2c), become v1's fact slots.
 - **Uneven typing:** practised as in L2-dtU, which copes with 20-200 ms between keys (74-80% naming, from 3-9%) at no measurable cost.
 
 ### A clock that never stops
 
-The core feels the length of every silence, but takes no steps during one, so by itself it cannot decide to act after a delay. v1 adds a small circuit clock that steps every 20 ms tick. MT showed a 1.8M circuit learns to time pauses (100%) and delays (78-100%) where a GRU of the same size cannot (5-10% and 22%).
+The core is told the length of every silence but takes no steps during one, so by itself it cannot decide to act after a delay. Capacitors keep time only while they are stepped, and stepping is the clock's job. v1 adds a small circuit clock that steps every 20 ms tick. MT showed a 1.8M circuit learns to time pauses (100%) and delays (78-100%) where a GRU of the same size cannot (5-10% and 22%).
 
 The clock tells the core how long things have taken, wakes it to act (practising alone, starting an activity), and gives pointing and drawing a rhythm. The pairing is new, so it gets its own marks in Stage 2. MT tested delays up to 2 s only; minutes will need slower nodes.
 
@@ -251,11 +251,11 @@ In V10c the pen also went down when it should not, in 30-41% of stretches with n
 
 ## Time and numbers
 
-v1 feels how long each silence lasted, in its circuit's physics, and an always-on circuit clock lets it act after one. It will not be a calculator.
+v1 is told how long each silence lasted, and an always-on circuit clock, which keeps time in its capacitors, lets it act after one. It will not be a calculator.
 
 ### Time
 
-- **Silences:** when the next character arrives, the core's state moves on by the exact decay over the silence (L2-dt). After a 60 s pause it names the subject 72.5-74.7% of the time, as with no pause, and 30-minute gaps leave its follow-ups as they are after 1 s (12 December).
+- **Silences:** the core holds its state through a silence, and when the next character arrives an elapsed-time input tells it how long the silence was (L2-dt). After a 60 s pause it names the subject 72.5-74.7% of the time, as with no pause, and 30-minute gaps leave its follow-ups as they are after 1 s (12 December).
 - **Acting after a silence:** the core takes no steps while nothing happens, so the circuit clock, which steps every tick, wakes it: for example to start practising after 10 minutes alone.
 - **The clock:** training gives it no sense of the date or the hour. The runtime will tell it, as a line it hears on waking and when asked ("It is 7:15 pm on Sunday"); Stage 2 teaches it to use that line. Designed, not yet tested.
 
@@ -513,7 +513,7 @@ Every decision above traces to a run with marks written before it ran. Folders a
 | --- | --- | --- |
 | Layered L2, three seeds (12 Dec) | The circuit passes every conversation mark, but names the subject 74-85% against the GRU's 86-88%, at 0.3 bits a character more | The v1 gate's item 1 fails; the owner chose the circuit anyway (14 Dec) |
 | Y1, H-dt (12 Dec) | The time-aware GRU passes every mark H passes; 6-8 points behind H late in 60-turn talks | H-dt is the GRU baseline |
-| Y6t, a day of talk (12 Dec) | H-dt follows up after 30-minute gaps 79.5-80.3% of the time; H falls to 0-75%; the circuit (L2-dt) holds 54-59% from 1 s to 30 minutes | v1 feels each silence: exact decay in the circuit (L2-dt) |
+| Y6t, a day of talk (12 Dec) | H-dt follows up after 30-minute gaps 79.5-80.3% of the time; H falls to 0-75%; the circuit (L2-dt) holds 54-59% from 1 s to 30 minutes | v1 is told each silence's length by an elapsed-time input (L2-dt) |
 | Y2, uneven typing (12 Dec) | GRU: practice fixes it (87.5-89.1%) but costs 1-3 points elsewhere. Circuit (L2-dtU): 74-80%, every mark kept | Uneven typing in Stage 2 practice, watched by the gate |
 | Crowding probes (12 Dec) | Naming slides from 75-90% to 40-50% over long talks; old notes in the notebook cause it | v1's notebook lets old notes go |
 | D3, told facts (13 Dec) | GRU: facts named 59-72% just after telling, 25-31% two turns on, "I don't know" 0-0.4%. Circuit: 38-42%, 11-15% and 4-7% | Told facts are v1's weakest skill; D3b and D4 follow |

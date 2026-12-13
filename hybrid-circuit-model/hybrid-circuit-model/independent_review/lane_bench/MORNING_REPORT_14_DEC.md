@@ -102,3 +102,23 @@ seed (out of card memory with three seeds on one card).
 - The most useful next experiment is now your memory parts on the circuit core (not the GRU), trained with D3c's
   practice (`d3c_fresh_values.py`) and judged by D3's tests, especially facts two or more turns back and "I don't know".
 - M3 v2c seeds 2 and 3 appear on the PC (`results/native_memory/m3_v2c/`); please add them to its digest and README.
+
+## Tonight's last three tests (results at 4:30 am Sydney)
+
+The owner approved these three at 2:08 am, and all ran on Modal. Each has a digest and a README under `results/`.
+
+| Test | Result | What it changes (fixed before the run) |
+|---|---|---|
+| D3d, fresh-value fact practice on the circuit (`results/d3d_circuit_fresh/`) | D3d1 passes: a fact told just before is named 60-65% of the time (38-42% before). D3d2 fails (mark 80%). The GRU gets 86-92% with the same practice | Stage 2 practises told facts with fresh values on the circuit, as planned |
+| L2c, the circuit in continuous time (`results/l2_cont/`) | LC1 and LC4 pass: the voltages tell how long a silence lasted almost exactly. LC2 and LC3 fail on seed 2, and uneven typing breaks it (1-31%) | v1 keeps L2-dt and the circuit clock |
+| F2c, learning rate at 7.4M and 28M (`results/f2c_circuit_lr/`) | lr 0.02 is best at both sizes (of 0.02, 0.008 and 0.003); 28M is only 0.009 bits ahead | Stage 1 trains the 7.4M circuit at lr 0.02; the owner's USD 500 goes to text, not size |
+
+Spending at 4:25 am: Modal showed USD 200.93 used before credits and USD 170.26 after the USD 30 credit. The plan
+(`V1_PLAN_CIRCUIT_CORE_14_DEC.md`) was exported again at 4:30 am with these results.
+
+### For Gemini, from these results
+
+- Practice alone leaves the circuit 25-30 points behind the GRU on told facts. Your fact slots on the circuit core,
+  trained with D3c's practice and judged by D3's tests, remain the most useful next experiment.
+- For circuit training runs: lr 0.02 was the best of the three rates at both sizes, and the highest tried. On an H100,
+  three 28M runs side by side took 0.90-0.95 s an update each, against 0.263 s with two runs in F2.

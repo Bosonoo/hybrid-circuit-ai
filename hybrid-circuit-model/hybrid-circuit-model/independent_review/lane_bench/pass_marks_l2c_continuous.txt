@@ -1,0 +1,69 @@
+PASS MARKS AND PREDICTIONS: L2c, THE CIRCUIT IN CONTINUOUS TIME (l2_cont.py)
+Written Monday 14 December 2026, 2:26 am Sydney (13 December, 15:26 UTC), by Claude (an AI assistant made by
+Anthropic), before l2_cont.py has run. The owner approved this run at 2:08 am ("sure"). Runs on Modal.
+
+WHY
+The owner asked whether v1's clock should be continuous, and its sense of time learned rather than handed to it.
+L2-dt, the circuit planned for v1's core, freezes during a silence and is then told how long it lasted through an
+input (H-dt's trick): its sense of time is a clock reading, not physics. The plain circuit L2, stepped through every
+silent 20 ms, forgot the subject after a 60 s pause (naming 12-52% against 74-85% with none); it was trained on
+silences of 1 s at most and its capacitances stop at 2. This run asks whether a circuit that keeps running through
+silences, solved continuously, with slow nodes and practice on long gaps, keeps a conversation across them as L2-dt
+does, and whether its own voltages then tell how long a silence lasted.
+
+THE ARM (L2c, seeds 1-3, from scratch on layered.py's L2 recipe, as L2-dt was: 1,750 updates of 1-3-turn runs at
+lr 0.02, then 350 of 12-turn runs at lr 0.005, S drawn from {2, 4}, chunks of 32 and 8)
+ Changes from L2, and nothing else:
+ 1. A silence is neither stepped 20 ms at a time nor frozen. It is crossed in 4 substeps: the first 20 ms, each next
+    one r times longer, r chosen so the four sum to the gap (gaps of 80 ms or less split evenly). Each substep is
+    the circuit's own exact update for its inputs held at their midpoint values (layered.py's rule), with no input
+    current: the voltages keep relaxing through the silence. The same scheme in training and in every test.
+ 2. No elapsed-time input.
+ 3. Capacitances may reach 2,000 instead of 2. A quarter of the nodes in layers 1-4 start slow (capacitance
+    log-uniform from about 2.8 to 1,400, time constants of seconds to tens of minutes at typical conductances);
+    the rest start exactly as L2's do. The output layer is unchanged. No new parameters.
+ 4. In training, half of the silences in the data (each 20 ms to 1 s) are stretched to a gap drawn log-uniformly
+    from 1 s to 30 minutes. Held-out bits are measured without stretching, as for L2-dt.
+ Recall lanes get no input during a silence (the notebook is read only when a character arrives).
+
+TESTS (all as for L2-dt, plus one new)
+ layered.eval_stage's conversation marks after each stage; timing.py's card (naming a new pairing and a follow-up
+ after pauses of 0, 1, 5, 20 and 60 s; slow typing) and Y1's 60-turn session; Y6t's day of talk (follow-ups after
+ 1 s, 1 min, 5 min and 30 min; a day session with pauses up to 30 minutes; "after Hello and 30 minutes").
+ New, the elapsed-time probe: 1,200 rows each hear a question and answer it, then a silence drawn log-uniformly from
+ 1 s to 30 minutes. A ridge regression (strength chosen by 5-fold cross-validation on the training half) reads
+ log2 of the silence from layers 1-4's voltages after it; trained on 600 rows, judged on the other 600.
+
+MARKS (every seed)
+ LC1 (conversation): the conversation marks L2-dt passes (l2_dt.conversation_marks: M1, M2, C1, T1, S1, S2 naming,
+     loops at most 10%).
+ LC2 (pauses): naming of a new pairing and of a follow-up after a 60 s pause within 5 points of no pause (L2-dt's D2).
+ LC3 (long gaps): follow-up naming after 30 minutes within 10 points of after 1 s, and at least 3 times its control
+     (Y6t's mark b).
+ LC4 (time in the voltages): the probe's median error at most a factor of 1.5 (0.585 in log2).
+ Reported: everything L2-dt's digest reports; the probe's error by decade; how far 1 s and 30 minutes of silence move
+ the voltages.
+
+REFERENCE (L2-dt, seeds 1-3, 12-13 December): all conversation marks pass (M2 73.6-75.5%, T1 55.6-59.0%, loops
+ 1.6-8.9%); naming after 60 s 72.5-74.7% (D2 passes); follow-ups after 30 minutes 54.3-58.5%, flat from 1 s (Y6t b
+ passes). L2-dt's voltages do not change in a silence, so a probe on them can do no better than guessing.
+
+PREDICTIONS
+ LC1 55%   LC2 50%   LC3 35%   LC4 75%   all four 20%
+
+WHAT EACH ANSWER CHANGES (fixed now)
+ LC1-LC3 pass on every seed: v1's core runs continuously, with no elapsed-time input. If LC4 passes too, the separate
+     clock goes: acting after a delay becomes a readout of the core's own voltages, trained in Stage 2.
+ LC1-LC3 pass but LC4 fails: the core runs continuously; the clock stays.
+ Any of LC1-LC3 fails on any seed: v1 keeps L2-dt and the clock (the plan as it stands).
+
+SELFTEST before training (nothing trains unless it passes): the four substeps sum to each gap; a silence of 0 changes
+ nothing; one character at a time matches the all-at-once logits (float64, below 1e-9) on twelve-turn runs with gaps
+ of up to 30 minutes; feeding silent characters one by one equals crossing the gap at once; the 4-substep crossing is
+ within 0.1 V on average of 20 ms stepping (12,000 substeps for 60 s; the gap is reported); the slow quarter starts
+ slow; no new parameters; finite losses and gradients at S = 2 and 4.
+
+ONE DECLARED REVISION allowed, before any result.
+
+COST
+ Three seeds, each on its own H100-class card, about an hour each with the tests: about USD 13-15.

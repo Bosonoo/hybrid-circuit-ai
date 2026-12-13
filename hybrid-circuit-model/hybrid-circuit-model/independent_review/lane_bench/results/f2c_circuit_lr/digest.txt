@@ -1,0 +1,13 @@
+F2c: THE CIRCUIT'S LEARNING RATE BY SIZE (f2c_circuit_lr.py; pass_marks_f2c_circuit_lr.txt). scaling_check.py's L2LM on the first 100 million characters of TinyStories-train.txt through scaling_v1.run (F2's cosine fitted to 6,103 updates); held-out = scaling_check.py's split of TinyStories-valid.txt, bits per character at S = 4.
+arm  width     lr       params  held-out  curve (every 2,000 updates)     train h card
+A1     524  0.020    7,418,002    1.3532  1.4848 1.3840 1.3544 1.3532        1.93 NVIDIA L40S
+A2     524  0.008    7,418,002    1.5345  1.6958 1.5658 1.5348 1.5345        1.93 NVIDIA L40S
+A3     524  0.003    7,418,002    1.8437  2.1322 1.8896 1.8444 1.8437        1.93 NVIDIA L40S
+B1    1048  0.020   28,007,010    1.3442  1.4718 1.3733 1.3451 1.3442        1.60 NVIDIA H100 80GB HBM3
+B2    1048  0.008   28,007,010    1.5249  1.6819 1.5558 1.5254 1.5249        1.52 NVIDIA H100 80GB HBM3
+B3    1048  0.003   28,007,010    1.8291  2.1173 1.8739 1.8298 1.8291        1.52 NVIDIA H100 80GB HBM3
+Reference, F2 at lr 0.02 on 400 million characters: 7.4M 1.1641 (1.3146 at 100M), 28.0M 1.1523 (1.3031 at 100M).
+Best 7.4M arm: A1 (lr 0.02, 1.3532); best 28M arm: B1 (lr 0.02, 1.3442)
+LR1 (the best 28M arm >= 0.02 below B1): FAIL (+0.0000; prediction 60%)
+LR2 (the best 28M arm >= 0.02 below the best 7.4M arm): FAIL (+0.0090; prediction 45%)
+What it changes (fixed before the run): Stage 1 trains the 7.4M circuit at lr 0.02; the USD 500 after v1 goes to text, not size.

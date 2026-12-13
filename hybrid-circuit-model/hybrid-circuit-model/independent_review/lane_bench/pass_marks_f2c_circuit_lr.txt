@@ -1,0 +1,38 @@
+PASS MARKS AND PREDICTIONS: F2c, THE CIRCUIT'S LEARNING RATE BY SIZE (f2c_circuit_lr.py)
+Written Monday 14 December 2026, 2:16 am Sydney (13 December, 15:16 UTC), by Claude (an AI assistant made by
+Anthropic), before f2c_circuit_lr.py has run. The owner approved this run at 2:08 am ("sure"). Runs on Modal.
+
+WHY
+The owner chose the circuit as v1's language core (1:15 am). F2 (13 December) trained the circuit at one learning
+rate, 0.02, the rate tuned at toy size, and found it gained only 0.0118 bits a character from 7.4M to 28.0M numbers.
+F2b then showed a lower rate turning the GRU's equally flat curve into a 0.17-bit gain at 28M. The circuit's rate was
+never tuned by size, so its size for v1 cannot be chosen yet. This is Stage 0's first item in the v1 plan.
+
+THE ARMS (seed 1; scaling_check.py's L2LM: four two-gate conductance layers, no notebook, as in F2)
+ A1  width 524 (7.4M numbers), lr 0.02 (F2's)      B1  width 1048 (28.0M numbers), lr 0.02 (F2's)
+ A2  width 524, lr 0.008                           B2  width 1048, lr 0.008
+ A3  width 524, lr 0.003                           B3  width 1048, lr 0.003
+ Everything else is F2's, through scaling_v1.run unchanged, except the length: 6,103 updates of 128 x 128 characters
+ (100 million characters, the start of TinyStories-train.txt), with F2's cosine schedule fitted to that length.
+ Streams carried and reset every 16 updates, S drawn from {2, 4}, bf16 matrix products, gradients clipped at 1,
+ held-out bits on scaling_check.py's split of TinyStories-valid.txt. Results go to results/f2c_circuit_lr/.
+
+MARKS
+ LR1 (a lower rate helps the larger circuit): the best 28M arm's held-out bits at least 0.02 below B1's.
+ LR2 (size pays at each size's best rate): the best 28M arm's held-out bits at least 0.02 below the best 7.4M arm's.
+ Reported: every arm's held-out bits at the end and at each 2,000 updates; training hours.
+
+PREDICTIONS
+ LR1 60%   LR2 45%   Best rate: 0.008 at 28M 50%, 0.003 at 28M 30%, 0.02 at 28M 20%
+
+WHAT EACH ANSWER CHANGES (fixed now)
+ LR2 passes: Stage 1 trains the 28M circuit at its best rate, after a three-seed confirmation at full length in Stage 0.
+ LR2 fails:  Stage 1 trains the 7.4M circuit at its best rate (about a quarter of the cost), and the owner's USD 500
+             after v1 goes to more and better text rather than size.
+ Either way each size uses its best rate from here on. A single seed is used because this picks a rate; the size is
+ confirmed with three seeds before Stage 1 is paid for.
+
+ONE DECLARED REVISION allowed, before any result.
+
+COST
+ Six runs. At F2's speeds about 0.26 H100-hours each at 7.4M and 0.45 at 28M: about 2.1 H100-hours, USD 8-9.

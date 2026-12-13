@@ -1,0 +1,33 @@
+PASS MARKS AND PREDICTIONS: D3d, FRESH-VALUE FACT PRACTICE ON THE CIRCUIT (d3d_circuit_fresh.py)
+Written Monday 14 December 2026, 2:16 am Sydney (13 December, 15:16 UTC), by Claude (an AI assistant made by
+Anthropic), before d3d_circuit_fresh.py has run. The owner approved this run at 2:08 am ("sure"). Runs on Modal.
+
+WHY
+v1's core is now the circuit (the owner's decision, 1:15 am). In D3 the circuit (L2-dt) used told facts worse than the
+GRU: 38-42% just after telling against 59-72%. D3c lifted the GRU to 86-92% by practising with values that never
+repeat, so they must be copied, not recalled. It was never tried on the circuit, and v1's plan practises this way.
+
+THE CHANGE
+ D3c's recipe exactly (d3c_fresh_values.py's FreshFacts: 70% of practice values are fresh made-up words; d3_facts.py
+ unchanged: 1,000 updates, half fact runs, D3's tests on 512 cases each), on the circuit L2-dt instead of the GRU:
+ seeds 1-3 from layered_turns12_dt_L2_s<seed>.pt, as in D3. Results go to results/d3d_circuit_fresh/.
+
+MARKS (every seed)
+ D3's: FT1 (held-out >= 85% and made-up >= 60% at d = 0-2), FT2 (newest >= 90%, old <= 5%), FT3 (>= 90%),
+       FT4 ("I don't know" >= 80%, invented <= 10%), FT5 (old skills kept), FT6 (restart within 5 points of FT1)
+ D3d1: FT1's mean over d = 0, 1, 2 at least 10 points above D3's L2-dt for the same seed (as D3c1 for the GRU)
+ D3d2: a fact told just before (FT1 held-out, d = 0) named at least 80% of the time (the GRU reached 86-92% in D3c)
+
+PREDICTIONS
+ D3d1 60%   D3d2 30%   FT1 10%   FT2 15%   FT3 10%   FT4 5%   FT5 50%   FT6 60%
+
+WHAT EACH ANSWER CHANGES (fixed now)
+ D3d1 passes: Stage 2 practises told facts with fresh values on the circuit, as planned; D3d2 says how close to the
+              GRU that brings it.
+ D3d1 fails:  practice alone does not fix the circuit's copying; Gemini's fact slots carry told facts, and the first
+              Stage 2 test is the slots on the circuit with this practice.
+
+ONE DECLARED REVISION allowed, before any result.
+
+COST
+ One H100-class card, three seeds side by side, about 45-70 minutes: USD 3-5.

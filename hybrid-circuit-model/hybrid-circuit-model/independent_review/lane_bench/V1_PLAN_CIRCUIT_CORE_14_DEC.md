@@ -1,4 +1,4 @@
-> **The path the owner chose, 14 December 2026.** v1's language core is the circuit. This file is an export of the live plan doc early on 14 December; the doc may change after it. The other path, with a GRU core, is in `V1_PLAN_GRU_CORE_13_DEC.md`.
+> **The path the owner chose, 14 December 2026.** v1's language core is the circuit. This file is an export of the live plan doc at 4:30 am Sydney on 14 December (revision 221), after the night's three tests (D3d, L2c, F2c); the doc may change after it. The other path, with a GRU core, is in `V1_PLAN_GRU_CORE_13_DEC.md`.
 
 # v1 architecture and engineering plan
 
@@ -6,19 +6,19 @@ Dec 14, 2026 · @Kayne
 
 ## Summary
 
-v1 is a desktop companion that chats, watches the screen, points, traces simple strokes, and learns from each day in a nightly sleep. It is two networks on one 20 ms clock, joined by a bus: a circuit language core (7.4M or 28M numbers, settled in Stage 0) with a small circuit clock that never stops, and an eye and hand of about 4M.
+v1 is a desktop companion that chats, watches the screen, points, traces simple strokes, and learns from each day in a nightly sleep. It is two networks on one 20 ms clock, joined by a bus: a circuit language core (7.4M numbers, chosen by the learning-rate sweep on 14 December) with a small circuit clock that never stops, and an eye and hand of about 4M.
 
 **Decided tonight**
 
 - **The language core is the circuit: the owner's choice (14 December).** The rule fixed on 12 December pointed to the GRU, which still converses better (it names the subject 86-88% of the time, the circuit 74-85%) and costs about a fifth as much to train. The GRU stays as the bar each stage is measured against.
-- **The core's size waits for a learning-rate sweep.** At the rate it was given, the circuit gained only 0.012 bits from 7.4M to 28M numbers (F2); a lower rate turned the GRU's equally flat curve into a 0.08-bit gain (F2b).
+- **The core is the 7.4M circuit, at learning rate 0.02.** A sweep of three rates at 7.4M and 28M numbers (F2c, 14 December) found 0.02 best at both sizes, and the 28M circuit only 0.009 bits ahead, short of the 0.02 bits that would justify four times the training cost. Stage 0 confirms this with three seeds.
 - **Time is the circuit's strength, and v1 is built on it.** From scratch, it timed pauses 100% of the time and delays 78-100%, where a GRU got 5-10% and 22% (MT).
 
-**Cost and time:** USD 120-200 of the USD 200, in six stages, each with a gate. The top of the range uses the whole budget, so Stage 0 settles the core's size and speed before Stage 1 is paid for. About a week of training, then a week's trial on the laptop. Once v1 works, the owner is happy to fund about USD 500 more training to narrow the gap to the GRU.
+**Cost and time:** USD 134-197, in six stages and a dry run, each with a gate. With the 7.4M core, the top of the range is just under the USD 200. Stage 0 settles the core's speed, and the cheapest card that trains it well, before Stage 1 is paid for. About a week of training, then a week's trial on the laptop. Once v1 works, the owner is happy to fund about USD 500 more training to narrow the gap to the GRU.
 
-**Memory, tested tonight on the GRU:** practising with names that never repeat let it repeat a fact told just before 86-92% of the time (D3c). One night's sleep then kept every fact for the next morning, corrections included (D4). Both are repeated on the circuit core in Stage 2. Facts fade unless sleep replays them, so v1 saves every fact it is told in fact slots and replays them all each night.
+**Memory, tested tonight on the GRU:** practising with names that never repeat let it repeat a fact told just before 86-92% of the time (D3c). One night's sleep then kept every fact for the next morning, corrections included (D4). On the circuit core the same practice reached 60-65% (D3d, 14 December), and sleep is repeated on it in Stage 2. Facts fade unless sleep replays them, so v1 saves every fact it is told in fact slots and replays them all each night.
 
-**Weak spots:** conversation (the circuit is behind the GRU by 3-13 points on naming and 13-23 on follow-ups); told facts (the circuit got 38-42% in D3, and fresh-value practice is untried on it); facts from more than a turn or two back, and saying "I don't know" (near 0%); things already on screen when it wakes (28-59% found); dark mode (needs a new fovea); and shapes with several sharp turns. Talking and acting in one stream has never been run.
+**Weak spots:** conversation (the circuit is behind the GRU by 3-13 points on naming and 13-23 on follow-ups); told facts (fresh-value practice lifted the circuit from 38-42% to 60-65% in D3d, against the GRU's 86-92% with the same practice); facts from more than a turn or two back, and saying "I don't know" (near 0%); things already on screen when it wakes (28-59% found); dark mode (needs a new fovea); and shapes with several sharp turns. Talking and acting in one stream has never been run.
 
 **Spent tonight:** about USD 62 on Modal. The month's bill stands at USD 144.62 after the credit, under the USD 200 limit, and every run has finished.
 
@@ -33,7 +33,7 @@ After training, v1 should chat, keep the thread through a day, watch the screen,
 | Chats in simple English, naming the subject of a question | 74-85% at toy size (L2, three seeds; the GRU 86-88%) | Tested |
 | Picks up a conversation after a long silence | Follow-ups after 30-minute gaps as good as after 1 s (L2-dt); loops in some 12-turn sessions | Tested |
 | Copes with uneven typing | 74-80% naming with 20-200 ms between keys, at no cost elsewhere (L2-dtU) | Tested |
-| Repeats a name it was just told | 38-42% just after (D3, the circuit); the GRU reached 86-92% with fresh-value practice (D3c), not yet tried on the circuit | Partly: its reach is short, so fact slots come in |
+| Repeats a name it was just told | 60-65% just after, with fresh-value practice (D3d, the circuit; 38-42% without it in D3); the GRU reached 86-92% with the same practice (D3c) | Partly: its reach is short, so fact slots come in |
 | Says "I don't know" instead of inventing | 0-0.4% (D3) | Not yet |
 | Remembers a told fact the next day, through sleep | 100% next morning, corrections too; unreplayed facts fell to 12.5-31% (D4) | Tested on the GRU at toy size; must replay every fact nightly; not yet on the circuit |
 | Notices new things on screen and points at them | 93-98%, stopping within 0.7 px (Y8, V9r) | Tested on generated screens |
@@ -112,7 +112,7 @@ The GRU core stays as the bar: each stage gate reports the circuit's numbers bes
 | Names the subject (M2), toy size, three seeds | 74-85% | 86-88% |
 | Follow-up mark T1 | 56-65% (Gemini's memory version: 49-51%, two seeds) | 78.6% (three-seed mean) |
 | Held-out bits a character, toy size | 1.18-1.21 | 0.86-0.92 |
-| A fact told just before (D3) | 38-42% | 59-72%; 86-92% with fresh-value practice (D3c) |
+| A fact told just before (D3, D3c, D3d) | 38-42%; 60-65% with fresh-value practice (D3d) | 59-72%; 86-92% with fresh-value practice (D3c) |
 | Training cost at about 27M numbers | About USD 12-18 a billion characters | About a fifth of that |
 | One step at home, with CUDA graphs (L4) | 1.3-3.1 ms | Under 2 ms |
 | Times a pause, from scratch (MT) | 100% | 5-10% |
@@ -135,21 +135,21 @@ These are my estimates, not measurements: each extends a toy or F2 result above,
 | Sums | Weak: 15-17% at toy size | Weak: 19-69% | MT |
 | Training cost a character | About 5 times the GRU's | 1 | Cost bench |
 
-In plain terms, v1 will talk like a smaller model than its size suggests. At F2's settings the 28M circuit predicted text slightly worse than a 2.1M GRU (1.152 against 1.106 bits). It will keep time better than any GRU, and needs Gemini's memory parts to hold facts and long talks.
+In plain terms, v1 will talk like a smaller model than its size suggests. At F2's settings v1's 7.4M circuit predicted text worse than a 2.1M GRU (1.164 against 1.106 bits). It will keep time better than any GRU, and needs Gemini's memory parts to hold facts and long talks.
 
 ### Gaps it will face, and what closes them
 
 1. **Word prediction, 0.1-0.25 bits a character behind.** This gap feeds most of the others: more odd words and weaker answers. Closers: Stage 0's learning-rate sweep, learning from a GRU teacher (below), the owner's USD 500, and the fused kernel, which makes each of those two to three times cheaper.
 2. **Follow-ups and long talks, 20-25 points behind on T1.** Closers: Gemini's crossbars and engram slots, which held naming at 57-75% through 60-turn talks without sliding (two seeds), though their follow-ups were lower (T1 49-51%).
-3. **Told facts, 38-42% just after telling against the GRU's 59-72%.** Closers: fresh-value practice (D3c), not yet tried on the circuit; the fact slots; nightly sleep. A cheap test belongs before Stage 2.
+3. **Told facts, 60-65% just after telling with fresh-value practice, against the GRU's 86-92%.** Closers: fresh-value practice, which lifted the circuit from 38-42% (D3d, 14 December); the fact slots, not yet tested on told facts; nightly sleep.
 4. **Loops.** Closers: teacher text filtered for loops, a run-time check that stops a reply repeating itself, and a loop mark in Stage 2's gate.
 5. **Sums.** Closer: a small maths share in the training mix (Data and sources).
 
 **Learning from a GRU teacher.** The GRU reads and writes the same 73 characters, so the circuit can learn to match the GRU's probabilities for every next character, not only the one that came. Those soft targets carry more per character, so a student often learns more from the same text; they cannot add capacity the circuit lacks. A 28M GRU costs about USD 4 a billion characters to train (F2b: 0.37 H100-hours for 400M), so a test on the 7.4M circuit costs about USD 10.
 
-### Size: settled in Stage 0
+### Size: the 7.4M circuit
 
-At F2's fixed learning rate (0.02), the circuit gained 0.045 bits from 2.1M to 7.4M numbers, but only 0.012 from 7.4M to 28M. A lower rate turned the GRU's equally flat curve into a 0.08-bit gain (F2b), and the circuit's rate was never tuned by size. So Stage 0 opens with a learning-rate sweep for the 7.4M and 28M circuits. v1 takes the 28M core only if it beats the 7.4M one by at least 0.02 bits; the 7.4M core costs about a quarter as much to train.
+At F2's learning rate (0.02), the circuit gained 0.045 bits from 2.1M to 7.4M numbers, but only 0.012 from 7.4M to 28M. On 14 December a sweep tried rates of 0.02, 0.008 and 0.003 at both sizes on 100M characters (F2c). 0.02 was best at both, and the 28M circuit beat the 7.4M one by only 0.009 bits, short of the 0.02 bits the plan required. So v1's core is the 7.4M circuit at learning rate 0.02, which costs about a quarter as much to train. Two things stay open: 0.02 was the highest rate tried, so a higher one may do better, and Stage 0 confirms the sizes with three seeds.
 
 ### The GRU's place
 
@@ -182,7 +182,7 @@ The circuit did worse on every fact mark (38-42% just after telling). Three faul
 
 ### What v1 does about it
 
-- **More practice:** made it worse. D3b gave the same networks four times the practice, and facts told just before fell to 36-48%: the networks learned to answer from memory instead of copying. The fix was in the practice data (D3c): with values that never repeat, recall cannot work, and facts told just before rose to 86-92%, corrections to 79-89%, with old skills kept. Stage 2 practises this way, and checks it first on the circuit, which did worse than the GRU on every fact mark in D3.
+- **More practice:** made it worse. D3b gave the same networks four times the practice, and facts told just before fell to 36-48%: the networks learned to answer from memory instead of copying. The fix was in the practice data (D3c): with values that never repeat, recall cannot work, and facts told just before rose to 86-92%, corrections to 79-89%, with old skills kept. Stage 2 practises this way. On the circuit, which did worse than the GRU on every fact mark in D3, the same practice lifted facts told just before from 38-42% to 60-65% (D3d, 14 December), still well short of the GRU.
 - **Fact slots:** so v1's core gets Gemini's slots, as the rule fixed before D3b requires: a told fact is written as a key ("my dog's name") and a value ("Rex"). A question reads the slot by its key, and a key with no slot is the signal to say "I don't know".
 - **Honesty first:** a companion that invents facts about its owner is worse than one that forgets. The Stage 2 gate includes "I don't know" at 80% or more when a fact was never told.
 - **Sleep:** each night every known fact, newest value winning, becomes practice. In D4 every fact was named the next morning with an empty notebook; facts left out of the next night's practice fell to 12.5-31% (The daily cycle).
@@ -272,6 +272,8 @@ The owner asked whether teaching maths and time shows an advantage. Tonight's te
 
 The circuit times pauses and delays from its own physics; the GRU never learned to count silent ticks. This is the first timing result the GRU cannot match, and at the heart of why v1's core is the circuit. The same kind of small circuit, stepped every tick, becomes v1's clock.
 
+**A core that runs continuously (L2c, 14 December).** The owner asked whether the core should run continuously instead of waking only for characters. L2c crossed every silence in four growing steps, with slow capacitors and no elapsed-time input. Its voltages kept time: a linear probe read the length of a silence from 1 s to 30 minutes with a median error under 1%. But one seed of three lost 13 points of follow-ups over 30 minutes, where L2-dt's stay flat, and uneven typing fell to 1-31%. By the rule fixed before the run, v1 keeps L2-dt and the circuit clock. A later test could add a bank of slow, time-keeping nodes to L2-dt.
+
 ### Numbers
 
 Neither network is reliable at sums at this size: the circuit got 15-17%, one GRU seed 69% and the other 19%. v1 gets templated sums in Stage 2, but answers to sums of more than two digits should not be trusted.
@@ -332,35 +334,40 @@ Sleep was tested tonight (D4, toy size, 12 owners). After one night, every told 
 
 ## Training plan and budget
 
-With the circuit core, v1 trains in six stages on Modal for about USD 120-200. The top of the range uses the whole budget, so Stage 0 settles the core's size and speed before Stage 1 is paid for. Each stage must pass its gate before the next is paid for.
+With the circuit core, v1 trains in six stages and a dry run on Modal for about USD 134-197, at its USD 4.29 an hour. With the 7.4M core, the top of the range is just under the USD 200. Stage 0 settles the core's speed, and the cheapest card that trains it well, before Stage 1 is paid for. Each stage must pass its gate before the next is paid for.
 
 | Stage | What it trains | Data | Cards and time | Cost (USD) |
 | --- | --- | --- | --- | --- |
-| 0 Data | Nothing kept yet: downloads, licence checks, teacher conversations, a learning-rate sweep for the 7.4M and 28M circuits, a speed test of the full core with its memory parts | About 300M characters written by the teacher | 5-6 H100-hours | 20-25 |
-| 1 Language | The circuit backbone alone (L2), 7.4M or 28M numbers, learning rate from the sweep | About 2B characters: TinyStories V1 and V2, teacher text | One seed: 5-9 H100-hours | 20-35 |
+| 0 Data | Nothing kept yet: downloads, licence checks, teacher conversations, a three-seed check of the 7.4M and 28M sizes at lr 0.02 (the learning-rate sweep, F2c, ran on 14 December), a speed test of the full core with its memory parts | About 300M characters written by the teacher | 5-6 H100-hours | 20-25 |
+| 0b Dry run | Every part of v1 wired together at toy size (circuit core, memory parts, clock, eye and hand, bus, daily cycle): a few hundred updates per stage, then an hour on the laptop with one sleep | Small slices of each stage's data | 2-3 H100-hours, then the laptop | 10 |
+| 1 Language | The circuit backbone alone (L2), 7.4M numbers at learning rate 0.02 (F2c) | About 2B characters: TinyStories V1 and V2, teacher text | One seed: about 5 H100-hours | 22 |
 | 2 Talk, memory, time | Event-driven time (L2-dt), the notebook, Gemini's crossbars and engram slots, and the clock, with conversation, told facts, corrections, clock lines and uneven typing | Templates and teacher conversations | 8-15 H100-hours, one seed | 30-60 |
 | 3 Eye and hand | Fovea for light and dark themes, where map and slot, controller, pen | Generated screens and strokes; a little recorded real screen | 15-30 L4-hours | 12-25 |
 | 4 One stream | Both cores joined by the bus, in one endless stream of talk, screen activity and commands (F1) | Mixed streams | 6-10 H100-hours | 30-45 |
 | 5 Daily cycle | Sleep, growth and time alone over simulated days (D4, E1, Y7) | Simulated days | 2-3 H100-hours | 10 |
-| Reserve | Reruns, each stage's one declared fix, the circuit line |  |  | The rest: 0-75 |
+| Reserve | Reruns, each stage's one declared fix, the circuit line |  |  | The rest: 0-65 |
 
 ### Where the numbers come from
 
-- **Language:** F2's 28M circuit trained on 400M characters in 1.79 H100-hours, about USD 18 a billion characters; the 7.4M one in 1.04 hours, about USD 10. 2B characters cost about USD 20 at 7.4M and USD 35 at 28M.
+- **Language:** F2's 28M circuit trained on 400M characters in 1.79 H100-hours, about USD 19 a billion characters at Modal's USD 4.29 an hour; the 7.4M one in 1.04 hours, about USD 11. 2B characters cost about USD 22 at 7.4M and USD 38 at 28M.
 - **Talk and memory:** Gemini's memory parts cost 2.8 times the bare circuit at 27M (cost bench), and the toy conversation recipe took 5-21 s an update on the PC. Their cost at v1's size is not measured yet, hence the wide range and Stage 0's speed test.
 - **Eye and hand:** tonight's eye and drawing runs took 1-2 L4-hours a seed a step, at USD 0.80 an hour.
 - **Prices:** Modal's H100-class card at about USD 3.95 an hour, as in the cost bench.
 
+**Speed (F2c, 14 December).** Three runs side by side on one card were slow: 1.14 s an update for the 7.4M circuit on an L40S and 0.90-0.95 s for the 28M one on an H100, against 0.153 and 0.263 s with two runs per H100 in F2. The cause was not measured; the three runs shared 4 CPU cores. The costs above keep F2's figures, so Stage 1 runs at most two jobs per card.
+
+**Where it trains: Modal.** Its H100 costs USD 4.29 an hour (Modal's rate card, 14 December); [Lambda's price list](https://lambda.com/pricing) shows USD 4.59, and an instance there bills while it is up, busy or idle. The data, checkpoints and launchers already run on Modal. Smaller cards may train these networks nearly as fast for half the price: tonight's 7.4M sweep runs on an L40S (USD 1.99 an hour) to measure it.
+
 ### Order
 
-Stages 1 and 3 do not depend on each other, so they run at the same time on different cards. Stage 2 needs Stage 1's core, Stage 4 needs both cores, and Stage 5 needs everything. With no failed gates, training takes about a week of evenings, then a week's trial on the laptop.
+Stages 1 and 3 do not depend on each other, so they run at the same time on different cards. Stage 2 needs Stage 1's core, Stage 4 needs both cores, and Stage 5 needs everything. The dry run follows Stage 0 and comes before any full-size stage. With no failed gates, training takes about a week of evenings, then a week's trial on the laptop.
 
 ### After v1: the owner's USD 500
 
 Once v1 works, the owner is happy to fund about USD 500 more training to narrow the gap to the GRU. How far money closes it depends on how the circuit learns with size and text, which Stage 0's sweep measures first.
 
-- **If 28M beats 7.4M by 0.02 bits or more:** a larger circuit core, put through the same stages. USD 500 buys about 25B characters of plain training at 28M, or about 10B with the memory parts on.
-- **If it does not:** more and better text for v1's core, such as teacher conversations, fact practice and the owner's own talks. Repeating the same 2B characters gives less with each pass.
+- **If 28M had beaten 7.4M by 0.02 bits or more:** a larger circuit core, put through the same stages. USD 500 buys about 25B characters of plain training at 28M, or about 10B with the memory parts on.
+- **It did not (F2c, 14 December), so:** more and better text for v1's core, such as teacher conversations, fact practice and the owner's own talks. Repeating the same 2B characters gives less with each pass.
 - **Either way, first:** the fused kernel (Engineering). Cutting the circuit's cost two to three times would make the USD 500 go two to three times as far.
 
 Each round keeps the stage gates, with the GRU's numbers beside the circuit's, to show how much of the gap it closed.
@@ -424,8 +431,8 @@ Every choice in this plan follows marks written before the evidence came in. The
 | 1 | The circuit converses as well as the GRU (B1, G2) | Within 3 points of H's three-seed means: naming 87.0%, T1 78.6%, follow-ups 87% of fresh | L2, three seeds: naming 74-85%, T1 56-65% | **Fails** |
 | 2 | A timing result the GRU cannot match (C1 R3 or R4, C3 TR2) | Any one passes, and the time-aware GRU does not match it | R3 passed, but H-dt matches it; R4 failed | Not met by the named tests. MT, a new test, found one: pauses timed 100% against 5-10% |
 | 3 | The circuit points (C2 CP1) | 90% of targets reached within 2 s | C2: 39%. C2c, the circuit with an explicit target slot: 55%, stopping within 1.44 px | Fails (C2c's mark: 80%) |
-| 4 | It scales no worse than the GRU (F2 SC2) | L2's gain from 2M to 28M numbers at least 80% of the GRU's | Circuit 1.209, 1.164, 1.152 bits at 2M, 7.4M, 28M; GRU 1.106, 1.001, 1.085. The 28M GRU under-trained at the shared learning rate, so the validity mark (SC0) failed; F2b then reached 0.918 | No verdict, by the run's own rule; the circuit's own gains flattened (0.012 bits from 7.4M to 28M) |
-| 5 | The daily cycle works (D3, D4, E1) | FT1, FT2, FT4; SL1, SL2; W1 | D3: FT1, FT2, FT4 fail (D3c's practice fixes most of it). D4: SL1 and SL3 pass at 100%, SL2 fails on one seed, SL4' fails. E1 not run | Partly met: sleep works if every fact is replayed nightly. E1 becomes Stage 5 |
+| 4 | It scales no worse than the GRU (F2 SC2) | L2's gain from 2M to 28M numbers at least 80% of the GRU's | Circuit 1.209, 1.164, 1.152 bits at 2M, 7.4M, 28M; GRU 1.106, 1.001, 1.085. The 28M GRU under-trained at the shared learning rate, so the validity mark (SC0) failed; F2b then reached 0.918 | No verdict, by the run's own rule; the circuit's own gains flattened (0.012 bits from 7.4M to 28M; 0.009 at each size's best rate in F2c) |
+| 5 | The daily cycle works (D3, D4, E1) | FT1, FT2, FT4; SL1, SL2; W1 | D3: FT1, FT2, FT4 fail (D3c's practice fixes most of it on the GRU; on the circuit D3d lifts FT1 to 60-65%, still short of the mark). D4: SL1 and SL3 pass at 100%, SL2 fails on one seed, SL4' fails. E1 not run | Partly met: sleep works if every fact is replayed nightly. E1 becomes Stage 5 |
 | 6 | One network, one stream, many skills (F1) | MS1-MS3 | Not run | Becomes Stage 4 |
 
 **What the gate decides.** Items 1 and 3 failed (C2c for item 3), which by the rule meant a GRU core. On 14 December the owner chose the circuit core anyway, for its own design and its sense of time. The gate's results stay as the record of where the circuit is behind.
@@ -439,6 +446,7 @@ Each training stage ends with a check. A failed check stops spending until the c
 | After stage | Must pass before the next starts |
 | --- | --- |
 | 0 Data | Every source's licence recorded; teacher text filtered (no code, no loops); 1,000 random lines read and approved |
+| 0b Dry run | Everything runs together on the laptop for an hour at 50 ticks a second within 8 GB; one sleep and its nightly check complete; no stage's code needs changing to train at full size |
 | 1 Language | Held-out bits per character on TinyStories-valid no worse than F2's curve predicts for the same size and text; no unrecovered loss spikes |
 | 2 Conversation, memory, time | Every conversation mark the toy L2-dt passes (M1, M2, C1, T1, S1, S2), within 3 points of it, with the GRU's numbers reported beside; the clock times pauses and delays to the tick up to 2 s and within 10% up to 10 minutes; D3's FT1, FT2 and FT4; naming after a 60 s pause within 3 points of no pause; uneven typing within 3 points of L2-dtU's 74-80% |
 | 3 Eye and hand | The toy eye's marks: Y8a, Y8b, Y8d and V9's V2 and V3 on fresh streams; dark-mode marks (V11's D1 and D3) with the polarity-free fovea; the drawing marks of V10 |
@@ -520,16 +528,19 @@ Every decision above traces to a run with marks written before it ran. Folders a
 | D3b, more practice | Four times the practice made facts worse (36-48%): the networks answered from memory. Practice with values that never repeat (D3c) lifted them to 86-92%, corrections to 79-89% | Fact slots are required; Stage 2 practises with fresh values |
 | D4, sleep | Every told fact named next morning with an empty notebook (100%, 12 owners), corrections too, after as few as 100 updates; facts left out of the next night fell to 12.5-31% | Sleep goes into v1, replaying every known fact each night |
 | M3 v2a, Gemini's native memory (13 Dec) | Naming 73.6%, unchanged after 30-minute silences; T1 44.9% (mark 50%) | Its fact slots are the candidate fix for told facts |
+| D3d, fresh values on the circuit (14 Dec) | Facts named 60-65% just after telling (38-42% before), 21-28% two turns on; old skills kept; still 25-30 points behind the GRU | Stage 2 practises told facts with fresh values on the circuit, as planned |
+| L2c, the circuit in continuous time (14 Dec) | Its voltages told how long a silence lasted, from 1 s to 30 minutes (probe error under 1%); but one seed lost 13 points of follow-ups over 30 minutes, and uneven typing fell to 1-31% | v1 keeps L2-dt, told each silence's length, and the circuit clock |
 
 ### Size, cost and time
 
 | Run | What it found | What it decided |
 | --- | --- | --- |
-| Cost bench (13 Dec) | The circuit costs about USD 12 a billion characters at 27M, about 5 times a GRU | Budget: the circuit core needs USD 120-200; Stage 0 settles its size |
+| Cost bench (13 Dec) | The circuit costs about USD 12 a billion characters at 27M, about 5 times a GRU | Budget: the circuit core needs USD 120-200; F2c chose the 7.4M size |
 | Step bench (13 Dec) | With CUDA graphs every candidate core steps in under 8 ms on an L4 | The laptop can run v1 at 50 ticks a second |
-| F2, scaling (13 Dec) | Circuit 1.209, 1.164, 1.152 bits at 2M, 7.4M, 28M; GRU 1.106, 1.001, 1.085, the largest under-trained. No verdict on scaling; the circuit is behind at every size | The circuit core first needs a learning-rate sweep at size (Stage 0) |
+| F2, scaling (13 Dec) | Circuit 1.209, 1.164, 1.152 bits at 2M, 7.4M, 28M; GRU 1.106, 1.001, 1.085, the largest under-trained. No verdict on scaling; the circuit is behind at every size | The circuit core first needed a learning-rate sweep at size (F2c, 14 Dec) |
 | F2b, the GRU's shape (13 Dec) | 28M, one layer: 0.918 at learning rate 0.0005, 0.929 at 0.001; deeper GRUs trained badly at 0.002 | The GRU baseline: one layer, 28M, rate 0.0005; a tuned rate may lift the circuit too |
 | MT, maths and time (13 Dec) | The circuit times pauses (100%) and delays (78-100%); the GRU 5-10% and 22%. Sums: GRU 19-69%, circuit 15-17% | Timing is the circuit's strength: a reason for the circuit core, and the basis of v1's clock |
+| F2c, learning rate by size (14 Dec) | lr 0.02 best at both sizes (of 0.02, 0.008 and 0.003); the 28M circuit only 0.009 bits ahead of the 7.4M on 100M characters | The core is the 7.4M circuit at lr 0.02; the owner's USD 500 goes to text, not size |
 
 ### Seeing, pointing and drawing
 

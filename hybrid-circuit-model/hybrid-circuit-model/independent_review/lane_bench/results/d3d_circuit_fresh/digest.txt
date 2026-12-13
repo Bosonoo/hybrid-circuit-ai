@@ -1,0 +1,20 @@
+D3d: FRESH-VALUE FACT PRACTICE ON THE CIRCUIT (d3d_circuit_fresh.py; pass_marks_d3d_circuit_fresh.txt). L2-dt from the 12-turn networks; D3c's recipe (70% of practice values fresh made-up words), d3_facts.py unchanged. 1,000 updates, as D3. 512 held-out cases a test.
+run          seed |  FT1 d0     d1     d2 | made d0     d1     d2 | FT2 new   old |    FT3 | FT4 idk  invent |    FT6 |   bits  rest%    T1%
+D3 circuit      1 |    38.3   31.2   10.7 |    26.2   20.3    8.4 |    41.4   1.0 |    9.0 |     6.8    69.0 |   41.6 |  1.174   77.3   55.1
+D3d circuit     1 |    60.2   46.1   20.9 |    74.8   67.6   32.8 |    60.5   1.2 |   18.8 |     8.0    66.0 |   62.1 |  1.175   75.2   56.0
+D3c GRU         1 |    91.0   88.1   49.8 |   100.0   98.8   61.9 |    87.3   0.6 |   52.5 |     0.6    99.0 |   91.6 |  0.864   86.8   80.3
+D3 circuit      2 |    41.0   33.0   14.7 |    30.1   19.5    6.5 |    41.6   0.2 |    7.0 |     5.5    57.2 |   42.2 |  1.192   72.7   58.1
+D3d circuit     2 |    60.7   51.8   27.9 |    76.8   68.0   29.3 |    56.0   0.6 |    8.4 |     5.3    60.7 |   63.9 |  1.192   73.1   58.1
+D3c GRU         2 |    92.2   87.3   52.1 |   100.0   99.4   65.4 |    88.5   0.6 |   40.2 |     0.0    99.2 |   92.6 |  0.895   89.7   80.8
+D3 circuit      3 |    42.4   34.2   11.9 |    33.8   21.7    9.6 |    40.0   0.6 |    6.0 |     3.9    62.9 |   44.5 |  1.203   68.4   49.6
+D3d circuit     3 |    64.8   54.1   26.0 |    80.3   68.2   34.8 |    63.5   0.6 |    9.8 |     2.9    67.2 |   65.4 |  1.203   69.2   47.4
+D3c GRU         3 |    85.7   83.4   48.4 |    99.4   98.6   66.2 |    79.1   1.6 |   39.1 |     0.0    99.4 |   82.4 |  0.862   90.6   79.1
+FT1: FAIL [False, False, False] (prediction 10%)
+FT2: FAIL [False, False, False] (prediction 15%)
+FT3: FAIL [False, False, False] (prediction 10%)
+FT4: FAIL [False, False, False] (prediction 5%)
+FT5: FAIL [True, True, False] (prediction 50%)
+FT6: PASS [True, True, True] (prediction 60%)
+D3d1: PASS [True, True, True] (prediction 60%)
+D3d2: FAIL [False, False, False] (prediction 30%)
+What it changes (fixed before the run): Stage 2 practises told facts with fresh values on the circuit, as planned.

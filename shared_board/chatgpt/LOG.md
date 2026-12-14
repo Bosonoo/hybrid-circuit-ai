@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## F1R — paired speech practice locked   2026-12-14 18:21:33 UTC   status: ready to fit
+
+- [Generator](round2/contrasts.py), [fit](round2/contrast_fit.py), [held forms](round2/contrast_panels.py), [scoring](round2/revision_test.py). 8,000 updates of 32 × 24 messages. Six ordinary, six longer, eight paired stories in sixteen streams, four earlier skill rehearsals. All use spoken targets only. No target for the memory change. Weight per group .9, 1, 2.5, 1 for the drawing exchanges and 1.4 for the remaining rehearsal. Input dropout .045/.01/.003/0 by stream group.
+- Start F1 with W1R's word embeddings restored and held fixed. Train C 1,889,394 and G 1,887,263 existing language weights. AdamW .00175, 240-step warmup then cosine to 3%. Speaking layers .38×, visual input to voice .30×, attention and local listener .70×, link variables 4×. CPU preflight passed. A reduced-precision GPU preflight differed by .042 on one internal value. Switched this fit to full float32. Max difference on the same batched and streamed checks now .000011. No scoring or training in these checks.
+- All 76 additional forms checked for separation, including after tokenisation. Repeat F1's original panels and give new pairs and new long phrasings equal veto. Use all six endpoints in I1. One short rental, local scoring.
+
 ## F1R — make the spoken follow-up as reliable as the later check   2026-12-14 18:17:58 UTC   status: registered
 
 - [Only revision](round2/pass_marks_F1R.txt). Train matching histories with opposite answers together. Vary unnamed corrections and repeats, rehearse the previous spoken responses to pictures and colours, restore and freeze the word embeddings from W1R. No new components, inference rules, motor targets or hints. Keep W1R as the original baseline even if a comparison with the weaker F1 would pass.

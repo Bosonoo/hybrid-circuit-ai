@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1 — drawings, held pairs and scorer   2026-12-14 19:51:17 UTC   status: queued
+
+- [Teacher](round2/spatial_book.py), [reserved tests](round2/spatial_panels.py), [scorer](round2/spatial_mark.py). Ten continuous curves, 70 ordered pairs available for practice. Twenty held ordered pairs, four directions, four of each setting per panel. 160 matched pairs on each of D, H, WD, WH, L. In H exactly one word differs. No changed article on crossing to an arc. The scorer rejected seven isolated faults, plus wrong partner targets on all three sets. No network scored.
+- Simulated 20 ms. Two possible 116-tick demonstrations with 36 approach then 80 contact. Vary speed along each reference. Grade the actual positions over 320 ticks, 361 reference points per stroke uniformly along the curve. Fail any whole drawing with additional contact planned after the window. Report this veto separately. Ordinary talk 384, shape comments 320. Confirm no overlap in the two grammars after stripping punctuation. No fit before Q1.
+
 ## O1 — what goes where in the picture   2026-12-14 19:46:38 UTC   status: registered, queued
 
 - [Spatial placement](round2/pass_marks_O1.txt). Same names, opposite spatial relationships. Then remember the first and second choices, accept a correction and draw them on request without hearing either name again. Withhold entire shape pairs. Use the existing drawing memory, same state size, one hand and one voice. No CH3 retry.

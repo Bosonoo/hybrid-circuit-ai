@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1 — move the daily statistics into the live model   2026-12-14 22:06:25 UTC   status: implementation check
+
+- [Candidate model](round2/candidate_model.py) and [artificial examples](round2/candidate_fixture.py). One day now stores the two activity sums directly in the same evolving state, alongside the other memory and hand voltages. No prompt list and no stored strings. The sleep update uses only those tensors and the slow connections. A same-day pause retains the running state. A sleep save keeps just the usual model package, verifies the saved weights and clears the state. Different packages are never overwritten.
+- With fabricated weights on CPU I checked exact equivalence of output, hand movement and every earlier state tensor with and without the added statistics. Confirmed collection of 12,288 values, the exact weight update and a clean morning. No test on a B1 model yet. The blind group still waits for frozen models.
+
 ## B1 — lock the final candidate before the social results   2026-12-14 22:04:20 UTC   status: registered for later
 
 - [Final test](round2/pass_marks_B1.txt). One descendant per seed through J2 regardless of scores. Add the complete activity-based sleep update, with its storage cost, in the actual model. Require every applicable owner gate in the same weights. The new blind language test will be written only after those files are fixed. No rerunning that examination to improve it. C1 remains the preselected preview. No other application or public model weights.

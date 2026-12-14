@@ -1,0 +1,56 @@
+PASS MARKS AND PREDICTIONS: CS2h, is it the tie or the sharpness, and does the tied link keep the loop's other jobs? (circuit_state2h.py)
+Written Tuesday 15 December 2026, 4:54 am Sydney time (14 December, 17:54 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_state2h.py does not exist yet. CS2g is still running. What I have seen of it is its practice
+logs at update 3,900 of 6,000: K3 at a loss of 0.073, 0.006 and 0.005 with 99.9 to 100% of practice beats right on
+seeds 1, 2, 3; K1, K2 and K12 at a loss of 0.86 to 0.97. Its test scores do not exist yet.
+CS2h is run only if CS2g's mark M3 passes. Its two cups arms are run only if M12 also fails. If those
+conditions are not met this file says so and nothing is run.
+
+WHY
+If K3 learns the cups game and K12 does not, two things differ between them, not one: K3's links are tied (one g
+and two t's a link, g at most one over the number of sources), and K3's gates have one learned sharpness a cell,
+where K12's gates are held as they start. CS2g cannot say which of the two matters. And CS2g's rule 1 asks for a
+next test: does the loop keep its other jobs with this link? The loop circuit as built keeps a flipping bit and a
+count (CS1) and carries out a plan (CS3). A link that learns the cups and loses those would be no gain.
+
+ARMS (all: CS2f's F1 build run by CS1's own forward pass; seeds 1-3)
+On the cups game, 6,000 updates, CS1's practice:
+  T1   Free links, one sharpness: K12's start and its four free conductances a link, with the gates read as in K3
+       (a matched pair at a fixed centre, one learned sharpness a cell).
+  T2   Tied links, sharpness held: K3 with its sharpness not trained.
+On CS1's other three tasks (LATEST, TOGGLE, COUNT3), 2,000 updates, CS1's practice and test:
+  K3   as in CS2g, built for each task by the same rule (32 input cells; the looped layer's width is the one whose
+       count of numbers before tying comes nearest to LF's for that task).
+On CS3's planner task, CS3's practice (2,000 updates) and CS3's two tests:
+  K3   built the same way for 11 lanes and 6 answers.
+
+RUNS (18): T1 and T2 on the cups; K3 on three tasks; K3 on the planner task; three seeds each.
+
+MARKS (each on every one of seeds 1-3)
+  A1   T1 scores at least 90% on beats 129-256 of the cups.
+  A2   T2 scores at least 90% on beats 129-256 of the cups.
+  KK   K3 scores at least 90% on beats 129-256 of each of LATEST, TOGGLE and COUNT3.
+  KP   K3 is right on at least 90% of beats in NORMAL (beats 129-256) and in SLOW on the planner task (CS3's
+       mark for a planner arm).
+Reported, not marked: every band, the loop cut, the long test on the cups, the first update with the loss under
+0.05, whole shapes on the planner task.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  A1 25%    A2 70%    KK 75%    KP 70%
+Why A1 is low: K12 has the same start and the same fixed centres and was not learning at update 3,900; a learned
+sharpness alone seems a small thing to add. Why KK and KP are not higher: the tied link has a quarter fewer
+numbers, a different start, and has only ever been tried on the cups.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. A2 passes and A1 fails: the tie is what our cell lacked. Learned sharpness is not needed for the cups.
+2. A1 passes: free links learn the cups once the gate has a fixed centre and one sharpness. The tie is not
+   needed, and that smaller change is the one to adopt.
+3. Both fail: the tie and the learned sharpness are needed together, as in K3.
+4. KK and KP both pass: the tied link (K3) becomes the loop circuit's link in the next tests of the planner and
+   the hand, since it then does everything the loop did and the cups as well. If either fails, K3 is kept as the
+   way to hold state like the cups, and is not put into the planner or the hand until that is understood.
+No arm is run again with other settings under these marks. There is no declared revision.
+
+COST
+18 runs on processors, on the machine already rented and already kept on for CJ1b: 12 to 40 minutes each, side by
+side. About 10 cents, and no more machine time than CJ1b already needs.

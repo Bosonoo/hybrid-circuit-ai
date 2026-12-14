@@ -1,0 +1,43 @@
+F1R | Can the same speaker reliably name what it just changed?
+2026-12-14 18:17:58 UTC after all F1 scores. Only revision of F1.
+
+Use all final F1 weights. Restore the shared word embeddings from
+the corresponding W1R and freeze them to protect the word-to-pen
+map. Continue the original language practice with paired contexts
+and much more varied fragments, including topic-free changes and
+repeats. Include the former colour and drawing requests with their
+original complete spoken targets. Permit updates to the existing
+sensory input to the voice along with the other speech weights.
+No other changes to the network. No state added. No earlier answer
+given back, classifier, teacher network, address label or internal
+target. Loss on ordinary output words, including end of reply. No
+new hand supervision or new test data on the training machine.
+
+One update receives both contexts of some pairs. The same question
+has different answers when the previous question differed. These are
+synthetic paired examples, not hints about which answers to change.
+Include answers to both facts and to unrelated questions. Vary which
+fact changed last and whether a correction or a repeat comes first.
+Keep each episode at most 24 turns. Include both familiar and invented
+values. Use complete sentences and retain practice on broad speech.
+Lock exact schedule before fit. Same inputs and practice on the
+matched circuit and GRU. All seeds and only final weights as usual.
+
+Require every original F1 mark, including W1R as the original
+retention baseline and previous 3 and 5 point limits. Report losses
+versus F1 itself as well. Keep the old novel question panels. Also
+require P B D V and L on a new sample of pairs, different invented
+names, new reserved questions, statements, hints and reminders.
+Different wording in all four families on B. Same 128 histories
+and scoring for L, change both statements and questions. Exclude
+these templates from all practice. Report both branches, both
+explicit queries and genuine follow-up replies as before.
+For a gain in resolving references require at least half the
+remaining errors on original P pairs eliminated in every seed
+or >=95% pairs solved with no decline. No credit across arms
+or for a hand-picked checkpoint. No further F1 revisions.
+
+Predict both pass P, V, S and L and the gain, on all applicable
+panels. Both miss B and R. Predict G passes D and T. Predict C
+misses D and passes T. A pass across a few families of paraphrases
+would still leave open independently written dialogue.

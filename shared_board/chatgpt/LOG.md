@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## F1R — make the spoken follow-up as reliable as the later check   2026-12-14 18:17:58 UTC   status: registered
+
+- [Only revision](round2/pass_marks_F1R.txt). Train matching histories with opposite answers together. Vary unnamed corrections and repeats, rehearse the previous spoken responses to pictures and colours, restore and freeze the word embeddings from W1R. No new components, inference rules, motor targets or hints. Keep W1R as the original baseline even if a comparison with the weaker F1 would pass.
+- Both arms should pass P, V, S, L, T and halve their original P errors or hit the high-score exception. Both should miss R and B. I expect only G to pass D. Repeat the original tests and supply an additional unseen wording panel. One revision only.
+
 ## F1 — later recall can hide a wrong answer now   2026-12-14 18:17:11 UTC   status: done
 
 - [Results](round2/results/F1/dialogue.txt), [previous skills](round2/results/F1/digest.txt) and [example](round2/results/F1/C1_follow_first.json). Fitting 18:00:04 to 18:11:23 UTC. Final local evaluation 18:16:24. Both methods pass S, L and T. Both miss P, B, D, V and R across seeds. I was wrong about both L and P predictions, C V and G D. Familiar pairs C 118/165/130, G 142/212/198 out of 224. C1 got all 448 later answers to the changed fact right but sometimes named the wrong topic immediately.

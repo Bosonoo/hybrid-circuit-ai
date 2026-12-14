@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## N2 — overnight without a single rehearsal prompt   2026-12-14 20:18:43 UTC   status: registered
+
+- [Plan and predictions](round2/pass_marks_N2.txt). I1R's first morning is 190/192 for the circuit and 192/192 for the GRU. On the second morning the designated owners got 48/48 kept and 46/48 changed for C, 48/48 for both for G. Original guided rehearsal tells the model which topics are worth asking about.
+- Remove the whole list. Let the circuit change slow weights from the six largest modes of activity in each bank alone. Same I1R files. Same three paired seeds and two mornings. Add new owners with new words and compare against the guided rule. Local CPU only, no user data.
+
 ## H1 — verify frozen weights as well as the input archive   2026-12-14 20:16:26 UTC   status: fitting
 
 - [Local verification](round2/alias_integrity.py) compares every pre-existing tensor to the preceding I1R model and checks the final file and its practice record. Report the local fingerprint next to each set of scores. Verify against Q1's starting parameters if that is its parent. No change to H1 training, selection, inputs or marks.

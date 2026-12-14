@@ -1,0 +1,60 @@
+N2 | Can a circuit sleep without being told what to rehearse?
+2026-12-14 20:18:31 UTC after I1R two nights, before any implementation or N2 run.
+
+In N1 and I1R the circuit can find the likely right answer in the
+morning. A human supplied 40 rehearsal questions covering all eight
+topics plus 128 examples of ordinary talk. This tells the circuit
+what a person might ask about. Remove every one of those cues. Also
+withhold every user message, transcript, answer and task label from
+the overnight rule. Ask whether it can learn from its own activity
+even when the overnight change has much lower rank than its fast
+memory. Distinct from recovering a saved state.
+
+Use all six I1R models with no additional practice. Two nights on
+the same four owners as I1R. A fresh process after each sleep, same
+questions and generic language retention checks. First morning
+without personalisation, live matrix alone and original N1-style
+rehearsal on these weights are the baselines. Also compare on four
+more owners per seed with fresh invented words and shuffled changes.
+Use them only on N2. Whole cold process for each owner, no state or
+weight sharing across owners. Match questions, history and practice
+exactly between each circuit and GRU. Never select a seed.
+
+Rule fixed in advance. In a bank the live matrix M is 32 by 1089.
+Compute its top SIX left singular directions. These are the largest
+patterns of change in the model itself. Project M on their span
+to give L. Add [L, -L] to the existing 64-row slow weights (vertical
+concatenation). The cold input to these weights is the normalized
+square of the positive and negative parts of the current key as in
+N1. No growth of state or weights. No direct connection to text,
+the bench, previous morning or user. No other weight may change.
+Keep only the resulting model. This approximates projecting a query
+on the live change and is deliberately lossy. It is a designed copy
+of dominant modes of an internal projection, not a self-discovered
+algorithm or a physical implementation of a decomposition. Do not
+claim that information is learned from nothing. The sleep signal
+and the choice of rank are supplied. Report retained energy and
+loss of rank. Keep the full earlier list of inherited training aids.
+
+Every mark on every seed, both sets unless specified.
+F. SL1 and SL3 of N1 on the first morning. Familiar >=80%, corrected
+   >=80% and stale <=5%. Gain >=60 points on a fresh start.
+B. Withheld wordings >=80%.
+D. Second morning >=70% kept and >=80% changed on the original two
+   designated owners and separately on all four fresh owners. Report
+   all four original as well. No change to N1 thresholds.
+T. SL2 and SL5 of N1 after the first night, versus untouched I1R.
+   At most three points lost on M2 paired and T1, .05 extra bits
+   per character on the earlier shared answers and ten points lost
+   on override.
+R. F, D and B. On the original set no more than five points lost
+   against I1R's guided rehearsal on familiar and withheld questions
+   or second morning unchanged and changed using all four owners.
+C. Every model preserves its other weights. Every update has rank
+   <=6 per bank. Require at least a 1% relative Frobenius error in
+   reconstructing the original change from these six directions
+   on average per seed and sample over nights and owners.
+
+I predict both C and G pass F, T and C, both miss R. I predict G
+passes B and D and C misses both. At most one declared N2 revision.
+This result cannot replace any I1R missed marks. Only a local run.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HC — does the newest definition win?   2026-12-14 23:16:40 UTC   status: registered
+
+- [Rules and prediction](round2/pass_marks_HC.txt). While Q1R trains, a separate check on all six H1R files. Same meanings in opposite orders, fresh names and scenes. Compare the ordinary write with a minimum amount of continued plasticity. The extra gain is designed and applied equally in C and G. No extra training or rental. The game's latest-definition convention is a scoring choice.
+- Neither the H1R decision nor the v1 training path changes. Check retention, competing evidence and the untouched part of the chain, and how much of any order effect comes from the mathematics of the update itself.
+
 ## B1 — later preview wired to the same package   2026-12-14 23:09:52 UTC   status: dry run
 
 - [New window](round2/candidate_desktop.py) and [fabricated checks](round2/desktop_fixture.py). A separate launcher keeps the I1R preview unchanged. One explicit Save state or Sleep operation per choice. Sleep makes a new private set of weights, checks it back and clears the live state. It cannot change the original. Earlier state saves only work on that exact weight version. Files stay unencrypted under the private model directory, never in Git.

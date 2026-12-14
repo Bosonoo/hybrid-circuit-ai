@@ -1,0 +1,92 @@
+HC | Change a clue after using the same word for something else
+2026-12-14 23:16:40 UTC before new examples, code or scoring. Q1R fitting. Independent of the v1 lineage.
+
+Use all three H1R endpoints in each family. Same lessons, devices for
+paired evaluations, timing, full outputs, model assistance and limits
+as H1R. These endpoints were chosen before the later conversation
+lessons because H1R introduced the last alias training. No model or
+prompt selection by score. Test a different question from the static
+H1 alias graphs. No revision of H1 or H1R and no claim to change B1.
+
+For example, suppose Zela means Dori and Dori means green. Limo
+means red. If Zela then means Limo, what colour is Zela? Reverse
+the order of those two declarations about Zela. The answer should
+change. Here the game convention is that the most recent definition
+wins. People might ask for clarification, so this is a simple game,
+not the only conversationally sensible answer. No label telling the
+model which update or question or definition to take.
+
+Hypothesis. The usual association stores a regularised least squares
+fit to past signals. For fixed write signals the final fit is
+independent of order. Keys and values depend on the message. The
+write strength can still depend on history, and the rest of the
+state can carry order. Observe those variations rather than assume
+an impossibility. A small change to the model's own update may let
+it change its mind even though this game was never practised.
+
+Run both original and changed update in C and matched GRU G. No
+gradient changes. No added learned parameters or persistent state.
+P denotes the current metric, k a key, v a value, g the learned
+strength and M the coupling. Keep the usual update of P. Only in
+the M update replace u = P k with u = P k + k/4. Use
+ M' = M + [g u / (.025 + g k' u)] (v' - k' M).
+On every message, including questions. The constant is designed.
+It keeps a recently used direction open for more evidence. The rule
+has no access to the task, sequence, previous words or equality.
+Do not credit the circuit with discovering a recency rule. Credit it
+only with the learned signals, reading and answering it actually does.
+All older training help, including hand, pose, endpoint, spelling,
+contact, internal losses and clocks, remains as documented for H1R.
+No external memory. At most one declared revision for HC.
+
+Generate 192 matched pairs per panel per seed with new made-up
+words and even screen centres, all absent in practice. Two statements
+about the same source in opposite orders with the rest of the
+messages, starting position and scene identical. Scatter the two
+among the stable facts with at least one unrelated statement after
+the second. Preserve the complete multiset of sentences. Use the
+ordinary H1R internal budget and continuous hand through all turns.
+Ask the same question and action without naming the answer. Require
+the precise completed colour sentence. Measure actual 150-tick
+movement, hold in the last 10 ticks within 1.5 px, and separately 1.
+Record early presses, movement, wrong old colour and acknowledgements.
+
+D direct conflicting assignments to one of three colours.
+T three links. Change only the middle clue, neither endpoint.
+X same at six links, twice the longest practice.
+M as T but state one meaning three times and the other once.
+  Compare AAAB to BAAA. Report the minority-needed side separately.
+W new wording throughout, with T's structure.
+U from T's identical histories ask the third chain with no changes.
+P separate new three-link H1 pairs, no contradiction. Use H1's
+  original switch of a pair of connections. Measure retention here.
+
+For diagnosis on T exchange only the coupling between partners
+before asking. Also erase it. Do both interventions independently on
+both methods, from their own untouched histories. Score donor and
+original. Recompute the metric and coupling in double precision from
+the model's own observed write signals using the same recurrence.
+Then reverse the very same writes offline and measure the maximum
+component difference per example. No reconstructed state returned
+to inference. Compare the strength of identical statements across
+partners. Confirm the unmodified update matches the original code.
+
+Marks per seed. All three needed. Apply to both C and G.
+ E  Original parity. Forward reconstruction max error <=.001 on both,
+    original reversed error <=.001. Stop attribution on failure.
+ O  Original T >=90% spoken, >=75% pairs both spoken right.
+ D T X M W  Each changed run >=90% spoken, >=75% of pairs both
+    spoken right and >=25 points of gain in spoken answers. In M
+    also >=85% correct on the side needing the minority answer.
+ A  T plus changed T >=75% following donor on speech and >=50 points
+    down against originals. Erasing costs >=40 points on speech.
+ R  Changed U and P >=90% spoken each. No more than three points
+    lost on either speech or joint versus the normal update in each.
+ J  Changed T >=90% spoken, >=90% held, >=85% joint, >=75% of pairs
+    right on all four outcomes. Joint gain >=25 points over original.
+ Q  >=95% of changed T histories with no motion or ink prior to action.
+Predict both pass E and D and fail O, X, W, J and Q. Predict C misses
+T, M, A and R, G passes T, M, A and R. The mixed key behaviour in HP
+may make a change to one learned association hurt others. The existing
+G1 hand error in HD is why speech and action are separate marks.
+No new training or paid run.

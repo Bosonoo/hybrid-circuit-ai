@@ -1,0 +1,43 @@
+N1   Weights only, zero fast state, each morning in a fresh interpreter.
+C 2216251 and G 2216171 parameters including 139392 fitted slow weights each.
+All entries below are exact counts unless marked. Live = plastic matrix retained, voltage reset.
+Morning one, 4 owners. New and old on corrected questions. Sixth form familiar in general practice.
+   bare/64  live/64  cold/64 exact/64  new/24  old/24  blind/128  sixth/32
+C1       0      64      64      64      24       0     103      31
+G1       0      62      63      63      23       0     108      32
+C2       0      62      62      62      24       0     115      31
+G2       0      63      64      64      24       0     110      32
+C3       0      64      64      64      24       0     121      32
+G3       0      64      64      64      24       0     128      32
+Morning two. Primary owners 0-1. Last four columns use all four owners.
+   kept/16  new/16 liveK/16 liveN/16 kept/32 new/32 exact/64 blind/128
+C1      16      16      15      16      32      32      64      99
+G1      15      16      15      16      31      32      63     107
+C2      14      16      14      16      27      32      58     111
+G2      16      16      16      16      32      30      62     104
+C3      16      16      16      16      32      32      64     119
+G3      16      16      16      16      32      32      64     125
+After one night. Average score change in points, and held bits/character (lower better).
+   rest        T1         bpc      override
+C1   +0.00000   +2.02991   +0.00000   -0.29297
+G1   +0.32051   -1.17521   +0.00003   +0.00000
+C2   +0.10684   -1.81624   -0.00002   +0.00000
+G2   +0.00000   +0.53419   +0.00002   +0.00000
+C3   +0.00000   -2.35043   -0.00001   +0.58594
+G3   +0.85470   -0.32051   -0.00010   -0.09766
+C SL1         +++  PASS RIGHT
+C SL2         +++  PASS RIGHT
+C SL3         +++  PASS RIGHT
+C SL4         +++  PASS WRONG
+C SL5         +++  PASS RIGHT
+C B           +++  PASS WRONG
+C gain        +++  PASS RIGHT
+C beats_live  ---  FAIL RIGHT
+G SL1         +++  PASS RIGHT
+G SL2         +++  PASS RIGHT
+G SL3         +++  PASS RIGHT
+G SL4         +++  PASS WRONG
+G SL5         +++  PASS RIGHT
+G B           +++  PASS WRONG
+G gain        +++  PASS RIGHT
+G beats_live  ++-  FAIL RIGHT

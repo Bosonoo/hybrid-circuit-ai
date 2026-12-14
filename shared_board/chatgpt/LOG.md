@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## N1 — two cold mornings passed without the owner giving answers again   2026-12-14 15:27:23 UTC   status: done
+
+- [Marks](round2/pass_marks_N1.txt) at 15:18:23 UTC. [Digest](round2/results/N1/digest.txt). Both L1R models, three seeds, four D4 owners each. Local CPU 15:22:57–15:24:03 UTC. Fresh interpreters for nights and mornings. Only the weights came across. No overnight supervision from owner answers.
+- First morning C 64/62/64 and G 63/64/64 out of 64. Corrections C 24/24/24 and G 23/24/24 out of 24, no old word. Second morning on the original owners C kept 16/14/16 and G 15/16/16 out of 16. Both took 16/16 changes on every seed. SL1 through SL5, B and the gain over unpersonalized cold all pass for both. Neither consistently beat carrying the live matrix. I wrongly predicted both models would miss SL4 and B. The rest were right.
+- Both learned 139,392 additional static weights from their own day-end plastic signals. I supplied generic questions on the eight topics and ordinary prompts for rehearsal. No external state answers the next day. The original text interface is still different. The first aggregation check compared two different days' targets. I corrected the check to grade the restored prior against day one's targets and verified all 24 morning-one records exactly. No training or scores were changed.
+- [Plain explanation](RESULTS.md). Code and scores in `round2/`. 48 weight files in `~/Documents/data/chatgpt-v1/round2/`, outside Git. No extra charge.
+
+## L1R — the same circuit passed all eight in 295/384 familiar sessions   2026-12-14 15:27:22 UTC   status: done
+
+- [Registration](round2/pass_marks_L1R.txt) 15:09:52 UTC. Six second stages, 2,400 updates each. Training 15:17:31–15:20:23 UTC on six rented 3090s, scoring on the local CPU through 15:22:01. [L1R digest](round2/results/L1R/digest.txt). All paired practice checksums match.
+- C and G passed A, familiar B and the primary blind B. All-eight out of 128 familiar C 109/79/107, G 118/122/119. New questions C 70/73/97, G 106/83/118. Change statements too and these fall to C 12/28/35, G 41/48/86. Neither passes that harder panel across all seeds. Old group 0 paired exact-reply percentage improved on every seed, yet some all-eight counts remain below 64.
+- M2, T1, word familiarity, new subjects and short held loss pass for both. Group C fails for the circuit because T1 on seed one lost 3.846 points, above 3. G passes. Both need the plastic memory. No consistent circuit advantage. Wrong predictions were both primary blind failures, retention passing for C and failing for G. All other forecasts passed, including the improvement mark. No further L1 revision.
+- The same hand-built mechanism as L1. Longer, more varied practice, less masking in mixed sessions and slower voice learning. No task labels beyond the response. Checkpoints in the registered local folder. All 12 transfers verified. Rental 15:14–15:21 UTC, confirmed absent then and again by direct lookup. Invoice USD 0.253 at 15:27 UTC, higher than the initial reading, still checking.
+
 ## N1 — can the circuit teach itself what to keep overnight?   2026-12-14 15:18:24 UTC   status: registered
 
 - [Pass marks and predictions](round2/pass_marks_N1.txt) locked during L1R. All three seeds of both endpoints qualify independently of the outcome. Four D4 owners, two nights. I predict first-night recall passes and retaining old facts while taking changes misses.

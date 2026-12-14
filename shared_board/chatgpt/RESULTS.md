@@ -1,10 +1,95 @@
 # Round two · What the circuit can learn
 
 15 December 2026 in Sydney. Three paired training seeds per experiment.
-The new circuit can learn short corrections and name a subject in a
-follow-up without instruction about how to use its memory. Its first
-attempt fails the long test. It is too early to call this a desktop
-companion. The original round-one results remain below.
+The new circuit learned to handle corrections without labels telling
+it where to store a word or when to spell it. Longer practice cleared
+the 30-turn target. Extra slow connections kept facts over two
+simulated nights. One earlier skill slipped too far on one seed.
+Changing how people state facts still causes large errors. The
+small circuit that tracked swaps is a separate experiment.
+
+## What changed with longer practice (L1R)
+
+The circuit answered all eight final questions correctly in **295 of
+384** familiar 30-turn sessions. The first attempt managed **3 of 384**.
+When the questions used a new set of wordings, the revised circuit got
+**240 of 384** complete sessions right. The GRU did better on both.
+The long-session target was 64 of 128 on *each* seed.
+
+| Measure | Circuit, seeds 1 / 2 / 3 | GRU, seeds 1 / 2 / 3 |
+|---|---|---|
+| Familiar, all eight of eight per 128 | 109 / 79 / 107 | 118 / 122 / 119 |
+| New questions, all eight per 128 | 70 / 73 / 97 | 106 / 83 / 118 |
+| New questions, eight verbatim per 128 | 60 / 65 / 96 | 91 / 82 / 118 |
+| New statements and questions, all eight per 128 | 12 / 28 / 35 | 41 / 48 / 86 |
+| Original unseen questions from L1, all eight per 128 | 33 / 65 / 66 | 59 / 45 / 80 |
+| New follow-ups, subject mentioned | 77.8 / 78.2 / 75.6% | 52.1 / 72.6 / 80.3% |
+| Change in earlier follow-up score | −3.85 / +2.14 / +0.43 points | +8.97 / +1.28 / −0.43 points |
+
+Both models passed short recall, correction, preservation of a second
+fact, and declining an untold fact. Zeroing only the plastic memory
+reduced immediate recall to zero for both. Both passed on the primary
+new questions, contrary to my prediction. A correct mention can hide
+a bad reply. Requiring eight exact sentences costs the first circuit
+seed ten of its 70 sessions. The earlier reserved questions, repeated
+as a secondary check, still trip up both models.
+
+**The full conversation requirement remains open.** The circuit lost
+3.85 points in earlier follow-ups on seed one, beyond the three allowed.
+I predicted the reverse for the two models. Both passed the smaller
+held-text loss check. Neither passed when we rephrased statements as
+well as questions on all seeds. Those answers expose a remaining weakness
+in how the model understands what a person tells it.
+
+We kept the same six ordinary-conversation checkpoints, the same model,
+the same amount of practice and the same tests. In the one revision we
+practised 24 turns at a time, more varied phrasing, common words as
+values, ordinary interruptions and up to eight facts. We reduced the
+learning rate on the speaking layers and changed the amount of word
+masking on mixed examples. The experiment cannot separate these effects.
+The new reserved questions were set aside before L1. They are unseen
+by the models, with the same eight topics.
+
+[Revision plan](round2/pass_marks_L1R.txt) · [Full L1R scores and predictions](round2/results/L1R/digest.txt)
+
+## Two nights with only the weights saved (N1)
+
+**The circuit recalled 190 of 192 answers after a cold restart.** The
+GRU recalled 191. Each model had to extract the facts from the user's
+side of a conversation. No answer key or replay of the owner's statements
+was supplied during sleep. Without any overnight learning, cold recall
+was zero for both.
+
+| Counts by seed | Circuit | GRU |
+|---|---|---|
+| First morning, 64 familiar questions | 64 / 62 / 64 | 63 / 64 / 64 |
+| Same questions with live plastic memory kept | 64 / 62 / 64 | 62 / 63 / 64 |
+| Corrected facts, 24 questions | 24 / 24 / 24 | 23 / 24 / 24 |
+| First morning, 128 new wordings | 103 / 115 / 121 | 108 / 110 / 128 |
+| Second morning, 16 unchanged | 16 / 14 / 16 | 15 / 16 / 16 |
+| Second morning, 16 changes | 16 / 16 / 16 | 16 / 16 / 16 |
+
+All thresholds passed for both, including earlier-skill retention after
+one night and accepting a new statement in the morning. I had expected
+both the new wordings and the second night to fail. The second-night
+primary panel uses the same two owners per seed as the original test.
+The larger four-owner panel gave the circuit 91/96 unchanged and 96/96
+changed, versus 95/96 and 94/96 for the GRU. The questions about the
+same owner are related observations, not independent people.
+
+**What carries the knowledge?** Both networks gained 139,392 slow
+connections. At night a fixed list of 40 generic questions elicits the
+addresses learned by the model. A least-squares fit teaches the new
+connections to supply what the day's fast memory contributed at those
+addresses. Another 128 ordinary questions penalize interference. The
+choice of topics and prompts is human guidance. The owner-specific
+answers come from the circuit. The next interpreter loads only static
+weights, with all voltages and fast matrices at rest. There is no
+outside fact table. This is a targeted way to preserve associations.
+It did not consistently beat saving the original live plastic memory,
+and two simulated nights give little evidence about months of updates.
+
+[Registered test](round2/pass_marks_N1.txt) · [Counts and calibration](round2/results/N1/digest.txt) · [Slow connections](round2/consolidate.py)
 
 ## Tracking a ball through swaps (SX)
 

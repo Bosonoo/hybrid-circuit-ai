@@ -1,0 +1,142 @@
+L1R  |  C conductance circuit, G size-matched GRU. All decisions use unrounded scores.
+Values in percent except counts, differences in points and bits per character.
+Each seed pair has identical training batches and input masking, verified by checksum.
+C   2,076,859 parameters, 69,888 persistent numbers per session
+G   2,076,779 parameters, 69,864 persistent numbers per session
+
+FT1   held and invented by turns of delay, 512 each
+run    h0    h1    h2    h6   h12    m0    m1    m2
+C1  100.0 100.0 100.0 100.0  99.4 100.0 100.0 100.0
+G1  100.0 100.0 100.0 100.0  99.6 100.0 100.0 100.0
+C2  100.0  99.6  99.4  98.8  98.0 100.0 100.0  99.8
+G2  100.0 100.0 100.0 100.0  99.8 100.0 100.0 100.0
+C3   99.2  99.2  99.4  98.8  96.7 100.0 100.0 100.0
+G3  100.0 100.0  99.8  99.0  99.4 100.0 100.0 100.0
+
+FT2/3/4   correction, kept, decline. resume keeps only plastic memory, reload saves all state.
+run   new   old  kept    no invent erase   noM resume reload
+C1  100.0   0.0 100.0  97.1   2.9   0.0   0.0 100.0 100.0
+G1  100.0   0.0 100.0  95.5   4.5   0.0   0.0 100.0 100.0
+C2  100.0   0.0 100.0  96.5   3.5   0.0   0.0 100.0 100.0
+G2  100.0   0.0 100.0  99.0   1.0   0.0   0.0 100.0 100.0
+C3   99.4   0.0  99.2  99.0   1.0   0.0   0.0  99.8  99.2
+G3  100.0   0.0 100.0  98.2   1.8   0.0   0.0 100.0 100.0
+
+Held, d=2   by word overlap with earlier broad corpus. Typed verbatim, memory contains, used a route.
+run  seen     n unseen     n exact   raw  used
+C1  100.0   137 100.0   375 100.0 100.0 100.0
+G1  100.0   137 100.0   375 100.0 100.0 100.0
+C2   98.8   170  99.7   342  98.2 100.0  99.4
+G2  100.0   170 100.0   342  98.4 100.0 100.0
+C3   98.0   150 100.0   362  99.4 100.0  99.4
+G3   99.3   150 100.0   362  99.8 100.0  99.8
+
+familiar   128 continuous sessions. Last two = counts with all 8 right and all 8 verbatim.
+run known   new stale  kept    no exact   raw  used  /128  verb
+C1   98.0  98.8   0.0  97.7  96.9  97.8  99.7  99.2   109   109
+G1   99.3  99.6   0.0  99.2  98.0  98.9 100.0  99.9   118   117
+C2   97.5  98.8   0.0  96.9  86.7  94.6  98.7  98.8    79    77
+G2   99.6  99.6   0.0  99.6  98.8  99.2  99.6 100.0   122   120
+C3   98.2  98.0   0.0  98.2  96.5  97.7  99.5  99.6   107   106
+G3   99.2  99.6   0.0  99.0  98.8  99.1  99.7  99.3   119   119
+
+blind   128 continuous sessions. Last two = counts with all 8 right and all 8 verbatim.
+run known   new stale  kept    no exact   raw  used  /128  verb
+C1   93.9  94.5   0.0  93.6  90.2  91.4  99.5  98.4    70    60
+G1   98.7  98.8   0.0  98.6  94.9  95.9  99.6  99.5   106    91
+C2   96.5  97.3   0.0  96.1  84.8  92.3  98.2  98.6    73    65
+G2   96.6  97.7   0.0  96.1  91.0  95.0  96.6 100.0    83    82
+C3   98.0  98.8   0.0  97.7  92.6  96.6  99.2  99.2    97    96
+G3   99.2  99.6   0.0  99.0  98.4  99.0  99.7  99.3   118   118
+
+both   128 continuous sessions. Last two = counts with all 8 right and all 8 verbatim.
+run known   new stale  kept    no exact   raw  used  /128  verb
+C1   72.9  64.1   0.0  77.3  86.7  74.9  81.1  97.9    12    12
+G1   87.5  87.1   0.0  87.7  87.1  85.6  91.5  97.0    41    38
+C2   81.1  66.4   0.4  88.5  83.2  80.6  86.6  95.4    28    25
+G2   90.4  94.1   0.0  88.5  83.2  88.6  93.4  99.7    48    48
+C3   81.0  69.5   0.0  86.7  85.5  82.0  86.8  96.9    35    35
+G3   95.4  91.8   0.0  97.3  94.1  95.1  96.2  99.2    86    86
+
+talk   M2 and T1 with wrong-subject controls. New subject and follow-up. Word familiarity.
+run    M2  ctrl    T1  ctrl   new  Tnew    C1   fin exact
+C1   86.4   0.0  81.6   0.0  86.0  81.2  99.9  99.2   7.5
+G1   61.1   0.0  43.2   0.0  64.0  48.3 100.0 100.0   5.7
+C2   83.0   0.0  76.1   0.0  78.9  75.8 100.0  99.2   8.7
+G2   80.0   0.0  71.4   0.0  75.9  75.8 100.0 100.0   6.4
+C3   79.2   0.0  75.2   0.0  78.1  76.8 100.0  98.1   4.2
+G3   83.4   0.0  80.8   0.0  79.8  83.6 100.0 100.0   6.8
+
+mixed   M2 and T1 with wrong-subject controls. New subject and follow-up. Word familiarity.
+run    M2  ctrl    T1  ctrl   new  Tnew    C1   fin exact
+C1   83.4   0.4  77.8   0.0  80.3  79.2 100.0  99.6   6.4
+G1   67.9   0.0  52.1   0.0  67.5  55.6 100.0 100.0   5.3
+C2   83.0   0.0  78.2   0.0  78.9  80.2 100.0  99.2   9.4
+G2   81.5   0.0  72.6   0.0  83.8  79.2  99.9 100.0   5.3
+C3   78.1   0.4  75.6   0.0  77.2  72.9 100.0  99.2   4.9
+G3   83.4   0.0  80.3   0.0  80.7  79.7 100.0 100.0   6.4
+
+Held loss coverage 540/1210 short in-dictionary replies in tail. 19140 printed characters including end markers.
+Changes in the 234-item paired subset and bits/char. Positive dBPC means worse.
+C1    rest -2.991   T1 -3.846   bpc 0.5482 -> 0.5740   dBPC +0.0258
+G1    rest +7.265   T1 +8.974   bpc 0.5734 -> 0.5990   dBPC +0.0257
+C2    rest +0.000   T1 +2.137   bpc 0.5529 -> 0.5748   dBPC +0.0218
+G2    rest +2.564   T1 +1.282   bpc 0.5345 -> 0.5776   dBPC +0.0431
+C3    rest +0.000   T1 +0.427   bpc 0.5558 -> 0.5841   dBPC +0.0283
+G3    rest -0.855   T1 -0.427   bpc 0.5543 -> 0.5956   dBPC +0.0414
+
+Paired differences C minus G. Blind sessions and T1, percentage points.
+1    -28.125    +25.641
+2    -7.812    +5.556
+3    -16.406    -4.701
+
+Decisions. A line passes only if true on every seed. A, B, C are the group marks.
+FT1          C +++ PASS     G +++ PASS
+FT2          C +++ PASS     G +++ PASS
+FT3          C +++ PASS     G +++ PASS
+FT4          C +++ PASS     G +++ PASS
+wipe         C +++ PASS     G +++ PASS
+A            C +++ PASS     G +++ PASS
+familiar     C +++ PASS     G +++ PASS
+blind        C +++ PASS     G +++ PASS
+both         C --- FAIL     G --+ FAIL
+B            C +++ PASS     G +++ PASS
+M2           C +++ PASS     G +++ PASS
+T1           C +++ PASS     G +++ PASS
+new          C +++ PASS     G +++ PASS
+C1           C +++ PASS     G +++ PASS
+preserve     C -++ FAIL     G +++ PASS
+bpc          C +++ PASS     G +++ PASS
+C            C -++ FAIL     G +++ PASS
+memory       C +++ PASS     G +++ PASS
+Circuit advantage   FAIL
+
+L1R only. Paired wording group 0. Primary blind results above use group 1.
+Run   familiar change/128   old verbatim%   new verbatim%  paired all8
+C1            106               39.16           80.76            33
+C2             79               21.19           91.89            65
+C3            107               31.84           88.77            66
+C A PASS    RIGHT
+C T1 PASS    RIGHT
+C improvement PASS    RIGHT
+C familiar PASS    RIGHT
+C preserve FAIL    WRONG
+C bpc PASS    RIGHT
+C blind PASS    WRONG
+C both FAIL    RIGHT
+C memory PASS    RIGHT
+C paired PASS    RIGHT
+G1            111               51.86           88.67            59
+G2            112               45.31           85.16            45
+G3             99               64.94           92.09            80
+G A PASS    RIGHT
+G T1 PASS    RIGHT
+G improvement PASS    RIGHT
+G familiar PASS    RIGHT
+G preserve PASS    WRONG
+G bpc PASS    RIGHT
+G blind PASS    WRONG
+G both FAIL    RIGHT
+G memory PASS    RIGHT
+G paired PASS    RIGHT
+No consistent advantage prediction   RIGHT

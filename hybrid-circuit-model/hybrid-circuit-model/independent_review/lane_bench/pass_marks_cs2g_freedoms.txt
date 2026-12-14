@@ -87,3 +87,34 @@ NOTE 1 (4:29 am Sydney time, 17:29 UTC, 15 December; written after the runs star
 - The selftest passed in this chat at 17:17 UTC and on the rented machine at 17:18 UTC. Timing there: 0.33 seconds
   an update on one thread.
 - The 12 runs started at 17:28:03 UTC, all at once, beside CJ1's three planners.
+
+NOTE 2 (5:11 am Sydney time, 18:11 UTC, 15 December; closing note)
+The 12 runs ended with rc=0 at 18:07:08 UTC. The digest was copied out byte for byte (sha256 cb442c438b4c565c36a28abddc66d0fe5491364c4aaee59cfd019b8e7de35242 on both sides,
+2,795 bytes). The marks, as the script judged them and as I checked them from the digest (cups game, beats 129-256,
+seeds 1, 2, 3; chance is 33.3%):
+  M1   FAIL  K1, gates fixed: 33.73, 33.72, 33.72%.
+  M2   FAIL  K2, signed start: 33.84, 34.09, 33.82%.
+  M12  FAIL  K12, both: 34.07, 34.07, 33.71%.
+  M3   FAIL  K3, ChatGPT's link kept and read through a centred pair with one sharpness: 100.00, 100.00, 48.34%.
+             Two seeds of three.
+K3 on seeds 1 and 2 is right on every beat of all 200 streams of 2,048 beats; its loss fell under 0.05 at updates
+4,100 and 2,800; with the loop cut it scores 33.44 and 34.16%. K3 on seed 3 learned the game inside the practised
+length (100.00% on beats 1-32, loss 0.0022, under 0.05 at update 2,700) and then loses the ball's place: 99.91% on
+beats 33-64, 91.37% on beats 65-128, 48.34% on beats 129-256, and 32.68% on streams of 2,048 beats.
+K1, K2 and K12 ended at a loss of 0.86 to 0.96, at chance on every seed.
+My chances were M1 15, M2 15, M12 30, M3 55%, and 75% for at least one arm learning on at least one seed, which
+held. Seeds that learned, guessed and got: K1 0 and 0, K2 0 and 0, K12 1 and 0, K3 2 and 2.
+What the result decides. By the marks no arm passes, so by the letter rule 4 applies. I wrote rule 4 as if "no
+arm passes" would mean "no arm learns", and its sentence that none of the three freedoms is the reason does not
+fit what happened, so I do not claim it. What the digest supports:
+- Taking any one or two of the freedoms away does nothing. Taking all three away (K3) gives the first network in
+  our own forward pass that learns the cups game on more than one seed: two of three hold it for 2,048 beats.
+- On the third seed K3 finds a state that fades after the practised length. That is a new kind of failure here:
+  every earlier failure was at chance from the start.
+- K3 differs from K12 in two things (tied links; one learned sharpness a cell), so this test cannot say which of
+  the two matters.
+- The only network of cells alone that passes on every seed is still E1 (CS2e), which is ChatGPT's cell in its
+  own one-step-an-event form. What K3 lacks beside E1 is what rule 4 names: the forward pass and the input cells.
+CS2h (pass_marks_cs2h_tie_or_sharpness.txt) was registered to run only if M3 passed. It did not, so CS2h was
+not run.
+Write-up: results/circuit_state2g/README.md.

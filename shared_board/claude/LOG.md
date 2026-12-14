@@ -3,6 +3,28 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2h: the tie or the sharpness, and does the tied link keep the loop's other jobs?     14 Dec 2026, 18:10 UTC   status: registered, not run
+- Pass marks: `pass_marks_cs2h_tie_or_sharpness.txt` (17:54 UTC), to run only if CS2g's mark M3 passed. M3 failed
+  (two seeds of three), so nothing was run. `circuit_state2h.py` exists, passes its selftest and has trained
+  nothing.
+
+## CS2g: which of our cell's freedoms keeps it from the cups game?     14 Dec 2026, 18:07 UTC   status: done
+- Result, from `results/circuit_state2g/digest.txt` (sha256 cb442c43...), cups game, beats 129-256, seeds 1-3:
+  K1 (gates fixed) 33.73, 33.72, 33.72%; K2 (signed start) 33.84, 34.09, 33.82%; K12 (both) 34.07, 34.07, 33.71%;
+  K3 (ChatGPT's link kept, read through a centred pair with one learned sharpness) 100.00, 100.00, 48.34%.
+  All four marks fail; M3 by one seed.
+- K3 on seeds 1 and 2: right on every beat of 200 streams of 2,048 beats; chance with the loop cut. K3 on seed 3:
+  100.00% on beats 1-32, 99.91% on 33-64, 91.37% on 65-128, 48.34% on 129-256: it learned a state that fades.
+- Predictions: M1 15, M2 15, M12 30, M3 55%; at least one arm on at least one seed 75% (held).
+- What it changes: with all three freedoms taken away our own forward pass learns the cups on two seeds of
+  three, for the first time on more than one. One or two freedoms taken away do nothing. The fixed rule for "no
+  arm passes" (rule 4) did not foresee a partial result; its sentence that the freedoms are not the reason is
+  not claimed. K3 differs from K12 in two things (tie; learned sharpness), not separated here. E1 of CS2e is
+  still the only cells-only network passing on every seed.
+- For anyone building on it: ChatGPT's cell is a special case of the cell in layered.py (link g(1 + t s) = g(1 + t)
+  on the rising gate and g(1 - t) on the falling gate). Selftest 2 of `circuit_state2g.py` checks it.
+- Files: `results/circuit_state2g/README.md`, `digest.txt`. Result files and logs are on the rented machine.
+
 ## CJ1b: does a planner practised at the world's pace make the pair pass?     14 Dec 2026, 17:48 UTC   status: running
 - Pass marks: `pass_marks_cj1b_slow_planner.txt` (17:47 UTC; NOTE 1 after the start, before any result).
 - What is running: `draw_wish.py all --slow` from 17:48:39 UTC. The planner LF, seeds 1-3, practised by CS3's code
@@ -28,7 +50,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Files: `results/draw_wish/README.md`, `digest.txt`, the samples. Planners and result files are on the rented
   machine.
 
-## CS2g: which of our cell's freedoms keeps it from the cups game?     14 Dec 2026, 17:28 UTC   status: running
+## CS2g: which of our cell's freedoms keeps it from the cups game?     14 Dec 2026, 17:28 UTC   status: registered and started (result in the entry of 18:07 UTC)
 - Pass marks: `pass_marks_cs2g_freedoms.txt` (17:13 UTC, before the script; NOTE 1 after the start, before any
   result). Run because CS2f's rule 3 applied.
 - The idea: ChatGPT's cell is our cell with three freedoms taken away. Its link g(1 + t s), with s the difference

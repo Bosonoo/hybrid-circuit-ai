@@ -1,0 +1,24 @@
+CS2g (circuit_state2g.py; pass_marks_cs2g_freedoms.txt): which of our cell's freedoms keeps it from the cups game?
+Per cent of beats with the right state, by band of beats, on 200 fresh streams of 256 beats (bench seed 7); CS1's cups game; 6000 updates of CS1's practice.
+'start', 'end': how much of what the loop holds survives one beat (spectral radius), before and after practice. 'cut': the loop cut, beats 129-256.
+'long': 200 fresh streams of 2048 beats, per cent right on beats 1025-2048; 'whole': streams right on every beat. 'trained': numbers that practice changes.
+
+arm seed trained  start    end   1-32  33-64 65-128 129-256     cut    loss <0.05 at    long whole s/update  what
+K1     1  86,647  0.889  0.000  42.94  34.02  34.56   33.73   33.62  0.9480        -   33.34     0    0.356  gates fixed
+K1     2  86,647  0.751  0.000  42.86  34.02  34.55   33.72   32.65  0.9643        -   33.34     0    0.354  gates fixed
+K1     3  86,647  0.845  0.116  46.11  34.02  34.55   33.72   34.20  0.9009        -   33.34     0    0.350  gates fixed
+K2     1  87,295  1.083  0.079  45.92  33.88  31.79   33.84   33.27  0.8842        -   33.52     0    0.383  signed start
+K2     2  87,295  1.094  0.000  42.22  32.88  31.89   34.09   33.51  0.9377        -   33.46     0    0.379  signed start
+K2     3  87,295  0.948  0.072  44.00  33.64  34.32   33.82   33.59  0.9191        -   33.42     0    0.380  signed start
+K12    1  86,647  1.083  0.000  42.23  32.88  31.87   34.07   32.66  0.9429        -   33.46     0    0.354  signed start and gates fixed
+K12    2  86,647  1.094  0.006  46.61  32.78  31.95   34.07   32.88  0.8604        -   33.43     0    0.350  signed start and gates fixed
+K12    3  86,647  0.948  0.000  46.22  34.00  34.55   33.71   32.79  0.8974        -   33.34     0    0.344  signed start and gates fixed
+K3     1  65,359  1.083  0.521 100.00 100.00 100.00  100.00   33.44  0.0114     4100  100.00   200    0.363  ChatGPT's link kept, centred pair with one sharpness
+K3     2  65,359  1.094  0.374 100.00 100.00 100.00  100.00   34.16  0.0025     2800  100.00   200    0.365  ChatGPT's link kept, centred pair with one sharpness
+K3     3  65,359  0.948  0.346 100.00  99.91  91.37   48.34   33.68  0.0022     2700   32.68     0    0.368  ChatGPT's link kept, centred pair with one sharpness
+
+MARKS (each on every one of seeds 1-3; at least 90% on beats 129-256)
+  M1  K1 (gates fixed), FAR [33.73, 33.72, 33.72]: FAIL (0 of 3 seeds at 90% or more)
+  M2  K2 (signed start), FAR [33.84, 34.09, 33.82]: FAIL (0 of 3 seeds at 90% or more)
+  M12 K12 (signed start and gates fixed), FAR [34.07, 34.07, 33.71]: FAIL (0 of 3 seeds at 90% or more)
+  M3  K3 (ChatGPT's link kept, centred pair with one sharpness), FAR [100.0, 100.0, 48.34]: FAIL (2 of 3 seeds at 90% or more)

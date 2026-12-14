@@ -54,3 +54,9 @@ No arm is run again with other settings under these marks. There is no declared 
 COST
 18 runs on processors, on the machine already rented and already kept on for CJ1b: 12 to 40 minutes each, side by
 side. About 10 cents, and no more machine time than CJ1b already needs.
+
+NOTE 1 (5:11 am Sydney time, 18:11 UTC, 15 December): NOT RUN
+CS2g ended at 18:07 UTC with its mark M3 failing: K3 scored 100.00, 100.00 and 48.34% on beats 129-256 of the
+cups (CS2g, NOTE 2). The condition written above is not met, so nothing was run under these marks and nothing
+will be. circuit_state2h.py was written after these marks and its selftest passes (commit 257c024); it has
+trained nothing. Its questions stay open. If they are taken up it will be under a new file of pass marks.

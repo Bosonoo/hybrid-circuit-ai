@@ -1,0 +1,96 @@
+PASS MARKS AND PREDICTIONS: CS2i, the tied link: its other jobs, the seed that fades, and the tie or the sharpness (circuit_state2i.py)
+Written Tuesday 15 December 2026, 5:21 am Sydney time (14 December, 18:21 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_state2i.py does not exist yet. circuit_state2h.py exists (commit 257c024), passes its selftest
+and has trained nothing.
+
+WHY, AND WHAT IS DIFFERENT FROM CS2h
+CS2h was registered at 17:54 UTC to run only if CS2g's mark M3 passed. M3 failed by one seed (K3 scored 100.00,
+100.00 and 48.34% on beats 129-256 of the cups), so CS2h was not run. Its questions are still worth asking,
+because K3 did learn the cups on two seeds, and the third seed raises a new one. They are taken up here under new
+marks. What has changed since CS2h's marks were written: I now know K3's test scores on the cups. I knew then that
+it was learning in practice. For CS2h's 18 runs the arms, the marks and the rules for what they decide are copied
+from CS2h without change, and the chances I gave then stand beside the ones I give now.
+New here is the seed that fades. On seed 3, K3 was right on every beat inside the practised length (32 beats) and
+then lost the ball's place: 99.91% on beats 33-64, 91.37% on beats 65-128, 48.34% on beats 129-256. Practice
+starts every stream from rest and stops it after 32 beats, so nothing in practice ever asks the circuit to hold
+its state for longer than that. The always-on machine this is for will never be put back to rest.
+
+ARMS
+Part A: CS2h's 18 runs, made and run by circuit_state2h.py's own code (seeds 1-3).
+On the cups game, 6,000 updates, CS1's practice:
+  T1   Free links, one sharpness: K12's start and its four free conductances a link, with the gates read as in K3
+       (a matched pair at a fixed centre, one learned sharpness a cell).
+  T2   Tied links, sharpness held: K3 with its sharpness not trained.
+On CS1's other three tasks (LATEST, TOGGLE, COUNT3), 2,000 updates, CS1's practice and test:
+  K3   as in CS2g, built for each task by the same rule.
+On CS3's planner task, CS3's practice (2,000 updates) and CS3's two tests:
+  K3   built the same way for 11 lanes and 6 answers.
+Part B: the seed that fades (new). Cups game.
+  KX   K3 exactly as in CS2g: the same network, the same 6,000 updates from rest. It is tested ('before'). Then
+       two copies of that one network each get 2,000 more updates at the rate practice ended on (0.002, held
+       there, a new Adam), and each is tested again:
+       'carry'  practice in a continuing stream. Still 64 streams of 32 beats an update, but the circuit is not
+                put back to rest between updates. At each update a stream is carried on with a chance of 3 in 4
+                (the circuit starts from the voltages it ended the update before with; no learning signal is passed
+                back across the join) or replaced by a fresh stream from rest with a chance of 1 in 4. No stream
+                runs longer than 16 updates (512 beats).
+       'rest'   the control: the same number of further updates, every stream from rest, as before.
+       Seeds 1-3 are marked. Seeds 4-6 are run the same way and reported, to see how often K3 fades.
+  The tests are CS1's without change: every stream from rest, 256 beats; and the long test of 2,048 beats.
+  Each KX run keeps its network after the 6,000 updates in a scratch folder on the rented machine, outside the
+  repository, so that a later test need not train it again. No network goes into the repository.
+
+RUNS (24): 6 KX (10,000 updates each), T1 and T2 on the cups (6), K3 on three tasks (9), K3 on the planner task (3).
+
+MARKS (each on every one of seeds 1-3; on the cups, beats 129-256 of CS1's test)
+  A1   T1 scores at least 90% on the cups.
+  A2   T2 scores at least 90% on the cups.
+  KK   K3 scores at least 90% on beats 129-256 of each of LATEST, TOGGLE and COUNT3.
+  KP   K3 is right on at least 90% of beats in NORMAL (beats 129-256) and in SLOW on the planner task (CS3's
+       mark for a planner arm).
+  C0   A check that the bench is valid, not a result: KX 'before' gives CS2g's K3 scores again, to within 2 points
+       on each seed (100.00, 100.00, 48.34).
+  C1   After 'carry', KX scores at least 90% on the cups.
+  C2   After 'carry', KX is right on at least 90% of beats 1,025-2,048 of the long test.
+Reported, not marked: every band, the loop cut, the long test, whole streams, the first update with the loss under
+0.05, whole shapes on the planner task, 'rest' on every seed, everything on seeds 4-6, and during 'carry' the share
+of practice beats right on streams that have run 4 updates or more.
+
+PREDICTIONS (my chance that the mark holds on every seed; for Part A, what I wrote at 17:54 UTC and what I think now)
+  A1   then 25%, now 20%.
+  A2   then 70%, now 40%: K3 itself held only two seeds of three, and T2 is K3 with one thing less to learn with.
+  KK   then 75%, now 65%.
+  KP   then 70%, now 60%.
+  C0   85%: the same code, seeds and machine, one thread; it should come out the same to the digit.
+  C1   65%.   C2   50%.
+  The control: 'rest' leaves seed 3 under 90% on beats 129-256: 75%.
+  Seeds 4-6: my guess is that K3 'before' holds the cups (90% or more) on 2 of the 3, and after 'carry' on all 3.
+
+WHAT THE RESULT DECIDES (fixed now; rules 1 to 4 are CS2h's, word for word)
+1. A2 passes and A1 fails: the tie is what our cell lacked. Learned sharpness is not needed for the cups.
+2. A1 passes: free links learn the cups once the gate has a fixed centre and one sharpness. The tie is not
+   needed, and that smaller change is the one to adopt.
+3. Both fail: the tie and the learned sharpness are needed together, as in K3.
+4. KK and KP both pass: the tied link (K3) becomes the loop circuit's link in the next tests of the planner and
+   the hand, since it then does everything the loop did and the cups as well. If either fails, K3 is kept as the
+   way to hold state like the cups, and is not put into the planner or the hand until that is understood.
+   (A2 and A1 were written when I expected K3 to pass on three seeds. K3 passed on two, so an arm that passes on
+   two seeds of three is level with K3 and is reported so; rules 1 to 3 still go by the marks.)
+5. C1 and C2 pass and 'rest' leaves a seed under 90%: the fading comes from how the circuit was practised, not
+   from the cell. A circuit that has to hold state is from then on practised in a continuing stream, the planner
+   and the one-circuit step included, and K3 with that practice is the first network in our own forward pass to
+   hold the cups on every seed.
+6. C1 passes and C2 fails: the state is held for as long as practice showed it and no longer. The cell is still
+   not at fault; the next step would be longer continuing streams.
+7. C1 fails: a spell of continuing practice does not cure the fading. If seed 1 or 2 falls under 90% after it,
+   it does harm and is not used.
+8. C1 passes and 'rest' also brings every seed to 90%: the cure is more practice at a low rate, not the carrying,
+   and rule 5's change to practice is not adopted on this evidence.
+9. C0 fails: said plainly; C1 and C2 are then judged on this run's own networks, and the comparison with CS2g's
+   numbers is dropped.
+No arm is run again with other settings under these marks. There is no declared revision.
+
+COST
+24 runs on processors, on the machine already rented. It is on for CJ1b until about 19:20 UTC; these runs should
+end at about 20:05 UTC, so about 45 minutes more machine time: about 10 cents, inside the owner's "up to USD 10
+more" of 1:35 am.

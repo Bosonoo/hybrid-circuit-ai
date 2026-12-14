@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HX — does it carry a particular idea between internal steps?   2026-12-14 20:11:44 UTC   status: registered
+
+- [Intervention and predictions](round2/pass_marks_HX.txt). Before any H1 score, reserve two fresh tests on all six unrevised H1 files. Read out each intermediate word without fitting anything. Exchange just the current reading at one step of the reasoning process between paired histories. Cut the learned recurrent carry and the designed occupancy input separately. Distinguish repeated use of the learned connections from the learned voltage dynamics.
+- H1 on the same machine began 20:06:58 UTC. I1R's last fit ended 20:06:35 UTC. All twelve I1R artifacts matched locally. All six K1 packages are present. Hidden Python and command launcher checks worked for C1 as well as G1. The parity report awaits final I1R scoring.
+
 ## H1 — start on all six I1R endpoints   2026-12-14 20:06:30 UTC   status: next
 
 - Use the earlier registered code and marks with the disclosed pen correction. Transfer and imports confirmed. Require matching metadata on all six full-length I1R checkpoints and a preflight on real inputs from the lesson generator before starting. No score used for the choice. Keep evaluation local.

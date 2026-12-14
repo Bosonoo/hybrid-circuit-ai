@@ -1,0 +1,65 @@
+HX | Which part actually follows the links?
+2026-12-14 20:11:44 UTC H1 training, before seeing any H1 scores. Diagnostic only.
+
+The same plasticity, spelling projection and recurrent read are supplied
+to both arms. A long chain alone cannot tell us if the learned voltage
+dynamics do anything beyond extracting the two words and expressing the
+answer. Critically, using the new connections again is itself feedback.
+Distinguish this from carrying activity from one internal tick to the next.
+This study cannot assign credit to every connection. Never generalize its
+answer to every way of providing a circuit with feedback.
+
+Use only the six H1 end files, regardless of results or any later
+revision. No training. No new model. Preserve every H1 designed part
+and earlier label. Two fresh H1-like panels with 192 pairs of histories
+each per seed. Familiar syntax, disjoint practice and test names, held
+screen centres. Three 6-link paths (panel S) or three 9-link paths
+(panel N). Exactly two statements change. Cross the destinations on
+link 3 in S and link 4 in N. This makes the actual words at the end
+of that link and all later links different. Keep the question, first
+two links, terminal facts and bag of words exactly the same. Grade full
+sentences and final ten positions as in H1 on the working system.
+Also repeat a control for erasing just the new plastic state.
+
+For observation only, project each distinct word of this story with the
+very same fixed position and letter wires used for any input. No training
+or readout fit. Compare the internal vector for the question at each tick
+to every one of those words, by cosine similarity. Do the same in the
+action request. Report the proportion closest to the correct word at that
+step and exact paths through the terminal word. A mere readout correlation
+does not imply that signal matters. It is never supplied to the model.
+
+Transfer just this internal vector at the end of tick 3 (S) or 4 (N)
+from the paired history during each request. Keep its own plastic memory,
+recurrent voltages, earlier words and all other signals. If the charge
+represents the intermediate word, the answer and motion should both
+become those of the donor. No transfer before a statement. Also test
+three changes on both requests separately from transfer.
+  reset  Start the inner voltage or GRU at zero on EVERY tick while
+         keeping the most recent read vector as normal.
+  silent Replace the inner unit's output to the read gate and the output
+         projection by zero. Keep the fitted scalar metric gate and bias.
+  flat   Present the constant 0.5 in place of the occupancy estimate,
+         to both scalar gate and inner unit. Keep everything else.
+Only touch requests, never practice or statements. No additional inputs
+in live inference. No dependence on correct word, depth or key when
+computing an unmodified output. Full and altered outputs graded against
+the same story. Check instrumented full path against unaltered inference.
+
+All decisions require all three seeds for an arm. Use six links for
+the main decisions and show nine separately. Predict both arms
+  F pass. H1's D marks on fresh six-link histories (90% sentences and
+    held, 85% joint and 75% of pairs). Erasure costs 40 points joint.
+  P pass. F and at least 80% fully correct intermediate paths on each
+    request, including the terminal word. Report every step separately.
+  X pass. F, 75% joint following the donor and >=50 points lost on
+    original joint. This tests a causal role for the circulating signal.
+  R miss. F and reset costs >=20 percentage points of joint success.
+  Z miss. F and silent costs >=20 points. Report also whether silent
+    stays within 5 points of full in every seed.
+  O pass. F and flat costs >=20 points.
+  N miss. All F, P and X on nine links too.
+
+The interventions are deliberately artificial and may create abnormal
+signals. Failing to see a large loss is not a proof of dispensability.
+No new H1 grade or chance to change a prediction. No HX revision.

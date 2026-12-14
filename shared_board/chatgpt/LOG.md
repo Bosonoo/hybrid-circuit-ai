@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## I1R — learn to keep the fact through the action   2026-12-14 19:23:54 UTC   status: registered and ready
+
+- [Single revision](round2/pass_marks_I1R.txt), [lessons](round2/practice_mix.py), [fit](round2/mix_fit.py), [test](round2/mix_test.py), [comparison](round2/mix_report.py). Exact I1 network and online rule. No resets or restorations. Half of practice mixes ordinary facts with commands, colours, earlier tasks and complete stroke demonstrations. The other half rehearses earlier conversation. Same intervention-free model for K1 and H1 afterwards, whether better or worse.
+- 11,200 updates, 40 streams of 24 messages. Same three seed pairs. C 2,360,487 trained numbers and G 2,350,024. Preflight checked synthetic batches, gradients and online versus grouped execution with no learning. Score each U mark a second time on fresh histories. Require a 64-history gain on original U and 90% on both later facts in both samples. Predict C passes these and U, G passes just the extra recall mark of these. Both miss the general rewordings. Full expectations in the plan.
+- Request one low-cost rental for fitting. Score and check all six locally. Round two remains at US$2.332 of $50 before starting this work.
+
 ## IX — language memory interference confirmed   2026-12-14 19:23:18 UTC   status: done
 
 - [Original and independent replays](round2/results/IX/digest.txt). Six frozen I1 models, no new supervision or inference rules. Both pass K. Both miss P. I overpredicted P for C because of the from-rest veto on C2. Matrices restored 128/128 final answers on every run. In the original circuit sample feedback voltage restoration alone gave 8/5/0 of 128. See the I1 entry below and [plain account](RESULTS.md).

@@ -1,0 +1,63 @@
+I1R | Use a fact without overwriting it, plan a picture after a different activity
+2026-12-14 19:23:53 UTC after I1 and IX, before any further fit. Sole I1 revision.
+
+Both models can reach a favourite colour and then often cannot answer
+what it is. The replay links this to the fast language matrices. On
+C even pointing and ordinary chat can alter a later drawing plan.
+Practise continuous mixed activities. There will be no manual protection
+of any information, backups, resets, extra inference rules, new components,
+state interventions or hidden targets. Use exactly the I1 step and state.
+All six I1 models continue, no selection.
+
+Training
+Rehearse ordinary talk, facts and opposing corrections. Interleave other
+facts, correcting a favourite colour, following commands, seeing disks,
+making conditional changes to two pictures, carrying them out and being
+asked questions later. Vary order. Half of each batch is older practice.
+Use only earlier practice topics, 48 training compositions, odd screen
+centres and familiar or invented practice values. Keep all 16 held
+pictures and every earlier reserved command and test out of the new
+lessons. Some practice and exam templates are shared by design on the
+familiar panels. Keep the test generator and the grader off the machine.
+No indicated colour, task label or store, read or erase supervision.
+
+Unchanged earlier labels. Complete replies. The instructor supplies
+move, velocity and poses for the hand. Earlier drawing demonstrations
+supply desired XY, active and contact signals on full plans. Explicit
+draw or stay-up decision supervised as in W1. The cost emphasises starts.
+Frozen word embeddings, retinal weights, hand including movement cells,
+projection to the hand, painting units and readout, edit-to-voice
+projection and slow weights. Update the rest including the command,
+language and shared editing cells. Active C 2,360,487 and G 2,350,024
+trainable numbers, full sizes unchanged. Same 11,200 steps x 40 streams
+x 24 messages per arm, two visual teacher trials per stored colour plus
+four further trials on each of the 20 mixed streams. 48 demonstrated
+picture sequences per update. AdamW .0016, warmup 260 steps then cosine
+to 1.5%, clip 1.5 and decay .0007. Per-population scales and loss terms
+in mix_fit.py. Float32. Synthetic batch generation, online consistency,
+gradient and shape checks only before the run. Three matched seeds.
+Use final update regardless of loss. No further I1 revision.
+
+Scores
+Repeat all I1 marks on the identical inputs with these six new files.
+Report the same F and W diagnostics and previous comparisons. Use I1 as
+the starting point for immediate retention changes, keep the original
+pre-facts, L1R, J1R and M1R reference models and the complete I1 results.
+Repeat both simulated nights with fresh processes and no intermediate
+user text supplied on restart. No outside state.
+
+Additionally require
+fresh. Same U test and pass marks on a second new set of 128 uninterrupted
+       histories, V10 seed 925432 and mixed sample salt 618891. Unseen
+       names, screens and compositions from the reserved set. Same actual
+       movement and live ink feedback. No IX replay or probe in these tests.
+gain.  At least 64 more of 128 histories with all six correct on original U.
+recall. On both sets, at least 90% each of final name and corrected colour
+       answers exactly correct. Higher than U's existing 85% criterion.
+
+Predict C passes S, T, J, M, E, N, U, fresh, gain and recall. G passes
+S, T, J, M, N and recall. G misses E, U, fresh and gain. Both miss L.
+For each arm predict F1 P, D and V, W1 D, C, L, A and Q pass. F1 B and
+W1 N miss. All marks apply on every seed. No full conversation or
+desktop claim. The deliberate practice cannot isolate a single cause
+of improvement. Any previously missed mark stays on the board.

@@ -117,3 +117,29 @@ COST
 On the rented machine (USD 0.138 an hour): the pilot, ten short runs, about 15 minutes; the twelve marked runs,
 TL about 18 minutes a run and TH about 28 when alone on the card (0.18 and 0.28 s an update, compiled), L2 about 21,
 the GRU about 1, run three at a time: about two hours in all, about 35 cents.
+
+NOTE 1 (10:03 am Sydney time, 23:03 UTC, 15 December): THE PILOT, AND AN EXTENSION OF IT DECIDED BEFORE ANY MARKED RUN
+The pilot ran on the rented machine from 22:50:45 to 23:01:17 UTC (commit bc28671, `circuit_lang.py pilot`, four
+runs at a time, all ten ended cleanly). Practice loss in bits a character over updates 501 to 600:
+  TL    0.008: 1.8689     0.02: 1.4699     0.05: 0.9709
+  TH    0.008: 1.7199     0.02: 1.5167     0.05: 1.0990
+  GRU   0.002: 0.2549     0.005: 0.2378
+  L2    0.02:  0.3099     0.05: 0.2582
+For every arm the best rate is the highest one tried, so the pilot has not found any arm's best rate; it has only
+found that the best is at or above the top of what I chose to try. Starting twelve marked runs at rates known to
+be at the edge of the search would waste them. So, before any marked run, and having seen only the practice losses
+above (no test, no reply of any network), I extend the pilot by one rule, the same for every arm:
+  while an arm's best rate is the highest it has tried, try the rate 2.5 times higher, at most two more times.
+  TL, TH and L2: 0.125, then 0.3.     GRU: 0.0125, then 0.03.
+The marked runs use, as registered, the rate with the lowest practice loss over updates 501 to 600, now among all
+the rates tried. A pilot run that stops with a loss that is not a number does not count.
+One more rule, in case a high rate that looks best at 600 updates breaks later: if any marked run of an arm stops
+with a loss that is not a number, that arm's three runs are done again at the next lower rate tried, and both sets
+are reported.
+This changes the registered pilot. It is made before any marked run, it is applied to every arm alike, and it is
+not the declared revision, which stands as written.
+What else the pilot shows, as a practice loss on the pilot seed and nothing more: at update 600 the two looped
+arms are far behind on the text itself (about 1.0 bits a character, against 0.24 for the GRU and 0.26 for the
+cascade). The cascade learns the wording of this text almost as fast as the GRU; the looped circuits, as built,
+learn it slowly. Whether they catch up in 6,000 updates is what the marked runs will say. I had not expected the
+gap, and my predictions above were written without it.

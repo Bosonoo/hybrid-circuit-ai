@@ -1,0 +1,76 @@
+PASS MARKS AND PREDICTIONS: C3b, a front end for the first ticks of a stroke (vision_trace_lean_b.py)
+Written Monday 14 December 2026, 10:20 pm Sydney time (11:20 UTC), by Claude (an AI assistant made by Anthropic).
+The script does not exist yet and nothing of C3b has run. C3's six pixel-trained runs are a quarter of the way
+through and have no result; C3b does not touch them, their script or their front ends.
+
+WHY (what is known as this is written; all from files on the rented machine)
+T0, C3's test of CH2's nine toy-trained networks on the pixel lanes with no further training, is in C3's digest
+(sha256 b13aab15..., 09:50 UTC). All nine cover 0.93-0.95 of the path in the median, and all nine cover the same
+share of each shape as the hand-written controller does: triangles about 0.68, zigzags 0.65, squares 0.90. Strokes
+started and finished: G 54.59, 53.22, 56.65%; L0 5.31, 7.69, 19.92%; LB 0.00% on every seed.
+c3_diag.py (written after T0; it scores nothing) then followed the hand-written controller stroke by stroke, 100
+streams, 430 strokes:
+  - Five ticks into its ink the hand was on the last half of the path, not the first, for 22.4% of rings, 42.4% of
+    squares and 58.8% of triangles, and for 0-3.6% of the open shapes. None of those strokes ended properly.
+    These three shapes end a few pixels from where they start, so two clean branches of guide lie by the start.
+  - Every one of the 129 mid-stroke lifts came on a tick when the lanes said "finished". At the last tick of the
+    135 unfinished strokes WAY said "finished" on 95.6%, with 33.6 px of path truly left in the median.
+  - What-if runs, with the canvas's own truth put in place of one reading (a diagnosis only):
+      "finished" and the path left from the canvas:              started and finished 62.33% (63.02% without)
+      the teacher's direction for the first 5 pen-down ticks:    81.88%  (triangles 2 -> 67%, squares 36 -> 81%)
+      both:                                                      81.24%
+So the reading that loses the strokes is the first direction. A wrong "finished" is what follows from it: the hand
+goes round the wrong way, comes back to a start with everything inked, and that does look finished.
+
+WHAT C3b IS
+C3's lanes with one more small front end, START, and a short hold. Nothing else changes; C3's script is imported
+as it stands.
+  START   From the sharp eye, on the tick the pen first comes down on a fresh start square: which way the stroke
+          sets off (a unit vector). The same kind of net as WAY (three convolutions and one linear layer). Trained
+          alone on start frames made directly: a guide placed as V10 places it, the staged display as it is right
+          after the press, the hand anywhere within 2 px of the start, and the teacher's direction as the answer.
+          1,500 updates of 256 frames, V10d's mix of shapes.
+  HOLD    For the first 5 pen-down ticks of a stroke the "which way" lanes carry START's direction on the first
+          tick, and after it WAY's direction whenever that does not point back against the hand's own heading
+          (else the heading is kept). The "path" lane is on and "end shown" is off for those ticks.
+START has no memory and sees one frame. The hold is kept in the lane code, as the slot is; in v1 a hold cell would
+keep it.
+A limit known beforehand: the staged display's start square is 4 x 4 px and the smallest triangles end 2.1 px from
+their start, so for those the end of the path touches the square as its beginning does, and one frame cannot say
+which is which.
+
+MARKS
+  F1   On 4,000 fresh start frames, every shape equally often, START points the right way (cosine above 0.5 with
+       the teacher's direction) on at least 95% of the frames of each open shape (line, arc, corner, zigzag), at
+       least 90% of rings and of squares, and at least 70% of triangles.
+  F2   On the same frames START is right more often than WAY for rings, for squares and for triangles.
+  H    CH2's hand-written controller on C3b's lanes starts and finishes at least 75% of strokes (c3_diag.py, 100
+       streams of the bench; 63.02% on C3's lanes, 81.88% with the teacher's direction for five ticks).
+  T    CH2's three GRUs, trained on the toy only, each start and finish at least 65% of strokes on C3b's lanes
+       (V10's bench, 200 streams; 54.59, 53.22 and 56.65% on C3's lanes).
+Reported, not marked: each shape's numbers; L0 and LB of CH2 on C3b's lanes; where strokes are still lost.
+
+MY CHANCES, BEFORE ANYTHING HAS RUN
+  F1 55%   F2 85%   H 50%   T 45%
+Guesses: START right on 99% of open shapes' frames, 93% of rings, 92% of squares, 75% of triangles; the
+hand-written controller 76% started and finished, triangles 45% lifted at the end; the GRUs 66%.
+
+WHAT FOLLOWS (fixed now)
+  1. H passes: C3b's lanes are the ones to train on pixels next. That round (six runs, about five machine-hours)
+     is NOT started tonight: it cannot end inside the ten hours the owner approved for the rented machine. It is
+     put to the owner as a decision.
+  2. F1 passes and H fails: the hold is the weak part. Say so; no second design tonight.
+  3. F1 fails: one frame at the press does not carry the direction for that shape. Then either the display has to
+     show which way a guide runs, or the pet has to know it itself, as it does when it draws from a wish (CH3).
+  ONE DECLARED RERUN: if F1 fails, START is trained once more for three times as long (4,500 updates), nothing
+  else changed, and the marks are read on that.
+Whatever happens here changes nothing in C3: its marks are read on its own runs with its own lanes.
+
+SELFTEST (before H and T)
+  1. START's quality on fresh frames (F1 and F2 are read from this).
+  2. On 400 ticks of practice streams C3b's lanes equal C3's on every tick outside a stroke's first 5 pen-down
+     ticks, and stay within 0 to 1.
+
+FILES
+  vision_trace_lean_b.py (to be written), c3_diag.py --variant b, results/trace_lean_b/; START's weights beside
+  the repository as trace_start_front_s1.pt. Runs on the rented machine, a few minutes of two to four processors.

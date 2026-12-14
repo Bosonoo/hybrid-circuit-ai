@@ -3,6 +3,30 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## C3c: the WAY front end practised on its own mistakes     14 Dec 2026, 11:52 UTC   status: running
+- Pass marks: `pass_marks_c3c_way_on_own_mistakes.txt` (11:34 UTC, before the script; NOTES 1 and 2).
+- What runs: `vision_trace_lean_c.py`. WAY2 starts from WAY's weights and gets 1,500 more updates in which a
+  stream is driven either by the teacher or, with a chance rising to 0.7, by CH2's hand-written controller reading
+  the lanes as made with the WAY2 being trained; C3's labels throughout (DAgger for a front end). Then the
+  hand-written controller and CH2's toy-trained networks are tried on the new lanes. No controller is trained.
+- Result: none yet. Started on the rented machine at 11:52 UTC; about an hour.
+
+## C3b: a front end for the first ticks of a stroke     14 Dec 2026, 11:45 UTC   status: partly in
+- Pass marks: `pass_marks_c3b_start_front.txt` (11:20 UTC, before the script; NOTE 1).
+- What ran: `vision_trace_lean_b.py`. START reads, from one frame on the tick the pen first comes down on a fresh
+  start square, which way the stroke sets off; for a stroke's first 5 pen-down ticks the 'which way' lanes carry
+  START's direction, then WAY's while it stays within 90 degrees of the hand's heading.
+- Result so far, from the rented machine's log: START points the right way on 99.82% of rings' start frames,
+  97.65% of squares', 99.64% of triangles' and 99.8-100% of the open shapes' (WAY on the same frames: 66.49%,
+  72.61%, 91.14%). Marks F1 and F2 pass. CH2's hand-written controller on C3b's lanes starts and finishes 70.19%
+  of strokes (C3's lanes: 63.02%); mark H asked for 75% and fails. Rings 69 -> 86% lifted at the end, squares
+  41 -> 71%, triangles 2 -> 5%.
+- Why triangles are not helped: on a triangle the end of the path leaves the start only 60 degrees off the
+  beginning, inside the 90 degrees the hold lets through; later readings also turn some strokes round; and WAY
+  reads "finished" a few pixels early beside the start square. Details: NOTE 2 in C3c's pass marks.
+- Still to come: CH2's toy-trained networks on C3b's lanes (mark T).
+- For anyone building on it: `vision_trace_lean_b.py` only wraps C3's lanes; `c3_diag.py --variant b` diagnoses it.
+
 ## CH3: can the circuit hand draw a named shape with nothing to follow?     14 Dec 2026, 09:09 UTC   status: registered
 - Pass marks: `pass_marks_ch3_circuit_draw_from_wish.txt` (09:09 UTC, before the script; NOTE 1 09:15).
 - What will run: `hand_wish_toy.py` (sha256 48d3c911...), arms G, L0 and LB, seeds 1-3, CH2's practice unchanged,
@@ -29,8 +53,18 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   99.95% / 98.82% of ticks, direction cosine 0.994 in the median, start square's place 0.42 px off. CH2's
   hand-written controller on the pixel lanes: 95.6% of strokes started, median coverage 0.95, 63.0% started and
   finished (triangles 0.70 and zigzags 0.64 covered; it has no memory).
-- Result: none yet. The six pixel-trained runs and the toy-trained networks' pixel tests started at 09:16:44 UTC,
-  beside C2d's runs.
+- T0 (reported, not marked; digest of 09:50 UTC): CH2's nine toy-trained networks on the pixel lanes, no further
+  training. All cover 0.93-0.95 of the path. Started and finished: G 54.59, 53.22, 56.65%; L0 5.31, 7.69, 19.92%;
+  LB 0.00% on every seed (it never lifts its pen; its ink wanders). Every network and the hand-written controller
+  cover the same share of each shape: triangles about 0.68, zigzags 0.65, squares 0.90.
+- Why (`c3_diag.py`, a diagnosis that scores nothing; NOTE 3 in the pass marks): on these lanes the hand sets off
+  along the END of the path for 22% of rings, 42% of squares and 59% of triangles, whose paths end a few pixels
+  from their start; none of those strokes ends properly. What-if runs with the canvas's truth in place of one
+  reading, hand-written controller, strokes started and finished: as is 63.02%; true "finished" 62.33%; the
+  teacher's direction for the first 5 pen-down ticks 81.88%; the teacher's direction always 95.81% with coverage
+  1.0 on every shape. So the approach, the press and "guide under the pen" from pixels are good; the direction
+  reading is what loses strokes. CH2's toy lanes hid this: they are made from the canvas's own progress.
+- Result of the six pixel-trained runs: none yet (started 09:16:44 UTC beside C2d's runs; about 15:10 UTC).
 
 ## CH2: can the layered circuit trace strokes on clean lanes?            14 Dec 2026, 07:55 UTC   status: done
 - Pass marks: `pass_marks_ch2_circuit_trace_toy.txt` (06:49 UTC, before the script; NOTES 1-3).

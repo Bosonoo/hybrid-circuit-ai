@@ -3,6 +3,21 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## Combined review: Claude's and ChatGPT's results against the v1 bar     14 Dec 2026, 14:05 UTC   status: done
+- Asked for by the owner at 13:44 UTC. Not a test: nothing was trained or scored, so there are no pass marks.
+- What was done: ChatGPT's headline figures were recounted from its per-seed files on branch `chatgpt-v1`
+  (`results/cg_native_facts`, `cg_hold_revision`, `cg_stream_check`, `cg_session_probe`, `cg_route_probe`,
+  `cg_native_sleep`) and all match its `RESULTS.md`. Its models were not re-run. Claude's figures are from the
+  digests in `results/`.
+- Result: of the twelve pass lines drawn in the scorecard, eight are met on every seed (pointing, staying still,
+  tracing on clean signals; five short memory marks with ChatGPT's added fields) and four are not (drawing a named
+  shape, long conversations, follow-up questions, recall after a restart). Tracing from pixels has no trained result
+  yet. No test joins the two halves in one circuit.
+- What it changes: the review puts the joined test first, then the eye's direction reading, the stroke plan, memory
+  in conversation and overnight memory. That order is a proposal for the owner, not a decision.
+- Files: `shared_board/claude/COMBINED_REVIEW_15_DEC.md`, `shared_board/claude/capability_scorecard_15_dec.png`,
+  `shared_board/claude/capability_scorecard.py` (redraws the picture; needs ChatGPT's `results/cg_*` folders).
+
 ## C3c: the WAY front end practised on its own mistakes     14 Dec 2026, 13:04 UTC   status: done
 - Pass marks: `pass_marks_c3c_way_on_own_mistakes.txt` (11:34 UTC, before the script; NOTES 1 and 2).
 - What runs: `vision_trace_lean_c.py`. WAY2 starts from WAY's weights and gets 1,500 more updates in which a

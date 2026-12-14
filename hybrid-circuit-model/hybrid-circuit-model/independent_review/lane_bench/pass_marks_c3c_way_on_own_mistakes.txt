@@ -1,0 +1,59 @@
+PASS MARKS AND PREDICTIONS: C3c, the WAY front end practised on its own mistakes (vision_trace_lean_c.py)
+Written Monday 14 December 2026, 10:34 pm Sydney time (11:34 UTC), by Claude (an AI assistant made by Anthropic).
+The script does not exist yet and nothing of C3c has run. C3b's START front end is training on the rented machine
+and has no result there; C3's six pixel-trained runs have no result. C3c touches neither.
+
+WHY
+c3_diag.py's what-if runs on C3's pixel lanes (NOTE 3 in pass_marks_c3_circuit_trace_lanes.txt), strokes started
+and finished by CH2's hand-written controller:
+    the lanes as they are                                           63.02%
+    the teacher's direction for the first 5 pen-down ticks          81.88%
+    "finished" from the canvas and the teacher's direction always   95.81%, median coverage 1.0 on every shape
+C3b is aimed at the first step (which way to set off). The second step, from 82% to 96%, is the direction later
+in the stroke, most of all at sharp turns: triangles' coverage is 0.84 and zigzags' 0.77 even with the first five
+ticks' direction true. WAY was practised only on states the teacher reaches (with slips and jolts). A controller
+that follows WAY's own readings reaches other states, a pixel or two past a corner for one, and there WAY has
+never been told the answer.
+
+WHAT C3c IS
+C3b's lanes with WAY replaced by WAY2: the same net, started from WAY's weights, and practised for 1,500 more
+updates of 16 streams x 128 ticks in which a stream is driven for a whole window either by the teacher (as in
+WAY's practice, slips and jolts included) or, with a chance rising evenly from 0 to 0.7 over the first 1,000
+updates, by CH2's hand-written controller reading C3b's lanes as made with the WAY2 being trained. The answers
+are C3's own labels throughout (the canvas's truth for every state). START, the fovea front end and the 'where'
+front end are frozen. Learning rate 0.001 on the cosine schedule. This is DAgger for a front end.
+No controller is trained. Nothing in C3 or C3b changes.
+
+MARKS
+  W1   No loss on the teacher's states: on fresh teacher-driven practice streams WAY2 meets C3's selftest 1b as
+       NOTE 1 there left it (guide under the pen right on 97% of ticks each way; direction cosine at least 0.97
+       in the median; path left within 0.75 px in the median; "not finished" on 98% of ticks with more than 5 px
+       left; "finished" on 90% of ticks with 1.5 px or less left).
+  H2   CH2's hand-written controller on C3c's lanes starts and finishes at least 88% of strokes (c3_diag.py, 100
+       streams of the bench).
+  E2   Its median coverage is at least 0.90 on each of the seven shapes (on C3's lanes: triangles 0.70, zigzags
+       0.64).
+  T2   CH2's three GRUs, trained on the toy only, each start and finish at least 75% of strokes on C3c's lanes
+       (V10's bench, 200 streams; 54.59, 53.22 and 56.65% on C3's lanes).
+Reported, not marked: each shape's numbers, L0 and LB of CH2 on C3c's lanes, where strokes are still lost.
+
+MY CHANCES, BEFORE ANYTHING HAS RUN
+  W1 80%   H2 40%   E2 35%   T2 35%
+Guesses: the hand-written controller 86% started and finished; triangles' coverage 0.92, zigzags' 0.88; the GRUs
+74%. START's own result is not in yet, and H2 leans on it.
+
+WHAT FOLLOWS (fixed now)
+  1. H2 passes: C3c's lanes are the ones to train controllers on pixels with. That round is not started tonight
+     (it cannot end inside the hours approved for the rented machine); it is put to the owner.
+  2. H2 fails: c3_diag.py on C3c's lanes says where strokes are still lost. Reported; no further design tonight.
+  3. W1 fails: WAY2 lost ground on ordinary states and is not used; C3b's lanes stay the best on offer.
+  No rerun is declared. C3b's marks are read on C3b's own lanes, C3's on C3's.
+  If C3b's mark H fails because its hold misbehaves, C3c does not run until that is understood (a dated NOTE).
+
+SELFTEST
+  1. WAY2's quality on fresh teacher-driven streams (W1 is read from this), with WAY's beside it.
+  2. The lanes stay within 0 to 1 on 400 ticks of practice streams.
+
+FILES
+  vision_trace_lean_c.py (to be written), c3_diag.py --variant c, results/trace_lean_c/; WAY2's weights beside
+  the repository as trace_way2_front_s1.pt. About 40 minutes of four processors on the rented machine.

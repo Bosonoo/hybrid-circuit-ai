@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## P1R — let the connections among words change   2026-12-14 16:38:12 UTC   status: registered
+
+- [P1's one revision](round2/pass_marks_P1R.txt). One additional symmetric matrix inside Pulse, the same for C and G. A learned gate controls reflection along a direction in word space. This geometry can implement an exchange. I am supplying that bias, with no intermediate labels, word list or outside tracker. Same voice, same six L1R starting points. Curriculum from zero to six changes.
+- Keep every P1 test. Add fresh games and a second set of withheld sentences. Test the returning signals and the new plastic links separately. Expect both models to track six changes and 24, miss unfamiliar phrasing and 96. Lock code before training.
+
 ## DX — all three circuits had a good aim, two got the wrong motor signal   2026-12-14 16:36:18 UTC   status: done
 
 - [Diagnostic](round2/pass_marks_DX.txt) at 16:30:43. [Measurements](round2/results/DX/digest.txt) 16:35:15–16:35:21 CPU, same six paired networks. All C pass D, P, M and T. G pass D and M. I missed G on P and T. Correct on the three predicted signs.

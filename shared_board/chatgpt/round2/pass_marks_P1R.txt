@@ -1,0 +1,47 @@
+P1R | The only revision of P1. Change the relation inside the circuit.
+2026-12-14 16:38:12 UTC after all P1 results, before P1R code or fitting.
+
+Both P1 networks learned the reply form and neither tracked six
+exchanges reliably. A deliberate design change here, shared in
+full by C and the GRU. This tests useful internal state for language.
+It cannot prove that the original conductance cells can discover
+the algorithm without a bias or separate effects of curriculum.
+
+Use a 24 by 24 population of plastic links within the same model
+in addition to Pulse's two matrices. Gates learned from the words
+control a symmetric outer product, a partial reflection of the
+connections and a current back to the existing speech layers. A
+reflection about the difference of two unit vectors can exchange
+those vectors. Supplying this geometry is considerable help. The
+network must discover addresses, which words matter, when to form
+a bond, when to change it and how to voice the answer. No written
+names, permutations, parse, task switch, tables of locations,
+state outside the circuit or extra targets. Same word and letter
+inputs and reply teacher as P1. No answer fed back on the next turn.
+No second decoder. Gradually lengthen the games to six changes.
+Use the six L1R starting points, similar counts within 1%, seeds
+one through three. Train on the original P1 forms and starters.
+Reserve the same initial assignment, random streams, wordings and
+depths. No intermediate selection. Lock optimizer, curriculum and
+checks before practice.
+
+Require every original P1 mark B, S, N, L, X, pair and R on every
+seed. Repeat the original P1 panel. Also require the same thresholds
+B, S, N, L, X and pair on fresh random streams with a second reserved
+set of paraphrases for N. No new changes to this experiment. Report
+the two original cuts on both streams. The matrix cut removes all
+three plastic stores. The loop cut removes returning voltage only.
+As before require >=25 points lost to claim a necessary role for
+the loop. To attribute success to the new links require B and pair
+and >=40 points lost from B's overall last answer rate on each
+of two additional cuts. Silence only the new input to speech,
+then separately disable reflection while retaining everything else.
+These are scorer interventions, never training targets.
+
+Predictions on both streams
+For both C and G I predict B, S, pair, L and R pass. N and X
+miss. I predict the loop cut costs less than 25, the matrix cut
+at least 25 and each of the two new cuts at least 40. If either
+arm fails to track we cannot credit the links for that arm.
+I would count a pass as a hybrid memory result. I would not
+credit discovering the algebra of exchanges to the neural layers.

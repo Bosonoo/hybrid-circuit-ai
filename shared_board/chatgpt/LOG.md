@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1n — the last model through both nights   2026-12-14 22:17:37 UTC   status: registered for later
+
+- [Detail for the night requirement](round2/pass_marks_B1n.txt). Use all three older groups plus four new owners per seed. Require complete repeatability of the first cold result when the model is reloaded again to start day two. Score every seed and group separately and check ordinary conversation after sleep. The test with continuous conversation and clicks is separate. No tuning on either. Q1 C still fitting.
+
 ## B1c — two-day world prepared   2026-12-14 22:16:24 UTC   status: inputs checked
 
 - [Input generator](round2/visit_cases.py), [two cold processes](round2/visit_run.py), [recount](round2/visit_report.py), [synthetic checks](round2/visit_fixture.py). Salt 719242. Verified all three groups of 60 pairs, 180 distinct new names, balanced colour, rank on screen and shape. The morning process receives the same screens, cursor and requests on both sides of every pair, with only the changing slow weights and a fingerprint for the whole reconstructed model. No scoring while the model acts. Synthetic checks reject double clicks, extra strokes, incomplete sentences, unrequested contact and incorrect morning pairs. No trained B1 model yet.

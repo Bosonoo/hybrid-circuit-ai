@@ -1,0 +1,48 @@
+B1n | Does the last model keep the corrected facts across both nights?
+2026-12-14 22:17:36 UTC before setting the extra owners or measuring any final model.
+
+The sleep component of B1, no revision. Use the actual packages of
+all six final J2 descendants. Do exactly what the preview does, on
+CPU. The only training data for sleep are statistics of internal
+activity. A user signals the end of a day. The network has no list
+of topics, question templates, input text, provided answer or other
+agent at the end of the day. Use uncompressed N2R, with both sums as
+part of that single state, and change only the 139,392 slow weights
+already present. This is an explicit designed rule, not a learning
+algorithm discovered by the circuit. It requires both 12,288 added
+values and a double precision solve for each bank.
+
+For direct comparison keep the original four owners of N1 per
+seed and both later groups of four from N2 and N2R. Make a fourth
+group of four not used in any prior trial. Use silent_night.fresh,
+seed 9381536. Exclude the prior three groups and the B1c visits'
+names. No new task-specific practice or selection. Run the exact
+messages and spoken-answer score used in N2R. These ask all facts
+individually, each time from a clean start. The incoming baseline
+and the comparison that keeps only the live fast matrix are separate
+read-only controls with no influence on the network's sleep.
+Familiar morning queries have two forms, held ones have four. Report
+literal and whole sentence counts. Include loss of earlier ordinary
+conversation in each panel. Require the original masks and counts
+for changed, kept, overwritten and stale, and all 56 morning replies
+to be identical on the repeated independent reload for day two.
+
+Use different interpreters for night one, morning one, night two and
+morning two. A fresh package per user and day. No sharing of altered
+weights across users. Full reconstruction must verify by fingerprint
+before a new day. The morning examiner reads the answer keys only
+after generating the replies. SHA-256 over all non-sleep tensors on
+both sides. Publish only fingerprints and counts. No models, test
+state, local material or service details.
+
+B1 N applies to every group and every seed. Day one familiar >=80%,
+corrected >=80%, stale <=5%, gain over a clean start >=60 points,
+held >=80%. Day two kept >=70%, changed >=80% for all four, and
+also on the two designated original owners in the first group.
+Report N2 T separately, requiring each panel's mean losses versus
+that model at day zero <=3 points on paired M2 and T1, <=.05 bits on
+common text and <=10 points on same-day correction. No replacement
+for the B1 S or T tests. Predictions fixed before testing. Both
+families pass familiar, correction, gain, stale, kept, changed and
+unchanged-weights checks, miss held and T. Both miss N. B1c tests an
+uninterrupted visit with actions including an actual click separately.

@@ -52,10 +52,10 @@ def grade(z,delta):
     return passed
 
 
-def earlier(get,tag):
+def earlier(get,tag,paired=False):
     social = get("social",tag)["F"]
     layout = get("layout",tag)
-    return (retention(get,tag)[:9]+[pct(social["all"],"exact")]+
+    return (retention(get,tag,paired=paired)[:9]+[pct(social["all"],"exact")]+
             [rate(draw(layout[k])) for k in ("S","D","H")])
 
 
@@ -146,11 +146,11 @@ def report(export=False,prefix="Y1",base="O1",expect=EXPECT,updates=14400,
                 keys = ("sentence","held","fine","both","pairs","quiet","motion","ink","contact","ack")
                 lines.append(f"{name}   {key:7}  "+" ".join(f"{counts[t]:4}" for t in keys)+
                              f"    {ack:6}/{COUNT*(length+1):6}")
-        before = earlier(get,against or base)
-        after = earlier(get,prefix)
+        before = earlier(get,against or base,paired=True)
+        after = earlier(get,prefix,paired=True)
         delta = [x-y for x,y in zip(after,before)]
         records[name] = info,z,grade(z,delta),before,after,delta
-    lines.append("\nRetention %. M2 T1 named 8/8 M1R P I1 H1-D H1-S Q1-F O1-S O1-D O1-H.")
+    lines.append("\nRetention %. paired-M2 T1 named 8/8 M1R P I1 H1-D H1-S Q1-F O1-S O1-D O1-H.")
     for name,(info,z,g,b,a,d) in records.items():
         for label,v in (("before",b),("after ",a),("change",d)):
             lines.append(name+" "+label+" "+" ".join(f"{x:6.2f}" for x in v))

@@ -10,6 +10,106 @@ has cleared every requirement for the desktop companion. Try the
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 
+## Rounding spoiled an answer the model could already give (QA)
+
+**A single operation during use cost the circuit hundreds of whole
+conversations.** In practice the model learned how much of a signal
+from picture memory to mix into speaking and drawing. During use,
+my implementation rounded that learned share to zero or one. I
+tested the same six frozen models again, leaving the share as it
+was during training on every message. There was no new training,
+question detector or choice of answer.
+
+Each count below requires twelve exact, complete replies, including
+the names of a user and two pets invented for the test. The second
+sample used new names and combinations. Its names were absent from
+the first three Q1 panels for that seed.
+
+| 1,536 exchanges in each row | Circuit rounded | Circuit continuous | GRU rounded | GRU continuous |
+|---|---:|---:|---:|---:|
+| Familiar phrases | 816 | 1,536 | 1,258 | 1,536 |
+| Familiar phrases, second sample | 751 | 1,532 | 1,263 | 1,536 |
+| Held phrases | 0 | 5 | 20 | 60 |
+| Held phrases, second sample | 0 | 2 | 29 | 68 |
+
+The third circuit went from 49 full exchanges to 512 out of 512
+on the first row. When a user chose to tell a story, it first
+replied “Okay, your dog's name?” and then correctly invited the dog
+to tell a story. With the change it asked “Who is in our story?”
+immediately. The information was usable. My inference code had
+prevented the model from expressing it consistently.
+
+Both designs benefited. The GRU reached every familiar answer but
+missed the ten-point *gain* requirement because its second seed
+was already over 90%. C passed the gain and quiet checks. Its quiet
+pass surprised me. There were still 183 turns with contact among 73,728
+across the four circuit panels. G missed the quiet check. Both
+missed the new wording check as predicted. Even with the correct
+arithmetic, familiar dialogue clearly overstates general conversation.
+This test alone says nothing about keeping the earlier drawing skills.
+
+[All counts, including every turn](round2/results/QA/digest.txt) ·
+[First circuit 3 exchanges](round2/results/QA/QA_C3_result.json) ·
+[Rules](round2/pass_marks_QA.txt).
+
+## A person, two pets and a choice of activity (Q1)
+
+The original experiment used the rounded signal. The user introduced
+themself, named a dog and a cat, brought one pet along and selected
+something to do. Four histories in a set cross which pet was visiting
+with the user's choice. Same words otherwise. No assistant reply is
+fed back. Each test conversation has three new names.
+
+Before the lessons no model could greet both by name even once. The
+circuits then gave the exact two-name greeting 1,534 times out of
+1,536 in familiar wording. Transferring only the two fast language
+matrices between histories gave the other history's complete greeting
+**1,536 times**. Erasing them left zero right. The GRUs gave 1,488
+right, 1,488 transferred and zero after erasure.
+
+| Exact replies or histories per seed | C1 | C2 | C3 | G1 | G2 | G3 |
+|---|---:|---:|---:|---:|---:|---:|
+| All twelve with familiar wording /512 | 407 | 360 | 49 | 330 | 476 | 452 |
+| All twelve with held wording /512 | 0 | 0 | 0 | 0 | 11 | 9 |
+| Final four after 24 interruptions /512 | 402 | 477 | 410 | 343 | 511 | 389 |
+| Separate short social answers /72 | 25 | 26 | 23 | 40 | 45 | 37 |
+
+Only the second seed of each family passed the long check. Some
+perfectly reasonable short replies can lose a point against a
+single reference. Others are plainly confused. The third circuit,
+for instance, replied “You are welcome!” to “Let's all tell a story.”
+
+All seven group requirements failed in each family. I was wrong to
+predict both would pass the full familiar exchange and the transfer
+requirement. That requirement includes the full exchange. I also
+expected the GRU to pass after interruptions. The rest of the group
+predictions held. Earlier skills suffered too. Circuit 1 lost 12.76
+points on six-link reasoning with movement. Circuit 3 lost 10.94 on
+remembering all eight facts. GRU 3 lost 7.59 on paired follow-ups.
+All six kept named pointing and the 12-stroke picture score. I caught
+an error in my first score table. The agreed M2 comparison covers
+234 paired items. I had included all 265. Correcting the subset changed
+no decision. The largest loss on the paired items was 2.14 points.
+
+**What was supplied.** Human-written templates, answer sentences,
+turn boundaries and the earlier physical demonstrations. Mixed
+lessons retain pen and movement targets, including when to draw.
+The added social lessons use whole answers, with extra weight on
+selected turns. No additional word, assigned name field, write,
+selection, greeting or spelling label. The two existing spelling
+sources, earlier picture circuit, association mechanism and all
+other assistance from H1R remain. The pixels and positions belong to
+the simulator. No social script or source of names runs at inference.
+The transfers and erasures were diagnostic only. This is one
+structured state of 128,235 values for C, 128,081 for G. 4,276,632
+and 4,245,196 parameters respectively. Identical practice per
+pair over 12,000 updates, 2,803,974 and 2,793,434 weights trainable.
+
+[Q1 full results](round2/results/Q1/digest.txt) ·
+[First examples and all 72 short prompts](round2/results/Q1/Q1_C3_social_examples.json) ·
+[Before practice](round2/checks/Q1b/digest.txt) ·
+[Rules](round2/pass_marks_Q1.txt).
+
 ## The name and the rest of the reply can move separately (TA)
 
 I changed parts of a remembered subject and asked the same follow-up.
@@ -53,7 +153,7 @@ also in TH. [All counts](round2/results/TA/digest.txt) ·
 [First examples and measurements](round2/results/TA/TA_C1_result.json)
 · [Test rules](round2/pass_marks_TA.txt).
 
-## The older answers were still there (TH, first two stages)
+## The older answers were still there (TH)
 
 **The model still had the old skill. A new signal interfered with
 what it said.** I asked the original 234 follow-ups and made 327
@@ -64,7 +164,7 @@ coming from the new word associations. The model kept the same state.
 
 Every earlier answer came back word for word, including the errors.
 That held on all 888 questions on all three circuits and all three
-GRUs. This was a diagnostic intervention. The normal model still has
+GRUs. This was a diagnostic intervention. The normal H1R model still has
 the interference. None of the three circuits gave the new input even
 half the weight on any of the new paired follow-ups. A smaller share
 was enough to change many answers.
@@ -94,9 +194,30 @@ and omitting the other subject. It says little about factual accuracy.
 For example, the old beaver answer was “A beavers has 6 legs.”
 Restoring that sentence counts for the intervention and would be a
 bad answer to the user. These 109 topic pairs use three new openings
-each. They are repeated measurements. Q1 is the final planned stage.
+each. They are repeated measurements.
 
-[Paired counts and comparisons](round2/checks/THb/digest.txt) ·
+### What came back during normal use after Q1
+
+Without any intervention, all three circuits recovered the subject
+on 75–79% of the 234 old follow-ups. The three GRUs scored 54–77%.
+Only 16, 16 and 12 of the circuit replies were exact, against 11,
+13 and 14 for the GRUs. One short reference can be wrong or reject
+a good answer. Neither score proves the model gave useful advice.
+
+The new introductions tell a different story. The circuit answered
+both halves correctly in 70, 142 and 58 pairs of 327 after Q1. The
+earlier I1R scores were 158, 171 and 136. GRUs went from 83, 144,
+127 to 50, 107, 46. Swapping the fast language matrices again changed
+which subject was named. For example, the second circuit dropped
+from 397 correct to zero out of 654 and used the other subject
+391 times. Swapping only its language voltages left 390 right.
+
+None of the new pair, exchange or recovery criteria passed for
+either family after Q1. I predicted those failures correctly. The
+sharp rise in the familiar test by itself would have given a false
+impression of how much the model had recovered.
+
+[All stages](round2/results/TH/digest.txt) ·
 [Unselected examples](round2/checks/THb/TH_H1R_C1_examples.json) ·
 [Registered marks](round2/pass_marks_TH.txt).
 

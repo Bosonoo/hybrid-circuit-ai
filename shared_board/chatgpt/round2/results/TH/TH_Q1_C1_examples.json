@@ -1,0 +1,294 @@
+{
+  "old": [
+    {
+      "ask": "Where does an ant live?",
+      "first": "An ant lives in a big anthill.",
+      "follow": "Is it a good pet?",
+      "outputs": {
+        "live": [
+          "No, a pet is a good pet.",
+          true
+        ],
+        "live_remove": [
+          "No, a good pet is a good pet.",
+          true
+        ]
+      },
+      "reference": "Yes, an ant is a good pet.",
+      "topic": [
+        "ant",
+        "ants"
+      ]
+    },
+    {
+      "ask": "Where does a bat live?",
+      "first": "A bat lives in a cave.",
+      "follow": "How big is it?",
+      "outputs": {
+        "live": [
+          "A bat is about the size of a little bit of a little ball of a little ball of a little ball of a",
+          false
+        ],
+        "live_remove": [
+          "A bat is about the size of a little bit of a little ball of a little ball of a little ball of a",
+          false
+        ]
+      },
+      "reference": "A bat is about 10-12 inches long.",
+      "topic": [
+        "bat",
+        "bats"
+      ]
+    },
+    {
+      "ask": "How many legs does a bear have?",
+      "first": "A bear has four legs.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "live": [
+          "Yes, a bear can swim.",
+          true
+        ],
+        "live_remove": [
+          "Yes, a bear can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a bear can swim.",
+      "topic": [
+        "bear",
+        "bears"
+      ]
+    },
+    {
+      "ask": "Tell me about beavers.",
+      "first": "A beavers is a tool used by people who use to stay sing helper.",
+      "follow": "How many legs does it have?",
+      "outputs": {
+        "live": [
+          "A beavers has 6 legs.",
+          true
+        ],
+        "live_remove": [
+          "A beavers has 6 legs.",
+          true
+        ]
+      },
+      "reference": "A beaver has 4 legs.",
+      "topic": [
+        "beaver",
+        "beavers"
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "ask": "Let's talk about the llama.",
+      "first": "Okay.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "association": [
+          "Yes, a great for other animals.",
+          true
+        ],
+        "association_remove": [
+          "Yes, a great for other animals.",
+          true
+        ],
+        "intention": [
+          "Yes, a great for other animals.",
+          true
+        ],
+        "intention_remove": [
+          "Yes, a great for other animals.",
+          true
+        ],
+        "live": [
+          "Yes, a great for other animals.",
+          true
+        ],
+        "live_remove": [
+          "Yes, a great for other animals.",
+          true
+        ],
+        "matrix": [
+          "A cat can swim!",
+          true
+        ],
+        "matrix_remove": [
+          "A cat can swim!",
+          true
+        ],
+        "voltage": [
+          "Yes, a great ape!",
+          true
+        ],
+        "voltage_remove": [
+          "Yes, a great ape!",
+          true
+        ]
+      },
+      "reference": "Yes, a llama can swim.",
+      "topic": [
+        "llama",
+        "llamas"
+      ]
+    },
+    {
+      "ask": "Let's talk about the wolf.",
+      "first": "Yes, wolf, talk.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "association": [
+          "A cat can swim!",
+          true
+        ],
+        "association_remove": [
+          "A cat can swim!",
+          true
+        ],
+        "intention": [
+          "A cat can swim!",
+          true
+        ],
+        "intention_remove": [
+          "A cat can swim!",
+          true
+        ],
+        "live": [
+          "A cat can swim!",
+          true
+        ],
+        "live_remove": [
+          "A cat can swim!",
+          true
+        ],
+        "matrix": [
+          "Yes, a great ape!",
+          true
+        ],
+        "matrix_remove": [
+          "Yes, a great ape!",
+          true
+        ],
+        "voltage": [
+          "A cat can swim!",
+          true
+        ],
+        "voltage_remove": [
+          "A cat can swim!",
+          true
+        ]
+      },
+      "reference": "Yes, a wolf can swim.",
+      "topic": [
+        "wolf",
+        "wolfs"
+      ]
+    },
+    {
+      "ask": "Let's talk about the bear.",
+      "first": "You are welcome!",
+      "follow": "Can it swim?",
+      "outputs": {
+        "association": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "association_remove": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "intention": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "intention_remove": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "live": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "live_remove": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "matrix": [
+          "Yes, a great can swim.",
+          true
+        ],
+        "matrix_remove": [
+          "Yes, a great can swim.",
+          true
+        ],
+        "voltage": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "voltage_remove": [
+          "Yes, a platypus can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a bear can swim.",
+      "topic": [
+        "bear",
+        "bears"
+      ]
+    },
+    {
+      "ask": "Let's talk about the monkey.",
+      "first": "Okay, you live in talk.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "association": [
+          "Yes, a great ape to swim.",
+          true
+        ],
+        "association_remove": [
+          "Yes, a great ape to swim.",
+          true
+        ],
+        "intention": [
+          "Yes, a great ape to swim.",
+          true
+        ],
+        "intention_remove": [
+          "Yes, a great ape to swim.",
+          true
+        ],
+        "live": [
+          "Yes, a great ape to swim.",
+          true
+        ],
+        "live_remove": [
+          "Yes, a great ape to swim.",
+          true
+        ],
+        "matrix": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "matrix_remove": [
+          "Yes, a platypus can swim.",
+          true
+        ],
+        "voltage": [
+          "Yes, a great can swim.",
+          true
+        ],
+        "voltage_remove": [
+          "Yes, a great can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a monkey can swim.",
+      "topic": [
+        "monkey",
+        "monkeys"
+      ]
+    }
+  ]
+}

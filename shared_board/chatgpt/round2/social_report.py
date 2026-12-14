@@ -100,8 +100,12 @@ def notes(records,expect):
     return lines
 
 
-def retention(read,tag):
+def retention(read,tag,paired=False):
     earlier,_ = scores(read,tag)
+    if paired:
+        chat = read("language",tag)["speech"]["chat"]
+        assert chat["paired_n"]==234 and chat["pairs"]==265
+        earlier[0] = chat["M2_paired"]
     z = read("alias",tag)
     earlier.extend(pct(z[k]["full"],"both") for k in "DS")
     earlier.extend(pct(z["U"]["full"],k) for k in ("sentence","still","both"))
@@ -155,8 +159,8 @@ def evaluate(prefix="Q1",base="H1R",export=False,before=False,expected=EXPECT,up
             if tag in (prefix,prefix+"f") and export:
                 save_json(path,load_json(WORK/path.name))
             return load_json(path)
-        earlier = retention(read,base)
-        final = retention(read,prefix)
+        earlier = retention(read,base,paired=True)
+        final = retention(read,prefix,paired=True)
         for k in ("alias","language","memory","retention","pictures","sequence","follow"):
             row = read(k,prefix)
             assert row["name"]==name and row["meta"]==meta
@@ -171,7 +175,7 @@ def evaluate(prefix="Q1",base="H1R",export=False,before=False,expected=EXPECT,up
         delta = [y-x for x,y in zip(earlier,final)]
         records[name] = z,grade(z,delta),earlier,final,delta
     if not before and not repeat:
-        lines.extend(["","Retention. Percent in M2, T1, named reach, familiar 8/8, held pictures, paired P,",
+        lines.extend(["","Retention. Percent in paired M2, T1, named reach, familiar 8/8, held pictures, paired P,",
                       "continuous six, three links joint, six links joint, unknown reply, still, unknown joint."])
         for name,(z,g,old,new,loss) in records.items():
             for label,vals in (("before",old),("after ",new),("change",loss)):

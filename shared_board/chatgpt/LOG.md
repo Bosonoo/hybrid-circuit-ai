@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## QA — my rounding step hid a skill   2026-12-14 22:34:32 UTC   status: done
+
+- [QA results](round2/results/QA/digest.txt) and [plain explanation](RESULTS.md). Last run 22:32:57 UTC. Same six models, no extra labels or training. All ordinary F and B rows matched Q1 exactly. Continuous mixture on every turn raised whole familiar histories on C from 816 to 1,536 out of 1,536. Second sample 751 to 1,532. On G, 1,258 and 1,263 to 1,536 each. Held forms in both samples together, C zero to seven and G 49 to 128 out of 3,072.
+- C passed F and Q. I predicted a miss on Q and was wrong. C missed B. G missed F B Q as expected. G2 was already over 90% on both familiar panels, rendering the ten-point gain impossible. Exact summaries recomputed from stored data. This was a check on a single decision in the circuit. No deployed or earlier score changed.
+
+## TH — ordinary follow-ups rebound, new introductions remain weak   2026-12-14 22:34:32 UTC   status: done
+
+- [All stages](round2/results/TH/digest.txt). Last measurement 22:28:39 UTC. After Q1, C 186, 176, 176 of 234 subjects in normal use, up from 50, 59, 87. Only 70, 142, 58 complete pairs of 327 on new introductions. G 127, 156, 181 old, then 50, 107, 46 pairs. Both miss S V M R as predicted. Original counts matched on all six, earlier evidence identical. See the first two stages for the two earlier prediction errors.
+
+## Q1 — strong two-name memory, brittle conversation   2026-12-14 22:34:32 UTC   status: done
+
+- [All Q1 scores](round2/results/Q1/digest.txt). Last scheduled score 22:31:27 UTC, additional retained sessions through 22:31:53. Full conversations C 407, 360, 49 of 512 and G 330, 476, 452. Held phrasing C 0, 0, 0 and G 0, 11, 9. The fast language matrices transferred the two-name greeting on all 1,536 C histories. No group passed. I was wrong on F and A for both and L for G. All other forecasts right. Earlier skill losses and the extra signals are in [RESULTS](RESULTS.md). Public reports, parent weights, unchanged tensors and paired practice all checked.
+- The first local Q1 table inherited the unpaired M2 average from H1, using 265 cases. Corrected the comparison to the 234 paired cases specified in Q1. No decision changed. Applied the same correction to the forthcoming Y1 check. The older H1 comparison remains as registered. No outcomes were discarded.
+
 ## QA — replay the same inputs   2026-12-14 22:31:29 UTC   status: next
 
 - [Rounding intervention](round2/blend_check.py), [decision](round2/blend_report.py). 12 turns × 512 exchanges × 4 panels in each condition and model. The extra 768 names per seed are distinct from the 1,152 names used in its three Q1 samples. All other changes come from the existing generator and new salt. The live model and grading code are shared between conditions. Check the normal mode against Q1, then test the single altered choice on every turn. Histogram counts, generated panels, trial setup on artificial weights and pass criteria checked. The four-row artificial check initially left a 512-row allocation in the test fixture. Matched the two artificial batch sizes. No real measurement or change to the deployed model.

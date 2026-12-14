@@ -213,10 +213,20 @@ def run_kx(seed, long=LONG, spell_updates=SPELL, save=True, quick=False):
     return res
 
 
+def warm(task):
+    """Work out the looped layer's width for the task before CS2h's practice starts. For the planner task CS2h's
+    train() swaps the planner's maker for K3's, and its width rule asks that maker for LF's size: with the width
+    not yet worked out the rule calls itself without end (CS2h's selftest had worked it out a step earlier, so it
+    did not show). The width, the network and every setting are unchanged by this (selftest 7)."""
+    return h.loop_width(task)
+
+
 def run(arm, task, seed):
     if arm == "KX":
         run_kx(seed)
     else:
+        if arm == "K3":
+            warm(task)
         h.run(arm, task, seed)                               # CS2h's own run; it writes to this folder
 
 
@@ -401,6 +411,21 @@ def check():
     say("6. 24 planned runs, none twice; 18 of them are CS2h's; they are written to this test's folder",
         len(RUNS) == 24 and len(set(RUNS)) == 24 and RUNS[6:] == list(h.RUNS) and h.OUT == OUT
         and OUT.name == "circuit_state2i")
+    width = h.loop_width(h.PLAN)
+    h.loop_width.cache_clear()
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            h.train("K3", h.PLAN, 1, updates=1)
+        cold = False
+    except RecursionError:
+        cold = True
+    h.loop_width.cache_clear()
+    with contextlib.redirect_stdout(io.StringIO()):
+        pnet, plog, _ = h.train("K3", h.PLAN, 1, updates=1) if warm(h.PLAN) else (None, [], 0)
+    say("7. CS2h's planner run fails when the looped layer's width has not been worked out first (its width rule "
+        "calls itself), and runs once it has, as this script's run does; the width is the same",
+        cold and len(plog) == 1 and np.isfinite(plog[0]["loss"]) and pnet.widths[1] == width
+        and h.cp.make.__name__ == "make", f"{width} looped cells")
     torch.set_num_threads(1)
     for kind in KINDS:
         twin = copy.deepcopy(net)

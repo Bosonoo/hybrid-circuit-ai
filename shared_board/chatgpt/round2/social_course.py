@@ -21,7 +21,7 @@ FORMS = {
             "My friends call me {x}.","Hi, I'm {x}.","I am called {x}."),
     "animal":("My {p} is called {x}.","My {p}'s name is {x}.","I call my {p} {x}.",
               "My {p} goes by {x}.","I named my {p} {x}.","The name of my {p} is {x}.",
-              "I have a {p} called {x}.","I have a {p} named {x}.","{x} is my {p}."),
+              "Let me introduce my {p}, {x}.","I have a {p} named {x}.","{x} is my {p}."),
     "visitor":("My {p} is here.","My {p} is with me.","My {p} came with me.",
                "My {p} is visiting.","My {p} just came in.","My {p} wants to join us.",
                "Today my {p} is here.","I brought my {p}.","I have my {p} here.",

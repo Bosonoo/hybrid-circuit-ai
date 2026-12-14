@@ -99,6 +99,16 @@ All values are held out. This is a fairly specific form of reasoning.
 | Changed wording | 119 / 209 / 132 | 160 / 146 / 202 |
 | Further changed wording | 117 / 163 / 134 | 75 / 102 / 164 |
 
+**One wording was too close to practice.** The second test used
+“Repeat what I told you please.” The earlier practice pool had the
+same words ending in a question mark. The original check kept
+punctuation. A [stricter check](round2/social_panels.py) found this
+in 35 / 36 / 35 of 224 pairs. Treat that panel as only partly
+new. It failed either way. Even granting all 117 successes on C1
+and all 75 on G1 to the other 189 pairs leaves both below 70%.
+This affects the follow-up experiment and later repeats of that
+panel. It does not apply to the 30-turn memory tests below.
+
 Both passed familiar pairs, interruptions, short memory, transfer and
 the earlier topic test. Swapping just the main feedback voltages on
 the first sample sent both immediate answers to the other history

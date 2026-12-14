@@ -17,7 +17,7 @@ HELD = {
     "user":("Everyone calls me {x}.","My own name is {x}.","You can use the name {x} for me.",
             "{x} is my name."),
     "animal":("I've got a {p} called {x}.","The name of my little {p} is {x}.",
-              "I gave my {p} the name {x}.","My {p} is named {x}."),
+              "I gave my {p} the name {x}.","My {p} answers to the name {x}."),
     "visitor":("My {p} is here beside me.","Just now my {p} came over.",
                "I have brought my {p} along.","It is my {p} who is visiting today."),
     "together":("Would you say hello to us by name?","Please greet the two of us.",
@@ -104,6 +104,26 @@ def check(d,p,reserved=HELD,chats=SOCIAL_HELD,grammar=FORMS,extra=()):
     assert len(blind)==4*len(SOCIAL)
     blind |= fixed_lines(d,reserved)
     assert not blind & (new|train|test),sorted(blind&(new|train|test))
+    # Also protect the earlier blind panels. Rebuild the candidate
+    # practice inventory instead of relying only on the short corpus.
+    from contrasts import Contrasts
+    from contrast_panels import withheld,EDITS,AGAIN
+    from refer_panels import held,CHANGED,MORE
+    from reserve import held as original
+    old = {text_id(s.format(v="VALUE")) for t in range(8)
+           for g in (original(t,0),original(t,1),held(t),withheld(t)) for part in g for s in part}
+    old.update(text_id(s.format(v="VALUE")) for s in EDITS+AGAIN+CHANGED+MORE)
+    used = Contrasts(d,c).forms
+    former = {text_id(s.format(v="VALUE")) for s in used}
+    assert not new&old and not blind&(former|old)
+    assert old&former=={text_id("Repeat what I told you please.")}
+    print("One older punctuation-only overlap",sorted({s for s in used if text_id(s) in old&former}))
+    from refer_panels import pairs
+    from contrast_panels import FRESH
+    for seed in range(1,4):
+        cases = pairs(d,p,"B",seed,FRESH["salt"],FRESH["reserve"])[0]
+        n = sum(text_id(x["lines"][4]) in old&former for x in cases[:len(cases)//2])
+        print("F1R second withheld panel, affected pairs",seed,n,len(cases)//2)
     return len(new),len(blind)
 
 

@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 — strengthen the wording check before practice   2026-12-14 20:05:13 UTC   status: corrected before scoring
+
+- One planned dog statement and the parallel cat statement matched an old L1 reserve. Replaced them in the practice grammar. Two planned Q1 test statements also appeared in the older reserve. Replaced both to ensure fresh wording. No Q1 trial or update yet. The old no-learning arithmetic fixture is retained solely to reproduce its check.
+- [Check](round2/social_panels.py) now compares with the longer prior practice pool, both L1 reserves, F1 and F1R while ignoring punctuation and case. All 136 Q1 reserved prompts are separate, all 256 new practice forms clear of the older reserves and the eight old greetings. Three synthetic scoring checks passed.
+- The stricter test also found a near duplicate on F1R. “Repeat what I told you please” had a question mark in practice and a period in the second test of follow-ups. 35 / 36 / 35 pairs out of 224. Kept the original failures and flagged this in [results](RESULTS.md). Even the optimistic upper bound after exclusion fails both arms.
+
 ## O1 — page, practice, loss and comparison ready   2026-12-14 20:00:49 UTC   status: queued
 
 - [Practice](round2/spatial_lesson.py), [fit](round2/spatial_fit.py), [report](round2/spatial_report.py). Reuse the letter, word and brush responses. Seven attention mixtures, the first two with opposite positional biases. Learned content, write and read addresses on the same 16-row page. Two repeated portions of its current 1,408-step plan. Time-invariant displacement plus an entire learned curve. Learn when these signals replace an earlier drawing drive and page update. Same scalar also drives the existing speech projection. No memory growth. These are designed connections, no tests of discovery from scratch.

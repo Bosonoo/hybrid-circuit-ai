@@ -87,7 +87,12 @@ if __name__=="__main__":
         torch.backends.cuda.matmul.allow_tf32 = torch.backends.cudnn.allow_tf32 = False
         d = load_json(WORK/"practice.json")
         c = Spoken(d)
-        ds = School(d,c,a.device)
+        # Retain the original synthetic arithmetic fixture. No optimisation
+        # was performed. The later practice excludes an old reserve form.
+        from social_course import FORMS,Practice
+        legacy = tuple(s.replace("Let me introduce my {p}, {x}.","I have a {p} called {x}.")
+                       for s in FORMS["animal"])
+        ds = School(d,c,a.device,practice=lambda a,b:Practice(a,b,dict(FORMS,animal=legacy)))
         out = dict(started=clock(),source="I1",batches="Chat and mix, update 3200, 40 x 24",
                    fields=["maximum absolute spelling error","maximum absolute returned word signal error"],
                    blocks=[1,6,24],threshold=.0001,rows={})

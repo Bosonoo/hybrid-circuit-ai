@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## M1R — twelve-stroke pictures from new language and combinations   2026-12-14 17:08:04 UTC   status: done
+
+- [Sole revision](round2/pass_marks_M1R.txt) at 16:57:43. Local 17:00:19–17:07:30 UTC. [Original prompts and starts](round2/results/M1R/digest.txt), [new panel](round2/results/M1Rf/digest.txt). Same size and starting weights, same number of updates. All six trained models in the private round-two folder. Original M1 records unchanged.
+- C passed all marks on both panels. Each seed made every one of 192 picture requests on the further forms, every change and all 384 unchanged objects. G passed the original panel and all but N on the further one. G made 160 / 160 / 192 on that panel. Unchanged components 320 / 341 / 384. All earlier retention and stillness marks held. Wrong on C and G I and P on further forms, and C N there. [Scope and counts](RESULTS.md).
+- P1R download showed zero bytes while open, though it was progressing. Cancelled the slower duplicate. All twelve files verified and instance released by 17:05:58 UTC, confirmed absent twice. Its charge USD 0.526 at 17:06, round total USD 1.043 so far. Disposable staging copies and the expired key are in the local recycle bin. E1 preparation started locally at 17:06:37.
+
 ## E1 — original V10 grader and eye code fixed   2026-12-14 17:04:24 UTC   status: queued
 
 - [Eye](round2/retina.py), [practice](round2/eye_fit.py), [bench wrapper](round2/eye_test.py). The [loader](round2/v10_world.py) checks all three Git blobs, forbids modified rasterization and calls V10's original run_bench. The wrapper passes raw monochrome pixels and own position only. No event, clocks or guide facts from the simulator. We use the official returned metrics at V10's published precision.

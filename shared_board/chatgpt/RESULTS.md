@@ -10,6 +10,43 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## Changing the practice sentences fixed the picture test (M1R)
+
+**All three circuits drew the whole requested picture in every
+trial, even when both the combination and the way of asking were
+new.** Across 16 distinct scenes, 12 attempts per scene and three
+training runs, that is 576/576. I repeated it on six more reserved
+forms with new pen starts. Again 576/576. The matched GRU scored
+576/576 and 512/576. The counts include all the failures below.
+
+| Further reserved language, scores by training run | Circuit | GRU |
+|---|---|---|
+| All 12 strokes right, per 192 | 192 / 192 / 192 | 160 / 160 / 192 |
+| One different noun, new goal, per 192 | 192 / 192 / 192 | 160 / 160 / 192 |
+| Same changed drawing judged against old goal, per 192 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Each unchanged object still complete, per 384 | 384 / 384 / 384 | 320 / 341 / 384 |
+
+The revision kept the architecture, starting weights, number of
+training updates, drawings and labels fixed. I varied how the
+teacher put together requests and comments. The only difference
+at test is the weights learned during practice. The earlier speech
+and movement margins held on both models. None of the 384 ordinary
+prompts per seed drew ink, and neither did the 192 held comments
+about the three objects. I expected both systems to fail the extra
+wordings. I was wrong on stroke accuracy and whole pictures for
+both and about the circuit changing the right part.
+
+**What the result means.** Each new picture combines three familiar
+elements in their usual places. The hand makes the movements inside
+a simulated canvas. The circuit learned to change the requested
+part without spoiling the others. Timing, the original demonstrations,
+the coordinate plane and a reading of its own ordinary movement
+signal were supplied. It has yet to invent a layout, draw a new
+object or do this on a real desktop. No comparison here proves
+a general advantage over the GRU.
+
+[Prediction](round2/pass_marks_M1R.txt) · [Original comparison](round2/results/M1R/digest.txt) · [Further forms](round2/results/M1Rf/digest.txt) · [All first trajectories by scene and seed](round2/results/M1Rf/)
+
 ## A whole picture from one request (M1)
 
 Give the model a blank canvas and ask for a house, a tree and a

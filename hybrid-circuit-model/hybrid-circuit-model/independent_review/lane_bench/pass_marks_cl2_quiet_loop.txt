@@ -1,0 +1,92 @@
+PASS MARKS AND PREDICTIONS: CL2, why the looped circuit learns wording slowly, and a loop that remembers by holding
+(circuit_lang2.py; it imports circuit_lang.py and talk_world.py unchanged)
+Written Tuesday 15 December 2026, 10:30 am Sydney time (14 December, 23:30 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_lang2.py exists and its selftest passes on processors. No network of CL2 has been trained.
+CL1's twelve marked runs started at 23:12:09 UTC and are still running; I have looked at none of their logs or
+results. What I have seen of CL1 is its pilot (CL1's NOTE 1). CS4 ended at 23:11:45 UTC with every mark passed.
+
+WHY
+CL1's pilot showed something I had not expected. At update 600 the two looped circuits were at 0.97 and 0.87 bits a
+character on the practice text, at their best rates, where the GRU had 0.24 and the loop-less cascade 0.24. The
+loop, built and started as the cups game's K3, is slow to learn the wording itself. The marked runs will say how
+far it gets in 6,000 updates. This test asks why it is slow, with two suspects that I can state from the build and
+have partly measured, and then puts CS4's hold switch to the use it was made for.
+  Suspect 1, the start. K3 reads every cell through a gate with a very high gain. Measured on text (selftest 3):
+  at CL1's start the looped cells' gate settings spread by 8.0 and the input cells' by 6.0, so nearly every gate is
+  fully on or fully off and little learning signal can pass; and two thirds of a small disturbance of the loop is
+  still there eight beats later (0.66), so what the loop holds is a scramble of everything it has read. The cups
+  game needed that, because only the loop could hold a state. Text may not.
+  Suspect 2, the read-out. K3's output cells read the loop through tied links. A tied link always votes: its
+  source pulls one way when it is high and the other way when it is low, and the two pulls cannot be set apart. It
+  cannot stay silent. So an output cell is a weighted average of a vote from every looped cell, and a source that
+  has nothing to say about this letter can only be turned down link by link. The cascade, which learns wording as
+  fast as the GRU, reads through free links: four conductances a link, where a source that is low can simply say
+  nothing (selftest 6).
+And one thing CS4 allows. With a hold switch a cell can remember by keeping its charge, so the loop does not have
+to live on the edge to remember. CS4's switches started mostly open because that test had to stay close to K3. For
+text they can start the other way.
+
+THE BUILDS
+  q   the soft start: the input cells' gate gain is one over the spread of their voltages, and the looped cells'
+      gain is turned down, by halving, to the gain at which their gate settings spread by 1.0 with every gate
+      centred on its cell's mean voltage. On seed 1: gain 268 where CL1 has 753 (input cells 11 where CL1 has 68);
+      a disturbance of the loop is 0.16 of its size after eight beats. Starting values only; nothing else differs.
+  f   free links from the looped cells into the output cells (layered.py's four conductances a link, started by its
+      fan-in rule). The loop keeps its tied links. To stay at a million numbers these builds have a few looped
+      cells fewer (477 for 485; with switches 363 for 368).
+  TH.. with this file's holding times: every looped cell has CS4's hold switch, and each cell's switch starts at a
+      setting that gives the cell a holding time of its own (the number of beats in which, left to itself, it
+      keeps 1/e of its charge), spread evenly on a log scale from 1 beat to 1,024 beats, about the length of the
+      longest practice session. Measured on seed 1 (selftest 4): a tenth of the cells under 2.2 beats, half under
+      36, a tenth over 390. In CL1's TH nine cells in ten start with a holding time under a third of a beat.
+TLq, THq and THc (CL1's build with these holding times) are CL1's networks of the same seed, number for number,
+apart from the gates' centres and gains and the switches' centres and gain (selftest 2).
+
+THE PILOT, part of this design (seed 7, the first 600 updates of the full schedule, never marked)
+  1. The four builds without switches: TL (CL1's own pilot runs: 0.9709 at 0.05, 1.2544 at 0.125), and TLf, TLq and
+     TLqf at 0.05 and 0.125. The build with the lowest practice loss over updates 501 to 600, at its better rate, is
+     NX. If NX's better rate is the highest it tried, 0.3 is tried too.
+  2. HX is NX's build with switches and this file's holding times (THf, THq or THqf; THc if NX is TL), at 0.05,
+     0.125 and 0.3. Its marked runs use its best.
+The marked runs: NX and HX, seeds 1-3, CL1's practice and tests. If NX is TL, CL1's own TL runs are NX.
+The comparison arms are CL1's marked runs of TH, TL, GRU and L2.
+
+MARKS (each on every one of seeds 1-3; fresh sessions, questions about things told, unless said)
+  Q1   The new build beats CL1's: HX is 10 points or more above CL1's TH, and its bits a character are lower.
+  Q2   It keeps what it is told: HX is right on 80% or more.
+  Q3   Near the GRU: HX is within 10 points of the GRU, or above it.
+  Q4   Holding is what remembers: HX is 10 points or more above NX.
+  Q5   Long sessions: HX is right on 60% or more of the long test's told questions.
+Reported, not marked: the pilot's table; everything CL1's digest reports; practice bits at set points of practice;
+how the new arms look after practice (gate spreads, holding times, the output gain); the fixed typed session.
+
+PREDICTIONS
+The pilot. My chance that each build is NX: TLqf 45%, TLf 25%, TLq 20%, TL 10%. My guess for the practice loss at
+the better rate: TLf 0.55, TLq 0.60, TLqf 0.40 bits; HX within 0.1 of NX.
+The marks (my chance that each holds on every seed): Q1 60%, Q2 40%, Q3 30%, Q4 55%, Q5 25%.
+What I am least sure of: whether either suspect is the real one. Both are read off the build, and the measurements
+show the start is as I describe it, but nothing yet shows that it is what slows the learning. The holding times
+are a guess borrowed from what is known to help other gated networks keep things for long; whether a cell that
+starts by holding for hundreds of beats can learn to take a new value in one is not known.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. Q2 passes: HX's build is the candidate language core for v1. Next: the same build on stories and dialogue (the
+   owner said yes to downloads at 23:08 UTC; TinyStories is on the machine) with this text mixed in, and a way to
+   type to it.
+2. Q1 passes and Q2 fails: the diagnosis was right as far as it went and is not enough. The tables by thread,
+   changes and gap say what HX cannot hold; the next step is built on that and registered on its own.
+3. Q1 fails: I have misread why the loop is slow, or the cure costs what it gains. Say so plainly, with the pilot's
+   table, which shows what each change did to the learning of wording on its own.
+4. Q4 fails while Q2 passes: the loop without switches does as well on this text, so the switch is not what
+   remembers here. NX is the candidate and the switch stays a thing for the planner and the hand.
+5. CL1's rule 6 holds here too: if the GRU is itself under 80% on a seed, this text is too hard at this size for any
+   arm, and Q2, Q3 and Q5 are not a verdict on the circuit.
+No arm is run again with other settings under these marks. There is no declared revision.
+
+WHAT THIS DOES NOT TEST
+Which part of HX's start matters (the soft gates, the holding times or their spread); a looped layer with free
+links; more than one looped layer; real text. Each would be its own test.
+
+COST
+The pilot: six short runs, perhaps a seventh, then three; the marked runs: six of about 20 to 30 minutes each when
+alone on the card. They share the card with CL1's runs, two at a time: about an hour and a half, about 25 cents.

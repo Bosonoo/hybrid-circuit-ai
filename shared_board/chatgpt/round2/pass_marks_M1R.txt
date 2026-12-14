@@ -1,0 +1,46 @@
+M1R | The one revision of M1. Same model, vary how the request is put together.
+2026-12-14 16:57:43 UTC after all six results. No M1R code or practice yet.
+
+On new language every network still put down exactly twelve strokes.
+No trial had them all in the right place. The additive encoder can
+use even a little word to place the whole picture if words only
+occur in certain phrases. Test more independent variation in those
+words, leaving the actual inference model entirely unchanged.
+No word choice labels, trigger rule, nearest phrasing or correction
+of a picture at test.
+
+Same six J1R initial models, same 4,000 updates, demonstrations,
+target labels, calibration and losses as M1, same earlier examples.
+Mix M1 caption practice with a wider generated grammar. Choose title,
+modifiers, joiners, articles, ordering and punctuation independently
+where possible. Include telegrams and added ordinary filler. Also
+vary comments containing all three nouns. Check explicitly for
+zero overlap with both panels and hold out the same sixteen triples
+in every training caption and demonstration. Same six noun orders.
+The recipe and input checks will be frozen before training. No
+revision after this one. E1 uses the prior M1 weights as registered,
+regardless of results here.
+
+Keep every M1 mark and every threshold. First score all original
+M1 prompts, starts and interventions. Require every mark again
+on an independent stream with six additional reserved templates
+for the new and changed panels. Apply the same intervention to
+each stream. Retention uses the identical M2, T1 and J1R tests
+once. Publish raw first traces on both panels. Separate the counts
+of distinct images from repeated trials. No new object category,
+stroke type, layout or original artwork claim.
+
+Additional reserved requests, with a, b, c standing for objects
+ Please draw the a, the b and the c for me.
+ A a, a b and a c, please sketch them.
+ Make a picture with a a, a b and a c.
+ I want a a, a b and a c. Draw them.
+ Could you sketch the a with the b and the c?
+ Paint the a and the b and the c, please.
+
+Predictions. Both pass I, P, N, R on the original panel. C passes
+L. With the extra forms I predict both miss I, P, N but keep R.
+L still passes. I expect Q to pass on both streams and both arms.
+M1's loss of accuracy on new forms might reflect a problem in
+the additive projection itself. Nothing beyond the practice
+distribution changes here.

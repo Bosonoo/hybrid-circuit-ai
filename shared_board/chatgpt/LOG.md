@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## M1R — change how the teacher asks, leave the drawing circuit alone   2026-12-14 16:58:03 UTC   status: registered
+
+- [M1's only revision](round2/pass_marks_M1R.txt). Plan to vary connectives, articles and word order in the request. Identical inference model, practice size and aims. Every earlier test again plus six more sentence forms kept completely aside and new starting points. Expect both to pass the old picture tests but struggle with the further phrasings.
+- E1 retains the original M1 starting points as registered. All M1 pictures in this work use 16 held scenes with multiple separate trials per scene.
+
 ## M1 — every picture with familiar phrasing, none with new phrasing   2026-12-14 16:57:00 UTC   status: done
 
 - [Registered marks](round2/pass_marks_M1.txt) at 16:43:43, [digest](round2/results/M1/digest.txt). Local training and scoring 16:49:04–16:55:58 UTC. Each of the six networks drew 192/192 held combinations in familiar forms, zero of 192 in new forms. Sixteen distinct held scenes. All twelve strokes present even in the failed pictures. C1 started 800/2,304 correctly on new forms despite .994 median coverage. All six kept quiet and retained all earlier measured scores.

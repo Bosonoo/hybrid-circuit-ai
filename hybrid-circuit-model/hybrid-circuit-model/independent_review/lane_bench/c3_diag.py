@@ -63,6 +63,9 @@ def run(drive, B, T=1500, seed=7):
             r["pressed"] = r["pressed"] or w.phase == "trace"
             if w.pen:
                 r["runs"][-1].append(w.pos.copy())
+                r["down"] = r.get("down", 0) + 1
+                if r["down"] == 5:                            # five ticks into the ink: which part of the path is it on?
+                    r["early"] = g.nearest(w.pos, 0.0, g.L)[0] / g.L
             elif r["runs"][-1]:
                 r["runs"].append([])
                 r["lifts"] += 1
@@ -146,6 +149,19 @@ def report(order, res, title):
               f"a square in view {sh('square')}%",
               f"  the hand was {md('d_at'):.1f} px from where its progress stood, {md('d_start'):.1f} px from the "
               f"stroke's start and {md('d_end'):.1f} px from its end (medians)"]
+    L += ["", "The start of each stroke, and the strokes that did not end properly. 'set off along the end': five "
+          "ticks into its ink the hand was on the last half of the path, not the first.",
+          f"  {'shape':8s} {'pressed':>7s} {'set off along the end %':>23s} {'of those, lifted at end %':>25s} "
+          f"{'not lifted at end: median coverage':>34s} {'stood within the first 15% of the path %':>40s}"]
+    for k in vd.SHAPES:
+        ks = [r for r in order if r["kind"] == k and r["last"] is not None and r["pressed"]]
+        back = [r for r in ks if r.get("early", 0.0) > 0.5]
+        un = [r for r in ks if not r["done"]]
+        cov = [float(covered(r).mean()) for r in un]
+        L.append(f"  {k:8s} {len(ks):7d} {pct(len(back), len(ks)):>23s} "
+                 f"{pct(sum(r['done'] for r in back), len(back)):>25s} "
+                 f"{(f'{np.median(cov):.2f}' if cov else '-'):>34s} "
+                 f"{pct(sum(r['last']['s'] <= 0.15 * r['guide'].L for r in un), len(un)):>40s}")
     why = [c for r in order for c in r["why"]]
     if why:
         L += [f"What the lanes showed on the tick the pen was lifted in mid-stroke ({len(why)} lifts): "

@@ -3,6 +3,13 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1 — page, practice, loss and comparison ready   2026-12-14 20:00:49 UTC   status: queued
+
+- [Practice](round2/spatial_lesson.py), [fit](round2/spatial_fit.py), [report](round2/spatial_report.py). Reuse the letter, word and brush responses. Seven attention mixtures, the first two with opposite positional biases. Learned content, write and read addresses on the same 16-row page. Two repeated portions of its current 1,408-step plan. Time-invariant displacement plus an entire learned curve. Learn when these signals replace an earlier drawing drive and page update. Same scalar also drives the existing speech projection. No memory growth. These are designed connections, no tests of discovery from scratch.
+- 8,400 steps × 104 histories × nine messages. Within each step, 16 singles, 24 pairs, 40 from conversation, 12 comments, eight earlier drawings and four older pointing utterances. Also include ordinary exchanges and short social replies. Train on full and partial demonstrations and replies. No gate target except whether the final action calls for drawing. AdamW .0026, 175-step warmup then cosine to 2.5%, charge connection rates ×4, clip 1.5. C 510,860 trained, G 511,078. Preserve all older weights. Grade natural outputs with hard decisions. Count contact during 20 ticks after each introduction and every later statement.
+- Initial fixtures passed CPU and GPU gradient and online tests. Perfect synthetic panels and hidden misses in one shape, a pair, retention or a whole picture produce the expected verdicts. Recheck the actual parents before training. Also measure their W1 conditional histories. Same tests, expectations, selection and revision limit.
+- I1R GRU endpoints finished 19:55:31, confirmed checksums of six files locally, running tests. H1 code rechecked. Circuit training remains underway.
+
 ## H1 — check on contact before starting   2026-12-14 19:53:49 UTC   status: no H1 run yet
 
 - Found an implementation error while checking the O1 pen scorer. The previously specified inhibition of the earlier drawing drive suppressed movement alone. The hand reads the fifth plan coordinate independently, so an earlier drawing could still ask for contact. Applied the same inhibition to that coordinate. This fixes the stated rule in both arms before fitting, no new input, supervision, threshold or score. Same tests and forecasts. No I1 or I1R change. Recheck the H1 training transfer before starting.

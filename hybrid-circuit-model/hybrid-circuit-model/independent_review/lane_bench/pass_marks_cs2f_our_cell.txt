@@ -1,0 +1,60 @@
+PASS MARKS AND PREDICTIONS: CS2f, does the cells-only build learn the cups game in our own cell? (circuit_state2f.py)
+Written Tuesday 15 December 2026, 3:46 am Sydney time (14 December, 16:46 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_state2f.py does not exist yet. Nothing has been trained for the arm F1 below.
+
+WHY
+CS2e (results/circuit_state2e/README.md): a network made of cells alone learns the cups game on every seed, given
+6,000 updates. It is 32 input cells, a looped layer and three output cells, all in ChatGPT's kind of cell. Its rule
+1 says the build is to be tried in layered.py's cell next. That is this test.
+What CS2e showed to matter was a layer of cells in front of the loop: with the lanes fed straight into the looped
+layer nothing was learned (D5), and the nearest thing in our own cell, LPv of CS2c (one looped layer, lanes straight
+in, a lively start), also learned nothing at 2,000 updates. Our own cell has never been tried with this build.
+
+ARMS (layered.py's cell, run by CS1's own forward pass; CS1's cups game, streams, practice and test; seeds 1-3)
+  F1   The build of E1 in our cell: the five lanes feed a layer of 32 input cells; those cells and the loop's own
+       register feed one looped layer; the output cells read the looped layer. Made as CS2b's class with one layer
+       of 32 under the loop, and with three sets of links switched off for good (masked, not trainable): the input
+       cells' links from the register (they do not see the loop), the looped cells' links from the lanes (they see
+       the lanes only through the input cells), and the output cells' links from the lanes and the input cells.
+       The input cells are fast (capacitance 0.002 to 0.006, as the loop layer's and the output cells' already are).
+       Starting values: CS1's, then CS2c's lively gates, starting values only: each input cell's two gates and each
+       looped cell's two gates become a matched pair centred on that cell's own mean voltage on random streams, with
+       gain 30.4 times the root of the number of sources the cell has in use (5 for an input cell). The lane links
+       of the input cells keep CS1's strong start; nothing else is changed.
+       The looped layer's width is the one whose trainable count comes nearest to LF's 86,999.
+  F0   LPv of CS2c, unchanged (one looped layer of 144 cells, lanes straight in, lively start).
+Practice: F1 with 2,000 updates (CS1's) and with 6,000; F0 with 6,000 (CS1's schedule stretched, as in CS2).
+
+RUNS (9): F1 at 2,000, F1 at 6,000, F0 at 6,000; three seeds each.
+
+MARKS (each on every one of seeds 1-3: at least 90% of beats right on beats 129-256)
+  G1   F1 with 6,000 updates.
+  G2   F1 with 2,000 updates.
+  G0   F0 with 6,000 updates.
+Reported, not marked: every band, the loop cut, the long test (200 streams of 2,048 beats), the first update with
+the loss under 0.05, the loop's strength before and after practice.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  G1 30%    G2 12%    G0 7%
+  F1 learns the cups (at least 90%) on at least one seed at 6,000 updates: 50%.
+  Seeds that learn it, single guesses out of three: F1 2,000: 0. F1 6,000: 1. F0 6,000: 0.
+Why G1 is not higher: this is the same build as E1 but not the same cell. Our links are free conductances with our
+own starting rule, our gates can drift during practice, and a beat is four small steps. In our cell the loop has so
+far learned the cups on one seed of three at best. Why it is not lower: the two things CS2d and CS2e found to
+matter, sharp signals and a layer of cells in front of the loop, are both here for the first time.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. G1 or G2 passes: our own cell learns the cups game with this build. The build (input cells, a looped layer,
+   output cells, sharp matched gates) is adopted for our loop circuit, and goes into the planner and the hand under
+   their own tests.
+2. Neither passes and F1 learns on one or two seeds at 6,000: said as such. The next test finds what makes it
+   unreliable, starting with ChatGPT's link expressed in our cell.
+3. F1 learns on no seed: the build is not enough in our cell. What still differs is the link (in ChatGPT's cell a
+   link's two conductances are tied and are shares of a fixed total) and the time stepping. The next test puts that
+   link into our forward pass. Until then the cells-only candidate is E1, in ChatGPT's cell.
+4. G0 says whether more practice alone was enough for the looped layer with the lanes fed straight in.
+No arm is run again with other settings under these marks. There is no declared revision.
+
+COST
+9 runs on processors, on the machine already rented: about 12 minutes each at 2,000 updates and 35 to 50 minutes
+each at 6,000, side by side. A few cents. No GPU, no download.

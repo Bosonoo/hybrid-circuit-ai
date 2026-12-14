@@ -36,9 +36,11 @@ def earlier(folder,name,r,s):
     return speech+motor
 
 
-def verify(export=False,prefix="M1",expected=EXPECTED):
+def verify(export=False,prefix="M1",expected=EXPECTED,retention=None):
     folder = HERE/"results"/prefix
     def get(f):
+        if retention and f.endswith(("_language_result.json","_retention_result.json")):
+            return load_json(folder.parent/retention/f.replace(prefix+"_",retention+"_",1))
         if export:
             save_json(folder/f,load_json(WORK/f))
         return load_json(folder/f)

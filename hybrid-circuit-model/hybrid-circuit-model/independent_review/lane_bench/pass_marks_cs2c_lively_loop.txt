@@ -72,3 +72,19 @@ No arm is run again with other settings under these marks. There is no declared 
 COST
 36 runs of about 25 minutes or less on processors, on the machine already rented. About USD 0.15. No GPU, no
 download.
+
+NOTE 1 (2:57 am Sydney time, 15:57 UTC, 15 December; before any run): the script is written and its selftest passed
+on this chat's own processors. Nothing was trained: the selftest makes one update of each arm on 16 streams to see
+that the loss is finite and two updates at a learning rate of 1e-9 to time them. Details fixed while writing, all
+before any run:
+- The script's one-beat step, used for the resting voltages and for the measurement, gives the forward pass's
+  outputs exactly, beat after beat (selftest 1).
+- The lively start changes only the lane links of the layers and the loop layer's gate values; parts and trainable
+  counts are those of LF, LW and LP (selftest 2). It is the same every time it is made (selftest 6).
+- The measured starting number by this script, seed 1, on the cups: LFv 0.623 (plain 0.012), LWv 0.672 (plain
+  0.031), LPv 0.829 (plain 0.055); ChatGPT's looped layer rebuilt, seed 1: 0.924. The figures in the marks above
+  were means over seeds 1-3 on other random streams, from this chat's own cells; both sets say the same thing. Each
+  run records its own starting and ending number.
+- The lanes of the output cells are left as built; only the layers' lane links start gently.
+- Timing here: LFv and LWv 0.94, LPv 0.34 seconds an update on one thread.
+- Order: the nine cups runs start first; 16 runs at a time beside the runs still going.

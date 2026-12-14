@@ -1,0 +1,60 @@
+HX | Which signal carried the answer? 384 histories per line. 192 pairs.
+Full grades require both the spoken sentence and the last ten positions within 1.5 pixels.
+Path grades require every new word in order, including the terminal colour, by nearest input code.
+The first tick starts from the original query. Cuts swap the result of tick 3 in S and 4 in N.
+Every altered score is joint. Transfer grades against donor then original. Other cuts use original.
+Run  links   say held both pairs   path Q   go   donor own   reset silent flat erase   within5(silent)
+C1     6    320   92   92    0     272  272       92    1   91   86    0    0       True
+C1     9    278   68   68    0     224  224       67    0   69   67    0    0       True
+G1     6    381    9    9    0     384  384       10    0    7   15    0    0       True
+G1     9    275   12    8    0     376  376        5    0    8   20    0    0       True
+C2     6    384  128  128    0     384  384      128    0  128  122    0    0       True
+C2     9    382  129  129    1     384  384      129    0  128  102    0    0       False
+G2     6    384  128  128    0     384  384      128    0  128  127    0    0       True
+G2     9    384  128  128    0     384  384      128    0  128  118    0    0       True
+C3     6    384  128  128    0     384  384      128    0  128  128    0    0       True
+C3     9    383  128  128    0     384  384      127    0  128  126    0    0       True
+G3     6    384  255  255   63     384  384      255    0  255  241    0    0       True
+G3     9    384  243  243   59     384  384      247    0  248  229    0    0       True
+
+Nearest word right per tick, starting at input (0) and holding at the final colour.
+                    0   1   2   3   4   5   6   7   8   9  10  11  12
+C1  S  question  384 344 334 306 289 272 272 272 272 272 272 272 272
+C1  S  action    384 344 334 306 289 272 272 272 272 272 272 272 272
+C1  N  question  384 372 344 312 292 280 265 245 224 226 226 225 226
+C1  N  action    384 372 344 312 292 280 265 245 224 226 226 225 226
+G1  S  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+G1  S  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+G1  N  question  384 384 384 384 384 384 384 384 383 376 380 382 383
+G1  N  action    384 384 384 384 384 384 384 384 383 376 380 383 383
+C2  S  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+C2  S  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+C2  N  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+C2  N  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+G2  S  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+G2  S  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+G2  N  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+G2  N  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+C3  S  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+C3  S  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+C3  N  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+C3  N  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+G3  S  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+G3  S  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+G3  N  question  384 384 384 384 384 384 384 384 384 384 384 384 384
+G3  N  action    384 384 384 384 384 384 384 384 384 384 384 384 384
+
+C F  FFF  FAIL  WRONG
+C P  FFF  FAIL  WRONG
+C X  FFF  FAIL  WRONG
+C R  FFF  FAIL  RIGHT
+C Z  FFF  FAIL  RIGHT
+C O  FFF  FAIL  WRONG
+C N  FFF  FAIL  RIGHT
+G F  FFF  FAIL  WRONG
+G P  FFF  FAIL  WRONG
+G X  FFF  FAIL  WRONG
+G R  FFF  FAIL  RIGHT
+G Z  FFF  FAIL  RIGHT
+G O  FFF  FAIL  WRONG
+G N  FFF  FAIL  RIGHT

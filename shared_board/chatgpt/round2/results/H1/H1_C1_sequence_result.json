@@ -1,0 +1,479 @@
+{
+  "ack": 128,
+  "bench": 41509,
+  "blobs": {
+    "vision": "4935b7818b632fd692a6974928e6e6560b449714",
+    "vision_draw": "4596311641b10d8226f3401118cc36f95432bca9",
+    "vision_eye": "64f8b834db18698588a3d8238f58bb942b871108"
+  },
+  "complete": 101,
+  "drawing": {
+    "by_kind": {
+      "boat": {
+        "coverage": 1.0,
+        "made": 32,
+        "n": 32
+      },
+      "castle": {
+        "coverage": 1.0,
+        "made": 31,
+        "n": 32
+      },
+      "cloud": {
+        "coverage": 1.0,
+        "made": 32,
+        "n": 32
+      },
+      "flag": {
+        "coverage": 1.0,
+        "made": 32,
+        "n": 32
+      },
+      "flower": {
+        "coverage": 1.0,
+        "made": 30,
+        "n": 32
+      },
+      "house": {
+        "coverage": 1.0,
+        "made": 31,
+        "n": 32
+      },
+      "kite": {
+        "coverage": 1.0,
+        "made": 30,
+        "n": 32
+      },
+      "moon": {
+        "coverage": 1.0,
+        "made": 31,
+        "n": 32
+      },
+      "sun": {
+        "coverage": 1.0,
+        "made": 31,
+        "n": 32
+      },
+      "tent": {
+        "coverage": 1.0,
+        "made": 30,
+        "n": 32
+      },
+      "tree": {
+        "coverage": 1.0,
+        "made": 31,
+        "n": 32
+      },
+      "windmill": {
+        "coverage": 1.0,
+        "made": 31,
+        "n": 32
+      }
+    },
+    "by_scene": {
+      "boat flag kite": {
+        "made": 8,
+        "n": 8
+      },
+      "boat flower moon": {
+        "made": 8,
+        "n": 8
+      },
+      "boat tree cloud": {
+        "made": 8,
+        "n": 8
+      },
+      "boat windmill sun": {
+        "made": 8,
+        "n": 8
+      },
+      "castle flag cloud": {
+        "made": 8,
+        "n": 8
+      },
+      "castle flower sun": {
+        "made": 7,
+        "n": 8
+      },
+      "castle tree moon": {
+        "made": 8,
+        "n": 8
+      },
+      "castle windmill kite": {
+        "made": 8,
+        "n": 8
+      },
+      "house flag moon": {
+        "made": 8,
+        "n": 8
+      },
+      "house flower kite": {
+        "made": 7,
+        "n": 8
+      },
+      "house tree sun": {
+        "made": 8,
+        "n": 8
+      },
+      "house windmill cloud": {
+        "made": 8,
+        "n": 8
+      },
+      "tent flag sun": {
+        "made": 8,
+        "n": 8
+      },
+      "tent flower cloud": {
+        "made": 8,
+        "n": 8
+      },
+      "tent tree kite": {
+        "made": 7,
+        "n": 8
+      },
+      "tent windmill moon": {
+        "made": 7,
+        "n": 8
+      }
+    },
+    "coverage": 1.0,
+    "first": {
+      "made": 372,
+      "n": 384
+    },
+    "last": {
+      "made": 372,
+      "n": 384
+    },
+    "n": 128,
+    "starts": 1488,
+    "stray": 0.0,
+    "strokes": {
+      "made": 1488,
+      "n": 1536
+    },
+    "twelve": 124,
+    "whole": 124
+  },
+  "ended": "2026-12-14 20:29:19 UTC",
+  "exact_colour": 128,
+  "exact_name": 128,
+  "false_ink": 0,
+  "messages": 14,
+  "meta": {
+    "elapsed": 849.234,
+    "ended": "2026-12-14 20:21:18 UTC",
+    "milestones": [
+      {
+        "loss": [
+          0.3611278,
+          2.1254213,
+          0.5845396,
+          0.3922675,
+          1.6203939,
+          3.2353134
+        ],
+        "step": 300
+      },
+      {
+        "loss": [
+          0.1759688,
+          0.2020002,
+          0.0017407,
+          0.2594422,
+          0.6116727,
+          2.560358
+        ],
+        "step": 600
+      },
+      {
+        "loss": [
+          0.14464,
+          0.3120363,
+          0.039085,
+          0.2596207,
+          0.7373546,
+          2.6143098
+        ],
+        "step": 900
+      },
+      {
+        "loss": [
+          0.1373921,
+          0.2172127,
+          0.0037795,
+          0.250034,
+          0.6177433,
+          2.5891051
+        ],
+        "step": 1200
+      },
+      {
+        "loss": [
+          0.1306859,
+          0.2156388,
+          0.0057749,
+          0.2516538,
+          0.6190648,
+          2.5895505
+        ],
+        "step": 1500
+      },
+      {
+        "loss": [
+          0.1015974,
+          0.251065,
+          0.0168828,
+          0.2521053,
+          0.6587835,
+          2.5727689
+        ],
+        "step": 1800
+      },
+      {
+        "loss": [
+          0.1001188,
+          0.2385796,
+          0.0062536,
+          0.2548295,
+          0.6345304,
+          2.5772696
+        ],
+        "step": 2100
+      },
+      {
+        "loss": [
+          0.0728059,
+          0.2672389,
+          0.0075294,
+          0.2539839,
+          0.6479661,
+          2.598171
+        ],
+        "step": 2400
+      },
+      {
+        "loss": [
+          0.0592879,
+          0.2680774,
+          0.0100643,
+          0.2543617,
+          0.6455401,
+          2.5737646
+        ],
+        "step": 2700
+      },
+      {
+        "loss": [
+          0.0593182,
+          0.2676662,
+          0.0087063,
+          0.2490577,
+          0.6469874,
+          2.6085339
+        ],
+        "step": 3000
+      },
+      {
+        "loss": [
+          0.0580818,
+          0.2482032,
+          0.0063004,
+          0.2491045,
+          0.6444263,
+          2.6008391
+        ],
+        "step": 3300
+      },
+      {
+        "loss": [
+          0.0597015,
+          0.2576953,
+          0.0064227,
+          0.2507345,
+          0.6414953,
+          2.5791509
+        ],
+        "step": 3600
+      },
+      {
+        "loss": [
+          0.0596772,
+          0.256927,
+          0.0068005,
+          0.2492623,
+          0.647128,
+          2.6238637
+        ],
+        "step": 3900
+      },
+      {
+        "loss": [
+          0.059025,
+          0.2571041,
+          0.0064156,
+          0.2470794,
+          0.6408355,
+          2.5759373
+        ],
+        "step": 4200
+      },
+      {
+        "loss": [
+          0.0582925,
+          0.2494294,
+          0.0046187,
+          0.2510788,
+          0.6375257,
+          2.6066735
+        ],
+        "step": 4500
+      },
+      {
+        "loss": [
+          0.059148,
+          0.2585213,
+          0.0075102,
+          0.2442992,
+          0.6500038,
+          2.6482763
+        ],
+        "step": 4800
+      },
+      {
+        "loss": [
+          0.0597915,
+          0.25137,
+          0.0068238,
+          0.2480908,
+          0.6425881,
+          2.5996518
+        ],
+        "step": 5100
+      },
+      {
+        "loss": [
+          0.0597944,
+          0.2518537,
+          0.0050795,
+          0.2473167,
+          0.6377425,
+          2.5893526
+        ],
+        "step": 5400
+      },
+      {
+        "loss": [
+          0.0594351,
+          0.2615446,
+          0.0063381,
+          0.2470782,
+          0.6447578,
+          2.623965
+        ],
+        "step": 5700
+      },
+      {
+        "loss": [
+          0.0579356,
+          0.2406648,
+          0.0065873,
+          0.2485709,
+          0.6427183,
+          2.6291478
+        ],
+        "step": 6000
+      }
+    ],
+    "model_parent": "208fe0d5522c4fbef495e2d38a3dfe11cda63d3a1f54aa22be1969fbfdecb92a",
+    "name": "C1",
+    "parent": "a09fc9baab1a88ef03585577",
+    "practice": "2fc34e791fa744553d835918",
+    "previous": "I1R",
+    "started": "2026-12-14 20:07:08 UTC",
+    "state": 128235,
+    "total": 4276632,
+    "trainable": 443487,
+    "updates": 6000
+  },
+  "moved": 0,
+  "n": 128,
+  "name": "C1",
+  "named": {
+    "held": 105,
+    "ink": 0,
+    "n": 128,
+    "within_one": 99
+  },
+  "panels": "a8384de838f63f679889767f",
+  "plus_quiet": 101,
+  "quiet": 1024,
+  "quiet_n": 1024,
+  "remembered": {
+    "held": 128,
+    "ink": 0,
+    "n": 128,
+    "within_one": 128
+  },
+  "started": "2026-12-14 20:28:23 UTC",
+  "summary": 128,
+  "ticks": 3104,
+  "vision": {
+    "accuracy_median_px": 0.133,
+    "by_shape": {
+      "arc": {
+        "accuracy": 0.1405,
+        "coverage": 1.0,
+        "n": 57,
+        "start_finish_pct": 100.0
+      },
+      "corner": {
+        "accuracy": 0.1226,
+        "coverage": 1.0,
+        "n": 65,
+        "start_finish_pct": 100.0
+      },
+      "line": {
+        "accuracy": 0.1089,
+        "coverage": 1.0,
+        "n": 51,
+        "start_finish_pct": 100.0
+      },
+      "ring": {
+        "accuracy": 0.1378,
+        "coverage": 1.0,
+        "n": 69,
+        "start_finish_pct": 100.0
+      },
+      "square": {
+        "accuracy": 0.1205,
+        "coverage": 1.0,
+        "n": 52,
+        "start_finish_pct": 100.0
+      },
+      "triangle": {
+        "accuracy": 0.1416,
+        "coverage": 1.0,
+        "n": 59,
+        "start_finish_pct": 88.14
+      },
+      "zigzag": {
+        "accuracy": 0.1438,
+        "coverage": 1.0,
+        "n": 62,
+        "start_finish_pct": 100.0
+      }
+    },
+    "coverage_median": 1.0,
+    "finished_pct": 98.31,
+    "jerk_median": 45126.3502,
+    "ms_median": 1440.0,
+    "quiet_move_pct": 100.0,
+    "quiet_pen_pct": 100.0,
+    "start_and_finish_pct": 98.31,
+    "started_pct": 100.0,
+    "stray_median": 0.0,
+    "stretches": 531,
+    "strokes": 415
+  }
+}

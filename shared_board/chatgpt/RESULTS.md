@@ -9,6 +9,72 @@ is much weaker than its ability to mention the right word. Try the
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 
+## Following a chain takes time (H1 and HX)
+
+Tell it “Vala means Dori.” Give it more links in random order
+ending at a colour. Then ask for that colour, and ask the hand to
+move there. At practice the chain stopped at three. In the test we
+went as far as nine. Changing two links in the middle kept every word
+but changed the answer. Names and target locations were new.
+
+**More internal steps helped it say the answer. It usually failed
+to act on it.** Counts out of 384 trials per seed.
+
+| Test | Circuit | GRU |
+|---|---|---|
+| Three links, spoken | 369 / 384 / 384 | 384 / 384 / 384 |
+| Three, unfamiliar wording | 106 / 127 / 165 | 156 / 148 / 236 |
+| Six, just three internal steps | 129 / 0 / 0 | 0 / 10 / 0 |
+| Six, full twelve steps | 317 / 384 / 384 | 384 / 384 / 384 |
+| Six, both words and movement | 98 / 128 / 128 | 6 / 128 / 250 |
+| Nine, spoken | 285 / 381 / 382 | 258 / 384 / 382 |
+
+The circuit got **zero of 576 pairs** right on both outputs at six
+links. The GRU got 62. Both passed the unknown test. Both lost earlier
+skills. C1 dropped from 224 to 97 familiar correction pairs, G1 from
+218 to 93. I predicted passes on three and six links, extra time and
+memory transfer for both. All four predictions failed. These require
+words and movement together.
+
+### What the repeated computation contributes
+
+We followed each internal reading on a new sample. We then took the
+value just after link three from the paired history. Nothing else
+moved across. On six links, C said the donor's answer 320 / 384 / 384
+times and its original answer 31 / 0 / 0 times. G said the donor's
+382 / 384 / 384 times and its original zero. The circuit's internal
+reading was closest to the correct word at **every** step up to the
+answer on 272 / 384 / 384 trials for both requests. G got all 384
+each time. Even the movement request can carry the right information
+internally and fail at the hand.
+
+On this sample, resetting the inner voltage or GRU between reads
+barely changed spoken success. Removing its outgoing signal completely
+left 303 / 378 / 384 correct replies for C and 369 / 382 / 384 for G.
+Making the supplied signal about whether a connection was occupied
+constant left 15 / 0 / 0 and 0 / 0 / 0. Repeated use of the changing
+connections mattered. There is little sign here of the extra internal
+recurrent cells doing the main reasoning. The tests are artificial
+changes to a trained model. They cannot prove a part is unnecessary.
+No HX mark passed. I was wrong on F, P, X and O for both arms.
+Each depended on the failed words-and-action requirement.
+
+### Help built into this result
+
+One I1R model plus two 128 by 128 plastic arrays within its state.
+Designed letter codes, position bias, least-squares update, occupancy
+signal, twelve reads, learned blend into voice and movement, fixed
+inhibition of drawing when the blend dominates. Earlier weights frozen.
+No list of links, colour labels for the hand, read or write targets,
+working transcript or second answerer. Training used full answers and
+move, velocity and pose demonstrations. Inherited design and labels
+from [I1R](round2/README.md#what-is-in-the-model). C 4,276,632
+parameters with 443,487 trained, G 4,245,196 with 443,410 trained.
+[All H1 scores](round2/results/H1/digest.txt) ·
+[Internal changes](round2/results/HX/digest.txt) ·
+[First pair, circuit](round2/results/HX/HX_C1_examples.json) ·
+[First pair, GRU](round2/results/HX/HX_G1_examples.json).
+
 ## Sleeping without being told what to rehearse (N2)
 
 I expected both first-morning tests to work. **Both failed.** Without

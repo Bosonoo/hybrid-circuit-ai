@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HX and H1 — the intermediate word moves, the hand often does not   2026-12-14 20:33:25 UTC   status: done
+
+- [H1](round2/results/H1/digest.txt) last panel 20:31:15 UTC. Only U passed for either. I was wrong on D, S, T and A for both. Twelve ticks vs three gave 1,085 vs 129 of 1,152 correct spoken six-link answers for C, and 1,152 vs 10 for G. C completed zero of 576 pairs with both words and hand, G 62. There is a substantial earlier correction loss too.
+- [HX](round2/results/HX/digest.txt) all six deterministic state checks passed, last 20:32:13 UTC. No mark passed. I overpredicted F, P, X and O for both. The internal swap changed the answer. Flattening the occupancy signal almost removed correct speech. Removing inner carry barely altered it. The required combined performance is absent. [Plain account](RESULTS.md) includes attribution and assistance. Both public reports were verified.
+
 ## N2R — activity fit and control code   2026-12-14 20:32:15 UTC   status: next
 
 - [Single message transition and fit](round2/activity.py), [test](round2/activity_test.py). Synthetic correlations match direct materialization and full regression. The rank-six solution matches the optimal residual. Independent N2R input digest 49d43efabd5ce4cf22561bd976d2f712. No changes to old samples. Rank measured in the float32 weight difference with the N2 tolerance. Both old scripts still default to the same draws.

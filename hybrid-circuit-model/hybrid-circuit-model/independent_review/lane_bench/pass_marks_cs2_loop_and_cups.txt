@@ -1,0 +1,107 @@
+PASS MARKS AND PREDICTIONS: CS2, why did the inner loop miss the cups game? (circuit_state2.py)
+Written Tuesday 15 December 2026, 2:13 am Sydney time (14 December, 15:13 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_state2.py does not exist yet. Nothing has been run, on any machine, for any arm below.
+
+WHY
+CS1 (pass_marks_cs1_circuit_state.txt, results/circuit_state/README.md) found that the layered circuit cannot keep a
+state whose next value depends on its present value, and that an inner loop of 16 cells cures this for a flipping bit
+and a count round three, on every seed. The same loop did not learn the cups game (SHELL): 32.78, 32.80 and 34.31% on
+beats 129-256, where a GRU of the same size scored 100%. CS1's mark F failed and stays failed whatever happens here.
+CS1's own second round was not allowed by its rule, so nothing was run again. This test asks why the loop missed
+the cups game. Three suspects, each with one arm:
+1. Too little practice. On the cups the GRU's loss sat near 0.95 for 700 to 900 updates and then fell within 200.
+   The loop circuit's loss crept down to 0.82-0.86, as the plain circuit's did, and never broke. On the two tasks it
+   learned, the loop circuit needed 1.2 to 2 times the GRU's updates (losses read from CS1's result files on the
+   rented machine).
+2. Two stages. A conductance cell moves toward up / (up + down), where up and down are sums over its sources. No
+   single cell can work out a next state that needs "this symbol AND this state": if the swap S12 must send a cell
+   high from one cup and low from another, while a filler does the opposite, the four cases cannot all be met by
+   sums (the same knot as exclusive-or). So the circuit needs a first stage of cells that each answer one such
+   question and a second that adds them up. Flipping needs two such cells and counting three, and the loop found
+   them. The cups need six, and no fading count helps the search along. A link made of two switches in series, one
+   worked by a lane and one by a register cell, conducts only when both are on, so the question is answered inside
+   one link. Published work points the same way: networks whose cells multiply an input by a state learn small
+   state machines readily (Giles, Miller, Chen, Chen, Sun and Lee, Neural Computation 4(3):393-405, 1992), and
+   Knorozova and Ronca (arXiv 2312.09048) show that cascades like this one need such cells to go beyond
+   non-counting languages.
+3. Nothing teaches the loop what to carry. In flipping and counting, the plain circuit's cheat (a fading count)
+   already says something true about the state, so the loop has something to grip. With the cups no fading trace
+   says where the ball is: the plain circuit scored 48 to 51% even inside the practised length. The loop's content
+   is then taught only by the error carried back through up to 32 beats. If the register also carries the
+   circuit's own last answer, what the loop carries is taught at every beat by the task's own answers.
+   CS1's pass marks named this as a next loop ("feeding back its own answer").
+
+THE TASKS, THE PRACTICE AND THE TEST are CS1's, unchanged (same streams for the same seed): one symbol a beat, half
+the beats fillers; 64 fresh streams of 32 beats an update; Adam, the rate falling on a cosine from full to a tenth,
+gradient clipped at 1, learning rate 0.001 for G and 0.02 for the circuits; test on 200 fresh streams of 256 beats
+(bench seed 7), scored by band of beats; FAR means beats 129-256. Two practice lengths: 2,000 updates (CS1's) and
+6,000 (the same cosine stretched over 6,000).
+
+ARMS (seeds 1-3)
+  G    CS1's GRU, by CS1's own code.
+  LF   CS1's loop circuit, by CS1's own code: four layers and a narrow fast layer C of 16 cells; C's voltages at the
+       end of a beat are sources for every layer during the next beat.
+  LS   LF plus two-switch links into C. For every pair of one lane and one register gate (16 register cells, two
+       gates a cell), each C cell gets one pull-up link and one pull-down link made of two equal switches in
+       series, the first worked by the lane's gate g and the second by the register cell's gate h. A link conducts
+       k * 2gh / (g + h), the conductance of two switches in series, where k is the link's conductance with both
+       switches on: trained, between 0 and 1 like every other link, started by layered.py's fan-in rule (about
+       0.10). Nothing is wired for a task. On SHELL this adds 5,120 trainable values (about 6%). With the loop cut
+       these links carry nothing. Seed for seed, LS starts as LF plus these links.
+  LA   LF with a wider register: besides C's voltages it keeps the output cells' voltages at the end of the beat
+       (the circuit's own last answer), read through two gates a cell, as sources for the four layers and for C
+       during the next beat. In practice and in the test alike the answer fed back is the circuit's own, never the
+       right one. On SHELL this adds about 2,500 trainable values (about 3%).
+Hand-built parts: none beyond this wiring. Labels: the task's own answers only. State outside the circuit: none.
+
+RUNS (34)
+  R    SHELL, LF, 2,000 updates, seed 1: a repeat of CS1's run through the new script.
+  P    SHELL, LF, 6,000 updates, seeds 1-3.
+  S    SHELL, LS, 2,000 updates, seeds 1-3.        SL   SHELL, LS, 6,000 updates, seeds 1-3.
+  A    SHELL, LA, 2,000 updates, seeds 1-3.
+  KS   LATEST, TOGGLE and COUNT3, LS, 2,000 updates, seeds 1-3.
+  KA   LATEST, TOGGLE and COUNT3, LA, 2,000 updates, seeds 1-3.
+  SHELL, G, 6,000 updates, seeds 1-3 (reported beside P and SL).
+
+MARKS (each must hold on every seed it names)
+  R    The new script repeats CS1: the four band scores and the last loss equal those in CS1's result file for
+       SHELL, LF, seed 1. If R fails, nothing else is judged until the difference is found.
+  P    More practice is enough: LF with 6,000 updates scores at least 90% FAR on SHELL.
+  S    The two-switch link is enough at CS1's practice: LS with 2,000 updates scores at least 90% FAR on SHELL.
+  SL   LS with 6,000 updates scores at least 90% FAR on SHELL.
+  A    The answer loop is enough at CS1's practice: LA with 2,000 updates scores at least 90% FAR on SHELL.
+  KS   The new link breaks nothing: LS with 2,000 updates scores at least 90% FAR on LATEST, TOGGLE and COUNT3.
+  KA   The same for LA.
+Reported, not marked: every band for every run; each loop arm tested with its loop cut; the first update at which
+the loss (mean of 100 updates) is under 0.05; G with 6,000 updates; trainable counts; seconds an update.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  R 95%    P 25%    S 45%    SL 55%    A 60%    KS 75%    KA 70%
+  At least one of P, S and SL: 60%.
+  Seed 1, SHELL, FAR, single guesses: LF 6,000: 40.   LS 2,000: 90.   LS 6,000: 95.   LA 2,000: 95.   G 6,000: 100.
+Why P is low: CS1's loss on the cups was falling by 1% in 500 updates when practice ended, and it was following the
+plain circuit's curve, not finding the loop. Why S is not higher: a new kind of link with generic starting values,
+and the register still has to come to hold the ball's place before the links can use it. Why A is not higher: the
+answer the circuit feeds back starts as a guess, and the bench has seen loops that settle on a wrong habit.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. S and KS pass: the two-switch link becomes part of the loop. Next, under its own registration: the loop with
+   these links goes into the hand's world, in place of a hand-built part.
+2. S fails and SL passes: the link helps only with three times the practice. Before it is used, LS with 6,000
+   updates must also score at least 90% FAR on the other three tasks on every seed (run then, under these marks).
+3. P passes and neither S nor SL does: the loop as built was enough and CS1 gave it too little practice. Before it
+   is used, LF with 6,000 updates must pass the other three tasks in the same way. If P and S both pass, rule 1
+   applies and the report says that the link buys speed, not ability.
+4. A passes and none of P, S, SL does: the task alone does not teach a hidden loop what to carry; a loop works when
+   what it carries is something the circuit says. The hand then gets answer loops for the state it puts out
+   itself (pen up or down, where it is), and teaching a hidden loop gets its own test before any claim about
+   hidden state.
+5. None of P, S, SL, A passes: the cups game stays out of reach of this family at this size. Say so in the review
+   and the prompt for ChatGPT. The hand step goes ahead only for what CS1 showed the loop can do (flip, count).
+6. KS or KA fails where S or A passes: that arm is not used until the task it broke is understood.
+No arm is run again with other settings under these marks. There is no declared revision.
+
+COST
+31 circuit runs and 3 GRU runs on processors, on the machine already rented (USD 0.138 an hour; the owner agreed at
+1:35 am to keep it for this round, up to USD 10 more). The six 6,000-update runs should take about 70 minutes and the
+others about 25. About USD 0.20. No GPU, no download.

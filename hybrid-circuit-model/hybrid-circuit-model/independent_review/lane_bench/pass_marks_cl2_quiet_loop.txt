@@ -1,6 +1,6 @@
 PASS MARKS AND PREDICTIONS: CL2, why the looped circuit learns wording slowly, and a loop that remembers by holding
 (circuit_lang2.py; it imports circuit_lang.py and talk_world.py unchanged)
-Written Tuesday 15 December 2026, 10:30 am Sydney time (14 December, 23:30 UTC), by Claude (an AI assistant made by
+Written Tuesday 15 December 2026, 10:28 am Sydney time (14 December, 23:28 UTC), by Claude (an AI assistant made by
 Anthropic). circuit_lang2.py exists and its selftest passes on processors. No network of CL2 has been trained.
 CL1's twelve marked runs started at 23:12:09 UTC and are still running; I have looked at none of their logs or
 results. What I have seen of CL1 is its pilot (CL1's NOTE 1). CS4 ended at 23:11:45 UTC with every mark passed.

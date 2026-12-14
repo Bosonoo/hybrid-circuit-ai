@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HZ — can a value close to zero still carry a link?   2026-12-14 23:52:24 UTC   status: registered
+
+- [Protocol and predictions](round2/pass_marks_HZ.txt). An isolated test on the frozen H1R models. A least squares fit is influenced by a zero observation. Check whether C1's two-name addresses constrain the read even with their values removed, and whether the contribution of a final definition alternates sign with depth. New names, paired stories, three seeds and unchanged G comparator. Privileged replay branches never enter ordinary inference. No training, no HC or other revision, no rental for this study.
+
 ## HV — addresses checked, value in C1 can be tiny   2026-12-14 23:50:40 UTC   status: complete
 
 - [Evidence](round2/results/HV/digest.txt), last file 23:48:06 UTC. Both arms passed E. The directions matched the original count records. For addresses, median cosine agrees with the saved median dot to within one millionth. No HC or HCR grade changes. G passed N. C failed N because of the value signal in C1, with minimum length 0.00119. It gave the changed meaning about 0.1% of attention for the value. The specific C1 forecast held.

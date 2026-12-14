@@ -1,0 +1,74 @@
+HZ | Can a near-empty value connect two facts?
+2026-12-14 23:52:23 UTC after HV, before coding or measuring the new diagnostic. One frozen-model test, no revision.
+
+What motivated this. In HV, C1 used both names for one address.
+It gave almost none of the other word mixture to the new meaning.
+In HP, C1 could still follow six clues with only one reading. One
+possible explanation is that a blank value is useful. The model's
+regularised fit then tries to send a mixture of two words to zero.
+That is a constraint on how the two words read back. When a positive
+mixture of A and B should map to zero, the outputs for A and B have
+to oppose each other. Several overlapping mixtures may link a whole
+path. The sign of the terminal contribution should then alternate.
+That effect in storage need not suffice for speech or action.
+
+This addresses immutable statements only. No repeat attempt at HC or
+any earlier grade. Use the six unaltered H1R files with all their
+original help, practice, transfer, earlier demonstrations, 12 ticks
+and matched active and total parameters. No additional training.
+Use fresh shuffled HX pairs of depth 3 through 9, 192 pairs per depth
+and seed. New words, even target centres withheld as usual. Counterpart
+histories change two links inside, preserving the endpoint facts and
+the complete bag of words. Both models receive identical inputs.
+Preserve the actual movement through every statement and question.
+
+For each depth record the original requests with the usual twelve
+reads and again with just one read, as in HP. On the one-read branch,
+use the actual writes to reconstruct the first product in float64
+as in HP. Measure the signed coefficient carried by the statement
+naming the correct colour. Also measure whether its absolute value
+dominates both others. Measure before speaking and before motion.
+Check agreement on the actual state and first product. Never feed
+the reconstruction or answers back into the model.
+
+Four one-read diagnostic branches. Each begins with the identical
+history. Replay the word association writes alone with
+ Z  zero value on statements containing no colour. Same address,
+    strength and metric. Preserve all colour statements unaltered.
+ F  same as Z, with the sign of the resulting coupling reversed.
+    This preserves its magnitude before the question.
+ D  discard the non-colour updates altogether, including their
+    effect on the metric.
+ C  as Z with roles reversed. Zero the values of statements
+    containing a colour. Keep all other signals.
+In each case change nothing else and step the ordinary coupled model
+from there, including the normal writes on the questions. Earlier text
+and the distinction between kinds of statements are used only in the
+audit. These provide privileged information. They must never appear
+in ordinary inference or during fitting. Full sentence and joint motion
+as in H1. Exact sentence and all ten final ticks within 1.5 pixels.
+Report both together and separately, pairs, 1 px and quiet behaviour.
+
+Criteria on every seed
+ E  Replay of all writes gives exactly the same matrices, answer,
+    final state and actions. Maximum error of independent float64
+    reconstruction <=.001. Verify that ordinary M equals the sum
+    from Z and C to .001 and P is unchanged in both. Required for
+    any attribution.
+ S  At all four depths 3,4,5,6, at least 80% of terminal coefficients
+    have the expected alternating sign (positive for odd depth)
+    and beat both other magnitudes, for both requests.
+ Z  At six links, >=70% one-read speech and >=65% joint both before
+    and after removing all intermediate values. Loss <=5 percentage
+    points on each. The 12-read result does not substitute.
+ D  Z plus >=40 points of joint and spoken loss from Z when also
+    discarding those same writes. Zeroing the terminal values alone
+    instead must also cost >=40 points on both compared with ordinary.
+ F  S and Z plus >=25 points of joint and spoken loss on the reversed
+    sign compared with Z at depth six.
+ X  Repeat S through 9 and Z and D at depths seven, eight and nine.
+
+Predict E only on each family. A seed-specific prediction motivated
+by HP and HV is that C1 passes S Z D, misses F and X. Record this
+separately. No inference that all circuits do what one seed does.
+Report counts and first trials, including any failed checks.

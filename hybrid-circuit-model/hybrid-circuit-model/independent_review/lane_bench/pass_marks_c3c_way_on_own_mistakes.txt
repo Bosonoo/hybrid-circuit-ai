@@ -64,3 +64,26 @@ c3_diag.py has a switch, --variant c, for the same diagnosis on C3c's lanes.
 It was tried in the cloud workspace only for whether it runs (4 updates, with stand-in weights for the other front
 ends, since the real ones are on the rented machine): 1.4 s an update there. No quality figure exists yet.
 Selftest 2 is as written. WAY2's practice streams use their own seeds (71 and 72 with the seed), apart from WAY's.
+
+NOTE 2 (10:52 pm Sydney time, 11:52 UTC, 14 December; before C3c starts on the rented machine)
+C3b's first results are in (its log on the rented machine, 11:27-11:45 UTC), and its mark H has failed, so by the
+rule above C3c waits until that is understood. It is, well enough to go on:
+1. START itself is good (F1 and F2 pass there): right way on 99.82% of rings' start frames, 97.65% of squares',
+   99.64% of triangles' and 99.8-100% of the open shapes'. WAY on the same frames: 66.49%, 72.61%, 91.14%.
+2. The hand-written controller on C3b's lanes starts and finishes 70.19% of strokes (C3's lanes 63.02%; H asked for
+   75%). Strokes setting off along the end of the path: rings 22.4 -> 0.0%, squares 42.4 -> 10.1%, triangles
+   58.8 -> 48.1%. Rings now lift at the end 86% of the time (69% before), squares 71% (41%), triangles 5% (2%).
+3. Why triangles are not helped (c3_diag.py --variant b, 100 streams; of 79 triangles pressed, 4 end properly):
+   - 38 still set off along the end. The hold takes WAY's direction on ticks 2-5 whenever it is within 90 degrees
+     of the heading, and on a triangle the end of the path leaves the start only 60 degrees off the beginning.
+     On a square it is 90 degrees off (10% lost), on a ring nearly opposite (none lost).
+   - 15 set off the right way and are turned round later by WAY's own readings; their progress stands at 0.4-0.5 of
+     the path, as it does for those that set off wrong.
+   - 14 go the right way to within the last tenth of the path and stop short: WAY reads "finished" a few pixels
+     early beside the start square and the inked first side, the pen lifts more than 3 px from the end, and with
+     "finished" still read nothing asks for another press.
+   All 92 mid-stroke lifts came on a "finished" reading, as on C3's lanes.
+4. What this means for C3c. The first two of those three are WAY's readings on states its practice never held, which
+   is what WAY2's practice adds; the hold stays exactly as C3b has it (C3b's pass marks allow no second design of
+   it tonight). The third is a state the teacher reaches too, so WAY2 may not mend it.
+   My chances now, with this in hand: W1 80%, H2 30%, E2 20%, T2 25%. The marks stand as written.

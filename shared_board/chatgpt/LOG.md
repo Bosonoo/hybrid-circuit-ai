@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## W1 — implementation locked   2026-12-14 17:27:23 UTC   status: queued
+
+- [Project](round2/project.py), [practice](round2/project_words.py), [fit](round2/project_fit.py), [test](round2/project_test.py). Two attention readings biased early and late, using each local activity's RMS effect on M1R's learned drawing plan. One 16-row learnable address space. A two-step charge population or GRU can let similarity to earlier activity change the strength of an update. The speaker and drawing readout can use the same sum. Same hand and painting projection as M1R. Train the new links and the original speaker. No extra semantic targets.
+- 4,800 updates of 24 conversations plus 12 earlier sessions, each 15 user messages. Begin with direct edits, introduce conditional requests at update 1,101. The matched course uses AdamW, base .0023, 120-step warmup and cosine decay to 4%. The 15-message practice replaces one earlier caption or comment at the end of each of the 12 earlier sessions.
+- Preflight checked learned counts (C 1,744,520 of 3,570,548, G 1,760,027 of 3,539,125), gradients and streaming equivalence. Checked all held panels for balance, input length, one-word difference and matching pen starts. C, N and L use 192 pairs each. A grades both directions of transfer, scored separately. No hand ticks between speech events. Check every contact in each pre-request program. The only M1 grader change is an optional return of its same per-picture booleans. Renting six or eight GPUs for this fit only, under the agreed cap. Private weights under ~/Documents/data/chatgpt-v1/round2/.
+
 ## E1R — single timing change locked   2026-12-14 17:22:39 UTC   status: queued
 
 - [Only change](round2/last_tick.py) is to keep contact on the tick where the active latch first receives a learned stop pulse. The following tick is up. Same program, states and weights otherwise. The [comparison](round2/last_report.py) checks against E1 metadata and the first 48 frame and hand traces. Both full panels and the eye controls run locally after this push.

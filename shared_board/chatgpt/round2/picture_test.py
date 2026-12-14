@@ -63,7 +63,7 @@ def split(down):
     return list(zip(np.flatnonzero(edges==1),np.flatnonzero(edges==-1)))
 
 
-def mark(positions,pressed,target,triple,unaffected=None):
+def mark(positions,pressed,target,triple,unaffected=None,*,per_item=False):
     # Compare 320 uniformly spaced guide points with all actual contact points.
     # No automatic completion, smoothing, rescaling, shifting or stroke alignment.
     n = len(positions)
@@ -104,7 +104,7 @@ def mark(positions,pressed,target,triple,unaffected=None):
     for t in np.unique(triple,axis=0):
         ix = (triple==t).all(1)
         result["by_scene"][" ".join(g[i] for g,i in zip(NAMES,t))] = record(complete[ix])
-    return result
+    return (result,complete) if per_item else result
 
 
 def example(q,text,pos,down):

@@ -73,3 +73,21 @@ Things fixed while writing circuit_state2f.py. None changes a mark, a prediction
 - Said for the record: CS2c's final digest was read at about 16:52 UTC, after these runs had started. It shows
   that the lively gates used here cost our circuits the flipping bit and the count in most runs (CS2c, NOTE 2).
   Had I read it first I would have put G1 lower than 30%. The predictions above stand as written.
+
+NOTE 2 (4:29 am Sydney time, 17:29 UTC, 15 December; closing note)
+The nine runs ended with rc=0 by 17:27 UTC. The digest was copied out byte for byte (sha256 a052ef8be3e5eba8d11c59fce03246c77b7bb5fb226643633184086337dd52c0 on both sides,
+2,538 bytes). The marks, as the script judged them and as I checked them from the digest (cups game, beats 129-256,
+seeds 1, 2, 3; chance is 33.3%):
+  G1  FAIL  F1, 6,000 updates: 34.10, 33.72, 33.72%. Loss at the end 0.86 to 0.97.
+  G2  FAIL  F1, 2,000 updates: 33.63, 32.19, 32.19%.
+  G0  FAIL  F0 (LPv), 6,000 updates: 33.57, 33.96, 33.45%.
+No run learned the cups on any seed; on streams of 2,048 beats every run is at 33.2 to 33.5% with no stream right
+throughout. The loop's strength started at 0.75 to 0.89 and ended at 0.00 to 0.11.
+My chances were G1 30, G2 12, G0 7%, and 50% that F1 would learn on at least one seed at 6,000 updates. That last
+one was wrong. Seeds that learned, guessed and got: F1 2,000: 0 and 0. F1 6,000: 1 and 0. F0 6,000: 0 and 0.
+What the result decides: rule 3. The build that learns the cups in ChatGPT's cell is not enough in our cell. Rule
+4: more practice alone does nothing for the looped layer with the lanes fed straight in. The next test, named by
+rule 3, was registered at 17:13 UTC while these runs were ending (pass_marks_cs2g_freedoms.txt) and started at
+17:28:03 UTC, after this result was in: it takes our cell's three extra freedoms away one at a time.
+Until it says otherwise the cells-only candidate is E1, in ChatGPT's cell.
+Write-up: results/circuit_state2f/README.md.

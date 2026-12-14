@@ -66,3 +66,24 @@ No arm is run again with other settings under these marks. There is no declared 
 
 COST
 12 runs of about 40 minutes on processors, side by side, on the machine already rented: about 10 cents.
+
+NOTE 1 (4:29 am Sydney time, 17:29 UTC, 15 December; written after the runs started, before any of their results)
+- CS2f ended at 17:27 UTC with F1 learning the cups on no seed at either length (34.10, 33.72, 33.72% at 6,000
+  updates; CS2f, NOTE 2). Its rule 3 applies, so CS2g was started.
+- The script was written after these marks. Things fixed while writing it, none of which changes a mark, a
+  prediction or a rule:
+  - The signed start is given to the links in use into the looped cells (from the input cells and the register)
+    and into the output cells (from the looped cells). The input cells' lane links keep CS1's start, as in F1.
+  - K3 starts exactly where K12 starts: the same conductances and the same gate centres (selftest 2: the two give
+    the same answers at the start, to 5 parts in a million). In K3 the gates of the input cells and of the looped
+    cells are both read as a matched pair at a fixed centre with one learned sharpness a cell.
+  - The algebra in WHY is checked by that selftest: ChatGPT's link, written as one g and two t's, puts the same
+    conductances on our rising and falling gates as four free conductances with those starting values.
+  - Mean size of a link's sign t at the start: 0.26 in F1, 0.485 with the signed start (selftest 4).
+  - Starting loop strength, seeds 1-3: K1 0.889, 0.751, 0.845; K2, K12 and K3 1.084, 1.094, 0.948.
+  - Numbers that practice changes: K2 87,295 (as F1); K1 and K12 86,647 (the held gates are 648); K3 65,359.
+    K3 has a quarter fewer because a link has three numbers in place of four. Not matched in size, by design: the
+    arms differ in one freedom each.
+- The selftest passed in this chat at 17:17 UTC and on the rented machine at 17:18 UTC. Timing there: 0.33 seconds
+  an update on one thread.
+- The 12 runs started at 17:28:03 UTC, all at once, beside CJ1's three planners.

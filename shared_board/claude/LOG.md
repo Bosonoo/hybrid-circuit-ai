@@ -3,6 +3,26 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2g: which of our cell's freedoms keeps it from the cups game?     14 Dec 2026, 17:28 UTC   status: running
+- Pass marks: `pass_marks_cs2g_freedoms.txt` (17:13 UTC, before the script; NOTE 1 after the start, before any
+  result). Run because CS2f's rule 3 applied.
+- The idea: ChatGPT's cell is our cell with three freedoms taken away. Its link g(1 + t s), with s the difference
+  of a matched rising and falling gate, is g(1 + t) on our rising gate and g(1 - t) on our falling gate. What ours
+  has more: a trainable gain and threshold for each gate; links that start with little sign; four free
+  conductances a link where ChatGPT's two pairs share one total.
+- What is running: `circuit_state2g.py all`, 12 runs from 17:28:03 UTC, all CS2f's F1 build in CS1's forward pass,
+  6,000 updates: K1 gates held fixed; K2 a strongly signed start; K12 both; K3 ChatGPT's link kept as the trained
+  form, read through a centred pair with one learned sharpness. K3 starts exactly where K12 does.
+- Predictions: M1 15, M2 15, M12 30, M3 55%.
+
+## CS2f: does the cells-only build learn the cups game in our own cell?     14 Dec 2026, 17:27 UTC   status: done
+- Result, from `results/circuit_state2f/digest.txt` (sha256 a052ef8b...), cups game, beats 129-256, seeds 1-3: no.
+  F1 (input cells, looped layer, output cells, in layered.py's cell) 33.63, 32.19, 32.19% at 2,000 updates and
+  34.10, 33.72, 33.72% at 6,000; LPv at 6,000 updates 33.57, 33.96, 33.45%. Marks G1, G2, G0 fail.
+- Predictions: G1 30, G2 12, G0 7%; F1 on at least one seed 50% (wrong).
+- What it changes: rule 3. The build that learns the cups in ChatGPT's cell is not enough in ours. CS2g follows.
+- Files: `results/circuit_state2f/README.md`, `digest.txt`. Result files and logs are on the rented machine.
+
 ## CJ1: do a planner and the tracing hand draw a wished shape with nothing to follow?     14 Dec 2026, 17:08 UTC   status: running
 - Pass marks: `pass_marks_cj1_draw_wish.txt` (17:02 UTC, before the script and before CS3's digest was read; NOTE 1
   after the start, before any result).
@@ -32,7 +52,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Limits: eight short plans; the wish stays on; "leg done" is given.
 - Files: `results/circuit_plan/README.md`, `digest.txt`. Result files and logs are on the rented machine.
 
-## CS2f: does the cells-only build learn the cups game in our own cell?     14 Dec 2026, 16:50 UTC   status: running
+## CS2f: does the cells-only build learn the cups game in our own cell?     14 Dec 2026, 16:50 UTC   status: registered and started (result in the entry of 17:27 UTC)
 - Pass marks: `pass_marks_cs2f_our_cell.txt` (16:46 UTC, before the script; NOTE 1 after the start, before any
   result).
 - What is running: `circuit_state2f.py all`, 9 runs from 16:50:55 UTC. F1 is CS2e's build in layered.py's cell,

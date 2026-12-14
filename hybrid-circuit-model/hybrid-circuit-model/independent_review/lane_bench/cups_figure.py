@@ -1,6 +1,6 @@
 """Redraws results/cups_game/cups_game_by_circuit.png from the result digests (15 December 2026).
 
-Every cups-game run of CS1, CS2, CS2b, CS2c, CS2d, CS2e and CS2f: the share of beats with the ball's place right on
+Every cups-game run of CS1, CS2, CS2b, CS2c, CS2d, CS2e, CS2f and CS2g: the share of beats with the ball's place right on
 beats 129-256 of the test, one mark a seed. Nothing is averaged and nothing is left out. Plain matplotlib; the
 numbers are read from the digests beside this file and from nowhere else.
 
@@ -22,7 +22,9 @@ OURS = [("L", "Layered circuit with no loop"), ("LF", "Loop circuit as built (16
         ("LS", "… with two-switch links"), ("LA", "… with its own answer fed back"),
         ("LW", "Wide loop (64 loop cells)"), ("LP", "One looped layer (144 cells)"),
         ("LFv", "Loop circuit, lively start"), ("LWv", "Wide loop, lively start"),
-        ("LPv", "One looped layer, lively start"), ("F1", "Input cells, looped layer, output cells")]
+        ("LPv", "One looped layer, lively start"), ("F1", "Input cells, looped layer, output cells"),
+        ("K1", "… with its gates held fixed"), ("K2", "… with strongly signed starting links"),
+        ("K12", "… with both"), ("K3", "… with ChatGPT's link kept")]
 THEIRS = [("D0", "Looped layer as ChatGPT built it"), ("D1", "… with soft signals"), ("D4", "… with every cell fast"),
           ("D2", "… with no input layer (lanes straight in)"), ("D3", "… with cells reading the answer"),
           ("D5", "… no input layer, cell readout, fast cells"),
@@ -31,7 +33,7 @@ GROUPS = [("Our cell (layered.py)", OURS, "#1B6CA8"), ("ChatGPT's cell, rebuilt"
           ("Reference, not a circuit", [("G", "GRU")], "#6B6B6B")]
 
 
-def far_rows(name, arm_col, seed_col, upd_col=None, task_col=None):
+def far_rows(name, arm_col, seed_col, upd_col=None, task_col=None, upd=2000):
     """(arm, seed, updates, share right on beats 129-256) for every cups run in one digest."""
     p = HERE / "results" / name / "digest.txt"
     out = []
@@ -43,11 +45,11 @@ def far_rows(name, arm_col, seed_col, upd_col=None, task_col=None):
             continue
         if task_col is not None and t[task_col] != "SHELL":
             continue
-        if task_col is None and not re.match(r"^[A-Z][A-Za-z]?\d$", t[arm_col]):
+        if task_col is None and not re.match(r"^[A-Z][A-Za-z]?\d{1,2}$", t[arm_col]):
             continue
         run = [i for i in range(len(t) - 3) if all(TWO.match(x) for x in t[i:i + 4])]
         if run:                                              # the four band scores; the last is beats 129-256
-            out.append((t[arm_col], int(t[seed_col]), int(t[upd_col]) if upd_col is not None else 2000,
+            out.append((t[arm_col], int(t[seed_col]), int(t[upd_col]) if upd_col is not None else upd,
                         float(t[run[0] + 3])))
     return out
 
@@ -56,7 +58,7 @@ def read_all():
     rows = (far_rows("circuit_state", 1, 2, 3, 0) + far_rows("circuit_state2", 1, 2, 3, 0)
             + far_rows("circuit_state2b", 1, 2, None, 0) + far_rows("circuit_state2c", 1, 2, None, 0)
             + far_rows("circuit_state2d", 0, 1) + far_rows("circuit_state2e", 0, 1, 2)
-            + far_rows("circuit_state2f", 0, 1, 2))
+            + far_rows("circuit_state2f", 0, 1, 2) + far_rows("circuit_state2g", 0, 1, upd=6000))
     data = {}
     for arm, seed, upd, far in rows:
         arm = "LPv" if arm == "F0" else arm                  # CS2f's F0 is LPv with 6,000 updates

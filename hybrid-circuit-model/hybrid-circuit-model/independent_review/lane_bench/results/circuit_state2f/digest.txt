@@ -1,0 +1,20 @@
+CS2f (circuit_state2f.py; pass_marks_cs2f_our_cell.txt): does the cells-only build learn the cups game in our own cell?
+Per cent of beats with the right state, by band of beats, on 200 fresh streams of 256 beats (bench seed 7); CS1's cups game and practice.
+'start', 'end': how much of what the loop holds survives one beat (spectral radius), before and after practice. 'cut': the loop cut, beats 129-256.
+'long': 200 fresh streams of 2048 beats, per cent right on beats 1025-2048; 'whole': streams right on every beat.
+
+arm seed updates trainable  start    end   1-32  33-64 65-128 129-256     cut    loss <0.05 at    long whole s/update  what
+F1     1    2000    87,295  0.889  0.014  47.03  34.20  34.16   33.63   33.61  0.8943        -   33.40     0    0.359  input cells, looped layer, output cells
+F1     2    2000    87,295  0.751  0.000  45.41  33.11  33.55   32.19   32.63  0.9329        -   33.20     0    0.357  input cells, looped layer, output cells
+F1     3    2000    87,295  0.845  0.002  44.33  33.11  33.55   32.19   33.93  0.9607        -   33.20     0    0.359  input cells, looped layer, output cells
+F1     1    6000    87,295  0.889  0.109  46.13  33.56  32.09   34.10   32.13  0.8645        -   33.45     0    0.350  input cells, looped layer, output cells
+F1     2    6000    87,295  0.751  0.000  40.45  34.02  34.55   33.72   32.98  0.9734        -   33.34     0    0.348  input cells, looped layer, output cells
+F1     3    6000    87,295  0.845  0.000  43.55  34.02  34.55   33.72   32.20  0.9491        -   33.34     0    0.353  input cells, looped layer, output cells
+F0     1    6000    87,191  0.829  0.014  43.64  32.89  32.91   33.57   32.19  0.9367        -   33.29     0    0.247  LPv: lanes straight into the looped layer
+F0     2    6000    87,191  0.889  0.001  44.62  33.28  33.20   33.96   33.94  0.9251        -   33.46     0    0.249  LPv: lanes straight into the looped layer
+F0     3    6000    87,191  0.854  0.003  43.28  34.31  34.05   33.45   33.70  0.9422        -   33.44     0    0.241  LPv: lanes straight into the looped layer
+
+MARKS (each on every one of seeds 1-3; at least 90% on beats 129-256)
+  G1  F1 (input cells, looped layer, output cells), 6000 updates, FAR [34.1, 33.72, 33.72]: FAIL (0 of 3 seeds at 90% or more)
+  G2  F1 (input cells, looped layer, output cells), 2000 updates, FAR [33.63, 32.19, 32.19]: FAIL (0 of 3 seeds at 90% or more)
+  G0  F0 (LPv: lanes straight into the looped layer), 6000 updates, FAR [33.57, 33.96, 33.45]: FAIL (0 of 3 seeds at 90% or more)

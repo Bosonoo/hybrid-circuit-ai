@@ -1,0 +1,94 @@
+HP | What did storage do? New pairs. 384 histories and 192 pairs on each row.
+One step during speech and movement, twelve steps on history. Full uses twelve for all.
+Joint = exact sentence and all final ten positions within 1.5 px. Fine = 1 px hold.
+Independent uses individual fits at matched norm. Exchange swaps just the matrix product.
+Last two columns compare terminal weights, both coupled / independent, question then move.
+Run links   one step                             full   independent  exchange   terminal wins
+            said held fine both pairs            both      both       own donor     Q         move
+C1   6      336  312  302  298  119          188        34          2  298    376/119   376/120
+C1   9       83   27   25   19    1           81        15         38   17    191/128   193/127
+G1   6        4    0    0    0    0            0         0          0    0    127/119   130/120
+G1   9        3    1    1    0    0            1         0          0    0    136/128   136/129
+C2   6       41    0    0    0    0          384         0          0    0    131/128   129/127
+C2   9       33    0    0    0    0          384         0          0    0    125/127   122/127
+G2   6       68    0    0    0    0          364         0          0    0    135/127   126/127
+G2   9       70    1    1    1    0          376         0          1    1    125/127   124/128
+C3   6      219   29   20   28    1          181         3          0   29    354/125   362/124
+C3   9       92    3    2    3    0           53         0          3    2    189/120   196/120
+G3   6      111   34   21    6    0          384         3          6    6    131/127   136/127
+G3   9      127   38   20    4    0          384         3          4    4    119/120   123/121
+
+Maximum error reconstructing P, M and a'M  0.00000034 0.00000052 0.00000069
+All matched state, motion and output checks passed. Percentiles 10/50/90 in raw files.
+
+Median absolute coefficient by true chain position, terminal last, question and action.
+C1 4276632 parameters / 443487 trained / 128235 state values
+S question coupled    0.9680 0.7005 0.5700 0.5250 0.5747 0.4017   other final 0.0705
+S question individual 0.6577 0.1577 0.1515 0.1614 0.1512 0.1091   other final 0.1123
+S action   coupled    0.9703 0.6984 0.5642 0.5219 0.5717 0.4014   other final 0.0698
+S action   individual 0.6587 0.1586 0.1502 0.1613 0.1531 0.1094   other final 0.1123
+N question coupled    0.9048 0.5911 0.4324 0.2822 0.2279 0.1606 0.1535 0.1274 0.1095   other final 0.0698
+N question individual 0.6434 0.1549 0.1500 0.1475 0.1393 0.1458 0.1637 0.1538 0.1112   other final 0.1104
+N action   coupled    0.9061 0.5926 0.4281 0.2814 0.2260 0.1592 0.1530 0.1264 0.1088   other final 0.0688
+N action   individual 0.6421 0.1549 0.1522 0.1464 0.1435 0.1498 0.1664 0.1545 0.1118   other final 0.1086
+G1 4245196 parameters / 443410 trained / 128081 state values
+S question coupled    0.9657 0.0144 0.0038 0.0042 0.0038 0.0043   other final 0.0040
+S question individual 0.9752 0.1208 0.1137 0.1180 0.1334 0.1089   other final 0.1132
+S action   coupled    0.9652 0.0140 0.0033 0.0045 0.0041 0.0041   other final 0.0042
+S action   individual 0.9750 0.1213 0.1147 0.1183 0.1317 0.1100   other final 0.1136
+N question coupled    0.9581 0.0173 0.0051 0.0040 0.0049 0.0051 0.0047 0.0051 0.0052   other final 0.0047
+N question individual 0.9747 0.1136 0.1259 0.1071 0.1102 0.1168 0.1189 0.1300 0.1105   other final 0.1102
+N action   coupled    0.9581 0.0174 0.0048 0.0038 0.0047 0.0052 0.0048 0.0051 0.0046   other final 0.0044
+N action   individual 0.9750 0.1150 0.1252 0.1066 0.1103 0.1145 0.1201 0.1295 0.1107   other final 0.1091
+C2 4276632 parameters / 443487 trained / 128235 state values
+S question coupled    0.9642 0.0047 0.0037 0.0037 0.0037 0.0036   other final 0.0037
+S question individual 0.9756 0.1143 0.1156 0.1087 0.1154 0.1125   other final 0.1083
+S action   coupled    0.9635 0.0050 0.0038 0.0040 0.0041 0.0038   other final 0.0039
+S action   individual 0.9756 0.1145 0.1190 0.1087 0.1162 0.1127   other final 0.1091
+N question coupled    0.9565 0.0053 0.0049 0.0039 0.0044 0.0046 0.0043 0.0047 0.0045   other final 0.0045
+N question individual 0.9756 0.1307 0.1176 0.1280 0.1204 0.1243 0.1113 0.1023 0.1117   other final 0.1139
+N action   coupled    0.9552 0.0058 0.0051 0.0042 0.0045 0.0050 0.0047 0.0052 0.0049   other final 0.0049
+N action   individual 0.9756 0.1301 0.1177 0.1231 0.1194 0.1265 0.1125 0.1052 0.1114   other final 0.1151
+G2 4245196 parameters / 443410 trained / 128081 state values
+S question coupled    0.9661 0.0141 0.0040 0.0038 0.0040 0.0037   other final 0.0036
+S question individual 0.9752 0.1173 0.1176 0.1096 0.1157 0.1127   other final 0.1073
+S action   coupled    0.9658 0.0141 0.0041 0.0040 0.0042 0.0037   other final 0.0036
+S action   individual 0.9752 0.1170 0.1176 0.1109 0.1154 0.1124   other final 0.1085
+N question coupled    0.9595 0.0164 0.0052 0.0037 0.0052 0.0050 0.0045 0.0048 0.0045   other final 0.0047
+N question individual 0.9752 0.1320 0.1185 0.1268 0.1253 0.1264 0.1112 0.1024 0.1126   other final 0.1158
+N action   coupled    0.9590 0.0164 0.0055 0.0043 0.0049 0.0048 0.0044 0.0047 0.0043   other final 0.0044
+N action   individual 0.9751 0.1320 0.1171 0.1278 0.1255 0.1272 0.1121 0.1028 0.1122   other final 0.1164
+C3 4276632 parameters / 443487 trained / 128235 state values
+S question coupled    1.0522 0.7970 0.6174 0.5159 0.4954 0.3269   other final 0.0609
+S question individual 0.6775 0.1443 0.1527 0.1366 0.1297 0.1160   other final 0.1129
+S action   coupled    1.0557 0.7866 0.6174 0.5151 0.5011 0.3273   other final 0.0572
+S action   individual 0.6775 0.1461 0.1493 0.1362 0.1286 0.1155   other final 0.1150
+N question coupled    0.9592 0.6478 0.4632 0.3177 0.2495 0.1872 0.1600 0.1267 0.0940   other final 0.0611
+N question individual 0.6652 0.1377 0.1382 0.1289 0.1337 0.1419 0.1498 0.1439 0.1174   other final 0.1188
+N action   coupled    0.9690 0.6619 0.4682 0.3225 0.2401 0.1825 0.1573 0.1210 0.0919   other final 0.0557
+N action   individual 0.6701 0.1377 0.1321 0.1303 0.1338 0.1380 0.1501 0.1441 0.1148   other final 0.1169
+G3 4245196 parameters / 443410 trained / 128081 state values
+S question coupled    0.9642 0.0052 0.0034 0.0036 0.0036 0.0039   other final 0.0038
+S question individual 0.9755 0.1091 0.1341 0.1074 0.1090 0.1137   other final 0.1135
+S action   coupled    0.9639 0.0052 0.0038 0.0037 0.0040 0.0042   other final 0.0041
+S action   individual 0.9755 0.1088 0.1348 0.1078 0.1090 0.1143   other final 0.1134
+N question coupled    0.9562 0.0056 0.0045 0.0041 0.0043 0.0043 0.0044 0.0046 0.0046   other final 0.0047
+N question individual 0.9755 0.1020 0.1237 0.0961 0.0968 0.1079 0.1135 0.1197 0.1125   other final 0.1154
+N action   coupled    0.9557 0.0056 0.0046 0.0045 0.0045 0.0046 0.0048 0.0048 0.0048   other final 0.0049
+N action   individual 0.9755 0.0983 0.1222 0.0956 0.0970 0.1075 0.1138 0.1195 0.1137   other final 0.1166
+C E PPP PASS RIGHT
+C F PFF FAIL RIGHT
+C I PFF FAIL RIGHT
+C X PFF FAIL RIGHT
+C D PFP FAIL RIGHT
+C N FFF FAIL RIGHT
+G E PPP PASS RIGHT
+G F FFF FAIL RIGHT
+G I FFF FAIL RIGHT
+G X FFF FAIL RIGHT
+G D FFF FAIL RIGHT
+G N FFF FAIL RIGHT
+Discovery prediction C1 only F RIGHT
+Discovery prediction C1 only I RIGHT
+Discovery prediction C1 only X RIGHT
+Discovery prediction C1 only D RIGHT

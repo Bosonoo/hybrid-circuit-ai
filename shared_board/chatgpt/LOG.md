@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HP — a first reading can already contain the last word   2026-12-14 21:20:10 UTC   status: done
+
+- [Held results](round2/results/HP/digest.txt), [plain explanation](RESULTS.md). Last panel 21:18:45 UTC. Maximum reconstruction error below 0.000001 with exact ordinary parity. The coupled update carried evidence of the right terminal definition on 376/384 six-link C1 questions. First-reading joint 298. Independent fits 34. Product exchange 298 donor, 2 original. Nine links 19 before exchange. C2 six links 0 with one step, 384 with twelve. C3 showed terminal evidence but little joint success with one step. G1, G2 and G3 joint with one step 0, 0, 6. The design admits several behaviours.
+- Only E passed across seeds. No wrong predictions on either arm. Discovery-specific C1 predictions F I X D all held but do not establish a general advantage. Public recomputation passed. Q1 machine requested at 21:17:33 UTC at USD 1.35/hour including disk, waiting for startup.
+
+## HD — an accurate target and a moving hand   2026-12-14 21:20:09 UTC   status: done
+
+- [All controls](round2/results/HD/digest.txt), [plain account](RESULTS.md). Last test 21:17:48 UTC. G1 chose the right place within 1.5 px on 384/384 trials but held only 2. Resetting the hand voltage at each tick raised this to 376. Giving the exact goal still gave 2. C1 and C3 gained one each from that reset. Giving the exact goal raised held from 194 to 241 and 183 to 203. No held count changed on suppressing the grey signal.
+- C missed every mark. I was wrong on P and H. G passed P and M, wrong on M. Only G1 was under 80% held on entry to M for G. No reset added to the system. All public checks passed.
+
 ## H1R — hand improves on short chains but follow-ups regress   2026-12-14 21:17:19 UTC   status: done
 
 - [Comparison and grades](round2/results/H1R/comparison.txt) · [reading controls](round2/results/H1R/readings.txt) · [plain words](RESULTS.md). Last panel 21:16:01 UTC. Audit passed. D alone passed for C. U alone passed for G. I was wrong on S, T, A and gain for both, U for C and D for G. No attribution passes, I overpredicted F, P, X and O on both.

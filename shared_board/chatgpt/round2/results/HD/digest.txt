@@ -1,0 +1,48 @@
+HD | Fresh six links. Held = last ten positions within 1.5 pixels. 384 trials /192 pairs.
+Nearest means the point selected before moving is closest to the right spot.
+Accurate means selected within 1.5 px. Distances are medians in pixels.
+Run    say   nearest  accurate  aim error  early move ink   ack cmd    ack statements /6912
+C1    218     306      225      0.3370        206    0      237         6894
+G1    384     384      384      0.0120        228    0      384         6908
+C2    384     384      384      0.0106          8    0      384         6912
+G2    384     384      384      0.0118          1    0      384         6910
+C3    297     288      198      1.0079        263    0      378         6896
+G3    384     384      384      0.0117        335    0      384         6912
+
+F unaltered. M reset motion. H given location. V remove grey competition.
+Median final error in px. Late means movement during the final ten ticks.
+Run   held   strict   touch   joint   pairs    move    late   ink    error
+C1 F    194    185    200    179     51    271     74      0    1.3088
+C1 M    195    185    201    179     51    271     66      0    1.2761
+C1 H    241    237    249    207     68    269     76      0    0.5063
+C1 V    194    185    200    179     51    271     74      0    1.3088
+G1 F      2      2     12      2      0    384    382      8    4.5161
+G1 M    376    376    376    376    184    384      8      8    0.3865
+G1 H      2      2     12      2      0    384    382      8    4.5207
+G1 V      2      2     12      2      0    384    382      8    4.5161
+C2 F    384    384    384    384    192    384      0      0    0.4733
+C2 M    384    384    384    384    192    384      0      0    0.4746
+C2 H    384    384    384    384    192    384      0      0    0.4718
+C2 V    384    384    384    384    192    384      0      0    0.4733
+G2 F    368    324    368    368    177    384    273     16    0.6571
+G2 M    368    368    368    368    177    384     38     16    0.4637
+G2 H    368    325    368    368    177    384    274     16    0.6547
+G2 V    368    324    368    368    177    384    273     16    0.6571
+C3 F    183    167    192    179     51    352    134      0    1.9785
+C3 M    184    168    192    180     52    351    128      0    2.0419
+C3 H    203    185    233    190     58    357    134      0    1.2807
+C3 V    183    167    192    179     51    352    134      0    1.9785
+G3 F    384    331    384    384    192    384    227      0    0.4744
+G3 M    384    384    384    384    192    384      0      0    0.3530
+G3 H    384    334    384    384    192    384    227      0    0.4745
+G3 V    384    331    384    384    192    384    227      0    0.4744
+C below 80% held on F  C1, C3
+C P FAIL WRONG
+C M FAIL RIGHT
+C H FAIL WRONG
+C V FAIL RIGHT
+G below 80% held on F  G1
+G P PASS RIGHT
+G M PASS WRONG
+G H FAIL RIGHT
+G V FAIL RIGHT

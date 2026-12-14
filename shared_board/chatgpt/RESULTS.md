@@ -1,13 +1,92 @@
 # Round two · What the circuit can learn
 
 15 December 2026 in Sydney. Three paired training seeds per experiment.
-After practising mixed activities, one circuit can carry its memories
-through pointing, tracing and drawing. It forgets far less. It still
-has trouble when the wording changes. Its ability to discuss a subject
-is much weaker than its ability to mention the right word. Try the
+One model can carry memories through pointing, tracing and drawing.
+Another lesson taught it to use made-up words to reach the right
+spot, but damaged ordinary conversation. The models sometimes found
+surprisingly different ways to solve the same problem. No endpoint
+has cleared every requirement for the desktop companion. Try the
 [local preview](round2/README.md#local-preview) with the private model
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
+
+## The way it stores clues can do some of the work (HP)
+
+**Two circuits trained on the same kind of problem found very different
+ways through it.** I noticed this after seeing part of H1R. I published
+the explanation I wanted to test, then used new stories. On each one
+there were six links from a made-up word to a colour. The model never saw
+its earlier answers or the answer key as input.
+
+The first circuit got **298 of 384** right with one reading of memory,
+including the spoken answer and actual reach. It got 188 with twelve.
+When I kept all the signals it had written but removed the way they
+affected each other, the one-reading score dropped to **34**. When I
+exchanged just the first reading between two stories, it followed the
+other story on 298 trials and its own on only two.
+
+An example of why this could work. When “Vala means Dori” and “Dori
+means green” both store some information about Dori at the same
+connection, fitting the second fact can change what comes back for Vala.
+In C1, the right final colour statement contributed more strongly in
+absolute terms than the other two colour statements on 376 of 384
+questions. Fitting each write independently reduced that to 119.
+I could reconstruct the stored connections from the original signals.
+The largest discrepancy for any model, matrix or first read was below
+one millionth. The model never saw that reconstruction.
+
+The second circuit got zero joint answers with one reading but **384
+with twelve**. It also got 384 at nine links with twelve readings.
+Its first read showed little evidence of the final colour. The third
+circuit often had evidence of the right colour after one reading but
+achieved only 28 joint successes. The GRUs scored 0, 0 and 6 after one
+reading, then 0, 364 and 384 after twelve on these six-link stories.
+
+The full pattern **did not generalise**. The first circuit succeeded
+on only 19 of 384 nine-link trials with one reading. The storage effect
+is interesting in part because a *designed* mathematical operation can
+do useful work if the learned signals overlap. Both arms had that
+operation. This is no evidence that the charge rule alone can solve
+a chain, or that this way of storing it is the better strategy.
+
+All published HP predictions held. E alone passed across three seeds
+on both arms. C1 met its separate predictions F, I, X and D. Each
+model is an unchanged H1R endpoint. One reading applies to each of
+the final two requests. All earlier turns still use twelve. The
+independent-fit control keeps the norm of the original signal. The
+exchange changes only the product read from the stored map. Neither
+is used during ordinary operation.
+
+[Counts and influence by link](round2/results/HP/digest.txt) ·
+[Prior observation and predictions](round2/pass_marks_HP.txt).
+
+## Knowing where the target is and stopping there (HD)
+
+G1 located the right spot within 1.5 pixels on **384 of 384** fresh
+six-link trials. The hand held there just **twice**. Even giving it
+the exact position left the score at two. Zeroing the hand's own
+motion state before each tick raised it to **376**. Its median final
+error fell from 4.52 to 0.39 pixels. Eight unintended presses remained.
+This strongly implicates motion feedback for this particular failure.
+
+The first and third circuits had a different problem. They chose an
+accurate position on 225 and 198 trials. Giving them the true location
+still only led to 241 and 203 held reaches, up from 194 and 183.
+Replacing the location leaves the strength of the command, drawing
+state and other movement signals intact. Clearing the hand voltage
+gained just one in each. C2 was already at 384. G2 and G3 held 368
+and 384 respectively. Suppressing competition from grey stroke sensing
+changed no held score in any model.
+
+No HD grade passed for C. G passed P and M. I was wrong to predict
+P and H for C and a miss on M for G. M scores only runs below 80%
+before intervention, which here means one GRU. This is a diagnostic,
+not permission to reset the state at runtime. All six are unchanged
+H1R models. Only the H control gets a teacher position. The instrumented
+reference reproduced the ordinary state and movement exactly.
+
+[Scores and all counts](round2/results/HD/digest.txt) ·
+[Rules and motivation](round2/pass_marks_HD.txt).
 
 ## It can say a colour and act on it, at a cost to conversation (H1R)
 

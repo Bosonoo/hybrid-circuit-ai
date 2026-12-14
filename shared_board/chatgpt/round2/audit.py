@@ -17,7 +17,7 @@ SCRIPTS = {
     "F1":"refer_report", "F1R":"contrast_report", "I1":"integrated_report", "K1":"deliver_report",
     "IX":"interference_report", "I1R":"mix_report", "H1":"alias_report", "Q1":"social_report",
     "O1":"spatial_report", "HX":"chain_report", "N2":"silent_report", "H1R":"direct_report",
-    "N2R":"activity_report", "Y1":"route_report", "HD":"reach_report",
+    "N2R":"activity_report", "Y1":"route_report", "HD":"reach_report", "HP":"write_report",
 }
 
 

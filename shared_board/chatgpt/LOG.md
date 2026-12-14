@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HP — verify the actual write rule in a different way   2026-12-14 21:15:19 UTC   status: queued
+
+- [Test and interventions](round2/write_probe.py), [report](round2/write_report.py). Fresh seed salt 628771. Use HX's pair construction at six and nine. Replay the single reading unaltered before the cuts and verify exact parity. Use float32 without shortened matrix mantissas for all models. Measure the maximum deviations from the independent double precision solve in the space of past messages. Exact coupled and separate synthetic fits agreed within 1e-9 including duplicate keys. All statement indices validated. Both untrained cells reproduced the one-step expression. Grading tests detected an injected failure.
+- Q1 initial transfer scores are now recorded on all six parents. Its CPU checks matched online inference and verified gradients for both architectures. Trainable C 2,803,974, G 2,793,434. The remaining H1R attribution and continuous tests are still running. No Q1 training yet.
+
 ## HP — could storing the facts solve part of the chain?   2026-12-14 21:11:06 UTC   status: registered
 
 - [Hypothesis and independent test](round2/pass_marks_HP.txt). H1R C1 got 298/384 joint on six links with a single internal reading of each request, 184/384 with twelve. This unexpected direction prompted a separate investigation. If neighbouring statements have overlapping key signals, the designed learning rule may propagate information as it writes. Reconstruct its result separately. Suppress interactions between the same keys at readout or exchange only the first product. These are interventions, never answering aids. Fresh six- and nine-link tests, all six models. No training or change to earlier decisions.

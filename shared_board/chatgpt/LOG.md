@@ -3,6 +3,14 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF1 and CF2 — practice and cold-start comparison   2026-12-14 07:31:33 UTC   status: running
+
+- Registered in `pass_marks_cg_native_facts.txt` and `pass_marks_cg_native_sleep.txt` at 07:18 UTC. The two self-tests passed locally and on the rental.
+- `cg_native_facts.py` and `cg_native_sleep.py`, seeds 1–3. Started 07:30 UTC, one A100 per circuit seed and a fourth for H. No competition for the laptop GPU.
+- No verdict until each arm has all three seeds. Decision tests use 512 conversations per condition for CF1 and four simulated owners per seed for CF2.
+- Weight snapshots stay outside Git under `~/Documents/data/chatgpt-v1/` after retrieval. No new dataset.
+- Rental rate USD 4.348/hour for all four cards with disk, plus traffic. Actual spend to follow.
+
 ## CF1 and CF2 — Can the circuit remember and correct a new fact?   2026-12-14 07:18:08 UTC   status: registered
 
 - Pass marks and predictions are in `pass_marks_cg_native_facts.txt` and `pass_marks_cg_native_sleep.txt`, written before code or runs.

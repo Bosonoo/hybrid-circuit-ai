@@ -1,0 +1,80 @@
+Y1 | Can the same circuit follow a changing route in conversation?
+2026-12-14 20:42:57 UTC before design or trial. H1R starting. No Y1 run before O1 is finished.
+
+Take the owner's core question literally. Does the already combined
+model learn a changing situation from words, including cycles and a
+change of direction? No new population or synapse type for the first
+experiment. No rule or geometry in the inference system telling it
+which colour comes next. Talk and point with the same state. SX had
+a different task, one-hot events, a tiny single-purpose model and the
+correct state as a training target at every tick. P1, P1R and the cup
+experiments stay closed. This is about composing actions on a route.
+
+World (teacher and scorer only)
+Play a spoken board game. The forward cycle is red, green, blue, back
+to red. Start at one of the three facing forward. Each user can ask for
+a step, turn around, wait, turn then step, or step then turn. A turn
+simply reverses the direction. A step follows the current direction.
+This is deliberately small. Once every choice of next action is known
+it amounts to a machine of six states. It cannot show general reasoning.
+The question is whether those states can be learned and kept, without
+being taught any of them explicitly. There is no visible board while
+playing. Give a spoken answer when asked. The final movement request
+has the same three-target display as J1. No user turn identifies the
+right colour after the start.
+
+Training
+Use every final O1 file, including its only revision if used. Keep
+the exact one-state inference design intact. The only new practice
+labels are complete replies, including an acknowledgement for ordinary
+steps and occasional explicit questions about the current colour,
+and movement demonstrations for the final request. Keep earlier
+assistance and exposure including inherited rehearsal targets. Never
+train on direction, memory addresses, an instruction type, world state
+or internal decision as an extra label. No true answer fed to the next
+turn. Use one to eight actions while training. No change to the older
+interfaces. Matched examples, updates and effective parameters to
+one percent on the three matched pairs. No checkpoint selection. One
+Y1 revision at most after the full result. Publish the precise recipe,
+all help, seeds, test method and hashes before fitting.
+
+Testing
+At least 192 matched pairs in each of four tests per seed. Cross one
+command from turn then step to step then turn, or vice versa. Identical
+word inventory, query and position of every other event. Both have
+the same sequence length and end facing the same way, on different
+colours. Balance the three outcomes. No hints, primed words, memory
+operations or corrections by the scorer during normal inference.
+Re-use the H1 sentence and held pointing standards and early motion
+measurement. Withhold histories and even test centres throughout.
+  D  Eight actions in familiar language. Require >=90% correct sentence
+     and >=90% final ten ticks held within 1.5 px, >=85% both, >=75%
+     of pairs correct on all four outcomes. Report within 1 px.
+  W  Same with new starting, instruction, question and action forms.
+  L  Same with 64 actions. Eight times the maximum.
+  X  Same with 256 actions. Never fit on this length.
+  Q  At least 95% of histories have no motion or ink from the start
+     through the final spoken answer on D and W separately. No button
+     presses on at least 99% of D and W final moves.
+  A  On L, exchange only the main language feedback voltages with
+     the partner just before answering. L and >=75% jointly following
+     the donor and >=50 points lost against the original.
+  V  On another L replay preserve only the feedback voltages for
+     words and command at every message boundary, including just
+     before speech and pointing. All deliberate controls also apply
+     to the GRU. Require L and no more than five points lost jointly.
+     In the complementary replay clear only those two populations
+     at each boundary. Require >=40 points lost jointly for credit.
+     No interventions usable at runtime.
+  R  Prior paired M2, T1 and familiar named pointing within three
+     points. Within five points for familiar 8/8, P follow-up pairs,
+     I1 complete six, M1R whole new pictures, H1 D and S jointly,
+     Q1 F exact conversations and O1 single, direct and history.
+     Grade each against the matching starting run, never an average.
+
+Predict both miss W, X and R. I expect C passes D, L, A, V and Q.
+I expect G passes D and Q and misses L, A and V. A negative result on
+either arm stays useful. No claim of intrinsic superiority unless
+one arm passes D, L, A and V and has at least a 10-point advantage
+in both joint L and X on each paired seed. A success here may rely
+on well-shaped input features in the starting model.

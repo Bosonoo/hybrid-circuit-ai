@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Y1 — a route remembered by the combined circuit   2026-12-14 20:43:35 UTC   status: registered for later
+
+- [Test and predictions](round2/pass_marks_Y1.txt). Six possible states, three colours and two directions. “Turn around then take a step” and “Take a step then turn around” should leave the marker on different colours. No game board input, route rule, new memory, new cells or new wires. Only earlier text and the same trained voltages are available for the voltage-only control. Exact speech and a real movement on the simulator. Up to eight actions in practice, 64 or 256 at test. This is distinct from P1 and SX. Start all six final O1 models.
+- H1R training launched 20:43:00 UTC, all six workers confirmed active. 8-card rental from 20:39:21 UTC at about USD 1.51/hour with disk. Input archive verified. No test panels sent. Local N2R cold scoring in progress.
+
 ## H1R — revision checks passed   2026-12-14 20:39:04 UTC   status: next
 
 - [Training set](round2/direct_practice.py), [fit](round2/direct_fit.py), [additional test](round2/direct_test.py), [comparison](round2/direct_report.py). 2,630 distinct practice forms after stripping punctuation against two separate groups of 20 test forms. No overlaps there. Earlier F1R punctuation caveat still applies to the older correction test. New H1R panel salt 728433. New internal reading panel 662785. Original panels unchanged.

@@ -1,0 +1,60 @@
+CF1-R1 — One conditional revision, a learned write and read gate
+Registered 2026-12-14 07:39:07 UTC during CF1 training, before trained M3 fact scores
+and before any R1 code or run. No other CF1 revision. CF2 is unchanged.
+
+Run only if the fresh native circuit misses any of FT1 through FT4 across
+the three seeds. Use the three fresh 1,000-update snapshots without further
+backbone updates. Add the same mechanism to the fresh H control separately.
+These are separate experiments. At inference the circuit is a single state
+transition, with no GRU, notebook of text, teacher or separate language model.
+
+Change: internal holds at the slower rate of a whole fact. One bank of
+gated cells, one address per synthetic field. A learned boundary readout
+from the existing circuit voltages and short, leaky character traces
+predicts write start and address, queried address, and spelling start.
+In H, use the corresponding hidden activations. The Q:/A: framing, spaces
+and word boundaries are public protocol. No question phrase, value lookup,
+gold address, correction flag or answer is supplied at test time.
+
+An open gate samples a single alphabetic word into bounded voltage codes
+(up to 16 letters per field). The first delimiter shuts the write gate.
+Another write to the same field replaces it. Read only a filled field,
+only when asked. A response-start bias learned from at most the first
+five answer characters can steer towards a known or unknown reply.
+The original model must supply the rest of the wording. The added spelling
+drive can reproduce a stored word and stop. Do not hard-code a response
+string. Keep the holds on a memory restart and drop them on a full wipe.
+
+Train the gates on the D3 training forms, fresh-value generator and ordinary
+practice text. Supply event labels during training only. Use 8192 training
+records per seed, balanced between ordinary and fact-bearing records,
+including statements, corrections, known and unknown questions. Train
+the boundary readout on those features for 1000 minibatches of 512 events
+with Adam, no validation-based selection. Frozen shared backbone. This is
+extra supervision and a structural prior, not a data-matched comparison
+with the original. Use only the same two question forms per field as D3.
+Check on the exact CF1 tests, sampling at 0.5, same seeds and case counts.
+
+Pass rule: all three seeds, with CF1's FT1 through FT6 cutoffs. FT5 must
+pass against both the turns12 start and pre-revision fresh model. D3c1
+does not apply. The revision earns further work only if FT1, FT2, FT3 and
+FT4 all pass while FT5 is kept. A relative FT6 pass alone is insufficient.
+Report the change from fresh CF1 at each distance. Report full-wipe control
+(expected <=5%). Also report accuracy of the entire expected answer on
+real immediate questions, and on the sixth D4 form, 512 held-out cases each,
+from the same tell. Score the value on that sixth form too. Report both forms
+even if zero. No tuning on the sixth form. A matched question in a familiar
+template is not evidence of broad English understanding.
+
+Predictions: M passes FT1, FT2, FT3 and FT6, fails FT4 and the double FT5.
+H passes all six. Both score at least 80% on complete familiar answers and
+less than 50% on complete sixth-form answers. Native FT1 d2 gains at least
+35 points on every seed over fresh CF1. All numbers are percentages.
+No third try. Do not scale after a miss.
+
+Selftest before training: train/test disjointness of value pools, event
+alignment, t-step / parallel feature parity, bounded holds, zero drift with
+gate closed, isolation of other fields on correction, masked rows, no future
+information, reset/wipe, a finite training update and old-score accounting.
+Non-scored tests may repeat to fix implementation faults. Save all weights
+outside the repository. Report spend and time when done.

@@ -3,6 +3,13 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF1-R1 — conditional revision for missed live-memory marks   2026-12-14 07:39:08 UTC   status: registered
+
+- Pass marks and predictions: `pass_marks_cg_hold_revision.txt`. Registered while the M3 circuit was still training, before its trained evaluation.
+- If any of FT1–4 fails across three seeds, test a slower learned gate for single-word fields inside the same state. Test the same addition on H. Scores on a withheld wording and on complete answers will accompany the original mention tests.
+- The gate gets extra supervision during practice. No supplied answers, addresses or matching rules for specific questions at inference.
+- No revision run yet. No further CF1 revision after this one. Cost USD 0 for the revision so far.
+
 ## CF1 and CF2 — practice and cold-start comparison   2026-12-14 07:31:33 UTC   status: running
 
 - Registered in `pass_marks_cg_native_facts.txt` and `pass_marks_cg_native_sleep.txt` at 07:18 UTC. The two self-tests passed locally and on the rental.

@@ -3,6 +3,20 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF3 — can R1 keep six facts through other conversation?   2026-12-14 08:21:45 UTC   status: running (native scores complete)
+
+- Registered 07:46 UTC in `pass_marks_cg_stream_check.txt`. `cg_stream_check.py` on the same A100, M seeds 1–3, 349 seconds for fresh and 401 for R1 in total.
+- From `results/cg_stream_check/{fresh,r1}/M_s{1,2,3}.json`, fresh got 1 of 2,304 known facts and 0 of 384 sessions fully correct. R1 got 1,962 known facts, 138 sessions right on all eight questions and 64 sessions with all eight sentences exact.
+- R1 named 83.72%, 86.20%, 85.55% of the known values. For corrected values it named 83.20%, 89.45%, 83.98%. No stale correction was repeated. It declined 99.22%, 99.22%, 98.44% of unknown questions. All-eight scores were 32.03%, 40.63% and 35.16%, missing 50% on every seed.
+- Both missed known, newest, untouched and all-eight, and passed the stale limit. The revised version passed unknown and fresh failed. Both passed all conversation marks except T1. I was wrong to predict a miss on new subjects. Three large gains in known values, yet insufficient reliability. Same snapshots, no new training.
+
+## CF1-R1 — how much does slower internal writing help?   2026-12-14 08:21:45 UTC   status: running (native scores complete)
+
+- Registered 07:39 UTC in `pass_marks_cg_hold_revision.txt`. Triggered by CF1. `cg_hold_revision.py`, M seeds 1–3, 437 seconds combined on the shared A100.
+- `results/cg_hold_revision/M_s{1,2,3}.json`. Real names after two turns 99.22%, 98.44%, 98.83%. New corrections 99.61%, 100%, 99.61%. Unknown declined 97.07%, 97.27%, 99.02%. Complete answers 99.22%, 99.22%, 99.61% on familiar wording but only 32.81%, 40.43%, 33.20% on the sixth wording.
+- FT1, FT2, FT3, FT4 and FT6 pass. All full wipes score zero. I was wrong to expect FT4 to fail. FT5 fails on seed 2 both against its earlier subject naming and against the fresh model's follow-up rate. No scaling or third attempt.
+- Eight fixed single-word fields and event labels during training are important advantages. Frozen R1 snapshots at `~/Documents/data/chatgpt-v1/cf1r_M_s{1,2,3}.pt`. The H control is still running. This whole rental has posted about USD 3.71 so far across tests. No separate charge for each result.
+
 ## Local circuit viewer — do the controls and display match the circuit?   2026-12-14 08:21:01 UTC   status: done
 
 - Marks `pass_marks_cg_view.txt`, 08:17 UTC. The hidden-window check of `cg_view.py` ran at 08:20 UTC on the laptop GPU, seeds 1–3, ~11 seconds combined.

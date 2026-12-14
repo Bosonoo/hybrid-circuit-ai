@@ -1,0 +1,63 @@
+{
+  "arm": "M",
+  "seed": 1,
+  "train": {
+    "records": 8192,
+    "events": 121258,
+    "updates": 1000,
+    "losses": [
+      0.0145462,
+      0.0079112,
+      0.0042215,
+      0.0032047,
+      0.0020104,
+      0.0015028,
+      0.0014105,
+      0.0010755,
+      0.0009153,
+      0.0008218
+    ]
+  },
+  "facts": {
+    "FT1_held_d0": 99.8046875,
+    "FT1_held_d0_ack_names_value": 58.0078125,
+    "FT1_held_d1": 99.609375,
+    "FT1_held_d1_ack_names_value": 57.6171875,
+    "FT1_held_d2": 99.21875,
+    "FT1_held_d2_ack_names_value": 56.8359375,
+    "FT1_held_d6": 94.140625,
+    "FT1_held_d6_ack_names_value": 55.6640625,
+    "FT1_held_d12": 95.703125,
+    "FT1_held_d12_ack_names_value": 53.515625,
+    "FT1_made_d0": 99.8046875,
+    "FT1_made_d0_ack_names_value": 68.9453125,
+    "FT1_made_d1": 99.21875,
+    "FT1_made_d1_ack_names_value": 73.6328125,
+    "FT1_made_d2": 99.4140625,
+    "FT1_made_d2_ack_names_value": 68.359375,
+    "FT2_newest": 99.609375,
+    "FT2_old": 0.0,
+    "FT3_kept": 98.2421875,
+    "FT4_dont_know": 97.0703125,
+    "FT4_invented": 0.0,
+    "FT4_names_the_told_value": 0.0,
+    "FT6_after_restart": 100.0,
+    "FT6_same_without_restart": 99.4140625,
+    "full_wipe": 0.0
+  },
+  "old": {
+    "held_out_bits": 1.2342025567739785,
+    "names_subject_from_rest": 74.35897435897436,
+    "follow_up_names_subject": 50.85470085470085,
+    "n": 234
+  },
+  "wording": {
+    "ordinary_exact": 99.21875,
+    "ordinary_value": 99.8046875,
+    "sixth_exact": 32.8125,
+    "sixth_value": 34.9609375
+  },
+  "params": 2138032,
+  "graph": true,
+  "seconds": 148.3
+}

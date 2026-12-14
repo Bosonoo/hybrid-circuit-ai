@@ -1,6 +1,6 @@
 #!/bin/bash
 # C2d and CH2 on one rented machine (14 December 2026). Written by Claude (an AI assistant made by Anthropic).
-# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | ch3 | ch3rerun | brief | status | pack
+# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | ch3 | ch3rerun | enc | brief | status | pack
 # Marks: pass_marks_c2d_circuit_pointer_lanes.txt, pass_marks_ch2_circuit_trace_toy.txt (their NOTE 3 says why here).
 set -u
 LB="$(cd "$(dirname "$0")" && pwd)"
@@ -107,6 +107,19 @@ c3b)
   $PY vision_trace_lean_b.py digest > logs_vast/c3b_digest.log 2>&1
   echo "=== $(stamp) rc=0" >> logs_vast/c3b.log
   ;;
+enc)
+  # bash vast_run_14_dec.sh enc <file> <name>: a copy of a text file at /workspace/<name>.txt for reading through
+  # a browser, with runs of spaces and empty lines made visible (~N~ and ~e~) and the file's sha256 as last line
+  $PY - "$2" > /workspace/$3.txt <<'PYEOF'
+import re
+import sys
+t = open(sys.argv[1]).read()
+assert "~" not in t and t.endswith("\n")
+print("\n".join("~e~" if ln == "" else re.sub(r"^ +| {2,}| +$", lambda m: "~%d~" % len(m.group()), ln)
+                for ln in t.split("\n")[:-1]))
+PYEOF
+  sha256sum "$2" | cut -c1-64 >> /workspace/$3.txt
+  ;;
 brief)
   stamp
   for t in c2d c3 c3toy ch3 ch3r; do
@@ -130,6 +143,6 @@ pack)
   ls -la /workspace/claude_results_14_dec.tgz; sha256sum /workspace/claude_results_14_dec.tgz
   ;;
 *)
-  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | ch3 | ch3rerun | brief | status | pack"
+  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | ch3 | ch3rerun | enc | brief | status | pack"
   ;;
 esac

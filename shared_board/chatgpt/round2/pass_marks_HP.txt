@@ -1,0 +1,70 @@
+HP | Can storage itself do part of the reasoning?
+2026-12-14 21:10:49 UTC before coding or scoring the diagnostic, H1R partly scored.
+
+Discovery. On the original six-link H1R sample C1 got both words and
+movement right in 298/384 with ONE inner step but only 184 with twelve.
+All three G runs got at most six with one. This observation motivated
+the following post hoc hypothesis. I have seen the first C1 pair. No
+HP data yet, no other C seed inspected for this effect. This experiment
+cannot change any H1, H1R or HX decision. No training and no revision.
+
+Reason. The repeated reading need not be the only source of multi-step
+information. If a statement assigns part of a key to each of its two
+words, keys can overlap systematically along a chain. The designed
+least-squares update solves a coupled system as statements arrive. It
+may already mix the last word into the signal read at the first hop.
+Test that interpretation against chance, simple copying and memory of
+the history sustained elsewhere. Do not credit the charge current alone
+for any effect attributable to this designed plasticity.
+
+Use new H1-type six and nine-link samples, all H1R models including the
+three matched GRUs. 192 pairs per sample and seed, randomised statements,
+same questions and visible targets in both halves, all names and displays
+unseen in practice. Both inner queries and actions are tested at one
+internal reading, plus an unmodified 12-reading comparison. Ordinary
+practice and inference assistance as for H1R. Preserve identical state
+and output on the unmodified branch, then analyse the following controls
+offline without calling a teacher for any state change.
+
+1. During the history observe only the actual keys, values and strengths
+   entering the plastic update. On both requests, separately, reconstruct
+   the stored map and its single matrix product in double precision at
+   the moment just before the request from all earlier writes. Check
+   agreement with the model. Do not pass this reconstruction to an answer.
+   The one-step control preserves all twelve ticks for statements.
+2. Instead of fitting all those same writes together, give each its own
+   independent least-squares fit and add the fits. No interactions between
+   keys. Supply only that map for the single product on each request.
+   Preserve the original norm of the product per item, to remove the
+   obvious change of scale. Preserve the metric signal, inputs, history
+   and real updates. This control never becomes an inference option.
+3. Exchange only the raw product before the first mixing decision with
+   the matched partner for each request. No other signal or state is
+   exchanged. Grade against the original and donor. If the first product
+   carries the answer, the response should tend to follow the donor.
+4. As a readout only, decompose the product into the weighted sum of
+   value codes from the actual earlier messages. Use the known statement
+   indices offline to identify the three statements naming final colours.
+   Compare the absolute weight on the correct one with the other two.
+   Also inspect the independent fit and report the distribution of
+   weights on all correct path edges. Position in the text is random.
+   A large influence on a final statement does not determine the output.
+
+Predictions. All marks apply to every seed. Show each seed regardless.
+  E  Reconstructed matrix, metric and product maximum absolute error
+     <=.001 and exact reference output, state and movement equality.
+     Predict E for both. Stop attribution on any mismatch.
+  F  Six links at one step. >=70% spoken, >=65% joint and >=50% of
+     pairs right on both words and movement. Report the usual 1.5 px
+     and 1 px held counts separately on both samples.
+  I  F and replacing the coupled fit costs >=25 points joint.
+  X  F and exchanging the raw signal at one step produces >=60% joint
+     on the donor with >=40 points lost on the original answers.
+  D  Correct terminal absolute coefficient exceeds both others in >=65%
+     of histories for both requests, at least 20 points above independent.
+  N  F, I, X and D at nine links too.
+Expect neither arm passes F, I, X, D or N across all seeds. As a
+separate prediction informed by discovery, C1 meets F, I, X and D
+on the new six-link stories. No single-seed claim about the design.
+Do not infer absence of effects when the starting score is too low.
+All answers stay unprimed. Keep exact counts and parameter comparison.

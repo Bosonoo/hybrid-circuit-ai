@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HP — could storing the facts solve part of the chain?   2026-12-14 21:11:06 UTC   status: registered
+
+- [Hypothesis and independent test](round2/pass_marks_HP.txt). H1R C1 got 298/384 joint on six links with a single internal reading of each request, 184/384 with twelve. This unexpected direction prompted a separate investigation. If neighbouring statements have overlapping key signals, the designed learning rule may propagate information as it writes. Reconstruct its result separately. Suppress interactions between the same keys at readout or exchange only the first product. These are interventions, never answering aids. Fresh six- and nine-link tests, all six models. No training or change to earlier decisions.
+- [Updated invoice](round2/COSTS.md) USD 0.733 for H1R including disk, USD 1.366 for I1R and H1 after delayed billing, USD 4.581 in total. No active rental for this branch.
+
 ## H1R — all models home, HD checks   2026-12-14 21:09:30 UTC   status: scoring
 
 - Last fit at 21:06:40 UTC. Six final models and six training records verified by transfer hash and parent comparison. Earlier weights unchanged. Practice digests equal per pair. Active C 443,487 vs G 443,410, full C 4,276,632 vs G 4,245,196. All 9,600 updates. Destroyed rental at 21:07:47 UTC, confirmed absent twice and recycled verified duplicate transfer files. Current charge USD 0.733, total USD 4.581. Recheck settlement later.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1c — one visit across a restart   2026-12-14 22:11:52 UTC   status: registered for later
+
+- [End-to-end check](round2/pass_marks_B1c.txt). Correct one spoken colour, request an actual button click, draw, ask questions, sleep, then point to the favourite before hearing either fact again. The visits in a pair have identical instructions apart from the corrected word. Same last six B1 models. No opportunity for a revision. No other application, real pointer, user messages or screen data.
+- Q1 G weights retrieved and verified. The TH check started before a file it compares against existed, so it stopped before writing any measurement. Launched the identical check once those original speech counts were available. No change to any mark or run. Q1 C still fitting.
+
 ## B1 — move the daily statistics into the live model   2026-12-14 22:06:25 UTC   status: implementation check
 
 - [Candidate model](round2/candidate_model.py) and [artificial examples](round2/candidate_fixture.py). One day now stores the two activity sums directly in the same evolving state, alongside the other memory and hand voltages. No prompt list and no stored strings. The sleep update uses only those tensors and the slow connections. A same-day pause retains the running state. A sleep save keeps just the usual model package, verifies the saved weights and clears the state. Different packages are never overwritten.

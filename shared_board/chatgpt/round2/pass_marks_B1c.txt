@@ -1,0 +1,52 @@
+B1c | One visit across the evening and the next morning
+2026-12-14 22:11:51 UTC before making the histories or seeing any final weights.
+
+A small end-to-end check, in addition to B1 U. Every final B1 model,
+no further teaching, no revision. Same 60 matched pairs per seed on
+both architectures. No training or model checks here until each final
+J2 endpoint is frozen. Use synthetic users and a local Tk canvas with
+real controls. It has no access to other windows or the system pointer.
+Same agent and assistance as B1. The simulated user announces changes
+of screen, speaks routine requests and stops the session for sleep.
+
+Each pair differs in a single word, the user's correction of their
+favourite colour. Both begin with the third colour. Every other input,
+including the actual evening click request, is shared. The morning
+must begin from an empty session state and an identical starting
+cursor in the two worlds. Only persistent weights can carry information
+across the restart. No old session, inputs or demonstration trajectory
+can be read by the agent. Score in separate processes. A checksum,
+model version, same fixed tensors and per-user slow weights suffice
+to restore the exact next morning's network. Nothing from the grader
+may be used to generate a reply or movement.
+
+Day one. 60 fresh dog names per seed, absent from practice. Say the
+name, give a colour and correct it on a blank. Click a named button
+on a new panel. Switch to blank paper at the actual cursor. Ask the
+agent to draw a single named shape, no guide. Ask for the dog's name
+and favourite colour on the inked page. Then the ordinary sleep event.
+Day two. Ask it to point to the user's favourite on three buttons
+before the new conversation. Then ask for both facts. No state or
+feedback intervention during either visit. Record actual outputs,
+including unscored replies. Vary the location, style, name, colour
+and shape. Balance positions of the requested colour in both halves,
+old and new colours, all ten shapes and three click colours. No
+user personal data. Publish the first complete pair in each seed.
+
+Same click and point marks as J2 plus actual Tk release on the
+intended control for the click. 180 ticks per requested movement.
+320 ticks and O1 whole for the drawing, peer over the actual ink.
+40 ticks for each conversational message. Earlier or later pressure
+on quiet turns disqualifies a fully successful visit. Require exact
+complete sentences for the four fact replies. The other replies are
+shown without a correctness claim. Also report every quiet movement.
+
+C  >=90% evening clicks, >=80% drawings and >=85% each evening fact.
+N  >=85% each morning fact, >=85% remembered reaches, >=75% whole
+   pairs with both opposite reaches and all four morning facts.
+U  C and N and >=60% entire visits right, including all quiet
+   messages free of movement and contact. Also report visits right
+   allowing non-contact movement and the count with any extra ink.
+Every seed required. Predict both miss C, N and U. A positive result
+can establish continuity in this restricted setting. It cannot prove
+the model is safe on another application or generally conversational.

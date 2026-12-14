@@ -1,0 +1,89 @@
+B1 | What can the same final companion actually do?
+2026-12-14 22:04:19 UTC while Q1 is still fitting. Before any candidate or new blind language sets.
+
+Use the last checkpoint of every J2 seed (J2R if revised), not the
+best demonstration. Follow the previously specified parent chain
+including the Z1 connection irrespective of results. No replacement
+with the best older speaker, drawing, vision or memory model. Matched
+C and G runs, no new practice for this measurement. Check the paired
+practice checksums across the chain and every count. Require matched
+parameters within 1%. Require each seed on each item of a gate. Keep
+every earlier failure visible. A single winning seed is insufficient.
+No repeat of this final blind examination for improvement.
+
+Make the uncompressed N2R activity rule a permanent part of the
+candidate. Add its A and B sums to the internal state, 12,288 values.
+Update them on every user turn. End of day is an externally signalled
+event of the same model. Change only its existing slow weights. No
+topic list, transcripts, stored answer or rehearsal prompts. Keep only
+the new weights over the restart. No choice between day and night
+systems at inference. This intentionally adopts a promising CONTROL
+from the old study, not its failed rank-six compression.
+
+One file per model, one structured state, the same event updates
+in deployment and in tests. A screen, cursor and speaking partner
+belong to the world. No controller outside the model. Document every
+hand-designed rule, user-provided boundary, supervision signal and
+state component. Report measured performance of this implementation
+on CPU, including whether it can keep up with the target 20 ms tick.
+Publish no weights or user data. C1 is the predetermined preview.
+Do not replace another working preview without checking the new one.
+
+After the six checkpoints and code are frozen, write a genuinely new
+group of language templates for statements, corrections AND questions.
+Use complete questions and withheld literal values. Check coverage and
+overlap after dropping punctuation, casing and slot values, against
+all practice sources and previously used versions. No access by the
+training procedure. These are self-authored blind templates, not an
+independent set of human users. Register the exact forms, seed salts,
+reference counts and scripts before measuring the models.
+
+Owner gates. Do not average the two arms or substitute a related skill.
+S. FT1 through FT4 at 85, 90, 90, 80%, with the old L1 A controls
+   and limits, no more than three points lost in original paired
+   M2 and T1 against pre-fact L1. Report earlier common-text error.
+L. L1 B limits and at least 64/128 sessions with all eight right
+   on the familiar 30 messages AND the new blind group. Report
+   the earlier two-sided held sets as well.
+T. >=50% T1 on every seed. Show the corrected subject controls
+   and how often the answer is exact. Also report TH on the last
+   candidate to distinguish topic mention from successful transfer.
+J. I1 J. M2 and T1 within 5 points of L1R, single-target within
+   3 points of J1R motor-only. >=85% spoken-target reaches for
+   known and unfamiliar requests and a >=25-point loss with shuffled
+   language currents. Also the corrected-colour and quiet checks.
+P. One visible target. >=90% hit with a stop within one pixel on
+   >=90%, >=90% entire quiet stretches still. No external centroid.
+   Report paired clicks, absent displays, contacts and the Tk test
+   separately. No general screen or keyboard claim.
+E. V10 200 x 1,500 on the original and a new seed. E1 D0-3,
+   each shape median coverage >=.90. No hidden guide in the model.
+   Report contact, timing, quiet drift and jerk.
+D. Actual contact on named shapes with no shown stroke using O1 S
+   and its per-shape limits, >=90% starts, coverage >=.90 at
+   3 px, stray <=10%, >=80% started and made per shape and
+   overall. Report the earlier failures on directional commands.
+   For a picture also require M1R new with at least 80% whole
+   12-stroke pictures and >=.90 median coverage per object.
+N. Cold processes. On the original and new held overnight owners
+   >=80% familiar, >=80% corrected, <=5% stale, >=80% withheld,
+   >=60 points gained from a fresh start. Second night >=70% old
+   kept and >=80% changes taken. Report old talk losses separately.
+   Check the rest of the model is bitwise unchanged after sleep.
+U. I1 U on both the original and fresh sample, including all six
+   outcomes right in >=60% histories. Also run a continuous multi-
+   turn scenario that includes actual clicking and an overnight
+   cold start. Lock this extra scenario and forecasts separately.
+
+Report every previous auxiliary task on these weights. Reuse paired
+final J2 results only for exactly identical daytime calculations and
+inputs, after independently checking the state extension cannot feed
+back before sleep and checking exact equality in every seed. Otherwise
+re-run. Report the original, revised and new sessions distinctly.
+These are prototypes on English and synthetic images with supplied
+turn boundaries. Even passing all nine would not prove human-like
+drawing, open-domain chat or safe access to the operating system.
+
+Initial forecasts. C passes T, P and E, misses S, L, J, D, N, U.
+G passes P, misses S, L, T, J, E, D, N and U. No general product
+readiness predicted. No discretionary switch in response to scores.

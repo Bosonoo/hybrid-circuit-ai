@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1 — lock the final candidate before the social results   2026-12-14 22:04:20 UTC   status: registered for later
+
+- [Final test](round2/pass_marks_B1.txt). One descendant per seed through J2 regardless of scores. Add the complete activity-based sleep update, with its storage cost, in the actual model. Require every applicable owner gate in the same weights. The new blind language test will be written only after those files are fixed. No rerunning that examination to improve it. C1 remains the preselected preview. No other application or public model weights.
+- All 34 completed public reports and both partial checks recomputed. No practice files or weights needed to verify scores. The six Q1 workers continue.
+
 ## J2 — pressure from motor feedback   2026-12-14 22:02:26 UTC   status: prepared
 
 - [Hand change](round2/contact_model.py), [practice](round2/contact_fit.py), [worlds](round2/contact_panels.py), [score](round2/contact_report.py). Pressure adds 137,187 trainable weights on C, 137,131 on G. The existing motion vector grows by 41 and 43 values. A learned current can change the old spectral drive and pressure. Added units see the same displacement receptors, mass and request, held drives and the first tick of the existing programme clock. The learned mixture can suppress the earlier drawing link at its midpoint. No externally timed press, gesture tag, button box or stored dialogue.

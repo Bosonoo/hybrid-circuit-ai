@@ -1,0 +1,62 @@
+TA | Does the topic signal influence anything beyond the subject word?
+2026-12-14 21:43:28 UTC after TH measured the parents, before TA data, weights or scores.
+
+In TH on I1R, swapping just the earlier plastic language matrices
+changed which subject came out. These matrices hold both letters
+and word features. The speaker can copy a spelling directly. A more
+interesting test is whether what the model recalls affects the rest
+of the sentence. Design a separate attribution experiment. All six
+unmodified I1R endpoints, same practice, same help. No further
+fitting. No change to any grade. One run. No revision.
+
+Make a fresh set of matched histories using the 234 held pairings
+in T1. Pair subjects with the same follow-up. Aim for as many
+disjoint pairs as possible. Report how many subject pairs repeat
+in TH. Two new introductions not in practice for every pair, varying
+only the subject. Neither test supplies a subject on the second turn.
+The selection rule is independent of outputs.
+
+1. Score the actual follow-up with the same topic and termination
+criteria as the paired part of TH. Give the exchanged spelling
+columns alone from the other first turn (L). In a separate copy,
+exchange just the other, non-spelling columns (F). Also exchange the
+whole matrix (A), just the language voltage (V) and nothing (N).
+Never feed back an altered answer. Test the design prediction that
+the combined intervention exchanges the same columns as L and F.
+All changes exist only in the scorer.
+
+2. Separately, use the two reference replies with both topic nouns
+removed. Replace subject forms by a single common pronoun. Remove
+an adjacent immediate article so its sound cannot give the word away.
+Remove pairs with identical normalised answers or any residual topic,
+or where a replacement is not possible within the original 15 word
+practice limit. Use the first introduction per pair for the main
+decision. The second wording repeats the test for sensitivity. Report
+eligible pair count. At least 50 distinct pairs required for a mark.
+
+After each free answer branch has been formed, use the same input to
+the speaker to measure log probability of each stripped candidate
+response through end of reply. Never put the reference into ordinary
+generation, the transition, or the next question. Match each context
+to its corresponding reference. Compare sum of both log scores to
+the exchanged sum. Count as a match only if larger by >0.0001 natural
+log units. Count reverse wins and ties. The pair contrast cancels a
+fixed preference for shorter, common or more fluent answers. A 50%
+reference is descriptive. This is not a calibrated test of truth.
+The existing answers are often factually or grammatically wrong.
+Report the first eligible examples. No best subset selection.
+
+Require each mark on each seed.
+  C Copy. N >=50% individual subjects correct. On L and A at least 80%
+    of that many correct for the donor and at most 20% of that many
+    for the original. F and V lose at most 5 points in absolute
+    percentage correct against the original compared with N.
+  F Features. Same numbers, but exchange L and F in that criterion.
+  D Different content. Natural matching >=60% on each wording when
+    no exchanges are made, with strictly positive median margin.
+  M Content in non-spelling columns. D and at least 60% reverse
+    matches on A and F, while L and V each still reach 55% natural
+    matches. Require both wordings separately. Only count log scores.
+Predict C for the circuit alone. Expect F D M to fail on both.
+The GRU also misses C. A comparison needs all three seeds. If D passes,
+the conclusion concerns the typed references in this set alone.

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## TA — remove the name from both alternatives   2026-12-14 21:43:28 UTC   status: registered
+
+- [TA plan](round2/pass_marks_TA.txt). TH found a striking effect of exchanging the ordinary language matrices. Does the result mean only that the model can copy a subject? Exchange letter and other columns separately, quantify the effect on ordinary generation, then measure whether it can pair the histories with the remainder of the two reference replies. New introductions. Equal candidates on both sides, no names in either. Three seeds of the unmodified I1R pair of designs. No new training or auxiliary targets. Matching an unreliable reference cannot establish factual accuracy. Q1 still underway.
+
 ## TH — every earlier answer recovered   2026-12-14 21:42:45 UTC   status: two stages measured
 
 - [First two stages](round2/checks/THb/digest.txt) · [examples and interpretation](RESULTS.md). Last test 21:41:42 UTC. Switched off only the H1 speech contribution after the final transition. Every one of 888 earlier utterances restored in every seed of both model families. H1R P passed, S V M missed on both, as predicted. P includes the wrong answers.

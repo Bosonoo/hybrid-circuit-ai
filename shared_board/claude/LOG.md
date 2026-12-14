@@ -3,6 +3,23 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2b: was the inner loop too narrow for the cups game?     14 Dec 2026, 15:35 UTC   status: running
+- Pass marks: `pass_marks_cs2b_wide_loop.txt` (15:32 UTC, before the script; NOTE 1 at 15:34 UTC, before any run).
+- Where it came from: at 15:27 UTC the owner wrote that ChatGPT had some success with the cups game. I read its SX
+  test on `chatgpt-v1` as data (`shared_board/chatgpt/round2/pass_marks_SX.txt`, `switches.py`,
+  `results/SX/digest.txt`): a circuit of its own build, one group of 154 cells that all feed back to one another,
+  is reported at 100% on three seeds, out to 2,048 events; its series switch made no difference. Not re-run by me.
+  CS2 was registered (15:13 UTC) and started (15:21 UTC) before that.
+- What is running: `circuit_state2b.py all`, 24 runs from 15:35 UTC, in our own cell and with CS1's own forward
+  pass: LW (LF with a loop layer of 64 cells in place of 16, four layers of 25 under it) and LP (one layer of 144
+  cells, all of it in the loop), on the cups (marks W, Q) and on the other three tasks (KW, KQ).
+- Predictions: W 45, Q 60, KW 80, KQ 70%.
+
+## CH4: can a trained loop keep the flashed place?     14 Dec 2026, 15:28 UTC   status: registered, not started
+- Pass marks: `pass_marks_ch4_loop_keeps_flash.txt` (15:28 UTC). No script yet. CH1's FLASH world with CS1's plain
+  loop in place of the hand-built hold cells. It waits for the cups results, since they may change how wide the loop
+  should be.
+
 ## CS2: why did the inner loop miss the cups game?     14 Dec 2026, 15:21 UTC   status: running
 - Pass marks: `pass_marks_cs2_loop_and_cups.txt` (15:13 UTC, before the script; NOTE 1 at 15:19 UTC, before any run).
 - What is running: `circuit_state2.py all`, 34 runs on the rented machine from 15:21 UTC. Three suspects, one arm

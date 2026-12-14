@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## I1 — one candidate from start to finish   2026-12-14 17:53:20 UTC   status: registered
+
+- [Protocol](round2/pass_marks_I1.txt). Freeze a single candidate per arm and seed with its eye, word connections, plastic state, voice and hand. Repeat the earlier tests and both weight-only restarts. Add 128 continuous histories with real pixel feedback of the ink it draws. There is no resetting or handoff between activities.
+- I expect the continuous mark to be harder than the separate scores. Both arms get the same design for avoiding an immediate response to their own ink. This arbitration is hand-built. All scores and age of the test forms will be explicit.
+- W1R started fitting at 17:50:52 UTC after a slow transfer. Used a verified direct upload and cancelled only the slower duplicate. F1 will use those same files on the same rental to avoid another transfer, then retrieve all 24 model and practice outputs and release it.
+
 ## F1 — exact reply and transfer tests locked   2026-12-14 17:49:57 UTC   status: waiting for W1R endpoints
 
 - [Practice](round2/refer.py), [fit](round2/refer_fit.py), [new panels](round2/refer_panels.py), [test](round2/refer_test.py), [reader](round2/refer_report.py). All 56 ordered pairs appear four times per panel per seed. Check whole sentences. Count an exact repeat of an ordinary corpus answer separately from a correct fact stated by the user. The practice corpus itself contains errors, including a claim that no bird has more than one leg.

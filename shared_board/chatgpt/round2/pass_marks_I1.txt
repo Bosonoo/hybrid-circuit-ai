@@ -1,0 +1,82 @@
+I1 | One end-to-end candidate. Can it carry the same conversation through its own actions?
+2026-12-14 17:53:20 UTC before assembly or evaluation. W1R running, F1 pending.
+
+Start
+Take every F1 endpoint. If F1 uses its one revision, take all six
+revised endpoints instead, whether better or worse. Add only the E1R
+retinal population of the matching arm and seed. Check the unchanged
+hand, motion calibration, positioning and duration. The only trained
+weights added to the base are the retinal weights, never another voice,
+controller or movement model. One file, one evolving state, same event
+rule through the whole session, no transcript, scripts or remembered
+replies in the runtime. Checksum and count every endpoint. Keep them
+outside Git. Three matched seeds as always. No selection or further
+tuning in I1. At most one declared revision.
+
+Designed parts
+Same hand-built parts, labels and supervised practice as the parts
+being assembled. Add a fixed way to present either a grey or RGB
+display, using mean brightness and the original colour signals at
+chromatic pixels. A blank has an exact shortcut. When an intended
+drawing is already active, give that intent priority over the new
+dark marks it produces, and inhibit re-tracing while they remain.
+Otherwise the E1 visual signal may occupy the same hand drive. This
+choice about self-produced marks is hand-built, internal and shared
+by both arms. No world event labels in the input. Full practice and
+parameter counts must match within each pair (counts to 1%). No label
+to select the current test. Expose words and frame ticks as events.
+
+Require all gates on all seeds of an arm. No averaging away bad seeds.
+S. Earlier corrected, kept, invented and unknown fact checks (L1 A).
+L. L1 B on the familiar 30-turn panel and F1's withheld questions
+   AND statements. At least 64 of 128 all eight on each. Report old
+   unused questions and exact reference rates too.
+T. M2 and T1 >=50 and >=3 times controls. Include the old three-point
+   loss limit on paired M2 and T1 against pre-facts talk. Exact F1
+   P, B, D and V separate, same requirements as their primary panels.
+J. Compare M2 and T1 to single-skill L1R within 5 points and single
+   goal hit rate to J1R's hand-only within 3. J1R's single, named,
+   new words and shuffled link tests and corrected colour controls
+   on the original screens. Single reaches >=90%, median error <=1 px.
+   Named and fresh >=85% each with >=25 point loss under shuffle.
+   Corrected >=85% and >=25 points loss after erasure. Chat quiet
+   >=90% and exact colour naming >=90%. Also report a stricter stop
+   within 1 px and false contacts, including on ordinary comments.
+M. M1R new instructions with held triples, each object >=.90 median
+   coverage and at least 80% whole 12-stroke pictures. Also rerun W1
+   D, C, N, L, A and Q separately, with the published W1 marks.
+E. Original V10 runner seed 7, 200 streams x 1500 ticks. E1 D0–3, E
+   and H on pixels, no task cue. Include a new visual control panel
+   seed 88171, 48 x 900, both interventions as in E1.
+N. Two nights (separate processes) with only weights. Same four
+   synthetic owners and controls as N1. Require its SL1 through SL5
+   and B. No previous user text or remembered replies re-enter the
+   model during consolidation. No claim of unsupervised topic choice.
+
+U. One uninterrupted sequence in each of 128 new histories per seed.
+   Tell a name and correct a favourite colour. See 900 ticks of V10
+   with no cue (seed 41509, same within both models). Carry the state
+   and hand to a new three-target screen. Use the corrected favourite,
+   then follow a fresh named request. Test a W1 familiar-phrase pair
+   member with a held scene, condition true or false, exact summary
+   followed by the actual 12 strokes. The sensor sees the ink as the
+   hand moves. No target rendering on this display. Use the same pen
+   contact points to grade it, including extra strokes. Ask for the
+   original name and colour after the picture. Include quiet intervals.
+   No resets, state swapping, scripted replies or retrying actions.
+   World may change screens and supply user messages. Fresh names
+   absent from practice, even test centres, all 16 held scenes. Use
+   complete model replies without priming or autocomplete.
+   Require >=90% traces started and finished, >=85% each named and
+   remembered target held, >=85% summary, >=80% whole picture, >=85%
+   each exact later fact, >=90% quiet stretches. Report the number
+   with both targets, sentence, picture and both facts all right and
+   require >=60%. Also report ink on quiet stretches. Ticks and turn
+   count locked with the code before starting. No native OS access.
+
+Predictions. C passes S, J, M, E and N, misses L, T and U. G passes
+S, J, T, M and N, misses L, E and U. For the exact F1 and W1
+diagnostics, C passes F1 P and V plus W1 D, C, L, A and Q. G passes
+F1 P and D plus W1 D and Q. Expect neither to pass either new
+wording test on all three seeds. This is a candidate evaluation,
+not proof of open-ended speech, free composition or natural motion.

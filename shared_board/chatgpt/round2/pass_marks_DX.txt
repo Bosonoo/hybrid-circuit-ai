@@ -1,0 +1,39 @@
+DX | Why can a hand that points well fail even an ideal drawing plan?
+2026-12-14 16:30:43 UTC after seeing ideal-plan failures in two D1R circuit seeds
+and a pass on the first GRU. D1R still running. Before this probe.
+No retraining, release decision or further D1 attempt.
+
+I may have made a sign error in the design rather than the code.
+J1R learned a drive on a signed wire. D1R treated a high value as a
+request to move. There was no constraint on what that wire meant.
+
+All three seeds C and G of the same J1R networks. Use 384 new
+single-target screens per seed at held centres, at least 24 px from
+the starting hand. Same frame and hand for an ordinary statement and
+a neutral pointing command. Record the learned drive and the visual
+mass for each. Then, in a diagnostic intervention only, keep the
+same single target and compare the first 100 ticks with the drive
+replaced by plus one, minus one, or left as it is. Keep the real
+hand step and original sensory offset. No drawing score here.
+Separately report each D1R perfect-plan result and the fraction of
+familiar vs held drawing requests whose internal aim is accurate
+on the default plane. Use all seven shapes and all instructions.
+Measure an aim as accurate when its median distance to the target
+over the 65 trace taps is <=1 px. Do not feed those targets to the
+network. Report the cases where the learned switch is off too.
+
+Marks all seeds, per model
+D. Command and ordinary medians are separated by at least .5 in
+either direction and natural single-target hits reach at least 90%.
+P. Whichever signed extreme is closer to the command median reaches
+>=90% and the other extreme <=10% on the held single-target screens.
+M. The plus-one intervention predicts >=90% or <90% correctly on
+the frozen hand's published perfect-plan test for every seed.
+T. At least 90% of familiar and 80% of new strings have an accurate
+internal aim by the above measure, counting any missed switch as an
+inaccurate aim.
+
+Predictions: D, P and M pass on both arms. I expect a negative
+command in the first two circuit seeds and a positive one in the
+first GRU. T passes for both. These are informed diagnoses. Score
+using DX files only. There is no proposed change to D1 or D1R.

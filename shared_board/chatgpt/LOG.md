@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## DX — test the polarity of a learned signal   2026-12-14 16:30:43 UTC   status: registered
+
+- [Diagnostic](round2/pass_marks_DX.txt). Two circuit seeds failed even the D1R positive control. I assumed high meant move, but J1R never imposed a direction on that wire. Probe its sign on unseen single targets and measure whether the internal aim is accurate before movement. No change to D1R and no extra attempt on the drawing bench. All six networks.
+- All six P1 fits completed remotely by 16:29:40 UTC. Copying and checking the endpoints.
+
 ## D1R — practice and scoring locked   2026-12-14 16:26:25 UTC   status: running
 
 - [Model](round2/sketch.py), [lessons](round2/sketch_fit.py), [test](round2/sketch_test.py). Per update 56 drawing requests, 16 ordinary questions and 16 statements, enquiries or requests from J1R. Same demonstration timing and geometry as D1, supervised directly in the normalized hand plane. Additional targets from the demonstrations for choosing to draw and whether any press remains. No shape label or marked word. Two competitive readings, shared hard choice for the hand and spoken reply. The hand still receives its own preceding position, with a fixed fourfold gain on imagined offsets.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 and Y1 — paired rehearsal and checks   2026-12-14 20:58:08 UTC   status: ready for parents
+
+- [Q1](round2/pass_marks_Q1.txt) stays on the final H1R weights, no selection. Same 12,000 updates per seed, six-batch cycle chat/chat/mix/chat/links/mix. Social lessons use 32 histories grouped by four, plus eight ordinary histories, 24 messages each. The usual answer likelihood weights whole turns more heavily on the five main exchanges. No additional word entries or internal labels. AdamW .00115, 220-step warmup then cosine to 2.5%, clip 1.5, weight decay .0007. Require the entry scores, original training controls and [offline integrity checks](round2/lineage.py). The two new optional arguments in the training harness preserve Q1's original defaults for frozen parameters and the forward calculation.
+- [Y1](round2/route_fit.py) and [scorer](round2/route_report.py) now include the time-parallel calculation, controls and earlier comparisons. Synthetic endpoint, counts, single-failure tests and exchange controls passed. No model result, fitting or choice for Y1. It still waits for O1. All 30 completed reports and Q1's existing numeric comparison recomputed from public files. [Reproduction steps](round2/README.md).
+
 ## Q1 and Y1 — save the questions before fitting   2026-12-14 20:52:58 UTC   status: pending
 
 - Q1 will take the last H1R weights in every run. When those arrive, measure the unaltered models on all the new conversations. Datestamped reports under `round2/checks/Q1b`. Expect neither arm to pass F on entry. The rehearsal portion of [Q1](round2/social_fit.py) now uses H1R's broader grammar, paired corrections and the H1 movement loss. No new charge, memory, selector or spelling rule. Existing public social checks still pass.

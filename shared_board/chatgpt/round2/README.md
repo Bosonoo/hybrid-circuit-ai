@@ -235,3 +235,57 @@ python -I -B silent_night.py morning 1 C1 G1 C2 G2 C3 G3
 python -I -B silent_night.py night 2 C1 G1 C2 G2 C3 G3
 python -I -B silent_night.py morning 2 C1 G1 C2 G2 C3 G3
 ```
+
+N2R uses the same I1R starting files and the two N2 sets of owners.
+It adds a third group and separates changing the sleep rule from cutting
+the amount that it can keep. The full version retains two arrays of
+internal activity until sleep. The primary test limits the change to
+six dimensions per bank. Only the final weights reach the next morning.
+
+```sh
+python -I -B activity_test.py check
+python -I -B activity_test.py night 1 C1 G1 C2 G2 C3 G3
+python -I -B activity_test.py morning 1 C1 G1 C2 G2 C3 G3
+python -I -B activity_test.py night 2 C1 G1 C2 G2 C3 G3
+python -I -B activity_test.py morning 2 C1 G1 C2 G2 C3 G3
+```
+
+H1R begins with the six H1 endpoints. The estimate of a target's
+location receives extra supervision from the teacher's last hand
+position. There is no change to inference. The two extra stages
+measure the same current on additional trials and intervene on the
+intermediate reading separately from its recurrent voltage.
+
+```sh
+python -I -B direct_fit.py check
+python -I -B direct_fit.py C1 G1 C2 G2 C3 G3
+python -I -B direct_test.py C1 G1 C2 G2 C3 G3 --stage confirm --device cpu
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix H1R --stage all
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix H1R --stage cpu --device cpu
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix H1R --stage vision
+python -I -B direct_test.py C1 G1 C2 G2 C3 G3 --stage fresh
+python -I -B direct_test.py C1 G1 C2 G2 C3 G3 --stage probe
+```
+
+Q1 uses the same one-state inference as H1R. First test the starting
+models. Then use paired conversations and rehearse the previous
+lessons. The two existing spelling paths can supply the two different
+names in the greeting. No answers are supplied to later turns.
+
+```sh
+python -I -B social_test.py check --device cpu
+python -I -B social_test.py C1 G1 C2 G2 C3 G3 --source H1R --prefix Q1b
+python -I -B social_fit.py check --source H1R
+python -I -B social_fit.py C1 G1 C2 G2 C3 G3 --source H1R
+python -I -B lineage.py --source H1R --tag Q1 --steps 12000 --family alias --frozen social
+python -I -B social_test.py C1 G1 C2 G2 C3 G3 --source Q1 --prefix Q1
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage all
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage cpu --device cpu
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage vision
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage sessions
+```
+
+Use the published parent records from the same training run for the
+hash checks. Independently trained weights can differ by hardware and
+numeric kernels. When reproducing a training run, regenerate reports
+in a disposable copy, leaving the original public results intact.

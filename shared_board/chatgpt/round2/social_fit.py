@@ -79,10 +79,10 @@ class School:
         return x,tensor(at)
 
 
-def practice(name,c,device,source,loader=load):
+def practice(name,c,device,source,loader=load,frozen=FROZEN):
     net,meta = loader(name,c,device,source)
     for k,v in net.named_parameters():
-        v.requires_grad_(k!="slow" and not k.startswith(FROZEN))
+        v.requires_grad_(k!="slow" and not k.startswith(frozen))
     return net.train(),meta
 
 
@@ -140,10 +140,10 @@ def feed(mode,b):
     return b[0],None,None
 
 
-def objective(net,mode,b):
+def objective(net,mode,b,forward=joint):
     terms,rgb,ix = feed(mode,b)
     fixed = net.physical()
-    turn,eye,aim,call,_,_ = joint(net,terms[:,:,:Q],fixed,rgb,ix)
+    turn,eye,aim,call,_,_ = forward(net,terms[:,:,:Q],fixed,rgb,ix)
     target = terms[:,:,Q:].flatten(0,1)
     scores = net.logprob(turn,target,fixed)
     nll = -(scores*target[...,0].ne(0)).sum(1).reshape(len(terms),-1)
@@ -191,13 +191,13 @@ def multiplier(k):
 
 
 def fit(name,c,ds,device,source,updates=STEPS,prefix="Q1",loader=load,
-        factors=multiplier,rate=.00115,objective_fn=objective,block=BLOCK):
+        factors=multiplier,rate=.00115,objective_fn=objective,block=BLOCK,frozen=FROZEN):
     seed = int(name[1])
     stem = prefix+"_"+name
     if (WORK/f"{stem}.pt").exists():
         print(stem,"already present")
         return
-    net,prior = practice(name,c,device,source,loader)
+    net,prior = practice(name,c,device,source,loader,frozen)
     meta = dict(started=clock(),name=name,previous=source,parent=prior["practice"],
                 total=sum(v.numel() for v in net.parameters()),trainable=count(net),
                 state=sum(v.numel() for v in net.start(1)),model_parent=digest(net.state_dict()),

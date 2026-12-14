@@ -245,25 +245,28 @@ class LoopLM(nn.Module):
             Whr, h_reg_rest = Wh[:, n_in:].T.contiguous(), hrest[:, n_in:].sum(1)
             tot_h = 2.0 * gh.sum(1) + hr[0] + hr[1]
         vc, mids, ends, ms, us = st["vc"], [], [], [], []
+        GA = GA.unbind(1)                                    # one slice a beat, taken apart once: indexing the big
+        if self.hold:                                        # tensor beat by beat would cost a full-size copy a beat
+            UA = UA.unbind(1)                                # on the way back
         gk = self.c_kgain * self.c_sharp.clamp(-2.0, 2.0).exp()
         gc = self.c_centre
         beat, beat_hold = COMPILED.get("beat", _beat), COMPILED.get("hold", _beat_hold)
         for t in range(T):
             if not self.hold and not self.cut:
-                vc, mid = beat(vc, GA[:, t], W2r, reg_rest, kC, gk, gc)
+                vc, mid = beat(vc, GA[t], W2r, reg_rest, kC, gk, gc)
             elif self.hold and not self.cut and self.force is None:
-                vc, mid, m, u = beat_hold(vc, GA[:, t], UA[:, t], W2r, reg_rest, kC, gk, gc, Whr, h_reg_rest,
+                vc, mid, m, u = beat_hold(vc, GA[t], UA[t], W2r, reg_rest, kC, gk, gc, Whr, h_reg_rest,
                                           1.0 / tot_h, self.h_gain, self.h_centre)
             else:
-                G, m, u = GA[:, t], None, None
+                G, m, u = GA[t], None, None
                 if not self.cut:
                     rr = torch.sigmoid(gk * (vc - gc))
                     G = G + (rr @ W2r + reg_rest)[:, None, :]
                 if self.hold:
                     if not self.cut:
-                        u = (UA[:, t] + (rr @ Whr + h_reg_rest)[:, None, :]) / tot_h
+                        u = (UA[t] + (rr @ Whr + h_reg_rest)[:, None, :]) / tot_h
                     else:                                    # with the loop cut the register's links carry nothing
-                        u = UA[:, t] / (tot_h - 2.0 * gh[:, n_in:].sum(1))
+                        u = UA[t] / (tot_h - 2.0 * gh[:, n_in:].sum(1))
                     m = torch.sigmoid(self.h_gain * (u - self.h_centre)) if self.force is None else \
                         torch.full_like(u, float(self.force))
                 vc, mid = _beat_plain(vc, G, kC, m)

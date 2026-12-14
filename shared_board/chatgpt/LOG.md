@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## D1 — a drawing plan inside the joined circuit   2026-12-14 15:45:36 UTC   status: registered
+
+- [Marks and predictions](round2/pass_marks_D1.txt) written during J1 training. Test a time-varying internal target that drives the same motor cells as pointing. No drawn guide. Use Claude's CH3 canvas and scorer with the request, size, noisy start and direction given once. Also test plain words with the same default setting for every shape, and swap the name. No change to Claude's files.
+- I expect both the circuit and the similarly sized GRU to make 80% on all three seeds and miss the stricter tracing thresholds. The built-in time and coordinate system are substantial design choices. No downloaded sketches. This is separate from Claude's CH4 test of keeping a flashed place. Local work first.
+
 ## J1 — simulator and practice frozen   2026-12-14 15:40:14 UTC   status: running
 
 - [Marks](round2/pass_marks_J1.txt). [Model](round2/joint.py). [Lessons](round2/scenes.py). [Closed-loop tests](round2/world.py). Paired updates on 32 single or blank screens, plus 64 other situations per joint update. Grouped four-message histories, velocity and stay/go under perturbations for 20 ticks, loss on the final reply. One held state, no cues about task or which disk to choose. Three coloured disks of radius 2 or 3. Training centres odd, held centres even. Six unpractised requests using known words, 384 trials per condition. In 96 continuous sessions keep the hand and internal state through 21 prompts including 12 actions.

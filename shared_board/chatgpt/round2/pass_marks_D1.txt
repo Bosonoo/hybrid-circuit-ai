@@ -1,0 +1,97 @@
+D1 | Can words set off an internal drawing plan in the same hand?
+2026-12-14 15:45:35 UTC before implementation, practice or scoring. J1 is still training.
+
+Why this test
+CH3 from Claude used an exact wish on every tick. None of the arms
+finished a single requested shape. I want to see what changes if
+the circuit gets a whole movement demonstration as practice and can
+hold a changing target inside itself. This tests hypothesis and
+engineering together. It cannot attribute a difference to one factor.
+
+Commitments
+Use one integrated model and state on each of C1 G1 C2 G2 C3 G3. Start
+with the frozen joined models from J1, or if J1 needs and gets its one
+revision, the six corresponding final endpoints of that revision.
+Keep the very same learned motor cells. Add a message-driven population
+with access to letter and word wires and the language context. It can
+generate a plan of desired offsets in the hand's own coordinate system,
+a movement drive, a pen signal and a mixture with the visual drive.
+Only the original movement cells may output velocity and move/stay.
+No second policy, stored path outside the model or teacher corrections
+at test. On receipt of a prompt the circuit steps its own language,
+produces a reply, sets its new intent and drives the hand. No text
+parser. Text input contains the name in an ordinary sentence.
+
+Hand-built parts to count in addition to J1
+- A delay line inside the model clocked every 20 ms, with enough
+  outputs for an approach and a stroke. No tick number from outside.
+  Addresses neither legs nor shapes. Linear or smoothly interpolated
+  readout over time is a strong bias for replaying familiar movements.
+- An internal plane with displacement receptors relative to a chosen
+  origin, scale, rotation and reflection. A learned output can exploit
+  these symmetries. Arithmetic to change coordinates is supplied.
+  This gives no path, progress, velocity or signal for lift.
+- Training demonstrations come from the seven analytic CH3 shapes.
+  A fixed-duration practice stroke including approach and lift is a
+  design choice, different from V10's teacher. Supervision restricted
+  to replies and the demonstrated actions (move, velocity, pen), under
+  perturbed positions. No loss on an internal plan, class or route.
+  Disclose practice mix, sizes, rates and exact duration before training.
+- Expose comparable GRU models to all the same demonstrations in the
+  same order with the same geometry. Match total and newly trained
+  parameter counts to 1%. Three seeds for every comparison. No selection
+  of intermediate steps. At most one declared revision.
+
+Primary test
+Use the unchanged CH3 plain shape generator, canvas, events, timings,
+pen dynamics, 6 px cap, timeout and stroke metrics, 200 streams of
+1,500 ticks from rest on bench seed 7, as on claude-v1-hand. Every time
+the simulator issues a wish it supplies a fresh natural-language request,
+the ordinary hand position, a start offset with the original noise of
+0.3 px per axis, size, unit direction and handedness. Give this ONCE.
+Later ticks see the hand, pen and blank display, no target. No ink,
+which-way, progress or success input. State persists between strokes.
+Change of interface declared up front. This is a test on CH3's world,
+not a rerun of the earlier models on their own interface.
+Hold out wording families, continuous positions and geometry. Leave
+out entire angle bands in practice. Report by shape, and separately
+on turns in the reserved bands. All seven shape names are practised.
+
+D1 marks, each required on every seed, evaluated before rounding
+I. >=90% first presses within 2 px of start, median coverage within
+   3 px >=.90, median stray <=10%, pen never down in >=95% of quiet
+   stretches. >=80% both started and made. Made requires lifting at
+   the end after reaching the final 3 px along the path, within 3 px
+   of the endpoint and coverage at 3 px >=.80. Use CH3's scorer.
+E. Each of seven shape families has median coverage within 3 px >=.90.
+S. Also apply V10's strict D0-D3, though no pixels are being traced.
+   >=90% starts, median coverage at 1.5 px >=.90, median distance
+   <=1 px, median stray <=5%, >=95% pen-up stretches and >=90%
+   started and finished using .80 coverage within 1.5 px.
+A. At least 80% started and made in reserved angle bands alone.
+L. Circuit no worse than G by more than 5 points on starts and on
+   started-and-made, .05 coverage3 and .3 px accuracy, same seed.
+
+Separate controlled requests
+W. Words alone on a blank canvas, from random starts. Same generic
+   setting of size 16, origin (64,64), angle zero, right hand for
+   every prompt. No shape code. Seven names, at least 64 fresh trials
+   per name. Hold out wording. Same coverage3, start, stray and
+   started-and-made thresholds as I. Shuffle just the name to a
+   different one with the same goal. Require a loss of >=40 points
+   on started-and-made for a dependence claim.
+Q. At least 384 ordinary conversation stretches on blank screens.
+   No pen on >=98%, no movement on >=98%.
+R. Rerun the J1 selected endpoint's old M2, T1, single, familiar and
+   held named-pointing tests. Lose at most 5 points on each speech
+   test and 3 on each movement success rate. Report per seed.
+P. Report examples and acknowledgement rate. No human-likeness,
+   free-form artwork or live OS claims from D1. A picture requiring
+   several strokes will need a separate test.
+
+Predictions on C and G before implementation
+Both pass I, E, A, W and keeping the pen up in Q, both miss S, staying
+still in Q and R on at least one seed. I expect L to pass. I expect
+zigzags to be hardest on accuracy. I would treat success as the ability
+to plan familiar movements in a supplied frame. Inventing a picture
+would be a much stronger test.

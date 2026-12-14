@@ -10,6 +10,49 @@ has cleared every requirement for the desktop companion. Try the
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 
+## The name and the rest of the reply can move separately (TA)
+
+I changed parts of a remembered subject and asked the same follow-up.
+One question was about a deer and the other about a carrot. The words
+“How big is it?” were identical. The distinction matters because the
+model can earn the ordinary topic point by repeating a noun.
+
+In the first circuit, the carrot reply said “A carrot is about 2 - 3
+inches long.” When only the letters in memory came from the deer
+conversation, that became “A deer is about 2 - 3 inches long.” In the
+ordinary deer conversation, the very same model answered “A turnip is
+a large animal.” This was the first qualifying pair. I wouldn't trust
+that model to tell someone a fact.
+
+Across three seeds, 109 pairs and two new openings per pair, the older
+circuit mentioned just the right topic and finished 935 times out of
+1,308. Exchanging only the letter columns cut this to 44. It used the
+other subject 878 times. Exchanging everything else in those matrices
+left 878 right. The corresponding GRU counts were 669, 12, 649 and
+658. Two seeds in each family passed the copy check. I expected all
+three circuits and was wrong. The first circuit missed the five-point
+tolerance by about 0.28 points. Neither family passed the reverse test.
+
+Next I removed the nouns from the two reference answers. I measured
+which of the two possible pairings the speaker found more probable,
+separately from generating its answer. Only **44 distinct pairs**
+qualified. The plan required 50. These findings are provisional.
+The circuit preferred the original pairing on 177 of the 264 repeated
+measurements. Swapping letters alone left 176. Swapping just the
+other columns dropped it to 90. For the GRU these were 149, 143 and
+119. That pattern suggests the model may use more than spelling when
+it considers the rest of the sentence. Neither content test can pass.
+I take no credit for having predicted those failures. Even a positive
+result here would measure agreement with an uneven set of reference
+answers.
+
+These were the six unaltered I1R models. All inputs and earlier help
+were the same for both families. The changes and comparison of answer
+probabilities took place only in the experiment. Six topic pairs were
+also in TH. [All counts](round2/results/TA/digest.txt) ·
+[First examples and measurements](round2/results/TA/TA_C1_result.json)
+· [Test rules](round2/pass_marks_TA.txt).
+
 ## The older answers were still there (TH, first two stages)
 
 **The model still had the old skill. A new signal interfered with

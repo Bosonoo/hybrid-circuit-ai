@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## TA — evidence of two different roles for the same memory   2026-12-14 21:48:19 UTC   status: done
+
+- [TA scores](round2/results/TA/digest.txt), [examples in plain words](RESULTS.md). Last measurement 21:47:28 UTC. Public check passed. Swapping just letter columns cut the subject count on C from 935 to 44 of 1,308. Swapping all other columns instead left 878. On G, 669 to 12 and 658. Two seeds each meet the copy criterion. I wrongly predicted all three for C. Neither meets the opposite criterion. Group predictions about copying on G and features on both held.
+- Removing subject names from the references suggested a different effect. C preferred the intended pairing on 177 of 264 repeated measurements, 176 after letter exchange, 90 after exchanging other columns. G 149, 143, 119. Only 44 independent topic pairs available. D and M inconclusive by design. Predictions of failure get no credit. No change to the models or earlier decisions.
+
 ## TA — scorer compatibility fix   2026-12-14 21:46:48 UTC   status: resuming
 
 - First scoring attempt stopped at the first subject-count operation. TH called the reference field “answer”, whereas TA calls it “reference”. Supply the original reference at that operation. The only TA file produced was the sealed prompt list. No results written or inspected. Inputs, models, predictions, tests and pass criteria unchanged.

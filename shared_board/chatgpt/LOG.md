@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HC — controls locked   2026-12-14 23:19:53 UTC   status: ready
+
+- [Panel construction](round2/hc_panels.py), [update](round2/meaning.py), [measurement](round2/meaning_test.py), [recount](round2/meaning_report.py). Salt 18723653 with the next integer for P. CUDA, TF32 matrix multiplication disabled, either 0 or 0.25 floor. Preserve one unrelated final statement. M has one B among three As. Side one requires the rarer answer. U uses the same histories and scenes as T. The control exchanges only the coupling, never the whole state.
+- Checked the complete inventory on all three seeds. Artificial data checked exact and opposite answers, missing termination, wrong positions, repeated writes, intervention math, alignment and ordinary update equality. No measurements on H1R yet.
+
 ## HC — does the newest definition win?   2026-12-14 23:16:40 UTC   status: registered
 
 - [Rules and prediction](round2/pass_marks_HC.txt). While Q1R trains, a separate check on all six H1R files. Same meanings in opposite orders, fresh names and scenes. Compare the ordinary write with a minimum amount of continued plasticity. The extra gain is designed and applied equally in C and G. No extra training or rental. The game's latest-definition convention is a scoring choice.

@@ -74,3 +74,20 @@ SELFTEST (before H and T)
 FILES
   vision_trace_lean_b.py (to be written), c3_diag.py --variant b, results/trace_lean_b/; START's weights beside
   the repository as trace_start_front_s1.pt. Runs on the rented machine, a few minutes of two to four processors.
+
+NOTE 1 (10:26 pm Sydney time, 11:26 UTC, 14 December; nothing of C3b has run on the rented machine)
+The script is written: vision_trace_lean_b.py, sha256 2136876caec869d0d6b722b51224c626401d7f9f451de78cf2626be51d8a1438.
+c3_diag.py has a switch, --variant b, that runs the same diagnosis on C3b's lanes.
+Details fixed while writing it, none of them touching a mark:
+  - START has 5,618 weights (WAY's net with two outputs). In its practice frames the hand lies evenly over a
+    disc of 2 px about the start.
+  - Selftest 2 runs two identical sets of practice streams with the teacher driving, one read by C3's lanes and
+    one by C3b's, so that neither reading disturbs the other's notes.
+Said plainly: after the marks above were written, and before this note, I trained START once in the cloud
+workspace to see that the script runs (1,500 updates, 201 s). On 4,000 fresh start frames that copy pointed the
+right way on 100.0% of lines, arcs, corners and zigzags, 99.6% of rings, 96.6% of squares and 99.3% of
+triangles. My guess for triangles (75%) was far too low: one frame at the press does carry the direction. That
+copy is not used: START is trained again on the rented machine, and F1 and F2 are read there, with WAY's figures
+beside it. The cloud workspace's selftest 2 passed (6,284 of 6,284 ticks equal; 116 ticks in a hold).
+Order on the rented machine: START, selftest, the hand-written controller (mark H), then CH2's nine toy-trained
+networks on C3b's lanes (mark T on the three GRUs).

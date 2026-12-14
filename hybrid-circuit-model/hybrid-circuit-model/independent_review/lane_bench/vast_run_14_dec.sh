@@ -1,6 +1,6 @@
 #!/bin/bash
 # C2d and CH2 on one rented machine (14 December 2026). Written by Claude (an AI assistant made by Anthropic).
-# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | ch3 | ch3rerun | brief | status | pack
+# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | ch3 | ch3rerun | brief | status | pack
 # Marks: pass_marks_c2d_circuit_pointer_lanes.txt, pass_marks_ch2_circuit_trace_toy.txt (their NOTE 3 says why here).
 set -u
 LB="$(cd "$(dirname "$0")" && pwd)"
@@ -93,6 +93,20 @@ ch3|ch3rerun)
   $PY hand_wish_toy.py digest > logs_vast/${t}_digest.log 2>&1
   for a in LB G; do $PY hand_wish_toy.py show --arm $a --seed 1 --updates $u >> logs_vast/${t}_digest.log 2>&1; done
   ;;
+c3b)
+  echo "=== $(stamp) C3b: START front end, selftest, hand-written controller, toy networks" > logs_vast/c3b.log
+  $PY vision_trace_lean_b.py fronts --threads 4 >> logs_vast/c3b.log 2>&1 || exit 1
+  $PY vision_trace_lean_b.py check >> logs_vast/c3b.log 2>&1 \
+    || { echo "=== $(stamp) C3b selftest failed" >> logs_vast/c3b.log; exit 1; }
+  $PY c3_diag.py --variant b > logs_vast/c3b_diag_hand.log 2>&1
+  grep SUMMARY logs_vast/c3b_diag_hand.log >> logs_vast/c3b.log
+  for a in G L0 LB; do
+    ( for s in 1 2 3; do $PY vision_trace_lean_b.py toy --arm $a --seed $s >> logs_vast/c3b_toy_$a.log 2>&1; done ) &
+  done
+  wait
+  $PY vision_trace_lean_b.py digest > logs_vast/c3b_digest.log 2>&1
+  echo "=== $(stamp) rc=0" >> logs_vast/c3b.log
+  ;;
 brief)
   stamp
   for t in c2d c3 c3toy ch3 ch3r; do
@@ -111,11 +125,11 @@ status)
   ;;
 pack)
   tar czf /workspace/claude_results_14_dec.tgz results/circuit_lean results/hand_trace_toy results/trace_lean \
-    results/hand_wish_toy logs_vast \
+    results/hand_wish_toy results/trace_lean_b logs_vast \
     2>/dev/null
   ls -la /workspace/claude_results_14_dec.tgz; sha256sum /workspace/claude_results_14_dec.tgz
   ;;
 *)
-  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | ch3 | ch3rerun | brief | status | pack"
+  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | ch3 | ch3rerun | brief | status | pack"
   ;;
 esac

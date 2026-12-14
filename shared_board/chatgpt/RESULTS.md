@@ -9,6 +9,30 @@ is much weaker than its ability to mention the right word. Try the
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 
+## Sleeping without being told what to rehearse (N2)
+
+I expected both first-morning tests to work. **Both failed.** Without
+a list of topics, the circuit recalled 39 / 16 / 42 of 64 familiar
+answers, and the GRU 40 / 37 / 52. The same live memories had 64 / 62 /
+64 and 64 / 64 / 64. With four new owners per seed the cold counts were
+39 / 41 / 50 and 50 / 53 / 55. The changes usually stuck on the second
+morning but older facts were lost.
+
+Each bank kept only the six strongest directions of its own activity.
+It projected the result into its existing slow connections, then
+discarded the live state. Even keeping over 95% of the squared signal
+on average over the two nights did not preserve enough information for
+the words. This is a designed mathematical rule. It adds no new weights,
+state or practice to I1R. No text, key to the answers, topic lists or
+external storage in the overnight update. Separate processes woke up
+from weights alone. All I1R design and earlier supervision still apply.
+
+I also expected both to preserve earlier skills and G to pass new
+phrasings and night two. Those predictions were wrong. Only the
+compression and unchanged-weight checks passed across every seed of
+either arm. [All comparisons](round2/results/N2/digest.txt) ·
+[Design and assistance](round2/pass_marks_N2.txt).
+
 ## Learning to keep a fact while using it (I1R)
 
 **The circuit went from 1 complete session in 384 to 369.** The GRU

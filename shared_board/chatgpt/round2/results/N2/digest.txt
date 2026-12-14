@@ -1,0 +1,38 @@
+N2 | No questions, memories of text or answer keys supplied to the overnight update.
+I1R uses the original guided rehearsal. N2 uses the same days. New = other synthetic owners.
+Day 1 direct /64, new /24, stale /24, withheld /128. Bare and live /64. Day 2 kept and changed
+for the first two /16 and for all /32. New graded on all four. Retention measured on day 1.
+Error is mean relative norm discarded by the update. Energy is mean fraction retained.
+Run rule   direct new old held bare live  kept changed  all k  all c    M2      T1     bits  override  rank  error energy
+C1  I1R    64  24   0 120   0  64     16     14     32     30 +0.0000 -0.6410 -0.0000 -0.0977
+C1  N2     39  14   0  69   0  64     11     14     17     30 +0.0000 -1.0684 -0.0000 +0.5859    6  0.1149 0.9765
+C1  New    39  14   0  71   0  64      6     16     18     32 +0.0000 -0.8547 -0.0000 +0.2441    6  0.1166 0.9726
+G1  I1R    64  24   0 128   0  64     16     16     32     32 -0.2137 -0.8547 +0.0002 +0.0000
+G1  N2     40  18   0  77   0  64     10     16     19     32 +0.1068 -2.9915 -0.0008 -0.0977    6  0.1224 0.9733
+G1  New    50  19   0  98   0  64      9     16     23     32 +0.0000 -2.3504 +0.0002 -0.0488    6  0.1239 0.9689
+C2  I1R    62  24   0 125   0  62     16     16     30     32 +0.0000 -0.1068 +0.0000 +0.0000
+C2  N2     16   6   0  33   0  62      8     16     10     30 +0.0000 -0.4274 -0.0004 +0.0000    6  0.1923 0.9537
+C2  New    41  12   0  84   0  64     10     16     20     32 +0.1068 -0.3205 +0.0000 +0.0000    6  0.1221 0.9697
+G2  I1R    64  24   0 128   0  64     16     16     32     32 +0.0000 -0.7479 +0.0000 -0.0488
+G2  N2     37  13   0  73   0  64      8     16     15     32 +0.1068 +0.2137 +0.0001 -0.0488    6  0.1705 0.9621
+G2  New    53  18   0 105   0  64     14     16     22     32 +0.0000 -0.7479 +0.0001 +0.0000    6  0.1263 0.9678
+C3  I1R    64  24   0 128   0  64     16     16     32     32 +0.0000 -2.7778 -0.0000 +0.0977
+C3  N2     42  14   0  79   0  64     12     16     26     32 +0.0000 -4.1667 -0.0000 +0.0488    6  0.1137 0.9771
+C3  New    50  20   0  93   0  64     10     16     21     32 +0.0000 -3.0983 -0.0000 +0.1465    6  0.1170 0.9726
+G3  I1R    64  24   0 125   0  64     16     16     32     32 -0.3205 -1.3889 +0.0001 +0.0000
+G3  N2     52  22   0 103   0  64     11     16     27     32 -0.5342 -3.0983 -0.0003 +0.0000    6  0.1243 0.9715
+G3  New    55  20   0 107   0  64     11     16     23     32 +0.1068 -1.6026 -0.0003 +0.0000    6  0.1254 0.9682
+
+Per seed. Guided comparison for R applies only to original owners.
+C F  FFF FFF  FAIL WRONG
+C B  FFF FFF  FAIL RIGHT
+C D  FFP FFF  FAIL RIGHT
+C T  PPF PPF  FAIL WRONG
+C R  FFF FFF  FAIL RIGHT
+C C  PPP PPP  PASS RIGHT
+G F  FFP FFP  FAIL WRONG
+G B  FFP FPP  FAIL WRONG
+G D  FFF PFP  FAIL WRONG
+G T  PPF PPP  FAIL WRONG
+G R  FFF FFP  FAIL RIGHT
+G C  PPP PPP  PASS RIGHT

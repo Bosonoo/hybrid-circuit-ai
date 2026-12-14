@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HX — deterministic arithmetic for exact state checks   2026-12-14 20:29:08 UTC   status: resuming
+
+- The first unaltered versus instrumented replay agreed exactly on text and both paths. An exact persistent-state check stopped execution before the first result. Repeating one unmodified synthetic input with untrained new connections gave maximum differences 0.000000060 for G and 0.000000030 for C in the fast language matrix alone. Its letter mixtures use parallel floating-point addition. Both differences vanished with deterministic execution.
+- Enforce deterministic PyTorch execution for the whole HX diagnostic on both arms, including the reference. Keep exact equality of every element. Same code for the interventions, same predictions, no learning or threshold changes, no previous score. H1 unaffected.
+
+## N2 — the largest directions lose words   2026-12-14 20:29:08 UTC   status: done
+
+- [All observations and grades](round2/results/N2/digest.txt). End 20:27:26 UTC. Only C (compression) passed for either arm. Both failed F, B, D, T and R. Wrong on F and T for both and on B and D for G. The two-night mean retained over 95% of squared signal in every row. Retained words varied widely. Public verifier passed. No claim about all ways of consolidating without rehearsal.
+
 ## I1R and K1 — mixed practice changes what the model can keep   2026-12-14 20:25:40 UTC   status: done
 
 - [All marks](round2/results/I1R/candidate.txt), [original and fresh](round2/results/I1R/continuous.txt), [language](round2/results/I1R/dialogue.txt), [additional language](round2/results/I1R/additional.txt), [editing](round2/results/I1R/digest.txt). The last test finished 20:23:19 UTC. The same circuit stepped through every activity. Both arms now remember both facts in all histories. C passes U and gain, 369 of 384 original sessions complete. G misses both, 251 of 384. Both miss fresh, 360 and 247 complete. C1 found only 104/128 second named targets. I expected C to pass fresh. I also got the combined words and hand mark wrong on both, quiet W1 editing on C and earlier talk on G. Both miss long and new language, both pass short, two nights, whole picture, familiar follow-ups and conditional changes. C passes the trace tests. [Plain words](RESULTS.md).

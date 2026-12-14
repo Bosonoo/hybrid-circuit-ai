@@ -5,6 +5,7 @@ import hashlib
 from itertools import permutations
 import json
 import math
+import os
 from pathlib import Path
 import sys
 from types import MethodType
@@ -211,6 +212,11 @@ if __name__=="__main__":
     ap.add_argument("runs",nargs="+")
     ap.add_argument("--device",default="cuda")
     args = ap.parse_args()
+    # Compare the *entire* state exactly, including the letter mixtures
+    # whose GPU scatter-add would otherwise sum in variable order.
+    if args.device=="cuda":
+        os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
+    torch.use_deterministic_algorithms(True)
     setup(args.device)
     d = load_json(WORK/"practice.json")
     c = Spoken(d)

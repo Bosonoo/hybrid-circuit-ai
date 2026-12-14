@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## H1R — all models home, HD checks   2026-12-14 21:09:30 UTC   status: scoring
+
+- Last fit at 21:06:40 UTC. Six final models and six training records verified by transfer hash and parent comparison. Earlier weights unchanged. Practice digests equal per pair. Active C 443,487 vs G 443,410, full C 4,276,632 vs G 4,245,196. All 9,600 updates. Destroyed rental at 21:07:47 UTC, confirmed absent twice and recycled verified duplicate transfer files. Current charge USD 0.733, total USD 4.581. Recheck settlement later.
+- HD [test](round2/reach_detail.py) and [report](round2/reach_report.py). New six-link salt 924319. Screen, scoring boundary, logical conditions and fabricated paired failures checked. Verify exact equality of path and all final state tensors with ordinary execution. Only the location is replaced on H. M zeroes the hand voltage before each tick. V suppresses only the signal that a grey stroke was seen, after the retina's own computation. Use deterministic arithmetic for all requests. No HD scores yet.
+
 ## HD — choose the right spot but stop in the wrong place   2026-12-14 21:05:42 UTC   status: registered
 
 - [Independent diagnostic](round2/pass_marks_HD.txt). First H1R G1 six-link result, 384/384 spoken and 3/384 held. The first two hands approached the right spot and ended several pixels off it. This observation prompted the test. Score an additional 192 matched pairs per seed on all six frozen endpoints. Compare the location already selected from pixels with the actual reach. Vary the motion voltage, the goal (teacher intervention only) and tracing competition separately.

@@ -43,6 +43,11 @@ def run(drive, B, T=1500, seed=7):
 
     def watching(frames, on, off, worlds):
         X = vt.lanes(frames, on, off, worlds)
+        eye = torch.from_numpy(vt.ve.fovea(frames, [w.pos for w in worlds]))   # the front ends' own words, again
+        with torch.no_grad():
+            fs = vt.FOVEA.spot(eye)[0].numpy()
+            _, here, left, fin, stage = vt.WAY(eye)
+        here, left, fin, stage = here.numpy() > 0, left.numpy() * vt.END_PX, fin.numpy() > 0, stage.numpy() > 0
         for b, w in enumerate(worlds):
             g = w.guide
             if g is None:
@@ -50,7 +55,7 @@ def run(drive, B, T=1500, seed=7):
             r = recs.get(id(g))
             if r is None:
                 r = recs[id(g)] = dict(kind=w.kind, guide=g, runs=[[]], done=False, pressed=False, last=None,
-                                       lifts=0)
+                                       lifts=0, why=[], told=None)
                 order.append(r)
             if w.phase == "done":
                 r["done"] = True
@@ -61,8 +66,19 @@ def run(drive, B, T=1500, seed=7):
             elif r["runs"][-1]:
                 r["runs"].append([])
                 r["lifts"] += 1
+                if r["told"] is not None:                    # what the lanes showed on the tick the pen was lifted
+                    r["why"].append(r["told"])
+            r["told"] = None
+            if w.pen:
+                r["told"] = ("no path lane" if X[b, 10] < 0.5 else
+                             "finished" if (X[b, 15] > 0.5 and X[b, 16] * vt.END_PX <= 1.0) else "other")
+                r["told_s"] = float(w.s_prog)
             r["last"] = dict(pen=bool(w.pen), s=float(w.s_prog), press=bool(X[b, 4] > 0.5), path=bool(X[b, 10] > 0.5),
-                             end=bool(X[b, 15] > 0.5), off=float(g.nearest(w.pos, 0.0, g.L)[1]))
+                             end=bool(X[b, 15] > 0.5), off=float(g.nearest(w.pos, 0.0, g.L)[1]),
+                             here=bool(here[b]), fin=bool(fin[b]), left=float(left[b]), stage=bool(stage[b]),
+                             square=bool(fs[b] > 0.5), d_start=float(np.linalg.norm(w.pos - g.start)),
+                             d_end=float(np.linalg.norm(w.pos - g.end)),
+                             d_at=float(np.linalg.norm(w.pos - g.at(w.s_prog)[0])), true_left=float(g.L - w.s_prog))
         return drive(X)
 
     res = vd.run_bench(watching, B=B, T=T, seed=seed)
@@ -120,6 +136,20 @@ def report(order, res, title):
     L += ["", f"What the lanes showed at the last tick of those {n_last} strokes (pressed, pen never lifted at the "
           f"end):", "  " + ", ".join(f"{k.replace('_', ' ')} {pct(v, n_last).strip()}%" for k, v in last.items())
           + (f"; the hand was {np.median(off_path):.1f} px from the path in the median" if off_path else "")]
+    st = [r["last"] for r in order if r["last"] is not None and not r["done"] and r["pressed"]]
+    if st:
+        sh = lambda key: pct(sum(bool(x[key]) for x in st), len(st)).strip()  # noqa: E731
+        md = lambda key: float(np.median([x[key] for x in st]))  # noqa: E731
+        L += ["What the front ends themselves said at that last tick:",
+              f"  WAY: guide under the pen {sh('here')}%, finished {sh('fin')}%, a guide in view {sh('stage')}%, path "
+              f"left read as {md('left'):.1f} px in the median (truly {md('true_left'):.1f} px); the fovea front end: "
+              f"a square in view {sh('square')}%",
+              f"  the hand was {md('d_at'):.1f} px from where its progress stood, {md('d_start'):.1f} px from the "
+              f"stroke's start and {md('d_end'):.1f} px from its end (medians)"]
+    why = [c for r in order for c in r["why"]]
+    if why:
+        L += [f"What the lanes showed on the tick the pen was lifted in mid-stroke ({len(why)} lifts): "
+              + ", ".join(f"{k} {pct(why.count(k), len(why)).strip()}%" for k in ("no path lane", "finished", "other"))]
     return "\n".join(L) + "\n"
 
 

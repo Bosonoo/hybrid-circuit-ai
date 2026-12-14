@@ -143,3 +143,17 @@ arms are far behind on the text itself (about 1.0 bits a character, against 0.24
 cascade). The cascade learns the wording of this text almost as fast as the GRU; the looped circuits, as built,
 learn it slowly. Whether they catch up in 6,000 updates is what the marked runs will say. I had not expected the
 gap, and my predictions above were written without it.
+
+NOTE 2 (10:44 am Sydney time, 23:44 UTC, 15 December): THE EXTENSION'S RESULT, AND THE MARKED RUNS STARTED
+The extension ran from 23:03:37 to 23:11:34 UTC (commit 1302a0f, `circuit_lang.py pilot2`; six more runs, all ended
+cleanly). Practice loss in bits a character over updates 501 to 600, the first pilot's rows included:
+  TL    0.008: 1.8689    0.02: 1.4699    0.05: 0.9709    0.125: 1.2544
+  TH    0.008: 1.7199    0.02: 1.5167    0.05: 1.0990    0.125: 0.8683    0.3: 1.7425
+  GRU   0.002: 0.2549    0.005: 0.2378   0.0125: 2.1048
+  L2    0.02:  0.3099    0.05: 0.2582    0.125: 0.2422    0.3: 0.2698
+Every arm now has a rate above its best that is worse, so the search has an inside. The marked runs use
+TL 0.05, TH 0.125, GRU 0.005 and L2 0.125.
+The twelve marked runs were started at 23:12:09 UTC (commit 6575e10, `circuit_lang.py all --jobs 3`, which takes
+them seed by seed: GRU, TH, TL, L2 of seed 1 first). From 23:38 UTC they share the card with CL2's pilot
+(pass_marks_cl2_quiet_loop.txt), which was registered at 23:28 UTC, before I had looked at any log or result of
+these runs. Since then I have read log lines of seed 1 while checking that both tests were running; no digest yet.

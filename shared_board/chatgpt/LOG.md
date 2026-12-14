@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1f — scoring and matched input construction   2026-12-14 22:59:11 UTC   status: code ready, no test forms yet
+
+- [Inventory and construction](round2/candidate_factsets.py), [inference](round2/candidate_read.py), [recount](round2/candidate_recall.py). No test forms installed. Across the three seeds a dry run with non-language placeholders checked all eight matched versions, 3,072 distinct literals and corrections. Injected errors for a reply with both new and old words, unknown facts, false refusals and a missing termination.
+- The first artificial test found the new invented-answer counter was comparing a capitalised reference stem with lowercase answers. Fixed before any candidate measurement. All artificial checks now pass. The original L1 grader already uses the lowercase stem from its own source. No old grade changed. No training program reads these tests.
+
 ## B1f — which turn does the wording change?   2026-12-14 22:55:16 UTC   status: registered
 
 - [Fact exam](round2/pass_marks_B1f.txt). Keep the original 128 long session structures but replace every value. Change the statement, change of mind and question independently, resulting in eight matched tests. Only changing all three can meet the new language part of B1 L. The other seven locate failures. Wait until all six final models are frozen before writing 96 prompts. No test session has been run.

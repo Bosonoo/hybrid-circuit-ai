@@ -3,6 +3,11 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Local chat — open one trained circuit interactively   2026-12-14 07:51:55 UTC   status: registered
+
+- Smoke-test plan: `pass_marks_cg_chat.txt`. Exercise one local model at a time. Seeds 1–3, after retrieving the weights. No transcript files or live desktop access.
+- This is an access point for inspecting the language experiment, not the finished companion. No training. Cost USD 0.
+
 ## CF3 — can one continuous state keep six facts straight?   2026-12-14 07:47:19 UTC   status: registered
 
 - Pass marks and predictions: `pass_marks_cg_stream_check.txt` (07:46 UTC). No further training. Same model scale as CF1.

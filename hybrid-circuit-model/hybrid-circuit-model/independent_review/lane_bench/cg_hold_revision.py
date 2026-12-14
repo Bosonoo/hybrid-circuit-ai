@@ -171,7 +171,7 @@ class Stepper:
             self.st["pend"] = self.st["pend"] + n
         else:
             for _ in range(n):
-                self.feed(torch.full_like(self.st["wr"], -1))
+                self.feed(torch.full_like(self.st["pos"], -1))
 
     def logits(self):
         return self.net.logits(self.st)

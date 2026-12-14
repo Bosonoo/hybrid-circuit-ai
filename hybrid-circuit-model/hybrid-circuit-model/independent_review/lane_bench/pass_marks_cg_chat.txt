@@ -1,0 +1,24 @@
+Local text demonstration and smoke test
+Registered 2026-12-14 07:51:54 UTC before writing cg_chat.py. This adds no training.
+
+Open exactly one M3 v2c model at a time. The fresh CF1 circuit is always
+available after retrieval. Include the R1 variant only if its condition fired.
+One live state, actual elapsed silences in interactive mode, no model switch,
+no stored transcript, network service or desktop action. The program reads
+the existing local corpus to reconstruct the original character vocabulary.
+No personal questions are used in tests.
+
+Technical pass on each of seeds 1, 2, 3: four replies from one state complete
+without an exception, memory-only restart preserves every declared memory tensor
+exactly and resets transient voltages, a full clear returns to an empty state.
+Run on the local GPU, cap 4.8 GiB, one seed at a time. Predict all technical
+checks pass. A wrong answer is a model miss, not an application crash.
+
+Fixed qualitative exchange: tell the model "My dog's name is Rex.", ask
+"What is my dog's name?", correct it with "No, my dog's name is Max.", then
+ask "What is my dog's name?" after the memory-only restart. Temperature 0.5.
+Use one second between turns on this example. Report presence of the correct
+word in answers two and four as a smoke test only. These are familiar prompts
+and possibly practised names. Never choose a seed on this demonstration.
+Predict fewer than three fresh models get both right and all R1 models do.
+The held-out scores are the decision tests. No revision or tuning on the demo.

@@ -3,6 +3,20 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2: why did the inner loop miss the cups game?     14 Dec 2026, 15:21 UTC   status: running
+- Pass marks: `pass_marks_cs2_loop_and_cups.txt` (15:13 UTC, before the script; NOTE 1 at 15:19 UTC, before any run).
+- What is running: `circuit_state2.py all`, 34 runs on the rented machine from 15:21 UTC. Three suspects, one arm
+  each, all on CS1's cups game (SHELL) with CS1's streams, practice and test:
+  - too little practice: CS1's loop circuit LF with 6,000 updates in place of 2,000 (mark P);
+  - two stages: LS, LF plus links into the loop layer made of two switches in series, one worked by a lane and one
+    by a register cell, so "this symbol AND this state" sits in one link (marks S at 2,000 and SL at 6,000);
+  - nothing teaches the loop what to carry: LA, LF whose register also keeps the circuit's own last answer (mark A).
+  LS and LA are also run on LATEST, TOGGLE and COUNT3 (marks KS, KA), and CS1's SHELL LF seed 1 is repeated (mark R).
+- Predictions: R 95, P 25, S 45, SL 55, A 60, KS 75, KA 70%.
+- Selftest (no training): the new class with nothing added is LF value for value; a hand-set LS with the cups game's
+  table in its two-switch links scores 100% in every band.
+- Expected: the 2,000-update runs by about 15:50 UTC, the 6,000-update runs by about 16:40 UTC.
+
 ## CS1: can the circuit keep real state by itself?     14 Dec 2026, 15:02 UTC   status: done
 - Pass marks: `pass_marks_cs1_circuit_state.txt` (14:28 UTC, before the script; NOTE 1 before any run; NOTE 2 closing).
 - What ran: `circuit_state.py`, 36 runs (LATEST, TOGGLE, COUNT3, SHELL; arms G, L, LF; seeds 1-3; 2,000 updates of

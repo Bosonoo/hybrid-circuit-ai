@@ -115,7 +115,7 @@ def verify(export=False,prefix="W1",expect=EXPECT,steps=4800,retain_from=None):
             ok = [out[arm+i][0][k] for i in "123"]
             lines.append(f"{arm} {k}  {''.join('P' if a else 'F' for a in ok)}  "
                          f"{'PASS' if all(ok) else 'FAIL'}  {'RIGHT' if all(ok)==val else 'WRONG'}")
-    digest = "\n".join(lines)+"\n"
+    digest = "\n".join(line.rstrip() for line in lines)+"\n"
     if export:
         (folder/"digest.txt").write_text(digest,encoding="utf-8",newline="\n")
     else:

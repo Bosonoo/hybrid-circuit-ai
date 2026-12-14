@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## W1 — the words and the drawing diverge   2026-12-14 17:40:48 UTC   status: done
+
+- [Plan](round2/pass_marks_W1.txt), [digest](round2/results/W1/digest.txt), [plain explanation](RESULTS.md). Fit 17:30:58–17:37:04 then local scoring to 17:39:49 UTC. All six endpoints recovered and verified. Rental released at 17:38:55, second status check clear. Billed US$0.221 (0.218 GPU, 0.003 disk), total round two US$1.264.
+- C gets 1150/1152 complete familiar summaries, G 1152. Whole picture and exact sentence in both histories only 20/21/8 pairs out of 192, G 0/4/0. All twelve strokes appear, but too many miss the starts. New words and earlier pointing suffer. Only G Q passed across three seeds. Both direct forecasts and both quiet forecasts were wrong. Use the one allowed W1 revision.
+
 ## E1R — every circuit passes pixel tracing on both V10 panels   2026-12-14 17:37:24 UTC   status: done
 
 - [Plan](round2/pass_marks_E1R.txt), [paired](round2/results/E1R/paired.txt), [original](round2/results/E1R/digest.txt), [fresh](round2/results/E1Rf/digest.txt). Locally from 17:22:47 to 17:36:49 UTC. Same parameters as E1. No rental for this test.

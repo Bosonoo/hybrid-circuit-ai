@@ -10,6 +10,54 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## The circuit can explain a change it struggles to draw (W1)
+
+Two conversations differ in a single early word. They then receive
+the same conditional request, such as “If there's a boat, add a
+flag.” Both branches finish with combinations never practised.
+We ask for a full sentence and, separately, a drawing. Neither
+final request contains an object name.
+
+| 192 pairs per seed, familiar forms | Circuit | GRU |
+|---|---|---|
+| Right sentence, change needed | 192 / 192 / 190 | 192 / 192 / 192 |
+| Right sentence, leave alone | 192 / 192 / 192 | 192 / 192 / 192 |
+| Whole picture, change needed | 25 / 37 / 22 | 0 / 9 / 0 |
+| Both outputs right in *both* histories | 20 / 21 / 8 | 0 / 4 / 0 |
+| Same test with new wording | 0 / 6 / 2 | 0 / 1 / 0 |
+| Same test after 24 interruptions | 19 / 22 / 16 | 0 / 4 / 0 |
+
+The circuits spoke the exact **sentence in 1,150 of 1,152**
+familiar histories. The GRUs got all 1,152. With new forms this
+fell to 403 and 413. On familiar requests all six models kept the
+twelve separate strokes, yet many started too far from the target.
+For example, C1 hit 2,000 of the 2,304 required starts when asked
+for a change. Only 25 pictures passed in full.
+
+Moving just the new plastic connections carried the spoken answer
+with them. The picture requirement still failed, so I cannot give
+the transfer test a pass. Both methods retained all 192 single
+message drawings on each seed. Both lost some earlier pointing,
+including 62 points on named colours for C1. The third circuit and
+all GRUs missed direct edits. I wrongly forecast those passes and
+both quiet outcomes. G passed quiet, C missed on its second seed.
+Neither passed C, N, L, A or R.
+
+I built an early and late reading of word activity, using its
+effect on the existing paint projection. A 16-row plastic matrix
+with learned addresses can change based on how well the first
+reading matches its contents. The third word family, like all
+others, always occupies the same place in the demonstration.
+W1 keeps M1R's hand, timing, pen and drive supervision and adds
+one dictionary entry for “windmill”. No label for truth, address,
+role or which item to change. One voice and one hand. The input
+clock separates user messages. There is no text history, condition
+checker or drawing plan outside the network. The GRU gets the same
+design. All six models are private. W1 rental cost US$0.221,
+cumulative US$1.264.
+
+[Plan](round2/pass_marks_W1.txt) · [Counts and earlier skills](round2/results/W1/digest.txt) · [First histories and paths](round2/results/W1/C1_first.json)
+
 ## A 20 ms delay solves the tracing test (E1R)
 
 With the same six sets of weights I let the pen finish moving to the

@@ -3,6 +3,23 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2c: does a lively start to the loop cure the cups game?     14 Dec 2026, 15:58 UTC   status: running
+- Pass marks: `pass_marks_cs2c_lively_loop.txt` (15:53 UTC, before the script; NOTE 1 at 15:57 UTC, before any run).
+- Why: partial digests of CS2 and CS2b showed the cups learned on one seed of three with two-switch links, one of
+  three with the answer in the loop, and on none with a wide loop, while ChatGPT's looped layer learns them every
+  time. A measurement on untrained networks then showed a difference between the cells: how much of what the loop
+  holds survives one beat (spectral radius of the loop's one-beat map) is 0.013 (LF), 0.030 (LW) and 0.051 (LP) in
+  our cell and 0.953 in ChatGPT's looped layer rebuilt from its code. Our gates are soft (gain 6-12 a volt; its
+  signal is a gate of gain 207 a volt in our units) and our lanes start strong.
+- What is running: `circuit_state2c.py all`, 36 runs from 15:58 UTC. LFv, LWv and LPv are LF, LW and LP with a
+  lively start, starting values only: lane links by the fan-in rule, and the loop layer's two gates a cell as a
+  matched pair centred on the cell's resting voltage with gain 30.4 root n. Measured starting number, seed 1:
+  0.623, 0.672, 0.829.
+- Predictions: VP 55, VW 45, VF 35%, at least one 65%; the other three tasks kept: 65% each.
+- Also new: `cups_by_hand.py`, two hand-set one-stage solutions of the cups game (three loop cells with two-switch
+  links; fifteen pair cells of one looped layer), each right on every beat of 200 streams of 2,048 beats. Nothing in
+  it is trained.
+
 ## CS2b: was the inner loop too narrow for the cups game?     14 Dec 2026, 15:35 UTC   status: running
 - Pass marks: `pass_marks_cs2b_wide_loop.txt` (15:32 UTC, before the script; NOTE 1 at 15:34 UTC, before any run).
 - Where it came from: at 15:27 UTC the owner wrote that ChatGPT had some success with the cups game. I read its SX

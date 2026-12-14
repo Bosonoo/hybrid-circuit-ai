@@ -1,0 +1,40 @@
+C2d (vision_circuit_lean.py; pass_marks_c2d_circuit_pointer_lanes.txt): the circuit pointer on front-end lanes.
+V2: new targets reached within 2 s. Stop: median stop error, px. V3: quiet stretches kept.
+
+world arm  seed test      V2 % targets  stop px    V3 % reach ms at power-on %
+PIXF  G       1 E50      97.48    2658    0.405   85.27      580          1.26
+PIXF  G       1 seed7    97.31     855    0.402   85.86      580          3.28
+PIXF  G       2 E50      95.18    2636    0.415   99.64      580          0.00
+PIXF  G       2 seed7    94.79     844    0.409   99.50      580          0.00
+PIXF  G       3 E50      97.20    2642    0.422   99.58      560          0.00
+PIXF  G       3 seed7    97.19     855    0.421   99.31      580          0.00
+PIXF  LBH     1 E50      98.60    2647    0.467   99.38      620          0.00
+PIXF  LBH     1 seed7    98.01     856    0.471   99.01      620          0.00
+PIXF  LBH     2 E50      96.99    2621    0.563   96.36      640          0.00
+PIXF  LBH     2 seed7    97.32     857    0.569   96.51      660          0.00
+PIXF  LBH     3 E50      98.19    2651    0.414   99.32      600          0.00
+PIXF  LBH     3 seed7    97.90     857    0.415   99.21      600          0.00
+PIXF  LB      1 E50      98.57    2654    0.496   99.38      600          0.00
+PIXF  LB      1 seed7    98.72     861    0.501   99.32      600          0.00
+PIXF  LB      2 E50      99.02    2653    0.496   99.28      600          0.00
+PIXF  LB      2 seed7    99.07     859    0.494   99.11      620          0.00
+PIXF  LB      3 E50      98.98    2651    0.449   99.22      600          0.00
+PIXF  LB      3 seed7    99.07     858    0.447   99.21      620          0.00
+PIX   G       1 E50      92.25    2579    0.547   99.70      620          0.00
+PIX   G       1 seed7    91.66     839    0.534   99.80      620          0.00
+PIX   G       2 E50      91.96    2576    0.547   99.70      620          0.00
+PIX   G       2 seed7    91.78     839    0.532   99.80      620          0.00
+PIX   G       3 E50      92.18    2582    0.557   99.70      600          0.00
+PIX   G       3 seed7    91.80     841    0.548   99.80      600          0.00
+PIX   L0      1 E50      92.53    2582    0.803   99.67      620          0.00
+PIX   L0      1 seed7    92.36     838    0.806   99.80      640          0.00
+PIX   L0      2 E50      92.50    2575    0.645   99.73      620          0.00
+PIX   L0      2 seed7    92.03     841    0.650   99.80      620          0.00
+PIX   L0      3 E50      92.53    2585    0.694   99.73      620          0.00
+PIX   L0      3 seed7    92.12     838    0.673   99.80      620          0.00
+PIX   LB      1 E50      92.69    2584    0.481   99.70      620          0.00
+PIX   LB      1 seed7    92.22     836    0.472   99.80      620          0.00
+PIX   LB      2 E50      92.47    2590    0.384   99.70      580          0.00
+PIX   LB      2 seed7    92.00     838    0.389   99.80      580          0.00
+PIX   LB      3 E50      92.64    2582    0.543   99.70      620          0.00
+PIX   LB      3 seed7    92.01     839    0.538   99.80      640          0.00

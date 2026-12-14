@@ -189,3 +189,43 @@ a. The two front ends were trained again by the same code and seed. Every figure
 b. The whole selftest passed at 07:44:18 UTC, again with NOTE 2's figures (the hand-written controller: 91.07% of
    403 targets, 0.473 px, still in 100% of 482 quiet stretches). Seconds an update, teacher driving: 4.6 to 5.5.
 c. All 18 controllers started at 07:44:18 UTC, the three seeds together, two threads each, 1,500 updates.
+
+NOTE 5 (11:46 pm Sydney time, 12:46 UTC, 14 December): RESULT
+From the rented machine's results/circuit_lean/digest.txt (written 12:43 UTC; sha256
+313eb7e711c94305cf59c8ecfb10476f7b25cb1afff2ada9b9795bc6c4d80ccc, 3,127 bytes; the copy in the repository has the
+same sha256). All 18 runs ended with rc=0, the first at 12:02:40 UTC and the last at 12:43:44 UTC, after 14,564
+to 17,608 s of practice each. The marks below were worked out from the digest by a script, on T-E50, seeds 1, 2, 3.
+  world  arm   reached within 2 s (V2)     stop error, px          still in quiet stretches (V3)
+  PIX    G     92.25, 91.96, 92.18 %       0.547, 0.547, 0.557     99.70, 99.70, 99.70 %
+  PIX    L0    92.53, 92.50, 92.53 %       0.803, 0.645, 0.694     99.67, 99.73, 99.73 %
+  PIX    LB    92.69, 92.47, 92.64 %       0.481, 0.384, 0.543     99.70, 99.70, 99.70 %
+  PIXF   G     97.48, 95.18, 97.20 %       0.405, 0.415, 0.422     85.27, 99.64, 99.58 %
+  PIXF   LB    98.57, 99.02, 98.98 %       0.496, 0.496, 0.449     99.38, 99.28, 99.22 %
+  PIXF   LBH   98.60, 96.99, 98.19 %       0.467, 0.563, 0.414     99.38, 96.36, 99.32 %
+  V    PASS in both worlds: every GRU reaches at least 80% (91.96% at the lowest).
+  P1   PASS. The plan's gate for the circuit pointer (90% reached, within 1.0 px, still in 90% of quiet
+       stretches) is met on every seed by L0 on PIX, by LB on PIX and by LBH on PIXF. LB on PIXF, which the mark
+       did not name, meets it too.
+  P2   PASS in both worlds. Every circuit arm is within 5 points of its world's GRU on V2 (on PIXF the circuits
+       are ahead), within 0.3 px on the stop error (the widest gap is L0 on PIX, 0.26 px) and within 5 points on V3.
+  P3   PASS. On PIX both L0 and LB are far past C2c's 55.4%, 1.44 px and 67.3%.
+  P4   FAIL. On PIXF, LBH reaches 0.03 points more than LB on seed 1, and 2.03 and 0.79 fewer on seeds 2 and 3;
+       the mark asked for 20 more. LB needed no help: without hold cells it reaches 98.57-99.02%.
+My chances were V 75% (PIX) and 60% (PIXF), P1 15%, P2 45%, P3 75%, P4 40%. Seed 1's V2, my guesses against the
+result: PIX G 87 / 92.25, L0 83 / 92.53, LB 85 / 92.69; PIXF G 88 / 97.48, LB 60 / 98.57, LBH 82 / 98.60. Every
+guess was too low, the one for LB on PIXF by 39 points. P1, the mark I gave 15%, passed three ways.
+T-7 (reported): within 0.6 points of T-E50 for every arm and seed. Reach time 560-660 ms in the median. Targets
+already on the screen at power-on are reached 0% of the time by every arm but one (PIXF's GRU on seed 1: 1.26%),
+as selftest 3 foretold. PIXF's GRU on seed 1 moves in 15% of quiet stretches; no circuit arm does.
+WHAT FOLLOWS, by the rules fixed above:
+  1. P1 passes: the circuit meets the pointer gate on the real pixel bench. Stage 2, tracing, is built the same
+     way (front ends, lanes, the circuit); that is C3, running now.
+  4. P4 fails, so rule 4 as written does not apply. What the table shows instead is plainer: with the 'where'
+     front end's map fed to it directly and no slot, the circuit with banks reaches 98.6-99.0%, 6 points more
+     than any arm reaches through the slot (92.0-92.7%, the slot's own ceiling) and more than the GRU on the same
+     lanes. Hold cells added nothing here. For v1's hand the slot rule can go either way; PIXF's lanes are the
+     better ones on this evidence.
+  The declared revision is not called for: no arm's V2 on seed 1 lies between 50% and 90%.
+Limits to keep in view: the front ends were trained once (seed 1) and frozen; the networks get lanes, not pixels;
+PIX's ceiling of about 92.5% is the slot's, not the networks'; nothing here tests the pointer inside one circuit
+with words or drawing.

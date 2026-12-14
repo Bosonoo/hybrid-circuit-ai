@@ -3,14 +3,34 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## C3: can the circuit hand trace strokes on pixels, through front-end lanes?     14 Dec 2026, 08:00 UTC   status: registered
+## CH3: can the circuit hand draw a named shape with nothing to follow?     14 Dec 2026, 09:09 UTC   status: registered
+- Pass marks: `pass_marks_ch3_circuit_draw_from_wish.txt` (09:09 UTC, before the script; NOTE 1 09:15).
+- What will run: `hand_wish_toy.py` (sha256 48d3c911...), arms G, L0 and LB, seeds 1-3, CH2's practice unchanged,
+  processors only, no pixels. The wished stroke is never shown. The network gets 29 lanes: the hand, the start
+  until its first press, the pen, a wish (which of seven plain shapes, its size, direction and hand) and the
+  hand's place measured from the stroke's start. No lane says which way to go or that the end is near.
+- Why: every drawing test so far traces a shown stroke. The owner's goal is drawing from intent.
+- Selftest passed in Claude's cloud workspace: a hand-written controller on the 29 lanes started and finished
+  99.47% of strokes with coverage 1.0, so the lanes carry the whole stroke.
+- Result: none yet. It starts on the rented machine when C2d's runs have ended. One rerun with three times the
+  practice is declared in the pass marks.
+- For anyone building on it: the place lanes (25-28) are an assumption, a body sense no front end gives yet.
+
+## C3: can the circuit hand trace strokes on pixels, through front-end lanes?     14 Dec 2026, 09:17 UTC   status: running
 - Pass marks: `pass_marks_c3_circuit_trace_lanes.txt` (08:00 UTC, before any controller is trained on pixels).
 - What will run: `vision_trace_lean.py`. V10c's staged display and V10's bench. Front ends turn the pixels into
   CH2's 17 lanes: V9f's 'where' front end and slot, and two new ones on the sharp eye (WAY: guide under the pen,
   which way, how much is left, fresh start square in view; PRESS: where that square is). Arms G and LB trained on
   pixels, seeds 1-3; and CH2's toy-trained networks tried on pixels with no further training.
 - Yardstick: V10d's GRU on raw lanes (coverage 0.78-0.80, started and finished 40-43%).
-- Result: none yet. The controllers start when C2d's runs free the rented machine.
+- Front ends changed before training (NOTE 1, 08:40 UTC): the start square is found by C2d's fovea front end; WAY
+  gives six numbers and was trained for 2,000 updates with slips and jolts.
+- Selftest passed on the rented machine at 09:12 UTC (NOTE 2). The front ends alone: guide under the pen right on
+  99.95% / 98.82% of ticks, direction cosine 0.994 in the median, start square's place 0.42 px off. CH2's
+  hand-written controller on the pixel lanes: 95.6% of strokes started, median coverage 0.95, 63.0% started and
+  finished (triangles 0.70 and zigzags 0.64 covered; it has no memory).
+- Result: none yet. The six pixel-trained runs and the toy-trained networks' pixel tests started at 09:16:44 UTC,
+  beside C2d's runs.
 
 ## CH2: can the layered circuit trace strokes on clean lanes?            14 Dec 2026, 07:55 UTC   status: done
 - Pass marks: `pass_marks_ch2_circuit_trace_toy.txt` (06:49 UTC, before the script; NOTES 1-3).

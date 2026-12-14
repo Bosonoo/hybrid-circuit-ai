@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1p — check the same single example all the way through   2026-12-14 22:23:37 UTC   status: prepared
+
+- [Package and test](round2/candidate_package.py) and [timing report](round2/candidate_speed.py). Use held input 20 of B1c, plus a visible curve. Each of the six packages will see nine messages and 960 ticks. Compare each word choice, physical outputs, state and position against the research implementation. Change the activity sums in a control copy. Measure speed separately with no such comparisons.
+- Fabricated-weight test passed on both families. I noticed the cursor itself can differ on the guide screen after the earlier actions. Checksum the supplied curve, not the position of the agent's own hand, when checking equal worlds. Verified this and the 20 ms boundary. Test files under B1p. No final score.
+
 ## B1p — delivery and timing   2026-12-14 22:21:03 UTC   status: registered for later
 
 - [Package check](round2/pass_marks_B1p.txt). Compare research and deployment at every step and test whether a one-thread CPU can keep up on each kind of screen. Report missed ticks, not just speed in a batch. Extra state is for sleep only. Same final weights. No model selected on this test.

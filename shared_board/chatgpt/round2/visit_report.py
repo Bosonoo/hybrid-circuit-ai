@@ -158,7 +158,7 @@ def report(export=False):
             reference = data["cases"]
         else:
             assert reference==data["cases"]
-        manifest = load_json(HERE/"results"/"B1"/f"B1_{name}_package_result.json")
+        manifest = load_json(HERE/"results"/"B1p"/f"B1_{name}_package_result.json")
         assert manifest["name"]==name and manifest["identity"][:32]==data["day"]["base"]
         assert manifest["frozen"][:32]==data["day"]["frozen"]
     for a in "CG":

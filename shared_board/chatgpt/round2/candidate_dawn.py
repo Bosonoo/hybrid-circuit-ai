@@ -66,7 +66,7 @@ def render(export=False):
              "Run set      fam full bare live cor old held   kept new   k2 e2  full held      M2       T1    error override"]
     groups = {}
     for name in NAMES:
-        model = load_json(ROOT/"B1"/f"B1_{name}_package_result.json")
+        model = load_json(ROOT/"B1p"/f"B1_{name}_package_result.json")
         assert model["name"]==name
         meta,base = original(name,model["source"])
         assert model["model_hash"]==meta["model_hash"]

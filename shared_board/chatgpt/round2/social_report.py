@@ -108,7 +108,7 @@ def retention(read,tag):
     return earlier
 
 
-def evaluate(prefix="Q1",base="H1",export=False,before=False,expected=EXPECT,updates=12000,
+def evaluate(prefix="Q1",base="H1R",export=False,before=False,expected=EXPECT,updates=12000,
              previous="Q1b",old_folder="checks",repeat=None):
     folder = HERE/("checks" if before else "results")/prefix
     src = base if before else (repeat or prefix)
@@ -193,7 +193,7 @@ if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--export",action="store_true")
     ap.add_argument("--before",action="store_true")
-    ap.add_argument("--base",default="H1")
+    ap.add_argument("--base",default="H1R")
     a = ap.parse_args()
     evaluate("Q1b",a.base,a.export and a.before,True)
     if not a.before:

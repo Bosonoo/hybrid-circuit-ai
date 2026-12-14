@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 and Y1 — save the questions before fitting   2026-12-14 20:52:58 UTC   status: pending
+
+- Q1 will take the last H1R weights in every run. When those arrive, measure the unaltered models on all the new conversations. Datestamped reports under `round2/checks/Q1b`. Expect neither arm to pass F on entry. The rehearsal portion of [Q1](round2/social_fit.py) now uses H1R's broader grammar, paired corrections and the H1 movement loss. No new charge, memory, selector or spelling rule. Existing public social checks still pass.
+- [Y1 lessons](round2/route_book.py), [exam](round2/route_panels.py), [controls](round2/route_test.py). Only synthetic cases tested so far. All 375 three-action histories agreed with an independent calculation. 188 familiar forms and 123 held forms after normalising capitals and punctuation. No overlap. 'starts' and 'starting' respectively use the unfamiliar-word code plus spelling. D and W use the same games and displays with different wording. No game answers in inference. Reserve both versions of every crossed eight-action sequence by its action codes alone, irrespective of wording or starting colour. Each seed balances the starting and final colours. No training until after O1.
+
 ## N2R — compression cost and two nights without prompts   2026-12-14 20:45:04 UTC   status: done
 
 - [All grades and controls](round2/results/N2R/digest.txt), [plain words](RESULTS.md). Last morning 20:43:51 UTC. The primary rank-six rule passed T and C only. I overpredicted a five-point gain for both and F for G. All six control predictions were correct. Each comparison between keeping all directions and just six on original and N2 fresh owners cost at least ten points of familiar recall on every seed, even under guided rehearsal.

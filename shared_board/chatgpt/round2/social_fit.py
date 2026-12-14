@@ -309,17 +309,18 @@ def check(ds,c,device,source,loader=load,agent=Linked,objective_fn=objective):
 
 
 if __name__=="__main__":
+    from direct_practice import Direct
     ap = argparse.ArgumentParser()
     ap.add_argument("names",nargs="+")
     ap.add_argument("--device",default="cuda")
-    ap.add_argument("--source",default="H1")
+    ap.add_argument("--source",default="H1R")
     args = ap.parse_args()
     setup(args.device)
     if args.device=="cuda":
         torch.backends.cuda.matmul.allow_tf32 = torch.backends.cudnn.allow_tf32 = False
     d = load_json(WORK/"practice.json")
     c = Spoken(d)
-    ds = School(d,c,args.device)
+    ds = School(d,c,args.device,course=Direct)
     if args.names==["check"]:
         check(ds,c,args.device,args.source)
     else:

@@ -1,10 +1,10 @@
-"""The cups game in one picture: every arm of CS1, CS2, CS2b and CS2c, and ChatGPT's SX arms (15 December 2026).
-Plain matplotlib; redraws results/cups_game/cups_game_by_arm.png from the digests alone.
+"""Redraws results/cups_game/cups_game_by_circuit.png from the result digests (15 December 2026).
 
-usage (from lane_bench/):
-  python -I -B cups_figure.py [--chatgpt-digest PATH] [--out PATH]
-The ChatGPT digest is shared_board/chatgpt/round2/results/SX/digest.txt on branch chatgpt-v1; without it its two
-rows are left out.
+Every cups-game run of CS1, CS2, CS2b, CS2c, CS2d, CS2e and CS2f: the share of beats with the ball's place right on
+beats 129-256 of the test, one mark a seed. Nothing is averaged and nothing is left out. Plain matplotlib; the
+numbers are read from the digests beside this file and from nowhere else.
+
+usage (from lane_bench/):  python -I -B cups_figure.py [--out results/cups_game/cups_game_by_circuit.png]
 """
 import argparse
 import re
@@ -14,95 +14,117 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib.lines import Line2D  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
-RES = HERE / "results"
-OURS, THEIRS, GRU = "#1f5fa8", "#b3541e", "#555555"
+TWO = re.compile(r"^\d+\.\d\d$")
+OURS = [("L", "Layered circuit with no loop"), ("LF", "Loop circuit as built (16 loop cells)"),
+        ("LS", "… with two-switch links"), ("LA", "… with its own answer fed back"),
+        ("LW", "Wide loop (64 loop cells)"), ("LP", "One looped layer (144 cells)"),
+        ("LFv", "Loop circuit, lively start"), ("LWv", "Wide loop, lively start"),
+        ("LPv", "One looped layer, lively start"), ("F1", "Input cells, looped layer, output cells")]
+THEIRS = [("D0", "Looped layer as ChatGPT built it"), ("D1", "… with soft signals"), ("D4", "… with every cell fast"),
+          ("D2", "… with no input layer (lanes straight in)"), ("D3", "… with cells reading the answer"),
+          ("D5", "… no input layer, cell readout, fast cells"),
+          ("E1", "Cells only: input cells, looped layer, output cells")]
+GROUPS = [("Our cell (layered.py)", OURS, "#1B6CA8"), ("ChatGPT's cell, rebuilt", THEIRS, "#B8500F"),
+          ("Reference, not a circuit", [("G", "GRU")], "#6B6B6B")]
 
 
-def rows(path, far_col, need=None):
-    """{(task, arm, updates or None, seed): (FAR, the whole row)} from one of this bench's digests."""
-    out = {}
-    if not path.exists():
+def far_rows(name, arm_col, seed_col, upd_col=None, task_col=None):
+    """(arm, seed, updates, share right on beats 129-256) for every cups run in one digest."""
+    p = HERE / "results" / name / "digest.txt"
+    out = []
+    if not p.exists():
         return out
-    for ln in path.read_text().splitlines():
-        p = ln.split()
-        if len(p) > far_col and p[0] in ("LATEST", "TOGGLE", "COUNT3", "SHELL") and p[2].isdigit():
-            upd = int(p[3]) if need == "updates" else None
-            out[(p[0], p[1], upd, int(p[2]))] = (float(p[far_col]), p)
+    for line in p.read_text().splitlines():
+        t = line.split()
+        if len(t) < 8 or not t[seed_col].isdigit():
+            continue
+        if task_col is not None and t[task_col] != "SHELL":
+            continue
+        if task_col is None and not re.match(r"^[A-Z][A-Za-z]?\d$", t[arm_col]):
+            continue
+        run = [i for i in range(len(t) - 3) if all(TWO.match(x) for x in t[i:i + 4])]
+        if run:                                              # the four band scores; the last is beats 129-256
+            out.append((t[arm_col], int(t[seed_col]), int(t[upd_col]) if upd_col is not None else 2000,
+                        float(t[run[0] + 3])))
     return out
 
 
-def gather(chatgpt_digest=None):
-    cs1 = rows(RES / "circuit_state" / "digest.txt", 8, "updates")
-    cs2 = rows(RES / "circuit_state2" / "digest.txt", 8, "updates")
-    cs2b = rows(RES / "circuit_state2b" / "digest.txt", 8)
-    cs2c = rows(RES / "circuit_state2c" / "digest.txt", 9)
-    far = lambda d, arm, upd=None: [d[k][0] for k in sorted(d) if k[0] == "SHELL" and k[1] == arm and k[2] == upd]  # noqa: E731
-    start = lambda arm: [float(cs2c[k][1][4]) for k in sorted(cs2c) if k[0] == "SHELL" and k[1] == arm]  # noqa: E731
-    arms = [("A GRU of the same size", far(cs1, "G", 2000), GRU, None),
-            ("The plain layered circuit (no loop)", far(cs1, "L", 2000), OURS, None),
-            ("Loop of 16 cells", far(cs1, "LF", 2000), OURS, None),
-            ("Loop of 16, three times the practice", far(cs2, "LF", 6000), OURS, None),
-            ("Loop of 16 + two-switch links", far(cs2, "LS", 2000), OURS, None),
-            ("Loop of 16 + two-switch links, three times the practice", far(cs2, "LS", 6000), OURS, None),
-            ("Loop of 16 + its own last answer", far(cs2, "LA", 2000), OURS, None),
-            ("Loop of 64 cells", far(cs2b, "LW"), OURS, None),
-            ("One looped layer of 144 cells", far(cs2b, "LP"), OURS, None),
-            ("Loop of 16, lively start", far(cs2c, "LFv"), OURS, start("LFv")),
-            ("Loop of 64, lively start", far(cs2c, "LWv"), OURS, start("LWv")),
-            ("One looped layer of 144, lively start", far(cs2c, "LPv"), OURS, start("LPv"))]
-    if chatgpt_digest and Path(chatgpt_digest).exists():
-        sx = {}
-        for ln in Path(chatgpt_digest).read_text().splitlines():
-            p = ln.split()
-            if len(p) >= 7 and re.fullmatch(r"[GDS][123]", p[0]):
-                sx.setdefault(p[0][0], []).append(float(p[6]))
-        arms += [("ChatGPT's looped layer of 154 cells (its own cell)", sx.get("D", []), THEIRS, None),
-                 ("ChatGPT's, with a series switch", sx.get("S", []), THEIRS, None)]
-    return [a for a in arms if a[1]]
+def read_all():
+    rows = (far_rows("circuit_state", 1, 2, 3, 0) + far_rows("circuit_state2", 1, 2, 3, 0)
+            + far_rows("circuit_state2b", 1, 2, None, 0) + far_rows("circuit_state2c", 1, 2, None, 0)
+            + far_rows("circuit_state2d", 0, 1) + far_rows("circuit_state2e", 0, 1, 2)
+            + far_rows("circuit_state2f", 0, 1, 2))
+    data = {}
+    for arm, seed, upd, far in rows:
+        arm = "LPv" if arm == "F0" else arm                  # CS2f's F0 is LPv with 6,000 updates
+        data.setdefault((arm, upd), {})[seed] = far
+    return data
 
 
-def draw(arms, out):
-    plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
-                         "axes.spines.left": False, "savefig.dpi": 400})
-    fig, ax = plt.subplots(figsize=(7.2, 0.33 * len(arms) + 1.1))
-    for i, (name, vals, colour, _) in enumerate(arms):
-        y = len(arms) - 1 - i
-        offs = [0.16 * (j - (len(vals) - 1) / 2) for j in range(len(vals))]
-        ax.scatter(vals, [y + o for o in offs], s=26, color=colour, zorder=3,
-                   marker="s" if colour == THEIRS else "D" if colour == GRU else "o")
-        won = sum(v >= 90.0 for v in vals)
-        ax.text(104, y, f"{won} of {len(vals)}", va="center", ha="left", fontsize=8, color="#333333")
-    ax.axvline(100 / 3, color="#999999", lw=0.8, ls=(0, (3, 3)), zorder=1)
-    ax.axvline(90, color="#999999", lw=0.8, zorder=1)
-    ax.text(100 / 3, len(arms) - 0.35, "chance", ha="center", va="bottom", fontsize=7, color="#6B6B6B")
-    ax.text(90, len(arms) - 0.35, "pass line", ha="center", va="bottom", fontsize=7, color="#6B6B6B")
-    ax.text(104, len(arms) - 0.35, "seeds that\nlearned it", ha="left", va="bottom", fontsize=7, color="#6B6B6B")
-    ax.set_yticks(range(len(arms)))
-    ax.set_yticklabels([a[0] for a in reversed(arms)], fontsize=8)
+def draw(data, out):
+    plt.rcParams.update({"font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9, "legend.fontsize": 8,
+                         "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.frameon": False,
+                         "axes.spines.top": False, "axes.spines.right": False, "savefig.dpi": 400,
+                         "savefig.bbox": "tight"})
+    n_rows = sum(len(g[1]) for g in GROUPS) + len(GROUPS)
+    fig, ax = plt.subplots(figsize=(7.2, 0.27 * n_rows + 1.0))
+    y, yt, yl, heads = 0.0, [], [], []
+    for title, arms, col in GROUPS:
+        heads.append((y, title))
+        y += 1.0
+        for arm, label in arms:
+            ups = [u for u in (2000, 6000) if (arm, u) in data]
+            for u in ups:
+                off = 0.0 if len(ups) == 1 else (-0.17 if u == 2000 else 0.17)
+                for s, v in sorted(data[(arm, u)].items()):
+                    ax.plot(v, y + off + (s - 2) * 0.085, marker="o" if u == 2000 else "^",
+                            ms=4.3 if u == 2000 else 4.8, mfc=col if u == 2000 else "white", mec=col, mew=1.0,
+                            ls="none", zorder=3, clip_on=False)
+            if not ups:
+                ax.text(66.0, y, "no result yet", ha="center", va="center", color="#6B6B6B", fontsize=7,
+                        style="italic")
+            yt.append(y)
+            yl.append(label)
+            y += 1.0
+    ax.axvline(100.0 / 3.0, color="#6B6B6B", lw=0.8, ls=(0, (4, 3)), zorder=1)
+    ax.axvline(90.0, color="#6B6B6B", lw=0.8, ls=(0, (1, 2)), zorder=1)
+    ax.set_ylim(y - 0.4, -0.75)
+    ax.set_xlim(27.0, 102.5)
+    ax.set_xticks([100.0 / 3.0, 50, 75, 90, 100])
+    ax.set_xticklabels(["33\n(chance)", "50", "75", "90\n(pass mark)", "100"])
+    ax.set_yticks(yt)
+    ax.set_yticklabels(yl)
     ax.tick_params(axis="y", length=0)
-    ax.set_xlim(25, 118)
-    ax.set_xticks([40, 60, 80, 100])
-    ax.set_ylim(-0.6, len(arms) + 0.2)
-    ax.set_xlabel("Beats with the ball's cup right, beats 129-256 of 256 (%); one mark a seed")
-    fig.suptitle("The cups game: which builds keep track of the ball", x=0.01, ha="left", fontsize=10)
-    fig.subplots_adjust(left=0.47, right=0.99, top=0.9, bottom=0.12)
+    ax.spines["left"].set_visible(False)
+    for yy, title in heads:
+        ax.text(-0.005, yy, title, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=9,
+                fontweight="bold")
+    ax.set_xlabel("Beats with the ball's place right, beats 129-256 of the test (%)")
+    ax.legend(handles=[Line2D([], [], marker="o", ls="none", mfc="#444444", mec="#444444", ms=4.3,
+                              label="2,000 practice updates"),
+                       Line2D([], [], marker="^", ls="none", mfc="white", mec="#444444", ms=4.8,
+                              label="6,000 practice updates")],
+              loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, handletextpad=0.3, columnspacing=1.6,
+              borderaxespad=0.2)
+    ax.set_title("Cups game: each mark is one seed of one circuit", loc="left", pad=22)
+    fig.subplots_adjust(left=0.47, right=0.975, top=0.90, bottom=0.11)
     out.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out)
-    return fig
+    plt.close(fig)
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--chatgpt-digest", default=None)
-    ap.add_argument("--out", default=str(RES / "cups_game" / "cups_game_by_arm.png"))
+    ap.add_argument("--out", default=str(HERE / "results" / "cups_game" / "cups_game_by_circuit.png"))
     a = ap.parse_args()
-    arms = gather(a.chatgpt_digest)
-    draw(arms, Path(a.out))
-    for name, vals, _, st in arms:
-        print(f"{name:58s} {vals}" + (f"  starting loop strength {st}" if st else ""))
-    print(f"wrote {a.out} from {len(arms)} arms")
+    data = read_all()
+    for k in sorted(data):
+        print(k, [data[k].get(s) for s in (1, 2, 3)])
+    draw(data, Path(a.out))
+    print("wrote", a.out)
 
 
 if __name__ == "__main__":

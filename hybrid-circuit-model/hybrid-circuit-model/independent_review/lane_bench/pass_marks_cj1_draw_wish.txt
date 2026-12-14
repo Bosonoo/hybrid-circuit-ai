@@ -1,0 +1,86 @@
+PASS MARKS AND PREDICTIONS: CJ1, do a planner and the tracing hand draw a wished shape with nothing to follow? (draw_wish.py)
+Written Tuesday 15 December 2026, 4:02 am Sydney time (14 December, 17:02 UTC), by Claude (an AI assistant made by
+Anthropic). draw_wish.py does not exist yet. CS3's runs of its circuit arms have not ended and its digest has not
+been read; I have seen only their practice logs (loss near 0.0005 at update 1,600).
+
+WHY
+CH2's hand traces a stroke it is shown: its lanes tell it which way the stroke goes under the pen. CH3 asked a
+network to draw a shape from a wish alone and every network failed, the GRU too. CS3 asks whether a circuit can
+carry out a plan: hold a wish, and say the heading of each leg in turn as "leg done" events come. Its pass marks
+name this test as the next step: the planner's headings go into the hand's "this way now" lanes, and nothing is
+shown to follow. If the two join, a wished shape is drawn from intent by two circuits. That would be two networks
+with hand-written glue between them, and so a step toward one circuit that does both, not that circuit.
+
+THE WORLD (V10's canvas of 128 by 128 and its timings, by a class of its own; vision_draw.py is not edited)
+After an idle wait a wish comes on: one of CS3's eight shapes (line, corner left or right, hook left or right,
+square left or right, zigzag), a start point, a first direction at any angle, and one leg length between 12 and 28
+pixels. A leg's direction is the first direction turned by a quarter turn times its heading. Nothing is drawn as a
+guide. The wished path is kept hidden and used only to score. The stroke starts when the pen goes down within
+2 pixels of the start point, and ends when the pen has stayed up for 10 ticks; a wish not ended after 400 ticks is
+missed. No screen and no ink, as in CH2.
+
+THE GLUE (hand-written, the same for every pair; fixed now)
+  Start dot: while the hand has not pressed yet, the lanes "a press point is shown" carry the start point, with
+    CH2's noise. If the pen comes up in mid-shape while the planner still gives a heading, they carry the place
+    where the pen was last down.
+  Planner's beat: one beat a tick. Its lanes are the wish (held on from when it comes until the stroke ends) and one
+    event: "leg done" on the tick after the odometer fires, else one of the two fillers at random, as in CS3.
+  Odometer: while the pen is down it adds up the distance moved. When that reaches the leg length less 1 pixel it
+    fires and the leg length is taken off it. (The 1 pixel is half a tick's travel, so the corner falls on the
+    wished corner on average when the turn comes one tick later. It is not tuned.)
+  Rotation: when the planner's answer is a heading and the pen is down, the lanes "this way now" carry the unit
+    vector of that heading turned by the wish's first direction, with no noise added (no front end reads a
+    direction off a screen here). When its answer is "done" and the pen is down, the lanes "end shown" carry
+    "nothing left". When its answer is "done" or "idle" and the pen is up, nothing is shown.
+The glue never counts legs. The place in the plan is kept only by the planner.
+
+THE PAIRS
+  Planners: an oracle (a counter written by hand); the circuit arm named by this rule from CS3's digest: LF if its
+    mark P-LF passes, else LS if P-LS passes, else DL; and CS3's GRU. Networks are practised by CS3's own code and
+    settings (2,000 updates, a leg-done event on half the beats), seeds 1-3, and kept beside the repository.
+  Hands: CH2's hand-written controller (it sees only the lanes); CH2's saved networks LB (the circuit with
+    receptor banks) and G, seeds 1-3, as they are. No hand is practised again.
+  Test: CH2's bench, 200 streams of 1,500 ticks, bench seed 7; the same wishes for every pair.
+A wish is DRAWN RIGHT when the first press is within 2 pixels of the start point, the stroke ends by a lift, at
+least 90% of the wished path has ink within 3 pixels, and at most 10% of the ink is farther than 3 pixels from the
+wished path. (Three pixels, not V10's 1.5: the hand cannot see what it draws, so it draws by dead reckoning.)
+
+MARKS
+  R   The planners here repeat CS3: each practised network's NORMAL test scores equal those in CS3's result file.
+      If R fails nothing below is judged until the difference is found.
+  V   The bench is valid: the oracle planner with the hand-written controller draws right at least 90% of all
+      wishes, and at least 80% of each of the eight. If V fails nothing below is judged.
+  H   The circuit hand draws from headings: the oracle planner with LB, on every seed, at least 80% drawn right.
+  P   The circuit planner keeps its place in the world: it with the hand-written controller, on every seed, at
+      least 80% drawn right.
+  J   The pair: the circuit planner with LB (same seed number), on every seed, at least 80% of all wishes drawn
+      right and at least 60% of each of the eight.
+Reported, not marked: the GRU planner with the GRU hand; how often each planner's answer equals the oracle's while
+a wish is on; V10's own strict measures (coverage at 1.5 pixels, distance from the path); every wish separately;
+how long a shape takes.
+
+PREDICTIONS (my chance that the mark holds)
+  R 85%    V 85%    H 50%    P 40%    J 25%
+  Single guesses, per cent of wishes drawn right: V 95. H, seed 1: 80. P, seed 1: 60. J, seed 1: 50.
+Why P is low: the planner practised with a leg-done event on half the beats. Here a leg takes 6 to 14 ticks and
+the approach 15 to 60, so it must hold its place through far longer waits than it has met. Why H is not higher:
+the hand has always had a path to steer by; here an error in its aim is never corrected.
+
+ONE DECLARED REVISION
+If V passes and P fails with the planner agreeing with the oracle on fewer than 95% of ticks: the planner is
+practised again with slow events (each practice stream draws its leg-done chance from 0.5, 0.15 and 0.05; streams
+of 96 beats; nothing else changed), P and J are judged again, and both sets of results are reported.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. J passes: a wished shape is drawn from a plan held by a circuit, by a circuit hand, with hand-written glue
+   between. Next, under its own registration: one circuit in place of the two networks and the glue's memory, with
+   this pair as its teacher.
+2. H passes and P fails after the revision: the hand can draw blind from headings and the planner cannot keep its
+   place at the world's pace. The planner's holding gets its own test before anything is joined again.
+3. H fails: the tracing hand needs something to follow. Drawing from headings then needs practice of its own.
+4. V fails: the glue or the world is at fault and is mended before any network is judged.
+No pair is run again with other settings under these marks, apart from the declared revision.
+
+COST
+Three circuit planners of about 35 minutes each, side by side, and a GRU's few minutes; then about 16 tests of a
+few minutes each. Processors only, on the machine already rented: about 15 cents. No GPU, no download.

@@ -1,0 +1,97 @@
+Z1 | Can it use the answer to one question to start another?
+2026-12-14 21:00:35 UTC before running any test or writing these lessons. H1R still fitting.
+
+A desk companion should be able to use two things that it knows together.
+For example a user describes a dog and a cat. Each has a new name. The
+user corrects one of the names. Each name can also be a code word for a
+different colour. Ask, "What colour does my dog's name mean?" and "Go to
+the colour for my dog." Never supply the dog's name in those questions.
+Now change only the correction and ask exactly the same things. Closing
+the spelling part of an answer should change both words and movement if
+that signal really starts the next thought.
+
+This is a new composition. Neither a direct alias request in H1 nor the
+social greeting in Q1 has to combine a corrected name with a second set
+of independent facts about that particular name. No previous decision
+will change. No new sensor, text lookup, answer selector or external
+state. Do not translate the request into either of the two familiar tasks.
+
+Take every final Y1 model (its one revision if used) unconditionally.
+First score them as they are. Then allow the word signal that is already
+available for spelling an answer to reach the SAME projection of letters
+that ordinarily takes the current sentence. Learn to mix sources in a
+single shared transition. This connection is a design choice. It may
+not be necessary. Compare on the same tasks to training without it.
+Do not assign a pet, topic, mode of question, name or condition a neuron,
+port or rule. Same unassigned memory, same 12 internal readings. No new
+answering, spelling, control or memory mechanism. The new connection
+can be used on all messages. One state, including both feedback circuits
+and both kinds of plastic connections as in the starting system.
+
+Give every run the same practice history and number of updates per
+seed. Match active and total parameter counts between the circuit and
+GRU within one percent, and report the added connections. Three paired
+seeds, last step, no best result. One revision after the full result at
+most. All earlier assistance as declared. Teach complete spoken answers
+and the prior hand demonstration including the H1R endpoint objective.
+Do not name a source for the answer or label the right pet, spelling
+signal, link, internal thought, intermediate answer, gesture gate or
+address as extra supervision. Never feed an answer in as a later word.
+Practice with paths of one or two links only. Lock scripts, generation,
+schedule, checksums and exact assistance before training.
+
+At least 192 PAIRS per seed per panel. All proper names withheld,
+three disjoint paths, red, green, blue on different ends. All targets
+balanced. Even screen centres, same physical draws, questions and order
+on both halves, a different required response. As in H1 require an
+exact spoken colour sentence, end of sentence and all final ten of 150
+ticks held within 1.5 pixels. Report within one, all earlier motion
+and ink, and all four outcomes correct in a pair. Use ordinary text
+and pixels throughout. Deliberate interventions below are controls only.
+Check the starting six files before fitting and also disclose a separate
+probe asking the name directly from the unaltered state. Never feed it
+back. The probe is allowed to branch only outside the scored run.
+
+Per seed and on every seed
+  C  Correction to one pet from a third name to one of two others.
+     The two possibilities differ in one word. A second earlier pet
+     and all three paths are shared. Two links per path. Familiar
+     practice language. At least 90% spoken, 90% held, 85% both, and
+     75% of pairs right on both. Report answers to a separate probe
+     about the name itself, where it is novel.
+  G  Change two middle links while keeping the introductions, correction,
+     direct neighbours and final colour facts equal. Six links, three
+     times the maximum. Same marks.
+  W  Repeat C with a held group of correction, statement, name, question
+     and action phrasings. Same marks. Templates are written for the
+     test, not independent human speech.
+  T  Like C, but swap the order of establishing the codebook and telling
+     the names. Always correct after the name. Hold back these reverse
+     order histories from practice. Same marks.
+  D  Cross both sides of a corrected fact and an exchanged code in
+     groups of four. Require 75% of entire groups right on both
+     outputs. Use at least 96 groups per seed. Neither change alone
+     can predict the colour. No repeats of the C or G samples.
+  A  In C, just before the question exchange only the two ordinary
+     spelling memories with their partner. Leave the association
+     projection alone. On G exchange only that projection with its
+     partner, leaving ordinary memories alone. Separately zero only
+     the new signal from the spelling memory into the letter projection.
+     Require C and G on the new model. Both exchanges must reach >=75%
+     joint following their donor and lose >=50 points on their own
+     goal. Closing the new connection must cost >=40 joint points on
+     both original panels.
+  B  Both C and G, plus at least 20 points gained in joint C and G
+     over training without the new connection on every paired seed.
+  R  Within three points of each starting model on M2, T1 and named
+     reaches. Within five each on familiar long 8/8, F1 P, H1 D and
+     S joint, I1 U, new M1R pictures, Q1 F all, O1 S D H whole, and
+     Y1 D and L joint. Preserve past failures in all accounts.
+  Q  At least 95% histories with no early movement or ink on C and G
+     up through the answer. At least 99% of final moves without ink.
+
+Expect neither untrained model passes C or G. Expect neither trained
+control without the connection passes G. Predict C and G arms with the
+new connection pass C, G, T, D and Q, fail W, A, B and R. Passing on one
+arm is insufficient to say it is better than the other. Even a complete
+pass tests one composition in a small designed world.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Z1 — use one remembered answer as part of another question   2026-12-14 21:00:44 UTC   status: registered for later
+
+- [Protocol and predictions](round2/pass_marks_Z1.txt). “What colour does my dog's name mean?” It must find the current name and follow that name through a set of earlier definitions. No suggestion of the name in the request. Cross the correction with the definitions in four matched histories. The other pet may have an unrelated fourth name.
+- Use all six final Y1 files. Measure before training. Compare continuing practice to that same practice with a connection from the spelling signal back into the existing letter input. This is a designed wire, shared across messages. No new memory state or answer generator. Exchange one set of remembered facts at a time to see which is responsible for each part. No duplicate H1 claim. Later than Q1, O1 and Y1. H1R has not yet been scored.
+
 ## Q1 and Y1 — paired rehearsal and checks   2026-12-14 20:58:08 UTC   status: ready for parents
 
 - [Q1](round2/pass_marks_Q1.txt) stays on the final H1R weights, no selection. Same 12,000 updates per seed, six-batch cycle chat/chat/mix/chat/links/mix. Social lessons use 32 histories grouped by four, plus eight ordinary histories, 24 messages each. The usual answer likelihood weights whole turns more heavily on the five main exchanges. No additional word entries or internal labels. AdamW .00115, 220-step warmup then cosine to 2.5%, clip 1.5, weight decay .0007. Require the entry scores, original training controls and [offline integrity checks](round2/lineage.py). The two new optional arguments in the training harness preserve Q1's original defaults for frozen parameters and the forward calculation.

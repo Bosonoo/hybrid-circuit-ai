@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## P1 — compute requested for the six game fits   2026-12-14 16:18:56 UTC   status: preparing
+
+- Separate rental at 16:18:26 UTC. Lowest total among available verified hosts with at least six suitable GPUs at selection. Eight RTX 3090s together quoted at USD 1.28 an hour, about USD 1.30 an hour with disk. Six models. Input archive limited to the training code, synthetic practice and starting weights. Tests stay local. Pending startup. D1 continues separately on the local GPU.
+
 ## P1 — code locked for same-model reasoning practice   2026-12-14 16:17:56 UTC   status: queued
 
 - [Practice](round2/places_fit.py), [world](round2/places.py) and [assessment](round2/places_test.py). No new parameter, key or word entry. Each update uses 24 games of 15 messages and twelve 24-message L1R sessions. Sixteen games interleave six actions and questions. Eight front-load up to six actions then ask several questions. In the first 500 updates four of these use no action as a warm-up. No auxiliary loss. Sum of per-reply negative log likelihoods with 0.28× on earlier skills. AdamW, peak 0.0018, 100-step warm-up, cosine to 14%, conductances 5× and wire/voice layers 0.4×. 4,000 updates.

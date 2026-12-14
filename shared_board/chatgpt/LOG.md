@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## H1 — check on contact before starting   2026-12-14 19:53:49 UTC   status: no H1 run yet
+
+- Found an implementation error while checking the O1 pen scorer. The previously specified inhibition of the earlier drawing drive suppressed movement alone. The hand reads the fifth plan coordinate independently, so an earlier drawing could still ask for contact. Applied the same inhibition to that coordinate. This fixes the stated rule in both arms before fitting, no new input, supervision, threshold or score. Same tests and forecasts. No I1 or I1R change. Recheck the H1 training transfer before starting.
+- [O1 readout](round2/layout.py), [model](round2/spatial_model.py) and [rolling test](round2/spatial_test.py) implement the proposed use of the one drawing page. A final pending press vetoes a whole drawing regardless of the movement wire.
+
 ## O1 — drawings, held pairs and scorer   2026-12-14 19:51:17 UTC   status: queued
 
 - [Teacher](round2/spatial_book.py), [reserved tests](round2/spatial_panels.py), [scorer](round2/spatial_mark.py). Ten continuous curves, 70 ordered pairs available for practice. Twenty held ordered pairs, four directions, four of each setting per panel. 160 matched pairs on each of D, H, WD, WH, L. In H exactly one word differs. No changed article on crossing to an arc. The scorer rejected seven isolated faults, plus wrong partner targets on all three sets. No network scored.

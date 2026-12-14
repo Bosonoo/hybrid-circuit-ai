@@ -52,7 +52,12 @@ class Relational(Companion):
         influence = r.amount*(r.signal-z)
         # The same continuous gate blends the voice and sensory input.
         # When it wins the old internal drawing drive gives way.
-        st = t.state._replace(link=t.state.link*(r.amount<.5))
+        # The hand reads contact directly even when the movement link
+        # is quiet. Inhibit both outputs of the displaced drawing drive.
+        keep = r.amount<.5
+        command = t.state.program
+        press = torch.where(keep[:,None],command[:,:,4:],-1.)
+        st = t.state._replace(link=t.state.link*keep,program=torch.cat((command[:,:,:4],press),2))
         live = Connected(*st,*r.links,influence)
         return t._replace(state=live,context=context),self.sense(live,rgb,command_fixed,shuffle)
 

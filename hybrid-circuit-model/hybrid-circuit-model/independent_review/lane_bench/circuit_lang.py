@@ -86,6 +86,64 @@ def _mid(v):
 
 
 # ------------------------------------------------------------------------------------ the looped circuit
+def _beat(vc, GAt, W2r, reg_rest, kC, gk, gc):
+    """One beat of the looped cells. vc: their voltages at the end of the beat before (the register). GAt: what the
+    input cells and the fixed links give them at each small step, (B, S, 2n). The S small steps
+    v <- a v + b are worked together: with P_s the product of a up to step s, v_s = P_s (v_0 + sum_j<=s b_j / P_j).
+    Returns the new voltages and the voltages midway through each small step."""
+    n = vc.shape[1]
+    rr = torch.sigmoid(gk * (vc - gc))
+    G = GAt + torch.addmm(reg_rest, rr, W2r)[:, None, :]
+    up = G[..., :n]
+    tot = up + G[..., n:]
+    log_a = -tot * kC
+    logP = torch.cumsum(log_a, 1)
+    P = torch.exp(logP)
+    v = P * (vc[:, None, :] + torch.cumsum(-torch.expm1(log_a) * up / tot * torch.exp(-logP), 1))
+    return v[:, -1], 0.5 * (torch.cat([vc[:, None, :], v[:, :-1]], 1) + v)
+
+
+def _beat_hold(vc, GAt, UAt, W2r, reg_rest, kC, gk, gc, Whr, h_reg_rest, inv_tot_h, hk, hc):
+    """_beat with the hold switch: each cell's small step is taken m times as fast, m the switch's gate. Also returns
+    the gates and the control voltages, (B, S, n)."""
+    n = vc.shape[1]
+    rr = torch.sigmoid(gk * (vc - gc))
+    G = GAt + torch.addmm(reg_rest, rr, W2r)[:, None, :]
+    up = G[..., :n]
+    tot = up + G[..., n:]
+    u = (UAt + torch.addmm(h_reg_rest, rr, Whr)[:, None, :]) * inv_tot_h
+    m = torch.sigmoid(hk * (u - hc))
+    log_a = -tot * kC * m
+    logP = torch.cumsum(log_a, 1)
+    P = torch.exp(logP)
+    v = P * (vc[:, None, :] + torch.cumsum(-torch.expm1(log_a) * up / tot * torch.exp(-logP), 1))
+    return v[:, -1], 0.5 * (torch.cat([vc[:, None, :], v[:, :-1]], 1) + v), m, u
+
+
+def _beat_plain(vc, G, kC, m):
+    """The same small steps for the cases worked outside the two functions above: the loop cut, or every switch held
+    at one value. G: (B, S, 2n), everything the cell's links give it; m: None or the switches' gates."""
+    n = vc.shape[1]
+    up = G[..., :n]
+    tot = up + G[..., n:]
+    log_a = -tot * kC if m is None else -tot * kC * m
+    logP = torch.cumsum(log_a, 1)
+    P = torch.exp(logP)
+    v = P * (vc[:, None, :] + torch.cumsum(-torch.expm1(log_a) * up / tot * torch.exp(-logP), 1))
+    return v[:, -1], 0.5 * (torch.cat([vc[:, None, :], v[:, :-1]], 1) + v)
+
+
+COMPILED = {}
+
+
+def fast(on=True):
+    """Have PyTorch compile the two beat functions (the same arithmetic, fused into fewer GPU calls). Off by default;
+    the selftest times both and checks that they agree."""
+    COMPILED.clear()
+    if on:
+        COMPILED.update(beat=torch.compile(_beat), hold=torch.compile(_beat_hold))
+
+
 class LoopLM(nn.Module):
     """Lanes -> input cells (free links) -> one looped layer (tied links; its register is its own voltages at the end
     of the beat before) -> output cells (tied links from the looped layer). One beat a symbol, S_SUB small steps a
@@ -187,35 +245,34 @@ class LoopLM(nn.Module):
             Whr, h_reg_rest = Wh[:, n_in:].T.contiguous(), hrest[:, n_in:].sum(1)
             tot_h = 2.0 * gh.sum(1) + hr[0] + hr[1]
         vc, mids, ends, ms, us = st["vc"], [], [], [], []
+        gk = self.c_kgain * self.c_sharp.clamp(-2.0, 2.0).exp()
+        gc = self.c_centre
+        beat, beat_hold = COMPILED.get("beat", _beat), COMPILED.get("hold", _beat_hold)
         for t in range(T):
-            G = GA[:, t]
-            if not self.cut:
-                rr = self._gate(vc, self.c_kgain, self.c_sharp, self.c_centre)
-                G = G + (rr @ W2r + reg_rest)[:, None, :]
-            up = G[..., :n]
-            tot = (up + G[..., n:]).clamp_min(1e-12)
-            log_a = -tot * kC
-            if self.hold:
-                u = UA[:, t]
+            if not self.hold and not self.cut:
+                vc, mid = beat(vc, GA[:, t], W2r, reg_rest, kC, gk, gc)
+            elif self.hold and not self.cut and self.force is None:
+                vc, mid, m, u = beat_hold(vc, GA[:, t], UA[:, t], W2r, reg_rest, kC, gk, gc, Whr, h_reg_rest,
+                                          1.0 / tot_h, self.h_gain, self.h_centre)
+            else:
+                G, m, u = GA[:, t], None, None
                 if not self.cut:
-                    u = u + (rr @ Whr + h_reg_rest)[:, None, :]
-                    u = u / tot_h
-                else:                                        # with the loop cut the register's links carry nothing
-                    u = u / (tot_h - 2.0 * gh[:, n_in:].sum(1))
-                m = torch.sigmoid(self.h_gain * (u - self.h_centre)) if self.force is None else \
-                    torch.full_like(u, float(self.force))
-                log_a = log_a * m
-                if probe is not None:
-                    ms.append(m.mean(1))
-                    us.append(u.mean(1))
-            a, b = torch.exp(log_a), -torch.expm1(log_a) * up / tot
-            v = [vc]
-            for s in range(S):
-                v.append(a[:, s] * v[-1] + b[:, s])
-            vc = v[-1]
-            mids.append(0.5 * (torch.stack(v[:-1], 1) + torch.stack(v[1:], 1)))
+                    rr = torch.sigmoid(gk * (vc - gc))
+                    G = G + (rr @ W2r + reg_rest)[:, None, :]
+                if self.hold:
+                    if not self.cut:
+                        u = (UA[:, t] + (rr @ Whr + h_reg_rest)[:, None, :]) / tot_h
+                    else:                                    # with the loop cut the register's links carry nothing
+                        u = UA[:, t] / (tot_h - 2.0 * gh[:, n_in:].sum(1))
+                    m = torch.sigmoid(self.h_gain * (u - self.h_centre)) if self.force is None else \
+                        torch.full_like(u, float(self.force))
+                vc, mid = _beat_plain(vc, G, kC, m)
+            mids.append(mid)
             if probe is not None:
                 ends.append(vc)
+                if self.hold:
+                    ms.append(m.mean(1))
+                    us.append(u.mean(1))
         # 4. the output cells, every small step
         rc = self._gate(torch.stack(mids, 1).view(Bn, N, n), self.c_kgain, self.c_sharp, self.c_centre)
         W2o, resto, blo = self._tied(self.o_logit_g, self.o_pair, self.o_bias, self.o_leak)
@@ -698,14 +755,37 @@ def check(dev):
          "generator's", len(out) == 3 and all(isinstance(o, str) for o in out)
          and all(a == w for a, w in tw.reread("".join(f"Q: {q}\nA: {w}\n" for q, w in zip(SAMPLE, SAMPLE_WANT)))))
     if dev == "cuda":
-        for a in ARMS:
-            arm = Arm(a, 1, dev, cal=torch.from_numpy(tw.readers(1, B, CAL_T + 1)[:CAL_B, :CAL_T].astype(np.int64)))
+        cal = torch.from_numpy(tw.readers(1, B, CAL_T + 1)[:CAL_B, :CAL_T].astype(np.int64))
+        Xp = torch.from_numpy(tw.readers(1, B, L + 1).astype(np.int64)).to(dev)
+        can = True
+        try:
+            agree = []
+            for a in ("TL", "TH"):
+                arm = Arm(a, 1, dev, cal=cal)
+                with torch.no_grad():
+                    fast(False)
+                    z0, _ = arm.run(Xp[:, :L], arm.start(B))
+                    fast(True)
+                    z1, _ = arm.run(Xp[:, :L], arm.start(B))
+                agree.append((z1 - z0).abs().max().item())
+            tell("8. compiled, the two beat functions give the answers they give uncompiled (largest difference under "
+                 "0.001)", max(agree) < 1e-3, f"{['%.1e' % d for d in agree]}")
+        except Exception as e:  # noqa: BLE001
+            can = False
+            print(f"  [note] the beat functions could not be compiled here ({type(e).__name__}: {str(e)[:120]}); "
+                  "runs use them uncompiled", flush=True)
+        for a in ("TL", "TH", "TL compiled", "TH compiled", "GRU", "L2"):
+            if a.endswith("compiled") and not can:
+                continue
+            fast(a.endswith("compiled"))
+            name, a = a, a.split()[0]
+            arm = Arm(a, 1, dev, cal=cal)
             opt = torch.optim.Adam(arm.net.parameters(), lr=1e-9)
-            Xp = torch.from_numpy(tw.readers(1, B, 4 * L + 1).astype(np.int64)).to(dev)
+            Xp = torch.from_numpy(tw.readers(1, B, 5 * L + 1).astype(np.int64)).to(dev)
             st = arm.start(B)
             torch.cuda.synchronize()
-            for u in range(4):
-                if u == 1:
+            for u in range(5):
+                if u == 2:
                     torch.cuda.synchronize()
                     t0 = time.perf_counter()
                 lg, st = arm.run(Xp[:, u * L:(u + 1) * L], st, train=True)
@@ -715,8 +795,9 @@ def check(dev):
                 opt.step()
             torch.cuda.synchronize()
             dt = (time.perf_counter() - t0) / 3
-            print(f"  timing {a}: {dt:.3f} s an update on {torch.cuda.get_device_name(0)} ({dt * UPDATES / 60:.0f} min for "
+            print(f"  timing {name}: {dt:.3f} s an update on {torch.cuda.get_device_name(0)} ({dt * UPDATES / 60:.0f} min for "
                   f"{UPDATES:,}), peak {torch.cuda.max_memory_allocated() / 2**30:.2f} GB", flush=True)
+        fast(False)
     print("SELFTEST PASSED" if ok else "SELFTEST FAILED", flush=True)
     return ok
 
@@ -731,11 +812,14 @@ def main():
     ap.add_argument("--tag", default="")
     ap.add_argument("--stop", type=int, default=None)
     ap.add_argument("--cpu", action="store_true")
+    ap.add_argument("--fast", action="store_true", help="compile the beat functions")
     a = ap.parse_args()
     dev = "cuda" if torch.cuda.is_available() and not a.cpu else "cpu"
     if dev == "cuda":
         torch.backends.cuda.matmul.allow_tf32 = True
         torch.backends.cudnn.allow_tf32 = True
+    if a.fast:
+        fast(True)
     if a.cmd == "check":
         sys.exit(0 if check(dev) else 1)
     elif a.cmd == "run":

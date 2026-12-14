@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## J1R — practice and two panels locked   2026-12-14 15:53:59 UTC   status: running
+
+- [Practice](round2/steadier.py). A radial perturbation in a fresh direction at each tick, order randomized. Low speed errors get up to six times their previous weight. Twenty-four more ways to ask for a colour and sixteen more quiet examples per joint update. The initial bias of the voice mixture is −4. Same 2,400 updates, starting weights and architecture. No held prompts in practice. Paired practice and gradient checks passed.
+- [Assessment](round2/steady_test.py) uses the original simulator without changes. Regrade old wordings and the fresh six separately. Use the latter for the continuous decisions. All local after this push.
+
 ## J1R — the one revision of pointing while talking   2026-12-14 15:52:29 UTC   status: registered
 
 - [Fixed predictions and pass marks](round2/pass_marks_J1R.txt). Retrain all twelve arms. Randomize the order and directions of practice positions and emphasize small velocity errors. Include corrections as the final message, broader speaking styles and a fresh set of six held requests as well as the old set. Same model, earlier weights, original gates and labels.

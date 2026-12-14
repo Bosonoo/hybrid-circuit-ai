@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## I1 — begin local checks as matched pairs finish   2026-12-14 18:59:59 UTC   status: starting
+
+- Same [registered design](round2/pass_marks_I1.txt). Added an option to assemble complete matched pairs in stages. All three remain mandatory in the report. First two pairs ready, seed three's GRU finishing locally. Added export of the eight existing small-talk prompts on every F1 and F1R model, without selecting replies or adding a grade. These examples show what a topic-mention mark misses.
+- F1R remote training ended at 18:55:27 UTC. Verified all eight files locally, destroyed the rental and verified absence by 18:55:57. Temporary transfer files moved to the local Recycle Bin. Two failed startups US$0.002 and $0.004 storage. The successful host currently shows $0.308 ($0.303 compute, $0.005 disk). W1R/F1 settled at $0.677 ($0.668 compute, $0.009 disk). Round two $2.332 of $50 so far, no active rental.
+
 ## H1 — mechanism and measurement locked   2026-12-14 18:48:03 UTC   status: awaits the final I1 candidate
 
 - [Plasticity and repeated reads](round2/associations.py), [integration](round2/alias_model.py), [practice](round2/alias_practice.py), [fit](round2/alias_fit.py), [fresh panels](round2/alias_panels.py), [tests](round2/alias_test.py) and [report](round2/alias_report.py). No training until the I1 choice specified in the plan. The I1 assembly default now explicitly uses F1R. F1R remote fitting in progress since 18:44:04 UTC. First verified the hash of the training-only transfer.

@@ -107,8 +107,25 @@ def extra(export,prefix,decisions,compare=False,expect=None):
     return {name:v[3] for name,v in info.items()}
 
 
+def ordinary_examples(export,prefix="F1R",sources=("F1","F1R")):
+    """Publish the entire existing eight-line small talk panel. No new score."""
+    dest = HERE/"results"/prefix/"greetings.json"
+    if export:
+        rows = {src:{name:load_json(WORK/f"{src}_{name}_language_examples.json")["small"]
+                     for name in ORDER} for src in sources}
+        save_json(dest,rows)
+    rows = load_json(dest)
+    assert set(rows)==set(sources)
+    qs = [q for q,_ in rows[sources[0]]["C1"]]
+    assert len(set(qs))==len(qs)==8
+    for src in sources:
+        assert set(rows[src])==set(ORDER)
+        assert all([q for q,_ in x]==qs for x in rows[src].values())
+
+
 def report(export=False):
     first = previous.report(export,"F1R",{},8000,"W1R","F1")
+    ordinary_examples(export)
     return extra(export,"F1R",first,True,EXPECT)
 
 

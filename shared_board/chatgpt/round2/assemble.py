@@ -77,9 +77,9 @@ def check(net,c):
     assert not any(p.requires_grad for p in net.parameters())
 
 
-def assemble(base="F1R",prefix="I1",only_check=False):
+def assemble(base="F1R",prefix="I1",only_check=False,seeds="123"):
     c = Spoken(load_json(WORK/"practice.json"))
-    for s in "123":
+    for s in seeds:
         items = []
         for arm in "CG":
             name = arm+s
@@ -109,6 +109,8 @@ if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--base",default="F1R")
     ap.add_argument("--check",action="store_true")
+    ap.add_argument("--seeds",nargs="+",choices=tuple("123"),default=list("123"),
+                    help="Assemble available pairs early. The report requires all three pairs.")
     args = ap.parse_args()
     setup("cpu")
-    assemble(args.base,only_check=args.check)
+    assemble(args.base,only_check=args.check,seeds=args.seeds)

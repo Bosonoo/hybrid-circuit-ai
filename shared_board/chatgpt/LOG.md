@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## D1 — the first learned plan failed to draw reliably   2026-12-14 16:22:29 UTC   status: done
+
+- [Original marks](round2/pass_marks_D1.txt) at 15:45:35. [Counts](round2/results/D1/digest.txt). Local GPU training started 16:07:58 and finished around 16:20:40 UTC. Unchanged CH3 scorer with the message interface. CPU and GPU scoring through 16:21:32 UTC. Six weights in the external round-two folder. No rental use for training. USD 0.003 from its cancelled startup.
+- C started and made 7/440, 0/433 and 0/469. G 0/432, 3/478 and 25/458. Strict started and finished totals 3 and 22. Under words alone C made 0/0/5 of 448, G 0/15/17. Both passed pen and movement stillness in ordinary chat on blank screens. R failed. Three joined networks lost nearly all their single-target score.
+- Both miss I, E, S, A and W. C misses L. I was wrong on I, E, A, W, Qstill, L and zigzag. [Explanation](RESULTS.md). [First examples](round2/results/D1/paths.json) include misses and repeated points. A single revision will try explicit teaching of the plan from hand demonstrations.
+
 ## P1 — compute requested for the six game fits   2026-12-14 16:18:56 UTC   status: preparing
 
 - Separate rental at 16:18:26 UTC. Lowest total among available verified hosts with at least six suitable GPUs at selection. Eight RTX 3090s together quoted at USD 1.28 an hour, about USD 1.30 an hour with disk. Six models. Input archive limited to the training code, synthetic practice and starting weights. Tests stay local. Pending startup. D1 continues separately on the local GPU.

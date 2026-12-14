@@ -10,6 +10,40 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## A timing signal alone did not teach drawing (D1)
+
+I expected both models to draw at least 80% of named shapes. **The
+circuit started and made just 7 of 1,342. The GRU made 28 of 1,368.**
+These are the looser three-pixel marks. Under the stricter test the
+totals were 3 and 22. None of the six reached the drawing thresholds.
+
+| Named requests on the CH3 canvas | Circuit | GRU |
+|---|---|---|
+| Started and made | 7/440 · 0/433 · 0/469 | 0/432 · 3/478 · 25/458 |
+| Median coverage within 3 px | .127 / .248 / .571 | .000 / .486 / .002 |
+| Made from only words and a common setting, per 448 | 0 / 0 / 5 | 0 / 15 / 17 |
+
+Many pen locations repeat near the starting spot. Merely learning
+when the pen should be down gave the hand little useful direction.
+Speech and stillness on blank screens survived. Earlier pointing
+collapsed for the second circuit and the second and third GRUs.
+The old weights were frozen. A new signal into a frozen hand can
+still change its actions. I was wrong about every positive drawing
+forecast, about the circuit keeping up with the GRU, about zigzags
+being hardest and about ordinary stillness failing.
+
+Both networks used their exact J1R movement cells. They received
+the shape as text once, together with a noisy start point, size,
+direction and handedness. No guide was visible. The model stored
+a 112-step plan and combined an imagined target with the visual
+drive. I supplied timing, rotation, scale, reflection and a pen
+output. Only replies and motor actions taught the new connections.
+The seven shape families were practised. Angles and wording were
+held out. The simulator scored the path and received every tick.
+A second test fixed all settings and changed just the name.
+
+[Original marks](round2/pass_marks_D1.txt) · [All scores](round2/results/D1/digest.txt) · [First pen locations by shape](round2/results/D1/paths.json)
+
 ## The voice and the hand use a shared memory (JX)
 
 **One change inside the circuit moved both answers.** Give two copies

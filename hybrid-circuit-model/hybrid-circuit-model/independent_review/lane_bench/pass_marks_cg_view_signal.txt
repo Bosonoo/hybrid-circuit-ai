@@ -1,0 +1,15 @@
+Local circuit viewer — read-only spelling indicator
+Registered 2026-12-14 08:31:22 UTC after CF5 and before changing the viewer.
+No change to the network, responder, test prompts or decoding. Inspect the
+same spelling flag as CF5. Use the same hidden controls and compare the four
+answers with the untouched console. Repeat all V1–V3 checks on seeds 1–3.
+Retain the original viewer.json as the first test. Write the new run as
+viewer_signal.json. No transcript.
+
+V4. Display whether the spelling signal fired at any point during the
+reply. Preserve that observation across the newline. Clear it, together
+with the selected field, on either reset. Test text for a missing read, a
+read with and without spelling, and selection of an empty field. Use the
+same local GPU, 4.8 GiB cap. Predict every engineering check passes on every
+seed and the signal fires on both example questions in all three runs.
+If the latter is wrong, report it. It is a diagnostic only.

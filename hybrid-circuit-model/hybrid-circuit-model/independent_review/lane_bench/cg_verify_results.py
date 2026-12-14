@@ -81,6 +81,35 @@ def routing(probe, revision):
     require(splits[0] == splits[1], "CF4 paired fields")
 
 
+def long_trace(traced, recorded):
+    require(traced["original"] == traced["score"] == recorded, "CF5 reproduction")
+    t, fields = traced["total"], traced["fields"]
+    require(len(fields) == 8 and t["known"] == 6 * 128 and t["unknown"] == 2 * 128, "CF5 coverage")
+    for k in t:
+        require(t[k] == sum(field[k] for field in fields), ("CF5 total", k))
+    for f in fields + [t]:
+        expected = 1024 if f is t else 128
+        require(f["known"] + f["unknown"] == expected, "CF5 field sizes")
+        require(all(type(v) is int and 0 <= v <= expected for v in f.values()), "CF5 range")
+        require(f["known"] == sum(f[k] for k in ("success", "miss_write", "miss_later",
+                                                     "miss_select", "miss_reply")), "CF5 miss accounting")
+        require(f["lost"] <= f["write"] <= f["known"] and f["miss_later"] <= f["lost"], "CF5 retention")
+        require(f["miss_write"] <= f["known"] - f["write"], "CF5 write failure")
+        require(f["miss_select"] <= f["query"] - f["ready"], "CF5 selection failure")
+        require(f["no_spell"] <= f["miss_reply"] <= f["ready"] <= min(f["selected"], f["query"]),
+                "CF5 response failure")
+        require(f["unknown_ready"] <= min(f["empty"], f["unknown_selected"]) <= f["unknown"],
+                "CF5 unknowns")
+    require(100 * t["declined"] / 256 == recorded["unknown"], "CF5 abstention counts")
+    named = round(recorded["known"] * 768 / 100)
+    stale = round(recorded["stale"] * 256 / 100)
+    require(named - stale <= t["success"] <= named, "CF5 known counts")
+    require(100 * traced["all_right"] / 128 == recorded["all_eight"], "CF5 all-eight")
+    require(0 <= traced["both"] <= min(traced["all_right"], traced["all_ready"]) <= 128,
+            "CF5 session counts")
+    require(traced["all_right"] + traced["all_ready"] - traced["both"] <= 128, "CF5 joint counts")
+
+
 def check_seed(arm, seed, revised):
     cf1 = read("cg_native_facts", arm, seed)
     for recipe in ("base", "fixed", "fresh"):
@@ -146,6 +175,8 @@ def check_seed(arm, seed, revised):
             rate(b[k], 128 * n)
         require(math.isclose(6 * b["known"], 2 * b["newest"] + 4 * b["kept"]), "mixed score mismatch")
         require(b["exact_sessions"] <= b["all_eight"] <= min(b["known"], b["unknown"]), "session totals")
+        if variant == "r1":
+            long_trace(read("cg_session_probe", arm, seed), b)
     return updates
 
 
@@ -165,7 +196,7 @@ def main():
             require(row["replies"] == 4 and row["dog_reads"] == 2, "viewer turns")
             for k in ("same_replies", "displayed_words", "observer_unchanged", "restart", "clear", "controls"):
                 require(row[k] is True, k)
-        print("Also verified 6,000 supervised gate updates, paired wording tests, read decisions and viewer checks.")
+        print("Also verified 6,000 gate updates, wording tests, selections, 768 traced sessions and viewer checks.")
 
 
 if __name__ == "__main__":

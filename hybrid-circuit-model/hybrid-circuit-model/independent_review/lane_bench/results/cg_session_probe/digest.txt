@@ -1,0 +1,23 @@
+CF5: counts from the same 128 R1 sessions per seed. No extra trials.
+Known (768): write, after changes, after chatter, at query, selected, ready, spelled,
+lost from write, success, four error classes, reply errors without spelling.
+Unknown (256): empty, selected, ready, declined. Sessions: ready, right, both.
+L4/L5 with zero eligible cases are unconfirmed, not evidence of a problem.
+M1 768 768 768 768 768 768 643 0 643 0 0 0 125 125 256 256 256 254 128 41 41
+M2 768 768 768 768 768 768 662 0 662 0 0 0 106 106 256 256 256 254 128 52 52
+M3 768 768 768 768 768 768 657 0 657 0 0 0 111 111 256 256 256 252 128 45 45
+L0     PASS [True, True, True] predicted PASS
+L1     PASS [True, True, True] predicted PASS
+L2     PASS [True, True, True] predicted PASS
+L3     PASS [True, True, True] predicted PASS
+L4     PASS [True, True, True] predicted PASS
+L5     PASS [True, True, True] predicted PASS
+H1 768 768 768 768 768 768 749 0 749 0 0 0 19 19 256 256 256 256 128 109 109
+H2 768 768 768 768 768 768 748 0 748 0 0 0 20 20 256 256 256 256 128 111 111
+H3 768 768 768 768 768 768 760 0 760 0 0 0 8 8 256 256 256 256 128 121 121
+L0     PASS [True, True, True] predicted PASS
+L1     PASS [True, True, True] predicted PASS
+L2     PASS [True, True, True] predicted PASS
+L3     PASS [True, True, True] predicted PASS
+L4     PASS [True, True, True] predicted FAIL (wrong prediction)
+L5     PASS [True, True, True] predicted FAIL (wrong prediction)

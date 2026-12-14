@@ -3,6 +3,18 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Local viewer — show the spelling signal   2026-12-14 08:31:22 UTC   status: registered
+
+- `pass_marks_cg_view_signal.txt`. Add one more observation to the local window, then repeat the technical checks with the same three seeds against the console. No model changes or cloud cost.
+
+## CF5 — where did the long conversations fail?   2026-12-14 08:31:22 UTC   status: done
+
+- `pass_marks_cg_session_probe.txt` registered at 08:24 UTC. `cg_session_probe.py` traced the same CF3 R1 sessions on the rental. M and H seeds 1–3, 157 seconds total.
+- [Digest](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_session_probe/digest.txt). The original CF3 scores reproduced exactly. Every latest word was present on all four inspections and every intended field was selected. This includes the 2,304 known answers in M and another 2,304 in H. All 768 unknowns in each model were empty and correctly selected.
+- M missed 125, 106 and 111 known answers. In **all 342**, the switch that starts spelling never fired. M also missed 8 abstentions. Of the 342 misses, 115 involved the best friend and 92 involved the town. H missed 19, 20 and 8 known answers in the same way, and no abstentions.
+- L0–L5 all passed on both models. I was wrong to expect H would miss L4 and L5. The 47 H failures are a small sample. Neither result implies that forcing spelling would fix every reply.
+- Work next on recognition of different questions and initiating a response in the model's own words. More storage would not have recovered the 342 errors here. No weight updates. Same R1 checkpoints, shared rental only.
+
 ## CF4 — was the word still in the circuit?   2026-12-14 08:28:46 UTC   status: done
 
 - Registered `pass_marks_cg_route_probe.txt` at 08:14 UTC. `cg_route_probe.py`, fixed R1 snapshots, M and H seeds 1–3 on the same A100. About 36 seconds of measurement total, no training.

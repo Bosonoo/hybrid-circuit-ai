@@ -3,6 +3,21 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## DX — all three circuits had a good aim, two got the wrong motor signal   2026-12-14 16:36:18 UTC   status: done
+
+- [Diagnostic](round2/pass_marks_DX.txt) at 16:30:43. [Measurements](round2/results/DX/digest.txt) 16:35:15–16:35:21 CPU, same six paired networks. All C pass D, P, M and T. G pass D and M. I missed G on P and T. Correct on the three predicted signs.
+- My mistake in D1R was assuming the learned drive was positive across fits. Forcing it high gave 0 / 0 / 384 hits for the three C hands. Forcing it low gave 384 / 384 / 0. G2 only reached 169 at the nearer extreme. All C aims passed on every held string, 42 per seed. No changed drawings. [Details](RESULTS.md).
+
+## D1R — good drawing on one seed, failure overall   2026-12-14 16:36:17 UTC   status: done
+
+- [Sole revision](round2/pass_marks_D1R.txt) at 16:23:47. [Scores and controls](round2/results/D1R/digest.txt). Six local fits and measurements 16:26:36–16:33:06 UTC. Earlier speech and pointing unchanged and ordinary chat quiet enough for both. All six weights in the round-two folder outside the checkout.
+- C3 made 1,082/1,082 and 448/448 from words alone. C1 and C2 made zero, even given the right plan. G1 made 443/773 and 364/448, G2 and G3 zero. Original reserved requests also failed the three-seed rule. Both miss I, E, S, A, W and control. C misses L. I was wrong on all positive drawing forecasts and right about missing S, stillness and retention passing. No more D1 changes.
+
+## P1 — language about swaps stayed near guessing   2026-12-14 16:36:17 UTC   status: done
+
+- [Precommit](round2/pass_marks_P1.txt) at 16:13:43. [Results](round2/results/P1/digest.txt). Training 16:23:13–16:29:40 UTC on six GPUs. All twelve endpoints and training records verified. Rental destroyed by 16:31:04 and absent on both checks. Scoring on the laptop through 16:33:08. Invoice at 16:35 USD 0.259, plus USD 0.253 L1R and USD 0.005 for the abandoned D1 startup after a late storage adjustment. USD 0.517 so far this round. No active rentals of mine.
+- C 116 / 113 / 126 and G 141 / 137 / 144 final answers right of 384 on the held arrangement. On paired final moves, both replies right only 8 / 0 / 20 and 34 / 33 / 1 times. Neither arm passes B, S, N, L, X or pair. C missed retention on seed two. G passed R. I was wrong on GRU B, pair and R. No credit for recurrence or plastic memory when the base test fails. One revision available.
+
 ## DX — test the polarity of a learned signal   2026-12-14 16:30:43 UTC   status: registered
 
 - [Diagnostic](round2/pass_marks_DX.txt). Two circuit seeds failed even the D1R positive control. I assumed high meant move, but J1R never imposed a direction on that wire. Probe its sign on unseen single targets and measure whether the internal aim is accurate before movement. No change to D1R and no extra attempt on the drawing bench. All six networks.

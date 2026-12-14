@@ -10,6 +10,83 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## Following a situation described in words (P1)
+
+**Both models lost track.** Tell the model where the dog, cat and
+bird are. Each time, two animals trade places, or the occupants
+of two colours trade places. Only after each change do we say
+which animal or colour to report. The model has to generate a
+reply on its own. All three animals and colours were familiar.
+One starting arrangement was held back.
+
+| Correct last replies per 384 games | Circuit | GRU |
+|---|---|---|
+| Six changes, reserved start | 116 / 113 / 126 | 141 / 137 / 144 |
+| Six, no intervening questions | 125 / 120 / 128 | 132 / 139 / 137 |
+| Six, reworded | 102 / 106 / 122 | 137 / 124 / 134 |
+| 24 changes | 132 / 123 / 140 | 126 / 124 / 124 |
+| 96 changes | 131 / 138 / 127 | 128 / 132 / 130 |
+| Both answers right after changing only the last move | 8 / 0 / 20 | 34 / 33 / 1 |
+
+A uniform guess averages 128. Neither model finished a single
+96-change game with every answer correct. It is easy to give
+a grammatical reply containing one of three familiar words.
+These tests check whether it was the right word for that history.
+
+This was the unchanged L1R architecture, including its word breaks,
+learned attention and two matrices. Training examples included
+earlier tasks and games of up to six changes. Only ordinary replies
+were targets. The simulator kept the true positions for marking.
+The network had no access to them. I expected the GRU to pass the
+short and paired tests. I was wrong on both and on its earlier
+skill retention, which passed. Circuit seed two lost ground on
+the earlier long panel. The symbolic SX win does not transfer
+automatically to a language task.
+
+[Marks](round2/pass_marks_P1.txt) · [Scores](round2/results/P1/digest.txt) · [Scorer](round2/places_test.py)
+
+## The plan and what the hand did with it (D1R and DX)
+
+**One of three circuits drew all seven named shapes reliably.
+The other two made none. The drawing gate stays open.** The score
+is for all three training seeds. Finishing quickly allows more
+attempts on the same timed test.
+
+| Started and made | Circuit | GRU |
+|---|---|---|
+| Fresh wordings, size and orientation supplied | 0/434 · 0/434 · 1,082/1,082 | 443/773 · 0/434 · 0/434 |
+| Original reserved world and requests | 0/432 · 0/432 · 1,064/1,064 | 556/824 · 0/432 · 0/432 |
+| Words only, default position and size, per 448 | 0 / 0 / 448 | 364 / 0 / 0 |
+| Perfect plan supplied to the same hand, per 448 | 0 / 0 / 448 | 448 / 0 / 0 |
+
+For D1's only revision I taught the plan from clean examples,
+including where to aim, whether to draw, whether any press remained,
+and when to lower the pen. These extra targets came from practice
+demonstrations. The model used its own learned choice and plan at
+test, one internal clock and the existing pointing hand. There was
+no shown path. All earlier speech and pointing scores measured in
+this test stayed unchanged. Ordinary chat passed the pen and
+movement limits. I was wrong about all positive drawing predictions,
+including the perfect-plan control and matching the GRU.
+
+**I misunderstood one of the circuit's own signals.** In a separate
+diagnostic I gave each hand 384 new single spots. With its usual
+command every circuit reached all 384. Forced high, the same wire
+moved the third hand to all 384 and the first two to zero. Forced
+low, the first two reached all 384 and the third reached zero.
+I had treated a high voltage as “move” in every model. Each had
+learned its own convention.
+
+All three circuits selected drawing and aimed within a median
+pixel in all 70 familiar and 42 new requests on the default plane.
+For the GRU the new counts were 34, 30 and 35 of 42. Its second
+hand reached just 169 of 384 at the nearer extreme, one reason
+a simple sign switch is an incomplete fix. Both GRU misses were
+against my forecast. This probe supplied no corrected signal in
+a drawing test. The failed drawing scores stand.
+
+[D1R marks](round2/pass_marks_D1R.txt) · [Drawing](round2/results/D1R/digest.txt) · [DX plan](round2/pass_marks_DX.txt) · [Signal measurements](round2/results/DX/digest.txt) · [First examples](round2/results/D1R/paths.json)
+
 ## A timing signal alone did not teach drawing (D1)
 
 I expected both models to draw at least 80% of named shapes. **The

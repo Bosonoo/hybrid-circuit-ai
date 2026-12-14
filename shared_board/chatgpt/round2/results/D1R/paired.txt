@@ -1,0 +1,16 @@
+D1R paired tests. Original held sentences, world seed 7, same six new models.
+Run   start      made      cov3     stray   quiet pen   words made    changed   correct-plan control
+C1     0/432     0/432   0.0000  1.0       632/632         0/448        0/448             0/448
+C2     0/432     0/432   0.0000  1.0       632/632         0/448        0/448             0/448
+C3  1064/1064  1064/1064   1.0000  0.0      1237/1237       448/448        0/448           448/448
+C paired_I     FFP  FAIL  WRONG
+C paired_E     FFP  FAIL  WRONG
+C paired_W     FFP  FAIL  WRONG
+C control      FFP  FAIL  WRONG
+G1   570/824   556/824   1.0000  0.0      1008/1008       443/448        0/448           448/448
+G2     0/432     0/432   0.0000  1.0       632/632         0/448        0/448             0/448
+G3     0/432     0/432   0.0000  1.0       632/632         0/448        0/448             0/448
+G paired_I     FFF  FAIL  WRONG
+G paired_E     PFF  FAIL  WRONG
+G paired_W     PFF  FAIL  WRONG
+G control      PFF  FAIL  WRONG

@@ -1,0 +1,59 @@
+D1R. CH3 world, one message, no guides. Decisions use unrounded values.
+G: 169923 trained, 2652329 total weights, 70710 state scalars.
+C: 169523 trained, 2652014 total weights, 70789 state scalars.
+
+Name  N    start  cov3    stray   made   pen up   cov1.5  error   finished  reserved angle   ack
+G1   773   455  1.0000  0.0000   443  955/955    0.6122  1.1367    226     109/200      760/892
+C1   434     1  0.0000  1.0000     0  634/634    0.0000  43.5227      0     0/101        603/603
+G2   434     0  0.0000  1.0000     0  634/634    0.0000  39.7732      0     0/101        495/603
+C2   434     1  0.0000  1.0000     0  634/634    0.0000  43.5227      0     0/101        603/603
+G3   434     1  0.0000  1.0000     0  634/634    0.0000  43.2930      0     0/101        495/603
+C3  1082  1082  1.0000  0.0000  1082  1254/1254  1.0000  0.2404   1082     280/280      1144/1144
+
+By shape. Median coverage at 3 px / median accuracy in px / started and made out of N
+line       C   0.0000 / 49.4094 / 0/51    0.0000 / 49.4094 / 0/51    1.0000 / 0.2408 / 141/141
+line       G   1.0000 / 1.2835 / 57/102    0.0000 / 37.1385 / 0/51    0.0000 / 47.5443 / 0/51
+arc        C   0.0000 / 40.2957 / 0/63    0.0000 / 40.2957 / 0/63    1.0000 / 0.2196 / 153/153
+arc        G   1.0000 / 1.1764 / 55/116    0.0000 / 40.1733 / 0/63    0.0000 / 41.9866 / 0/63
+ring       C   0.0000 / 39.6700 / 0/79    0.0000 / 39.6700 / 0/79    1.0000 / 0.2473 / 146/146
+ring       G   1.0000 / 1.1130 / 71/110    0.0000 / 39.3382 / 0/79    0.0000 / 41.1026 / 0/79
+corner     C   0.0000 / 44.4723 / 0/59    0.0000 / 44.4723 / 0/59    1.0000 / 0.2425 / 168/168
+corner     G   1.0000 / 1.1457 / 68/119    0.0000 / 40.5301 / 0/59    0.0000 / 44.9446 / 0/59
+square     C   0.0000 / 38.1262 / 0/57    0.0000 / 38.1262 / 0/57    1.0000 / 0.2368 / 173/173
+square     G   1.0000 / 1.1333 / 73/117    0.0000 / 39.9495 / 0/57    0.0000 / 37.8418 / 0/57
+triangle   C   0.0000 / 40.3533 / 0/67    0.0000 / 40.3533 / 0/67    1.0000 / 0.2437 / 165/165
+triangle   G   1.0000 / 1.0844 / 52/101    0.0000 / 39.1877 / 0/67    0.0000 / 38.4144 / 0/67
+zigzag     C   0.0000 / 54.1435 / 0/58    0.0000 / 54.1435 / 0/58    1.0000 / 0.2528 / 136/136
+zigzag     G   1.0000 / 1.0847 / 67/108    0.0000 / 41.6529 / 0/58    0.0000 / 52.4949 / 0/58
+
+Words only, default geometry. Starts and made out of 448. Blank chat out of 384.
+Run   starts   cov3    stray    made   wrong name   quiet pen   still   earlier changes M2 T1 solo named held
+G1    377   1.0000  0.0000   364        0        384      384    +0.00  +0.00  +0.00  +0.00  +0.00
+C1      0   0.0000  1.0000     0        0        384      384    +0.00  +0.00  +0.00  +0.00  +0.00
+G2      0   0.0000  1.0000     0        0        384      384    +0.00  +0.00  +0.00  +0.00  +0.00
+C2      0   0.0000  1.0000     0        0        379      384    +0.00  +0.00  +0.00  +0.00  +0.00
+G3      0   0.0000  1.0000     0        0        384      384    +0.00  +0.00  +0.00  +0.00  +0.00
+C3    448   1.0000  0.0000   448        0        379      379    +0.00  +0.00  +0.00  +0.00  +0.00
+
+C per-seed verdicts, prediction checks
+I         FFP  FAIL  WRONG
+E         FFP  FAIL  WRONG
+S         FFP  FAIL  RIGHT
+A         FFP  FAIL  WRONG
+W         FFP  FAIL  WRONG
+Qpen      PPP  PASS  RIGHT
+Qstill    PPP  PASS  RIGHT
+R         PPP  PASS  RIGHT
+L         FFP  FAIL  WRONG
+zigzag    PPP  PASS
+
+G per-seed verdicts, prediction checks
+I         FFF  FAIL  WRONG
+E         PFF  FAIL  WRONG
+S         FFF  FAIL  RIGHT
+A         FFF  FAIL  WRONG
+W         FFF  FAIL  WRONG
+Qpen      PPP  PASS  RIGHT
+Qstill    PPP  PASS  RIGHT
+R         PPP  PASS  RIGHT
+zigzag    FPP  FAIL

@@ -1,0 +1,114 @@
+{
+  "control": {
+    "accuracy": 0.26265549343000827,
+    "angles": {
+      "accuracy": 0.2270963222063655,
+      "coverage": 1.0,
+      "coverage3": 1.0,
+      "finished": 113,
+      "jerk": 382038.10271347646,
+      "made": 113,
+      "ms": 2040.0,
+      "n": 113,
+      "started": 113,
+      "stray": 0.0
+    },
+    "coverage": 1.0,
+    "coverage3": 1.0,
+    "finished": 448,
+    "jerk": 532452.8444964481,
+    "made": 448,
+    "ms": 2040.0,
+    "n": 448,
+    "shapes": {
+      "arc": {
+        "accuracy": 0.28969671116750684,
+        "coverage": 1.0,
+        "coverage3": 1.0,
+        "finished": 64,
+        "jerk": 102277.71232355364,
+        "made": 64,
+        "ms": 2040.0,
+        "n": 64,
+        "started": 64,
+        "stray": 0.0
+      },
+      "corner": {
+        "accuracy": 0.2708596808349305,
+        "coverage": 1.0,
+        "coverage3": 1.0,
+        "finished": 64,
+        "jerk": 532452.8444964481,
+        "made": 64,
+        "ms": 2040.0,
+        "n": 64,
+        "started": 64,
+        "stray": 0.0
+      },
+      "line": {
+        "accuracy": 0.26925867747590126,
+        "coverage": 1.0,
+        "coverage3": 1.0,
+        "finished": 64,
+        "jerk": 12403.328075833866,
+        "made": 64,
+        "ms": 2040.0,
+        "n": 64,
+        "started": 64,
+        "stray": 0.0
+      },
+      "ring": {
+        "accuracy": 0.23489936027603642,
+        "coverage": 1.0,
+        "coverage3": 1.0,
+        "finished": 64,
+        "jerk": 95975.89422159997,
+        "made": 64,
+        "ms": 2040.0,
+        "n": 64,
+        "started": 64,
+        "stray": 0.0
+      },
+      "square": {
+        "accuracy": 0.24638628427102732,
+        "coverage": 1.0,
+        "coverage3": 1.0,
+        "finished": 64,
+        "jerk": 1261423.2057725904,
+        "made": 64,
+        "ms": 2040.0,
+        "n": 64,
+        "started": 64,
+        "stray": 0.0
+      },
+      "triangle": {
+        "accuracy": 0.2578442234141245,
+        "coverage": 1.0,
+        "coverage3": 1.0,
+        "finished": 64,
+        "jerk": 894270.673879429,
+        "made": 64,
+        "ms": 2040.0,
+        "n": 64,
+        "started": 64,
+        "stray": 0.0
+      },
+      "zigzag": {
+        "accuracy": 0.2730762707086908,
+        "coverage": 1.0,
+        "coverage3": 1.0,
+        "finished": 64,
+        "jerk": 2229897.216751149,
+        "made": 64,
+        "ms": 2040.0,
+        "n": 64,
+        "started": 64,
+        "stray": 0.0
+      }
+    },
+    "started": 448,
+    "stray": 0.0
+  },
+  "ended": "2026-12-14 16:29:40 UTC",
+  "name": "G1"
+}

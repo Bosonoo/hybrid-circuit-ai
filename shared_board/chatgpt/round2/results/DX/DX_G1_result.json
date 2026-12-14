@@ -1,0 +1,65 @@
+{
+  "command": {
+    "drive": {
+      "high": 0.585863471031189,
+      "low": 0.585863471031189,
+      "median": 0.585863471031189,
+      "positive": 384
+    },
+    "mass": {
+      "high": 0.9999874830245972,
+      "low": 0.9963281750679016,
+      "median": 0.9994064569473267,
+      "positive": 384
+    }
+  },
+  "data": "33307610c4c6edb61db622a2",
+  "ended": "2026-12-14 16:35:17 UTC",
+  "familiar": {
+    "accurate": 70,
+    "max": 0.06694700147606092,
+    "median": 0.01317746568475826,
+    "on": 70,
+    "together": 70,
+    "total": 70
+  },
+  "held": {
+    "accurate": 40,
+    "max": 2.2515400887698127,
+    "median": 0.05370679461446194,
+    "on": 36,
+    "together": 34,
+    "total": 42
+  },
+  "n": 384,
+  "name": "G1",
+  "natural": {
+    "hits": 384,
+    "quiet": 0
+  },
+  "negative": {
+    "hits": 0,
+    "quiet": 384
+  },
+  "plan_practice": "9f9cca51e3d14dd369c48b41",
+  "positive": {
+    "hits": 384,
+    "quiet": 0
+  },
+  "practice": "f35f2156d132aa21f90992d2",
+  "started": "2026-12-14 16:35:15 UTC",
+  "statement": {
+    "drive": {
+      "high": -0.9683971405029297,
+      "low": -0.9683971405029297,
+      "median": -0.9683971405029297,
+      "positive": 0
+    },
+    "mass": {
+      "high": 0.9999994039535522,
+      "low": 0.05125029385089874,
+      "median": 0.2012231945991516,
+      "positive": 384
+    }
+  }
+}

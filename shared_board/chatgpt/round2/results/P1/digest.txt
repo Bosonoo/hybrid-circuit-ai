@@ -1,0 +1,43 @@
+P1 | Three animals and three changing places. Last answer counts /384.
+Name  familiar  held sparse wording   24   96   both erase  cut loop  no matrix   held exact
+C1       135   116   125   102   132   131     8  123       121      143         116
+G1       136   141   132   137   126   128    34  120       118      112         141
+C2       129   113   120   106   123   138     0  111       121      103         113
+G2       131   137   139   124   124   132    33  135       127      106         137
+C3       146   126   128   122   140   127    20  102       135      124         126
+G3       127   144   137   134   124   130     1  128       130      131         144
+
+Held start by question and last change. Exact wording and all answers across 96 changes.
+Name  by animal  by spot   animal change  spot change  deep exact  deep all answers  flawless
+C1      58/204    58/180    60/192    56/192     131/384    12468/36864      0
+G1      78/204    63/180    69/192    72/192     128/384    12631/36864      0
+C2      58/187    55/197    53/198    60/186     138/384    12330/36864      0
+G2      65/187    72/197    73/198    64/186     132/384    12585/36864      0
+C3      67/202    59/182    66/188    60/196     127/384    12442/36864      0
+G3      79/202    65/182    71/188    73/196     130/384    12248/36864      0
+
+Earlier skills. M2 and T1 in %, all eight correct counts /128.
+C1   84.53   81.20   121    74
+G1   69.06   54.27   124   116
+C2   82.26   77.35   121    56
+G2   78.87   71.37   128    91
+C3   81.51   73.93   123   123
+G3   83.40   80.34   125   125
+C B         FFF FAIL RIGHT
+C pair      FFF FAIL RIGHT
+C S         FFF FAIL RIGHT
+C N         FFF FAIL RIGHT
+C L         FFF FAIL RIGHT
+C X         FFF FAIL RIGHT
+C R         PFP FAIL RIGHT
+C loop      FFF FAIL no credit, B missed
+C matrix    PPP PASS no credit, B missed
+G B         FFF FAIL WRONG
+G pair      FFF FAIL WRONG
+G S         FFF FAIL RIGHT
+G N         FFF FAIL RIGHT
+G L         FFF FAIL RIGHT
+G X         FFF FAIL RIGHT
+G R         PPP PASS WRONG
+G loop      FFF FAIL no credit, B missed
+G matrix    PPP PASS no credit, B missed

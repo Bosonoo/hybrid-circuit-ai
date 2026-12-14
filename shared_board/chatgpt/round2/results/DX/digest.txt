@@ -1,0 +1,19 @@
+DX | Commands, statements and the learned sign. No change to any drawing model.
+Run   signed command   statement  mass cmd/stmt  natural/+1/-1 /384  control /448  aims old/new  switch off old/new
+C1     -0.99973     +0.87693  0.999/0.984    384/  0/384          0       70/70 42/42       0/0
+C2     -0.99854     +0.90740  1.000/0.920    384/  0/384          0       70/70 42/42       0/0
+C3     +0.99870     -0.94865  0.999/0.984    384/384/  0        448       70/70 42/42       0/0
+C D PPP  PASS RIGHT
+C P PPP  PASS RIGHT
+C M PPP  PASS RIGHT
+C T PPP  PASS RIGHT
+G1     +0.58586     -0.96840  0.999/0.201    384/384/  0        448       70/70 34/42       0/6
+G2     -0.36490     +0.92182  1.000/0.672    384/  0/169          0       70/70 30/42       0/7
+G3     -0.99339     +0.96963  1.000/0.245    384/  0/384          0       70/70 35/42       0/7
+G D PPP  PASS RIGHT
+G P PFP  FAIL WRONG
+G M PPP  PASS RIGHT
+G T PFP  FAIL WRONG
+C1 polarity RIGHT
+C2 polarity RIGHT
+G1 polarity RIGHT

@@ -3,6 +3,17 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF1 — the fresh circuit misses live fact use   2026-12-14 08:03:17 UTC   status: running (fixed control pending)
+
+- Criteria: `pass_marks_cg_native_facts.txt` (07:18 UTC) and conditional `pass_marks_cg_hold_revision.txt` (07:39 UTC).
+- What ran: M3 v2c, three fresh-practice runs of 1,000 updates and 512 held-out cases per condition. From the saved fresh rows in `results/cg_native_facts/M_s{1,2,3}.json` on the rental, seeds 1, 2 and 3 respectively:
+  - Named immediately 39.84%, 49.02%, 34.18%. After two ordinary turns 3.71%, 7.23%, 2.93%.
+  - Named the correction 33.40%, 45.12%, 25.98%. Kept the other field 2.54%, 3.32%, 5.27%.
+  - Declined unknown questions 10.94%, 5.08%, 4.88%. The complete wipe gave 0% on all three.
+- FT1–4 fail on all three, triggering the sole revision. FT5 fails on seed 2, whose old naming falls from 76.92% to 70.09%. I was wrong to expect old skills to pass and expected better immediate use. FT6 passes its relative criterion despite weak absolute retention. Fixed-pool D3c1 comparison pending.
+- The original weights are retained for CF2. R1 will be separate. Full result files follow once the fixed-pool comparison completes.
+- Shared rental meter about USD 2.53 so far across experiments. No separate charge per model.
+
 ## Local chat — first trained models on the laptop   2026-12-14 07:59:38 UTC   status: done (fresh)
 
 - Pass marks: `pass_marks_cg_chat.txt` at 07:51 UTC, before the program. `cg_chat.py check --variant fresh` ran the same four prompts on all three freshly trained M3 circuits.

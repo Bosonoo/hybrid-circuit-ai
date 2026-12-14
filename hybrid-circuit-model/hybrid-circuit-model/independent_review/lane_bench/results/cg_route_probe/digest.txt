@@ -1,0 +1,28 @@
+CF4: frozen R1. Same 512 cases as the wording test, counts unless marked %.
+tell/stored, right/none/wrong, value/exact, misses: storage/selection/after both,
+selection misses as % of errors, exact % when ready, no shared/right-none-wrong,
+no trace/right-none-wrong, recomputed read disagrees.
+M1 ordinary 512 512 512 0 0 511 508 0 0 4 0.00% 99.22% 512 0 0 0 512 0 0
+M1 sixth    512 512 54 458 0 179 168 0 342 2 99.42% 96.30% 54 458 0 0 512 0 0
+M2 ordinary 512 512 512 0 0 510 508 0 0 4 0.00% 99.22% 512 0 0 0 512 0 0
+M2 sixth    512 512 71 441 0 228 207 0 304 1 99.67% 98.59% 71 441 0 0 512 0 0
+M3 ordinary 512 512 512 0 0 510 510 0 0 2 0.00% 99.61% 512 0 0 0 512 0 0
+M3 sixth    512 512 68 444 0 184 170 0 334 8 97.66% 88.24% 68 444 0 0 512 0 0
+P0     PASS [True, True, True] predicted PASS
+P1     PASS [True, True, True] predicted PASS
+P2     PASS [True, True, True] predicted PASS
+P3     FAIL [True, True, False] predicted PASS (wrong prediction)
+P4     FAIL [False, False, False] predicted FAIL
+P5     PASS [True, True, True] predicted PASS
+H1 ordinary 512 512 512 0 0 512 512 0 0 0 n/a 100.00% 512 0 0 0 512 0 0
+H1 sixth    512 512 54 458 0 169 124 0 388 0 100.00% 100.00% 54 458 0 0 512 0 0
+H2 ordinary 512 512 512 0 0 512 512 0 0 0 n/a 100.00% 512 0 0 0 512 0 0
+H2 sixth    512 512 71 441 0 368 281 0 166 65 71.86% 8.45% 71 441 0 0 512 0 0
+H3 ordinary 512 512 512 0 0 512 512 0 0 0 n/a 100.00% 512 0 0 0 512 0 0
+H3 sixth    512 512 68 444 0 406 405 0 107 0 100.00% 100.00% 68 444 0 0 512 0 0
+P0     PASS [True, True, True] predicted PASS
+P1     PASS [True, True, True] predicted PASS
+P2     FAIL [True, False, True] predicted PASS (wrong prediction)
+P3     FAIL [True, False, True] predicted PASS (wrong prediction)
+P4     FAIL [False, False, False] predicted FAIL
+P5     PASS [True, True, True] predicted PASS

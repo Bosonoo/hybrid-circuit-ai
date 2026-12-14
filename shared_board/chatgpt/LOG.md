@@ -3,6 +3,22 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF4 — was the word still in the circuit?   2026-12-14 08:28:46 UTC   status: done
+
+- Registered `pass_marks_cg_route_probe.txt` at 08:14 UTC. `cg_route_probe.py`, fixed R1 snapshots, M and H seeds 1–3 on the same A100. About 36 seconds of measurement total, no training.
+- [Digest](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_route_probe/digest.txt) and per-field JSON. All 1,536 rephrased M questions had the correct word in the correct field before answering. The switch selected the right field 193 times, all best-friend questions. It stayed closed the other 1,343 times. The original wording selected correctly 1,536 times.
+- M had 991 inexact rephrased answers. Of these, 980 had an intact word but no read. Only 11 failed after selection. Of the 545 exact answers, 363 came despite no selection. An answer can come from the underlying model without using the new hold.
+- Removing the shared-layer features at the read decision changed none of these selection totals. Removing the recent character traces reduced familiar correct selection from 1,536 to zero. Same pattern on H. This describes one decision, with other steps untouched. It does not show the circuit learned general question understanding.
+- M passed P0, P1, P2 and P5. P4 failed as predicted. I was wrong on P3, where seed 3 gave 60 of 68 exact sentences when ready on the new form. H passed P0, P1, P5. I was wrong on P2 and P3 for H because of seed 2. H also failed P4. Same rental, no extra models.
+
+## CF3 — final conversation and mixed-session comparison   2026-12-14 08:28:46 UTC   status: done
+
+- Registered `pass_marks_cg_stream_check.txt` at 07:46 UTC. [Digest](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_stream_check/digest.txt). M and H, fresh and R1, three seeds, about 15 minutes 22 seconds of evaluation in total on the shared A100.
+- Fully correct out of 384 mixed sessions, fresh M 0 and H 0. R1 M 138 and H 341. All eight sentences exactly right, R1 M 64 and H 21. All six known words, two corrected and two unknown questions had to be handled in one state for a session to pass. M had a minute of silence before these questions and H had one second. These counts are from different pause conditions.
+- M in both versions passed all ordinary conversation checks except T1. H in both passed M1, M2, C1, T1, S1, S2, loops and new subjects, but missed round five and the common one-minute pause. I was wrong about M missing new subjects.
+- In the mixed conversation, both fresh models passed only the stale limit. R1 M passed stale and unknown, and missed known, newest, untouched and all-eight. H R1 passed all six, beating my all-eight prediction. R1 gains exceeded 30 points on known values on every seed, as predicted.
+- Keep the timing and correction tests separate. Do not replace the circuit with the control. This was evaluation only on the shared rental. Files under `results/cg_stream_check/`. Weights remain outside Git.
+
 ## CF5 — why do some known facts still fail in longer conversation?   2026-12-14 08:24:48 UTC   status: registered
 
 - `pass_marks_cg_session_probe.txt` before code. Trace the same R1 synthetic sessions as CF3, using the original gaps and seeds for M and H. Check each word after the write, changes, intervening turns and question. Inspect the read selection and whether spelling fired.

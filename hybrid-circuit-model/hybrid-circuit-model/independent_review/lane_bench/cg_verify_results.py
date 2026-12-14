@@ -50,6 +50,37 @@ def facts(row):
         require(name in row["facts"], name)
 
 
+def routing(probe, revision):
+    require(probe["reference"] == revision["wording"], "CF4 reference")
+    require(probe["graph"] == revision["graph"], "CF4 inference mode")
+    splits = []
+    for tag in ("ordinary", "sixth"):
+        record = probe["forms"][tag]
+        t, fields = record["total"], record["fields"]
+        require(t["n"] == 512 and len(fields) == 8, "CF4 dimensions")
+        splits.append([f["n"] for f in fields])
+        for key, total in t.items():
+            require(total == sum(f[key] for f in fields), ("CF4 field total", key))
+        for f in fields + [t]:
+            n = f["n"]
+            require(n > 0 and set(f) == set(t), "CF4 field coverage")
+            require(all(type(v) is int and 0 <= v <= n for v in f.values()), "CF4 counts")
+            for keys in (("right", "none", "wrong"), ("no_shared", "no_shared_none", "no_shared_wrong"),
+                         ("no_trace", "no_trace_none", "no_trace_wrong"),
+                         ("exact", "miss_storage", "miss_route", "miss_after")):
+                require(sum(f[k] for k in keys) == n, ("CF4 partition", keys))
+            require(f["ready_exact"] + f["miss_after"] == f["ready"] <= min(f["stored"], f["right"]),
+                    "CF4 storage and read")
+            require(f["miss_storage"] <= n - f["stored"] and f["miss_route"] <= f["stored"] - f["ready"],
+                    "CF4 error classes")
+            require(f["ready_exact"] <= f["exact"] <= f["value"], "CF4 exact and value")
+        for key in ("value", "exact"):
+            require(100 * t[key] / t["n"] == revision["wording"][tag + "_" + key],
+                    ("CF4 reproduction", tag, key))
+        require(t["different"] == 0, ("CF4 live readout mismatch", tag))
+    require(splits[0] == splits[1], "CF4 paired fields")
+
+
 def check_seed(arm, seed, revised):
     cf1 = read("cg_native_facts", arm, seed)
     for recipe in ("base", "fixed", "fresh"):
@@ -86,6 +117,11 @@ def check_seed(arm, seed, revised):
                 rate(night["after"]["immediate"], 512)
     require(updates == 5100, "expected 2000 fact and 3100 sleep updates per model seed")
     s = cf2["summary"]
+    require(s["prior"] == sum(r["prior"]["SL1"] for r in owners.values()) / 4, "CF2 prior")
+    require(s["immediate"] == sum(r["one"]["after"]["immediate"] for r in owners.values()) / 4,
+            "CF2 immediate")
+    for key, value in s["old"].items():
+        require(value == sum(r["one"]["after"]["old"][key] for r in owners.values()) / 4, key)
     for key in ("SL1", "SL1b", "SL3_newest", "SL3_first"):
         require(s[key] == sum(r["one"]["morning"][key] for r in owners.values()) / 4, key)
     for arm2 in ("replay", "changes"):
@@ -99,6 +135,7 @@ def check_seed(arm, seed, revised):
         require(row["wording"]["ordinary_value"] == row["facts"]["FT1_held_d0"], "wording mismatch")
         for v in row["wording"].values():
             rate(v, 512)
+        routing(read("cg_route_probe", arm, seed), row)
     for variant in (("fresh", "r1") if revised else ("fresh",)):
         data = read(f"cg_stream_check/{variant}", arm, seed)
         require(data["variant"] == variant and len(data["conversation"]["rounds"]) == 5, "stream variant")
@@ -113,7 +150,8 @@ def check_seed(arm, seed, revised):
 
 
 def main():
-    revised = (ROOT / "cg_hold_revision" / "M_s1.json").exists()
+    revised = any((ROOT / "cg_hold_revision").glob("?_s*.json"))
+    require(revised, "missing the registered revision")
     total = sum(check_seed(arm, seed, revised) for arm in ARMS for seed in SEEDS)
     for variant in (("fresh", "r1") if revised else ("fresh",)):
         chat = json.loads((ROOT / "cg_chat" / f"{variant}.json").read_text(encoding="utf-8"))
@@ -121,7 +159,13 @@ def main():
         require(all(r["replies"] == 4 and r["restart"] and r["full_clear"] for r in chat["seeds"]), "chat smoke")
     print(f"Verified {total:,} CF1+CF2 updates, matched starts, counts, owner means, sessions and local smoke tests.")
     if revised:
-        print("Also verified 6,000 supervised gate updates, scoring denominators and paired wording tests.")
+        gui = json.loads((ROOT / "cg_chat" / "viewer.json").read_text(encoding="utf-8"))
+        require(gui["variant"] == "r1" and tuple(r["seed"] for r in gui["seeds"]) == SEEDS, "viewer seeds")
+        for row in gui["seeds"]:
+            require(row["replies"] == 4 and row["dog_reads"] == 2, "viewer turns")
+            for k in ("same_replies", "displayed_words", "observer_unchanged", "restart", "clear", "controls"):
+                require(row[k] is True, k)
+        print("Also verified 6,000 supervised gate updates, paired wording tests, read decisions and viewer checks.")
 
 
 if __name__ == "__main__":

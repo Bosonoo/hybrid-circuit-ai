@@ -1,0 +1,102 @@
+CF3. Fresh CF1 and R1. One model per run. Percentages rounded for display.
+A: M1 M2/control C1 T1/control S1 words/finished S2 in/fresh loops round5 novel 60s
+B: known newest stale kept unknown all8 exact-answers exact-sessions (128 sessions)
+For B the circuit pauses 60 s before question 1. H pauses 1 s. Both get 60 s on A.
+
+M fresh
+M1 A 98.49 68.30 0.00 94.18 51.71 0.00 92.08 100.00 63.19 56.94 2.08 62.50 52.63 68.68
+M1 B 0.00 0.00 0.00 0.00 30.08 0.00 7.52 0.00
+M2 A 98.87 67.92 0.00 95.05 52.99 0.00 94.52 100.00 65.28 68.75 4.17 65.28 59.65 69.06
+M2 B 0.00 0.00 0.00 0.00 57.03 0.00 14.06 0.00
+M3 A 98.87 66.79 0.00 93.04 44.87 0.00 92.05 98.96 63.89 79.17 2.08 60.42 58.77 64.53
+M3 B 0.13 0.00 0.00 0.20 45.70 0.00 11.43 0.00
+M1     PASS [True, True, True] predicted PASS
+M2     PASS [True, True, True] predicted PASS
+C1     PASS [True, True, True] predicted PASS
+T1     FAIL [True, True, False] predicted FAIL
+S1     PASS [True, True, True] predicted PASS
+S2     PASS [True, True, True] predicted PASS
+loops  PASS [True, True, True] predicted PASS
+long   PASS [True, True, True] predicted PASS
+new    PASS [True, True, True] predicted FAIL (wrong prediction)
+pause  PASS [True, True, True] predicted PASS
+known  FAIL [False, False, False]
+newest FAIL [False, False, False]
+stale  PASS [True, True, True]
+kept   FAIL [False, False, False]
+unknown FAIL [False, False, False] predicted FAIL
+all8   FAIL [False, False, False] predicted FAIL
+
+M r1
+M1 A 98.49 68.30 0.00 94.18 51.71 0.00 92.08 100.00 63.19 56.94 2.08 62.50 52.63 68.68
+M1 B 83.72 83.20 0.00 83.98 99.22 32.03 80.37 14.84
+M2 A 98.87 67.92 0.00 95.05 48.72 0.00 94.52 100.00 65.28 68.75 4.17 65.28 59.65 69.06
+M2 B 86.20 89.45 0.00 84.57 99.22 40.62 84.57 24.22
+M3 A 98.87 66.79 0.00 93.04 44.87 0.00 92.05 98.96 63.89 79.17 2.08 60.42 58.77 64.53
+M3 B 85.55 83.98 0.00 86.33 98.44 35.16 80.76 10.94
+M1     PASS [True, True, True] predicted PASS
+M2     PASS [True, True, True] predicted PASS
+C1     PASS [True, True, True] predicted PASS
+T1     FAIL [True, False, False] predicted FAIL
+S1     PASS [True, True, True] predicted PASS
+S2     PASS [True, True, True] predicted PASS
+loops  PASS [True, True, True] predicted PASS
+long   PASS [True, True, True] predicted PASS
+new    PASS [True, True, True] predicted FAIL (wrong prediction)
+pause  PASS [True, True, True] predicted PASS
+known  FAIL [False, True, True]
+newest FAIL [False, False, False]
+stale  PASS [True, True, True]
+kept   FAIL [False, False, False]
+unknown PASS [True, True, True]
+all8   FAIL [False, False, False] predicted FAIL
+Known gains vs fresh: +83.72 +86.20 +85.42 (predicted >=30)
+
+H fresh
+H1 A 99.25 85.66 0.00 95.07 80.77 0.00 94.38 100.00 88.89 96.53 0.52 45.83 72.37 31.32
+H1 B 0.00 0.00 0.00 0.00 80.47 0.00 20.12 0.00
+H2 A 100.00 90.57 0.00 95.78 76.07 0.00 93.39 100.00 88.19 88.89 0.52 61.81 72.37 49.81
+H2 B 0.00 0.00 0.00 0.00 84.77 0.00 21.19 0.00
+H3 A 99.62 89.43 0.00 96.05 79.06 0.00 94.00 100.00 70.14 65.28 2.08 48.61 65.79 47.55
+H3 B 0.00 0.00 0.00 0.00 71.09 0.00 17.77 0.00
+M1     PASS [True, True, True] predicted PASS
+M2     PASS [True, True, True] predicted PASS
+C1     PASS [True, True, True] predicted PASS
+T1     PASS [True, True, True] predicted PASS
+S1     PASS [True, True, True] predicted PASS
+S2     PASS [True, True, True] predicted PASS
+loops  PASS [True, True, True] predicted PASS
+long   FAIL [False, True, False]
+new    PASS [True, True, True] predicted PASS
+pause  FAIL [False, False, False] predicted FAIL
+known  FAIL [False, False, False]
+newest FAIL [False, False, False]
+stale  PASS [True, True, True]
+kept   FAIL [False, False, False]
+unknown FAIL [True, True, False] predicted FAIL
+all8   FAIL [False, False, False] predicted FAIL
+
+H r1
+H1 A 99.25 85.66 0.00 95.07 80.77 0.00 94.38 100.00 88.89 96.53 0.52 45.83 72.37 31.32
+H1 B 97.53 96.48 0.00 98.05 100.00 85.16 67.58 2.34
+H2 A 100.00 90.57 0.00 95.78 71.37 0.00 93.39 100.00 88.19 88.89 0.52 61.81 72.37 49.81
+H2 B 97.40 95.70 0.00 98.24 100.00 86.72 62.01 0.78
+H3 A 99.62 89.43 0.00 96.05 79.06 0.00 94.00 100.00 70.14 65.28 2.08 48.61 65.79 47.55
+H3 B 98.96 99.22 0.00 98.83 100.00 94.53 79.49 13.28
+M1     PASS [True, True, True] predicted PASS
+M2     PASS [True, True, True] predicted PASS
+C1     PASS [True, True, True] predicted PASS
+T1     PASS [True, True, True] predicted PASS
+S1     PASS [True, True, True] predicted PASS
+S2     PASS [True, True, True] predicted PASS
+loops  PASS [True, True, True] predicted PASS
+long   FAIL [False, True, False]
+new    PASS [True, True, True] predicted PASS
+pause  FAIL [False, False, False] predicted FAIL
+known  PASS [True, True, True]
+newest PASS [True, True, True]
+stale  PASS [True, True, True]
+kept   PASS [True, True, True]
+unknown PASS [True, True, True]
+all8   PASS [True, True, True] predicted FAIL (wrong prediction)
+Known gains vs fresh: +97.53 +97.40 +98.96 (predicted >=30)

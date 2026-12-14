@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## F1 — corrections without a subject   2026-12-14 17:32:30 UTC   status: registered
+
+- [Pass marks](round2/pass_marks_F1.txt). A reply about an animal can contain its name and still give the wrong number of legs. I'll keep the old topic metric and add a separate exact test about facts supplied by the user. The two histories differ only in which fact the user just asked about. The unnamed correction and repeat request are identical. Test whether changing only the feedback voltages redirects the correction.
+- No new machinery, labels or memory. Train the language weights inside W1, or inside W1's sole revision if used. Same start rule for all six. Predict familiar short pairs pass, held wording pairs fail. No training before the schedule and examples are locked.
+
 ## W1 — implementation locked   2026-12-14 17:27:23 UTC   status: queued
 
 - [Project](round2/project.py), [practice](round2/project_words.py), [fit](round2/project_fit.py), [test](round2/project_test.py). Two attention readings biased early and late, using each local activity's RMS effect on M1R's learned drawing plan. One 16-row learnable address space. A two-step charge population or GRU can let similarity to earlier activity change the strength of an update. The speaker and drawing readout can use the same sum. Same hand and painting projection as M1R. Train the new links and the original speaker. No extra semantic targets.

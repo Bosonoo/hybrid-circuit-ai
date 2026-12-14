@@ -1,0 +1,73 @@
+F1 | Which fact does an unnamed correction change?
+2026-12-14 17:32:30 UTC before F1 code or scores. W1 is training, E1R running.
+
+Why
+T1 rewards mentioning the right subject. This can include an
+incorrect answer. Now require complete meaningful exchanges with
+a verifiable answer. The original eight personal topics are a
+little world in which the user decides what is true. This is
+a new task with references across turns, not a revision of L1.
+
+Design
+Start the W1 endpoints of the same seed. If the single W1 revision
+is used, wait for it and always take all six of those endpoints
+instead, regardless of its success. No selection. Keep the exact
+architecture, state, clocks, vocabulary, training labels and
+inference rules. Tune only the existing language weights including
+the word embeddings. No helper for pronouns. No new components.
+No answering tool or spelling hook. The answer is emitted freely,
+one word at a time. No previous question or previous answer goes
+back in. History is inside the network.
+
+Each practice example has only messages and full replies. Mix
+ordinary speech and L1R-style practice, new exchanges about a
+previously mentioned fact, and rehearsal of W1 speech. No new
+motor supervision. Practise short unnamed corrections and vague
+requests to repeat the fact. Same turns in the same order for C
+and G within seed, matching active and total parameter counts to
+one percent. All three seeds, last update only. Lock the recipe
+before training. One revision maximum. No extra data downloads.
+
+Marks on every seed separately
+P. 224 or more pairs per seed balanced over all ordered pairs
+   of different topics, values absent from practice, familiar
+   sentence forms. First hear two facts. Hear a question about
+   the first (or in the other history the second). Then the
+   identical correction without a topic, e.g. Actually, it's Nori.
+   Follow with the identical request to say it again, still no
+   topic name. Ask both topics explicitly after ordinary chat.
+   Require >=85% exact corrected acknowledgements, >=85% exact
+   unnamed answers, >=90% each exact updated and unaffected
+   explicit answers. >=70% of PAIRS with the last four fact
+   answers all exact in BOTH histories. Include punctuation.
+B. Repeat P with held tell, question, correction and follow-up
+   forms. Same scores. Templates here are withheld from practice,
+   not independently authored. New invented values for this test.
+D. Repeat P with 24 unrelated intervening messages after the
+   unnamed reply and before the two explicit questions, more than
+   any practised exchange. Same scores on new paired histories.
+V. Before the unnamed correction in P transfer only the main
+   feedback voltages between the two histories, leaving plastic
+   memory, motor state and other variables alone. Expect the next
+   two answers to follow the other history together >=70%, and
+   score >=50 points lower against the original answers than on
+   P. Require P before attributing this to feedback. No exchange
+   during unaltered inference.
+S. Short FT1-4 and erase ("A" in pass_marks_L1.txt), unchanged.
+L. Familiar 30-message audits and fresh withheld phrasings
+   changing questions AND statements. Require L1's B marks on
+   both, including >=64/128 all eight. Also report the old L1R
+   unseen questions, their two-sided companion and exact answers.
+T. M2 and T1 >=50% each and >=3 times their controls. At most 3
+   points lost in M2, paired M2 and T1 versus the starting model
+   of this experiment. Report exact scores as well as mentions.
+   This does not replace checking loss since the original
+   pre-memory checkpoint. That earlier comparison stays visible.
+R. Report the retained M1R, J1R and W1 marks. Require W1 R, >=80%
+   whole pictures on M1R's new requests and no more than 5 points
+   loss on both outputs together for W1 direct or either branch
+   of W1 familiar conditional edits compared with the starting
+   model. No hand-only scores substituted.
+Predictions. C and G pass S and T. C passes P and V but misses B,
+D, L and R. G passes P and D but misses B, V, L and R. No claim of
+a domain-general reasoning advantage on any of these panels.

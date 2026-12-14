@@ -1,0 +1,119 @@
+PASS MARKS AND PREDICTIONS: CL1, a language circuit with a loop (circuit_lang.py, talk_world.py)
+Written Tuesday 15 December 2026, 9:44 am Sydney time (14 December, 22:44 UTC), by Claude (an AI assistant made by
+Anthropic). Both scripts exist and their selftests pass (commit c2f2659 and the commit that carries this file). No
+network has been trained on this text. The only thing run so far is the selftest: K3's and H3's arithmetic checked
+on the cups game's lanes, four updates an arm at a learning rate of 0.000000001 to time them, and one update of a
+tiny network of each arm on eight readers to check that the learning signal arrives.
+CS4 (the hold switch on the cups game) is still running as this is written. I have seen practice-log lines from it
+(two cups runs at update 1,800 of 6,000, both under a loss of 0.05) and no test result.
+
+WHY
+The owner asked at 8:52 am for bold steps on the circuit's reasoning and language, toward real back-and-forth talk.
+Re-reading the language code for this, one thing stood out. The language core the project has (scaling_check.py's
+L2LM, and L2-dt after it) has no loop in it at all. layered.py says so of its layer: "driven ONLY by nodes below it
+(zero intra-layer feedback)". Every cell is fed from the cells under it, and all it remembers is the charge its
+capacitor has not yet leaked. That is why told facts had to live beside the circuit, in a notebook and a copy path,
+and why the plan's gaps table has the circuit behind on exactly the things that need a held state.
+The cups game work (CS1 to CS2i) was about that missing part: a loop that holds state. It found one that learns
+(K3: tied links read through centred gates), and CS4 is testing a switch that lets a looped cell keep its charge.
+Neither has ever been given text. This test gives the loop text: one circuit, one character a beat, no notebook
+and no copy path, that has to keep what it is told inside its own voltages and answer from them.
+
+THE TEXT (talk_world.py; made by rule, nothing downloaded, no teacher model)
+Short typed sessions of "Q: ...", "A: ..." turns in a small world. The person tells things (their dog's name,
+where they live, how many apples they have, which cup the ball is under, who is in which room, whether the light is
+on), changes them (a correction, a swap of two cups, someone walking to another room, getting or losing some, a
+press of the switch), and asks about them. Sometimes the companion asks back ("I have a dog." "What is your dog's
+name?" "Rex."). Every reply follows from what the session has said, so a reply is exactly right or it is not. A
+question about something the session has not told is answered "I don't know.". An independent reading of the
+questions alone gives every reply in 400,000 characters of it (selftest).
+A reply counts as right only if every character of it, and the newline that ends it, is the arm's first choice.
+  practice   sessions of 6 to 20 turns; 64 readers, each its own endless run of sessions; a seed's text is the same
+             for every arm.
+  fresh      test sessions like practice's, from another seed: 64 readers x 32,000 characters, 11,602 questions
+             about things told (fact 2,851; cups 1,822; place 2,436; count 2,548; light 1,945) and 3,252 about
+             things not told. 46% of the told questions come before any change; 6% after four or more.
+  long       sessions of 30 to 48 turns, never practised: 13,340 told questions, 28% after four or more changes,
+             12% eleven or more turns after the thing was last spoken of.
+The same two test texts for every arm and seed.
+
+THE ARMS (each about 1,000,000 trained numbers; three seeds)
+  TL    K3 at language size: 128 input cells that see the character, one looped layer of 485 cells with tied links
+        (one g and two t's a link) read through centred gates with one learned sharpness a cell, 61 output cells.
+        999,167 numbers. The arithmetic is K3's, small step for small step: with K3's numbers it gives K3's answers
+        on the cups game's lanes to 0.00003 of answers up to 4.3 (selftest 1). It is arranged so that the big
+        products are made once a beat.
+  TH    TL with CS4's hold switch on every looped cell: 368 looped cells, 998,749 numbers. With CS4's H3's numbers
+        it gives H3's answers (selftest 1); with every switch open it is the TL with the same numbers (selftest 2).
+  GRU   lang/baselines.py's GRULM, one layer of 537 units, 999,418 numbers.
+  L2    scaling_check.py's L2LM, the present language core, width 175, 1,003,971 numbers, with no notebook and no
+        copy path. It is here to show what the cascade does when it has only itself.
+Choices fixed before any run, with nothing to back them but judgment:
+  - 128 input cells (the cups game had 32 for 5 lanes; text has 61 characters).
+  - The input cells' gate gain is the cups game's, 68. K3's rule (30.4 times the root of the number of lanes) would
+    give 237 for 61 characters. With one lane on at a time an input cell's swing does not shrink as lanes are
+    added, and at 237 the gates would start so hard on or off that no learning signal passed them.
+  - The looped cells' gate gain follows K3's rule (30.4 times the root of their sources: 753 for TL, 677 for TH).
+  - Starting values as K3's: three passes that centre every gate on its cell's own mean voltage, here on 64
+    readers' first 64 characters of the seed's practice text. The switches start as in CS4 (mostly open).
+  - Size 1,000,000: small enough to run twelve networks in an evening on one card. The project's text runs were
+    2 to 28 million.
+
+PRACTICE
+6,000 updates of 64 readers x 256 characters (98 million characters, about 156,000 sessions). Adam, a cosine from
+the starting rate to a tenth of it, gradients clipped at 1. The state is carried from update to update and never
+reset, for every arm, because a session's replies depend on everything in it. L2 keeps F2's habit of two or four
+small steps a character, drawn at each update. Practice may use the two beat functions compiled by PyTorch (the
+same arithmetic in fewer GPU calls; they agree with the functions as written to 0.0006 on answers, selftest 8).
+Every test and the typed session are run with the functions as written.
+THE PILOT, part of this design: seed 7, which is never marked. The first 600 updates of the full schedule at
+  TL and TH: 0.008, 0.02 and 0.05      GRU: 0.002 and 0.005      L2: 0.02 and 0.05
+An arm's marked runs use the rate with the lowest practice loss over its updates 501 to 600. (F2c found the
+cascade better at 0.02 than at 0.008 or 0.003, and 0.02 was the highest it tried; K3 was trained at 0.02.)
+No other setting is chosen by looking at results.
+
+MARKS (each on every one of seeds 1-3; fresh sessions, questions about things told, unless said)
+  L1   A looped circuit keeps what it is told: the better of TL and TH is right on 80% or more.
+  L2   The loop is what does it: TL and TH are each 25 points or more above L2.
+  L3   The hold switch helps language: TH is 5 points or more above TL.
+  L4   Near the GRU: TH is within 10 points of the GRU, or above it.
+  L5   Long sessions: TH is right on 60% or more of the long test's told questions.
+Reported, not marked: bits a character; the other kinds of reply (told-and-echoed, "Okay.", "I don't know.",
+politeness); told questions by thread, by the number of changes and by the gap in turns, fresh and long; fresh with
+the loop cut; seconds an update; and one fixed session of fifteen lines typed to seed 1 of each arm, with its
+replies as it gives them.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  L1 55%    L2 70%    L3 55%    L4 40%    L5 35%
+My guesses for the told questions on fresh sessions: GRU 92%, TH 80%, TL 60%, L2 30%; on long sessions: GRU 80%,
+TH 60%, TL 40%, L2 20%.
+What I am least sure of: whether one million numbers and 98 million characters are enough for any arm, the GRU
+included, since several names have to be held letter for letter; and whether a loop that was only ever trained
+across 32 beats learns across 256.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. L1 passes: the looped circuit becomes the candidate language core for v1 in place of the cascade, and what it
+   is told can live in the circuit. Next: the same network on real text (stories and dialogue, which need the
+   owner's yes to a download) together with this text, and a way to type to it.
+2. L1 fails and L2 passes: the loop helps and is not enough at this size and practice. The tables by thread, changes
+   and gap say what it cannot hold; the next step is built on that and registered on its own.
+3. L2 fails: the loop is not what limits the circuit on this text. Say so plainly; look at the input side first.
+4. L3 fails: the hold switch is not worth its numbers for language at this size. TL is the candidate, and the
+   switch stays a thing for holding state in the planner and the hand, if CS4 keeps it at all.
+5. L4 and L5 say how far there is still to go; they do not change what is built next.
+6. If the GRU is itself under 80%, the text is too hard for this size and practice for any arm. Then L1 and L5
+   cannot be read as a verdict on the circuit, and I say that first.
+One revision is declared and no other: if L1 fails and the better circuit arm's practice loss over its last 500
+updates is more than 0.005 bits under its loss over the 500 before (it is still learning), TL, TH and the GRU may
+each be given 6,000 more updates from where they stopped, at the same rates, reported as a revision beside the
+first result.
+
+WHAT THIS DOES NOT TEST
+This is a small made-up world with a few dozen sentence patterns. Passing shows that the circuit can keep and
+change what it is told and answer from it in words. It does not show open conversation, new wording, or anything
+about stories; those need real text. It also does not test the hand, the eye or the planner.
+
+COST
+On the rented machine (USD 0.138 an hour): the pilot, ten short runs, about 15 minutes; the twelve marked runs,
+TL about 18 minutes a run and TH about 28 when alone on the card (0.18 and 0.28 s an update, compiled), L2 about 21,
+the GRU about 1, run three at a time: about two hours in all, about 35 cents.

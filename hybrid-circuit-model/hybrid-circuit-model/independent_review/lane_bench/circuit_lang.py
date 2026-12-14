@@ -22,12 +22,16 @@ usage (from lane_bench/):
   python -I -B -u circuit_lang.py check
   python -I -B -u circuit_lang.py run --arm TH --seed 1 [--lr 0.02]
   python -I -B -u circuit_lang.py run --arm TH --seed 7 --lr 0.05 --tag pilot --stop 600
+  python -I -B -u circuit_lang.py pilot [--jobs 4]     the ten pilot runs, then the rates the marked runs use
+  python -I -B -u circuit_lang.py all [--jobs 4]       the twelve marked runs, then the digest
   python -I -B -u circuit_lang.py digest
   python -I -B -u circuit_lang.py say --arm TH --seed 1
 """
 import argparse
 import json
 import math
+import os
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -57,7 +61,9 @@ TARGET = 1_000_000                                           # trained numbers a
 N_IN = 128                                                   # input cells
 A_GAIN = c2c.GAIN_K * math.sqrt(5)                           # the input cells' gate gain: the cups game's (5 lanes)
 B, L, UPDATES = 64, 256, 6000                                # 64 readers, 256 characters an update
-LR = dict(TL=0.02, TH=0.02, GRU=0.002, L2=0.02)              # starting rates; the pilot may change them (MARKS)
+LR = dict(TL=0.02, TH=0.02, GRU=0.002, L2=0.02)              # starting rates if there has been no pilot
+PILOT_SEED, PILOT_STOP = 7, 600
+PILOT_RATES = dict(TL=(0.008, 0.02, 0.05), TH=(0.008, 0.02, 0.05), GRU=(0.002, 0.005), L2=(0.02, 0.05))
 CAL_B, CAL_T, CAL_FROM, CAL_PASSES = 64, 64, 16, 3
 OPEN_ARG = 2.0
 TEST_B, TEST_CHARS, BENCH_SEED = 64, 32_000, 7
@@ -133,15 +139,16 @@ def _beat_plain(vc, G, kC, m):
     return v[:, -1], 0.5 * (torch.cat([vc[:, None, :], v[:, :-1]], 1) + v)
 
 
-COMPILED = {}
+FAST = dict(on=False)
 
 
 def fast(on=True):
-    """Have PyTorch compile the two beat functions (the same arithmetic, fused into fewer GPU calls). Off by default;
-    the selftest times both and checks that they agree."""
-    COMPILED.clear()
-    if on:
-        COMPILED.update(beat=torch.compile(_beat), hold=torch.compile(_beat_hold))
+    """Have PyTorch compile the two beat functions (the same arithmetic, fused into fewer GPU calls), or go back to
+    them as written. Off by default. Practice may use it; every test and typed session is run with it off. The
+    selftest times both and checks that they agree."""
+    if on and "beat" not in FAST:
+        FAST.update(beat=torch.compile(_beat), hold=torch.compile(_beat_hold))
+    FAST["on"] = bool(on)
 
 
 class LoopLM(nn.Module):
@@ -250,7 +257,7 @@ class LoopLM(nn.Module):
             UA = UA.unbind(1)                                # on the way back
         gk = self.c_kgain * self.c_sharp.clamp(-2.0, 2.0).exp()
         gc = self.c_centre
-        beat, beat_hold = COMPILED.get("beat", _beat), COMPILED.get("hold", _beat_hold)
+        beat, beat_hold = (FAST["beat"], FAST["hold"]) if FAST["on"] else (_beat, _beat_hold)
         for t in range(T):
             if not self.hold and not self.cut:
                 vc, mid = beat(vc, GA[t], W2r, reg_rest, kC, gk, gc)
@@ -385,7 +392,15 @@ def test_text(turns):
 
 def right_chars(arm, ids, chunk=L):
     """For every reader and position, whether the arm's first choice for the next character is the next character;
-    and the bits a character it pays. ids: (B, n + 1)."""
+    and the bits a character it pays. ids: (B, n + 1). Always with the beat functions as written."""
+    was, FAST["on"] = FAST["on"], False
+    try:
+        return _right_chars(arm, ids, chunk)
+    finally:
+        FAST["on"] = was
+
+
+def _right_chars(arm, ids, chunk):
     dev = arm.dev
     X = torch.from_numpy(ids.astype(np.int64)).to(dev)
     n = X.shape[1] - 1
@@ -393,9 +408,10 @@ def right_chars(arm, ids, chunk=L):
     bits, st = 0.0, arm.start(X.shape[0])
     with torch.no_grad():
         for i in range(0, n, chunk):
-            x, y = X[:, i:i + chunk], X[:, i + 1:i + chunk + 1]
+            j = min(i + chunk, n)
+            x, y = X[:, i:j], X[:, i + 1:j + 1]
             lg, st = arm.run(x, st)
-            ok[:, i:i + chunk] = lg.argmax(-1) == y
+            ok[:, i:j] = lg.argmax(-1) == y
             bits += float(F.cross_entropy(lg.reshape(-1, V), y.reshape(-1), reduction="sum")) / LN2
     return ok.cpu().numpy(), bits / (X.shape[0] * n)
 
@@ -455,6 +471,7 @@ def say(arm, lines, max_len=80):
     newline. The state runs on from line to line, as in a session."""
     dev, out = arm.dev, []
     st = arm.start(1)
+    was, FAST["on"] = FAST["on"], False
     with torch.no_grad():
         for q in lines:
             ids = torch.from_numpy(tw.encode(f"Q: {q}\nA: ").astype(np.int64)).to(dev)[None]
@@ -466,6 +483,7 @@ def say(arm, lines, max_len=80):
                 nxt = int(lg[0, -1].argmax())
             lg, st = arm.run(torch.tensor([[0]], device=dev), st)
             out.append(tw.decode(reply))
+    FAST["on"] = was
     return out
 
 
@@ -548,6 +566,54 @@ def run(arm_name, seed, dev, lr0=None, updates=UPDATES, tag="", stop=None):
     print(f"[{name}] {tail}", flush=True)
 
 
+def pilot_table():
+    """Each pilot run's practice loss over its updates 501-600, and the rate each arm's marked runs use: the one
+    with the lowest. A run that stopped early does not count."""
+    rows, pick = [], {}
+    for a in ARMS:
+        best = None
+        for lr in PILOT_RATES[a]:
+            p = OUT / f"pilot{a}_s{PILOT_SEED}_lr{lr:g}.json"
+            if not p.exists():
+                continue
+            r = json.loads(p.read_text())
+            done = r["updates"] == PILOT_STOP
+            bits = r["log"][-1]["bits"] if done else float("inf")
+            rows.append((a, lr, bits, r["updates"], r["seconds"]))
+            if done and (best is None or bits < best[0]):
+                best = (bits, lr)
+        if best:
+            pick[a] = best[1]
+    return rows, pick
+
+
+def launch(specs, jobs, fast_on=True):
+    """Run `run` once for each (arm, seed, rate, tag, stop) in its own process, `jobs` at a time."""
+    (OUT / "logs").mkdir(parents=True, exist_ok=True)
+    todo, live, bad = list(specs), [], 0
+    print(f"{time.strftime('%H:%M:%S')} {len(todo)} runs to do, {jobs} at a time", flush=True)
+    env = dict(os.environ, OMP_NUM_THREADS="2", MKL_NUM_THREADS="2")
+    while todo or live:
+        while todo and len(live) < jobs:
+            a, s, lr, tag, stop = todo.pop(0)
+            name = f"{tag}{a}_s{s}" + (f"_lr{lr:g}" if tag else "")
+            log = open(OUT / "logs" / f"{name}.log", "w")
+            cmd = [sys.executable, "-I", "-B", "-u", str(HERE / "circuit_lang.py"), "run", "--arm", a, "--seed", str(s),
+                   "--lr", str(lr)] + (["--tag", tag, "--stop", str(stop)] if tag else []) + \
+                  (["--fast"] if fast_on and a in ("TL", "TH") else [])
+            live.append((subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT, env=env, cwd=str(HERE)), log, name))
+        time.sleep(5)
+        for item in list(live):
+            p, log, name = item
+            if p.poll() is not None:
+                log.close()
+                live.remove(item)
+                bad += p.returncode != 0
+                print(f"{time.strftime('%H:%M:%S')} ended rc={p.returncode} {name}; {len(todo)} waiting, {len(live)} "
+                      f"running", flush=True)
+    print(f"{time.strftime('%H:%M:%S')} all ended; {bad} with a non-zero return code", flush=True)
+
+
 def load(arm_name, seed, dev):
     X = tw.readers(seed, B, CAL_T + 1)
     arm = Arm(arm_name, seed, dev, cal=torch.from_numpy(X[:CAL_B, :CAL_T].astype(np.int64)))
@@ -561,7 +627,7 @@ def digest():
     for p in sorted(OUT.glob("*_s?.json")):
         r = json.loads(p.read_text())
         res[(r["arm"], r["seed"])] = r
-    pilots = [json.loads(p.read_text()) for p in sorted(OUT.glob("pilot*_lr*.json"))]
+    prow, ppick = pilot_table()
     lines = [f"CL1 (circuit_lang.py; {MARKS}): a language circuit with a loop, on talk_world.py's typed conversations.",
              f"TL: K3 at language size. TH: TL with a hold switch. GRU: one layer. L2: the present language core without "
              f"its notebook. Each about {TARGET:,} trained numbers; {UPDATES:,} updates of {B} readers x {L} characters.",
@@ -571,11 +637,12 @@ def digest():
              f"{tw.PRACTICE_TURNS[1]} turns); 'long': sessions of {tw.LONG_TURNS[0]}-{tw.LONG_TURNS[1]} turns, never "
              f"practised; 'cut': fresh, with the loop cut. 'bits': bits a character on fresh.",
              ""]
-    if pilots:
-        lines.append("The pilot (seed 7, not marked): practice bits a character over the last 100 updates, by starting rate")
-        for r in pilots:
-            lines.append(f"  {r['arm']:4s} lr {r['lr']:<6g} {r['log'][-1]['bits']:.4f}  ({r['updates']} updates, "
-                         f"{r['seconds'] / max(r['updates'], 1):.3f} s/update)")
+    if prow:
+        lines.append(f"The pilot (seed {PILOT_SEED}, not marked): practice bits a character over updates {PILOT_STOP - 99}-"
+                     f"{PILOT_STOP} of the full schedule, by starting rate; '*' is the rate the arm's marked runs use")
+        for a, lr, bits, upd, sec in prow:
+            lines.append(f"  {a:4s} lr {lr:<6g} {bits:.4f}{' *' if ppick.get(a) == lr else '  '}  ({upd} updates, "
+                         f"{sec / max(upd, 1):.3f} s/update)")
         lines.append("")
     lines.append("arm  seed    lr  numbers  size   bits | fresh: told not-told  tell change | long: told not-told |   cut "
                  "| s/update")
@@ -616,6 +683,17 @@ def digest():
               f"  L4  near the GRU: TH {th} is within 10 points of the GRU {gru} or above it: "
               f"{word(pair(th, gru, lambda a, b: a >= b - 10.0))}",
               f"  L5  long sessions: TH {got('TH', 'long')} is 60% or more: {word(full(got('TH', 'long'), lambda x: x >= 60.0))}"]
+    if len(gru) == len(SEEDS):
+        lines.append(f"  Rule 6: the GRU is {'under 80% on a seed: the text is too hard at this size for any arm, and L1 and L5 are not a verdict on the circuit' if min(gru) < 80.0 else '80% or more on every seed: rule 6 does not apply'}.")
+    still = []
+    for a in ("TL", "TH"):
+        for s in SEEDS:
+            if (a, s) in res and len(res[(a, s)]["log"]) >= 10:
+                b = [row["bits"] for row in res[(a, s)]["log"]]
+                still.append((a, s, round(float(np.mean(b[-10:-5]) - np.mean(b[-5:])), 4)))
+    if still:
+        lines.append(f"  For the declared revision: practice bits over the 500 updates before the last 500, less the last "
+                     f"500 (arm, seed, fall): {still}")
     samp = [(a, s, res[(a, s)]["sample"]) for a in ARMS for s in SEEDS if (a, s) in res and s == 1]
     if samp:
         lines += ["", "A session typed to seed 1 of each arm (the line typed; the right reply; each arm's reply)"]
@@ -807,7 +885,7 @@ def check(dev):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["check", "run", "digest", "say"])
+    ap.add_argument("cmd", choices=["check", "run", "pilot", "all", "digest", "say"])
     ap.add_argument("--arm", choices=ARMS)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--lr", type=float, default=None)
@@ -816,6 +894,7 @@ def main():
     ap.add_argument("--stop", type=int, default=None)
     ap.add_argument("--cpu", action="store_true")
     ap.add_argument("--fast", action="store_true", help="compile the beat functions")
+    ap.add_argument("--jobs", type=int, default=4)
     a = ap.parse_args()
     dev = "cuda" if torch.cuda.is_available() and not a.cpu else "cpu"
     if dev == "cuda":
@@ -827,6 +906,21 @@ def main():
         sys.exit(0 if check(dev) else 1)
     elif a.cmd == "run":
         run(a.arm, a.seed, dev, a.lr, a.updates, a.tag, a.stop)
+    elif a.cmd == "pilot":
+        launch([(arm, PILOT_SEED, lr, "pilot", PILOT_STOP) for arm in ("TL", "TH", "L2", "GRU")
+                for lr in PILOT_RATES[arm]], a.jobs)
+        rows, pick = pilot_table()
+        for row in rows:
+            print("  %s lr %g: %.4f bits (%d updates, %.0f s)" % row, flush=True)
+        (OUT / "rates.json").write_text(json.dumps(pick))
+        print(f"rates for the marked runs: {pick}", flush=True)
+    elif a.cmd == "all":
+        pick = json.loads((OUT / "rates.json").read_text())
+        assert set(pick) == set(ARMS), "the pilot has not chosen a rate for every arm"
+        todo = [(arm, s, pick[arm], "", None) for arm in ("TH", "TL", "L2", "GRU") for s in SEEDS
+                if not (OUT / f"{arm}_s{s}.json").exists()]
+        launch(todo, a.jobs)
+        digest()
     elif a.cmd == "say":
         arm = load(a.arm, a.seed, dev)
         for q, r in zip(SAMPLE, say(arm, SAMPLE)):

@@ -1,0 +1,31 @@
+Local circuit viewer — engineering and smoke checks only
+Registered 2026-12-14 08:17:55 UTC before implementing or trying the viewer.
+
+Give the owner a local way to see what was stored and which field was
+requested. One frozen CF1-R1 M model at a time. No output replacement,
+input transformation beyond the original chat framing and whitespace
+trim, alternative model, remote service, transcript files or desktop
+control. Always start with empty state. The eight words shown in the
+viewer are decoded from the internal state after a reply. They are never
+used as inputs. The selected field is read at the answer boundary.
+
+Use the existing laptop environment with the 4.8 GiB limit, seeds 1, 2,
+3 one at a time. In a hidden window, exercise the same exchange and
+one-second gaps as pass_marks_cg_chat.txt. Compare each displayed reply
+directly with cg_chat.Conversation on the same seed and inputs, loaded
+separately. Publish no prompts or replies from live use. The check may
+store only synthetic pass counts, timings and booleans.
+
+Technical marks for every seed
+V1. Same four replies as the console. Read the declared words directly
+from the circuit. Testing missing, filled, overwritten and cleared fields
+must show correct values, without altering any tensor or random state.
+V2. Restart preserves all memory tensors exactly and clears transients.
+Clear everything must yield the complete initial state and an empty view.
+V3. Example controls fill the input without sending. Send, restart, clear
+and close work from the UI. Input and destructive controls stay disabled
+during the model step. The window is usable at its documented minimum size.
+Check code paths and widget geometry without screenshots or personal data.
+Predict V1, V2, V3 pass. For the familiar example expect the dog field
+read twice and Rex then Max displayed. This cannot change any CF1–CF4
+verdict. No model revisions. Fix and repeat UI checks if needed.

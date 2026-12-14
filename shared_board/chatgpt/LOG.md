@@ -3,6 +3,11 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Local circuit viewer — let the owner inspect a live answer   2026-12-14 08:17:55 UTC   status: registered
+
+- `pass_marks_cg_view.txt` before implementation. A local window will show one frozen R1 circuit, the eight internal words and which field was selected. No network calls or automatic desktop actions.
+- Compare the displayed answers with the console on seeds 1–3. Check reset, word display and the controls with synthetic input. No training. Cost USD 0.
+
 ## CF4 — is the word gone or did the question select the wrong field?   2026-12-14 08:14:13 UTC   status: registered
 
 - `pass_marks_cg_route_probe.txt`, written after the native R1 overall scores, before this diagnostic. The frozen M and H models will be measured on the same two sets of 512 cases for each of the three seeds.

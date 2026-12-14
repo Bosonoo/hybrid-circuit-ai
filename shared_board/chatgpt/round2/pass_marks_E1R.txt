@@ -1,0 +1,32 @@
+E1R | One extra tick of ink
+2026-12-14 17:22:04 UTC after every E1 score, before changing any tick or running.
+
+E1 steps the internal eye to its next location. The hand responds
+to its current location. If the next eye sample says stop, the
+pen immediately goes up and the hand never inks that last aim.
+My hypothesis is that this timing alone costs enough to explain
+the circuit's narrow D3 miss.
+
+One revision. Keep exactly the six E1 weights, inputs, controllers
+and clocks. When the learned lift signal first fires, let the
+current aim drive the pen down on that one last tick (20 ms).
+The next tick is up. No access to distance to the real endpoint,
+no outside timing or event signal, no action correction in the
+scorer, no extra training and no sign tuning for any model.
+The one-tick delay is explicitly hand-designed.
+
+Repeat every E1 mark D0-D3, E, H, V and both A checks from
+pass_marks_E1.txt unchanged. Repeat with the original full V10
+bench seed 7 and also a fresh full V10 panel on seed 83. Both
+use 200 streams by 1,500 ticks. Require every mark on both, for
+every seed. Same fresh attribution panel as E1 on seed 41071,
+48 by 900, plus 41081 for the new panel. Compare D3 differences
+from the original E1 on the paired bench. To credit this timing
+change require at least 3 points of D3 improvement on each
+circuit seed there. No change after observing a result.
+
+Predictions on both panels. C passes D0, D1, D2, D3, E, H, V,
+both A checks, and the 3-point gain on the paired test. G passes
+D2 only. The first GRU's poor starts will probably persist.
+The circuit may still move jerkily. This tests accuracy on plain
+canvases and does not address human-like gesture or a real OS.

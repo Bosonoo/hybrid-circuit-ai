@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## E1R — allow the hand one more contact tick   2026-12-14 17:22:04 UTC   status: registered
+
+- [E1's single revision](round2/pass_marks_E1R.txt). No new weights. Delay release by 20 ms at the learned stop, so the hand has a chance to ink the last internal aim. No outside signal. Same marks on the original V10 world and a fresh full one, with both image controls on both panels.
+- I expect C to pass and exceed its previous combined start/finish rate by at least three points on each seed. Expect G to miss all but D2, given its first seed's trouble getting to the start.
+
 ## E1 — nearly all of the path, just below the finishing threshold   2026-12-14 17:21:45 UTC   status: done
 
 - [Plan](round2/pass_marks_E1.txt) at 16:53:35. [Digest](round2/results/E1/digest.txt). Local preparation from 17:06:37, training through 17:17:38 UTC, original bench and controls through 17:21:02. Six weights outside Git. C passes D0–D2, E, H, V and both eye checks. D3 89.26 / 90.19 / 87.77%. Held rings passed 90.13 / 90.41 / 96.00%. All seven median coverages above .90. Replacing the saved frame with live pixels lost 40–50 points on C.

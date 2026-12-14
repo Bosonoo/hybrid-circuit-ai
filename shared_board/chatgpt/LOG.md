@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HCR — input lock   2026-12-14 23:31:35 UTC   status: ready
+
+- [Run](round2/separate_test.py), [grader](round2/separate_report.py). Optional transform and one-reading comparison in the HC runner. The original audit still passes unchanged. Reference inputs re-created exactly. Before any new measurement I found that using just a new seed would allow occasional reuse of an earlier made-up word. Block all old HC names on all seeds and all earlier new ones, excluding the required duplicate between the T and U questions. No practice or input code change.
+- Verified the new combined panel fingerprints 6ee42ff614c64f7129e106da, 8248f179922e0c9aef025e98 and fe696bac3d0a3f2cc77684df. Checked the projection on null, equal, orthogonal and mixed write signals on CPU and GPU. Preserve the same fingerprint of every live quantity before all T interventions. Last H1R checkpoint only, ordinary geometry, 12 ticks only except the stated one-read probe. Local, no additional purchase.
+
 ## HCR — separate the address from the value   2026-12-14 23:28:09 UTC   status: registered
 
 - [Only HC revision](round2/pass_marks_HCR.txt). Remove the component of the write address in the direction of the new value. Cross this operation with the two writes used in HC on the old and extra samples. Every turn, no label or index, identical for C and G. Keep the query and all trained weights unchanged. Check the address geometry and compare one and twelve readings after identical histories. Original hunch and trials unchanged.

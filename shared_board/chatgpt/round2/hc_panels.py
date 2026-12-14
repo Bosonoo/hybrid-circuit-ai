@@ -12,12 +12,12 @@ SALT = 18723653
 PANELS = dict(D=1,T=3,X=6,M=3,W=3,U=3,P=3)
 
 
-def prepare(kind,seed,d,c):
+def prepare(kind,seed,d,c,salt=SALT):
     if kind=="P":
-        rows,want,view,proof = stories("D",seed,d,c,SALT+1)
+        rows,want,view,proof = stories("D",seed,d,c,salt+1)
         return rows,want,view,proof,None
     depth = PANELS[kind]
-    rng = np.random.default_rng([SALT,ord("T" if kind=="U" else kind),seed])
+    rng = np.random.default_rng([salt,ord("T" if kind=="U" else kind),seed])
     tell,ask,go = TEST if kind=="W" else (LINK,QUERY,ACTION)
     used = vocabulary(d,c)
     pick = lambda x:x[rng.integers(len(x))]

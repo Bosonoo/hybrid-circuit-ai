@@ -29,12 +29,13 @@ def bounds(x):
     return dict(max=float(a.max()),median=float(np.median(a)),mean=float(a.mean()))
 
 
-def offline(signal,base,links,swaps,floor):
+def offline(signal,base,links,swaps,floor,transform=None):
     # A second calculation in float64, never used to answer anything.
     def replay(data):
         p,m = (x.double() for x in base)
         for k,v,g in data:
-            x = k.double().unsqueeze(2)
+            raw = k.double() if transform is None else transform(k.double(),v.double())
+            x = raw.unsqueeze(2)
             z = p.bmm(x)
             rate = .025/g.double().clamp_min(1e-100).unsqueeze(-1)
             transpose = x.transpose(1,2)
@@ -60,6 +61,8 @@ def offline(signal,base,links,swaps,floor):
             matched[name] = bounds((x-y[rows[:,None],cols]).abs().amax(2))
         out["aligned"] = matched
         k,v,g = [torch.stack(values,1) for values in zip(*signal)]
+        if transform is not None:
+            k = transform(k,v)
         def inner(x):
             return bounds((x[rows,a]*x[rows,b]).sum(1))
         out["two_meanings"] = dict(key_dot=inner(k),value_dot=inner(v),
@@ -86,7 +89,7 @@ def assess(sound,ended,action,view,want):
     return out
 
 
-def run(agent,kind,batch,method):
+def run(agent,kind,batch,method,transform=None,one=False):
     floor = METHODS[method]
     rows,want,view,proof,swaps = batch
     columns = list(map(list,zip(*rows)))
@@ -101,9 +104,10 @@ def run(agent,kind,batch,method):
     parity = []
     def operation(k,v,g,links):
         records.append((k,v,g))
-        x = update(k,v,g,links,floor)
+        direction = k if transform is None else transform(k,v)
+        x = update(direction,v,g,links,floor)
         if not floor:
-            reference = advance(k,v,g,links)
+            reference = advance(direction,v,g,links)
             parity.extend([(u==r).all() for u,r in zip(x,reference)])
         return x
     result = {}
@@ -115,17 +119,33 @@ def run(agent,kind,batch,method):
             for i in (0,1):
                 samples["statements"][i].append([texts[i*N],sound[i*N],bool(done[i*N])])
         assert len(records)==len(columns)-2
-        result["analysis"] = offline(records,base,live.links,swaps,floor)
+        result["analysis"] = offline(records,base,live.links,swaps,floor,transform)
         q,go = columns[-2:]
         rgb = view.raster(np.ones((B,3),bool),dev)
-        for intervention in (("full","donor","erase") if kind=="T" else ("full",)):
+        controls = ["full","donor","erase"] if kind=="T" else ["full"]
+        if kind=="T" and one:
+            controls.append("one")
+            assert agent.net.budget==12
+        if "one" in controls:
+            def current():
+                return digest(dict(live._asdict(),hand_position=pos))[:32]
+            result["before"] = current()
+        for intervention in controls:
+            if "one" in controls:
+                assert result["before"]==current()
             state = live
             if intervention=="donor":
                 state = live._replace(coupling=live.coupling.roll(N,0))
             if intervention=="erase":
                 state = live._replace(coupling=torch.zeros_like(live.coupling))
-            passed,at,sound,done,first = speak(agent,q,state,pos)
-            _,_,response,complete,last = speak(agent,go,passed,at,rgb,MOTION)
+            budget = agent.net.budget
+            try:
+                if intervention=="one":
+                    agent.net.budget = 1
+                passed,at,sound,done,first = speak(agent,q,state,pos)
+                _,_,response,complete,last = speak(agent,go,passed,at,rgb,MOTION)
+            finally:
+                agent.net.budget = budget
             targets = np.roll(want,N) if intervention=="donor" else want
             a = last.cpu().numpy()
             stats = assess(sound,done,a,view,targets)
@@ -138,9 +158,12 @@ def run(agent,kind,batch,method):
             samples["turns"][intervention] = [dict(question=q[i],reply=sound[i],ended=bool(done[i]),
                 move=go[i],ack=response[i],complete=bool(complete[i]),expected=SAY[targets[i]],
                 xy=view.xy[i].tolist(),path=a[i,:,:2].astype(float).round(3).tolist()) for i in (0,N)]
+        if "one" in controls:
+            result["after"] = current()
+            assert result["after"]==result["before"]
     assert associations.advance is advance
     if not floor:
-        assert len(parity)==2*(len(columns)+(4 if kind=="T" else 0))
+        assert len(parity)==2*(len(columns)-2+2*len(controls))
         assert torch.stack(parity).all().item()
         result["parity"] = len(parity)
     result.update(ack=ack,ack_n=B*(len(columns)-2))

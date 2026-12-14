@@ -1,0 +1,65 @@
+N1 | Can learning from the circuit's own state survive a weights-only restart?
+2026-12-14 15:18:23 UTC before implementation, while L1R trains. Use all six L1R
+mixed endpoints regardless of result. No selection by owner or seed.
+
+Separate questions
+The earlier CF2 practised the correct answers at night. The running state
+already contains information about its day. Can the circuit distil that
+into slow synapses without anyone labelling what it ought to remember?
+Keep this separate from restoring the actual state, and from an unchanged
+original model. The proposed slow weights are extra learned capacity.
+
+C and G as in L1R. Add exactly the same static projection to each bank,
+initialized to zero. Before fast writes, predict a prior for that bank
+from its own current learned key. The features are the normalized squared
+positive and negative parts of the 32 key signals. There are 64 x 1089
+learnable slow connections per bank, shared across owners in the design
+but trained afresh for each synthetic owner. Read slow + fast together.
+The fast delta rule still writes the discrepancy. One state transition,
+no saved answer slots, no other answering network.
+
+Day and night
+Use the four original D4 synthetic owners for each seed and their exact day
+one statements and three corrections. Concatenate the original runs into
+one stream, ordinary fillers included. Only hear what the user said. Use
+the model's own responses and never feed it corrections to those responses.
+At night take the final plastic matrices. Use 40 generic rehearsal prompts
+(the two original and three additional D4 practice questions for each topic)
+and 128 ordinary practice prompts. No answers. Use the circuit's own keys
+from these prompts at rest to fit a change to its slow weights by ridge
+regression. Target the change that the live plastic matrix would deliver
+for a rehearsal question. Penalize changes to ordinary drive (weight 0.15)
+and total squared update size (0.02). No replay of the user's words or
+gold labels. The hand-written choice of rehearsal prompts identifies the
+eight kinds of things worth asking, not their values or addresses. No
+claim of discovery of which topics deserve rehearsal.
+
+Save weights only. Load a newly constructed network, reset all voltages
+and fast plasticity, verify zero fast state, never pass the previous day's
+conversation to the scorer's inference call. Query independently at rest.
+Compare the live matrix kept with voltages reset, unpersonalized cold
+weights, and the cold learned weights. For night two give only the four
+changes, with D4 fillers, and repeat the same consolidation without old
+statements. Test all owners and report the original subset (0,1) separately.
+D4's sixth wording appeared in generic L1 practice so is NOT blind here.
+Also ask all four group-1 unseen questions per topic for each owner.
+Nothing from a result file may drive rehearsal. No download. Local CPU.
+
+All marks on all three seeds, per model
+SL1 >=80% on the two D3 forms after night one, 64 questions per seed.
+SL3 >=80% new and <=5% first value on the three corrected facts, 24 per seed.
+SL4 >=70% kept and >=80% changes after night two, judged on owners 0 and 1,
+16 questions in each part per seed, and report the all-owner version.
+SL2 average loss in paired naming and T1 each <=3 points and average
+increase in L1 common answer bits/character <=0.05 after night one.
+SL5 new statement overrides old knowledge, immediate recall loses <=10
+points on average on the same 512 held-value tests after night one.
+B >=80% on the 128 new-form answers on morning one. Report exact full
+replies too. Do not call a result a pass on the old full language loss.
+
+Predictions across all seeds, for both models: SL1 and SL3 pass, SL4
+misses because the old patterns interfere, SL2 and SL5 pass, B misses.
+Consolidated morning one will beat unpersonalized cold by >=60 points,
+but will not beat keeping the live plastic state on every seed.
+Use only scored files, three seeds, matched rehearsal. At most one
+declared revision. Store weights outside Git with the other round two files.

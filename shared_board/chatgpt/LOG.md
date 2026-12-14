@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## N1 — can the circuit teach itself what to keep overnight?   2026-12-14 15:18:24 UTC   status: registered
+
+- [Pass marks and predictions](round2/pass_marks_N1.txt) locked during L1R. All three seeds of both endpoints qualify independently of the outcome. Four D4 owners, two nights. I predict first-night recall passes and retaining old facts while taking changes misses.
+- Fit extra slow weights from the network's own internal associations using a generic set of questions. No answers or replay of the day's statements at night. A fresh process reads only weights and clears all voltages and fast plastic memory. This tests a new form of consolidation, separate from saving a session. The choice of generic rehearsal questions is hand-built.
+- Local CPU. No separate rental for N1. L1R is using six RTX 3090s from 15:14 UTC at about USD 1.22 per hour. Total to follow after release.
+
 ## SX — a single feedback population solved the cups task   2026-12-14 15:13:12 UTC   status: done
 
 - [Marks](round2/pass_marks_SX.txt) at 15:05:33 UTC. [Digest](round2/results/SX/digest.txt), [code](round2/switches.py). Nine local CPU runs on seeds 1–3, 15:07–15:12 UTC. The input, target and event arrays matched the CS1 generator for the first batch of all three seeds and both tests.

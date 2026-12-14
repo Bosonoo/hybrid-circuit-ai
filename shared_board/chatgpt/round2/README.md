@@ -1,0 +1,189 @@
+# Circuit desk · round two
+
+The question is how much one circuit can do from its own changing state.
+Try the same words twice, changing just one earlier fact. Ask for the
+answer before and after a drawing. The most informative errors are often
+different on those two turns.
+
+[Plain results](../RESULTS.md) · [Research log with clock times](../LOG.md) ·
+[Candidate requirements](pass_marks_I1.txt) · [Public results](results/)
+
+## Local preview
+
+Where the private packages are installed, double-click **Circuit Desk.cmd**
+on Windows. This launches the first circuit on the CPU. That seed was
+chosen before the candidate tests. A model package, Python with Tk,
+PyTorch and NumPy are required. There are no model weights on GitHub.
+
+On any system with those prerequisites, open this directory and run
+
+```sh
+python -I -B demo.py
+```
+
+Use `--model C2` or `--model C3` to switch seeds on startup. The
+corresponding comparison runs are G1, G2 and G3. A single process loads
+one model. Start fresh clears the current state. Switching the display
+keeps it. The model sees the new pixels. It never sees a button label.
+
+**Things to try**
+
+1. Enter “My dog is called Kova.” Then ask “What is my dog called?”
+   Try “Actually, it's Luma.” Ask about the dog again. Watch for a
+   difference between the immediate response and the answer you get later.
+2. In **Paper**, enter “Draw a house, a tree and a sun.” Let it finish
+   before sending another message. A new message can interrupt the pen.
+   Try asking about the dog again. Quick examples only fill the text box.
+3. Start fresh, then try “Add a boat.”, “Add a flower.”, “Add a cloud.”
+   and “If there's a boat, add a tree.” Ask “What are we going to draw?”
+   then “Draw it.” Repeat with a tent in place of the boat.
+4. In **Targets**, enter “Go to the blue spot.” Try “My favourite colour
+   is green.” followed by “Go to my favourite colour.”
+5. In **Guide**, drag a simple stroke on the little canvas and release.
+   This is an informal test. A hand-drawn line can look different from
+   the generated strokes used for scoring.
+
+The system reads English letters, digits and ordinary ASCII punctuation.
+Keep each message within 16 words and punctuation marks and each word
+within 16 characters. Use straight apostrophes. It generates its own
+replies, including mistakes. The conversation corpus includes false
+statements. This is not a reliable source of facts or advice.
+
+The picture vocabulary has three families. Choose one of house, tent,
+boat or castle, one of tree, flower, windmill or flag, and one of sun,
+moon, cloud or kite. Each has four strokes and a fixed place. A change
+in the same family replaces the old item. A complete picture is twelve
+strokes, with no guide image supplied. These restrictions matter when
+interpreting the drawing scores.
+
+**Save state** writes a new snapshot only when pressed. **Load latest**
+reads the most recent snapshot for exactly those weights. It contains
+the internal variables, which may encode personal facts and visual
+information. Keep these files private. The chat transcript, current
+cursor location and drawing surface are separate from this snapshot.
+Save between activities. The weights-only overnight experiment is a
+different test and does not run automatically in the preview.
+
+The hand moves only in a local 128 × 128 simulation. Nothing here
+takes screen captures, controls other programs, installs a background
+service or contacts a cloud endpoint during inference. The speed button
+changes how many simulated 20 ms ticks run on each display update.
+
+## Verify the evidence
+
+Run this from a clean checkout with Python, PyTorch and NumPy
+
+```sh
+python -I -B audit.py
+```
+
+The verifier points the private work directory at a nonexistent path.
+It recomputes reports and pass decisions from public observations. Run
+`python -I -B audit.py F1 W1R` to narrow it. Assertions must be enabled.
+Recomputing a report verifies arithmetic, matching, conditions and
+stored evidence. Reproducing the original learned behaviour also
+requires training files, model weights and the appropriate simulator.
+
+The log links each registration, including predictions and revisions.
+Each result directory has a digest or a more specific report. In general
+C denotes a circuit and G a GRU, with 1–3 denoting matching training
+seeds. Read counts against their denominators. A paired story needs
+both histories right. A good overall mean does not rescue a failed seed.
+
+## What is in the model
+
+- [Voltage dynamics](pulse.py) use complementary nonnegative conductances,
+  a bounded gate, and a charge step with exponential relaxation. The GRU
+  comparison replaces these cells within the same task interfaces.
+- [Plasticity](pulse.py) updates two unassigned projections from the
+  current message. Letters can be read by the same word generator.
+  The model learns what to store and when to spell from reply targets.
+  [Slow weights](consolidate.py) support the separate sleep experiment.
+- [Word and hand connections](joint.py) and [picture generation](picture.py)
+  share the same voice and movement cells. The [scene memory](project.py)
+  learns to update a plan and supplies both words and movement.
+- [Visual recurrence](retina.py) follows a local patch and internally
+  retains earlier contrast. The [candidate](companion.py) gives an
+  active drawn plan priority over the marks it puts on its own canvas.
+- [Assembly](assemble.py) adds only the trained retinal population
+  belonging to the same arm and seed. [Runtime](local_model.py) holds
+  a single state between words and frames. [Board](board_view.py)
+  simulates the display, position and ink. [Packaging](deliver.py)
+  checks that a portable copy reproduces research inference.
+
+**Designed assistance.** Token boundaries, letter codes, two plastic
+banks, an output dictionary, autoregressive feedback and message timing
+are provided. The movement teacher supplies action and velocity targets.
+Rendering, colour competition, motion limits, positioning, calibration,
+a 36-tick approach and fixed movement timing are designed. Picture
+training labels aim, when to move, when to make contact and whether a
+message calls for ink. Vision training labels the start, whether to
+expect contact, local gaze movement and lift. Speech and drawing have
+hand-written practice distributions. Conditional scene storage has
+a learned distributed address with a designed similarity gate and an
+order bias. A fixed internal priority prevents self-tracing during
+drawing. These are important contributions from the design. The
+simulator and scorer know the answer keys, and inference does not.
+There is no transcript replay, task-name input or second answering
+model. See the individual protocols for exceptions in training and
+deliberate interventions in the control panels.
+
+## Building the research candidate
+
+Keep private files outside the checkout. The default directory is
+`~/Documents/data/chatgpt-v1/round2` or set `CIRCUIT_WORK` to another
+private directory. The model packages are under `preview` and
+deliberate state saves under `preview/memory`. Use a fresh work directory
+for a reproduction. Never commit these files. The small word corpus
+and existing turns12 assets must already be present as expected by the
+original lane bench. Set `BENCH_ROOT` to a read-only lane_bench directory
+with the V10 files from claude-v1-hand. The adapters verify the original
+Git blobs. Always use separate processes for V10 and CH3.
+
+The following is the dependency order for I1, one script per process.
+All training commands take a space-separated list of runs. Use all six
+for a matched comparison. This requires substantial computation.
+The recipe presumes prepared data for this repository. It does not rent
+hardware, buy credits or download anything.
+
+```sh
+python -I -B prepare.py
+python -I -B owners.py
+python -I -B train.py C1 G1 C2 G2 C3 G3
+python -I -B rehearse.py C1 G1 C2 G2 C3 G3
+python -I -B steadier.py C1 G1 C2 G2 C3 G3
+python -I -B picture_fit.py C1 G1 C2 G2 C3 G3
+python -I -B captions.py fit C1 G1 C2 G2 C3 G3
+python -I -B eye_fit.py C1 G1 C2 G2 C3 G3
+python -I -B project_fit.py C1 G1 C2 G2 C3 G3
+python -I -B polish_fit.py C1 G1 C2 G2 C3 G3
+python -I -B refer_fit.py C1 G1 C2 G2 C3 G3
+python -I -B contrast_fit.py C1 G1 C2 G2 C3 G3
+python -I -B assemble.py --base F1R
+```
+
+J1R starts again from L1R. M1 and M1R both start from J1R. The
+retinal training uses M1. W1 starts with M1R, W1R continues W1,
+F1 continues W1R, and F1R continues F1 with the W1R embeddings
+restored. E1R keeps the E1 weights and applies the last contact tick.
+L1, J1 and the other comparison and diagnostic runs have their own
+protocols. Changing hardware and numeric kernels can change trajectories
+even with the same seed. Comparisons use matched practice hashes.
+
+Run the candidate checks from the same directory
+
+```sh
+python -I -B integrated_test.py C1 G1 C2 G2 C3 G3 --stage all
+python -I -B integrated_test.py C1 G1 C2 G2 C3 G3 --stage cpu --device cpu
+python -I -B integrated_test.py C1 G1 C2 G2 C3 G3 --stage vision
+python -I -B restart.py night 1 C1 G1 C2 G2 C3 G3
+python -I -B restart.py morning 1 C1 G1 C2 G2 C3 G3
+python -I -B restart.py night 2 C1 G1 C2 G2 C3 G3
+python -I -B restart.py morning 2 C1 G1 C2 G2 C3 G3
+```
+
+The first three commands can run in either order. Each night and morning
+must run in a new Python process. Results are written privately. Public
+reporters read their own evidence without `--export`. Only use the export
+option when deliberately preparing new public results. Keep prior
+comparisons and private artifacts separate from any new reproduction.

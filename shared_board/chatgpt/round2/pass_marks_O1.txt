@@ -1,0 +1,93 @@
+O1 | Bind a drawing to a role and a relative place
+2026-12-14 19:46:38 UTC before new examples, code or fitting. I1R running.
+
+W1R learns that a house always goes on the left. That lets an
+unordered sum of word effects make most of a drawing. Can one
+circuit put the same shape on either side of another one, and keep
+both the changeable identity and their order through conversation?
+Reusing its own picture memory is the point. This is a new spatial
+task. D1 and its one revision are closed. Do not rescore the CH3
+wishes, drawing directions, angles or frames, or replace that grade.
+
+One parent per seed. Continue all six final Q1 endpoints (Q1R if
+used), no selection by ability. Use the same input codes and outputs,
+same recurrent state including its one plastic drawing page, same
+motor and time base. Learn additional couplings inside the existing
+drawing circuit, for writing and reading the page and generating
+displacements. No new persistent quantity. Use the same movement
+cells, contact, voice, internal plan and clocks. Freeze the old
+weights. Charge cells on C, GRUs on G. Require both new and total
+parameter counts within one percent. Same demonstrations and random
+streams across each pair. Final step of seeds 1, 2 and 3. One O1
+revision at most. Fix dimensions, lessons, splits, scores, durations
+and predictions on the board before fitting.
+
+Designed help
+Raw letter connections, attention and timing. Reuse short regular
+portions of the M1 clock for repeated strokes. Learn to mix the new
+signals with earlier ones. Demonstrations supply intended coordinates,
+movement drive, pen down and whether this is a drawing request, as in
+W1. Use replies. No class, relationship, role, word, address, gate or
+intermediate read or write target. No shape table, text parser,
+canned reply, path overlay, retrieval from a dialogue or saved frame
+outside the model at runtime. No mouse or external app. Simulated
+paper shows the moving hand its own ink. Return positions after
+the same motor and speed cap. No templates on the display.
+
+Draw one mark, or two in the requested order. Ten original marks
+in this order, line, arc, ring, corner, square, triangle, zigzag,
+star, heart, diamond. Familiar shapes, stylised like handwriting.
+Single mark in the centre. For two marks, first either left of,
+right of, above or below the second. Different direction should
+change the drawing while the names stay put. Use demonstrator
+centres 32 or 96 on the chosen axis, 64 on the other. All shapes
+can occupy every place. Reserve unordered pairs adjacent on the
+ten-shape cycle, either order, all four directions. No two-shape
+practice scenes on these edges, even before or during a correction.
+Also reserve wording families. No new object class claim.
+
+All marks on each seed before rounding. A stroke must touch down
+within 2 px of the start, cover >=.90 of evenly spaced reference
+points within 3 px, stray by over 3 px on <=10% of contact ticks,
+and lift within 3 px of the finish. Require the exact number and
+order of strokes. Report starts, median coverage by shape, stray,
+acknowledgement, early movement, additional strokes and full first
+examples. No shifting or fitting the output to a goal.
+
+S. Single named shape in new language on blank paper. 64 random
+   starts per shape. >=90% starts, >=.90 median coverage for each
+   shape, <=.10 median stray, >=80% made overall and >=80% on
+   each shape. Repeat with a different name but the original grade.
+   Require at least 40 percentage points lost. This applies the
+   owner's shape criteria plus a per-shape and dependence test.
+D. One utterance, two held partners, familiar wording. At least 320
+   trials, equal numbers of all 80 ordered settings. Same start,
+   coverage and stray thresholds. >=80% whole drawings. Require
+   >=70% of matched pairs right for both opposite directions.
+H. Two separate introductions and a correction to one of them.
+   Then ask for the first in relation to the second with neither
+   shape mentioned. Change only a word of the correction in each
+   pair of histories. The same request must now produce a different
+   picture. >=320 histories. D marks with history pairs instead of
+   direction pairs. No resets at word or frame events.
+W. Repeat D and H with new forms in every part. Same marks.
+L. Same H after 24 other questions, longer than any practice history.
+A. Exchange only the internal picture page between H partners just
+   before the drawing request. Require H, >=75% of pictures follow
+   the donor and >=50 points lost against the old goal. Erasing
+   the page must cost >=50 points too. No intervention at runtime.
+Q. In H and W >=98% of histories with no earlier ink. On >=384
+   unrelated utterances and >=320 comments containing shape pairs
+   >=98% of trials without ink and >=90% without movement or ink.
+R. Repeat Q1 F, H1 D and S, I1 U, M1R held instructions, W1
+   conditional pairs, T1, M2 and J1 named. No more than 3 points
+   lost from the preceding model on T1, M2 and named pointing, 5
+   each on all-twelve-exact, joint words and pointing by depth,
+   all six, full pictures and conditional pairs. Include earlier
+   language diagnostics, even when a grade was already missed.
+
+Expect both to pass S and D. C and G miss H, W, L and A. Expect
+C to pass Q, G to miss Q, and both miss R. The uncertain part is
+whether adding competing updates can use the old page without
+overwriting its other jobs. These tasks test composition and
+learning, not artistic originality or human movement.

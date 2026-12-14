@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1 — what goes where in the picture   2026-12-14 19:46:38 UTC   status: registered, queued
+
+- [Spatial placement](round2/pass_marks_O1.txt). Same names, opposite spatial relationships. Then remember the first and second choices, accept a correction and draw them on request without hearing either name again. Withhold entire shape pairs. Use the existing drawing memory, same state size, one hand and one voice. No CH3 retry.
+- Start all six final Q1 models including its revision if used. Expect single shapes and direct layout to pass and trouble when order has to be carried through a conversation. I1R still fitting. H1 and Q1 go first.
+
 ## Q1 — whole-session comparison locked   2026-12-14 19:43:38 UTC   status: waiting
 
 - [Decision code](round2/social_report.py). Baseline is Q1b from all six incoming files. Finish it before practice. No tuning on these answers. Check all 12 exact sentences including proper endings, all four crossed versions, the later four sentences, complete new names and the two activities. Q requires the quiet mark separately for F and B. Retention counts unknown speech, stillness and both, each separately within five points. A below-threshold synthetic check tripped every intended veto. No new score or new target.

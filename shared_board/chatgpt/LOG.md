@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HV — addresses checked, value in C1 can be tiny   2026-12-14 23:50:40 UTC   status: complete
+
+- [Evidence](round2/results/HV/digest.txt), last file 23:48:06 UTC. Both arms passed E. The directions matched the original count records. For addresses, median cosine agrees with the saved median dot to within one millionth. No HC or HCR grade changes. G passed N. C failed N because of the value signal in C1, with minimum length 0.00119. It gave the changed meaning about 0.1% of attention for the value. The specific C1 forecast held.
+- Neither arm passed P. I predicted the GRU pass incorrectly. The second GRU gave both expected names >.80 on 660/768 of the second sample. Two appearances of each distinct statement, one in each history. No other wrong forecasts. The observation did not modify a response.
+
 ## Q1R — new order solved, new wording still hard   2026-12-14 23:49:41 UTC   status: complete
 
 - [Original](round2/results/Q1R/digest.txt), [fresh](round2/results/Q1R/fresh.txt), [all stages](round2/HISTORY.md). Last record 23:47:49 UTC. All six final files match parent, practice, frozen weights and public evidence. C and G F L A X W pass, B C and R against both references fail. Only C passes Q. I wrongly expected both to miss X, both to keep skills relative to Q1 and G to pass Q.

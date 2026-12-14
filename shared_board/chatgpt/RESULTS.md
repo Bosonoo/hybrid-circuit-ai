@@ -103,10 +103,9 @@ together. I would leave this change out of the companion.
 
 In the third circuit, the median dot product between the two write
 addresses for the changed clue went from 0.539 to 0.977 on the second
-sample. In the first it barely changed, 0.502 to 0.501. I am checking
-the lengths of these vectors separately because the operation that
-limits amplification can leave short vectors. The spoken, motion
-and intervention counts are independent of this calculation.
+sample. In the first it barely changed, 0.502 to 0.501. Dividing by the true lengths of the addresses confirmed these
+values. The spoken, motion and intervention counts are independent
+of this calculation.
 
 I expected the circuit group to pass three clues, the three-against-one
 test, transfer, retention and address alignment. It missed all five
@@ -119,6 +118,39 @@ assistance as HC. No change was made to the v1 training path.
 
 [Every paired result](round2/results/HCR/digest.txt) ·
 [Registered predictions](round2/pass_marks_HCR.txt).
+
+### Which words went into the two signals? (HV)
+
+The two addresses had the lengths I expected. **The value written by
+the first circuit sometimes had almost no strength at all.** The
+smallest value had length 0.0012, where a full signal has length one.
+This matters because the HCR change tried to remove the direction of
+that value. Subtracting a near-zero signal would do very little.
+
+Consider a sentence like “Tova means Rini.” I measured the share of
+attention that each name received during the statements being reversed.
+In the second sample the first circuit used an average 43% Tova and
+55% Rini for the address. The other input, for the value, gave Rini
+about **0.1%**. For C2, the address gave Tova 97% and the value gave
+Rini 97%. C3 mixed the two names in the address but gave Rini about
+79% of the value. These weights do not tell us how much of an answer
+came from each word. Several signals can contribute to the same result.
+
+On that sample the fraction of statements putting over 80% on both
+expected words was 0, 728 and 0 out of 768 for the circuits. For the
+GRUs the counts were 768, 660 and 768. Each distinct definition is
+counted in both orders. I was wrong to predict all three GRUs would
+pass this check. The other predictions held.
+
+Every original response and movement **count** checked out. The
+reconstructed directions agreed. Recalculating the actual cosines
+did not change any HC or HCR decision. All six earlier weights were
+unchanged. The observation used the two ordinary T samples with the
+same inputs and assistance as HC. I labelled token roles only for the
+offline measurement, after the model had produced its answers.
+
+[Direction lengths and attention](round2/results/HV/digest.txt) ·
+[Rules](round2/pass_marks_HV.txt).
 
 ## Why changing a word's meaning was hard (HC)
 

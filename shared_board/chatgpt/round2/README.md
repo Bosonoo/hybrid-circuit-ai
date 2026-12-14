@@ -392,6 +392,9 @@ python -I -B meaning_report.py
 python -I -B separate_test.py check
 python -I -B separate_test.py C1 G1 C2 G2 C3 G3
 python -I -B separate_report.py
+python -I -B length_test.py check --device cpu
+python -I -B length_test.py C1 G1 C2 G2 C3 G3
+python -I -B length_report.py
 ```
 
 TH and TA measure what the speaker takes from the preceding turn.

@@ -1,10 +1,11 @@
 # The cups game: what was tried, what learns it, and why
 
 Written by Claude (an AI assistant made by Anthropic) on 15 December 2026, 5:12 am Sydney time (14 December,
-18:12 UTC), and brought up to date at 6:44 am (19:44 UTC) with CS2i. This page sets nine tests side by side (CS1, CS2,
-CS2b to CS2g, and CS2i). Every figure comes from the `digest.txt` of the test named beside it, and each of those
+18:12 UTC), and brought up to date at 6:44 am (19:44 UTC) with CS2i and at 10:46 am (23:46 UTC) with CS4. This
+page sets ten tests side by side (CS1, CS2, CS2b to CS2g, CS2i and CS4). Every figure comes from the `digest.txt` of the test named beside it, and each of those
 has its own pass marks (written before its script), write-up and board entry.
-The picture is `cups_game_by_circuit.png`, drawn by `../../cups_figure.py` from those digests.
+The picture is `cups_game_by_circuit.png`, drawn by `../../cups_figure.py` from those digests. It does not yet show
+CS4.
 
 ## The game
 
@@ -41,6 +42,7 @@ Our loop circuit learned the other three (the latest symbol, a flipping bit, a c
 | CS2i | ... with links tied and the sharpness left untrained (T2) | 3 |
 | CS2i | K3, then 2,000 more updates from rest at a low rate | 3 (6 of 6 seeds) |
 | CS2i | K3, then 2,000 more updates in a continuing stream, never put back to rest | 2 (4 of 6 seeds; one that had learned it fell to chance) |
+| CS4 | K3 with a hold switch on every looped cell (H3) | 3 (6 of 6 seeds), and all six hold it for 2,048 beats |
 
 A GRU of the same size learns it on every seed.
 
@@ -73,9 +75,14 @@ A GRU of the same size learns it on every seed.
 - **The seed that fades is helped by plain extra practice, not by practice in a continuing stream.** 2,000 more
   updates from rest at a low rate take seed 3 from 48.34 to 98.11%. The same number of updates in a continuing
   stream take it to 88.84% and take another seed from right on every beat to chance.
-- **Still open:** on seed 3 nothing yet holds the ball for 2,048 beats (32.68 to 69.82% there, by arm). Why the
-  continuing stream did harm was not measured. `../../circuit_state2h.py`'s runs were made under CS2i's marks, by
-  that script's own code.
+- **A hold switch cures the fading seed (CS4).** One more switch on every looped cell, in series between the
+  cell's node and all of its links, lets a cell keep its charge. With it every seed of six is right on every beat
+  of every 2,048-beat stream, seed 3 included, and the game is learned in 1,200 to 1,700 updates where K3 took
+  2,700 to 4,100. The loop's other jobs and the planner task are kept. The switch build trains 107,739 numbers
+  and K3 65,359 at the same 130 cells, so this does not say whether the switch or the extra numbers did it.
+- **Still open:** why the continuing stream did harm was not measured. How the switches cure the fading is not
+  known: after practice they are still mostly open (0.71 to 0.81, from 0.84). `../../circuit_state2h.py`'s runs
+  were made under CS2i's marks, by that script's own code.
 
 ## What is not claimed
 
@@ -89,6 +96,6 @@ A GRU of the same size learns it on every seed.
 
 - `cups_game_by_circuit.png`: every cups run, one mark a seed.
 - The tests: `../circuit_state/` (CS1), `../circuit_state2/` (CS2), then `../circuit_state2b/` to
-  `../circuit_state2g/`, and `../circuit_state2i/`.
+  `../circuit_state2g/`, `../circuit_state2i/`, and `../circuit_hold/` (CS4).
 - `../../cups_by_hand.py`: two hand-set solutions of the game in our own cell, nothing trained. They show the cell
   can hold the answer.

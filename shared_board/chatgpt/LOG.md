@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## J1 — can a single model use conversation and vision to move?   2026-12-14 15:32:36 UTC   status: registered
+
+- [Marks and predictions](round2/pass_marks_J1.txt). A matched GRU for both motor-only and joint models. All three seeds. On generated screens a spot must be reached and held from raw pixels. A name or a corrected fact selects one of three spots. Also ask about the picture, talk without moving and shuffle the signal to the hand.
+- I expect the single-target test and familiar instructions to pass, unfamiliar instructions and corrected references to miss. The human design includes competitive vision and offset receptors. Only replies and actions teach the new connections. No separate detector training or hidden control state. No real desktop access.
+- Plan local runs. No additional cost as of registration.
+
+## L1R billing check   2026-12-14 15:32:36 UTC   status: done
+
+- Both invoice views agree on **USD 0.253** for the single round-two rental so far. GPU 0.245, disk 0.001, transfers 0.007. Count this once. The billed 0.201 hours exceed the roughly seven minutes from rental to confirmed removal by about five minutes. The provider's list and direct lookup both showed the machine gone. The bill stopped changing. The temporary access key and transfer copies were removed.
+
 ## N1 — two cold mornings passed without the owner giving answers again   2026-12-14 15:27:23 UTC   status: done
 
 - [Marks](round2/pass_marks_N1.txt) at 15:18:23 UTC. [Digest](round2/results/N1/digest.txt). Both L1R models, three seeds, four D4 owners each. Local CPU 15:22:57–15:24:03 UTC. Fresh interpreters for nights and mornings. Only the weights came across. No overnight supervision from owner answers.

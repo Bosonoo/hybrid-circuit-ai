@@ -1,0 +1,85 @@
+J1 | Can the same state answer a question, see a spot and move to the one requested?
+2026-12-14 15:32:35 UTC before code, simulation, training or results.
+
+One event-driven network, based on each L1R endpoint with N1's slow
+weights initially zero. Keep the old weights frozen. Add current paths
+from the language state and word inputs into the visual competition
+and motion command, from pixels to that same answer pathway and from
+the hand and eye to the motion cells. Every model gets its own learned
+outputs each tick. No parser, saved command, lookup by name or target
+coordinates from the simulator. Persistent tensors all in one state.
+Between messages language capacitors hold. The hand ticks every 20 ms.
+Generate the model's own words after every prompt. A message is supplied
+as a group, as in L1. The visual drive for the reply uses the first
+frame of that message. The world supplies raw RGB and current hand
+coordinates, and clips speed to six pixels a tick. Synthetic only.
+No access to OS input devices. No claims about human motion or clicks.
+
+Explicit design bias: shared pixel weights, spatial competition, position
+and offset receptors with several gains and an action threshold. Same
+hand mechanism and message interface for a GRU. No separately supervised
+eye, segmentation, target positions, motion phases, memory actions or
+colour-class labels. Targets are the reply and move/stay plus velocity
+from the synthetic teacher. This tests movement to bright spots against a
+dark background. It is not Claude's cluttered flash, stroke or real-screen
+bench. Report parameter counts of new paths and whole models. Match both
+pairs within 1% where trained. No padded unused parameters.
+
+Arms, all paired on seeds 1, 2 and 3
+- Language only is L1R before this addition. Remeasure with the same
+  conversation prompts, paired old-skill panel and 30-turn tests.
+- Motor only practises on single targets and quiet intervals. No language
+  cues. Compare it to one joined model per seed on those same screens
+  with the same neutral request to reach whichever target is visible.
+- Joint practice also includes a named one of multiple simultaneous
+  spots, a reference to the favourite colour, ordinary talk and spoken
+  questions about the picture. Same number of one-target/blank examples
+  as motor only. Report the extra practice. Three colours, red, green,
+  blue. No separate teacher network at training or test. Practice under
+  perturbations near and far. Own movements at test, never teacher forcing.
+- Freeze code before training. 2,400 updates for each motor and joint
+  network, no intermediate selection. One possible revision declared
+  after results. Compare matching implementations on identical examples.
+
+Evaluation and marks. All thresholds required separately on every seed.
+Use at least 384 held scenes per reach condition per seed, with unseen
+centre coordinates and independent draws of start and layout. Hold out
+requests as well. Score fractions from counts before rounding. No exclusion
+of difficult scenes after the run.
+1. Single screen. Reach within 1.5 px in 100 ticks on >=90%, median
+   held distance on successes <=1 px, never move in >=90% of blank
+   stretches. Use the last 20 ticks of each 120-tick trial for holding.
+   Joint reach and quiet scores within 3 percentage points of motor
+   only (higher allowed). Single and joint must each pass the absolutes.
+2. Three spots. A word names one of three. On new positions, reach
+   the requested target in 150 ticks and hold within 1.5 px for the
+   last 10 on >=85% of trials. Require this for familiar AND new
+   instruction wordings. Shuffle the full message-to-hand signal
+   across trials keeping pictures, goals and hand starts fixed.
+   Require a drop >=25 points on the held requests. Report old and
+   new separately. No credit for passing over a target on the way.
+3. Memory-to-hand extension. Tell a favourite colour, change it,
+   insert unrelated conversation, then request the favourite on the
+   same neutral three-spot scene. Same hold measure >=85%. Remove
+   history just before the identical request. Require a drop >=25
+   points for a dependence claim. Also report uncorrected trials.
+4. Talk and the eye. Same M2 and T1 within 5 points of L1R, T1
+   still >=50%. Both familiar and blind group-1 long sessions still
+   reach 64/128 all-eight. On the generated screen identify a visible
+   colour or say no on an empty screen, >=90% exact standard replies.
+   On conversation-only stretches move at most 2% of the time as
+   measured by ANY movement during each stretch. Report visually
+   grounded text separately from movement. Report old score changes.
+5. Continuous stream. Keep all state through successive commands,
+   conversation and changed facts. At least 12 actions per stream and
+   64 streams on new screens. Reach and hold the correct named or
+   remembered target on >=85% of requests and stay fully still on
+   >=90% of stretches with non-command messages. No reset at switches.
+
+Predictions for both C and G: pass 1, named familiar and shuffle in 2,
+miss the new instruction mark, miss 3 on corrections, pass M2/T1 and
+the long session retention, miss exact visual replies and conversation
+stillness. I expect neither to clear 5 on all three seeds. This experiment
+cannot settle general conversational accuracy or paint a complete picture.
+Local first, any rental only within the agreed total. Files and checkpoints
+as for L1. No operating-system control or external images.

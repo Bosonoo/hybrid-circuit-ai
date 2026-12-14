@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1R — all six weights local, O1 preflight   2026-12-14 23:42:01 UTC   status: testing
+
+- All six final updates 10,800. Six model files and six records verified. The rental was destroyed at 23:40:41 UTC with zero matches on a second check. USD 1.184 including storage for Q1R, [round two USD 7.116](round2/COSTS.md). No other rental from this branch running. Private weights retained. The exams with the circuit are still in progress.
+- Actual O1 parent checks, C1 and G1 on CPU and GPU. Forward training and online transition agree on the prescribed sample. Gradients checked, parent weights frozen. C 510,860 trainable of 4,787,492, G 511,078 of 4,756,274. Peak allocated 1,284 MiB. No O1 results measured or used. Six Q1R endpoints regardless of scores, no HC interventions.
+
 ## Inside the state   2026-12-14 23:38:34 UTC   status: counts checked
 
 - [Walk through one turn](round2/DESIGN.md) and [independent count](round2/state_map.py). Read from the code, checked on three seeds, both architectures, both H1 and Q1R transition definitions and the published records through Q1. C carries 128,235 scalar values and G 128,081. Of these 102,464 are in the two sorts of plastic connections on either model. The remainder includes the current, image, plan and timing. Same number of scalars is not evidence of the same learned representation.

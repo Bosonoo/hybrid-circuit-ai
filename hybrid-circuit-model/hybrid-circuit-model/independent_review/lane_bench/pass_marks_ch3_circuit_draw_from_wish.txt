@@ -1,0 +1,120 @@
+PASS MARKS AND PREDICTIONS: CH3, the circuit hand draws a named shape with nothing to follow (hand_wish_toy.py)
+Written Monday 14 December 2026, 8:09 pm Sydney time (09:09 UTC), by Claude (an AI assistant made by Anthropic).
+The script does not exist yet. Nothing of CH3 has run. The owner pre-authorised runs at 4:20 pm and is away overnight.
+As this is written: CH2 has passed; C2d's 18 runs are a third of the way through on the rented machine and have no
+result; C3's new front end is training there and has no result. CH3 uses none of their results.
+
+WHY
+Every drawing test so far (V10 to V10d, CH2, C3) traces a stroke that is shown on the screen. The owner's goal is
+drawing from intent: the model decides what to draw and draws it, with nothing to follow. CH2 showed that on clean
+lanes the layered circuit traces every shape when lanes tell it, tick by tick, which way the path goes. CH3 takes
+those lanes away. The hand is told only what to draw (which shape, how big, turned which way, which way round) and
+where it has got to, and has to produce the stroke itself. The question, as in CH1 and CH2: can the layered circuit
+do it on clean lanes, and is it level with a GRU on the same lanes? Processors only, no pixels.
+
+THE WORLD
+V10's canvas logic (vision_draw.py's DrawWorld: its teacher, timings, events and 400-tick limit, with V10b's press
+within 1.5 px), through CH2's script. Nothing is drawn on a screen; the ink is not kept. The wished stroke is never
+shown. One change to the shapes: each is fixed by its kind, one size, one direction and one hand, so that a wish of a
+few lanes says all of it. These are "plain shapes":
+  line      length s, 16 to 48 px, along the direction
+  arc       half a circle of radius s, 8 to 20 px; the direction points from the centre to the start
+  ring      330 degrees of a circle of radius s, 8 to 20 px, likewise (V10's ring)
+  corner    two legs of s, 12 to 30 px, at a right angle
+  square    V10's square (three sides and three quarters of the fourth), side s, 12 to 28 px
+  triangle  V10's triangle (two sides and 85% of the third), side s, 14 to 30 px
+  zigzag    four legs of s, 8 to 16 px, turned 55 degrees to one side of the direction and the other in turn
+The hand (left or right) says which way a shape turns. Direction and hand are drawn at random, sizes evenly in
+their ranges, and the stroke is placed on the screen as V10 places it.
+
+THE LANES (29)
+  0-3    the hand: x, y, 1 - x, 1 - y
+  4      "start shown": the stroke's start, while it waits for its first press
+  5-8    the start's offset from the hand (right, left, down, up; pixels / 128), zero unless lane 4
+  9      the pen as it is now (down = 1)
+  10     "wish": on from the moment a wish arrives until its stroke is finished or given up
+  11-17  which shape (one lane each), zero unless lane 10
+  18     the size s / 48, zero unless lane 10
+  19-22  the direction as a unit vector (right, left, down, up), zero unless lane 10
+  23-24  the hand (one lane each), zero unless lane 10
+  25-28  "place in the stroke": where the hand is, measured from the stroke's start (right, left, down, up;
+         pixels / 64), from the first press until the stroke is finished or given up; zero before
+The wish lanes are exact: the wish is the model's own. Lanes 5-8 and 25-28 are off by 0.3 px an axis each tick, in
+practice and in test alike. No lane says which way to go, how far along the stroke the hand is, or that the end is
+near: those have to be worked out from the wish and the place.
+Lanes 25-28 are an assumption. They stand for a body sense of how far the hand has moved since the pen went down.
+No front end gives them yet. On pixels they would have to come from the ink the eye sees or from the circuit
+keeping the start itself (hold cells); CH3 does not test either.
+
+ARMS (CH2's networks; seeds 1-3; trainable counts within 10%)
+  G    a GRU on the 29 lanes
+  L0   the layered circuit, one gate a lane
+  LB   L0 with receptor banks: even levels on the hand, size, direction and place lanes; CH1's levels on lanes 5-8
+No hold cells: the wish and the place stay on the lanes for the whole stroke. Nine runs.
+
+PRACTICE
+CH2's, unchanged (hand_trace_toy.py's train): DAgger for 1,500 updates of 64 streams x 128 ticks (the network drives
+a stream with a chance rising to 0.8 by update 500; 1.25% of streams power-cycled a window); V10's loss (move + pen
++ 4 x velocity); Adam on the cosine schedule; gradient clipped at 1; learning rate 0.001 for G and 0.02 for the
+circuits; two exact substeps a tick. Shapes in practice: V10d's mix (lines 4%, each other shape 16%).
+
+TEST
+V10's bench with plain shapes: 200 streams of 1,500 ticks from blank (bench seed 7), every shape equally often, the
+network driving alone. Each stroke is scored against the wished path by vision_draw.py's own stroke_metrics, plus
+one looser measure, because a shape drawn from a wish need not sit within a pixel of where it was wished:
+  coverage    the share of the wished path within 1.5 px of the ink (V10's)
+  coverage3   the share of the wished path within 3 px of the ink
+  accuracy    the mean distance of the ink from the wished path; stray: the share of the ink over 3 px from it (V10's)
+  started     the first press is within 2 px of the start (V10's)
+  finished    the pen lifts within 3 px of the end with the path followed to within 3 px of its end, and coverage
+              is at least 0.8 (V10's)
+  made        the same lift, and coverage3 is at least 0.8
+
+MARKS (each must hold on every one of seeds 1-3)
+  V    The lanes and the practice are enough for some network: G starts at least 90% of strokes, its median
+       coverage3 is at least 0.90, and it starts and makes at least 80%.
+  I    The circuit draws from the wish: one circuit arm (L0 or LB) starts at least 90%, has median coverage3 of at
+       least 0.90 and median stray of at most 10%, keeps the pen up in at least 95% of stretches with no wish, and
+       starts and makes at least 80%.
+  E    Every shape: for that arm, each of the seven shapes has median coverage3 of at least 0.90.
+  S    Strict: that arm passes V10's own D0-D3 (started 90%; median coverage 0.90 at 1.5 px and accuracy 1.0 px;
+       stray 5% and quiet pen 95%; started and finished 90%).
+  L    Level with the GRU: the better circuit arm (more strokes started and made, summed over the seeds) is within
+       5 points of G on strokes started and on started-and-made, within 0.05 on median coverage3, and at most
+       0.3 px worse on median accuracy.
+
+MY CHANCES, BEFORE ANYTHING HAS RUN
+  V 55%    I 30%    E 15%    S 8%    L 25%
+My CH2 guesses were too low for the circuit, and I have tried to allow for that. CH3 is a much harder job than CH2:
+the network has to turn a direction and a size into a path, and for five of the seven shapes it has to tell from
+its place alone which leg it is on. Guesses for seed 1:
+  G    started 97%, coverage3 0.93, coverage 0.70, accuracy 1.3 px, started and made 75%
+  LB   started 96%, coverage3 0.80, coverage 0.50, accuracy 2.0 px, started and made 50%
+  L0   started 93%, coverage3 0.70, started and made 40%
+Hardest shapes, I expect: ring and zigzag. Easiest: line.
+
+WHAT FOLLOWS (fixed now)
+  1. V and I pass: drawing a named shape from a standing wish is settled on clean lanes. The next tests, not run
+     tonight, are the wish shown only at the start (the circuit has to keep it, with hold cells) and the place
+     taken from the screen.
+  2. V passes and I fails after the rerun below: the circuit lacks something a GRU has for turning a wish into a
+     stroke. The table by shape says what: lines and corners made but squares, triangles and zigzags not points to
+     telling the legs apart; lines failing too points to the arithmetic of direction and size.
+  3. V fails after the rerun below: the lanes or the practice are not enough even for a GRU, and CH3 says nothing
+     about the circuit.
+  ONE DECLARED RERUN. If V fails, or V passes and I fails, all nine runs are done once more with three times the
+  practice (4,500 updates) and nothing else changed. Both sets of results are reported, and the marks are then read
+  on the rerun. No rerun if G's median coverage3 is under 0.30 on any seed: that is a wrong design, not too little
+  practice. No other change to the test after its first run.
+
+SELFTEST (must pass before any run starts)
+  1. The teacher in the loop on exact lanes starts and finishes every stroke with coverage 1.0.
+  2. A hand-written controller that sees only the 29 lanes (it rebuilds the path from the wish lanes, finds its
+     place from lanes 25-28 and follows V10's law) passes D0-D3. So the lanes carry the whole stroke.
+  3. Every lane stays within 0 to 1.
+  4. The three arms' trainable counts are within 10%; for each arm one pass over a window equals tick by tick.
+  5. Seconds an update, reported.
+
+FILES
+  hand_wish_toy.py (to be written), results/hand_wish_toy/, networks beside the repository as wish_toy_{arm}_s{seed}.pt.
+  Where it runs: the rented machine C2d and C3 are on, when C2d's runs have ended, so that it does not slow them.

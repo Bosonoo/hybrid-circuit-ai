@@ -1,0 +1,33 @@
+CH2 (hand_trace_toy.py; pass_marks_ch2_circuit_trace_toy.txt): the circuit hand traces strokes on clean lanes.
+V10's bench without the screen: 200 streams of 1,500 ticks, bench seed 7.
+
+arm seed updates trainable strokes started% coverage  acc px  stray st+fin% pen up% still% aim cos  speed D0 D1 D2 D3 shapes
+G      1    1500   103,668    1277    99.92   1.0000   0.257  0.000   99.92  100.00 100.00   0.996  0.993 Y  Y  Y  Y       Y
+G      2    1500   103,668    1276    99.84   1.0000   0.258  0.000   99.84  100.00 100.00   0.996  0.993 Y  Y  Y  Y       Y
+G      3    1500   103,668    1277    99.92   1.0000   0.254  0.000   99.92  100.00 100.00   0.996  0.993 Y  Y  Y  Y       Y
+L0     1    1500   110,760    1256    96.34   1.0000   0.291  0.000   96.34  100.00 100.00   0.994  0.984 Y  Y  Y  Y       Y
+L0     2    1500   110,760    1274    97.49   1.0000   0.294  0.000   97.49  100.00 100.00   0.994  0.987 Y  Y  Y  Y       Y
+L0     3    1500   110,760    1272    99.14   1.0000   0.280  0.000   99.14   99.93  99.93   0.995  0.990 Y  Y  Y  Y       Y
+LB     1    1500   111,520    1279    99.92   1.0000   0.260  0.000   99.92  100.00 100.00   0.996  0.996 Y  Y  Y  Y       Y
+LB     2    1500   111,520    1280   100.00   1.0000   0.257  0.000  100.00  100.00 100.00   0.996  0.993 Y  Y  Y  Y       Y
+LB     3    1500   111,520    1276   100.00   1.0000   0.260  0.000  100.00  100.00 100.00   0.996  0.993 Y  Y  Y  Y       Y
+
+Median coverage by shape (line, arc, ring, corner, square, triangle, zigzag):
+  G   s1:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:  100.0    99.5   100.0   100.0   100.0   100.0   100.0
+  G   s2:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:  100.0   100.0   100.0   100.0   100.0    99.4    99.4
+  G   s3:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:  100.0    99.5   100.0   100.0   100.0   100.0   100.0
+  L0  s1:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:   96.3    94.4    94.9    99.0    97.4    97.2    94.8
+  L0  s2:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:   96.4    96.5    97.2    99.5    97.9    97.2    97.4
+  L0  s3:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:   98.2    99.5    98.9    98.5   100.0    98.9   100.0
+  LB  s1:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:  100.0   100.0   100.0   100.0   100.0    99.5   100.0
+  LB  s2:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:  100.0   100.0   100.0   100.0   100.0   100.0   100.0
+  LB  s3:  1.000   1.000   1.000   1.000   1.000   1.000   1.000   started and finished %:  100.0   100.0   100.0   100.0   100.0   100.0   100.0
+
+MARKS (each on every one of seeds 1-3)
+  V   G passes D0 and D1: PASS D0 [True, True, True] D1 [True, True, True]
+  G   D0 [True, True, True]  D1 [True, True, True]  D2 [True, True, True]  D3 [True, True, True]  all four [True, True, True]  every shape [True, True, True]
+  L0  D0 [True, True, True]  D1 [True, True, True]  D2 [True, True, True]  D3 [True, True, True]  all four [True, True, True]  every shape [True, True, True]
+  LB  D0 [True, True, True]  D1 [True, True, True]  D2 [True, True, True]  D3 [True, True, True]  all four [True, True, True]  every shape [True, True, True]
+  C   one circuit arm passes D0-D3: PASS (L0, LB)
+  E   every shape at 0.90 for that arm: PASS (L0, LB)
+  L   the better circuit arm (LB) level with G: PASS [True, True, True]  (L0 [True, True, True], LB [True, True, True])

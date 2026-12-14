@@ -178,3 +178,14 @@ threads a run. The two trained front ends sit on the Modal volume, which neither
 machine can reach, so they are trained again on the rented machine by the same code and seed, and the whole
 selftest is run again there before any controller starts. Their new selftest figures go in the next NOTE. Seeds 2
 and 3 were never started on Modal; on the rented machine all three seeds start together once the selftest passes.
+
+NOTE 4 (7:00 pm Sydney time, 08:00 UTC, 14 December; the 18 runs are under way and no result exists)
+On the rented machine (32 processor cores; python 3.12.16, torch 2.15.0+cpu, numpy 2.5.5; branch claude-v1-hand at
+d6c036c, the three scripts' sha256 checked there):
+a. The two front ends were trained again by the same code and seed. Every figure printed is the same as on Modal
+   (NOTE 2a, 2b): WHERE, the slot set 157 times, 96.2% on a target, 88.7% of 141 targets found, wrong on 1.57% of
+   stream-ticks; FOVEA, "in view" on 100.0% of 1,422 ticks, "not in view" on 99.93% of 6,770, place off by 0.01 px
+   in the median and 0.279 px at the 95th percentile.
+b. The whole selftest passed at 07:44:18 UTC, again with NOTE 2's figures (the hand-written controller: 91.07% of
+   403 targets, 0.473 px, still in 100% of 482 quiet stretches). Seconds an update, teacher driving: 4.6 to 5.5.
+c. All 18 controllers started at 07:44:18 UTC, the three seeds together, two threads each, 1,500 updates.

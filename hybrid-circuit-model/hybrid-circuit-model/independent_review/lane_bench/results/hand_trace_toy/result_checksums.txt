@@ -1,0 +1,14 @@
+sha256 of CH2's files as they stood on the machine that ran them (results/hand_trace_toy/), 14 December 2026 08:00 UTC
+15484040117841e277916bffd48f563aa87e901b475a698d445481cf6561b27c  digest.txt
+f6ab58c83f68f2cbe2b1ca5239c4bbfc00f0afa1026c8d5939106a8b8adc54f5  G_s1.json
+cd887ada7dd994ef7719e33b41d766eb553cf986e1bcb1a78143f83fe0f7fcfe  G_s2.json
+68267fad3eb0c0bb01fe1e366811aa8dd2cbf3f7766731780ed4deb887c548c0  G_s3.json
+fa85587e0bd3b0871aff8ae10696858d39e55bfc7a3e612d7590abbd2be77ff5  L0_s1.json
+9b3dd3c7300e6eff0346c259647c1d92e82c753381efbcae2cf2a273617f5149  L0_s2.json
+b68d8d34660fe962e8a7d5a0cd11c367c91182404de6fc4e4122b64f380126ca  L0_s3.json
+0a622f673a8da3c73e128cd8779fdb6464fcd52b1517ba5a636c83a01afa80e8  LB_s1.json
+cf1d8eea9e928d11c73654ad7984735ec583205d979dd34cdf1ac33ebd87006d  LB_s2.json
+d3164bd692062c72be4b611739ee6ed7412ba7bfa2f0e620121d37b5cc2e3157  LB_s3.json
+Training time, seconds: G 602, 612, 586; L0 1413, 1479, 1508; LB 1645, 1632, 1568. Test: 16-36 s a run.
+Losses over the last 100 updates (move, pen, velocity): G 0.024, 0.009, 0.003; L0 0.027-0.037, 0.011-0.024,
+0.005-0.006; LB 0.018-0.019, 0.004-0.005, 0.002.

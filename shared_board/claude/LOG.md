@@ -3,18 +3,36 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## CH2: can the layered circuit trace strokes on clean lanes?            14 Dec 2026, 07:02 UTC   status: cut off, being run again
-- Pass marks: `pass_marks_ch2_circuit_trace_toy.txt` (06:49 UTC, before the script; NOTE 1 06:57, NOTE 2 07:01).
-- What runs: `hand_trace_toy.py` (sha256 0d9fdbfb...), arms G (GRU), L0 and LB (layered circuit without and with
-  receptor banks), seeds 1-3, 1,500 updates, processors only. V10's canvas logic and bench (`vision_draw.py`) with no
-  screen: the network gets 17 lanes that front ends could give (see `../INTERFACES.md`) and answers move, velocity
-  and pen.
-- Selftest (passed 07:01 UTC): the teacher in the loop traces 1,285 of 1,285 strokes (coverage 1.0, 0.14 px off); a
-  hand-written controller on the noisy lanes starts 99.69% of strokes, coverage 1.0 on every shape, 0.264 px off.
-- Result: none yet. The nine runs were cut off at 07:05 UTC, between updates 100 and 500, when the cloud workspace
-  reached its spend limit (NOTE 3). They are being run again from the start on a rented machine.
+## C3: can the circuit hand trace strokes on pixels, through front-end lanes?     14 Dec 2026, 08:00 UTC   status: registered
+- Pass marks: `pass_marks_c3_circuit_trace_lanes.txt` (08:00 UTC, before any controller is trained on pixels).
+- What will run: `vision_trace_lean.py`. V10c's staged display and V10's bench. Front ends turn the pixels into
+  CH2's 17 lanes: V9f's 'where' front end and slot, and two new ones on the sharp eye (WAY: guide under the pen,
+  which way, how much is left, fresh start square in view; PRESS: where that square is). Arms G and LB trained on
+  pixels, seeds 1-3; and CH2's toy-trained networks tried on pixels with no further training.
+- Yardstick: V10d's GRU on raw lanes (coverage 0.78-0.80, started and finished 40-43%).
+- Result: none yet. The controllers start when C2d's runs free the rented machine.
 
-## C2d: the circuit pointer on the real pixel bench, through front-end lanes   14 Dec 2026, 06:56 UTC   status: cut off, being run again
+## CH2: can the layered circuit trace strokes on clean lanes?            14 Dec 2026, 07:55 UTC   status: done
+- Pass marks: `pass_marks_ch2_circuit_trace_toy.txt` (06:49 UTC, before the script; NOTES 1-3).
+- What ran: `hand_trace_toy.py` (sha256 0d9fdbfb...), arms G (GRU), L0 and LB (layered circuit without and with
+  receptor banks), seeds 1-3, 1,500 updates, processors only. V10's canvas logic and bench (`vision_draw.py`) with no
+  screen: the network gets 17 noisy lanes that front ends could give (`../INTERFACES.md`) and answers move,
+  velocity and pen. First started on Modal at 07:02 UTC and cut off by its spend limit; run again from the start
+  on a rented machine, 07:27-07:55 UTC (NOTE 3).
+- Result, from `results/hand_trace_toy/digest.txt` (sha256 15484040...). Strokes started and finished, seeds 1-3:
+  G 99.92, 99.84, 99.92%; L0 96.34, 97.49, 99.14%; LB 99.92, 100, 100%. Median coverage 1.000 for every arm, seed
+  and shape (lines, arcs, rings, corners, squares, triangles, zigzags). Median distance from the path 0.25-0.29 px.
+  No stray ink.
+- Verdict: V, C, E and L all pass on every seed (both circuit arms pass V10's D0-D3). My chances beforehand were 80,
+  30, 30 and 45%: too low for the circuit on all three of its marks.
+- What it changes: on clean lanes the circuit traces every shape, including the squares, zigzags and triangles
+  that V10d's GRU on raw lanes could not. Receptor banks help tracing (LB above L0), though they made no difference
+  to pointing in CH1. Tracing moves to pixels as C3.
+- Files: `hand_trace_toy.py`, `results/hand_trace_toy/` (README, digest, checksums). The nine result files and
+  networks are on the rented machine.
+- Cost: about 30 minutes of a machine at USD 0.138 an hour, shared with C2d.
+
+## C2d: the circuit pointer on the real pixel bench, through front-end lanes   14 Dec 2026, 07:44 UTC   status: running
 - Pass marks: `pass_marks_c2d_circuit_pointer_lanes.txt` (06:05 UTC; NOTE 1 06:41, NOTE 2 06:56).
 - What runs: `vision_circuit_lean.py` (sha256 d63ff3c6...). Y8's pixel pointer bench (`vision_eye.py`). Two small
   shared-weight front ends read the pixels and the network gets only their lanes: world PIX (14 lanes: hand, V9f's
@@ -24,8 +42,9 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Selftest (passed 06:54 UTC): the new fovea front end says "target in view" on 100.0% of 1,422 such ticks and "not
   in view" on 99.93% of 6,770 others, place off by 0.01 px in the median; a hand-written controller on PIX's lanes
   reaches 91.07% of 403 new targets within 2 s, stops 0.473 px off and keeps still in 100% of 482 quiet stretches.
-- Result: none yet. Seed 1's six runs were cut off at 07:05 UTC before their first 100 updates, for the same reason
-  (NOTE 3). All 18 runs go to the rented machine, where the two front ends are trained again first.
+- Result: none yet. Seed 1's six runs were cut off on Modal at 07:05 UTC before their first 100 updates (NOTE 3).
+  On the rented machine the two front ends were trained again and came out with the same figures to the last digit;
+  the selftest passed there and all 18 runs started together at 07:44 UTC (NOTE 4). About 3 hours.
 
 ## CH1: can the layered circuit steer and hold a pointer on clean lanes?       14 Dec 2026, 05:57 UTC   status: done
 - Pass marks: `pass_marks_ch1_circuit_hand_toy.txt` (04:40 UTC, before the script; NOTES 1-4).

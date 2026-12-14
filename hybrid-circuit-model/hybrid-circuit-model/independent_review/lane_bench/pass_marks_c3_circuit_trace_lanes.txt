@@ -1,0 +1,101 @@
+PASS MARKS AND PREDICTIONS: C3, the circuit hand traces strokes on pixels, through front-end lanes
+(vision_trace_lean.py)
+Written Monday 14 December 2026, 7:00 pm Sydney time (08:00 UTC), by Claude (an AI assistant made by Anthropic).
+Where things stand as this is written: CH2 has passed (results/hand_trace_toy/, runs ended 07:55 UTC). C2d's 18
+runs are under way and have no result. vision_trace_lean.py exists as a draft. Its two new front ends were tried on
+this chat's own processors while they were designed, the front ends alone: the first design for "is a fresh start
+square in view" (the highest of a score a pixel, as C2d's fovea front end has it) said yes on 0% of such ticks after
+300 updates, and still 0% after 120 updates with a per-pixel answer added; the design below, in a 120-update trial,
+said yes on 38% and no on 99.5%, with the place 0.4 px off. A full-length trial is running and its result is not
+known. No controller has been trained on pixels. The owner pre-authorised runs at 4:20 pm and is away overnight.
+
+WHY
+CH2's rule 1: the layered circuit traced every shape on clean lanes (99.9-100% of strokes started and finished with
+receptor banks), so stage 2 moves to pixels, built as C2d was. The yardstick is V10d, a GRU on 3,075 raw lanes plus
+a "which way" front end, on this same bench: strokes started 97-99%, median coverage 0.78-0.80, 0.89-0.92 px from the
+guide, started and finished 40-43%, squares 50-60%, zigzags 49-54%, triangles 21-26%.
+
+THE DISPLAY AND THE BENCH
+V10c's staged display (vision_draw_c.py: a stroke's start shows alone as a pointer target until the pen is down on
+it; then the guide shows) and V10's bench on it, unchanged: 200 streams of 1,500 ticks from blank, bench seed 7,
+every shape equally often, the network driving alone, scored by vision_draw.py's stroke_metrics and summarize.
+
+THE FRONT ENDS (trained once, seed 1, then frozen for every arm and seed)
+- WHERE: V9f's front end on the outer view with V9f's slot, as in C2d (the same trained front end), plus one rule:
+  the slot is emptied while the pen is down.
+- WAY (new; V10d's WhichWay shape, 8,693 trainable numbers) reads the sharp eye and says four things: is a guide,
+  inked or not, under the pen (within 3 px); which way the teacher would move along it; how much of the stroke is
+  still to trace, as 0-1 for 0-8 px or more, and 0 once the stroke is finished; is a start square that has not
+  been pressed yet in view.
+- PRESS (new; C2d's fovea shape with one score a pixel, 1,441 trainable numbers) says where that square is.
+  WAY and PRESS are trained together: 1,000 updates of 16 streams x 128 ticks of practice on the staged display
+  with V10d's mix of shapes, the teacher driving, and the pen made to slip up for one tick on 2% of tracing ticks
+  so that the eye also sees a stroke with the pen up in mid-path; Adam, learning rate 0.003 on a cosine schedule.
+
+THE LANES (CH2's 17, now made from pixels)
+  the hand and the pen: as CH2 (the pet's own senses)
+  pen down: "path" when WAY says a guide is under the pen; "which way" from WAY; "end shown" and the path left when
+            WAY's path left reads under 0.95 (7.6 px)
+  pen up:   "press point shown", with its offset: PRESS's place if WAY says a fresh start square is in view;
+            otherwise the hand's own place if WAY says a guide is under the pen with more than 1.5 px left (the pen
+            came up in mid-stroke); otherwise the slot's place if the slot is full
+
+ARMS (hand_trace_toy.py's networks, CH2's, unchanged; seeds 1-3)
+  G    a GRU on the 17 lanes          LB   the layered circuit with receptor banks (CH2's better circuit arm)
+Six runs trained on pixels. L0 is not trained on pixels: it was the weaker circuit arm in CH2 and processors are
+short tonight. Also run, as T0 (reported, not marked): CH2's nine networks (G, L0, LB on seeds 1-3), trained on the
+toy only and never on pixels, on the same pixel bench.
+
+PRACTICE
+C2d's: DAgger for 1,500 updates of 32 streams x 512 ticks (the network drives a stream with a chance rising to 0.8
+by update 1,000; 5% of streams power-cycled a window); V10's loss; Adam on the cosine schedule; gradient clipped at
+1; learning rate 0.001 for G and 0.02 for LB; two exact substeps a tick; V10d's mix of shapes.
+
+MARKS (each must hold on every one of seeds 1-3, for the networks trained on pixels)
+  V    The lanes from pixels are enough for some network: G passes V10's D0 and D1.
+  S    Past V10d: LB's median coverage is at least 0.90 and it starts and finishes at least 60% of strokes.
+  D    LB passes all four of V10's marks, D0-D3 (as CH2 states them).
+  E    Every shape: LB's median coverage is at least 0.90 on each of the seven shapes.
+  L    Level with the GRU on the same lanes: LB is within 5 points of G on strokes started and on started-and-
+       finished, within 0.05 on median coverage, and at most 0.2 px worse on median accuracy.
+Reported, not marked: T0; each shape's numbers; how often the hand moves in quiet stretches; seconds an update.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  V 60%   S 55%   D 25%   E 35%   L 50%
+  Seed 1, my single guesses (started %, coverage, accuracy px, started and finished %):
+    G 97, 0.97, 0.6, 80        LB 96, 0.95, 0.7, 75        T0's LB: 70, 0.60, 1.0, 30
+Why D is low: finishing 90% of strokes on every seed needs the path left read from pixels to about a pixel, and the
+first press on the real square within 2 px after an approach that starts on the slot's coarse place. Why T0 is
+low: the toy's lanes had small random errors, and the networks never met a front end's mistakes.
+CH2's predictions for the circuit were too low on every mark; I have not raised these to make up for it.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. D passes: tracing on pixels is done for v1's hand. Next: a human-like speed profile, and drawing from intent
+   (the same lanes driven by the core instead of by the eye).
+2. S passes and D fails: find the failing part (starting, following, turning, finishing) from the per-shape
+   numbers and T0; fix the front end or lane the evidence names; one more round.
+3. V fails: the lanes from pixels are not good enough. Fix the front ends before any controller work.
+4. T0's LB within 10 points of the pixel-trained LB on started-and-finished: a hand can be trained on the toy and
+   moved to pixels without retraining, which changes how v1's hand is trained.
+
+ONE DECLARED REVISION
+For an arm whose started-and-finished share on seed 1 lands between 50% and 90% with its losses still falling over
+the last 300 updates: 3,000 updates, nothing else changed. Any other change before a result is a dated NOTE.
+
+SELFTEST (vision_trace_lean.py check, after the front ends are trained and before any controller)
+1a. On fresh practice streams WAY says "fresh start square in view" on at least 97% of the ticks with one in view
+    and "no" on at least 97% of the others; PRESS's place is off by at most 0.5 px in the median and 1.5 px at the
+    95th percentile.
+1b. WAY says "guide under the pen" on at least 97% of such ticks and "no" on at least 97% of the others; its
+    direction has a median cosine of at least 0.97 with the teacher's; its path left is off by at most 0.75 px in
+    the median; it reads "more than 1.5 px left" on at least 97% of the ticks where that is so and "1.5 px or
+    less" on at least 90% of the ticks where that is so.
+2.  The lanes stay in 0-1.
+3.  Reported: CH2's hand-written controller on the pixel lanes, 100 streams of the bench.
+4.  Reported: seconds an update for each arm.
+If 1a or 1b fails, no controller starts; the front end is fixed first, under a dated NOTE.
+
+COST AND WHERE
+The rented vast.ai machine (USD 0.138 an hour), after C2d's runs end: about 3.5 hours for the six runs, about
+USD 0.50, inside the USD 5 the owner approved for tonight. Networks are saved on that machine, never in the
+repository.

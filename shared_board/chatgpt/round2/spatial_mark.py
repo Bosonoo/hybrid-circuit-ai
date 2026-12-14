@@ -51,7 +51,8 @@ def assess(actual,requests,tail):
         index = v[:,:2]==m
         if index.any():
             ok = whole[index.any(1)]
-            by_shape[name] = dict(n=metric(index),stroke=metric(made[index]),whole=metric(ok),
+            by_shape[name] = dict(n=metric(index),starts=metric(starts[index]),
+                                  stroke=metric(made[index]),whole=metric(ok),
                                   coverage=float(np.median(cover[index])),stray=float(np.median(stray[index])))
     return dict(n=n,whole=metric(whole),pairs=metric(whole[:n//2]&whole[n//2:]) if (j>=0).all() else None,
                 strokes=metric(wanted),starts=metric(starts),made=metric(made),ends=metric(finished),

@@ -1,0 +1,49 @@
+B1f | At which turn did the wording matter?
+2026-12-14 22:55:15 UTC before any final package, test forms or results.
+
+Use the six frozen B1 packages, once, on CPU, with no new learning
+or feedback. This is B1 L's required new language set and its
+controls. Make 128 additional conversations per seed. Keep the order
+of the original L1 30 messages, topics, unknowns, questions, the two
+correction locations and 14 ordinary interruptions. Replace all
+six initial values and both new ones with fresh literals absent
+from practice. Use 1,024 different literals per seed, 3,072 across
+three seeds. Use eight letters following the same pattern as the
+paired follow-up work. Normal capitalisation for proper names.
+The fictional colour and food names are a deliberate challenge.
+
+After all six final weights and inference code are frozen, write
+four phrases for each of telling, correcting and asking about each
+of eight topics. Ask a complete question. No fragment, unassigned
+pronoun or value supplied in a question. No practice, feedback,
+selection, second attempt, or addition to the dictionary. Compare
+after removing punctuation, case and the literal from the template.
+Check against the old practice, held and new templates, inspect
+all 96, then lock the exact inputs, overlap counts, grader and
+predictions before scoring. Use a reproducible run with salt 719348
+for values and 896301 for the clauses. Author-written language,
+neither outside human users nor independent estimates per word.
+
+Repeat the same 128 histories on each of eight panels. Three digits
+indicate whether each part uses familiar (0) or new (1) forms.
+Order of digits is initial statements, corrections, final questions.
+Use exactly the same literals, interruptions and questions across
+partners except the designated change. Do not substitute an easier
+panel if any fails. Daytime inference with the true internal state.
+No replay, list or access to a target during speaking. Measure the
+inherited L1 B criteria on every panel. Mark whole reference replies
+and termination separately. A wrong reply cannot pass by just
+saying something. Publish the first full exchange and a count for
+each response type. No given answer tells the agent how to react.
+L1 B still counts mentions, so also display exact wording, old
+value mentions, false refusals, invented claims and nontermination.
+
+L1 B for 111 together with the existing original L1 familiar is
+the main B1 L decision. The other seven panels cannot rescue 111.
+For 000 predict a pass by both. For the other seven panels predict
+both miss on at least one seed. Also report paired counts of changes
+from correct to wrong and from wrong to correct at the three edges
+from 000 and the three edges into 111. Report which change costs the
+most whole sessions per seed. No conclusion that the information
+was never stored from this comparison alone. Retain earlier blind,
+new value and earlier control counts separately.

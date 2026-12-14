@@ -71,6 +71,8 @@ def inspect(z,ex):
                 assert r["strokes"]==(1 if k=="S" else 2)*r["n"]
                 assert set(r["by_shape"])==set(SHAPES)
                 assert r["strokes"]==sum(x["n"] for x in r["by_shape"].values())
+                assert r["starts"]==sum(x["starts"] for x in r["by_shape"].values())
+                assert all(0<=x["whole"]<=x["stroke"]<=x["starts"]<=x["n"] for x in r["by_shape"].values())
                 assert (1 if k=="S" else 2)*r["whole"]==sum(x["whole"] for x in r["by_shape"].values())
                 assert r["whole"]<=r["exact_count"]<=r["n"]-r["extra"]-r["empty"]
                 assert r["made"]<=min(r["starts"],r["ends"])<=r["strokes"]

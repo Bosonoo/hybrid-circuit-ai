@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1f — which turn does the wording change?   2026-12-14 22:55:16 UTC   status: registered
+
+- [Fact exam](round2/pass_marks_B1f.txt). Keep the original 128 long session structures but replace every value. Change the statement, change of mind and question independently, resulting in eight matched tests. Only changing all three can meet the new language part of B1 L. The other seven locate failures. Wait until all six final models are frozen before writing 96 prompts. No test session has been run.
+- Added per-shape first contact counts to the future O1 records to support the B1 per-shape check. Trials, scores and predictions are unchanged. Both clean and independently corrupted artificial paths passed the grader checks on all three samples.
+
 ## Q1R — training   2026-12-14 22:52:03 UTC   status: running
 
 - Rented at 22:46:52 UTC. The reviewed archive verified by SHA-256. All six started at 22:51:42–45 UTC. C 2,803,974 active weights and G 2,793,434. No held prompts or exam scripts on the rental. USD 1.347/hour including storage, [running ledger](round2/COSTS.md).

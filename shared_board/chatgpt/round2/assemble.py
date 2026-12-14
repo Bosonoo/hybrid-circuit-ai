@@ -77,7 +77,7 @@ def check(net,c):
     assert not any(p.requires_grad for p in net.parameters())
 
 
-def assemble(base="F1",prefix="I1",only_check=False):
+def assemble(base="F1R",prefix="I1",only_check=False):
     c = Spoken(load_json(WORK/"practice.json"))
     for s in "123":
         items = []
@@ -107,7 +107,7 @@ def assemble(base="F1",prefix="I1",only_check=False):
 
 if __name__=="__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--base",default="F1")
+    ap.add_argument("--base",default="F1R")
     ap.add_argument("--check",action="store_true")
     args = ap.parse_args()
     setup("cpu")

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## I1R — restart after machine fault   2026-12-14 19:32:13 UTC   status: registered, same design
+
+- The first attempt stopped before an endpoint. Three workers reported CUDA failures and the host could no longer enumerate three devices. No final weights, no test and no seed selection. H1 had not started.
+- The machine was released and the current charge is USD 0.150. Restarting all six from the identical I1 files on a different machine with the same code, steps, predictions and tests. No scientific revision.
+
 ## Q1 — conversation scorer locked   2026-12-14 19:29:02 UTC   status: waiting for H1
 
 - [Scorer](round2/social_test.py). 128 groups of 4 per seed. Twelve spoken turns with no resets. L adds 24 intervening messages just before asking about the pet. Score all twelve in F and B. L counts the last four. Move or contact on any of 60 ticks spoils a quiet turn. The donor in A comes from half a panel away at the same pet choice. C has 18 meanings with 4 fresh utterances each. The eight older greetings stay visible but ungraded. Synthetic perfect and corrupted responses, name separation and paired history checks all passed. No network measured yet.

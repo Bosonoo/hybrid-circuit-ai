@@ -23,10 +23,10 @@ def grade(row):
     return result
 
 
-def report(export):
+def report(export,prefix="HX",source="H1",parent="HX",filename="digest.txt"):
     root = HERE/"results"
-    folder = root/"HX"
-    lines = ["HX | Which signal carried the answer? 384 histories per line. 192 pairs.",
+    folder = root/parent
+    lines = [prefix+" | Which signal carried the answer? 384 histories per line. 192 pairs.",
              "Full grades require both the spoken sentence and the last ten positions within 1.5 pixels.",
              "Path grades require every new word in order, including the terminal colour, by nearest input code.",
              "The first tick starts from the original query. Cuts swap the result of tick 3 in S and 4 in N.",
@@ -40,9 +40,12 @@ def report(export):
             if export:
                 save_json(folder/file,load_json(WORK/file))
             return load_json(folder/file)
-        z = get(f"HX_{name}_result.json")
-        ex = get(f"HX_{name}_examples.json")
-        assert z["name"]==name and z["meta"]==load_json(root/"H1"/f"H1_{name}_alias_result.json")["meta"]
+        z = get(f"{prefix}_{name}_result.json")
+        ex = get(f"{prefix}_{name}_examples.json")
+        assert z["name"]==name and z["meta"]==load_json(root/source/f"{source}_{name}_alias_result.json")["meta"]
+        if prefix!="HX":
+            old = load_json(root/"HX"/f"HX_{name}_result.json")
+            assert all(z[k]["inputs"]!=old[k]["inputs"] for k in ("S","N"))
         for key,h,cut in (("S",6,3),("N",9,4)):
             row = z[key]
             assert (row["depth"],row["cut"],row["n"],row["equivalent"])==(h,cut,384,True)
@@ -87,7 +90,7 @@ def report(export):
             lines.append(f"{arm} {key}  "+"".join("P" if v else "F" for v in rows)+
                          ("  PASS" if all(rows) else "  FAIL")+("  RIGHT" if all(rows)==want else "  WRONG"))
     data = "\n".join(lines)+"\n"
-    f = folder/"digest.txt"
+    f = folder/filename
     if export:
         f.write_text(data,encoding="utf-8",newline="\n")
     else:

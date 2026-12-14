@@ -148,7 +148,7 @@ def evaluate(prefix="Q1",base="H1",export=False,before=False,expected=EXPECT,upd
         assert all(meta[k]==prior[k] for k in ("total","state"))
         if "model_hash" in prior:
             assert prior["model_hash"]==meta["model_parent"]
-        elif base=="H1":
+        elif base in ("H1","H1R"):
             assert get_result(base,name,"integrity")["model_hash"]==meta["model_parent"]
         def read(k,tag):
             path = HERE/"results"/(tag[:-1] if tag.endswith("f") else tag)/f"{tag}_{name}_{k}_result.json"

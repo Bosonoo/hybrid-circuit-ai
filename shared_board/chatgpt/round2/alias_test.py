@@ -58,8 +58,8 @@ def score(q,finished,location,travel,press,view,want,unknown):
                 contact=int(press.any(1).sum()),finished=int(finished.sum()))
 
 
-def panel(agent,name,kind,d,c,salt=831091):
-    lines,want,view,proof = stories(kind,int(name[1]),d,c,salt)
+def panel(agent,name,kind,d,c,salt=831091,build=stories):
+    lines,want,view,proof = build(kind,int(name[1]),d,c,salt)
     dev = agent.device
     h = hashlib.blake2b(digest_size=16)
     h.update(json.dumps(lines,sort_keys=True).encode())
@@ -116,13 +116,13 @@ def panel(agent,name,kind,d,c,salt=831091):
 
 
 @torch.inference_mode()
-def evaluate(name,d,c,device,prefix="H1",loader=load,agent=Linked,salt=831091):
+def evaluate(name,d,c,device,prefix="H1",loader=load,agent=Linked,salt=831091,build=stories):
     net,meta = loader(name,c,device,prefix)
     system = agent(net,c)
     result = dict(started=clock(),name=name,meta=meta,quiet=QUIET,motion=MOTION,salt=salt)
     samples = {}
     for key in DEPTH:
-        result[key],samples[key] = panel(system,name,key,d,c,salt)
+        result[key],samples[key] = panel(system,name,key,d,c,salt,build)
         print(clock(),prefix,name,key,"recorded",flush=True)
     result["ended"] = clock()
     save_json(WORK/f"{prefix}_{name}_alias_examples.json",samples,compact=True)

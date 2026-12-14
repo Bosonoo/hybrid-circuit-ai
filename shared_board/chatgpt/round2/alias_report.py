@@ -47,7 +47,7 @@ def scores(read,tag):
     return earlier,fresh
 
 
-def verify(export=False,prefix="H1",base="I1R",expect=EXPECT,loaded=None):
+def verify(export=False,prefix="H1",base="I1R",expect=EXPECT,loaded=None,source=None,updates=6000):
     folder = HERE/"results"/prefix
     lines = [prefix+" | Follow a chain to an answer and an action. Invented names withheld throughout.",
              "D three links. W three links, withheld wording. S six links. N nine links. U no path.",
@@ -72,10 +72,14 @@ def verify(export=False,prefix="H1",base="I1R",expect=EXPECT,loaded=None):
         ex = load_json(path)
         meta = z["meta"]
         assert z["name"]==name and z["quiet"]==20 and z["motion"]==150
-        assert meta["previous"]==base and meta["updates"]==6000
-        par = get("language",base)["meta"]
-        assert par["practice"]==meta["parent"] and par["model_hash"]==meta["model_parent"]
-        if prefix=="H1":
+        parent = source or base
+        assert meta["previous"]==parent and meta["updates"]==updates
+        par = get("language",parent)["meta"]
+        assert par["practice"]==meta["parent"]
+        if source:
+            par = get("integrity",source)
+        assert par["model_hash"]==meta["model_parent"]
+        if prefix in ("H1","H1R"):
             check = get("integrity")
             assert check["name"]==name and check["model_parent"]==par["model_hash"]
             assert check["practice"]==meta["practice"] and check["unchanged"]<check["total"]

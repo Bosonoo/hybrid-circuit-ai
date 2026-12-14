@@ -31,10 +31,10 @@ def vocabulary(d,c):
     return known
 
 
-def stories(panel,seed,d,c,salt=831091):
+def stories(panel,seed,d,c,salt=831091,reserve=TEST):
     rng = np.random.default_rng([salt,ord(panel),seed])
     h = DEPTH[panel]
-    shown = TEST if panel=="W" else (LINK,QUERY,ACTION)
+    shown = reserve if panel=="W" else (LINK,QUERY,ACTION)
     order = list(itertools.permutations(range(3),2))*(N//6)
     rng.shuffle(order)
     used = vocabulary(d,c)

@@ -29,9 +29,9 @@ CONFIG = {"S":(6,3),"N":(9,4)}
 MODES = ("full","transfer","reset","silent","flat","erase")
 
 
-def stories(d,c,seed,key):
+def stories(d,c,seed,key,salt=749954):
     h,cut = CONFIG[key]
-    rng = np.random.default_rng([749954,seed,ord(key)])
+    rng = np.random.default_rng([salt,seed,ord(key)])
     order = list(permutations(range(3),2))*(N//6)
     rng.shuffle(order)
     used = vocabulary(d,c)
@@ -120,9 +120,9 @@ def intervention(mode,cut,log):
     return settle
 
 
-def panel(d,c,agent,seed,key):
+def panel(d,c,agent,seed,key,salt=749954):
     h,cut = CONFIG[key]
-    texts,truth,items,want,view = stories(d,c,seed,key)
+    texts,truth,items,want,view = stories(d,c,seed,key,salt)
     dev = agent.device
     hash_ = hashlib.blake2b(digest_size=16)
     hash_.update(json.dumps([texts,items]).encode())
@@ -180,17 +180,17 @@ def panel(d,c,agent,seed,key):
 
 
 @torch.inference_mode()
-def evaluate(name,d,c,device):
-    net,meta = load(name,c,device,"H1")
+def evaluate(name,d,c,device,source="H1",prefix="HX",salt=749954):
+    net,meta = load(name,c,device,source)
     agent = Linked(net,c)
     z = dict(name=name,meta=meta,started=clock())
     examples = {}
     for k in CONFIG:
-        z[k],examples[k] = panel(d,c,agent,int(name[1]),k)
+        z[k],examples[k] = panel(d,c,agent,int(name[1]),k,salt)
         print(clock(),name,k,"recorded",flush=True)
     z["ended"] = clock()
-    save_json(WORK/f"HX_{name}_result.json",z)
-    save_json(WORK/f"HX_{name}_examples.json",examples)
+    save_json(WORK/f"{prefix}_{name}_result.json",z)
+    save_json(WORK/f"{prefix}_{name}_examples.json",examples)
 
 
 def checks(d,c):

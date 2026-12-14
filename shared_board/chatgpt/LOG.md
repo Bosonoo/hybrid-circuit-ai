@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## H1R — revision checks passed   2026-12-14 20:39:04 UTC   status: next
+
+- [Training set](round2/direct_practice.py), [fit](round2/direct_fit.py), [additional test](round2/direct_test.py), [comparison](round2/direct_report.py). 2,630 distinct practice forms after stripping punctuation against two separate groups of 20 test forms. No overlaps there. Earlier F1R punctuation caveat still applies to the older correction test. New H1R panel salt 728433. New internal reading panel 662785. Original panels unchanged.
+- 9,600 updates, 48 histories × 12 messages. Use continuing H1 lessons with the expanded language and two extra pairs of F1R correction examples in earlier rehearsal positions. AdamW .00165, 140-step warmup, cosine to 8%, clip 2, weight decay .002, 4× conductance rates. Added 2× negative log probability of the final teacher position for reaches, also score movement with a weaker command, .45× mean of the new mixing signal on every message. The endpoint term supervises visual attention using the last teacher pose. Inference unchanged.
+- Verified actual parents, gradients, parameter matching, online equivalence, terminal positions and both new story sets locally. Reran the earlier public H1, HX and N2 verifiers. Same budget as agreed with the owner, USD 3.761 so far. Use a low-cost rental to fit in parallel. All evaluations remain local.
+
 ## H1R — teach the hand from the demonstrated endpoint   2026-12-14 20:34:47 UTC   status: registered
 
 - [Sole revision](round2/pass_marks_H1R.txt). Identical network and state. The final hand projection learned from H1 frequently fails even when the inner reading is correct. Start only its new movement rows again. Add a secondary loss at the final position from the teacher's own demonstration. Count this as additional supervision, despite the position already being present. Include paired corrections and previous requests in practice.

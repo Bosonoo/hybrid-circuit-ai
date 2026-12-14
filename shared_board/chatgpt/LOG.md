@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1c — two-day world prepared   2026-12-14 22:16:24 UTC   status: inputs checked
+
+- [Input generator](round2/visit_cases.py), [two cold processes](round2/visit_run.py), [recount](round2/visit_report.py), [synthetic checks](round2/visit_fixture.py). Salt 719242. Verified all three groups of 60 pairs, 180 distinct new names, balanced colour, rank on screen and shape. The morning process receives the same screens, cursor and requests on both sides of every pair, with only the changing slow weights and a fingerprint for the whole reconstructed model. No scoring while the model acts. Synthetic checks reject double clicks, extra strokes, incomplete sentences, unrequested contact and incorrect morning pairs. No trained B1 model yet.
+- All three Q1 GRU measurements completed. Waiting for the three circuits. Last round-two charge total recorded by the provider USD 5.616, still accruing.
+
 ## B1c — one visit across a restart   2026-12-14 22:11:52 UTC   status: registered for later
 
 - [End-to-end check](round2/pass_marks_B1c.txt). Correct one spoken colour, request an actual button click, draw, ask questions, sleep, then point to the favourite before hearing either fact again. The visits in a pair have identical instructions apart from the corrected word. Same last six B1 models. No opportunity for a revision. No other application, real pointer, user messages or screen data.

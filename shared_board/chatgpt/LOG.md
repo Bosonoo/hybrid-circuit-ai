@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## J2 — pressure from motor feedback   2026-12-14 22:02:26 UTC   status: prepared
+
+- [Hand change](round2/contact_model.py), [practice](round2/contact_fit.py), [worlds](round2/contact_panels.py), [score](round2/contact_report.py). Pressure adds 137,187 trainable weights on C, 137,131 on G. The existing motion vector grows by 41 and 43 values. A learned current can change the old spectral drive and pressure. Added units see the same displacement receptors, mass and request, held drives and the first tick of the existing programme clock. The learned mixture can suppress the earlier drawing link at its midpoint. No externally timed press, gesture tag, button box or stored dialogue.
+- Lock 6,300 AdamW updates, learning rate 0.0019, 180 warm-up then cosine to 2.5%, conductance factor 4.6, clipping 1.25. 96 demonstrations of 72 ticks, pressure on four teacher ticks, movement, speed and H1R endpoint emphasis. Small cost on use of the extra drive. No supervision of its selection or extra gesture label. All earlier weights frozen. No speech target. “select” and “hover” use raw letters with the unfamiliar word code. The 24 held forms pass the overlap check.
+- Tests on synthetic events checked missed release, double click, premature movement, one-pixel and 1.5-pixel boundaries and timing. All 21 screen panels passed sampling checks. [Withdrawn Tk panel](round2/contact_panel.py) uses the images of the actual canvas controls, replays contact offline and never touches a system pointer. No captured screen or saved images. It measures transfer to a simple custom interface only. Gradient and live calculation matched with random tensors on CPU and GPU. No trained J2 model, scores or change to the parent plan. Q1 continues.
+
 ## J2 — a click that waits for the target   2026-12-14 21:51:21 UTC   status: registered for later
 
 - [Mouse and delayed contact](round2/pass_marks_J2.txt). Aim to teach the same hand to press and release based on what it sees and where it is. Delay the display beyond all practice, push the hand away in flight and compare paired point versus click requests. This will run on all final models with the Z1 connection after the language tasks. No general desktop control, external click command or separate model. No J2 data or model measurements yet.

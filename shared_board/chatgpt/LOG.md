@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HZ — deterministic replay locked   2026-12-14 23:57:24 UTC   status: ready
+
+- [Replay](round2/constraints.py), [trial](round2/constraint_test.py), [recount and input fingerprints](round2/constraint_report.py). Salt 3806101. Depth 3 through 9 with first shared edge, changed internal pair, same endpoint statements and even target centres. Deterministic operations on the local GPU with float32 matrix products and independent float64 reconstruction. The model receives none of the probe labels.
+- Before measuring any learned model, untrained random C and G produced a tiny mismatch in the language matrix when evaluating the same turn twice, up to 0.00000012. Reproducible summation fixes it. Both artificial trials then matched exactly on all state, words and actions with split error below 0.00000004. Checked a deliberately constructed chain and every paired input set. No tolerance relaxed.
+
 ## O1 — drawing positions and corrections   2026-12-14 23:54:28 UTC   status: training
 
 - Rented at 23:49:53 UTC, USD 1.347 per hour including storage. Reviewed inputs and archive checksum verified. Training began at 23:54:04 UTC. Six learners started at 23:54:12–13 UTC, one per GPU. No exam inputs or grading scripts. The [ledger](round2/COSTS.md) now includes an extra USD 0.030 on the final Q1R invoice. Its settled amount is USD 1.214, up from USD 1.184 immediately after release.

@@ -1,0 +1,72 @@
+PASS MARKS AND PREDICTIONS: CS3, can the circuit carry out a plan? (circuit_plan.py)
+Written Tuesday 15 December 2026, 3:22 am Sydney time (14 December, 16:22 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_plan.py does not exist yet. Nothing has been run for this task on any network.
+
+WHY
+CH3 was the first test of drawing from intent: the hand was told which shape to draw and nothing said which way to
+go. No network made a stroke, the GRU included, and the write-up's reading was that turning "a square" into "this
+way now" is a planner's job: a part that holds the plan and learns shapes as sequences of moves, feeding the hand
+the "this way now" lanes it already follows (CH2). CS1 then showed why the plain circuit could not be that part: it
+cannot keep a state that depends on its own last state, and a plan's place ("which leg am I on") is such a state.
+CS3 is the planner's job by itself, in CS1's harness: given a wish, say the heading of the leg to draw now, move to
+the next leg each time the hand reports a leg done, and say when the shape is finished.
+
+THE TASK (PLAN; one beat is CS1's beat)
+Eleven lanes. Eight are wishes, each a shape given as its legs' headings in quarter turns from the first leg:
+    line 0 | corner-left 0 1 | corner-right 0 3 | hook-left 0 1 2 | hook-right 0 3 2 | square-left 0 1 2 3 |
+    square-right 0 3 2 1 | zigzag 0 1 0 1
+Three are events, exactly one a beat: "leg done" with chance p, else one of two fillers.
+A stream is a run of episodes. Between episodes no wish lane is on for 2 to 6 beats. Then one wish, chosen evenly,
+comes on and stays on. Each "leg done" while it is on moves the plan to the next leg. When the last leg is done the
+wish stays on for 1 to 3 more beats and then goes off. "Leg done" also turns up between episodes, where it means
+nothing.
+After every beat the network says one of six things: idle (no wish); heading 0, 1, 2 or 3 (the heading of the leg
+now being drawn); or done (every leg done, the wish still on).
+The place in the plan is a count that only the network keeps: nothing on the lanes says which leg it is.
+Practice: p = 0.5, streams of 48 beats, 64 fresh streams an update, 2,000 updates, CS1's rates and schedule.
+Tests, on 200 fresh streams of 256 beats each (bench seed 7):
+    NORMAL  p = 0.5; scored on beats 129-256 (FAR).
+    SLOW    p = 0.15, never practised: a leg takes about three times as long. Scored on all 256 beats.
+Also reported: the share of whole shapes (from the wish coming on to its going off) with every beat right.
+
+ARMS (seeds 1-3; trainable counts within 10% of one another, by the selftest)
+  G    CS1's GRU.
+  L    CS1's plain layered circuit (no loop).
+  LF   CS1's loop circuit (a loop of 16 cells).
+  LS   CS2's LF with two-switch links.
+  DL   The looped layer of ChatGPT's SX test, as rebuilt and repeated in CS2d (arm D0): a learned input layer
+       (11 lanes to 32 signals), one layer of cells that all feed back, sharp signals, a linear readout. The cell and
+       the layer are ChatGPT's; two of its parts are weighted sums and not cells.
+Hand-built parts: none in any arm. Labels: the task's own answers only. State outside the network: none.
+
+MARKS (each on every one of seeds 1-3)
+  V    The task can be learned: G is right on at least 90% of beats in NORMAL (FAR) and in SLOW. If V fails, no
+       circuit arm is judged.
+  N    The plain circuit cannot do it by a fading count: L is under 90% in SLOW. (Reported either way; N failing
+       would mean this task does not need a loop at these lengths.)
+  P-DL, P-LS, P-LF   The arm is right on at least 90% of beats in NORMAL (FAR) and in SLOW. Judged one by one.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  V 80%    N 75%    P-DL 65%    P-LS 50%    P-LF 40%
+  Seed 1, single guesses (NORMAL FAR, SLOW): G 99, 97.   L 80, 60.   LF 95, 85.   LS 97, 90.   DL 99, 97.
+Why P-LF and P-LS are not higher: the place in the plan is a count with a reset, which CS1's loop learned, but the
+answer is "this wish AND this place", and the cups showed how unreliable our loops are when two things must be
+taken together. Why P-DL is not higher: six classes and eleven lanes in place of three and five, and a state that
+must be wiped at each new wish.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. A circuit arm passes: it becomes the planner of the next test, in which a planner's headings drive CH2's tracing
+   hand to draw a wished shape with nothing to follow. If more than one passes, the one with the fewest parts that
+   are not cells goes forward (LF, then LS, then DL).
+2. Only DL passes: the planner is built on ChatGPT's layer, credited, and the cells-only question stays open.
+3. V passes and no circuit arm does: carrying out a plan is beyond these circuits at this size and practice. Say so,
+   and do not start the joined drawing test.
+4. V fails: one declared revision (below); if it fails again the task is too hard as posed and is made smaller.
+
+DECLARED REVISION (at most one)
+Only if V fails and G's loss on seed 1 is still falling by more than 5% over the last 500 updates: every arm is run
+again with 6,000 updates, three seeds, everything else unchanged.
+
+COST
+15 runs on processors on the machine already rented: about 35 minutes for the circuit arms, a few for G and DL.
+About USD 0.15. No GPU, no download.

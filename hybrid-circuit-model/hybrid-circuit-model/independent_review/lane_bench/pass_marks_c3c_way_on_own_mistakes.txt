@@ -87,3 +87,31 @@ rule above C3c waits until that is understood. It is, well enough to go on:
    is what WAY2's practice adds; the hold stays exactly as C3b has it (C3b's pass marks allow no second design of
    it tonight). The third is a state the teacher reaches too, so WAY2 may not mend it.
    My chances now, with this in hand: W1 80%, H2 30%, E2 20%, T2 25%. The marks stand as written.
+
+NOTE 3 (12:09 am Sydney time, 13:09 UTC, 14 December UTC): RESULT
+From the rented machine: logs_vast/c3c.log (job 11:52:18 to 13:03:59 UTC, rc=0; WAY2's practice took 3,475 s) and
+results/trace_lean_c/digest.txt (sha256 96bee8d6a4198439001d3bac9f7db8fa3bc8c14a696c134684a7ea44bac86ad1, 2,197
+bytes; the copy in the repository has the same sha256).
+  W1  FAIL  On fresh teacher-driven streams WAY2 says "no guide under the pen" rightly on 96.26% of such ticks
+            (the mark asks 97%; WAY 98.82%) and "finished" on 84.52% of the ticks with 1.5 px or less left (the
+            mark asks 90%; WAY 100.0%). Its direction: median cosine 0.988 (WAY 0.994), worst tenth 0.818 (0.878).
+            The other lines of the mark are met.
+  H2  FAIL  CH2's hand-written controller on C3c's lanes: 95.22% started, median coverage 0.933, 62.2% started
+            and finished. The mark asked for 88%. C3b's lanes gave 70.19%, C3's 63.02%.
+  E2  FAIL  Median coverage by shape: squares 0.87, triangles 0.71, zigzags 0.71 (the mark asks 0.90 on each).
+  T2  FAIL  CH2's three GRUs: 58.52, 57.52 and 60.80% started and finished (the mark asked 75% each; C3b's lanes
+            gave 62.49, 58.83, 63.24%).
+All four marks fail. My chances were W1 80%, H2 40% (30% after NOTE 2), E2 35% (20%), T2 35% (25%).
+Reported: strokes lifted at the end by the hand-written controller, C3b's lanes then C3c's: lines 92 then 90%, arcs
+89 then 83%, rings 86 then 76%, corners 90 then 87%, squares 71 then 42%, triangles 5 then 6%, zigzags 88 then
+70%. CH2's L0 on C3c's lanes: 33.01, 25.40, 46.09% started and finished (4.04, 8.60, 20.04% on C3b's); LB 0.00,
+0.23, 7.05% (0.00% on C3b's).
+WHAT FOLLOWS, by rule 3 above: WAY2 lost ground on the teacher's own states and is not used. C3b's lanes stay the
+best on offer (70.19% for the hand-written controller). No rerun, and no further design tonight.
+Why it most likely went this way (a reading, not a measurement): on C3b's lanes about half the triangles and a
+tenth of the squares still go round the wrong way, and in those states the canvas's labels say "turn back" and
+"not finished" for pictures that look just like a stroke going well. Practising on them gives the front end
+contradicting answers for the same picture, and its ordinary readings got worse. One frame cannot tell which way
+round a nearly closed stroke is going. The order of work this points to: first stop the wrong-way starts (a
+tighter hold), then practise the direction on the controller's own states, or give the front end something that
+shows where the ink is fresh (two frames, or the retina's change map).

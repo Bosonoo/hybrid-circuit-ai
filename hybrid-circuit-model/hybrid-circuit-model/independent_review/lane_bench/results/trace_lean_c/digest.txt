@@ -1,0 +1,15 @@
+C3c (vision_trace_lean_c.py; pass_marks_c3c_way_on_own_mistakes.txt): C3b's lanes with WAY2 for WAY, on pixels.
+V10's bench on the staged display: 200 streams of 1,500 ticks, bench seed 7. pix: trained on pixels. toy: CH2's network, never trained on pixels.
+
+kind arm seed strokes started% coverage  acc px  stray st+fin% pen up% still% D0 D1 D2 D3 shapes   coverage by shape (line, arc, ring, corner, square, triangle, zigzag)
+toy  G      1     863    86.10   0.9310   0.522  0.000   58.52   98.75  99.04 n  Y  Y  n       n    1.00  1.00  1.00  0.96  0.86  0.68  0.69
+toy  G      2     871    85.42   0.9286   0.530  0.000   57.52   98.58  99.34 n  Y  Y  n       n    1.00  1.00  1.00  0.96  0.86  0.68  0.69
+toy  G      3     880    87.61   0.9332   0.518  0.000   60.80   98.58  99.34 n  Y  Y  n       n    1.00  1.00  1.00  0.96  0.85  0.68  0.69
+toy  L0     1     612    89.87   0.9239   0.792  0.020   33.01   99.88  99.63 n  Y  Y  n       n    1.00  1.00  1.00  0.98  0.87  0.71  0.74
+toy  L0     2     563    90.05   0.9238   1.019  0.045   25.40  100.00 100.00 Y  n  Y  n       n    1.00  1.00  1.00  0.97  0.87  0.72  0.78
+toy  L0     3     703    92.18   0.9335   0.597  0.000   46.09   99.33  99.44 Y  Y  Y  n       n    1.00  1.00  1.00  0.98  0.88  0.70  0.76
+toy  LB     1     431    93.97   0.9368   2.905  0.522    0.00  100.00 100.00 Y  n  n  n       n    1.00  1.00  1.00  0.98  0.90  0.72  0.77
+toy  LB     2     432    93.98   0.9331   2.129  0.259    0.23   99.68 100.00 Y  n  n  n       n    1.00  1.00  1.00  0.99  0.91  0.72  0.79
+toy  LB     3     468    93.80   0.9366   2.092  0.239    7.05   99.55 100.00 Y  n  n  n       n    1.00  1.00  1.00  0.99  0.89  0.71  0.78
+
+WAY2 on fresh teacher-driven streams (W1 False): {"guide_ticks": 1851, "guide_yes_pct": 100.0, "guide_no_pct": 96.26, "way_ticks": 863, "way_cos_median": 0.988, "way_cos_p10": 0.818, "left_err_median_px": 0.001, "left_err_p95_px": 1.25, "unfinished_said_pct": 98.21, "finished_said_pct": 84.52, "unfinished_far_said_pct": 100.0, "stage_yes_pct": 96.92, "stage_no_pct": 100.0, "press_ticks": 313, "press_yes_pct": 100.0, "press_no_pct": 99.1, "press_err_median_px": 0.423, "press_err_p95_px": 0.779}

@@ -69,6 +69,39 @@ takes screen captures, controls other programs, installs a background
 service or contacts a cloud endpoint during inference. The speed button
 changes how many simulated 20 ms ticks run on each display update.
 
+### Next preview in preparation
+
+**Circuit Companion.cmd** uses the later B1 package. The launcher
+is prepared for testing. The final B1 files are not yet packaged. The original Circuit Desk launcher stays available. Both
+windows act only inside their own small simulated displays. The B1
+window starts at normal speed, one 20 ms tick per update when the
+computer keeps up. It does not run automatically at login.
+
+The **Examples** menu offers editable lines in an order worth trying.
+They only fill the box. Send one at a time. Getting a line of this
+rehearsed exchange right tells us little about an unseen wording.
+**Buttons** draws three local controls. Their own pixels go to the
+model. The ring marks its position, and the display counts actual
+presses and releases. Switching to **Paper** keeps the conversation.
+An unrequested release is possible even during ordinary chat. These
+controls never click other applications.
+
+- **Save state** and **Load latest** keep the live state, including
+  visual features. They apply only to the same weights. **Start fresh**
+  clears the current state while leaving those weights intact.
+- **Day → Sleep and save a new version** uses the model's accumulated
+  internal activity to change its weights and starts a new day. This
+  is an explicit action and creates an additional private file. No
+  questions, saved replies or original text are inputs to this step.
+  The normal launcher reopens the original. **Day → Open latest learned
+  version** starts a clean session from the most recent saved weights.
+- The two kinds of files contain private information and are **not
+  encrypted**. Keep them off public storage. They are in
+  `preview/B1/sessions` and `preview/B1/versions`, under the private
+  model directory. Closing the window saves nothing automatically.
+  Reopening the original leaves any saved files where they were.
+  **Window → Keep window on top** affects only this window.
+
 ## Verify the evidence
 
 Run this from a clean checkout with Python, PyTorch and NumPy
@@ -283,6 +316,29 @@ python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage all
 python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage cpu --device cpu
 python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage vision
 python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage sessions
+```
+
+QA changes the learned mixture at inference on the same Q1
+weights. Then Q1R keeps the mixture continuous and broadens practice.
+The Q1R test words are separate from both the earlier Q1 panels and
+the additional forms used in training. The first two commands below
+also check the original Q1 behaviour with unchanged weights.
+
+```sh
+python -I -B blend_check.py check
+python -I -B blend_check.py C1 G1 C2 G2 C3 G3
+python -I -B varied_panels.py
+python -I -B varied_test.py check --device cpu
+python -I -B varied_test.py C1 G1 C2 G2 C3 G3 --before
+python -I -B varied_fit.py check --source Q1
+python -I -B varied_fit.py C1 G1 C2 G2 C3 G3 --source Q1
+python -I -B lineage.py --source Q1 --tag Q1R --steps 10800 --family alias --frozen social
+python -I -B varied_test.py C1 G1 C2 G2 C3 G3
+python -I -B social_test.py C1 G1 C2 G2 C3 G3 --source Q1R --prefix Q1R
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1R --stage all
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1R --stage cpu --device cpu
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1R --stage vision
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1R --stage sessions
 ```
 
 ## Looking inside the language and hand circuits

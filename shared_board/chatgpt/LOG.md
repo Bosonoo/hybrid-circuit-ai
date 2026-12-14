@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1 — later preview wired to the same package   2026-12-14 23:09:52 UTC   status: dry run
+
+- [New window](round2/candidate_desktop.py) and [fabricated checks](round2/desktop_fixture.py). A separate launcher keeps the I1R preview unchanged. One explicit Save state or Sleep operation per choice. Sleep makes a new private set of weights, checks it back and clears the live state. It cannot change the original. Earlier state saves only work on that exact weight version. Files stay unencrypted under the private model directory, never in Git.
+- Added a local canvas with three Tk controls. Releasing on the same control as the press selects it. The model sees only button pixels and its own position. Actual click events stay in this app. Typed examples fill the box and send nothing. Optional always-on-top for this window. No access to other programs. Verified the hidden window size, the four displays, press/release accounting, cancellation, a failed save and the empty next state in both architectures. All checks used fabricated weights, inputs or an in-memory file. No model ability credit. B1 weights will be packaged only after J2.
+
 ## B1 — identity and scoring checks ready   2026-12-14 23:05:23 UTC   status: no B1 measurements yet
 
 - [Match the practice inputs](round2/candidate_path.py), [component checks](round2/candidate_checks.py), [whole candidate](round2/candidate_report.py). The paired practice comparison ran on all 45 pairs of existing records through Q1, including the separate training of the eye. Stored parent weight fingerprints are available from I1 onward. Earlier practice summaries alone cannot prove that no other weights changed.

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HV — distinguish a unit vector from a short one   2026-12-14 23:44:25 UTC   status: registered
+
+- [Audit and attention measurement](round2/pass_marks_HV.txt). Check the HCR dot products against the true cosine and verify whether either address decision changes. Also observe how often the two learned word mixtures separately select the name being defined and its meaning. Both T panels, three matched pairs. No model edits, practice or change to a question. No further HC revision.
+
 ## HCR — no general repair   2026-12-14 23:43:49 UTC   status: completed, checking address statistic
 
 - [Digest](round2/results/HCR/digest.txt). Last record at 23:42:21 UTC. Both passed E and D. Only G passed T M A B V. Neither passed O X W R J Q I. Mistaken predictions C T M A R B, G X R. Same answers and test history in the one-reading comparison up to the final two requests. The replay checks passed on both samples and all seeds.

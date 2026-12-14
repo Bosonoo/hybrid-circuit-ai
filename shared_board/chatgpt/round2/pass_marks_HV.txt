@@ -1,0 +1,47 @@
+HV | What address and value did the learned attention actually supply?
+2026-12-14 23:44:25 UTC after HCR. Arithmetic audit plus a descriptive measurement. No model change.
+
+Reason. The address statistic in the two reports was a dot product.
+Two normalisations have lower limits on their denominators. If a
+vector between zero and the limit was present, that dot could differ
+from a true cosine. Verify the cosine marks on the exact earlier data.
+If an address is zero, count its similarity as zero and also report
+how many, treating any zero as a failed unit-length check. This check
+takes precedence for the B and I geometry gates. Preserve the original
+record, and any differences, in full.
+
+Measure the same six H1R endpoints, original T and extra T. Use the
+same invented names, same screens and the full pre-question history,
+including the actual hand. Same conditions and sizes as HC and HCR.
+No training, labels or inference changes. For each defining statement
+compare original and projected directions before committing. The
+projection never enters inference here. Confirm the dots, number of
+ordinary acknowledgements, early movement, words and physical results
+of the ordinary write against the earlier results. If parity fails,
+halt attribution. Recompute similarities using float64 norms.
+
+Also measure how the actual mixtures of tokens that drive the
+association break down. For the two changed statements, the source is
+the single common novel name and the value is the other unique novel
+name. This annotation comes from aligning histories in the offline
+audit only. Record the average weight taken from each name by each
+of the two learned attention heads, the remaining weight and the
+fraction of examples with over .80 on the expected word. Also check
+the norm of the resulting value. Verify that reconstructing the local
+mixtures reproduces the keys and values. No diagnostic affects state.
+
+E. Reproduce ordinary trials, matrix and movement counts exactly and
+   the address dot medians on both policies to 0.00001. Reconstructed
+   addresses and values within 0.00001. Required on every seed.
+N. All T address and value lengths in [0.9999,1.0001], including after
+   projection. Report differences between dot and cosine and whether
+   any HCR B or I decision changes. No credit for a wrong statistic.
+P. In >=90% of the defining statements, simultaneously >.80 on the
+   source for address and >.80 on its meaning for the value.
+Predict E passes on both, C misses N and P, G passes N and P. Expect
+B and I unchanged for both. A specific exploratory observation from
+existing records is that in C1 value similarity on the second sample
+has mean .423 but median .001, and the projected address barely moves.
+Predict <.5 of C1 statements put >.80 on the right value. This is
+a seed-specific prediction only. No scientific conclusion depends on
+that forecast. Earlier results are fixed. No new revision or paid run.

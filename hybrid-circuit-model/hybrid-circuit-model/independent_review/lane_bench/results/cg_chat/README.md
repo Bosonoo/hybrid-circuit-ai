@@ -2,7 +2,7 @@
 
 On the project laptop, open `cg_chat.cmd` from `lane_bench` to load the first
 M3 v2c circuit trained on fresh values. It uses the existing Python environment
-and loads just one model. For the revised version use `cg_chat.cmd --variant r1`.
+and loads just one model. For the revised version open `cg_chat_r1.cmd` directly or run `cg_chat.cmd --variant r1`.
 Use `--seed 2` or `--seed 3` to inspect the other runs. No model is selected
 based on a good example.
 

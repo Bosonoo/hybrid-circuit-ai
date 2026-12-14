@@ -3,6 +3,13 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Local chat — can the revised circuit be tried offline?   2026-12-14 08:12:44 UTC   status: done
+
+- Pass marks in `pass_marks_cg_chat.txt` at 07:51 UTC. Ran `cg_chat.py check --variant r1` once on the laptop GPU, seeds 1–3, at 08:11 UTC. All three completed in under 30 seconds combined.
+- `results/cg_chat/r1.json` records four replies per seed. Every seed gave Rex first and Max after correction and restart, with no obsolete name in the last answer. All memory-only restarts and full clears passed. These predictions were right. Familiar names and wording limit what the example shows.
+- Open `cg_chat_r1.cmd` for the revised version, or `cg_chat.cmd` for the original fresh training. Both default to seed 1. The new launcher also passed an open and quit check.
+- [Instructions](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/README.md). The three local snapshots are `~/Documents/data/chatgpt-v1/cf1r_M_s{1,2,3}.pt`. The local check cost USD 0.
+
 ## CF1 — the fresh circuit misses live fact use   2026-12-14 08:03:17 UTC   status: running (fixed control pending)
 
 - Criteria: `pass_marks_cg_native_facts.txt` (07:18 UTC) and conditional `pass_marks_cg_hold_revision.txt` (07:39 UTC).

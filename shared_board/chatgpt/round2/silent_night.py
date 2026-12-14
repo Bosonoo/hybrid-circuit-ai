@@ -24,11 +24,12 @@ def fingerprint(s):
     return hashlib.blake2b(json.dumps(s,sort_keys=True).encode(),digest_size=16).hexdigest()
 
 
-def fresh(d,p,c):
+def fresh(d,p,c,seed_value=331930,tag="N2f",excluded=()):
     seen = set(c.inp)|{w.lower() for w in c.pool}|{w.lower() for w in d["novel"]}
     seen.update(w.lower() for group in d["values"] for w in group)
+    seen.update(x.lower() for x in excluded)
     labels,inputs = {},{}
-    rng = np.random.default_rng(331930)
+    rng = np.random.default_rng(seed_value)
     def invented():
         while True:
             x = coin(rng)
@@ -62,8 +63,8 @@ def fresh(d,p,c):
             labels[sample] = dict(first=init,one=a,two=b,correct=corrected,changed=changed,kept=kept)
             inputs[sample] = [u,v]
     assert len(inputs)==len(labels)==12
-    save_json(WORK/"N2f_inputs.json",inputs)
-    save_json(WORK/"N2f_labels.json",labels)
+    save_json(WORK/f"{tag}_inputs.json",inputs)
+    save_json(WORK/f"{tag}_labels.json",labels)
     print("Fresh synthetic days",fingerprint(inputs))
 
 
@@ -110,6 +111,8 @@ def unchanged(net):
 
 
 def prefix(tag):
+    if tag.startswith(("N2R","N2X")):
+        return {"f":"N2f","n":"N2Rn"}.get(tag[-1],"day")
     return "day" if tag=="N2" else "N2f"
 
 

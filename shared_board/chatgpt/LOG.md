@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## N2R — activity fit and control code   2026-12-14 20:32:15 UTC   status: next
+
+- [Single message transition and fit](round2/activity.py), [test](round2/activity_test.py). Synthetic correlations match direct materialization and full regression. The rank-six solution matches the optimal residual. Independent N2R input digest 49d43efabd5ce4cf22561bd976d2f712. No changes to old samples. Rank measured in the float32 weight difference with the N2 tolerance. Both old scripts still default to the same draws.
+- All rules begin with copies of the same daytime state per seed and owner. No other system generates it. Reopen weights only on day two. Use N2Xa for full activity, N2Xg and N2Xh for guided full and compressed, N2Xs for full signed copy. All use the same camera-free language queries. No paid machine.
+
 ## N2R — can today's own activity replace the prompts?   2026-12-14 20:30:23 UTC   status: registered
 
 - [One revision and controls](round2/pass_marks_N2R.txt). Use the key and strength already produced while learning to accumulate two small sets of simultaneous activity. Fit a rank-six update against the day's final live state. No replay. Three samples including another set of four synthetic owners per seed. Same two restart tests on every I1R model.

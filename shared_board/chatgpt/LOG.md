@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1R — keep the blend and vary the wording   2026-12-14 22:36:24 UTC   status: registered
+
+- [Only Q1 revision](round2/pass_marks_Q1R.txt). Carry the continuous signal from QA into the real model for every use. Improve the practice language and the consequences of getting one reply wrong. Keep the same one-state model, full spoken replies and prior physical examples. No new labels, network, memory or speech rule. Freeze practice before writing a further blind set. Measure the starting models with the same continuous share on those extra samples before training. One new check changes both the time of choosing an activity and the order of inviting the two pets.
+- O1 and later studies inherit all six final Q1R models unconditionally. Future reports will distinguish the complete Q1 exchange from the separate follow-up topic score.
+
 ## QA — my rounding step hid a skill   2026-12-14 22:34:32 UTC   status: done
 
 - [QA results](round2/results/QA/digest.txt) and [plain explanation](RESULTS.md). Last run 22:32:57 UTC. Same six models, no extra labels or training. All ordinary F and B rows matched Q1 exactly. Continuous mixture on every turn raised whole familiar histories on C from 816 to 1,536 out of 1,536. Second sample 751 to 1,532. On G, 1,258 and 1,263 to 1,536 each. Held forms in both samples together, C zero to seven and G 49 to 128 out of 3,072.

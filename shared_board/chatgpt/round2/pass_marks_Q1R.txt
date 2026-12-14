@@ -1,0 +1,61 @@
+Q1R | From a rehearsed sentence to a conversation
+2026-12-14 22:36:23 UTC after all Q1, QA and TH results. The only Q1 revision.
+
+Keep every Q1 endpoint and the very same practice-time computation.
+Use the smooth share measured in QA in the actual circuit on every
+message including painting, talking and following links. No question
+filter, rounding or selective switch. Old results and models stay
+rounded. Check the cost on earlier skills. Improve the range of
+expressions through practice. No extra weights, channels, dictionary
+entries, memory rules or task-specific control. A single state just
+as in Q1. Same user boundaries, 16-token input, ordinary complete
+answer targets, plasticity and hand assistance. No social label of
+which name, activity, subject, question, action or switch to use.
+
+Teach more ways to take each of those conversational turns.
+Use groups where some turns repeat the same intention in different
+words and others require a meaning change. Random interruptions as
+in Q1. Vary the order in a subset of conversations. Reuse earlier
+lessons including their own hand demonstrations. Put more of the
+loss on complete conversational replies that are still difficult.
+Do not use evaluation outputs as targets. No external resources or
+new network. Identical examples and number of updates for each of
+three pairs. C and G active and total size within 1%. Last step.
+Lock the full schedule, assistance and tests before fitting.
+Freeze practice generation before writing further reserve forms.
+
+Primary. Repeat Q1 F B L A C Q R on the original inputs with all
+the same thresholds. R relative to Q1. Also require the same R
+limits against H1R for a claim of original skill retention. Disclose
+whether each line passes separately, including paid-for skills lost
+during Q1. No compensation between seeds. No changes to Q1 grades.
+
+New test. Two further 512-history samples per seed, using reserved
+names absent from all Q1 and QA tests of that seed. Same four histories
+per group. Familiar timings, and 24 interruptions, both with the
+usual questions. A third sample with all twelve inputs freshly
+worded. 72 fresh everyday prompts. Reject previously used inputs,
+including punctuation-only changes and literal name substitutions.
+First measure the same Q1 models under the QA change alone before
+any practice. Record before and after, including the paired physical
+behaviour and transfer. On the extra samples require F B L A C Q
+separately using the original Q1 marks.
+
+X. On 128 further sets of four, change the sequence, keeping familiar
+wording. Choose an activity before the pets are introduced. Ask for
+the other pet's participation before asking for the visitor's. The
+combination is never used during practice. The activity request
+still follows the options. Test the five main turns separately, and
+all twelve. Require the F marks. Supply no replies at inference.
+No other planned activity test takes this test's place.
+
+Expect the smooth Q1 control on extra samples passes F and A in
+both arms, L in both arms, Q only on C, misses B C X in both.
+After the revision I predict F L A Q on both models and both
+samples. Miss B, C and X on both models. Predict both miss R
+against H1R, and pass R against Q1. Also require, for a partial
+gain claim W, an increase of at least 15 percentage points on
+exact individual sentences on the freshly worded B panel over the
+smooth control, on each seed. Expect both pass W. This weaker
+measurement cannot pass B. No second revision or change to any
+later parent's selection after seeing these grades.

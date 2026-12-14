@@ -1,0 +1,63 @@
+N2R | Learn where to place slow changes using traces of the day's activity
+2026-12-14 20:30:23 UTC after all N2 results. Sole N2 revision.
+
+N2 lost many answers while keeping much of the squared signal. It
+threw away smaller directions AND replaced a fit on actual keys with
+a guess about how to wire a key into a nonlinear projection. The
+comparison with guided rehearsal alone cannot separate those changes.
+
+Keep the rank six and topic-free conditions. Let the circuit collect
+two averages (stored as sums) of the activity it actually uses each
+day. Per bank let k be the live 32-value direction, w the strength
+of its write in [0,1], z the existing 64-value split square of k.
+Accumulate A += (w+.01) z z' and B += (w+.01) z k' each message.
+Initial zero. This is deliberately engineered, 12,288 additional
+numbers in the state, twice (64*64+64*32) for both models. No queue,
+token labels, transcript, sleep questions, extra training or teacher
+system. A and B are changed in the same message transition. They
+have no effect during the day. They are discarded at sleep.
+
+Sleep. Let M be the day's final live projection. Fit the rank-six
+change to the existing slow connections minimizing sum of squared
+errors between z' times this change and k'M, weighted as above, plus
+.02 times its squared norm. Use the Cholesky factor of A+.02I and a
+rank-six SVD of the whitened B M. Measure discarded energy and
+relative error in M using projection onto the six output directions.
+This equals the original calculation if applied to N2's six directions.
+Same cold start, no extra weights or change to architecture on waking.
+This is a designed mathematical operation, not spontaneously learned
+consolidation. It processes only final internal projections and sums.
+
+Use all six I1R files unchanged at the start. Grade F B D T R C as
+in N2, including the original guided baseline on the original owners
+and all four new owners on additional samples. Add four more owners
+per seed with different invented words and changed topics. Each
+test requires three full seeds on all three panels. Check arithmetic
+and identical day one replies without using an outcome to select.
+Expect both pass T and C. Expect both improve first morning direct
+by at least 5 points on the original owners per seed (I). Expect G
+passes F. Both miss B, D and R, C also misses F. No second revision.
+
+Controls on original and N2 fresh owners only. Separate models reset
+from the same I1R parents. Report first cold morning familiar and
+withheld percentages in these paired conditions. Same prior bank,
+same day. No extra steps to rescue an answer.
+- Guided with full M as in N1 and I1R, or the N2 rank-six M in
+  place of full. Same 40 rehearsal and 128 control prompts.
+- Unguided signed stack from N2 with full M or N2's rank-six M.
+- Activity fit above without a rank limit, or with the rank-six
+  limit. For full activity fit only, also repeat night two, and
+  the earlier talk checks on night one, on all three panels.
+Check first day live and cold-start answers for agreement across
+conditions. No earlier or current primary grade is replaced by
+a control. Original N2 rank-six stack and I1R guided scores can be
+reused after checking the inputs.
+
+Control forecasts on every seed and both original and N2 fresh
+owners. Predict removing rank truncation improves direct recall
+by >=10 percentage points for both guided (G6) and signed (S6)
+rules in both arms. Predict unguided activity fit at full rank
+passes F, B and D in both arms across all three panels. I predict
+it stays within five points on day one direct and withheld of
+guided full rank on the original and N2 fresh owners (A). The
+controls have no independent revision.

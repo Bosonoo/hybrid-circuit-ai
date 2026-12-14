@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## N2R — can today's own activity replace the prompts?   2026-12-14 20:30:23 UTC   status: registered
+
+- [One revision and controls](round2/pass_marks_N2R.txt). Use the key and strength already produced while learning to accumulate two small sets of simultaneous activity. Fit a rank-six update against the day's final live state. No replay. Three samples including another set of four synthetic owners per seed. Same two restart tests on every I1R model.
+- Separate effect of rank from how to change the slow connections. Compare each of guided rehearsal, N2's signed copy and N2R's internal activity fit with and without the six-direction limit. The primary N2R keeps that limit. Forecasts locked. Local only.
+
 ## HX — deterministic arithmetic for exact state checks   2026-12-14 20:29:08 UTC   status: resuming
 
 - The first unaltered versus instrumented replay agreed exactly on text and both paths. An exact persistent-state check stopped execution before the first result. Repeating one unmodified synthetic input with untrained new connections gave maximum differences 0.000000060 for G and 0.000000030 for C in the fast language matrix alone. Its letter mixtures use parallel floating-point addition. Both differences vanished with deterministic execution.

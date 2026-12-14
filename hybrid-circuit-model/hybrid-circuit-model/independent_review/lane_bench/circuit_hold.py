@@ -42,6 +42,7 @@ import circuit_state2h as h  # noqa: E402
 import circuit_plan as cp  # noqa: E402
 
 OUT = HERE / "results" / "circuit_hold"
+NETS = Path.home() / "Documents" / "data" / "state"          # trained networks, outside the repository (CS2i's folder)
 MARKS = "pass_marks_cs4_hold_switch.txt"
 ARM = "H3"
 CUPS, OTHERS, PLAN, FAR = h.CUPS, h.OTHERS, h.PLAN, cs.FAR
@@ -200,19 +201,34 @@ def train(task, seed, updates=None):
         cp.make = keep
 
 
+def net_path(task, seed):
+    return NETS / f"h3_{task}_s{seed}.pt"
+
+
+def load(task, seed, path=None):
+    """A run's network as it was after practice."""
+    net = hold_net(task, seed)
+    net.load_state_dict(torch.load(path or net_path(task, seed)))
+    return net
+
+
 def switches(net, task):
-    """How far open the switches are on CS1's test streams: the mean gate on beats that change the state and on
-    beats that do not, and over all beats."""
+    """How far open the switches are on CS1's test streams: the mean gate over all beats, on the beats that carry an
+    action (in the cups game, a swap) and on the empty beats, and on the action beats that change the state and
+    those that do not (a swap of the two cups without the ball)."""
     rng = np.random.default_rng([cs.BENCH_SEED, 99, cs.TASKS.index(task)])
     X, y, sym = cs.streams(task, 50, cs.T_TEST, rng)
     rec = []
     with torch.no_grad():
         net.run_beats(torch.from_numpy(X), record=rec)
     m = torch.stack([r[0].mean(-1) for r in rec], 1).numpy()  # (B, T)
+    act = sym < len(cs.ACTIONS[task])
     prev = np.concatenate([np.zeros((len(y), 1), dtype=y.dtype), y[:, :-1]], 1)
     moved = y != prev
-    return dict(all=round(float(m.mean()), 4), change=round(float(m[moved].mean()), 4),
-                same=round(float(m[~moved].mean()), 4), change_beats=int(moved.sum()), same_beats=int((~moved).sum()))
+    mean = lambda k: round(float(m[k].mean()), 4) if k.any() else None  # noqa: E731
+    return dict(all=mean(np.ones_like(act)), action=mean(act), empty=mean(~act), action_change=mean(act & moved),
+                action_same=mean(act & ~moved), action_beats=int(act.sum()), empty_beats=int((~act).sum()),
+                change_beats=int(moved.sum()))
 
 
 # ------------------------------------------------------------------------------------ runs
@@ -221,6 +237,8 @@ def run(task, seed):
     OUT.mkdir(parents=True, exist_ok=True)
     start = hold_net(task, seed)
     net, log, seconds = train(task, seed)
+    NETS.mkdir(parents=True, exist_ok=True)
+    torch.save(net.state_dict(), net_path(task, seed))
     res = dict(task=task, arm=ARM, seed=seed, updates=len(log) * 100, trained=c2g.trained_numbers(net),
                widths=list(net.widths), gain=round(float(net.hold.gain), 3), log=log, seconds=seconds)
     if task == PLAN:
@@ -272,11 +290,12 @@ def digest():
              f"{cs.T_TEST} beats (bench seed {cs.BENCH_SEED}); 'cut': the loop cut, beats 129-256.",
              f"'long': {cs.B_TEST} fresh streams of {c2b.LONG_T} beats, per cent right on beats {c2b.LONG_T // 2 + 1}-"
              f"{c2b.LONG_T}; 'whole': streams right on every beat. 'trained': numbers that practice changes.",
-             "'open': the mean of the switches' gates on the test streams, on beats where the state changes ('chg') and "
-             "where it does not ('same'), at the start and after practice.",
+             "'open': the mean of the switches' gates on the test streams (1 is open, 0 is shut), on the beats that carry "
+             "an action ('act'; in the cups game, a swap) and on the empty beats, at the start and after practice; and "
+             "after practice on the action beats that change the state ('chg') and those that do not ('same').",
              "",
              "task    seed updates trained cells   1-32  33-64 65-128 129-256     cut    loss <0.05 at    long whole "
-             "s/update | open at start chg  same | after chg  same"]
+             "s/update | open at start: act empty | after: act empty   chg  same"]
     for t, s in RUNS:
         r = res.get((t, s))
         if r is None or t == PLAN:
@@ -285,10 +304,12 @@ def digest():
         fu = c2.first_under(r["log"])
         lg = f"{r['long']['late_pct']:7.2f} {r['long']['perfect_streams']:5d}" if "long" in r else "      -     -"
         w0, w1 = r["switch_start"], r["switch_end"]
+        opt = lambda v: "    -" if v is None else f"{v:5.3f}"  # noqa: E731
         lines.append(f"{t:7s} {s:4d} {r['updates']:7d} {r['trained']:7,d} {r['widths'][1]:5d} {b['1-32']:6.2f} "
                      f"{b['33-64']:6.2f} {b['65-128']:6.2f} {b[FAR]:7.2f} {r['bands_cut'][FAR]:7.2f} "
                      f"{r['log'][-1]['loss']:7.4f} {(str(fu) if fu else '-'):>8s} {lg} {r['seconds'] / r['updates']:8.3f} | "
-                     f"{w0['change']:17.3f} {w0['same']:5.3f} | {w1['change']:9.3f} {w1['same']:5.3f}")
+                     f"{w0['action']:18.3f} {w0['empty']:5.3f} | {w1['action']:10.3f} {w1['empty']:5.3f} "
+                     f"{opt(w1['action_change'])} {opt(w1['action_same'])}")
     lines += ["", "The planner task (CS3's practice and tests). NORMAL: beats 129-256 and whole shapes; SLOW: all beats and "
                   "whole shapes; 'cut': NORMAL beats 129-256 with the loop cut.",
               "seed trained cells | NORMAL 129-256 shapes | SLOW    all shapes |    cut    loss <0.05 at s/update"]
@@ -322,12 +343,15 @@ def digest():
     ps = [res[(PLAN, s)]["slow"]["all"] for s in SEEDS if (PLAN, s) in res]
     lines.append(f"  HP  the planner task, NORMAL {pn} SLOW {ps}: "
                  f"{word(None if len(pn) < len(SEEDS) else all(x >= 90.0 for x in pn + ps))}")
-    sw = [(res[(CUPS, s)]["switch_end"]["change"], res[(CUPS, s)]["switch_end"]["same"]) for s in SEEDS + MORE
+    sw = [(s, res[(CUPS, s)]["switch_end"]["action"], res[(CUPS, s)]["switch_end"]["empty"]) for s in SEEDS + MORE
           if (CUPS, s) in res]
+    passed = [s for s in SEEDS + MORE if (CUPS, s) in res and res[(CUPS, s)]["bands"][FAR] >= 90.0]
+    shut = [s for s, a, e in sw if s in passed and e < a]
     lines += [f"  Seeds 4-6, reported: beats 129-256 {far(CUPS, MORE)}, long test {late(MORE)}, loss under 0.05 at "
               f"{under(MORE)}",
-              f"  The switches after practice on the cups (open on beats that change the state, on beats that do not), "
-              f"seeds in order: {sw}"]
+              f"  The switches after practice on the cups (seed, mean gate on swap beats, mean gate on empty beats): {sw}",
+              f"  My guess was: more shut on empty beats than on swap beats on every seed that passes. Seeds at 90% or more "
+              f"on beats 129-256: {passed}; of those, more shut on empty beats: {shut}"]
     text = "\n".join(lines) + "\n"
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "digest.txt").write_text(text)
@@ -403,7 +427,25 @@ def check():
         f"cups network trains {c2g.trained_numbers(net):,} numbers, K3 {c2g.trained_numbers(k3):,}")
     sw = switches(net, CUPS)
     say("7. 18 planned runs, none twice; the switch report counts every beat of its streams",
-        len(RUNS) == 18 and len(set(RUNS)) == 18 and sw["change_beats"] + sw["same_beats"] == 50 * cs.T_TEST, f"{sw}")
+        len(RUNS) == 18 and len(set(RUNS)) == 18 and sw["action_beats"] + sw["empty_beats"] == 50 * cs.T_TEST
+        and sw["action_same"] is not None, f"{sw}")
+    import tempfile
+    n4 = hold_net(CUPS, 2)
+    with torch.no_grad():
+        z_before = n4(X)
+    opt4 = torch.optim.Adam(n4.parameters(), lr=0.02)
+    Xb, yb, _ = cs.streams(CUPS, 16, 16, rng)
+    F.cross_entropy(n4(torch.from_numpy(Xb)).reshape(-1, cs.CLASSES[CUPS]), torch.from_numpy(yb).reshape(-1)).backward()
+    opt4.step()
+    with torch.no_grad():
+        z_after = n4(X)
+    with tempfile.TemporaryDirectory() as d:
+        torch.save(n4.state_dict(), Path(d) / "n.pt")
+        back = load(CUPS, 2, Path(d) / "n.pt")
+        with torch.no_grad():
+            same = torch.equal(back(X), z_after)
+    say("8. a network saved after one update loads back, into a network built from the same seed, with the answers it "
+        "had when saved, which are not the answers it started with", same and not torch.equal(z_after, z_before))
     torch.set_num_threads(1)
     n3 = hold_net(CUPS, 2)
     opt = torch.optim.Adam(n3.parameters(), lr=1e-9)

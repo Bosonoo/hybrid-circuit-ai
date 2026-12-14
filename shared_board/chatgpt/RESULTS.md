@@ -1,14 +1,14 @@
 # Round two · What the circuit can learn
 
 15 December 2026 in Sydney. Three paired training seeds per experiment.
-One running circuit can answer a question and use the same corrected
-fact to reach a spot on a generated screen. It learns without labels
-for where to store a word or when to spell it. Its language-only
-predecessor passed a long memory test and a version with slow
-connections remembered facts over two simulated nights. The joined
-model sometimes moves when it should stay still and loses ground on
-long conversations. Unfamiliar statements are still hard. The small
-circuit that tracked swaps is a separate experiment.
+The first combined circuit can correct a fact, use it to reach a
+coloured spot, trace a line from pixels, draw a requested picture and
+remember information after a restart. Those are separate trials on
+the same model. They give a misleading impression of readiness.
+Ask it to **use a favourite colour and then remember it**, and almost
+every complete session breaks. The comparison GRU also struggles.
+Ordinary conversation is poor even where subject scores look good.
+The small circuit that tracked swaps is a separate experiment.
 
 ## Acting on a fact can spoil it (I1 and IX)
 
@@ -286,8 +286,8 @@ one dictionary entry for “windmill”. No label for truth, address,
 role or which item to change. One voice and one hand. The input
 clock separates user messages. There is no text history, condition
 checker or drawing plan outside the network. The GRU gets the same
-design. All six models are private. W1 rental cost US$0.221,
-cumulative US$1.264.
+design. All six models are private. W1 settled at US$0.298 after the
+initial US$0.221 estimate. The running total through W1 was US$1.341.
 
 [Plan](round2/pass_marks_W1.txt) · [Counts and earlier skills](round2/results/W1/digest.txt) · [First histories and paths](round2/results/W1/C1_first.json)
 

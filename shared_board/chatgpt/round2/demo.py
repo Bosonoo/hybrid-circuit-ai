@@ -271,7 +271,7 @@ class Window:
 def run():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model",default="C1",choices=("C1","C2","C3","G1","G2","G3"))
-    ap.add_argument("--prefix",default="I1")
+    ap.add_argument("--prefix",default="I1R")
     ap.add_argument("--check-ui",action="store_true")
     args = ap.parse_args()
     setup("cpu")

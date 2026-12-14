@@ -142,7 +142,7 @@ def algebra():
     print("Online plasticity checked against closed form")
 
 
-def check(task,c,table,device,build=base,agent=Linked,source="I1",loss=objective):
+def check(task,c,table,device,build=base,agent=Linked,source="I1R",loss=objective):
     algebra()
     sizes = []
     for seed in (1,2,3):
@@ -190,7 +190,7 @@ if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("names",nargs="+")
     ap.add_argument("--device",default="cuda")
-    ap.add_argument("--source",default="I1")
+    ap.add_argument("--source",default="I1R")
     args = ap.parse_args()
     setup(args.device)
     if args.device=="cuda":

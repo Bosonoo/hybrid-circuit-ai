@@ -187,3 +187,37 @@ must run in a new Python process. Results are written privately. Public
 reporters read their own evidence without `--export`. Only use the export
 option when deliberately preparing new public results. Keep prior
 comparisons and private artifacts separate from any new reproduction.
+
+IX replays the speech and a separate blank-canvas control on each I1
+model. I1R is the one continuation with mixed practice. It uses the
+same inference code, clocks, parameter count and state as I1. The
+second continuous sample runs alongside the first in the vision stage.
+K1 uses I1R even if a seed loses ability.
+
+```sh
+python -I -B interference.py C1 G1 C2 G2 C3 G3
+python -I -B mix_fit.py C1 G1 C2 G2 C3 G3
+python -I -B mix_test.py C1 G1 C2 G2 C3 G3 --stage confirm
+python -I -B mix_test.py C1 G1 C2 G2 C3 G3 --stage all
+python -I -B mix_test.py C1 G1 C2 G2 C3 G3 --stage cpu --device cpu
+python -I -B mix_test.py C1 G1 C2 G2 C3 G3 --stage vision
+python -I -B restart.py night 1 C1 G1 C2 G2 C3 G3 --prefix I1R
+python -I -B restart.py morning 1 C1 G1 C2 G2 C3 G3 --prefix I1R
+python -I -B restart.py night 2 C1 G1 C2 G2 C3 G3 --prefix I1R
+python -I -B restart.py morning 2 C1 G1 C2 G2 C3 G3 --prefix I1R
+python -I -B deliver.py C1 G1 C2 G2 C3 G3 --prefix I1R
+```
+
+H1's [independent test of reasoning](pass_marks_H1.txt) uses these
+same six I1R models as starting points. It extends each one with two
+128 by 128 arrays of changes in connection strength and a learned
+current that can read those connections repeatedly. Only the original
+speaker and movement cells can deliver outputs. The new read rule,
+input coding and time budget are human design choices.
+
+```sh
+python -I -B alias_fit.py C1 G1 C2 G2 C3 G3 --source I1R
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --stage all
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --stage cpu --device cpu
+python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --stage vision
+```

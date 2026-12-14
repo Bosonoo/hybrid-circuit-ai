@@ -47,7 +47,7 @@ def scores(read,tag):
     return earlier,fresh
 
 
-def verify(export=False,prefix="H1",base="I1",expect=EXPECT,loaded=None):
+def verify(export=False,prefix="H1",base="I1R",expect=EXPECT,loaded=None):
     folder = HERE/"results"/prefix
     lines = [prefix+" | Follow a chain to an answer and an action. Invented names withheld throughout.",
              "D three links. W three links, withheld wording. S six links. N nine links. U no path.",
@@ -149,6 +149,6 @@ def verify(export=False,prefix="H1",base="I1",expect=EXPECT,loaded=None):
 if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--export",action="store_true")
-    ap.add_argument("--base",default="I1")
+    ap.add_argument("--base",default="I1R")
     args = ap.parse_args()
     verify(args.export,base=args.base)

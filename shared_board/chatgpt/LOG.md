@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 — conversation scorer locked   2026-12-14 19:29:02 UTC   status: waiting for H1
+
+- [Scorer](round2/social_test.py). 128 groups of 4 per seed. Twelve spoken turns with no resets. L adds 24 intervening messages just before asking about the pet. Score all twelve in F and B. L counts the last four. Move or contact on any of 60 ticks spoils a quiet turn. The donor in A comes from half a panel away at the same pet choice. C has 18 meanings with 4 fresh utterances each. The eight older greetings stay visible but ungraded. Synthetic perfect and corrupted responses, name separation and paired history checks all passed. No network measured yet.
+
+## I1R — six training runs underway   2026-12-14 19:29:02 UTC   status: running
+
+- All six started 19:28:40 UTC. One host at about US$1.224/hour including storage from 19:24:14. Verified the training archive before use. Used the provider's proxy after the direct connection was unavailable. No test panels or user data sent.
+- H1 is already registered to use every final I1R endpoint, even if performance drops. Use the same machine for that practice immediately after checking the six files. This saves a transfer and a second startup. Keep the combined bill separate from earlier work. All scoring will be local. K1 and H1 scripts default to I1R now that the single I1 revision has been used. No change to either test.
+
 ## I1R — learn to keep the fact through the action   2026-12-14 19:23:54 UTC   status: registered and ready
 
 - [Single revision](round2/pass_marks_I1R.txt), [lessons](round2/practice_mix.py), [fit](round2/mix_fit.py), [test](round2/mix_test.py), [comparison](round2/mix_report.py). Exact I1 network and online rule. No resets or restorations. Half of practice mixes ordinary facts with commands, colours, earlier tasks and complete stroke demonstrations. The other half rehearses earlier conversation. Same intervention-free model for K1 and H1 afterwards, whether better or worse.

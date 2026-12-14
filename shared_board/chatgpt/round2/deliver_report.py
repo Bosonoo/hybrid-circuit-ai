@@ -7,7 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from lessons import HERE,WORK,load_json,save_json
 
 
-def report(export=False,prefix="I1"):
+def report(export=False,prefix="I1R"):
     folder = HERE/"results"/"K1"
     lines = [f"K1 | Offline packages against {prefix} on CPU. Simulated pen on a blank square.",
              "Checksums include the exact vocabulary. Practice exchanges are absent from the package.",
@@ -47,7 +47,7 @@ def report(export=False,prefix="I1"):
 
 if __name__=="__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--prefix",default="I1")
+    ap.add_argument("--prefix",default="I1R")
     ap.add_argument("--export",action="store_true")
     args = ap.parse_args()
     report(args.export,args.prefix)

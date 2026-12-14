@@ -120,7 +120,7 @@ def compare(name,d,p,prefix,loader=load,reference=Session):
 if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("names",nargs="+")
-    ap.add_argument("--prefix",default="I1")
+    ap.add_argument("--prefix",default="I1R")
     args = ap.parse_args()
     setup("cpu")
     torch.set_num_threads(1)

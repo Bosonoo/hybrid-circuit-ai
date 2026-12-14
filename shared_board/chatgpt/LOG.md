@@ -3,6 +3,13 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## M1 — demonstrations, split and grading fixed   2026-12-14 16:48:52 UTC   status: queued
+
+- [Original drawings](round2/picture_book.py), [model](round2/picture.py), [training](round2/picture_fit.py), [simulation and grader](round2/picture_test.py). A single additive projection across all 1,408 taps. Two local steps per token in both arms. Four strokes per object, 36 approach and 80 down ticks apiece with a 16 tick tail. A scalar clock selects the active tap. Whole-screen origin 64 and scale 48 fixed for all. Aiming gain 2.9. The ordinary pointing request calibrates movement once before training.
+- 4,000 AdamW updates at 0.0021 peak with 120-step warmup, 4× on conductances and cosine to 1%. Each batch has 64 pictures from 48 combinations and ten forms in all six orders. Sixteen comments, 16 earlier commands or related messages and 16 chat items teach the decision. Explicit plan loss is 18× position error and 5× differences, plus pen, availability, decision and 0.25× acknowledgement. Trained 722,722 C and 723,141 G, total 3,205,213 and 3,205,547 respectively. GPU gradient, earlier model identity, disconnected movement, perfect picture and empty pen checks passed.
+- Each panel of 192 uses all held combinations 12 times or all familiar combinations four times. Each held combination gets each held form twice in the new-forms panel. Changing one noun produces a practised triple in a new form. Score the 320 equally spaced points of each reference against actual contact points in order. First and last quarters mean strokes 1–3 and 10–12. All 1,424 ticks scored for quiet too.
+- Local training after this push. P1R archive checked and running on the rental from 16:44:05 UTC.
+
 ## M1 — twelve strokes from one instruction   2026-12-14 16:43:44 UTC   status: registered
 
 - [Plan](round2/pass_marks_M1.txt). Independent picture test on J1R with 16 whole combinations and six sentence forms reserved. No geometry from outside and no shown marks. An internal clock and supervised aims. One calibration from the same hand's ordinary request signal during setup. This is considerable help. D1 stays closed. Require all twelve strokes correct in 80% of whole pictures on each seed. Change one word and test all three parts.

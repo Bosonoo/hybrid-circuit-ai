@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## TH — can an older answer be recovered intact?   2026-12-14 21:37:20 UTC   status: registered
+
+- [TH](round2/pass_marks_TH.txt). The gap on follow-ups after adding H1 may reflect competition at the output. Test this directly. Exchange only one component of state before the same follow-up. Separately remove only the final contribution to speech by the newer connections. Try to recover the original utterances, including errors. Three seeds each of I1R, H1R, and Q1 when complete. No training or change to the agent. Q1 continues as scheduled.
+
+## Z1 — lock the comparison and its costs in parameters   2026-12-14 21:37:20 UTC   status: prepared
+
+- [Connection](round2/compose_model.py), [practice](round2/compose_fit.py), [test](round2/compose_test.py), [scoring](round2/compose_report.py). The extra weights for the selection of inputs are 915 (C), 783 (G). The shared random matrix and two ordinary letter distributions already exist. No neurons with a designated subject. On the comparison without the new connection, keep Y1 architecture unchanged. In both, rehearse and adjust every previously active Y1 parameter. No change to inference on earlier checkpoints.
+- After Y1, first run Z1b on every untouched parent. Then Z1u without and Z1 with the connection. New stories use salt 552901. Same 11,100 updates in each, AdamW 0.0013, other schedule as Q1. Blocks of twelve with five on composition, two social, two mixed including picture and motor practice, two on the route and one on earlier language links. In the new lessons 48 histories per update. Sometimes the movement is about the other pet. Prior help inherited. Extra emphasis at the demonstrated endpoint. No internal target. Each batch type reproduced the same input digest twice. Final state and gradients still to check on actual parents. Trial-level scoring independently checked on clean, perturbed and boundary cases.
+- Fixed a pre-run issue in my Y1 training sampler. The shared loader calls sample and the generator called it draw. Verified dispatch without using the model. No Y1 or Z1 training or score.
+
 ## Q1 — learning from whole replies   2026-12-14 21:31:30 UTC   status: running
 
 - The single rental finished starting. Input checksum correct. Training launched at 21:30:54 UTC, all six workers confirmed by 21:31:22. No agent-only prompts or answer keys from the examinations travelled with them. Training counts as registered, 2,803,974 active on C and 2,793,434 on G. The [invoice](round2/COSTS.md) currently shows USD 0.080 for the new run, USD 4.661 total.

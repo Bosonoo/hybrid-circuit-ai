@@ -102,6 +102,10 @@ DEPTH = 8
 
 
 class Travels:
+    def sample(self,j,seed):
+        # Shared alias_fit.batch asks each lesson for sample.
+        return self.draw(j,seed)
+
     def __init__(self,c):
         self.open = np.array([[c.ids(s.format(v=v)) for s in FAMILIAR.opening] for v in COLOURS])
         self.prompts = [np.array([c.ids(s) for s in group]) for group in

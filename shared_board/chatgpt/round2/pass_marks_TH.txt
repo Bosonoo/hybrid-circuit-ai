@@ -1,0 +1,59 @@
+TH | What happened to ordinary follow-up questions?
+2026-12-14 21:37:19 UTC before new examples or any TH measurement. Q1 in training.
+
+H1R names the topic of an old follow-up much less often than I1R.
+The earlier weights are frozen, so it would be misleading to describe
+this yet as forgetting the original skill. Is the old answer still
+available at the very last moment? How does the subject pass to the
+next turn when both versions of the sentence are equally plausible?
+
+Use all six H1R endpoints, and all six corresponding I1R starting
+models, matched seeds. Repeat on all six Q1 endpoints unconditionally
+after training. No retraining here. Only this attribution experiment.
+No revision. Score all 234 previously held T1 items from the same
+language bench. First replicate the stored ordinary topic totals on
+the same device. Report exact matches too. The reference can itself
+be false. Never interpret mentioning a subject as telling the truth.
+
+Make a second test. Group those records by identical follow-up
+question. Make as many disjoint pairs as possible with distinct
+subjects. Ask about each via new parallel phrasings of the first
+turn, without an example containing the same text in practice. Vary
+only the topic between halves, then issue exactly the same follow-up.
+At least three phrasings of the opening per pair. No programme picks
+or checks a subject during generation. Require explicit mention
+of the right subject without the alternative, plus a complete
+reply. Score both members, the wrong subject, and the exact match.
+Repeated formulations of a topic are not independent samples.
+
+On those new histories, immediately before the second message,
+exchange only one component of live state with its partner. Compare
+the language voltage, ordinary plastic matrices, route through
+movement (intention), and H1 association matrices. No alterations
+while the first turn runs. Also record the effect of removing only
+the final contribution of the H1 association to speech. That last
+test changes no state and reruns no part of the memory update. Give
+each branch the same intervention. No probe or answer goes back in.
+For I1R only applicable fields exist and there is no change to speech.
+Keep the known help of each parent. No extra targets or state.
+
+P  H1R, every seed. Removing only the association contribution at
+   the second answer must recover every I1R sentence exactly on the
+   234 cases and on all new pairs, including I1R's mistakes.
+   This equality is expected by construction if earlier state was
+   undisturbed. Try to falsify it.
+S  New pairs in ordinary operation. At least 65% of individual
+   replies right and 45% of complete pairs right on every seed.
+V  Require S plus at least 60% of exchanges of language voltage
+   follow their donor and lose at least 40 points on the original.
+   Swapping only the ordinary matrices must cost at most 10 points.
+M  The opposite of V. Require S and the same donation and loss for
+   ordinary matrices. Swapping voltage costs at most 10 points.
+R  Q1 only. Within 3 points of I1R on the original 234 and within
+   5 points of I1R on new pairs. On all seeds.
+
+Predict P passes on both architectures for H1R. Predict I1R C passes
+S V but misses M. I1R G misses all three. H1R and Q1 C and G miss
+S V M. Q1 C and G miss R. A rule that turns off one signal for
+follow-up questions would know which question was asked. No such
+rule, switch or generator is going into the actual companion.

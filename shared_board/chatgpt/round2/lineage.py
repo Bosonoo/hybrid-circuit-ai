@@ -35,7 +35,8 @@ def pair(name,source,tag,steps,frozen,family,published=False):
     assert all(v.isfinite().all() for v in current.values())
     from alias_model import Relational
     from spatial_model import Spatial
-    model = dict(alias=Relational,layout=Spatial)[family]
+    from compose_model import Joined
+    model = dict(alias=Relational,layout=Spatial,joined=Joined)[family]
     c = Spoken(load_json(WORK/"practice.json"))
     net = model(name[0],c,int(name[1]))
     net.load_state_dict(current,strict=True)
@@ -45,10 +46,13 @@ def pair(name,source,tag,steps,frozen,family,published=False):
     if frozen=="parent":
         free = {k for k in names if k.startswith("layout.")}
         assert all(k in previous or k.startswith("layout.") for k in current)
-    elif frozen in ("social","route"):
-        fixed = FROZEN+(("layout.",) if frozen=="route" else ())
+    elif frozen in ("social","route","combine"):
+        fixed = FROZEN+(("layout.",) if frozen!="social" else ())
         free = {k for k in names if k!="slow" and not k.startswith(fixed)}
-        assert set(previous)==set(current)
+        additions = set()
+        if frozen=="combine" and family=="joined" and "sel.weight" not in previous:
+            additions = {"sel.weight","sel.bias"}
+        assert set(previous)|additions==set(current)
     else:
         raise ValueError(frozen)
     assert sum(names[k] for k in free)==meta["trainable"]
@@ -77,8 +81,8 @@ if __name__=="__main__":
     ap.add_argument("--source",required=True)
     ap.add_argument("--tag",required=True)
     ap.add_argument("--steps",required=True,type=int)
-    ap.add_argument("--frozen",choices=("parent","social","route"),required=True)
-    ap.add_argument("--family",choices=("alias","layout"),required=True)
+    ap.add_argument("--frozen",choices=("parent","social","route","combine"),required=True)
+    ap.add_argument("--family",choices=("alias","layout","joined"),required=True)
     ap.add_argument("--published",action="store_true")
     a = ap.parse_args()
     run(**vars(a))

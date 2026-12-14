@@ -114,7 +114,7 @@ def outcomes(rows,answers,ending,paired):
     return rec
 
 
-def score(agent,rows,paired,new):
+def score(agent,rows,paired,new,branch_test=branches):
     n = len(rows)
     half = n//2
     indices = (0,half,1,half+1) if paired else (0,1,2,3)
@@ -130,7 +130,7 @@ def score(agent,rows,paired,new):
     for mode in changes:
         fields = FIELDS.get(mode,())
         state = st._replace(**{key:getattr(st,key).roll(half,0) for key in fields}) if fields else st
-        now,prior,gate = branches(agent,state,prompts,new)
+        now,prior,gate = branch_test(agent,state,prompts,new)
         if gate is not None:
             data["signals"][mode]=dict(mean=sum(gate)/n,high=sum(v>=.5 for v in gate),
                                        saturated=sum(v>=.9 for v in gate))

@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1R — training   2026-12-14 22:52:03 UTC   status: running
+
+- Rented at 22:46:52 UTC. The reviewed archive verified by SHA-256. All six started at 22:51:42–45 UTC. C 2,803,974 active weights and G 2,793,434. No held prompts or exam scripts on the rental. USD 1.347/hour including storage, [running ledger](round2/COSTS.md).
+
+## B1 — test implementation locked for extra visits, V10, Q and TH   2026-12-14 22:51:52 UTC   status: registered
+
+- [Additional seeds and predictions](round2/candidate_protocol.txt) with [the runner](round2/candidate_extra.py). Include both V10 samples and the original and new I1 U visits. The additional reading of the speech current preserves the later layout contribution. Artificial weights in both families produced bit-identical state and voice with and without the observer. No final package exists yet.
+- The Q1R order and TH scorers accept a different model loader or observation function. They use their original functions by default. No Q1R lesson, mark, code path used for the Q1R measurement or prediction changed. The final new fact forms still wait for all six frozen endpoints.
+
 ## Q1R — incoming results complete, begin lessons   2026-12-14 22:44:55 UTC   status: next
 
 - [Before the new training](round2/checks/Q1Rb/digest.txt), through 22:44:33 UTC. All six smooth versions got all twelve responses on all 512 familiar histories right. The final four after 24 unrelated turns were right together on 497, 487, 502 circuit visits and 512, 510, 512 GRU visits. All models also passed the two-name exchange. C alone passed quiet. Both missed new language, the everyday set and the new order. New language whole exchanges C 0, 0, 0 and G 0, 0, 4. All group forecasts correct. Both reads of the digest agree.

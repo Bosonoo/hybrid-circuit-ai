@@ -1,0 +1,36 @@
+B1 additional measurements | 2026-12-14 22:51:06 UTC
+Implementation details. No change to the nine original B1 gates.
+Same package and same practice in each case. No revision.
+
+Use the original 200 x 1500 V10 screens (seed 7) and a second
+200 x 1500 sample (943163). Control samples 48 x 900 (88171 and
+447731). As in B1 E require D0 through D3 and per-shape coverage
+on each full sample. Report ring start and finish, the small
+interventions and the matched GRU comparison without conflating
+them with E. The fresh combined U visit uses 1006451 for histories
+and 622931 for the trace, with unchanged I1 U rules and 128 visits.
+The original uses 31322 and 41509. C predicted to pass E and miss
+U, G to miss both. Keep the owner's T1 >=50% as its own mark.
+Report M2 and the threefold control comparison alongside it.
+
+For TH use the original 234 follow-ups and 327 topic pairs.
+Use TH S V M as additional diagnostics only. Keep the final
+layout selection unchanged even on removing the association's
+contribution. Preserve all other live signals. Predict both miss
+all three. On the Q1 and Q1R tests report F B L A C Q plus X on
+the later panel, same rules. Expect both pass F L A, both miss
+B C Q X. Additional evaluations measure retention and do not
+revise earlier grades.
+
+Grade in candidate_extra.py with identical words, dictionaries,
+turn and frame timing and the actual package. The tap follows
+the association's last projection, checks the resulting voice
+and share, and checks the final selection exactly. It observes
+the regular transition and gives the same decoder a comparison
+context only while assessing the removal condition. It never
+feeds anything into the model's state. Use CPU for TH and GPU
+for the screen and Q tests, as before. Check original T1 totals
+and both recorded input checksums. Preserve every seed and all
+negative results. Do not interpolate scores between models.
+The new fact templates and their controls are a separate lock
+after all six endpoints are frozen.

@@ -28,11 +28,11 @@ def metrics(rows,records):
 
 
 @torch.inference_mode()
-def exchange(name,d,p,device,source,prefix):
+def exchange(name,d,p,device,source,prefix,loader=broader,session=Linked):
     c = Spoken(d)
-    net,meta = broader(name,c,device,source)
+    net,meta = loader(name,c,device,source)
     assert net.edit.continuous
-    system = Linked(net,c)
+    system = session(net,c)
     rows,h = cases(d,p,c,int(name[1]),True)
     start = clock()
     state = system.net.start(B)

@@ -3,6 +3,18 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2i: the tied link: its other jobs, the seed that fades, the tie or the sharpness     14 Dec 2026, 18:26 UTC   status: running
+- Pass marks: `pass_marks_cs2i_tied_link_jobs_and_fading.txt` (18:21 UTC, before the script), NOTE 1 after the start.
+  Script: `circuit_state2i.py`.
+- Part A is CS2h's 18 runs under new marks, by `circuit_state2h.py`'s own code: T1 (free links, one sharpness) and T2
+  (tied links, sharpness held) on the cups; K3 on LATEST, TOGGLE, COUNT3 and on CS3's planner task.
+- Part B, new: KX = CS2g's K3 on the cups, 6,000 updates from rest, then two copies of that network get 2,000 more
+  updates at a rate of 0.002: 'carry' in a continuing stream (the circuit is not put back to rest between updates;
+  a stream is carried on 3 times in 4, for 16 updates at most) and 'rest' from rest (the control). Seeds 1-3 marked,
+  4-6 reported.
+- 24 runs on the rented machine's processors, started 18:26:36 UTC; the three planner runs were started again at
+  18:28:23 UTC after a start-up fault was mended (NOTE 1). Expected end about 20:05 UTC.
+
 ## CS2h: the tie or the sharpness, and does the tied link keep the loop's other jobs?     14 Dec 2026, 18:10 UTC   status: registered, not run
 - Pass marks: `pass_marks_cs2h_tie_or_sharpness.txt` (17:54 UTC), to run only if CS2g's mark M3 passed. M3 failed
   (two seeds of three), so nothing was run. `circuit_state2h.py` exists, passes its selftest and has trained

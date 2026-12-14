@@ -94,3 +94,18 @@ COST
 24 runs on processors, on the machine already rented. It is on for CJ1b until about 19:20 UTC; these runs should
 end at about 20:05 UTC, so about 45 minutes more machine time: about 10 cents, inside the owner's "up to USD 10
 more" of 1:35 am.
+
+NOTE 1 (5:29 am Sydney time, 18:29 UTC, 15 December): STARTED, and one fault mended before any result
+circuit_state2i.py was written after these marks. Its selftest passed in my workspace and on the rented machine
+(commit 4960cab), and `all --jobs 24` was started there at 18:26:36 UTC. Twenty-one runs went on. The three planner
+runs (K3 on the planner task) stopped within five seconds with a RecursionError and no result. The cause: in a
+fresh process, circuit_state2h.py's practice for the planner task swaps the planner's maker for K3's before the
+looped layer's width has been worked out, and its width rule then asks the swapped maker for LF's size, so it
+calls itself. CS2h's selftest did not show it, because an earlier step of that selftest had already worked the
+width out. The mend is in circuit_state2i.py alone (commit 480dec4): its run works the width out first. The width
+(132 cells), the network and every setting are the ones CS2h's code gives; selftest 7 shows the fault and the mend.
+circuit_state2h.py is unchanged. The three planner runs were started again by hand at 18:28:23 UTC, with the same
+thread settings and the same log and result files. They were started outside the `all` process, so the digest that
+process prints when the other 21 end may lack them; the digest is printed again when all 24 are in.
+The two pulls that brought the script to the machine changed no file that CJ1b's waiting runs read. CJ1b is still
+running beside this test (three planners, one processor each).

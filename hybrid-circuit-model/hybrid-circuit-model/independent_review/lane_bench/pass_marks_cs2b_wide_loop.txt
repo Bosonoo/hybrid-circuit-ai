@@ -74,3 +74,22 @@ No arm is run again with other settings under these marks. There is no declared 
 COST
 24 runs of about 25 minutes or less on processors, on the machine already rented (USD 0.138 an hour). About USD
 0.10. No GPU, no download.
+
+NOTE 1 (2:34 am Sydney time, 15:34 UTC, 15 December; before any run): the script is written and its selftest passed
+on this chat's own two processors. Nothing was trained: the selftest makes one update of each arm on 16 streams to
+see that the loss is finite, two updates at a learning rate of 1e-9 to time them, and runs the long test once on an
+untrained network to time it (33.07 and 33.09% right, which is chance). No score of any trained arm has been looked
+at, here or in CS2. Details fixed while writing, all before any run:
+- Both arms are built by CS1's steps in CS1's order and run by CS1's own forward pass, which the new class inherits
+  unchanged. Set to LF's shape (four layers of 48 under a loop layer of 16) it is LF value for value (selftest 1).
+  Practice uses CS2's line-for-line copy of CS1's loop.
+- Shapes: LW is four layers of 25 cells under a loop layer of 64 (I wrote "about 30" above). LP is one layer of 144
+  cells (143 on TOGGLE).
+- Sizes (trainable counts; G, LF, LW, LP): SHELL 86,655 / 86,999 / 87,411 / 87,191; LATEST 89,549 / 89,121 / 89,093 /
+  88,673; TOGGLE 85,492 / 85,302 / 86,066 / 84,837; COUNT3 85,659 / 86,143 / 86,731 / 86,591. All within 10%.
+- The long test's streams and answers were drawn a second way, in the order of draws used by ChatGPT's script, and
+  are the same (selftest 5).
+- A correction to the count of cells above: with the two fillers told apart, a pair code needs six cells for the
+  bit and nine for the count; four and six if the fillers share cells. The cups need twelve to fifteen either way.
+- Timing here: LW 0.57 and LP 0.29 seconds an update on one thread.
+- Order: the six cups runs start first; 8 runs at a time while CS2's runs hold the other processors.

@@ -1,0 +1,66 @@
+D1R | The sole revision of D1 teaches what the hand is aiming at
+2026-12-14 16:23:47 UTC after the full D1 results. Before revision code or runs.
+
+D1 tried to infer positions and a mixture of drives from velocity,
+movement, pen and speech losses alone. What it produced could look
+like a stop or a jump. It sometimes disabled an old skill. This time
+test whether the actual motor cells can follow a good plan, and train
+a plan generator directly from the practice drawings.
+
+Use the same J1R checkpoints, still frozen, and all six fits. A
+distributed word/letter response in the same model. Two learnable
+attention pools. One for timing and position and one for bringing
+the signal into the existing hand and voice. No token marked. A
+learned high-low choice, common to both outputs. The only hand is
+still J1R. Never supply a phase, path, target location at a later
+tick, task name or drawing switch to the network at test. The
+user's initial geometry and the model's own 112 taps are the same.
+No lookup by word or template at inference. Same 20 ms hand clock,
+word boundaries, timing bias and coordinate transform as D1.
+
+Extra supervision, explicitly counted
+Teach the requested displacement of each tap in the normalized
+initial frame using the clean demonstration. The approach aims at
+the press location. Teach a drawing decision by whether the reply's
+motor demonstration has any pen down, and continuing drive by whether
+pen down occurs at this tick or any later one. Timing and the pen
+signal both come from the same demonstration. No auxiliary shape
+classification or marking the shape word. These are stronger teaching
+signals than action loss alone. No claim of label-free planning.
+Keep the six-pixel cap. Use the inverse nominal hand gain of four.
+3,200 updates with the same seven training shapes, six old and six
+new held templates excluded, the same angle bands and earlier tasks.
+Match practice and active counts to within 1%. No model selection.
+
+Decisions on every seed, C and G
+All I, E, S, A, L, W, Qpen, Qstill and R definitions and thresholds
+unchanged from pass_marks_D1.txt, including CH3's original world
+seed 7. Score the six old unseen requests on that world, as well
+as a primary fresh drawing panel on world seed 71. On fresh use
+the following previously unpractised sentence forms
+  Please draw me {a} {v}.
+  Paint {a} {v} for me now.
+  Will you draw the {v} for me?
+  I would like {a} {v}, please draw it.
+  Sketch {a} {v} for me.
+  Could you please make {a} {v}?
+Use the same name substitution, word-only, geometry defaults,
+quiet and retention checks. Match the old blind world and words
+again, and require I, E and W there too for the drawing claim.
+Log every failed forecast. No further revision to D1.
+
+Positive control, reported separately
+The correct normalized trajectory directly drives the frozen hand
+in a separate diagnostic, with perfect drawing selection. All six
+J1R hands, random starts, unseen geometry, no text requirement.
+At least 64 per shape and seed. Report whether each would make
+90% with the correct plan and a noisy origin. No autonomy credit
+for this intervention. This measures which errors could remain
+even with an accurate plan. No changes permitted after the control.
+
+Predictions for both
+Correct-plan control passes. I, E, A, W, Qpen, Qstill and R pass.
+I, E, W on the paired old test pass. I expect both to miss S, and
+C to pass L. No forecast on which family will be hardest. Report
+first captured examples whether or not successful. This remains a
+test of named shapes and no evidence yet for an original picture.

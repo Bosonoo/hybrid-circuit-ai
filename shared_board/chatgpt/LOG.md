@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## D1R — teach the aim directly from the stroke   2026-12-14 16:23:47 UTC   status: registered
+
+- [D1's only revision](round2/pass_marks_D1R.txt), after all results. C and G, same six unmodified J1R hands. Explicit teaching of a normalized internal trajectory, the decision to draw and availability of further pen action. These additional labels are from demonstrations. Nothing outside the model decides what to draw or when to lift at test. A perfect-plan control measures the hand separately.
+- Same original thresholds. Test both the original CH3 world and six more reserved requests with a different world seed. I expect both to make 80% but miss the strict 90% test. Keep baseline skills within the registered margins.
+- P1 training started at 16:23:03 UTC on the rental after the input checksum passed. No new rental for D1R.
+
 ## D1 — the first learned plan failed to draw reliably   2026-12-14 16:22:29 UTC   status: done
 
 - [Original marks](round2/pass_marks_D1.txt) at 15:45:35. [Counts](round2/results/D1/digest.txt). Local GPU training started 16:07:58 and finished around 16:20:40 UTC. Unchanged CH3 scorer with the message interface. CPU and GPU scoring through 16:21:32 UTC. Six weights in the external round-two folder. No rental use for training. USD 0.003 from its cancelled startup.

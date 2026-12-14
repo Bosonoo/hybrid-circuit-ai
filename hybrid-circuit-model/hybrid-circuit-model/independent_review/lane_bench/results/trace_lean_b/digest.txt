@@ -1,0 +1,15 @@
+C3b (vision_trace_lean_b.py; pass_marks_c3b_start_front.txt): C3's lanes with the START front end and the hold, on pixels.
+V10's bench on the staged display: 200 streams of 1,500 ticks, bench seed 7. pix: trained on pixels. toy: CH2's network, never trained on pixels.
+
+kind arm seed strokes started% coverage  acc px  stray st+fin% pen up% still% D0 D1 D2 D3 shapes   coverage by shape (line, arc, ring, corner, square, triangle, zigzag)
+toy  G      1     845    86.75   0.9587   0.388  0.000   62.49  100.00 100.00 n  Y  Y  n       n    1.00  1.00  1.00  0.98  0.93  0.70  0.64
+toy  G      2     821    85.14   0.9529   0.408  0.000   58.83  100.00 100.00 n  Y  Y  n       n    1.00  1.00  1.00  0.98  0.92  0.55  0.65
+toy  G      3     865    87.63   0.9624   0.389  0.000   63.24  100.00 100.00 n  Y  Y  n       n    1.00  1.00  1.00  0.98  0.93  0.64  0.63
+toy  L0     1     446    88.34   0.9408   1.237  0.119    4.04  100.00 100.00 n  n  n  n       n    1.00  1.00  1.00  0.99  0.93  0.68  0.64
+toy  L0     2     465    89.68   0.9466   1.874  0.185    8.60  100.00 100.00 n  n  n  n       n    1.00  1.00  1.00  0.99  0.94  0.67  0.66
+toy  L0     3     519    91.52   0.9572   0.661  0.017   20.04  100.00 100.00 Y  Y  Y  n       n    1.00  1.00  1.00  0.99  0.93  0.63  0.67
+toy  LB     1     431    93.50   0.9548  23.298  0.694    0.00  100.00 100.00 Y  n  n  n       n    1.00  1.00  1.00  0.99  0.93  0.67  0.68
+toy  LB     2     432    93.29   0.9533  28.839  0.798    0.00  100.00 100.00 Y  n  n  n       n    1.00  1.00  1.00  0.99  0.94  0.68  0.64
+toy  LB     3     431    93.27   0.9545  26.284  0.751    0.00  100.00 100.00 Y  n  n  n       n    1.00  1.00  1.00  0.99  0.93  0.68  0.65
+
+START on 4,000 fresh start frames, right way % (WAY's on the same frames): line 100.0 (95.01), arc 100.0 (92.71), ring 99.82 (66.49), corner 100.0 (92.77), square 97.65 (72.61), triangle 99.64 (91.14), zigzag 99.81 (92.31); F1 True, F2 True

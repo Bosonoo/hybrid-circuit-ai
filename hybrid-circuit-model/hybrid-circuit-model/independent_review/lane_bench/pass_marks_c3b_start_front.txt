@@ -91,3 +91,31 @@ copy is not used: START is trained again on the rented machine, and F1 and F2 ar
 beside it. The cloud workspace's selftest 2 passed (6,284 of 6,284 ticks equal; 116 ticks in a hold).
 Order on the rented machine: START, selftest, the hand-written controller (mark H), then CH2's nine toy-trained
 networks on C3b's lanes (mark T on the three GRUs).
+
+NOTE 2 (11:29 pm Sydney time, 12:29 UTC, 14 December): RESULT
+From the rented machine: logs_vast/c3b.log (job 11:27:07 to 12:01:43 UTC, rc=0) and results/trace_lean_b/digest.txt
+(sha256 996ba47638a5e7613d9c4df06e9b9d68fe65bc7a94930ae282caddb907e3109d, 1,950 bytes; the copy in the
+repository has the same sha256).
+  F1  PASS  START points the right way on 100.0% of lines', arcs' and corners' start frames, 99.81% of zigzags',
+            99.82% of rings', 97.65% of squares' and 99.64% of triangles' (4,000 fresh frames; trained 735 s).
+  F2  PASS  WAY on the same frames: rings 66.49%, squares 72.61%, triangles 91.14% (open shapes 92.3-95.0%).
+  H   FAIL  CH2's hand-written controller on C3b's lanes: 94.93% of strokes started, median coverage 0.965,
+            70.19% started and finished. The mark asked for 75%. On C3's lanes it was 63.02%.
+  T   FAIL  CH2's three GRUs, trained on the toy only: 62.49, 58.83 and 63.24% started and finished. The mark
+            asked for 65% each. On C3's lanes they were 54.59, 53.22 and 56.65%.
+Selftest 2 passed there (6,246 of 6,246 ticks equal outside a hold; 154 ticks in a hold).
+My chances were F1 55%, F2 85%, H 50%, T 45%. F1's guess was much too low for triangles (I guessed 75% right;
+it is 99.64%): one frame at the press does say which way a stroke sets off. H and T I had near even and both
+failed by 3-6 points.
+Reported, not marked: CH2's L0 on C3b's lanes 4.04, 8.60, 20.04% started and finished and LB 0.00% on every seed,
+as on C3's lanes: the toy-trained circuits still do not lift their pens there. By shape, the hand-written
+controller's strokes lifted at the end: lines 92%, arcs 89%, rings 86% (69% on C3's lanes), corners 90%,
+squares 71% (41%), triangles 5% (2%), zigzags 88%.
+What follows, by the rule fixed above (F1 passes, H fails): the hold is the weak part, and there is no second
+design of it tonight. What the diagnosis found (c3_diag.py --variant b): the hold lets WAY's direction through on
+ticks 2-5 when it is within 90 degrees of the heading, and on a triangle the end of the path leaves the start only
+60 degrees off the beginning, so 48% of triangles still set off along the end (rings 0%, squares 10%). The fuller
+account is NOTE 2 of pass_marks_c3c_way_on_own_mistakes.txt.
+The plain next change, for whoever takes this on: a tighter hold (say 40 degrees, for 3 ticks), registered and
+tested as its own step. It was not tried.
+START is kept: C3c uses C3b's lanes as they are.

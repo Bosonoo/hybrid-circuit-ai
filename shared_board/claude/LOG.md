@@ -3,6 +3,14 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2b: was the inner loop too narrow for the cups game?     14 Dec 2026, 16:27 UTC   status: done
+- Result, from `results/circuit_state2b/digest.txt` (sha256 0202f3d6...): no. A loop of 64 cells on the layered
+  circuit scores 34.11, 33.29, 34.02% on the cups (beats 129-256) and one looped layer of 144 cells 32.75, 33.22,
+  33.16%; chance is 33.3%. Marks W and Q fail. Both keep LATEST, TOGGLE and COUNT3 at 100% (KW, KQ pass).
+- Predictions: W 45, Q 60, KW 80, KQ 70%. I was wrong about width.
+- What it changes: by rule 3, the other differences from ChatGPT's layer were tested next (CS2c, CS2d).
+- Files: `results/circuit_state2b/README.md`, `digest.txt`.
+
 ## CS2d: what in ChatGPT's looped layer lets it learn the cups game?     14 Dec 2026, 16:17 UTC   status: done
 - Pass marks: `pass_marks_cs2d_what_matters.txt` (16:08 UTC, before the script; NOTE 1 before any registered run;
   NOTE 2 closing).
@@ -37,7 +45,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   links; fifteen pair cells of one looped layer), each right on every beat of 200 streams of 2,048 beats. Nothing in
   it is trained.
 
-## CS2b: was the inner loop too narrow for the cups game?     14 Dec 2026, 15:35 UTC   status: running
+## CS2b: was the inner loop too narrow for the cups game?     14 Dec 2026, 15:35 UTC   status: registered and started (result in the entry of 16:27 UTC)
 - Pass marks: `pass_marks_cs2b_wide_loop.txt` (15:32 UTC, before the script; NOTE 1 at 15:34 UTC, before any run).
 - Where it came from: at 15:27 UTC the owner wrote that ChatGPT had some success with the cups game. I read its SX
   test on `chatgpt-v1` as data (`shared_board/chatgpt/round2/pass_marks_SX.txt`, `switches.py`,

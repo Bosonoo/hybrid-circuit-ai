@@ -1,0 +1,42 @@
+CS2b (circuit_state2b.py; pass_marks_cs2b_wide_loop.txt): was the inner loop too narrow for the cups game?
+Per cent of beats with the right state, by band of beats, on 200 fresh streams of 256 beats (bench seed 7).
+Practice: 2000 updates of 64 streams of 32 beats. 'cut': tested with the loop cut, beats 129-256. Loss: last 100 updates.
+'long': 200 fresh streams of 2048 beats (seed 171), per cent right on beats 1025-2048; 'whole': streams right on every beat.
+
+task    arm seed trainable   shape           1-32  33-64 65-128 129-256     cut    loss <0.05 at    long whole s/update
+SHELL   LW     1    87,411   4x25+64       58.09  33.13  32.37   34.11   32.48  0.7384        -   33.41     0    0.650
+SHELL   LW     2    87,411   4x25+64       51.98  32.53  33.96   33.29   33.97  0.8220        -   33.31     0    0.655
+SHELL   LW     3    87,411   4x25+64       55.80  32.58  33.38   34.02   33.93  0.7619        -   33.39     0    0.651
+SHELL   LP     1    87,191   144           56.78  33.27  33.68   32.75   32.20  0.7790        -   33.24     0    0.277
+SHELL   LP     2    87,191   144           56.30  33.08  34.04   33.22   32.98  0.7900        -   33.19     0    0.262
+SHELL   LP     3    87,191   144           55.03  33.50  32.27   33.16   32.18  0.7894        -   33.31     0    0.266
+LATEST  LW     1    89,093   4x25+64      100.00 100.00 100.00  100.00  100.00  0.0003      200       -     -    0.646
+LATEST  LW     2    89,093   4x25+64      100.00 100.00 100.00  100.00  100.00  0.0003      200       -     -    0.632
+LATEST  LW     3    89,093   4x25+64      100.00 100.00 100.00  100.00  100.00  0.0003      200       -     -    0.709
+TOGGLE  LW     1    86,066   4x25+64      100.00 100.00 100.00  100.00   49.75  0.0001      600       -     -    0.666
+TOGGLE  LW     2    86,066   4x25+64      100.00 100.00 100.00  100.00   50.31  0.0000      500       -     -    0.688
+TOGGLE  LW     3    86,066   4x25+64      100.00 100.00 100.00  100.00   49.78  0.0001      600       -     -    0.706
+COUNT3  LW     1    86,731   4x25+64      100.00 100.00 100.00  100.00   33.55  0.0001      600       -     -    0.705
+COUNT3  LW     2    86,731   4x25+64      100.00 100.00 100.00  100.00   33.37  0.0002      700       -     -    0.725
+COUNT3  LW     3    86,731   4x25+64      100.00 100.00 100.00  100.00   33.16  0.0002      700       -     -    0.698
+LATEST  LP     1    88,673   144          100.00 100.00 100.00  100.00   99.99  0.0002      200       -     -    0.318
+LATEST  LP     2    88,673   144          100.00 100.00 100.00  100.00   99.96  0.0003      200       -     -    0.282
+LATEST  LP     3    88,673   144          100.00 100.00 100.00  100.00   99.98  0.0002      200       -     -    0.283
+TOGGLE  LP     1    84,837   143          100.00 100.00 100.00  100.00   49.59  0.0001      600       -     -    0.274
+TOGGLE  LP     2    84,837   143          100.00 100.00 100.00  100.00   50.27  0.0001      500       -     -    0.272
+TOGGLE  LP     3    84,837   143          100.00 100.00 100.00  100.00   50.07  0.0001      500       -     -    0.256
+COUNT3  LP     1    86,591   144          100.00 100.00 100.00  100.00   33.49  0.0002      600       -     -    0.247
+COUNT3  LP     2    86,591   144          100.00 100.00 100.00  100.00   33.05  0.0002      500       -     -    0.243
+COUNT3  LP     3    86,591   144          100.00 100.00 100.00  100.00   33.32  0.0002      500       -     -    0.252
+
+MARKS (each on every one of seeds 1-3; FAR is beats 129-256; pass is at least 90%)
+  W   SHELL   LW FAR [34.11, 33.29, 34.02]: FAIL
+  KW  LATEST  LW FAR [100.0, 100.0, 100.0]: PASS
+  KW  TOGGLE  LW FAR [100.0, 100.0, 100.0]: PASS
+  KW  COUNT3  LW FAR [100.0, 100.0, 100.0]: PASS
+  KW overall: PASS
+  Q   SHELL   LP FAR [32.75, 33.22, 33.16]: FAIL
+  KQ  LATEST  LP FAR [100.0, 100.0, 100.0]: PASS
+  KQ  TOGGLE  LP FAR [100.0, 100.0, 100.0]: PASS
+  KQ  COUNT3  LP FAR [100.0, 100.0, 100.0]: PASS
+  KQ overall: PASS

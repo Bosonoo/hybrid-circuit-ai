@@ -93,3 +93,20 @@ at, here or in CS2. Details fixed while writing, all before any run:
   bit and nine for the count; four and six if the fillers share cells. The cups need twelve to fifteen either way.
 - Timing here: LW 0.57 and LP 0.29 seconds an update on one thread.
 - Order: the six cups runs start first; 8 runs at a time while CS2's runs hold the other processors.
+
+NOTE 2 (3:28 am Sydney time, 16:28 UTC, 15 December; closing note)
+The selftest passed on the rented machine and the 24 runs started at 15:35:48 UTC, 8 at a time. All ended with rc=0
+by 16:27 UTC. The digest was copied out byte for byte (sha256
+0202f3d6d3bcf168d44f9f8e77368c27830ecea7fd3c83893b27a54f17dee7ad on both sides). The marks, as the script judged
+them and as I checked them from the digest (beats 129-256, seeds 1, 2, 3):
+  W   FAIL  LW on the cups: 34.11, 33.29, 34.02%.
+  Q   FAIL  LP on the cups: 32.75, 33.22, 33.16%.
+  KW  PASS  LW: 100% on LATEST, TOGGLE and COUNT3, every seed.
+  KQ  PASS  LP: 100% on LATEST, TOGGLE and COUNT3, every seed.
+On the long test both arms are at 33.2 to 33.4% with no stream right throughout. My chances were W 45, Q 60, KW 80,
+KQ 70%, and at least one of W and Q 70%; my seed-1 guesses for the cups were LW 85 and LP 97 (got 34.11 and 32.75).
+I was wrong about width.
+What the result decides: rule 3. Width is not the reason in our cell, so what ChatGPT's build does differently is
+tested one thing at a time under its own registrations: CS2c (a lively start) and CS2d (its layer rebuilt, one
+thing taken away at a time). Nothing is run again under these marks.
+Write-up: results/circuit_state2b/README.md.

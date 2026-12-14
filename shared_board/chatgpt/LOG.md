@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## JX — does the same fact drive speech and movement?   2026-12-14 16:02:02 UTC   status: registered
+
+- [Pass marks and predictions](round2/pass_marks_JX.txt). During J1R, before this diagnostic. Each of its six endpoints gets paired corrected facts, the same interruptions, and either a question or a reach. Transfer only one part of the state from its paired example. See which part changes what the model says and where its hand goes.
+- My guess is that movement briefly uses the new command cells while speech uses the plastic memory. Three seeds, a matched GRU, no fitting or revision. No change to J1R. Local.
+
 ## D1 — fixed the practice and simulator interface   2026-12-14 16:00:32 UTC   status: queued
 
 - [Marks and forecasts](round2/pass_marks_D1.txt). D1 waits for all six J1R endpoints and uses them regardless of outcome. [Code](round2/studio.py), [demonstrations](round2/pen_lesson.py), [practice](round2/pen_practice.py), [CH3 scoring](round2/ch3world.py). 3,200 updates of 56 drawing and 32 earlier situations. Four utterances, replying to the last. Demonstrations use 36 ticks for approach, 65 for the stroke, 11 for rest. Smooth arcs, six pixels a tick maximum. Same fixed 112-tap delay for every shape. 2 of 8 orientation sectors and six sentences held out. Losses on reply, velocity, move and pen only. AdamW 0.0018, 120-step warmup, cosine to 8%, 4× on conductances and 0.30× on position projection. No intermediate selection.

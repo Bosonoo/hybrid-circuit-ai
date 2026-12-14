@@ -1,0 +1,52 @@
+JX | Does the hand use the same memory as the voice?
+2026-12-14 16:02:02 UTC before this analysis or any of its results. Use all J1R
+endpoints, still training. Diagnostic only. No tuning or revision.
+
+Question. The original corrected-colour result establishes dependence
+on history. A separate store inside the new command cells could be a
+shortcut. If a specific fact really is shared, we should be able to
+move it by transplanting just the model's plastic connections.
+
+Each of C and G, seeds 1–3. Same new panels. From rest, 384 pairs of
+histories on the same screens. Each says the same first favourite, then
+changes to a DIFFERENT second favourite in the two branches. The latest
+colours are distinct. Same wording and unrelated conversation for the
+pair. One, eight or 24 held ordinary interruptions (new pairings).
+Generate the actual replies, carry all message state, no transfer of
+gold answers and no previous text as inputs. Hand begins its movement
+at the final request. Earlier messages have no intervening motor ticks.
+For each history fork the exact same internal state for two alternate
+last questions. What is my favourite colour? / Go to my favourite colour.
+The picture for the movement question shows all three spots at unpractised
+centres. The speaking question sees a blank frame. Identify the correct
+word in the response with no other colour present. Score the hand with
+the same 150-tick hold test as J1. Take both correct on the same history
+as the main measure. Report how often they agree including shared errors.
+
+Compare full state, rest, donor state and three *separate* transplants
+from that paired donor just before the request. In each transplant replace
+only one of the voltage populations (language or command) or both plastic
+matrices as one, leaving all other variables unchanged. Use no outside
+information to help inference. A diagnostic swap is an intervention, not
+part of normal operation. Ground-truth answers stay with the scorer.
+The test has access to both truths so it can report moves to each colour.
+
+Marks, separately on every seed
+F1, F8, F24. Both answers correct on >=85% of the full histories at
+each delay. Entire donor state both correct for its own answer also
+>=85%. Both together lose >=25 points when all state is erased.
+M1, M8, M24. For the shared-memory claim at that delay require F,
+>=80% of paired histories adopting the donor colour in BOTH modalities
+on matrix swap alone and <=10% doing so on either voltage swap alone.
+O. If each question uses different storage at delay one, the matrix
+swap alone should switch speech to the donor answer on >=80% while
+the hand follows the original colour on >=80%. The command swap alone
+should produce the reverse, with the same 80% marks. Report this even
+if F1 misses. No claim from a single seed or individual example.
+
+Forecasts on both C and G
+F1 passes for C and misses for G. F8 and F24 miss for both. No M
+passes. O passes for C and misses for G. I suspect the new command
+cells kept the most recent name briefly. I do not know which state
+carries the hand's answer. The experiment distinguishes these accounts.
+No extra practice, labels, rented compute or changes to the J1R models.

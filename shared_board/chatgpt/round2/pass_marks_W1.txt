@@ -1,0 +1,70 @@
+W1 | A conversation about what to draw, with changes that depend on history
+2026-12-14 17:15:32 UTC before W1 code, training or scoring. E1 still running.
+
+M1R can combine three figures if all the words are in the same
+message. P1R lost track of several changes. Test a different and
+practical ability here. Can one running model collect a request
+over turns, sometimes reject a proposed change because its premise
+is false, say what is planned and draw that exact picture later?
+No revision or reuse of the animal-swap questions.
+
+Start all three M1R circuits and their three matched GRUs. One new
+plastic population in the same rule as the M1R drawing and speech
+layers. No categories, object list or assigned addresses supplied
+to the model. The new links may exploit what each local activation
+would contribute to a picture. They may compare today's words to
+their own previous values. One voice, same motor, one state. Add
+windmill to the ordinary output vocabulary, which otherwise lacks
+this word. No object names or previous prompts outside the model at
+inference. No condition checker, external picture assembler, second
+decoder or alternate model at test. Matched practice and learned
+parameter counts to 1%. Lock implementation before fitting.
+
+Keep M1R's declared structure and extra teaching of the full aim,
+pen, drive and decision to draw. No role, truth value, update gate,
+question class, edited word or individual component is a target.
+Speech targets are ordinary replies. The simulator chooses sequences
+with a defined correct result. Turn boundaries, fixed layouts and
+timing are supplied. All the names have been practised and the
+objects have the same usual roles as M1. Each new description
+mentions a single object. Practise all orders. A later instruction
+can ask for another object replacing the one from its family, or
+ask for a change only if a particular item is present. Complete
+training scenes and initial scenes exclude all sixteen M1 held
+triples. Never supply names at the final question or drawing cue.
+
+Tests on every seed, each arm, at least 192 histories per panel
+- D. A direct revision. Describe and correct, ask what is planned,
+  request it. At least 90% reference sentence and 80% whole
+  pictures and 80% both. Use familiar forms with held scenes.
+- C. Matched condition pairs. The histories differ in only one
+  initial word. Example, change the tree to a flag only if there
+  is a boat. Both branches hear exactly the same instruction,
+  summary question and drawing cue. All 16 held final scenes.
+  On each branch >=85% exact summary, >=80% exact whole pictures,
+  >=80% both. Also require >=70% of pairs get both in BOTH branches.
+- N. Same thresholds on new forms of descriptions, changes,
+  questions and drawing requests withheld from practice.
+- L. Familiar condition pairs after 24 extra ordinary user turns,
+  more than any during practice. Same thresholds as C. No resets.
+- A. On C fork the pre-question state. Transfer only the new
+  plastic links from the other history. Require >=70% of trials
+  follow the donor in BOTH outputs and >=50 points loss on the
+  original history. Only attribute shared use if C also passes.
+  Normal runs have no intervention. This is a causal diagnostic.
+- Q. On >=98% of the D and C histories no premature ink. Also
+  no ink in >=98% of M1R's ordinary chat and >=95% of its comments.
+- R. Rerun M1R's original new requests and completions within
+  5 points and whole pictures >=80%. Earlier M2, T1 within 3 points
+  of M1R with T1 >=50%. J1R single, named and fresh within 3 points.
+  Report earlier familiar and held long recall too.
+- Use the M1 12-stroke requirement exactly. Replies are generated
+  freely. Ask for the full scene in ordinary canonical order, with
+  the exact words and punctuation, e.g. A house, a tree and a sun.
+  Save first examples and per-panel counts. No best-of-seed claim.
+
+Predictions. Both pass D, both fail C, N, L and A. I expect C
+to pass Q and G to miss it. Both miss R. At most one declared
+revision. Passing would show this narrow form of conditional
+reasoning over familiar components, not an unrestricted dialogue
+or the ability to invent new objects.

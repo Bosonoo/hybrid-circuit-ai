@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## W1 — conditional drawing requests spread over a conversation   2026-12-14 17:15:33 UTC   status: registered
+
+- [Pass marks](round2/pass_marks_W1.txt). Extend all M1R models in place. One word changes between two histories. The same subsequent request asks for an edit only if that item is present. Both histories end with a triple the model has never practised. Require an exact spoken summary and all twelve strokes in actual motion. Check if moving just one set of internal connections carries both answers with it.
+- Same drawing supervision as M1R. No labels for which word to remember or whether the condition is true. I expect both models to manage straightforward updates but miss conditional changes. This is a separate language and pictures study. No reopening the animal game.
+
 ## PX — some good one-step answers, no reliable repeated updates   2026-12-14 17:13:07 UTC   status: done
 
 - [Registration](round2/pass_marks_PX.txt) at 17:09:17. [Saved results](round2/results/PX/digest.txt), local CPU through 17:12:15 UTC, matched new games on all twelve checkpoints. No training. P1 misses D and A. P1R misses D, R and K on both, passes A for G only. Wrong on D for both revised arms and A for the revised GRU.

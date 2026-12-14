@@ -1,0 +1,78 @@
+M1 | A whole picture from one request
+2026-12-14 16:43:43 UTC after D1R and DX and before picture code, practice or scoring.
+
+This is a separate multi-stroke gate. Do not score or retrain the
+seven single shapes again. No CH3 positions, angles or other geometry
+supplied. One natural-language sentence, one blank 128 by 128 plane,
+an arbitrary starting pen position. No further cues, progress or
+target. Same J1R weights for voice, eye and motor. One augmented
+state including the clocked plan, one movement and one voice.
+No planner, splitting the sentence or following a path outside the
+network. The simulator receives the pen decisions and movement,
+limits speed to 6 pixels per 20 ms and returns the hand position.
+
+Draw one from each of three vocabularies
+- house, tent, boat, castle
+- tree, flower, windmill, flag
+- sun, moon, cloud, kite
+
+I will design twelve original little figures as demonstrations,
+four strokes each. Standard positions in the scene. Four strokes
+on the left, four on the right, four overhead. A fixed rhythm is
+strong help. The practice teacher can combine them. The model has
+no copy of the demonstrations or list of these words. It gets
+word and letter signals for the whole request. Train an additive
+projection from token cells across the whole internal clock, also
+a learned decision to act and the context for the spoken reply.
+No separate output or assigned segment for each word or position.
+Aiming, future availability of movement, pen state and whether
+this message calls for ink are explicit extra labels, as in D1R.
+The calibration of movement will use the existing model's learned
+drive for an ordinary pointing instruction, measured once during
+setup and stored as a constant in the model. This is a hand-built
+bridge motivated by DX. No choosing the sign by seed or test.
+Simulated pen only. No freehand creativity or real mouse claims.
+
+Use all three C and all three G J1R models, untouched. Match new
+and total weights to 1%, same batches and examples. No selection.
+Freeze code and practice before fitting. At most one declared M1
+revision. No choice of the best-looking picture for evaluation.
+The 16 triples for which (left + right + sky) mod 4 = 0, using
+the order above numbered from zero, are withheld entirely. Every
+pair remains familiar. Practice on the other 48, varying wording
+and noun order. Also reserve six new message forms. Include every
+held combination at least 12 times per panel per seed. Score both
+held combinations in practised forms and held combinations with
+the new forms. Include a matched familiar control. Shuffle ONE
+noun to a different member of the same family while grading against
+the original, balancing left, right and sky. Also score against
+the changed goal and measure accuracy for the two unchanged parts.
+
+Every seed, C and G. No rounding before decisions.
+I. In each panel, at least 90% of intended strokes start within
+   2 px. Median coverage at 3 px at least .90 and median stray at
+   most .10. Count missing as zero coverage and one stray. Match
+   by pen-up stroke order, not nearest. Each stroke is made when
+   it starts within 2, ends within 3, lifts, covers >=.90 at 3 px
+   and has <=.10 stray there. Require >=.80 of all strokes made.
+P. An entire picture requires exactly 12 strokes and all 12 made.
+   At least 80% entire on both held panels and familiar controls.
+   Also require >=.90 median stroke coverage for every object
+   on each panel. Require >=.80 made in the first and last quarter
+   of each run. Score real trajectories, not internal plans.
+N. In the new-forms panel, lose >=60 points in fully made pictures
+   vs the old goal after changing one noun. >=80% entire against
+   the changed goal. >=90% of unaffected objects still complete.
+Q. No press and no movement each on >=98% of 384 ordinary held
+   questions on a blank screen. Also no press on >=95% of 192
+   held ordinary statements about these three objects.
+R. M2, T1 within five points, single, named and held named
+   pointing within three of J1R. Same original prompts and frames.
+   Require >=90% exact acknowledgement on picture requests.
+L. Circuit within five points of GRU on whole pictures on each
+   panel for each seed. Report first raw traces for all seeds.
+
+Predictions for both. Pass I and R. I expect the circuit to pass
+P, N and L and GRU to miss P and N. Expect Q to fail for both.
+Strongest possible credit here is recombining familiar drawings
+by name in one continuous model. No new object is claimed.

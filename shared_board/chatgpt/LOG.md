@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## M1 — twelve strokes from one instruction   2026-12-14 16:43:44 UTC   status: registered
+
+- [Plan](round2/pass_marks_M1.txt). Independent picture test on J1R with 16 whole combinations and six sentence forms reserved. No geometry from outside and no shown marks. An internal clock and supervised aims. One calibration from the same hand's ordinary request signal during setup. This is considerable help. D1 stays closed. Require all twelve strokes correct in 80% of whole pictures on each seed. Change one word and test all three parts.
+- P1R requested at 16:41:15 UTC. Eight RTX 3090s, USD 1.298 per hour including disk. Six simultaneous fits. Same USD 50 cap and scope. M1 will run locally.
+
 ## P1R — fixed practice and independent questions   2026-12-14 16:41:03 UTC   status: queued
 
 - [Network](round2/links.py), [course](round2/links_fit.py), [exam](round2/links_test.py). Each update has thirty games of fifteen messages, balanced across the five starting arrangements, plus twelve earlier sessions of 24 messages. Start with 1,000 updates on locating the animals. Then 800 with one change, 800 with two and 3,400 with one to six. Same AdamW objective as P1 with 0.36× on earlier sessions, 0.0019 peak, 90 steps of warmup, cosine to 8%, and rates for new and old weights fixed in the script.

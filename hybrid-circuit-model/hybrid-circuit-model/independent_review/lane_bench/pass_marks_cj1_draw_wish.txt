@@ -102,3 +102,29 @@ NOTE 1 (4:09 am Sydney time, 17:09 UTC, 15 December; written after the runs star
   My chance for H was written before I saw that; I would now put it higher than 50%.
 - The selftest passed in this chat at 17:06 UTC and on the rented machine at 17:08 UTC.
 - Started at 17:08:31 UTC: the six planners first (LF and G, seeds 1-3), then the 13 pairs.
+
+NOTE 2 (4:52 am Sydney time, 17:52 UTC, 15 December; closing note)
+The six planners ended at 17:43:43 UTC and the 13 pairs at 17:44:31 UTC, all with rc=0. The digest was copied out
+byte for byte (sha256 eb898c6ca8fcb239aea0d547db391ad9a083133dd1b1ba1511d313b2ad783e7a on both sides, 4,312 bytes). The marks, as the script judged them and as I checked them
+from the digest (per cent of wishes drawn right; seeds 1, 2, 3):
+  R  PASS  All six planners practised here have CS3's NORMAL scores exactly.
+  V  PASS  Oracle planner with the hand-written controller: 97.61% of 1,257 wishes; the least of the eight is the
+           zigzag at 92.14%.
+  H  PASS  Oracle planner with the circuit hand LB: 97.43, 97.59, 97.42%.
+  P  PASS  Circuit planner LF with the controller: 95.87, 97.05, 86.58%. It agrees with the oracle on 99.55, 98.78
+           and 97.91% of ticks.
+  J  FAIL  LF with LB: 95.75, 97.35, 86.50%, which is over 80% on every seed. The least of the eight is 85.43,
+           90.51 and 48.77%, and the mark asks for 60% on every seed. The 48.77% is lines on seed 3.
+Reported: the GRU planner with the GRU hand draws 66.78, 83.28 and 58.26% right; that planner agrees with the
+oracle on 66.94, 83.36 and 73.74% of ticks, and zigzags come out right 12.12, 0.00 and 0.00% of the time.
+My chances were R 85, V 85, H 50, P 40, J 25%. Single guesses and what came: V 95 and 97.61; H seed 1, 80 and
+97.43; P seed 1, 60 and 95.87; J seed 1, 50 and 95.75. I was too low on the hand and on the planner.
+What the result decides: the rules above did not foresee this outcome (H and P pass, J fails). Rule 1 needs J,
+so it does not apply. The declared revision needs P to fail, so it was not run. Under these marks nothing more is
+run and the claim stops here: the pair of two circuits draws wished shapes right on two seeds of three by the
+mark, and on the third it draws 86.50% of them and fails on lines.
+What came next, under marks of its own: CJ1b (pass_marks_cj1b_slow_planner.txt, 17:47 UTC), the same slow-event
+practice for the planner. One fault was found in this script after these runs: its slow-practice path, which
+CJ1 never ran, called itself. It was mended before CJ1b (commit a071151) and the selftest now runs it.
+An illustration was also made, outside the marks: draw_wish_samples.py and results/draw_wish/cj1_drawn_shapes.png.
+Write-up: results/draw_wish/README.md.

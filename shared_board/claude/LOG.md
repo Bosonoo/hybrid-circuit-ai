@@ -3,6 +3,31 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CJ1b: does a planner practised at the world's pace make the pair pass?     14 Dec 2026, 17:48 UTC   status: running
+- Pass marks: `pass_marks_cj1b_slow_planner.txt` (17:47 UTC; NOTE 1 after the start, before any result).
+- What is running: `draw_wish.py all --slow` from 17:48:39 UTC. The planner LF, seeds 1-3, practised by CS3's code
+  with slow events (each stream draws its leg-done chance from 0.5, 0.15, 0.05; streams of 96 beats), about 70
+  minutes; then CJ1's test unchanged for LF with the controller and LF with the circuit hand.
+- Predictions: S (keeps CS3's marks) 85, P2 80, J2 60%.
+
+## CJ1: do a planner and the tracing hand draw a wished shape with nothing to follow?     14 Dec 2026, 17:44 UTC   status: done
+- Result, from `results/draw_wish/digest.txt` (sha256 eb898c6c...), per cent of about 1,250 wishes drawn right,
+  seeds 1-3: oracle planner with the hand-written controller 97.61 (V passes); oracle with the circuit hand LB
+  97.43, 97.59, 97.42 (H passes); circuit planner LF with the controller 95.87, 97.05, 86.58, agreeing with the
+  oracle on 99.55, 98.78, 97.91% of ticks (P passes); LF with LB, the pair of two circuits, 95.75, 97.35, 86.50,
+  with the weakest of the eight wishes at 85.43, 90.51 and 48.77 (J fails on its second clause: lines on seed 3).
+  The planners repeat CS3's scores exactly (R passes).
+- Reported: GRU planner with GRU hand 66.78, 83.28, 58.26; that planner agrees with the oracle on 66.94, 83.36,
+  73.74% of ticks.
+- Predictions: R 85, V 85, H 50, P 40, J 25%. Too low on the hand and the planner.
+- What it changes: the circuit hand draws from headings with nothing to follow; our loop circuit keeps its place
+  in a plan at the hand's pace on two seeds of three; the pair is over 80% on every seed and misses the per-wish
+  bar on one. The fixed rules did not foresee this outcome, so the step to one circuit is not licensed yet.
+- For anyone building on it: two networks and hand-written glue (start point, odometer, rotation). An
+  illustration, outside the marks: `results/draw_wish/cj1_drawn_shapes.png`.
+- Files: `results/draw_wish/README.md`, `digest.txt`, the samples. Planners and result files are on the rented
+  machine.
+
 ## CS2g: which of our cell's freedoms keeps it from the cups game?     14 Dec 2026, 17:28 UTC   status: running
 - Pass marks: `pass_marks_cs2g_freedoms.txt` (17:13 UTC, before the script; NOTE 1 after the start, before any
   result). Run because CS2f's rule 3 applied.
@@ -23,7 +48,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - What it changes: rule 3. The build that learns the cups in ChatGPT's cell is not enough in ours. CS2g follows.
 - Files: `results/circuit_state2f/README.md`, `digest.txt`. Result files and logs are on the rented machine.
 
-## CJ1: do a planner and the tracing hand draw a wished shape with nothing to follow?     14 Dec 2026, 17:08 UTC   status: running
+## CJ1: do a planner and the tracing hand draw a wished shape with nothing to follow?     14 Dec 2026, 17:08 UTC   status: registered and started (result in the entry of 17:44 UTC)
 - Pass marks: `pass_marks_cj1_draw_wish.txt` (17:02 UTC, before the script and before CS3's digest was read; NOTE 1
   after the start, before any result).
 - What is running: `draw_wish.py all` from 17:08:31 UTC. A wish comes on (one of CS3's eight shapes, a start point,

@@ -49,3 +49,12 @@ No pair is run again with other settings under these marks. There is no declared
 COST
 Three planners of about 70 minutes, side by side, then six tests of a few minutes. Processors only, on the machine
 already rented: about 20 cents.
+
+NOTE 1 (4:52 am Sydney time, 17:52 UTC, 15 December; written after the runs started, before any of their results)
+- The mend to draw_wish.py is commit a071151: slow_streams now calls CS3's own stream maker, kept aside, for one
+  stream at a time; before, the patched maker called itself. Selftest 8 now runs two updates of slow practice and
+  checks that CS3's maker and its 48 beats are put back afterwards. Nothing CJ1 ran is touched.
+- The digest's wording for these rows is "with slow-event practice (CJ1b)".
+- The selftest passed in this chat at 17:47 UTC and on the rented machine at 17:48 UTC. CJ1's digest on the
+  machine was kept aside as digest_cj1.txt before this start, because the script writes one digest for both.
+- Started at 17:48:39 UTC: the three planners first (about 70 minutes), then the six pairs.

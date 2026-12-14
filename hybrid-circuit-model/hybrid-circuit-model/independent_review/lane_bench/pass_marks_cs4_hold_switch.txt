@@ -89,3 +89,35 @@ What the selftest showed that a reader of these marks should know:
      loop cells stay at their rest voltage for the whole stream.
   e. Time: 0.53 to 0.60 s an update on one thread, so the cups runs take about an hour. The cost line above is low:
      about 65 minutes and about 15 cents.
+
+NOTE 2 (10:14 am Sydney time, 23:14 UTC, 15 December): RESULT. EVERY MARK PASSES
+All 18 runs ended cleanly on the rented machine, the last at 23:11:45 UTC. The digest is
+results/circuit_hold/digest.txt (5,218 bytes, sha256 2ae595d9c7a71a38...), copied out and checked against the
+machine's copy. The marks below were worked out again from the digest's rows, apart from the script.
+  H1  PASS  the cups, beats 129-256: 100.00, 100.00, 100.00.
+  H2  PASS  the cups, the long test's beats 1,025-2,048: 100.00, 100.00, 100.00. All 200 streams of 2,048 beats are
+            right on every beat, on every seed.
+  H3  PASS  the loss under 0.05 at update 1,200, 1,400, 1,700 (K3: 4,100, 2,800, 2,700).
+  HK  PASS  LATEST, TOGGLE and COUNT3: 100.00 on every seed.
+  HP  PASS  the planner task: NORMAL 100.00 on every seed; SLOW 99.81, 99.97, 99.59 (whole shapes 99.13, 99.54,
+            98.77).
+Seeds 4-6, not marked: 100.00 on beats 129-256 and 100.00 on the long test, all 200 streams whole; the loss under
+0.05 at 1,900, 1,400, 2,100. My guess that all three would pass H1 and H2 held.
+With the loop cut every cups network is at chance (33.36 to 34.05), so the state is in the loop.
+My chances were H1 85, H2 65, H3 50, HK 85, HP 80: all five held.
+By rule 1, fixed before the run: the hold switch becomes part of the loop cell for anything that has to hold
+state. Seed 3, on which no arm had held the ball for 2,048 beats (K3 32.68, T2 69.82, and 54.36 and 33.34 after more
+practice, CS2i), now holds it on every stream. The fading is cured in the cell and not by more practice.
+What the switches did. My guess was that they would be more shut on empty beats than on swap beats on every seed
+that passes. That holds on all six seeds, and it is a small thing: the mean gate after practice is 0.71 to 0.79 on
+empty beats and 0.73 to 0.81 on swap beats, 0.018 apart on average. The switches started 0.84 open and are still
+mostly open. So the cure is not that the switches shut wholesale between swaps. A mean over all cells can hide a
+few cells that shut hard, and I have not looked at single cells; the networks are saved, so that can be done.
+What this does not show.
+  - Size, as NOTE 1 said: H3 trains 107,739 numbers on the cups and K3 65,359, at the same 130 cells. This test
+    cannot say whether the switch or the extra numbers did it. A K3 with as many numbers has not been run.
+  - COUNT3, seed 1: its practice loss ended at 0.0519, never under 0.05 at a hundred-update mark, though every test
+    of it is 100.00.
+  - These are small symbol tasks. CL1 is asking whether the same cell reads text, and its pilot says the looped
+    circuits, with or without the switch, learn wording slowly (CL1's NOTE 1).
+Cost: 58 minutes of the rented machine, about 13 cents.

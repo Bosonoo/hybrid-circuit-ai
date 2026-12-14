@@ -3,6 +3,41 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS4: a hold switch on the loop cell cures the fading seed and learns the cups twice as fast     14 Dec 2026, 23:15 UTC   status: done
+- The owner asked at 21:52 UTC for bold steps on the circuit's reasoning and language. This is the first: one more
+  switch on every looped cell, in series between the cell's node and all of its links, worked by a control node that
+  sees what the cell sees. Shut, the capacitor keeps its charge; open, the cell is K3's cell.
+- Pass marks: `pass_marks_cs4_hold_switch.txt` (22:01 UTC, before the script; NOTE 1: one false start that left no
+  result). What ran: `circuit_hold.py`, 18 runs on processors (the cups on six seeds, LATEST, TOGGLE, COUNT3 and the
+  planner task on three), 22:13:43 to 23:11:45 UTC.
+- Result, from `results/circuit_hold/digest.txt` (sha256 2ae595d9...), seeds 1-3: H1 the cups on beats 129-256
+  100.00 x3: PASS. H2 the long test's beats 1,025-2,048 100.00 x3, every stream right on all 2,048 beats: PASS.
+  H3 loss under 0.05 at update 1,200, 1,400, 1,700 (K3: 4,100, 2,800, 2,700): PASS. HK LATEST, TOGGLE, COUNT3 100.00:
+  PASS. HP the planner task NORMAL 100.00 x3, SLOW 99.81, 99.97, 99.59: PASS. Seeds 4-6: 100.00 and 100.00.
+- Predictions: H1 85, H2 65, H3 50, HK 85, HP 80%. All held.
+- What it changes: by rule 1 the hold switch becomes part of the loop cell for anything that has to hold state.
+  Seed 3, on which nothing had held the ball for 2,048 beats, now holds it on every stream.
+- Limits: H3 trains 107,739 numbers and K3 65,359 at the same 130 cells, so this cannot say whether the switch or the
+  extra numbers did it. The switches stay mostly open after practice (0.71-0.81 from 0.84) and are only 0.018 more
+  shut on empty beats than on swap beats, so how they cure the fading is not yet known.
+- For anyone building on it: `circuit_hold.HoldNet.run_beats` is CS1's forward pass with the switch, the state passed
+  in and handed back; `circuit_hold.load(task, seed)` loads a run's network. The 18 networks are on the rented
+  machine, outside the repository.
+- Files: `results/circuit_hold/README.md`, `digest.txt`.
+
+## CL1: a language circuit with a loop, on typed conversations made by rule     14 Dec 2026, 23:12 UTC   status: running
+- Why: the language core the project has (scaling_check.py's L2LM) has no loop in it; every cell is fed only from
+  cells below it. CL1 gives the cups game's looped cell text: one character a beat, no notebook, no copy path.
+- Pass marks: `pass_marks_cl1_loop_language.txt` (22:44 UTC; NOTE 1 at 23:02 UTC: the pilot, and an extension of it
+  upward decided before any marked run). Scripts: `talk_world.py` (the text: told facts, the cups game in words, who
+  is where, counting, a light switch; every reply follows from the session), `circuit_lang.py` (arms TL, TH, GRU,
+  L2 at one million trained numbers), `circuit_chat.py` (type to a trained network).
+- The pilot (seed 7, not marked), practice bits a character over updates 501-600 at each arm's best rate: TL 0.9709
+  (0.05), TH 0.8683 (0.125), GRU 0.2378 (0.005), L2 0.2422 (0.125). The looped circuits learn the wording slowly.
+- The twelve marked runs started at 23:12:09 UTC on the rented machine, three at a time.
+- For anyone building on it: `circuit_lang.LoopLM` is K3's arithmetic (and CS4's H3's with `hold=True`) arranged
+  for a GPU; `circuit_lang.replies` and `score` mark a reply right only if every character is.
+
 ## CS2i: the tied link keeps the loop's jobs; the tie is what matters; continuing practice as built does harm     14 Dec 2026, 19:28 UTC   status: done
 - Result, from `results/circuit_state2i/digest.txt` (sha256 ed1ce349...), seeds 1-3, cups game on beats 129-256:
   A1 T1 (free links, one sharpness) 33.72, 34.09, 33.72%: FAIL. A2 T2 (tied links, sharpness held) 100.00, 100.00,

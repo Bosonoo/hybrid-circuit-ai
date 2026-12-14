@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HV — replay ready   2026-12-14 23:46:25 UTC   status: ready
+
+- [Observation](round2/length_test.py), [recount](round2/length_report.py). Original frozen H1R weights, no intervention above ordinary HC for recording. Each distinct defining statement is observed in both orders. Word positions attributed only after inference. Reuse both locked T panels. Checked all six generated samples and artificial unit, short, equal and orthogonal cases. A zero direction scores zero similarity. Preserve all geometry labels only if they survive recalculation.
+
 ## HV — distinguish a unit vector from a short one   2026-12-14 23:44:25 UTC   status: registered
 
 - [Audit and attention measurement](round2/pass_marks_HV.txt). Check the HCR dot products against the true cosine and verify whether either address decision changes. Also observe how often the two learned word mixtures separately select the name being defined and its meaning. Both T panels, three matched pairs. No model edits, practice or change to a question. No further HC revision.

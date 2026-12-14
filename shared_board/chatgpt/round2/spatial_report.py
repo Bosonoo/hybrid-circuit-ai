@@ -89,7 +89,7 @@ def old_marks(get,tag):
     return prior,[standard[3],standard[5],*standard[9:]]
 
 
-def report(export=False,prefix="O1",base="Q1",expect=EXPECT,updates=8400):
+def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400):
     folder = HERE/"results"/prefix
     lines = [prefix+" | Spatial decisions from speech and the existing drawing memory.",
              "S one shape. D direct. H corrected history. W held wordings. L adds 24 unrelated questions.",
@@ -174,6 +174,6 @@ def report(export=False,prefix="O1",base="Q1",expect=EXPECT,updates=8400):
 if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--export",action="store_true")
-    ap.add_argument("--base",default="Q1")
+    ap.add_argument("--base",default="Q1R")
     args = ap.parse_args()
     report(args.export,base=args.base)

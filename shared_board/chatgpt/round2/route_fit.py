@@ -68,7 +68,7 @@ def pages(net,q,context,raw,hard):
         saved.append(changed.sum(1))
         page = torch.lerp(torch.where(use[:,:,None],page,changed),what[:,None],put[:,:,None])
     memory = editor.tune(torch.stack(saved,1).flatten(0,1))
-    strength = (mix>0).float() if hard else mix.sigmoid()
+    strength = (mix>0).float() if hard and not editor.continuous else mix.sigmoid()
     aim = torch.lerp(plain,memory,strength)
     call = torch.lerp(will,draw,strength)
     say = editor.talk(torch.cat((z,memory),1)).tanh()

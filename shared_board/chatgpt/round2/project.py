@@ -79,6 +79,10 @@ class Edit(nn.Module):
         key = (self.location*2.2*self.key(later)).softmax(-1)
         return first,last,key
 
+    # Old models retain the rounded share on every live message.
+    # Q1R and its descendants always use the trained continuous law.
+    continuous = False
+
     def forward(self,raw,base,page=None,physical=None,hard=True):
         ids,wire,signal,form,plain,will,original = raw
         n,t = base.shape[:2]
@@ -103,7 +107,7 @@ class Edit(nn.Module):
             state = torch.lerp(state,value[:,None],(beta*where)[:,:,None])
             recalls.append(state.sum(1))
         memory = self.tune(torch.stack(recalls,1).flatten(0,1))
-        strength = mix.gt(0).to(z.dtype) if hard else mix.sigmoid()
+        strength = mix.gt(0).to(z.dtype) if hard and not self.continuous else mix.sigmoid()
         aim = torch.lerp(plain,memory,strength)
         call = torch.lerp(will,draw,strength)
         voice = self.talk(torch.cat((z,memory),1)).tanh()

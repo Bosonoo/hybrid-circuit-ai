@@ -230,7 +230,7 @@ if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("names",nargs="+")
     ap.add_argument("--device",default="cuda")
-    ap.add_argument("--source",default="Q1")
+    ap.add_argument("--source",default="Q1R")
     args = ap.parse_args()
     setup(args.device)
     torch.backends.cuda.matmul.allow_tf32 = torch.backends.cudnn.allow_tf32 = False

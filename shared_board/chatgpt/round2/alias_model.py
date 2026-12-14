@@ -68,6 +68,13 @@ class Relational(Companion):
         return streams(self.hand.sense(colour,drive if shuffle is None else drive[shuffle]),light)
 
 
+class Blended(Relational):
+    """Q1R. Same parameters. Keep the share continuous on all events."""
+    def __init__(self,arm,c,seed):
+        super().__init__(arm,c,seed)
+        self.edit.continuous = True
+
+
 class Linked(Session):
     def __init__(self,net,codec):
         super().__init__(net,codec)
@@ -90,9 +97,11 @@ def base(name,c,device,prefix):
     return net.to(device),item["meta"]
 
 
-def load(name,c,device,prefix="H1"):
+def load(name,c,device,prefix="H1",model=None):
     obj = torch.load(WORK/f"{prefix}_{name}.pt",map_location="cpu",weights_only=True)
-    net = Relational(name[0],c,int(name[1]))
+    if model is None:
+        model = Blended if prefix=="Q1R" else Relational
+    net = model(name[0],c,int(name[1]))
     net.load_state_dict(obj["model"],strict=True)
     assert name==obj["meta"]["name"]
     return net.to(device).eval(),obj["meta"]

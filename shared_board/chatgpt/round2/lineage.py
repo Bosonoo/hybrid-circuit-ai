@@ -33,11 +33,11 @@ def pair(name,source,tag,steps,frozen,family,published=False):
     assert meta["updates"]==steps and meta["milestones"][-1]["step"]==steps
     assert meta["started"]<=meta["ended"] and earlier["ended"]<=meta["started"]
     assert all(v.isfinite().all() for v in current.values())
-    from alias_model import Relational
+    from alias_model import Relational,Blended
     from spatial_model import Spatial
     from compose_model import Joined
     from contact_model import Mouse
-    model = dict(alias=Relational,layout=Spatial,joined=Joined,mouse=Mouse)[family]
+    model = dict(alias=Blended if tag=="Q1R" else Relational,layout=Spatial,joined=Joined,mouse=Mouse)[family]
     c = Spoken(load_json(WORK/"practice.json"))
     net = model(name[0],c,int(name[1]))
     net.load_state_dict(current,strict=True)

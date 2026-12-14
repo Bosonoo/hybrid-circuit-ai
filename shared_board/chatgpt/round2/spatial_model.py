@@ -4,12 +4,12 @@ import sys
 import torch
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from alias_model import Relational,Linked
+from alias_model import Blended,Linked
 from layout import Layout
 from lessons import WORK
 
 
-class Spatial(Relational):
+class Spatial(Blended):
     def __init__(self,arm,c,seed):
         super().__init__(arm,c,seed)
         self.requires_grad_(False)

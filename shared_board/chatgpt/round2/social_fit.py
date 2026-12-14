@@ -254,7 +254,7 @@ def check(ds,c,device,source,loader=load,agent=Linked,objective_fn=objective):
                 group = raw[r:r+4]
                 for j,cause in enumerate(([7],[4],[4,7]),1):
                     ix = np.where((group[j,:,:Q]!=group[0,:,:Q]).any(-1))[0]
-                    assert list(ix)==list(at[r,cause])
+                    assert list(ix)==sorted(at[r,cause])
                     assert np.array_equal(mask[r],mask[r+j])
     print("Matched histories verified")
     sizes = []

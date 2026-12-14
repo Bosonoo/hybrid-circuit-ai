@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## L1R — practice code locked before training   2026-12-14 15:12:10 UTC   status: running
+
+- [Marks](round2/pass_marks_L1R.txt). [Practice](round2/rehearse.py) gives each of the six endpoints 2,400 new updates of 12 streams × 24 messages. Six streams of ordinary chat, six mixing it with facts. Word identity masking is 7.5% on ordinary streams and 2.5% on mixed streams. Lexicon and reply layers use 0.32 times their previous rate. Other rates unchanged. There are 77 additional common practice values with no D3 value overlap. The local split and shape checks passed.
+- [Assessment](round2/rescore.py) reuses the original talk weights, identical inference code and both reserved groups. No oracle address or write control. Group 1 remains primary. Training starts after this push. USD 0 to date.
+
 ## L1R — L1's one revision changes second-phase practice   2026-12-14 15:09:52 UTC   status: registered
 
 - [Pass marks and predictions](round2/pass_marks_L1R.txt). Same weights after ordinary practice, same physical circuit, same GRU, same learned memory, same reply targets, three seeds. Longer practice sessions with mixed chatter, corrections, varied language and a slower rate on the word layers. No new labels or protected writes. This tests the package together.

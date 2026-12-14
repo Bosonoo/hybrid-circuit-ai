@@ -1,0 +1,32 @@
+CF2 — Can rehearsed facts survive a cold start?
+Registered 2026-12-14 07:18:08 UTC before code, selftest or results.
+
+Start from CF1's fresh M3 v2c and fresh H at update 1000. Same three seeds
+and pass rule as CF1. Run even if immediate use fails, as a separate diagnosis.
+D4 supplies the latest values in training and thus bypasses extraction. It
+cannot by itself demonstrate that a live circuit captured a correction.
+
+Use d4_sleep.py's own 4 synthetic owners per seed, 8 facts, 3 corrections,
+5 practised question forms and an unseen sixth. Reset to the original fresh
+snapshot for every owner. 300 updates per night and day-one diagnostics of
+100 and 600 for owner index 0 from the same start. D4's ordinary Facts
+rehearsal, 48 latest-value records, 16 transcript runs, 64 rehearsal runs.
+D3 learning rates as in CF1, Adam, cosine, clip 1. Ask from empty state with
+D4 morning as coded (samples via d3.converse, despite prose saying greedy).
+No owner facts or notes provided during morning tests.
+
+Pool exactly as D4 within seed, require each seed. SL1 >=80% latest next day.
+SL2 average held-out bits increase <=0.05 and rest/follow-up each drop <=3
+points. SL3 corrected newest >=80%, first <=5%. SL5 mean FT1 real d0 drop
+<=10 points after night one. SL4' owners 0 and 1: after another 300 updates
+on four changes alone, untouched >=70%, changed >=80%. Report SL1b sixth form.
+Paired diagnostic SL4R: rewind to the same night-one weights, practise all
+eight latest answers in the 48 records, otherwise same day-two recipe and
+updates. Same two SL4' marks. It cannot replace the original SL4' score.
+
+Predictions (all seeds): M3 passes SL1 and SL3, misses SL2, SL4' and SL5.
+H passes SL1, SL3, SL5 and misses SL2 and SL4'. Both pass SL4R. Expect each
+model to score lower on the sixth form than on the two familiar forms.
+At most one separately declared revision. Selftest the owner generator, split,
+rehearsal rows, both day-two arms, finite gradients and scoring before training.
+Keep weights and all transcripts outside the repository. Report only aggregates.

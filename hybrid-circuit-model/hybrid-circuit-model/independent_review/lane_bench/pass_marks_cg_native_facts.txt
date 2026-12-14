@@ -1,0 +1,45 @@
+CF1 — Native circuit on D3 and D3c
+Registered 2026-12-14 07:18:08 UTC before implementation, selftest or measurement.
+
+Question: given the same conversation practice, can M3 v2c keep and correct
+a personal fact and decline an untold one without any external notebook?
+No scale-up on a miss. All of seeds 1, 2 and 3 must pass. No seed selection.
+At most one separately timestamped revision. Preserve this record.
+
+Start from the local turns12 snapshots of native_mem_lm_v2.build_net(rev="v2c")
+and the H GRU control from remember.py. H alone has its original notebook.
+First evaluate both starts. For each architecture compare D3's fixed pools
+with D3c's 70% fresh values. Always start each arm from its own original
+snapshot. Use the same host type/software per comparison. Start seed 1 first.
+Use D3's 1,000 Adam updates, 128 length-sorted rows, 64 fact runs and 64 old
+runs, cosine to 0.1, clip norm 1, 2 or 4 steps. Native lr 0.005, H 0.0005.
+Optimise D3 character loss only. Microbatches may vary by memory, loss weighted
+by the number of scored characters. FP32 with TF32 allowed. No new text.
+
+Use d3_facts.fact_tests, including the code's sampling and 512 cases per test.
+FT1: real >=85% and made-up >=60% at each of d=0,1,2. Report real d=6,12.
+FT2: newest >=90%, old <=5%. FT3: unmodified fact >=90%.
+FT4: don't know >=80%, invented <=10%. Also report naming the wrong told value.
+FT5: old held-out bits increase <=0.05, naming from rest and follow-up each
+drop <=3 percentage points versus that seed's original turns12 snapshot.
+FT6: restart >= mean real FT1 at d=0..2 minus 5 points (D3's rule). On M3
+restore only M_ctx, M_sp, E_K, E_Vc, E_Vch, E_occ and E_rec. Clear short-lived
+voltages, delayed writes, readouts and timing. H retains its standard notebook.
+Report the paired no-restart score. Also check an independent full wipe at d=0
+as a negative control. A relative FT6 pass with low FT1 is not useful recall.
+D3c1: real FT1 mean d=0..2 gains >=10 points over fixed-pool D3 on the same
+architecture and seed. Never use an earlier architecture as its own control.
+D3 supplied case percentages are reversible to integer counts. Score on counts.
+Do not infer an improvement from this tiny benchmark beyond these templates.
+
+Predictions for fresh M3 (all-seed verdicts): fail FT1, FT2, FT3, FT4, pass
+FT5, FT6, D3c1. Expect 45–75% immediate, below 35% after two other turns,
+under 20% abstention. For fresh H expect fail FT1–4 and pass FT5, FT6, D3c1.
+Full wipe should give <=5% on either. Failure of immediate copying and failure
+to decline are separate design problems.
+
+Selftest before training: D3c value exclusions, disjoint held pools, restart
+tensor checks, masked stepping, parallel vs live agreement, one finite update
+and backwards on each arm, known metrics and missing-seed rejection. Measure
+memory/time locally first. Hardware checks and non-scored dry runs may repeat
+to fix implementation or resource faults, never to select a model.

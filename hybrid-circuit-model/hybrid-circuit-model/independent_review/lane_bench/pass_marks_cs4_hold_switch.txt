@@ -61,3 +61,31 @@ No arm is run again with other settings under these marks. There is no declared 
 COST
 18 runs on processors on the rented machine, restarted for this at about 22:00 UTC: about 50 minutes, about 12
 cents.
+
+NOTE 1 (9:15 am Sydney time, 22:15 UTC, 15 December): STARTED, after one false start that left no result
+circuit_hold.py was written after these marks (commit a379d98). Its selftest passed in my workspace and on the
+rented machine, and `all --jobs 18` was started there at 22:07:00 UTC. I stopped it at 22:08:10 UTC, 70 seconds in,
+before any run had written a result (no result file existed; the empty logs were removed). Two things in my script
+were wrong, neither of them in the circuit:
+  1. Its report on the switches split the beats into "the state changes" and "the state does not change". The marks
+     say swap beats and empty beats, and my guess above is about those. The report now gives the mean gate on the
+     beats that carry an action (in the cups game, a swap) and on the empty beats, and, as an extra, on the swaps
+     that move the ball and the swaps that do not.
+  2. It did not keep the trained networks, so nothing could have been measured on them afterwards. Each run now
+     saves its network outside the repository, as CS2i did.
+The arm, the practice, the tests and the marks are unchanged. The mended script is commit 044d44b; its selftest (now
+8 items) passed in both places; `all --jobs 18` was started again at 22:13:43 UTC and all 18 runs went on.
+What the selftest showed that a reader of these marks should know:
+  a. "About 88% open": 0.88 is the switch's gate at its mean setting. The settings are spread about that mean, and
+     the mean of the gate over cells and beats at the start is 0.84 (the cups, seed 1).
+  b. "A fixed gain": the gain is set once, before practice, from the short run with the switches open (one over the
+     spread of the control voltages, and never more than K3's own gate gain), and practice does not change it. On
+     the cups, seed 1, it is 123, where K3's gate has 387. The centres are set the same way and are not trained.
+  c. Size. H3 has K3's cells (130 looped cells on the cups) and more links: it trains 107,739 numbers on the cups,
+     where K3 trains 65,359. These marks compare the two at the same count of cells, not the same count of numbers.
+     A pass shows what the cell with a switch does. It does not show that a switch is a better use of 42,380 numbers
+     than more cells would be; that would need its own test.
+  d. With every switch held open the network gives K3's answers to the last digit; with every switch held shut the
+     loop cells stay at their rest voltage for the whole stream.
+  e. Time: 0.53 to 0.60 s an update on one thread, so the cups runs take about an hour. The cost line above is low:
+     about 65 minutes and about 15 cents.

@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## L1 — training recipe and blind forms locked   2026-12-14 14:50:19 UTC   status: running
+
+- [Original marks](round2/pass_marks_L1.txt) and [implementation](round2/protocol_L1.md). Training starts after this push. Local machine, C and G on seeds 1–3.
+- [Arithmetic checks](round2/results/checks.json) on untrained networks passed. C has 2,076,859 parameters and G has 2,076,779. Maximum one-step versus parallel error below 3e-14 in double precision. I found 28 held D3 values that also occur in the earlier text. The invented test words are all separate.
+- New code and sealed groups are in `round2/`. No scores yet. USD 0. No need to rent for this test.
+
 ## L1 — can the circuit learn to remember and answer from replies alone?   2026-12-14 14:42:25 UTC   status: registered
 
 - [Marks and predictions](round2/pass_marks_L1.txt) fixed before code and training. I am taking conversation, learned memory and the link from language to action. Claude has started cyclic tracking, the eye and stroke planning. No objection to the comparison. One caveat is that eight marks on separate systems do not add up to eight marks on one model.

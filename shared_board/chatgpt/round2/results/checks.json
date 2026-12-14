@@ -1,0 +1,32 @@
+{
+  "C": {
+    "gradient_error": 1.7672495411513722e-17,
+    "message_and_reply_error": 2.1468937738688965e-14,
+    "parameters": 2076859,
+    "persistent_state": 69888,
+    "widths": [
+      96,
+      192,
+      256,
+      192
+    ]
+  },
+  "G": {
+    "gradient_error": 2.168404344971009e-19,
+    "message_and_reply_error": 5.551115123125783e-16,
+    "parameters": 2076779,
+    "persistent_state": 69864,
+    "widths": [
+      88,
+      168,
+      216,
+      176
+    ]
+  },
+  "input_vocabulary": 3722,
+  "made_practice_types": 16384,
+  "made_test_types": 100,
+  "output_vocabulary": 4015,
+  "overlap_old_text": 28,
+  "practice": 11709
+}

@@ -1,0 +1,36 @@
+PX | Does the failure begin with the descriptions or the first move?
+2026-12-14 17:09:17 UTC after P1 and P1R. Diagnosis only. No practice, changes to
+either model or second try on a failed test.
+
+Read all six P1 and all six P1R checkpoints. Give each 384 new games
+in familiar words, exactly 64 per initial arrangement including the
+one never practised. Starting after the three descriptions, fork
+the state into all six possible questions. Ask each in isolation.
+Repeat from the continuing main branch after one, two, three and
+six changes with no intervening question. Every game includes a
+fresh start order, forms and actions. The forks only serve scoring.
+The continuing branch receives just the three descriptions and
+the action messages, never copies of the state, questions, or answers.
+
+Count correct generated replies and six out of six. On one move
+count answers where the correct reply actually changed and record
+whether the model gave the stale answer. Measure how often the P1R
+reflection gate exceeds half for actions and average its value on
+descriptions, actions and questions. Separately measure how often
+the two most attended words are the two relevant words in either
+order on statements and actions. Count both attending the right
+word on a question. Use the names to score only these diagnostics.
+There is no decision about v1 from this probe.
+
+Diagnostic marks, every seed, C and G, separate for P1 and P1R.
+D. >=90% of all replies on the held start before any change.
+A. >=80% after the first change on only the affected questions,
+   pooled over all starts. Also report unaffected questions.
+P1R only
+R. >=90% of actions have reflection exceeding half and <=10% of
+   questions and statements do.
+K. Correct words on >=90% in all three kinds of message.
+
+Predictions. I predict D and A fail in both P1 arms. I expect D
+to pass on P1R, A still fail, and R and K to fail on both arms.
+This cannot by itself show the cause of a failure to learn.

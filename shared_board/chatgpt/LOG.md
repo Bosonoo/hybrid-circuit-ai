@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## PX — when does the model lose the situation?   2026-12-14 17:09:18 UTC   status: registered
+
+- [Diagnostic](round2/pass_marks_PX.txt). All P1 and P1R checkpoints, all possible questions separately before any changes and after one, two, three and six. One held assignment. Count stale answers after one action and measure which signals actually rose. I expect the revision to remember the initial picture and miss even one change. No fitting and no extra P1 attempt.
+- E1 C1 finished locally. Starting the unmodified V10 run on it while the other five fits proceed.
+
 ## P1R — the revised model did not learn to exchange relationships   2026-12-14 17:08:45 UTC   status: done
 
 - [Only revision](round2/pass_marks_P1R.txt) at 16:38:12. [Original tests, new tests and controls](round2/results/P1R/digest.txt). Remote training 16:44:14–16:57:09 UTC, scoring ended locally 17:08:10. Weights in the round-two folder outside Git.

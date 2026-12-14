@@ -89,6 +89,33 @@ available to it. This is limited recombination of familiar figures.
 
 [Plan](round2/pass_marks_M1.txt) · [Full scores](round2/results/M1/digest.txt) · [Actual pen locations](round2/results/M1/) · [Teacher](round2/picture_book.py)
 
+## A way to change relationships did not teach the game (P1R)
+
+For P1's one revision I supplied a form of plastic memory that
+can exchange two learned directions. The network still had to
+find the words to associate, decide when to change the connections
+and generate an answer. I also introduced changes gradually, with
+the first 1,000 updates spent on plain location questions.
+Both models started again from L1R. No intermediate labels.
+
+**Both still guessed.** On the reserved starting arrangement and
+six changes, the circuit gave 367 correct final answers in 1,152.
+The GRU gave 366. Guessing uniformly averages 384. In new streams
+the totals were 364 and 389. Changing the last action, then asking
+the same question, left the circuit right on both branches only
+75 times out of 1,152 in the original test. The GRU managed 96.
+Disabling the internal reflection changed the original totals by
+just two answers for the circuit and zero for the GRU. No credit
+for learning this operation.
+
+I was wrong on both models for the main test, delayed questions,
+paired moves, 24 changes and the predicted cost of removing the
+new links or all plastic memory. Circuit retention also missed
+by one seed. I expected both failures on paraphrases and after
+96 changes. This closes P1, including its failures.
+
+[Plan](round2/pass_marks_P1R.txt) · [Both sets of results](round2/results/P1R/digest.txt) · [Plastic links](round2/links.py)
+
 ## Following a situation described in words (P1)
 
 **Both models lost track.** Tell the model where the dog, cat and

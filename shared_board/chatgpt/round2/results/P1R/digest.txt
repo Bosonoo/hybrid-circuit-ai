@@ -1,0 +1,64 @@
+P1R | Original P1 exam, then fresh games. Counts of right final answers out of 384.
+Every decision uses each seed's unrounded scores. No scoring labels fed back.
+
+P1R   familiar held sparse words 24  96  pair erase   cuts: loop matrix silent steady   96 flawless
+C1        137  117  119  118  125  130   30  133        110   124    88   117         0
+G1        129  130  129  117  143  121   32  130        131   122   129   130         0
+C2        142  128  129  123  120  131   14   95        126    73   110   126         0
+G2        141  118  126  118  139  136   37  117        116   124   121   118         0
+C3        118  122  120  133  120  118   31  116        128    59    70   122         0
+G3        118  118  124  126  116  127   27  139        132   120   118   118         0
+Held by animal, spot, animal move, spot move. Exact last replies, accuracy over 96 questions.
+C1   60/204   57/180   56/192   61/192   117/384    12605/36864
+G1   75/204   55/180   72/192   58/192   130/384    12451/36864
+C2   65/187   63/197   67/198   61/186   128/384    12237/36864
+G2   53/187   65/197   60/198   58/186   118/384    12907/36864
+C3   67/202   55/182   63/188   59/196   122/384    12489/36864
+G3   60/202   58/182   56/188   62/196   118/384    12768/36864
+
+P1Rf   familiar held sparse words 24  96  pair erase   cuts: loop matrix silent steady   96 flawless
+C1        142  120  126   97  124  118   14  127        132   102   105   120         0
+G1        121  119  119  102  127  113   23  127        128   122   128   119         0
+C2        124  122  133   90  136  125    9   89        134    72   107   128         0
+G2        133  146  141   97  127  130   42  107        120   131   131   146         0
+C3        126  122  127   87  132  138   26  135        122    51    71   122         0
+G3        137  124  127  117  110  128   36  128        130   124   124   124         0
+Held by animal, spot, animal move, spot move. Exact last replies, accuracy over 96 questions.
+C1   59/188   61/196   61/193   59/191   120/384    12470/36864
+G1   54/188   65/196   66/193   53/191   119/384    12428/36864
+C2   56/181   66/203   58/178   64/206   122/384    12283/36864
+G2   76/181   70/203   71/178   75/206   146/384    13138/36864
+C3   61/209   61/175   63/192   59/192   122/384    12464/36864
+G3   75/209   49/175   62/192   62/192   124/384    12563/36864
+
+Run  weights   M2 %    T1 %   all eight familiar/held per 128
+C1 2083262   82.26   80.34    121 /  96
+G1 2082606   68.30   55.56    126 / 120
+C2 2083262   79.62   76.92    120 /  87
+G2 2082606   80.00   72.22    124 /  84
+C3 2083262   81.51   76.50    124 / 123
+G3 2082606   83.77   82.48    119 /  98
+
+Arms, marks, seeds on original and fresh panels, predictions
+C B       FFF  FFF  FAIL WRONG
+C S       FFF  FFF  FAIL WRONG
+C N       FFF  FFF  FAIL RIGHT
+C L       FFF  FFF  FAIL WRONG
+C X       FFF  FFF  FAIL RIGHT
+C pair    FFF  FFF  FAIL WRONG
+C R       PFP  PFP  FAIL WRONG
+C loop    FFF  FFF  FAIL RIGHT, no attribution
+C matrix  FFF  FFF  FAIL WRONG, no attribution
+C silent  FFF  FFF  FAIL WRONG, no attribution
+C steady  FFF  FFF  FAIL WRONG, no attribution
+G B       FFF  FFF  FAIL WRONG
+G S       FFF  FFF  FAIL WRONG
+G N       FFF  FFF  FAIL RIGHT
+G L       FFF  FFF  FAIL WRONG
+G X       FFF  FFF  FAIL RIGHT
+G pair    FFF  FFF  FAIL WRONG
+G R       PPP  PPP  PASS RIGHT
+G loop    FFF  FFF  FAIL RIGHT, no attribution
+G matrix  FFF  FFF  FAIL WRONG, no attribution
+G silent  FFF  FFF  FAIL WRONG, no attribution
+G steady  FFF  FFF  FAIL WRONG, no attribution

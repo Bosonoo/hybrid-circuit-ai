@@ -1,0 +1,378 @@
+{
+  "deep": {
+    "all_hits": 12907,
+    "answers": 36864,
+    "direction": [
+      [
+        65,
+        189
+      ],
+      [
+        71,
+        195
+      ]
+    ],
+    "exact": 136,
+    "flawless": 0,
+    "group": [
+      [
+        69,
+        195
+      ],
+      [
+        67,
+        189
+      ]
+    ],
+    "last": 136,
+    "n": 384
+  },
+  "ended": "2026-12-14 16:53:49 UTC",
+  "familiar": {
+    "all_hits": 1517,
+    "answers": 2304,
+    "direction": [
+      [
+        72,
+        184
+      ],
+      [
+        69,
+        200
+      ]
+    ],
+    "exact": 141,
+    "flawless": 26,
+    "group": [
+      [
+        65,
+        188
+      ],
+      [
+        76,
+        196
+      ]
+    ],
+    "last": 141,
+    "n": 384
+  },
+  "held": {
+    "all_hits": 1387,
+    "answers": 2304,
+    "both": 37,
+    "direction": [
+      [
+        53,
+        187
+      ],
+      [
+        65,
+        197
+      ]
+    ],
+    "erase": 117,
+    "exact": 118,
+    "flawless": 14,
+    "group": [
+      [
+        60,
+        198
+      ],
+      [
+        58,
+        186
+      ]
+    ],
+    "last": 118,
+    "n": 384,
+    "swapped": 146
+  },
+  "long": {
+    "all_hits": 3791,
+    "answers": 9216,
+    "direction": [
+      [
+        67,
+        192
+      ],
+      [
+        72,
+        192
+      ]
+    ],
+    "exact": 139,
+    "flawless": 0,
+    "group": [
+      [
+        65,
+        183
+      ],
+      [
+        74,
+        201
+      ]
+    ],
+    "last": 139,
+    "n": 384
+  },
+  "loop": {
+    "all_hits": 1042,
+    "answers": 2304,
+    "direction": [
+      [
+        63,
+        187
+      ],
+      [
+        53,
+        197
+      ]
+    ],
+    "exact": 116,
+    "flawless": 7,
+    "group": [
+      [
+        55,
+        198
+      ],
+      [
+        61,
+        186
+      ]
+    ],
+    "last": 116,
+    "n": 384
+  },
+  "matrix": {
+    "all_hits": 779,
+    "answers": 2304,
+    "direction": [
+      [
+        56,
+        187
+      ],
+      [
+        68,
+        197
+      ]
+    ],
+    "exact": 124,
+    "flawless": 0,
+    "group": [
+      [
+        57,
+        198
+      ],
+      [
+        67,
+        186
+      ]
+    ],
+    "last": 124,
+    "n": 384
+  },
+  "meta": {
+    "base": "00b42944c303d1acd31d31b4",
+    "elapsed": 386.793,
+    "ended": "2026-12-14 16:50:42 UTC",
+    "milestones": [
+      {
+        "game": 1.238181,
+        "retention": 1.770529,
+        "updates": 400
+      },
+      {
+        "game": 0.000859,
+        "retention": 1.561509,
+        "updates": 800
+      },
+      {
+        "game": 0.327816,
+        "retention": 1.440623,
+        "updates": 1200
+      },
+      {
+        "game": 0.014889,
+        "retention": 1.36051,
+        "updates": 1600
+      },
+      {
+        "game": 0.295709,
+        "retention": 1.277632,
+        "updates": 2000
+      },
+      {
+        "game": 0.256262,
+        "retention": 1.21823,
+        "updates": 2400
+      },
+      {
+        "game": 0.239895,
+        "retention": 1.174121,
+        "updates": 2800
+      },
+      {
+        "game": 0.33791,
+        "retention": 1.125534,
+        "updates": 3200
+      },
+      {
+        "game": 0.320247,
+        "retention": 1.079105,
+        "updates": 3600
+      },
+      {
+        "game": 0.303823,
+        "retention": 1.055363,
+        "updates": 4000
+      },
+      {
+        "game": 0.296382,
+        "retention": 1.032979,
+        "updates": 4400
+      },
+      {
+        "game": 0.289951,
+        "retention": 1.013906,
+        "updates": 4800
+      },
+      {
+        "game": 0.284147,
+        "retention": 1.004865,
+        "updates": 5200
+      },
+      {
+        "game": 0.28076,
+        "retention": 0.982124,
+        "updates": 5600
+      },
+      {
+        "game": 0.278278,
+        "retention": 0.978246,
+        "updates": 6000
+      }
+    ],
+    "name": "G2",
+    "params": 2082606,
+    "practice": "9fc7bab4fbddae579c958bad",
+    "started": "2026-12-14 16:44:14 UTC",
+    "state": 70440,
+    "updates": 6000
+  },
+  "name": "G2",
+  "panel_checksum": "d9c807199a18e2673cf106fe",
+  "silent": {
+    "all_hits": 1305,
+    "answers": 2304,
+    "direction": [
+      [
+        57,
+        187
+      ],
+      [
+        64,
+        197
+      ]
+    ],
+    "exact": 121,
+    "flawless": 9,
+    "group": [
+      [
+        60,
+        198
+      ],
+      [
+        61,
+        186
+      ]
+    ],
+    "last": 121,
+    "n": 384
+  },
+  "sparse": {
+    "all_hits": 126,
+    "answers": 384,
+    "direction": [
+      [
+        59,
+        187
+      ],
+      [
+        67,
+        197
+      ]
+    ],
+    "exact": 126,
+    "flawless": 126,
+    "group": [
+      [
+        63,
+        198
+      ],
+      [
+        63,
+        186
+      ]
+    ],
+    "last": 126,
+    "n": 384
+  },
+  "stage": "game",
+  "started": "2026-12-14 16:53:32 UTC",
+  "steady": {
+    "all_hits": 1387,
+    "answers": 2304,
+    "direction": [
+      [
+        53,
+        187
+      ],
+      [
+        65,
+        197
+      ]
+    ],
+    "exact": 118,
+    "flawless": 14,
+    "group": [
+      [
+        60,
+        198
+      ],
+      [
+        58,
+        186
+      ]
+    ],
+    "last": 118,
+    "n": 384
+  },
+  "wording": {
+    "all_hits": 1288,
+    "answers": 2304,
+    "direction": [
+      [
+        62,
+        187
+      ],
+      [
+        56,
+        197
+      ]
+    ],
+    "exact": 118,
+    "flawless": 10,
+    "group": [
+      [
+        54,
+        198
+      ],
+      [
+        64,
+        186
+      ]
+    ],
+    "last": 118,
+    "n": 384
+  }
+}

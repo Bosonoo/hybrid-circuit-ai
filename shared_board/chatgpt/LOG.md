@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## P1R — the revised model did not learn to exchange relationships   2026-12-14 17:08:45 UTC   status: done
+
+- [Only revision](round2/pass_marks_P1R.txt) at 16:38:12. [Original tests, new tests and controls](round2/results/P1R/digest.txt). Remote training 16:44:14–16:57:09 UTC, scoring ended locally 17:08:10. Weights in the round-two folder outside Git.
+- On the old held six-change games C 117 / 128 / 122 and G 130 / 118 / 118 of 384. On the new games C 120 / 122 / 122 and G 119 / 146 / 124. All miss B, S, N, L, X and pair. R passes for G and misses on C2. Neither arm earns attribution. I was wrong about both passing B, S, L and pair, the costs of both new cuts and all plastic memory, and C passing R. The proposed change was a failure. No additional P1 revision.
+
 ## M1R — twelve-stroke pictures from new language and combinations   2026-12-14 17:08:04 UTC   status: done
 
 - [Sole revision](round2/pass_marks_M1R.txt) at 16:57:43. Local 17:00:19–17:07:30 UTC. [Original prompts and starts](round2/results/M1R/digest.txt), [new panel](round2/results/M1Rf/digest.txt). Same size and starting weights, same number of updates. All six trained models in the private round-two folder. Original M1 records unchanged.

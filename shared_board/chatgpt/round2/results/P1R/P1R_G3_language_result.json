@@ -1,0 +1,168 @@
+{
+  "ended": "2026-12-14 16:52:53 UTC",
+  "meta": {
+    "base": "52a0074a4a7b89275b6f2d48",
+    "elapsed": 371.822,
+    "ended": "2026-12-14 16:50:27 UTC",
+    "milestones": [
+      {
+        "game": 1.296571,
+        "retention": 1.629731,
+        "updates": 400
+      },
+      {
+        "game": 0.001276,
+        "retention": 1.447115,
+        "updates": 800
+      },
+      {
+        "game": 0.425062,
+        "retention": 1.330506,
+        "updates": 1200
+      },
+      {
+        "game": 0.164998,
+        "retention": 1.263754,
+        "updates": 1600
+      },
+      {
+        "game": 0.338438,
+        "retention": 1.204792,
+        "updates": 2000
+      },
+      {
+        "game": 0.419032,
+        "retention": 1.136086,
+        "updates": 2400
+      },
+      {
+        "game": 0.319242,
+        "retention": 1.100781,
+        "updates": 2800
+      },
+      {
+        "game": 0.351395,
+        "retention": 1.067031,
+        "updates": 3200
+      },
+      {
+        "game": 0.336793,
+        "retention": 1.03521,
+        "updates": 3600
+      },
+      {
+        "game": 0.327438,
+        "retention": 1.004978,
+        "updates": 4000
+      },
+      {
+        "game": 0.322973,
+        "retention": 0.981458,
+        "updates": 4400
+      },
+      {
+        "game": 0.318852,
+        "retention": 0.964975,
+        "updates": 4800
+      },
+      {
+        "game": 0.315949,
+        "retention": 0.946903,
+        "updates": 5200
+      },
+      {
+        "game": 0.313635,
+        "retention": 0.939929,
+        "updates": 5600
+      },
+      {
+        "game": 0.311563,
+        "retention": 0.930436,
+        "updates": 6000
+      }
+    ],
+    "name": "G3",
+    "params": 2082606,
+    "practice": "d5a7a2b0ee22a88cde1efe7a",
+    "started": "2026-12-14 16:44:14 UTC",
+    "state": 70440,
+    "updates": 6000
+  },
+  "name": "G3",
+  "speech": {
+    "blind": {
+      "all8": 98,
+      "exact": 96.09375,
+      "exact8": 92,
+      "held": 96.09375,
+      "kept": 96.2890625,
+      "known": 96.61458333333333,
+      "literal": 97.65625,
+      "made": 97.13541666666667,
+      "n": 128,
+      "newest": 97.265625,
+      "stale": 0.0,
+      "topic_pct": [
+        98.4375,
+        98.4375,
+        100.0,
+        98.4375,
+        100.0,
+        86.71875,
+        91.40625,
+        100.0
+      ],
+      "unknown": 96.875,
+      "used": 99.34895833333333
+    },
+    "chat": {
+      "C1": 100.0,
+      "M2": 83.77358490566037,
+      "M2_ctrl": 0.0,
+      "M2_paired": 83.33333333333333,
+      "T1": 82.47863247863248,
+      "T1_ctrl": 0.0,
+      "T1_new": 80.19323671497584,
+      "bpc": 0.6941883081409694,
+      "chars": 19140,
+      "complete": 100.0,
+      "exact_reference": 5.660377358490566,
+      "follow_complete": 100.0,
+      "held": 540,
+      "new": 79.82456140350877,
+      "new_n": 228,
+      "novel_follow_n": 207,
+      "paired_n": 234,
+      "pairs": 265,
+      "tail": 1210,
+      "words": 2376
+    },
+    "familiar": {
+      "all8": 119,
+      "exact": 99.12109375,
+      "exact8": 119,
+      "held": 98.4375,
+      "kept": 98.6328125,
+      "known": 98.828125,
+      "literal": 100.0,
+      "made": 99.21875,
+      "n": 128,
+      "newest": 99.21875,
+      "stale": 0.0,
+      "topic_pct": [
+        98.4375,
+        97.65625,
+        100.0,
+        98.4375,
+        100.0,
+        98.4375,
+        100.0,
+        100.0
+      ],
+      "unknown": 100.0,
+      "used": 99.34895833333333
+    }
+  },
+  "stage": "language",
+  "started": "2026-12-14 16:52:39 UTC"
+}

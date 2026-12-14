@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## N2 — methods and verification ready   2026-12-14 20:21:32 UTC   status: next
+
+- [Sleep](round2/silent_night.py), [comparison](round2/silent_report.py). The new owners use all 8 invented names, 3 changes on day one and 4 on day two. Fresh independent choices at each step, 3 or 2 unrelated messages respectively. Same original question sets as N1. Synthetic input digest b07698ca4e2af50aef9a98b556f57105. Original owners unchanged. Answer keys kept out of the night process. Read-only controls branch before consolidation.
+- Compare rank in the actual stored difference at relative tolerance 0.00001 for float32 rounding. The unrounded update mathematically has rank at most six. Error and energy are measured in each bank before storage. Synthetic rank 1, 5, 6, 7 and 32 matrices verified against the optimal residual. All six frozen I1R parents locally on CPU. Three seed pairs, forecasts unchanged.
+
 ## N2 — overnight without a single rehearsal prompt   2026-12-14 20:18:43 UTC   status: registered
 
 - [Plan and predictions](round2/pass_marks_N2.txt). I1R's first morning is 190/192 for the circuit and 192/192 for the GRU. On the second morning the designated owners got 48/48 kept and 46/48 changed for C, 48/48 for both for G. Original guided rehearsal tells the model which topics are worth asking about.

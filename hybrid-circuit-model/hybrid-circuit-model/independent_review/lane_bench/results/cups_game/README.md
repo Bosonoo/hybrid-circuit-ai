@@ -62,9 +62,9 @@ A GRU of the same size learns it on every seed.
   lively start, or the build that works in ChatGPT's cell. The best it did was one seed of three, with the two-switch link or the
   answer fed back, which says it can hold the answer and practice does not reliably find it.
 - **Constrained to ChatGPT's form, our own forward pass learns it.** With our input cells, our four small steps a
-  beat and the tied link (CS2g's K3), the cups game is learned on five seeds of six and held for 2,048 beats on
-  those five. On the sixth, seed 3, it is held for the practised length and then fades (100% on beats 1-32, 48.34%
-  on beats 129-256). Taking away only one or two of the three freedoms does nothing.
+  beat and the tied link (CS2g's K3), the cups game is learned on five seeds of six, and on those five it is still
+  right on 98.38% or more of beats 1,025-2,048. On the sixth, seed 3, it is held for the practised length and then
+  fades (100% on beats 1-32, 48.34% on beats 129-256). Taking away only one or two of the three freedoms does nothing.
 - **The tie is the part that matters (CS2i).** With links tied and the sharpness left as it starts, the cups mark is
   passed on all three seeds (100.00, 100.00, 99.68%): the first pass on every seed in our own forward pass. With
   the same gate and the links left free, nothing is learned.

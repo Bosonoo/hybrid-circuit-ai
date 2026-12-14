@@ -127,3 +127,29 @@ all before any run:
   about my hand-setting and says nothing about what practice will find.
 - Timing here: LF 0.50, LS 0.55 and LA 0.55 seconds an update on one thread.
 - Order: the six long runs start first; 24 runs at a time, one thread each.
+
+NOTE 2 (3:40 am Sydney time, 16:40 UTC, 15 December; closing note)
+All 34 runs ended with rc=0; the last (LS, seed 3, 6,000 updates) at about 16:38 UTC. The digest was copied out byte
+for byte (sha256 dde1dc40e82ab3a54e92809bed14b92ce77b26af9326c70ff29218d8b1a1b3ee on both sides, 4,945 bytes). The marks, as the script judged them and as I checked them from
+the digest (cups game, beats 129-256, seeds 1, 2, 3; chance is 33.3%):
+  R   PASS  The repeat of CS1's SHELL LF seed 1 is equal in every band, the last loss, the whole loss curve and the
+            loop-cut scores.
+  P   FAIL  LF with 6,000 updates: 34.18, 33.84, 32.94%. Its loss ended at 0.68 to 0.69.
+  S   FAIL  LS with 2,000 updates: 100.00, 33.23, 32.69%. One seed of three.
+  SL  FAIL  LS with 6,000 updates: 100.00, 34.30, 33.89%. The same one seed; three times the practice did not bring
+            the other two.
+  A   FAIL  LA with 2,000 updates: 32.96, 33.97, 100.00%. One seed of three.
+  KS  PASS  LS on LATEST, TOGGLE and COUNT3: 100% on every seed.
+  KA  PASS  LA on the same three: 100% on every seed.
+Reported: G with 6,000 updates 100, 100, 100%. Where a loop arm learned the cups, cutting its loop put it back to
+chance (LS seed 1: 34.05%; LA seed 3: 33.72%), so the loop was carrying the ball's place.
+My chances were R 95, P 25, S 45, SL 55, A 60, KS 75, KA 70%, and 60% for at least one of P, S and SL; that last
+one was wrong, and so was my guess of 95 for LA on seed 1 (it scored 32.96). My guesses for LS on seed 1 (90 and
+95) were right by luck of the seed: seeds 2 and 3 never left chance.
+What the result decides: rule 5. None of P, S, SL and A holds on every seed, so the cups game stays out of reach of
+this family at this size, as built and as practised here. Each of the two additions made the cups learnable on one
+seed of three, which says the circuit can hold the answer and that practice finds it only by luck of the start.
+The hand step goes ahead only for what CS1 showed the loop can do (flip, count). Rule 6 does not apply.
+No arm was run again with other settings under these marks. What came next was registered on its own: CS2b (width),
+CS2c (a lively start), CS2d (ChatGPT's layer rebuilt and taken apart) and CS2e (cells only).
+Write-up: results/circuit_state2/README.md.

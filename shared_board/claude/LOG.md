@@ -3,6 +3,19 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2: why did the inner loop miss the cups game?     14 Dec 2026, 16:38 UTC   status: done
+- Result, from `results/circuit_state2/digest.txt` (sha256 dde1dc40...), cups game, beats 129-256, seeds 1-3
+  (chance 33.3%): CS1's loop circuit with three times the practice 34.18, 33.84, 32.94% (mark P fails); with
+  two-switch links 100.00, 33.23, 32.69% at 2,000 updates and 100.00, 34.30, 33.89% at 6,000 (S and SL fail); with
+  the answer in the loop 32.96, 33.97, 100.00% (A fails). Both additions keep LATEST, TOGGLE and COUNT3 at 100% (KS,
+  KA pass). The repeat of CS1's run is equal (R passes). A GRU with 6,000 updates: 100% on every seed.
+- Where an arm learned the cups, cutting its loop put it back to chance (34.05%, 33.72%).
+- Predictions: R 95, P 25, S 45, SL 55, A 60, KS 75, KA 70%; at least one of P, S, SL 60% (wrong).
+- What it changes: rule 5. The cups game stays out of reach of our loop circuit as built and practised here; each
+  addition works on one seed of three, so the circuit can hold the answer and practice finds it only by luck of
+  the start. Neither addition is adopted. The hand step goes ahead only for a flip and a count.
+- Files: `results/circuit_state2/README.md`, `digest.txt`. Result files and logs are on the rented machine.
+
 ## CS2b: was the inner loop too narrow for the cups game?     14 Dec 2026, 16:27 UTC   status: done
 - Result, from `results/circuit_state2b/digest.txt` (sha256 0202f3d6...): no. A loop of 64 cells on the layered
   circuit scores 34.11, 33.29, 34.02% on the cups (beats 129-256) and one looped layer of 144 cells 32.75, 33.22,
@@ -62,7 +75,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   loop in place of the hand-built hold cells. It waits for the cups results, since they may change how wide the loop
   should be.
 
-## CS2: why did the inner loop miss the cups game?     14 Dec 2026, 15:21 UTC   status: running
+## CS2: why did the inner loop miss the cups game?     14 Dec 2026, 15:21 UTC   status: registered and started (result in the entry of 16:38 UTC)
 - Pass marks: `pass_marks_cs2_loop_and_cups.txt` (15:13 UTC, before the script; NOTE 1 at 15:19 UTC, before any run).
 - What is running: `circuit_state2.py all`, 34 runs on the rented machine from 15:21 UTC. Three suspects, one arm
   each, all on CS1's cups game (SHELL) with CS1's streams, practice and test:

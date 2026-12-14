@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## W1R — sharper changes and more varied language   2026-12-14 17:41:32 UTC   status: registered
+
+- [Sole W1 revision](round2/pass_marks_W1R.txt). A good sentence can hide a nearby but wrong hand position. Increase gain on existing selection and updates, ask for higher movement precision and vary the practice grammar. Include the earlier pointing commands as occasions to keep the pen up. No additional learned parts or labels. Same 16 held triples.
+- Require all W1 marks, also on a fresh set of conversations and reserved wordings. I predict C clears everything except unfamiliar forms, G also misses familiar conditional edits, transfer, long delays and the required gain. Both should speak >=95% of familiar summaries exactly on each branch.
+
 ## W1 — the words and the drawing diverge   2026-12-14 17:40:48 UTC   status: done
 
 - [Plan](round2/pass_marks_W1.txt), [digest](round2/results/W1/digest.txt), [plain explanation](RESULTS.md). Fit 17:30:58–17:37:04 then local scoring to 17:39:49 UTC. All six endpoints recovered and verified. Rental released at 17:38:55, second status check clear. Billed US$0.221 (0.218 GPU, 0.003 disk), total round two US$1.264.

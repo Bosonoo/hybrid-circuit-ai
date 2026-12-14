@@ -1,0 +1,36 @@
+W1R | Preserve a clean movement when the edit depends on earlier speech
+2026-12-14 17:41:32 UTC after all W1 results, before revision code or training.
+
+W1 spoke almost all of the held summaries on the familiar conditional
+histories. Each hand drew all twelve strokes yet the starts were off.
+Partial updates might preserve enough signal for a word while spoiling
+a fine movement. The same models misunderstood fresh forms, sometimes
+drew early, and interfered with pointing. Bundle changes once.
+
+Use every W1 endpoint. Keep all the same learned layers, parameters and
+state. Increase gain on the existing early/late competition, address
+competition and update strength. No external cleanup, hard condition
+or extra labels. The motor still follows one projection of the internal
+plan. Continue tuning the W1 weights that were trainable. Give greater
+weight to large positional errors including the start of contact.
+No access to test paths or results in the training code. Broaden all
+five families of language practice, replay pointing utterances as
+non-drawing cases and include comments alongside positive single
+message requests. Keep the complete held triples absent from practice.
+Freeze the schedule, exact gains and controls before training.
+
+Retain every W1 pass line as written including previous skills. Evaluate
+all the original tests. Require the marks also on a fresh sample of the
+conversation panels with different forms of N set aside now, not seen
+in any practice. Report the exact summary score on both branches alone,
+as well as the harder paired mark for speech and drawing together.
+For a gain claim require >=40 points improvement in pairs getting both
+outputs in both conditional histories on the same original C examples
+on each seed. The sharper gates are a designed change. This experiment
+cannot isolate a cause across changes.
+
+Predictions on both samples. C passes D, C, L, A, Q, R, and the gain.
+C misses N. G passes D, Q and R, misses C, N, L, A and the gain.
+Both methods will get >=95% exact sentences on each familiar branch
+on every seed of both samples. No further W1 changes. Use private
+weights of all six runs in F1 regardless of the outcome here.

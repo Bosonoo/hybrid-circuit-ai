@@ -105,3 +105,25 @@ COST
 31 circuit runs and 3 GRU runs on processors, on the machine already rented (USD 0.138 an hour; the owner agreed at
 1:35 am to keep it for this round, up to USD 10 more). The six 6,000-update runs should take about 70 minutes and the
 others about 25. About USD 0.20. No GPU, no download.
+
+NOTE 1 (2:19 am Sydney time, 15:19 UTC, 15 December; before any run): the script is written and its selftest passed
+on this chat's own two processors. Nothing was trained: the selftest makes one update of each new arm on 16 streams
+to see that the loss is finite, three updates of LF to compare the two practice loops, and two updates at a learning
+rate of 1e-9 to time them. No score of any trained arm on any task has been looked at. Details fixed while writing,
+all before any run:
+- G and LF are made by CS1's own classes and practised by CS1's own loop. LS and LA use a line-for-line copy of that
+  loop; after three updates of LF the copy leaves exactly the values CS1's loop leaves (selftest 5).
+- The new class with nothing added is LF value for value, loop on and loop cut (selftest 1). LS starts as LF plus its
+  links, and with the loop cut it equals LF exactly (selftest 2). In LA every layer reads the answer register, and
+  with the loop cut nothing reads it (selftest 3).
+- Sizes (trainable counts; G, LF, LS, LA): SHELL 86,655 / 86,999 / 92,119 / 89,507; LATEST 89,549 / 89,121 /
+  95,265 / 93,301; TOGGLE 85,492 / 85,302 / 88,374 / 86,974; COUNT3 85,659 / 86,143 / 89,215 / 88,651. All within 10%.
+- The two-switch links start at a mean conductance of 0.114 (the fan-in rule's 0.104 with the usual spread).
+- The answer register's gates start by layered.py's rule for a cell's two gates, from a seed of their own.
+- Selftest 4, a check that the two-switch links can hold the whole job: an LS set by hand, with the cups game's
+  next-state table in the links of three C cells and nothing trained, scores 100% in all four bands, and 34.09% FAR
+  with its loop cut. My first hand-setting scored 62.77, 33.98, 27.86 and 33.11%: I had marked the starting cup with
+  a low switch threshold, and that let an "off" cell creep up over a few beats. Sharper switches fixed it. This is
+  about my hand-setting and says nothing about what practice will find.
+- Timing here: LF 0.50, LS 0.55 and LA 0.55 seconds an update on one thread.
+- Order: the six long runs start first; 24 runs at a time, one thread each.

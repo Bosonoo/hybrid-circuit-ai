@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## QA — replay the same inputs   2026-12-14 22:31:29 UTC   status: next
+
+- [Rounding intervention](round2/blend_check.py), [decision](round2/blend_report.py). 12 turns × 512 exchanges × 4 panels in each condition and model. The extra 768 names per seed are distinct from the 1,152 names used in its three Q1 samples. All other changes come from the existing generator and new salt. The live model and grading code are shared between conditions. Check the normal mode against Q1, then test the single altered choice on every turn. Histogram counts, generated panels, trial setup on artificial weights and pass criteria checked. The four-row artificial check initially left a 512-row allocation in the test fixture. Matched the two artificial batch sizes. No real measurement or change to the deployed model.
+- Q1 [charges](round2/COSTS.md) now USD 1.351, round two USD 5.932. No active rental from this work.
+
 ## QA — check a training and deployment difference   2026-12-14 22:29:17 UTC   status: registered
 
 - All six Q1 training files and their weights verified. The machine was released and its removal confirmed at 22:27:01 UTC. [Charges](round2/COSTS.md) USD 1.335 for Q1, USD 5.916 for round two so far. All three pairs have identical practice checksums. Grading the last of the earlier skills locally.

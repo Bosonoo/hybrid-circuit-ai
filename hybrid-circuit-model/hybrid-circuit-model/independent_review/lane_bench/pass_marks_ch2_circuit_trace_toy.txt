@@ -1,0 +1,135 @@
+PASS MARKS AND PREDICTIONS: CH2, the circuit hand traces strokes on clean lanes (hand_trace_toy.py)
+Written Monday 14 December 2026, 5:49 pm Sydney time (06:49 UTC), by Claude (an AI assistant made by Anthropic).
+The script does not exist yet. Nothing has run. The owner pre-authorised runs at 4:20 pm and is away overnight.
+C2d's front ends are training on Modal as this is written; none of C2d's results exists, and CH2 does not use them.
+
+WHY
+Stage 2 of the v1 plan is tracing: the hand goes to a stroke's start, puts the pen down, follows the path, and lifts
+at its end. V10 to V10d tried it with a GRU reading 3,074 raw lanes. V10d's small "which way" front end read the
+path's direction well (median cosine 0.98-0.99 with the teacher), yet the network used it only partly: it traced
+lines, arcs, corners and rings, and failed squares, zigzags and triangles (coverage 0.78-0.80 overall, started and
+finished 40-43%). That is the pattern CH1 pointed at for the pointer: a few useful lanes among thousands.
+CH2 asks, as CH1 did for pointing: given only what front ends can say, as lanes, can the layered circuit do the whole
+stroke, and is it level with a GRU on the same lanes? It runs on processors and uses no pixels.
+
+THE WORLD
+V10's canvas logic unchanged (vision_draw.py's DrawWorld: its seven shapes, its teacher, its timings, its events and
+its 400-tick limit), with V10b's one change (the teacher presses within 1.5 px, not 0.5). Nothing is drawn on a
+screen; the ink is not kept.
+
+THE LANES (17; what front ends on V10c's staged display could say)
+  0-3    the hand: x, y, 1 - x, 1 - y
+  4      "press point shown": the stroke's start while it waits for its first press, or, if the pen came up in
+         mid-stroke, the point where the tracing stopped
+  5-8    the press point's offset from the hand (right, left, down, up; pixels / 128), zero unless lane 4
+  9      the pen as it is now (down = 1)
+  10     "path": the pen is down on a stroke that is being traced
+  11-14  "which way": the unit direction the teacher would move in (right, left, down, up), zero unless lane 10
+  15     "end shown": 8 px or less of path is left
+  16     the path left, in pixels / 8, zero unless lane 15
+Front ends are not exact, so the lanes are not either, in practice and in test alike: each tick the "which way"
+direction is turned by a random angle (normal, 8 degrees), the press point's offset is off by 0.3 px an axis, and
+the path left by 0.25 px.
+
+ARMS (hand_toy.py's networks, the file unchanged, with one more output for the pen; seeds 1-3; counts within 10%)
+  G    a GRU on the 17 lanes
+  L0   the layered circuit, one gate a lane
+  LB   L0 with receptor banks on the level lanes (hand, offsets, which way, path left)
+The circuit's pen output is two more output nodes read as their difference, like "move". No hold cells: nothing
+here has to be remembered that the lanes do not show. Nine runs.
+
+PRACTICE
+CH1's: DAgger for 1,500 updates of 64 streams x 128 ticks (the network drives a stream with a chance rising to 0.8
+by update 500; 1.25% of streams power-cycled a window); V10's loss (move + pen + 4 x velocity); Adam on the cosine
+schedule; gradient clipped at 1; learning rate 0.001 for G and 0.02 for the circuits; two exact substeps a tick.
+Shapes in practice: V10d's mix (lines 4%, each other shape 16%).
+
+TEST
+V10's bench: 200 streams of 1,500 ticks from blank (bench seed 7), every shape equally often, the network driving
+alone, scored by vision_draw.py's own stroke_metrics and summarize.
+
+MARKS (each must hold on every one of seeds 1-3)
+  V    The lanes are enough for some network: G passes D0 and D1.
+  D0   Starts: the first press is within 2 px of the start on at least 90% of strokes.
+  D1   Traces: median coverage at least 0.90 and median accuracy at most 1.0 px.
+  D2   Clean: median stray at most 5%, and the pen never goes down in at least 95% of stretches with no stroke.
+  D3   Starts within 2 px and finishes (lifts within 3 px of the end, coverage at least 0.8) on at least 90%.
+  C    One circuit arm (L0 or LB) passes D0, D1, D2 and D3.
+  E    Every shape: for that arm, each of the seven shapes has median coverage of at least 0.90.
+  L    Level with the GRU: the better circuit arm is within 5 points of G on strokes started and on started-and-
+       finished, within 0.05 on median coverage, and at most 0.2 px worse on median accuracy.
+D0-D3 are V10's marks, here judged for each arm. Reported, not marked: each shape's numbers; LB against L0; time a
+stroke; V10's jerk figure; speed and aim against the teacher's while tracing; seconds an update.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  V 80%   C 30%   E 30%   L 45%      for a circuit arm singly: D0 75%, D1 60%, D2 60%, D3 40%
+  Seed 1, my single guesses (started %, coverage, accuracy px, started and finished %):
+    G 98, 0.97, 0.6, 90     L0 95, 0.93, 0.8, 75     LB 96, 0.95, 0.7, 80
+Why C is low: four marks on three seeds; lifting at the right moment hangs on one lane read to within a pixel; and
+a press too early or too late spoils a whole stroke.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. C passes: the hand's tracing is settled on clean lanes. Stage 2 on pixels is then built as C2d was: V10c's
+   staged display, front ends trained to give these lanes, the same networks.
+2. V passes and C fails: find which part fails (starting, following, turning, finishing) from the per-shape numbers
+   and the aim and speed figures, before any pixel work on tracing.
+3. V fails: the lanes or the practice are not enough. Fix the toy first.
+4. E fails where C passes: the shapes that fail get their own practice before the pixel stage.
+
+ONE DECLARED REVISION
+For an arm whose started-and-finished share on seed 1 lands between 50% and 90% with its losses still falling over
+the last 300 updates: 3,000 updates, nothing else changed. Any other change before a result is a dated NOTE.
+
+SELFTEST (hand_trace_toy.py check, before any training)
+1. The teacher in the loop on the bench, with exact lanes: every stroke started and finished, coverage 1.0.
+2. A hand-written controller that sees only the 17 noisy lanes passes D0-D3 on the bench (the lanes are enough).
+3. The lanes stay in 0-1.
+4. Trainable counts within 10%; one pass over a window equals tick by tick (0.0001), for G, L0 and LB.
+5. Reported: seconds an update for each arm.
+
+COST AND WHERE
+Modal's processors, two cores a run, the owner's new workspace: about USD 1 for the nine runs, inside the USD 30.
+Networks are saved on the Modal volume, never in the repository.
+
+NOTE 1 (Monday 14 December 2026, 5:57 pm Sydney time, 06:57 UTC; hand_trace_toy.py is written and its selftest
+has run on this chat's own processors; nothing has been trained)
+a. hand_trace_toy.py is sha256 0d9fdbfbf311174f7d562bacd8b0ce00ae8226f7722b673440b0747fd7fb465a (488 lines). It
+   imports hand_toy.py (1f5b893f..., unchanged), layered.py and vision_draw.py and edits none of them. In its own
+   process it sets vision_draw's press distance to 1.5 px (V10b's change) and swaps vision_draw's raster for a
+   blank, so no guide mask and no ink are made.
+b. Details the text above left open, as the script has them:
+   - Widths: the GRU has 176 units, L0 has 62 nodes a layer, LB is CH1's (48). Trainable counts: G 103,668,
+     L0 110,760, LB 111,520.
+   - LB's banks: 8 gates spread from 0.06 to 0.94 on the hand's 4 lanes, the 4 "which way" lanes and the path
+     left; 8 gates at 0.5 to 64 px on the press point's 4 offset lanes.
+   - Lane 10 ("path") is lit whenever the pen is down in a stroke that has been started. The "which way" lanes are
+     zero on a tick when the teacher would not move.
+   - "The better circuit arm" in mark L is the one whose started-and-finished share, summed over seeds 1-3, is the
+     higher. Fixed now, before any training.
+   - Aim and speed against the teacher's (reported): over the ticks with "path" lit on which both the teacher and
+     the network move, the cosine between their velocities, and the network's speed over the teacher's; medians.
+   - In practice, the streams the teacher drives get V10's pushes (0.2 px a move, and a 2 px knock on 3% of ticks
+     with a guide). The lanes' noise has its own random stream.
+c. Selftest: all five pass here (2 cores).
+   1. Teacher in the loop, exact lanes: 1,285 strokes, all started and finished, coverage 1.0, 0.14 px off.
+   2. Hand-written controller on the noisy lanes: 1,284 strokes; 99.69% started; 99.69% started and finished;
+      coverage 1.0 on every shape; 0.264 px off; no stray ink; pen never down in a quiet stretch. D0-D3 pass.
+   3. Lanes in 0-1 (press point shown on 12.2% of ticks, path on 12.1%, end shown on 1.7%).
+   4. Counts within 10% (above); one pass equals tick by tick for G, L0 and LB (0.0000026 at most).
+   5. Seconds an update with the teacher driving: G 2.05, L0 0.71, LB 0.65.
+d. Next: the same selftest on Modal, then the nine runs there, two cores each. Their start time goes in NOTE 2.
+
+NOTE 2 (6:01 pm Sydney time, 07:01 UTC, 14 December; before any training run)
+The selftest passed on Modal at 07:01:32 UTC (rc=0) with the same script (0d9fdbfb...) and the same figures as in
+NOTE 1c; seconds an update there, teacher driving: G 1.39, L0 0.77, LB 0.78. The nine runs (G, L0 and LB on seeds
+1-3, 1,500 updates, two cores each) are started on Modal right after this note is saved to the PC.
+
+NOTE 3 (6:16 pm Sydney time, 07:16 UTC, 14 December; no result exists)
+The nine runs were started on Modal at 07:01:58 UTC. At about 07:05 UTC Modal stopped every container in the
+workspace and now refuses new ones: "workspace billing cycle spend limit reached". Its usage page shows USD 1.00 of
+included credit a month and a usage limit of USD 1 until a payment method is added, with USD 1.05 used; the USD 30
+this plan assumed is not there. The nine runs were cut off between updates 100 and 500, wrote no result file and
+saved no network; their logs stay on the Modal volume.
+They are run again from the start, with the same script (0d9fdbfb...), seeds and settings, on a machine rented
+from vast.ai: the owner offered its credit at 6:13 pm and approved one machine at no more than USD 0.50 an hour for
+up to 10 hours at 6:16 pm. Only the place changes; each run gets two threads as before.

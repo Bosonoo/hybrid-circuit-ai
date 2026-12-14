@@ -1,0 +1,186 @@
+PASS MARKS AND PREDICTIONS: CH1, the circuit hand on a toy pointer world (hand_toy.py)
+Written Monday 14 December 2026, 3:40 pm Sydney time (04:40 UTC), by Claude (an AI assistant made by Anthropic),
+before hand_toy.py existed and before anything ran. Nothing here is approved to run yet: the owner is asked first.
+
+WHY
+The owner asked (3:20 pm) for the circuit itself to see, move a mouse and draw, with no other architecture standing
+in. The circuit has failed as the pointer's controller three times: C2 (dense circuit) reached 39% of targets, C2b
+(the layered two-gate circuit) 3.6%, C2c (C2b given V9f's slot) 55%; the GRU reaches 93-99%. Reading the code of
+those runs shows two things that were never tested:
+
+1. The level wires went in through single gates. vision_circuit_eye.py feeds the hand's position as four levels
+   (x, y, 1 - x, 1 - y), and vision_circuit_slot.py feeds the slot's offset as four more, each read by every layer
+   through ONE rising gate that starts as sigmoid(12 v - 6). One gate says little more than "above or below a
+   threshold". An offset of 1 pixel is a level of 0.008, far below that threshold. This bench already measured the
+   handicap and its cure: on a wire that carries a level the circuit scored 2.5% and a GRU 100% (step 1), and a
+   receptor bank (8 gates with spread thresholds on the same wire) lifted the circuit to 99.0-99.6%
+   (results/receptor_b2b/). proposal_before_v1.md said every level-carrying wire of v1 should get a bank. The pointer
+   runs did not use one. A GRU reads a level as a number, so it never had the handicap.
+2. Nothing in the layered circuit can hold. Each node's speed is a SUM of conductances, which can only grow, so a node
+   cannot be told "keep what you have": c2b_diag.py saw the aim fade within a second. V9f's slot fixed this from
+   outside, by a rule. The circuit's own part for it is a series switch: a node whose links all pass through one gate,
+   so that with the gate shut it is an isolated capacitor (the original design's memory node). seal.py's arm 2 showed
+   such a switch can be learned (median openness in gaps 0.00005, up to 0.997 while storing); that test failed on
+   storing eight symbols in a row in 32 nodes, a harder job than holding one place.
+
+CH1 tests both on a toy pointer world with no pixels, small enough for processors, before any GPU money is spent.
+
+THE WORLD (Y8's rules from vision_eye.py, without the screen)
+- 128 x 128 pixels, 20 ms ticks, endless streams. A target appears at least 24 px from the pointer after 50-200 quiet
+  ticks (half of those waits end in a distraction instead). The teacher waits 10-15 ticks, then moves a quarter of
+  the remaining distance a tick, at most 6 px a tick, and stops within 0.5 px. The target goes 25-50 ticks after it
+  is reached, or after 150 ticks if the network is driving and has not reached it. Practice has Y8's pushes
+  (0.2 px a tick while moving; 2 px on 3% of ticks with a target).
+- LIT (C2c's situation): the slot is given. Lanes: the hand (x, y, 1 - x, 1 - y), "full", and the target's offset
+  from the pointer as four levels (right, left, down, up; pixels / 128). 9 lanes.
+- FLASH (C2b's situation, with an ideal 'where' front end): the target's place is shown for 3 ticks only, as a bump on
+  16 lanes for x and 16 for y. After that the network gets nothing until the pointer is within 16 px in x and y
+  (the sharp eye's reach), when "seen" lights and the offset arrives as four levels (pixels / 16). A "gone" lane is
+  lit for 3 ticks when a target goes. Distractions are weaker bumps (0.25-0.45 of a target's) at random places for
+  3 ticks. 42 lanes. To reach, the network must keep the place for about a second while its own hand moves.
+
+ARMS (seeds 1-3 each; trainable counts within 10% of each other in a world, checked in the selftest)
+- G    a GRU with Y8's head (move, velocity x, velocity y), reading the lanes as numbers. The ceiling.
+- L0   C2b's circuit at toy size: lanes as currents into follower nodes, each read through one rising gate that starts
+       at sigmoid(12 v - 6); four layers of layered.py's ConductanceLayer (two gates a node, log capacitances
+       0.002-2 s), each gated by the inputs and every layer below; six output nodes read in pairs.
+- LB   L0 plus a receptor bank on every level lane: 8 more rising gates a lane, thresholds and gains learnable.
+       Hand lanes: thresholds evenly spread from 0.06 to 0.94, gain 12 (B2's bank). Offset lanes: thresholds an
+       octave apart (0.5 to 64 px in LIT, 0.125 to 16 px in FLASH), each gain 4 / threshold.
+- LBH  (FLASH only) LB with its second layer replaced by hold cells: a small layer of enable nodes that rest near
+       0 V and start with strong links from the 32 'where' lanes, and a layer of hold cells whose every link (bias and
+       leak too) passes through a switch, sigmoid(14 (v_enable - 0.6)), driven by its own enable node. Shut, the
+       switch passes about 0.0004 of the cell's conductance. Everything is trainable; only the starting values are
+       wired this way. The layer stays loop-free, so layered.py's exact scan still applies.
+Runs: LIT: G, L0, LB. FLASH: G, LB, LBH. Six runs a seed, 18 in all.
+
+PRACTICE (Y8's recipe at toy size, the same for every arm)
+1,500 updates of 64 streams x 128 ticks, the state carried across windows, 1.25% of streams power-cycled a window.
+DAgger: the network drives a stream with a chance rising to 0.8 by update 500; the answers are the teacher's for the
+state reached. Loss: Y8's (move as a logit, plus 4 x the squared velocity error where the teacher moves). Adam with
+Y8's cosine schedule, gradient clipped at 1; learning rate 0.001 for G and 0.02 for the circuits (as Y8 and C2b).
+Two exact substeps a tick.
+
+TEST
+Y8's bench in the toy world: 200 fresh streams of 1,500 ticks from power-on (world seed 7), the network driving alone.
+- V2: share of targets (not those there at power-on) reached, within 1.5 px, inside 2 s of appearing.
+- Stop error: median over reached targets of the mean distance to the target while it is held.
+- V3: share of stretches with no target in which the network never says "move".
+
+MARKS (each must hold on every one of seeds 1-3)
+  V-LIT    G in LIT:    V2 >= 90%, stop error <= 1.0 px, V3 >= 90%. If it fails, LIT is not judged.
+  V-FLASH  G in FLASH:  the same three. If it fails, FLASH is not judged.
+  A1       LB in LIT meets the same three (they are the circuit pointer's CP1 thresholds).
+  A2       L0 in LIT misses at least one of the three (the toy reproduces the old failure).
+  B1       LBH in FLASH: V2 >= 80%, stop error <= 1.5 px, V3 >= 80% (C2c's thresholds).
+  B2       LBH's V2 in FLASH is at least 20 points above LB's.
+Reported, not marked: move and velocity loss; median time to reach; for LBH the switches' openness at rest and at a
+flash; seconds an update; trainable counts.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  V-LIT 90%   V-FLASH 70%   A1 45%   A2 80%   B1 25%   B2 55%
+  Seed 1's V2, my single guesses:  LIT: G 99, L0 45, LB 90.   FLASH: G 95, LB 15, LBH 65.
+Why A1 is under a half: the bank gives the offset in fine steps, but the "move" decision also needs the teacher's
+10-15 tick wait timed from "full", and three marks on three seeds is a lot to ask. Why B1 is low: the hold cells
+must be learned from a shut start (slow gradients), the upper layers read each held level through two gates, and no
+circuit has passed a memory mark on this bench before.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. A1 passes: every level wire of the circuit hand gets a bank, and the next step is the same change on the real
+   vision bench (C2c's run with banks; a GPU run, so the owner is asked first, with its cost).
+2. A1 fails but LB's V2 is 20 or more points above L0's on every seed: banks help and are not enough. Diagnose
+   before any GPU run.
+3. LB's V2 is within 10 points of L0's: on this toy, coding is not what holds the circuit back. My reading is wrong
+   here; no GPU run follows from CH1, and I say so.
+4. B1 passes: the hold cells take the slot's place in the next vision-bench run as a second arm. B1 fails with B2
+   passing: holds help; one more toy round before they reach the vision bench. Neither: the next vision-bench run
+   keeps V9f's rule-written slot, and learned holds stay a research item.
+5. A2 fails (L0 passes everything): the toy is easier than C2c's world and says little about coding either way.
+
+ONE DECLARED REVISION
+For an arm whose V2 lands between 50% and 90% on seed 1 with its loss still falling over the last 300 updates:
+3,000 updates, nothing else changed (the form of C2's declared revision). Any other change before a result is a
+dated NOTE added below.
+
+SELFTEST (before any training; hand_toy.py check)
+1. The teacher alone in the test loop: V2 100%, stop error <= 0.5 px, V3 100%, in both worlds.
+2. Lanes stay in 0-1; the 'where' bump's centre gives the target within 1 px; "seen" is lit only within 16 px.
+3. Each circuit arm: one forward over a window equals the same ticks one at a time (1e-4 in float32).
+4. LB with its bank links at zero gives L0's outputs exactly; summed, a hand bank rises steadily across the screen.
+5. A hold cell with its switch shut keeps 0.9 V for 60 s within 0.02 V; open, it is written to 90% within 3 ticks.
+6. Trainable counts of the arms in each world are within 10%.
+7. Seconds an update for each arm, from 3 updates whose network is thrown away.
+
+COST AND WHERE
+No GPU and no money: processors only. Each run is expected to take 5-15 minutes on two cores (measured in the
+selftest before the owner is asked). No downloads. No network is saved in the repository; results are small JSON
+files under results/hand_toy/.
+
+WHAT IS NOT CLAIMED
+This is a toy: no pixels, an ideal front end, a small screen of numbers. A pass shows the circuit can steer and hold
+when its wires are coded for it; it does not show the circuit pointer works on the vision bench. That needs the GPU
+run in decision 1.
+
+NOTE 1 (Monday 14 December 2026, 3:49 pm Sydney time, 04:49 UTC; hand_toy.py written, its selftest run, nothing
+trained). Changes made while writing the script, before any run. Marks, predictions, decision rules, practice and test
+are unchanged.
+a. The hold switch starts at sigmoid(24 (v_enable - 0.6)), not gain 14. A shut cell leaks at openness x conductance /
+   capacitance, and the 'where' gates each pass 0.25% when off, so at gain 14 selftest 5's 60 s could not hold. At
+   gain 24 the switch at rest measures 0.00002.
+b. The hold cells are 32, one a 'where' lane, with 32 enable nodes (not "a small layer"). Each cell is linked to the
+   'where' lanes and "gone" only (the other links are masked off, as layered.py masks links): pulled up by its own
+   lane, down by the other lanes of its axis and by "gone", with bias and leak starting near zero, capacitances of
+   4-12 ms, and a rest of 0 V. Between flashes such a cell has almost no conductance at all, and the switch keeps
+   weak bumps out. So LBH tests the held map as wired at the start, then trained; it does not test a hold learned
+   from links to everything.
+c. Sizes. Layers are 48 wide, except L0 in LIT, which has no bank links and gets 57 so that the counts agree.
+   Trainable: LIT G 88,647 (GRU of 166), L0 89,330, LB 90,358. FLASH G 111,975 (GRU of 172), LB 103,624,
+   LBH 105,976 (masked links not counted).
+d. Selftest, all seven checks passed (torch 2.15.0, two processor cores):
+   1. teacher alone: V2 100% of 455, stop error 0.488 px, V3 100% of 528, both worlds.
+   2. lanes in 0-1; worst bump error 0.142 px (1,012 flash ticks away from the edges); "seen" never lit out of reach.
+   3. one pass against tick by tick: largest difference 0.00002 (velocity, px a tick), all four circuit arms.
+   4. LB with its bank links at zero equals L0 (0.000001); a hand bank's sum is straight (r 0.9999); an offset
+      bank's sum at 0, 1, 4, 16 px is 0.14, 1.74, 3.70, 5.65.
+   5. hold cells: 0.9 V kept for 60 s with a drift of 0.0032 V; a flash writes its own cells to 0.82 and takes cells
+      far from it from 0.5 to at most 0.071 within 3 ticks; once the switch has shut the cells change by 0.0001 V
+      over the next 2 s while the hand moves. As first worded the check asked for 90% written in 3 ticks (met); the
+      far-cell and moving-hand checks were added. In the tick after a flash ends the own cells sharpen from 0.82 to
+      0.88 while the switch closes; that is not counted as drift.
+   6. counts as in c, within 10% in each world.
+   7. seconds an update with the teacher driving: G 0.13-0.17, circuits 0.43-0.57; collecting a window with the
+      network driving 80% of streams adds 0.06-0.10 (G) and 0.23-0.29 (circuits).
+e. Time. About 16-20 minutes a circuit run and 5-7 a GRU run on two cores: 18 runs in about 4 to 4.5 hours, one
+   seed's six runs in about 1.5 hours. Still no GPU and no money.
+
+NOTE 2 (Monday 14 December 2026, 4:34 pm Sydney time, 05:34 UTC; before any training run).
+a. The owner's OK. At 4:20 pm the owner approved CH1 and pre-authorised what is needed to get v1 ready.
+b. Where it runs (this replaces COST AND WHERE above). All 18 runs go on Modal's processors, in the owner's new
+   workspace: two cores a run, all at once, torch 2.15.0, Python 3.12, the repository at fa50b63 with hand_toy.py
+   added. Eighteen runs at once finish in about half an hour; this chat's own two cores would need over four hours
+   and would stop if the chat closed. Cost: about USD 1 of that workspace's USD 30 of credit. Measured on Modal:
+   circuits 0.57-0.70 s an update with the teacher driving, plus 0.38-0.50 s to collect a window when the network
+   drives, so about 25-30 minutes a circuit run and about 9 a GRU run. Still no GPU.
+c. One change, to the script's selftest only: check 4 allows a rounding difference of 0.00001, not 0.000001. On
+   Modal's processors the same comparison came to 0.0000014 (float32 sums taken in another order) and failed the
+   tighter figure; on the cloud workspace it had been 0.00000095. Practice and test are untouched. hand_toy.py is now
+   sha256 1f5b893f... (it was f06cd7dd...); the copies on the PC and on Modal are the same file.
+d. The selftest on Modal with that script passed all seven checks at 05:33 UTC.
+e. Found while setting up: the new Modal workspace will not start any GPU until a payment method is added to it (T4,
+   L4, A10G, L40S and H100 were each refused). The "GPU run" in decision 1 therefore needs that, or the PC's card, or
+   processors only. It changes nothing in CH1.
+
+NOTE 3 (Monday 14 December 2026, 4:36 pm Sydney time, 05:36 UTC; the runs are under way and no result has been seen).
+The 18 runs were started on Modal at 05:34:56 UTC. NOTE 2 was saved to the PC at 05:34:41 UTC, 15 seconds before
+that; its heading first read 4:35 pm and is corrected above to 4:34 pm. Nothing else in the file was changed.
+
+NOTE 4 (Monday 14 December 2026, 5:43 pm Sydney time, 06:43 UTC; after CH1's result; a correction of fact only).
+The text above says no circuit has passed a memory mark on this bench before. That was wrong when it was written.
+Gemini's M1 on branch main (pass_marks_native_memory.txt, NATIVE_MEMORY_REPORT_13_DEC.md) had already held 31.54,
+31.19 and 30.02 of 32 bits for one hour on seeds 1-3, by its report, with a different native memory cell
+(AChThetaDeltaCMOS: a write gate that is exactly zero when shut, one global gate, and a running cost), and its M2-M4
+build on that. I had not read that branch when I wrote the sentence; I read its handoff after the owner's 5:07 pm
+message, when CH1's runs were over. I have not re-run M1.
+Nothing in CH1's marks, runs or results changes: B1 and B2 compare this script's own arms. What changes is the
+claim. CH1's hold cells are the first memory kept by the layered circuit's own nodes inside a pointing loop on this
+bench. They are not the first native memory on it.

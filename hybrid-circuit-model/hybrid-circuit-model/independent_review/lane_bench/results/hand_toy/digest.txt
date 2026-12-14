@@ -1,0 +1,23 @@
+CH1 (hand_toy.py; pass_marks_ch1_circuit_hand_toy.txt): the circuit hand on a toy pointer world.
+V2: targets reached within 2 s. Stop: median stop error, px. V3: quiet stretches kept. Move loss: last
+100 updates.
+
+world  arm  seed updates trainable    V2 %  stop px    V3 % reach ms move loss s/update
+FLASH  G       1    1500   111,975  100.00    0.420  100.00      600    0.0470    0.245
+FLASH  G       2    1500   111,975  100.00    0.457  100.00      600    0.0536    0.272
+FLASH  G       3    1500   111,975  100.00    0.460  100.00      580    0.0581    0.276
+FLASH  LBH     1    1500   105,976  100.00    0.464  100.00      600    0.0262    0.794   switch: 1.2e-03 at rest, 0.991 at a flash
+FLASH  LBH     2    1500   105,976  100.00    0.451  100.00      600    0.0235    0.797   switch: 3.1e-03 at rest, 0.997 at a flash
+FLASH  LBH     3    1500   105,976  100.00    0.486  100.00      620    0.0282    0.836   switch: 7.6e-03 at rest, 0.997 at a flash
+FLASH  LB      1    1500   103,624   71.79    0.510   94.74      680    0.2155    0.651
+FLASH  LB      2    1500   103,624   69.86    0.478   90.74      660    0.2233    0.740
+FLASH  LB      3    1500   103,624   75.28    0.488   91.87      660    0.2244    0.753
+LIT    G       1    1500    88,647  100.00    0.346  100.00      580    0.0692    0.259
+LIT    G       2    1500    88,647  100.00    0.465  100.00      580    0.0697    0.246
+LIT    G       3    1500    88,647  100.00    0.346  100.00      600    0.0696    0.216
+LIT    L0      1    1500    89,330  100.00    0.426  100.00      580    0.0964    0.640
+LIT    L0      2    1500    89,330   99.89    0.466  100.00      600    0.0915    0.720
+LIT    L0      3    1500    89,330  100.00    0.476  100.00      580    0.0953    0.650
+LIT    LB      1    1500    90,358  100.00    0.481  100.00      600    0.0275    0.649
+LIT    LB      2    1500    90,358  100.00    0.490  100.00      600    0.0295    0.828
+LIT    LB      3    1500    90,358  100.00    0.491  100.00      600    0.0340    0.679

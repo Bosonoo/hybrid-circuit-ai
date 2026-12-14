@@ -1,0 +1,180 @@
+PASS MARKS AND PREDICTIONS: C2d, the circuit pointer on front-end lanes (vision_circuit_lean.py)
+Written Monday 14 December 2026, 5:05 pm Sydney time (06:05 UTC), by Claude (an AI assistant made by Anthropic).
+vision_circuit_lean.py exists as a draft; on this chat's own processors its 'where' front end has been trained once
+as a trial (it gave V9f's seed-1 figures to the digit) and its fovea front end is still being debugged. No controller
+has been trained and nothing here has run on Modal. The owner pre-authorised runs at 4:20 pm.
+
+WHY
+CH1 (results/hand_toy/, 5:00 pm) asked whether the layered circuit can steer and hold on clean lanes. It can: with or
+without receptor banks it reached 100% of targets (99.9% on one seed), stopped within half a pixel and stayed still,
+level with a GRU; with hold cells it kept a flashed place itself and reached 100% (70-75% without them). So the
+bank was not what C2b and C2c lacked, and by CH1's rules 3 and 5 no run follows on that ground. What they did have,
+and CH1 did not, is 3,074 raw lanes: the hand's 4 and the slot's 5 useful lanes each began with about 1/700 of a
+layer's input conductance, and the last pixels of every reach had to be read from 1,024 raw brightness lanes, which
+this bench has found a plain layer cannot do (V9d, V9e, V10c).
+C2d puts CH1's networks on the real pointer bench. Pixels go through two small shared-weight front ends, and the
+network gets only what they say. CH1's rule 4 puts the hold cells on this bench as their own arm.
+C2d runs on processors only. The owner's new Modal workspace refuses every GPU until a payment method is added, and
+with clean lanes the networks are small enough not to need one.
+
+WHAT IS NOT THE SAME AS C2c
+C2c's circuit read all 3,074 lanes plus the slot. C2d's networks read 14 or 42 lanes made by front ends, so C2d is
+not C2c with one thing changed. Its GRU arm gets the same lanes as its circuits, and V9f's GRUs (which read the raw
+lanes and the slot: 92.8-94.6% reached, 0.57-0.60 px, 91.4-92.9% still) are quoted beside it.
+
+THE FRONT ENDS (trained once, seed 1, then frozen for every arm and seed, as C2c used V9f's front end of seed 1)
+- WHERE: V9f's front end on the outer view (vision_eye_slot.py's Front, about 750 weights), trained by V9f's own
+  recipe (400 updates of 16 streams x 128 ticks of V9d's practice, the teacher driving).
+- FOVEA: new, the same shape on the sharp eye (32 x 32 pixels): a score a pixel plus one for "no target in view".
+  It gives the chance a target is in view and the target's offset from the eye's centre. 600 updates of 16 streams x
+  128 ticks of Y8's practice, the teacher driving; loss: in view or not, plus the squared error of the place in
+  pixels where a whole target is in view. The lanes use its place plus the eye centre's own offset from the hand
+  (the eye sits on the rounded pointer position, which the hand sense knows).
+
+THE WORLDS (Y8's screen, practice and bench, as C2b and C2c)
+- PIX (C2c's situation, 14 lanes): the hand (x, y, 1 - x, 1 - y); V9f's slot by V9f's rule, unchanged (set when the
+  WHERE front end is over 0.9 sure and points more than 10 px from the pointer's last 8 places; emptied within 4 px,
+  after 150 ticks and at power-on) as "full" and its offset (right, left, down, up; pixels / 128); the FOVEA front
+  end's "in view" and its offset (four levels; pixels / 128, zero unless in view).
+- PIXF (CH1's FLASH lanes made from pixels, 42 lanes): the hand; the WHERE front end's map as 16 lanes for x and 16
+  for y (each the map's chances summed over 8 px of screen; all zero when its place is within 10 px of the pointer's
+  last 8 places or when no pulse arrived); "in view" and the eye's offset (pixels / 16); and "gone", lit for 3 ticks
+  after "in view" goes out. No slot: the network keeps the place itself.
+
+ARMS (hand_toy.py's networks, unchanged; seeds 1-3; trainable counts within 10% in a world)
+  PIX:  G (a GRU on the same lanes), L0 (the layered circuit, one gate a lane), LB (L0 with receptor banks).
+  PIXF: G, LB, LBH (LB with enable nodes and 32 hold cells, as CH1).
+Six runs a seed, 18 in all. Seed 1's six first.
+
+PRACTICE
+C2c's: Y8's DAgger recipe for 1,500 updates of 32 streams x 512 ticks (the network drives a stream with a chance
+rising to 0.8 by update 1,000; 5% of streams power-cycled a window; Y8's loss; Adam on Y8's cosine schedule; gradient
+clipped at 1; learning rate 0.001 for G and 0.02 for the circuits). Two exact substeps a tick (C2b and C2c used 4).
+
+TESTS (as C2c's)
+- T-E50, marked: V9's fresh streams on time: 600 streams of 1,500 ticks (bench seeds 9, 10, 11), the network driving
+  alone. V2 = new targets reached within 1.5 px inside 2 s; stop error = median over reached targets of the mean
+  distance while held; V3 = stretches with no target in which the network never says "move".
+- T-7, reported: Y8's bench (seed 7, 200 streams).
+
+MARKS (each must hold on every one of seeds 1-3, on T-E50)
+  V    Each world's GRU reaches at least 80% (the lanes are enough for some network). A world that fails V is not
+       judged.
+  P1   The plan's gate for the circuit pointer: one circuit arm (L0 or LB on PIX, or LBH on PIXF) reaches 90% of new
+       targets, stops within 1.0 px and keeps still in 90% of quiet stretches.
+  P2   Level with a GRU on the same lanes: in each world the best circuit arm is within 5 points of that world's G
+       on V2, its stop error is at most G's + 0.3 px, and its V3 is at most 5 points under G's.
+  P3   Far past C2c: on PIX, L0 and LB each beat C2c's seed-1 numbers on all three (55.4% reached, 1.44 px, 67.3%
+       still).
+  P4   Hold cells on pixels: on PIXF, LBH reaches at least 20 points more than LB.
+Reported, not marked: LB against L0 on PIX; the hand-written controller on PIX's lanes (selftest 3), as a rough
+reading of what the lanes allow; T-7; targets there at power-on; seconds an update.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  V: PIX 75%, PIXF 60%     P1 15%     P2 45%     P3 75%     P4 40%
+  Seed 1's V2, my single guesses:  PIX: G 87, L0 83, LB 85.   PIXF: G 88, LB 60, LBH 82.
+Why P1 is low: V9f's slot was set for only 84-91% of new targets and was wrong on 1.3-1.6% of ticks. A network that
+sees nothing but the slot cannot reach a target the slot never held, and will move for a wrong one, so on PIX both
+90% lines sit at the edge of what the lanes carry. PIXF's network sees the front end's map directly, but must hold
+it and tell real targets from windows changing by itself.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. P1 passes: the circuit meets the pointer gate. Stage 2 (tracing) is built the same way: front ends, then lanes,
+   then the circuit.
+2. P1 fails and P2 passes: the circuit is level with a GRU on these lanes, so the lanes are the limit, not the
+   circuit. The next work is on the WHERE front end and the slot's rule, not on the controller.
+3. P2 fails: the circuit is still behind on real lanes. Diagnose it (as c2b_diag.py did) before anything else is
+   built on it.
+4. P4 passes and LBH is within 5 points of PIXF's G: hold cells take the slot rule's place in v1's hand.
+5. V fails in both worlds: the front ends as built do not carry enough; fix them first.
+
+ONE DECLARED REVISION
+For an arm whose V2 on T-E50 lands between 50% and 90% on seed 1 with its move loss still falling over the last 300
+updates: 3,000 updates (Y8's own count), nothing else changed. Any other change before a result is a dated NOTE.
+
+SELFTEST (vision_circuit_lean.py check, after the front ends are trained and before any controller)
+1. The FOVEA front end on fresh practice streams: says "in view" on at least 98% of ticks with a whole target in view
+   and "not in view" on at least 98% of the others; its place is off by at most 0.5 px in the median and 1.0 px at
+   the 95th percentile.
+2. Both worlds' lanes stay in 0-1; PIXF's 'where' lanes light on some ticks.
+3. Reported: a hand-written controller that sees only PIX's lanes, on 100 streams of Y8's bench.
+4. Trainable counts within 10% in each world; one pass over a window equals tick by tick (0.0001).
+5. Reported: seconds an update for each arm.
+
+COST AND WHERE
+Modal's processors, two cores a run, in the owner's new workspace. Expected: about 5-7 s an update, so about 2-3
+hours and USD 0.3-0.5 a run; USD 6-9 for all 18. Networks are saved on the Modal volume, beside the code, never in
+the repository.
+
+NOTE 1 (Monday 14 December 2026, 5:41 pm Sydney time, 06:41 UTC; before any controller has been trained)
+1. The FOVEA front end is not built as registered above. On this chat's own processors (trials of the front end
+   alone; no controller was trained) the registered design failed: with one extra score for "no target in view"
+   beside the pixels' scores, the best pixel's score always won, and "in view" stayed on (0.999) whatever the eye
+   showed. Tried there after that: (b) the "nothing" score started high: yes 98.95%, no 99.87%, but the place about
+   1.5 px off; (c) the place's squared error in pixels at full weight, 600 updates: yes only 26.4%, no 99.9%, place
+   off by 0.55 px in the median and 1.03 px at the 95th percentile; (d) two scores a pixel with "in view" from a
+   sum over the pixels: place 0.2 px in the median, but "in view" did not learn; (e) the design below.
+   What runs, fixed now:
+   - two scores a pixel (convolutions 1 -> 12 -> 12 -> 2; 1,456 trainable numbers with the gain and bias below);
+   - the place is the weighted centre of the first scores (a softmax over the eye's 1,024 pixels);
+   - "in view" = sigmoid(gain x the highest second score - bias), gain and bias trained (starting at 5 and 2);
+   - loss: 4 x the cross-entropy of "in view", plus the mean distance in pixels between its place and the target's
+     centre over the ticks with a whole target in view (the registered loss used the squared error);
+   - 1,000 updates (registered: 600) of 16 streams x 128 ticks, Adam, learning rate 0.003 on a cosine schedule.
+   "A whole target in view" means the target's centre is within 13.5 px of the eye's centre pixel on both axes.
+   The longest trial of (e) here was 230 updates: yes 99.0%, no 99.9%, place off by 0.67 px in the median and 5.8 px
+   at the 95th percentile. That is short of selftest 1, whose four lines stay as registered (98%, 98%, 0.5 px,
+   1.0 px). The full 1,000 updates had not been run anywhere before the job in point 5.
+2. Details the text above left open, as the script has them:
+   - The "in view" lane carries the front end's chance itself (0-1). The eye's offset lanes are zero unless that
+     chance is over 0.5. The same in both worlds.
+   - PIX's receptor banks (arm LB): the hand's 4 lanes as B2's bank (8 gates spread from 0.06 to 0.94 of the lane);
+     the slot's and the eye's 8 offset lanes with 8 gates each, at 0.5, 1, 2, 4, 8, 16, 32 and 64 px. PIXF uses
+     CH1's FLASH networks unchanged (gates at 0.125 to 16 px on the eye's offset).
+   - Widths: PIX's GRU has 178 units and PIX's L0 62 nodes a layer; the rest are CH1's. Trainable counts, measured
+     here: PIX G 104,133, L0 107,160, LB 105,104; PIXF G 111,975, LB 103,624, LBH 105,976.
+   - The draft's header and default said 3,000 updates. Both now say 1,500, as registered.
+3. The hand-written controller (selftest 3) reached 0 of 23 targets in a smoke run here that used a fovea front end
+   of only 140 updates. Traced on single streams: the slot's offset was within about 1.5 px of the truth with the
+   right signs; the controller waited 12 ticks and travelled on it; and it stopped 13 to 14 px short, on the tick
+   the eye first said "in view", because that front end's place was still the untrained centre of the eye. On a
+   third stream the slot was never set for the target traced (V9f's slot found 84-91% of new targets). So the lanes
+   were right and the front end was not ready. Selftest 3 with the trained front end stays "reported, not marked".
+4. Fixed now: if selftest 1 fails, no controller starts. The front end is fixed first, under a new dated NOTE.
+5. Clock: the job that trains the two front ends and then runs the selftest was started on Modal (16 cores) at
+   06:39:39 UTC, about 2 minutes before this NOTE was saved. It trains no controller. It runs
+   vision_circuit_lean.py with sha256 d63ff3c6c720107f11cacb0e74883487dcb2b5e2da5d9b78e994ebd6e7b93ba8 (hand_toy.py
+   is unchanged: 1f5b893f...). None of the 18 marked runs has started.
+
+NOTE 2 (5:56 pm Sydney time, 06:56 UTC, 14 December; the selftest has passed on Modal; no controller has started)
+The front-end job ended at 06:53:56 UTC with rc=0. From its log:
+a. WHERE front end (243 s): V9f's seed-1 figures again, to the digit (the slot set 157 times, 96.2% on a target;
+   88.7% of 141 new targets found; wrong on 1.57% of stream-ticks).
+b. FOVEA front end, 1,000 updates (465 s), on fresh streams: "in view" said on 100.0% of 1,422 ticks with a whole
+   target in view and "not in view" on 99.93% of 6,770 others; place off by 0.01 px in the median and 0.279 px at
+   the 95th percentile. Selftest 1 passes (it asks 98%, 98%, 0.5 px, 1.0 px).
+c. Selftest 2 passes: both worlds' lanes stay in 0-1. PIX: "full" on 5.8% of ticks, "in view" on 19.1%. PIXF:
+   'where' lanes lit on 0.24% of ticks, "gone" on 0.95%.
+d. Selftest 3 (reported): the hand-written controller on PIX's lanes, 100 streams of Y8's bench: 91.07% of 403 new
+   targets reached within 2 s (median 580 ms), stop error 0.473 px, still in 100% of 482 quiet stretches; of the 32
+   targets there at power-on it reached none (the slot is empty then and the eye sees only 13.5 px). So on this
+   reading the lanes carry enough for P1's three lines. My predictions above stay as written.
+e. Selftest 4 passes: counts as in NOTE 1; one pass equals tick by tick (0.0000014).
+f. Selftest 5 (reported; 16 cores, teacher driving): 4.9 to 7.1 s an update.
+g. Starting now: seed 1's six runs on Modal, two cores each, 1,500 updates, the script and front ends above. The
+   launcher's time limit a run was raised from 4 to 8 hours, because 1,500 updates and the test could pass 4.
+   Seeds 2 and 3 will be started once each of seed 1's six runs has logged 200 updates with no error, and before
+   any test result exists, so that all 18 finish while the owner is away. Nothing else is changed.
+
+NOTE 3 (6:16 pm Sydney time, 07:16 UTC, 14 December; no result exists)
+Seed 1's six runs were started on Modal at 06:56:34 UTC. At about 07:05 UTC Modal stopped every container in the
+workspace and now refuses new ones: "workspace billing cycle spend limit reached". Its usage page shows USD 1.00 of
+included credit a month and a usage limit of USD 1 until a payment method is added, with USD 1.05 used; the USD 30
+that COST AND WHERE counted on is not there. The six runs were cut off before any had logged its first 100
+updates. No result file and no network exist.
+The owner offered vast.ai's credit at 6:13 pm and approved one rented machine (at most USD 0.50 an hour, up to 10
+hours) at 6:16 pm. All 18 runs go there, from update 0, with the same script (d63ff3c6...), seeds and settings, two
+threads a run. The two trained front ends sit on the Modal volume, which neither this chat's workspace nor the rented
+machine can reach, so they are trained again on the rented machine by the same code and seed, and the whole
+selftest is run again there before any controller starts. Their new selftest figures go in the next NOTE. Seeds 2
+and 3 were never started on Modal; on the rented machine all three seeds start together once the selftest passes.

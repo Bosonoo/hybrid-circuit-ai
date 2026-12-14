@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Inside the state   2026-12-14 23:38:34 UTC   status: counts checked
+
+- [Walk through one turn](round2/DESIGN.md) and [independent count](round2/state_map.py). Read from the code, checked on three seeds, both architectures, both H1 and Q1R transition definitions and the published records through Q1. C carries 128,235 scalar values and G 128,081. Of these 102,464 are in the two sorts of plastic connections on either model. The remainder includes the current, image, plan and timing. Same number of scalars is not evidence of the same learned representation.
+- Reproduction notes now include HCR and the O1 plan. The O1 package import check found 26 required training files. Current Q1R endpoints are not yet all available. Cold GPU and CPU checks on the actual parents precede the next training run.
+
 ## HCR — input lock   2026-12-14 23:31:35 UTC   status: ready
 
 - [Run](round2/separate_test.py), [grader](round2/separate_report.py). Optional transform and one-reading comparison in the HC runner. The original audit still passes unchanged. Reference inputs re-created exactly. Before any new measurement I found that using just a new seed would allow occasional reuse of an earlier made-up word. Block all old HC names on all seeds and all earlier new ones, excluding the required duplicate between the T and U questions. No practice or input code change.

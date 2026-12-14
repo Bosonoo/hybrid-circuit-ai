@@ -126,6 +126,8 @@ both histories right. A good overall mean does not rescue a failed seed.
 
 ## What is in the model
 
+[Follow one message and inspect the complete state](DESIGN.md).
+
 - [Voltage dynamics](pulse.py) use complementary nonnegative conductances,
   a bounded gate, and a charge step with exponential relaxation. The GRU
   comparison replaces these cells within the same task interfaces.
@@ -342,6 +344,29 @@ python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1R --stage vision
 python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1R --stage sessions
 ```
 
+### O1 · Relative drawings
+
+Use the actual six Q1R checkpoints. The repeated stroke timing is
+designed. The new weights operate on the same picture page. All the
+earlier weights stay frozen. The final line rechecks the public grades
+after export. As with the other stages, only use `--export` when building
+a separate set of reports in a disposable copy.
+
+```sh
+python -I -B spatial_test.py check
+python -I -B spatial_fit.py check --device cpu --source Q1R
+python -I -B spatial_fit.py check --source Q1R
+python -I -B spatial_fit.py C1 G1 C2 G2 C3 G3 --source Q1R
+python -I -B lineage.py --source Q1R --tag O1 --steps 8400 --family layout --frozen parent
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1 --stage all
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1 --stage cpu --device cpu
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1 --stage social
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1 --stage vision
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1 --stage layout
+python -I -B spatial_report.py --export
+python -I -B audit.py O1
+```
+
 ## Looking inside the language and hand circuits
 
 These are measurements. They leave the models untouched. HD asks
@@ -364,6 +389,9 @@ message. The comparison is independent of the later training path.
 python -I -B meaning_test.py check
 python -I -B meaning_test.py C1 G1 C2 G2 C3 G3
 python -I -B meaning_report.py
+python -I -B separate_test.py check
+python -I -B separate_test.py C1 G1 C2 G2 C3 G3
+python -I -B separate_report.py
 ```
 
 TH and TA measure what the speaker takes from the preceding turn.

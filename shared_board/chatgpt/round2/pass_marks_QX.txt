@@ -1,0 +1,64 @@
+QX | Did an earlier sentence go wrong, or did this question confuse it?
+2026-12-14 23:59:41 UTC after Q1R, before a crossed input experiment. No practice or new attempt to pass Q1.
+
+First observation. The first Q1R C1 reply treated "company" as a
+colour, yet eleven exact replies followed. If changing one prompt
+in a conversation breaks only the response to that prompt, improving
+memory might not fix the conversation. Distinguish the wording of
+the question from the wording of its history. This is about the
+immediate cause of failed replies under paired inputs. It cannot
+separate perception, language, retrieval and reasoning perfectly.
+
+Use every final Q1R file. Match all three C and GRU seeds as before.
+No extra labels, no parameter changes, same timing and display,
+same assistance, simulation and turn boundaries as Q1R. Start with
+the actual second held conversations in Q1R (H). Generate familiar
+wording (F) for exactly the same people, animals, meanings, order,
+activities and targets. Do this also with a fresh 128 sets of four
+using the reserved phrasings, new combinations and literal values
+excluded from all prior social samples for that seed. Reuse no Q1R
+outputs as inputs. The new messages are mine, not outside users.
+
+Two complete ordinary conversations per item. At each turn also
+branch from each preceding state for that one turn only. In FF
+and HH use their own matching versions throughout. FH asks the H
+version after an F history and HF asks the F version after an H
+history. Never splice the resulting answers into a conversation.
+Compare exact finished sentences, including termination, and report
+movement and contact. Reproduce original HH grades on the first set.
+Give the first exchange, all 12 turns separately, bit counts for all
+16 combinations of success on these four readings, and changes by
+turn. Phrase counts are repeated measurements, not independent users.
+
+Among HH errors with FF correct, how often would a change in just
+the immediate wording rescue the reply? How often would a change in
+just the earlier wording rescue it? Report both, neither and each
+alone. Score on turns 2 to 12 so a change to empty history does not
+give an automatic win to the current wording. Also score the five
+main turns requiring information from earlier events. Include all
+other patterns and errors as well.
+
+Separate diagnosis on the five main turns. With an H history and
+H current input, exchange only the two fast language matrices with
+the ones from the F history with the same meanings. Also exchange
+with those from a different group with different people and the same
+species present. Count exact answers in each and the effects on errors.
+Exchanging with a different set can change more than just names.
+These controls require information that the live agent never receives.
+
+Marks on every seed on both samples. No revision.
+ E   HH matches the original Q1R second panel on the first set,
+     paired answer keys and crossed inputs checked on both, and
+     the two history versions produce identical grades at turn 1
+     when given identical current text. Stop interpretation on failure.
+ F   >=80% whole exchanges on ordinary matched F. No pass for a
+     branch that selects the answer most likely to be right.
+ C   In turns 2 to 12, at least 256 eligible errors per seed.
+     >=65% rescued by changing only this input, >=25 percentage
+     points more than by changing only the history.
+ M   Same as C restricted to the five main turns, minimum 128 errors.
+ A   At least 128 eligible errors in those main turns, >=25% rescued
+     by the matched matrices and >=20 points more than by the
+     unrelated ones. Report newly caused errors too.
+Predict both arms pass E F C, miss M A. Fewer eligible errors than
+the stated minimum counts as no pass. Do not tune on the failures.

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## QX — one misunderstood question or an earlier loss?   2026-12-14 23:59:41 UTC   status: registered
+
+- [Crossed histories](round2/pass_marks_QX.txt). Audit the Q1R conversation failures. Give the current question in its familiar form after a held history, or leave the question alone and reword the earlier turns. Keep the facts and expected reply identical. Also exchange only two fast language matrices. Use the second Q1R panel and a new disjoint sample. No retraining, no selection or Q1 revision. Local frozen endpoints only.
+
 ## HZ — deterministic replay locked   2026-12-14 23:57:24 UTC   status: ready
 
 - [Replay](round2/constraints.py), [trial](round2/constraint_test.py), [recount and input fingerprints](round2/constraint_report.py). Salt 3806101. Depth 3 through 9 with first shared edge, changed internal pair, same endpoint statements and even target centres. Deterministic operations on the local GPU with float32 matrix products and independent float64 reconstruction. The model receives none of the probe labels.

@@ -124,7 +124,7 @@ def score(agent,rows,form):
         prior = exchange(state,k)
         turn = agent.step(second,prior)
         free,extra = agent.generate(turn)
-        results = outcomes(pairs,free,extra["finished"],True)
+        results = outcomes([dict(x,answer=x["reference"]) for x in pairs],free,extra["finished"],True)
         for i,j in enumerate((example,n+example)):
             samples[i]["outputs"][k] = [free[j],extra["finished"][j]]
         probe = turn._replace(context=turn.context[y],spelling=turn.spelling[y])

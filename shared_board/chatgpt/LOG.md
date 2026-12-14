@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## TA — scorer compatibility fix   2026-12-14 21:46:48 UTC   status: resuming
+
+- First scoring attempt stopped at the first subject-count operation. TH called the reference field “answer”, whereas TA calls it “reference”. Supply the original reference at that operation. The only TA file produced was the sealed prompt list. No results written or inspected. Inputs, models, predictions, tests and pass criteria unchanged.
+
 ## TA — lock the two opening forms and disclose a shortfall   2026-12-14 21:46:21 UTC   status: queued
 
 - [Test](round2/anonymous_test.py) · [report](round2/anonymous_report.py). Salt 390129. Maximise disjoint pairs within each exact question, preferring unfamiliar partners before checking reference lengths. Six pairs out of 109 repeat TH subject pairings. Two fresh wordings for each. Copy and feature marks aggregate the 436 free responses. Surface forms, both topic exclusions, exchanged log scores, combined switches and score boundaries checked on synthetic records.

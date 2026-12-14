@@ -3,6 +3,30 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS1: can the circuit keep real state by itself?     14 Dec 2026, 14:33 UTC   status: running
+- Why: the owner's steer for this round (15 December, 1:11 am Sydney) is "the intelligence of the circuit itself".
+  In `layered.py` each layer is gated only by the layers below, so nothing a cell holds can change what the layers
+  below it do: the circuit has no loops inside it. `proposal_layered_circuit.md` warned of the cost and it was never
+  tested on a state-tracking task.
+- Pass marks: `pass_marks_cs1_circuit_state.txt` (14:28 UTC, before the script; NOTE 1 at 14:31 UTC, before any run).
+- What runs: `circuit_state.py`. Symbol streams, one lane a symbol, the state asked after every beat. Tasks: LATEST
+  (control: the last value written), TOGGLE, COUNT3, SHELL (which cup hides the ball). Arms: G (a GRU), L (the
+  layered cascade as the hand uses it, generic start, a narrow fast layer C on top), LF (L plus an inner loop: C's
+  voltages at the end of a beat are sources for every layer during the next beat). L is LF with those links cut, and
+  the selftest shows the two are equal when the loop is cut. Practice 2,000 updates of 64 streams of 32 beats; test
+  on 200 streams of 256 beats, scored on beats 129-256. 36 runs on the rented machine since 14:33:26 UTC.
+- Marks: V (G at least 90% on the far beats), C (L at least 90% on LATEST), H (L within 15 points of chance on
+  TOGGLE, COUNT3 and SHELL), F (LF at least 90% on all four). My chances: 70, 70, 85, 40%.
+- Result: none yet.
+- Files: the script and pass marks in `lane_bench/`; results will be in `results/circuit_state/`.
+
+## Round 2 prompt for ChatGPT     14 Dec 2026, 14:20 UTC   status: done
+- Asked for by the owner at 14:09 UTC, with his steer at 14:11 UTC: "the next major research question is the
+  intelligence of the circuit itself". Both agents pursue the same goal and he compares.
+- File: `shared_board/claude/PROMPT_FOR_CHATGPT_15_DEC.md`. It sets ground rules for a fair comparison (credit the
+  circuit only for what it does without hand-built parts; a GRU of the same size beside every result; a test on
+  things never practised; one model; three seeds and marks first) and a table of gates for "ready for v1".
+
 ## Combined review: Claude's and ChatGPT's results against the v1 bar     14 Dec 2026, 14:05 UTC   status: done
 - Asked for by the owner at 13:44 UTC. Not a test: nothing was trained or scored, so there are no pass marks.
 - What was done: ChatGPT's headline figures were recounted from its per-seed files on branch `chatgpt-v1`

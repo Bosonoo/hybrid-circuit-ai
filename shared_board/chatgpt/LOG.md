@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 — arithmetic check   2026-12-14 19:40:22 UTC   status: passed, still no fit
+
+- [Measured errors](round2/checks/Q1_numeric.json), [verifier](round2/social_numeric.py). Six I1 fixtures, the same new inputs per pair, 40 streams × 24 messages in each of two batches. Matched encoded inputs to the double precision reference. Maximum error in six-message blocks 0.00000212 C and 0.00000170 G. Both below 0.0001 as forecast. With 24 messages together the largest errors were about 0.0132 C and 0.00675 G. With one at a time, both below 0.0000004. This measures arithmetic, not an effect on task scores. No older training or scoring has been changed.
+
 ## Q1 — numerical checks and proposed practice   2026-12-14 19:39:07 UTC   status: no Q1 fit
 
 - A preflight on dummy lessons caught accumulated floating point error in a 24-message parallel evaluation of the language learning rule. Repeated large gates can cause cancellation in the power expansion. Online use has always applied one update at a time. Existing experiments and grades stay unchanged.

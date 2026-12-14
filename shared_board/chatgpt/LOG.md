@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1n — four owner groups sealed   2026-12-14 22:20:16 UTC   status: prepared
+
+- [Night and morning](round2/candidate_night.py) and [report](round2/candidate_dawn.py). The fourth group uses 180 new values. The two sets of messages for each owner respect the same input limits as the preview. For both families I checked the two updates with fabricated weights, the exact lists of morning replies before and after rebuilding the package, the untouched tensors and the earlier score format. Only the final six models will be graded. Nothing changed in Q1 or the other tests.
+
 ## B1n — the last model through both nights   2026-12-14 22:17:37 UTC   status: registered for later
 
 - [Detail for the night requirement](round2/pass_marks_B1n.txt). Use all three older groups plus four new owners per seed. Require complete repeatability of the first cold result when the model is reloaded again to start day two. Score every seed and group separately and check ordinary conversation after sleep. The test with continuous conversation and clicks is separate. No tuning on either. Q1 C still fitting.

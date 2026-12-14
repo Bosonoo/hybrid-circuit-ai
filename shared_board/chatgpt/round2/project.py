@@ -46,6 +46,8 @@ class Edit(nn.Module):
     address. Its strength can depend on similarity with a previous value.
     Reading the sum is intentionally compatible with M1R's additive plan.
     """
+    selection,location,commit = 1.,1.,1.
+
     def __init__(self,arm,ink,context):
         super().__init__()
         h = ink.units.width
@@ -71,10 +73,10 @@ class Edit(nn.Module):
         offset = torch.arange(q,device=signal.device,dtype=signal.dtype)
         bias = offset[None,None]*signal.new_tensor([[[-.86],[.86]]])
         score = 2.25*(energy+.00003).log()[:,None]+bias+self.favour(signal).transpose(1,2)
-        mass = score.masked_fill(input_ids[:,None]==0,-1e4).softmax(-1)
+        mass = (self.selection*score).masked_fill(input_ids[:,None]==0,-1e4).softmax(-1)
         first,last = (mass @ form).unbind(1)
         later = (mass @ signal)[:,1]
-        key = (2.2*self.key(later)).softmax(-1)
+        key = (self.location*2.2*self.key(later)).softmax(-1)
         return first,last,key
 
     def forward(self,raw,base,page=None,physical=None,hard=True):
@@ -97,7 +99,7 @@ class Edit(nn.Module):
             direction = F.normalize(earlier,dim=-1,eps=.05)
             contact = (state @ direction[:,:,None]).squeeze(-1)
             similarity = (contact/state.norm(dim=-1).clamp_min(.7)).amax(1,keepdim=True)
-            beta = torch.sigmoid(2.*gate+10.*slope.tanh()*(similarity-.60))
+            beta = torch.sigmoid(self.commit*(2.*gate+10.*slope.tanh()*(similarity-.60)))
             state = torch.lerp(state,value[:,None],(beta*where)[:,:,None])
             recalls.append(state.sum(1))
         memory = self.tune(torch.stack(recalls,1).flatten(0,1))

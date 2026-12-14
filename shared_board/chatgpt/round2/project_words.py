@@ -53,21 +53,24 @@ def conditional(source):
 
 class Requests:
     """A finite set of strings and transition examples for fast sampling."""
-    def __init__(self,c):
+    def __init__(self,c,language=(SET,CHANGE,IF,ASK,GO)):
+        from functools import lru_cache
+        desc,change,cond,ask,go = language
         where = {tuple(t):i for i,t in enumerate(TRAIN)}
+        @lru_cache(None)
         def text(p):
             return np.array(c.ids(p),np.int32)
         self.ack = np.array(c.ids(ACK,True),np.int32)
         self.known = np.array([c.ids(response(x),True) for x in TRAIN],np.int32)
-        self.tell = np.array([[[text(p.format(a=v)) for p in SET] for v in g] for g in NAMES])
+        self.tell = np.array([[[text(p.format(a=v)) for p in desc] for v in g] for g in NAMES])
         self.edit = np.array([[np.r_[text(p.format(a=a)),where[tuple(t)]]
-                               for a,t in direct(x) for p in CHANGE] for x in TRAIN],np.int32)
+                               for a,t in direct(x) for p in change] for x in TRAIN],np.int32)
         self.cond = []
         for truth in (False,True):
             rows = [[np.r_[text(p.format(a=a,b=b)),where[tuple(t)]]
-                     for yes,a,b,t in conditional(x) if yes==truth for p in IF] for x in TRAIN]
+                     for yes,a,b,t in conditional(x) if yes==truth for p in cond] for x in TRAIN]
             self.cond.append(np.array(rows,np.int32))
-        self.ask,self.go = [np.array([text(p) for p in forms]) for forms in (ASK,GO)]
+        self.ask,self.go = [np.array([text(p) for p in forms]) for forms in (ask,go)]
 
     def game(self,rng,j,chat,n=24):
         # Three descriptions, then three revisions. The first revision may
@@ -81,7 +84,7 @@ class Requests:
         y = np.broadcast_to(self.ack,x.shape).copy()
         for t in range(3):
             k = order[:,t]
-            x[:,t] = self.tell[k,shape[r,k],ri(len(SET))]
+            x[:,t] = self.tell[k,shape[r,k],ri(self.tell.shape[2])]
         state = initial
         goals = []
         for step,t in enumerate((3,7,11)):
@@ -91,7 +94,7 @@ class Requests:
             changed = np.where((rng.random(n)<(.68 if j>=1100 else 0.))[:,None],conditional,normal)
             if step==0:
                 k = ri(3)
-                repeat = self.tell[k,shape[r,k],ri(len(SET))]
+                repeat = self.tell[k,shape[r,k],ri(self.tell.shape[2])]
                 hold = rng.random(n)<(.85 if j<700 else .30)
                 changed = np.where(hold[:,None],np.column_stack((repeat,state)),changed)
             x[:,t],state = changed[:,:16],changed[:,-1]

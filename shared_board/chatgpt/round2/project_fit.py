@@ -78,36 +78,37 @@ def losses(net,batch):
     return torch.stack((16.*move,act,gate,.65*nll[:B].mean(),.55*nll[B:].mean()))
 
 
-def fit(name,c,course,device):
+def fit(name,c,course,device,*,prefix="W1",constructor=Project,steps=STEPS,
+        lr=.0023,minimum=.04,speaker=.17,objective=losses):
     seed = int(name[1])
-    stem = "W1_"+name
+    stem = prefix+"_"+name
     if (WORK/(stem+".pt")).exists():
         print(stem,"already present")
         return
-    net = Project(name[0],c,seed).to(device)
+    net = constructor(name[0],c,seed).to(device)
     net.train()
     trainable = [p for p in net.parameters() if p.requires_grad]
     groups = {}
     for k,p in net.named_parameters():
         if p.requires_grad:
-            rate = 1. if k.startswith("edit.") else .17
+            rate = 1. if k.startswith("edit.") else speaker
             if k.endswith((".pair",".rest",".logit_g")):
                 rate *= 4.
             groups.setdefault(rate,[]).append(p)
     opt = torch.optim.AdamW([dict(params=v,scale=k) for k,v in groups.items()],
-                            lr=.0023,weight_decay=.001,fused=device=="cuda")
+                            lr=lr,weight_decay=.001,fused=device=="cuda")
     h = hashlib.blake2b(digest_size=12)
     meta = dict(name=name,started=clock(),updates=0,trainable=count(net),total=sum(p.numel() for p in net.parameters()),
                 state=sum(p.numel() for p in net.start(1)),milestones=[])
     print(clock(),stem,flush=True)
     avg = torch.zeros(5,device=device)
     start = time.perf_counter()
-    for k in range(STEPS):
-        rate = .0023*min(1.,(k+1)/120.)*(.04+.48*(1.+math.cos(math.pi*k/STEPS)))
+    for k in range(steps):
+        rate = lr*min(1.,(k+1)/120.)*(minimum+.5*(1.-minimum)*(1.+math.cos(math.pi*k/steps)))
         for g in opt.param_groups:
             g["lr"] = rate*g["scale"]
         opt.zero_grad(set_to_none=True)
-        loss = losses(net,course.batch(k,seed,h))
+        loss = objective(net,course.batch(k,seed,h))
         loss.sum().backward()
         torch.nn.utils.clip_grad_norm_(trainable,1.)
         opt.step()
@@ -118,7 +119,7 @@ def fit(name,c,course,device):
             meta.update(ended=clock(),updates=k+1,practice=h.hexdigest(),elapsed=round(time.perf_counter()-start,3))
             meta["milestones"].append(dict(update=k+1,losses=[round(z,8) for z in m]))
             avg.zero_()
-            if k+1==STEPS:
+            if k+1==steps:
                 put(net,stem,meta)
             save_json(WORK/f"{stem}_train.json",meta)
             print(clock(),stem,k+1,flush=True)

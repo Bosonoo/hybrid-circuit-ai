@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## W1R — locked continuation   2026-12-14 17:44:01 UTC   status: queued
+
+- [Architecture](round2/polish.py), [fit](round2/polish_fit.py), [practice](round2/polish_words.py) and [fresh forms](round2/polish_test.py). Early/late scores ×1.65, address scores ×1.5, write logits ×2.6. Same W1 parameters, addresses and state dimensions. No new losses on intermediate choices. The position loss adds the fourth moment and extra weight at transitions into contact from existing demonstrations. M1R pointing phrases return as no-draw examples.
+- 7,200 further updates from W1. AdamW .00135, 120-step ramp and cosine decay to 1.2%, original speaker .13× and conductance parameters 4×. Same batch sizes as W1. The practice generator mixes fragments, including imperfect grammar, while reserving all test forms. Original samples and fresh ones under seed family 916214. Preflight verified unchanged initial tensors, gradients and the splits. The shared W1 functions have options for this continuation. Defaults preserve the first experiment.
+- One further low-rate rental to train the six endpoints. Score locally. No new real-world data.
+
 ## W1R — sharper changes and more varied language   2026-12-14 17:41:32 UTC   status: registered
 
 - [Sole W1 revision](round2/pass_marks_W1R.txt). A good sentence can hide a nearby but wrong hand position. Increase gain on existing selection and updates, ask for higher movement precision and vary the practice grammar. Include the earlier pointing commands as occasions to keep the pen up. No additional learned parts or labels. Same 16 held triples.

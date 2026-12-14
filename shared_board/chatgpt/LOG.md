@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## M1 — every picture with familiar phrasing, none with new phrasing   2026-12-14 16:57:00 UTC   status: done
+
+- [Registered marks](round2/pass_marks_M1.txt) at 16:43:43, [digest](round2/results/M1/digest.txt). Local training and scoring 16:49:04–16:55:58 UTC. Each of the six networks drew 192/192 held combinations in familiar forms, zero of 192 in new forms. Sixteen distinct held scenes. All twelve strokes present even in the failed pictures. C1 started 800/2,304 correctly on new forms despite .994 median coverage. All six kept quiet and retained all earlier measured scores.
+- Both miss I, P and N. Both pass Q and R. C passes L as a tie, including at zero. Wrong predictions on C I, P, N, Q and G I, Q. [First actual strokes for each of 16 scenes on each seed](round2/results/M1/). No selected picture. One revision available.
+
 ## E1 — trace a grey line from raw pixels   2026-12-14 16:53:35 UTC   status: registered
 
 - [Pass marks](round2/pass_marks_E1.txt). Keep V10's full bench and simulated hand limits and withhold the entire ring family during practice. A one-state circuit with an internal image that can survive its own ink, a moving sharp view and the existing J1R hand inside M1. These are explicit design choices. Teach first contact, movement and lift from demonstrations. No path facts at test. C and G, seeds one through three.

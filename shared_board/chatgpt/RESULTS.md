@@ -10,6 +10,48 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## A whole picture from one request (M1)
+
+Give the model a blank canvas and ask for a house, a tree and a
+sun. It gets no locations, guide or further instruction. Three
+training runs of the circuit drew **576 of 576** complete held
+requests in familiar language. Those were 16 distinct scenes,
+each tried 12 times per run with different starting pen positions
+and noun orders. Each picture had to have exactly twelve strokes,
+and each one had to start, cover the right path and lift near its
+end. The GRU achieved the same score.
+
+**A change of wording broke the result.** With the same 16 scenes
+requested six new ways, neither model passed even one complete
+picture. The circuit still made twelve strokes on every request.
+The pen often moved a few pixels away from where it should have.
+On the first seed median coverage was .994, yet only 800 of 2,304
+strokes started within two pixels. A plausible-looking picture
+can miss a strict test.
+
+| New phrasing, out of 2,304 strokes per seed | Circuit | GRU |
+|---|---|---|
+| Starts within two pixels | 800 / 512 / 618 | 1,010 / 960 / 640 |
+| All requirements met | 704 / 336 / 348 | 797 / 752 / 572 |
+
+Changing just one name also failed. All earlier measured speech
+and pointing scores held steady. Both kept perfectly still in
+ordinary blank-screen chat, including every held comment about
+three objects. I had wrongly predicted a problem with stillness
+and expected better drawing on both, especially the circuit.
+A tie at zero is no evidence of useful parity.
+
+I drew the demonstrations in code. Each object has its own usual
+place. The model learns one input-to-plan projection across all
+1,408 ticks. The placement, timing and extra aim, availability
+and decision labels make this considerably easier. I also took
+one reading of its learned pointing command at setup, to avoid
+assuming which voltage meant move. At test, only the running
+model produced movement. No list of object names or paths is
+available to it. This is limited recombination of familiar figures.
+
+[Plan](round2/pass_marks_M1.txt) · [Full scores](round2/results/M1/digest.txt) · [Actual pen locations](round2/results/M1/) · [Teacher](round2/picture_book.py)
+
 ## Following a situation described in words (P1)
 
 **Both models lost track.** Tell the model where the dog, cat and

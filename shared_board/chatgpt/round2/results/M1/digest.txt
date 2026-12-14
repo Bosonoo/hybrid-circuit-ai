@@ -1,0 +1,60 @@
+M1 | A complete picture needs exactly twelve strokes, each started, covered and lifted.
+All numbers from results. Known = familiar triples. Triple = held. New = held triples and forms.
+Changed = one different noun in new. Original goal after the change is reported separately.
+G parameters 3205547 (723141 trained), state 77079
+C parameters 3205213 (722722 trained), state 77158
+
+Whole pictures /192. Changed goal, original goal, unchanged components /384.
+Run  Known  Triple   New   Changed  Old  Unaffected   chat pen/motion quiet /384   comment pen up /192
+C1     192   192     0     0     0        57               384 / 384                      192
+G1     192   192     0     0     0        14               384 / 384                      192
+C2     192   192     0     0     0         0               384 / 384                      192
+G2     192   192     0     0     0        60               384 / 384                      192
+C3     192   192     0     0     0        22               384 / 384                      192
+G3     192   192     0     0     0        19               384 / 384                      192
+
+Run  panel    start  made /2304   median coverage stray  least object   first last /576  12    ack /192
+C1   known     2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+C1   triple    2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+C1   new        800   704           0.9938    0.0625     0.9234        32   320       192   192
+C1   changed    800   705           0.9938    0.0625     0.9187        32   320       192   192
+G1   known     2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+G1   triple    2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+G1   new       1010   797           0.9969    0.0125     0.9484       161   221       192   192
+G1   changed   1012   799           0.9969    0.0125     0.9328       165   219       192   192
+C2   known     2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+C2   triple    2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+C2   new        512   336           0.9688    0.1000     0.8750        64     0       192   192
+C2   changed    512   337           0.9656    0.1000     0.7953        64     0       192   192
+G2   known     2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+G2   triple    2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+G2   new        960   752           0.9281    0.1000     0.6938        96   288       192   192
+G2   changed    960   755           0.9297    0.1063     0.6906        96   288       192   192
+C3   known     2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+C3   triple    2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+C3   new        618   348           0.9938    0.1375     0.8734       128    60       192   192
+C3   changed    626   347           0.9906    0.1375     0.8438       128    59       192   192
+G3   known     2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+G3   triple    2304  2304           1.0000    0.0000     1.0000       576   576       192   192
+G3   new        640   572           0.9656    0.0625     0.8859        56   128       192   192
+G3   changed    640   567           0.9625    0.0625     0.8781        56   128       192   192
+
+Pointing calibration and changes on earlier panels in points. M2 T1 single named and held
+C1  -0.999733   +0.00  +0.00  +0.00  +0.00  +0.00
+G1  +0.585863   +0.00  +0.00  +0.00  +0.00  +0.00
+C2  -0.998543   +0.00  +0.00  +0.00  +0.00  +0.00
+G2  -0.364900   +0.00  +0.00  +0.00  +0.00  +0.00
+C3  +0.998704   +0.00  +0.00  +0.00  +0.00  +0.00
+G3  -0.993392   +0.00  +0.00  +0.00  +0.00  +0.00
+
+C I FFF  FAIL  WRONG
+C P FFF  FAIL  WRONG
+C N FFF  FAIL  WRONG
+C Q PPP  PASS  WRONG
+C R PPP  PASS  RIGHT
+C L PPP  PASS  RIGHT
+G I FFF  FAIL  WRONG
+G P FFF  FAIL  RIGHT
+G N FFF  FAIL  RIGHT
+G Q PPP  PASS  WRONG
+G R PPP  PASS  RIGHT

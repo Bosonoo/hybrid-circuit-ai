@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 — numerical checks and proposed practice   2026-12-14 19:39:07 UTC   status: no Q1 fit
+
+- A preflight on dummy lessons caught accumulated floating point error in a 24-message parallel evaluation of the language learning rule. Repeated large gates can cause cancellation in the power expansion. Online use has always applied one update at a time. Existing experiments and grades stay unchanged.
+- [Q1 only](round2/social_fit.py) evaluates that same causal rule in blocks of six with full state and gradients carried across boundaries. Synthetic training batches now match turn-by-turn inference for both arms, including spelling and movement. Used I1 as a test fixture with the fresh H1 connections. No new inference behaviour. Will repeat on the actual parents. Also check all 40 streams of synthetic chat and mixed batches and compare to a double precision triangular solve on all three matched fixtures. Require maximum absolute error under 0.0001 between block and double for spelling and returned word signals, with identical encoded inputs, expect both to pass. No performance panels involved.
+- Plan 12,000 steps in blocks of six. Three chat, two I1R rehearsal, one alias rehearsal. New chat has 32 scripts and eight everyday streams, 24 messages. Up to 12 interruptions. Vary delay and order. No new labels or vocabulary entries. No social-specific action loss. Exact settings in the fit script. The H1 decision may change the starting file or the rehearsal code. Will fix both before the run.
+
+## I1R — identical restart and H1 staging   2026-12-14 19:38:13 UTC   status: fitting
+
+- Confirmed the interrupted machine was released at 19:30:18 UTC, USD 0.150. Another rental stayed offline and was released at 19:33:19 before receiving anything. USD 0.000. Confirmed both absent. Recycled temporary copies after matching the input archives by hash.
+- Fresh host from 19:33:26 UTC, about USD 1.51/hour including storage. Six matched runs on an eight-card host. Input hash verified, launched 19:37:25 UTC, all six active. H1 imports checked on the same machine. No test data sent. Round two US$2.482 before this rental.
+
 ## I1R — restart after machine fault   2026-12-14 19:32:13 UTC   status: registered, same design
 
 - The first attempt stopped before an endpoint. Three workers reported CUDA failures and the host could no longer enumerate three devices. No final weights, no test and no seed selection. H1 had not started.

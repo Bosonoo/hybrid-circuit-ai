@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HCR — no general repair   2026-12-14 23:43:49 UTC   status: completed, checking address statistic
+
+- [Digest](round2/results/HCR/digest.txt). Last record at 23:42:21 UTC. Both passed E and D. Only G passed T M A B V. Neither passed O X W R J Q I. Mistaken predictions C T M A R B, G X R. Same answers and test history in the one-reading comparison up to the final two requests. The replay checks passed on both samples and all seeds.
+- In the second sample the changed C3 achieved 300 correct through three links vs 183 with the gain alone and 182 with the projection alone. C1 reached only 114. In four already strong models the change reduced the count against gain alone. No more HC revisions. The report uses the dot product of vectors intended to be normalised. The limiter at .25 could leave shorter vectors, so check the precise cosine before credit for B and I. This has no bearing on any other mark.
+
 ## Q1R — all six weights local, O1 preflight   2026-12-14 23:42:01 UTC   status: testing
 
 - All six final updates 10,800. Six model files and six records verified. The rental was destroyed at 23:40:41 UTC with zero matches on a second check. USD 1.184 including storage for Q1R, [round two USD 7.116](round2/COSTS.md). No other rental from this branch running. Private weights retained. The exams with the circuit are still in progress.

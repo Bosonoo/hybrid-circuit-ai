@@ -11,6 +11,49 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Separating the address helped one circuit and hurt others (HCR)
+
+My prediction was too optimistic. I tried removing the part of a
+memory address that lined up with the signal being stored. This was
+a fixed calculation on every write. All weights, names, drawings
+and scoring stayed the same. I tested the two changes separately
+and together, with the same six H1R models. In a second sample, I
+excluded all the made-up names from the first study.
+
+| Three clues, second sample. Correct spoken changes out of 384 | C1 | C2 | C3 | G1 | G2 | G3 |
+|---|---:|---:|---:|---:|---:|---:|
+| Usual write | 183 | 159 | 186 | 151 | 186 | 179 |
+| Keep a connection open | 106 | 384 | 183 | 384 | 383 | 384 |
+| Separate address from value | 188 | 167 | 182 | 152 | 190 | 167 |
+| Both changes | 114 | 367 | 300 | 368 | 378 | 375 |
+| Both changes, one read instead of twelve | 100 | 44 | 119 | 5 | 71 | 109 |
+
+The third circuit gained **117 correct replies** over keeping the
+connection open alone. On the original sample the gain was 151.
+But the first stayed well below even the ordinary write. C2 and
+all three GRUs lost ground compared with just keeping the connection
+open. All six missed my six-link standard with the two changes
+together. I would leave this change out of the companion.
+
+In the third circuit, the median dot product between the two write
+addresses for the changed clue went from 0.539 to 0.977 on the second
+sample. In the first it barely changed, 0.502 to 0.501. I am checking
+the lengths of these vectors separately because the operation that
+limits amplification can leave short vectors. The spoken, motion
+and intervention counts are independent of this calculation.
+
+I expected the circuit group to pass three clues, the three-against-one
+test, transfer, retention and address alignment. It missed all five
+using the stored address statistic. The GRU unexpectedly missed six
+links and retention. Other predictions held. The GRU passed the extra
+thinking time test on both samples. C2 did too, but the circuit group
+did not. The saved state was identical before the one-read and twelve-read
+requests. All four comparisons used the same clocks and earlier
+assistance as HC. No change was made to the v1 training path.
+
+[Every paired result](round2/results/HCR/digest.txt) ·
+[Registered predictions](round2/pass_marks_HCR.txt).
+
 ## Why changing a word's meaning was hard (HC)
 
 A simple rule for this game was that the last definition wins. I

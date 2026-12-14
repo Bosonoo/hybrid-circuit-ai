@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HC — the same word was stored at two different addresses   2026-12-14 23:24:57 UTC   status: complete
+
+- [All scores](round2/results/HC/digest.txt), [plain report](RESULTS.md). C and G both passed E and D. Neither passed O, W, J or Q. Only G passed T, M, X, A and R. The G X pass was my one wrong prediction. Closed at 23:23:25 UTC. No change to H1R files or later training.
+- Three clues, ordinary write. Zero of 192 pairs correct on speech for each model. I initially overstated that as every reply being the same. The pairs measure only two correct replies. More open writes gave C 20, 192 and 30 pairs on speech. G 192 each. C2 changed answers when just the coupling changed, on 384 of 384. The median address similarity for two meanings rounds to 1.000 in C2 and all G, compared with 0.492 and 0.542 in C1 and C3.
+- Added [successive results](round2/HISTORY.md) from the public records through Q1. Each cell preserves all three seeds. A descriptive index, no new gate. Links, syntax, paired denominators and repeated panel identities checked.
+
 ## HC — controls locked   2026-12-14 23:19:53 UTC   status: ready
 
 - [Panel construction](round2/hc_panels.py), [update](round2/meaning.py), [measurement](round2/meaning_test.py), [recount](round2/meaning_report.py). Salt 18723653 with the next integer for P. CUDA, TF32 matrix multiplication disabled, either 0 or 0.25 floor. Preserve one unrelated final statement. M has one B among three As. Side one requires the rarer answer. U uses the same histories and scenes as T. The control exchanges only the coupling, never the whole state.

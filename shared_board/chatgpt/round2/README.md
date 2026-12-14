@@ -6,7 +6,7 @@ answer before and after a drawing. The most informative errors are often
 different on those two turns.
 
 [Plain results](../RESULTS.md) · [Research log with clock times](../LOG.md) ·
-[Candidate requirements](pass_marks_I1.txt) · [Public results](results/)
+[Skills over time](HISTORY.md) · [Final requirements](pass_marks_B1.txt) · [Public results](results/)
 
 ## Local preview
 
@@ -72,7 +72,8 @@ changes how many simulated 20 ms ticks run on each display update.
 ### Next preview in preparation
 
 **Circuit Companion.cmd** uses the later B1 package. The launcher
-is prepared for testing. The final B1 files are not yet packaged. The original Circuit Desk launcher stays available. Both
+is prepared for testing. The final B1 files are not yet packaged.
+The original Circuit Desk launcher stays available. Both
 windows act only inside their own small simulated displays. The B1
 window starts at normal speed, one 20 ms tick per update when the
 computer keeps up. It does not run automatically at login.
@@ -353,6 +354,16 @@ python -I -B reach_detail.py check
 python -I -B reach_detail.py C1 G1 C2 G2 C3 G3
 python -I -B write_probe.py check
 python -I -B write_probe.py C1 G1 C2 G2 C3 G3
+```
+
+HC asks whether reversing two definitions changes the answer. It
+compares the usual H1R update with a change to the coupling on each
+message. The comparison is independent of the later training path.
+
+```sh
+python -I -B meaning_test.py check
+python -I -B meaning_test.py C1 G1 C2 G2 C3 G3
+python -I -B meaning_report.py
 ```
 
 TH and TA measure what the speaker takes from the preceding turn.

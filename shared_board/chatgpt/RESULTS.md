@@ -9,6 +9,72 @@ has cleared every requirement for the desktop companion. Try the
 [local preview](round2/README.md#local-preview) with the private model
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
+[Compare the same skills at successive checkpoints](round2/HISTORY.md).
+
+## Why changing a word's meaning was hard (HC)
+
+A simple rule for this game was that the last definition wins. I
+reversed two statements, keeping all the words, the question, the
+three spots and everything else identical. Every name was new. When
+the change was in the middle of three clues, **none of the six models
+got both orders right in even one pair**. That is a count of successful
+pairs. It does not require that the two wrong replies be identical.
+
+One part of the model had been designed to fit together all the clues
+it heard. Holding the signals fixed and reversing them changed that
+fit by less than two quadrillionths. Other parts of the model can
+still carry order, and the strength of a signal can vary with history.
+But quieting a connection that had already learnt a word left very
+little room to change its meaning.
+
+I changed one line of the mathematics on every turn, keeping a
+previously used connection more open to new evidence. No new training.
+All six models then got all **384 direct spoken changes each**. That
+is the good news. Here is what happened when other facts depended
+on the change.
+
+| Complete spoken answers out of 384 | C1 | C2 | C3 | G1 | G2 | G3 |
+|---|---:|---:|---:|---:|---:|---:|
+| Three links, original | 186 | 167 | 187 | 133 | 188 | 169 |
+| Three links, changed | 126 | 384 | 181 | 384 | 384 | 384 |
+| Three against one, changed | 124 | 384 | 190 | 384 | 384 | 384 |
+| Six links, changed | 83 | 344 | 137 | 370 | 371 | 366 |
+| Three links, new wording, changed | 63 | 251 | 93 | 226 | 233 | 240 |
+| Unchanged third chain, changed rule | 360 | 384 | 347 | 384 | 383 | 384 |
+
+On the first example for C2, Giletuwo meant Ridopowi. Ridopowi
+was first Rapubewu (red), then Facupidi (blue). The original circuit
+answered red in both orders. The changed circuit said blue, then red.
+Switching only one matrix of connections after the statements made
+C2 follow the other history in 384 of 384 answers. Erasing it left
+zero correct. It also reached and held the right spot on 383 trials
+in normal use with the change. G1 had the right words on all 384,
+but reached and held the spot just four times.
+
+One difference is measurable before asking any question. C2 and all
+three GRUs sent almost the same address for the two definitions.
+Their median cosine similarity rounded to 1.000. C1 and C3 sent
+different addresses, with similarities of 0.492 and 0.542. An
+address that includes part of the old meaning can help combine clues
+but make it hard to replace one. This association needs a causal test.
+
+These were all six frozen H1R files. The added quarter of the address
+in the update was my design. Both arms already had the same rule
+for fitting a matrix, twelve readings, fixed letter connections,
+attention, earlier speaking and hand supervision including the
+endpoint, and the same simulated world. No parser or outside store
+and no new labels. Swaps, erasure and a double precision reconstruction
+were measurements only. No HC change enters the v1 candidate.
+
+Both passed the arithmetic check and the direct spoken change.
+Only G passed the deeper familiar speech, repeated clue, transfer
+and retention tests. Neither passed new wordings, the full combined
+movement mark or stillness. The GRU's six-link pass was the one
+group prediction I got wrong.
+
+[All figures](round2/results/HC/digest.txt) ·
+[First C2 examples](round2/results/HC/HC_C2_examples.json) ·
+[Protocol and assistance](round2/pass_marks_HC.txt).
 
 ## Rounding spoiled an answer the model could already give (QA)
 

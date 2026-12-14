@@ -23,6 +23,7 @@ usage (from lane_bench/):
   python -I -B -u circuit_lang.py run --arm TH --seed 1 [--lr 0.02]
   python -I -B -u circuit_lang.py run --arm TH --seed 7 --lr 0.05 --tag pilot --stop 600
   python -I -B -u circuit_lang.py pilot [--jobs 4]     the ten pilot runs, then the rates the marked runs use
+  python -I -B -u circuit_lang.py pilot2 [--jobs 4]    the pilot's extension upward (pass marks, NOTE 1)
   python -I -B -u circuit_lang.py all [--jobs 4]       the twelve marked runs, then the digest
   python -I -B -u circuit_lang.py digest
   python -I -B -u circuit_lang.py say --arm TH --seed 1
@@ -64,6 +65,7 @@ B, L, UPDATES = 64, 256, 6000                                # 64 readers, 256 c
 LR = dict(TL=0.02, TH=0.02, GRU=0.002, L2=0.02)              # starting rates if there has been no pilot
 PILOT_SEED, PILOT_STOP = 7, 600
 PILOT_RATES = dict(TL=(0.008, 0.02, 0.05), TH=(0.008, 0.02, 0.05), GRU=(0.002, 0.005), L2=(0.02, 0.05))
+PILOT_MORE = dict(TL=(0.125, 0.3), TH=(0.125, 0.3), GRU=(0.0125, 0.03), L2=(0.125, 0.3))    # MARKS, NOTE 1
 CAL_B, CAL_T, CAL_FROM, CAL_PASSES = 64, 64, 16, 3
 OPEN_ARG = 2.0
 TEST_B, TEST_CHARS, BENCH_SEED = 64, 32_000, 7
@@ -572,7 +574,7 @@ def pilot_table():
     rows, pick = [], {}
     for a in ARMS:
         best = None
-        for lr in PILOT_RATES[a]:
+        for lr in PILOT_RATES[a] + PILOT_MORE[a]:
             p = OUT / f"pilot{a}_s{PILOT_SEED}_lr{lr:g}.json"
             if not p.exists():
                 continue
@@ -585,6 +587,23 @@ def pilot_table():
         if best:
             pick[a] = best[1]
     return rows, pick
+
+
+def pilot_more(jobs):
+    """NOTE 1's extension: while an arm's best rate is the highest it has tried, try the next rate up, at most
+    two more. Returns the rates the marked runs use."""
+    for _ in range(len(PILOT_MORE["TL"])):
+        rows, pick = pilot_table()
+        tried = {a: [lr for b, lr, *_ in rows if b == a] for a in ARMS}
+        todo = []
+        for a in ARMS:
+            ladder = PILOT_RATES[a] + PILOT_MORE[a]
+            if a in pick and pick[a] == max(tried[a]) and ladder.index(pick[a]) + 1 < len(ladder):
+                todo.append((a, PILOT_SEED, ladder[ladder.index(pick[a]) + 1], "pilot", PILOT_STOP))
+        if not todo:
+            break
+        launch(todo, jobs)
+    return pilot_table()
 
 
 def launch(specs, jobs, fast_on=True):
@@ -885,7 +904,7 @@ def check(dev):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["check", "run", "pilot", "all", "digest", "say"])
+    ap.add_argument("cmd", choices=["check", "run", "pilot", "pilot2", "all", "digest", "say"])
     ap.add_argument("--arm", choices=ARMS)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--lr", type=float, default=None)
@@ -910,6 +929,12 @@ def main():
         launch([(arm, PILOT_SEED, lr, "pilot", PILOT_STOP) for arm in ("TL", "TH", "L2", "GRU")
                 for lr in PILOT_RATES[arm]], a.jobs)
         rows, pick = pilot_table()
+        for row in rows:
+            print("  %s lr %g: %.4f bits (%d updates, %.0f s)" % row, flush=True)
+        (OUT / "rates.json").write_text(json.dumps(pick))
+        print(f"rates for the marked runs: {pick}", flush=True)
+    elif a.cmd == "pilot2":
+        rows, pick = pilot_more(a.jobs)
         for row in rows:
             print("  %s lr %g: %.4f bits (%d updates, %.0f s)" % row, flush=True)
         (OUT / "rates.json").write_text(json.dumps(pick))

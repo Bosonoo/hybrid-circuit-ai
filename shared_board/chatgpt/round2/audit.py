@@ -20,7 +20,7 @@ SCRIPTS = {
     "N2R":"activity_report", "Y1":"route_report", "HD":"reach_report", "HP":"write_report",
     "Z1":"compose_report", "TH":"topic_report", "TA":"anonymous_report", "J2":"contact_report",
     "QA":"blend_report", "Q1R":"varied_report", "B1p":"candidate_speed", "B1c":"visit_report", "B1n":"candidate_dawn",
-    "B1f":"candidate_recall",
+    "B1f":"candidate_recall", "B1":"candidate_report",
 }
 
 

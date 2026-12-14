@@ -3,6 +3,13 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1 — identity and scoring checks ready   2026-12-14 23:05:23 UTC   status: no B1 measurements yet
+
+- [Match the practice inputs](round2/candidate_path.py), [component checks](round2/candidate_checks.py), [whole candidate](round2/candidate_report.py). The paired practice comparison ran on all 45 pairs of existing records through Q1, including the separate training of the eye. Stored parent weight fingerprints are available from I1 onward. Earlier practice summaries alone cannot prove that no other weights changed.
+- Rehearsed the new result readers on the old published formats, and tested fabricated records for the later tasks. Four separate single-shape failures vetoed the final drawing mark as intended. B1's single-shape requirement includes per-shape starts and stray. P requires both chat and blank stillness. No movement and no contact are broken out separately. A pass on one cannot rescue a miss on another.
+- Reviewed the activity sums. The two sums are appended only after the ordinary utterance transition. They update out of place. Nothing before a sleep event reads them except accumulation itself. The ordinary hand update carries them without looking at them. The B1p numerical comparison and scrambling test must still pass before reusing any J2 record.
+- Fixed the export location for the extra language panel of the future Z1 unwired comparison. Preserve the complete conditional picture test in the future J2 publication. No score change or new task-specific help.
+
 ## B1f — scoring and matched input construction   2026-12-14 22:59:11 UTC   status: code ready, no test forms yet
 
 - [Inventory and construction](round2/candidate_factsets.py), [inference](round2/candidate_read.py), [recount](round2/candidate_recall.py). No test forms installed. Across the three seeds a dry run with non-language placeholders checked all eight matched versions, 3,072 distinct literals and corrections. Injected errors for a reply with both new and old words, unknown facts, false refusals and a missing termination.

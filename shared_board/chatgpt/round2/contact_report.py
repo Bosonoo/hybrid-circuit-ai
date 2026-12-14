@@ -152,6 +152,8 @@ def report(export=False,before=False,prefix="J2",base="Z1",previous="J2b",expect
                         assert a[label]==b[label]
                 for panel in dict(layout="SDH",alias="DS",route="DL",both="CG").get(key,""):
                     assert a[panel]["inputs"]==b[panel]["inputs"]
+            # Preserve the original conditional-picture panel for the final evaluation.
+            assert get("sessions")["meta"]==m
             x,y = earlier(get,base),earlier(get,tag)
             delta = [a-b for a,b in zip(y,x)]
             lines.append("Retention % M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G")

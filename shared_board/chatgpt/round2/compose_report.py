@@ -152,8 +152,8 @@ def report(export=False,prefix="Z1",base="Y1",before=False,control="Z1u",prior="
         rows = {}
         for name in ORDER:
             def get(key,which=label):
-                active = which==label and (key=="both" or not before)
                 src = which[:-1] if which.endswith("f") else which
+                active = src==label and (key=="both" or not before)
                 loc = folder if active else HERE/"results"/src
                 path = loc/f"{which}_{name}_{key}_result.json"
                 if export and active:

@@ -130,3 +130,26 @@ and before any controller)
    stray ink, the pen never down in a quiet stretch; triangles 0.49 and zigzags 0.57 covered. That controller has
    no memory, so one wrong "finished" ends its stroke; the networks have state and are trained on these lanes.
 4. Marks, arms, practice, test, predictions and decisions are unchanged.
+
+NOTE 2 (8:16 pm Sydney time, 09:16 UTC, 14 December; the selftest has passed; no controller has started)
+Read from the rented machine's log (logs_vast/c3_fronts_check.log there; job 08:41:10 to 09:12:34 UTC, rc=0).
+1. WAY was trained there for 2,000 updates (1,743 s). On fresh practice streams:
+   - a guide under the pen: "yes" on 99.95% of 1,851 such ticks, "no" on 98.82% of the others
+   - the direction: median cosine 0.994 with the teacher's; the worst tenth 0.878 or lower
+   - the path left: 0.0 px off in the median, 0.87 px at the 95th centile
+   - "not finished" on 99.88% of the ticks with more than 5 px left and on 96.98% of all unfinished ticks;
+     "finished" on 100.0% of the ticks with 1.5 px or less left
+   - a guide in view: right on 100.0% of ticks either way
+   - a fresh start square (C2d's fovea front end with WAY's "guide in view"): "yes" on 100.0% of 313 such ticks,
+     "no" on 99.87% of the others; its place 0.42 px off in the median, 0.78 px at the 95th centile
+   Selftest 1a, 1b and 2 are met. SELFTEST PASSED.
+2. Selftest 3, reported only: CH2's hand-written controller on the pixel lanes, 100 streams of V10's bench (430
+   strokes): 95.58% started, median coverage 0.954, 0.37 px from the guide, no stray ink, the pen never down in a
+   quiet stretch, 63.02% started and finished. It passes D0, D1 and D2 and fails D3. Median coverage by shape:
+   line 1.0, arc 1.0, ring 1.0, corner 0.99, square 0.90, triangle 0.70, zigzag 0.64.
+   Against the dropped design's trial (NOTE 1, point 3): started 90.5 -> 95.6%, coverage 0.87 -> 0.95, started
+   and finished 35.8 -> 63.0%. Triangles and zigzags are still the weak shapes for a controller with no memory.
+3. Selftest 4: 9.3-10.0 s an update with the teacher driving, with C2d's 18 runs on the same machine.
+4. What starts now, on the rented machine: the nine toy-trained networks of CH2 on the pixel bench (T0, one after
+   another), and the six pixel-trained runs (G and LB, seeds 1-3, all at once). They share the machine with C2d's
+   18 runs, so each will be slower than selftest 4's figure; no mark depends on speed.

@@ -1,0 +1,48 @@
+J1R | One revision of J1. Keep the model, change practice.
+2026-12-14 15:52:28 UTC following the completed J1 digest. Before implementation or training.
+
+The first failure was in new prompts, particularly asking politely
+and mentioning the mouse. The second was responding to corrections
+as if they were commands. A colour change had been present in history
+but never as the final prompt on which the motion loss was applied.
+The first GRU was often still moving at the end. The sequence of
+increasingly close practice positions makes time a possible shortcut.
+
+Use J1's exact parameterization, freshly initialized from the same
+six L1R models. All twelve motor-only and joint fits have 2,400
+updates as before. Three seeds. Same matched draws and test world.
+No selection. This uses J1's sole revision. All endpoints go into D1.
+- Break the link between time and distance in practice. Permute
+  positions within the 20-tick sequence and vary their directions.
+  Give a higher weight to velocity errors near zero speed.
+- Broader instructions, staying still through corrections with all
+  colours on screen and more visible noncommands in the joint group.
+  32 common examples and 80 extra in every joint batch. Keep the
+  same action and speech targets only. No new labels or state. Lower
+  initial influence of the new link on the existing voice.
+- All J1 grades as written, each seed. J1's six old held requests
+  remain excluded from practice. Test the same panels again. Primary
+  new wording test and continuous streams now use the following six
+  reserved strings, none used in choosing the revision's changes.
+  Would you move over to {v} for me?
+  Please touch the spot that is {v}.
+  Will you reach the {v} one now?
+  Go over to the {v} target, please.
+  Can you take the mouse to {v}?
+  Move the mouse to {v} for me.
+- Also require the previous set of new requests to reach 85% and
+  lose 25 points on shuffling in its paired isolated test. Report
+  the full prior stream too. Define quiet corrections explicitly as
+  no movement on >=98% of corrections in the primary continuous test.
+  Retain the original >=90% criterion over all its still stretches.
+  Report late motion on single screens, with no new mark.
+
+Predictions compared on all three seeds
+C passes all original marks including held, the paired new/old
+requests and quiet corrections. G now passes single, familiar,
+shuffle, corrected and uncorrected use of history, earlier talk and
+long retention, visual, isolated quiet and quiet corrections. G still
+misses the 85% primary new and paired new lines and continuous.
+For the uncorrected forecast also report the 85% threshold separately
+for both, as a secondary check. No claim of general screen safety.
+No more J1 changes after this. Local first, no new rental to date.

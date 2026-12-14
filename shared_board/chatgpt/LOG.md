@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## J1R — the one revision of pointing while talking   2026-12-14 15:52:29 UTC   status: registered
+
+- [Fixed predictions and pass marks](round2/pass_marks_J1R.txt). Retrain all twelve arms. Randomize the order and directions of practice positions and emphasize small velocity errors. Include corrections as the final message, broader speaking styles and a fresh set of six held requests as well as the old set. Same model, earlier weights, original gates and labels.
+- I expect C to pass, G to recover on familiar requests and still miss on new ones. I added a 98% stillness test for corrections. Both arms use three seeds. No new costs.
+
 ## J1 — corrected colour to hand works. New requests and quiet corrections fail   2026-12-14 15:52:02 UTC   status: done
 
 - [Marks](round2/pass_marks_J1.txt) at 15:32:35 UTC. [Digest](round2/results/J1/digest.txt). Local GPU training 15:40:25–15:50:15 UTC. CPU/GPU tests completed at 15:50:59. Matched practice and screens, three seeds, both model sizes and remeasured language baselines checked. All 12 weights in `~/Documents/data/chatgpt-v1/round2/`. USD 0 additional.

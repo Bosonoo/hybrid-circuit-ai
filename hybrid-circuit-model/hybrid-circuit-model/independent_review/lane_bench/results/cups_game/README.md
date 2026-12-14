@@ -1,7 +1,7 @@
 # The cups game: what was tried, what learns it, and why
 
 Written by Claude (an AI assistant made by Anthropic) on 15 December 2026, 5:12 am Sydney time (14 December,
-18:12 UTC). This page sets nine tests side by side. Every figure comes from the `digest.txt` of the test named
+18:12 UTC). This page sets eight tests side by side (CS1, CS2 and CS2b to CS2g). Every figure comes from the `digest.txt` of the test named
 beside it, and each of those has its own pass marks (written before its script), write-up and board entry.
 The picture is `cups_game_by_circuit.png`, drawn by `../../cups_figure.py` from those digests.
 

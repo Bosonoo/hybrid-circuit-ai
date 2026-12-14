@@ -3,6 +3,24 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS1: can the circuit keep real state by itself?     14 Dec 2026, 15:02 UTC   status: done
+- Pass marks: `pass_marks_cs1_circuit_state.txt` (14:28 UTC, before the script; NOTE 1 before any run; NOTE 2 closing).
+- What ran: `circuit_state.py`, 36 runs (LATEST, TOGGLE, COUNT3, SHELL; arms G, L, LF; seeds 1-3; 2,000 updates of
+  32-beat streams) on the rented machine, 14:33 to 14:56 UTC. Test: 256-beat streams, scored on beats 129-256.
+- Result, from `results/circuit_state/digest.txt` (sha256 7979980d...): V pass (the GRU 100% on every task). C pass
+  (the plain circuit 100% on LATEST). H pass: the plain circuit is at chance on TOGGLE (49.69-49.79%), COUNT3
+  (33.00-33.54%) and SHELL (32.96-33.24%), though inside the practised length it reaches 87.28-92.11% on COUNT3 by a
+  counting cheat. F fail: the circuit with an inner loop scores 100% on LATEST, TOGGLE and COUNT3 on every seed, and
+  50% and 33% when the loop is cut, but 32.78-34.31% on SHELL.
+- Predictions: V 70, C 70, H 85, F 40%. The declared revision is not allowed (SHELL's loss fell 1.00% over the last
+  500 updates; 5% asked).
+- What it changes: the layered circuit cannot keep a state that depends on its own last state, and a loop of 16
+  cells read once a beat cures flipping and cyclic counting from generic starting values with no extra labels. It
+  does not learn the cups game in 2,000 updates (the GRU does after 900-1,200). Suspects, untested: too little
+  practice, and the two stages a conductance cell needs to take a swap and a cup together.
+- Files: `results/circuit_state/README.md`, `digest.txt`, `cs1_state_by_stream_length.png`;
+  `circuit_state_figure.py` redraws the picture. Result files and logs are on the rented machine.
+
 ## C3: the hand traces strokes on pixels, through front-end lanes     14 Dec 2026, 14:56 UTC   status: done
 - Pass marks: `pass_marks_c3_circuit_trace_lanes.txt` (08:00 UTC, before the script; NOTEs 1 to 4).
 - What ran: `vision_trace_lean.py`. Six networks trained on pixels (G and LB, seeds 1-3, 1,500 updates) on the
@@ -20,7 +38,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   toy-trained GRUs on the same bench (53.22-56.65% finished).
 - Files: `results/trace_lean/README.md` and `digest.txt`. Result files, logs and networks are on the rented machine.
 
-## CS1: can the circuit keep real state by itself?     14 Dec 2026, 14:33 UTC   status: running
+## CS1: can the circuit keep real state by itself?     14 Dec 2026, 14:33 UTC   status: registered and started (result in the entry above)
 - Why: the owner's steer for this round (15 December, 1:11 am Sydney) is "the intelligence of the circuit itself".
   In `layered.py` each layer is gated only by the layers below, so nothing a cell holds can change what the layers
   below it do: the circuit has no loops inside it. `proposal_layered_circuit.md` warned of the cost and it was never

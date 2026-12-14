@@ -112,3 +112,26 @@ has been looked at. Details fixed while writing, all before any run:
   equals L of the same width and seed exactly. So the loop is the only difference between the two arms.
 - Time on one thread here: G 0.05 s an update, L 0.84 s, LF 0.62 s (about 28 and 21 minutes for 2,000 updates).
 On the rented machine the 36 runs start only if the selftest passes there too, 24 at a time, one thread each.
+
+NOTE 2 (2:02 am Sydney time on 15 December, 15:02 UTC on 14 December; closing note)
+The selftest passed on the rented machine at 14:33:24 UTC and the 36 runs started at 14:33:26 UTC, 24 at a time, one
+thread each. All ended with rc=0 by 14:56:36 UTC. The digest was copied out byte for byte (sha256
+7979980d89afda01bb6945bd0a7e8af736c4c2fe65cf6fcf875921f7b3a01e18 on both sides). The marks, as the script judged them
+and as I checked them from the digest:
+  V  PASS  G scores 100% FAR on all four tasks, every seed.
+  C  PASS  L scores 100% FAR on LATEST, every seed.
+  H  PASS  L FAR: TOGGLE 49.69, 49.71, 49.79% (chance 50); COUNT3 33.54, 33.47, 33.00% (chance 33.3); SHELL 32.96,
+           33.00, 33.24% (chance 33.3). The limit is real.
+  F  FAIL  LF FAR: LATEST 100%, TOGGLE 100%, COUNT3 100% on every seed; SHELL 32.78, 32.80, 34.31%.
+Reported: on beats 1-32 L scores 63.39, 70.83, 70.84% (TOGGLE), 87.28, 90.64, 92.11% (COUNT3), 51.13, 48.44, 51.02%
+(SHELL), and on beats 33-64 it is at chance on all three. LF tested with its loop cut scores 50.54, 49.45, 50.54%
+FAR on TOGGLE and 33.59, 33.47, 33.36% on COUNT3, so it uses the loop.
+My chances were V 70%, C 70%, H 85%, F 40%. Seed-1 guesses, FAR (LATEST, TOGGLE, COUNT3, SHELL): G 99, 97, 95, 95
+(got 100, 100, 100, 100); L 97, 51, 34, 35 (got 100, 49.69, 33.54, 32.96); LF 97, 85, 70, 60 (got 100, 100, 100,
+32.78). I was too cautious about the loop on TOGGLE and COUNT3 and too hopeful on SHELL.
+What the result decides: rule 2. H passes and F fails: the limit is real, and this loop does not train as built on
+SHELL. The declared revision is not allowed: on seed 1 LF scores 50.78% on beats 1-32 of SHELL (80% asked) and its
+loss went from 0.8660 at update 1,500 to 0.8573 at 2,000, a fall of 1.00% (more than 5% asked; losses read from the
+result files on the rented machine). So nothing is run again under these marks. A follow-up on why the loop missed
+SHELL gets its own registration.
+Write-up: results/circuit_state/README.md, with a picture.

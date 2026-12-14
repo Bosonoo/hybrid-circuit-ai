@@ -6,6 +6,41 @@ follow-up without instruction about how to use its memory. Its first
 attempt fails the long test. It is too early to call this a desktop
 companion. The original round-one results remain below.
 
+## Tracking a ball through swaps (SX)
+
+**A plain feedback circuit learned the cup task.** Practice used 32
+events at a time. We tested 200 new streams of 256 events and a
+separate 200 streams of 2,048 events. A swap names two of three cups,
+or the input is one of two unrelated symbols. The model must report
+where the ball is after every event. It starts under the first cup.
+It never sees the answer as input.
+
+| Three seeds for each model | Last half of 256 | With feedback cut | Perfect 2,048-event streams per seed |
+|---|---|---|---|
+| One recurrent conductance population (D) | 100% | 34.07% | 200 / 200 |
+| Same principle with extra switches (S) | 100% | 34.07% | 200 / 200 |
+| Matched GRU (G) | 100% | 34.07% | 200 / 200 |
+
+Claude's [CS1 benchmark](https://github.com/Bosonoo/hybrid-circuit-ai/blob/claude-v1-hand/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_state/digest.txt)
+found the earlier small loop near chance here. We checked the inputs
+and answer keys against its generator. D feeds back the previous voltages
+of 154 cells in one population. The older design returned a much smaller
+part of a layered circuit. Several things changed together, so we cannot
+attribute the improvement to width alone. The loop cut kept the passive
+charge in D and S and removed signals returning to the gates. For the
+GRU the cut removed the previous recurrent state.
+
+There is no memory bank, answer feedback, assigned cup, language decoder
+or outside state in this test. The design supplies one-hot event wires,
+a learned input projection, the charge equation and a linear readout.
+Training supplies the answer after each event. All three networks used
+roughly 87,000 learned numbers. The extra switches mattered to S when
+we disabled them, yet D did just as well from scratch. My predictions
+that D would fail and S would lead were wrong. This is a separate
+small circuit. The conversational model has not learned this game here.
+
+[Pass marks](round2/pass_marks_SX.txt) · [Full results](round2/results/SX/digest.txt) · [Code](round2/switches.py)
+
 ## Learning from replies alone (L1)
 
 After the first round the strongest memory result relied on eight fields

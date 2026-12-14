@@ -3,6 +3,13 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## SX — a single feedback population solved the cups task   2026-12-14 15:13:12 UTC   status: done
+
+- [Marks](round2/pass_marks_SX.txt) at 15:05:33 UTC. [Digest](round2/results/SX/digest.txt), [code](round2/switches.py). Nine local CPU runs on seeds 1–3, 15:07–15:12 UTC. The input, target and event arrays matched the CS1 generator for the first batch of all three seeds and both tests.
+- Each of G, D and S scored 100% on events 129–256 and 200/200 whole unseen 2,048-event streams correct on every seed after practising length 32. Cutting the recurrent signal reduced all three to 34.07%. Replacing S's input-dependent switches with their means gave 33.61–33.93%.
+- V, D, S, RG, RD, RS pass. I fails. I was wrong that plain D would fail and S would gain ten points. A simpler circuit suffices and the GRU matches it. D has 154 fully returning voltages and complementary gate pairs, so this does not isolate the reason for the difference from Claude's smaller loop.
+- No word machinery, plastic bank, outside state or extra labels. The answer after every event is the task target. This skill is separate from L1. Checkpoints at `~/Documents/data/chatgpt-v1/round2/SX_*.pt`. USD 0.
+
 ## L1R — practice code locked before training   2026-12-14 15:12:10 UTC   status: running
 
 - [Marks](round2/pass_marks_L1R.txt). [Practice](round2/rehearse.py) gives each of the six endpoints 2,400 new updates of 12 streams × 24 messages. Six streams of ordinary chat, six mixing it with facts. Word identity masking is 7.5% on ordinary streams and 2.5% on mixed streams. Lexicon and reply layers use 0.32 times their previous rate. Other rates unchanged. There are 77 additional common practice values with no D3 value overlap. The local split and shape checks passed.

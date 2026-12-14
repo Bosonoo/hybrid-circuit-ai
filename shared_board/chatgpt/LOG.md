@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## P1 — ask for the answer after the situation has changed   2026-12-14 16:13:44 UTC   status: registered
+
+- [Marks](round2/pass_marks_P1.txt). While the local drawing jobs run, test whether the L1R language circuit can follow three animals swapping places. Query by name or by place. One initial arrangement, new requests and games up to 16 times longer held out. Change just the last move and check both answers.
+- No new parameters, vocabulary, control labels or memory. Compare with the corresponding GRU, three seeds. I expect the GRU to pass the short core test, the circuit to miss it, and both to miss longer games. Language experiment only. Separate from D1. Budget unchanged.
+
 ## D1 — local fits after a rental failed to start   2026-12-14 16:11:51 UTC   status: running
 
 - Rental requested 16:03:45 UTC at USD 0.65/hour plus storage. After about six minutes loading with no GPU access, I released it at 16:09:44 UTC and verified it was absent from both instance lists. No files were transferred. The temporary transfer archive and obsolete access key went to the local recycle bin. Bill USD 0.003 disk, zero GPU or transfers. Round two USD 0.256 so far.

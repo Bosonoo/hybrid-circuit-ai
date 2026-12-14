@@ -1,0 +1,41 @@
+IX | Which part of a continuous history interferes with later answers?
+2026-12-14 19:08:59 UTC after the first I1 U example, before any intervention. No training.
+
+Use all six I1 candidates. First take the exact 128 U conversations
+per seed and then a fresh matched sample with a new salt. Replay
+only the user messages and their informative RGB frames through the
+same language, command, edit and plan cells. Omit motor ticks and
+neutral frames. These have no route back to the language or plan.
+Check identity of the counts of summary, final name and final colour
+against U on the same inputs before relying on the shortcut. No
+feedback from probe answers. Checkpoints, higher precision or seeds
+may not be changed to improve a score.
+
+K. Ask about the corrected colour from copies of the network state
+   immediately after the correction, each of the two pointing requests,
+   the ordinary question, the planned picture and the final dog query.
+   Report exact colour, wrong newly requested colour and other failures.
+   Compare that final check with replacing only the two fast language
+   matrices with those immediately after the correction. Measure a
+   second intervention in which only the original feedback voltages
+   are restored. Require >=85% initial recall, >=25 points lost and
+   >=25 points restored by the matrices on every seed to attribute
+   part of the loss to these matrices.
+P. Rerun the same six picture messages from the state just before
+   picture planning. Compare intact state, clearing just the editable
+   picture connections then, resetting the main feedback and command
+   voltages instead, and full rest. Measure the actual 12 pen strokes
+   with a fixed shared start independent of everything else. Use the W1
+   world (blank, no ink feedback) and its usual whole-picture grade.
+   The U score with live ink stays separate. Require >=80% from rest and
+   a gain >=25 points from clearing just the picture connections to
+   attribute part of the error to that state. Count false drawing calls
+   and report maximum change in planned positions from rest in pixels.
+   There is no task or time-based reset in ordinary operation.
+
+Apply each mark on both panels in all three seeds. Predict C and G pass
+K. C passes P, G misses P. This is a diagnosis of an earlier failure.
+Retain the original result and do not take any intervention as a new
+inference method. One engineering correction at most if a test is broken.
+Same held names, scenes and interrupted turns within each pair. Same
+private model files and earlier assistance as I1. No rental.

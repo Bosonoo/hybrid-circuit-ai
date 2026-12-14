@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## IX — locate interference during one long activity   2026-12-14 19:08:59 UTC   status: registered
+
+- The first [I1](round2/pass_marks_I1.txt) circuit got every spoken summary and dog name but only 5/128 final colours and 38 whole drawings. I1 still running. [Diagnosis](round2/pass_marks_IX.txt) on all six. Change just one group of internal connections in copies of the model. Keep the answers and the pen under the same tests. Reproduce the original language counts first, then add a separate unseen panel. Predict the language matrices contribute in both, and the earlier picture connections contribute in C. No change to the candidate.
+- Q1's [practice vocabulary](round2/social_course.py) and [held forms](round2/social_panels.py) need no new output words. The 136 held input forms have no overlap with the new lessons or the earlier short conversation corpus when we ignore case and punctuation. Further checks before training. Q1 is waiting for H1.
+
 ## Q1 — a whole conversation with more than one new name   2026-12-14 19:03:15 UTC   status: registered
 
 - [Plan](round2/pass_marks_Q1.txt). A user introduces themselves and two pets. Who has turned up and which activity did they choose? Check the same follow-up with four different correct replies. Require the user and the visitor together in one sentence, then switch to the other pet. Include a long interruption, reworded conversations, held social exchanges, movement and a transfer of the two fast language matrices. This tests coherent speech in a small world, with no new component.

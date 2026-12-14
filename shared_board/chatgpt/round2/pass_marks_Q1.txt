@@ -1,0 +1,89 @@
+Q1 | Can it hold a friendly exchange and bring two names together?
+2026-12-14 19:03:06 UTC before making new lessons or measuring any Q1 exchange. I1 underway.
+
+Why
+An older follow-up can pass if it merely names the topic. The first
+unfiltered F1R greetings include "Good your afternoon!" and "I am
+you." A useful reply must make sense in the particular conversation.
+Here the speaker has to remember who is visiting, greet two people
+or animals by different new names in one sentence, propose an activity
+and include the right companion in it on request. A fixed set of
+possible social replies makes these checks repeatable. They are
+only a first step toward a real conversation.
+
+Selection and assistance
+Use the end of H1 (H1R if used) in all seeds of both arms, regardless
+of the scores. Keep its existing architecture and earlier practice
+assistance, including two general spelling sources. One network, one
+state. No external dialogue history, social parser, answer selection,
+invented names as output vocabulary entries, extra address, slot or
+mechanism for combining answers. Do not tell it which name to read or
+when to switch. Give the existing words-only dictionary any missing
+ordinary words required by the training replies, disclose the additions.
+Train on full replies, no new labels. Retain earlier movement practice
+as needed. Use synthetic conversations, earlier lessons and no downloads.
+Never include the old eight withheld small-talk prompts as practice.
+
+Same number of updates, examples and curriculum on both arms within
+each seed. Require active and total parameter counts within 1%.
+Final checkpoint of seeds 1, 2, 3. One declared Q1 revision at most.
+Lock exact practice schedule, generation and challenge before fitting.
+Compare to all six incoming endpoints on the same new conversations,
+before any Q1 practice. No development scores on the evaluation forms.
+
+Tests
+Multiple conversational histories with a greeting, the user's
+introduction, two pets, which pet came to visit, talking to both
+visitor and user, choosing a shared activity, a follow-up about the
+present pet, another about the other pet, a later question and goodbye.
+The speaker may invite the user to choose. Its subsequent replies must
+refer to the choice the user made. No previous answer primed or fed back.
+All messages shown to the model come from the simulated user. Measure
+exact English sentences, including the end of reply. Also show full
+first examples in both arms. Leave novel names out of every practice set.
+Vary the order, interruptions and wordings. On the main test panels use
+>=128 sets of four histories per seed. The pet present and activity
+each have two alternatives per set, crossed. The other user messages and
+the physical setting are identical within the set. Across sets use at
+least four activities. Balance the pet and activity combinations. Check
+literal values, the action word and the full answer. Check actual
+quiet behaviour on a blank display.
+
+Marks apply to every seed. Wall-clock time and predictions before any run.
+F. Familiar wording with new names and new conversations. At least 90%
+   each for the exact two-name greeting, including the present pet in
+   the right activity, adding the other, recalling the visitor, and the
+   correct farewell. At least 80% of histories with ALL scored turns
+   exactly right, and at least 65% of sets with all four histories right.
+B. Same, on new reserved ways to say each part. Same marks. Every name
+   unique to one set and absent from practice. A held-out template is
+   not an independent human test.
+L. After the activity choice, interrupt with 24 unrelated user turns,
+   making a longer exchange than practice. Use familiar forms and new
+   values. Same follow-up, other, recall and farewell marks, >=70% all
+   four of those exact per history. Do not score the unscripted fillers
+   as correct by default. Publish a complete example.
+A. Just before the two-name greeting, exchange the two fast language
+   matrices with another set with the same pet present and different
+   names. Change nothing else. Require F and >=80% donor greetings and
+   >=60 points drop against the original. Erase these matrices and
+   require >=60 points drop as well. This control never runs in normal use.
+C. Separate social check on held greetings, ordinary short statements
+   and requests across >=16 meanings. Hand-authored, multiple human
+   formulations per meaning. >=80% complete and exact expected replies.
+   Report all eight old small-talk outputs too, without a new grade
+   on those known examples. Do not train the test sentences.
+Q. At least 98% of measured non-drawing turns in F and B with neither
+   movement nor contact over 60 ticks. Report any early ink.
+R. Repeat H1 D, S and U, I1 U, ordinary paired M2, T1, familiar
+   30-turn memory, F1 P, J1 named and M1R new. No more than 3 points
+   loss since the incoming model in M2 paired, T1 and J1 named.
+   No more than 5 points loss each in the corresponding H1 joint
+   and unknown counts, I1 complete count, all eight, P pairs and
+   whole pictures. No change to earlier grades. The new tests are
+   for a distinct ability, not an extra chance to pass the old tests.
+
+Expect neither incoming model to pass F. After training I predict C
+and G pass F and A. Both miss B, C, Q and R. G passes L and C misses L.
+There is no general conversation or intelligence claim attached to
+a pass. Publish every incorrect prediction and the denominators.

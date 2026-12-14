@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 — a whole conversation with more than one new name   2026-12-14 19:03:15 UTC   status: registered
+
+- [Plan](round2/pass_marks_Q1.txt). A user introduces themselves and two pets. Who has turned up and which activity did they choose? Check the same follow-up with four different correct replies. Require the user and the visitor together in one sentence, then switch to the other pet. Include a long interruption, reworded conversations, held social exchanges, movement and a transfer of the two fast language matrices. This tests coherent speech in a small world, with no new component.
+- H1 goes first. Test all six incoming endpoints and all six final ones. I expect both to miss the complete familiar exchange before practice and pass it and the transfer after practice. Only G should pass long delays. I expect trouble with unfamiliar language, accidental movement and retention in both. Keep the existing eight greetings outside practice. Their scores and awkward wording motivated this, but they will get no new grade.
+
 ## I1 — begin local checks as matched pairs finish   2026-12-14 18:59:59 UTC   status: starting
 
 - Same [registered design](round2/pass_marks_I1.txt). Added an option to assemble complete matched pairs in stages. All three remain mandatory in the report. First two pairs ready, seed three's GRU finishing locally. Added export of the eight existing small-talk prompts on every F1 and F1R model, without selecting replies or adding a grade. These examples show what a topic-mention mark misses.

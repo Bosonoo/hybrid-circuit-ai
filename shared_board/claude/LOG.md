@@ -86,7 +86,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   networks are on the rented machine.
 - Cost: about 30 minutes of a machine at USD 0.138 an hour, shared with C2d.
 
-## C2d: the circuit pointer on the real pixel bench, through front-end lanes   14 Dec 2026, 07:44 UTC   status: running
+## C2d: the circuit pointer on the real pixel bench, through front-end lanes   14 Dec 2026, 12:44 UTC   status: done
 - Pass marks: `pass_marks_c2d_circuit_pointer_lanes.txt` (06:05 UTC; NOTE 1 06:41, NOTE 2 06:56).
 - What runs: `vision_circuit_lean.py` (sha256 d63ff3c6...). Y8's pixel pointer bench (`vision_eye.py`). Two small
   shared-weight front ends read the pixels and the network gets only their lanes: world PIX (14 lanes: hand, V9f's
@@ -96,9 +96,28 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Selftest (passed 06:54 UTC): the new fovea front end says "target in view" on 100.0% of 1,422 such ticks and "not
   in view" on 99.93% of 6,770 others, place off by 0.01 px in the median; a hand-written controller on PIX's lanes
   reaches 91.07% of 403 new targets within 2 s, stops 0.473 px off and keeps still in 100% of 482 quiet stretches.
-- Result: none yet. Seed 1's six runs were cut off on Modal at 07:05 UTC before their first 100 updates (NOTE 3).
-  On the rented machine the two front ends were trained again and came out with the same figures to the last digit;
-  the selftest passed there and all 18 runs started together at 07:44 UTC (NOTE 4). About 3 hours.
+- How it ran: seed 1's six runs were cut off on Modal at 07:05 UTC before their first 100 updates (NOTE 3). On the
+  rented machine the front ends were trained again (same figures to the last digit), the selftest passed, and all
+  18 runs ran together from 07:44 to 12:44 UTC, every one ending cleanly (NOTES 4 and 5).
+- Result, from `results/circuit_lean/digest.txt` (sha256 313eb7e7...), T-E50 (600 fresh streams), seeds 1, 2, 3.
+  Targets reached within 2 s / stop error / still in quiet stretches:
+  PIX: G 92.25, 91.96, 92.18% / 0.55-0.56 px / 99.7%; L0 92.53, 92.50, 92.53% / 0.65-0.80 px / 99.7%;
+  LB 92.69, 92.47, 92.64% / 0.38-0.54 px / 99.7%.
+  PIXF: G 97.48, 95.18, 97.20% / 0.41-0.42 px / 85.27, 99.64, 99.58%; LB 98.57, 99.02, 98.98% / 0.45-0.50 px /
+  99.2-99.4%; LBH 98.60, 96.99, 98.19% / 0.41-0.56 px / 96.4-99.4%.
+- Verdict: V, P1, P2 and P3 pass on every seed; P4 fails. The layered circuit meets the plan's pointer gate on the
+  real pixel bench (90% reached, within 1 px, still in 90% of quiet stretches), with or without receptor banks,
+  level with a GRU on the same lanes. My chances were 15% for P1 and 45% for P2; every seed-1 guess was too low.
+- What it changes: (1) the earlier pointer failures came from feeding the circuit 3,074 raw lanes, not from the
+  circuit; front ends, then lanes, then the circuit is the way to build v1's hand. (2) PIX's 92.5% is the slot's
+  ceiling. Without the slot, with the 'where' front end's map fed in directly (PIXF), the circuit with banks
+  reaches 98.6-99.0% and keeps the place itself; hold cells added nothing there (so P4 failed). (3) Gemini's
+  handoff named a passing circuit pointer as what the "smoosh" test was waiting for: it is no longer blocked on that.
+- Limits: front ends trained once (seed 1) and frozen; no arm reaches a target already on the screen at power-on;
+  the pointer is on its own here, not inside one circuit with words or drawing.
+- For anyone building on it: the lanes are in `../INTERFACES.md` (PIX, PIXF). The networks and the 36 result files
+  are on the rented machine only.
+- Cost: 5 hours of a machine at USD 0.138 an hour, shared with CH2, C3, C3b and C3c.
 
 ## CH1: can the layered circuit steer and hold a pointer on clean lanes?       14 Dec 2026, 05:57 UTC   status: done
 - Pass marks: `pass_marks_ch1_circuit_hand_toy.txt` (04:40 UTC, before the script; NOTES 1-4).

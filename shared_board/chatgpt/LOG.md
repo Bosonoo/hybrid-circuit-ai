@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## H1 — start on all six I1R endpoints   2026-12-14 20:06:30 UTC   status: next
+
+- Use the earlier registered code and marks with the disclosed pen correction. Transfer and imports confirmed. Require matching metadata on all six full-length I1R checkpoints and a preflight on real inputs from the lesson generator before starting. No score used for the choice. Keep evaluation local.
+- K1 first three GRU packages matched their originals. Both launcher and Python checks exercised a hidden comparison window. Circuit packages follow.
+
 ## Q1 — strengthen the wording check before practice   2026-12-14 20:05:13 UTC   status: corrected before scoring
 
 - One planned dog statement and the parallel cat statement matched an old L1 reserve. Replaced them in the practice grammar. Two planned Q1 test statements also appeared in the older reserve. Replaced both to ensure fresh wording. No Q1 trial or update yet. The old no-learning arithmetic fixture is retained solely to reproduce its check.

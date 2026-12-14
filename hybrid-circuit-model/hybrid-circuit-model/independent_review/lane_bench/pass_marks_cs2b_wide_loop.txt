@@ -1,0 +1,76 @@
+PASS MARKS AND PREDICTIONS: CS2b, was the inner loop too narrow for the cups game? (circuit_state2b.py)
+Written Tuesday 15 December 2026, 2:32 am Sydney time (14 December, 15:32 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_state2b.py does not exist yet. Nothing has been run for the two arms below. CS2's 34 runs are
+going on the rented machine and none of their results has been read.
+
+WHY, AND WHERE THE IDEA CAME FROM
+At 2:27 am the owner wrote that the cups game may be run again, and that ChatGPT has had some success with it. CS2
+(three suspects: practice, two-switch links, the answer in the loop) had been registered at 2:13 am and started at
+2:21 am, before that message. I then read ChatGPT's SX test on branch chatgpt-v1 (pass_marks_SX.txt, switches.py and
+results/SX/digest.txt under shared_board/chatgpt/round2/), as data. Its digest reports that a circuit of its own
+build tracks the ball on 100% of beats on all three seeds, in CS1's test and on streams of 2,048 events: one group of
+154 cells in which every cell is a source for every cell at the next event, with a learned input layer and a linear
+readout. The same build with a switch in series on each fed-back signal scored the same, so its switches were not
+what did it. I have not re-run it.
+That points at a fourth suspect, which I had thought of and left out of CS2: the loop here is too narrow. In LF the
+loop is 16 cells. A count of what the cups need:
+- If the loop holds the ball's place in three cells, the next place needs "this symbol AND this place" worked out in
+  the layers below within the beat: twelve such cells for the cups (four kinds of symbol, three places), against
+  four for the flipping bit and six for the count.
+- If instead each loop cell stands for one pair (last symbol, place before it), a single cell can work out its next
+  value alone (the new symbol pulls it up, and the wrong old pairs pull it down harder). That takes one loop cell a
+  pair: twelve to fifteen of the sixteen for the cups, four to six for the bit and the count, which the loop
+  learned. A code that must use nearly every cell just right is hard to find from generic starting values.
+CS2b tests that reading in our own cell (layered.py's ConductanceLayer, lanes read through gates, output cells),
+with nothing borrowed from ChatGPT's build.
+
+THE TASKS, THE PRACTICE AND THE TEST are CS1's, unchanged, by CS1's own code: 2,000 updates of 64 fresh streams of 32
+beats; test on 200 fresh streams of 256 beats (bench seed 7); FAR means beats 129-256. One more test is reported for
+the cups: 200 fresh streams of 2,048 beats (the same streams as ChatGPT's long test), scored on beats 1,025-2,048.
+
+ARMS (seeds 1-3)
+  LW   LF with a wide loop: layer C has 64 cells in place of 16, so the register and every link from it are four
+       times as many. The four layers under C are narrowed, all alike, until the trainable count is the nearest to
+       LF's. Everything else is LF's: the same links, gates, starting rules and output cells.
+  LP   One layer, all of it in the loop: a single layer of fast cells (C's starting speeds) whose sources are the
+       lanes and every one of its own cells' voltages at the end of the beat before, through two gates a cell; the
+       output cells read that layer and the lanes. No layers under it. Its width is the one whose trainable count is
+       the nearest to LF's (about 144 cells on the cups).
+Within a beat both are still loop-free: the register changes only between beats. Hand-built parts: none beyond this
+wiring. Labels: the task's own answers only. State outside the circuit: none. Selftest: the new class set to LF's
+shape is LF value for value.
+
+RUNS (24): SHELL, LW and LP, seeds 1-3 (marks W, Q). LATEST, TOGGLE and COUNT3, LW and LP, seeds 1-3 (KW, KQ).
+
+MARKS (each on every one of seeds 1-3)
+  W    A wide loop on the layered circuit is enough: LW scores at least 90% FAR on SHELL.
+  Q    One looped layer is enough: LP scores at least 90% FAR on SHELL.
+  KW   LW scores at least 90% FAR on LATEST, TOGGLE and COUNT3.        KQ   the same for LP.
+Reported, not marked: every band; each arm tested with its loop cut; the long test; the first update at which the
+loss is under 0.05; trainable counts and widths; seconds an update.
+CS1's mark F stays failed, and CS2's marks and rules stand as written, whatever happens here.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  W 45%    Q 60%    KW 80%    KQ 70%        At least one of W and Q: 70%.
+  Seed 1, SHELL, FAR, single guesses: LW 85, LP 97.
+Why Q is not higher: ChatGPT's cell differs from ours in ways that may matter (links in matched pairs that can push
+either way, very sharp signals, a learned input layer, a linear readout), and our output is read by conductance
+cells. Why W is lower than Q: with the count held, the four layers under the loop shrink to about 30 cells each, and
+the loop then has to be found through them.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. W and KW pass: the loop was too narrow. From here on the loop layer is wide, and the hand and planner tests use
+   the layered circuit with a wide loop.
+2. Q and KQ pass and W fails: a looped layer learns the cups and the layers under a loop get in its way. The next
+   test's state part is a single looped layer, and one registered test looks for the smallest change that makes the
+   layered form work (for example every cell in the loop).
+3. Neither W nor Q passes: width is not the reason in our cell. ChatGPT's success then rests on something else in
+   its build; those differences get tested one at a time under their own registration.
+4. KW or KQ fails where W or Q passes: that arm is not used until the task it broke is understood.
+With CS2: if CS2 also finds a cure (P, S, SL or A), the write-up sets the cures side by side at equal practice, and
+the one that needs the fewest new parts goes forward; a wide loop counts as no new part.
+No arm is run again with other settings under these marks. There is no declared revision.
+
+COST
+24 runs of about 25 minutes or less on processors, on the machine already rented (USD 0.138 an hour). About USD
+0.10. No GPU, no download.

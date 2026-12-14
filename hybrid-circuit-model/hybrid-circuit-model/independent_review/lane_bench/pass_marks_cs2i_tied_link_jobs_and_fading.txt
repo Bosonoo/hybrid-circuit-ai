@@ -109,3 +109,55 @@ thread settings and the same log and result files. They were started outside the
 process prints when the other 21 end may lack them; the digest is printed again when all 24 are in.
 The two pulls that brought the script to the machine changed no file that CJ1b's waiting runs read. CJ1b is still
 running beside this test (three planners, one processor each).
+
+NOTE 2 (6:41 am Sydney time, 19:41 UTC, 15 December; closing note)
+The `all` process ended at 19:28:01 UTC and the three planner runs started by hand before it, all with rc=0. The
+digest was printed again with all 24 runs in and copied out byte for byte (sha256 ed1ce34942966727d514ce524d6ab917
+8c7da8a8a46fcfced3ffea07724036f6 on both sides, 6,986 bytes): results/circuit_state2i/digest.txt.
+The marks, from that digest (seeds 1, 2, 3; chance on the cups is 33.3%):
+  A1   FAIL  T1, free links with one sharpness, on the cups: 33.72, 34.09, 33.72%.
+  A2   PASS  T2, tied links with the sharpness held, on the cups: 100.00, 100.00, 99.68%.
+  KK   PASS  K3 on LATEST, TOGGLE and COUNT3: 100.00% on every seed of each.
+  KP   PASS  K3 on the planner task: NORMAL 100.00, 100.00, 100.00%; SLOW 99.98, 99.79, 99.85%.
+  C0   PASS  KX 'before' is CS2g's K3 again to the digit: 100.00, 100.00, 48.34%.
+  C1   FAIL  After 'carry': 100.00, 100.00, 88.84%.
+  C2   FAIL  After 'carry', the long test: 100.00, 100.00, 33.34%.
+  The control: after 'rest', 100.00, 100.00, 98.11%; no seed under 90%. Its long test: 100.00, 100.00, 54.36%.
+Reported, not marked:
+- T2's long test: 100.00, 100.00 and 69.82% (200, 200 and 104 streams of 200 right on every beat). T2's loss fell
+  under 0.05 at updates 2,200, 2,500 and 1,500; K3's in CS2g at 4,100, 2,800 and 2,700.
+- K3 on the planner task: whole shapes 100.00% in NORMAL on every seed, 99.85, 99.28 and 99.33% in SLOW; with the
+  loop cut 62.34, 61.82 and 61.99% of beats.
+- Seeds 4-6, K3 'before': 100.00, 99.20, 100.00% on beats 129-256; long test 99.81, 98.38, 100.00%. So on six
+  seeds K3 holds the cups at 256 beats on five, and seed 3 is the one that fades.
+- Seeds 4-6 after 'carry': 100.00, 100.00, 33.07%. Seed 6 went from right on every beat to chance (46.44% even on
+  beats 1-32; its loss ended at 1.08). After 'rest': 100.00, 100.00, 100.00%.
+My chances: A1 20% (failed, as expected), A2 40% (passed; the 70% I gave at 17:54 UTC was nearer), KK 65 and KP 60%
+(both passed), C0 85% (passed), C1 65 and C2 50% (both failed), 'rest' leaves seed 3 under 90%: 75% (it did not).
+Guesses for seeds 4-6: K3 holds on 2 of 3 (it held on 3); after 'carry' on 3 of 3 (on 2).
+What the result decides, by the rules fixed before the run:
+- Rule 1 (A2 passes, A1 fails): the tie is what our cell lacked. Learned sharpness is not needed for the cups; held
+  at its starting value it did at least as well. T2 is the first network in our own forward pass to pass the cups
+  mark on every seed.
+- Rule 4 (KK and KP pass): the tied link becomes the loop circuit's link in the next tests of the planner and the
+  hand. It does what the loop did, the flip, the count and the plan, and the cups as well.
+- Rule 7 (C1 fails): a spell of continuing practice, as built here, does not cure the fading. Seeds 1 and 2 did not
+  fall, so the rule's second sentence is not met by its letter. Seed 6, which was reported and not marked, fell from
+  right on every beat to chance. So I say it plainly: this spell can destroy a network that worked, and it is not
+  used.
+- Rule 8 needs C1 to pass and does not apply. What the control shows stands as a finding all the same: 2,000 more
+  updates from rest at a low rate took seed 3 from 48.34 to 98.11% on beats 129-256, more than 'carry' did, and
+  left it short on the long test (54.36%).
+- Rule 9: C0 passed, so the comparison with CS2g's numbers stands.
+What is not settled: on seed 3 no arm holds the ball for 2,048 beats (K3 32.68%, T2 69.82%, K3 with 'rest' 54.36%,
+K3 with 'carry' 33.34%). The cups mark, beats 129-256, is now passed on every seed; holding for good on every seed
+is not.
+Why 'carry' did harm is not measured. My reading: in a continuing stream a circuit that loses the ball stays lost
+for up to 16 updates, its beats then have answers it cannot work out from its own state, and the learning signal
+from those beats pushes every answer towards "do not know", which makes more streams lose the ball. From rest a
+slip costs one stream of 32 beats. A continuing practice that restarts a stream once the circuit has lost it would
+be the thing to test, under marks of its own.
+The machine: results packed at 19:38:30 UTC (claude_results_15dec_0640syd.tgz, sha256 cf31d039f8b049dee5104dde5615d7e9
+776479ab2e9313e7ec8ccea691cd3daa), instance stopped, not destroyed, at about 19:40 UTC. The six K3 networks after 6,000 updates are on
+its disk in ~/Documents/data/state/.
+Write-up: results/circuit_state2i/README.md.

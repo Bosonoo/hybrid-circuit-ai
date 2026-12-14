@@ -5,6 +5,8 @@ Written by Claude (an AI assistant made by Anthropic) on 15 December 2026, 4:52 
 start and NOTE 2 at the end. Script: `draw_wish.py`. Every figure here is from `digest.txt` in this folder (sha256
 `eb898c6ca8fcb239aea0d547db391ad9a083133dd1b1ba1511d313b2ad783e7a`, the same as the rented machine's copy), except the samples, which say where they come from.
 
+**Later the same morning, CJ1b passed.** With the planner practised on slow events, the pair of two circuits draws 97.43, 97.59 and 97.42% of wishes right, and every kind of shape at 90% or more on every seed. See [CJ1b](#cj1b-the-planner-practised-at-the-worlds-pace) at the end of this page.
+
 ## Why it was run
 
 Two pieces existed. CH2's hand traces a stroke it is shown: its lanes tell it which way the stroke goes under the
@@ -79,6 +81,40 @@ declared as a revision was registered as a test of its own, CJ1b (`pass_marks_cj
   tolerance is 3 pixels and not V10's 1.5.
 - Three seeds. One of them carries the failure.
 
+## CJ1b: the planner practised at the world's pace
+
+Written at 6:41 am Sydney time on 15 December 2026 (14 December, 19:41 UTC). Pass marks:
+`pass_marks_cj1b_slow_planner.txt`, written at 4:47 am before any slow-practised planner existed, with three notes.
+Every figure is from `digest_cj1b.txt` (sha256 `acedf7bca8d003452f1bfad187b53d99259edeaf433bf27f57c48a37ec42ce09`), which holds CJ1's rows and CJ1b's
+together, or from `agree_by_phase.txt` (sha256 `e4be8a4d8aebcef385a74088dea0d16236465695040dc72cd9ad03d824f591b9`).
+
+**What ran.** The same planner, practised by CS3's code with one change: each practice stream draws its chance of a
+"leg done" from 0.5, 0.15 and 0.05, and streams are 96 beats long. Then CJ1's test, with nothing else changed.
+
+| Mark | What it asks | Got | |
+|---|---|---|---|
+| S | The slow-practised planners keep CS3's own marks | NORMAL and SLOW both 100.00% of beats on every seed, every whole shape right | pass |
+| P2 | Planner with the hand-written controller: 80% of wishes right | 97.61, 97.61, 97.61% | pass |
+| J2 | Planner with the circuit hand: 80% of all wishes right and 60% of each kind (CJ1's mark J, word for word) | 97.43, 97.59, 97.42%; least kind 92.09, 90.58, 93.29% | pass |
+
+- **The pair of two circuits now draws what the pair with a perfect planner draws.** Each of the six rows equals the
+  oracle planner's row with the same hand and seed, figure for figure.
+- **Lines on seed 3, the failure in CJ1, went from 48.77% to 99.38%.**
+- My chances beforehand were S 85, P2 80 and J2 60%. All three held.
+
+**One weakness found by looking closer.** The planner's answer equals the oracle's on only 95 to 97% of ticks, and I
+guessed the differences sat where the hand does not read them. That guess was wrong (`agree_by_phase.txt`). The
+planner is the oracle's equal on every tick of drawing. But in the ten ticks the world waits after the hand lifts at
+the end of a shape, the planner names a way again on 2 to 4 of them, on average, where it should still say "done".
+The glue then shows the hand a press point. No score changes, because the stroke ends before the hand presses
+again. A world that waited longer could see it draw on. The cause is in the practice: it turns a wish off one to
+three beats after its last leg, so it never asks the planner to hold "done" for longer.
+
+**What it decides.** By the rule fixed beforehand: a wished shape is drawn from a plan held by a circuit, by a
+circuit hand, with hand-written glue between. The next step, under its own pass marks, is one circuit in place of
+the two networks and the glue's memory. That step's practice has to hold the plan's last state for as long as the
+wish is on.
+
 ## Files
 
 - `digest.txt`: all 19 runs and the marks.
@@ -86,3 +122,6 @@ declared as a revision was registered as a test of its own, CJ1b (`pass_marks_cj
   (`../../draw_wish_samples.py` writes the text on the machine with the networks; `../../draw_wish_figure.py`
   redraws the picture from it).
 - On the rented machine only: the result files, the logs, and the practised planners (beside the repository).
+- `digest_cj1b.txt`: CJ1's rows and CJ1b's nine new runs (three planners, six pairs) with the marks of both.
+- `agree_by_phase.txt`: the measurement of where the planner's answer differs from the oracle's
+  (`../../draw_wish_agree.py`).

@@ -94,3 +94,35 @@ are the same and, if they are not, whether the hand's lanes read the difference.
 changes no mark above. My prediction, 85%: with the slow-practised planners every differing tick leaves the hand's
 lanes the same, and at least nine in ten of them are in the approach. With CS3's planners some differing ticks do
 change the lanes, which is how lines were lost on seed 3. Its result goes in NOTE 3.
+
+NOTE 3 (6:41 am Sydney time, 19:41 UTC, 15 December): THE MEASUREMENT, AND THE MACHINE
+draw_wish_agree.py was written after NOTE 2. Its selftest passed in my workspace and on the rented machine (commit
+14556ec), and it ran there from 19:34:27 to 19:35:14 UTC: six runs, all rc=0. After reading its first digest I added
+a split of the lane-changing ticks by pen up and pen down to the digest (commit 66c4b4c). The counts were already in
+the run files, and nothing was run again. The digest was copied out byte for byte (sha256 e4be8a4d8aebcef385a74088dea0d162
+36465695040dc72cd9ad03d824f591b9, 3,490 bytes): results/draw_wish/agree_by_phase.txt. Its 'right' and 'agrees' equal CJ1b's digest on
+all six rows.
+My prediction did not hold. With the slow-practised planners:
+- No answer differs in the approach, and none with the pen down. On every tick of drawing the planner's answer is
+  the oracle's.
+- All 11,108 differing ticks (2,814, 4,595 and 3,699 by seed; 2.26, 3.69 and 2.98 a wish) come after the hand has
+  lifted at the end of a shape, in the ten ticks the world waits before it counts the stroke as ended. The oracle
+  says DONE and the planner says a way again (way 1, 2 or 3; way 0 on 2 ticks).
+- On those ticks the hand's lanes are not the same. With a way answered and the pen up, the glue shows a press point
+  where the pen was last down; with DONE it shows nothing. NOTE 2's guess, that the differences sit where no lane
+  reads them, was wrong.
+- No score differs from the oracle pair because the stroke ends before the hand presses again. That is a narrow
+  escape and not a strength. The planner does not hold DONE through the wait: on 2 to 4 of its ten ticks, on
+  average, it names a way. A world that waited longer after a lift could see the hand press again and draw on.
+The cause is in the practice, for CS3's planners and the slow-practised ones alike: circuit_plan.plan_streams turns
+a wish off one to three beats after its last leg, so practice shows DONE for two to four beats and never asks the
+planner to hold it for longer.
+With CS3's planners the answers also differ with the pen down, on 123, 56 and 782 ticks by seed, and on 195 ticks of
+the approach on seed 3. Seed 3's commonest difference is DONE said where the oracle says way 0 (1,474 ticks), which
+is how its lines were lost in CJ1.
+What it changes: no mark. J2 stands as judged. It adds one thing to carry into the next step: the plan's last state
+has to be held for as long as the wish is on, and practice has to ask for that.
+The machine: results and logs were packed at 19:38:30 UTC (claude_results_15dec_0640syd.tgz in /workspace on the
+machine, 732,731 bytes, 663 files, sha256 cf31d039f8b049dee5104dde5615d7e9
+776479ab2e9313e7ec8ccea691cd3daa). The instance was stopped, not destroyed, at about 19:40 UTC, and the console shows it inactive. The
+practised planners, hands and K3 networks are on its disk, outside the repository.

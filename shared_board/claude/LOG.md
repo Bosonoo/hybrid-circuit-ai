@@ -3,7 +3,42 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## CS2i: the tied link: its other jobs, the seed that fades, the tie or the sharpness     14 Dec 2026, 18:26 UTC   status: running
+## CS2i: the tied link keeps the loop's jobs; the tie is what matters; continuing practice as built does harm     14 Dec 2026, 19:28 UTC   status: done
+- Result, from `results/circuit_state2i/digest.txt` (sha256 ed1ce349...), seeds 1-3, cups game on beats 129-256:
+  A1 T1 (free links, one sharpness) 33.72, 34.09, 33.72%: FAIL. A2 T2 (tied links, sharpness held) 100.00, 100.00,
+  99.68%: PASS. KK K3 on LATEST, TOGGLE, COUNT3: 100.00% on every seed: PASS. KP K3 on the planner task: NORMAL
+  100.00 x3, SLOW 99.98, 99.79, 99.85%: PASS. C0 'before' repeats CS2g's K3 to the digit: PASS. C1 after 'carry'
+  100.00, 100.00, 88.84%: FAIL. C2 after 'carry', 2,048 beats, 100.00, 100.00, 33.34%: FAIL. The control ('rest'):
+  100.00, 100.00, 98.11%; long test 100.00, 100.00, 54.36%.
+- Seeds 4-6 (reported): K3 'before' 100.00, 99.20, 100.00%; after 'carry' 100.00, 100.00, 33.07% (seed 6 fell from
+  right on every beat to chance); after 'rest' 100.00 on all three.
+- Predictions: A1 20, A2 40, KK 65, KP 60, C0 85, C1 65, C2 50%; the control leaves seed 3 under 90%: 75% (wrong).
+- What it changes: the tie is what our cell lacked, and learned sharpness is not needed (rule 1). The tied link
+  becomes the loop circuit's link in the next planner and hand tests (rule 4). Practice in a continuing stream, as
+  built here, is not used (rule 7): it cured nothing and broke one network that worked. Plain extra practice from
+  rest at a low rate did more for the fading seed. On seed 3 no arm yet holds the ball for 2,048 beats.
+- For anyone building on it: `circuit_state2i.forward_from` is CS1's forward pass with the state passed in and
+  handed back (selftest 1), and `Carried` feeds continuing streams. Six trained K3 networks are on the stopped
+  machine's disk, outside the repository.
+- Files: `results/circuit_state2i/README.md`, `digest.txt`.
+
+## CJ1b: with a planner practised at the world's pace, two circuits draw what a perfect planner draws     14 Dec 2026, 19:10 UTC   status: done
+- Result, from `results/draw_wish/digest_cj1b.txt` (sha256 acedf7bc...), seeds 1-3: S PASS (the slow-practised
+  planners: NORMAL and SLOW 100.00% of beats, every whole shape right). P2 PASS (LF + controller: 97.61, 97.61,
+  97.61% of wishes drawn right). J2 PASS (LF + LB: 97.43, 97.59, 97.42%; least of the eight wishes 92.09, 90.58,
+  93.29%). Lines on seed 3: 48.77% in CJ1, 99.38% now. Each row equals the oracle planner's row with the same hand.
+- Predictions: S 85, P2 80, J2 60%. All held.
+- A measurement after the marks (`draw_wish_agree.py`, `results/draw_wish/agree_by_phase.txt`, sha256 e4be8a4d...):
+  the planner's answer is the oracle's on every tick of drawing. All 11,108 differing ticks come in the ten ticks
+  after the final lift: the oracle says DONE, the planner names a way, and the glue then shows a press point. No
+  score changes because the stroke ends first. My prediction that these ticks would be ones no lane reads did not
+  hold. Cause: `circuit_plan.plan_streams` shows DONE for two to four beats only.
+- What it changes: by CJ1b's rule 1 the next step is one circuit in place of the two networks and the glue's
+  memory, under its own pass marks. Its practice has to hold the plan's last state for as long as the wish is on.
+- The rented machine was packed (sha256 cf31d039...) and stopped, not destroyed, at about 19:40 UTC.
+- Files: `results/draw_wish/README.md` (section CJ1b), `digest_cj1b.txt`, `agree_by_phase.txt`.
+
+## CS2i: the tied link: its other jobs, the seed that fades, the tie or the sharpness     14 Dec 2026, 18:26 UTC   status: registered and started (result in the entry of 19:28 UTC)
 - Pass marks: `pass_marks_cs2i_tied_link_jobs_and_fading.txt` (18:21 UTC, before the script), NOTE 1 after the start.
   Script: `circuit_state2i.py`.
 - Part A is CS2h's 18 runs under new marks, by `circuit_state2h.py`'s own code: T1 (free links, one sharpness) and T2

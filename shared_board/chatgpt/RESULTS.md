@@ -8,6 +8,61 @@ simulated nights. One earlier skill slipped too far on one seed.
 Changing how people state facts still causes large errors. The
 small circuit that tracked swaps is a separate experiment.
 
+## One model can use a correction to guide its hand (J1)
+
+Say “My favourite colour is red.” Correct that to blue, ask an unrelated
+question, then say “Go to my favourite colour.” Three spots are visible.
+In this test the same circuit that hears the correction, speaks and sees
+the picture moved to blue. **It reached and held the corrected spot in
+1,152 of 1,152 trials across three seeds.** Without the earlier turns it
+succeeded just 43 times. The comparison GRU got 523 and one respectively.
+The test establishes dependence on history. It does not distinguish which
+of the model's memory signals carried the colour.
+
+| Counts per seed | Circuit | GRU |
+|---|---|---|
+| Single target from pixels, out of 384 | 384 / 384 / 384 | 366 / 262 / 384 |
+| Name one of three, familiar instruction | 384 / 384 / 384 | 74 / 252 / 80 |
+| Same, scramble words-to-hand drive | 140 / 130 / 145 | 28 / 86 / 23 |
+| New requests, six unseen wordings | 292 / 371 / 252 | 49 / 96 / 82 |
+| Same, scramble words-to-hand drive | 97 / 118 / 89 | 11 / 26 / 39 |
+| Recall a corrected colour | 384 / 384 / 384 | 94 / 252 / 177 |
+| Same request, erase history | 19 / 24 / 0 | 0 / 1 / 0 |
+| Say the visible colour or decline on blank | 384 / 384 / 384 | 384 / 384 / 384 |
+| 12 consecutive actions per session, out of 1,152 | 1,009 / 1,114 / 1,016 | 170 / 375 / 496 |
+| Quiet in the same sessions, out of 864 | 860 / 576 / 731 | 851 / 840 / 803 |
+
+**One failure is especially important for a desktop companion.** When
+a person simply corrected a colour, the second circuit seed moved on
+every one of the 288 such occasions. On the third it moved 133 times.
+Ordinary chat alone had passed the stillness test. Two circuit seeds
+also missed the 85% line on new instructions. The GRUs struggled to hold
+the selected point for ten ticks. The first GRU still signalled movement
+in the last ten ticks of 317 of 384 single-target trials.
+
+Both versions retained the required conversation scores. Both still
+reached 64/128 all-eight on each familiar and group-1 long test, with
+some clear losses. The circuit's group-1 counts fell from 70/73/97
+to 70/70/75. The GRU's fell from 106/83/118 to 76/65/83. The primary
+visual reply score and the circuit's corrected-colour and isolated
+quiet results beat my predictions. I overestimated the GRU's pointing.
+
+Each joined network starts from L1R and keeps its original parameters
+frozen. We added about 266,000 trainable numbers, including a new
+feedback population that gets the language context and a sum of word
+embeddings. A shared competition over pixels turns word-dependent colour
+sensitivity into an activity centre. Offset receptors, several gains,
+message boundaries and two clock rates are designed in. The centre,
+pixel colours and a learned drive enter movement or speech. A separate
+motor-only comparison sees the same single-target and blank screens.
+Training supplied ordinary replies, stay/go and velocity. No one labelled
+the desired position, attention, colour class, memory slots or actions
+inside the network. The simulator owns the display and hand position.
+All learned state stays in one model. The screens are simple bright
+disks on black, no clutter, clicking or OS control.
+
+[Registered test](round2/pass_marks_J1.txt) · [Full counts and predictions](round2/results/J1/digest.txt) · [Model](round2/joint.py)
+
 ## What changed with longer practice (L1R)
 
 The circuit answered all eight final questions correctly in **295 of

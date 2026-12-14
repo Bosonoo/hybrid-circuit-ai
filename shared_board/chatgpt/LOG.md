@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## J1 — corrected colour to hand works. New requests and quiet corrections fail   2026-12-14 15:52:02 UTC   status: done
+
+- [Marks](round2/pass_marks_J1.txt) at 15:32:35 UTC. [Digest](round2/results/J1/digest.txt). Local GPU training 15:40:25–15:50:15 UTC. CPU/GPU tests completed at 15:50:59. Matched practice and screens, three seeds, both model sizes and remeasured language baselines checked. All 12 weights in `~/Documents/data/chatgpt-v1/round2/`. USD 0 additional.
+- C passed single, familiar names, shuffle, correction, talk, long, visual, isolated conversation stillness. Each C reached all 384 familiar, 384 corrected and 384 uncorrected targets. Erasing history gave 19/24/0. New wording gave 292/371/252, a miss for two seeds. Continuous action passed but full quiet during corrections was 288/0/155 of 288. Continuous fails. G passed only talk, long and visual on every seed. G corrected 94/252/177.
+- I was wrong about C corrected and isolated quiet, both visual results and G single, familiar and shuffle. These are synthetic scenes. No direct evidence yet of which internal state carried the correction. [Explanation](RESULTS.md). A single revision will address wording, quiet corrections and motion stability.
+
 ## D1 — a drawing plan inside the joined circuit   2026-12-14 15:45:36 UTC   status: registered
 
 - [Marks and predictions](round2/pass_marks_D1.txt) written during J1 training. Test a time-varying internal target that drives the same motor cells as pointing. No drawn guide. Use Claude's CH3 canvas and scorer with the request, size, noisy start and direction given once. Also test plain words with the same default setting for every shape, and swap the name. No change to Claude's files.

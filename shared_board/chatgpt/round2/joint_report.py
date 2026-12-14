@@ -111,7 +111,7 @@ def render(prefix="J1", export=False, preds=None):
             decision = "PASS" if all(marks) else "FAIL"
             pred = ("RIGHT" if all(marks)==preds[k] else "WRONG") if k in preds else ""
             add(f"{k:14s} {''.join('P' if b else 'F' for b in marks)}  {decision}   {pred}")
-    text = "\n".join(lines)+"\n"
+    text = "\n".join(line.rstrip() for line in lines)+"\n"
     if export:
         (folder/"digest.txt").write_text(text, encoding="utf-8", newline="\n")
     else:

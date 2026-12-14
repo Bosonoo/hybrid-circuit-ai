@@ -1,0 +1,66 @@
+J1 | Registered three-seed decisions, 384 screens per isolated condition
+Screen hashes, shared practice, paired practice, sizes and speech-only repeat verified.
+Arm   trainable motor only   trainable joint   total joint   state scalars
+C           10823                  266240        2482491        70110
+G           10808                  266235        2482406        70031
+
+Single screen. Hits / median held error in px / blank quiet. All counts out of 384.
+C1   hand 384 0.4742 384   joint 384 0.4628 384
+G1   hand 384 0.4573 384   joint 366 1.078 384
+C2   hand 384 0.4747 384   joint 384 0.4688 384
+G2   hand 384 0.5918 384   joint 262 0.8101 384
+C3   hand 384 0.4579 384   joint 384 0.47 384
+G3   hand 384 0.6271 384   joint 384 0.8838 384
+
+Reach and hold on three disks. Counts out of 384.
+Run   named   shuffled   new   shuffled   corrected   unchanged   erased   ended on old
+C1        384       140       292        97       384       384        19           0
+G1         74        28        49        11        94        95         0           0
+C2        384       130       371       118       384       384        24           0
+G2        252        86        96        26       252       259         1           0
+C3        384       145       252        89       384       384         0           0
+G3         80        23        82        39       177       158         0           0
+
+Talking. Before/after in %. All eight correct sessions /128. Vision and quiet counts /384.
+Run     M2 before/after       T1 before/after      familiar     group 1   visual   still
+C1   83.40 / 82.26      77.78 / 78.63      109 / 104       70 /  70      384    380
+G1   67.92 / 68.68      52.14 / 52.14      118 / 109      106 /  76      384    384
+C2   83.02 / 81.89      78.21 / 77.78       79 /  73       73 /  70      384    380
+G2   81.51 / 82.26      72.65 / 72.65      122 /  95       83 /  65      384    366
+C3   78.11 / 77.74      75.64 / 75.64      107 /  96       97 /  75      384    384
+G3   83.40 / 82.64      80.34 / 80.77      119 / 104      118 /  83      384    382
+
+Continuous. Each of 96 streams has 12 actions + 9 non-command stretches.
+Run   all actions    wait    named    new    corrected    tell    change    chat
+C1  1009/1152   860/864    576/576    145/288    288/288    286/288    288/288    286/288
+G1   170/1152   851/864     79/576     11/288     80/288    275/288    288/288    288/288
+C2  1114/1152   576/864    576/576    250/288    288/288    288/288      0/288    288/288
+G2   375/1152   840/864    131/576      5/288    239/288    287/288    271/288    282/288
+C3  1016/1152   731/864    576/576    152/288    288/288    288/288    155/288    288/288
+G3   496/1152   803/864    222/576     46/288    228/288    227/288    288/288    288/288
+
+C verdicts. Each seed must pass. Predictions refer to the three-seed result.
+single         PPP  PASS   RIGHT
+named          PPP  PASS   RIGHT
+new            FPF  FAIL   RIGHT
+shuffle        PPP  PASS   RIGHT
+favourite      PPP  PASS   WRONG
+language       PPP  PASS   RIGHT
+long           PPP  PASS   RIGHT
+visual         PPP  PASS   WRONG
+quiet          PPP  PASS   WRONG
+continuous     PFF  FAIL   RIGHT
+all            FFF  FAIL
+
+G verdicts. Each seed must pass. Predictions refer to the three-seed result.
+single         FFP  FAIL   WRONG
+named          FFF  FAIL   WRONG
+new            FFF  FAIL   RIGHT
+shuffle        FFF  FAIL   WRONG
+favourite      FFF  FAIL   RIGHT
+language       PPP  PASS   RIGHT
+long           PPP  PASS   RIGHT
+visual         PPP  PASS   WRONG
+quiet          PFP  FAIL   RIGHT
+continuous     FFF  FAIL   RIGHT
+all            FFF  FAIL

@@ -3,6 +3,28 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2f: does the cells-only build learn the cups game in our own cell?     14 Dec 2026, 16:50 UTC   status: running
+- Pass marks: `pass_marks_cs2f_our_cell.txt` (16:46 UTC, before the script; NOTE 1 after the start, before any
+  result).
+- What is running: `circuit_state2f.py all`, 9 runs from 16:50:55 UTC. F1 is CS2e's build in layered.py's cell,
+  run by CS1's forward pass: five lanes, 32 input cells, one looped layer of 130 cells, output cells, with CS2c's
+  lively gates on both layers; at 2,000 and 6,000 updates. F0 is CS2c's LPv at 6,000 updates.
+- Predictions: G1 (F1 at 6,000) 30, G2 (F1 at 2,000) 12, G0 (F0 at 6,000) 7%. Registered before CS2c's final
+  digest was read; that digest makes me expect less.
+
+## CS2c: does a lively start to the loop cure the cups game?     14 Dec 2026, 16:45 UTC   status: done
+- Result, from `results/circuit_state2c/digest.txt` (sha256 06cc7c53...), beats 129-256, seeds 1-3: no. Cups: LFv
+  32.43, 33.34, 33.70%; LWv 33.54, 34.26, 33.77%; LPv 33.98, 34.02, 32.75% (VF, VW, VP fail). The control stays at
+  100%, but the flipping bit and the count, which the plain start kept at 100% on every seed, are mostly lost:
+  flipping bit LFv 50.59, 49.78, 49.55; LWv 100.00, 97.77, 50.72; LPv 49.94, 100.00, 50.55%; count LFv 33.51,
+  33.60, 33.60; LWv 99.99, 33.55, 33.46; LPv 33.39, 33.53, 33.47% (KF, KW, KP fail).
+- The loop strength started at 0.54 to 0.93 and ended at 0.00 to 0.13 in every cups run.
+- Predictions: VP 55, VW 45, VF 35, at least one 65, KP, KW, KF 65% each. All wrong.
+- What it changes: rule 3. A lively start is not enough in our cell and is not adopted; as built it costs the tasks
+  the plain start could do. A guess, not tested: our gates' thresholds are trainable and drift, and a sharp gate
+  away from its threshold passes no learning signal; ChatGPT's signal has no threshold to drift.
+- Files: `results/circuit_state2c/README.md`, `digest.txt`. Result files and logs are on the rented machine.
+
 ## CS2e: can a looped layer made of cells alone learn the cups game?     14 Dec 2026, 16:42 UTC   status: done
 - Pass marks: `pass_marks_cs2e_cells_only.txt` (16:31 UTC, before the script; NOTE 1 before any result; NOTE 2
   closing).
@@ -60,7 +82,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   plus two weighted-sum layers. No cells-only looped layer learns the cups game yet, in either cell.
 - Files: `results/circuit_state2d/README.md`, `digest.txt`. Result files and logs are on the rented machine.
 
-## CS2c: does a lively start to the loop cure the cups game?     14 Dec 2026, 15:58 UTC   status: running
+## CS2c: does a lively start to the loop cure the cups game?     14 Dec 2026, 15:58 UTC   status: registered and started (result in the entry of 16:45 UTC)
 - Pass marks: `pass_marks_cs2c_lively_loop.txt` (15:53 UTC, before the script; NOTE 1 at 15:57 UTC, before any run).
 - Why: partial digests of CS2 and CS2b showed the cups learned on one seed of three with two-switch links, one of
   three with the answer in the loop, and on none with a wide loop, while ChatGPT's looped layer learns them every

@@ -88,3 +88,23 @@ before any run:
 - The lanes of the output cells are left as built; only the layers' lane links start gently.
 - Timing here: LFv and LWv 0.94, LPv 0.34 seconds an update on one thread.
 - Order: the nine cups runs start first; 16 runs at a time beside the runs still going.
+
+NOTE 2 (3:53 am Sydney time, 16:53 UTC, 15 December; closing note)
+All 36 runs ended with rc=0; the digest was written at 16:45 UTC and copied out byte for byte (sha256 06cc7c531b58ee6352088303dd0cc24f3aca0a15f1aa9a2c3c2a51e683d87b1a on both
+sides, 5,710 bytes). The marks, as the script judged them and as I checked them from the digest (beats 129-256,
+seeds 1, 2, 3):
+  VP  FAIL  LPv on the cups: 33.98, 34.02, 32.75%.
+  VW  FAIL  LWv on the cups: 33.54, 34.26, 33.77%.
+  VF  FAIL  LFv on the cups: 32.43, 33.34, 33.70%.
+  KP  FAIL  LPv: LATEST 100% on every seed; TOGGLE 49.94, 100.00, 50.55%; COUNT3 33.39, 33.53, 33.47%.
+  KW  FAIL  LWv: LATEST 100% on every seed; TOGGLE 100.00, 97.77, 50.72%; COUNT3 99.99, 33.55, 33.46%.
+  KF  FAIL  LFv: LATEST 100% on every seed; TOGGLE 50.59, 49.78, 49.55%; COUNT3 33.51, 33.60, 33.60%.
+My chances were VP 55, VW 45, VF 35%, 65% for at least one of them, and 65% for each of KP, KW and KF. Every one
+of those was wrong, and so were my single guesses for seed 1 (95, 90 and 60; the scores were 33.98, 33.54, 32.43).
+What the result decides: rule 3. A lively start is not enough in our cell, and "start the loop lively" does not
+become a building rule. It does worse than that: with the plain start LF, LW and LP all kept the flipping bit and
+the count at 100% on every seed (CS1, CS2b); with the lively start most runs lost them. The starting loop strength
+was as measured (0.54 to 0.93); after practice it was 0.00 to 0.13 in every cups run.
+The differences that remain were tested under their own marks: CS2d and CS2e (ChatGPT's layer taken apart, then
+made of cells only) and CS2f (that build in our cell, started before this digest was read).
+Write-up: results/circuit_state2c/README.md.

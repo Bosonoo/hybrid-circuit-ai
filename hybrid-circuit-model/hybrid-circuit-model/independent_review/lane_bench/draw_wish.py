@@ -221,23 +221,25 @@ def plan_path(arm, seed, slow=False):
     return vd.WORK / f"plan_{arm}_s{seed}{'_slow' if slow else ''}.pt"
 
 
-def slow_streams(B, T, rng):
-    """The declared revision's practice streams: each stream has its own leg-done chance."""
-    parts = [cp.plan_streams(1, T, rng, float(rng.choice(SLOW_P))) for _ in range(B)]
+def slow_streams(B, T, rng, make=None):
+    """Slow-event practice streams: each stream has its own leg-done chance, drawn from SLOW_P."""
+    make = make or cp.plan_streams
+    parts = [make(1, T, rng, float(rng.choice(SLOW_P))) for _ in range(B)]
     return tuple(np.concatenate([p[i] for p in parts], 0) for i in range(3))
 
 
-def practise(arm, seed, slow=False):
-    """CS3's practice (circuit_plan.train), unchanged. With slow: the declared revision (slow events, 96 beats)."""
+def practise(arm, seed, slow=False, updates=cp.UPDATES):
+    """CS3's practice (circuit_plan.train), unchanged. With slow: slow events and streams of 96 beats; CS3's own
+    stream maker is kept aside and called for one stream at a time."""
     if not slow:
-        return cp.train(arm, seed)
-    keep = cp.plan_streams, cp.T_TRAIN
-    cp.plan_streams = lambda B, T, rng, p: slow_streams(B, T, rng)  # noqa: E731
+        return cp.train(arm, seed, updates)
+    make, beats = cp.plan_streams, cp.T_TRAIN
+    cp.plan_streams = lambda B, T, rng, p: slow_streams(B, T, rng, make)  # noqa: E731
     cp.T_TRAIN = SLOW_T
     try:
-        return cp.train(arm, seed)
+        return cp.train(arm, seed, updates)
     finally:
-        cp.plan_streams, cp.T_TRAIN = keep
+        cp.plan_streams, cp.T_TRAIN = make, beats
 
 
 def load_planner(arm, seed, slow=False):
@@ -473,7 +475,7 @@ def digest():
                 if m == "J":
                     ok = ok and all(x["right_pct"] is not None and x["right_pct"] >= 60.0
                                     for r in rs for x in r["by_wish"].values())
-            lines.append(f"  {m}{' after the declared revision' if slow else ''}  {p} + {h}, right "
+            lines.append(f"  {m}{' with slow-event practice (CJ1b)' if slow else ''}  {p} + {h}, right "
                          f"{[r['right_pct'] if r else None for r in rs]}"
                          + (f", least of the eight {[min(x['right_pct'] for x in r['by_wish'].values()) if r else None for r in rs]}"
                             if m == "J" else "")
@@ -536,8 +538,10 @@ def check():
     say("7. ... and a missing leg: with one leg fewer no shape with two or more legs is drawn right",
         all(sh["by_wish"][k]["right_pct"] <= 5.0 for k in turns), f"{ {k: x['right_pct'] for k, x in sh['by_wish'].items()} }")
     Xs, ys, _ = slow_streams(8, SLOW_T, np.random.default_rng(3))
-    say("8. the revision's practice streams have the planner's lanes and 96 beats", Xs.shape == (8, SLOW_T, cp.NC)
-        and ys.shape == (8, SLOW_T))
+    quick = practise("G", 1, slow=True, updates=2)
+    say("8. slow-event practice: streams have the planner's lanes and 96 beats, two updates of it run, and CS3's own "
+        "stream maker is put back afterwards", Xs.shape == (8, SLOW_T, cp.NC) and ys.shape == (8, SLOW_T)
+        and len(quick[1]) == 1 and cp.T_TRAIN == 48 and cp.plan_streams.__name__ == "plan_streams")
     say("9. 13 pairs planned, none twice", len(PAIRS) == 13 and len(set(PAIRS)) == 13)
     have = [a for a in ("LB", "G") if htt.ckpt(a, 1).exists()]
     for a in have:

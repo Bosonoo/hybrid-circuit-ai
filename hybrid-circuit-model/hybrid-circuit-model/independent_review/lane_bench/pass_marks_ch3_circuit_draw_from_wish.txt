@@ -118,3 +118,19 @@ SELFTEST (must pass before any run starts)
 FILES
   hand_wish_toy.py (to be written), results/hand_wish_toy/, networks beside the repository as wish_toy_{arm}_s{seed}.pt.
   Where it runs: the rented machine C2d and C3 are on, when C2d's runs have ended, so that it does not slow them.
+
+NOTE 1 (8:15 pm Sydney time, 09:15 UTC, 14 December 2026; nothing of CH3 has been trained to its end or tested)
+The script is written: hand_wish_toy.py, sha256 48d3c911bc4a6a4d7e10df7192ef051dc3c0ba55b6be22ccd15f684189e0d201.
+It uses hand_trace_toy.py's train() as it stands, pointed at this world, these lanes and these networks.
+Details fixed while writing it, none of them touching a mark:
+  - Sizes: the GRU has 192 hidden units (129,220 trainable), L0 layers of 66 (130,816), LB layers of 48 (129,256).
+  - The selftest's hand-written controller keeps one number of its own, its progress along the path, exactly as
+    V10's canvas does (a window from 2 px behind to 6 px ahead). Without it the place alone is unclear where a
+    path's end lies within 2-5 px of its start (small triangles and squares).
+  - A "show" command writes a picture, as SVG text, of strokes a trained network drew: the wish in grey, the ink
+    in black. It scores nothing.
+The selftest passed in the cloud workspace: teacher 100% started and finished, coverage 1.0, on 1,321 strokes; the
+hand-written controller on the 29 lanes started and finished 99.47%, coverage 1.0 on every shape, 0.22 px.
+One 40-update smoke run of LB (to check that the script runs end to end) was made there and its files deleted;
+it drew nothing, as expected so early.
+The selftest runs again on the rented machine before the nine runs start there.

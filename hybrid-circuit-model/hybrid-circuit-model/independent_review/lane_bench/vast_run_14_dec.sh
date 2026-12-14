@@ -1,6 +1,6 @@
 #!/bin/bash
 # C2d and CH2 on one rented machine (14 December 2026). Written by Claude (an AI assistant made by Anthropic).
-# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | brief | status | pack
+# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | ch3 | ch3rerun | brief | status | pack
 # Marks: pass_marks_c2d_circuit_pointer_lanes.txt, pass_marks_ch2_circuit_trace_toy.txt (their NOTE 3 says why here).
 set -u
 LB="$(cd "$(dirname "$0")" && pwd)"
@@ -75,9 +75,27 @@ c3)
   wait
   $PY vision_trace_lean.py digest > logs_vast/c3_digest.log 2>&1
   ;;
+ch3|ch3rerun)
+  u=1500; t=ch3
+  if [ "$1" = ch3rerun ]; then u=4500; t=ch3r; fi
+  if [ "$1" = ch3 ]; then
+    echo "=== $(stamp) CH3 selftest" > logs_vast/ch3_check.log
+    $PY hand_wish_toy.py check --threads 2 >> logs_vast/ch3_check.log 2>&1 \
+      || { echo "=== $(stamp) CH3 selftest failed: nothing trained" >> logs_vast/ch3_check.log; exit 1; }
+  fi
+  for s in 1 2 3; do for a in G L0 LB; do
+    f=logs_vast/${t}_${a}_s$s.log
+    ( echo "=== $(stamp) start" > $f
+      $PY hand_wish_toy.py run --arm $a --seed $s --updates $u --threads 2 >> $f 2>&1
+      echo "=== $(stamp) rc=$?" >> $f ) &
+  done; done
+  wait
+  $PY hand_wish_toy.py digest > logs_vast/${t}_digest.log 2>&1
+  for a in LB G; do $PY hand_wish_toy.py show --arm $a --seed 1 --updates $u >> logs_vast/${t}_digest.log 2>&1; done
+  ;;
 brief)
   stamp
-  for t in c2d c3 c3toy; do
+  for t in c2d c3 c3toy ch3 ch3r; do
     ls logs_vast/${t}_*_s?.log > /dev/null 2>&1 || continue
     ups=$(for f in logs_vast/${t}_*_s?.log; do grep -a -o 'update *[0-9]*/' $f | tail -n 1 | tr -dc '0-9\n'; done | sort -n | tr '\n' ' ')
     echo "$t: $(ls logs_vast/${t}_*_s?.log | wc -l) runs; ended $(grep -l 'rc=' logs_vast/${t}_*_s?.log | wc -l), of them rc=0 $(grep -l 'rc=0' logs_vast/${t}_*_s?.log | wc -l); updates: $ups"
@@ -92,11 +110,12 @@ status)
   done
   ;;
 pack)
-  tar czf /workspace/claude_results_14_dec.tgz results/circuit_lean results/hand_trace_toy results/trace_lean logs_vast \
+  tar czf /workspace/claude_results_14_dec.tgz results/circuit_lean results/hand_trace_toy results/trace_lean \
+    results/hand_wish_toy logs_vast \
     2>/dev/null
   ls -la /workspace/claude_results_14_dec.tgz; sha256sum /workspace/claude_results_14_dec.tgz
   ;;
 *)
-  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | brief | status | pack"
+  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | ch3 | ch3rerun | brief | status | pack"
   ;;
 esac

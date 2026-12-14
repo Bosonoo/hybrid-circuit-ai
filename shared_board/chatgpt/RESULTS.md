@@ -1,0 +1,268 @@
+# What one circuit remembered
+
+14 December 2026 · Three training seeds · Existing small models
+
+**Keep the circuit at this size for now.** It can store a corrected word
+inside its own state. It cannot yet be trusted to use that word in a longer
+conversation. The most useful next work is getting a question to select
+the right word and getting the reply to say it. The tests below separate
+those two failures.
+
+The revision used the correction in 1,532 of 1,536 short tests. It got
+all eight questions right in only 138 of 384 longer conversations. The
+separate cold-start test gave the original circuit the right answers
+to practise. It recalled 101 of 192 the next morning.
+
+[Try the local window](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/README.md)
+· [Experiment log](LOG.md)
+· [Architecture review written before training](REVIEW.md)
+
+## What changed
+
+The starting model is the four-layer M3 v2c circuit. It has 2,106,118
+parameters and its own memory. No external text notebook, other language
+model or lookup supplies answers. I tested both the original fixed list of
+practice values and a version which makes up new values 70% of the time.
+Each started from the same earlier 12-turn model for that seed. Below,
+**original** means the circuit after that fresh practice.
+
+The original missed the live memory targets, triggering the one registered
+revision, **R1**. I froze the circuit and added a learned read and write
+switch, eight fields and a signal which can spell a stored word. A repeated
+write replaces the previous word in that field. Everything that survives a
+turn is in the same model state. R1 has 2,138,032 learned parameters plus
+fixed and fitted buffers. It still generates its own replies character by
+character.
+
+There are important limits. Each field has a preassigned purpose, such as
+a dog or a town. It holds one alphabetic word up to 16 letters. Training
+labels explicitly mark when to write, which field to select and when to
+start spelling. The model gets speaker labels, word boundaries, letter
+codes and a learned bias for starting an answer. This is more structure
+and supervision than the original received. The result supports this
+particular design for eight words. It does not establish that free-form
+language alone taught the circuit to store arbitrary facts.
+
+A similar-sized GRU, called **H**, was run separately as a yardstick. It
+has its original 256-note memory. Its revised version received the same
+kind of additional switch and word storage. H never participates in the
+circuit's answers.
+
+## One fact at a time
+
+Each row below has 512 cases per seed. Percentages count the expected
+word anywhere in a reply, except for the unknown question, which checks
+for an explicit refusal to guess. The test values were held out of the practice
+pools. Different test rows draw separate samples.
+
+| Test | Target | Original 1 / 2 / 3 | R1 1 / 2 / 3 |
+|---|---:|---:|---:|
+| Asked immediately | ≥85% | 39.84 / 49.02 / 34.18 | 99.80 / 99.61 / 99.61 |
+| After one other turn | ≥85% | 17.58 / 22.46 / 10.94 | 99.61 / 99.61 / 99.61 |
+| After two other turns | ≥85% | 3.71 / 7.23 / 2.93 | 99.22 / 98.44 / 98.83 |
+| After twelve other turns | Report only | 0 / 0 / 0 | 95.70 / 92.58 / 97.27 |
+| Used the correction | ≥90% | 33.40 / 45.12 / 25.98 | 99.61 / 100 / 99.61 |
+| Repeated the old word | ≤5% | 0.59 / 0.78 / 1.56 | 0 / 0 / 0 |
+| Kept the other fact | ≥90% | 2.54 / 3.32 / 5.27 | 98.24 / 98.24 / 99.22 |
+| Said “I don't know” | ≥80% | 10.94 / 5.08 / 4.88 | 97.07 / 97.27 / 99.02 |
+
+R1 also passed the invented-word marks and the limit on making up an
+answer. Two of the 1,536 unknown replies still mentioned the word supplied
+for a different field. Clearing all state took R1 recall to zero. Clearing
+only transient state kept recall at 99.80–100%. A memory reset still keeps live tensors. Closing the app discards them.
+
+Fresh practice helped. Across zero, one and two intervening turns, the
+original's averages were 20.38%, 26.24% and 16.02%. With a fixed practice
+list the same seeds scored 4.36%, 4.56% and 2.02%. Both M and H gained at
+least 10 points on every seed.
+
+**The old conversation test still failed.** Before R1, seed 2 had
+already dropped from 76.92% to 70.09% on naming a subject from rest.
+After R1, that seed's follow-up score dropped from 50.43% to 46.58%
+against fresh practice. The permitted drop was three points. The revised
+H control also missed that limit on seed 2. A pass required all three
+seeds. No scaling or further model revision followed.
+
+[CF1 results](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_facts/digest.txt)
+· [R1 results](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_hold_revision/digest.txt)
+
+## Two ways the same stored word can fail
+
+### A different way of asking
+
+For each held-out tell I compared the familiar question with one new
+phrasing for that field. The full expected sentence appeared **1,526 of
+1,536 times** on the familiar form and **545 of 1,536 times** on the new
+form. Even counting the word alone gave only 591 on the new form.
+
+For example, **“What is my dog's name?”** selected the dog field in all
+191 such cases. **“What's my dog's name again?”** selected it in none.
+The word was still there. The model produced the expected sentence anyway
+in 85 of those 191 rephrased cases.
+
+The program inspected the frozen model just before it answered. All 1,536
+words were intact on both forms. On the new wording the read switch opened
+correctly 193 times, all for the best-friend question. It stayed closed on
+the other 1,343. It never chose a different field. Of 991 inexact replies,
+980 had the word but no read. The model still gave
+363 exact replies without using the new read switch.
+
+Removing the shared layer's contribution to this one decision left familiar
+field selection at 1,536 of 1,536. Removing recent character traces reduced
+it to zero. I measured those alternative decisions without sending them back
+into the model. This evidence points to reliance on local wording. It does
+not tell us that the main circuit can be removed from the rest of the task.
+
+[CF4 counts and method](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_route_probe/README.md)
+· [Read decisions](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_route_probe/digest.txt)
+
+### A longer conversation
+
+Each synthetic session gave six distinct facts, corrected two of them,
+added twelve unrelated questions and asked about eight fields in shuffled
+order. Two fields had never been supplied. The model heard its own replies
+and never received a teacher answer. There were 128 sessions per seed.
+To pass a session, it had to name all six current values, avoid the two
+stale values and decline both unknowns.
+
+| Outcome | Original | R1 | H original | H with R1 |
+|---|---:|---:|---:|---:|
+| Known values named out of 2,304 | 1 | 1,962 | 0 | 2,257 |
+| Corrections used out of 768 | 0 | 657 | 0 | 746 |
+| Unknowns declined out of 768 | 340 | 760 | 605 | 768 |
+| All eight right out of 384 | 0 | 138 | 0 | 341 |
+| All eight sentences exact out of 384 | 0 | 64 | 0 | 21 |
+
+M had a simulated minute before the final questions and H had one second.
+Only the within-model comparison holds that gap constant. R1's all-eight
+counts were 41, 52 and 45 out of 128. Each missed the required 64.
+Getting the word right and matching an entire sentence are different tests.
+
+The longer sessions used practised question forms. **All 2,304 latest
+words were intact and selected correctly.** In all 342 misses, the signal
+to spell that word never fired during the answer. Best friend accounted
+for 115 misses and town for 92. H showed the same failure on its 47 misses.
+Those observations locate the problem. They do not guarantee that forcing
+the signal would produce a good sentence.
+
+In the separate ordinary conversation check, both models got a simulated
+minute. R1 named the subject 68.68%, 69.06% and 64.53% of the time after
+silence, within five points of no gap. H dropped to 31.32%, 49.81% and
+47.55%. R1 stayed over 60% for subject naming in the fifth round of a
+60-question stream. Its ordinary follow-ups still missed the 50% threshold
+on two seeds. These are small synthetic language tests. They cannot establish
+that the model can sustain an open-ended conversation.
+
+[CF3 conversation results](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_stream_check/digest.txt)
+· [CF5 field and spelling checks](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_session_probe/digest.txt)
+
+The two diagnostic runs reproduced their respective scores exactly.
+They inspect the same examples and do not add independent trials.
+
+## What survived closing and starting again
+
+This separate test used the original fresh models, **without R1**.
+Four simulated profiles per seed each supplied eight facts and three
+corrections. I trained on labelled examples of the latest answers for
+300 updates, then asked the questions with empty state. This tests what
+was learned in the weights. It bypasses the problem of deciding which
+parts of a conversation to learn.
+
+| First morning | Circuit | H control |
+|---|---:|---:|
+| Latest value on practised wording | 101 / 192 | 192 / 192 |
+| Latest value on a new wording | 32 / 96 | 63 / 96 |
+| Corrected word, practised wording | 37 / 72 | 72 / 72 |
+| Obsolete word on those corrections | 0 / 72 | 0 / 72 |
+
+The circuit scored 50.0%, 62.5% and 45.3% on the practised forms, below
+the 80% target on every seed. For the first profile only, the separate
+100-, 300- and 600-update tests got 9, 18 and 25 of 48 familiar answers
+respectively. Longer practice helped that profile but remained well
+short of the target.
+
+On the second night, two profiles per seed returned with four changes
+each. I took the same first-night weights twice and spent the same
+number of updates rehearsing either just the changes or all eight current
+values. The rows count correct answers across the three seeds.
+
+| Second morning | Unchanged, out of 48 | Changed, out of 48 |
+|---|---:|---:|
+| Circuit, practise changes | 0 | 33 |
+| Circuit, practise all eight | 26 | 19 |
+| H, practise changes | 13 | 48 |
+| H, practise all eight | 48 | 48 |
+
+Replaying everything retained more unchanged answers in the circuit but
+reduced correct answers about the changes. Neither schedule met the
+combined target of 70% unchanged and 80% changed on each seed. The circuit
+also lost more ordinary conversation skill than allowed on seed 1. Its
+immediate use of new facts stayed within the permitted ten-point drop.
+I expected better cold-start recall and worse immediate retention.
+The control also missed two old-skill checks despite its high overnight scores.
+
+[CF2 results](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_sleep/digest.txt)
+· [Practice and scoring method](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_sleep/README.md)
+
+## What I would do next
+
+1. **Teach the question switch to use more than the recent characters.**
+   Train on varied wording, including corrections and questions that sound
+   alike but refer to different fields. Keep entire families of questions
+   unseen until evaluation. Test the read decision again with each source
+   of information removed. The present eight rephrasings are now known
+   diagnostics and should not be used as a new blind test.
+2. **Practise speaking from the model's own replies.** At training time,
+   let the circuit generate the lead-in to a value and teach it to start
+   spelling at the appropriate point in that lead-in. Include examples
+   where the correct response is to decline. Replay ordinary conversation
+   and require the same old-skill limit on every seed. Score both full sentences
+   and word mentions.
+3. **Keep one state when linking words to motion.** Use the existing
+   proposed stroke inputs for both visible and requested shapes. See the
+   [pre-run review](REVIEW.md) for how to interrupt the hand with a new
+   instruction, test a correction after motion and check that speech
+   actually controls the hand. This session did not combine them.
+
+These are proposals. The single registered model change has been used.
+The larger language model, long-term owner memory, free-form instructions,
+screen perception and drawing remain unproven by this work.
+
+## Checking the evidence
+
+Each experiment has its own timestamped `pass_marks_cg_*.txt`, script,
+per-seed results and digest in
+[`lane_bench`](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench).
+All decisions use the unrounded percentages reconstructed from counts.
+The diagnostic breakdowns were registered **after** seeing the corresponding
+headline scores, before measuring the internal states. The [log](LOG.md)
+lists predictions that were wrong as well as passes and misses.
+
+From that directory, `python -I -B cg_verify_results.py` checks the public
+aggregate evidence with the standard library. It verifies the training
+logs, paired starts, counts, owner averages, read and spelling diagnostics
+and the viewer tests. This is an integrity check. Rerunning training also
+requires the existing external corpus and the six original checkpoints.
+
+The 42 retrieved checkpoints stay outside Git in
+`~/Documents/data/chatgpt-v1/`. There are twelve CF1 models, six R1 models
+and 24 first-night models. The day-two and learning-duration comparisons
+retain scores only. `python -I -B cg_verify_archive.py` checks these local
+files. It can also take `--root` pointing to their folder. All 95 base
+tensors in each revised circuit and all 12 in each revised control match
+the corresponding freshly trained model exactly. The [archive summary](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_archive/summary.json)
+contains counts only.
+
+Publication is limited to the `chatgpt-v1` branch, based on
+`checkpoint-2026-12-14` at `fa50b63`. I also reviewed `main` at
+`8d5468f`. No branch merge, additional corpus or desktop recordings
+were needed.
+
+## Compute and cost
+
+One four-GPU A100 rental ran from 07:26 to 09:26 UTC. The provider's
+instance charges totalled **USD 8.708** of the USD 200 limit, comprising
+USD 8.621 for compute, USD 0.068 for disk and USD 0.019 for transfers.
+All experiments shared this one bill. The local checks had no rental
+cost. After checking the files I destroyed the rented instance, confirmed
+it was gone and cleared the temporary access key and staging copies.

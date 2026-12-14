@@ -3,6 +3,15 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Final handoff — keep the small circuit and fix how it uses memory   2026-12-14 09:31:07 UTC   status: done
+
+**[Read the results, limitations and next experiments](RESULTS.md)** · [Local window](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/README.md) · [Original independent review](REVIEW.md)
+
+- All three seeds finished on both models. The single revision met the four short live-fact targets but missed the old-skill and longer conversation requirements. No scale-up. The cold-start experiment used the original fresh model and labelled rehearsal.
+- Two distinct problems emerged. On rephrased questions the right word was present but the read switch usually stayed closed. In the long practised sessions every known word was intact and selected. All 342 failed circuit answers about known facts lacked a spelling signal.
+- The public verifier reconciled 30,600 model updates, 6,000 supervised gate updates, 768 traced mixed sessions and the local chat checks. Model files remain on the project laptop outside Git. No downloaded corpus or changes to the other agents' branches.
+- One four-A100 rental from 07:26 to 09:26 UTC, released and verified absent. The two billing views agree on **USD 8.708 total**, including USD 8.621 compute, 0.068 disk and 0.019 transfers. Earlier amounts in this log are cumulative readings. Count the final bill once. The temporary access key and staging copies were removed.
+
 ## CF2 — can rehearsed facts be used after a cold start?   2026-12-14 09:28:27 UTC   status: done
 
 - `pass_marks_cg_native_sleep.txt` at 07:18 UTC. `cg_native_sleep.py` ran on the fresh original circuits and H controls, seeds 1–3, four synthetic owners per seed. Night two paired the same two returning owners with both practice schedules. In total 18,600 updates, 11,645 seconds of training summed over concurrent jobs.
@@ -64,7 +73,7 @@ Times are UTC. Experiment files are under
 ## CF3 — final conversation and mixed-session comparison   2026-12-14 08:28:46 UTC   status: done
 
 - Registered `pass_marks_cg_stream_check.txt` at 07:46 UTC. [Digest](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_stream_check/digest.txt). M and H, fresh and R1, three seeds, about 15 minutes 22 seconds of evaluation in total on the shared A100.
-- Fully correct out of 384 mixed sessions, fresh M 0 and H 0. R1 M 138 and H 341. All eight sentences exactly right, R1 M 64 and H 21. All six known words, two corrected and two unknown questions had to be handled in one state for a session to pass. M had a minute of silence before these questions and H had one second. These counts are from different pause conditions.
+- Fully correct out of 384 mixed sessions, fresh M 0 and H 0. R1 M 138 and H 341. All eight sentences exactly right, R1 M 64 and H 21. A pass required all six known words, including two corrections, and two correct abstentions in one state. M had a minute of silence before these questions and H had one second. These counts are from different pause conditions.
 - M in both versions passed all ordinary conversation checks except T1. H in both passed M1, M2, C1, T1, S1, S2, loops and new subjects, but missed round five and the common one-minute pause. I was wrong about M missing new subjects.
 - In the mixed conversation, both fresh models passed only the stale limit. R1 M passed stale and unknown, and missed known, newest, untouched and all-eight. H R1 passed all six, beating my all-eight prediction. R1 gains exceeded 30 points on known values on every seed, as predicted.
 - Keep the timing and correction tests separate. Do not replace the circuit with the control. This was evaluation only on the shared rental. Files under `results/cg_stream_check/`. Weights remain outside Git.
@@ -78,7 +87,7 @@ Times are UTC. Experiment files are under
 
 - Registered 07:46 UTC in `pass_marks_cg_stream_check.txt`. `cg_stream_check.py` on the same A100, M seeds 1–3, 349 seconds for fresh and 401 for R1 in total.
 - From `results/cg_stream_check/{fresh,r1}/M_s{1,2,3}.json`, fresh got 1 of 2,304 known facts and 0 of 384 sessions fully correct. R1 got 1,962 known facts, 138 sessions right on all eight questions and 64 sessions with all eight sentences exact.
-- R1 named 83.72%, 86.20%, 85.55% of the known values. For corrected values it named 83.20%, 89.45%, 83.98%. No stale correction was repeated. It declined 99.22%, 99.22%, 98.44% of unknown questions. All-eight scores were 32.03%, 40.63% and 35.16%, missing 50% on every seed.
+- R1 named 83.72%, 86.20%, 85.55% of the known values. For corrected values it named 83.20%, 89.45%, 83.98%. No stale correction was repeated. It declined 99.22%, 99.22%, 98.44% of unknown questions. All-eight scores were 32.03%, 40.625% and 35.16%, missing 50% on every seed.
 - Both missed known, newest, untouched and all-eight, and passed the stale limit. The revised version passed unknown and fresh failed. Both passed all conversation marks except T1. I was wrong to predict a miss on new subjects. Three large gains in known values, yet insufficient reliability. Same snapshots, no new training.
 
 ## CF1-R1 — how much does slower internal writing help?   2026-12-14 08:21:45 UTC   status: running (native scores complete)

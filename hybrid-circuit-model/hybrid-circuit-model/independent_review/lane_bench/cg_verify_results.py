@@ -110,6 +110,12 @@ def long_trace(traced, recorded):
     require(traced["all_right"] + traced["all_ready"] - traced["both"] <= 128, "CF5 joint counts")
 
 
+def four_owner_mean(owners, value):
+    # Explicit order, including on versions with compensated floating-point sum.
+    a, b, c, d = [value(owners[str(i)]) for i in range(4)]
+    return (a + b + c + d) / 4
+
+
 def check_seed(arm, seed, revised):
     cf1 = read("cg_native_facts", arm, seed)
     for recipe in ("base", "fixed", "fresh"):
@@ -146,13 +152,13 @@ def check_seed(arm, seed, revised):
                 rate(night["after"]["immediate"], 512)
     require(updates == 5100, "expected 2000 fact and 3100 sleep updates per model seed")
     s = cf2["summary"]
-    require(s["prior"] == sum(r["prior"]["SL1"] for r in owners.values()) / 4, "CF2 prior")
-    require(s["immediate"] == sum(r["one"]["after"]["immediate"] for r in owners.values()) / 4,
+    require(s["prior"] == four_owner_mean(owners, lambda r: r["prior"]["SL1"]), "CF2 prior")
+    require(s["immediate"] == four_owner_mean(owners, lambda r: r["one"]["after"]["immediate"]),
             "CF2 immediate")
     for key, value in s["old"].items():
-        require(value == sum(r["one"]["after"]["old"][key] for r in owners.values()) / 4, key)
+        require(value == four_owner_mean(owners, lambda r: r["one"]["after"]["old"][key]), key)
     for key in ("SL1", "SL1b", "SL3_newest", "SL3_first"):
-        require(s[key] == sum(r["one"]["morning"][key] for r in owners.values()) / 4, key)
+        require(s[key] == four_owner_mean(owners, lambda r: r["one"]["morning"][key]), key)
     for arm2 in ("replay", "changes"):
         for key in ("SL4_changed", "SL4_kept"):
             require(s[arm2 + "_" + key] ==

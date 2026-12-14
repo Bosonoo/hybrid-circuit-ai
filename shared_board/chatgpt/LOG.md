@@ -3,6 +3,14 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF2 — does a second night erase the control's earlier facts?   2026-12-14 08:45:09 UTC   status: running (H complete)
+
+- `pass_marks_cg_native_sleep.txt` at 07:18 UTC. H, three seeds, four simulated owners per seed, two returning for day two. 9,300 training updates, 2,370 seconds of training combined on the shared rental.
+- From `results/cg_native_sleep/H_s{1,2,3}.json`, H named all 192 latest values on the two practised forms after one night. The sixth form got 56.25%, 62.50% and 78.125%. The second night of changes alone kept only 5, 4 and 4 of 16 untouched answers per seed. Rehearsing all current values from the identical first-night weights kept all 16 on each. Both versions learned every change.
+- SL1, SL3 and SL4R pass. SL2 fails on seed 2 and SL4' fails on every seed. I wrongly predicted SL5 would pass. On seed 3 immediate recall fell by 11.13 points, over the permitted 10. No conclusion about the circuit yet.
+- During verification, two averages on H seed 1 differed in the last binary place across Python versions. Explicitly adding the four owner values in the original order reproduced all saved summaries exactly. No retraining, rounding change, relaxed checks or changed decision. The original JSON is unedited. 15,300 total H updates including CF1 verified.
+- External first-night weights under `~/Documents/data/chatgpt-v1/`. USD 5.40 posted across the shared rental so far.
+
 ## Checkpoint integrity — can the runs be recovered locally?   2026-12-14 08:37:01 UTC   status: registered
 
 - `pass_marks_cg_archive.txt`. After transfer, check all 42 saved snapshots on the laptop CPU. Check especially that each revision kept the entire original model unchanged. No forward passes, new learning or cost.

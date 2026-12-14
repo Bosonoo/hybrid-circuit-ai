@@ -108,7 +108,12 @@ def summary(row):
     assert all(r[k]["train"]["updates"] == 300 for r in owners[:2] for k in ("changes", "replay"))
 
     def avg(key_fn, n=4):
-        return sum(key_fn(r) for r in owners[:n]) / n
+        # Match the Python 3.11 training machine's left-to-right additions
+        # exactly when rebuilding its saved summaries on newer interpreters.
+        total = 0.0
+        for record in owners[:n]:
+            total += key_fn(record)
+        return total / n
 
     out = {k: avg(lambda r: r["one"]["morning"][k])
            for k in ("SL1", "SL1b", "SL3_newest", "SL3_first")}

@@ -26,3 +26,10 @@ first-night old-skill checks compare with CF1 immediately before sleep.
 Use the original registration in `../../pass_marks_cg_native_sleep.txt`.
 Each run saves aggregate scores only. The trainer keeps its resumable state
 and first-night model snapshots outside the repository.
+
+The training machine ran Python 3.11.14. The first laptop check with
+Python 3.13.14 found a one-unit difference in the last binary place of
+two H seed 1 old-skill means. The digest and offline checker now add the
+four owner values explicitly in order, reproducing the saved results
+exactly on both machines. The saved JSON, training and decision thresholds
+are unchanged.

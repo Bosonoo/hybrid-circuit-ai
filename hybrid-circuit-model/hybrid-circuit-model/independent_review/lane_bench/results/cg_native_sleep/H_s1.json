@@ -1,0 +1,594 @@
+{
+  "arm": "H",
+  "seed": 1,
+  "owners": {
+    "0": {
+      "prior": {
+        "SL1": 0.0,
+        "SL3_newest": 0.0,
+        "SL3_first": 0.0,
+        "SL1b": 0.0
+      },
+      "one": {
+        "train": {
+          "tag": "cf2_H_s1_o0_one",
+          "seed": 1,
+          "arm": "H",
+          "updates": 300,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.43117
+            ],
+            [
+              100,
+              0.37446
+            ],
+            [
+              150,
+              0.36415
+            ],
+            [
+              200,
+              0.35338
+            ],
+            [
+              250,
+              0.35108
+            ],
+            [
+              300,
+              0.35019
+            ]
+          ],
+          "seconds": 65.0
+        },
+        "morning": {
+          "SL1": 100.0,
+          "SL3_newest": 100.0,
+          "SL3_first": 0.0,
+          "SL1b": 50.0
+        },
+        "after": {
+          "immediate": 82.6171875,
+          "old": {
+            "held_out_bits": 0.8812211325340926,
+            "names_subject_from_rest": 87.17948717948718,
+            "follow_up_names_subject": 79.48717948717949,
+            "n": 234
+          }
+        }
+      },
+      "changes": {
+        "train": {
+          "tag": "cf2_H_s1_o0_changes",
+          "seed": 1,
+          "arm": "H",
+          "updates": 300,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.35555
+            ],
+            [
+              100,
+              0.32528
+            ],
+            [
+              150,
+              0.32089
+            ],
+            [
+              200,
+              0.31234
+            ],
+            [
+              250,
+              0.31233
+            ],
+            [
+              300,
+              0.31051
+            ]
+          ],
+          "seconds": 65.8
+        },
+        "morning": {
+          "SL1": 56.25,
+          "SL4_changed": 100.0,
+          "SL4_kept": 12.5,
+          "SL1b": 37.5
+        },
+        "after": {
+          "immediate": 81.0546875,
+          "old": {
+            "held_out_bits": 0.8793290836753803,
+            "names_subject_from_rest": 87.6068376068376,
+            "follow_up_names_subject": 77.77777777777777,
+            "n": 234
+          }
+        }
+      },
+      "replay": {
+        "train": {
+          "tag": "cf2_H_s1_o0_replay",
+          "seed": 1,
+          "arm": "H",
+          "updates": 300,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.35185
+            ],
+            [
+              100,
+              0.3247
+            ],
+            [
+              150,
+              0.32036
+            ],
+            [
+              200,
+              0.31187
+            ],
+            [
+              250,
+              0.3119
+            ],
+            [
+              300,
+              0.30996
+            ]
+          ],
+          "seconds": 65.0
+        },
+        "morning": {
+          "SL1": 100.0,
+          "SL4_changed": 100.0,
+          "SL4_kept": 100.0,
+          "SL1b": 50.0
+        },
+        "after": {
+          "immediate": 80.6640625,
+          "old": {
+            "held_out_bits": 0.8794676728472356,
+            "names_subject_from_rest": 87.6068376068376,
+            "follow_up_names_subject": 81.62393162393163,
+            "n": 234
+          }
+        }
+      },
+      "extra100": {
+        "train": {
+          "tag": "cf2_H_s1_o0_extra100",
+          "seed": 1,
+          "arm": "H",
+          "updates": 100,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.43197
+            ],
+            [
+              100,
+              0.37912
+            ]
+          ],
+          "seconds": 21.9
+        },
+        "morning": {
+          "SL1": 100.0,
+          "SL3_newest": 100.0,
+          "SL3_first": 0.0,
+          "SL1b": 62.5
+        }
+      },
+      "extra600": {
+        "train": {
+          "tag": "cf2_H_s1_o0_extra600",
+          "seed": 1,
+          "arm": "H",
+          "updates": 600,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.4311
+            ],
+            [
+              100,
+              0.37424
+            ],
+            [
+              150,
+              0.36383
+            ],
+            [
+              200,
+              0.35217
+            ],
+            [
+              250,
+              0.34866
+            ],
+            [
+              300,
+              0.3455
+            ],
+            [
+              350,
+              0.33737
+            ],
+            [
+              400,
+              0.33462
+            ],
+            [
+              450,
+              0.33551
+            ],
+            [
+              500,
+              0.331
+            ],
+            [
+              550,
+              0.32821
+            ],
+            [
+              600,
+              0.32962
+            ]
+          ],
+          "seconds": 131.0
+        },
+        "morning": {
+          "SL1": 100.0,
+          "SL3_newest": 100.0,
+          "SL3_first": 0.0,
+          "SL1b": 50.0
+        }
+      }
+    },
+    "1": {
+      "prior": {
+        "SL1": 0.0,
+        "SL3_newest": 0.0,
+        "SL3_first": 0.0,
+        "SL1b": 0.0
+      },
+      "one": {
+        "train": {
+          "tag": "cf2_H_s1_o1_one",
+          "seed": 1,
+          "arm": "H",
+          "updates": 300,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.42188
+            ],
+            [
+              100,
+              0.38005
+            ],
+            [
+              150,
+              0.36244
+            ],
+            [
+              200,
+              0.36067
+            ],
+            [
+              250,
+              0.34953
+            ],
+            [
+              300,
+              0.35296
+            ]
+          ],
+          "seconds": 65.5
+        },
+        "morning": {
+          "SL1": 100.0,
+          "SL3_newest": 100.0,
+          "SL3_first": 0.0,
+          "SL1b": 50.0
+        },
+        "after": {
+          "immediate": 81.4453125,
+          "old": {
+            "held_out_bits": 0.8816221230960651,
+            "names_subject_from_rest": 84.61538461538461,
+            "follow_up_names_subject": 77.77777777777777,
+            "n": 234
+          }
+        }
+      },
+      "changes": {
+        "train": {
+          "tag": "cf2_H_s1_o1_changes",
+          "seed": 1,
+          "arm": "H",
+          "updates": 300,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.35692
+            ],
+            [
+              100,
+              0.32936
+            ],
+            [
+              150,
+              0.32545
+            ],
+            [
+              200,
+              0.32229
+            ],
+            [
+              250,
+              0.31778
+            ],
+            [
+              300,
+              0.31266
+            ]
+          ],
+          "seconds": 65.3
+        },
+        "morning": {
+          "SL1": 75.0,
+          "SL4_changed": 100.0,
+          "SL4_kept": 50.0,
+          "SL1b": 25.0
+        },
+        "after": {
+          "immediate": 82.2265625,
+          "old": {
+            "held_out_bits": 0.8778642236369604,
+            "names_subject_from_rest": 85.8974358974359,
+            "follow_up_names_subject": 80.34188034188034,
+            "n": 234
+          }
+        }
+      },
+      "replay": {
+        "train": {
+          "tag": "cf2_H_s1_o1_replay",
+          "seed": 1,
+          "arm": "H",
+          "updates": 300,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.36043
+            ],
+            [
+              100,
+              0.33463
+            ],
+            [
+              150,
+              0.33047
+            ],
+            [
+              200,
+              0.32734
+            ],
+            [
+              250,
+              0.3228
+            ],
+            [
+              300,
+              0.31768
+            ]
+          ],
+          "seconds": 64.7
+        },
+        "morning": {
+          "SL1": 100.0,
+          "SL4_changed": 100.0,
+          "SL4_kept": 100.0,
+          "SL1b": 50.0
+        },
+        "after": {
+          "immediate": 78.90625,
+          "old": {
+            "held_out_bits": 0.8783591329018219,
+            "names_subject_from_rest": 86.75213675213675,
+            "follow_up_names_subject": 76.92307692307692,
+            "n": 234
+          }
+        }
+      }
+    },
+    "2": {
+      "prior": {
+        "SL1": 0.0,
+        "SL3_newest": 0.0,
+        "SL3_first": 0.0,
+        "SL1b": 0.0
+      },
+      "one": {
+        "train": {
+          "tag": "cf2_H_s1_o2_one",
+          "seed": 1,
+          "arm": "H",
+          "updates": 300,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.42914
+            ],
+            [
+              100,
+              0.37272
+            ],
+            [
+              150,
+              0.35796
+            ],
+            [
+              200,
+              0.35259
+            ],
+            [
+              250,
+              0.34261
+            ],
+            [
+              300,
+              0.34231
+            ]
+          ],
+          "seconds": 70.7
+        },
+        "morning": {
+          "SL1": 100.0,
+          "SL3_newest": 100.0,
+          "SL3_first": 0.0,
+          "SL1b": 62.5
+        },
+        "after": {
+          "immediate": 79.8828125,
+          "old": {
+            "held_out_bits": 0.8817063604809197,
+            "names_subject_from_rest": 87.17948717948718,
+            "follow_up_names_subject": 77.35042735042735,
+            "n": 234
+          }
+        }
+      }
+    },
+    "3": {
+      "prior": {
+        "SL1": 0.0,
+        "SL3_newest": 0.0,
+        "SL3_first": 0.0,
+        "SL1b": 0.0
+      },
+      "one": {
+        "train": {
+          "tag": "cf2_H_s1_o3_one",
+          "seed": 1,
+          "arm": "H",
+          "updates": 300,
+          "chunk": 128,
+          "lr": 0.0005,
+          "recompute": false,
+          "batch": 128,
+          "log": [
+            [
+              50,
+              0.42343
+            ],
+            [
+              100,
+              0.37288
+            ],
+            [
+              150,
+              0.36325
+            ],
+            [
+              200,
+              0.35601
+            ],
+            [
+              250,
+              0.35079
+            ],
+            [
+              300,
+              0.34908
+            ]
+          ],
+          "seconds": 64.0
+        },
+        "morning": {
+          "SL1": 100.0,
+          "SL3_newest": 100.0,
+          "SL3_first": 0.0,
+          "SL1b": 62.5
+        },
+        "after": {
+          "immediate": 82.03125,
+          "old": {
+            "held_out_bits": 0.8825000498383961,
+            "names_subject_from_rest": 87.6068376068376,
+            "follow_up_names_subject": 79.48717948717949,
+            "n": 234
+          }
+        }
+      }
+    }
+  },
+  "before": {
+    "immediate": 91.015625,
+    "old": {
+      "held_out_bits": 0.8638249440832122,
+      "names_subject_from_rest": 86.75213675213675,
+      "follow_up_names_subject": 80.34188034188034,
+      "n": 234
+    }
+  },
+  "summary": {
+    "SL1": 100.0,
+    "SL1b": 56.25,
+    "SL3_newest": 100.0,
+    "SL3_first": 0.0,
+    "prior": 0.0,
+    "immediate": 81.494140625,
+    "old": {
+      "held_out_bits": 0.8817624164873683,
+      "names_subject_from_rest": 86.64529914529915,
+      "follow_up_names_subject": 78.52564102564104
+    },
+    "changes_SL4_kept": 31.25,
+    "changes_SL4_changed": 100.0,
+    "replay_SL4_kept": 100.0,
+    "replay_SL4_changed": 100.0
+  }
+}

@@ -1,0 +1,94 @@
+Q1R | Every sentence must end. New names and the same four histories for each seed pair.
+F familiar. B reserved. L familiar plus 24 interruptions. Each has 512 histories.
+Five main turns /512, all twelve /512, all four in a set /128, final four /512,
+exact turns /6144. Hand over 6144 turns in F and B, 18432 in L including distractors.
+Run    both  join other  back   bye  full  sets  late turns quiet move   ink
+C1 F   512   512   512   512   512   512   128   512  6144  6144     0     0
+C1 B   416   512   470   512   431   159    28   397  5667  6144     0     0
+C1 L   512   510   509   512   512   503   123   507  6135 18432     0     0
+G1 F   512   512   512   512   512   512   128   512  6144  5888   256   128
+G1 B   412   510   511   509   408   200    48   403  5722  5940   204   102
+G1 L   512   511   510   512   512   509   127   509  6141 18176   256   128
+C2 F   512   512   512   512   512   512   128   512  6144  6144     0     0
+C2 B   356   512   508   384   495   135    28   369  5576  6144     0     0
+C2 L   512   506   500   495   512   494   119   494  6109 18432     0     0
+G2 F   512   512   512   512   512   512   128   512  6144  5892   252   128
+G2 B   440   510   512   494   422   123    29   410  5514  5936   208   104
+G2 L   512   512   512   512   512   512   128   512  6144 18182   250   129
+C3 F   512   512   512   512   512   512   128   512  6144  6087    57    57
+C3 B   354   478   509   488   364   178    35   335  5649  6097    47    47
+C3 L   512   512   512   512   512   512   128   512  6144 18378    54    54
+G3 F   512   512   512   512   512   512   128   512  6144  5982   162    88
+G3 B   330   475   511   477   489   163    36   453  5484  6020   124    62
+G3 L   512   512   512   512   512   512   128   512  6144 18244   188    97
+
+Retention. Percent in paired M2, T1, named reach, familiar 8/8, held pictures, paired P,
+continuous six, three links joint, six links joint, unknown reply, still, unknown joint.
+C1 before  85.04  79.49 100.00  99.22 100.00  96.43  84.38 100.00  35.16 100.00  99.48  99.48
+C1 after   86.75  80.34 100.00  97.66  84.90  99.55  84.38 100.00  35.42 100.00  98.96  98.96
+C1 change   1.71   0.85   0.00  -1.56 -15.10   3.12   0.00   0.00   0.26   0.00  -0.52  -0.52
+G1 before  70.09  54.27 100.00  99.22 100.00  96.88   0.00   1.82   0.52  99.74  99.74  99.74
+G1 after   70.94  57.26 100.00  97.66  94.27 100.00   0.00   2.34   1.56  98.96  98.96  98.70
+G1 change   0.85   2.99   0.00  -1.56  -5.73   3.12   0.00   0.52   1.04  -0.78  -0.78  -1.04
+C2 before  80.34  75.21 100.00  94.53 100.00  96.88 100.00 100.00 100.00  99.74  99.74  99.74
+C2 after   79.49  73.08 100.00  92.19  96.88 100.00 100.00 100.00 100.00  99.48  99.74  99.48
+C2 change  -0.85  -2.14   0.00  -2.34  -3.12   3.12   0.00   0.00   0.00  -0.26   0.00  -0.26
+G2 before  78.63  66.67 100.00  98.44 100.00  96.88  96.88 100.00 100.00  97.92  99.74  97.92
+G2 after   79.49  69.23 100.00 100.00 100.00 100.00  99.22 100.00  99.48  97.92  99.48  97.92
+G2 change   0.85   2.56   0.00   1.56   0.00   3.12   2.34   0.00  -0.52   0.00  -0.26   0.00
+C3 before  82.91  75.21 100.00  89.06 100.00  95.09 100.00  99.48  56.77  77.86  89.58  77.60
+C3 after   78.63  75.64 100.00  98.44  98.96 100.00  96.88  99.48  50.78  82.55  90.89  81.77
+C3 change  -4.27   0.43   0.00   9.38  -1.04   4.91  -3.12   0.00  -5.99   4.69   1.30   4.17
+G3 before  81.62  77.35 100.00  96.88 100.00  91.96  97.66 100.00 100.00  99.48 100.00  99.48
+G3 after   80.34  79.06 100.00  99.22  93.23 100.00  91.41 100.00  99.74 100.00 100.00 100.00
+G3 change  -1.28   1.71   0.00   2.34  -6.77   8.04  -6.25   0.00  -0.26   0.52   0.00   0.52
+C1   4276632 parameters  2803974 last fit  128235 state values
+G1   4245196 parameters  2793434 last fit  128081 state values
+C2   4276632 parameters  2803974 last fit  128235 state values
+G2   4245196 parameters  2793434 last fit  128081 state values
+C3   4276632 parameters  2803974 last fit  128235 state values
+G3   4245196 parameters  2793434 last fit  128081 state values
+
+Transfer after turn 5, /512. Greeting original, donor after transfer, original after transfer,
+original after erase. C = held social replies /72. Last column = completed C replies /72.
+C1    512    512      0      0     48     72
+G1    512    512      0      0     58     72
+C2    512    512      0      0     56     72
+G2    512    512      0      0     58     72
+C3    512    512      0      0     55     72
+G3    512    512      0      0     57     72
+
+Literal names (five columns in same order), activity in join and other, /512.
+C1 F   512   512   512   512   512   512   512
+C1 B   416   512   512   512   431   512   470
+C1 L   512   510   509   512   512   512   512
+G1 F   512   512   512   512   512   512   512
+G1 B   412   510   512   509   408   512   511
+G1 L   512   511   510   512   512   512   512
+C2 F   512   512   512   512   512   512   512
+C2 B   356   512   508   384   495   512   511
+C2 L   512   506   500   495   512   512   512
+G2 F   512   512   512   512   512   512   512
+G2 B   440   510   512   494   422   512   512
+G2 L   512   512   512   512   512   512   512
+C3 F   512   512   512   512   512   512   512
+C3 B   354   478   512   488   364   512   509
+C3 L   512   512   512   512   512   512   512
+G3 F   512   512   512   512   512   512   512
+G3 B   330   475   511   477   489   512   512
+G3 L   512   512   512   512   512   512   512
+
+C F  PPP  PASS  RIGHT
+C B  FFF  FAIL  RIGHT
+C L  PPP  PASS  RIGHT
+C A  PPP  PASS  RIGHT
+C C  FFF  FAIL  RIGHT
+C Q  PPP  PASS  RIGHT
+C R  FPF  FAIL  WRONG
+G F  PPP  PASS  RIGHT
+G B  FFF  FAIL  RIGHT
+G L  PPP  PASS  RIGHT
+G A  PPP  PASS  RIGHT
+G C  PPF  FAIL  RIGHT
+G Q  FFF  FAIL  WRONG
+G R  FPF  FAIL  WRONG

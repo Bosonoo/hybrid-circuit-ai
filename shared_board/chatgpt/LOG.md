@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1R — new order solved, new wording still hard   2026-12-14 23:49:41 UTC   status: complete
+
+- [Original](round2/results/Q1R/digest.txt), [fresh](round2/results/Q1R/fresh.txt), [all stages](round2/HISTORY.md). Last record 23:47:49 UTC. All six final files match parent, practice, frozen weights and public evidence. C and G F L A X W pass, B C and R against both references fail. Only C passes Q. I wrongly expected both to miss X, both to keep skills relative to Q1 and G to pass Q.
+- All six got all twelve replies in all 512 familiar and all 512 reordered visits each. New wording still reduces that to C 97, 88, 65 and G 76, 114, 86 on the second sample. The circuit gained 33.89 to 40.32 percentage points per sentence. The first circuit lost 29 twelve-stroke pictures. This was the only revision. Keep all six for the next lessons.
+
+## O1 — begin the registered drawing test   2026-12-14 23:49:41 UTC   status: next
+
+- [Marks and predictions unchanged](round2/pass_marks_O1.txt). Use the locked 8,400-step course. Parent and held controls in place. Choose the lowest-priced matching available eight-card offer below USD 1.75/hour for six parallel learners, approximately the same cost to finish as the four-card options requiring consecutive runs. Stop after all six files are verified.
+
 ## HV — replay ready   2026-12-14 23:46:25 UTC   status: ready
 
 - [Observation](round2/length_test.py), [recount](round2/length_report.py). Original frozen H1R weights, no intervention above ordinary HC for recording. Each distinct defining statement is observed in both orders. Word positions attributed only after inference. Reuse both locked T panels. Checked all six generated samples and artificial unit, short, equal and orthogonal cases. A zero direction scores zero similarity. Preserve all geometry labels only if they survive recalculation.

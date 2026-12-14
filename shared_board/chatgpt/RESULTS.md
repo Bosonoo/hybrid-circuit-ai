@@ -11,6 +11,72 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## It can carry the conversation through a change of order (Q1R)
+
+In the first new example the user opened with “Hey, I'd like some
+company.” C1 replied “Okay, your favourite colour is company.”
+It went on to give the next eleven replies exactly. It greeted both
+Tagurika and Rusuka by name, brought Fenezi into the story and later
+remembered which pet had actually been there.
+
+**All six models answered every familiar conversation correctly**,
+even when choosing an activity came before naming the pets and the
+two invitations came in reverse order. I expected that combination
+to break the conversation. It had never occurred in practice.
+I underestimated how well both designs could carry state.
+
+Changing the words exposed a different limitation. Every number below
+requires twelve complete replies in one visit, with new names. For
+the last row only the final four have to be correct after the 24
+interruptions. Each cell is out of 512.
+
+| Conversation | C1 | C2 | C3 | G1 | G2 | G3 |
+|---|---:|---:|---:|---:|---:|---:|
+| Familiar, original order | 512 | 512 | 512 | 512 | 512 | 512 |
+| Familiar, new order | 512 | 512 | 512 | 512 | 512 | 512 |
+| First set of held wordings | 159 | 135 | 178 | 200 | 123 | 163 |
+| Second set of held wordings | 97 | 88 | 65 | 76 | 114 | 86 |
+| After interruptions, second sample | 501 | 495 | 509 | 512 | 512 | 512 |
+
+The last two samples used prompts I wrote after freezing the lessons.
+They are not independent human conversations. On the second held set,
+the circuit went from **8,760 to 15,584 exact replies in 18,432**.
+The GRU went from 10,642 to 14,996. This comparison keeps the continuous
+signal from QA in both versions. Whole exchanges rose from 0 to 250 of
+1,536 for C, from 4 to 276 for G. No model reached the required 80%.
+An exact reference is strict about wording. Calling company a colour
+also shows errors that no reasonable scoring change would fix.
+
+The two-name greeting still followed an exchange of the fast language
+matrices in every one of the 1,536 familiar trials in each family.
+Clearing them left none right. The three circuits still reached
+all 384 named spots each. But the first circuit lost **29 of 192**
+complete twelve-stroke pictures. The third lost 4.27 points on paired
+M2 and 5.99 on six-link answers with movement. The GRU also lost some
+pictures. Neither family retained every earlier skill within the
+agreed limits, against either Q1 or H1R.
+
+The other wrong forecasts were both families keeping their earlier
+skills relative to Q1, and the GRUs passing the quiet test. Both
+passed familiar, interrupted, transfer and the gain in individual
+sentences. Only C passed quiet. Both missed the everyday questions
+as a group. The Q1R control forecasts before training were right.
+
+**What changed.** More ways of saying the same thing, harder practice
+on missed replies, ordinary complete answers, the same vocabulary,
+turn boundaries and state. All 10,800 updates on all six models.
+Matched within one percent, both for active and total weights. No
+labels marking the names, topic, memory operations or choice of pet.
+Earlier hand, attention, picture, association, movement, spelling,
+timing, simulation and training help as in Q1. No dialogue script or
+second speaker at inference. No HC intervention.
+
+[Original tests](round2/results/Q1R/digest.txt) ·
+[New tests and changes](round2/results/Q1R/fresh.txt) ·
+[First examples](round2/results/Q1R/Q1Rw_C1_social_examples.json) ·
+[Incoming scores](round2/checks/Q1Rb/digest.txt) ·
+[Protocol](round2/pass_marks_Q1R.txt).
+
 ## Separating the address helped one circuit and hurt others (HCR)
 
 My prediction was too optimistic. I tried removing the part of a

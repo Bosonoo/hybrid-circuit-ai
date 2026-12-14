@@ -7,6 +7,12 @@ controller or by a saved network, and notes for every stroke: which tenths of it
 lifted at the end, and, when it did not, how far along the path the hand had got, how near that is to a sharp turn,
 and what the lanes showed at the last tick.
 
+What-if switches replace one thing the front ends say by the canvas's own truth, to see how much of the loss it
+explains. They are a diagnosis only: no network is trained or marked with them.
+  --true-finished   "end shown", the path left and "press here again" come from the canvas's own progress
+  --true-start K    for the first K pen-down ticks of a stroke the "which way" lanes are the teacher's direction
+  --true-way        the "which way" lanes are the teacher's direction on every pen-down tick
+
 usage (from lane_bench/):
   python -I -B -u c3_diag.py                        (the hand-written controller)
   python -I -B -u c3_diag.py --arm G --seed 1 --toy (CH2's network, never trained on pixels)
@@ -37,12 +43,41 @@ def sharp_turns(g):
     return g.cum[1:-1][turn > SHARP]
 
 
-def run(drive, B, T=1500, seed=7):
+def what_if(X, worlds, true_finished, true_start, true_way):
+    """Overwrite parts of the lanes with the canvas's own truth (see the switches above)."""
+    for b, w in enumerate(worlds):
+        g = w.guide
+        if g is None or w.phase != "trace":
+            continue
+        left = g.L - w.s_prog
+        if w.pen:
+            w.down_ticks = getattr(w, "down_ticks", 0) + 1
+            if X[b, 10] > 0.5:
+                if true_finished:
+                    X[b, 15], X[b, 16] = (1.0, left / vt.END_PX) if left < vt.END_SHOWN * vt.END_PX else (0.0, 0.0)
+                if true_way or w.down_ticks <= true_start:
+                    m, v, pn = w.teacher()
+                    n = float(np.linalg.norm(v))
+                    if m and n > 1e-6:
+                        X[b, 11], X[b, 12], X[b, 13], X[b, 14] = tt._split(v / n)
+        elif true_finished:
+            near = float(np.linalg.norm(g.dense - w.pos, axis=1).min()) <= vt.NEAR_PX
+            X[b, 4] = float(near and left > vt.DONE_PX)          # the pen came up in mid-stroke: press here again
+            X[b, 5:9] = 0.0
+    for w in worlds:
+        if w.guide is None or w.phase == "approach":
+            w.down_ticks = 0
+    return np.clip(X, 0.0, 1.0)
+
+
+def run(drive, B, T=1500, seed=7, true_finished=False, true_start=0, true_way=False):
     """The bench, with a note kept for every stroke. drive(X) -> (move, velocity, pen) from the lanes."""
     recs, order = {}, []
 
     def watching(frames, on, off, worlds):
         X = vt.lanes(frames, on, off, worlds)
+        if true_finished or true_start or true_way:
+            X = what_if(X, worlds, true_finished, true_start, true_way)
         eye = torch.from_numpy(vt.ve.fovea(frames, [w.pos for w in worlds]))   # the front ends' own words, again
         with torch.no_grad():
             fs = vt.FOVEA.spot(eye)[0].numpy()
@@ -176,6 +211,9 @@ def main():
     ap.add_argument("--toy", action="store_true")
     ap.add_argument("--streams", type=int, default=100)
     ap.add_argument("--threads", type=int, default=2)
+    ap.add_argument("--true-finished", action="store_true")
+    ap.add_argument("--true-start", type=int, default=0)
+    ap.add_argument("--true-way", action="store_true")
     a = ap.parse_args()
     torch.set_num_threads(a.threads)
     vt.load_fronts()
@@ -197,9 +235,22 @@ def main():
         name = f"{'toy' if a.toy else 'pix'}_{a.arm}_s{a.seed}"
         title = (f"{a.arm} seed {a.seed}, " + ("trained on the toy only (CH2)" if a.toy else "trained on pixels")
                  + ", on C3's pixel lanes")
-    order, res = run(drive, B)
+    sw = ("_truefinished" if a.true_finished else "") + (f"_truestart{a.true_start}" if a.true_start else "") + (
+        "_trueway" if a.true_way else "")
+    if sw:
+        title += "; WHAT IF: " + ", ".join(x for x in (
+            "finished and the path left from the canvas" if a.true_finished else "",
+            f"the teacher's direction for the first {a.true_start} pen-down ticks" if a.true_start else "",
+            "the teacher's direction on every pen-down tick" if a.true_way else "") if x)
+    order, res = run(drive, B, true_finished=a.true_finished, true_start=a.true_start, true_way=a.true_way)
     text = report(order, res, f"c3_diag.py: {title}; {B} streams of 1,500 ticks, bench seed 7")
-    out = vt.OUT / "diag" / f"{name}.txt"
+    done = {k: [r["done"] for r in order if r["kind"] == k and r["last"] is not None] for k in vd.SHAPES}
+    text += (f"\nSUMMARY {name}{sw}: started {res['started_pct']}%, coverage {res['coverage_median']}, started and "
+             f"finished {res['start_and_finish_pct']}%; lifted at the end, by shape: "
+             + ", ".join(f"{k} {100.0 * np.mean(v):.0f}%" for k, v in done.items() if v)
+             + "; median coverage by shape: "
+             + ", ".join(f"{k} {res['by_shape'][k]['coverage']}" for k in vd.SHAPES) + "\n")
+    out = vt.OUT / "diag" / f"{name}{sw}.txt"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text)
     print(text)

@@ -97,3 +97,18 @@ seeds, everything else unchanged.
 COST
 36 runs of a few minutes each on processors, on the machine already rented for tonight (approved to 4:20 am, USD 5
 at most). No GPU, no download.
+
+NOTE 1 (1:31 am Sydney time, 14:31 UTC, 15 December; before any run): the script is written and its selftest passed
+on this chat's own two processors. Nothing was trained: the selftest makes one update of each arm on 16 streams to
+see that the loss is finite, and two updates at a learning rate of 1e-9 to time them. No score of any arm on any task
+has been looked at. Details fixed while writing, all before any run:
+- The output layer's cells start fast (capacitances 0.002 to 0.006, as layer C's), in both circuit arms, so an answer
+  can follow within a beat. The four layers below keep layered.py's log-uniform spread up to 2.0.
+- The lane links start at 0.3 each (hand_toy.py's rule with one lane on at a time).
+- Sizes from the selftest (trainable counts): LATEST G 89,549 (hidden 168), L 89,989 (width 53), LF 89,121 (width
+  48); TOGGLE 85,492 / 85,810 / 85,302; COUNT3 85,659 / 86,731 / 86,143; SHELL 86,655 / 87,667 / 86,999 (G hidden 166,
+  L width 53, LF width 48 on these three).
+- Selftest 3: L's output does not move at all when the register is filled with noise; LF's does; LF with its loop cut
+  equals L of the same width and seed exactly. So the loop is the only difference between the two arms.
+- Time on one thread here: G 0.05 s an update, L 0.84 s, LF 0.62 s (about 28 and 21 minutes for 2,000 updates).
+On the rented machine the 36 runs start only if the selftest passes there too, 24 at a time, one thread each.

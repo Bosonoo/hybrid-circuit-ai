@@ -1,0 +1,33 @@
+K1 | Local preview and portable single-model file
+2026-12-14 18:05:20 UTC before preview implementation or any preview result.
+
+A packaging and execution check only. Same six checkpoints as the
+I1 test. Use every revised checkpoint instead if the one I1 revision
+is used. Seed one for the default example, chosen now. Also keep the
+GRU and other seeds available. No training or new quality criterion.
+No external network required after packaging. No system input, file
+dialogue log, screen recording, or image underneath a drawing.
+One local file per candidate includes its own weights, the input
+and output word maps, token settings, and no practice exchanges.
+Optional saving of fast state only by deliberate local action.
+Saved state is different from N1 weights-only sleep. Do not publish
+weights, personal text or state. A pen and 128-square drawing area
+are simulated in the app. Commands are ordinary free text. The UI
+only supplies messages, frames, hand position and the simulation
+clock. No command parser, automatic answering or template-driven pen.
+
+Parity requirement on each run. Compare the standalone CPU runtime
+against the original with the practice word maps. Check equality of
+every tensor at construction. Compare generated replies and all
+persistent state on a held conversation with an invented name and
+a conditional picture request. Include the hand positions, contact
+and output pixels for a full 1,424-tick attempt. At an intermediate
+turn serialize and restore the fast circuit state without the user
+text, and require identical replies, hand motion and final state to
+uninterrupted inference. Check ordinary rejection of overlength
+input without changing the state. Use the same generated inputs
+on the circuit and GRU within a seed. No endpoint or example selection.
+Predict exact parity for both C and G and a usable local preview.
+This adds no claim about answer quality, spontaneous speech, human
+gesture, clicking or Windows control. Report measured parity only
+from saved results. At most one packaging revision.

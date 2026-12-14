@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## K1 — a local way to try the actual circuit   2026-12-14 18:05:20 UTC   status: registered
+
+- [Preview check](round2/pass_marks_K1.txt). Package vocabulary and weights privately, with no runtime access to the training conversation data. Build a local drawing window. Same word and movement code as the candidate. No operating-system input. Compare all six on exact speech, actual hand movement, ink and state, including saving and restoring only the internal state between messages. No new learning or scores for intelligence. I predict exact parity in both arms. Seed one is the default chosen before the results.
+
 ## I1 — candidate build and continuous test locked   2026-12-14 18:04:20 UTC   status: awaiting the language endpoint
 
 - [Runtime](round2/companion.py), [strict assembly](round2/assemble.py), [tests](round2/integrated_test.py), [nights](round2/restart.py), [continuous test](round2/sequence.py), [reader](round2/integrated_report.py). Original protocol unchanged. Engineering checks only on prior weights verified matched hand and calibration tensors, state continuity, the blank shortcut and 3,833,145 vs 3,801,786 parameters. The full tests will use F1 or its sole revision as registered.

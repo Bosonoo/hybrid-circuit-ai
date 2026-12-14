@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1R — new conversations ready for the first six models   2026-12-14 22:43:32 UTC   status: next
+
+- [New reserve](round2/varied_panels.py), [ordered exchanges](round2/varied_test.py) and [paired report](round2/varied_report.py). Practice stayed at 95658cf. Replaced one proposed pet naming template before use when the earlier contrast lesson inventory revealed it was already used for both pets. The resulting 168 reserved inputs, including all 72 everyday prompts, are distinct by the checks. These are my own formulations, not outside human subjects.
+- Salt 442837 and 442838 for X, 1,536 names per seed outside the five earlier Q1 and QA samples. The new X conversation chooses the activity at turn four before introducing the pets. Invites the other pet first. No such combination among the seven practice orders. Synthetic session counts and isolated error tests passed. Begin the extra control measurements on the six Q1 endpoints using the continuous share only. No fitting until all six finish.
+
 ## Q1R — freeze all practice before writing new questions   2026-12-14 22:40:44 UTC   status: lessons locked
 
 - [Practice](round2/varied_words.py), [fitter](round2/varied_fit.py), [same continuous model](round2/alias_model.py). 6,044 distinct expanded training inputs after removing punctuation, case and names. Wrote more social and everyday prompts. Initial candidates overlapped two earlier small-talk prompts, six reserved social inputs and one reserved naming form for each pet. Removed these before any fit. The remaining inputs pass the earlier checks. The older F1R punctuation overlap stays disclosed.

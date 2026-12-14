@@ -153,3 +153,46 @@ Read from the rented machine's log (logs_vast/c3_fronts_check.log there; job 08:
 4. What starts now, on the rented machine: the nine toy-trained networks of CH2 on the pixel bench (T0, one after
    another), and the six pixel-trained runs (G and LB, seeds 1-3, all at once). They share the machine with C2d's
    18 runs, so each will be slower than selftest 4's figure; no mark depends on speed.
+
+NOTE 3 (10:28 pm Sydney time, 11:28 UTC, 14 December; T0 is in, the six pixel-trained runs are a third of the way
+through and have no result)
+1. T0 (reported, not marked), from the rented machine's results/trace_lean/digest.txt as it stood at 09:50 UTC
+   (sha256 b13aab1525488039ffde95a2caf2989e0e9cd94bf1dcc2d2d1467befd5ba286d, 1,711 bytes). CH2's nine networks,
+   trained on the toy only, on the pixel lanes with no further training:
+     arm  started % (seeds 1-3)    median coverage        px from the guide      started and finished %
+     G    85.97, 83.89, 87.21      0.939, 0.944, 0.947    0.42, 0.43, 0.40       54.59, 53.22, 56.65
+     L0   88.27, 89.74, 92.50      0.930, 0.929, 0.943    1.13, 1.84, 0.62        5.31,  7.69, 19.92
+     LB   93.27, 93.04, 93.27      0.944, 0.936, 0.943    20.8, 27.9, 26.2        0.00,  0.00,  0.00
+   Median coverage by shape is the same for all nine and for the hand-written controller: lines, arcs and rings
+   1.00, corners 0.98-1.00, squares 0.90-0.91, triangles 0.51-0.69, zigzags 0.62-0.67.
+   My guess for T0's LB was 70% started, 0.60 covered, 1.0 px, 30% finished. It starts and covers far more than
+   that and finishes nothing: the toy-trained circuit with banks does not lift its pen on these lanes, and its ink
+   wanders (stray ink 68-79%). The GRU's lift carries over best. Decision 4 (T0's LB within 10 points of the
+   pixel-trained LB) cannot hold unless the pixel-trained LB also finishes almost nothing.
+2. Why every controller loses the same share of the same shapes: c3_diag.py, written after T0. It scores nothing,
+   trains nothing and leaves this script and the running jobs alone. With the hand-written controller, 100 streams
+   of the bench (430 strokes; the same 95.58%, 0.9543 and 63.02% as selftest 3):
+   - Five ticks into its ink the hand was on the last half of the path, not the first, for 1.9% of lines, 3.6% of
+     arcs, 0% of corners, 1.9% of zigzags, 22.4% of rings, 42.4% of squares and 58.8% of triangles. None of the
+     strokes that set off that way ended properly. Rings, squares and triangles end a few pixels from where they
+     start, so two clean branches of guide lie beside the start, and WAY often gives the wrong one.
+   - All 129 mid-stroke lifts came on a tick when the lanes said "finished". At the last tick of the 135 strokes
+     that were pressed but never ended properly, WAY said "finished" on 95.6%, with 33.6 px of path truly left
+     in the median, the hand 7.6 px from the stroke's start and 15.8 px from where its progress stood.
+   - What-if runs, the canvas's own truth put in place of one reading (strokes started and finished):
+       none (the lanes as they are)                                   63.02%
+       "finished" and the path left from the canvas                   62.33%
+       the teacher's direction for the first 5 pen-down ticks         81.88%   (triangles lifted at the end 2 -> 67%)
+       both                                                           81.24%
+       "finished" from the canvas and the teacher's direction always  95.81%   (median coverage 1.0 on every shape)
+     and CH2's GRU, seed 1, with "finished" from the canvas and the teacher's direction for 5 ticks: 56.35 -> 75.81%.
+   So on pixels the approach, the press and "a guide is under the pen" are good enough for 96%. What loses the
+   strokes is the direction: first which way to set off, then the direction at sharp turns. The early "finished"
+   follows from going round the wrong way: the hand comes back to a start with everything inked.
+   CH2's toy lanes hid this because they are worked out from the canvas's own progress.
+3. What this means for the six runs now going: they practise on the same lanes, and no memory can tell a network
+   which branch to take when the lane itself points the wrong way. I now expect them to finish about 55-65% of
+   strokes, with rings, squares and triangles the losers. That is a guess made with T0 in hand, not a mark; the
+   marks and predictions above stand as written and are read on the runs.
+4. A fix for the first direction is registered separately as C3b (pass_marks_c3b_start_front.txt, 11:20 UTC,
+   before its script). It adds one front end and changes nothing here.

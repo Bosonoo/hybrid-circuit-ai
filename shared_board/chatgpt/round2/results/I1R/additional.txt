@@ -1,0 +1,46 @@
+I1R | Additional unseen phrasings, new values and repeated trials.
+Every mark must hold on both samples. One seed cannot rescue another.
+224 pairs. Each side's last four answers must be exact. Counts out of 448 histories.
+V gives the donor's answer and both immediate responses against the original.
+Run   panel   anchor   ack   repeat   changed   other   both   all4   pairs   complete7   no_ink   V_original
+C1      P        448   448     448       448     448    448    448     224         448      448
+C1      B        440   366     372       372     421    354    337     154         299      448
+C1      D        448   448     448       448     448    448    448     224         448      448
+C1      V        448   448     448       448     448    448    448     224         448      448      0
+G1      P        448   447     445       448     448    444    444     220         444      448
+G1      B        329   423     422       364     334    413    271     105         201      447
+G1      D        448   447     447       448     447    446    445     221         445      447
+G1      V        448   447     445       448     448    444    444     220         444      448      0
+C2      P        448   446     448       447     448    446    445     221         445      441
+C2      B        355   438     446       438     356    436    340     132         257      427
+C2      D        448   445     448       448     447    445    444     221         444      446
+C2      V        448   446     448       447     448    446    445     221         445      441      0
+G2      P        448   447     448       448     448    447    447     223         447      448
+G2      B        338   330     421       403     337    330    245      86         181      448
+G2      D        448   442     448       447     447    442    440     218         440      445
+G2      V        448   447     448       448     448    447    447     223         447      448      0
+C3      P        448   447     448       448     448    447    447     223         447      445
+C3      B        422   398     395       387     418    388    348     159         319      442
+C3      D        448   448     448       448     448    448    448     224         446      446
+C3      V        448   447     448       448     448    447    447     223         447      445      0
+G3      P        448   442     448       448     448    442    442     218         436      432
+G3      B        394   448     423       385     391    423    329     145         289      448
+G3      D        448   446     448       448     448    446    446     223         440      440
+G3      V        448   442     448       448     448    442    442     218         436      432      0
+
+Long, both phrasings changed again. 128 sessions. 8/8 and exact counts, other figures are percentages.
+Run  all8 exact8  known newest stale   kept decline exact
+C1     94    91     95.83  94.14   0.00  96.68  98.44  96.19
+G1     62    41     88.80  96.48   0.00  84.96  97.66  87.40
+C2     40    40     82.42  90.23   0.00  78.52  97.66  86.04
+G2     39    39     80.47  85.16   0.00  78.12 100.00  85.35
+C3     99    99     96.22  97.27   0.39  95.70  98.44  96.78
+G3     73    72     90.62  94.14   0.00  88.87  98.05  92.38
+
+P B D V L  first and second. P passes. F fails.
+C1   PFPPP   PFPPP
+G1   PFPPP   PFPPF
+C2   PPPPP   PFPPF
+G2   PFPPP   PFPPF
+C3   PFPPP   PFPPP
+G3   PPPPP   PFPPF

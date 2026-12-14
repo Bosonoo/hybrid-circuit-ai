@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## I1R and K1 — mixed practice changes what the model can keep   2026-12-14 20:25:40 UTC   status: done
+
+- [All marks](round2/results/I1R/candidate.txt), [original and fresh](round2/results/I1R/continuous.txt), [language](round2/results/I1R/dialogue.txt), [additional language](round2/results/I1R/additional.txt), [editing](round2/results/I1R/digest.txt). The last test finished 20:23:19 UTC. The same circuit stepped through every activity. Both arms now remember both facts in all histories. C passes U and gain, 369 of 384 original sessions complete. G misses both, 251 of 384. Both miss fresh, 360 and 247 complete. C1 found only 104/128 second named targets. I expected C to pass fresh. I also got the combined words and hand mark wrong on both, quiet W1 editing on C and earlier talk on G. Both miss long and new language, both pass short, two nights, whole picture, familiar follow-ups and conditional changes. C passes the trace tests. [Plain words](RESULTS.md).
+- [K1](round2/results/K1/digest.txt) all six files passed exact CPU execution, restore and overlength rejection. Both predictions correct. A first attempt to compile the parity report ran before the parent report existed. Repeated with the same observations after I1R finished. Verified both reports again without private files. Preview packages in `~/Documents/data/chatgpt-v1/round2/preview/I1R`. No weights on Git.
+- H1 training ended 20:22:35 UTC. Verified all 24 local artifacts from both fits and released the shared training rental at 20:23:56 UTC. Confirmed absent, recycled transfer duplicates. H1 and HX scoring in progress. [Current bill](round2/COSTS.md) USD 1.279 for that rental, USD 3.761 for round two so far.
+
 ## N2 — methods and verification ready   2026-12-14 20:21:32 UTC   status: next
 
 - [Sleep](round2/silent_night.py), [comparison](round2/silent_report.py). The new owners use all 8 invented names, 3 changes on day one and 4 on day two. Fresh independent choices at each step, 3 or 2 unrelated messages respectively. Same original question sets as N1. Synthetic input digest b07698ca4e2af50aef9a98b556f57105. Original owners unchanged. Answer keys kept out of the night process. Read-only controls branch before consolidation.

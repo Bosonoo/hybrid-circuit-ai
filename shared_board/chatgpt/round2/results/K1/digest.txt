@@ -1,0 +1,12 @@
+K1 | Offline packages against I1R on CPU. Simulated pen on a blank square.
+Checksums include the exact vocabulary. Practice exchanges are absent from the package.
+One held conversation per run including a restore after five messages. 1,424 ticks.
+Counts of contact ticks describe execution only. No picture or language accuracy grade.
+Run    bytes     tensors   messages   ticks   contact   parity    resume    length limit
+C1    15807597       99         8    1424      960     pass      pass       pass
+G1    15676733       89         8    1424      960     pass      pass       pass
+C2    15807597       99         8    1424      960     pass      pass       pass
+G2    15676733       89         8    1424      960     pass      pass       pass
+C3    15807597       99         8    1424      960     pass      pass       pass
+G3    15676733       89         8    1424      960     pass      pass       pass
+C and G both passed every execution check. Both parity predictions correct.

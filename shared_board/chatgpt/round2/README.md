@@ -217,7 +217,21 @@ input coding and time budget are human design choices.
 
 ```sh
 python -I -B alias_fit.py C1 G1 C2 G2 C3 G3 --source I1R
+python -I -B alias_integrity.py C1 G1 C2 G2 C3 G3
 python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --stage all
 python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --stage cpu --device cpu
 python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --stage vision
+python -I -B chain_probe.py C1 G1 C2 G2 C3 G3
+```
+
+HX is a separate diagnostic on H1. N2 uses the same six original
+I1R models as K1. It changes only the overnight rule. The first
+command below also prepares its additional synthetic owners.
+
+```sh
+python -I -B silent_night.py check
+python -I -B silent_night.py night 1 C1 G1 C2 G2 C3 G3
+python -I -B silent_night.py morning 1 C1 G1 C2 G2 C3 G3
+python -I -B silent_night.py night 2 C1 G1 C2 G2 C3 G3
+python -I -B silent_night.py morning 2 C1 G1 C2 G2 C3 G3
 ```

@@ -1,0 +1,24 @@
+# Round two rental costs
+
+USD, paid compute and disk including failed starts. A row covering
+more than one experiment counts once. The entries are for this
+branch only. The owner's limit is US$50. No model files on Git.
+
+| Rental purpose | Compute | Disk | Transfers | Total |
+|---|---:|---:|---:|---:|
+| L1R | 0.245 | 0.001 | 0.007 | 0.253 |
+| D1 failed startup | 0 | 0.005 | 0 | 0.005 |
+| P1 | 0.255 | 0.004 | 0 | 0.259 |
+| P1R | 0.519 | 0.007 | 0 | 0.526 |
+| W1 | 0.294 | 0.004 | 0 | 0.298 |
+| W1R and F1 | 0.668 | 0.009 | 0 | 0.677 |
+| F1R first startup | 0 | 0.002 | 0 | 0.002 |
+| F1R second startup | 0 | 0.004 | 0 | 0.004 |
+| F1R | 0.303 | 0.005 | 0 | 0.308 |
+| I1R machine failure | 0.140 | 0.001 | 0.009 | 0.150 |
+| I1R offline startup | 0 | 0 | 0 | 0.000 |
+| I1R and H1 | 1.262 | 0.017 | 0 | 1.279 |
+
+**Round two total USD 3.761** as checked at 2026-12-14 20:25:27 UTC.
+All rentals above have ended. Models and their local packages remain in
+`~/Documents/data/chatgpt-v1/round2`. Round one was USD 8.708 separately.

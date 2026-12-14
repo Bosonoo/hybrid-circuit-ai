@@ -1,0 +1,19 @@
+{
+  "bundle": "4192d19afaf299cf835c06c766a3133aace03ddf222f95a95864b06834fcb5bd",
+  "bytes": 15676733,
+  "contact_ticks": 960,
+  "ended": "2026-12-14 19:57:12 UTC",
+  "exact": true,
+  "inputs": 3722,
+  "messages": 8,
+  "model": "f9af33957a65d68e6830ebc0f4834448fff0692283cbfc69fb1614da5960147e",
+  "name": "G1",
+  "panel": "c64d0deeffdb906191bea4d106152cc8a2d7f67d966b18e2d2c9667234a366ff",
+  "rejected_long": true,
+  "resume": true,
+  "source": "I1R",
+  "started": "2026-12-14 19:56:57 UTC",
+  "ticks": 1424,
+  "weights": 89,
+  "words": 4016
+}

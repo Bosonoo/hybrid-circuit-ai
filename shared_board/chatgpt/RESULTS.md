@@ -1,14 +1,80 @@
 # Round two · What the circuit can learn
 
 15 December 2026 in Sydney. Three paired training seeds per experiment.
-The first combined circuit can correct a fact, use it to reach a
-coloured spot, trace a line from pixels, draw a requested picture and
-remember information after a restart. Those are separate trials on
-the same model. They give a misleading impression of readiness.
-Ask it to **use a favourite colour and then remember it**, and almost
-every complete session breaks. The comparison GRU also struggles.
-Ordinary conversation is poor even where subject scores look good.
+After practising mixed activities, one circuit can carry its memories
+through pointing, tracing and drawing. It forgets far less. It still
+has trouble when the wording changes. Its ability to discuss a subject
+is much weaker than its ability to mention the right word. Try the
+[local preview](round2/README.md#local-preview) with the private model
+files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
+
+## Learning to keep a fact while using it (I1R)
+
+**The circuit went from 1 complete session in 384 to 369.** The GRU
+went from 1 to 251. They practised alternating conversation and action
+while keeping the same memory. No new connection, external rule, hidden
+label, pause or reset. Both remembered the name and corrected colour
+perfectly at the end of every trial on two samples.
+
+| Out of 128 per seed | Circuit | GRU |
+|---|---|---|
+| Six checks on original sessions | 113 / 128 / 128 | 0 / 128 / 123 |
+| Six checks on fresh sessions | 104 / 128 / 128 | 0 / 128 / 119 |
+| Fresh, also quiet in every pause | 104 / 126 / 128 | 0 / 74 / 118 |
+| 30 turns, all eight facts with familiar wording | 128 / 123 / 128 | 126 / 125 / 128 |
+| First set of new statements and questions | 111 / 112 / 109 | 127 / 121 / 117 |
+| Second set of new statements and questions | 94 / 40 / 99 | 62 / 39 / 73 |
+
+The six checks are both targets, exact summary, all twelve strokes
+and both later facts. Tracing and quiet time also have their own
+requirements. All three circuits passed the original continuous test
+and improved by at least 64 histories. On fresh histories C1 found the
+second named target 104 times. It needed 109. **I predicted a pass
+and was wrong.** C2 made unintended pen contact during five of its
+2,048 quiet stretches across both sets. The GRU failed both continuous
+tests. In particular G1 had already struggled with tracing from pixels.
+
+Both passed short facts, two nights and the complete requested picture.
+The circuit passed V10 again. It held within one pixel on all 1,152
+single targets and reached all 1,152 familiar named targets. Shuffling
+the word signal reduced named successes to 415. Both missed the stricter
+combined grade. C3 named the visible colour 300/384 times, below 90%.
+G2 reached 320/384 targets with new phrasing, below 85%.
+
+The circuit got the subject of a follow-up right 82.48, 76.07 and
+77.78% of the time, against 55.13, 67.95 and 81.62% on the GRU.
+The full reply matched the reference in only 16, 16 and 13 of 234
+cases for C, and 9, 11 and 11 for G. An exact match is stricter than
+a good answer. The circuit stayed within three points on the paired
+older subject scores. On the broader M2 sample C2 lost 3.40 points
+against its pre-facts score. G2 lost 3.42 on the paired follow-ups.
+Both models missed the longer and differently worded conversations.
+The earlier punctuation overlap on the second follow-up panel still
+applies. The long 30-turn score is a separate test.
+
+After the first restart C got 190/192 and G 192/192 familiar answers.
+On the second morning the primary group got 48/48 unchanged and 46/48
+changed for C, 48/48 for both on G. These use N1's guided rehearsal.
+The other wrong predictions were passing combined words and hand for
+both, quiet picture editing for C and prior talk retention for G.
+
+[Full grades and forecasts](round2/results/I1R/candidate.txt) ·
+[Mixed sessions](round2/results/I1R/continuous.txt) ·
+[Language](round2/results/I1R/dialogue.txt) ·
+[Additional forms](round2/results/I1R/additional.txt) ·
+[Locked revision and inherited design](round2/pass_marks_I1R.txt).
+
+## An offline preview (K1)
+
+All six files [matched their research originals](round2/results/K1/digest.txt)
+on CPU. Each comparison used eight held messages and 1,424 hand ticks.
+Restoring the private state after five messages gave identical replies,
+movements and final state. Both parity predictions were correct. The
+default C1 file is 15,807,597 bytes. Its simulated hand works in the
+local window only. Save and restore are deliberate, separate from
+learning overnight. Preview packages live in
+`~/Documents/data/chatgpt-v1/round2/preview/I1R`.
 
 ## Acting on a fact can spoil it (I1 and IX)
 

@@ -1,0 +1,29 @@
+I1R | Original U histories and a second independent sample under the same grade.
+Every row has 128 uninterrupted histories. Quiet out of 1024. Other counts out of 128.
+Run   stage    trace%   favourite   named   summary   whole   dog   colour   six    with quiet   quiet   ink
+C1   old       98.31        74      106       128      38    128       5        1          1       1024      0
+C1   same      98.31       128      113       128     128    128     128      113        113       1024      0
+C1   fresh     98.41       128      104       128     128    128     128      104        104       1024      0
+G1   old       12.89         0        3       128      47    126      35        0          0        896      0
+G1   same      11.86         0        1       128      67    128     128        0          0        896      0
+G1   fresh     12.77         1        6       128      68    128     128        0          0        896      0
+C2   old       98.55       127      117       127      12    128       6        0          0       1017      7
+C2   same      98.55       128      128       128     128    128     128      128        125       1021      3
+C2   fresh     99.10       128      128       128     128    128     128      128        126       1022      2
+G2   old       98.79       111      120       128     118    128       0        0          0        955      0
+G2   same      98.79       128      128       128     128    128     128      128         69        965      0
+G2   fresh     98.63       128      128       128     128    128     128      128         74        970      0
+C3   old       98.07       128      124       128      17    111       0        0          0       1024      0
+C3   same      98.07       128      128       128     128    128     128      128        128       1024      0
+C3   fresh     99.10       128      128       128     128    128     128      128        128       1024      0
+G3   old       91.06       115      119       128      99    127       1        1          1       1022      0
+G3   same      87.90       128      127       128     124    128     128      123        121       1022      0
+G3   fresh     80.75       128      124       128     123    128     128      119        118       1023      0
+
+Extra requirements. Gain of 64 histories. Recall requires both facts at 90% on both panels.
+C fresh   FPP FAIL WRONG
+C gain    PPP PASS RIGHT
+C recall  PPP PASS RIGHT
+G fresh   FPF FAIL RIGHT
+G gain    FPP FAIL RIGHT
+G recall  PPP PASS RIGHT

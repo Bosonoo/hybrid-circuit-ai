@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 — whole-session comparison locked   2026-12-14 19:43:38 UTC   status: waiting
+
+- [Decision code](round2/social_report.py). Baseline is Q1b from all six incoming files. Finish it before practice. No tuning on these answers. Check all 12 exact sentences including proper endings, all four crossed versions, the later four sentences, complete new names and the two activities. Q requires the quiet mark separately for F and B. Retention counts unknown speech, stillness and both, each separately within five points. A below-threshold synthetic check tripped every intended veto. No new score or new target.
+
 ## Q1 — arithmetic check   2026-12-14 19:40:22 UTC   status: passed, still no fit
 
 - [Measured errors](round2/checks/Q1_numeric.json), [verifier](round2/social_numeric.py). Six I1 fixtures, the same new inputs per pair, 40 streams × 24 messages in each of two batches. Matched encoded inputs to the double precision reference. Maximum error in six-message blocks 0.00000212 C and 0.00000170 G. Both below 0.0001 as forecast. With 24 messages together the largest errors were about 0.0132 C and 0.00675 G. With one at a time, both below 0.0000004. This measures arithmetic, not an effect on task scores. No older training or scoring has been changed.

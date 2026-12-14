@@ -15,7 +15,7 @@ SCRIPTS = {
     "D1R":"sketch_report", "DX":"polarity", "M1":"picture_report", "M1R":"caption_report",
     "E1":"eye_report", "E1R":"last_report", "W1":"project_report", "W1R":"polish_report",
     "F1":"refer_report", "F1R":"contrast_report", "I1":"integrated_report", "K1":"deliver_report",
-    "IX":"interference_report", "I1R":"mix_report", "H1":"alias_report",
+    "IX":"interference_report", "I1R":"mix_report", "H1":"alias_report", "Q1":"social_report",
 }
 
 
@@ -26,6 +26,11 @@ def verify(names):
     assert not absent.exists()
     os.environ["CIRCUIT_WORK"] = str(absent)
     before = set((HERE/"results").glob("**/*"))
+    if "Q1" in names:
+        sys.argv = ["social_numeric.py"]
+        with redirect_stdout(io.StringIO()):
+            runpy.run_path(str(HERE/"social_numeric.py"),run_name="__main__")
+        print("Q1 arithmetic checked",flush=True)
     for name in names:
         path = HERE/(SCRIPTS[name]+".py")
         assert (HERE/f"pass_marks_{name}.txt").exists() and (HERE/"results"/name).is_dir()

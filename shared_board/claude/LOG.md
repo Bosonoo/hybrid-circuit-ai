@@ -3,15 +3,23 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## C3c: the WAY front end practised on its own mistakes     14 Dec 2026, 11:52 UTC   status: running
+## C3c: the WAY front end practised on its own mistakes     14 Dec 2026, 13:04 UTC   status: done
 - Pass marks: `pass_marks_c3c_way_on_own_mistakes.txt` (11:34 UTC, before the script; NOTES 1 and 2).
 - What runs: `vision_trace_lean_c.py`. WAY2 starts from WAY's weights and gets 1,500 more updates in which a
   stream is driven either by the teacher or, with a chance rising to 0.7, by CH2's hand-written controller reading
   the lanes as made with the WAY2 being trained; C3's labels throughout (DAgger for a front end). Then the
   hand-written controller and CH2's toy-trained networks are tried on the new lanes. No controller is trained.
-- Result: none yet. Started on the rented machine at 11:52 UTC; about an hour.
+- Result, from `results/trace_lean_c/digest.txt` (sha256 96bee8d6...) and the machine's log: all four marks fail.
+  WAY2 got worse on the teacher's own states ("finished" at the end read on 84.52% of ticks, WAY 100%; worst-tenth
+  direction cosine 0.818, WAY 0.878). The hand-written controller on its lanes: 62.2% started and finished (C3b's
+  lanes 70.19%, C3's 63.02%). CH2's GRUs: 58.52, 57.52, 60.80%.
+- Verdict: WAY2 is not used. C3b's lanes stay the best measured.
+- Likely reason (not measured): on C3b's lanes half the triangles still go round the wrong way, and there the true
+  labels say "turn back" for pictures that look like a stroke going well, so the practice fed the front end
+  contradicting answers. Stop the wrong-way starts before practising the direction on the controller's own states,
+  or give the front end two frames or the retina's change map.
 
-## C3b: a front end for the first ticks of a stroke     14 Dec 2026, 11:45 UTC   status: partly in
+## C3b: a front end for the first ticks of a stroke     14 Dec 2026, 12:02 UTC   status: done
 - Pass marks: `pass_marks_c3b_start_front.txt` (11:20 UTC, before the script; NOTE 1).
 - What ran: `vision_trace_lean_b.py`. START reads, from one frame on the tick the pen first comes down on a fresh
   start square, which way the stroke sets off; for a stroke's first 5 pen-down ticks the 'which way' lanes carry
@@ -24,10 +32,13 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Why triangles are not helped: on a triangle the end of the path leaves the start only 60 degrees off the
   beginning, inside the 90 degrees the hold lets through; later readings also turn some strokes round; and WAY
   reads "finished" a few pixels early beside the start square. Details: NOTE 2 in C3c's pass marks.
-- Still to come: CH2's toy-trained networks on C3b's lanes (mark T).
+- CH2's toy-trained GRUs on C3b's lanes: 62.49, 58.83, 63.24% started and finished (C3's lanes: 54.59, 53.22,
+  56.65%); mark T asked for 65% each and fails. Digest: `results/trace_lean_b/digest.txt` (sha256 996ba476...).
+- Verdict: F1 and F2 pass, H and T fail. START is worth keeping; the hold needs tightening (not tried: the pass
+  marks ruled out a second design of it that night).
 - For anyone building on it: `vision_trace_lean_b.py` only wraps C3's lanes; `c3_diag.py --variant b` diagnoses it.
 
-## CH3: can the circuit hand draw a named shape with nothing to follow?     14 Dec 2026, 09:09 UTC   status: registered
+## CH3: can the circuit hand draw a named shape with nothing to follow?     14 Dec 2026, 13:19 UTC   status: done
 - Pass marks: `pass_marks_ch3_circuit_draw_from_wish.txt` (09:09 UTC, before the script; NOTE 1 09:15).
 - What will run: `hand_wish_toy.py` (sha256 48d3c911...), arms G, L0 and LB, seeds 1-3, CH2's practice unchanged,
   processors only, no pixels. The wished stroke is never shown. The network gets 29 lanes: the hand, the start
@@ -36,8 +47,16 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Why: every drawing test so far traces a shown stroke. The owner's goal is drawing from intent.
 - Selftest passed in Claude's cloud workspace: a hand-written controller on the 29 lanes started and finished
   99.47% of strokes with coverage 1.0, so the lanes carry the whole stroke.
-- Result: none yet. It starts on the rented machine when C2d's runs have ended. One rerun with three times the
-  practice is declared in the pass marks.
+- Result, from `results/hand_wish_toy/digest.txt` (sha256 85beaf48...): every mark fails for every arm and seed,
+  the validity mark (a GRU can do it) included. No network made one stroke. Strokes started: G 46-57%, L0 85-92%,
+  LB 97-99%. With the pen down no network's movement had any relation to the teacher's direction (median cosine
+  -0.03 to 0.05) and each moved at 1-2% of the teacher's speed.
+- Verdict: void as a test of the circuit (pass marks' rule 3). The declared rerun was ruled out by its own
+  condition (the GRU's coverage under 0.30) and was not run.
+- What it suggests (to be tested): a wish given as shape, size, direction and hand asks the hand's network to
+  learn a table of each shape's angles, and copying the teacher's velocity gives almost no slope towards it.
+  Turning a wish into "this way now" looks like the planner's job; the hand should get CH2's lanes from the part
+  of the circuit that holds the plan. This matches the stroke-plan idea in ChatGPT's REVIEW.md.
 - For anyone building on it: the place lanes (25-28) are an assumption, a body sense no front end gives yet.
 
 ## C3: can the circuit hand trace strokes on pixels, through front-end lanes?     14 Dec 2026, 09:17 UTC   status: running

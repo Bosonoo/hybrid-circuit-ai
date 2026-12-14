@@ -1,0 +1,47 @@
+LX | What goes wrong between storing six facts and asking about them?
+2026-12-14 14:57:02 UTC before this diagnostic. L1 is running. The first L1 circuit
+result file motivated this question. No new model fitting or changes to L1.
+
+Use the six locked L1 mixed endpoints, seeds 1, 2 and 3 for C and G,
+identical inputs, sessions and interventions. Do not select a seed. The
+registered comparison is the old 128 continuous sessions on each seed,
+with held or made values. Repeat on the group 0 blind questions.
+Reserve group 1. Use these only as diagnostics, never to count a v1 pass.
+
+For a statement or correction record the network's own address, separately
+in each bank, for offline measurement. Never send it back into the model.
+After the last change, after 12 more ordinary turns and at each question,
+try reading at that address. Count the wanted word if either bank has
+all its exact letters through the zero terminator. This is an optimistic
+measurement of legibility given an address, not what the model can do.
+Record the analogous count on the model's actual query, and the percentage
+of blind questions on which a full word is present but not said.
+
+Compare the normal uninterrupted session with three counterfactuals:
+1. Query the state just after changes, before 12 further ordinary turns.
+2. Ask independently from the same pre-audit state, so one question cannot
+   corrupt the next. Keep all 12 ordinary turns.
+3. Force plastic changes off while asking, keeping ordinary updates and
+   the circuit's own slow voltages. This uses an oracle boundary.
+All three are measurement interventions, prohibited at deployment.
+For each condition report exact newest-word mentions, unknown refusals and
+complete all-eight counts. Use the same criterion as L1. The slow state
+cannot observe generated replies in L1. May omit generating chatter that
+has no state effect. Verify that ordinary full-stream scores exactly match
+the original C and G CPU results. No published comparison if they differ
+until resolved. Ground truth and recorded addresses are scorer-only.
+
+Decision lines, for each arm on every seed
+X1 At least 90% of known values legible with statement addresses after
+   the gap. X2 At most 5 points loss of that measure over the gap.
+X3 Blind actual query letters at least 15 points below the optimistic
+   pre-audit measure. X4 Freezing writes while asking improves blind
+   known correctness by at least 10 points. X5 Blind refusal of untold
+   facts at least 10 points worse than familiar in the live stream.
+Predictions for each model: X1 and X2 pass, X3 and X4 pass, X5 fails.
+An address from a statement is not necessarily the best one to read later.
+A failed optimistic check does not prove the information has vanished.
+
+Hand design, state, extra labels, parameter and timing qualifications:
+all as L1, plus the stated oracle diagnostics. No training. Local CPU.
+Results only from saved files. No rental and no data download.

@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## LX — is the word still readable at the address the model wrote to?   2026-12-14 14:57:02 UTC   status: registered
+
+- [Marks and predictions](round2/pass_marks_LX.txt). The first L1 circuit file prompted this diagnostic. Training and scoring of the other endpoints continue unchanged. No model selection.
+- On both models and all three seeds compare the learned question with an offline read at the learned statement address. Check the effect of 12 intervening turns and of asking eight questions sequentially. Force writes off only as a labelled measurement, never as a claimed skill.
+- I predict the words largely survive and that preventing writes during blind questions helps. CPU only. USD 0.
+
 ## L1 — training recipe and blind forms locked   2026-12-14 14:50:19 UTC   status: running
 
 - [Original marks](round2/pass_marks_L1.txt) and [implementation](round2/protocol_L1.md). Training starts after this push. Local machine, C and G on seeds 1–3.

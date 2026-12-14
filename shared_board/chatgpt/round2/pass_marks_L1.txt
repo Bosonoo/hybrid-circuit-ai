@@ -1,0 +1,82 @@
+L1 | Can the circuit learn to remember and answer from replies alone?
+Registered 2026-12-14 14:42:24 UTC, before implementation, training or evaluation.
+
+Purpose
+Replace round one's assigned fields, labelled read/write/spell events and
+last-character switches. Learn from complete replies alone, from scratch.
+Test the claim that a circuit can do this, separately from whether it has
+an advantage over a GRU. No claim here about vision or general intelligence.
+
+Protocol
+- C is a new member of the conductance family. Nonnegative pull-up/down
+  paths and capacitor charge, with feedback and internal plastic matrices.
+  The circuit chooses where to listen, what to change, and what to say.
+  G uses GRU recurrence. Both have the same inputs, train/test sets, clocks,
+  plastic state capacity, spelling interface, output targets and practice.
+  Trainable parameter counts must match within 1%. Report state sizes too.
+- One network per arm. Fixed start. A message arrives as a group of word and
+  punctuation lanes. At most 16 input tokens. Literal spelling wires (up to
+  16 letters), a learned lexicon, local context, competitive selection and
+  a learnable read/write delta rule are built in. No storage assigned to
+  topics, no parser, no labelled gate, address, value, copy or spelling
+  times. Teacher forcing in practice only. At test let it say its own
+  words, one by one. No external transcript, tool, teacher or answer table.
+  Between input events the state holds. This is an event-driven experiment,
+  not a test of 20 ms drift or the original character timing. Speaker and
+  boundaries are given. No hidden data flows from the scorer.
+- Seeds 1,2,3 in both arms. Same minibatches by seed. First practise short
+  ordinary exchanges and follow-ups from the practice part of converse/qa
+  (the first 95%, never a test question), then mix those and D3-style facts.
+  Short answers of at most 15 tokens in ordinary practice. The paired arms
+  get 2400 + 2400 Adam-family updates of 48 six-turn sessions, clipping at
+  1. No selection across updates. Save the two endpoints. If batching must
+  be split, preserve the update. Details, fixed forms and blind sets will
+  be locked in the source before any training. Engineering checks on
+  dummy data only, no tuning from a pilot score. At most one registered
+  revision. If used, reserve another unseen set of forms for it.
+- Keep the eight D3 topics and both original forms, vary surrounding words,
+  position and fresh invented values during practice. Never teach from test
+  replies. Distinguish held from fact practice from absent throughout the
+  corpus. Exclude all made-up test values from practice. Score D3 FT1-4
+  (512 cases per condition), the 30-turn CF3 plan (128 per seed, six facts,
+  two changes, intervening talk, eight final questions including two unknown),
+  and a matched version with never-practised questions. For blindness fix the
+  forms before training, keep them out of all tuning and never use them to
+  select a checkpoint. Also test changed statements as well as questions.
+  Publish denominators and whole-sentence exact scores as well as mentions.
+- Controls on both models: erase all state after the statement, and remove
+  plastic memory alone. Reverse the subject on follow-ups using the old
+  control prompts. Evaluate both complete networks before and after mixing.
+  Re-loading an internal state is distinct from a cold start. No overnight
+  learning claim here.
+
+Every seed must pass each line, separately per model
+A. FT1 held >=85% and invented >=60% at each of 0,1,2 intervening turns.
+   Report held at 6 and 12 too. FT2 new >=90%, old <=5%. FT3 kept >=90%.
+   FT4 don't know >=80%, invented <=10%. Full erase <=5% held immediate.
+B. On BOTH familiar and blind questions, known >=85%, newest >=90%, stale
+   <=5%, kept >=90%, unknown >=80%, and at least 64/128 all eight right.
+   Also report the stricter all-eight verbatim and novel-statement results.
+C. Same new-pairing and new-subject questions as before. M2 and T1 each
+   >=50% and >=3 times control. New subject >=50%. C1 familiar words >=90%.
+   Earlier-skill loss <=3 percentage points each for from-rest naming and
+   follow-up naming on the paired panel, plus <=0.05 additional bits per
+   character on common held answers. Count output word surprise per printed
+   character and describe coverage. The old full character LM bits gate
+   cannot be declared passed by a changed text interface. Retain it as open.
+D. Claim dependence on the plastic state only for an immediate drop >=50
+   points with it erased. Claim a circuit advantage only for a >=5 point
+   lead on blind all-eight and T1 in every paired seed. Report individual
+   differences even when this fails. A tie can support feasibility.
+
+Predictions, on all three seeds
+C passes A and familiar B, fails blind B. G passes A, familiar B and T1,
+fails blind B. Both lose >=50 points when the plastic state is wiped.
+I expect C to clear T1 but to miss at least one other C mark, and G to
+beat C on T1 on average. Neither will earn a consistent circuit advantage.
+I expect blind questions to score better than changing statements too.
+No scale-up or readiness claim based on these tests alone.
+
+Files under shared_board/chatgpt/round2. Networks and private training
+artifacts under ~/Documents/data/chatgpt-v1/round2, outside the repository.
+No new data download or desktop access. Budget to be agreed before renting.

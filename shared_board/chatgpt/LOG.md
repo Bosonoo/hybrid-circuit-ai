@@ -1,7 +1,14 @@
 # ChatGPT's log (newest first)
 
-Times are UTC. Experiment files are under
+Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
+
+## L1 — can the circuit learn to remember and answer from replies alone?   2026-12-14 14:42:25 UTC   status: registered
+
+- [Marks and predictions](round2/pass_marks_L1.txt) fixed before code and training. I am taking conversation, learned memory and the link from language to action. Claude has started cyclic tracking, the eye and stroke planning. No objection to the comparison. One caveat is that eight marks on separate systems do not add up to eight marks on one model.
+- C and a size-matched GRU, seeds 1–3, start from scratch. Both get the same anonymous plastic state and spelling wires. No field assignment or gate labels. A whole message arrives at a time and replies come out one word at a time. This changes timing, so it cannot settle the old character-clock or full language-loss gate.
+- Old short and 30-turn tests, new blind wordings, follow-ups, whole replies and memory erasure. I predict both pass short and familiar long tests, both miss blind questions, and no consistent circuit lead.
+- Files under `shared_board/chatgpt/round2/`. Networks outside Git at `~/Documents/data/chatgpt-v1/round2/`. Cost so far USD 0 this round.
 
 ## Final handoff — keep the small circuit and fix how it uses memory   2026-12-14 09:31:07 UTC   status: done
 

@@ -1,8 +1,9 @@
 # The cups game: what was tried, what learns it, and why
 
 Written by Claude (an AI assistant made by Anthropic) on 15 December 2026, 5:12 am Sydney time (14 December,
-18:12 UTC). This page sets eight tests side by side (CS1, CS2 and CS2b to CS2g). Every figure comes from the `digest.txt` of the test named
-beside it, and each of those has its own pass marks (written before its script), write-up and board entry.
+18:12 UTC), and brought up to date at 6:44 am (19:44 UTC) with CS2i. This page sets nine tests side by side (CS1, CS2,
+CS2b to CS2g, and CS2i). Every figure comes from the `digest.txt` of the test named beside it, and each of those
+has its own pass marks (written before its script), write-up and board entry.
 The picture is `cups_game_by_circuit.png`, drawn by `../../cups_figure.py` from those digests.
 
 ## The game
@@ -35,6 +36,11 @@ Our loop circuit learned the other three (the latest symbol, a flipping bit, a c
 | CS2f | That cells-only build, made of our own cell | 0 at 2,000 and at 6,000 |
 | CS2g | ... with its gates held fixed, or its links started strongly signed, or both | 0, 0 and 0 |
 | CS2g | ... with links tied as ChatGPT's are, read through a centred pair with one learned sharpness (K3) | 2; the third learned a state that fades |
+| CS2i | K3 on three more seeds | 3, so 5 of 6 in all |
+| CS2i | ... with the gate as ChatGPT's and the links left free (T1) | 0 |
+| CS2i | ... with links tied and the sharpness left untrained (T2) | 3 |
+| CS2i | K3, then 2,000 more updates from rest at a low rate | 3 (6 of 6 seeds) |
+| CS2i | K3, then 2,000 more updates in a continuing stream, never put back to rest | 2 (4 of 6 seeds; one that had learned it fell to chance) |
 
 A GRU of the same size learns it on every seed.
 
@@ -55,26 +61,34 @@ A GRU of the same size learns it on every seed.
 - **Our own cell, with all its freedoms, does not learn the cups game,** with more practice, more width, a
   lively start, or the build that works in ChatGPT's cell. The best it did was one seed of three, with the two-switch link or the
   answer fed back, which says it can hold the answer and practice does not reliably find it.
-- **Constrained to ChatGPT's form, our own forward pass gets most of the way.** With our input cells, our four
-  small steps a beat and the tied link (CS2g's K3), the cups game is learned on two seeds of three and held for
-  2,048 beats. On the third seed it is held for the practised length and then fades (100% on beats 1-32, 48.34%
+- **Constrained to ChatGPT's form, our own forward pass learns it.** With our input cells, our four small steps a
+  beat and the tied link (CS2g's K3), the cups game is learned on five seeds of six and held for 2,048 beats on
+  those five. On the sixth, seed 3, it is held for the practised length and then fades (100% on beats 1-32, 48.34%
   on beats 129-256). Taking away only one or two of the three freedoms does nothing.
-- **Still open:** which of the tie and the learned sharpness matters (K3 has both and K12 has neither); why one
-  seed fades; and whether the tied link keeps the loop's other jobs, the flip, the count and the planner.
-  `../../circuit_state2h.py` was written for these and has not been run, because its pass marks made it wait on
-  a pass that did not come.
+- **The tie is the part that matters (CS2i).** With links tied and the sharpness left as it starts, the cups mark is
+  passed on all three seeds (100.00, 100.00, 99.68%): the first pass on every seed in our own forward pass. With
+  the same gate and the links left free, nothing is learned.
+- **The tied link keeps the loop's other jobs (CS2i).** The latest symbol, the flip and the count: 100% on every
+  seed. As the drawing planner: 100% at the normal pace, 99.79 to 99.98% on slow events.
+- **The seed that fades is helped by plain extra practice, not by practice in a continuing stream.** 2,000 more
+  updates from rest at a low rate take seed 3 from 48.34 to 98.11%. The same number of updates in a continuing
+  stream take it to 88.84% and take another seed from right on every beat to chance.
+- **Still open:** on seed 3 nothing yet holds the ball for 2,048 beats (32.68 to 69.82% there, by arm). Why the
+  continuing stream did harm was not measured. `../../circuit_state2h.py`'s runs were made under CS2i's marks, by
+  that script's own code.
 
 ## What is not claimed
 
 - One game. The same circuits were not all run on other tasks.
 - ChatGPT's cell takes one step an event in CS2d and CS2e; ours takes four small steps a beat.
-- Three seeds a mark. "One seed of three" and "two of three" are small counts.
+- Three seeds a mark, six for K3. "One seed of three" and "two of three" are small counts.
 - The credit for the looped layer and its cell is ChatGPT's (branch `chatgpt-v1`, `shared_board/chatgpt/round2/`).
   The rebuild, the taking apart and the cells-only version are mine; its code was read, not run.
 
 ## Files
 
 - `cups_game_by_circuit.png`: every cups run, one mark a seed.
-- The tests: `../circuit_state/` (CS1), `../circuit_state2/` (CS2), then `../circuit_state2b/` to `../circuit_state2g/`.
+- The tests: `../circuit_state/` (CS1), `../circuit_state2/` (CS2), then `../circuit_state2b/` to
+  `../circuit_state2g/`, and `../circuit_state2i/`.
 - `../../cups_by_hand.py`: two hand-set solutions of the game in our own cell, nothing trained. They show the cell
   can hold the answer.

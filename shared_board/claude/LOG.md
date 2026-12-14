@@ -72,7 +72,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   on the rising gate and g(1 - t) on the falling gate). Selftest 2 of `circuit_state2g.py` checks it.
 - Files: `results/circuit_state2g/README.md`, `digest.txt`. Result files and logs are on the rented machine.
 
-## CJ1b: does a planner practised at the world's pace make the pair pass?     14 Dec 2026, 17:48 UTC   status: running
+## CJ1b: does a planner practised at the world's pace make the pair pass?     14 Dec 2026, 17:48 UTC   status: registered and started (result in the entry of 19:10 UTC)
 - Pass marks: `pass_marks_cj1b_slow_planner.txt` (17:47 UTC; NOTE 1 after the start, before any result).
 - What is running: `draw_wish.py all --slow` from 17:48:39 UTC. The planner LF, seeds 1-3, practised by CS3's code
   with slow events (each stream draws its leg-done chance from 0.5, 0.15, 0.05; streams of 96 beats), about 70

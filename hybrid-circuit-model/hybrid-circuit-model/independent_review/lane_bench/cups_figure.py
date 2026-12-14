@@ -1,8 +1,9 @@
 """Redraws results/cups_game/cups_game_by_circuit.png from the result digests (15 December 2026).
 
-Every cups-game run of CS1, CS2, CS2b, CS2c, CS2d, CS2e, CS2f and CS2g: the share of beats with the ball's place right on
-beats 129-256 of the test, one mark a seed. Nothing is averaged and nothing is left out. Plain matplotlib; the
-numbers are read from the digests beside this file and from nowhere else.
+Every cups-game run of CS1, CS2, CS2b, CS2c, CS2d, CS2e, CS2f, CS2g and CS2i: the share of beats with the ball's place
+right on beats 129-256 of the test, one mark a seed. Nothing is averaged and nothing is left out. A run that repeats
+an earlier one with the same score is drawn once. Plain matplotlib; the numbers are read from the digests beside this
+file and from nowhere else.
 
 usage (from lane_bench/):  python -I -B cups_figure.py [--out results/cups_game/cups_game_by_circuit.png]
 """
@@ -24,7 +25,12 @@ OURS = [("L", "Layered circuit with no loop"), ("LF", "Loop circuit as built (16
         ("LFv", "Loop circuit, lively start"), ("LWv", "Wide loop, lively start"),
         ("LPv", "One looped layer, lively start"), ("F1", "Input cells, looped layer, output cells"),
         ("K1", "… with its gates held fixed"), ("K2", "… with strongly signed starting links"),
-        ("K12", "… with both"), ("K3", "… with links tied as ChatGPT's are")]
+        ("K12", "… with both"), ("T1", "… gates as ChatGPT's, links left free"),
+        ("T2", "… links tied, sharpness left untrained"), ("K3", "… links tied as ChatGPT's are (six seeds)"),
+        ("KXr", "… the same, then more practice from rest"),
+        ("KXc", "… the same, then practice in a continuing stream")]
+MARK = {2000: ("o", 4.3, True, "2,000 practice updates"), 6000: ("^", 4.8, False, "6,000 practice updates"),
+        8000: ("D", 3.9, False, "6,000, then 2,000 more at a low rate")}
 THEIRS = [("D0", "Looped layer as ChatGPT built it"), ("D1", "… with soft signals"), ("D4", "… with every cell fast"),
           ("D2", "… with no input layer (lanes straight in)"), ("D3", "… with cells reading the answer"),
           ("D5", "… no input layer, cell readout, fast cells"),
@@ -54,15 +60,35 @@ def far_rows(name, arm_col, seed_col, upd_col=None, task_col=None, upd=2000):
     return out
 
 
+def kx_rows(name="circuit_state2i"):
+    """CS2i's second table: (stage, seed, share right on beats 129-256) for 'before', 'carry' and 'rest'."""
+    p = HERE / "results" / name / "digest.txt"
+    out = []
+    if p.exists():
+        for line in p.read_text().splitlines():
+            t = line.split()
+            if len(t) >= 6 and t[0].isdigit() and t[1] in ("before", "carry", "rest"):
+                out.append((t[1], int(t[0]), float(t[5])))
+    return out
+
+
 def read_all():
     rows = (far_rows("circuit_state", 1, 2, 3, 0) + far_rows("circuit_state2", 1, 2, 3, 0)
             + far_rows("circuit_state2b", 1, 2, None, 0) + far_rows("circuit_state2c", 1, 2, None, 0)
             + far_rows("circuit_state2d", 0, 1) + far_rows("circuit_state2e", 0, 1, 2)
-            + far_rows("circuit_state2f", 0, 1, 2) + far_rows("circuit_state2g", 0, 1, upd=6000))
+            + far_rows("circuit_state2f", 0, 1, 2) + far_rows("circuit_state2g", 0, 1, upd=6000)
+            + far_rows("circuit_state2i", 1, 2, 3, 0))
     data = {}
     for arm, seed, upd, far in rows:
         arm = "LPv" if arm == "F0" else arm                  # CS2f's F0 is LPv with 6,000 updates
         data.setdefault((arm, upd), {})[seed] = far
+    for stage, seed, far in kx_rows():
+        if stage == "before":                                # K3 itself; seeds 1-3 repeat CS2g's runs to the digit
+            k3 = data.setdefault(("K3", 6000), {})
+            assert seed not in k3 or abs(k3[seed] - far) < 0.005
+            k3[seed] = far
+        else:
+            data.setdefault(("KXc" if stage == "carry" else "KXr", 8000), {})[seed] = far
     return data
 
 
@@ -78,13 +104,15 @@ def draw(data, out):
         heads.append((y, title))
         y += 1.0
         for arm, label in arms:
-            ups = [u for u in (2000, 6000) if (arm, u) in data]
+            ups = [u for u in MARK if (arm, u) in data]
             for u in ups:
                 off = 0.0 if len(ups) == 1 else (-0.17 if u == 2000 else 0.17)
-                for s, v in sorted(data[(arm, u)].items()):
-                    ax.plot(v, y + off + (s - 2) * 0.085, marker="o" if u == 2000 else "^",
-                            ms=4.3 if u == 2000 else 4.8, mfc=col if u == 2000 else "white", mec=col, mew=1.0,
-                            ls="none", zorder=3, clip_on=False)
+                marker, ms, filled, _ = MARK[u]
+                seeds = sorted(data[(arm, u)])
+                step = 0.085 if len(seeds) <= 3 else 0.06    # one mark a seed, spread a little so none hides another
+                for i, s in enumerate(seeds):
+                    ax.plot(data[(arm, u)][s], y + off + (i - (len(seeds) - 1) / 2.0) * step, marker=marker, ms=ms,
+                            mfc=col if filled else "white", mec=col, mew=1.0, ls="none", zorder=3, clip_on=False)
             if not ups:
                 ax.text(66.0, y, "no result yet", ha="center", va="center", color="#6B6B6B", fontsize=7,
                         style="italic")
@@ -105,11 +133,9 @@ def draw(data, out):
         ax.text(-0.005, yy, title, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=9,
                 fontweight="bold")
     ax.set_xlabel("Beats with the ball's place right, beats 129-256 of the test (%)")
-    ax.legend(handles=[Line2D([], [], marker="o", ls="none", mfc="#444444", mec="#444444", ms=4.3,
-                              label="2,000 practice updates"),
-                       Line2D([], [], marker="^", ls="none", mfc="white", mec="#444444", ms=4.8,
-                              label="6,000 practice updates")],
-              loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, handletextpad=0.3, columnspacing=1.6,
+    ax.legend(handles=[Line2D([], [], marker=m, ls="none", mfc="#444444" if filled else "white", mec="#444444", ms=ms,
+                              label=label) for m, ms, filled, label in MARK.values()],
+              loc="lower center", bbox_to_anchor=(0.36, 1.0), ncol=3, handletextpad=0.3, columnspacing=1.2,
               borderaxespad=0.2)
     ax.set_title("Cups game: each mark is one seed of one circuit", loc="left", pad=22)
     fig.subplots_adjust(left=0.47, right=0.975, top=0.90, bottom=0.11)
@@ -124,7 +150,8 @@ def main():
     a = ap.parse_args()
     data = read_all()
     for k in sorted(data):
-        print(k, [data[k].get(s) for s in (1, 2, 3)])
+        print(k, [data[k][s] for s in sorted(data[k])])
+    print("marks:", sum(len(v) for v in data.values()))
     draw(data, Path(a.out))
     print("wrote", a.out)
 

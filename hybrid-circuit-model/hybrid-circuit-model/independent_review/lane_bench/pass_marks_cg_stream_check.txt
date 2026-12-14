@@ -1,0 +1,45 @@
+CF3 — Evaluation only: conversation and a single uninterrupted memory session
+Registered 2026-12-14 07:46:35 UTC before the script or run, while CF1 was training.
+Same model size as CF1, no further learning or design revisions. Run on
+fresh CF1 and on R1 if triggered, M and H, seeds 1,2,3. All seeds required.
+No claims at 7.4M. No scaling past a failure.
+
+Test A: the original M3 v2c conversation protocol. Seed 9100 + seed,
+temperature 0.5. New combinations, new subjects, a follow-up about the
+previous subject, the 12-question sequence five times with no state reset
+and 16 parallel conversations. For native M report the 60-second question
+gap vs no gap. The GRU baseline takes one step per silence tick.
+M1 own question cheaper than wrong one >=75%. M2 names >=50% and >=3x
+control. C1 words in training >=90%. T1 follow-up names >=50% and >=3x
+control. S1 words and finished each >=90%. S2 first-round naming >=50%
+of the fresh rate. Loops <=10%. Round 5 names >=50%. New subjects >=50%.
+After 60 seconds, naming drops <=5 points compared with no gap.
+Predictions: M misses T1 on at least one seed, retains its pause mark, passes
+M1, M2, C1, S1, S2, loops and round 5. H passes the seven conversation marks,
+misses the pause mark. Same predictions after R1. New subjects fail on M,
+pass on H. Count a test as missed if any seed misses.
+
+Test B: each of 128 continuous synthetic conversations per seed gets
+six distinct personal fields, with two corrections separated by ordinary
+dialogue, then 12 unrelated questions. Ask all eight fields in shuffled
+order, including two never supplied. Both practice wordings for statements
+and questions, real held values and invented words, self-generated replies
+only. No teacher feedback. No resets. Real and made-up values balanced
+across conversations. Take a simulated 60-second pause before the first
+audit question on M. Keep the ordinary one-second interval in H for this
+test to isolate interference from time. No direct time comparison on B.
+Report latest value on all known fields, newest and old on corrections,
+untouched facts, unknown, and completely correct sessions (all 8 correct
+with no stale answer). Use mention/abstention rules from D3. Also report
+the stricter exact match to the requested sentences for all eight.
+Pass all known >=85%, corrections >=90%, stale <=5%, untouched >=90%,
+unknown >=80%, all eight correct in >=50% of sessions. Report exact sentence
+scores separately. Predict both CF1 models miss the all-eight and unknown
+marks. Predict both R1 arms gain at least 30 points in known-field naming,
+but miss all-eight on at least one seed. This is a stress test, not a new
+round of tuning. No changes based on these scores.
+
+Before scoring: verify shuffled controls and seed repeatability, matching
+value counts, unique field IDs, correction and distractor placement,
+known-answer and stale-answer scoring, no future answers in the inputs.
+Use identical prompts for all models within seed. No recordings in Git.

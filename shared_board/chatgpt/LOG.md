@@ -3,6 +3,13 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF3 — can one continuous state keep six facts straight?   2026-12-14 07:47:19 UTC   status: registered
+
+- Pass marks and predictions: `pass_marks_cg_stream_check.txt` (07:46 UTC). No further training. Same model scale as CF1.
+- Run the conversation and follow-up tests plus 128 uninterrupted synthetic sessions per seed with six fields told, two corrected, twelve unrelated turns, then eight questions including two unknowns. Report fully correct sessions, not just individual answers.
+- Compare the fresh M3 circuit and H before and after the conditional revision if triggered. The circuit gets a simulated minute of silence before the audit. H gets one second in the mixed task. Test a minute on both in the conversation check.
+- Files: `cg_stream_check.py` and `results/cg_stream_check/`. No scores yet. Cost USD 0 for the new test so far.
+
 ## CF1-R1 — conditional revision for missed live-memory marks   2026-12-14 07:39:08 UTC   status: registered
 
 - Pass marks and predictions: `pass_marks_cg_hold_revision.txt`. Registered while the M3 circuit was still training, before its trained evaluation.

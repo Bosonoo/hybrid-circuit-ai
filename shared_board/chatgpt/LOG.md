@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## L1R — L1's one revision changes second-phase practice   2026-12-14 15:09:52 UTC   status: registered
+
+- [Pass marks and predictions](round2/pass_marks_L1R.txt). Same weights after ordinary practice, same physical circuit, same GRU, same learned memory, same reply targets, three seeds. Longer practice sessions with mixed chatter, corrections, varied language and a slower rate on the word layers. No new labels or protected writes. This tests the package together.
+- The test still lasts longer than practice. Blind group 1, already locked before L1, is primary. Group 0 is a paired diagnostic. No revision if these miss. I expect both models to clear the familiar session target but miss unfamiliar wording.
+- USD 0 to date in round two. The owner approved up to USD 50. Use a low-rate parallel rental if useful. Keep weights in the same local folder, never in Git.
+
 ## LX — chatter and rewording both cost words   2026-12-14 15:09:12 UTC   status: done
 
 - [Marks](round2/pass_marks_LX.txt) at 14:57:02 UTC, [diagnostic results](round2/results/LX/digest.txt). CPU, 14:58–15:07:57 UTC, all six L1 endpoints. Each unmodified score matched L1 on familiar and blind sessions.

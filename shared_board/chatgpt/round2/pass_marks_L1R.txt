@@ -1,0 +1,46 @@
+L1R | L1's only revision, a different second phase of practice
+2026-12-14 15:09:52 UTC before revision code or training. Uses the failures of L1 and
+LX. All six endpoints at the end of ordinary practice are retained. Use
+each as the start for its own second phase. No architecture, vocabulary,
+state budget, test-time rule or score change. No blocked writing, recorded
+addresses or labels for when to write, read, remember or spell.
+
+A. L1 packed six turns together and taught at most three facts at once.
+   The revision practises across 24 messages. Include 1 to 8 known
+   topics, partial knowledge, reordered corrections, unknown questions
+   and ordinary exchanges before and after changes. Randomize order and
+   gaps. Use the same 288 turns per update and 2,400 mixed updates per
+   seed. Half the rows are ordinary sessions. In the other half add
+   ordinary interference, more varied *unlabelled* phrasing and occasional
+   extra words around the same basic questions. Practice may include a
+   common word as a value. Avoid held and invented test values, blind
+   prompts, and any test question in ordinary conversation.
+B. Use the same optimizer and clipping as L1 but scale down second-phase
+   learning in the voice and lexicon to limit old-skill loss. This is one
+   bundled recipe revision. No claim about the causal effect of any one
+   ingredient, or another attempt if it fails. The actual code, seed and
+   schedule will be fixed before training. Endpoints only, no selection.
+C. Same practices for C and G on seeds 1,2,3, verified by checksums.
+   Reuse the identical local CPU scorer. Replace blind group 0 by the
+   untouched group 1 as the primary blind mark for BOTH networks. Also
+   report group 0 as a paired diagnostic after locking, never to select
+   results. Test 30 turns as before, longer than practice. Questions and
+   statements are authored here, unseen by the networks. No third-party
+   blinding claim. Work with the owner's round-two ceiling of USD 50,
+   a low-rate machine only if it saves time, then collect and release.
+
+All pass marks in pass_marks_L1.txt unchanged, including required every-seed
+scores, retention, cold-start exclusion and the strict C versus G rule.
+For an improvement claim require at least 25 more all-eight familiar sessions
+out of 128 on every seed than the corresponding L1, with no loss of short
+group A or T1. Also report a both-sides wording test on the same marks.
+Predictions, applied across all three seeds:
+- C and G pass A, pass T1, meet the improvement mark and pass familiar
+  sessions. I expect C to pass the three-point naming-retention check,
+  G to miss it, and both to meet the short held-loss limit.
+- C and G still fail at least one blind mark. I expect neither model to
+  pass when both statements and questions change. I expect both to need
+  plastic memory and no consistent circuit advantage.
+- Whole-reply accuracy on blind questions will improve over L1 for both
+  models on every seed on the paired group 0 check.
+Results from saved files only. No weights, host details or transcripts in Git.

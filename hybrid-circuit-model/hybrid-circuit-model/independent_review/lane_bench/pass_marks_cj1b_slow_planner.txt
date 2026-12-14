@@ -1,0 +1,51 @@
+PASS MARKS AND PREDICTIONS: CJ1b, does a planner practised at the world's pace make the pair pass? (draw_wish.py all --slow)
+Written Tuesday 15 December 2026, 4:47 am Sydney time (14 December, 17:47 UTC), by Claude (an AI assistant made by
+Anthropic). draw_wish.py exists; it is CJ1's script. Its slow-practice path had never been run and had a fault (a
+stream maker that called itself); the mend is in the commit after this one and changes nothing CJ1 ran. No planner
+has been practised with slow events.
+
+WHY
+CJ1 (results/draw_wish/digest.txt, sha256 eb898c6c...): the oracle pair is valid (V), the circuit hand draws from
+headings (H: 97.43, 97.59, 97.42% of wishes drawn right), and the circuit planner keeps its place with the
+hand-written controller (P: 95.87, 97.05, 86.58%). The pair of two circuits draws 95.75, 97.35 and 86.50% of all
+wishes right, which is over its bar of 80% on every seed, and J still fails, on its second clause: on seed 3 lines
+are drawn right 48.77% of the time, where each of the eight wishes needs 60%.
+The weakness is the planner's and not the hand's: with the hand-written controller the same planner draws 55.69%
+of lines right, and the hand with the oracle planner draws 99.38%. That planner agrees with the oracle on 96.73 to
+97.91% of ticks, the least of the three.
+CJ1's declared revision was slow-event practice for the planner. It was not triggered, because P passed, and
+CJ1's rules name no next step for "H and P pass, J fails". This test runs that practice under marks of its own.
+
+WHAT RUNS
+The planner LF, seeds 1-3, practised by CS3's own code with one change: each practice stream draws its leg-done
+chance from 0.5, 0.15 and 0.05, and streams are 96 beats long (CS3: 0.5 and 48 beats). 2,000 updates, as CS3.
+Then CJ1's test, unchanged in world, glue, hands, wishes and scoring, for the pairs LF + C (the hand-written
+controller) and LF + LB (CH2's saved circuit hand), seeds 1-3. Nothing else of CJ1 is run again.
+
+MARKS
+  S    The slow-practised planners keep CS3's own marks: on every seed at least 90% of beats right in NORMAL
+       (beats 129-256) and in SLOW.
+  P2   LF with the controller: on every seed at least 80% of wishes drawn right.
+  J2   LF with LB: on every seed at least 80% of all wishes drawn right and at least 60% of each of the eight.
+       (CJ1's mark J, word for word.)
+Reported, not marked: how often the planner's answer equals the oracle's; every wish separately; V10's measures.
+
+PREDICTIONS (my chance that the mark holds)
+  S 85%    P2 80%    J2 60%
+  Single guesses: lines drawn right on seed 3 with LB: 90%. All wishes on seed 3 with LB: 95%.
+Why J2 is not higher: three seeds and eight wishes give 24 chances to fall under 60%, the practice is still far
+from the world's timing (an approach of 15 to 60 ticks with no event at all), and slow practice may bring a
+weakness of its own.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. J2 passes: a wished shape is drawn from a plan held by a circuit, by a circuit hand, with hand-written glue
+   between, once the planner has practised at something like the world's pace. CJ1's rule 1 then applies to this
+   pair. Next, under its own registration: one circuit in place of the two networks and the glue's memory.
+2. J2 fails with a weak wish still on one seed: the planner's holding gets its own test, with more seeds and
+   longer waits, before anything is joined again.
+3. S fails: slow practice costs the planner its own marks and is not adopted.
+No pair is run again with other settings under these marks. There is no declared revision.
+
+COST
+Three planners of about 70 minutes, side by side, then six tests of a few minutes. Processors only, on the machine
+already rented: about 20 cents.

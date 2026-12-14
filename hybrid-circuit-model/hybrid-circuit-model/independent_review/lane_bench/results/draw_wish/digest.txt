@@ -1,0 +1,34 @@
+CJ1 (draw_wish.py; pass_marks_cj1_draw_wish.txt): do a planner and the tracing hand draw a wished shape with nothing to follow?
+Test: 200 streams of 1,500 ticks, bench seed 7, the same wishes for every pair. 'right': wishes drawn right (pressed within 2 px of the start, ended by a lift,
+at least 90% of the wished path within 3 px of ink, at most 10% of the ink beyond 3 px of the path). 'agrees': ticks with a wish on where the planner's answer is the oracle's.
+'v10 cov', 'v10 px': V10's coverage at 1.5 px and distance from the path (medians). Planners: O oracle, LF CS3's circuit, G CS3's GRU. Hands: C controller, LB circuit, G GRU.
+
+PLANNERS as practised here, against CS3's result files (NORMAL: beats 129-256, all beats, whole shapes; SLOW: all beats, whole shapes)
+  LF s1                     NORMAL 100.00 100.00 100.00   SLOW  99.68  98.67   CS3's NORMAL scores: equal
+  LF s2                     NORMAL 100.00 100.00 100.00   SLOW  99.96  99.49   CS3's NORMAL scores: equal
+  LF s3                     NORMAL  99.96  99.98  99.98   SLOW  99.17  97.44   CS3's NORMAL scores: equal
+  G  s1                     NORMAL 100.00 100.00 100.00   SLOW  99.51  97.34   CS3's NORMAL scores: equal
+  G  s2                     NORMAL 100.00 100.00 100.00   SLOW  99.57  97.70   CS3's NORMAL scores: equal
+  G  s3                     NORMAL 100.00 100.00 100.00   SLOW  99.37  96.83   CS3's NORMAL scores: equal
+
+planner hand seed practice  wishes  right started lifted agrees  cover3 v10 cov  v10 px  ms         line  corner-le  corner-ri  hook-left  hook-righ  square-le  square-ri     zigzag
+O       C       0 CS3         1257  97.61   99.12 100.00 100.00   1.000   1.000    0.89  1300     100.00      98.17      99.36      99.36      97.44      96.97      96.71      92.14
+O       LB      1 CS3         1247  97.43   99.84 100.00 100.00   1.000   0.984    0.93  1340     100.00     100.00     100.00      98.73      98.68      95.15      94.04      92.09
+O       LB      2 CS3         1247  97.59  100.00 100.00 100.00   1.000   0.977    0.95  1340     100.00     100.00     100.00     100.00      99.34      94.55      95.39      90.58
+O       LB      3 CS3         1242  97.42   99.92 100.00 100.00   1.000   0.932    0.96  1360      99.38     100.00     100.00      98.73      98.68      93.29      94.67      94.20
+LF      C       1 CS3         1260  95.87   98.97 100.00  99.55   1.000   1.000    0.89  1300     100.00      98.17      98.73      98.73      97.44      95.18      89.47      87.86
+LF      C       2 CS3         1256  97.05   99.04 100.00  98.78   1.000   1.000    0.89  1300      99.39      98.17      99.36      99.36      97.44      96.36      94.74      90.71
+LF      C       3 CS3         1259  86.58   99.05 100.00  97.91   1.000   0.990    0.88  1300      55.69      98.17      98.73     100.00      77.42      96.39      89.47      76.43
+LF      LB      1 CS3         1247  95.75   99.84 100.00  99.52   1.000   0.980    0.93  1340     100.00     100.00     100.00      98.73      98.68      93.33      85.43      88.49
+LF      LB      2 CS3         1246  97.35  100.00 100.00  98.34   1.000   0.977    0.95  1340     100.00     100.00     100.00     100.00      99.34      94.55      93.42      90.51
+LF      LB      3 CS3         1244  86.50   99.92 100.00  96.73   1.000   0.809    0.96  1340      48.77     100.00     100.00      99.36      80.26      92.12      87.33      84.06
+G       G       1 CS3         1138  66.78   99.91  96.05  66.94   1.000   0.903    1.06  1400      99.33      98.65      91.72     100.00      13.95      98.10       1.48      12.12
+G       G       2 CS3         1214  83.28   99.42  99.34  83.36   1.000   0.975    0.96  1380     100.00      98.75      98.69      96.79     100.00      63.69      95.92       0.00
+G       G       3 CS3         1174  58.26   99.91  98.55  73.74   1.000   0.897    1.16  1440     100.00      97.39      73.65      74.83      44.76      58.00       8.33       0.00
+
+MARKS
+  R  planners repeat CS3's NORMAL scores: PASS (6 of 6 equal)
+  V  oracle + controller: right 97.61, least of the eight 92.14: PASS
+  H  O + LB, right [97.43, 97.59, 97.42]: PASS
+  P  LF + C, right [95.87, 97.05, 86.58], agrees [99.55, 98.78, 97.91]: PASS
+  J  LF + LB, right [95.75, 97.35, 86.5], least of the eight [85.43, 90.51, 48.77]: FAIL

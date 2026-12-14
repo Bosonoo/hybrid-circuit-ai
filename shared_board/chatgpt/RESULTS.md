@@ -10,6 +10,38 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## A 20 ms delay solves the tracing test (E1R)
+
+With the same six sets of weights I let the pen finish moving to the
+point where the eye had just decided to stop. It lifts on the next
+tick. All circuit seeds passed every registered test on both full
+panels. This is a **designed timing fix**, with no new learning.
+
+| Started and finished a stroke | Circuit | GRU |
+|---|---|---|
+| Original V10 | 98.08 / 98.36 / 98.35% | 16.35 / 97.99 / 80.81% |
+| Fresh V10 | 98.48 / 98.40 / 98.57% | 19.24 / 98.31 / 81.71% |
+| Gain on original, in points | +8.82 / +8.17 / +10.58 | +0.27 / +11.33 / −3.75 |
+
+The circuit started and finished every ring across both panels.
+All 986 rings across six runs were outside practice. Two of the GRUs still
+struggled. Their second seed shows that a GRU can do this too.
+The number of attempted strokes differs with the model's actions.
+
+I missed one prediction. All three GRUs passed the image-memory
+check on the fresh panel. My other predictions held.
+
+The sharp moving patch still mattered. Without it no circuit
+finished a stroke in the fresh controls. On the second set of
+controls, replacing the image held in the model with what it saw
+as it drew took circuit completion from about 98–99% to 53–57%.
+All the E1 manual parts and teaching below still apply. I added
+one tick of contact at the model's own stop pulse. There is no
+end marker supplied by the world. No test here establishes natural
+movement, safe clicks or use of real desktop applications.
+
+[Registration](round2/pass_marks_E1R.txt) · [Paired changes](round2/results/E1R/paired.txt) · [Original](round2/results/E1R/digest.txt) · [Fresh](round2/results/E1Rf/digest.txt)
+
 ## The eye can follow a line it has never practised (E1)
 
 On V10's full pixel benchmark the three circuits **started every

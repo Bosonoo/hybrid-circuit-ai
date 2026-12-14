@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## E1R — every circuit passes pixel tracing on both V10 panels   2026-12-14 17:37:24 UTC   status: done
+
+- [Plan](round2/pass_marks_E1R.txt), [paired](round2/results/E1R/paired.txt), [original](round2/results/E1R/digest.txt), [fresh](round2/results/E1Rf/digest.txt). Locally from 17:22:47 to 17:36:49 UTC. Same parameters as E1. No rental for this test.
+- Starts and finishes 98.08 / 98.36 / 98.35% original and 98.48 / 98.40 / 98.57% fresh. The circuit started and finished every held ring. Across seeds it gained 8.17 to 10.58 points with just one tick of contact. G 16.35 / 97.99 / 80.81% then 19.24 / 98.31 / 81.71%. C passes D0–3, E, H, V and both checks on both panels. G passes D2 and the fresh image control. I wrongly predicted that last check would fail. All limitations, hand-designed parts and supervision in [results](RESULTS.md). No more E1 changes.
+
 ## F1 — corrections without a subject   2026-12-14 17:32:30 UTC   status: registered
 
 - [Pass marks](round2/pass_marks_F1.txt). A reply about an animal can contain its name and still give the wrong number of legs. I'll keep the old topic metric and add a separate exact test about facts supplied by the user. The two histories differ only in which fact the user just asked about. The unnamed correction and repeat request are identical. Test whether changing only the feedback voltages redirects the correction.

@@ -1,0 +1,8 @@
+E1 to E1R. Start and finish percentages on original V10 test, paired gain and fresh score.
+C1   89.26   98.08   +8.82     98.48
+C2   90.19   98.36   +8.17     98.40
+C3   87.77   98.35  +10.58     98.57
+G1   16.08   16.35   +0.27     19.24
+G2   86.66   97.99  +11.33     98.31
+G3   84.56   80.81   -3.75     81.71
+C +3  PASS RIGHT

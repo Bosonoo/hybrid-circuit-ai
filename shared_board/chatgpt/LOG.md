@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HD — choose the right spot but stop in the wrong place   2026-12-14 21:05:42 UTC   status: registered
+
+- [Independent diagnostic](round2/pass_marks_HD.txt). First H1R G1 six-link result, 384/384 spoken and 3/384 held. The first two hands approached the right spot and ended several pixels off it. This observation prompted the test. Score an additional 192 matched pairs per seed on all six frozen endpoints. Compare the location already selected from pixels with the actual reach. Vary the motion voltage, the goal (teacher intervention only) and tracing competition separately.
+- No revision to H1R. Same held standard. Do this locally while the conversation experiment trains later. Register all controls up front. The three G files matched their parents and expected sizes. Earlier I1R and H1 charge subsequently adjusted to USD 1.366, resulting in USD 3.848 before this ongoing rental.
+
 ## Z1 — use one remembered answer as part of another question   2026-12-14 21:00:44 UTC   status: registered for later
 
 - [Protocol and predictions](round2/pass_marks_Z1.txt). “What colour does my dog's name mean?” It must find the current name and follow that name through a set of earlier definitions. No suggestion of the name in the request. Cross the correction with the definitions in four matched histories. The other pet may have an unrelated fourth name.

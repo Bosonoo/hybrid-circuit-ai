@@ -1,0 +1,40 @@
+HD | Which part of the reach fails?
+2026-12-14 21:05:34 UTC before the new diagnostic. H1R partly scored.
+Disclosure. The first original H1R G1 record had 384 correct spoken
+six-link answers and only three held reaches. In both first examples
+the hand moved toward the right colour but ended several pixels away.
+This motivates a localisation test. It cannot change any H1 or H1R
+mark, and there is no more training for either experiment.
+
+Take every H1R endpoint. Use an additional 192 six-link pairs per
+seed, new identifiers, new screens and new orderings. Otherwise keep
+the same task. No changes to stored models. Record unaltered speech,
+the attended position before movement, which spot is nearest to it,
+and the actual path. Grade all ten final ticks within 1.5 px. Repeat
+the exact action branch from its own state under three controls.
+  M  Start the hand's motion voltage from zero on each of 150 ticks.
+     Leave all other state, the original movement request and the
+     frame intact. No other reset, no replacement signal.
+  H  Replace only the intended location for the reaching cells by
+     the teacher's precise goal. Keep request strength, full history,
+     visual feedback and hand dynamics. This supplies an answer.
+  V  Prevent only the grey tracing signal from competing on the
+     movement request. Keep all chromatic pixels, movement voltage
+     and everything else unchanged. No original test has this help.
+Check identical movement on the instrumented and original reference.
+Neither changed state nor teacher data may reach ordinary inference.
+Report controls in both arms, group by the same three paired seeds.
+Preserve the old standard even if another definition looks favourable.
+
+P. >=90% of attended positions within 1.5px and >=95% nearest the
+   correct spot. Predict P for C and G.
+M. Motion reset gains at least 20 points on held reaches on every
+   seed where the original held less than 80%. No credit if all
+   original scores are above or at 80%. Predict fail for both.
+H. Exact location produces >=90% held on every seed. Predict C passes
+   and G misses. A failure indicates the location alone cannot repair it.
+V. Grey suppression gains at least 20 points on every seed originally
+   under 80% held, with at least one such seed. Predict fail for both.
+Also show each failing seed separately, reveal variation across seeds,
+include ordinary acknowledgements, movement before the request and
+contact. No revision. All original training assistance retained.

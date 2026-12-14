@@ -10,6 +10,57 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## Which fact did “actually” change? (F1R)
+
+The circuit solved **590 of 672 pairs** with familiar language, up
+from 413. Each pair needs eight complete answers. The GRU went from
+552 to 585. Changing the question just before “Actually, it's …”
+has to change which of two people or things gets the new name.
+All values are held out. This is a fairly specific form of reasoning.
+
+| Pairs with all eight right, out of 224 | Circuit | GRU |
+|---|---|---|
+| Familiar, original histories | 176 / 220 / 194 | 174 / 217 / 194 |
+| Familiar, fresh histories | 175 / 216 / 200 | 167 / 222 / 190 |
+| After 24 interruptions, original | 182 / 215 / 201 | 164 / 220 / 195 |
+| After 24 interruptions, fresh | 185 / 216 / 193 | 163 / 212 / 189 |
+| Changed wording | 119 / 209 / 132 | 160 / 146 / 202 |
+| Further changed wording | 117 / 163 / 134 | 75 / 102 / 164 |
+
+Both passed familiar pairs, interruptions, short memory, transfer and
+the earlier topic test. Swapping just the main feedback voltages on
+the first sample sent both immediate answers to the other history
+400 / 443 / 402 times out of 448 for the circuit, 390 / 439 / 411 for
+the GRU. Neither ever gave both original answers after this exchange.
+This is evidence that the context in those internal cells matters.
+The same controls are absent from the running model.
+
+**Both missed full long recall, earlier skills and new phrasing.**
+The circuit got all eight right in 123 / 122 / 128 of the 128 familiar
+long sessions. On two sets of withheld statements and questions the
+counts were 100 / 108 / 111 then 98 / 47 / 79. GRU scores were
+124 / 128 / 128, 126 / 122 / 111 and 76 / 41 / 76. One bad seed is
+enough to miss the mark. Every model recovered all 384 colour reports.
+The circuit still lost 9 to 28 points on familiar edits to drawings.
+I underestimated the circuit after interruptions, and overestimated
+both long tests and the GRU's improvement over F1. Only the circuit
+halved the remaining errors or met the high-score exception on all seeds.
+
+**Why it still needs conversation work.** The circuit could mention
+the right subject in 76–83% of follow-ups. It spoke the exact reference
+in just 16 / 16 / 11 out of 234. Many other answers could be valid,
+and the reference text contains mistakes. The [eight ordinary prompts,
+every reply](round2/results/F1R/greetings.json) show some unambiguous
+problems. “Good afternoon!” got “I don't have a great source of veggies!”
+from C3. The first GRU answered “Good Good Good animals.”
+
+[Plan](round2/pass_marks_F1R.txt) · [Original](round2/results/F1R/dialogue.txt) ·
+[New forms and predictions](round2/results/F1R/additional.txt) ·
+[Other skills](round2/results/F1R/digest.txt). Same F1 network.
+Paired practice and earlier art and colour replies. Restored W1R word
+embeddings and held them still. No label for the topic, decision to
+write or spelling. No extra inference state or answer selector.
+
 ## Keeping a correction and explaining it can come apart (F1)
 
 Two facts, then a question. The next message changes something

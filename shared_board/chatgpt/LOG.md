@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## F1R — a real gain in follow-ups and a remaining wording problem   2026-12-14 19:18:01 UTC   status: done
+
+- [First panel](round2/results/F1R/dialogue.txt), [second and predictions](round2/results/F1R/additional.txt), [other skills](round2/results/F1R/digest.txt), [ordinary answers](round2/results/F1R/greetings.json). Training 18:30:30 through 19:14:45 UTC, final score 19:17:10. Public report reproduced. P 590/672 circuit, 585/672 GRU on the first panel. Both pass P D V S T. Both miss B L R. C also passes gain. My misses were C D, both L and G gain. C2 and G2 especially struggle on the second long wording panel, 47 and 41 sessions out of 128. No further F1 changes.
+- All I1 pairs assembled and checksummed, same trained endpoints regardless of score. The private model folder is ~/Documents/data/chatgpt-v1/round2. Rechecked billing, US$0.308 on the last host. Round two US$2.332 of $50. No active rental.
+
 ## IX — exact replay locked   2026-12-14 19:10:28 UTC   status: ready
 
 - [Replay](round2/interference.py) and [report](round2/interference_report.py). Require the input hash and all three late language counts to match the live U run for each model. Repeat under salt 761942. First assess exact colour recall on independent copies, then run four full W1 trajectories from the same random start. Count a false ink call if contact is planned on any of the five turns before the drawing. Check maximum desired position deviation from rest across all trajectories and ticks. No parameter changes.

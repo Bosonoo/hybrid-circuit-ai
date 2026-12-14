@@ -1,0 +1,83 @@
+F1R | Updates to a picture held in mind. 192 conversations per branch per seed.
+yes / no = initial item present / absent. A graded against the donor. Original = recipient goal.
+Pair = both histories got both the exact sentence and all 12 strokes right.
+All counts from saved results. A must pass in each direction. A also requires C.
+C 3570548 parameters (1889394 trained), 78950 state values
+G 3539125 parameters (1887263 trained), 78791 state values
+
+Run panel            said  whole  both   no ink   pair
+C1  D                 192    174   174      192
+C1  C_yes             192    173   173      192    172
+C1  C_no              192    173   173      192
+C1  N_yes             191    146   145      192    145
+C1  N_no              192    147   147      192
+C1  L_yes             190    172   170      191    170
+C1  L_no              190    173   171      191
+C1  A_yes             192    173   173      192    172
+C1  A_no              192    173   173      192
+C1  original_yes        0      0     0      192
+C1  original_no         0      0     0      192
+G1  D                 192    192   192      192
+G1  C_yes             192    189   189      192    189
+G1  C_no              192    191   191      192
+G1  N_yes             157    158   154      192    148
+G1  N_no              161    153   153      192
+G1  L_yes             192    190   190      192    185
+G1  L_no              192    187   187      192
+G1  A_yes             192    191   191      192    189
+G1  A_no              192    189   189      192
+G1  original_yes        0      0     0      192
+G1  original_no         0      0     0      192
+C2  D                 192    139   139      192
+C2  C_yes             192    152   152      177    150
+C2  C_no              192    153   153      179
+C2  N_yes             192    136   136      159    118
+C2  N_no              192    121   121      162
+C2  L_yes             191     97    97      177     95
+C2  L_no              192    102   102      176
+C2  A_yes             192    152   152      177    150
+C2  A_no              192    153   153      179
+C2  original_yes        0      0     0      177
+C2  original_no         0      0     0      179
+G2  D                 192    192   192      192
+G2  C_yes             192    192   192      192    191
+G2  C_no              192    191   191      192
+G2  N_yes             192    184   184      192    173
+G2  N_no              191    174   174      192
+G2  L_yes             192    192   192      192    191
+G2  L_no              192    191   191      192
+G2  A_yes             192    191   191      192    191
+G2  A_no              192    192   192      192
+G2  original_yes        0      0     0      192
+G2  original_no         0      0     0      192
+C3  D                 192    157   157      192
+C3  C_yes             192    159   159      192    159
+C3  C_no              192    159   159      192
+C3  N_yes             176    135   129      156    108
+C3  N_no              176    121   114      157
+C3  L_yes             191    161   160      191    160
+C3  L_no              191    162   161      191
+C3  A_yes             192    159   159      192    159
+C3  A_no              192    159   159      192
+C3  original_yes        0      0     0      192
+C3  original_no         0      0     0      192
+G3  D                 192    192   192      192
+G3  C_yes             192    192   192      192    181
+G3  C_no              192    181   181      192
+G3  N_yes             156    132   131      168    100
+G3  N_no              138    103   103      169
+G3  L_yes             192    189   189      192    173
+G3  L_no              192    175   175      192
+G3  A_yes             192    181   181      192    181
+G3  A_no              192    192   192      192
+G3  original_yes        0      0     0      192
+G3  original_no         0      0     0      192
+
+Earlier panels. Picture and acknowledgement /192, quiet chat /384, comments /192.
+Run  made  ack chat comments  M2%   T1%   8/8 familiar and blind /128   changes in points (made ack M2 T1 single named new)
+C1   192  192  384     192   85.66  82.91         123        92            +0.00 +0.00 +2.64 +5.13 +0.00 +0.00 -4.43
+G1   181  192  384     192   70.94  54.70         124       122            -5.73 +0.00 +3.02 +2.56 +0.00 +0.00 +0.26
+C2   192  192  384     192   81.13  76.92         122       113            +0.00 +0.00 +1.51 +2.99 +0.00 +0.00 +0.00
+G2   192  192  384     192   81.13  69.66         128        98            +0.00 +0.00 +1.13 -2.56 +0.00 +2.60 +0.00
+C3   192  192  384     192   81.13  75.64         128       120            +0.00 +0.00 +2.64 +0.00 +0.00 -7.03 +0.00
+G3   192  192  384     192   83.02  79.91         128        99            +0.00 +0.00 -0.38 -0.43 +0.00 +0.00 -4.69

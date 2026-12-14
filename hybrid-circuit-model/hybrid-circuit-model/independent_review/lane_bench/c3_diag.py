@@ -18,6 +18,7 @@ usage (from lane_bench/):
   python -I -B -u c3_diag.py --arm G --seed 1 --toy (CH2's network, never trained on pixels)
   python -I -B -u c3_diag.py --arm LB --seed 1      (trained on pixels)
   python -I -B -u c3_diag.py --variant b            (the same on C3b's lanes: vision_trace_lean_b.py)
+  python -I -B -u c3_diag.py --variant c            (the same on C3c's lanes: vision_trace_lean_c.py)
 """
 import argparse
 import sys
@@ -215,11 +216,13 @@ def main():
     ap.add_argument("--true-finished", action="store_true")
     ap.add_argument("--true-start", type=int, default=0)
     ap.add_argument("--true-way", action="store_true")
-    ap.add_argument("--variant", choices=["", "b"], default="")
+    ap.add_argument("--variant", choices=["", "b", "c"], default="")
     a = ap.parse_args()
     torch.set_num_threads(a.threads)
     if a.variant == "b":
         import vision_trace_lean_b  # noqa: F401  (C3b: points vision_trace_lean at its lanes, files and folder)
+    elif a.variant == "c":
+        import vision_trace_lean_c  # noqa: F401  (C3c: the same with WAY2 for WAY)
     vt.load_fronts()
     B = a.streams
     if a.arm is None:
@@ -239,8 +242,8 @@ def main():
         name = f"{'toy' if a.toy else 'pix'}_{a.arm}_s{a.seed}"
         title = (f"{a.arm} seed {a.seed}, " + ("trained on the toy only (CH2)" if a.toy else "trained on pixels")
                  + ", on C3's pixel lanes")
-    if a.variant == "b":
-        title = title.replace("C3's pixel lanes", "C3b's pixel lanes")
+    if a.variant:
+        title = title.replace("C3's pixel lanes", f"C3{a.variant}'s pixel lanes")
     sw = ("_truefinished" if a.true_finished else "") + (f"_truestart{a.true_start}" if a.true_start else "") + (
         "_trueway" if a.true_way else "")
     if sw:

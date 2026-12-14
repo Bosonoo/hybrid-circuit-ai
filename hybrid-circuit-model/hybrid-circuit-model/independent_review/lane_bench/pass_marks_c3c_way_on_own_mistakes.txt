@@ -57,3 +57,10 @@ SELFTEST
 FILES
   vision_trace_lean_c.py (to be written), c3_diag.py --variant c, results/trace_lean_c/; WAY2's weights beside
   the repository as trace_way2_front_s1.pt. About 40 minutes of four processors on the rented machine.
+
+NOTE 1 (10:36 pm Sydney time, 11:36 UTC, 14 December; nothing of C3c has run on the rented machine)
+The script is written: vision_trace_lean_c.py, sha256 2b6dd30ee7d1eac8dc1fab192054f372b45916755984a25e48c23c899868418c.
+c3_diag.py has a switch, --variant c, for the same diagnosis on C3c's lanes.
+It was tried in the cloud workspace only for whether it runs (4 updates, with stand-in weights for the other front
+ends, since the real ones are on the rented machine): 1.4 s an update there. No quality figure exists yet.
+Selftest 2 is as written. WAY2's practice streams use their own seeds (71 and 72 with the seed), apart from WAY's.

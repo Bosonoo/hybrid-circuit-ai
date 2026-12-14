@@ -1,6 +1,6 @@
 #!/bin/bash
 # C2d and CH2 on one rented machine (14 December 2026). Written by Claude (an AI assistant made by Anthropic).
-# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | ch3 | ch3rerun | enc | brief | status | pack
+# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | c3c | ch3 | ch3rerun | enc | brief | status | pack
 # Marks: pass_marks_c2d_circuit_pointer_lanes.txt, pass_marks_ch2_circuit_trace_toy.txt (their NOTE 3 says why here).
 set -u
 LB="$(cd "$(dirname "$0")" && pwd)"
@@ -107,6 +107,20 @@ c3b)
   $PY vision_trace_lean_b.py digest > logs_vast/c3b_digest.log 2>&1
   echo "=== $(stamp) rc=0" >> logs_vast/c3b.log
   ;;
+c3c)
+  echo "=== $(stamp) C3c: WAY2 front end, selftest, hand-written controller, toy networks" > logs_vast/c3c.log
+  $PY vision_trace_lean_c.py fronts --threads 4 >> logs_vast/c3c.log 2>&1 || exit 1
+  $PY vision_trace_lean_c.py check >> logs_vast/c3c.log 2>&1 \
+    || { echo "=== $(stamp) C3c selftest failed" >> logs_vast/c3c.log; exit 1; }
+  $PY c3_diag.py --variant c > logs_vast/c3c_diag_hand.log 2>&1
+  grep SUMMARY logs_vast/c3c_diag_hand.log >> logs_vast/c3c.log
+  for a in G L0 LB; do
+    ( for s in 1 2 3; do $PY vision_trace_lean_c.py toy --arm $a --seed $s >> logs_vast/c3c_toy_$a.log 2>&1; done ) &
+  done
+  wait
+  $PY vision_trace_lean_c.py digest > logs_vast/c3c_digest.log 2>&1
+  echo "=== $(stamp) rc=0" >> logs_vast/c3c.log
+  ;;
 enc)
   # bash vast_run_14_dec.sh enc <file> <name>: a copy of a text file at /workspace/<name>.txt for reading through
   # a browser, with runs of spaces and empty lines made visible (~N~ and ~e~) and the file's sha256 as last line
@@ -138,11 +152,11 @@ status)
   ;;
 pack)
   tar czf /workspace/claude_results_14_dec.tgz results/circuit_lean results/hand_trace_toy results/trace_lean \
-    results/hand_wish_toy results/trace_lean_b logs_vast \
+    results/hand_wish_toy results/trace_lean_b results/trace_lean_c logs_vast \
     2>/dev/null
   ls -la /workspace/claude_results_14_dec.tgz; sha256sum /workspace/claude_results_14_dec.tgz
   ;;
 *)
-  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | ch3 | ch3rerun | enc | brief | status | pack"
+  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | c3b | c3c | ch3 | ch3rerun | enc | brief | status | pack"
   ;;
 esac

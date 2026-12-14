@@ -1,0 +1,28 @@
+CS2e (circuit_state2e.py; pass_marks_cs2e_cells_only.txt): can a looped layer made of cells alone learn the cups game?
+Per cent of beats with the right state, by band of beats, on 200 fresh streams of 256 beats (bench seed 7); CS1's cups game and practice.
+'start', 'end': how much of what the loop holds survives one event (spectral radius), before and after practice. 'cut': the loop cut, beats 129-256.
+'long': 200 fresh streams of 2048 beats, per cent right on beats 1025-2048; 'whole': streams right on every beat.
+
+arm seed updates cells trainable  start    end   1-32  33-64 65-128 129-256     cut    loss <0.05 at    long whole s/update  what
+E1     1    2000   153    87,487  0.959  1.129  92.61  78.89  65.52   47.97   34.07  0.3139        -   34.26     0    0.035  cells from end to end
+E1     2    2000   153    87,487  0.905  1.171  97.98  96.59  93.06   88.44   34.07  0.1809        -   52.18     0    0.036  cells from end to end
+E1     3    2000   153    87,487  0.918  1.005 100.00 100.00 100.00  100.00   34.07  0.0402     1900   98.92   196    0.036  cells from end to end
+E1     1    6000   153    87,487  0.959  1.286 100.00 100.00 100.00  100.00   34.07  0.0023     3100  100.00   200    0.034  cells from end to end
+E1     2    6000   153    87,487  0.905  1.069 100.00 100.00 100.00  100.00   34.07  0.0009     2200  100.00   200    0.034  cells from end to end
+E1     3    6000   153    87,487  0.918  1.026 100.00 100.00 100.00  100.00   34.07  0.0011     2300  100.00   200    0.034  cells from end to end
+D2     1    6000   167    87,344  1.031  1.019 100.00 100.00 100.00  100.00   34.07  0.0008     2400  100.00   200    0.033  plain lanes
+D2     2    6000   167    87,344  1.031  1.622  48.44  35.50  34.92   33.33   34.07  0.8725        -   33.58     0    0.033  plain lanes
+D2     3    6000   167    87,344  1.024  1.145  99.62  99.50  99.50   99.50   34.07  0.0051     3700   99.41   198    0.031  plain lanes
+D3     1    6000   153    87,103  1.048  1.171 100.00 100.00 100.00  100.00   34.07  0.0023     3300   99.57   199    0.033  cells read the answer
+D3     2    6000   153    87,103  1.089  1.211 100.00 100.00 100.00  100.00   34.07  0.0046     3900   99.50   198    0.032  cells read the answer
+D3     3    6000   153    87,103  0.941  0.993 100.00 100.00 100.00  100.00   34.07  0.0025     3400  100.00   200    0.029  cells read the answer
+D5     1    6000   166    87,323  1.019  0.954  48.81  33.44  33.76   32.57   34.07  0.9106        -   33.27     0    0.028  lanes + cells + fast
+D5     2    6000   166    87,323  1.064  0.754  46.67  34.02  34.55   33.72   34.07  0.9199        -   33.34     0    0.029  lanes + cells + fast
+D5     3    6000   166    87,323  1.091  0.947  43.38  34.02  34.55   33.72   34.07  0.9351        -   33.34     0    0.029  lanes + cells + fast
+
+MARKS (each on every one of seeds 1-3; at least 90% on beats 129-256)
+  C1  E1 (cells from end to end), 2000 updates, FAR [47.97, 88.44, 100.0]: FAIL (1 of 3 seeds at 90% or more)
+  C2  E1 (cells from end to end), 6000 updates, FAR [100.0, 100.0, 100.0]: PASS (3 of 3 seeds at 90% or more)
+  T2  D2 (plain lanes), 6000 updates, FAR [100.0, 33.33, 99.5]: FAIL (2 of 3 seeds at 90% or more)
+  T3  D3 (cells read the answer), 6000 updates, FAR [100.0, 100.0, 100.0]: PASS (3 of 3 seeds at 90% or more)
+  T5  D5 (lanes + cells + fast), 6000 updates, FAR [32.57, 33.72, 33.72]: FAIL (0 of 3 seeds at 90% or more)

@@ -3,6 +3,25 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2e: can a looped layer made of cells alone learn the cups game?     14 Dec 2026, 16:42 UTC   status: done
+- Pass marks: `pass_marks_cs2e_cells_only.txt` (16:31 UTC, before the script; NOTE 1 before any result; NOTE 2
+  closing).
+- What ran: `circuit_state2e.py`, 15 runs, 16:34 to 16:42 UTC. E1 is CS2d's rebuild of ChatGPT's looped layer with
+  cells of the same kind in place of both weighted-sum layers: 32 input cells, 153 looped cells, three output
+  cells, 87,487 trainable. D2, D3 and D5 are CS2d's arms with three times the practice.
+- Result, from `results/circuit_state2e/digest.txt` (sha256 08591234...), cups game, beats 129-256, seeds 1-3:
+  E1 at 2,000 updates 47.97, 88.44, 100.00% (C1 fails); E1 at 6,000 updates 100, 100, 100% (C2 passes), with all
+  200 streams of 2,048 beats right on every beat on every seed and 34.07% with the loop cut. D2 (plain lanes) at
+  6,000: 100.00, 33.33, 99.50% (T2 fails). D3 (cells read the answer) at 6,000: 100, 100, 100% (T3 passes).
+  D5 (plain lanes, cell readout, fast cells) at 6,000: 32.57, 33.72, 33.72% (T5 fails).
+- Predictions: C1 30, C2 45, T2 55, T3 55, T5 15%.
+- What it changes: a network made of cells alone learns the cups game on every seed, with three times CS1's
+  practice. The layer in front of the loop is the part that matters, and it can be made of cells. By rule 1 this
+  build is the cells-only candidate for the planner and is to be tried in layered.py's cell next.
+- Limits: ChatGPT's cell, not layered.py's; one task; one step an event. The looped layer and its cell are
+  ChatGPT's work; the rebuild and this change are mine.
+- Files: `results/circuit_state2e/README.md`, `digest.txt`. Result files and logs are on the rented machine.
+
 ## CS2: why did the inner loop miss the cups game?     14 Dec 2026, 16:38 UTC   status: done
 - Result, from `results/circuit_state2/digest.txt` (sha256 dde1dc40...), cups game, beats 129-256, seeds 1-3
   (chance 33.3%): CS1's loop circuit with three times the practice 34.18, 33.84, 32.94% (mark P fails); with

@@ -63,3 +63,27 @@ Things fixed while writing circuit_state2e.py. None changes a mark, a prediction
   an update for E1 on one thread.
 - The 15 runs started at 16:34:48 UTC, 7 at a time (not 15), because CS2's last three runs, CS2c's twelve and CS3's
   nine were still going on the machine's 32 processors.
+
+NOTE 2 (3:43 am Sydney time, 16:43 UTC, 15 December; closing note)
+The 15 runs ended with rc=0 by 16:42 UTC. The digest was copied out byte for byte (sha256 08591234eb18efba2060185a2cb6cddd8f22eec57efd398f24a3e0b7cdf43f37 on both sides,
+3,432 bytes). The marks, as the script judged them and as I checked them from the digest (cups game, beats 129-256,
+seeds 1, 2, 3; chance is 33.3%):
+  C1  FAIL  E1, cells from end to end, 2,000 updates: 47.97, 88.44, 100.00%. One seed of three.
+  C2  PASS  E1, 6,000 updates: 100, 100, 100%. On streams of 2,048 beats all 200 are right on every beat, on every
+            seed. Loss under 0.05 at updates 3,100, 2,200 and 2,300. With the loop cut: 34.07% on every seed.
+  T2  FAIL  D2, plain lanes, 6,000 updates: 100.00, 33.33, 99.50%. Two seeds of three, and not the same two as at
+            2,000 updates (80.54, 99.50, 99.99% in CS2d): seed 2 learned then and did not now.
+  T3  PASS  D3, cells read the answer, 6,000 updates: 100, 100, 100% (67.91% on seed 2 at 2,000 updates in CS2d).
+  T5  FAIL  D5, plain lanes + cell readout + fast cells, 6,000 updates: 32.57, 33.72, 33.72%.
+My chances were C1 30, C2 45, T2 55, T3 55, T5 15%. Seeds that learned, guessed and got: E1 2,000: 2 and 1.
+E1 6,000: 2 and 3. D2 6,000: 3 and 2. D3 6,000: 2 and 3. D5 6,000: 0 and 0.
+What the result decides: rule 1. A looped layer made of cells alone can learn the cups game: 32 input cells, 153
+looped cells and three output cells, all ChatGPT's kind of cell, with no weighted-sum layer, given three times
+CS1's practice. That build is the cells-only candidate for the planner, and it is to be tried in layered.py's cell
+next, under its own pass marks. Rule 4: the miss of the cell readout in CS2d was a matter of practice (T3 passes);
+the miss of plain lanes was not (T2 fails again, on a different seed), and plain lanes with a cell readout and fast
+cells learn nothing at either length. So a layer that re-codes the lanes before the loop is needed, and it can be
+made of cells.
+Limits: one task; ChatGPT's cell, not layered.py's; one step an event; 6,000 updates where a GRU has it by
+update 900 to 1,000 (results/circuit_state2/digest.txt).
+Write-up: results/circuit_state2e/README.md.

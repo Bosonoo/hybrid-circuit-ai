@@ -199,6 +199,15 @@ def report(order, res, title):
                  f"{pct(sum(r['done'] for r in back), len(back)):>25s} "
                  f"{(f'{np.median(cov):.2f}' if cov else '-'):>34s} "
                  f"{pct(sum(r['last']['s'] <= 0.15 * r['guide'].L for r in un), len(un)):>40s}")
+    L += ["", "Where the progress of the strokes that did not end properly stood at the last tick, as tenths of the "
+          "path (first tenth ... last tenth, counts): those that set off along the beginning | along the end"]
+    for k in vd.SHAPES:
+        un = [r for r in order if r["kind"] == k and r["last"] is not None and r["pressed"] and not r["done"]]
+        if un:
+            hist = lambda rs: " ".join(f"{int(c):2d}" for c in np.histogram(  # noqa: E731
+                [min(r["last"]["s"] / r["guide"].L, 0.999) for r in rs], bins=10, range=(0.0, 1.0))[0])
+            L.append(f"  {k:8s} " + hist([r for r in un if r.get("early", 0.0) <= 0.5]) + "  |  "
+                     + hist([r for r in un if r.get("early", 0.0) > 0.5]))
     why = [c for r in order for c in r["why"]]
     if why:
         L += [f"What the lanes showed on the tick the pen was lifted in mid-stroke ({len(why)} lifts): "

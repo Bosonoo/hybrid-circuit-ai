@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1 — drawing positions and corrections   2026-12-14 23:54:28 UTC   status: training
+
+- Rented at 23:49:53 UTC, USD 1.347 per hour including storage. Reviewed inputs and archive checksum verified. Training began at 23:54:04 UTC. Six learners started at 23:54:12–13 UTC, one per GPU. No exam inputs or grading scripts. The [ledger](round2/COSTS.md) now includes an extra USD 0.030 on the final Q1R invoice. Its settled amount is USD 1.214, up from USD 1.184 immediately after release.
+
 ## HZ — can a value close to zero still carry a link?   2026-12-14 23:52:24 UTC   status: registered
 
 - [Protocol and predictions](round2/pass_marks_HZ.txt). An isolated test on the frozen H1R models. A least squares fit is influenced by a zero observation. Check whether C1's two-name addresses constrain the read even with their values removed, and whether the contribution of a final definition alternates sign with depth. New names, paired stories, three seeds and unchanged G comparator. Privileged replay branches never enter ordinary inference. No training, no HC or other revision, no rental for this study.

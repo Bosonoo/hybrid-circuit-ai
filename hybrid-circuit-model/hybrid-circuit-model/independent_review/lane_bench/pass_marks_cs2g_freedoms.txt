@@ -1,0 +1,68 @@
+PASS MARKS AND PREDICTIONS: CS2g, which of our cell's freedoms keeps it from the cups game? (circuit_state2g.py)
+Written Tuesday 15 December 2026, 4:13 am Sydney time (14 December, 17:13 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_state2g.py does not exist yet. CS2f is still running: its three F1 runs at 2,000 updates ended
+at chance (33.63, 32.19, 32.19% in their logs), and its 6,000-update runs were at a loss of 0.90 to 0.97 at update
+3,500. CS2g is run only if CS2f's rule 3 applies (F1 learns the cups on no seed); if F1 learns on a seed after
+all, CS2g is not started and this file says so.
+
+WHY
+CS2e: a network of cells alone learns the cups game in ChatGPT's cell. CS2f puts the same build (input cells, a
+looped layer, output cells) into our own cell, and so far it does not learn. Its rule 3 names the next test:
+ChatGPT's link inside our forward pass.
+The two cells are the same circuit element. Each is a node pulled toward a high and a low rail through
+conductances that other cells' gates open. Write a source's two gate signals as r (rising) and f (falling). In
+ChatGPT's cell they are a matched pair, f = 1 - r, centred at mid-rail, with one learned sharpness, and a link's
+conductance to a rail is g(1 + t s) with s = r - f. That is g(1 + t) r + g(1 - t) f: two conductances of our kind,
+one on each gate. So ChatGPT's cell is our cell with three freedoms taken away:
+  a. the gate: ours has a trainable gain and a trainable threshold for each of the two gates; ChatGPT's has a fixed
+     centre and one sharpness;
+  b. the start: our two conductances of a link start nearly equal, so a link starts with little sign; ChatGPT's
+     start strongly signed (t = tanh of 0.8 times a normal draw);
+  c. the tie: in ChatGPT's link the pair to the high rail and the pair to the low rail share one total, 2g, and g is
+     at most one over the number of sources; ours are four free conductances.
+CS2c's closing note guessed that (a) is what hurts: a sharp gate whose threshold drifts leaves its cell stuck.
+This test takes the freedoms away one at a time.
+
+ARMS (all: CS2f's F1 build, run by CS1's own forward pass with its four small steps a beat and our input cells;
+CS1's cups game, streams and test; 6,000 updates; seeds 1-3)
+  K1    F1 with its gates fixed: the gate numbers of the input cells and the looped cells keep their lively
+        starting values and are not trained. Nothing else changed.
+  K2    F1 with a signed start: every link into a looped cell or an output cell starts as ChatGPT's would, written
+        in our conductances (g = sigmoid(0.45 n)/m, t = tanh(0.8 n'), one t for the high rail and one for the low).
+        Starting values only; the gates are trained as in F1.
+  K12   Both: the signed start and fixed gates.
+  K3    ChatGPT's link kept: the looped cells and the output cells have ChatGPT's link as a trained
+        parametrisation (one g and two t's a link, g at most 1/m), read through a matched pair at a fixed centre
+        (the cell's own mean voltage on random streams, measured once before practice) with one learned sharpness a
+        cell, clamped as ChatGPT's is. Our forward pass, our input cells and our lane followers are unchanged.
+The lively gates are re-centred after the starting links are set, by CS2f's own rule.
+
+RUNS (12): four arms, three seeds, 6,000 updates each.
+
+MARKS (each on every one of seeds 1-3: at least 90% of beats right on beats 129-256)
+  M1 for K1.    M2 for K2.    M12 for K12.    M3 for K3.
+Reported, not marked: every band, the loop cut, the long test (200 streams of 2,048 beats), the first update with
+the loss under 0.05, the loop's strength before and after practice, each arm's count of trained numbers.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  M1 15%    M2 15%    M12 30%    M3 55%
+  At least one arm learns the cups on at least one seed: 75%.
+  Seeds that learn it, single guesses out of three: K1 0. K2 0. K12 1. K3 2.
+Why M3 is not higher: K3 is E1's cell and build, which learned on every seed, but inside a different forward pass
+(four small steps a beat, lane followers, input cells of our kind with CS1's start) and at a different size.
+Why M1 is low: fixing the threshold stops the drift, but as the links change, a cell's working voltage can still
+walk away from a fixed centre.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. K3 passes: ChatGPT's link and signal rule, inside our forward pass and our build, learn the cups game. Since
+   that link is a special case of our own cell, it becomes an option of the loop circuit, and the next test asks
+   whether the planner (CS3) and the hand keep their marks with it.
+2. K12 passes: the tie is not needed; a signed start and fixed gates are enough, and they are the smaller change.
+   If K3 passes too, K12's change is the one adopted.
+3. K1 or K2 passes alone: that one change is adopted, and the other two freedoms stay.
+4. No arm passes: none of the three freedoms is the reason by itself or together. What is left is the forward
+   pass and the input cells; E1 stays the cells-only candidate, and those two are swapped one at a time next.
+No arm is run again with other settings under these marks. There is no declared revision.
+
+COST
+12 runs of about 40 minutes on processors, side by side, on the machine already rented: about 10 cents.

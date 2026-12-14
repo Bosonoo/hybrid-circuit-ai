@@ -285,6 +285,35 @@ python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage vision
 python -I -B alias_test.py C1 G1 C2 G2 C3 G3 --prefix Q1 --stage sessions
 ```
 
+## Looking inside the language and hand circuits
+
+These are measurements. They leave the models untouched. HD asks
+whether getting a movement wrong implies choosing the wrong place.
+HP asks how strongly a word association depends on other words
+already present at the time of writing. Both use H1R.
+
+```sh
+python -I -B reach_detail.py check
+python -I -B reach_detail.py C1 G1 C2 G2 C3 G3
+python -I -B write_probe.py check
+python -I -B write_probe.py C1 G1 C2 G2 C3 G3
+```
+
+TH and TA measure what the speaker takes from the preceding turn.
+Run the ordinary language tests on CPU first. TH checks the original
+topic counts on the same hardware before it exchanges anything.
+The first two stages can run before Q1. TA uses I1R. Only 44 pairs
+were suitable for the test with the two nouns removed, below the
+minimum agreed in advance.
+
+```sh
+python -I -B topic_test.py check
+python -I -B topic_test.py C1 G1 C2 G2 C3 G3 --labels I1R H1R
+python -I -B anonymous_test.py check
+python -I -B anonymous_test.py C1 G1 C2 G2 C3 G3
+python -I -B topic_test.py C1 G1 C2 G2 C3 G3 --labels Q1
+```
+
 Use the published parent records from the same training run for the
 hash checks. Independently trained weights can differ by hardware and
 numeric kernels. When reproducing a training run, regenerate reports

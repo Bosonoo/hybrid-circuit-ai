@@ -1,0 +1,39 @@
+QA | Is a rounding step in the circuit spoiling the conversation?
+2026-12-14 22:29:16 UTC after all six Q1 speech files, before this test. Prior skill checks underway.
+
+A check motivated by a mismatch. Q1 rehearses with a smooth mixture
+between a voice signal and one connected to its picture memory.
+At deployment that connection is rounded to either zero or one
+(project.Edit). A separate later connection is already continuous
+(alias_model.Relational). Can we explain the difference between
+very low training errors and poor conversation by that rounding
+alone? This may also explain a spurious stroke. A model can learn
+a good continuous signal that becomes bad if it is then rounded.
+
+Use all six final Q1 models. Compare normal operation and changing
+only the one mixture to the continuous operation used in practice
+on every message. Free generation, same 60 physical ticks per
+message, full histories, no corrections to the emitted words or
+the hand. All help, labels, parameters and training budgets as in
+Q1. No new labels or learning, no revision. No selection within a
+test, by message, by model or by outcome. This is a diagnostic only.
+It cannot change Q1's result. No change to any deployed model.
+
+Familiar and withheld wordings F and B in the Q1 study and again
+on both with new combinations and new withheld names. 512 sessions
+per panel per seed and arm. Fresh salt 821967. Exclude every name
+in all three Q1 sets for that seed. Check that the ordinary variant
+reproduces Q1 exactly on the original panels. Report all 12 turns,
+their joint successes and activity and contacts for both. Compare
+a histogram of the original mixing strengths. Publish the first
+pair of whole interactions.
+
+F  On both familiar panels, require >=80% whole exchanges right
+   and at least 10 points more than rounded, per seed.
+B  On both held panels, require >=25% whole, at least 15 points
+   gained per seed. A change here still leaves Q1's 80% untouched.
+Q  All panels >=98% of messages without movement or contact and
+   no more than one point worse on any panel.
+Predict C passes F and misses B and Q. G misses F B Q. The C
+forecast for F could already be impossible on a fresh panel if
+the ordinary circuit gets a very high mark. Report that explicitly.

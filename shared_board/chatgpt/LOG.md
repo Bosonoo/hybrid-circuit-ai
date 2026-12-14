@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## D1R — practice and scoring locked   2026-12-14 16:26:25 UTC   status: running
+
+- [Model](round2/sketch.py), [lessons](round2/sketch_fit.py), [test](round2/sketch_test.py). Per update 56 drawing requests, 16 ordinary questions and 16 statements, enquiries or requests from J1R. Same demonstration timing and geometry as D1, supervised directly in the normalized hand plane. Additional targets from the demonstrations for choosing to draw and whether any press remains. No shape label or marked word. Two competitive readings, shared hard choice for the hand and spoken reply. The hand still receives its own preceding position, with a fixed fourfold gain on imagined offsets.
+- C 169,523 trained parameters, G 169,923. The same old network underneath. AdamW 0.0023, 100-step warmup, cosine to 5%, 4× on conductances. Loss is four times squared position error plus the binary losses on decision and drive/pen, plus 0.25 times drawing reply loss. No action gradient through the frozen hand in D1R. This changes both practice targets and routing. All split, shape, starting-weight, gradient and disconnected-hand checks passed.
+- Three paired seeds run locally after this push. Full original panel and fresh request/world panel plus a labelled perfect-plan control, no more changes allowed.
+
 ## D1R — teach the aim directly from the stroke   2026-12-14 16:23:47 UTC   status: registered
 
 - [D1's only revision](round2/pass_marks_D1R.txt), after all results. C and G, same six unmodified J1R hands. Explicit teaching of a normalized internal trajectory, the decision to draw and availability of further pen action. These additional labels are from demonstrations. Nothing outside the model decides what to draw or when to lift at test. A perfect-plan control measures the hand separately.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## H1 — verify frozen weights as well as the input archive   2026-12-14 20:16:26 UTC   status: fitting
+
+- [Local verification](round2/alias_integrity.py) compares every pre-existing tensor to the preceding I1R model and checks the final file and its practice record. Report the local fingerprint next to each set of scores. Verify against Q1's starting parameters if that is its parent. No change to H1 training, selection, inputs or marks.
+- The six I1R runs completed their two simulated nights locally, the last at 20:15:51 UTC. Both arms are using the locked endpoints, not selected results. The final vision panels are still underway.
+
 ## HX — observation and intervention checks ready   2026-12-14 20:14:18 UTC   status: queued
 
 - [Diagnostic](round2/chain_probe.py) and [comparison](round2/chain_report.py). S and N have 384 histories each with two crossed links in the second member of each pair. Tests keep the 20 and 150 motion ticks and the original learner untouched. Each evaluation must reproduce the uninstrumented outputs, movements and both updated states exactly. Path requires every tick after the query word up to and including the colour. Also record the stricter path including the query and the remaining reads up to tick 12.

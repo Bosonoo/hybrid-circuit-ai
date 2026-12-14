@@ -75,6 +75,11 @@ def verify(export=False,prefix="H1",base="I1R",expect=EXPECT,loaded=None):
         assert meta["previous"]==base and meta["updates"]==6000
         par = get("language",base)["meta"]
         assert par["practice"]==meta["parent"] and par["model_hash"]==meta["model_parent"]
+        if prefix=="H1":
+            check = get("integrity")
+            assert check["name"]==name and check["model_parent"]==par["model_hash"]
+            assert check["practice"]==meta["practice"] and check["unchanged"]<check["total"]
+            assert len(check["model_hash"])==64 and check["model_hash"]!=par["model_hash"]
         for k in ("language","retention","memory","follow","sequence","pictures"):
             fresh = get(k)
             assert fresh["name"]==name and fresh["meta"]==meta

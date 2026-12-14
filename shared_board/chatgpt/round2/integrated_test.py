@@ -75,6 +75,9 @@ def run(names,stage,device,prefix="I1",loader=load,system=Session,bench_seed=7,p
                 uninterrupted(vd,name,d,p,device,prefix,loader,system,salt,seq_seed)
             else:
                 test(name,d,p,k,device,prefix,loader,system,**(options or {}))
+                if k in ("follow","memory") and not options:
+                    from revision_test import extended
+                    extended(name,d,p,k,device,prefix,loader,system)
 
 
 if __name__=="__main__":

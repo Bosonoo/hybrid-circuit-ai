@@ -9,6 +9,7 @@ from night_report import measure
 from eye_report import verdict,BLOBS,SHAPES
 import project_report as projects
 import refer_report as speech
+from contrast_report import extra
 
 EXPECT = dict(C=dict(S=True,L=False,T=False,J=True,M=True,E=True,N=True,U=False,
                      FP=True,FB=False,FD=False,FV=True,WD=True,WC=True,WN=False,WL=True,WA=True,WQ=True),
@@ -31,8 +32,9 @@ def joint(motor,chat,j,old):
                     for k,ctrl in (("named","named_shuffle"),("new","new_shuffle"),("memory","erase"))))
 
 
-def verify(export=False,prefix="I1",base="F1",expect=EXPECT,seq_seed=41509,bench_seed=7,probe=88171):
-    speech.report(export,prefix,{},0,base)
+def verify(export=False,prefix="I1",base="F1R",expect=EXPECT,seq_seed=41509,bench_seed=7,probe=88171):
+    first = speech.report(export,prefix,{},0,base)
+    both = extra(export,prefix,first)
     root = HERE/"results"/prefix
     rows,passes = {},{}
     lines = [prefix+" | Each row is one frozen model throughout. New fast state only at the start of an independent trial.",
@@ -80,8 +82,8 @@ def verify(export=False,prefix="I1",base="F1",expect=EXPECT,seq_seed=41509,bench
         scores = y["speech"]
         t = scores["chat"]
         before = past("L1R")["talk"]
-        check = speech.flags(f,m,scores,[0.],before,True)
-        raw = projects.grade(w,scores,b,projects.retain(root,name,r,y,b))
+        check = both[name]
+        raw = projects.grade(w,scores,b,projects.retain(root,name,r["earlier"],scores,b))
         v = verdict(x)
         motor = r["earlier"]
         ok = dict(S=check["S"],L=check["L"],
@@ -139,6 +141,7 @@ def verify(export=False,prefix="I1",base="F1",expect=EXPECT,seq_seed=41509,bench
         lines.append("      "+" ".join(k+"="+("P" if night["marks"][k] else "F") for k in ("SL1","SL2","SL3","SL4","SL5","B")))
     lines.append("\nS short facts, L long, T old talk, J words and hand, M picture, E tracing, N two nights, U uninterrupted.")
     lines.append("F and W prefixes are the previous dialogue and editing tests. See dialogue.txt and digest.txt.")
+    lines.append("F and L require both F1 and F1R sets. See additional.txt for the second set.")
     for arm,targets in expect.items():
         for key,pred in targets.items():
             checks = [passes[arm+s][key] for s in "123"]
@@ -156,7 +159,7 @@ def verify(export=False,prefix="I1",base="F1",expect=EXPECT,seq_seed=41509,bench
 if __name__=="__main__":
     import argparse
     ap = argparse.ArgumentParser()
-    ap.add_argument("--base",default="F1")
+    ap.add_argument("--base",default="F1R")
     ap.add_argument("--export",action="store_true")
     args = ap.parse_args()
     verify(args.export,base=args.base)

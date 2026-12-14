@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## I1 and K1 — candidate checks ready   2026-12-14 18:26:33 UTC   status: waiting for F1R
+
+- [F1R reader](round2/contrast_report.py). Both F1 panels now also have veto on I1 L and F, retaining the original I1 tests. Corrected the nesting of earlier scores passed into the report before any I1 test. All F1 grades still reproduce.
+- [Standalone runtime](round2/local_model.py), [preview](round2/demo.py), [packaging](round2/deliver.py), [reader](round2/deliver_report.py). Simulation ink code moved unchanged out of sequence.py and shared with the preview. The parity check runs the actual Board class. A hidden window exercised the controls with previous weights. This was a layout check only. Final measured tests await the registered endpoints.
+- F1R's first machine stayed in a startup retry loop for three minutes. Destroyed at 18:25:13 UTC, checked absent and no data transferred. Pending storage adjustment. A second available host at about US$0.67 per hour with disk was requested at 18:25:38. No change to the practice or endpoints.
+
 ## F1R — paired speech practice locked   2026-12-14 18:21:33 UTC   status: ready to fit
 
 - [Generator](round2/contrasts.py), [fit](round2/contrast_fit.py), [held forms](round2/contrast_panels.py), [scoring](round2/revision_test.py). 8,000 updates of 32 × 24 messages. Six ordinary, six longer, eight paired stories in sixteen streams, four earlier skill rehearsals. All use spoken targets only. No target for the memory change. Weight per group .9, 1, 2.5, 1 for the drawing exchanges and 1.4 for the remaining rehearsal. Input dropout .045/.01/.003/0 by stream group.

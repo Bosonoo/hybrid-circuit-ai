@@ -14,7 +14,7 @@ from train import clock,setup
 from v10_world import referee,BLOBS
 from eye_test import Agent
 from scenes import TELL,CORRECT,FAV,COLOURS,scene,mask
-from joint import clip_speed,SIDE
+from paper import Paper,step
 from project_test import stories,N,mark,example,picture,library,response,TICKS
 from refer_panels import coin
 from steady_test import FRESH
@@ -42,25 +42,6 @@ class Carry(Agent):
 
     def hand(self):
         return torch.as_tensor(np.array([w.pos for w in self.worlds],np.float32),device=self.system.device)
-
-
-class Paper:
-    """Rasterize the agent's own ink in the simulator, with no goal or shape input."""
-    def __init__(self,pos):
-        self.frame = pos.new_full((len(pos),SIDE,SIDE),.5)
-        self.line = torch.linspace(0.,1.,13,device=pos.device)[None,:,None]
-        self.off = torch.tensor([[0,0],[1,0],[-1,0],[0,1],[0,-1]],device=pos.device)
-
-    def add(self,a,b,down):
-        points = a[:,None]+self.line*(b-a)[:,None]
-        xy = (points.round().long()[:,:,None,:]+self.off).clamp(0,SIDE-1)
-        ix = (xy[...,1]*SIDE+xy[...,0]).flatten(1)
-        shade = .5-.45*down.float().unsqueeze(1)
-        self.frame.flatten(1).scatter_reduce_(1,ix,shade.expand_as(ix),reduce="amin",include_self=True)
-
-
-def step(pos,move,v):
-    return (pos+(move>0)[:,None]*clip_speed(v)).clamp(0.,127.)
 
 
 class History:

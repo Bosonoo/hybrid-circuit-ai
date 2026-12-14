@@ -44,7 +44,7 @@ def flags(f,q,s,t,prior,retained):
     return z
 
 
-def report(export=False,prefix="F1",expected=PRED,steps=4800,base="W1R"):
+def report(export=False,prefix="F1",expected=PRED,steps=4800,base="W1R",parent=None):
     # Reuse the exact old W1 measurements for retention. No old predictions in this file.
     project.verify(export,prefix,{},steps)
     folder = HERE/"results"/prefix
@@ -65,7 +65,8 @@ def report(export=False,prefix="F1",expected=PRED,steps=4800,base="W1R"):
         old = get(name,"language",base)
         past = get(name,"sessions",base)
         o = load_json(folder.parent/"L1R"/f"L1R_{name}_result.json")["talk"]
-        assert f["meta"]["parent"]==old["meta"]["practice"]
+        source = get(name,"language",parent) if parent else old
+        assert f["meta"]["parent"]==source["meta"]["practice"]
         assert old["meta"]==past["meta"] and past["panels"]==w["panels"]
         assert f["meta"]==m["meta"]==s["meta"] and f["name"]==m["name"]==name
         for k in "PBDV":
@@ -132,6 +133,7 @@ def report(export=False,prefix="F1",expected=PRED,steps=4800,base="W1R"):
     else:
         assert file.read_text(encoding="utf-8")==text
     print(text)
+    return decision
 
 
 if __name__=="__main__":

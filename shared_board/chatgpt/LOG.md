@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## E1 — nearly all of the path, just below the finishing threshold   2026-12-14 17:21:45 UTC   status: done
+
+- [Plan](round2/pass_marks_E1.txt) at 16:53:35. [Digest](round2/results/E1/digest.txt). Local preparation from 17:06:37, training through 17:17:38 UTC, original bench and controls through 17:21:02. Six weights outside Git. C passes D0–D2, E, H, V and both eye checks. D3 89.26 / 90.19 / 87.77%. Held rings passed 90.13 / 90.41 / 96.00%. All seven median coverages above .90. Replacing the saved frame with live pixels lost 40–50 points on C.
+- GRU passes D2 only. Starts and finishes 16.08 / 86.66 / 84.56%. Wrong on G D0, D1, D3, E and both interventions, and on C H and V. [Explanation](RESULTS.md). One revision is available. The predicted stop suppresses the current pen before the last fixation can drive a pen-down movement.
+
 ## W1 — conditional drawing requests spread over a conversation   2026-12-14 17:15:33 UTC   status: registered
 
 - [Pass marks](round2/pass_marks_W1.txt). Extend all M1R models in place. One word changes between two histories. The same subsequent request asks for an edit only if that item is present. Both histories end with a triple the model has never practised. Require an exact spoken summary and all twelve strokes in actual motion. Check if moving just one set of internal connections carries both answers with it.

@@ -10,6 +10,47 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## The eye can follow a line it has never practised (E1)
+
+On V10's full pixel benchmark the three circuits **started every
+stroke and covered a median of about 98%**. They started and finished
+89.26%, 90.19% and 87.77%. We needed at least 90% on every seed.
+This is a near miss. The GRU managed 16.08%, 86.66% and 84.56%.
+One GRU had trouble even getting to the start.
+
+| Original V10 score | Circuit | GRU |
+|---|---|---|
+| Median distance in pixels | .134 / .128 / .134 | 1.283 / .277 / .331 |
+| Held rings started and finished | 90.13 / 90.41 / 96.00% | 11.90 / 91.91 / 94.03% |
+| Quiet stretches with no press | 100% on all three | 100% on all three |
+
+I withheld every ring. Arcs up to 300 degrees appeared in practice
+and the held rings extend to 330 degrees. The circuit exceeded .90
+median coverage on all seven shapes on every seed. Its weakest
+finish rates were on triangles. I underestimated its performance
+on rings and against the GRU. My positive GRU forecasts for starts,
+tracing, finishing, shape coverage and both interventions were wrong.
+
+**Remembering the original pixels matters.** On separate fresh
+streams, replacing the stored picture with live pixels as ink
+covered the line cut circuit completion from 87.50 / 88.81 / 86.26%
+to 37.68 / 44.87 / 45.45%. Removing the local view took all three
+to zero. Each run lasts the same time, so a model that finishes
+more quickly gets more strokes. The proportions compare systems
+in closed loop. They are not a matched sample of every later stroke.
+
+I supplied the contrast calculation, spatial competition, holding
+a picture during the approach, its duration, a moving 17-pixel
+square view aligned by recent travel, six preceding positions and
+a hold after lifting. Inside the model, the cells learned where
+to start, where to look next and when to lift, from extra aim,
+presence and movement targets drawn from the demonstrations. The
+old M1 hand performed the motion. The official bench supplied only
+pixels and the hand position to the policy. There is no outside
+guide tracker. This measures a plain simulated canvas.
+
+[Marks](round2/pass_marks_E1.txt) · [Scores by shape](round2/results/E1/digest.txt) · [Eye](round2/retina.py) · [Original bench wrapper](round2/eye_test.py)
+
 ## Changing the practice sentences fixed the picture test (M1R)
 
 **All three circuits drew the whole requested picture in every

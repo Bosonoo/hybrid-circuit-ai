@@ -1,0 +1,55 @@
+E1 | Original V10 runner. Each fit excludes the ring. Decisions at the official returned precision.
+200 streams, 1500 ticks per stream. Coverage is within 1.5 px. Distance is in pixels.
+Start, combined start and finish, quiet pen and quiet movement in percent. Time is median ms.
+G 262661 new parameters, 3468208 overall, 93479 state values
+C 262597 new parameters, 3467810 overall, 93558 state values
+
+Run    n   start    cov   dist   stray    both  quietP  quietM     ms      jerk
+C1  1015  100.00 0.9806  0.134  0.0000   89.26  100.00  100.00   1420   46811.86
+G1   597   34.17 0.5439  1.283  0.0000   16.08  100.00  100.00   1460   35385.07
+C2  1030  100.00 0.9807  0.128  0.0000   90.19  100.00  100.00   1420   39994.40
+G2   982   99.90 0.9788  0.277  0.0000   86.66  100.00  100.00   1460   28984.74
+C3  1006  100.00 0.9812  0.134  0.0000   87.77  100.00  100.00   1440   43472.97
+G3   952  100.00 0.9787  0.331  0.0000   84.56  100.00  100.00   1440   68650.26
+
+By shape. Count / median coverage / percent started and finished
+line       C   126 / 0.9647 /  87.30     127 / 0.9674 /  89.76     124 / 0.9631 /  87.90
+line       G    76 / 0.8006 /  15.79     124 / 0.9614 /  84.68     125 / 0.9610 /  83.20
+arc        C   145 / 0.9776 /  87.59     150 / 0.9766 /  90.67     147 / 0.9769 /  90.48
+arc        G    95 / 0.5093 /  13.68     149 / 0.9765 /  87.25     143 / 0.9766 /  88.11
+ring       C   152 / 0.9882 /  90.13     146 / 0.9876 /  90.41     150 / 0.9888 /  96.00
+ring       G    84 / 0.5054 /  11.90     136 / 0.9865 /  91.91     134 / 0.9877 /  94.03
+corner     C   145 / 0.9711 /  91.03     154 / 0.9728 /  90.26     140 / 0.9715 /  88.57
+corner     G    86 / 0.5314 /  20.93     145 / 0.9702 /  88.28     130 / 0.9687 /  80.77
+square     C   151 / 0.9866 /  93.38     159 / 0.9866 /  93.08     168 / 0.9854 /  86.31
+square     G    80 / 0.5414 /  18.75     164 / 0.9840 /  87.80     147 / 0.9843 /  88.44
+triangle   C   159 / 0.9821 /  81.13     158 / 0.9838 /  84.18     146 / 0.9826 /  76.71
+triangle   G    93 / 0.6202 /  16.13     142 / 0.9823 /  78.87     136 / 0.9806 /  72.79
+zigzag     C   137 / 0.9787 /  94.89     136 / 0.9788 /  93.38     131 / 0.9779 /  88.55
+zigzag     G    83 / 0.5805 /  15.66     122 / 0.9751 /  87.70     137 / 0.9752 /  83.94
+
+Fresh 48 streams x 900 ticks. Both % with memory, without the local view and with the live view alone
+C1    87.50 of 128      0.00 of  48     37.68 of  69
+G1    22.67 of  75      0.00 of  48     13.33 of  60
+C2    88.81 of 134      0.00 of  48     44.87 of  78
+G2    89.15 of 129      0.00 of  48     67.68 of  99
+C3    86.26 of 131      0.00 of  48     45.45 of  77
+G3    86.29 of 124      0.00 of  48     51.76 of  85
+
+C D0     PPP PASS RIGHT
+C D1     PPP PASS RIGHT
+C D2     PPP PASS RIGHT
+C D3     FPF FAIL RIGHT
+C E      PPP PASS RIGHT
+C H      PPP PASS WRONG
+C local  PPP PASS RIGHT
+C image  PPP PASS RIGHT
+C V      PPP PASS WRONG
+G D0     FPP FAIL WRONG
+G D1     FPP FAIL WRONG
+G D2     PPP PASS RIGHT
+G D3     FFF FAIL WRONG
+G E      FPP FAIL WRONG
+G H      FPP FAIL RIGHT
+G local  FPP FAIL WRONG
+G image  FPP FAIL WRONG

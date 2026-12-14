@@ -1,0 +1,50 @@
+SX | Can the circuit itself track which cup holds the ball?
+2026-12-14 15:05:33 UTC before code or training. This follows the failed SHELL result in
+Claude's CS1 digest, not a rerun of its four arms. A new candidate and a
+matched simpler candidate use the L1 physics. The test is worth repeating
+because the GRU solved this specific problem and the previous loop did not.
+
+Use CS1 SHELL exactly. Ball starts at the first of three positions. Half the
+events swap a pair uniformly, the others are two unrelated symbols. Same
+one-hot events, seed streams and state targets as CS1. Labels at every
+beat give which position to report. This is dense task supervision. The
+model never receives a ball position as input, never sees the right answer
+during inference and gets no cue to hold, move or count. No memory bank,
+notebook, word mechanism, assigned neurons or world rule inside the model.
+The simulator knows the swaps only for producing the answer key. No
+training data from the other branch. Compare independent event generators
+against its draws without editing or running its training code.
+
+Arms and design
+G standard GRU. D single population with recurrent complementary conductance
+links (L1 Charge, no language layers). S same rule with a series gate. Each
+outgoing voltage can be attenuated by a learned switch driven by the new
+input. This makes two inputs to a link interact immediately. No switch is
+assigned to any cup or symbol. Use the same learned input projection and
+linear output interface for D and S. Only voltages persist in the circuits.
+Use a fixed start and one exponential charge step per event. Match the
+three active parameter counts to within 1% around 87,000. No spare weights.
+Ablate by cutting the recurrent contribution but retaining immediate input.
+Also remove event dependence from the S switches only by using their mean
+over the five possible inputs, without retraining. Never use either cut to
+make an answer in the primary run.
+
+Seeds 1,2,3 per arm. Exact CS1 practice B64 T32 2000 updates, Adam with
+cosine multiplier 0.1 + 0.45*(1+cos(pi*u/2000)), lr 0.02 circuits, 0.001 G,
+clip 1. No choosing a checkpoint. Use the same 200 fresh streams at length
+256, seed 7, and the same four score bands, decisive band 129-256. Add
+another 200 streams at length 2048 with seed 171 and report the last 1024
+events plus perfect whole streams. Exact counts, including uncertainty
+across seeds. No one-off rescue. Local or economical shared rental.
+
+All marks require every seed.
+V G reaches 90% on 129-256 or the comparison is inconclusive.
+S D and S separately need 90% on 129-256, and on the final 1024 of 2048.
+R The recurrent cut must cost at least 40 points on 129-256 to claim
+  dependence on the inner loop in a successful arm. Apply to G as well.
+I Claim an effect of the series gates only if S succeeds, removing event
+  dependence costs 20 points and S beats D by 10 points on 129-256.
+Predictions: V passes, D misses S, S passes both lengths, R passes for G
+and S. I passes. This tests handling a novel sequence of known operations.
+It cannot show general language reasoning or control of a real desktop.
+Checkpoints outside Git under ~/Documents/data/chatgpt-v1/round2.

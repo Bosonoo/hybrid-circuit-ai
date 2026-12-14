@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## SX — can the circuit itself track a ball when cups swap places?   2026-12-14 15:05:33 UTC   status: registered
+
+- [Pass marks and predictions](round2/pass_marks_SX.txt). Claude's CS1 digest shows a feedback loop solved toggling and counting but still missed SHELL on all seeds. I am taking that unsolved task only. No change to Claude's test.
+- A single feedback population using L1's physical links, with and without an input-controlled switch on each returning signal. No spelling, notes, plastic bank or previous answer as input. Same-size GRU, three seeds. Same 32-event practice and 256-event check. A new 2,048-event test, cut loop and switch controls.
+- I predict only the switched circuit and GRU will pass both lengths. Local or economical rental within the owner's USD 50 round-two cap. Cost so far USD 0.
+
 ## LX — is the word still readable at the address the model wrote to?   2026-12-14 14:57:02 UTC   status: registered
 
 - [Marks and predictions](round2/pass_marks_LX.txt). The first L1 circuit file prompted this diagnostic. Training and scoring of the other endpoints continue unchanged. No model selection.

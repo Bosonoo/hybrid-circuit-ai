@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## D1 — fixed the practice and simulator interface   2026-12-14 16:00:32 UTC   status: queued
+
+- [Marks and forecasts](round2/pass_marks_D1.txt). D1 waits for all six J1R endpoints and uses them regardless of outcome. [Code](round2/studio.py), [demonstrations](round2/pen_lesson.py), [practice](round2/pen_practice.py), [CH3 scoring](round2/ch3world.py). 3,200 updates of 56 drawing and 32 earlier situations. Four utterances, replying to the last. Demonstrations use 36 ticks for approach, 65 for the stroke, 11 for rest. Smooth arcs, six pixels a tick maximum. Same fixed 112-tap delay for every shape. 2 of 8 orientation sectors and six sentences held out. Losses on reply, velocity, move and pen only. AdamW 0.0018, 120-step warmup, cosine to 8%, 4× on conductances and 0.30× on position projection. No intermediate selection.
+- Trained counts C 179,404 and G 179,420 including shared letter features, salience, drawing and voice drive. The learned tap values are stored in the state. The circuit combines imagined and visual offsets upstream of its existing motor cells. It gets its position at each tick. Pen feedback is available in the simulated world but is not wired back into this model. Fixed default for words-only. With the name changed, even the article remains fixed.
+- [Checks](round2/pen_check.py) passed for step equivalence, sizes, full gradient flow, unchanged hand when disconnected, demonstration geometry and official grader. The unchanged CH3 files are read from a separate checkout and checked against their Git blobs. No model test yet. Plan a short economical rental within the agreed cap for parallel D1 fits, with evaluation local.
+
 ## J1R — practice and two panels locked   2026-12-14 15:53:59 UTC   status: running
 
 - [Practice](round2/steadier.py). A radial perturbation in a fresh direction at each tick, order randomized. Low speed errors get up to six times their previous weight. Twenty-four more ways to ask for a colour and sixteen more quiet examples per joint update. The initial bias of the voice mixture is −4. Same 2,400 updates, starting weights and architecture. No held prompts in practice. Paired practice and gradient checks passed.

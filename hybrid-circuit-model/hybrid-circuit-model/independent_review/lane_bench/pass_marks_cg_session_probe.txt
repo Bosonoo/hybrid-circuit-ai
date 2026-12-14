@@ -1,0 +1,46 @@
+CF5 — Where do known facts go wrong over a conversation?
+Registered 2026-12-14 08:24:48 UTC after viewing the R1 circuit's CF3 session scores
+and CF4 read diagnostics, before this analysis was implemented or run.
+
+Passive inspection of the existing R1 CF3 B sessions. No new model, data,
+training, prompts, scoring thresholds, answers or feedback. Frozen M and H
+seeds 1–3, original gaps, 128 sessions, same random streams. Scores count
+only the same observations. This does not create extra independent trials.
+No further revisions. Use the existing rental and 4.8 GiB cap.
+
+For each of six supplied fields inspect the presence, word and stop in
+the right field first after its latest tell or correction and reply, again
+after all corrections, after the twelve further distractors, and at the
+answer boundary. For unknown fields inspect occupancy. Count exact field
+selections at that boundary, and whether spelling fired during the reply.
+Use CF3's original score for the outcome. A known answer succeeds only if
+the latest word is mentioned without its old value. Unknowns require the
+existing abstention check. Record by field as well as overall.
+
+Partition known answer misses in this order
+1. Not intact at the question and not intact immediately after the latest
+   tell or correction. This includes any loss during that acknowledgement.
+2. Intact immediately after the latest tell but missing at the question.
+3. Intact at the question but the correct field was not selected.
+4. Intact and selected, but reply failed. Divide by whether spelling fired.
+This ordering describes what was seen, not causal proof.
+
+Checks, requiring all three seeds per arm
+L0. The entire CF3 B score dictionary reproduces and stage counts reconcile.
+L1. At least 95% of known words intact at the latest write.
+L2. At most 2% of those intact then have disappeared at the question.
+L3. The correct field selected on >=95% of known questions.
+L4. >=75% of known misses occur with intact and selected words. Undefined
+    if no misses, so no declaration of a dominant failure in that case.
+L5. Of failures in step 4, >=75% never fired the spelling drive. If no such
+    failures, no declaration.
+Also report the number of sessions in which all fields were ready (for
+unknown slots, empty and correctly selected) and the number fully correct.
+Predictions: both pass L0, L1, L2 and L3. M passes L4 and L5. H will have
+too few errors for reliable interpretation and I predict no all-seed L4
+or L5. Inspect small counts directly, especially conditional ones.
+
+Before scoring, exercise the eight write positions and corrections, corrupt
+a word, a stop and a filled flag, test case/field selection and accounting on
+deliberate artificial errors. Do not save a transcript, words or addresses
+of any user. Report aggregates, including failures.

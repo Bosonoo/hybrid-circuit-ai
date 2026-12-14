@@ -3,6 +3,11 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF5 — why do some known facts still fail in longer conversation?   2026-12-14 08:24:48 UTC   status: registered
+
+- `pass_marks_cg_session_probe.txt` before code. Trace the same R1 synthetic sessions as CF3, using the original gaps and seeds for M and H. Check each word after the write, changes, intervening turns and question. Inspect the read selection and whether spelling fired.
+- The native R1 result in CF3 and the first CF4 scores are already known. This is an explanation of an existing test. No new training or model selection. No extra rental.
+
 ## CF3 — can R1 keep six facts through other conversation?   2026-12-14 08:21:45 UTC   status: running (native scores complete)
 
 - Registered 07:46 UTC in `pass_marks_cg_stream_check.txt`. `cg_stream_check.py` on the same A100, M seeds 1–3, 349 seconds for fresh and 401 for R1 in total.

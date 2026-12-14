@@ -9,6 +9,81 @@ is much weaker than its ability to mention the right word. Try the
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 
+## It can say a colour and act on it, at a cost to conversation (H1R)
+
+**All three circuits passed the three-link test.** On a fresh set they
+gave the exact spoken answer and held the pointer at that colour on
+1,144 of 1,152 trials. New names and new screens, familiar phrasing.
+The GRU did this 754 times. With new wording the counts dropped to 419
+and 203 respectively. The circuit also pressed the pen on 131 of
+those 1,152 new-wording pointing requests. There was movement during
+the clues in 289 of the fresh familiar three-link trials.
+
+**Ordinary follow-ups suffered badly.** On the old topic test the
+circuit went from 82%, 76%, 78% to 21%, 25%, 37%. The GRU ended at
+11%, 25%, 22%. All six missed the three-point limit. Familiar paired
+corrections, 8/8, the separate named reaches, pictures and the six
+mixed tasks were back within tolerance. The cost to conversation makes
+this a poor choice for the preview on its own.
+
+How many times should it think? These are correct words **and**
+movements out of 384 on the six-link test. Only one to three links
+were present in practice. The hand must stay within 1.5 pixels for
+the final ten ticks. All models still get twelve ticks per statement.
+
+| Paired run | C, one reading | C, twelve | G, one | G, twelve |
+|---|---:|---:|---:|---:|
+| 1 | 298 | 184 | 0 | 3 |
+| 2 | 0 | 384 | 2 | 376 |
+| 3 | 26 | 171 | 6 | 384 |
+| 1, fresh | 307 | 192 | 0 | 2 |
+| 2, fresh | 0 | 384 | 0 | 371 |
+| 3, fresh | 35 | 155 | 4 | 384 |
+
+The GRU said the six-link answer correctly on **every** history here.
+Its first run rarely held the pointer there. In the separate
+intervention, circuit 2 and GRU 3 each followed all 384 paths through
+the expected words. Exchange just the third reading between partners
+and all 384 answers and reaches changed to the partner's goal. Silence
+the learned inner unit in those runs and both still got all 384.
+Flatten the designed signal saying how strongly a key is stored and
+both got zero. The first and third circuits matched **zero** complete
+six-link paths by the same nearest-word measure. More readings helped
+one of those circuits and harmed the other.
+
+Only D passed for C and only U for G. I wrongly predicted passes for
+S, T, A and the gain test for both, U for C and D for G. Neither passed
+any of the separate attribution gates. I overpredicted F, P, X and O
+for both arms. These are failures across three seeds even when a
+particular model does well.
+
+[Original, fresh and decisions](round2/results/H1R/comparison.txt) ·
+[Retention](round2/results/H1R/digest.txt) ·
+[Internal readings](round2/results/H1R/readings.txt) ·
+[Training choices](round2/pass_marks_H1R.txt). Same H1 inference
+with 4,276,632 parameters for C and 4,245,196 for G. Both retained the
+hand-designed storage rule. During practice only, an additional loss
+on the eye used the demonstrated final location. The movement projection
+was restarted, weaker commands were rehearsed and the phrasing broadened.
+These changes were tested together. No new state or runtime rule.
+
+## Before the conversation lessons (Q1b)
+
+A model could repeat a new name without knowing what to do with it.
+In the first example C1 correctly repeated that the dog's name was
+Kuni. On hearing “My dog just walked in,” it said “Okay, your dog's
+name is walked.” It did not greet Kuni and the user.
+
+All six models got zero exact two-name greetings out of 512 familiar
+exchanges each. None completed a whole exchange correctly. All scored
+zero out of 72 on the new everyday replies. Exact scoring rejects
+reasonable alternatives too. “Hello!” can be a good answer to
+“It's morning, hello!” even though it misses the particular reply
+in the test. I predicted both arms would miss the familiar gate.
+[Baseline scores](round2/checks/Q1b/digest.txt) ·
+[First examples](round2/checks/Q1b/Q1b_C1_social_examples.json).
+These are the H1R models just described with no changes for this task.
+
 ## It can learn overnight without a topic list, if it keeps enough information (N2R)
 
 The same network already produces a pattern for the kind of information

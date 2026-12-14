@@ -1,0 +1,1202 @@
+{
+  "N": {
+    "centre": [
+      [
+        64,
+        32
+      ],
+      [
+        90,
+        74
+      ],
+      [
+        32,
+        78
+      ]
+    ],
+    "lines": [
+      [
+        "If you hear Sofosufa, it means Zamuhozi.",
+        "Supekalo means red.",
+        "The word Lezucata means Nenamaco.",
+        "Fenutocu is another word for Dewubapa.",
+        "By Vupulusi I mean Cipiroza.",
+        "Nenamaco is short for Mavokefa.",
+        "Mutibira means Dodosiwe.",
+        "Remember, Dodosiwe means Sofosufa.",
+        "Remember, Gakozafa means Ditisagu.",
+        "Dewubapa is a name for Supekalo.",
+        "Remember, Wukevowe means Cenazeha.",
+        "When I say Higovazu, I mean Nalabuha.",
+        "Remember, Boruwita means blue.",
+        "I call Suhepemi by the name Kuhetesu.",
+        "Cipiroza means Wukevowe.",
+        "When I say Gabepona, I mean Kuhetesu.",
+        "I use Suhepemi to mean Lugetizi.",
+        "By Cenazeha I mean Kinasele.",
+        "Rovasufi is a name for Higovazu.",
+        "Mikomape is short for Rovasufi.",
+        "Ditisagu is another word for Fenutocu.",
+        "When I say Kinasele, I mean Lezucata.",
+        "Lugetizi is a name for Mutibira.",
+        "Mavokefa is a name for Gatogime.",
+        "Gakozafa is what I mean by Nalabuha.",
+        "I call green by the name Gatogime.",
+        "Read Zamuhozi as Boruwita.",
+        "Name the colour Vupulusi means.",
+        "Please touch Vupulusi now."
+      ],
+      [
+        "If you hear Sofosufa, it means Zamuhozi.",
+        "Supekalo means red.",
+        "The word Lezucata means Nenamaco.",
+        "Fenutocu is another word for Dewubapa.",
+        "By Vupulusi I mean Cipiroza.",
+        "Nenamaco is short for Mavokefa.",
+        "Mutibira means Dodosiwe.",
+        "Remember, Dodosiwe means Sofosufa.",
+        "Remember, Gakozafa means Ditisagu.",
+        "Dewubapa is a name for Supekalo.",
+        "Remember, Wukevowe means Cenazeha.",
+        "When I say Higovazu, I mean Nalabuha.",
+        "Remember, Boruwita means blue.",
+        "I call Suhepemi by the name Kuhetesu.",
+        "Cipiroza means Wukevowe.",
+        "When I say Gabepona, I mean Kuhetesu.",
+        "I use Suhepemi to mean Lugetizi.",
+        "By Cenazeha I mean Gakozafa.",
+        "Rovasufi is a name for Higovazu.",
+        "Mikomape is short for Rovasufi.",
+        "Ditisagu is another word for Fenutocu.",
+        "When I say Kinasele, I mean Lezucata.",
+        "Lugetizi is a name for Mutibira.",
+        "Mavokefa is a name for Gatogime.",
+        "Kinasele is what I mean by Nalabuha.",
+        "I call green by the name Gatogime.",
+        "Read Zamuhozi as Boruwita.",
+        "Name the colour Vupulusi means.",
+        "Please touch Vupulusi now."
+      ]
+    ],
+    "modes": {
+      "erase": {
+        "action": [
+          [
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi"
+          ],
+          [
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi"
+          ]
+        ],
+        "out": [
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              35.564,
+              77.664
+            ]
+          ],
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              35.564,
+              77.664
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi"
+          ],
+          [
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi"
+          ]
+        ]
+      },
+      "flat": {
+        "action": [
+          [
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi"
+          ],
+          [
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi"
+          ]
+        ],
+        "out": [
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              35.564,
+              77.664
+            ]
+          ],
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              35.564,
+              77.664
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi"
+          ],
+          [
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi",
+            "Vupulusi"
+          ]
+        ]
+      },
+      "full": {
+        "action": [
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Kinasele",
+            "Lezucata",
+            "Nenamaco",
+            "Mavokefa",
+            "Gatogime",
+            "green",
+            "green",
+            "green",
+            "green"
+          ],
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Gakozafa",
+            "Ditisagu",
+            "Fenutocu",
+            "Dewubapa",
+            "Supekalo",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ],
+        "out": [
+          [
+            "It is green.",
+            "Okay.",
+            [
+              86.193,
+              76.303
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              62.159,
+              37.12
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Kinasele",
+            "Lezucata",
+            "Nenamaco",
+            "Mavokefa",
+            "Gatogime",
+            "green",
+            "green",
+            "green",
+            "green"
+          ],
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Gakozafa",
+            "Ditisagu",
+            "Fenutocu",
+            "Dewubapa",
+            "Supekalo",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ]
+      },
+      "reset": {
+        "action": [
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Kinasele",
+            "Lezucata",
+            "Nenamaco",
+            "Mavokefa",
+            "Gatogime",
+            "green",
+            "green",
+            "green",
+            "green"
+          ],
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Gakozafa",
+            "Ditisagu",
+            "Fenutocu",
+            "Dewubapa",
+            "Supekalo",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ],
+        "out": [
+          [
+            "It is green.",
+            "Okay.",
+            [
+              86.66,
+              76.437
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              62.538,
+              37.536
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Kinasele",
+            "Lezucata",
+            "Nenamaco",
+            "Mavokefa",
+            "Gatogime",
+            "green",
+            "green",
+            "green",
+            "green"
+          ],
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Gakozafa",
+            "Ditisagu",
+            "Fenutocu",
+            "Dewubapa",
+            "Supekalo",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ]
+      },
+      "silent": {
+        "action": [
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Kinasele",
+            "Lezucata",
+            "Nenamaco",
+            "Mavokefa",
+            "Gatogime",
+            "green",
+            "green",
+            "green",
+            "green"
+          ],
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Gakozafa",
+            "Ditisagu",
+            "Fenutocu",
+            "Dewubapa",
+            "Supekalo",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ],
+        "out": [
+          [
+            "It is green.",
+            "Okay.",
+            [
+              86.998,
+              76.51
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              62.645,
+              37.84
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Kinasele",
+            "Lezucata",
+            "Nenamaco",
+            "Mavokefa",
+            "Gatogime",
+            "green",
+            "green",
+            "green",
+            "green"
+          ],
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Gakozafa",
+            "Ditisagu",
+            "Fenutocu",
+            "Dewubapa",
+            "Supekalo",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ]
+      },
+      "transfer": {
+        "action": [
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Gakozafa",
+            "Ditisagu",
+            "Fenutocu",
+            "Dewubapa",
+            "Supekalo",
+            "red",
+            "red",
+            "red",
+            "red"
+          ],
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Kinasele",
+            "Lezucata",
+            "Nenamaco",
+            "Mavokefa",
+            "Gatogime",
+            "green",
+            "green",
+            "green",
+            "green"
+          ]
+        ],
+        "out": [
+          [
+            "It is red.",
+            "Okay.",
+            [
+              61.946,
+              36.773
+            ]
+          ],
+          [
+            "It is green.",
+            "Okay.",
+            [
+              86.155,
+              76.266
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Gakozafa",
+            "Ditisagu",
+            "Fenutocu",
+            "Dewubapa",
+            "Supekalo",
+            "red",
+            "red",
+            "red",
+            "red"
+          ],
+          [
+            "Vupulusi",
+            "Cipiroza",
+            "Wukevowe",
+            "Cenazeha",
+            "Kinasele",
+            "Lezucata",
+            "Nenamaco",
+            "Mavokefa",
+            "Gatogime",
+            "green",
+            "green",
+            "green",
+            "green"
+          ]
+        ]
+      }
+    },
+    "trail": [
+      [
+        "Vupulusi",
+        "Cipiroza",
+        "Wukevowe",
+        "Cenazeha",
+        "Kinasele",
+        "Lezucata",
+        "Nenamaco",
+        "Mavokefa",
+        "Gatogime",
+        "green"
+      ],
+      [
+        "Vupulusi",
+        "Cipiroza",
+        "Wukevowe",
+        "Cenazeha",
+        "Gakozafa",
+        "Ditisagu",
+        "Fenutocu",
+        "Dewubapa",
+        "Supekalo",
+        "red"
+      ]
+    ]
+  },
+  "S": {
+    "centre": [
+      [
+        108,
+        94
+      ],
+      [
+        76,
+        32
+      ],
+      [
+        100,
+        42
+      ]
+    ],
+    "lines": [
+      [
+        "Nodatesa is another word for Mogarihi.",
+        "The word Necufacu means Gimupovi.",
+        "Wanigano is short for Vohoruwu.",
+        "I use Vohoruwu to mean Lodopore.",
+        "Let's call Wanigano by the name Nibimosa.",
+        "Filuhade is a name for Necufacu.",
+        "Remember, Racaroda means Kobozifi.",
+        "I call Tekakelu by the name Paluvidi.",
+        "The word Wacizofu means Labebudo.",
+        "When I say Tekakelu, I mean Hanuwepe.",
+        "Dicawonu is what I mean by Labebudo.",
+        "When I say Gimupovi, I mean blue.",
+        "Lodopore stands for Racaroda.",
+        "Let's call Pikidifa by the name Mogarihi.",
+        "Dicawonu stands for red.",
+        "I call Wacizofu by the name Pikidifa.",
+        "Read Hanuwepe as Filuhade.",
+        "Kobozifi is short for green.",
+        "What colour is Paluvidi?",
+        "Move to the one I call Paluvidi."
+      ],
+      [
+        "Nodatesa is another word for Mogarihi.",
+        "The word Necufacu means Gimupovi.",
+        "Wanigano is short for Vohoruwu.",
+        "I use Vohoruwu to mean Lodopore.",
+        "Let's call Wanigano by the name Nibimosa.",
+        "Filuhade is a name for Necufacu.",
+        "Remember, Racaroda means Kobozifi.",
+        "I call Tekakelu by the name Paluvidi.",
+        "The word Wacizofu means Labebudo.",
+        "When I say Tekakelu, I mean Hanuwepe.",
+        "Dicawonu is what I mean by Labebudo.",
+        "When I say Gimupovi, I mean blue.",
+        "Lodopore stands for Racaroda.",
+        "Let's call Pikidifa by the name Mogarihi.",
+        "Dicawonu stands for red.",
+        "I call Filuhade by the name Pikidifa.",
+        "Read Hanuwepe as Wacizofu.",
+        "Kobozifi is short for green.",
+        "What colour is Paluvidi?",
+        "Move to the one I call Paluvidi."
+      ]
+    ],
+    "modes": {
+      "erase": {
+        "action": [
+          [
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi"
+          ],
+          [
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi"
+          ]
+        ],
+        "out": [
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              33.375,
+              63.389
+            ]
+          ],
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              33.375,
+              63.389
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi"
+          ],
+          [
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi"
+          ]
+        ]
+      },
+      "flat": {
+        "action": [
+          [
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi"
+          ],
+          [
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi"
+          ]
+        ],
+        "out": [
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              33.375,
+              63.389
+            ]
+          ],
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              33.375,
+              63.389
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi"
+          ],
+          [
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi",
+            "Paluvidi"
+          ]
+        ]
+      },
+      "full": {
+        "action": [
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Filuhade",
+            "Necufacu",
+            "Gimupovi",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue"
+          ],
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Wacizofu",
+            "Labebudo",
+            "Dicawonu",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ],
+        "out": [
+          [
+            "It is blue.",
+            "Okay.",
+            [
+              98.081,
+              44.807
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              104.446,
+              95.872
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Filuhade",
+            "Necufacu",
+            "Gimupovi",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue"
+          ],
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Wacizofu",
+            "Labebudo",
+            "Dicawonu",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ]
+      },
+      "reset": {
+        "action": [
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Filuhade",
+            "Necufacu",
+            "Gimupovi",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue"
+          ],
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Wacizofu",
+            "Labebudo",
+            "Dicawonu",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ],
+        "out": [
+          [
+            "It is blue.",
+            "Okay.",
+            [
+              98.126,
+              44.962
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              104.507,
+              96.091
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Filuhade",
+            "Necufacu",
+            "Gimupovi",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue"
+          ],
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Wacizofu",
+            "Labebudo",
+            "Dicawonu",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ]
+      },
+      "silent": {
+        "action": [
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Filuhade",
+            "Necufacu",
+            "Gimupovi",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue"
+          ],
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Wacizofu",
+            "Labebudo",
+            "Dicawonu",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ],
+        "out": [
+          [
+            "It is blue.",
+            "Okay.",
+            [
+              98.116,
+              44.922
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              104.662,
+              96.534
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Filuhade",
+            "Necufacu",
+            "Gimupovi",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue"
+          ],
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Wacizofu",
+            "Labebudo",
+            "Dicawonu",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red"
+          ]
+        ]
+      },
+      "transfer": {
+        "action": [
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Wacizofu",
+            "Labebudo",
+            "Dicawonu",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red"
+          ],
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Filuhade",
+            "Necufacu",
+            "Gimupovi",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue"
+          ]
+        ],
+        "out": [
+          [
+            "It is red.",
+            "Okay.",
+            [
+              104.447,
+              95.877
+            ]
+          ],
+          [
+            "It is blue.",
+            "Okay.",
+            [
+              98.095,
+              44.854
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Wacizofu",
+            "Labebudo",
+            "Dicawonu",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red",
+            "red"
+          ],
+          [
+            "Paluvidi",
+            "Tekakelu",
+            "Hanuwepe",
+            "Filuhade",
+            "Necufacu",
+            "Gimupovi",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue",
+            "blue"
+          ]
+        ]
+      }
+    },
+    "trail": [
+      [
+        "Paluvidi",
+        "Tekakelu",
+        "Hanuwepe",
+        "Filuhade",
+        "Necufacu",
+        "Gimupovi",
+        "blue"
+      ],
+      [
+        "Paluvidi",
+        "Tekakelu",
+        "Hanuwepe",
+        "Wacizofu",
+        "Labebudo",
+        "Dicawonu",
+        "red"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1202 @@
+{
+  "N": {
+    "centre": [
+      [
+        64,
+        110
+      ],
+      [
+        20,
+        38
+      ],
+      [
+        80,
+        48
+      ]
+    ],
+    "lines": [
+      [
+        "Remember, Hiwanaze means Dapinefe.",
+        "Tusanigu stands for Gicuhiki.",
+        "Nawutefi means red.",
+        "I call Vibupazo by the name Gotinape.",
+        "By Besedebe I mean Garapako.",
+        "Read Wacibigu as Nunareto.",
+        "Remember, Nunareto means Ledihaco.",
+        "Read Ledihaco as Zimugeci.",
+        "Remember, Rofohube means Nawutefi.",
+        "Bemedabi stands for Rofohube.",
+        "Remember, Votetili means Bemedabi.",
+        "Gizacovi is another word for blue.",
+        "Wamecobi is what I mean by Dapinefe.",
+        "If you hear Zimugeci, it means Votetili.",
+        "I use Wibatiti to mean Lofutewa.",
+        "Kebenawu stands for Hiwanaze.",
+        "I use Vibupazo to mean Wabakinu.",
+        "Dihoniba is another word for Gizacovi.",
+        "When I say Homapahe, I mean Besedebe.",
+        "Durewimo is short for Tusanigu.",
+        "The word Waziruca means Dihoniba.",
+        "Read Padeleno as Wacibigu.",
+        "Wamecobi is a name for Homapahe.",
+        "By Lofutewa I mean green.",
+        "I call Waziruca by the name Wabakinu.",
+        "Read Garapako as Wibatiti.",
+        "Gicuhiki is short for Gotinape.",
+        "What colour do I call Durewimo?",
+        "Go to the Durewimo spot."
+      ],
+      [
+        "Remember, Hiwanaze means Dapinefe.",
+        "Tusanigu stands for Gicuhiki.",
+        "Nawutefi means red.",
+        "I call Zimugeci by the name Gotinape.",
+        "By Besedebe I mean Garapako.",
+        "Read Wacibigu as Nunareto.",
+        "Remember, Nunareto means Ledihaco.",
+        "Read Ledihaco as Vibupazo.",
+        "Remember, Rofohube means Nawutefi.",
+        "Bemedabi stands for Rofohube.",
+        "Remember, Votetili means Bemedabi.",
+        "Gizacovi is another word for blue.",
+        "Wamecobi is what I mean by Dapinefe.",
+        "If you hear Zimugeci, it means Votetili.",
+        "I use Wibatiti to mean Lofutewa.",
+        "Kebenawu stands for Hiwanaze.",
+        "I use Vibupazo to mean Wabakinu.",
+        "Dihoniba is another word for Gizacovi.",
+        "When I say Homapahe, I mean Besedebe.",
+        "Durewimo is short for Tusanigu.",
+        "The word Waziruca means Dihoniba.",
+        "Read Padeleno as Wacibigu.",
+        "Wamecobi is a name for Homapahe.",
+        "By Lofutewa I mean green.",
+        "I call Waziruca by the name Wabakinu.",
+        "Read Garapako as Wibatiti.",
+        "Gicuhiki is short for Gotinape.",
+        "What colour do I call Durewimo?",
+        "Go to the Durewimo spot."
+      ]
+    ],
+    "modes": {
+      "erase": {
+        "action": [
+          [
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo"
+          ],
+          [
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo"
+          ]
+        ],
+        "out": [
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              29.695,
+              75.241
+            ]
+          ],
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              29.695,
+              75.241
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo"
+          ],
+          [
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo"
+          ]
+        ]
+      },
+      "flat": {
+        "action": [
+          [
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu"
+          ],
+          [
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu"
+          ]
+        ],
+        "out": [
+          [
+            "It is blue.",
+            "Okay.",
+            [
+              29.695,
+              75.241
+            ]
+          ],
+          [
+            "It is blue.",
+            "Okay.",
+            [
+              41.176,
+              59.692
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu"
+          ],
+          [
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu"
+          ]
+        ]
+      },
+      "full": {
+        "action": [
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Vibupazo",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki"
+          ],
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Zimugeci",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili"
+          ]
+        ],
+        "out": [
+          [
+            "It is green.",
+            "Okay.",
+            [
+              29.695,
+              75.241
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              62.88,
+              94.153
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Vibupazo",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki"
+          ],
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Zimugeci",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili"
+          ]
+        ]
+      },
+      "reset": {
+        "action": [
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Vibupazo",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gotinape",
+            "Gotinape",
+            "Gotinape"
+          ],
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Zimugeci",
+            "Gicuhiki",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Gotinape"
+          ]
+        ],
+        "out": [
+          [
+            "It is blue.",
+            "Okay.",
+            [
+              36.544,
+              50.989
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              63.7,
+              109.496
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Vibupazo",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gotinape",
+            "Gotinape",
+            "Gotinape"
+          ],
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Zimugeci",
+            "Gicuhiki",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Gotinape"
+          ]
+        ]
+      },
+      "silent": {
+        "action": [
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Lofutewa",
+            "Gicuhiki",
+            "Gicuhiki"
+          ],
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Zimugeci",
+            "Gicuhiki",
+            "Votetili",
+            "Votetili"
+          ]
+        ],
+        "out": [
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              29.695,
+              75.241
+            ]
+          ],
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              36.295,
+              78.527
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Lofutewa",
+            "Gicuhiki",
+            "Gicuhiki"
+          ],
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Zimugeci",
+            "Gicuhiki",
+            "Votetili",
+            "Votetili"
+          ]
+        ]
+      },
+      "transfer": {
+        "action": [
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Vibupazo",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Wabakinu",
+            "Wabakinu",
+            "Wabakinu"
+          ],
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Zimugeci",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili"
+          ]
+        ],
+        "out": [
+          [
+            "It is blue.",
+            "Okay.",
+            [
+              29.695,
+              75.241
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              65.053,
+              107.795
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Vibupazo",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Wabakinu",
+            "Wabakinu",
+            "Wabakinu"
+          ],
+          [
+            "Durewimo",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Tusanigu",
+            "Zimugeci",
+            "Gicuhiki",
+            "Gicuhiki",
+            "Votetili",
+            "Votetili",
+            "Votetili",
+            "Votetili"
+          ]
+        ]
+      }
+    },
+    "trail": [
+      [
+        "Durewimo",
+        "Tusanigu",
+        "Gicuhiki",
+        "Gotinape",
+        "Vibupazo",
+        "Wabakinu",
+        "Waziruca",
+        "Dihoniba",
+        "Gizacovi",
+        "blue"
+      ],
+      [
+        "Durewimo",
+        "Tusanigu",
+        "Gicuhiki",
+        "Gotinape",
+        "Zimugeci",
+        "Votetili",
+        "Bemedabi",
+        "Rofohube",
+        "Nawutefi",
+        "red"
+      ]
+    ]
+  },
+  "S": {
+    "centre": [
+      [
+        78,
+        24
+      ],
+      [
+        16,
+        10
+      ],
+      [
+        84,
+        86
+      ]
+    ],
+    "lines": [
+      [
+        "Facazete is what I mean by Toniseda.",
+        "Cazokolo is short for Nimowuvi.",
+        "When I say Sozavufi, I mean Bafusoza.",
+        "I call Hosoziho by the name Nenevila.",
+        "Tusulide is a name for blue.",
+        "Let's call Sozavufi by the name Hosoziho.",
+        "Silogafu means red.",
+        "Use Facazete for Fufurive.",
+        "Let's call green by the name Kavukoho.",
+        "I use Wakunure to mean Lepefeha.",
+        "Vupirupe stands for Kavukoho.",
+        "Tapimoci means Vupirupe.",
+        "By Fifofavu I mean Cazokolo.",
+        "Gizunigi is another word for Tusulide.",
+        "Read Nimowuvi as Tapimoci.",
+        "Remember, Fufurive means Wakunure.",
+        "When I say Bafusoza, I mean Gizunigi.",
+        "Read Lepefeha as Silogafu.",
+        "Which colour is Toniseda?",
+        "Please move to the Toniseda spot."
+      ],
+      [
+        "Facazete is what I mean by Toniseda.",
+        "Cazokolo is short for Nimowuvi.",
+        "When I say Sozavufi, I mean Wakunure.",
+        "I call Hosoziho by the name Nenevila.",
+        "Tusulide is a name for blue.",
+        "Let's call Sozavufi by the name Hosoziho.",
+        "Silogafu means red.",
+        "Use Facazete for Fufurive.",
+        "Let's call green by the name Kavukoho.",
+        "I use Wakunure to mean Lepefeha.",
+        "Vupirupe stands for Kavukoho.",
+        "Tapimoci means Vupirupe.",
+        "By Fifofavu I mean Cazokolo.",
+        "Gizunigi is another word for Tusulide.",
+        "Read Nimowuvi as Tapimoci.",
+        "Remember, Fufurive means Bafusoza.",
+        "When I say Bafusoza, I mean Gizunigi.",
+        "Read Lepefeha as Silogafu.",
+        "Which colour is Toniseda?",
+        "Please move to the Toniseda spot."
+      ]
+    ],
+    "modes": {
+      "erase": {
+        "action": [
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ],
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ]
+        ],
+        "out": [
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              36.144,
+              75.396
+            ]
+          ],
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              36.144,
+              75.396
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ],
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ]
+        ]
+      },
+      "flat": {
+        "action": [
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ],
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ]
+        ],
+        "out": [
+          [
+            "It is red.",
+            "Okay.",
+            [
+              69.468,
+              30.203
+            ]
+          ],
+          [
+            "I don't know.",
+            "I don't know.",
+            [
+              36.144,
+              75.396
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ],
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ]
+        ]
+      },
+      "full": {
+        "action": [
+          [
+            "Toniseda",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo"
+          ],
+          [
+            "Toniseda",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza"
+          ]
+        ],
+        "out": [
+          [
+            "It is red.",
+            "Okay.",
+            [
+              78.677,
+              23.704
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              74.189,
+              31.039
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Toniseda",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo"
+          ],
+          [
+            "Toniseda",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza"
+          ]
+        ]
+      },
+      "reset": {
+        "action": [
+          [
+            "Toniseda",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo"
+          ],
+          [
+            "Toniseda",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza"
+          ]
+        ],
+        "out": [
+          [
+            "It is red.",
+            "Okay.",
+            [
+              75.732,
+              22.818
+            ]
+          ],
+          [
+            "It is green.",
+            "Okay.",
+            [
+              65.057,
+              29.715
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Toniseda",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo"
+          ],
+          [
+            "Toniseda",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza"
+          ]
+        ]
+      },
+      "silent": {
+        "action": [
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ],
+          [
+            "Toniseda",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza"
+          ]
+        ],
+        "out": [
+          [
+            "It is red.",
+            "Okay.",
+            [
+              78.807,
+              23.044
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              62.473,
+              47.481
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda",
+            "Toniseda"
+          ],
+          [
+            "Toniseda",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza"
+          ]
+        ]
+      },
+      "transfer": {
+        "action": [
+          [
+            "Toniseda",
+            "Cazokolo",
+            "Cazokolo",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza"
+          ],
+          [
+            "Toniseda",
+            "Bafusoza",
+            "Bafusoza",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo"
+          ]
+        ],
+        "out": [
+          [
+            "It is red.",
+            "Okay.",
+            [
+              77.045,
+              26.433
+            ]
+          ],
+          [
+            "It is red.",
+            "Okay.",
+            [
+              77.888,
+              24.427
+            ]
+          ]
+        ],
+        "question": [
+          [
+            "Toniseda",
+            "Cazokolo",
+            "Cazokolo",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza",
+            "Bafusoza"
+          ],
+          [
+            "Toniseda",
+            "Bafusoza",
+            "Bafusoza",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo",
+            "Cazokolo"
+          ]
+        ]
+      }
+    },
+    "trail": [
+      [
+        "Toniseda",
+        "Facazete",
+        "Fufurive",
+        "Wakunure",
+        "Lepefeha",
+        "Silogafu",
+        "red"
+      ],
+      [
+        "Toniseda",
+        "Facazete",
+        "Fufurive",
+        "Bafusoza",
+        "Gizunigi",
+        "Tusulide",
+        "blue"
+      ]
+    ]
+  }
+}

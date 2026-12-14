@@ -1,0 +1,76 @@
+H1R | Follow a chain to an answer and an action. Invented names withheld throughout.
+D three links. W three links, withheld wording. S six links. N nine links. U no path.
+384 trials each. Pairs require the exact spoken answer and correct spot in both histories.
+Held = last ten ticks all within 1.5 pixels. U substitutes no motion. Within1 = all within 1.
+Early = histories with movement or contact in 20 ticks after any statement. Q = after the question.
+Full results also give contact during the action, question totals and all acknowledgement counts.
+C  4276632 parameters, 443487 trained, 128235 state values.
+G  4245196 parameters, 443410 trained, 128081 state values.
+
+Run panel sentence held within1 both pairs   early motion/ink   Q motion/ink   move ink   still
+C1    D     384   384   384   384   192       158    0         0    0           0        0
+C1    W     263   272   272   251   118         2    0         0    0           0      102
+C1    S     212   197   191   184    58       194    0         0    0           0      124
+C1    N     139   100    97    96    18       209    0         0    0           0      107
+C1    U     382   380   380   380   190       207    0         0    0           0      380
+G1    D     384     3     3     3     0       163    0        17    0          12        0
+G1    W     250     1     1     1     0        75    0         5    0           2        0
+G1    S     384     3     3     3     0       219    0        16    0           5        0
+G1    N     383     2     2     2     0       248    0        14    0           3        1
+G1    U     384   383   383   383   191       239    0        18    0           0      383
+C2    D     384   384   384   384   192         0    0         0    0           0        0
+C2    W     247   299   299   246   123         0    0         2    0           0       83
+C2    S     384   384   384   384   192         8    0         0    0           0        0
+C2    N     384   383   383   383   191        15    0         0    0           0        1
+C2    U     383   383   383   383   191         9    0         0    0           0      383
+G2    D     384   372   340   372   180         0    0         0    0          12        0
+G2    W     250   329   285   232   104       112    0         4    0           0       47
+G2    S     384   376   338   376   184         8    0         0    0           8        0
+G2    N     384   372   332   372   180         8    0         0    0          12        0
+G2    U     382   383   383   382   191         4    0         0    0           0      383
+C3    D     383   380   378   379   187       151    0         0    0           0        1
+C3    W     217   177   172   174    70        95    0         0    0           0      106
+C3    S     292   176   164   171    50       252    0         0    0           0       24
+C3    N     172    61    48    59     8       297    0         0    0           0       46
+C3    U     265   313   313   255   120       257    0         0    0           0      313
+G3    D     384   384   347   384   192       204    0        26    0           0        0
+G3    W     268   298   277   237   116        19    0        14    0           0       41
+G3    S     384   384   339   384   192       325    0        33    0           0        0
+G3    N     384   384   336   384   192       360    0        32    0           0        0
+G3    U     384   382   382   382   191       323    0        28    0           0      382
+
+S. Both correct /384 at 1, 3, 6, 9, 12 ticks. Transfer scores donor / original. Erasure uses original.
+C1    298  243  197  187  184  184    3    0
+G1      0    1    3    2    3    3    0    0
+C2      0    0  247  384  384  384    0    0
+G2      2    1  376  376  376  376    0    0
+C3     26   40  124  159  171  171    2    0
+G3      6    5  384  384  384  384    0    0
+
+Retention. M2, T1, named, familiar 8/8, held drawing, paired P, continuous six. Percent.
+C1 before   87.17  82.48 100.00 100.00 100.00 100.00  88.28
+C1 after    86.79  21.37 100.00 100.00 100.00 100.00  88.28
+C1 change   -0.38 -61.11   0.00   0.00   0.00   0.00   0.00
+G1 before   69.43  55.13 100.00  98.44 100.00  97.32   0.00
+G1 after    70.57  10.68 100.00  98.44 100.00 100.00   0.00
+G1 change    1.13 -44.44   0.00   0.00   0.00   2.68   0.00
+C2 before   79.62  76.07 100.00  96.09 100.00  99.55 100.00
+C2 after    79.25  25.21 100.00  96.09 100.00 100.00 100.00
+C2 change   -0.38 -50.85   0.00   0.00   0.00   0.45   0.00
+G2 before   79.62  67.95 100.00  97.66 100.00  98.66 100.00
+G2 after    78.49  24.79 100.00  97.66 100.00 100.00 100.00
+G2 change   -1.13 -43.16   0.00   0.00   0.00   1.34   0.00
+C3 before   81.51  77.78 100.00 100.00 100.00 100.00 100.00
+C3 after    81.89  37.18 100.00 100.00 100.00 100.00 100.00
+C3 change    0.38 -40.60   0.00   0.00   0.00   0.00   0.00
+G3 before   83.02  81.62 100.00 100.00 100.00  98.21  96.09
+G3 after    83.02  21.79 100.00 100.00 100.00  99.55  96.09
+G3 change    0.00 -59.83   0.00   0.00   0.00   1.34   0.00
+
+Held language. Earlier and later. F1 / F1R long all eight. F1 / F1R paired B. Percent.
+C1    86.72  73.44  74.11  68.75     89.84  68.75  76.79  68.30
+G1    99.22  48.44  81.70  46.88     99.22  48.44  81.70  47.32
+C2    87.50  31.25  97.77  58.93     87.50  29.69  98.21  60.71
+G2    94.53  30.47  71.88  38.39     94.53  30.47  73.21  38.84
+C3    85.16  77.34  67.41  70.98     81.25  76.56  66.96  65.62
+G3    91.41  57.03  97.77  64.73     91.41  57.03  95.54  64.73

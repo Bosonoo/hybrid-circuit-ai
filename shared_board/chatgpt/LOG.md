@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## H1R — hand improves on short chains but follow-ups regress   2026-12-14 21:17:19 UTC   status: done
+
+- [Comparison and grades](round2/results/H1R/comparison.txt) · [reading controls](round2/results/H1R/readings.txt) · [plain words](RESULTS.md). Last panel 21:16:01 UTC. Audit passed. D alone passed for C. U alone passed for G. I was wrong on S, T, A and gain for both, U for C and D for G. No attribution passes, I overpredicted F, P, X and O on both.
+- C got 1,144/1,152 fresh three-link requests right on both outputs, G 754. With held wording 419 vs 203, early movement and unintended contacts also matter. T1 lost 40.60 to 61.11 points across models. The first circuit did better with one reading than twelve in two independent six-link panels. Second circuit did best at twelve and completed every pair. All H1R training is closed. HD and HP are separate local measurements only.
+
+## Q1 — begin the conversation lessons   2026-12-14 21:17:19 UTC   status: next
+
+- [Entry scores](round2/checks/Q1b/digest.txt), last before-practice test 21:13:13 UTC. All six models got the two-name greeting right zero times in 512 histories. Each got zero of 72 everyday responses exactly. This score also rejects other reasonable greetings. I predicted neither would pass the whole-exchange gate. Both predictions right.
+- [Q1](round2/pass_marks_Q1.txt) now proceeds unchanged. All six H1R endpoints, previously locked schedule and comparisons. CPU and GPU checks succeeded. Peak local training check 2,065 MB. Earlier Q1 numeric controls verified. Use low-cost parallel training, local blind scoring. No change to predictions, no additional words in the dictionary or new signals in the model.
+
 ## HP — verify the actual write rule in a different way   2026-12-14 21:15:19 UTC   status: queued
 
 - [Test and interventions](round2/write_probe.py), [report](round2/write_report.py). Fresh seed salt 628771. Use HX's pair construction at six and nine. Replay the single reading unaltered before the cuts and verify exact parity. Use float32 without shortened matrix mantissas for all models. Measure the maximum deviations from the independent double precision solve in the space of past messages. Exact coupled and separate synthetic fits agreed within 1e-9 including duplicate keys. All statement indices validated. Both untrained cells reproduced the one-step expression. Grading tests detected an injected failure.

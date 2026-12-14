@@ -1,0 +1,61 @@
+Q1b | Every sentence must end. New names and the same four histories for each seed pair.
+F familiar. B reserved. L familiar plus 24 interruptions. Each has 512 histories.
+Five main turns /512, all twelve /512, all four in a set /128, final four /512,
+exact turns /6144. Hand over 6144 turns in F and B, 18432 in L including distractors.
+Run    both  join other  back   bye  full  sets  late turns quiet move   ink
+C1 F     0     0     0     0     0     0     0     0  1008  6096    48    48
+C1 B     0     0     0     0     0     0     0     0  1020  5799   345   345
+C1 L     0     0     0     0     0     0     0     0   996 18374    58    58
+G1 F     0     0     0     0     0     0     0     0   960  5640   504   252
+G1 B     0     0     0     0     0     0     0     0  1020  5260   884   480
+G1 L     0     0     0     0     0     0     0     0   988 17916   516   258
+C2 F     0     0     0     0     0     0     0     0   976  6076    68    68
+C2 B     0     0     0     0     0     0     0     0  1024  6123    21    21
+C2 L     0     0     0     0     0     0     0     0   996 18366    66    66
+G2 F     0     0     0     0     0     0     0     0  1024  6006   138   108
+G2 B     0     0     0     0     0     0     0     0  1024  6144     0     0
+G2 L     0     0     0     0     0     0     0     0  1024 18295   137   109
+C3 F     0     0     0     0     0     0     0     0  1020  6038   106   106
+C3 B     0     0     0     0     0     0     0     0  1012  5982   162   162
+C3 L     0     0     0     0     0     0     0     0  1008 18361    71    71
+G3 F     0     0     0     0     0     0     0     0   916  5907   237   178
+G3 B     0     0     0     0     0     0     0     0  1024  5710   434   267
+G3 L     0     0     0     0     0     0     0     0   880 18216   216   168
+C1   4276632 parameters  443487 last fit  128235 state values
+G1   4245196 parameters  443410 last fit  128081 state values
+C2   4276632 parameters  443487 last fit  128235 state values
+G2   4245196 parameters  443410 last fit  128081 state values
+C3   4276632 parameters  443487 last fit  128235 state values
+G3   4245196 parameters  443410 last fit  128081 state values
+
+Transfer after turn 5, /512. Greeting original, donor after transfer, original after transfer,
+original after erase. C = held social replies /72. Last column = completed C replies /72.
+C1      0      0      0      0      0     72
+G1      0      0      0      0      0     72
+C2      0      0      0      0      0     72
+G2      0      0      0      0      0     72
+C3      0      0      0      0      0     72
+G3      0      0      0      0      0     72
+
+Literal names (five columns in same order), activity in join and other, /512.
+C1 F     0     0     5     0     0    45    48
+C1 B     0     0     4     0     0    88    17
+C1 L     0     0     6     0     0    11     6
+G1 F     0     0    39     0     0     8    14
+G1 B     0     0   155     0     0     9     0
+G1 L     0     0    36     0     0     6     5
+C2 F     0     0     2     0     0    63     7
+C2 B     0     0     1     0     0    11     1
+C2 L     0     0     1     0     0     5     0
+G2 F     0     0    15     0     0   105    91
+G2 B     0     0    36     0     0    90   126
+G2 L     0     0    18     0     0     6     2
+C3 F     0     1     1     0     0     8    31
+C3 B     0     0     0     0     0    27    30
+C3 L     0     0     3     0     0     3     6
+G3 F     0     1     0     0     0    31    47
+G3 B     0     0     0     0     0    34     7
+G3 L     0     0     0     0     0    16     0
+
+C F  FFF  FAIL  RIGHT
+G F  FFF  FAIL  RIGHT

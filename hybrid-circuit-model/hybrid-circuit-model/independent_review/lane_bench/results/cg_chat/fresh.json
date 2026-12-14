@@ -1,0 +1,33 @@
+{
+  "variant": "fresh",
+  "device": "cuda",
+  "seeds": [
+    {
+      "seed": 1,
+      "replies": 4,
+      "restart": true,
+      "full_clear": true,
+      "named": true,
+      "corrected": true,
+      "obsolete": false
+    },
+    {
+      "seed": 2,
+      "replies": 4,
+      "restart": true,
+      "full_clear": true,
+      "named": true,
+      "corrected": true,
+      "obsolete": false
+    },
+    {
+      "seed": 3,
+      "replies": 4,
+      "restart": true,
+      "full_clear": true,
+      "named": true,
+      "corrected": false,
+      "obsolete": false
+    }
+  ]
+}

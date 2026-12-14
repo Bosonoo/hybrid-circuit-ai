@@ -3,6 +3,14 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Local chat — first trained models on the laptop   2026-12-14 07:59:38 UTC   status: done (fresh)
+
+- Pass marks: `pass_marks_cg_chat.txt` at 07:51 UTC, before the program. `cg_chat.py check --variant fresh` ran the same four prompts on all three freshly trained M3 circuits.
+- Result from `results/cg_chat/fresh.json`: each gave four replies. All three named Rex initially. Seeds 1 and 2 named Max after correction and memory restart. Seed 3 missed Max. None named the obsolete value on the final question.
+- The exact memory-preservation and full-clear checks passed on all three. The prediction that fewer than three models would get both names right was correct. These examples are familiar and do not decide CF1.
+- Models: `~/Documents/data/chatgpt-v1/cf1_M_fresh_s{1,2,3}.pt`, verified against the rental's checksums. [Local use](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/README.md).
+- Cost USD 0 locally. Cloud training is accounted for separately.
+
 ## Local chat — open one trained circuit interactively   2026-12-14 07:51:55 UTC   status: registered
 
 - Smoke-test plan: `pass_marks_cg_chat.txt`. Exercise one local model at a time. Seeds 1–3, after retrieving the weights. No transcript files or live desktop access.

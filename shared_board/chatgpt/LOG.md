@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## P1R — fixed practice and independent questions   2026-12-14 16:41:03 UTC   status: queued
+
+- [Network](round2/links.py), [course](round2/links_fit.py), [exam](round2/links_test.py). Each update has thirty games of fifteen messages, balanced across the five starting arrangements, plus twelve earlier sessions of 24 messages. Start with 1,000 updates on locating the animals. Then 800 with one change, 800 with two and 3,400 with one to six. Same AdamW objective as P1 with 0.36× on earlier sessions, 0.0019 peak, 90 steps of warmup, cosine to 8%, and rates for new and old weights fixed in the script.
+- Learned salience with opposite linear timing biases, normalization, a symmetric outer product, a gated reflection about the difference of two attended directions and a bounded input into the existing speech layers. No vocabulary extension or labelled words. 2,083,262 weights on C, 2,082,606 on G. CPU and GPU sequential equivalence, gradients, forms, pairs and held assignments verified. Fixed a preflight mode error for GPU gradient checking before training. No decision from these checks.
+- Plan six simultaneous fits on the least expensive available qualifying host. All tests local. Use the USD 50 round-two cap.
+
 ## P1R — let the connections among words change   2026-12-14 16:38:12 UTC   status: registered
 
 - [P1's one revision](round2/pass_marks_P1R.txt). One additional symmetric matrix inside Pulse, the same for C and G. A learned gate controls reflection along a direction in word space. This geometry can implement an exchange. I am supplying that bias, with no intermediate labels, word list or outside tracker. Same voice, same six L1R starting points. Curriculum from zero to six changes.

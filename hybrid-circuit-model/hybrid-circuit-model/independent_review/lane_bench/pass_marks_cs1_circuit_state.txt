@@ -1,0 +1,99 @@
+PASS MARKS AND PREDICTIONS: CS1, can the circuit keep real state by itself? (circuit_state.py)
+Written Tuesday 15 December 2026, 1:28 am Sydney time (14 December, 14:28 UTC), by Claude (an AI assistant made by
+Anthropic). circuit_state.py does not exist yet. Nothing has been run, on any machine, for any arm or task below.
+
+WHY
+At 1:11 am the owner set the steer for this round: "the next major research question is the intelligence of the
+circuit itself", and how to advance it. The combined review of the night's results (shared_board/claude/
+COMBINED_REVIEW_15_DEC.md) found that the circuit steers, holds and stores well on clean signals, and that it failed
+wherever it had to decide, plan or speak from memory by itself.
+A reading of the code offers one cause. In layered.py every cell steps as
+    v[k+1] = a[k] * v[k] + b[k],    a in (0, 1],    b = (1 - a) * (a target between the rails),
+and a and b are set only by the layers below ("zero intra-layer feedback"; each layer is "gated ONLY by layers below
+it"). So a cell can fade toward a target at a speed the layers below choose, and nothing a cell holds can change what
+the layers below it do. The circuit has no loops inside it. proposal_layered_circuit.md (11 December) said so and
+warned that it "may be worse at keeping track of things from moment to moment"; the test of that was the conversation
+marks, never a state-tracking task. A cascade like this can latch the latest value (set, reset, hold). It should not
+be able to keep a state whose next value depends on its present value: flipping, counting round a cycle, following
+things that swap places. On short streams it can cheat by counting events on a fading cell and reading the level, so
+the test has to run past the lengths that were practised.
+CS1 tests that reading, and one cure: a loop inside the circuit.
+
+WHAT IS NOT THE SAME AS EARLIER TESTS
+- Not a memory-over-silence test (Gemini's M1, CH1's hold cells): the gaps here are a few beats.
+- Not a latch held by positive feedback (LatchCMOS, write_and_seal's arm 4, which failed to train): the loop here
+  goes through a register that is read on the next beat, so state is re-made every beat by the layers and is not
+  held by a cell fighting its own leak.
+- Not exp13's thinking time: no puzzle stays on the input, and every test stream is new.
+
+THE TASKS (one symbol a beat, one lane a symbol; a beat is 20 ms in four exact substeps of 5 ms)
+Half the beats carry one of two filler symbols (f1, f2), chosen evenly, which change nothing. The other half carry an
+action symbol, chosen evenly among the task's actions. After every beat the network must say the present state.
+  LATEST  (control)  actions W1 W2 W3 W4 "write value i". State: 0 until the first write, then the last value
+                     written. 5 classes. A set-and-reset latch does it; no loop is needed.
+  TOGGLE             action T. State 0 or 1, starting at 0; T flips it. 2 classes.
+  COUNT3             action P. State 0, 1 or 2, starting at 0; P adds one, and 2 goes back to 0. 3 classes.
+  SHELL              actions S12 S23 S13 "swap those two cups". A ball starts under cup 1 and moves when its cup is
+                     swapped. State: the ball's cup. 3 classes.
+
+ARMS (seeds 1-3; trainable counts within 10% of one another on each task, checked by the selftest)
+  G    a GRU reading the lanes as numbers, one step a beat, with a linear readout.
+  L    the layered circuit as the hand uses it (hand_toy.py's L0 recipe): layered.py's two-gate ConductanceLayer,
+       unchanged; every lane read through one rising gate; four layers, each gated by the lanes and by every layer
+       below; a fifth, narrow layer C of 16 fast cells on top; an output layer of one cell a class, read at the end
+       of each beat. Generic starting values. No hold cells, no switch, no bank, nothing wired for a task.
+  LF   L with one addition, the inner loop: the voltages of C at the end of a beat are kept for one beat (a
+       register) and, through C's own two gates a cell, are sources for the four layers and for C during the next
+       beat. Within a beat the register does not change. L is LF with those links cut (masked to zero) and its layers
+       widened to make up the count.
+The loop is the only difference between L and LF. Hand-built parts: none beyond this wiring. Labels: the task's own
+answers only. State outside the circuit: none (the register holds C's own voltages for one beat).
+
+PRACTICE
+2,000 updates of 64 fresh streams of 32 beats; the loss is the cross-entropy of the state after every beat; Adam,
+C2d's schedule (the rate falls on a cosine from full to a tenth); gradient clipped at 1; learning rate 0.001 for G
+and 0.02 for the circuits, as in CH1, CH2 and C2d. Every stream starts from rest. One thread a run.
+
+TEST
+200 fresh streams of 256 beats (bench seed 7), eight times the practised length. Score: per cent of beats with the
+right state, in four bands of beats: 1-32 (practised lengths), 33-64, 65-128 and 129-256. FAR means beats 129-256.
+Chance is 20% (LATEST), 50% (TOGGLE), 33.3% (COUNT3, SHELL).
+
+MARKS (each must hold on every one of seeds 1-3)
+  V   The tasks can be learned and carried past the practised length by some network: G scores at least 90% FAR.
+      Judged task by task; a task on which G fails is not judged for the other marks.
+  C   The control: L scores at least 90% FAR on LATEST (the plain circuit is set up fairly and can latch).
+  H   The reading: on TOGGLE, COUNT3 and SHELL, L's FAR score is within 15 points of chance (below 65%, 48.3% and
+      48.3%). H passing means the limit is real.
+  F   The cure: LF scores at least 90% FAR on TOGGLE, COUNT3 and SHELL, and on LATEST.
+Reported, not marked: every band for every run; L's score on beats 1-32 (how far the counting cheat carries); LF
+tested with its loop cut (does it use the loop); loss curves; seconds an update.
+
+PREDICTIONS (my chance that the mark holds on every seed)
+  V 70%    C 70%    H 85%    F 40%
+  Seed 1, FAR, my single guesses (LATEST, TOGGLE, COUNT3, SHELL):
+    G   99, 97, 95, 95        L   97, 51, 34, 35        LF  97, 85, 70, 60
+Why F is low: the loop is new wiring with generic starting values, the two-step logic it needs (state AND symbol)
+has to be found by the gradient through sigmoid gates, and this bench has seen switches that never learn to move.
+Why V is not higher: a GRU that learns a 32-beat stream does not always carry a cycle of three for 256 beats.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. H and F pass: an inner loop is a missing piece of the circuit itself. Next: put the loop to work where the hand
+   and the memory lean on hand-built parts (the decision to lift the pen, a stroke plan, when to write and read).
+2. H passes and F fails: the limit is real and this loop does not train as built. One declared revision (below);
+   after that a different loop gets its own registration (for example feeding back its own answer, or cells that
+   turn like a wheel and can still be scanned).
+3. H fails on a task where V and C hold: my reading is wrong for that kind of state. Find how L did it, report it,
+   and withdraw the claim from the prompt for ChatGPT and from the review.
+4. C fails: the plain circuit cannot latch on this bench, so the comparison says nothing about loops. Give both
+   circuit arms hold cells and register again.
+5. V fails on a task: that task is not judged.
+
+DECLARED REVISION (at most one)
+Only if rule 2 applies, and only for a task where, on seed 1, LF scores at least 80% on beats 1-32 or its loss over
+the last 500 updates is still falling by more than 5%: LF and G are run again on that task with 6,000 updates, three
+seeds, everything else unchanged.
+
+COST
+36 runs of a few minutes each on processors, on the machine already rented for tonight (approved to 4:20 am, USD 5
+at most). No GPU, no download.

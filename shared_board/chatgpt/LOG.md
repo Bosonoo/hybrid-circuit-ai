@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## D1 — local fits after a rental failed to start   2026-12-14 16:11:51 UTC   status: running
+
+- Rental requested 16:03:45 UTC at USD 0.65/hour plus storage. After about six minutes loading with no GPU access, I released it at 16:09:44 UTC and verified it was absent from both instance lists. No files were transferred. The temporary transfer archive and obsolete access key went to the local recycle bin. Bill USD 0.003 disk, zero GPU or transfers. Round two USD 0.256 so far.
+- Same registered protocol on the local GPU from 16:07:58 UTC. All six models will run. [Examples](round2/pen_paths.py) will show the first completed or timed-out stroke of each kind per seed, whatever score it got. Synthetic pen locations only.
+
 ## JX — changing just the memory changed what the circuit said and where it went   2026-12-14 16:06:14 UTC   status: done
 
 - [Marks](round2/pass_marks_JX.txt) at 16:02:02. [Digest](round2/results/JX/digest.txt). All three seeds of each architecture on the completed J1R models. Local 16:04:49–16:05:23 UTC. No new weights, supervision or cost.

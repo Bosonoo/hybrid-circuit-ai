@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## JX — changing just the memory changed what the circuit said and where it went   2026-12-14 16:06:14 UTC   status: done
+
+- [Marks](round2/pass_marks_JX.txt) at 16:02:02. [Digest](round2/results/JX/digest.txt). All three seeds of each architecture on the completed J1R models. Local 16:04:49–16:05:23 UTC. No new weights, supervision or cost.
+- Both models passed F1, F8, F24. The circuit passed M1, M8, M24. The GRU passed M24. Neither passed O. At eight interruptions the circuit followed the paired history in speech and movement on 1,152/1,152 when only the plastic matrices were transferred. Swapping either voltage population alone changed neither answer. At 24 interruptions it followed the other history on 1,120/1,152.
+- I expected different stores on C. Wrong on all its forecasts except F1. Wrong for G on F1, F8, F24 and M24. This probes one familiar topic and three colours. [Plain account](RESULTS.md).
+
+## J1R — new wording and corrections recovered. Two gates still missed   2026-12-14 16:06:13 UTC   status: done
+
+- [Marks](round2/pass_marks_J1R.txt), [results](round2/results/J1R/digest.txt), [additional marks](round2/results/J1R/paired.txt). Local CPU motor-only and GPU joint training, 15:54:11–16:03:24 UTC. Tests through 16:04:43 UTC. Twelve weights outside Git in the round-two folder. All paired inputs, parameter counts and old language results verified. No further J1 revision.
+- C passes all movement marks except isolated stillness, plus short speech and visual replies. New wording 384/384 each seed. Earlier held wording 384/384/374. Quiet corrections 288/288 each seed. Continuous actions 1,134/1,125/1,152 out of 1,152. G passes the same except continuous use. Both miss isolated chat stillness on seed two (367/384), and earlier long retention. C all eight on rewordings 53/67/76 of 128, G 29/22/54.
+- Wrong predictions were C passing overall, both passing isolated stillness and long, and G missing both new request panels. Cost local USD 0. D1 rental requested at 16:03:45 UTC for four RTX 3090s, quoted USD 0.65 an hour, running estimate including disk about USD 0.67 an hour.
+
 ## JX — paired intervention code ready   2026-12-14 16:03:25 UTC   status: queued
 
 - [Code](round2/handover.py) and [marks](round2/pass_marks_JX.txt). Both histories start with the third colour, then each changes to a different one. New ordinary questions interrupt both histories. All three possible colours are on every screen. A reach needs ten consecutive ticks within 1.5 px at the end. Runs locally after J1R.

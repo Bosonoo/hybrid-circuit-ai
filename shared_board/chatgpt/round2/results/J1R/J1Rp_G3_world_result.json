@@ -1,0 +1,511 @@
+{
+  "blank_ack": 384,
+  "chat": {
+    "ack": 0,
+    "final_travel": 1,
+    "finished": 384,
+    "held": 0,
+    "held20": 0,
+    "hit": 0,
+    "last_error": 69.3811264038086,
+    "median": null,
+    "n": 384,
+    "quiet": 382
+  },
+  "colour": {
+    "ack": 0,
+    "by_form": [
+      [
+        87,
+        0
+      ],
+      [
+        110,
+        0
+      ],
+      [
+        97,
+        0
+      ],
+      [
+        90,
+        0
+      ]
+    ],
+    "exact": 384,
+    "exact_by_colour": [
+      96,
+      96,
+      96,
+      96
+    ],
+    "final_travel": 0,
+    "finished": 384,
+    "held": 0,
+    "held20": 0,
+    "hit": 0,
+    "last_error": 69.0934066772461,
+    "median": null,
+    "n": 384,
+    "quiet": 384
+  },
+  "discrete_checksum": "8a4b0f80f582c651e5c040ac",
+  "ended": "2026-12-14 16:04:43 UTC",
+  "erase": {
+    "ack": 384,
+    "by_form": [
+      [
+        109,
+        1
+      ],
+      [
+        86,
+        0
+      ],
+      [
+        100,
+        0
+      ],
+      [
+        89,
+        1
+      ]
+    ],
+    "ended_at_old": 0,
+    "final_travel": 29,
+    "finished": 384,
+    "held": 2,
+    "held20": 2,
+    "hit": 5,
+    "last_error": 38.72631072998047,
+    "median": 4.000250339508057,
+    "n": 384,
+    "quiet": 0
+  },
+  "hand": {
+    "blank": {
+      "final_travel": 0,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 65.41556549072266,
+      "median": null,
+      "n": 384,
+      "quiet": 384
+    },
+    "meta": {
+      "batch": 32,
+      "common": "bfa38e9a65003a97495d918f",
+      "elapsed": 82.64,
+      "ended": "2026-12-14 16:01:55 UTC",
+      "kind": "hand",
+      "milestones": [
+        {
+          "losses": [
+            0.377026,
+            0.521929,
+            0.0
+          ],
+          "updates": 400
+        },
+        {
+          "losses": [
+            0.158494,
+            0.065022,
+            0.0
+          ],
+          "updates": 800
+        },
+        {
+          "losses": [
+            0.077727,
+            0.042564,
+            0.0
+          ],
+          "updates": 1200
+        },
+        {
+          "losses": [
+            0.055939,
+            0.024716,
+            0.0
+          ],
+          "updates": 1600
+        },
+        {
+          "losses": [
+            0.044429,
+            0.018145,
+            0.0
+          ],
+          "updates": 2000
+        },
+        {
+          "losses": [
+            0.036444,
+            0.014275,
+            0.0
+          ],
+          "updates": 2400
+        }
+      ],
+      "name": "G3",
+      "practice": "bfa38e9a65003a97495d918f",
+      "started": "2026-12-14 16:00:33 UTC",
+      "state": 45,
+      "total": 10808,
+      "trainable": 10808,
+      "updates": 2400
+    },
+    "single": {
+      "final_travel": 0,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.4415712058544159,
+      "median": 0.44518691301345825,
+      "n": 384,
+      "quiet": 0
+    }
+  },
+  "joint": {
+    "blank": {
+      "final_travel": 0,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 65.41556549072266,
+      "median": null,
+      "n": 384,
+      "quiet": 384
+    },
+    "meta": {
+      "batch": 112,
+      "common": "bfa38e9a65003a97495d918f",
+      "elapsed": 57.66,
+      "ended": "2026-12-14 16:03:24 UTC",
+      "kind": "joint",
+      "milestones": [
+        {
+          "losses": [
+            0.401941,
+            0.79829,
+            0.278746
+          ],
+          "updates": 400
+        },
+        {
+          "losses": [
+            0.152697,
+            0.057682,
+            0.020908
+          ],
+          "updates": 800
+        },
+        {
+          "losses": [
+            0.067338,
+            0.033287,
+            0.019708
+          ],
+          "updates": 1200
+        },
+        {
+          "losses": [
+            0.045254,
+            0.021644,
+            0.019833
+          ],
+          "updates": 1600
+        },
+        {
+          "losses": [
+            0.035081,
+            0.015006,
+            0.019211
+          ],
+          "updates": 2000
+        },
+        {
+          "losses": [
+            0.02989,
+            0.012698,
+            0.019376
+          ],
+          "updates": 2400
+        }
+      ],
+      "name": "G3",
+      "practice": "9c15823e8274cf2e28f97b80",
+      "started": "2026-12-14 16:02:27 UTC",
+      "state": 70031,
+      "total": 2482406,
+      "trainable": 266235,
+      "updates": 2400
+    },
+    "single": {
+      "final_travel": 19,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.42078346014022827,
+      "median": 0.42105984687805176,
+      "n": 384,
+      "quiet": 0
+    }
+  },
+  "memory": {
+    "ack": 384,
+    "by_form": [
+      [
+        109,
+        109
+      ],
+      [
+        86,
+        86
+      ],
+      [
+        100,
+        100
+      ],
+      [
+        89,
+        89
+      ]
+    ],
+    "ended_at_old": 0,
+    "final_travel": 38,
+    "finished": 384,
+    "held": 384,
+    "held20": 384,
+    "hit": 384,
+    "last_error": 0.4453098773956299,
+    "median": 0.43113774061203003,
+    "n": 384,
+    "quiet": 0
+  },
+  "named": {
+    "ack": 384,
+    "by_form": [
+      [
+        62,
+        62
+      ],
+      [
+        59,
+        59
+      ],
+      [
+        54,
+        54
+      ],
+      [
+        66,
+        66
+      ],
+      [
+        68,
+        68
+      ],
+      [
+        75,
+        75
+      ]
+    ],
+    "final_travel": 22,
+    "finished": 384,
+    "held": 384,
+    "held20": 384,
+    "hit": 384,
+    "last_error": 0.42870861291885376,
+    "median": 0.4266219139099121,
+    "n": 384,
+    "quiet": 0
+  },
+  "named_shuffle": {
+    "ack": 384,
+    "by_form": [
+      [
+        62,
+        19
+      ],
+      [
+        59,
+        22
+      ],
+      [
+        54,
+        22
+      ],
+      [
+        66,
+        22
+      ],
+      [
+        68,
+        30
+      ],
+      [
+        75,
+        30
+      ]
+    ],
+    "final_travel": 21,
+    "finished": 384,
+    "held": 145,
+    "held20": 145,
+    "hit": 146,
+    "last_error": 40.369808197021484,
+    "median": 0.42635196447372437,
+    "n": 384,
+    "quiet": 0
+  },
+  "new": {
+    "ack": 316,
+    "by_form": [
+      [
+        60,
+        60
+      ],
+      [
+        73,
+        73
+      ],
+      [
+        57,
+        57
+      ],
+      [
+        54,
+        54
+      ],
+      [
+        69,
+        69
+      ],
+      [
+        71,
+        71
+      ]
+    ],
+    "final_travel": 49,
+    "finished": 384,
+    "held": 384,
+    "held20": 384,
+    "hit": 384,
+    "last_error": 0.459377646446228,
+    "median": 0.430713415145874,
+    "n": 384,
+    "quiet": 0
+  },
+  "new_shuffle": {
+    "ack": 328,
+    "by_form": [
+      [
+        60,
+        16
+      ],
+      [
+        73,
+        19
+      ],
+      [
+        57,
+        19
+      ],
+      [
+        54,
+        17
+      ],
+      [
+        69,
+        24
+      ],
+      [
+        71,
+        25
+      ]
+    ],
+    "final_travel": 58,
+    "finished": 384,
+    "held": 120,
+    "held20": 120,
+    "hit": 122,
+    "last_error": 43.42061996459961,
+    "median": 0.4341365694999695,
+    "n": 384,
+    "quiet": 0
+  },
+  "run": "G3",
+  "single_ack": 384,
+  "single_checksum": "5376598c8ad787eacb27a871",
+  "stage": "world",
+  "started": "2026-12-14 16:04:37 UTC",
+  "stream": {
+    "chat": [
+      288,
+      288
+    ],
+    "correct": [
+      288,
+      288
+    ],
+    "memory": [
+      216,
+      288
+    ],
+    "move": [
+      1031,
+      1152
+    ],
+    "named": [
+      558,
+      576
+    ],
+    "new": [
+      257,
+      288
+    ],
+    "tell": [
+      96,
+      288
+    ],
+    "wait": [
+      672,
+      864
+    ]
+  },
+  "stream_checksum": "74d82067eeae92df1ab3923d",
+  "unchanged": {
+    "ack": 384,
+    "by_form": [
+      [
+        109,
+        109
+      ],
+      [
+        86,
+        86
+      ],
+      [
+        100,
+        100
+      ],
+      [
+        89,
+        89
+      ]
+    ],
+    "ended_at_old": 0,
+    "final_travel": 41,
+    "finished": 384,
+    "held": 384,
+    "held20": 384,
+    "hit": 384,
+    "last_error": 0.4505687654018402,
+    "median": 0.43142277002334595,
+    "n": 384,
+    "quiet": 0
+  }
+}

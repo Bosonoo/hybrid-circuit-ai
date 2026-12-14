@@ -1,0 +1,34 @@
+JX. Counts /384 paired histories. M = both plastic matrices. Z = command. V = language.
+Run gap   full own said/hand/both   agree   donor both   erase both | donor after M said/hand/both   after Z   after V
+C1   1        384/384/384       384         384           0       384/384/384     0/  0/  0     0/  0/  0
+C1   8        384/384/384       384         384           0       384/384/384     0/  0/  0     0/  0/  0
+C1  24        363/384/363       363         370           0       370/384/370     0/  0/  0     0/  0/  0
+C2   1        384/384/384       384         384           0       384/384/384     0/  0/  0     0/  0/  0
+C2   8        384/384/384       384         384           0       384/384/384     0/  0/  0     0/  0/  0
+C2  24        374/384/374       374         370           0       370/384/370     0/  0/  0     0/  0/  0
+C3   1        384/384/384       384         384           0       384/384/384     0/  0/  0     0/  0/  0
+C3   8        384/384/384       384         384           0       384/384/384     0/  0/  0     0/  0/  0
+C3  24        380/384/380       380         380           0       380/384/380     0/  0/  0     0/  0/  0
+G1   1        384/384/384       384         384           0       384/384/384     0/  0/  0     0/  0/  0
+G1   8        384/384/384       384         384           0       384/384/384     0/  0/  0     0/  0/  0
+G1  24        383/384/383       383         379           0       379/384/379     0/  0/  0     0/  0/  0
+G2   1        384/384/384       384         384           0       384/226/226     0/  4/  0     0/  0/  0
+G2   8        382/384/382       382         384           0       384/369/369     0/  0/  0     0/  0/  0
+G2  24        369/382/367       367         360           0       366/354/339     0/  0/  0     0/  0/  0
+G3   1        384/384/384       384         384           0       384/  4/  4     0/128/  0     0/  0/  0
+G3   8        384/379/379       379         379           0       384/286/286     0/  0/  0     0/  0/  0
+G3  24        384/376/376       376         374           0       384/325/325     0/  0/  0     0/  0/  0
+C F1  PPP  PASS  RIGHT
+C F8  PPP  PASS  WRONG
+C F24  PPP  PASS  WRONG
+C M1  PPP  PASS  WRONG
+C M8  PPP  PASS  WRONG
+C M24  PPP  PASS  WRONG
+C O1  FFF  FAIL  WRONG
+G F1  PPP  PASS  WRONG
+G F8  PPP  PASS  WRONG
+G F24  PPP  PASS  WRONG
+G M1  PFF  FAIL  RIGHT
+G M8  PPF  FAIL  RIGHT
+G M24  PPP  PASS  WRONG
+G O1  FFF  FAIL  RIGHT

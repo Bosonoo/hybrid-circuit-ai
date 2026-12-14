@@ -1,0 +1,374 @@
+{
+  "1": {
+    "donor": {
+      "agreement": 384,
+      "donor": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "erase": {
+      "agreement": 0,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 384,
+      "no_word": 384,
+      "own": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "full": {
+      "agreement": 384,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "intention": {
+      "agreement": 384,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "matrix": {
+      "agreement": 384,
+      "donor": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "voltage": {
+      "agreement": 384,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    }
+  },
+  "24": {
+    "donor": {
+      "agreement": 370,
+      "donor": {
+        "both": 370,
+        "reached": 384,
+        "said": 370
+      },
+      "no_hold": 0,
+      "no_word": 14,
+      "own": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "erase": {
+      "agreement": 0,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 383,
+      "no_word": 384,
+      "own": {
+        "both": 0,
+        "reached": 1,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "full": {
+      "agreement": 374,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 10,
+      "own": {
+        "both": 374,
+        "reached": 384,
+        "said": 374
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "intention": {
+      "agreement": 374,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 10,
+      "own": {
+        "both": 374,
+        "reached": 384,
+        "said": 374
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "matrix": {
+      "agreement": 370,
+      "donor": {
+        "both": 370,
+        "reached": 384,
+        "said": 370
+      },
+      "no_hold": 0,
+      "no_word": 14,
+      "own": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "voltage": {
+      "agreement": 374,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 10,
+      "own": {
+        "both": 374,
+        "reached": 384,
+        "said": 374
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    }
+  },
+  "8": {
+    "donor": {
+      "agreement": 384,
+      "donor": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "erase": {
+      "agreement": 0,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 384,
+      "no_word": 384,
+      "own": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "full": {
+      "agreement": 384,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "intention": {
+      "agreement": 384,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "matrix": {
+      "agreement": 384,
+      "donor": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    },
+    "voltage": {
+      "agreement": 384,
+      "donor": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      },
+      "no_hold": 0,
+      "no_word": 0,
+      "own": {
+        "both": 384,
+        "reached": 384,
+        "said": 384
+      },
+      "stale": {
+        "both": 0,
+        "reached": 0,
+        "said": 0
+      }
+    }
+  },
+  "data": "b0b63522e106af29b056c23c",
+  "ended": "2026-12-14 16:05:07 UTC",
+  "n": 384,
+  "name": "C2",
+  "practice": "e9f454b0e1aa9bedb7fbee41",
+  "started": "2026-12-14 16:05:02 UTC"
+}

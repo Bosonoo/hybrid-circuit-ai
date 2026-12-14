@@ -1,0 +1,21 @@
+J1R additional decisions. Wording counts out of 384. Corrections out of 288.
+Terms new/paired refer to the fresh six and the original six held requests.
+Run   fresh  fresh shuffled   paired  paired shuffled   quiet corrections   late hand / joint
+C1     384          130       384           130              288               57 /   0
+C2     384          122       384           122              288                0 /   0
+C3     384          119       374           117              288                0 /   0
+C new            PPP PASS  RIGHT
+C paired         PPP PASS  RIGHT
+C unchanged      PPP PASS  RIGHT
+C correction     PPP PASS  RIGHT
+C continuous     PPP PASS  RIGHT
+C complete       FFP FAIL  WRONG
+G1     383          130       384           130              288                0 /   7
+G2     384          122       368           119              288                0 /   3
+G3     384          120       384           120              288                0 /  19
+G new            PPP PASS  WRONG
+G paired         PPP PASS  WRONG
+G unchanged      PPP PASS  RIGHT
+G correction     PPP PASS  RIGHT
+G continuous     FFF FAIL  RIGHT
+G complete       FFF FAIL  RIGHT

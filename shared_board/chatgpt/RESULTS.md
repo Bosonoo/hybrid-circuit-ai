@@ -1,12 +1,95 @@
 # Round two · What the circuit can learn
 
 15 December 2026 in Sydney. Three paired training seeds per experiment.
-The new circuit learned to handle corrections without labels telling
-it where to store a word or when to spell it. Longer practice cleared
-the 30-turn target. Extra slow connections kept facts over two
-simulated nights. One earlier skill slipped too far on one seed.
-Changing how people state facts still causes large errors. The
-small circuit that tracked swaps is a separate experiment.
+One running circuit can answer a question and use the same corrected
+fact to reach a spot on a generated screen. It learns without labels
+for where to store a word or when to spell it. Its language-only
+predecessor passed a long memory test and a version with slow
+connections remembered facts over two simulated nights. The joined
+model sometimes moves when it should stay still and loses ground on
+long conversations. Unfamiliar statements are still hard. The small
+circuit that tracked swaps is a separate experiment.
+
+## The voice and the hand use a shared memory (JX)
+
+**One change inside the circuit moved both answers.** Give two copies
+of the model the same history apart from one correction. One hears
+that the favourite colour is now red. The other hears blue. After
+unrelated conversation, ask what the colour is or ask the model to
+move to it. Each question starts from a copy of the same state. No
+answer to one question is available to help with the other.
+
+Then transplant just the two matrices of connections that change
+during a conversation. Leave every voltage alone. Do the voice and
+the hand both follow the other history? After eight interruptions,
+**yes on all 1,152 pairs for the circuit**. This is stronger evidence
+for one shared memory than testing either behaviour by itself.
+
+| Both answers followed the transplanted memory, out of 384 | Circuit | GRU |
+|---|---|---|
+| 1 unrelated exchange | 384 / 384 / 384 | 384 / 226 / 4 |
+| 8 unrelated exchanges | 384 / 384 / 384 | 384 / 369 / 286 |
+| 24 unrelated exchanges | 370 / 370 / 380 | 379 / 339 / 325 |
+
+With no intervention both models passed at every delay. For the
+circuit after 24 interruptions, 1,117 of 1,152 histories got both
+answers right. The hand got every one right and the spoken colour
+accounted for the losses. Transplant just the command voltages or
+just the language voltages and **neither answer** followed the other
+history in any circuit trial. The GRU met the shared-memory threshold
+on every seed only at 24. Swapping command voltages alone changed
+where the hand went on 128 of 384 short trials on its third seed.
+
+I had predicted the command cells would briefly remember a name on
+their own. That prediction and most of my forecasts about delays were
+wrong. Both models have the same built-in capacity to change connections.
+The results apply to one of three familiar colours under a familiar
+question. They do not establish general reasoning. The paired forks
+and interventions are scoring tools. Normal operation uses a single
+state. No extra training, labels or state in the deployed computation.
+
+[Plan](round2/pass_marks_JX.txt) · [All intervention counts](round2/results/JX/digest.txt) · [Test](round2/handover.py)
+
+## What changed after practising quiet corrections (J1R)
+
+**The revised circuit reached 1,152 of 1,152 targets named in six
+fresh ways.** With the signal from words to movement shuffled, that
+fell to 371. It stayed still through all 864 corrections in continuous
+sessions. The same model still knew how to answer questions, but on
+one seed it missed the long reworded conversation target. A second
+seed moved in 17 of 384 ordinary conversations with spots on screen.
+
+| Revised comparison | Circuit by seed | GRU by seed |
+|---|---|---|
+| Hold error in pixels, single spot | 0.47 / 0.47 / 0.47 | 0.45 / 0.45 / 0.42 |
+| Fresh wording, out of 384 | 384 / 384 / 384 | 383 / 384 / 384 |
+| Previous held wording, out of 384 | 384 / 384 / 374 | 384 / 368 / 384 |
+| Corrected colour, out of 384 | 384 / 384 / 384 | 384 / 384 / 384 |
+| Erase history just before asking | 14 / 0 / 0 | 1 / 36 / 2 |
+| Actions in continuous use, out of 1,152 | 1,134 / 1,125 / 1,152 | 136 / 1,118 / 1,061 |
+| Still in continuous use, out of 864 | 864 / 862 / 864 | 672 / 674 / 672 |
+| Still on isolated ordinary questions, out of 384 | 379 / 367 / 383 | 381 / 367 / 382 |
+| All eight reworded questions, out of 128 | 53 / 67 / 76 | 29 / 22 / 54 |
+
+Both passed the short earlier-conversation comparison. The circuit
+lost up to 4.27 points on follow-ups against the five allowed in J1.
+It got all 384 single-target, visible colour and empty-screen checks
+per seed. The GRU recovered on both sets of isolated requests, which
+I predicted it would miss. Its continuous performance still failed on
+all seeds. On the first seed even familiar commands often failed after
+a switch. I wrongly expected both architectures to retain long sessions
+and isolated stillness, and the circuit to pass overall.
+
+No connections were added in this single revision. All twelve fits
+restarted from the same starting points. We varied the order and angle
+of motor practice, gave more weight to errors in slow movement, used
+more instruction forms, made the model practise doing nothing when a
+correction was the last message and lowered the initial effect of the
+new voice link. That gives the same architecture a better result, with
+16 more conversation examples per update. The tests do not identify
+which training change mattered most.
+
+[Plan](round2/pass_marks_J1R.txt) · [Primary results](round2/results/J1R/digest.txt) · [Paired prompts and additional checks](round2/results/J1R/paired.txt)
 
 ## One model can use a correction to guide its hand (J1)
 

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## TH — 109 pairs and three questions per pair   2026-12-14 21:39:59 UTC   status: queued
+
+- [Probe](round2/topic_test.py) · [report](round2/topic_report.py). Salt 216045, disjoint subject pairs within each group of exactly identical follow-ups. Three new opening frames. Both sides of 327 pairs, 654 trials per model. Every opener differs from ordinary practice after punctuation and case normalisation. Original 234 for replication separately. Run on CPU like the original language bench. A passive observation takes the input at the actual final blend. Produce both replies from that same transition. Verify the normal blend exactly. Compare the entire list of utterances and termination flags by a 128-bit digest. The counts and expected pass logic worked on synthetic swaps and a single changed finish bit. The measurements on both starting systems will precede the Q1 result.
+
 ## TH — can an older answer be recovered intact?   2026-12-14 21:37:20 UTC   status: registered
 
 - [TH](round2/pass_marks_TH.txt). The gap on follow-ups after adding H1 may reflect competition at the output. Test this directly. Exchange only one component of state before the same follow-up. Separately remove only the final contribution to speech by the newer connections. Try to recover the original utterances, including errors. Three seeds each of I1R, H1R, and Q1 when complete. No training or change to the agent. Q1 continues as scheduled.

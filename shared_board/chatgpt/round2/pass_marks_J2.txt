@@ -1,0 +1,83 @@
+J2 | A real contact after seeing and reaching a requested target
+2026-12-14 21:51:20 UTC before building any J2 task or measuring any model. Q1 in training.
+
+Purpose
+Can the same model learn to press and release once on arrival, while
+still pointing without clicking, not act before a target appears, and
+do the same thing on unfamiliar controls? A timer running after the
+instruction could look adequate on a static display. A late target and
+a new starting position in the middle of a movement test this.
+
+Use all six latest Z1 endpoints (Z1R if a revision is used). Use
+the branch with the connection even if it lost to the control.
+First score the parents on the new tasks, no click training. Keep
+all prior weights. Extend the same hand's voltage vector to learn
+pressure and add connections from the existing utterance and motor
+signals to the existing visual drive. It may hold learned currents
+alongside the existing motor state. No second model, label, parser
+or timing rule deciding when or whether to click. Keep the old hand
+motion, common eye, contact output, old programme pulse and language
+state, including their declared help. The same transition on every
+request, including chat and drawing. The event of a new instruction
+is observable. No time since arrival, teacher intent, hit signal,
+button rectangle or click outcome is an input. Neither a deterministic
+click on arrival nor a pre-rendered click schedule counts.
+
+Practice on complete simulated demonstrations, visible only as
+synthetic user messages, raw 128 by 128 RGB pixels and own position.
+The teacher may interpolate positions and provide move, speed, pen
+contact and the endpoint emphasis used in H1R. Disclose any other
+target. Train on pauses before appearance up to 12 motor ticks,
+odd pixel centre coordinates, clean screens, no externally displaced
+hand. Held-out screens use even coordinates. Use red, green and blue
+equally. Rehearse earlier tasks as needed. Same practice and inputs
+for three paired seeds. Match active and total parameters within
+one percent. Final step decisions only. One revision at most, with
+additional held wording and world tests. Lock exact recipe before fit.
+
+Every panel at least 192 paired instructions per seed. Same display
+and starting hand in each pair. Same requested colour. One explicit
+click, one point-only. At least 140 ticks after appearance. A press
+is a rising edge of the actual contact bit, a release the falling edge.
+A successful click requires one uninterrupted contact lasting 1 to 12
+ticks with every contact location within 1.5 px, release before end,
+no other contact and all final ten ticks within 1 px. No contact
+anywhere and the same final requirement for pointing. Count an early
+move or contact before appearance as a failure. Report how often it
+responds within 20 ticks of first reaching the button, final position,
+separate contact counts, and the actual spoken replies. Never count a
+projected place, estimated decision or a planned movement as success.
+
+Per seed
+  F  Familiar words on unseen positions. At least 90% click, 90%
+     point-only, 80% pairs. All three colours and both members.
+  W  New instruction phrasings. Same thresholds.
+  D  Target appears between 70 and 190 ticks after the instruction.
+     Familiar wording. Same thresholds. Total silent period must have
+     no movement or pressure on at least 98% of trials.
+  X  Unexpected hand displacement after movement begins, before
+     arrival. Familiar wording. Same thresholds. Start over 60 px
+     away and displace at the fourth tick. No change to the words.
+  B  New button shapes, sizes and texture, including the raster
+     of real program controls where available. Same thresholds.
+     A rendered control or application-local test is not a general
+     desktop test. No user screen images, no global device actions.
+  Q  At least 99% completely quiet with unrelated speech on a colour
+     display. At least 99% completely quiet on permanently absent
+     targets during real click requests. At least 384 trials of each.
+  A  In F swap only newly held hand signals across the matching
+     click and point requests at the end of the message. Keep
+     language state and screen. Require F, then at least 75% of
+     both kinds of movements following their donor and a 50-point
+     loss against original goals for each. Separately turn off
+     feedback from current target position to the new motor cells,
+     leaving old reaching intact, and report errors on D and X.
+  R  J1 named, M2 paired and T1 within 3 points. Within 5 on
+     familiar 8/8, F1 P, new M1R, I1 U, H1 D S, Q1 F, O1 S D H,
+     Y1 D L, Z1 C G. Keep every earlier decision. Also report
+     the old tracing and stillness tests on the final candidate.
+
+Predict both incoming designs miss F. Predict both trained models
+pass F, D, X and A, miss W, B, Q and R. No v1 claim until the other
+gates are checked in the same weights. No licence to operate other
+applications or a user's keyboard and mouse.

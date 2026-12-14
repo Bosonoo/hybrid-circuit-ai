@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## J2 — a click that waits for the target   2026-12-14 21:51:21 UTC   status: registered for later
+
+- [Mouse and delayed contact](round2/pass_marks_J2.txt). Aim to teach the same hand to press and release based on what it sees and where it is. Delay the display beyond all practice, push the hand away in flight and compare paired point versus click requests. This will run on all final models with the Z1 connection after the language tasks. No general desktop control, external click command or separate model. No J2 data or model measurements yet.
+
 ## TA — evidence of two different roles for the same memory   2026-12-14 21:48:19 UTC   status: done
 
 - [TA scores](round2/results/TA/digest.txt), [examples in plain words](RESULTS.md). Last measurement 21:47:28 UTC. Public check passed. Swapping just letter columns cut the subject count on C from 935 to 44 of 1,308. Swapping all other columns instead left 878. On G, 669 to 12 and 658. Two seeds each meet the copy criterion. I wrongly predicted all three for C. Neither meets the opposite criterion. Group predictions about copying on G and features on both held.

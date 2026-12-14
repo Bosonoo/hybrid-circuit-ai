@@ -46,7 +46,7 @@ only 15% of beats, never practised, so a place must be held three times longer. 
   beat to last. It learned quickly (loss under 0.05 by update 300 to 400; the GRU by 700 to 800).
 - **The loop is what holds the place.** Cut it and the loop arms fall to 53 to 63%.
 - **The circuit with no loop also does most of it** (mark N fails), by letting slow cells hold a fading count. It
-  is the weakest arm when events are slow: 87 to 88% of whole shapes, against 97 to 100% for the loop arms.
+  is the weakest arm when events are slow: 87 to 88% of whole shapes, against 96 to 100% for the loop arms.
 - I was too low on our own circuit (40%) and wrong about the plain one.
 
 ## What it decides

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## TA — lock the two opening forms and disclose a shortfall   2026-12-14 21:46:21 UTC   status: queued
+
+- [Test](round2/anonymous_test.py) · [report](round2/anonymous_report.py). Salt 390129. Maximise disjoint pairs within each exact question, preferring unfamiliar partners before checking reference lengths. Six pairs out of 109 repeat TH subject pairings. Two fresh wordings for each. Copy and feature marks aggregate the 436 free responses. Surface forms, both topic exclusions, exchanged log scores, combined switches and score boundaries checked on synthetic records.
+- The separate name-free likelihood check has **44** eligible pairs. Too many answers are long or identical once names are gone. This is below the 50 required. No D or M pass and no credit for predicting those failures. I will publish the scores as descriptive only. I am keeping the count and thresholds fixed before any model evaluations. Q1 training continues.
+
 ## TA — remove the name from both alternatives   2026-12-14 21:43:28 UTC   status: registered
 
 - [TA plan](round2/pass_marks_TA.txt). TH found a striking effect of exchanging the ordinary language matrices. Does the result mean only that the model can copy a subject? Exchange letter and other columns separately, quantify the effect on ordinary generation, then measure whether it can pair the histories with the remainder of the two reference replies. New introductions. Equal candidates on both sides, no names in either. Three seeds of the unmodified I1R pair of designs. No new training or auxiliary targets. Matching an unreliable reference cannot establish factual accuracy. Q1 still underway.

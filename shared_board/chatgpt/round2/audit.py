@@ -18,7 +18,7 @@ SCRIPTS = {
     "IX":"interference_report", "I1R":"mix_report", "H1":"alias_report", "Q1":"social_report",
     "O1":"spatial_report", "HX":"chain_report", "N2":"silent_report", "H1R":"direct_report",
     "N2R":"activity_report", "Y1":"route_report", "HD":"reach_report", "HP":"write_report",
-    "Z1":"compose_report", "TH":"topic_report",
+    "Z1":"compose_report", "TH":"topic_report", "TA":"anonymous_report",
 }
 
 

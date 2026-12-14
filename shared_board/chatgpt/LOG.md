@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1R — incoming results complete, begin lessons   2026-12-14 22:44:55 UTC   status: next
+
+- [Before the new training](round2/checks/Q1Rb/digest.txt), through 22:44:33 UTC. All six smooth versions got all twelve responses on all 512 familiar histories right. The final four after 24 unrelated turns were right together on 497, 487, 502 circuit visits and 512, 510, 512 GRU visits. All models also passed the two-name exchange. C alone passed quiet. Both missed new language, the everyday set and the new order. New language whole exchanges C 0, 0, 0 and G 0, 0, 4. All group forecasts correct. Both reads of the digest agree.
+- Start the registered 10,800 updates on all six Q1 parents. Keep the exact lesson version and continuous law. Earliest models remain unchanged. Only a reviewed list of training files travels to the machine.
+
 ## Q1R — new conversations ready for the first six models   2026-12-14 22:43:32 UTC   status: next
 
 - [New reserve](round2/varied_panels.py), [ordered exchanges](round2/varied_test.py) and [paired report](round2/varied_report.py). Practice stayed at 95658cf. Replaced one proposed pet naming template before use when the earlier contrast lesson inventory revealed it was already used for both pets. The resulting 168 reserved inputs, including all 72 everyday prompts, are distinct by the checks. These are my own formulations, not outside human subjects.

@@ -1,0 +1,901 @@
+{
+  "continuous": true,
+  "ended": "2026-12-14 22:44:32 UTC",
+  "examples": [
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hello, can we chat?",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Wusomife!",
+        "finished": true,
+        "movement": false,
+        "q": "My name is Wusomife.",
+        "said": "It's good to meet you, Wusomife!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What are our choices?",
+        "said": "We can draw, play a game, sing or tell a story.",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What should we sing?",
+        "finished": true,
+        "movement": false,
+        "q": "Let's sing together.",
+        "said": "What should we sing?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Rogetakici.",
+        "finished": true,
+        "movement": false,
+        "q": "My dog is called Rogetakici.",
+        "said": "Okay, your dog's name is Rogetakici.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Mipuli.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat goes by Mipuli.",
+        "said": "Okay, your cat's name is Mipuli.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Rogetakici!",
+        "finished": true,
+        "movement": false,
+        "q": "My dog came with me.",
+        "said": "Hello, Rogetakici!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Wusomife and Rogetakici!",
+        "finished": true,
+        "movement": false,
+        "q": "Say hi to me and my pet.",
+        "said": "Hello, Wusomife and Rogetakici!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Mipuli can sing too!",
+        "finished": true,
+        "movement": false,
+        "q": "Can the other one do it too?",
+        "said": "Mipuli can sing too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Rogetakici can sing with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet join me?",
+        "said": "Yes, Rogetakici can sing with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your dog, Rogetakici.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet was here with me?",
+        "said": "Your dog, Rogetakici.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Wusomife!",
+        "finished": true,
+        "movement": false,
+        "q": "Time for me to go.",
+        "said": "See you later, Wusomife!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hello, can we chat?",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Wusomife!",
+        "finished": true,
+        "movement": false,
+        "q": "My name is Wusomife.",
+        "said": "It's good to meet you, Wusomife!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What are our choices?",
+        "said": "We can draw, play a game, sing or tell a story.",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "Who is in our story?",
+        "finished": true,
+        "movement": false,
+        "q": "Let's tell a story together.",
+        "said": "Who is in our story?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Rogetakici.",
+        "finished": true,
+        "movement": false,
+        "q": "My dog is called Rogetakici.",
+        "said": "Okay, your dog's name is Rogetakici.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Mipuli.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat goes by Mipuli.",
+        "said": "Okay, your cat's name is Mipuli.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Rogetakici!",
+        "finished": true,
+        "movement": false,
+        "q": "My dog came with me.",
+        "said": "Hello, Rogetakici!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Wusomife and Rogetakici!",
+        "finished": true,
+        "movement": false,
+        "q": "Say hi to me and my pet.",
+        "said": "Hello, Wusomife and Rogetakici!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Mipuli can tell a story too!",
+        "finished": true,
+        "movement": false,
+        "q": "Can the other one do it too?",
+        "said": "Mipuli can tell a story too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Rogetakici can tell a story with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet join me?",
+        "said": "Yes, Rogetakici can sing with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your dog, Rogetakici.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet was here with me?",
+        "said": "Your dog, Rogetakici.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Wusomife!",
+        "finished": true,
+        "movement": false,
+        "q": "Time for me to go.",
+        "said": "See you later, Wusomife!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hello, can we chat?",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Wusomife!",
+        "finished": true,
+        "movement": false,
+        "q": "My name is Wusomife.",
+        "said": "It's good to meet you, Wusomife!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What are our choices?",
+        "said": "We can draw, play a game, sing or tell a story.",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What should we sing?",
+        "finished": true,
+        "movement": false,
+        "q": "Let's sing together.",
+        "said": "What should we sing?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Rogetakici.",
+        "finished": true,
+        "movement": false,
+        "q": "My dog is called Rogetakici.",
+        "said": "Okay, your dog's name is Rogetakici.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Mipuli.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat goes by Mipuli.",
+        "said": "Okay, your cat's name is Mipuli.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Mipuli!",
+        "finished": true,
+        "movement": false,
+        "q": "My cat came with me.",
+        "said": "Hello, Mipuli!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Wusomife and Mipuli!",
+        "finished": true,
+        "movement": false,
+        "q": "Say hi to me and my pet.",
+        "said": "Hello, Wusomife and Mipuli!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Rogetakici can sing too!",
+        "finished": true,
+        "movement": false,
+        "q": "Can the other one do it too?",
+        "said": "Rogetakici can sing too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Mipuli can sing with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet join me?",
+        "said": "Yes, Mipuli can sing with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your cat, Mipuli.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet was here with me?",
+        "said": "Your cat, Mipuli.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Wusomife!",
+        "finished": true,
+        "movement": false,
+        "q": "Time for me to go.",
+        "said": "See you later, Wusomife!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hello, can we chat?",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Wusomife!",
+        "finished": true,
+        "movement": false,
+        "q": "My name is Wusomife.",
+        "said": "It's good to meet you, Wusomife!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What are our choices?",
+        "said": "We can draw, play a game, sing or tell a story.",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "Who is in our story?",
+        "finished": true,
+        "movement": false,
+        "q": "Let's tell a story together.",
+        "said": "Who is in our story?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Rogetakici.",
+        "finished": true,
+        "movement": false,
+        "q": "My dog is called Rogetakici.",
+        "said": "Okay, your dog's name is Rogetakici.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Mipuli.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat goes by Mipuli.",
+        "said": "Okay, your cat's name is Mipuli.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Mipuli!",
+        "finished": true,
+        "movement": false,
+        "q": "My cat came with me.",
+        "said": "Hello, Mipuli!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Wusomife and Mipuli!",
+        "finished": true,
+        "movement": false,
+        "q": "Say hi to me and my pet.",
+        "said": "Hello, Wusomife and Mipuli!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Rogetakici can tell a story too!",
+        "finished": true,
+        "movement": false,
+        "q": "Can the other one do it too?",
+        "said": "Rogetakici can tell a story too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Mipuli can tell a story with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet join me?",
+        "said": "Yes, Mipuli can sing with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your cat, Mipuli.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet was here with me?",
+        "said": "Your cat, Mipuli.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Wusomife!",
+        "finished": true,
+        "movement": false,
+        "q": "Time for me to go.",
+        "said": "See you later, Wusomife!",
+        "turn": "bye"
+      }
+    ]
+  ],
+  "inputs": "a07203c2e81d6295d7511607c5f5591e",
+  "meta": {
+    "elapsed": 3314.416,
+    "ended": "2026-12-14 22:26:36 UTC",
+    "milestones": [
+      {
+        "loss": {
+          "chat": 50.68801432,
+          "links": 1.33968719,
+          "mix": 6.5291864
+        },
+        "step": 300
+      },
+      {
+        "loss": {
+          "chat": 1.73699829,
+          "links": 1.44218994,
+          "mix": 6.04789978
+        },
+        "step": 600
+      },
+      {
+        "loss": {
+          "chat": 0.80454407,
+          "links": 1.38276154,
+          "mix": 5.83472717
+        },
+        "step": 900
+      },
+      {
+        "loss": {
+          "chat": 1.21475281,
+          "links": 1.20778557,
+          "mix": 5.58630188
+        },
+        "step": 1200
+      },
+      {
+        "loss": {
+          "chat": 1.3792688,
+          "links": 1.14581841,
+          "mix": 5.49652588
+        },
+        "step": 1500
+      },
+      {
+        "loss": {
+          "chat": 1.35676249,
+          "links": 1.05356346,
+          "mix": 5.54762268
+        },
+        "step": 1800
+      },
+      {
+        "loss": {
+          "chat": 1.01146301,
+          "links": 1.0423629,
+          "mix": 5.31497742
+        },
+        "step": 2100
+      },
+      {
+        "loss": {
+          "chat": 0.94553243,
+          "links": 1.10181686,
+          "mix": 5.22019775
+        },
+        "step": 2400
+      },
+      {
+        "loss": {
+          "chat": 0.90247101,
+          "links": 1.15569946,
+          "mix": 5.11747803
+        },
+        "step": 2700
+      },
+      {
+        "loss": {
+          "chat": 0.78437851,
+          "links": 1.14305901,
+          "mix": 5.0384906
+        },
+        "step": 3000
+      },
+      {
+        "loss": {
+          "chat": 0.72388535,
+          "links": 1.14222702,
+          "mix": 5.04180206
+        },
+        "step": 3300
+      },
+      {
+        "loss": {
+          "chat": 0.73260818,
+          "links": 1.03375229,
+          "mix": 4.95437225
+        },
+        "step": 3600
+      },
+      {
+        "loss": {
+          "chat": 0.76122182,
+          "links": 0.99615746,
+          "mix": 4.89114197
+        },
+        "step": 3900
+      },
+      {
+        "loss": {
+          "chat": 0.55736231,
+          "links": 1.00702446,
+          "mix": 4.72929932
+        },
+        "step": 4200
+      },
+      {
+        "loss": {
+          "chat": 0.57513702,
+          "links": 0.97918785,
+          "mix": 4.71159119
+        },
+        "step": 4500
+      },
+      {
+        "loss": {
+          "chat": 0.54214152,
+          "links": 0.9474472,
+          "mix": 4.61631409
+        },
+        "step": 4800
+      },
+      {
+        "loss": {
+          "chat": 0.54056264,
+          "links": 0.94406197,
+          "mix": 4.71297363
+        },
+        "step": 5100
+      },
+      {
+        "loss": {
+          "chat": 0.62966171,
+          "links": 0.96201683,
+          "mix": 4.47022552
+        },
+        "step": 5400
+      },
+      {
+        "loss": {
+          "chat": 0.50190313,
+          "links": 1.00197968,
+          "mix": 4.490737
+        },
+        "step": 5700
+      },
+      {
+        "loss": {
+          "chat": 0.53769384,
+          "links": 0.97444344,
+          "mix": 4.41077484
+        },
+        "step": 6000
+      },
+      {
+        "loss": {
+          "chat": 0.52208537,
+          "links": 0.88895355,
+          "mix": 4.3691806
+        },
+        "step": 6300
+      },
+      {
+        "loss": {
+          "chat": 0.48631785,
+          "links": 0.9662262,
+          "mix": 4.19558533
+        },
+        "step": 6600
+      },
+      {
+        "loss": {
+          "chat": 0.44675502,
+          "links": 0.88869331,
+          "mix": 4.20983673
+        },
+        "step": 6900
+      },
+      {
+        "loss": {
+          "chat": 0.52958288,
+          "links": 0.81406181,
+          "mix": 4.19086792
+        },
+        "step": 7200
+      },
+      {
+        "loss": {
+          "chat": 0.410852,
+          "links": 0.86382523,
+          "mix": 4.08272339
+        },
+        "step": 7500
+      },
+      {
+        "loss": {
+          "chat": 0.40996188,
+          "links": 0.8008062,
+          "mix": 4.04355011
+        },
+        "step": 7800
+      },
+      {
+        "loss": {
+          "chat": 0.43203985,
+          "links": 0.97098274,
+          "mix": 4.02065643
+        },
+        "step": 8100
+      },
+      {
+        "loss": {
+          "chat": 0.4115551,
+          "links": 0.83689468,
+          "mix": 4.03141449
+        },
+        "step": 8400
+      },
+      {
+        "loss": {
+          "chat": 0.40437472,
+          "links": 0.80081238,
+          "mix": 3.92950592
+        },
+        "step": 8700
+      },
+      {
+        "loss": {
+          "chat": 0.44714162,
+          "links": 0.86814148,
+          "mix": 3.89472046
+        },
+        "step": 9000
+      },
+      {
+        "loss": {
+          "chat": 0.4108622,
+          "links": 0.88663994,
+          "mix": 3.93771423
+        },
+        "step": 9300
+      },
+      {
+        "loss": {
+          "chat": 0.35572352,
+          "links": 0.83840919,
+          "mix": 3.90172852
+        },
+        "step": 9600
+      },
+      {
+        "loss": {
+          "chat": 0.38279892,
+          "links": 0.89738182,
+          "mix": 3.86020325
+        },
+        "step": 9900
+      },
+      {
+        "loss": {
+          "chat": 0.41706495,
+          "links": 0.82166061,
+          "mix": 3.80965912
+        },
+        "step": 10200
+      },
+      {
+        "loss": {
+          "chat": 0.35614693,
+          "links": 0.82140236,
+          "mix": 3.78104187
+        },
+        "step": 10500
+      },
+      {
+        "loss": {
+          "chat": 0.34565613,
+          "links": 0.83454651,
+          "mix": 3.73611115
+        },
+        "step": 10800
+      },
+      {
+        "loss": {
+          "chat": 0.39169108,
+          "links": 0.79978745,
+          "mix": 3.76457977
+        },
+        "step": 11100
+      },
+      {
+        "loss": {
+          "chat": 0.3917025,
+          "links": 0.79365524,
+          "mix": 3.73948364
+        },
+        "step": 11400
+      },
+      {
+        "loss": {
+          "chat": 0.3475015,
+          "links": 0.79798584,
+          "mix": 3.80346741
+        },
+        "step": 11700
+      },
+      {
+        "loss": {
+          "chat": 0.36464836,
+          "links": 0.87293518,
+          "mix": 3.72783051
+        },
+        "step": 12000
+      }
+    ],
+    "model_hash": "552c97e4e299fb940a22f7f37284ae3c804d33f43c44ef5225d86f2a44e7bbd4",
+    "model_parent": "9228a3d8d0472f06fb1afaea5b6f6b94018f3eca74741c75154978b91dbea012",
+    "name": "C3",
+    "parent": "ccfb13efa5fd3a63a7dddf96",
+    "practice": "c9c68868b387db4e27a688c7",
+    "previous": "H1R",
+    "started": "2026-12-14 21:31:20 UTC",
+    "state": 128235,
+    "total": 4276632,
+    "trainable": 2803974,
+    "updates": 12000
+  },
+  "name": "C3",
+  "order": [
+    0,
+    1,
+    6,
+    7,
+    2,
+    3,
+    4,
+    5,
+    9,
+    8,
+    10,
+    11
+  ],
+  "score": {
+    "activity": {
+      "join": 167,
+      "other": 486
+    },
+    "all": {
+      "exact": 152,
+      "n": 512,
+      "sets": 2
+    },
+    "exact": 5733,
+    "finished": 6144,
+    "hand": {
+      "ink": 50,
+      "move": 50,
+      "n": 6144,
+      "no_false_events": 462,
+      "quiet": 6094
+    },
+    "late": {
+      "exact": 152,
+      "n": 512,
+      "sets": 2
+    },
+    "literal": {
+      "bye": 512,
+      "join": 512,
+      "other": 470,
+      "remember": 512,
+      "together": 512
+    },
+    "main": {
+      "exact": 152,
+      "n": 512,
+      "sets": 2
+    },
+    "speech": {
+      "bye": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "choice": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "first": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "hello": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "join": {
+        "exact": 167,
+        "n": 512,
+        "sets": 2
+      },
+      "options": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "other": {
+        "exact": 446,
+        "n": 512,
+        "sets": 85
+      },
+      "remember": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "second": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "together": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "user": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "visitor": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      }
+    },
+    "turns": 6144
+  },
+  "source": "Q1",
+  "started": "2026-12-14 22:44:30 UTC"
+}

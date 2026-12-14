@@ -1,0 +1,73 @@
+Q1Rb | New names, new histories and new B and C forms.
+Before = Q1 weights with continuous share. After = additional Q1R practice.
+F B L use the original turn order. X chooses the activity earlier and reverses invitations.
+Each 512 visits. All four /128. The extra 24 interruptions in L are counted for quiet.
+Run    both  join other  back   bye  full  sets  late turns quiet move   ink
+C1 F   512   512   512   512   512   512   128   512  6144  6144     0     0
+C1 B    66   187   215   152    43     0     0     6  2832  6144     0     0
+C1 L   512   501   506   511   512   497   118   497  6126 18432     0     0
+C1 X   512   420   462   512   512   417    72   418  6000  6144     0     0
+G1 F   512   512   512   512   512   512   128   512  6144  5888   256   128
+G1 B   128   263   396   325   159     0     0    66  3326  5960   184    92
+G1 L   512   512   512   512   512   512   128   512  6144 18172   260   130
+G1 X   510   512   512   512   512   510   127   512  6142  5888   256   128
+C2 F   512   512   512   512   512   512   128   512  6144  6144     0     0
+C2 B    66   145   400   185     0     0     0     0  2944  6144     0     0
+C2 L   512   495   497   493   512   487   114   487  6093 18432     0     0
+C2 X   512   487   506   512   512   481   103   481  6113  6144     0     0
+G2 F   512   512   512   512   512   512   128   512  6144  5956   188    99
+G2 B   154   277   403   289   150     0     0    63  3526  6081    63    50
+G2 L   512   510   512   511   512   510   127   510  6141 18222   210   114
+G2 X   512   512   507   512   512   507   123   507  6139  5972   172    92
+C3 F   512   512   512   512   512   512   128   512  6144  6113    31    31
+C3 B   138   223   384   141    83     0     0    22  2984  6117    27    27
+C3 L   512   510   506   506   512   502   122   502  6130 18384    48    48
+C3 X   512   167   446   512   512   152     2   152  5733  6094    50    50
+G3 F   512   512   512   512   512   512   128   512  6144  6007   137   116
+G3 B   130   291   406   345   246     4     1   101  3790  6064    80    67
+G3 L   512   512   512   512   512   512   128   512  6144 18300   132   110
+G3 X   509   338   478   512   512   337    32   338  5933  6016   128   116
+
+Transfer after turn 5, /512. Greeting original, donor after transfer, original after transfer,
+original after erase. C = held social replies /72. Last column = completed C replies /72.
+C1    512    512      0      0     18     72
+G1    512    512      0      0     33     72
+C2    512    512      0      0     26     72
+G2    512    512      0      0     31     72
+C3    512    512      0      0     25     72
+G3    512    512      0      0     32     72
+
+Literal names (five columns in same order), activity in join and other, /512.
+C1 F   512   512   512   512   512   512   512
+C1 B    66   252   328   202    83   311   240
+C1 L   512   501   507   511   512   512   511
+G1 F   512   512   512   512   512   512   512
+G1 B   128   336   442   326   187   345   448
+G1 L   512   512   512   512   512   512   512
+C2 F   512   512   512   512   512   512   512
+C2 B    66   166   440   207     0   277   458
+C2 L   512   498   497   493   512   509   512
+G2 F   512   512   512   512   512   512   512
+G2 B   156   301   456   290   223   421   442
+G2 L   512   510   512   511   512   512   512
+C3 F   512   512   512   512   512   512   512
+C3 B   146   230   402   182   119   358   442
+C3 L   512   510   510   506   512   512   508
+G3 F   512   512   512   512   512   512   512
+G3 B   130   354   449   345   257   420   465
+G3 L   512   512   512   512   512   512   512
+
+C F  PPP  PASS  RIGHT
+C B  FFF  FAIL  RIGHT
+C L  PPP  PASS  RIGHT
+C A  PPP  PASS  RIGHT
+C C  FFF  FAIL  RIGHT
+C Q  PPP  PASS  RIGHT
+C X  FPF  FAIL  RIGHT
+G F  PPP  PASS  RIGHT
+G B  FFF  FAIL  RIGHT
+G L  PPP  PASS  RIGHT
+G A  PPP  PASS  RIGHT
+G C  FFF  FAIL  RIGHT
+G Q  FFF  FAIL  RIGHT
+G X  PPF  FAIL  RIGHT

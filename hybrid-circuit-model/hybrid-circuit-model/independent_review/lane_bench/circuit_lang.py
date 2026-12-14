@@ -942,8 +942,8 @@ def main():
     elif a.cmd == "all":
         pick = json.loads((OUT / "rates.json").read_text())
         assert set(pick) == set(ARMS), "the pilot has not chosen a rate for every arm"
-        todo = [(arm, s, pick[arm], "", None) for arm in ("TH", "TL", "L2", "GRU") for s in SEEDS
-                if not (OUT / f"{arm}_s{s}.json").exists()]
+        todo = [(arm, s, pick[arm], "", None) for s in SEEDS for arm in ("GRU", "TH", "TL", "L2")
+                if not (OUT / f"{arm}_s{s}.json").exists()]         # seed 1 of every arm first
         launch(todo, a.jobs)
         digest()
     elif a.cmd == "say":

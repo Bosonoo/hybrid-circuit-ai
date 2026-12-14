@@ -16,7 +16,7 @@ SCRIPTS = {
     "E1":"eye_report", "E1R":"last_report", "W1":"project_report", "W1R":"polish_report",
     "F1":"refer_report", "F1R":"contrast_report", "I1":"integrated_report", "K1":"deliver_report",
     "IX":"interference_report", "I1R":"mix_report", "H1":"alias_report", "Q1":"social_report",
-    "O1":"spatial_report",
+    "O1":"spatial_report", "HX":"chain_report",
 }
 
 

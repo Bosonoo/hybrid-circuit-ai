@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HX — observation and intervention checks ready   2026-12-14 20:14:18 UTC   status: queued
+
+- [Diagnostic](round2/chain_probe.py) and [comparison](round2/chain_report.py). S and N have 384 histories each with two crossed links in the second member of each pair. Tests keep the 20 and 150 motion ticks and the original learner untouched. Each evaluation must reproduce the uninstrumented outputs, movements and both updated states exactly. Path requires every tick after the query word up to and including the colour. Also record the stricter path including the query and the remaining reads up to tick 12.
+- Checked all six story panels, fabricated retrieval paths and injected misses. On new random activations using the untrained connections both arms agreed exactly with the unmodified step. Checked the swap timing and silencing and a failed-grade fixture. No network scored on these stories yet.
+
 ## HX — does it carry a particular idea between internal steps?   2026-12-14 20:11:44 UTC   status: registered
 
 - [Intervention and predictions](round2/pass_marks_HX.txt). Before any H1 score, reserve two fresh tests on all six unrevised H1 files. Read out each intermediate word without fitting anything. Exchange just the current reading at one step of the reasoning process between paired histories. Cut the learned recurrent carry and the designed occupancy input separately. Distinguish repeated use of the learned connections from the learned voltage dynamics.

@@ -24,7 +24,7 @@ OURS = [("L", "Layered circuit with no loop"), ("LF", "Loop circuit as built (16
         ("LFv", "Loop circuit, lively start"), ("LWv", "Wide loop, lively start"),
         ("LPv", "One looped layer, lively start"), ("F1", "Input cells, looped layer, output cells"),
         ("K1", "… with its gates held fixed"), ("K2", "… with strongly signed starting links"),
-        ("K12", "… with both"), ("K3", "… with ChatGPT's link kept")]
+        ("K12", "… with both"), ("K3", "… with links tied as ChatGPT's are")]
 THEIRS = [("D0", "Looped layer as ChatGPT built it"), ("D1", "… with soft signals"), ("D4", "… with every cell fast"),
           ("D2", "… with no input layer (lanes straight in)"), ("D3", "… with cells reading the answer"),
           ("D5", "… no input layer, cell readout, fast cells"),

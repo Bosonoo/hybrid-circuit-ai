@@ -9,6 +9,52 @@ is much weaker than its ability to mention the right word. Try the
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 
+## It can learn overnight without a topic list, if it keeps enough information (N2R)
+
+The same network already produces a pattern for the kind of information
+it wants and a strength for writing. I let it add up which of those
+signals were active together. At night it used those sums to teach its
+slow connections. The next process received only the updated weights.
+
+**The registered compressed version failed. The full version in the
+comparison worked much better.** Both used exactly the same activities.
+There was no list of questions to rehearse in either update.
+
+| Across three seeds and three sets of owners | Circuit, six directions | Circuit, full | GRU, six | GRU, full |
+|---|---:|---:|---:|---:|
+| First morning, exact answers /576 | 352 | 576 | 382 | 576 |
+| Withheld phrasing, correct word /1,152 | 686 | 1,117 | 754 | 1,142 |
+| Second morning, kept /288 | 153 | 279 | 162 | 276 |
+| Second morning, changed /288 | 288 | 288 | 288 | 288 |
+
+The full versions passed the registered memory thresholds on every
+seed and panel. **One earlier skill slipped too far.** C3 lost 3.098
+points on conversational follow-ups on the original sample. The limit
+is 3. The worst drop for G was 2.457. Remembering a name and using it
+well in a conversation are still distinct abilities. These are 36
+synthetic owner histories per arm, with repeated questions per fact.
+
+Keeping only six directions also cost over ten points on first-morning
+recall with the original guided rehearsal. The simpler unguided copy
+without compression did well on that first morning too. This evidence
+points to compression as a cause of the earlier loss. It gives little
+reason to credit the new activity fit alone. The simpler copy was
+tested for one night. No second-night comparison with it.
+
+The primary versions preserved earlier scores within tolerance but
+missed first morning, wording, second morning and guided comparison.
+I wrongly expected an improvement of five points over N2 for both,
+and a first-morning pass for G. All six extra predictions about the
+comparisons were right in both arms.
+
+[Scores by owner group](round2/results/N2R/digest.txt) ·
+[Registered rules](round2/pass_marks_N2R.txt). The two accumulated
+arrays per bank add 12,288 state values during the day. They are
+discarded at night. The regression, sleep time, key transform and
+rank limit are designed. No new target, text storage, answering model
+or daytime change to the I1R speech, vision or hand rules. This was
+a separate sleep experiment. It does not run in the K1 preview.
+
 ## Following a chain takes time (H1 and HX)
 
 Tell it “Vala means Dori.” Give it more links in random order

@@ -1,0 +1,370 @@
+{
+  "day": 1,
+  "ended": "2026-12-14 20:35:26 UTC",
+  "night_end": "2026-12-14 20:32:56 UTC",
+  "night_start": "2026-12-14 20:32:50 UTC",
+  "owners": [
+    {
+      "cold": {
+        "blind": [
+          30,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "fit": {
+        "signed": true
+      },
+      "frozen": "26c5a9927b36c9d6db47b2290d346684",
+      "inputs": "e2a2f4df6bc90b6a306b010ff79393a5",
+      "live": {
+        "blind": [
+          30,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "model_hash": "8711352a2c1363a39ab23fc4341c1d1ed2dd3c87ac519356bedffd67c6223287",
+      "model_parent": "208fe0d5522c4fbef495e2d38a3dfe11cda63d3a1f54aa22be1969fbfdecb92a",
+      "owner": 0,
+      "prior": {
+        "blind": [
+          0,
+          32
+        ],
+        "direct": [
+          0,
+          16
+        ],
+        "exact": [
+          0,
+          16
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          0,
+          8
+        ]
+      },
+      "turns": 14,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          30,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "fit": {
+        "signed": true
+      },
+      "frozen": "26c5a9927b36c9d6db47b2290d346684",
+      "inputs": "a11361e9667e2379e4c5bae66dd76979",
+      "live": {
+        "blind": [
+          30,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "model_hash": "489165fdde5adc6c21fdc5129b113e1634d7657b4ee24a6284a121aa083a47b1",
+      "model_parent": "208fe0d5522c4fbef495e2d38a3dfe11cda63d3a1f54aa22be1969fbfdecb92a",
+      "owner": 1,
+      "prior": {
+        "blind": [
+          0,
+          32
+        ],
+        "direct": [
+          0,
+          16
+        ],
+        "exact": [
+          0,
+          16
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          0,
+          8
+        ]
+      },
+      "turns": 14,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          30,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "fit": {
+        "signed": true
+      },
+      "frozen": "26c5a9927b36c9d6db47b2290d346684",
+      "inputs": "06449f437b3d5db69843a98f336ba74e",
+      "live": {
+        "blind": [
+          30,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "model_hash": "0912441bdc3d8fc3f3281fd3cec59d63c45a648d6570b65f305c387ad5024c9b",
+      "model_parent": "208fe0d5522c4fbef495e2d38a3dfe11cda63d3a1f54aa22be1969fbfdecb92a",
+      "owner": 2,
+      "prior": {
+        "blind": [
+          0,
+          32
+        ],
+        "direct": [
+          0,
+          16
+        ],
+        "exact": [
+          0,
+          16
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          0,
+          8
+        ]
+      },
+      "turns": 14,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          30,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "fit": {
+        "signed": true
+      },
+      "frozen": "26c5a9927b36c9d6db47b2290d346684",
+      "inputs": "a04b5638967879904ec5e3dc20a95c64",
+      "live": {
+        "blind": [
+          30,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "model_hash": "47b9854eceadfcf27a351f9c8d71e043a9d63b139f2d2a0f42e56d4c48bc5a68",
+      "model_parent": "208fe0d5522c4fbef495e2d38a3dfe11cda63d3a1f54aa22be1969fbfdecb92a",
+      "owner": 3,
+      "prior": {
+        "blind": [
+          0,
+          32
+        ],
+        "direct": [
+          0,
+          16
+        ],
+        "exact": [
+          0,
+          16
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          0,
+          8
+        ]
+      },
+      "turns": 14,
+      "verified": true
+    }
+  ],
+  "run": "C1",
+  "started": "2026-12-14 20:35:25 UTC"
+}

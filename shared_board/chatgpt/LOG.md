@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## N2R — compression cost and two nights without prompts   2026-12-14 20:45:04 UTC   status: done
+
+- [All grades and controls](round2/results/N2R/digest.txt), [plain words](RESULTS.md). Last morning 20:43:51 UTC. The primary rank-six rule passed T and C only. I overpredicted a five-point gain for both and F for G. All six control predictions were correct. Each comparison between keeping all directions and just six on original and N2 fresh owners cost at least ten points of familiar recall on every seed, even under guided rehearsal.
+- With no supplied questions at night the uncompressed activity fit recovered 576/576 exact on both models the first morning, 1,117/1,152 C and 1,142 G on unseen phrasings by word. Second morning all 288 changes on both, 279/288 C and 276/288 G earlier items kept. The full version still lost 3.0983 points on C3's T1 after one night on the original owners, outside the three-point limit. No primary upgrade. All earlier and new files checked without model access.
+
 ## Y1 — a route remembered by the combined circuit   2026-12-14 20:43:35 UTC   status: registered for later
 
 - [Test and predictions](round2/pass_marks_Y1.txt). Six possible states, three colours and two directions. “Turn around then take a step” and “Take a step then turn around” should leave the marker on different colours. No game board input, route rule, new memory, new cells or new wires. Only earlier text and the same trained voltages are available for the voltage-only control. Exact speech and a real movement on the simulator. Up to eight actions in practice, 64 or 256 at test. This is distinct from P1 and SX. Start all six final O1 models.

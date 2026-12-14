@@ -1,0 +1,546 @@
+{
+  "baseline": {
+    "M2_paired": 70.08547008547009,
+    "T1": 55.12820512820513,
+    "bpc": 0.7977019682664291,
+    "held": 540,
+    "override": 512
+  },
+  "day": 2,
+  "ended": "2026-12-14 20:43:40 UTC",
+  "night_end": "2026-12-14 20:43:07 UTC",
+  "night_start": "2026-12-14 20:43:03 UTC",
+  "owners": [
+    {
+      "cold": {
+        "blind": [
+          24,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          12,
+          16
+        ],
+        "exact": [
+          12,
+          16
+        ],
+        "kept": [
+          4,
+          8
+        ],
+        "sixth": [
+          6,
+          8
+        ]
+      },
+      "fit": {
+        "energy": [
+          0.9999999999999976,
+          0.9999999999999984
+        ],
+        "norm": [
+          8.063467808379153,
+          11.748134026088383
+        ],
+        "rank": [
+          6,
+          6
+        ],
+        "relative": [
+          4.887674295105629e-08,
+          3.9112610937063426e-08
+        ],
+        "sums": 12288
+      },
+      "frozen": "8bde5e67fb7e291b7996ec38b85e9cf2",
+      "inputs": "a67cd0a61f9e6b25691cb3d0f7863fb3",
+      "live": {
+        "blind": [
+          25,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          13,
+          16
+        ],
+        "exact": [
+          13,
+          16
+        ],
+        "kept": [
+          5,
+          8
+        ],
+        "sixth": [
+          6,
+          8
+        ]
+      },
+      "model_hash": "4411a52fc4420609bb330bc772623b9dcf79502aaaa9e81f2d2a28a7b44bd779",
+      "model_parent": "9a7ae765f03b662a0b5047db9e7d753b0198505023b1f88dd92f2a4744cf9734",
+      "owner": 0,
+      "previous": {
+        "blind": [
+          16,
+          32
+        ],
+        "direct": [
+          8,
+          16
+        ],
+        "exact": [
+          8,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          4,
+          8
+        ]
+      },
+      "prior": {
+        "blind": [
+          8,
+          32
+        ],
+        "changed": [
+          0,
+          8
+        ],
+        "direct": [
+          4,
+          16
+        ],
+        "exact": [
+          4,
+          16
+        ],
+        "kept": [
+          4,
+          8
+        ],
+        "sixth": [
+          2,
+          8
+        ]
+      },
+      "turns": 6,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          23,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          12,
+          16
+        ],
+        "exact": [
+          12,
+          16
+        ],
+        "kept": [
+          4,
+          8
+        ],
+        "sixth": [
+          6,
+          8
+        ]
+      },
+      "fit": {
+        "energy": [
+          0.9999999999999977,
+          0.9999999999999978
+        ],
+        "norm": [
+          7.950365451606213,
+          11.22161119386856
+        ],
+        "rank": [
+          6,
+          6
+        ],
+        "relative": [
+          4.8268078191097427e-08,
+          4.6536532641406896e-08
+        ],
+        "sums": 12288
+      },
+      "frozen": "8bde5e67fb7e291b7996ec38b85e9cf2",
+      "inputs": "b1e148f50df740048ac869ce683136f2",
+      "live": {
+        "blind": [
+          24,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          14,
+          16
+        ],
+        "exact": [
+          14,
+          16
+        ],
+        "kept": [
+          6,
+          8
+        ],
+        "sixth": [
+          7,
+          8
+        ]
+      },
+      "model_hash": "fa1038296d7d9cc7949b39ef77cc979badb1b87bddfa7a867389b8efabdf5fdf",
+      "model_parent": "d86435c1880ba673d0a6250834856db201900d1d0086fd69656476be3728c8b6",
+      "owner": 1,
+      "previous": {
+        "blind": [
+          19,
+          32
+        ],
+        "direct": [
+          9,
+          16
+        ],
+        "exact": [
+          9,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          5,
+          8
+        ]
+      },
+      "prior": {
+        "blind": [
+          8,
+          32
+        ],
+        "changed": [
+          0,
+          8
+        ],
+        "direct": [
+          5,
+          16
+        ],
+        "exact": [
+          5,
+          16
+        ],
+        "kept": [
+          5,
+          8
+        ],
+        "sixth": [
+          3,
+          8
+        ]
+      },
+      "turns": 6,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          28,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          14,
+          16
+        ],
+        "exact": [
+          14,
+          16
+        ],
+        "kept": [
+          6,
+          8
+        ],
+        "sixth": [
+          7,
+          8
+        ]
+      },
+      "fit": {
+        "energy": [
+          0.9999999999999979,
+          0.9999999999999976
+        ],
+        "norm": [
+          8.059363000720348,
+          11.551861864859665
+        ],
+        "rank": [
+          6,
+          6
+        ],
+        "relative": [
+          4.55834956249562e-08,
+          4.949493495817455e-08
+        ],
+        "sums": 12288
+      },
+      "frozen": "8bde5e67fb7e291b7996ec38b85e9cf2",
+      "inputs": "6d416149b0f6ca33543308db0d1c19dc",
+      "live": {
+        "blind": [
+          32,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          7,
+          8
+        ]
+      },
+      "model_hash": "e1baf341a50e8f1286e3a5be92d693c3bb45ebdebd4585de5bea6e15d00206ec",
+      "model_parent": "a729d2bb846d96950a4e915452ea89f2ca4047d4f1dffa13f37ca8c80b9a36a4",
+      "owner": 2,
+      "previous": {
+        "blind": [
+          20,
+          32
+        ],
+        "direct": [
+          9,
+          16
+        ],
+        "exact": [
+          9,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          4,
+          8
+        ]
+      },
+      "prior": {
+        "blind": [
+          15,
+          32
+        ],
+        "changed": [
+          0,
+          8
+        ],
+        "direct": [
+          7,
+          16
+        ],
+        "exact": [
+          7,
+          16
+        ],
+        "kept": [
+          7,
+          8
+        ],
+        "sixth": [
+          3,
+          8
+        ]
+      },
+      "turns": 6,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          21,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          10,
+          16
+        ],
+        "exact": [
+          10,
+          16
+        ],
+        "kept": [
+          2,
+          8
+        ],
+        "sixth": [
+          5,
+          8
+        ]
+      },
+      "fit": {
+        "energy": [
+          0.999999999999998,
+          0.9999999999999978
+        ],
+        "norm": [
+          7.108125941824506,
+          10.941863397874714
+        ],
+        "rank": [
+          6,
+          6
+        ],
+        "relative": [
+          4.525241327413428e-08,
+          4.655259138025656e-08
+        ],
+        "sums": 12288
+      },
+      "frozen": "8bde5e67fb7e291b7996ec38b85e9cf2",
+      "inputs": "208764db29ef12a02b36a6a951d87bb4",
+      "live": {
+        "blind": [
+          26,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          15,
+          16
+        ],
+        "exact": [
+          15,
+          16
+        ],
+        "kept": [
+          7,
+          8
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "model_hash": "0d351cde9da908d83a2cb59d0ff3da0e6636309b3745f55dea6cbf5a1fb7f6a9",
+      "model_parent": "3c67296cf6e0d7edc124e37e2acdd13c62c451443a0ac333dc18d457ba191df3",
+      "owner": 3,
+      "previous": {
+        "blind": [
+          21,
+          32
+        ],
+        "direct": [
+          11,
+          16
+        ],
+        "exact": [
+          11,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          6,
+          8
+        ]
+      },
+      "prior": {
+        "blind": [
+          11,
+          32
+        ],
+        "changed": [
+          0,
+          8
+        ],
+        "direct": [
+          5,
+          16
+        ],
+        "exact": [
+          5,
+          16
+        ],
+        "kept": [
+          5,
+          8
+        ],
+        "sixth": [
+          3,
+          8
+        ]
+      },
+      "turns": 6,
+      "verified": true
+    }
+  ],
+  "run": "G1",
+  "source": "I1R",
+  "started": "2026-12-14 20:43:39 UTC"
+}

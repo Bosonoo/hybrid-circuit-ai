@@ -1,0 +1,95 @@
+N2R | Using simultaneous activity in the same circuit. Each row is a single seed and sample.
+D original, F new to N2, N new to N2R. Low is primary. Full is a predeclared control.
+Direct /64, changes /24, stale /24, held /128, bare and live /64. Second night /16 then /32.
+All owners count on F and N. Changes in M2 paired, T1, bits per character and override.
+Rank of nightly change and relative norm of M outside the selected output span (Low only).
+Run set      seen new old held bare live kept changed kept4 changed4     M2     T1    bits  switch rank   loss
+C1   D Low   40  24   0  78   0  64     10     16     23     32 +0.0000 -0.9615 -0.0000 +0.1465    6  0.1215
+C1   D Full  64  24   0 119   0  64     16     16     30     32 +0.0000 -1.1752 -0.0000 +0.1465   16      -
+C1   F Low   37  24   0  72   0  64      4     16     13     32 +0.0000 -1.0684 -0.0000 +0.2930    6  0.1232
+C1   F Full  64  24   0 120   0  64     16     16     30     32 +0.0000 -1.0684 -0.0000 +0.1953   14      -
+C1   N Low   44  24   0  81   0  64      6     16     17     32 +0.0000 -0.7479 +0.0000 +0.5859    6  0.1237
+C1   N Full  64  24   0 120   0  64     16     16     31     32 +0.0000 -0.7479 +0.0000 +0.5859   14      -
+G1   D Low   43  24   0  79   0  64      8     16     19     32 +0.1068 -2.9915 -0.0001 +0.0000    6  0.1327
+G1   D Full  64  24   0 127   0  64     14     16     30     32 +0.2137 -2.4573 -0.0000 +0.0000   16      -
+G1   F Low   43  24   0  86   0  64      4     16     10     32 -0.1068 -1.7094 +0.0006 +0.0000    6  0.1335
+G1   F Full  64  24   0 128   0  64     16     16     30     32 -0.1068 -1.6026 +0.0007 +0.0000   14      -
+G1   N Low   37  24   0  76   0  64      8     16     16     32 -0.3205 -1.2821 +0.0007 +0.0000    6  0.1370
+G1   N Full  64  24   0 125   0  64     16     16     28     32 -0.1068 -1.6026 +0.0006 +0.0000   14      -
+C2   D Low   38  24   0  75   0  62     12     16     18     32 +0.0000 +0.4274 -0.0005 +0.0000    6  0.2119
+C2   D Full  64  24   0 127   0  62     16     16     30     32 +0.0000 +0.1068 -0.0005 +0.0000   19      -
+C2   F Low   48  24   0  93   0  64      6     16     14     32 +0.1068 -0.3205 +0.0001 +0.0000    6  0.1330
+C2   F Full  64  24   0 128   0  64     16     16     32     32 +0.1068 -0.1068 +0.0001 +0.0000   14      -
+C2   N Low   37  24   0  74   0  64      9     16     15     32 +0.0000 +0.2137 -0.0001 +0.0000    6  0.1239
+C2   N Full  64  24   0 128   0  64     16     16     32     32 +0.0000 +0.3205 -0.0001 +0.0000   14      -
+G2   D Low   36  24   0  73   0  64     12     16     20     32 +0.1068 -0.5342 +0.0001 -0.0977    6  0.1811
+G2   D Full  64  24   0 128   0  64     16     16     32     32 +0.1068 -0.3205 +0.0001 -0.1465   18      -
+G2   F Low   44  24   0  90   0  64     10     16     18     32 +0.0000 -0.7479 +0.0001 +0.0000    6  0.1357
+G2   F Full  64  24   0 128   0  64     16     16     30     32 +0.0000 -0.2137 +0.0001 +0.0000   14      -
+G2   N Low   35  24   0  72   0  64      8     16     14     32 +0.0000 -0.5342 +0.0002 +0.0000    6  0.1269
+G2   N Full  64  24   0 128   0  64     16     16     32     32 +0.0000 -0.3205 +0.0002 +0.0000   14      -
+C3   D Low   40  24   0  79   0  64     10     16     18     32 +0.0000 -2.7778 -0.0000 +0.0488    6  0.1209
+C3   D Full  64  24   0 127   0  64     16     16     32     32 +0.0000 -3.0983 -0.0000 +0.0488   18      -
+C3   F Low   40  24   0  78   0  64     15     16     21     32 +0.0000 -2.6709 -0.0000 +0.1953    6  0.1238
+C3   F Full  64  24   0 124   0  64     16     16     30     32 +0.0000 -2.8846 -0.0000 +0.1953   14      -
+C3   N Low   28  24   0  56   0  64      6     16     14     32 +0.0000 -0.7479 -0.0000 +0.1465    6  0.1269
+C3   N Full  64  24   0 124   0  64     16     16     32     32 +0.0000 -1.1752 -0.0000 +0.1465   14      -
+G3   D Low   51  24   0  98   0  64     12     16     25     32 -0.1068 -2.9915 -0.0001 +0.0000    6  0.1353
+G3   D Full  64  24   0 126   0  64     16     16     32     32 -0.3205 -2.4573 -0.0000 +0.0000   17      -
+G3   F Low   47  24   0  92   0  64     12     16     21     32 -0.6410 -1.6026 +0.0001 +0.0000    6  0.1335
+G3   F Full  64  24   0 125   0  64     16     16     32     32 -0.2137 -1.3889 +0.0001 +0.0000   14      -
+G3   N Low   46  24   0  88   0  64      8     16     19     32 -0.9615 -1.1752 -0.0001 +0.0000    6  0.1300
+G3   N Full  64  24   0 127   0  64     14     16     30     32 -0.7479 -1.0684 -0.0001 +0.0000   14      -
+
+Across all three samples. 36 synthetic owners in each row, two direct formulations per fact.
+One direct, exact /576 and held /1152. Two kept, changed /288, exact /576, held /1152.
+Worst earlier score changes over any seed and panel on the first morning.
+C act6   352   352   686   153   288   441   841   +0.0000  -2.7778
+C act    576   576  1117   279   288   567  1094   +0.0000  -3.0983
+G act6   382   382   754   162   288   450   894   -0.9615  -2.9915
+G act    576   576  1142   276   288   564  1110   -0.7479  -2.4573
+
+First cold morning. Four owners. Each cell is familiar /64 and withheld /128.
+All conditions share exactly the same day and parent for that row.
+Run set     guided 6    full    signed 6    full   activity 6    full
+C1   D    41   73    64  120    39   69    64  119    40   78    64  119
+C1   F    44   79    64  120    39   71    64  120    37   72    64  120
+G1   D    40   81    64  128    40   77    64  127    43   79    64  127
+G1   F    49   98    64  128    50   98    64  128    43   86    64  128
+C2   D    16   34    62  125    16   33    62  124    38   75    64  127
+C2   F    44   86    64  128    41   84    64  128    48   93    64  128
+G2   D    43   87    64  128    37   73    64  128    36   73    64  128
+G2   F    55  112    64  128    53  105    64  128    44   90    64  128
+C3   D    46   89    64  128    42   79    64  127    40   79    64  127
+C3   F    56  101    64  124    50   93    64  124    40   78    64  124
+G3   D    56  106    64  125    52  103    64  126    51   98    64  126
+G3   F    57  107    64  125    55  107    64  127    47   92    64  125
+
+Three seeds per set. R uses the five-point floor only on D. I on D. G6, S6, A on D and F.
+Run   mark        D    F    N
+C     F         FFF  FFF  FFF  FAIL RIGHT
+C     B         FFF  FFF  FFF  FAIL RIGHT
+C     D         FPF  FFF  FFF  FAIL RIGHT
+C     T         PPP  PPP  PPP  PASS RIGHT
+C     R         FFF  FFF  FFF  FAIL RIGHT
+C     C         PPP  PPP  PPP  PASS RIGHT
+C     I         FPF  ---  ---  FAIL WRONG
+C     G6        PPP  PPP  ---  PASS RIGHT
+C     S6        PPP  PPP  ---  PASS RIGHT
+C     A         PPP  PPP  ---  PASS RIGHT
+C     FullF     PPP  PPP  PPP  PASS RIGHT
+C     FullB     PPP  PPP  PPP  PASS RIGHT
+C     FullD     PPP  PPP  PPP  PASS RIGHT
+G     F         FFF  FFF  FFF  FAIL WRONG
+G     B         FFF  FFF  FFF  FAIL RIGHT
+G     D         FPP  FFF  FFF  FAIL RIGHT
+G     T         PPP  PPP  PPP  PASS RIGHT
+G     R         FFF  FFF  FFF  FAIL RIGHT
+G     C         PPP  PPP  PPP  PASS RIGHT
+G     I         FFF  ---  ---  FAIL WRONG
+G     G6        PPP  PPP  ---  PASS RIGHT
+G     S6        PPP  PPP  ---  PASS RIGHT
+G     A         PPP  PPP  ---  PASS RIGHT
+G     FullF     PPP  PPP  PPP  PASS RIGHT
+G     FullB     PPP  PPP  PPP  PASS RIGHT
+G     FullD     PPP  PPP  PPP  PASS RIGHT

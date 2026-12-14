@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## IX — exact replay locked   2026-12-14 19:10:28 UTC   status: ready
+
+- [Replay](round2/interference.py) and [report](round2/interference_report.py). Require the input hash and all three late language counts to match the live U run for each model. Repeat under salt 761942. First assess exact colour recall on independent copies, then run four full W1 trajectories from the same random start. Count a false ink call if contact is planned on any of the five turns before the drawing. Check maximum desired position deviation from rest across all trajectories and ticks. No parameter changes.
+
 ## IX — locate interference during one long activity   2026-12-14 19:08:59 UTC   status: registered
 
 - The first [I1](round2/pass_marks_I1.txt) circuit got every spoken summary and dog name but only 5/128 final colours and 38 whole drawings. I1 still running. [Diagnosis](round2/pass_marks_IX.txt) on all six. Change just one group of internal connections in copies of the model. Keep the answers and the pen under the same tests. Reproduce the original language counts first, then add a separate unseen panel. Predict the language matrices contribute in both, and the earlier picture connections contribute in C. No change to the candidate.

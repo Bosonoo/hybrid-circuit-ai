@@ -15,6 +15,7 @@ SCRIPTS = {
     "D1R":"sketch_report", "DX":"polarity", "M1":"picture_report", "M1R":"caption_report",
     "E1":"eye_report", "E1R":"last_report", "W1":"project_report", "W1R":"polish_report",
     "F1":"refer_report", "F1R":"contrast_report", "I1":"integrated_report", "K1":"deliver_report",
+    "IX":"interference_report",
 }
 
 

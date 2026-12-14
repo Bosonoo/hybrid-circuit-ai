@@ -1,0 +1,39 @@
+IX | 128 continuing histories, then a new 128. Each intervention occurs on an independent copy.
+U language and summary must first reproduce the original U inputs and counts. The same 6 models.
+Exact final colour in independent branches after each event. Wrong = gives the colour named
+in the last pointing request. Restore one variable group at a time just before the final question.
+Run set    told   reach   named   chat    art    dog  wrong   restore matrices    feedback
+C1  U       128     33     10     10      5      5     25            128            8
+C1  fresh   128     29      7      7      8      6     31            128            6
+G1  U       128     60     46     46     34     35     13            128           34
+G1  fresh   128     69     44     43     25     26     12            128           28
+C2  U       128     61     18     19      5      6     26            128            5
+C2  fresh   128     66     25     25     16     19     20            128           19
+G2  U       128      0      0      0      0      0     11            128            0
+G2  fresh   128      0      0      0      0      0      9            128            0
+C3  U       128      0      0      0      0      0     35            128            0
+C3  fresh   128      0      0      0      0      0     32            128            0
+G3  U       128     19      6      5      2      1     29            128            0
+G3  fresh   128     24      8      5      2      2     21            128            2
+
+Blank W1 pen. Same start for all branches. Volts clears feedback and command, rest clears everything.
+Each condition gives whole/128, earlier false ink calls /128 histories, and max planned shift in px.
+Run set       intact            page             volts            rest          prior page norm (median)
+C1  U        38   0  10.81   127   0   5.38    38   0  10.81   126   0   0.00             2.45424
+C1  fresh    37   0  28.63   114   0  28.68    39   0  10.81   114   0   0.00             2.28004
+G1  U       116   0  34.27   123   0  34.27   118   0   7.52   126   0   0.00             0.00000
+G1  fresh   115   0   7.53   125   0   1.41   116   0   7.53   126   0   0.00             0.00000
+C2  U        12   7  15.92    94   7   0.07    11   8  15.92    88   8   0.00             4.66759
+C2  fresh     7   4  15.92   104   4   0.70     7   4  15.92   104   4   0.00             4.63390
+G2  U       118   0   6.48   128   0   0.65   118   0   6.48   128   0   0.00             0.00006
+G2  fresh   120   0   6.48   128   0   0.05   120   0   6.48   128   0   0.00             0.00004
+C3  U        17   0  15.03   109   0   7.65    17   0  15.03   109   0   0.00             2.64434
+C3  fresh    15   0  15.04   115   0   3.28    15   0  15.03   116   0   0.00             2.60311
+G3  U       100   0   8.38   121   0   2.46   101   0   8.38   122   0   0.00             0.00164
+G3  fresh   103   0   8.38   122   0   0.67   103   0   8.39   122   0   0.00             0.00001
+
+U then fresh. Decisions across both.
+C K  PPP PPP  PASS RIGHT
+C P  PFP PPP  FAIL WRONG
+G K  PPP PPP  PASS RIGHT
+G P  FFF FFF  FAIL RIGHT

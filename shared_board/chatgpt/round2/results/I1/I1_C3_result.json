@@ -1,0 +1,282 @@
+{
+  "blind": {
+    "accuracy_median_px": 0.4152,
+    "by_shape": {
+      "arc": {
+        "accuracy": 0.3561,
+        "coverage": 0.0389,
+        "n": 6,
+        "start_finish_pct": 0.0
+      },
+      "corner": {
+        "accuracy": 0.3956,
+        "coverage": 0.0392,
+        "n": 2,
+        "start_finish_pct": 0.0
+      },
+      "line": {
+        "accuracy": 0.4077,
+        "coverage": 0.0682,
+        "n": 7,
+        "start_finish_pct": 0.0
+      },
+      "ring": {
+        "accuracy": 0.2591,
+        "coverage": 0.0174,
+        "n": 11,
+        "start_finish_pct": 0.0
+      },
+      "square": {
+        "accuracy": 0.4375,
+        "coverage": 0.0198,
+        "n": 14,
+        "start_finish_pct": 0.0
+      },
+      "triangle": {
+        "accuracy": 0.2234,
+        "coverage": 0.0213,
+        "n": 3,
+        "start_finish_pct": 0.0
+      },
+      "zigzag": {
+        "accuracy": 0.4667,
+        "coverage": 0.0408,
+        "n": 5,
+        "start_finish_pct": 0.0
+      }
+    },
+    "coverage_median": 0.024,
+    "ended": "2026-12-14 19:19:22 UTC",
+    "finished_pct": 0.0,
+    "first": "1af507ab822bff44d65aef0a",
+    "jerk_median": null,
+    "ms_median": null,
+    "quiet_move_pct": 100.0,
+    "quiet_pen_pct": 100.0,
+    "seed": 88171,
+    "start_and_finish_pct": 0.0,
+    "started_pct": 100.0,
+    "stray_median": 0.0,
+    "streams": 48,
+    "stretches": 96,
+    "strokes": 48,
+    "ticks": 900
+  },
+  "blobs": {
+    "vision": "4935b7818b632fd692a6974928e6e6560b449714",
+    "vision_draw": "4596311641b10d8226f3401118cc36f95432bca9",
+    "vision_eye": "64f8b834db18698588a3d8238f58bb942b871108"
+  },
+  "fresh": {
+    "accuracy_median_px": 0.1313,
+    "by_shape": {
+      "arc": {
+        "accuracy": 0.142,
+        "coverage": 1.0,
+        "n": 18,
+        "start_finish_pct": 100.0
+      },
+      "corner": {
+        "accuracy": 0.119,
+        "coverage": 1.0,
+        "n": 30,
+        "start_finish_pct": 100.0
+      },
+      "line": {
+        "accuracy": 0.1107,
+        "coverage": 1.0,
+        "n": 23,
+        "start_finish_pct": 100.0
+      },
+      "ring": {
+        "accuracy": 0.1387,
+        "coverage": 1.0,
+        "n": 25,
+        "start_finish_pct": 100.0
+      },
+      "square": {
+        "accuracy": 0.1298,
+        "coverage": 1.0,
+        "n": 27,
+        "start_finish_pct": 100.0
+      },
+      "triangle": {
+        "accuracy": 0.1401,
+        "coverage": 1.0,
+        "n": 18,
+        "start_finish_pct": 100.0
+      },
+      "zigzag": {
+        "accuracy": 0.1485,
+        "coverage": 1.0,
+        "n": 24,
+        "start_finish_pct": 100.0
+      }
+    },
+    "coverage_median": 1.0,
+    "ended": "2026-12-14 19:19:05 UTC",
+    "finished_pct": 100.0,
+    "first": "1af507ab822bff44d65aef0a",
+    "jerk_median": 37413.5735,
+    "ms_median": 1440.0,
+    "quiet_move_pct": 100.0,
+    "quiet_pen_pct": 100.0,
+    "seed": 88171,
+    "start_and_finish_pct": 100.0,
+    "started_pct": 100.0,
+    "stray_median": 0.0,
+    "streams": 48,
+    "stretches": 205,
+    "strokes": 165,
+    "ticks": 900
+  },
+  "live": {
+    "accuracy_median_px": 0.2142,
+    "by_shape": {
+      "arc": {
+        "accuracy": 0.1795,
+        "coverage": 1.0,
+        "n": 16,
+        "start_finish_pct": 81.25
+      },
+      "corner": {
+        "accuracy": 0.2075,
+        "coverage": 0.9894,
+        "n": 11,
+        "start_finish_pct": 54.55
+      },
+      "line": {
+        "accuracy": 0.1426,
+        "coverage": 1.0,
+        "n": 16,
+        "start_finish_pct": 75.0
+      },
+      "ring": {
+        "accuracy": 0.1435,
+        "coverage": 0.9989,
+        "n": 14,
+        "start_finish_pct": 78.57
+      },
+      "square": {
+        "accuracy": 0.265,
+        "coverage": 0.5546,
+        "n": 17,
+        "start_finish_pct": 35.29
+      },
+      "triangle": {
+        "accuracy": 0.2539,
+        "coverage": 0.3822,
+        "n": 5,
+        "start_finish_pct": 0.0
+      },
+      "zigzag": {
+        "accuracy": 0.3717,
+        "coverage": 0.516,
+        "n": 9,
+        "start_finish_pct": 0.0
+      }
+    },
+    "coverage_median": 0.9883,
+    "ended": "2026-12-14 19:19:42 UTC",
+    "finished_pct": 54.55,
+    "first": "1af507ab822bff44d65aef0a",
+    "jerk_median": 22557.3722,
+    "ms_median": 1410.0,
+    "quiet_move_pct": 100.0,
+    "quiet_pen_pct": 100.0,
+    "seed": 88171,
+    "start_and_finish_pct": 54.55,
+    "started_pct": 100.0,
+    "stray_median": 0.0,
+    "streams": 48,
+    "stretches": 134,
+    "strokes": 88,
+    "ticks": 900
+  },
+  "meta": {
+    "added": 17,
+    "bank": "fe1ced440c6b566211af5bba",
+    "base": "F1R",
+    "body_hash": "537c3351fdbc9a600f55dccc9c5b46942105d1bdfd4405ef2e7e44947c717615",
+    "eye_hash": "a28e1d03333fe9efa252f463cea71193fbe85a5366264bfe1f4d131c4b2907ae",
+    "front": "4a06d3f5b9fb683a61bef46b",
+    "model_hash": "104ad59c97347c32076109d1b108231147e2fc5fa472ada2f61774c7376421e3",
+    "name": "C3",
+    "parent": "4a06d3f5b9fb683a61bef46b",
+    "practice": "4a06d3f5b9fb683a61bef46b",
+    "retinal": "4d99ed10dc8477d5e674ecb5",
+    "shared": 19,
+    "started": "2026-12-14 19:15:13 UTC",
+    "state": 95350,
+    "total": 3833145,
+    "trainable": 0,
+    "updates": 0
+  },
+  "name": "C3",
+  "official": {
+    "accuracy_median_px": 0.1336,
+    "by_shape": {
+      "arc": {
+        "accuracy": 0.1425,
+        "coverage": 1.0,
+        "n": 178,
+        "start_finish_pct": 100.0
+      },
+      "corner": {
+        "accuracy": 0.1292,
+        "coverage": 1.0,
+        "n": 178,
+        "start_finish_pct": 100.0
+      },
+      "line": {
+        "accuracy": 0.1155,
+        "coverage": 1.0,
+        "n": 147,
+        "start_finish_pct": 100.0
+      },
+      "ring": {
+        "accuracy": 0.1359,
+        "coverage": 1.0,
+        "n": 166,
+        "start_finish_pct": 100.0
+      },
+      "square": {
+        "accuracy": 0.1278,
+        "coverage": 1.0,
+        "n": 180,
+        "start_finish_pct": 98.89
+      },
+      "triangle": {
+        "accuracy": 0.1344,
+        "coverage": 1.0,
+        "n": 157,
+        "start_finish_pct": 89.17
+      },
+      "zigzag": {
+        "accuracy": 0.1462,
+        "coverage": 1.0,
+        "n": 146,
+        "start_finish_pct": 100.0
+      }
+    },
+    "coverage_median": 1.0,
+    "ended": "2026-12-14 19:18:41 UTC",
+    "finished_pct": 98.35,
+    "first": "f41491226f52050ac3c3dd9b",
+    "jerk_median": 40466.4614,
+    "ms_median": 1440.0,
+    "quiet_move_pct": 100.0,
+    "quiet_pen_pct": 100.0,
+    "seed": 7,
+    "start_and_finish_pct": 98.35,
+    "started_pct": 100.0,
+    "stray_median": 0.0,
+    "streams": 200,
+    "stretches": 1323,
+    "strokes": 1152,
+    "ticks": 1500
+  },
+  "original_seed": 7,
+  "probe_seed": 88171,
+  "started": "2026-12-14 19:16:50 UTC"
+}

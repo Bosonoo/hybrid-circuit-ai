@@ -1,0 +1,19 @@
+{
+  "added": 17,
+  "bank": "cc35d6d3edc2b08e622e9ea4",
+  "base": "F1R",
+  "body_hash": "1512afa03b366a88737cad02aaa106fca7f1cdd6a2e102460c6bc3c3c32e28fa",
+  "eye_hash": "3d0f77a42933420ea708838c876361ec1f38ab8ddad8d0047b1a804b483dc718",
+  "front": "17046617b1735ccf49220598",
+  "model_hash": "a34fbc46cf5ed957d97144ba1ac72f5eb82081c7771a400f2a34091eb2cbdddd",
+  "name": "C2",
+  "parent": "17046617b1735ccf49220598",
+  "practice": "17046617b1735ccf49220598",
+  "retinal": "9ab740ab748a4350d3ef9797",
+  "shared": 19,
+  "started": "2026-12-14 19:00:13 UTC",
+  "state": 95350,
+  "total": 3833145,
+  "trainable": 0,
+  "updates": 0
+}

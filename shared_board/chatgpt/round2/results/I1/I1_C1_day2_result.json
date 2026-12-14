@@ -1,0 +1,371 @@
+{
+  "baseline": {
+    "M2_paired": 85.04273504273505,
+    "T1": 82.90598290598291,
+    "bpc": 0.7338953979125552,
+    "held": 540,
+    "override": 509
+  },
+  "day": 2,
+  "ended": "2026-12-14 19:05:06 UTC",
+  "new_parameters": 139392,
+  "night_end": "2026-12-14 19:04:59 UTC",
+  "night_start": "2026-12-14 19:04:56 UTC",
+  "owners": [
+    {
+      "cold": {
+        "blind": [
+          25,
+          32
+        ],
+        "changed": [
+          6,
+          8
+        ],
+        "direct": [
+          14,
+          16
+        ],
+        "exact": [
+          14,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          7,
+          8
+        ]
+      },
+      "fit": {
+        "control_change": 0.00518646367097287,
+        "rms_after": 0.005258804954699888,
+        "rms_before": 0.10776858164521554
+      },
+      "live": {
+        "blind": [
+          25,
+          32
+        ],
+        "changed": [
+          6,
+          8
+        ],
+        "direct": [
+          14,
+          16
+        ],
+        "exact": [
+          14,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          7,
+          8
+        ]
+      },
+      "owner": 0,
+      "prior": {
+        "blind": [
+          15,
+          32
+        ],
+        "changed": [
+          0,
+          8
+        ],
+        "direct": [
+          8,
+          16
+        ],
+        "exact": [
+          8,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          4,
+          8
+        ]
+      },
+      "turns": 7,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          29,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "fit": {
+        "control_change": 0.004935335303618949,
+        "rms_after": 0.00492975872006708,
+        "rms_before": 0.09279153220664503
+      },
+      "live": {
+        "blind": [
+          29,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "owner": 1,
+      "prior": {
+        "blind": [
+          14,
+          32
+        ],
+        "changed": [
+          0,
+          8
+        ],
+        "direct": [
+          8,
+          16
+        ],
+        "exact": [
+          8,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          4,
+          8
+        ]
+      },
+      "turns": 6,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          30,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "fit": {
+        "control_change": 0.004348231424658478,
+        "rms_after": 0.004656944710144932,
+        "rms_before": 0.09341584101338872
+      },
+      "live": {
+        "blind": [
+          30,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "owner": 2,
+      "prior": {
+        "blind": [
+          15,
+          32
+        ],
+        "changed": [
+          0,
+          8
+        ],
+        "direct": [
+          8,
+          16
+        ],
+        "exact": [
+          8,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          4,
+          8
+        ]
+      },
+      "turns": 7,
+      "verified": true
+    },
+    {
+      "cold": {
+        "blind": [
+          29,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "fit": {
+        "control_change": 0.004539333745299892,
+        "rms_after": 0.0045199594227596845,
+        "rms_before": 0.0894231217053473
+      },
+      "live": {
+        "blind": [
+          30,
+          32
+        ],
+        "changed": [
+          8,
+          8
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "owner": 3,
+      "prior": {
+        "blind": [
+          15,
+          32
+        ],
+        "changed": [
+          0,
+          8
+        ],
+        "direct": [
+          8,
+          16
+        ],
+        "exact": [
+          8,
+          16
+        ],
+        "kept": [
+          8,
+          8
+        ],
+        "sixth": [
+          4,
+          8
+        ]
+      },
+      "turns": 6,
+      "verified": true
+    }
+  ],
+  "parameters": 3833145,
+  "run": "C1",
+  "started": "2026-12-14 19:05:05 UTC"
+}

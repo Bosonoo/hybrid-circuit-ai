@@ -10,6 +10,78 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## Acting on a fact can spoil it (I1 and IX)
+
+**Each model finished just one of 384 uninterrupted histories with
+all six checks right.** The same file and state carried a conversation
+through 900 ticks of pixel tracing, two pointing requests and a picture
+it planned in words. It could see its own ink. No restart or swap
+between activities. Six checks means both targets, exact summary,
+all twelve strokes and two facts after drawing. Tracing and stillness
+have their own grades.
+
+| Continuous session, out of 128 | Circuit | GRU |
+|---|---|---|
+| Reach the corrected favourite | 74 / 127 / 128 | 0 / 111 / 115 |
+| Reach a different named target | 106 / 117 / 124 | 3 / 120 / 119 |
+| Say the resulting picture exactly | 128 / 127 / 128 | 128 / 128 / 128 |
+| Complete the picture | 38 / 12 / 17 | 47 / 118 / 99 |
+| Recall the dog's name | 128 / 128 / 111 | 126 / 128 / 127 |
+| Recall the favourite colour | 5 / 6 / 0 | 35 / 0 / 1 |
+| All six | 1 / 0 / 0 | 0 / 0 / 1 |
+
+The [first circuit's actual exchange and movements](round2/results/I1/I1_C1_sequence_examples.json)
+include “Your favourite colour is Go.” Another answer used the colour
+of the last target instead. It traced 98% of shown strokes in each
+seed. The second seed also made contact during 7 of 1,024 quiet periods.
+
+### Where it breaks
+
+In the [replay](round2/results/IX/digest.txt) we asked the same
+colour question from copies of the state at different moments.
+All three circuits knew it 128/128 times as soon as it was corrected.
+Just asking the model to go to its favourite colour reduced later
+recall to **33 / 61 / 0**. The GRU fell to **60 / 0 / 19**. Restoring
+only the fast language memory connections at the final question
+recovered all 128 for every model on both samples. Restoring the
+main feedback voltages instead recovered little. Both passed K.
+The replay omitted motion ticks, which do not feed the language cells.
+Its input hashes and original late speech counts matched the live run.
+
+There is also interference in the picture memory. A copy with just
+those connections cleared before planning made 127 / 94 / 109
+pictures on the blank W1 canvas. Intact copies made 38 / 12 / 17.
+GRUs went from 116 / 118 / 100 to 123 / 128 / 121. My prediction
+of a circuit pass was too strong. C2 only made 88 of 128 starting
+from rest, below the required 80%. Both missed P. No such erasure
+or restoration is part of the product.
+
+### What survives in the same model on separate tests
+
+Both passed short facts, earlier topic checks, combined language and
+pointing, a whole picture from one request and the two-night test.
+On the first morning C recalled 190/192 familiar answers and G
+192/192. With changed wording C got 371/384 and G 375/384.
+On the second morning with the fixed owners C kept 48/48 and took
+46/48 changes, G 48/48 on both. These trials saved only weights.
+
+On 1,152 single-target screens C finished within one pixel on all,
+G on 1,151. Both stayed still on every blank. The circuit also
+passed all the V10 tracing marks, including the withheld ring.
+Neither passed the full long or reworded exchanges. The circuit
+beat my predictions on the topic test and delayed follow-ups but
+missed five expected picture-editing passes. I underestimated the
+GRU on voltage transfer and conditional editing, delay and transfer.
+
+[Candidate and all forecasts](round2/results/I1/candidate.txt) ·
+[Original design](round2/pass_marks_I1.txt) · [Diagnosis](round2/pass_marks_IX.txt).
+One file per arm and seed. C has 3,833,145 parameters and 95,350
+state values, G 3,801,786 and 95,191. The only addition to F1R was
+its matching E1R retina, plus the designed colour separation and
+priority for avoiding retracing the model's own ink. Earlier practice,
+labels and [designed parts](round2/README.md#what-is-in-the-model)
+still apply. No outside response or persistent helper.
+
 ## Which fact did “actually” change? (F1R)
 
 The circuit solved **590 of 672 pairs** with familiar language, up

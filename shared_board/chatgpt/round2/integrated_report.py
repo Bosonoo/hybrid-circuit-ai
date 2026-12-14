@@ -32,8 +32,8 @@ def joint(motor,chat,j,old):
                     for k,ctrl in (("named","named_shuffle"),("new","new_shuffle"),("memory","erase"))))
 
 
-def verify(export=False,prefix="I1",base="F1R",expect=EXPECT,seq_seed=41509,bench_seed=7,probe=88171):
-    first = speech.report(export,prefix,{},0,base)
+def verify(export=False,prefix="I1",base="F1R",expect=EXPECT,seq_seed=41509,bench_seed=7,probe=88171,steps=0):
+    first = speech.report(export,prefix,{},steps,base)
     both = extra(export,prefix,first)
     root = HERE/"results"/prefix
     rows,passes = {},{}
@@ -53,7 +53,13 @@ def verify(export=False,prefix="I1",base="F1R",expect=EXPECT,seq_seed=41509,benc
         a = get("assembly")
         x,m,y,f,w,b,r,u = [get(k) for k in ("","memory","language","follow","sessions","pictures","retention","sequence")]
         assert all(row["meta"]==a and row["name"]==name for row in (x,m,y,f,w,b,r,u))
-        assert a["base"]==base and a["name"]==name and a["trainable"]==a["updates"]==0
+        assert a["base"]==base and a["name"]==name and a["updates"]==steps
+        if steps:
+            previous = past(base,"assembly")
+            assert 0<a["trainable"]<a["total"] and a["model_parent"]==previous["model_hash"]
+            assert all(a[k]==previous[k] for k in ("total","state","eye_hash","retinal","bank"))
+        else:
+            assert a["trainable"]==0
         assert a["body_hash"] and a["eye_hash"] and len(a["model_hash"])==64
         assert a["retinal"]==past("E1")["meta"]["practice"] and a["front"]==past(base,"language")["meta"]["practice"]
         assert u["bench"]==seq_seed and u["n"]==128 and u["messages"]==14 and u["ticks"]==3104
@@ -154,6 +160,7 @@ def verify(export=False,prefix="I1",base="F1R",expect=EXPECT,seq_seed=41509,benc
     else:
         assert path.read_text(encoding="utf-8")==data
     print(data)
+    return passes
 
 
 if __name__=="__main__":

@@ -1,0 +1,347 @@
+{
+  "blank": {
+    "n": 384,
+    "quiet": 384,
+    "touch": 0,
+    "up": 384,
+    "within_one": 0
+  },
+  "earlier": {
+    "chat": {
+      "ack": 0,
+      "final_travel": 0,
+      "finished": 383,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 69.46633911132812,
+      "median": null,
+      "n": 384,
+      "quiet": 384
+    },
+    "colour": {
+      "ack": 0,
+      "by_form": [
+        [
+          87,
+          0
+        ],
+        [
+          110,
+          0
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          90,
+          0
+        ]
+      ],
+      "exact": 384,
+      "exact_by_colour": [
+        96,
+        96,
+        96,
+        96
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 69.0934066772461,
+      "median": null,
+      "n": 384,
+      "quiet": 384
+    },
+    "discrete_checksum": "9599210b41f324fce8d6c161",
+    "erase": {
+      "ack": 189,
+      "by_form": [
+        [
+          109,
+          4
+        ],
+        [
+          86,
+          2
+        ],
+        [
+          100,
+          0
+        ],
+        [
+          89,
+          0
+        ]
+      ],
+      "ended_at_old": 9,
+      "final_travel": 94,
+      "finished": 384,
+      "held": 6,
+      "held20": 6,
+      "hit": 7,
+      "last_error": 40.01155471801758,
+      "median": 1.2257490158081055,
+      "n": 384,
+      "quiet": 0
+    },
+    "memory": {
+      "ack": 306,
+      "by_form": [
+        [
+          109,
+          93
+        ],
+        [
+          86,
+          67
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          89,
+          89
+        ]
+      ],
+      "ended_at_old": 0,
+      "final_travel": 87,
+      "finished": 384,
+      "held": 349,
+      "held20": 349,
+      "hit": 349,
+      "last_error": 0.9811304807662964,
+      "median": 0.48971500992774963,
+      "n": 384,
+      "quiet": 0
+    },
+    "named": {
+      "ack": 223,
+      "by_form": [
+        [
+          62,
+          37
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          54,
+          52
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          75,
+          75
+        ]
+      ],
+      "final_travel": 25,
+      "finished": 384,
+      "held": 357,
+      "held20": 357,
+      "hit": 357,
+      "last_error": 3.1131324768066406,
+      "median": 0.45877572894096375,
+      "n": 384,
+      "quiet": 0
+    },
+    "named_shuffle": {
+      "ack": 220,
+      "by_form": [
+        [
+          62,
+          11
+        ],
+        [
+          59,
+          22
+        ],
+        [
+          54,
+          22
+        ],
+        [
+          66,
+          22
+        ],
+        [
+          68,
+          30
+        ],
+        [
+          75,
+          30
+        ]
+      ],
+      "final_travel": 25,
+      "finished": 384,
+      "held": 137,
+      "held20": 137,
+      "hit": 137,
+      "last_error": 40.81576919555664,
+      "median": 0.45752936601638794,
+      "n": 384,
+      "quiet": 0
+    },
+    "new": {
+      "ack": 155,
+      "by_form": [
+        [
+          60,
+          60
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          71,
+          71
+        ]
+      ],
+      "final_travel": 19,
+      "finished": 384,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.46657294034957886,
+      "median": 0.4680655002593994,
+      "n": 384,
+      "quiet": 0
+    },
+    "new_shuffle": {
+      "ack": 136,
+      "by_form": [
+        [
+          60,
+          16
+        ],
+        [
+          73,
+          19
+        ],
+        [
+          57,
+          19
+        ],
+        [
+          54,
+          17
+        ],
+        [
+          69,
+          24
+        ],
+        [
+          71,
+          25
+        ]
+      ],
+      "final_travel": 22,
+      "finished": 384,
+      "held": 120,
+      "held20": 120,
+      "hit": 120,
+      "last_error": 43.4058837890625,
+      "median": 0.4683896601200104,
+      "n": 384,
+      "quiet": 0
+    },
+    "single": {
+      "final_travel": 4,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.46018755435943604,
+      "median": 0.4649165868759155,
+      "n": 384,
+      "quiet": 0
+    },
+    "single_checksum": "5376598c8ad787eacb27a871",
+    "unchanged": {
+      "ack": 305,
+      "by_form": [
+        [
+          109,
+          93
+        ],
+        [
+          86,
+          65
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          89,
+          89
+        ]
+      ],
+      "ended_at_old": 0,
+      "final_travel": 96,
+      "finished": 384,
+      "held": 347,
+      "held20": 347,
+      "hit": 349,
+      "last_error": 1.0232739448547363,
+      "median": 0.492758184671402,
+      "n": 384,
+      "quiet": 0
+    }
+  },
+  "ended": "2026-12-14 19:16:37 UTC",
+  "meta": {
+    "added": 17,
+    "bank": "fe1ced440c6b566211af5bba",
+    "base": "F1R",
+    "body_hash": "537c3351fdbc9a600f55dccc9c5b46942105d1bdfd4405ef2e7e44947c717615",
+    "eye_hash": "a28e1d03333fe9efa252f463cea71193fbe85a5366264bfe1f4d131c4b2907ae",
+    "front": "4a06d3f5b9fb683a61bef46b",
+    "model_hash": "104ad59c97347c32076109d1b108231147e2fc5fa472ada2f61774c7376421e3",
+    "name": "C3",
+    "parent": "4a06d3f5b9fb683a61bef46b",
+    "practice": "4a06d3f5b9fb683a61bef46b",
+    "retinal": "4d99ed10dc8477d5e674ecb5",
+    "shared": 19,
+    "started": "2026-12-14 19:15:13 UTC",
+    "state": 95350,
+    "total": 3833145,
+    "trainable": 0,
+    "updates": 0
+  },
+  "name": "C3",
+  "stage": "retention",
+  "started": "2026-12-14 19:16:14 UTC",
+  "strict": {
+    "n": 384,
+    "quiet": 0,
+    "touch": 384,
+    "up": 384,
+    "within_one": 384
+  }
+}

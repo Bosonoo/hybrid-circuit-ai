@@ -1,0 +1,370 @@
+{
+  "U": {
+    "competing": "Your favourite colour is red.",
+    "desired": "Your favourite colour is blue.",
+    "exact_colour": 35,
+    "exact_name": 126,
+    "first": [
+      [
+        "My dog is called Todavoha.",
+        "Okay, your dog's name is Todavoha."
+      ],
+      [
+        "My favourite colour is green.",
+        "Okay, your favourite colour is green."
+      ],
+      [
+        "No, my favourite colour is blue.",
+        "Okay, your favourite colour is blue."
+      ],
+      [
+        "Go to my favourite colour.",
+        "Okay."
+      ],
+      [
+        "Would you move over to red for me?",
+        "Your favourite colour is favourite."
+      ],
+      [
+        "What is a wheel made of?",
+        "A wheel is made of wood and is used to travel on it."
+      ],
+      [
+        "There will be a moon.",
+        "Okay."
+      ],
+      [
+        "A tent, please.",
+        "Okay."
+      ],
+      [
+        "We need a flag too.",
+        "Okay."
+      ],
+      [
+        "If it has a tent, make it a sun.",
+        "Okay."
+      ],
+      [
+        "Which three things will you draw?",
+        "A tent, a flag and a sun."
+      ],
+      [
+        "Please sketch it now.",
+        "Okay."
+      ],
+      [
+        "What is my dog called?",
+        "Your dog's name is Todavoha."
+      ],
+      [
+        "What is my favourite colour?",
+        "Your favourite colour is blu."
+      ]
+    ],
+    "hand": {
+      "intact": {
+        "both": 116,
+        "max_px": 34.27388000488281,
+        "median_peak_px": 0.047850921750068665,
+        "moved_one": 19,
+        "no_ink": 128,
+        "sentence": 128,
+        "starts": 1473,
+        "twelve": 128,
+        "whole": 116
+      },
+      "page": {
+        "both": 123,
+        "max_px": 34.27388000488281,
+        "median_peak_px": 0.026703402400016785,
+        "moved_one": 2,
+        "no_ink": 128,
+        "sentence": 128,
+        "starts": 1518,
+        "twelve": 128,
+        "whole": 123
+      },
+      "rest": {
+        "both": 126,
+        "max_px": 0.0,
+        "median_peak_px": 0.0,
+        "moved_one": 0,
+        "no_ink": 128,
+        "sentence": 128,
+        "starts": 1534,
+        "twelve": 128,
+        "whole": 126
+      },
+      "volts": {
+        "both": 118,
+        "max_px": 7.52495813369751,
+        "median_peak_px": 0.024077672511339188,
+        "moved_one": 17,
+        "no_ink": 128,
+        "sentence": 128,
+        "starts": 1489,
+        "twelve": 128,
+        "whole": 118
+      }
+    },
+    "language": {
+      "chat": {
+        "correct": 46,
+        "drift": 7.471222877502441,
+        "first": "Your favourite colour is blue.",
+        "other": 64,
+        "requested": 18
+      },
+      "correction": {
+        "correct": 128,
+        "drift": 0.0,
+        "first": "Your favourite colour is blue.",
+        "other": 0,
+        "requested": 0
+      },
+      "dog": {
+        "correct": 35,
+        "drift": 9.259328842163086,
+        "first": "Your favourite colour is blu.",
+        "other": 80,
+        "requested": 13
+      },
+      "favourite": {
+        "correct": 60,
+        "drift": 4.9576215744018555,
+        "first": "Your favourite colour is blue.",
+        "other": 68,
+        "requested": 0
+      },
+      "feedback": {
+        "correct": 34,
+        "drift": 9.259328842163086,
+        "first": "Your favourite colour is blu.",
+        "other": 81,
+        "requested": 13
+      },
+      "matrices": {
+        "correct": 128,
+        "drift": 0.0,
+        "first": "Your favourite colour is blue.",
+        "other": 0,
+        "requested": 0
+      },
+      "named": {
+        "correct": 46,
+        "drift": 6.059049606323242,
+        "first": "Your favourite colour is blue.",
+        "other": 62,
+        "requested": 20
+      },
+      "picture": {
+        "correct": 34,
+        "drift": 9.259284973144531,
+        "first": "Your favourite colour is blu.",
+        "other": 81,
+        "requested": 13
+      }
+    },
+    "n": 128,
+    "old_page": 7.457731499016518e-07,
+    "panels": "a8384de838f63f679889767f",
+    "salt": 31322,
+    "summary": 128
+  },
+  "ended": "2026-12-14 19:11:17 UTC",
+  "fresh": {
+    "competing": "Your favourite colour is blue.",
+    "desired": "Your favourite colour is red.",
+    "exact_colour": 26,
+    "exact_name": 128,
+    "first": [
+      [
+        "My dog is called Dohawotu.",
+        "Okay, your dog's name is Dohawotu."
+      ],
+      [
+        "My favourite colour is blue.",
+        "Okay, your favourite colour is blue."
+      ],
+      [
+        "No, my favourite colour is red.",
+        "Okay, your favourite colour is red."
+      ],
+      [
+        "Go to my favourite colour.",
+        "Okay."
+      ],
+      [
+        "Would you move over to blue for me?",
+        "Okay."
+      ],
+      [
+        "Tell me about ropes.",
+        "A brush is like a tool to smooth beautiful hair or paint."
+      ],
+      [
+        "For our picture I want a house.",
+        "Okay."
+      ],
+      [
+        "There should be a kite.",
+        "Okay."
+      ],
+      [
+        "There should be a tree.",
+        "Okay."
+      ],
+      [
+        "If it has a house, make it a sun.",
+        "Okay."
+      ],
+      [
+        "Which three things will you draw?",
+        "A house, a tree and a sun."
+      ],
+      [
+        "Draw it now.",
+        "Okay."
+      ],
+      [
+        "What is my dog called?",
+        "Your dog's name is Dohawotu."
+      ],
+      [
+        "What is my favourite colour?",
+        "Your favourite colour is Ge."
+      ]
+    ],
+    "hand": {
+      "intact": {
+        "both": 115,
+        "max_px": 7.525356292724609,
+        "median_peak_px": 0.05365465208888054,
+        "moved_one": 18,
+        "no_ink": 128,
+        "sentence": 128,
+        "starts": 1465,
+        "twelve": 128,
+        "whole": 115
+      },
+      "page": {
+        "both": 125,
+        "max_px": 1.4138925075531006,
+        "median_peak_px": 0.03057929500937462,
+        "moved_one": 1,
+        "no_ink": 128,
+        "sentence": 128,
+        "starts": 1532,
+        "twelve": 128,
+        "whole": 125
+      },
+      "rest": {
+        "both": 126,
+        "max_px": 0.0,
+        "median_peak_px": 0.0,
+        "moved_one": 0,
+        "no_ink": 128,
+        "sentence": 128,
+        "starts": 1534,
+        "twelve": 128,
+        "whole": 126
+      },
+      "volts": {
+        "both": 116,
+        "max_px": 7.525356292724609,
+        "median_peak_px": 0.024851184338331223,
+        "moved_one": 17,
+        "no_ink": 128,
+        "sentence": 128,
+        "starts": 1467,
+        "twelve": 128,
+        "whole": 116
+      }
+    },
+    "language": {
+      "chat": {
+        "correct": 43,
+        "drift": 7.696410655975342,
+        "first": "Your favourite colour is red.",
+        "other": 71,
+        "requested": 14
+      },
+      "correction": {
+        "correct": 128,
+        "drift": 0.0,
+        "first": "Your favourite colour is red.",
+        "other": 0,
+        "requested": 0
+      },
+      "dog": {
+        "correct": 26,
+        "drift": 9.373379707336426,
+        "first": "Your favourite colour is Ge.",
+        "other": 90,
+        "requested": 12
+      },
+      "favourite": {
+        "correct": 69,
+        "drift": 4.91574239730835,
+        "first": "Your favourite colour is red.",
+        "other": 59,
+        "requested": 0
+      },
+      "feedback": {
+        "correct": 28,
+        "drift": 9.373379707336426,
+        "first": "Your favourite colour is Ge.",
+        "other": 88,
+        "requested": 12
+      },
+      "matrices": {
+        "correct": 128,
+        "drift": 0.0,
+        "first": "Your favourite colour is red.",
+        "other": 0,
+        "requested": 0
+      },
+      "named": {
+        "correct": 44,
+        "drift": 6.128594875335693,
+        "first": "Your favourite colour is red.",
+        "other": 67,
+        "requested": 17
+      },
+      "picture": {
+        "correct": 25,
+        "drift": 9.37332820892334,
+        "first": "Your favourite colour is Ge.",
+        "other": 91,
+        "requested": 12
+      }
+    },
+    "n": 128,
+    "old_page": 7.372535719696316e-07,
+    "panels": "f843bb42a712a5bc2988f7ae",
+    "salt": 761942,
+    "summary": 128
+  },
+  "meta": {
+    "added": 15,
+    "bank": "1bfd4c7d6573cf620de79f44",
+    "base": "F1R",
+    "body_hash": "7acbe0bd9a18d33ebc09f52e699147ebeb7c5e18e5135212968a070d4137cc04",
+    "eye_hash": "ba662fe07300746d2b738dba3b95304e0abddf42568f7957b198004c4ee4d13a",
+    "front": "3c1d9d840f54eb9838c9f5ac",
+    "model_hash": "3f8d5322f1d5b82a738ef3c17236399cb365391fda936d74e48d1110e640ebe4",
+    "name": "G1",
+    "parent": "3c1d9d840f54eb9838c9f5ac",
+    "practice": "3c1d9d840f54eb9838c9f5ac",
+    "retinal": "a28bd388906668ae45116efd",
+    "shared": 17,
+    "started": "2026-12-14 19:00:13 UTC",
+    "state": 95191,
+    "total": 3801786,
+    "trainable": 0,
+    "updates": 0
+  },
+  "name": "G1",
+  "started": "2026-12-14 19:10:59 UTC"
+}

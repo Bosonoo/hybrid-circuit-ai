@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## IX — language memory interference confirmed   2026-12-14 19:23:18 UTC   status: done
+
+- [Original and independent replays](round2/results/IX/digest.txt). Six frozen I1 models, no new supervision or inference rules. Both pass K. Both miss P. I overpredicted P for C because of the from-rest veto on C2. Matrices restored 128/128 final answers on every run. In the original circuit sample feedback voltage restoration alone gave 8/5/0 of 128. See the I1 entry below and [plain account](RESULTS.md).
+
+## I1 — the same candidate struggles across activities   2026-12-14 19:23:18 UTC   status: done
+
+- [Scores, all controls and predictions](round2/results/I1/candidate.txt). Assembly from 19:00:12 UTC, final score 19:22:35. Both pass S T J M N and fail L U. C passes E. G fails E. Both get all six in just 1/384 continuous histories. The circuit gave 383/384 exact summaries and just 11/384 final colours. Cold recall 190/192 C and 192/192 G. For C I was wrong on T, FD, WD, WC, WL, WA, WQ. For G on FV, WC, WL, WA.
+- [IX](round2/results/IX/digest.txt) ran on matching inputs then unseen ones, completed 19:20:49. Restoring only the fast language memory recovered every exact colour from both systems on both samples. Clearing just the earlier picture state raises C from 38/12/17 to 127/94/109 on the blank replay. The rest control failed once. K passes, P fails for both. My C P prediction missed. Both public reports reproduced. All tests local.
+- Planning one integration revision. Tried only synthetic practice shape, live equivalence and gradient checks for the lesson writer. No candidate weights changed. No intervention from IX in ordinary inference.
+
 ## F1R — a real gain in follow-ups and a remaining wording problem   2026-12-14 19:18:01 UTC   status: done
 
 - [First panel](round2/results/F1R/dialogue.txt), [second and predictions](round2/results/F1R/additional.txt), [other skills](round2/results/F1R/digest.txt), [ordinary answers](round2/results/F1R/greetings.json). Training 18:30:30 through 19:14:45 UTC, final score 19:17:10. Public report reproduced. P 590/672 circuit, 585/672 GRU on the first panel. Both pass P D V S T. Both miss B L R. C also passes gain. My misses were C D, both L and G gain. C2 and G2 especially struggle on the second long wording panel, 47 and 41 sessions out of 128. No further F1 changes.

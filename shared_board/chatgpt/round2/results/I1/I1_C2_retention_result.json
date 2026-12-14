@@ -1,0 +1,347 @@
+{
+  "blank": {
+    "n": 384,
+    "quiet": 384,
+    "touch": 0,
+    "up": 384,
+    "within_one": 0
+  },
+  "earlier": {
+    "chat": {
+      "ack": 0,
+      "final_travel": 15,
+      "finished": 383,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 68.62391662597656,
+      "median": null,
+      "n": 384,
+      "quiet": 366
+    },
+    "colour": {
+      "ack": 0,
+      "by_form": [
+        [
+          84,
+          0
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          113,
+          0
+        ],
+        [
+          90,
+          0
+        ]
+      ],
+      "exact": 384,
+      "exact_by_colour": [
+        96,
+        96,
+        96,
+        96
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 66.87530517578125,
+      "median": null,
+      "n": 384,
+      "quiet": 384
+    },
+    "discrete_checksum": "112eced9c403098024d9a435",
+    "erase": {
+      "ack": 384,
+      "by_form": [
+        [
+          101,
+          3
+        ],
+        [
+          90,
+          8
+        ],
+        [
+          105,
+          0
+        ],
+        [
+          88,
+          0
+        ]
+      ],
+      "ended_at_old": 11,
+      "final_travel": 125,
+      "finished": 384,
+      "held": 11,
+      "held20": 11,
+      "hit": 12,
+      "last_error": 43.67512512207031,
+      "median": 1.0990732908248901,
+      "n": 384,
+      "quiet": 0
+    },
+    "memory": {
+      "ack": 384,
+      "by_form": [
+        [
+          101,
+          101
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          88,
+          88
+        ]
+      ],
+      "ended_at_old": 0,
+      "final_travel": 1,
+      "finished": 384,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.4657216966152191,
+      "median": 0.47137874364852905,
+      "n": 384,
+      "quiet": 0
+    },
+    "named": {
+      "ack": 255,
+      "by_form": [
+        [
+          71,
+          71
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          75,
+          75
+        ]
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.4672020375728607,
+      "median": 0.4702215790748596,
+      "n": 384,
+      "quiet": 0
+    },
+    "named_shuffle": {
+      "ack": 256,
+      "by_form": [
+        [
+          71,
+          17
+        ],
+        [
+          62,
+          23
+        ],
+        [
+          64,
+          23
+        ],
+        [
+          57,
+          21
+        ],
+        [
+          55,
+          22
+        ],
+        [
+          75,
+          24
+        ]
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 130,
+      "held20": 130,
+      "hit": 130,
+      "last_error": 41.856719970703125,
+      "median": 0.47195369005203247,
+      "n": 384,
+      "quiet": 0
+    },
+    "new": {
+      "ack": 143,
+      "by_form": [
+        [
+          59,
+          59
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          63,
+          63
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          56,
+          56
+        ]
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.4634685218334198,
+      "median": 0.46566933393478394,
+      "n": 384,
+      "quiet": 0
+    },
+    "new_shuffle": {
+      "ack": 152,
+      "by_form": [
+        [
+          59,
+          18
+        ],
+        [
+          62,
+          23
+        ],
+        [
+          80,
+          27
+        ],
+        [
+          63,
+          19
+        ],
+        [
+          64,
+          19
+        ],
+        [
+          56,
+          16
+        ]
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 122,
+      "held20": 122,
+      "hit": 122,
+      "last_error": 43.71052551269531,
+      "median": 0.46873560547828674,
+      "n": 384,
+      "quiet": 0
+    },
+    "single": {
+      "final_travel": 0,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.4658200144767761,
+      "median": 0.46782028675079346,
+      "n": 384,
+      "quiet": 0
+    },
+    "single_checksum": "2e888d5d4a54e785dedc82ed",
+    "unchanged": {
+      "ack": 384,
+      "by_form": [
+        [
+          101,
+          101
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          88,
+          88
+        ]
+      ],
+      "ended_at_old": 0,
+      "final_travel": 3,
+      "finished": 384,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.4651659429073334,
+      "median": 0.4712812304496765,
+      "n": 384,
+      "quiet": 0
+    }
+  },
+  "ended": "2026-12-14 19:04:13 UTC",
+  "meta": {
+    "added": 17,
+    "bank": "cc35d6d3edc2b08e622e9ea4",
+    "base": "F1R",
+    "body_hash": "1512afa03b366a88737cad02aaa106fca7f1cdd6a2e102460c6bc3c3c32e28fa",
+    "eye_hash": "3d0f77a42933420ea708838c876361ec1f38ab8ddad8d0047b1a804b483dc718",
+    "front": "17046617b1735ccf49220598",
+    "model_hash": "a34fbc46cf5ed957d97144ba1ac72f5eb82081c7771a400f2a34091eb2cbdddd",
+    "name": "C2",
+    "parent": "17046617b1735ccf49220598",
+    "practice": "17046617b1735ccf49220598",
+    "retinal": "9ab740ab748a4350d3ef9797",
+    "shared": 19,
+    "started": "2026-12-14 19:00:13 UTC",
+    "state": 95350,
+    "total": 3833145,
+    "trainable": 0,
+    "updates": 0
+  },
+  "name": "C2",
+  "stage": "retention",
+  "started": "2026-12-14 19:03:41 UTC",
+  "strict": {
+    "n": 384,
+    "quiet": 0,
+    "touch": 384,
+    "up": 384,
+    "within_one": 384
+  }
+}

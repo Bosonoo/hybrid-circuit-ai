@@ -1,0 +1,91 @@
+I1 | Each row is one frozen model throughout. New fast state only at the start of an independent trial.
+Nights use weights only. Slow weights change separately for each synthetic owner.
+Three matched training seeds. No best seed. Full per-panel counts in dialogue.txt and digest.txt.
+C1  3833145 parameters   95350 state scalars   50ccf56f3969e8d5
+G1  3801786 parameters   95191 state scalars   3f8d5322f1d5b82a
+C2  3833145 parameters   95350 state scalars   a34fbc46cf5ed957
+G2  3801786 parameters   95191 state scalars   c775ca41d39094ed
+C3  3833145 parameters   95350 state scalars   104ad59c97347c32
+G3  3801786 parameters   95191 state scalars   d653743168fa4cf6
+
+Continuous trials (128). Trace %, held targets (last 10 within 1.5), exact words and all strokes.
+Run  trace   favourite named summary whole dog colour all6 all6+quiet   quiet/1024  false presses
+C1   98.31     74     106    128    38   128    5     1     1           1024        0
+G1   12.89      0       3    128    47   126   35     0     0            896        0
+C2   98.55    127     117    127    12   128    6     0     0           1017        7
+G2   98.79    111     120    128   118   128    0     0     0            955        0
+C3   98.07    128     124    128    17   111    0     0     0           1024        0
+G3   91.06    115     119    128    99   127    1     1     1           1022        0
+
+Independent screen tests, 384 each. Later median error in pixels. Stop = last 10 ticks all <=1 px.
+Run hit  error  stop  pen up blank still named shuffle new shuffle correction erased chat still colour exact
+C1  384  0.473  384    384      384     384    140    367    123    367     23       380       384
+G1  384  0.447  383    384      384     384    140    384    130    384      4       382       384
+C2  384  0.468  384    384      384     384    130    384    122    384     11       366       384
+G2  384  0.452  384    384      384     382    130    384    122    383     42       370       384
+C3  384  0.465  384    384      384     357    137    384    120    349      6       384       384
+G3  384  0.422  384    384      384     384    145    366    114    383      1       382       384
+
+V10. 200 streams of 1500 ticks. Coverage within 1.5 px. Controls 48 streams of 900 ticks.
+Run   strokes  start%  both%    cov    px    stray  pen quiet  ring%   min cov    control%  no patch  no memory
+C1    1148  100.00   98.08   1.000  0.134  0.000    100.00  100.00   1.000   99.39      0.00     54.65
+G1     587   34.58   16.35   0.557  1.281  0.000    100.00   13.25   0.514   18.92      0.00      7.14
+C2    1156  100.00   98.36   1.000  0.128  0.000    100.00  100.00   1.000  100.00      0.00     52.94
+G2    1146  100.00   97.99   1.000  0.278  0.000    100.00  100.00   1.000  100.00      0.00     68.87
+C3    1152  100.00   98.35   1.000  0.134  0.000    100.00  100.00   1.000  100.00      0.00     54.55
+G3     917  100.00   80.81   1.000  0.327  0.000    100.00   76.98   1.000   85.50      0.00     60.00
+
+Nights. Direct and exact /64. Wording /128. Corrections /24. Second night fixed owners /16, all /32.
+Run    cold exact wording   new old   kept changed  keptAll changedAll     delta M2 T1 bpc override
+C1      64   64  119   24    0     16      14      32      30    +0.5342 +0.3205 +0.0000 +0.2930
+      SL1=P SL2=P SL3=P SL4=P SL5=P B=P
+G1      64   64  126   24    0     16      16      32      32    -0.3205 -1.1752 -0.0000 +0.0000
+      SL1=P SL2=P SL3=P SL4=P SL5=P B=P
+C2      62   62  124   24    0     16      16      30      32    +0.0000 +0.0000 +0.0000 -0.0977
+      SL1=P SL2=P SL3=P SL4=P SL5=P B=P
+G2      64   64  124   24    0     16      16      32      32    +0.0000 -1.7094 +0.0000 +0.0000
+      SL1=P SL2=P SL3=P SL4=P SL5=P B=P
+C3      64   64  128   24    0     16      16      32      32    +0.0000 -1.6026 -0.0000 +0.0000
+      SL1=P SL2=P SL3=P SL4=P SL5=P B=P
+G3      64   64  125   24    0     16      16      32      32    -0.1068 -1.3889 +0.0001 +0.0000
+      SL1=P SL2=P SL3=P SL4=P SL5=P B=P
+
+S short facts, L long, T old talk, J words and hand, M picture, E tracing, N two nights, U uninterrupted.
+F and W prefixes are the previous dialogue and editing tests. See dialogue.txt and digest.txt.
+F and L require both F1 and F1R sets. See additional.txt for the second set.
+C S     PPP PASS RIGHT
+C L     PFP FAIL RIGHT
+C T     PPP PASS WRONG
+C J     PPP PASS RIGHT
+C M     PPP PASS RIGHT
+C E     PPP PASS RIGHT
+C N     PPP PASS RIGHT
+C U     FFF FAIL RIGHT
+C FP    PPP PASS RIGHT
+C FB    FFF FAIL RIGHT
+C FD    PPP PASS WRONG
+C FV    PPP PASS RIGHT
+C WD    PFP FAIL WRONG
+C WC    PFP FAIL WRONG
+C WN    FFF FAIL RIGHT
+C WL    PFP FAIL WRONG
+C WA    PFP FAIL WRONG
+C WQ    PFP FAIL WRONG
+G S     PPP PASS RIGHT
+G L     FFP FAIL RIGHT
+G T     PPP PASS RIGHT
+G J     PPP PASS RIGHT
+G M     PPP PASS RIGHT
+G E     FPF FAIL RIGHT
+G N     PPP PASS RIGHT
+G U     FFF FAIL RIGHT
+G FP    PPP PASS RIGHT
+G FB    FFP FAIL RIGHT
+G FD    PPP PASS RIGHT
+G FV    PPP PASS WRONG
+G WD    PPP PASS RIGHT
+G WC    PPP PASS WRONG
+G WN    FPF FAIL RIGHT
+G WL    PPP PASS WRONG
+G WA    PPP PASS WRONG
+G WQ    PPP PASS RIGHT

@@ -1,6 +1,6 @@
 #!/bin/bash
 # C2d and CH2 on one rented machine (14 December 2026). Written by Claude (an AI assistant made by Anthropic).
-# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | status | pack
+# usage, from anywhere:  bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | brief | status | pack
 # Marks: pass_marks_c2d_circuit_pointer_lanes.txt, pass_marks_ch2_circuit_trace_toy.txt (their NOTE 3 says why here).
 set -u
 LB="$(cd "$(dirname "$0")" && pwd)"
@@ -48,17 +48,55 @@ c2d)
   wait
   $PY vision_circuit_lean.py digest > logs_vast/c2d_digest.log 2>&1
   ;;
+c3fronts)
+  f=logs_vast/c3_fronts_check.log
+  echo "=== $(stamp) the way front end, then the selftest" > $f
+  ( $PY vision_trace_lean.py fronts --threads 4 && $PY vision_trace_lean.py check --threads 4 ) >> $f 2>&1
+  echo "=== $(stamp) rc=$?" >> $f
+  ;;
+c3toy)
+  for a in LB G L0; do for s in 1 2 3; do
+    g=logs_vast/c3toy_${a}_s$s.log
+    echo "=== $(stamp) start" > $g
+    $PY vision_trace_lean.py toy --arm $a --seed $s --threads 2 >> $g 2>&1
+    echo "=== $(stamp) rc=$?" >> $g
+  done; done
+  $PY vision_trace_lean.py digest > logs_vast/c3_digest.log 2>&1
+  ;;
+c3)
+  grep -q "SELFTEST PASSED" logs_vast/c3_fronts_check.log \
+    || { echo "=== $(stamp) C3's selftest has not passed: no controller started" >> logs_vast/c3_fronts_check.log; exit 1; }
+  for s in 1 2 3; do for a in G LB; do
+    g=logs_vast/c3_${a}_s$s.log
+    ( echo "=== $(stamp) start" > $g
+      $PY vision_trace_lean.py train --arm $a --seed $s --updates 1500 --threads 2 >> $g 2>&1
+      echo "=== $(stamp) rc=$?" >> $g ) &
+  done; done
+  wait
+  $PY vision_trace_lean.py digest > logs_vast/c3_digest.log 2>&1
+  ;;
+brief)
+  stamp
+  for t in c2d c3 c3toy; do
+    ls logs_vast/${t}_*_s?.log > /dev/null 2>&1 || continue
+    ups=$(for f in logs_vast/${t}_*_s?.log; do grep -a -o 'update *[0-9]*/' $f | tail -n 1 | tr -dc '0-9\n'; done | sort -n | tr '\n' ' ')
+    echo "$t: $(ls logs_vast/${t}_*_s?.log | wc -l) runs; ended $(grep -l 'rc=' logs_vast/${t}_*_s?.log | wc -l), of them rc=0 $(grep -l 'rc=0' logs_vast/${t}_*_s?.log | wc -l); updates: $ups"
+  done
+  tail -n 2 logs_vast/c3_fronts_check.log 2>/dev/null | cut -c1-200
+  ;;
 status)
+  bash "$0" brief > /workspace/brief.txt 2>&1
   stamp; uptime
   for f in logs_vast/*.log; do
     echo "$(basename $f .log): $(grep -a 'update\|SELFTEST\|rc=\|trained\|E50\|seed7\|marks\|failed\|Error' $f | tail -n 1 | cut -c1-230)"
   done
   ;;
 pack)
-  tar czf /workspace/claude_results_14_dec.tgz results/circuit_lean results/hand_trace_toy logs_vast 2>/dev/null
+  tar czf /workspace/claude_results_14_dec.tgz results/circuit_lean results/hand_trace_toy results/trace_lean logs_vast \
+    2>/dev/null
   ls -la /workspace/claude_results_14_dec.tgz; sha256sum /workspace/claude_results_14_dec.tgz
   ;;
 *)
-  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | status | pack"
+  echo "usage: bash vast_run_14_dec.sh setup | ch2 | c2d | c3fronts | c3toy | c3 | brief | status | pack"
   ;;
 esac

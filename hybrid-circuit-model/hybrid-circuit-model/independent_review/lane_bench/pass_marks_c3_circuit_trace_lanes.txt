@@ -99,3 +99,34 @@ COST AND WHERE
 The rented vast.ai machine (USD 0.138 an hour), after C2d's runs end: about 3.5 hours for the six runs, about
 USD 0.50, inside the USD 5 the owner approved for tonight. Networks are saved on that machine, never in the
 repository.
+
+NOTE 1 (7:40 pm Sydney time, 08:40 UTC, 14 December; before the new front end is trained on the rented machine
+and before any controller)
+1. The front ends are not as registered above. Trials on this chat's own processors, of the front ends alone:
+   - PRESS is dropped. In a full-length trial (1,000 updates) the registered pair said "fresh start square in view"
+     on only 75.7% of such ticks (and "no" on 99.86% of the others; place 0.40 px off in the median). The square is
+     now found by C2d's fovea front end, which is trained already (on Y8's screens: "in view" 100.0%, "not in view"
+     99.93%, place 0.01 px off). WAY adds whether any guide is in view. A square with no guide in view counts as
+     fresh, because the staged display shows no guide before the press.
+   - WAY now gives six numbers (9,718 trainable): the direction (2); a guide is under the pen; the path left (0-1
+     for 0-8 px or more); the stroke is as good as finished (1.5 px or less left, or it is over); a guide is in
+     view. It is trained alone, for 2,000 updates (registered: 1,000) of 16 streams x 128 ticks, with the pen
+     slipping up on 2% of tracing ticks as registered and, new, the hand jolted off the path by about 1.5 px on
+     10% of tracing ticks.
+   - Why: a 1,000-update trial of this WAY without the jolts read the direction with a median cosine of 0.987,
+     "guide under the pen" on 100.0% and "no" on 98.4%, and the path left to 0.011 px in the median. But it called
+     an unfinished stroke finished on 4.3% of ticks: on 67% of the ticks with 1.5-3 px left, on 1.0% of the ticks
+     with more than 5 px left when the hand was on the path, and on 21% of them when the hand was more than 1.5 px
+     off it.
+   - The lanes: "finished" is acted on only when it is read on two ticks running. While WAY says "not finished"
+     the path left is shown as at least 2 px; once it says finished, as at most 0.5 px.
+2. Selftest 1b's last line is changed, because its first half cannot be met as written: with 1.5-3 px left the
+   cursor hides the rest of the path and the picture is the one at the end. New line: WAY reads "not finished" on at
+   least 98% of the ticks with more than 5 px left, and "finished" on at least 90% of the ticks with 1.5 px or less
+   left. The share over all unfinished ticks is reported. Selftest 1a keeps its figures; it is now about the fovea
+   front end and WAY's "guide in view" together.
+3. The full-length trial of the dropped design also ran CH2's hand-written controller on the pixel lanes (40
+   streams): 90.5% of strokes started, median coverage 0.87, 0.51 px from the guide, 35.8% started and finished, no
+   stray ink, the pen never down in a quiet stretch; triangles 0.49 and zigzags 0.57 covered. That controller has
+   no memory, so one wrong "finished" ends its stroke; the networks have state and are trained on these lanes.
+4. Marks, arms, practice, test, predictions and decisions are unchanged.

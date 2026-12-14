@@ -1,0 +1,19 @@
+Z1 supplementary question check
+2026-12-14 21:25:26 UTC before generating any Z1 example or scoring any Z1 model.
+
+In C, changing a correction changes the most recently told pet name.
+A model that ignores which pet I asked about might still succeed.
+Therefore measure E in addition, without moving any Z1 mark. In 192
+new pairs per seed, both pets have valid codes to different colours.
+Give the same two original names, two corrections (one per pet, in
+both orders), six definitions, start positions and test screens.
+Change only which pet the questions are about. Two links, familiar
+forms, fresh names. Both pet orders and all ordered pairs of different
+colours balanced. Measure both answers and actual reaches. Use the
+same direct name probe as C. Same E threshold as C, per seed. Give no
+credit for choosing which pet without E, even if C and G pass.
+
+Predict E fails on both untrained and both trained without the new
+connection. Predict E passes on both trained with the new connection.
+No change to C, G, W, T, D, A, B, R, Q, their predictions, endpoints
+or revision limit. Report every miss.

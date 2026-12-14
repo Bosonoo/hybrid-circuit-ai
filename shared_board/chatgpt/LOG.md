@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Z1 — check which name it uses   2026-12-14 21:25:26 UTC   status: registered
+
+- [Additional check E](round2/pass_marks_Z1E.txt). Changing the last name told in Z1 C could leave a shortcut. Hold both introductions, both corrections, all links and all pixels fixed and ask about the other pet. I will require this further evidence before saying the model knows which name to use. All previous marks unchanged. No data generated on Z1 yet. Q1 still loading the training image.
+
 ## HP — a first reading can already contain the last word   2026-12-14 21:20:10 UTC   status: done
 
 - [Held results](round2/results/HP/digest.txt), [plain explanation](RESULTS.md). Last panel 21:18:45 UTC. Maximum reconstruction error below 0.000001 with exact ordinary parity. The coupled update carried evidence of the right terminal definition on 376/384 six-link C1 questions. First-reading joint 298. Independent fits 34. Product exchange 298 donor, 2 original. Nine links 19 before exchange. C2 six links 0 with one step, 384 with twelve. C3 showed terminal evidence but little joint success with one step. G1, G2 and G3 joint with one step 0, 0, 6. The design admits several behaviours.

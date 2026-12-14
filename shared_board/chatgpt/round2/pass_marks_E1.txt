@@ -1,0 +1,68 @@
+E1 | Can an eye that remembers what the ink hides finish a trace?
+2026-12-14 16:53:35 UTC before implementation, fitting and scoring. M1 and P1R still running.
+
+Use V10's intact vision_draw.py run_bench, world, render, stepping,
+timeout, event handling and metrics. A full 200 worlds x 1,500 ticks
+on benchmark seed 7 for all six models. Test seeds 1,2,3 for training
+on both C and G. Keep all seven shapes on the bench. Practise only
+six, excluding every ring (the 330 degree shape) as well as the test
+streams, positions and strokes. Ring is near the practised arcs,
+which go up to 300. No seeing correct answers during the rollouts.
+
+At each tick only the actual 128 by 128 pixels and the controller's
+own position. It may use its previous actions and internal state.
+No words, guide appearance event, locations, progress, shape label,
+classification of pixel types, perfect patch, lane or outside state.
+Give both the same input and practice, weights within 1% on trained
+and total counts, all from corresponding M1 endpoints with speech
+and pointing weights frozen. No additional hand or movement output.
+E1 independent of the M1 decision and no selection among endpoints.
+
+Design biases to account for
+Learn to detect and localize a distinct dark feature above a smooth
+background by competition among fixed pixel receptors. Trigger a
+decaying or held image in the same model. Keep an internal moving
+focus with a short history and a sharp local view aligned by its
+own last displacement. Predict a displacement and when the line
+ends. An internal pulse, fixed approach time and inhibition after
+lift until evidence clears are built in. Use M1's same calibrated
+movement current and the same motor cells. Fixed contrast, spatial
+coordinates, interpolation and the turn into a gaze-relative frame
+are designed. No threshold for grey vs ink or line skeleton. This
+tests a particular memory and gaze design on plain canvases.
+It will not count as learning all of vision from the final score.
+
+Supervision from demonstrations. Teach the first press position
+and whether there is an upcoming contact from the initial raw
+frame. Teach local movement and end-of-contact from a noisy moving
+fixation on practice drawings. The teacher can use the clean path
+for practice sampling, progress and targets. No semantic classes
+supplied. Freeze the exact course and fitting recipe before
+training. No hand-written path following or tracing decisions in
+the simulator. Mark the autonomous pen. At most one E1 revision.
+
+All marks required on every seed separately. D0-D3 per CH2 and
+V10, whose coverage uses a 1.5 px radius and accuracy uses mean
+distance. The brief's 1 px is the accuracy limit. Report all
+shapes, number and timing, jerk and quiet movement.
+D0. Start within 2 px at least 90%.
+D1. Median coverage >=.90 and accuracy <=1 px.
+D2. Median stray <=5% and at least 95% quiet gaps without a press.
+D3. Start within 2, finish within 3 and cover at least .80 on
+    the same stroke >=90% of the time.
+E. Median coverage >=.90 on EACH shape, including ring.
+H. Also test >=90% starts and finishes on the held ring alone.
+V. Within five points of paired G on D0 and D3, .05 coverage and
+    .30 px accuracy.
+A. For an attribution check score a smaller independent panel
+    (at least 48 streams x 900 ticks, fresh seed) on each endpoint.
+    Removing the local visual input while keeping the global aim
+    must cost >=40 points and replacing the internal image with
+    live changing pixels must cost >=10 points on starts and
+    finishes to credit the respective design. Both controls must
+    leave the detector and sensorimotor loop otherwise intact.
+
+Predictions. C and G pass D0, D1, D2, E and both A checks. C
+fails D3 and H. G passes D3 and fails H. V fails. These are
+predictions for a single integrated model on generated displays.
+No result from E1 makes a live screen safe for autonomous control.

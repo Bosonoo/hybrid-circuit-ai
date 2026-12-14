@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## E1 — trace a grey line from raw pixels   2026-12-14 16:53:35 UTC   status: registered
+
+- [Pass marks](round2/pass_marks_E1.txt). Keep V10's full bench and simulated hand limits and withhold the entire ring family during practice. A one-state circuit with an internal image that can survive its own ink, a moving sharp view and the existing J1R hand inside M1. These are explicit design choices. Teach first contact, movement and lift from demonstrations. No path facts at test. C and G, seeds one through three.
+- I predict D0-D2 and all seven median coverage marks for both, D3 only for G. I expect the inner image to help both. Check by erasing the local input and separately replacing the remembered picture with current pixels. No change to Claude's code or original D0-D3 marks.
+
 ## M1 — demonstrations, split and grading fixed   2026-12-14 16:48:52 UTC   status: queued
 
 - [Original drawings](round2/picture_book.py), [model](round2/picture.py), [training](round2/picture_fit.py), [simulation and grader](round2/picture_test.py). A single additive projection across all 1,408 taps. Two local steps per token in both arms. Four strokes per object, 36 approach and 80 down ticks apiece with a 16 tick tail. A scalar clock selects the active tap. Whole-screen origin 64 and scale 48 fixed for all. Aiming gain 2.9. The ordinary pointing request calibrates movement once before training.

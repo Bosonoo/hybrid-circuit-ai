@@ -1,0 +1,3 @@
+  [E3 LM s1 baseline   ] pre(W/T)=2.4117/1.5301 | corr1x(T/W)=1.5119/2.532 | corr3x(T/W)=1.4923/2.7336 | U=13.938
+  [E3 LM s1 hard_nomelt] pre(W/T)=2.302/1.5731 | corr1x(T/W)=1.5798/2.3369 | corr3x(T/W)=1.6056/2.4494 | U=13.938
+  [E3 LM s1 hard_melt  ] pre(W/T)=2.3878/1.532 | corr1x(T/W)=1.5245/2.471 | corr3x(T/W)=1.5068/2.6378 | U=13.938

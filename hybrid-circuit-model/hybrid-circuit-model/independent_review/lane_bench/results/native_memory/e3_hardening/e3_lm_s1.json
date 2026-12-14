@@ -1,0 +1,33 @@
+{
+ "seed": 1,
+ "modes": {
+  "baseline": {
+   "pre_wrong_bpc": 2.4117,
+   "pre_true_bpc": 1.5301,
+   "corr1x_true_bpc": 1.5119,
+   "corr1x_wrong_bpc": 2.532,
+   "corr3x_true_bpc": 1.4923,
+   "corr3x_wrong_bpc": 2.7336,
+   "mean_U_ctx": 13.938
+  },
+  "hard_nomelt": {
+   "pre_wrong_bpc": 2.302,
+   "pre_true_bpc": 1.5731,
+   "corr1x_true_bpc": 1.5798,
+   "corr1x_wrong_bpc": 2.3369,
+   "corr3x_true_bpc": 1.6056,
+   "corr3x_wrong_bpc": 2.4494,
+   "mean_U_ctx": 13.938
+  },
+  "hard_melt": {
+   "pre_wrong_bpc": 2.3878,
+   "pre_true_bpc": 1.532,
+   "corr1x_true_bpc": 1.5245,
+   "corr1x_wrong_bpc": 2.471,
+   "corr3x_true_bpc": 1.5068,
+   "corr3x_wrong_bpc": 2.6378,
+   "mean_U_ctx": 13.938
+  }
+ },
+ "seconds": 389.6
+}

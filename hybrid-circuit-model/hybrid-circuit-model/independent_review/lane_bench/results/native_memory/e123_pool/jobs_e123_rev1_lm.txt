@@ -1,0 +1,16 @@
+e1_rev1_ctrl_s1 | mem_e1_ladder.py ctrl --seed 1 --gpu-mem-gb 2.5
+e1_rev1_ctrl_s2 | mem_e1_ladder.py ctrl --seed 2 --gpu-mem-gb 2.5
+e1_rev1_ctrl_s3 | mem_e1_ladder.py ctrl --seed 3 --gpu-mem-gb 2.5
+e3_rev1_ctrl_s1 | mem_e3_hardening.py ctrl --seed 1 --gpu-mem-gb 2.5
+e3_rev1_ctrl_s2 | mem_e3_hardening.py ctrl --seed 2 --gpu-mem-gb 2.5
+e3_rev1_ctrl_s3 | mem_e3_hardening.py ctrl --seed 3 --gpu-mem-gb 2.5
+e1_lm_chatter_v2c_s1 | mem_e1_ladder.py chatter --model v2c --seed 1 --gpu-mem-gb 3.2
+e1_lm_chatter_v2c_s2 | mem_e1_ladder.py chatter --model v2c --seed 2 --gpu-mem-gb 3.2
+e1_lm_chatter_v2c_s3 | mem_e1_ladder.py chatter --model v2c --seed 3 --gpu-mem-gb 3.2
+e2_lm_s1 | mem_e2_nullspace.py lm --seed 1 --gpu-mem-gb 3.2
+e2_lm_s2 | mem_e2_nullspace.py lm --seed 2 --gpu-mem-gb 3.2
+e2_lm_s3 | mem_e2_nullspace.py lm --seed 3 --gpu-mem-gb 3.2
+e3_lm_s1 | mem_e3_hardening.py lm --seed 1 --gpu-mem-gb 3.2
+e3_lm_s2 | mem_e3_hardening.py lm --seed 2 --gpu-mem-gb 3.2
+e3_lm_s3 | mem_e3_hardening.py lm --seed 3 --gpu-mem-gb 3.2
+END

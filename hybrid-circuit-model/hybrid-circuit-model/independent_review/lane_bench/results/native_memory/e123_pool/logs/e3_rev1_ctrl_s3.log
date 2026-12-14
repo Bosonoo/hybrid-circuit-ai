@@ -1,0 +1,10 @@
+  [E3 Q1 s3 delta_1cap     ] 1x@1000=  4.9% | 10x: D0=100.0% D500=  5.6% D1000=  4.9% D2000=  5.2%
+  [E3 Q1 s3 e1_ladder      ] 1x@1000=  6.9% | 10x: D0=100.0% D500= 10.6% D1000=  8.3% D2000=  6.2%
+  [E3 Q1 s3 e3_hard_nomelt ] 1x@1000= 97.9% | 10x: D0=100.0% D500=100.0% D1000=100.0% D2000=100.0%
+  [E3 Q1 s3 e3_hard_melt   ] 1x@1000= 97.9% | 10x: D0=100.0% D500=100.0% D1000=100.0% D2000=100.0%
+  [E3 Q1 s3 e1_plus_e3_melt] 1x@1000= 84.2% | 10x: D0=100.0% D500= 99.8% D1000= 99.8% D2000= 99.7%
+  [E3 Q2 s3 delta_1cap     ] 1x_corr= 98.4%(wrong= 1.0%) 3x_corr=100.0%(wrong= 0.0%) good_kept= 98.7% after100= 12.0%/ 12.5%
+  [E3 Q2 s3 e1_ladder      ] 1x_corr= 97.9%(wrong= 1.0%) 3x_corr=100.0%(wrong= 0.0%) good_kept= 86.5% after100= 13.5%/ 42.7%
+  [E3 Q2 s3 e3_hard_nomelt ] 1x_corr=  0.0%(wrong=100.0%) 3x_corr=  0.0%(wrong=100.0%) good_kept=100.0% after100=  0.0%/100.0%
+  [E3 Q2 s3 e3_hard_melt   ] 1x_corr=  0.0%(wrong=100.0%) 3x_corr=  0.0%(wrong=100.0%) good_kept=100.0% after100=  0.0%/100.0%
+  [E3 Q2 s3 e1_plus_e3_melt] 1x_corr=  0.0%(wrong=99.5%) 3x_corr= 13.0%(wrong=85.9%) good_kept=100.0% after100=  0.0%/ 99.7%

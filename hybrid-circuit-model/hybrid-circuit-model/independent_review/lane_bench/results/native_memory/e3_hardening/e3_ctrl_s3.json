@@ -1,0 +1,303 @@
+{
+ "seed": 3,
+ "seconds": 75.1,
+ "q1_survival": {
+  "delta_1cap": {
+   "reps_1": {
+    "0": 98.78,
+    "50": 21.88,
+    "200": 5.03,
+    "500": 5.56,
+    "1000": 4.86,
+    "2000": 5.21
+   },
+   "reps_3": {
+    "0": 100.0,
+    "50": 37.67,
+    "200": 5.38,
+    "500": 5.56,
+    "1000": 4.86,
+    "2000": 5.21
+   },
+   "reps_10": {
+    "0": 100.0,
+    "50": 43.4,
+    "200": 5.38,
+    "500": 5.56,
+    "1000": 4.86,
+    "2000": 5.21
+   }
+  },
+  "e1_ladder": {
+   "reps_1": {
+    "0": 94.1,
+    "50": 13.89,
+    "200": 7.81,
+    "500": 6.6,
+    "1000": 6.94,
+    "2000": 5.73
+   },
+   "reps_3": {
+    "0": 99.65,
+    "50": 28.82,
+    "200": 10.24,
+    "500": 7.64,
+    "1000": 7.29,
+    "2000": 5.9
+   },
+   "reps_10": {
+    "0": 100.0,
+    "50": 63.72,
+    "200": 20.49,
+    "500": 10.59,
+    "1000": 8.33,
+    "2000": 6.25
+   }
+  },
+  "e3_hard_nomelt": {
+   "reps_1": {
+    "0": 99.83,
+    "50": 68.92,
+    "200": 26.56,
+    "500": 14.93,
+    "1000": 11.28,
+    "2000": 6.25
+   },
+   "reps_3": {
+    "0": 100.0,
+    "50": 100.0,
+    "200": 94.62,
+    "500": 67.53,
+    "1000": 42.88,
+    "2000": 22.05
+   },
+   "reps_10": {
+    "0": 100.0,
+    "50": 100.0,
+    "200": 100.0,
+    "500": 100.0,
+    "1000": 100.0,
+    "2000": 98.09
+   }
+  },
+  "e3_hard_melt": {
+   "reps_1": {
+    "0": 99.83,
+    "50": 40.28,
+    "200": 6.25,
+    "500": 5.21,
+    "1000": 5.38,
+    "2000": 5.21
+   },
+   "reps_3": {
+    "0": 100.0,
+    "50": 82.29,
+    "200": 6.42,
+    "500": 6.25,
+    "1000": 5.73,
+    "2000": 5.56
+   },
+   "reps_10": {
+    "0": 100.0,
+    "50": 99.48,
+    "200": 7.64,
+    "500": 5.9,
+    "1000": 5.38,
+    "2000": 5.73
+   }
+  },
+  "e1_plus_e3_melt": {
+   "reps_1": {
+    "0": 99.48,
+    "50": 17.19,
+    "200": 7.99,
+    "500": 7.47,
+    "1000": 6.77,
+    "2000": 5.73
+   },
+   "reps_3": {
+    "0": 99.83,
+    "50": 35.24,
+    "200": 11.46,
+    "500": 8.16,
+    "1000": 7.29,
+    "2000": 6.08
+   },
+   "reps_10": {
+    "0": 100.0,
+    "50": 69.44,
+    "200": 19.97,
+    "500": 11.11,
+    "1000": 8.68,
+    "2000": 6.42
+   }
+  }
+ },
+ "q2_wrong_fact": {
+  "delta_1cap": {
+   "corr_1x": {
+    "corrected_true_pct": 98.44,
+    "stuck_wrong_pct": 1.04,
+    "good_facts_preserved_pct": 99.48
+   },
+   "corr_2x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 98.7
+   },
+   "corr_3x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 98.7
+   },
+   "corr_4x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 98.7
+   },
+   "corr_5x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 98.44
+   },
+   "after_100_chatter": {
+    "corrected_true_pct": 11.98,
+    "stuck_wrong_pct": 4.17,
+    "good_facts_preserved_pct": 12.5
+   },
+   "melt_triggers": 0.0
+  },
+  "e1_ladder": {
+   "corr_1x": {
+    "corrected_true_pct": 97.92,
+    "stuck_wrong_pct": 1.04,
+    "good_facts_preserved_pct": 96.35
+   },
+   "corr_2x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 90.62
+   },
+   "corr_3x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 86.46
+   },
+   "corr_4x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 85.68
+   },
+   "corr_5x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 84.11
+   },
+   "after_100_chatter": {
+    "corrected_true_pct": 13.54,
+    "stuck_wrong_pct": 21.35,
+    "good_facts_preserved_pct": 42.71
+   },
+   "melt_triggers": 0.0
+  },
+  "e3_hard_nomelt": {
+   "corr_1x": {
+    "corrected_true_pct": 0.0,
+    "stuck_wrong_pct": 100.0,
+    "good_facts_preserved_pct": 100.0
+   },
+   "corr_2x": {
+    "corrected_true_pct": 0.0,
+    "stuck_wrong_pct": 100.0,
+    "good_facts_preserved_pct": 100.0
+   },
+   "corr_3x": {
+    "corrected_true_pct": 0.0,
+    "stuck_wrong_pct": 100.0,
+    "good_facts_preserved_pct": 100.0
+   },
+   "corr_4x": {
+    "corrected_true_pct": 0.0,
+    "stuck_wrong_pct": 100.0,
+    "good_facts_preserved_pct": 100.0
+   },
+   "corr_5x": {
+    "corrected_true_pct": 1.04,
+    "stuck_wrong_pct": 98.96,
+    "good_facts_preserved_pct": 100.0
+   },
+   "after_100_chatter": {
+    "corrected_true_pct": 0.0,
+    "stuck_wrong_pct": 100.0,
+    "good_facts_preserved_pct": 100.0
+   },
+   "melt_triggers": 0.0
+  },
+  "e3_hard_melt": {
+   "corr_1x": {
+    "corrected_true_pct": 0.0,
+    "stuck_wrong_pct": 100.0,
+    "good_facts_preserved_pct": 100.0
+   },
+   "corr_2x": {
+    "corrected_true_pct": 0.52,
+    "stuck_wrong_pct": 99.48,
+    "good_facts_preserved_pct": 100.0
+   },
+   "corr_3x": {
+    "corrected_true_pct": 11.46,
+    "stuck_wrong_pct": 88.54,
+    "good_facts_preserved_pct": 100.0
+   },
+   "corr_4x": {
+    "corrected_true_pct": 41.67,
+    "stuck_wrong_pct": 58.33,
+    "good_facts_preserved_pct": 100.0
+   },
+   "corr_5x": {
+    "corrected_true_pct": 87.5,
+    "stuck_wrong_pct": 12.5,
+    "good_facts_preserved_pct": 99.74
+   },
+   "after_100_chatter": {
+    "corrected_true_pct": 15.1,
+    "stuck_wrong_pct": 11.98,
+    "good_facts_preserved_pct": 40.1
+   },
+   "melt_triggers": 1.93
+  },
+  "e1_plus_e3_melt": {
+   "corr_1x": {
+    "corrected_true_pct": 75.0,
+    "stuck_wrong_pct": 24.48,
+    "good_facts_preserved_pct": 99.48
+   },
+   "corr_2x": {
+    "corrected_true_pct": 98.96,
+    "stuck_wrong_pct": 1.04,
+    "good_facts_preserved_pct": 90.89
+   },
+   "corr_3x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 83.85
+   },
+   "corr_4x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 81.25
+   },
+   "corr_5x": {
+    "corrected_true_pct": 100.0,
+    "stuck_wrong_pct": 0.0,
+    "good_facts_preserved_pct": 80.47
+   },
+   "after_100_chatter": {
+    "corrected_true_pct": 17.71,
+    "stuck_wrong_pct": 21.88,
+    "good_facts_preserved_pct": 44.01
+   },
+   "melt_triggers": 1.58
+  }
+ }
+}

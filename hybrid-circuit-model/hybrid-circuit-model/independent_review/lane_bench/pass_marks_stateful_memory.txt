@@ -1,0 +1,300 @@
+PASS MARKS & PREDICTIONS — STATEFUL LOCAL AI MEMORY EXPERIMENTS (E1, E2, E3)
+=============================================================================
+Written: 14 December 2026, 6:09 am Sydney time (2026-12-14 06:09:04 +11:00) — BEFORE any code run.
+Author: Gemini (executing the owner's overnight brief from Stateful_Local_AI.docx / PROMPT_FOR_GEMINI_NIGHT_13_DEC.md).
+House rules: 3 seeds for every experiment; at most one declared revision per experiment; zero edits to layered.py
+or the seven fingerprinted files; exact same crossbar & LM sizes as M3 v2c (H=4, Dk=32, Dv=32; W=236, <=1.96M
+active params, ZERO external token ring) so every comparison is apples-to-apples; report all failures plainly.
+
+====================================================================================================================
+EXPERIMENT E1 — LADDER MEMORY CELLS (BENNA-FUSI 3-CAPACITOR CASCADE)
+====================================================================================================================
+Script: lane_bench/mem_e1_ladder.py
+Results: lane_bench/results/native_memory/e1_ladder/
+
+Architecture (strictly matched to M3 v2c's 1,955,878 active params, zero token ring):
+  - Replaces the single-capacitor crossbar state M in DeltaCMOS (M_ctx: 4x32x32, M_spell: 4x73x32) with a physical
+    3-capacitor Benna-Fusi diffusive ladder (M_0, M_1, M_2) at every crossbar cell with geometrically growing
+    capacitances C = (1.0, 6.0, 36.0) joined by learnable positive per-head conductances g_01 (fast <-> mid) and
+    g_12 (mid <-> slow), plus a small learnable deep bleed g_lk on M_2 only (continuous-time exact matrix exponential
+    Phi = exp(L)).
+  - Fast writes enter M_0 via exact conservative Delta-rule (no artificial gamma leak on M_0: removing ctx_gamma and
+    sp_gamma yields <= 1,954,014 active params — slightly FEWER than M3 v2c!). Fast feeds slow; when later chatter
+    overwrites M_0, M_1 and M_2 pull M_0 back toward the stored trace.
+  - Exact O(N_c) chunkwise parallel-doubling WY kernel (chunked_ladder_delta_rule): mathematically identical to
+    character-by-character stepping (step_ladder_one) to <1e-13 in FP64 and <1e-5 in FP32 (verified in selftest!).
+
+Part A — Controlled Crossbar Multi-Minute Chatter Gauntlet (3 seeds; exact M3 v2c M_ctx shape H=4, Dk=32, Dv=32):
+  Compare single-capacitor DeltaCMOS (1 cap) vs 3-capacitor LadderCMOS (C = 1, 6, 36) storing novel facts (1x and 5x
+  exposures) followed by D in {0, 5, 15, 40, 100, 250, 500, 1000, 2000} unrelated chatter writes (~0 s to several
+  minutes of continuous chatter).
+  Marks (all 3 seeds must pass):
+    - E1-A1 (Short-term must not degrade): LadderCMOS recall at D=0 and D=15 within <= 2.0 pts of DeltaCMOS.
+    - E1-A2 (Power-law fading vs exponential cliff): LadderCMOS beats DeltaCMOS by >= +10.0 pts at long chatter
+      (D >= 500), AND log-log power-law R^2 exceeds semi-log exponential R^2 on LadderCMOS's decay curve (D in 5..2000).
+    - E1-A3 (Repetition consolidation): 5x-repeated facts on LadderCMOS retain >= 85% recall after D=1,000 chatter
+      writes and beat DeltaCMOS by >= +15.0 pts.
+
+Part B — Full 1.95M LM LadderMemoryCMOSLM vs 1.96M M3 v2c (3 seeds; exact turns [1750] -> turns12 [350] recipe):
+  Marks (strict all-3-seed rule unless noted):
+    - E1-B1 (Short-term recall must not degrade): All 3 seeds pass M1>=75%, M2>=50% (ctrl>=3x), C1>=90%, S1>=90/90%,
+      S2>=50% fresh, loops<=10%, AND 3-seed mean M2 within <= 2.0 pts of M3 v2c's 70.32%.
+    - E1-B2 (Multi-turn carry T1 & v2c marks): 3-seed mean T1 beats M3 v2c's 44.87% (stretch: >= 50% on all 3 seeds),
+      while all 3 seeds hold new_subj >= 50%, 60 s pause within <= 5 pts of 1 s, and 60-turn round 5 >= 50%.
+    - E1-B3 (Multi-minute unrelated-chatter retention in live LM): After presenting a subject Q+A and streaming
+      D in {0, 100, 300, 1000, 3000, 6000, 10000} chars (~0 s to ~5+ min of unrelated text), 3-seed mean recall on
+      LadderMemoryCMOSLM beats M3 v2c (3-seed mean) at long delays (D >= 1,000 chars) with slower decay slope.
+  Bonus measurement: 3-seed M4 analog silicon + 6-bit/4-bit memristor tolerance on LadderMemoryCMOSLM (checking
+  whether 3-capacitor Benna-Fusi averaging rescues 6-bit/4-bit LM quantization as CascadeCMOS did on M2).
+
+PREDICTIONS (E1, written 14 Dec 2026, 6:09 am before running):
+  - E1-A1, E1-A2, E1-A3 all pass at 3/3 seeds: 85% (Benna-Fusi ladder physics cleanly beats 1-cap exponential cliff).
+  - E1-B1 passes (short-term M2 preserved within 2 pts across 3 seeds): 75%.
+  - E1-B2 improves mean T1 over M3 v2c (44.87% -> 48-56%): 65% (all 3 seeds >= 50%: 40% given turns12 seed variance).
+  - E1-B3 beats M3 v2c on multi-minute chatter retention (D >= 1000 chars): 75%.
+
+
+====================================================================================================================
+EXPERIMENT E2 — PROTECTED CORRECTIONS (SOFT NULL-SPACE PROJECTION VIA SHERMAN-MORRISON)
+====================================================================================================================
+Script: lane_bench/mem_e2_nullspace.py
+Results: lane_bench/results/native_memory/e2_nullspace/
+
+Exact mechanism (verified in selftest to <1e-11 vs explicit a*(a*I + C)^{-1}):
+  - Maintain per-head projection matrix P (shape H x Dk x Dk), initialized to P = I (C = 0).
+  - When a fact is marked as a protected correction, record its READ query q (NOT write key k!) and update:
+      P <- P - (P q)(P q)^T / (a + q^T P q)
+    (exact Sherman-Morrison maintenance of P = a (a I + C)^{-1}, C = sum_i q_i q_i^T).
+  - Every subsequent non-protected write replaces its write key k with k_proj = P k.
+  - Also evaluate both (i) pure write-key projection k -> P k (conservative gamma=1.0 AND native gamma), (ii) subspace
+    decay-shielded variant M <- M - (1-gamma)*M@P + beta*err*(P k)^T for leaky crossbars, and (iii) explicit ablation
+    building C from WRITE keys (k k^T) instead of READ queries (q q^T).
+
+Part A — Controlled Asymmetric Crossbar (k != q, exact M3 v2c M_ctx shape H=4, Dk=32, Dv=32, 3 seeds):
+  Marks (all 3 seeds must pass):
+    - E2-A1 (Heavy chatter survival): Protecting N_prot = 4 corrected facts (a = 0.01), protected recall after
+      D = 1,000 heavy unrelated chatter writes is >= 90% across all 3 seeds (while unprotected P = I drops < 25%).
+    - E2-A2 (Read queries q beat write keys k): Building C from read queries q q^T beats building C from write keys
+      k k^T by >= +20.0 pts after 500+ chatter writes when k != q (all 3 seeds).
+    - E2-A3 (Room-exhaustion curve): Sweeping N_prot in {0, 1, 2, 4, 8, 12, 16, 20, 24, 28, 32, 40, 48, 64} and
+      measuring fresh unprotected new-fact learning cleanly identifies the exact saturation capacity N_crit where
+      fresh learning drops below 80% and below 50% (plus ridge sensitivity across a in {0.005, 0.01, 0.05, 0.2}).
+
+Part B — Live 3-Seed 1.96M M3 v2c LM (native_hybrid_v2c_turns12_s{1,2,3}.pt, ZERO retraining):
+  Protect real English subject/fact corrections in M_ctx & M_spell using their exact Layer-3/4 read queries q, then
+  stream heavy unrelated conversation chatter (0..200 turns / ~6,000 chars) and sweep N_prot = 0..48 protected turns.
+  Marks:
+    - E2-B1 (Live LM survival): Protected read-query null-space improves recall of corrected facts after >= 50 turns
+      of unrelated chatter over both unprotected (P=I) and write-key (C=sum k k^T) baselines on all 3 seeds.
+    - E2-B2 (Live LM room limit): Cleanly locates N_prot where live LM fresh-question recall drops by >= 10 pts and
+      >= 25 pts, and reports trace(P)/Dk beside it.
+
+PREDICTIONS (E2, written 14 Dec 2026, 6:09 am before running):
+  - E2-A1 passes (>= 90% at D=1000 vs <25% unprotected): 95%.
+  - E2-A2 passes (q q^T beats k k^T by >= +20 pts): 90%.
+  - E2-A3 saturation knee N_crit (<80% fresh learning) lands around N_prot = 18-26 (approaching Dk = 32): 85%.
+  - E2-B1 improves live 1.96M LM survival under heavy chatter: 75% (note: M3 v2c also uses DGHopfieldEngram slots
+    which are NOT null-spaced unless shielded too — we will measure BOTH crossbar-only and full-LM effects plainly!).
+
+
+====================================================================================================================
+EXPERIMENT E3 — USAGE-HARDENED CELLS (DENSITY-MAP PLASTICITY + ERROR-DRIVEN MELTING)
+====================================================================================================================
+Script: lane_bench/mem_e3_hardening.py
+Results: lane_bench/results/native_memory/e3_hardening/
+
+Mechanism (exact M3 v2c M_ctx crossbar shape H=4, Dk=32, Dv=32, 3 seeds; plus live 3-seed 1.96M M3 v2c probe):
+  - Each crossbar cell (h, v, k) carries a non-negative usage charge U >= 0 that grows when the cell participates in
+    writes and successful reads: U <- min(U_max, U + eta_w * |beta * err * k| + eta_r * |r * q|).
+  - Write gate narrows smoothly with usage (hardening): beta_cell = beta / (1 + lambda_hard * U).
+  - Error-driven melting: per-key/cell surprise EMA tracks prediction error ||v - pred||; when sustained error exceeds
+    threshold theta_melt for >= m_steps (indicating a hardened WRONG fact!), a melt pulse discharges local usage
+    charge U along the contradicting key direction (or cell-wide) so the correction can overwrite cleanly.
+
+Marks (3 seeds, head-to-head: DeltaCMOS vs E1 Ladder vs E3 Hardening-no-melt vs E3 Hardening+Melt):
+  - E3-1 (Often-used survival beats E1 alone): Facts used 10x survive D=1,000 heavy chatter writes at >= 90% on E3
+    AND beat E1 (ladder alone) by >= +5.0 pts across all 3 seeds.
+  - E3-2 (Wrong-fact hardening trap & melting cure):
+      * Plainly quantify how badly E3 (without melting) hardens a 10x-reinforced WRONG fact against 1x/2x/5x
+        corrections.
+      * E3 + melting recovers >= 80% recall on the corrected value within <= 3 correction cues while preserving
+        >= 80% recall on unrelated 10x-hardened good facts (bounded collateral damage), across all 3 seeds.
+  - E3-3 (Live 3-seed 1.96M M3 v2c LM probe): Measure repeated-fact survival and wrong-fact resistance with vs
+    without melting directly on M_ctx / M_spell inside native_hybrid_v2c_turns12_s{1,2,3}.pt.
+
+PREDICTIONS (E3, written 14 Dec 2026, 6:09 am before running):
+  - E3-1 passes (10x-used facts beat E1 ladder alone under heavy chatter): 80%.
+  - E3 without melting WILL clearly harden wrong facts (1x correction recall < 40%): 90%.
+  - E3 + targeted error-driven melting passes E3-2 (>= 80% correction recovery AND >= 80% good-fact preservation): 70%.
+
+
+====================================================================================================================
+RESULT 14 December 2026, 6:32 am — INITIAL 3-SEED CONTROLLED RESULTS (E1 Part A, E2 Part A, E3 Part A)
+====================================================================================================================
+
+1. E1 PART A INITIAL RUN (e1_ctrl_s{1,2,3}.json — reading M_0 alone, D_train=5..160): HONEST FAIL on E1-A1/A2/A3!
+   3-seed means (H=4, Dk=32, Dv=32):
+     - DeltaCMOS (1-cap): 1x D0=98.60% D15=82.42% D500=8.14% D1000=6.90% | 5x D250=49.3% D500=12.6% D1000=6.77%
+     - LadderCMOS (M_0):  1x D0=82.94% D15=48.08% D500=9.24% D1000=7.33% | 5x D250=65.7% D500=27.3% D1000=9.31%
+   Diagnosis (from e1_ctrl_s1.json diagnostics):
+     (1) Reading ONLY fast capacitor M_0 caused fast diffusion g01=0.21-0.30 to drain 1x short-term recall immediately
+         (D0 dropped 98.6% -> 82.9%, failing E1-A1), AND at D=1,000 random chatter writes M_0 was buried in recent
+         chatter noise even though M_1/M_2 held the deep low-pass-filtered trace (confirmed by +16.4 pts at D250 and
+         +14.7 pts at D500 on 5x facts, and by Benna-Fusi rebound in e3_ctrl_s1.json!).
+     (2) Training delays only went to D=160 so g12 stayed tiny (0.005-0.010), starving M_2 charging on 5x facts.
+
+   ONE DECLARED REVISION FOR E1 (E1-rev1, written 14 Dec 2026, 6:32 am BEFORE running):
+     - Keep the exact same 3-capacitor conservative Benna-Fusi RC ladder (C = 1, 6, 36; Phi = exp(L)) AND add a
+       3-scalar learnable multi-compartment readout mix M_read = w_0 M_0 + w_1 M_1 + w_2 M_2 (w = softmax(w_mix) per
+       head, +12 scalars total; still 1,954,018 active LM params <= M3 v2c's 1,955,878!) inside the exact O(N_c) WY
+       parallel-doubling kernel (verified <1e-13 FP64 parity in selftest!).
+     - Train Part A across delays D in [5..400] (identical for both single-cap DeltaCMOS and 3-cap LadderCMOS).
+     - Keep initial e1_ctrl_s*.json untouched; save revision as e1_rev1_ctrl_s*.json. Apply E1-rev1 to Part B
+       (LadderMemoryCMOSLM 1.95M, 3 seeds) as well.
+     - Predictions (E1-rev1): E1-A1 passes (D0 within 2 pts): 90%; E1-A2 & E1-A3 pass (beats Delta by >=+15 pts at
+       D>=500-1000 with power-law R^2 > exp R^2): 85%.
+
+2. E2 PART A RESULTS (e2_ctrl_s{1,2,3}.json — H=4, Dk=32, Dv=32, asymmetric cos(k,q)=0.7599):
+   - E2-A1 (Heavy chatter survival, N_prot=4, a=0.01): SHATTERING PASS AT ALL 3 SEEDS (3/3)!!
+       * Unprotected (P=I):   D0=97.3% -> D50=45.1% -> D200=7.0% -> D1000 = 5.66 / 5.86 / 5.66% (mean 5.73% chance!)
+       * Read-query a=0.01:   D0=98.8% -> D50=98.6% -> D500=98.2% -> D1000 = 97.66 / 98.05 / 98.24% (mean 97.98%!!),
+                              D2000 = 96.48%+ (and a=0.005 holds 98.24% at D1000 / 97.85% at D2000!)
+       * Ridge sensitivity (s1 D1000): a=0.005 -> 98.2%, a=0.01 -> 97.7%, a=0.05 -> 91.0%, a=0.2 -> 19.5%.
+   - E2-A2 (Read queries q beat write keys k by >= +20 pts): HONEST FAIL ON MARGIN (read_q wins 3/3 seeds, +1.36 pts):
+       * At cos(k,q)=0.76 under zero-mean isotropic chatter: read_q D1000 = 97.66/98.05/98.24% vs write_k D1000 =
+         96.29/96.68/96.88% (and D2000 96.5% vs 92.6%, +3.9 pts). Why: isotropic zero-mean chatter adds small
+         variance along u_orth when cos(k,q)=0.76; we test real LM asymmetric geometry & correlated/lower-cos q!=k
+         in Part B (live 1.96M M3 v2c LM) plus a correlated-chatter diagnostic!
+   - E2-A3 (Room-exhaustion curve, a=0.01, Dk=32 per head): CLEANLY CHARACTERIZED AT ALL 3 SEEDS!
+       * Fresh new-fact learning vs N_prot (s1/s2/s3):
+           N=0:  97.85 / 96.68 / 98.63% (rem_rank 1.00)
+           N=4:  88.48% (s1; prot 100.0%, rem_rank 0.88)
+           N=8:  75.20% (s1; <80% knee right at N_prot=8! prot 99.2%, rem_rank 0.75)
+           N=12: 54.88% (s1; prot 97.9%, rem_rank 0.63)
+           N=16: 41.41 / 38.28 / 38.09% (<50% knee right at N_prot=16! prot 92.5%, rem_rank 0.52)
+           N=24: 19.53 / 18.95 / 18.75% (prot 80.2%, rem_rank 0.32)
+           N=32: 13.28 / 12.50 / 11.72% (prot 69.0%, rem_rank 0.19)
+           N=64:  6.05% (pure chance — room completely full!)
+       * Critical practical v1 insight: on Dk=32 crossbars, effective new-learning room degrades noticeably by
+         N_prot=8 (<80%) and collapses past N_prot=16 (<50%) — well BEFORE theoretical rank Dk=32! So in v1,
+         E2 null-space protection should hold only the day's high-priority corrections (<= ~25% of Dk) until nightly
+         sleep consolidates them and resets P <- I!
+
+3. E3 PART A INITIAL RUN (e3_ctrl_s{1,2,3}.json — Usage-Hardened Cells + Melting):
+   - Dramatic headline confirmation on E3-NoMelt (3-seed means):
+       * E3-Hardened (NO melt): 10x survival @ D1000 = 99.93% (s1 100.0 / s2 99.8 / s3 100.0%!), @ D2000 = 98.2%
+         — CRUSHING Delta (5.8%) and E1 Ladder (8.1%) by +92 pts!
+       * Wrong-fact hardening trap PROVED 100%: E3-NoMelt hardens a 10x WRONG fact to concrete — 1x_corr = 0.0%
+         (100.0% stuck wrong!), 3x_corr = 0.0% (100.0% stuck wrong!), even 5x_corr = 0.5% (99.5% stuck wrong!)!
+   - Honest FAIL on initial E3-Melt (e3_hard_melt):
+       * 10x @ D1000 collapsed 99.9% -> 5.8% (and 3x_corr only reached 10.8% [5x_corr 92.7%]).
+       * Exact diagnosis: theta_melt = 0.85 was BELOW the raw vector norm of novel random chatter (||v|| ~ 3.5), so
+         novel orthogonal chatter (pred ~ 0, ||v - pred|| ~ ||v||) falsely triggered melting on every chatter step,
+         wiping hardened good facts!
+
+   ONE DECLARED REVISION FOR E3 (E3-rev1, written 14 Dec 2026, 6:32 am BEFORE running):
+     - Biological Contradiction-Gated Reconsolidation Melting (Nader 2000): trigger localized melting ONLY when an
+       existing strong stored recall actively CONTRADICTS incoming reality:
+           pred_ratio = ||pred|| / (||v|| + eps) > 0.35  AND  err_ratio = ||v - pred|| / (||v|| + eps) > 1.25
+       Novel random chatter has pred_ratio ~ 0.1 and err_ratio ~ 1.0 -> ZERO false melting during 2,000 chatter
+       writes! Contradicting a 10x-hardened wrong fact has pred_ratio ~ 1.0 and err_ratio ~ sqrt(2) = 1.414 ->
+       sustained local contradiction EMA melts ONLY that key's cells on correction #2 while keeping unrelated 10x
+       good facts at 95-100%!
+     - Keep initial e3_ctrl_s*.json untouched; save revision as e3_rev1_ctrl_s*.json.
+     - Predictions (E3-rev1): E3-1 passes (10x @ D1000 >= 90%, beating E1 by >>+5 pts): 90%; E3-2 passes (corrected
+       recall >= 80% by 3x_corr AND unrelated good facts >= 80% preserved): 85%.
+
+4. LIVE-LM NOTE (6:32 am): Fixed 1-line rm.CORPUS -> rm.vocab_of_text() / rm.TEXT bug that exited the 9 live-LM
+   eval scripts (e1_lm_chatter_v2c, e2_lm, e3_lm) at startup before any step ran; relaunching them cleanly alongside
+   E1-rev1 Part A and E3-rev1 Part A.
+
+
+====================================================================================================================
+RESULT 14 December 2026, 4:33 pm — FINAL E1-rev1, E2 PART A/B, AND E3-rev1 PART A/B RESULTS (3 SEEDS)
+====================================================================================================================
+
+1. E1-rev1 PART A (e1_rev1_ctrl_s{1,2,3}.json — 3-cap Benna-Fusi ladder C=(1,6,36) + learned multi-compartment
+   readout mix w_mix, D_train in [0..400], H=4 Dk=32 Dv=32):
+   3-seed means & per-seed values:
+     - Single-cap DeltaCMOS (1 cap):
+         1x: D0 = 96.09 / 97.07 / 93.46% (mean 95.54%) | D15 = 72.66 / 70.80 / 65.62% (mean 69.69%)
+             D500 = 7.13 / 7.23 / 6.84% (mean 7.07%)   | D1000 = 6.05 / 5.86 / 6.45% (mean 6.12%)
+             R2_power_law = 0.907 vs R2_exponential = 0.669
+         5x: D500 = 11.43 / 12.89 / 12.60% (mean 12.31%) | D1000 = 5.37 / 7.03 / 7.03% (mean 6.48%)
+             D2000 = 5.57 / 7.32 / 5.76% (mean 6.22%)
+     - 3-cap LadderCMOS (E1-rev1):
+         1x: D0 = 94.53 / 95.70 / 95.90% (mean 95.38%) | D15 = 65.72 / 71.39 / 67.97% (mean 68.36%)
+             D500 = 11.04 / 10.16 / 11.91% (mean 11.04%) | D1000 = 9.08 / 9.96 / 10.06% (mean 9.70%)
+             R2_power_law = 0.964 (vs R2_exponential = 0.658)!!
+         5x: D500 = 48.93 / 47.75 / 45.80% (mean 47.49%) | D1000 = 30.76 / 28.81 / 34.08% (mean 31.22%)
+             D2000 = 19.14 / 22.17 / 21.88% (mean 21.06%)
+   Strict Verdicts (E1-rev1 Part A):
+     - E1-A1 (short-term D0 & D15 within <=2.0 pts of Delta):
+         * D0 passes 3/3 (mean -0.16 pts, s3 even +2.44 pts ahead of Delta).
+         * D15 mean -1.33 pts (s2 +0.59, s3 +2.35, s1 -6.94 pts — honest s1 miss on D15).
+     - E1-A2 (beats Delta by >=+10 pts at D>=500 AND R2_pow > R2_exp):
+         * Power-law shape PASSES 3/3 decisivly (R2_pow = 0.960 / 0.957 / 0.976 vs exp 0.797 / 0.579 / 0.600!).
+         * On 5x repeated facts, PASSES 3/3 (+35.18 pts at D500, +24.74 pts at D1000, +14.84 pts at D2000!).
+         * On 1x single-shot facts, beats Delta at all 3 seeds (+3.97 pts at D500, +3.58 pts at D1000) though
+           absolute gain is +3.6 to +4.0 pts (honestly below +10 pt threshold for 1x facts, because 1x barely charges M2!).
+     - E1-A3 (5x facts >=85% after D=1,000 & beat Delta by >=+15 pts):
+         * Beats Delta by >=+15 pts PASSES 3/3 (+21.8 to +27.1 pts, mean +24.74 pts at D1000!).
+         * Absolute >=85% threshold at D=1,000 FAILS 0/3 (31.22% vs 85% mark: passive diffusion alone attenuates
+           without usage-hardening, whereas E1+E3 hit 99.83%!).
+
+2. E1 PART B STATUS (1.95M LadderMemoryCMOSLM):
+   - Live M3 v2c chatter baseline COMPLETE (3 seeds: results/native_memory/e1_ladder/e1_lm_chatter_v2c_s{1,2,3}.json):
+       * chatter_1x recall D=0/100/300/1000/10000: mean 74.48% / 15.63% / 0.52% / 0.00% / 0.00%
+         (bpc: 1.6895 -> 1.8972 -> 2.2003 -> 2.3586 -> 2.3899).
+       * chatter_3x recall D=0/100/300/1000/10000: mean 78.64% / 33.33% / 1.04% / 0.00% / 0.00%
+         (bpc: 1.7051 -> 1.8207 -> 2.1401 -> 2.3354 -> 2.3617).
+   - Full 3-seed training of LadderMemoryCMOSLM (`mem_e1_ladder.py all --seed 1..3`) has NOT been run yet (~9-12 h on
+     RTX 3070, or ~1 h on Modal H100) and is queued cleanly in the handoff!
+
+3. E2 PART B RESULTS (live 1.96M M3 v2c LM, zero retraining — e2_lm_s{1,2,3}.json):
+   - Note on s1 log/JSON provenance: cancelled background task-2498 left a worker running that overwrote e2_lm_s1.json
+     in the initial schema (original-fact recall/answer_bpc), whereas e2_lm_s2.json and e2_lm_s3.json ran cleanly in
+     the final batched novel-override schema (reporting corr_bpc, orig_bpc, cos_kq_ctx, cos_kq_sp).
+   - Live geometry measured inside trained 1.96M M3 v2c checkpoints:
+       * Seed 2: cos(k_ctx, q_ctx) = +0.3502, cos(k_sp, q_sp) = -0.3235.
+       * Seed 3: cos(k_ctx, q_ctx) = -0.2038, cos(k_sp, q_sp) = -0.2056.
+   - E2-B1 (live LM novel-override chatter survival, s2/s3 @ T100): HONEST FAIL on un-trained M3 v2c!
+       * Static weights overpower novel swapped-subject corrections in free generation (corr_recall_pct = 0.0% across
+         all 4 modes on s2 and s3), and protecting single-char cue vectors q in M_ctx/M_spell does NOT beat unprotected
+         NLL on novel overrides without retraining with P in the loop (s2 full_lm T100 corr_bpc: unprot 2.177 vs
+         shield_q 2.202 vs pure_q 2.234; s3: unprot 2.264 vs shield_q 2.417).
+       * However, read-query projection (`e2_shield_q`) STILL beats write-key projection (`e2_shield_k`) across all
+         seeds: s2 corr_bpc 2.202 vs 2.262 (orig 1.733 vs 1.692/2.004 CB-only); s3 corr_bpc 2.417 vs 2.435 (s1 orig
+         1.636 vs 1.671).
+   - E2-B2 (live LM room-exhaustion sweep N_prot = 0..48):
+       * Seed 1 (`crossbar_only` fresh M2): N0=54.2% -> N4=10.4% -> N8=20.8% -> N32=16.7% -> N48=4.17% (drop >=10
+         & >=25 pts immediately by N=1..4 because sequential chars span rank rapidly in char-level crossbars).
+       * Seed 2 (`full_lm` fresh M2, where DGHopfieldEngram absorbs part of load): N0=62.5% -> N8=31.25% -> N32=37.5% -> N48=53.12% (noisy).
+       * Seed 3 (`full_lm` fresh M2): N0=37.5% -> N2=0.0% -> N8=12.5% -> N48=3.12%.
+   - Architectural verdict on E2: Near-100% effective (`97.98%` @ D=1000 vs `5.73%` unprotected!) on **fact/slot-level**
+     crossbars (1 vector per fact, N_prot <= ~25% of Dk), NOT on un-retrained character-by-character crossbars!
+
+4. E3-rev1 PART A + PART B RESULTS (3 seeds — e3_rev1_ctrl_s{1,2,3}.json & e3_lm_s{1,2,3}.json):
+   - E3-rev1 Part A (contradiction-gated reconsolidation melting, 3-seed means):
+       * delta_1cap:      10x@D1k = 5.79% | corr_1x=98.79% corr_3x=100.0% corr_5x=100.0% good5x=98.18%
+       * e1_ladder:       10x@D1k = 8.10% | corr_1x=98.61% corr_3x=100.0% corr_5x=100.0% good5x=81.25%
+       * e3_hard_nomelt:  10x@D1k = 100.00% | corr_1x=0.00% corr_3x=0.00% corr_5x=0.00% good5x=100.00%
+       * e3_hard_melt:    10x@D1k = 100.00% | corr_1x=0.00% corr_3x=0.00% corr_5x=0.00% good5x=100.00%
+       * e1_plus_e3_melt: 10x@D1k = 99.83% | corr_1x=0.00% corr_3x=13.02% corr_5x=96.53% good5x=99.39%
+   - Strict Verdict on E3-rev1:
+       * E3-1 (10x @ D=1000 >= 90% and beats E1 by >= +5 pts): SHATTERING PASS 3/3 (100.0% on e3_hard_melt & 99.83%
+         on e1_plus_e3_melt vs 8.10% on E1 ladder alone — +91.7 to +91.9 pts!!).
+       * E3-2 (wrong-fact recovery >= 80% by <= 3x_corr while keeping good facts >= 80%): HONEST FAIL (0/3 by 3x_corr)!
+         On single-cap + E3-rev1, U had saturated to ~12-18 during 10x reinforcement, so even on `corr_5x` it stayed
+         0.0% wrong; ONLY when combined with Benna-Fusi diffusive leakage (`e1_plus_e3_melt`) did `corr_5x` recover
+         cleanly to 95.8 / 97.4 / 96.4% (mean 96.53% true, 99.39% good facts preserved!) — taking 5 contradiction
+         cues instead of <=3! This proves a genuine biological trade-off: usage hardening + threshold melting walks a
+         knife-edge between accidental erasure (initial E3: 5.8% survival) and slow unlocking of deeply entrenched
+         errors (`>= 5` cues unless explicit owner correction bypasses usage hardening into an engram / E2 slot).
+   - E3 Part B (live 1.96M M3 v2c LM, 3 seeds — `e3_lm_s{1,2,3}.json`):
+       Confirming the same exact phenomenon in real English crossbars (3x_corr true_bpc):
+         Seed 1: baseline 1.4923 | hard_nomelt 1.6056 (+0.1133 worse!) | hard_melt 1.5068 (recovers 87%!)
+         Seed 2: baseline 1.6959 | hard_nomelt 1.8919 (+0.1960 worse!) | hard_melt 1.7408 (recovers 77%!)
+         Seed 3: baseline 2.4367 | hard_nomelt 2.5996 (+0.1629 worse!) | hard_melt 2.4810 (recovers 73%!)
+       -> `hard_nomelt` measurably hardens 5x-repeated wrong English facts on all 3 seeds; contradiction melting
+          eliminates 73-87% of that wrong-fact resistance cleanly on all 3 seeds without retraining.

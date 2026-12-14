@@ -1,0 +1,15 @@
+[E1 Live Chatter Eval: v2c s1]
+    [LM chatter reps=1 D=    0] recall=81.25%  bpc=1.6210
+    [LM chatter reps=1 D=  100] recall= 9.38%  bpc=1.9089
+    [LM chatter reps=1 D=  300] recall= 0.00%  bpc=2.3098
+    [LM chatter reps=1 D= 1000] recall= 0.00%  bpc=2.5192
+    [LM chatter reps=1 D= 3000] recall= 0.00%  bpc=2.5317
+    [LM chatter reps=1 D= 6000] recall= 0.00%  bpc=2.4875
+    [LM chatter reps=1 D=10000] recall= 0.00%  bpc=2.5487
+    [LM chatter reps=3 D=    0] recall=82.81%  bpc=1.5907
+    [LM chatter reps=3 D=  100] recall=26.56%  bpc=1.7874
+    [LM chatter reps=3 D=  300] recall= 3.12%  bpc=2.2447
+    [LM chatter reps=3 D= 1000] recall= 0.00%  bpc=2.4736
+    [LM chatter reps=3 D= 3000] recall= 0.00%  bpc=2.5223
+    [LM chatter reps=3 D= 6000] recall= 0.00%  bpc=2.5200
+    [LM chatter reps=3 D=10000] recall= 0.00%  bpc=2.5097

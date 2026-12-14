@@ -1,0 +1,7 @@
+e3_lm_s1 | mem_e3_hardening.py lm --seed 1 --gpu-mem-gb 3.2
+e3_lm_s2 | mem_e3_hardening.py lm --seed 2 --gpu-mem-gb 3.2
+e3_lm_s3 | mem_e3_hardening.py lm --seed 3 --gpu-mem-gb 3.2
+e2_lm_s1 | mem_e2_nullspace.py lm --seed 1 --gpu-mem-gb 3.5
+e2_lm_s2 | mem_e2_nullspace.py lm --seed 2 --gpu-mem-gb 3.5
+e2_lm_s3 | mem_e2_nullspace.py lm --seed 3 --gpu-mem-gb 3.5
+END

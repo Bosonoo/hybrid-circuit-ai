@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## E1R — single timing change locked   2026-12-14 17:22:39 UTC   status: queued
+
+- [Only change](round2/last_tick.py) is to keep contact on the tick where the active latch first receives a learned stop pulse. The following tick is up. Same program, states and weights otherwise. The [comparison](round2/last_report.py) checks against E1 metadata and the first 48 frame and hand traces. Both full panels and the eye controls run locally after this push.
+
 ## E1R — allow the hand one more contact tick   2026-12-14 17:22:04 UTC   status: registered
 
 - [E1's single revision](round2/pass_marks_E1R.txt). No new weights. Delay release by 20 ms at the learned stop, so the hand has a chance to ink the last internal aim. No outside signal. Same marks on the original V10 world and a fresh full one, with both image controls on both panels.

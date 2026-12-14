@@ -168,9 +168,9 @@ class Project(Gallery):
         new = ProjectState(*turn.state,program,on,state.origin,state.axes,torch.zeros_like(state.pulse),page)
         return turn._replace(context=voice,state=new),eye
 
-    @torch.no_grad()
     def channels(self,q,weights):
-        # Identical blank display on each practice message. Vectorized over streams.
+        # Identical blank display on each practice message. In W1 and W1R
+        # this entire path is frozen. F1 tunes its existing language cells.
         spoken = self.hear(q,weights=weights)
         ids = q[...,0].long()
         word = self.wires(ids).tanh()

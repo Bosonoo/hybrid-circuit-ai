@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## F1 — exact reply and transfer tests locked   2026-12-14 17:49:57 UTC   status: waiting for W1R endpoints
+
+- [Practice](round2/refer.py), [fit](round2/refer_fit.py), [new panels](round2/refer_panels.py), [test](round2/refer_test.py), [reader](round2/refer_report.py). All 56 ordered pairs appear four times per panel per seed. Check whole sentences. Count an exact repeat of an ordinary corpus answer separately from a correct fact stated by the user. The practice corpus itself contains errors, including a claim that no bird has more than one leg.
+- Each of 4,800 updates mixes six ordinary and six longer fact sessions, nine streams with unnamed changes and three W1 speech rehearsals. Each stream has 24 user messages. Loss on words only. AdamW .00125, 160-step warmup and cosine decay to 4%, speaker .15×, embedding .03×, conductance parameters 4×. Re-enable gradients through the existing language path during practice. No inference change.
+- C 2,077,052 language parameters, G 2,076,956. All other weights frozen including hand and editor. Preflight on earlier weights checked sizes, data exclusions, transmission across messages, gradients and synthetic good, corrupted and transferred scores. The full F1 start is still the six W1R endpoints. W1R startup used the W1 code at 15f2ed3 and is unrelated to this gradient change.
+
 ## W1R — locked continuation   2026-12-14 17:44:01 UTC   status: queued
 
 - [Architecture](round2/polish.py), [fit](round2/polish_fit.py), [practice](round2/polish_words.py) and [fresh forms](round2/polish_test.py). Early/late scores ×1.65, address scores ×1.5, write logits ×2.6. Same W1 parameters, addresses and state dimensions. No new losses on intermediate choices. The position loss adds the fourth moment and extra weight at transitions into contact from existing demonstrations. M1R pointing phrases return as no-draw examples.

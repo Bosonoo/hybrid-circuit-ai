@@ -3,6 +3,23 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## C3: the hand traces strokes on pixels, through front-end lanes     14 Dec 2026, 14:56 UTC   status: done
+- Pass marks: `pass_marks_c3_circuit_trace_lanes.txt` (08:00 UTC, before the script; NOTEs 1 to 4).
+- What ran: `vision_trace_lean.py`. Six networks trained on pixels (G and LB, seeds 1-3, 1,500 updates) on the
+  rented machine, 09:16 to 14:41 UTC; and T0, CH2's nine toy-trained networks on the same pixel bench.
+- Result, from `results/trace_lean/digest.txt` (sha256 3d5fe291...): every mark fails. V: the GRU passes D0 on one
+  seed and D1 on none. S, D, E: the circuit starts 93.15-95.10% of strokes, covers 0.935-0.947 of the path at
+  0.96-1.08 px with 0.8-1.8% stray ink and keeps its pen up in 98.51-100% of quiet stretches, but starts and
+  finishes only 9.59, 2.51 and 4.88%; triangles 0.67-0.69 and zigzags 0.61-0.67 covered. L: the circuit is ahead of
+  the GRU on every measure (the GRU starts and finishes 0.23, 4.04 and 1.15%), so "within 5 points" fails by the
+  letter on seed 1.
+- Predictions: V 60% and S 55% went against me; my guess of 55-65% of strokes finished was far off.
+- What it changes: by the rule fixed beforehand, the front ends are fixed before any controller work. Both networks
+  learned to start and follow and neither learned to lift at the end; the lanes' "finished" and "which way"
+  readings are wrong near the ends of strokes (NOTE 3). Practice on these lanes left the GRU worse than CH2's
+  toy-trained GRUs on the same bench (53.22-56.65% finished).
+- Files: `results/trace_lean/README.md` and `digest.txt`. Result files, logs and networks are on the rented machine.
+
 ## CS1: can the circuit keep real state by itself?     14 Dec 2026, 14:33 UTC   status: running
 - Why: the owner's steer for this round (15 December, 1:11 am Sydney) is "the intelligence of the circuit itself".
   In `layered.py` each layer is gated only by the layers below, so nothing a cell holds can change what the layers

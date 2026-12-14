@@ -196,3 +196,28 @@ through and have no result)
    marks and predictions above stand as written and are read on the runs.
 4. A fix for the first direction is registered separately as C3b (pass_marks_c3b_start_front.txt, 11:20 UTC,
    before its script). It adds one front end and changes nothing here.
+
+NOTE 4 (1:55 am Sydney time on 15 December, 14:55 UTC on 14 December; closing note)
+All six pixel-trained runs ended with rc=0: G at 13:53-13:58 UTC, LB at 14:40-14:41 UTC. The digest was rebuilt on
+the rented machine at 14:52 UTC and copied out byte for byte (sha256
+3d5fe291a8dc968061f3c1d61f9d337f55bc084060a0cfbcb62ee7847bdd750c on both sides). The marks, judged from it:
+  V  FAIL  G passes D0 on seed 2 only and D1 on no seed (started 43.29, 90.34, 88.97%; coverage 0.00, 0.90, 0.91;
+           accuracy 1.364, 1.340, 1.470 px).
+  S  FAIL  LB covers 0.945, 0.947, 0.935 but starts and finishes 9.59, 2.51, 4.88% (60% asked).
+  D  FAIL  LB passes D0 and D2 on every seed, D1 on seeds 1 and 2 (0.999, 0.959, 1.077 px), D3 on none.
+  E  FAIL  triangles 0.67-0.69 and zigzags 0.61-0.67; the other five shapes 0.91-1.00.
+  L  not a pass by the letter: LB is ahead of G on every measure (strokes started by 51.8, 2.8 and 4.4 points;
+     started-and-finished by 9.4, -1.5 and 3.7; coverage by 0.945, 0.042 and 0.029; accuracy 0.37-0.39 px better),
+     and "within 5 points" does not hold on seed 1. The circuit is nowhere behind the GRU by more than the margins.
+My chances were V 60%, S 55%, D 25%, E 35%, L 50%; V and S went against me. Seed-1 guesses: G 97% started, 0.97,
+0.6 px, 80% finished (got 43.29%, 0.00, 1.364 px, 0.23%); LB 96%, 0.95, 0.7 px, 75% (got 95.10%, 0.945, 0.999 px,
+9.59%); T0's LB 70%, 0.60, 1.0 px, 30% (got 93.27%, 0.944, 20.83 px, 0.00%). NOTE 3's later guess of 55-65% finished
+was wrong too.
+What the result decides: rule 3 applies. V failed, so the lanes from pixels are not good enough and the front ends
+are fixed before any controller work. The declared second round of 3,000 updates is not called for (seed 1's
+started-and-finished is 0.23% for G and 9.59% for LB, outside 50-90%). Rule 4 is met only because both figures are
+near zero (T0's LB 0.00%, the pixel-trained LB 2.51-9.59%) and decides nothing.
+Two things worth keeping, neither of them a mark: practice on these lanes left the GRU worse than CH2's toy-trained
+GRUs on the same bench (0.23-4.04% against 53.22-56.65% started and finished), and on the same lanes and practice
+the circuit ended ahead of the GRU on strokes started, coverage, accuracy, stray ink and pen kept up.
+Write-up: results/trace_lean/README.md.

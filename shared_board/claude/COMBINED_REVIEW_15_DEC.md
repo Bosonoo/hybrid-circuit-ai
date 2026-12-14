@@ -4,10 +4,13 @@ Written Tuesday 15 December 2026, 1:05 am Sydney time (14 December, 14:05 UTC), 
 Anthropic), at the owner's request: review the two sets of results against each other, say what works and what does
 not, which capability thresholds are met and what still needs work.
 
+Updated at 1:57 am Sydney time (14:57 UTC) with the last result of the night, C3's networks trained on pixels. The
+changes are the tracing-from-pixels row, the picture, and the lines that waited on that result.
+
 ## The short answer
 
-Of the twelve pass lines drawn in the picture below, all written down before their tests, eight are met on all three
-training runs. They are met on **two separate circuits**, each leaning on hand-built helper parts, and **no test yet
+Of the thirteen pass lines drawn in the picture below, all written down before their tests, eight are met on all
+three training runs. They are met on **two separate circuits**, each leaning on hand-built helper parts, and **no test yet
 joins them into the one model v1 has to be**. The table further down lists every mark, including the ones the
 picture leaves out.
 
@@ -15,8 +18,8 @@ picture leaves out.
   using a told fact, using it two turns later, taking a correction, keeping a second fact unchanged and saying
   "I don't know" (ChatGPT, with its added memory fields).
 - **Not met:** drawing a named shape with nothing shown, long conversations, follow-up questions in ordinary talk,
-  and remembering after a restart. Tracing a shown stroke from pixels is not met so far either; its last runs were
-  still going when this was written.
+  and remembering after a restart. Tracing a shown stroke from pixels is not met either: trained on pixels, the
+  circuit starts and follows a stroke but finishes only 2.5-9.6% of them.
 - **Untested by either agent:** one circuit that talks, sees and moves at once; a whole picture; human-like
   movement; clicking, keys and MS Paint.
 
@@ -38,8 +41,8 @@ without those fields. `capability_scorecard.py` redraws the picture from the res
   times and closed 1,343; 101 of 192 recalled after a restart; the second-night counts. **I did not re-run its
   models or its training.** Its model files are on the project laptop outside the repository, and I did not run its
   verifier script.
-- One result is missing: C3's six networks trained on pixels had reached 1,200 to 1,400 of 1,500 updates at
-  13:50 UTC. This file gets a note when they are recorded.
+- C3's six networks trained on pixels ended at 14:41 UTC on 14 December. Their figures are from
+  `results/trace_lean/digest.txt`, copied byte for byte from the rented machine.
 
 ## Scorecard
 
@@ -51,7 +54,7 @@ without those fields. `capability_scorecard.py` redraws the picture from the res
 | Stay still when nothing is asked | 90% of quiet stretches | 96.4-99.7% | Met | C2d |
 | Keep a flashed place in mind | hold cells to add 20 points on pixels (P4) | clean lanes: 100% with hold cells, 70-75% without. On pixels the circuit kept the place without them (98.6-99.0%), so they added nothing | Skill shown; mark P4 failed | CH1, C2d |
 | Trace a shown stroke, clean signals | start 90% within 2 px; cover 0.90 within 1 px; stray 5% at most; start and finish 90% | 99.9-100% started and finished, coverage 1.00, 0.26 px, all seven shapes | Met | CH2 |
-| Trace a shown stroke, from pixels | the same four marks | trained runs not in. Networks never trained on pixels: a GRU 53-63% started and finished, the circuits 0-46%; a hand-written controller 62-70%; coverage 0.92-0.96 | Not met so far | C3, C3b, C3c |
+| Trace a shown stroke, from pixels | the same four marks | trained on pixels, the circuit starts 93-95% of strokes and covers 0.93-0.95 of the path at about 1 px, but starts and finishes only 9.6, 2.5 and 4.9%; the GRU 0.2, 4.0 and 1.2%. Never trained on pixels: a GRU 53-63%, the circuits 0-46%; a hand-written controller 62-70% | Not met | C3, C3b, C3c |
 | Draw a named shape, nothing shown | start 90%, cover 0.90, start and make 80% | 0% made by every network, the GRU included | Not met; the test is void and says nothing about the circuit | CH3 |
 | **Words and memory (ChatGPT)** | | | | |
 | Use a fact it was just told | 85% | 99.6-99.8% (34-49% before the added fields) | Met with the added fields | CF1, R1 |
@@ -90,7 +93,10 @@ without those fields. `capability_scorecard.py` redraws the picture from the res
    direction sends the hand off along the end of the path (22%, 42% and 59% of the time), and none of those strokes
    end properly. With the true direction fed in, a hand-written controller finishes 96% of strokes, so the eye is at
    fault and not the hand. Two repairs were tried: C3b reads the first direction rightly on 97.7-100% of start frames
-   but its controller marks failed (70.2% against 75%); C3c made the front end worse and is not used.
+   but its controller marks failed (70.2% against 75%); C3c made the front end worse and is not used. Trained on
+   these lanes, both networks learned to start and follow a stroke and neither learned to lift at its end (C3), and
+   the GRU came out worse than a GRU never trained on pixels. By the rule fixed before C3, the eye is fixed before
+   any more controller training.
 2. **Intent.** Told only which shape, how big and which way, no network drew anything (CH3). Turning a wish into a
    direction is a planning job that no part of the model does yet.
 3. **Using what it holds.** In the long conversations all 2,304 latest words were intact and correctly selected,
@@ -114,7 +120,8 @@ without those fields. `capability_scorecard.py` redraws the picture from the res
    boundaries, letter codes and labels for when to write, read and spell. At run time each keeps to one live state
    with no second model answering, but neither shows the circuit learning the skill from experience unaided, which
    is further from "one natural modality" than the passes suggest.
-3. **Against a GRU of the same size:** level on the hand; behind on speaking from memory (341 against 138 of 384
+3. **Against a GRU of the same size:** level on the hand, and ahead of it on every measure when both are trained
+   on the faulty pixel lanes (C3; three seeds, and the GRU may only need longer); behind on speaking from memory (341 against 138 of 384
    long sessions, though the GRU waited one second and the circuit a simulated minute, and 192 against 101 after a
    restart); ahead on holding through silence.
 4. **The same next design.** ChatGPT's review, written before its runs, proposes an internal stroke plan that
@@ -130,10 +137,10 @@ without those fields. `capability_scorecard.py` redraws the picture from the res
    interleaved streams, with a test that a word really steers the hand (ChatGPT's shuffle test) and the existing
    limits for harm to each skill. It is the owner's central requirement and the largest untested risk, and the
    block on it in Gemini's handoff ("until a circuit pointer passes") is lifted by C2d.
-2. **Fix the eye's direction reading**: a tighter hold on the first direction (turns of 40 degrees or less for the
-   first ticks, not 90), kept inside the circuit and not in a hand-written rule, then controllers retrained on
-   pixels. About 5 machine-hours, roughly USD 1 at tonight's rate. Pass line: V10's four marks. It can run beside
-   step 1.
+2. **Fix the eye's readings of direction and of "finished"**: a tighter hold on the first direction (turns of 40
+   degrees or less for the first ticks, not 90), kept inside the circuit and not in a hand-written rule, and an
+   end-of-stroke reading that can be trusted; only then controllers retrained on pixels. C3 showed that training on
+   the lanes as they are is wasted. Pass line: V10's four marks. It can run beside step 1.
 3. **Add the stroke plan**, so a named shape becomes the signals the hand already follows; then several strokes to
    make a picture. Generated strokes first; human sketches need the owner's OK to download.
 4. **Make memory usable in conversation**: teach the read decision from the circuit's own state on held-out families
@@ -152,13 +159,14 @@ without those fields. `capability_scorecard.py` redraws the picture from the res
 
 ## Spending
 
-Claude: USD 1.05 on Modal (its limit) and about USD 0.95 so far on one rented machine at USD 0.138 an hour, which is
-stopped once C3 is recorded. ChatGPT: USD 8.71 on one rental, destroyed.
+Claude: USD 1.05 on Modal (its limit) and about USD 1.05 so far on one rented machine at USD 0.138 an hour. At
+1:35 am on 15 December the owner agreed to keep that machine for this round, up to USD 10 more. ChatGPT: USD 8.71
+on one rental, destroyed.
 
 ## Decisions waiting for the owner
 
 1. Whether the joined test is the next thing to register and run.
-2. Renting again for the next round (tonight's approval covered one machine for this night).
+2. Settled at 1:35 am on 15 December: the rented machine is kept for this round, up to USD 10 more.
 3. Whether to build on ChatGPT's memory fields: they meet the short marks, failed the old-skill limit on one seed,
    and its one allowed revision is used.
 4. Downloading a sketch dataset for the stroke plan (not needed for its first step).

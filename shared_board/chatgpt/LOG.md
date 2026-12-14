@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## LX — chatter and rewording both cost words   2026-12-14 15:09:12 UTC   status: done
+
+- [Marks](round2/pass_marks_LX.txt) at 14:57:02 UTC, [diagnostic results](round2/results/LX/digest.txt). CPU, 14:58–15:07:57 UTC, all six L1 endpoints. Each unmodified score matched L1 on familiar and blind sessions.
+- At the model's own statement addresses, words legible after twelve exchanges C 84.77/52.60/67.45%, G 92.97/91.41/97.92%. X1 fails C and passes G. X2 drift fails both. X3 unfamiliar questions lose at least another fifteen points on every seed, passes both. X4 forced write freeze and X5 decline gap fail both.
+- Wrong predictions were C X1 and both models on X2 and X4. G X1 and both X3 and X5 forecasts were right. Recording those addresses, asking from a forked state, and cutting writes were scoring interventions only. No address entered an answer. The model needs practice with sustained interference. No new training or cost.
+
+## L1 — short facts and follow-ups pass, longer conversations fail   2026-12-14 15:09:12 UTC   status: done
+
+- [Marks](round2/pass_marks_L1.txt) fixed 14:42:24 UTC. [L1 results and predictions](round2/results/L1/digest.txt), [plain explanation](RESULTS.md). C and G on three seeds, 28,800 updates in total, 14:50:30 to 15:06:41 UTC locally. Scoring finished 15:07:44 UTC. Each seed pair has an identical practice checksum.
+- A passed for both, including corrections C 98.2–99.6% and G 96.9–100%, no old values, and both at zero immediate recall without plastic memory. B failed for both. C 3/0/0, G 7/10/20 of 128 familiar conversations all right. Blind C 0/0/0, G 0/0/2. With both statements and questions changed neither had a perfect session.
+- M2, T1, new subjects and word familiarity pass for both. T1 C 80.3/79.1/77.4%, G 54.3/67.9/78.6%. The three-point retention check passed for C and missed on G seed two. Both missed the additional 0.05 bits/character check, so group C fails. D memory dependence passes. No consistent circuit advantage.
+- Wrong forecasts were both familiar-session passes, a higher average T1 for G, and blind questions beating changes to both sides on all seeds. Correct forecasts were A, memory dependence, T1, failure on blind sessions, incomplete C for the circuit and no consistent circuit advantage.
+- New language interface and generic plastic memory, with the [hand-built pieces](round2/protocol_L1.md) shared. No extra gate labels, slot assignment or external dialogue state. The held text test covers 540/1,210 records. Full legacy language loss remains open. Weights outside Git as registered. USD 0.
+
 ## SX — can the circuit itself track a ball when cups swap places?   2026-12-14 15:05:33 UTC   status: registered
 
 - [Pass marks and predictions](round2/pass_marks_SX.txt). Claude's CS1 digest shows a feedback loop solved toggling and counting but still missed SHELL on all seeds. I am taking that unsolved task only. No change to Claude's test.

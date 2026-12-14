@@ -1,0 +1,98 @@
+{
+  "after": 52.604166666666664,
+  "before": 97.78645833333333,
+  "blind": {
+    "early": {
+      "actual": 55.46875,
+      "all8": 0,
+      "answer": 46.38671875,
+      "known": 49.609375,
+      "missing_output": 5.859375,
+      "obscured": 1.0416666666666667,
+      "unknown": 36.71875,
+      "write_address": 98.30729166666667
+    },
+    "freeze": {
+      "actual": 28.776041666666668,
+      "all8": 0,
+      "answer": 24.70703125,
+      "known": 23.046875,
+      "missing_output": 5.859375,
+      "obscured": 0.0,
+      "unknown": 29.6875,
+      "write_address": 52.604166666666664
+    },
+    "live": {
+      "actual": 17.838541666666668,
+      "all8": 0,
+      "answer": 21.38671875,
+      "known": 15.755208333333334,
+      "missing_output": 2.0833333333333335,
+      "obscured": 10.9375,
+      "unknown": 38.28125,
+      "write_address": 49.479166666666664
+    },
+    "separate": {
+      "actual": 18.359375,
+      "all8": 0,
+      "answer": 21.6796875,
+      "known": 17.708333333333332,
+      "missing_output": 0.6510416666666666,
+      "obscured": 17.96875,
+      "unknown": 33.59375,
+      "write_address": 52.604166666666664
+    }
+  },
+  "ended": "2026-12-14 15:00:32 UTC",
+  "familiar": {
+    "early": {
+      "actual": 85.67708333333333,
+      "all8": 4,
+      "answer": 73.33984375,
+      "known": 84.11458333333333,
+      "missing_output": 1.5625,
+      "obscured": 0.13020833333333334,
+      "unknown": 41.015625,
+      "write_address": 97.91666666666667
+    },
+    "freeze": {
+      "actual": 48.958333333333336,
+      "all8": 0,
+      "answer": 40.0390625,
+      "known": 43.75,
+      "missing_output": 5.208333333333333,
+      "obscured": 0.0,
+      "unknown": 28.90625,
+      "write_address": 52.604166666666664
+    },
+    "live": {
+      "actual": 47.65625,
+      "all8": 0,
+      "answer": 42.48046875,
+      "known": 45.833333333333336,
+      "missing_output": 1.8229166666666667,
+      "obscured": 2.8645833333333335,
+      "unknown": 32.421875,
+      "write_address": 52.083333333333336
+    },
+    "separate": {
+      "actual": 46.223958333333336,
+      "all8": 0,
+      "answer": 43.9453125,
+      "known": 44.921875,
+      "missing_output": 1.3020833333333333,
+      "obscured": 5.729166666666667,
+      "unknown": 41.015625,
+      "write_address": 52.604166666666664
+    }
+  },
+  "passed": [
+    false,
+    false,
+    true,
+    false,
+    false
+  ],
+  "run": "C2",
+  "started": "2026-12-14 15:00:20 UTC"
+}

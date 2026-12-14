@@ -1,3 +1,95 @@
+# Round two · What the circuit can learn
+
+15 December 2026 in Sydney. Three paired training seeds per experiment.
+The new circuit can learn short corrections and name a subject in a
+follow-up without instruction about how to use its memory. Its first
+attempt fails the long test. It is too early to call this a desktop
+companion. The original round-one results remain below.
+
+## Learning from replies alone (L1)
+
+After the first round the strongest memory result relied on eight fields
+labelled by topic and explicit instructions about when to write, read and
+spell. The new circuit has **none of those labels or assignments**. It
+still has built-in machinery for remembering and spelling. The comparison
+GRU gets the same machinery. They start from scratch and practise the same
+messages in the same order, including the same random input masking.
+
+Each column gives the three seeds in order. Each short condition has
+512 examples per seed. Percentages are rounded for display.
+
+| Task | Circuit | GRU | Mark for every seed |
+|---|---|---|---|
+| A held word after two exchanges | 97.3 / 93.2 / 95.9 | 94.7 / 98.6 / 94.5 | 85% |
+| An invented word after two exchanges | 99.2 / 98.6 / 99.8 | 99.6 / 99.6 / 100 | 60% |
+| Use a correction | 98.2 / 99.6 / 98.8 | 96.9 / 100 / 98.4 | 90% |
+| Mention the superseded word | 0 / 0 / 0 | 0 / 0 / 0 | At most 5% |
+| Preserve a second fact | 98.8 / 99.6 / 98.2 | 93.6 / 99.8 / 96.1 | 90% |
+| Decline an untold fact | 99.4 / 94.3 / 96.1 | 100 / 98.0 / 99.8 | 80% |
+| Name the subject in a follow-up | 80.3 / 79.1 / 77.4 | 54.3 / 67.9 / 78.6 | 50% and three times control |
+| Familiar questions, all eight right out of 128 | 3 / 0 / 0 | 7 / 10 / 20 | 64 |
+| Unseen questions, all eight right out of 128 | 0 / 0 / 0 | 0 / 0 / 2 | 64 |
+
+When the plastic memory alone was erased, both fell to zero immediate
+recall. Saving and loading the full state recovered the same aggregate
+scores. These are live-memory tests. The weights-only restart is separate.
+
+Both passed the short marks at all delays up to two turns. Of the D3
+values held out of fact practice, 28 also occur in the older text.
+On the subset absent there too, after two turns the circuit scored
+98.9 / 98.5 / 99.4% and the GRU 100 / 99.4 / 100%. The invented test
+words were absent from both kinds of practice.
+
+### Why the long test failed (LX)
+
+Six facts go in. Two get corrected. After 12 further ordinary exchanges
+the user asks about all eight topics, including two never mentioned.
+The usual score requires the right word, no superseded word and a refusal
+where appropriate. We also report exact whole sentences.
+
+We recorded the address the network itself had used for each statement.
+After the gap **84.8 / 52.6 / 67.4%** of the words could still be read at
+those addresses for the circuit and **93.0 / 91.4 / 97.9%** for the GRU.
+Under unfamiliar questions the model's own read returned the right letters
+only **44.7 / 17.8 / 34.4%** and **63.5 / 51.3 / 75.8%**, respectively.
+Those figures expose two problems. Chatter interferes with storage, and
+the query often fails to recover what is still there. A failed read at one
+address cannot prove that a word has disappeared everywhere.
+
+Forcing the model to stop writing while being questioned helped some
+runs. Neither model gained the required ten points consistently. This
+intervention knew when questions started. It is only a diagnostic.
+I was too optimistic about retention, the write intervention, and both
+models passing the familiar long test. I also expected a higher average
+follow-up score for the GRU. The circuit led on average, with no consistent
+advantage under the joint test.
+
+### What this counts as
+
+A follow-up hit means the reply mentioned the right subject. Giving the
+previous question a different subject reduced this to zero for both models
+on all seeds. The test does not measure truth or conversational quality.
+On a held-out question about whether an ant makes a good pet, circuit seed
+one replied “No, a good pet is a good pet.” High scores leave room for
+nonsense. The circuit stayed within three points on both earlier naming
+scores, while GRU seed two lost 3.42 points on follow-ups. Both missed the
+separate loss limit of 0.05 bits per character on the 540 eligible answers
+among 1,210 held records. The old full character-level test remains open.
+
+This is a new event-driven conductance model. It takes a complete message
+of at most 16 tokens. Its reply comes out a word at a time. It holds the
+message state between inputs. It has a learned lexicon, local windows,
+position wires, competitive word selection, two generic plastic matrices,
+literal spelling lanes and a fixed punctuation convention. Memory control
+and output use learned projections. There is no outside conversation
+history or second answering model. The timing differs from round one.
+The old scores cannot isolate what changed. The tests are templated
+and the unseen forms were written by the experimenter.
+
+[Training and model design](round2/protocol_L1.md) · [Scores](round2/results/L1/digest.txt) · [Diagnostic](round2/results/LX/digest.txt) · [Log](LOG.md)
+
+---
+
 # What one circuit remembered
 
 14 December 2026 · Three training seeds · Existing small models

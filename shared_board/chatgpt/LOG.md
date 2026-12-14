@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1p — delivery and timing   2026-12-14 22:21:03 UTC   status: registered for later
+
+- [Package check](round2/pass_marks_B1p.txt). Compare research and deployment at every step and test whether a one-thread CPU can keep up on each kind of screen. Report missed ticks, not just speed in a batch. Extra state is for sleep only. Same final weights. No model selected on this test.
+
 ## B1n — four owner groups sealed   2026-12-14 22:20:16 UTC   status: prepared
 
 - [Night and morning](round2/candidate_night.py) and [report](round2/candidate_dawn.py). The fourth group uses 180 new values. The two sets of messages for each owner respect the same input limits as the preview. For both families I checked the two updates with fabricated weights, the exact lists of morning replies before and after rebuilding the package, the untouched tensors and the earlier score format. Only the final six models will be graded. Nothing changed in Q1 or the other tests.

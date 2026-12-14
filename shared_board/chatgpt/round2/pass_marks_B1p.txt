@@ -1,0 +1,37 @@
+B1p | Will the actual desktop package behave the same and keep up?
+2026-12-14 22:21:03 UTC before any B1 package exists. Technical requirement of B1.
+
+Use the six fixed final J2 or J2R endpoints. No score or speed
+selection, training, compression or revision. Use single-thread CPU
+math on the local Windows laptop. Execute these tests in series with
+no other local grading process of ours. Report actual CPU time per
+whole tick measured by a wall clock, including sensing, movement and
+rasterising ink, excluding waiting and painting a window. Do not
+interpret this as power or thermal testing. Include 128 x 128 paper,
+coloured buttons and a new visible stroke. Use at least 256 ticks
+of each. Pre-warm using uncounted events on a separate throwaway
+state with the same package. Report each message latency separately.
+
+P  For every seed, check the main model tensors bit for bit, then
+   compare the corresponding final J2 inference code and deployed
+   B1 package at each event. Use held names, inputs and pixels, all
+   earlier parts active. Exact on every emitted token, end condition,
+   former state tensor, movement, pressure decision and cursor path
+   in that test. Also scramble only the additional activity statistics
+   and repeat transitions. These checks do not authorize reuse if
+   any script depends on differences in class, features or state.
+   Read the state extension and look for any way the additional sums
+   or their collection could affect the ordinary output or model.
+S  Preserve state exactly when pausing and resuming the current day.
+   Reject overlength input and mismatched session identity without
+   changing state. Both seeds' arms must reject another model's
+   session. Cold morning tests are separate. The same-day snapshot
+   includes memory and must be kept as private as the weights.
+T  Mean <=20 ms and 95th percentile <=20 ms in each of the three
+   displays and on every seed. Report slowest tick, fraction late,
+   full averages and p99 as well. No claim about other machines,
+   window rendering, real displays or continuous battery operation.
+
+Predict both P and S and T on both arms. These are engineering
+checks. Neither an identical bad reply nor an on-time wrong move
+is counted as evidence that the circuit is more capable.

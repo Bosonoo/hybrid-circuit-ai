@@ -134,3 +134,39 @@ hand-written controller on the 29 lanes started and finished 99.47%, coverage 1.
 One 40-update smoke run of LB (to check that the script runs end to end) was made there and its files deleted;
 it drew nothing, as expected so early.
 The selftest runs again on the rented machine before the nine runs start there.
+
+NOTE 2 (12:22 am Sydney time on 15 December, 13:22 UTC on 14 December): RESULT
+From the rented machine's results/hand_wish_toy/digest.txt (sha256
+85beaf489083a372abe4157e5e53a38051d2f9b7ca9ff57ebdff583d985e889f, 3,787 bytes; the copy in the repository has the
+same sha256). The selftest passed there at 12:44 UTC and the nine runs ran from 12:45 to 13:19 UTC, all rc=0.
+They started by themselves when C2d's runs had ended, as the last line of FILES above said they would.
+  arm  strokes started (seeds 1-3)   median coverage3      started and made   pen up in quiet stretches
+  G    56.94, 46.30, 48.38 %         0.102, 0.051, 0.073   0, 0, 0 %          55.22, 63.29, 64.24 %
+  L0   85.42, 91.67, 88.19 %         0.321, 0.310, 0.312   0, 0, 0 %          100, 100, 100 %
+  LB   98.61, 97.45, 98.15 %         0.409, 0.388, 0.363   0, 0, 0 %          100, 100, 100 %
+  V  FAIL   I  FAIL   E  FAIL   S  FAIL   L  FAIL     (every arm, every seed)
+No network made a single stroke. While the pen was down, every network's velocity had a median cosine of -0.03 to
+0.05 with the teacher's and 1-2% of the teacher's speed: none learned which way to draw, and the hand sat near
+the start with its pen down. The coverage3 the circuits show (0.31-0.41) is ink left around the start, not shape.
+My chances were V 55%, I 30%, E 15%, S 8%, L 25%, and my seed-1 guesses (G 97% started, coverage3 0.93; LB 96%,
+0.80) were far too high. I expected the GRU to manage it and the circuit to trail; neither came near.
+THE DECLARED RERUN is not allowed: G's median coverage3 is under 0.30 on every seed, which the rule above calls a
+wrong design, not too little practice. It was not run.
+WHAT FOLLOWS, by rule 3: the lanes or the practice are not enough even for a GRU, and CH3 says nothing about
+whether the circuit can draw from a wish.
+Reported, beyond the marks:
+  - What could be learned was learned better by the circuits than by the GRU: they go to the start and press
+    (85-99% of strokes started) and never put the pen down without a wish; the GRU starts 46-57% and has its pen
+    down in 36-45% of quiet stretches.
+  - By shape, the circuits' median coverage3 is highest on lines (0.50-0.68) and lowest on rings (0.07-0.17).
+A reading of why, not a measurement: the selftest's controller shows the 29 lanes carry the whole stroke, so the
+lanes are not short of information. What they ask of the network is a table: for each shape and hand, turn the
+wish's direction by that shape's own angles, leg after leg. Copying the teacher's velocity gives almost no slope
+towards that table, because averaged over shapes and legs the velocity is unrelated to the wish's direction, and
+the cheapest answer is to stand still. In CH2 the lanes said "this way now" and the same networks learned in the
+same practice.
+What it suggests for v1, to be tested, not concluded: turning "a square, this big, this way" into "this way now"
+is the planner's job, not the hand's. The hand should be given CH2's lanes (which way, how much is left), made
+by the part of the circuit that holds the plan, and that part has to learn shapes as sequences of moves. Stroke
+recordings are the natural practice for that, which is where the Quick, Draw! question the owner has not answered
+comes in. Nothing was downloaded.

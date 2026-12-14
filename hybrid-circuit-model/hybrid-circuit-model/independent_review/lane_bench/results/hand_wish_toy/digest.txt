@@ -1,0 +1,35 @@
+CH3 (hand_wish_toy.py; pass_marks_ch3_circuit_draw_from_wish.txt): the circuit hand draws a named shape with nothing to follow.
+V10's bench with plain shapes, without the screen: 200 streams of 1,500 ticks, bench seed 7. cov3: the wished path's share within 3 px of the ink; cov: within 1.5 px.
+
+arm seed updates trainable strokes started%   cov3    cov  acc px  stray st+made% st+fin% pen up% aim cos  speed  V  I shapes3 D0 D1 D2 D3
+G      1    1500   129,220     432    56.94  0.102  0.040   3.264  0.811     0.00    0.00   55.22   0.054  0.016  n  n       n n  n  n  n 
+G      2    1500   129,220     432    46.30  0.051  0.011   3.707  0.874     0.00    0.00   63.29   0.001  0.015  n  n       n n  n  n  n 
+G      3    1500   129,220     432    48.38  0.073  0.031   2.422  0.077     0.00    0.00   64.24   0.040  0.016  n  n       n n  n  n  n 
+L0     1    1500   130,816     432    85.42  0.321  0.163   4.853  0.866     0.00    0.00  100.00  -0.034  0.015  n  n       n n  n  n  n 
+L0     2    1500   130,816     432    91.67  0.310  0.152   5.000  0.868     0.00    0.00  100.00   0.011  0.023  n  n       n Y  n  n  n 
+L0     3    1500   130,816     432    88.19  0.312  0.148   5.005  0.866     0.00    0.00  100.00  -0.014  0.021  n  n       n n  n  n  n 
+LB     1    1500   129,256     432    98.61  0.409  0.209   4.022  0.816     0.00    0.00  100.00   0.045  0.016  n  n       n Y  n  n  n 
+LB     2    1500   129,256     432    97.45  0.388  0.185   4.490  0.849     0.00    0.00  100.00   0.051  0.016  n  n       n Y  n  n  n 
+LB     3    1500   129,256     432    98.15  0.363  0.191   4.460  0.854     0.00    0.00  100.00   0.036  0.012  n  n       n Y  n  n  n 
+
+By shape (line, arc, ring, corner, square, triangle, zigzag): median cov3, then started and made %
+  G   s1 u1500:  0.23   0.09   0.05   0.12   0.19   0.00   0.32   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+  G   s2 u1500:  0.00   0.09   0.07   0.00   0.05   0.00   0.22   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+  G   s3 u1500:  0.09   0.11   0.08   0.00   0.08   0.00   0.28   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+  L0  s1 u1500:  0.59   0.26   0.15   0.45   0.29   0.36   0.40   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+  L0  s2 u1500:  0.68   0.15   0.17   0.37   0.25   0.31   0.42   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+  L0  s3 u1500:  0.50   0.28   0.16   0.37   0.22   0.36   0.34   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+  LB  s1 u1500:  0.56   0.27   0.13   0.49   0.32   0.56   0.43   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+  LB  s2 u1500:  0.54   0.27   0.12   0.52   0.26   0.51   0.42   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+  LB  s3 u1500:  0.55   0.22   0.07   0.49   0.30   0.51   0.44   |    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+
+MARKS at 1500 updates (each on every one of seeds 1-3)
+  V   G starts 90%, median cov3 0.90, starts and makes 80%: FAIL [False, False, False]
+  G   V-conditions [False, False, False]  I-conditions [False, False, False]  every shape at 3 px [False, False, False]  strict D0-D3 [False, False, False]
+  L0  V-conditions [False, False, False]  I-conditions [False, False, False]  every shape at 3 px [False, False, False]  strict D0-D3 [False, False, False]
+  LB  V-conditions [False, False, False]  I-conditions [False, False, False]  every shape at 3 px [False, False, False]  strict D0-D3 [False, False, False]
+  I   one circuit arm draws from the wish: FAIL
+  E   every shape at 0.90 for that arm: FAIL
+  S   that arm passes V10's own D0-D3: FAIL
+  L   the better circuit arm (L0) level with G: FAIL [False, False, False]  (L0 [False, False, False], LB [False, False, False])
+  RERUN (declared): not allowed (G's median cov3 under 0.30 on a seed)

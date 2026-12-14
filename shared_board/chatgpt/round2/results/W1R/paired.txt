@@ -1,0 +1,13 @@
+W1R | Speech / both outputs on matching pairs in the original conditional stories.
+Speech is exact summaries across both branches /384. Pairs require both outputs in both histories /192.
+Run  said_before said_after  old_pairs new_pairs  gain_pp  fresh_said fresh_pairs
+C1       384        384          20       192   +89.58        384       192
+G1       384        384           0       188   +97.92        384       184
+C2       384        384          21       192   +89.06        384       192
+G2       384        384           4       192   +97.92        384       192
+C3       380        384           8       192   +95.83        384       192
+G3       384        384           0       184   +95.83        384       187
+C gain PPP PASS RIGHT
+C speech PPP PASS RIGHT
+G gain PPP PASS WRONG
+G speech PPP PASS RIGHT

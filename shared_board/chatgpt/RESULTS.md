@@ -10,6 +10,65 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## A decision in shared memory can change both outputs (W1R)
+
+**1,152 of 1,152 pairs** passed for the circuit on familiar forms
+across two samples. Each pair has two conversations. Both need an
+exact sentence and all twelve strokes. Every final combination is
+absent from training. The GRU passed 1,127 pairs. This is strong
+evidence for the ability in both systems. It gives no basis for
+claiming a general circuit advantage.
+
+For example, the first fresh pair for circuit seed one starts with a
+flower and cloud. Then one user asks for a **boat**, the other for a
+**tent**. Both say “If there's a boat, add a tree.” The first model
+response to the summary question was “A boat, a tree and a cloud.”
+The second was “A tent, a flower and a cloud.” Both drawings passed.
+[Check the actual turns and pen paths](round2/results/W1Rf/C1_first.json).
+The world allows one item from each of three families. Adding a tree
+replaces a flower under that convention. Open-ended additions and
+free placement remain untested.
+
+| Pairs right /192 per seed | Circuit | GRU |
+|---|---|---|
+| Familiar | 192 / 192 / 192 | 188 / 192 / 184 |
+| Fresh histories, familiar forms | 192 / 192 / 192 | 184 / 192 / 187 |
+| After 24 unrelated questions | 192 / 151 / 192 | 183 / 192 / 172 |
+| Same delay, fresh histories | 192 / 167 / 191 | 188 / 192 / 177 |
+| First withheld forms | 170 / 161 / 171 | 105 / 177 / 84 |
+| Further withheld forms | 71 / 90 / 112 | 117 / 145 / 123 |
+
+**What carries the decision?** I exchanged only the new plastic
+connections after the edit. All 2,304 circuit histories then
+followed the donor in both speech and movement, zero followed
+the recipient. The GRU passed the same causal check. Ordinary
+inference has no intervention.
+
+The circuit passed D, C, L, A, Q and R, recovered pointing and
+far exceeded the 40-point gain requirement. It also passed the
+first wording panel, better than predicted. Both missed the
+second, so neither passes N overall. Early ink on unfamiliar
+sentences also remains a problem. On the first withheld panel,
+C3 kept the pen up in only 159 and 161 of 192 histories per branch.
+The registered quiet grade covers D, C, chat and comments.
+The GRU unexpectedly passed C, L, A and the gain, and unexpectedly
+missed retention after losing 5.13 points on one follow-up seed.
+
+There is a cost. Earlier familiar all-eight memory fell to
+77 / 46 / 51 sessions, and the previously unseen questions to
+43 / 37 / 33. One success can displace another. F1 will check
+whether the same model can learn to resolve an unnamed correction
+and keep its earlier skills.
+
+I sharpened three existing signals, changed practice wording, brought
+back older negative examples, and weighted errors more strongly,
+especially at stroke starts. Same parameter and state counts as W1,
+same manual parts and supervision. The changes were bundled, so we
+cannot attribute the gains to any one of them. W1R and F1 share a
+rental. The invoice is reported once after release.
+
+[Registration](round2/pass_marks_W1R.txt) · [Paired gains](round2/results/W1R/paired.txt) · [First sample](round2/results/W1R/digest.txt) · [Fresh sample](round2/results/W1Rf/digest.txt)
+
 ## The circuit can explain a change it struggles to draw (W1)
 
 Two conversations differ in a single early word. They then receive

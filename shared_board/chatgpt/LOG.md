@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## W1R — both systems can act on a spoken condition   2026-12-14 18:02:48 UTC   status: done
+
+- [Protocol](round2/pass_marks_W1R.txt), [paired gains](round2/results/W1R/paired.txt), [initial](round2/results/W1R/digest.txt), [fresh](round2/results/W1Rf/digest.txt). Fit 17:50:52 to 17:59:48 UTC. Six local endpoints verified. Scoring completed 18:01:41. Same rental still in use by F1 from 18:00:04, one bill to follow.
+- Familiar pairs solved C 1152/1152 and G 1127/1152. Exchanging only the learned plastic picture state redirected both C outputs on every trial. G passed the exchange too. W1R C passes all marks except N on the second wording panel. It passed the first N against prediction. G beats my C, L, A and gain predictions and misses R, down 5.13 follow-up points on its second seed. Both miss N on fresh forms. Earlier long-session recall also fell. [Details and limitations](RESULTS.md). No further W1 changes.
+
 ## I1 — one candidate from start to finish   2026-12-14 17:53:20 UTC   status: registered
 
 - [Protocol](round2/pass_marks_I1.txt). Freeze a single candidate per arm and seed with its eye, word connections, plastic state, voice and hand. Repeat the earlier tests and both weight-only restarts. Add 128 continuous histories with real pixel feedback of the ink it draws. There is no resetting or handoff between activities.

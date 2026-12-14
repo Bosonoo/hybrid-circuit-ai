@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## J1 — simulator and practice frozen   2026-12-14 15:40:14 UTC   status: running
+
+- [Marks](round2/pass_marks_J1.txt). [Model](round2/joint.py). [Lessons](round2/scenes.py). [Closed-loop tests](round2/world.py). Paired updates on 32 single or blank screens, plus 64 other situations per joint update. Grouped four-message histories, velocity and stay/go under perturbations for 20 ticks, loss on the final reply. One held state, no cues about task or which disk to choose. Three coloured disks of radius 2 or 3. Training centres odd, held centres even. Six unpractised requests using known words, 384 trials per condition. In 96 continuous sessions keep the hand and internal state through 21 prompts including 12 actions.
+- The new recurrent cells see both the original language output context and a sum of the same input embeddings. The hand sees an internal competitive centre of activity, mass, request strength and current position. The world gives no positions of spots. The original speech parameters stay fixed. Vision can still change the reply. Blank intervals for the speech tests carry no hand-to-speech path. [Checks](round2/jointcheck.py) passed for stream equivalence, gradient flow, paired inputs, size and split. Local runs after this push. No new charge.
+
 ## J1 — can a single model use conversation and vision to move?   2026-12-14 15:32:36 UTC   status: registered
 
 - [Marks and predictions](round2/pass_marks_J1.txt). A matched GRU for both motor-only and joint models. All three seeds. On generated screens a spot must be reached and held from raw pixels. A name or a corrected fact selects one of three spots. Also ask about the picture, talk without moving and shuffle the signal to the hand.

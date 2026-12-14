@@ -10,6 +10,57 @@ model sometimes moves when it should stay still and loses ground on
 long conversations. Unfamiliar statements are still hard. The small
 circuit that tracked swaps is a separate experiment.
 
+## Keeping a correction and explaining it can come apart (F1)
+
+Two facts, then a question. The next message changes something
+without naming the topic. It is identical in the two histories.
+We check the acknowledgement, an unnamed repeat, and the two
+facts after ordinary chat. All four must be exact in both histories.
+
+| Both histories correct out of 224 | Circuit | GRU |
+|---|---|---|
+| Familiar wording | 118 / 165 / 130 | 142 / 212 / 198 |
+| New wording | 12 / 44 / 7 | 52 / 105 / 133 |
+| 24 interruptions | 92 / 139 / 118 | 136 / 209 / 191 |
+
+**A revealing mistake.** The first circuit heard a teacher's name
+then a cat's. After a question about the teacher the user said
+“Actually, it's Gevarene.” The circuit replied “Okay, your cat's
+name is Gevarene.” It then correctly answered that Gevarene was the
+teacher and Cisuwizu the cat. This circuit got 448 of 448 explicit
+checks of the changed fact right, yet only 370 immediate
+acknowledgements. [First pair on every panel](round2/results/F1/C1_follow_first.json).
+
+Swapping only the main feedback voltages redirected the next two
+answers together 320, 387 and 322 times in 448 circuit trials, and
+351, 432 and 418 for the GRU. The registered inference also requires
+success before the swap. Only one circuit and two GRUs qualified.
+
+**Both pass short and long recall and the earlier talk test.**
+Circuit sessions with all eight facts right were 101 / 115 / 120
+of 128 on familiar forms and 79 / 94 / 89 with new statements and
+questions. GRU scores were 120 / 125 / 126 and 120 / 119 / 113.
+Both methods exceeded my long recall forecast. Different withheld
+forms from an older panel still hurt, with only 54 / 49 / 54
+for the circuit and 79 / 53 / 103 for the GRU. The circuit named
+the earlier topic 75–81% of the time but repeated the corpus's
+exact follow-up answer only 13–18 times out of 234. The latter is
+a strict string comparison with sometimes faulty answers.
+
+Both methods missed the complete exchange and previous skill
+requirements. I overpredicted familiar replies and voltage transfer
+for the circuit, familiar and delayed replies for the GRU. All six
+still drew the 192 held pictures requested in one sentence, but
+three never acknowledged them correctly. Conditional drawing also
+declined. Circuit seed two could name a coloured spot on just
+161/384 screens. A change to language weights alone can hurt action.
+
+[Speech, every control and forecast](round2/results/F1/dialogue.txt) ·
+[Retained skills](round2/results/F1/digest.txt) ·
+[Plan](round2/pass_marks_F1.txt). Same W1R model, hand-designed
+language practice and word loss alone, no reference, storage or
+spelling labels, no history outside the model.
+
 ## A decision in shared memory can change both outputs (W1R)
 
 **1,152 of 1,152 pairs** passed for the circuit on familiar forms

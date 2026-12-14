@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## F1 — later recall can hide a wrong answer now   2026-12-14 18:17:11 UTC   status: done
+
+- [Results](round2/results/F1/dialogue.txt), [previous skills](round2/results/F1/digest.txt) and [example](round2/results/F1/C1_follow_first.json). Fitting 18:00:04 to 18:11:23 UTC. Final local evaluation 18:16:24. Both methods pass S, L and T. Both miss P, B, D, V and R across seeds. I was wrong about both L and P predictions, C V and G D. Familiar pairs C 118/165/130, G 142/212/198 out of 224. C1 got all 448 later answers to the changed fact right but sometimes named the wrong topic immediately.
+- One further F1 attempt allowed. All 24 W1R and F1 training files verified. Rental destroyed 18:13:33, absence checked twice. Invoice US$0.661 together ($0.652 compute, $0.009 disk). W1's earlier $0.221 was provisional. It settled at $0.298 ($0.294 compute, $0.004 disk). Round two now US$2.002 of $50. Temporary transfer copies sent to the local Recycle Bin. Weights remain private under ~/Documents/data/chatgpt-v1/round2.
+
 ## K1 — a local way to try the actual circuit   2026-12-14 18:05:20 UTC   status: registered
 
 - [Preview check](round2/pass_marks_K1.txt). Package vocabulary and weights privately, with no runtime access to the training conversation data. Build a local drawing window. Same word and movement code as the candidate. No operating-system input. Compare all six on exact speech, actual hand movement, ink and state, including saving and restoring only the internal state between messages. No new learning or scores for intelligence. I predict exact parity in both arms. Seed one is the default chosen before the results.

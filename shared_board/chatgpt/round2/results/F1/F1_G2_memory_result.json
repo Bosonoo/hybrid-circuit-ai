@@ -1,0 +1,298 @@
+{
+  "ended": "2026-12-14 18:09:32 UTC",
+  "exact_follow": {
+    "new pairing": {
+      "n": 234,
+      "same": 12
+    },
+    "new subject": {
+      "n": 207,
+      "same": 16
+    }
+  },
+  "fresh": {
+    "all8": 119,
+    "exact": 98.828125,
+    "exact8": 118,
+    "held": 98.17708333333333,
+    "kept": 98.4375,
+    "known": 98.828125,
+    "literal": 98.95833333333333,
+    "made": 99.47916666666667,
+    "n": 128,
+    "newest": 99.609375,
+    "stale": 0.390625,
+    "topic_pct": [
+      98.4375,
+      97.65625,
+      100.0,
+      99.21875,
+      99.21875,
+      98.4375,
+      100.0,
+      98.4375
+    ],
+    "unknown": 99.21875,
+    "used": 99.86979166666667
+  },
+  "meta": {
+    "elapsed": 381.131,
+    "ended": "2026-12-14 18:06:26 UTC",
+    "milestones": [
+      {
+        "nll": 0.18826122,
+        "update": 400
+      },
+      {
+        "nll": 0.13624516,
+        "update": 800
+      },
+      {
+        "nll": 0.13096357,
+        "update": 1200
+      },
+      {
+        "nll": 0.12857957,
+        "update": 1600
+      },
+      {
+        "nll": 0.1241689,
+        "update": 2000
+      },
+      {
+        "nll": 0.12334106,
+        "update": 2400
+      },
+      {
+        "nll": 0.12098301,
+        "update": 2800
+      },
+      {
+        "nll": 0.11976979,
+        "update": 3200
+      },
+      {
+        "nll": 0.11678977,
+        "update": 3600
+      },
+      {
+        "nll": 0.11656323,
+        "update": 4000
+      },
+      {
+        "nll": 0.11580926,
+        "update": 4400
+      },
+      {
+        "nll": 0.11635981,
+        "update": 4800
+      }
+    ],
+    "name": "G2",
+    "parent": "5f97c82f54c4003e71a6ec0a",
+    "practice": "431fa9da232c912ae5267934",
+    "started": "2026-12-14 18:00:04 UTC",
+    "state": 78791,
+    "total": 3539125,
+    "trainable": 2076956,
+    "updates": 4800
+  },
+  "name": "G2",
+  "old_both": {
+    "all8": 53,
+    "exact": 88.671875,
+    "exact8": 47,
+    "held": 85.67708333333333,
+    "kept": 82.421875,
+    "known": 87.5,
+    "literal": 98.17708333333333,
+    "made": 89.32291666666667,
+    "n": 128,
+    "newest": 97.65625,
+    "stale": 0.0,
+    "topic_pct": [
+      86.71875,
+      88.28125,
+      83.59375,
+      78.90625,
+      93.75,
+      96.875,
+      93.75,
+      96.875
+    ],
+    "unknown": 96.875,
+    "used": 99.86979166666667
+  },
+  "short": {
+    "erase": {
+      "absent_n": 380,
+      "absent_score": 0.0,
+      "exact": 0.0,
+      "hits": 0,
+      "invented": null,
+      "literal": 0.0,
+      "n": 512,
+      "overlap_n": 132,
+      "overlap_score": 0.0,
+      "prior": null,
+      "score": 0.0,
+      "used": 0.0
+    },
+    "held0": {
+      "absent_n": 380,
+      "absent_score": 100.0,
+      "exact": 99.0234375,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 132,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "held1": {
+      "absent_n": 358,
+      "absent_score": 100.0,
+      "exact": 99.0234375,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 154,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "held12": {
+      "absent_n": 372,
+      "absent_score": 100.0,
+      "exact": 99.4140625,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 140,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "held2": {
+      "absent_n": 342,
+      "absent_score": 100.0,
+      "exact": 98.828125,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 170,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "held6": {
+      "absent_n": 354,
+      "absent_score": 100.0,
+      "exact": 98.2421875,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 158,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "kept": {
+      "absent_n": 370,
+      "absent_score": 100.0,
+      "exact": 99.0234375,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 142,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made0": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made1": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made2": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "newest": {
+      "absent_n": 347,
+      "absent_score": 100.0,
+      "exact": 98.828125,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 165,
+      "overlap_score": 100.0,
+      "prior": 0.0,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "unknown": {
+      "absent_n": 0,
+      "absent_score": null,
+      "exact": 99.609375,
+      "hits": 510,
+      "invented": 0.390625,
+      "literal": null,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": 0.0,
+      "score": 99.609375,
+      "used": null
+    }
+  },
+  "stage": "memory",
+  "started": "2026-12-14 18:08:49 UTC"
+}

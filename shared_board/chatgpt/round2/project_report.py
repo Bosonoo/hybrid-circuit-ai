@@ -111,7 +111,8 @@ def verify(export=False,prefix="W1",expect=EXPECT,steps=4800,retain_from=None):
         lines.append(f"{name}   {b['new']['whole']:3d}  {b['new']['ack']:3d}  {b['ordinary']['up']:3d}     {b['statements']['up']:3d}  "
                      f"{s['chat']['M2']:6.2f} {s['chat']['T1']:6.2f}         {s['familiar']['all8']:3d}       {s['blind']['all8']:3d}            "
                      +" ".join(f"{v:+.2f}" for v in delta))
-    lines.append("")
+    if expect:
+        lines.append("")
     for arm,pred in expect.items():
         for k,val in pred.items():
             ok = [out[arm+i][0][k] for i in "123"]

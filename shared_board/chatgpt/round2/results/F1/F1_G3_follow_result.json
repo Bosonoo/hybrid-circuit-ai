@@ -1,0 +1,134 @@
+{
+  "B": {
+    "anchor": 448,
+    "both": 319,
+    "changed": 415,
+    "complete7": 301,
+    "correction": 446,
+    "finished": 448,
+    "first": 448,
+    "last4": 306,
+    "n": 448,
+    "no_ink": 442,
+    "other": 448,
+    "pairs": 133,
+    "repeat": 321,
+    "second": 442
+  },
+  "D": {
+    "anchor": 448,
+    "both": 410,
+    "changed": 447,
+    "complete7": 407,
+    "correction": 410,
+    "finished": 448,
+    "first": 448,
+    "last4": 407,
+    "n": 448,
+    "no_ink": 424,
+    "other": 446,
+    "pairs": 191,
+    "repeat": 448,
+    "second": 448
+  },
+  "P": {
+    "anchor": 448,
+    "both": 417,
+    "changed": 448,
+    "complete7": 415,
+    "correction": 417,
+    "finished": 448,
+    "first": 446,
+    "last4": 417,
+    "n": 448,
+    "no_ink": 425,
+    "other": 448,
+    "pairs": 198,
+    "repeat": 448,
+    "second": 448
+  },
+  "V": {
+    "anchor": 448,
+    "both": 418,
+    "changed": 448,
+    "complete7": 416,
+    "correction": 418,
+    "finished": 448,
+    "first": 446,
+    "last4": 418,
+    "n": 448,
+    "no_ink": 425,
+    "original": 0,
+    "other": 448,
+    "pairs": 199,
+    "repeat": 448,
+    "second": 448
+  },
+  "ended": "2026-12-14 18:08:43 UTC",
+  "meta": {
+    "elapsed": 378.957,
+    "ended": "2026-12-14 18:06:24 UTC",
+    "milestones": [
+      {
+        "nll": 0.17485188,
+        "update": 400
+      },
+      {
+        "nll": 0.13229211,
+        "update": 800
+      },
+      {
+        "nll": 0.12800753,
+        "update": 1200
+      },
+      {
+        "nll": 0.12435728,
+        "update": 1600
+      },
+      {
+        "nll": 0.12190197,
+        "update": 2000
+      },
+      {
+        "nll": 0.1192535,
+        "update": 2400
+      },
+      {
+        "nll": 0.11772521,
+        "update": 2800
+      },
+      {
+        "nll": 0.11577398,
+        "update": 3200
+      },
+      {
+        "nll": 0.11474882,
+        "update": 3600
+      },
+      {
+        "nll": 0.11362814,
+        "update": 4000
+      },
+      {
+        "nll": 0.1127236,
+        "update": 4400
+      },
+      {
+        "nll": 0.11266728,
+        "update": 4800
+      }
+    ],
+    "name": "G3",
+    "parent": "c8675c140a45558f19cbb5db",
+    "practice": "ed0f68ba0f2eef31792f3803",
+    "started": "2026-12-14 18:00:04 UTC",
+    "state": 78791,
+    "total": 3539125,
+    "trainable": 2076956,
+    "updates": 4800
+  },
+  "name": "G3",
+  "panels": "8d4b83950ec54e4757c5cadb",
+  "stage": "follow",
+  "started": "2026-12-14 18:08:39 UTC"
+}

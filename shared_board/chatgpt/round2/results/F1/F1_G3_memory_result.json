@@ -1,0 +1,298 @@
+{
+  "ended": "2026-12-14 18:10:29 UTC",
+  "exact_follow": {
+    "new pairing": {
+      "n": 234,
+      "same": 13
+    },
+    "new subject": {
+      "n": 207,
+      "same": 12
+    }
+  },
+  "fresh": {
+    "all8": 113,
+    "exact": 98.53515625,
+    "exact8": 113,
+    "held": 96.875,
+    "kept": 97.8515625,
+    "known": 98.17708333333333,
+    "literal": 98.828125,
+    "made": 99.47916666666667,
+    "n": 128,
+    "newest": 98.828125,
+    "stale": 0.0,
+    "topic_pct": [
+      97.65625,
+      97.65625,
+      100.0,
+      98.4375,
+      100.0,
+      98.4375,
+      96.09375,
+      100.0
+    ],
+    "unknown": 99.609375,
+    "used": 99.73958333333333
+  },
+  "meta": {
+    "elapsed": 378.957,
+    "ended": "2026-12-14 18:06:24 UTC",
+    "milestones": [
+      {
+        "nll": 0.17485188,
+        "update": 400
+      },
+      {
+        "nll": 0.13229211,
+        "update": 800
+      },
+      {
+        "nll": 0.12800753,
+        "update": 1200
+      },
+      {
+        "nll": 0.12435728,
+        "update": 1600
+      },
+      {
+        "nll": 0.12190197,
+        "update": 2000
+      },
+      {
+        "nll": 0.1192535,
+        "update": 2400
+      },
+      {
+        "nll": 0.11772521,
+        "update": 2800
+      },
+      {
+        "nll": 0.11577398,
+        "update": 3200
+      },
+      {
+        "nll": 0.11474882,
+        "update": 3600
+      },
+      {
+        "nll": 0.11362814,
+        "update": 4000
+      },
+      {
+        "nll": 0.1127236,
+        "update": 4400
+      },
+      {
+        "nll": 0.11266728,
+        "update": 4800
+      }
+    ],
+    "name": "G3",
+    "parent": "c8675c140a45558f19cbb5db",
+    "practice": "ed0f68ba0f2eef31792f3803",
+    "started": "2026-12-14 18:00:04 UTC",
+    "state": 78791,
+    "total": 3539125,
+    "trainable": 2076956,
+    "updates": 4800
+  },
+  "name": "G3",
+  "old_both": {
+    "all8": 103,
+    "exact": 97.16796875,
+    "exact8": 102,
+    "held": 95.05208333333333,
+    "kept": 99.0234375,
+    "known": 96.74479166666667,
+    "literal": 98.828125,
+    "made": 98.4375,
+    "n": 128,
+    "newest": 92.1875,
+    "stale": 0.0,
+    "topic_pct": [
+      99.21875,
+      96.875,
+      98.4375,
+      99.21875,
+      99.21875,
+      96.875,
+      89.84375,
+      98.4375
+    ],
+    "unknown": 98.828125,
+    "used": 99.73958333333333
+  },
+  "short": {
+    "erase": {
+      "absent_n": 371,
+      "absent_score": 0.0,
+      "exact": 0.0,
+      "hits": 0,
+      "invented": null,
+      "literal": 0.0,
+      "n": 512,
+      "overlap_n": 141,
+      "overlap_score": 0.0,
+      "prior": null,
+      "score": 0.0,
+      "used": 0.0
+    },
+    "held0": {
+      "absent_n": 371,
+      "absent_score": 100.0,
+      "exact": 99.21875,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 141,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "held1": {
+      "absent_n": 360,
+      "absent_score": 100.0,
+      "exact": 98.828125,
+      "hits": 511,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 152,
+      "overlap_score": 99.34210526315789,
+      "prior": null,
+      "score": 99.8046875,
+      "used": 99.8046875
+    },
+    "held12": {
+      "absent_n": 375,
+      "absent_score": 100.0,
+      "exact": 98.6328125,
+      "hits": 508,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 137,
+      "overlap_score": 97.08029197080292,
+      "prior": null,
+      "score": 99.21875,
+      "used": 99.21875
+    },
+    "held2": {
+      "absent_n": 362,
+      "absent_score": 100.0,
+      "exact": 98.4375,
+      "hits": 506,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 150,
+      "overlap_score": 96.0,
+      "prior": null,
+      "score": 98.828125,
+      "used": 98.828125
+    },
+    "held6": {
+      "absent_n": 380,
+      "absent_score": 100.0,
+      "exact": 98.6328125,
+      "hits": 507,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 132,
+      "overlap_score": 96.21212121212122,
+      "prior": null,
+      "score": 99.0234375,
+      "used": 99.0234375
+    },
+    "kept": {
+      "absent_n": 358,
+      "absent_score": 100.0,
+      "exact": 99.21875,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 154,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made0": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made1": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made2": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "newest": {
+      "absent_n": 360,
+      "absent_score": 100.0,
+      "exact": 99.4140625,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 152,
+      "overlap_score": 100.0,
+      "prior": 0.0,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "unknown": {
+      "absent_n": 0,
+      "absent_score": null,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": 0.0,
+      "literal": null,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": 0.0,
+      "score": 100.0,
+      "used": null
+    }
+  },
+  "stage": "memory",
+  "started": "2026-12-14 18:09:46 UTC"
+}

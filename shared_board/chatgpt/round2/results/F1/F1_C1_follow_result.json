@@ -1,0 +1,134 @@
+{
+  "B": {
+    "anchor": 447,
+    "both": 107,
+    "changed": 298,
+    "complete7": 97,
+    "correction": 259,
+    "finished": 448,
+    "first": 448,
+    "last4": 98,
+    "n": 448,
+    "no_ink": 435,
+    "other": 426,
+    "pairs": 12,
+    "repeat": 144,
+    "second": 444
+  },
+  "D": {
+    "anchor": 448,
+    "both": 312,
+    "changed": 420,
+    "complete7": 281,
+    "correction": 355,
+    "finished": 448,
+    "first": 448,
+    "last4": 281,
+    "n": 448,
+    "no_ink": 426,
+    "other": 434,
+    "pairs": 92,
+    "repeat": 391,
+    "second": 448
+  },
+  "P": {
+    "anchor": 448,
+    "both": 321,
+    "changed": 448,
+    "complete7": 318,
+    "correction": 370,
+    "finished": 448,
+    "first": 448,
+    "last4": 318,
+    "n": 448,
+    "no_ink": 433,
+    "other": 443,
+    "pairs": 118,
+    "repeat": 384,
+    "second": 448
+  },
+  "V": {
+    "anchor": 448,
+    "both": 320,
+    "changed": 448,
+    "complete7": 317,
+    "correction": 369,
+    "finished": 448,
+    "first": 448,
+    "last4": 317,
+    "n": 448,
+    "no_ink": 433,
+    "original": 2,
+    "other": 443,
+    "pairs": 117,
+    "repeat": 384,
+    "second": 448
+  },
+  "ended": "2026-12-14 18:13:54 UTC",
+  "meta": {
+    "elapsed": 622.563,
+    "ended": "2026-12-14 18:10:27 UTC",
+    "milestones": [
+      {
+        "nll": 0.2511087,
+        "update": 400
+      },
+      {
+        "nll": 0.19613621,
+        "update": 800
+      },
+      {
+        "nll": 0.1875919,
+        "update": 1200
+      },
+      {
+        "nll": 0.1810169,
+        "update": 1600
+      },
+      {
+        "nll": 0.17395136,
+        "update": 2000
+      },
+      {
+        "nll": 0.17138926,
+        "update": 2400
+      },
+      {
+        "nll": 0.1664592,
+        "update": 2800
+      },
+      {
+        "nll": 0.16495644,
+        "update": 3200
+      },
+      {
+        "nll": 0.16159294,
+        "update": 3600
+      },
+      {
+        "nll": 0.15987219,
+        "update": 4000
+      },
+      {
+        "nll": 0.15768611,
+        "update": 4400
+      },
+      {
+        "nll": 0.1574618,
+        "update": 4800
+      }
+    ],
+    "name": "C1",
+    "parent": "85270763553f693aae81a9bb",
+    "practice": "9592106f1a58d1e45092c65f",
+    "started": "2026-12-14 18:00:04 UTC",
+    "state": 78950,
+    "total": 3570548,
+    "trainable": 2077052,
+    "updates": 4800
+  },
+  "name": "C1",
+  "panels": "ab5414c372a8e6a42c942525",
+  "stage": "follow",
+  "started": "2026-12-14 18:13:50 UTC"
+}

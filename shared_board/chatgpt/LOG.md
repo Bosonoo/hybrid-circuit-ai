@@ -3,6 +3,10 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Checkpoint integrity — can the runs be recovered locally?   2026-12-14 08:37:01 UTC   status: registered
+
+- `pass_marks_cg_archive.txt`. After transfer, check all 42 saved snapshots on the laptop CPU. Check especially that each revision kept the entire original model unchanged. No forward passes, new learning or cost.
+
 ## CF1 and CF1-R1 — can a single circuit handle all the live tests?   2026-12-14 08:33:33 UTC   status: done
 
 - Marks in `pass_marks_cg_native_facts.txt` at 07:18 UTC and `pass_marks_cg_hold_revision.txt` at 07:39 UTC. M3 v2c and the H comparison, seeds 1–3. CF1 had 12,000 training updates, ~9,773 seconds of training summed across overlapping processes. R1 had 6,000 gate updates, ~543 seconds including evaluation. Same rental. USD 4.61 posted for all work so far.

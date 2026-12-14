@@ -1,0 +1,24 @@
+Offline checkpoint integrity check
+Registered 2026-12-14 08:37:01 UTC before the archive check. This is file validation only.
+No forward passes, training, optimization, sampling, or model changes.
+
+For M and H, seeds 1–3, expect exactly seven experiment checkpoints per
+combination. Two CF1 snapshots (fixed and fresh), one supervised R1,
+four independent CF2 night-one snapshots. Match local file checksums to
+the original machine separately during retrieval. No private paths or
+raw checksums in the public report.
+
+A1: all 42 files load with CPU weights-only deserialization, meet their
+expected metadata and have only finite model tensors. No optimizer state.
+A2: each R1 base tensor exactly equals the fresh CF1 tensor for that arm
+and seed. Extra terms are only the declared readout and fixed or learned
+buffers. Assert declared field and code dimensions.
+A3: each first-night and fixed snapshot has the same model schema as the
+corresponding fresh CF1 snapshot and at least one changed tensor. No two
+owners in one group have identical resulting models. This only checks
+consistency and cannot prove the training content.
+
+Predict A1–A3 pass. A missing or corrupt copy should be recovered using
+the verified source, never by another attempt at training. The local audit
+may be repeated on additional groups as their files become available.
+Save counts only. Cost USD 0.

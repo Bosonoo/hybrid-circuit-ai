@@ -214,7 +214,7 @@ to 17,608 s of practice each. The marks below were worked out from the digest by
 My chances were V 75% (PIX) and 60% (PIXF), P1 15%, P2 45%, P3 75%, P4 40%. Seed 1's V2, my guesses against the
 result: PIX G 87 / 92.25, L0 83 / 92.53, LB 85 / 92.69; PIXF G 88 / 97.48, LB 60 / 98.57, LBH 82 / 98.60. Every
 guess was too low, the one for LB on PIXF by 39 points. P1, the mark I gave 15%, passed three ways.
-T-7 (reported): within 0.6 points of T-E50 for every arm and seed. Reach time 560-660 ms in the median. Targets
+T-7 (reported): within 0.7 points of T-E50 on V2 for every arm and seed (the widest gap is 0.63). Reach time 560-660 ms in the median. Targets
 already on the screen at power-on are reached 0% of the time by every arm but one (PIXF's GRU on seed 1: 1.26%),
 as selftest 3 foretold. PIXF's GRU on seed 1 moves in 15% of quiet stretches; no circuit arm does.
 WHAT FOLLOWS, by the rules fixed above:

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## JX — paired intervention code ready   2026-12-14 16:03:25 UTC   status: queued
+
+- [Code](round2/handover.py) and [marks](round2/pass_marks_JX.txt). Both histories start with the third colour, then each changes to a different one. New ordinary questions interrupt both histories. All three possible colours are on every screen. A reach needs ten consecutive ticks within 1.5 px at the end. Runs locally after J1R.
+
 ## JX — does the same fact drive speech and movement?   2026-12-14 16:02:02 UTC   status: registered
 
 - [Pass marks and predictions](round2/pass_marks_JX.txt). During J1R, before this diagnostic. Each of its six endpoints gets paired corrected facts, the same interruptions, and either a question or a reach. Transfer only one part of the state from its paired example. See which part changes what the model says and where its hand goes.

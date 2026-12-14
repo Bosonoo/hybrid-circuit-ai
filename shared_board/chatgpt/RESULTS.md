@@ -10,6 +10,53 @@ has cleared every requirement for the desktop companion. Try the
 files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 
+## The older answers were still there (TH, first two stages)
+
+**The model still had the old skill. A new signal interfered with
+what it said.** I asked the original 234 follow-ups and made 327
+more pairs. In each pair I changed the animal, object or other topic
+in the opening sentence and kept the follow-up identical. Then I
+measured the signal entering the speaker and removed only the share
+coming from the new word associations. The model kept the same state.
+
+Every earlier answer came back word for word, including the errors.
+That held on all 888 questions on all three circuits and all three
+GRUs. This was a diagnostic intervention. The normal model still has
+the interference. None of the three circuits gave the new input even
+half the weight on any of the new paired follow-ups. A smaller share
+was enough to change many answers.
+
+The first circuit went from 158 pairs correct to 13 after the new
+lessons. Removing the signal brought it back to 158. Here is the first
+pair. Both follow-ups were “Can it swim?”
+
+| Opening topic | Ordinary answer after H1R | Same state without the new speech signal |
+|---|---|---|
+| Llama | Yes, a mammal can swim. | Yes, a llama can swim. |
+| Wolf | No, a young cannot swim. | A wolf is a strong animal that can swim, but not a fish. |
+
+I was wrong about how the older circuit remembered the subject. I
+expected the language voltages to carry it. Swapping them between
+the two histories barely changed the counts. Swapping just the two
+plastic language matrices took the first circuit from **398 to one**
+correct subject in 654 replies. It used the other history's subject
+393 times. Across seeds, the original circuit managed 398, 439 and
+326 correct, against 270, 363 and 342 for the GRU. Neither cleared
+the overall threshold. I predicted a circuit pass on S and V. Both
+missed. Only the second circuit passed S and M individually. The
+other group predictions for these two stages held.
+
+The test gives credit for naming the subject, finishing the sentence
+and omitting the other subject. It says little about factual accuracy.
+For example, the old beaver answer was “A beavers has 6 legs.”
+Restoring that sentence counts for the intervention and would be a
+bad answer to the user. These 109 topic pairs use three new openings
+each. They are repeated measurements. Q1 is the final planned stage.
+
+[Paired counts and comparisons](round2/checks/THb/digest.txt) ·
+[Unselected examples](round2/checks/THb/TH_H1R_C1_examples.json) ·
+[Registered marks](round2/pass_marks_TH.txt).
+
 ## The way it stores clues can do some of the work (HP)
 
 **Two circuits trained on the same kind of problem found very different

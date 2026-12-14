@@ -1,0 +1,294 @@
+{
+  "old": [
+    {
+      "ask": "Where does an ant live?",
+      "first": "An ant lives in a big, cozy ant hill.",
+      "follow": "Is it a good pet?",
+      "outputs": {
+        "live": [
+          "Yes, an ant is a good pet.",
+          true
+        ],
+        "live_remove": [
+          "Yes, an ant is a good pet.",
+          true
+        ]
+      },
+      "reference": "Yes, an ant is a good pet.",
+      "topic": [
+        "ant",
+        "ants"
+      ]
+    },
+    {
+      "ask": "Where does a bat live?",
+      "first": "A bat lives in a cave.",
+      "follow": "How big is it?",
+      "outputs": {
+        "live": [
+          "A mango is about the size of a small grape.",
+          true
+        ],
+        "live_remove": [
+          "A bat is about the size of a small grape.",
+          true
+        ]
+      },
+      "reference": "A bat is about 10-12 inches long.",
+      "topic": [
+        "bat",
+        "bats"
+      ]
+    },
+    {
+      "ask": "How many legs does a bear have?",
+      "first": "Bears have 4 legs.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "live": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "live_remove": [
+          "Yes, a bear can swim!",
+          true
+        ]
+      },
+      "reference": "Yes, a bear can swim.",
+      "topic": [
+        "bear",
+        "bears"
+      ]
+    },
+    {
+      "ask": "Tell me about beavers.",
+      "first": "A globe is a container that comes from a place called Theobroma cacao.",
+      "follow": "How many legs does it have?",
+      "outputs": {
+        "live": [
+          "A hose has two legs.",
+          true
+        ],
+        "live_remove": [
+          "A beave has four legs.",
+          true
+        ]
+      },
+      "reference": "A beaver has 4 legs.",
+      "topic": [
+        "beaver",
+        "beavers"
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "ask": "Let's talk about the llama.",
+      "first": "The llama is a place where people go to live and the sun.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "association": [
+          "Yes, but it's a good water source that can catch fish and some some some other animals.",
+          true
+        ],
+        "association_remove": [
+          "Yes, a llama can swim.",
+          true
+        ],
+        "intention": [
+          "Yes, but it's a good water source that can catch fish and some some some other animals.",
+          true
+        ],
+        "intention_remove": [
+          "Yes, a llama can swim.",
+          true
+        ],
+        "live": [
+          "Yes, but it's a good water source that can catch fish and some some some other animals.",
+          true
+        ],
+        "live_remove": [
+          "Yes, a llama can swim.",
+          true
+        ],
+        "matrix": [
+          "Yes, a cranberry sauce, but it has a lot of practice.",
+          true
+        ],
+        "matrix_remove": [
+          "Yes, a wolf is a mammal that can swim.",
+          true
+        ],
+        "voltage": [
+          "Yes, but it's a good water source that can catch fish and some some some other animals.",
+          true
+        ],
+        "voltage_remove": [
+          "Yes, a llama can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a llama can swim.",
+      "topic": [
+        "llama",
+        "llamas"
+      ]
+    },
+    {
+      "ask": "Let's talk about the wolf.",
+      "first": "The wolf is a place where people go to play music.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "association": [
+          "Yes, a cranberry sauce, but it has a lot of practice.",
+          true
+        ],
+        "association_remove": [
+          "Yes, a wolf is a mammal that can swim.",
+          true
+        ],
+        "intention": [
+          "Yes, a cranberry sauce, but it has a lot of practice.",
+          true
+        ],
+        "intention_remove": [
+          "Yes, a wolf is a mammal and not a mammal.",
+          true
+        ],
+        "live": [
+          "Yes, a cranberry sauce, but it has a lot of practice.",
+          true
+        ],
+        "live_remove": [
+          "Yes, a wolf is a mammal that can swim.",
+          true
+        ],
+        "matrix": [
+          "Yes, but it's a good water source that can catch fish and some some some other animals.",
+          true
+        ],
+        "matrix_remove": [
+          "Yes, a llama can swim.",
+          true
+        ],
+        "voltage": [
+          "Yes, a cranberry sauce, but it has a lot of practice.",
+          true
+        ],
+        "voltage_remove": [
+          "Yes, a wolf is a mammal that can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a wolf can swim.",
+      "topic": [
+        "wolf",
+        "wolfs"
+      ]
+    },
+    {
+      "ask": "Let's talk about the bear.",
+      "first": "Okay, a bear is a person who breathe.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "association": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "association_remove": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "intention": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "intention_remove": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "live": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "live_remove": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "matrix": [
+          "Yes, a great can swim!",
+          true
+        ],
+        "matrix_remove": [
+          "Yes, a monkey can swim!",
+          true
+        ],
+        "voltage": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "voltage_remove": [
+          "Yes, a bear can swim!",
+          true
+        ]
+      },
+      "reference": "Yes, a bear can swim.",
+      "topic": [
+        "bear",
+        "bears"
+      ]
+    },
+    {
+      "ask": "Let's talk about the monkey.",
+      "first": "The monkey is a special place where people go to sleep.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "association": [
+          "Yes, a great can swim!",
+          true
+        ],
+        "association_remove": [
+          "Yes, a monkey can swim!",
+          true
+        ],
+        "intention": [
+          "Yes, a great can swim!",
+          true
+        ],
+        "intention_remove": [
+          "Yes, a monkey can swim!",
+          true
+        ],
+        "live": [
+          "Yes, a great can swim!",
+          true
+        ],
+        "live_remove": [
+          "Yes, a monkey can swim!",
+          true
+        ],
+        "matrix": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "matrix_remove": [
+          "Yes, a bear can swim!",
+          true
+        ],
+        "voltage": [
+          "Yes, a great can swim!",
+          true
+        ],
+        "voltage_remove": [
+          "Yes, a monkey can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a monkey can swim.",
+      "topic": [
+        "monkey",
+        "monkeys"
+      ]
+    }
+  ]
+}

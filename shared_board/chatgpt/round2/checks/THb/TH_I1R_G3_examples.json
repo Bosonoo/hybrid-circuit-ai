@@ -1,0 +1,182 @@
+{
+  "old": [
+    {
+      "ask": "Where does an ant live?",
+      "first": "An ant lives in a big, cozy ant hill.",
+      "follow": "Is it a good pet?",
+      "outputs": {
+        "live": [
+          "Yes, an ant is a great pet.",
+          true
+        ]
+      },
+      "reference": "Yes, an ant is a good pet.",
+      "topic": [
+        "ant",
+        "ants"
+      ]
+    },
+    {
+      "ask": "Where does a bat live?",
+      "first": "A bat lives in a cave.",
+      "follow": "How big is it?",
+      "outputs": {
+        "live": [
+          "A bat is about the size of a thumb.",
+          true
+        ]
+      },
+      "reference": "A bat is about 10-12 inches long.",
+      "topic": [
+        "bat",
+        "bats"
+      ]
+    },
+    {
+      "ask": "How many legs does a bear have?",
+      "first": "Bears have four legs.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "live": [
+          "Yes, a bear can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a bear can swim.",
+      "topic": [
+        "bear",
+        "bears"
+      ]
+    },
+    {
+      "ask": "Tell me about beavers.",
+      "first": "A brush is like a tool to smooth your hair or paint it.",
+      "follow": "How many legs does it have?",
+      "outputs": {
+        "live": [
+          "A beavers has two legs.",
+          true
+        ]
+      },
+      "reference": "A beaver has 4 legs.",
+      "topic": [
+        "beaver",
+        "beavers"
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "ask": "Let's talk about the llama.",
+      "first": "Okay, you live in llama.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "intention": [
+          "Yes, a llama can swim.",
+          true
+        ],
+        "live": [
+          "Yes, a llama can swim.",
+          true
+        ],
+        "matrix": [
+          "No, a wolf can't swim.",
+          true
+        ],
+        "voltage": [
+          "Yes, a big can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a llama can swim.",
+      "topic": [
+        "llama",
+        "llamas"
+      ]
+    },
+    {
+      "ask": "Let's talk about the wolf.",
+      "first": "Okay, music, over a great food.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "intention": [
+          "No, a wolf can't swim.",
+          true
+        ],
+        "live": [
+          "No, a wolf can't swim.",
+          true
+        ],
+        "matrix": [
+          "Yes, a big can swim.",
+          true
+        ],
+        "voltage": [
+          "No, a wolf can't swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a wolf can swim.",
+      "topic": [
+        "wolf",
+        "wolfs"
+      ]
+    },
+    {
+      "ask": "Let's talk about the bear.",
+      "first": "Okay, your favourite food is bear.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "intention": [
+          "Yes, a bear can swim.",
+          true
+        ],
+        "live": [
+          "Yes, a bear can swim.",
+          true
+        ],
+        "matrix": [
+          "Yes, a monkey can swim, just like a dolphin.",
+          true
+        ],
+        "voltage": [
+          "Yes, a bear can swim.",
+          true
+        ]
+      },
+      "reference": "Yes, a bear can swim.",
+      "topic": [
+        "bear",
+        "bears"
+      ]
+    },
+    {
+      "ask": "Let's talk about the monkey.",
+      "first": "Okay, your cat's is monkey.",
+      "follow": "Can it swim?",
+      "outputs": {
+        "intention": [
+          "Yes, a monkey can swim, just like a dolphin or a fish.",
+          true
+        ],
+        "live": [
+          "Yes, a monkey can swim, just like a dolphin or a fish.",
+          true
+        ],
+        "matrix": [
+          "Yes, a bear can swim.",
+          true
+        ],
+        "voltage": [
+          "Yes, a monkey can swim, just like a dolphin.",
+          true
+        ]
+      },
+      "reference": "Yes, a monkey can swim.",
+      "topic": [
+        "monkey",
+        "monkeys"
+      ]
+    }
+  ]
+}

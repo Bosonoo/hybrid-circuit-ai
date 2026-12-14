@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## TH — every earlier answer recovered   2026-12-14 21:42:45 UTC   status: two stages measured
+
+- [First two stages](round2/checks/THb/digest.txt) · [examples and interpretation](RESULTS.md). Last test 21:41:42 UTC. Switched off only the H1 speech contribution after the final transition. Every one of 888 earlier utterances restored in every seed of both model families. H1R P passed, S V M missed on both, as predicted. P includes the wrong answers.
+- On I1R, no group pass. I predicted S and V wrongly on C. The first circuit followed the donor on 393/654 after moving only the ordinary plastic weights and once after moving only the language voltage. C2 alone passed S and M. Original T1 counts replicated on all twelve. No change to any agent or existing grade. Next TH measurement waits for Q1.
+
 ## TH — 109 pairs and three questions per pair   2026-12-14 21:39:59 UTC   status: queued
 
 - [Probe](round2/topic_test.py) · [report](round2/topic_report.py). Salt 216045, disjoint subject pairs within each group of exactly identical follow-ups. Three new opening frames. Both sides of 327 pairs, 654 trials per model. Every opener differs from ordinary practice after punctuation and case normalisation. Original 234 for replication separately. Run on CPU like the original language bench. A passive observation takes the input at the actual final blend. Produce both replies from that same transition. Verify the normal blend exactly. Compare the entire list of utterances and termination flags by a 128-bit digest. The counts and expected pass logic worked on synthetic swaps and a single changed finish bit. The measurements on both starting systems will precede the Q1 result.

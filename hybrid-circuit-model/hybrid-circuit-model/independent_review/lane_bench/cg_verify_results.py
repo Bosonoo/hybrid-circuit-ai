@@ -190,12 +190,15 @@ def main():
         require(all(r["replies"] == 4 and r["restart"] and r["full_clear"] for r in chat["seeds"]), "chat smoke")
     print(f"Verified {total:,} CF1+CF2 updates, matched starts, counts, owner means, sessions and local smoke tests.")
     if revised:
-        gui = json.loads((ROOT / "cg_chat" / "viewer.json").read_text(encoding="utf-8"))
-        require(gui["variant"] == "r1" and tuple(r["seed"] for r in gui["seeds"]) == SEEDS, "viewer seeds")
-        for row in gui["seeds"]:
-            require(row["replies"] == 4 and row["dog_reads"] == 2, "viewer turns")
-            for k in ("same_replies", "displayed_words", "observer_unchanged", "restart", "clear", "controls"):
-                require(row[k] is True, k)
+        for label in ("viewer", "viewer_signal"):
+            gui = json.loads((ROOT / "cg_chat" / f"{label}.json").read_text(encoding="utf-8"))
+            require(gui["variant"] == "r1" and tuple(r["seed"] for r in gui["seeds"]) == SEEDS, "viewer seeds")
+            for row in gui["seeds"]:
+                require(row["replies"] == 4 and row["dog_reads"] == 2, "viewer turns")
+                for k in ("same_replies", "displayed_words", "observer_unchanged", "restart", "clear", "controls"):
+                    require(row[k] is True, k)
+                if label == "viewer_signal":
+                    require(row["spelling_labels"] and row["question_signals"] == 2, "spelling signal")
         print("Also verified 6,000 gate updates, wording tests, selections, 768 traced sessions and viewer checks.")
 
 

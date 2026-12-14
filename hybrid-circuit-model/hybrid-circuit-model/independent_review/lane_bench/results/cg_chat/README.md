@@ -11,9 +11,14 @@ Try **Tell**, **Ask**, **Correct**, **Ask**, then **Rephrase**.
 The right side shows what was actually written to each of the eight
 single-word fields. Each can hold up to 16 letters. The highlighted field
 is the one the circuit selected at the start of its reply. A dash in
-**Last read** means there was no selection. Seeing a word in a field and
-getting it back in a reply are separate things. A different phrasing
-can leave the right word in place and fail to ask for it.
+**Last read** means there was no selection. **Spelling** shows whether
+the signal to reproduce a stored word fired during the reply.
+
+If a word is still shown but **Last read** is blank, the question failed
+to select any field. If the correct field was selected and **Spelling**
+says **Did not fire**, the word did not get the extra push into the reply.
+The original language circuit can sometimes supply the word on its own.
+An empty field should stay silent while the circuit declines the question.
 
 **Reset, keep memory** keeps only the declared memory cells and resets
 the rest of the model. **Clear all** also clears the words, conversation
@@ -27,7 +32,8 @@ different installation, use the environment and data described below and run
 `python -I -B cg_view.py`. The Windows launchers use the existing environment
 under `~/.venvs/hybrid-circuit-gpu`. No installation is done by the viewer.
 The hidden test `python -I -B cg_view.py --check` uses all three seeds
-in sequence. See [viewer.json](viewer.json) for its synthetic checks.
+in sequence. See [viewer_signal.json](viewer_signal.json) for the current
+checks and [viewer.json](viewer.json) for the first version of the window.
 
 ## Open the console
 

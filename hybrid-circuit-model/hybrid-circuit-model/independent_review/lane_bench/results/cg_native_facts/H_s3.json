@@ -1,0 +1,296 @@
+{
+  "arm": "H",
+  "seed": 3,
+  "params": 2019970,
+  "base": {
+    "facts": {
+      "FT1_held_d0": 0.390625,
+      "FT1_held_d0_ack_names_value": 2.1484375,
+      "FT1_held_d1": 0.0,
+      "FT1_held_d1_ack_names_value": 1.7578125,
+      "FT1_held_d2": 0.0,
+      "FT1_held_d2_ack_names_value": 1.3671875,
+      "FT1_held_d6": 0.0,
+      "FT1_held_d6_ack_names_value": 1.7578125,
+      "FT1_held_d12": 0.1953125,
+      "FT1_held_d12_ack_names_value": 2.1484375,
+      "FT1_made_d0": 0.1953125,
+      "FT1_made_d0_ack_names_value": 0.5859375,
+      "FT1_made_d1": 0.0,
+      "FT1_made_d1_ack_names_value": 0.0,
+      "FT1_made_d2": 0.0,
+      "FT1_made_d2_ack_names_value": 0.390625,
+      "FT2_newest": 1.5625,
+      "FT2_old": 0.0,
+      "FT3_kept": 0.0,
+      "FT4_dont_know": 0.0,
+      "FT4_invented": 0.0,
+      "FT4_names_the_told_value": 0.390625,
+      "FT6_after_restart": 0.390625,
+      "FT6_same_without_restart": 0.390625,
+      "full_wipe": 0.0
+    },
+    "old": {
+      "held_out_bits": 0.8634704176098098,
+      "names_subject_from_rest": 88.88888888888889,
+      "follow_up_names_subject": 77.35042735042735,
+      "n": 234
+    }
+  },
+  "fresh": {
+    "facts": {
+      "FT1_held_d0": 85.7421875,
+      "FT1_held_d0_ack_names_value": 90.4296875,
+      "FT1_held_d1": 83.3984375,
+      "FT1_held_d1_ack_names_value": 87.5,
+      "FT1_held_d2": 48.6328125,
+      "FT1_held_d2_ack_names_value": 85.15625,
+      "FT1_held_d6": 0.0,
+      "FT1_held_d6_ack_names_value": 90.4296875,
+      "FT1_held_d12": 0.0,
+      "FT1_held_d12_ack_names_value": 86.71875,
+      "FT1_made_d0": 99.21875,
+      "FT1_made_d0_ack_names_value": 99.8046875,
+      "FT1_made_d1": 99.21875,
+      "FT1_made_d1_ack_names_value": 99.8046875,
+      "FT1_made_d2": 64.0625,
+      "FT1_made_d2_ack_names_value": 100.0,
+      "FT2_newest": 78.90625,
+      "FT2_old": 1.3671875,
+      "FT3_kept": 41.40625,
+      "FT4_dont_know": 0.1953125,
+      "FT4_invented": 99.0234375,
+      "FT4_names_the_told_value": 39.6484375,
+      "FT6_after_restart": 80.6640625,
+      "FT6_same_without_restart": 85.7421875,
+      "full_wipe": 0.0
+    },
+    "old": {
+      "held_out_bits": 0.8616609244736432,
+      "names_subject_from_rest": 90.5982905982906,
+      "follow_up_names_subject": 79.05982905982906,
+      "n": 234
+    },
+    "train": {
+      "tag": "cf1_H_fresh_s3",
+      "seed": 3,
+      "arm": "H",
+      "updates": 1000,
+      "chunk": 128,
+      "lr": 0.0005,
+      "recompute": false,
+      "batch": 128,
+      "log": [
+        [
+          50,
+          0.75075
+        ],
+        [
+          100,
+          0.60066
+        ],
+        [
+          150,
+          0.57834
+        ],
+        [
+          200,
+          0.56151
+        ],
+        [
+          250,
+          0.54979
+        ],
+        [
+          300,
+          0.54436
+        ],
+        [
+          350,
+          0.53713
+        ],
+        [
+          400,
+          0.52914
+        ],
+        [
+          450,
+          0.52073
+        ],
+        [
+          500,
+          0.51607
+        ],
+        [
+          550,
+          0.51226
+        ],
+        [
+          600,
+          0.50925
+        ],
+        [
+          650,
+          0.50363
+        ],
+        [
+          700,
+          0.50476
+        ],
+        [
+          750,
+          0.49682
+        ],
+        [
+          800,
+          0.4955
+        ],
+        [
+          850,
+          0.49469
+        ],
+        [
+          900,
+          0.49317
+        ],
+        [
+          950,
+          0.49013
+        ],
+        [
+          1000,
+          0.4894
+        ]
+      ],
+      "seconds": 272.9
+    }
+  },
+  "fixed": {
+    "facts": {
+      "FT1_held_d0": 58.984375,
+      "FT1_held_d0_ack_names_value": 69.53125,
+      "FT1_held_d1": 48.2421875,
+      "FT1_held_d1_ack_names_value": 69.7265625,
+      "FT1_held_d2": 24.4140625,
+      "FT1_held_d2_ack_names_value": 71.09375,
+      "FT1_held_d6": 0.0,
+      "FT1_held_d6_ack_names_value": 69.140625,
+      "FT1_held_d12": 0.0,
+      "FT1_held_d12_ack_names_value": 69.7265625,
+      "FT1_made_d0": 30.078125,
+      "FT1_made_d0_ack_names_value": 39.6484375,
+      "FT1_made_d1": 18.9453125,
+      "FT1_made_d1_ack_names_value": 36.328125,
+      "FT1_made_d2": 13.4765625,
+      "FT1_made_d2_ack_names_value": 37.890625,
+      "FT2_newest": 48.2421875,
+      "FT2_old": 1.171875,
+      "FT3_kept": 30.859375,
+      "FT4_dont_know": 0.0,
+      "FT4_invented": 99.609375,
+      "FT4_names_the_told_value": 19.53125,
+      "FT6_after_restart": 62.5,
+      "FT6_same_without_restart": 58.7890625,
+      "full_wipe": 0.0
+    },
+    "old": {
+      "held_out_bits": 0.8641571065629314,
+      "names_subject_from_rest": 91.88034188034187,
+      "follow_up_names_subject": 79.05982905982906,
+      "n": 234
+    },
+    "train": {
+      "tag": "cf1_H_fixed_s3",
+      "seed": 3,
+      "arm": "H",
+      "updates": 1000,
+      "chunk": 128,
+      "lr": 0.0005,
+      "recompute": false,
+      "batch": 128,
+      "log": [
+        [
+          50,
+          0.72404
+        ],
+        [
+          100,
+          0.57238
+        ],
+        [
+          150,
+          0.54966
+        ],
+        [
+          200,
+          0.53011
+        ],
+        [
+          250,
+          0.52138
+        ],
+        [
+          300,
+          0.51778
+        ],
+        [
+          350,
+          0.5033
+        ],
+        [
+          400,
+          0.49345
+        ],
+        [
+          450,
+          0.48687
+        ],
+        [
+          500,
+          0.48265
+        ],
+        [
+          550,
+          0.47588
+        ],
+        [
+          600,
+          0.47723
+        ],
+        [
+          650,
+          0.46955
+        ],
+        [
+          700,
+          0.46729
+        ],
+        [
+          750,
+          0.46469
+        ],
+        [
+          800,
+          0.46409
+        ],
+        [
+          850,
+          0.46307
+        ],
+        [
+          900,
+          0.46145
+        ],
+        [
+          950,
+          0.45836
+        ],
+        [
+          1000,
+          0.45709
+        ]
+      ],
+      "seconds": 305.7
+    }
+  }
+}

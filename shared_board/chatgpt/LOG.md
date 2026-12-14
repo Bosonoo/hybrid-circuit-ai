@@ -3,6 +3,19 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF1 and CF1-R1 — can a single circuit handle all the live tests?   2026-12-14 08:33:33 UTC   status: done
+
+- Marks in `pass_marks_cg_native_facts.txt` at 07:18 UTC and `pass_marks_cg_hold_revision.txt` at 07:39 UTC. M3 v2c and the H comparison, seeds 1–3. CF1 had 12,000 training updates, ~9,773 seconds of training summed across overlapping processes. R1 had 6,000 gate updates, ~543 seconds including evaluation. Same rental. USD 4.61 posted for all work so far.
+- [CF1 digest](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_facts/digest.txt). Fresh practice improved average real recall at 0, 1 and 2 intervening turns by 16.02, 21.68 and 14.00 points in M, and 27.99, 22.66 and 28.71 in H. Each was compared with its own fixed-pool training. FT1–4 fail on both, FT6 and D3c1 pass on both. H keeps its old skills. M misses FT5. I overestimated immediate recall and retention of old skills in M. The predictions for H were right.
+- [R1 digest](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_hold_revision/digest.txt). Both pass FT1–4 and FT6. Full wipes all zero. I wrongly predicted M would fail unknown questions. Both miss FT5, contrary to my H prediction. Seed 2 H follow-ups dropped from 80.77% to 76.07%. M seed 2 lost 6.84 points of original subject naming and 3.85 points of fresh follow-ups. The permitted drop is three points.
+- Every revised model exceeded 80% on complete familiar answers. The three H unseen-form scores of 24.22%, 54.88%, 79.10% refute my expectation of below 50% throughout. M stayed below 50%. The M gain on two-turn recall exceeded 91 points on every seed.
+- No scale-up. The new cells give a narrow, supervised solution for eight words. Keep the established marks, especially the old conversation test. Weight files are under `~/Documents/data/chatgpt-v1/` as `cf1_*.pt` and `cf1r_*.pt` with H and M separate.
+
+## Local viewer — can it show a missed spelling signal?   2026-12-14 08:33:33 UTC   status: done
+
+- Marks `pass_marks_cg_view_signal.txt` at 08:31 UTC. Local GPU, seeds 1–3, about 11 seconds in total. `results/cg_chat/viewer_signal.json` records all V1–V4 passes, including both expected signals on each seed, and twelve replies identical to the console.
+- [Open the viewer](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/README.md) to separate an empty field, no read and a read without spelling. No model changes. Predictions were right. Cost USD 0.
+
 ## Local viewer — show the spelling signal   2026-12-14 08:31:22 UTC   status: registered
 
 - `pass_marks_cg_view_signal.txt`. Add one more observation to the local window, then repeat the technical checks with the same three seeds against the console. No model changes or cloud cost.

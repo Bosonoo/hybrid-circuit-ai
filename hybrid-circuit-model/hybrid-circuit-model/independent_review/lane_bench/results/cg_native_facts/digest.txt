@@ -1,0 +1,40 @@
+CF1: one model at a time. M = M3 v2c, H = GRU control with notebook.
+512 cases per test. Percentages shown rounded. Decisions use counts.
+Order: real d0/1/2/6/12, made d0/1/2, new/old, other kept, unknown/invented/leaked,
+       restart/no restart/wipe, held bits, rest, follow-up.
+
+M: 2,106,118 parameters
+M1 base    0.00   0.20   0.00   0.00   0.00   0.00   0.00   0.00   0.59   0.00   0.20   0.00   0.00   0.00   0.20   0.20   0.00   1.22  71.37  49.15
+M1 fixed   8.98   3.52   0.59   0.20   0.00   2.15   0.20   0.20   9.57   0.00   0.98   7.23  87.30   3.32   9.18   8.79   0.20   1.22  72.22  53.42
+M1 fresh  39.84  17.58   3.71   0.00   0.00  48.63  25.39   7.03  33.40   0.59   2.54  10.94  69.92  12.30  38.28  38.09   0.00   1.23  74.36  50.85
+M2 base    0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   1.19  76.92  43.16
+M2 fixed   9.96   3.32   0.39   0.00   0.00   4.88   0.59   0.20  12.89   0.00   0.78   4.69  79.69   3.71  13.87  13.28   0.00   1.18  72.22  46.58
+M2 fresh  49.02  22.46   7.23   0.20   0.00  66.21  42.77  16.99  45.12   0.78   3.32   5.08  76.95  16.80  48.83  53.12   0.00   1.18  70.09  50.43
+M3 base    0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   1.26  68.80  35.90
+M3 fixed   4.88   1.17   0.00   0.00   0.00   1.56   0.20   0.00   4.88   0.39   1.17   5.47  83.40   0.20   4.69   3.91   0.00   1.26  65.38  41.45
+M3 fresh  34.18  10.94   2.93   0.00   0.00  51.37  19.92   4.30  25.98   1.56   5.27   4.88  72.27  10.74  35.55  36.72   0.00   1.26  69.23  44.44
+FT1    FAIL [False, False, False] predicted FAIL
+FT2    FAIL [False, False, False] predicted FAIL
+FT3    FAIL [False, False, False] predicted FAIL
+FT4    FAIL [False, False, False] predicted FAIL
+FT5    FAIL [True, False, True] predicted PASS (wrong prediction)
+FT6    PASS [True, True, True] predicted PASS
+D3c1   PASS [True, True, True] predicted PASS
+
+H: 2,019,970 parameters
+H1 base    0.20   0.20   0.00   0.00   0.00   0.00   0.00   0.00   0.39   0.20   0.59   0.00   0.00   0.39   2.34   0.78   0.00   0.87  87.61  76.92
+H1 fixed  62.89  53.12  28.32   0.00   0.00  37.70  34.18  14.26  54.49   1.17  31.25   0.59  99.22  22.85  71.88  65.23   0.00   0.86  88.03  77.78
+H1 fresh  91.02  87.89  49.41   0.00   0.00  99.61  99.22  61.52  86.13   0.59  54.69   0.20  99.80  42.38  92.58  92.97   0.00   0.86  86.75  80.34
+H2 base    1.76   0.59   0.00   0.00   0.00   0.78   0.00   0.00   1.17   0.00   0.78   0.00   0.00   0.39   3.52   1.37   0.00   0.92  88.46  79.91
+H2 fixed  71.48  59.57  30.47   0.00   0.00  38.87  29.69  15.62  65.43   0.20  37.70   0.59  99.02  25.00  80.66  76.37   0.00   0.89  89.32  77.35
+H2 fresh  91.99  86.33  51.17   0.00   0.00 100.00  99.41  65.62  88.28   0.39  40.43   0.20  99.02  41.80  92.77  91.21   0.00   0.89  89.74  80.77
+H3 base    0.39   0.00   0.00   0.00   0.20   0.20   0.00   0.00   1.56   0.00   0.00   0.00   0.00   0.39   0.39   0.39   0.00   0.86  88.89  77.35
+H3 fixed  58.98  48.24  24.41   0.00   0.00  30.08  18.95  13.48  48.24   1.17  30.86   0.00  99.61  19.53  62.50  58.79   0.00   0.86  91.88  79.06
+H3 fresh  85.74  83.40  48.63   0.00   0.00  99.22  99.22  64.06  78.91   1.37  41.41   0.20  99.02  39.65  80.66  85.74   0.00   0.86  90.60  79.06
+FT1    FAIL [False, False, False] predicted FAIL
+FT2    FAIL [False, False, False] predicted FAIL
+FT3    FAIL [False, False, False] predicted FAIL
+FT4    FAIL [False, False, False] predicted FAIL
+FT5    PASS [True, True, True] predicted PASS
+FT6    PASS [True, True, True] predicted PASS
+D3c1   PASS [True, True, True] predicted PASS

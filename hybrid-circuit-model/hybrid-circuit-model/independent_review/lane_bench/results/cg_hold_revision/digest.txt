@@ -1,0 +1,32 @@
+CF1-R1: learned holds for eight single-word fields. Extra event supervision.
+Scores are percentages except held bits. Each condition has 512 cases.
+Order: d0/1/2/6/12, made d0/1/2, new/old, other kept, unknown/invented/leaked,
+       restart/no restart/wipe, bits, rest, follow, exact ordinary/sixth, value sixth, d2 gain.
+
+M: 2,138,032 weights and biases plus fixed and fitted buffers
+M1  99.80  99.61  99.22  94.14  95.70  99.80  99.22  99.41  99.61   0.00  98.24  97.07   0.00   0.00 100.00  99.41   0.00   1.23  74.36  50.85  99.22  32.81  34.96  95.51
+   change over fresh d0/1/2/6/12: +59.96 +82.03 +95.51 +94.14 +95.70
+M2  99.61  99.61  98.44  96.29  92.58  99.80  99.80  98.83 100.00   0.00  98.24  97.27   0.00   0.39  99.80 100.00   0.00   1.19  70.09  46.58  99.22  40.43  44.53  91.21
+   change over fresh d0/1/2/6/12: +50.59 +77.15 +91.21 +96.09 +92.58
+M3  99.61  99.61  98.83  96.88  97.27  99.80  99.22  99.41  99.61   0.00  99.22  99.02   0.00   0.00  99.80  99.80   0.00   1.26  69.23  44.44  99.61  33.20  35.94  95.90
+   change over fresh d0/1/2/6/12: +65.43 +88.67 +95.90 +96.88 +97.27
+FT1    PASS [True, True, True] predicted PASS
+FT2    PASS [True, True, True] predicted PASS
+FT3    PASS [True, True, True] predicted PASS
+FT4    PASS [True, True, True] predicted FAIL (wrong prediction)
+FT5    FAIL [True, False, True] predicted FAIL
+FT6    PASS [True, True, True] predicted PASS
+
+H: 2,061,460 weights and biases plus fixed and fitted buffers
+H1 100.00 100.00 100.00  99.41  97.46 100.00 100.00 100.00 100.00   0.00 100.00 100.00   0.00   0.00 100.00 100.00   0.00   0.87  86.75  80.34 100.00  24.22  33.01  50.59
+   change over fresh d0/1/2/6/12: +8.98 +12.11 +50.59 +99.41 +97.46
+H2 100.00  99.80 100.00  99.61  98.05 100.00 100.00 100.00 100.00   0.00  99.80 100.00   0.00   0.00 100.00 100.00   0.00   0.90  89.74  76.07 100.00  54.88  71.88  48.83
+   change over fresh d0/1/2/6/12: +8.01 +13.48 +48.83 +99.61 +98.05
+H3 100.00 100.00 100.00  99.22  99.22  99.61  99.80  99.41 100.00   0.00 100.00 100.00   0.00   0.00  99.41 100.00   0.00   0.86  90.60  79.06 100.00  79.10  79.30  51.37
+   change over fresh d0/1/2/6/12: +14.26 +16.60 +51.37 +99.22 +99.22
+FT1    PASS [True, True, True] predicted PASS
+FT2    PASS [True, True, True] predicted PASS
+FT3    PASS [True, True, True] predicted PASS
+FT4    PASS [True, True, True] predicted PASS
+FT5    FAIL [True, False, True] predicted PASS (wrong prediction)
+FT6    PASS [True, True, True] predicted PASS

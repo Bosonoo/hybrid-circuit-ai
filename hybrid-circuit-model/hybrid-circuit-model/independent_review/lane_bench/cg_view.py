@@ -52,6 +52,7 @@ def exchange(session, text, gap=None):
     # address before generating, since the closing newline clears the read.
     import torch
     from cg_chat import rm, stream
+    from cg_session_probe import WatchReply
     with torch.no_grad():
         if session.last is None:
             rm.feed_question(session.st, session.vocab, [text], session.dev, 0)
@@ -60,9 +61,16 @@ def exchange(session, text, gap=None):
             ticks = max(0, round(seconds / stream.talk.CHAR_S))
             rm.next_turn(session.st, session.vocab, [text], session.dev, ticks)
         field = int(session.st.st["active"][0])
-        reply, done = rm.say(session.st, session.vocab, session.dev, session.generator)[0]
+        monitor = WatchReply(session.st)
+        reply, done = rm.say(monitor, session.vocab, session.dev, session.generator)[0]
         session.last = time.monotonic()
-    return reply if done else reply + " ...", field
+    return reply if done else reply + " ...", field, bool(monitor.fired[0])
+
+
+def read_label(field, stored, fired):
+    name = "—" if field < 0 else FIELDS[field] + (" (empty)" if stored[field] is None else "")
+    signal = "—" if fired is None else ("Fired" if fired else "Did not fire")
+    return f"Last read    {name}\nSpelling      {signal}"
 
 
 def observe(session, check):
@@ -86,14 +94,14 @@ def worker(tasks, events, args):
         model = Conversation("r1", args.seed, dev, dev == "cuda")
         if args.check:
             empty = {k: v.clone() for k, v in model.st.st.items()}
-        events.put(("ready", dev, -1, observe(model, args.check)))
+        events.put(("ready", dev, -1, observe(model, args.check), None))
         while True:
             command, text = tasks.get()
-            reply, field = "", -1
+            reply, field, fired = "", -1, None
             if command == "close":
                 return
             if command == "ask":
-                reply, field = exchange(model, text, 1. if args.check else None)
+                reply, field, fired = exchange(model, text, 1. if args.check else None)
             elif command == "restart":
                 if args.check:
                     old = {k: v.clone() for k, v in model.st.st.items()}
@@ -107,10 +115,10 @@ def worker(tasks, events, args):
                     assert all(torch.equal(empty[k], v) for k, v in model.st.st.items())
             else:
                 raise ValueError("Unknown action")
-            events.put((command, reply, field, observe(model, args.check)))
+            events.put((command, reply, field, observe(model, args.check), fired))
     except Exception as exc:
         # Never log the input, file paths or generated text.
-        events.put(("error", type(exc).__name__, -1, ()))
+        events.put(("error", type(exc).__name__, -1, (), None))
 
 
 def label(parent, text, size=10, color=INK, bg=PAPER, bold=False, **kw):
@@ -153,7 +161,7 @@ class View:
         self.status = label(head, "Starting locally…", 10, TEAL, BG, True)
         self.status.pack(side="right")
 
-        foot = tk.Frame(root, bg=BG)
+        self.foot = foot = tk.Frame(root, bg=BG)
         foot.pack(side="bottom", fill="x", padx=22, pady=(9, 13))
         label(foot, "Local experiment   ·   Answers can be wrong   ·   No transcript saved   ·   "
               "Closing clears the session", 9, SOFT, BG).pack(side="left")
@@ -177,7 +185,8 @@ class View:
             val.grid(row=i, column=1, sticky="nsew")
             self.fields.append((key, val))
         grid.columnconfigure(1, weight=1, minsize=round(175 * scale))
-        self.selection = label(side, "Last read    —", 10, TEAL, LIGHT, True, anchor="w", padx=9, pady=8)
+        self.selection = label(side, read_label(-1, (), None), 10, TEAL, LIGHT, True,
+                               justify="left", anchor="w", padx=9, pady=7)
         self.selection.pack(fill="x", pady=(10, 7))
         self.restart = action(side, "Reset, keep memory", lambda: self.submit("restart"))
         self.clear = action(side, "Clear all", lambda: self.submit("clear"))
@@ -268,7 +277,7 @@ class View:
         except queue.Empty:
             event = None
         if event:
-            tag, text, read, stored = event
+            tag, text, read, stored, fired = event
             if tag == "error":
                 self.error = text
                 self.status.configure(text="Could not continue")
@@ -294,7 +303,7 @@ class View:
                 bg = LIGHT if i == read else PAPER
                 key.configure(bg=bg)
                 val.configure(text=stored[i] or "—", bg=bg, fg=TEAL if stored[i] else SOFT)
-            self.selection.configure(text="Last read    " + (FIELDS[read] if read >= 0 else "—"))
+            self.selection.configure(text=read_label(read, stored, fired))
             self.status.configure(text="Ready   ·   local " + self.device)
             self.lock(False)
         self.timer = self.root.after(25, self.poll)
@@ -329,16 +338,20 @@ def verify_gui(args):
     root = tk.Tk()
     root.withdraw()
     view = View(root, args)
-    replies, reads, stored = [], [], []
+    replies, reads, stored, signals = [], [], [], []
     try:
         wait_for(view)
         assert view.last[0] == "ready" and all(x is None for x in view.last[3])
+        assert read_label(-1, (), False) == "Last read    —\nSpelling      Did not fire"
+        assert read_label(0, ("Rex",), False) == "Last read    Dog\nSpelling      Did not fire"
+        assert read_label(0, ("Max",), True) == "Last read    Dog\nSpelling      Fired"
+        assert read_label(1, (None, None), False) == "Last read    Cat (empty)\nSpelling      Did not fire"
         assert all(v.cget("text") == "—" for _, v in view.fields)
         left = max(view.row.winfo_reqwidth(), view.composer.winfo_reqwidth(),
                    *(w.winfo_reqwidth() for w in view.left.winfo_children() if w.winfo_class() == "Label"))
         needed = (max(left + 28 + view.panel.winfo_reqwidth() + 53, view.header.winfo_reqwidth() + 44),
                   max(view.panel.winfo_reqheight(), view.left.winfo_reqheight()) +
-                  view.header.winfo_reqheight() + 26 + 22 + view.root.pack_slaves()[1].winfo_reqheight())
+                  view.header.winfo_reqheight() + 26 + 22 + view.foot.winfo_reqheight())
         assert all(x <= y for x, y in zip(needed, view.minimum)), (needed, view.minimum)
         for i, which in enumerate((0, 1, 2, 1)):
             if i == 3:
@@ -347,6 +360,7 @@ def verify_gui(args):
                 assert view.busy
                 wait_for(view)
                 assert view.last[0] == "restart" and view.last[3] == prior
+                assert view.selection.cget("text") == read_label(-1, (), None)
             n = view.events_seen
             view.examples[which].invoke()
             assert view.entry.get() == EXAMPLES[which][1] and view.events_seen == n and not view.busy
@@ -355,17 +369,20 @@ def verify_gui(args):
                 view.entry, view.clear, view.send, view.restart, *view.examples))
             wait_for(view)
             assert view.last[0] == "ask"
-            _, answer, field, snapshot = view.last
+            _, answer, field, snapshot, fired = view.last
+            assert type(fired) is bool
             assert all(v.cget("text") == (x or "—") for (_, v), x in zip(view.fields, snapshot))
-            assert view.selection.cget("text").endswith(FIELDS[field] if field >= 0 else "—")
+            assert view.selection.cget("text") == read_label(field, snapshot, fired)
             assert view.log.get("1.0", "end-1c").endswith("Circuit\n" + answer + "\n")
             replies.append(answer)
             reads.append(field)
             stored.append(snapshot[0])
+            signals.append(fired)
         view.fill("unsent")
         view.clear.invoke()
         wait_for(view)
         assert view.last[0] == "clear" and all(x is None for x in view.last[3])
+        assert view.selection.cget("text") == read_label(-1, (), None)
         assert all(v.cget("text") == "—" for _, v in view.fields)
         assert not view.entry.get() and not view.log.get("1.0", "end-1c")
     finally:
@@ -389,6 +406,7 @@ def verify_gui(args):
     assert stored == ["Rex", "Rex", "Max", "Max"]
     return dict(seed=args.seed, replies=len(replies), same_replies=replies == ref,
                 displayed_words=True, dog_reads=int(reads[1] == 0) + int(reads[3] == 0),
+                spelling_labels=True, question_signals=int(signals[1]) + int(signals[3]),
                 observer_unchanged=True, restart=True, clear=True, controls=True,
                 seconds=round(time.monotonic() - start, 2))
 
@@ -405,7 +423,7 @@ def main():
             rows.append(verify_gui(a))
             print(rows[-1], flush=True)
         from cg_native_facts import write_json
-        write_json(dict(variant="r1", seeds=rows), HERE / "results" / "cg_chat" / "viewer.json")
+        write_json(dict(variant="r1", seeds=rows), HERE / "results" / "cg_chat" / "viewer_signal.json")
         return
     root = tk.Tk()
     app = View(root, a)

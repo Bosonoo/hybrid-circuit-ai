@@ -3,6 +3,19 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF2 — can rehearsed facts be used after a cold start?   2026-12-14 09:28:27 UTC   status: done
+
+- `pass_marks_cg_native_sleep.txt` at 07:18 UTC. `cg_native_sleep.py` ran on the fresh original circuits and H controls, seeds 1–3, four synthetic owners per seed. Night two paired the same two returning owners with both practice schedules. In total 18,600 updates, 11,645 seconds of training summed over concurrent jobs.
+- [Digest](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_sleep/digest.txt). The circuit named 32, 40 and 29 of 64 answers per seed on the practised forms. It used 9, 12 and 16 of 24 corrections. It got 32 of 96 on the sixth form overall. The control got 192 of 192, 72 of 72 and 63 of 96 respectively. Neither repeated an obsolete correction in that morning test.
+- Second night, M named 0 of 48 unchanged facts and 33 of 48 changes when practising changes alone. With all latest values it got 26 unchanged and 19 changed. Both below target. H got 13 and 48, then 48 and 48. These tests supplied the correct training answers. They bypassed live extraction.
+- For M, SL1, SL2, SL3, SL4' and SL4R fail. Only SL5 passes. I expected SL1, SL3 and SL4R to pass and SL5 to fail. On H, SL1, SL3 and SL4R pass. SL2, SL4' and SL5 fail. My prediction on H's SL5 was wrong. Both were worse on the sixth form as predicted.
+- Keep permanent learning separate from memory in a running session. Neither automatically storing corrections nor increasing the size of the model is justified by these scores. No second-night weights in the repository. One rental for all tests, final cost in the closing entry.
+
+## Checkpoint integrity — can all the models be opened locally?   2026-12-14 09:28:27 UTC   status: done
+
+- `pass_marks_cg_archive.txt` at 08:37 UTC. A1–A3 pass. I checked all 42 weights-only files on the laptop CPU, M and H seeds 1–3. All local files and 42 result JSON files matched SHA-256 checksums on the original machine before release. Each R1 circuit matched all 95 base tensors, each H all 12. All 24 first-night models are distinct within their groups. Predictions were correct.
+- [Inventory](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_archive/README.md) and [counts](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_archive/summary.json). About 408 MiB outside Git in `~/Documents/data/chatgpt-v1/`. Cost USD 0 for the local check.
+
 ## CF2 — does a second night erase the control's earlier facts?   2026-12-14 08:45:09 UTC   status: running (H complete)
 
 - `pass_marks_cg_native_sleep.txt` at 07:18 UTC. H, three seeds, four simulated owners per seed, two returning for day two. 9,300 training updates, 2,370 seconds of training combined on the shared rental.

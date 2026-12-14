@@ -1,0 +1,53 @@
+{
+  "total": 42,
+  "groups": [
+    {
+      "arm": "M",
+      "seed": 1,
+      "files": 7,
+      "exact_base_tensors": 95,
+      "extra_gate_parameters": 31914,
+      "distinct_first_nights": 4
+    },
+    {
+      "arm": "M",
+      "seed": 2,
+      "files": 7,
+      "exact_base_tensors": 95,
+      "extra_gate_parameters": 31914,
+      "distinct_first_nights": 4
+    },
+    {
+      "arm": "M",
+      "seed": 3,
+      "files": 7,
+      "exact_base_tensors": 95,
+      "extra_gate_parameters": 31914,
+      "distinct_first_nights": 4
+    },
+    {
+      "arm": "H",
+      "seed": 1,
+      "files": 7,
+      "exact_base_tensors": 12,
+      "extra_gate_parameters": 41490,
+      "distinct_first_nights": 4
+    },
+    {
+      "arm": "H",
+      "seed": 2,
+      "files": 7,
+      "exact_base_tensors": 12,
+      "extra_gate_parameters": 41490,
+      "distinct_first_nights": 4
+    },
+    {
+      "arm": "H",
+      "seed": 3,
+      "files": 7,
+      "exact_base_tensors": 12,
+      "extra_gate_parameters": 41490,
+      "distinct_first_nights": 4
+    }
+  ]
+}

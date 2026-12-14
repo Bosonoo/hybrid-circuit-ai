@@ -1,0 +1,28 @@
+CF2: empty-state recall after labelled practice. 4 owners per seed, 2 for day two.
+Paired day-two results are from the same day-one state. Decisions use counts.
+Order: before, morning, sixth form, corrected, obsolete, kept/changed (changes only),
+       kept/changed (replay all), then before/after immediate, held bits, rest, follow-up.
+M1  0.000 50.000 28.125 37.500  0.000  0.000 68.750 50.000 43.750 39.844 36.621  1.231  1.275 74.359 66.774 50.855 47.329
+   owner 0 at 100/300/600 updates: 12.50 43.75 50.00
+M2  0.000 62.500 43.750 50.000  0.000  0.000 81.250 68.750 43.750 49.023 45.264  1.183  1.217 70.085 68.483 50.427 49.038
+   owner 0 at 100/300/600 updates: 31.25 43.75 62.50
+M3  0.000 45.312 28.125 66.667  0.000  0.000 56.250 43.750 31.250 34.180 28.223  1.260  1.302 69.231 66.774 44.444 42.628
+   owner 0 at 100/300/600 updates: 12.50 25.00 43.75
+SL1    FAIL [False, False, False] predicted PASS (wrong prediction)
+SL2    FAIL [False, True, True] predicted FAIL
+SL3    FAIL [False, False, False] predicted PASS (wrong prediction)
+SL4'   FAIL [False, False, False] predicted FAIL
+SL5    PASS [True, True, True] predicted FAIL (wrong prediction)
+SL4R   FAIL [False, False, False] predicted PASS (wrong prediction)
+H1  0.000 100.000 56.250 100.000  0.000 31.250 100.000 100.000 100.000 91.016 81.494  0.864  0.882 86.752 86.645 80.342 78.526
+   owner 0 at 100/300/600 updates: 100.00 100.00 100.00
+H2  0.000 100.000 62.500 100.000  0.000 25.000 100.000 100.000 100.000 91.992 86.182  0.895  0.910 89.744 88.248 80.769 77.350
+   owner 0 at 100/300/600 updates: 93.75 100.00 100.00
+H3  0.000 100.000 78.125 100.000  0.000 25.000 100.000 100.000 100.000 85.742 74.609  0.862  0.880 90.598 87.607 79.060 79.060
+   owner 0 at 100/300/600 updates: 100.00 100.00 100.00
+SL1    PASS [True, True, True] predicted PASS
+SL2    FAIL [True, False, True] predicted FAIL
+SL3    PASS [True, True, True] predicted PASS
+SL4'   FAIL [False, False, False] predicted FAIL
+SL5    FAIL [True, True, False] predicted PASS (wrong prediction)
+SL4R   PASS [True, True, True] predicted PASS

@@ -3,6 +3,13 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## H1 — follow a chain of invented names to an action   2026-12-14 18:35:13 UTC   status: registered
+
+- [Plan](round2/pass_marks_H1.txt). Can longer internal computation let the circuit answer and then act through six or nine links, having only practised paths of length one to three? Use paired histories with no difference in vocabulary, direct neighbours or end facts. Vary the steps allowed and exchange just the plastic connections. Learn from words and movement alone. Same recurrence budget and plasticity in the GRU control. The ability to iterate and the plastic rule themselves are designed.
+- Build on every final I1 endpoint, including the revision if used. No change to previous results or K1's default. Expect both arms to pass three, six, extra thinking, transfer and unknown controls. Miss nine, revised wordings and retention. This asks a different question from P1's failed updates after swaps.
+- [Public audit](round2/audit.py) reproduced 21 complete reports without access to the private practice, evaluation or model files. Seven protected files checked unchanged against the starting branch.
+- F1R seed three started on the laptop at 18:30:30 UTC. Replaced a second stuck rental after seven minutes, confirmed absent at 18:32:50 with no data sent. New host for seeds one and two requested at 18:33:02, about US$0.87 per hour with disk. Bills will be checked again after release.
+
 ## I1 and K1 — candidate checks ready   2026-12-14 18:26:33 UTC   status: waiting for F1R
 
 - [F1R reader](round2/contrast_report.py). Both F1 panels now also have veto on I1 L and F, retaining the original I1 tests. Corrected the nesting of earlier scores passed into the report before any I1 test. All F1 grades still reproduce.

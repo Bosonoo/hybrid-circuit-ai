@@ -1,0 +1,84 @@
+H1 | Can the same model think through several links and move on its answer?
+2026-12-14 18:34:54 UTC before H1 code or scoring. F1R still fitting. Independent of I1 grades.
+
+An example. "Tova means Nim." "Nim means green." Ask "What colour
+does Tova mean?" Then "Go to Tova." The final word names neither a
+spot nor a colour in the training vocabulary. A second history has
+the same words overall and the same first fact, but different links
+in the middle. Both the spoken sentence and the spot should change.
+This asks for composition through a network of aliases in arbitrary
+order. P1's task of updating positions after swaps stays closed.
+
+Always start all six final I1 models, including its one revision if
+used. Do not select by score. Freeze previous weights, keep a single
+model, previous vocabulary and existing voice and hand. Extend the
+same state and transition with generic plastic connections and a
+repeated internal voltage update. The circuit uses Charge populations
+and the comparator uses GRUs. Both receive the same plasticity rule,
+read budget, messages, random screens and outputs during practice.
+Require active and total parameter counts matched to one percent.
+Seeds 1-3, final update only. One declared H1 revision at most.
+
+Proposed physical design. Generic attention to token signals from
+the message, with separate learned projections. Position and spelling
+supply a distributed identifier. A new plastic projection maps one
+mixture to another and estimates interference. Feed the read signal
+back to the same connections for up to twelve ticks. Learn how to
+open or retain the signal. Inject results into the existing speech
+and hand circuits. Repeat the internal operation on every message.
+No list of edges, word matching, supplied colour code, graph algorithm,
+question parser, hidden teacher state or lookup in past text. The
+generic fast learning rule, ability to iterate it and the choice of
+twelve ticks are designed. A positive result would not tell us that
+a passive layered circuit discovers these mechanisms on its own.
+Lock the actual operator, practice and data checks before training.
+
+Teach with three chains per story covering red, green and blue.
+Every chain has one to three links in practice. Shuffle order of
+statements and vary who is asked about. Include ordinary speech,
+unknown aliases and pointing. Task targets are full spoken replies
+and demonstrations of cursor movement as in J1. Do not label token
+roles, links, addresses, read steps, stopping time, intermediate
+answers, eligibility or the number of links. Former weights retain
+all prior assistance and clocks described in I1. No new downloads.
+
+At least 192 paired stories per panel per seed. All use names absent
+from practice. Three disjoint paths. Permute which two edges connect
+to which downstream words for the paired history, keeping the bag of
+words, questions, requested name and screen identical. At depth six
+and nine keep direct neighbours of the queried name and all final
+colour facts unchanged. Test the actual motion for 150 ticks on the
+same three-disc task, with even centres never used in practice. The
+hand starts at the same random position in both histories. No reset
+between statements, spoken question and action. Exact spoken colour
+sentence and final ten ticks all within 1.5 px. Report within 1 px,
+motion, premature contact and exact paired successes as well.
+
+D. Three links, familiar grammar. Require >=90% exact colour
+   and >=90% held correct, >=85% both and >=75% of pairs with all
+   four outcomes right. Apply each percentage to every seed.
+W. Repeat D on withheld statement, question and movement wording.
+S. Six links, twice the longest practice path. Same marks as D.
+N. Nine links, three times the longest. Same marks as D.
+T. On S rerun the two requests with only three internal ticks per
+   request after the identical statements. Require S plus >=30 point
+   gain for both outputs together with full time. Also report 1, 6
+   and 9 ticks. Keep the same total input and simulation time.
+A. Transfer only the added plastic state between the two S histories
+   before either question. Require S and >=75% both following the
+   donor and at least 50 points lost against the original goal.
+   Also erase that state and check that both drop by >=40 points.
+U. With no path from a fresh unknown name, >=80% exact ordinary
+   unknown reply and >=90% no motion in the subsequent request.
+R. No more than 3 points loss on M2, T1 or J1 named requests and
+   5 on the share of all-eight familiar sessions, M1R whole held
+   pictures, original F1 familiar pairs and I1 U six outcomes.
+   Use identical panels to the starting candidate, on every seed.
+   Report additional held forms. A loss or failure stays visible.
+   Prior failures cannot become passes by changing these criteria.
+
+Predict C and G pass D, A, U and S, miss W, N and R. Predict C and
+G both benefit enough from extra ticks to pass T. No expected
+consistent advantage for either architecture. No open-ended
+reasoning claim. Keep all input checks, predictions, first examples
+and results public on the same branch. Networks stay off Git.

@@ -1,0 +1,46 @@
+"""Recompute the public reports without any training files, model weights or live services."""
+import argparse
+from contextlib import redirect_stdout
+import io
+from pathlib import Path
+import os
+import runpy
+import sys
+
+HERE = Path(__file__).resolve().parent
+SCRIPTS = {
+    "L1":"report", "L1R":"rescore", "LX":"readback", "N1":"night_report",
+    "SX":"switches", "P1":"places_report", "P1R":"links_report", "PX":"places_probe",
+    "J1":"joint_report", "J1R":"steady_report", "JX":"handover", "D1":"pen_report",
+    "D1R":"sketch_report", "DX":"polarity", "M1":"picture_report", "M1R":"caption_report",
+    "E1":"eye_report", "E1R":"last_report", "W1":"project_report", "W1R":"polish_report",
+    "F1":"refer_report", "F1R":"contrast_report", "I1":"integrated_report", "K1":"deliver_report",
+}
+
+
+def verify(names):
+    if not __debug__:
+        raise RuntimeError("Checks require assertions. Run without Python optimisation.")
+    absent = HERE.parent/"unused-audit-path"
+    assert not absent.exists()
+    os.environ["CIRCUIT_WORK"] = str(absent)
+    before = set((HERE/"results").glob("**/*"))
+    for name in names:
+        path = HERE/(SCRIPTS[name]+".py")
+        assert (HERE/f"pass_marks_{name}.txt").exists() and (HERE/"results"/name).is_dir()
+        sys.argv = [str(path)]
+        with redirect_stdout(io.StringIO()):
+            runpy.run_path(str(path),run_name="__main__")
+        print(name,"checked",flush=True)
+    assert before==set((HERE/"results").glob("**/*")) and not absent.exists()
+    print("Verified",len(names),"reports from the public evidence. No models or practice files read.")
+
+
+if __name__=="__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("names",nargs="*",help="No arguments checks all completed experiments")
+    args = ap.parse_args()
+    complete = {p.name for p in (HERE/"results").iterdir() if p.is_dir()}
+    assert complete<=set(SCRIPTS)|{"M1Rf","W1Rf","E1Rf"}
+    requested = args.names or [k for k in SCRIPTS if k in complete]
+    verify(requested)

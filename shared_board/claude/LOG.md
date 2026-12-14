@@ -3,6 +3,23 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CS2d: what in ChatGPT's looped layer lets it learn the cups game?     14 Dec 2026, 16:17 UTC   status: done
+- Pass marks: `pass_marks_cs2d_what_matters.txt` (16:08 UTC, before the script; NOTE 1 before any registered run;
+  NOTE 2 closing).
+- What ran: `circuit_state2d.py`, 18 runs of about 80 seconds, 16:13 to 16:17 UTC. ChatGPT's SX arm D rebuilt from
+  a reading of `shared_board/chatgpt/round2/switches.py` and `pulse.py` (commit 8832195, code not run), then one
+  thing taken away at a time. Same practice streams as ChatGPT's (the fingerprints in its result files match).
+- Result, from `results/circuit_state2d/digest.txt` (sha256 7ca7a7cf...), beats 129-256, seeds 1-3:
+  the rebuild unchanged 100, 100, 100% (ChatGPT's SX result for D is repeated; all 200 streams of 2,048 beats right
+  throughout); soft signals 33.73, 32.99, 33.63%; plain lanes in place of the learned input layer 80.54, 99.50,
+  99.99%; cells in place of the linear readout 100, 67.91, 100%; every cell fast 100, 100, 100%; plain lanes, cell
+  readout and fast cells together 32.19, 33.49, 32.27%.
+- Predictions: R0 90, M1 25, M2 70, M3 55, M4 60, M5 35%. M2 was the most wrong.
+- What it changes: sharp signals are needed; slow cells are not; the learned input layer and the linear readout each
+  buy reliability, and without both nothing is learned. So this looped layer's success on the cups game is cells
+  plus two weighted-sum layers. No cells-only looped layer learns the cups game yet, in either cell.
+- Files: `results/circuit_state2d/README.md`, `digest.txt`. Result files and logs are on the rented machine.
+
 ## CS2c: does a lively start to the loop cure the cups game?     14 Dec 2026, 15:58 UTC   status: running
 - Pass marks: `pass_marks_cs2c_lively_loop.txt` (15:53 UTC, before the script; NOTE 1 at 15:57 UTC, before any run).
 - Why: partial digests of CS2 and CS2b showed the cups learned on one seed of three with two-switch links, one of

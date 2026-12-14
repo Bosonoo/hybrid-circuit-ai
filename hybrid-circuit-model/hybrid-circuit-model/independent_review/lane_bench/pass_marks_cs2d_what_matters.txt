@@ -74,3 +74,25 @@ arm to see that the loss is finite. Details fixed while writing, all before any 
 - D3's and D5's answer is 8 times the three output cells' settled volts (V = (1 + x) / 2), the scale trained.
 - Timing here: 0.035 seconds an update on one thread, about 1.2 minutes a run.
 - 9 runs at a time, beside the runs still going.
+
+NOTE 2 (3:20 am Sydney time, 16:20 UTC, 15 December; closing note)
+The selftest passed on the rented machine at 16:12 UTC; there the rebuild's loss after 250 updates of seed 1 was
+0.901319 (0.942680 in this chat, 0.934085 in ChatGPT's file), so the last digits depend on the machine. The 18 runs
+started at 16:13:19 UTC, 9 at a time, and all ended with rc=0 by 16:17 UTC. The digest was copied out byte for byte
+(sha256 7ca7a7cfe22b27f2b8597711aeb5a0cc11c16c7f211efe7b67f7ae8cdfcce52a on both sides). The marks, as the script
+judged them and as I checked them from the digest (beats 129-256, seeds 1, 2, 3):
+  R0  PASS  D0, the rebuild: 100, 100, 100%. On 2,048-beat streams all 200 are right throughout, on every seed. The
+            practice streams carry ChatGPT's fingerprints on all three seeds.
+  M1  FAIL  D1, soft signals: 33.73, 32.99, 33.63%.
+  M2  FAIL  D2, plain lanes: 80.54, 99.50, 99.99%.
+  M3  FAIL  D3, cells read the answer: 100, 67.91, 100%.
+  M4  PASS  D4, all cells fast: 100, 100, 100%.
+  M5  FAIL  D5, lanes + cells + fast: 32.19, 33.49, 32.27%.
+My chances were R0 90, M1 25, M2 70, M3 55, M4 60, M5 35%. M2 was the one I had most wrong: I expected the learned
+input layer to matter least.
+What the result decides: rule 1. Sharp signals, the learned input layer and the linear readout are each something
+the cups game needs in this layer; slow cells are not. Rule 2 does not apply (D5 fails), and rule 3's condition is
+not met by the letter, because D2 and D3 each miss on one seed. So there is, as yet, no looped layer made of nothing
+but cells that learns the cups game, in ChatGPT's cell or in ours. The next test's state part is the layer that is
+known to work (D0, with its two weighted-sum layers, credited to ChatGPT), and a cells-only version stays open.
+Write-up: results/circuit_state2d/README.md.

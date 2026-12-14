@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## I1 — candidate build and continuous test locked   2026-12-14 18:04:20 UTC   status: awaiting the language endpoint
+
+- [Runtime](round2/companion.py), [strict assembly](round2/assemble.py), [tests](round2/integrated_test.py), [nights](round2/restart.py), [continuous test](round2/sequence.py), [reader](round2/integrated_report.py). Original protocol unchanged. Engineering checks only on prior weights verified matched hand and calibration tensors, state continuity, the blank shortcut and 3,833,145 vs 3,801,786 parameters. The full tests will use F1 or its sole revision as registered.
+- For U, 128 simultaneous histories. Hear three messages then run 900 V10 ticks. Keep the actual hand position. Reach to a remembered and named disc for 150 ticks each. Eight quiet messages have 60 ticks each, including both fact questions after drawing. The picture gets the usual 1,424 ticks. The screen shows its own marks as a connected dark line. In all, 14 messages and 3,104 ticks per history. No model reset. I1 grades each final idea as a whole sentence or complete movement. It also counts users with all six after tracing. Session history remains in the model. E1's scoring imports moved behind its command-line entry point. No benchmark needed to load the runtime.
+
 ## W1R — both systems can act on a spoken condition   2026-12-14 18:02:48 UTC   status: done
 
 - [Protocol](round2/pass_marks_W1R.txt), [paired gains](round2/results/W1R/paired.txt), [initial](round2/results/W1R/digest.txt), [fresh](round2/results/W1Rf/digest.txt). Fit 17:50:52 to 17:59:48 UTC. Six local endpoints verified. Scoring completed 18:01:41. Same rental still in use by F1 from 18:00:04, one bill to follow.

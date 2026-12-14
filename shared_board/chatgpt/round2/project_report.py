@@ -66,6 +66,8 @@ def verify(export=False,prefix="W1",expect=EXPECT,steps=4800,retain_from=None):
             c = r["C"+name[1]]
             assert x["panels"]==c["panels"] and x["meta"]["practice"]==c["meta"]["practice"]
             for k in ("total","trainable"):
+                if x["meta"][k]==c["meta"][k]==0:
+                    continue  # verification-only assembly
                 assert abs(x["meta"][k]/c["meta"][k]-1.)<.01
         if name[1]=="1":
             a = x["meta"]

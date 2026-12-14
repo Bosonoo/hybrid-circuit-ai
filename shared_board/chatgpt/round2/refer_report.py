@@ -112,7 +112,7 @@ def report(export=False,prefix="F1",expected=PRED,steps=4800,base="W1R"):
             lines.append(f"{name}     {tag:>10s}    {x['all8']:3d}    {x['exact8']:3d}       "+
                          " ".join(f"{x[k]:6.2f}" for k in ("known","newest","stale","kept","unknown","exact")))
     lines.append("\nEarlier talk. M2, T1, T1 control, exact reference M2 (%), T1 exact references and changes in points.")
-    lines.append("Run   M2     T1    ctrl  exactM  exactT     change M2 paired T1 vs W1R    vs pre-facts talk    W1 both D C-yes C-no")
+    lines.append(f"Run   M2     T1    ctrl  exactM  exactT     change M2 paired T1 vs {base}    vs pre-facts talk    W1 both D C-yes C-no")
     for name,(_,m,s,pw,before,initial) in data.items():
         x = s["chat"]
         exact = m["exact_follow"]["new pairing"]

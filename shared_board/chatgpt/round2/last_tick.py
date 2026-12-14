@@ -7,8 +7,6 @@ import torch
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from lessons import WORK,Codec,load_json
 from retina import Observer,Retina,Watch
-from v10_world import referee
-from eye_test import evaluate
 from train import setup
 
 
@@ -35,6 +33,8 @@ def locked(name,c,device,prefix="E1R"):
 
 
 if __name__=="__main__":
+    from v10_world import referee
+    from eye_test import evaluate
     ap = argparse.ArgumentParser()
     ap.add_argument("names",nargs="+")
     ap.add_argument("--device",default="cuda")

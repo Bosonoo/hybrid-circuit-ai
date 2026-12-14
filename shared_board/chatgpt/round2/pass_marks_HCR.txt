@@ -1,0 +1,66 @@
+HCR | Can a fact change without having to find a new address?
+2026-12-14 23:28:08 UTC after HC, before new experiments. Only HC revision. No v1 parent changes.
+
+HC had direct spoken changes right on all six, but through three
+clues two circuits got only 20 and 30 pairs. The memory addresses
+they used for two meanings were markedly less similar. This suggests
+a change in the same event rule, no choice based on language or seed.
+
+For the k and v going into the word association update alone, try
+   x = k - (k'v) v
+   k_new = x / max(norm(x), .25).
+It removes the component in the direction of the new value when
+both incoming vectors have unit length. If either is weak or absent
+there is no extra assumption of unit length. The lower bound on the
+denominator limits amplification for nearly identical inputs. No
+change to queries, repetition, values, earlier connections, gates,
+clock, weights or state size. Use k_new to advance both P and M on
+EVERY message. Apply the quarter-address change from HC as well.
+These operations are designed, not discoveries by training. No
+access to word identities, history or task. Do not claim the
+mechanism cures all interference. It can discard useful information.
+
+Use all six H1R files as in HC. No new training. Both C and G get
+the same formula. Keep all previous assistance from HC, including
+word attention, letter code, physical timing, movement targets and
+extra old teaching. No extra labels or state. Full continuous hand.
+Keep the original HC panels and additionally generate entirely new
+histories, names and screen draws per seed with salt 7639281, including
+fresh combinations of the never-trained W phrases. No second attempt
+at the earlier grades. Apply every mark to every seed on both samples.
+
+Cross both changes independently, giving four combinations on the
+same data. On the original sample, reuse the complete HC records of
+the two existing conditions. For the two conditions with projection
+record the measured directions after processing and before it. The
+diagnostics are offline and do not take part in speaking or acting.
+On T also try the projected open update with one reading per final
+request, after exactly the same history at the usual twelve. No
+teacher, delay change or priming. Keep every other part untouched.
+
+Use HC grades E O D T X M W A R J Q. Use both changes together in
+place of the earlier quarter term alone for all changed comparisons.
+E also checks double precision replay with the added transformation
+and both controls. Confirm ordinary parity. Check order independence
+with the projected but otherwise ordinary rule for fixed write signals.
+Intervention credit stops on a failure of E.
+  B  Address match. On T the new median cosine similarity for
+     differently defined words with the same source must be at
+     least .90 and at least .25 higher on every seed originally
+     below .75. Require .90 on the other seeds too.
+  I  Interaction. For every seed originally below .75 on T address
+     match, require B, T and at least 25 percentage points of speech
+     gain over each single change on T. On every other seed require
+     T and no more than three points of loss against the better
+     single change. Also require at least one low-similarity seed for
+     I in that arm. This separates an improvement where needed from
+     a loss on already strong models.
+  V  T and >=30 points more exact spoken answers on T with twelve
+     readings than one. Require exactly identical histories.
+
+Expected. Both pass E D and B. Both miss O W J Q. On G predict T X
+M A R V and miss I as the original sample has no low-similarity run.
+On C predict T M A and R, miss X V and I. B could be true without
+interpreting the new address correctly. Separate projection alone
+may weaken the very one-step composition HP found. No further HC
+revision. Preserving this distinction matters more than the forecast.

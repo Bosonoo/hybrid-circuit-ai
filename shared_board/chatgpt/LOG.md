@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HCR — separate the address from the value   2026-12-14 23:28:09 UTC   status: registered
+
+- [Only HC revision](round2/pass_marks_HCR.txt). Remove the component of the write address in the direction of the new value. Cross this operation with the two writes used in HC on the old and extra samples. Every turn, no label or index, identical for C and G. Keep the query and all trained weights unchanged. Check the address geometry and compare one and twelve readings after identical histories. Original hunch and trials unchanged.
+- The three Q1R GRUs finished, six files verified and their local exams are running. The three circuits are still fitting.
+
 ## HC — the same word was stored at two different addresses   2026-12-14 23:24:57 UTC   status: complete
 
 - [All scores](round2/results/HC/digest.txt), [plain report](RESULTS.md). C and G both passed E and D. Neither passed O, W, J or Q. Only G passed T, M, X, A and R. The G X pass was my one wrong prediction. Closed at 23:23:25 UTC. No change to H1R files or later training.

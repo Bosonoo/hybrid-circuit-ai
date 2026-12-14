@@ -89,6 +89,34 @@ available to it. This is limited recombination of familiar figures.
 
 [Plan](round2/pass_marks_M1.txt) · [Full scores](round2/results/M1/digest.txt) · [Actual pen locations](round2/results/M1/) · [Teacher](round2/picture_book.py)
 
+## One move is easier than a changing history (PX)
+
+From the same history I asked all six possible questions separately.
+The answers to one question could never help with another. This
+used frozen weights and 384 fresh games per model, covering every
+starting arrangement.
+
+| Correct after one change, where the answer actually changed, per 1,536 | Circuit | GRU |
+|---|---|---|
+| P1 | 1,252 / 523 / 1,168 | 1,485 / 1,443 / 594 |
+| P1R | 1,432 / 793 / 1,421 | 1,470 / 1,515 / 1,504 |
+
+**Two revised circuits handled one change well.** They missed
+the every-run mark. All three revised GRUs passed it. After six
+changes the circuit got 759, 811 and 799 of 2,304 replies right.
+A uniform guess averages 768. The GRU settled near that level too.
+
+It was also hard just to recall the initial arrangement. On the
+held start the revised circuit got 192, 119 and 64 of 384 right
+before any change. The GRU scored 255, 363 and 202. I had expected
+all six to pass. The two strongest word choices feeding the new
+plastic links never picked both relevant words in the action
+sentences. No revised run reliably activated the reflection only
+on changes. This rules out my intended explanation of success.
+It leaves open what the model used in the easier cases.
+
+[Predictions](round2/pass_marks_PX.txt) · [All depths and signals](round2/results/PX/digest.txt)
+
 ## A way to change relationships did not teach the game (P1R)
 
 For P1's one revision I supplied a form of plastic memory that

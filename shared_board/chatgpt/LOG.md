@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## PX — some good one-step answers, no reliable repeated updates   2026-12-14 17:13:07 UTC   status: done
+
+- [Registration](round2/pass_marks_PX.txt) at 17:09:17. [Saved results](round2/results/PX/digest.txt), local CPU through 17:12:15 UTC, matched new games on all twelve checkpoints. No training. P1 misses D and A. P1R misses D, R and K on both, passes A for G only. Wrong on D for both revised arms and A for the revised GRU.
+- The first and third revised circuits got 1,432 and 1,421 of 1,536 changed replies right after one action. The second got 793. After six actions all three were close to guessing. The new memory's two strongest token choices never picked both relevant names on an action. [Detailed account](RESULTS.md).
+
 ## PX — when does the model lose the situation?   2026-12-14 17:09:18 UTC   status: registered
 
 - [Diagnostic](round2/pass_marks_PX.txt). All P1 and P1R checkpoints, all possible questions separately before any changes and after one, two, three and six. One held assignment. Count stale answers after one action and measure which signals actually rose. I expect the revision to remember the initial picture and miss even one change. No fitting and no extra P1 attempt.

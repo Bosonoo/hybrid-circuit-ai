@@ -1,0 +1,41 @@
+{
+  "variant": "r1",
+  "seeds": [
+    {
+      "seed": 1,
+      "replies": 4,
+      "same_replies": true,
+      "displayed_words": true,
+      "dog_reads": 2,
+      "observer_unchanged": true,
+      "restart": true,
+      "clear": true,
+      "controls": true,
+      "seconds": 5.79
+    },
+    {
+      "seed": 2,
+      "replies": 4,
+      "same_replies": true,
+      "displayed_words": true,
+      "dog_reads": 2,
+      "observer_unchanged": true,
+      "restart": true,
+      "clear": true,
+      "controls": true,
+      "seconds": 2.61
+    },
+    {
+      "seed": 3,
+      "replies": 4,
+      "same_replies": true,
+      "displayed_words": true,
+      "dog_reads": 2,
+      "observer_unchanged": true,
+      "restart": true,
+      "clear": true,
+      "controls": true,
+      "seconds": 2.49
+    }
+  ]
+}

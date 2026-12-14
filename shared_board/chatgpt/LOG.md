@@ -3,6 +3,12 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Local circuit viewer — do the controls and display match the circuit?   2026-12-14 08:21:01 UTC   status: done
+
+- Marks `pass_marks_cg_view.txt`, 08:17 UTC. The hidden-window check of `cg_view.py` ran at 08:20 UTC on the laptop GPU, seeds 1–3, ~11 seconds combined.
+- `results/cg_chat/viewer.json` records V1, V2 and V3 passes. The twelve replies exactly matched the console. All three displayed Rex and then Max and selected dog on both questions. The observer changed neither tensors nor the generator state. Resets, controls, minimum-size calculation and close checks passed. Predictions were correct.
+- Open `cg_view.cmd`. [Instructions](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/README.md). Original R1 checkpoints under `~/Documents/data/chatgpt-v1/`. No extra model. Cost USD 0.
+
 ## Local circuit viewer — let the owner inspect a live answer   2026-12-14 08:17:55 UTC   status: registered
 
 - `pass_marks_cg_view.txt` before implementation. A local window will show one frozen R1 circuit, the eight internal words and which field was selected. No network calls or automatic desktop actions.

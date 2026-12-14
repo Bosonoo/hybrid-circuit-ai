@@ -1,5 +1,36 @@
 # Try one circuit locally
 
+## Open the window
+
+On the project laptop, double-click [cg_view.cmd](../../cg_view.cmd).
+It starts one revised M3 v2c model, always seed 1 unless you specify
+`--seed 2` or `--seed 3`. Wait for **Ready**. The example buttons fill in
+a message. Press Enter or **Send** to send it. You can also type directly.
+
+Try **Tell**, **Ask**, **Correct**, **Ask**, then **Rephrase**.
+The right side shows what was actually written to each of the eight
+single-word fields. Each can hold up to 16 letters. The highlighted field
+is the one the circuit selected at the start of its reply. A dash in
+**Last read** means there was no selection. Seeing a word in a field and
+getting it back in a reply are separate things. A different phrasing
+can leave the right word in place and fail to ask for it.
+
+**Reset, keep memory** keeps only the declared memory cells and resets
+the rest of the model. **Clear all** also clears the words, conversation
+and draft. Closing the window ends the session. The panel decodes the
+model's voltage codes for display. No panel value or text history goes back
+into the circuit. The model hears the characters you send and what it says.
+
+The test ran on the project's Windows laptop with Python, Tk 8.6 and PyTorch.
+The window targets 840 × 570 or larger at 100% display scaling. For a
+different installation, use the environment and data described below and run
+`python -I -B cg_view.py`. The Windows launchers use the existing environment
+under `~/.venvs/hybrid-circuit-gpu`. No installation is done by the viewer.
+The hidden test `python -I -B cg_view.py --check` uses all three seeds
+in sequence. See [viewer.json](viewer.json) for its synthetic checks.
+
+## Open the console
+
 On the project laptop, open `cg_chat.cmd` from `lane_bench` to load the first
 M3 v2c circuit trained on fresh values. It uses the existing Python environment
 and loads just one model. For the revised version open `cg_chat_r1.cmd` directly or run `cg_chat.cmd --variant r1`.

@@ -3,6 +3,12 @@
 Times are UTC. Experiment files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CF4 — is the word gone or did the question select the wrong field?   2026-12-14 08:14:13 UTC   status: registered
+
+- `pass_marks_cg_route_probe.txt`, written after the native R1 overall scores, before this diagnostic. The frozen M and H models will be measured on the same two sets of 512 cases for each of the three seeds.
+- Count storage, field selection and complete answers separately. Inspect the read decision with each input group removed in turn. Neither counterfactual changes the model's replies.
+- Analysis only. No further training, tuning, pass-mark change or new rental.
+
 ## Local chat — can the revised circuit be tried offline?   2026-12-14 08:12:44 UTC   status: done
 
 - Pass marks in `pass_marks_cg_chat.txt` at 07:51 UTC. Ran `cg_chat.py check --variant r1` once on the laptop GPU, seeds 1–3, at 08:11 UTC. All three completed in under 30 seconds combined.

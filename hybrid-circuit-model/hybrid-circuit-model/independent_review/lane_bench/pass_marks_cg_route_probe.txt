@@ -1,0 +1,48 @@
+CF4 — At which step does a change of wording lose the answer?
+Registered 2026-12-14 08:14:13 UTC after seeing the overall M results on CF1-R1
+and before any code or measurements for this diagnostic. Evaluation only.
+This is an explanation of the same observations, never a new test set,
+new model, rescue of a failed mark or extra revision.
+
+Use the frozen R1 models M and H, seeds 1, 2, 3. Evaluate the exact same
+512 held-out real cases per seed, same first tell, acknowledgement, sampling
+seeds, one-second gap and two question forms as cg_hold_revision.wording.
+The sixth wording is one held-out question per field from D4. No changes
+to training, decoding or scores. Never supply answers or field identities
+to the transition. Use the existing GPU and 4.8 GiB cap. No new inputs.
+
+Count separately for each form
+- whether the intended word and stop are intact in the right field after
+  the tell and again at the end of the question, before the first reply token
+- correct, absent and wrong field selections at the A boundary
+- value mention and full answer as in R1
+- of the inexact answers, how many had the intact word but a missing or
+  wrong field selection, and how many had the correct word and selection.
+  If there are zero misses, report no applicable error fraction.
+- full answer given correct storage and selection
+- scores per field, with denominators. Keep the data as counts.
+
+Two readout diagnostics, evaluated on the existing boundary features alone.
+Recompute the linear decision with the shared layer's feature vector zeroed,
+then separately with the 24 character traces zeroed. Keep the bias, normal
+confidence cutoff and other features. Do not feed either decision back into
+the network. This tests the input to one switch. It cannot tell us whether
+the shared circuit is needed to produce replies, and zeroed inputs are
+artificial. Report all decisions, including abstentions.
+
+Predeclared interpretation, all seeds required in each architecture
+P0: exact and value totals agree with saved R1 on both forms. Report any
+discrepancies without retries to select a result. Check ordinary readout
+equals the actual model's field selection on all rows.
+P1: >=95% intact after each question, both forms.
+P2: >=75% of sixth-form misses have the word intact but fail to select
+the right field. If so, question routing is the main observed obstacle.
+P3: >=90% exact given an intact word and the right selection, both forms.
+P4: removing the shared feature reduces correct selection on the ordinary
+form by >=10 percentage points. P5: same for removing the traces.
+Predictions for both: P0, P1, P2, P3 and P5 pass, P4 fails. No tuning.
+
+Before scoring, verify row masks, end markers, wrong or missing values,
+wrong or absent reads, tie and threshold handling, error partition and
+agreement with the actual internal activations on synthetic self-tests.
+Publish only counts and aggregates. Same rental, no new storage or model.

@@ -120,7 +120,7 @@ def digest():
              "lanes': they do. 'right' and 'agrees' are the test's own figures and must equal the digest's.",
              "",
              "practice seed wishes  right agrees |    ticks      same | other answer: approach, same lanes | trace, same "
-             "lanes | trace, other lanes | other-lanes ticks a wish"]
+             "lanes | trace, other lanes: pen down |   pen up | pen-up ticks of these a wish"]
     rows = {}
     for slow in (False, True):
         for s in SEEDS:
@@ -130,14 +130,15 @@ def digest():
             c = collections.Counter()
             for phase, pen, kind, n in r["counts"]:
                 c[(phase, kind)] += n
-            tot = sum(c.values())
+                c[(phase, kind, pen)] += n
+            tot = sum(n for k, n in c.items() if len(k) == 2)
             same = c[("approach", KINDS[0])] + c[("trace", KINDS[0])]
             assert c[("approach", KINDS[2])] == 0
             rows[(s, slow)] = (r, c, tot, same)
             lines.append(f"{'slow' if slow else 'CS3':8s} {s:4d} {r['wishes']:6d} {r['right_pct']:6.2f} "
                          f"{r['planner_agrees_pct']:6.2f} | {tot:8,d} {same:9,d} | {c[('approach', KINDS[1])]:34,d} | "
-                         f"{c[('trace', KINDS[1])]:17,d} | {c[('trace', KINDS[2])]:18,d} | "
-                         f"{c[('trace', KINDS[2])] / max(1, r['wishes']):24.3f}")
+                         f"{c[('trace', KINDS[1])]:17,d} | {c[('trace', KINDS[2], 'pen down')]:28,d} | "
+                         f"{c[('trace', KINDS[2], 'pen up')]:8,d} | {c[('trace', KINDS[2], 'pen up')] / max(1, r['wishes']):28.3f}")
     lines += ["", "The commonest differing answers (phase: the oracle's answer -> the planner's, ticks)"]
     for (s, slow), (r, c, tot, same) in rows.items():
         top = "; ".join(f"{p}: {t} -> {a}, {n:,}" for p, t, a, n in r["pairs"][:5])
@@ -154,7 +155,10 @@ def digest():
         lines += ["", f"PREDICTION (85%): with the slow-practised planners every differing tick leaves the hand's lanes the "
                       f"same, and at least nine in ten are in the approach. Differing ticks {diff:,}; of them in the approach "
                       f"{appr:,} ({100.0 * appr / max(1, diff):.2f}%); changing the lanes {other:,}: "
-                      f"{'HELD' if other == 0 and appr >= 0.9 * diff else 'DID NOT HOLD'}"]
+                      f"{'HELD' if other == 0 and appr >= 0.9 * diff else 'DID NOT HOLD'}",
+                  f"Of those {other:,} ticks, with the pen down {sum(c[('trace', KINDS[2], 'pen down')] for _, c, _, _ in sl):,}"
+                  f" and with the pen up {sum(c[('trace', KINDS[2], 'pen up')] for _, c, _, _ in sl):,}. With the pen up "
+                  f"and a way answered the glue shows a press point where the pen was last down; with DONE it shows nothing."]
     text = "\n".join(lines) + "\n"
     (OUT / "agree_by_phase.txt").write_text(text)
     print(text)

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## H1R — teach the hand from the demonstrated endpoint   2026-12-14 20:34:47 UTC   status: registered
+
+- [Sole revision](round2/pass_marks_H1R.txt). Identical network and state. The final hand projection learned from H1 frequently fails even when the inner reading is correct. Start only its new movement rows again. Add a secondary loss at the final position from the teacher's own demonstration. Count this as additional supervision, despite the position already being present. Include paired corrections and previous requests in practice.
+- Use all six H1 files, keep the I1R retention reference, repeat H1 with new names, screens and a further rewording set. Use a new sample of intermediate swaps on the same files. Fixed forecasts, no selection.
+
 ## HX and H1 — the intermediate word moves, the hand often does not   2026-12-14 20:33:25 UTC   status: done
 
 - [H1](round2/results/H1/digest.txt) last panel 20:31:15 UTC. Only U passed for either. I was wrong on D, S, T and A for both. Twelve ticks vs three gave 1,085 vs 129 of 1,152 correct spoken six-link answers for C, and 1,152 vs 10 for G. C completed zero of 576 pairs with both words and hand, G 62. There is a substantial earlier correction loss too.

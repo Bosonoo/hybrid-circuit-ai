@@ -1,0 +1,49 @@
+H1R | Can the hand use the same chain the voice just followed?
+2026-12-14 20:34:46 UTC after all H1 and HX scores, before changing practice. Sole H1 revision.
+
+H1 often has the right internal word even on the pointing request.
+The three circuits got zero of 576 six-link pairs right on both outputs.
+Hard competition between coloured pixels can give very little signal
+as to which way to move a badly wrong aim. Also, the voice can treat
+a correction to a personal fact as a new alias. Test a change to
+training alone. Keep the H1 event step and the two plastic matrices.
+Keep 12 ticks of inner time and all earlier assistance unchanged.
+
+Use all six H1 files. Reinitialize just the rows of the final linear
+projection driving movement in the added population to zero. Continue
+to learn the same H1 parameters, with older weights frozen. Train
+on the original lessons plus varied statements and requests in both
+directions, and rehearsals of paired corrections, drawings and old
+requests. Same distribution for both arms and same exposure by seed.
+No chains longer than three. No model choice, hidden replay or selector.
+All original and new tests withheld. Publish the exact recipe and
+checks before training. Last step of three pairs. No additional revision.
+
+Extra assistance in training
+Keep the complete spoken replies, demonstrations of pose, movement and
+velocity and all older labels. Add a loss on how likely the demonstrator's
+last position is under the model's existing retinal distribution on a
+movement trial. This teaches the eye directly from the endpoint. The
+position and whether the hand ever moved are in the demonstrations
+already. Count this as extra supervision of an internal quantity. No
+new annotation or access to desired colour, screen layout parameters,
+aliases, graph structure, role, intermediate answer, gate or step count.
+Train on the movement targets also with a softened hand command. Charge
+a small uniform cost for the added drive replacing an earlier response.
+No such losses during inference. No goal given to the hand at test.
+
+Marks
+D W S N T A U R identical to H1. Keep I1R as the retention reference.
+Report changes from H1. Repeat every non-retention test with fresh
+histories, screens and an entirely new set of reserved W phrasings.
+Require both panels on every seed. Add G for a gain of at least
+40 points on six-link joint performance over H1 on the original set
+and at least 75% of pairs correct on both. Predict both pass D, S,
+T, A, U and G, miss W, N and R. Extra reading time earns credit
+only for correct words and actual pointing as before.
+
+Separate attribution on new held trials. Use HX's six and nine-link
+task with new names and screens. Same cuts, same exact parity checks,
+same marks F P X R Z O N, different models. Predict both pass F, P,
+X and O, miss R, Z and N. This doesn't change HX. No new chance
+to pass H1. Give all final H1R models to Q1, whatever the outcome.

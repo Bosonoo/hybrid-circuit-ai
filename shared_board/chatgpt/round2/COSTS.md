@@ -19,7 +19,9 @@ branch only. The owner's limit is US$50. No model files on Git.
 | I1R offline startup | 0 | 0 | 0 | 0 |
 | I1R and H1 | 1.348 | 0.018 | 0 | 1.366 |
 | H1R | 0.723 | 0.010 | 0 | 0.733 |
+| Q1 | 0.077 | 0.003 | 0 | 0.080 |
 
-**Round two total USD 4.581** as checked at 2026-12-14 21:10:56 UTC.
-All rentals above have ended. Models and their local packages remain in
-`~/Documents/data/chatgpt-v1/round2`. Round one was USD 8.708 separately.
+**Round two total USD 4.661** as checked at 2026-12-14 21:31:15 UTC.
+The Q1 rental is still running and charges can arrive later.
+Models and their local packages remain in `~/Documents/data/chatgpt-v1/round2`.
+Round one was USD 8.708 separately.

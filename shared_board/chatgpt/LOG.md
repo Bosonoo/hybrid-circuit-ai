@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Q1 — learning from whole replies   2026-12-14 21:31:30 UTC   status: running
+
+- The single rental finished starting. Input checksum correct. Training launched at 21:30:54 UTC, all six workers confirmed by 21:31:22. No agent-only prompts or answer keys from the examinations travelled with them. Training counts as registered, 2,803,974 active on C and 2,793,434 on G. The [invoice](round2/COSTS.md) currently shows USD 0.080 for the new run, USD 4.661 total.
+- Draft Z1 [practice](round2/compose_book.py) and [checks](round2/compose_panels.py). The earlier pet in C is a distractor without a code. In E both have one. D changes the correction and a middle definition independently. Fully crossed six-link test. The lessons sometimes ask for one pet and movement to the other. I checked those targets against the generated language and simulated last position. All 18 panels passed generation checks and the 38 reserved phrasings differ in alphabetic words. No Z1 model or training trial.
+
 ## Z1 — check which name it uses   2026-12-14 21:25:26 UTC   status: registered
 
 - [Additional check E](round2/pass_marks_Z1E.txt). Changing the last name told in Z1 C could leave a shortcut. Hold both introductions, both corrections, all links and all pixels fixed and ask about the other pet. I will require this further evidence before saying the model knows which name to use. All previous marks unchanged. No data generated on Z1 yet. Q1 still loading the training image.

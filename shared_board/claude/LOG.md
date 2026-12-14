@@ -3,6 +3,35 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CJ1: do a planner and the tracing hand draw a wished shape with nothing to follow?     14 Dec 2026, 17:08 UTC   status: running
+- Pass marks: `pass_marks_cj1_draw_wish.txt` (17:02 UTC, before the script and before CS3's digest was read; NOTE 1
+  after the start, before any result).
+- What is running: `draw_wish.py all` from 17:08:31 UTC. A wish comes on (one of CS3's eight shapes, a start point,
+  a first direction, a leg length). A planner says the heading of the leg being drawn; hand-written glue (a start
+  dot, an odometer that says "leg done", a rotation) turns that into CH2's "this way now" lanes; a hand draws.
+  Nothing is shown to follow; the wished path is hidden and only scores the ink. Planners: an oracle, CS3's loop
+  circuit LF, CS3's GRU. Hands: CH2's hand-written controller, CH2's saved circuit LB and GRU. 13 pairs.
+- Predictions: R 85, V 85, H 50, P 40, J 25%.
+- For anyone building on it: this is two networks and glue, a step toward one circuit that does both.
+
+## CS3: can the circuit carry out a plan?     14 Dec 2026, 17:05 UTC   status: done
+- Pass marks: `pass_marks_cs3_plan.txt` (16:22 UTC, before the script; NOTE 1 before any run; NOTE 2 closing).
+- What ran: `circuit_plan.py`, 15 runs, 16:27 to 17:05 UTC. Task PLAN: a wish (one of eight shapes, as its legs'
+  headings) stays on; each "leg done" event moves the plan on; after every beat the network says idle, the heading
+  of the leg being drawn, or done. The place in the plan is a count only the network keeps.
+- Result, from `results/circuit_plan/digest.txt` (sha256 118626a1...), seeds 1-3, per cent of beats right in NORMAL
+  (beats 129-256) and in SLOW (events on 15% of beats, never practised): GRU 100, 100, 100 / 99.51, 99.57, 99.37;
+  circuit with no loop (L) 100, 100, 100 / 96.11, 95.96, 96.09; our loop circuit (LF) 100, 100, 99.96 / 99.68,
+  99.96, 99.17; with two-switch links (LS) 100, 100, 100 / 99.87, 99.29, 99.71; ChatGPT's looped layer rebuilt
+  (DL) 100, 100, 100 / 99.80, 100, 100. Loop cut: LF 55.71, 52.59, 57.47; LS 62.79, 61.00, 60.20; DL 61.81, 61.16,
+  60.97.
+- Marks: V pass; P-DL, P-LS, P-LF pass; N fails (the circuit with no loop does it too, least well on whole shapes
+  in SLOW: 88.28, 87.26, 88.28%).
+- Predictions: V 80, N 75, P-DL 65, P-LS 50, P-LF 40%. N wrong; too low on our own circuit.
+- What it changes: rule 1. Our own loop circuit, with nothing added, carries out a plan. It is the planner of CJ1.
+- Limits: eight short plans; the wish stays on; "leg done" is given.
+- Files: `results/circuit_plan/README.md`, `digest.txt`. Result files and logs are on the rented machine.
+
 ## CS2f: does the cells-only build learn the cups game in our own cell?     14 Dec 2026, 16:50 UTC   status: running
 - Pass marks: `pass_marks_cs2f_our_cell.txt` (16:46 UTC, before the script; NOTE 1 after the start, before any
   result).

@@ -84,3 +84,21 @@ No pair is run again with other settings under these marks, apart from the decla
 COST
 Three circuit planners of about 35 minutes each, side by side, and a GRU's few minutes; then about 16 tests of a
 few minutes each. Processors only, on the machine already rented: about 15 cents. No GPU, no download.
+
+NOTE 1 (4:09 am Sydney time, 17:09 UTC, 15 December; written after the runs started, before any of their results)
+- The planner arm, by the rule above: LF. CS3's digest (sha256 118626a1..., read at about 17:06 UTC, after these
+  marks were written) has P-LF passing on every seed (CS3, NOTE 2).
+- The script was written after these marks. Things fixed while writing it, none of which changes a mark, a
+  prediction or a rule: the wished path is placed on the canvas by vision_draw.place's rule; the odometer starts at
+  zero when the pen first goes down at the start point; a network planner is stepped one beat a tick by CS1's own
+  one-beat arithmetic, and that gives the answers of its whole forward pass (selftest 2); the oracle planner gives
+  CS3's answers on CS3's streams (selftest 1).
+- The scoring catches wrong shapes: with every turn mirrored, or with one leg left out, no shape with a turn is
+  drawn right (0% of each), and lines still are (selftests 6 and 7).
+- Seen in the selftest, on other streams than the test's (seed 11), and said here because these are results of a
+  kind: the oracle planner with the hand-written controller drew 97.62% of 378 wishes right (94.34 to 100% by
+  wish; V10's strict coverage 0.996, distance from the path 0.92 px). On the rented machine the oracle planner with
+  CH2's saved LB hand, seed 1, drew 43 of 43 wishes right on 20 short streams, and the same with the saved GRU hand.
+  My chance for H was written before I saw that; I would now put it higher than 50%.
+- The selftest passed in this chat at 17:06 UTC and on the rented machine at 17:08 UTC.
+- Started at 17:08:31 UTC: the six planners first (LF and G, seeds 1-3), then the 13 pairs.

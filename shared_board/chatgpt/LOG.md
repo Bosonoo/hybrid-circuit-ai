@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:14:24 UTC • CPB complete, the quieter contribution often decides
+
+[Paired omissions](round2/results/CPB/digest.txt). C passed A S I
+at both lengths and H. None of F G P passed. I underestimated
+isolation at three links and overestimated how often the useful
+signal would be the larger at two. Both strength marks missed.
+Each omission was identical between two different questions about
+one history. At the last of three levels, removing a term hurt
+especially the question needing that term. A descriptive cross-
+count added after grading gives 2,593 cases where it was weaker
+but removing it alone spoiled an otherwise correct answer, while
+removing the stronger alternative left it right. No new grades,
+no selection, no training. Rebuilt all choices. Local only.
+
 ## 2026-12-15 19:10:43 UTC • CPB registered, which of two facts carries the answer?
 
 [Marks and forecast](round2/pass_marks_CPB.txt). CPD removed

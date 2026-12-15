@@ -13,6 +13,30 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## What if the quiet branch has the answer?
+
+[Each history now gets two questions](round2/CASCADE.md#cpb-does-the-question-select-one-fact).
+We took away exactly the same contribution from both. In a
+three-step chain, only one question needed that final fact.
+At the end there were 7,316 cases where only that question went
+wrong and just ten where only the other went wrong. The circuit
+had 96.3% correct with both contributions present. Removing the
+needed one left 20.5%. Removing just the other left 99.8%.
+Every answer was counted, including the original mistakes.
+
+I'd expected the necessary current to be larger on most of the
+shorter problems. It missed the 80% line even on two links.
+[Single-fact counts](round2/results/CPB/digest.txt) also show
+the longer route was more selective than I expected. The last
+component was weaker on 3,621 of 9,216 questions. In 2,593 of
+those the answer was correct, failed when the weaker component
+was removed and stayed right without its stronger rival. This
+last intersection is descriptive and was added after grading.
+These are pieces of memory from different exposures. Each piece
+can involve many cells and wires. The distinction matters for
+any design that keeps just the strongest signals. The fixed
+circuit and both GRUs missed the accuracy marks.
+
 ## Does the circuit attend to the relevant part of an earlier signal?
 
 [The wire update can be expanded exactly](round2/CASCADE.md#an-exact-connection-to-attention).

@@ -57,7 +57,10 @@ def count(z,prev,nm,k):
         only_off = int((on & ~off[mate]).sum())
         both = int((~on & ~off[mate]).sum())
         assert int(on.sum())+only_on+both==int(off.sum())+only_off+both==n
-        layers.append(dict(on=int(on.sum()),off=int(off.sum()),on_groups=groups(on),
+        weaker = (cmp!=chosen) & (cmp!=2)
+        fragile = weaker & base & ~on & off
+        layers.append(dict(weaker=int(weaker.sum()),fragile=int(fragile.sum()),
+                           on=int(on.sum()),off=int(off.sum()),on_groups=groups(on),
                            off_groups=groups(off),only_on=only_on,only_off=only_off,both=both,
                            wins=int((cmp==chosen).sum()),ties=int((cmp==2).sum())))
     return dict(n=n,usual=int(first.sum()),base=int(base.sum()),usual_groups=groups(first),
@@ -94,9 +97,11 @@ def digest(rows):
              "Each row gives which layer and successes after removing the relevant or irrelevant term,",
              "then complete groups, then errors within the n paired tests of each identical physical cut.",
              "Paired error columns are only the on-route question wrong, only off-route wrong, both wrong.",
-             "Last two columns count questions with stronger on-route current and exact ties, out of n.",
+             "Current columns count stronger on-route current and exact ties, out of n.",
+             "Descriptive addition after grading. Last two are weaker on-route current and, within those,",
+             "correct under clamp and off-route cut but wrong under on-route cut. No extra marks.",
              "Three updates per layer under clamp. F G have no changing connection current.",
-             "                          on  off   groups    pair errors        wins ties"]
+             "                          on  off   groups    pair errors        wins ties     weak  lost"]
     for name in NAMES:
         for k,r in rows[name].items():
             label = name+" "+k
@@ -105,7 +110,7 @@ def digest(rows):
                 def values(keys):
                     return " ".join(f"{val[t]:4}" for t in keys.split())
                 lines.append(f"{label}           layer {j+1}   "+values("on off on_groups off_groups")+
-                             "   "+values("only_on only_off both")+"   "+values("wins ties"))
+                             "   "+values("only_on only_off both")+"   "+values("wins ties")+"   "+values("weaker fragile"))
     result = {n:marks(rows,n) for n in NAMES}
     for a in "CFGP":
         for m in result[a+"1"]:

@@ -778,6 +778,61 @@ undo the effect of the early inputs on later writes, isolate a
 single synapse or prove that the model represents statements
 as discrete records.
 
+## CPB. Does the question select one fact?
+
+[Forecast](pass_marks_CPB.txt) · [Counts and judgements](results/CPB/digest.txt).
+
+Take the preceding test one step further. Separate each layer
+into two components, one per displayed association including
+the immediately following blank. Make the same physical removal
+for the two questions sharing that history. Do both removals
+before scoring which question needed which statement. No label
+enters the circuit. In the uncut state, also compare the sum of
+squares of each component's current over the corresponding three
+updates and all receiving cells.
+
+```sh
+python -I -B branch_current_test.py check
+python -I -B branch_current_test.py check --device cuda
+python -I -B branch_current_report.py --check
+python -I -B branch_current_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cuda
+python -I -B branch_current_report.py --export
+python -I -B audit.py CP1 CPX CPD CPB
+```
+
+Each row gives questions answered correctly out of 9,216 with
+three associations and 4,608 with two. The last column counts
+how often the needed component carried more squared current
+before any removal. Both orders and all seeds combined.
+
+| Associations | When | Omit needed | Omit other | Needed was stronger |
+|---|---|---:|---:|---:|
+| 3 | First block | 5,190 | 8,871 | 8,834 |
+| 3 | Middle block | 6,209 | 8,784 | 7,033 |
+| 3 | Last block | 1,889 | 9,195 | 5,595 |
+| 2 | First block | 2,785 | 4,566 | 4,511 |
+| 2 | Last block | 2,228 | 4,590 | 3,090 |
+
+The uncut clamp gave 8,874 and 4,569. On the last group of three
+updates in the longer test there were 7,316 matched cuts where
+only the answer needing the removed fact was wrong, ten where
+only the other answer was wrong and eleven where both were wrong.
+This counts **all** paired cases, including original errors. The
+other three networks failed even the baseline. This confirms
+the selective effect of components of a distributed memory. It
+does not demonstrate that the network explicitly chooses a single
+winning wire, or that the largest signal always determines its
+answer. An observer knows which historical contribution to remove.
+The improvement when the competing term is removed is diagnostic.
+It cannot be used as a new score for the unaided circuit.
+
+A descriptive cross-check added after grading. In **3,621** of
+the longer questions the useful component was weaker in the last
+block. In **2,593** of those, the baseline answer was correct,
+taking out the weaker, relevant component made it wrong and taking
+out the stronger alternative left it correct. The last two columns
+of the digest reproduce this intersection. It is not a new mark.
+
 ## CAQ. Does the pulse depend on sensitive dynamics?
 
 Disturb all 27 inputs once with a vector independent of the answer

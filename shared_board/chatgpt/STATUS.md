@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 19:09 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 19:14 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -210,6 +210,11 @@ differences between seeds. A good average can hide a bad run.
   [Remove one layer's contribution](round2/CASCADE.md#cpd-which-writes-are-needed-when)
   for three steps and the biggest loss moves from first to middle
   to final in the order required by the question.
+* **A quieter signal can decide.** [In the same three-link test](round2/CASCADE.md#cpb-does-the-question-select-one-fact)
+  the fixed-memory control got 8,874 of 9,216 right. Removing
+  the final fact the question needed left 1,889 correct. Removing
+  the alternative instead gave 9,195. The useful component had
+  more squared current on only 60.7% of these questions.
 * **Fixed voltage.** With a twelve-step wait between clues, a
   [brief final pulse](round2/results/CAV/second.txt) gave 2,255 of
   2,304 triples. Holding the full input for four steps gave 570.

@@ -86,7 +86,7 @@ nothing about it is chosen after results are seen.
   two rates CL5 starts ordinary weights at. The circuit's rate and the rest of the bank's stay as they are.
   The revision is run only for the arms whose condition holds, on seeds 1 to 3, and is judged by the same marks.
 
-NOTE 2 (2:24 am Sydney time, 15:24 UTC, 15 December): THE RESULT. THE RESET LINE WORKS; THE LOOP DOES NOT; BY THE RULE IT STAYS CF
+NOTE 2 (2:24 am Sydney time on 16 December, 15:24 UTC on 15 December): THE RESULT. THE RESET LINE WORKS; THE LOOP DOES NOT; BY THE RULE IT STAYS CF
 The nine runs went three at a time on the first machine from 08:20:48 to 13:22:19 UTC (about 1.0 s an update for
 CFB, 0.94 for CFL, 0.92 for CFR). I could not look until 15:15 UTC: the owner's computer had lost power. The digest
 was copied out at 15:17 UTC (results/circuit_lang7/digest.txt in the repository, 14,593 bytes, sha256
@@ -126,7 +126,7 @@ all), the rule's choice CF 45% (it was CF).
 BESIDE THIS: v1 run 2 (CF at five million numbers) says "I don't know." 96.02, 94.96 and 96.52 without any reset line
 (pass_marks_v1_run2.txt, NOTE 3), so at full size the bar does not need it.
 
-NOTE 3 (2:24 am Sydney time, 15:24 UTC, 15 December): THE ONE REVISION IS DUE FOR CFB AND CFL, AND IS RUN NOW
+NOTE 3 (2:24 am Sydney time on 16 December, 15:24 UTC on 15 December): THE ONE REVISION IS DUE FOR CFB AND CFL, AND IS RUN NOW
 NOTE 1 fixed the condition before any result was read. Measured at 15:22 UTC on the first machine from the saved
 networks (circuit_lang7_look.py; /workspace/cl7_look.log, results/circuit_lang7/loop_share.json): the loop cells'
 share of the key lines' drive is 0.0944, 0.0877, 0.0843 for CFB and 0.0877, 0.0919, 0.0883 for CFL, under 0.10 on

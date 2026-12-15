@@ -1,0 +1,95 @@
+CP1 | Can a pulse follow a connection made a moment ago?
+2026-12-15 15:48:05 UTC after the CA1 and CW1 studies. Before implementing or fitting CP1.
+
+CA1 retrieved a fact. The larger Z1R can use an internal spelling
+to follow a chain, with a designed connection from one memory to
+another. Here the only state is the unmodified pulse architecture.
+Can a fixed question pulse turn A means B and B is green into green,
+without any designed lookup, spelling path or supplied middle answer?
+Ask about A AND its equally plausible neighbour with the same history.
+Do not claim to know whether a composition was prepared in advance or
+done only when requested. No substitution in any v1 test.
+
+C is the exact 80-node CA1 step with its 6,400 temporary connections.
+F same start and step with fixed links. G 58-unit GRU. P factorized
+80-unit GRU with the same temporary state budget as C, as in CW1.
+Three colour choices for all. Same number of parameters within 2%.
+Same practice by bytes inside each triplet of seed 1 2 3, always
+comparing all four designs. Fresh starts and final updates only.
+No absolute time or tick number in the model. One network and one
+state. Every incoming event has unit norm and lasts one tick.
+Same update on blanks. No previous response returned to the model.
+
+Concessions. Fixed code. 12 bipolar input lines for the subject,
+12 for a second identifier, three for colours. Each identifier
+has 12 signs. All practice identifiers have even parity, all test
+identifiers odd. No identifier shared between different nodes of a
+story. A definition is a subject and a second identifier at equal
+strength. A colour assignment is a subject and one of three other
+lines at equal strength. A question lights only the subject lines.
+No marker for order, answer, depth, role in a path, held condition,
+or success. No labels outside the very last colour. A person sets
+the inputs, history construction, one quiet step after each fact
+and the readout after five quiet steps following the question.
+
+Training stories have two or three branches, each ending in one of
+three independent colours. Random code and order including matches
+in colour. Paths all length one or two in a story. Length counts
+the assignment to a colour as a link. Include either order of
+the two layers. One independent question only, no tests used in
+practice. 18,000 updates of 96, same optimizer and rate as CA1.
+Preserve all four models and all final answers. Exact curriculum,
+initialization and checks before fitting. At most one revision.
+
+Held tests. 384 groups per panel and seed. Independent histories
+across panels. Direct queries on three assignments (S). Also two
+branches and two links (P), the reverse order (R), three branches
+with two links in both orders (T and U), and two branches with
+THREE links in both orders (D and E). For forward order present
+the aliases before final colours. Shuffle facts within each layer
+independently. R U E reverse layers alone within their own groups.
+Use two or three distinct colours in balanced order across groups.
+Question choices always use the two first roots of a random order.
+
+In each indirect group cross two independent switches and one
+question choice. Either exchange the final identifiers on the first
+alias layer or leave them in place. Either exchange the first two
+assigned colours on the last layer or leave them in place. Ask
+for either of the two roots in each of these four histories.
+Correct answers change with each of the three bits alone. Every
+single unaltered fact has a mate in a history needing a different
+answer. Where present, the third branch is unrelated. Require
+8 of 8 correct per group. No halfway credit for solving a subset.
+S follows the same structure without the first switch, 4 of 4.
+
+On P and R additionally swap only the connection histories between
+the matched worlds just before the query. Change the first switch
+and separately the last. Report how often the whole group follows
+its donor. Likewise swap just the cell voltages. Whole swaps must
+be exact. F G have node swaps only. In C and P disable new changes
+to the connection memory from the question on and report answers.
+Score the same ordinary trajectory at the question itself and after
+1, 2, 3, 5, 8 and 12 quiet ticks on every panel. Only five decides
+ability. No adaptive stopping or selection. All bookkeeping and
+interventions outside inference. No claim about useful silence
+without the registered held comparison.
+
+All decisions on every seed. Every gate is for a single family.
+S. >=80% whole on S.
+P R T U. >=60% whole and >=90% individual on the indicated panel.
+D E. >=50% whole and >=85% individual on the indicated deeper panel.
+B. P and R, and >=15 points more complete groups than F on each.
+M. P and R, and on each >=60% of all groups follow the link donor
+   for both switches, >=25 points more than follow the node donor.
+   Only for C and P. Measure against all groups, not selected wins.
+W. P R and >=25 points more whole groups at 5 than 0 in both.
+L. D E and >=15 points more whole groups at 5 than 2 in both.
+H. S P R T U and >=10 points ahead of the ordinary GRU and
+   the other live-link family on P R T U. C compared to G P,
+   P to G C, G to C P, F to G C. No advantage by averaging arms.
+
+Forecast C passes S P R B M W only. F G P no gates. I am less
+confident in the forward order because the model cannot turn an
+alias into a colour until the colours are supplied. If it only
+passes R, credit the order effect. Longer paths may require a
+very different lesson. Estimated USD 0.60 to 1.80 for twelve fits.

@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:48:05 UTC • CP1 registered, can the pulse itself follow a chain?
+
+[Pass marks and forecasts](round2/pass_marks_CP1.txt). Three settings
+change independently. A gate needs all eight answers, so ignoring
+the first association, the last one or the question cannot succeed.
+Same pulse equations, codes supplied for names and colours. No
+intermediate supervision or added reasoning steps beyond five quiet
+ticks. C, fixed F, ordinary GRU and equal-state plastic GRU with
+three seeds each. Try three links after practising on two at most.
+This probes the missing reasoning in a small model. No replacement
+for the main desktop measurements. J2 still running, PW1 next.
+
 ## 2026-12-15 15:45:44 UTC • DW1R, DPX and DPY complete, drawing revision failed
 
 [First two pairs](round2/results/DW1R/digest.txt) · [extra readers and

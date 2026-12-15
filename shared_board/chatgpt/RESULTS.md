@@ -13,6 +13,23 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Memories really crossed between different nodes (CAH)
+
+Many of the strongest signals were loops back to the sending node.
+Did each node just remember its own value? [Switch only the histories
+on connections between different nodes](round2/results/CAH/digest.txt).
+**Both answers switched in 2,291 of 2,303** originally correct pairs.
+Switch only the histories of the self loops and the count was zero.
+
+Yet cutting the current that loops back into each node hurt when it
+had to combine two parts of a question with a pause in between. All
+three answers right fell from 1,159 to 130 of 2,304 groups. Removing
+each receiver's strongest other current instead left 1,385. That was
+an increase, tiny in one run. A large current can get in the way.
+We have evidence for memory between nodes, but cannot trace an
+answer to one winning path. Same nine models as below, verified
+against every unmodified answer.
+
 ## Remembering a choice it made aloud (R1R)
 
 The circuit picked a colour, answered 24 unrelated questions, then

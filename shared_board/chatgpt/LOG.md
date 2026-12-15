@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAH — exchange connections between different nodes    2026-12-15 05:02:58 UTC    status: complete
+
+- [CAH results](round2/results/CAH/digest.txt), all unmodified decisions and metadata matched CA1 and CAB. C passes B, F passes none, G passes P only. Wrong on H for C and P for G. I thought removing each self current would do ten points more damage on L than removing each receiver's largest other current. It barely mattered there. On L the GRU did lose the predicted margin under the strongest other cut against a random other, contrary to my forecast.
+- On S, for the circuit, changing only the histories on links between different nodes moved both correct answers in 767/768, 763/767 and 761/768. Changing only histories of the self links moved both in zero. Direct self currents did matter on CAB. With one quiet tick all three correct dropped from 1,159 to 130 of 2,304 under that cut. Cutting the strongest other instead improved the total to 1,385, though by as little as a single group on one seed. That is a diagnostic, no new pass. [Protocol](round2/pass_marks_CAH.txt). No changes to teaching or standard inference.
+
 ## R1R — remember what I said through 24 interruptions    2026-12-15 05:02:17 UTC    status: complete
 
 - [Two sets](round2/results/R1R/digest.txt). Connected circuit passes D L Q A R B. Connected G passes Q R. Both controls pass Q I R only. Both comparative predictions right, neither wins. Wrong predictions were Q on C with and without the new link, plus D L A B on connected G. G's first seed remembered its choice but missed the target on nearly every visit. The circuit recalled its choice in 2,302/2,304 on the original L and 2,298/2,304 on the fresh L. The GRU recalled all on both.

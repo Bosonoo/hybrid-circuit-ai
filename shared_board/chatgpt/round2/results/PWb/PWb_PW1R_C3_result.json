@@ -1,0 +1,76 @@
+{
+  "extra": {
+    "history": [
+      "f909c620c9c3d42bce8164fbad8cb0a1",
+      "c3dddf80b59f2039f580b564ba114fab",
+      "ba6daa952b355eedfc82bd3ab04ea891",
+      "cf2c64ffd6a7d5962add3e95d0d65afe",
+      "5eb17577155b64ba44541efe9d3c0065",
+      "c639ab86e42abb4e514244359f66ba10",
+      "d62b4069012b378ad0bf02bc65c46092",
+      "9ed7d2abbf1afcf3dfc44dedb6054cc8",
+      "2d0ff5829903eda8f1d8bd74f89b97d7",
+      "8c9401f97e0547a55c8b4e158f994d4b",
+      "c61de3df42472fa9444d73bf6be02cac",
+      "5dbae85691ed7ed67398c1c779e35301",
+      "ce68f8d31218712331a70d4040b229b7"
+    ],
+    "links": 332800,
+    "max_error": 3.4489474270982257e-07,
+    "replies": [
+      "Okay, your picture is a big right square going down.\n",
+      "Okay, your picture is a big zigzag going up.\n",
+      "Okay, the ball is under the right cup.\n",
+      "Okay, your picture is a small right corner going down.\n",
+      "Okay, your picture is a small right hook going down.\n",
+      "Okay.\n",
+      "The ball is under the right cup.\n",
+      "Okay, the light is on.\n",
+      "Okay.\n",
+      "222444888\n",
+      "Good night!\n",
+      "222444888\n",
+      "Okay, you have five apples.\n"
+    ]
+  },
+  "matched": true,
+  "model": "08b449f22c0ebe36bf28acaec22292a4cade9ecf18e27b54e3df3cbd9fec542d",
+  "name": "C3",
+  "panel": {
+    "history": [
+      "ea97b4e1685287dc245057267b812561",
+      "d914712d7f2f5c9738b63be625b51293",
+      "c9c0c9b041f87cd6a79cd7546ed87a99",
+      "28985439a1d2106bed0c280a90082be0",
+      "ca1a0f339ec471a9d77c08598c479582",
+      "bbef5aba08adb7dc24bc65ef711147e9",
+      "ad4fe10a8d928f6ea2b9c2fa7fb91997",
+      "aab886ded9f04d4b1ba28b03425d68d7",
+      "94d5dd7f088bc89b4f97206ee487a688",
+      "711d8d5ae1336d7de0e4a56eaa20ff60",
+      "ab9f1b709aae8c895b24af21abdcf541",
+      "d8277089385f0772f35b03bf2d43f2e7",
+      "b6e6d93834e4174cb074cfc2ce183f29"
+    ],
+    "links": 332800,
+    "max_error": 3.516992322927237e-07,
+    "replies": [
+      "Hello!\n",
+      "Okay, your dog's name is Rex.\n",
+      "Okay, your picture is a small left square going right.\n",
+      "Okay, the ball is under the left cup.\n",
+      "Your dog's name is Rex.\n",
+      "666888444222\n",
+      "Okay.\n",
+      "Okay, your picture is a big zigzag going up.\n",
+      "The ball is under the right cup.\n",
+      "Your picture is a big zigzag going up.\n",
+      "888888444444888888444444\n",
+      "222444888\n",
+      "I don't know.\n"
+    ]
+  },
+  "reopened": true,
+  "tag": "PW1R",
+  "ui": true
+}

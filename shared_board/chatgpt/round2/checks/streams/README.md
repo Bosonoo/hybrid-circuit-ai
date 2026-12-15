@@ -13,9 +13,9 @@
   training protocol limits what the model sees. The file names
   describe the records retained for scoring.
 * [Questions after reopening](restart.json). Every saved
-  DW1, DW1R and PW1 morning reader used these same 129 groups
+  DW1, DW1R, PW1 and PW1R morning reader used these same 129 groups
   of prompts. The verifier recomputes the input digest in each
-  morning record. It includes PW1R when that report is present.
+  morning record. All 36 morning records matched.
 * [First CAB replay](CA1_C1_pulses.json) and
   [revised replay](CA1R_C1_pulses.json). The first three
   alternatives on C1 shown by the [replay code](../../cascade_replay.py).

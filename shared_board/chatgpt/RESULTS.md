@@ -19,7 +19,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-178 rows including controls, repeats, engineering checks and both rounds.
+185 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -29,6 +29,8 @@ A high count in one column never replaces a missed gate.
 **Seeds 1 · 2 · 3**, in order. C is the circuit and G its paired GRU.
 F is the fixed circuit and P a GRU with the temporary connection
 budget. In SX, D is direct recurrence and S adds a series gate.
+**In PW1R and all its probes, P is diagnostic.** P2 failed
+[the replay checks](round2/results/PVR/digest.txt). Its results are retained.
 In round one, M and H are the earlier circuit and GRU with a notebook.
 The three scores can reuse the same test cases. They are separate
 fits. Test questions can recur across seeds. Four early window
@@ -41,7 +43,7 @@ archive rows read their linked JSON directly.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [PVS](round2/pass_marks_PVS.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [PVS](round2/pass_marks_PVS.txt).
 
 ### First round with the original speaker
 
@@ -275,8 +277,58 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) ·
 | [DPT PW1](round2/results/DPT/digest.txt#L110) · [plan](round2/pass_marks_DPT.txt) | [Located the first wrong step in PW1](round2/first_error.py) | First error at a turn or end after 12 messages /128 | C 83 · 68 · 71<br>F 32 · 65 · 15<br>G 7 · 10 · 112<br>P 22 · 7 · 16 | Where errors started varied across seeds. |
 | [PVR before](round2/results/PVR/digest.txt#L7) · [plan](round2/pass_marks_PVR.txt) | [Replay PW1 on two devices](round2/device_replay.py) | Differing replies /1,867 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | All states and replies agreed within the stated checks. |
 | [PVR](round2/results/PVR/digest.txt#L23) · [plan](round2/pass_marks_PVR.txt) | [Repeat for the local write rule](round2/device_replay.py) | Differing replies /1,867 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 17 · 0 | P2 also missed both training-state checks. All circuit seeds passed. |
+| [PW1R](round2/results/PW1R/digest.txt#L194) · [plan](round2/pass_marks_PW1R.txt) | [Learnt how readily each end changes a wire](round2/pulse_local.py) · [test](round2/pulse_local_exam.py) | Whole visits on long reader 7001 | C 75/967 · 79/967 · 80/967<br>F 0/967 · 0/967 · 0/967<br>G 0/967 · 0/967 · 0/967<br>P 0/967 · 0/967 · 0/967 | All eight core checks passed. Far fewer whole long visits than predicted. |
+| [PW1R third](round2/results/PW1R/digest.txt#L742) · [plan](round2/pass_marks_PW1R.txt) | [Retested the local update on reader 8101](round2/pulse_local.py) · [test](round2/pulse_local_exam.py) | Whole visits on long reader 8101 | C 85/969 · 96/969 · 103/969<br>F 0/969 · 0/969 · 0/969<br>G 1/969 · 0/969 · 1/969<br>P 1/969 · 0/969 · 0/969 | Long visits remained unreliable on the new pair. |
+| [PWF revised](round2/results/PWF/second.txt#L15) · [plan](round2/pass_marks_PWF.txt) | [Recounted earlier names for PW1R](round2/pulse_frequency.py) | Reader 7000 earlier /117 | C 10 · 16 · 9<br>F 2 · 3 · 0<br>G 5 · 7 · 4<br>P 3 · 1 · 5 | Only 184/2,601 earlier names correct over the four readers. |
+| [PWE revised](round2/results/PWE/second.txt#L8) · [plan](round2/pass_marks_PWE.txt) | [Rechecked the corrections after local training](round2/pulse_edits.py) | A recent, all four /768 | C 10 · 25 · 13<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | The unchanged cat was lost even with both updated answers correct. |
+| [PWb](round2/results/PWb/digest.txt#L17) · [plan](round2/pass_marks_PWb.txt) | [Rebuilt individual currents and replayed PW1R](round2/wire_desk_test.py) | Fresh matches | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | Tracing the signals left every recorded answer unchanged. |
+| [DPA PW1R](round2/results/DPA/second.txt#L7) · [plan](round2/pass_marks_DPA.txt) | [Matched words and remembered steps in PW1R](round2/picture_compare.py) · [test](round2/picture_compare_report.py) | Held drawings after 12 turns /128 | C 92 · 48 · 52<br>F 0 · 0 · 2<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Words were stronger than drawing. Missed the description mark at the longer delay. |
+| [DPT PW1R](round2/results/DPT/second.txt#L10) · [plan](round2/pass_marks_DPT.txt) | [Located the first wrong step in PW1R](round2/first_error.py) | First error at a turn or end after 12 messages /128 | C 31 · 80 · 69<br>F 32 · 65 · 15<br>G 7 · 10 · 112<br>P 17 · 4 · 12 | 347 of 366 first recall errors were at a turn or stop across delays. |
 
 <!-- last line of seed index -->
+
+## What a change at each end of a wire did
+
+[PW1R, including the matched controls](round2/PULSE_WORLD.md#what-the-local-multiplier-changed).
+The circuit learned six extra coefficients per cell controlling how
+easily its wires should change. Its persistent state stayed at 80
+voltages and 6,400 temporary connection values. All three seeds
+passed all eight core tests on all three pairs of readers. The
+previous C1 miss on revised pictures rose from 473 to 500 of 530.
+There is no free choice of reading time. The word interface,
+four ticks and reply clock are supplied. This tests a small typed
+world with pen steps. The B1 desktop exam remains separate.
+
+Long visits entirely right rose from 768 to 840 of 8,703. I had
+predicted the longer-session requirement would pass. It missed,
+as did unfamiliar drawings and the required improvement over PW1.
+The plain GRU got 2 of 8,703. One changing-link GRU failed the
+[replay checks](round2/results/PVR/digest.txt) and the family missed
+immediate drawing, which I expected to pass. F and G forecasts held.
+[PWb](round2/results/PWb/digest.txt) reconstructed 665,600 signals
+in each C and F run within tolerance and preserved replies in all
+controls. This is a display check. All 36 morning prompt files for
+the four world designs matched the 129 restart histories.
+
+[Name order](round2/results/PWF/second.txt). C got 11,815/12,309
+when one role had a name and 2,021/2,388 for the last named of
+several. For an earlier one, only 184/2,601. It substituted the
+latest name 1,430 times. A gap of just two to five turns still
+gave only 82/873. The short-gap difference K held unexpectedly.
+[Separate corrections](round2/results/PWE/second.txt) gave C
+2,203/2,304 changed dogs and 2,303/2,304 drawings, but only
+50/2,304 unchanged cats on A. All four answers came together
+just 10, 25 and 13 times out of 768. G got zero each seed.
+My predictions that T and M would pass on A were wrong. No
+family passed any PWE panel.
+
+[Matched pictures and first mistakes](round2/LEADS.md#the-same-corrected-pictures-after-learning-when-to-write).
+C got the first leg right in 768/768 held drawings, completed 402
+from memory and 456 when the full name was supplied. 347/366 first
+mistakes from memory happened at a turn or the end. Repeating the
+words rescued 145 drawings and spoiled 91. The W prediction missed.
+Only the T boundary prediction earned a positive DPT result. All
+9,216 held triplets are available to inspect, across four studies.
 
 ## Can the pulse models repeat their answers on a different device?
 

@@ -234,6 +234,67 @@ the counts from both the ordinary and flat versions. Flat sets
 each local multiplier to one. The two answers cannot change one
 another. Flat is strictly an offline test of trained reliance.
 
+### What the local multiplier changed
+
+[Revised scores](results/PW1R/digest.txt) · [Same streams before revision](checks/PW1R/digest.txt)
+· [Predeclared decisions](pass_marks_PW1R.txt). All six reading streams
+per model. Table entries pool counts across training seeds and the
+three reading pairs to show magnitude. A pass requires each seed on
+each applicable pair. Short visits are 6–20 turns. Long ones have
+30–48. Whole visits require every answer and movement to be exact.
+
+| Measure in % | PW1 C | PW1R C | F | G | P* |
+|---|---:|---:|---:|---:|---:|
+| Told answer, short | 87.74 | 88.31 | 12.52 | 16.36 | 7.42 |
+| Entire short visit | 70.88 | 71.77 | 7.37 | 8.91 | 4.46 |
+| Told answer, long | 72.22 | 72.07 | 11.16 | 13.12 | 6.86 |
+| Told after at least 11 turns, long | 45.58 | 47.66 | 8.46 | 9.55 | 5.29 |
+| Entire long visit | 8.82 | 9.65 | 0 | 0.02 | 0.01 |
+| Corrected picture, short | 92.59 | 93.07 | 2.64 | 11.94 | 0.17 |
+| Unseen picture named, short | 58.88 | 55.90 | 47.87 | 52.86 | 38.42 |
+| Unseen picture from memory, short | 51.60 | 51.08 | 0.17 | 0 | 0 |
+
+C is the circuit with changing wires. Columns F, G and P are
+PW1R's fixed circuit, ordinary GRU and GRU, trained on the same
+examples. The last has
+the same changing-link state budget. *P is diagnostic, because
+of the [failed P2 replay](#pvr-the-two-stopped-pw1r-reads).
+F and G are independently checked. Unseen here means one of
+eight combinations of things seen separately. The question
+mixture varies between short and long tests.
+
+**The main difference is in the weakest run.** PW1 C1 missed
+the corrected picture threshold on the fresh set at 473/530.
+PW1R C1 reached 500/530 there. All revised circuits met V0 and
+B1–B8, including all 129 save-and-reopen comparisons per seed.
+The six sample replies and 959 later answers in other histories
+repeated exactly, with identical final state on CPU. Against
+the answer key those 959 scored 918, 913 and 924. The state
+includes the link values. Saving only learned weights is a
+different test. There is no release claim for a real desktop.
+
+**Why I would keep the links, and keep testing the write rule.**
+On short readers C got 71,506/80,973 told answers. Reading after
+one tick gave 18,580. Erasing only link changes before each message
+gave zero told answers and zero of 4,590 corrected drawings while
+immediate named drawing still scored 94.50%. Erasing only voltages
+gave 32,361 told answers. Returning the new multiplier to a fixed
+one after training gave 51,962. The trained network relies on both
+the links and the sensitivity of a write. This intervention uses
+weights trained to expect that sensitivity. The fair comparison
+for improvement is against PW1 trained without it.
+
+In that comparison the circuit got 840/8,703 complete long visits
+versus 768. The 15% mark was missed by every run, and its rate
+for long questions about told facts barely moved. The prespecified
+gain (I) was missed. I incorrectly predicted L and predicted B5
+for P. All other family predictions on PW1R held. C passed A, S,
+M, D and K among the added checks. It missed N, R, H, U, L and I.
+The fixed circuit and plain GRU passed V0, B5 and B8. P repeated
+V0 and B8 only in the diagnostic. The original PW1 forecasts for
+the added pair all held. Neither the intervened readouts nor
+the comparison on saved states count as independent training.
+
 ## PVR. The two stopped PW1R reads
 
 [Before seeing the other scores](pass_marks_PVR.txt) · [Evidence](results/PVR/digest.txt)

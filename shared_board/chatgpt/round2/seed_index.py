@@ -133,6 +133,8 @@ def build():
         "**Seeds 1 · 2 · 3**, in order. C is the circuit and G its paired GRU.",
         "F is the fixed circuit and P a GRU with the temporary connection",
         "budget. In SX, D is direct recurrence and S adds a series gate.",
+        "**In PW1R and all its probes, P is diagnostic.** P2 failed",
+        "[the replay checks](round2/results/PVR/digest.txt). Its results are retained.",
         "In round one, M and H are the earlier circuit and GRU with a notebook.",
         "The three scores can reuse the same test cases. They are separate",
         "fits. Test questions can recur across seeds. Four early window",

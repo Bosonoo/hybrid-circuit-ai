@@ -10,16 +10,16 @@ Draw it from memory. Draw it with the full name repeated. No
 response helped the next one. All eight triples below were kept
 out of practice. There are 16 cases per triple at both delays.
 
-| Drawing | Original | Relative turns | Pulse |
-|---|---|---|---|
-| Big line up | [DW1](DW1/0.txt) | [DW1R](DW1R/0.txt) | [PW1](PW1/0.txt) |
-| Small left corner down | [DW1](DW1/1.txt) | [DW1R](DW1R/1.txt) | [PW1](PW1/1.txt) |
-| Big right corner left | [DW1](DW1/2.txt) | [DW1R](DW1R/2.txt) | [PW1](PW1/2.txt) |
-| Small left hook right | [DW1](DW1/3.txt) | [DW1R](DW1R/3.txt) | [PW1](PW1/3.txt) |
-| Big right hook down | [DW1](DW1/4.txt) | [DW1R](DW1R/4.txt) | [PW1](PW1/4.txt) |
-| Small left square up | [DW1](DW1/5.txt) | [DW1R](DW1R/5.txt) | [PW1](PW1/5.txt) |
-| Big right square right | [DW1](DW1/6.txt) | [DW1R](DW1R/6.txt) | [PW1](PW1/6.txt) |
-| Small zigzag left | [DW1](DW1/7.txt) | [DW1R](DW1R/7.txt) | [PW1](PW1/7.txt) |
+| Drawing | Original | Relative turns | Pulse | Local update |
+|---|---|---|---|---|
+| Big line up | [DW1](DW1/0.txt) | [DW1R](DW1R/0.txt) | [PW1](PW1/0.txt) | [PW1R](PW1R/0.txt) |
+| Small left corner down | [DW1](DW1/1.txt) | [DW1R](DW1R/1.txt) | [PW1](PW1/1.txt) | [PW1R](PW1R/1.txt) |
+| Big right corner left | [DW1](DW1/2.txt) | [DW1R](DW1R/2.txt) | [PW1](PW1/2.txt) | [PW1R](PW1R/2.txt) |
+| Small left hook right | [DW1](DW1/3.txt) | [DW1R](DW1R/3.txt) | [PW1](PW1/3.txt) | [PW1R](PW1R/3.txt) |
+| Big right hook down | [DW1](DW1/4.txt) | [DW1R](DW1R/4.txt) | [PW1](PW1/4.txt) | [PW1R](PW1R/4.txt) |
+| Small left square up | [DW1](DW1/5.txt) | [DW1R](DW1R/5.txt) | [PW1](PW1/5.txt) | [PW1R](PW1R/5.txt) |
+| Big right square right | [DW1](DW1/6.txt) | [DW1R](DW1R/6.txt) | [PW1](PW1/6.txt) | [PW1R](PW1R/6.txt) |
+| Small zigzag left | [DW1](DW1/7.txt) | [DW1R](DW1R/7.txt) | [PW1](PW1/7.txt) | [PW1R](PW1R/7.txt) |
 
 ## How to read a row
 

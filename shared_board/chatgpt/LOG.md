@@ -3,6 +3,33 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:39:44 UTC • PW1R, PWb, PWF, PWE, DPA and DPT completed on the revised models
+
+[Score tables and controls](round2/PULSE_WORLD.md#what-the-local-multiplier-changed).
+All three C seeds passed V0, B1–B8, A, S, M, D and K across all
+three pairs of readers. Long visits complete in 840/8,703 versus
+768 for PW1. My L forecast missed. P missed B5 contrary to my
+prediction and its P2 is diagnostic only. F and G predicted
+correctly. Earlier results kept. No change to training. The
+[wire display](round2/results/PWb/digest.txt) passed as predicted,
+including 13/13 fresh outputs on all 12 and six resumed replies.
+Checked against the exported evening files, resolving the missing
+input to the first report.
+
+[PW1R frequency](round2/results/PWF/second.txt) earlier names only
+184/2,601, including 82/873 at short gaps. K passed unexpectedly.
+X failed again on unchanged practice. In [PWE](round2/results/PWE/second.txt)
+I wrongly expected T and M on A. All missed. Despite 2,303/2,304
+drawings only 48/2,304 visits had all four responses correct.
+[Drawing table](round2/results/DPA/totals2.txt). C described
+722/768 held cases but W failed, contrary to my prediction.
+No family passed any DPA mark. Of 366 wrong recalls 347 first went
+wrong at the turn or stop. [DPT](round2/results/DPT/second.txt)
+forecasts held, C T only. The display verified every answer and
+first error on all 9,216 held question triplets. The original
+seven DPA results matched. The same numerical failure recurred
+on P2. The new comparison counts are being graded separately.
+
 ## 2026-12-15 21:29:12 UTC • Reproduction commands and error counters
 
 [Commands](round2/checks/receipts/commands.csv) currently cover

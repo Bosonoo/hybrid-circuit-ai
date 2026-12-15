@@ -237,6 +237,42 @@ before the steps, check turning direction and stopping
 separately on the same corrections. This result is about DW1.
 [DW1R and PW1](results/DPT/digest.txt) missed the all-seed marks.
 
+### The same corrected pictures after learning when to write
+
+[All answers](checks/drawings/README.md) · [Shapes](results/DPA/totals2.txt)
+· [First errors](results/DPT/totals2.txt) · [Paired changes](results/DPT/pairs2.txt).
+The same 16 contexts per picture at both delays. Each column
+below totals 768 replies across eight combinations and three seeds.
+
+| PW1R | C | F | G | P, diagnostic |
+|---|---:|---:|---:|---:|
+| Said the exact description | 722 | 5 | 30 | 0 |
+| Drew from the corrected history | 402 | 2 | 0 | 0 |
+| Drew when told all the words again | 456 | 362 | 387 | 288 |
+
+**A first leg can be entirely right and still lead to the wrong
+picture.** In C, the whole first leg was right on every case.
+Of the 366 wrong recalls, 208 first went wrong at a turn and 139
+at the stop. In 305 of these 347 cases C also gave the correct
+description when asked separately. Among 123 malformed drawings
+104 first went wrong at either boundary. Every one of the other
+243 mistakes was a legal drawing of a different shape with the
+intended size and starting direction. Do not infer the same
+diagnosis for G, where the first move alone was wrong in 394.
+
+Repeating the name rescued 91/139 missed stops and 37/208
+wrong turns. It spoiled 91 correct drawings, including **all 28**
+of the small zigzags that C retrieved successfully from memory.
+[All zigzag cases](checks/drawings/PW1R/7.txt). In the matched test
+after twelve intervening messages C1, C2 and C3 recalled 92,
+48 and 52 of 128 drawings. They described 118, 110 and 112.
+The last two miss the 90% threshold. Averaging across contexts
+would hide that. I predicted the W mark incorrectly. None of
+the four families passed a DPA gate. On DPT only T passed for
+C, as predicted. For a lesson in making a plan before drawing,
+measure separately where the plan diverges, where the movement
+diverges and whether a repeated description undoes a good plan.
+
 ### A result on the other branch worth following
 
 The other branch now has a closer experiment than the earlier
@@ -593,7 +629,13 @@ together, so this is not an isolated estimate of a clock's value.
   DW1 got 93.96% there. One surface score of 87.95% on short
   told answers concealed how often bindings were lost. The
   [local write rule](pass_marks_PW1R.txt) and [lesson-order test](pass_marks_BN1.txt)
-  ask different questions about this failure.
+  ask different questions about this failure. [The revised
+  circuit](PULSE_WORLD.md#what-the-local-multiplier-changed)
+  now passes B1–B8. [Its score on earlier names](results/PWF/second.txt)
+  is still only 184/2,601. It was 95.99% with a single named role.
+  In [the matched corrections](results/PWE/second.txt), it recalled
+  2,203/2,304 changed dogs and 50/2,304 unchanged cats. Repeating
+  the same history with only the requested role changed matters.
 
 [Circuit Paths](CASCADE.md#cpa-inspect-the-question-and-its-competing-paths)
 runs CP1 one question at a time in a local window. Its [engineering

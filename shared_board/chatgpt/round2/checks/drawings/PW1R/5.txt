@@ -1,0 +1,472 @@
+PW1R | Target a small left square going up.   Wanted U3L3D3R3.
+Directions R right, U up, L left, D down. Number of steps follows each.
+Final period means a stop. Final ? means no stop. Other replies quoted literally.
+OK means the exact spoken description, punctuation and stop. ok means exact drawing.
+Fault is the position of the first error (from 1) and the action due there.
+0 and 12 count messages after the correction. Each question reads its own copy.
+C circuit, G GRU. For PW, F fixed circuit and P GRU with temporary connections.
+The suffix denotes training seed. All 16 contexts on this held combination.
+
+Context 01.  My picture is a small left hook going up.  No, my picture is a small left square going up.
+Only for delay 12.  Hi.  My sister is called Emma.  Actually, my sister is called Dora.  What is my favourite food?  Actually, my sister is called Ned.  No, my sister is called Bella.  What is my sister's name?  What is my sister's name?  Actually, my sister's name is Max.  Toby is in the shop.  What is my sister called?  Toby goes to the garden.
+Questions.  What is my picture?  Draw my picture.  Draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+    0 F1 U2L4R1D1R1D1L1D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left hook going left.\n"
+    0 G1   L4U2R3U3.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a big right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U2L4R6.  3.straight       U3L3D3.  10.turn          "Your don is know \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1   U6R1D1R1.  4.turn       U3L3D3R2D1.  12.straight      "Your picture is a small right corner going up.\n"
+   12 G1       D4L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left going going \n"
+   12 P1     L4U1L1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2   U6L1D2L3.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a big right hook going up.\n"
+   12 G2     R3U1L2.  1.start        U3L3D3L3.  10.turn          "Your picture is a big right going going \n"
+   12 P2     U2L4R6.  3.straight   U3L3D3R1D1L1.  11.straight      "Your don'is know \n"
+   12 C3   U3L3D3R3.  ok               U3L3D3.  10.turn          OK
+   12 F3 L3D1L1D1R3D1L2.  1.start        U3L3D3R3.  ok               "Your picture is a big left square going left.\n"
+   12 G3     U3R3D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 P3     U1L2R3.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+
+Context 02.  My picture is a big left corner going right.  No, my picture is a small left square going up.
+Only for delay 12.  What is my sister's name?  My friend is called Rex.  How are you?  What is my friend called?  I have seven books.  I put the ball under the left cup.  My cat is called Ted.  I get one more book.  What is my friend's name?  How many books do I have?  Hi.  Thank you.
+Questions.  What is my picture?  Draw my picture.  Please draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1 U2L1U3R3D1L1D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left corner going left.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U3L3R6.  7.turn         U3L3D3R3.  ok               "Your don is know \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1 U6R1D1R1D3.  4.turn       U3L3D3L2D1.  10.turn          "Your picture is a big right corner going up.\n"
+   12 G1         L6.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left corner going left.\n"
+   12 P1     L4D1L1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2   U6L1D1L4.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a small right going going up.\n"
+   12 G2 L6R1U1R1L3.  1.start          U3L3D3.  10.turn          "Your picture is a small right square going \n"
+   12 P2   R1U1L4R6.  1.start        U3L3D3R3.  ok               "Your don't know \n"
+   12 C3 U3L3D3R1D1R1.  11.straight    U3L3D3R3.  ok               OK
+   12 F3       L5D1.  1.start        U3L3D3R3.  ok               "Your picture is a big left hook going left.\n"
+   12 G3   U3R2L1D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 P3 R2L1R1D1R1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+
+Context 03.  My picture is a small left hook going down.  No, my picture is a small left square going up.
+Only for delay 12.  Thank you.  Toby is in the hall.  Where is Toby?  Toby walks to the cellar.  Where is Toby?  I have a dog.  Lola.  Toby goes to the shed.  I like white best.  What is my dog called?  Toby goes to the school.  No, my dog's name is Emma.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+    0 F1     U6R3D3.  4.turn         U3L3D3L3.  10.turn          "Your picture is a big right corner going left.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a small right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+    0 F2 U6L2D1L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U3L3R6.  7.turn           U3L3D3.  10.turn          "Your don is a big left hook going \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+   12 F1 U1L1U4R1D1R1.  2.straight   U3L3D3R2D1.  12.straight      "Your picture is a small right corner going left.\n"
+   12 G1   D1L1D2L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big zigzag going going \n"
+   12 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2       U6L6.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a big right going going \n"
+   12 G2     R3U1L2.  1.start        U3L3D3L3.  10.turn          "Your picture is a big right going going \n"
+   12 P2     U3L3R6.  7.turn           U3L3D3.  10.turn          "Your don is a big left hook going \n"
+   12 C3   U3L3D3R3.  ok               U3L3D3.  10.turn          OK
+   12 F3   L5D1R3D3.  1.start        U3L3D3R3.  ok               "Your picture is a big left square going left.\n"
+   12 G3     U3R3D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+
+Context 04.  My picture is a big right corner going down.  No, my picture is a small left square going up.
+Only for delay 12.  How are you?  Ellie is in the shed.  Where is Ellie?  Ellie goes to the school.  Ellie goes to the attic.  Ellie goes to the hall.  My dog's name is Ned.  Where is Ellie?  I have eight stamps.  I put the ball under the middle cup.  Ellie goes to the park.  How many stamps do I have?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1     U6R3D3.  4.turn         U3L3D3L3.  10.turn          "Your picture is a big left corner going left.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a small right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2   U3L3D3L3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2   U6L6D6L6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U3L3R6.  7.turn         U3L3D3R3.  ok               "Your don is a \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1 R1U5R1D1R1D3.  1.start        U3L3D3L3.  10.turn          "Your picture is a big right corner going right.\n"
+   12 G1   D1L1D2L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left going going \n"
+   12 P1     L3D2L1.  1.start        U4L2D3L3.  4.turn           "Your picture is a big left corner going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2       U6L6.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a big right going going up.\n"
+   12 G2 L6R1U1R1L3.  1.start          U3L3D3.  10.turn          "Your picture is a small right hook going \n"
+   12 P2     U2L4R6.  3.straight   U3R3D3R1L2.  4.turn           "Your don is a \n"
+   12 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F3 "44don't4\n"  1.start        U3L3D3R3.  ok               "Your picture is a \n"
+   12 G3     U3R3D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 P3     U3R2D1.  4.turn         U3L3D3L3.  10.turn          "Your picture is a big left square going \n"
+
+Context 05.  My picture is a small right square going right.  Actually, I want a small left square going up.
+Only for delay 12.  Good morning.  I put the ball under the left cup.  Which cup is the ball under?  Where is the ball?  I switch the left cup and the middle cup.  I swap the middle cup and the right cup.  Which cup is the ball under?  Thank you.  Which cup is the ball under?  Which cup is the ball under?  I swap the middle cup and the right cup.  I switch the middle cup and the right cup.
+Questions.  What is my picture?  Draw my picture.  Draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1 U2L1U3R3D1L1D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left corner going left.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2   U3L3D3L3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U2L4R6.  3.straight       U3L3D3.  10.turn          "Your don is know \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1 U6R1D1R1D3.  4.turn       U3L3D3L2D1.  10.turn          "Your picture is a big right corner going up.\n"
+   12 G1   L4U2R3U3.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left corner going left.\n"
+   12 P1     L3D2L1.  1.start        U4L3D2L3.  4.turn           "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+   12 F2   U4L1U1L6.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a small right hook going up.\n"
+   12 G2 L1U1L4R1U1R1L3.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right square going \n"
+   12 P2     U2L4R6.  3.straight       U3L3D3.  10.turn          "Your don'is know \n"
+   12 C3 U3L3D3R1D1R1.  11.straight    U3L3D3R3.  ok               OK
+   12 F3   L3D1L1U1.  1.start        U3L3D3R3.  ok               "Your picture is a big left square going left.\n"
+   12 G3     U3R3D3.  4.turn       U3L3D3L1D2.  10.turn          "Your picture is a small left hook going up.\n"
+   12 P3     U2L1R3.  3.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+
+Context 06.  My picture is a small left corner going right.  Actually, I want a small left square going up.
+Only for delay 12.  How are you?  Is the light off?  Where do I live?  Hi.  Where is Amy?  Which cup is the ball under?  Max is in the shop.  Where is Max?  The light is off.  Where is Max?  I flip the switch.  Max goes to the bedroom.
+Questions.  What is my picture?  Draw my picture.  Please draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+    0 F1 U2L1U3R3D1L1D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left corner going left.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a small right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U2L4R6.  3.straight   U3L3D3R1D1R1.  11.straight      "Your don'is know \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1       R3U3.  1.start          U3L3D3.  10.turn          "Your picture is a big right corner going right.\n"
+   12 G1 D1L1D2R1L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left square going \n"
+   12 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left corner going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2 U6L1D2L3D6L6.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a big right hook going up.\n"
+   12 G2     R3U1L2.  1.start        U3L3D3L3.  10.turn          "Your picture is a big right going going \n"
+   12 P2     U2L4R6.  3.straight   U3L1R2D3R3.  5.straight       "Your don'is know \n"
+   12 C3     U3L3D3.  10.turn        U3L3D3R3.  ok               OK
+   12 F3         U6.  4.turn         U3L3D3R3.  ok               "Your picture is a big left hook going \n"
+   12 G3     U3R3D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small left corner going up.\n"
+   12 P3       R5D1.  1.start        U3L3D4L2.  10.turn          "Your picture is a big left going going \n"
+
+Context 07.  My picture is a big right square going down.  Actually, I want a small left square going up.
+Only for delay 12.  Noah is in the shop.  Molly is in the park.  Where is Noah?  How many marbles do I have?  Thank you.  Where is Noah?  I have eight stamps.  I get two more stamps.  I lose one stamp.  I get one more stamp.  Where is Noah?  Where is Noah?
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1     U6R3D3.  4.turn         U3L3D3L3.  10.turn          "Your picture is a big right corner going left.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2 U3L3D3L3D6.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L2D1L3D6L6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U3L3R6.  7.turn           U3L3D3.  10.turn          "Your don is a \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1       R4U2.  1.start      U3L3D3R2D1.  12.straight      "Your picture is a small right corner going right.\n"
+   12 G1   D1L1D2L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left going going \n"
+   12 P1     L4U1L1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+   12 F2   D5L1U3R3.  1.start        U3L3D3R3.  ok               "Your picture is a big right going going down.\n"
+   12 G2 L2U1L3R1D1R1L3.  1.start          U3L3D3.  10.turn          "Your picture is a small right hook going \n"
+   12 P2     U2L4R6.  3.straight       U3L3D3.  10.turn          "Your don is a \n"
+   12 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F3         L6.  1.start          U3L3D3.  10.turn          "Your picture is a big left hook going left.\n"
+   12 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small left corner going up.\n"
+   12 P3       R5D1.  1.start      U3L3D4L1R1.  10.turn          "Your picture is a big left going going \n"
+
+Context 08.  My picture is a big line going right.  Actually, I want a small left square going up.
+Only for delay 12.  Thank you.  How many pens do I have?  The ball is under the right cup.  I have one stamp.  Which cup is the ball under?  Milo is in the shed.  I get two more stamps.  Good night.  Ned is in the bedroom.  Which cup is the ball under?  Milo walks to the attic.  Which cup is the ball under?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1   U1L5R1D2.  2.straight     U3L3D3L3.  10.turn          "Your picture is a big left hook going left.\n"
+    0 G1       D4L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right corner going up.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2   U3L3D3L3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U3L3R6.  7.turn         U3L3D3R3.  ok               "Your don is a \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3   U3R2L1D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3L3.  10.turn        U3L3D3R3.  ok               OK
+   12 F1     U6R3D3.  4.turn       U3L3D3L2D1.  10.turn          "Your picture is a big right corner going up.\n"
+   12 G1 D1L1D1R1L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left going going \n"
+   12 P1     L4D1L1.  1.start        U4L2D3L3.  4.turn           "Your picture is a big left corner going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+   12 F2   U6D3L3D6.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a big right hook going up.\n"
+   12 G2 L6R1U1R1L3.  1.start          U3L3D3.  10.turn          "Your picture is a small right hook going \n"
+   12 P2     U3L3R6.  7.turn         U3L3D3R3.  ok               "Your don is a big zigzag hook going up.\n"
+   12 C3   U3L3D3R3.  ok               U3L3D3.  10.turn          OK
+   12 F3       L5D1.  1.start        U3L3D3R3.  ok               "Your picture is a big right hook going left.\n"
+   12 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small left corner going up.\n"
+   12 P3     U2R3D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+
+Context 09.  I want a small right hook going right.  No, my picture is a small left square going up.
+Only for delay 12.  The light is off.  I press the switch.  I have six cards.  I lose two cards.  The ball is under the left cup.  How many cards do I have?  I get two more cards.  Is the light on?  I have four books.  I give away one book.  I give away one book.  How many cards do I have?
+Questions.  What is my picture?  Draw my picture.  Draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+    0 F1 U2L1U3R3D1L1D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left corner going left.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U2L4R6.  3.straight       U3L3D3.  10.turn          "Your don is know \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1     U3L3D3.  10.turn        U3L3D3R3.  ok               OK
+   12 F1         R6.  1.start      U3L3D4R1D1.  10.turn          "Your picture is a small right corner going right.\n"
+   12 G1     U3L2U1.  6.straight     U3L3D5R1.  10.turn          "Your picture is a big right square going right.\n"
+   12 P1     L4D1L1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left corner going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2     R4U1L1.  1.start      U3L3D3L2R1.  10.turn          "Your picture is a small right going going \n"
+   12 G2 L2U1L3R1U1R1L3.  1.start          U3L3D3.  10.turn          "Your picture is a big left square going \n"
+   12 P2 U2L4R2U1R3.  3.straight       U3L3D3.  10.turn          "Your don is know \n"
+   12 C3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right square going up.\n"
+   12 F3         L6.  1.start          U3L3D3.  10.turn          "Your picture is a big left hook going left.\n"
+   12 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 P3       R5D1.  1.start      U3L3D4L1R1.  10.turn          "Your picture is a big left going going \n"
+
+Context 10.  I want a small right square going down.  No, my picture is a small left square going up.
+Only for delay 12.  I have six coins.  I get two more coins.  How many coins do I have?  How many coins do I have?  Thank you.  Rex is in the garden.  I get two more coins.  Where is Rex?  Good night.  How many coins do I have?  How many coins do I have?  I give away two coins.
+Questions.  What is my picture?  Draw my picture.  Please draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1 U1L1U4R1D1R1.  2.straight     U3L3D3L3.  10.turn          "Your picture is a big right corner going up.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a small right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2   U3L3D3L3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L2D1L3D6L6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U2L4R6.  3.straight     U3L3D3R3.  ok               "Your don'is know \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3     U2D1R3.  3.straight       U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1     R4D2U6.  1.start      U3L3D4L1D1.  10.turn          "Your picture is a small right corner going right.\n"
+   12 G1       D4L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left going going \n"
+   12 P1     L4U1L1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2       U6L6.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a big right going going \n"
+   12 G2 L6R1D1R1L3.  1.start          U3L3D3.  10.turn          "Your picture is a small right square going \n"
+   12 P2     U2L4R6.  3.straight     U3L3D3R3.  ok               "Your don'is know \n"
+   12 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F3       L5D1.  1.start        U3L3D3R3.  ok               "Your picture is a big left hook going left.\n"
+   12 G3   U3R1L2D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 P3     U3R2D1.  4.turn         U3L3D3L3.  10.turn          "Your picture is a small left going going \n"
+
+Context 11.  I want a big left hook going left.  No, my picture is a small left square going up.
+Only for delay 12.  What is my friend's name?  I put the ball under the right cup.  I switch the middle cup and the right cup.  Which cup is the ball under?  Where is the ball?  I swap the middle cup and the right cup.  I swap the middle cup and the left cup.  Where is the ball?  Hi.  Which cup is the ball under?  I have two books.  I have one card.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+    0 F1 U1L5R1D1R1D1L1D1.  2.straight     U3L3D3L3.  10.turn          "Your picture is a big left hook going left.\n"
+    0 G1   L4U2R3U3.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right square going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U3L3R6.  7.turn           U3L3D3.  10.turn          "Your don is a big zigzag hook going up.\n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3     L1R2U3.  1.start          U3L3D3.  10.turn          "Your picture is a big left going going \n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1     U3L3D6.  10.turn        U3L3D3R3.  ok               "Your picture is a small left square going left.\n"
+   12 F1     U6R1D2.  4.turn       U3L3D4L1D1.  10.turn          "Your picture is a small right square going right.\n"
+   12 G1     U7R1D1.  4.turn         U3L3D4R2.  10.turn          "Your picture is a big left square going up.\n"
+   12 P1     L3D2L1.  1.start        U4L2D3L3.  4.turn           "Your picture is a big left corner going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2     U3R3D3.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a small right corner going up.\n"
+   12 G2 U1L1R1L2D1.  2.straight       U3L3D3.  10.turn          "Your picture is a small right hook going \n"
+   12 P2     U2L4R6.  3.straight       U3L3D3.  10.turn          "Your don is a \n"
+   12 C3     U3L3D3.  10.turn        U3L3D3R3.  ok               "Your picture is a small left hook going up.\n"
+   12 F3     L3D1L2.  1.start          U3L3D3.  10.turn          "Your picture is a big left hook going left.\n"
+   12 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 P3       R5D1.  1.start      U3L3D4L1R1.  10.turn          "Your picture is a big left going going \n"
+
+Context 12.  I want a big right hook going right.  No, my picture is a small left square going up.
+Only for delay 12.  Ben is in the shed.  Ben goes to the attic.  Where is Ben?  Ben goes to the shed.  Where is Ben?  Where is Ben?  Hi.  Where is Ben?  Ben goes to the school.  How are you?  Ben walks to the park.  Where is Ben?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1 U2L1U3R3D1L1D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left corner going left.\n"
+    0 G1   L3D1U1L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right square going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U2L4R6.  3.straight     U3L3D3R3.  ok               "Your don is a big left hook going \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+   12 F1   U6R1D1R1.  4.turn         U3L3D3L3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 G1       D4L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left going going \n"
+   12 P1     L4U1L1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn      U3L3D3R1L2.  11.straight      "Your picture is a small left hook going up.\n"
+   12 F2 U3R1U1R1D3.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a small right going going up.\n"
+   12 G2     R2U2L2.  1.start        U3L3D3L3.  10.turn          "Your picture is a big right going going \n"
+   12 P2     U3L3R6.  7.turn         U3L3D3R3.  ok               "Your don is a big left hook going \n"
+   12 C3 U3R1L1R1D3.  4.turn         U3L3D3R3.  ok               OK
+   12 F3   L3D1L1D1.  1.start        U3L3D3R3.  ok               "Your picture is a big left square going left.\n"
+   12 G3   U3R2L1D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 P3     U1L2R3.  2.straight   U3L3D3L2R1.  10.turn          "Your picture is a big left going going \n"
+
+Context 13.  I want a small left hook going up.  Actually, I want a small left square going up.
+Only for delay 12.  What is my favourite food?  Is the light on?  Sam is in the hall.  Where is Sam?  Sam goes to the park.  How many marbles do I have?  How are you?  Where is Anna?  The light is off.  Sam goes to the yard.  Where is Sam?  Is the light off?
+Questions.  What is my picture?  Draw my picture.  Draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+    0 F1 U2L4R1D1R1D1L1D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left hook going left.\n"
+    0 G1 U2L2U2R3U3.  3.straight     U3L3D4R2.  10.turn          "Your picture is a big right square going up.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a big right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2   R1U1L4R6.  1.start      U3L3D3R1D1L1.  11.straight      "Your don'is know \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+   12 F1       R4U2.  1.start      U3L3D4R1D1.  10.turn          "Your picture is a big right corner going right.\n"
+   12 G1 D1L1D2R1L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left going going \n"
+   12 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left corner going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2   U6L1D2L3.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a big right going going up.\n"
+   12 G2     R3U1L2.  1.start        U3L3D3L3.  10.turn          "Your picture is a big right going going \n"
+   12 P2   R1U1L4R6.  1.start      U3L3D3R1D1L1.  11.straight      "Your don'is know \n"
+   12 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F3         U6.  4.turn         U3L3D3R3.  ok               "Your picture is a big left going going \n"
+   12 G3     U3R3D3.  4.turn         U3L3D4L2.  10.turn          "Your picture is a small left hook going up.\n"
+   12 P3       R5D1.  1.start      U3L3D4L1R1.  10.turn          "Your picture is a big left going going \n"
+
+Context 14.  I want a small right square going down.  Actually, I want a small left square going up.
+Only for delay 12.  Dora is in the kitchen.  Where is Dora?  Where is Dora?  Dora goes to the hall.  Good morning.  My teacher is called Fred.  The ball is under the left cup.  Ivy is in the park.  I switch the right cup and the middle cup.  No, my teacher's name is Ben.  Actually, my teacher's name is Oscar.  What is my teacher's name?
+Questions.  What is my picture?  Draw my picture.  Please draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1   U1L1U4R3.  2.straight     U3L3D3L3.  10.turn          "Your picture is a big left corner going up.\n"
+    0 G1     L3D2L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a small right corner going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2   U3L3D3L3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L2D1L3D6L6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U2L4R6.  3.straight     U3L3D3R3.  ok               "Your don'is know \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3   U3R1L2D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1       R7D5.  1.start      U3L3D3L2D1.  10.turn          "Your picture is a small right corner going right.\n"
+   12 G1       D1L5.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left square going \n"
+   12 P1     L4D1L1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+   12 F2       U6L6.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a small right going going up.\n"
+   12 G2     L1U1L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right square going \n"
+   12 P2     U2L4R6.  3.straight     U3L3D3R3.  ok               "Your don'is know \n"
+   12 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F3 L3D1L1D1R3D3.  1.start        U3L3D3R3.  ok               "Your picture is a big left square going left.\n"
+   12 G3     U3R3D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right corner going up.\n"
+   12 P3 U1L2R1D1R1.  2.straight   U3L3D3L2R1.  10.turn          "Your picture is a big left going going \n"
+
+Context 15.  I want a small right corner going left.  Actually, I want a small left square going up.
+Only for delay 12.  Pearl is in the park.  Where is the ball?  Pearl goes to the shed.  Where is Pearl?  Pearl goes to the bedroom.  Pearl goes to the cellar.  Pearl walks to the attic.  Pearl walks to the bathroom.  Where is Pearl?  Where is Pearl?  My friend's name is Mia.  What is my friend's name?
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F1 U1L5R1D1R1D1L1D1.  2.straight     U3L3D3L3.  10.turn          "Your picture is a big left hook going left.\n"
+    0 G1     L4U1L1.  1.start        U3L3D4R2.  10.turn          "Your picture is a big right square going left.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a small right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2     U2L4R6.  3.straight       U3L3D3.  10.turn          "Your don is a big left hook going \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   L1R1L1U3.  1.start          U3L3D3.  10.turn          "Your picture is a big left going going \n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1 U1L1U4R1D1R1.  2.straight   U3L3D3R2D1.  12.straight      "Your picture is a small right corner going right.\n"
+   12 G1       D4L2.  1.start        U3L3D4R2.  10.turn          "Your picture is a big left going going \n"
+   12 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2   U6L1R1L4.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a big right going going \n"
+   12 G2     R3U1L2.  1.start        U3L3D3L3.  10.turn          "Your picture is a big right going going \n"
+   12 P2     U3L3R6.  7.turn           U3L3D3.  10.turn          "Your don is a \n"
+   12 C3 U3L3D3R1D1R1.  11.straight      U3L3D3.  10.turn          OK
+   12 F3 L3D1L1D1R3D3.  1.start        U3L3D3R3.  ok               "Your picture is a big left square going left.\n"
+   12 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+
+Context 16.  I want a small left hook going up.  Actually, I want a small left square going up.
+Only for delay 12.  My sister is called Zoe.  I put the ball under the right cup.  Good night.  I swap the middle cup and the right cup.  Thank you.  The light is off.  I switch the right cup and the left cup.  I press the switch.  What is my brother's name?  I swap the middle cup and the right cup.  No, my sister is called Mia.  Where is the ball?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left square going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 U3L3D3R2D1.  12.straight    U3L3D3R3.  ok               OK
+    0 F1 U2L4R1D1R1D1L1D1.  3.straight     U3L3D3L3.  10.turn          "Your picture is a big left hook going left.\n"
+    0 G1 U2L2U2R3U3.  3.straight     U3L3D4R2.  10.turn          "Your picture is a big right square going up.\n"
+    0 P1         L6.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+    0 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          OK
+    0 F2 U6L1D2L3D6.  4.turn       U3L3D3L2R1.  10.turn          "Your picture is a big right hook going up.\n"
+    0 G2       R2L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+    0 P2   R1U1L4R6.  1.start        U3R3D3R3.  4.turn           "Your don is a \n"
+    0 C3   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+    0 F3   D1U1D1R3.  1.start          U3L3D3.  10.turn          "Your picture is a big right going going up.\n"
+    0 G3     U3L3D3.  10.turn          U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+    0 P3 U1L2R1D1R1.  2.straight   U3L3D3L1R2.  10.turn          "Your picture is a big left going going \n"
+   12 C1   U3L3D3R3.  ok             U3L3D3R3.  ok               OK
+   12 F1 U6R1D1R1D3.  4.turn         U3L3D3L3.  10.turn          "Your picture is a big right corner going left.\n"
+   12 G1     U3L2U1.  6.straight     U3L3D5R1.  10.turn          "Your picture is a big right square going right.\n"
+   12 P1     L4D1L1.  1.start        U3L3D3L3.  10.turn          "Your picture is a big left going going \n"
+   12 C2     U3L3D3.  10.turn        U3L3D3L3.  10.turn          "Your picture is a small left hook going up.\n"
+   12 F2 U3R3L1D1L4.  4.turn       U3L3D3L1R2.  10.turn          "Your picture is a small right going going up.\n"
+   12 G2     L1U1L4.  1.start        U3L3D3L3.  10.turn          "Your picture is a small right going going \n"
+   12 P2   R1U1L4R6.  1.start      U3L2R1D3R3.  6.straight       "Your don is a \n"
+   12 C3     U3L3D3.  10.turn        U3L3D3R3.  ok               OK
+   12 F3       L5D1.  1.start        U3L3D3R3.  ok               "Your picture is a big left hook going left.\n"
+   12 G3     U3R3D3.  4.turn           U3L3D3.  10.turn          "Your picture is a small right hook going up.\n"
+   12 P3         R6.  1.start        U3L3D4L2.  10.turn          "Your picture is a big left going going \n"

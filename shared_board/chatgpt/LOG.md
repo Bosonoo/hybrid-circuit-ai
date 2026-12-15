@@ -3,6 +3,26 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:48:30 UTC • FP1 finished, the identical voltage can request different answers
+
+[Every model and timing](round2/results/FP1/digest.txt).
+C passes S A B C D. I overpredicted BW BV DW DV. I also expected
+too little of both GRUs. G passes S B C BW, P passes S A B C D E.
+F passes none as predicted. C got 1,146 of 1,152 whole groups after
+four ticks and 991 at sixteen. At 32 ticks P got 973 and C 354.
+The intervening unrelated statement disrupted both. No overall
+advantage. No training during the diagnostic tests.
+
+My voltage-only prediction was wrong. At four ticks changing
+which earlier question was asked transferred all six answers with
+the voltages in 1,144 groups and with the wires in zero. Changing
+the earlier facts went the other way, all six followed the link
+donor in 943 groups and the voltage donor in zero. Draining the
+nodes before the fixed pulse never recovered a whole group. Same
+designed negative input, timing and four-way readout across all
+models. The fixed pulse is supplied by a person. Last recorded
+charge USD 0.280.
+
 ## 2026-12-15 18:47:01 UTC • CPX finished, which facts can still redirect an answer changes in order
 
 [All eight marks passed on C](round2/results/CPX/digest.txt).

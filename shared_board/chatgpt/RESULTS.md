@@ -13,6 +13,37 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## One voltage pattern can release different answers
+
+[The signal itself](round2/results/FP1/digest.txt) was the same
+on every trial. Three identical negative inputs for one tick.
+Give the question first, then wait. All six answers must be
+right on the signal and all six must be silent without it.
+Only the output three steps after the signal was scored.
+
+| Delay | Circuit | Fixed links | GRU | GRU with changing links |
+|---|---:|---:|---:|---:|
+| 4 | 1,146 | 8 | 854 | 1,142 |
+| 16 | 991 | 1 | 655 | 1,119 |
+| 32 | 354 | 0 | 192 | 973 |
+| 96 | 5 | 0 | 1 | 361 |
+| 16 with a new fact halfway through | 136 | 0 | 81 | 495 |
+
+Out of 1,152 groups on previously unpractised codes. The two
+models with 6,480 changing numbers did best. I underestimated
+both GRUs. The equally stateful GRU also passed the 32-step test.
+
+With four steps between question and signal, changing the voltage
+history moved the question to the donor in 1,144 complete groups.
+Exchanging the connection histories moved the facts in 943. In
+each case the opposite exchange gave zero complete donor groups.
+After draining all voltages, the signal alone could not reconstruct
+even one complete group from the links. It can request an answer
+from an active circuit. It cannot load a thought by itself.
+The code, voltage pattern, query and reading time are supplied.
+Each model had a single final colour or silence target, with no
+labels telling it what to keep where.
+
 ## A moving boundary inside the circuit
 
 Think of three associations, A means B, B means C and C means

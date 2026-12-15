@@ -1,0 +1,229 @@
+FP1 | One completely fixed pulse to release an answer.
+S unsplit, A B C D E F wait 0 4 8 16 32 96 ticks, I like D plus one unrelated event.
+Each group has 3 requests x 2 histories x with and without the same trigger.
+Silent answers are class 3. Only on and off count toward panel success.
+Run parameters state and practice
+C1 15524 6480 2c921c3e9d74e527515ca366
+C2 15524 6480 10cc3b92c5f60cb611e3c4b3
+C3 15524 6480 56b0dc444155fc4a5032203f
+F1 15524 80 2c921c3e9d74e527515ca366
+F2 15524 80 10cc3b92c5f60cb611e3c4b3
+F3 15524 80 56b0dc444155fc4a5032203f
+G1 15374 58 2c921c3e9d74e527515ca366
+G2 15374 58 10cc3b92c5f60cb611e3c4b3
+G3 15374 58 56b0dc444155fc4a5032203f
+P1 15645 6480 2c921c3e9d74e527515ca366
+P2 15645 6480 10cc3b92c5f60cb611e3c4b3
+P3 15645 6480 56b0dc444155fc4a5032203f
+
+Whole groups /384. Columns are the separate panels.
+Run    S    A    B    C    D    E    F    I
+C1   383  381  383  382  347  149    3   64
+C2   380  382  381  378  336  137    1   42
+C3   383  382  382  381  308   68    1   30
+F1     0    0    0    0    0    0    0    0
+F2     8    4    8    7    1    0    0    0
+F3     1    2    0    0    0    0    0    0
+G1   281  279  309  310  250   95    0   72
+G2   270  212  255  273  203   38    1    0
+G3   291  233  290  290  202   59    0    9
+P1   382  382  383  384  384  384  354   21
+P2   381  373  379  380  367  289    3  179
+P3   378  378  380  380  368  300    4  295
+
+S individuals /2304. All six on and off separately /384.
+Run  On   Off  All_on All_off
+C1  2302 2304    383    384
+C2  2300 2304    380    384
+C3  2303 2304    383    384
+F1  1089 2304      0    384
+F2  1344 2304      8    384
+F3  1178 2304      1    384
+G1  2131 2304    281    384
+G2  2098 2304    270    384
+G3  2138 2304    291    384
+P1  2302 2304    382    384
+P2  2300 2304    381    384
+P3  2298 2304    378    384
+
+A individuals /2304. All six on and off separately /384.
+Run  On   Off  All_on All_off
+C1  2301 2304    381    384
+C2  2301 2304    382    384
+C3  2302 2304    382    384
+F1  1067 2304      0    384
+F2  1315 2304      4    384
+F3  1160 2304      2    384
+G1  2123 2304    279    384
+G2  1989 2304    212    384
+G3  2038 2304    233    384
+P1  2302 2304    382    384
+P2  2292 2304    373    384
+P3  2296 2304    378    384
+
+B individuals /2304. All six on and off separately /384.
+Run  On   Off  All_on All_off
+C1  2303 2304    383    384
+C2  2301 2304    381    384
+C3  2301 2304    382    384
+F1  1078 2304      0    384
+F2  1391 2304      8    384
+F3  1175 2304      0    384
+G1  2185 2304    309    384
+G2  2089 2304    255    384
+G3  2149 2304    290    384
+P1  2303 2304    383    384
+P2  2297 2304    379    384
+P3  2299 2304    380    384
+
+C individuals /2304. All six on and off separately /384.
+Run  On   Off  All_on All_off
+C1  2303 2303    383    383
+C2  2298 2304    378    384
+C3  2299 2304    381    384
+F1  1018 2304      0    384
+F2  1318 2304      7    384
+F3  1164 2304      0    384
+G1  2188 2304    310    384
+G2  2118 2304    273    384
+G3  2146 2304    290    384
+P1  2304 2304    384    384
+P2  2298 2304    380    384
+P3  2300 2304    380    384
+
+D individuals /2304. All six on and off separately /384.
+Run  On   Off  All_on All_off
+C1  2268 2301    350    381
+C2  2250 2304    336    384
+C3  2216 2304    308    384
+F1   919 2304      0    384
+F2  1123 2304      1    384
+F3  1057 2304      0    384
+G1  2079 2304    250    384
+G2  1976 2304    203    384
+G3  1974 2304    202    384
+P1  2304 2304    384    384
+P2  2284 2304    367    384
+P3  2287 2304    368    384
+
+E individuals /2304. All six on and off separately /384.
+Run  On   Off  All_on All_off
+C1  1972 2286    153    366
+C2  1935 2302    139    382
+C3  1804 2304     68    384
+F1   797 2304      0    384
+F2   889 2304      0    384
+F3   753 2302      0    382
+G1  1667 2304     95    384
+G2  1554 2304     38    384
+G3  1540 2304     59    384
+P1  2304 2304    384    384
+P2  2190 2304    289    384
+P3  2209 2304    300    384
+
+F individuals /2304. All six on and off separately /384.
+Run  On   Off  All_on All_off
+C1  1087 2276      3    356
+C2  1169 2289      1    372
+C3  1328 2303      1    383
+F1   768 2304      0    384
+F2   964 1485      0     26
+F3   761 2171      0    286
+G1   914 2304      0    384
+G2   991 2304      1    384
+G3  1010 2304      0    384
+P1  2272 2304    354    384
+P2  1004 2304      3    384
+P3  1399 2304      4    384
+
+I individuals /2304. All six on and off separately /384.
+Run  On   Off  All_on All_off
+C1  1646 2304     64    384
+C2  1634 2304     42    384
+C3  1547 2304     30    384
+F1   806 2304      0    384
+F2   775 2303      0    383
+F3   816 2304      0    384
+G1  1555 2304     72    384
+G2   938 2304      0    384
+G3  1161 2304      9    384
+P1  1344 2304     21    384
+P2  1981 2304    179    384
+P3  2199 2304    295    384
+
+B groups of six /384. On asks for all six colours.
+Drain_off judged against those colours, not against silence.
+Run    On First Held Quarter Drain Drain_off Erase
+C1   383   108  118     359     0         0   340
+C2   381   337  260     378     0         0    64
+C3   382   382  350     381     0         0   283
+F1     0     0    0       0     0         0     -
+F2     8     0    0       0     0         0     -
+F3     0     0    0       0     0         0     -
+G1   309     0   45       0     0         0     -
+G2   255     0    0       0     0         0     -
+G3   290     0  152       0     0         0     -
+P1   383     2  216       0     0         0   181
+P2   379   306  336       0     0         0     0
+P3   380   337   86       0     0         0     0
+Each number pair gives complete donor followed by original.
+Run      fact nodes  links    both      query nodes  links    both
+B C1     0 324  324   0  383   0  381   0    0 382  383   0
+B C2     0 263  263   0  381   0  380   0    0 382  381   0
+B C3     0 356  356   0  382   0  383   0    0 383  382   0
+B F1     0   0    -   -    0   0    0   0    -   -    0   0
+B F2     8   0    -   -    8   0    8   0    -   -    8   0
+B F3     0   0    -   -    0   0    0   0    -   -    0   0
+B G1   309   0    -   -  309   0  309   0    -   -  309   0
+B G2   255   0    -   -  255   0  255   0    -   -  255   0
+B G3   290   0    -   -  290   0  290   0    -   -  290   0
+B P1     0  24   24   0  383   0    5  17    8   8  383   0
+B P2     0 368  368   0  379   0  370   0    0 371  379   0
+B P3     0 368  368   0  380   0   97   0    1  38  380   0
+
+D groups of six /384. On asks for all six colours.
+Drain_off judged against those colours, not against silence.
+Run    On First Held Quarter Drain Drain_off Erase
+C1   350    56   34     236     0         0   323
+C2   336   310  145     291     0         0   164
+C3   308   328  177     286     0         0   176
+F1     0     0    0       0     0         0     -
+F2     1     0    0       0     0         0     -
+F3     0     0    0       0     0         0     -
+G1   250     0   37       0     0         0     -
+G2   203     0    1       1     0         0     -
+G3   202     0  132       0     0         0     -
+P1   384     0  313       0     0         0   234
+P2   367   219  316       0     0         0     0
+P3   368   331  122       0     0         0     0
+Each number pair gives complete donor followed by original.
+Run      fact nodes  links    both      query nodes  links    both
+D C1     0 113  113   0  350   0  350   0    0 361  350   0
+D C2     0  31   31   0  336   0  334   0    0 341  336   0
+D C3     0 223  223   0  308   0  310   0    0 309  308   0
+D F1     0   0    -   -    0   0    0   0    -   -    0   0
+D F2     1   0    -   -    1   0    1   0    -   -    1   0
+D F3     0   0    -   -    0   0    0   0    -   -    0   0
+D G1   250   0    -   -  250   0  250   0    -   -  250   0
+D G2   203   0    -   -  203   0  203   0    -   -  203   0
+D G3   202   0    -   -  202   0  202   0    -   -  202   0
+D P1     0  13   13   0  384   0    0  70   51   0  384   0
+D P2     0 359  359   0  367   0  304   0    0 266  367   0
+D P3     0 367  367   0  368   0    3  30    7   0  368   0
+
+C1 S+ A+ B+ C+ D+ E- F- I- BW+ BU- BV- BL- BZ- DW+ DU- DV- DL- DZ- H-
+C2 S+ A+ B+ C+ D+ E- F- I- BW- BU+ BV- BL- BZ- DW- DU- DV- DL- DZ- H-
+C3 S+ A+ B+ C+ D+ E- F- I- BW- BU- BV- BL- BZ- DW- DU- DV- DL- DZ- H-
+C pass S A B C D wrong BW BV DW DV
+F1 S- A- B- C- D- E- F- I- BW- BU- DW- DU- H-
+F2 S- A- B- C- D- E- F- I- BW- BU- DW- DU- H-
+F3 S- A- B- C- D- E- F- I- BW- BU- DW- DU- H-
+F pass none wrong none
+G1 S+ A+ B+ C+ D+ E- F- I- BW+ BU- DW+ DU- H-
+G2 S+ A- B+ C+ D- E- F- I- BW+ BU- DW- DU- H-
+G3 S+ A- B+ C+ D- E- F- I- BW+ BU- DW- DU- H-
+G pass S B C BW wrong S B C BW
+P1 S+ A+ B+ C+ D+ E+ F+ I- BW+ BU- BV- BL- BZ- DW+ DU- DV- DL- DZ- H-
+P2 S+ A+ B+ C+ D+ E+ F- I- BW- BU- BV- BL- BZ- DW+ DU- DV- DL- DZ- H-
+P3 S+ A+ B+ C+ D+ E+ F- I+ BW- BU- BV- BL- BZ- DW- DU- DV- DL- DZ- H+
+P pass S A B C D E wrong S A B C D E

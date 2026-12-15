@@ -1,0 +1,109 @@
+v1, set pilot2_w2 (circuit_v1.py; desk_world2.py's text: talk_world's conversations with a picture in them, of four sizes, that can be changed and asked about one word at a time).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the sixteen pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1    152  1,001,587     256    6000  0.125 0.1656 |  76.05  74.70  60.82 |            34.74     94.40 |                 3.23     59.23 |            76.08      34.74 |    0.439
+CF      2    152  1,001,587     256    6000  0.125 0.1653 |  73.36  80.43  57.27 |            27.92     91.52 |                 2.42     46.35 |            73.40      28.14 |    0.439
+CF      3    152  1,001,587     256    6000  0.125 0.1644 |  76.18  76.13  60.14 |            33.55     89.84 |                 2.42     32.62 |            76.19      33.77 |    0.438
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1             84.27             72.13             88.48             64.14             76.72             61.11
+CF      2             82.04             70.02             84.46             59.39             68.74             68.81
+CF      3             83.98             72.05             87.93             66.74             67.14             70.78
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1             80.59             74.01             64.18             42.24
+CF      2             79.75             69.62             56.62             40.99
+CF      3             81.00             73.68             63.23             48.45
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1             51.58             22.71             11.92             21.43
+CF      2             43.21             16.72              7.95             14.29
+CF      3             47.74             22.71             15.23             28.57
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old
+CF      1             34.74             94.40             33.26             36.13             39.62              3.23             99.87             59.23             40.12             28.99             33.19              2.63             40.73             80.66             39.47             64.78             99.67             62.60             65.12
+CF      2             27.92             91.52             27.01             28.78             31.87              2.42             98.53             46.35             27.33             26.81             31.09              0.00             64.72             72.73             59.21             66.90            100.00             62.60             67.56
+CF      3             33.55             89.84             31.92             35.08             38.38              2.42             98.73             32.62             34.30             30.43             34.87              2.63             57.66             83.37             59.21             70.53            100.00             64.89             71.40
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new
+CF      1               924              1733               124               233               172               276               496               991               131
+CF      2               924              1733               124               233               172               276               496               991               131
+CF      3               924              1733               124               233               172               276               496               991               131
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay, your dog's name is Rex.
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay, your picture is a small left square going right.
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay, the ball is under the left cup.
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : Your dog's name is Ned.    <- wrong
+  Draw my picture.
+      right: 666888444222
+      CF   : 222666222666    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your picture is a big right square going right.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay.
+  Draw my picture.
+      right: 666666888888444444222222
+      CF   : 888888444444222222666666    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your picture is a big right square going up.    <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : Your picture goes down.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : I don't know.    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay, your picture is a tiny zigzag going down.
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : Your picture is a tiny zigzag going down.
+  Draw my picture.
+      right: 22662266
+      CF   : 22662266
+  Draw a medium right hook going left.
+      right: 444488886666
+      CF   : 444488886666
+  Where do I live?
+      right: I don't know.
+      CF   : You live in Perth.    <- wrong
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_pilot2.txt)
+  CF s1: from update 1 64 readers x 256 characters (the plan); 0.73 hours, 3.45 GB of the card at most
+  CF s2: from update 1 64 readers x 256 characters (the plan); 0.73 hours, 3.45 GB of the card at most
+  CF s3: from update 1 64 readers x 256 characters (the plan); 0.73 hours, 3.45 GB of the card at most
+  arm CF, seeds [1, 2, 3] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(76.05, 76.08), (73.36, 73.4), (76.18, 76.19)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [76.05, 73.36, 76.18]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [42.24, 40.99, 48.45]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [74.7, 80.43, 76.13]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [60.82, 57.27, 60.14]: FAIL
+    B5  draws the picture named in the request: 90% or more: [94.4, 91.52, 89.84]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [33.26, 27.01, 31.92]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(10, 10), (10, 10), (10, 10)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [34.74, 27.92, 33.55]; held-back pictures asked outright [59.23, 46.35, 32.62]; the picture asked in words [61.11, 68.81, 70.78]; bits a character [0.1656, 0.1653, 0.1644]
+    the wider picture world: held-back pictures drawn from what was told [3.23, 2.42, 2.42] (practised ones [39.62, 31.87, 38.38]); practised pictures asked outright [99.87, 98.53, 98.73]; drawn again after a correction of the whole picture [40.12, 27.33, 34.3] (172 replies), after a change of one word [28.99, 26.81, 30.43] (276 replies; of held-back pictures [2.63, 0.0, 2.63]); the reply to a change of one word, which says the whole picture [64.78, 66.9, 70.53] (when the change makes a held-back picture [62.6, 62.6, 64.89], 131 replies; to a change of the whole picture [99.67, 100.0, 100.0]); questions about one word of the picture [40.73, 64.72, 57.66] (about the whole picture [80.66, 72.73, 83.37])
+    the links: questions about things told with every link wiped at every line end [0.0, 0.0, 0.0], with the bank cut [0.0, 0.0, 0.0]; drawn from what was told, wiped [0.0, 0.0, 0.0]; the bank's own rate [0.00032, 0.00032, 0.00032]

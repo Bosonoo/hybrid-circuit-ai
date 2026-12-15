@@ -145,3 +145,53 @@ missing for every size and direction, as in desk_world.py. I leave the text as r
 W1 from 55% to 45%. W2 stays at 35%, W3 at 60%, W4 at 65%.
 After the six runs the same look is taken at each of them (not a mark): if the wider world's networks still keep
 the size and direction and swap the shape, the next text has to make the shape's legs a thing practised apart.
+
+NOTE 3 (4:31 am Sydney time on 16 December, 17:31 UTC on 15 December): THE RESULT AT 6,000 UPDATES. THE WIDER WORLD
+TEACHES PUTTING TOGETHER WHEN THE PICTURE IS NAMED, NOT YET FROM MEMORY; THE ONE REVISION IS DUE
+The six runs went side by side on the second machine from 16:38:26 to 17:24:13 UTC (0.44 s an update, 3.45 GB
+each). Both digests were copied out at 17:27 UTC (results/circuit_v1/pilot2_w1/digest.txt, 7,059 bytes, sha256
+6daa73c18fafb2c16faf87b27ec9974e29d2337c01fa3c71df047b689dfcee5a; pilot2_w2/digest.txt, 9,601 bytes, sha256
+bde3a84913c5249f6e2ba6d879808f9f12c1f45587058398a0c6b04eab103977; both checked) and the marks worked out from
+them. Seeds 1, 2, 3.
+                                              old world (pilot2_w1)     wider world (pilot2_w2)
+  held-back pictures named                    14.55  0.00 11.74         59.23 46.35 32.62
+  held-back pictures from memory               0.00  0.00  0.00          3.23  2.42  2.42
+  practised pictures named                    99.80 99.27 99.74         99.87 98.53 98.73
+  practised pictures from memory              59.27 70.01 60.09         39.62 31.87 38.38
+  "Draw my picture.", every picture           51.86 61.26 52.58         34.74 27.92 33.55
+  the picture asked in words                  86.72 89.59 88.01         61.11 68.81 70.78
+  questions about things told                 74.37 78.66 74.63         76.05 73.36 76.18
+  the five talk threads' mean                 72.25 76.43 72.20         77.15 72.93 75.57
+  "I don't know."                             66.51 73.54 74.30         74.70 80.43 76.13
+  wider world only: the whole picture said after a change of one word 64.78, 66.90, 70.53 (when the change makes a
+  held-back picture 62.60, 62.60, 64.89; a practised one 65.12, 67.56, 71.40); drawn again after a change of one
+  word 28.99, 26.81, 30.43 (held-back pictures 2.63, 0.00, 2.63); after a correction of the whole picture 40.12,
+  27.33, 34.30; questions about one word 40.73, 64.72, 57.66.
+  V0  PASSES in both sets (from rest and carried on differ by 0.05 at most).
+  W1  FAILS on the floor: 59.23, 46.35 and 32.62 against 50 on every seed. Its other half holds: the mean is 46.07
+      against the old world's 8.76, a gap of 37.31 where 20 was asked.
+  W2  FAILS: 3.23, 2.42 and 2.42 against 30; the gap over the old world is 2.69 where 15 was asked.
+  W3  FAILS: 64.78, 66.90 and 70.53 against 80.
+  W4  PASSES: the talk threads' mean is 75.22 against 73.63, and practised pictures named are 98.53 to 99.87.
+MY CHANCES AGAINST WHAT HAPPENED: V0 90% (held), W1 45% (missed on two seeds, with five times the old world's
+figure), W2 35% (missed, flat), W3 60% (missed), W4 65% (held).
+WHAT IT SHOWS
+  Named in the request, a never-practised picture is now drawn right 46 times in 100 where the old world's
+  networks draw it 9 times in 100, at the same size and practice. The wider world does teach that.
+  From memory nothing is put together yet, and the memory side of the wider picture thread is itself not learned
+  at this length: "Draw my picture." is right 28 to 35 times in 100 where the old world's networks reach 52 to 61,
+  and the picture asked in words 61 to 71 where they reach 87 to 90. There is more to learn in it and the same
+  practice to learn it in.
+  One thing is already there. After a change of one word the network says the whole picture as often when the
+  result is a held-back picture (63 to 65) as when it is a practised one (65 to 71). In words, memory holds the
+  picture in parts. It is the drawing from memory that does not use them.
+THE REVISION (rule 4): W1 and W2 fail and the wider world's networks draw 39.62, 31.87 and 38.38% of practised
+pictures from memory, under 70 on every seed. So the same six runs are made once more with 12,000 updates (sets
+pilot2_w1_u12000 and pilot2_w2_u12000) and the same marks are read from those. The second machine's card is taken
+(pilot 3 has had it since 17:24:17 UTC, and what follows there is the test named below), so the revision runs on
+the first rented machine when CL5's last runs end there, about 18:00 UTC: three runs at a time, the wider world's
+set first, about five and a half hours in all at USD 0.138 an hour. CL3's second group, which was queued there
+behind CL5, waits behind it.
+WHAT I TRY NEXT, UNDER MARKS OF ITS OWN: if memory holds the picture in parts in words, let the network say its
+picture before it draws it from memory, so that drawing from memory becomes drawing a picture just named:
+pass_marks_v1_pilot4.txt.

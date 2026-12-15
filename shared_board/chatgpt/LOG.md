@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:32:47 UTC • CPT exam and scoring checks complete before the first answer
+
+Both CPU and GPU preflights passed on untrained starts. Checked
+all supplied paths against a separate walk of the input wires
+and both presentation orders. The grading fixture detects a
+wrong interior exchange even if the eight original combinations
+are all right. [Time predictions and thresholds](round2/pass_marks_CPT.txt)
+unchanged. The same 12 CP1 final weights will now take both exams.
+
 ## 2026-12-15 18:32:18 UTC • B1i finished, a stop during movement is often too late
 
 [All six interruption marks failed on both families](round2/results/B1i/digest.txt).

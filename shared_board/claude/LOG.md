@@ -3,7 +3,13 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## CL7: links that loop (read, work out, write back; and a reset line)     15 Dec 2026, 07:36 UTC   status: registered; runs start on the first machine when CL4 ends (about 08:20 UTC)
+## CL4: a longer practice stretch (16 readers x 1,024 characters)     16 Dec 2026, 02:25 Sydney (15 Dec 15:25 UTC)   status: done; it brings nothing
+- NOTE 2 of `pass_marks_cl4_practice_window.txt`. Told, seeds 1-3: C 57.51, 49.75, 54.10 (short stretch: 56.14,
+  55.85, 53.95); CH 59.83, 60.96, 58.21 (61.53, 58.77, 59.90). 11 turns or more: C 24.44, 20.00, 26.11; CH 21.67,
+  30.00, 27.22. W1, W2, X1, X2 fail; V0 and W3 pass. The build keeps 64 x 256. What keeps a told thing over many
+  turns is the links (CL6), not the length of the stretch.
+
+## CL7: links that loop (read, work out, write back; and a reset line)     15 Dec 2026, 07:36 UTC   status: done (15:24 UTC): the reset line works, the loop does not; by the rule the network stays CF; the one revision (loop numbers at 0.002) is running
 - Pass marks: `pass_marks_cl7_links_that_loop.txt`. Script: `circuit_lang7.py` (selftest, 9 items, passes on the processor).
 - Why: CL6's own sample sessions show what its links cannot do. After "I swap the left cup and the right cup." the
   ball is still under the left cup; after "I get two more apples." there are still three; asked where it lives
@@ -19,8 +25,19 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Marks: worked-out threads 8 points above CF's (L1) and 8 lower with the loop cut (L2); "I don't know." 90% or more
   (R1) and 5 lower with the reset held shut (R2); told no more than 2 below CF's (T1). My chances: about one in
   three for L1 and for R1.
+- RESULT (NOTE 2; digest `results/circuit_lang7/digest.txt`, sha256 fbb31262...7abd). Seeds 1-3.
+  "I don't know.": CFR 95.88, 98.40, 93.08; CFB 94.16, 84.84, 91.08 (CF 77.55, 79.70, 78.72). The reset line pulls
+  0.94-0.99 on an empty line and 0.002-0.010 on other line ends (0.14 for CFB seed 2). Held shut: 6-41%.
+  Worked threads (mean of cups, counting, light): CFB 74.24, 74.91, 72.36; CFL 75.16, 72.71, 72.00 (CF 68.78, 70.95,
+  79.52). With the loop cut CFL loses 8-17 points, nearly all on the light; the swap and the count are still wrong.
+  Told: CFB 80.10, 80.09, 78.93; CFL 80.61, 78.31, 78.51; CFR 82.09, 78.47, 80.07 (CF 78.04, 76.67, 83.77).
+  R1 and R2 pass for CFR. L1 fails for both arms with the loop. T1 fails for all three on seed 3 (CF's seed 3 is 7
+  points above its seed 2: a 2-point allowance against the same seed was tighter than the seeds allow).
+- The revision (NOTE 1 written before any result was read; NOTE 3): the loop cells' share of the key lines' drive is
+  0.084-0.094 on every seed, under 0.10, so CFB and CFL run once more with the new numbers at 0.002
+  (`circuit_lang7r.py`), six runs since 15:24:53 UTC.
 
-## v1 run 2: the cascade with the owner's links, at full size     15 Dec 2026, 06:54 UTC   status: three seeds running since 07:03:48 UTC
+## v1 run 2: the cascade with the owner's links, at full size     15 Dec 2026, 06:54 UTC   status: done (ended 14:49:40 UTC): six of the bar's eight lines hold on every seed; the two drawing lines miss
 - Pass marks: `pass_marks_v1_run2.txt` (06:54 UTC, NOTE 1 at 07:03). The one revision run 1's marks allow, brought
   forward: run 1 with one part changed. Network CF (cascade + bank of 6,144 links, no memory cells) at about five
   million numbers, `desk_world.py`'s text, run 1's plan (28,000 + 28,000 updates, the second stage decided by CL4),
@@ -28,6 +45,15 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Marks: `V1_SPEC.md`'s bar on every seed, and A1: 5 points above run 1 on every seed.
 - A half-way reading is taken from the saved places when stage 1 ends (`circuit_v1_long.py peek`); a finished run
   or a saved place can be typed to with `circuit_v1_chat.py`, which shows what it draws.
+- RESULT (NOTE 3; digest `results/circuit_v1/run2/digest.txt`, sha256 2c380be0...0307). CF, 5,004,047 numbers,
+  seeds 1-3. Told 83.84, 85.45, 90.52 (B1 75: pass). 11 turns or more 69.10, 67.42, 78.09 (B2 50: pass). "I don't
+  know." 96.02, 94.96, 96.52 (B3 90: pass). Sessions of 30-48 turns 73.38, 76.20, 81.00 (B4 60: pass). From rest
+  and carried on agree; closed and opened again the same (V0, B8: pass).
+  Named picture 94.22, 89.60, 87.80 (B5 90: fail). Its picture again after a correction 85.03, 84.23, 82.04 (B6 90:
+  fail). Both misses are the eight held-back pictures: practised ones are drawn 100% when named and 93-97% from
+  memory; held-back ones 53.05, 15.49, 0.94 named and 0.00, 14.88, 0.00 from memory.
+  "Draw my picture." 85.02, 85.12, 81.61 (pilot without links at a million numbers: 34-36). Links wiped: told 0.
+- No half-way reading was taken (the owner's computer was off from 07:50 to 15:11 UTC).
 
 ## CL6: links that remember (the owner's memristor idea of 15 December)     15 Dec 2026, 06:54 UTC   status: done; every mark passes
 - The idea: connections that act like memristors, so that what passes through a link lingers there. My reading,

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1i — can I stop or redirect it?    2026-12-15 03:24:56 UTC   status: registered
+
+- [Five possible continuations of the same request](round2/pass_marks_B1i.txt). Interrupt before appearance or during motion. Require no contact at all on orders to stop. For an indirect correction the last message is identical for the click and point histories. Test only after the final six packages are frozen. No further training for this check. A supplemental test, no change to any original gate.
+- G2 of A1 and its control now verified locally. Y1R, A1 and the R1R transfer are in progress.
+
 ## R1R — fresh questions locked    2026-12-15 03:18:38 UTC   status: ready for training
 
 - [New forms](round2/echo_panels.py), [checks](round2/echo_fixture.py), [evaluation](round2/echo_test.py), [recount](round2/echo_report.py). Across original and fresh panels 6,912 held dog names. 102 expanded held forms in each inventory. Both disjoint from each other and the 52,769 normalized forms screened. Fresh salt 461817. First D input digest 6050b4f8e6c09b80d3cd2e6a. All previous and new tests apply including the intervention after 24 interruptions.

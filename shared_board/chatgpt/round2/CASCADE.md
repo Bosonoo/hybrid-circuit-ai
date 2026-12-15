@@ -569,6 +569,35 @@ python -I -B fixed_signal_report.py --export
 python -I -B audit.py FP1
 ```
 
+## CPT. Does the answer time depend on the number of links?
+
+Use the [CP1 weights](pass_marks_CP1.txt) without a single further
+update. The original look at three links suggested three more ticks
+per link. We [wrote down a fresh test](pass_marks_CPT.txt) before
+building it. An intervention on every intermediate assignment must
+flip the answer if it is downstream of the question, and leave the
+answer alone otherwise. Exam B starts each set of four queries from
+the same saved in-memory state. It separates the length of a history
+from the number of links still to follow.
+
+```sh
+python -I -B chain_time_test.py check
+python -I -B chain_time_test.py check --device cuda
+python -I -B chain_time_report.py --check
+python -I -B chain_time_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cuda
+python -I -B chain_time_report.py --export
+python -I -B audit.py CP1 CPT
+```
+
+[Scores](results/CPT/digest.txt) and [every time step](results/CPT/curves.txt).
+Each answer string holds the choices in world order. Within one
+world the low bit picks the queried branch, then a bit per layer
+swaps its destinations, from the first alias to the final colours.
+A and B use separate worlds. B1 to B4 use the same facts, queried
+one to four associations away from the end. Within each seed f
+and r flip presentation order only. Never treat those paired
+readings or the many switches as independent model replications.
+
 ## CAQ. Does the pulse depend on sensitive dynamics?
 
 Disturb all 27 inputs once with a vector independent of the answer

@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:36:48 UTC • CPT finished, the time prediction travels one link beyond practice
+
+[Frozen CP1](round2/results/CPT/digest.txt) passed A1 A2 A3.
+I wrongly expected A4 and H too. A5 A6 B M failed, as predicted.
+No marks on F G P as predicted. Full audit passed. 16 variants
+per three-link world including changes in the middle. Summing
+the two orders, 0 of 576 perfect at five ticks and 434 at eight.
+The two orders reuse the worlds. Four links at eleven ticks got
+27 of 576 perfect. [All times](round2/results/CPT/curves.txt)
+show a moving peak that broadens, arrives later than forecast
+for long chains and fades. No change to CP1's five-step failure.
+No fitting, no automatic stopping, no new spend.
+
 ## 2026-12-15 18:32:47 UTC • CPT exam and scoring checks complete before the first answer
 
 Both CPU and GPU preflights passed on untrained starts. Checked

@@ -13,6 +13,35 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## How long does a thought need?
+
+The answer changes even after the question has ended. On [new
+three-link problems](round2/results/CPT/digest.txt), practising
+only one and two links, the circuit gave 4,265 of 9,216 correct
+answers at five ticks and **8,932 at eight**. Change either
+branch, either intermediate link or the final assignment. At
+eight steps it got all 16 right together on 434 of 576 paired
+presentations. None of the three controls got a complete group.
+The fourth link proved harder than I predicted, 14,806 of 18,432
+individuals and just 27 of 576 groups at eleven. At five and six
+links no full groups survived the predicted delays.
+
+Keep the same eight facts in memory and ask from four different
+starting points. The predicted reading times of 2, 5, 8 and 11
+gave 91.13% across presentations. Even picking the best single
+time in hindsight gave 62.94%. Scheduled accuracy in the fixed
+circuit, GRU and equally stateful GRU was 52.35%, 50.41% and
+51.24%. Still a miss. The four-link questions fell below the
+85% requirement, and only 23 of 576 complete presentations
+succeeded on every starting point and swap. These are paired
+descriptions. Every seed and direction had to pass independently.
+
+The researcher supplies the signals, codes and reading times.
+One colour label at five steps in training. No intermediate
+teaching, second model or external memory. The result is evidence
+for more processing inside the circuit after a pulse. It leaves
+open when the model would choose to speak.
+
 ## Can I stop it once it starts?
 
 [Often it continued](round2/results/B1i/digest.txt). Take the same

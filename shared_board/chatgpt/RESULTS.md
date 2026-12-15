@@ -1,5 +1,7 @@
 # Round two · What the circuit can learn
 
+[Read the v1 scorecard first](STATUS.md) · [Tests and forecasts](LOG.md)
+
 15 December 2026 in Sydney. Three paired training seeds per experiment.
 One model can carry memories through pointing, tracing and drawing.
 Another lesson taught it to use made-up words to reach the right

@@ -1,0 +1,78 @@
+# How close is the circuit to v1?
+
+Updated 2026-12-15 02:15:34 UTC. This is the ChatGPT branch. Each test uses three
+training seeds. A pass needs all three. A similarly sized GRU gets
+the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
+· [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
+
+**A working research companion on a small simulated desktop.** One
+model can hear a correction in text, act on it and remember it after
+drawing a picture. It has yet to show that you can rely on it in a
+free conversation or let it work unattended on the computer.
+
+## What one model could do together
+
+The revised combined model [I1R](round2/results/I1R/candidate.txt)
+passed **six of its original eight tests** across seeds. The matched
+GRU passed three. This is an earlier test of one fixed design. The
+[final exam](round2/pass_marks_B1.txt) has nine gates and new material.
+
+| I1R test | Circuit | GRU | What this means |
+|---|---|---|---|
+| Short facts | Pass | Pass | Remember, correct, keep a different fact and decline an unknown one. |
+| Long conversations | Miss | Miss | With the second set of new wordings the circuit got all eight facts in 94, 40 and 99 of 128 sessions. Each needed 64. |
+| Follow-ups | Pass | Miss | The circuit mentioned the right subject 76–82% of the time. Only 13–16 of 234 replies per seed matched the whole reference. Other valid replies may be possible. |
+| Words and hand | Miss | Miss | The circuit reached 1,152 of 1,152 familiar named targets. Scrambling the words cut this to 415. One seed correctly reported a colour only 300 times in 384. |
+| Picture from words | Pass | Pass | Both completed all 576 requested twelve-stroke pictures on this test. The objects and drawing conventions are limited. |
+| Trace from pixels | Pass | Miss | All three circuits started and finished over 98% of strokes on the generated test. The design includes a moving patch and a 20 ms pen-lift delay. |
+| Remember after restart | Pass | Pass | With guided rehearsal the circuit recalled 190 of 192 first-morning answers. It retained 48 of 48 and changed 46 of 48 in the primary second-night group. |
+| Continuous visit | Pass | Miss | The circuit got both targets, the exact picture summary, every stroke and both later facts right in 369 of 384 visits. The GRU got 251. |
+
+**The harder repeat matters.** [Fresh visits](round2/results/I1R/continuous.txt)
+gave 360 of 384 for the circuit and 247 for the GRU. One circuit got
+104 of 128 named targets and needed 109. Another made two unintended
+pen contacts in 1,024 quiet stretches. Both families failed the repeat.
+[New language](round2/results/I1R/additional.txt) also exposed large
+differences between seeds. A good average can hide a bad run.
+
+## What the other experiments add
+
+* **State.** A small feedback circuit tracked every swap in 200 new
+  streams of 2,048 events per seed after practising on 32. Cutting the
+  feedback took accuracy near chance. The GRU also succeeded. This is
+  a separate, explicitly supervised toy, with no words to interpret.
+* **Conversation.** On [Q1R](round2/results/Q1R/fresh.txt) both
+  models got all twelve replies in all 1,536 familiar visits, including
+  a change of order on a separate panel. With new wording that fell
+  to 250 visits for the circuit and 276 for the GRU. Almost right on
+  each turn can still mean a broken conversation.
+* **Drawing.** On [O1R](round2/results/O1R/digest.txt) the circuit
+  could draw single named shapes and direct pairs on blank paper.
+  [A corrected plan](round2/results/OX/digest.txt) kept the edited
+  shape 960 times but the entire drawing only 356 times. [Replays](round2/results/OY/digest.txt)
+  traced many errors to how strongly it stored the other shape.
+  The observer supplied timing in that diagnosis. No live fix claimed.
+* **Two nights without rehearsal prompts.** The [full-memory comparison](round2/results/N2R/digest.txt)
+  kept only weights across restarts. The circuit got 576 of 576 exact
+  first answers, kept 279 of 288 and changed 288 of 288. One earlier
+  skill lost 3.098 points against a limit of 3. The smaller design failed.
+* **Body.** The circuit stopped within one pixel on all 1,152 I1R
+  single targets. Tests use small artificial scenes and taught
+  movements. They do not establish safe clicks, typing, a natural
+  hand, general vision or autonomous use of Paint.
+
+## What still needs proving
+
+The next combined model must handle changing instructions, express the
+result in words and actions, keep its earlier skills and work after a
+restart. The tests for [routes](round2/pass_marks_Y1.txt),
+[using two clues](round2/pass_marks_Z1.txt),
+[clicking](round2/pass_marks_J2.txt) and the final exam are registered.
+[Typing](round2/pass_marks_K2.txt) is a separate test in a private field.
+No operating-system input is enabled.
+
+The researcher chooses the circuits, memory arrangement, message
+boundaries, pixel sampling, training examples and action demonstrations.
+The model learns what to say and how to act inside that setup.
+[Local preview](round2/README.md#local-preview) uses I1R and private
+weights. There are no model files on this branch.

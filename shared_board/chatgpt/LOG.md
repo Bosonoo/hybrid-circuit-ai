@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAM — do different questions use different paths?    2026-12-15 05:35:52 UTC    status: registered
+
+- [Probe and forecasts](round2/pass_marks_CAM.txt). CAR showed that a small group of currents could carry much of the answer. It might be the same group every time. Replay the chosen indices but take every current from the receiving trial. Replace only the schedule by another history, another question, a reversal in time or a fixed list estimated from other groups. No new training. Use all three original and revised seeds with both controls.
+
 ## CW1 — scheduled behind the pulse tests    2026-12-15 05:34:01 UTC    status: queued
 
 - At 05:33:43 UTC the seven-file archive checked out and the four queues were set. No change to the training or test plan. A first local shell invocation stopped before it wrote the archive. Each training process waits for its previous condition to finish. No second rental for this work. [Current charges](round2/COSTS.md). Z1 first pair of G endpoints checked and scored, C in transfer. V2 last G pair still fitting.

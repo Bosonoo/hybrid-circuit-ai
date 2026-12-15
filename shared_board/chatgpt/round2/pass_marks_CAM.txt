@@ -1,0 +1,63 @@
+CAM | Does the useful set of connections actually depend on the question?
+2026-12-15 05:35:52 UTC after CAR on CA1, before any CA1R score.
+
+In CAR it did little harm on S to keep the eight largest nonself
+currents per circuit node as it answered. This does not tell us whether
+the same eight wires are always useful, or how important it is that
+the strongest paths change with the question. Do an independent
+intervention without adjusting any weight, threshold or CAR mark.
+Both CA1 and CA1R, all C F G seeds. Same training, artificial stimuli,
+timing, full and cut calculations as CAR on S and CAB gap one.
+S has two different histories and one identical question. CAB
+has a shared history and three different two-part questions.
+Use the original CAR strongest tenth, unscaled. Six inputs per GRU
+candidate, gates untouched. Only response-time currents are modified.
+All treatments always retain self input.
+
+Record the actual indices chosen on each response tick of CAR's
+sparse trajectory. Confirm every intact and sparse prediction against
+the previous reports. In another continuation of the original trial
+keep the indices but always use that receiver's OWN current values
+and histories. No donor voltages, link values, answers or logits.
+The replay of its own indices has to match the sparse prediction.
+
+Replace only the choice of connections in the following ways.
+1. Other story. Shift the rows by one whole group at a time, wrap
+   around to the first, keep query position and tick. Same marginal
+   index use. No sorting by success or colour.
+2. Partner. On S switch the index schedules between the two histories
+   sharing a question. On CAB rotate AU, AV, BU within their story.
+   The first question now gets the second question's indices, and so
+   on. Same marginal index use. The strengths still come from the
+   actual question. Look for any answer following the index donor.
+3. Time. Reverse the order of the receiver's own schedules through the
+   question. Same set of active indices over the answer but out of order.
+4. Fixed. Use each receiver's most frequent indices, counting the
+   top schedules on all OTHER groups on the same panel and seed.
+   One mask across all its response ticks. Give this control the
+   benefit of exact test distribution without its own story or any
+   labels. Break equal counts by lowest sender number.
+Record the overlap of each mask with the original, across ticks
+and receivers. Keep the same complete feed of all other information.
+These are offline tests only. They are not a proposed online solver.
+
+Mark each model and each panel separately across all three seeds.
+Every mark also requires at least 60% of whole groups correct in the
+intact and own-sparse case. R. Own wins by at least ten percentage
+points over BOTH other story and fixed. Q. At least ten points lost
+to partner exchange. T. At least ten lost to time reversal.
+F. Fixed within five points of sparse or better. N. Partner exchange
+follows the partner's answers at least 60% on individual questions
+with originally correct sparse answers at both ends, and at least
+40 points lost against their own answer on those same individuals.
+By construction answers differ. For every index exchange also report
+the rate of unchanged individual predictions. A failure of N can
+coexist with a dependence on the mask. A change in the mask need not
+look like a coherent change in the answer.
+
+Forecast on S. In both CA1 and CA1R I predict C passes R and T,
+misses Q F N. Same on CAB in CA1R, except I predict Q there too.
+No pass on original CAB, nor any on F or G. I think the particular
+question and time both matter and the indices are not enough to
+move the whole answer. These interventions do not show a list of
+earlier events, Transformer attention, or how to find the mask cheaply.

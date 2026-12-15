@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CA1 — one tick of drive, then the same circuit in silence    2026-12-15 04:13:14 UTC    status: ready to fit
+
+- [Inputs](round2/cascade_data.py), [circuit](round2/cascade_model.py), [training](round2/cascade_fit.py) and [preflight](round2/cascade_check.py). No data or weights from v1. Three seeds. 7,200 batches of 96. Alternate full and split clues. One to three idle ticks between statements and before asking. For a split clue, zero to two idle ticks between halves. Train only on colour three ticks after the last pulse. AdamW .006 peak, 240 update warm-up, cosine to 6%, decay .001 and clip 1, all three conditions.
+- C and F have 15,443 trainable parameters with 80 voltage nodes. G has 15,315 and 58 activations. C also has 6,400 transient edge scalars. Endpoint charging currents change the two rails in opposite directions. Retain .995 of the unwritten part each tick, driven or silent. F sets this memory to zero. C's traces are symmetric here, but the learned base areas and rail splits are directed. No new stimulus can have an amplitude advantage. S targets the first or second of three, balanced. The final announcement is held fixed. L varies the order of all three. Even parity keys for practice, odd parity keys at test.
+- Validation used fresh random weights with CPU and GPU. All gradient tensors finite and nonzero. Online operation reproduced whole episodes. Confirmed total pulse energy, held-out keys, twin differences, answer and position balance. No scores used. Run locally, no extra rental planned. [Pass marks](round2/pass_marks_CA1.txt).
+
 ## CA1 — a pulse through remembering links    2026-12-15 04:08:55 UTC   status: registered
 
 - The owner suggests an input of fixed strength spreading over many connections, paths rejoining, weaker activity fading and a later thought arriving before the first has finished. [Test and predictions](round2/pass_marks_CA1.txt). A charge circuit with history on each connection, the same circuit with ordinary fixed weights and a matched GRU. Only train on the final answer.

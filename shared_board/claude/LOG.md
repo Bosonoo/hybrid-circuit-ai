@@ -3,7 +3,7 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: registered; its timing run starts by itself when pilot 6 has ended on the second machine (about 22:23 UTC)
+## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: RUNNING on the second machine since 22:28:32 UTC 15 Dec; practice ends about 09:00 UTC 16 Dec
 - Pass marks: `pass_marks_v1_run3.txt`, written 21:51 UTC before any run and before the timing run. Launch script
   `vast_v1_run3_16_dec.sh`. Arm CFB, about 5 million numbers, seeds 1, 2, 3 side by side, run 2's plan (56,000
   updates of 64 x 256), rates 0.125 / 0.00032 / 0.002. The code is commit eff0638's, the files pilot 5 ran from.
@@ -20,8 +20,12 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   allowed (the same run without `--new`).
 - Expected (corrected in NOTE 1, before any run): 0.60 to 0.75 s an update, 9.3 to 11.7 hours, USD 4.7 to 5.8. My
   first figure rested on 0.57 s for three small CFB runs alone on the card; alone they take 0.37 s.
+- Timing run (NOTE 2), 22:22:16 to 22:23:29 UTC: 0.676, 0.679, 0.678 s an update; 7.72 GB each, 26,708 MiB on the
+  card at its peak; the files' sha256 agree with the pass marks. Guard (1.20 s) not reached: 10.5 hours, USD 5.28.
+- Launched by hand at 22:28:32 UTC: three side by side from update 1, picture world 4. About USD 8.7 billed at the
+  launch; about USD 14.4 expected at the end. Watch at update 2,000 (breakdown clause), then every few hours.
 
-## v1 pilot 6: can the small network see, know what it drew, choose, and answer from more than one fact?     16 Dec 2026, 8:35 am Sydney (15 Dec 21:35 UTC)   status: running on the second machine since 21:43:02 UTC (selftests passed there by 21:41:46 UTC)
+## v1 pilot 6: can the small network see, know what it drew, choose, and answer from more than one fact?     16 Dec 2026, 8:35 am Sydney (15 Dec 21:35 UTC)   status: done (22:22 UTC): V0, E1, E3 hold; K1, E2, T1, T2, T3 fail. It sees and draws what it chose; six kinds at once cost its talk and its memory of the picture
 - Pass marks: `pass_marks_v1_pilot6.txt`, written 21:35 UTC before any run. Text `desk_world6.py` (base: world 4).
 - Runs: set `pilot6_w6_cfb`, arm CFB, seeds 1, 2, 3, about a million numbers, 6,000 updates of 64 x 256, rates
   0.125 / 0.00032 / 0.002: pilot 5's world-4 runs with the text changed and nothing else, on the same card.
@@ -32,7 +36,22 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Rule: V0, K1 and four of the six: the text is put to the owner for the next full-size run. No revision.
 - Why on the second machine: its card has been free since 21:02 UTC while the full-size run waits for the owner's
   word on its text. If his word comes first, the full-size run starts when this pilot has ended (about 65 minutes).
-- Cost: about USD 0.55.
+- Cost: about USD 0.55 expected; USD 0.33 in fact (39 minutes: my estimate rested on a wrong speed).
+- RESULT (NOTE 2; digest `results/circuit_v1/pilot6_w6_cfb/digest.txt`, 16,158 bytes, sha256 7ffe6c1d...5574), seeds
+  1, 2, 3, against pilot5_w4_cfb in brackets where there is one.
+  New kinds: steps shown and named 80.96, 83.88, 75.64 (shapes 93.63, 95.82, 88.46; paths 35.94, 41.41, 30.08;
+  held-back things 49.00, 58.50, 44.00); what it last drew 44.23, 50.77, 44.95; its own choice drawn as said 98.66,
+  99.33, 99.41; everything told about the person 54.53, 43.79, 50.17; who is in a room 50.26, 46.67, 44.36; a count
+  against a number 43.80, 39.39, 43.53.
+  Old kinds: the five talk threads' mean 71.21 (78.92); "I don't know." 88.93 (93.88); practised pictures from
+  memory 80.37 (97.42); held-back pictures from memory 69.13 (91.39); held-back pictures NAMED 96.14 (87.65).
+- Verdicts: V0 pass; K1 fail (talk -7.71, pictures from memory -17 and -22); E1 pass; E2 fail; E3 pass; T1 fail by
+  half a point; T2 fail; T3 fail. Rule: the kinds that held go to a split pilot (the picture's three alone, the
+  talk's three alone) with its own marks. No revision.
+- FINDINGS: it sees (names a shape shown 93%; long paths 36%) and draws what it says it chose (99%). The new picture
+  kinds help drawing: never-practised pictures named go from 87.65 to 96.14 on every seed. What it pays with is
+  memory: "Draw my picture." 96.65 to 79.24, the fact thread 85.82 to 69.18. Not shown: that the kinds are wrong or
+  that a larger network could not carry them.
 
 ## desk_world6.py: a text for after v1.1, with six new kinds of turn     16 Dec 2026, 7:36 am Sydney (15 Dec 20:36 UTC)   status: written and self-tested; pilot 6 registered 21:35 UTC (next entry)
 - Why: v1 and v1.1 answer about one thing at a time, never look at a drawing, do not know what they have drawn and

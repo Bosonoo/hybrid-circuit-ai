@@ -122,3 +122,92 @@ circuit_v1_long.py's eight items by 21:41:27 UTC, circuit_v1_chat.py's five by 2
 a failure.
 The three runs of set pilot6_w6_cfb started side by side at 21:43:02 UTC (21:43:06 by their own logs), picture world
 6, with nothing else on the card. No result of them has been seen as this is written.
+
+NOTE 2 (9:31 am Sydney time on 16 December, 22:31 UTC on 15 December): THE RESULT. IT SEES AND IT DRAWS WHAT IT CHOSE;
+SIX NEW KINDS AT ONCE COST THE SMALL NETWORK ITS TALK AND ITS MEMORY OF THE PICTURE. V0, E1 AND E3 HOLD; K1, E2, T1,
+T2 AND T3 FAIL
+The three runs of set pilot6_w6_cfb went side by side, alone on the second machine's card, from 21:43:02 to 22:22:13
+UTC (0.370 s an update, 3.81 GB each). The digest was copied out at 22:30 UTC
+(results/circuit_v1/pilot6_w6_cfb/digest.txt, 16,158 bytes, sha256
+7ffe6c1d0fdf6eb3917e946fadc67151c17e977704e6903dd2a4eaebf06b5574, checked) and the marks worked out from it and
+pilot5_w4_cfb's. Arm CFB, seeds 1, 2, 3.
+  the old kinds of turn                   with the six new kinds   pilot5_w4_cfb (without)
+  questions about things told              72.49  68.09  70.43      83.63  77.87  79.65
+  the same, 11 turns or more later         56.92  58.08  52.69      66.45  67.76  61.18
+  the five talk threads' mean              73.00  68.62  72.01      82.35  77.32  77.10
+  "I don't know."                          92.09  87.64  87.07      94.73  92.82  94.09
+  sessions of 30-48 turns                  61.48  58.07  58.14      71.03  65.48  67.64
+  practised pictures named                100.00  99.83  99.66      99.46  99.46  99.59
+  held-back pictures named                 89.47  98.95 100.00      87.96  87.96  87.04
+  practised pictures from memory           79.45  79.86  81.79      98.28  95.22  98.77
+  held-back pictures from memory           59.26  76.54  71.60      95.00  90.00  89.17
+  drawn again after any change             73.90  75.75  78.52      98.66  94.18  97.54
+  the picture asked in words               63.70  58.53  60.22      93.30  77.01  92.47
+  practised paths                          99.12  94.90  98.59      98.24  98.38  99.05
+  practised legs at a held-back size       94.12  89.41  90.59      87.06  94.12  87.06
+  legs never practised at any size         50.00  45.24  38.10      45.00  28.33  61.67
+  bits a character                        .1656 .1651 .1661        .1482 .1499 .1502
+  the new kinds of turn                   
+  steps shown and named (E1)               80.96  83.88  75.64
+    held-back ones                         49.00  58.50  44.00
+    shapes                                 93.63  95.82  88.46
+    paths                                  35.94  41.41  30.08
+  what it last drew (E2)                   44.23  50.77  44.95
+    nothing drawn yet                      43.40  50.94  79.25
+  its own choice, drawn as said (E3)       98.66  99.33  99.41
+    held-back pictures chosen for it       89.66  95.17  95.17
+  everything told about the person (T1)    54.53  43.79  50.17
+    nothing told                           86.63  59.88  43.60
+  who is in a room (T2)                    50.26  46.67  44.36
+    nobody known there                     80.35  82.97  79.91
+  a count against a number (T3)            43.80  39.39  43.53
+    against another count                   4.76   0.00   0.00
+    a count not told                       91.60  68.07  64.71
+  V0  PASSES: from rest and carried on differ by 0.03 at most.
+  K1  FAILS. FAILS: the five talk threads' mean 71.21 against 78.92 (within 4 asked: -7.71); holds: "I don't know."
+      88.93 against 93.88 (within 5 asked: -4.95); holds: practised pictures named 100.00, 99.83 and 99.66 (95 or more
+      on every seed asked); FAILS: practised pictures from memory 80.37 against 97.42 (no more than 5 below asked:
+      -17.06); holds: held-back pictures named 96.14 against 87.65 (no more than 8 below asked: +8.49); FAILS:
+      held-back pictures from memory 69.13 against 91.39 (no more than 8 below asked: -22.26).
+  E1  PASSES: steps shown and named 80.96, 83.88 and 75.64, mean 80.16 (60 on every seed and 70 on the mean asked);
+      held-back ones 49.00, 58.50 and 44.00, mean 50.50 (40 asked).
+  E2  FAILS: what it last drew 44.23, 50.77 and 44.95, mean 46.65 (60 asked).
+  E3  PASSES: a picture of its own choosing, from after the picture said 98.66, 99.33 and 99.41, mean 99.13 (85
+      asked).
+  T1  FAILS: everything told about the person 54.53, 43.79 and 50.17, mean 49.50 (50 asked).
+  T2  FAILS: who is in a room 50.26, 46.67 and 44.36, mean 47.10 (60 asked).
+  T3  FAILS: a count against a number said 43.80, 39.39 and 43.53, mean 42.24 (45 asked).
+THE RULE, AS WRITTEN. V0 holds and K1 fails: the new turns cost too much as they are. The kinds whose marks held (E1,
+steps shown and named; E3, a picture of its own choosing) are kept for a split pilot (the picture's three kinds alone;
+the talk's three alone), with its own marks. desk_world6.py as it stands is not put to the owner for a full-size run.
+No revision of this pilot.
+MY CHANCES AGAINST WHAT HAPPENED: V0 90% (held), K1 35% (failed), E1 55% (held), E2 45% (failed), E3 85% (held), T1
+45% (failed by half a point), T2 40% (failed), T3 60% (failed); V0, K1 and four of the six 20% (no). My guesses of the
+means against what came: steps shown 78 (80.16), held-back ones 55 (50.50), what it drew 58 (46.65), its own choice 95
+(99.13), everything told 50 (49.50), who is in a room 55 (47.10), a count against a number 55 (42.24), the five talk
+threads 76 (71.21). I named K1 as the likeliest thing to go wrong and it did, by more than I guessed.
+WHAT IT SHOWS
+  It sees. Shown a shape's steps it names the shape 93.63, 95.82 and 88.46 times in 100. Things held back from its
+  practice (shapes and paths together) it names 49.00, 58.50 and 44.00. Long paths it reads poorly: 35.94, 41.41 and
+  30.08. Counting off a path's legs from its steps is the hard part, as I wrote that it might be.
+  It draws what it says it chose: 98.66, 99.33 and 99.41, and 89.66, 95.17 and 95.17 when the picture chosen for it is
+  one it never practised. This says nothing yet about what it would choose by itself: that is the look that was to
+  follow, and it waits for the split pilot.
+  The new picture kinds help drawing. Held-back pictures named in the request are drawn 89.47, 98.95 and 100.00, mean
+  96.14, where the same text without the new kinds gave 87.65, every seed above its own figure there. They give more
+  practice at the tie between a picture's words, its legs and its steps: read one way when steps are shown, said and
+  drawn when it chooses. That carries to pictures never practised. Which of the two does it is not shown, and I did
+  not predict it.
+  What it pays with is memory. "Draw my picture." falls from 96.65 to 79.24, the picture asked in words from 87.59 to
+  60.82, drawn again after a change from 96.79 to 76.06, and what it last drew is right only 46.65 times in 100. The
+  fact thread falls too, from 85.82 to 69.18. My reading, which the digest does not test: there are now two pictures
+  to keep, the person's and its own last drawing, in a bank that was just large enough for one.
+  The three talk kinds are all short of their marks and close to each other (49.50, 47.10, 42.24). A count against
+  another count is not done at all (4.76, 0.00 and 0.00; 63 turns, rare in practice). The sample session shows the
+  kind of miss: it says "You have five apples, so no.", the count right and the verdict wrong.
+  What this does not show: that the kinds are wrong, or that a larger network or longer practice could not carry them.
+  The same million numbers and 6,000 updates had six more things to learn, with four fifths of the old practice for
+  what they already did.
+MY COST ESTIMATE WAS WRONG, on the high side. COST says about an hour and USD 0.55, from 0.57 s an update. That figure
+was pilot 5's second set over its whole run, 40 minutes of which it shared the card. Alone the three runs took 0.370 s
+an update: 39 minutes with the tests, about USD 0.33.

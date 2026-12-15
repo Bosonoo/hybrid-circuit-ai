@@ -156,3 +156,21 @@ near USD 14 to 15. The timing run decides, and the guard (1.20 s an update) stan
 The timing run is set to start by itself when pilot 6's launcher has ended (a waiting job on the machine, set at
 21:54:06 UTC); it prints the files' sha256 first and the card's peak memory after. The marked runs are started by hand
 after I have read it.
+
+NOTE 2 (9:32 am Sydney time on 16 December, 22:32 UTC on 15 December): THE TIMING RUN, AND THE LAUNCH AT 22:28:32 UTC
+The waiting job started the timing run at 22:22:16 UTC, when pilot 6's launcher had ended (22:22:14 UTC). The sha256
+it printed first agree with those above: e3e8e3449fad, 4e4d70be69f2, 275c3f6f8ae6, 2d305caf326e, 3ecf0cd67aa0 and
+5a46f81240c9, in the order desk_world2.py, desk_world4.py, circuit_v1_long.py, circuit_v1.py, circuit_lang7.py,
+circuit_lang7r.py. (I read the first 170 characters of that line; the launch script's and this file's own, further
+along it, were read at 21:53 UTC: ae33ac7751bb and f16a2f60ab93.)
+Three runs of 100 updates side by side (set run3_time, seeds 7, 8, 9; arm CFB, 5,000,000 numbers asked, 64 x 256,
+picture world 4): 0.676, 0.679 and 0.678 s an update; 7.72 GB of the card each at most by their own count, 26,708 MiB
+on the card at its peak, of 32 GB; practice bits over updates 1 to 100: 1.8103, 1.7446 and 1.7439. It ended at
+22:23:29 UTC. The guard (1.20 s an update) is not reached. At 0.678 s the 56,000 updates take 10.5 hours and USD 5.28.
+The marked runs were started by hand at 22:28:32 UTC, with 2 MiB on the card and no practice process running: set
+run3, arm CFB, picture world 4, rates 0.125 / 0.00032 / 0.002, plan 28000x64x256,28000x64x256. Their logs show the
+three side by side from update 1 at 22:28:36 UTC, and results/circuit_v1/run3/world.txt holds 4. Practice should end
+at about 09:00 UTC on 16 December and the tests about a quarter of an hour later.
+The bill: USD 8.06 at 21:11 UTC, so about USD 8.71 at the launch by the rent since; with the run, its tests and half
+an hour to pack, about USD 14.4 at the end. The pass marks' copy on the machine is the one registered at 21:51 UTC
+(sha256 f16a2f60ab93), without NOTE 1 and this note. Nothing of the runs' results has been seen as this is written.

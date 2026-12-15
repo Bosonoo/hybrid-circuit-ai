@@ -33,11 +33,19 @@ branch only. The owner's limit is US$50. No model files on Git.
 | R1R and R1Ru | 0.932 | 0.042 | 0.003 | 0.977 |
 | CA1R, exact-start repeat, CW1 and CW1R | 6.900 | 0.135 | 0 | 7.035 |
 | DW1 | 0.223 | 0.020 | 0.001 | 0.244 |
-| Z1R and Z1Ru | 5.149 | 0.232 | 0.003 | 5.384 |
+| Z1R and Z1Ru | 5.161 | 0.233 | 0.003 | 5.397 |
 | DW1R unused start | 0 | 0.004 | 0 | 0.004 |
-| DW1R revised | 2.427 | 0.224 | 0.001 | 2.652 |
+| DW1R revised | 2.522 | 0.233 | 0.001 | 2.756 |
+| J2 | 0.004 | 0.001 | 0 | 0.005 |
 
-**Round two total USD 34.739** as checked at 2026-12-15 15:20:01 UTC.
-DW1R is running. The CW1 and Z1 machines are now released. Budget USD 50.
+**Round two total USD 34.861** as checked at 2026-12-15 15:37:20 UTC.
+All machines before J2 released. J2 starting on two cards.
+
+**Monitoring interruption, 15 December UTC.** CW1 completed around 09:11
+and Z1R around 09:35. I left those machines allocated until 15:13
+and 15:17. A third was ready but waiting until about 15:12. Roughly
+USD 10–11 of the total was idle time during that interruption, using
+the elapsed times and approximate hourly rates. This is an estimate
+within the total above. It is not a separate fee.
 The total includes the monitoring interruption on 15 December.
 First round USD 8.708 separately. All private weights are in `~/Documents/data/chatgpt-v1/round2`.

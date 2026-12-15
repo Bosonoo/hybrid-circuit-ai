@@ -1,0 +1,54 @@
+DPY | Is an incorrect first movement hiding a correct continuation?
+2026-12-15 15:38:44 UTC before measuring offsets, segments or any DW1R 7600 outcomes.
+
+This follow-up is motivated by an observed error. Four DW1R short and
+long reports already show large differences between seeds. In C1's
+thirteen-prompt sample each of three wrong drawings looks shifted
+at its first symbol alone. They are evidence used in deciding to run
+this check. Do not call it a blind discovery. No further training,
+model changes, cherry-picked start, choice of endpoints or adjustment.
+All six DW1 and all six DW1R endpoints. Hold all earlier failures,
+matched GRU, practice, assistance and limitations as declared. No
+additional teacher signals. Read existing outputs, with no new model
+access or change to any answer. Same three matched seeds. Only the
+examiner uses labels or compares positions.
+
+An ambiguity in the relative turns is worth checking. Rotating the
+first distribution by d and rotating every later raw direction by
+minus d leaves every later absolute pen probability exactly alone
+in exact arithmetic. This follows by a change of variable in DW1R's
+sum. The first step is itself taught. Getting that step wrong still
+costs loss and ruins a complete drawing. This test cannot identify
+the gradient history that caused an error or prove a latent code.
+
+Record a 4 by 4 table of desired and emitted first direction plus a
+non-direction bin per row. On the original short readers 7000 alone
+find the most frequent offset (emitted minus desired) modulo four in
+cyclic order 6 8 4 2, pooled over named and remembered requests for
+each endpoint. Ties go to the smaller offset. Freeze this single
+offset, no search by shape or direction. Score 7200 and 7600 and
+their longer partners 7201 and 7601. Repeat descriptively on 7000
+and 7001. Break out named, remembered, new and old picture results.
+
+Measure the number exactly right, first step right, remainder right
+including the precise length and newline, remainder right despite a
+first error, and wholly explained using the earlier offset at the
+first position only. This last statistic tests a description of an
+error. It is not a transformed response, a new score for the model
+or permission to correct anything in the preview.
+
+Every seed required on every short AND long confirmation set. For
+both named and remembered drawings, require separately:
+  F. >=95% produce the right first direction.
+  L. >=90% produce the exact remainder after that step.
+  A. >=90% produce the earlier offset at the first step, including
+     the case of zero, and >=85% have that offset and exact remainder.
+  J. >=75% have both that offset and exact remainder on unpractised
+     combinations, both named and remembered, each separately.
+  E. For every seed with under 75% actual complete named drawings on
+     7000, at least 75% of incorrectly drawn named examples on each
+     confirmation set have just the wrong first symbol. Require
+     all three such seeds for a pass, no vacuous pass at zero errors.
+Forecast DW1 original F L for both, no A J E. DW1R C and G L A J only.
+If a first-step error is not a consistent rotation the offset test
+should fail. Measure all mistakes including complete non-pen replies.

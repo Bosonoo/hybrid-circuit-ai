@@ -3,6 +3,21 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:38:44 UTC • DPY registered, can an error at the start spoil the entire drawing?
+
+[Diagnostic](round2/pass_marks_DPY.txt). C1 on the DW1R sample gave
+three wrong first steps and plausible remainders. Some original
+panel counts are in. Check all six original models and all six
+revised ones, especially the additional reader pairs. Use a single
+offset counted on 7000 alone and see whether it describes errors on
+the held readers. The examiner will use the original recorded replies.
+No operation in the model, no changes to any picture or prior mark.
+
+The DW1R weights were verified and the rental was released at
+15:35 UTC. J2 start requested afterwards. [Latest accounting](round2/COSTS.md).
+The preview reproduced the registered output after reopening in
+all revised runs as well, including incorrect replies.
+
 ## 2026-12-15 15:33:34 UTC • Preview check and two-link scores in progress
 
 [Single visit check](round2/world_preview_test.py) reproduced the

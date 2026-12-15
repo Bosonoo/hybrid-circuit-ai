@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:19:22 UTC • BN1 registered, same words in two lesson orders
+
+[Order test](round2/pass_marks_BN1.txt). Can the original pulse rule
+keep several names separate when it has to? In one set of lessons
+the model answers immediately about the last person. In another,
+hear all the names before the same questions. Every message and
+teacher response occurs equally often in the two sets. Reserve a
+third of all role and name combinations and two phrasings. No extra
+learning labels. This separate narrow test cannot change PW1 or
+B1 decisions. No revision.
+
 ## 2026-12-15 17:17:40 UTC • PWN on PW1 complete, first name fell immediately when the second arrived
 
 [Both orders and wordings](round2/results/PWN/digest.txt). No marks.

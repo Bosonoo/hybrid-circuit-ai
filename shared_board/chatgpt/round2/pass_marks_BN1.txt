@@ -1,0 +1,83 @@
+BN1 | Can interleaved lessons teach the circuit to bind several names?
+2026-12-15 17:19:22 UTC after PWF and PWN on PW1. PW1R already fixed, not fitted.
+A separate controlled learning experiment. Do not revise the main
+companion, PW1 results or its pending revision. No revision to BN1.
+
+Earlier-name recall in original PW1 was only 7.92%, compared to
+94.56% with one person. The structured model DW1 got 93.96% on the
+earlier names with exactly the same lessons. Does a network using the
+original pulse equation have the capacity to solve this class of
+problem? Is the order of the very same training examples important?
+
+Use plain PW1 from scratch, all of C F G P, three initializations
+and each in two lesson orders, 24 fits. Each receives the very same
+initial tensors as in PW1, no trained weights. Same input vocabulary,
+word circuit, 27-wire unit pulse, three blank ticks, state sizes,
+reply clock and exact words including punctuation. No new model,
+extra input, per-role state, tags, learned helper, controller or
+extra target. F is the identical fixed circuit, G the ordinary GRU,
+P the equal-state GRU. Same parameters as PW1 within 1%. No labels
+except complete answers and termination. No model sees a teacher
+answer as input. Charge and link updates occur every tick. No state
+dropped within a pair of training visits. Loss and optimization as
+PW1. 12,000 updates each. One final endpoint. Controls and lesson
+checksums before fitting. Estimated USD 0.50 to 2.50.
+
+The text uses just six roles (dog cat sister brother friend teacher)
+and forty known names. Give names zero-based ranks in world_speech.
+Hold a name and role pair out whenever rank mod 3 equals the role's
+index divided by two and rounded down. This reserves the same names
+for dog and cat, a different group for sister and brother, etc.
+Every name appears with the four other roles. The individual words
+are not novel. No other tasks, pictures or reuse of a graded visit.
+Train on visits with two or three roles. Give each a different name.
+Then change every one once, to another distinct name. Ask about
+each after it is named and again after it is changed. Also ask once
+about a role that was never assigned and use a greeting. Use the
+two familiar forms of each ordinary question and declaration.
+All changes in lessons use No, my ...'s name is ... or Actually,
+my ... is called ... . Lengths ten and fourteen. A blank between
+two visits. Keep all original spoken acknowledgements.
+
+A. Adjacent. Ask as soon as a declaration or correction is made,
+before any other role. B. Interleave. Give the declarations in the
+same order then the same questions shuffled. Repeat for corrections.
+Use exactly the same sampled visits, unknown and greeting in both,
+and the same order of the declarations, down to initial values
+and punctuation. Only the positions of questions and their targets
+change. Verify each pair of streams by permutation, and every
+target against the independent public grammar. A model in B has
+more need to remember the earlier of several names. Holding the
+multiset of examples fixed does not hold gradient signals fixed.
+
+Exams. New held-out names for those roles only. 192 groups per
+panel and seed. Always test both worlds of a group. Ask every
+named role, plus an unassigned one, separately on a copy of the
+same resulting state. Exact reply and line end on every question.
+S. One known, change only the name between worlds.
+P. Two, no corrections, swap the two names between worlds.
+C. Two, one correction to a fresh name. Change only that corrected
+   name between worlds. Both orders of roles and correction balanced.
+W. Repeat C, only switching to the two reserved correction forms:
+   No, my ... is called ... and Actually, my ...'s name is ...
+L. Repeat C adding 24 identical-between-partners neutral messages
+   after the update. Each is a familiar greeting, shuffled.
+T. Three roles, one correction as in C. Q. Four, otherwise as T.
+Each panel balances changed roles. No match can be solved just by
+identifying the most recent name, except S. Domains separate.
+Require in EACH seed 80% of groups right on S P C W. Require
+60% on L T Q. Also require on each panel >=90% of all named
+answers and >=95% of unknowns. No choice of subgroup. Count
+correct on the most recent and the other roles separately.
+K. P C, and on C >=25 points more complete groups than the
+   other training order on the corresponding seed.
+M. C P models only. P C, >=40 points lost in whole groups when
+   clearing only the links before every new message, both panels.
+   Report clearing nodes only and the whole state. Include a check
+   on F G where clearing links cannot change an answer.
+H. P C W and >=10 points more C and W groups on every seed than
+   each of the other model families in that order.
+No other marks. Predict A C passes S only, all other A none.
+B C S P C W T K M only. B F G P S only. Expect the held pairs to
+be a challenge even with ordered examples. Do not count this
+targeted lesson as a pass in a general conversation or in B1.

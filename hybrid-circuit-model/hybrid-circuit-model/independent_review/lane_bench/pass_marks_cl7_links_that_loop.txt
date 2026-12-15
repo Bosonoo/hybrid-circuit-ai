@@ -1,0 +1,72 @@
+PASS MARKS: CL7, links that loop (circuit_lang7.py)
+Written by Claude (an AI assistant made by Anthropic) on 15 December 2026 at 6:36 pm Sydney time (07:36 UTC), before
+any CL7 run. The selftest on the processor (9 items) passed here at 07:35 UTC.
+
+WHY THIS TEST
+CL6 gave the cascade a bank of links that remember (the owner's idea), and every one of its marks passed
+(pass_marks_cl6_link_memory.txt, NOTE 2): questions about things told went from 55.31% to 79.49% (CF, mean of three
+seeds). Its own digest also shows what the links cannot do. In the sample session of CF seed 1:
+  "I swap the left cup and the right cup."  then  "Where is the ball?"         it says the left cup (right: the right cup)
+  "I get two more apples."                  then  "How many apples do I have?" it says three (right: five)
+  "Where do I live?" (never told)                                              it says "You live in Broome."
+A session I typed to CF seed 3 at 07:13 UTC had the same two kinds of mistake: 9 of 11 lines right, wrong on the
+apples after "two more" and on a favourite colour it was never told. By thread (CF, seeds 1 to 3): a thing that is
+only looked up is right 81 to 90 times in 100 (names 90.00, 81.37, 90.46; rooms 88.42, 88.10, 89.20); a thing that a
+rule has changed is right less often (cups 70.97, 74.48, 76.95; counting 67.62, 63.11, 69.98; the light 67.76, 75.27,
+91.62). "I don't know." to things not told: 77.55, 79.70, 78.72 (V1_SPEC.md asks for 90).
+Both come from how the bank is wired, not from too little practice:
+  1. Nothing the bank reads can reach what it writes. What it writes is set by layers 1 and 2, below it; what it
+     reads goes up to layers 3 and 4. A held thing can be replaced by a new statement and never changed by a rule.
+  2. A link written in an earlier session is still there in the next. The text says nothing told in one session
+     holds in the next, and a line that was written reads the same whichever session wrote it.
+
+WHAT IS BUILT (circuit_lang7.py, on CL6's arm CF; one network, one state, every part of the state a voltage)
+  The loop. 48 loop cells in the bank. A loop cell reads the bank's outputs of the beat before, the shared sums of
+  layers 1 and 2 and the character arriving; it drives the key lines, the value lines and the write strengths
+  alongside what already drives them. What was read on one beat can decide what is looked up and written on the
+  next: read, work out, write back. The owner's words for it: "the cascade can linger, mix with further input".
+  The loop cells drive nothing when practice starts, so an arm with the loop starts out as CF.
+  The reset line. One line a head that pulls every link of the head towards rest. It can be pulled only on a beat
+  where a line ends. How hard is trained (the shared sums and the loop cells set it); it starts almost shut
+  (0.25% a line end).
+  The state gains one part: the bank's outputs of the last beat.
+ARMS.  CFL: CF with the loop.  CFR: CF with the reset line.  CFB: CF with both.  Three seeds each (1, 2, 3).
+Everything else is CL6's: about a million trained numbers in all (so the cascade is a cell or two narrower than
+CF's), talk_world.py's text, 6,000 updates of 64 readers x 256 characters, CL3's practice and tests.
+NO RATE IS SEARCHED. The circuit's numbers step at CL3's rate (0.125). The bank's own numbers, the new ones among
+them, step at the rate CL6's search chose for CF (0.00032). Two numbers of the design are set by reasoning and not
+tried: the reset drive starts at -6 and has a gain of 8, so that the change this slow rate can make in 6,000 updates
+(about one unit) is enough to open or shut the line.
+TESTS ADDED, on the fresh sessions from rest: with the loop cut (the loop cells read rest in place of the bank's
+outputs), and with the reset line held shut.
+
+THE MARKS. Each has to hold on every one of seeds 1, 2 and 3, against CF's run of the same seed. "Worked" is the mean
+of the cups, counting and light threads' figures; CF's are 68.78, 70.95, 79.52.
+  V0  every arm: questions about things told, from rest and carried on from practice, agree within 10 points.
+  T1  every arm: nothing lost. Told is no more than 2 points below CF's (78.04, 76.67, 83.77), and bits a character
+      are within 0.02 of CF's (0.1526, 0.1558, 0.1534) or below.
+  L1  CFL and CFB: the loop lets it work things out. Worked is 8 points or more above CF's.
+  L2  CFL and CFB: it is the loop that does it. With the loop cut, worked is 8 points or more lower.
+  R1  CFR and CFB: it says what it was not told. "I don't know." is 90% or more.
+  R2  CFR and CFB: it is the reset line that does it. Held shut, "I don't know." is 5 points or more lower.
+THE RULE, written now: v1's next network is the arm that passes V0 and T1 and the most of L1 and R1 (the higher mean
+told if two are level). If no arm passes L1 or R1 it stays CF.
+
+WHAT I EXPECT (my chance that the mark holds on all three seeds). These are leaps and I think most will miss.
+  CFB: V0 90%, T1 65%, L1 35%, L2 30%, R1 30%, R2 25%.   CFL: V0 90%, T1 70%, L1 35%, L2 30%.
+  CFR: V0 90%, T1 75%, R1 30%, R2 25%.
+  The rule's choice: CF 45%, CFB 30%, CFL 13%, CFR 12%.
+  Where I am least sure: whether numbers that step at 0.00032 can grow a loop from nothing in 6,000 updates, and
+  whether the reset line finds the session ends (the first questions about things not told come soon after a
+  session starts, inside one stretch of 256 characters, which is what lets practice reach it).
+ONE REVISION is allowed, said here: if L1 fails and the loop cells' drives have stayed small, or R1 fails and the
+reset line's pull at session ends has stayed under 10%, the same arms once more with the new numbers stepping
+faster. Nothing else is changed after the runs.
+
+WHERE, ORDER AND COST
+The first rented machine (USD 0.138 an hour, ceiling USD 25). Its queue (vast_chain_15_dec.sh) would have gone from
+CL4 to CL5 to CL3's second group. I stop that queue script before CL4 ends (CL4's own runs carry on to their end
+and their digest) and start vast_chain3_15_dec.sh: CL7's selftest on the card, CL7's nine runs, then CL5 and CL3's
+second group as they were registered, unchanged. CL7 goes first because it is aimed at the mistakes a person meets
+in the first minute of typing to the circuit. About 4 to 6 hours of that machine: about USD 0.6 to 0.8.
+The second machine keeps running v1 run 2 untouched.

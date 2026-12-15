@@ -1,0 +1,200 @@
+"""Type to v1 and watch it draw (15 December 2026). Written by Claude (an AI assistant made by Anthropic).
+
+circuit_chat.py for a network of circuit_v1.py or circuit_v1_long.py: one that has read desk_world.py's text, so it
+talks as the others do and also draws. A line typed is read one character a beat; the reply is the circuit's own
+first choice of character, beat after beat, until it ends the line itself. When the reply is pen steps (6 right,
+8 up, 4 left, 2 down) the line they make is shown under it.
+
+Its charges are saved after every turn beside the network, and the next chat carries on from them.
+Inside its small world a reply is right or wrong and this script says which (desk_world.reread works the right
+reply out from the lines typed, with no network).
+
+usage (from lane_bench/):
+  python -I -B -u circuit_v1_chat.py --set run1 --arm CH --seed 1            a finished run, from its saved charges
+  python -I -B -u circuit_v1_chat.py --set run1 --arm CH --seed 1 --place    a run still practising: its last saved place
+  python -I -B -u circuit_v1_chat.py --set run1 --rest                       start from rest and forget the saved charges
+  python -I -B -u circuit_v1_chat.py say "My picture is a big zigzag going up." "Draw my picture."
+  python -I -B -u circuit_v1_chat.py sheet                                   what it was taught to understand
+  python -I -B -u circuit_v1_chat.py check                                   selftest (a toy network made here)
+While chatting: /new starts a new session, /rest puts every cell back to rest, /sheet, /help, /quit.
+"""
+import argparse
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+import torch
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+
+import circuit_chat as cc  # noqa: E402
+import circuit_lang as cl  # noqa: E402
+import circuit_lang3 as c3  # noqa: E402
+import circuit_v1 as v1  # noqa: E402
+import circuit_v1_long as vl  # noqa: E402
+import desk_world as dw  # noqa: E402
+
+SHEET = cc.SHEET.replace("(talk_world.py)", "(desk_world.py: talk_world.py's sentences and a picture)") + """
+  Pictures     My picture is a small zigzag going left.   I want a big left square going up.
+               sizes: small big     ways: right up left down
+               shapes: line, left corner, right corner, left hook, right hook, left square, right square, zigzag
+    change     No, my picture is a big line going down.   Actually, I want a small left hook going right.
+    ask        What is my picture?   Which picture do I want?
+    draw       Draw my picture.                                        (the picture it was told, from memory)
+               Draw a small right hook going down.   Please draw a big zigzag going up.     (named in the request)
+A drawing is a reply made of pen steps, one a beat: 6 right, 8 up, 4 left, 2 down. This script shows the line.
+Eight of the 64 pictures were never shown in practice: """ + "; ".join(dw.words(p) for p in sorted(dw.HELD)) + ".\n"
+
+
+def chat_file(set_, name, seed, place):
+    return c3.NETS / f"chat_v1_{set_}_{name}_s{seed}{'_place' if place else ''}.pt"
+
+
+def open_arm(set_, name, seed, place=False):
+    """The network, with the other scripts pointed at desk_world's text, and a line saying what it is."""
+    if place:
+        ck = torch.load(vl.place_path(set_, name, seed), map_location="cpu", weights_only=False)
+        v1.point(ck["numbers"], 256)
+        arm = c3.Arm(name, seed, "cpu", target=ck["numbers"])
+        arm.net.load_state_dict(ck["net"])
+        told = [r["told"] for r in ck["log"] if "told" in r]
+        what = (f"its place saved at update {ck['update']:,} of {sum(p[0] for p in ck['plan']):,}"
+                + (f"; on a small look it then got {told[-1]}% of questions about things told right" if told else ""))
+    else:
+        arm = v1.load(set_, name, seed)
+        r = json.loads((v1.OUT / set_ / f"{name}_s{seed}.json").read_text())
+        what = (f"in its test it got {r['fresh']['told']}% of questions about things told right, drew "
+                f"{r['fresh']['draw']['outright']}% of pictures named in the request and {r['fresh']['draw']['told']}% of "
+                f"\"Draw my picture.\" right, every character and every pen step its first choice")
+    arm.net.eval()
+    cc.tw = dw                                               # circuit_chat's Chat now reads and rereads desk_world's text
+    return arm, f"v1 set {set_}, arm {name}, seed {seed} ({arm.numbers:,} trained numbers): {what}."
+
+
+def show(reply, want):
+    print(f"circuit: {reply}\n         {cc.verdict(reply, want)}")
+    if reply and set(reply) <= set(dw.STEPS):
+        print("\n".join("           " + row for row in dw.sketch(reply)))
+        if want and want != reply and set(want) <= set(dw.STEPS):
+            print("         the right drawing:\n" + "\n".join("           " + row for row in dw.sketch(want)))
+
+
+def talk(set_, name, seed, place, rest, lines=None):
+    arm, what = open_arm(set_, name, seed, place)
+    chat = cc.Chat(arm, chat_file(set_, name, seed, place), rest=rest)
+    print(what)
+    if chat.saved and not rest:
+        print(f"Carrying on from the charges saved at {chat.saved}: {chat.read:,} characters read so far, "
+              f"{len(chat.turns)} turns into its session.")
+        for q, a in chat.turns[-6:]:
+            print(f"   earlier  you: {q}\n            circuit: {a}")
+    else:
+        print("Starting from rest: it has read nothing yet.")
+    if lines is not None:
+        for line in lines:
+            if cc.strange(line):
+                print(f"you:     {line}\n         not typed to it: it has no signal for {' '.join(map(repr, cc.strange(line)))}")
+                continue
+            print(f"you:     {line}")
+            show(*chat.say(line))
+        return
+    print("It only knows a small world of sentences; /sheet shows them. /help lists the commands. /quit leaves.\n")
+    while True:
+        try:
+            line = input("you:     ").strip()
+        except (EOFError, KeyboardInterrupt):
+            print()
+            break
+        if not line:
+            continue
+        if line in ("/quit", "/q", "/exit"):
+            break
+        if line == "/help":
+            print(cc.HELP)
+        elif line == "/sheet":
+            print(SHEET)
+        elif line == "/new":
+            chat.new()
+            print("         (a new session: by what it was taught, nothing told before this holds)")
+        elif line == "/rest":
+            chat.rest()
+            print("         (every cell is back at rest)")
+        elif line.startswith("/"):
+            print("         (not a command; /help lists them)")
+        elif cc.strange(line):
+            print(f"         (not typed to it: it has no signal for {' '.join(map(repr, cc.strange(line)))}; numbers go in "
+                  "words)")
+        else:
+            show(*chat.say(line))
+    print(f"Its charges are saved ({chat.read:,} characters read). The next chat carries on from here.")
+
+
+def check():
+    ok_all = True
+
+    def tell(label, good, note=""):
+        nonlocal ok_all
+        ok_all &= bool(good)
+        print(f"  {'ok  ' if good else 'FAIL'} {label}{(': ' + note) if note else ''}", flush=True)
+
+    keep = (v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS, cc.tw)
+    with tempfile.TemporaryDirectory() as tmp:
+        v1.OUT, c3.NETS = Path(tmp) / "res", Path(tmp) / "nets"
+        cl.TEST_B, cl.TEST_CHARS = 8, 3000
+        try:
+            vl.run("toy", "CH", 1, "cpu", 0.125, 60_000, vl.parse_plan("100x8x64,100x2x256"))
+            r = json.loads((v1.OUT / "toy" / "CH_s1.json").read_text())
+            arm, what = open_arm("toy", "CH", 1)
+            chat = cc.Chat(arm, chat_file("toy", "CH", 1, False), rest=True)
+            got = [chat.say(q) for q in v1.SAMPLE[:6]]
+            same = [g[0] for g in got] == r["sample"][:6]
+            wants = [g[1] for g in got] == v1.SAMPLE_WANT[:6]
+            again = cc.Chat(arm, chat_file("toy", "CH", 1, False))          # opened again: carries on from the file
+            rest_ = [again.say(q)[0] for q in v1.SAMPLE[6:9]]
+            carried = rest_ == r["sample"][6:9] and again.read > chat.read and len(again.turns) == 9
+            v1.unpoint()
+            arm2, what2 = open_arm("toy", "CH", 1, place=True)
+            first = cc.Chat(arm2, None).say(v1.SAMPLE[0])[0]
+            placed = first == r["sample"][0] and "update 200 of 200" in what2
+            typed = cc.strange("Please draw a big zigzag going up.") == [] and cc.strange("Draw 5 lines.") == ["5"]
+            v1.unpoint()
+        finally:
+            v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS, cc.tw = keep
+            v1.unpoint()
+    tell("1. typed through this script a toy network says what its test's sample session says, and the right replies "
+         "(a drawing among them) are worked out without it", same and wants, what[:60])
+    tell("2. closed and opened again from its file it carries on mid-session and still says the same", carried)
+    tell("3. a run's saved place opens too", placed)
+    rows = dw.sketch("666888444222")
+    tell("4. pen steps are shown as the line they make, the sheet names the pictures, and a character it has no signal for "
+         "is not typed to it", len(rows) >= 3 and "zigzag" in SHEET and "Draw my picture." in SHEET and typed)
+    print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
+    return ok_all
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", nargs="?", default="chat", choices=["chat", "say", "sheet", "check"])
+    ap.add_argument("lines", nargs="*")
+    ap.add_argument("--set", default="run1")
+    ap.add_argument("--arm", default="CH")
+    ap.add_argument("--seed", type=int, default=1)
+    ap.add_argument("--place", action="store_true", help="a run still practising: type to its last saved place")
+    ap.add_argument("--rest", action="store_true")
+    a = ap.parse_args()
+    torch.set_num_threads(2)
+    if a.cmd == "check":
+        sys.exit(0 if check() else 1)
+    if a.cmd == "sheet":
+        print(SHEET)
+        return
+    have = vl.place_path(a.set, a.arm, a.seed) if a.place else v1.net_path(a.set, a.arm, a.seed)
+    if not have.exists():
+        sys.exit(f"nothing at {have}: it is made by that run, on the machine that ran it")
+    talk(a.set, a.arm, a.seed, a.place, a.rest, a.lines if a.cmd == "say" else None)
+
+
+if __name__ == "__main__":
+    main()

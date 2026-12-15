@@ -3,6 +3,29 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## v1 pilot 2: does a wider picture world teach it to put a picture together?     16 Dec 2026, 02:56 Sydney (15 Dec 15:56 UTC)   status: registered; it runs when CL7's revision frees the second machine's card
+- Pass marks: `pass_marks_v1_pilot2.txt`. New text: `desk_world2.py` (selftest, 9 items). `circuit_v1_long.py` and
+  `circuit_v1_chat.py` now keep a picture world for each set of runs (selftests of 8 and 5 items pass; sets made
+  before today open as before). Launch script: `vast_v1_16_dec.sh`.
+- Why: run 2 misses the bar's two drawing lines only on the eight pictures held back from practice. It draws every
+  practised picture and has learned each one whole. In `desk_world.py` a held-back picture differs from a practised
+  one in its size alone, and there are two sizes, so learning 56 pictures by heart cost no more than learning what
+  "big" does.
+- The wider world: four sizes (tiny 2, small 3, medium 4, big 6 steps a leg): 128 pictures, 16 held back, each one's
+  shape and direction practised at three other sizes. The picture can be changed one word at a time ("Make it big.",
+  "Make it go left.", "Make it a zigzag."), the reply saying the whole picture as it now is, and asked about one word
+  at a time ("How big is my picture?"). The five talk threads, the symbols and the pen steps are unchanged.
+- What runs: CF (run 2's kind of network) at a million numbers, 6,000 updates of 64 x 256, CL6's rates, no search:
+  seeds 1-3 on the old world (set `pilot2_w1`) and seeds 1-3 on the wider one (`pilot2_w2`), six side by side.
+  Nothing but the text differs. About an hour, about USD 0.60.
+- Marks (wider world, every seed): held-back pictures drawn when named 50% or more, and the mean 20 points above the
+  old world's (W1); from memory 30% or more, and 15 above (W2); the whole picture said right after a change of one
+  word 80% (W3); the talk threads' mean within 4 points of the old world's and practised pictures named 95% (W4);
+  from rest and carried on agree (V0). My chances: W1 55%, W2 35%, W3 60%, W4 65%.
+- Rule, written first: W1 and W2 hold: run 3 at full size on the wider world, with its own pass marks. W1 only: the
+  owner hears the choices. W1 fails: no full-size run on it. One revision (12,000 updates) only if the wider
+  world's networks draw under 70% of practised pictures from memory on every seed.
+
 ## CL4: a longer practice stretch (16 readers x 1,024 characters)     16 Dec 2026, 02:25 Sydney (15 Dec 15:25 UTC)   status: done; it brings nothing
 - NOTE 2 of `pass_marks_cl4_practice_window.txt`. Told, seeds 1-3: C 57.51, 49.75, 54.10 (short stretch: 56.14,
   55.85, 53.95); CH 59.83, 60.96, 58.21 (61.53, 58.77, 59.90). 11 turns or more: C 24.44, 20.00, 26.11; CH 21.67,

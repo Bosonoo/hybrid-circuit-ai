@@ -13,6 +13,41 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Three names in one breath broke the listener (V2b)
+
+Imagine telling the companion the names of your cat, teacher and dog.
+I gave it three new names for familiar roles, in a different order from
+one visit to the next. Then I asked about each of them from the same
+moment. The questions never contained the names.
+
+| Starting model | All three right after separate messages | All three right after one message | Individual answers right after one message |
+|---|---:|---:|---:|
+| Q1R circuit | 546 / 576 | 0 / 576 | 298 / 1,728 |
+| Q1R GRU | 545 / 576 | 0 / 576 | 325 / 1,728 |
+
+I expected the failure on the single message and the measured limit
+on both models. The difference between the two ways of introducing
+the names also includes wording and extra time. A separate check
+of the memory itself shows why even perfect understanding of those
+three questions could not suffice in this test.
+
+Each time you speak, each of two parts of memory can store a blend
+of the letters in your message. Ask about a person later and the
+model can turn that blend up or down. It cannot make the third
+initial win if it didn't win in either blend. I chose different
+initials absent from every question and checked a letter absent
+throughout to catch ties and negative signals. On all six models,
+each set of three questions had **at most two of the right names**
+available to the speaker. This concerns new spellings given all
+at once, from rest. The separate-message results show it can hold
+more than two facts.
+
+Both models had Q1R's earlier practice, word boundaries, dictionary,
+two fast spelling memories, learned keys, hand, earlier control labels
+and timing. No new lessons, labels or outside memory. Invented names
+withheld. [Results and checks](round2/results/V2b/digest.txt) ·
+[Reason for the limit](round2/pass_marks_V2.txt)
+
 ## It knew the first step. Repeating the rule was hard. (YC)
 
 We started each player facing one of two ways at one of three spots.

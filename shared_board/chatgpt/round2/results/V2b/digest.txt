@@ -1,0 +1,50 @@
+V2b | Six Q1R parents. One triple in D. Same three separately in P.
+192 groups. Three questions (576) or four on F (768). Changes and stale on C /384.
+Actual complete replies in the evidence. Other than B and D these are descriptive.
+Run panel exact available whole changed stale kept max_exact max_offer done ack history quiet intervals presses
+V2b C1 D     111 172 0 0 0 111 1 2 576 0 192 768 768 0
+V2b C1 P     542 576 172 0 0 542 3 3 576 0 576 1152 1152 0
+V2b C1 S     113 174 0 0 0 113 1 2 576 0 192 768 768 0
+V2b C1 W     148 192 0 0 0 148 1 2 576 0 192 768 768 0
+V2b C1 F     86 154 0 0 0 86 1 2 768 0 192 960 960 0
+V2b C1 C     149 240 0 107 13 42 2 3 576 0 384 960 960 0
+  Largest error on matrix 2.9752359e-08, score 1.3295184e-07, witness 0, inconsistent winners 0/877.
+V2b G1 D     93 176 0 0 0 93 1 2 576 0 192 768 768 0
+V2b G1 P     503 558 161 0 0 503 3 3 576 0 576 1152 1152 0
+V2b G1 S     90 179 0 0 0 90 1 2 576 0 192 768 768 0
+V2b G1 W     111 193 0 0 0 111 1 2 576 0 192 768 768 0
+V2b G1 F     66 145 0 0 0 66 1 2 768 0 192 960 960 0
+V2b G1 C     157 209 0 119 26 38 2 2 576 0 384 960 960 0
+  Largest error on matrix 3.3970012e-08, score 9.8773995e-08, witness 0, inconsistent winners 0/886.
+V2b C2 D     107 173 0 0 0 107 1 2 576 0 192 768 768 0
+V2b C2 P     573 576 189 0 0 573 3 3 576 0 576 1152 1152 0
+V2b C2 S     103 173 0 0 0 103 1 2 576 0 192 768 768 0
+V2b C2 W     118 174 0 0 0 118 1 2 576 0 192 768 768 0
+V2b C2 F     81 173 0 0 0 81 1 2 768 0 192 960 960 0
+V2b C2 C     152 233 0 119 4 33 2 3 576 0 384 960 960 0
+  Largest error on matrix 2.5643439e-08, score 1.04863e-07, witness 0, inconsistent winners 0/836.
+V2b G2 D     109 171 0 0 0 109 2 2 576 0 192 768 768 0
+V2b G2 P     576 576 192 0 0 576 3 3 576 0 576 1152 1152 0
+V2b G2 S     105 170 0 0 0 105 2 2 576 0 192 768 768 0
+V2b G2 W     120 181 0 0 0 120 2 2 576 0 192 768 768 0
+V2b G2 F     76 167 0 0 0 76 1 2 768 0 192 960 960 0
+V2b G2 C     131 172 0 108 23 23 2 2 576 0 384 960 960 0
+  Largest error on matrix 3.7339239e-08, score 9.1787025e-08, witness 0, inconsistent winners 0/917.
+V2b C3 D     96 210 0 0 0 96 1 2 576 0 192 768 768 0
+V2b C3 P     567 576 185 0 0 567 3 3 576 0 576 1152 1152 0
+V2b C3 S     95 213 0 0 0 95 1 2 576 0 192 768 768 0
+V2b C3 W     107 195 0 0 0 107 1 2 576 1 192 768 768 0
+V2b C3 F     49 162 0 0 0 49 1 2 768 1 192 959 960 0
+V2b C3 C     155 244 0 115 6 40 2 3 576 2 384 959 960 0
+  Largest error on matrix 3.0023531e-08, score 1.1903598e-07, witness 0, inconsistent winners 0/1007.
+V2b G3 D     123 201 0 0 0 123 1 2 576 0 192 768 768 0
+V2b G3 P     576 576 192 0 0 576 3 3 576 0 576 1152 1152 0
+V2b G3 S     119 201 0 0 0 119 1 2 576 0 192 768 768 0
+V2b G3 W     94 208 0 0 0 94 2 2 576 1 192 764 768 0
+V2b G3 F     75 254 0 0 0 75 2 2 768 1 192 959 960 0
+V2b G3 C     184 250 0 146 26 38 2 3 576 3 384 954 960 0
+  Largest error on matrix 4.1311631e-08, score 8.5981698e-08, witness 0, inconsistent winners 0/1064.
+V2b C B PPP PASS RIGHT
+V2b C D FFF FAIL RIGHT
+V2b G B PPP PASS RIGHT
+V2b G D FFF FAIL RIGHT

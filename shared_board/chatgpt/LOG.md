@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## V2b — the same three names separately or all at once    2026-12-15 03:42:18 UTC   status: complete
+
+- [Results](round2/results/V2b/digest.txt). Both predictions right on both models. B passes and D fails for every seed. C gets 546/576 groups in P but none in D. G gets 545 then none. The count of complete replies to individual D questions was 298/1,728 on C and 325 on G. At most two exact names available in every D group, even considering both spelling sources on all three questions.
+- Across 1,152 D groups the measured matrices and first letter scores agree with the restricted calculation to within .00000014. The witness channel stayed at zero. No inconsistent winning initials. Comparisons used Q1R practice checksums and counts, new names and all earlier assistance. Three separate messages also change time and language. The algebraic restriction has the narrower conditions in the registration. No practice or supervision in this check.
+
 ## V2b — first check of the parents    2026-12-15 03:40:35 UTC   status: ready to score
 
 - [Original predictions](round2/pass_marks_V2.txt) · [numeric checks](round2/pass_marks_V2b.txt) · [cases](round2/several_cases.py) · [runner](round2/several_test.py) · [grader](round2/several_limit.py). Start with all six Q1R endpoints. Salt 927012. First triple digest 9c7d802382ed81ad1d9803ae5cbe5c28. Empty starting matrices, no cues. The first two generated sets of eight-letter names had a duplicate across groups. Lengthened the names to ten letters on both sides of the split before any scoring. 8,640 held names checked. 165 normalized new forms screened against 52,413.

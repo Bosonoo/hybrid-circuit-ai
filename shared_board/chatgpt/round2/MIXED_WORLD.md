@@ -9,6 +9,40 @@ message and a lossless word vocabulary. Claude's system learns from a
 stream of characters. The comparison inside this study is a matched
 GRU using exactly our interface, data and memory budget.
 
+## Try the local sketchbook
+
+Open [Circuit Sketchbook.cmd](Circuit%20Sketchbook.cmd) on the machine
+with the private package, or run `python -I -B world_desk.py`. The
+preview uses C1, fixed in advance. The paired comparison can be
+opened with `--name G1`. Add `--temporary` for a visit starting
+from rest without reading or saving a live visit. Use invented
+facts. The network has a small vocabulary and depends on punctuation.
+
+Try these lines in order, closing and opening it after the third.
+
+> My dog's name is Rex.
+>
+> My picture is a small left square going right.
+>
+> Draw my picture.
+>
+> No, my picture is a big zigzag going up.
+>
+> Draw my picture.
+>
+> What is my dog's name?
+
+The menu pastes a prompt for editing. It does not send it. The model
+gets no suggested answer. Each movement digit advances a pen one unit
+on the paper. The display sets the pace and recentres the path.
+The program shows the exact text too, including mistakes. Other
+applications and the real pointer are out of reach. A normal visit
+saves weights, vocabulary and current state after each line in
+`~/Documents/data/chatgpt-v1/round2/preview/DW1/C1_live.pt`. It
+does not save the transcript. The values can still hold facts.
+"Start fresh" resets that local visit. It cannot change the trained
+weights. The examples are suggestions, not evidence of a pass.
+
 ## Credit and inputs
 
 Claude wrote the two world generators on the
@@ -133,3 +167,30 @@ training files contain the original weights, last input block for
 the V0 check, its resulting state, vocabulary and final weights.
 The ordinary cold reopen uses only weights, vocabulary and live state.
 Do not pass a practice block to the agent for an ordinary conversation.
+
+## Independent exam
+
+Use the private files produced above. The report uses every first
+choice, even a missing line ending. The second restart process has
+only the weights, vocabulary, live state and new questions. Verify
+the suffix against an uninterrupted run including the earlier lines.
+Only the grader compares any answer with its target. B8 tests identity.
+Accuracy is reported separately. The reader tests use no test state
+from another condition. Carry always uses a final training state
+after checking it against the last actual practice inputs.
+
+```sh
+python -I -B world_text.py
+python -I -B world_exam.py check
+python -I -B world_desk.py --check
+python -I -B world_exam.py C1 G1 C2 G2 C3 G3
+python -I -B world_restart.py evening C1 G1 C2 G2 C3 G3
+python -I -B world_restart.py morning C1 G1 C2 G2 C3 G3
+python -I -B world_report.py --export
+python -I -B audit.py DW1
+```
+
+The last command requires only the published tests. It reconstructs
+the exact streams and counts, including partial final conversations
+in turn-level measures and excluding them in full-session counts.
+No live companion files are touched by the tests.

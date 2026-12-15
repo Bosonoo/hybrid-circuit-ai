@@ -89,9 +89,18 @@ SHEET6 = {"desk_world3": SHEET3, "desk_world4": SHEET4, "desk_world5": SHEET5}[v
 """
 
 
+SHEET9 = {"desk_world3": SHEET3, "desk_world4": SHEET4, "desk_world5": SHEET5}[vl.dw6.BASE_MODULE].replace(
+    f"({vl.dw6.BASE_MODULE}.py:", "(desk_world9.py:") + """New in this text (desk_world9.py): a drawing is clean, a real thing is rough (some legs have a bump: a step to one
+side, a step on, a step back; nothing tiny is real).
+  show steps   What is this: 666888?   Look at this: 68626888. What is it?     (it names it; a real thing it calls real)
+  its drawing  Draw this: 68626888.   Make a drawing of this: 666888.            (it says the legs, then draws them clean)
+"""
+
+
 def sheet():
     """What the set's network was taught to understand: by its picture world."""
-    return {1: SHEET, 2: SHEET2, 3: SHEET3, 4: SHEET4, 5: SHEET5, 6: SHEET6, 7: SHEET6, 8: SHEET6}[vl.WORLD]   # 7, 8: parts of 6's
+    return {1: SHEET, 2: SHEET2, 3: SHEET3, 4: SHEET4, 5: SHEET5, 6: SHEET6, 7: SHEET6, 8: SHEET6,   # 7, 8: parts of 6's
+            9: SHEET9}[vl.WORLD]
 
 
 def chat_file(set_, name, seed, place):

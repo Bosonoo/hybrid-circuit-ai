@@ -77,7 +77,15 @@ tw = _text.tw
 NEW = ("see", "drew", "sum", "who", "more", "choose")        # the new kinds of turn
 ACTIVE = NEW                                                 # the new kinds this text asks (desk_world7.py:
 #                                                              the picture's three alone; desk_world8.py: the talk's)
-TURNS = _text.TURNS + NEW
+OWN = "own"                                                  # a seventh kind, asked by desk_world9.py only: its own
+#                                                              drawing of a thing it is shown
+N_OLD = len(_text.TURNS)                                     # the base text's kinds of turn come first
+TURNS = _text.TURNS + NEW + (OWN,)
+FOCUS = None                                                 # desk_world9.py: every new turn is of these kinds, by weight
+P_REAL = 0.0                                                 # see: the steps shown are a real thing's (desk_world9.py)
+P_OWN_REAL, P_BUMP = 0.8, 0.5                                # own: the thing shown is a real one; a real thing's leg has a bump
+REAL = 256                                                   # one more flag: the steps shown are a real thing's
+SHOW = ("Draw this: {s}.", "Make a drawing of this: {s}.")
 P_NEW = 0.15                                                 # a turn is of a new kind
 WEIGHT = dict(see=1, choose=1, drew=2, sum=2, who=2, more=2)  # among the kinds with something to say; the two that always have, less
 P_EMPTY = 0.25                                               # a new kind is asked this often when its reply can only be the empty one
@@ -107,9 +115,36 @@ def name_of(s, heads):
     return _text.path_words(s, heads)
 
 
-def seen(s, heads):
-    """The reply to steps shown: with SAY_LEGS the legs' letters, a colon and what they are called; else its name."""
+def rough(n, heads, r):
+    """The steps of a real thing: legs of n steps along these headings, where a drawing has them clean. Each leg has,
+    with chance P_BUMP, one bump somewhere inside it: a step to one side, a step on, a step back. At least one leg
+    has one. A leg starts and ends with a step of its own, so n is 3 or more: nothing tiny is real. Read from the
+    left, a side step, a step on and the step back are always a bump and nothing else, so the steps can be read in
+    one way only: the selftest checks it for every real thing of up to three legs and for many longer ones, and it
+    was checked once for every real thing there is (2,613,920 of them, 15 December 2026)."""
+    bump = [r.random() < P_BUMP for _ in heads]
+    if not any(bump):
+        bump[int(r.random() * len(heads))] = True
+    out, before = [], None
+    for h, b in zip(heads, bump):
+        leg = [STEPS[h]] * n
+        if b:
+            i = 1 + int(r.random() * (n - 2))                # the leg's own step that the bump goes round
+            side = (h + (1 if r.random() < 0.5 else 3)) % 4
+            if i == 1 and before is not None:                # right after a leg's first step a bump leans the way the leg
+                side = before                                # before was going: leaning back, the corner could be read as
+            leg[i:i + 1] = [STEPS[side], STEPS[h], STEPS[(side + 2) % 4]]   # a bump and the steps taken two ways
+        out += leg
+        before = h
+    return "".join(out)
+
+
+def seen(s, heads, real=False):
+    """The reply to steps shown: with SAY_LEGS the legs' letters, a colon and what they are called; else its name.
+    A real thing is called real: "ru: a real small left corner going right."."""
     name = name_of(s, heads)
+    if real:
+        name = "a real " + name[2:]
     if _text.SAY_LEGS:
         return "".join(LETTERS[h] for h in heads) + ": " + name + "."
     return name[0].upper() + name[1:] + "."
@@ -141,6 +176,10 @@ class Session(_text.Session):
         r = self.r
         if not P_NEW or r.random() >= P_NEW:
             return False
+        if FOCUS:                                            # desk_world9.py: only these kinds, by these weights
+            getattr(self, "_" + self.pick([k for k in FOCUS for _ in range(FOCUS[k])]))()
+            self.n_turns += 1
+            return True
         ready = dict(see=True, drew=bool(self.drawn), sum=bool(self.fact), who=bool(self.place), more=bool(self.count),
                      choose=True)
         empty = [k for k in NEW if not ready[k]]
@@ -152,16 +191,29 @@ class Session(_text.Session):
         self.n_turns += 1
         return True
 
-    def _see(self):
+    def _shown(self, p_real):
+        """A thing to show: (size, legs, held back from practice, its steps, whether it is a real one). With chance
+        p_real it is a real thing, if it is not a tiny one."""
         if _text.PATHS and self.r.random() < P_SEE_PATH:
             s, hs = self.pick_path()                         # a practice reader: never a held-back one
         else:
             p = self.pick(self.pool)
             s, hs = p[0], _text.heads_of(p)
-        held = _text.path_held(s, hs)[0]
-        steps = "".join(STEPS[h] * SIZES[s][1] for h in hs)
-        self._m = (int(held), SEE_PATH if hs not in NAMED_RUNS else 0)   # not the PATH flag: that one is a drawing's
-        self.add(self.pick(SEE).format(s=steps), seen(s, hs), "draw", "see")
+        held, n = _text.path_held(s, hs)[0], SIZES[s][1]
+        real = bool(p_real) and n >= 3 and self.r.random() < p_real
+        steps = rough(n, hs, self.r) if real else "".join(STEPS[h] * n for h in hs)
+        self._m = (int(held), (SEE_PATH if hs not in NAMED_RUNS else 0) | (REAL if real else 0))   # not the PATH flag:
+        return s, hs, held, steps, real                                                         # that one is a drawing's
+
+    def _see(self):
+        s, hs, held, steps, real = self._shown(P_REAL)
+        self.add(self.pick(SEE).format(s=steps), seen(s, hs, real), "draw", "see")
+
+    def _own(self):
+        """Its own drawing of a thing it is shown, most often a real one: the legs said, then the steps drawn clean."""
+        s, hs, held, steps, real = self._shown(P_OWN_REAL)
+        self.drawn = [name_of(s, hs), int(held), len(self.out)]
+        self.add(self.pick(SHOW).format(s=steps), _text.drawn(SIZES[s][1], hs), "draw", OWN)
 
     def _choose(self):
         """A picture of the companion's own choosing: any of this reader's pictures, or any with the one word given."""
@@ -253,6 +305,8 @@ _COUNT = re.compile(r"I have (\w+) (\w+?)s?\.")
 _GET = re.compile(r"I get (\w+) more (\w+?)s?\.")
 _LOSE = re.compile(r"I (?:lose|give away) (\w+) (\w+?)s?\.")
 _SEE = re.compile(r"(?:What is this: ([6842]+)\?|Look at this: ([6842]+)\. What is it\?)")
+_SHOWN = re.compile(r"(?:Draw this|Make a drawing of this): ([6842]+)\.")
+_BUMP = re.compile(r"8([64])2|2([64])8|6([82])4|4([82])6")   # a step to one side, a step on, a step back
 _DREW = ("What did you draw?", "What was your last drawing?")
 _SUM = ("What do you know about me?", "Tell me what you know about me.")
 _WHO = re.compile(r"Who is (?:there )?in the (\w+)\?")
@@ -284,8 +338,25 @@ def _many(n, thing):
     return f"{_NUMBER[n]} {thing}{'' if n == 1 else 's'}"
 
 
+def _smooth(steps):
+    """A real thing's steps with its bumps taken out: each bump is the step it went round. Apart from rough()."""
+    return _BUMP.sub(lambda m_: m_[1] or m_[2] or m_[3] or m_[4], steps)
+
+
+def _own_drawing(steps):
+    """Its own drawing of steps shown: the legs' letters and the steps clean, worked out from the steps alone."""
+    clean = _smooth(steps)
+    legs = [d for d, _ in itertools.groupby(clean)]
+    return ("".join(_STEP_WAY[d][0] for d in legs) + ": " if _text.SAY_LEGS else "") + clean
+
+
 def _named(steps):
-    """What steps shown are called, worked out from the steps alone, apart from name_of() and seen()."""
+    """What steps shown are called, worked out from the steps alone, apart from name_of() and seen(). Steps with a
+    bump in them are a real thing's, and it is called real."""
+    real, steps = _smooth(steps) != steps, _smooth(steps)
+    if real:
+        named = _named(steps)
+        return named.replace(": a ", ": a real ", 1) if _text.SAY_LEGS else "A real " + named[2:]
     legs = [(d, len(list(g))) for d, g in itertools.groupby(steps)]
     size, ways = _SIZE_OF[legs[0][1]], [_STEP_WAY[d][1] for d, _ in legs]
     turn = "6842".index(legs[0][0])
@@ -307,6 +378,7 @@ def reread(text):
         for q, a in turns:
             want = None
             see, who, more, more_n = _SEE.fullmatch(q), _WHO.fullmatch(q), _MORE.fullmatch(q), _MORE_N.fullmatch(q)
+            shown = _SHOWN.fullmatch(q)
             given = next(((r_.fullmatch(q)[1], i) for r_, i in _CHOSE if r_.fullmatch(q)), None)
             if given or q in ("Draw something.", "Draw anything you like."):
                 here = _HERE.fullmatch(a)                    # its own choice: any picture that fits, then that picture drawn
@@ -315,6 +387,10 @@ def reread(text):
                 drew = here[1] if fits else drew
             elif see:
                 want = _named(see[1] or see[2])
+            elif shown:                                      # its own drawing of the thing shown; it is what it then drew
+                want = _own_drawing(shown[1])
+                drew = _named(_smooth(shown[1])).split(": ")[-1][:-1] if _text.SAY_LEGS else None
+                drew = drew or (lambda t: t[0].lower() + t[1:-1])(_named(_smooth(shown[1])))
             elif q in _DREW:
                 want = f"I drew {drew}." if drew else "I have not drawn anything."
             elif q in _SUM:
@@ -379,9 +455,10 @@ def draws_said(m):
 
 def novel(q):
     """Whether a line names or shows something held back from practice."""
-    see = _SEE.fullmatch(q)
-    if see:
-        legs = [(STEPS.index(d), len(list(g))) for d, g in itertools.groupby(see[1] or see[2])]
+    see, shown = _SEE.fullmatch(q), _SHOWN.fullmatch(q)
+    if see or shown:
+        steps = _smooth(shown[1] if shown else see[1] or see[2])
+        legs = [(STEPS.index(d), len(list(g))) for d, g in itertools.groupby(steps)]
         return _text.path_held([n for _, n in SIZES].index(legs[0][1]), tuple(h for h, _ in legs))[0]
     return _text.novel(q)
 
@@ -398,7 +475,7 @@ def check_split():
     global P_NEW, ACTIVE
     base = importlib.import_module(BASE_MODULE)
     kind = lambda rows, k: rows[rows[:, 3] == TURNS.index(k)]  # noqa: E731
-    old = lambda rows: rows[rows[:, 3] < len(TURNS) - len(NEW)]  # noqa: E731
+    old = lambda rows: rows[rows[:, 3] < N_OLD]  # noqa: E731
     ids, sp = reader(11, 600_000, spans=True)
     text = decode(ids)
     say("1. every character is in desk_world's character set (65 symbols, none added), and the text is the same "
@@ -445,9 +522,9 @@ def check_split():
         "within 2 points (three readers of a million characters)", all(abs(mine[k] - theirs[k]) < 2 for k in mine),
         f"{mine} ({BASE_MODULE}: {theirs})")
     not_ch = sp[sp[:, 3] != TURNS.index("choose")]
-    new_rows = sp[sp[:, 3] >= len(TURNS) - len(NEW)]
+    new_rows = sp[sp[:, 3] >= N_OLD]
     clean = not int((new_rows[:, 9] & (EDITED | ONE_WORD | TO_HELD | PATH | PATH_NEVER | PATH_OF_HELD)).sum())
-    held_p = int(sp_p[sp_p[:, 3] >= len(TURNS) - len(NEW)][:, 8].sum())
+    held_p = int(sp_p[sp_p[:, 3] >= N_OLD][:, 8].sum())
     say("7. each recorded reply starts after 'A: ' and ends with its newline; no new turn carries an older flag; a "
         "practice reader's new turns show, say and choose nothing held back",
         all(text[a - 3:a] == "A: " and text[a:b].endswith("\n") and "\n" not in text[a:b - 1] for a, b, *_ in not_ch[:6000])
@@ -470,7 +547,131 @@ def check_split():
     return ok
 
 
+def check_focus():
+    """The selftest of desk_world9.py's text: things shown clean and real, and its own drawing of a thing shown."""
+    ok = True
+
+    def say(label, good, note=""):
+        nonlocal ok
+        ok &= bool(good)
+        print(f"  [{'ok' if good else 'FAILED'}] {label}" + (f": {note}" if note else ""), flush=True)
+
+    global P_NEW
+    base = importlib.import_module(BASE_MODULE)
+    kind = lambda rows, k: rows[rows[:, 3] == TURNS.index(k)]  # noqa: E731
+    old = lambda rows: rows[rows[:, 3] < N_OLD]  # noqa: E731
+    ids, sp = reader(11, 1_200_000, spans=True)
+    text = decode(ids)
+    say("1. every character is in desk_world's character set (65 symbols, none added), and the text is the same "
+        "when made twice", int(ids.max()) < V - 1 and np.array_equal(ids, reader(11, 1_200_000)) and V == 65,
+        f"{len(ids):,} characters")
+    ids_p, sp_p = reader(PRACTICE_FROM + 5, 1_200_000, spans=True)
+    text_p = decode(ids_p)
+    pairs, pairs_p = reread(text[:text.rindex("\n\n")]), reread(text_p[:text_p.rindex("\n\n")])
+    bad = [(a, w) for a, w in pairs + pairs_p if a != w]
+    say("2. an independent reading of the questions alone gives every reply of a test reader's text and of a practice "
+        "reader's: a real thing's name from its steps with the bumps taken out by a pattern, its own drawing from "
+        "the same", pairs and pairs_p and not bad,
+        f"{len(pairs) + len(pairs_p):,} turns" + (f"; first mismatch {bad[0]}" if bad else ""))
+    n_new = {k: len(kind(sp, k)) for k in NEW + (OWN,)}
+    share = 100 * sum(n_new.values()) / len(sp)
+    say(f"3. only the kinds this text asks ({', '.join(FOCUS)}) are there, each in numbers; about one turn in ten is "
+        "of a new kind", all((n_new[k] > 300) if k in FOCUS else n_new[k] == 0 for k in n_new) and 7 < share < 12,
+        f"{n_new}; {share:.1f}% of turns")
+    q_of = lambda t, row: t[t.rindex("Q: ", 0, row[0]) + 3:row[0] - 4]  # noqa: E731
+    a_of = lambda t, row: t[row[0]:row[1] - 1]  # noqa: E731
+    see_t, own_t = kind(sp, "see"), kind(sp, OWN)
+    shown_steps = lambda q: (_SEE.fullmatch(q)[1] or _SEE.fullmatch(q)[2]) if _SEE.fullmatch(q) else _SHOWN.fullmatch(q)[1]  # noqa: E731
+    rows_all = [(row, shown_steps(q_of(text, row)), a_of(text, row)) for row in list(see_t) + list(own_t)]
+    real_rows = [(row, st, a) for row, st, a in rows_all if row[9] & REAL]
+    clean_rows = [(row, st, a) for row, st, a in rows_all if not row[9] & REAL]
+    legs_len = lambda st: [len(list(g)) for _, g in itertools.groupby(st)]  # noqa: E731
+    is_clean = lambda st: len(set(legs_len(st))) == 1 and legs_len(st)[0] in (2, 3, 4, 6)  # noqa: E731
+    say("4. a real thing is a clean one with bumps: its steps are not clean, with the bumps taken out they are, no "
+        "real thing is tiny, and each flagged turn is one; a clean thing's steps are clean",
+        len(real_rows) > 300 and all(not is_clean(st) and is_clean(_smooth(st)) and legs_len(_smooth(st))[0] >= 3
+                                     and len(st) - len(_smooth(st)) in range(2, 2 * len(legs_len(_smooth(st))) + 1, 2)
+                                     for _, st, _ in real_rows)
+        and len(clean_rows) > 300 and all(is_clean(st) and _smooth(st) == st for _, st, _ in clean_rows),
+        f"{len(real_rows):,} real things and {len(clean_rows):,} clean ones shown to the test reader")
+    wrong = every = 0                                        # every real thing of up to three legs, read back
+    for n in (3, 4, 6):
+        for hs in (h_ for h_ in RUNS if len(h_) <= 3):
+            opts = [[None] + [(i, side) for i in range(1, n - 1) for side in ((h + 1) % 4, (h + 3) % 4)
+                              if not (i == 1 and j and side != hs[j - 1])] for j, h in enumerate(hs)]
+            for combo in itertools.product(*opts):
+                if any(combo):
+                    legs = [[STEPS[h]] * n for h in hs]
+                    for leg, h, b in zip(legs, hs, combo):
+                        if b:
+                            leg[b[0]:b[0] + 1] = [STEPS[b[1]], STEPS[h], STEPS[(b[1] + 2) % 4]]
+                    every += 1
+                    wrong += _smooth("".join(sum(legs, []))) != "".join(STEPS[h] * n for h in hs)
+    r_ = np.random.default_rng(5)
+    many = [(n, hs, rough(n, hs, r_)) for n in (3, 4, 6) for hs in RUNS for _ in range(40)]
+    wrong_many = sum(_smooth(st) != "".join(STEPS[h] * n for h in hs) for n, hs, st in many)
+    say("4b. a real thing's steps read one way only: taking out, from the left, each side step, step on and step back "
+        "gives the clean steps, for every real thing of up to three legs and for many of every run of legs; clean "
+        "steps hold no such three steps", wrong == 0 and wrong_many == 0 and every > 5000
+        and all(_smooth("".join(STEPS[h] * n for h in hs)) == "".join(STEPS[h] * n for h in hs)
+                for n in (2, 3, 4, 6) for hs in RUNS), f"{every:,} and {len(many):,} real things")
+    real_see = [(st, a) for row, st, a in real_rows if row[3] == TURNS.index("see")]
+    clean_see = [(st, a) for row, st, a in clean_rows if row[3] == TURNS.index("see")]
+    say("5. shown a real thing the reply calls it real and names what it is, the name its clean steps would get; shown "
+        "a clean one it does not say real", len(real_see) > 150 and len(clean_see) > 150
+        and all(" a real " in a and a.replace(" a real ", " a ", 1) == _named(_smooth(st)) for st, a in real_see)
+        and all(" real " not in a for st, a in clean_see),
+        f"{len(real_see):,} real, {len(clean_see):,} clean")
+    own_all = [(row, st, a) for row, st, a in rows_all if row[3] == TURNS.index(OWN)]
+    own_real = sum(1 for row, _, _ in own_all if row[9] & REAL)
+    as_asked = 0
+    for row, st, a in own_all:                               # its own drawing is what the base text draws for that thing
+        legs = tuple(STEPS.index(d) for d, _ in itertools.groupby(_smooth(st)))
+        as_asked += a == _text.drawn(legs_len(_smooth(st))[0], legs) and steps_of(a) == _smooth(st)
+    say("6. its own drawing of a thing shown is the thing drawn clean, legs first, exactly as the base text draws it "
+        "when asked by name; most things shown to draw are real ones", len(own_all) > 300 and as_asked == len(own_all)
+        and 0.5 < own_real / len(own_all) < 0.8, f"{len(own_all):,} drawings, {own_real:,} of real things")
+    new_p = sp_p[sp_p[:, 3] >= N_OLD]
+    held_t = [st for row, st, _ in rows_all if row[8]]
+    say("7. a held-back picture's or path's steps, clean or real, are shown only to test readers, each such turn "
+        "flagged", len(held_t) > 60 and all(novel(q_of(text, row)) == bool(row[8]) for row, _, _ in rows_all)
+        and not int(new_p[:, 8].sum()) and not any(novel(q_of(text_p, row)) for row in new_p),
+        f"{len(held_t)} held-back things shown to the test reader, none to the practice reader ({len(new_p):,} turns)")
+    keep_p, P_NEW = P_NEW, 0.0
+    try:
+        same = all(np.array_equal(a, b) for seed in (11, 12, PRACTICE_FROM + 5) for turns in (PRACTICE_TURNS, LONG_TURNS)
+                   for a, b in zip(reader(seed, 200_000, turns, spans=True), base.reader(seed, 200_000, turns, spans=True)))
+    finally:
+        P_NEW = keep_p
+    say(f"8. with no turn of a new kind this text is {BASE_MODULE}.py's to the character, reply tables too (three "
+        "readers, two session lengths)", same)
+
+    def shares(rows_list):
+        asks = [r_[r_[:, 3] == 2] for r_ in rows_list]
+        return {SKILLS[k]: round(float(np.mean([100 * np.mean(a_[:, 2] == k) for a_ in asks])), 1) for k in range(len(KINDS))}
+
+    mine = shares([old(reader(seed, 1_000_000, spans=True)[1]) for seed in (21, 22, 23)])
+    theirs = shares([base.reader(seed, 1_000_000, spans=True)[1] for seed in (21, 22, 23)])
+    new_rows = sp[sp[:, 3] >= N_OLD]
+    clean_flags = not int((new_rows[:, 9] & (EDITED | ONE_WORD | TO_HELD | PATH | PATH_NEVER | PATH_OF_HELD | TWO)).sum())
+    say(f"9. among the old kinds of turn every thread is asked about in the same share as in {BASE_MODULE}.py, to "
+        "within 2 points; no new turn carries an older flag and no old turn the new one; each recorded reply starts "
+        "after 'A: ' and ends with its newline", all(abs(mine[k] - theirs[k]) < 2 for k in mine) and clean_flags
+        and not int((old(sp)[:, 9] & REAL).sum())
+        and all(text[a - 3:a] == "A: " and text[a:b].endswith("\n") and "\n" not in text[a:b - 1] for a, b, *_ in sp[:6000]),
+        f"{mine} ({BASE_MODULE}: {theirs})")
+    ids_l, sp_l = reader(12, 200_000, LONG_TURNS, spans=True)
+    X, S_ = readers(3, 4, 5000, spans=True)
+    say("10. long sessions and several readers work as in desk_world", len(sp_l) > 1000 and X.shape == (4, 5000)
+        and not np.array_equal(X[0], X[1]) and all(s.shape[1] == 10 and int(s[:, 1].max()) <= 5000 for s in S_)
+        and min(len(kind(sp_l, k)) for k in FOCUS) > 20)
+    print("SELFTEST PASSED" if ok else "SELFTEST FAILED", flush=True)
+    return ok
+
+
 def check():
+    if FOCUS:
+        return check_focus()
     if ACTIVE != NEW:
         return check_split()
     ok = True
@@ -513,7 +714,7 @@ def check():
     shown = lambda t, rows: [t[t.rindex("Q: ", 0, a) + 3:a - 4] for a, *_ in rows]  # noqa: E731
     held_shown = [q for q in shown(text, see_t) if novel(q)]
     paths = int((see_t[:, 9] & SEE_PATH > 0).sum())
-    new_rows = sp[sp[:, 3] >= len(TURNS) - len(NEW)]
+    new_rows = sp[sp[:, 3] >= N_OLD]
     clean = not int((new_rows[:, 9] & (EDITED | ONE_WORD | TO_HELD | PATH | PATH_NEVER | PATH_OF_HELD)).sum())
     say("5. steps shown are named: shapes and paths both, a held-back picture's or path's steps only to test readers, "
         "each such turn flagged; no reply of a new kind holds a pen step", len(held_shown) == int(see_t[:, 8].sum()) > 20
@@ -522,7 +723,7 @@ def check():
         and not any(set(text[a:b - 1]) & set(STEPS) for k in NEW if k != "choose" for a, b, *_ in kind(sp, k)) and clean,
         f"{len(see_t):,} shown to the test reader, {paths} of them paths with no shape's name, {len(held_shown)} held back; "
         f"{len(see_p):,} to the practice reader, none held back")
-    old = lambda rows: rows[rows[:, 3] < len(TURNS) - len(NEW)]  # noqa: E731
+    old = lambda rows: rows[rows[:, 3] < N_OLD]  # noqa: E731
     drew_t = kind(sp, "drew")
     drew_p_held = int(kind(sp_p, "drew")[:, 8].sum())
     two = len(re.findall(r"A: \w+ and \w+ are in the \w+\.", decode(reader(21, 3_000_000))))   # rare: a longer text
@@ -593,8 +794,10 @@ def main():
     for sess in text.split("\n\n")[:a.sessions]:
         for q, ans in re.findall(r"Q: (.*)\nA: (.*)", sess):
             print(f"Q: {q}\nA: {ans}")
-            see = _SEE.fullmatch(q)
-            steps = (see[1] or see[2]) if see else steps_of(ans)
+            see = _SEE.fullmatch(q) or _SHOWN.fullmatch(q)
+            if _SHOWN.fullmatch(q):                          # the thing shown first, then its own drawing of it
+                print("\n".join("        " + row for row in sketch(see[1])))
+            steps = (see[1] or see[2]) if _SEE.fullmatch(q) else steps_of(ans)
             if steps:
                 print("\n".join("        " + row for row in sketch(steps)))
         print()

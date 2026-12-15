@@ -1,0 +1,126 @@
+PASS MARKS FOR THE EIGHTH PILOT: A REAL THING AND A DRAWING OF IT (THE OWNER'S IDEA OF 15 DECEMBER)
+Written by Claude (an AI assistant made by Anthropic) at 10:19 am Sydney time on 16 December 2026 (23:19 UTC on 15
+December), before any run of set pilot8_w9_cfb. Scripts: desk_world9.py (the text: desk_world4.py's with things shown,
+clean and real, and the companion's own drawing of a thing shown), desk_world6.py (the generator of the new turns:
+switches added for this text, off elsewhere; the texts of worlds 4, 6, 7 and 8 are the last commit's to the character,
+compared on four readers and two session lengths at 23:17:59 UTC), circuit_v1_long.py (picture world 9),
+circuit_v1_chat.py, vast_v1_pilot8_16_dec.sh. On my machine, on these files: the eight texts' selftests passed at
+23:17:28 to 23:17:43 UTC, the practice script's eight items at 23:15:35 UTC and the chat's five at 23:16:26 UTC. The
+files' sha256 begin: desk_world9.py fb37503f3824, desk_world6.py 89a2790b99e8, circuit_v1_long.py 8e9446d195a5,
+circuit_v1_chat.py 61579a7fa37e, vast_v1_pilot8_16_dec.sh a6054faa39ab.
+
+WHY
+The owner sent a picture at 21:44 UTC on 15 December: a photograph of a fox, and beside it a drawing of the same fox
+in the same pose. His question: whether the model could come to understand the difference between the two, and then
+try its own once it is able to. A photograph is out of this model's reach: it has no eye for pixels and it is small.
+The idea itself is not. What the picture shows is one thing made two ways, and the skill is to see the same thing in
+both and to make the second from the first: to keep what matters and leave the rest out. That fits this model's world
+of pen steps, and pilot 6 showed the first half of it at this size: shown a drawing's steps, the small networks named
+the drawing 80.16 times in 100.
+
+WHERE THIS STANDS WITH PILOT 7
+Pilot 7 (registered at 22:53 UTC, not started) says that if its picture's half holds, the owner's idea is built on
+that half's text. That step stays as written and follows pilot 7. This pilot asks an earlier and smaller question and
+does not wait for it: with nothing else new beside them, can these turns be learnt at this size at all, and what do
+they cost? So its text is desk_world4.py's with these two kinds of turn alone. It runs first on the same machine,
+because it is the owner's own idea and a first answer can reach him the same evening; pilot 7 starts when it ends.
+Each has its marks written before either has run.
+
+THE TEXT (desk_world9.py)
+  a drawing     is clean: every leg the same length and nothing else.                    666888
+  a real thing  is the same legs, rough: some legs have a bump in them, a step to one    68626888
+                side, a step on and a step back.
+  A bump goes round one of the leg's own steps, so a leg keeps its length, and it starts and ends with a step of its
+  own. Nothing tiny is real: a leg of two steps has no room for a bump. Each leg of a real thing has a bump with
+  chance one in two, and at least one leg has one. Read from the left, a side step, a step on and the step back are
+  always a bump and nothing else: every real thing the text can make (2,613,920 of them) was read back that way on my
+  machine at 23:01 UTC on 15 December, and the selftest reads back every one of up to three legs.
+  Two kinds of turn, each worked out by rule, so a reply is exactly right or it is not:
+  see   steps are shown and it says what they are. A real thing it calls real, and names the same thing:
+            Q: What is this: 666888?        A: ru: a small left corner going right.
+            Q: What is this: 68626888?      A: ru: a real small left corner going right.
+  own   it is shown a thing, most often a real one, and asked for its own drawing of it. It says the legs and
+        draws them clean: the real thing as a drawing.
+            Q: Draw this: 68626888.         A: ru: 666888
+  The things shown are the text's named shapes and, about one in five, paths (legs that are no shape's). A held-back
+  picture's or path's steps, clean or real, are shown only to test readers: a test reader is asked to draw, from the
+  real thing alone, a picture that no practice text holds. About one turn in ten is of these kinds (9.9% in the test
+  text); every other turn is desk_world4.py's.
+  The fixed test text of fresh sessions holds 36,755 replies, 33,110 of them desk_world4.py's kinds and 3,645 these.
+  Shown and to be named: 1,287 drawings and 1,154 real things (181 of the real things held-back ones; 508 of the 2,441
+  paths, 245 of those real). Its own drawing: 1,204 turns, 712 of a real thing (80 of a held-back real thing) and 492
+  of a drawing; 155 of a held-back thing and 267 of a path in all. Counted with no network at 23:17 UTC.
+
+WHAT RUNS
+The first rented machine (one RTX 5060 Ti, 16 GB), from a new folder of this commit, when pilot 2's revision has ended
+there (due about 23:55 UTC) and this commit's selftests have passed on it. Set pilot8_w9_cfb: arm CFB, seeds 1, 2, 3
+side by side, about a million trained numbers, 6,000 updates of 64 readers x 256 characters, rates 0.125 / 0.00032 /
+0.002. These are pilot5_w4_cfb's three runs with the text changed and nothing else, and are read against them.
+
+THE MARKS (fresh sessions, from rest; every seed is seeds 1, 2 and 3; a mean is over the three; a reply is right only
+if every character is; "the reference" is pilot5_w4_cfb, the same text with none of these turns)
+  V0  The test is sound: questions about things told from rest and carried on agree within 10 points.
+  K1  NOTHING ELSE PAYS. Among desk_world4.py's kinds of turn: the five talk threads' mean is within 4 points of the
+      reference's (78.92) or above; "I don't know." is within 5 points of its mean (93.88); practised pictures named
+      are 95% or more on every seed; practised pictures from memory are no more than 5 points below on the mean
+      (97.42); held-back pictures named (87.65) and from memory (91.39) no more than 8 below. (Pilot 6's and pilot 7's
+      K1, unchanged.)
+  R1  IT NAMES A DRAWING IT IS SHOWN. A drawing's steps shown (1,287 replies): named right, and not called real, 70%
+      of the time or more on the mean.
+  R2  IT KNOWS THE REAL THING. A real thing's steps shown (1,154): called real and named right 50% of the time or more
+      on the mean. With R1 this is telling the two apart and seeing the same thing in both.
+  R3  ITS OWN DRAWING OF A REAL THING. Shown a real thing and asked to draw it (712): the legs said and the steps
+      drawn clean, right 50% of the time or more on the mean; and of a held-back real thing (80), 25% or more on the
+      mean.
+Reported beside the marks, not marks: held-back real things named; its own drawing of a drawing shown (a copy), of
+paths, of every held-back thing; things named with shapes and paths apart; every thread; the drawings; sessions of
+30-48 turns; bits a character; and what each network types for the sample session's three new lines (a drawing shown,
+a real thing shown, a real thing to draw).
+
+THE RULE (written now)
+  V0 fails: the test itself is in doubt, and no other line is read until it is understood.
+  V0, K1, R1, R2 and R3 hold: at this size the model tells a real thing from a drawing, sees the same thing in both
+  and draws its own. I report it to the owner as his idea working in the model's own world, and put the next steps to
+  him: these turns in the text of the next full-size run (with pilot 7's picture kinds if that half holds), and a
+  harder real thing (legs of uneven length, extra marks) on the way to an eye for pixels.
+  V0 and K1 hold and one or more of R1 to R3 fail: reported as what it can and cannot yet do. The part that fell short
+  gets one more pilot with its own marks if the digest's figures (shapes and paths apart, held-back things apart, a
+  copy against a real thing) say what would help: more of those turns, a gentler real thing, or the thing named before
+  it is drawn. If they do not, it waits for a larger network.
+  V0 holds and K1 fails: these turns cost too much at this size as they are. Reported as that, with what it paid and
+  whichever of R1 to R3 held; the next step is fewer of them (one turn in twenty), with its own marks.
+  No revision of this pilot.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+Pilot 6's digest and closing note: steps shown and named 80.96, 83.88 and 75.64 (shapes 93.63, 95.82 and 88.46, paths
+35.94, 41.41 and 30.08), in a text with five other new kinds. Of pilot 7: nothing; it has not started. On this text:
+only the toy run in the selftest (about 120,000 numbers, 200 updates), which shows that the steps run and nothing
+else. No network of any size has practised on a real thing.
+
+WHAT I EXPECT (my chance that the line holds)
+  V0 90%.  K1 40%.  R1 75%.  R2 40%.  R3 30%.  All five: 8%.
+My guesses for the means. A drawing shown and named 82. A real thing shown, called real and named 45. Its own drawing
+of a real thing 40; of a held-back real thing 18; of a drawing shown (a copy) 80. The five talk threads 76 where the
+reference has 78.92; "Draw my picture." 88 where it has 96.65.
+Where I may be wrong, in the order I think likely:
+  - What it costs. Things shown are other pictures' steps passing through a session in which "Draw my picture." must
+  still be answered from memory. Pilot 6 lost 17 points there on practised pictures (97.42 to 80.37) with six new
+  kinds; I do not know how much of that came from steps shown and how much from what it last drew, which pilot 7 is to
+  tell. If steps shown were the cause, K1 fails here too.
+  - Paths. Pilot 6's networks named a path shown about a third of the time, where shapes were 88 to 96, and one thing
+  in five shown here is a path. With bumps in them they will be harder still. The marks are of shapes and paths
+  together, so a mark can hold on shapes alone; the digest gives paths apart, for things named (drawings and real
+  things together) and for its own drawings, and I report them.
+  - The bump may be easy and the thing hard, or the other way round: it may say real for everything rough and name the
+  wrong thing, or name the thing and not say real. Either is half of the idea; the marks ask for both in one reply,
+  and the digest does not tell the halves apart beyond the three sample lines.
+  - Its own drawing asks for two new things in one reply, reading through the bumps and drawing clean, with no name
+  said in between. Saying what it sees first helped everywhere else (pilots 4 and 5). If R3 fails and R2 holds, the
+  reply should name the thing before it draws it.
+
+COST
+The first machine costs USD 0.138 an hour. Three CF runs side by side take 0.83 to 0.86 s an update there (pilot 2's
+revision); with them and a selftest going the card held 12.1 of its 16.3 GB at 23:11 UTC, so I do not plan for two
+sets to share it. CFB's runs are slower, by a part I have not measured on that card. I expect 1.2 to 1.6 s an update:
+2 to 2.7 hours with the tests, USD 0.28 to 0.38. The machine had been billed about USD 5.1 of its ceiling of 25 by
+22:48 UTC (USD 4.76 at 20:18 UTC and the rent since).

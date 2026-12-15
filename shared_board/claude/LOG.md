@@ -3,7 +3,31 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: registered; starts on the first machine when pilot 2's revision has ended there (about 23:55 UTC)
+## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: registered; starts on the first machine when pilot 2's revision has ended there (about 23:55 UTC) and the selftests have passed on it
+- Pass marks: `pass_marks_v1_pilot8.txt`, written 23:19 UTC before any run.
+- The idea: the owner sent a photograph of a fox beside a drawing of the same fox in the same pose, and asked whether
+  the model could come to understand the difference and then try its own. A photograph is out of reach of a model with
+  no eye for pixels; the idea fits its world of pen steps. A drawing is clean (`666888`); a real thing is the same
+  legs, rough, with a bump in some legs (`68626888`).
+- Text: `desk_world9.py` = world 4's text with two kinds of turn, about one turn in ten. `see`: steps are shown and it
+  names them, calling a real thing real ("ru: a real small left corner going right."). `own`: it is shown a thing,
+  most often a real one, and draws its own clean drawing of it ("ru: 666888"). Held-back things are shown only to test
+  readers. Every real thing the text can make (2,613,920) reads back in one way only.
+- The generator is `desk_world6.py` with switches that are off for worlds 6, 7 and 8: their texts and world 4's are
+  unchanged to the character from commit e45ac69 (compared 23:17:59 UTC).
+- Runs: set `pilot8_w9_cfb`, arm CFB, seeds 1, 2, 3, about a million numbers, 6,000 updates, rates 0.125 / 0.00032 /
+  0.002: pilot 5's world-4 runs with the text changed and nothing else. Launch script `vast_v1_pilot8_16_dec.sh`.
+- Marks: V0; K1 nothing else pays (pilot 6's, unchanged); R1 a drawing shown is named and not called real, 70 on the
+  mean; R2 a real thing shown is called real and named, 50; R3 its own drawing of a real thing 50, and of a held-back
+  real thing 25. Test text: 1,287 drawings and 1,154 real things to name, 712 real things to draw (80 held-back). No
+  revision.
+- It does not wait for pilot 7 and runs before it: nothing else new is beside these turns, so what they do and what
+  they cost is read cleanly. Pilot 7's rule (the idea built on the picture's half's text if that half holds) stays as
+  written and follows pilot 7.
+- My chances, written before the run: V0 90, K1 40, R1 75, R2 40, R3 30, all five 8.
+- Cost: about 1.5 s an update on that card, 2 to 2.7 hours, USD 0.28 to 0.38.
+
+## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: registered; starts on the first machine when pilot 8 has ended there (about 03:00 UTC 16 Dec)
 - Pass marks: `pass_marks_v1_pilot7.txt`, written 22:53 UTC before any run. By pilot 6's rule.
 - Texts: `desk_world7.py` (see, drew, choose) and `desk_world8.py` (sum, who, more): `desk_world6.py` with one new
   switch (ACTIVE) that leaves out the turns of kinds not asked; with all six asked world 6's text is unchanged to

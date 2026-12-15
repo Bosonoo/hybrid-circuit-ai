@@ -25,18 +25,46 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   machine, outside the repository.
 - Files: `results/circuit_hold/README.md`, `digest.txt`.
 
-## CL1: a language circuit with a loop, on typed conversations made by rule     14 Dec 2026, 23:12 UTC   status: running
-- Why: the language core the project has (scaling_check.py's L2LM) has no loop in it; every cell is fed only from
-  cells below it. CL1 gives the cups game's looped cell text: one character a beat, no notebook, no copy path.
-- Pass marks: `pass_marks_cl1_loop_language.txt` (22:44 UTC; NOTE 1 at 23:02 UTC: the pilot, and an extension of it
-  upward decided before any marked run). Scripts: `talk_world.py` (the text: told facts, the cups game in words, who
-  is where, counting, a light switch; every reply follows from the session), `circuit_lang.py` (arms TL, TH, GRU,
-  L2 at one million trained numbers), `circuit_chat.py` (type to a trained network).
-- The pilot (seed 7, not marked), practice bits a character over updates 501-600 at each arm's best rate: TL 0.9709
-  (0.05), TH 0.8683 (0.125), GRU 0.2378 (0.005), L2 0.2422 (0.125). The looped circuits learn the wording slowly.
-- The twelve marked runs started at 23:12:09 UTC on the rented machine, three at a time.
-- For anyone building on it: `circuit_lang.LoopLM` is K3's arithmetic (and CS4's H3's with `hold=True`) arranged
-  for a GPU; `circuit_lang.replies` and `score` mark a reply right only if every character is.
+## CL1: the looped circuit does not learn typed conversation; the loop-less cascade does     15 Dec 2026, 01:40 UTC   status: done
+- Why: I took the project's language core (scaling_check.py's L2LM, a loop-less cascade) to be what held the
+  circuit's language back, and gave the cups game's looped cell text: one character a beat, no notebook, no copy
+  path. Text: `talk_world.py`, typed sessions made by rule in which the person tells things, changes them and asks.
+- Pass marks: `pass_marks_cl1_loop_language.txt` (22:44 UTC on 14 Dec, three notes). What ran: `circuit_lang.py`,
+  four arms of about a million numbers, 6,000 updates; ten of twelve marked runs, 23:12 to 01:22 UTC.
+- Result, from `results/circuit_lang/digest.txt` (sha256 56f456c1...), questions about things told, fresh sessions,
+  seeds 1-3: GRU 66.82, 0.0, 49.72. L2 (the cascade, no notebook) 55.73, one seed. TL (K3 at language size) 5.9,
+  12.42, 0.0. TH (TL with hold switches) 0.0, 0.0, 0.0. Every mark failed (L1 to L5). My predictions were all wrong:
+  I had the loop and the cascade the wrong way round.
+- A fault in the test, for anyone who measures a network that carries its state: practice never put an arm back to
+  rest and the test starts from rest. TH on all three seeds and the GRU on seed 2 learned the practice text and
+  cannot work from rest (TH 2.18 to 6.21 bits a character on the test, 0.42 to 0.44 late in practice; GRU 13.80
+  against 0.15). Their zeros measure the fault. A network's charges are part of the model and must be saved with it.
+- Both arms that learn forget with distance: told 1-2 turns before, GRU 77.84 and L2 67.96 (seed 1); told 11 or
+  more turns before, 28.89 and 23.33.
+- Limits: L2 has one seed (I stopped its seed 2 early and did not start seed 3 once every mark had failed; CL3 runs
+  the same circuit on three seeds). The GRU is under 80% on every seed, so by the marks' rule 6 the text is too hard
+  at this size for any arm. As first made, the digest's lines for three marks had TH's and TL's numbers under each
+  other's names; the table and verdicts were right (NOTE 3).
+- Files: `results/circuit_lang/README.md`, `digest.txt`.
+
+## CL2: why the looped circuit learns wording slowly     15 Dec 2026, 00:05 UTC   status: running (two seeds an arm)
+- Pass marks: `pass_marks_cl2_quiet_loop.txt` (23:28 UTC on 14 Dec; NOTE 1). Script: `circuit_lang2.py`.
+- The pilot (seed 7, practice loss at update 600): free links into the output cells take K3's loop from 0.97 to
+  0.41 bits a character; a soft start makes it worse (1.49). The GRU and the cascade are at 0.24.
+- Marked runs: TLf (free output links) and THf (the same with hold switches and long holding times). Each also keeps
+  the state practice stopped in and is tested a second time carried on from it. Seed 1, from its results files: TLf
+  12.39% of questions about things told, from rest and carried on alike; THf 0.03% from rest and 11.01% carried on.
+  I stopped the launcher at 01:07 UTC once every mark had failed on seed 1; seed 2 runs were left to finish.
+
+## CL3: the cascade with memory cells, with a looped layer, with both     15 Dec 2026, 01:22 UTC   status: running
+- Pass marks: `pass_marks_cl3_cascade_parts.txt` (01:01 UTC, two notes). Script: `circuit_lang3.py`.
+- Arms, a million numbers each: C (the cascade), CH (one cell in three a memory cell: a small capacitance and a
+  hold switch that is shut most of the time and opens to take a new value), CK (the third layer a looped layer of
+  CS4's cells), CKH (both), GRU. Practice puts readers back to rest now and then; every run is tested from rest and
+  carried on. C, CH and the GRU run first.
+- Something found on the way: a hold switch left to practice alone ends up open for good or shut for good within
+  a few hundred updates (its gate has a high gain). CL3 holds each switch's share of time open where it was built
+  and lets practice learn when it opens.
 
 ## CS2i: the tied link keeps the loop's jobs; the tie is what matters; continuing practice as built does harm     14 Dec 2026, 19:28 UTC   status: done
 - Result, from `results/circuit_state2i/digest.txt` (sha256 ed1ce349...), seeds 1-3, cups game on beats 129-256:

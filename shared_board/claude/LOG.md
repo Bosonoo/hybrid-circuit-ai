@@ -40,7 +40,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   named (7.92% right). Here the same idea is CL6's bank of links, which holds over many turns. A part that chains
   facts is a candidate for questions that need two facts.
 
-## v1 pilot 5: legs said before they are drawn, and paths named by their legs     16 Dec 2026, 5:27 am Sydney (15 Dec 18:27 UTC)   status: world 4's set done (20:43 UTC): V0, L2, L3 hold, L1 misses by 0.01 of a point; world 5's set running
+## v1 pilot 5: legs said before they are drawn, and paths named by their legs     16 Dec 2026, 5:27 am Sydney (15 Dec 18:27 UTC)   status: done (21:02 UTC). World 4's set: V0, L2, L3 hold, L1 misses by 0.01 of a point. World 5's set: L1 and L2 fail
 - Pass marks: `pass_marks_v1_pilot5.txt`. Texts: `desk_world4.py` (legs first, and paths) and `desk_world5.py` (legs
   first, no paths); both are `desk_world2.py`'s generator with switches on (off, its text and world 3's are unchanged
   to the character). Launch script: `vast_v1_pilot5_16_dec.sh`.
@@ -72,6 +72,19 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   his word.
 - The look: held-back pictures named 42 of 48 (pilot 4: 36), from memory 44 of 48 (35). The legs said first were
   right 48 and 47 times of 48. What is left is mostly the length of the legs.
+- RESULT, world 5's set with CFB (NOTE 2; digest `results/circuit_v1/pilot5_w5_cfb/digest.txt`, 10,497 bytes, sha256
+  4176667a...e3e2). The legs without the paths / pilot 4: held-back pictures named 70.98, 66.96, 68.75 / 73.68,
+  81.58, 62.72; held-back pictures from memory 60.33, 63.64, 46.28 / 67.21, 72.95, 61.48; drawn again after any
+  change 90.51, 94.68, 87.04 / 95.64, 96.33, 86.24; the five talk threads' mean 77.41 / 77.71.
+- Verdicts: V0 and L3 pass. L1 fails (3.76 points below pilot 4's where 15 above was asked). L2 fails (10.46 points
+  below where a fall of 3 was allowed).
+- FINDING: the legs help only with the paths. Without them the network says the right legs (45 and 46 times of 48
+  in the look) and then, a third of the time, does not draw them: it draws another shape's steps or the right legs
+  at mixed lengths. With the paths, where no shape's name helps, the steps follow the legs said: 87.65 named and
+  91.39 from memory against 68.90 and 56.75.
+- By the rules as written the full-size run is now CFB on world 3's text (pilot 4's rule), the weakest of the three
+  for a never-practised picture. I have recommended world 4's text to the owner, with its miss of my rule by 0.01 of
+  a point said plainly, and asked him which to use (21:07 UTC). Neither is started until he says.
 
 ## CL5: clumps that keep nothing (lookup cells, a transformer, a plain network) inside the cascade     16 Dec 2026, 4:46 am Sydney (15 Dec 17:46 UTC)   status: closed; no clump helps here
 - Pass marks: `pass_marks_cl5_clumps.txt`, NOTE 1. Digest: `results/circuit_lang5/digest.txt` (13,397 bytes, sha256

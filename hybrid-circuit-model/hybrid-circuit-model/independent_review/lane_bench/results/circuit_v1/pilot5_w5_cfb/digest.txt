@@ -1,0 +1,112 @@
+v1, set pilot5_w5_cfb (circuit_v1.py; desk_world5.py's text: talk_world's conversations with a picture in them, of four sizes, that can be changed and asked about one word at a time, that is said before it is drawn from memory, and whose legs are said before they are drawn, a letter a leg (a drawing is right only if every character of its reply is: words, letters and steps)).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the sixteen pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CFB     1    149    999,923     256    6000  0.125 0.1474 |  80.37  94.67  68.29 |            91.76     96.15 |                60.33     70.98 |            80.30      91.76 |    0.570
+CFB     2    149    999,923     256    6000  0.125 0.1499 |  78.28  93.66  64.51 |            93.99     95.56 |                63.64     66.96 |            78.24      93.99 |    0.569
+CFB     3    149    999,923     256    6000  0.125 0.1509 |  80.32  95.81  68.40 |            87.31     95.15 |                46.28     68.75 |            80.31      87.31 |    0.570
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CFB     1             90.94             72.30             88.61             66.01             67.47             93.55
+CFB     2             85.50             73.17             88.84             70.13             70.73             73.69
+CFB     3             88.59             68.81             91.10             66.43             72.53             91.33
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CFB     1             82.37             79.54             74.78             66.23
+CFB     2             81.52             77.05             68.89             55.84
+CFB     3             82.41             80.52             72.85             58.44
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CFB     1             94.16             92.23             84.35             85.71
+CFB     2             95.33             94.50             89.80             85.71
+CFB     3             91.36             87.38             76.87             71.43
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old
+CFB     1             91.76             96.15             90.51             92.92             96.65             60.33            100.00             70.98             94.48             88.10             93.97             51.35             89.18             97.81             85.43             98.23            100.00             97.62             98.32
+CFB     2             93.99             95.56             94.68             93.35             98.71             63.64             99.93             66.96             93.87             95.17             98.71             72.97             48.78             98.01             45.70             96.76             99.66             95.24             97.00
+CFB     3             87.31             95.15             87.04             87.55             93.69             46.28             99.18             68.75             90.80             84.76             90.95             45.95             90.00             92.63             90.07             65.34             99.32             52.38             67.31
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new
+CFB     1               898              1690               121               224               163               269               490               958               126
+CFB     2               898              1690               121               224               163               269               490               958               126
+CFB     3               898              1690               121               224               163               269               490               958               126
+
+A session typed to CFB, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CFB  : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CFB  : Okay, your dog's name is Rex.
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CFB  : Okay, your picture is a small left square going right.
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CFB  : Okay, the ball is under the left cup.
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CFB  : Your dog's name is Rex.
+  Draw my picture.
+      right: Your picture is a small left square going right: ruld: 666888444222
+      CFB  : Your picture is a small left square going right: ruld: 666888444222
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CFB  : Okay, your picture is a big left square going right.
+  I swap the left cup and the right cup.
+      right: Okay.
+      CFB  : Okay.
+  Draw my picture.
+      right: Your picture is a big left square going right: ruld: 666666888888444444222222
+      CFB  : Your picture is a big left square going right: ruld: 666666888888444444222222
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CFB  : Okay, your picture is a big left square going up.
+  Which way does my picture go?
+      right: Your picture goes up.
+      CFB  : Your picture goes up.
+  Where is the ball?
+      right: The ball is under the right cup.
+      CFB  : The ball is under the right cup.
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CFB  : Okay, your picture is a tiny zigzag going down.
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CFB  : Your picture is a tiny zigzag going down.
+  Draw my picture.
+      right: Your picture is a tiny zigzag going down: drdr: 22662266
+      CFB  : Your picture is a tiny zigzag going down: drdr: 22662266
+  Draw a medium right hook going left.
+      right: lur: 444488886666
+      CFB  : lur: 444488886666
+  Where do I live?
+      right: I don't know.
+      CFB  : I don't know.
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_pilot5.txt)
+  CFB s1: from update 1 64 readers x 256 characters (the plan); 0.95 hours, 3.81 GB of the card at most
+  CFB s2: from update 1 64 readers x 256 characters (the plan); 0.95 hours, 3.81 GB of the card at most
+  CFB s3: from update 1 64 readers x 256 characters (the plan); 0.95 hours, 3.81 GB of the card at most
+  arm CFB, seeds [1, 2, 3] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(80.37, 80.3), (78.28, 78.24), (80.32, 80.31)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [80.37, 78.28, 80.32]: PASS
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [66.23, 55.84, 58.44]: PASS
+    B3  "I don't know." about things not told: 90% or more: [94.67, 93.66, 95.81]: PASS
+    B4  sessions of 30-48 turns, never practised: 60% or more: [68.29, 64.51, 68.4]: PASS
+    B5  draws the picture named in the request: 90% or more: [96.15, 95.56, 95.15]: PASS
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [90.51, 94.68, 87.04]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(10, 10), (10, 10), (10, 10)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [91.76, 93.99, 87.31]; held-back pictures asked outright [70.98, 66.96, 68.75]; the picture asked in words [93.55, 73.69, 91.33]; bits a character [0.1474, 0.1499, 0.1509]
+    the wider picture world: held-back pictures drawn from what was told [60.33, 63.64, 46.28] (practised ones [96.65, 98.71, 93.69]); practised pictures asked outright [100.0, 99.93, 99.18]; drawn again after a correction of the whole picture [94.48, 93.87, 90.8] (163 replies), after a change of one word [88.1, 95.17, 84.76] (269 replies; of held-back pictures [51.35, 72.97, 45.95]); the reply to a change of one word, which says the whole picture [98.23, 96.76, 65.34] (when the change makes a held-back picture [97.62, 95.24, 52.38], 126 replies; to a change of the whole picture [100.0, 99.66, 99.32]); questions about one word of the picture [89.18, 48.78, 90.0] (about the whole picture [97.81, 98.01, 92.63])
+    the links: questions about things told with every link wiped at every line end [0.0, 0.0, 0.0], with the bank cut [0.0, 0.0, 0.0]; drawn from what was told, wiped [0.0, 0.0, 0.0]; the bank's own rate [0.00032, 0.00032, 0.00032]
+    the loop: with the loop cut, questions about things told [24.03, 31.06, 66.53]; drawn from what was told [0.0, 0.0, 0.11]
+    the loop's and the reset line's own numbers start at rate [0.002, 0.002, 0.002] (the rest of the bank's own at [0.00032, 0.00032, 0.00032])
+    the reset line: held shut, "I don't know." [4.74, 6.79, 18.35]; its mean pull on an empty line and on other line ends [(0.9973, 0.1395), (0.9809, 0.0475), (0.9856, 0.0289)]

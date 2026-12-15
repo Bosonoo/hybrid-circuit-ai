@@ -270,3 +270,15 @@ other set's figures from NOTE 1's look in brackets).
   The network says the right legs (45 and 46 times of 48) and then, a third of the time when the picture is named,
   does not draw those legs at one length: most often it draws another picture's steps, one differing in its shape
   alone (9 times), or the right legs at mixed lengths (7). With the paths it draws the legs it said.
+
+NOTE 3 (8:52 am Sydney time on 16 December, 21:52 UTC on 15 December): THE OWNER CHOSE desk_world4.py's TEXT FOR THE
+FULL-SIZE RUN. THE RULES' ANSWER (desk_world3.py's) IS SET ASIDE ON HIS WORD
+I asked him a third time at 21:45 UTC, on a question card that gave the two texts' figures for never-practised
+pictures and said that the paths text missed one of my own thresholds by 0.01 of a point. He picked "Paths text
+(Recommended)" between 21:45 and 21:51 UTC. (A card put to him at 21:13 UTC had closed unanswered when the session was
+interrupted; nobody had decided then.)
+The full-size run is therefore arm CFB on desk_world4.py's text. Its pass marks (pass_marks_v1_run3.txt, written at
+21:51 UTC before any run of it) say in their WHY that this departs from this pilot's rule and from pilot 4's, on his
+word, after the pilots' results were seen, and that the choice of text was not blind.
+No mark and no verdict of this pilot changes. L1 failed for both sets and stays failed; the rule as written gave
+desk_world3.py's text and that stays the record of what the rule gave.

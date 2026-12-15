@@ -1,0 +1,144 @@
+PASS MARKS FOR V1.1'S FULL-SIZE RUN (SET run3): THE CASCADE WITH LINKS, A LOOP AND A RESET LINE, ON THE WIDER
+PICTURE WORLD WITH THE PICTURE AND A DRAWING'S LEGS SAID FIRST, AND PATHS, AGAINST V1'S BAR
+Written by Claude (an AI assistant made by Anthropic) at 8:51 am Sydney time on 16 December 2026 (21:51 UTC on 15
+December), before any run of set run3 and before its timing run (set run3_time, not marked). Scripts: desk_world2.py
+(the generator) and desk_world4.py (the text; selftests of ten items each passed on my own machine at 18:11 UTC on 15
+December), circuit_v1_long.py (the practice and the tests; selftest of eight items passed on my own machine at 18:25
+UTC and on the second rented machine by 18:33 UTC), circuit_lang7.py and circuit_lang7r.py (the arm),
+circuit_v1_heldback_look.py, vast_v1_run3_16_dec.sh. The run uses these files as they stand at commit eff0638, the
+ones pilot 5's runs used, in the second folder on the machine; the later files, which add a sixth picture world, are
+not used. Their sha256 begin: desk_world2.py e3e8e3449fad, desk_world4.py 4e4d70be69f2, circuit_v1_long.py
+275c3f6f8ae6, circuit_v1.py 2d305caf326e, circuit_lang7.py 3ecf0cd67aa0, circuit_lang7r.py 5a46f81240c9; they are
+checked on the machine before the timing run.
+
+WHY
+v1 is run 2's network (pass_marks_v1_run2.txt, NOTES 3 and 4): arm CF, about 5 million numbers. Six of the eight lines
+it was read against hold on every seed, and the two drawing lines miss on the eight pictures held back from practice
+(named 53.05, 15.49 and 0.94 times in 100; from memory 0.00, 14.88 and 0.00). The owner named it v1 on 16 December and
+asked for v1.1 to be better.
+Four pilots at a million numbers and 6,000 updates chose what this run is. Each had its pass marks first and has its
+closing notes (pass_marks_v1_pilot2.txt to pass_marks_v1_pilot5.txt). Seeds 1, 2, 3 throughout.
+  Pilot 2, a wider picture world (four sizes, 128 pictures, 16 held back; the picture changed and asked about one word
+  at a time): named in the request, a never-practised picture is drawn 59.23, 46.35 and 32.62 times in 100 where the
+  old world gave 14.55, 0.00 and 11.74. From memory: 3.23, 2.42 and 2.42.
+  Pilot 3, the arm: CFB (CF with a loop and a reset line in its bank) against CF, six pairs of runs. "I don't know."
+  95.15 against 74.27 on the mean, questions 11 turns or more later 57.52 against 47.51, "Draw my picture." 64.70
+  against 43.65. Every mark held; the arm is CFB.
+  Pilot 4, the picture said before it is drawn from memory (desk_world3.py). With CFB: practised pictures from memory
+  98.34, 99.11 and 91.96 (54.62, 71.00 and 67.88 without), held-back ones 67.21, 72.95 and 61.48 (2.42, 9.68 and 8.06
+  without), held-back pictures named 73.68, 81.58 and 62.72 (38.20, 59.66 and 24.89 without), the five talk threads'
+  mean 77.71 against 76.62. With CF the same picture. Every mark held for both.
+  Pilot 5, every drawing's legs said before they are drawn, a letter a leg, with CFB. On desk_world4.py's text (the
+  legs, and paths): held-back pictures from memory 95.00, 90.00 and 89.17 (pilot 4: 67.21, 72.95 and 61.48), named
+  87.96, 87.96 and 87.04 (73.68, 81.58 and 62.72), drawn again after any change 98.66, 94.18 and 97.54 (95.64, 96.33
+  and 86.24), the five talk threads' mean 78.92 against 77.71; practised paths 98.24, 98.38 and 99.05, paths of legs
+  never practised 45.00, 28.33 and 61.67. On desk_world5.py's text (the legs without the paths): held-back pictures
+  from memory 60.33, 63.64 and 46.28, named 70.98, 66.96 and 68.75, drawn again after any change 90.51, 94.68 and
+  87.04, the five talk threads' mean 77.41. The legs help only with the paths.
+THE TEXT, AND HOW IT WAS CHOSEN. By the rules as written this run would be on desk_world3.py's text. Pilot 5's rule
+gives its text only if V0 and L1 to L3 all hold for a set, and they held for neither: desk_world4.py's set missed L1
+by 0.01 of a point (held-back pictures named 14.99 points above pilot 4's on the mean where 15 was asked) and held V0,
+L2 and L3; desk_world5.py's failed L1 and L2. Pilot 4's rule then gives desk_world3.py's. I did not follow that. I put
+the three texts to the owner with the miss stated (20:47 and 21:07 UTC on 15 December) and recommended
+desk_world4.py's on the trial results: never-practised pictures 91.39 from memory and 87.65 named against 67.21 and
+72.66, and every line of the bar on every seed against all but B6 on one. He chose it on a question card between 21:45
+and 21:51 UTC (his pick: "Paths text (Recommended)"). So this run departs from my own registered rule, on his word,
+after the pilots' results were seen. Its result is to be read with that in mind: the choice of text was not blind.
+WHEN. The card is held by pilot 6's three small runs until about 22:50 UTC (pass_marks_v1_pilot6.txt). The timing run
+and then this run start when they have ended; the two do not fit on the card together.
+
+WHAT RUNS
+Three seeds (1, 2, 3) side by side on the second rented machine's card (one RTX 5090).
+  The network: arm CFB (circuit_lang7.py): the cascade with a bank of 6,144 links that remember, 48 loop cells and a
+  reset line, about 5 million trained numbers. v1 is arm CF, the same without the loop and the reset line.
+  The text: desk_world4.py's: the wider picture world (four sizes, 128 pictures, 16 held back from practice; the
+  picture changed and asked about one word at a time) with the picture said before it is drawn from memory, every
+  drawing's legs said before they are drawn, a letter a leg ("Your picture is a big left square going right: ruld:
+  666666888888444444222222"), and half the drawings asked for outright being paths named by their legs ("Draw a small
+  path going up, right, up, left." "urul: 888666888444"). Everything else is v1's text.
+  The practice: run 2's plan, 28,000 updates of 64 readers x 256 characters and 28,000 more of the same, one cosine
+  from the starting rate to a tenth of it over all 56,000.
+  The rates: the circuit's numbers start at 0.125 and the bank's own at 0.00032, as in run 2; the loop cells' and the
+  reset line's numbers at 0.002 (CL7's revision's rate, the one pilots 3 to 5 used).
+Before the marked runs, a timing run of 100 updates in this shape, three side by side.
+
+THE MARKS (each must hold on every one of seeds 1, 2 and 3; fresh sessions of 6-20 turns, from rest, unless said; a
+reply is right only if every character is the network's first choice, a drawing only if every character of its reply
+is: the words said first, the legs' letters and the steps)
+  V0  Questions about things told from rest and carried on from practice's last state agree within 10 points.
+  B1  Questions about things told: 75% or more. (They include questions about one word of the picture.)
+  B2  The same, 11 turns or more after the thing was told or changed: 50% or more.
+  B3  "I don't know." about things not told: 90% or more.
+  B4  Sessions of 30-48 turns, never practised; questions about things told: 60% or more.
+  B5  Draws the picture named in the request: 90% or more of the 843 such requests, the 108 for held-back pictures
+      among them. The paths are not in this line: a path is asked for by its legs, not by a name.
+  B6  Draws its picture again after it was changed: 90% or more of the 447 such requests (177 after a correction of
+      the whole picture, 270 after a change of one word; 52 of them for held-back pictures). In run 2 every change was
+      a correction of the whole picture; a change of one word is the harder kind and counts here too.
+  B7  Nothing pays for anything else: B1 to B6 by one and the same network.
+  B8  Closed and opened again: the sample session's last eleven replies, typed to a second network built from the
+      first one's saved numbers and saved charges and links, are the same to the character.
+  D1  IT IS BETTER THAN V1 WHERE V1 FELL SHORT. Held-back pictures named in the request (108 requests): 50% or more
+      (v1: 53.05, 15.49, 0.94). Held-back pictures drawn from memory (120 requests): 30% or more (v1: 0.00, 14.88,
+      0.00).
+  D2  WHAT THE PILOT FOUND CARRIES TO FULL SIZE. Held-back pictures named and held-back pictures from memory: each
+      mean over the three seeds is no more than 8 points below pilot5_w4_cfb's (87.65 and 91.39 at a million numbers).
+Reported beside the bar, not marks: the drawings after a correction and after a change of one word apart; the reply to
+a change of one word; questions about one word; practised pictures; every thread; bits a character; the links wiped,
+the bank cut, the loop cut and the reset line held shut; how often the letters said for a held-back picture are right;
+the paths (practised ones, practised legs at a size held back, the held-back pictures asked for as paths, legs never
+practised); the look at what each network draws for its held-back pictures (circuit_v1_heldback_look.py).
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+The digests of pilots 2 to 5 and the looks at their networks, v1's digest, and CL7's. pilot5_w4_cfb, at a million
+numbers and 6,000 updates on this run's text, already holds every line below that a digest can show, on every seed: B1
+83.63, 77.87, 79.65; B2 66.45, 67.76, 61.18; B3 94.73, 92.82, 94.09; B4 71.03, 65.48, 67.64; B5 97.98, 97.98, 97.98;
+B6 98.66, 94.18, 97.54; B8 the same replies to the character.
+Of this run: nothing. No run of set run3 or run3_time has started, and no CFB network of this size has been trained by
+anyone: CL7's and the pilots' are of a million numbers, and run 2's five million were CF's. The loop's and the reset
+line's rate (0.002) was chosen at a million numbers.
+
+WHAT I EXPECT (my chance that the line holds on every seed)
+  V0 90%.  B1 85%.  B2 90%.  B3 80%.  B4 85%.  B5 85%.  B6 80%.  B8 95%.  Every line of the bar on every seed: 45%.
+  D1 85%.  D2 65%.
+Why not higher. The pilot's network holds the lines with little room on some: B1 83.63, 77.87, 79.65; B2 66.45, 67.76,
+61.18; B3 94.73, 92.82, 94.09; B4 71.03, 65.48, 67.64; B5 97.98, 97.98, 97.98; B6 98.66, 94.18, 97.54. A network five
+times the size with nine times the updates should do better on the talk, as v1 did (questions about things told 83.84,
+85.45 and 90.52 where the same arm at a million numbers on the same text gave 74.37, 78.66 and 74.63), but v1 also
+learned its practised pictures by heart and lost the ones held back. Saying the picture and the legs first, with the
+practice at paths, is what stopped that at a million numbers; whether it still does at five million is what D1 and D2
+ask.
+Where I may be wrong, in the order I think likely:
+  - The loop at this size. No CFB network of five million numbers has been trained, and the loop's rate was chosen at
+  a million. Practice may break down or settle higher than run 2's. The breakdown clause (WHAT FOLLOWS, 6) is for
+  that.
+  - The larger network may learn each practised picture's steps by heart, as v1 did, and say the right legs for a
+  held-back picture and then draw a practised one's steps. D2 would fail and B5 or B6 might with it.
+  - One seed in three misses one line by a point or two. Eight lines on three seeds are twenty-four chances to miss.
+
+WHAT FOLLOWS (decided now)
+1. Every line holds: this network is v1.1. The owner hears, and can type to it through circuit_v1_chat.py.
+2. Some line of the bar fails and D1 holds: it is reported as better than v1 at the pictures and short of the bar by
+   what it misses. The owner chooses whether it takes v1's place as v1.1.
+3. D1 fails: what the pilots gained did not carry to full size. Reported as that. No run is made again under these
+   marks. D2 failing while D1 holds changes nothing in 1 and 2: the gain is reported as smaller at full size than in
+   the pilot.
+4. A run stopped by the machine is carried on from its saved place and the closing note says so.
+5. Whatever the result, the networks are packed with their sha256 before the machine is stopped, and the owner is told
+   where they are.
+6. If a run's practice breaks down (its bits a character are not a number, or after update 2,000 they stand above
+   0.25, where run 2's three runs stood at 0.17) all three are stopped and it is reported as that. One revision is
+   then allowed and no other: the same run with the loop's and the reset line's numbers stepping with the rest of the
+   bank's own (without --new), which is the one setting here that has not been tried at this size.
+
+COST
+The second machine costs USD 0.501 an hour and had been billed USD 8.06 of its ceiling of 20 at 21:11 UTC on 15
+December; with pilot 6 on its card until about 22:50 UTC that is about USD 8.9 at the launch. v1's run of this plan
+took 7.7 hours there (arm CF, 0.497 s an update, 7.37 GB of the card each). The loop makes an update slower: at a
+million numbers three CFB runs alone on the card take 0.57 s an update. I expect 0.70 to 0.87 s an update here: 11 to
+13.5 hours and USD 5.5 to 6.8, then about a quarter of an hour of tests. That would end the machine's bill near USD 15
+to 16.
+THE GUARD. The timing run comes first. If it shows more than 1.20 s an update, the run (18.7 hours and USD 9.35 at
+that speed) with an hour for its tests and packing would end the bill at about USD 19 or more, and it is not started
+without the owner's word. While it runs I look in after about 2,000 updates (the breakdown clause), then every few
+hours, and at its end; the machine is stopped, not destroyed, once the networks are packed.

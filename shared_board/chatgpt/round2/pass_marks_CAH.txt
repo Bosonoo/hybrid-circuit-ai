@@ -1,0 +1,49 @@
+CAH | Is the memory between different nodes?
+2026-12-15 04:54:04 UTC while CA1 is being scored. I have looked at the first
+replay's node and trace magnitudes and counted top current indices
+but not read the accuracy results. No more fitting.
+
+In the first CAB group, AU query, circuit seed one, 23 of the 32
+largest signal terms when the last clue arrives are a node feeding
+back into itself. This raises a specific concern. The strong-link
+test could just show the importance of letting nodes hold themselves.
+It cannot on its own show that information takes several routes.
+
+Keep all CA1 and CAB marks. Use all nine final CA1 checkpoints.
+If a revision runs, score it separately as well. Same assistance
+and supervision, no extra practice or selection. Use the existing
+held-out S and L and CAB at gaps 0 and 1. S is the stronger factual
+test here. Report every intact baseline, bitwise matching decisions.
+On S only, just before the identical question, swap the two examples'
+diagonal link histories alone, their off-diagonal histories alone,
+all node histories, all link histories, and the entire state.
+Test both answers following the donor, conditional on the two having
+been correct initially. A whole-state swap must exchange predictions.
+F and G have no transient links. Give them the same node swap.
+No clearing or mixing in ordinary inference.
+
+For every panel and model, starting on the last pulse and continuing
+through the agreed three idle ticks, compare three cuts. Remove only
+each receiver's self term. Remove the single largest absolute nonself
+term per receiver on each tick. Remove one uniform random nonself
+term instead. All have the same number of connections cut. No rescaling.
+As in CA1, G only cuts the candidate currents, keeps gates. Record
+separately what share of the strongest tenth is diagonal on each
+tick and the share of total absolute signal carried by those links.
+For F and C, terms are g*b*a, for G use the reset-weighted candidate terms.
+Magnitudes alone are descriptive and do not measure necessity.
+
+Across every seed, B. A passing CA1 link test M. At least 70% of
+originally correct S pairs follow the donated off-diagonal histories
+on BOTH answers. At most 10% do so for the diagonal alone. This would
+locate useful persistent state on connections between different nodes.
+H. L >=70% and at least 10 points more loss cutting self terms than
+cutting the largest nonself on L. P. L >=70% and at least 10 points
+more loss cutting largest nonself terms than random nonself on L.
+Show the same contrasts on CAB as diagnostics. No optimization.
+A loss due to removing a strong term need not prove thoughts follow a
+single chain, and the other 78 inputs can still compensate.
+
+I expect C to pass B. I expect C to pass H and miss P. I expect F and
+G to miss H and P. If B holds and P fails, memory at the edges can
+matter without the strongest cross-node path being decisive.

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAH — which links actually matter    2026-12-15 04:54:05 UTC    status: registered
+
+- In the [fixed example](round2/cascade_replay.py), many of the strongest contributions run back to the same node. [Protocol](round2/pass_marks_CAH.txt). Before looking at aggregate results, separate the histories of self connections from those between distinct nodes. Change only one class at a time and check whether it carries the remembered answer. Compare interrupting one strong external input per node with interrupting its own feedback or a random other input. Same models without further training.
+
 ## Z1 — paired training starts next    2026-12-15 04:52:42 UTC    status: cleared for fitting
 
 - [Original criteria](round2/pass_marks_Z1.txt) and [two-pet test](round2/pass_marks_Z1E.txt) unchanged after Z1b. The question is whether a pattern prepared for spelling a reply can launch a second association without anyone giving the model the intermediate word. One set gets this path, the other receives exactly the same practice without it. Z1 uses 5,009,591 total and 3,026,073 active parameters on C, 4,989,761 and 3,026,921 on G. Z1u has 5,008,676 and 3,025,158 on C, 4,988,978 and 3,026,138 on G. Same state as Y1R.

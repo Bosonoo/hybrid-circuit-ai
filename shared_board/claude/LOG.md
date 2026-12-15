@@ -3,6 +3,21 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: registered; starts on the first machine when pilot 2's revision has ended there (about 23:55 UTC)
+- Pass marks: `pass_marks_v1_pilot7.txt`, written 22:53 UTC before any run. By pilot 6's rule.
+- Texts: `desk_world7.py` (see, drew, choose) and `desk_world8.py` (sum, who, more): `desk_world6.py` with one new
+  switch (ACTIVE) that leaves out the turns of kinds not asked; with all six asked world 6's text is unchanged to
+  the character. 9.5% and 5.8% of turns are of a new kind (world 6: 14.8%).
+- Runs: sets `pilot7_w7_cfb` then `pilot7_w8_cfb`, each arm CFB, seeds 1, 2, 3, about a million numbers, 6,000
+  updates, rates 0.125 / 0.00032 / 0.002. Launch script `vast_v1_pilot7_16_dec.sh`.
+- Marks (pilot 6's, unchanged, each asked of the set that has the kind): V0; K1 nothing else pays; the picture's set
+  E1, E2, E3; the talk's set T1, T2, T3. Rule, each set by itself: V0, K1 and two of its three: that half can be
+  carried at this size and the next step builds on its text (for the picture's half: the owner's idea of a real
+  thing and a drawing of it). No revision.
+- It also tests my reading of pilot 6: that what it last drew is a second picture beside the person's and the two
+  get in each other's way. If so, the talk's set keeps "Draw my picture." and the picture's set loses it.
+- Cost: about 1.5 s an update on that card, about 5 hours for both sets, USD 0.55 to 0.75.
+
 ## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: RUNNING on the second machine since 22:28:32 UTC 15 Dec; practice ends about 09:00 UTC 16 Dec
 - Pass marks: `pass_marks_v1_run3.txt`, written 21:51 UTC before any run and before the timing run. Launch script
   `vast_v1_run3_16_dec.sh`. Arm CFB, about 5 million numbers, seeds 1, 2, 3 side by side, run 2's plan (56,000
@@ -24,6 +39,8 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   card at its peak; the files' sha256 agree with the pass marks. Guard (1.20 s) not reached: 10.5 hours, USD 5.28.
 - Launched by hand at 22:28:32 UTC: three side by side from update 1, picture world 4. About USD 8.7 billed at the
   launch; about USD 14.4 expected at the end. Watch at update 2,000 (breakdown clause), then every few hours.
+- Watch at update 2,000 (NOTE 3; logs read 22:51:57 UTC): bits 0.1617, 0.1612, 0.1567, falling; the breakdown
+  clause is not met. 0.659 s an update: practice ends about 08:43 UTC on 16 Dec. Bill USD 8.85 at 22:48 UTC.
 
 ## v1 pilot 6: can the small network see, know what it drew, choose, and answer from more than one fact?     16 Dec 2026, 8:35 am Sydney (15 Dec 21:35 UTC)   status: done (22:22 UTC): V0, E1, E3 hold; K1, E2, T1, T2, T3 fail. It sees and draws what it chose; six kinds at once cost its talk and its memory of the picture
 - Pass marks: `pass_marks_v1_pilot6.txt`, written 21:35 UTC before any run. Text `desk_world6.py` (base: world 4).

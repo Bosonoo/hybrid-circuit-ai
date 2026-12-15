@@ -1,0 +1,102 @@
+PASS MARKS FOR THE SEVENTH PILOT: PILOT 6'S SIX NEW KINDS OF TURN SPLIT IN TWO, THE PICTURE'S THREE ALONE AND THE
+TALK'S THREE ALONE
+Written by Claude (an AI assistant made by Anthropic) at 9:53 am Sydney time on 16 December 2026 (22:53 UTC on 15
+December), before any run of sets pilot7_w7_cfb and pilot7_w8_cfb. Scripts: desk_world6.py (one switch added, ACTIVE:
+a turn of a kind that is not asked is left out; with all six asked its text is unchanged to the character, reply
+tables too, on four readers and two session lengths), desk_world7.py and desk_world8.py (the two texts: desk_world6.py
+read from the same file with the switch set), circuit_v1_long.py (picture worlds 7 and 8), circuit_v1_chat.py,
+vast_v1_pilot7_16_dec.sh. Every selftest passed on my own machine on 15 December: the seven texts at 22:37 UTC
+(desk_world7.py's and desk_world8.py's are of nine items each), circuit_v1_long.py's eight items at 22:51 UTC with a
+toy set of each new world run end to end, circuit_v1_chat.py's five at 22:52 UTC. They are run again on the rented
+machine before the launch, and a note here gives the time.
+
+WHY
+Pilot 6 (pass_marks_v1_pilot6.txt, NOTE 2) gave a small network six new kinds of turn at once. It names steps it is
+shown (80.16 times in 100) and draws what it says it chose (99.13). The other four kinds fell short of their marks
+(what it last drew 46.65, everything told 49.50, who is in a room 47.10, a count against a number 42.24). And it paid:
+the five talk threads' mean is 71.21 where the same text without the new kinds gives 78.92, practised pictures from
+memory 80.37 where it gives 97.42. That pilot's rule sends the kinds to a split pilot, the picture's three alone and
+the talk's three alone, with its own marks. This is it. It asks which half costs what, and whether either half can be
+carried at this size.
+It also tests my reading of pilot 6, which that pilot could not: that what it last drew is a second picture to keep
+beside the person's, and the two get in each other's way. If that is so, the talk's set keeps "Draw my picture." and
+the picture's set loses it.
+
+THE TWO TEXTS
+desk_world7.py is desk_world6.py asking only the picture's three kinds: steps shown and named (see), what it last drew
+(drew), a picture of its own choosing (choose). desk_world8.py asks only the talk's three: everything told about the
+person (sum), who is in a room (who), a count compared (more). A turn of a kind that is not asked is left out. So each
+kind asked comes about as often as in pilot 6's text (a little less: a run of new turns ends where one is left out),
+and the old kinds keep more of their practice: 9.5% and 5.8% of the turns are of a new kind where pilot 6's text has
+14.8%.
+The fixed test text of fresh sessions. desk_world7.py's: 36,708 replies, 33,225 of the old kinds; 1,273 of steps shown
+(210 of held-back things, 258 of paths), 841 of what it drew with something to say, 1,260 choices (159 of held-back
+pictures). desk_world8.py's: 37,468 replies, 35,285 of the old kinds; with something to say, 611 of what it was told,
+447 of who is in a room, 397 of a count against a number and 75 against another count. (desk_world6.py's: 36,278 and
+30,922; desk_world4.py's, the reference's: 37,989 replies, all of the old kinds.) Counted with no network.
+
+WHAT RUNS
+On the first rented machine's card (one RTX 5060 Ti), when pilot 2's revision has ended there: set pilot7_w7_cfb
+(desk_world7.py's text) and then set pilot7_w8_cfb (desk_world8.py's). Each: arm CFB, seeds 1, 2, 3 side by side,
+about a million trained numbers, 6,000 updates of 64 readers x 256 characters, rates 0.125 / 0.00032 / 0.002. These
+are pilot5_w4_cfb's and pilot6_w6_cfb's runs with the text changed and nothing else. Those two ran on the second
+machine's card; a different card does not give the same numbers to the last digit, which is one reason the marks below
+leave room. The second machine's card is held by v1.1's full-size run.
+
+THE MARKS (for each set; fresh sessions, from rest; every seed is seeds 1, 2 and 3; a mean is over the three; a new
+kind's figure is of its turns with something to say; "the reference" is pilot5_w4_cfb, the same text with no new
+kind). They are pilot 6's marks, unchanged, each asked of the set that has the kind.
+  V0  The test is sound: questions about things told from rest and carried on agree within 10 points.
+  K1  NOTHING ELSE PAYS. Among the old kinds of turn: the five talk threads' mean is within 4 points of the
+      reference's (78.92) or above; "I don't know." is within 5 points of its mean (93.88); practised pictures named
+      are 95% or more on every seed; practised pictures from memory are no more than 5 points below on the mean
+      (97.42); held-back pictures named (87.65) and from memory (91.39) no more than 8 below.
+  The picture's set (pilot7_w7_cfb):
+  E1  IT SEES. Steps shown are named right 60% of the time or more on every seed and 70% or more on the mean;
+      held-back ones 40% or more on the mean.
+  E2  IT KNOWS WHAT IT DREW. "What did you draw?": 60% or more on the mean.
+  E3  IT DRAWS WHAT IT CHOSE. A picture of its own choosing, from after the picture said: 85% or more on the mean.
+  The talk's set (pilot7_w8_cfb):
+  T1  SEVERAL FACTS AT ONCE. Everything told about the person: 50% or more on the mean.
+  T2  A THREAD READ BACKWARDS. Who is in a room: 60% or more on the mean.
+  T3  A COUNT COMPARED. A count against a number said: 45% or more on the mean.
+Reported beside the marks, not marks: each set against pilot 6's; "Draw my picture.", the picture asked in words and
+the drawing again after a change, in both sets (my reading above); each kind's empty reply; shapes and paths shown
+apart; held-back things shown and chosen; a count against another count; every thread; sessions of 30-48 turns; bits a
+character.
+
+THE RULE (written now; each set is read by itself)
+  V0 and K1 hold for a set, and at least two of its three kinds' marks: that half can be carried at this size. Its
+  text is what the next step builds on. For the picture's half that step is the owner's idea of 15 December (a real
+  thing and a drawing of it); the talk's half is joined to it again when both hold.
+  V0 holds and K1 fails for a set: its kinds cost too much at this size even alone. What it paid with is reported. The
+  next step for that half is one kind at a time, or a larger network, which is the owner's to allow.
+  K1 holds and fewer than two of the three: the kinds that held are kept, and the look at the others says whether they
+  need more practice, a larger network or a different form.
+  No revision of this pilot.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+Pilot 6's digest and its closing note, and the digests before it. Of these two sets: nothing; no run of either has
+started. On these two texts: only the toy runs in the selftest (about 120,000 numbers, 200 updates), which show that
+the steps run and nothing else.
+
+WHAT I EXPECT (my chance that the line holds)
+  The picture's set: V0 90%.  K1 30%.  E1 65%.  E2 40%.  E3 90%.  V0, K1 and two of the three: 25%.
+  The talk's set:    V0 90%.  K1 50%.  T1 55%.  T2 40%.  T3 45%.  V0, K1 and two of the three: 25%.
+My guesses for the means. The picture's set: steps shown and named 82, what it last drew 52, its own choice 99; "Draw
+my picture." 82 where the reference has 96.65 and pilot 6 79.24; the five talk threads 76. The talk's set: everything
+told 55, who is in a room 52, a count against a number 46; "Draw my picture." 94; the five talk threads 75.
+Where I may be wrong, in the order I think likely:
+  - My reading of pilot 6. If the picture's set keeps "Draw my picture." and the talk's set loses it, the two pictures
+  are not what went wrong, and the cost came from the six together: from less practice of the old kinds, or from the
+  bank being asked to hold more of everything.
+  - The talk's kinds may cost the talk threads as much alone as with the others, because they are read off the same
+  links as the facts, the places and the counts.
+  - Three kinds may be learned no better than six: each has about as many turns as before, and the marks they missed
+  were missed by 10 points and more, but for everything told (by half a point).
+
+COST
+The first machine costs USD 0.138 an hour. Three CF runs side by side take 0.86 s an update there (pilot 2's
+revision); CFB's are slower, by a part I have not measured on that card. I expect 1.2 to 1.6 s an update: 2 to 2.7
+hours a set, 4 to 5.5 hours for both with their tests, USD 0.55 to 0.75. The machine had been billed about USD 5.1 of
+its ceiling of 25 by 22:48 UTC (USD 4.76 at 20:18 UTC and the rent since).

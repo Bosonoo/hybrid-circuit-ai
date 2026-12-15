@@ -75,13 +75,15 @@ import desk_world3 as dw3  # noqa: E402
 import desk_world4 as dw4  # noqa: E402
 import desk_world5 as dw5  # noqa: E402
 import desk_world6 as dw6  # noqa: E402
+import desk_world7 as dw7  # noqa: E402
+import desk_world8 as dw8  # noqa: E402
 
 MARKS = "pass_marks_v1_run1.txt"
 MARKS_OF = dict(run2="pass_marks_v1_run2.txt", run3="pass_marks_v1_run3.txt")   # a set's own pass marks, if not run 1's
 
 
 def marks_of(set_):
-    return f"pass_marks_v1_{set_[:6]}.txt" if set_.startswith(("pilot2_", "pilot3_", "pilot4_", "pilot5_", "pilot6_")) else MARKS_OF.get(set_)
+    return f"pass_marks_v1_{set_[:6]}.txt" if set_.startswith(tuple(f"pilot{k}_" for k in range(2, 8))) else MARKS_OF.get(set_)
 
 
 BANKED = c6.ARMS + c7.ARMS                                   # the arms with a bank of links: circuit_lang6's two, circuit_lang7's three
@@ -100,7 +102,9 @@ BAR = dict(told=75.0, late=50.0, untold=90.0, long=60.0, drawn=90.0, redrawn=90.
 # picture said before it is drawn from memory), 5 is desk_world5.py (world 3 with a drawing's legs said before they
 # are drawn), 4 is desk_world4.py (world 5 with paths: drawings asked for by their legs), 6 is desk_world6.py (one
 # of worlds 3 to 5, the one it names, with six new kinds of turn: steps shown and named, what the companion last drew, everything told about the
-# person, who is in a room, a count compared, a picture of its own choosing). A set of a world other than 1 has
+# person, who is in a room, a count compared, a picture of its own choosing), 7 and 8 are world 6 with the picture's
+# three new kinds alone (desk_world7.py: see, drew, choose) and the talk's three alone (desk_world8.py: sum, who,
+# more). A set of a world other than 1 has
 # world.txt in its results folder, written when its first run is launched; every later command for the set reads it.
 WORLD = 1
 _WORLD1 = dict(dw=dw, drawings=v1.drawings, sample=(v1.SAMPLE, v1.SAMPLE_WANT))
@@ -121,10 +125,15 @@ SAMPLE6 = _SAMPLE_OF[BASE6][:-1] + ["What did you draw?", "What is this: 666888?
                                     "I have five apples.", "Do I have more than three apples?",
                                     _SAMPLE_OF[BASE6][-1]]   # world 6's: its base's, and its new kinds (none of its own choosing)
 SAMPLE6_WANT = [w for _, w in dw6.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE6))]
+SAMPLE7 = SAMPLE6[:-7] + SAMPLE6[-1:]                        # world 7's: the base's, and the picture's new kinds
+SAMPLE8 = SAMPLE6[:-9] + SAMPLE6[-7:]                        # world 8's: the base's, and the talk's new kinds
+SAMPLE7_WANT = [w for _, w in dw7.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE7))]
+SAMPLE8_WANT = [w for _, w in dw8.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE8))]
 WORLDS = {1: "desk_world.py", 2: "desk_world2.py", 3: "desk_world3.py", 4: "desk_world4.py", 5: "desk_world5.py",
-          6: "desk_world6.py"}
+          6: "desk_world6.py", 7: "desk_world7.py", 8: "desk_world8.py"}
 _WIDE = {2: (dw2, SAMPLE2, SAMPLE2_WANT), 3: (dw3, SAMPLE2, SAMPLE3_WANT), 4: (dw4, SAMPLE4, SAMPLE4_WANT),
-         5: (dw5, SAMPLE2, SAMPLE5_WANT), 6: (dw6, SAMPLE6, SAMPLE6_WANT)}
+         5: (dw5, SAMPLE2, SAMPLE5_WANT), 6: (dw6, SAMPLE6, SAMPLE6_WANT), 7: (dw7, SAMPLE7, SAMPLE7_WANT),
+         8: (dw8, SAMPLE8, SAMPLE8_WANT)}
 
 
 def pen_steps(reply):
@@ -205,7 +214,7 @@ def use_world(n):
         v1.SAMPLE, v1.SAMPLE_WANT = _WORLD1["sample"]
     else:
         dw = v1.dw = _WIDE[n][0]
-        v1.drawings = drawings6 if n == 6 else drawings2
+        v1.drawings = drawings6 if n >= 6 else drawings2
         v1.SAMPLE, v1.SAMPLE_WANT = _WIDE[n][1], _WIDE[n][2]
 
 
@@ -608,6 +617,11 @@ def digest(set_):
                              "everything told about the person, who is in a room, a count compared, a picture of its "
                              "own choosing, which is scored from after the picture it is made to say), counted in none "
                              "of the older figures and scored apart in the drawings' tables and under the bar")
+        for n_, kinds in ((7, "steps shown and named, what it last drew, a picture of its own choosing, which is scored "
+                              "from after the picture it is made to say"),
+                          (8, "everything told about the person, who is in a room, a count compared")):
+            more[n_] = more[BASE6] + (f"; some turns are of three new kinds ({kinds}), counted in none of the older "
+                                      "figures and scored apart in the drawings' tables and under the bar")
         more = more[world]
         text = text.replace("desk_world.py's text: talk_world's conversations with a picture in them",
                             f"{WORLDS[world]}'s text: talk_world's conversations with a picture in them, of four sizes, "
@@ -674,20 +688,26 @@ def digest(set_):
                          + " replies); every path " + str([d["path"] for d in dr]) + " (" + str(dr[0]["n_path"]) + " replies)")
         if wide and all("see" in r["fresh"]["draw"] for r in rs):
             dr = [r["fresh"]["draw"] for r in rs]
-            L.append("    the new kinds of turn (each with something to say; its empty reply apart): steps shown and named "
-                     + str([d["see"] for d in dr]) + " (" + str(dr[0]["n_see"]) + " replies; held-back ones "
-                     + str([d["see_new"] for d in dr]) + ", " + str(dr[0]["n_see_new"]) + " replies; shapes "
-                     + str([d["see_shape"] for d in dr]) + ", paths " + str([d["see_path"] for d in dr]) + "); what it last "
-                     "drew " + str([d["drew"] for d in dr]) + " (" + str(dr[0]["n_drew"]) + "; nothing drawn yet "
-                     + str([d["drew_none"] for d in dr]) + "); everything told about the person " + str([d["sum"] for d in dr])
-                     + " (" + str(dr[0]["n_sum"]) + "; nothing told " + str([d["sum_none"] for d in dr]) + "); who is in a "
-                     "room " + str([d["who"] for d in dr]) + " (" + str(dr[0]["n_who"]) + "; nobody known there "
-                     + str([d["who_none"] for d in dr]) + "); a count against a number " + str([d["more"] for d in dr])
-                     + " (" + str(dr[0]["n_more"]) + "), against another count " + str([d["more_two"] for d in dr]) + " ("
-                     + str(dr[0]["n_more_two"]) + "; a count not told " + str([d["more_none"] for d in dr])
-                     + "); a picture of its own choosing, drawn as said " + str([d["choose"] for d in dr]) + " ("
-                     + str(dr[0]["n_choose"]) + "; held-back ones " + str([d["choose_new"] for d in dr]) + ", "
-                     + str(dr[0]["n_choose_new"]) + "); every new turn " + str([d["new_kinds"] for d in dr]) + " (" + str(dr[0]["n_new_kinds"]) + ")")
+            col = lambda k: str([d[k] for d in dr])  # noqa: E731
+            n_of = dr[0]
+            parts = []                                       # only the kinds this set's text asks
+            if n_of["n_see"]:
+                parts.append(f"steps shown and named {col('see')} ({n_of['n_see']} replies; held-back ones {col('see_new')}, "
+                             f"{n_of['n_see_new']} replies; shapes {col('see_shape')}, paths {col('see_path')})")
+            if n_of["n_drew"]:
+                parts.append(f"what it last drew {col('drew')} ({n_of['n_drew']}; nothing drawn yet {col('drew_none')})")
+            if n_of["n_sum"]:
+                parts.append(f"everything told about the person {col('sum')} ({n_of['n_sum']}; nothing told {col('sum_none')})")
+            if n_of["n_who"]:
+                parts.append(f"who is in a room {col('who')} ({n_of['n_who']}; nobody known there {col('who_none')})")
+            if n_of["n_more"]:
+                parts.append(f"a count against a number {col('more')} ({n_of['n_more']}), against another count "
+                             f"{col('more_two')} ({n_of['n_more_two']}; a count not told {col('more_none')})")
+            if n_of["n_choose"]:
+                parts.append(f"a picture of its own choosing, drawn as said {col('choose')} ({n_of['n_choose']}; held-back "
+                             f"ones {col('choose_new')}, {n_of['n_choose_new']})")
+            parts.append(f"every new turn {col('new_kinds')} ({n_of['n_new_kinds']})")
+            L.append("    the new kinds of turn (each with something to say; its empty reply apart): " + "; ".join(parts))
         if all("fresh_wiped" in r for r in rs):
             L.append("    the links: questions about things told with every link wiped at every line end "
                      + str([r["fresh_wiped"]["told"] for r in rs]) + ", with the bank cut "
@@ -981,6 +1001,28 @@ def check():
                       f"{dz['n_who']} of who is in a room, {dz['n_more']} counts against a number, {dz['n_choose']} "
                       "pictures of its own choosing)")
             use_world(1)
+            # picture worlds 7 and 8: world 6 with the picture's three new kinds alone, and with the talk's three alone
+            for toy, n_, sample, want, there, gone in (
+                    ("toyP", 7, SAMPLE7, SAMPLE7_WANT, ("see", "drew", "choose"), ("sum", "who", "more")),
+                    ("toyT", 8, SAMPLE8, SAMPLE8_WANT, ("sum", "who", "more"), ("see", "drew", "choose"))):
+                set_world(toy, n_)
+                use_world(world_of(toy))
+                run(toy, "CF", 1, "cpu", 0.125, 120_000, plan, own=0.005)
+                rs_ = json.loads((v1.OUT / toy / "CF_s1.json").read_text())
+                v1.unpoint()
+                digest(toy)
+                dgs, ds = (v1.OUT / toy / "digest.txt").read_text(), rs_["fresh"]["draw"]
+                new_line = next(ln for ln in dgs.split("\n") if "the new kinds of turn (" in ln)
+                good8 = good8 and rs_["world"] == n_ and world_of(toy) == n_ and len(rs_["sample"]) == len(sample) \
+                    and f"desk_world{n_}.py's text" in dgs and "three new kinds" in dgs and "None" not in new_line \
+                    and min(ds["n_" + k] for k in there) > 0 and all(ds["n_" + k] == 0 and ds[k] is None for k in gone) \
+                    and [w for q, w in zip(sample, want) if q in base6[1]] == base6[2] \
+                    and all(w == want6[q] for q, w in zip(sample, want) if q not in base6[1]) \
+                    and len(sample) - len(base6[1]) == (2 if n_ == 7 else 6) \
+                    and rs_["reopened"]["same"] == rs_["reopened"]["lines"] == len(sample) - HALF
+                note8 += (f"; picture world {n_} too, with {ds['n_new_kinds']} turns of its three new kinds ("
+                          + ", ".join(f"{ds['n_' + k]} {k}" for k in there) + ") and none of the other three")
+                use_world(1)
             torch.set_num_threads(threads)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS = keep
@@ -1009,7 +1051,8 @@ def check():
          "same with a drawing's legs said before its steps and with paths scored apart from named shapes, and world "
          "5's sample session is world 4's without the path; a set of picture world 6 (desk_world6.py) does the same "
          "with its six new kinds of turn scored apart, and the lines its sample session shares with its base world's "
-         "have that world's replies", good8 and v1.dw is _WORLD1["dw"] and v1.SAMPLE is _WORLD1["sample"][0], note8)
+         "have that world's replies; sets of picture worlds 7 and 8 (desk_world7.py, desk_world8.py) do the same with "
+         "the picture's three new kinds alone and the talk's three alone", good8 and v1.dw is _WORLD1["dw"] and v1.SAMPLE is _WORLD1["sample"][0], note8)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 

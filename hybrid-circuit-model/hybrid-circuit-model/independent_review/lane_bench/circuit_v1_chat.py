@@ -91,7 +91,7 @@ SHEET6 = {"desk_world3": SHEET3, "desk_world4": SHEET4, "desk_world5": SHEET5}[v
 
 def sheet():
     """What the set's network was taught to understand: by its picture world."""
-    return {1: SHEET, 2: SHEET2, 3: SHEET3, 4: SHEET4, 5: SHEET5, 6: SHEET6}[vl.WORLD]
+    return {1: SHEET, 2: SHEET2, 3: SHEET3, 4: SHEET4, 5: SHEET5, 6: SHEET6, 7: SHEET6, 8: SHEET6}[vl.WORLD]   # 7, 8: parts of 6's
 
 
 def chat_file(set_, name, seed, place):

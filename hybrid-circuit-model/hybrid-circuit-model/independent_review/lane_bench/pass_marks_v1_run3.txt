@@ -174,3 +174,13 @@ at about 09:00 UTC on 16 December and the tests about a quarter of an hour later
 The bill: USD 8.06 at 21:11 UTC, so about USD 8.71 at the launch by the rent since; with the run, its tests and half
 an hour to pack, about USD 14.4 at the end. The pass marks' copy on the machine is the one registered at 21:51 UTC
 (sha256 f16a2f60ab93), without NOTE 1 and this note. Nothing of the runs' results has been seen as this is written.
+
+NOTE 3 (9:53 am Sydney time on 16 December, 22:53 UTC on 15 December): THE WATCH AT UPDATE 2,000. THE BREAKDOWN CLAUSE
+IS NOT MET
+Read from the three runs' logs on the machine at 22:51:57 UTC. Practice bits a character at updates 500, 1,000, 1,500
+and 2,000: seed 1 0.2068, 0.1776, 0.1684, 0.1617; seed 2 0.2035, 0.1776, 0.1660, 0.1612; seed 3 0.2023, 0.1745,
+0.1620, 0.1567. All are numbers and all stand below 0.25 at update 2,000 (reached at 22:50:33 UTC), so WHAT FOLLOWS 6
+does not apply and the runs go on. Questions about things told on a few practice readers at update 2,000: 67.03, 69.89
+and 73.84 times in 100. Nothing else of the runs has been seen.
+The speed is 0.659 s an update with 26,810 MiB on the card: practice ends at about 08:43 UTC on 16 December, 10.25
+hours after its start. The machine's bill stood at USD 8.85 at 22:48 UTC (its billing page).

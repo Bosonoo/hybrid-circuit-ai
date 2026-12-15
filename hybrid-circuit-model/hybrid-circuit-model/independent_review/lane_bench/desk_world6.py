@@ -64,7 +64,8 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 BASE, BASE_MODULE = dict(SAY_FIRST=True, SAY_LEGS=True, PATHS=True), "desk_world4"   # the text this one is built on
-_spec = importlib.util.spec_from_file_location("desk_world6_text", HERE / "desk_world2.py")
+_spec = importlib.util.spec_from_file_location(                 # a name of its own for each loading of this file
+    ("desk_world6" if __name__ == "__main__" else __name__) + "_text", HERE / "desk_world2.py")
 _text = importlib.util.module_from_spec(_spec)
 sys.modules[_spec.name] = _text
 _spec.loader.exec_module(_text)
@@ -74,6 +75,8 @@ globals().update({k: v for k, v in vars(_text).items() if not k.startswith("__")
 tw = _text.tw
 
 NEW = ("see", "drew", "sum", "who", "more", "choose")        # the new kinds of turn
+ACTIVE = NEW                                                 # the new kinds this text asks (desk_world7.py:
+#                                                              the picture's three alone; desk_world8.py: the talk's)
 TURNS = _text.TURNS + NEW
 P_NEW = 0.15                                                 # a turn is of a new kind
 WEIGHT = dict(see=1, choose=1, drew=2, sum=2, who=2, more=2)  # among the kinds with something to say; the two that always have, less
@@ -143,6 +146,8 @@ class Session(_text.Session):
         empty = [k for k in NEW if not ready[k]]
         kind = self.pick(empty) if empty and r.random() < P_EMPTY * len(empty) / len(NEW) else \
             self.pick([k for k in NEW if ready[k] for _ in range(WEIGHT[k])])
+        if kind not in ACTIVE:                               # a split text: this kind's turn is left out, so every
+            return False                                     # kind asked comes about as often as with all six
         getattr(self, "_" + kind)()
         self.n_turns += 1
         return True
@@ -381,7 +386,93 @@ def novel(q):
     return _text.novel(q)
 
 
+def check_split():
+    """The selftest of a text that asks only some of the new kinds (ACTIVE): the picture's three, or the talk's."""
+    ok = True
+
+    def say(label, good, note=""):
+        nonlocal ok
+        ok &= bool(good)
+        print(f"  [{'ok' if good else 'FAILED'}] {label}" + (f": {note}" if note else ""), flush=True)
+
+    global P_NEW, ACTIVE
+    base = importlib.import_module(BASE_MODULE)
+    kind = lambda rows, k: rows[rows[:, 3] == TURNS.index(k)]  # noqa: E731
+    old = lambda rows: rows[rows[:, 3] < len(TURNS) - len(NEW)]  # noqa: E731
+    ids, sp = reader(11, 600_000, spans=True)
+    text = decode(ids)
+    say("1. every character is in desk_world's character set (65 symbols, none added), and the text is the same "
+        "when made twice", int(ids.max()) < V - 1 and np.array_equal(ids, reader(11, 600_000)) and V == 65,
+        f"{len(ids):,} characters")
+    ids_p, sp_p = reader(PRACTICE_FROM + 5, 600_000, spans=True)
+    text_p = decode(ids_p)
+    pairs, pairs_p = reread(text[:text.rindex("\n\n")]), reread(text_p[:text_p.rindex("\n\n")])
+    bad = [(a, w) for a, w in pairs + pairs_p if a != w]
+    say("2. an independent reading of the questions alone gives every reply of a test reader's text and of a practice "
+        "reader's", pairs and pairs_p and not bad,
+        f"{len(pairs) + len(pairs_p):,} turns" + (f"; first mismatch {bad[0]}" if bad else ""))
+    n_new, n_new_p = {k: len(kind(sp, k)) for k in NEW}, {k: len(kind(sp_p, k)) for k in NEW}
+    say(f"3. only the kinds this text asks ({', '.join(ACTIVE)}) are there, each in numbers, for a test reader and a "
+        "practice reader", all((n[k] > 100) if k in ACTIVE else n[k] == 0 for n in (n_new, n_new_p) for k in NEW),
+        f"{n_new}")
+    sp_long = reader(21, 3_000_000, spans=True)[1]            # a longer text: a kind has about a thousand turns in it
+    keep, ACTIVE = ACTIVE, NEW
+    try:
+        sp_all = reader(21, 3_000_000, spans=True)[1]
+    finally:
+        ACTIVE = keep
+    rate = lambda rows, k: len(kind(rows, k)) / len(old(rows))  # noqa: E731
+    ratio = {k: round(rate(sp_long, k) / rate(sp_all, k), 2) for k in ACTIVE}
+    say("4. each kind asked comes as often, by the turns of the old kinds, as in the text with all six (to within a "
+        "sixth; three million characters of each)", all(0.85 < v < 1.17 for v in ratio.values()),
+        f"{ratio}; {100 * sum(n_new.values()) / len(sp):.1f}% of this text's turns are of a new kind")
+    keep_p, P_NEW = P_NEW, 0.0
+    try:
+        same = all(np.array_equal(a, b) for seed in (11, 12, PRACTICE_FROM + 5) for turns in (PRACTICE_TURNS, LONG_TURNS)
+                   for a, b in zip(reader(seed, 200_000, turns, spans=True), base.reader(seed, 200_000, turns, spans=True)))
+    finally:
+        P_NEW = keep_p
+    say(f"5. with no turn of a new kind this text is {BASE_MODULE}.py's to the character, reply tables too (three "
+        "readers, two session lengths)", same)
+
+    def shares(rows_list):
+        asks = [r_[r_[:, 3] == 2] for r_ in rows_list]
+        return {SKILLS[k]: round(float(np.mean([100 * np.mean(a_[:, 2] == k) for a_ in asks])), 1) for k in range(len(KINDS))}
+
+    mine = shares([old(reader(seed, 1_000_000, spans=True)[1]) for seed in (21, 22, 23)])
+    theirs = shares([base.reader(seed, 1_000_000, spans=True)[1] for seed in (21, 22, 23)])
+    say(f"6. among the old kinds of turn every thread is asked about in the same share as in {BASE_MODULE}.py, to "
+        "within 2 points (three readers of a million characters)", all(abs(mine[k] - theirs[k]) < 2 for k in mine),
+        f"{mine} ({BASE_MODULE}: {theirs})")
+    not_ch = sp[sp[:, 3] != TURNS.index("choose")]
+    new_rows = sp[sp[:, 3] >= len(TURNS) - len(NEW)]
+    clean = not int((new_rows[:, 9] & (EDITED | ONE_WORD | TO_HELD | PATH | PATH_NEVER | PATH_OF_HELD)).sum())
+    held_p = int(sp_p[sp_p[:, 3] >= len(TURNS) - len(NEW)][:, 8].sum())
+    say("7. each recorded reply starts after 'A: ' and ends with its newline; no new turn carries an older flag; a "
+        "practice reader's new turns show, say and choose nothing held back",
+        all(text[a - 3:a] == "A: " and text[a:b].endswith("\n") and "\n" not in text[a:b - 1] for a, b, *_ in not_ch[:6000])
+        and clean and held_p == 0)
+    if "choose" in ACTIVE:
+        ch_t = kind(sp, "choose")
+        got = []
+        for row in ch_t:
+            a0 = text.rindex("A: ", 0, row[0]) + 3
+            got.append((_HERE.fullmatch(text[a0:row[1] - 1]), text[row[0]:row[1] - 1]))
+        say("8. a picture of its own choosing is recorded from after the colon and is the picture it says, drawn; many "
+            "different pictures are chosen", all(m_ and rec == draws_said(m_) for m_, rec in got)
+            and len({m_[1] for m_, _ in got}) > 80, f"{len(ch_t):,} choices, {len({m_[1] for m_, _ in got})} different pictures")
+    ids_l, sp_l = reader(12, 200_000, LONG_TURNS, spans=True)
+    X, S_ = readers(3, 4, 5000, spans=True)
+    say("9. long sessions and several readers work as in desk_world", len(sp_l) > 1000 and X.shape == (4, 5000)
+        and not np.array_equal(X[0], X[1]) and all(s.shape[1] == 10 and int(s[:, 1].max()) <= 5000 for s in S_)
+        and min(len(kind(sp_l, k)) for k in ACTIVE) > 20)
+    print("SELFTEST PASSED" if ok else "SELFTEST FAILED", flush=True)
+    return ok
+
+
 def check():
+    if ACTIVE != NEW:
+        return check_split()
     ok = True
 
     def say(label, good, note=""):

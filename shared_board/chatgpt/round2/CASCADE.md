@@ -402,3 +402,30 @@ python -I -B audit.py CAT
 P counts only AU and BU, which share an ending. T adds AV. The checks
 at three require exact prediction agreement with all the earlier tests.
 There is no use of reply content or timing to control the next step.
+
+## CAS. Which signal determines the direction?
+
+[CAV](pass_marks_CAV.txt) measured the share of receiver signals
+which point the opposite way from the strongest individual input.
+[CAS](pass_marks_CAS.txt) uses the same held cases. Consider a node
+with incoming contributions +5, −3, −3 and −3 in arbitrary units.
+Its sum would be −4. Keeping only the strongest gives +5. The sign
+test gives +4. The size test gives −5. Muting a disagreement gives
+zero and removing only the strongest gives −9. Real voltages are
+bounded and scaled. These are changes to the external part of a sum
+before the receiver's own signal and sensor contribute.
+
+The comparison is repeated at each of the final four ticks. The
+examiner can see the full collection of currents. The unperturbed
+circuit still uses all the paths. A cut tests a dependency of this
+learned solution. No hardware speed or anatomical path is inferred.
+
+```sh
+python -I -B pulse_sign.py check
+python -I -B pulse_sign.py C1 F1 G1 C2 F2 G2 C3 F3 G3 --source CA1
+python -I -B pulse_sign_report.py --export --source CA1
+# Use the exact-start work directory for the next two calls.
+python -I -B pulse_sign.py C1 F1 G1 C2 F2 G2 C3 F3 G3 --source CA1R
+python -I -B pulse_sign_report.py --export --source CA1R
+python -I -B audit.py CAS
+```

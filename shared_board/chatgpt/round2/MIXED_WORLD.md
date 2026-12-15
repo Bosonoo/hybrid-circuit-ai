@@ -199,3 +199,49 @@ The last command requires only the published tests. It reconstructs
 the exact streams and counts, including partial final conversations
 in turn-level measures and excluding them in full-session counts.
 No live companion files are touched by the tests.
+
+## DW1R • Give the pen the direction of its first step
+
+[The single revision](pass_marks_DW1R.txt) uses
+[the first four pen signals](world_revision.py) as a direction for
+the remainder of a reply. Later pen signals specify relative turns.
+Combine their four possible directions with the probabilities from
+the first tick in circular order. This weights the whole set of
+possible rotations. Other output channels remain untouched. The
+four pen channels together retain their total weight. Both families
+receive the same geometry, clearly built in. There is no change in
+lesson, initial weights, parameter count, teaching signals or access
+to actual positions. Four numbers are held inside each reply.
+
+Use [Circuit Sketchbook R.cmd](Circuit%20Sketchbook%20R.cmd) for
+this version on the machine with the private files. Use the same
+example messages above. The live state is completely separate at
+`~/Documents/data/chatgpt-v1/round2/preview/DW1R/C1_live.pt`.
+Start with `--temporary` to avoid reading or changing a visit.
+
+```sh
+python -I -B world_revision.py roots
+python -I -B world_revision.py check --device cpu
+python -I -B world_revision.py check --device cuda
+python -I -B world_revision.py C1 G1 C2 G2 C3 G3
+python -I -B world_more.py earlier C1 G1 C2 G2 C3 G3
+python -I -B world_more.py same C1 G1 C2 G2 C3 G3
+python -I -B world_more.py extra C1 G1 C2 G2 C3 G3
+python -I -B world_more.py evening C1 G1 C2 G2 C3 G3
+python -I -B world_more.py morning C1 G1 C2 G2 C3 G3
+python -I -B world_turn_desk.py --check
+python -I -B world_preview_test.py --tag DW1R
+python -I -B world_turn_report.py --export
+python -I -B world_probes.py C1 G1 C2 G2 C3 G3 --tag DW1R
+python -I -B world_probes.py --tag DW1R --export
+python -I -B audit.py DW1R DPX
+```
+
+If training elsewhere, make the file produced by `roots` available
+through CIRCUIT_INITIAL. It contains the **untrained** starting
+weights. The new panels use readers 7600 and 7601 with the same
+lengths and independent mixtures. The examiner rotates only the
+initial signals, or hides their information from later pen steps,
+without changing the original replies stored for scoring. [DPX](pass_marks_DPX.txt)
+branches from the same memory to ask for a description, a drawing
+or a drawing with the whole description repeated.

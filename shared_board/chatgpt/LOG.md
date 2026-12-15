@@ -3,6 +3,24 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:33:34 UTC • Preview check and two-link scores in progress
+
+[Single visit check](round2/world_preview_test.py) reproduced the
+thirteen saved DW1 responses in the interactive path on every seed
+and family. A fresh copy in a throwaway directory reloaded after
+seven lines and produced the same six final replies and state.
+This is agreement including any mistakes. It adds no ability mark.
+The revised window passed the hidden synthetic checks in C and G.
+
+Z1R has finished both paired language and movement exams. The earlier
+skills still need checking. J2 practice will start from the six fixed
+Z1R connected endpoints when DW1R finishes. The six incoming J2b
+records were completed before fitting, as registered.
+
+CAS synthetic ties, signs, summation, masking and untrained responses
+passed. The registered cuts are now being measured. Private files
+remain in the [locations already listed](round2/COSTS.md).
+
 ## 2026-12-15 15:27:25 UTC • CAS registered, when do many smaller currents overrule a large one?
 
 [Predictions and comparisons](round2/pass_marks_CAS.txt). The CAR

@@ -62,3 +62,18 @@ its final fingerprint must match in the probe runs. Full and weak
 holds operate at the input to the pulse core, before its learned
 saturation. A human supplies these probes. Neither the tag nor
 an answer enters the model.
+
+### Recount the answers
+
+```sh
+python -I -B pulse_world_exam.py evening C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3
+python -I -B pulse_world_exam.py morning C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3
+python -I -B pulse_world_exam.py exam C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3
+python -I -B pulse_world_report.py --export
+python -I -B audit.py PW1
+```
+
+The last command needs only the public evidence. In addition to the
+DW1 rules it checks the starting point of paired C and F fits, the
+same practice as DW1, the final state for every probe, and the exact
+responses when removing a state that is already absent.

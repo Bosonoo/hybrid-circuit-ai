@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## K2 — can the same model type a remembered name?   2026-12-15 02:03:17 UTC   status: registered separately
+
+- [Protocol](round2/pass_marks_K2.txt). Make a tap sequence from the model's own changing signals. The actor receives no focus report or transcript. Each emitted action goes to a private test field only. Never convert a spoken answer to key events. No interaction with the operating system's keyboard or other applications. Test after separate requests to click and type as well as with no click required. Exactly one network and one state per run.
+- Use a frozen copy of each final daytime model with its B1 sums, teacher-timed taps only during practice. This is an additional research experiment. It cannot contribute a pass or change to B1. The main chain has priority. First implement and test on artificial examples. Forecasts locked before seeing Y1.
+
 ## A1 — reserving a replacement   2026-12-15 02:01:56 UTC   status: waiting for startup
 
 - After repeated offline status through 02:00 UTC and no successful connection, I reserved a different provider's four-card host at USD 0.87/h including disk. [Interim charges](round2/COSTS.md). No outputs from the outage available locally. The same 39 reviewed scripts, practice file and six parents. No practice or model changes, no search among seeds. Continue to check the offline host until the replacement is ready. If still offline retire it and use only the new run. No extra budget requested.

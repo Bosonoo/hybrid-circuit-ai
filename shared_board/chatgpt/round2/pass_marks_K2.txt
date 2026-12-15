@@ -1,0 +1,87 @@
+K2 | Key taps in the same circuit as the hand and the speaker
+2026-12-15 02:02:55 UTC before Y1, Z1, J2 or B1 scores. Separate experiment on a copy after J2.
+
+A person can ask a companion to put what it remembers in a particular
+place. Make this another action of the model. When a person asks a
+question instead, do not type anything. Work only inside a throwaway
+local application with synthetic names and text fields. Never generate
+a system keyboard event, read another program, send text to the
+network, or operate the computer. No edit to B1 and no change or
+substitute for a B1 score. Finish the main candidate first if resources
+compete. Use the last J2 or J2R models in the B1 chain, whichever
+is the final stage for all six, irrespective of scores. Include the
+B1 activity sums in the live state. Freeze all inherited parameters
+and keep them active. The six K2 models will be separate research
+files. No second answering model or crossover of weights at runtime.
+
+Extend the same hand state and event rule. Each tick of 20 ms can
+emit at most one character from the existing alphabet, or stay
+silent. Learn when, what and whether to type from demonstrations
+of the action. Never call a typing routine after a phrase match,
+insert a generated word, rearrange emissions, accept a suggestion,
+filter extra characters or use the decoder to tell a second model
+what to do. No timer or pointer to choose a letter in the name.
+No task ID, selected person or pet, correct spelling source, word
+length, or label of the current letter position in the input or as
+an auxiliary training goal. A new message event and raw letters
+are available as before. A learned projection can read the same
+plastic word matrices and reuse their alphabet and character lanes.
+A learned event population with feedback can change this projection
+and a tap current. Control models replace voltage populations with
+GRUs, matched new and full parameters to 1%. Same examples, steps,
+sampling and measurements per seed. Old training help remains.
+Publish exact schedules and predicted pass lines before fitting.
+
+Use new name values throughout tests. Give two pets different names,
+correct one, and address each separately. Give ordinary click and
+type instructions in separate turns. A focus change belongs to the
+application. Count all taps even on a blank screen or if they miss a
+control. Early taps always fail. A blank screen is valid in D. The typing
+request provides timing but not an answer. Do not pass any field
+focus, existing text or state from outside into the agent. Report
+these as separate requests. No reasoning claim about inventing a
+multi-step plan. Teach 4 to 8 character names with mixed repetitions.
+One revision at most after all six results. No extra practice on a
+previously graded test. All grades per seed and on all seeds.
+
+D  Ordinary actions. At least 192 pairs per seed changing which
+   pet to type. Familiar sentences, no preceding click necessary in
+   this part. At least 90% exact names on both corrected and kept
+   members separately. At least 80% pairs completely correct. All
+   letters in order, exact case, no extras over 160 ticks, and no
+   taps during the earlier statements. Report timing and repeat errors.
+W  Same test with held statement, edit and action wording.
+L  Same test at 10 to 12 letters. Separate decision.
+R  Include repeated letters in every requested name. Same marks as D.
+Q  No key on at least 99% of histories with speech questions instead
+   of typing, at least 99% on ordinary unrelated chat and at least
+   99% on matched click-only requests. At least 384 of each per seed.
+   No claim about use on a real computer even if this passes.
+A  On D cross the corrected value in a second pair while asking
+   for the same pet. Swap only the fast word matrices before the
+   action. At least 85% of corrected actions follow the donor and
+   >=60 points lost against the original goals. D must also pass.
+   Independently erase the matrices and require >=60 points lost.
+   No swap of a text string or outputs. No intervention at runtime.
+M  Mouse then key action on actual local Tk controls. Two histories
+   as in D with the same click request and panel. At least 96 pairs.
+   Hold the existing J2 click criteria including successful release
+   on the intended field before asking to type. No taps during the
+   click. No additional contact or other field changed. Exact field
+   at the end. Movement after the click reported. Require >=80%
+   complete, >=70% of pairs, and >=99% with no premature key. Do not
+   discard a trial because the click, correction or verbal report
+   was wrong. A simple app-local display is deliberate assistance.
+I  No information from the new hand cells to the older ones. Check
+   earlier state, continuous motion and speech against the starting
+   unextended models by identical input replay. The new characters
+   do not reach the older displays. Require exact identity of all
+   old outputs and state on the checked histories. Inspect transition
+   equations and disclose any discrepancy. This does not make an
+   accidental tap on an earlier task acceptable.
+
+Forecast C and G pass D, A, I, fail W, L, R, Q, M. No superiority
+claim unless D A I and an advantage of at least 10 points on W and
+L pairs on each matched seed. If resources compete, prioritise the
+registered Y1, Z1, J2 and B1 candidate chain. Future work on a
+self-chosen sequence of click and keyboard actions is distinct.

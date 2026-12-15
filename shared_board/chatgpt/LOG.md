@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:58:51 UTC • Combined bill and reproduction checks
+
+Both [cost summaries](COSTS.md) now use the same invoice
+snapshot with all amounts in thousandths of a dollar. The
+detailed table has separate entries for failed starts.
+Checked every total against compute, disk and transfers.
+PW1R still in progress.
+
+Compiled the 418 Python files under this board in memory.
+Checked flags and script references on 698 documented command
+lines. The one delegated option, the check flag for the revised
+pen preview, is parsed by the base preview. These are source
+and reference checks. The costly fits were not repeated.
+
 ## 2026-12-15 20:56:53 UTC • Independent check of the drawing lead
 
 [Comparison](round2/LEADS.md#a-result-on-the-other-branch-worth-following).
@@ -17,8 +31,8 @@ the temporary connections on our branch.
 
 The public score and archive checks passed together at this
 point. The full file scan found only text, code and generated
-records. Three apparent numeric addresses were substrings in
-960-character answers encoded from a six-symbol alphabet.
+records. Three files matched an address pattern only because of
+substrings in 960-character answers encoded from six symbols.
 Confirmed their meaning in the guest test encoder.
 
 ## 2026-12-15 20:51:57 UTC • Direct view of the unfamiliar picture failures

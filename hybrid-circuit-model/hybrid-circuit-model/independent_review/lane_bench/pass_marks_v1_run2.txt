@@ -92,3 +92,17 @@ COST
 The machine costs USD 0.501 an hour. The pace is not measured yet; my estimate is 0.5 to 0.6 s an update for three
 seeds side by side, so 8 to 9.5 hours and USD 4 to 4.80. Run 1's remainder after it: about 6.7 hours, USD 3.40.
 The machine has been running since 05:01 UTC; its ceiling is USD 20 in all, about 39 hours. Nothing else is rented.
+
+NOTE 1 (6:03 pm Sydney time, 07:03 UTC, 15 December; no marked run has started): THE PACE AND THE RATE
+Timing, 100 updates, three side by side (06:54:29 to 06:56:40 UTC): 64 readers x 256 characters 0.500 to 0.502 s
+an update each; 16 x 1,024 0.695 to 0.700 s (the links are stepped beat by beat, and a long stretch has four times
+the beats in a row). Each run took 7.37 GB of the card's 31.4 at most.
+The bank's own rate (seed 7, 600 updates, three side by side, 06:56:40 to 07:01:46 UTC), practice bits a character
+over updates 501-600: 0.2095 at 0.00032, 0.2156 at 0.0008, 0.2319 at 0.002. The marked runs use 0.00032. Run 1's
+network without links read 0.2309 over the same updates of its own search.
+So: circuit rate 0.125, the bank's own 0.00032, plan 28000x64x256,28000x64x256 with stage 2 read from
+results/circuit_v1/run2/next_stage.txt by the CL4 rule. Stage 1 takes about 3.9 hours. Stage 2 takes about 3.9
+hours at 64 x 256 or about 5.4 at 16 x 1,024, so the run ends about 7.8 or 9.3 hours after it starts: USD 3.90 or
+4.70. The half-way reading is taken when stage 1 ends.
+Everything else stands. The marked runs start now:
+V1_SET=run2 V1_ARM=CF V1_OWN=0.00032 bash vast_v1_15_dec.sh go 0.125 28000x64x256,28000x64x256

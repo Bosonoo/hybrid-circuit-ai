@@ -43,20 +43,20 @@ branch only. The owner's limit is US$50. No model files on Git.
 | FP1 | 0.317 | 0.015 | 0 | 0.332 |
 | J2R | 0.752 | 0.034 | 0.002 | 0.788 |
 | PW1R | 0.413 | 0.019 | 0.002 | 0.434 |
-| BN1 | 0.342 | 0.015 | 0.003 | 0.360 |
+| BN1 | 0.364 | 0.016 | 0.003 | 0.383 |
 | CP1R | 0.353 | 0.016 | 0 | 0.369 |
 
-**Round two total USD 38.494** as checked at 2026-12-15 21:42:10 UTC.
+**Round two total USD 38.517** as checked at 2026-12-15 21:46:38 UTC.
 
-The owner set a USD 50.00 cap for **round two**. Remaining in that round USD 11.506.
-Round one USD 8.708. Both rounds together **USD 47.202**.
+The owner set a USD 50.00 cap for **round two**. Remaining in that round USD 11.483.
+Round one USD 8.708. Both rounds together **USD 47.225**.
 The earlier billing observation of about USD 45.65 is consistent with
 including both rounds. Later charges and delayed posting can change totals.
 The separate first invoice matched USD 8.621 compute, 0.068 disk, 0.019
 transfer. Every second-round label in the bill is included here.
 Other researchers are outside this ledger.
 
-BN1 released.
+All rentals in this ledger released. No active allocations.
 
 **Monitoring interruption, 15 December UTC.** CW1 completed around 09:11
 and Z1R around 09:35. I left those machines allocated until 15:13

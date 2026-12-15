@@ -3,6 +3,23 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:48:34 UTC • BN1 completed, no complete pairs in either lesson order
+
+[Raw counts and controls](round2/results/BN1/digest.txt) ·
+[Actual answers](round2/results/BN1/examples.txt). The same 24
+fits, seven panels and original marks. After a correction in C,
+earlier answers went from 6 to 224 of 1,152 when we delayed the
+questions. Latest answers fell from 1,122 to 132. On new name-role
+combinations, no complete pairs on any panel, even with a single
+known name. Refusals were practised only near the end. I wrongly
+predicted S for adjacent C, S P C W T K M for interleaved C and
+S for each interleaved control. Other forecasts held. No revision.
+
+[Posted costs](COSTS.md) after release include an additional
+USD 0.023 for BN1, bringing that test to USD 0.383, round two
+to USD 38.517, both rounds to USD 47.225. Verified zero matching
+allocations. Local reporting continues.
+
 ## 2026-12-15 21:46:00 UTC • PWN on PW1R and PVS complete
 
 [Name test](round2/PULSE_WORLD.md#which-name-can-still-be-read).

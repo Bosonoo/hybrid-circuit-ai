@@ -19,7 +19,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-190 rows including controls, repeats, engineering checks and both rounds.
+192 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -42,8 +42,6 @@ archive rows read their linked JSON directly.
 · [Four leads](round2/LEADS.md) · [Skill retention](round2/HISTORY.md)
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
-
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt).
 
 ### First round with the original speaker
 
@@ -289,8 +287,22 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt).
 | [PVS edits](round2/results/PVS/digest.txt#L6) · [plan](round2/pass_marks_PVS.txt) | [Compare the 24-turn name questions](round2/replay_scores.py) · [test](round2/replay_scores_report.py) | Batches above tolerance /3 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | All matched at the registered tolerance. |
 | [PVS names](round2/results/PVS/digest.txt#L6) · [plan](round2/pass_marks_PVS.txt) | [Compare two-pet questions in double precision](round2/replay_scores.py) · [test](round2/replay_scores_report.py) | Batches above tolerance /6 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | All double precision checks passed. |
 | [PVS single](round2/results/PVS/digest.txt#L6) · [plan](round2/pass_marks_PVS.txt) | [Repeat the two-pet check in single precision](round2/replay_scores.py) · [test](round2/replay_scores_report.py) | Changed replies /288 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 37 · 0 | P2 disagreed on 37. This was the auxiliary precision. |
+| [BN1 adjacent](round2/results/BN1/digest.txt#L12) · [plan](round2/pass_marks_BN1.txt) | [Ask right after each naming](round2/binding_fit.py) · [test](round2/binding_eval.py) | After correction, named answers /768 | C 370/768 · 377/768 · 381/768<br>F 42/768 · 124/768 · 91/768<br>G 0/768 · 0/768 · 0/768<br>P 0/768 · 5/768 · 0/768 | No complete pairs. C got 1,122 latest names right and only six earlier ones. |
+| [BN1](round2/results/BN1/digest.txt#L64) · [plan](round2/pass_marks_BN1.txt) | [Delay questions until all names given](round2/binding_fit.py) · [test](round2/binding_eval.py) | After correction, named answers /768 | C 73/768 · 163/768 · 120/768<br>F 0/768 · 0/768 · 0/768<br>G 0/768 · 0/768 · 0/768<br>P 0/768 · 0/768 · 0/768 | Earlier answers improved, latest fell. All families still missed every mark. |
 
 <!-- last line of seed index -->
+
+## BN1 · Moving the question changed which name was lost
+
+[Scores](round2/results/BN1/digest.txt) · [Ava for the dog, cat and unnamed sister](round2/results/BN1/examples.txt#L5)
+· [Lessons and controls](round2/PULSE_WORLD.md#what-happened-when-the-question-moved).
+Across 24 fits none of the four families passed a mark. With
+adjacent questions, C got the most recently changed role right
+368 / 376 / 378 times out of 384 and the earlier one 2 / 1 / 3.
+Delayed questions gave 9 / 87 / 36 latest and 64 / 76 / 84 earlier.
+Changing lesson order did not preserve both. The unknown question
+was always penultimate during practice. Treat the transfer failure
+as evidence about these lessons, not a limit on all circuits.
 
 ## A second named pet changed the answer
 

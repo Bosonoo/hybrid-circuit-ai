@@ -637,6 +637,27 @@ together, so this is not an isolated estimate of a clock's value.
   2,203/2,304 changed dogs and 50/2,304 unchanged cats. Repeating
   the same history with only the requested role changed matters.
 
+### A name can stay active and belong to the wrong subject
+
+[Matched questions on PW1R](PULSE_WORLD.md#which-name-can-still-be-read).
+Across both orders and both wordings, the first pet had 4,608
+correct replies out of 4,608 after a picture and greeting. Once
+the second pet had a name, only 654 were right. Correcting just
+the second reduced this to 122. Correcting the first instead
+raised it to 4,496. This happened in a single continuous visit.
+
+[BN1](PULSE_WORLD.md#what-happened-when-the-question-moved) tested
+two orders of the same practice on the original pulse design.
+The adjacent version [used the dog's new name for everyone](results/BN1/examples.txt#L5).
+On the correction test, delaying the questions increased correct
+answers about the unchanged role from 6 to 224 of 1,152. It also
+cut answers about the changed one from 1,122 to 132. Neither order
+gave a single complete pair. An unknown question in practice was
+always next to the end. Vary its position independently of the
+answer. When comparing changes, count old role, updated role and
+unknown separately. This also applies to preserving an unchanged
+part of a drawing.
+
 [Circuit Paths](CASCADE.md#cpa-inspect-the-question-and-its-competing-paths)
 runs CP1 one question at a time in a local window. Its [engineering
 check](results/CPa/digest.txt) reproduced every saved CPB three-link

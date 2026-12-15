@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 21:45 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 21:48 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -98,6 +98,13 @@ P2) failed both training-state checks and changed 17 replies between
 devices. [Replaying the questions](round2/results/PVS/digest.txt)
 also changed 37/288 answers on a separate single precision check
 of that GRU. Keep its scores separate as diagnostics.
+
+[Learning with several names](round2/PULSE_WORLD.md#what-happened-when-the-question-moved)
+also failed on the original pulse design. Delaying the questions
+improved recall of the untouched role from 6 to 224 of 1,152, but
+the one just changed fell from 1,122 to 132. No complete pairs in
+either order on unfamiliar name and role combinations. Those fits
+used only naming lessons and remain separate from the mixed models.
 
 ## Final companion exam
 

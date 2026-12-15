@@ -644,3 +644,56 @@ python -I -B binding_eval.py $runs
 python -I -B binding_report.py --export
 python -I -B audit.py BN1
 ```
+
+### What happened when the question moved
+
+[Every seed, intervention and forecast](results/BN1/digest.txt) ·
+[First two versions and the models' actual replies](results/BN1/examples.txt).
+Here is one failure in the first example of C, adjacent, seed 1.
+
+> My dog's name is Hugo. My cat's name is Jack. No, my dog's name is Ava.
+
+Starting from the very same state, the model called the dog Ava,
+the cat Ava and the unnamed sister Ava. When the correction was
+Lucy, it used Lucy for all three. The wording of the replies was
+good. Only one name belonged to the right subject.
+
+The two lesson orders used identical messages, assignments and
+targets. The table pools exact answers over three circuit seeds.
+“Latest” means the role named or corrected last. The other people
+and animals already introduced are “earlier”. Unknowns require
+the exact refusal. Pairs require all answers in both stories.
+
+| Task | A latest | A earlier | A unknown | B latest | B earlier | B unknown |
+|---|---:|---:|---:|---:|---:|---:|
+| S. One role | 1,152/1,152 | – | 0/1,152 | 747/1,152 | – | 0/1,152 |
+| P. Two, no change | 1,151/1,152 | 1/1,152 | 0/1,152 | 357/1,152 | 414/1,152 | 0/1,152 |
+| C. Two, one changed | 1,122/1,152 | 6/1,152 | 0/1,152 | 132/1,152 | 224/1,152 | 0/1,152 |
+| W. As C, new wording | 1,121/1,152 | 6/1,152 | 0/1,152 | 134/1,152 | 222/1,152 | 0/1,152 |
+| L. As C, 24 more turns | 4/1,152 | 10/1,152 | 367/1,152 | 0/1,152 | 0/1,152 | 280/1,152 |
+| T. Three, one changed | 1,058/1,152 | 10/2,304 | 0/1,152 | 5/1,152 | 5/2,304 | 0/1,152 |
+| Q. Four, one changed | 1,007/1,152 | 20/3,456 | 0/1,152 | 1/1,152 | 0/3,456 | 0/1,152 |
+
+No complete pairs on any panel in any of the 24 fits. Each had
+192 pairs per panel. Even without the unknown question, performance
+on known roles was poor. After one correction to two names, B got
+218 more earlier answers but 990 fewer latest answers than A.
+On the same 2,304 named questions the fixed circuit had 257 right
+in A and 0 in B. The ordinary GRU had 0 in both and the GRU with
+temporary connections had 5 and 0. Turning off the links between
+messages reduced C on that panel from 1,128 to 1 in A and from
+356 to 106 in B. M still failed because ordinary recall failed.
+
+**A flaw in the lesson.** The [generator](binding_book.py) always
+put the unknown question after all corrections and their questions,
+immediately before a greeting. The test asks it at other positions.
+The model could use position to predict when to decline. This is a
+plausible shortcut, not a measured cause. Also, the held cases use
+familiar names with new roles. This test cannot tell us which
+answers the model could give on familiar assignments. It does show
+that moving the questions by itself did not yield reliable transfer.
+
+I expected S in A for C. In B I expected S P C W T K M for C and S
+for F G P. All those predictions failed. No change to the pass
+marks and no revision. The mixed-world PW1 and PW1R weights were
+never trained on this lesson.

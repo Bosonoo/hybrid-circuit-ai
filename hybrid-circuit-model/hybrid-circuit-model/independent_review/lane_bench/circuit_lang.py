@@ -689,7 +689,7 @@ def digest():
     got = lambda a, name: [res[(a, s)][name]["told"] for s in SEEDS if (a, s) in res]  # noqa: E731
     word = lambda ok: "not all in" if ok is None else "PASS" if ok else "FAIL"  # noqa: E731
     full = lambda v, ok: None if len(v) < len(SEEDS) else all(ok(x) for x in v)  # noqa: E731
-    th, tl, gru, l2 = (got(a, "fresh") for a in ARMS)
+    tl, th, gru, l2 = (got(a, "fresh") for a in ARMS)            # ARMS is ("TL", "TH", "GRU", "L2")
     best = [max(a, b) for a, b in zip(th, tl)] if len(th) == len(tl) == len(SEEDS) else []
     pair = lambda u, v, ok: None if min(len(u), len(v)) < len(SEEDS) else all(ok(a, b) for a, b in zip(u, v))  # noqa: E731
     lines += ["", "MARKS (each on every one of seeds 1-3; questions about things told)",

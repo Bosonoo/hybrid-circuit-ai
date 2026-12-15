@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## V2 — local changes to the same plastic connections    2026-12-15 03:49:34 UTC   status: ready to train
+
+- [Currents](round2/several_model.py), [lesson](round2/several_lesson.py), [fit](round2/several_fit.py), [comparison](round2/several_report.py) and original [criteria](round2/pass_marks_V2.txt). For each word use its dictionary signal and the three on each side. One sweep through charge cells in C or GRU in G. Learned address, local and shared strengths. Reduce the rates of simultaneous changes with similar or opposite directions. Then the original pooled write and read. Both keep the same persistent memory and output alphabet. In the control, only the proposed letters are replaced by the pooled ones. No extra learning signals on the new examples.
+- 4,458,076 total, 2,985,418 active in C. 4,441,824 total, 2,990,062 active in G. 9,300 updates. Each ten include six batches of 64 multiple introductions, two Q1R style exchanges, one earlier mixed and one link lesson. Up to three new names at once, up to two corrections. Salt 372101. Whole reply likelihood weighted by surprise. AdamW peak .00123 before fixed factors, warm-up 220 updates, cosine to 2.5%, decay .0007 and clip 1.5. Both families, both conditions and both devices passed the gradient and online checks. The practice checker initially mistook “Correction” for an invented name. It now checks the inventory. No change to any example.
+- Use the four already rented A1 cards as they finish. Verify the original six Q1R files and same practice data. Only send the 40 required scripts. Both families get the same practice. Controls use the same seeds. All earlier labels and assistance, including in rehearsal. No model selection.
+
 ## V2b — the same three names separately or all at once    2026-12-15 03:42:18 UTC   status: complete
 
 - [Results](round2/results/V2b/digest.txt). Both predictions right on both models. B passes and D fails for every seed. C gets 546/576 groups in P but none in D. G gets 545 then none. The count of complete replies to individual D questions was 298/1,728 on C and 325 on G. At most two exact names available in every D group, even considering both spelling sources on all three questions.

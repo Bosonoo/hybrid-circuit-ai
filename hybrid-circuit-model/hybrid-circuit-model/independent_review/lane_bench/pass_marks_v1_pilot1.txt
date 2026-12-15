@@ -97,3 +97,14 @@ size, shape and direction go together.
 What follows, by the rules above: rule 2 (P1 passes, P2 fails): the three-seed run goes ahead on this text as it
 is, its size and parts chosen for keeping. Rule 4 (P3 fails with P1 passing): reported, 10.24 points; v1's size is
 expected to pay for it and its marks say whether it does. The run's pass marks are pass_marks_v1_run1.txt.
+
+NOTE 3 (6:07 pm Sydney time, 07:07 UTC, 15 December): CH'S RESULT, AND THE PILOT IS CLOSED
+CH's run (seed 1, a million numbers, started when C's ended) has finished on the first machine. From its log's
+last line, read at 07:06 UTC: questions in words about things told 48.38% (carried on 48.37%); "I don't know."
+85.74%; long sessions 36.84%; 0.1654 bits a character; "Draw my picture." 35.74%; pictures named in the request
+90.69%; held-back pictures named in the request 27.23%.
+  P5  FAILS: on "Draw my picture." CH is 1.75 points above C (35.74 against 33.99); the mark was 5.
+My chance for P5 was 35%. Memory cells help talk by 2.48 points here (48.38 against 45.90) and held-back pictures
+by 12.21 (27.23 against 15.02), and do little for a picture that has to be kept.
+All five marks are now judged: P1 passes; P2, P3, P4 and P5 fail. What followed is in pass_marks_v1_run1.txt and
+pass_marks_v1_run2.txt. The pilot's digest with both arms is copied when the first machine's queue is next read.

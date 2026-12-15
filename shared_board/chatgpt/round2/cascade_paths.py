@@ -31,7 +31,7 @@ def remove(paths,mode):
     return paths.gather(2,k).squeeze(-1)
 
 
-def advance(net,state,e,p,mode):
+def advance(net,state,e,p,mode,withdraw=remove):
     v,m = state
     if isinstance(net,Control):
         g = net.rnn
@@ -40,7 +40,7 @@ def advance(net,state,e,p,mode):
         rr = (i+a).sigmoid()
         keep = (j+b).sigmoid()
         paths = rr[:,:,None]*g.weight_hh_l0.chunk(3,0)[2]*v[:,None,:]
-        out = keep*v+(1.-keep)*(k+rr*c-remove(paths,mode)).tanh()
+        out = keep*v+(1.-keep)*(k+rr*c-withdraw(paths,mode)).tanh()
         return (out,None),paths
     keep,gain,div,fixed,variable = p
     sent = (gain*v).tanh()
@@ -48,7 +48,7 @@ def advance(net,state,e,p,mode):
     paths = coeff * sent[:,None,:]
     signal = (sent @ fixed.T if m is None else
               torch.bmm(coeff,sent[:,:,None]).squeeze(-1))
-    target = e*div+signal-remove(paths,mode)
+    target = e*div+signal-withdraw(paths,mode)
     nxt = keep*v+(1.-keep)*target
     if m is not None:
         u = (4.*(target-v)).tanh()

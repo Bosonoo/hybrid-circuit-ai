@@ -229,3 +229,31 @@ on one diagonal. A response based on a single half alone cannot be
 right on the whole group. An additional unrelated identifier is
 reserved for the interruption. Only the original case and its new
 training counterpart appear in the illustration.
+
+## CAR. Keep only the loudest signals
+
+[Protocol](pass_marks_CAR.txt) · [Experiment](rejoin.py). During
+the answer, preserve self currents and either the biggest other
+input to each node, the biggest tenth, or a random tenth. In the
+matched condition, scale the survivors to the total absolute size
+of all nonself inputs. A strong positive and a strong negative input
+that used to cancel can now make a strong net signal. There is no
+reason magnitude matching alone should recover the original answer.
+Repeat without any cuts, holding temporary links unchanged through
+the question. Check exactly which individual answers match the two
+earlier records.
+
+```sh
+for version in CA1 CA1R
+do
+  python -I -B rejoin.py C1 F1 G1 C2 F2 G2 C3 F3 G3 --source "$version"
+  python -I -B rejoin_report.py --source "$version" --export
+done
+python -I -B audit.py CAR
+```
+
+Mathematically each temporary change is symmetric under exchange
+of source and destination. The trained areas and signed gains need
+not be. Floating-point multiplication evaluates the 0.42 factor
+with the first node before multiplying by the second, so exact
+bitwise symmetry is a stronger demand than the equation alone.

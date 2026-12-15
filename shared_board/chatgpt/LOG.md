@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAR — isolated sources and mirrored connections    2026-12-15 05:21:39 UTC    status: measuring next
+
+- [Implementation](round2/rejoin.py) · [grader](round2/rejoin_report.py). Checked all exclusions and counts, retained signs and absolute sums, shared random masks, empty currents, full decisions and gate calculations on synthetic fixtures. The random mask generator uses 346721 plus 10000 times the seed, 5000 for S and the group offset. Same masks across alternatives and identical for the twins. The default CAH transition and every model step stay unchanged.
+- An untrained fixture already exposes a qualification. The history update multiplies the first voltage by 0.42 before multiplying by the second. Single precision breaks exact symmetry, by up to 0.00000024 in that check. My exact symmetry expectation fails numerically there. Leave it in and report the largest error across each unmodified trial. No adjusted threshold or change to the stored tensors. Test all nine CA1 endpoints now, CA1R later.
+
 ## CAR — could the strongest inputs do it by themselves?    2026-12-15 05:19:30 UTC    status: registered
 
 - [Tests and predictions](round2/pass_marks_CAR.txt). No new training. This time preserve the strongest input, or the strongest tenth, or a random tenth. Check whether restoring the amount of current rescues a sparse answer. Separately freeze the connection histories after the story to see whether they must still change while the model answers. Reuse the two locked experiments and all three paired model types. The temporary changes should be symmetric even though the two directions have different learned strengths.

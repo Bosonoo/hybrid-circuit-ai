@@ -1,0 +1,19 @@
+B1c  One visit across a restart. Each row is 120 visits on 60 pairs.
+Click requires actual release on the Tk control. Painting is the O1 whole mark.
+Pairs require both reaches and all morning facts. Both requires two full visits.
+Quiet and moved are per 840 conversation turns. Extra means a visit with ink on a quiet turn.
+Yes also requires no motion on any quiet turn. Lenient allows quiet movement without ink.
+Pressed and within 1 px are separate measurements of the morning pointer, out of 120.
+Run    click draw dog col   point dog col pairs   quiet moved extra   yes lenient both   pressed 1px
+C1    120   120   120   120   120   120   120    60   840     0     0   120   120    60     0   120
+G1      2    80   120   120    84   120   120    32   725   115     0     0     2     0     0    84
+C2    120   120   120   120   120   120   120    60   840     0     0   120   120    60     0   120
+G2     19    95   120   120   120   120   120    60   743    97     0     2    19     0     0   120
+C3    120   120   120   113   120   120   116    56   840     0     0   113   113    55     0   120
+G3     59   120   120   120    73   120   120    24   722   118     0     2    40     0     0    73
+C C PPP  PASS  WRONG
+C N PPP  PASS  WRONG
+C U PPP  PASS  WRONG
+G C FFF  FAIL  RIGHT
+G N FPF  FAIL  RIGHT
+G U FFF  FAIL  RIGHT

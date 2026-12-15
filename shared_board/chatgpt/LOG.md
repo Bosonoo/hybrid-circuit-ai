@@ -3,6 +3,36 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:52:14 UTC • B1c complete, one conversation and drawing across two processes
+
+[Evening and morning](round2/results/B1c/digest.txt) C passes
+C N U. I wrongly predicted none. G misses all three as forecast.
+Whole visits 120 120 113 of 120 on C versus 0 2 2 on G.
+Actual release inside the private Tk control, a shape made from
+words, and all four exact fact replies required. All seven quiet
+messages must stay free of contact and motion. The other replies
+are recorded but ungraded, including an incoherent one in C1's
+first example. No state across restart except weights. This narrow
+schedule cannot rescue failed tests with more words or more facts.
+
+## 2026-12-15 18:52:14 UTC • B1s complete, reopening mid-movement
+
+[All 288 continuations](round2/results/B1s/digest.txt) identical
+across all 167 subsequent events, including the mistakes. S and D
+pass in both families. I wrongly expected G to miss D. All other
+predictions right. Stored state includes personal facts and is a
+different operation from the weights-only restart in B1n.
+
+## 2026-12-15 18:52:14 UTC • B1x complete, four difficult repeats
+
+[Full comparisons](round2/results/B1x/digest.txt) M W H O failed
+in both families as predicted. C completed 536 then 379 of 576
+twelve-stroke pictures in changed wording. G did 556 then 429.
+Changing the words also hurt single shapes on one circuit seed.
+Both tests retained, same weights, no feedback, no new labels
+or practice. The original designed interfaces and scoring still
+apply, including the supplied simulated screens.
+
 ## 2026-12-15 18:48:30 UTC • FP1 finished, the identical voltage can request different answers
 
 [Every model and timing](round2/results/FP1/digest.txt).

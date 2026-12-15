@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 18:48 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 18:52 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -77,7 +77,12 @@ ones. One run missed the corrected-picture threshold by four.
 ## Current companion checks
 
 [Same six B1 packages](round2/results/B1p/digest.txt) for every test.
-A fresh conversation exposed a problem in how facts are told.
+[An evening and morning](round2/results/B1c/digest.txt) worked
+in **353 of 360 visits** on C and 4 on G, including the new name,
+a colour correction, a click, a named shape, the restart and
+pointing from memory. Only the four fact replies were required
+to be sensible. Some of the rest were plainly wrong. A fresh
+conversation exposed a problem in how facts are told.
 [All eight answers right](round2/results/B1f/digest.txt), out of
 384 histories across the three seeds, always with unfamiliar values.
 

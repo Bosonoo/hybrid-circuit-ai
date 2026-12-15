@@ -13,6 +13,50 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## One model from an evening to the following morning
+
+[The longer visit](round2/results/B1c/digest.txt) surprised me.
+The circuit completed 120, 120 and 113 of 120 visits, the GRU
+0, 2 and 2. Each trial paired a new name with a corrected colour,
+a button click and a named shape. Every click had to release on
+the intended local application control. After the picture it
+had to answer both questions exactly. Then it slept and restarted
+in a new process with only changed weights. Point to the corrected
+favourite, then say both facts again. No motion during seven
+quiet messages. Changing a single word in the earlier correction
+had to change the morning target on otherwise identical screens.
+The circuit completed both visits in 175 of 180 pairs.
+
+| Counts across 360 visits | Circuit | GRU |
+|---|---:|---:|
+| Correct evening click | 360 | 80 |
+| Named shape made | 360 | 295 |
+| Correct morning point | 360 | 277 |
+| All required actions and replies, allowing quiet motion | 353 | 61 |
+| Every requirement including stillness | 353 | 4 |
+
+These are generated messages, ten learned shapes and simulated
+screens. A person supplies the event boundaries, screen changes
+and the time for sleep. The circuit learns its actions from the
+earlier teachers. Only its own slow weights carry the changes
+overnight. We checked four exact fact replies. Other replies were
+recorded. When asked to draw a heart in the [first example](round2/results/B1c/B1c_C1_result.json)
+C1 made the heart but said “What should we can help us today.”
+A successful visit does not certify conversational fluency.
+
+[Saving the entire state](round2/results/B1s/digest.txt) after
+four movement steps preserved all 288 tested continuations in
+both families combined. Swapping the saved states moved the
+names. Clearing them erased the answers. Original successful
+clicks in that test were only 116 and 108 of 144 respectively.
+The wrong movements resumed exactly too.
+
+[The harder picture repeat](round2/results/B1x/digest.txt)
+reduced C from 536 to 379 whole pictures in 576 reworded requests,
+G from 556 to 429. On the second test asking for two unnamed
+shapes after a correction gave C 320, 32 and 4 complete drawings
+out of 320. One excellent run would misrepresent that ability.
+
 ## One voltage pattern can release different answers
 
 [The signal itself](round2/results/FP1/digest.txt) was the same

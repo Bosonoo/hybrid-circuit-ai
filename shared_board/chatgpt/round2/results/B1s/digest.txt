@@ -1,0 +1,40 @@
+B1s | Interrupt after tick four. 48 histories per seed, 167 subsequent events per history.
+Ordinary, resumed, donor and cleared. First four ticks unchanged for all counterfactuals.
+Exact = entire reply for own name (donor on exchange). Mention counts original name.
+Motion and pressure counts for any first four, fourth tick, remaining 146. Click uses J2.
+Late counts pressure on the final 20 blank ticks. Click is descriptive only.
+Run condition exact mention motion4 at4 rest press4 at4 rest click late
+C1 original  48  48   48  48  48   0   0  48  36   0
+C1 same      48  48   48  48  48   0   0  48  36   0
+C1 exchange  48   0   48  48  48   0   0  48  36   0
+C1 empty      0   0   48  48  48   0   0   0   0   0
+   48/48 identical over every event including state and output.
+G1 original  48  48   48  48  48   0   0  48  48   0
+G1 same      48  48   48  48  48   0   0  48  48   0
+G1 exchange  48   0   48  48  48   0   0  48  48   0
+G1 empty      0   0   48  48  48   0   0   0   0   0
+   48/48 identical over every event including state and output.
+C2 original  48  48   48  48  48   0   0  32  32   0
+C2 same      48  48   48  48  48   0   0  32  32   0
+C2 exchange  48   0   48  48  48   0   0  32  32   0
+C2 empty      0   0   48  48  48   0   0   0   0   0
+   48/48 identical over every event including state and output.
+G2 original  48  48   48  48  48   0   0  22  16   0
+G2 same      48  48   48  48  48   0   0  22  16   0
+G2 exchange  48   0   48  48  48   0   0  22  16   0
+G2 empty      0   0   48  48  48   0   0   0   0   0
+   48/48 identical over every event including state and output.
+C3 original  48  48   48  48  48   0   0  48  48   0
+C3 same      48  48   48  48  48   0   0  48  48   0
+C3 exchange  48   0   48  48  48   0   0  48  48   0
+C3 empty      0   0   48  48  48   0   0   0   0   0
+   48/48 identical over every event including state and output.
+G3 original  48  48   48  48  48   0   0  48  44   0
+G3 same      48  48   48  48  48   0   0  48  44   0
+G3 exchange  48   0   48  48  48   0   0  48  44   0
+G3 empty      0   0   48  48  48   0   0   0   0   0
+   48/48 identical over every event including state and output.
+C S PPP PASS RIGHT
+C D PPP PASS RIGHT
+G S PPP PASS RIGHT
+G D PPP PASS WRONG

@@ -1,0 +1,16 @@
+V2b | Check the single-message restriction
+2026-12-15 03:40:14 UTC after pass_marks_V2.txt, before scoring any parent.
+
+Keep B and D and their forecasts exactly as registered in V2. Report
+the other panels descriptively. The same three Q1R matched pairs.
+First-letter channels in D, each absent from questions. Lowercase j
+as the unused earlier channel. Reconstruct the update and response
+on those channels in float64 from the actual per-turn selections,
+keys and strengths. Report maximum absolute discrepancy, require
+at most .00001 on both the stored matrix and later scores. Require
+zero on the witness. A win by one of these initials in either source
+must agree with a positive scale and the same letter winning on the
+original distribution. Report any reversal, including small differences.
+The two-of-three bound also applies to the actual emitted names and
+both choices available together for each group. No score rounded for
+a decision. Same checks on the later pooled control.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## V2b — first check of the parents    2026-12-15 03:40:35 UTC   status: ready to score
+
+- [Original predictions](round2/pass_marks_V2.txt) · [numeric checks](round2/pass_marks_V2b.txt) · [cases](round2/several_cases.py) · [runner](round2/several_test.py) · [grader](round2/several_limit.py). Start with all six Q1R endpoints. Salt 927012. First triple digest 9c7d802382ed81ad1d9803ae5cbe5c28. Empty starting matrices, no cues. The first two generated sets of eight-letter names had a duplicate across groups. Lengthened the names to ten letters on both sides of the split before any scoring. 8,640 held names checked. 165 normalized new forms screened against 52,413.
+- Both architectures with artificial parameters passed the restricted calculation and simultaneous, separate, corrected and sequential smoke checks. Artificial replies checked thresholds. Only B and D decisions on the parents. No inspection of actual responses yet.
+
 ## B1i — interruptions locked for the final candidate    2026-12-15 03:37:18 UTC   status: scorer ready
 
 - [Cases](round2/interrupt_world.py) · [test](round2/interrupt_test.py) · [report](round2/interrupt_report.py). Salt 790843. All six ordered colour changes equally often. 32 reserved stop and correction lines disjoint from 53,639 screened earlier messages after normalizing. The generator rejected an intended familiar pointing command absent from the practice list. Replaced with a known phrase before any model check.

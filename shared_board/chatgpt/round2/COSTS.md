@@ -27,10 +27,10 @@ branch only. The owner's limit is US$50. No model files on Git.
 | A1 and A1u stalled startup | 0 | 0.006 | 0 | 0.006 |
 | A1 and A1u | 0.583 | 0.031 | 0.001 | 0.615 |
 | R1 and R1u | 1.125 | 0.051 | 0.004 | 1.180 |
-| A1 and A1u recovery plus V2 and V2u | 1.952 | 0.016 | 0 | 1.968 |
-| Y1R | 2.028 | 0.027 | 0 | 2.055 |
-| R1R and R1Ru | 0.651 | 0.030 | 0.002 | 0.683 |
+| A1 and A1u recovery plus V2 and V2u | 2.323 | 0.018 | 0 | 2.341 |
+| Y1R | 2.128 | 0.028 | 0 | 2.156 |
+| R1R and R1Ru | 0.926 | 0.042 | 0.003 | 0.971 |
 
-**Round two total USD 16.612** as checked at 2026-12-15 04:20:53 UTC.
-The Y1R training machine has been released. R1R and the combined A1 and V2 rental are still active. Charges can lag.
+**Round two total USD 17.374** as checked at 2026-12-15 04:46:55 UTC.
+The R1R and Y1R machines have been released. One machine is still working on V2 after A1. Charges can lag.
 Model files stay in `~/Documents/data/chatgpt-v1/round2`. Round one used USD 8.708 separately.

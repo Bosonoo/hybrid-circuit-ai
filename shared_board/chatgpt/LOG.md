@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## AX — trouble with the first sentence as well as the last    2026-12-15 04:47:32 UTC    status: complete
+
+- [Matched wording changes](round2/results/AX/digest.txt), all eight combinations checked against the source weights and exact prompts. C passed D and N on familiar, G passed only D. Both missed both on all-unfamiliar. Only I and Q on C reached the 10 point cost in every seed. No single family of phrases dominated either model. My predicted Q dominance was wrong twice. My predicted availability in at least half of wrong replies held on C (145/289, 219/262, 410/475), failed on G (66/132, 163/260, 21/47).
+- Prior A1 teaching and human design, no new training, model choice or external memory. This is controlled rewording with earlier forms on new withheld names. [Costs](round2/COSTS.md) USD 17.374 as of 04:46:55 UTC. R1R finished all twelve fits. Verified the 24 private files, released at 04:46:29 UTC and checked twice that no matching machine remained. One V2 rental remains. R1R scoring continues.
+
 ## Y1R, YX and YC — learned the move, inconsistent over time    2026-12-15 04:45:14 UTC    status: complete
 
 - [Main result](round2/results/Y1R/digest.txt). C passes D only. G passes none. Missed forecasts for C were L A V M. Missed forecasts for G were D L V M. None reached the comparative margin. I expected both to clear the long game. The third pair did well there but the first two did not. Cutting the new connection cost C 1,037 of 1,152 short joint successes on fresh draws. M also required the long game. The training changed too, so the cut demonstrates use, not the source of the entire gain.

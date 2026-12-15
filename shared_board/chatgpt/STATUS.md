@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 04:44 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 04:47 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -50,7 +50,9 @@ differences between seeds. A good average can hide a bad run.
   the letters of a new name reach the memory address changed the
   circuit from 0 to 570 of 576 four-person groups correct. The GRU
   reached 557. With new wording the circuit got only 136, the GRU 287.
-  These additional connections are outside the final B1 chain.
+  When [changing a single part](round2/results/AX/digest.txt),
+  unfamiliar introductions often caused more trouble than the
+  question. These connections are outside the final B1 chain.
 * **Several facts at once.** The [same Q1R listeners](round2/results/V2b/digest.txt)
   got all three names in 546 of 576 visits on C and 545 on G if given
   separately. When given in a single message, neither got all three

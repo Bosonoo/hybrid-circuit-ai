@@ -1,0 +1,81 @@
+AX | Matched rewording. 1 unfamiliar, 0 familiar. I C Q in that order.
+Known exact and available /768, groups /192, corrected /192, stale /192,
+unknown /192, invented /192, no end, movement and ink /960. D N criteria.
+C1 000  766 766 190 192   0 192   0   0   0   0    P P
+C1 001  619 707 127 152   0 187   5   0   0   0    F P
+C1 010  721 766 145 147  40 192   0   0   0   0    F P
+C1 011  580 705  93 113  35 187   5   0   0   0    F P
+C1 100  645 680  99 187   0 192   0   0   0   0    F P
+C1 101  512 630  64 150   0 188   4   0   0   0    F P
+C1 110  607 678  73 144  36 192   0   0   0   0    F P
+C1 111  479 624  47 115  30 186   6   0   0   0    F P
+G1 000  758 765 182 192   0 183   9   0   0   0    P P
+G1 001  704 732 164 175   0 166  26   0   0   0    P F
+G1 010  715 738 143 152  39 183   9   0   0   0    F P
+G1 011  661 699 123 136  38 165  27   0   0   0    F F
+G1 100  722 760 153 192   0 175  17   0   0   0    P F
+G1 101  677 727 143 175   0 153  39   0   0   0    F F
+G1 110  684 733 124 152  35 174  18   0   0   0    F F
+G1 111  636 702 108 135  35 155  37   0   0   0    F F
+C2 000  759 762 183 192   0 189   3   0   0   0    P P
+C2 001  607 758 145 154   0 179  13   0   0   0    F F
+C2 010  710 746 136 142  35 190   2   0   0   0    F P
+C2 011  561 741 101 109  31 177  15   0   0   0    F F
+C2 100  584 758  62 190   0 191   1   0   0   0    F P
+C2 101  547 745 100 154   0 175  17   0   0   0    F F
+C2 110  556 739  54 145  24 188   4   0   0   0    F P
+C2 111  506 725  69 114  27 174  18   0   0   0    F F
+G2 000  760 764 184 192   0 187   5   0   0   0    P P
+G2 001  730 764 159 188   0 190   2   0   0   0    P P
+G2 010  723 728 151 155  36 187   5   0   0   0    F P
+G2 011  688 728 126 147  34 189   3   0   0   0    F P
+G2 100  623 707  81 192   0 174  18   0   0   0    F F
+G2 101  564 707  64 185   0 181  11   0   0   0    F F
+G2 110  591 670  68 150  23 172  20   0   0   0    F F
+G2 111  508 671  43 127  22 180  12   0   0   0    F F
+C3 000  764 767 188 192   0 190   2   0   0   0    P P
+C3 001  598 767 139 151   0 187   5   0   0   0    F P
+C3 010  712 715 137 140  47 191   1   0   0   0    F P
+C3 011  554 715 100 107  36 188   4   0   0   0    F P
+C3 100  449 761  16 169   0 192   0   0   0   0    F P
+C3 101  337 758  14 126   0 188   4   0   0   0    F P
+C3 110  408 709  19 120  34 192   0   0   0   0    F P
+C3 111  293 703  12  85  27 188   4   0   0   0    F P
+G3 000  754 765 178 192   0 174  18   0   1   0    P F
+G3 001  755 765 179 192   0 173  19   0   0   0    P F
+G3 010  729 743 159 170  22 172  20   0   1   0    F F
+G3 011  729 743 159 170  22 172  20   0   0   0    F F
+G3 100  743 765 167 192   0 175  17   0   2   0    P F
+G3 101  745 765 169 192   0 170  22   0   0   0    P F
+G3 110  718 742 151 170  21 174  18   0   2   0    F F
+G3 111  721 742 153 170  21 170  22   0   0   0    F F
+Mean cost in individual accuracy points over 4 paired backgrounds for I C Q.
+Final fraction is correct spelling among errors on 111.
+C1  14.42   5.05  17.87    145/289
+G1   3.87   5.37   6.54    66/132
+C2  14.45   5.34  12.63    219/262
+G2  20.02   5.44   6.74    163/260
+C3  37.14   5.89  17.94    410/475
+G3   1.30   3.26  -0.20    21/47
+C D0 PPP PASS RIGHT
+C N0 PPP PASS RIGHT
+C D1 FFF FAIL RIGHT
+C N1 PFP FAIL RIGHT
+C I PPP PASS
+C topI FFP FAIL
+C C FFF FAIL
+C topC FFF FAIL
+C Q PPP PASS
+C topQ FFF FAIL WRONG
+C available PPP PASS RIGHT
+G D0 PPP PASS RIGHT
+G N0 PPF FAIL RIGHT
+G D1 FFF FAIL RIGHT
+G N1 FFF FAIL RIGHT
+G I FPF FAIL
+G topI FPF FAIL
+G C FFF FAIL
+G topC FFF FAIL
+G Q FFF FAIL
+G topQ FFF FAIL WRONG
+G available PPF FAIL WRONG

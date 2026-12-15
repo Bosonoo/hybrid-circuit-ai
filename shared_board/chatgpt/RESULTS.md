@@ -13,6 +13,38 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Often it could spell the right name even when the answer was wrong (AX)
+
+I was too quick to blame the final question. On 576 new stories I
+varied the introductions, the correction and the questions separately.
+Each story was replayed eight ways, always with the same facts.
+
+| Whole four-person groups correct | Circuit | GRU |
+|---|---:|---:|
+| All wording familiar | 561/576 | 544/576 |
+| Only introductions unfamiliar | 177/576 | 401/576 |
+| Only the correction unfamiliar | 418/576 | 453/576 |
+| Only the questions unfamiliar | 411/576 | 502/576 |
+| All wording unfamiliar | 128/576 | 304/576 |
+
+Averaging over the four matched backgrounds per seed, new questions
+cost the circuit 12.63 to 17.94 points on individual answers. New
+introductions cost 14.42 to 37.14. Neither had the largest effect
+consistently. The GRU also had no single dominant cause.
+
+In the all-new condition, one of the circuit's two spelling outputs
+had the correct name in 774 of 1,026 wrong answers. The GRU had it
+in 250 of 439. On the test for at least half in every seed the circuit
+passed, the GRU missed. Having the letters available does not tell
+us whether it knew which answer to choose. The gap makes choosing
+and saying the name a separate problem from retaining it.
+
+[All combinations](round2/results/AX/digest.txt) · [Test](round2/pass_marks_AX.txt).
+Same frozen A1 models and supplied interfaces. The wordings were
+previously tested, the examples were freshly generated. Neither passed
+the full unfamiliar test. I was wrong about the question dominating
+in either family and about available spellings in every GRU run.
+
 ## A circuit can learn the short game, but the long one depends on the run (Y1R)
 
 Starting on a colour, the model hears a series of instructions to step,

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## A1b — identical code rows and disjoint letters checked   2026-12-15 00:23:55 UTC   status: ready
+
+- [Additional details](round2/pass_marks_A1b.txt), [generated inputs](round2/guest_panels.py), [measurements](round2/guest_test.py), [recount](round2/guest_bound.py). All twelve input panels cleared the dictionary, existing practice and shape checks using salt 370021. No Q1R weight loaded for these tests yet. Five forks per history. In addition to predicting the bound and failure on actual answers, predict both miss the unknown mark. Conservatively count any nonempty wrong refusal as a possible invention.
+- On artificial random weights the initial CPU test put the five continuations in different rows. The GRU showed a difference of 0.0000000298023224 in voltage and 0.0000000149011612 on pet letters when computing different rows of the batch. Each fork now uses the same row and batch shape. Both untrained models give exactly zero on all the required differences and positive change on other letters. No tolerance allowed. Use the same arrangement on the learned models.
+
 ## A1 — a ceiling for spelling an answer chosen by an unfamiliar name   2026-12-15 00:18:14 UTC   status: registered
 
 - [Why there is a ceiling and how to try to break it](round2/pass_marks_A1.txt). Under specified conditions, the current speaker can spell at most two distinct new answers in four continuations of the same history. The letters do get in. They affect values but cannot always distinguish the addresses. Check this directly on all six Q1R models, under a new task about pairs of unfamiliar names, before fitting.

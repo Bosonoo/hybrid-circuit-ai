@@ -1,0 +1,35 @@
+A1b | Pre-training check of the ceiling
+2026-12-15 00:23:01 UTC before loading Q1R weights for this study. See pass_marks_A1.txt for the proof, design, full tests and predictions.
+
+The letter pattern shared by training and exams has eight positions
+(consonant, vowel, consonant, vowel, vowel, consonant, vowel, consonant).
+Reserve half of all names by digest, checking against the parents'
+practice literals and both dictionaries. The four panels each use
+192 groups, with 1,920 distinct names per seed per panel, except
+the longer groups with 3,456 names. All are single alphabetic tokens.
+Seed salt 370021. Output template "The pet is called {v}." with the
+exact case and a final stop. Initial acknowledgement "Okay.".
+No name at all given for person five. Expect "I don't know.".
+Score on one CPU thread. Keep the same 48 histories within each
+batch, changing only the question across five continuations. The
+same number of computation rows and row order prevents arithmetic
+from leaking which question is asked. No answer fed back. Ordinary
+blank screen with 20 simulated ticks after each message. Score all
+six frozen Q1R models, no training. Prediction unchanged.
+
+Report both actual successes and how many exact answers even appear
+among the spelling offers. For each group check maximum differences
+of the input dictionary wires, ordinary selection, learned key,
+update weight, language voltage and offered character scores at the
+pet letters. Each must be zero with no tolerance. Show maximum change
+outside that alphabet. Inspect decoded offers and complete the actual
+rollout on every case, regardless of what the inequality predicts.
+Refusal failures with nonempty text all count conservatively as possible
+inventions. All scans of the task symbols, predicted strings, source,
+responses and dictionary membership are external to inference.
+
+For A1 and its trained control also repeat with the next person's
+literal input only on the added path. The unknown question is
+unchanged. Require identical outputs, movement, contact and every
+resulting state tensor on this control. Until all A1b grades exist
+no fitting of A1. Keep A1b separate from the trained arms.

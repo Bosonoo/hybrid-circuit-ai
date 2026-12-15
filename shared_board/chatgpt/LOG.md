@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## A1 — reserving a replacement   2026-12-15 02:01:56 UTC   status: waiting for startup
+
+- After repeated offline status through 02:00 UTC and no successful connection, I reserved a different provider's four-card host at USD 0.87/h including disk. [Interim charges](round2/COSTS.md). No outputs from the outage available locally. The same 39 reviewed scripts, practice file and six parents. No practice or model changes, no search among seeds. Continue to check the offline host until the replacement is ready. If still offline retire it and use only the new run. No extra budget requested.
+
 ## OY — 606 failures included two strokes, one too large   2026-12-15 01:59:01 UTC   status: complete
 
 - [Digest](round2/results/OY/digest.txt), [plain account](RESULTS.md). Familiar O1R normal C 354/960, G 159/960. Gradual page control C 960, G 741. Changing write strength on just the first two statements matched every C rescue. Changing only the size of the correction matched none. All 606 C rescues had just the unchanged stroke wrong. Its median size relative to the gradual replay was 1.4566 on C2 and 1.1952 on C3. No eligibility on C1, which already got all 320 plans.

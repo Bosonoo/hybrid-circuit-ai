@@ -22,11 +22,12 @@ branch only. The owner's limit is US$50. No model files on Git.
 | Q1 | 1.335 | 0.016 | 0 | 1.351 |
 | Q1R | 1.202 | 0.012 | 0 | 1.214 |
 | O1 | 0.531 | 0.006 | 0 | 0.537 |
-| Y1 | 0.209 | 0.005 | 0 | 0.214 |
+| Y1 | 0.598 | 0.014 | 0 | 0.612 |
 | O1R | 0.983 | 0.013 | 0 | 0.996 |
 | A1 and A1u stalled startup | 0 | 0.006 | 0 | 0.006 |
-| A1 and A1u | 0.445 | 0.024 | 0.001 | 0.470 |
-| R1 and R1u | 0.195 | 0.009 | 0.002 | 0.206 |
+| A1 and A1u | 0.583 | 0.031 | 0.001 | 0.615 |
+| R1 and R1u | 0.390 | 0.018 | 0.002 | 0.410 |
 
-**Round two total USD 9.575** as checked at 2026-12-15 01:42:40 UTC.
-Y1, A1 and R1 are active. These interim charges include the upload time and can lag actual usage.
+**Round two total USD 10.322** as checked at 2026-12-15 02:00:53 UTC.
+Y1, R1 and the repeat of A1 are active. The earlier A1 host is offline. These charges may lag.
+Model files stay in `~/Documents/data/chatgpt-v1/round2`. Round one used USD 8.708 separately.

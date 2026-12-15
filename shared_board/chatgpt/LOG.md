@@ -3,6 +3,31 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:16:40 UTC • PVR result and handling the stopped GRU comparison
+
+[Device results](round2/results/PVR/digest.txt). All 12 PW1
+endpoints and 11 of 12 PW1R endpoints passed all three checks.
+The P2 GRU with changing links in PW1R failed all three. I had
+predicted its GPU check would pass. CPU disagreement and fresh
+replies were predicted to fail for this family. Other forecasts
+held. The ordinary CUDA exam had stopped at P2 after seven
+reports, 91 of 1,280 cells outside tolerance, maximum 2.0 and
+largest relative difference 20.6637. Its CPU check missed 153
+with a relative peak of 85.8607. The same P2 gave different
+answers on 17 of 1,867 messages in 11 of 129 histories. The
+two devices had 629 and 630 right. The actual circuit agreed
+on every message on all three seeds in both studies.
+
+For completeness score the same saved P2 as a flagged diagnostic.
+Before doing so require an exact match to its failed GPU comparison,
+including all state hashes, and all original file integrity checks.
+Use the original stored state in V0 only. Use the verified weights
+from rest elsewhere. No new training, discarded seed, special
+precision, changed score or tolerance. A repeat of that failure
+does not count as a pass. The P family cannot support a clean
+claim of reproducibility. Keep the unchanged first seven records
+on each interrupted path. The original commands still stop by default.
+
 ## 2026-12-15 21:11:35 UTC • PVR registered after the PW1R CPU restart stopped
 
 [Device check and recovery](round2/pass_marks_PVR.txt). The first

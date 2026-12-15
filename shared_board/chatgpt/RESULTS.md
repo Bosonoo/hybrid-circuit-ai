@@ -19,7 +19,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-176 rows including controls, repeats, engineering checks and both rounds.
+178 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -41,7 +41,7 @@ archive rows read their linked JSON directly.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [PVR](round2/pass_marks_PVR.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
 
 ### First round with the original speaker
 
@@ -273,8 +273,20 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) ·
 | [DPT](round2/results/DPT/digest.txt#L10) · [plan](round2/pass_marks_DPT.txt) | [Located the first wrong step in DW1](round2/first_error.py) | First error at a turn or end after 12 messages /128 | C 70 · 54 · 61<br>G 38 · 62 · 34 | Both families often missed a turn or stop despite correct words. |
 | [DPT DW1R](round2/results/DPT/digest.txt#L60) · [plan](round2/pass_marks_DPT.txt) | [Located the first wrong step in DW1R](round2/first_error.py) | First error at a turn or end after 12 messages /128 | C 0 · 0 · 30<br>G 67 · 0 · 64 | The first leg itself failed too often. |
 | [DPT PW1](round2/results/DPT/digest.txt#L110) · [plan](round2/pass_marks_DPT.txt) | [Located the first wrong step in PW1](round2/first_error.py) | First error at a turn or end after 12 messages /128 | C 83 · 68 · 71<br>F 32 · 65 · 15<br>G 7 · 10 · 112<br>P 22 · 7 · 16 | Where errors started varied across seeds. |
+| [PVR before](round2/results/PVR/digest.txt#L7) · [plan](round2/pass_marks_PVR.txt) | [Replay PW1 on two devices](round2/device_replay.py) | Differing replies /1,867 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | All states and replies agreed within the stated checks. |
+| [PVR](round2/results/PVR/digest.txt#L23) · [plan](round2/pass_marks_PVR.txt) | [Repeat for the local write rule](round2/device_replay.py) | Differing replies /1,867 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 17 · 0 | P2 also missed both training-state checks. All circuit seeds passed. |
 
 <!-- last line of seed index -->
+
+## Can the pulse models repeat their answers on a different device?
+
+[Device comparison](round2/PULSE_WORLD.md#pvr-the-two-stopped-pw1r-reads).
+Twenty-three of 24 repeat the final training state within tolerance
+on CPU and GPU. Every one of those 23 also gives identical replies
+to 1,867 messages on both devices. PW1R P2, a GRU with changing
+links, fails both checks and changes 17 replies across 11 histories.
+I expected the GPU check to pass and was wrong. All circuit runs
+passed. This measures repeatability. A wrong reply can also repeat.
 
 ## The right words and first step can still produce the wrong shape
 

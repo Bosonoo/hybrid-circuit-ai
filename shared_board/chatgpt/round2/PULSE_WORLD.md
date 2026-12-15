@@ -234,6 +234,63 @@ the counts from both the ordinary and flat versions. Flat sets
 each local multiplier to one. The two answers cannot change one
 another. Flat is strictly an offline test of trained reliance.
 
+## PVR. The two stopped PW1R reads
+
+[Before seeing the other scores](pass_marks_PVR.txt) · [Evidence](results/PVR/digest.txt)
+· [Compare both devices](device_replay.py) · [Restore without overwriting a record](replay_evening.py)
+
+Each evaluation first checks the weights, training record, final
+input batch and archived end state. Then it recomputes that state.
+The original CPU evening command and CUDA exam above each stopped
+at P2 after the first seven runs, in that second check. Repeating
+`pulse_local_exam.py evening P2` also stopped. Default commands
+retain this check. Both apply the original single precision tolerance
+of 0.0015 plus 0.004 times the magnitude of the recomputed number.
+
+P2 is the GRU control with temporary links in PW1R. Of 16 final
+practice histories, replay missed 13 on CUDA and 14 on CPU.
+Of 1,280 cells and 102,400 connections, CUDA missed 91 and 25,555.
+CPU missed 153 and 40,983. The largest cell error was 2 on both.
+On 129 conversations starting from rest, the devices differed on
+17 out of 1,867 replies and 82 final states. CPU got 629 replies
+right and GPU 630. These are the same 129 tests used for restart,
+including 10 named and 5 recalled held pictures among the generated
+questions. All other 23 models in the comparison passed all three
+checks. The forecast of a GPU pass for P was wrong.
+
+To reproduce the interrupted measurements after the two stops,
+use the following commands. They require private weights and a
+copy of the archived outputs. Run the independent public check
+with `python -I -B audit.py PVR` alone. The export compares any
+existing record exactly, including the hashes from both devices.
+A different device can produce different hashes.
+
+```sh
+python -I -B device_replay.py --export
+python -I -B audit.py PVR
+export PVR_RECORDED=PW1R_P2
+python -I -B replay_evening.py
+python -I -B pulse_local_exam.py morning $runs
+python -I -B pulse_local_exam.py exam P2 C3 F3 G3 P3
+python -I -B pulse_local_exam.py extra $runs
+python -I -B pulse_local_report.py --export
+python -I -B audit.py PW1R
+```
+
+The opt-in applies only to this particular P2 failure on CUDA.
+It requires all training and state hashes and exactly the same
+failed comparison for every row and both state components. The
+archived final state is used only in the V0 comparison. The
+evening process checks on CUDA, moves the weights to CPU, checks
+the hash again and starts at rest. Its first seven evening records
+and snapshots must match before it can save the missing five.
+The morning process starts from disk. The affected GRU result is
+diagnostic only throughout, even if a separate score passes.
+Keep the same flag for the remaining PW1R measurements on this
+hardware, then run `unset PVR_RECORDED`. No such flag applies to
+other training runs or other checks. No score changes the failed
+replay into a success.
+
 ## PWE. What did a connection remember?
 
 [Pass marks](pass_marks_PWE.txt). Start with a dog, a cat and a

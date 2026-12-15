@@ -270,8 +270,9 @@ Script and flags are the following two columns.
   A and B denote different orders of the same examples. Both
   groups start from the original untrained PW1 tensors.
 
-PW1R and BN1 are shown as scheduled until their receipts are in
-the ledger. The exact software for a failed CP1R launch is
+PW1R has [two stopped reads and one failed control](PULSE_WORLD.md#pvr-the-two-stopped-pw1r-reads).
+They are included along with the diagnostic commands. BN1 has
+a separate ledger entry once its run has finished. The exact software for a failed CP1R launch is
 linked [below](#cp1r-failed-startup).
 
 ## Later diagnostics

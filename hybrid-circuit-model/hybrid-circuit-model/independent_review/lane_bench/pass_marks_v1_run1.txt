@@ -112,3 +112,19 @@ COST
 The new machine costs USD 0.501 an hour. Seven and a half hours of marked runs is about USD 3.80; with set-up,
 timing and the rate search, about USD 4.50. The machine's ceiling is USD 20 in all (the owner's word), about 39
 hours; the link-memory test (CL6) and a revision share what is left. Nothing else is rented.
+
+NOTE 1 (4:26 pm Sydney time, 05:26 UTC, 15 December; no marked run has started): THE PACE, THE LENGTH AND THE RATE
+The new machine's selftests passed at 05:07 and 05:19 UTC (desk_world, circuit_lang3 on the card, circuit_v1,
+circuit_v1_long). The network: 5,004,731 trained numbers, 392 cells a layer.
+Timing, 100 updates, three side by side (05:19:01 to 05:20:44 UTC): 64 readers x 256 characters 0.466 s an update
+each; 16 x 1,024 0.455 to 0.462 s. Each run took 6.69 GB of the card's 32.6 at most, and with three running the
+card showed 99% in use, so a fourth run would slow all of them.
+The length, by the rule above: seven and a half hours is 27,000 s; the tests at the end and the small looks on the
+way take about five minutes; 26,700 s at 0.466 s is 57,296 updates, so 28,000 a stage, 56,000 in all (about 7.3
+hours; 917 million characters a seed, 9.3 times CL3's practice). Plan: 28000x64x256,28000x64x256, the second stage
+taking 16x1024 from next_stage.txt if CL4 says so by the rule above. Stage 2 starts about 3.6 hours after the start.
+The rate (seed 7, 600 updates of this plan, three side by side, 05:21:13 to 05:25:58 UTC), practice bits a character
+over updates 501-600: 0.2391 at 0.05, 0.2309 at 0.125, 0.2670 at 0.3125. The middle rate is best, so there is no
+further search: the marked runs start at 0.125, the rate CL3 used at a million numbers.
+Cost of the marked runs: about 7.3 hours at USD 0.501, USD 3.70. Used so far on this machine: about half an hour.
+Everything else stands. The marked runs start now: bash vast_v1_15_dec.sh go 0.125 28000x64x256,28000x64x256

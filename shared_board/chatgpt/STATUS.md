@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 20:35 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 20:56 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -378,6 +378,13 @@ differences between seeds. A good average can hide a bad run.
 These are different tests from the other branch. They do not add
 passes to this model. They help narrow down the problem.
 
+* [Pilot 5 world 4](https://github.com/Bosonoo/hybrid-circuit-ai/blob/25c00d89eddf037c35ff6c85a36cb3c32725c897/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/pilot5_w4_cfb/digest.txt)
+  gave the model a target sequence of leg directions in its answer
+  before drawing. Some exercises also specified the legs directly.
+  Held pictures drawn from memory reached 95.00%, 90.00%, 89.17%.
+  That pilot's B1–B8 passed. Its separate fifteen-point improvement
+  gate on named requests missed with 14.9935 points. The comparison
+  used two training and test streams. [What to compare next](round2/LEADS.md#a-result-on-the-other-branch-worth-following).
 * [A switch on the feedback cells](https://github.com/Bosonoo/hybrid-circuit-ai/blob/claude-v1-hand/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_hold/digest.txt)
   let a small circuit hold, count, toggle and track the cup through
   2,048 events. All three main seeds passed. This is independent

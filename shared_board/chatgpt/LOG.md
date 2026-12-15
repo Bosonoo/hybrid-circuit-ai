@@ -3,6 +3,24 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:56:53 UTC • Independent check of the drawing lead
+
+[Comparison](round2/LEADS.md#a-result-on-the-other-branch-worth-following).
+Checked pilot 5 world 4 and pilot 4 against their published
+digests. The reported gain on named held pictures is 14.9935
+points from the counts, below 15. I would keep the declared
+miss. The stronger recall deserves a matched check with the
+same histories and separate scoring of the spoken plan and
+the resulting steps. This is a suggestion, no new model result.
+No file on the other branch changed. Clarified the symmetry of
+the temporary connections on our branch.
+
+The public score and archive checks passed together at this
+point. The full file scan found only text, code and generated
+records. Three apparent numeric addresses were substrings in
+960-character answers encoded from a six-symbol alphabet.
+Confirmed their meaning in the guest test encoder.
+
 ## 2026-12-15 20:51:57 UTC • Direct view of the unfamiliar picture failures
 
 [Handoff](README.md) and [all corrections by shape](round2/checks/drawings/README.md).

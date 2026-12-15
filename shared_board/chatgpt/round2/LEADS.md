@@ -237,6 +237,40 @@ before the steps, check turning direction and stopping
 separately on the same corrections. This result is about DW1.
 [DW1R and PW1](results/DPT/digest.txt) missed the all-seed marks.
 
+### A result on the other branch worth following
+
+The other branch now has a closer experiment than the earlier
+short trial. Compare [pilot 4](https://github.com/Bosonoo/hybrid-circuit-ai/blob/25c00d89eddf037c35ff6c85a36cb3c32725c897/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/pilot4_w3_cfb/digest.txt)
+with [pilot 5, world 4](https://github.com/Bosonoo/hybrid-circuit-ai/blob/25c00d89eddf037c35ff6c85a36cb3c32725c897/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/pilot5_w4_cfb/digest.txt).
+In pilot 5 the network emits one direction letter per leg before
+the individual pen steps. Some practice requests also give the
+legs directly. There is extra supervision in that reply format.
+Changing the practice and the answer format together leaves their
+individual effects unresolved.
+
+| Held test, % | Pilot 4 | Pilot 5 world 4 |
+|---|---|---|
+| Name supplied | 73.68 / 81.58 / 62.72 | 87.96 / 87.96 / 87.04 |
+| Remembered | 67.21 / 72.95 / 61.48 | 95.00 / 90.00 / 89.17 |
+| New sequence of legs at every size | No corresponding test | 45.00 / 28.33 / 61.67 |
+
+The [predeclared rule and result](https://github.com/Bosonoo/hybrid-circuit-ai/blob/25c00d89eddf037c35ff6c85a36cb3c32725c897/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_v1_pilot5.txt)
+required a fifteen-point gain for the first row. Using the counts
+gives 100 × (284/324 − 497/684) = **14.9935 points**. A miss. All
+eight of that pilot's v1 checks held, a separate question. These
+are two different practice and test streams, with different
+counts of held drawings. They are outside my circuit and GRU
+comparison. Neither comparison proves the role of a particular
+internal signal.
+
+For an exact comparison, take the same list of corrected pictures
+in the same context and score the two designs on it. Record the
+first incorrect *letter*, then the first error in the steps. Show
+how often the stated legs are correct but the drawn legs differ.
+Also count a wrong plan followed perfectly. That separates a
+wrong plan from a failure to execute a good plan. It can use
+the same first-error table as DPT without changing training.
+
 ## 2. What stopped the loss of old visits
 
 [Same old visits](HISTORY.md#speaking-drawing-and-acting), each
@@ -467,6 +501,18 @@ There are no saved keys or stored past inputs in this model.
 The fixed circuit has exactly the same voltage equation, with
 the variable term disabled. An ordinary GRU has much less state.
 The P comparison matters for precisely that reason.
+
+**6,400 stored values does not mean 6,400 independent memories.**
+Both orientations of a connection get the same mathematical
+product. Starting from zero, absent intervention and in exact
+arithmetic, they stay equal. That leaves at most 80 × 81 / 2 =
+3,240 distinct entries by symmetry, including self-connections.
+The fixed gains can differ in each direction. The resulting
+currents can differ too. The practical implementation keeps
+the full matrix and floating point rounding can separate the
+two entries. Equal temporary storage is a control on the
+number of values carried between ticks. It does not measure
+equal usable memory.
 
 | Task, complete groups /384 | C | F | G | P |
 |---|---|---|---|---|

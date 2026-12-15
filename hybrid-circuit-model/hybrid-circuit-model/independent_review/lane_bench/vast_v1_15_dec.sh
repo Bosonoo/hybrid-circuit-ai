@@ -1,7 +1,10 @@
 #!/bin/bash
-# v1's first full-size run on the second rented machine (15 December 2026). Written by Claude (an AI assistant made
-# by Anthropic). Pass marks: pass_marks_v1_run1.txt. Nothing here is a setting of the test: the arm, the size, the
-# plan and the rate are given on the line or read from the pass marks' notes.
+# v1's full-size runs on the second rented machine (15 December 2026). Written by Claude (an AI assistant made by
+# Anthropic). Pass marks: pass_marks_v1_run1.txt and its notes. Nothing here is a setting of a test: the set, the arm,
+# the size, the plan and the rates are given on the line or in the environment, as the pass marks' notes give them.
+# Run 1 is the default (set run1, arm CH). Another run names itself, for example the run with links that remember:
+#   V1_SET=run2 V1_ARM=CFH V1_OWN=0.00032 bash vast_v1_15_dec.sh go 0.125 PLAN
+#   V1_SET=run2 V1_ARM=CFH V1_LR=0.125 bash vast_v1_15_dec.sh rates 0.00032,0.0008,0.002 PLAN   (the bank's own rates)
 # usage, from anywhere:
 #   bash vast_v1_15_dec.sh check                    the selftests of the text, the tests and the long practice
 #   bash vast_v1_15_dec.sh time                     100 updates in each stage's shape, three side by side
@@ -14,9 +17,15 @@ set -u
 cd "$(dirname "$0")"
 PY=/venv/main/bin/python
 W=/workspace
-SET=run1
-ARM=CH
-NUM=5000000
+SET=${V1_SET:-run1}
+ARM=${V1_ARM:-CH}
+NUM=${V1_NUM:-5000000}
+OWN=${V1_OWN:-}                  # arms CF and CFH: the starting rate of the bank's own numbers
+LR=${V1_LR:-0.125}               # the circuit's starting rate, for the timing runs and for a search of the bank's own rate
+OWNARG=""
+[ -n "$OWN" ] && OWNARG="--own $OWN"
+BANKED=""
+case "$ARM" in CF|CFH) BANKED=1;; esac
 stamp() { date -u +"%Y-%m-%d %H:%M:%S UTC"; }
 case "${1:-}" in
 check)
@@ -28,22 +37,26 @@ time)
   for shape in 64x256 16x1024; do
     echo "$(stamp) timing $shape, three side by side"
     for s in 7 8 9; do
-      $PY -I -B -u circuit_v1_long.py run --set $SET --arm $ARM --seed $s --lr 0.125 --numbers $NUM \
-        --plan 12000x$shape --tag time$shape --stop 100 > $W/v1_time_${shape}_s$s.log 2>&1 &
+      $PY -I -B -u circuit_v1_long.py run --set $SET --arm $ARM --seed $s --lr $LR $OWNARG --numbers $NUM \
+        --plan 12000x$shape --tag time$shape --stop 100 > $W/v1_time_${SET}_${shape}_s$s.log 2>&1 &
     done
     wait
-    tail -q -n 1 $W/v1_time_${shape}_s?.log
+    tail -q -n 1 $W/v1_time_${SET}_${shape}_s?.log
   done
   echo "$(stamp) timing ended"
   ;;
 rates)
   echo "$(stamp) rate search: rates $2, plan $3"
-  $PY -I -B -u circuit_v1_long.py rates --set $SET --arm $ARM --numbers $NUM --plan "$3" --lrs "$2"
+  if [ -n "$BANKED" ]; then
+    $PY -I -B -u circuit_v1_long.py rates --set $SET --arm $ARM --numbers $NUM --plan "$3" --lrs "$2" --lr $LR
+  else
+    $PY -I -B -u circuit_v1_long.py rates --set $SET --arm $ARM --numbers $NUM --plan "$3" --lrs "$2"
+  fi
   echo "$(stamp) rate search ended"
   ;;
 go)
-  echo "$(stamp) the marked runs: rate $2, plan $3"
-  $PY -I -B -u circuit_v1_long.py all --set $SET --arm $ARM --lr "$2" --numbers $NUM --plan "$3" --seeds 1,2,3
+  echo "$(stamp) the marked runs of set $SET, arm $ARM: rate $2${OWN:+, bank rate $OWN}, plan $3"
+  $PY -I -B -u circuit_v1_long.py all --set $SET --arm $ARM --lr "$2" $OWNARG --numbers $NUM --plan "$3" --seeds 1,2,3
   echo "$(stamp) the marked runs ended"
   ;;
 status)

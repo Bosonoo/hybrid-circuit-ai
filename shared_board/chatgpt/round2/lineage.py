@@ -37,7 +37,8 @@ def pair(name,source,tag,steps,frozen,family,published=False):
     from spatial_model import Spatial
     from compose_model import Joined
     from contact_model import Mouse
-    model = dict(alias=Blended if tag=="Q1R" else Relational,layout=Spatial,joined=Joined,mouse=Mouse)[family]
+    from tap_model import Writing
+    model = dict(writing=Writing,alias=Blended if tag=="Q1R" else Relational,layout=Spatial,joined=Joined,mouse=Mouse)[family]
     c = Spoken(load_json(WORK/"practice.json"))
     net = model(name[0],c,int(name[1]))
     net.load_state_dict(current,strict=True)
@@ -45,13 +46,18 @@ def pair(name,source,tag,steps,frozen,family,published=False):
     old = earlier["state"]
     if family=="mouse" and "pressure.contact.bias" not in previous:
         old += net.pressure.r+9
+    if family=="writing" and "taps.level.bias" not in previous:
+        from lessons import W,L
+        from tap_model import SHARED
+        from pulse import BANKS,KEYS
+        old += BANKS*6*KEYS**2+W*(L+net.taps.w)+SHARED
     assert sum(x.numel() for x in net.start(1))==meta["state"]==old
     names = {k:p.numel() for k,p in net.named_parameters()}
     if frozen=="parent":
         free = {k for k in names if k.startswith("layout.")}
         assert all(k in previous or k.startswith("layout.") for k in current)
-    elif frozen=="pressure":
-        free = {k for k in names if k.startswith("pressure.")}
+    elif frozen in ("pressure","taps"):
+        free = {k for k in names if k.startswith(frozen+".")}
         assert set(current)==set(previous)|free
     elif frozen in ("social","route","combine"):
         fixed = FROZEN+(("layout.",) if frozen!="social" else ())
@@ -66,7 +72,8 @@ def pair(name,source,tag,steps,frozen,family,published=False):
     assert all(torch.equal(current[k],v) for k,v in previous.items() if k not in free)
     if published:
         folder = "Z1" if tag=="Z1u" else tag
-        for k in ("social","alias","sequence","retention","language","memory","pictures","follow"):
+        common = ("social","alias","sequence","retention","language","memory","pictures","follow")
+        for k in (("tap",) if family=="writing" else common):
             assert load_json(HERE/"results"/folder/f"{tag}_{name}_{k}_result.json")["meta"]==meta
     print(name,"finite. Matching endpoint, parent and practice. Frozen tensors checked.",flush=True)
     return meta
@@ -89,8 +96,8 @@ if __name__=="__main__":
     ap.add_argument("--source",required=True)
     ap.add_argument("--tag",required=True)
     ap.add_argument("--steps",required=True,type=int)
-    ap.add_argument("--frozen",choices=("parent","social","route","combine","pressure"),required=True)
-    ap.add_argument("--family",choices=("alias","layout","joined","mouse"),required=True)
+    ap.add_argument("--frozen",choices=("parent","social","route","combine","pressure","taps"),required=True)
+    ap.add_argument("--family",choices=("alias","layout","joined","mouse","writing"),required=True)
     ap.add_argument("--published",action="store_true")
     a = ap.parse_args()
     run(**vars(a))

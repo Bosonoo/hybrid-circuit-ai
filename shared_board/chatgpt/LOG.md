@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## K2 — checked the held names and the local fields    2026-12-15 02:31:00 UTC   status: locked before training
+
+- [Panels](round2/tap_panels.py), [run](round2/tap_test.py), [marks](round2/tap_mark.py), [report](round2/tap_report.py). 192 pairs per seed and panel, with the dog and cat request exchanged. On D each adjacent pair of pairs differs only in the value of the correction. Switch their word matrices immediately before the last request, leaving the other state unchanged. Score the donor's value, the original value and the untouched second pet. For the local-current test require D and a drop of at least 60 points across the 384 requests. Both families predicted to pass that test.
+- Checked 56 reserved forms including both animal words against 42,869 normalized practice forms. A first draft had a statement in common with earlier practice and was replaced before measuring a model. Hash split and explicit exclusion of previous names. Held length 10–12. R includes a consecutive double in each name. Each history has 40 ticks after each statement and 160 after a click or type request. In M, keep the panel visible on the typing turn, count any earlier contacts as failures as well as any extra contact afterwards. The local app applies one character at a time and reports every selected field. No global keyboard or screen action.
+- Verified artificial successes, failures, timing, exact case and duplicates using withdrawn Tk controls. Untrained C and G each agreed with the old state in a 16-case, 440-tick replay. A temporary check script omitted an import in the last threshold check. Added that check to the public script and repeated it successfully. All actual parent and retention checks remain for after B1p. No score yet.
+
 ## K2 — practice and local calculation checks    2026-12-15 02:19:57 UTC   status: recipe
 
 - [Data](round2/tap_book.py), [training](round2/tap_fit.py), [unchanged marks](round2/pass_marks_K2.txt). Random models only. Both devices and both designs passed checks on the teacher, gradients and agreement between the practice calculation and the live event rule. Repeat on the intended parents at the end of J2. No K2 fitting yet.

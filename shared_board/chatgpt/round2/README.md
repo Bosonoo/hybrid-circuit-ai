@@ -578,6 +578,34 @@ python -I -B reply_report.py --export
 python -I -B audit.py R1
 ```
 
+### K2 · From the remembered fact to actual taps
+
+This separate research test waits for B1p. It uses a copy of the last
+daytime weights with the same internal activity sums. The older model
+and its public scores stay frozen. A tap is the model's single highest
+current on each tick, with zero for no action. The observer feeds every
+tap separately into a private Tk field after a click. There is no
+operating-system focus change or keyboard event. The learner gets
+no message about what the field contains.
+
+Run the checks first. Use the actual parent in place of J2 throughout
+if J2 is revised. Use the protected folder for private files as above.
+
+```sh
+python -I -B tap_fixture.py --device cpu
+python -I -B tap_fixture.py --device cuda
+python -I -B tap_fit.py fixture --device cpu
+python -I -B tap_fit.py fixture --device cuda
+python -I -B tap_test.py check --device cpu
+python -I -B tap_fit.py check --source J2 --device cpu
+python -I -B tap_fit.py check --source J2
+python -I -B tap_fit.py C1 G1 C2 G2 C3 G3 --source J2
+python -I -B lineage.py --source J2 --tag K2 --steps 10800 --family writing --frozen taps
+python -I -B tap_test.py C1 G1 C2 G2 C3 G3 --source J2
+python -I -B tap_report.py --export
+python -I -B audit.py K2
+```
+
 Use the published parent records from the same training run for the
 hash checks. Independently trained weights can differ by hardware and
 numeric kernels. When reproducing a training run, regenerate reports

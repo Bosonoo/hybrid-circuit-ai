@@ -13,6 +13,23 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## The circuit knew what picture you asked for
+
+[Ask in two ways from exactly the same state](round2/results/DPX/DW1_digest.txt).
+On eight new combinations in 768 tests the circuit described the
+picture correctly **765** times. It drew it correctly **381** times.
+The GRU got 753 and 451. The first pen step was right all 768 times
+in both. Even among the 387 circuit mistakes, the pen made an
+average of just over ten correct steps before going wrong. The same
+test on familiar combinations gave 5,376 of 5,376 drawings correct
+for the circuit. These are several versions of eight new pictures.
+They test recombination inside a small set of words and movements.
+
+In 385 cases the circuit got the words exactly right and the drawing
+wrong. Repeating the whole description in the drawing request repaired
+103 errors but spoiled 26 successes. A memory that can say what it
+holds can still have trouble turning it into a sequence of movements.
+
 ## One circuit learned the small conversation and drawing world from scratch
 
 [DW1](round2/results/DW1/digest.txt) has one state for the whole visit.

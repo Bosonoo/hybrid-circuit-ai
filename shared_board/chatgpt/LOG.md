@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 07:20:27 UTC • DPX on DW1 complete, words right and pen wrong
+
+[Counts](round2/results/DPX/DW1_digest.txt), [each picture](round2/results/DPX/DW1_detail.txt).
+Both families passed F W E on both delays, missed D L S. My S
+prediction was wrong for both. Same named request, different
+correction, different drawing in 97/768 C and 133/768 G trials on
+held combinations. All 768 first steps right in both. Only 543 C
+and 646 G had the right length and termination from memory. C
+got the exact description but missed the drawing from the very
+same state in 385 of 768, G in 315. The prober supplies the questions
+and sees the target. The model has neither picture labels nor
+drawing rules. Repeat after the one revision as registered.
+
 ## 2026-12-15 07:15:47 UTC • DPX registered, ask for words and pen steps from one state
 
 [Plan and predictions](round2/pass_marks_DPX.txt). Equal weight to

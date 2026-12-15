@@ -1,0 +1,52 @@
+OY | Which part of the gradual update saves the other stroke?
+2026-12-15 01:48:21 UTC after OX. Diagnostics only. No change in inference or further O1 revision.
+
+On OX in familiar language all three yes/no answers were positive.
+In O1R one current t affects TWO quantities. First mix the general
+page after the ordinary editor with the original page in proportion
+t. Then move the result toward a new value, scaling the learned
+update by t. Turning t into a 1 in both places lost the second
+required shape in many cases. Is it the other editor doing useful
+work or excessive strength on an otherwise usable write? Could the
+actual stroke be too big rather than contain no recognisable signal?
+
+All six O1R files. No extra practice, variables or normal inputs.
+Same conditions, help, physical hand, timings, checks on starts,
+coverage and stray strokes, speech and independent recount as OX.
+Same paired examples per seed across C and G. New random salt
+529759 on H and WH, 160 pairs of held shape plans on each. These
+are new draws of a previously tested grammar. Interventions have
+privileged knowledge of the three message positions. No switching
+in the final message, no shape signal supplied to the model.
+  H0   Normal O1R. Verify against a replay without observation.
+  P    Smooth t for all three statements as in OX.
+  K    Smooth only the keep mix with the older editor.
+  W    Smooth only the size of each write.
+  B    Smooth both on the two openings only.
+  E    Smooth both on the correction only.
+  BW   Smooth just the size of writes in the two openings.
+  EW   Smooth just the size of the write in the correction.
+The value, address distribution, timing, spoken response and hand
+rules are not targets of the intervention. Earlier assistance stands.
+
+Primary test H. In each seed with at least 80 P rescues (cases
+complete under P which failed H0), look for >=90% of those same
+rescues under each of K, W, B, E, BW, EW separately. Also require
+no more than 5 points lost from H0 on any seed including others,
+counting individual lost items. At least two eligible seeds needed
+per family. Predict W B BW pass and K E EW fail on both. Report WH
+too, but no extrapolation of this attribution to novel language.
+
+Additional H test. In cases rescued by P where ONLY the untouched
+stroke failed under H0, measure the RMS distance of that stroke's
+contact points from their own mean, H0 divided by P. Two strokes
+required in both and nonzero denominator, any missing measurement
+counts against this test. This measure is insensitive to translation.
+Predict in both C and G at least 75% ratios greater than 1.10 on
+every eligible seed, and >=80 such cases per eligible seed. Report
+median ratio and the corrected member for comparison. A larger radius
+cannot establish that two shapes have identical outlines.
+
+All thresholds fixed before any new observations. Keep orientation
+and coding unchanged from OX. No score from this study will enter a
+training schedule, model file or passed gate of B1.

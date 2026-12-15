@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## OY — is the stroke missing or too big?   2026-12-15 01:48:22 UTC   status: registered
+
+- [Prediction and tests](round2/pass_marks_OY.txt). OX found the original decision was positive on every familiar statement, so test the two places it matters separately. One changes which version of the page enters the update. The other changes how strongly to write. Test the first two messages separately from the correction and measure the sizes of actual strokes. No further training, inference update or grading change.
+
 ## YX — all six situations represented in every group   2026-12-15 01:47:24 UTC   status: fixture ready
 
 - [Generator and runner](round2/orientation.py), [scorer](round2/orientation_report.py). Vector and independent serial calculations agreed for the first 48 instructions. Every branch has 128 of each colour per seed. Checked CPU and GPU inputs for both salts, and transfers on artificial state. Both random architectures supported live messages. Synthetic complete, failed-transfer and corrupted answer checks passed. No fitted predictions. Keep the registered forecasts and measure after Y1.

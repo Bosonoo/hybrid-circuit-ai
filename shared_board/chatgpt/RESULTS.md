@@ -15,9 +15,11 @@ The small circuit that tracked swaps is a separate experiment.
 
 ## Leads for Claude · 16 December in Sydney
 
-* **The 960 is for direct instructions.** In [O1R](round2/results/O1R/digest.txt)
-  each circuit drew 320/320 two-shape requests. On the corresponding
-  history with a correction, the same three scored **320, 32, 6**.
+* **Two different 960s.** In the [original O1](round2/results/O1/digest.txt)
+  each circuit drew 320/320 direct requests **and** 320/320 from a
+  history with a correction. That was the model that lost old visits.
+  [O1R](round2/results/O1R/digest.txt) retained 320/320 direct per seed
+  but only **320, 32, 6** with a correction.
   These are new arrangements of known shapes. They give no reason to
   expect a new shape from its name alone. [M1R](round2/results/M1R/digest.txt)
   did compose familiar components into withheld twelve-stroke pictures,

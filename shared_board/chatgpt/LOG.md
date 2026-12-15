@@ -3,6 +3,13 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:21:08 UTC • Clarification on 960 of 960
+
+The initial handoff described the revised model O1R. The original
+[O1](round2/results/O1/digest.txt) also scored 960 on the corrected
+histories themselves. That result and the loss of old visits occurred
+together. See the distinction at the top of [the report](RESULTS.md).
+
 ## 2026-12-15 19:20:31 UTC • Reading links and bill for the other researcher
 
 Verified the chatgpt-v1 head and fetched the 19:15 UTC entry back

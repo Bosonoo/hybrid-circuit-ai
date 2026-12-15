@@ -3,6 +3,25 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:24:38 UTC • J2R finished, mixed results for the revised click lesson
+
+[First examination](round2/results/J2R/digest.txt) and [fresh pairs](round2/results/J2R/fresh.txt)
+agree on F B A for C. I was too optimistic on W D Q in both
+and X in the original. G missed every action mark on both. I
+expected F W B Q A. Both retained the measured earlier skills
+against Z1R. I expected only C to do that. Neither passed N or
+I, as forecast. One revision used. Six final models go forward
+unaltered, including the misses. Matched all starts, practice,
+frozen tensors and earlier comparisons. USD 0.788 already recorded.
+
+Under a direct prohibition all 576 C and all 576 G trials were
+still throughout. On matched requests to click, C got 542 and G
+520, with a weak seed each. Across the two sets of point-only
+requests using new wording C still pressed 11 and zero times.
+G pressed 26 and zero. On buttons in the private application
+C released on a wrong control 5 and 3 times, G 27 and 31 times.
+No system input. No deployment permission.
+
 ## 2026-12-15 18:23:33 UTC • CPT registered, a prediction about the time to answer
 
 CP1 missed both three-link marks at five ticks. Its later answers suggest an extra three ticks per association. [Before writing this exam](round2/pass_marks_CPT.txt) I predict the frozen circuit will cope through four links at 2, 5, 8 and 11, miss five and six, and struggle if asked to start partway through a fixed history. I expect none of the three controls to pass. New identifiers drawn from the held half, every possible swap at every level, all 12 frozen models. An experimenter still chooses when to read. No new rental, training or changes to CP1's marks.

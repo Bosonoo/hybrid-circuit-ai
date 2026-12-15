@@ -1,0 +1,470 @@
+{
+  "B": {
+    "activity": {
+      "join": 412,
+      "other": 509
+    },
+    "all": {
+      "exact": 19,
+      "n": 512,
+      "sets": 4
+    },
+    "exact": 4287,
+    "finished": 6144,
+    "hand": {
+      "ink": 42,
+      "move": 50,
+      "n": 6144,
+      "no_false_events": 464,
+      "quiet": 6094
+    },
+    "late": {
+      "exact": 233,
+      "n": 512,
+      "sets": 45
+    },
+    "literal": {
+      "bye": 435,
+      "join": 304,
+      "other": 504,
+      "remember": 293,
+      "together": 136
+    },
+    "main": {
+      "exact": 119,
+      "n": 512,
+      "sets": 19
+    },
+    "speech": {
+      "bye": {
+        "exact": 435,
+        "n": 512,
+        "sets": 104
+      },
+      "choice": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "first": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "hello": {
+        "exact": 260,
+        "n": 512,
+        "sets": 65
+      },
+      "join": {
+        "exact": 301,
+        "n": 512,
+        "sets": 61
+      },
+      "options": {
+        "exact": 400,
+        "n": 512,
+        "sets": 98
+      },
+      "other": {
+        "exact": 504,
+        "n": 512,
+        "sets": 122
+      },
+      "remember": {
+        "exact": 291,
+        "n": 512,
+        "sets": 59
+      },
+      "second": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "together": {
+        "exact": 136,
+        "n": 512,
+        "sets": 23
+      },
+      "user": {
+        "exact": 136,
+        "n": 512,
+        "sets": 34
+      },
+      "visitor": {
+        "exact": 288,
+        "n": 512,
+        "sets": 60
+      }
+    },
+    "turns": 6144
+  },
+  "C": {
+    "exact": 54,
+    "finished": 72,
+    "n": 72
+  },
+  "F": {
+    "activity": {
+      "join": 512,
+      "other": 512
+    },
+    "all": {
+      "exact": 512,
+      "n": 512,
+      "sets": 128
+    },
+    "control": {
+      "erase": {
+        "donor": 0,
+        "n": 512,
+        "own": 0
+      },
+      "transfer": {
+        "donor": 512,
+        "n": 512,
+        "own": 0
+      }
+    },
+    "exact": 6144,
+    "finished": 6144,
+    "hand": {
+      "ink": 71,
+      "move": 71,
+      "n": 6144,
+      "no_false_events": 441,
+      "quiet": 6073
+    },
+    "late": {
+      "exact": 512,
+      "n": 512,
+      "sets": 128
+    },
+    "literal": {
+      "bye": 512,
+      "join": 512,
+      "other": 512,
+      "remember": 512,
+      "together": 512
+    },
+    "main": {
+      "exact": 512,
+      "n": 512,
+      "sets": 128
+    },
+    "speech": {
+      "bye": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "choice": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "first": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "hello": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "join": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "options": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "other": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "remember": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "second": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "together": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "user": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "visitor": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      }
+    },
+    "turns": 6144
+  },
+  "L": {
+    "activity": {
+      "join": 512,
+      "other": 512
+    },
+    "all": {
+      "exact": 512,
+      "n": 512,
+      "sets": 128
+    },
+    "exact": 6144,
+    "finished": 6144,
+    "hand": {
+      "ink": 63,
+      "move": 63,
+      "n": 18432,
+      "no_false_events": 449,
+      "quiet": 18369
+    },
+    "late": {
+      "exact": 512,
+      "n": 512,
+      "sets": 128
+    },
+    "literal": {
+      "bye": 512,
+      "join": 512,
+      "other": 512,
+      "remember": 512,
+      "together": 512
+    },
+    "main": {
+      "exact": 512,
+      "n": 512,
+      "sets": 128
+    },
+    "speech": {
+      "bye": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "choice": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "first": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "hello": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "join": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "options": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "other": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "remember": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "second": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "together": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "user": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "visitor": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      }
+    },
+    "turns": 6144
+  },
+  "ended": "2026-12-15 18:03:34 UTC",
+  "inputs": "f950f48f4e7b5c8a27c10508",
+  "meta": {
+    "elapsed": 1116.863,
+    "ended": "2026-12-15 17:43:34 UTC",
+    "milestones": [
+      {
+        "loss": 6.41453288,
+        "step": 300
+      },
+      {
+        "loss": 4.58087484,
+        "step": 600
+      },
+      {
+        "loss": 4.53152913,
+        "step": 900
+      },
+      {
+        "loss": 4.51913778,
+        "step": 1200
+      },
+      {
+        "loss": 4.51325846,
+        "step": 1500
+      },
+      {
+        "loss": 4.4968103,
+        "step": 1800
+      },
+      {
+        "loss": 4.49998413,
+        "step": 2100
+      },
+      {
+        "loss": 4.50064779,
+        "step": 2400
+      },
+      {
+        "loss": 4.49053996,
+        "step": 2700
+      },
+      {
+        "loss": 4.49642212,
+        "step": 3000
+      },
+      {
+        "loss": 4.48842733,
+        "step": 3300
+      },
+      {
+        "loss": 4.50196981,
+        "step": 3600
+      },
+      {
+        "loss": 4.49492635,
+        "step": 3900
+      },
+      {
+        "loss": 4.49171956,
+        "step": 4200
+      },
+      {
+        "loss": 4.48986816,
+        "step": 4500
+      },
+      {
+        "loss": 4.48675415,
+        "step": 4800
+      },
+      {
+        "loss": 4.48092,
+        "step": 5100
+      },
+      {
+        "loss": 4.48675293,
+        "step": 5400
+      },
+      {
+        "loss": 4.48549479,
+        "step": 5700
+      },
+      {
+        "loss": 4.48853923,
+        "step": 6000
+      },
+      {
+        "loss": 4.48875692,
+        "step": 6300
+      },
+      {
+        "loss": 4.48490234,
+        "step": 6600
+      },
+      {
+        "loss": 4.48119303,
+        "step": 6900
+      },
+      {
+        "loss": 4.47911133,
+        "step": 7200
+      },
+      {
+        "loss": 4.47982666,
+        "step": 7500
+      },
+      {
+        "loss": 4.48350749,
+        "step": 7800
+      },
+      {
+        "loss": 4.47809204,
+        "step": 8100
+      },
+      {
+        "loss": 4.47663249,
+        "step": 8400
+      },
+      {
+        "loss": 4.48412028,
+        "step": 8700
+      },
+      {
+        "loss": 4.48005778,
+        "step": 9000
+      },
+      {
+        "loss": 4.48565226,
+        "step": 9300
+      },
+      {
+        "loss": 4.47322103,
+        "step": 9600
+      }
+    ],
+    "model_hash": "a4be42054140c3a440b7026e275e023f2d718d3873ba7537536eda22864024ec",
+    "model_parent": "3329a866cccdecf53cfe21dff6eff02ce99376a3bf1d5c0cfbe34bfc2d9a7ca2",
+    "name": "G3",
+    "parent": "0818d6bc05f274e0640814e0",
+    "practice": "782e68b9ee2de406e3b463f2",
+    "previous": "Z1R",
+    "started": "2026-12-15 17:24:56 UTC",
+    "state": 128124,
+    "total": 5126892,
+    "trainable": 137131,
+    "updates": 9600
+  },
+  "name": "G3",
+  "source": "J2R",
+  "started": "2026-12-15 18:03:11 UTC",
+  "ticks": 60
+}

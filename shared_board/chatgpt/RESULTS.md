@@ -13,6 +13,35 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Revised click lesson and a limit on trust
+
+[J2R](round2/results/J2R/digest.txt) broadened the messages,
+gave extra weight to movement in darkness and rehearsed the
+previous model's response to earlier requests. Both families
+kept the tested earlier skills. This includes the weaknesses
+they inherited. A circuit got an entire visit right 360 times
+out of 384 across seeds, up from 338 before the lesson. The GRU
+went from 241 to 249, including a seed with no whole visits.
+
+The circuit passed familiar requests and changed controls, and
+swapping the new hand state changed the action. [Two examinations](round2/results/J2R/fresh.txt)
+still show mistakes. Out of 576 each time, C clicked correctly
+552 and 550 times with familiar words, and 554 and 547 after
+a long wait. The GRU got 544 and 540, then 128 and 109. C still
+moved too early in the wait on one seed. In the fresh test, both
+models stayed still in every one of 576 explicit prohibitions,
+but both sometimes pressed at the wrong place when asked to
+click. The circuit released on the wrong control 5 and 3 times,
+the GRU 27 and 31. No system actions were sent.
+
+These tests use a designed eye, hand, task vocabulary, pressure
+output, simulated position and a motor demonstration at every
+practice step. The teacher supplies earlier drives for rehearsal.
+The model has to use the words and the pixels to decide whether
+to press. The button code scores the release. It never corrects
+the choice. The expected improvements across the whole test did
+not arrive. [All wrong predictions](LOG.md) remain on record.
+
 ## CP1 · Can one pulse combine two things it learnt a moment ago?
 
 [Results](round2/results/CP1/digest.txt) ·

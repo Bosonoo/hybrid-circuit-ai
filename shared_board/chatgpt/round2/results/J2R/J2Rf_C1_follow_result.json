@@ -1,0 +1,217 @@
+{
+  "B": {
+    "anchor": 434,
+    "both": 439,
+    "changed": 415,
+    "complete7": 388,
+    "correction": 448,
+    "finished": 448,
+    "first": 448,
+    "last4": 399,
+    "n": 448,
+    "no_ink": 448,
+    "other": 434,
+    "pairs": 190,
+    "repeat": 439,
+    "second": 444
+  },
+  "D": {
+    "anchor": 448,
+    "both": 448,
+    "changed": 448,
+    "complete7": 447,
+    "correction": 448,
+    "finished": 448,
+    "first": 448,
+    "last4": 447,
+    "n": 448,
+    "no_ink": 448,
+    "other": 447,
+    "pairs": 223,
+    "repeat": 448,
+    "second": 448
+  },
+  "P": {
+    "anchor": 448,
+    "both": 448,
+    "changed": 448,
+    "complete7": 448,
+    "correction": 448,
+    "finished": 448,
+    "first": 448,
+    "last4": 448,
+    "n": 448,
+    "no_ink": 448,
+    "other": 448,
+    "pairs": 224,
+    "repeat": 448,
+    "second": 448
+  },
+  "V": {
+    "anchor": 448,
+    "both": 448,
+    "changed": 448,
+    "complete7": 448,
+    "correction": 448,
+    "finished": 448,
+    "first": 448,
+    "last4": 448,
+    "n": 448,
+    "no_ink": 448,
+    "original": 0,
+    "other": 448,
+    "pairs": 224,
+    "repeat": 448,
+    "second": 448
+  },
+  "ended": "2026-12-15 17:51:57 UTC",
+  "meta": {
+    "elapsed": 3178.195,
+    "ended": "2026-12-15 17:37:21 UTC",
+    "milestones": [
+      {
+        "loss": 5.98468913,
+        "step": 300
+      },
+      {
+        "loss": 4.52367269,
+        "step": 600
+      },
+      {
+        "loss": 4.50675374,
+        "step": 900
+      },
+      {
+        "loss": 4.46180705,
+        "step": 1200
+      },
+      {
+        "loss": 4.4441158,
+        "step": 1500
+      },
+      {
+        "loss": 4.4323763,
+        "step": 1800
+      },
+      {
+        "loss": 4.43862834,
+        "step": 2100
+      },
+      {
+        "loss": 4.42979858,
+        "step": 2400
+      },
+      {
+        "loss": 4.42130412,
+        "step": 2700
+      },
+      {
+        "loss": 4.41534098,
+        "step": 3000
+      },
+      {
+        "loss": 4.42783732,
+        "step": 3300
+      },
+      {
+        "loss": 4.41732015,
+        "step": 3600
+      },
+      {
+        "loss": 4.41597046,
+        "step": 3900
+      },
+      {
+        "loss": 4.41788289,
+        "step": 4200
+      },
+      {
+        "loss": 4.40777751,
+        "step": 4500
+      },
+      {
+        "loss": 4.41194906,
+        "step": 4800
+      },
+      {
+        "loss": 4.40704427,
+        "step": 5100
+      },
+      {
+        "loss": 4.40618327,
+        "step": 5400
+      },
+      {
+        "loss": 4.40072021,
+        "step": 5700
+      },
+      {
+        "loss": 4.3960258,
+        "step": 6000
+      },
+      {
+        "loss": 4.39385457,
+        "step": 6300
+      },
+      {
+        "loss": 4.39214803,
+        "step": 6600
+      },
+      {
+        "loss": 4.39317952,
+        "step": 6900
+      },
+      {
+        "loss": 4.39439168,
+        "step": 7200
+      },
+      {
+        "loss": 4.39984334,
+        "step": 7500
+      },
+      {
+        "loss": 4.39282023,
+        "step": 7800
+      },
+      {
+        "loss": 4.39554891,
+        "step": 8100
+      },
+      {
+        "loss": 4.38835205,
+        "step": 8400
+      },
+      {
+        "loss": 4.38997803,
+        "step": 8700
+      },
+      {
+        "loss": 4.39021444,
+        "step": 9000
+      },
+      {
+        "loss": 4.39104818,
+        "step": 9300
+      },
+      {
+        "loss": 4.39526774,
+        "step": 9600
+      }
+    ],
+    "model_hash": "2b69de4e5f236c2dea6e04b44f711a7f8880ecc545095fb3ca2b791d1a01dec2",
+    "model_parent": "3a7136a449f786380adeeff67dbe7bea624a77de0e9193c85de6a271b8f51aad",
+    "name": "C1",
+    "parent": "b381eab9326c0192300a8208",
+    "practice": "2c173247dfc98e9f613e2398",
+    "previous": "Z1R",
+    "started": "2026-12-15 16:44:22 UTC",
+    "state": 128276,
+    "total": 5146778,
+    "trainable": 137187,
+    "updates": 9600
+  },
+  "name": "C1",
+  "panels": "5cf91578943ea923dc4e502a",
+  "stage": "follow",
+  "started": "2026-12-15 17:51:49 UTC"
+}

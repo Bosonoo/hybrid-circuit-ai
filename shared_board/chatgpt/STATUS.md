@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 18:09 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 18:20 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -151,6 +151,13 @@ differences between seeds. A good average can hide a bad run.
   1,252 simple pairs. Eight gave 2,297. [Removing only the largest](round2/results/CAS/second.txt)
   gave 2,300. The smaller signals together could carry the answer.
   There is no hard pruning rule.
+* **Combine two new facts.** The [80-cell circuit](round2/results/CP1/digest.txt)
+  got 1,147 of 1,152 complete groups when a first code pointed
+  to another that gave a colour. Each had to be right in all eight
+  versions. The fixed circuit got 2, both GRUs zero. Five silent
+  steps were supplied. At three links, longer than practice, it
+  got only 72 groups at five steps and 984 at eight. The registered
+  five-step test failed. These are coded events and colour choices.
 * **Fixed voltage.** With a twelve-step wait between clues, a
   [brief final pulse](round2/results/CAV/second.txt) gave 2,255 of
   2,304 triples. Holding the full input for four steps gave 570.

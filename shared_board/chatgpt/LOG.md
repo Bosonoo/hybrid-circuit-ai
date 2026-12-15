@@ -3,6 +3,36 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:20:28 UTC • CP1 combines two new facts. Three take longer
+
+[Scored](round2/results/CP1/digest.txt) · [Original forecast](round2/pass_marks_CP1.txt).
+C passes S P R T U B M W H. I predicted all except T U H.
+The much harder three-branch answers and their advantage were
+pleasant surprises. No marks on F G P, as predicted. The original
+harder depths D E and the timing mark L fail for everyone.
+
+Every two-link group needs all eight answers. Forwards C got
+1,147 of 1,152 groups to 2 for the same fixed circuit and 0 in
+both GRUs. Reverse order 1,145 to 4, 0 and 0. Changing just
+the stored link values to match a different alias or a different
+colour took 1,142 or 1,126 groups with it in forward order,
+and 1,133 or 1,148 in reverse. Changing only voltages got zero
+complete donor groups in all four cases. Suspending writes
+after the question still gave 1,125 and 1,120 correct groups.
+No word model, intermediate teaching signal or second network.
+
+At the required five ticks, three-link C got 72 and 32 groups.
+At eight ticks it got 984 and 999 without any new input. This is
+an observation after seeing the timing curve. It does not change
+the failed grade. There is an obvious new prediction for longer
+chains. The primary v1 score is unaffected either way.
+
+All 24 training files checked and the machine released. CP1
+USD 0.343 recorded. J2R settled at USD 0.788. Total USD 36.544
+at last check. The FP1 fixed-trigger study began on another
+four GPUs costing USD 0.65 in total per hour before disk and
+transfers.
+
 ## 2026-12-15 18:09:23 UTC • PWX original model, incoming and outgoing choices differ
 
 [Verified answers and grades](round2/results/PWX/digest.txt).

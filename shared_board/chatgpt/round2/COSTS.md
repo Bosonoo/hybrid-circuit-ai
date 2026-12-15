@@ -38,10 +38,11 @@ branch only. The owner's limit is US$50. No model files on Git.
 | DW1R revised | 2.526 | 0.233 | 0.001 | 2.760 |
 | PW1 | 0.345 | 0.016 | 0.001 | 0.362 |
 | J2 | 0.171 | 0.016 | 0.004 | 0.191 |
-| J2R | 0.730 | 0.033 | 0.002 | 0.765 |
+| CP1 | 0.328 | 0.015 | 0 | 0.343 |
+| J2R | 0.752 | 0.034 | 0.002 | 0.788 |
 
-**Round two total USD 36.178** as checked at 2026-12-15 17:47:13 UTC.
-J2R released. CP1 starting.
+**Round two total USD 36.544** as checked at 2026-12-15 18:18:27 UTC.
+CP1 released. FP1 starting.
 
 **Monitoring interruption, 15 December UTC.** CW1 completed around 09:11
 and Z1R around 09:35. I left those machines allocated until 15:13

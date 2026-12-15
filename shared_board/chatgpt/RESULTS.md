@@ -13,6 +13,49 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## CP1 · Can one pulse combine two things it learnt a moment ago?
+
+[Results](round2/results/CP1/digest.txt) ·
+[How the eight tests work](round2/pass_marks_CP1.txt). Think
+"A leads to B" and "B is green". There are other codes leading
+elsewhere. Ask for A, then independently test the other starting
+point. Swap the first links, swap the colours or do both. A group
+counts only with every answer right. All identifiers are new.
+The model sees a fixed pattern of 12 signs for each identifier,
+not the English in this example. The last colour is the sole
+training target. One step per fact and a quiet tick after each.
+A question arrives once. Earlier replies cannot feed back. The
+experimenter reads the output after five quiet steps.
+
+| Whole groups out of 1,152 at five | Circuit | Fixed | GRU | GRU with equal live state |
+|---|---:|---:|---:|---:|
+| One link, four answers | 1,149 | 283 | 14 | 42 |
+| Two links, eight answers | 1,147 | 2 | 0 | 0 |
+| Two links, colours first | 1,145 | 4 | 0 | 0 |
+| Two links, three branches | 1,092 | 0 | 0 | 0 |
+| Same, colours first | 1,069 | 0 | 0 | 0 |
+| Three links | 72 | 1 | 0 | 0 |
+| Three links, colours first | 32 | 0 | 0 | 0 |
+
+The ordinary two-link circuit got 9,209 of 9,216 individual
+answers in forward order and 9,204 in reverse order. The plain GRU
+got 4,606 and 4,626. A single error loses the whole group. On the two-link questions,
+swapping only the link histories between paired stories moved all
+eight answers to the donor in 1,126–1,148 groups depending on
+order and which fact changed. Swapping voltages alone never
+moved the entire group. The model may do some of the work before
+it sees the question. This test cannot tell us when it follows
+each link.
+
+**What I got wrong.** The circuit also passed both three-branch
+checks and the margin over both GRUs. These were the only wrong
+forecasts. C has 15,443 learned numbers, F the same, G 15,315,
+P 15,564. C and P keep 6,480 values across events. F has 80, G 58.
+No selection of a model or readout time. On three links, never
+practised, C got **984 and 999** complete groups at eight ticks.
+This later observation leaves the five-tick failures in place.
+It leads to a new test with the same weights.
+
 ## PWX · What has to travel between cells?
 
 [Full record](round2/results/PWX/digest.txt) · [How the cuts work](round2/PULSE_WORLD.md#pwx-which-messages-need-several-paths).

@@ -1,0 +1,2507 @@
+{
+  "base": "6772d02f33aa53b7beda5f8e68344566",
+  "ended": "2026-12-15 00:04:52 UTC",
+  "fresh": {
+    "FF": {
+      "activity": {
+        "join": 512,
+        "other": 512
+      },
+      "all": {
+        "exact": 508,
+        "n": 512,
+        "sets": 127
+      },
+      "exact": 6140,
+      "finished": 6144,
+      "hand": {
+        "ink": 129,
+        "move": 242,
+        "n": 6144,
+        "no_false_events": 383,
+        "quiet": 5902
+      },
+      "late": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "literal": {
+        "bye": 512,
+        "join": 512,
+        "other": 512,
+        "remember": 512,
+        "together": 512
+      },
+      "main": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "speech": {
+        "bye": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "choice": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "first": {
+          "exact": 508,
+          "n": 512,
+          "sets": 127
+        },
+        "hello": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "join": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "options": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "other": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "remember": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "second": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "together": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "user": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "visitor": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        }
+      },
+      "turns": 6144
+    },
+    "HH": {
+      "activity": {
+        "join": 494,
+        "other": 503
+      },
+      "all": {
+        "exact": 116,
+        "n": 512,
+        "sets": 23
+      },
+      "exact": 5313,
+      "finished": 6144,
+      "hand": {
+        "ink": 83,
+        "move": 131,
+        "n": 6144,
+        "no_false_events": 429,
+        "quiet": 6013
+      },
+      "late": {
+        "exact": 378,
+        "n": 512,
+        "sets": 77
+      },
+      "literal": {
+        "bye": 486,
+        "join": 424,
+        "other": 488,
+        "remember": 451,
+        "together": 288
+      },
+      "main": {
+        "exact": 242,
+        "n": 512,
+        "sets": 44
+      },
+      "speech": {
+        "bye": {
+          "exact": 486,
+          "n": 512,
+          "sets": 117
+        },
+        "choice": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "first": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "hello": {
+          "exact": 448,
+          "n": 512,
+          "sets": 112
+        },
+        "join": {
+          "exact": 423,
+          "n": 512,
+          "sets": 88
+        },
+        "options": {
+          "exact": 420,
+          "n": 512,
+          "sets": 101
+        },
+        "other": {
+          "exact": 485,
+          "n": 512,
+          "sets": 114
+        },
+        "remember": {
+          "exact": 451,
+          "n": 512,
+          "sets": 100
+        },
+        "second": {
+          "exact": 464,
+          "n": 512,
+          "sets": 116
+        },
+        "together": {
+          "exact": 288,
+          "n": 512,
+          "sets": 58
+        },
+        "user": {
+          "exact": 400,
+          "n": 512,
+          "sets": 100
+        },
+        "visitor": {
+          "exact": 424,
+          "n": 512,
+          "sets": 103
+        }
+      },
+      "turns": 6144
+    },
+    "events": {
+      "bye": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 486,
+          "movement": 0,
+          "quiet": 512
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 0,
+          "quiet": 512
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 511,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "choice": {
+        "FF": {
+          "complete": 512,
+          "contact": 129,
+          "exact": 512,
+          "movement": 129,
+          "quiet": 383
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 90,
+          "exact": 512,
+          "movement": 90,
+          "quiet": 422
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 128,
+          "exact": 512,
+          "movement": 128,
+          "quiet": 384
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 83,
+          "exact": 512,
+          "movement": 83,
+          "quiet": 429
+        }
+      },
+      "first": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 508,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 508,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "hello": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 448,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 448,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "join": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 113,
+          "quiet": 399
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 479,
+          "movement": 113,
+          "quiet": 399
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 451,
+          "movement": 48,
+          "quiet": 464
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 423,
+          "movement": 48,
+          "quiet": 464
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 48,
+          "quiet": 464
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 471,
+          "movement": 48,
+          "quiet": 464
+        }
+      },
+      "options": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 424,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 420,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "other": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 489,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 485,
+          "movement": 0,
+          "quiet": 512
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 0,
+          "quiet": 512
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 498,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "remember": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 453,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 451,
+          "movement": 0,
+          "quiet": 512
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 0,
+          "quiet": 512
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 491,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "second": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 460,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 464,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "together": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 356,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 410,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 288,
+          "movement": 0,
+          "quiet": 512
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 0,
+          "quiet": 512
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 350,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "user": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 508,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 400,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "visitor": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 442,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 502,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 424,
+          "movement": 0,
+          "quiet": 512
+        }
+      }
+    },
+    "inputs": "f7c43eabaaf1d0dfe29fe651d3407ebc",
+    "patterns": {
+      "bye": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        486,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choice": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        512
+      ],
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        508
+      ],
+      "hello": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        448
+      ],
+      "join": [
+        0,
+        2,
+        0,
+        14,
+        0,
+        13,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        3,
+        0,
+        41,
+        0,
+        3,
+        0,
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        11,
+        0,
+        407,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "options": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        74,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        406
+      ],
+      "other": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        480,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remember": [
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        448,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "second": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        460
+      ],
+      "together": [
+        0,
+        34,
+        0,
+        4,
+        0,
+        122,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        58,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        280,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "user": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        108,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        400
+      ],
+      "visitor": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        70,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        424
+      ]
+    }
+  },
+  "meta": {
+    "elapsed": 2111.782,
+    "ended": "2026-12-14 23:26:56 UTC",
+    "milestones": [
+      {
+        "loss": {
+          "chat": 9.26409261,
+          "links": 0.55469841,
+          "mix": 3.31395477
+        },
+        "step": 300
+      },
+      {
+        "loss": {
+          "chat": 1.19459635,
+          "links": 0.61555962,
+          "mix": 3.71828491
+        },
+        "step": 600
+      },
+      {
+        "loss": {
+          "chat": 0.92759776,
+          "links": 0.58036743,
+          "mix": 3.72104706
+        },
+        "step": 900
+      },
+      {
+        "loss": {
+          "chat": 0.91108358,
+          "links": 0.56336021,
+          "mix": 3.69274353
+        },
+        "step": 1200
+      },
+      {
+        "loss": {
+          "chat": 0.95252228,
+          "links": 0.58728886,
+          "mix": 3.77079437
+        },
+        "step": 1500
+      },
+      {
+        "loss": {
+          "chat": 0.72228526,
+          "links": 0.58842613,
+          "mix": 3.7495047
+        },
+        "step": 1800
+      },
+      {
+        "loss": {
+          "chat": 0.67035573,
+          "links": 0.61017292,
+          "mix": 3.74032379
+        },
+        "step": 2100
+      },
+      {
+        "loss": {
+          "chat": 0.76819356,
+          "links": 0.63912003,
+          "mix": 3.66636505
+        },
+        "step": 2400
+      },
+      {
+        "loss": {
+          "chat": 0.46080531,
+          "links": 0.83408485,
+          "mix": 3.63654022
+        },
+        "step": 2700
+      },
+      {
+        "loss": {
+          "chat": 0.53034551,
+          "links": 0.64771477,
+          "mix": 3.62567047
+        },
+        "step": 3000
+      },
+      {
+        "loss": {
+          "chat": 0.37245425,
+          "links": 0.64030823,
+          "mix": 3.57560638
+        },
+        "step": 3300
+      },
+      {
+        "loss": {
+          "chat": 0.54779719,
+          "links": 0.65637291,
+          "mix": 3.56199341
+        },
+        "step": 3600
+      },
+      {
+        "loss": {
+          "chat": 0.52884649,
+          "links": 0.54583538,
+          "mix": 3.48361053
+        },
+        "step": 3900
+      },
+      {
+        "loss": {
+          "chat": 0.54769684,
+          "links": 0.56922916,
+          "mix": 3.4553891
+        },
+        "step": 4200
+      },
+      {
+        "loss": {
+          "chat": 0.44860209,
+          "links": 0.55689186,
+          "mix": 3.48655853
+        },
+        "step": 4500
+      },
+      {
+        "loss": {
+          "chat": 0.60222997,
+          "links": 0.54126682,
+          "mix": 3.43549042
+        },
+        "step": 4800
+      },
+      {
+        "loss": {
+          "chat": 0.58320948,
+          "links": 0.57047935,
+          "mix": 3.38438019
+        },
+        "step": 5100
+      },
+      {
+        "loss": {
+          "chat": 0.53811193,
+          "links": 0.54620956,
+          "mix": 3.36454437
+        },
+        "step": 5400
+      },
+      {
+        "loss": {
+          "chat": 0.32322998,
+          "links": 0.52541248,
+          "mix": 3.36235321
+        },
+        "step": 5700
+      },
+      {
+        "loss": {
+          "chat": 0.42725225,
+          "links": 0.53606438,
+          "mix": 3.26009857
+        },
+        "step": 6000
+      },
+      {
+        "loss": {
+          "chat": 0.33831502,
+          "links": 0.51672043,
+          "mix": 3.29856476
+        },
+        "step": 6300
+      },
+      {
+        "loss": {
+          "chat": 0.38945562,
+          "links": 0.5144458,
+          "mix": 3.30277222
+        },
+        "step": 6600
+      },
+      {
+        "loss": {
+          "chat": 0.32216268,
+          "links": 0.52977123,
+          "mix": 3.17800873
+        },
+        "step": 6900
+      },
+      {
+        "loss": {
+          "chat": 0.46624547,
+          "links": 0.52095451,
+          "mix": 3.17570221
+        },
+        "step": 7200
+      },
+      {
+        "loss": {
+          "chat": 0.34972755,
+          "links": 0.50440773,
+          "mix": 3.17081512
+        },
+        "step": 7500
+      },
+      {
+        "loss": {
+          "chat": 0.64653854,
+          "links": 0.53019207,
+          "mix": 3.10601685
+        },
+        "step": 7800
+      },
+      {
+        "loss": {
+          "chat": 0.39089549,
+          "links": 0.50429539,
+          "mix": 3.09240662
+        },
+        "step": 8100
+      },
+      {
+        "loss": {
+          "chat": 0.45966949,
+          "links": 0.49787193,
+          "mix": 3.03014526
+        },
+        "step": 8400
+      },
+      {
+        "loss": {
+          "chat": 0.33751203,
+          "links": 0.4803455,
+          "mix": 3.06453583
+        },
+        "step": 8700
+      },
+      {
+        "loss": {
+          "chat": 0.38672134,
+          "links": 0.4823838,
+          "mix": 3.03107178
+        },
+        "step": 9000
+      },
+      {
+        "loss": {
+          "chat": 0.3446211,
+          "links": 0.47983662,
+          "mix": 3.07850189
+        },
+        "step": 9300
+      },
+      {
+        "loss": {
+          "chat": 0.31759293,
+          "links": 0.51755165,
+          "mix": 3.02725281
+        },
+        "step": 9600
+      },
+      {
+        "loss": {
+          "chat": 0.31853053,
+          "links": 0.4874585,
+          "mix": 2.99109985
+        },
+        "step": 9900
+      },
+      {
+        "loss": {
+          "chat": 0.32274724,
+          "links": 0.50886044,
+          "mix": 3.0371109
+        },
+        "step": 10200
+      },
+      {
+        "loss": {
+          "chat": 0.28598251,
+          "links": 0.48758507,
+          "mix": 3.00115204
+        },
+        "step": 10500
+      },
+      {
+        "loss": {
+          "chat": 0.31675318,
+          "links": 0.49585537,
+          "mix": 3.0187915
+        },
+        "step": 10800
+      }
+    ],
+    "model_hash": "e393f0701b307081ddaa0877cd0ce8061338133049cc2a6ca67c86291d61fd30",
+    "model_parent": "81a6f8c9eed0a3f54902bcf38393db7b73c1e36e267673b93b5ef5e49a060434",
+    "name": "G2",
+    "parent": "50fc53bdfefdfe4e1f25f3da",
+    "practice": "7d15102d798bc8c83cec211a",
+    "previous": "Q1",
+    "started": "2026-12-14 22:51:43 UTC",
+    "state": 128081,
+    "total": 4245196,
+    "trainable": 2793434,
+    "updates": 10800
+  },
+  "name": "G2",
+  "order": [
+    "FF",
+    "FH",
+    "HF",
+    "HH",
+    "matched",
+    "donor"
+  ],
+  "original": {
+    "FF": {
+      "activity": {
+        "join": 512,
+        "other": 512
+      },
+      "all": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "exact": 6144,
+      "finished": 6144,
+      "hand": {
+        "ink": 129,
+        "move": 246,
+        "n": 6144,
+        "no_false_events": 383,
+        "quiet": 5898
+      },
+      "late": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "literal": {
+        "bye": 512,
+        "join": 512,
+        "other": 512,
+        "remember": 512,
+        "together": 512
+      },
+      "main": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "speech": {
+        "bye": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "choice": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "first": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "hello": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "join": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "options": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "other": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "remember": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "second": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "together": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "user": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "visitor": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        }
+      },
+      "turns": 6144
+    },
+    "HH": {
+      "activity": {
+        "join": 496,
+        "other": 494
+      },
+      "all": {
+        "exact": 114,
+        "n": 512,
+        "sets": 24
+      },
+      "exact": 5248,
+      "finished": 6144,
+      "hand": {
+        "ink": 76,
+        "move": 124,
+        "n": 6144,
+        "no_false_events": 436,
+        "quiet": 6020
+      },
+      "late": {
+        "exact": 381,
+        "n": 512,
+        "sets": 77
+      },
+      "literal": {
+        "bye": 492,
+        "join": 414,
+        "other": 489,
+        "remember": 448,
+        "together": 288
+      },
+      "main": {
+        "exact": 247,
+        "n": 512,
+        "sets": 50
+      },
+      "speech": {
+        "bye": {
+          "exact": 492,
+          "n": 512,
+          "sets": 119
+        },
+        "choice": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "first": {
+          "exact": 512,
+          "n": 512,
+          "sets": 128
+        },
+        "hello": {
+          "exact": 400,
+          "n": 512,
+          "sets": 100
+        },
+        "join": {
+          "exact": 414,
+          "n": 512,
+          "sets": 87
+        },
+        "options": {
+          "exact": 404,
+          "n": 512,
+          "sets": 98
+        },
+        "other": {
+          "exact": 482,
+          "n": 512,
+          "sets": 111
+        },
+        "remember": {
+          "exact": 448,
+          "n": 512,
+          "sets": 101
+        },
+        "second": {
+          "exact": 484,
+          "n": 512,
+          "sets": 121
+        },
+        "together": {
+          "exact": 288,
+          "n": 512,
+          "sets": 64
+        },
+        "user": {
+          "exact": 392,
+          "n": 512,
+          "sets": 98
+        },
+        "visitor": {
+          "exact": 420,
+          "n": 512,
+          "sets": 104
+        }
+      },
+      "turns": 6144
+    },
+    "events": {
+      "bye": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 492,
+          "movement": 0,
+          "quiet": 512
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 0,
+          "quiet": 512
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 508,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "choice": {
+        "FF": {
+          "complete": 512,
+          "contact": 129,
+          "exact": 512,
+          "movement": 129,
+          "quiet": 383
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 80,
+          "exact": 512,
+          "movement": 80,
+          "quiet": 432
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 128,
+          "exact": 512,
+          "movement": 128,
+          "quiet": 384
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 76,
+          "exact": 512,
+          "movement": 76,
+          "quiet": 436
+        }
+      },
+      "first": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "hello": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 400,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 400,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "join": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 117,
+          "quiet": 395
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 466,
+          "movement": 117,
+          "quiet": 395
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 454,
+          "movement": 48,
+          "quiet": 464
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 414,
+          "movement": 48,
+          "quiet": 464
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 48,
+          "quiet": 464
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 449,
+          "movement": 48,
+          "quiet": 464
+        }
+      },
+      "options": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 414,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 404,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "other": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 495,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 482,
+          "movement": 0,
+          "quiet": 512
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 0,
+          "quiet": 512
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 487,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "remember": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 449,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 448,
+          "movement": 0,
+          "quiet": 512
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 0,
+          "quiet": 512
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 490,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "second": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 484,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 484,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "together": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 352,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 418,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 288,
+          "movement": 0,
+          "quiet": 512
+        },
+        "donor": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 0,
+          "movement": 0,
+          "quiet": 512
+        },
+        "matched": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 330,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "user": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 392,
+          "movement": 0,
+          "quiet": 512
+        }
+      },
+      "visitor": {
+        "FF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 512,
+          "movement": 0,
+          "quiet": 512
+        },
+        "FH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 426,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HF": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 508,
+          "movement": 0,
+          "quiet": 512
+        },
+        "HH": {
+          "complete": 512,
+          "contact": 0,
+          "exact": 420,
+          "movement": 0,
+          "quiet": 512
+        }
+      }
+    },
+    "inputs": "262b0c62ca0dd50ddea16242fa2c06e2",
+    "patterns": {
+      "bye": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        490,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "choice": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        512
+      ],
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        512
+      ],
+      "hello": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        112,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        400
+      ],
+      "join": [
+        0,
+        0,
+        0,
+        20,
+        0,
+        21,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        4,
+        0,
+        1,
+        0,
+        36,
+        0,
+        2,
+        0,
+        6,
+        0,
+        0,
+        0,
+        1,
+        0,
+        16,
+        0,
+        387,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "options": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        92,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        398
+      ],
+      "other": [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        475,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remember": [
+        0,
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        38,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        445,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "second": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        484
+      ],
+      "together": [
+        0,
+        32,
+        0,
+        16,
+        0,
+        128,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        42,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        284,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "user": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        120,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        392
+      ],
+      "visitor": [
+        0,
+        0,
+        0,
+        4,
+        0,
+        86,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        420
+      ]
+    }
+  },
+  "salt": 4913269,
+  "started": "2026-12-15 00:04:15 UTC",
+  "ticks": 60
+}

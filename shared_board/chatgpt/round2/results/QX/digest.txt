@@ -1,0 +1,83 @@
+QX | Change the current input or the earlier wording. Exact full answers.
+F familiar, H held. First letter earlier words, second letter current words.
+Only FF and HH are complete visits /512. Each other count is a separate reply.
+Eligible = FF right and HH wrong. Later /5632 excludes the opening. Main /2560 needs memory.
+Now = HF rescue. Past = FH rescue. Now only, past only, both, neither partition eligible.
+Harm = previously correct HH reply lost. No improvements are used in actual conversations.
+Model panel FF HH whole | scope FF FH HF HH eligible now past now-only past-only both neither now-harm past-harm
+C1 original 512  97 later 5632 5386 5409 4981  651  461  427  210  176  251   14   33   22
+C1 original 512  97 main  2560 2438 2359 2109  451  279  347   94  162  185   10   29   18
+C1 fresh    512 102 later 5632 5357 5412 4980  652  465  408  236  179  229    8   33   31
+C1 fresh    512 102 main  2560 2387 2356 2066  494  319  350  136  167  183    8   29   29
+G1 original 512  76 later 5632 5086 5104 4467 1165  666  635  492  461  174   38   29   16
+G1 original 512  76 main  2560 2472 2052 1959  601  118  513   60  455   58   28   25    0
+G1 fresh    512  61 later 5632 5112 5141 4515 1117  648  619  474  445  174   24   22   22
+G1 fresh    512  61 main  2560 2456 2101 1958  602  161  498   92  429   69   12   18    0
+C2 original 512  88 later 5632 5108 5271 4626 1006  664  509  469  314  195   28   19   27
+C2 original 512  88 main  2560 2248 2260 1869  691  400  395  272  267  128   24    9   16
+C2 fresh    512 108 later 5632 5178 5217 4644  988  596  536  413  353  183   39   23    2
+C2 fresh    512 108 main  2560 2285 2220 1874  686  358  411  239  292  119   36   12    0
+G2 original 512 114 later 5632 5214 5396 4848  784  559  394  357  192  202   33   11   28
+G2 original 512 114 main  2560 2354 2328 2124  436  215  252  151  188   64   33   11   22
+G2 fresh    508 116 later 5628 5229 5373 4865  767  526  394  334  202  192   39   18   30
+G2 fresh    508 116 main  2560 2371 2315 2133  427  196  250  138  192   58   39   14   12
+C3 original 512  65 later 5632 5445 5502 5113  519  401  351  154  104  247   14   12   19
+C3 original 512  65 main  2560 2436 2430 2234  326  208  213   99  104  109   14   12   11
+C3 fresh    512  99 later 5632 5465 5515 5117  515  411  360  146   95  265    9   13   12
+C3 fresh    512  99 main  2560 2451 2443 2227  333  229  232   92   95  137    9   13    8
+G3 original 512  86 later 5632 5296 5041 4537 1095  517  781  252  516  265   62   13   22
+G3 original 512  86 main  2560 2406 2023 1860  700  176  550   88  462   88   62   13    4
+G3 fresh    512 110 later 5632 5285 5102 4635  997  477  695  250  468  227   52   10   45
+G3 fresh    512 110 main  2560 2392 2082 1904  656  188  498  106  416   82   52   10   10
+
+Main turns, matched and unrelated matrix swap. Total right /2560. Fixed from eligible, lost from HH.
+Model panel HH matched unrelated eligible fixed-matched fixed-unrelated harm-matched harm-unrelated
+C1 original 2109 2347    0  451  253    0   15 2109
+C1 fresh    2066 2279    0  494  249    0   36 2066
+G1 original 1959 2325    0  601  382    0   16 1959
+G1 fresh    1958 2353    0  602  415    0   20 1958
+C2 original 1869 2221    0  691  362    0   10 1869
+C2 fresh    1874 2257    0  686  390    0    7 1874
+G2 original 2124 2264    0  436  158    0   18 2124
+G2 fresh    2133 2321    0  427  199    0   11 2133
+C3 original 2234 2397    0  326  177    0   14 2234
+C3 fresh    2227 2399    0  333  191    0   19 2227
+G3 original 1860 2319    0  700  474    0   15 1860
+G3 fresh    1904 2309    0  656  424    0   19 1904
+
+Both panels and three seeds together. Each turn /3072 including repeated people in a set.
+Model turn FF FH HF HH eligible now-only past-only both neither
+C hello      3072 1800 3072 1800 1272 1272    0    0    0
+C user       3072 2672 3064 2572  500  396    0  100    4
+C first      3072 3072 3072 3040   32    0    0   32    0
+C second     3072 3036 3072 3020   52   32    0   20    0
+C visitor    3072 2880 2954 2628  444  184  110  146    4
+C together   3072 2316 2772 1804 1268  598  208  380   82
+C options    3072 3012 3072 2892  180   44    0  136    0
+C choice     3072 3022 3024 2930  142   40   24   75    3
+C join       3072 2903 2682 2411  661  148  347  149   17
+C other      3072 3072 2804 2778  294    0  220   74    0
+C remember   3072 3070 2751 2644  428    0  301  127    0
+C bye        3072 2884 3059 2742  330  186   11  131    2
+C E PPP PPP PASS RIGHT
+C F PPP PPP PASS RIGHT
+C C FFF FFF FAIL WRONG
+C M FFF FFF FAIL RIGHT
+C A PPP PPP PASS WRONG
+G hello      3072 2344 3072 2344  728  728    0    0    0
+G user       3072 2760 3072 2332  740  312    0  428    0
+G first      3068 3072 3068 3068    4    0    0    4    0
+G second     3072 2980 3072 2984   88   84    0    4    0
+G visitor    3072 2502 2900 2292  780  546  142   70   22
+G together   3072 2242 2258 1538 1534  596  570  148  220
+G options    3072 2412 3072 2246  826  568    0  258    0
+G choice     3072 3045 3072 3007   65   14    0   51    0
+G join       3072 2993 2544 2451  621   39  504   72    6
+G other      3072 3072 2783 2748  324    0  251   73    0
+G remember   3072 3072 2548 2534  538    0  513   25    0
+G bye        3072 3072 2768 2667  405    0  304  101    0
+G E PPP PPP PASS RIGHT
+G F PPP PPP PASS RIGHT
+G C FFF FFF FAIL WRONG
+G M FFF FFF FAIL RIGHT
+G A PPP PPP PASS WRONG

@@ -11,6 +11,41 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## The wording of an earlier sentence can spoil a later answer (QX)
+
+What went wrong when we changed the way people spoke? I replayed the
+same visits, changing just the latest question or just the earlier
+conversation. For each of the five turns that needed memory, I checked
+the entire reply. On two samples and three seeds the circuit missed
+2,981 of 15,360 such replies. The matched GRU missed 3,422.
+Both got all 15,360 with familiar phrasing throughout.
+
+| What was enough to fix a missed reply | Circuit | GRU |
+|---|---:|---:|
+| Only changing the latest question worked | 932 | 635 |
+| Only changing the earlier turns worked | 1,087 | 2,142 |
+| Either change worked by itself | 861 | 419 |
+| It took both changes | 101 | 226 |
+
+On the turn asking who had actually been there, changing only the
+earlier wording fixed **all 428 circuit misses and all 538 GRU misses**.
+Some visits share names. These are counts of replies, with no new
+human speakers in the test.
+
+A separate experiment kept the difficult question intact. I replaced
+just two parts of the model's memory with its own record of the same
+visit in familiar words. This repaired 1,622 circuit replies and spoiled
+101 correct ones. The GRU repaired 2,052 and spoiled 99. Putting in
+the record of a different group fixed zero in either family and
+spoiled every correct reply on these turns. The replacement uses a
+second trial with known matching facts and is for diagnosis only.
+
+I expected the immediate wording to matter much more on the later
+turns overall. It didn't. I also underestimated what was carried
+by those two matrices. Better handling of what people **tell** the
+circuit is at least as important here as recognising their questions.
+[All results](round2/results/QX/digest.txt) · [Rules](round2/pass_marks_QX.txt)
+
 ## It can carry the conversation through a change of order (Q1R)
 
 In the first new example the user opened with “Hey, I'd like some

@@ -397,6 +397,15 @@ python -I -B length_test.py C1 G1 C2 G2 C3 G3
 python -I -B length_report.py
 ```
 
+QX repeats the second Q1R panel and a second set with fresh names,
+then crosses past and current wording on individual replies.
+
+```sh
+python -I -B wording_trial.py check --device cpu
+python -I -B wording_trial.py C1 G1 C2 G2 C3 G3
+python -I -B wording_report.py
+```
+
 TH and TA measure what the speaker takes from the preceding turn.
 Run the ordinary language tests on CPU first. TH checks the original
 topic counts on the same hardware before it exchanges anything.

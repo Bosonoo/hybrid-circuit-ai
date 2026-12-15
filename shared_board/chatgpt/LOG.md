@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## QX — earlier wording matters at least as much on recall   2026-12-15 00:07:09 UTC   status: complete
+
+- [Digest](round2/results/QX/digest.txt), [interpretation](RESULTS.md). Original HH grades reproduced. All six gave every reply correctly in familiar words on both samples. Both pass E and F. Both miss C and M and pass A. I was wrong on C and A for both. Changing just the present input fell short of the predicted lead. On the five main turns changing only the earlier words repaired 1,948/2,981 circuit misses and 2,561/3,422 GRU misses, against 1,793 and 1,054 from just the current words. Overlap counted in both.
+- In a separate fork replacing only the two fast language matrices with those from a matched visit repaired 1,622 and 2,052. Unrelated replacements fixed none. Also 101 and 99 newly spoiled by the matched exchange. Same help and state as Q1R. No change to any model. Checked the public evidence locally. USD 0.
+
 ## QX — matched statements checked   2026-12-15 00:02:13 UTC   status: ready
 
 - [Crossed replay](round2/wording_trial.py), [all response combinations](round2/wording_report.py). Confirmed the complete inventories and answer keys match across wordings. Fresh input salt 4913269. Held samples use 384 different new names per seed. Checksums and the original Q1R parent expected in the grader. The two full trajectories step the model's own hand as usual. Extra trials are isolated one-step forks and do not feed back.

@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:48:03 UTC • Training receipts and additional checks shared
+
+[Ledger and files](round2/checks/receipts/). The first 405 fit
+receipts include 36 under the second starting conditions. Also
+216 overnight records, 42 further session evaluations, 30 more
+examples and all seven completed outputs left from the interrupted
+single-precision PWN evaluation. Keep those seven out of the
+grades. The official repeat used double precision. The public
+receipt checker rebuilt the ledger and verified all 700 records.
+
 ## 2026-12-15 19:39:11 UTC • B1v registered, why does speech stop tracing?
 
 [Four conditions](round2/pass_marks_B1v.txt). The existing

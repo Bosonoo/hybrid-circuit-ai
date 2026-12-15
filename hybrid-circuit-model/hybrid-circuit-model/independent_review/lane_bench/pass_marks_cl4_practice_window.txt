@@ -93,3 +93,24 @@ Two things change in ORDER AND COST above. No mark, arm, rate or test changes.
    new form. After this test it runs CL5, if CL5's script and pass marks are in the folder by then, and only then
    CL3's second group. CL5 is the owner's idea of 12:57 pm Sydney today: clumps that keep nothing of their own,
    among them an ordinary transformer, placed inside the cascade and trained with it. Its marks are its own file.
+
+NOTE 2 (2:25 am Sydney time on 16 December, 15:25 UTC on 15 December): THE RESULT. THE LONGER STRETCH BRINGS NOTHING
+The six marked runs went three at a time on the first machine from 05:08:19 UTC; the last ended about 08:20 UTC. I
+read the verdict lines of results/circuit_lang4/digest_C.txt, digest_CH.txt and digest_cross.txt there at 15:22 UTC
+(the owner's computer had lost power in between). Seeds 1, 2, 3; W256 is CL3's run of the same arm and seed.
+  C   V0  from rest 57.51, 49.75, 54.10 and carried on 57.51, 49.78, 54.09                              PASSES
+      W1  told: W1024 57.51, 49.75, 54.10 against W256 56.14, 55.85, 53.95 (5 more were asked)          FAILS
+      W2  11 turns or more: W1024 24.44, 20.00, 26.11 against W256 25.00, 26.67, 21.11 (10 more)        FAILS
+      W3  bits a character: 0.1649, 0.1701, 0.1686 against 0.1645, 0.1693, 0.1683                       PASSES
+  CH  V0  from rest 59.83, 60.96, 58.21 and carried on 59.81, 61.01, 58.15                              PASSES
+      W1  told: W1024 59.83, 60.96, 58.21 against W256 61.53, 58.77, 59.90                              FAILS
+      W2  11 turns or more: W1024 21.67, 30.00, 27.22 against W256 28.89, 31.67, 26.11                  FAILS
+      W3  bits a character: 0.1605, 0.1635, 0.1599 against 0.1592, 0.1625, 0.1590                       PASSES
+  X1  CH against C on the long stretch: 59.83, 60.96, 58.21 against 57.51, 49.75, 54.10 (5 more asked) FAILS
+  X2  the same at 11 turns or more: 21.67, 30.00, 27.22 against 24.44, 20.00, 26.11 (10 more asked)    FAILS
+BY THE RULES WRITTEN BEFORE THE RUNS: no arm passes W1 or W2, so the build keeps the short stretch (64 readers x 256
+characters); X1 and X2 fail, so memory cells do not join the core on this account.
+MY CHANCES AGAINST WHAT HAPPENED: W1 40% and 45% (both failed), W2 35% and 40% (both failed), X1 25% (failed), X2
+25% (failed), V0 and W3 held as expected. What keeps a told thing over many turns turned out to be the links
+(CL6), not the length of the stretch practice reaches back over.
+The digests themselves are copied into the repository when the first machine's results are packed.

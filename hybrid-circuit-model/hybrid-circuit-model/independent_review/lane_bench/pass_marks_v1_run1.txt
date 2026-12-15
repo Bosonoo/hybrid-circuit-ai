@@ -155,3 +155,15 @@ revision these marks allow is registered now, in pass_marks_v1_run2.txt, and run
 is this run with one part changed: the cascade with links that remember (CF) in place of the cascade with memory
 cells. When it has ended, this run's three seeds are started again with the same line and carry on from update
 4,000; nothing of this run is changed. Its closing note will give both runs side by side.
+
+NOTE 4 (2:25 am Sydney time on 16 December, 15:25 UTC on 15 December): CARRIED ON FOR EIGHT MINUTES, STOPPED AGAIN; THE SECOND STAGE STAYS 64 x 256
+When run 2 had ended I carried the three runs on at 15:16:04 UTC from their places of update 4,000 (saved 06:03 UTC),
+as NOTE 3 said. At 15:24:46 UTC I stopped them again (the launcher and my own five processes, by their numbers)
+just after their places of 15:23:53 UTC were saved, to give the card to CL7's revision
+(pass_marks_cl7_links_that_loop.txt, NOTE 3), which takes about two hours. They are carried on from those places
+afterwards with the same line. Run 1 is the yardstick without links and nothing else waits on it.
+THE SECOND STAGE, BY THE RULE: CL4's CH runs are all in. Questions about things told, fresh, from rest, on the long
+stretch: 59.83, 60.96, 58.21 (results/circuit_lang4/logs/CH_s?.log on the first machine, read 15:16 UTC), mean
+59.67. The rule asks for 62.07. Nothing is written to results/circuit_v1/run1/next_stage.txt and the second stage
+is the plan's 64 readers x 256 characters. Run 2's second stage was the same by the rule's other branch (NOTE 2
+there), so the two runs differ in the links alone.

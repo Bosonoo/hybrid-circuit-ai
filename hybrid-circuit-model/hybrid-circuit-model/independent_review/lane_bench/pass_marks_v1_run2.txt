@@ -115,3 +115,38 @@ could not look. Nothing was written to results/circuit_v1/run2/next_stage.txt, a
 plan's second stage as written: 64 readers x 256 characters. The runs carry on by themselves to update 56,000.
 The half-way reading planned for the stage's end was not taken. When the machines can be reached again a reading
 is taken from the saved places at whatever update they then hold, and it is reported with that update.
+
+NOTE 3 (2:25 am Sydney time on 16 December, 15:25 UTC on 15 December): THE RESULT. SIX OF THE BAR'S EIGHT LINES HOLD ON EVERY SEED; THE TWO DRAWING LINES MISS
+The three runs ended at 14:49:40 UTC (7.72 hours each, three side by side, 7.37 GB of the card each; both stages 64
+readers x 256 characters). I could not look until 15:12 UTC: the owner's computer had lost power. The digest was
+copied out at 15:13 UTC (results/circuit_v1/run2/digest.txt in the repository, 7,464 bytes, sha256
+2c380be038d0348b13fa030fc8cb83d35d3b2602bff110c4c8de6c99a7bf0307, checked) and the lines recomputed from it.
+CF, 5,004,047 trained numbers, 405 cells, seeds 1, 2, 3; fresh sessions from rest unless said.
+  V0  from rest and carried on: 83.84 / 83.86, 85.45 / 85.46, 90.52 / 90.55                         PASSES
+  B1  questions about things told, 75% or more: 83.84, 85.45, 90.52                                 PASSES
+  B2  the same, 11 turns or more later, 50% or more: 69.10, 67.42, 78.09                            PASSES
+  B3  "I don't know." about things not told, 90% or more: 96.02, 94.96, 96.52                       PASSES
+  B4  sessions of 30 to 48 turns, 60% or more: 73.38, 76.20, 81.00                                  PASSES
+  B5  draws the picture named in the request, 90% or more: 94.22, 89.60, 87.80                      FAILS (seeds 2, 3)
+  B6  draws its picture again after a correction, 90% or more: 85.03, 84.23, 82.04                  FAILS
+  B8  closed and opened again, the same replies and strokes: 6 of 6, 6 of 6, 6 of 6                 PASSES
+  B7  every line B1 to B6 by one and the same network on every seed                                 FAILS
+  A1  is judged when run 1 has finished.
+WHY THE TWO DRAWING LINES MISS: THE EIGHT PICTURES PRACTICE NEVER SHOWED
+  Pictures it practised: named in the request 100.00, 100.00, 100.00; drawn from what it was told 97.17, 95.16, 93.27.
+  The eight held back: named in the request 53.05, 15.49, 0.94; from what it was told 0.00, 14.88, 0.00.
+  They are 213 of the 1,730 named requests in the test and 121 of the 968 requests from memory. With practised
+  pictures at 100%, B5 needs the held-back ones named at 18.8% or more; seed 1 has that. For drawing from memory to
+  reach 90% overall they would have to be drawn from memory 40 to 67 times in 100.
+  So it draws what it has practised and has not learned to put a size, a shape and a direction together that it has
+  only met apart, least of all through its memory.
+WHAT THE LINKS DO AT THIS SIZE
+  "Draw my picture." 85.02, 85.12, 81.61 (the pilot without links, a million numbers: 33.99 and 35.74).
+  With every link wiped at each line end: questions about things told 0.04, 0.00, 0.00; drawn from told 0.00 each.
+  By thread: names and such 90.43, 88.22, 93.50; rooms 91.20, 91.71, 92.22; the picture in words 92.86, 95.34, 96.83;
+  cups 79.24, 91.31, 89.78; counting 78.18, 78.01, 82.45; the light 68.52, 69.24, 90.62. The sample session of seed
+  1 still leaves the ball under the left cup after a swap.
+MY CHANCES AGAINST WHAT HAPPENED: V0 90% (held), B1 65% (held), B2 45% (held), B3 25% (held: I expected "I don't
+know." to stay near CL6's 79% and it is 95 to 96.5%), B4 55% (held), B5 55% (missed, by 0.4 and 2.2 points on two
+seeds), B6 20% (missed), B7 8% (missed), B8 90% (held).
+NOTHING IS RE-RUN UNDER THESE MARKS. This run was the one revision run 1's marks allow.

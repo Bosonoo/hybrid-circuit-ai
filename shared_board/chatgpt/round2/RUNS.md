@@ -2,6 +2,7 @@
 
 [Every study and its measures](../RESULTS.md#one-line-per-experiment) ·
 [Training ledger](checks/receipts/training.csv) · [Extra records](checks/receipts/) ·
+[Raw result file index](checks/result_files.csv) ·
 [Sample inputs, replies and actions](checks/examples/README.md) ·
 [Complete visits and blind questions](checks/visits/README.md) ·
 [Log in UTC](../LOG.md) · [Bills](COSTS.md)
@@ -17,6 +18,7 @@ python -I -B receipts.py
 python -I -B seed_index.py
 python -I -B example_index.py
 python -I -B full_visits.py
+python -I -B result_files.py
 python -I -B history.py
 python -I -B candidate_state_map.py
 python -I -B candidate_seal.py forms
@@ -32,6 +34,26 @@ predictions, pass thresholds and splits. The adjacent source link
 leads to the training or intervention implementation and its exact
 constants. The full records include failed seeds and controls.
 The early designs have their [own index](../RESULTS.md#first-round-with-the-original-speaker).
+
+## Raw result files
+
+[This inventory](checks/result_files.csv) locates every archived
+`*_result.json` at the last export, including the separate
+repeat directory. [Its checker](result_files.py) compares each
+file to its 16-byte BLAKE2b digest of compact, key-sorted JSON.
+With `--compare` it also requires the original record to agree
+on every field. The first batch is the main working directory and
+can include later revisions. Repeat indicates the separate directory
+used for checking initial parameters. The same filename can occur
+in both. Neither label is a statement about the result.
+
+The B1s restart report stores an extra digest of every sequence
+of state fingerprints and copies of its first and final digest.
+The checker verifies these and removes only those three redundant
+values to recover the original record. The per-event hashes are
+now included on every trial. They contain no model tensors.
+Training records, examples and visits have separate indexes above.
+All score tables are generated from the full measured files.
 
 ## First-round settings
 

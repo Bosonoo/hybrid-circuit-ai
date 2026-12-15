@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:47:00 UTC • 2,862 original result records checked against public files
+
+[Raw index](round2/checks/result_files.csv). All fields and
+filenames matched, including 126 repeat records. Restored every
+per-event state fingerprint in all 12 B1s files, recomputed all
+1,152 chain checksums and compared both endpoints. The score file
+remained byte-identical. No live state, snapshot or model tensors
+published. Public and private checks succeeded. This is an archive
+comparison, with no new scores.
+
+[Interim invoice](round2/COSTS.md). The completed CP1R run now
+shows USD 0.369 and PW1R so far USD 0.128. Round two USD 37.828.
+Both rounds USD 46.536. PW1R is in progress.
+
 ## 2026-12-15 20:43:23 UTC • B1c all event records and B1f sealed prompts
 
 [Full visits](round2/checks/visits/README.md). Rebuilt every

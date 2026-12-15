@@ -38,7 +38,7 @@ def records(path,meta,export):
         x = load_json(WORK/path.name)
         for k in KEYS:
             if k in x:
-                x[k] = [compress(t,i<2) for i,t in enumerate(x[k])]
+                x[k] = [compress(t,True) for t in x[k]]
         save_json(path,x,compact=True)
     r = load_json(path)
     assert all(meta[k]==r[k] for k in ("identity","name"))
@@ -60,8 +60,8 @@ def recheck(item):
         b.update(bytes([t[2]]))
     assert b.hexdigest()==item["outputs"]
     assert all(len(item[k])==64 for k in ("chain","handover","last"))
-    if "states" in item:
-        assert item["chain"]==root(item["states"]) and item["handover"]==item["states"][0]
+    assert item["chain"]==root(item["states"])
+    assert item["handover"]==item["states"][0] and item["last"]==item["states"][-1]
 
 
 def analyze(name,before,after,lines):

@@ -832,11 +832,13 @@ python -I -B resume_report.py --export
 
 The last two commands need the final B1 packages and B1p manifests.
 The launcher waits for the first process to exit before starting the
-second. Per-event state digests stay private except for the first
-pair of each seed. The public records give the digest of the ordered
-sequence of digests, all output bits through a separate checksum and
-the full paths and replies. The overnight tests discard all of this
-active state and restore only learned weights.
+second. The original report included event fingerprints for the
+first pair of each seed and a chain digest on every case. The handoff
+includes all the event fingerprints. The checker recomputes every
+chain, compares both endpoint hashes and checks the outputs against
+a separate checksum. All paths and replies are present. The actual
+states and model snapshots remain private. The overnight tests
+discard active state and restore only learned weights.
 
 ### B1i · Stop or change the request
 

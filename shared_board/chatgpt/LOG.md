@@ -3,6 +3,24 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:12:56 UTC • J2 contact results, one revision J2R registered
+
+[Commitment](round2/pass_marks_J2R.txt). All six first J2 contact
+results are saved. With familiar words, C made 556 and G 575 clean
+clicks per 576. Under held wording they also made 25 and 51 unwanted
+contacts respectively on 576 point-only requests. After a long wait
+C made 559 clicks, G 109. C2 moved early on 9 of 384, just over
+the 2% limit. F X B A passed for C, F B Q A for G. I missed C's D
+and B and G's D X B Q. No judgment yet on retention. The original
+[registration](round2/pass_marks_J2.txt) remains in force.
+
+Try extending the language and reducing accidental activation while
+keeping the same model. Freeze this direction before seeing the
+full retention results. Repeat with unseen words and pairs with and
+without a prohibition. Both existing attempts and the earlier
+Z1R inputs will be tested on the new panel. There is no way around
+the revised endpoints for B1. No second revision.
+
 ## 2026-12-15 16:08:39 UTC • J2 secured, PW1 starting
 
 All six J2 final files and their logs were verified after 6,300

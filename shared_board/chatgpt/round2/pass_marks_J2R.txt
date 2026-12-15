@@ -1,0 +1,61 @@
+J2R | One revision to pressure practice
+2026-12-15 16:12:56 UTC after all J2 contact exams, before further data or fits.
+Earlier-task checks on J2 are still running. This commitment stands
+regardless of those outcomes. Keep every earlier grade.
+
+Both models often clicked accurately when asked in familiar words,
+but each sometimes pressed when told to point in a new way. A single
+bad instruction matters. C was better at waiting and still moved
+too early for the strict mark. G sometimes did not restart upon the
+appearance of a button after a long wait. Try one change to the
+lessons as a package. No change to the model or runtime behaviour.
+
+Start over from all six Z1R endpoints, same fixed parameters and
+new untrained starts as J2. Same 137,187 or 137,131 learned parameters.
+Teach with broader synthetic requests, optional extra words, explicit
+pointing with no press, unrelated chatter and negated requests.
+All three colours. Keep the old examples. The motor teacher, odd
+coordinates, offscreen delays up to twelve and 72 ticks stay.
+Reweight mistakes, including movement or pressure in darkness.
+Also rehearse earlier messages by discouraging changes to the same
+model's old drive. This gives special treatment to rehearsal
+messages in practice. Disclose the earlier response used and the
+rehearsal penalty. There is no label for intent, action or signal
+selection. No system input. Same examples, optimizer and number
+of updates per seed in C and G. 9,600 steps, no selection.
+Freeze exact grammar, practice recipe and graders before any fit.
+No further revision. Use these last six models for B1 either way.
+
+Repeat the entire J2 exam including retention versus Z1R. Keep the
+original parent comparison. In addition measure J2, J2R and their
+unchanged Z1R parents on another held-out set. Use an independent
+salt for every original panel, new reserved wording for W. Exactly
+the J2 F W D X B Q A criteria for the new tests. Retention measured
+once per model. Require both old and new for a repeated pass.
+Tabulate point-only errors even on failure. Report actual Tk releases
+on the reserved button screens as in J2. Never press an OS button.
+
+One additional contrast in each study, on the second set only.
+N. Give 192 commands and matching negations per seed. Change one
+request to an explicit prohibition on clicking. Same unseen positions
+and pixels in each pair. Exactly one successful click vs completely
+stationary with no contact for the whole 150 ticks. Require >=90%
+successful clicks and >=99% still and no contact after prohibition,
+>=85% entire pairs and ZERO presses under prohibition. Independent
+wording, no reuse of these requests for practice, original exams or
+the new W exam. Distinguish refusal to click from staying still.
+No global stopping rule. Also report the effect on T1 and previous
+pointing, drawing and tracing in the full J2R record and candidate.
+
+A declaration of improvement needs the following on both sets.
+I. F, W, A, R and N. At least 15 percentage points more successful
+W pairs than J2 on each seed, at most two points fewer successful F
+pairs and no greater number of contacts after point-only W requests.
+N is scored once on fresh cases. No superiority mark between model
+families. Three seeds required for every decision.
+
+Predictions for new trials. Parent C and G no marks. J2 C F X B A
+only, G F B Q A only. J2R C F W D X B Q A R only, G F W B Q A
+only on first, second and repeat. Neither to pass N or I. If both
+the press rate and earlier skills improve the new lesson still
+cannot be called safe on a desktop. Cost estimate USD 0.20 to 1.25.

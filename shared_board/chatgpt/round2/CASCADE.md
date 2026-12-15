@@ -8,6 +8,59 @@ both. The second half, in a separate pulse, determines which answer
 is right. [Protocol](pass_marks_CA1.txt) · [Examples](cascade_data.py)
 · [Circuit](cascade_model.py) · [Interventions](cascade_test.py).
 
+### Should the biggest signal win?
+
+**Let several paths meet.** Removing the single largest input to
+each cell still allowed the circuit to get 2,118 groups completely
+right. Keeping only the largest left 584. The signals can agree,
+cancel or change one another's direction. No rule deliberately
+selects a winning path in the ordinary model.
+
+Here is a direct comparison on the **same** test each time. Imagine
+three codes for three colours. Two codes start the same way and two
+end the same way. The circuit gets the start of a question, waits
+through twelve blank steps, then receives its end. All three codes
+are queried separately from the same starting state. A whole group
+requires three correct answers. All codes are outside practice.
+
+| Change during or after the last clue | Changing wires | Fixed wires | GRU |
+|---|---:|---:|---:|
+| Read on the last clue | 422 | 57 | 79 |
+| Read three ticks later, as practised | 2,255 | 140 | 319 |
+| Read twelve ticks later | 1,049 | 32 | 57 |
+| Read 96 ticks later | 96 | 18 | 10 |
+| Repeat the full pulse four times | 570 | 36 | 181 |
+| Repeat a quarter pulse four times | 2,235 | 89 | 151 |
+| Keep the single strongest outside input per receiver | 584 | 83 | 37 |
+| Remove just that strongest input | 2,118 | 82 | 161 |
+| Keep the strongest tenth per receiver | 1,996 | 129 | 181 |
+| Keep just one exit per sender | 329 | 82 | 50 |
+
+Whole groups out of 2,304, adding three runs of 768. These are
+counts for understanding the effect. All pass decisions still use
+every seed separately. After the timing rows each intervention uses
+the normal clock. All paths participate unless specified. Each
+choice of connections is made again at each of the final four
+steps, with sensor and self unchanged. On the GRU it only alters
+the candidate update, leaving the gates alone.
+
+Recount the second, exact-start CA1R replay in the
+[timing results](results/CAT/second.txt) at T12, [pulse and outgoing
+paths](results/CAV/second.txt) at gap 12 and [incoming
+paths](results/CAS/second.txt) at gap 12. C and F have 80 nodes.
+C also has 6,400 live numbers on the links. This GRU has 58 hidden
+numbers and similar learned parameter count. The [message
+test](PULSE_WORLD.md) includes a separate GRU with equal live state.
+No external memory or intermediate teaching label is used here.
+
+One important distinction is that the last clue carries information.
+Its strength is fixed but its direction depends on the question.
+[FP1](pass_marks_FP1.txt) separately asks whether exactly the same
+pulse can release different answers **after** a complete question.
+Changing the pulse duration in the table also changes what the
+network saw relative to practice. It does not establish a universal
+best voltage or duration.
+
 ### What happens to the pulse
 
 Each node retains a differential voltage v between -1 and 1. Each

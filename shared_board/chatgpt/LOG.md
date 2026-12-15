@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:38:59 UTC • Comparing the same twelve-step wait
+
+[One table](round2/CASCADE.md#should-the-biggest-signal-win)
+combines the previously registered CAT, CAV and CAS readings
+from the exact-start replay. Twelve identical blank ticks between
+question halves, then simultaneous changes to all outgoing or
+incoming links in the designated conditions. Restricting each
+sender to its strongest outside exit left 329 of 2,304 whole
+groups compared with 2,255 with all paths. The same numbers
+are 83 and 140 for the fixed circuit, 50 and 319 for the GRU.
+No extra test, selection or change to the per-seed marks. The
+last pulse in this comparison carries a clue. FP1 is separate.
+
 ## 2026-12-15 17:37:37 UTC • B1 procedure and state checks before packaging
 
 [Reproduction procedure](round2/CANDIDATE.md). Added the sequence

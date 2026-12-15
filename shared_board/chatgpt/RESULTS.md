@@ -13,6 +13,77 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## PW1 • One pulse and three blank steps carried a conversation
+
+[Scores and all forecasts](round2/results/PW1/digest.txt) ·
+[Open the preview locally](round2/PULSE_WORLD.md) ·
+[Viewer checks](round2/results/PWa/digest.txt)
+
+The circuit heard one line as one pulse. It let that pulse travel
+for three more steps before answering. Only 80 voltages and 6,400
+temporary connections survived between messages. It could remember
+a name across a picture description and a cup game. The other three designs often said
+a plausible name, just the wrong one. In the fixed example all three
+circuits said Rex. None of the other nine runs did.
+
+Here is what happened over both pairs of readers, pooling counts
+only to explain them. A told answer requires the entire line.
+A visit requires **every** answer and drawing, excluding truncated
+visits. Results on longer conversations than practice are separate.
+
+| Correct | Circuit | Fixed links | GRU | GRU with links |
+|---|---:|---:|---:|---:|
+| Told answers | 87.95% | 12.38% | 16.34% | 10.77% |
+| Told after 11 or more turns | 60.80% | 6.50% | 9.96% | 6.50% |
+| Corrected pictures from memory | 92.43% | 2.72% | 11.87% | 0.81% |
+| Immediate requested pictures | 94.63% | 93.33% | 93.99% | 95.02% |
+| Whole short visits | 70.99% | 7.25% | 8.85% | 6.54% |
+| Told answers on long visits | 72.09% | 11.19% | 13.03% | 9.61% |
+| Whole long visits | 8.75% | 0% | 0% | 0% |
+
+**Did the connections actually matter?** With the circuit running
+normally it got 47,505 of 54,012 told answers right. Clear the link
+histories before each new message, leave the nodes and say the
+same things. It got **zero**. Clear just the nodes and it still
+got 36,437. Removing links from the GRU with the same 6,480 state
+values changed its very low result from 10.77% to 10.80%. Cutting
+something can disrupt a model. The independent fixed-link training
+supports a role for changing connections too.
+
+**Did time help?** Reading after one tick got 12,799 right (23.70%).
+Waiting the three extra ticks raised that to 87.95%. Leave the pulse
+on at full strength for all four and get 42.91%. Hold a quarter
+strength and get 64.31%. Reducing the peak did not preserve the
+score as well as in the small colour game. The altered replies did
+not affect later states. The model was trained for one specific delay.
+
+**Where it failed.** Just 507 of 5,796 long visits were right
+throughout. Counting in them fell to 49.86%. Of 753 unfamiliar
+pictures asked from memory in the short tests, 386 were right.
+The 92.43% average on corrected pictures hides 473/530 (89.25%)
+on C1's second set, four short of the minimum. Keep the failed mark.
+[DW1](round2/results/DW1/digest.txt), with more designed memory,
+remains stronger on long visits at 67.03% whole.
+
+C passed V0 B1 B2 B3 B4 B5 B8 S M D. I wrongly expected it to
+miss B4 and S and pass B6. F G P passed just V0 B5 B8. I wrongly
+predicted B3 for each, and B1 B2 B6 D for P. My prediction of
+little effect when clearing P's histories held. No family passes
+the full B7 group or H advantage rule.
+
+**Credit.** From scratch, three seeds per design, 18,000 batches,
+same practice and replies as DW1, final weights only. We chose the
+world, word and pen vocabulary, sentence boundaries, pulse rule,
+three silent steps, within-line encoder, output clock, and measure
+of success. No supplied roles, timing of corrections, stored list of
+facts, independent answering controller or auxiliary target. C and F
+isolate wire history. The two GRUs also change the local word and
+pen cells. All use about 710,000 learned numbers. Resuming restores
+the same live state, including mistakes. It does not establish
+overnight learning. PWa reproduced the states and replies of all
+12 trained models while showing them. All PWa predictions held.
+The window shows a toy conversation and a grid, with no live screen.
+
 ## J2 • Could it click, wait and leave a button alone?
 
 [Full counts and earlier skills](round2/results/J2/digest.txt)

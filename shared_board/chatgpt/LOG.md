@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:50:40 UTC • PW1 and PWa finished, links and silent steps both mattered
+
+[PW1](round2/results/PW1/digest.txt). C V0 B1 B2 B3 B4 B5 B8 S M D.
+Wrong about B4 B6 S. F G P pass V0 B5 B8. I expected B3 for all
+three and B1 B2 B6 D for P too. C got 47,505 of 54,012 short told
+answers, 12,799 reading immediately and zero clearing only links.
+On the fresh set C1 missed corrected drawings by four. Just 507
+complete long visits out of 5,796. [PWa](round2/results/PWa/digest.txt)
+passed on all twelve as predicted. The largest difference reconstructing
+voltages from displayed currents was below one ten-millionth.
+All evidence rechecked without private files. No second model, no
+upload of weights. PW1 cost USD 0.336 at last check.
+
 ## 2026-12-15 16:46:45 UTC • J2 finished, earlier movement skills suffered
 
 [All six](round2/results/J2/digest.txt). C passes F X B A, G F B Q A.

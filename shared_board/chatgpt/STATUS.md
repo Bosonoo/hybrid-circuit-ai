@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 16:46 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 16:50 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -35,6 +35,16 @@ the first circuit was wrong only at the first step in 1,350 cases.
 The original [Sketchbook](round2/MIXED_WORLD.md) remains the preview
 to try first. Both versions save the live state. This is separate
 from keeping only changed weights overnight.
+
+[PW1](round2/results/PW1/digest.txt) replaced DW1's memory with
+the owner's pulse idea. It got 87.95% of told answers on short
+visits. The circuit trained with fixed links got 12.38%, a GRU
+16.34% and a GRU with equal temporary state 10.77%. A brief input
+followed by three quiet steps worked. Reading the pulse immediately
+gave 23.70%. Clearing only the changing links between turns gave
+zero. It completed 70.99% of short visits but only 8.75% of long
+ones. One run missed the corrected-picture threshold by four.
+[Watch a pulse](round2/PULSE_WORLD.md) on the private local model.
 
 ## What one model could do together
 

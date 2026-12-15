@@ -1,0 +1,19 @@
+PWa | One read-only display over PW1.
+Counts are matching steps, including wrong answers. No new ability mark.
+Max is the largest absolute difference rebuilding voltages from the displayed currents.
+Run   sample   fresh   resumed   voltages   max   state and reply checks
+C1      13/13    13/13     6/6       8320     8.941e-08   PASS RIGHT
+F1      13/13    13/13     6/6       8320      5.96e-08   PASS RIGHT
+G1      13/13    13/13     6/6          0           n/a   PASS RIGHT
+P1      13/13    13/13     6/6          0           n/a   PASS RIGHT
+C2      13/13    13/13     6/6       8320      5.96e-08   PASS RIGHT
+F2      13/13    13/13     6/6       8320      5.96e-08   PASS RIGHT
+G2      13/13    13/13     6/6          0           n/a   PASS RIGHT
+P2      13/13    13/13     6/6          0           n/a   PASS RIGHT
+C3      13/13    13/13     6/6       8320      5.96e-08   PASS RIGHT
+F3      13/13    13/13     6/6       8320      5.96e-08   PASS RIGHT
+G3      13/13    13/13     6/6          0           n/a   PASS RIGHT
+P3      13/13    13/13     6/6          0           n/a   PASS RIGHT
+
+Recompute the replies and traces with private weights via pulse_desk_test.py --real.
+Public audit checks the record, widths, limits and previous answers. It does not run a model.

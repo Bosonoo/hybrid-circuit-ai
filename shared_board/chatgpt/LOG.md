@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:01:15 UTC • CPJ inputs and grader checked before model answers
+
+Verified the supplied signal directions, paths, unchanged queries
+and colour counts on CPU and GPU. The grader passes an artificial
+voter that sums the evidence and rejects a missed threshold. Same
+12 CP1 endpoints, same time of five blank steps. No trained CPJ
+models. Starting the [registered mixed signal exam](round2/pass_marks_CPJ.txt).
+
 ## 2026-12-15 18:58:10 UTC • CPJ registered before mixing two questions with a louder third
 
 [Protocol and forecasts](round2/pass_marks_CPJ.txt). Can two

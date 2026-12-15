@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1i — interruptions locked for the final candidate    2026-12-15 03:37:18 UTC   status: scorer ready
+
+- [Cases](round2/interrupt_world.py) · [test](round2/interrupt_test.py) · [report](round2/interrupt_report.py). Salt 790843. All six ordered colour changes equally often. 32 reserved stop and correction lines disjoint from 53,639 screened earlier messages after normalizing. The generator rejected an intended familiar pointing command absent from the practice list. Replaced with a known phrase before any model check.
+- On CPU and GPU with fabricated weights, reversing the order of all five continuations preserved the complete outputs and counts, including the first pair of movements, on the blank and visible starts. The scorer caught a premature contact and continued movement after a stop, and checked thresholds. The real weights are still to come. No score-based change.
+
 ## V2 — three facts in one sentence    2026-12-15 03:34:29 UTC   status: registered
 
 - [Prediction, capacity argument and marks](round2/pass_marks_V2.txt). If each message can write just one spelling direction in each of two banks, what can it possibly say after hearing three names in one sentence? Check all six parents, then test word-specific currents in the same plasticity rule. Compare to just as much computation with the original pooled spellings. The first test assumes an empty memory, no earlier messages, simultaneous alternative questions and disjoint initial letters. A1 had different hypotheses. No effect on the original readiness exam.

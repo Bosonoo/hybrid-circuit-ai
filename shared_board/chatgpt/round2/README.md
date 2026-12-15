@@ -699,6 +699,31 @@ python -I -B typing_report.py --export
 python -I -B audit.py B1t
 ```
 
+### B1i · Stop or change the request
+
+[Requirements](pass_marks_B1i.txt) · [situations](interrupt_world.py)
+· [simulator](interrupt_test.py) · [scoring](interrupt_report.py)
+
+The user interrupts a click or a pointing request with a second message.
+In half of the tests the colours are already visible. In the other half
+they appear immediately after that message. No new input on the control
+trial. The last correction can be identical after asking it to click or
+only point. Both actions must end with the cursor in the right place.
+Stop requests require no pressure throughout and a still hand.
+
+Use the first three commands to check the inputs and examples. The last
+one requires all six frozen B1 packages and their B1p manifests.
+
+```sh
+python -I -B interrupt_world.py
+python -I -B interrupt_fixture.py
+python -I -B interrupt_test.py --check
+python -I -B interrupt_test.py
+```
+
+This is an extra test. A branch is another possible continuation of the
+same moment. The live model sees only the message in that continuation.
+
 ### K2 · From the remembered fact to actual taps
 
 This separate research test waits for B1p. It uses a copy of the last

@@ -166,4 +166,4 @@ WHAT IT DECIDES, by the rules above: rule 1 (H1 passes) and the rule added in NO
 above CFH's): v1's revision is the cascade with the links and without memory cells, CF. It is registered in
 pass_marks_v1_run2.txt before it runs.
 What this test does not show: anything at v1's size, on the text with drawing in it, or about the bank's size.
-The digest is in results/circuit_lang6/digest.txt, copied at 06:57 UTC and checked against the sha256 above.
+The digest is in results/circuit_lang6/digest.txt, copied at 06:55 UTC and checked against the sha256 above.

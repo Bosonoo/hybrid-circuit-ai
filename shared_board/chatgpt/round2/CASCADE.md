@@ -1,4 +1,4 @@
-## CA1. The owner's fixed pulse
+# CA1. The owner's fixed pulse
 
 An event lasts one tick and has unit Euclidean norm. A colour and
 invented identifier arrive together. Each of three statements does
@@ -50,6 +50,57 @@ also explores training recurrent models with changing connections.
 study physical working memory. CA1 is a numerical experiment with
 active electronics and a deliberately chosen update rule. It gives
 no measurement of a physical memristor or of energy consumption.
+
+### What rejoining paths can do
+
+Consider a single input pulse x in a simpler, linear version with
+a fixed one-tick transition T. After two steps, node i receives
+
+```text
+(T² x)_i = sum_j sum_k T_ij T_jk x_k
+```
+
+Each product is the contribution of one two-hop path. The sum does
+what a hard winner cannot. Three paths carrying +0.2 can outweigh
+one carrying -0.5. Two large contributions of opposite sign can
+cancel. A later pulse y adds another term. After one more step it
+is T³x + Ty if y arrived at the preceding step. The older signal
+does not have to leave before the next arrives.
+
+The actual model adds saturation and a balance that changes on every
+edge, so the second pulse can affect what becomes of the first. It
+is possible for stored traces to outlive the visible activity. For
+instance, if every transient is zero, the link retention after 100
+ticks is 0.995^100, about 61%. With a current flowing there is a
+different retention factor on each link. That arithmetic cannot
+predict how well the model will remember an answer.
+
+Two different changes take place. During a visit the local currents
+alter temporary conductances. Across visits the final task loss trains
+the projections, areas, balance, speed and gain by gradient descent.
+A cascade has no built-in way to know it reinforced a bad guess.
+There is no ongoing change to permanent weights at inference here.
+
+### How this differs from the companion
+
+The [word model](pulse.py) already has fast connections between a
+learned address and the spelling or sense of a word. The later
+[association rule](associations.py) writes a projection from one
+pattern to another when a message comes in. Those mechanisms give
+the circuit a specified place to write and read. The
+[command feedback](modulation.py) lets an incoming instruction
+change the effect of the preceding state. CA1 instead places memory
+on all the recurrent connections. Every tick can change it, even
+while the circuit is forming the answer. That makes memory easier
+to disturb. It is also why the swapping controls matter.
+
+For a repeatable view of one trajectory, run
+`python -I -B cascade_replay.py` after the CAB measurements below.
+It takes the first held-out group from circuit seed one, with one
+blank tick between the two halves. The private output contains all
+80 node voltages and the largest 32 signed recurrent contributions
+for each tick. The replay checks the final three answers against the
+test file. Its intermediate outputs have no training targets.
 
 ### Checks and limitations
 

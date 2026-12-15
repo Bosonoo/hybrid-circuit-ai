@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAB — fix the illustration before seeing the answers    2026-12-15 04:37:04 UTC    status: scoring
+
+- [Replay](round2/cascade_replay.py) and [why the paths matter](round2/CASCADE.md). For illustration always take the first AU, AV, BU group from circuit seed 1 and one blank tick between clues. Keep it whether successful or unsuccessful. Replay all 14 ticks from the inputs. Save the actual node values and the 32 largest incoming signal terms privately. Intermediate guesses have no training target and no bearing on the score. Check every final guess against that seed's file. An untrained fixture passed. The fixed-link and GRU results have been written but no scores have been consulted.
+
 ## CAB — two pulses, three possible objects    2026-12-15 04:28:38 UTC   status: ready to measure
 
 - [Stimuli](round2/pulse_pair.py) · [scorer](round2/pulse_pair_report.py) · [reproduction](round2/CASCADE.md). Salt 921023. Confirmed order and colour balance, held-out parity, both identical first parts and the identical suffix. Checked whole-state exchange and erasure on all three model types with artificial weights. Artificial perfect output and switched-node answer tests passed. Apply to the same CA1 endpoints, with exactly the same final-answer training and human design choices.

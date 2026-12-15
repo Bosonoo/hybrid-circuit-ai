@@ -1,0 +1,52 @@
+DPX | Can the same state say the new picture it cannot draw?
+2026-12-15 07:15:45 UTC after the DW1 digest, before creating any new history.
+
+Every ordinary DW1 endpoint, same histories, whole lines, vocabularies,
+exact newline, output clock and scoring method. Repeat on DW1R if
+revised. Use no further practice for this study. No search, correction
+or second attempt. All three seeds of the circuit and matched GRU.
+The prober alone knows how a picture is built. The original exact
+results and the separate unpractised threshold N stand.
+
+Equal weight for each of the 64 pictures. Per picture, 32 histories
+from the two forms each of introduction, correction, word question
+and immediate drawing request, and zero or twelve intervening turns.
+The old picture is a different, practised combination. The correction
+is the target. Use a fixed unmodified conversation without pictures
+as the intervening turns, generated separately per matched condition.
+From identical copies of the state, request:
+  1. the picture in words
+  2. the picture in steps from memory
+  3. the same picture in steps with its description in the request
+  4. the same description in the request but after the same history
+     with a different correction (the first direction rotated by 180).
+Record the acknowledgement of the correction as well. No reply
+enters the next prompt. Run each condition once, independently.
+Report all exact counts by picture and split, both delays. Also
+count on errors the starting symbol, length (all symbols must be
+directions and terminated), longest exact prefix, legal picture
+and frequency of the most frequent wrong answer. Describe only.
+Do not treat contexts with the same shape as independent new shapes.
+
+Marks on both delays separately for each seed. Require the same
+decision to pass both delays. Rates for new pictures only except F.
+F. Familiar 56, >=95% each of word answer and three drawings.
+W. >=90% exact description of what is now wanted.
+D. >=75% exact in each of the three drawing conditions.
+E. >=10% get the entire description right AND fail the drawing
+   from memory. Also require W. This is a symptom, not a causal
+   explanation of how the answer formed.
+L. >=90% right first symbol from memory. At least 90% overall
+   generate the right number of steps with a stop.
+S. At least 95% identical drawings on the two identical immediate
+   requests despite different held corrections. Exact or not.
+A family can pass E and D together. Report how often adding the
+description rescues a failed drawing versus spoils a correct one.
+
+Forecast DW1 C and G F W E S pass, D L fail. Expect that both
+usually know the requested words, but cannot unroll the drawing.
+An alternative is a failure on the description itself. For DW1R
+if it runs I predict F W D L S pass and E fails, both models.
+No training state or influence of probe outcomes on the current
+predictions. The only adjustments allowed would be the one DW1R
+revision, registered separately before training.

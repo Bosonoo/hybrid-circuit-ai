@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 07:15:47 UTC • DPX registered, ask for words and pen steps from one state
+
+[Plan and predictions](round2/pass_marks_DPX.txt). Equal weight to
+each of the eight unpractised pictures, all 56 familiar ones too.
+Compare a request to describe what changed with a request to draw
+it. Another pair gets a description in the request after compatible
+or conflicting histories. I expect correct speech alongside drawing
+errors on both models. No extra practice.
+
 ## 2026-12-15 07:14:25 UTC • Z1R exact practice locked before training
 
 [Original risks, marks and forecasts](round2/pass_marks_Z1R.txt).

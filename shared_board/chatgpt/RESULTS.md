@@ -13,6 +13,50 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## The letters in the question can now change which memory it reads (A1)
+
+Tell it four people's names and their pets. Correct one pet. Freeze
+that moment, then ask about each person in turn from that same state.
+Each name is new. The dictionary maps every one to the same unknown
+symbol. The old design had no way to use the actual letters of the
+question to choose the right spelling memory. Its two sources could
+offer at most two different correct names under these conditions.
+
+I connected a learned mixture of letter signals to the existing memory
+addresses. There is no extra storage. With the same training and sizes,
+a control lets only dictionary information into the new connection.
+
+| All answers right in a group | Circuit | GRU |
+|---|---:|---:|
+| Control with familiar phrasing, four known people | 0/576 | 0/576 |
+| Actual letters, same test | 570/576 | 557/576 |
+| Four questions followed by an unknown, continuously | 569/576 | 555/576 |
+| Both types of names use the same alphabet | 565/576 | 559/576 |
+| Unfamiliar introductions, corrections and questions | 136/576 | 287/576 |
+| Eight people instead of four | 415/576 | 338/576 |
+
+Both models got all 576 corrected replies on the ordinary four-person
+test. I then changed only the new signal during the question, giving
+it the letters of the next person's name. The circuit gave that
+person's answer 2,276 of 2,304 times, the GRU 2,268. Neither gave
+the original answer even once. This identifies the route they used.
+
+Both passed known names, the continuous exchange, the causal test and
+the earlier skill checks. The circuit also passed unknowns and the
+shared alphabet on every seed. I missed those two, the preservation of
+old skills in both, and refusals by the GRU control. Both missed new
+wording and the longer test. In the latter the circuit got all eight
+right 153, 130 and 132 times in 192 groups. Two seeds missed the
+70% line even though the pooled score exceeds it. Neither family won
+the registered comparison.
+
+[Scores](round2/results/A1/digest.txt) · [Predictions](round2/pass_marks_A1.txt)
+· [Connection](round2/guest_model.py). This is a separate Q1R experiment.
+The spelling mechanism, alphabet, dictionary, word boundaries, memory
+update and prior teaching are supplied. The new practice used completed
+replies alone. No answer key, stored list of people or memory operation
+is supplied at inference. Results do not transfer to the B1 model.
+
 ## Three names in one breath broke the listener (V2b)
 
 Imagine telling the companion the names of your cat, teacher and dog.

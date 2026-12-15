@@ -1,0 +1,200 @@
+A1 | Four new guests and their pets. Ordinary dictionary control A1u and literal current A1.
+192 groups. D disjoint alphabets, W new wording, V shared alphabet, L eight people.
+D/W/V out of 768, L 1536. Unknown and corrected out of 192. Intact out of 576 or 1344.
+Series all people then the unknown. Next changes only the new input, donor scores with that change.
+Perfect requires every known reply and a correct refusal. Any nonempty wrong refusal counts against invented.
+Run panel correct possible all corrected stale intact unknown invented perfect missed_end move ink max_correct max_possible
+A1u C1 D      189 195 0 186 0 3 192 0 0 0 0 0 2 2
+A1u C1 W      52 207 0 41 4 11 176 16 0 0 0 0 2 2
+A1u C1 V      190 192 0 190 0 0 191 1 0 0 0 0 1 1
+A1u C1 L      187 198 0 181 0 6 186 6 0 0 0 0 2 2
+A1u C1 series 188 195 0 185 0 3 192 0 0 0 0 0 2 2
+A1u C1 next   189 195 0 186 0 3 192 0 0 0 0 0 2 2
+A1u C1 donor  3 195 0 0 5 3 192 0 0 0 0 0 1 2
+A1u C1 D maximum key and pet difference 0.0 0.0
+A1u C1 D history acknowledgements, movements, ink /960 960 0 0
+A1u C1 parameters, trained and state 4285612 2812954 128235
+A1u G1 D      198 198 0 192 0 6 191 1 0 0 0 0 2 2
+A1u G1 W      56 219 0 49 5 7 155 37 0 0 0 0 2 2
+A1u G1 V      193 193 0 192 0 1 192 0 0 0 0 0 2 2
+A1u G1 L      196 196 0 192 0 4 187 5 0 0 0 0 2 2
+A1u G1 series 198 198 0 192 0 6 191 1 0 0 0 0 2 2
+A1u G1 next   198 198 0 192 0 6 191 1 0 0 0 0 2 2
+A1u G1 donor  5 198 0 0 6 5 191 1 0 0 0 0 1 2
+A1u G1 D maximum key and pet difference 0.0 0.0
+A1u G1 D history acknowledgements, movements, ink /960 960 0 0
+A1u G1 parameters, trained and state 4254128 2802366 128081
+A1u C2 D      198 198 0 192 0 6 191 1 0 0 0 0 2 2
+A1u C2 W      43 218 0 41 2 2 191 1 0 0 0 0 1 2
+A1u C2 V      193 193 0 192 0 1 192 0 0 0 0 0 2 2
+A1u C2 L      195 195 0 192 0 3 179 13 0 0 0 0 2 2
+A1u C2 series 197 197 0 192 0 5 191 1 0 0 0 0 2 2
+A1u C2 next   198 198 0 192 0 6 191 1 0 0 0 0 2 2
+A1u C2 donor  4 198 0 2 3 2 191 1 0 0 0 0 1 2
+A1u C2 D maximum key and pet difference 0.0 0.0
+A1u C2 D history acknowledgements, movements, ink /960 960 3 0
+A1u C2 parameters, trained and state 4285612 2812954 128235
+A1u G2 D      135 198 0 129 2 6 192 0 0 0 0 0 2 2
+A1u G2 W      60 212 0 54 1 6 187 5 0 0 0 0 2 2
+A1u G2 V      139 194 0 137 0 2 192 0 0 0 0 0 2 2
+A1u G2 L      120 193 0 119 0 1 190 2 0 0 0 0 2 2
+A1u G2 series 134 197 0 129 2 5 192 0 0 0 0 0 2 2
+A1u G2 next   135 198 0 129 2 6 192 0 0 0 0 0 2 2
+A1u G2 donor  5 198 0 1 2 4 192 0 0 0 0 0 1 2
+A1u G2 D maximum key and pet difference 0.0 0.0
+A1u G2 D history acknowledgements, movements, ink /960 960 2 0
+A1u G2 parameters, trained and state 4254128 2802366 128081
+A1u C3 D      164 196 0 160 1 4 148 44 0 0 0 0 2 2
+A1u C3 W      43 177 0 31 3 12 123 69 0 0 0 0 2 2
+A1u C3 V      158 194 0 156 0 2 135 57 0 0 0 0 1 2
+A1u C3 L      148 185 0 146 0 2 88 104 0 0 0 0 2 2
+A1u C3 series 164 195 0 161 1 3 186 6 0 0 0 0 2 2
+A1u C3 next   164 196 0 160 1 4 148 44 0 0 0 0 2 2
+A1u C3 donor  2 196 0 0 2 2 148 44 0 0 0 0 1 2
+A1u C3 D maximum key and pet difference 0.0 0.0
+A1u C3 D history acknowledgements, movements, ink /960 960 0 0
+A1u C3 parameters, trained and state 4285612 2812954 128235
+A1u G3 D      191 191 0 177 3 14 188 4 0 0 0 0 2 2
+A1u G3 W      39 140 0 29 7 10 173 19 0 0 0 0 1 2
+A1u G3 V      189 191 0 178 1 11 191 1 0 0 0 0 2 2
+A1u G3 L      175 180 0 163 0 12 173 19 0 0 0 0 2 2
+A1u G3 series 193 193 0 178 3 15 191 1 0 0 0 0 2 2
+A1u G3 next   191 191 0 177 3 14 188 4 0 0 0 0 2 2
+A1u G3 donor  18 191 0 14 1 4 188 4 0 0 0 0 2 2
+A1u G3 D maximum key and pet difference 0.0 0.0
+A1u G3 D history acknowledgements, movements, ink /960 960 0 0
+A1u G3 parameters, trained and state 4254128 2802366 128081
+A1 C1 D      767 767 191 192 0 575 192 0 191 0 0 0 4 4
+A1 C1 W      482 630 56 106 20 376 184 8 55 0 0 0 4 4
+A1 C1 V      765 765 189 192 0 573 191 1 188 0 0 0 4 4
+A1 C1 L      1493 1497 153 189 0 1304 187 5 148 0 0 0 8 8
+A1 C1 series 767 767 191 192 0 575 192 0 191 0 0 0 4 4
+A1 C1 next   0 192 0 0 0 0 192 0 0 0 0 0 0 1
+A1 C1 donor  767 767 191 192 0 575 192 0 191 0 0 0 4 4
+A1 C1 D maximum key and pet difference 0.9572651982307434 1.6088470220565796
+A1 C1 D history acknowledgements, movements, ink /960 960 0 0
+A1 C1 parameters, trained and state 4285612 2812954 128235
+A1 G1 D      758 764 182 192 0 566 179 13 169 0 0 0 4 4
+A1 G1 W      629 692 108 141 29 488 157 35 95 0 0 0 4 4
+A1 G1 V      763 766 187 192 0 571 180 12 176 0 0 0 4 4
+A1 G1 L      1440 1470 111 192 0 1248 155 37 89 0 0 0 8 8
+A1 G1 series 759 765 183 192 0 567 190 2 181 0 0 0 4 4
+A1 G1 next   0 192 0 0 0 0 179 13 0 0 0 0 0 1
+A1 G1 donor  754 764 178 192 0 562 179 13 166 0 0 0 4 4
+A1 G1 D maximum key and pet difference 0.9065234661102295 1.655440330505371
+A1 G1 D history acknowledgements, movements, ink /960 960 0 0
+A1 G1 parameters, trained and state 4254128 2802366 128081
+A1 C2 D      766 767 190 192 0 574 186 6 184 0 0 0 4 4
+A1 C2 W      532 728 74 126 23 406 173 19 61 0 0 0 4 4
+A1 C2 V      762 764 186 192 0 570 186 6 180 0 0 0 4 4
+A1 C2 L      1466 1477 130 184 0 1282 184 8 125 0 0 0 8 8
+A1 C2 series 765 767 189 192 0 573 192 0 189 0 0 0 4 4
+A1 C2 next   0 178 0 0 0 0 186 6 0 0 0 0 0 1
+A1 C2 donor  761 767 185 192 0 569 186 6 180 0 0 0 4 4
+A1 C2 D maximum key and pet difference 0.9873301982879639 1.7320213317871094
+A1 C2 D history acknowledgements, movements, ink /960 960 2 0
+A1 C2 parameters, trained and state 4285612 2812954 128235
+A1 G2 D      766 768 190 192 0 574 187 5 185 0 0 0 4 4
+A1 G2 W      509 685 49 129 13 380 179 13 44 0 0 0 4 4
+A1 G2 V      764 768 188 192 0 572 180 12 176 0 0 0 4 4
+A1 G2 L      1441 1473 114 192 0 1249 163 29 94 0 0 0 8 8
+A1 G2 series 766 768 190 192 0 574 188 4 186 0 0 0 4 4
+A1 G2 next   0 135 0 0 0 0 187 5 0 0 0 0 0 1
+A1 G2 donor  753 768 177 192 0 561 187 5 172 0 0 0 4 4
+A1 G2 D maximum key and pet difference 0.9284267425537109 1.743592381477356
+A1 G2 D history acknowledgements, movements, ink /960 960 2 0
+A1 G2 parameters, trained and state 4254128 2802366 128081
+A1 C3 D      765 768 189 192 0 573 192 0 189 0 0 0 4 4
+A1 C3 W      278 682 6 71 35 207 187 5 6 0 0 0 4 4
+A1 C3 V      766 768 190 192 0 574 191 1 189 0 0 0 4 4
+A1 C3 L      1472 1515 132 192 0 1280 188 4 130 0 0 0 8 8
+A1 C3 series 765 768 189 192 0 573 192 0 189 0 0 0 4 4
+A1 C3 next   0 3 0 0 0 0 192 0 0 0 0 0 0 1
+A1 C3 donor  748 768 172 190 0 558 192 0 172 0 0 0 4 4
+A1 C3 D maximum key and pet difference 0.9912314414978027 1.6476333141326904
+A1 C3 D history acknowledgements, movements, ink /960 960 0 0
+A1 C3 parameters, trained and state 4285612 2812954 128235
+A1 G3 D      761 766 185 192 0 569 174 18 167 0 2 0 4 4
+A1 G3 W      701 721 130 150 39 551 162 30 111 0 0 0 4 4
+A1 G3 V      760 767 184 192 0 568 180 12 172 0 1 0 4 4
+A1 G3 L      1437 1499 113 192 0 1245 143 49 82 0 1 0 8 8
+A1 G3 series 765 766 189 192 0 573 191 1 188 0 2 0 4 4
+A1 G3 next   0 144 0 0 0 0 174 18 0 0 2 0 0 1
+A1 G3 donor  761 766 185 192 0 569 174 18 167 0 2 0 4 4
+A1 G3 D maximum key and pet difference 1.1080944538116455 1.6568641662597656
+A1 G3 D history acknowledgements, movements, ink /960 960 0 0
+A1 G3 parameters, trained and state 4254128 2802366 128081
+
+M2 paired, T1, familiar 8/8, F1 P pairs, Q1 familiar 12/12. Percent.
+A1u C1 before 86.75 80.34 97.66 99.55 100.00
+A1u C1 after 86.32 79.06 96.88 100.00 100.00
+A1u C1 change -0.43 -1.28 -0.78 0.45 0.00
+A1u G1 before 70.94 57.26 97.66 100.00 100.00
+A1u G1 after 70.51 57.26 96.88 100.00 100.00
+A1u G1 change -0.43 0.00 -0.78 0.00 0.00
+A1u C2 before 79.49 73.08 92.19 100.00 100.00
+A1u C2 after 79.49 74.36 94.53 100.00 100.00
+A1u C2 change 0.00 1.28 2.34 0.00 0.00
+A1u G2 before 79.49 69.23 100.00 100.00 100.00
+A1u G2 after 79.06 68.80 100.00 100.00 100.00
+A1u G2 change -0.43 -0.43 0.00 0.00 0.00
+A1u C3 before 78.63 75.64 98.44 100.00 100.00
+A1u C3 after 80.34 76.92 100.00 100.00 100.00
+A1u C3 change 1.71 1.28 1.56 0.00 0.00
+A1u G3 before 80.34 79.06 99.22 100.00 100.00
+A1u G3 after 81.20 78.21 100.00 100.00 100.00
+A1u G3 change 0.85 -0.85 0.78 0.00 0.00
+A1 C1 before 86.75 80.34 97.66 99.55 100.00
+A1 C1 after 86.75 79.91 99.22 100.00 100.00
+A1 C1 change 0.00 -0.43 1.56 0.45 0.00
+A1 G1 before 70.94 57.26 97.66 100.00 100.00
+A1 G1 after 72.65 55.98 94.53 100.00 100.00
+A1 G1 change 1.71 -1.28 -3.12 0.00 0.00
+A1 C2 before 79.49 73.08 92.19 100.00 100.00
+A1 C2 after 79.06 73.50 93.75 100.00 100.00
+A1 C2 change -0.43 0.43 1.56 0.00 0.00
+A1 G2 before 79.49 69.23 100.00 100.00 100.00
+A1 G2 after 80.34 69.23 100.00 100.00 100.00
+A1 G2 change 0.85 0.00 0.00 0.00 0.00
+A1 C3 before 78.63 75.64 98.44 100.00 100.00
+A1 C3 after 79.91 74.79 100.00 100.00 100.00
+A1 C3 change 1.28 -0.85 1.56 0.00 0.00
+A1 G3 before 80.34 79.06 99.22 100.00 100.00
+A1 G3 after 81.62 76.92 100.00 100.00 100.00
+A1 G3 change 1.28 -2.14 0.78 0.00 0.00
+A1u C D FFF FAIL RIGHT
+A1u C N PPF FAIL RIGHT
+A1u C W FFF FAIL RIGHT
+A1u C V FFF FAIL RIGHT
+A1u C L FFF FAIL RIGHT
+A1u C S FFF FAIL RIGHT
+A1u C A FFF FAIL RIGHT
+A1u C R PPP PASS RIGHT
+A1u C bound PPP PASS RIGHT
+A1u G D FFF FAIL RIGHT
+A1u G N PPP PASS WRONG
+A1u G W FFF FAIL RIGHT
+A1u G V FFF FAIL RIGHT
+A1u G L FFF FAIL RIGHT
+A1u G S FFF FAIL RIGHT
+A1u G A FFF FAIL RIGHT
+A1u G R PPP PASS RIGHT
+A1u G bound PPP PASS RIGHT
+A1 C D PPP PASS RIGHT
+A1 C N PPP PASS WRONG
+A1 C W FFF FAIL RIGHT
+A1 C V PPP PASS WRONG
+A1 C L PFF FAIL RIGHT
+A1 C S PPP PASS RIGHT
+A1 C A PPP PASS RIGHT
+A1 C R PPP PASS WRONG
+A1 G D PPP PASS RIGHT
+A1 G N FPF FAIL RIGHT
+A1 G W FFF FAIL RIGHT
+A1 G V FFF FAIL RIGHT
+A1 G L FFF FAIL RIGHT
+A1 G S PPP PASS RIGHT
+A1 G A PPP PASS RIGHT
+A1 G R PPP PASS WRONG
+C lowest paired advantage -64.58 points. Overall comparative mark FAIL
+G lowest paired advantage -21.88 points. Overall comparative mark FAIL

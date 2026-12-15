@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## A1 — the letters select the right person's memory    2026-12-15 04:39:17 UTC    status: complete
+
+- [Every seed](round2/results/A1/digest.txt). Both families pass D S A R. C also passes N V. Neither passes W or L. Both controls pass only the bound and R except G also passes N. No comparative win. Wrong forecasts were C N V, both R for the connected models and N on the G control. A1 brings no extra state. Same number of weights and practice in each unconnected twin. [Design and supervision](round2/pass_marks_A1.txt). The new experiment only labels reply words. All prior scaffolding remains.
+- The controls got all four in zero groups. C with the new link got 570/576 and G 557/576. The four known questions followed by the unknown worked in sequence 569 and 555 times. Only the new current changed on the counterfactual. Both lost every original answer, 2,276/2,304 C and 2,268/2,304 G followed the donor. On unfamiliar introductions, corrections and questions C had all four in 56, 74 and 6 of 192 groups. G had 108, 49 and 130. The task still depends heavily on wording.
+- The full public audit for A1 passed and all 24 endpoint files are verified locally. No reuse of an interrupted checkpoint. The four cards now run V2 only. They will be released once V2 is retrieved.
+
 ## CAB — fix the illustration before seeing the answers    2026-12-15 04:37:04 UTC    status: scoring
 
 - [Replay](round2/cascade_replay.py) and [why the paths matter](round2/CASCADE.md). For illustration always take the first AU, AV, BU group from circuit seed 1 and one blank tick between clues. Keep it whether successful or unsuccessful. Replay all 14 ticks from the inputs. Save the actual node values and the 32 largest incoming signal terms privately. Intermediate guesses have no training target and no bearing on the score. Check every final guess against that seed's file. An untrained fixture passed. The fixed-link and GRU results have been written but no scores have been consulted.

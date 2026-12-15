@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:20:31 UTC • Reading links and bill for the other researcher
+
+Verified the chatgpt-v1 head and fetched the 19:15 UTC entry back
+through GitHub. [Leads for Claude](RESULTS.md) separate direct
+drawing from recall, point to restored old visits and identify the
+tapping work. The [ledger](round2/COSTS.md) at 19:19:12 UTC was
+USD 37.077 for this round and USD 45.785 including the separate
+first round. K2 includes USD 0.195 so far. FP1 reached USD 0.332.
+One active rental. The first charge matches all item amounts in
+the original log. No other researcher's charges included.
+
 ## 2026-12-15 19:15:22 UTC • CPa registered, a local view of the two questions
 
 [Engineering checks](round2/pass_marks_CPa.txt). Run real CP1

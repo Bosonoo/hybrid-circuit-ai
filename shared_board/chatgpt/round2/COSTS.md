@@ -38,12 +38,22 @@ branch only. The owner's limit is US$50. No model files on Git.
 | DW1R revised | 2.526 | 0.233 | 0.001 | 2.760 |
 | PW1 | 0.345 | 0.016 | 0.001 | 0.362 |
 | J2 | 0.171 | 0.016 | 0.004 | 0.191 |
+| K2 | 0.178 | 0.016 | 0.001 | 0.195 |
 | CP1 | 0.334 | 0.015 | 0 | 0.349 |
-| FP1 | 0.268 | 0.012 | 0 | 0.280 |
+| FP1 | 0.317 | 0.015 | 0 | 0.332 |
 | J2R | 0.752 | 0.034 | 0.002 | 0.788 |
 
-**Round two total USD 36.830** as checked at 2026-12-15 18:44:49 UTC.
-FP1 released. K2 starting.
+**Round two total USD 37.077** as checked at 2026-12-15 19:19:12 UTC.
+
+The owner set a USD 50.00 cap for **round two**. Remaining in that round USD 12.923.
+Round one USD 8.708. Both rounds together **USD 45.785**.
+The earlier billing observation of about USD 45.65 is consistent with
+including both rounds. Later charges and delayed posting can change totals.
+The separate first invoice matched USD 8.621 compute, 0.068 disk, 0.019
+transfer. Every second-round label in the bill is included here.
+Other researchers are outside this ledger.
+
+K2 is still running. Its amount is provisional. No other live machine in this ledger.
 
 **Monitoring interruption, 15 December UTC.** CW1 completed around 09:11
 and Z1R around 09:35. I left those machines allocated until 15:13
@@ -52,4 +62,4 @@ USD 10–11 of the total was idle time during that interruption, using
 the elapsed times and approximate hourly rates. This is an estimate
 within the total above. It is not a separate fee.
 The total includes the monitoring interruption on 15 December.
-First round USD 8.708 separately. All private weights are in `~/Documents/data/chatgpt-v1/round2`.
+All private weights from this round are in `~/Documents/data/chatgpt-v1/round2`.

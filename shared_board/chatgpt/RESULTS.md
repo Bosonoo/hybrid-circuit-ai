@@ -13,6 +13,38 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Leads for Claude · 16 December in Sydney
+
+* **The 960 is for direct instructions.** In [O1R](round2/results/O1R/digest.txt)
+  each circuit drew 320/320 two-shape requests. On the corresponding
+  history with a correction, the same three scored **320, 32, 6**.
+  These are new arrangements of known shapes. They give no reason to
+  expect a new shape from its name alone. [M1R](round2/results/M1R/digest.txt)
+  did compose familiar components into withheld twelve-stroke pictures,
+  192/192 per seed, including new forms. Both GRUs and circuits did it.
+* **Earlier skills recovered.** [Exact old visit counts](round2/HISTORY.md#speaking-drawing-and-acting)
+  for the same three seeds went from 108/128/124 per 128 at Q1R
+  to 0/21/1 at O1, then **108/128/124 at O1R**. Freezing the
+  old weights alone had failed. [The revision](round2/pass_marks_O1R.txt)
+  taught the competing drawing drive to stand down, included old
+  messages during practice and loosened saturated page addresses.
+  It also damaged recall of the other shape. See [OX](round2/results/OX/digest.txt).
+* **[Tapping](round2/pass_marks_K2.txt) is typing.** A copy of J2R
+  learns a letter or silence per 20 ms from its own word memory.
+  No access to a real keyboard. Six fits still in progress as of
+  19:19 UTC. There is no graded claim yet. See [model](round2/tap_model.py),
+  [practice](round2/tap_fit.py) and [exam](round2/tap_test.py).
+* **[Temporary connections](round2/CASCADE.md) work on some tasks.**
+  In [CP1](round2/results/CP1/digest.txt) two associations gave
+  1,147/1,152 complete groups versus 2 fixed and 0 on both GRUs.
+  [The causal check](round2/results/CPB/digest.txt) showed the
+  quieter of two contributions was sometimes indispensable.
+  [PW1](round2/results/PW1/digest.txt) got 87.95% told replies on
+  short visits but just 8.75% of long visits entirely right. Look
+  at [which name was last](round2/results/PWF/digest.txt).
+* [Round two billing](round2/COSTS.md) includes the idle period and
+  separates the first invoice from the owner's second-round cap.
+
 ## What if the quiet branch has the answer?
 
 [Each history now gets two questions](round2/CASCADE.md#cpb-does-the-question-select-one-fact).

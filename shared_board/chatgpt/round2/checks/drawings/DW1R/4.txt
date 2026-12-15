@@ -1,0 +1,280 @@
+DW1R | Target a big right hook going down.   Wanted D6L6U6.
+Directions R right, U up, L left, D down. Number of steps follows each.
+Final period means a stop. Final ? means no stop. Other replies quoted literally.
+OK means the exact spoken description, punctuation and stop. ok means exact drawing.
+Fault is the position of the first error (from 1) and the action due there.
+0 and 12 count messages after the correction. Each question reads its own copy.
+C circuit, G GRU. For PW, F fixed circuit and P GRU with temporary connections.
+The suffix denotes training seed. All 16 contexts on this held combination.
+
+Context 01.  My picture is a big zigzag going up.  No, my picture is a big right hook going down.
+Only for delay 12.  I have no pens.  I get two more pens.  How many pens do I have?  I give away two pens.  I get two more pens.  The ball is under the middle cup.  Where is the ball?  Which cup is the ball under?  Which cup is the ball under?  I switch the left cup and the middle cup.  How many pens do I have?  I give away one pen.
+Questions.  What is my picture?  Draw my picture.  Draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn        D6L9D2L1.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D1L1U1L2.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L8U2L1U1L6.  1.start          OK
+
+Context 02.  My picture is a big left corner going right.  No, my picture is a big right hook going down.
+Only for delay 12.  Hi.  Milo is in the shed.  Where is Milo?  Milo goes to the cellar.  Where is Milo?  Where is Milo?  Milo walks to the kitchen.  Where is Milo?  Milo goes to the shop.  I have six stamps.  I put the ball under the right cup.  My teacher's name is Penny.
+Questions.  What is my picture?  Draw my picture.  Please draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn          D6L9D3.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7U1D1U1L1U1L6.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      R1L17.  1.start           D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7U5L6.  1.start          OK
+
+Context 03.  My picture is a big right corner going right.  No, my picture is a big right hook going down.
+Only for delay 12.  How are you?  Is the light on?  How many stamps do I have?  What is my sister called?  Hello.  Good night.  The ball is under the middle cup.  The light is off.  I press the switch.  I flip the switch.  Is the light on?  I swap the right cup and the left cup.
+Questions.  Which picture do I want?  Draw my picture.  Draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn       D6L10D1L1.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D1L1U1L1D1L6.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3     D6L9D3.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L9U1L2.  1.start          OK
+
+Context 04.  My picture is a small line going right.  No, my picture is a big right hook going down.
+Only for delay 12.  I have seven marbles.  I give away one marble.  I get one more marble.  Good morning.  I have five books.  Good morning.  I lose two books.  How are you?  How many marbles do I have?  How many books do I have?  I get one more marble.  How many marbles do I have?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn          D6L9D3.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7U1D1U1L1U1L6.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              U18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7D2U1L2.  1.start          OK
+
+Context 05.  My picture is a small left hook going down.  Actually, I want a big right hook going down.
+Only for delay 12.  I have one coin.  How many coins do I have?  I have a teacher.  Lucy.  No, my teacher is called Ellie.  No, my teacher's name is Pearl.  I get one more coin.  The light is off.  I give away two coins.  I flip the switch.  Is the light off?  Is the light on?
+Questions.  What is my picture?  Draw my picture.  Draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D1L1U1L2.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3   D6L9D1L2.  13.turn       D6L10D1L1.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L6D1U3D2.  1.start          OK
+
+Context 06.  My picture is a small right corner going up.  Actually, I want a big right hook going down.
+Only for delay 12.  Where is Max?  What is my cat called?  What is my friend called?  Good morning.  Penny is in the bathroom.  Penny goes to the bedroom.  Where is Penny?  I have six marbles.  Fred is in the shop.  I get one more marble.  The ball is under the middle cup.  Good morning.
+Questions.  What is my picture?  Draw my picture.  Please draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn        D6L9D2L1.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D2U1L1D1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U23.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn            D6L6.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7U1D1U1D2.  1.start          OK
+
+Context 07.  My picture is a small zigzag going down.  Actually, I want a big right hook going down.
+Only for delay 12.  My home is in Canberra.  Hello.  Actually, my home is in Dubbo.  No, my home is in Canberra.  Actually, my home is in Albury.  No, I live in Canberra.  Actually, my home is in Sydney.  Actually, my home is in Canberra.  Where do I live?  No, I live in Tamworth.  Good night.  No, I live in Cairns.
+Questions.  Which picture do I want?  Draw my picture.  Draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn        D6L9D2L1.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L9U1L2.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L9U1L2.  1.start          OK
+
+Context 08.  My picture is a small left corner going right.  Actually, I want a big right hook going down.
+Only for delay 12.  I like red best.  The ball is under the middle cup.  My dog's name is Max.  I switch the right cup and the middle cup.  No, my dog is called Rosie.  No, my dog is called Lily.  Which colour do I like best?  No, I like blue best.  What is my brother called?  What is my dog's name?  What is my dog's name?  No, my dog's name is Lola.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn          D6L9D3.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D2U1L1U1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L6U6L6.  1.start          OK
+
+Context 09.  I want a small right square going up.  No, my picture is a big right hook going down.
+Only for delay 12.  What is my friend called?  Good morning.  Which food do I love?  Where is Rosie?  My brother's name is Noah.  Actually, my brother is called Zoe.  What is my brother called?  My teacher is called Jack.  What is my teacher called?  Actually, my brother's name is Oscar.  What is my brother called?  What is my teacher called?
+Questions.  What is my picture?  Draw my picture.  Draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn        D6L9D2L1.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D1L1U1L1D1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7U5L6.  1.start          OK
+
+Context 10.  I want a small right square going up.  No, my picture is a big right hook going down.
+Only for delay 12.  Where is Max?  I have eight pens.  I get one more pen.  I get one more pen.  How many pens do I have?  I give away two pens.  Good morning.  My teacher's name is Leo.  I have eight stamps.  My home is in Dubbo.  Hi.  No, I live in Tamworth.
+Questions.  What is my picture?  Draw my picture.  Please draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn          D6L9D3.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D2U1L1D1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7D2U1L1D1.  1.start          OK
+
+Context 11.  I want a big right square going down.  No, my picture is a big right hook going down.
+Only for delay 12.  My favourite food is carrots.  How are you?  Which food do I love?  No, I love waffles.  I have six pens.  How many pens do I have?  What is my favourite food?  What is my favourite food?  My friend is called Daisy.  How many pens do I have?  My dog is called Max.  Actually, my friend is called Lucy.
+Questions.  Which picture do I want?  Draw my picture.  Draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D1L1U1L1D1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn          U1D5L12.  1.start          OK
+
+Context 12.  I want a small left corner going up.  No, my picture is a big right hook going down.
+Only for delay 12.  Hello.  The ball is under the middle cup.  My teacher is called Alice.  I swap the right cup and the left cup.  I have eight books.  I swap the right cup and the left cup.  I lose two books.  I get one more book.  What is my teacher's name?  What is my teacher called?  The light is on.  I swap the right cup and the left cup.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn          D6L9D3.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D2U1L1D1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              U18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn       D6L10D1L1.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7U5L6.  1.start          OK
+
+Context 13.  I want a big right corner going up.  Actually, I want a big right hook going down.
+Only for delay 12.  How are you?  How are you?  Oscar is in the yard.  Oscar walks to the school.  Where is Oscar?  The ball is under the left cup.  Which cup is the ball under?  I switch the right cup and the middle cup.  Oscar walks to the shed.  The light is on.  I flip the switch.  I press the switch.
+Questions.  What is my picture?  Draw my picture.  Draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn       D6L10D1L1.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D1L1U1L1D1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3   D6L9D1L2.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7U5L6.  1.start          OK
+
+Context 14.  I want a big zigzag going left.  Actually, I want a big right hook going down.
+Only for delay 12.  Where is Coco?  I have six apples.  I give away one apple.  I get two more apples.  How many apples do I have?  I get two more apples.  How are you?  I get one more apple.  How many apples do I have?  How many apples do I have?  I give away one apple.  Hi.
+Questions.  What is my picture?  Draw my picture.  Please draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn        D6L9D2L1.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D2U1L1D1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              U18.  1.start          "Your picture is a big right corner going down.\n"
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn       D6L10D1L1.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7D2U1L1U1.  1.start          OK
+
+Context 15.  I want a big zigzag going up.  Actually, I want a big right hook going down.
+Only for delay 12.  How many coins do I have?  The light is on.  How are you?  I flip the switch.  I flip the switch.  I press the switch.  Is the light on?  I flip the switch.  I flip the switch.  What is my brother called?  I press the switch.  I flip the switch.
+Questions.  Which picture do I want?  Draw my picture.  Draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn        D6L9D2L1.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D1L1U1L2.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn           D6L12.  13.turn          OK
+   12 G3     D6R6U6.  7.turn          U1D5L12.  1.start          OK
+
+Context 16.  I want a small left corner going right.  Actually, I want a big right hook going down.
+Only for delay 12.  I have eight stamps.  I get one more stamp.  How many stamps do I have?  I lose two stamps.  How many stamps do I have?  I get two more stamps.  The ball is under the middle cup.  I swap the right cup and the left cup.  I have six shells.  How many marbles do I have?  Which cup is the ball under?  Hello.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a big right hook going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+    0 G1        D18.  7.turn              L18.  1.start          OK
+    0 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+    0 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+    0 C3      D6L12.  13.turn          D6L9D3.  13.turn          OK
+    0 G3     D6R6U6.  7.turn       U1D5L7D2U1L1U1.  1.start          OK
+   12 C1   L1D5L6U6.  1.start        L1D5L6U6.  1.start          OK
+   12 G1        D18.  7.turn              L18.  1.start          OK
+   12 C2     D6L6U6.  ok               D6L6U6.  ok               OK
+   12 G2      D1U17.  2.straight        D1U17.  2.straight       OK
+   12 C3      D6L12.  13.turn       D6L10D1L1.  13.turn          OK
+   12 G3     D6R6U6.  7.turn       U1D5L7U1D1U1L1U1.  1.start          OK

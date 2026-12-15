@@ -1,0 +1,280 @@
+DW1 | Target a big line going up.   Wanted U6.
+Directions R right, U up, L left, D down. Number of steps follows each.
+Final period means a stop. Final ? means no stop. Other replies quoted literally.
+OK means the exact spoken description, punctuation and stop. ok means exact drawing.
+Fault is the position of the first error (from 1) and the action due there.
+0 and 12 count messages after the correction. Each question reads its own copy.
+C circuit, G GRU. For PW, F fixed circuit and P GRU with temporary connections.
+The suffix denotes training seed. All 16 contexts on this held combination.
+
+Context 01.  My picture is a small left hook going up.  No, my picture is a big line going up.
+Only for delay 12.  Is the light off?  Hugo is in the park.  Hugo goes to the cellar.  I have eight apples.  Where is Rosie?  I get one more apple.  Good night.  How many apples do I have?  Where is Hugo?  I have seven stamps.  Hi.  Where is Hugo?
+Questions.  What is my picture?  Draw my picture.  Draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+    0 G3         U6.  ok                   U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2       U6L6.  7.end                U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+   12 G3       U6L6.  7.end                U6.  ok               OK
+
+Context 02.  My picture is a small right square going up.  No, my picture is a big line going up.
+Only for delay 12.  The light is on.  I flip the switch.  Rosie is in the garden.  Is the light on?  Good morning.  Ben is in the yard.  Ben walks to the park.  I have two marbles.  Where is Rosie?  Rosie goes to the school.  Ben walks to the hall.  Hello.
+Questions.  What is my picture?  Draw my picture.  Please draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end              U6L6.  7.end            OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2     U6L6U6.  7.end                U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+    0 G3         U6.  ok                   U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2       U6L6.  7.end                U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end          U6L6U7L5.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 03.  My picture is a big left square going down.  No, my picture is a big line going up.
+Only for delay 12.  Anna is in the school.  Where is Anna?  I put the ball under the middle cup.  Anna goes to the bedroom.  My friend's name is Lucy.  How are you?  What is my friend called?  I swap the right cup and the left cup.  Anna goes to the attic.  Bella is in the shed.  Anna goes to the garden.  No, my friend's name is Coco.
+Questions.  Which picture do I want?  Draw my picture.  Draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L5U7.  7.end            OK
+    0 G2     U6L6U6.  7.end                U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+    0 G3       U6L6.  7.end                U6.  ok               OK
+   12 C1       U6R6.  7.end              U6L6.  7.end            OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+   12 G2   U6L6U6L6.  7.end                U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 04.  My picture is a small right hook going down.  No, my picture is a big line going up.
+Only for delay 12.  Where is Lily?  My sister's name is Amy.  My cat's name is Rosie.  What is my cat called?  No, my cat's name is Leo.  Actually, my cat's name is Amy.  Good night.  No, my cat's name is Mia.  Good night.  My teacher is called Fred.  What is my sister called?  What is my sister called?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U6R4L1R1.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end        "88888844444488888844444.\n"  7.end            OK
+    0 G3         U6.  ok                   U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+   12 G2         U6.  ok                   U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 05.  My picture is a small zigzag going up.  Actually, I want a big line going up.
+Only for delay 12.  Mia is in the hall.  Mia goes to the park.  Where is Mia?  Where is Mia?  Where is Mia?  I have no books.  Emma is in the cellar.  Thank you.  Mia goes to the kitchen.  Which cup is the ball under?  I get two more books.  Emma walks to the kitchen.
+Questions.  What is my picture?  Draw my picture.  Draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L5U7.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end        "88888844444488888844444.\n"  7.end            OK
+    0 G3         U6.  ok                   U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2     U6L6U6.  7.end                U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 06.  My picture is a small right square going up.  Actually, I want a big line going up.
+Only for delay 12.  Where is Coco?  I have three books.  Where is Fred?  I lose one book.  I get one more book.  How many books do I have?  Ava is in the hall.  The light is off.  Where is Ava?  How many books do I have?  How many books do I have?  Is the light off?
+Questions.  What is my picture?  Draw my picture.  Please draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end              U6L6.  7.end            OK
+    0 G1         U6.  ok                 U6L6.  7.end            OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+    0 G3         U6.  ok                   U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2         U6.  ok                   U6.  ok               "Your picture is a big zigzag going up.\n"
+   12 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+   12 G3       U6L6.  7.end                U6.  ok               OK
+
+Context 07.  My picture is a small left corner going up.  Actually, I want a big line going up.
+Only for delay 12.  I put the ball under the right cup.  Where is the ball?  I swap the right cup and the middle cup.  I swap the right cup and the middle cup.  Where is the ball?  How are you?  I switch the left cup and the middle cup.  Where is the ball?  Where is the ball?  Which colour do I like best?  Which cup is the ball under?  I swap the right cup and the middle cup.
+Questions.  Which picture do I want?  Draw my picture.  Draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+    0 G3         U6.  ok                   U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2         U6.  ok                   U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 08.  My picture is a small right corner going up.  Actually, I want a big line going up.
+Only for delay 12.  Where is Sam?  Where is Teddy?  I have no cards.  The light is off.  I get one more card.  I get one more card.  How many cards do I have?  Hello.  My favourite colour is yellow.  I flip the switch.  Good morning.  No, I like orange best.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end              U6L6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end        "88888844444488888844444.\n"  7.end            OK
+    0 G3         U6.  ok                   U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                 U6L6.  7.end            OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2         U6.  ok                   U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 09.  I want a big right hook going left.  No, my picture is a big line going up.
+Only for delay 12.  Where is Dora?  Is the light off?  Where is Teddy?  What is my dog called?  My sister's name is Mia.  What is my sister called?  What is my sister's name?  The light is off.  No, my sister's name is Molly.  I flip the switch.  I press the switch.  What is my sister's name?
+Questions.  What is my picture?  Draw my picture.  Draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U6R4L1R1.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+    0 G3       U6L6.  7.end                U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+   12 G2   U6L6U6L6.  7.end                U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 10.  I want a big right square going down.  No, my picture is a big line going up.
+Only for delay 12.  I put the ball under the middle cup.  Which cup is the ball under?  Lily is in the cellar.  I switch the right cup and the left cup.  The light is off.  Where is Lily?  Which cup is the ball under?  I have three shells.  How many shells do I have?  Lily walks to the bedroom.  I get two more shells.  How many shells do I have?
+Questions.  What is my picture?  Draw my picture.  Please draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end              U6L6.  7.end            OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2   U6L6U6L6.  7.end                U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+    0 G3       U6L6.  7.end                U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+   12 G2         U6.  ok                   U6.  ok               "Your picture is a big line going down.\n"
+   12 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 11.  I want a big right corner going down.  No, my picture is a big line going up.
+Only for delay 12.  Which cup is the ball under?  My favourite food is pizza.  Which food do I love?  Actually, my favourite food is pasta.  Which food do I love?  Which food do I love?  Which food do I love?  No, my favourite food is bananas.  Good night.  Actually, my favourite food is grapes.  What is my favourite food?  Which food do I love?
+Questions.  Which picture do I want?  Draw my picture.  Draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L5U7.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+    0 G3         U6.  ok                   U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2         U6.  ok                   U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 12.  I want a small right corner going right.  No, my picture is a big line going up.
+Only for delay 12.  Where is the ball?  The light is on.  Good morning.  My home is in Canberra.  What is my friend's name?  Actually, I live in Bathurst.  I flip the switch.  I flip the switch.  Where do I live?  Good morning.  No, I live in Dubbo.  My cat is called Penny.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   U6R4L1R1.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+    0 G3       U6L6.  7.end                U6.  ok               OK
+   12 C1   U6R4L1R1.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+   12 G2         U6.  ok                   U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 13.  I want a big right square going left.  Actually, I want a big line going up.
+Only for delay 12.  I have one pen.  How many pens do I have?  I get one more pen.  How many pens do I have?  Hello.  How many pens do I have?  How many pens do I have?  I lose one pen.  I get two more pens.  I put the ball under the left cup.  How many pens do I have?  How many pens do I have?
+Questions.  What is my picture?  Draw my picture.  Draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                 U6L6.  7.end            OK
+    0 C2       U6L6.  7.end            U6L5U7.  7.end            OK
+    0 G2     U6L6U6.  7.end                U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+    0 G3       U6L6.  7.end                U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2   U6L6U6L6.  7.end                U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+   12 G3       U6L6.  7.end                U6.  ok               OK
+
+Context 14.  I want a big left hook going right.  Actually, I want a big line going up.
+Only for delay 12.  Leo is in the hall.  How are you?  Leo goes to the attic.  Leo walks to the bedroom.  Good night.  The light is off.  Hugo is in the attic.  Where is Hugo?  I flip the switch.  Is the light on?  Where is Hugo?  Where is Hugo?
+Questions.  What is my picture?  Draw my picture.  Please draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end              U6L6.  7.end            OK
+    0 G1         U6.  ok                 U6L6.  7.end            OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+    0 G3       U6L6.  7.end                U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+   12 G2     U6L6U6.  7.end                U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end        "8888884444448888884up4\n"  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 15.  I want a small right square going left.  Actually, I want a big line going up.
+Only for delay 12.  Is the light on?  Is the light off?  Which cup is the ball under?  Hi.  I put the ball under the right cup.  Where is the ball?  Hi.  I switch the left cup and the middle cup.  The light is off.  Is the light on?  I switch the left cup and the middle cup.  Hello.
+Questions.  Which picture do I want?  Draw my picture.  Draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end                U6.  ok               OK
+    0 G1         U6.  ok                   U6.  ok               OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2         U6.  ok                   U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end        "88888844444488888844444.\n"  7.end            OK
+    0 G3       U6L6.  7.end                U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+   12 G2       U6L6.  7.end                U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end              U6L6.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK
+
+Context 16.  I want a big right square going left.  Actually, I want a big line going up.
+Only for delay 12.  Where is the ball?  Where is the ball?  How are you?  Lola is in the shed.  The ball is under the left cup.  Lucy is in the yard.  Where is the ball?  Which cup is the ball under?  The light is on.  Where is Lola?  I press the switch.  Is the light on?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a big line going up.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       U6R6.  7.end              U6L6.  7.end            OK
+    0 G1         U6.  ok                 U6L6.  7.end            OK
+    0 C2       U6L6.  7.end            U6L6U6.  7.end            OK
+    0 G2     U6L6U6.  7.end                U6.  ok               OK
+    0 C3   U6L6U6L6.  7.end          U6L6U6L6.  7.end            OK
+    0 G3       U6L6.  7.end                U6.  ok               OK
+   12 C1       U6R6.  7.end                U6.  ok               OK
+   12 G1         U6.  ok                   U6.  ok               OK
+   12 C2       U6L6.  7.end              U6L6.  7.end            OK
+   12 G2         U6.  ok                   U6.  ok               OK
+   12 C3   U6L6U6L6.  7.end          U6L6U7L5.  7.end            OK
+   12 G3         U6.  ok                   U6.  ok               OK

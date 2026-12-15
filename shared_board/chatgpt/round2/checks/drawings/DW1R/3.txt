@@ -1,0 +1,280 @@
+DW1R | Target a small left hook going right.   Wanted R3U3L3.
+Directions R right, U up, L left, D down. Number of steps follows each.
+Final period means a stop. Final ? means no stop. Other replies quoted literally.
+OK means the exact spoken description, punctuation and stop. ok means exact drawing.
+Fault is the position of the first error (from 1) and the action due there.
+0 and 12 count messages after the correction. Each question reads its own copy.
+C circuit, G GRU. For PW, F fixed circuit and P GRU with temporary connections.
+The suffix denotes training seed. All 16 contexts on this held combination.
+
+Context 01.  My picture is a big right corner going down.  No, my picture is a small left hook going right.
+Only for delay 12.  Where is Amy?  I have three pens.  How many pens do I have?  I like yellow best.  How many pens do I have?  I get two more pens.  Which colour do I like best?  How many pens do I have?  Actually, my favourite colour is purple.  No, I like red best.  I lose two pens.  What is my favourite colour?
+Questions.  What is my picture?  Draw my picture.  Draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              R9.  4.turn           OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 02.  My picture is a big left corner going up.  No, my picture is a small left hook going right.
+Only for delay 12.  I put the ball under the left cup.  I have one shell.  I get one more shell.  I swap the right cup and the middle cup.  How many shells do I have?  Where is the ball?  I switch the left cup and the right cup.  I switch the middle cup and the left cup.  I lose one shell.  I swap the middle cup and the left cup.  How many shells do I have?  I get two more shells.
+Questions.  What is my picture?  Draw my picture.  Please draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       D1U8.  1.start            R1L8.  2.straight       OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 03.  My picture is a small line going up.  No, my picture is a small left hook going right.
+Only for delay 12.  How many apples do I have?  The light is on.  Hi.  I flip the switch.  I flip the switch.  I press the switch.  How are you?  Hi.  Hi.  Is the light off?  Is the light off?  I flip the switch.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 04.  My picture is a small left corner going left.  No, my picture is a small left hook going right.
+Only for delay 12.  Where is the ball?  Good night.  Where is Hugo?  The ball is under the left cup.  Where is the ball?  I swap the left cup and the middle cup.  Where is the ball?  Where is the ball?  Where is the ball?  I have seven books.  I switch the right cup and the middle cup.  Hello.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         D1U8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 05.  My picture is a small right corner going up.  Actually, I want a small left hook going right.
+Only for delay 12.  Where is Milo?  How many marbles do I have?  Thank you.  What is my brother's name?  Good night.  Thank you.  What is my cat's name?  Is the light on?  Good morning.  My dog's name is Nora.  Good night.  I have no marbles.
+Questions.  What is my picture?  Draw my picture.  Draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U4L2.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          D1R5U3.  1.start          OK
+   12 G1         R9.  4.turn               R9.  4.turn           OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U4L2.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 06.  My picture is a big right hook going left.  Actually, I want a small left hook going right.
+Only for delay 12.  Where is Nora?  I like purple best.  Which colour do I like best?  What is my favourite colour?  Which colour do I like best?  The light is on.  No, my favourite colour is brown.  What is my favourite colour?  My brother is called Lola.  No, my favourite colour is green.  I press the switch.  What is my brother called?
+Questions.  What is my picture?  Draw my picture.  Please draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         L9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         L9.  1.start              R9.  4.turn           OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start      L1R2U3L2U1.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 07.  My picture is a small right corner going right.  Actually, I want a small left hook going right.
+Only for delay 12.  I put the ball under the middle cup.  Which cup is the ball under?  I swap the right cup and the middle cup.  Good morning.  Amy is in the attic.  Which cup is the ball under?  Hugo is in the hall.  I switch the middle cup and the right cup.  Amy walks to the shed.  I switch the middle cup and the left cup.  I switch the left cup and the right cup.  My dog is called Ben.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U4L2.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 08.  My picture is a big zigzag going left.  Actually, I want a small left hook going right.
+Only for delay 12.  What is my friend called?  I have no marbles.  How many marbles do I have?  The light is off.  I flip the switch.  Is the light off?  Is the light on?  Zoe is in the attic.  Zoe walks to the kitchen.  Zoe walks to the shed.  I put the ball under the middle cup.  Where is Max?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         R9.  4.turn               L9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         R1L8.  2.straight       OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 09.  I want a small right hook going up.  No, my picture is a small left hook going right.
+Only for delay 12.  I live in Dubbo.  Actually, I live in Hobart.  Actually, I live in Mackay.  Where is Anna?  I put the ball under the middle cup.  I swap the middle cup and the right cup.  Good morning.  No, I live in Tamworth.  Actually, my home is in Parkes.  I swap the left cup and the middle cup.  No, my home is in Ballina.  Where do I live?
+Questions.  What is my picture?  Draw my picture.  Draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         R9.  4.turn               U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U4L2.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 10.  I want a small right corner going left.  No, my picture is a small left hook going right.
+Only for delay 12.  Which cup is the ball under?  Penny is in the attic.  I put the ball under the left cup.  My sister is called Dora.  No, my sister is called Pearl.  I switch the right cup and the middle cup.  Where is the ball?  Where is Penny?  The light is on.  Penny walks to the bedroom.  I swap the middle cup and the left cup.  Hi.
+Questions.  What is my picture?  Draw my picture.  Please draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       D1U8.  1.start            L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 11.  I want a big left corner going up.  No, my picture is a small left hook going right.
+Only for delay 12.  Hugo is in the shed.  Thank you.  Hugo goes to the attic.  Thank you.  Hugo walks to the yard.  My favourite colour is green.  What is my favourite colour?  Where is Hugo?  Which colour do I like best?  What is my favourite colour?  Where is Hugo?  Hugo goes to the shed.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 12.  I want a small right square going down.  No, my picture is a small left hook going right.
+Only for delay 12.  I have four stamps.  I lose one stamp.  Hello.  How many stamps do I have?  How many stamps do I have?  How many stamps do I have?  Good morning.  How many stamps do I have?  I give away one stamp.  I get two more stamps.  I get one more stamp.  I have five marbles.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         R9.  4.turn               U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         R9.  4.turn               U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 13.  I want a big left corner going right.  Actually, I want a small left hook going right.
+Only for delay 12.  I have two stamps.  I get two more stamps.  How are you?  I give away two stamps.  I get two more stamps.  How many stamps do I have?  How many stamps do I have?  I get one more stamp.  I give away one stamp.  I get one more stamp.  I get one more stamp.  How many stamps do I have?
+Questions.  What is my picture?  Draw my picture.  Draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         R6.  4.turn               U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 14.  I want a big left corner going right.  Actually, I want a small left hook going right.
+Only for delay 12.  I like orange best.  Which colour do I like best?  Actually, I like yellow best.  How are you?  Actually, my favourite colour is green.  Which colour do I like best?  How are you?  Which colour do I like best?  Which colour do I like best?  What is my favourite colour?  Nora is in the cellar.  No, my favourite colour is purple.
+Questions.  What is my picture?  Draw my picture.  Please draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              R9.  4.turn           OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U4L2.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 15.  I want a big left corner going left.  Actually, I want a small left hook going right.
+Only for delay 12.  The light is on.  Is the light off?  I press the switch.  Is the light on?  Is the light off?  Is the light off?  I flip the switch.  I press the switch.  Is the light on?  I press the switch.  My favourite colour is pink.  Which colour do I like best?
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         L1R8.  1.start          OK
+   12 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+
+Context 16.  I want a small line going down.  Actually, I want a small left hook going right.
+Only for delay 12.  I have four pens.  How many pens do I have?  Sam is in the bathroom.  How many pens do I have?  How many pens do I have?  Which cup is the ball under?  Sam goes to the kitchen.  I get one more pen.  I have five coins.  I put the ball under the right cup.  I get two more pens.  Sam goes to the yard.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left hook going right.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+    0 G1         U9.  1.start              U9.  1.start          OK
+    0 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+    0 G2       R1L8.  2.straight         L1R8.  1.start          OK
+    0 C3   L1R2U3L3.  1.start        L1R2U3L3.  1.start          OK
+    0 G3     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 C1   D1R2U3L3.  1.start          R1U5L3.  2.straight       OK
+   12 G1         U9.  1.start              U9.  1.start          OK
+   12 C2     R3U3L3.  ok               R3U3L3.  ok               OK
+   12 G2       R1L8.  2.straight         R1L8.  2.straight       OK
+   12 C3   R1L2D3R3.  2.straight     L1R2U3L3.  1.start          OK
+   12 G3     R3U3L3.  ok               R3U3L3.  ok               OK

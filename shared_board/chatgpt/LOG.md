@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:51:57 UTC • Direct view of the unfamiliar picture failures
+
+[Handoff](README.md) and [all corrections by shape](round2/checks/drawings/README.md).
+Published all 6,144 held question triplets from the first three
+DPA designs in a readable form. Each path shows its first wrong
+decision. All description and first-error counts recovered exactly.
+Use the first line example to see the divergence after six upward
+steps. No illustration was selected by success. This is a reader
+for recorded evidence. No training, testing of new inputs or
+change to criteria.
+
 ## 2026-12-15 20:48:53 UTC • Sessions, changes and the pulse examples
 
 [Additional input sets](round2/checks/streams/README.md).

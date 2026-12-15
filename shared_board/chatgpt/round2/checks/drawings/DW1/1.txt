@@ -1,0 +1,280 @@
+DW1 | Target a small left corner going down.   Wanted D3R3.
+Directions R right, U up, L left, D down. Number of steps follows each.
+Final period means a stop. Final ? means no stop. Other replies quoted literally.
+OK means the exact spoken description, punctuation and stop. ok means exact drawing.
+Fault is the position of the first error (from 1) and the action due there.
+0 and 12 count messages after the correction. Each question reads its own copy.
+C circuit, G GRU. For PW, F fixed circuit and P GRU with temporary connections.
+The suffix denotes training seed. All 16 contexts on this held combination.
+
+Context 01.  My picture is a small zigzag going up.  No, my picture is a small left corner going down.
+Only for delay 12.  My brother is called Nora.  What is my brother's name?  My teacher is called Leo.  Actually, my teacher is called Ned.  Hi.  No, my brother's name is Hugo.  What is my teacher called?  What is my teacher's name?  Hi.  What is my teacher called?  What is my cat's name?  Hi.
+Questions.  What is my picture?  Draw my picture.  Draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end          D3R3D2U1.  7.end            OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 02.  My picture is a big right hook going right.  No, my picture is a small left corner going down.
+Only for delay 12.  I put the ball under the left cup.  Good morning.  I swap the left cup and the middle cup.  Where is the ball?  Where is the ball?  Good morning.  Gus is in the school.  Good morning.  I have seven pens.  Gus goes to the bedroom.  How many pens do I have?  I lose two pens.
+Questions.  What is my picture?  Draw my picture.  Please draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2       D3R3.  ok                 D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 03.  My picture is a big right hook going left.  No, my picture is a small left corner going down.
+Only for delay 12.  The light is off.  I press the switch.  Is the light off?  Is the light on?  Is the light off?  Lucy is in the shop.  Where is Lucy?  Lucy walks to the kitchen.  Is the light on?  Is the light on?  Is the light on?  Lola is in the bathroom.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end            D3R3U3.  7.end            "Your picture is a big left corner going down.\n"
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 04.  My picture is a small right square going right.  No, my picture is a small left corner going down.
+Only for delay 12.  The ball is under the middle cup.  Good night.  Which cup is the ball under?  Hello.  Where is the ball?  Is the light on?  I switch the right cup and the left cup.  Where is the ball?  Where is the ball?  Is the light on?  Which cup is the ball under?  Hello.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 05.  My picture is a big left square going down.  Actually, I want a small left corner going down.
+Only for delay 12.  Daisy is in the bathroom.  Daisy walks to the kitchen.  How are you?  Where is Daisy?  Daisy walks to the cellar.  Where is Daisy?  Leo is in the garden.  Leo goes to the hall.  I have a sister.  Milo.  Daisy walks to the school.  Daisy goes to the shop.
+Questions.  What is my picture?  Draw my picture.  Draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2       D3R3.  ok                 D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 06.  My picture is a big right hook going up.  Actually, I want a small left corner going down.
+Only for delay 12.  I have two apples.  The light is on.  Is the light on?  I press the switch.  How many apples do I have?  How many apples do I have?  How many apples do I have?  How many apples do I have?  Is the light on?  How are you?  I have five coins.  Toby is in the shed.
+Questions.  What is my picture?  Draw my picture.  Please draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 07.  My picture is a big zigzag going right.  Actually, I want a small left corner going down.
+Only for delay 12.  What is my teacher called?  Is the light off?  Where is Ava?  Which cup is the ball under?  Where is Molly?  Zoe is in the school.  Where is Zoe?  Zoe goes to the bathroom.  My favourite food is waffles.  Where is Zoe?  Actually, my favourite food is muffins.  No, my favourite food is pancakes.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2       D3R3.  ok                 D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                   D3.  4.turn           OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2       D3R3.  ok               D3R3U3.  7.end            OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 08.  My picture is a small right square going right.  Actually, I want a small left corner going down.
+Only for delay 12.  My friend is called Leo.  No, my friend is called Ava.  Actually, my friend is called Ada.  What is my friend called?  Actually, my friend's name is Toby.  Actually, my friend is called Jack.  Actually, my friend's name is Milo.  I like orange best.  What is my friend's name?  Actually, I like purple best.  Actually, I like blue best.  What is my friend called?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 09.  I want a small line going right.  No, my picture is a small left corner going down.
+Only for delay 12.  Dora is in the school.  Dora walks to the park.  Hello.  Where is Dora?  Where is the ball?  Coco is in the shed.  Where is Coco?  The light is off.  Hi.  Where is Dora?  Good night.  Where is Coco?
+Questions.  What is my picture?  Draw my picture.  Draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2         D3.  4.turn           D3R3U3.  7.end            OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 10.  I want a small line going down.  No, my picture is a small left corner going down.
+Only for delay 12.  How many pens do I have?  Mia is in the bedroom.  Mia walks to the garden.  Where is Mia?  Is the light on?  How are you?  What is my cat's name?  The light is off.  Where is Lily?  Mia goes to the school.  Where is Mia?  Where is Mia?
+Questions.  What is my picture?  Draw my picture.  Please draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2       D3R3.  ok                 D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end            D3R3D3.  7.end            OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 11.  I want a small right corner going up.  No, my picture is a small left corner going down.
+Only for delay 12.  How many pens do I have?  My teacher is called Lily.  What is my teacher called?  I have seven stamps.  How many stamps do I have?  I get two more stamps.  Good morning.  How many stamps do I have?  Toby is in the bedroom.  My home is in Mildura.  My dog's name is Alice.  How many stamps do I have?
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end            D3R3U3.  7.end            OK
+   12 G2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 12.  I want a big right hook going right.  No, my picture is a small left corner going down.
+Only for delay 12.  Where is Jack?  What is my cat's name?  My dog is called Coco.  What is my dog's name?  Actually, my dog's name is Ellie.  Oscar is in the cellar.  Good morning.  Hi.  Which cup is the ball under?  What is my dog called?  What is my dog called?  Oscar walks to the shop.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 13.  I want a small left hook going left.  Actually, I want a small left corner going down.
+Only for delay 12.  Penny is in the school.  Penny goes to the cellar.  Where is Penny?  The ball is under the left cup.  I swap the right cup and the middle cup.  Where is Penny?  I have seven apples.  Where is the ball?  How are you?  Which cup is the ball under?  I lose two apples.  Which cup is the ball under?
+Questions.  What is my picture?  Draw my picture.  Draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2       D3R3.  ok                 D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2       D3R3.  ok                 D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end            D3R3U3.  7.end            OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 14.  I want a big right hook going right.  Actually, I want a small left corner going down.
+Only for delay 12.  My dog's name is Ted.  What is my dog's name?  How many pens do I have?  I put the ball under the right cup.  I have five apples.  No, my dog is called Nora.  How many apples do I have?  I get one more apple.  I have one coin.  Good night.  My teacher's name is Lily.  What is my teacher called?
+Questions.  What is my picture?  Draw my picture.  Please draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2     D3R3U3.  7.end            D3R3D3.  7.end            OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 15.  I want a small left square going right.  Actually, I want a small left corner going down.
+Only for delay 12.  How many books do I have?  Ben is in the shop.  I put the ball under the middle cup.  Where is Max?  I have six stamps.  Good night.  How many stamps do I have?  How many cards do I have?  Hi.  Ellie is in the bathroom.  Is the light off?  I get two more stamps.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2     D3R3U3.  7.end              D3R3.  ok               OK
+   12 G2       D3R3.  ok                 D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK
+
+Context 16.  I want a small left hook going down.  Actually, I want a small left corner going down.
+Only for delay 12.  Where is Bella?  Molly is in the shed.  Good night.  Where is Molly?  Where is Molly?  Where is Molly?  I have a cat.  Penny.  Where is Molly?  No, my cat's name is Ellie.  I have one pen.  Actually, my cat's name is Lucy.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small left corner going down.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1       D3R3.  ok                 D3R3.  ok               OK
+    0 G1       D3R3.  ok                 D3R3.  ok               OK
+    0 C2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 G2     D3R3U3.  7.end              D3R3.  ok               OK
+    0 C3       D3R3.  ok                 D3R3.  ok               OK
+    0 G3       D3R3.  ok                 D3R3.  ok               OK
+   12 C1       D3R3.  ok                 D3R3.  ok               OK
+   12 G1       D3R3.  ok                 D3R3.  ok               OK
+   12 C2       D3R3.  ok                 D3R3.  ok               OK
+   12 G2         D3.  4.turn             D3R3.  ok               OK
+   12 C3       D3R3.  ok                 D3R3.  ok               OK
+   12 G3       D3R3.  ok                 D3R3.  ok               OK

@@ -1,0 +1,280 @@
+DW1 | Target a small zigzag going left.   Wanted L3D3L3D3.
+Directions R right, U up, L left, D down. Number of steps follows each.
+Final period means a stop. Final ? means no stop. Other replies quoted literally.
+OK means the exact spoken description, punctuation and stop. ok means exact drawing.
+Fault is the position of the first error (from 1) and the action due there.
+0 and 12 count messages after the correction. Each question reads its own copy.
+C circuit, G GRU. For PW, F fixed circuit and P GRU with temporary connections.
+The suffix denotes training seed. All 16 contexts on this held combination.
+
+Context 01.  My picture is a small line going down.  No, my picture is a small zigzag going left.
+Only for delay 12.  I have one marble.  Ruby is in the bathroom.  Ruby walks to the school.  I have six cards.  I get two more cards.  How many marbles do I have?  Ruby goes to the bathroom.  Ruby walks to the shop.  Leo is in the garden.  Good night.  I get two more cards.  I lose one card.
+Questions.  What is my picture?  Draw my picture.  Draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn         L3D3R3D3.  7.turn           OK
+    0 G1 L3D3L3U1D2.  10.turn      L3D3L2R1D3.  9.straight       OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D2U1.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1 L3D3R2L1D3.  7.turn           L3D3R3.  7.turn           OK
+   12 G1   L3D3L3U3.  10.turn        L3D3L3D3.  ok               OK
+   12 C2   L3D3L3D3.  ok                 L3D3.  7.turn           OK
+   12 G2       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 C3         L6.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D4L2D3.  7.turn         L3D3L3D3.  ok               OK
+
+Context 02.  My picture is a small right hook going right.  No, my picture is a small zigzag going left.
+Only for delay 12.  How many coins do I have?  The ball is under the right cup.  Which cup is the ball under?  Where is the ball?  I switch the middle cup and the right cup.  I switch the right cup and the middle cup.  I switch the middle cup and the right cup.  I switch the middle cup and the right cup.  I swap the right cup and the left cup.  Where is the ball?  Which cup is the ball under?  I have no apples.
+Questions.  What is my picture?  Draw my picture.  Please draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+    0 G1       L3D3.  7.turn       L3D3R1L1R1D3.  7.turn           OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn           L3D3R3.  7.turn           OK
+   12 G1   L3D3L3U3.  10.turn      L3D3R1D1R1D3.  7.turn           OK
+   12 C2         L3.  4.turn             L3D3.  7.turn           OK
+   12 G2   L3D1R1D1.  5.straight         L3D3.  7.turn           OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok           L3D3L3D1L2.  11.straight      OK
+
+Context 03.  My picture is a small right corner going left.  No, my picture is a small zigzag going left.
+Only for delay 12.  How many apples do I have?  I love noodles.  What is my favourite food?  My dog is called Ruby.  What is my dog called?  No, I love toast.  How are you?  No, my favourite food is soup.  I have six marbles.  What is my dog called?  I have eight stamps.  How many stamps do I have?
+Questions.  Which picture do I want?  Draw my picture.  Draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn         L3D3R3D3.  7.turn           OK
+    0 G1       L3D3.  7.turn       L3D3L2R1D3.  9.straight       OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2       L3D3.  7.turn         L3D3L3D3.  ok               OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1         L3.  4.turn         L3D3R3D3.  7.turn           OK
+   12 G1   L3D3R3U3.  7.turn         L3D3R3D3.  7.turn           OK
+   12 C2   L3D3L3D3.  ok                 L3D3.  7.turn           OK
+   12 G2 "4442226.6\n"  7.turn           L3D3L3.  10.turn          OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D4L2D3.  7.turn       L3D3L3D1L2.  11.straight      OK
+
+Context 04.  My picture is a small left corner going right.  No, my picture is a small zigzag going left.
+Only for delay 12.  How are you?  I put the ball under the left cup.  Which cup is the ball under?  Which cup is the ball under?  I have three books.  Where is the ball?  I get two more books.  Mia is in the kitchen.  I have seven apples.  Where is the ball?  I lose two books.  I switch the right cup and the middle cup.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+    0 G1       L3D3.  7.turn         L3D3L3D3.  ok               OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+   12 G1   L3D3L3U3.  10.turn        L3D3L3D3.  ok               OK
+   12 C2   L3D3L3D3.  ok                 L3D3.  7.turn           OK
+   12 G2       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+
+Context 05.  My picture is a big line going left.  Actually, I want a small zigzag going left.
+Only for delay 12.  Thank you.  The ball is under the left cup.  Which cup is the ball under?  Where is the ball?  My cat is called Anna.  What is my cat called?  What is my cat's name?  Thank you.  Actually, my cat's name is Ava.  What is my cat called?  The light is on.  My friend is called Amy.
+Questions.  What is my picture?  Draw my picture.  Draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn         L3D3R3D3.  7.turn           OK
+    0 G1       L3D3.  7.turn         L3D3L3D3.  ok               OK
+    0 C2   L3D3L3D3.  ok           L3D3R1L2D3.  7.turn           OK
+    0 G2   L3D3R3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+   12 G1       L3D3.  7.turn         L3D3R3D3.  7.turn           OK
+   12 C2 L3D3L3D2U1.  12.straight        L3D3.  7.turn           OK
+   12 G2 "4442226.6222\n"  7.turn         L3D3L3D3.  ok               OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+
+Context 06.  My picture is a big left corner going up.  Actually, I want a small zigzag going left.
+Only for delay 12.  The light is on.  Is the light off?  I press the switch.  I press the switch.  Good night.  Is the light on?  I flip the switch.  I flip the switch.  I flip the switch.  Is the light on?  Good night.  I have six marbles.
+Questions.  What is my picture?  Draw my picture.  Please draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn           L3D3R3.  7.turn           OK
+    0 G1 L3D3R1L1R1U1D1U1.  7.turn       L3D3L2R1D3.  9.straight       OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+   12 G1 L3D3R1L1R1U3.  7.turn       L3D3R1L1R1D3.  7.turn           OK
+   12 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+   12 G2       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok           L3D3L3D1L1D1.  11.straight      OK
+
+Context 07.  My picture is a big right corner going right.  Actually, I want a small zigzag going left.
+Only for delay 12.  The light is off.  Is the light on?  I press the switch.  Is the light off?  Is the light off?  Good night.  I flip the switch.  Is the light on?  I have eight pens.  I press the switch.  I give away one pen.  I get two more pens.
+Questions.  Which picture do I want?  Draw my picture.  Draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn           L3D3R3.  7.turn           OK
+    0 G1 L3D3R1L1R1U1D1U1.  7.turn       L3D3L2R1D3.  9.straight       OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn         L3D3R1L2.  7.turn           OK
+   12 G1 L3D3R1L1R1U3.  7.turn       L3D3L2R1D3.  9.straight       OK
+   12 C2   L3D3L3D3.  ok                 L3D3.  7.turn           OK
+   12 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+   12 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+
+Context 08.  My picture is a small line going up.  Actually, I want a small zigzag going left.
+Only for delay 12.  How many books do I have?  What is my cat called?  Molly is in the park.  Molly goes to the bathroom.  Molly goes to the shop.  The ball is under the left cup.  Hi.  My cat's name is Lola.  Molly goes to the park.  Which cup is the ball under?  I swap the left cup and the right cup.  Good night.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 L3D3R2L1D3.  7.turn             L3D3.  7.turn           OK
+    0 G1 L3D3L3U1D2.  10.turn        L3D3L3D3.  ok               OK
+    0 C2 L3D3L3D2U1.  12.straight  L3D3R2L1D3.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1 L3D3R2L1D3.  7.turn             L3D3.  7.turn           OK
+   12 G1   L3D3L3U3.  10.turn        L3D3L3D3.  ok               OK
+   12 C2         L3.  4.turn       L3D3R2L1U3.  7.turn           OK
+   12 G2       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok           L3D3L3U1L1D1.  10.turn          OK
+
+Context 09.  I want a big left square going up.  No, my picture is a small zigzag going left.
+Only for delay 12.  My home is in Tamworth.  No, I live in Sydney.  Where is my home?  Where do I live?  I put the ball under the left cup.  Lily is in the yard.  My friend is called Molly.  My sister is called Penny.  Where is Lily?  Where is Lily?  Ava is in the kitchen.  What is my friend called?
+Questions.  What is my picture?  Draw my picture.  Draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn         L3D3R3D3.  7.turn           OK
+    0 G1 L3D3R1L1R1U1D1U1.  7.turn         L3D3L3D3.  ok               OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2   L3D3R3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 G1 L3D3L3U1D2.  10.turn        L3D5L1D3.  7.turn           OK
+   12 C2   L3D3L3D3.  ok                 L3D3.  7.turn           OK
+   12 G2   L3D3R3D3.  7.turn       L3D3L1R1L1.  8.straight       OK
+   12 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 G3   L3D4L1D4.  7.turn         L3D3L3D3.  ok               OK
+
+Context 10.  I want a small left hook going up.  No, my picture is a small zigzag going left.
+Only for delay 12.  I love cookies.  How many shells do I have?  My brother is called Ada.  No, my brother is called Gus.  My sister's name is Anna.  The ball is under the left cup.  Jack is in the shop.  The light is on.  Jack walks to the bedroom.  No, my brother's name is Rex.  What is my brother's name?  What is my brother called?
+Questions.  What is my picture?  Draw my picture.  Please draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1 L3D3R2L1D3.  7.turn           L3D3R3.  7.turn           OK
+    0 G1       L3D3.  7.turn         L3D3L3D3.  ok               OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1         L3.  4.turn             L3D3.  7.turn           OK
+   12 G1       L3D3.  7.turn         L3D4L2D3.  7.turn           OK
+   12 C2   L3D3L3D3.  ok                 L3D3.  7.turn           OK
+   12 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D4L2D3.  7.turn       L3D3L3D1L1D1.  11.straight      OK
+
+Context 11.  I want a big left square going up.  No, my picture is a small zigzag going left.
+Only for delay 12.  I have one apple.  I get one more apple.  I give away one apple.  The light is off.  How many apples do I have?  Is the light off?  How many apples do I have?  I get two more apples.  I lose one apple.  I press the switch.  Is the light on?  How many apples do I have?
+Questions.  Which picture do I want?  Draw my picture.  Draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn         L3D3R3D3.  7.turn           OK
+    0 G1 L3D3R1L1R1U1D1U1.  7.turn         L3D3L3D3.  ok               OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2   L3D3R3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+   12 G1 L3D3R1L1R1U3.  7.turn         L3D3L3D3.  ok               OK
+   12 C2   L3D3L3D3.  ok                 L3D3.  7.turn           OK
+   12 G2   L3D1R1D1.  5.straight     L3D3L3D3.  ok               OK
+   12 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+
+Context 12.  I want a small right hook going down.  No, my picture is a small zigzag going left.
+Only for delay 12.  My sister is called Amy.  What is my sister called?  Nora is in the yard.  Nora goes to the garden.  My brother's name is Ellie.  Nora walks to the cellar.  Good morning.  Actually, my sister's name is Penny.  Nora goes to the shop.  Actually, my sister's name is Rex.  Actually, my sister's name is Ted.  No, my sister is called Ruby.
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+    0 G1       L3D3.  7.turn       L3D3L2R1D3.  9.straight       OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 G1 L3D3L2R1U3.  9.straight   L3D3R1D1R1U3.  7.turn           OK
+   12 C2   L3D3L3D3.  ok           L3D3R2L1D2U1.  7.turn           OK
+   12 G2       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D4L2D3.  7.turn         L3D3L3D3.  ok               OK
+
+Context 13.  I want a big left hook going right.  Actually, I want a small zigzag going left.
+Only for delay 12.  Is the light off?  Where is Zoe?  The light is on.  Is the light off?  Is the light off?  Is the light off?  Which cup is the ball under?  Is the light on?  I press the switch.  I flip the switch.  Is the light on?  Is the light off?
+Questions.  What is my picture?  Draw my picture.  Draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn         L3D3R3D3.  7.turn           OK
+    0 G1 L3D3R1L1R1U3.  7.turn         L3D3L3D3.  ok               OK
+    0 C2 L3D3L3D2U1.  12.straight  L3D3R2L1D3.  7.turn           OK
+    0 G2   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+    0 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn           L3D3R3.  7.turn           OK
+   12 G1 L3D3L2R1U2D1.  9.straight     L3D5L1D3.  7.turn           OK
+   12 C2 L3D3L3D2U1.  12.straight  L3D3R2L1D3.  7.turn           OK
+   12 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+   12 C3       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 G3   L3D4L2D3.  7.turn         L3D3L3D3.  ok               OK
+
+Context 14.  I want a small line going down.  Actually, I want a small zigzag going left.
+Only for delay 12.  How many pens do I have?  I have a cat.  Bella.  No, my cat's name is Anna.  Daisy is in the garden.  Actually, my cat is called Oscar.  Daisy goes to the cellar.  What is my cat's name?  Where is Daisy?  No, my cat's name is Bella.  How are you?  What is my cat's name?
+Questions.  What is my picture?  Draw my picture.  Please draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+    0 G1 L3D3L3U1D2.  10.turn        L3D3L3D3.  ok               OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn           L3D3R3.  7.turn           OK
+   12 G1         L3.  4.turn       L3D3L2R1D3.  9.straight       OK
+   12 C2 L3D3L3D2U1.  12.straight  L3D3R2L1U1D1U1.  7.turn           OK
+   12 G2       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+
+Context 15.  I want a small line going down.  Actually, I want a small zigzag going left.
+Only for delay 12.  The light is on.  Is the light on?  Is the light on?  Is the light off?  I flip the switch.  Is the light off?  Is the light off?  Is the light on?  I press the switch.  Sam is in the school.  Sam goes to the yard.  Is the light off?
+Questions.  Which picture do I want?  Draw my picture.  Draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn         L3D3R3D3.  7.turn           OK
+    0 G1 L3D3L3U1D2.  10.turn        L3D3L3D3.  ok               OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D2U1.  7.turn           OK
+    0 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1       L3D3.  7.turn             L3D3.  7.turn           OK
+   12 G1       L3D3.  7.turn         L3D5L1D3.  7.turn           OK
+   12 C2   L3D3L3D3.  ok                 L3D3.  7.turn           OK
+   12 G2       L3D3.  7.turn       L3D3L1R1L1D3.  8.straight       OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok           L3D3L3D1L2.  11.straight      OK
+
+Context 16.  I want a big left square going up.  Actually, I want a small zigzag going left.
+Only for delay 12.  My teacher's name is Ava.  Actually, my teacher's name is Mia.  Good morning.  Hello.  I have a sister.  Ellie.  No, my teacher is called Daisy.  The light is off.  Actually, my sister is called Bella.  I press the switch.  Actually, my teacher is called Leo.  What is my sister's name?
+Questions.  Which picture do I want?  Draw my picture.  Please draw a small zigzag going left.
+Delay Run   Recall  First error       Named  First error      Words
+    0 C1   L3D3R3D3.  7.turn         L3D3R3D3.  7.turn           OK
+    0 G1 L3D3R1L1R1U1D1U1.  7.turn         L3D3L3D3.  ok               OK
+    0 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+    0 G2   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+    0 C3         L3.  4.turn             L3D3.  7.turn           OK
+    0 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK
+   12 C1   L3D3R3D3.  7.turn             L3D3.  7.turn           OK
+   12 G1 L3D3R1L1R1U3.  7.turn         L3D5L1D3.  7.turn           OK
+   12 C2   L3D3L3D3.  ok           L3D3R2L1D3.  7.turn           OK
+   12 G2       L3D3.  7.turn       L3D3L1R1L1.  8.straight       OK
+   12 C3         L3.  4.turn             L3D3.  7.turn           OK
+   12 G3   L3D3L3D3.  ok             L3D3L3D3.  ok               OK

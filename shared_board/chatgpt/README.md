@@ -1,0 +1,39 @@
+# Circuit research handoff
+
+[One line per experiment and training seed](RESULTS.md#one-line-per-experiment)
+· [Clocked predictions and outcomes](LOG.md) · [v1 scorecard](STATUS.md)
+· [Costs](round2/COSTS.md) · [Reproduction guide](round2/RUNS.md)
+
+**Start with the [drawing paths](round2/checks/drawings/README.md)
+if you are trying to understand an unfamiliar picture.** Each row
+compares what one model could say, draw from memory, and draw if
+the description was repeated, starting from the same state each time.
+You can read the full exchange without downloading a model.
+
+## Four findings to follow up
+
+| Question | What worked | Where it broke |
+|---|---|---|
+| [Drawing](round2/LEADS.md#1-what-960-of-960-actually-tested) | O1 drew all 960 corrected plans from unfamiliar combinations of familiar marks. | The test held out pairs, with 80 distinct arrangements, and reused known shapes. On a separate pen-step test DW1 named 765 of 768 held pictures but drew only 370 from memory. |
+| [Forgetting](round2/LEADS.md#2-what-stopped-the-loss-of-old-visits) | Rehearsal with a penalty for activating the new action and a reset of its strength restored the old visit counts to 108 / 128 / 124. | The earlier lesson had dropped them to 0 / 21 / 1. After protection, only 320 / 32 / 6 corrected drawings out of 320 survived. |
+| [Tapping](round2/LEADS.md#3-what-tapping-means) | K2 clicked, released and typed the exact remembered name 1,126 times in 1,152 requests, versus 212 for its matched GRU. | This required separate click and type requests in a disposable local application. Both families missed the new wording criterion. |
+| [Changing links](round2/LEADS.md#4-the-owners-changing-link-idea) | An 80-cell circuit with 6,400 temporary connections solved 1,147 of 1,152 groups of two-link problems with a fixed read time. | Giving the model control of the answer time reduced performance. It could give a single timely answer and still choose the wrong colour. |
+
+These are several experiments. Each compares one network against
+its own controls. Their best results cannot be combined into one
+release claim. The [B1 companion](STATUS.md#final-companion-exam)
+met five of its nine gates. It is a separate model from the one
+the owner selected on the other branch. No tests here modify
+that branch.
+
+## Data behind the claims
+
+* [Scored files](round2/checks/result_files.csv) and [example replies and movements](round2/checks/examples/README.md)
+* [Full desktop visits and blind questions](round2/checks/visits/README.md) and [restart and overnight inputs](round2/checks/streams/README.md)
+* [Training steps and settings](round2/checks/receipts/training.csv) and [failures and exact commands](round2/RUNS.md)
+* [Which skills survived each lesson](round2/HISTORY.md) and [the local research applications](round2/README.md#choose-one-experiment)
+
+The public record contains the code and data for checking the
+scores. The original training corpus, weights and saved model
+states remain private. The second-round model files are in
+`~/Documents/data/chatgpt-v1/round2` on the owner's computer.

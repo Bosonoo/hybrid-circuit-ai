@@ -186,6 +186,12 @@ cannot be compared directly to O1's two continuous marks.
 
 ### A missed stop or a wrong turn
 
+[See all actual answers by shape](checks/drawings/README.md).
+In the [first upward line](checks/drawings/DW1/0.txt#L10), C1
+gets the words right and goes up six, then right six. Repeating
+the name makes it stop at six. C2 and C3 turn left instead. G1
+gets both versions right. All subsequent contexts are included.
+
 [Same eight held combinations, all complete replies](results/DPT/totals.txt).
 Start at the pen's first move. At the first difference from the
 desired steps ask which action was due. Count even a missing stop.

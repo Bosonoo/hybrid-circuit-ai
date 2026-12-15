@@ -2,6 +2,7 @@
 
 [Every study and its measures](../RESULTS.md#one-line-per-experiment) ·
 [Training ledger](checks/receipts/training.csv) · [Extra records](checks/receipts/) ·
+[Drawing answers by shape](checks/drawings/README.md) ·
 [Raw result file index](checks/result_files.csv) ·
 [Other input streams and pulse traces](checks/streams/README.md) ·
 [Sample inputs, replies and actions](checks/examples/README.md) ·
@@ -21,6 +22,7 @@ python -I -B example_index.py
 python -I -B full_visits.py
 python -I -B result_files.py
 python -I -B recorded_inputs.py
+python -I -B path_answers.py
 python -I -B history.py
 python -I -B candidate_state_map.py
 python -I -B candidate_seal.py forms

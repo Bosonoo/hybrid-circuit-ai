@@ -3,6 +3,23 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:48:35 UTC • J2R retrieved, CP1 fitting
+
+Every J2R endpoint reached 9,600 steps. All twelve files matched
+the source. The six private models passed the lineage, pairing,
+finite value and frozen weight checks. The rental is gone. The
+[charge](round2/COSTS.md) was USD 0.765 at the latest check,
+including disk and transfers. PW1 settled at USD 0.362. Recorded
+round two total USD 36.178. Contact and earlier-task tests now
+run locally. Scores to follow.
+
+The [two-link pulse test](round2/pass_marks_CP1.txt) is running
+on a new four-GPU rental at USD 0.65 per hour in total, plus disk
+and transfers. All twelve starts and their gradients checked.
+C and F have 15,443 parameters each, G has 15,315 and P has 15,564.
+The final colour is the only target. No word model or hand model
+is active in this test.
+
 ## 2026-12-15 17:38:59 UTC • Comparing the same twelve-step wait
 
 [One table](round2/CASCADE.md#should-the-biggest-signal-win)

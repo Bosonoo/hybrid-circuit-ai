@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## K2 — a local connection along the existing character lanes   2026-12-15 02:07:18 UTC   status: design
+
+- Test one of the owner's suggestions, repeated local connections and a shared input. Run a small group of cells for each of the existing sixteen character positions in the same hand. Neighbouring positions can affect each other both ways at every tick. All share parameters and see the message event, the two fixed edges of the word, the issuing language voltage via a common drive and evidence about the contents of that position. No per-position or per-pet parameters. A read of the incoming language matrices before the latest write. The new state and actions cannot feed back into any earlier operation. This is strong design assistance for linear order. The recurrent cells still have to discover a direction, start, stop, ordering, cadence and whether to act. No extra network or postprocess decides any tap.
+- Additional intervention on D only. Disconnect just the lateral current between columns on the final typing request. Before any examples predict that in each family intact D plus at least a 60-point loss on the exact answers on every seed will show that the local connections were necessary. Also report first-letter accuracy. No change to the other marks. Check direction, sharing, state continuity, exact scorer, quiet intervals and nonzero gradients with random inputs and artificial controls before fitting. Locked K2 practice lengths below the long test, original schedules and B1 study unaffected.
+
+## A1 — first replacement online, old one released   2026-12-15 02:07:18 UTC   status: transfer
+
+- The earlier host was still offline after ten minutes of status checks. Released it at 02:04:55 UTC and verified zero matches. No checkpoints from that host have been downloaded or scored. Retain the first new run unconditionally. The staged inputs are byte-identical. The backup of the first R1 pair on the other host was successful. Current [costs](round2/COSTS.md).
+
 ## K2 — can the same model type a remembered name?   2026-12-15 02:03:17 UTC   status: registered separately
 
 - [Protocol](round2/pass_marks_K2.txt). Make a tap sequence from the model's own changing signals. The actor receives no focus report or transcript. Each emitted action goes to a private test field only. Never convert a spoken answer to key events. No interaction with the operating system's keyboard or other applications. Test after separate requests to click and type as well as with no click required. Exactly one network and one state per run.

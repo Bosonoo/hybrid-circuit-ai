@@ -1,0 +1,45 @@
+PVS | Do the comparison paths agree when the same question is asked?
+2026-12-15 21:24:24 UTC. Engineering check. No optimization, selection, or extra labels.
+After PVR, the revised PW1R application of the DPA picture test
+stopped on P2, a GRU with temporary connections. The unrevised
+DPA test continues to fail at this step. This is the first added
+DPA measurement of replay error. No change to an ability mark.
+
+Original diagnostic compared output scores from reading the full
+history with the scores from reading just the latest question on
+a copy of that history's state. At the first discrepancy 3,664
+of 544,800 numbers were outside tolerance in double precision.
+Peak absolute error 5.12475373248833e-6. No claim about tokens yet.
+Keep all seven results that finished before P2. Recompare all 12
+PW1R models including every control. Same booked inputs, settings,
+practice, test counts, expertise and assistance as in PW1R and the
+individual studies. All three seeds. No second source of answers.
+
+A. DPA, unaltered 64 comparisons of 96 replies each, over all
+   cases including the unseen shapes. For each compare direct to
+   copied scores, double, absolute 1e-8 and relative 1e-7.
+E. PWE, first 48 direct name questions of each 24-message panel
+   A B U. Held by length and U includes unseen pictures. Compare
+   copied scores to direct in single precision, absolute 0.0005
+   and relative 0.003. No inference about later batches.
+N. PWN, first 48 first-name comparisons in each of P C R for each
+   word order. Double precision copied scores vs direct, absolute
+   1e-8 and relative 1e-7. Also record the existing single precision
+   comparison at E tolerance. No selection or repair from these data.
+
+All three marks require every original score comparison in the
+specified precision, no change of any token's best choice, and no
+different decoded reply through the original terminator, on every
+seed of a model family. Report changed choices even past the stop.
+Also report numbers of failed batches, affected scores and peaks.
+The supplementary single precision PWN check has no pass mark.
+
+Forecast C F G pass all three. P misses A (the first stop is
+already known) and E, passes N. I predict some different decoded
+answers on P only in E. Keep the exact original measurements of the
+copied answers even if they differ in replay. Finally require a
+match to all original finished DPA records and the first P2 error.
+A failure stays a failure. The P arm of PW1R has already failed
+the training state comparison. All of its scores are diagnostic.
+No changes to any model, question, tolerance or scoring procedure.
+No new rental. CPU and CUDA replay is the separate PVR record.

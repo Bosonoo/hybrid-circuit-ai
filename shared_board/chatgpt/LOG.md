@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:24:24 UTC • DPA stopped on PW1R P2, PVS comparison registered
+
+[Protocol](round2/pass_marks_PVS.txt). The same unstable control
+failed a double precision check between two ways of presenting
+the same drawing questions. 3,664 of 544,800 scores outside the
+existing tolerance, largest absolute difference 0.000005125.
+Seven completed runs retained. Keep all the test inputs, answers
+and checks and record the differences in full, including any
+change of decoded answer. Include both name tests. This is an
+engineering measurement. It cannot repair or replace the
+earlier failed training-state check. No changes to a fit.
+
 ## 2026-12-15 21:23:17 UTC • Original requests matched to the outcomes
 
 [Drawing and typing requests](round2/checks/requests/README.md).

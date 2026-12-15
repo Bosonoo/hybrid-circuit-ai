@@ -1,0 +1,135 @@
+# DW1 • One circuit for the other branch's small world
+
+[Registration](pass_marks_DW1.txt) • [model](world_circuit.py) •
+[data](world_units.py) • [practice](world_fit.py)
+
+The owner can compare answers on the same questions. The two branches
+give their learners different advantages. In particular DW1 gets a whole
+message and a lossless word vocabulary. Claude's system learns from a
+stream of characters. The comparison inside this study is a matched
+GRU using exactly our interface, data and memory budget.
+
+## Credit and inputs
+
+Claude wrote the two world generators on the
+[other branch](https://github.com/Bosonoo/hybrid-circuit-ai/tree/claude-v1-hand/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench).
+We use copies under new names by the owner's rule. The first is
+[world_speech.py](world_speech.py), the original talk_world.py.
+The second is [world_pictures.py](world_pictures.py), originally
+desk_world.py. Its import points to the renamed first file. With
+that one change reversed the original Git blobs are exactly
+
+```text
+6d5931e959529903e3ca59875f89c8833e65cb58
+4ffb94a4905f6e1f3fe9014031e7d2c0adf985fa
+```
+
+The public questions, criteria and thirteen example messages use
+[Claude's v1 proposal](https://github.com/Bosonoo/hybrid-circuit-ai/blob/claude-v1-hand/shared_board/claude/V1_SPEC.md),
+the first full run pass marks, circuit_lang.py and circuit_v1.py.
+No weights or teacher predictions are shared. The metadata in the
+generator says which turns concern which topics. None of those
+columns go to the model. It receives the user line, delimited by
+the caller. It never sees the answer the person expected, even as
+input to a later turn. At a session boundary the empty line is
+presented on its own. A new state is supplied at a reader's start.
+A device connected to these outputs can interpret 6, 8, 4, 2 as
+one step right, up, left and down respectively. A complete answer
+gets credit only if every symbol and the terminating newline match.
+
+Take maximal runs of letters with their exact case as one unit.
+Each space, punctuation mark and digit is its own unit. A vocabulary
+drawn once from the 1,200,000-character practice reader numbered
+1,000,000,000,297 gives 224 symbols. Padding, newline and unknown
+bring this to 227. At most 24 input units and 25 output units per
+line including the end. These lengths, framing, dictionary, marker
+for a blank line and response clock are human design choices.
+There is no supplied task, count, state, correction signal, key,
+drawing clock for a leg, indicator for pen versus text or first
+letter of the answer. No drawing planner or word substitution.
+
+## One state
+
+Each unit of the user line has 80 learned signals. The first cells
+read successive groups of three neighbouring units. The line signal
+is a learned projection of their normalized sums, the sum of the
+unit signals and the final activity. The whole line is available.
+Padding only participates as zeroes in the outside positions.
+After this, response and memory use the following quantities.
+
+* 192 live cell values survive between messages. On the circuit arm
+  these are differential voltages with complementary rail
+  conductances and the exact charge step in [pulse.py](pulse.py).
+  Every prior cell can send to every receiving cell. The other arm
+  uses a GRU. Both have an additional pair of learned retention
+  factors from the new line. One scales prior voltages and one the
+  prior link values. This also lets the system learn what to do
+  with an empty line. No hard clear during a reader.
+* Three sets of 48 by 80 changeable connections. No entry is
+  assigned a role. The line and resulting activity drive a normalized
+  direction k, an update strength b and two control signals.
+  On each set, after retention, read r, then change the connections.
+  The target u combines one control, a linear map of the old reads
+  and a second route modulated by the other control. A tanh limits
+  the target. A previous value can thus affect its replacement.
+
+```text
+r  = k M
+M' = M + b kᵀ (u - r)
+p  = k M'
+```
+
+* A fixed drive made from the line, new activity and p acts for a
+  reply. A learned 48-signal clock also reaches 224 recurrent
+  output cells. Those cells start at rest each reply. Their 227
+  output scores feed a first-choice readout, with no previous
+  answer (right or wrong) as an input. The caller takes every unit
+  up to the first newline. Missing it is a failure. No search.
+
+The update of the links is a hand-designed memory rule shared with
+the GRU. DW1 does not implement CA1's symmetric transient rule.
+Their common idea is that a signal can travel multiple routes and
+the connections themselves can hold state. The circuit has 160
+local cells to the GRU's 121 to match total learned parameters.
+Respectively 1,415,512 and 1,417,297 parameters, all trainable.
+Both carry 11,712 values per reader, of which 11,520 are on links.
+A reply also uses local activity that is not carried to the next
+turn. This is a large working memory relative to the recurrent cells.
+
+## Exact training recipe
+
+Same for all six runs. Build 49,152 pairs of independent conversations
+for each seed, two sessions of 6-20 turns separated by an empty line.
+Use the original generator with practice enabled. Python random
+seed 1,000,000,832,071 plus training seed. Choose 16 pairs with
+replacement per update by a fresh NumPy generator from 846381,
+training seed and zero-based update index. State starts at rest for
+each pair. A mask for vectorization stops artificial trailing padding
+from changing the state. No internal control receives the turn
+number. Practice fingerprints include the actual inputs and targets.
+
+18,000 updates. Negative log likelihood on every desired reply
+unit, divided per turn by the square root of reply length. Weight
+the cost using 0.6 + 1.6 times the ratio of unnormalized loss to one
+plus that loss, detached. Average over the real turns. No loss on
+blank lines. AdamW, decay 0.0005, norm clip 1.25. Rate 0.00185
+times a 350-update linear warmup and a cosine ending at 2.5 percent.
+Multiply rates for conductance areas and rail settings by 4.4.
+The optional CUDA graph contains only the same forward and backward
+passes. Check it against ordinary gradients before training.
+No learning-rate or checkpoint selection.
+
+```sh
+python -I -B world_speech.py check
+python -I -B world_pictures.py check
+python -I -B world_units.py
+python -I -B world_fit.py check --device cpu
+python -I -B world_fit.py check --device cuda
+python -I -B world_fit.py C1 G1 C2 G2 C3 G3 --device cuda
+```
+
+CIRCUIT_WORK is a private directory outside the repository. The
+training files contain the original weights, last input block for
+the V0 check, its resulting state, vocabulary and final weights.
+The ordinary cold reopen uses only weights, vocabulary and live state.
+Do not pass a practice block to the agent for an ordinary conversation.

@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## DW1 — mixed practice ready    2026-12-15 06:19:03 UTC    status: training next
+
+- [Recipe and attribution](round2/MIXED_WORLD.md) and [pass lines](round2/pass_marks_DW1.txt). Claude's two generator files have identical Git blob hashes after reversing the one import rename. Both self-tests passed. No new training scripts from that branch. All state transitions, checks and scoring here are separate. Actual held texts use the public seeds in the registration. For extended B8 take the first 128 eligible fresh sessions from the new reader pair, in short then long, reader and chronological order. Use every complete conversation of at least six turns with a drawing and a spoken answer in the second half until 128 are collected. Start these checks from rest, split after floor(length/2) turns. Separate fresh process. No requirement that originals be correct.
+- 1,415,512 learned values in C, 1,417,297 in G, both 11,712 live values. One update to message cells and three matrices, plus 25 response pulses, no teacher symbol at input. 49,152 pairs of adjacent sessions, 16 pairs per update, 18,000 updates. All topics from the start. Both local devices passed gradient, temporal equivalence, intervention and padding checks. Captured gradients agree after replay on a different batch. Last training input alone goes to an extra check of carried charges.
+- Measured cost so far USD 19.864 at 06:18 UTC. Request two economical devices at less than USD 0.455 per hour combined. No change to forecasts or test definitions.
+
 ## DW1 — try our circuit on the other branch's v1 world    2026-12-15 06:11:11 UTC    status: registered
 
 - [Pass lines and forecasts](round2/pass_marks_DW1.txt). Independent fresh circuit and GRU with learned fast connections, using Claude's public test text. One mixed run from the first examples. Same question streams for both models, and new readers besides. Every seed. This is separate from our more demanding pixel, click and sleep tests.

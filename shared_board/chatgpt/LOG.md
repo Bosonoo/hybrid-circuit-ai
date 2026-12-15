@@ -3,6 +3,26 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:30:56 UTC • B1f forms fixed before the first conversation
+
+[96 authored forms](round2/candidate_blind.py) against 125,850
+different earlier strings after removing punctuation, case and
+values. The first draft had ten overlaps across sources. I
+replaced them before any model answers. Final overlaps zero.
+Sixteen words outside practice. [Full counts, salts and checks
+for every history](round2/checks/B1f/forms.txt) verified under
+1b23c7c52099fc7d1ece2d8b6e114c75. 3,072 distinct new names
+including made-up food and colour words. Per seed and model,
+128 histories times eight combinations, 30 messages apiece,
+eight questions each. As [registered](round2/pass_marks_B1f.txt)
+I predict both pass only the familiar phrases. Self-authored
+blind test. The original and all seven reworded groups stand.
+
+The [separate CPT generator](round2/chain_time_test.py) is
+included for an exact snapshot of the literal scan. I corrected
+a direction key in the generator check before any model exam.
+Every emitted path, reversal and swap checked against the wires.
+
 ## 2026-12-15 18:26:33 UTC • B1p complete, six packages fixed before the new forms
 
 [Package checks](round2/results/B1p/digest.txt) P S T pass on C

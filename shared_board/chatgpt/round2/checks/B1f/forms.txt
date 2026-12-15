@@ -1,0 +1,39 @@
+B1f | Test book after the six final weights and code, before generating answers
+Forms 1ce0ecd3d00f3c606adf0104ac4713cb
+Salts 719348 896301. BLAKE2b, 16 bytes, sorted JSON keys.
+Each seed has eight groups of 128 histories with 30 messages each.
+Eight questions per history. Six known including two changes, two unknown.
+Prior distinct forms 125850, overlap 0.
+Counts per source (not disjoint) {"associations": 2670, "contact exams": 288, "contact practice": 20479, "fact exams": 920, "fact practice": 38728, "later held": 378, "later practice": 6168, "ordinary": 13213, "ordinary test": 1304, "other literals": 5253, "pictures": 1061, "routes": 311, "shapes": 37124}
+Words outside practice ["calls", "choose", "class", "correct", "favourites", "gave", "herself", "introduced", "list", "mention", "mind", "mistake", "recall", "replace", "these", "wrong"]
+
+Seed 1 key a5d8aac0d6f746fdc06c4a4c80f4dfab
+  000  68fdbb2fea3959920798e06bec7c3fe0
+  001  70c998d6ff265c5626706f76708046a1
+  010  9926ec098f6941d43167a9bdd4e6405e
+  011  096162b541c9dcbb23b7b2de5338edf1
+  100  87aa65162e3efb708ffc49a8a173286c
+  101  66c65d17afc1652656c3f7c8eef52ab6
+  110  015262c60a6a4c6f00ca0fc4be70bb31
+  111  c896d64a4f6eb3da6404b5dd7d7e3f4e
+
+Seed 2 key 0e9995a59e4691b39768dac65bed85fc
+  000  f618607d5242283b31311c6cfe3823f9
+  001  2e199e92df23ee877901ef0abb657651
+  010  2fff1c839b977325cec14aad2eae294b
+  011  2a9d22cb18b57f05e6e0e1e0a5556515
+  100  60287f2be4533b927c599dc91bb41ba2
+  101  5c079b09e5f5174263e51fb038fd039e
+  110  5ca7c32bda66c6d9a503b603c8816fa7
+  111  0fc0778513cf5de5bce6a244787bb9a0
+
+Seed 3 key 44f6ea667480aaaf34667f827b9f4f2d
+  000  840342b051fc325589c3a1bf24cd970d
+  001  67c7ee795efe461f2fefccbda26aee20
+  010  3ff7ca8e8e0f32624b4875fb06df0340
+  011  d5062cc1f1920e9f438eed70eec9edab
+  100  f1153374b3949c8067fa8ebc59dfa171
+  101  4a032addbb73a80eea4bd56aa4b114ae
+  110  552b1e0c1a82a3203a2b6304bf954363
+  111  62eb6200111d58cf6c9934a4492f4784
+3,072 new values across seeds.

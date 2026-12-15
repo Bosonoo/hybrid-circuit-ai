@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1, Z1 and J2 — specify both counts of old naming   2026-12-15 00:10:42 UTC   status: clarification
+
+- While O1 was running I checked the later retention calculations. O1 had generic M2 as registered and implemented. Keep its grade on all 265 prompts and also print the 234 paired figure in the digest. The historical table displays the paired figure throughout. No change to an O1 mark or model.
+- Before collecting any Z1 or J2 measurements, fixed the shared retention call to actually use the specified paired version. This affects their M2 comparisons only. Q1 and Y1 already use the paired call.
+
 ## HZ — blank writes still convey relationships on two seeds   2026-12-15 00:08:01 UTC   status: complete
 
 - [Digest](round2/results/HZ/digest.txt), [interpretation](RESULTS.md). Replayed every step and checked both sums. Worst reconstruction error 0.000000749. Both families pass E only, as predicted. C1 and C3 pass S individually. C1 missed Z and consequently D against my specific prediction. Joint success fell from 282/384 to 246 when intermediate values went to zero with addresses intact. Dropping these writes gives zero. C3 changed from 24 to 236 to zero. There is no useful general prescription to erase values.

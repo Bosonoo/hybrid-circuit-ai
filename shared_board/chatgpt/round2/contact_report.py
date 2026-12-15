@@ -156,7 +156,7 @@ def report(export=False,before=False,prefix="J2",base="Z1",previous="J2b",expect
             assert get("sessions")["meta"]==m
             x,y = earlier(get,base),earlier(get,tag)
             delta = [a-b for a,b in zip(y,x)]
-            lines.append("Retention % M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G")
+            lines.append("Retention % paired-M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G")
             for label,v in (("parent",x),("after ",y),("delta ",delta)):
                 lines.append(f"{name} {label} "+" ".join(f"{a:6.2f}" for a in v))
         lines.append(f"{name} {m['total']} parameters, {m['trainable']} active, {m['state']} state values")

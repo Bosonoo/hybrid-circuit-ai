@@ -96,7 +96,7 @@ def past(get,label):
     for k in ("D","L"):
         y = values(route[k]["want"],3)
         joint.append(pct(summarize(route[k]["full"],y),"both"))
-    return earlier(get,label)+joint
+    return earlier(get,label,paired=True)+joint
 
 
 def inspect(info,ex,lines):
@@ -201,7 +201,7 @@ def report(export=False,prefix="Z1",base="Y1",before=False,control="Z1u",prior="
                         assert x[u]["inputs"]==y[u]["inputs"]
                 a,b = past(get,base),past(get,label)
                 changes = [v-u for u,v in zip(a,b)]
-                lines.append("Retention % M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L")
+                lines.append("Retention % paired-M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L")
                 for t,seq in (("before",a),("after ",b),("delta ",changes)):
                     lines.append(name+" "+t+" "+" ".join(f"{v:6.2f}" for v in seq))
             lines.append(f"{name} {m['total']} parameters, {m['trainable']} active, {m['state']} state values")

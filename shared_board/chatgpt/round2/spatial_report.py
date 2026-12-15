@@ -88,7 +88,9 @@ def old_marks(get,tag):
     assert picture["C_yes"]["n"]==picture["C_no"]["n"]==192
     prior = standard[:3]+[pct(speech["all"],"exact"),standard[7],standard[8],standard[6],standard[4],
                           100*picture["C_pairs"]/192]
-    return prior,[standard[3],standard[5],*standard[9:]]
+    adjacent = get("language",tag)["speech"]["chat"]
+    assert adjacent["paired_n"]==234 and adjacent["pairs"]==265
+    return prior,[standard[3],standard[5],*standard[9:],adjacent["M2_paired"]]
 
 
 def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400):
@@ -152,7 +154,7 @@ def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400):
                   draw(z["H"],"exchange")["whole"],draw(z["H"],"clear")["whole"]]
         counts.extend(z[k]["normal"][g] for k in ("talk","note") for g in ("quiet","ink","move"))
         lines.append(name+" "+" ".join(f"{v:5}" for v in counts))
-    lines.append("\nRetention %. M2 T1 named Q1 whole H1-D H1-S I1-six M1R-new W1-C. Then long 8/8 P U-say U-still U-both.")
+    lines.append("\nRetention %. M2-265 T1 named Q1 whole H1-D H1-S I1-six M1R-new W1-C. Then long 8/8 P U-say U-still U-both M2-paired-234.")
     for name,(z,g,b,a,l,early,late) in results.items():
         for label,vs in (("before",b+early),("after ",a+late),("change",l)):
             lines.append(f"{name} {label} "+" ".join(f"{v:6.2f}" for v in vs))

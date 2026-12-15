@@ -54,11 +54,13 @@ sys.path.insert(0, str(HERE))
 import circuit_lang as cl  # noqa: E402
 import circuit_lang3 as c3  # noqa: E402
 import circuit_lang6 as c6  # noqa: E402
+import circuit_lang7 as c7  # noqa: E402
 import circuit_v1 as v1  # noqa: E402
 import desk_world as dw  # noqa: E402
 
 MARKS = "pass_marks_v1_run1.txt"
-ARMS = c3.ARMS + c6.ARMS                                     # circuit_lang3's arms, and circuit_lang6's two with links that remember
+BANKED = c6.ARMS + c7.ARMS                                   # the arms with a bank of links: circuit_lang6's two, circuit_lang7's three
+ARMS = c3.ARMS + BANKED                                      # circuit_lang3's arms, and those
 P_256 = 1.0 / 32                                             # a reader's chance of being put to rest after 256 characters (CL3's)
 LANE, CAL_LANE = 100, 990                                    # stage k's readers are numbered from k * LANE; start_up's from CAL_LANE
 SAVE_EVERY, LOOK_EVERY = 500, 500
@@ -145,8 +147,8 @@ def tile(st, n):
 
 
 def make_arm(name, seed, dev, target=None, cal=None):
-    """circuit_lang3's arm, or circuit_lang6's if the name is one of its two."""
-    return (c6.Arm if name in c6.ARMS else c3.Arm)(name, seed, dev, target, cal)
+    """circuit_lang3's arm, or circuit_lang6's or circuit_lang7's if the name is one of theirs."""
+    return (c7.Arm if name in c7.ARMS else c6.Arm if name in c6.ARMS else c3.Arm)(name, seed, dev, target, cal)
 
 
 def load(set_, name, seed, dev="cpu"):
@@ -170,7 +172,7 @@ def practise(set_, name, seed, dev, lr0, numbers, plan, stop=None, quiet=False, 
     they were run. With places, carries on from a saved place if there is one and saves its own as it goes.
     lr0 is the circuit's starting rate. An arm with links that remember (circuit_lang6's) also needs `own`, the
     starting rate of the bank's own numbers; its circuit rate is circuit_lang6's, and lr0 has to be that rate."""
-    banked = name in c6.ARMS
+    banked = name in BANKED
     assert not banked or (own and lr0 == c6.circuit_rate()), "an arm with links needs --own, and --lr at the circuit's rate"
     base = own if banked else lr0                            # what the groups' scales are measured against
     total = sum(p[0] for p in plan)
@@ -311,14 +313,21 @@ def run(set_, name, seed, dev, lr0, numbers, plan, tag="", stop=None, own=None):
         res["fresh_on"], res["long_on"] = v1.bench(arm, dw.PRACTICE_TURNS, st_all), v1.bench(arm, dw.LONG_TURNS, st_all)
         res["sample"] = cl.say(arm, v1.SAMPLE)
         res["reopened"] = reopened(arm, name, seed, numbers)
-        if name in c6.ARMS:                                  # is it the links: wiped at every line end, and cut
-            for key, flag in (("fresh_wiped", "wipe"), ("fresh_cut", "cut_links")):
-                setattr(arm.net, flag, True)
+        if name in BANKED:                                   # is it the links: wiped at every line end, and cut
+            tests = [("fresh_wiped", arm.net, "wipe"), ("fresh_cut", arm.net, "cut_links")]
+            if name in c7.ARMS:                              # is it the loop, is it the reset line
+                loop, reset = c7.PARTS[name]
+                tests += [("fresh_noloop", arm.net.links, "cut_loop")] * loop + [("fresh_noreset", arm.net.links, "no_reset")] * reset
+            for key, where, flag in tests:
+                setattr(where, flag, True)
                 try:
                     res[key] = v1.bench(arm, dw.PRACTICE_TURNS)
                 finally:
-                    setattr(arm.net, flag, False)
-            res["look_end"] = c6.look(arm.net, torch.from_numpy(dw.readers(seed, 16, 513)[:, :512].astype(np.int64)).to(dev))
+                    setattr(where, flag, False)
+            if name in c7.ARMS:
+                res["look_end"] = c7.look(arm.net, torch.from_numpy(dw.readers(seed, 16, 2049)[:, :2048].astype(np.int64)).to(dev))
+            else:
+                res["look_end"] = c6.look(arm.net, torch.from_numpy(dw.readers(seed, 16, 513)[:, :512].astype(np.int64)).to(dev))
         c3.NETS.mkdir(parents=True, exist_ok=True)
         torch.save(arm.net.state_dict(), v1.net_path(set_, name, seed))
         torch.save(st, c3.NETS / f"v1_{set_}_{name}_s{seed}_state.pt")
@@ -330,7 +339,9 @@ def run(set_, name, seed, dev, lr0, numbers, plan, tag="", stop=None, own=None):
               f"carried on: told {res['fresh_on']['told']}%; opened again: {res['reopened']['same']} of "
               f"{res['reopened']['lines']} replies the same"
               + (f"; links wiped at line ends: told {res['fresh_wiped']['told']}%, bank cut: told {res['fresh_cut']['told']}%"
-                 if "fresh_wiped" in res else ""), flush=True)
+                 if "fresh_wiped" in res else "")
+              + (f"; loop cut: told {res['fresh_noloop']['told']}%" if "fresh_noloop" in res else "")
+              + (f"; reset held shut: not-told {res['fresh_noreset']['untold']}%" if "fresh_noreset" in res else ""), flush=True)
     finally:
         v1.unpoint()
 
@@ -431,6 +442,13 @@ def digest(set_):
                      + str([r["fresh_cut"]["told"] for r in rs]) + "; drawn from what was told, wiped "
                      + str([r["fresh_wiped"]["draw"]["told"] for r in rs]) + "; the bank's own rate "
                      + str([r["own_lr"] for r in rs]))
+        if all("fresh_noloop" in r for r in rs):
+            L.append("    the loop: with the loop cut, questions about things told " + str([r["fresh_noloop"]["told"] for r in rs])
+                     + "; drawn from what was told " + str([r["fresh_noloop"]["draw"]["told"] for r in rs]))
+        if all("fresh_noreset" in r for r in rs):
+            L.append("    the reset line: held shut, \"I don't know.\" " + str([r["fresh_noreset"]["untold"] for r in rs])
+                     + "; its mean pull on an empty line and on other line ends "
+                     + str([(r["look_end"].get("reset_at_empty_line"), r["look_end"].get("reset_at_other_line_ends")) for r in rs]))
         if len(rs) < 3:
             L.append(f"    only {len(rs)} of three seeds are in: no line above is a verdict yet")
     text = "\n".join(L) + "\n"
@@ -473,8 +491,8 @@ def check():
          abs(big.p - 4 * Stream(5, 0, 64, 256).p) < 1e-12 and parse_plan("200x64x256,100x16x1024") == [(200, 64, 256), (100, 16, 1024)]
          and tile(dict(a=torch.arange(8.0).view(4, 2)), 6)["a"].shape == (6, 2) and tile(torch.zeros(1, 4, 3), 6).shape == (1, 6, 3))
     keep = (v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS)
-    good3 = good4 = good5 = good6 = False
-    note3 = note4 = note6 = ""
+    good3 = good4 = good5 = good6 = good7 = False
+    note3 = note4 = note6 = note7 = ""
     with tempfile.TemporaryDirectory() as tmp:
         v1.OUT, c3.NETS = Path(tmp) / "res", Path(tmp) / "nets"
         cl.TEST_B, cl.TEST_CHARS = 8, 3000
@@ -534,6 +552,26 @@ def check():
                 and rf["reopened"]["same"] == rf["reopened"]["lines"] and "links" in ckf["st"] and ckf["own"] == 0.005 \
                 and all(torch.equal(fa[k], fb[k]) for k in fa) and "the links:" in (v1.OUT / "toyF" / "digest.txt").read_text()
             note6 = f"{rf['numbers']:,} numbers; {len(fa)} tensors compared, on one processor thread"
+            run("toyK", "CFB", 1, "cpu", 0.125, 120_000, plan, own=0.005)
+            rk = json.loads((v1.OUT / "toyK" / "CFB_s1.json").read_text())
+            v1.unpoint()
+            digest("toyK")
+            armk = load("toyK", "CFB", 1)
+            saidk = cl.say(armk, v1.SAMPLE[:3])
+            v1.unpoint()
+            k1 = practise("toyL", "CFB", 2, "cpu", 0.125, 120_000, plan, quiet=True, save_every=50, own=0.005)[0]
+            v1.unpoint()
+            practise("toyM", "CFB", 2, "cpu", 0.125, 120_000, plan, quiet=True, stop=150, save_every=50, own=0.005)
+            v1.unpoint()
+            ckk = torch.load(place_path("toyM", "CFB", 2), weights_only=False)
+            k2 = practise("toyM", "CFB", 2, "cpu", 0.125, 120_000, plan, quiet=True, save_every=50, own=0.005)[0]
+            v1.unpoint()
+            ka, kb = k1.net.state_dict(), k2.net.state_dict()
+            dgk = (v1.OUT / "toyK" / "digest.txt").read_text()
+            good7 = "fresh_noloop" in rk and "fresh_noreset" in rk and "reset_at_empty_line" in rk["look_end"] \
+                and saidk == rk["sample"][:3] and rk["reopened"]["same"] == rk["reopened"]["lines"] and "lread" in ckk["st"] \
+                and all(torch.equal(ka[k], kb[k]) for k in ka) and "the loop:" in dgk and "the reset line:" in dgk
+            note7 = f"{rk['numbers']:,} numbers; {len(ka)} tensors compared, on one processor thread"
             torch.set_num_threads(threads)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS = keep
@@ -548,6 +586,9 @@ def check():
          "again the same, and (on one processor thread) a run stopped and started again ends with the same numbers to the "
          "bit, links and all",
          good6, note6)
+    tell("7. an arm with links that loop (CFB) goes the same way: end to end with the loop cut and the reset held shut, "
+         "opened again the same, the bank's last outputs in its saved place, and a run stopped and started again ends "
+         "with the same numbers to the bit", good7, note7)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 
@@ -583,7 +624,7 @@ def main():
               f"{a.plan}, lr {a.lr}", flush=True)
         run(a.set, a.arm, a.seed, dev, a.lr, a.numbers, plan, a.tag, a.stop, a.own)
     elif a.cmd == "rates":
-        banked = a.arm in c6.ARMS                            # for an arm with links the rates tried are the bank's own
+        banked = a.arm in BANKED                             # for an arm with links the rates tried are the bank's own
         launch([(f"rate{a.arm}_s{PILOT_SEED}_lr{float(lr):g}",
                  ["run", "--seed", str(PILOT_SEED), "--tag", "rate", "--stop", str(a.stop or PILOT_STOP)]
                  + (["--lr", str(a.lr), "--own", lr] if banked else ["--lr", lr]) + common)

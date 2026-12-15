@@ -1,7 +1,7 @@
 """Type to a trained circuit (15 December 2026). Written by Claude (an AI assistant made by Anthropic).
 
-This opens one of the trained networks of circuit_lang3.py, circuit_lang4.py, circuit_lang5.py or circuit_lang6.py
-(or of CL1's circuit_lang.py, as the first version of this script did) and lets a person type to it. A line
+This opens one of the trained networks of circuit_lang3.py to circuit_lang7.py (or of CL1's circuit_lang.py, as the
+first version of this script did) and lets a person type to it. A line
 typed is read by the circuit one character a beat, as "Q: <the line>" and a new line; its reply is its own first
 choice of character, beat after beat, until it ends the line itself.
 
@@ -21,6 +21,7 @@ usage (from lane_bench/):
   python -I -B -u circuit_chat.py --test cl4 --arm C       a network of circuit_lang4.py (the long stretch)
   python -I -B -u circuit_chat.py --test cl5 --arm CA      a network of circuit_lang5.py (arms CA, CT, CM)
   python -I -B -u circuit_chat.py --test cl6 --arm CF      a network of circuit_lang6.py: links that remember (CF, CFH)
+  python -I -B -u circuit_chat.py --test cl7 --arm CFB     a network of circuit_lang7.py: links that loop (CFB, CFL, CFR)
   python -I -B -u circuit_chat.py --test cl1 --arm L2      a network of CL1 (arms TL, TH, GRU, L2)
   python -I -B -u circuit_chat.py --net path/to/file.pt    the network's file, if it is not where its test saved it
   python -I -B -u circuit_chat.py --rest                   start from rest and forget the saved charges
@@ -47,17 +48,21 @@ import circuit_lang as cl  # noqa: E402
 import circuit_lang3 as c3  # noqa: E402
 import circuit_lang5 as c5  # noqa: E402
 import circuit_lang6 as c6  # noqa: E402
+import circuit_lang7 as c7  # noqa: E402
 import talk_world as tw  # noqa: E402
 
 MAX_REPLY = 80
-RESULTS = {"cl1": cl.OUT, "cl3": c3.OUT, "cl4": HERE / "results" / "circuit_lang4", "cl5": c5.OUT, "cl6": c6.OUT}
-ARMS = {"cl1": cl.ARMS, "cl3": c3.ARMS, "cl4": c3.ARMS, "cl5": c5.ARMS, "cl6": c6.ARMS}
+RESULTS = {"cl1": cl.OUT, "cl3": c3.OUT, "cl4": HERE / "results" / "circuit_lang4", "cl5": c5.OUT, "cl6": c6.OUT,
+           "cl7": c7.OUT}
+ARMS = {"cl1": cl.ARMS, "cl3": c3.ARMS, "cl4": c3.ARMS, "cl5": c5.ARMS, "cl6": c6.ARMS, "cl7": c7.ARMS}
 KIND = {"C": "the cascade", "CH": "the cascade with memory cells", "CK": "the cascade with a looped layer",
         "CKH": "the cascade with a looped layer and memory cells", "GRU": "the GRU (not a circuit: the yardstick)",
         "L2": "the cascade as CL1 practised it", "TL": "the cups-game loop at language size",
         "TH": "the cups-game loop with hold switches", "CA": "the cascade with lookup cells",
         "CT": "the cascade with a transformer clump", "CM": "the cascade with a plain clump",
-        "CF": "the cascade with links that remember", "CFH": "the cascade with memory cells and links that remember"}
+        "CF": "the cascade with links that remember", "CFH": "the cascade with memory cells and links that remember",
+        "CFL": "the cascade with links that remember and loop", "CFR": "the cascade with links that remember and a reset line",
+        "CFB": "the cascade with links that remember and loop, and a reset line"}
 SHEET = f"""WHAT THIS CIRCUIT WAS TAUGHT (talk_world.py). End every line with its full stop or question mark, and write
 numbers as words: it has no digits. Capital letters matter.
 
@@ -113,8 +118,8 @@ def load(test, name, seed, dev="cpu", target=None, path=None):
         X = tw.readers(seed, cl.B, cl.CAL_T + 1)
         arm = cl.Arm(name, seed, dev, target=target or cl.TARGET,
                      cal=torch.from_numpy(X[:cl.CAL_B, :cl.CAL_T].astype(np.int64)))
-    elif test == "cl6":
-        arm = c6.Arm(name, seed, dev, target=target)         # the two arms with links that remember
+    elif test in ("cl6", "cl7"):
+        arm = c7.Arm(name, seed, dev, target=target)         # the arms with links that remember (CL6's two, CL7's three)
     else:
         arm = c5.Arm(name, seed, dev, target=target)         # circuit_lang3's arms, and circuit_lang5's three
     arm.net.load_state_dict(torch.load(path or net_file(test, name, seed), map_location=dev))
@@ -267,10 +272,16 @@ def check():
             cal = torch.from_numpy(X[:cl.CAL_B, :c3.CAL_T3].astype(np.int64))
             text = torch.from_numpy(X[:1, :200].astype(np.int64))
             same, step, worst = True, True, 0.0
-            for name in ("C", "CH", "CK", "CKH", "GRU", "CA", "CT", "CM", "CF", "CFH"):
-                test = "cl5" if name in c5.ARMS else "cl6" if name in c6.ARMS else "cl3"
+            for name in ("C", "CH", "CK", "CKH", "GRU", "CA", "CT", "CM", "CF", "CFH", "CFB", "CFL", "CFR"):
+                test = "cl5" if name in c5.ARMS else "cl6" if name in c6.ARMS else "cl7" if name in c7.ARMS else "cl3"
                 size = 40_000 if test == "cl3" else 150_000
-                arm = (c6.Arm if test == "cl6" else c5.Arm)(name, 3, "cpu", target=size, cal=cal)
+                arm = (c7.Arm if test in ("cl6", "cl7") else c5.Arm)(name, 3, "cpu", target=size, cal=cal)
+                if test == "cl7":                            # as after practice: the loop cells drive something, the reset pulls
+                    with torch.no_grad():
+                        if arm.net.links.loop:
+                            arm.net.links.l_out.normal_(0.0, 0.3)
+                        if arm.net.links.reset:
+                            arm.net.links.r_b.fill_(-0.1)
                 torch.save(arm.net.state_dict(), net_file(test, name, 3))
                 got = load(test, name, 3, target=size)
                 with torch.no_grad():
@@ -331,6 +342,18 @@ def check():
                  "opened again it replies as one that never stopped", part == want_all and second.read == whole.read
                  and torch.equal(second.st["links"], whole.st["links"]) and moved > 0,
                  f"largest move of a link from rest {moved:.3f} V")
+            arm = load("cl7", "CFB", 3, target=150_000)
+            whole = Chat(arm)
+            want_all = [whole.say(q) for q in lines]
+            path = chat_file("cl7", "CFB", 3)
+            first = Chat(arm, path, rest=True)
+            part = [first.say(q) for q in lines[:3]]
+            second = Chat(load("cl7", "CFB", 3, target=150_000), path)
+            part += [second.say(q) for q in lines[3:]]
+            second.new()
+            tell("9. an arm with links that loop keeps the bank's last outputs in the saved charges too, and /new (an empty "
+                 "line) is typed to it as to the others", part == want_all and second.read == whole.read + 1
+                 and "lread" in second.st and not second.turns)
         finally:
             c3.NETS = keep
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
@@ -343,12 +366,13 @@ def main():
     ap.add_argument("lines", nargs="*")
     ap.add_argument("--test", choices=sorted(RESULTS), default="cl3")
     ap.add_argument("--arm", default=None, help="cl3 and cl4: C, CH, CK, CKH, GRU (default C); cl1: TL, TH, GRU, L2 "
-                    "(default L2); cl5: CA, CT, CM (default CA); cl6: CF, CFH (default CF)")
+                    "(default L2); cl5: CA, CT, CM (default CA); cl6: CF, CFH (default CF); cl7: CFB, CFL, CFR "
+                    "(default CFB)")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--net", default=None, help="the trained network's file, if it is not where its test saved it")
     ap.add_argument("--rest", action="store_true")
     a = ap.parse_args()
-    a.arm = a.arm or {"cl1": "L2", "cl5": "CA", "cl6": "CF"}.get(a.test, "C")
+    a.arm = a.arm or {"cl1": "L2", "cl5": "CA", "cl6": "CF", "cl7": "CFB"}.get(a.test, "C")
     if a.arm not in ARMS[a.test]:
         sys.exit(f"{a.test}'s arms are {', '.join(ARMS[a.test])}")
     torch.set_num_threads(2)

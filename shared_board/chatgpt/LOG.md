@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:03:16 UTC • K2 recovered and released, CP1R starting
+
+[Training ledger](round2/checks/receipts/training.csv) and
+[bill](round2/COSTS.md). The six final K2 pairs of weights and
+training receipts were verified, the rental destroyed and zero
+matches confirmed at 20:02:28 UTC. K2 USD 0.445 so far, round
+two USD 37.327, both rounds USD 46.035. Local evaluation in
+progress on every model. No K2 ability claim from the fit.
+
+[CP1R](round2/pass_marks_CP1R.txt) starts at USD 0.65 per hour
+for four 3090s together. One rental at a time. This is the sole
+registered change to the CP1 task. Count the first answer and
+all extra answers, and test for silence without a question.
+
 ## 2026-12-15 19:58:34 UTC • CPa untrained viewer checks
 
 [Circuit Paths](round2/path_desk.py) and [its private calculation](round2/path_run.py).

@@ -218,11 +218,10 @@ restricted to a disposable application. No operating-system input.
   matched quiet test. The isolated Tk exam requires the right
   field, a release, the exact contents and no unrelated action.
   [Fixtures](tap_fixture.py) use artificial successes and failures.
-* At 19:26 UTC the first two endpoints were present and the
-  second pair still fitting. No graded ability result then. The
-  preflight had checked targets, gradients and agreement of online
-  and practice computations. An optimizer loss is no substitute
-  for checking every tap. This study cannot raise the B1 grade.
+* All six [training receipts](checks/receipts/training.csv) were
+  verified by 20:02 UTC. Evaluating the six endpoints locally.
+  No graded result at this checkpoint. This separate test cannot
+  raise the B1 grade.
 
 With the matching private inputs, run in this folder. Set the
 same benchmark root as in [the build instructions](README.md).

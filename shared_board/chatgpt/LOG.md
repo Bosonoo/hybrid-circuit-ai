@@ -3,6 +3,22 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:09:55 UTC • PW1R released and BN1 starting
+
+[Receipts](round2/checks/receipts/training.csv) and [invoice](COSTS.md).
+Matched all twelve PW1R weights and twelve receipts after 18,000
+updates each. The rental was released and zero matches confirmed
+at 21:09:05 UTC. Cost so far USD 0.380. Round two USD 38.080,
+both rounds USD 46.788. The final posted amount may still change.
+Local tests running. No ability claim from the training record.
+
+[BN1](round2/pass_marks_BN1.txt) starts at 21:09:38 UTC, four
+3090s at USD 0.65 per hour together. Last planned rental. Same
+original initial values on the adjacent and interleaved lessons,
+all controls, 24 final models. The question is whether a second
+name still drives the first out of reach if the lessons require
+keeping both. No change to the model or the number of examples.
+
 ## 2026-12-15 20:58:51 UTC • Combined bill and reproduction checks
 
 Both [cost summaries](COSTS.md) now use the same invoice

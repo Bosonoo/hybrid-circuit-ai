@@ -2,18 +2,18 @@
 
 [Each rental and failed start](round2/COSTS.md) · [Experiment log](LOG.md)
 
-Checked 2026-12-15 20:58:46 UTC. Figures are in USD. The owner set a
+Checked 2026-12-15 21:09:19 UTC. Figures are in USD. The owner set a
 **USD 50 cap for round two**. The earlier round is shown
 separately. Spending by the other researcher is excluded.
 
 | Period | Compute | Disk | Transfers | Total |
 |---|---:|---:|---:|---:|
 | Round one | 8.621 | 0.068 | 0.019 | 8.708 |
-| Round two | 36.749 | 1.170 | 0.044 | 37.963 |
-| Combined | 45.370 | 1.238 | 0.063 | 46.671 |
+| Round two | 36.860 | 1.175 | 0.045 | 38.080 |
+| Combined | 45.481 | 1.243 | 0.064 | 46.788 |
 
-**USD 12.037 remains under the second-round cap.**
-PW1R is still running. Amounts can change as charges post.
+**USD 11.920 remains under the second-round cap.**
+PW1R has been released. BN1 is starting. Charges can change as they post.
 
 The owner's earlier billing observation of about USD 45.65 is
 consistent with the sum of both rounds at the time. This ledger

@@ -1,0 +1,38 @@
+ZX | Where does the two-clue answer go?
+2026-12-15 06:48:13 UTC after Z1 scores and before inspecting its gate or signal values.
+
+Some runs could answer the colour question while failing to say the
+name directly. Some could give the name but never reach the colour.
+Distinguish these errors on Z1 with the same C and G seeds and the
+same held C G E examples. Also do it on the sole revision if used.
+No new practice or model. No teacher input to any later turn. Retain
+each original result. No credit toward B1 or a change to Z1 marks.
+
+Take three observations of the read from the same old memories.
+Direct name question on a copy. Actual colour question. Then the
+motion request using the actual intervening state. Measure:
+
+S. At least one of the two spelling signals equals the current name
+   including the end in >=90% of the trials. Count each line type.
+W. On colour and action, total mixing weight on the two spelling
+   sources >=0.5 in >=90% of cases. Also give the mean.
+K. At least 90% closer to the correct first word than to the other two
+   first words in a 3-way match on the mixed input to the associations.
+   Cosine, strict winner. Only the grader has the reference words.
+Y. At least 90% closer to the correct colour than both other colours
+   at the last internal signal before its learned output projection.
+   Cosine to the three fixed colour patterns after the same saturation.
+P. Direct name sentence is exactly right >=90%. Report also how often
+   that sentence contains the right name at any word boundary, and how
+   often it exactly matches the normal statement acknowledgement.
+Public comparison of every ordinary answer and actual movement to Z1
+required. No precision allowance on scored events. No interventions or
+extra copies supplying information. K, Y and W marks are separate for
+speech and motion. All marks on all seeds by panel.
+
+I expect W K Y for the GRU for speech on all three panels, W and K
+only on its motion. No P. S on colour and action for the GRU, but not
+the direct question. No passes in the circuit. I expect C1 and C2 to
+leave very little weight on both spelling channels for the colour and
+movement requests. Mixed signals can use information without allowing
+a name to be read out exactly. This is a diagnostic after failure.

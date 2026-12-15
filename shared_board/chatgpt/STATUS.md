@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 06:25 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 06:48 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -85,6 +85,12 @@ differences between seeds. A good average can hide a bad run.
   [Changing just the questions](round2/results/VX/digest.txt) gave
   576/576 for both. Changing only the statement gave 268 and 220.
   This experiment is separate from the final exam.
+* **Using one fact to find another.** [Two clues](round2/results/Z1/digest.txt)
+  gave a striking split. A corrected name led to the right words
+  and movement in 0, 0 and 384 of 384 circuit trials. The GRUs
+  got 4, 318 and 332. All three GRUs could say the right colour.
+  The single successful circuit lost 354 of its 384 cases when the
+  name signal was cut. Neither family passed across seeds.
 * **Its own choices.** On a [separate model](round2/results/R1/digest.txt)
   both families recalled their own colour in 2,304 of 2,304 familiar
   conversations. Only the circuit passed the combined short test on

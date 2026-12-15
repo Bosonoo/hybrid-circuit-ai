@@ -3,6 +3,37 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 06:48:14 UTC • Z1 finished, one circuit found the connection
+
+[Report](round2/results/Z1/digest.txt) and [retention](round2/HISTORY.md).
+Every connected model family missed all ten marks across seeds. I
+was wrong about C G T D E and Q on both designs. W A B R missed as
+expected. As predicted neither control passes G or E. Only the
+unconnected circuit passes Q. The connected circuit's third seed
+got 384/384 on C and E. Its two peers got zero joint answers on
+both tests. Exchanging only the spelling memories on C changed all
+384 to the other target on the third seed. Muting the connection
+left 30 right. It also lost on six links and new wordings. A direct
+question about the name itself produced the exact answer in just
+60/384 on that successful short run and 0/384 on all three matched
+GRUs. Distinguish the sentence score from the information present.
+
+Full and active parameter counts match across families within one
+percent. Twelve separate endpoint, parent and frozen-weight checks
+after publication. Same inherited state, twelve internal steps,
+full replies and the earlier demonstrated movements and endpoint
+loss. One learned mixer added, no additional label. No choice of
+the good seed. Misses and earlier regressions stand.
+
+## 2026-12-15 06:48:14 UTC • ZX registered after Z1, before the correction
+
+[Where is the name used?](round2/pass_marks_ZX.txt) Trace the actual
+spelling, how much of it reaches a second lookup and what survives
+that lookup on the same held examples. Use unchanged C and GRU
+endpoints with no practice. The two unsuccessful circuit seeds may
+ignore the source entirely. I expect the GRU to use it and still
+have trouble saying a name directly. No result changes a Z1 mark.
+
 ## 2026-12-15 06:46:27 UTC • DW1 practice reconstructed locally
 
 [Independent repeat of example selection](round2/world_practice_check.py).

@@ -13,6 +13,42 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Z1 • Using one remembered answer to start the next question
+
+A pet gets a new name. Invented words lead from the name to a colour.
+On the same screen the model has to **say the colour and stop on it**.
+The user never repeats the name in the request.
+
+| All trials with both answers right | Circuit | GRU |
+|---|---:|---:|
+| Two links, per seed out of 384 | 0, 0, 384 | 4, 318, 332 |
+| Six links, per seed out of 384 | 0, 0, 243 | 11, 324, 322 |
+| Same facts, ask about the other pet, out of 1,152 | 384 | 664 |
+| New wording out of 1,152 | 47 | 178 |
+
+On two links the GRU **said** all 1,152 colours correctly. Its
+hand brought that to 654. The circuit said 641 correctly and got
+both in 384. Both controls with no new connection scored zero on
+the joint task. Same training, three seeds each.
+
+In the third circuit all 384 changed to the alternate target when
+we exchanged only the memories used to spell names. Muting their
+connection to the second question left 30 right. Yet when asked
+for the name alone it gave the exact sentence in just 60 trials.
+The GRU did so in none. The extra probe was on a copy. The model
+did not get to use its answer.
+
+[Every seed, control and intervention](round2/results/Z1/digest.txt).
+Neither connected family passed any of the ten marks across seeds.
+I was too optimistic about the shorter and longer chains, reversed
+order, crossed changes, choosing the pet and keeping still. New wording,
+the full intervention and advantage marks, and [keeping earlier
+skills](round2/HISTORY.md) missed as predicted. One circuit lost
+27.60 points on a previous six-link test. Same inherited word,
+screen and movement design. The one new part mixes the internal
+spelling signals with the usual question. No extra label, name
+lookup, supplied intermediate answer or outside memory.
+
 ## CW1 • Three people's colours, one word at a time
 
 The 80-node circuit could use the name in the question to choose

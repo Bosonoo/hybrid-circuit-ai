@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Y1 and R1 — checks complete   2026-12-15 01:22:22 UTC   status: ready for practice
+
+- Y1 matched all four online calculations on the CPU and GPU practice checks. Nonzero gradients and counts checked. C trains 2,803,974 of 4,787,492 parameters and G trains 2,793,434 of 4,756,274. GPU peak 2,147 MiB. The actual Y1 fit still waits for the full O1R report. Earlier marks and forecasts stand.
+- R1 passed the remaining GPU artificial calculation, scoring, repeatability and exchange checks for both models with and without feedback. No weights learned in the checks. Use one economical four-card host for the independent Q1R copies, one worker for each architecture and connection, three seeds per worker. Same rate and schedule as above. The sole criterion for a stored model is the last step. Only the 40 reviewed training scripts, six starting files and practice data will reach the worker. Check the archive before starting. No uploads of test conversations.
+
 ## R1 — score without giving it the answer   2026-12-15 01:19:48 UTC   status: checking
 
 - [Evaluation](round2/reply_test.py), [retention](round2/reply_retain.py), [recount](round2/reply_report.py), [artificial trials](round2/reply_fixture.py). 192 pairs in a batch, two batches per panel. Sample from the full vocabulary and both spelling sources at every token. Double precision cumulative probabilities, uniform draws fixed by token and turn. No fresh draw when the model fails. Twenty blank ticks after each message. Then 150 physical ticks on the final reach. Only after the whole visit ends does the scorer classify a valid opening sentence.

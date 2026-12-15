@@ -618,6 +618,21 @@ python -I -B orientation_report.py --source Y1 --export
 python -I -B audit.py YX
 ```
 
+### YC · Which move was hard?
+
+Two sentences together describe the intended location and orientation.
+Make each request from the unchanged starting point. Report success
+on immediate and held language separately from the longer cases.
+
+```sh
+python -I -B transition_report.py --check
+python -I -B transition_play.py C1 G1 C2 G2 C3 G3 --source Y1
+python -I -B transition_report.py --source Y1 --export
+python -I -B transition_play.py C1 G1 C2 G2 C3 G3 --source Y1R
+python -I -B transition_report.py --source Y1R --export
+python -I -B audit.py YC
+```
+
 ### R1 · What did I pick?
 
 The additional input comes from the speaker's emitted words in R1

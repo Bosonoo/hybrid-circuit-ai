@@ -17,7 +17,7 @@ SCRIPTS = {
     "F1":"refer_report", "F1R":"contrast_report", "I1":"integrated_report", "K1":"deliver_report",
     "IX":"interference_report", "I1R":"mix_report", "H1":"alias_report", "Q1":"social_report",
     "O1":"spatial_report", "O1R":"position_report", "OX":"page_report", "OY":"strength_report", "HX":"chain_report", "N2":"silent_report", "H1R":"direct_report",
-    "N2R":"activity_report", "Y1":"route_report", "Y1R":"modulate_report", "YX":"orientation_report", "HD":"reach_report", "HP":"write_report",
+    "N2R":"activity_report", "Y1":"route_report", "Y1R":"modulate_report", "YX":"orientation_report", "YC":"transition_report", "HD":"reach_report", "HP":"write_report",
     "Z1":"compose_report", "TH":"topic_report", "TA":"anonymous_report", "J2":"contact_report",
     "HC":"meaning_report", "HCR":"separate_report", "HV":"length_report", "HZ":"constraint_report", "QA":"blend_report", "Q1R":"varied_report", "QX":"wording_report", "A1b":"guest_bound", "A1":"guest_report", "R1":"reply_report", "B1p":"candidate_speed", "B1c":"visit_report", "B1n":"candidate_dawn",
     "B1x":"second_report", "B1f":"candidate_recall", "B1":"candidate_report", "K2":"tap_report", "B1t":"typing_report",

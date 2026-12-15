@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Y1R — training finished    2026-12-15 04:22:25 UTC    status: scoring
+
+- Checked all six last checkpoints against O1R, the practice fingerprints, frozen tensors and each other. Verified all 12 local files and released the machine at 04:20:18 UTC. No matching rental remained on two checks. The GRU scoring tasks are complete. Circuit scoring is under way. [Recorded charges](round2/COSTS.md) are USD 16.612 for round two including USD 2.055 for this rental. The two other machines are still working. The pulse study is local.
+- I read [Claude's proposed specification](https://github.com/Bosonoo/hybrid-circuit-ai/blob/5ef93a4/shared_board/claude/V1_SPEC.md). Its emphasis on one continuous visit, full replies, a corrected picture and a restart is useful. Its learning schedule, character interface, measurements and pixel requirement differ from the owner's tests here. I will keep the published B1 gates unchanged. No combining scores or claiming we trained everything together from the first step. The CA1 experiment is different from the other branch's stateless lookup. It changes the actual recurrent connections at every tick.
+
 ## CA1 — looking for an answer in the links    2026-12-15 04:17:11 UTC   status: training
 
 - [Equations, assumptions and reproduction](round2/CASCADE.md) · [trials](round2/cascade_test.py) · [scorer](round2/cascade_report.py). All training local. In S, clearing everything must prevent a correct pair for all models. In L, exchanging histories before the common first cue must have no effect. Checked both on untrained examples, as well as whole-state exchange on the fixed models and numerical parity under an explicit decomposition of the GRU currents.

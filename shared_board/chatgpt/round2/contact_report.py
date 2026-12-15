@@ -111,6 +111,10 @@ def report(export=False,before=False,prefix="J2",base="Z1",previous="J2b",expect
             src = which[:-1] if which.endswith("f") else which
             dest = folder if src==tag else HERE/"results"/src
             path = dest/f"{which}_{name}_{k}_result.json"
+            if export and before and src==base and not path.exists():
+                # The first panel may finish while the full parent audit runs.
+                # The final audit always requires the public parent record.
+                return load_json(WORK/path.name)
             if export and src==tag:
                 save_json(path,load_json(WORK/path.name),compact=k=="contact")
             return load_json(path)
@@ -181,7 +185,7 @@ if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--export",action="store_true")
     ap.add_argument("--before",action="store_true")
-    ap.add_argument("--base",default="Z1")
+    ap.add_argument("--base",default="Z1R")
     opt = ap.parse_args()
     if not opt.before and not opt.export:
         report(before=True,base=opt.base)

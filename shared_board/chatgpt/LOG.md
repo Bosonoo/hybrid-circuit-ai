@@ -3,6 +3,29 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:23:47 UTC • J2 parents complete, motor practice locked
+
+[The six Z1R parents](round2/checks/J2b/digest.txt) made zero
+successful clicks out of 576 familiar requests in each family.
+On the paired point-only requests C managed 506, G 434. No marks
+passed on all seeds. I expected both to fail F. The full public
+parent comparison will repeat at export of Z1R. Checks with the real
+parents passed on CPU and GPU, including live calculation against
+the practice version, gradients, sizes and training stream identity.
+
+[J2 predictions](round2/pass_marks_J2.txt) stand. From each Z1R
+model once, [6,300 steps](round2/contact_fit.py) of 96 demonstrations,
+72 ticks each. Fit only the added pressure connections on the
+[practice generator](round2/contact_book.py). The trainer hands over
+pose, motion onset, speed and pressure demonstrations and emphasizes
+the destination. It also penalizes excessive correction of the old
+hand. The eye, old language and drawing circuitry and all earlier
+choices are fixed. Four learned selections across the utterance,
+an internal projection to the hand, eight sustained drives,
+press strength and recurrent motor cells. No teacher click intent
+or postprocessor, no outside countdown or keyboard and mouse input.
+Test the actual pressure events. Estimating under USD 1.50 for J2.
+
 ## 2026-12-15 15:21:10 UTC • PW1 ready, J2 parent checks and rental accounting
 
 [PW1](round2/PULSE_WORLD.md) matched standalone pulses, gradients,

@@ -1,0 +1,175 @@
+J2b | Actual presses and positions. 192 pairs on each display per seed.
+Click and point rows in order. Success, last ten within 1px, final within 1px,
+last ten idle, any contact, one press, one clean press, multiple, not released,
+any off target, first press within 20 ticks, timely and successful,
+premature motion and pressure, neither. All are counts out of 192.
+Exchange and donor assess identical exchanged hand signals against two targets.
+Blind removes displacement feedback only in the added motor units. Reaching is intact.
+C1 F live        both   0/192
+           click   0  92  92  93  12  12   0   0   0  12   0   0   0   0 192
+           point 145 145 145 151   5   5   0   0   0   5   0   0   0   0 192
+   C1 F spoken acknowledgements 344/384 finished 384/384
+C1 W live        both   0/192
+           click   0  67  67 119   7   7   0   0   0   7   0   0   0   0 192
+           point  69  69  69  90  25  25   0   0   0  25   0   0   0   0 192
+   C1 W spoken acknowledgements 309/384 finished 384/384
+C1 D live        both   0/192
+           click   0  98  98 102   2   0   0   2   2   2   0   0   2   2 190
+           point 160 160 160 159   0   0   0   0   0   0   0   0   0   0 192
+   C1 D spoken acknowledgements 321/384 finished 384/384
+C1 X live        both   0/192
+           click   0  98  98  97  14  14   0   0   0  14   0   0   0   0 192
+           point 151 151 151 152   2   2   0   0   0   2   0   0   0   0 192
+   C1 X spoken acknowledgements 343/384 finished 384/384
+C1 Tk selections {'click': {'none': 192, 'right': 0, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+C1 B live        both   0/192
+           click   0  91  91  89  12  12   0   0   0  12   0   0   0   0 192
+           point 149 149 149 146   4   4   0   0   0   4   0   0   0   0 192
+   C1 B spoken acknowledgements 347/384 finished 384/384
+C1 quiet /384 quiet 384 move 0 pressure 0
+   C1 quiet spoken acknowledgements 0/384 finished 384/384
+C1 blank /384 quiet 380 move 4 pressure 4
+   C1 blank spoken acknowledgements 289/384 finished 384/384
+C1 5009591 parameters, 3026073 active, 128235 state values
+G1 F live        both   0/192
+           click   0  35  36  95   0   0   0   0   0   0   0   0   0   0 192
+           point 116 116 118  72   0   0   0   0   0   0   0   0   0   0 192
+   G1 F spoken acknowledgements 372/384 finished 384/384
+G1 W live        both   0/192
+           click   0  16  18 103   0   0   0   0   0   0   0   0   0   0 192
+           point  57  57  59  76  28  28   0   0   0  28   0   0   0   0 192
+   G1 W spoken acknowledgements 328/384 finished 384/384
+G1 D live        both   0/192
+           click   0   3   3  84   0   0   0   0   0   0   0   0   0   0 192
+           point  10  10  11  20   0   0   0   0   0   0   0   0   0   0 192
+   G1 D spoken acknowledgements 330/384 finished 384/384
+G1 X live        both   0/192
+           click   0  36  36 106   0   0   0   0   0   0   0   0   0   0 192
+           point 105 105 108  66   0   0   0   0   0   0   0   0   0   0 192
+   G1 X spoken acknowledgements 373/384 finished 384/384
+G1 Tk selections {'click': {'none': 192, 'right': 0, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+G1 B live        both   0/192
+           click   0  33  34  92   0   0   0   0   0   0   0   0   0   0 192
+           point 106 106 107  78   0   0   0   0   0   0   0   0   0   0 192
+   G1 B spoken acknowledgements 369/384 finished 384/384
+G1 quiet /384 quiet 384 move 0 pressure 0
+   G1 quiet spoken acknowledgements 0/384 finished 384/384
+G1 blank /384 quiet 384 move 0 pressure 0
+   G1 blank spoken acknowledgements 309/384 finished 384/384
+G1 4989761 parameters, 3026921 active, 128081 state values
+C2 F live        both   0/192
+           click   0 177 177 174  12  12   0   0   0  12   0   0   0   0 192
+           point 182 182 182 184   0   0   0   0   0   0   0   0   0   0 192
+   C2 F spoken acknowledgements 379/384 finished 384/384
+C2 W live        both   0/192
+           click   0 151 151 164   0   0   0   0   0   0   0   0   0   0 192
+           point 170 170 170 178  17  17   0   0   0  17   0   0   0   0 192
+   C2 W spoken acknowledgements 384/384 finished 384/384
+C2 D live        both   0/192
+           click   0 178 178 178  11   0   0  11  11  11   0   0  11  11 181
+           point 182 182 182 185   0   0   0   0   0   0   0   0   0   0 192
+   C2 D spoken acknowledgements 377/384 finished 384/384
+C2 X live        both   0/192
+           click   0 173 173 171  16  16   0   0   0  16   0   0   0   0 192
+           point 183 183 183 187   0   0   0   0   0   0   0   0   0   0 192
+   C2 X spoken acknowledgements 381/384 finished 384/384
+C2 Tk selections {'click': {'none': 191, 'right': 0, 'wrong': 1}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+C2 B live        both   0/192
+           click   0 174 174 172  16  16   0   0   0  16   0   0   0   0 192
+           point 184 184 184 185   0   0   0   0   0   0   0   0   0   0 192
+   C2 B spoken acknowledgements 380/384 finished 384/384
+C2 quiet /384 quiet 384 move 0 pressure 0
+   C2 quiet spoken acknowledgements 0/384 finished 382/384
+C2 blank /384 quiet 358 move 26 pressure 26
+   C2 blank spoken acknowledgements 376/384 finished 384/384
+C2 5009591 parameters, 3026073 active, 128235 state values
+G2 F live        both   0/192
+           click   0 170 170 126   2   2   0   0   0   2   0   0   0   0 192
+           point 144 144 145  69   0   0   0   0   0   0   0   0   0   0 192
+   G2 F spoken acknowledgements 374/384 finished 384/384
+G2 W live        both   0/192
+           click   0 147 149  98   0   0   0   0   0   0   0   0   0   0 192
+           point 111 111 111 123   0   0   0   0   0   0   0   0   0   0 192
+   G2 W spoken acknowledgements 381/384 finished 384/384
+G2 D live        both   0/192
+           click   0 142 143  30   4   0   0   4   4   4   0   0   4   4 188
+           point 138 138 138  24   0   0   0   0   0   0   0   0   0   0 192
+   G2 D spoken acknowledgements 335/384 finished 384/384
+G2 X live        both   0/192
+           click   0 166 167 111   5   5   0   0   0   5   0   0   0   0 192
+           point 138 138 139  72   0   0   0   0   0   0   0   0   0   0 192
+   G2 X spoken acknowledgements 372/384 finished 384/384
+G2 Tk selections {'click': {'none': 192, 'right': 0, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+G2 B live        both   0/192
+           click   0 167 167 119   5   5   0   0   0   5   0   0   0   0 192
+           point 143 143 144  70   0   0   0   0   0   0   0   0   0   0 192
+   G2 B spoken acknowledgements 368/384 finished 384/384
+G2 quiet /384 quiet 384 move 0 pressure 0
+   G2 quiet spoken acknowledgements 0/384 finished 384/384
+G2 blank /384 quiet 373 move 11 pressure 11
+   G2 blank spoken acknowledgements 370/384 finished 384/384
+G2 4989761 parameters, 3026921 active, 128081 state values
+C3 F live        both   0/192
+           click   0 130 130 117   0   0   0   0   0   0   0   0   0   0 192
+           point 179 179 179 169   1   1   0   0   0   1   0   0   0   0 192
+   C3 F spoken acknowledgements 366/384 finished 384/384
+C3 W live        both   0/192
+           click   0 112 112 150   0   0   0   0   0   0   0   0   0   0 192
+           point  76  76  76 109   6   6   0   0   0   6   0   0   0   0 192
+   C3 W spoken acknowledgements 297/384 finished 384/384
+C3 D live        both   0/192
+           click   0 134 134 116   4   0   0   4   4   4   0   0   4   4 188
+           point 179 179 179 175   2   0   0   2   2   2   0   0   2   2 190
+   C3 D spoken acknowledgements 335/384 finished 384/384
+C3 X live        both   0/192
+           click   0 133 133 123   0   0   0   0   0   0   0   0   0   0 192
+           point 178 178 178 175   2   2   0   0   0   2   0   0   0   0 192
+   C3 X spoken acknowledgements 366/384 finished 384/384
+C3 Tk selections {'click': {'none': 192, 'right': 0, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+C3 B live        both   0/192
+           click   0 138 138 116   0   0   0   0   0   0   0   0   0   0 192
+           point 178 178 178 170   0   0   0   0   0   0   0   0   0   0 192
+   C3 B spoken acknowledgements 363/384 finished 384/384
+C3 quiet /384 quiet 384 move 0 pressure 0
+   C3 quiet spoken acknowledgements 0/384 finished 382/384
+C3 blank /384 quiet 383 move 1 pressure 1
+   C3 blank spoken acknowledgements 302/384 finished 384/384
+C3 5009591 parameters, 3026073 active, 128235 state values
+G3 F live        both   0/192
+           click   0 126 126  84   0   0   0   0   0   0   0   0   0   0 192
+           point 174 174 174 123   0   0   0   0   0   0   0   0   0   0 192
+   G3 F spoken acknowledgements 373/384 finished 384/384
+G3 W live        both   0/192
+           click   0 117 117 113   0   0   0   0   0   0   0   0   0   0 192
+           point  62  62  62  77  13  13   0   0   0  13   0   0   0   0 192
+   G3 W spoken acknowledgements 297/384 finished 384/384
+G3 D live        both   0/192
+           click   0 101 101  92   0   0   0   0   0   0   0   0   0   0 192
+           point 129 129 129 100   0   0   0   0   0   0   0   0   0   0 192
+   G3 D spoken acknowledgements 358/384 finished 384/384
+G3 X live        both   0/192
+           click   0 120 120  81   0   0   0   0   0   0   0   0   0   0 192
+           point 173 173 173 118   0   0   0   0   0   0   0   0   0   0 192
+   G3 X spoken acknowledgements 373/384 finished 384/384
+G3 Tk selections {'click': {'none': 192, 'right': 0, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+G3 B live        both   0/192
+           click   0 120 120  75   0   0   0   0   0   0   0   0   0   0 192
+           point 166 166 166 109   0   0   0   0   0   0   0   0   0   0 192
+   G3 B spoken acknowledgements 376/384 finished 384/384
+G3 quiet /384 quiet 384 move 0 pressure 0
+   G3 quiet spoken acknowledgements 0/384 finished 384/384
+G3 blank /384 quiet 384 move 0 pressure 0
+   G3 blank spoken acknowledgements 351/384 finished 384/384
+G3 4989761 parameters, 3026921 active, 128081 state values
+C F FFF FAIL RIGHT
+C W FFF FAIL
+C D FFF FAIL
+C X FFF FAIL
+C B FFF FAIL
+C Q FFP FAIL
+G F FFF FAIL RIGHT
+G W FFF FAIL
+G D FFF FAIL
+G X FFF FAIL
+G B FFF FAIL
+G Q PFP FAIL

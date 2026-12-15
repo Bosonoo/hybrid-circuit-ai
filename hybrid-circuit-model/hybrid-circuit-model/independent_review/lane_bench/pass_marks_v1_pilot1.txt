@@ -65,3 +65,16 @@ WHAT FOLLOWS (decided now)
 COST
 Processor time on the machine already rented and running; nothing more is rented. I do not know the pace on its
 processors yet; a short timing run of 100 updates comes first and its figure goes into NOTE 1.
+
+NOTE 1 (2:28 pm Sydney time, 03:28 UTC, 15 December; no marked run of this pilot has started): ON THE CARD, NOT THE PROCESSORS
+The timing run (arm C, seed 7, twelve threads, started 03:22:16 UTC) had not finished its 100 updates six minutes
+later, so an update on the processors takes more than 3.6 s and a run more than six hours. I stopped it. It leaves
+no result.
+The two runs therefore go on the card, one after the other (C, then CH), as a fourth run beside the three registered
+ones. Read at 03:28:17 UTC the card had 10.4 GB of its 15.5 in use with three runs, about 3.5 a run, so a fourth
+fits and a fifth would not. While it shares the card the registered runs go about a quarter slower; nothing else
+about them changes. Both pilot runs have to be over before CL5 starts, because CL5's launcher counts on the card
+being empty; by my estimate they end near 05:15 and 07:00 UTC and CL5 starts near 08:00. If a registered run of
+CL3 or CL4 dies for lack of memory while the pilot shares the card, it is run again with the same seed and the
+test's own notes say so.
+Everything else stands: the arms, the seed, the rate, the marks.

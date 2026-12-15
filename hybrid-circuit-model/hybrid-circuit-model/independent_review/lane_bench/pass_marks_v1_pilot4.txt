@@ -165,3 +165,66 @@ machine; 48 requests each way; the picture is told and drawn in the next turn).
   Practised neighbours: named 46 of 48, from memory 48 of 48 with the words right 48 times.
   So what is left is one thing: the steps of a picture never drawn in practice, whether its words are read or said.
   That is pilot 5's subject (the legs said before the steps, and paths).
+
+NOTE 2 (7:07 am Sydney time on 16 December, 20:07 UTC on 15 December): CFB'S SET. EVERY MARK HOLDS HERE TOO. BY THIS
+PILOT'S RULE THE FULL-SIZE RUN IS CFB ON desk_world3.py'S TEXT, UNLESS PILOT 5 PUTS ANOTHER TEXT IN ITS PLACE
+The three runs of set pilot4_w3_cfb went side by side on the second machine from 18:45:25 to 20:02:46 UTC (0.73 s an
+update, 3.81 GB each; CF's three runs were beside them until 19:25 UTC and pilot 5's first set after that). The digest
+was copied out at 20:05 UTC (results/circuit_v1/pilot4_w3_cfb/digest.txt, 10,385 bytes, sha256
+2c141af45478ca357a2a802890d31a2de6d2b6b5f772146bcab4e0191526b883, checked) and the marks worked out from it and
+pilot3_w2's. Seeds 1, 2, 3.
+                                        the picture said first  without (pilot3_w2)
+  questions about things told           81.00 81.12 76.74       82.54 78.02 76.31
+  the same, 11 turns or more later      63.87 65.16 54.19       60.25 61.49 50.93
+  the five talk threads' mean           79.09 78.29 75.75       79.84 74.95 75.07
+  "I don't know."                       93.22 90.95 94.87       94.51 96.34 95.19
+  sessions of 30-48 turns               69.43 69.24 63.05       70.53 64.70 63.21
+  "Draw my picture.", every picture     94.15 95.58 87.86       47.62 62.77 59.85
+  practised pictures from memory        98.34 99.11 91.96       54.62 71.00 67.88
+  held-back pictures from memory        67.21 72.95 61.48        2.42  9.68  8.06
+  practised pictures named              99.80 99.93 99.93       99.13 99.60 98.60
+  held-back pictures named              73.68 81.58 62.72       38.20 59.66 24.89
+  drawn again after any change          95.64 96.33 86.24       46.65 62.72 57.81
+  the picture asked in words            84.90 95.80 72.20       97.04 88.35 70.58
+  questions about one word of it        71.08 92.87 51.32       96.57 82.66 48.19
+  says the whole picture after one word 93.15 96.78 64.90       94.65 85.47 90.31
+  bits a character                      .1501 .1500 .1530       .1536 .1540 .1578
+  V0  PASSES: from rest and carried on differ by 0.05 at most.
+  S1  PASSES: practised pictures from memory 98.34, 99.11 and 91.96 where they were 54.62, 71.00 and 67.88: every seed
+      above its own figure, and the mean 31.97 points above where 10 were asked.
+  S2  PASSES: held-back pictures from memory 67.21, 72.95 and 61.48 (8 or more asked on every seed), mean 67.21 (15 or
+      more asked). Without the change: 2.42, 9.68 and 8.06, mean 6.72.
+  S3  PASSES: the five talk threads' mean is 77.71 against 76.62; practised pictures named 99.80, 99.93 and 99.93 (95
+      or more asked); held-back pictures named 73.68, 81.58 and 62.72, mean 72.66, which is 31.74 above pilot3_w2's
+      40.92 where a fall of 10 was allowed.
+THE RULE. The arm pilot 3 picked is CFB and the four lines hold for its set: this pilot's answer is CFB on
+desk_world3.py's text. Pilot 5's rule is read next, when desk_world4.py's set ends (about 20:45 UTC): it asks for
+held-back pictures named 87.66 or more on the mean (15 points above the 72.66 here), from memory 64.21 or more,
+practised pictures from memory 91.47 or more, and the talk threads within 4 of 77.71. If they hold there, the text is
+desk_world4.py's; if not there but for desk_world5.py's set, that one's; if for neither, this pilot's answer stands.
+MY CHANCES AGAINST WHAT HAPPENED: as for CF's set (V0 90%, S1 65%, S2 55%, S3 70%, all four 40%); all held.
+WHAT IT SHOWS
+  The change does for CFB what it did for CF, from a higher start: practised pictures from memory 64.50 to 96.47,
+  held-back ones 6.72 to 67.21, held-back pictures named 40.92 to 72.66. The two arms end close together on the
+  held-back pictures (from memory 67.21 for CFB and 64.48 for CF; named 72.66 and 71.06): what limits both is the
+  steps of a picture never drawn, not the memory.
+  CFB keeps what pilot 3 found for it: "I don't know." 93.22, 90.95 and 94.87 (CF on this text: 73.77, 73.73 and
+  84.41), questions 11 turns or more later 63.87, 65.16 and 54.19 (CF: 48.39, 38.71 and 53.55).
+  AT A MILLION NUMBERS AND 6,000 UPDATES THIS NETWORK IS ALREADY AT V1'S BAR ON ALL BUT ONE LINE (the digest's own
+  verdicts): B1 81.00, 81.12 and 76.74 (75 asked); B2 63.87, 65.16 and 54.19 (50); B3 93.22, 90.95 and 94.87 (90); B4
+  69.43, 69.24 and 63.05 (60); B5 96.30, 97.48 and 94.95 (90); B8 the same 10 replies of 10 on every seed. B6, the
+  picture drawn again after any change: 95.64, 96.33 and 86.24 (90 asked): seed 3 misses. v1 itself, five times the
+  size with nine times the practice, holds six of these eight lines and misses B5 and B6.
+  Seed 3 is the weak one on the picture's words: the whole picture said after a change of one word 93.15, 96.78 and
+  64.90, questions about one word of it 71.08, 92.87 and 51.32. Whether its misses when it draws after a change are in
+  the words it says or in the steps, the digest does not tell apart.
+THE LOOK at what the three CFB networks draw (circuit_v1_heldback_look.py, 20:05:50 to 20:06:32 UTC;
+results/circuit_v1/pilot4_w3_cfb/heldback_look.json on the machine; 48 requests each way).
+  Held-back pictures from memory: 35 of 48 right (12, 13, 10). The words said first were right 48 times of 48 and the
+  steps were those of the words said 35 times. The misses: 7 drew the picture that differs in its shape alone, 4 the
+  right legs at lengths that are no one size's, 1 the same picture at another size, 1 steps that are no picture.
+  Held-back pictures named: 36 of 48 right (11, 14, 11); 6 drew the picture differing in its shape alone, 5 the right
+  legs at lengths that are no one size's, 1 steps that are no picture.
+  Practised neighbours: named 48 of 48, from memory 48 of 48 with the words right 48 times.
+  The same reading as for CF: the words come out of memory right every time, and what fails is the steps of a picture
+  never drawn in practice.

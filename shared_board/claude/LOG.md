@@ -3,6 +3,24 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## ChatGPT's branch read for leads     16 Dec 2026, 6:35 am Sydney (15 Dec 19:35 UTC)   status: done; nothing merged
+- The owner offered at 18:59 UTC to ask ChatGPT to share its results, and wrote at 19:31 UTC that it had pushed.
+  `chatgpt-v1` is at f8c1c33 (19:27 UTC), 179 commits past f522bcf. Read as data: `shared_board/chatgpt/round2/LEADS.md`,
+  `STATUS.md`, `round2/COSTS.md`, `REVIEW.md` and the head of `round2/CASCADE.md`. Nothing copied into this branch.
+- DW1: its own networks taught `desk_world.py`'s pen-step world from scratch with whole words draw never-practised
+  pictures from memory 47.54% (circuit) and 60.42% (GRU) of the time on short visits. Pilot 4 here reaches 64 to 67%
+  on the wider world at a million numbers. Two routes to the same place.
+- DW1R: every step after the first read as a turn relative to it. One run drew 120 of 121 never-practised pictures
+  from memory, the other two 0 and 2. Strong and unstable. Pilot 5 here (legs said before the steps) is a steadier
+  form of taking the legs apart from the size; relative turns are what to try next if it falls short.
+- O1/O1R: a lesson on frozen weights wiped earlier skills until old material was rehearsed with it. v1 is taught
+  everything in one text, so this has not arisen; it will if v1 is ever extended by lessons.
+- B1: tracing passes alone (98%) and fails straight after speech (0%). Test a skill inside sessions, as v1's are.
+- CP1/FP1 (the owner's changing-link idea, links between the nodes with a local rule): two associations chained
+  383, 382, 382 of 384 where GRUs get 0; fades over 32 quiet ticks; an earlier name is lost when a second role is
+  named (7.92% right). Here the same idea is CL6's bank of links, which holds over many turns. A part that chains
+  facts is a candidate for questions that need two facts.
+
 ## v1 pilot 5: legs said before they are drawn, and paths named by their legs     16 Dec 2026, 5:27 am Sydney (15 Dec 18:27 UTC)   status: registered; its first set starts when the second machine's card has room
 - Pass marks: `pass_marks_v1_pilot5.txt`. Texts: `desk_world4.py` (legs first, and paths) and `desk_world5.py` (legs
   first, no paths); both are `desk_world2.py`'s generator with switches on (off, its text and world 3's are unchanged
@@ -36,7 +54,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - By rule 4 no clump goes into v1.1, and the loop version is not built. Not settled: real text, with far more to
   look up; lookup cells would be the form to try first there.
 
-## v1 pilot 4: say the picture, then draw it (from memory)     16 Dec 2026, 4:51 am Sydney (15 Dec 17:51 UTC)   status: CF's set done (19:25 UTC): every mark holds; CFB's set running
+## v1 pilot 4: say the picture, then draw it (from memory)     16 Dec 2026, 4:51 am Sydney (15 Dec 17:51 UTC)   status: done (20:02 UTC); every mark holds for CF's set and for CFB's
 - Pass marks: `pass_marks_v1_pilot4.txt`. New text: `desk_world3.py`, which is `desk_world2.py`'s generator with one
   switch on (with it off that text is unchanged to the character). Launch script: `vast_v1_pilot4_16_dec.sh`.
 - The change: asked "Draw my picture.", the reply says the picture and then draws it on the same line: "Your picture
@@ -64,6 +82,16 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   after any change (B6, 90 asked) 88.30, 85.09, 93.12.
 - By the rule a full-size run on this text is now called for (CFB if its set holds too, else CF), unless pilot 5's
   rule puts world 4's or world 5's text in its place.
+- RESULT, CFB's set (NOTE 2; digest `results/circuit_v1/pilot4_w3_cfb/digest.txt`, 10,385 bytes, sha256
+  2c141af4...b883). With the picture said first / without (pilot3_w2): practised pictures from memory 98.34, 99.11,
+  91.96 / 54.62, 71.00, 67.88; held-back pictures from memory 67.21, 72.95, 61.48 / 2.42, 9.68, 8.06; held-back
+  pictures named 73.68, 81.58, 62.72 / 38.20, 59.66, 24.89; the five talk threads' mean 77.71 / 76.62; "I don't
+  know." 93.22, 90.95, 94.87. V0, S1, S2 and S3 pass. This pilot's answer: CFB on `desk_world3.py`'s text.
+- At a million numbers and 6,000 updates CFB on this text is at v1's bar on all but one line: B1 to B5 and B8 hold
+  on every seed; B6 (drawn again after any change) is 95.64, 96.33, 86.24 where 90 is asked. v1, five times the
+  size with nine times the practice, misses B5 and B6.
+- The look at the CFB networks reads as CF's: held-back pictures from memory 35 of 48, the words said first right
+  48 times of 48; named 36 of 48. What fails is the steps of a picture never drawn.
 
 ## v1 pilot 3: is the bank with a loop and a reset line a better network for v1.1?     16 Dec 2026, 4:08 am Sydney (15 Dec 17:08 UTC)   status: done (18:42 UTC); every mark holds; v1.1's arm is CFB
 - Pass marks: `pass_marks_v1_pilot3.txt`. `circuit_v1_long.py` takes `--new`, the starting rate of the loop cells' and

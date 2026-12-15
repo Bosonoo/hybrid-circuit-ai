@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## R1R — practice wording and rule locked    2026-12-15 03:14:29 UTC   status: before fresh questions
+
+- [Speaker update](round2/echo_model.py), [forms](round2/echo_book.py), [lessons](round2/echo_fit.py). After every sentence take its ordinary word codes, excluding padding and the stop signal, and project the length-normalized sum. A normalized address, a strength and a continuous semantic value in each of the original two banks. Same delta update, no new spelling, state, voltage or readout. The control uses user codes alone. 12,610 new parameters either way. The paired counts are C 4,289,242 total and 2,816,584 active, G 4,257,806 and 2,806,044. The inherited Q1R sensors, speech interface, labels and actuator remain.
+- Fixed 845 forms in eight roles including short framing phrases, none overlapping original held forms in the normalized check. 10,500 updates, 72 choice histories per batch with all three first choices demonstrated. Salt 463620. Include up to eight interruptions. Six choice, two other conversations, one link, one mixed in every ten updates. AdamW peak .0014 before recorded factors, warm up 220, cosine to 2.5%, decay .0007, norm clip 1.5. Full reply likelihood, emphasize last four and first, speed, motion, endpoint including a weakened hand drive, 12 blank still ticks, and a smooth approximation to no pen contact across the observed action windows. No labels inside the circuit for this lesson. Earlier demonstration words during practice only.
+- The first design's sampler, loss and tests keep their old defaults. D and L both receive the causal interventions in the revision. The original and new samples will be applied to every new endpoint. No answer data from the new trials yet.
+
 ## YC — a correct first step did not persist    2026-12-15 03:11:23 UTC   status: Y1 complete, Y1R pending
 
 - [Digest](round2/results/YC/digest.txt). At all 1,152 short prefixes C and G knew the current spot and the next one. C then kept the same colour after reversing but got the next colour on 825/1,152. Across all 16 answers C got 86, 245 and 4 of 384 whole short prefixes. On L, zero in each. Only G passed D. All Y1 forecasts correct. The two held tests failed on at least one seed for both families.

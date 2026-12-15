@@ -46,7 +46,7 @@ class School:
         return batch(self.lesson,self.table,j,seed,h)
 
 
-def combined(net,q,fixed,frames=None,index=None,hard=False,*,spoken,extra=False):
+def combined(net,q,fixed,frames=None,index=None,hard=False,*,spoken,extra=False,demonstrate=False):
     # Same as social_fit.joint, except for the extra causal current at
     # the end of each spoken demonstration. Expose the same drive for
     # the H1R supervision on the last teacher position.
@@ -71,6 +71,9 @@ def combined(net,q,fixed,frames=None,index=None,hard=False,*,spoken,extra=False)
         final = net.to_hand(z[index]+r.amount[index]*(r.signal[index]-z[index]))
         eye = net.hand.sense(frames,final)
     voice = torch.lerp(before,r.voice,r.amount)
+    if demonstrate:
+        all_drive = net.to_hand(z+r.amount*(r.signal-z))
+        return heard._replace(context=voice),eye,final,call,r,aim,all_drive
     return heard._replace(context=voice),eye,final if extra else aim,call,r,page
 
 

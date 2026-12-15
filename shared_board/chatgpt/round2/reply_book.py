@@ -68,10 +68,11 @@ def check_words(book):
 
 
 class Demonstrations:
-    def __init__(self,d,c):
-        check_words(FAMILIAR)
+    def __init__(self,d,c,book=FAMILIAR,extended=False):
+        self.extended = extended
+        check_words(book)
         self.where = []
-        for j,group in enumerate(FAMILIAR):
+        for j,group in enumerate(book):
             if j in (1,3):
                 self.where.append(np.array([[c.ids(q.format(v=v)) for q in group] for v in COLOURS]))
             else:
@@ -85,7 +86,7 @@ class Demonstrations:
         assert self.name.tolist().count(-1)==1
 
     def sample(self,j,seed):
-        rng = np.random.default_rng([379903,seed,j])
+        rng = np.random.default_rng([463620 if self.extended else 379903,seed,j])
         r = rng.integers
         # For each story, give all three acceptable demonstrations with
         # identical user inputs and identical request order. No group,
@@ -112,6 +113,8 @@ class Demonstrations:
         x[swap,5:7] = x[swap,5:7][:,::-1].copy()
         # Interrupt between the suggestion and the first follow-up.
         count = r(0,4) if j>550 and rng.random()<.61 else 0
+        if self.extended and j>1700 and rng.random()<.50:
+            count = r(3,9)
         if count:
             extra = self.filler[np.stack([copies(len(self.filler)) for _ in range(count)],1)]
             p = r(1,5)

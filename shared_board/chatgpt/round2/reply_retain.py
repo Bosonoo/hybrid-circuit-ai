@@ -19,12 +19,12 @@ from social_test import evaluate
 from varied_panels import cases
 
 
-def integrity(name,c,prefix):
-    net,m = restore(name,c,"cpu",prefix)
+def integrity(name,c,prefix,loader=restore,updates=10800):
+    net,m = loader(name,c,"cpu",prefix)
     before = torch.load(WORK/f"Q1R_{name}.pt",map_location="cpu",weights_only=True)
     prior = before["meta"]
     assert m==load_json(WORK/f"{prefix}_{name}_train.json")
-    assert m["previous"]=="Q1R" and m["updates"]==10800==m["milestones"][-1]["step"]
+    assert m["previous"]=="Q1R" and m["updates"]==updates==m["milestones"][-1]["step"]
     assert m["model_parent"]==digest(before["model"])==prior["model_hash"]
     assert m["parent"]==prior["practice"] and prior["ended"]<=m["started"]<=m["ended"]
     current = net.state_dict()

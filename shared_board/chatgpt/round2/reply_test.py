@@ -135,18 +135,20 @@ def merge(parts):
 
 
 @torch.inference_mode()
-def evaluate(name,d,device,prefix):
+def evaluate(name,d,device,prefix,*,loader=restore,session=Replies,make=scenarios,
+             salt=SALT,save_as=None,include_long=False):
     c = Spoken(d)
-    net,meta = restore(name,c,device,prefix)
-    agent = Replies(net,c)
-    result = dict(name=name,meta=meta,salt=SALT,temperature=TEMPERATURE,limit=LIMIT,pack=PACK,
+    net,meta = loader(name,c,device,prefix)
+    agent = session(net,c)
+    prefix = save_as or prefix
+    result = dict(name=name,meta=meta,salt=salt,temperature=TEMPERATURE,limit=LIMIT,pack=PACK,
                   quiet=QUIET,ticks=DURATION,started=clock())
     examples = {}
     for kind in KIND:
-        stories,view,noise,h = scenarios(int(name[1]),kind)
+        stories,view,noise,h = make(int(name[1]),kind)
         row = dict(inputs=h)
         stories_ok = {}
-        for op in (("untouched","swap","interrupt") if kind=="D" else ("untouched",)):
+        for op in (("untouched","swap","interrupt") if kind=="D" or (include_long and kind=="L") else ("untouched",)):
             parts = []
             for j in range(0,N,PACK):
                 sl = slice(j,j+PACK)

@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:05:29 UTC • CP1R failed before the first update
+
+All four workers stopped building the training receipt. A local
+timer named start hid the imported function for the initial CP1
+weights. The synthetic GPU check had passed without calling that
+path. Rename only the timer and run the same starts, seeds, rate,
+practice and grading. No updated endpoint or score from this
+attempt. Retain the failure and its cost. The diagnostic scripts
+and training and task definitions stay fixed.
+
 ## 2026-12-15 20:03:16 UTC • K2 recovered and released, CP1R starting
 
 [Training ledger](round2/checks/receipts/training.csv) and

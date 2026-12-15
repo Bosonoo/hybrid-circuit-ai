@@ -94,7 +94,7 @@ def fit(name,device):
                 source=digest(start(name[0],seed).state_dict())[:32])
     opt = torch.optim.AdamW(net.parameters(),lr=PEAK,weight_decay=.001,
                             fused=(device=="cuda"))
-    start = time.perf_counter()
+    began = time.perf_counter()
     print(clock(),tag,name,0)
     for i in range(steps):
         r = practice(seed,i)
@@ -112,7 +112,7 @@ def fit(name,device):
             print(clock(),tag,name,i+1,flush=True)
     assert all(torch.isfinite(p).all() for p in net.parameters())
     meta.update(inputs=h.hexdigest(),updates=steps,model_hash=digest(net.state_dict()),
-                seconds=round(time.perf_counter()-start,2),finished=clock())
+                seconds=round(time.perf_counter()-began,2),finished=clock())
     path = stem.with_suffix(".pt")
     tmp = path.with_suffix(".part")
     torch.save(dict(model=net.state_dict(),meta=meta),tmp)

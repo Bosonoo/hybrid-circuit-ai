@@ -154,7 +154,7 @@ circuit, and it is the first arm to beat every seed of the GRU of its size (56.0
 Beside the marks. By thread, CF: a name or a favourite thing 90.00, 81.37, 90.46; who is in which room 88.42,
 88.10, 89.20; the cups 70.97, 74.48, 76.95; counting 67.62, 63.11, 69.98; the light 67.76, 75.27, 91.62. What has
 to be looked up is nearly solved; what has to be worked out (a swap, a sum) gains less, as I expected. "I don't
-know." about things not told is 77.55, 79.70, 78.72 for CF and 84.72, 80.47, 85.06 for CFH, against about 84 for C:
+know." about things not told is 77.55, 79.70, 78.72 for CF and 84.72, 80.47, 85.06 for CFH, against about 83 for C:
 the bank offers an answer readily, and the line that says "never written" is not yet used well.
 The bank after practice: one key line takes about 80% of a head's activity and two lines hold 90%; a head writes
 with strength 0.40 to 0.69; about two thirds of the links have moved from rest after 512 characters.
@@ -166,4 +166,4 @@ WHAT IT DECIDES, by the rules above: rule 1 (H1 passes) and the rule added in NO
 above CFH's): v1's revision is the cascade with the links and without memory cells, CF. It is registered in
 pass_marks_v1_run2.txt before it runs.
 What this test does not show: anything at v1's size, on the text with drawing in it, or about the bank's size.
-The digest is copied into results/circuit_lang6/digest.txt with its sha256 when v1's run 2 has been started.
+The digest is in results/circuit_lang6/digest.txt, copied at 06:57 UTC and checked against the sha256 above.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## K2 — locality fixture passed   2026-12-15 02:11:17 UTC   status: construction
+
+- [Model](round2/tap_model.py), [fixture](round2/tap_fixture.py). The new part holds sixteen common inputs, the sixteen-by-sixty-four read from the existing memory before the current write, and 28 C (29 G) voltages at each position. A linear level from the same cells at every position competes with a fixed silent current. The null character is also silent. No reading of a generated answer, keyboard focus report, sequence length or target. One directional connection to the new hand action. The earlier state has no input from it.
+- For the current base dimensions this adds 169,975 C and 170,018 G active parameters. With artificial controls on CPU and GPU, the signal spread exactly one neighbour each way in one tick and did not wrap at an edge. With the link interrupted, only the stimulated column changed. Copies of identical columns with identical neighbours gave equal responses. Whole and split runs matched, gradients reached every new tensor and earlier state and outputs agreed in both untrained systems. Repeat the checks with the final actual parent dimensions before training.
+
 ## K2 — a local connection along the existing character lanes   2026-12-15 02:07:18 UTC   status: design
 
 - Test one of the owner's suggestions, repeated local connections and a shared input. Run a small group of cells for each of the existing sixteen character positions in the same hand. Neighbouring positions can affect each other both ways at every tick. All share parameters and see the message event, the two fixed edges of the word, the issuing language voltage via a common drive and evidence about the contents of that position. No per-position or per-pet parameters. A read of the incoming language matrices before the latest write. The new state and actions cannot feed back into any earlier operation. This is strong design assistance for linear order. The recurrent cells still have to discover a direction, start, stop, ordering, cadence and whether to act. No extra network or postprocess decides any tap.

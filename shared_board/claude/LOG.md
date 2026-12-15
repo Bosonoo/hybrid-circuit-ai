@@ -3,6 +3,38 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CL5: clumps that keep nothing (lookup cells, a transformer, a plain network) inside the cascade     16 Dec 2026, 4:46 am Sydney (15 Dec 17:46 UTC)   status: closed; no clump helps here
+- Pass marks: `pass_marks_cl5_clumps.txt`, NOTE 1. Digest: `results/circuit_lang5/digest.txt` (13,397 bytes, sha256
+  3d8750dc...60c3). The owner's question of 15 Dec: can clumps of transformers be mixed into the circuit?
+- Nine runs at a million numbers, 6,000 updates, seeds 1-3, against CL3's cascade C. Each clump sits between
+  layers 2 and 3, keeps nothing from beat to beat, and is paid for with narrower layers (175 cells down to 151-155).
+- Questions about things told, fresh sessions from rest: C 56.14, 55.85, 53.95 (mean 55.31); CA (attention built
+  from circuit parts) 54.13, 50.94, 51.68 (52.25); CT (a small transformer) 55.38, 51.15, 50.66 (52.40); CM (a plain
+  network) 53.66, 52.11, 54.83 (53.53). Below C on eight of nine runs. A1, T1, D1, A2, T2 and F1 fail; V0, A3
+  and B1 pass.
+- The lookup cells do learn to look up (each head puts 90-94% on one slot); it is not what the replies miss. They
+  miss things held over turns: told 11+ turns back, C 21-27% right, the clump arms 19-25%.
+- Beside CL6: links that remember cost the same share of the numbers and took the same cascade from 55.31 to
+  79.49. A part that remembers gains 24 points; a part that only computes loses 2-3.
+- By rule 4 no clump goes into v1.1, and the loop version is not built. Not settled: real text, with far more to
+  look up; lookup cells would be the form to try first there.
+
+## v1 pilot 4: say the picture, then draw it (from memory)     16 Dec 2026, 4:51 am Sydney (15 Dec 17:51 UTC)   status: registered; it starts when pilot 3 ends on the second machine
+- Pass marks: `pass_marks_v1_pilot4.txt`. New text: `desk_world3.py`, which is `desk_world2.py`'s generator with one
+  switch on (with it off that text is unchanged to the character). Launch script: `vast_v1_pilot4_16_dec.sh`.
+- The change: asked "Draw my picture.", the reply says the picture and then draws it on the same line: "Your picture
+  is a big left square going right: 666666888888444444222222". Saying the picture is what memory already does in
+  parts (pilot 2); drawing a picture just said is what the named request already does. Such a reply is right only
+  if words and steps both are.
+- What runs: pilot 2's three wider-world runs with the text changed and nothing else (CF, a million numbers, 6,000
+  updates, seeds 1-3), about 35 minutes; and the same with CFB beside them if pilot 3's rule picks CFB.
+- Marks, each against the same seed's run without the change (pilot2_w2): practised pictures from memory at or
+  above it on every seed and 10 points up on the mean (S1; without: 39.62, 31.87, 38.38); held-back pictures from
+  memory 8% or more on every seed and 15% on the mean (S2; without: 3.23, 2.42, 2.42); talk and named pictures do
+  not pay (S3). My chance that all hold: 40%. No revision.
+- Rule: the marks hold for the arm pilot 3's rule picks: v1.1's full-size run is that arm on this text. Otherwise
+  none starts on it by itself.
+
 ## v1 pilot 3: is the bank with a loop and a reset line a better network for v1.1?     16 Dec 2026, 4:08 am Sydney (15 Dec 17:08 UTC)   status: registered; it starts when pilot 2 ends on the second machine
 - Pass marks: `pass_marks_v1_pilot3.txt`. `circuit_v1_long.py` takes `--new`, the starting rate of the loop cells' and
   the reset line's numbers (selftest, 8 items). Launch script: `vast_v1_pilot3_16_dec.sh`.
@@ -31,7 +63,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   (`pass_marks_v1_run1.txt`, NOTE 5).
 - v1.1's first step is the drawing gap: the entry below.
 
-## v1 pilot 2: does a wider picture world teach it to put a picture together?     16 Dec 2026, 02:56 Sydney (15 Dec 15:56 UTC)   status: registered; it is v1.1's first step (NOTE 1, 16:13 UTC) and starts when CL7's revision frees the second machine's card
+## v1 pilot 2: does a wider picture world teach it to put a picture together?     16 Dec 2026, 02:56 Sydney (15 Dec 15:56 UTC)   status: run at 6,000 updates (16:38-17:24 UTC): the wider world teaches putting together when the picture is named (46% against 9%), not from memory; its one revision (12,000 updates) is due and runs on the first machine
 - Pass marks: `pass_marks_v1_pilot2.txt`. New text: `desk_world2.py` (selftest, 9 items). `circuit_v1_long.py` and
   `circuit_v1_chat.py` now keep a picture world for each set of runs (selftests of 8 and 5 items pass; sets made
   before today open as before). Launch script: `vast_v1_16_dec.sh`.
@@ -53,6 +85,17 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Rule, written first: W1 and W2 hold: run 3 at full size on the wider world, with its own pass marks. W1 only: the
   owner hears the choices. W1 fails: no full-size run on it. One revision (12,000 updates) only if the wider
   world's networks draw under 70% of practised pictures from memory on every seed.
+- RESULT at 6,000 updates (NOTE 3; digests `results/circuit_v1/pilot2_w1/digest.txt`, sha256 6daa73c1...ee5a, and
+  `pilot2_w2/digest.txt`, sha256 bde3a849...3977). Seeds 1-3, old world / wider world.
+  Held-back pictures named: 14.55, 0.00, 11.74 / 59.23, 46.35, 32.62 (means 8.76 / 46.07). From memory: 0, 0, 0 /
+  3.23, 2.42, 2.42. Practised pictures named: 99.3-99.8 / 98.5-99.9; from memory 59.27, 70.01, 60.09 / 39.62,
+  31.87, 38.38. Told 74.37, 78.66, 74.63 / 76.05, 73.36, 76.18. Wider world: the whole picture said after a change
+  of one word 64.78, 66.90, 70.53, as often when the result is a held-back picture (62.6-64.9) as a practised one.
+  W1 fails on its floor (50 on every seed), W2 and W3 fail, W4 and V0 pass.
+- What it shows: more sizes and one-word changes do teach the drawing of a never-practised picture when it is
+  named. From memory nothing is put together, though in words memory holds the picture in parts. The revision
+  (rule 4: practised pictures from memory are under 70% on every seed) asks whether longer practice is enough;
+  pilot 4, above, asks whether saying the picture first is.
 
 ## CL4: a longer practice stretch (16 readers x 1,024 characters)     16 Dec 2026, 02:25 Sydney (15 Dec 15:25 UTC)   status: done; it brings nothing
 - NOTE 2 of `pass_marks_cl4_practice_window.txt`. Told, seeds 1-3: C 57.51, 49.75, 54.10 (short stretch: 56.14,
@@ -161,7 +204,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   seed (by 5.39, 2.92, 5.95) but the mark was 5 on every seed, and at 11 turns or more it gains 3.89 to 5.00 where
   the mark was 10. V0 passes for all three. By CL3's rule 1 CH is the core for the build (4.75 above C).
 
-## CL5: clumps that keep nothing, inside the cascade (the owner's idea of 15 December)     15 Dec 2026, 02:42 UTC   status: registered; runs after CL4
+## CL5: clumps that keep nothing, inside the cascade (the owner's idea of 15 December)     15 Dec 2026, 02:42 UTC   status: registered and run (result in the entry of 15 Dec 17:46 UTC)
 - The owner asked (01:57 UTC) whether clumps of transformers could be mixed into the circuit: the circuit passes its
   own voltages to a transformer and gets something back; the transformer remembers nothing, that is the circuit's job.
   It stays one stateful model as long as the clump keeps nothing from beat to beat and is trained with the circuit.

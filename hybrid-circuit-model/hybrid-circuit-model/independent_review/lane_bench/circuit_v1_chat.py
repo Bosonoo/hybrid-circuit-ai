@@ -61,9 +61,14 @@ A drawing is a reply made of pen steps, one a beat: 6 right, 8 up, 4 left, 2 dow
 Sixteen of the 128 pictures were never shown in practice: """ + "; ".join(vl.dw2.words(p) for p in sorted(vl.dw2.HELD)) + ".\n"
 
 
+SHEET3 = SHEET2.replace("(desk_world2.py:", "(desk_world3.py:").replace(
+    "    draw       Draw my picture.                                        (the picture it was told, from memory)",
+    "    draw       Draw my picture.              (from memory: it says the picture, then draws it on the same line)")
+
+
 def sheet():
     """What the set's network was taught to understand: by its picture world."""
-    return SHEET2 if vl.WORLD == 2 else SHEET
+    return {1: SHEET, 2: SHEET2, 3: SHEET3}[vl.WORLD]
 
 
 def chat_file(set_, name, seed, place):
@@ -94,10 +99,11 @@ def open_arm(set_, name, seed, place=False):
 
 def show(reply, want):
     print(f"circuit: {reply}\n         {cc.verdict(reply, want)}")
-    if reply and set(reply) <= set(dw.STEPS):
-        print("\n".join("           " + row for row in dw.sketch(reply)))
-        if want and want != reply and set(want) <= set(dw.STEPS):
-            print("         the right drawing:\n" + "\n".join("           " + row for row in dw.sketch(want)))
+    steps, right = vl.pen_steps(reply), vl.pen_steps(want or "")
+    if steps:
+        print("\n".join("           " + row for row in dw.sketch(steps)))
+        if want != reply and right and right != steps:
+            print("         the right drawing:\n" + "\n".join("           " + row for row in dw.sketch(right)))
 
 
 def talk(set_, name, seed, place, rest, lines=None):
@@ -195,6 +201,11 @@ def check():
             arm3, _ = open_arm("toy", "CH", 1)               # and a set of world 1 opens as before, after one of world 2
             back = vl.WORLD == 1 and cc.Chat(arm3, None).say(v1.SAMPLE[0])[0] == r["sample"][0] and sheet() == SHEET
             v1.unpoint()
+            vl.use_world(3)                                  # world 3: the right reply to "Draw my picture." says the picture first
+            wants3 = [w for _, w in vl.dw.reread("Q: My picture is a big line going up.\nA: x\nQ: Draw my picture.\nA: x\n")]
+            third = SHEET3 != SHEET2 and sheet() == SHEET3 and "it says the picture, then draws it" in SHEET3 \
+                and wants3[1] == "Your picture is a big line going up: 888888" and vl.pen_steps(wants3[1]) == "888888"
+            vl.use_world(1)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS, cc.tw = keep
             v1.unpoint()
@@ -208,7 +219,8 @@ def check():
          "is not typed to it", len(rows) >= 3 and "zigzag" in SHEET and "Draw my picture." in SHEET and typed)
     tell("5. a set of picture world 2 opens with its own world: the replies to changes of one word and to questions about "
          "one word are worked out without the network, its sample session is said as its test said it, the sheet is "
-         "that world's, and a set of world 1 opens as before afterwards", wide and back)
+         "that world's, and a set of world 1 opens as before afterwards; world 3's sheet and right replies say the "
+         "picture before the drawing from memory", wide and back and third)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 

@@ -40,6 +40,8 @@ sizes of picture, the picture changed and asked about one word at a time (pass_m
 folder then holds world.txt and every later command for the set uses that world by itself; the drawings are
 scored with that world's added kinds of turn, and its own sample session is typed.
   python -I -B -u circuit_v1_long.py all --set pilot2_w2 --arm CF --lr 0.125 --own 0.00032 --numbers 1000000 --plan 6000x64x256 --world 2
+Picture world 3 is desk_world3.py: world 2 with the picture said before it is drawn from memory
+(pass_marks_v1_pilot4.txt). Its drawings from memory are scored whole: the words and the steps.
 """
 import argparse
 import json
@@ -66,13 +68,14 @@ import circuit_lang7r as c7r  # noqa: E402
 import circuit_v1 as v1  # noqa: E402
 import desk_world as dw  # noqa: E402
 import desk_world2 as dw2  # noqa: E402
+import desk_world3 as dw3  # noqa: E402
 
 MARKS = "pass_marks_v1_run1.txt"
 MARKS_OF = dict(run2="pass_marks_v1_run2.txt", run3="pass_marks_v1_run3.txt")   # a set's own pass marks, if not run 1's
 
 
 def marks_of(set_):
-    return f"pass_marks_v1_{set_[:6]}.txt" if set_.startswith(("pilot2_", "pilot3_")) else MARKS_OF.get(set_)
+    return f"pass_marks_v1_{set_[:6]}.txt" if set_.startswith(("pilot2_", "pilot3_", "pilot4_")) else MARKS_OF.get(set_)
 
 
 BANKED = c6.ARMS + c7.ARMS                                   # the arms with a bank of links: circuit_lang6's two, circuit_lang7's three
@@ -87,8 +90,9 @@ BAR = dict(told=75.0, late=50.0, untold=90.0, long=60.0, drawn=90.0, redrawn=90.
 
 # ------------------------------------------------------------------------------------ the picture world in use
 # A set of runs practises and is tested on one picture world: 1 is desk_world.py (runs 1 and 2), 2 is desk_world2.py
-# (four sizes, the picture changed and asked about one word at a time). A set with world 2 has world.txt in its
-# results folder, written when its first run is launched; every later command for the set reads it.
+# (four sizes, the picture changed and asked about one word at a time), 3 is desk_world3.py (world 2 with the
+# picture said before it is drawn from memory). A set of world 2 or 3 has world.txt in its results folder, written
+# when its first run is launched; every later command for the set reads it.
 WORLD = 1
 _WORLD1 = dict(dw=dw, drawings=v1.drawings, sample=(v1.SAMPLE, v1.SAMPLE_WANT))
 SAMPLE2 = ["Hello.", "My dog's name is Rex.", "My picture is a small left square going right.",
@@ -97,6 +101,15 @@ SAMPLE2 = ["Hello.", "My dog's name is Rex.", "My picture is a small left square
            "Where is the ball?", "No, my picture is a tiny zigzag going down.", "What is my picture?", "Draw my picture.",
            "Draw a medium right hook going left.", "Where do I live?"]
 SAMPLE2_WANT = [w for _, w in dw2.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE2))]
+SAMPLE3_WANT = [w for _, w in dw3.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE2))]
+WORLDS = {1: "desk_world.py", 2: "desk_world2.py", 3: "desk_world3.py"}
+
+
+def pen_steps(reply):
+    """The pen steps in a reply: all of it if it is a drawing, the part after ": " if the picture is said first
+    (picture world 3), nothing if it is not a drawing."""
+    tail = reply.rsplit(": ", 1)[-1] if reply else ""
+    return tail if tail and set(tail) <= set(dw.STEPS) else ""
 
 
 def drawings2(rows):
@@ -125,16 +138,16 @@ def drawings2(rows):
 def use_world(n):
     """Point this script and circuit_v1 at picture world n, for this process."""
     global dw, WORLD
-    assert n in (1, 2), "the picture world is 1 (desk_world.py) or 2 (desk_world2.py)"
+    assert n in WORLDS, "the picture world is 1 (desk_world.py), 2 (desk_world2.py) or 3 (desk_world3.py)"
     WORLD = n
     if n == 1:
         dw = v1.dw = _WORLD1["dw"]
         v1.drawings = _WORLD1["drawings"]
         v1.SAMPLE, v1.SAMPLE_WANT = _WORLD1["sample"]
     else:
-        dw = v1.dw = dw2
+        dw = v1.dw = dw2 if n == 2 else dw3
         v1.drawings = drawings2
-        v1.SAMPLE, v1.SAMPLE_WANT = SAMPLE2, SAMPLE2_WANT
+        v1.SAMPLE, v1.SAMPLE_WANT = SAMPLE2, (SAMPLE2_WANT if n == 2 else SAMPLE3_WANT)
 
 
 def world_of(set_):
@@ -519,13 +532,17 @@ def digest(set_):
     out = v1.OUT / set_
     got = {(r["arm"], r["seed"]): r for r in (json.loads(p.read_text()) for p in sorted(out.glob("*_s?.json")))
            if "fresh" in r and "stages" in r}
-    wide = any(r.get("world") == 2 for r in got.values())
+    wide = any(r.get("world", 1) > 1 for r in got.values())
+    said_first = any(r.get("world") == 3 for r in got.values())
     marks = marks_of(set_) or next((r["marks"] for r in got.values() if "marks" in r), MARKS)
     if wide:                                                 # circuit_v1.digest words its head for desk_world.py
         text = (out / "digest.txt").read_text()
         text = text.replace("desk_world.py's text: talk_world's conversations with a picture in them",
-                            "desk_world2.py's text: talk_world's conversations with a picture in them, of four sizes, "
-                            "that can be changed and asked about one word at a time")
+                            ("desk_world3.py's" if said_first else "desk_world2.py's")
+                            + " text: talk_world's conversations with a picture in them, of four sizes, "
+                            "that can be changed and asked about one word at a time"
+                            + (", and that is said before it is drawn from memory (a drawing from memory is right "
+                               "only if its words and its steps are)" if said_first else ""))
         text = text.replace("the eight pictures practice never shows", "the sixteen pictures practice never shows")
         (out / "digest.txt").write_text(text)
     L = ["", f"THE STAGES AND THE BAR (circuit_v1_long.py; {marks})"]
@@ -797,6 +814,28 @@ def check():
                      f"word, {counts[0]} after a correction, {counts[2]} questions about one word, {counts[4]} held-back "
                      f"pictures drawn from memory, {counts[5]} changes of one word that make a held-back picture")
             use_world(1)
+            # picture world 3: the picture said before it is drawn from memory
+            set_world("toyX", 3)
+            use_world(world_of("toyX"))
+            sx = Stream(3, 0, 8, 256)
+            xtext = "".join(dw.decode(np.concatenate([g[b] for g in [sx.next()[0] for _ in range(40)]]).astype(np.uint8))
+                            for b in range(1))
+            run("toyX", "CF", 1, "cpu", 0.125, 120_000, plan, own=0.005)
+            rx = json.loads((v1.OUT / "toyX" / "CF_s1.json").read_text())
+            v1.unpoint()
+            digest("toyX")
+            dgx = (v1.OUT / "toyX" / "digest.txt").read_text()
+            draws3 = [w for q, w in zip(SAMPLE2, SAMPLE3_WANT) if q == "Draw my picture."]
+            good8 = good8 and rx["world"] == 3 and world_of("toyX") == 3 and len(rx["sample"]) == len(SAMPLE2) \
+                and "desk_world3.py's text" in dgx and "said before it is drawn from memory" in dgx \
+                and len(draws3) == 3 and all(w.startswith("Your picture is a ") and pen_steps(w) for w in draws3) \
+                and [pen_steps(w) for w in draws3] == [w for q, w in zip(SAMPLE2, SAMPLE2_WANT) if q == "Draw my picture."] \
+                and [w for q, w in zip(SAMPLE2, SAMPLE3_WANT) if q != "Draw my picture."] \
+                == [w for q, w in zip(SAMPLE2, SAMPLE2_WANT) if q != "Draw my picture."] \
+                and pen_steps("I don't know.") == "" and pen_steps("666888") == "666888" \
+                and rx["reopened"]["same"] == rx["reopened"]["lines"] and "Your picture is a " in xtext
+            note8 += "; picture world 3 runs end to end too"
+            use_world(1)
             torch.set_num_threads(threads)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS = keep
@@ -820,7 +859,8 @@ def check():
     tell("8. a set of picture world 2 (desk_world2.py) practises and is tested on that text: no held-back picture in its "
          "practice, the drawings scored apart after a correction and after a change of one word, questions about one "
          "word scored apart, its own sample session closed and opened again, its digest; a set keeps its world, and "
-         "world 1 is untouched", good8 and v1.dw is _WORLD1["dw"] and v1.SAMPLE is _WORLD1["sample"][0], note8)
+         "world 1 is untouched; a set of picture world 3 (desk_world3.py) does the same with the picture said before "
+         "it is drawn from memory, and only those replies differ", good8 and v1.dw is _WORLD1["dw"] and v1.SAMPLE is _WORLD1["sample"][0], note8)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 
@@ -845,8 +885,9 @@ def main():
     ap.add_argument("--stop", type=int, default=None)
     ap.add_argument("--place", action="store_true", help="say: type to the run's saved place, not its finished network")
     ap.add_argument("--cpu", action="store_true")
-    ap.add_argument("--world", type=int, choices=(1, 2), default=None,
-                    help="the picture world of a new set: 1 desk_world.py (the default), 2 desk_world2.py; a set keeps its own")
+    ap.add_argument("--world", type=int, choices=sorted(WORLDS), default=None,
+                    help="the picture world of a new set: 1 desk_world.py (the default), 2 desk_world2.py, 3 desk_world3.py; "
+                         "a set keeps its own")
     a = ap.parse_args()
     if a.cmd != "check":
         if a.cmd in ("run", "rates", "all"):
@@ -893,8 +934,8 @@ def main():
             arm = load(a.set, a.arm, a.seed)
         for q, said in zip(a.lines, cl.say(arm, a.lines)):
             print(f"you:     {q}\ncircuit: {said}")
-            if said and set(said) <= set(dw.STEPS):
-                print("\n".join("           " + row for row in dw.sketch(said)))
+            if pen_steps(said):
+                print("\n".join("           " + row for row in dw.sketch(pen_steps(said))))
 
 
 if __name__ == "__main__":

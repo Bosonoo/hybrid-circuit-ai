@@ -25,6 +25,11 @@ way with seven other shapes.
 A reply's row has one more column than desk_world's, of flags added together: 1 if the picture's last change was of
 one word, 2 if the question is about one word, 4 if the turn changes the picture into a held-back one.
 
+SAY_FIRST (16 December, later the same day; pass_marks_v1_pilot4.txt). With this switch on, the reply to "Draw my
+picture." says the picture before it draws it: "Your picture is a big left square going right: 666666888888444444
+222222" (one line). Drawing from memory is then drawing a picture just said. The switch is off in this module, so
+its text is what pilots 2 and 3 were taught, to the character; desk_world3.py is this module with the switch on.
+
 usage (from lane_bench/):
   python -I -B -u desk_world2.py check
   python -I -B -u desk_world2.py show [--seed 1] [--sessions 2]
@@ -56,6 +61,7 @@ P_PICTURE, P_OUTRIGHT, P_ASK_PIC, P_DRAW_IT = dw1.P_PICTURE, dw1.P_OUTRIGHT, dw1
 P_EDIT, P_ONE_WORD = 0.6, 0.5                                # a change is of one word; a question in words is about one word
 PRACTICE_TURNS, LONG_TURNS = tw.PRACTICE_TURNS, tw.LONG_TURNS
 EDITED, ONE_WORD, TO_HELD = 1, 2, 4                          # the last column's flags
+SAY_FIRST = False                                            # "Draw my picture." is answered with the picture's words, then its steps
 points, sketch, encode, decode = dw1.points, dw1.sketch, dw1.encode, dw1.decode
 EDIT = (("Make my picture {v}.", "Make it {v}."), ("Make my picture a {v}.", "Make it a {v}."),
         ("Make my picture go {v}.", "Make it go {v}."))     # by the word changed: size, shape, way
@@ -66,6 +72,18 @@ SAY_ONE = ("Your picture is {v}.", "Your picture is a {v}.", "Your picture goes 
 def words(p):
     s, k, w = p
     return f"a {SIZES[s][0]} {SHAPES[k][0]} going {WAYS[w]}"
+
+
+def from_memory(p):
+    """The reply to "Draw my picture.": the picture's steps; with SAY_FIRST, its words first."""
+    return (f"Your picture is {words(p)}: " if SAY_FIRST else "") + strokes(p)
+
+
+def steps_of(reply):
+    """The pen steps of a reply: all of it if it is a drawing, the part after ": " if it says the picture first,
+    and nothing if it is not a drawing."""
+    tail = reply.rsplit(": ", 1)[-1]
+    return tail if tail and set(tail) <= set(STEPS) else ""
 
 
 def word(p, i):
@@ -153,7 +171,7 @@ class Session(tw.Session):
             return
         self._m = (int(rec[0] in HELD), flags)
         if draw:
-            self.add(q, strokes(rec[0]), "picture", "draw", True, rec[1], t - rec[2])
+            self.add(q, from_memory(rec[0]), "picture", "draw", True, rec[1], t - rec[2])
         elif one is not None:
             self.add(q, SAY_ONE[one].format(v=word(rec[0], one)), "picture", "ask", True, rec[1], t - rec[2])
         else:
@@ -277,7 +295,7 @@ def reread(text):
             elif m and re.fullmatch(r"(?:Please draw|Draw) .*\.", q):
                 wants.append(_steps([m[1], m[2], m[3]]))
             elif q == "Draw my picture.":
-                wants.append(_steps(pic) if pic else IDK)
+                wants.append((f"Your picture is {_said(pic)}: " if SAY_FIRST else "") + _steps(pic) if pic else IDK)
             elif q in ("What is my picture?", "Which picture do I want?"):
                 wants.append(f"Your picture is {_said(pic)}." if pic else IDK)
             elif q == "How big is my picture?":
@@ -318,11 +336,16 @@ def check():
         all(text[a - 3:a] == "A: " and text[a:b].endswith("\n") and "\n" not in text[a:b - 1] for a, b, *_ in sp[:4000]))
     drawn = sp[sp[:, 3] == TURNS.index("draw")]
     mem, out_ = drawn[drawn[:, 2] == SKILLS.index("picture")], drawn[drawn[:, 2] == SKILLS.index("draw")]
-    all_steps = all(set(text[a:b - 1]) <= set(STEPS) for a, b, *_ in drawn)
+    all_steps = all(set(text[a:b - 1]) <= set(STEPS) for a, b, *_ in out_) and all(
+        steps_of(text[a:b - 1]) and (text[a:b - 1].startswith("Your picture is a ") if SAY_FIRST else
+                                     steps_of(text[a:b - 1]) == text[a:b - 1]) for a, b, *_ in mem)
+    said_ok = not SAY_FIRST or all(_steps(list(_PIC.search(text[a:b - 1]).groups())) == steps_of(text[a:b - 1])
+                                   for a, b, *_ in mem)
     plain = sp[sp[:, 3] != TURNS.index("draw")]
     no_steps = not any(set(text[a:b - 1]) & set(STEPS) for a, b, *_ in plain[:6000])
-    say("4. a drawing is pen steps and nothing else, no other reply holds a pen step, and drawings come both from "
-        "what was told and from being asked outright", all_steps and no_steps and len(mem) > 200 and len(out_) > 200,
+    say("4. a drawing is pen steps and nothing else (with SAY_FIRST a drawing from memory is the picture's words, a "
+        "colon and those words' steps), no other reply holds a pen step, and drawings come both from what was told "
+        "and from being asked outright", all_steps and said_ok and no_steps and len(mem) > 200 and len(out_) > 200,
         f"{len(mem):,} drawn from what was told, {len(out_):,} asked outright, of {len(sp):,} turns")
     lens = sorted({len(strokes(p)) for p in PICTURES})
     said = lambda p: [word(p, 0), word(p, 1), word(p, 2)]  # noqa: E731
@@ -343,7 +366,7 @@ def check():
     held_said = [_said(said(p)) for p in HELD]
     in_practice = sum(text_p.count(w) for w in held_said)
     in_test = sum(text.count(w) for w in held_said)
-    drew_p = {text_p[a:b - 1] for a, b, *_ in sp_p[sp_p[:, 3] == TURNS.index("draw")]}
+    drew_p = {steps_of(text_p[a:b - 1]) for a, b, *_ in sp_p[sp_p[:, 3] == TURNS.index("draw")]}
     ok_p = not [1 for a, w in reread(whole_p) if a != w]
     one_each = len({(p[0], p[2]) for p in HELD}) == 16 and all(len({q[0] for q in HELD if q[1] == k}) == 2
                                                                and len({q[2] for q in HELD if q[1] == k}) == 2 for k in range(8))
@@ -408,8 +431,8 @@ def main():
     for sess in text.split("\n\n")[:a.sessions]:
         for q, ans in re.findall(r"Q: (.*)\nA: (.*)", sess):
             print(f"Q: {q}\nA: {ans}")
-            if ans and set(ans) <= set(STEPS):
-                print("\n".join("        " + row for row in sketch(ans)))
+            if steps_of(ans):
+                print("\n".join("        " + row for row in sketch(steps_of(ans))))
         print()
 
 

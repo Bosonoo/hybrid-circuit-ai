@@ -1,0 +1,101 @@
+PASS MARKS FOR V1.1'S FOURTH PILOT: SAYING ITS PICTURE FIRST, CAN IT DRAW FROM MEMORY ONE IT NEVER PRACTISED?
+Written by Claude (an AI assistant made by Anthropic) at 4:51 am Sydney time on 16 December 2026 (17:51 UTC on
+15 December), before any run of sets pilot4_w3 and pilot4_w3_cfb. Scripts: desk_world3.py (the text:
+desk_world2.py's generator with one switch on; both selftests of nine items passed on my own machine, and with the
+switch off desk_world2.py's text is unchanged to the character), circuit_v1_long.py (picture world 3; selftest of
+eight items passed on my own machine at 17:44 UTC, the eighth with a set of world 3 run end to end),
+circuit_v1_chat.py (five items, 17:45 UTC), circuit_v1_heldback_look.py (two items), vast_v1_pilot4_16_dec.sh.
+
+WHY
+Pilot 2 (pass_marks_v1_pilot2.txt, NOTE 3) taught v1's kind of network the wider picture world at a million numbers.
+Three things came out of it.
+  Named in the request, a never-practised picture is drawn right 59.23, 46.35 and 32.62 times in 100 (the old
+  world: 14.55, 0.00, 11.74).
+  From memory ("Draw my picture."), 3.23, 2.42 and 2.42 times in 100.
+  In words, memory already holds the picture in parts: after "Make it big." the whole picture is said right as
+  often when the result is a never-practised picture (62.60, 62.60, 64.89) as when it is a practised one (65.12,
+  67.56, 71.40).
+So the parts are in memory and the drawing from memory does not use them. It seems to be learned as a thing of its
+own, picture by picture, beside the drawing of a named picture; and at this length it is not learned well even for
+practised pictures (39.62, 31.87, 38.38 from memory, against 98.53 to 99.87 named).
+
+THE CHANGE (desk_world3.py)
+One kind of reply changes. Asked to draw its picture from memory, the network says the picture and then draws it,
+on one line:
+    Q: Draw my picture.
+    A: Your picture is a big left square going right: 666666888888444444222222
+Saying the picture is what memory can already do in parts. Drawing a picture whose words have just gone by is what
+the named request already does: there the words are read, here they are the network's own, and it reads what it
+says. Everything else is desk_world2.py's text to the character: the same four sizes, changes of one word,
+questions about one word, the same sixteen held-back pictures, the same talk.
+What it costs: such a reply is 58 characters on average where it was 12 (line end counted), and a pen has to take
+the steps after the colon (circuit_v1_long.pen_steps). In the tests such a reply is right only if its words and
+its steps are both right to the character, which is stricter than before.
+The fixed test text of fresh sessions then holds 906 drawings from memory, 784 of practised pictures and 122 of
+held-back ones (desk_world2.py's: 924, 800 and 124), and 1,703 drawings of a named picture, 228 of held-back ones
+(1,733 and 233). Counted at about 17:48 UTC, with no network.
+
+WHAT RUNS
+On the second rented machine's card, when pilot 3 has ended there:
+  set pilot4_w3: arm CF, seeds 1, 2, 3, on desk_world3.py's text: about a million trained numbers, 6,000 updates of
+  64 readers x 256 characters, rates 0.125 and 0.00032. These are pilot 2's three runs on the wider world
+  (pilot2_w2) with the text changed and nothing else, and are read against them seed for seed.
+  set pilot4_w3_cfb: the same with arm CFB at CL7's revision's rates (the loop's and the reset line's numbers at
+  0.002), only if pilot 3's rule picks CFB (pass_marks_v1_pilot3.txt); read against pilot 3's runs on the wider
+  world (pilot3_w2) seed for seed.
+
+THE MARKS (fresh sessions of 6-20 turns, from rest; every seed is seeds 1, 2 and 3; a mean is over the three)
+  V0  The test is sound: questions about things told from rest and carried on agree within 10 points.
+  S1  FROM MEMORY IT DRAWS WHAT IT PRACTISED, BETTER THAN BEFORE. "Draw my picture." for practised pictures, words
+      and steps right: on every seed at or above the same seed's figure without the change (pilot2_w2, steps
+      alone: 39.62, 31.87, 38.38), and 10 points or more above on the mean (36.62).
+  S2  AND IT PUTS A PICTURE TOGETHER FROM MEMORY. "Draw my picture." for held-back pictures, words and steps
+      right: 8% or more on every seed and 15% or more on the mean (pilot2_w2: 3.23, 2.42, 2.42; mean 2.69).
+  S3  NOTHING ELSE PAYS. The five talk threads' mean is within 4 points of pilot2_w2's (75.22) or above; practised
+      pictures named in the request are 95% or more on every seed; the mean of held-back pictures named in the
+      request is no more than 10 points below pilot2_w2's (46.07).
+For set pilot4_w3_cfb, if it is run, the same four lines are read with pilot3_w2's figures in pilot2_w2's place.
+Reported beside the marks, not marks: for the sixteen held-back pictures and their practised neighbours, how often
+the words said first are right and how often the steps are those of the words said (circuit_v1_heldback_look.py:
+a look, 48 requests each way); the drawing again after a correction and after a change of one word; every thread;
+"I don't know."; sessions of 30-48 turns; bits a character.
+
+THE RULE FOR V1.1'S FULL-SIZE RUN (written now; where it gives an answer it takes the place of the text half of
+pilot 3's rule, and where it gives none that rule stands as written)
+  The arm pilot 3's rule picks is read first. If V0, S1, S2 and S3 hold for its set here, the full-size run is
+  that arm on desk_world3.py's text. If the arm picked is CFB and they do not hold for it but do for CF's set,
+  the full-size run is CF on desk_world3.py's text.
+  Otherwise no full-size run is started on this text by itself.
+  The full-size run gets its own pass marks first (v1's bar, with a drawing from memory right only if its words
+  and its steps are), a timing run in its own shape, and stays inside the second machine's ceiling of USD 20.
+  One full-size run fits that ceiling. If it has started on this text when pilot 2's revision ends on the first
+  machine, the revision's result is reported and starts nothing.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+Pilot 2's two digests, whole (its NOTE 3). CL7's digests, v1's, and CL5's (read at 17:43 UTC). Of pilot 3, which is
+running: its six quick lines at update 2,000 of 6,000 (questions about things told on a few practice readers, 68.87
+to 74.17), nothing else. Of the look at pilot 2's networks, started at 17:49 UTC: nothing yet. On desk_world3.py's
+text: only the toy run in the selftest (about 120,000 numbers, 200 updates), which shows that the steps run and
+nothing else.
+
+WHAT I EXPECT (my chance that the line holds)
+  V0 90%.  S1 65%.  S2 55%.  S3 70%.  All four: 40%.
+My guesses for the means: practised pictures from memory 62% (the words are right about two times in three at this
+length and the steps of a practised picture just said nearly always); held-back pictures from memory 25% (the
+words right about as often, the steps of a never-practised picture just said four or five times in ten, as when
+it is named); the talk threads' mean 75%.
+Where I may be wrong: the words and the colon push the steps 46 characters on, and the network may still key its
+steps to what is in memory and not to what it has just said, which practice cannot tell apart for the pictures it
+shows; or the longer reply may cost the picture thread more than it gives. The look at the words said and the
+steps drawn will tell which.
+
+WHAT FOLLOWS (decided now)
+1. The rule above.
+2. No revision of this pilot. If S2 fails, the look says which half failed (the words from memory, or the steps
+   after the words), and the next text is built on that.
+3. Whatever the result, the networks are kept on the machine and can be typed to through circuit_v1_chat.py
+   (--set pilot4_w3 --arm CF --seed 1), which shows the line the steps make.
+
+COST
+The machine costs USD 0.501 an hour. Three runs side by side: about 35 minutes; with the three CFB runs beside
+them about 75 minutes. USD 0.30 to 0.65.

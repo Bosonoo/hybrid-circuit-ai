@@ -136,3 +136,60 @@ runs. The launcher runs three at a time, or fewer if the card would not hold thr
 second group follows. The marked runs are 54,000 updates and the pilot 3,600 or more. At the 4.1 updates a second
 that three cascade runs make on this card, that is about four hours and about 55 US cents at USD 0.138 an hour;
 the clumps add arithmetic, so I expect somewhat more. The selftest's timing will say.
+
+NOTE 1 (4:46 am Sydney time on 16 December, 17:46 UTC on 15 December): THE RESULT. NO CLUMP HELPS THE CASCADE HERE
+The script on the first rented machine ran the selftest on the card at 13:22:19 UTC on 15 December, the pilot from
+13:22:51 and the nine marked runs from 13:47:34 to 17:38 UTC, three at a time (0.29 to 0.63 s an update). The
+digest was copied out at 17:43 UTC (results/circuit_lang5/digest.txt, 13,397 bytes, sha256
+3d8750dc8019c634b0d6c4460bbcc030973edb9f41fe3ccfbc93d6d4a92e60c3, checked) and the marks worked out again from
+its table; they agree with the script's own lines.
+The pilot chose each clump's own rate inside the rates it tried, none at an end: CA 0.005 (of 0.002, 0.005,
+0.0125), CT 0.002 (of 0.0008, 0.002, 0.005), CM 0.0008 (of 0.00032, 0.0008, 0.002, 0.005).
+Seeds 1, 2, 3; fresh sessions from rest unless said.
+                                  C (no clump)          CA (lookup cells)     CT (transformer)      CM (plain network)
+  questions about things told     56.14 55.85 53.95     54.13 50.94 51.68     55.38 51.15 50.66     53.66 52.11 54.83
+    their mean                    55.31                 52.25                 52.40                 53.53
+  "I don't know."                 84.53 83.06 82.44     76.69 82.81 72.36     82.07 78.78 77.12     83.21 79.64 78.54
+  long sessions, things told      41.63 41.18 40.52     40.40 38.17 38.70     41.08 38.83 38.91     40.33 38.18 40.16
+  the facts thread                61.45 61.24 56.51     59.80 56.05 56.47     57.17 49.32 54.96     56.44 55.03 56.33
+  told 11 or more turns back      25.00 26.67 21.11     20.56 20.00 21.67     18.89 18.89 23.33     21.67 23.89 25.00
+  bits a character                .1645 .1693 .1683     .1715 .1733 .1735     .1675 .1704 .1699     .1683 .1726 .1698
+  V0  PASSES for CA, CT and CM (from rest and carried on differ by 0.04 at most).
+  A1  FAILS: CA is 2.01, 4.91 and 2.27 points BELOW C where 5 above was asked.
+  T1  FAILS: CT is 0.76, 4.70 and 3.29 below C.
+  D1  FAILS: CM is 2.48 and 3.74 below C and 0.88 above.
+  A2  FAILS: CA against CM is +0.47, -1.17 and -3.15.
+  T2  FAILS: CT against CM is +1.72, -0.96 and -4.17.
+  A3  PASSES, for the dull reason given above: no arm moved up from C, so CA is within 5 points of CT (-1.25,
+      -0.21, +1.02).
+  F1  FAILS: on the facts thread CA is 1.65, 5.19 and 0.04 below C.
+  B1  PASSES for CA, CT and CM: their bits a character are 0.001 to 0.007 above C's, inside the 0.02 allowed.
+MY CHANCES AGAINST WHAT HAPPENED: V0 85% each (held). A1 20%, T1 25%, D1 15%, A2 12%, T2 15%, F1 25% (all missed).
+A3 65% (held). B1 70, 65 and 65% (held). My guesses of the means were C 55, CA 56, CT 57 and CM 55; they came out
+55.31, 52.25, 52.40 and 53.53. I expected no gain and got a small loss.
+WHAT IT SHOWS
+  A clump that keeps nothing does not help this cascade at this size, whichever way it is built. Each was paid for
+  by making the layers narrower (175 cells a layer down to 151 or 155), and the cells given up were worth more
+  than the clump bought: two to three points on the mean, and below C on eight of the nine runs.
+  The lookup cells did learn to look up. After practice each head puts 90 to 94% of its reading on one slot and
+  nothing on the link to the middle of the rails. So the part works as built. What it can find among the voltages
+  layers 1 and 2 hold on this beat is not what the replies were missing.
+  What they miss is a thing held over turns. A thing told 11 or more turns back is said right 21 to 27 times in
+  100 by C and 19 to 25 by the arms with a clump. A part that keeps nothing cannot change that, as I wrote above.
+  The test beside this one shows it from the other side. CL6's links that remember cost about the same (154 cells
+  a layer; 53,512 numbers for the bank) and took the same cascade from 55.31 to 79.49 on the same questions
+  (pass_marks_cl6_link_memory.txt, NOTE 2). For the same price, a part that remembers gains 24 points and a part
+  that only computes loses two or three.
+  Where CA loses most is the place thread (54.23, 37.64 and 48.23 against C's 59.15, 57.39 and 58.17), and seed 2
+  is where every arm with a clump is furthest below C. With three seeds I read no more into one thread.
+WHAT FOLLOWS, by the rules above
+  Rule 4 (none of A1, T1 and D1 passes): at a million numbers and on this text a clump does not earn the numbers
+  it costs. Rules 1, 2 and 3 do not apply. No clump goes into v1.1.
+  Rule 7: the loop version (a clump whose values also go back into layers 1 and 2) is not built unless the owner
+  asks for it.
+  What this does not settle, as rule 4 says: real text, where there is far more to look up than in this small
+  world. If the model is taken to real text, a clump is worth one test there, and the lookup cells are the form
+  to try first: they are circuit parts, and here they kept up with the transformer.
+  The owner's question of 12:57 pm on 15 December, answered in plain words: yes, with a clump it is still one
+  continuous model; no, it did not help here. His other idea, links that remember, is the one that did.
+COST: four and a quarter hours of the first machine at USD 0.138 an hour, about USD 0.59.

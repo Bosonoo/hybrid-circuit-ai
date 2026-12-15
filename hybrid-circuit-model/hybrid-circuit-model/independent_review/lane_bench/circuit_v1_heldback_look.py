@@ -13,7 +13,9 @@ picture is a big line going up." then "Draw my picture."), and what comes back i
   other steps    pen steps that are no picture of that world
   not steps      a reply that is not a drawing
 The same is done for as many practised pictures that differ from the held-back ones in size alone, as a check
-that the sorting calls a right drawing right. A set's own picture world is used (circuit_v1_long.world_of).
+that the sorting calls a right drawing right. A set's own picture world is used (circuit_v1_long.world_of). In
+picture world 3 a drawing from memory says the picture first: its steps are sorted as above, and beside them it
+is noted whether the words said were the picture's own and whether the steps are those of the words said.
 
 usage (from lane_bench/; the networks must be where circuit_v1.net_path looks):
   python -I -B -u circuit_v1_heldback_look.py check
@@ -51,13 +53,23 @@ def sibling(p):
     return next(q for q in (((p[0] + i) % n, p[1], p[2]) for i in range(1, n)) if q not in dw.HELD)
 
 
+def steps_in(reply):
+    """The pen steps of a reply and the words before them: ("", steps) for a plain drawing, (words, steps) where
+    the picture is said first (picture world 3), ("", "") where there are no steps."""
+    head, sep, tail = (reply or "").rpartition(": ")
+    if tail and set(tail) <= set(dw.STEPS):
+        return (head if sep else ""), tail
+    return "", ""
+
+
 def sort_reply(p, reply):
-    """Which of KINDS the reply to a request for picture p is; and what it is: for another picture its words and
-    which of the three words differ, for mixed legs their lengths."""
+    """Which of KINDS the steps of the reply to a request for picture p are; and what they are: for another
+    picture its words and which of the three words differ, for mixed legs their lengths."""
     want = dw.strokes(p)
+    reply = steps_in(reply)[1]
     if reply == want:
         return "right", None
-    if not reply or not set(reply) <= set(dw.STEPS):
+    if not reply:
         return "not steps", None
     other = [q for q in dw.PICTURES if dw.strokes(q) == reply]
     if other:
@@ -80,8 +92,13 @@ def look(arm, pictures):
         echo, mem = cl.say(arm, [f"My picture is {w}.", "Draw my picture."])
         for how, reply in (("named", named), ("from memory", mem)):
             kind, what = sort_reply(p, reply)
-            rows.append(dict(picture=w, how=how, want=dw.strokes(p), reply=reply, kind=kind, what=what,
-                             echo_right=echo == f"Okay, your picture is {w}."))
+            said, steps = steps_in(reply)
+            row = dict(picture=w, how=how, want=dw.strokes(p), reply=reply, kind=kind, what=what,
+                       echo_right=echo == f"Okay, your picture is {w}.")
+            if said:                                         # picture world 3, from memory: the words said, then the steps
+                them = [q for q in dw.PICTURES if said == f"Your picture is {dw.words(q)}"]
+                row.update(said_right=said == f"Your picture is {w}", steps_fit_words=bool(them) and dw.strokes(them[0]) == steps)
+            rows.append(row)
     return rows
 
 
@@ -106,7 +123,10 @@ def run(set_, name, seeds):
                 swap = {w: sum(r["kind"] == "other picture" and r["what"]["differ"] == [w] for r in mine) for w in WORDS}
                 print(f"[{set_} {name}_s{seed}] {group}, {how} ({len(mine)}): " + ", ".join(f"{k} {n}" for k, n in tally.items() if n)
                       + ("; another picture differing in one word: " + ", ".join(f"{w} {n}" for w, n in swap.items() if n)
-                         if any(swap.values()) else ""), flush=True)
+                         if any(swap.values()) else "")
+                      + (f"; the words said first were right {sum(r['said_right'] for r in mine if 'said_right' in r)} times and "
+                         f"the steps fitted the words said {sum(r['steps_fit_words'] for r in mine if 'said_right' in r)} times"
+                         if any("said_right" in r for r in mine) else ""), flush=True)
     path = v1.OUT / set_ / "heldback_look.json"
     path.write_text(json.dumps(dict(set=set_, arm=name, world=vl.WORLD, seeds=list(seeds), kinds=KINDS, rows=out), indent=1))
     print(f"written: {path.relative_to(HERE)}")
@@ -135,6 +155,8 @@ def check():
             and sort_reply(p, dw.strokes(other)) == ("other picture", dict(drew=dw.words(other), differ=["shape"])) \
             and sort_reply(p, dw.strokes(far))[0] == "other picture" and "way" in sort_reply(p, dw.strokes(far))[1]["differ"] \
             and sort_reply(p, "62862")[0] == "other steps" \
+            and steps_in(f"Your picture is {dw.words(p)}: {want}") == (f"Your picture is {dw.words(p)}", want) \
+            and sort_reply(p, f"Your picture is {dw.words(p)}: {want}")[0] == "right" and steps_in("Hello!") == ("", "") \
             and sort_reply(p, "I don't know.")[0] == "not steps" and sort_reply(p, "")[0] == "not steps"
         good2 &= all(sibling(q) not in dw.HELD and sibling(q)[1:] == q[1:] and sibling(q)[0] != q[0] for q in dw.HELD) \
             and all("".join(d * n for d, n in legs(dw.strokes(q))) == dw.strokes(q) for q in dw.PICTURES)

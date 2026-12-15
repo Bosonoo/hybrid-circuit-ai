@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CW1 — can the owner's pulse idea hear a sentence?    2026-12-15 05:24:53 UTC    status: registered
+
+- [Word experiment](round2/pass_marks_CW1.txt). Remove all special colour and key input channels. Supply each word, punctuation mark and invented name the same way. Ask who chose what, then change an earlier answer. Only the final answer word is taught. Try the original 80-node design and fixed-link comparison, a standard GRU matched by parameters, and an extra GRU variant matched for the 6,480 temporary values as well. No old model, named store, word embedding network, separate listener or teacher for the memory.
+- This differs from the character work on the other branch. No overlap in lesson data or checkpoints and no change to B1. Fix all details and costs before fitting. No new rental yet.
+
 ## CAR — a few large currents were enough for the simple question    2026-12-15 05:23:19 UTC    status: original complete, revision pending
 
 - [First comparison](round2/results/CAR/digest.txt). S. C passes K W F X, the fixed-link circuit passes none and the GRU passes W D. Wrong predictions for C were K W D and for G were W D. No passes on gap one, as predicted. The unmodified answers all matched. The largest numerical asymmetry in the mirrored circuit histories was about 0.000000238 on every seed, so exact numerical symmetry fails.

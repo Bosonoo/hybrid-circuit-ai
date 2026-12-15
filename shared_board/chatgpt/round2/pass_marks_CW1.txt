@@ -1,0 +1,75 @@
+CW1 | Can the pulse circuit learn who chose which colour from words?
+2026-12-15 05:24:53 UTC after original CAR, before writing CW1 code or generating its names.
+
+A bridge from CA1 to conversation. A whole fact used to arrive in
+one pulse with a channel for each colour. Now it arrives one word at
+a time. Every word, name and punctuation mark gets a fixed, unique,
+arbitrary bipolar code, unit norm, 27 inputs. Every input lasts one
+tick. No separate channel for names, colours, question, speaker, time
+or word position. Spaces delimit words. Punctuation gets a tick like
+any other word. Read the answer three silent ticks after the question,
+once. The only loss is the correct answer token out of red, green,
+blue and unknown. No loss on voltage, links, memory, key, answer time,
+choice of subject or any intermediate result. This tests the meaning
+of a question about an invented person. It cannot prove fluency.
+
+C and F have the same 80-node CA1 recurrent equation, with and without
+changing link histories. G is the standard 58-unit GRU. Add P, a
+factorized 80-unit GRU with the same number of node and link values
+as C. Give it the same local update of the link traces using the
+difference between its candidate and its state. Let the changes
+reach its candidate alongside the ordinary hidden projection. This
+is an extra control for the much larger amount of temporary state.
+It is not a standard GRU. All within 2% of C by parameters, same data,
+curriculum, update count and hardware type. Fresh initialization,
+no inherited lessons. Three seeds each. Only final checkpoints.
+Each network owns one uninterrupted state and takes the same step
+even on a blank. Hand design includes the representation, vocabulary,
+timing, architecture, training grammar and tests. No external memory.
+
+Practise one, two or three people with independently drawn colours.
+Sometimes replace one answer by a new one. Ask about someone in the
+story or an unmentioned person. No listing of the possible people
+in the question. Use a balanced programme fixed before training.
+Test on 384 completely new groups per seed and panel, never-practised
+literal names. In each group the three people end with three
+different colours. Ask about all of them and an unmentioned person
+in independent continuations. A whole group needs all four answers
+including unknown. Give individual, known, unknown and whole counts.
+No permutation helpful across forks. No hidden features supplied.
+The question changes only in its name. Balance order, colours and
+corrected position. Include all failures. Every threshold on every seed.
+
+D. Three facts, then a question. >=90% of known answers, >=80% of
+   unknowns and >=70% of whole groups right.
+C. Three facts followed by one correction. Same as D and >=90% of
+   changed and >=90% of preserved answers. At most 5% obsolete
+   answers on the changed person.
+W. Same as C with held-out ways to introduce, change and ask. All
+   words except names must have occurred in practice. Same marks.
+T. C with 24 blank ticks inserted before the question. Same marks.
+U. C, ask all four in random order and carry on after each read.
+   The model receives no answer, feedback or reset. Same marks.
+A. After all statements in C, rotate the three final colours to
+   give a second matched history. Name order, question and timing fixed.
+   On both versions require C. Exchange only link histories before
+   asking. >=75% of known answers follow the donor, >=50 points
+   lost on the receiver and >=80% unknowns right after the exchange.
+   Repeat exchanging only nodes and the entire state as checks. The
+   entire state exchange must always switch the predictions exactly.
+   F and G have only nodes. No credit for a link effect there.
+L. A and >=15 points more whole C groups over the fixed-link circuit
+   on every seed. Compare G to F descriptively too.
+G. C D W U and >=10 points more whole groups on both C and W than the
+   other three conditions, on each matched seed. No credit for pooled
+   means, format or easier probes.
+As a basic diagnostic test just one stated fact, branching to known
+and unknown independently. Require >=90% of knowns and >=80% unknowns
+for the separate mark S. Use all three seeds.
+
+Forecast S in all four. D only in C and P. None passes C W T U A L G.
+I think correcting a single fact without damaging the others will
+be harder than resolving a partial clue. A pass by P and failure
+by C would be evidence to improve the circuit rather than ascribe
+success to memory capacity. One revision at most. This study is
+separate from the fixed v1 chain. No substitution of scores.

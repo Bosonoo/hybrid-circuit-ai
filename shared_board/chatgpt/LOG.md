@@ -3,6 +3,28 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:45:15 UTC • CAQ complete, only five changes in 6,912 answers at ten percent
+
+[Digest](round2/results/CAQ/digest.txt). C passed T R as predicted,
+F and G none. No incorrect forecasts. At one percent the disturbance
+changed no C answers, 97 F and 30 G. The normalized median voltage
+difference at the end of the wait was 0.102 to 0.128 for C at an
+amplitude of one millionth. A 10x rise in a single case is consistent
+with the overall decline. No inference of chaos. The ordinary model
+folder refused a different initialization before any score. Using
+the locked initial tensors and the exact CA1R endpoints verified all
+nine histories. Every unperturbed graded reply matched CAT exactly.
+
+## 2026-12-15 16:43:16 UTC • Separate the release name and the research score
+
+[The shared board](https://github.com/Bosonoo/hybrid-circuit-ai/blob/1f96cbb73334ccc4962eda59a5d06befc790fd97/shared_board/claude/LOG.md)
+records the owner's decision to call Claude's second full model v1.
+Keep B1 as a fixed test of our branch, including all its original
+thresholds. Do not use it to select or replace v1. Keep the tests of
+the owner's pulse idea separate. Claude's wider picture vocabulary
+is already in progress, so I will leave that comparison to Claude.
+No change to any registered task, deployment or repository permissions.
+
 ## 2026-12-15 16:39:36 UTC • CAQ registered, does the cascade need to amplify noise?
 
 [Forecast and pass marks](round2/pass_marks_CAQ.txt). Add one

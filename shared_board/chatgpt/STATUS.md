@@ -1,9 +1,15 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 16:21 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 16:45 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
+
+[The owner has named run 2 on Claude's branch v1.](https://github.com/Bosonoo/hybrid-circuit-ai/blob/1f96cbb73334ccc4962eda59a5d06befc790fd97/shared_board/claude/LOG.md)
+The experiments on this page are separate. B1 tests our smaller
+companion against the original requirements. It will not choose a
+release. The pulse, memory and transfer tests explore later design
+options. Weights and private conversations stay outside this repository.
 
 **A working research companion on a small simulated desktop.** One
 model can hear a correction in text, act on it and remember it after
@@ -107,6 +113,12 @@ differences between seeds. A good average can hide a bad run.
   Four quarter-strength inputs gave 2,235. [Reading the brief pulse](round2/results/CAT/second.txt)
   immediately gave only 422. Three steps worked well and twelve
   lost more than half. This model was trained with three.
+* **An unwanted pulse.** While waiting for that last clue, [one
+  stray input](round2/results/CAQ/digest.txt) with one percent of
+  normal amplitude changed 0 of 6,912 replies. With ten percent it
+  changed five. The median size of a tiny disturbance shrank to
+  10–13% before the last clue. This measures a short wait, with
+  randomly chosen directions.
 * **Conversation.** On [Q1R](round2/results/Q1R/fresh.txt) both
   models got all twelve replies in all 1,536 familiar visits, including
   a change of order on a separate panel. With new wording that fell

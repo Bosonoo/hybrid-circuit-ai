@@ -13,6 +13,40 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## CAQ • Did a little disturbance take over?
+
+[Full result](round2/results/CAQ/digest.txt) · [Prediction](round2/pass_marks_CAQ.txt)
+
+It usually faded. The circuit was waiting for the second half of a
+question. I slipped one unrelated pulse into the first of twelve
+empty steps. At one percent of normal strength it changed **none**
+of 6,912 individual answers. At ten percent it changed **five**.
+Here are whole triples correct out of 2,304, including initial errors.
+
+| Added once | Circuit | Fixed wires | GRU |
+|---|---:|---:|---:|
+| Nothing | 2,255 | 140 | 319 |
+| 0.0001% | 2,255 | 140 | 319 |
+| 1% | 2,255 | 136 | 312 |
+| 10% | 2,252 | 136 | 317 |
+
+At 0.0001% the median voltage difference fell to 11.0%, 10.2%
+and 12.8% of its initial size by the end of the wait. In one trial
+it grew at least tenfold. A rare disturbance can still get through.
+The circuit passed usefulness and resistance in each run. The
+other two passed neither. No family achieved the growth or changed
+reply marks. All predictions held. The clean double-precision
+answers agreed exactly with the originals in every model.
+
+These are the existing three CA1R runs per design on unpractised
+identifiers, the same fixed code, timing, voltage rule and equipment
+as [before](round2/CASCADE.md). Only the final colour was a target.
+The state is internal. Researchers chose one random sign pattern
+per triple, shared across models. Measurements and extra copies
+cannot affect inference. Nothing here rules out a particularly bad
+noise direction, establishes mathematical chaos or tests long-term
+hardware stability.
+
 ## One correction can change both a reply and a movement
 
 In [Z1R](round2/results/Z1R/digest.txt) one model hears a change to

@@ -1,0 +1,281 @@
+CAQ | Twelve quiet steps between question halves, one disturbance at 0.
+Keys trace 1e-7, tiny 1e-6, small .01, loud .1 in units of a full pulse.
+Columns after name   0 1 3 6 11 12 15 24 48
+At 11 wait ends, at 12 final clue, at 15 ordinary answer.
+Whole out of 768. All other counts out of 2304. Change relative to clean.
+Initial absolute node RMS difference p50 p95. Gain relative to initial.
+Link values absolute RMS differences. Repeated x1.5 at all three intervals.
+Single double compare with original CAT by whole groups at 15.
+
+C1 single 753 double 753 changed replies 0
+clean  whole   0 0 0 0 0 143 753 398 86
+trace  initial 1.199e-08 1.311e-08  repeated 0
+trace  whole   0 0 0 0 0 143 753 398 86
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 0 0 0 1 2
+trace  gain50  1 0.6348 0.2992 0.1395 0.1098 0.1102 0.09533 0.1185 0.1067
+trace  gain95  1 0.7615 0.479 0.3463 0.2405 0.2378 0.1866 0.3011 0.3574
+trace  link50  7.917e-09 6.905e-09 6.696e-09 6.56e-09 6.396e-09 5.93e-09 5.73e-09 5.46e-09 4.847e-09
+trace  link95  9.051e-09 8.128e-09 8.085e-09 7.908e-09 7.707e-09 7.208e-09 6.965e-09 6.651e-09 5.905e-09
+tiny   initial 1.199e-07 1.311e-07  repeated 0
+tiny   whole   0 0 0 0 0 143 753 398 86
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 0 0 0 1 2
+tiny   gain50  1 0.6348 0.2992 0.1395 0.1098 0.1102 0.09533 0.1185 0.1067
+tiny   gain95  1 0.7615 0.479 0.3463 0.2405 0.2378 0.1866 0.3011 0.3574
+tiny   link50  7.917e-08 6.905e-08 6.696e-08 6.56e-08 6.396e-08 5.93e-08 5.73e-08 5.46e-08 4.847e-08
+tiny   link95  9.051e-08 8.128e-08 8.085e-08 7.908e-08 7.707e-08 7.208e-08 6.965e-08 6.651e-08 5.905e-08
+small  initial 0.001199 0.001311  repeated 0
+small  whole   0 0 0 0 0 143 753 397 85
+small  change  22 35 23 5 4 3 0 1 7
+small  x10     0 0 0 0 0 0 0 1 0
+small  gain50  1 0.6347 0.2991 0.1393 0.1092 0.1104 0.09535 0.1183 0.1065
+small  gain95  1 0.7623 0.4792 0.345 0.2383 0.236 0.1851 0.3008 0.3571
+small  link50  0.0007914 0.00069 0.0006704 0.0006561 0.0006406 0.0005946 0.0005728 0.0005465 0.0004846
+small  link95  0.0009033 0.0008122 0.0008086 0.0007914 0.0007715 0.0007196 0.0006979 0.0006657 0.0005906
+loud   initial 0.01192 0.01303  repeated 0
+loud   whole   0 0 0 0 0 135 751 398 94
+loud   change  228 310 127 63 42 33 2 25 60
+loud   x10     0 0 0 0 0 0 0 0 0
+loud   gain50  1 0.639 0.303 0.148 0.1193 0.1204 0.1091 0.134 0.1207
+loud   gain95  1 0.7669 0.4841 0.3492 0.2602 0.2523 0.2122 0.3537 0.4662
+loud   link50  0.008052 0.007321 0.007191 0.007049 0.00687 0.006357 0.006125 0.005843 0.005181
+loud   link95  0.009208 0.008669 0.008612 0.008441 0.008231 0.00768 0.007428 0.007081 0.006279
+C2 single 749 double 749 changed replies 0
+clean  whole   0 0 0 0 0 149 749 352 114
+trace  initial 1.337e-08 1.562e-08  repeated 0
+trace  whole   0 0 0 0 0 149 749 352 114
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 0 0 0 0 2
+trace  gain50  1 0.525 0.2285 0.1144 0.1022 0.102 0.08715 0.1078 0.08984
+trace  gain95  1 0.6533 0.3698 0.2408 0.1983 0.1945 0.1711 0.2923 0.3099
+trace  link50  8.682e-09 7.445e-09 7.138e-09 6.989e-09 6.809e-09 6.138e-09 5.887e-09 5.607e-09 4.976e-09
+trace  link95  9.911e-09 8.612e-09 8.366e-09 8.202e-09 7.994e-09 7.251e-09 6.985e-09 6.677e-09 5.936e-09
+tiny   initial 1.337e-07 1.562e-07  repeated 0
+tiny   whole   0 0 0 0 0 149 749 352 114
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 0 0 0 0 2
+tiny   gain50  1 0.525 0.2285 0.1144 0.1022 0.102 0.08715 0.1078 0.08984
+tiny   gain95  1 0.6533 0.3698 0.2408 0.1983 0.1945 0.1711 0.2923 0.3099
+tiny   link50  8.682e-08 7.445e-08 7.138e-08 6.988e-08 6.809e-08 6.138e-08 5.887e-08 5.607e-08 4.976e-08
+tiny   link95  9.911e-08 8.612e-08 8.366e-08 8.202e-08 7.994e-08 7.251e-08 6.985e-08 6.677e-08 5.936e-08
+small  initial 0.001337 0.001561  repeated 0
+small  whole   0 0 0 0 0 149 749 354 115
+small  change  23 35 10 3 0 2 0 2 5
+small  x10     0 0 0 0 0 0 0 0 2
+small  gain50  1 0.5249 0.2293 0.1145 0.1021 0.1018 0.08692 0.1084 0.08977
+small  gain95  1 0.6547 0.371 0.2409 0.1983 0.1944 0.1714 0.2909 0.3099
+small  link50  0.0008688 0.0007451 0.0007145 0.0006994 0.0006815 0.0006151 0.0005884 0.0005613 0.0004978
+small  link95  0.0009915 0.0008608 0.0008359 0.0008181 0.0007973 0.0007239 0.0006969 0.0006669 0.000592
+loud   initial 0.01329 0.01552  repeated 0
+loud   whole   0 0 0 0 0 153 748 361 107
+loud   change  248 262 93 34 45 21 3 39 64
+loud   x10     0 0 0 0 0 0 0 0 0
+loud   gain50  1 0.5287 0.2337 0.1234 0.1118 0.1109 0.09739 0.1193 0.1009
+loud   gain95  1 0.6603 0.3852 0.2553 0.2164 0.2197 0.2039 0.3317 0.3714
+loud   link50  0.008797 0.007852 0.007611 0.007468 0.007278 0.006578 0.006302 0.006012 0.00533
+loud   link95  0.01011 0.009262 0.009054 0.008893 0.008675 0.007895 0.007609 0.007285 0.006472
+C3 single 753 double 753 changed replies 0
+clean  whole   0 0 0 0 0 130 753 299 94
+trace  initial 1.256e-08 1.383e-08  repeated 0
+trace  whole   0 0 0 0 0 130 753 299 94
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 1 1 0 1 1
+trace  gain50  1 0.5656 0.2771 0.1421 0.1284 0.128 0.1141 0.1399 0.1326
+trace  gain95  1 0.681 0.4464 0.291 0.2397 0.238 0.2265 0.4022 0.552
+trace  link50  8.445e-09 7.259e-09 6.991e-09 6.854e-09 6.682e-09 6.183e-09 5.958e-09 5.683e-09 5.047e-09
+trace  link95  9.628e-09 8.417e-09 8.256e-09 8.096e-09 7.906e-09 7.339e-09 7.073e-09 6.76e-09 6.013e-09
+tiny   initial 1.256e-07 1.383e-07  repeated 0
+tiny   whole   0 0 0 0 0 130 753 299 94
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 1 1 0 1 1
+tiny   gain50  1 0.5656 0.2771 0.1421 0.1284 0.128 0.1141 0.1399 0.1326
+tiny   gain95  1 0.681 0.4464 0.291 0.2397 0.238 0.2265 0.4022 0.552
+tiny   link50  8.445e-08 7.259e-08 6.991e-08 6.854e-08 6.682e-08 6.183e-08 5.958e-08 5.683e-08 5.047e-08
+tiny   link95  9.628e-08 8.417e-08 8.256e-08 8.096e-08 7.906e-08 7.339e-08 7.073e-08 6.76e-08 6.013e-08
+small  initial 0.001256 0.001382  repeated 0
+small  whole   0 0 0 0 0 131 753 299 94
+small  change  21 42 14 2 4 1 0 4 6
+small  x10     0 0 0 0 1 1 1 2 5
+small  gain50  1 0.5664 0.2773 0.1423 0.1282 0.1276 0.1145 0.1405 0.1332
+small  gain95  1 0.6805 0.4463 0.2903 0.2393 0.2411 0.2236 0.405 0.5674
+small  link50  0.0008446 0.0007256 0.0006996 0.000685 0.0006678 0.0006181 0.0005961 0.000569 0.0005048
+small  link95  0.0009626 0.0008415 0.0008238 0.0008116 0.0007912 0.0007336 0.0007079 0.0006763 0.0006026
+loud   initial 0.01249 0.01375  repeated 0
+loud   whole   0 0 0 0 0 132 753 300 95
+loud   change  167 288 100 34 41 26 0 34 86
+loud   x10     0 0 0 0 0 0 0 0 0
+loud   gain50  1 0.5708 0.2813 0.1494 0.1366 0.1376 0.125 0.1528 0.144
+loud   gain95  1 0.6856 0.458 0.294 0.2624 0.2645 0.2436 0.4369 0.7487
+loud   link50  0.008557 0.007684 0.007503 0.007353 0.007174 0.006608 0.006375 0.006084 0.005398
+loud   link95  0.00982 0.009086 0.008945 0.008769 0.008564 0.007925 0.007664 0.007329 0.006507
+F1 single 48 double 48 changed replies 0
+clean  whole   0 0 0 0 0 25 48 18 18
+trace  initial 2e-08 2.7e-08  repeated 0
+trace  whole   0 0 0 0 0 25 48 18 18
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 0 0 0 0 13
+trace  gain50  1 0.4575 0.2948 0.2317 0.1874 0.1812 0.1653 0.1415 0.06838
+trace  gain95  1 0.5359 0.4085 0.5135 0.8516 0.9355 0.9756 1.603 1.823
+tiny   initial 2e-07 2.7e-07  repeated 0
+tiny   whole   0 0 0 0 0 25 48 18 18
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 0 0 0 0 13
+tiny   gain50  1 0.4575 0.2948 0.2317 0.1874 0.1812 0.1653 0.1415 0.06838
+tiny   gain95  1 0.5359 0.4085 0.5135 0.8516 0.9355 0.9756 1.603 1.823
+small  initial 0.002 0.0027  repeated 0
+small  whole   0 0 0 0 0 27 46 19 20
+small  change  48 40 22 38 45 20 45 35 43
+small  x10     0 0 0 0 0 0 0 0 16
+small  gain50  1 0.4569 0.2949 0.2317 0.1872 0.1823 0.1641 0.1407 0.06678
+small  gain95  1 0.5345 0.408 0.5088 0.8472 0.9277 0.9975 1.516 1.865
+loud   initial 0.0199 0.02673  repeated 0
+loud   whole   0 0 0 0 0 24 49 19 19
+loud   change  464 390 403 451 424 185 306 332 316
+loud   x10     0 0 0 0 0 0 0 0 0
+loud   gain50  1 0.4537 0.2939 0.2304 0.1937 0.1875 0.1682 0.148 0.06944
+loud   gain95  1 0.5317 0.4063 0.4946 0.7979 0.8759 0.9645 1.669 2.424
+F2 single 54 double 54 changed replies 0
+clean  whole   0 0 0 0 0 15 54 6 1
+trace  initial 1.791e-08 2.227e-08  repeated 0
+trace  whole   0 0 0 0 0 15 54 6 1
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 0 0 0 0 1
+trace  gain50  1 0.5494 0.4013 0.2842 0.2305 0.2282 0.2031 0.2114 0.187
+trace  gain95  1 0.6478 0.5379 0.4392 0.4758 0.4973 0.462 0.6765 1.316
+tiny   initial 1.791e-07 2.227e-07  repeated 0
+tiny   whole   0 0 0 0 0 15 54 6 1
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 0 0 0 0 1
+tiny   gain50  1 0.5494 0.4013 0.2842 0.2305 0.2282 0.2031 0.2114 0.187
+tiny   gain95  1 0.6478 0.5379 0.4392 0.4758 0.4973 0.462 0.6765 1.316
+small  initial 0.001791 0.002226  repeated 0
+small  whole   0 0 0 0 0 16 55 6 1
+small  change  54 45 47 19 18 12 11 15 34
+small  x10     0 0 0 0 0 0 0 0 2
+small  gain50  1 0.5489 0.4018 0.2846 0.2305 0.2281 0.2033 0.2115 0.1871
+small  gain95  1 0.6468 0.5373 0.4389 0.4779 0.4969 0.4586 0.6826 1.331
+loud   initial 0.01779 0.02209  repeated 0
+loud   whole   0 0 0 0 0 14 51 6 0
+loud   change  397 354 455 350 246 84 185 190 227
+loud   x10     0 0 0 0 0 0 0 0 0
+loud   gain50  1 0.5445 0.3988 0.2859 0.2321 0.2292 0.203 0.21 0.1873
+loud   gain95  1 0.6393 0.5325 0.4328 0.4667 0.4817 0.4557 0.6784 1.485
+F3 single 38 double 38 changed replies 0
+clean  whole   0 0 0 0 0 17 38 8 2
+trace  initial 2.031e-08 2.697e-08  repeated 0
+trace  whole   0 0 0 0 0 17 38 8 2
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 0 0 0 0 12
+trace  gain50  1 0.4651 0.347 0.3406 0.3771 0.3822 0.3662 0.3923 0.2142
+trace  gain95  1 0.5494 0.5332 0.6737 1.007 1.092 1.12 1.728 2.114
+tiny   initial 2.031e-07 2.697e-07  repeated 0
+tiny   whole   0 0 0 0 0 17 38 8 2
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 0 0 0 0 12
+tiny   gain50  1 0.4651 0.347 0.3406 0.3771 0.3822 0.3662 0.3923 0.2142
+tiny   gain95  1 0.5494 0.5332 0.6737 1.007 1.092 1.12 1.728 2.114
+small  initial 0.002031 0.002697  repeated 0
+small  whole   0 0 0 0 0 16 35 9 3
+small  change  51 32 40 46 48 12 41 37 43
+small  x10     0 0 0 0 0 0 0 0 16
+small  gain50  1 0.4651 0.347 0.34 0.3765 0.3844 0.3672 0.3905 0.2135
+small  gain95  1 0.551 0.5345 0.6718 0.9902 1.1 1.131 1.721 2.154
+loud   initial 0.02019 0.02669  repeated 0
+loud   whole   0 0 0 0 0 13 36 8 0
+loud   change  457 343 445 512 444 172 391 386 333
+loud   x10     0 0 0 0 0 0 0 0 0
+loud   gain50  1 0.4623 0.3429 0.3372 0.3728 0.3754 0.3588 0.3983 0.2234
+loud   gain95  1 0.5446 0.5239 0.6447 0.9919 1.066 1.073 1.615 2.97
+G1 single 95 double 95 changed replies 0
+clean  whole   0 0 0 0 0 46 95 15 12
+trace  initial 1.633e-08 3.251e-08  repeated 10
+trace  whole   0 0 0 0 0 46 95 15 12
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 0 0 4 46 152
+trace  gain50  1 0.8562 0.8873 0.9362 1.008 1.026 1.058 1.191 1.45
+trace  gain95  1 1.435 2.228 2.639 3.608 3.807 4.271 6.339 12.72
+tiny   initial 1.633e-07 3.251e-07  repeated 10
+tiny   whole   0 0 0 0 0 46 95 15 12
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 0 0 4 46 152
+tiny   gain50  1 0.8562 0.8873 0.9362 1.008 1.026 1.058 1.191 1.45
+tiny   gain95  1 1.435 2.228 2.639 3.608 3.807 4.271 6.339 12.72
+small  initial 0.001632 0.003251  repeated 10
+small  whole   0 0 0 0 0 44 94 14 12
+small  change  7 19 11 18 6 8 10 19 18
+small  x10     0 0 0 0 0 0 5 47 148
+small  gain50  1 0.8564 0.889 0.9301 1.005 1.033 1.059 1.19 1.462
+small  gain95  1 1.433 2.218 2.626 3.616 3.843 4.271 6.328 12.05
+loud   initial 0.01628 0.03266  repeated 14
+loud   whole   0 0 0 0 0 38 98 11 8
+loud   change  76 120 174 160 142 127 147 149 194
+loud   x10     0 0 0 0 0 0 5 53 143
+loud   gain50  1 0.8581 0.8893 0.9354 1.009 1.034 1.055 1.185 1.473
+loud   gain95  1 1.417 2.175 2.568 3.458 3.637 4.177 6.24 11.84
+G2 single 224 double 224 changed replies 0
+clean  whole   0 0 0 0 0 31 224 42 17
+trace  initial 1.826e-08 4.022e-08  repeated 4
+trace  whole   0 0 0 0 0 31 224 42 17
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 0 0 0 7 32
+trace  gain50  1 0.9503 0.8917 0.7454 0.6396 0.653 0.6646 0.6334 0.4386
+trace  gain95  1 1.624 2.46 2.449 2.361 2.388 2.478 3.114 4.265
+tiny   initial 1.826e-07 4.022e-07  repeated 4
+tiny   whole   0 0 0 0 0 31 224 42 17
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 0 0 0 7 32
+tiny   gain50  1 0.9503 0.8917 0.7454 0.6396 0.653 0.6646 0.6334 0.4386
+tiny   gain95  1 1.624 2.46 2.449 2.361 2.388 2.478 3.114 4.265
+small  initial 0.001826 0.004013  repeated 6
+small  whole   0 0 0 0 0 31 218 42 16
+small  change  8 9 23 9 19 9 15 20 19
+small  x10     0 0 0 0 0 0 0 6 36
+small  gain50  1 0.9497 0.8939 0.7454 0.6392 0.6539 0.6684 0.6302 0.4402
+small  gain95  1 1.626 2.453 2.409 2.386 2.449 2.446 3.147 4.239
+loud   initial 0.01822 0.03992  repeated 2
+loud   whole   0 0 0 0 0 31 219 49 8
+loud   change  74 136 194 117 123 119 128 137 129
+loud   x10     0 0 0 0 0 0 1 4 36
+loud   gain50  1 0.9487 0.891 0.7375 0.63 0.6399 0.6579 0.632 0.4506
+loud   gain95  1 1.621 2.432 2.397 2.472 2.537 2.479 3.207 4.279
+G3 single 0 double 0 changed replies 0
+clean  whole   0 0 0 0 0 2 0 0 0
+trace  initial 6.904e-09 1.35e-08  repeated 0
+trace  whole   0 0 0 0 0 2 0 0 0
+trace  change  0 0 0 0 0 0 0 0 0
+trace  x10     0 0 0 0 0 0 0 0 0
+trace  gain50  1 0.6024 0.473 0.467 0.4911 0.4918 0.5093 0.5491 0.6279
+trace  gain95  1 0.8121 0.757 0.7777 0.8317 0.8426 0.8735 0.9679 1.221
+tiny   initial 6.904e-08 1.35e-07  repeated 0
+tiny   whole   0 0 0 0 0 2 0 0 0
+tiny   change  0 0 0 0 0 0 0 0 0
+tiny   x10     0 0 0 0 0 0 0 0 0
+tiny   gain50  1 0.6024 0.473 0.467 0.4911 0.4918 0.5093 0.5491 0.6279
+tiny   gain95  1 0.8121 0.757 0.7777 0.8317 0.8426 0.8735 0.9679 1.221
+small  initial 0.0006908 0.00135  repeated 0
+small  whole   0 0 0 0 0 2 0 0 0
+small  change  40 21 14 8 5 1 5 2 4
+small  x10     0 0 0 0 0 0 0 0 0
+small  gain50  1 0.6026 0.473 0.4668 0.4906 0.4915 0.5092 0.5485 0.6268
+small  gain95  1 0.8123 0.7574 0.7775 0.8319 0.8425 0.8732 0.9669 1.222
+loud   initial 0.006913 0.01353  repeated 0
+loud   whole   0 0 0 0 0 2 0 0 0
+loud   change  361 179 124 91 61 22 44 58 67
+loud   x10     0 0 0 0 0 0 0 0 0
+loud   gain50  1 0.6032 0.4732 0.4674 0.4901 0.491 0.5077 0.5515 0.6251
+loud   gain95  1 0.8133 0.7597 0.7771 0.8325 0.8399 0.872 0.9651 1.229
+
+A amplified. G repeated. T useful. R resistant. W wild.
+C1  A- G- T+ R+ W-
+C2  A- G- T+ R+ W-
+C3  A- G- T+ R+ W-
+C pass T R
+F1  A- G- T- R- W-
+F2  A- G- T- R- W-
+F3  A- G- T- R- W-
+F pass none
+G1  A- G- T- R- W-
+G2  A- G- T- R- W-
+G3  A- G- T- R- W-
+G pass none

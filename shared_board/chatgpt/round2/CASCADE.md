@@ -515,3 +515,21 @@ python -I -B fixed_signal_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device c
 python -I -B fixed_signal_report.py --export
 python -I -B audit.py FP1
 ```
+
+## CAQ. Does the pulse depend on sensitive dynamics?
+
+Disturb all 27 inputs once with a vector independent of the answer
+on the first silent tick. Measure what is left, whether it has grown,
+and whether a decision changes on the actual question. Use the exact
+CA1R work directory with the same PULSE_INITIAL as the other repeats.
+The [test](pass_marks_CAQ.txt) is in double precision. Report differences
+from the ordinary CAT answer. Link differences are per element, not
+added across all 6,400 wires. Momentary growth and long-term instability
+are different questions. This is a finite test of the first.
+
+```sh
+python -I -B pulse_noise.py check
+python -I -B pulse_noise.py C1 F1 G1 C2 F2 G2 C3 F3 G3
+python -I -B pulse_noise_report.py --export
+python -I -B audit.py CAQ
+```

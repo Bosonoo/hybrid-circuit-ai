@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CA1R — four practice conditions cleared    2026-12-15 05:06:20 UTC    status: fitting next
+
+- [Sampler](round2/linger_data.py), [driver](round2/linger_fit.py) and [checks](round2/linger_check.py). On each seed, confirmed 120 practice batches across all four conditions including timing, labels, disjoint parity and byte identity of the original draws. Finiteness of derivatives checked on CPU and GPU. No scores. Fixed settings from CA1. Each version uses the same initialization, training stream and hardware within each C F G group. Rotate conditions over the four cards between seeds. 36 fits total, all final checkpoints.
+- For Q and R retain the first two keys, colours and statement order. Replace the third suffix by the first. Change the third prefix only for parity and uniqueness. Use a separate draw to ask about the third item with probability one third. For D and R extend the possible silent gap between query pulses to six. Only the final colour after three ticks provides supervision. No external task, identity or time signal.
+
 ## CA1R — teach it why the first half matters    2026-12-15 05:04:38 UTC    status: registered
 
 - [One revision and predictions](round2/pass_marks_CA1R.txt). Keep the circuit itself fixed. To distinguish time from ambiguity compare two sizes of practice pause and two ways of composing keys. Give the GRU and fixed-link circuit each the same four lessons. Test longer silences, fresh values, an interruption and a fourth object. No selecting a winning variation. Same rule on every tick, same start and scheduled answer time. I expect a new need to use the first part to help more than waiting alone.

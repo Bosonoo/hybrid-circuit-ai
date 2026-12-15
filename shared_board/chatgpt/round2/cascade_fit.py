@@ -44,7 +44,7 @@ def feedhash(h, trial):
     h.update(trial.y.tobytes())
 
 
-def fit(name, device="cpu", factory=make, tag="CA1", steps=STEPS):
+def fit(name, device="cpu", factory=make, tag="CA1", steps=STEPS, sampler=practice):
     torch.set_num_threads(1)
     torch.backends.cuda.matmul.allow_tf32 = False
     torch.backends.cudnn.allow_tf32 = False
@@ -61,7 +61,7 @@ def fit(name, device="cpu", factory=make, tag="CA1", steps=STEPS):
         return
     assert not stem.with_suffix(".pt").exists()
     h = hashlib.blake2b(digest_size=12)
-    first = practice(seed, 0)
+    first = sampler(seed, 0)
     state = net.zero(torch.from_numpy(first.x[0]).to(device))
     meta = dict(name=name, tag=tag, started=clock(), batch=BATCH, peak=PEAK,
                 state=sum(s[0].numel() for s in state if s is not None),
@@ -72,7 +72,7 @@ def fit(name, device="cpu", factory=make, tag="CA1", steps=STEPS):
     start = time.perf_counter()
     print(clock(),tag,name,0)
     for i in range(steps):
-        r = practice(seed,i)
+        r = sampler(seed,i)
         feedhash(h,r)
         x = torch.from_numpy(r.x).to(device)
         y = torch.from_numpy(r.y).to(device)

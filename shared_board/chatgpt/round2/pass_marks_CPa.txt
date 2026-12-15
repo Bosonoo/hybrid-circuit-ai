@@ -1,0 +1,35 @@
+CPa | Can a person reproduce the paired cuts and vote measurements locally?
+2026-12-15 19:15:22 UTC after CPB and CPJ. Engineering check only.
+
+Provide a private, read-only local viewer of CP1 on the owner's
+machine. One fixed model at a time. No saved states, system inputs,
+screenshots, networking or training. No other network chooses the
+answer. Re-run the actual forward calculation in the viewer.
+Fit and ability grades unchanged. Codes shown by letter are labels
+for clarity. Use the known truth and path for display only. Mark
+any explorations outside the measured ratios as free experiments.
+
+Try all frozen C F G P models, all three seeds on CPU. On CPB use
+all 96 three-link worlds in both orders, both questions and every
+assignment. Compare all ordinary and clamped choices, both removals
+at every step and current winners to the published records. Require
+the correct source assignments from the input, identical starting
+memory between partners, all finite numbers and unchanged weights.
+On CPJ use all 192 worlds in each of the five panels, including both
+splits. Compare all thirteen official query mixtures with CPJ,
+report exact matches out of every choice. At user-selected
+intermediate amplitudes check normalization and verify the replay
+against a direct model call on the same history. These are arbitrary
+mixtures with no correct target, no new performance marks and no
+claim about the circuit outside the task.
+
+Expect exact winners and answers across devices and require them
+for the engineering check. Report any numerical or graphical issues
+plainly. Allow one implementation repair if needed. Include checks
+of both views on hidden windows at three sizes, exercise controls
+at their boundaries, check drawn text fits. No charged hours or
+downloads for this viewer. All registered training, inputs, controls,
+external choices of timing and history definitions in CP1 CPB CPJ
+remain. In particular the questions on the paths view use wires
+held fixed after the history, except in the ordinary comparison.
+In the mixtures view the entire ordinary model runs.

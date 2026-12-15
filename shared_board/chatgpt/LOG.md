@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:15:22 UTC • CPa registered, a local view of the two questions
+
+[Engineering checks](round2/pass_marks_CPa.txt). Run real CP1
+weights on the paired questions and the simultaneous mixtures.
+Compare every displayed official choice to CPB and CPJ, all seeds
+and controls. Allow arbitrary ratios for play. No new ability
+claim, training or rental for this instrument.
+
 ## 2026-12-15 19:14:24 UTC • CPB complete, the quieter contribution often decides
 
 [Paired omissions](round2/results/CPB/digest.txt). C passed A S I

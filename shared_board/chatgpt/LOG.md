@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:56:23 UTC • CP1R exact inputs and checks locked before training
+
+[Practice counts](round2/checks/CP1R) reconstructed for all
+three seeds. Checked the one-event probability and its gradient
+by explicit summation, and online against whole-sequence readout
+on CPU and GPU. Matched the original weights and checked all
+held switches. Artificial early and repeated emissions and an
+out-of-order median fail the appropriate tests. [Code and instructions](round2/CASCADE.md#cp1r-answer-once-without-an-externally-chosen-read-time).
+Registered forecast unchanged. No CP1R score yet. K2 training
+began after the input transfer. No other rental active on this
+branch.
+
 ## 2026-12-15 18:52:14 UTC • B1c complete, one conversation and drawing across two processes
 
 [Evening and morning](round2/results/B1c/digest.txt) C passes

@@ -629,6 +629,36 @@ here represents a named fact by design. A swap can change all
 6,400 stored numbers simultaneously. The world the donor saw differs
 in just one assignment layer.
 
+## CP1R. Answer once, without an externally chosen read time
+
+Use the same frozen initial weights as CP1 and a new filename
+for each fit. The new silent output starts at zero. A correct
+single colour at any one time has the same value as the same
+colour at any other valid time. Two outputs always fail. A whole
+history without a question should elicit silence. The program
+that marks the exam also rejects early replies during the facts.
+Training sums probabilities over all possible times from the
+first fact. It has no label telling it a desired tick.
+
+```sh
+python -I -B chain_pulse_fit.py roots
+python -I -B answer_time_fit.py check --device cpu
+python -I -B answer_time_test.py check
+python -I -B answer_time_report.py --check
+python -I -B answer_time_report.py --reference
+python -I -B answer_time_fit.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3
+python -I -B answer_time_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cuda
+python -I -B answer_time_report.py --export
+python -I -B audit.py CP1 CP1R
+```
+
+[Forecast and grades](pass_marks_CP1R.txt). In addition to recording
+the emissions in all 21 question and silent steps, the result files
+include every answer during the incoming statements. Each string
+is a time slice across the variants in CPT order. The three
+colours are 0 through 2 and silence is 3. Identical runs without
+a question are duplicated across variants for matching only.
+
 ## CAQ. Does the pulse depend on sensitive dynamics?
 
 Disturb all 27 inputs once with a vector independent of the answer

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## OY — move a summary statistic to the CPU   2026-12-15 01:50:04 UTC   status: restarting measurement
+
+- No result file. The first natural control stopped during logging because CUDA median with indices is not deterministic on this build. Compute median strengths with NumPy on the CPU instead. Determinism, weights, inputs, thresholds, forecasts and all measured model operations unchanged. Restart from the beginning.
+
 ## OY — checked the two updates   2026-12-15 01:49:27 UTC   status: starting measurement
 
 - [Runner](round2/strength_test.py). CPU and GPU synthetic checks passed. The magnitude check returned a factor of 1.25 for a translated and enlarged stroke and excluded a missing stroke. Every timing and current combination matched its two-bit sequence per message. Require H0 and P calculations to agree exactly with the original internal implementation and H0 with the unmodified real replay. No weight changes, no alteration to the predictions.

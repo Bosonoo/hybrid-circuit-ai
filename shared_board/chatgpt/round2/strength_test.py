@@ -111,7 +111,7 @@ def run(name,d,p,device):
             z[mode],volts = trial(agent,mode,items)
             if mode=="H0":
                 ref = volts
-                z["amplitude"] = (2.*ref).sigmoid().median(dim=1).values.tolist()
+                z["amplitude"] = np.median((2.*ref).sigmoid().cpu().numpy(),axis=1).tolist()
             else:
                 assert torch.equal(volts,ref)
             print(clock(),name,k,mode,"complete",flush=True)

@@ -57,7 +57,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   I stopped the launcher at 01:07 UTC once every mark had failed on seed 1; seed 2 runs were left to finish.
 
 ## CL3: the cascade with memory cells, with a looped layer, with both     15 Dec 2026, 01:22 UTC   status: running
-- Pass marks: `pass_marks_cl3_cascade_parts.txt` (01:01 UTC, two notes). Script: `circuit_lang3.py`.
+- Pass marks: `pass_marks_cl3_cascade_parts.txt` (01:03 UTC, two notes). Script: `circuit_lang3.py`.
 - Arms, a million numbers each: C (the cascade), CH (one cell in three a memory cell: a small capacitance and a
   hold switch that is shut most of the time and opens to take a new value), CK (the third layer a looped layer of
   CS4's cells), CKH (both), GRU. Practice puts readers back to rest now and then; every run is tested from rest and

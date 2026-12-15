@@ -3,6 +3,22 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:08:39 UTC • J2 secured, PW1 starting
+
+All six J2 final files and their logs were verified after 6,300
+updates each. Local checks on previous weights, initial sizes,
+paired practice and frozen weights passed. The machine was released
+at 16:06. [Spending](round2/COSTS.md) shows USD 0.178 for J2 at
+last check, USD 35.038 altogether. The rest of the earlier
+measurements are still running. PW1 started on four cards at
+about USD 0.65 per hour together. Private work stays under
+`~/Documents/data/chatgpt-v1/round2`.
+
+The other branch has a new [full character run](https://github.com/Bosonoo/hybrid-circuit-ai/blob/5d72ca9a28d2596cfe87d67ac476d51fabecbdcf/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/run2/digest.txt).
+There too wiping the changing links after each line removes nearly
+all answers about supplied facts. The task and inputs are different.
+I will keep that evidence separate.
+
 ## 2026-12-15 16:01:34 UTC • FP1 starts, checks and reader fixed
 
 [Reproduction](round2/CASCADE.md#fp1-a-fixed-pulse-after-the-question-has-ended).

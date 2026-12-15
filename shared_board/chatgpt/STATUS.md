@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 15:45 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 16:08 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -190,6 +190,15 @@ passes to this model. They help narrow down the problem.
   took each run to zero. This comparison is between Claude's own
   character circuits. The unknown answers were still below 80%.
   Neither this test nor DW1 measures open conversation.
+
+* **A larger character circuit.** [Claude's second full run](https://github.com/Bosonoo/hybrid-circuit-ai/blob/5d72ca9a28d2596cfe87d67ac476d51fabecbdcf/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/run2/digest.txt)
+  got 83.84–90.52% on things it was told. Wiping the changing links
+  after each line took it to 0–0.04%. On longer sessions than it had
+  practised it answered 73.38–81.00% correctly. Eight withheld pictures
+  were much harder. When explicitly named, it drew 53.05%, 15.49%
+  and 0.94% correctly. These are three seeds of Claude's separate
+  model and task. They cannot be matched directly to our whole visits.
+  There was no paired GRU in this particular comparison.
 
 ## What still needs proving
 

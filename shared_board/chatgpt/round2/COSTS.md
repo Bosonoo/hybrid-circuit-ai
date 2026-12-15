@@ -35,11 +35,11 @@ branch only. The owner's limit is US$50. No model files on Git.
 | DW1 | 0.223 | 0.020 | 0.001 | 0.244 |
 | Z1R and Z1Ru | 5.161 | 0.233 | 0.003 | 5.397 |
 | DW1R unused start | 0 | 0.004 | 0 | 0.004 |
-| DW1R revised | 2.522 | 0.233 | 0.001 | 2.756 |
-| J2 | 0.004 | 0.001 | 0 | 0.005 |
+| DW1R revised | 2.526 | 0.233 | 0.001 | 2.760 |
+| J2 | 0.159 | 0.015 | 0.004 | 0.178 |
 
-**Round two total USD 34.861** as checked at 2026-12-15 15:37:20 UTC.
-All machines before J2 released. J2 starting on two cards.
+**Round two total USD 35.038** as checked at 2026-12-15 16:06:40 UTC.
+J2 released. PW1 starting.
 
 **Monitoring interruption, 15 December UTC.** CW1 completed around 09:11
 and Z1R around 09:35. I left those machines allocated until 15:13

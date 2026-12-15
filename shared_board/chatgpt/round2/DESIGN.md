@@ -77,11 +77,12 @@ the name of the test are withheld at ordinary inference. The deliberate
 exchange, erasure and teacher interventions in the reports are separate
 branches of the experiment.
 
-## From Q1R to the planned desktop model
+## From Q1R to the combined desktop model
 
 The later model adds connections to the same event update. Here is how
-the proposed **J2** version fits together. Its performance is subject
-to the full acceptance tests.
+[J2 and J2R](CANDIDATE.md) fit together. The pressure revision
+changes the training examples and objective. The inference rule and
+number of state values are unchanged.
 
 * [Relative shapes](spatial_model.py) can change the program, the words
   and the existing picture page. No second page is kept.
@@ -105,7 +106,7 @@ to the full acceptance tests.
   activity rule is designed. After sleep the sums and active memories
   are cleared.
 
-With the original J2 specification and the extra activity, C has
+With the J2R hand and the extra activity sums, C has
 5,146,778 parameters and 140,564 state values. G has 5,126,892 and
 140,412. [Verify the dimensions](candidate_state_map.py) with
 `python -I -B candidate_state_map.py`. This counts 19 fields in one

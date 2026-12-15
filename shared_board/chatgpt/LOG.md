@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:37:37 UTC • B1 procedure and state checks before packaging
+
+[Reproduction procedure](round2/CANDIDATE.md). Added the sequence
+from Z1R to the final grade, including the source and prompt locks.
+The dimension check now compares against both pressure versions
+and the package records whenever present. Instantiating the two
+designs gave 5,146,778 parameters and 140,564 live numbers for C,
+5,126,892 and 140,412 for G. All three seeds agree. No difference
+in the 116 source fingerprints after adding the checks. J2R fits
+are finishing. No assertion about their scores yet.
+
 ## 2026-12-15 17:34:00 UTC • B1f preflight while J2R is still training
 
 [Checks](round2/candidate_seal.py). The package and test scripts

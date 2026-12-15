@@ -6,7 +6,7 @@ answer before and after a drawing. The most informative errors are often
 different on those two turns.
 
 [Plain results](../RESULTS.md) · [Research log with clock times](../LOG.md) ·
-[Skills over time](HISTORY.md) · [Final requirements](pass_marks_B1.txt) · [Public results](results/)
+[Skills over time](HISTORY.md) · [Final requirements](pass_marks_B1.txt) · [Final test recipe](CANDIDATE.md) · [Public results](results/)
 
 ## Choose one experiment
 

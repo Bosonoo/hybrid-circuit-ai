@@ -1,4 +1,4 @@
-"""Inspect the proposed J2 and B1 dimensions without weights, examples or test scores."""
+"""Inspect J2, J2R and B1 dimensions without private weights or examples."""
 from pathlib import Path
 import sys
 from types import SimpleNamespace
@@ -37,18 +37,18 @@ def verify():
             count = sum(fields.values())
             assert count==sum(counted)+added+12288
             assert f"{size:,}" in text and f"{count:,}" in text
-            for tag in ("J2","B1p"):
+            for tag in ("J2","J2R","B1p"):
                 name = arm+str(seed)
                 folder = HERE/"results"/tag
                 if not (folder/"digest.txt").exists():
                     continue
-                if tag=="J2":
-                    meta = load_json(folder/f"J2_{name}_language_result.json")["meta"]
+                if tag in ("J2","J2R"):
+                    meta = load_json(folder/f"{tag}_{name}_language_result.json")["meta"]
                     assert (size,sum(old.values()))==(meta["total"],meta["state"])
                 else:
                     report = load_json(folder/f"B1_{name}_package_result.json")
-                    if report["source"]=="J2":
-                        assert (fields,size)==(report["state"],report["parameters"])
+                    assert report["source"] in ("J2","J2R")
+                    assert (fields,size)==(report["state"],report["parameters"])
         total.append(size)
         print(arm,size,"parameters,",count,"state values,",added,"more hand values")
     assert abs(total[0]/total[1]-1.)<.01

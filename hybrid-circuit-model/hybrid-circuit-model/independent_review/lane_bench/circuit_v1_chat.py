@@ -1,7 +1,7 @@
 """Type to v1 and watch it draw (15 December 2026). Written by Claude (an AI assistant made by Anthropic).
 
-circuit_chat.py for a network of circuit_v1.py or circuit_v1_long.py: one that has read desk_world.py's text, so it
-talks as the others do and also draws. A line typed is read one character a beat; the reply is the circuit's own
+circuit_chat.py for a network of circuit_v1.py or circuit_v1_long.py: one that has read desk_world.py's text (or, for a
+set of picture world 2, desk_world2.py's), so it talks as the others do and also draws. A line typed is read one character a beat; the reply is the circuit's own
 first choice of character, beat after beat, until it ends the line itself. When the reply is pen steps (6 right,
 8 up, 4 left, 2 down) the line they make is shown under it.
 
@@ -14,7 +14,7 @@ usage (from lane_bench/):
   python -I -B -u circuit_v1_chat.py --set run1 --arm CH --seed 1 --place    a run still practising: its last saved place
   python -I -B -u circuit_v1_chat.py --set run1 --rest                       start from rest and forget the saved charges
   python -I -B -u circuit_v1_chat.py say "My picture is a big zigzag going up." "Draw my picture."
-  python -I -B -u circuit_v1_chat.py sheet                                   what it was taught to understand
+  python -I -B -u circuit_v1_chat.py sheet [--set run3]                      what it was taught to understand
   python -I -B -u circuit_v1_chat.py check                                   selftest (a toy network made here)
 While chatting: /new starts a new session, /rest puts every cell back to rest, /sheet, /help, /quit.
 """
@@ -46,6 +46,24 @@ SHEET = cc.SHEET.replace("(talk_world.py)", "(desk_world.py: talk_world.py's sen
                Draw a small right hook going down.   Please draw a big zigzag going up.     (named in the request)
 A drawing is a reply made of pen steps, one a beat: 6 right, 8 up, 4 left, 2 down. This script shows the line.
 Eight of the 64 pictures were never shown in practice: """ + "; ".join(dw.words(p) for p in sorted(dw.HELD)) + ".\n"
+SHEET2 = cc.SHEET.replace("(talk_world.py)", "(desk_world2.py: talk_world.py's sentences and a picture)") + """
+  Pictures     My picture is a small zigzag going left.   I want a big left square going up.
+               sizes: tiny small medium big     ways: right up left down
+               shapes: line, left corner, right corner, left hook, right hook, left square, right square, zigzag
+    change     No, my picture is a big line going down.   Actually, I want a small left hook going right.
+    one word   Make it big.   Make it a zigzag.   Make it go left.          (it says the whole picture as it now is)
+               Make my picture tiny.   Make my picture a line.   Make my picture go up.
+    ask        What is my picture?   Which picture do I want?
+               How big is my picture?   What shape is my picture?   Which way does my picture go?
+    draw       Draw my picture.                                        (the picture it was told, from memory)
+               Draw a medium right hook going down.   Please draw a big zigzag going up.    (named in the request)
+A drawing is a reply made of pen steps, one a beat: 6 right, 8 up, 4 left, 2 down. This script shows the line.
+Sixteen of the 128 pictures were never shown in practice: """ + "; ".join(vl.dw2.words(p) for p in sorted(vl.dw2.HELD)) + ".\n"
+
+
+def sheet():
+    """What the set's network was taught to understand: by its picture world."""
+    return SHEET2 if vl.WORLD == 2 else SHEET
 
 
 def chat_file(set_, name, seed, place):
@@ -53,7 +71,8 @@ def chat_file(set_, name, seed, place):
 
 
 def open_arm(set_, name, seed, place=False):
-    """The network, with the other scripts pointed at desk_world's text, and a line saying what it is."""
+    """The network, with the other scripts pointed at its picture world's text, and a line saying what it is."""
+    vl.use_world(vl.world_of(set_))
     if place:
         ck = torch.load(vl.place_path(set_, name, seed), map_location="cpu", weights_only=False)
         v1.point(ck["numbers"], 256)
@@ -69,7 +88,7 @@ def open_arm(set_, name, seed, place=False):
                 f"{r['fresh']['draw']['outright']}% of pictures named in the request and {r['fresh']['draw']['told']}% of "
                 f"\"Draw my picture.\" right, every character and every pen step its first choice")
     arm.net.eval()
-    cc.tw = dw                                               # circuit_chat's Chat now reads and rereads desk_world's text
+    cc.tw = vl.dw                                            # circuit_chat's Chat now reads and rereads that world's text
     return arm, f"v1 set {set_}, arm {name}, seed {seed} ({arm.numbers:,} trained numbers): {what}."
 
 
@@ -114,7 +133,7 @@ def talk(set_, name, seed, place, rest, lines=None):
         if line == "/help":
             print(cc.HELP)
         elif line == "/sheet":
-            print(SHEET)
+            print(sheet())
         elif line == "/new":
             chat.new()
             print("         (a new session: by what it was taught, nothing told before this holds)")
@@ -160,9 +179,26 @@ def check():
             placed = first == r["sample"][0] and "update 200 of 200" in what2
             typed = cc.strange("Please draw a big zigzag going up.") == [] and cc.strange("Draw 5 lines.") == ["5"]
             v1.unpoint()
+            vl.set_world("toy2", 2)
+            vl.use_world(2)
+            vl.run("toy2", "CH", 1, "cpu", 0.125, 60_000, vl.parse_plan("100x8x64,100x2x256"))
+            r2 = json.loads((v1.OUT / "toy2" / "CH_s1.json").read_text())
+            v1.unpoint()
+            vl.use_world(1)                                  # open_arm finds the set's world by itself
+            armw, whatw = open_arm("toy2", "CH", 1)
+            chatw = cc.Chat(armw, chat_file("toy2", "CH", 1, False), rest=True)
+            gotw = [chatw.say(q) for q in vl.SAMPLE2]
+            wide = vl.WORLD == 2 and [g[0] for g in gotw] == r2["sample"] and [g[1] for g in gotw] == vl.SAMPLE2_WANT \
+                and "Make it big." in sheet() and "Sixteen of the 128" in sheet() and cc.strange("Make it go left.") == []
+            v1.unpoint()
+            vl.use_world(1)
+            arm3, _ = open_arm("toy", "CH", 1)               # and a set of world 1 opens as before, after one of world 2
+            back = vl.WORLD == 1 and cc.Chat(arm3, None).say(v1.SAMPLE[0])[0] == r["sample"][0] and sheet() == SHEET
+            v1.unpoint()
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS, cc.tw = keep
             v1.unpoint()
+            vl.use_world(1)
     tell("1. typed through this script a toy network says what its test's sample session says, and the right replies "
          "(a drawing among them) are worked out without it", same and wants, what[:60])
     tell("2. closed and opened again from its file it carries on mid-session and still says the same", carried)
@@ -170,6 +206,9 @@ def check():
     rows = dw.sketch("666888444222")
     tell("4. pen steps are shown as the line they make, the sheet names the pictures, and a character it has no signal for "
          "is not typed to it", len(rows) >= 3 and "zigzag" in SHEET and "Draw my picture." in SHEET and typed)
+    tell("5. a set of picture world 2 opens with its own world: the replies to changes of one word and to questions about "
+         "one word are worked out without the network, its sample session is said as its test said it, the sheet is "
+         "that world's, and a set of world 1 opens as before afterwards", wide and back)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 
@@ -187,8 +226,9 @@ def main():
     torch.set_num_threads(2)
     if a.cmd == "check":
         sys.exit(0 if check() else 1)
+    vl.use_world(vl.world_of(a.set))
     if a.cmd == "sheet":
-        print(SHEET)
+        print(sheet())
         return
     have = vl.place_path(a.set, a.arm, a.seed) if a.place else v1.net_path(a.set, a.arm, a.seed)
     if not have.exists():

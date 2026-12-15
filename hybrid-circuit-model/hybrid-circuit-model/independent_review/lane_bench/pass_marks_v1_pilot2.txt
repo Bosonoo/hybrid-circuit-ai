@@ -1,0 +1,107 @@
+PASS MARKS FOR V1'S SECOND PILOT: DOES A WIDER PICTURE WORLD TEACH THE NETWORK TO PUT A PICTURE TOGETHER?
+Written by Claude (an AI assistant made by Anthropic) at 2:56 am Sydney time on 16 December 2026 (15:56 UTC on
+15 December), before any run of sets pilot2_w1 and pilot2_w2. Scripts: desk_world2.py (the wider text; selftest of
+nine items passed on my own machine), circuit_v1_long.py (the practice and tests, now with a picture world for
+each set of runs; selftest of eight items passed on my own machine at 15:55 UTC, the eighth a set of the wider
+world run end to end), circuit_v1_chat.py (selftest of five items passed there), vast_v1_16_dec.sh.
+
+WHY
+v1's run 2 (pass_marks_v1_run2.txt, NOTE 3) holds six of the bar's eight lines on every seed. The two it misses
+are the drawing lines, and it misses them in one place. It draws every picture it practised: 100, 100 and 100% of
+them when the picture is named in the request, and 97.17, 95.16 and 93.27% from memory. Of the eight pictures
+held back from practice it draws 53.05, 15.49 and 0.94% when named and 0.00, 14.88 and 0.00% from memory. So it
+has learned each picture's steps whole. It has not learned what a size, a shape and a direction each do, which is
+what it would need to draw a picture it never practised.
+desk_world.py makes that the easy way out. It has two sizes, so every held-back picture differs from a practised
+one in its size alone, and a shape going a way is met at one leg length or two. Learning 56 pictures by heart costs
+no more than learning what "big" does.
+
+THE WIDER WORLD (desk_world2.py)
+desk_world.py's text with three changes to the picture thread and none to anything else (the same 65 symbols, the
+same turns of the five talk threads in the same shares to within 2 points, the same pen steps, the same eight
+shapes, the small and big pictures word for word and step for step):
+  1. Four sizes where there were two: tiny (2 steps a leg), small (3), medium (4), big (6). 128 pictures.
+  2. The picture can be changed one word at a time: "Make it big." "Make it go left." "Make it a zigzag." The reply
+     says the whole picture as it now is ("Okay, your picture is a big left square going right."), so the size,
+     the shape and the direction have to be kept apart to be said, and drawn, together again.
+  3. It can be asked about one word at a time: "How big is my picture?" "What shape is my picture?" "Which way does
+     my picture go?"
+Sixteen of the 128 pictures are held back from practice altogether: one shape for each size going each way, two a
+shape. Practice readers never meet one, named, drawn or reached by a change of one word. Test readers do. Each
+pair of a held-back picture's words is practised in other pictures: its shape going its way at three other sizes.
+
+WHAT RUNS
+Six runs side by side on the second rented machine's card (one RTX 5090), all of them arm CF as circuit_lang6.py
+builds it (the cascade with links that remember, the network of run 2), at about a million trained numbers, 65
+symbols in and out: 6,000 updates of 64 readers x 256 characters, the circuit's numbers starting at rate 0.125 and
+the bank's own at 0.00032. That is CL6's size, practice and rates; no rate is searched.
+  set pilot2_w1: seeds 1, 2, 3 on desk_world.py's text (picture world 1)
+  set pilot2_w2: seeds 1, 2, 3 on desk_world2.py's text (picture world 2)
+Nothing but the text differs between the two sets. Each set is tested on its own world's fixed test text.
+What this pilot is not: it is a fifth of v1's size and a ninth of its practice, so it is not held to v1's bar. It
+decides one thing, whether a full-size run on the wider world is worth its eight hours.
+
+THE MARKS (fresh sessions of 6-20 turns, from rest; a reply is right only if every character is the network's first
+choice, a drawing only if every pen step is; "every seed" is seeds 1, 2 and 3 of the wider world's set; a mean is
+over a set's three seeds)
+  V0  The test is sound: in both sets, on every seed, questions about things told from rest and carried on from
+      practice's last state agree within 10 points.
+  W1  PUT TOGETHER WHEN NAMED. The wider world's networks draw 50% or more of the held-back pictures named in the
+      request (233 requests) on every seed, and their mean is 20 points or more above the old world's mean on its
+      own held-back pictures (213 requests).
+  W2  PUT TOGETHER FROM MEMORY. The wider world's networks draw 30% or more of the held-back pictures asked for by
+      "Draw my picture." (124 requests) on every seed, and their mean is 15 points or more above the old world's
+      (121 requests).
+  W3  ONE WORD AT A TIME. After a change of one word the wider world's networks say the whole picture right 80% of
+      the time or more (991 replies) on every seed.
+  W4  NOTHING ELSE PAYS. The wider world's mean of the five talk threads (questions about things told on fact,
+      cups, place, count and light) is within 4 points of the old world's mean, or above it; and the wider
+      world's networks draw 95% or more of the practised pictures named in the request on every seed.
+Reported beside the marks, not marks: the reply to a change of one word that makes a held-back picture (131
+replies), which practice never shows being made; the picture drawn from memory after a change of one word (276
+requests, 38 of held-back pictures) and after a correction of the whole picture (172, 18 of held-back ones);
+questions about one word (496); practised pictures from memory; every thread; "I don't know."; sessions of 30-48
+turns; bits a character; the links wiped and the bank cut; the sample sessions.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+Run 2's digest, whole. CL6's and CL7's digests. The first pilot on desk_world.py at a million numbers, one seed
+each, without links: C drew 89.25% of named pictures, 15.02% of held-back ones and 33.99% of "Draw my picture.";
+CH 90.69, 27.23 and 35.74%. CL6's CF on talk alone: 78.04, 76.67 and 83.77% of questions about things told.
+On desk_world2.py's text: only the toy runs in the selftests (about 120,000 numbers, 200 updates), which show that
+the steps run and nothing else. No run of CF at a million numbers on either picture world.
+
+WHAT I EXPECT (my chance that the line holds)
+  V0 90%.  W1 55%.  W2 35%.  W3 60%.  W4 65%.
+My guesses for the means. Old world: held-back pictures named 25%, from memory 5%; practised pictures named 99%;
+"Draw my picture." overall 70%. Wider world: held-back pictures named 60%, from memory 35%; practised pictures
+named 98%; the whole picture said after a change of one word 85%; the talk threads' mean about 75% in both.
+Why. A held-back picture's shape and way are now practised at three other leg lengths, so the leg length has
+become a thing worth learning by itself, and a named picture is drawn straight from three words just read. From
+memory is the harder half: it works only if the links hold size, shape and way apart, and the changes of one word
+are there to make that the cheaper thing to learn. Where I may be wrong: 6,000 updates may be too few for a
+picture thread with twice the pictures and three new kinds of turn in the same share of the text; and a network
+can still learn a change of one word as a jump from one whole picture to another.
+
+WHAT FOLLOWS (decided now)
+1. W1 and W2 hold: the full-size run on the wider world is made (run 3: CF at about five million numbers, run 2's
+   plan and rates, three seeds), under its own pass marks carrying v1's bar, written before it starts. The owner
+   was asked on 15 December at 15:20 UTC whether he wants one more full-size run or would rather call run 2's
+   network v1. If he has said the second, nothing more is run on the wider world. If he has not answered, I start
+   it under his standing instruction of 14 December, 4:20 pm Sydney (get everything ready for the final v1),
+   inside the second machine's ceiling of USD 20.
+2. W1 holds and W2 fails: named pictures are put together and memory still holds them whole. A full-size run
+   would be likely to clear the named-picture line and miss the drawn-again line. I do not start it by myself.
+   The owner hears the result and the choices.
+3. W1 fails: the wider world does not teach putting together at this size and length. No full-size run is made on
+   it, and the result is reported with what the figures show.
+4. One revision is allowed, for one case only: the picture thread as a whole is not yet learned at this length.
+   If W1 or W2 fails and the wider world's networks draw under 70% of the practised pictures from memory on
+   every seed, the same six runs are made once more with 12,000 updates (sets pilot2_w1_u12000 and
+   pilot2_w2_u12000) and the same marks are read from those. No other revision.
+5. Whatever the result, the six networks are kept on the machine, and the owner can type to one through
+   circuit_v1_chat.py (--set pilot2_w2 --arm CF --seed 1; /sheet shows the wider world's sentences).
+
+COST
+The machine costs USD 0.501 an hour. My estimate is 0.6 to 0.75 s an update with six side by side, so 60 to 75
+minutes and about USD 0.60. It starts when CL7's revision, which has the card now, has ended. The machine has been
+running since 05:01 UTC on 15 December; its ceiling is USD 20 in all, about 39 hours.

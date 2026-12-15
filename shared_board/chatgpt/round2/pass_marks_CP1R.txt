@@ -1,0 +1,80 @@
+CP1R | Can the circuit decide when its answer has arrived?
+2026-12-15 18:45:20 UTC, after CP1 and CPT, before implementation and before this training.
+Additional CPX interventions on CP1 may be in progress. This decision stands
+irrespective of those outcomes.
+
+One revision to CP1. The agreed training task now asks for exactly
+one colour event, at a time the model chooses. If no question is
+asked it should say nothing. This is a change to the output task,
+not a rescore of CP1. No more revisions. No feedback from the
+answers, clock, attention module, gate in the host or other network.
+The same 27 wires and all three seeds of C F G P. Same within 2%
+parameters and practice per seed. The same 6,480 live values in C
+and P. The first three colours retain their initial readout. Add
+one fourth row for silence, with zero initial coefficients. Use
+the frozen CP1 starts BEFORE training, not its trained answers.
+There is still one step rule. Apply the ordinary four-way readout
+at EVERY step, including while facts arrive. Greedy argmax, no
+selection by a confidence cut or timeout. A duplicate counts as
+failure even when the first answer was right.
+
+Use the exact 18,000 CP1 training worlds, curriculum, sample order,
+optimizer and batch sizes. Keep the original query on 72 of each
+96, chosen independently of the facts. Replace it by zero on the
+other 24. Add a uniform 6 to 12 blank steps after the query time,
+vary by batch. Clear before a new world only. Do not return any
+colour or previous answer. Teach only the final target sequence
+(a single colour or empty sequence) by summing the probabilities of
+all allowed emission times. For a colour, the log likelihood is
+
+sum over all t of log p(blank at t)
++ logsumexp over t of (logit[t,colour] - logit[t,blank]).
+
+For silence use just the first term. No merging consecutive
+emissions. No label for time, length, address or any intermediate
+operation. This explicitly teaches silence, a concession. Measure
+whole trial success, not the maximum probability over all ticks.
+
+Report how often exact sequences at tick twelve remain exact at
+twenty, and all exact sequences with the only emission by twelve.
+New CPT-style banks, salts 381283,381284 and the same three seeds.
+Look from the first event to TWENTY blanks after the question in
+each trial, longer than any practice. Also evaluate with that one
+question replaced by zero. Silence must hold throughout on the
+latter and before the question in both. Fixed presentation schedule
+as in CP1. A lengths 1 through 4. B four assignments deep with
+the same pre-question history asked from each of four distances.
+Each order f r as before. 96 groups, all 4 8 16 32 variants for
+A and all 32 changes per distance for B, all on new odd-parity
+codes. Same inputs and windows in all families. No adaptive retries.
+Report first event time relative to the question, early, omitted,
+wrong or multiple emissions and every choice. The absent-query
+cases with repeated identical histories are controls, not independent
+evidence. Timing summaries include the full distribution of correct
+single events. The human sets the time observation stops, never
+which actual answer to count. This is a small task with hand-coded
+coordinates and word-like addresses, not natural speech.
+
+Marks on all seeds in each direction, separately for each family.
+A1 A2. >=90% exact individual colour sequences and >=60% of all
+worlds right on every switch, >=99% completely silent in the
+absence of a question. A3 A4. >=80% exact individuals, >=25% of
+groups and the same silence condition at the indicated length.
+For each whole group all colour and silence sequences must match.
+T. A1 A2 A3 and the median tick of exact colour emission increases
+by at least one tick for each step from 1 to 2 and 2 to 3. Report
+the rate of complete answers with no changes after twelve as well.
+B. >=80% exact for each remaining length 1,2,3 on the SAME bank,
+>=99% silent on absent questions throughout, and the same increase
+in median time for 1 to 2 and 2 to 3. Report length four too.
+D. B plus >=75% exact at length 4, and at least 10% of the worlds
+with every B variant correct at all four distances.
+H. A1 A2 A3 T and >=10 points more exact individual answers on each
+of A2 and A3 than each of the other three families.
+No pass based on a subset of favourable seeds, lengths or orders.
+
+Prediction C A1 A2 only. I expect the longer waits to create repeats
+or to leave the circuit silent. F G P no marks. I do not expect
+a reliable self-chosen time from these two training lengths alone.
+New fitting estimate USD 0.35 to 1.60 within the agreed cap. Only
+the twelve final fits. This task says nothing about desktop safety.

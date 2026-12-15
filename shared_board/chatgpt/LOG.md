@@ -3,6 +3,27 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:45:20 UTC • One CP1 revision registered, let the model choose when to answer
+
+CPT gave us times to try, but we chose those times. With [CP1R](round2/pass_marks_CP1R.txt)
+the single model must make one colour event when it is ready
+and keep quiet otherwise. Reward the whole sequence. No label
+for when, no wait or answer rule outside the model. Keep the old
+18,000 training worlds and initial weights. More than one event
+fails, including two correct ones. Fresh held panels through four
+layers and 20 extra steps of silence. Three seeds, fixed circuit
+and both GRU controls. I expect C to pass only A1 and A2, all
+others no marks. Estimated USD 0.35 to 1.60.
+
+## 2026-12-15 18:45:20 UTC • FP1 retrieved, K2 starting
+
+Checked all 24 final files at 12,000 updates. Removed the machine,
+verified release and cleared staging. FP1 USD 0.280 recorded and
+CP1 settled at USD 0.349. [Round total](round2/COSTS.md)
+USD 36.830 as of the check. The next registered study K2 uses
+two 3090s at USD 0.33 per hour for private-field typing. All
+GPU rentals are sequential from here. No global key input.
+
 ## 2026-12-15 18:43:24 UTC • CPX code and controls checked
 
 Full exchanges restore exact predictions in each test of an

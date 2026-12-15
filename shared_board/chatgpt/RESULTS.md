@@ -13,6 +13,60 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## One sentence, three names (V2)
+
+“My cat is Kova, my teacher is Nela and my dog is Biko.” The
+starting model could hear each name separately but could never make
+three different new spellings available from that one message.
+We let each word change the same memory through its own connections.
+The comparison got the same number of weights and updates but had
+to use the blended spelling of the whole sentence at each word.
+
+[Complete groups out of 576](round2/results/V2/digest.txt).
+A group needs every question answered with the entire correct reply.
+
+| Test | Circuit | GRU |
+|---|---:|---:|
+| Three in one message with blended spelling | 0 | 0 |
+| Three in one message with per-word changes | 576 | 576 |
+| Three questions without a reset | 576 | 576 |
+| Change two, keep the third | 576 | 576 |
+| Four names, more than in practice | 532 | 531 |
+| New wording of both statements and questions | 253 | 223 |
+
+After we changed the spelling evidence on those new connections
+alone, the circuit followed the changed names 1,502 times in 1,728
+answers. The GRU followed them 1,219 times. Only the circuit cleared
+that particular threshold across the seeds. Neither earned the
+overall advantage.
+
+The separate-message condition is a warning. Both recalled every
+name, but the requested “Okay.” to each statement appeared only 582
+times for the circuit and 84 times for the GRU in 1,728 opportunities.
+Other responses may be acceptable. This is an experiment in the
+larger speaking model, separate from the final B1 series.
+
+## Which paths matter depends on what happened earlier (CAM)
+
+Was it always the same eight? I saved which inputs each node used
+at each step when answering. Replaying those choices but keeping all
+of the circuit's own voltages and connections reproduced every answer.
+Then I changed only the selection. [Results](round2/results/CAM/digest.txt)
+out of 2,304 pairs on the original simple question.
+
+* The circuit's own choices got both answers right **2,280** times.
+* A fixed list of the eight most frequently selected inputs per
+  node got 1,611. I counted all other stories and excluded this one.
+* Following the selection for an unrelated story got 1,580.
+* Using the selection for the **same question with the facts
+  reversed** got only 443. Using its own list in reverse order got 2,186.
+
+The identity of useful connections depends on what the circuit
+remembered. Yet switching the selection alone made only about 44%
+of the initially correct individual answers follow the other story.
+The currents still matter. This is the version where we deliberately
+limited inputs. The unmodified circuit uses all its connections.
+
 ## A handful of strong signals can carry the answer (CAR)
 
 I expected to need more of the circuit than this. When it answered

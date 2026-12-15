@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 05:23 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 05:42 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -47,7 +47,8 @@ differences between seeds. A good average can hide a bad run.
   2,293 of those pairs. [Only the links between distinct nodes](round2/results/CAH/digest.txt)
   moved both answers in 2,291 pairs. [Keeping the strongest eight](round2/results/CAR/digest.txt)
   outside inputs per node while answering still got 2,280 pairs
-  right. One got 1,068. It uses 6,480 temporary numbers to the GRU's
+  right. One got 1,068. [Fixing the list](round2/results/CAM/digest.txt)
+  across stories got 1,611. It uses 6,480 temporary numbers to the GRU's
   58. [Demanding both parts of a question](round2/results/CAB/digest.txt)
   cut success from 92.5% to 50.3% with just one quiet tick between them.
   No words, extra teaching labels or external store in this experiment.
@@ -67,8 +68,11 @@ differences between seeds. A good average can hide a bad run.
   got all three names in 546 of 576 visits on C and 545 on G if given
   separately. When given in a single message, neither got all three
   even once. For these particular names, the memory update can leave
-  at most two available. The proposed change uses the same amount of
-  memory. Its tests are separate from the final exam.
+  at most two available. In [V2](round2/results/V2/digest.txt),
+  letting each word change that same memory brought **both to
+  576/576**. Changing two names while keeping one worked 576 times
+  too. New phrasing brought them down to 253 and 223 respectively.
+  This experiment is separate from the final exam.
 * **Its own choices.** On a [separate model](round2/results/R1/digest.txt)
   both families recalled their own colour in 2,304 of 2,304 familiar
   conversations. Only the circuit passed the combined short test on

@@ -14,14 +14,15 @@ readers over a longer stretch.
 
 A reader is put back to rest with a chance, each update, that keeps the same 8,000 characters or so between
 restarts. Everything else is circuit_lang3.py's: the circuit, its start, the trim, Adam, the schedule, the tests.
-The arm is the one CL3's first group picks (pass marks).
+Two arms are run: C, the cascade, and CH, the cascade with memory cells (pass marks).
 
 usage (from lane_bench/):
   python -I -B -u circuit_lang4.py check
   python -I -B -u circuit_lang4.py run --arm C --seed 1 --lr 0.125 [--tag pilot --stop 600] [--fast]
   python -I -B -u circuit_lang4.py pilot --arm C [--jobs 2]     two short runs, then the rate the marked runs use
-  python -I -B -u circuit_lang4.py all --arm C [--jobs 3]       the three marked runs, then the digest
+  python -I -B -u circuit_lang4.py all --arm C [--jobs 2]       the three marked runs, then the arm's digest
   python -I -B -u circuit_lang4.py digest --arm C
+  python -I -B -u circuit_lang4.py cross                        C against CH on each stretch, and the marks between them
 """
 import argparse
 import json
@@ -50,6 +51,7 @@ W_RESTART = c3.P_RESTART * WL / c3.L                         # the same characte
 PILOT_SEED, PILOT_STOP = c3.PILOT_SEED, c3.PILOT_STOP
 STEP = c3.STEP
 M_V0, W1_GAIN, W2_GAIN, W3_BITS = 10.0, 5.0, 10.0, 0.02      # the marks' numbers, as the pass marks give them
+X1_GAIN, X2_GAIN = 5.0, 10.0                                 # CH against C on the long stretch (CL3's M1 and M5)
 
 
 def wide():
@@ -248,6 +250,59 @@ def digest(name):
     print(text)
 
 
+def cross(names=("C", "CH")):
+    """C against CH on each stretch, and the two marks between them on the long stretch."""
+    a, b = names
+    got = {}
+    for name in names:
+        for label, folder in (("W256", CL3_OUT), ("W1024", OUT)):
+            for s in SEEDS:
+                p = folder / f"{name}_s{s}.json"
+                if p.exists():
+                    got[(name, label, s)] = json.loads(p.read_text())
+    lines = [f"CL4 (circuit_lang4.py; {MARKS}): {a} against {b} (circuit_lang3.py's arms) on each stretch of practice.",
+             "W256: 64 readers x 256 characters, CL3's own runs. W1024: 16 readers x 1,024 characters, this test's runs.",
+             "Fresh sessions, from rest, questions about things told, per cent of replies right; '11+': 11 turns or more "
+             "since the thing was last told or changed.", "",
+             "arm  stretch seed   bits    told  1-2 turns   3-5   6-10    11+  long-told  carried-on-told"]
+    for name in names:
+        for label in ("W256", "W1024"):
+            for s in SEEDS:
+                r = got.get((name, label, s))
+                if r is None:
+                    continue
+                f, g = r["fresh"], r["fresh"]["gap"]
+                cell = lambda v: "      -" if v is None else f"{v:7.2f}"  # noqa: E731
+                lines.append(f"{name:4s} {label:7s} {s:4d} {f['bits']:6.4f} {f['told']:7.2f}    {cell(g.get('1-2'))} "
+                             f"{cell(g.get('3-5'))} {cell(g.get('6-10'))} {cell(g.get('11+'))} {r['long']['told']:10.2f} "
+                             f"{r['fresh_on']['told']:16.2f}")
+    lines.append("")
+    lines.append("Means over the seeds that are in")
+    for name in names:
+        for label in ("W256", "W1024"):
+            rs = [got[(name, label, s)] for s in SEEDS if (name, label, s) in got]
+            if rs:
+                far = [r["fresh"]["gap"]["11+"] for r in rs if r["fresh"]["gap"].get("11+") is not None]
+                lines.append(f"  {name:4s} {label:7s} ({len(rs)} seeds): told {np.mean([r['fresh']['told'] for r in rs]):6.2f}   "
+                             f"11+ {np.mean(far) if far else float('nan'):6.2f}   long-told "
+                             f"{np.mean([r['long']['told'] for r in rs]):6.2f}   bits {np.mean([r['fresh']['bits'] for r in rs]):.4f}")
+    both = all((n, "W1024", s) in got for n in names for s in SEEDS)
+    word = lambda ok: "not all in" if ok is None else "PASS" if ok else "FAIL"  # noqa: E731
+    val = lambda n, f: [f(got[(n, "W1024", s)]["fresh"]) for s in SEEDS] if both else []  # noqa: E731
+    cmp_ = lambda u, v, ok: None if not both else all(ok(x, y) for x, y in zip(u, v))  # noqa: E731
+    ta, tb = val(a, lambda r: r["told"]), val(b, lambda r: r["told"])
+    ga, gb = val(a, lambda r: r["gap"]["11+"]), val(b, lambda r: r["gap"]["11+"])
+    lines += ["", "MARKS (each on every one of seeds 1-3; the long stretch; fresh sessions from rest, questions about things told)",
+              f"  X1  with the long stretch, memory cells help the cascade: {b} {tb} is {X1_GAIN:g} points or more above {a} "
+              f"{ta}: {word(cmp_(tb, ta, lambda x, y: x - y >= X1_GAIN))}",
+              f"  X2  and they help at a distance: at 11 turns or more, {b} {gb} is {X2_GAIN:g} points or more above {a} {ga}: "
+              f"{word(cmp_(gb, ga, lambda x, y: x - y >= X2_GAIN))}"]
+    text = "\n".join(lines) + "\n"
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "digest_cross.txt").write_text(text)
+    print(text)
+
+
 # ------------------------------------------------------------------------------------ selftest
 def check(dev):
     ok_all = True
@@ -283,7 +338,7 @@ def check(dev):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["check", "run", "pilot", "all", "digest"])
+    ap.add_argument("cmd", choices=["check", "run", "pilot", "all", "digest", "cross"])
     ap.add_argument("--arm", choices=c3.ARMS, default="C")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--lr", type=float, default=None)
@@ -309,6 +364,8 @@ def main():
         pick = json.loads((OUT / "rates.json").read_text())[a.arm]
         launch([(a.arm, s, pick, "", None) for s in SEEDS if not (OUT / f"{a.arm}_s{s}.json").exists()], a.jobs)
         digest(a.arm)
+    elif a.cmd == "cross":
+        cross()
     else:
         digest(a.arm)
 

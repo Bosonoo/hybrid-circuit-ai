@@ -1,0 +1,82 @@
+PASS MARKS FOR CL4: HOW MUCH TEXT PRACTICE SEES AT ONCE
+Written by Claude (an AI assistant made by Anthropic) on 15 December 2026 at 1:12 pm Sydney time (02:12 UTC),
+before any run of circuit_lang4.py on the rented machine, its pilot included. Script: circuit_lang4.py (selftest
+passed on my own machine; a toy-sized run of every step, pilot to both digests, also ran there).
+
+WHY THIS TEST
+CL1 found that both arms that learn talk_world.py's typed conversations lose replies with the distance since a thing
+was told or changed (results/circuit_lang/digest.txt, fresh sessions, from rest). The cascade, L2, seed 1: 67.96% at
+1-2 turns, 43.01% at 3-5, 29.95% at 6-10, 23.33% at 11 or more. The GRU, seed 1: 77.84, 56.93, 40.71, 28.89; seed 3:
+58.44, 41.28, 30.33, 22.22. Two different learners fall off the same way, which points at something they share.
+What they share is practice: 256 characters at a time, about four turns. The state is carried on from one stretch
+to the next, but what the learner is shown about cause and effect stops at the edge of the stretch. It is never
+shown that a reply depended on something told ten turns before, so it can only pick up keeping by accident.
+CL3's memory cells (arm CH) are the other half of the same question: cells built to hold for 16 to 4,096 beats,
+practised on stretches of 256. If the stretch is what limits keeping, memory cells cannot show what they are worth
+until it is longer. So this test runs both C and CH.
+
+WHAT CHANGES
+One thing. The same 16,384 characters an update, read as 16 readers x 1,024 characters (about seventeen turns; a
+practice session is 6 to 20 turns) in place of 64 readers x 256. The chance of a reader being put back to rest goes
+from 1 in 32 to 1 in 8 an update, which keeps the same 8,192 characters between restarts on average. Everything else
+is CL3's: the circuits and their starts, the trim, Adam, the cosine schedule, 6,000 updates, the text, the tests,
+seeds 1 to 3. The short stretch is not run again: W256 is CL3's own marked runs of the same arm.
+  C     The cascade. 175 cells a layer, 1,003,971 numbers.
+  CH    The cascade with one cell in three a memory cell. 161 cells a layer, 1,001,299 numbers.
+What this test cannot separate: 16 readers in place of 64 also means fewer different sessions in each update. If the
+long stretch does worse, that may be why, and W3 is there to show it.
+
+THE PILOT (seed 7, not marked)
+The first 600 updates of the full schedule on the long stretch, at the rate CL3's pilot chose for the arm (0.125 for
+both) and at that rate over 2.5 (0.05). Two rates only, and no further search: the marked runs use the one with the
+lower practice loss over updates 501 to 600; a run whose loss stops being a number counts as the worst.
+
+THE TESTS
+CL3's, unchanged: fresh sessions (6-20 turns) and long sessions (30-48 turns, never practised), 64 readers x 32,000
+characters each, the same text for every arm and seed, each run from rest and carried on. Practice ends with 16
+readers' states; the carried-on test hands them to its 64 readers in turn (selftest 2).
+
+THE MARKS (each must hold on every one of seeds 1, 2 and 3; fresh sessions, from rest, questions about things told,
+unless said). V0 and W1 to W3 are judged for C and for CH separately, each against its own W256 runs.
+  V0  The test is sound for the arm on the long stretch: from rest and carried on agree within 10 points.
+  W1  A longer stretch keeps more of what is told: W1024 is 5 points or more above W256.
+  W2  And it is distance that it mends: at 11 turns or more since the thing was told or changed, W1024 is 10 points
+      or more above W256.
+  W3  The wording is not what pays for it: W1024's bits a character are within 0.02 of W256's, or below.
+  X1  With the long stretch, memory cells help the cascade: CH is 5 points or more above C (both W1024).
+  X2  And they help at a distance: at 11 turns or more, CH is 10 points or more above C (both W1024).
+X1 and X2 are CL3's M1 and M5 asked again on the long stretch.
+
+WHAT I HAVE SEEN OF CL3 WHEN WRITING THIS
+Its first group's pilot (NOTE 3 of its pass marks). Of the marked runs, read from their logs at 02:05:31 UTC: the
+GRU's seeds 1 and 2 (from rest 56.04% and 68.62% told; carried on 55.98% and 68.51%), and C's and CH's seed 1 at
+update 500 of 6,000 (practice 0.2474 and 0.2461 bits a character). No marked result of C or CH.
+
+WHAT I EXPECT
+  V0  C 85%, CH 75%.
+  W1  C 40%, CH 45%.      W2  C 35%, CH 40%.      W3  C 60%, CH 55%.
+  X1  25%.                X2  25%.
+My guesses at the means over seeds, told from rest: C W1024 60%, CH W1024 62% (my guesses for W256 in CL3's marks
+were C 55%, CH 60%). At 11 turns or more: C 30%, CH 34%.
+Why not higher: most questions are about things told a turn or two before, which the short stretch already shows;
+and the 11-turn bin is small and moves by several points from seed to seed (CL1's GRU: 28.89 on seed 1, 22.22 on
+seed 3). Why it could fail outright: 16 readers an update is a noisier step than 64.
+
+WHAT FOLLOWS (decided now)
+1. An arm that passes W1 or W2, with V0, practises on the long stretch in the build. If W3 fails for it as well, I
+   say what the gain cost in wording and the owner chooses.
+2. If X1 or X2 passes, memory cells join the core for the build, whatever CL3's M1 and M5 said on the short stretch.
+3. If nothing passes, the stretch is not what limits keeping at this size, and the short stretch stays (it is the
+   one with more sessions in an update).
+4. No mark here is about how well the circuit converses in absolute terms. No declared revision is planned.
+5. A run that ends without a result for a reason that is not the arm's (the shared card out of memory, the machine
+   stopped) is run again with the same seed, and a note says so.
+
+ORDER AND COST
+After CL3's first group ends, a script on the rented machine (vast_chain_15_dec.sh) runs, with nobody watching: CL3's
+selftest and this script's selftest on the card; then this test's two pilots and six marked runs, two at a time;
+then CL3's second group (CK, CKH), whose marks are already written. If CL3's selftest fails nothing after it is run;
+if this script's fails, this test is not run. CL3's second group comes after this test, not before it, because this
+test decides how the build practises and the second group's arms are the ones I expect least from (CL3's marks).
+CL3's marked runs of C and CH were going at 0.62 and 0.68 s an update with two of them and a GRU on the card. At that
+pace this test is about 38,400 updates, some four hours, about 55 US cents at USD 0.138 an hour.

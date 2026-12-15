@@ -195,3 +195,37 @@ behind CL5, waits behind it.
 WHAT I TRY NEXT, UNDER MARKS OF ITS OWN: if memory holds the picture in parts in words, let the network say its
 picture before it draws it from memory, so that drawing from memory becomes drawing a picture just named:
 pass_marks_v1_pilot4.txt.
+
+NOTE 4 (5:04 am Sydney time on 16 December, 18:04 UTC on 15 December): THE LOOK AT THE SIX NETWORKS, AND THE
+REVISION STARTED
+THE LOOK (NOTE 2 promised it; circuit_v1_heldback_look.py on the second machine's processors, ended 17:50:21 UTC;
+results/circuit_v1/pilot2_w1/heldback_look.json and pilot2_w2/heldback_look.json there; each network asked, from
+rest, for each of its world's held-back pictures and for a practised picture beside each; a look, not a mark)
+  Wider world, 16 held-back pictures x 3 seeds = 48 requests each way.
+    Named: 21 right (9, 9 and 3 by seed). Of the 27 wrong, 22 are a practised picture, and 19 of those have the
+    size and the direction asked for and another shape; 2 have another size, 2 mix leg lengths, 1 is no picture.
+    From memory: 4 right (3, 0, 1). 33 are another practised picture (27 of them with another shape alone), 10 the
+    same picture at another size, 1 mixes leg lengths.
+    The practised pictures beside them: 47 of 48 right when named, 33 of 48 from memory.
+  Old world, 8 held-back pictures x 3 seeds = 24 requests each way.
+    Named: 1 right; 20 another practised picture (19 with another shape alone). From memory: 1 right.
+  What the wrong shapes are, read from a listing of 10 of the 27 wrong named pictures (seed 1's seven and three
+  of seed 2's): 4 are the shape asked for with its last leg missing (a hook for a square three times, a corner
+  for a hook); 3 have a later leg turned the other way (a left square for a right one, a hook for a zigzag
+  twice); 3 are other things (a first leg that runs on or stops short, a stray step). In 9 of the 10 the first
+  leg is right and what follows goes wrong.
+  So the wider world's networks do what v1 did, less often: they keep the size and the direction and get the shape
+  wrong, and the shape goes wrong in its later legs. NOTE 2 said what follows from that: the next text has to make
+  the shape's legs a thing practised apart. That is a text of its own, after pilot 4, under its own pass marks.
+THE REVISION (rule 4; NOTE 3). It runs on the first rented machine. CL5's nine runs ended there at 17:38 UTC and I
+stopped my own queue script at 17:35:14 UTC, so CL3's second group did not start. The machine's files were brought
+to commit d68fbd2 (the nine files checked by sha256; circuit_v1_long.py e61c09ea555c, the version pilot 3 runs
+from), and the selftests of desk_world2.py and circuit_v1_long.py passed there at about 18:01 UTC. At 18:01:41 UTC
+the two sets were started one after the other, three runs side by side (12.0 GB of the card's 16):
+  set pilot2_w2_u12000: CF, seeds 1, 2, 3, the wider world, 12,000 updates of 64 x 256, rates 0.125 and 0.00032
+  set pilot2_w1_u12000: the same on the old world, when the first set has ended
+The same marks V0 and W1 to W4 are read from those two digests, the old world's set standing where pilot2_w1
+stood. Nothing else about the runs differs from the first six but the number of updates, the card (an RTX 5060 Ti)
+and three side by side in place of six.
+Pilot 4 (pass_marks_v1_pilot4.txt, written 17:51 UTC) is the test named at the end of NOTE 3. Its rule says what
+happens if the full-size run has already started on its text when this revision ends.

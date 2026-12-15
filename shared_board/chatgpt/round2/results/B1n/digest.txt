@@ -1,0 +1,50 @@
+B1n | Morning recall in the final packages. All values except last four columns are counts.
+First morning familiar, exact whole, bare and live /64. Corrected and stale /24. Held /128.
+Second morning all four /32 kept, /32 changed. Then first two /16 each. Full /64 exact. Held /128.
+M2, T1 and override change in points. Error in bits per character. Compared with final day zero.
+Owner groups in order day, N2f, N2Rn and unseen B1new. Full recall requires every panel.
+Run set      fam full bare live cor old held   kept new   k2 e2  full held      M2       T1    error override
+C1  day     60  60   0  60  24   0  74    28  29  15  14  57  73    -0.2137  +0.8547  +0.0000  +0.0000
+C1  N2f     60  60   0  60  23   0  74    27  30  12  15  57  73    +0.0000  +0.3205  -0.0000  +0.0000
+C1  N2Rn    59  59   0  60  21   0  74    22  28  13  14  50  65    +0.0000  +0.0000  +0.0000  +0.0000
+C1  B1new   60  60   0  59  24   0  76    24  30  14  14  54  66    -0.1068  -0.2137  +0.0000  +0.0000
+G1  day     61  61   0  64  23   0 102    25  30  10  15  55  96    -0.1068  -2.0299  +0.0003  +0.1465
+G1  N2f     61  61   0  63  23   0 102    22  30  12  14  52  97    +0.0000  -1.3889  +0.0005  +0.0977
+G1  N2Rn    60  60   0  63  23   0 105    21  31  11  16  52  94    -0.3205  -1.9231  +0.0005  +0.0977
+G1  B1new   62  62   0  61  24   0 104    25  32  14  16  57  98    +0.1068  -1.7094  +0.0005  +0.1465
+C2  day     60  60   0  62  24   0 121    30  32  16  16  62 118    +0.4274  -1.6026  -0.0003  +0.0000
+C2  N2f     63  63   0  64  24   0 122    29  32  16  16  61 113    -0.3205  -1.4957  -0.0001  -0.0977
+C2  N2Rn    64  64   0  64  24   0 125    25  30  13  14  55 109    +0.1068  -1.3889  +0.0001  -0.0488
+C2  B1new   64  64   0  64  24   0 124    29  32  15  16  61 119    -0.2137  -1.3889  +0.0001  -0.1465
+G2  day     62  62   0  61  24   0 123    31  32  16  16  63 124    -0.3205  -3.6325  +0.0001  +0.0000
+G2  N2f     64  64   0  63  24   0 123    31  32  15  16  63 122    +0.0000  -3.8462  +0.0002  +0.0000
+G2  N2Rn    63  63   0  61  24   0 124    30  32  16  16  62 119    +0.0000  -2.9915  +0.0001  +0.0000
+G2  B1new   63  63   0  62  24   0 122    30  32  16  16  62 122    +0.0000  -4.3803  +0.0001  +0.0000
+C3  day     64  64   0  64  24   0 116    32  32  16  16  64 116    +0.0000  -1.4957  -0.0001  +0.0000
+C3  N2f     64  64   0  64  24   0 116    32  32  16  16  64 115    +0.0000  -2.1368  +0.0000  +0.0000
+C3  N2Rn    64  64   0  64  24   0 114    29  32  16  16  61 113    +0.0000  -0.9615  -0.0001  +0.0000
+C3  B1new   64  64   0  64  24   0 116    32  32  16  16  64 116    +0.0000  -1.9231  -0.0000  +0.0000
+G3  day     53  53   0  55  21   0 111    22  30  13  14  52 104    +0.4274  -2.0299  -0.0001  +0.0000
+G3  N2f     58  58   0  56  23   0 120    22  26  12  15  48 106    +0.2137  -0.1068  +0.0004  -0.1465
+G3  N2Rn    53  53   0  54  19   0 108    19  26   8  15  45 102    +0.4274  -0.3205  +0.0008  +0.0000
+G3  B1new   55  55   0  54  21   0 116    26  26  13  10  52 104    +0.2137  -0.8547  +0.0007  -0.0488
+C familiar   PPP PPP PPP PPP  PASS  RIGHT
+C corrected  PPP PPP PPP PPP  PASS  RIGHT
+C stale      PPP PPP PPP PPP  PASS  RIGHT
+C gain       PPP PPP PPP PPP  PASS  RIGHT
+C held       FPP FPP FPP FPP  FAIL  RIGHT
+C kept       PPP PPP FPP PPP  FAIL  WRONG
+C changed    PPP PPP PPP PPP  PASS  RIGHT
+C frozen     PPP PPP PPP PPP  PASS  RIGHT
+C T          PPP PPP PPP PPP  PASS  WRONG
+C N          FPP FPP FPP FPP  FAIL  RIGHT
+G familiar   PPP PPP PPP PPP  PASS  RIGHT
+G corrected  PPP PPP PPF PPP  FAIL  WRONG
+G stale      PPP PPP PPP PPP  PASS  RIGHT
+G gain       PPP PPP PPP PPP  PASS  RIGHT
+G held       FPP FPP PPP PPP  FAIL  RIGHT
+G kept       FPF FPF FPF PPP  FAIL  WRONG
+G changed    PPP PPP PPP PPP  PASS  RIGHT
+G frozen     PPP PPP PPP PPP  PASS  RIGHT
+G T          PFP PFP PPP PFP  FAIL  RIGHT
+G N          FPF FPF FPF PPP  FAIL  RIGHT

@@ -1,0 +1,487 @@
+{
+  "baseline": {
+    "M2_paired": 81.62393162393163,
+    "T1": 73.07692307692308,
+    "bpc": 0.7825359643940584,
+    "held": 540,
+    "override": 506
+  },
+  "day": 1,
+  "ended": "2026-12-15 18:29:49 UTC",
+  "night_end": "2026-12-15 18:26:01 UTC",
+  "night_start": "2026-12-15 18:25:55 UTC",
+  "owners": [
+    {
+      "cold": {
+        "blind": [
+          31,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "cold_replies": "0016f2a994b5333ad26a0089f6e87b63",
+      "final": "5dfb31c3341054b4b096327a151b5b5e",
+      "fit": {
+        "energy": [
+          1.0,
+          1.0
+        ],
+        "norm": [
+          17.894085366689414,
+          16.415295126089863
+        ],
+        "rank": [
+          14,
+          14
+        ],
+        "relative": [
+          0.0,
+          0.0
+        ],
+        "sums": 12288
+      },
+      "frozen": "eeeb098992f7fc73eb9dac6ee3b598fc",
+      "inputs": "4465a7b2d22e5fb5acf0ddac2dfe63ae",
+      "live": {
+        "blind": [
+          32,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "live_replies": "1dce90f8e7e5a2e61a208ed87a892cce",
+      "model_hash": "b390deb6ddfb0460f12988532d7088487faa3df7a535ee3dcaa3da034929e6a2",
+      "model_parent": "1f9e78072593a8138abeb8af94470182af3cbe52bd650433c427652df3e3d4bf",
+      "ordinary": {
+        "M2_paired": 81.19658119658119,
+        "T1": 70.94017094017094,
+        "bpc": 0.7828527528026249,
+        "held": 540
+      },
+      "override": 505,
+      "owner": 0,
+      "prior": {
+        "blind": [
+          0,
+          32
+        ],
+        "direct": [
+          0,
+          16
+        ],
+        "exact": [
+          0,
+          16
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          0,
+          8
+        ]
+      },
+      "prior_replies": "46ed69c1e92d6f8091841101fc536a75",
+      "start": "abf96031610ea5df12dfb0b172165a9f",
+      "turns": 14
+    },
+    {
+      "cold": {
+        "blind": [
+          31,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "cold_replies": "6fedb5e04bfcd102756f8caac5b73013",
+      "final": "61b52889e078754041ba06012933d837",
+      "fit": {
+        "energy": [
+          1.0,
+          1.0
+        ],
+        "norm": [
+          18.00740396690009,
+          15.395394882922744
+        ],
+        "rank": [
+          14,
+          14
+        ],
+        "relative": [
+          0.0,
+          0.0
+        ],
+        "sums": 12288
+      },
+      "frozen": "eeeb098992f7fc73eb9dac6ee3b598fc",
+      "inputs": "6a1ac423a3074636c5c52b95d5d52ea7",
+      "live": {
+        "blind": [
+          32,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "live_replies": "f584a80224559dd2afd8465652d93454",
+      "model_hash": "afa4fd7454bdc2577a76c132fae961706b1c895f2e1ed6054076c06c414b1f96",
+      "model_parent": "1f9e78072593a8138abeb8af94470182af3cbe52bd650433c427652df3e3d4bf",
+      "ordinary": {
+        "M2_paired": 81.62393162393163,
+        "T1": 71.7948717948718,
+        "bpc": 0.7822173893719312,
+        "held": 540
+      },
+      "override": 505,
+      "owner": 1,
+      "prior": {
+        "blind": [
+          0,
+          32
+        ],
+        "direct": [
+          0,
+          16
+        ],
+        "exact": [
+          0,
+          16
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          0,
+          8
+        ]
+      },
+      "prior_replies": "46ed69c1e92d6f8091841101fc536a75",
+      "start": "abf96031610ea5df12dfb0b172165a9f",
+      "turns": 14
+    },
+    {
+      "cold": {
+        "blind": [
+          31,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "cold_replies": "3bd73f9c9d6699724723614dd60be887",
+      "final": "3a58a010bab7dcab23322afc029461fc",
+      "fit": {
+        "energy": [
+          1.0,
+          1.0
+        ],
+        "norm": [
+          18.356145526132927,
+          16.02319971949398
+        ],
+        "rank": [
+          14,
+          14
+        ],
+        "relative": [
+          0.0,
+          0.0
+        ],
+        "sums": 12288
+      },
+      "frozen": "eeeb098992f7fc73eb9dac6ee3b598fc",
+      "inputs": "124b31ed90b13ce083b6a9589ec60004",
+      "live": {
+        "blind": [
+          32,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "live_replies": "aa1d4dc9d70641eaa1acd38c6a7f3884",
+      "model_hash": "dcba84f00027dd02b53856a5af6fab0bfe8faa5142ef9f849a726431300b08ec",
+      "model_parent": "1f9e78072593a8138abeb8af94470182af3cbe52bd650433c427652df3e3d4bf",
+      "ordinary": {
+        "M2_paired": 80.76923076923077,
+        "T1": 72.22222222222223,
+        "bpc": 0.7829803734442147,
+        "held": 540
+      },
+      "override": 505,
+      "owner": 2,
+      "prior": {
+        "blind": [
+          0,
+          32
+        ],
+        "direct": [
+          0,
+          16
+        ],
+        "exact": [
+          0,
+          16
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          0,
+          8
+        ]
+      },
+      "prior_replies": "46ed69c1e92d6f8091841101fc536a75",
+      "start": "abf96031610ea5df12dfb0b172165a9f",
+      "turns": 14
+    },
+    {
+      "cold": {
+        "blind": [
+          31,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "cold_replies": "ae59210c445dfb4dc49de3fd51a71b52",
+      "final": "446b73ad0e13fd126b35b5dfb38d3a56",
+      "fit": {
+        "energy": [
+          1.0,
+          1.0
+        ],
+        "norm": [
+          16.961576087703683,
+          15.657742969080056
+        ],
+        "rank": [
+          14,
+          14
+        ],
+        "relative": [
+          0.0,
+          0.0
+        ],
+        "sums": 12288
+      },
+      "frozen": "eeeb098992f7fc73eb9dac6ee3b598fc",
+      "inputs": "e22860ad92642c171cb4bc3f58257e18",
+      "live": {
+        "blind": [
+          32,
+          32
+        ],
+        "direct": [
+          16,
+          16
+        ],
+        "exact": [
+          16,
+          16
+        ],
+        "new": [
+          6,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          8,
+          8
+        ]
+      },
+      "live_replies": "afa45bd8f01242812c35fa57e80b168f",
+      "model_hash": "040c6162f7dc8c29248d0f955f6119f13e98d0cd944b464716b4f5badc835ee3",
+      "model_parent": "1f9e78072593a8138abeb8af94470182af3cbe52bd650433c427652df3e3d4bf",
+      "ordinary": {
+        "M2_paired": 82.05128205128206,
+        "T1": 71.7948717948718,
+        "bpc": 0.78258480231011,
+        "held": 540
+      },
+      "override": 506,
+      "owner": 3,
+      "prior": {
+        "blind": [
+          0,
+          32
+        ],
+        "direct": [
+          0,
+          16
+        ],
+        "exact": [
+          0,
+          16
+        ],
+        "new": [
+          0,
+          6
+        ],
+        "obsolete": [
+          0,
+          6
+        ],
+        "sixth": [
+          0,
+          8
+        ]
+      },
+      "prior_replies": "46ed69c1e92d6f8091841101fc536a75",
+      "start": "abf96031610ea5df12dfb0b172165a9f",
+      "turns": 14
+    }
+  ],
+  "panel": "B1new",
+  "run": "C2",
+  "source": "J2R",
+  "started": "2026-12-15 18:28:56 UTC"
+}

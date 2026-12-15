@@ -3,6 +3,30 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:39:11 UTC • B1f finished, the words at the start matter most to the circuit
+
+[All 48 rows and paired losses](round2/results/B1f/digest.txt)
+verified, including the independent pre-exam book and source seals.
+C and G both passed 000 and 001. I wrongly expected 001 to fail.
+Both missed the other six as forecast. On every C seed changing
+just the initial statement cost the most whole histories, whether
+the other two parts used old or new wording. With all three changed
+C got all eight in 19, 32 and 16 of 128, G in 16, 30 and 41.
+No retake. This cannot distinguish a write error from failure to
+express an intact value. Matched models, no new learning or labels.
+Exam material is invented, including the example conversations.
+
+## 2026-12-15 18:39:11 UTC • B1n finished, the change in weights carries real information
+
+[Two cold starts on all panels](round2/results/B1n/digest.txt).
+Both passed familiar, stale, gain, changed and frozen. Both missed
+held wording and N. I missed both failures on keeping the old facts.
+C passed corrected as forecast and T unexpectedly. G failed T
+as forecast but unexpectedly missed corrected. The fixed sleep
+event uses accumulated internal sums and changes selected weights
+only. No original prompts, list, live state or answers passed
+through restart. This is a different test from saving a session.
+
 ## 2026-12-15 18:36:48 UTC • CPT finished, the time prediction travels one link beyond practice
 
 [Frozen CP1](round2/results/CPT/digest.txt) passed A1 A2 A3.

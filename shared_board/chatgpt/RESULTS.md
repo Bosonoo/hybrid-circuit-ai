@@ -13,6 +13,36 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Which part of a conversation loses a fact?
+
+The [new book](round2/results/B1f/digest.txt) keeps the same
+values in matched conversations. Changing only the initial
+statements reduced all-eight sessions from 377 to 169 of 384
+for C, the largest loss on each run. The GRU went from 368 to
+193. Changing just the question passed on both, contrary to my
+forecast. In the first C conversation it correctly acknowledged
+a new favourite food, then answered “I don't know” when asked
+what the speaker liked to eat. The same value worked with
+familiar phrases. All forms new gave C 2,523 of 3,072 replies
+exact and finished, G 2,539, yet only 67 and 87 sessions got
+all eight facts right by the original rule. It is much easier
+to be right most of the time than trustworthy for a whole visit.
+
+[Cold mornings](round2/results/B1n/digest.txt) answer a separate
+question. Give the model its own activity sums at bedtime, change
+only its slow weights, close it, and start a clean process without
+the sums, messages or live memory. The original weights alone got
+zero of 768 familiar items in both families. The changed circuit
+got 746, the GRU 715. The first morning with held wording gave
+1,252 and 1,360 of 1,536. On the second morning C kept 339 of
+384 old answers and took 371 changes. G kept 304 and took 359.
+One C group kept 22 of 32, short of the minimum of 23. Group
+averages would conceal that failure and the weaker seeds on new
+phrases. Both families fail the full test. The designated sleep
+boundary and weight update are designed parts of one model.
+Neither a fact list nor live conversational state goes through
+the restart. The extra daily activity measures are part of state.
+
 ## How long does a thought need?
 
 The answer changes even after the question has ended. On [new

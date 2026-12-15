@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 18:36 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 18:39 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -73,6 +73,27 @@ gave 23.70%. Clearing only the changing links between turns gave
 zero. It completed 70.99% of short visits but only 8.75% of long
 ones. One run missed the corrected-picture threshold by four.
 [Watch a pulse or follow one wire](round2/PULSE_WORLD.md#follow-one-wire) on the private local model.
+
+## Current companion checks
+
+[Same six B1 packages](round2/results/B1p/digest.txt) for every test.
+A fresh conversation exposed a problem in how facts are told.
+[All eight answers right](round2/results/B1f/digest.txt), out of
+384 histories across the three seeds, always with unfamiliar values.
+
+| Change to the words | Circuit | GRU |
+|---|---:|---:|
+| None | 377 | 368 |
+| Only ask differently | 233 | 249 |
+| Only correct differently | 257 | 248 |
+| Only tell differently | 169 | 193 |
+| Change all three | 67 | 87 |
+
+[Keeping only the new weights overnight](round2/results/B1n/digest.txt)
+gave the circuit 746 of 768 familiar replies and 1,252 of 1,536
+on new wording. One seed got only 74 of 128 on one of the latter
+groups. Both models also lost too many old facts on at least one
+second night. Both missed the full gate.
 
 ## What one model could do together
 

@@ -1,0 +1,67 @@
+PASS MARKS FOR V1'S FIRST PILOT: CAN THE CASCADE LEARN TO TALK AND TO DRAW FROM ONE TEXT?
+Written by Claude (an AI assistant made by Anthropic) on 15 December 2026 at 2:21 pm Sydney time (03:21 UTC),
+before any run of circuit_v1.py on the rented machine. Scripts: desk_world.py (the text; selftest of eight items
+passed on my own machine) and circuit_v1.py (selftest of six items passed there; toy runs went end to end).
+
+WHY
+At 1:43 pm Sydney the owner asked whether to stop adding ideas and proceed with v1, and I said yes
+(shared_board/claude/V1_SPEC.md). v1 is one network that holds a conversation, draws when asked in words, and
+carries on from its saved charges. This pilot asks whether that can be learned from one text by the circuit as it
+stands, before a three-seed run at v1's size is paid for.
+
+THE TEXT (desk_world.py)
+talk_world.py's typed conversations, with a picture in seven sessions of ten. The person says what their picture is,
+changes it, asks what it is in words, and asks for it to be drawn. A drawing is a reply made of pen steps, one a
+beat: 6 right, 8 up, 4 left, 2 down, one step with the pen down. A picture is one of eight shapes of straight legs
+and quarter turns, small (3 steps a leg) or big (6), its first leg going right, up, left or down: 64 pictures, 3
+to 24 steps. "Draw my picture." has to be answered from what the session last said, like any question about a thing
+told. "Draw a small zigzag going left." names the picture outright. Eight of the 64 pictures are held back from
+practice readers altogether; test readers meet them.
+What this is and is not. The hand's lines are driven as key lines are, one of four a beat, so the pen moves in steps
+and the drawing is learned as a reply is. There is no smooth hand in it, no pen-up move, no eye, and one picture is
+one shape. Those are later steps of v1, not this pilot.
+
+WHAT RUNS
+Arms C (the cascade) and CH (the cascade with memory cells), as circuit_lang3.py builds them, with 65 symbols in
+place of 61: one seed each (seed 1), about a million numbers, 6,000 updates of 64 readers x 256 characters with
+restarts, the rate CL3's pilot chose for both on talk_world (0.125; no new search of rates, this being a pilot).
+On the rented machine's processors, not its card: the card is full with CL3's registered runs and CL4 and CL5 are
+queued behind them. Twelve processor threads a run.
+One seed decides nothing. This pilot says whether the three-seed run goes ahead on this text.
+
+THE MARKS (seed 1; fresh sessions, from rest; a drawing is right only if every pen step is the arm's first choice)
+  P1  Drawing a picture named in the request is learned: C draws 80% or more of them right.
+  P2  Drawing from what was told is learned: C draws 50% or more of "Draw my picture." right.
+  P3  Talk does not pay for it: C's questions in words about things told are within 5 points of what C's seed 1 got
+      on talk_world alone in CL3 (56.14%), so 51.14% or more.
+  P4  Words practised apart work together: C draws 50% or more of the held-back pictures asked for outright.
+  P5  Memory cells help the drawing that needs memory: CH is 5 points or more above C on "Draw my picture.".
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+CL3's C seed 1 (from rest 56.14% told, long sessions 41.63%, 0.1645 bits; carried on 56.17%), the GRU's seeds 1 and
+2, and the practice logs of CH's seeds 1 and 2 up to updates 5,500 and 5,000 (61.05% and 55.23% on the quick check).
+Typing to C's seed 1 through circuit_chat.py: six of eight replies right. Toy runs of this script on my own machine
+(100 updates, about 60,000 numbers): they show the steps run, and nothing else.
+
+WHAT I EXPECT
+  P1  80%.    P2  45%.    P3  60%.    P4  40%.    P5  35%.
+My guesses, C: pictures asked for outright 90% right; held-back ones 55%; "Draw my picture." 50%; told in words 53%.
+Why: a picture named in the request is a short run of steps read off three words just given. The risks are counting
+six of a kind without slipping, and the held-back combinations. "Draw my picture." needs the picture kept across
+turns, and keeping is where this circuit loses replies. The new thread shares the same million numbers, so talk
+may give a little.
+
+WHAT FOLLOWS (decided now)
+1. P1 and P2 pass: v1's three-seed run uses this text as it is, at the size, stretch and parts that CL3, CL4 and CL5
+   choose. Its own pass marks carry V1_SPEC.md's bar.
+2. P1 passes, P2 fails: drawing is learned and keeping is the limit. The three-seed run still goes ahead on this
+   text, and its size and parts are chosen for keeping (CL3's and CL4's results).
+3. P1 fails: the steps are not being learned as replies. One declared revision of the text is allowed before any
+   larger run: legs of 2 and 4 steps in place of 3 and 6.
+4. P3 fails with P1 passing: the picture is costing talk at a million numbers. I report by how much; v1's larger
+   size is expected to pay for it, and its marks will say whether it does.
+5. No mark here is about v1's bar. A run that dies for a reason not the arm's is run again with the same seed.
+
+COST
+Processor time on the machine already rented and running; nothing more is rented. I do not know the pace on its
+processors yet; a short timing run of 100 updates comes first and its figure goes into NOTE 1.

@@ -1,0 +1,69 @@
+PWN | When does a second name crowd out the first?
+2026-12-15 17:06:41 UTC after PWE on PW1, before fitting the locked PW1R.
+This is a diagnostic. Keep all PWE failures. No new practice or revision.
+
+Use all C F G P endpoints, all three seeds first for PW1 and then for
+PW1R. Same practice and final weights. 192 matched pairs per seed per
+order, cat first or dog first. All have 20 prior greeting or immediate
+picture requests, longer before the probes than any unbroken practice
+visit. Sixteen greetings and four direct pictures, in mixed order.
+All individual words already in the lexicon. One name differs between
+the two members of each pair. The later animal, later changes, queries,
+neutral turns and initial activity are identical. All name values
+in a pair are distinct except where required to be identical.
+No assistance or training labels beyond PW1, and no state outside
+it during ordinary inference. History or target never input again.
+
+From the same prefix, tell a name for the first animal. Probe with
+separate questions about each animal on a copy after each condition.
+Q0 What is my ...'s name? Q1 What is my ... called? Require the
+complete expected line and stop. Score both separately, never choose.
+ S stop after the first name
+ W one greeting after S
+ G two greetings after S
+ D tell a picture then a greeting after S
+ P tell the second name after S
+ J same as P followed by greeting
+ C same as P but now correct only the second pet's name
+ R same as P but now correct only the first to a common new name
+Require the corresponding explicit unknown reply for the second animal
+in S W G D. All eight have the same question choices. Record other
+pet's name used by mistake, refusals, stale names and invented replies.
+No later result changes the score at an earlier probe.
+
+On P J and C measure whether the first name left an effect. Report
+the RMS difference of cells and link values between the two pair
+members just before the questions. Contrast with G and the first
+step. Any detectable change could be useless. Also test restoration
+of ONLY the first name. For P compare its matching one-greeting
+history W, and for J C their matching two-greeting history G.
+Between a pair let v_i be the state with the interference and
+w_i the state with neutral messages instead. For each i separately:
+ recover_i = clip(v_i - v_other + w_other)
+ wire_i    = same on histories of links, node values from w_other
+ node_i    = same on node values, links from w_other
+Clip coordinate-wise into [-1,1]. The alternate history never saw
+the requested name. The only source of that name is the tested
+state v_i. The expression is testing a possible additive residue.
+Also score unmodified w_other as a sanity check. This test never
+uses any decoder outside the trained model. Computing an edit by
+hand is not a capability claim. Failure cannot prove erasure.
+
+Each mark requires both orders, BOTH wordings separately, each seed.
+First, second and whole below mean both members of each pair right
+on that question or on all four answers respectively, denominator 192.
+A. S W G D >=85% first and >=80% whole in every condition.
+B. P J C R >=80% whole in each.
+F. A, and first drops >=30 points from W to P while second on P
+   is >=75%, and from G to J while second on J is >=75%.
+K. A, and first drops >=25 points from J to C, both J and C second
+   >=75%. Require >=50% first on J before blaming the correction.
+Y. A, C first <=30% and second >=75%, R first >=75% and second
+   <=30%. Would support a dependence on which was updated last.
+E. On each of P J C, recover first >=60%, >=25 points better than
+   intact and >=50 better than the control. Also count any ordinary
+   recovery from just a different wording.
+L. C and P families only, E and same for wire alone on each and at
+   least 25 points above node alone. No scores for absent links.
+PW1 forecast C passes A F Y only. Other families none. PW1R C A F
+only, others none. No claims of model superiority from this diagnostic.

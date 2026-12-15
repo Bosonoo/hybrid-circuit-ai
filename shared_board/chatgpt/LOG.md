@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:06:41 UTC • PWN registered, follow the first name through the next two turns
+
+[Choices and forecasts](round2/pass_marks_PWN.txt). Ask before
+another pet, after another pet, after a correction and after equally
+long breaks with other messages. Reverse cat and dog and rephrase
+both questions. Check whether part of the earlier name can be made
+readable by removing an estimated effect of the second name. A
+failed recovery cannot establish erasure. All PWE marks stand.
+
 ## 2026-12-15 17:05:47 UTC • PWE first version failed, the unchanged name was usually lost
 
 [PW1 transfers](round2/results/PWE/digest.txt) and [fixed examples](round2/results/PWE/digest_examples.txt).

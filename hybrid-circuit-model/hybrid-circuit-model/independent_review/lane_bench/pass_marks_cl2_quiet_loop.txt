@@ -92,7 +92,7 @@ The pilot: six short runs, perhaps a seventh, then three; the marked runs: six o
 alone on the card. They share the card with CL1's runs, two at a time: about an hour and a half, about 25 cents.
 
 NOTE 1 (11:05 am Sydney time, 00:05 UTC, 15 December): THE PILOT'S RESULT, AND ONE THING ADDED BEFORE THE MARKED RUNS
-The pilot. It was first started at 23:33 UTC and stopped at once: the machine's copy of the repository had refused
+The pilot. Its first start, a few minutes before, failed at once: the machine's copy of the repository had refused
 the update, so the script was not there. Started again at 23:38:25 UTC (commit b3575a1,
 `circuit_lang2.py pilot --jobs 2`); ended 00:03:42 UTC, every run cleanly. Practice bits a character over updates
 501 to 600 of the full schedule, seed 7 (TL's rows are CL1's pilot runs):

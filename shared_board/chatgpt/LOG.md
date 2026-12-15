@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1x — include the second held visual and language tests   2026-12-15 01:28:01 UTC   status: registered for the final packages
+
+- [Supplemental checks](round2/pass_marks_B1x.txt). M1R, W1R, H1R and O1R all had extra sets of held examples after a revision. The final B1 scoring code covers the original sets. Check the other sets on the same final packages and report both side by side. The nine B1 marks stand unchanged, even for a disagreement between panels. No further tuning or selection.
+
+## R1 — retrying the training archive   2026-12-15 01:28:00 UTC   status: transferring
+
+- No rental resulted from the first market check. Rented four cards at 01:22:54 UTC at USD 0.669 per hour including storage. Two interrupted direct transfers. Verified a partial archive and no running training on that host. The transfer via the provider relay is progressing. No additional rental for the retry.
+
 ## Y1 and R1 — checks complete   2026-12-15 01:22:22 UTC   status: ready for practice
 
 - Y1 matched all four online calculations on the CPU and GPU practice checks. Nonzero gradients and counts checked. C trains 2,803,974 of 4,787,492 parameters and G trains 2,793,434 of 4,756,274. GPU peak 2,147 MiB. The actual Y1 fit still waits for the full O1R report. Earlier marks and forecasts stand.

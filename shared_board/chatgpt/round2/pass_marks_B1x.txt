@@ -1,0 +1,41 @@
+B1x | A second check of earlier visual and language tasks on the final package
+2026-12-15 01:28:00 UTC before seeing the O1R results or running any Y1, Z1 or J2 fit.
+
+Supplement the frozen B1 score with the specific second examinations
+that were added after revising M1, W1, H1 and O1. The original B1
+marks stand. The two sets must be distinguished because the wording
+and the exact examples can matter a great deal. Use both arms and
+all three final seeds. No updates, calibration, extra speech target
+or changes to an action. Reuse the same one-package loader as B1.
+No extra persistent state. Use the four established generators,
+paired inputs and interventions exactly as then. Test on a second
+collection of examples in addition to the matching final daytime
+records. No assertion that these are newly blind questions. They
+were independently withheld from the original lessons. Preserve the
+record of any later exposure or wording overlap. No new comparison
+on bespoke gains over a historical parent. No revision.
+
+Report separately on original and confirmation panels. Require
+each mark on BOTH panels of each seed. Check panel fingerprints
+against the earlier results. The control runs of these tests use
+the same exchange, substitution or erasure as in the original
+protocols. They never feed back into normal operation.
+
+  M  M1R and M1Rf. Require both stroke quality and whole pictures
+     on the familiar, new combination and new wording groups.
+     Also require the original changed-object control and stillness.
+     Use picture_report's I, P, N and Q. No old retention or
+     relative-to-GRU grade. Report count of 12-stroke pictures.
+  W  W1R and W1Rf. Require D, C, N, L, A and Q of project_report.
+     Include both outcomes of the conditional and both outputs
+     in each of the pairs. Also show evidence of no early contact.
+  H  H1R and H1Rv. Require D, W, S, N, T, A and U of alias_report.
+     Include speech, held pointing and both, as well as the effect
+     of shortening the twelve-reading loop and changing its memory.
+  O  O1 and O1Rf. Require S, D, H, W, L, A and Q of spatial_report.
+     Include the failed-start and single-shape requirements, paired
+     drawing after correction, interruptions and quiet behaviour.
+
+Expect C and G to miss all four conjunctions. Disclose every
+individual grade. These strict extra comparisons are descriptive
+extensions to B1. No new way to pass any of its nine requirements.

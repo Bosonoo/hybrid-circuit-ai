@@ -77,3 +77,61 @@ The last command needs only the public evidence. In addition to the
 DW1 rules it checks the starting point of paired C and F fits, the
 same practice as DW1, the final state for every probe, and the exact
 responses when removing a state that is already absent.
+
+## Watch a message go through the actual model
+
+On the machine with the private PW1 files open
+[Circuit Pulse.cmd](Circuit%20Pulse.cmd). Pick one of the example
+sentences, then press Send. The light and dark cells are measurements
+made during the ordinary response. They do not predict an ideal answer.
+The default C1 is the first circuit run, fixed before scoring. The
+preview also shows mistakes. It only understands a small alphabet
+and the phrases in the practice world.
+
+1. Send `My dog's name is Rex.` and then `What is my dog's name?`
+2. Select a cell and switch between **Pulse**, **+1**, **+2** and
+   **+3**. Only the first of those steps receives the message.
+   The other three steps let the circuit run. Teal means positive,
+   orange negative. Pick a cell to see its old and new value.
+3. The largest outside input is one connection in this tick.
+   The other 78 outside inputs can reinforce, attenuate or reverse
+   it. Add the external sensor, self and outside sum to obtain
+   the target. The cell keeps the fraction shown of its previous
+   value and takes the remainder from that target. Numbers are
+   rounded on screen. Colours use a square-root scale.
+4. Turn off **Show pulse** to see the paper. Try one of the picture
+   requests. The drawing is determined by the network's actual reply.
+
+No rerun or separate network is involved in the display. A read-only
+hook observes the inputs and outputs of the pulse step already in use.
+It keeps four snapshots for the **last message only** in memory. These
+values are never used by the model. The UI displays the conversation
+in memory. A saved session contains only the model, vocabulary, name
+of the run and current state. This state can encode private facts.
+Use invented data. The temporary option neither reads nor writes a
+live visit. Each model has its own file under the private
+`preview/PW1` folder. Start fresh clears only that model's visit.
+
+```sh
+python -I -B pulse_desk.py --temporary
+python -I -B pulse_desk.py --name F1
+python -I -B pulse_desk.py --name G1 --temporary
+python -I -B pulse_desk.py --name P1 --temporary
+```
+
+F is a circuit without changing links. G and P show GRU hidden
+values and their changes. Those controls use different equations so
+there is no circuit current breakdown for them. None of the controls
+is running alongside the chosen model during a live visit.
+
+[Viewer agreement plan](pass_marks_PWa.txt). To check the viewer on
+untrained examples run the first command. After scoring PW1 and
+exporting its public evidence, use the remaining commands to check
+all twelve actual networks. The tests never touch live saves.
+
+```sh
+python -I -B pulse_desk_test.py
+python -I -B pulse_desk_test.py --real
+python -I -B pulse_desk_report.py --export
+python -I -B audit.py PWa
+```

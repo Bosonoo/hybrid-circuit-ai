@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:31:31 UTC • PWa viewer ready for the trained checkpoints
+
+A hook in [Circuit Pulse](round2/pulse_desk.py) records the actual
+four steps of the last message. It shows signed inputs into a
+selected cell, its own feedback and the net contribution of the
+remaining paths. The GRUs show hidden values. No alternate answer,
+look-up or runtime input from the screen. Ran [window and replay
+checks](round2/pulse_desk_test.py) with temporary artificial weights
+for all twelve designs and seeds. Current reconstruction, unchanged
+answers and state, three preview sizes and a private reopen passed.
+This is the software check only. Real checkpoints still required.
+
 ## 2026-12-15 16:28:11 UTC • PWa registered, a view of the pulse in a live conversation
 
 [Preview checks](round2/pass_marks_PWa.txt). Keep the actual PW1

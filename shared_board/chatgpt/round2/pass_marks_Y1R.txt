@@ -1,0 +1,47 @@
+Y1R | Can the instruction change the internal feedback itself?
+2026-12-15 02:53:12 UTC after the full Y1 and first YX results. The one revision.
+
+Why. A circuit that reaches every named colour scored around chance
+on the final colour originally. Just inserting a recurrent connection
+was insufficient. During a step, the current state should be able
+to have a different effect than it does during a turn. Test a
+product of signals in the recurrent layer. Reuse existing voltages
+and the same message representation. Give the GRU the very same
+opportunity and practice. Start from the same six O1R models as Y1.
+Use the final versions of these six for Z1 regardless of result.
+
+Add a current whose signed imbalance depends on a product of two
+bounded projections. One reads the message, the other the previous
+feedback activation. Project the product back onto the original cells.
+For C, drive either supply through additional nonnegative conductance
+and take the exact RC step. For G, add the same signed term to the
+candidate activation before tanh. No way to read a reply, consult
+external state, recognise a game or answer outside the ordinary circuit.
+Only the training generator knows how to play.
+
+Keep the same practice languages, task targets, maximum eight actions,
+withholding function, paired orders and previous supervision. Spend
+longer on the short cases. Include stationary hand demonstrations
+while listening, using the same movement output and blank image.
+No separate supervision of parts, game state or when to use the
+modulation. A longer lesson plus changed practice prevents attributing
+a difference from Y1 solely to architecture. Register the recipe and
+actual paired sizes before updates.
+
+Use every Y1 test unchanged with salts 314011 and 235399. The second
+sample uses the same held vocabulary, new draws and reserved actions.
+Require every seed on both for the corresponding mark, R only once.
+Keep Y1 comparison margin and apply it to both. Keep the existing YX
+two-salt forecasts and decision without change. Also repeat D and L
+on the fresh sample with JUST the product disconnected throughout.
+M requires D and L and >=40 points lost in both D and L in joint
+accuracy on each seed. Inference has the connection always active.
+A positive M is a necessity test on the new solution. It does not show
+whether the old architecture could have learned with different lessons.
+
+Predict D L V M on both, A on C only. Predict W X Q R on neither.
+Predict neither meets the comparative margin. No further revision.
+Check equality of the original computation with no new current, both
+devices, gradients, fixed tensors and matched counts within one percent
+before fitting. Reject any mismatch before training without consulting
+an evaluation. No performance-based stopping or seed selection.

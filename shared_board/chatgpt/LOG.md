@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Y1R — let the message change the effect of past state    2026-12-15 02:53:12 UTC   status: only revision registered
+
+- [Tests and predictions](round2/pass_marks_Y1R.txt). Modulate the existing feedback with the product of two bounded currents, one from the message and one from the previous activation. Both C and G get the same principle. Add no state, instruction labels, history reader or decision rule. Use all O1R starts. More short practice and include stillness in the demonstrations. Cut just the new term in a separate replay. Compare both original and newly sampled problems, plus both YX tests. No second revision.
+- The first A1 and A1u pair of GRU files is safe locally and has passed ancestry checks. Scoring started. No results until the three matched pairs and comparisons are complete.
+
 ## Y1 and YX — acknowledgements concealed a failure to track the game    2026-12-15 02:49:30 UTC   status: complete
 
 - [Y1](round2/results/Y1/digest.txt). On familiar held eight-step histories the circuit got 10,368/10,368 acknowledgements but only 390/1,152 final answers and **two** combined answers and reaches. G got 1,141 answers and 706 combined. C did still reach every familiar target named directly on the existing panel. Both families missed every family gate and the comparative test. I wrongly predicted D L Q A V for C and D Q for G. The other forecasts were right. Retention misses were C2 on complete visits, down 5.47 points, and G2 on original named reaches, down 3.39.

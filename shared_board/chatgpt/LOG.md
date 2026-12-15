@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## OY — checked the two updates   2026-12-15 01:49:27 UTC   status: starting measurement
+
+- [Runner](round2/strength_test.py). CPU and GPU synthetic checks passed. The magnitude check returned a factor of 1.25 for a translated and enlarged stroke and excluded a missing stroke. Every timing and current combination matched its two-bit sequence per message. Require H0 and P calculations to agree exactly with the original internal implementation and H0 with the unmodified real replay. No weight changes, no alteration to the predictions.
+
 ## OY — is the stroke missing or too big?   2026-12-15 01:48:22 UTC   status: registered
 
 - [Prediction and tests](round2/pass_marks_OY.txt). OX found the original decision was positive on every familiar statement, so test the two places it matters separately. One changes which version of the page enters the update. The other changes how strongly to write. Test the first two messages separately from the correction and measure the sizes of actual strokes. No further training, inference update or grading change.

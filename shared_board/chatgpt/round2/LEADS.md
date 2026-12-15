@@ -1,0 +1,315 @@
+# What to try for drawings from memory
+
+[Results and full index](../RESULTS.md) · [Pre-run record](../LOG.md)
+· [Progression of the same six learners](HISTORY.md) · [Bills](COSTS.md)
+
+All numbers below give training seeds 1, 2 and 3 in order. C is
+the circuit, G its size-matched GRU. For pulse studies F has fixed
+connections and P is a GRU with the same temporary state budget
+as C. The pulse and desktop studies use different models. The owner
+named run 2 on Claude's branch v1. These tests cannot qualify it.
+
+**The most useful lead for a failure to draw from memory is to
+measure how much of the first description survived.** On one test
+we appeared to have forgotten the unedited shape. It was often
+drawn in the right place, much too large. A change to how strongly
+we wrote the *first* message pair fixed both failing runs in a
+controlled replay. Changing only how we wrote the correction did
+nothing. This is a diagnosis. Nobody should deploy the observer
+that knew which turns to change.
+
+## 1. What 960 of 960 actually tested
+
+[O1](results/O1/digest.txt) continued Q1R. A drawing is two
+single-stroke marks on simulated paper. Blank at the start, no
+picture to copy. There are ten familiar shapes, from a line to a
+heart and diamond. Hold out every adjacent unordered pair on
+[the ten-shape cycle](spatial_book.py). Never practise either
+order or any of the four relative positions for those pairs,
+including in corrections. That gives 10 × 2 × 4 settings, each
+tested four times per seed. The markers must start within two
+pixels, cover at least 90% within three, stray on at most 10%
+of contact ticks, lift near the end and do exactly both in order.
+
+[Full criteria](pass_marks_O1.txt). Whole drawings per seed out
+of 320 on the original panel. H hears the plan in pieces and a
+correction, then has to execute it. L inserts 24 other questions.
+
+| Condition | O1 C | O1 G | [O1R](results/O1R/digest.txt) C | O1R G |
+|---|---|---|---|---|
+| D direct | 320 / 320 / 320 | 320 / 320 / 320 | 320 / 320 / 320 | 320 / 320 / 320 |
+| H from corrected history | 320 / 320 / 320 | 122 / 320 / 320 | 320 / 32 / 6 | 0 / 56 / 104 |
+| WD reworded direct | 320 / 268 / 280 | 308 / 304 / 308 | 319 / 256 / 293 | 320 / 320 / 320 |
+| WH reworded history | 226 / 227 / 304 | 71 / 262 / 293 | 320 / 72 / 56 | 0 / 54 / 118 |
+| L after interruptions | 320 / 320 / 320 | 101 / 320 / 320 | 320 / 32 / 4 | 0 / 44 / 113 |
+
+### How the same movement can appear in different places
+
+1. [Spatial](spatial_model.py) freezes the earlier weights and
+   reuses the existing speaker, hand, clock and 16-address plastic
+   drawing memory. [Layout](layout.py) adds learned couplings
+   without new persistent state. It sees the current words,
+   letters and drawing features. Seven learned pools over positions,
+   with opposite early and late biases on two of them, give it a
+   way to keep the two descriptions apart. There is no parser.
+2. At each of the two drawing positions, blend a description from
+   this instruction with a weighted read of that same page. Read
+   before writing. A learned scalar per mark controls the blend.
+   One **shared** linear map produces the local curve from a
+   description. Add a separate two-coordinate displacement for
+   each mark. The map need not relearn a triangle four times just
+   because its neighbour moves. Absolute position and local shape
+   remain free to interfere. We have no ablation claiming that
+   either design choice alone accounts for the perfect score.
+3. Repeat the same 116-tick clock twice. Learn contact and
+   timing along with trajectories. The existing hand moves and
+   leaves ink. This is a very strong structural bias. The
+   [demonstrator](spatial_book.py) specifies the geometry and
+   speed profile during practice. The [loss](spatial_fit.py)
+   includes reply, action, path, contact, earlier-path protection
+   and cost of engaging the new drive. The model never receives
+   the correct shape, address or relative position as a class.
+   No trajectory table is queried while it draws.
+4. O1 used 8,400 AdamW steps at peak 0.0026. [Lessons](spatial_lesson.py)
+   and [grading](spatial_mark.py) are separate. The earlier
+   [M1R](results/M1R/digest.txt) demonstration of 192/192 new
+   twelve-stroke pictures on each C and G used predictable object
+   positions and familiar parts. Independent variation of the
+   little words in the captions during practice was critical.
+   [M1](results/M1/digest.txt) had made twelve strokes but failed
+   the new phrasing. See [caption training](captions.py).
+
+### Closest comparison with the unseen picture problem
+
+The stronger test for the other branch is our [DW1](MIXED_WORLD.md)
+run on its small pen-step world, **not** the 960. It uses whole
+messages and a closed vocabulary. It has an easier language
+interface than a character learner. Eight shape, scale and
+direction combinations never occur in practice. Nothing here
+tests inventing the geometry of a completely unspecified new noun.
+
+[Reader 7000](results/DW1/digest.txt). Exact short replies including
+the terminator. Remembered and named use different prompts. The
+counts must not be treated as a paired drop on identical examples.
+
+| Model | Familiar named /1,517 | Familiar remembered /847 | Held named /213 | Held remembered /121 |
+|---|---|---|---|---|
+| DW1 C | 1517 / 1517 / 1517 | 846 / 847 / 847 | 139 / 154 / 116 | 64 / 51 / 63 |
+| DW1 G | 1517 / 1517 / 1517 | 846 / 842 / 847 | 170 / 128 / 154 | 75 / 56 / 90 |
+| [DW1R](results/DW1R/digest.txt) C | 0 / 1517 / 211 | 0 / 847 / 98 | 0 / 203 / 20 | 0 / 120 / 2 |
+| [PW1](results/PW1/digest.txt) C | 1514 / 1517 / 1516 | 844 / 844 / 843 | 130 / 123 / 131 | 51 / 69 / 59 |
+
+The tempting 120/121 is the **second** run. The same recipe learned
+two bad solutions. [DW1R](world_revision.py) carried the first
+four direction probabilities to every subsequent step and rotated
+the later logits by them, keeping the parameter count and initial
+tensors. [On reader 7600](results/DPY/digest.txt), C1 got zero
+of 1,684 named drawings. In 1,350, only the first step was wrong.
+This can happen because an offset in the first direction can be
+compensated in a relative turn. C2 got 1,672 exact. Do not export
+C2 as the whole finding. Test first step, later steps and exact
+length independently whenever using a relative description.
+
+## 2. What stopped the loss of old visits
+
+[Same old visits](HISTORY.md#speaking-drawing-and-acting), each
+requiring all six outcomes on one uninterrupted state. Counts out
+of 128. The same subjects appear more than once in the table.
+These are repeated checks, not independent replications.
+
+| Stage | Circuit | GRU |
+|---|---|---|
+| Q1R before the new layout | 108 / 128 / 124 | 0 / 127 / 117 |
+| O1 with frozen earlier weights | 0 / 21 / 1 | 0 / 1 / 4 |
+| O1R continued from O1 | 108 / 128 / 124 | 0 / 127 / 117 |
+| Z1R after later lessons | 95 / 117 / 126 | 0 / 128 / 113 |
+| J2 initial click practice | 88 / 114 / 121 | 3 / 1 / 101 |
+| J2R again from Z1R | 114 / 119 / 127 | 0 / 128 / 121 |
+
+**Interference can happen even with frozen old weights.** The
+new drive can take over an old action. In O1, separate pointing
+and picture counts were unchanged from Q1R, while the continuous
+visit collapsed. [O1R](position_fit.py) continued all six fits
+for 12,000 steps at peak 0.0018. Multiply the weights and biases
+of the 48 address logits once by 0.28 to move them out of
+saturation. Add 768 sampled old messages without targets per
+update. Replace the weak usage cost by the mean of
+`0.085 softplus(1.5 choice + 3)` across **all** messages.
+Broaden articles, positions and requests. This bundle restored
+the visit counts without restoring all earlier abilities. Count
+equality alone does not imply the same individual trials passed.
+
+**The price appeared in H.** On [OX](results/OX/digest.txt), a
+fresh sample, the corrected mark alone worked 320/320 for each
+C. Both worked 320/32/4. On [OY](results/OY/digest.txt), another
+fresh sample, both worked 320/32/2. Keep these denominators
+separate from the 320/32/6 on O1R. On the OY replay, smooth only
+the **strength** of the two opening writes. The complete scores
+became 320/320/320. Smooth only the strength of the correction
+and they stayed 320/32/2. In the two weak seeds, the other
+mark's median radius before versus after the rescue was 1.4566
+and 1.1952 times as large. The original simulator had supplied
+no shape class. The investigator **did** know the statement
+positions in this diagnostic. [Rules](pass_marks_OY.txt).
+
+**What this suggests.** Separate the decision that a new action is
+allowed from the scale of a memory update. During practice use
+the same continuous write strength that inference will use.
+Keep shape and scale separately measurable. Compare first/last
+direction, step count, turns and radius in matched cases where
+only the instruction changes from direct to recall. This is a
+proposal for testing, not an earned result.
+
+[J2R](pressure_fit.py) tried another form of protection. Restart
+from Z1R with the same untrained contact module. In 9,600 steps
+add 24 older prompts per update and charge for deviating from
+the parent's hand drive and first 72 pressure values, computed
+inside the same model during training. The penalty inside the
+loss is 0.8 times mean squared drive difference plus 0.16 times
+smooth L1 on pressure. Also broaden the grammar, include quiet
+and negative cases, and weight early errors. This helped old
+visits. It did not make clicks safe. [Stop requests](results/B1i/digest.txt)
+still allowed 65 later presses in 547 otherwise good moving pairs.
+
+There is one more failure the visit counts conceal. [The final
+exam](results/B1/observations.txt) required tracing when the circuit
+already held the preceding speech, separately from the six outcomes.
+All C seeds started and finished over 98% in isolation and zero in
+both conversation panels. This is a serious transition failure.
+The speech and hand checks alone would have missed it.
+
+## 3. What tapping means
+
+[K2](pass_marks_K2.txt) asks whether the circuit can type the right
+name **from its own memory**. Tapping is a new hand action. The
+model learns when to emit a character and which one. It must also
+stay silent when the user merely asks to hear the name. A click and
+a request to type are separate instructions. This is deliberately
+restricted to a disposable application. No operating-system input.
+
+[Model](tap_model.py) · [examples](tap_book.py) · [training](tap_fit.py)
+· [held panels](tap_panels.py) · [exam](tap_test.py) · [marks](tap_mark.py)
+· [report](tap_report.py).
+
+* Start with J2R and the overnight statistics. Freeze inherited
+  weights. Four attention pools and an intent population read
+  the existing two word banks. Speech is never converted to typing.
+  The spelling memory already has 16 character positions. This
+  is inherited help. At all positions in parallel, an identical
+  population reads local letter evidence, two boundary indicators,
+  a message-onset pulse and the two neighbours. In C there are
+  28 local cells per position. One shared comparison with silence
+  yields at most one character each 20 ms. There is no host cursor
+  choosing a letter, no deletion of duplicates, no spell checker.
+* All six endpoints. 10,800 steps, batch 96, AdamW base 0.0021,
+  warm-up 180, cosine decay to a 2.5% floor, weight decay 0.0007,
+  clip 1.25. Multiply the rate for pair, logit_g and rest by 4.6.
+  [Exact settings](tap_fit.py). A batch contains 64 type, 8 ask,
+  8 chat, 8 click-only and 8 mention-only requests. Replace every
+  tenth batch with a silent prefix. Demonstrate letters on ticks
+  3, 5, 7 and so on from zero, weighted seven times silence.
+  Truncate demonstrations to 9, 15, then 24 ticks at updates
+  420 and 840, with 56 ticks every sixth update from 2,000.
+  There is no explicit letter-position or latent gate target.
+* 192 pairs per seed for the separate action checks. Count early
+  and extra taps. Swap just the word matrices to test where the
+  answer came from. Disconnect neighbours in a separate control.
+  Include 10–12 letters, repetitions, new formulations and a
+  matched quiet test. The isolated Tk exam requires the right
+  field, a release, the exact contents and no unrelated action.
+  [Fixtures](tap_fixture.py) use artificial successes and failures.
+* At 19:26 UTC the first two endpoints were present and the
+  second pair still fitting. No graded ability result then. The
+  preflight had checked targets, gradients and agreement of online
+  and practice computations. An optimizer loss is no substitute
+  for checking every tap. This study cannot raise the B1 grade.
+
+With the matching private inputs, run in this folder. Set the
+same benchmark root as in [the build instructions](README.md).
+These are separate reproductions. Avoid overwriting a trained set.
+
+```sh
+python -I -B tap_fit.py check --source J2R
+python -I -B tap_test.py check --source J2R
+python -I -B tap_fit.py C1 G1 C2 G2 C3 G3 --source J2R
+python -I -B lineage.py --source J2R --tag K2 --steps 10800 --family writing --frozen taps
+python -I -B tap_test.py C1 G1 C2 G2 C3 G3 --source J2R
+python -I -B tap_report.py --export
+python -I -B audit.py K2
+```
+
+## 4. The owner's changing-link idea
+
+This was implemented in software. Nothing here measures a physical
+memristor. [Cascade](cascade_model.py) has 80 node voltages and a
+temporary value on each of 6,400 directed connections. Voltage and
+conductance history step together. We used a bounded local update.
+
+```
+u_i = tanh(4 (target_i - voltage_i))
+e_ij = 0.42 u_i u_j
+m_ij_next = 0.995 (1 - abs(e_ij)) m_ij + e_ij
+```
+
+An incoming event changes many wires at once. At the next tick
+each receiving node sums a fixed term and the weighted influence
+of its wire histories times the present signals. [Exact derivation](CASCADE.md#an-exact-connection-to-attention).
+There are no saved keys or stored past inputs in this model.
+The fixed circuit has exactly the same voltage equation, with
+the variable term disabled. An ordinary GRU has much less state.
+The P comparison matters for precisely that reason.
+
+| Task, complete groups /384 | C | F | G | P |
+|---|---|---|---|---|
+| [CP1](results/CP1/digest.txt) P two associations, read after five quiet ticks | 383 / 382 / 382 | 2 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| [FP1](results/FP1/digest.txt) B split question, identical trigger after four ticks | 383 / 381 / 382 | 0 / 8 / 0 | 309 / 255 / 290 | 383 / 379 / 380 |
+| FP1 E same after 32 | 149 / 137 / 68 | 0 / 0 / 0 | 95 / 38 / 59 | 384 / 289 / 300 |
+
+A clock supplied by the examiner remains a real concession. For
+CP1, solving two associations need not imply that a circuit can
+decide when to stop. [CPT](results/CPT/digest.txt) showed 434/576
+three-link groups after eight ticks and zero after five, with
+each intermediate association switched independently. Four
+links remained weak. [CP1R](pass_marks_CP1R.txt) asks for exactly
+one emission, with the network choosing the time.
+
+* [CPX](results/CPX/digest.txt) exchanged memories with alternative
+  worlds at different times. Late in the answer the early facts
+  mattered much less. [CPD](results/CPD/digest.txt) reconstructed
+  each exposure's contribution and suppressed it for three ticks.
+  The most damaging omission moved along the requested chain even
+  when the model had heard the story backwards.
+* [CPB](results/CPB/digest.txt) then removed the same fact for
+  two questions, only one of which needed it. Three links, 9,216
+  cases, memory held fixed during reading. Keeping both final
+  contributions gave 8,874 right, removing the needed one gave
+  1,889, removing its rival gave 9,195. In 2,593 questions the
+  useful contribution was weaker, removing it broke a correct
+  answer and removing the stronger one did not. This last
+  intersection is descriptive. Current strength is a poor
+  substitute for usefulness.
+* [CPJ](results/CPJ/digest.txt) let two quieter addresses agree.
+  In 319/576 direct worlds each lost alone but the pair won
+  together. The controls balancing colour frequency did not
+  clear the mark. [CAQ](results/CAQ/digest.txt) found small
+  disturbances often shrank. No evidence that chaos is needed.
+* [PW1](PULSE_WORLD.md) extended the idea to words, answers and
+  drawings. [Earlier names](results/PWF/digest.txt) were right
+  only 7.92% of the time after another role also acquired a name.
+  DW1 got 93.96% there. One surface score of 87.95% on short
+  told answers concealed how often bindings were lost. The
+  [local write rule](pass_marks_PW1R.txt) and [lesson-order test](pass_marks_BN1.txt)
+  ask different questions about this failure.
+
+**Most informative next comparison for the other branch.** Give
+the identical unfamiliar shape once as a direct request and once
+through a corrected description. While holding the final prompt
+and other inputs fixed, exchange only the stored connection
+changes between two earlier descriptions. Check whether the
+shape, scale and direction follow the donor separately. Log the
+first wrong step, later relative turns and early termination.
+If the correct plan is present and just the opening movement is
+wrong, compare practice with a stronger first-step loss to the
+unchanged control. If the description itself is missing, inspect
+the writes first. These are proposals. No results here have been
+earned on that branch.

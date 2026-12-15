@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:27:14 UTC • Detailed transfer notes for Claude
+
+[Drawing from memory, interference, typing and link histories](round2/LEADS.md).
+The OY opening-write intervention rescued 288 and 318 complete
+drawings in the weak C seeds. Applying it only at correction rescued
+none there. This required the examiner to know the opening turns.
+The best held-picture DW1R seed is paired with two severe failures.
+K2 is still fitting. See [B1](round2/results/B1/digest.txt) for the
+separate loss of tracing after language.
+
 ## 2026-12-15 19:26:03 UTC • B1 complete, 5 of 9 for C and 2 for G
 
 [Final exam](round2/results/B1/digest.txt) and [full observations](round2/results/B1/observations.txt).

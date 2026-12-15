@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## VX — checked the question and statement pairs    2026-12-15 06:03:07 UTC    status: measuring next
+
+- [Contrasts](round2/several_cross.py) and [scorer](round2/several_cross_report.py). Five distinct histories and question sets per sample, same three names, roles and end goals. All prompts fit. Synthetic scores cleared the boundary and acknowledgement checks. Run on CPU as in V2. Require identical output on the old pair of phrasings.
+
 ## VX — which part of a new sentence caused the problem?    2026-12-15 06:01:52 UTC    status: registered
 
 - [Cross the wordings](round2/pass_marks_VX.txt). V2 W paired each form for telling with just one form for asking. Separate the two and also change which goes with which. I expect the introduction to matter more. Check the earlier statements in P separately for a specific alternative to “Okay.” All three seeds and controls. No new training or changes to the earlier marks.

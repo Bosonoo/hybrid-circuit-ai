@@ -85,3 +85,59 @@ nothing about it is chosen after results are seen.
   "Stepping faster" means: the new numbers (the loop cells' and the reset line's) step at 0.002, the lower of the
   two rates CL5 starts ordinary weights at. The circuit's rate and the rest of the bank's stay as they are.
   The revision is run only for the arms whose condition holds, on seeds 1 to 3, and is judged by the same marks.
+
+NOTE 2 (2:24 am Sydney time, 15:24 UTC, 15 December): THE RESULT. THE RESET LINE WORKS; THE LOOP DOES NOT; BY THE RULE IT STAYS CF
+The nine runs went three at a time on the first machine from 08:20:48 to 13:22:19 UTC (about 1.0 s an update for
+CFB, 0.94 for CFL, 0.92 for CFR). I could not look until 15:15 UTC: the owner's computer had lost power. The digest
+was copied out at 15:17 UTC (results/circuit_lang7/digest.txt in the repository, 14,593 bytes, sha256
+fbb31262290c0b1f8e761001c4e9bd14e44266e11cfa9d119f4f3304bc417abd, checked) and the marks recomputed from it.
+Seeds 1, 2, 3; CF is CL6's run of the same seed.
+                                  CF                     CFB                    CFL                    CFR
+  told                    78.04 76.67 83.77      80.10 80.09 78.93      80.61 78.31 78.51      82.09 78.47 80.07
+  worked (cups, count,
+  light)                  68.78 70.95 79.52      74.24 74.91 72.36      75.16 72.71 72.00      78.33 73.24 74.81
+  "I don't know."         77.55 79.70 78.72      94.16 84.84 91.08      85.76 79.74 80.97      95.88 98.40 93.08
+  11 turns or more        51.67 46.67 63.89      60.56 57.22 56.11      57.22 51.11 55.56      59.44 52.78 58.89
+  bits a character        0.1526 0.1558 0.1534   0.1465 0.1481 0.1477   0.1509 0.1533 0.1524   0.1473 0.1511 0.1479
+  worked, loop cut                               70.77 63.21 67.22      58.55 64.53 56.47
+  "I don't know.", reset held shut               14.58 17.68 41.48                             9.10  6.06 15.28
+THE MARKS
+  V0  PASSES for all three arms (from rest and carried on within 0.05 points).
+  T1  FAILS for all three, on seed 3 each time: 78.93, 78.51 and 80.07 against CF's 83.77 (4.84, 5.26 and 3.70 below;
+      2 were allowed). On seeds 1 and 2 every arm is above CF (by 1.64 to 4.05). Means: CFB 79.71, CFL 79.14, CFR
+      80.21, CF 79.49. Bits a character are lower than CF's on every seed of every arm.
+  L1  FAILS for CFB and CFL: worked is +5.46, +3.96, -7.16 (CFB) and +6.38, +1.76, -7.52 (CFL) against CF; 8 were asked.
+  L2  FAILS for CFB (with the loop cut worked falls by 3.47, 11.70, 5.14) and PASSES for CFL (16.61, 8.18, 15.53).
+  R1  PASSES for CFR (95.88, 98.40, 93.08) and FAILS for CFB on seed 2 (84.84).
+  R2  PASSES for both: with the reset line held shut "I don't know." falls to 6 to 41.
+  THE RULE: no arm passes T1, so v1's network stays CF.
+WHAT IT SHOWS
+  The reset line does what it was built for. Its mean pull on an empty line is 0.94 to 0.99 on all six networks that
+  have it, and 0.002 to 0.010 on other line ends (0.14 for CFB seed 2, the one that misses R1). With it "I don't
+  know." goes from 78-80% to 93-98% (CFR).
+  The loop is used and brings nothing on balance. Cut, CFL loses 8 to 17 points on the worked threads, nearly all of
+  it on the light (seed 1: 80.31 to 32.85). But neither arm with the loop is reliably above CF there, and the sample
+  sessions still leave the ball under the left cup after a swap and say four apples or "I don't know." where five
+  is right.
+  T1 turned on one seed. CF's own three seeds spread over 7 points (76.67 to 83.77), so a 2-point allowance against
+  the same seed was tighter than the seeds allow; I did not see that when I wrote it. It stands as written.
+MY CHANCES AGAINST WHAT HAPPENED: L1 35% (failed), R1 30% (passed for CFR, failed for CFB), T1 65 to 75% (failed for
+all), the rule's choice CF 45% (it was CF).
+BESIDE THIS: v1 run 2 (CF at five million numbers) says "I don't know." 96.02, 94.96 and 96.52 without any reset line
+(pass_marks_v1_run2.txt, NOTE 3), so at full size the bar does not need it.
+
+NOTE 3 (2:24 am Sydney time, 15:24 UTC, 15 December): THE ONE REVISION IS DUE FOR CFB AND CFL, AND IS RUN NOW
+NOTE 1 fixed the condition before any result was read. Measured at 15:22 UTC on the first machine from the saved
+networks (circuit_lang7_look.py; /workspace/cl7_look.log, results/circuit_lang7/loop_share.json): the loop cells'
+share of the key lines' drive is 0.0944, 0.0877, 0.0843 for CFB and 0.0877, 0.0919, 0.0883 for CFL, under 0.10 on
+every seed of both. Their output weights have a mean size of 0.028 to 0.029: at 0.00032 a step they barely grew.
+So the condition holds for both arms with the loop, and L1 failed for both: the revision is run for CFB and CFL.
+The reset line's condition does not hold (its pull at session ends is 0.94 to 0.99, not under 0.10), so nothing is
+re-run on its account, and CFR is not run again.
+WHAT IS RUN: circuit_lang7r.py, arms CFB and CFL, seeds 1 to 3: the same networks, practice and tests, the new
+numbers (the loop cells', and in CFB the reset line's) stepping at 0.002, everything else as before. Judged by the
+same marks against the same CF runs. Results to results/circuit_lang7r/.
+WHERE: the second machine, six side by side, about two hours (about USD 1). v1 run 1, which I carried on there at
+15:16 UTC, is stopped again at a saved place to make room and carried on afterwards; it is the yardstick and can wait.
+MY CHANCES: L1 passes for CFL 25%, for CFB 25%; the loop cells' share rises above 0.25 on every seed 70%; T1 passes
+for either 30% (it needs seed 3 to come within 2 points of 83.77); the rule's choice changes from CF 15%.

@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:57:21 UTC • FP1 registered, the same trigger for every answer
+
+[Fixed signal and forecasts](round2/pass_marks_FP1.txt). The earlier
+pulse carried the question. Now the question finishes first. Learn
+to give the pending answer only when a completely identical signal
+arrives. Change the question, the facts and whether the trigger
+arrives. Also discharge all nodes before the trigger on a copy of
+the state. Does anything remain that can seed an answer? A fourth
+possible answer is silence. It too is supervised. No intermediate
+labels or new rule for the deployed companion. Fixed F, ordinary
+G and a matched GRU with changing connections alongside the circuit.
+
 ## 2026-12-15 15:54:52 UTC • CP1 code and practice locked
 
 [Exact recipe](round2/CASCADE.md#cp1-can-two-pulses-describe-a-chain).

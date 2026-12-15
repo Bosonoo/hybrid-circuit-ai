@@ -1,0 +1,81 @@
+FP1 | One voltage pattern with no information about the answer
+2026-12-15 15:57:21 UTC after CAV and CAT, before implementing the new task or fitting.
+
+Can exactly the same pulse release different answers from earlier
+thoughts? In CAV the last input was the second half of the question,
+so its strength was fixed but its contents changed. Here the whole
+question has ended before a fixed signal on three wires. The signal
+is always -1/sqrt(3) on each colour wire, zero elsewhere, for one
+tick. Unit norm. A blank instead means hold your answer. The single
+output target three quiet ticks later is red, green, blue or silent.
+There are no targets between turns. We supply the trigger and score
+at one time. This is a learned request to answer. It does not by
+itself prove internal reasoning or discovery of when to speak.
+
+Fresh C F G P, CA1 circuit, fixed circuit, GRU, and CW1 GRU with
+the same state budget as C. Same 27 inputs, four outputs, parameters
+within two percent. Three seeds. Hold starting weights fixed in a
+private file. CA1R's practice sampler with a new delay and the
+signal. Even-parity identifiers for practice, odd for evaluation.
+No role, memory or timing labels. Each step same state rule, no
+external store. Same practice and optimizer in all four. No training
+intervention on internal state. Final update only. One possible
+revision with separate confirmation. No change to the v1 candidate.
+
+12,000 updates of 96, CA1 learning-rate schedule over that length.
+First 2,400 wait 0 to 2 ticks after the last part of the question,
+then wait 0 to 8, inclusive, uniform per batch. Each batch exactly
+72 with the signal and 24 silent in random order. Random colours.
+Same complete question and two-part practice as CA1R, including
+0-6 ticks between halves. No other event after the question.
+
+Test 384 groups per panel per seed. Same groups throughout. Three
+associations AU AV BU, all different colours, in random order.
+Ask each question on a copy of the same state. Also cycle all colour
+assignments in place by one and ask the same three questions again.
+Never give an answer to the next question. Each case is scored both
+with signal and without. Whole group needs all twelve answers right.
+Balance order and colour. Use these delays after the full question.
+S whole key, delay 4. The rest are split after 4 blank steps between
+halves. A delay 0, B delay 4, C delay 8, D delay 16, E delay 32,
+F delay 96. Also I like D with a fresh unrelated statement at the
+eighth of the 16 blank ticks, same for everyone in a group. The
+extra statement has an independent colour. No examples of this
+during practice. Do not substitute a simpler group or timing.
+
+Additional tests B D, using only the six triggered cases of each
+group. Just before the fixed pulse either zero voltages, zero
+temporary links, exchange only voltages, only links or all state.
+Donors are the other colour assignment with the same question or
+a different question in the same history (cycle AU AV BU). Compare
+to all six donor answers. Require whole swaps to match unaltered
+outputs under permutation. Report separately whether zero voltages
+can be rescued with the pulse and whether no pulse would have given
+the same answer. G F have no temporary links. Also test ordinary
+full and quarter pulse held four steps on the same schedule. Report
+normal answers at pulse onset too. No timing selection. All probes
+are diagnostic. Draining a network whose only state is its nodes
+erases everything by construction. No family advantage from that.
+
+Every seed, no rounding. S A B C D E F I each >=60% whole and
+>=90% individual triggered and >=98% individual silent. Additional
+marks on each of B D separately, each requires that panel to pass.
+W. Triggered groups of six >=20 points better after three blanks
+   than on the actual pulse tick.
+U. Held full voltage loses at least 15 points on triggered groups
+   compared to the one pulse. Held quarter loses at most 5.
+V. Both changed-question and changed-fact donors move >=60% of all
+   triggered groups through voltages alone and beat links by >=25
+   points. C P only. Likewise L for links instead of voltages.
+Z. C P only. Draining all nodes before the identical trigger still
+   gives >=50% complete triggered groups. No trigger gives <=5%.
+H. S A B C D plus >=10 points more whole groups than each of the
+   other three families on D. No pooling.
+
+Forecast C passes S A B C D, W on B and D, V on B and D only.
+F G P no panel passes. I suspect the circuit will keep the pending
+answer in its voltages and learn to turn it into speech on request.
+The links may have done their work already. The stronger claim that
+one fixed input can wake an answer from the wires alone is Z. These
+are code words and discrete colours, not evidence of language skill.
+Estimated USD 0.50-1.50 for twelve fits.

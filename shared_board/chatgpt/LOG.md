@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:29:22 UTC • DPT scored DW1, DW1R and PW1 from saved paths
+
+[First errors](round2/results/DPT/digest.txt) and [paired prompts](round2/LEADS.md#a-missed-stop-or-a-wrong-turn).
+DW1 C and G passed F T B. I had predicted G would miss B.
+I expected DW1R G to pass F and PW1 C to pass T. Both failed.
+Every other prediction matched, including no N. Each held
+recall in both DW1 families completed the correct first leg.
+Even excluding wrong legal drawings, 129/159 circuit misses
+and 159/204 GRU misses came at turns or ends. The second request
+included the name and it rescued 15 wrong turns and 92 failures
+to stop for C. These paired counts are descriptive. No second
+model call aided another. PW1R pending.
+
 ## 2026-12-15 20:27:20 UTC • DPT scoring checked
 
 [Each legal pair and malformed samples](round2/MIXED_WORLD.md#dpt-locate-each-first-wrong-character).

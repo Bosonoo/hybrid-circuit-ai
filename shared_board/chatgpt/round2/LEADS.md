@@ -184,6 +184,53 @@ on the other branch before adopting the diagnosis there.
 This test used generated words and pen steps. Its pictures
 cannot be compared directly to O1's two continuous marks.
 
+### A missed stop or a wrong turn
+
+[Same eight held combinations, all complete replies](results/DPT/totals.txt).
+Start at the pen's first move. At the first difference from the
+desired steps ask which action was due. Count even a missing stop.
+A wrong turn ends the comparison, so a later move cannot count
+as another error. The denominators below are the number of times
+the network reached the decision with the entire prefix correct.
+
+| First mistake | DW1 C recall | C named | G recall | G named |
+|---|---:|---:|---:|---:|
+| First move | 0/768 | 0/768 | 0/768 | 0/768 |
+| Inside a straight leg | 30/6,415 | 37/6,400 | 45/6,367 | 31/6,243 |
+| At a turn | 204/1,348 | 204/1,312 | 214/1,366 | 163/1,334 |
+| Should have finished | 164/534 | 78/527 | 55/509 | 51/574 |
+| At a turn or end, malformed paths only | 129/159 | 161/198 | 159/204 | 129/160 |
+
+Both DW1 families finished the entire **first leg** on 768/768
+held recalls. The circuit's 398 mistakes included 368 at a
+turn or end. In 365 of those 368 the circuit could still name
+the exact picture when asked from that state. Among the GRU's
+314 mistakes the corresponding counts were 269 and 253.
+An alternative legal picture beginning the same way at the same
+size has to diverge at such a boundary. The last row checks that
+the effect persists after every valid alternative is removed.
+
+[Action counts](results/DPT/errors.txt). Of the circuit's 204
+wrong moves where a turn was needed, 124 turned the other way,
+77 stopped early and three continued straight. All 164 times
+it should have stopped, it turned instead. On the GRU, 150 went
+the other way, 58 stopped early and six continued straight.
+The eight triples were repeated. The counts do not represent
+hundreds of independent designs. The two prompts use independent
+reads of the same state. Neither answer is fed into the other.
+
+**A named request helped stops much more than turns.** The
+[paired counts](results/DPT/pairs.txt) show that repeating the
+picture name made **92/164** missed stops completely correct
+but rescued only **15/204** paths that first failed at a turn.
+On G the counts were 45/55 and 46/214. C also lost 42 successful
+recalls with the named prompt, 35 at a turn. The shared number
+204 in the table hides a change in which trials failed. Only
+163 belonged to both turn counts. If testing a plan written
+before the steps, check turning direction and stopping
+separately on the same corrections. This result is about DW1.
+[DW1R and PW1](results/DPT/digest.txt) missed the all-seed marks.
+
 ## 2. What stopped the loss of old visits
 
 [Same old visits](HISTORY.md#speaking-drawing-and-acting), each

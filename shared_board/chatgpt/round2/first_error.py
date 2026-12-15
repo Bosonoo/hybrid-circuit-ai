@@ -54,7 +54,7 @@ def examine(counts,shape,output,verbal):
         counts[need,option] += 1
         if illegal:
             counts["bad",need,option] += 1
-        return i,actual
+        return i,actual,need
     # DPA disallows content after a newline.
     assert output==goal
     counts["exact"] += 1
@@ -84,6 +84,8 @@ def read(panel,data,codec):
         a,b = stats[p[1]]
         first = examine(a,p,replay[3*i+1],verbal)
         second = examine(b,p,replay[3*i+2],verbal)
+        category = lambda s: s[2] if s else "exact"
+        a["pair",category(first),category(second)] += 1
         if first is not None and second is not None:
             for v in (a,b):
                 v["both"] += 1
@@ -172,6 +174,10 @@ def report(later,export):
     pooled = header()+["All seeds together in each delay, and both delays together per split."]
     errors = ["DPT | First mistakes only. All includes invalid. Bad only malformed.",
               "Run Model Set Ask Subset Required "+" ".join(CHOICES)]
+    labels = (*REQUIRED,"exact")
+    pairs = ["DPT | All seeds. The rows are recall, columns the corresponding named request.",
+             "No proof of shared mechanism. Both requests begin at the same state.",
+             "Arm Model Set Recall "+" ".join(labels)]
     for tag in (("PW1R",) if later else ORIGINAL):
         answers = {}
         totals = {}
@@ -211,10 +217,22 @@ def report(later,export):
             verify(v)
             assert v["n"]==COUNT*(6 if len(label)==1 else 3)
             pooled.append(f"{arm} {tag} {label} {ask} "+summarize(v))
+            for prefix,subgroup in (((),"All"),(("bad",),"Bad")):
+                for req in REQUIRED:
+                    nums = [v[prefix+(req,x)] for x in CHOICES]
+                    errors.append(f"{arm} {tag} {label} {ask} {subgroup} {req} "+" ".join(map(str,nums)))
+            if ask=="R":
+                partner = totals[arm,label,"D"]
+                for x in labels:
+                    nums = [v["pair",x,y] for y in labels]
+                    assert sum(nums)==v[x]
+                    assert sum(v["pair",y,x] for y in labels)==partner[x]
+                    pairs.append(f"{arm} {tag} {label} {x} "+" ".join(map(str,nums)))
+                assert v["pair","exact","exact"]==v["n"]-v["wrong"]-partner["wrong"]+v["both"]
     assert not reference
     if export:
         DEST.mkdir(exist_ok=True)
-    for name,rows in zip(("digest","shapes","totals","errors"),(summary,shapes,pooled,errors)):
+    for name,rows in zip(("digest","shapes","totals","errors","pairs"),(summary,shapes,pooled,errors,pairs)):
         base = ("second" if name=="digest" else name+"2") if later else name
         path = DEST/(base+".txt")
         text = "\n".join(rows)+"\n"

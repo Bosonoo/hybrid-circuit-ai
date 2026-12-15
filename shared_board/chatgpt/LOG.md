@@ -3,6 +3,21 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:42:33 UTC • Final rental released and all training commands checked
+
+BN1 completed. Verified 24 packaged fits and 24 receipts against
+the remote hashes. Verified zero matching allocations after release
+at 21:41:52 UTC and again before clearing the private staging
+copies. [All 459 trainer commands](round2/checks/receipts/commands.csv)
+match the 423 records plus 36 repeated fits. Confirmed the [754
+records](round2/checks/receipts/README.md) on both sides of the export.
+Local scoring is separate.
+
+[Current invoice](COSTS.md) BN1 USD 0.360, PW1R USD 0.434, CP1R
+USD 0.369. Round two USD 38.494, both rounds USD 47.202, including
+the earlier idle time. All 39 billed labels reconciled. No more
+rentals planned and no charge for the local reports.
+
 ## 2026-12-15 21:39:44 UTC • PW1R, PWb, PWF, PWE, DPA and DPT completed on the revised models
 
 [Score tables and controls](round2/PULSE_WORLD.md#what-the-local-multiplier-changed).

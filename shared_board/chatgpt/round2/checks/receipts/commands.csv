@@ -11,6 +11,30 @@ fit/A1u_C3_train.json,A1u,C3,3,10800,guest_fit.py,ef798338bb433e474637b382cfa8a6
 fit/A1u_G1_train.json,A1u,G1,1,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G1 --source Q1R --blocked --device cuda
 fit/A1u_G2_train.json,A1u,G2,2,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G2 --source Q1R --blocked --device cuda
 fit/A1u_G3_train.json,A1u,G3,3,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G3 --source Q1R --blocked --device cuda
+fit/BN1A_C1_train.json,BN1A,C1,1,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AC1 --device cuda
+fit/BN1A_C2_train.json,BN1A,C2,2,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AC2 --device cuda
+fit/BN1A_C3_train.json,BN1A,C3,3,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AC3 --device cuda
+fit/BN1A_F1_train.json,BN1A,F1,1,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AF1 --device cuda
+fit/BN1A_F2_train.json,BN1A,F2,2,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AF2 --device cuda
+fit/BN1A_F3_train.json,BN1A,F3,3,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AF3 --device cuda
+fit/BN1A_G1_train.json,BN1A,G1,1,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AG1 --device cuda
+fit/BN1A_G2_train.json,BN1A,G2,2,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AG2 --device cuda
+fit/BN1A_G3_train.json,BN1A,G3,3,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AG3 --device cuda
+fit/BN1A_P1_train.json,BN1A,P1,1,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AP1 --device cuda
+fit/BN1A_P2_train.json,BN1A,P2,2,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AP2 --device cuda
+fit/BN1A_P3_train.json,BN1A,P3,3,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py AP3 --device cuda
+fit/BN1B_C1_train.json,BN1B,C1,1,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BC1 --device cuda
+fit/BN1B_C2_train.json,BN1B,C2,2,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BC2 --device cuda
+fit/BN1B_C3_train.json,BN1B,C3,3,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BC3 --device cuda
+fit/BN1B_F1_train.json,BN1B,F1,1,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BF1 --device cuda
+fit/BN1B_F2_train.json,BN1B,F2,2,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BF2 --device cuda
+fit/BN1B_F3_train.json,BN1B,F3,3,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BF3 --device cuda
+fit/BN1B_G1_train.json,BN1B,G1,1,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BG1 --device cuda
+fit/BN1B_G2_train.json,BN1B,G2,2,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BG2 --device cuda
+fit/BN1B_G3_train.json,BN1B,G3,3,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BG3 --device cuda
+fit/BN1B_P1_train.json,BN1B,P1,1,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BP1 --device cuda
+fit/BN1B_P2_train.json,BN1B,P2,2,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BP2 --device cuda
+fit/BN1B_P3_train.json,BN1B,P3,3,12000,binding_fit.py,a64aedf5b97b715665b14ccdc57b96dd,python -I -B -u binding_fit.py BP3 --device cuda
 fit/CA1_C1_train.json,CA1,C1,1,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py C1 --device cpu
 fit/CA1_C2_train.json,CA1,C2,2,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py C2 --device cpu
 fit/CA1_C3_train.json,CA1,C3,3,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py C3 --device cpu

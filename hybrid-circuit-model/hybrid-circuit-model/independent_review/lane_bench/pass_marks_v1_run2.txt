@@ -106,3 +106,12 @@ hours at 64 x 256 or about 5.4 at 16 x 1,024, so the run ends about 7.8 or 9.3 h
 4.70. The half-way reading is taken when stage 1 ends.
 Everything else stands. The marked runs start now:
 V1_SET=run2 V1_ARM=CF V1_OWN=0.00032 bash vast_v1_15_dec.sh go 0.125 28000x64x256,28000x64x256
+
+NOTE 2 (9:58 pm Sydney time, 10:58 UTC, 15 December): THE SECOND STAGE IS 64 x 256, BY THE RULE; NO HALF-WAY READING YET
+I have not been able to reach either rented machine since 07:50 UTC (the owner's computer, which I work through,
+dropped its link, and the browser has to be picked again by the owner), so CL4 was not read before the runs reached
+update 28,000. By the pace read at 07:08 UTC (0.496 s an update from 07:03:52 UTC) that was at about 10:55 UTC; I
+could not look. Nothing was written to results/circuit_v1/run2/next_stage.txt, and the rule for that case is the
+plan's second stage as written: 64 readers x 256 characters. The runs carry on by themselves to update 56,000.
+The half-way reading planned for the stage's end was not taken. When the machines can be reached again a reading
+is taken from the saved places at whatever update they then hold, and it is reported with that update.

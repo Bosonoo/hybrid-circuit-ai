@@ -128,3 +128,22 @@ over updates 501-600: 0.2391 at 0.05, 0.2309 at 0.125, 0.2670 at 0.3125. The mid
 further search: the marked runs start at 0.125, the rate CL3 used at a million numbers.
 Cost of the marked runs: about 7.3 hours at USD 0.501, USD 3.70. Used so far on this machine: about half an hour.
 Everything else stands. The marked runs start now: bash vast_v1_15_dec.sh go 0.125 28000x64x256,28000x64x256
+
+NOTE 2 (5:03 pm Sydney time, 06:03 UTC, 15 December): THE RUNS ARE STOPPED AT THEIR SAVED PLACES FOR A WHILE
+The three marked runs started at 05:26:39 UTC. At update 3,500 (05:59 UTC) practice read 0.1726, 0.1732 and 0.1710
+bits a character and the small look at questions about things told 41.85%, 43.7% and 49.63% (seeds 1, 2, 3). Alone
+on the card they take 0.464 s an update; with one of CL6's short runs beside them, 0.49 to 0.56.
+CL6's rate search (pass_marks_cl6_link_memory.txt, NOTE 1) gave an early look I did not expect: with the owner's
+links that remember, a million-number cascade read 55 to 60% on the small look after 600 updates, where CL3's arms
+needed 6,000. That is a search and not a result, but it is enough to change the order of work: CL6's six marked
+runs go now, all six side by side, and this run's three seeds are stopped at their saved places meanwhile. I stop
+them just after a save (every 500 updates), so at most a few updates are done twice.
+What this changes: when this run ends. What it does not change: the network, the text and its order, the 56,000
+updates, the rate, the stage-2 rule, the tests, the marks. Each seed is started again with the same line and
+carries on from its place.
+When they are started again is decided once CL6's marks are in, and written here before it is done. If CL6's H1
+or F1 passes, v1's revision (rule 2 under WHAT FOLLOWS) will be the network the owner is waiting for, and I may
+run it before this run's remainder, so that it is the first thing finished; this run is then the yardstick the
+revision is measured against, finished after it. If neither passes, this run carries on at once.
+Under WHAT RUNS I wrote that the owner asked for results by 12:00 to 14:00 UTC. By then CL6's marked result will
+be in, and either this run or the revision will be well on; this run alone may not be finished.

@@ -103,3 +103,27 @@ for them. Nothing is stopped for this test.
 
 COST
 About an hour and a half of the second machine at USD 0.501 an hour: under USD 1. Nothing else is rented.
+
+NOTE 1 (5:03 pm Sydney time, 06:03 UTC, 15 December; no marked run has started): THE RATE SEARCH, AND THE MARKED RUNS BROUGHT FORWARD
+The selftest passed on the second machine's card at 05:36 UTC, all nine items. Beside v1's three runs CF took
+0.282 s an update and CFH 0.297, about 3.5 GB each.
+The rate search (seed 7, 600 updates, one run at a time beside v1's runs, 05:36:07 to 06:01:27 UTC), practice bits a
+character over updates 501-600, by the bank's own starting rate:
+           0.00032   0.0008    0.002     0.005
+    CF     0.1989    0.2009    0.2027    0.2084
+    CFH    0.1959    0.1961    0.1982    0.2134
+Both arms take 0.00032. It is the lowest rate the search may try (two steps below 0.002), so the search ended at its
+limit with the figures still falling a little; they are close (CFH: 0.1959 against 0.1961).
+What the search showed beside its purpose. This is one seed, 600 updates and a small look at eight readers: not a
+mark and not a result. CL3's own rate search had C and CH at 0.2413 bits over the same updates; here every run is
+between 0.196 and 0.213. The small look at questions about things told read 56.4% for CF at update 500 and 59.88%
+at update 600 (rate 0.002), and 54.65% for CFH at update 500. CL3's arms reached such figures near update 6,000.
+I write it down because it is why the order of work changes.
+The change. The six marked runs start now, all six side by side, and v1's three runs (pass_marks_v1_run1.txt,
+NOTE 2) are stopped at their saved places while they run, about forty minutes. Above I wrote "Nothing is stopped
+for this test." I take that back, for this reason: if the marked runs bear out the search's look, the bank decides
+what v1 should be, and the sooner its verdict is in, the sooner v1's revision can start. v1's runs lose nothing but
+the wait: each carries on from its saved place (circuit_v1_long.py, selftest 4).
+One rule added before any marked run, for v1's revision: if H1 passes, the revision's network is CFH; but if F1
+passes too and CF's mean is within 2 points of CFH's or above it, it is CF, which has fewer parts.
+Everything else stands: the arms, the seeds, the practice, the marks, and no declared revision.

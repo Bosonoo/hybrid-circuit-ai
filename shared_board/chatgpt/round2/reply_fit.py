@@ -7,6 +7,12 @@ import argparse
 import hashlib
 import sys
 
+import os
+
+# Permit exact arithmetic checks with deterministic CUDA kernels.
+if "check" in sys.argv:
+    os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
+
 import numpy as np
 import torch
 sys.path.insert(0,str(Path(__file__).resolve().parent))
@@ -218,6 +224,8 @@ if __name__=="__main__":
     ap.add_argument("--blocked",action="store_true")
     a = ap.parse_args()
     setup(a.device)
+    if a.names==["check"]:
+        torch.use_deterministic_algorithms(True)
     torch.backends.cuda.matmul.allow_tf32 = torch.backends.cudnn.allow_tf32 = False
     d = load_json(WORK/"practice.json")
     c = Spoken(d)

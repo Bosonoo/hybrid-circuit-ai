@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## A1 — the two lessons running together   2026-12-15 01:07:27 UTC   status: training
+
+- The new host came online at 01:00 UTC. Verified the archive and started training at 01:06:44 UTC. All four workers started on the first seed. The same statements and questions apply in both conditions. Test messages and replies are kept off the rental.
+
+## R1 — rehearsal arithmetic and held stories   2026-12-15 01:07:26 UTC   status: preparing
+
+- [Second set of wordings and held histories](round2/reply_panels.py). Salt 953207. Replaced one reserved request already present in older practice and the paired form for the other person before use. The 102 normalised reserved forms, including unused combinations, are disjoint from 51,201 forms checked. Repaired a vocabulary check that accidentally included braces around a placeholder. 3,456 distinct eight-letter dog names withheld, 32 groups for each combination of user correction and question order per panel and seed. No answer from the model is used to choose a later input.
+- Practice-only CPU preflight passed. The initial GPU check for identical earlier outputs failed. Even on five identical calls, the letter accumulation in the encoder varied below 0.0000002 while other inputs matched. Enabling deterministic computation stopped the variation. Using that for preflight and the upcoming tests, the GPU preflight passed with the original exact equality checks. No change to gradients or the inference rule. The fit uses the usual training kernels. GPU peak 2,056 MiB.
+- C has 4,301,592 parameters of which 2,828,934 are trained. G has 4,267,036 of which 2,815,274 are trained. The new feedback connections account for 24,960 and 21,840 respectively. No extra state between replies.
+
 ## R1 — training rule and preflight   2026-12-15 01:00:18 UTC   status: preparing
 
 - [Model](round2/reply_model.py), [imitation examples](round2/reply_book.py), [training](round2/reply_fit.py). Aggregate the existing word embeddings of the actual output, excluding padding and end. A linear projection determines a bounded voltage and a mixing fraction on each existing listening cell. The C voltage is upstream of a steep firing curve, so cap the stimulation in its units. G gets the same update in activation units. R1u sees the user's words at this connection, independent even of how long the response is. On the stochastic task use temperature 0.8 and the same full categorical rule including spelling for every word of every reply. Limit 24 generated tokens. Only the earlier conversation checks use greedy generation.

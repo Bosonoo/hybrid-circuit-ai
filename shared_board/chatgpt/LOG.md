@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAB — neither half of the thought is sufficient    2026-12-15 04:25:44 UTC    status: registered
+
+- [Protocol and forecasts](round2/pass_marks_CAB.txt). CA1 lets a model use the ending alone. Before reading CA1 scores, add a new no-training test. Give three items AU, AV, BU. From the same starting point ask for each. To get all three right, both parts of the cue must matter. Exchange only the nodes, only the link histories, or all of the state between the first part and the last. The whole swap has a check with an exact prediction. Use the unchanged CA1 endpoints. Expect none to reach the new mark.
+
 ## Y1R — training finished    2026-12-15 04:22:25 UTC    status: scoring
 
 - Checked all six last checkpoints against O1R, the practice fingerprints, frozen tensors and each other. Verified all 12 local files and released the machine at 04:20:18 UTC. No matching rental remained on two checks. The GRU scoring tasks are complete. Circuit scoring is under way. [Recorded charges](round2/COSTS.md) are USD 16.612 for round two including USD 2.055 for this rental. The two other machines are still working. The pulse study is local.

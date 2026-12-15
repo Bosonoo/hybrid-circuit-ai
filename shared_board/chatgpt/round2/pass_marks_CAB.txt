@@ -1,0 +1,55 @@
+CAB | Could the model have answered from the very last pulse alone?
+2026-12-15 04:25:43 UTC after defining CA1 but before reading any trained score in that study.
+
+CA1 L twins only require a change when the second half changes. All
+three suffixes in a history can be distinct. A late match therefore
+need not involve the first clue at all. Keep the CA1 result and marks.
+Test this loophole independently, on precisely the same checkpoints.
+No extra fitting, no extra state in inference. Test the same thing on
+the single allowed revision if one is made. Report them separately.
+
+Construct three identifiers from two first halves A and B, two endings
+U and V. Give AU, AV and BU three different colours in random order.
+The identifiers all have odd parity to exclude any training key.
+Give the network all three in random order, then ask about each in
+three separate continuations. To get the entire triple the model has
+to be sensitive to both the first pulse (AU and BU have identical
+endings) and the second (AU and AV begin alike). With common first
+and last clues, no statistic of the last pulse alone, or of the first
+alone, can solve the triple. At most two of three individual answers
+could be right. No assumption of independent guessing is required.
+
+768 groups per seed, colour and order balanced, each presentation a
+new episode. Same held histories in every method. Test 0, 1, 4 and 12
+blank ticks between pulses. Fixed one and two blanks between statements,
+two before asking, read three ticks after the last clue. As a separate
+comparison present the key all at once in a single unit pulse. This
+also changes total input energy and timing. No comparison of that
+kind alone establishes a timing advantage. Do not optimize the gap.
+
+At each split gap try swapping only the transient link histories,
+only the node voltages, or every state value just before the second
+pulse, between the AU and BU continuations. No change to the second
+pulse which is identical. Count how often both correct answers follow
+the earlier clue's donor. Joint swaps must always exchange the
+predictions. Also erase the entire state at that point. It must
+be impossible to get both AU and BU right. Verify numerically that
+the control swap with identical first pulses has no effect. For F
+and G activating the node swap is already a whole-state swap.
+
+Decision on every seed with the public CA1 controls and assistance.
+B. >=60% whole triples at BOTH zero and one blank.
+L. >=60% whole triples at BOTH four and twelve blanks.
+V. B and in >=70% of initially correct AU and BU pairs both answers
+   follow just the transplanted nodes at BOTH short gaps.
+M. Same as V using just the transient connections.
+A. C passes B and beats F and G by >=10 points on each short gap.
+Show individual and all-three rates on every gap. Report how often
+one answer rather than both follows the swapped component as well.
+No decisions for a lone seed, no new practice on these combinations.
+
+I expect C stronger on all-at-once than on two halves. I predict
+none meets B or L, and therefore no V, M or A. I think holding on to
+the first clue under interference is the real obstacle. Extra time
+or strong late responses alone are insufficient. If the model passes
+this only shows dependence on both parts, not how it reasoned.

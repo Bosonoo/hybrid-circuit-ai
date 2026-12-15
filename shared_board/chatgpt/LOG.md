@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:39:36 UTC • CAQ registered, does the cascade need to amplify noise?
+
+[Forecast and pass marks](round2/pass_marks_CAQ.txt). Add one
+tiny disturbance while the question is still ambiguous. Track what
+happens before the next clue and when the answer comes out. Same
+three examples per group as the main test, including all mistakes,
+in each CA1R circuit and the matched GRUs. This is a sensitivity
+check over a finite wait. It cannot establish chaos. No new fit.
+
 ## 2026-12-15 16:31:31 UTC • PWa viewer ready for the trained checkpoints
 
 A hook in [Circuit Pulse](round2/pulse_desk.py) records the actual

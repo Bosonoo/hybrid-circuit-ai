@@ -1,0 +1,50 @@
+CAQ | Must tiny disturbances grow while a thought waits?
+2026-12-15 16:39:36 UTC after CA1R, CAT and CAV. Before implementing this diagnostic.
+
+Use all nine fixed CA1R endpoints, C F G, same weights and practice
+as the second half of CAT. No choice of seed, panel or time. All
+768 triples per seed on the 12-tick held-out panel. AU AV BU must
+all be right. These artificial bipolar keys have never appeared in
+lessons. Same 27 inputs, same one-step transition for silence.
+No new network, learning, labels, memory, or inference rule.
+
+Interfere once on the first of twelve blank ticks after the first
+half of the question. Tick 0 is the interference. Tick 11 ends
+the blank interval. Tick 12 supplies the missing half as usual.
+Tick 15 is the single graded answer. Measure at 0 1 3 6 11 12
+15 24 48. The final two times have no new inputs or targets.
+Run a clean copy and four additional copies with input norms
+1e-7, 1e-6, .01, .1 relative to the unit input. Deterministic
+uniform signs over 27 wires, one vector per group, same for the
+three questions and all families. Every case counted, no search
+for a worst direction. Double precision to limit arithmetic error.
+Keep ordinary single precision totals and report any discrepancies.
+
+Report how often these copies give the same answer and get the
+whole group right. Report median and upper percentile 95 of
+the RMS difference between clean and noisy voltages divided by
+the same trial's initial RMS difference at 0. GRU uses hidden
+values. Also report absolute RMS of link differences for C. No
+single norm concatenating 80 nodes and 6400 links. Upper median
+and upper percentile by sorted zero-based index floor(n * p).
+Give counts of cases crossing amplification thresholds. The
+first two question variants need not diverge before the second
+half arrives. No claim of statistically independent questions.
+
+Report per seed. Gates for every seed per family, no pooling.
+A. Amplification. In both tiny cases at least half the trials
+   gain a factor of 10 in node RMS from tick 0 to tick 11.
+G. Repeated growth. A plus at least half gain a factor of 1.5
+   on EACH interval 0-3, 3-6 and 6-11 in each tiny condition.
+T. Useful answers. At least 80% whole groups clean and >=80%
+   at .01 at tick 15. No more than 2 points lost at .01.
+R. Resistant. T plus >=99.9% individual replies at tick 15
+   unchanged in both tiny cases and >=95% unchanged at .1.
+W. Wild. T plus at least 5% individual replies change in each
+   tiny condition at 15. No inference from late unstable replies.
+
+Predict only C passes T and R. No A G W for any family. The
+network might amplify a meaningful question but reject small
+unrelated disturbances. This tests sensitivity over a few steps.
+It cannot prove or exclude mathematical chaos, desirable noise,
+training benefit or stability in a physical device. No revision.

@@ -3,6 +3,13 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## K2 — practice and local calculation checks    2026-12-15 02:19:57 UTC   status: recipe
+
+- [Data](round2/tap_book.py), [training](round2/tap_fit.py), [unchanged marks](round2/pass_marks_K2.txt). Random models only. Both devices and both designs passed checks on the teacher, gradients and agreement between the practice calculation and the live event rule. Repeat on the intended parents at the end of J2. No K2 fitting yet.
+- Lock 10,800 updates x 96. Two facts, a correction, sometimes a click request. 64 positive typing requests, 8 questions, 8 ordinary conversation turns, 8 click-only, 8 related negatives. Every tenth batch stops earlier with a silent target. Use 32,768 invented training values after removing older practice and the test half. 28% have an intentionally repeated letter. Action targets at ticks 3, 5, 7, ... from zero. No current letter, start time or demonstration index goes into the system. No targets for reading, action type, timing decisions or memory use beyond the demonstrated keys themselves.
+- Use the whole language history. Truncate local hand practice by warming that part alone for 12 ticks on the preceding message with gradients stopped. Start with 9 ticks for 420 updates, 15 for 420 more, then 24, with a 56-tick window every sixth update after step 2,000. Negative log likelihood, seven times the weight on actual contacts. AdamW, peak .0021, warm up 180, cosine to 2.5%, 4.6 times for conductances, decay .0007, clip 1.25, deterministic FP32. All older weights frozen. The app tests use the full history with no truncation.
+- A1 replacement verified and started training at 02:17:38 UTC. Four workers checked. [Updated account](round2/COSTS.md). Added a [v1 overview](STATUS.md) separating the first combined marks from later work.
+
 ## K2 — locality fixture passed   2026-12-15 02:11:17 UTC   status: construction
 
 - [Model](round2/tap_model.py), [fixture](round2/tap_fixture.py). The new part holds sixteen common inputs, the sixteen-by-sixty-four read from the existing memory before the current write, and 28 C (29 G) voltages at each position. A linear level from the same cells at every position competes with a fixed silent current. The null character is also silent. No reading of a generated answer, keyboard focus report, sequence length or target. One directional connection to the new hand action. The earlier state has no input from it.

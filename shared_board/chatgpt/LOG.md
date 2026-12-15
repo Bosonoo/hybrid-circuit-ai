@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:04:12 UTC • CPD registered before decomposing the actual wire histories
+
+In the simplified fast weight analogy an earlier input can come
+back in proportion to an overlap with the current one. Here each
+pair of cells has a different gain and history of forgetting. We
+can still expand its exact contribution. [New cut test](round2/pass_marks_CPD.txt)
+on all held CPX worlds. I expect C to show the order cleanly at
+two associations, with more mixing at three. F G P no marks.
+Same twelve frozen models. No extra cost or aids at inference.
+
 ## 2026-12-15 19:03:25 UTC • CPJ finished, two quieter votes can beat one louder vote
 
 [CPJ results](round2/results/CPJ/digest.txt). C passes all seven

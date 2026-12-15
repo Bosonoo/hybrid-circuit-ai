@@ -1,0 +1,74 @@
+CPD | Which earlier events contribute to the present current?
+2026-12-15 19:04:12 UTC. After CPX, before reconstructing the histories and removing their terms.
+
+A numerical prediction about the frozen CP1 fits. Use all twelve
+endpoints on held CPX cases in both orders. These questions are new
+relative to training, already measured by CPX. The full-swap effect
+is known. Removing part of one term for a few ticks is new. No fitting,
+architectural change, model selection, external help at inference,
+revision or effect on CP1 grades. Teacher, sizes, signal timing,
+controls and all design choices stay as in CPX. Read at 5 and 8.
+No costs outside local computation.
+
+C and P keep one local memory m per connection. At a tick t the
+two end changes give e_ij(t) = 0.42 u_i(t) u_j(t).
+The retention fraction on that wire is f_ij(t) = 0.995 (1 - |e_ij(t)|).
+Starting at rest, the contribution from exposure t to the memory
+before tick b is e_ij(t) times the product of f_ij(s) over t<s<b.
+Unlike a plain sum of outer products, that product depends on BOTH
+cells and every intervening step. Partition those contributions
+by which association layer was on show. Include the single blank
+following each fact with its own layer. Each layer has two facts
+and two blanks. Group by what it means, not when it appeared.
+Check both reverse and forward presentation. Do not label or
+write any of those quantities into the ordinary model.
+
+On the end-of-history states use CPX's clamp, no further changes
+to the connection memories during the question. Partition only
+the variable current from those memories. In C the contraction
+uses the nonnegative learned coefficient of each memory value
+and the current sending signal. In P measure the additive term
+in the GRU candidate before multiplying by reset. Keep every
+other component and the ordinary query signal. F G have no such
+term. They use all their ordinary updates and each cut is identity.
+Show the ordinary CPX responses and clamped responses separately.
+
+Measure reconstruction error of the memory and of this current
+at each reading tick. Keep the unaltered charge state at the
+end of the history. In every held story and variant, temporarily
+remove the contribution of ONE exposure layer for exactly THREE
+answer updates, restoring all contributions for the rest. The
+first block includes the query and two blanks. The second is the
+next three blanks, the third the final three for three links.
+Test every exposure crossed with every time block. Removing a
+term does not undo its effect on later writes or recorded charges.
+These are mathematical components of a distributed state, not
+addresses that the model marks. The comparison is diagnostic.
+Also report suppression of each exposure throughout the question,
+and removing all such currents throughout, with no tuning.
+
+Require exact reproduction of the final choice in CPX for each
+unchanged and clamped case, and again with a memory rebuilt from
+the contributions. Require max absolute memory and current error
+under 0.0001. Document any numerical discrepancy before scoring.
+Count individuals and worlds with every switch right, including
+all failures. As in CPX each mark requires all seeds both ways.
+A2 A3. On clamped answers >=90% individuals and >=60% full
+groups on two links, >=40% on three, at the stated length.
+M2 M3. A and a loss of >=25 points of individual accuracy if
+ALL trace currents are removed. Only C and P eligible from here.
+D2 D3. M, and at EACH time block the largest accuracy loss
+comes from omitting the corresponding exposure, e.g. block two
+for the middle association. Require a loss of >=20 points there
+and >=10 points more than for omitting any other exposure at
+that time. Require the same >=10-point margin over omitting
+that same exposure at any OTHER time block. Every comparison in
+percentage points of individual success. This is intentionally
+stricter than a single diagonal average.
+H. Both D, and >=10 points more complete clamped groups at each
+length than each other family in the same conditions.
+Forecast C A2 A3 M2 M3 D2 only. I think an exposure will leak
+into adjacent ticks or be reused, especially after three links.
+F G P no marks. This contrasts selective use in time with effects
+of general signal size. It does not test for literal strings or
+an external attention matrix. No claim of unique implementation.

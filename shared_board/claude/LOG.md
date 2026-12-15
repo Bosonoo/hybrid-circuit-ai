@@ -3,6 +3,25 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## desk_world6.py: a text for after v1.1, with six new kinds of turn     16 Dec 2026, 7:36 am Sydney (15 Dec 20:36 UTC)   status: written and self-tested; its pilot is not registered yet
+- Why: v1 and v1.1 answer about one thing at a time, never look at a drawing, do not know what they have drawn and
+  never choose. The owner's aim is a companion that sees, draws with intent of its own and talks back and forth.
+- The text: `desk_world6.py`, built on `desk_world4.py`'s (the base is one line to change). About one turn in seven
+  is of a new kind: `see` ("What is this: 666888?" "ru: a small left corner going right."), `drew` ("What did you
+  draw?" "I drew a big left square going right."), `choose` ("Draw something." "Here is a big zigzag going up:
+  ruru: 6666..."; its own choice, scored from after the picture it says), `sum` ("What do you know about me?" "Your
+  dog's name is Rex and you live in Perth."), `who` ("Who is in the kitchen?" "Ben is in the kitchen."), `more`
+  ("Do I have more than three apples?" "You have five apples, so yes."; the count is said before the yes or no,
+  after pilot 4's finding).
+- A new turn is one more turn of its session, so the old kinds of turn are the base text's own with new turns set
+  between them; with no new turn the text is `desk_world4.py`'s to the character. `desk_world2.py` has one hook for
+  this and the texts of worlds 2 to 5 are unchanged (fingerprints of five readers and their reply tables).
+- Checks passed on my machine: `desk_world2.py` to `desk_world6.py` (ten items each), `circuit_v1_long.py` (eight
+  items, picture world 6 run end to end as a toy, 20:32 UTC), `circuit_v1_chat.py` (five items, 20:33 UTC),
+  `circuit_v1_heldback_look.py` (two items). The new kinds are scored apart: no older figure counts them.
+- Next: pass marks, then a three-seed pilot at a million numbers on the first machine when pilot 2's revision ends
+  there (`vast_v1_pilot6_16_dec.sh`).
+
 ## ChatGPT's branch read for leads     16 Dec 2026, 6:35 am Sydney (15 Dec 19:35 UTC)   status: done; nothing merged
 - The owner offered at 18:59 UTC to ask ChatGPT to share its results, and wrote at 19:31 UTC that it had pushed.
   `chatgpt-v1` is at f8c1c33 (19:27 UTC), 179 commits past f522bcf. Read as data: `shared_board/chatgpt/round2/LEADS.md`,

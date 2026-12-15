@@ -77,9 +77,21 @@ SHEET4 = SHEET5.replace("(desk_world5.py:", "(desk_world4.py:").replace(
     "               (one to five legs, each a quarter turn from the one before; no leg goes straight on or back)")
 
 
+SHEET6 = {"desk_world3": SHEET3, "desk_world4": SHEET4, "desk_world5": SHEET5}[vl.dw6.BASE_MODULE].replace(
+    f"({vl.dw6.BASE_MODULE}.py:", "(desk_world6.py:") + """New in this text (desk_world6.py), each worked out from the session so far:
+  show steps   What is this: 666888?   Look at this: 444222. What is it?        (it names the shape, or the path)
+  its drawing  What did you draw?   What was your last drawing?
+  about you    What do you know about me?   Tell me what you know about me.       (everything told about you)
+  a room       Who is in the kitchen?   Who is there in the garden?
+  counts       Do I have more than three apples?   Have I got more apples than books?
+  its choice   Draw something.   Draw anything you like.   Draw something big.   Draw a zigzag.   Draw something
+               going up.            (it says what it has chosen, then draws it; no one reply is the right one)
+"""
+
+
 def sheet():
     """What the set's network was taught to understand: by its picture world."""
-    return {1: SHEET, 2: SHEET2, 3: SHEET3, 4: SHEET4, 5: SHEET5}[vl.WORLD]
+    return {1: SHEET, 2: SHEET2, 3: SHEET3, 4: SHEET4, 5: SHEET5, 6: SHEET6}[vl.WORLD]
 
 
 def chat_file(set_, name, seed, place):
@@ -224,6 +236,12 @@ def check():
                 and wants4[1:] == ["Your picture is a big line going up: u: 888888", "ldl: 442244"] \
                 and [vl.pen_steps(w) for w in wants4[1:]] == ["888888", "442244"] \
                 and cc.strange("Draw a tiny path going left, down, left.") == []
+            vl.use_world(6)                                  # world 6: five new kinds of turn
+            wants6 = [w for _, w in vl.dw.reread("Q: Draw a tiny path going left, down, left.\nA: x\nQ: What did you draw?\nA: x\n"
+                                                 "Q: What is this: 442244?\nA: x\nQ: Who is in the hall?\nA: x\n")]
+            third = third and sheet() == SHEET6 and "What did you draw?" in SHEET6 and SHEET6.startswith(SHEET4[:20]) \
+                and wants6[1:] == ["I drew a tiny path going left, down, left.", "ldl: a tiny path going left, down, left.",
+                                   "I don't know."] and cc.strange("Look at this: 442244. What is it?") == []
             vl.use_world(1)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS, cc.tw = keep
@@ -239,7 +257,8 @@ def check():
     tell("5. a set of picture world 2 opens with its own world: the replies to changes of one word and to questions about "
          "one word are worked out without the network, its sample session is said as its test said it, the sheet is "
          "that world's, and a set of world 1 opens as before afterwards; world 3's sheet and right replies say the "
-         "picture before the drawing from memory; world 4's say the legs before the steps and have paths", wide and back and third)
+         "picture before the drawing from memory; world 4's say the legs before the steps and have paths; world 6's "
+         "have its six new kinds of turn", wide and back and third)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 

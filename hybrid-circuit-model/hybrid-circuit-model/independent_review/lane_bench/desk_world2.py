@@ -241,6 +241,12 @@ class Session(tw.Session):
         else:
             self.add(q, f"Your picture is {words(rec[0])}.", "picture", "ask", True, rec[1], t - rec[2])
 
+    def extra(self):
+        """A hook for a text built on this one (desk_world6.py): a turn of a kind this text does not have, added
+        before the next turn is chosen. Returns whether it added one. Here it never does, and it uses no random
+        number, so this text is unchanged by it."""
+        return False
+
     def pick_path(self):
         """A path's size and legs: the number of legs first, then the legs, then the size; a practice reader
         draws again until the path is not a held-back one."""
@@ -255,6 +261,8 @@ class Session(tw.Session):
         among the things a question can find not told."""
         r, pick = self.r, self.pick
         while len(self.out) < self.n_turns:
+            if self.extra():                                 # a text built on this one adds its own kinds of turn here
+                continue
             u = r.random()
             if u < tw.P_FILL:
                 q, a = pick(tw.FILL)

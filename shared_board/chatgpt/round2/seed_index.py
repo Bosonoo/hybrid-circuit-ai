@@ -98,7 +98,8 @@ def build():
         "In round one, M and H are the earlier circuit and GRU with a notebook.",
         "The three scores can reuse the same test cases. They are separate",
         "fits, not three independent collections of test questions.","",
-        "[Four leads](round2/LEADS.md) · [Skill retention](round2/HISTORY.md)",
+        "[Run settings and commands](round2/RUNS.md) · [Training receipts](round2/checks/receipts/)",
+        "· [Four leads](round2/LEADS.md) · [Skill retention](round2/HISTORY.md)",
         "· [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).",
         "Run `python -I -B seed_index.py` from the round2 directory.",""
     ]

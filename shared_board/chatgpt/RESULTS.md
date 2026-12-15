@@ -32,7 +32,8 @@ In round one, M and H are the earlier circuit and GRU with a notebook.
 The three scores can reuse the same test cases. They are separate
 fits, not three independent collections of test questions.
 
-[Four leads](round2/LEADS.md) · [Skill retention](round2/HISTORY.md)
+[Run settings and commands](round2/RUNS.md) · [Training receipts](round2/checks/receipts/)
+· [Four leads](round2/LEADS.md) · [Skill retention](round2/HISTORY.md)
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
@@ -55,8 +56,8 @@ Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) ·
 
 | Study | What changed | Measure | Scores | Finding |
 |---|---|---|---|---|
-| [L1](round2/results/L1/digest.txt#L36) · [plan](round2/pass_marks_L1.txt) | [Learned fact writes from replies](round2/train.py) | All eight in familiar visits /128 | C 3 · 0 · 0<br>G 7 · 10 · 20 | Short recall did not carry into long visits. |
-| [L1R](round2/results/L1R/digest.txt#L36) · [plan](round2/pass_marks_L1R.txt) | [Practised 24 messages and up to eight topics](round2/rehearse.py) | All eight in familiar visits /128 | C 109 · 79 · 107<br>G 118 · 122 · 119 | Longer practice helped. C lost too much prior skill. |
+| [L1](round2/results/L1/digest.txt#L36) · [plan](round2/pass_marks_L1.txt) | [Learned fact writes from replies](round2/train.py) · [test](round2/assess.py) | All eight in familiar visits /128 | C 3 · 0 · 0<br>G 7 · 10 · 20 | Short recall did not carry into long visits. |
+| [L1R](round2/results/L1R/digest.txt#L36) · [plan](round2/pass_marks_L1R.txt) | [Practised 24 messages and up to eight topics](round2/rehearse.py) · [test](round2/rescore.py) | All eight in familiar visits /128 | C 109 · 79 · 107<br>G 118 · 122 · 119 | Longer practice helped. C lost too much prior skill. |
 | [LX](round2/results/LX/digest.txt#L21) · [plan](round2/pass_marks_LX.txt) | [Checked which words were available before speech](round2/readback.py) | Blind known correct % with live writes | C 38.9 · 15.8 · 29.6<br>G 43.5 · 46.1 · 71.1 | Interruptions damaged storage as well as answers. |
 | [N1](round2/results/N1/digest.txt#L6) · [plan](round2/pass_marks_N1.txt) | [Updated slow weights from daily activity](round2/overnight.py) | First cold correct /64 | C 64 · 62 · 64<br>G 63 · 64 · 64 | Both retained facts after losing the live state. |
 | [SX](round2/results/SX/digest.txt#L3) · [plan](round2/pass_marks_SX.txt) | [Taught a feedback circuit the three-cup game](round2/switches.py) | Flawless 2,048-event streams /200 | D 200 · 200 · 200<br>S 200 · 200 · 200<br>G 200 · 200 · 200 | Both circuit designs and the GRU sustained tracking. |
@@ -68,7 +69,7 @@ Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) ·
 
 | Study | What changed | Measure | Scores | Finding |
 |---|---|---|---|---|
-| [J1](round2/results/J1/digest.txt#L17) · [plan](round2/pass_marks_J1.txt) | [Joined commands, pixels and the existing speaker](round2/joint.py) | New named reaches /384 | C 292 · 371 · 252<br>G 49 · 96 · 82 | New requests and corrections caused errors. |
+| [J1](round2/results/J1/digest.txt#L17) · [plan](round2/pass_marks_J1.txt) | [Joined commands, pixels and the existing speaker](round2/handpractice.py) · [test](round2/world.py) | New named reaches /384 | C 292 · 371 · 252<br>G 49 · 96 · 82 | New requests and corrections caused errors. |
 | [J1R](round2/results/J1R/digest.txt#L17) · [plan](round2/pass_marks_J1R.txt) | [Varied requests and included quiet corrections](round2/steadier.py) · [test](round2/steady_test.py) | New named reaches /384 | C 384 · 384 · 384<br>G 383 · 384 · 384 | Broader lessons rescued the hand. |
 | [JX](round2/results/JX/digest.txt#L5) · [plan](round2/pass_marks_JX.txt) | [Switched memories between histories](round2/handover.py) | Both answers followed donor after 24 /384 | C 370 · 370 · 380<br>G 379 · 360 · 374 | Speech and action shared remembered information. |
 | [D1](round2/results/D1/digest.txt#L6) · [plan](round2/pass_marks_D1.txt) | [Made the hand follow a plan from words](round2/pen_practice.py) · [test](round2/pen_test.py) | Reserved angles made /attempts | C 4/103 · 0/100 · 0/108<br>G 0/100 · 2/107 · 6/104 | Poor control on the first drawing test. |
@@ -89,7 +90,7 @@ Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) ·
 | [W1R](round2/results/W1R/digest.txt#L10) · [plan](round2/pass_marks_W1R.txt) | [Sharpened updates and reweighted path errors](round2/polish_fit.py) · [test](round2/polish_test.py) | Both corrected histories exact /192 | C 192 · 192 · 192<br>G 188 · 192 · 184 | Restored precision in familiar language. |
 | [W1Rf](round2/results/W1Rf/digest.txt#L12) · [plan](round2/pass_marks_W1R.txt) | [Rechecked W1R with different wording](round2/polish_test.py) | New-wording pairs exact /192 | C 71 · 90 · 112<br>G 117 · 145 · 123 | New wording still broke entire visits. |
 | [F1](round2/results/F1/dialogue.txt#L9) · [plan](round2/pass_marks_F1.txt) | [Learned which unlabelled correction to apply](round2/refer_fit.py) · [test](round2/refer_test.py) | Familiar whole pairs /224 | C 118 · 165 · 130<br>G 142 · 212 · 198 | Correcting by context alone remained unreliable. |
-| [F1R](round2/results/F1R/dialogue.txt#L9) · [plan](round2/pass_marks_F1R.txt) | [Practised contrasting correction targets](round2/contrast_fit.py) | Familiar whole pairs /224 | C 176 · 220 · 194<br>G 174 · 217 · 194 | The contrast improved follow-up behaviour. |
+| [F1R](round2/results/F1R/dialogue.txt#L9) · [plan](round2/pass_marks_F1R.txt) | [Practised contrasting correction targets](round2/contrast_fit.py) · [test](round2/revision_test.py) | Familiar whole pairs /224 | C 176 · 220 · 194<br>G 174 · 217 · 194 | The contrast improved follow-up behaviour. |
 | [I1](round2/results/I1R/continuous.txt#L4) · [plan](round2/pass_marks_I1.txt) | [Examined all skills on one model](round2/assemble.py) · [test](round2/integrated_test.py) | All six outcomes /128 | C 1 · 0 · 0<br>G 0 · 0 · 1 | Acting interfered with subsequent recall. |
 | [K1](round2/results/K1/digest.txt#L6) · [plan](round2/pass_marks_K1.txt) | [Reopened portable I1R on CPU](round2/deliver.py) | Ticks in exact replay | C 1424 · 1424 · 1424<br>G 1424 · 1424 · 1424 | All packages and restores matched. |
 | [IX](round2/results/IX/digest.txt#L6) · [plan](round2/pass_marks_IX.txt) | [Restored old word matrices after acting](round2/interference.py) | Restored colour /128 | C 128 · 128 · 128<br>G 128 · 128 · 128 | The interference involved word memory. |

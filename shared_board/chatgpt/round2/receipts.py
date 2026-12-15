@@ -106,6 +106,35 @@ def summary(data,source):
             len(pick("milestones","log")))
 
 
+def stopped(data,file):
+    # Replay the old fail-fast rule on the saved single-precision checks.
+    path = BASE/"results"/"PWN"/file.name.replace("_result","_precise")
+    precise = json.loads(path.read_text(encoding="utf-8"))
+    assert data["meta"]==precise["meta"]
+    assert data["cases"].keys()==precise["single"].keys()
+    for side,v in data["cases"].items():
+        other = precise["single"][side]
+        assert other.keys()-v.keys()=={"shift"}
+        assert all(value==other[k] for k,value in v.items())
+        assert not any(a["above"] for a in other["shift"])
+
+
+def stop_case():
+    names = [a+s for s in "123" for a in "CFGP"]
+    past = set(p.name.split("_")[2] for p in (OUT/"stopped").glob("*.json"))
+    assert past==set(names[:7]) and names[7]=="P2"
+    first = None
+    for n in names:
+        path = BASE/"results"/"PWN"/f"PWN_PW1_{n}_precise.json"
+        panels = json.loads(path.read_text(encoding="utf-8"))["single"]
+        for side in panels.values():
+            for v in side["shift"]:
+                assert not v["tokens"]
+                if v["above"] and first is None:
+                    first = (n,v["above"],v["elements"])
+    assert first==("P2",12,272400),first
+
+
 def verify(write=False):
     counts = {}
     buffer = StringIO(newline="")
@@ -117,11 +146,14 @@ def verify(write=False):
         data = json.loads(f.read_text(encoding="utf-8"))
         check_value(data)
         counts[kind] = counts.get(kind,0)+1
+        if kind=="stopped":
+            stopped(data,f)
         if kind.startswith("fit"):
             assert set(data)<=TRAIN
             writer.writerow(summary(data,f))
     assert counts==dict(fit=369,fit_repeat=36,sleep=168,sleep_final=48,
                         sessions=42,stopped=7,examples=30),counts
+    stop_case()
     csvfile = OUT/"training.csv"
     if write:
         csvfile.write_text(buffer.getvalue(),encoding="utf-8",newline="\n")

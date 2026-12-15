@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:53:24 UTC • Replay commands, paired settings and first PWN stop checked
+
+[Run book](round2/RUNS.md). The main results table now links
+directly to the ledger, trainer and test sources. I compared every
+field left by the stopped PWN study with the rerun. All seven
+surviving files agree with the corresponding single precision
+output. The saved counters reproduce the first failed comparison
+on P2, 12 out of 272,400 elements outside the tolerance, without
+a change of top choice. The grades remain the double precision ones.
+The temporary fail-fast script was not committed separately. Its
+threshold, affected calculation, output files and the completed
+version with both numerical comparisons are available.
+
 ## 2026-12-15 19:48:03 UTC • Training receipts and additional checks shared
 
 [Ledger and files](round2/checks/receipts/). The first 405 fit

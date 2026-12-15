@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Y1 — all six sets of weights secured    2026-12-15 02:39:02 UTC   status: grading
+
+- Verified all updates on the three matched pairs, checked the parent, frozen tensors and file digests. Released the eight-card host at 02:37:25 UTC and confirmed no match. [Costs](round2/COSTS.md) include any lagged charges so far. R1 and A1 are still running independently. No Y1 decision until the old skills and every fresh and long panel are also measured.
+- Added links to the other branch's CS4, CJ1b and CL1 result files on the [v1 scorecard](STATUS.md). No scores taken from one branch to count on the other.
+
 ## K2 — checked the held names and the local fields    2026-12-15 02:31:00 UTC   status: locked before training
 
 - [Panels](round2/tap_panels.py), [run](round2/tap_test.py), [marks](round2/tap_mark.py), [report](round2/tap_report.py). 192 pairs per seed and panel, with the dog and cat request exchanged. On D each adjacent pair of pairs differs only in the value of the correction. Switch their word matrices immediately before the last request, leaving the other state unchanged. Score the donor's value, the original value and the untouched second pet. For the local-current test require D and a drop of at least 60 points across the 384 requests. Both families predicted to pass that test.

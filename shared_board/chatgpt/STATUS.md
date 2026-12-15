@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 07:13 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 07:34 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -83,6 +83,12 @@ differences between seeds. A good average can hide a bad run.
   moved the earlier facts. Different paired probes, same circuit.
   [One external input](round2/results/CAR/second.txt) per node gave
   1,252 simple pairs. Eight gave 2,297. There is no hard pruning rule.
+* **Fixed voltage.** With a twelve-step wait between clues, a
+  [brief final pulse](round2/results/CAV/second.txt) gave 2,255 of
+  2,304 triples. Holding the full input for four steps gave 570.
+  Four quarter-strength inputs gave 2,235. [Reading the brief pulse](round2/results/CAT/second.txt)
+  immediately gave only 422. Three steps worked well and twelve
+  lost more than half. This model was trained with three.
 * **Conversation.** On [Q1R](round2/results/Q1R/fresh.txt) both
   models got all twelve replies in all 1,536 familiar visits, including
   a change of order on a separate panel. With new wording that fell
@@ -166,6 +172,13 @@ passes to this model. They help narrow down the problem.
   supplied facts on all three seeds. GRU scores were 66.82%, 0% and
   49.72%. Starting from rest after continuous practice is a confound.
   These are different inputs and training conditions from I1R.
+* **Newer character evidence.** [Claude's CL6](https://github.com/Bosonoo/hybrid-circuit-ai/blob/claude-v1-hand/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_lang6/digest.txt)
+  gave a cascade 6,144 changing links. On identical-format questions
+  to its CL3 comparison it got 78.04%, 76.67% and 83.77% against
+  56.14%, 55.85% and 53.95%. Clearing the changes at line ends
+  took each run to zero. This comparison is between Claude's own
+  character circuits. The unknown answers were still below 80%.
+  Neither this test nor DW1 measures open conversation.
 
 ## What still needs proving
 

@@ -3,6 +3,42 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 07:33:58 UTC • CAV, CAT, CAJ and CAM completed on CA1R
+
+All nine final endpoints, C F G, original registrations, all held
+inputs and intact outputs checked. No additional fitting. Same
+pulse amplitudes, one final colour label and observer timing as
+[CA1](round2/CASCADE.md). Only the examiner controls routes, time,
+reference histories or voltage profiles. No test for v1 here.
+
+* [CAV](round2/results/CAV/second.txt). C passed B O J on S.
+  I missed J. C passed B only on each split test. The longer
+  one was unexpected. F and G none. I wrongly expected G to
+  pass B on S. Twelve quiet steps between cues, count all three
+  replies. A brief final pulse gave 2,255 successes, holding it
+  at full strength 570, half strength 1,903, quarter strength 2,235.
+  Only the last cue changes. On the full uncut pulse the sign of
+  the strongest incoming signal disagreed with the external sum
+  about 25% of the time here.
+* [CAT](round2/results/CAT/second.txt). All five C panels passed
+  B W H only. I missed both twelve-gap passes. F and G none.
+  I expected B W H for G on S. No support for either more and
+  more time or stopping a step earlier under these protocols.
+* [CAJ](round2/results/CAJ/second.txt). A M both C panels as
+  expected. The one-blank paired task missed the predicted H.
+  Two crossings nearly restored the original behaviour under
+  both reference conditions, even though the answer takes more
+  ticks. F and G none as expected.
+* [CAM](round2/results/CAM/second.txt). C R Q on S. I expected
+  T instead of Q. R Q T on gap one as expected. F and G
+  passed nothing as predicted. Switching the strongest input
+  indices alone produced many errors but did not reliably carry
+  the other answer. No learned pruning or speed claim.
+
+One mixed-world rental did not get past image startup. It was
+released unused. Another has been requested for the same job.
+No duplicate fits or abandoned training.
+
 ## 2026-12-15 07:24:02 UTC • DW1R code for the direction connection is locked
 
 [Training and fixed wiring](round2/world_revision.py). The CPU

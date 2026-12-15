@@ -13,6 +13,47 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## How long to hold the voltage, and how far the signal travels
+
+On [the revised circuit](round2/results/CAV/second.txt), give the first
+half of a question, wait twelve ticks, then give the last half.
+Allow four ticks from that final cue through the readout. The same
+2,304 held groups are used in each row. Every answer must be right.
+
+| Last signal, one strength per tick | Circuit | Fixed links | GRU |
+|---|---:|---:|---:|
+| 1, 0, 0, 0 | **2,255** | 140 | 319 |
+| 1, 1, 1, 1 | 570 | 26 | 181 |
+| ½, ½, ½, ½ | 1,903 | 78 | 221 |
+| ¼, ¼, ¼, ¼ | 2,235 | 91 | 151 |
+
+The brief pulse was the only version practised. Four small inputs
+with the same total amplitude worked nearly as well. Four full
+inputs disrupted the result. These amplitudes are not measurements
+of electrical power. With the brief pulse, keeping the strongest
+eight exits of each node gave 1,546, eight random exits 380 and
+one exit 329. Choosing the strongest eight **at each receiver**
+gave 1,996. All these cuts are limited to the last four ticks.
+On the uncut run, other incoming signals collectively reversed
+the strongest one's sign about a quarter of the time.
+
+[Leave the circuit alone](round2/results/CAT/second.txt) after the
+final pulse and read at different times. On the same triples the
+score was 422 immediately, 1,481 after one tick, 2,222 after two,
+2,255 after three, 1,049 after twelve and 96 after 96. The model
+has a useful time to answer. A person chose when to read it.
+
+[Keep the time fixed](round2/results/CAJ/second.txt) and limit how
+often the first clue can cross from one node to another. With one
+quiet step between clues and two questions per group, one crossing
+got 955 right and two got 2,232 against 2,272 unrestricted. With
+a conflicting signal in the blocked paths those counts became 10
+and 2,238. [Reusing a fixed list of eight](round2/results/CAM/second.txt)
+instead of recalculating which inputs mattered reduced the score on
+three questions from 2,139 to 1,013. The list depends on the question
+and the current state. The index list alone did not reliably tell
+the circuit which answer to give.
+
 ## The circuit knew what picture you asked for
 
 [Ask in two ways from exactly the same state](round2/results/DPX/DW1_digest.txt).

@@ -3,6 +3,7 @@
 [Every study and its measures](../RESULTS.md#one-line-per-experiment) ·
 [Training ledger](checks/receipts/training.csv) · [Extra records](checks/receipts/) ·
 [Raw result file index](checks/result_files.csv) ·
+[Other input streams and pulse traces](checks/streams/README.md) ·
 [Sample inputs, replies and actions](checks/examples/README.md) ·
 [Complete visits and blind questions](checks/visits/README.md) ·
 [Log in UTC](../LOG.md) · [Bills](COSTS.md)
@@ -19,6 +20,7 @@ python -I -B seed_index.py
 python -I -B example_index.py
 python -I -B full_visits.py
 python -I -B result_files.py
+python -I -B recorded_inputs.py
 python -I -B history.py
 python -I -B candidate_state_map.py
 python -I -B candidate_seal.py forms

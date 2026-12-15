@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:48:53 UTC • Sessions, changes and the pulse examples
+
+[Additional input sets](round2/checks/streams/README.md).
+48 two-night histories, all 129 groups of restart prompts with
+24 matching morning readers, and the two recorded illustrations
+of the first three CAB questions. Verified against the original
+archive. Corrected the location of the second initialization
+hash list in the exporter. Both sets match the earlier CADx
+reports. The source corpus remains private and can be identified
+by its published fingerprints. No extra ability claims.
+
 ## 2026-12-15 20:47:00 UTC • 2,862 original result records checked against public files
 
 [Raw index](round2/checks/result_files.csv). All fields and

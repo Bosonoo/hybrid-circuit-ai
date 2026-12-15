@@ -17,12 +17,12 @@ TRAIN = set("""added additional arm as_of bank base batch blocked body_hash cali
 carried cases common connected device draw earlier elapsed ended eye_hash finished
 front graph hold inputs kind last local log milestones model_hash model_parent
 name pairs parameters params parent peak pool practice practice_checksum
-practice_count previous restored resume retinal seconds seed started state
+practice_count previous restored resume retinal seconds seed source started state
 state_per_session tag total trainable turns updates vocabulary widths""".split())
 SESSIONS = ("Q1","Y1","Y1R","Z1","Z1u","Z1R","Z1Ru")
 COMPLETED = set("""A1 A1u CA1 CA1D CA1O CA1Q CA1R CP1 CW1 CW1O CW1R
 D1 D1R DW1 DW1R E1 F1 F1R FP1 H1 H1R I1R J1 J1R J2 J2R L1 L1R M1 M1R
-O1 O1R P1 P1R PW1 Q1 Q1R R1 R1R R1Ru R1u V2 V2u W1 W1R Y1 Y1R Z1 Z1R Z1Ru Z1u K2""".split())
+O1 O1R P1 P1R PW1 Q1 Q1R R1 R1R R1Ru R1u V2 V2u W1 W1R Y1 Y1R Z1 Z1R Z1Ru Z1u K2 CP1R""".split())
 VALID = r"[A-Za-z0-9_]+[.]json"
 LONG = {"body_hash","eye_hash","model_parent","model_hash"}
 
@@ -151,7 +151,7 @@ def verify(write=False):
         if kind.startswith("fit"):
             assert set(data)<=TRAIN
             writer.writerow(summary(data,f))
-    assert counts==dict(fit=375,fit_repeat=36,sleep=168,sleep_final=48,
+    assert counts==dict(fit=387,fit_repeat=36,sleep=168,sleep_final=48,
                         sessions=42,stopped=7,examples=30),counts
     stop_case()
     csvfile = OUT/"training.csv"

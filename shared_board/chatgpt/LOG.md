@@ -3,6 +3,23 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:34:12 UTC • CP1R weights verified, PW1R starting
+
+[Bill](round2/COSTS.md) and [fit receipts](round2/checks/receipts/training.csv).
+Twelve CP1R endpoints of 18,000 updates each and twelve receipts
+all matched before release. The first release command lacked its
+status lookup and stopped. I supplied the missing check, verified
+the files and confirmed zero matching allocations at 20:33:34 UTC.
+CP1R USD 0.330 posted, including the failed startup. Later billing
+can revise this. K2 now USD 0.449. Round two USD 37.661, both
+rounds USD 46.369. Local assessment under the registered rules.
+
+[PW1R](round2/pass_marks_PW1R.txt) starts at 20:33:59 UTC, four
+3090s together for USD 0.65 an hour. It tests a local decision
+to change a link during a conversation. All later grades,
+matched starts and extra readers were fixed in advance. No
+concurrent rental on this branch.
+
 ## 2026-12-15 20:32:13 UTC • PWN failure reproduced exactly on the local system
 
 [Seven files matched and P2 stopped](round2/checks/PWN/stop.txt).

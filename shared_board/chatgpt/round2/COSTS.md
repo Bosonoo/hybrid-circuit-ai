@@ -38,22 +38,23 @@ branch only. The owner's limit is US$50. No model files on Git.
 | DW1R revised | 2.526 | 0.233 | 0.001 | 2.760 |
 | PW1 | 0.345 | 0.016 | 0.001 | 0.362 |
 | J2 | 0.171 | 0.016 | 0.004 | 0.191 |
-| K2 | 0.407 | 0.037 | 0.001 | 0.445 |
+| K2 | 0.411 | 0.037 | 0.001 | 0.449 |
 | CP1 | 0.334 | 0.015 | 0 | 0.349 |
 | FP1 | 0.317 | 0.015 | 0 | 0.332 |
 | J2R | 0.752 | 0.034 | 0.002 | 0.788 |
+| CP1R | 0.315 | 0.015 | 0 | 0.330 |
 
-**Round two total USD 37.327** as checked at 2026-12-15 20:02:43 UTC.
+**Round two total USD 37.661** as checked at 2026-12-15 20:33:45 UTC.
 
-The owner set a USD 50.00 cap for **round two**. Remaining in that round USD 12.673.
-Round one USD 8.708. Both rounds together **USD 46.035**.
+The owner set a USD 50.00 cap for **round two**. Remaining in that round USD 12.339.
+Round one USD 8.708. Both rounds together **USD 46.369**.
 The earlier billing observation of about USD 45.65 is consistent with
 including both rounds. Later charges and delayed posting can change totals.
 The separate first invoice matched USD 8.621 compute, 0.068 disk, 0.019
 transfer. Every second-round label in the bill is included here.
 Other researchers are outside this ledger.
 
-K2 released. CP1R starting.
+CP1R released. PW1R starting.
 
 **Monitoring interruption, 15 December UTC.** CW1 completed around 09:11
 and Z1R around 09:35. I left those machines allocated until 15:13

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAH — ready to measure    2026-12-15 05:01:13 UTC    status: measuring next
+
+- [Code](round2/cascade_paths.py) and [decisions](round2/cascade_paths_report.py). Checked the uncut transitions against all three original implementations on artificial weights, self and other exclusion, complementary swaps, whole exchange, denominators and threshold logic. Use generator seed 805570 plus sixteen times the training seed plus panel index for the random cut. Same endpoints, practice, labels and timing as CA1. No parameter or model selection.
+
 ## CA1 and CAB — the facts and the half question live in different places    2026-12-15 04:59:15 UTC    status: complete
 
 - [CA1](round2/results/CA1/digest.txt). C passes S L D T M G. F passes none. The GRU passes L K. My predictions were wrong about durability, the ten-point win over G on both tests, and fading too soon on C. All three circuit seeds met those marks. Only G showed a large enough difference for the strongest tenth. At 32 quiet ticks C's measured voltage differences shrank at the median and 95th percentile. No evidence here that chaos is required. The circuit has 6,480 temporary numbers to F's 80 and G's 58. [Equations and assistance](round2/CASCADE.md). All nine trained on identical streams with only the final colour as target. Human choice of channels, timing, code and local learning rule. No previous lessons, separate store or protected answer state.

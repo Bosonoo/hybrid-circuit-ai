@@ -165,3 +165,25 @@ Export CA1 first. Each CAB result has to match a recorded endpoint.
 The panels need no extra training. The final accuracy per group counts
 only all three correct. Single-answer figures also include the two
 questions that can sometimes be answered from one half alone.
+
+## CAH. Are the paths just self feedback?
+
+[Compare](pass_marks_CAH.txt) two kinds of change. Exchange just
+the temporary connections between distinct nodes, or just those
+that return to their own node. This moves the stored state. Then
+try dropping a single current into each node on every tick of the
+answer. Remove its own feedback, its largest other input or one
+random other input. This changes the way it answers. The tests can
+disagree if the strongest connections and the most useful memories
+are in different places. The GRU's cut affects the candidate alone.
+
+```sh
+python -I -B cascade_paths.py C1 F1 G1 C2 F2 G2 C3 F3 G3
+python -I -B cascade_paths_report.py --export
+python -I -B audit.py CAH
+```
+
+The CA1 and CAB reports must already exist. Every unmodified
+answer, question and endpoint must match. A measured contribution
+belongs to a particular time, even if the same connection carries
+a very different current at the next step.

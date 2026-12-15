@@ -3,6 +3,34 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CL5: clumps that keep nothing, inside the cascade (the owner's idea of 15 December)     15 Dec 2026, 02:42 UTC   status: registered; runs after CL4
+- The owner asked (01:57 UTC) whether clumps of transformers could be mixed into the circuit: the circuit passes its
+  own voltages to a transformer and gets something back; the transformer remembers nothing, that is the circuit's job.
+  It stays one stateful model as long as the clump keeps nothing from beat to beat and is trained with the circuit.
+- Pass marks: `pass_marks_cl5_clumps.txt` (02:42 UTC). Script: `circuit_lang5.py` (selftest: the state carried on is
+  the cascade's cell voltages and nothing else; nothing later in a text reaches an earlier reply).
+- Where: between layers 2 and 3 of CL3's cascade. At the start of each beat a clump is given the arriving character
+  and the voltages of layers 1 and 2, and gives back 96 values that layers 3 and 4 and the output cells read through
+  gates. Three clumps, a million numbers an arm: CA, lookup cells, attention built from circuit parts (a link whose
+  conductance is the exponential of how well a query matches a key; a node tied to several voltages settles at their
+  conductance-weighted average, which is attention's weighted average); CT, an ordinary transformer; CM, a plain
+  network with no attention. Each against C, CL3's own runs.
+- Not in this test: a clump whose values go back into the layers it reads (a loop through the clump).
+- For anyone building on it: `circuit_lang5.Lookup` is the lookup; `ClumpCascade.forward` shows where a clump's values
+  enter the cascade.
+
+## CL4: how much text practice sees at once     15 Dec 2026, 02:12 UTC   status: registered; runs after CL3's first group
+- Why: CL1's two learners both lose replies with the distance since a thing was told (the cascade 67.96% at 1-2
+  turns and 23.33% at 11 or more; the GRU 77.84 and 28.89, seed 1). What they share is practice on 256 characters at
+  a time, about four turns.
+- Pass marks: `pass_marks_cl4_practice_window.txt` (02:12 UTC, one note). Script: `circuit_lang4.py`. The same
+  16,384 characters an update read as 16 readers x 1,024 characters; arms C and CH, each against its own CL3 runs.
+
+## A way to type to a trained network     15 Dec 2026, 02:20 UTC   status: done
+- `circuit_chat.py` opens a network of CL1, CL3, CL4 or CL5 and reads typed lines to it one character a beat. It
+  saves the network's cell voltages after every turn and the next chat carries on from them; it marks each reply
+  right or wrong against `talk_world.reread`. `python -I -B -u circuit_chat.py sheet` prints what the text teaches.
+
 ## CS4: a hold switch on the loop cell cures the fading seed and learns the cups twice as fast     14 Dec 2026, 23:15 UTC   status: done
 - The owner asked at 21:52 UTC for bold steps on the circuit's reasoning and language. This is the first: one more
   switch on every looped cell, in series between the cell's node and all of its links, worked by a control node that
@@ -62,7 +90,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Files: `results/circuit_lang2/README.md`, `digest.txt`.
 
 ## CL3: the cascade with memory cells, with a looped layer, with both     15 Dec 2026, 01:22 UTC   status: running
-- Pass marks: `pass_marks_cl3_cascade_parts.txt` (01:03 UTC, two notes). Script: `circuit_lang3.py`.
+- Pass marks: `pass_marks_cl3_cascade_parts.txt` (01:03 UTC, three notes). Script: `circuit_lang3.py`.
 - Arms, a million numbers each: C (the cascade), CH (one cell in three a memory cell: a small capacitance and a
   hold switch that is shut most of the time and opens to take a new value), CK (the third layer a looped layer of
   CS4's cells), CKH (both), GRU. Practice puts readers back to rest now and then; every run is tested from rest and
@@ -70,6 +98,10 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Something found on the way: a hold switch left to practice alone ends up open for good or shut for good within
   a few hundred updates (its gate has a high gain). CL3 holds each switch's share of time open where it was built
   and lets practice learn when it opens.
+- So far (02:42 UTC): the pilot chose 0.125 for C and CH and 0.005 for the GRU. The marked runs of C, CH and the
+  GRU started 01:54:52 UTC. The GRU's seeds 1 and 2 answer 56.04% and 68.62% of questions about things told from
+  rest, and 55.98% and 68.51% carried on: with restarts in practice the from-rest test is sound for it (in CL1 its
+  seed 2 scored 0.0 from rest).
 
 ## CS2i: the tied link keeps the loop's jobs; the tie is what matters; continuing practice as built does harm     14 Dec 2026, 19:28 UTC   status: done
 - Result, from `results/circuit_state2i/digest.txt` (sha256 ed1ce349...), seeds 1-3, cups game on beats 129-256:

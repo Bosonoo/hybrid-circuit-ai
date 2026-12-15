@@ -31,6 +31,7 @@ usage (from lane_bench/):
   python -I -B -u circuit_v1_long.py rates --set run1 --arm CH --numbers 5000000 --plan ... --lrs 0.05,0.125,0.3125
   python -I -B -u circuit_v1_long.py all --set run1 --arm CH --lr 0.125 --numbers 5000000 --plan ... [--seeds 1,2,3]
   python -I -B -u circuit_v1_long.py digest --set run1
+  python -I -B -u circuit_v1_long.py peek --set run1 --arm CH --seeds 1,2,3 [--cpu]     (runs still practising, tested as they stand)
   python -I -B -u circuit_v1_long.py say --set run1 --arm CH --seed 1 [--place] "My picture is a big line going up." "Draw my picture."
 """
 import argparse
@@ -334,6 +335,29 @@ def run(set_, name, seed, dev, lr0, numbers, plan, tag="", stop=None, own=None):
         v1.unpoint()
 
 
+def peek(set_, name, seed, dev):
+    """A run still practising, tested as it stands: its last saved place, on the fresh sessions from rest, with
+    the drawings scored and the sample session typed. It reads the place and changes nothing of the run. The rate
+    is still high in mid-practice, so this reads lower than the same network will at its end."""
+    ck = torch.load(place_path(set_, name, seed), map_location=dev, weights_only=False)
+    v1.point(ck["numbers"], 256)
+    try:
+        arm = make_arm(name, seed, dev, target=ck["numbers"])
+        arm.net.load_state_dict(ck["net"])
+        res = dict(set=set_, arm=name, seed=seed, update=ck["update"], total=sum(p[0] for p in ck["plan"]),
+                   fresh=v1.bench(arm, dw.PRACTICE_TURNS), sample=cl.say(arm, v1.SAMPLE))
+        (v1.OUT / set_ / f"peek_{name}_s{seed}_u{ck['update']}.json").write_text(json.dumps(res, indent=1))
+        f, d = res["fresh"], res["fresh"]["draw"]
+        print(f"[{set_} {name}_s{seed} at update {ck['update']:,} of {res['total']:,}] from rest: told {f['told']}% (11 turns "
+              f"or more {f['gap']['11+']}%) not-told {f['untold']}% bits {f['bits']}; drawn from what was told {d['told']}% "
+              f"(after a change {d['told_after_change']}%), asked outright {d['outright']}% (held-back pictures "
+              f"{d['outright_new']}%); sample session {sum(a == b for a, b in zip(res['sample'], v1.SAMPLE_WANT))} of "
+              f"{len(v1.SAMPLE)} right", flush=True)
+        return res
+    finally:
+        v1.unpoint()
+
+
 # ------------------------------------------------------------------------------------ several runs side by side
 def launch(jobs, set_):
     """jobs: (log name, the arguments after the script's name). All are started at once and waited for."""
@@ -464,6 +488,7 @@ def check():
             run("toyB", "CH", 1, "cpu", 0.125, 60_000, plan)
             rb = json.loads((v1.OUT / "toyB" / "CH_s1.json").read_text())
             digest("toyA")
+            pk = peek("toyA", "CH", 1, "cpu")
             arm = v1.load("toyA", "CH", 1)
             said = cl.say(arm, v1.SAMPLE[:3])
             v1.unpoint()
@@ -472,7 +497,8 @@ def check():
                 and [(g["readers"], g["stretch"], g["by"]) for g in rb["stages"]] == [(8, 64, "the plan"), (8, 64, "next_stage.txt")] \
                 and ra["updates"] == 200 and ra["stretch"] == 256 and len(ra["sample"]) == len(v1.SAMPLE) \
                 and ra["fresh"]["draw"]["n_outright"] > 0 and said == ra["sample"][:3] and "B8" in dg and "THE STAGES" in dg \
-                and ra["log"][99 // 100]["update"] == 100 and ra["log"] != rb["log"] and ra["log"][0] == rb["log"][0]
+                and ra["log"][99 // 100]["update"] == 100 and ra["log"] != rb["log"] and ra["log"][0] == rb["log"][0] \
+                and pk["update"] == 200 and pk["fresh"]["told"] == ra["fresh"]["told"] and pk["sample"] == ra["sample"]
             note3 = f"practice bits at updates 100 and 200: {ra['log'][0]['bits']}, {ra['log'][1]['bits']}"
             good5 = ra["reopened"]["same"] == ra["reopened"]["lines"] == len(v1.SAMPLE) - HALF \
                 and ra["reopened"]["straight"] == ra["sample"]
@@ -513,7 +539,8 @@ def check():
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS = keep
             v1.unpoint()
     tell("3. toy runs go end to end in two stages: the plan's stages, or next_stage.txt's for the second; the tests, the "
-         "files, the digest with the bar, and circuit_v1.load opens the result", good3, note3)
+         "files, the digest with the bar, circuit_v1.load opens the result, and a peek at the saved place reads what the "
+         "run's own test reads", good3, note3)
     tell("4. a run stopped at update 150 and started again ends with the same numbers, to the bit, as one never stopped",
          good4, note4)
     tell("5. closed and opened again from files, a toy network gives the same replies as when typed straight on", good5)
@@ -527,7 +554,7 @@ def check():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["check", "run", "rates", "all", "digest", "say"])
+    ap.add_argument("cmd", choices=["check", "run", "rates", "all", "digest", "say", "peek"])
     ap.add_argument("lines", nargs="*")
     ap.add_argument("--set", default="run1")
     ap.add_argument("--arm", choices=ARMS, default="CH")
@@ -569,6 +596,10 @@ def main():
         sys.exit(1 if bad else 0)
     elif a.cmd == "digest":
         digest(a.set)
+    elif a.cmd == "peek":
+        for s_ in a.seeds.split(","):
+            if place_path(a.set, a.arm, int(s_)).exists():
+                peek(a.set, a.arm, int(s_), dev)
     else:
         if a.place:
             ck = torch.load(place_path(a.set, a.arm, a.seed), map_location="cpu", weights_only=False)

@@ -10,6 +10,7 @@
 #   bash vast_v1_15_dec.sh time                     100 updates in each stage's shape, three side by side
 #   bash vast_v1_15_dec.sh rates LRS PLAN           the rate search (seed 7, 600 updates, the rates side by side)
 #   bash vast_v1_15_dec.sh go LR PLAN               the three marked runs side by side, then the digest
+#   bash vast_v1_15_dec.sh peek [card]              runs still practising, tested as they stand (their saved places)
 #   bash vast_v1_15_dec.sh status                   the clock, the card, each run's last line
 #   bash vast_v1_15_dec.sh enc FILE NAME            a copy of a text file at /workspace/NAME.txt for reading through
 #                                                   a browser (runs of spaces as ~N~, empty lines as ~e~, sha256 last)
@@ -59,6 +60,16 @@ go)
   $PY -I -B -u circuit_v1_long.py all --set $SET --arm $ARM --lr "$2" $OWNARG --numbers $NUM --plan "$3" --seeds 1,2,3
   echo "$(stamp) the marked runs ended"
   ;;
+peek)
+  # runs still practising, tested as they stand, from their saved places; on the processors unless "card" is said
+  echo "$(stamp) a look at the saved places of set $SET, arm $ARM"
+  if [ "${2:-}" = "card" ]; then
+    $PY -I -B -u circuit_v1_long.py peek --set $SET --arm $ARM --seeds 1,2,3
+  else
+    $PY -I -B -u circuit_v1_long.py peek --set $SET --arm $ARM --seeds 1,2,3 --cpu
+  fi
+  echo "$(stamp) the look ended"
+  ;;
 status)
   stamp
   nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader
@@ -76,6 +87,6 @@ PYEOF
   sha256sum "$2" | cut -c1-64 >> $W/$3.txt
   ;;
 *)
-  echo "usage: bash vast_v1_15_dec.sh check | time | rates LRS PLAN | go LR PLAN | status | enc FILE NAME"
+  echo "usage: bash vast_v1_15_dec.sh check | time | rates LRS PLAN | go LR PLAN | peek [card] | status | enc FILE NAME"
   ;;
 esac

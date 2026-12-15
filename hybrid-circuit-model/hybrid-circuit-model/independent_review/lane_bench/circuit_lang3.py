@@ -46,7 +46,6 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 from torch import nn
-from torch.utils.checkpoint import checkpoint
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -94,7 +93,7 @@ class Cascade(nn.Module):
     def __init__(self, V_, width, seed, dev, hold=False, loop=False):
         super().__init__()
         self.V, self.W, self.hold, self.loop = V_, width, hold, loop
-        self.cut, self.force, self.ckpt = False, {}, True
+        self.cut, self.force = False, {}
         W = width
         torch.manual_seed(seed)
         f64 = dict(dtype=torch.float64, device=dev)
@@ -190,31 +189,44 @@ class Cascade(nn.Module):
         a, b = bk.a.to(v_mid.dtype), bk.b.to(v_mid.dtype)
         return torch.sigmoid(v_mid * a[:d] + b[:d]), torch.sigmoid(v_mid * a[d:] + b[d:])
 
-    def _switch(self, k, r, probe):
-        """The switches of layer k's memory cells. r: the rising gates of everything the layer reads,
-        (B, N, sources). The control node is a divider between the rails through tied links, as in CS4; the
-        switch's gate is m, (B, N, memory cells)."""
+    def _switch(self, k, ps, probe):
+        """The switches of layer k's memory cells. ps: the rising gates of everything the layer reads, one tensor a
+        source layer, (B, N, cells). The control node is a divider between the rails through tied links, as in CS4;
+        the switch's gate is m, (B, N, memory cells)."""
         lg, pr, rs = getattr(self, f"sw_logit_g{k}"), getattr(self, f"sw_pair{k}"), getattr(self, f"sw_rest{k}")
         gh, th, hr = torch.sigmoid(lg) / lg.shape[1], torch.tanh(pr), 0.25 * torch.exp(rs)
-        u = (r @ (2.0 * gh * th).T + ((gh * (1.0 - th)).sum(1) + hr[0])) / (2.0 * gh.sum(1) + hr[0] + hr[1])
+        Wh, num, off = 2.0 * gh * th, None, 0
+        for p_ in ps:
+            w = p_.shape[-1]
+            part = p_ @ Wh[:, off:off + w].T
+            num, off = part if num is None else num + part, off + w
+        u = (num + ((gh * (1.0 - th)).sum(1) + hr[0])) / (2.0 * gh.sum(1) + hr[0] + hr[1])
         if probe is not None:
             probe[f"u{k}"] = u
         if k in self.force:
             return torch.full_like(u, float(self.force[k]))
         return torch.sigmoid(getattr(self, f"sw_gain{k}") * (u - getattr(self, f"sw_centre{k}")))
 
-    def _layer(self, k, lay, ps, ns, v0, probe):
-        """A free-link layer over the whole stretch: layered.ConductanceLayer.forward_scan, line for line, with a
-        memory cell's switch multiplying how fast that cell moves."""
+    def _layer(self, k, lay, gates, v0, probe):
+        """A free-link layer over the whole stretch: layered.ConductanceLayer.forward_scan with its one product
+        worked source layer by source layer, so that each source layer's gates are made once and read by every layer
+        above it (the lanes' falling gates have no links and are left out); and a memory cell's switch multiplying
+        how fast that cell moves. gates: a (rising, falling) pair a source layer, lanes first."""
         Wm, g_bias, g_leak, C = lay.physical(torch.float32)
-        G = torch.cat(ps + ns, dim=-1) @ Wm.T
+        d_in, G, off = lay.d_in, None, 0
+        for p_, n_ in gates:
+            w = p_.shape[-1]
+            part = p_ @ Wm[:, off:off + w].T
+            if off >= self.V:
+                part = part + n_ @ Wm[:, d_in + off:d_in + off + w].T
+            G, off = part if G is None else G + part, off + w
         up = G[..., :lay.width] + g_bias
         dn = G[..., lay.width:] + g_leak
         tot = (up + dn).clamp_min(ly._TINY)
         log_a = -tot * (DT / C)
         if k in self.switched:
             idx = getattr(self, f"mem{k}")
-            m = self._switch(k, torch.cat(ps, dim=-1), probe)
+            m = self._switch(k, [g[0] for g in gates], probe)
             log_a = log_a.index_copy(2, idx, log_a.index_select(2, idx) * m)
             if probe is not None:
                 probe[f"m{k}"], probe[f"tot{k}"] = m, tot.index_select(2, idx)
@@ -269,24 +281,6 @@ class Cascade(nn.Module):
             probe.update(vk=torch.stack(ends, 1), mk=torch.stack(ms, 1), uk=torch.stack(us, 1))
         return torch.stack(mids, 1).view(Bn, N, n), vc
 
-    def _run(self, ck, k, lay, kinds, vs, v0, probe):
-        """Layer k from the voltages of everything it reads. kinds: for each source, the number of its gates' bank,
-        or "k" for the looped layer, whose cells are read through their own sharp gate and one minus it. With ck the
-        layer's working is not kept for the way back but worked again there (as scaling_check.L2LM does): the same
-        numbers for less memory."""
-        def f(*ts):
-            ps, ns = [], []
-            for kind, t in zip(kinds, ts):
-                if kind == "k":
-                    p = torch.sigmoid(self.k_kgain * self.k_sharp.clamp(-2.0, 2.0).exp() * (t - self.k_centre))
-                    n = 1.0 - p
-                else:
-                    p, n = self._bank(t, kind)
-                ps.append(p)
-                ns.append(n)
-            return self._layer(k, lay, ps, ns, v0, probe)
-        return checkpoint(f, *vs, use_reentrant=False) if ck else f(*vs)
-
     def forward(self, x, st, probe=None):
         """x: (B, T) symbols. Returns the logits after every beat (B, T, V) and the state after the last beat."""
         Bn, T = x.shape
@@ -297,17 +291,21 @@ class Cascade(nn.Module):
         e_in = torch.exp(-(g_in / C_in) * DT)
         v_in = ly.parallel_scan(e_in.view(1, 1, V_).expand(Bn, N, V_).contiguous(),
                                 (1.0 - e_in).view(1, 1, V_) * (cur / g_in.clamp_min(1e-12)), st["v_in"])
-        ck = self.ckpt and probe is None and torch.is_grad_enabled()
-        v1 = self._run(ck, 1, self.L1, (0,), (v_in,), st["v1"], probe)
-        v2 = self._run(ck, 2, self.L2, (0, 1), (v_in, v1), st["v2"], probe)
+        g0 = self._bank(v_in, 0)
+        v1 = self._layer(1, self.L1, [g0], st["v1"], probe)
+        g1 = self._bank(v1, 1)
+        v2 = self._layer(2, self.L2, [g0, g1], st["v2"], probe)
+        g2 = self._bank(v2, 2)
         if self.loop:
-            mid3, v3_end = self._loop(torch.cat([self._bank(v1, 1)[0], self._bank(v2, 2)[0]], dim=-1), st["v3"], probe)
-            third = ("k", mid3)
+            mid3, v3_end = self._loop(torch.cat([g1[0], g2[0]], dim=-1), st["v3"], probe)
+            p3 = torch.sigmoid(self.k_kgain * self.k_sharp.clamp(-2.0, 2.0).exp() * (mid3 - self.k_centre))
+            g3 = (p3, 1.0 - p3)                              # the looped cells, read through their own sharp gate
         else:
-            v3 = self._run(ck, 3, self.L3, (0, 1, 2), (v_in, v1, v2), st["v3"], probe)
-            third, v3_end = (3, v3), v3[:, -1]
-        v4 = self._run(ck, 4, self.L4, (0, 1, 2, third[0]), (v_in, v1, v2, third[1]), st["v4"], probe)
-        vo = self._run(ck, 5, self.Lout, (0, 1, 2, third[0], 4), (v_in, v1, v2, third[1], v4), st["vo"], probe)
+            v3 = self._layer(3, self.L3, [g0, g1, g2], st["v3"], probe)
+            g3, v3_end = self._bank(v3, 3), v3[:, -1]
+        v4 = self._layer(4, self.L4, [g0, g1, g2, g3], st["v4"], probe)
+        g4 = self._bank(v4, 4)
+        vo = self._layer(5, self.Lout, [g0, g1, g2, g3, g4], st["vo"], probe)
         new = dict(v_in=v_in[:, -1].detach(), v1=v1[:, -1].detach(), v2=v2[:, -1].detach(), v3=v3_end.detach(),
                    v4=v4[:, -1].detach(), vo=vo[:, -1].detach())
         return self.beta.to(dt) * vo[:, S::S], new
@@ -1038,18 +1036,21 @@ def check(dev):
         losses.append(float(loss.detach()))
     tell("9. rest() puts the picked readers back to rest and leaves the others; thirty updates lower CKH's loss",
          good9 and losses[-1] < 0.9 * losses[0], f"loss {losses[0]:.3f} -> {losses[-1]:.3f}")
-    # 10. the way back with a layer's working kept, and with it worked again
-    grads = []
-    for keep in (False, True):
-        arm.net.ckpt = keep
-        arm.net.zero_grad(set_to_none=True)
-        lg, _ = arm.run(x[:, :-1], arm.start(6), train=True)
-        F.cross_entropy(lg.reshape(-1, V), x[:, 1:].reshape(-1)).backward()
-        grads.append([p.grad.detach().clone() for p in arm.live if p.grad is not None])
-    d10 = max(float((a - b).abs().max()) for a, b in zip(*grads))
-    big10 = max(float(a.abs().max()) for a in grads[0])
-    tell("10. CKH: the gradients are the same whether a layer's working is kept or worked again on the way back",
-         len(grads[0]) == len(grads[1]) and d10 < 1e-4 * max(big10, 1.0), f"largest difference {d10:.1e} (largest gradient {big10:.1e})")
+    # 10. the gradients of the fast arithmetic against the plain way's
+    worst10 = {}
+    for name in CIRCUITS:
+        net = Cascade(V, 12, 3, dev, hold="H" in name, loop="K" in name)
+        start_up(net, x[:, :64], 3)
+        got = []
+        for way in (lambda: net(x[:, :24], net.start(6))[0], lambda: _slow(net, x[:, :24], net.start(6))[0]):
+            net.zero_grad(set_to_none=True)
+            F.cross_entropy(way().reshape(-1, V), x[:, 1:25].reshape(-1)).backward()
+            got.append({n_: p_.grad.detach().clone() for n_, p_ in net.named_parameters() if p_.grad is not None})
+        top = max(float(g_.abs().max()) for g_ in got[1].values())
+        worst10[name] = max(float((got[0][n_] - got[1][n_]).abs().max()) for n_ in got[1]) / max(top, 1e-12)
+        same_set = set(got[0]) == set(got[1])
+    tell("10. every build's gradients by the fast arithmetic agree with the plain way's, one small step at a time",
+         max(worst10.values()) < 2e-3 and same_set, ", ".join(f"{k} {v:.1e}" for k, v in worst10.items()) + " of the largest gradient")
     if dev == "cuda":
         cl.fast(True)
         for name in ARMS:

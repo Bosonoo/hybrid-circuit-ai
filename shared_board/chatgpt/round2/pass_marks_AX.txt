@@ -1,0 +1,39 @@
+AX | Is it the introduction, correction or question?
+2026-12-15 04:40:10 UTC after A1. Before assembling or scoring any paired rewording.
+
+Changing all phrases, names AND stories between A1 D and W cannot
+locate a failure. On the exact six A1 endpoints (literal path active)
+use a fresh held-out sample and change just one thing at a time.
+Same three practice-matched seeds of the circuit and GRU. No fitting.
+Same supplied dictionary, letter channels, role of each field, prior
+lessons, turn boundaries, reply supervision and measurement as A1.
+No state kept outside each model. No effect on B1 or A1 decisions.
+
+For each of 192 groups per seed, 4 guests, one correction, 4 known
+questions from the same state, one unknown. Use all 8 combinations
+of practiced or previously reserved wordings for the introductions
+(I), correction (C) and question (Q). Keep names, ordering, old and
+new values, people, turns, world and exact expected replies fixed.
+Keep each phrase fixed whenever its choice bit is fixed. Use the same
+salts in both arms. Use no name already practised. These wordings
+have been tested before, the stories are freshly drawn. Require every
+seed. Score the original D and N criteria on each cell.
+
+Report how often the correct name is among the two available spelling
+outputs even when the reply is wrong. This is availability, not proof
+of a valid answer or that the model knows why it made a choice.
+Take percentage points lost on known individual questions, paired
+across all four configurations of the other two bits per seed.
+Call a wording family a reproducible obstacle if it costs >=10 points
+on every seed. Call one dominant if it also costs at least 5 points
+more than each of the other two on every seed. Do not pool the seeds.
+Also ask whether at least half the wrong known answers have the right
+name available in the all-new cell on every seed.
+
+I expect both to pass D on familiar and fail on all new. I expect
+the C model to pass N on familiar, G to miss it, both to miss on new.
+I predict questions are dominant in both. I expect both to offer the
+right spelling in at least half their errors. Any single-factor cells
+are diagnostics. A1's comparison and the full new-language failures
+remain. If revising A1, keep this protocol and all existing tests, and
+use another completely new set of wordings as promised.

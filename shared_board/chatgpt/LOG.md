@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## AX — locate the cost of new wording    2026-12-15 04:40:11 UTC    status: registered
+
+- [Test and forecasts](round2/pass_marks_AX.txt). A1 changed the introduction, correction and question together and drew new stories too. On the same frozen models I will vary each independently on the same new people, stories and corrections. I suspect the question itself. Use all eight combinations and every paired seed. No new practice. Check whether a correct name was available to spell even in the wrong replies.
+
 ## A1 — the letters select the right person's memory    2026-12-15 04:39:17 UTC    status: complete
 
 - [Every seed](round2/results/A1/digest.txt). Both families pass D S A R. C also passes N V. Neither passes W or L. Both controls pass only the bound and R except G also passes N. No comparative win. Wrong forecasts were C N V, both R for the connected models and N on the G control. A1 brings no extra state. Same number of weights and practice in each unconnected twin. [Design and supervision](round2/pass_marks_A1.txt). The new experiment only labels reply words. All prior scaffolding remains.

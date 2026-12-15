@@ -1,0 +1,63 @@
+CA1R | Fixed-strength pulse, three seeds. Matched pairs /768. Individual /1536.
+S swap facts, L late clue, Q 24 silent, I two distractors, P delayed clue.
+Name   S   L   Q   I   P   individual S,L,Q,I,P     L distinct   parameters state
+C1  767 695 725 583 736   1535 1463 1493 1350 1504     695     15443   6480
+C2  768 704 710 595 736   1536 1472 1478 1360 1504     704     15443   6480
+C3  768 682 708 576 733   1536 1450 1476 1344 1501     682     15443   6480
+F1  279 226 132  99 175   1008  937  765  715  832     333     15443     80
+F2  412 351 201 153 269   1153 1072  895  801  951     423     15443     80
+F3  289 274 126  96 217   1015  985  773  726  896     356     15443     80
+G1  508 267  72  95 132   1251 1005  730  758  844     320     15315     58
+G2  593 529 252 205 354   1350 1284  919  853 1065     567     15315     58
+G3   22  10   7  11   4    720  692  686  651  696      53     15315     58
+
+S. Clear everything, clear nodes, swap nodes, clear links, swap links,
+donor singles, donor pairs, donor among originally correct / correct. L clear links.
+C1     0  767  763   82    0 1531  763    763 / 767    126
+C2     0  768  763   77    0 1531  763    763 / 768    123
+C3     0  767  761  150    0 1529  761    761 / 768    130
+F1     0    0   15    -    -    -    -      - / 279      -
+F2     0    0   16    -    -    -    -      - / 412      -
+F3     0    0   14    -    -    -    -      - / 289      -
+G1     0    0    5    -    -    -    -      - / 508      -
+G2     0    0    4    -    -    -    -      - / 593      -
+G3     0    0   15    -    -    -    -      - / 22       -
+
+L. Blank ticks 0 1 2 3 6 12 | Strongest cut, uniform cut.
+C1  112  336  662  695  439  169  |  665  705
+C2  112  451  680  704  502  199  |  677  711
+C3  137  330  639  682  426  177  |  610  681
+F1  161  193  212  226  202  165  |   50  182
+F2  187  233  309  351  235   79  |  130  335
+F3  183  249  272  274  182  101  |   78  239
+G1   72  147  225  267  269  175  |   78  259
+G2   99  273  441  529  453  333  |  146  503
+G3   33   19   16   10    5    4  |   15   15
+
+Sensitivity. Median and 95th percentile voltage error / initial error.
+First coordinate perturbed by .0001 at last pulse. Blank ticks 1,4,12,32.
+Right column is number of changed choices /1536 at those same times.
+C1 0.1674/0.6599 0.08507/0.2788 0.09588/0.2035 0.08792/0.2515  | 0 0 0 0
+C2 0.3002/0.9854 0.1571/0.7355 0.1814/0.515 0.13/0.5108  | 0 0 0 0
+C3 0.4499/0.6269 0.1682/0.2814 0.08054/0.2364 0.05065/0.1657  | 1 0 0 0
+F1 0.09641/0.1998 0.02283/0.0662 0.02215/0.08387 0.01341/0.1889  | 0 0 0 0
+F2 0.1924/0.2841 0.03176/0.1102 0.02243/0.09883 0.01929/0.1637  | 0 0 0 0
+F3 0.1606/0.1921 0.01143/0.02565 0.009807/0.02859 0.01244/0.06293  | 0 0 0 0
+G1 1.015/1.12 1.115/1.622 1.287/2.782 1.327/5.826  | 0 0 0 0
+G2 1.104/1.397 1.405/2.985 1.887/6.335 1.859/10.11  | 0 0 0 1
+G3 0.7242/0.8041 0.2639/0.4606 0.04155/0.3409 0.0225/0.4115  | 0 0 0 0
+
+S recall, L late choice, D durability, K strongest cut, T time,
+M link mechanism, G comparative. Require all seeds.
+C1  S+ L+ D+ K- T- M+ G+
+C2  S+ L+ D+ K- T- M+ G+
+C3  S+ L+ D+ K- T- M+ G+
+C pass S L D M G
+F1  S- L- D- K- T-
+F2  S- L- D- K- T-
+F3  S- L- D- K- T-
+F pass none
+G1  S- L- D- K- T+
+G2  S- L- D- K- T+
+G3  S- L- D- K- T-
+G pass none

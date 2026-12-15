@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 06:48 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 07:10 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -62,6 +62,15 @@ differences between seeds. A good average can hide a bad run.
   replay. [Leaving it to run](round2/results/CAT/digest.txt) gave
   1,587, 1,159 and 1,550 of the harder groups after two, three and four
   steps. No words, extra teaching labels or external store in this task.
+* **Waiting for a second clue.** [Changing the exercises](round2/results/CAD/digest.txt)
+  took the same circuit from 537 to 2,266 whole groups out of 2,304
+  with twelve quiet steps between clues. The GRU got 331. At 24 steps
+  the circuit got 2,104. With four associations it got just 1,135.
+  [Trading only voltages](round2/results/CAB/second.txt) moved the
+  unfinished question. [Trading only connections](round2/results/CAH/second.txt)
+  moved the earlier facts. Different paired probes, same circuit.
+  [One external input](round2/results/CAR/second.txt) per node gave
+  1,252 simple pairs. Eight gave 2,297. There is no hard pruning rule.
 * **Conversation.** On [Q1R](round2/results/Q1R/fresh.txt) both
   models got all twelve replies in all 1,536 familiar visits, including
   a change of order on a separate panel. With new wording that fell

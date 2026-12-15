@@ -13,6 +13,56 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## The same circuit can learn to wait for a missing piece
+
+Imagine three entries AU, AV and BU, each with its own colour. You
+hear A. It might be AU or AV. You hear U later. That could also go
+with B. We only count a success if the circuit gets **all three**
+questions right. The letters here stand for random patterns never
+used in practice. It only learns from the final colour.
+
+Same 80 nodes, starting values, number of updates and fixed-strength
+input. [Only the exercises changed](round2/results/CAD/digest.txt).
+Longer gaps do cost extra steps. Each entry counts whole groups on
+new patterns out of 2,304. The longest gap in practice was six.
+
+| Practice | After 1 step | After 12 | After 24 | Interrupted | Four entries |
+|---|---:|---:|---:|---:|---:|
+| Original | 1,172 | 537 | 285 | 488 | 198 |
+| Wait longer | 1,363 | 910 | 572 | 655 | 237 |
+| Make both pieces matter | 2,277 | 1,383 | 728 | 1,644 | 1,328 |
+| Both changes | 2,272 | **2,266** | **2,104** | **1,779** | 1,135 |
+| Both, fixed links | 450 | 150 | 59 | 70 | 29 |
+| Both, GRU | 747 | 331 | 107 | 182 | 146 |
+
+One memory held the **earlier facts**. Another held the **unfinished
+question**. On [the original simple pairs](round2/results/CAH/second.txt)
+transplanting just the temporary connections between different nodes
+changed both answers to the donor's answers 2,278 times out of 2,303.
+Moving only node voltages did this zero times. In [a different test](round2/results/CAB/second.txt)
+we waited twelve steps after the first clue, then swapped only the
+voltages. This time **2,204 of 2,256** went with the donor. Moving
+the connections alone did this zero times. Both forms of state
+belong to one circuit. These are paired interventions on the trials
+it originally got right, with no new lessons.
+
+[How many paths matter?](round2/results/CAR/second.txt) Each node
+kept its own signal. On 2,304 simple pairs the full circuit got
+2,303, the strongest other input 1,252, the strongest eight 2,297,
+and eight random inputs 903. On the harder split questions with a
+one-step pause those counts were 2,265, 541, 2,139 and 329. We had
+to measure all the signals to do this. This is a test of where the
+answer can travel, with no evidence of chaos or of a faster model.
+
+There were costs. On [an older late-choice task](round2/results/CA1R/digest.txt)
+success fell from 2,279 to 2,081 pairs, and with two distractions from
+2,074 to 1,754. The circuit uses 6,480 working numbers, the fixed
+version 80, the GRU 58, at similar learned size. The fourth-entry
+test missed its half-right threshold with the combined practice.
+[Repeating with slightly different starts](round2/results/CADx/digest.txt)
+gave the same pass decisions on the circuit and its fixed version.
+All training attempts count.
+
 ## ZX • What actually reached the second question?
 
 [We watched the same trials](round2/results/ZX/digest.txt) without

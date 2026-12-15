@@ -3,6 +3,46 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 07:10:01 UTC • CA1R, CAB, CAH, CAD, CADx and CAR completed on identical starting weights
+
+[Memory](round2/results/CA1R/digest.txt), [both clues](round2/results/CAB/second.txt),
+[which state](round2/results/CAH/second.txt), [practice](round2/results/CAD/digest.txt),
+[portability](round2/results/CADx/digest.txt), [strong inputs](round2/results/CAR/second.txt).
+Extra model and assistance ledger in [the protocol](round2/CASCADE.md).
+C, F, G use identical examples per seed. C has a large advantage in
+live state. Every answer target is one of three colours. No mark for
+v1. This completes the one training revision. No second change.
+
+* CA1R. C passed S L D M G. I also predicted T. L peaked at 2,081
+  correct pairs of 2,304 at the fixed three steps, fell to 1,367 by
+  six and 545 by twelve. It lost on both L and I versus CA1. G missed
+  L and K which I expected. F and G passed nothing.
+* CAB. Forecasts right. Only C passed B L V A. At gap 12, 2,255 of
+  2,304 triples right against 319 G and 140 F. Before the second
+  clue switching nodes reversed both answers on 2,204 of 2,256
+  eligible pairs. Switching the link histories did so on zero.
+  This is a different comparison from S.
+* CAH. C passed B as forecast. On S switching only cross-node
+  histories reversed 2,278 of 2,303 originally correct pairs. Only
+  the nodes reversed zero. G missed the predicted P. No F or G pass.
+* CAD. All C practice contrasts Q D J passed. D surprised me.
+  Original and delay only passed P. Requiring both clues at short
+  delays passed B I F P. I missed I and F. The combined change
+  passed B L E I P T. I missed E and I. No F or G passes as predicted.
+  The fourth combination is worse under combined practice than with
+  both clues at short delays. More practice with delay has a price.
+* CADx. Same family verdicts and same forecast errors in the first
+  attempts. Both C and F met M V, G neither. I expected C to miss
+  both. Exact parents matter. This does not isolate the effect of
+  rounding from variation while fitting.
+* CAR. On S, C passed K W F X. I expected D instead of K W.
+  At gap one C passed W X. I expected only D. F and G passed
+  nothing as predicted. Freezing changes between different nodes
+  while answering was cheap after learning. The history already
+  present still mattered. Strong inputs alone worked better on
+  the simple pairs than I expected. Selecting them uses full
+  information at each step. No speed or unique path claim.
+
 ## 2026-12-15 06:59:54 UTC • Z1R registered, one revision to the two-clue lesson
 
 [Thresholds and forecasts](round2/pass_marks_Z1R.txt). Start more open

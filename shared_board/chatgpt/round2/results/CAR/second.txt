@@ -1,0 +1,49 @@
+CA1R | CAR | All correct /768. S pairs, 1 triples separated by one quiet tick.
+Original. Top one raw and scaled. Tenth raw and scaled. Random tenth raw and scaled.
+Then hold all links and hold cross-node links. Maximum raw symmetry error across ticks.
+Run  p  full   one    +   top    +  rand    +  hold cross  max err
+C1   S    767  370  306  765  751  275  602  767  767   2.38e-07
+C1   1    755  149   89  698  612  101  279  686  745   2.38e-07
+C2   S    768  503  443  767  759  329  652  768  768   2.38e-07
+C2   1    753  234  123  728  663  132  353  708  738   2.38e-07
+C3   S    768  379  293  765  758  299  584  768  768   2.38e-07
+C3   1    757  158   48  713  561   96  254  694  739   2.38e-07
+F1   S    279  103  154  226  273   66   84    -    -   -
+F1   1    146   25   13   80  102   22   17    -    -   -
+F2   S    412  129  116  280  304  109  133    -    -   -
+F2   1    157   35   10  127  122   13   23    -    -   -
+F3   S    289   75  112  234  224  116   96    -    -   -
+F3   1    136   18   15   90   77   34   22    -    -   -
+G1   S    508  252  207  399  409  156  158    -    -   -
+G1   1    251   33   16  124   94    4   11    -    -   -
+G2   S    593  237  181  417  397  159  148    -    -   -
+G2   1    442   36   25  138  109   10   19    -    -   -
+G3   S     22   14   44   20   26   13   28    -    -   -
+G3   1      5    1    9    2    7    1    5    -    -   -
+
+R strongest one retained, K tenth retained, W tenth beats random,
+D sparse loss, F all fixed, X between nodes fixed. Intact minimum 60%.
+S C1  R- K+ W+ D- F+ X+
+S C2  R- K+ W+ D- F+ X+
+S C3  R- K+ W+ D- F+ X+
+S C pass K W F X
+S F1  R- K- W- D-
+S F2  R- K- W- D-
+S F3  R- K- W- D-
+S F pass none
+S G1  R- K- W+ D-
+S G2  R- K- W+ D+
+S G3  R- K- W- D-
+S G pass none
+1 C1  R- K- W+ D- F- X+
+1 C2  R- K- W+ D- F- X+
+1 C3  R- K- W+ D- F- X+
+1 C pass W X
+1 F1  R- K- W- D-
+1 F2  R- K- W- D-
+1 F3  R- K- W- D-
+1 F pass none
+1 G1  R- K- W- D-
+1 G2  R- K- W- D-
+1 G3  R- K- W- D-
+1 G pass none

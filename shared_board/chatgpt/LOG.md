@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1R — second set and checks ready   2026-12-15 00:33:35 UTC   status: ready to train
+
+- [Fresh held language](round2/position_panels.py), [extra measurement](round2/position_test.py), [both sets together](round2/position_report.py). Same counts and spatial conventions. Salt 553067. The second collection of 6,744 expanded possibilities is disjoint from the first 6,744, the 27,154 normalised practice and earlier forms checked, and all 51,006 distinct extra utterances. The count includes combinations outside the actual exam. Checked every paired question and form length.
+- CPU and GPU preflight passed. GPU peak 1,286 MiB. Rechecked the O1 digest after extending the reporter. The fitting archive has 42 reviewed scripts, the original practice data and six O1 endpoints. The new examination stays on the local machine.
+
 ## O1R — practice language and training rule fixed   2026-12-15 00:31:22 UTC   status: prepared
 
 - [Practice language](round2/position_book.py), [resumption and terms](round2/position_fit.py). Continue from O1 at 0.0018 with the original ramp and cosine schedule. 12,000 groups of 104 nine-message histories. Before the first update scale the three sets of page address logits to 28% of their prior magnitude, including biases. Same sign and ordering. Nothing changes at inference.

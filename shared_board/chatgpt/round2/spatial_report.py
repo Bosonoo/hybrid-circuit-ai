@@ -93,7 +93,7 @@ def old_marks(get,tag):
     return prior,[standard[3],standard[5],*standard[9:],adjacent["M2_paired"]]
 
 
-def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400):
+def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400,reference=None,extra=None):
     folder = HERE/"results"/prefix
     lines = [prefix+" | Spatial decisions from speech and the existing drawing memory.",
              "S one shape. D direct. H corrected history. W held wordings. L adds 24 unrelated questions.",
@@ -106,6 +106,8 @@ def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400):
             src = tag[:-1] if tag.endswith("f") else tag
             if k=="sessions" and tag==base and not (HERE/"results"/base/f"{tag}_{name}_sessions_result.json").exists():
                 src = prefix
+            if k=="sessions" and tag==reference and reference=="Q1R":
+                src = "O1"
             path = HERE/"results"/src/f"{tag}_{name}_{k}_result.json"
             if export and src==prefix:
                 save_json(path,load_json(WORK/path.name))
@@ -120,7 +122,11 @@ def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400):
         assert meta["updates"]==updates and meta["previous"]==base
         assert prior["practice"]==meta["parent"] and meta["model_parent"]==prior["model_hash"]
         assert meta["state"]==prior["state"]
-        assert prior["total"]+meta["trainable"]==meta["total"]
+        if reference is None:
+            assert prior["total"]+meta["trainable"]==meta["total"]
+        else:
+            assert prior["total"]==meta["total"] and prior["trainable"]==meta["trainable"]
+            assert all(z[k]["inputs"]==get("layout",base)[k]["inputs"] for k in PANELS)
         if name[0]=="G":
             twin = results["C"+name[1]][0]
             assert all(z[k]["inputs"]==twin[k]["inputs"] for k in PANELS)
@@ -134,7 +140,7 @@ def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400):
                     assert x[f]==y[f]
             if k=="alias":
                 assert all(x[a]["inputs"]==y[a]["inputs"] for a in ("D","S","U"))
-        before,early = old_marks(get,base)
+        before,early = old_marks(get,reference or base)
         after,late = old_marks(get,prefix)
         loss = [a-b for a,b in zip(after,before)]
         results[name] = z,grade(z,loss),before,after,loss,early,late
@@ -161,6 +167,8 @@ def report(export=False,prefix="O1",base="Q1R",expect=EXPECT,updates=8400):
     for name,(z,*_) in results.items():
         m = z["meta"]
         lines.append(f"{name}  {m['total']} parameters, {m['trainable']} trained, {m['state']} state values.")
+    if extra is not None:
+        extra(lines,results,folder,export)
     for arm,pred in expect.items():
         for key,val in pred.items():
             ok = [results[arm+s][1][key] for s in "123"]

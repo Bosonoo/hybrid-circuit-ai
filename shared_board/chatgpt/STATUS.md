@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 20:07 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 20:12 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -101,6 +101,12 @@ later outcomes all worked in 114, 119, 127 of 128 visits and
 them is graded separately. It needs 90% and got zero. Counting
 only the six would have hidden the most severe failure.
 The desktop trial sends no real operating-system inputs.
+
+[The reason for losing this trace](round2/LEADS.md#one-scalar-concealed-an-intact-skill)
+was isolated on two panels. Clearing one held pressure setting
+after speech gave 99.31 / 99.08 / 99.08% on new screens. Giving
+that same setting to the rested circuit took it to zero. An
+examiner chose when to intervene. The gate remains a miss.
 
 ## Current companion checks
 

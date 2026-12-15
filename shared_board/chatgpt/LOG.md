@@ -3,6 +3,24 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:12:45 UTC • B1v and CPa complete
+
+[Tracing from speech](round2/results/B1v/digest.txt). Transferring
+one pressure value to a fresh circuit broke every trace. In the
+other direction, clearing just that value after speech brought
+C from 0 / 0 / 0 to 99.31 / 99.08 / 99.08 percent on fresh
+screens and 98.14 / 97.64 / 98.36 on the repeated ones. The
+other family did not reliably trace at rest. C passed F R T
+and failed L. I was wrong to expect a level over one half. G
+missed every all-seed mark as forecast. No fix applied to B1.
+[Interpretation and limitations](round2/LEADS.md#one-scalar-concealed-an-intact-skill).
+
+[Circuit Paths](round2/results/CPa/digest.txt) met its registered
+engineering checks. All 12 endpoints exactly reproduced 24,576
+three-link decisions, 9,216 current winners and 37,440 mixture
+answers each. Also 525 other comparisons each and 75 hidden
+layout checks at three sizes. No new model performance score.
+
 ## 2026-12-15 20:09:21 UTC • DPA registered, building the missing picture from three familiar ones
 
 [Plan and predictions](round2/pass_marks_DPA.txt). For each

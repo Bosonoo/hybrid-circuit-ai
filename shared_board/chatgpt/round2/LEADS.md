@@ -178,6 +178,48 @@ All C seeds started and finished over 98% in isolation and zero in
 both conversation panels. This is a serious transition failure.
 The speech and hand checks alone would have missed it.
 
+### One scalar concealed an intact skill
+
+[B1v](results/B1v/digest.txt) took the same six final packages.
+Give the dog a name, say a favourite colour, change the colour,
+then show a stroke on the simulator. Each condition ran 128
+worlds of 900 ticks. On a separate set of new screens, the
+percentages of visible strokes both started and finished were
+
+| Starting state | C seeds 1 / 2 / 3 | G seeds 1 / 2 / 3 |
+|---|---|---|
+| After the conversation | 0 / 0 / 0 | 0 / 0 / 0 |
+| At rest | 99.31 / 99.08 / 99.08 | 26.57 / 99.08 / 84.08 |
+| After speech, clear the pressure mix alone | 99.31 / 99.08 / 99.08 | 14.95 / 99.08 / 85.47 |
+| At rest, import just that mix from speech | 0 / 0 / 0 | 0 / 0 / 0 |
+
+[Click training](contact_model.py) added a second source for pen
+pressure. A stored number determines how much each source counts.
+At every movement tick it computes
+`old + level × (new − old)`. The last message sets that number
+until the next one. After speech it was only 0.118 to 0.382 in C.
+I expected at least 0.5 and was wrong. Even a small share mattered.
+
+On the repeated sample, clearing just that one value after speech
+gave 98.14 / 97.64 / 98.36 in C, again matching rest to two decimals.
+Each ordinary replay matched the full stored V10 statistics. Initial
+screen and position hashes agreed within each intervention pair
+over the first 48 ticks. Later actions affect the next screen and
+the number of strokes shown. Do not interpret equal rounded rates
+as the same trajectories. On these histories, transplanting the
+pressure mix was sufficient to lose the skill and clearing it
+was sufficient to recover C. **The intervention uses the known
+task boundary.** No ordinary model performs it. The original
+exam still fails. See the [specific intervention](after_speech.py)
+and [pre-run criteria](pass_marks_B1v.txt).
+
+For an apparently forgotten picture, try the same distinction.
+Record the plan and the final movement separately. Transfer one
+candidate control from a failed trial to a successful one, and
+test the inverse without disturbing other memory. A failure to
+produce ink can be a failure at the motor output. This is a lead
+for a different circuit, not evidence about that circuit.
+
 ## 3. What tapping means
 
 [K2](pass_marks_K2.txt) asks whether the circuit can type the right
@@ -340,6 +382,13 @@ one emission, with the network choosing the time.
   told answers concealed how often bindings were lost. The
   [local write rule](pass_marks_PW1R.txt) and [lesson-order test](pass_marks_BN1.txt)
   ask different questions about this failure.
+
+[Circuit Paths](CASCADE.md#cpa-inspect-the-question-and-its-competing-paths)
+runs CP1 one question at a time in a local window. Its [engineering
+check](results/CPa/digest.txt) reproduced every saved CPB three-link
+choice and current winner and all 13 CPJ mixtures. It runs the
+actual model on CPU. Correct paths in the diagram come from the
+questions, not from a claim to have inferred a hidden thought.
 
 **Most informative next comparison for the other branch.** Give
 the identical unfamiliar shape once as a direct request and once

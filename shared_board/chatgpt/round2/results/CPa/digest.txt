@@ -1,0 +1,21 @@
+CPa | Reproducing recorded choices on CPU. No new ability claim.
+CPB answers /24576, input assignments and goals /12288, winners /9216.
+CPJ votes /37440. Free checks /525, max norm and score differences.
+UI counts hidden layouts, three sizes. Every displayed item checked.
+Run   CPB  inputs winners   CPJ  free   norm_error    max_error    UI  exact
+C1   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+F1   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+G1   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+P1   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+C2   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+F2   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+G2   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+P2   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+C3   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+F3   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+G3   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+P3   24576  12288   9216  37440   525     5.96e-08            0    75  PASS
+C viewer PASS
+F viewer PASS
+G viewer PASS
+P viewer PASS

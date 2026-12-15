@@ -18,7 +18,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-160 rows including controls, repeats, engineering checks and both rounds.
+162 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -37,7 +37,7 @@ fits, not three independent collections of test questions.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) · [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [CPa](round2/pass_marks_CPa.txt) · [PW1R](round2/pass_marks_PW1R.txt).
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [DPA](round2/pass_marks_DPA.txt) · [PW1R](round2/pass_marks_PW1R.txt).
 
 ### First round with the original speaker
 
@@ -186,6 +186,7 @@ Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) ·
 | [B1x](round2/results/B1x/digest.txt#L65) · [plan](round2/pass_marks_B1x.txt) | [Repeated supplementary tests on final weights](round2/candidate_second.py) | Second corrected plan /320 | C 320 · 32 · 4<br>G 0 · 54 · 112 | Recalling the unedited shape remained brittle. |
 | [B1f](round2/results/B1f/digest.txt#L15) · [plan](round2/pass_marks_B1f.txt) | [Changed telling, correcting and asking together](round2/candidate_read.py) | All eight right /128 | C 19 · 32 · 16<br>G 16 · 30 · 41 | No seed met 64 on the new phrasing. |
 | [B1](round2/results/B1/observations.txt#L58) · [plan](round2/pass_marks_B1.txt) | [Combined nine frozen gates](round2/candidate_extra.py) · [test](round2/candidate_report.py) | Six later outcomes, fresh /128 | C 110 · 121 · 128<br>G 0 · 128 · 118 | C passed 5/9 and G 2/9. Both failed the preceding trace. |
+| [B1v](round2/results/B1v/digest.txt#L13) · [plan](round2/pass_marks_B1v.txt) | [Cleared one pressure value after three messages](round2/after_speech.py) · [test](round2/after_report.py) | Fresh starts and finishes with intervention % | C 99.31 · 99.08 · 99.08<br>G 14.95 · 99.08 · 85.47 | One residual setting could hide and restore C tracing. |
 | [K2](round2/results/K2/digest.txt#L64) · [plan](round2/pass_marks_K2.txt) | [Learnt to type remembered names after clicking](round2/tap_fit.py) · [test](round2/tap_test.py) | Strict click and type /384 | C 382 · 364 · 380<br>G 4 · 92 · 116 | Click and typing worked together in C. Fresh wording failed. |
 | [K2 wording](round2/results/K2/digest.txt#L8) · [plan](round2/pass_marks_K2.txt) | [Changed the wording of all three kinds of message](round2/tap_fit.py) · [test](round2/tap_test.py) | New wording, both names /192 | C 87 · 100 · 127<br>G 153 · 90 · 100 | No seed of either family cleared the gate. |
 
@@ -231,6 +232,7 @@ Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) ·
 | [CPX](round2/results/CPX/digest.txt#L11) · [plan](round2/pass_marks_CPX.txt) | [Exchanged connections at different times](round2/chain_switch_test.py) | 3 forward live whole /96 | C 83 · 71 · 69<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Dependence moved from earlier to later links. |
 | [CPB](round2/results/CPB/digest.txt#L20) · [plan](round2/pass_marks_CPB.txt) | [Removed one of two facts for both questions](round2/branch_current_test.py) | 3 forward, last relevant cut /1,536 | C 452 · 34 · 467<br>F 767 · 769 · 762<br>G 771 · 773 · 769<br>P 771 · 710 · 679 | A weaker contribution could decide the answer. |
 | [CPJ](round2/results/CPJ/digest.txt#L8) · [plan](round2/pass_marks_CPJ.txt) | [Combined two quieter queries with a third](round2/pulse_vote_test.py) | Direct J cases /192 | C 116 · 96 · 107<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Some pairs won together. Balanced controls failed. |
+| [CPa](round2/results/CPa/digest.txt#L6) · [plan](round2/pass_marks_CPa.txt) | [Replayed ordinary and cut routes in Circuit Paths](round2/path_desk.py) · [test](round2/path_desk_test.py) | Paired choices reproduced /24576 | C 24576 · 24576 · 24576<br>F 24576 · 24576 · 24576<br>G 24576 · 24576 · 24576<br>P 24576 · 24576 · 24576 | The read-only viewer matched both studies. |
 | [FP1](round2/results/FP1/digest.txt#L21) · [plan](round2/pass_marks_FP1.txt) | [Released an answer with an identical pulse](round2/fixed_signal_fit.py) · [test](round2/fixed_signal_test.py) | Split B four-step groups /384 | C 383 · 381 · 382<br>F 0 · 8 · 0<br>G 309 · 255 · 290<br>P 383 · 379 · 380 | Both C and P succeeded. P held longer. |
 | [CW1](round2/results/CW1/digest.txt#L8) · [plan](round2/pass_marks_CW1.txt) | [Sent words separately into the circuit](round2/word_fit.py) · [test](round2/word_test.py) | All four with correction /384 | C 260 · 242 · 227<br>F 0 · 0 · 0<br>G 1 · 0 · 0<br>P 2 · 0 · 0 | C could bind some words. Wording remained hard. |
 | [CW1R](round2/results/CW1R/digest.txt#L409) · [plan](round2/pass_marks_CW1R.txt) | [Changed practice and compared longer training](round2/word_again.py) · [test](round2/word_repeat.py) | Fresh corrected whole /384 | C 326 · 321 · 339<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Improved binding. New wording still failed. |
@@ -255,6 +257,25 @@ Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) ·
 | [PWb](round2/checks/PWb/digest.txt#L5) · [plan](round2/pass_marks_PWb.txt) | [Rebuilt individual currents and replayed PW1](round2/wire_desk_test.py) | Fresh matches | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | The display used the original network outputs. |
 
 <!-- last line of seed index -->
+
+## One pressure setting can hide a learned action
+
+[The matched test](round2/results/B1v/digest.txt) shows why looking
+only at an isolated skill or a final visit count is risky. The
+circuit moved after speech but left no ink in the unaltered
+condition. On both screen sets a change of **one number** to its
+starting value recovered the isolated rate to two decimal places.
+Move that number in the opposite direction, from speech to rest,
+and the circuits all failed. The corresponding GRU did not reliably
+trace at rest. I expected the pressure contribution to exceed half.
+The highest C value was below 0.382. The original action failure
+remains, since the [experimenter cleared the number](round2/LEADS.md#one-scalar-concealed-an-intact-skill).
+
+[The CP1 viewer](round2/CASCADE.md#cpa-inspect-the-question-and-its-competing-paths)
+also [reproduced](round2/results/CPa/digest.txt) all 744,192 choices
+from the three-link and mixed-question panels on the twelve models.
+This tests the local calculations. Replaying an error counts as a
+match, with no new credit for accuracy.
 
 ## Typing what the circuit remembers
 

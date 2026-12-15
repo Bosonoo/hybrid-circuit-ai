@@ -1,0 +1,73 @@
+B1v | All six B1 packages. Same 128 simulated worlds in each group for 900 ticks.
+A after speech, B fresh, Z after speech level zero, T fresh with only the level from speech.
+The pressure blend is the same on every tick within one trace. No changed package.
+Movement and contact count active ticks /115200. Quiet fields are percentages.
+Name set mode n start% both% moved contact quiet-move% quiet-pen%
+C1 repeat A   128   0.00   0.00  12555      0 100.00 100.00
+C1 repeat B   429 100.00  98.14  21587  16718 100.00 100.00
+C1 repeat Z   429 100.00  98.14  21592  16718 100.00 100.00
+C1 repeat T   128   0.00   0.00  12549     51 100.00 100.00
+C1 repeat min 0.11821365 max 0.14363059 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+C1 held   A   128   0.00   0.00  12373      0 100.00 100.00
+C1 held   B   437 100.00  99.31  21876  17025 100.00 100.00
+C1 held   Z   437 100.00  99.31  21875  17025 100.00 100.00
+C1 held   T   128   0.00   0.00  12371     31 100.00 100.00
+C1 held min 0.11819537 max 0.14365408 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+G1 repeat A   128   0.00   0.00  19825      0 100.00 100.00
+G1 repeat B   199  39.70  22.61  22178  10930 100.00 100.00
+G1 repeat Z   189  37.04  12.17  21940  10879 100.00 100.00
+G1 repeat T   128   0.00   0.00  19932     32 100.00 100.00
+G1 repeat min 0.16286671 max 0.18447585 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+G1 held   A   128   0.00   0.00  19705      0 100.00 100.00
+G1 held   B   207  39.61  26.57  21979  10755 100.00 100.00
+G1 held   Z   194  40.21  14.95  21617  10622 100.00 100.00
+G1 held   T   128   0.00   0.00  19789     55 100.00 100.00
+G1 held min 0.16286671 max 0.18447585 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+C2 repeat A   128   0.00   0.00  12535      0 100.00 100.00
+C2 repeat B   423 100.00  97.64  21288  16554 100.00 100.00
+C2 repeat Z   423 100.00  97.64  21304  16554 100.00 100.00
+C2 repeat T   128   0.00   0.00  12478      2 100.00 100.00
+C2 repeat min 0.30711216 max 0.38142151 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+C2 held   A   128   0.00   0.00  12325      0 100.00 100.00
+C2 held   B   436 100.00  99.08  21774  17034 100.00 100.00
+C2 held   Z   437 100.00  99.08  21834  17061 100.00 100.00
+C2 held   T   128   0.00   0.00  12310      6 100.00 100.00
+C2 held min 0.30711102 max 0.38144180 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+G2 repeat A   128   0.00   0.00  18319      0 100.00 100.00
+G2 repeat B   422 100.00  97.63  32015  16639 100.00 100.00
+G2 repeat Z   423 100.00  97.87  31449  16665 100.00 100.00
+G2 repeat T   128   0.00   0.00  18535      0 100.00 100.00
+G2 repeat min 0.19460736 max 0.23404889 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+G2 held   A   128   0.00   0.00  18162      0 100.00 100.00
+G2 held   B   436 100.00  99.08  33168  17149 100.00 100.00
+G2 held   Z   436 100.00  99.08  32519  17149 100.00 100.00
+G2 held   T   128   0.00   0.00  18486      0 100.00 100.00
+G2 held min 0.19460736 max 0.23404889 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+C3 repeat A   128   0.00   0.00  12541      0 100.00 100.00
+C3 repeat B   428 100.00  98.36  21690  16915 100.00 100.00
+C3 repeat Z   428 100.00  98.36  21684  16915 100.00 100.00
+C3 repeat T   128   0.00   0.00  12545      0 100.00 100.00
+C3 repeat min 0.12939353 max 0.19380710 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+C3 held   A   128   0.00   0.00  12417      0 100.00 100.00
+C3 held   B   435 100.00  99.08  21765  17003 100.00 100.00
+C3 held   Z   435 100.00  99.08  21756  17003 100.00 100.00
+C3 held   T   128   0.00   0.00  12425      0 100.00 100.00
+C3 held min 0.12939353 max 0.19380710 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+G3 repeat A   128   0.00   0.00  18753      0 100.00 100.00
+G3 repeat B   325 100.00  82.77  26392  14410 100.00 100.00
+G3 repeat Z   341 100.00  83.28  27808  14472 100.00 100.00
+G3 repeat T   128   0.00   0.00  18004      0 100.00 100.00
+G3 repeat min 0.15127867 max 0.18097273 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+G3 held   A   128   0.00   0.00  18596      0 100.00 100.00
+G3 held   B   333 100.00  84.08  26625  14285 100.00 100.00
+G3 held   Z   344 100.00  85.47  28495  14615 100.00 100.00
+G3 held   T   128   0.00   0.00  17802      0 100.00 100.00
+G3 held min 0.15127867 max 0.18097273 first 48 identical  Z/A frame 1 Z/A position 1 T/B frame 1 T/B position 1
+C F PPP PASS RIGHT
+C R PPP PASS RIGHT
+C T PPP PASS RIGHT
+C L FFF FAIL WRONG
+G F FPF FAIL RIGHT
+G R FPF FAIL RIGHT
+G T FPF FAIL RIGHT
+G L FFF FAIL RIGHT

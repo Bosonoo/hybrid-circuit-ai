@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:10:43 UTC • CPB registered, which of two facts carries the answer?
+
+[Marks and forecast](round2/pass_marks_CPB.txt). CPD removed
+both branches at once. Take out the same single contribution
+for two different questions about the very same world. Is it
+needed only for the question that leads through it? Does the
+stronger of the two currents actually mark the useful branch?
+Frozen CP1 and controls on the CPX exam. No fitting or rental.
+
 ## 2026-12-15 19:08:03 UTC • CPD complete, the right part of memory at the right time
 
 [Reconstruction and cuts](round2/results/CPD/digest.txt) passed

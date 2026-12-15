@@ -1,0 +1,65 @@
+CPB | Does the question select one fact within each pair?
+2026-12-15 19:10:43 UTC. After CPD, before any single-fact decomposition or cut.
+
+Different claim from CPD. That intervention removed BOTH possible
+facts at one depth. Here the very same contribution to the very
+same memory is removed for both questions. Each physical cut is
+on-route for one question and off-route for the other. This also
+tests whether the stronger of the two currents is the useful one.
+
+Use CPX and CPD's final CP1 models, all three seeds and both orders
+for each of two and three associations. Same training, controls,
+held addresses and variants. This reuses seen test cases to probe a
+new mechanism, not an independent performance estimate. Keep every
+training and hand-built choice in CP1. No new training, labels for
+the model, model selection, revision or cost. Use the CPD exposure
+formula, now one component per displayed fact AND the blank just
+after it. It can include earlier history. All other charges,
+subsequent attenuation and writes during presentation stay as in
+the existing test. Use the same no-new-writes intervention after
+presentation as in CPD. For every cut restore the whole memory
+after its three updates. Read on exactly the same tick as CPD.
+Require identical ordinary and clamped outputs to CPD, identical
+reconstructed choices and max reconstruction error under 0.0001.
+Report any discrepancy before interpreting.
+
+At layer j counted from the question, remove first one then the
+other contribution from that pair during block j. Block 1 starts
+with the question, block 2 with the third blank, block 3 with the
+sixth. Perform both removals independently of which question it
+is. Recover the route afterwards from matching input addresses
+only. Check that the two questions differ on every choice of
+branch, with identical underlying histories and identical cuts.
+The other question selects exactly the opposite fact. Keep counts
+for each and for full groups, and count paired cases in which only
+the question needing the removed term goes wrong and vice versa,
+including failures of either question on the unmodified state.
+Never require either baseline answer to be right to include a pair.
+
+Also on the unmodified clamped trajectory sum squares of the
+variable currents attributable to each of the two terms over all
+receiving nodes in the corresponding three updates. P's is before
+reset, as in CPD. Compute in double after forming each current.
+Count strict wins and ties. This is the size of a component, not
+its net effect on the evolving system. For F and G there is no
+changing memory. Both cuts are identity and strengths are tied.
+No external choices are made on normal model outputs. These
+interventions do not describe an ordinary inference algorithm.
+
+Marks per length, all seeds and both presentation orders required.
+A. Same accuracy and complete marks on the clamped state as CPD.
+S. A, and for EVERY layer the on-route omission loses >=15 points
+of individual accuracy and >=10 more points than the off-route
+omission at that same time. Only models with changing memory.
+I. S, and no off-route omission loses more than 5 points of
+individual accuracy on any layer.
+W. S, and for each layer the contribution along the correct route
+has greater squared current on >=80% of all questions.
+H. S at both lengths plus a lead of >=10 points in clamped whole
+worlds over all other families at both lengths, both orders and
+every matched seed. Counts are per world family, not confidence
+intervals for independent observations. No marks grant v1 credit.
+
+Prediction, knowing CPD's paired-layer results. C A2 A3 S2 S3 I2
+W2 H. I expect more interference for three links and weaker
+separation in their currents. F G P no marks. No post-hoc changes.

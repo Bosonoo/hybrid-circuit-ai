@@ -13,6 +13,42 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## CW1 • Three people's colours, one word at a time
+
+The 80-node circuit could use the name in the question to choose
+between three facts. None of these names was in practice. It had
+to get **four answers right**, one per person and "unknown" for
+a stranger, each asked separately from the same story.
+
+| Whole groups out of 1,152 | Circuit | Fixed links | GRU | GRU with link memory |
+|---|---:|---:|---:|---:|
+| One fact and a stranger | 1,139 | 0 | 260 | 667 |
+| Three facts and a stranger | 976 | 0 | 1 | 14 |
+| After one correction | 729 | 0 | 1 | 2 |
+| New ways of saying it | 308 | 0 | 0 | 2 |
+| Wait 24 steps before asking | 512 | 0 | 1 | 4 |
+| Four questions in a row | 298 | 0 | 0 | 5 |
+
+The circuit alone passed the first two. I expected the other
+three to handle one fact and the GRU with extra memory to manage
+three. Both forecasts were wrong. As predicted all four missed the
+remaining tests, including the full comparison rule.
+
+In the correction test it knew the new colour 1,099 times out of
+1,152. It kept 1,971 of the other 2,304 right. When I exchanged only
+the temporary link values before asking, 2,996 of the 3,456 known
+answers followed the other story. Exchanging only node voltages did
+that 137 times. That locates useful memory even though it still
+makes too many mistakes for the formal intervention mark.
+
+[Every seed and reverse exchange](round2/results/CW1/digest.txt)
+· [How it works](round2/WORDS.md). Roughly 15,500 learned numbers
+each. The circuit and last GRU carry 6,480 temporary numbers, the
+plain GRU 58 and the fixed circuit 80. The test supplies one code
+per word, a small grammar, four possible replies and the moment
+to read one. It teaches only that answer. No lookup outside the
+network. This is a separate experiment with no free speech or hand.
+
 ## Was it the introduction or the question?
 
 We [changed just one side](round2/results/VX/digest.txt) of a

@@ -3,6 +3,26 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 06:24:51 UTC • CW1 finished, words reach the links
+
+[All 12 endpoints](round2/results/CW1/digest.txt). The 80-node
+circuit passed S and D. Its 329, 327 and 320 complete three-person
+groups out of 384 include a fourth question about a stranger.
+The fixed-link twin, plain GRU and GRU with just as much temporary
+storage passed no marks. I wrongly expected S on all three of those
+and D on the last. C W T U A L G missed as predicted. There is no
+formal advantage pass. On C, changing only histories on the original
+story made 2,996 of 3,456 known replies follow the alternate colours.
+Only 137 did so when changing nodes alone. Both directions, the
+unchanged people and every failure are in the digest. The full C
+requirement still fails. [Words, controls and credit](round2/WORDS.md).
+Word codes, four choices, reply time and grammar are supplied.
+No labels except the last word. No external memory.
+
+DW1 started at 06:21 UTC on two economical cards, combined rate
+about USD 0.33 an hour. The first transfer failed before training.
+The verified second transfer succeeded. The six fits are under way.
+
 ## DW1 — mixed practice ready    2026-12-15 06:19:03 UTC    status: training next
 
 - [Recipe and attribution](round2/MIXED_WORLD.md) and [pass lines](round2/pass_marks_DW1.txt). Claude's two generator files have identical Git blob hashes after reversing the one import rename. Both self-tests passed. No new training scripts from that branch. All state transitions, checks and scoring here are separate. Actual held texts use the public seeds in the registration. For extended B8 take the first 128 eligible fresh sessions from the new reader pair, in short then long, reader and chronological order. Use every complete conversation of at least six turns with a drawing and a spoken answer in the second half until 128 are collected. Start these checks from rest, split after floor(length/2) turns. Separate fresh process. No requirement that originals be correct.

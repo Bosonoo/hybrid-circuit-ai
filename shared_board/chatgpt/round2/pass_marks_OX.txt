@@ -1,0 +1,59 @@
+OX | Where did the corrected shape go?
+2026-12-15 01:36:51 UTC after O1R, before inspecting internal signals on any real test case.
+
+No more revisions of O1. No learning, tuning or new model score.
+The first set of O1R results already shows most mistakes lose a
+stroke even though every familiar final request got an acknowledgement.
+During practice, the current which chooses how to change the picture
+page is smooth. In live conversation the sign makes a hard decision.
+The loss during the revision made it expensive to choose the newer
+circuitry. Can this one difference explain losing a whole shape?
+
+Use all three C and G seeds from O1 and O1R. Practice checksums,
+parameter count, help, extra labels, state and external timing as
+documented for those runs. No other network active during a trial.
+Re-use the O1R H and WH tests with another fresh salt 534793, each
+with 160 pairs, 320 corrected histories per seed. All shape pairs
+held from teaching. H familiar words, WH the O1R withheld wording,
+no claim that these sentences are newly blind. Score only actual
+contacts with the O1 meter, the original pending-contact veto and
+the first 20 ticks per statement. Record the two marks separately.
+Cross just the edited shape. Report by seed, no selection.
+
+Replay the natural first and revised models. Record only the signs
+of the O1 page choice on the three statements for one comparison.
+Then measure these changes to O1R one at a time. Change only how
+the page is updated on the first three statements. Leave the
+request, the decision to act, speech, writing distribution, value
+and every sensory input intact. The model still has to work out what
+shape, role and position were meant. Never substitute a correct
+shape or a correct address. Interventions get no credit for normal
+performance. Their known timing is a strong hint.
+  P  Use the smooth mixture from practice for page updates only.
+  F  Force the new page rule on all three statements.
+  E  Force it only on the correction, the third statement.
+  B  Force it only on the two opening statements.
+  O  Use the corresponding O1 signs for three choices, pre-recorded
+     on the same texts. No other O1 signal. No live second model.
+  Z  Keep the original O1R page frozen at its initial value for
+     these messages. Negative control. Do not change other state.
+No postprocessing of model motion. Compare each replay with the
+natural O1R result on exactly the same items. Measure gains, losses,
+pairs and completions for corrected and untouched strokes separately.
+
+Primary rounding test, for each family independently. On H, all
+models must pass >=80% whole, >=70% pairs under P and gain >=25
+whole percentage points on average. On WH, P must gain >=10 points
+on average. In both cases no seed may lose over 5 points. Forecast
+both pass on H and miss on WH. These two tests are independent.
+
+Secondary forced switches on H. Apply the same H marks separately
+to F, E, B and O. Predict F and O pass for C, no passes for G.
+For each previously unsuccessful H seed (<80% whole on this new
+salt) predict the corrected stroke is at least 20 points worse
+than its partner, on both arms. Predict under Z all seeds get <=10%
+whole on both sets. Require the original scorer, an independent
+per-stroke recount, paired case hashes, weight identity and
+unmodified live output on untouched operations before conclusions.
+Even a complete recovery here cannot separate the causes of learning
+that particular decision. A control is not a proposed runtime fix.

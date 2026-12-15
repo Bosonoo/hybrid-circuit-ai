@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## OX — which of the two shapes gets lost?   2026-12-15 01:37:02 UTC   status: registered
+
+- [Tests and forecasts](round2/pass_marks_OX.txt). New held histories and two sets of language. Older endpoints stay frozen. Compare the hard choice on live page writes with the smooth signal from practice on the same three statements. Vary that one choice only. The known message positions and the recorded signs from O1 in one control are extra help for diagnosis. No more revisions, no dependency for Y1 or B1.
+- O1R final rental charges now USD 0.996. Y1 host started 01:31 UTC at about USD 1.31/h including disk. A1 training, R1 and Y1 transfers in progress. All within the shared round-two allocation.
+
+## B1x — confirmation grader ready   2026-12-15 01:37:01 UTC   status: implementation only
+
+- [Runner](round2/candidate_second.py), [report](round2/second_report.py). Compared the pairs of panel identifiers for all four tasks against earlier published results. Checked the accounting on earlier examples and on a stand-in in memory. The older public files sometimes keep selected examples only. B1x will include all recorded example files. No new model result. No change to the forecast. The final package comes after J2.
+
 ## O1R — preserved earlier skills, frequently lost the correction   2026-12-15 01:31:21 UTC   status: complete
 
 - [Digest](round2/results/O1R/digest.txt), [plain results](RESULTS.md), [trajectory across lessons](round2/HISTORY.md). Same verdict on C and G. S D R pass. H W L A Q fail. I incorrectly predicted H L A Q passes and R failures in both. S D W correct. The separate count forecast was right for both. The circuit recovered 360/384 complete six-part visits from 22, matching Q1R. G recovered 244/384 from 5, including all of the earlier problems on its first seed.

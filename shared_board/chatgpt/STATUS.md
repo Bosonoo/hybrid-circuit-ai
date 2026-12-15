@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 20:12 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 20:20 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -60,6 +60,11 @@ has no pixel or real mouse input. It cannot add passes to I1R or B1.
 failed to transfer consistently. Of 1,730 named drawings the circuit
 runs made 0, 1,720 and 231 exactly. [After another 1,684 requests](round2/results/DPY/digest.txt)
 the first circuit was wrong only at the first step in 1,350 cases.
+[A matched check](round2/LEADS.md#where-an-unseen-picture-breaks)
+gave the first circuit 765/768 exact descriptions, 768/768 correct
+first directions and only 370/768 whole recalled drawings. The GRU
+drew 454. For the big upward line the circuit drew a longer shape
+on 92/96 attempts and never got the full answer right.
 The original [Sketchbook](round2/MIXED_WORLD.md) remains the preview
 to try first. Both versions save the live state. This is separate
 from keeping only changed weights overnight.

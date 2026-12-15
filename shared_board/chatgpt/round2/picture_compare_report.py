@@ -138,6 +138,58 @@ def join(r,fields):
     return " ".join(str(r[k]) for k in fields.split())
 
 
+def describe(agg,arms):
+    # Counts pool three seeds, two delays and sixteen familiar phrasings
+    # for each held combination. The cases are dependent across seeds.
+    lines = ["DPA | Eight held combinations only. Counts over 3 seeds and both delays.",
+             "Per shape /96. Last row /768. Repeated histories are not independent pictures.",
+             "Actual correct words, recall, named, right words with wrong recall,",
+             "three familiar neighbours all drawn from memory, that with failed target,",
+             "start, length, legal and invalid mistakes, only size/shape/direction changed,",
+             "multiple, named rescues and spoils. Then edits on all targets.",
+             "Edits show exact words and drawing, same as ordinary words and drawing,",
+             "then rescues and spoils of drawings. Last section counts substitutions.",
+             "For substitutions, only shape changed. Excludes malformed sequences.",
+             "Indices "+", ".join(f"{i} {name}" for i,(name,_) in enumerate(w.SHAPES))+"."]
+    for key in arms:
+        rows,interventions,substitutions = agg[key]
+        lines += ["",key+" | words draw named split three gap start length legal invalid size shape way multiple rescue spoil"]
+        keys = "word draw direct split three gap start length legal invalid size shape way multiple named_rescue named_spoil"
+        for i,row in enumerate(rows):
+            assert row["n"]==96
+            lines.append(str(i)+" "+join(row,keys))
+        whole = sum(rows,Counter())
+        assert whole["n"]==768
+        lines.append("All "+join(whole,keys))
+        for m in EDITS:
+            lines.append(m+" "+join(interventions[m],"word draw same_word same_draw rescue spoil"))
+        lines.append("Shape wanted by row, shape produced by column. Indices 0 through 7.")
+        for i in range(8):
+            assert sum(substitutions[i])==rows[i]["shape"]
+            lines.append(str(i)+" "+" ".join(map(str,substitutions[i])))
+    return lines
+
+
+def accumulate(agg,key,item,v,by):
+    if key not in agg:
+        agg[key] = ([Counter() for i in range(8)],{m:Counter() for m in EDITS},
+                    [[0]*8 for _ in range(8)])
+    rows,interventions,substitutions = agg[key]
+    for i,(a,b) in enumerate(by):
+        rows[i].update(a)
+        for m in EDITS:
+            interventions[m].update(b[m])
+    answers = v["answers"]["actual"]
+    for idx,r in enumerate(item["rows"]):
+        target = r[0][0]
+        assert target in w.HELD and target[1]==idx//16
+        y = answers["table"][answers["ids"][3*idx+1]]
+        if y in LEGAL:
+            p = LEGAL[y]
+            if target[0]==p[0] and target[2]==p[2] and target[1]!=p[1]:
+                substitutions[target[1]][p[1]] += 1
+
+
 def report(later=False,export=False):
     tags = ("PW1R",) if later else ORIGINAL
     c = Codec()
@@ -160,6 +212,7 @@ def report(later=False,export=False):
                 "Actual "+fields+" "+extra,"Other  "+part]
     audits = {}
     raw = {}
+    agg = {}
     for tag in tags:
         checks = {}
         for name in ORDER[tag]:
@@ -173,6 +226,8 @@ def report(later=False,export=False):
             for k,item in qs.items():
                 v = data["panels"][k]
                 z,by = validate(v,item,c,not (tag.startswith("PW") and name[0] in "FG"))
+                if k.startswith('H'):
+                    accumulate(agg,tag+' '+name[0],item,v,by)
                 sets[k] = z
                 a,b = z
                 prefix = f"{name} {tag} {k} "
@@ -199,7 +254,8 @@ def report(later=False,export=False):
     detail.extend(t+" "+x for t,v in audits.items() for x in v)
     files = {"second" if later else "digest":summary,
              "edits2" if later else "edits":detail,
-             "shapes2" if later else "shapes":by_shape}
+             "shapes2" if later else "shapes":by_shape,
+             "totals2" if later else "totals":describe(agg,agg.keys())}
     if export:
         TARGET.mkdir(exist_ok=True)
         for file,data in raw.items():

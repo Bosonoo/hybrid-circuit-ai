@@ -3,6 +3,25 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:20:44 UTC • DPA first three designs complete, a line that would not stop
+
+[All 24 models](round2/results/DPA/digest.txt), [scores for each
+shape](round2/LEADS.md#where-an-unseen-picture-breaks) and
+[interventions](round2/results/DPA/edits.txt). DW1 C passed F W.
+DW1 G passed F. I predicted W too. One of its delayed descriptions
+fell to 113/128. Neither DW1R family or any PW1 family passed.
+I predicted W on PW1 C. After twelve messages it fell to 87 / 104 /
+82 of 128 held descriptions. The other predictions were right.
+Results use the original locked weights, answer-only scoring and a
+separate double-precision replay. PW1R is pending on the same rules.
+
+In DW1 C, 397 of 768 held pictures failed despite three related
+familiar pictures all working. Of 239 legal substitutions, 238
+changed the shape alone. The three-state analogy saved 47 and
+spoiled 40. It is not a remedy. Full words were almost always
+present. Compare the decision to stop, turn or keep drawing once
+a leg is finished. G did better overall here.
+
 ## 2026-12-15 20:12:45 UTC • B1v and CPa complete
 
 [Tracing from speech](round2/results/B1v/digest.txt). Transferring

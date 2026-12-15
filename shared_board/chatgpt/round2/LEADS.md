@@ -110,6 +110,80 @@ compensated in a relative turn. C2 got 1,672 exact. Do not export
 C2 as the whole finding. Test first step, later steps and exact
 length independently whenever using a relative description.
 
+### Where an unseen picture breaks
+
+A [matched comparison across 24 endpoints](results/DPA/digest.txt)
+used the same correction to prompt words and movement. After
+each history the examiner cloned the state and asked three
+independent questions. What is the picture? Draw it from memory.
+Draw it with all the words repeated. None of the first replies
+could help the next. These cases are more directly comparable
+than aggregate percentages from different turns of a conversation.
+
+**The big upward line was the clearest failure.** The DW1 circuit
+named it correctly 96/96 times. It never drew it correctly from
+memory. In 92 it drew a different legal picture with the same
+size and initial heading. Those 92 started with the required six
+upward steps, then continued into a corner or a zigzag. A big
+right square starting to the right got 0/96 too. In all 35
+legal substitutions for that square the model made a right
+hook. It stopped after three of the four required legs. The
+other 61 were outside the vocabulary of 64 paths. An error in
+the first direction cannot explain this pattern.
+
+[Shape counts and substitution tables](results/DPA/totals.txt) ·
+[all seeds separately](results/DPA/shapes.txt). Each entry is
+out of 96, from 16 matched contexts, two delays and three
+models. There are only **eight** distinct held combinations.
+G is the GRU trained alongside DW1. PW1 uses the compact pulse
+circuit and has its own three controls in the linked results.
+
+| Held combination | DW1 C words | C recall | C named | G recall | G named | PW1 C recall |
+|---|---:|---:|---:|---:|---:|---:|
+| Big line up | 96 | 0 | 26 | 72 | 91 | 40 |
+| Small left corner down | 96 | 67 | 95 | 70 | 88 | 66 |
+| Big right corner left | 96 | 76 | 96 | 95 | 95 | 75 |
+| Small left hook right | 94 | 93 | 91 | 75 | 68 | 55 |
+| Big right hook down | 95 | 77 | 89 | 93 | 85 | 63 |
+| Small left square up | 96 | 32 | 26 | 23 | 53 | 20 |
+| Big right square right | 96 | 0 | 26 | 0 | 0 | 0 |
+| Small zigzag left | 96 | 25 | 0 | 26 | 43 | 21 |
+
+Across 768 held cases, DW1 C said the requested picture in 765,
+drew 370 from memory and 449 when named. The GRU got 746, 454
+and 523. Both made the correct **first** step all 768 times.
+Of C's 398 wrong recalls, 239 were another legal drawing and
+159 were invalid. In 238 of the 239 legal substitutions **only
+the shape** changed. On the corresponding GRU cases this was
+110/110. With all three words repeated, C rescued 121 misses
+but spoiled 42 previously correct recalls. For the small zigzag
+it lost all 25 correct recalled drawings on the named request.
+
+Could three related, familiar corrections supply the answer?
+[Take the changed heading and changed size, subtract the doubly
+changed one](MIXED_WORLD.md#dpa-compose-size-and-heading-inside-a-remembered-picture).
+On DW1 C the combined state gave 377 correct remembered pictures,
+saving 47 and spoiling 40. Editing only the links gave the same
+counts, cells alone zero, averaging states five, combining the drive
+after the question 356 and combining the final scores 31. The GRU
+got 456 with the whole-state calculation versus 454 unaltered.
+These manipulations use the experimenter's knowledge of the
+missing corner. None passed the reconstruction tests. Even when
+the network could draw **all three** neighbours correctly it
+missed the actual target in 397 DW1 C cases. The investigator
+supplies the analogy. Nothing here implies the circuit invents it.
+
+[Breakdown](results/DPA/edits.txt). Of the 384 trials per delay,
+PW1 C went from 381 descriptions and 220 drawings just after
+the correction to 273 and 120 after twelve other messages.
+It has a memory problem as well. DW1 C changed much less, from
+383 and 187 to 382 and 183. A learning experiment that hopes
+to address the DW1 error should score decisions to continue,
+turn or end after a complete leg. First check these decisions
+on the other branch before adopting the diagnosis there.
+This test used generated words and pen steps. Its pictures
+cannot be compared directly to O1's two continuous marks.
+
 ## 2. What stopped the loss of old visits
 
 [Same old visits](HISTORY.md#speaking-drawing-and-acting), each

@@ -6,6 +6,7 @@ point at the original digest, never a Markdown summary or private checkpoint.
 """
 import argparse
 import csv
+import json
 from functools import lru_cache
 from pathlib import Path
 import re
@@ -71,6 +72,41 @@ def extract(row):
     return "| "+" | ".join((check,description,row["measure"],values,row["conclusion"]))+" |"
 
 
+def archive_checks():
+    root = OLD/"results"
+    path = root/"cg_archive"/"summary.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    files = {(r["arm"],r["seed"]):r["files"] for r in data["groups"]}
+    assert sum(files.values())==data["total"]==42 and len(files)==6
+    rows = []
+    for arm in "MH":
+        rows.append(arm+" "+" · ".join(str(files[arm,i]) for i in (1,2,3)))
+    cols = [("cg_archive","cg_verify_archive",path,"Archive","Checked local training snapshots",
+             "Files checked","<br>".join(rows),"All 42 matched the inventory.")]
+    for key,field,label,change,metric,conclusion in (
+        ("fresh","corrected","Chat fresh","Replayed four replies per model","Correction right /1","Seed 3 missed the correction."),
+        ("r1","corrected","Chat revised","Replayed after the revision","Correction right /1","All three got this one correction."),
+        ("viewer","dog_reads","Window","Showed short-term word fields","Dog reads /2","The display left replies unchanged."),
+        ("viewer_signal","question_signals","Signal","Showed when spelling fired","Signals shown /2","The observer left the state intact.")):
+        path = root/"cg_chat"/(key+".json")
+        records = json.loads(path.read_text(encoding="utf-8"))["seeds"]
+        assert [a["seed"] for a in records]==[1,2,3] and all(a["replies"]==4 for a in records)
+        scores = [int(a[field]) for a in records]
+        if field=="corrected":
+            assert scores==([1,1,0] if key=="fresh" else [1,1,1])
+        else:
+            assert scores==[2,2,2] and all(a["same_replies"] and a["observer_unchanged"] for a in records)
+        script = "cg_view" if key.startswith("viewer") else "cg_chat"
+        plan = "cg_view_signal" if key=="viewer_signal" else script
+        cols.append((plan,script,path,label,change,metric,"M "+" · ".join(map(str,scores)),conclusion))
+    output = []
+    for plan,script,path,label,change,metric,count,decision in cols:
+        marks = relative(OLD/("pass_marks_"+plan+".txt"))
+        source = relative(OLD/(script+".py"))
+        output.append(f"| [{label}]({relative(path)}) · [plan]({marks}) | [{change}]({source}) | {metric} | {count} | {decision} |")
+    return output
+
+
 def build():
     sections = {}
     with (ROOT/"seed_rows.csv").open(encoding="utf-8",newline="") as f:
@@ -84,9 +120,11 @@ def build():
         sections.setdefault(row["section"],[]).append(extract(row))
     plan = {p.stem[len("pass_marks_"):] for p in ROOT.glob("pass_marks_*.txt")}
     waiting = sorted(plan-names)
+    extra = archive_checks()
+    sections["First round with the original speaker"].extend(extra)
     intro = [
         BEGIN,"## One line per experiment","",
-        f"{len(rows)} rows including controls, repeats, engineering checks and both rounds.",
+        f"{len(rows)+len(extra)} rows including controls, repeats, engineering checks and both rounds.",
         "The study links to the measured figures. The change links to the",
         "implementation. Each line reports **one stated measure** from the",
         "test, including failures. Consult the linked plan and entire report",
@@ -97,7 +135,10 @@ def build():
         "budget. In SX, D is direct recurrence and S adds a series gate.",
         "In round one, M and H are the earlier circuit and GRU with a notebook.",
         "The three scores can reuse the same test cases. They are separate",
-        "fits, not three independent collections of test questions.","",
+        "fits. Test questions can recur across seeds. Four early window",
+        "and chat checks used M alone for a software replay. They provide",
+        "no paired evidence of ability. The five early software and",
+        "archive rows read their linked JSON directly.","",
         "[Run settings and commands](round2/RUNS.md) · [Training receipts](round2/checks/receipts/)",
         "· [Four leads](round2/LEADS.md) · [Skill retention](round2/HISTORY.md)",
         "· [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).",
@@ -111,7 +152,7 @@ def build():
         intro.extend(["### "+heading,"","| Study | What changed | Measure | Scores | Finding |",
                       "|---|---|---|---|---|",*entries,""])
     intro.append(END)
-    return "\n".join(intro),len(rows),len(complete)
+    return "\n".join(intro),len(rows)+len(extra),len(complete)
 
 
 def main(write):

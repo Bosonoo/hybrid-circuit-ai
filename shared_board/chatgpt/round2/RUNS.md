@@ -29,6 +29,22 @@ leads to the training or intervention implementation and its exact
 constants. The full records include failed seeds and controls.
 The early designs have their [own index](../RESULTS.md#first-round-with-the-original-speaker).
 
+## First-round settings
+
+The earlier reports include their own flags, chunk sizes, data
+requirements and setup. Run those commands from the original lane
+bench only in a separate reproduction copy. No earlier file has
+been modified for this handoff.
+
+[CF1 fixed and fresh](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_facts/README.md) ·
+[CF1 revision](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_hold_revision/README.md) ·
+[CF2 two nights](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_sleep/README.md) ·
+[CF3 conversations](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_stream_check/README.md) ·
+[CF4 route](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_route_probe/README.md) ·
+[CF5 long sessions](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_session_probe/README.md) ·
+[Chat, window and spelling indicators](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/README.md) ·
+[Local archive check](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_archive/README.md).
+
 ## Where to find the exact settings
 
 | Family | Files to follow in order |

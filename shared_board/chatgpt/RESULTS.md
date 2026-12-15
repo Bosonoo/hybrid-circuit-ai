@@ -18,7 +18,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-164 rows including controls, repeats, engineering checks and both rounds.
+172 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -30,14 +30,17 @@ F is the fixed circuit and P a GRU with the temporary connection
 budget. In SX, D is direct recurrence and S adds a series gate.
 In round one, M and H are the earlier circuit and GRU with a notebook.
 The three scores can reuse the same test cases. They are separate
-fits, not three independent collections of test questions.
+fits. Test questions can recur across seeds. Four early window
+and chat checks used M alone for a software replay. They provide
+no paired evidence of ability. The five early software and
+archive rows read their linked JSON directly.
 
 [Run settings and commands](round2/RUNS.md) · [Training receipts](round2/checks/receipts/)
 · [Four leads](round2/LEADS.md) · [Skill retention](round2/HISTORY.md)
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [DPA](round2/pass_marks_DPA.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
 
 ### First round with the original speaker
 
@@ -51,6 +54,11 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) ·
 | [CF3 revised](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_stream_check/digest.txt#L32) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_stream_check.txt) | [Checked the same visits with fields](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_stream_check.py) | All eight % | M 32.03 · 40.62 · 35.16<br>H 85.16 · 86.72 · 94.53 | M still missed the half-session target. |
 | [CF4](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_route_probe/digest.txt#L6) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_route_probe.txt) | [Traced unfamiliar wording in the read path](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_route_probe.py) | Sixth form right field /512 | M 54 · 71 · 68<br>H 54 · 71 · 68 | The stored word was often never selected. |
 | [CF5](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_session_probe/digest.txt#L6) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_session_probe.txt) | [Followed each available answer through spelling](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_session_probe.py) | Spelled /768 | M 643 · 662 · 657<br>H 749 · 748 · 760 | An intact word could still go unspoken. |
+| [Archive](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_archive/summary.json) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_archive.txt) | [Checked local training snapshots](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_verify_archive.py) | Files checked | M 7 · 7 · 7<br>H 7 · 7 · 7 | All 42 matched the inventory. |
+| [Chat fresh](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/fresh.json) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_chat.txt) | [Replayed four replies per model](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_chat.py) | Correction right /1 | M 1 · 1 · 0 | Seed 3 missed the correction. |
+| [Chat revised](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/r1.json) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_chat.txt) | [Replayed after the revision](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_chat.py) | Correction right /1 | M 1 · 1 · 1 | All three got this one correction. |
+| [Window](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/viewer.json) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_view.txt) | [Showed short-term word fields](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_view.py) | Dog reads /2 | M 2 · 2 · 2 | The display left replies unchanged. |
+| [Signal](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_chat/viewer_signal.json) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_view_signal.txt) | [Showed when spelling fired](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_view.py) | Signals shown /2 | M 2 · 2 · 2 | The observer left the state intact. |
 
 ### From replies to memory and tracking
 
@@ -257,8 +265,29 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) ·
 | [PWF](round2/results/PWF/digest.txt#L15) · [plan](round2/pass_marks_PWF.txt) | [Separated latest from earlier names](round2/pulse_frequency.py) | PW1 reader 7000 earlier /117 | C 7 · 5 · 15<br>F 2 · 3 · 0<br>G 5 · 7 · 4<br>P 6 · 6 · 8 | Overall accuracy hid a recency problem. |
 | [DPXr](round2/results/DPX/DW1R_digest.txt#L9) · [plan](round2/pass_marks_DPX.txt) | [Repeated matched recall on DW1R](round2/world_pictures.py) · [test](round2/world_probes.py) | New immediate recall /128 | C 0 · 127 · 0<br>G 0 · 0 · 64 | Severe variation across seeds persisted. |
 | [PWb base](round2/checks/PWb/digest.txt#L5) · [plan](round2/pass_marks_PWb.txt) | [Rebuilt individual currents and replayed PW1](round2/wire_desk_test.py) | Fresh matches | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | The display used the original network outputs. |
+| [DPA](round2/results/DPA/digest.txt#L7) · [plan](round2/pass_marks_DPA.txt) | [Matched words and remembered steps in DW1](round2/picture_compare.py) · [test](round2/picture_compare_report.py) | Held drawings after 12 turns /128 | C 58 · 67 · 58<br>G 79 · 63 · 86 | Correct descriptions often led to wrong shapes. |
+| [DPA DW1R](round2/results/DPA/digest.txt#L33) · [plan](round2/pass_marks_DPA.txt) | [Matched words and remembered steps in DW1R](round2/picture_compare.py) · [test](round2/picture_compare_report.py) | Held drawings after 12 turns /128 | C 0 · 128 · 1<br>G 0 · 0 · 62 | The revised start still collapsed across seeds. |
+| [DPA PW1](round2/results/DPA/digest.txt#L59) · [plan](round2/pass_marks_DPA.txt) | [Matched words and remembered steps in PW1](round2/picture_compare.py) · [test](round2/picture_compare_report.py) | Held drawings after 12 turns /128 | C 28 · 53 · 39<br>F 0 · 0 · 2<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Waiting hurt both descriptions and drawings. |
 
 <!-- last line of seed index -->
+
+## The right words and first step can still produce the wrong shape
+
+[Per-shape comparison](round2/LEADS.md#where-an-unseen-picture-breaks)
+· [DPA counts](round2/results/DPA/totals.txt). In 92 of 96 tests
+of a held big upward line, DW1 C produced the six required upward
+steps, then turned into a corner or zigzag. In 35 of 96 tests of
+a big right square it stopped one leg early with a right hook.
+Both shapes scored 0/96 from memory. The GRU got 72 and zero
+respectively. We asked the same state for words, recall and the
+named drawing separately. Giving the complete description again
+helped on average but cost all 25 successful zigzag recalls.
+
+The three familiar states, averaged or combined by hand, did
+not reliably repair the gap. Nor did combinations of the later
+drive or output scores. I wrongly expected the GRU on DW1 and
+the circuit on PW1 to clear the held-description and drawing
+split mark. No new training or changes to the original grades.
 
 ## One pressure setting can hide a learned action
 

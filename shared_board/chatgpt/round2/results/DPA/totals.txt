@@ -1,0 +1,218 @@
+DPA | Eight held combinations only. Counts over 3 seeds and both delays.
+Per shape /96. Last row /768. Repeated histories are not independent pictures.
+Actual correct words, recall, named, right words with wrong recall,
+three familiar neighbours all drawn from memory, that with failed target,
+start, length, legal and invalid mistakes, only size/shape/direction changed,
+multiple, named rescues and spoils. Then edits on all targets.
+Edits show exact words and drawing, same as ordinary words and drawing,
+then rescues and spoils of drawings. Last section counts substitutions.
+For substitutions, only shape changed. Excludes malformed sequences.
+Indices 0 line, 1 left corner, 2 right corner, 3 left hook, 4 right hook, 5 left square, 6 right square, 7 zigzag.
+
+DW1 C | words draw named split three gap start length legal invalid size shape way multiple rescue spoil
+0 96 0 26 96 96 96 96 0 92 4 0 92 0 0 26 0
+1 96 67 95 29 96 29 96 67 29 0 0 29 0 0 28 0
+2 96 76 96 20 95 19 96 78 19 1 0 19 0 0 20 0
+3 94 93 91 1 96 3 96 93 3 0 0 3 0 0 3 5
+4 95 77 89 18 96 19 96 77 19 0 0 19 0 0 18 6
+5 96 32 26 64 96 64 96 93 3 61 0 3 0 0 0 6
+6 96 0 26 96 96 96 96 61 35 61 0 35 0 0 26 0
+7 96 25 0 71 96 71 96 57 39 32 0 38 0 1 0 25
+All 765 370 449 395 767 397 768 526 239 159 0 238 0 1 121 42
+S 765 377 762 567 47 40
+M 765 377 762 566 47 40
+V 0 0 0 0 0 370
+A 147 5 147 8 1 366
+R 763 356 762 458 49 63
+O 766 31 763 16 15 354
+Shape wanted by row, shape produced by column. Indices 0 through 7.
+0 0 32 28 0 0 0 0 32
+1 0 0 0 29 0 0 0 0
+2 0 1 0 0 18 0 0 0
+3 0 0 0 0 0 3 0 0
+4 0 0 1 0 0 0 18 0
+5 0 0 0 3 0 0 0 0
+6 0 0 0 0 35 0 0 0
+7 25 13 0 0 0 0 0 0
+
+DW1 G | words draw named split three gap start length legal invalid size shape way multiple rescue spoil
+0 94 72 91 24 96 24 96 72 18 6 0 18 0 0 24 5
+1 95 70 88 25 96 26 96 70 26 0 0 26 0 0 20 2
+2 96 95 95 1 95 1 96 96 0 1 0 0 0 0 1 1
+3 87 75 68 14 94 19 96 75 21 0 0 21 0 0 3 10
+4 94 93 85 1 96 3 96 94 2 1 0 2 0 0 0 8
+5 94 23 53 73 93 72 96 93 4 69 0 4 0 0 43 13
+6 90 0 0 90 96 96 96 90 7 89 0 7 0 0 0 0
+7 96 26 43 70 96 70 96 61 32 38 0 32 0 0 21 4
+All 746 454 523 298 762 311 768 651 110 204 0 110 0 0 112 43
+S 751 456 755 603 31 29
+M 239 118 239 167 1 337
+V 351 215 348 246 30 269
+A 106 13 100 10 5 446
+R 753 485 750 543 63 32
+O 751 124 749 106 18 348
+Shape wanted by row, shape produced by column. Indices 0 through 7.
+0 0 14 0 0 0 0 0 4
+1 2 0 0 24 0 0 0 0
+2 0 0 0 0 0 0 0 0
+3 0 15 0 0 0 6 0 0
+4 0 0 1 0 0 0 1 0
+5 0 0 0 3 0 0 0 1
+6 0 0 2 0 4 1 0 0
+7 1 30 0 0 0 1 0 0
+
+DW1R C | words draw named split three gap start length legal invalid size shape way multiple rescue spoil
+0 96 32 27 64 32 0 64 95 0 64 0 0 0 0 0 5
+1 96 32 32 64 32 0 32 79 0 64 0 0 0 0 0 0
+2 96 34 57 62 64 30 64 96 0 62 0 0 0 0 24 1
+3 96 32 32 64 32 0 33 96 0 64 0 0 0 0 0 0
+4 96 32 32 64 32 0 64 96 0 64 0 0 0 0 0 0
+5 96 32 32 64 32 0 64 96 0 64 0 0 0 0 0 0
+6 96 32 32 64 32 0 39 96 0 64 0 0 0 0 0 0
+7 96 32 6 64 32 0 32 75 0 64 0 0 0 0 0 26
+All 768 258 250 510 288 30 392 729 0 510 0 0 0 0 24 32
+S 765 269 765 651 11 0
+M 765 269 765 651 11 0
+V 0 0 0 0 0 258
+A 60 25 60 38 1 234
+R 756 272 756 580 17 3
+O 767 0 767 0 0 258
+Shape wanted by row, shape produced by column. Indices 0 through 7.
+0 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+2 0 0 0 0 0 0 0 0
+3 0 0 0 0 0 0 0 0
+4 0 0 0 0 0 0 0 0
+5 0 0 0 0 0 0 0 0
+6 0 0 0 0 0 0 0 0
+7 0 0 0 0 0 0 0 0
+
+DW1R G | words draw named split three gap start length legal invalid size shape way multiple rescue spoil
+0 64 30 13 34 64 34 39 63 3 63 0 2 1 0 13 30
+1 96 32 28 64 32 0 60 96 32 32 0 0 0 32 0 4
+2 93 0 0 93 0 0 60 96 32 64 0 30 0 2 0 0
+3 96 32 32 64 32 0 68 95 1 63 0 0 0 1 0 0
+4 95 0 0 95 0 0 95 95 32 64 0 32 0 0 0 0
+5 94 0 0 94 0 0 69 96 0 96 0 0 0 0 0 0
+6 93 0 0 93 0 0 84 95 0 96 0 0 0 0 0 0
+7 82 32 0 50 32 0 43 93 1 63 0 0 0 1 0 32
+All 713 126 73 587 160 34 518 729 101 541 0 64 1 36 13 66
+S 746 154 712 641 28 0
+M 340 3 350 269 3 126
+V 256 128 255 255 2 0
+A 98 12 108 52 0 114
+R 754 156 713 584 30 0
+O 761 32 712 215 32 126
+Shape wanted by row, shape produced by column. Indices 0 through 7.
+0 0 1 0 0 0 0 0 1
+1 0 0 0 0 0 0 0 0
+2 0 30 0 0 0 0 0 0
+3 0 0 0 0 0 0 0 0
+4 0 0 0 32 0 0 0 0
+5 0 0 0 0 0 0 0 0
+6 0 0 0 0 0 0 0 0
+7 0 0 0 0 0 0 0 0
+
+PW1 C | words draw named split three gap start length legal invalid size shape way multiple rescue spoil
+0 85 40 65 46 92 53 94 42 41 15 0 41 0 0 46 21
+1 82 66 96 21 83 21 96 69 28 2 0 28 0 0 30 0
+2 74 75 79 9 82 10 95 80 11 10 0 11 0 0 20 16
+3 83 55 94 30 82 30 95 58 36 5 0 36 0 0 40 1
+4 79 63 79 17 80 19 96 67 26 7 0 26 0 0 24 8
+5 84 20 53 66 79 61 96 47 46 30 0 46 0 0 37 4
+6 83 0 0 83 83 83 96 29 60 36 0 60 0 0 0 0
+7 84 21 0 63 80 59 96 51 37 38 0 36 0 1 0 21
+All 654 340 466 335 661 336 764 443 285 143 0 284 0 1 197 71
+S 677 363 708 542 68 45
+M 677 367 707 542 69 42
+V 0 0 0 0 0 340
+A 156 5 161 9 4 339
+R 678 343 684 469 74 71
+O 702 33 680 14 25 332
+Shape wanted by row, shape produced by column. Indices 0 through 7.
+0 0 21 1 0 0 0 0 19
+1 0 0 1 25 0 1 0 1
+2 4 0 0 0 7 0 0 0
+3 0 32 0 0 0 4 0 0
+4 0 0 16 1 0 0 9 0
+5 0 1 0 44 1 0 0 0
+6 0 0 1 0 58 1 0 0
+7 24 8 0 1 0 3 0 0
+
+PW1 F | words draw named split three gap start length legal invalid size shape way multiple rescue spoil
+0 1 2 49 1 0 0 33 37 41 53 0 11 14 16 47 0
+1 0 0 70 0 0 0 62 28 8 88 0 0 0 8 70 0
+2 0 0 88 0 0 0 57 20 44 52 0 40 0 4 88 0
+3 0 0 88 0 0 0 39 5 33 63 0 3 0 30 88 0
+4 0 0 41 0 0 0 66 0 8 88 0 1 0 7 41 0
+5 0 0 14 0 0 0 58 35 11 85 0 1 0 10 14 0
+6 4 0 10 4 0 0 42 0 26 70 0 12 0 14 10 0
+7 0 0 2 0 0 0 56 8 56 40 0 3 0 53 2 0
+All 5 2 362 5 0 0 413 133 227 539 0 71 14 142 360 0
+S 5 2 631 531 0 0
+M 3 2 247 208 0 0
+V 5 2 631 531 0 0
+A 3 2 336 289 0 0
+R 5 2 615 513 0 0
+O 10 2 603 502 0 0
+Shape wanted by row, shape produced by column. Indices 0 through 7.
+0 0 11 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+2 40 0 0 0 0 0 0 0
+3 0 3 0 0 0 0 0 0
+4 0 1 0 0 0 0 0 0
+5 0 0 0 0 1 0 0 0
+6 11 1 0 0 0 0 0 0
+7 3 0 0 0 0 0 0 0
+
+PW1 G | words draw named split three gap start length legal invalid size shape way multiple rescue spoil
+0 0 0 64 0 18 18 34 55 32 64 14 13 0 5 64 0
+1 0 0 93 0 0 0 49 56 18 78 0 18 0 0 93 0
+2 10 0 96 10 0 0 58 14 32 64 0 32 0 0 96 0
+3 0 0 70 0 13 13 54 1 21 75 0 21 0 0 70 0
+4 0 0 64 0 14 14 46 0 1 95 0 0 0 1 64 0
+5 0 0 0 0 0 0 38 12 28 68 0 27 0 1 0 0
+6 20 0 0 20 0 0 51 0 23 73 0 22 0 1 0 0
+7 0 0 0 0 0 0 44 28 33 63 0 0 0 33 0 0
+All 30 0 387 30 45 45 374 166 188 580 14 133 0 41 387 0
+S 11 0 495 484 0 0
+M 10 0 409 393 0 0
+V 11 0 495 484 0 0
+A 11 0 433 430 0 0
+R 12 0 489 462 0 0
+O 56 0 523 430 0 0
+Shape wanted by row, shape produced by column. Indices 0 through 7.
+0 0 13 0 0 0 0 0 0
+1 0 0 0 18 0 0 0 0
+2 0 2 0 2 28 0 0 0
+3 0 21 0 0 0 0 0 0
+4 0 0 0 0 0 0 0 0
+5 0 0 0 19 8 0 0 0
+6 2 3 16 1 0 0 0 0
+7 0 0 0 0 0 0 0 0
+
+PW1 P | words draw named split three gap start length legal invalid size shape way multiple rescue spoil
+0 0 0 64 0 0 0 3 92 47 49 0 0 44 3 64 0
+1 0 0 96 0 0 0 0 95 56 40 0 0 8 48 96 0
+2 0 0 96 0 0 0 57 5 53 43 0 51 0 2 96 0
+3 0 0 93 0 0 0 31 0 60 36 0 0 0 60 93 0
+4 0 0 88 0 0 0 1 0 55 41 0 0 0 55 88 0
+5 0 0 48 0 0 0 9 0 55 41 0 8 0 47 48 0
+6 0 0 0 0 0 0 39 0 52 44 0 0 0 52 0 0
+7 0 0 0 0 0 0 44 0 49 47 0 0 0 49 0 0
+All 0 0 485 0 0 0 184 192 427 341 0 59 52 316 485 0
+S 0 0 765 709 0 0
+M 0 0 761 698 0 0
+V 0 0 765 709 0 0
+A 0 0 765 727 0 0
+R 0 0 766 713 0 0
+O 0 0 764 714 0 0
+Shape wanted by row, shape produced by column. Indices 0 through 7.
+0 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+2 51 0 0 0 0 0 0 0
+3 0 0 0 0 0 0 0 0
+4 0 0 0 0 0 0 0 0
+5 0 8 0 0 0 0 0 0
+6 0 0 0 0 0 0 0 0
+7 0 0 0 0 0 0 0 0

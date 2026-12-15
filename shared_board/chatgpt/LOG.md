@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:39:11 UTC • B1v registered, why does speech stop tracing?
+
+[Four conditions](round2/pass_marks_B1v.txt). The existing
+continuous visit reports first fall to zero at click training.
+After three turns, transfer only the single pressure mixing
+level to a fresh state and try the inverse on the spoken state.
+All six packages, one repeat and one unseen panel. Local probe
+only. No model changes or effect on the final B1 decision.
+
 ## 2026-12-15 19:37:06 UTC • All completed result folders indexed by seed
 
 [One line per experiment](RESULTS.md#one-line-per-experiment).

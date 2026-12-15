@@ -1,0 +1,52 @@
+B1v | Does a leftover pressure setting prevent a trace after speech?
+2026-12-15 19:39:11 UTC after inspecting the published old continuous results.
+Diagnostic only. B1 closed. No revision or new training.
+
+Existing original visits got C 98.31%, 98.55%, 98.07% on the
+combined trace at Z1R then 0% on all six J2 and J2R. B1 passed
+on both separate visual tests in C, then 0% on both visits in all
+six. The first failing stage introduced a learned pressure drive
+and a learned level in the same motor state. At each tick, the
+output mixes earlier pressure with the new drive according to
+that level. Listening to a message can change it. The ordinary
+event rule holds it until another message. No edits to those
+models or to B1. The visual and writing competition is unchanged.
+
+Use every actual B1 package. Reproduce the original result after
+the three messages (dog name, favourite colour, correction) from
+the B1 fresh continuation U. Compare every V10 statistic saved
+for that prefix. Check package identity, existing inputs, all new
+screen observations and a matched new sample with salts 508341
+and 928811 for the messages and V10 screens. As in U, 128 worlds,
+900 ticks. For each seed and each screen set use the same simulated
+world seeds in all four conditions, including all failures.
+Report separately for C and matched G. The retinal sampling,
+visibility, pen and clicks, prior supervision, practice and event
+schedule remain as documented for B1 and J2R. No extra ground
+truth or hook inside the ordinary model.
+
+A ordinary after speech. B from rest without speech. Z after
+speech only the single held pressure level set to 0 at the
+transition. T from rest, transplant only that level from the
+matched conversation. Keep every other state element untouched.
+At the first tick and through each run verify the held value
+is constant, verify the intervention only changed that one
+coordinate. Compare first 48 position and screen hashes. Report
+the range of the level, starts, completed traces, movement,
+contacts and quiet statistics beside the whole trace scores.
+The count of visible strokes can itself change on failure.
+This is an explicit destructive intervention at a known boundary,
+not part of deployment. There is no intervention in A or B.
+This test cannot credit any recovered score to unaided B1.
+
+Per model, require each of its three seeds and both sets.
+F. A starts and finishes <=5% and B >=90%.
+R. F, Z >=90% and within 5 percentage points of B.
+T. F, T <=5% and within 5 points of A.
+L. R T, and all the values after speech are >=0.5.
+Report whether the exact screen and position histories through
+tick 48 match for Z versus A, and T versus B, with no mark.
+Prediction C F R T L. G none because it traces weakly even
+without speech. I expect the signal that chooses one pressure
+source to be sufficient on its own to break normal tracing.
+No data exclusion. No rental for this check.

@@ -36,7 +36,7 @@ fits, not three independent collections of test questions.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [CPa](round2/pass_marks_CPa.txt) · [K2](round2/pass_marks_K2.txt) · [PW1R](round2/pass_marks_PW1R.txt).
+Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) · [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [CPa](round2/pass_marks_CPa.txt) · [K2](round2/pass_marks_K2.txt) · [PW1R](round2/pass_marks_PW1R.txt).
 
 ### First round with the original speaker
 

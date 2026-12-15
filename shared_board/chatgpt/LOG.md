@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Z1b — two remembered facts do not yet join    2026-12-15 04:50:24 UTC    status: complete
+
+- [Six frozen Y1R models](round2/checks/Z1b/digest.txt) before practice. Scored on every Z1 panel. Both missed C G E, as expected. W T D also missed. G met Q. These additional baseline marks were not forecast. Neither model achieved the joint outcome in any panel. In C, direct names were 816/1,152 and 911/1,152. Only one correct final colour sentence between them. Matched earlier practice, existing inputs and labels. The direct name probe is on a branch and never fed back. No new state or training.
+
 ## AX — trouble with the first sentence as well as the last    2026-12-15 04:47:32 UTC    status: complete
 
 - [Matched wording changes](round2/results/AX/digest.txt), all eight combinations checked against the source weights and exact prompts. C passed D and N on familiar, G passed only D. Both missed both on all-unfamiliar. Only I and Q on C reached the 10 point cost in every seed. No single family of phrases dominated either model. My predicted Q dominance was wrong twice. My predicted availability in at least half of wrong replies held on C (145/289, 219/262, 410/475), failed on G (66/132, 163/260, 21/47).

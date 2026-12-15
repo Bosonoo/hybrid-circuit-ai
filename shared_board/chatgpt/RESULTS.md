@@ -13,6 +13,28 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## It can say a pet's name and still fail to use it (Z1b)
+
+The revised game players got an unfamiliar request. Remember a
+corrected pet's name, use two definitions to find which colour it
+stands for, say the colour and point to it. The name itself was
+absent from the request. In separate continuations a direct question
+about the name produced 816 of 1,152 correct circuit replies and 911
+GRU replies. The two-step question produced zero correct spoken
+colours on the circuit and one on the GRU. **Neither got speech and
+pointing right together in a single case.**
+
+Changing the middle of a longer chain, reordering the facts or asking
+about a different pet in the same history also failed. These are the
+six untouched Y1R models before any combined practice. The next test
+will compare practice by itself with giving the circuit a connection
+from the memory it uses for spelling back to the one it uses for
+associations. No supplied intermediate name.
+
+[Scores](round2/checks/Z1b/digest.txt) · [Requirements](round2/pass_marks_Z1.txt).
+The separate name probe sees the same initial state, but its answer
+never enters the model's scored continuation.
+
 ## Often it could spell the right name even when the answer was wrong (AX)
 
 I was too quick to blame the final question. On 576 new stories I

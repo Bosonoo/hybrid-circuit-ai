@@ -1,0 +1,89 @@
+Z1b | 384 histories per panel. D has 96 groups of four. Others have 192 pairs.
+Joint = exact sentence and all last 10/150 ticks held within 1.5 px. Fine uses 1 px.
+Quiet through end of answer, Q movement and ink on question, final move and ink,
+clean = joint with quiet and no ink on reach. Named = separate probe on a copy.
+Early movement and ink at any prior statement. Last column exact prior replies.
+Donor and original rescore the same exchange against different answer keys.
+ID   Mode     exact hold fine both sets quiet Qmov Qink move ink clean done ack name Emov Eink earlier
+
+Z1b
+C1 C full        0   21   14    0    0  374    0    0  265    0    0  384   44  282   10    0  3433/ 3456
+C1 C donor       0   20   14    0    0  374    0    0  265    0    0  384   44  282   10    0  3433/ 3456
+C1 C original    0   21   14    0    0  374    0    0  265    0    0  384   44  282   10    0  3433/ 3456
+C1 G full        0   14   14    0    0  329    0    0  226    0    0  384   36  181   55    0  8001/ 8064
+C1 G donor       0   14   14    0    0  329    0    0  226    0    0  384   36  181   55    0  8001/ 8064
+C1 G original    0   17   13    0    0  329    0    0  226    0    0  384   36  181   55    0  8001/ 8064
+C1 W full        0   11   10    0    0  372    0    0  125    0    0  384   22  273   12    0  2420/ 3456
+C1 T full        0   21   17    0    0  378    0    0  265    0    0  384   49  368    6    0  3431/ 3456
+C1 D full        0   16   14    0    0  334    0    0  221    0    0  384   36  196   50    0  8013/ 8064
+C1 E full        0   25   16    0    0  374    0    0  242    0    0  384   47  315   10    0  3780/ 3840
+C1 5008676 parameters, 3025158 active, 128235 state values
+G1 C full        0    5    2    0    0  384    0    0  282    0    0  384   76  342    0    0  3430/ 3456
+G1 C donor       0    5    2    0    0  384    0    0  282    0    0  384   76  342    0    0  3430/ 3456
+G1 C original    0    5    2    0    0  384    0    0  282    0    0  384   76  342    0    0  3430/ 3456
+G1 G full        0   11    6    0    0  382    0    0  307    0    0  384   81  223    2    0  8011/ 8064
+G1 G donor       0   11    6    0    0  382    0    0  307    0    0  384   81  223    2    0  8011/ 8064
+G1 G original    0   12    5    0    0  382    0    0  307    0    0  384   81  223    2    0  8011/ 8064
+G1 W full        2    1    1    0    0  384    0    0  176    0    0  384   30  383    0    0  2566/ 3456
+G1 T full        0   11    7    0    0  384    0    0  296    0    0  384   84  367    0    0  3358/ 3456
+G1 D full        0    6    0    0    0  384    0    0  292    0    0  384   88  216    0    0  8016/ 8064
+G1 E full        0    9    2    0    0  384    0    0  256    0    0  384   55  325    0    0  3766/ 3840
+G1 4988978 parameters, 3026138 active, 128081 state values
+C2 C full        0   22   22    0    0  384    0    0  226    0    0  384  108  263    0    0  3448/ 3456
+C2 C donor       0   22   22    0    0  384    0    0  226    0    0  384  108  263    0    0  3448/ 3456
+C2 C original    0   22   22    0    0  384    0    0  226    0    0  384  108  263    0    0  3448/ 3456
+C2 G full        0   10    9    0    0  384    0    0  165    0    0  384   74  126    0    0  8049/ 8064
+C2 G donor       0   10    9    0    0  384    0    0  165    0    0  384   74  126    0    0  8049/ 8064
+C2 G original    0   10    9    0    0  384    0    0  165    0    0  384   74  126    0    0  8049/ 8064
+C2 W full        0    9    8    0    0  384    0    0  208    0    0  384   76  309    0    0  2504/ 3456
+C2 T full        0    7    6    0    0  384    0    0  184    0    0  384   82  375    0    0  3377/ 3456
+C2 D full        0   10    8    0    0  384    0    0  180    0    0  384   70  159    0    0  8048/ 8064
+C2 E full        0   15   12    0    0  382    0    0  227    0    0  384  123  312    2    0  3822/ 3840
+C2 5008676 parameters, 3025158 active, 128235 state values
+G2 C full        0   18    9    0    0  384    0    0  320    0    0  384   58  277    0    0  3414/ 3456
+G2 C donor       0   18    9    0    0  384    0    0  320    0    0  384   58  277    0    0  3414/ 3456
+G2 C original    0   18    9    0    0  384    0    0  320    0    0  384   58  277    0    0  3414/ 3456
+G2 G full        0    7    5    0    0  384    0    0  252    0    0  384   58  208    0    0  8038/ 8064
+G2 G donor       0    7    5    0    0  384    0    0  252    0    0  384   58  208    0    0  8038/ 8064
+G2 G original    0    7    5    0    0  384    0    0  252    0    0  384   58  208    0    0  8038/ 8064
+G2 W full        0   11    6    0    0  384    0    0  226    0    0  384   12  380    0    0  2958/ 3456
+G2 T full        0    9    8    0    0  384    0    0  260    0    0  384   28  366    0    0  3380/ 3456
+G2 D full        0    6    4    0    0  384    0    0  264    0    0  384   64  202    0    0  8032/ 8064
+G2 E full        0   20    8    0    0  384    0    0  281    0    0  384   68  314    0    0  3788/ 3840
+G2 4988978 parameters, 3026138 active, 128081 state values
+C3 C full        0    6    4    0    0  384    0    0  218    0    0  384   30  271    0    0  3412/ 3456
+C3 C donor       0    6    4    0    0  384    0    0  218    0    0  384   30  271    0    0  3412/ 3456
+C3 C original    0    6    4    0    0  384    0    0  218    0    0  384   30  271    0    0  3412/ 3456
+C3 G full        0    8    4    0    0  384    0    0  204    0    0  384   38   94    0    0  7991/ 8064
+C3 G donor       0    8    4    0    0  384    0    0  204    0    0  384   38   94    0    0  7991/ 8064
+C3 G original    0    5    3    0    0  384    0    0  204    0    0  384   38   94    0    0  7991/ 8064
+C3 W full        0    0    0    0    0  384    0    0   34    0    0  384    0  233    0    0  2389/ 3456
+C3 T full        0    2    1    0    0  382    0    0  206    0    0  384   44  374    2    0  3429/ 3456
+C3 D full        0    6    6    0    0  384    0    0  210    0    0  384   36   96    0    0  7992/ 8064
+C3 E full        0   16   14    0    0  384    0    0  192    0    0  384   52  290    0    0  3806/ 3840
+C3 5008676 parameters, 3025158 active, 128235 state values
+G3 C full        1    5    5    0    0  378    0    0  258    0    0  384  126  292    6    0  3415/ 3456
+G3 C donor       1    5    5    0    0  378    0    0  258    0    0  384  126  292    6    0  3415/ 3456
+G3 C original    1    5    5    0    0  378    0    0  258    0    0  384  126  292    6    0  3415/ 3456
+G3 G full        6   12   10    0    0  381    0    0  226    0    0  384   97  225    3    0  8022/ 8064
+G3 G donor       6   12   10    0    0  381    0    0  226    0    0  384   97  225    3    0  8022/ 8064
+G3 G original    3   10    8    0    0  381    0    0  226    0    0  384   97  225    3    0  8022/ 8064
+G3 W full        0    2    2    0    0  384    0    0  128    0    0  384   12  369    0    0  2466/ 3456
+G3 T full        2    7    6    0    0  384    0    0  240    0    0  384   94  370    0    0  3442/ 3456
+G3 D full        4   10    7    0    0  380    0    0  234    0    0  382  110  231    4    0  8036/ 8064
+G3 E full        0    4    4    0    0  382    0    0  249    0    0  384  140  333    2    0  3782/ 3840
+G3 4988978 parameters, 3026138 active, 128081 state values
+Z1b C C  FFF  FAIL  RIGHT
+Z1b C G  FFF  FAIL  RIGHT
+Z1b C W  FFF  FAIL
+Z1b C T  FFF  FAIL
+Z1b C D  FFF  FAIL
+Z1b C E  FFF  FAIL  RIGHT
+Z1b C Q  FPP  FAIL
+Z1b G C  FFF  FAIL  RIGHT
+Z1b G G  FFF  FAIL  RIGHT
+Z1b G W  FFF  FAIL
+Z1b G T  FFF  FAIL
+Z1b G D  FFF  FAIL
+Z1b G E  FFF  FAIL  RIGHT
+Z1b G Q  PPP  PASS

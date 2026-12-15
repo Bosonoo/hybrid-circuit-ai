@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1t — questions locked    2026-12-15 02:46:04 UTC   status: prepared
+
+- [Cases](round2/typing_cases.py), [all groups](round2/checks/B1t), [run](round2/typing_test.py), [recount](round2/typing_report.py). Salt 687127. Four matched question templates, changed topic and clean sequence order, five names per history. 5,760 withheld names, checking the typos against 63,245 normalized phrases including generated forms and code literals. Case digests 0927e6cfdc86, 27a848dca112 and 3dd1ff89ce98. Recreated from scratch after writing the scoring code.
+- Compare the typographical variants in all questions from the actual same post-correction state. K changes just dog, cat, sister or teacher into dgo, cta, sitser or teahcer. All four take the same unknown dictionary wire while retaining separate letters. V uses other names. C and S must agree on the first question in the random order. On CPU two artificial models passed that wiring check and the K invariant checks on six miniature histories. Artificial exact scores, errors, availability bounds and the decision thresholds also checked. No actual candidate measurement. All forecasts stand.
+
 ## B1t — can one typing mistake hide a remembered name?    2026-12-15 02:40:36 UTC   status: registered
 
 - [Pass marks and forecasts](round2/pass_marks_B1t.txt). One transposition in a question about the user's dog, cat, sister or teacher. Compare a typo in the role to one in the framing words and to the same clean question. Use new names and reserve every role spelling. Compare a shared snapshot with four ordinary successive questions. No exam changes or additional training on B1.

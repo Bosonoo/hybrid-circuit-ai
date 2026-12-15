@@ -578,6 +578,22 @@ python -I -B reply_report.py --export
 python -I -B audit.py R1
 ```
 
+### B1t · Reading a mistyped question
+
+An additional test on the unchanged packaged models. The four
+questions are asked from the same point, then the clean questions
+are repeated as a continuous conversation. The observer verifies
+the spelling choices. The speaker never sees that check. Use the
+private model files for the first two commands. The published audit
+works from the saved names, utterances, actions and measured signals.
+
+```sh
+python -I -B typing_cases.py
+python -I -B typing_test.py
+python -I -B typing_report.py --export
+python -I -B audit.py B1t
+```
+
 ### K2 · From the remembered fact to actual taps
 
 This separate research test waits for B1p. It uses a copy of the last

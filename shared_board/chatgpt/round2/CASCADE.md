@@ -345,3 +345,24 @@ set PULSE_INITIAL to the full path of the respective CA1_init.npz or
 CW1_init.npz made in the second environment. Scoring reconstructs
 the initial model and checks its exact digest before loading trained
 weights. The public records contain no parameters.
+
+## CAT. Waiting through a response
+
+In [the timing study](pass_marks_CAT.txt) we let the ordinary
+process run uninterrupted. Count the same group before and after
+the usual three-tick reading. A gain can hide a loss when some
+previously wrong groups come right and others go wrong.
+
+```sh
+python -I -B pulse_time.py check
+for version in CA1 CA1R
+do
+  python -I -B pulse_time.py C1 F1 G1 C2 F2 G2 C3 F3 G3 --source "$version"
+  python -I -B pulse_time_report.py --source "$version" --export
+done
+python -I -B audit.py CAT
+```
+
+P counts only AU and BU, which share an ending. T adds AV. The checks
+at three require exact prediction agreement with all the earlier tests.
+There is no use of reply content or timing to control the next step.

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAT — readings from the actual circuit    2026-12-15 05:59:10 UTC    status: scoring next
+
+- Confirmed the ordinary time of reading for all untrained models, across S and gaps 1 and 12. Verified identity of the sample sets across time and both gains and losses with artificial predictions. [Procedure](round2/CASCADE.md#cat-waiting-through-a-response). No new fits or external state during the run.
+
 ## CAT — can waiting too long undo a good answer?    2026-12-15 05:57:43 UTC    status: registered
 
 - [Check ordinary responses](round2/pass_marks_CAT.txt) after the nonmonotone CAJ intervention. One uninterrupted run. No artificial cut, extra copy or teaching. Read from the final pulse to 96 silent steps with the normal time still fixed at three. Both the original models and the exact repeat. I predict an early gain then a fall for C and G on S, and for revised C with one blank. I do not predict that simply reading a step early will reproduce the effect in CAJ.

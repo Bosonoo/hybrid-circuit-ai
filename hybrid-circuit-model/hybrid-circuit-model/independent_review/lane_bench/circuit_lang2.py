@@ -322,15 +322,73 @@ def net_path(arm, seed):
     return cl.NETS / f"{arm}_s{seed}.pt"
 
 
+def practice(arm_name, seed, dev, lr0, updates, stop=None, look=500):
+    """circuit_lang.practice, line for line, which also hands back the state practice ended in (pass marks, NOTE 1:
+    CL1's test starts every arm from rest, and an arm that practised without ever being put to rest need not work
+    from rest)."""
+    total, updates = updates, min(stop or updates, updates)
+    B, L = cl.B, cl.L
+    X = tw.readers(seed, B, updates * L + 1)
+    arm = cl.Arm(arm_name, seed, dev, cal=torch.from_numpy(X[:cl.CAL_B, :cl.CAL_T].astype(np.int64)))
+    opt = torch.optim.Adam([p for p in arm.net.parameters() if p.requires_grad], lr=lr0)
+    ids_t, spans_t = cl.test_text(tw.PRACTICE_TURNS)
+    print(f"circuit_lang {arm_name} s{seed}: {arm.numbers:,} trained numbers, size {arm.size}; {updates:,} updates "
+          f"of {B} readers x {L} characters, lr {lr0}", flush=True)
+    st, log, recent, t0 = arm.start(B), [], [], time.perf_counter()
+    Xd = torch.from_numpy(X.astype(np.int64))
+    for u in range(updates):
+        x, y = Xd[:, u * L:(u + 1) * L].to(dev), Xd[:, u * L + 1:(u + 1) * L + 1].to(dev)
+        for g in opt.param_groups:
+            g["lr"] = lr0 * (0.1 + 0.45 * (1.0 + math.cos(math.pi * u / total)))
+        lg, st = arm.run(x, st, train=True)
+        loss = F.cross_entropy(lg.reshape(-1, V), y.reshape(-1))
+        opt.zero_grad(set_to_none=True)
+        loss.backward()
+        torch.nn.utils.clip_grad_norm_(arm.net.parameters(), 1.0)
+        opt.step()
+        recent.append(float(loss.detach()) / cl.LN2)
+        if not math.isfinite(recent[-1]):
+            print("the loss is not a number: stopped", flush=True)
+            break
+        if (u + 1) % 100 == 0:
+            row = dict(update=u + 1, bits=round(float(np.mean(recent)), 4))
+            recent = []
+            if (u + 1) % look == 0 or u + 1 == updates:
+                row["told"], row["test_bits"] = cl.quick(arm, ids_t, spans_t)
+            log.append(row)
+            if "told" in row:
+                dt = (time.perf_counter() - t0) / (u + 1)
+                print(f"{time.strftime('%H:%M:%S')} {arm_name} s{seed} update {u + 1:5d}/{updates}  practice "
+                      f"{row['bits']:.4f} bits  told-questions {row['told']}%  {dt:.3f} s/update", flush=True)
+    return arm, log, time.perf_counter() - t0, st
+
+
+def bench_from(arm, turns, st):
+    """cl.bench with every reader starting from the state `st` (one row a reader) in place of rest."""
+    assert cl.TEST_B == cl.B
+    keep = arm.start
+    arm.start = lambda Bn: st                                # cl._right_chars asks the arm for its starting state
+    try:
+        return cl.bench(arm, turns)
+    finally:
+        arm.start = keep
+
+
+def state_path(arm, seed):
+    return cl.NETS / f"{arm}_s{seed}_state.pt"
+
+
 def run(arm_name, seed, dev, lr0, tag="", stop=None):
     OUT.mkdir(parents=True, exist_ok=True)
-    arm, log, seconds = cl.practice(arm_name, seed, dev, lr0, cl.UPDATES, stop=stop)
+    arm, log, seconds, st = practice(arm_name, seed, dev, lr0, cl.UPDATES, stop=stop)
     res = dict(arm=arm_name, seed=seed, lr=lr0, updates=len(log) * 100, numbers=arm.numbers, size=arm.size, log=log,
                seconds=round(seconds, 1), device=torch.cuda.get_device_name(0) if dev == "cuda" else "cpu")
     if not tag:
         res["fresh"] = cl.bench(arm, tw.PRACTICE_TURNS)
         res["long"] = cl.bench(arm, tw.LONG_TURNS)
         res["fresh_cut"] = cl.bench(arm, tw.PRACTICE_TURNS, cut=True)
+        res["fresh_on"] = bench_from(arm, tw.PRACTICE_TURNS, st)       # carried on from where practice stopped
+        res["long_on"] = bench_from(arm, tw.LONG_TURNS, st)
         res["sample"] = cl.say(arm, cl.SAMPLE)
         text = torch.from_numpy(tw.readers(seed, 16, 513)[:, :512].astype(np.int64)).to(dev)
         was, cl.FAST["on"] = cl.FAST["on"], False
@@ -339,9 +397,11 @@ def run(arm_name, seed, dev, lr0, tag="", stop=None):
         res["beta"] = round(float(arm.net.beta), 3)
         cl.NETS.mkdir(parents=True, exist_ok=True)
         torch.save(arm.net.state_dict(), net_path(arm_name, seed))
+        torch.save(st, state_path(arm_name, seed))
     name = f"{tag}{arm_name}_s{seed}" + (f"_lr{lr0:g}" if tag else "")
     (OUT / f"{name}.json").write_text(json.dumps(res, indent=1))
-    tail = f"fresh {res['fresh']['told']}% long {res['long']['told']}% bits {res['fresh']['bits']}" if not tag else \
+    tail = (f"fresh {res['fresh']['told']}% long {res['long']['told']}% bits {res['fresh']['bits']}; carried on: fresh "
+            f"{res['fresh_on']['told']}% long {res['long_on']['told']}% bits {res['fresh_on']['bits']}") if not tag else \
         f"practice bits, updates {len(log) * 100 - 99}-{len(log) * 100}: {log[-1]['bits']}"
     print(f"[{name}] {tail}", flush=True)
 
@@ -471,6 +531,17 @@ def digest():
             lines.append(f"{a:5s} {s:4d} {r['lr']:5g} {r['numbers']:8,d} {r['size']:5d} {f['bits']:6.4f} | {f['told']:11.2f} "
                          f"{f['untold']:8.2f} {f['tell']:5.1f} {f['change']:6.1f} | {lg['told']:10.2f} {lg['untold']:8.2f} | "
                          f"{cut} | {r['seconds'] / max(r['updates'], 1):8.3f}")
+    on = [(a, s, res[(a, s)]) for a in arms for s in SEEDS if (a, s) in res and "fresh_on" in res[(a, s)]]
+    if on:
+        lines += ["", "The same two tests carried on from the state practice stopped in, in place of from rest (pass "
+                      "marks, NOTE 1; not a mark). Each reader's first test session follows whatever session its "
+                      "practice text stopped in.",
+                  "arm   seed   bits | fresh: told not-told  tell change | long: told not-told | fresh told, by thread"]
+        for a, s, r in on:
+            f, lg = r["fresh_on"], r["long_on"]
+            lines.append(f"{a:5s} {s:4d} {f['bits']:6.4f} | {f['told']:11.2f} {f['untold']:8.2f} {f['tell']:5.1f} "
+                         f"{f['change']:6.1f} | {lg['told']:10.2f} {lg['untold']:8.2f} | "
+                         + " ".join(f"{k} {v}" for k, v in f["thread"].items()))
     marks_at = (100, 300, 600, 1000, 2000, 3000, 4000, 5000, 6000)
     lines += ["", "Practice bits a character at each hundred of updates named (seed 1): how fast each arm learns the text",
               "arm   " + " ".join(f"{u:>6d}" for u in marks_at)]

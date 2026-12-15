@@ -90,3 +90,44 @@ links; more than one looped layer; real text. Each would be its own test.
 COST
 The pilot: six short runs, perhaps a seventh, then three; the marked runs: six of about 20 to 30 minutes each when
 alone on the card. They share the card with CL1's runs, two at a time: about an hour and a half, about 25 cents.
+
+NOTE 1 (11:05 am Sydney time, 00:05 UTC, 15 December): THE PILOT'S RESULT, AND ONE THING ADDED BEFORE THE MARKED RUNS
+The pilot. It was first started at 23:33 UTC and stopped at once: the machine's copy of the repository had refused
+the update, so the script was not there. Started again at 23:38:25 UTC (commit b3575a1,
+`circuit_lang2.py pilot --jobs 2`); ended 00:03:42 UTC, every run cleanly. Practice bits a character over updates
+501 to 600 of the full schedule, seed 7 (TL's rows are CL1's pilot runs):
+  TL    0.008: 1.8689   0.02: 1.4699   0.05: 0.9709   0.125: 1.2544
+  TLf   0.05:  0.4816   0.125: 0.4066  0.3:  0.7605
+  TLq   0.05:  1.6281   0.125: 1.4908
+  TLqf  0.05:  0.5015   0.125: 1.1997
+  THf   0.05:  0.7799   0.125: 1.4027  0.3:  2.0558
+So NX is TLf at 0.125 and HX is THf at 0.05.
+Against my guesses. I gave TLf a 25% chance of being NX and TLqf 45%. Losses: I guessed TLf 0.55 (it is 0.41),
+TLq 0.60 (it is 1.49) and TLqf 0.40 (it is 0.50), and HX within 0.1 of NX (it is 0.37 behind).
+What the pilot says about the two suspects. Free links into the output cells more than halve the loss at update 600
+(0.97 to 0.41): that suspect was real. The soft start makes it worse, alone (1.49) and with the free links (0.50):
+that suspect was wrong, and the start K3 has is the better one here. With free output links the loop is still
+well behind the GRU and the loop-less core at update 600 (0.24 each in CL1's pilot).
+A limit. THf's better rate is the lowest of its three, so its search has no rate below its best. The rule above
+tried three rates and no more; I keep to it.
+
+The thing added. CL1's logs (I have read log lines of its seeds 1 and 2; no digest yet) show a fault in the test
+that CL2 shares. Practice never puts an arm's state back to rest, and the test starts every arm from rest. Two of
+CL1's runs learned the practice text and cannot work from rest: the GRU's seed 2 ends practice at 0.15 bits a
+character and scores 13.80 bits and 0.0% on the test (its quick looks: 16.86% at update 500, 15.41% at 2,500, 0.0%
+at every other look, while its practice loss falls smoothly); TH's seed 1 ends practice at 0.44 bits and scores
+6.21 bits and 0.0%. Seed 1 of the GRU (66.82%) and of TL (5.9%) show no such gap. So a score from rest mixes two
+things: what the arm learned, and whether it happens to work from a state it never practised from. A circuit with
+hold switches is the kind most likely to lean on charge it was never made to give up.
+What I do about it, fixed now, before any marked run of CL2:
+ a. The marked runs go ahead as registered, and Q1 to Q5 are judged as written, on the test from rest.
+ b. Each marked run also keeps the state its practice stopped in (beside its network, outside the repository), and
+    runs the same two tests a second time carried on from that state. The digest gives these beside the others.
+    They are not marks. Each reader's first test session then follows whatever session its practice text stopped in.
+ c. What each reading is for. From rest is what the marks were written on. Carried on is the better measure of what
+    an arm learned from this practice, and it is how the companion would run: never put to rest.
+ d. Q1 and Q3 compare HX with CL1's TH and GRU, whose numbers are from rest and for two runs are known to be the
+    fault above. I will say so beside the verdicts and will not read a pass over a broken number as a result.
+ e. The practice loop is CL1's, copied into circuit_lang2.py so that it can hand back its last state; nothing else
+    in it is changed. Checked end to end at toy size on my own machine before this note.
+The next test (CL3) will practise with readers put back to rest now and then, so that working from rest is practised.

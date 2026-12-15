@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1R — practice language and training rule fixed   2026-12-15 00:31:22 UTC   status: prepared
+
+- [Practice language](round2/position_book.py), [resumption and terms](round2/position_fit.py). Continue from O1 at 0.0018 with the original ramp and cosine schedule. 12,000 groups of 104 nine-message histories. Before the first update scale the three sets of page address logits to 28% of their prior magnitude, including biases. Same sign and ordering. Nothing changes at inference.
+- At each step 768 additional questions or statements, only the incoming words. Sample among 179,712 earlier practice messages including decisions, changes, pets, ordinary chat, drawings, pointing and word relationships. Add 0.085 times the mean of softplus(1.5 times the choice voltage plus 3) on the full 1,704 messages, in place of the old weak mean sigmoid cost. This is a designed preference for using the existing output whenever possible. No internal target or indication to the model of which message came from which lesson.
+- Same number of parameters as O1. Both arms checked incoming weights, gradients and exact actions with numerical agreement on the rest of the state on CPU. The expanded set of 23,636 possible spatial sentences, including unused combinations, has no normalised overlap with the original held set. Will check new questions and the additional sampled practice lines before fitting.
+
 ## O1R — protect earlier behaviour while using the page   2026-12-15 00:29:01 UTC   status: registered
 
 - [One revision](round2/pass_marks_O1R.txt). Retain each O1 model. Add more kinds of requests and a cost that keeps discouraging overuse of the new drive on all inputs even when its old sigmoid saturated. Mix unlabelled practice utterances from the older tasks alongside the O1 lessons. Same old weights, movement program, page, clock and teacher. No change to an inference rule or exam threshold.

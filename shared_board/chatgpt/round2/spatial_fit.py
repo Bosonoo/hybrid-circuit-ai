@@ -72,7 +72,7 @@ def pipeline(net,x,fixed,hard=False):
     spoken = torch.lerp(sound,work.context,use)
     return original._replace(context=spoken),work,desire,old,use
 
-def objective(net,b):
+def objective(net,b,penalty=None):
     data,tap,want,xy,pen,first,old_signal = b
     fixed = net.physical()
     t,y,switch,old,use = pipeline(net,data,fixed)
@@ -106,7 +106,8 @@ def objective(net,b):
     older = torch.lerp(initial,replacement,use[z,:,None])
     protect = 60.*(older[:,:,:2]-first).square().mean()
     protect += F.binary_cross_entropy_with_logits(older[:,:,2:],old_signal[None].expand(len(z),-1,-1))
-    return torch.stack((text,4.*active,curves,2.*contact,protect,.04*use.mean()))
+    cost = .04*use.mean() if penalty is None else penalty(y.choice)
+    return torch.stack((text,4.*active,curves,2.*contact,protect,cost))
 
 def start(name,c,source,device):
     return base(name,c,device,source)
@@ -123,12 +124,15 @@ def fit(name,c,ds,device,source,prefix="O1",steps=STEPS,builder=start,
     assert all(p.requires_grad==k.startswith("layout.") for k,p in net.named_parameters())
     net.train()
     prior = digest({k:v for k,v in net.state_dict().items() if not k.startswith("layout.")})
-    record = dict(started=clock(),name=name,parent=info["practice"],model_parent=prior,
+    resumed = info["total"]==sum(p.numel() for p in net.parameters())
+    parent = info["model_hash"] if resumed else prior
+    record = dict(started=clock(),name=name,parent=info["practice"],model_parent=parent,
                   previous=source,total=sum(p.numel() for p in net.parameters()),trainable=count(net),
                   state=sum(v.numel() for v in net.start(1)),updates=0,milestones=[])
-    assert info["state"]==record["state"] and info["total"]+count(net)==record["total"]
+    assert info["state"]==record["state"]
+    assert info["total"]+(0 if resumed else count(net))==record["total"]
     if "model_hash" in info:
-        assert prior==info["model_hash"]
+        assert parent==info["model_hash"]
     print(clock(),stem,record["trainable"],flush=True)
     groups = {}
     for k,p in net.layout.named_parameters():

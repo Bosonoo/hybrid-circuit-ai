@@ -1,0 +1,34 @@
+{
+  "orders": {
+    "A": {
+      "last": "99e740a3a82964969ac962656b7ebb94",
+      "pool": "8f0306d18b6ccb51455595bb233f6f17",
+      "practice": "79270fe2c01aa4cfb4b506e3c0eeba11",
+      "practice_count": 1180036
+    },
+    "B": {
+      "last": "0a171080ceef11e7454393dd84269a22",
+      "pool": "8d674baa981a29340cb24e234a5b5f3e",
+      "practice": "d4bb87234860467176c787ddc8593183",
+      "practice_count": 1180036
+    }
+  },
+  "panels": {
+    "C": "f1526cc352087aa20dcfda8ccf067c93",
+    "L": "6feb61faf80f96b38f73b361a23e1c7c",
+    "P": "0bc0ad04ee01599e464915f482d2776f",
+    "Q": "485ee3f378f146880b7f59db21452744",
+    "S": "22719d4c2289c1c0b511598f722009bb",
+    "T": "502878f2da4fe83b243a730190f8d097",
+    "W": "3b60b1dc800b296e5879750f1670c70d"
+  },
+  "parents": {
+    "C2": "f57cd80b4b681b757f21b606fc7089fc",
+    "F2": "f57cd80b4b681b757f21b606fc7089fc",
+    "G2": "b615b92d692ea807a58bc9656f1ce806",
+    "P2": "86ff684045e492f6817ca3823095592f"
+  },
+  "seed": 2,
+  "steps": 12000,
+  "vocab": "f6ffc0e57a1070e30a50721c52570023"
+}

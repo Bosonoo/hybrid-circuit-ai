@@ -285,3 +285,64 @@ practice batches from public code and verify the published counts,
 run `python -I -B pulse_frequency.py 1 2 3 --check`. No weights
 or service account needed. The optional `--later` export above
 uses the revised network's public results.
+
+## BN1. Put the questions in a different order
+
+[Predictions](pass_marks_BN1.txt) · [Inputs](binding_book.py)
+· [Practice checks](checks/BN1/practice.txt). This is a new task
+limited to learning multiple names. Use the first pulse design and
+its exact **initial** tensors with no adaptation from trained weights.
+The original mixed tests and their one revision are separate.
+
+Each user message and required reply occurs the same number of times
+in each arm of this comparison. The second order delays the questions
+until the group has heard all the names. Both receive a correction of
+every name later, and a question with no known answer. The model sees
+only the messages. Here is the difference on a single example, leaving
+out the second round of corrections and the end of the visit.
+
+| Turn | A | B |
+|---|---|---|
+| 1 | Tell the dog's name | Tell the dog's name |
+| 2 | Ask about the dog | Tell the cat's name |
+| 3 | Tell the cat's name | Ask about the dog |
+| 4 | Ask about the cat | Ask about the cat |
+
+We preserve all 18,000-step PW1 results. This test fits both orders
+for 12,000 steps using the original schedule over the shorter length.
+There are 49,152 prepared pairs of visits per seed, 16 per batch.
+Each of three seeds has a different set of lessons. The data checker
+visits all 98,304 stories for that seed in both orders, replays
+every reference reply through the earlier grammar and checks the
+two sets are permutations within each story. Every practised
+name-role pairing occurs. Each name appears with four of the six
+roles. All test pairings come from the other two roles. The planned
+tests also include four roles, a 24-turn delay, and changes phrased
+in a new way. No label identifies the role or which reply matters.
+The question and statement both use ordinary words.
+
+Use the private PW1R_initial.pt made by `pulse_local.py roots`. This
+file has all twelve PW1 starts, **without** PW1R's additional
+coefficients, and no trained weights. For public practice verification
+with those same starts use `binding_fit.py verify` in place of
+`record`. The measurements after fitting use double-precision replay.
+
+```sh
+python -I -B binding_fit.py record
+python -I -B binding_report.py --before --export
+python -I -B binding_fit.py check --device cpu
+python -I -B binding_fit.py check --device cuda
+python -I -B binding_eval.py check --device cpu
+python -I -B binding_eval.py check --device cuda
+runs="C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3"
+for arm in A B
+do
+  for run in $runs
+  do
+    python -I -B binding_fit.py "$arm$run"
+  done
+done
+python -I -B binding_eval.py $runs
+python -I -B binding_report.py --export
+python -I -B audit.py BN1
+```

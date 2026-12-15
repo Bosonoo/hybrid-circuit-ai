@@ -1,0 +1,6 @@
+BN1A 1 visits in pool 98304 nonblank turns 1179880 pool 75a3223ef816eee7bb16b8e4ef7cb595 sampled messages 8141a5cddc8d644839a5dd240b18c86e
+BN1B 1 visits in pool 98304 nonblank turns 1179880 pool 8bc61bcedb998a9afbd244b02813247c sampled messages 585a0aaa8001ea536ced7b0b90ef5b68
+BN1A 2 visits in pool 98304 nonblank turns 1180036 pool 8f0306d18b6ccb51455595bb233f6f17 sampled messages 79270fe2c01aa4cfb4b506e3c0eeba11
+BN1B 2 visits in pool 98304 nonblank turns 1180036 pool 8d674baa981a29340cb24e234a5b5f3e sampled messages d4bb87234860467176c787ddc8593183
+BN1A 3 visits in pool 98304 nonblank turns 1180376 pool 1139e8b8c429151f7060a6276f910d85 sampled messages f784bb3a5d47b3038133e6aa762975fa
+BN1B 3 visits in pool 98304 nonblank turns 1180376 pool fc65d0c930a93757c2817ac25422a17e sampled messages 4f32e5ecc88d6de2173b0fd33ff0fca0

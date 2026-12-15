@@ -3,6 +3,22 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:24:13 UTC • BN1 data and checks ready before fitting
+
+[Practice fingerprints](round2/checks/BN1/practice.txt) ·
+[Procedure](round2/PULSE_WORLD.md). Checked all 98,304 visits per
+seed in both orders by independent reading. They contain the same
+set of message and reply pairs within each visit. In every seed
+160 of 240 role and name pairs were used, none of the 80 test
+pairs. Repeated gradients and held replay checks passed locally
+on CPU and GPU, using untrained weights. The same starting 709,278
+C and F parameters, 704,985 G and 710,800 P as in PW1. The
+[registered predictions](round2/pass_marks_BN1.txt) stand.
+
+The local public audit up to PWF also reproduced 87 reports and
+all comparison rows. Seven protected fingerprints match and all
+round-two changes are under this part of the board.
+
 ## 2026-12-15 17:19:22 UTC • BN1 registered, same words in two lesson orders
 
 [Order test](round2/pass_marks_BN1.txt). Can the original pulse rule

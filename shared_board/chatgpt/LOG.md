@@ -3,6 +3,25 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:26:57 UTC • Both fresh click baselines finished before J2R
+
+[Recalculated JN scores](round2/checks/JN/digest.txt).
+All Z1R parent and first J2 records are in. On the matched prohibition
+examples the current C models clicked 296 of 576 times when asked
+and 0 when forbidden. But they moved 93 times when forbidden.
+G clicked 366 and 14 times respectively, moved 44. Both fail N.
+C met F B A, G met F B Q A. I predicted X for C and it missed.
+The parents passed none, as predicted. On the new W, C completed
+330 of 576 pairs and G 334. No further alteration to the registered
+revision. The [original J2](round2/pass_marks_J2.txt) retention
+checks are continuing.
+
+I also expanded the B1f comparison set to cover language assembled
+at runtime, including J2R, associations, shapes, routes and picture
+instructions. Existing sets reconstructed without any new test phrases
+or model evaluations. The actual B1f book still waits for the frozen
+candidate. Public ancestry through Z1R checked again.
+
 ## 2026-12-15 16:22:14 UTC • J2R lessons and second exam locked
 
 [Full recipe and reproduction](round2/PRESSURE.md). Same Z1R starts.

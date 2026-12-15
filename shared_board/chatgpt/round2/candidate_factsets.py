@@ -73,6 +73,38 @@ def phrases(d,p,c):
     add("later held",(s for book in (SOCIAL_HELD,SMALL) for row in book for s in row))
     for label,batches in (("later practice",KNOWN),("later held",RESERVE)):
         add(label,(s.format(p=pet,x="{v}",y="{v}") for group in batches for s in group for pet in PETS))
+    # Include material assembled at runtime. Looking just at source
+    # literals would miss combinations of two or more phrases.
+    from contact_book import PRESS,POINT,HOLD
+    from contact_panels import RESERVE as contact_reserved
+    from pressure_course import expansion
+    from pressure_second import FRESH as button_test,pairs as negative_test
+    from direct_practice import forms as association
+    from alias_panels import TEST as old_alias
+    from direct_test import RESERVE as next_alias
+    from compose_retest import OTHER as second_chains
+    from compose_revision import ASK as ask_pet
+    from polish_words import forms as picture_phrases
+    from position_book import STUDY,singles
+    from position_panels import FRESH as drawing_test
+    from spatial_panels import grammar_set,VARIED
+    from route_panels import inventory,FAMILIAR,RESERVE as route_test
+    from scenes import COLOURS
+    def batches(label,groups):
+        add(label,(txt for row in groups for txt in row))
+    for label,groups in (("contact practice",(PRESS,POINT,HOLD,*expansion())),
+                         ("contact exams",(*contact_reserved,*button_test,*negative_test()))):
+        batches(label,groups)
+        add(label,(txt.format(v=colour) for row in groups for txt in row for colour in COLOURS))
+    batches("associations",(*association(),*old_alias,*next_alias))
+    add("later practice",(q.format(p=v) for q in ask_pet for v in PETS))
+    add("later held",(s.format(p=pet,x="{v}",y="{v}") for group in second_chains
+                      for s in group for pet in PETS))
+    add("pictures",(q.format(a="{v}",b="{v}") for group in picture_phrases() for q in group))
+    for grammar,held_out in ((STUDY,False),(drawing_test,True),(VARIED,True)):
+        add("shapes",(" ".join(row) for row in grammar_set(grammar,held_out)))
+    batches("shapes",singles())
+    add("routes",inventory(FAMILIAR)+inventory(route_test))
     # Conservative check of literal prompt strings in this branch,
     # including the movement tasks. Exclude the sequestered source.
     for path in sorted(HERE.glob("*.py")):

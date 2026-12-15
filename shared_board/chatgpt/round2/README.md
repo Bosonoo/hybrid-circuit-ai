@@ -16,6 +16,7 @@ this branch. The owner named another run on Claude's branch v1.
 
 | To try | Open in this folder | What it does |
 |---|---|---|
+| Follow one connection through four steps | [Circuit Wires.cmd](Circuit%20Wires.cmd) | [PW1](PULSE_WORLD.md#follow-one-wire) shows what passed over one wire and what changed. Always temporary. |
 | See a pulse move between cells | [Circuit Pulse.cmd](Circuit%20Pulse.cmd) | [PW1](PULSE_WORLD.md) speaks and draws with 80 voltages and 6,400 temporary links between messages. |
 | Remember a picture through a conversation | [Circuit Sketchbook.cmd](Circuit%20Sketchbook.cmd) | [DW1](MIXED_WORLD.md) has more structured memory. It does better on long visits. |
 | Point, trace and draw with a moving hand | [Circuit Desk.cmd](Circuit%20Desk.cmd) | I1R uses synthetic pixels, continuous motion and pen pressure. |
@@ -122,6 +123,32 @@ controls never click other applications.
   model directory. Closing the window saves nothing automatically.
   Reopening the original leaves any saved files where they were.
   **Window → Keep window on top** affects only this window.
+
+### Checks before and after the new conversation test
+
+[B1f](pass_marks_B1f.txt) uses all six final packages. Before
+writing its 96 new sentences, record the package and weight
+fingerprints and the source of the model, reader and grader.
+Before any inference, record the forms, held values, reference
+counts and every input set by digest. These two files are
+write-once. The reader compares the actual input hashes to the
+second record before generating replies. The grader checks all
+keys against the same record. No model sees a key.
+
+To check an existing record on this branch, run the following
+in this directory after the B1f results have been published.
+
+```sh
+python -I -B candidate_seal.py forms
+python -I -B audit.py B1p B1f
+```
+
+The order in the public log and Git history matters. A matching
+digest shows that the inputs were the same. It cannot make these
+author-written prompts into a test by outside speakers. For exact
+reproduction of the earlier wording comparison, use the commit
+that records the forms. It checks literal strings in all Python
+sources then present, as well as phrases assembled by the lessons.
 
 ## Verify the evidence
 

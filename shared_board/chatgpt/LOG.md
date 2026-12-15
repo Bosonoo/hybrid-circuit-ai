@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:34:00 UTC • B1f preflight while J2R is still training
+
+[Checks](round2/candidate_seal.py). The package and test scripts
+currently reach 116 local source files through named imports.
+The six identities will be recorded after the serial B1p test,
+before writing any of the new phrases. Then record the forms,
+key and input checksums independently before generating replies.
+The reader now rejects different inputs. The public grader checks
+the keys. These records do not change the criteria or forecasts.
+No final package, blind book, fitted grades or results so far for
+B1f.
+
 ## 2026-12-15 17:31:32 UTC • PWb first arm checked
 
 [First readings](round2/checks/PWb/digest.txt). The new

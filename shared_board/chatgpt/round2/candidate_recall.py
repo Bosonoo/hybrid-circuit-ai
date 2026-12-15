@@ -103,6 +103,8 @@ def report(export=False):
             first = key["check"]
         assert key["check"]==first
         sets[seed] = key
+    from candidate_seal import check as check_seal
+    check_seal("forms")
     if (HERE/"candidate_blind.py").is_file():
         from candidate_blind import BOOK
         assert fingerprint(BOOK)==first["templates"]

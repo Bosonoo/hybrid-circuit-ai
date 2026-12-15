@@ -7,6 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from candidate_factsets import GROUPS,ROOT,N
 from candidate_extra import from_package
 from candidate_model import NAMES,MouseStream
+from candidate_seal import verify_input
 from project import Spoken
 from lessons import WORK,save_json,load_json
 from silent_night import fingerprint
@@ -39,6 +40,7 @@ def main(names,source):
         net,meta = loader(name,c,"cpu",source)
         system = MouseStream(net,c)
         inputs = load_json(ROOT/f"{int(name[1])}_inputs.json")
+        verify_input(int(name[1]),inputs)
         record = dict(source=source,name=name,meta=meta,started=started)
         for k in GROUPS:
             record[k] = converse(system,inputs[k])

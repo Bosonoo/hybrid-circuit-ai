@@ -3,6 +3,23 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CL7: links that loop (read, work out, write back; and a reset line)     15 Dec 2026, 07:36 UTC   status: registered; runs start on the first machine when CL4 ends (about 08:20 UTC)
+- Pass marks: `pass_marks_cl7_links_that_loop.txt`. Script: `circuit_lang7.py` (selftest, 9 items, passes on the processor).
+- Why: CL6's own sample sessions show what its links cannot do. After "I swap the left cup and the right cup." the
+  ball is still under the left cup; after "I get two more apples." there are still three; asked where it lives
+  without being told, it names a town. By thread CF is right 81-90% on things only looked up (names, rooms) and
+  63-77% on things a rule has changed (cups, counting; the light 68-92%); "I don't know." 78-80%.
+- Cause 1: nothing the bank reads can reach what it writes (it is written from layers 1-2 and read by layers 3-4).
+  Built: 48 loop cells in the bank that read the bank's outputs of the beat before and drive its key lines, value
+  lines and write strengths on the next beat. They drive nothing at the start, so the arm starts out as CF.
+- Cause 2: a link written in an earlier session is still there in the next. Built: a reset line a head that pulls
+  the head's links towards rest, only where a line ends, trained, starting almost shut.
+- Arms CFL (loop), CFR (reset line), CFB (both), three seeds each, a million numbers, against CL6's CF seed for seed.
+  No rate searched. Added tests: the loop cut, and the reset line held shut.
+- Marks: worked-out threads 8 points above CF's (L1) and 8 lower with the loop cut (L2); "I don't know." 90% or more
+  (R1) and 5 lower with the reset held shut (R2); told no more than 2 below CF's (T1). My chances: about one in
+  three for L1 and for R1.
+
 ## v1 run 2: the cascade with the owner's links, at full size     15 Dec 2026, 06:54 UTC   status: three seeds running since 07:03:48 UTC
 - Pass marks: `pass_marks_v1_run2.txt` (06:54 UTC, NOTE 1 at 07:03). The one revision run 1's marks allow, brought
   forward: run 1 with one part changed. Network CF (cascade + bank of 6,144 links, no memory cells) at about five

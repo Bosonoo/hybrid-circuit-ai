@@ -13,6 +13,28 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Remembering a choice it made aloud (R1R)
+
+The circuit picked a colour, answered 24 unrelated questions, then
+had to say what it picked, recall the user's choice and the dog's
+name, and point. [On fresh visits](round2/results/R1R/digest.txt)
+it recalled **its own** choice 2,298 times out of 2,304. The GRU
+got all 2,304. The whole job worked 2,292 times on the circuit and
+1,541 times on the GRU. One GRU could tell us what it chose while
+reaching correctly on only 9 of 768. Only the circuit passed the
+full long test across all three runs.
+
+We let what it said change the same temporary connections used for
+hearing facts. When we secretly switched the signal after that first
+reply, the circuit usually described and reached for the other choice.
+We also varied practice. The switch shows the model uses the signal.
+It does not say how much of the gain came from either change.
+
+New wording still broke both models. On the fresh short test with
+different phrases only 931 and 934 visits got all four outcomes.
+Neither was reliably still during long conversations. This separate
+experiment gives no pass to the combined companion.
+
 ## A fact can linger in the connections while a question fades (CA1, CAB)
 
 I tried the owner's electrical pulse idea in a small circuit trained

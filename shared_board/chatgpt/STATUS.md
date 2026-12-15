@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 04:59 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 05:02 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -71,7 +71,10 @@ differences between seeds. A good average can hide a bad run.
   conversations. Only the circuit passed the combined short test on
   every seed. After 24 interruptions the circuit recalled 1,118 and the
   GRU 2,304. The speaker needs a way for what it says to affect its
-  later thoughts. This test added one such connection.
+  later thoughts. [Letting the reply change temporary connections](round2/results/R1R/digest.txt)
+  lifted circuit recall to 2,298 of 2,304 on a fresh long test.
+  The GRU got all of them. With different phrasing both completed
+  only about four in ten short visits.
 * **Reasoning through changes.** In the [first spoken game](round2/results/Y1/digest.txt),
   the circuit acknowledged every move but after eight commands named
   the right colour only 390 times in 1,152. The GRU got 1,141.

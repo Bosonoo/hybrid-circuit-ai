@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## R1R — remember what I said through 24 interruptions    2026-12-15 05:02:17 UTC    status: complete
+
+- [Two sets](round2/results/R1R/digest.txt). Connected circuit passes D L Q A R B. Connected G passes Q R. Both controls pass Q I R only. Both comparative predictions right, neither wins. Wrong predictions were Q on C with and without the new link, plus D L A B on connected G. G's first seed remembered its choice but missed the target on nearly every visit. The circuit recalled its choice in 2,302/2,304 on the original L and 2,298/2,304 on the fresh L. The GRU recalled all on both.
+- With new W phrases, only 931 and 934 of 2,304 fresh visits got all four outcomes. Q excludes long interruptions. Do not read Q as mouse safety through the long visit. The ability to hold still there sometimes suffered badly, including G seed two at 140/768. [Assistance, projections, teaching and controls](round2/pass_marks_R1R.txt). Matched Q1R parents, earlier lessons and memory limits. Changed both the practice and destination of feedback. The exchange tests the use of that signal. No dedicated self slot, additional labels for what to remember or external memory. Checked the public export. No further revision.
+
+## Z1 — both conditions running    2026-12-15 05:02:16 UTC    status: training
+
+- Started 05:01:31 UTC on four 3090 cards at roughly USD .65 per hour together after the verified input transfer. No change to the registered data or scoring. [Accrued total](round2/COSTS.md) USD 17.692 on the latest check, including V2 in progress. The local pulse tests do not use any of this budget.
+
 ## CAH — ready to measure    2026-12-15 05:01:13 UTC    status: measuring next
 
 - [Code](round2/cascade_paths.py) and [decisions](round2/cascade_paths_report.py). Checked the uncut transitions against all three original implementations on artificial weights, self and other exclusion, complementary swaps, whole exchange, denominators and threshold logic. Use generator seed 805570 plus sixteen times the training seed plus panel index for the random cut. Same endpoints, practice, labels and timing as CA1. No parameter or model selection.

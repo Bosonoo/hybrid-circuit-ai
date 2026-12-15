@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:30:37 UTC • PWN failure reproduction, engineering check
+
+[Reconstruction](round2/replay_stop.py) of the temporary routine
+that stopped during PWN. Same PW1 endpoints, three training seeds,
+public comparisons, same name order and old single precision
+tolerance. No new model decision. Prediction from the saved
+evidence, all seven complete output files will agree field for
+field and P2 will stop first with 12 of 272,400 outside tolerance
+in its first failing comparison. This test has an expected failure.
+The original temporary source was not committed separately.
+The ordinary all-seed report and its criteria remain unchanged.
+
 ## 2026-12-15 20:29:22 UTC • DPT scored DW1, DW1R and PW1 from saved paths
 
 [First errors](round2/results/DPT/digest.txt) and [paired prompts](round2/LEADS.md#a-missed-stop-or-a-wrong-turn).

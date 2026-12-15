@@ -52,7 +52,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Rule: the marks hold for the arm pilot 3's rule picks: v1.1's full-size run is that arm on this text. Otherwise
   none starts on it by itself.
 
-## v1 pilot 3: is the bank with a loop and a reset line a better network for v1.1?     16 Dec 2026, 4:08 am Sydney (15 Dec 17:08 UTC)   status: registered; it starts when pilot 2 ends on the second machine
+## v1 pilot 3: is the bank with a loop and a reset line a better network for v1.1?     16 Dec 2026, 4:08 am Sydney (15 Dec 17:08 UTC)   status: done (18:42 UTC); every mark holds; v1.1's arm is CFB
 - Pass marks: `pass_marks_v1_pilot3.txt`. `circuit_v1_long.py` takes `--new`, the starting rate of the loop cells' and
   the reset line's numbers (selftest, 8 items). Launch script: `vast_v1_pilot3_16_dec.sh`.
 - What runs: pilot 2's six runs with the arm changed and nothing else: CFB (CF with 48 loop cells and a reset line a
@@ -67,6 +67,17 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Also new: `circuit_v1_heldback_look.py`, a look (not a mark) at what a network draws for its held-back pictures.
   v1 keeps the size and the direction asked for and draws another shape (15 of 16 wrong named pictures); pilot 2's
   NOTE 2.
+- RESULT (NOTE 1 of the pass marks; digests `results/circuit_v1/pilot3_w1/digest.txt`, sha256 ad283fbc...ee1f, and
+  `pilot3_w2/digest.txt`, sha256 912d92f0...1c7d). Mean gaps over the six pairs, CFB less CF: questions about things
+  told +2.95; 11 turns or more later +10.01; the worked-out threads +0.02; "I don't know." +20.88 (CFB 91.01 to 97.81
+  on all six); practised pictures named +0.07; "Draw my picture." +21.05. V0, C1, C2 and C3 pass. The arm is CFB.
+- Per seed, wider world, CFB / CF: told 82.54, 78.02, 76.31 / 76.05, 73.36, 76.18; practised pictures from memory
+  54.62, 71.00, 67.88 / 39.62, 31.87, 38.38; the whole picture said after a change of one word 94.65, 85.47, 90.31 /
+  64.78, 66.90, 70.53; held-back pictures named 38.20, 59.66, 24.89 / 59.23, 46.35, 32.62; from memory 2.42, 9.68,
+  8.06 / 3.23, 2.42, 2.42.
+- What it shows: a better memory (it keeps longer, says "I don't know." to what it was not told, draws its picture
+  from memory far more often), not a way of putting a picture together, and not better working-out. Pilot 2's W1 and W2
+  fail for CFB too, so the text of the full-size run is for pilots 4 and 5 to decide. Both now run with CFB.
 
 ## v1 is named: run 2's network. What comes next is v1.1     16 Dec 2026, 03:02 Sydney (15 Dec 16:02 UTC)   status: decided by the owner
 - 16:02 UTC, the owner: "lets call this v1". v1 is run 2's network as it stands (CF, 5,004,047 numbers, seeds 1-3):

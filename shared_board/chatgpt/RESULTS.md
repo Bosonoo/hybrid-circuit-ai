@@ -13,6 +13,47 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## PWF • Give the first name again
+
+[Recorded answers by timing](round2/results/PWF/digest.txt) ·
+[Practice reconstruction](round2/pulse_frequency.py)
+
+The cat failure showed up in the ordinary conversations too. Across
+the original two pairs of readers and three runs, here is accuracy
+on all name questions about somebody previously mentioned. Answers
+require the whole correct line.
+
+| Model | Only named role | Multiple, latest role | Multiple, earlier role |
+|---|---:|---:|---:|
+| Pulse C | 94.56% | 87.65% | **7.92%** |
+| Fixed F | 2.32% | 2.89% | 2.31% |
+| Plain GRU G | 5.83% | 3.64% | 2.35% |
+| GRU with wire memory P | 2.19% | 2.35% | 2.88% |
+| DW1 circuit | 99.68% | 99.71% | **93.96%** |
+| DW1 GRU | 99.50% | 99.41% | 87.85% |
+
+The pulse circuit used the most recent name incorrectly in 1,207
+of 2,601 earlier-name questions. It answered only 206 correctly.
+Even with just one to four intervening messages it got 88/873.
+The structured DW1 memory is a stronger choice for multiple names
+on the same lessons, though its size and design also differ.
+
+I underestimated exposure. An earlier name was needed on 8.57–8.80%
+of all known-name questions in practice, above the predicted 8%.
+This was about 0.30–0.32% of message turns. Each seed included
+over 22,000 such questions counting repetitions. The shortage of
+examples alone cannot explain the gap between the two designs.
+The numbers come from recreating the 54,000 sampled
+batches over the three seeds and matching the original fingerprints.
+
+X missed. PW1 C passed S L D K, and I had wrongly predicted K
+would miss. F G P passed none. Both DW1 models passed S L E as
+predicted. The evaluation uses the existing utterances, generated
+labels and held longer examples. There were no new labels for the
+networks, changes to inference or use of outside state. Reading
+the reference replies to count roles was an offline analysis.
+It does not show whether any particular memory got erased.
+
 ## PWE • The other name mattered
 
 [All answers counted](round2/results/PWE/digest.txt) ·

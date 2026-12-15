@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 17:05 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 17:16 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -129,6 +129,11 @@ differences between seeds. A good average can hide a bad run.
   Four quarter-strength inputs gave 2,235. [Reading the brief pulse](round2/results/CAT/second.txt)
   immediately gave only 422. Three steps worked well and twelve
   lost more than half. This model was trained with three.
+* **Whose name?** [Original conversations by order](round2/results/PWF/digest.txt).
+  PW1 gets 94.56% on questions when only one role has a name and
+  87.65% on the last name given when several have names. For an
+  earlier name that falls to **7.92%**. The DW1 circuit gets 93.96%
+  there on identical practice. Its memory is more structured.
 * **Two pets and a picture.** With corrections close to the questions,
   [PW1](round2/results/PWE/digest.txt) got the changed dog's name
   2,216 times, the changed drawing 2,300 times and the unchanged

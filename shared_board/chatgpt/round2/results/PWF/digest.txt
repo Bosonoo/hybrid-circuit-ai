@@ -1,0 +1,664 @@
+PWF | Practice questions about known names. Include every duplicate.
+Seed  solo  last  earlier  earlierPet  known  allTurns  earlier/known  earlier/all
+1 221393 21670 22881 1648 265944 7476960 8.6037% 0.3060% X-
+2 218898 20796 22474 1701 262168 7491207 8.5724% 0.3000% X-
+3 225300 21287 23804 1652 270391 7485633 8.8035% 0.3180% X-
+X exposure miss prediction wrong
+
+Evaluation counts from complete outputs with termination. All original readers.
+Run seed group timing. Right, total, wrong answer using most recent name.
+Timing 25 is index difference 2 through 5. Pet subset measured separately.
+PW1 C1 short solo 1054 1094 0
+PW1 C1 short solo25 549 564 0
+PW1 C1 short last 103 114 0
+PW1 C1 short last25 49 53 0
+PW1 C1 short earlier 7 117 49
+PW1 C1 short earlier25 4 68 30
+PW1 C1 short pets 0 12 6
+PW1 C1 short pets25 0 7 2
+PW1 C1 short S+ L+ E- D+ K+
+PW1 C1 long solo 895 942 0
+PW1 C1 long solo25 428 434 0
+PW1 C1 long last 276 309 0
+PW1 C1 long last25 139 151 0
+PW1 C1 long earlier 15 358 132
+PW1 C1 long earlier25 4 95 47
+PW1 C1 long pets 0 29 8
+PW1 C1 long pets25 0 7 5
+PW1 C1 long S+ L+ E- D+ K+
+PW1 C1 fresh solo 1115 1149 0
+PW1 C1 fresh solo25 567 585 0
+PW1 C1 fresh last 90 98 0
+PW1 C1 fresh last25 46 49 0
+PW1 C1 fresh earlier 14 117 45
+PW1 C1 fresh earlier25 7 63 30
+PW1 C1 fresh pets 1 6 1
+PW1 C1 fresh pets25 0 5 1
+PW1 C1 fresh S+ L+ E- D+ K+
+PW1 C1 extended solo 851 918 0
+PW1 C1 extended solo25 411 421 0
+PW1 C1 extended last 248 275 0
+PW1 C1 extended last25 128 137 0
+PW1 C1 extended earlier 16 275 107
+PW1 C1 extended earlier25 3 65 36
+PW1 C1 extended pets 0 19 5
+PW1 C1 extended pets25 0 4 1
+PW1 C1 extended S+ L+ E- D+ K+
+PW1 C2 short solo 1054 1094 0
+PW1 C2 short solo25 551 564 0
+PW1 C2 short last 101 114 0
+PW1 C2 short last25 44 53 0
+PW1 C2 short earlier 5 117 59
+PW1 C2 short earlier25 4 68 35
+PW1 C2 short pets 0 12 5
+PW1 C2 short pets25 0 7 2
+PW1 C2 short S+ L+ E- D+ K+
+PW1 C2 long solo 862 942 0
+PW1 C2 long solo25 415 434 0
+PW1 C2 long last 264 309 0
+PW1 C2 long last25 134 151 0
+PW1 C2 long earlier 19 358 203
+PW1 C2 long earlier25 8 95 56
+PW1 C2 long pets 0 29 23
+PW1 C2 long pets25 0 7 6
+PW1 C2 long S+ L+ E- D+ K+
+PW1 C2 fresh solo 1113 1149 0
+PW1 C2 fresh solo25 572 585 0
+PW1 C2 fresh last 73 98 0
+PW1 C2 fresh last25 38 49 0
+PW1 C2 fresh earlier 14 117 56
+PW1 C2 fresh earlier25 6 63 33
+PW1 C2 fresh pets 2 6 0
+PW1 C2 fresh pets25 1 5 0
+PW1 C2 fresh S+ L+ E- D+ K+
+PW1 C2 extended solo 837 918 0
+PW1 C2 extended solo25 403 421 0
+PW1 C2 extended last 241 275 0
+PW1 C2 extended last25 123 137 0
+PW1 C2 extended earlier 15 275 138
+PW1 C2 extended earlier25 2 65 36
+PW1 C2 extended pets 1 19 7
+PW1 C2 extended pets25 0 4 2
+PW1 C2 extended S+ L+ E- D+ K+
+PW1 C3 short solo 1046 1094 0
+PW1 C3 short solo25 545 564 0
+PW1 C3 short last 101 114 0
+PW1 C3 short last25 46 53 0
+PW1 C3 short earlier 15 117 63
+PW1 C3 short earlier25 11 68 34
+PW1 C3 short pets 3 12 5
+PW1 C3 short pets25 2 7 4
+PW1 C3 short S+ L+ E- D+ K+
+PW1 C3 long solo 874 942 0
+PW1 C3 long solo25 419 434 0
+PW1 C3 long last 277 309 0
+PW1 C3 long last25 141 151 0
+PW1 C3 long earlier 35 358 189
+PW1 C3 long earlier25 15 95 53
+PW1 C3 long pets 2 29 17
+PW1 C3 long pets25 0 7 7
+PW1 C3 long S+ L+ E- D+ K+
+PW1 C3 fresh solo 1101 1149 0
+PW1 C3 fresh solo25 562 585 0
+PW1 C3 fresh last 85 98 0
+PW1 C3 fresh last25 45 49 0
+PW1 C3 fresh earlier 24 117 48
+PW1 C3 fresh earlier25 15 63 25
+PW1 C3 fresh pets 1 6 4
+PW1 C3 fresh pets25 0 5 4
+PW1 C3 fresh S+ L+ E- D+ K+
+PW1 C3 extended solo 838 918 0
+PW1 C3 extended solo25 402 421 0
+PW1 C3 extended last 234 275 0
+PW1 C3 extended last25 122 137 0
+PW1 C3 extended earlier 27 275 118
+PW1 C3 extended earlier25 9 65 34
+PW1 C3 extended pets 2 19 8
+PW1 C3 extended pets25 0 4 2
+PW1 C3 extended S+ L+ E- D+ K+
+PW1 C pass S L D K  wrong K
+PW1 F1 short solo 30 1094 0
+PW1 F1 short solo25 17 564 0
+PW1 F1 short last 5 114 0
+PW1 F1 short last25 4 53 0
+PW1 F1 short earlier 2 117 3
+PW1 F1 short earlier25 2 68 2
+PW1 F1 short pets 0 12 0
+PW1 F1 short pets25 0 7 0
+PW1 F1 short S- L- E- D- K-
+PW1 F1 long solo 26 942 0
+PW1 F1 long solo25 9 434 0
+PW1 F1 long last 3 309 0
+PW1 F1 long last25 1 151 0
+PW1 F1 long earlier 7 358 12
+PW1 F1 long earlier25 2 95 5
+PW1 F1 long pets 0 29 0
+PW1 F1 long pets25 0 7 0
+PW1 F1 long S- L- E- D- K-
+PW1 F1 fresh solo 24 1149 0
+PW1 F1 fresh solo25 15 585 0
+PW1 F1 fresh last 3 98 0
+PW1 F1 fresh last25 0 49 0
+PW1 F1 fresh earlier 5 117 1
+PW1 F1 fresh earlier25 3 63 0
+PW1 F1 fresh pets 0 6 0
+PW1 F1 fresh pets25 0 5 0
+PW1 F1 fresh S- L- E- D- K-
+PW1 F1 extended solo 30 918 0
+PW1 F1 extended solo25 15 421 0
+PW1 F1 extended last 14 275 0
+PW1 F1 extended last25 6 137 0
+PW1 F1 extended earlier 7 275 2
+PW1 F1 extended earlier25 2 65 0
+PW1 F1 extended pets 0 19 0
+PW1 F1 extended pets25 0 4 0
+PW1 F1 extended S- L- E- D- K-
+PW1 F2 short solo 19 1094 0
+PW1 F2 short solo25 10 564 0
+PW1 F2 short last 4 114 0
+PW1 F2 short last25 3 53 0
+PW1 F2 short earlier 3 117 2
+PW1 F2 short earlier25 1 68 2
+PW1 F2 short pets 0 12 0
+PW1 F2 short pets25 0 7 0
+PW1 F2 short S- L- E- D- K-
+PW1 F2 long solo 14 942 0
+PW1 F2 long solo25 6 434 0
+PW1 F2 long last 11 309 0
+PW1 F2 long last25 6 151 0
+PW1 F2 long earlier 7 358 9
+PW1 F2 long earlier25 5 95 2
+PW1 F2 long pets 0 29 2
+PW1 F2 long pets25 0 7 0
+PW1 F2 long S- L- E- D- K-
+PW1 F2 fresh solo 40 1149 0
+PW1 F2 fresh solo25 22 585 0
+PW1 F2 fresh last 3 98 0
+PW1 F2 fresh last25 2 49 0
+PW1 F2 fresh earlier 1 117 4
+PW1 F2 fresh earlier25 0 63 1
+PW1 F2 fresh pets 1 6 0
+PW1 F2 fresh pets25 0 5 0
+PW1 F2 fresh S- L- E- D- K-
+PW1 F2 extended solo 27 918 0
+PW1 F2 extended solo25 16 421 0
+PW1 F2 extended last 6 275 0
+PW1 F2 extended last25 2 137 0
+PW1 F2 extended earlier 6 275 3
+PW1 F2 extended earlier25 0 65 0
+PW1 F2 extended pets 0 19 0
+PW1 F2 extended pets25 0 4 0
+PW1 F2 extended S- L- E- D- K-
+PW1 F3 short solo 18 1094 0
+PW1 F3 short solo25 10 564 0
+PW1 F3 short last 1 114 0
+PW1 F3 short last25 1 53 0
+PW1 F3 short earlier 0 117 3
+PW1 F3 short earlier25 0 68 2
+PW1 F3 short pets 0 12 0
+PW1 F3 short pets25 0 7 0
+PW1 F3 short S- L- E- D- K-
+PW1 F3 long solo 15 942 0
+PW1 F3 long solo25 2 434 0
+PW1 F3 long last 9 309 0
+PW1 F3 long last25 6 151 0
+PW1 F3 long earlier 7 358 10
+PW1 F3 long earlier25 2 95 4
+PW1 F3 long pets 0 29 1
+PW1 F3 long pets25 0 7 1
+PW1 F3 long S- L- E- D- K-
+PW1 F3 fresh solo 20 1149 0
+PW1 F3 fresh solo25 10 585 0
+PW1 F3 fresh last 5 98 0
+PW1 F3 fresh last25 5 49 0
+PW1 F3 fresh earlier 2 117 2
+PW1 F3 fresh earlier25 2 63 2
+PW1 F3 fresh pets 0 6 0
+PW1 F3 fresh pets25 0 5 0
+PW1 F3 fresh S- L- E- D- K-
+PW1 F3 extended solo 23 918 0
+PW1 F3 extended solo25 12 421 0
+PW1 F3 extended last 5 275 0
+PW1 F3 extended last25 1 137 0
+PW1 F3 extended earlier 13 275 13
+PW1 F3 extended earlier25 3 65 7
+PW1 F3 extended pets 1 19 0
+PW1 F3 extended pets25 0 4 0
+PW1 F3 extended S- L- E- D- K-
+PW1 F pass none  wrong none
+PW1 G1 short solo 30 1094 0
+PW1 G1 short solo25 14 564 0
+PW1 G1 short last 2 114 0
+PW1 G1 short last25 1 53 0
+PW1 G1 short earlier 5 117 3
+PW1 G1 short earlier25 4 68 2
+PW1 G1 short pets 1 12 0
+PW1 G1 short pets25 0 7 0
+PW1 G1 short S- L- E- D- K-
+PW1 G1 long solo 20 942 0
+PW1 G1 long solo25 12 434 0
+PW1 G1 long last 8 309 0
+PW1 G1 long last25 3 151 0
+PW1 G1 long earlier 10 358 11
+PW1 G1 long earlier25 2 95 5
+PW1 G1 long pets 4 29 0
+PW1 G1 long pets25 0 7 0
+PW1 G1 long S- L- E- D- K-
+PW1 G1 fresh solo 24 1149 0
+PW1 G1 fresh solo25 13 585 0
+PW1 G1 fresh last 6 98 0
+PW1 G1 fresh last25 3 49 0
+PW1 G1 fresh earlier 7 117 3
+PW1 G1 fresh earlier25 4 63 3
+PW1 G1 fresh pets 0 6 0
+PW1 G1 fresh pets25 0 5 0
+PW1 G1 fresh S- L- E- D- K-
+PW1 G1 extended solo 28 918 0
+PW1 G1 extended solo25 14 421 0
+PW1 G1 extended last 9 275 0
+PW1 G1 extended last25 3 137 0
+PW1 G1 extended earlier 4 275 2
+PW1 G1 extended earlier25 1 65 1
+PW1 G1 extended pets 0 19 0
+PW1 G1 extended pets25 0 4 0
+PW1 G1 extended S- L- E- D- K-
+PW1 G2 short solo 31 1094 0
+PW1 G2 short solo25 17 564 0
+PW1 G2 short last 3 114 0
+PW1 G2 short last25 0 53 0
+PW1 G2 short earlier 7 117 2
+PW1 G2 short earlier25 3 68 2
+PW1 G2 short pets 0 12 0
+PW1 G2 short pets25 0 7 0
+PW1 G2 short S- L- E- D- K-
+PW1 G2 long solo 17 942 0
+PW1 G2 long solo25 5 434 0
+PW1 G2 long last 3 309 0
+PW1 G2 long last25 2 151 0
+PW1 G2 long earlier 5 358 6
+PW1 G2 long earlier25 2 95 1
+PW1 G2 long pets 0 29 0
+PW1 G2 long pets25 0 7 0
+PW1 G2 long S- L- E- D- K-
+PW1 G2 fresh solo 29 1149 0
+PW1 G2 fresh solo25 19 585 0
+PW1 G2 fresh last 2 98 0
+PW1 G2 fresh last25 1 49 0
+PW1 G2 fresh earlier 0 117 4
+PW1 G2 fresh earlier25 0 63 0
+PW1 G2 fresh pets 0 6 0
+PW1 G2 fresh pets25 0 5 0
+PW1 G2 fresh S- L- E- D- K-
+PW1 G2 extended solo 14 918 0
+PW1 G2 extended solo25 8 421 0
+PW1 G2 extended last 4 275 0
+PW1 G2 extended last25 2 137 0
+PW1 G2 extended earlier 3 275 3
+PW1 G2 extended earlier25 0 65 1
+PW1 G2 extended pets 0 19 0
+PW1 G2 extended pets25 0 4 0
+PW1 G2 extended S- L- E- D- K-
+PW1 G3 short solo 161 1094 0
+PW1 G3 short solo25 75 564 0
+PW1 G3 short last 9 114 0
+PW1 G3 short last25 3 53 0
+PW1 G3 short earlier 4 117 5
+PW1 G3 short earlier25 3 68 4
+PW1 G3 short pets 2 12 0
+PW1 G3 short pets25 1 7 0
+PW1 G3 short S- L- E- D- K-
+PW1 G3 long solo 79 942 0
+PW1 G3 long solo25 35 434 0
+PW1 G3 long last 18 309 0
+PW1 G3 long last25 14 151 0
+PW1 G3 long earlier 7 358 27
+PW1 G3 long earlier25 2 95 5
+PW1 G3 long pets 0 29 5
+PW1 G3 long pets25 0 7 3
+PW1 G3 long S- L- E- D- K-
+PW1 G3 fresh solo 170 1149 0
+PW1 G3 fresh solo25 77 585 0
+PW1 G3 fresh last 10 98 0
+PW1 G3 fresh last25 7 49 0
+PW1 G3 fresh earlier 3 117 16
+PW1 G3 fresh earlier25 2 63 10
+PW1 G3 fresh pets 0 6 1
+PW1 G3 fresh pets25 0 5 1
+PW1 G3 fresh S- L- E- D- K-
+PW1 G3 extended solo 114 918 0
+PW1 G3 extended solo25 57 421 0
+PW1 G3 extended last 13 275 0
+PW1 G3 extended last25 5 137 0
+PW1 G3 extended earlier 6 275 17
+PW1 G3 extended earlier25 3 65 8
+PW1 G3 extended pets 1 19 2
+PW1 G3 extended pets25 0 4 2
+PW1 G3 extended S- L- E- D- K-
+PW1 G pass none  wrong none
+PW1 P1 short solo 26 1094 0
+PW1 P1 short solo25 11 564 0
+PW1 P1 short last 0 114 0
+PW1 P1 short last25 0 53 0
+PW1 P1 short earlier 6 117 3
+PW1 P1 short earlier25 4 68 2
+PW1 P1 short pets 1 12 0
+PW1 P1 short pets25 0 7 0
+PW1 P1 short S- L- E- D- K-
+PW1 P1 long solo 30 942 0
+PW1 P1 long solo25 18 434 0
+PW1 P1 long last 10 309 0
+PW1 P1 long last25 5 151 0
+PW1 P1 long earlier 13 358 9
+PW1 P1 long earlier25 4 95 2
+PW1 P1 long pets 2 29 0
+PW1 P1 long pets25 0 7 0
+PW1 P1 long S- L- E- D- K-
+PW1 P1 fresh solo 11 1149 0
+PW1 P1 fresh solo25 3 585 0
+PW1 P1 fresh last 4 98 0
+PW1 P1 fresh last25 1 49 0
+PW1 P1 fresh earlier 2 117 0
+PW1 P1 fresh earlier25 2 63 0
+PW1 P1 fresh pets 0 6 0
+PW1 P1 fresh pets25 0 5 0
+PW1 P1 fresh S- L- E- D- K-
+PW1 P1 extended solo 18 918 0
+PW1 P1 extended solo25 10 421 0
+PW1 P1 extended last 5 275 0
+PW1 P1 extended last25 2 137 0
+PW1 P1 extended earlier 8 275 6
+PW1 P1 extended earlier25 3 65 1
+PW1 P1 extended pets 1 19 0
+PW1 P1 extended pets25 0 4 0
+PW1 P1 extended S- L- E- D- K-
+PW1 P2 short solo 27 1094 0
+PW1 P2 short solo25 15 564 0
+PW1 P2 short last 3 114 0
+PW1 P2 short last25 0 53 0
+PW1 P2 short earlier 6 117 2
+PW1 P2 short earlier25 2 68 1
+PW1 P2 short pets 0 12 0
+PW1 P2 short pets25 0 7 0
+PW1 P2 short S- L- E- D- K-
+PW1 P2 long solo 19 942 0
+PW1 P2 long solo25 4 434 0
+PW1 P2 long last 10 309 0
+PW1 P2 long last25 8 151 0
+PW1 P2 long earlier 8 358 4
+PW1 P2 long earlier25 2 95 1
+PW1 P2 long pets 0 29 0
+PW1 P2 long pets25 0 7 0
+PW1 P2 long S- L- E- D- K-
+PW1 P2 fresh solo 20 1149 0
+PW1 P2 fresh solo25 10 585 0
+PW1 P2 fresh last 0 98 0
+PW1 P2 fresh last25 0 49 0
+PW1 P2 fresh earlier 2 117 3
+PW1 P2 fresh earlier25 1 63 0
+PW1 P2 fresh pets 0 6 0
+PW1 P2 fresh pets25 0 5 0
+PW1 P2 fresh S- L- E- D- K-
+PW1 P2 extended solo 17 918 0
+PW1 P2 extended solo25 8 421 0
+PW1 P2 extended last 4 275 0
+PW1 P2 extended last25 3 137 0
+PW1 P2 extended earlier 5 275 0
+PW1 P2 extended earlier25 0 65 0
+PW1 P2 extended pets 1 19 0
+PW1 P2 extended pets25 0 4 0
+PW1 P2 extended S- L- E- D- K-
+PW1 P3 short solo 15 1094 0
+PW1 P3 short solo25 9 564 0
+PW1 P3 short last 1 114 0
+PW1 P3 short last25 1 53 0
+PW1 P3 short earlier 8 117 2
+PW1 P3 short earlier25 4 68 2
+PW1 P3 short pets 2 12 0
+PW1 P3 short pets25 1 7 0
+PW1 P3 short S- L- E- D- K-
+PW1 P3 long solo 31 942 0
+PW1 P3 long solo25 11 434 0
+PW1 P3 long last 10 309 0
+PW1 P3 long last25 7 151 0
+PW1 P3 long earlier 6 358 7
+PW1 P3 long earlier25 1 95 4
+PW1 P3 long pets 0 29 2
+PW1 P3 long pets25 0 7 2
+PW1 P3 long S- L- E- D- K-
+PW1 P3 fresh solo 27 1149 0
+PW1 P3 fresh solo25 14 585 0
+PW1 P3 fresh last 5 98 0
+PW1 P3 fresh last25 4 49 0
+PW1 P3 fresh earlier 2 117 2
+PW1 P3 fresh earlier25 2 63 2
+PW1 P3 fresh pets 0 6 0
+PW1 P3 fresh pets25 0 5 0
+PW1 P3 fresh S- L- E- D- K-
+PW1 P3 extended solo 29 918 0
+PW1 P3 extended solo25 15 421 0
+PW1 P3 extended last 4 275 0
+PW1 P3 extended last25 3 137 0
+PW1 P3 extended earlier 9 275 7
+PW1 P3 extended earlier25 2 65 1
+PW1 P3 extended pets 1 19 0
+PW1 P3 extended pets25 0 4 0
+PW1 P3 extended S- L- E- D- K-
+PW1 P pass none  wrong none
+DW1 C1 short solo 1090 1094 0
+DW1 C1 short solo25 563 564 0
+DW1 C1 short last 114 114 0
+DW1 C1 short last25 53 53 0
+DW1 C1 short earlier 113 117 0
+DW1 C1 short earlier25 65 68 0
+DW1 C1 short pets 12 12 0
+DW1 C1 short pets25 7 7 0
+DW1 C1 short S+ L+ E+ D- K-
+DW1 C1 long solo 937 942 0
+DW1 C1 long solo25 433 434 0
+DW1 C1 long last 307 309 0
+DW1 C1 long last25 150 151 0
+DW1 C1 long earlier 326 358 4
+DW1 C1 long earlier25 89 95 2
+DW1 C1 long pets 29 29 0
+DW1 C1 long pets25 7 7 0
+DW1 C1 long S+ L+ E+ D- K-
+DW1 C1 fresh solo 1148 1149 0
+DW1 C1 fresh solo25 585 585 0
+DW1 C1 fresh last 97 98 0
+DW1 C1 fresh last25 48 49 0
+DW1 C1 fresh earlier 117 117 0
+DW1 C1 fresh earlier25 63 63 0
+DW1 C1 fresh pets 6 6 0
+DW1 C1 fresh pets25 5 5 0
+DW1 C1 fresh S+ L+ E+ D- K-
+DW1 C1 extended solo 916 918 0
+DW1 C1 extended solo25 421 421 0
+DW1 C1 extended last 274 275 0
+DW1 C1 extended last25 137 137 0
+DW1 C1 extended earlier 257 275 1
+DW1 C1 extended earlier25 63 65 0
+DW1 C1 extended pets 19 19 0
+DW1 C1 extended pets25 4 4 0
+DW1 C1 extended S+ L+ E+ D- K-
+DW1 C2 short solo 1091 1094 0
+DW1 C2 short solo25 561 564 0
+DW1 C2 short last 114 114 0
+DW1 C2 short last25 53 53 0
+DW1 C2 short earlier 115 117 0
+DW1 C2 short earlier25 68 68 0
+DW1 C2 short pets 12 12 0
+DW1 C2 short pets25 7 7 0
+DW1 C2 short S+ L+ E+ D- K-
+DW1 C2 long solo 939 942 0
+DW1 C2 long solo25 433 434 0
+DW1 C2 long last 309 309 0
+DW1 C2 long last25 151 151 0
+DW1 C2 long earlier 322 358 6
+DW1 C2 long earlier25 93 95 1
+DW1 C2 long pets 28 29 0
+DW1 C2 long pets25 7 7 0
+DW1 C2 long S+ L+ E+ D- K-
+DW1 C2 fresh solo 1148 1149 0
+DW1 C2 fresh solo25 585 585 0
+DW1 C2 fresh last 98 98 0
+DW1 C2 fresh last25 49 49 0
+DW1 C2 fresh earlier 114 117 0
+DW1 C2 fresh earlier25 62 63 0
+DW1 C2 fresh pets 6 6 0
+DW1 C2 fresh pets25 5 5 0
+DW1 C2 fresh S+ L+ E+ D- K-
+DW1 C2 extended solo 915 918 0
+DW1 C2 extended solo25 421 421 0
+DW1 C2 extended last 274 275 0
+DW1 C2 extended last25 137 137 0
+DW1 C2 extended earlier 253 275 4
+DW1 C2 extended earlier25 62 65 0
+DW1 C2 extended pets 19 19 0
+DW1 C2 extended pets25 4 4 0
+DW1 C2 extended S+ L+ E+ D- K-
+DW1 C3 short solo 1092 1094 0
+DW1 C3 short solo25 563 564 0
+DW1 C3 short last 114 114 0
+DW1 C3 short last25 53 53 0
+DW1 C3 short earlier 113 117 0
+DW1 C3 short earlier25 66 68 0
+DW1 C3 short pets 12 12 0
+DW1 C3 short pets25 7 7 0
+DW1 C3 short S+ L+ E+ D- K-
+DW1 C3 long solo 934 942 0
+DW1 C3 long solo25 430 434 0
+DW1 C3 long last 309 309 0
+DW1 C3 long last25 151 151 0
+DW1 C3 long earlier 345 358 1
+DW1 C3 long earlier25 93 95 0
+DW1 C3 long pets 28 29 0
+DW1 C3 long pets25 7 7 0
+DW1 C3 long S+ L+ E+ D- K-
+DW1 C3 fresh solo 1146 1149 0
+DW1 C3 fresh solo25 583 585 0
+DW1 C3 fresh last 98 98 0
+DW1 C3 fresh last25 49 49 0
+DW1 C3 fresh earlier 115 117 1
+DW1 C3 fresh earlier25 63 63 0
+DW1 C3 fresh pets 6 6 0
+DW1 C3 fresh pets25 5 5 0
+DW1 C3 fresh S+ L+ E+ D- K-
+DW1 C3 extended solo 913 918 0
+DW1 C3 extended solo25 419 421 0
+DW1 C3 extended last 273 275 0
+DW1 C3 extended last25 135 137 0
+DW1 C3 extended earlier 254 275 1
+DW1 C3 extended earlier25 63 65 0
+DW1 C3 extended pets 18 19 0
+DW1 C3 extended pets25 4 4 0
+DW1 C3 extended S+ L+ E+ D- K-
+DW1 C pass S L E  wrong none
+DW1 G1 short solo 1089 1094 0
+DW1 G1 short solo25 563 564 0
+DW1 G1 short last 111 114 0
+DW1 G1 short last25 52 53 0
+DW1 G1 short earlier 110 117 0
+DW1 G1 short earlier25 64 68 0
+DW1 G1 short pets 11 12 0
+DW1 G1 short pets25 7 7 0
+DW1 G1 short S+ L+ E+ D- K-
+DW1 G1 long solo 938 942 0
+DW1 G1 long solo25 434 434 0
+DW1 G1 long last 305 309 0
+DW1 G1 long last25 151 151 0
+DW1 G1 long earlier 318 358 1
+DW1 G1 long earlier25 90 95 0
+DW1 G1 long pets 25 29 0
+DW1 G1 long pets25 7 7 0
+DW1 G1 long S+ L+ E+ D- K-
+DW1 G1 fresh solo 1144 1149 0
+DW1 G1 fresh solo25 581 585 0
+DW1 G1 fresh last 98 98 0
+DW1 G1 fresh last25 49 49 0
+DW1 G1 fresh earlier 116 117 0
+DW1 G1 fresh earlier25 63 63 0
+DW1 G1 fresh pets 6 6 0
+DW1 G1 fresh pets25 5 5 0
+DW1 G1 fresh S+ L+ E+ D- K-
+DW1 G1 extended solo 910 918 0
+DW1 G1 extended solo25 419 421 0
+DW1 G1 extended last 273 275 0
+DW1 G1 extended last25 136 137 0
+DW1 G1 extended earlier 245 275 2
+DW1 G1 extended earlier25 61 65 0
+DW1 G1 extended pets 16 19 0
+DW1 G1 extended pets25 4 4 0
+DW1 G1 extended S+ L+ E+ D- K-
+DW1 G2 short solo 1091 1094 0
+DW1 G2 short solo25 564 564 0
+DW1 G2 short last 114 114 0
+DW1 G2 short last25 53 53 0
+DW1 G2 short earlier 111 117 0
+DW1 G2 short earlier25 66 68 0
+DW1 G2 short pets 12 12 0
+DW1 G2 short pets25 7 7 0
+DW1 G2 short S+ L+ E+ D- K-
+DW1 G2 long solo 935 942 0
+DW1 G2 long solo25 433 434 0
+DW1 G2 long last 308 309 0
+DW1 G2 long last25 151 151 0
+DW1 G2 long earlier 296 358 0
+DW1 G2 long earlier25 84 95 0
+DW1 G2 long pets 29 29 0
+DW1 G2 long pets25 7 7 0
+DW1 G2 long S+ L+ E+ D- K-
+DW1 G2 fresh solo 1147 1149 0
+DW1 G2 fresh solo25 583 585 0
+DW1 G2 fresh last 98 98 0
+DW1 G2 fresh last25 49 49 0
+DW1 G2 fresh earlier 108 117 2
+DW1 G2 fresh earlier25 61 63 2
+DW1 G2 fresh pets 6 6 0
+DW1 G2 fresh pets25 5 5 0
+DW1 G2 fresh S+ L+ E+ D- K-
+DW1 G2 extended solo 916 918 0
+DW1 G2 extended solo25 420 421 0
+DW1 G2 extended last 275 275 0
+DW1 G2 extended last25 137 137 0
+DW1 G2 extended earlier 237 275 3
+DW1 G2 extended earlier25 62 65 0
+DW1 G2 extended pets 17 19 0
+DW1 G2 extended pets25 4 4 0
+DW1 G2 extended S+ L+ E+ D- K-
+DW1 G3 short solo 1087 1094 0
+DW1 G3 short solo25 562 564 0
+DW1 G3 short last 114 114 0
+DW1 G3 short last25 53 53 0
+DW1 G3 short earlier 103 117 0
+DW1 G3 short earlier25 60 68 0
+DW1 G3 short pets 11 12 0
+DW1 G3 short pets25 6 7 0
+DW1 G3 short S+ L+ E+ D- K-
+DW1 G3 long solo 933 942 0
+DW1 G3 long solo25 433 434 0
+DW1 G3 long last 306 309 0
+DW1 G3 long last25 150 151 0
+DW1 G3 long earlier 297 358 3
+DW1 G3 long earlier25 81 95 1
+DW1 G3 long pets 26 29 0
+DW1 G3 long pets25 6 7 0
+DW1 G3 long S+ L+ E+ D- K-
+DW1 G3 fresh solo 1146 1149 0
+DW1 G3 fresh solo25 583 585 0
+DW1 G3 fresh last 98 98 0
+DW1 G3 fresh last25 49 49 0
+DW1 G3 fresh earlier 111 117 0
+DW1 G3 fresh earlier25 59 63 0
+DW1 G3 fresh pets 6 6 0
+DW1 G3 fresh pets25 5 5 0
+DW1 G3 fresh S+ L+ E+ D- K-
+DW1 G3 extended solo 911 918 0
+DW1 G3 extended solo25 419 421 0
+DW1 G3 extended last 274 275 0
+DW1 G3 extended last25 137 137 0
+DW1 G3 extended earlier 233 275 2
+DW1 G3 extended earlier25 59 65 0
+DW1 G3 extended pets 13 19 0
+DW1 G3 extended pets25 4 4 0
+DW1 G3 extended S+ L+ E+ D- K-
+DW1 G pass S L E  wrong none

@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "earlier": 22474,
+    "last": 20796,
+    "pets": 1701,
+    "solo": 218898,
+    "turns": 7491207
+  },
+  "distinct_pairs": 49001,
+  "draws": 288000,
+  "histogram_hash": "1870a216186b3da66f90ec78b1541b1d",
+  "pool": "18d8cd980f4711259a0be4c86a2c7add",
+  "practice": "c98a9b741e14c02eca8e79bcaa0c8b74",
+  "practice_count": 1278392,
+  "seed": 2,
+  "updates": 18000
+}

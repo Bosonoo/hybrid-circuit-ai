@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:16:01 UTC • PWF earlier models counted, name order mattered
+
+[Breakdown](round2/results/PWF/digest.txt). X missed. I expected
+less than eight percent of practice known-name questions to concern
+an earlier name. It was 8.57–8.80%. PW1 C passed S L D and also K,
+which I missed. With only one to four messages between, it got 88
+of 873 earlier names and 1,055 of 1,170 most recent ones. Fixed F
+and both comparison GRUs passed no marks. Both more structured DW1
+designs passed S L E as predicted. All practice bytes matched. Kept
+the revised pulse model's predictions and training frozen.
+
 ## 2026-12-15 17:11:57 UTC • PWF registered, check the lessons and the original answers
 
 [Count plan](round2/pass_marks_PWF.txt). Was the cat failure unusual

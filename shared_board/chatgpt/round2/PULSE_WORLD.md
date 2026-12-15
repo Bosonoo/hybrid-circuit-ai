@@ -231,3 +231,57 @@ unaffected cat. No blank separates turns. Practice has at most
 The ordinary history and each intervention are read independently.
 The public recount verifies input fingerprints and every whole
 swap. The first group always illustrates the result, correct or not.
+
+## PWN. Keep the other name too
+
+[Eight conditions](pass_marks_PWN.txt) with the two roles reversed
+and two wordings for every question. End the story on each branch
+and ask separately, so a response never teaches the model a name.
+A second measurement tries subtracting the effect of another name
+as measured on an otherwise identical conversation with a different
+first name. A success would show an accessible difference. A failure
+could reflect nonlinear mixing, a damaged memory or a bad read.
+
+The grader uses double precision and checks every result against
+the corresponding single-precision reply. It checks direct playback
+against taking a copy after the common prefix, with maximum absolute
+and relative tolerances of 1e-8 and 1e-7, and requires identical
+tokens in those double-precision checks. The single-precision log
+reports logit disagreements above 0.0005 plus 0.003 times the
+absolute reference value. These numerical checks concern different
+batch shapes, not separate fits.
+
+```sh
+python -I -B pulse_names.py check --device cpu
+python -I -B pulse_names.py check --device cuda
+runs="C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3"
+for v in PW1 PW1R
+do
+  python -I -B pulse_names.py $runs --source $v
+  python -I -B pulse_names_report.py --source $v --export
+done
+python -I -B audit.py PWN
+```
+
+## PWF. How often did the model face two names?
+
+[Definitions](pass_marks_PWF.txt). Count questions for a named
+person or pet when only one named role is known, when several are
+known and the last name given is requested, or when an earlier name
+is needed. A correction makes that role the most recent. Read the
+reference turns to label the counts after training. No name role
+is supplied to the actual network. Here is the full rebuild.
+
+```sh
+python -I -B pulse_frequency.py 1 2 3
+python -I -B pulse_frequency_report.py --export
+python -I -B pulse_frequency_report.py --later --export
+python -I -B audit.py PWF
+```
+
+The ordinary public audit checks the practice fingerprints and
+recounts the held replies. To independently regenerate all 54,000
+practice batches from public code and verify the published counts,
+run `python -I -B pulse_frequency.py 1 2 3 --check`. No weights
+or service account needed. The optional `--later` export above
+uses the revised network's public results.

@@ -1,0 +1,70 @@
+CPX | Does a pulse consult the associations in order?
+2026-12-15 18:40:15 UTC, after CPT and before implementation or observations for this test.
+
+An answer appears later for a question further back in a chain.
+That by itself could be a delay with most of the work already done.
+Here is a prediction about the internal cause. Halfway through a
+two-link answer, changing only the link memory to another world's
+should make the result follow the NEW final assignment but the OLD
+first assignment. On a three-link problem that boundary should
+move. If the question is simply waiting for a readout, an ordered
+effect seems less likely. Success would not prove a unique algorithm.
+
+Use all twelve frozen CP1 networks including both matched GRUs.
+No fitting, revision, added runtime state or external signals.
+Fresh odd-parity identifiers, practice, assists, parameters and
+inputs as in CPT A, now with independent salt 381239. Exactly 96
+two-branch worlds per seed and length 2 and 3. All 8 or 16 variants
+of each, both presentation orders on each world. Only a final colour
+label in practice. Read at steps 5 and 8, a time chosen by us.
+
+In every variant, take another variant as a donor. Flip exactly
+one layer of destinations, independently for each possible layer.
+This changes the right answer. The query and all blanks stay
+identical. At times u=0,1,...,3L-1, exchange only the temporary
+link memories with that donor, then allow ordinary updates to the
+scheduled reading time. Separately exchange just cell voltages.
+u counts updates that have already been made since the end of the
+history. Zero is BEFORE the question tick, one is immediately
+AFTER, three is after two additional blanks, etc. No scored time
+is after the answer. Check that the full swap at every point
+permutes predictions exactly. F G have only nodes. Link exchange
+is identity by construction. Both receive the same practice and
+normal examination. Show direct counts. A wrong third choice
+counts for neither side. No conditioning on ordinary success.
+
+Also repeat the whole exam in C and P with the end-of-history
+temporary link values fixed from before the question onward.
+A link exchange then fixes the donor's values instead. Preserve
+each cell update and voltage sensor. If timing survives this check
+it cannot require continued rewriting of those links as the pulse
+moves. This is a severe intervention, unseen in training.
+Temporary copies, exchanges and clamping are probes only. Compare
+all cases in order, no removal for bad results.
+
+Thresholds for a single family on all seeds in both directions.
+All cut criteria below use proportions of individual answers.
+A2 A3. Ordinary individual accuracy >=90% at the relevant length
+and all variants right in >=60% of worlds at two, >=40% at three.
+The same A conditions are required for the clamped comparisons.
+L2 L3. A for this length. At u=0, for every layer a link switch
+gives >=80% donor answers, node switch gives >=80% original.
+Only C and P have eligible L and later marks.
+S2 S3. L. At every boundary u=3j for 1<=j<L, for every changed
+layer in the first j, link swaps give >=75% original and node
+swaps give >=75% donor. For the remaining layers require >=75%
+donor after swapping links and >=75% original after swapping nodes.
+The first layer means the one addressed by the question, even in
+reverse. Require the smallest later-layer donor rate for link
+swaps >=45 points above the largest earlier-layer rate at each
+boundary. Two independent boundaries must work at length three.
+D. Both S2 and S3. At least 10 percentage points more ordinary
+complete groups than each other family on each length.
+K. Both S2 and S3 in normal and clamped operation. Clamping costs
+<=10 points of individual accuracy at both lengths.
+
+Forecast C passes A2 A3 L2 L3 S2. I think S3 may be too strict
+because the first answer can affect the next association before
+the voltage has settled. Miss S3 D K. F G P no marks. Do not
+grade a fixed family on moving information through absent state.
+No change to CPT, CP1 or any release gate. No new rental.

@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:40:15 UTC • CPX registered before moving the memories mid-answer
+
+[CPT](round2/results/CPT/digest.txt) showed a time difference.
+[CPX](round2/pass_marks_CPX.txt) asks if the contents of the
+links are needed in order. At two and five blank steps exchange
+them with a world differing in exactly one association. Also
+check every intervening step and freeze the wires as a control.
+New problems, all twelve frozen CP1 endpoints. I predict C passes
+A2 A3 L2 L3 S2 but loses the ordered effect on longer chains, no
+marks for the other families. No new fitting or cost.
+
 ## 2026-12-15 18:39:11 UTC • B1f finished, the words at the start matter most to the circuit
 
 [All 48 rows and paired losses](round2/results/B1f/digest.txt)

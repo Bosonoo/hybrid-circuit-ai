@@ -1,0 +1,87 @@
+DPA | Is the missing drawing already present in three familiar memories?
+2026-12-15 20:09:21 UTC, after DPX DPY and the PW1 tests, before any DPA data or scoring.
+A comparison for Claude's issue with never-practised pictures. Diagnostic
+only, no further training, model revision, budget or v1 credit.
+
+Same original DW1 and DW1R circuit and GRU, same PW1 and PW1R
+circuit, fixed-link circuit, GRU and changing-link GRU. Three
+seeds each. PW1R is not yet fitted. Publish the other three first.
+Same exact endpoints, words, synthetic generator, learned output
+clock and character scoring as each study. One network. No new
+task label. Use CPU or local CUDA with double precision on the
+frozen evaluations, do not consult another model, all arms get
+the same inputs. Check direct forward on every unedited question.
+No pilot using trained outputs. Public evidence must reconstruct
+the same histories and all rows. No independence claims for
+repeated contexts on the same eight combinations.
+
+For each of the eight held picture triples (size, shape, heading),
+write H for this target. P is a neighbouring familiar control,
+same size and shape, heading one quarter turn further. For either
+condition the other three pictures at this shape are B (reverse
+the target heading), C (change just size) and D (both). Thus B,
+C, D are ALWAYS familiar. P uses no held combinations at all.
+Every history starts with a different practised shape then one
+of the four picture corrections. Same old picture and same
+non-picture interlude for every matched group. No answer enters
+a later request. Cross the two old and two correction forms with
+two word questions and two immediate request forms, generating
+a new old picture and twelve other messages per combination.
+Use independent draws for each shape. Same introductory facts
+for P as for H. Random seed 388247. Delays zero and twelve.
+128 target histories in each condition, per delay, per model.
+Require the non-picture messages to have no picture references.
+Names and shorter words are from the same closed dictionary.
+
+At the end branch from the same history to request the description,
+a drawing from memory, or an immediate drawing of that same target
+in words. Read all four corrections normally. For words and
+drawing from memory also try the following arithmetic. No target
+state used. For all coordinates B plus C minus D. The held target
+is never in the three source corrections. Try at separate points.
+S. Final complete state after the interlude, before the request.
+M. Only its link part, cells from D. V. Only cells, links from D.
+A. Average B and C complete states, without subtracting D.
+R. Ordinary request on each of the three histories separately,
+then B+C-D on the final drive BEFORE the first answer symbol.
+O. Same arithmetic on all pre-decision output scores.
+No clipping or renormalizing the artificial state. Require finite
+output scores. Report the largest absolute value before/after the
+state addition. A failure may reflect a move out of range.
+These edits are offline investigator help at a known boundary.
+The examiner constructs the specific analogy and knows the target
+factors. The real model never performs the edits. No claim that
+passing means it could infer this operation for itself.
+
+Count only exact whole replies/drawings including termination.
+Classify wrong drawings as some other legal picture of the 64 or
+invalid. Among other legal pictures count isolated changes of
+size, shape or heading. Count the first step right and the right
+length over ALL target recalls. Count how often the exact words
+come with a wrong recall. Separately count cases where B C and D
+are all correct and the target is not. Compare the artificial
+answer against the actual target and also against the ordinary
+model's answer for the actual target. Count rescues and spoils
+without dropping failures. Include all eight per-shape results.
+
+Require both delays on every seed for each arm independently.
+F. Ordinary P words and two P drawings each >=95%, and all three
+   other familiar memories drawn correctly together on >=90% of H.
+W. H described exactly on >=90% and >=10% of all H have the exact
+   words and wrong recalled drawing.
+G. >=75% both ways of drawing H (from memory and named).
+S. F and >=75% of H for both word and drawing using state arithmetic,
+   >=20 points more than averaging on drawing. Require >=75%
+   via state arithmetic on both P replies too.
+M. S and link-only within 5 points of S on both H replies and
+   >=20 points above cell-only on H drawing.
+R and O. F and same >=75% for H and P in both replies at that
+   site, >=10 points more H drawing than ordinary recall. Report
+   the scores even if the control F fails.
+Forecast DW1 C and G F W only. DW1R no marks in C or G because
+of first-step and other errors. PW1 and PW1R C W only, F G P none.
+I expect altering readout alone to offer little rescue, and earlier
+state addition to preserve words more often than motor steps.
+If evidence instead supports reconstruction from known pictures,
+separate which part of the network first permitted it. At most one
+engineering repair. No refit and no release setting chosen here.

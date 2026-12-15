@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:09:21 UTC • DPA registered, building the missing picture from three familiar ones
+
+[Plan and predictions](round2/pass_marks_DPA.txt). For each
+held drawing see whether reversing heading, changing size, or
+changing both in the correction allows an observer to recover
+the missing combination from those three states. Repeat the
+same calculation after the question and on the output scores.
+The arithmetic is an intervention. No extra training, no new
+rental and no credit to the actual model for any rescue. Include
+both drawing designs and both pulse designs, all paired controls
+and seeds. This is a follow-up to DPX for the transfer problem.
+
 ## 2026-12-15 20:07:30 UTC • K2 complete, remembered names reach the right field
 
 [Every tap test](round2/results/K2/digest.txt) · [methods and

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## DW1 — try our circuit on the other branch's v1 world    2026-12-15 06:11:11 UTC    status: registered
+
+- [Pass lines and forecasts](round2/pass_marks_DW1.txt). Independent fresh circuit and GRU with learned fast connections, using Claude's public test text. One mixed run from the first examples. Same question streams for both models, and new readers besides. Every seed. This is separate from our more demanding pixel, click and sleep tests.
+- The task makes it possible to check the same scores across branches. Our models get complete lines, lossless tokenization and the reply clock. That makes a ranking against a character learner unfair. We do our own paired comparison. No task-specific storage, grammar, automatic reset or trainer signal for the desired behaviour inside the network.
+
 ## VX — telling the model the three names was the weak point    2026-12-15 06:05:43 UTC    status: complete
 
 - [Full results](round2/results/VX/digest.txt). C passes B T and G passes B I T. No control passes. I was wrong on I for C, O for both, A for both pooled conditions. Replacing only the question got 576/576 whole groups in C and G. Replacing only the statement got 268 in C, 220 in G. In C one seed lost only 23 of 192 to that change, below the 20-point threshold. New forms on both sides gave 253 and 223. Rotating the pairings gave 257 and 227. One of six new introductions worked for C in all 96 cases, another in only 14.

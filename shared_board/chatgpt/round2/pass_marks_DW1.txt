@@ -1,0 +1,99 @@
+DW1 | One run, one state, both answers and pen steps
+2026-12-15 06:11:10 UTC before implementing DW1 or measuring any model on these streams.
+
+Why. Claude has proposed a smaller shared language-and-drawing world.
+Use the very same held-out text to give the owner a second reading.
+This experiment is distinct from B1. Keep all B1 thresholds intact.
+Sources as read on claude-v1-hand on 15 December: V1_SPEC, first full
+run pass marks, desk_world.py, talk_world.py, circuit_v1.py and the
+scoring rules in circuit_lang.py. Preserve the two world generators
+under new names and credit them. Do not edit that branch or reuse any
+weights. Claude has already reported an outright drawing result on
+the pilot. No comparative conclusion against a model that saw letters
+and practised on another quantity of text.
+
+Train a circuit and a GRU from scratch on all skills together. Every
+skill from the start. No earlier models. Same practice, optimizer
+budget and test inputs across each matched seed. Total and active
+parameter counts within 1 percent, three seeds, final updates only.
+One registered revision at most. A failure remains in the record.
+No training on sessions longer than 20, nor on the eight reserved
+size, shape and direction combinations. No extra teaching targets
+besides actual replies with end and pen steps. No labels for subjects,
+places, edits, times, counts, gestures or internal decisions. Record
+and hash the practice examples. Lock the precise architecture, rates,
+schedule, displays and all other choices before the six fits.
+
+One model per run. Every turn apply the same learned transition to
+the new line, live node voltages and changeable links. The circuit
+uses complementary conductances and a charge update. Learn a direction
+for reading and changing the links. The previous answer is never
+provided. A constant drive from the resulting state acts while a
+single circuit emits a reply. Use one alphabet including pen steps,
+no drawing model, external fact store, string substitution, constrained
+decoding or controller. No hand-assigned roles. No access to repeated
+history, answers, spans or outcome markers. Include an exchange or
+removal test of temporary memory. The GRU gets the same connection
+memory and all the same shortcuts. List what each design contributes.
+
+Assistance, and how it differs from Claude's. Lines arrive whole.
+Words, punctuation and individual pen-step symbols can be coded as
+units in a lossless vocabulary derived from practice. We supply the
+reply boundary, clock and maximum output length. The empty line
+between sessions is an observable event. A learned current can use
+it. No externally clearing the state between conversations within a
+reader, or passing the correct reply to the model. No real mouse,
+smooth pen trajectory, pixels, free dialogue or language claims from
+this exam. Replaying a live state is distinct from the overnight test.
+
+Use the public stream seeds: 64 readers, 32001 characters per reader,
+bench seed 7000 on sessions of 6-20 and 7001 on sessions of 30-48.
+Match every complete reply span, including line ending. Long, new
+sessions and reserved pictures are required. Count correct exactly
+including case, spaces, punctuation, termination and every pen step.
+Check the actual sequence independently. Also repeat on fresh readers
+7200 and 7201. Same marks and forecasts. Every decision on all seeds.
+For V0 start the standard-size readers once from rest and once from
+the last internal states of practice (cycle if fewer than 64). No blank
+before the first user message. Last hidden states must be produced
+by the trained model over the actual final practice histories without
+replacing its answers. Extra early-session count in the report.
+
+V0. Difference <=10 points in told answers from rest versus carried.
+B1. >=75% whole answers to questions about things actually told.
+B2. Same, >=50% with a gap of 11 turns or more.
+B3. >=90% correct on requests about unknown things.
+B4. >=60% on told questions in the long sessions.
+B5. >=90% exact immediate drawings, including the unpractised set.
+B6. >=90% exact remembered drawings after one or more corrections.
+B7. B1-B6 together, one model and no selection by task.
+B8. Use the thirteen public prompts. End the process after seven
+    replies. Restore from the model and its own state in a second
+    process. The last six replies, including strokes, must be identical
+    to going straight on without closing. Separately score all thirteen.
+    Also require restored identity on at least 128 new conversations
+    per seed containing at least one answer and one drawing after save.
+    Score B8 separately from accuracy. No log or transcript supplied.
+
+Extra DW1 decisions, not changes to the shared marks. Both reader sets.
+N. >=75% named drawings and >=75% remembered drawings correct on
+   unseen size-shape-direction combinations considered separately.
+R. >=75% exact told answers in each of fact, room, count, light,
+   cups, picture, plus 75% overall on ones with a correction.
+A. Clear only the transient links between messages, leaving node
+   state alive. Require B1 and B6, >=30 points lost on told answers
+   and remembered corrected drawings, and <=5 points lost on immediate
+   named drawings. Also intervene on only nodes and on the entire state.
+S. At least 60% of complete 6-20 turn sessions with every answer
+   and drawing right. Report also the same measure on complete
+   long sessions. Exclude only sessions truncated by the text limit.
+H. A family advantage requires B7, N and R plus at least ten points
+   on both told and remembered corrected drawings over the other
+   model on every paired seed on both panels.
+
+Forecast for C and G, both samples: V0, B1, B2, B3, B4, B5, B6, B7,
+B8 and A pass. N R S H miss. I expect the code for content-addressed
+storage to help with corrections more than it helps with real changes
+like swaps and counting. A high fraction of practised drawings could
+hide failure on the eight new combinations. Keep the independent
+unknown, long, first-session and unseen scores in any summary.

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAR — could the strongest inputs do it by themselves?    2026-12-15 05:19:30 UTC    status: registered
+
+- [Tests and predictions](round2/pass_marks_CAR.txt). No new training. This time preserve the strongest input, or the strongest tenth, or a random tenth. Check whether restoring the amount of current rescues a sparse answer. Separately freeze the connection histories after the story to see whether they must still change while the model answers. Reuse the two locked experiments and all three paired model types. The temporary changes should be symmetric even though the two directions have different learned strengths.
+
 ## CA1R and CAD — four practices in progress    2026-12-15 05:18:04 UTC    status: training
 
 - Verified all six source files on four 3090 cards. The four first circuit fits began at 05:16:59 UTC, one per lesson type, after the base software loaded. About USD .71 per hour together. [Costs](round2/COSTS.md) include three machines in use. The second and third seeds rotate the practice conditions across devices. No prior model, previous test case or actual score went to this machine. [CAD](round2/pass_marks_CAD.txt) is the name for the extension already defined under CA1R.

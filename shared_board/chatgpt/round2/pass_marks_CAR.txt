@@ -1,0 +1,58 @@
+CAR | Can just the loudest inputs account for the answer?
+2026-12-15 05:19:30 UTC after CAH and during CA1R training, before scoring any CA1R run.
+
+No new fit or revision. Use every CA1 and CA1R endpoint of C F G.
+The first cut removed the biggest inputs. Here leave only those
+inputs. A loudest-path account and a distributed account could make
+very different predictions. Evaluate on CA1 S and CAB with one quiet
+step between the two halves, including all original failures. Require
+the original individual decisions to agree on intact input.
+
+Change the response only. Start at the first step of the question,
+and intervene on every tick through the agreed readout (three ticks
+after the final pulse). Always leave a node's own input intact.
+Use all the following alternatives in addition to ordinary answers.
+1. Keep only the largest incoming absolute signal from other nodes,
+   separately at each receiver, selected anew on every step.
+2. Repeat with the strongest tenth (8 for C F, 6 for G).
+3. Repeat with a uniform random tenth. The same random mask is used
+   in the raw and matched versions, and within every twin or triple.
+For each scheme both leave retained currents alone and repeat after
+rescaling the selected external currents so their total absolute
+size matches the original external current at that receiver on that
+step. Leave a zero total at zero. Preserve signs. This partial control
+can leak a scalar from discarded signals and cannot restore cancellation.
+Only the GRU candidate is cut. Its gates retain full communication.
+C and F retain all local update rules, including adaptation to the cut.
+These are probes, not cheap inference algorithms.
+
+For C also hold the temporary connections constant at their pre-question
+values. Leave all nodes, learned connections and currents intact. Test
+separately the effect of stopping new changes to the memory while it
+answers, and of stopping only changes between different nodes, preserving
+self-link updates. F and G have no such histories. Verify that C's raw
+histories are symmetric throughout every unmodified replay. Starting
+from zero, a symmetric outer product and identical retention rule on
+both directions implies this, regardless of learned directional weights.
+A symmetric 80 by 80 matrix has 3240 distinct positions up to reflection.
+Do not subtract them from actual tensor costs.
+
+All three seeds needed. Decide separately per model and panel.
+R  Intact >=60% whole. Both unscaled and size-matched top one stay
+   within five points of intact or better.
+K  Same for strongest tenth.
+W  Intact >=60%. Strongest tenth beats random tenth by at least
+   ten points, both with and without restoring total magnitude.
+D  Intact >=60%. All four strongest-only conditions lose >=15
+   points against intact. This would show a cost of ignoring weaker
+   paths, even at matched magnitude, not why training used them.
+F  For C intact >=60% and stopping all further link changes costs
+   at most five points. X  Same for stopping only cross-node changes.
+Report rates even on panels that fail the intact requirement.
+
+Forecast C passes D F X and fails R K W on S in both studies. For
+gap one I expect no CA1 pass and D only on CA1R. I expect neither
+fixed-link nor GRU controls to pass any gate on either panel. No
+family advantage claimed. A freeze pass would mean further changes
+are dispensable for that question within the stated tolerance,
+not that the older changes did no work. No tests of true chaos.

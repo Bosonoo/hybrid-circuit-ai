@@ -18,7 +18,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-162 rows including controls, repeats, engineering checks and both rounds.
+164 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -37,7 +37,7 @@ fits, not three independent collections of test questions.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [DPA](round2/pass_marks_DPA.txt) · [PW1R](round2/pass_marks_PW1R.txt).
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [DPA](round2/pass_marks_DPA.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
 
 ### First round with the original speaker
 
@@ -171,6 +171,7 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) ·
 | [Z1b](round2/checks/Z1b/digest.txt#L10) · [plan](round2/pass_marks_Z1.txt) | [Measured two-link use before the new lesson](round2/compose_test.py) | Say and reach /384 | C 0 · 0 · 0<br>G 0 · 0 · 0 | The parent did not already solve it. |
 | [Z1u](round2/results/Z1/digest.txt#L10) · [plan](round2/pass_marks_Z1.txt) | [Disconnected the spelling route](round2/compose_fit.py) · [test](round2/compose_test.py) | Say and reach after correction /384 | C 0 · 0 · 0<br>G 0 · 0 · 0 | Control failed the two-link task. |
 | [Z1Ru](round2/results/Z1R/digest.txt#L10) · [plan](round2/pass_marks_Z1R.txt) | [Repeated the disconnected control](round2/compose_revision.py) · [test](round2/compose_retest.py) | Say and reach after correction /384 | C 0 · 0 · 0<br>G 0 · 0 · 0 | The revision still needed that connection. |
+| [J2b](round2/checks/J2b/digest.txt#L8) · [plan](round2/pass_marks_J2.txt) | [Tested clicks on Z1R before pressure training](round2/contact_test.py) | F click and point pairs | C 0/192 · 0/192 · 0/192<br>G 0/192 · 0/192 · 0/192 | The old hand did not deliver the click. |
 | [JN](round2/checks/JN/digest.txt#L4) · [plan](round2/pass_marks_J2R.txt) | [Checked fresh clicks before learning pressure](round2/pressure_second.py) | Z1R F both /192 | C 0/192 · 0/192 · 0/192<br>G 0/192 · 0/192 · 0/192 | Earlier pointing did not establish clicks. |
 
 ### Final companion tests
@@ -248,13 +249,14 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) ·
 | [DPX](round2/results/DPX/DW1_digest.txt#L9) · [plan](round2/pass_marks_DPX.txt) | [Matched recall with direct requests from one state](round2/world_pictures.py) · [test](round2/world_probes.py) | DW1 new immediate recall /128 | C 61 · 72 · 55<br>G 80 · 58 · 86 | Words could be correct while the pen failed. |
 | [DPY](round2/results/DPY/digest.txt#L258) · [plan](round2/pass_marks_DPY.txt) | [Separated first direction from later steps](round2/world_more.py) | DW1R first alone wrong /1,684 | C 1350 · 0 · 786<br>G 0 · 198 · 392 | The first movement accounted for many errors. |
 | [PW1](round2/results/PW1/digest.txt#L38) · [plan](round2/pass_marks_PW1.txt) | [Replaced the structured memory with pulse links](round2/pulse_world.py) · [test](round2/pulse_world_exam.py) | Held remembered on short reader | C 51/121 · 69/121 · 59/121<br>F 0/121 · 0/121 · 0/121<br>G 0/121 · 0/121 · 0/121<br>P 0/121 · 0/121 · 0/121 | Long conversations remained brittle. |
+| [PW1 third](round2/checks/PW1R/digest.txt#L507) · [plan](round2/pass_marks_PW1R.txt) | [Retested the first pulse model on reader 8100](round2/pulse_local_exam.py) | New pictures from memory | C 51/134 · 81/134 · 78/134<br>F 0/134 · 0/134 · 2/134<br>G 0/134 · 0/134 · 0/134<br>P 0/134 · 0/134 · 0/134 | No model solved the eight held combinations. |
 | [PWa](round2/results/PWa/digest.txt#L5) · [plan](round2/pass_marks_PWa.txt) | [Inspected real voltage steps on held visits](round2/pulse_desk_test.py) | Fresh message agreement | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | The viewer preserved outputs including errors. |
 | [PWE](round2/results/PWE/digest.txt#L8) · [plan](round2/pass_marks_PWE.txt) | [Corrected a drawing and one pet](round2/pulse_edits.py) | A recent, all four /768 | C 27 · 19 · 23<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | The unchanged name was often lost. |
 | [PWX](round2/results/PWX/digest.txt#L12) · [plan](round2/pass_marks_PWX.txt) | [Removed the strongest outgoing path when asked](round2/pulse_select.py) | A, all three updated answers /768 | C 668 · 684 · 747<br>F 0 · 0 · 0<br>G 0 · 0 · 2<br>P 0 · 0 · 0 | Weaker paths together retained many answers. |
 | [PWN](round2/results/PWN/digest.txt#L27) · [plan](round2/pass_marks_PWN.txt) | [Added a second name after the first](round2/pulse_names.py) | Dog first, wording 0, P correct /384 | C 31 · 35 · 44<br>F 6 · 11 · 9<br>G 8 · 11 · 15<br>P 6 · 10 · 8 | Another name disrupted the earlier binding. |
 | [PWF](round2/results/PWF/digest.txt#L15) · [plan](round2/pass_marks_PWF.txt) | [Separated latest from earlier names](round2/pulse_frequency.py) | PW1 reader 7000 earlier /117 | C 7 · 5 · 15<br>F 2 · 3 · 0<br>G 5 · 7 · 4<br>P 6 · 6 · 8 | Overall accuracy hid a recency problem. |
 | [DPXr](round2/results/DPX/DW1R_digest.txt#L9) · [plan](round2/pass_marks_DPX.txt) | [Repeated matched recall on DW1R](round2/world_pictures.py) · [test](round2/world_probes.py) | New immediate recall /128 | C 0 · 127 · 0<br>G 0 · 0 · 64 | Severe variation across seeds persisted. |
-| [PWb](round2/checks/PWb/digest.txt#L5) · [plan](round2/pass_marks_PWb.txt) | [Rebuilt individual currents and replayed PW1](round2/wire_desk_test.py) | Fresh matches | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | The display used the original network outputs. |
+| [PWb base](round2/checks/PWb/digest.txt#L5) · [plan](round2/pass_marks_PWb.txt) | [Rebuilt individual currents and replayed PW1](round2/wire_desk_test.py) | Fresh matches | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | The display used the original network outputs. |
 
 <!-- last line of seed index -->
 

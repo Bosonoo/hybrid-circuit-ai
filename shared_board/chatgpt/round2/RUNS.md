@@ -40,7 +40,7 @@ The early designs have their [own index](../RESULTS.md#first-round-with-the-orig
 | B1, fresh tests and K2 | [Candidate](CANDIDATE.md), [keyboard](LEADS.md#3-what-tapping-means) and [diagnostics](#later-diagnostics) |
 | CA, CP and FP pulse studies, training controls and probes | [Cascade](CASCADE.md), including [the initial-condition repeats](CASCADE.md#cadx-reusing-the-exact-starting-values) |
 | CW1, CW1R and CW1O | [Word model](WORDS.md), then [repeat](#word-repeat) |
-| DW1 and DW1R, DPX and DPY | [Mixed messages](MIXED_WORLD.md) |
+| DW1 and DW1R, DPX, DPY and DPA | [Mixed messages](MIXED_WORLD.md) |
 | PW1, PW1R, probes, demonstrations and BN1 | [Changing links](PULSE_WORLD.md) |
 
 The ledger is a direct extraction from private training receipts.
@@ -258,6 +258,16 @@ python -I -B word_again.py CW1 $all
 python -I -B word_again.py CW1R $all
 python -I -B word_again.py CW1O $all
 ```
+
+### CP1R failed startup
+
+The [first script](https://github.com/Bosonoo/hybrid-circuit-ai/blob/5bbde7a/shared_board/chatgpt/round2/answer_time_fit.py)
+failed before update 1. All four workers attempted to call the
+imported initial-weight factory under the name of a local timer.
+[The change](https://github.com/Bosonoo/hybrid-circuit-ai/commit/3f96c48)
+renames only the timer. The GPU checks, seed schedule, 18,000
+minibatches per run, formulas and all flags stayed
+the same. No checkpoint resulted from the first attempt.
 
 ## Results versus private reproduction
 

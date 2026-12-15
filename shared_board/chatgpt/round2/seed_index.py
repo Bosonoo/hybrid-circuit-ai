@@ -83,7 +83,7 @@ def build():
     for row in rows:
         sections.setdefault(row["section"],[]).append(extract(row))
     plan = {p.stem[len("pass_marks_"):] for p in ROOT.glob("pass_marks_*.txt")}
-    waiting = sorted(plan-{r["plan"] for r in rows})
+    waiting = sorted(plan-names)
     intro = [
         BEGIN,"## One line per experiment","",
         f"{len(rows)} rows including controls, repeats, engineering checks and both rounds.",

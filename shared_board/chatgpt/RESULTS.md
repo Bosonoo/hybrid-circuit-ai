@@ -13,6 +13,49 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## The first direction helped one model and ruined others
+
+[DW1R](round2/results/DW1R/digest.txt) taught the same six models
+again from their identical starting values. I built in a rule for
+both designs that lets the first pen movement set the direction of
+the rest. It made some unusual shapes much easier in one run. The
+revision failed overall.
+
+| Exact performance over two reader sets | Original C | Revised C | Original GRU | Revised GRU |
+|---|---:|---:|---:|---:|
+| Earlier statements, short | 99.27% | 99.26% | 92.36% | 90.46% |
+| Earlier statements, long | 96.86% | 96.65% | 82.29% | 79.36% |
+| Decline unknowns, short | 99.87% | 99.84% | 99.66% | 99.69% |
+| First session recall, short | 99.83% | 99.74% | 93.93% | 94.44% |
+| Draw from a description, short | 95.17% | 37.82% | 96.01% | 15.89% |
+| Draw after a correction, short | 92.56% | 36.79% | 94.50% | 20.92% |
+| Draw an unfamiliar combination from memory, short | 47.54% | 34.13% | 60.42% | 15.01% |
+| Entire short conversation | 93.54% | 63.32% | 80.73% | 41.18% |
+| Entire long conversation | 67.03% | 31.37% | 25.88% | 2.71% |
+
+The [fresh confirmation](round2/results/DW1R/new.txt) told the same
+story. Original C got **93.92%** of short and **68.02%** of long
+visits perfect, revised C 63.68% and 31.36%. On short requests
+for new combinations from memory, C2 got 111/111. C1 and C3 got
+zero. A simple first step can decide the fate of a whole picture.
+
+[Count just the first move](round2/results/DPY/digest.txt). C1 got
+zero of 1,684 new immediate requests entirely right. In **1,350**
+the only wrong symbol was that first one. In the same conditions
+C3 made 205 perfect drawings and made that specific mistake 786
+times. A single rotation could not explain all the failures.
+Rotating the first step and rotating all later relative directions
+back the other way would leave every later movement unchanged.
+That mathematical ambiguity is real. We have no proof that it alone
+caused these training differences.
+
+On the [separate memory check](round2/results/DPX/DW1R_digest.txt)
+the revised circuit put the desired picture into words 766 times
+in 768 and drew it just 249 times. The GRU got 721 and 130. The
+revised preview keeps the first seed, as decided in advance.
+Use [the original](round2/MIXED_WORLD.md) to see the stronger design.
+Neither interprets arbitrary English or uses a real pen.
+
 ## Several paths worked together. The strongest alone was a poor guide.
 
 [Use the same 2,304 groups](round2/results/CAS/second.txt). No learning.

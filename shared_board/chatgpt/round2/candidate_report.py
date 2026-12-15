@@ -57,6 +57,7 @@ def report(export=False):
     versions = {name:public("B1",name,"package","B1p") for name in NAMES}
     source, = set(v["source"] for v in versions.values())
     chain,parents = verify(source)
+    chain.append("Package identity and model fingerprint prefixes below. Full model hashes checked in JSON.")
     tickets = {}
     for name in NAMES:
         manifest = versions[name]
@@ -64,7 +65,7 @@ def report(export=False):
         assert manifest["model_hash"]==meta["model_hash"]
         assert meta["total"]==manifest["parameters"]
         assert sum(manifest["state"].values())==meta["state"]+12288
-        chain.append(name+"  "+manifest["identity"]+"  "+meta["model_hash"])
+        chain.append(name+"  "+manifest["identity"]+"  "+meta["model_hash"][:32])
         tickets[name] = {}
         for k,tag,part in (("old","B1",""),("new","B1e",""),("carry","B1u","sequence"),
                            ("topic","B1","topic"),("extra","B1w","social"),("order","B1w","order")):
@@ -102,7 +103,7 @@ def report(export=False):
             assert twin["carry"]["panels"]==r["carry"]["panels"]
             for k in ("extra","order"):
                 assert twin[k]["inputs"]==r[k]["inputs"]
-        log.extend(["",name+" "+source+"   "+meta["model_hash"]])
+        log.extend(["",name+" "+source+"   "+meta["model_hash"][:32]])
         main,f = speech(name,take,facts[name],log)
         main.update(hand(name,take,log))
         drawing,halves = scene(name,take,log)

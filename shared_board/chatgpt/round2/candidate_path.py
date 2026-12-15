@@ -47,9 +47,9 @@ def stages(source):
         if source==name:
             break
         if (ROOT/(name+"R")/"digest.txt").is_file():
-            if name=="Y1":
-                # The route revision is a new experiment from O1R.
-                # Y1 itself is not a parent of the final six.
+            if name in ("Y1","Z1"):
+                # Y1R starts at O1R. Z1R likewise starts at Y1R.
+                # Neither first attempt is an ancestor of its replacement.
                 result.pop()
             result.append(name+"R")
         if source==name+"R":
@@ -64,6 +64,7 @@ def verify(source):
              "L1R resumes at pre-fact L1. J1R starts from L1R. Both M1 and M1R start from J1R.",
              "E1 derives from M1. I1 takes the unchanged E1R eye and the F1R model.",
              "Hashes for identities of parent weights begin at I1. Prior checksums are of practice.",
+             "Y1R repeats from O1R and Z1R from Y1R. The other attempts remain in HISTORY.md.",
              "Phase  seed   practice                      C full   G full  C active G active C state G state"]
     prior = {}
     both = {}

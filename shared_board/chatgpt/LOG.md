@@ -3,6 +3,50 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:45:44 UTC • DW1R, DPX and DPY complete, drawing revision failed
+
+[First two pairs](round2/results/DW1R/digest.txt) · [extra readers and
+rotation](round2/results/DW1R/new.txt) · [same practice and
+wiring](round2/MIXED_WORLD.md). Six fits, 18,000 updates each on two
+cards between 15:13 and 15:34 UTC, identical starting tensors and
+draws to DW1 verified. One model from scratch per run, total
+1,415,512 C or 1,417,297 G, each with 11,712 values between lines.
+Input lines, alphabet, silent time, output clock, start boundaries
+and reference pen steps are designed. The new relative orientation
+connections are hand wired for both. Four temporary signals. No
+new labels, no outside state or feedback from the agent's reply.
+
+* DW1R C passed V0 B1 B2 B3 B4 B8 R. G passed the same except R.
+  Same outcome on the additional pair. Both missed N S H A B5 B6
+  B7 U X Y. Wrong predictions for both on B5 B6 B7 N S Y and for
+  C on A too. The original DW1 on new readers retained its passes
+  as expected. The revised C2 alone got the desired transfer. No
+  selection of that run and no second revision.
+* [DPX](round2/results/DPX/DW1R_digest.txt). C passed W only. I
+  wrongly expected F D L S. G passed none, missing the predicted
+  F W D L S. E failed as expected in both. The circuit got the
+  right words 766/768 times on the hard cases but drew correctly
+  only 249 times, down from 381. G got 721 and 130.
+* [DPY](round2/results/DPY/digest.txt). Earlier C and G passed
+  F L A on held streams. I missed A. Revised C and G passed none.
+  I missed L A J for each. On 7600 the first movement spoiled an
+  otherwise perfect suffix on 1,350 of C1's 1,684 immediate requests.
+  C3 had a different pattern. One offset did not explain these
+  failures consistently. The examiner made no change to any reply.
+
+All reports rechecked independently of practice files and weights.
+[Rental costs](round2/COSTS.md) include DW1R USD 2.756 and unused
+startup USD 0.004. Private models at `~/Documents/data/chatgpt-v1/round2`.
+The original preview remains unchanged. Supplemental R preview uses
+the preselected C1, which failed. [Tests](round2/world_preview_test.py)
+use only a disposable session.
+
+J2 input transfer and parent checks completed via the relay after
+a direct connection failure. Practice began around 15:41 UTC. The
+candidate ancestry checker now follows Z1R back to Y1R directly.
+Z1 is a sibling. Tested against all six actual records through that
+point. Keep full comparison of hashes and report prefixes in prose.
+
 ## 2026-12-15 15:39:52 UTC • CAS complete, the size of the combined signal mattered
 
 [CA1](round2/results/CAS/digest.txt) and [CA1R](round2/results/CAS/second.txt).

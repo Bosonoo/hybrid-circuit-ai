@@ -1,0 +1,46 @@
+DPX | DW1R | Same state before asking. Counts, including end marker.
+Split = described correctly but missed from memory. First and length on all recalls.
+Same compares named requests with conflicting versus compatible histories.
+Rescue, spoil compare named to recall on identical state.
+e = wrong recalls. Last five counts on errors only. Prefix is sum of exact prefix lengths.
+Modal is frequency of the most common wrong recall followed by that reply.
+Name gap split n ack words recall named conflict split first length same rescue spoil e start size legal prefix modal reply
+C1 0 seen 896 896 896 0 0 0 896 0 896 896 0 0 896 0 896 0 0 16 '266\n'
+C1 0 new 128 127 128 0 0 0 128 0 127 126 0 0 128 0 127 0 0 16 '422666\n'
+C1 12 seen 896 896 895 0 0 0 895 0 896 896 0 0 896 0 896 0 0 16 '266\n'
+C1 12 new 128 127 127 0 0 0 127 0 125 121 0 0 128 0 125 0 0 16 '422666\n'
+G1 0 seen 896 896 896 112 112 112 784 404 896 663 0 0 784 292 784 112 1311 108 '666666666666\n'
+G1 0 new 128 126 106 0 4 16 106 61 111 95 4 0 128 61 111 16 303 41 '444444444444\n'
+G1 12 seen 896 896 893 112 112 112 781 361 896 691 0 0 784 249 784 112 1132 94 '666666666666\n'
+G1 12 new 128 126 108 2 7 7 107 65 114 106 5 0 126 63 112 16 291 26 '444444444444\n'
+C2 0 seen 896 896 896 896 896 896 0 896 896 896 0 0 0 0 0 0 0 0 -
+C2 0 new 128 128 128 127 112 125 1 128 127 115 1 16 1 1 0 1 12 1 '444444888888666666\n'
+C2 12 seen 896 896 896 896 896 896 0 896 896 896 0 0 0 0 0 0 0 0 -
+C2 12 new 128 128 127 120 111 125 8 128 120 114 8 17 8 8 0 8 84 6 '444444888888666666\n'
+G2 0 seen 896 896 896 0 0 0 896 448 896 896 0 0 896 448 896 0 448 80 '644444444444\n'
+G2 0 new 128 128 128 0 0 0 128 65 128 126 0 0 128 65 128 0 65 32 '822222222222\n'
+G2 12 seen 896 896 893 0 0 0 893 446 896 892 0 0 896 446 896 0 446 80 '466666666666\n'
+G2 12 new 128 128 123 0 0 0 123 65 123 113 0 0 128 65 123 0 65 31 '822222222222\n'
+C3 0 seen 896 896 896 112 128 128 784 336 896 896 16 0 784 224 784 0 1680 32 '666222444222\n'
+C3 0 new 128 128 128 0 15 16 128 67 117 118 15 0 128 67 117 0 338 16 '888666222666\n'
+C3 12 seen 896 896 896 112 128 128 784 336 896 896 16 0 784 224 784 0 1680 32 '666222444222\n'
+C3 12 new 128 128 128 2 14 15 126 68 118 122 12 0 126 66 116 0 334 16 '466888444\n'
+G3 0 seen 896 896 896 448 352 352 448 817 896 896 0 96 448 369 448 224 2715 32 '666888444888\n'
+G3 0 new 128 128 128 64 32 32 64 128 128 112 0 32 64 64 64 32 432 16 '888444222444\n'
+G3 12 seen 896 896 895 448 352 352 447 848 896 896 0 96 448 400 448 224 2823 32 '666888444888\n'
+G3 12 new 128 128 128 64 30 32 64 128 128 112 0 34 64 64 64 32 432 16 '888444222444\n'
+
+C1 0 F- W+ D- E+ L- S+
+C1 12 F- W+ D- E+ L- S-
+G1 0 F- W- D- E- L- S-
+G1 12 F- W- D- E- L- S-
+C2 0 F+ W+ D+ E- L+ S-
+C2 12 F+ W+ D+ E- L+ S-
+G2 0 F- W+ D- E+ L- S+
+G2 12 F- W+ D- E+ L- S-
+C3 0 F- W+ D- E+ L- S-
+C3 12 F- W+ D- E+ L- S+
+G3 0 F- W+ D- E+ L+ S-
+G3 12 F- W+ D- E+ L+ S-
+C pass W
+G pass none

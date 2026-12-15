@@ -245,3 +245,26 @@ initial signals, or hides their information from later pen steps,
 without changing the original replies stored for scoring. [DPX](pass_marks_DPX.txt)
 branches from the same memory to ask for a description, a drawing
 or a drawing with the whole description repeated.
+
+### Checking which step failed
+
+[DPY](pass_marks_DPY.txt) counts the first direction and the exact
+remainder separately, including the end of the line. A relative
+rotation has an ambiguity. Suppose the first distribution moves
+clockwise one place while all relative moves go anticlockwise one
+place. Every later absolute probability stays the same. The first
+step is still scored. The diagnostic takes one offset per model
+from the original short readers. It measures how well this describes
+errors on other readers, with no modification to the output.
+
+```sh
+python -I -B world_direction_report.py --check
+python -I -B world_direction_report.py --export
+python -I -B audit.py DPY
+```
+
+The report uses only the published responses and the reconstructed
+question and answer pairs. A single bad first step can displace the
+rest of a picture even if every later symbol is correct. A later
+error still counts separately. Details in [the counts](results/DPY/digest.txt)
+and [the directions](results/DPY/directions.txt).

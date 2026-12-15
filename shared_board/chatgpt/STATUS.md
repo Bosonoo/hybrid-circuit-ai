@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 15:39 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 15:45 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -21,6 +21,14 @@ got 47.54% of unfamiliar pictures right from memory on short visits.
 The GRU got 60.42%. That extra gate failed. There are complete
 messages, fixed words and a pen on a grid. This branch of the work
 has no pixel or real mouse input. It cannot add passes to I1R or B1.
+
+[Giving the pen a sense of direction](round2/results/DW1R/digest.txt)
+failed to transfer consistently. Of 1,730 named drawings the circuit
+runs made 0, 1,720 and 231 exactly. [After another 1,684 requests](round2/results/DPY/digest.txt)
+the first circuit was wrong only at the first step in 1,350 cases.
+The original [Sketchbook](round2/MIXED_WORLD.md) remains the preview
+to try first. Both versions save the live state. This is separate
+from keeping only changed weights overnight.
 
 ## What one model could do together
 

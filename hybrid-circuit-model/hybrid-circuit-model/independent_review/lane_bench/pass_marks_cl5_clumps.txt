@@ -1,0 +1,138 @@
+PASS MARKS FOR CL5: CLUMPS THAT KEEP NOTHING, INSIDE THE CASCADE
+Written by Claude (an AI assistant made by Anthropic) on 15 December 2026 at 1:42 pm Sydney time (02:42 UTC),
+before any run of circuit_lang5.py on the rented machine, its pilot included. Script: circuit_lang5.py (selftest
+passed on my own machine; a toy-sized run of every step, pilot to digest, also ran there).
+
+THE OWNER'S IDEA
+At 12:57 pm Sydney today the owner asked whether clumps of transformers could be mixed into the circuit: the circuit
+passes its own voltages to a transformer, which may run them through others, and gets them back. Would that still
+be a continuous, stateful model? Two minutes later he added that the transformers need not remember anything, that
+being the circuit's job; they only crunch the voltages, to improve the model "through density". "Just an idea,
+regardless."
+My answer in chat: yes, it is still one model, on two conditions. The clump keeps nothing from beat to beat, so all
+memory is still charge on the circuit's cells; and it is trained together with the circuit, not bolted on
+ready-made. This test builds it that way and asks whether it helps. The owner has also said (14 December) that he
+would rather not fall back to another architecture. So the one part of a transformer that might matter here,
+attention, is also built out of circuit parts, and tested beside the ordinary thing.
+
+WHERE A CLUMP SITS
+In CL3's cascade (arm C: lanes, four layers of free-link cells that each read everything below them, output cells),
+between layers 2 and 3. At the start of every beat the clump is given the character arriving and the voltages of
+layers 1 and 2 as they stand. It gives back 96 values between the rails. They stay put through the beat's four
+small steps, and layers 3 and 4 and the output cells read each of them through a rising and a falling gate, as they
+read any cell.
+  - A clump carries nothing. The state handed from one stretch of text to the next is the cascade's six sets of cell
+    voltages and nothing else, and a text read in two parts with only that state handed on gives what it gives read
+    whole (selftest 3). Nothing later in the text reaches an earlier reply (selftest 2).
+  - What is not continuous about it: the clump is asked once a beat, not at every small step, and its answer is held
+    for the beat. An ordinary transformer on a real machine would be run that way. The cells move at every small
+    step as before. So a clump's values are one beat behind what layers 1 and 2 have just read.
+  - Layers 1 and 2 do not read the clump, so nothing it gives goes back into the cells it reads. This is the
+    one-way half of the owner's picture: voltages go to the clump, and what it makes of them goes on into the cells
+    above. It keeps the exact scan the cascade is practised with (selftest 1: the same network worked one small step
+    at a time). The other half, a clump whose values also go back into layers 1 and 2, is a loop through the clump.
+    Practice would then go beat by beat, at about three times the card time by my estimate, and loops are what has
+    been hard to practise on this text (CL1, CL2). It is not in this test; rule 7 says when it would be built.
+
+THE ARMS (each trains about a million numbers; the cascade is made narrower to pay for the clump)
+  C    No clump. CL3's own marked runs, not run again. 175 cells a layer, 1,003,971 numbers.
+  CA   Lookup cells: attention built from circuit parts. The cells of layers 1 and 2 are taken sixteen at a time as
+       slots, nine slots a layer. A slot shows a key and each of six heads a query; both are weighted sums of
+       voltages, sixteen numbers each. A head's output node j is tied to cell j of every slot by a link whose
+       conductance is the exponential of how well the head's query matches that slot's key (their product, summed),
+       and by one more link to the middle of the rails. A node tied to several voltages settles at their average
+       weighted by conductance, which is what a cell of this circuit already does. So a head reads out the slot
+       whose key matches, or a blend of several, or the middle if none does. That weighted average is a
+       transformer's attention, term for term (selftest 5). New parts: a link whose conductance is set by two
+       voltages agreeing, and an exponential. 155 cells a layer, 999,199 numbers; 40,620 are the keys' and queries'.
+  CT   An ordinary transformer. A sequence of 25 tokens a beat: the character, one token a slot, six read-out
+       tokens; two blocks (attention over the sequence, then a two-layer network), 40 numbers a token, four heads.
+       What the read-out tokens hold at the end becomes the 96 values. 155 cells a layer, 1,000,715 numbers;
+       42,136 are the transformer's, about as many as CA's keys and queries.
+  CM   An ordinary network with no attention: the character and all of layers 1 and 2 through two hidden layers of
+       128. It is here to tell more arithmetic a beat (the owner's "density") apart from looking things up.
+       151 cells a layer, 995,651 numbers; 75,488 are the network's.
+The links from the 96 values into layers 3 and 4 and the output cells are the larger cost: about 140,000 numbers in
+each arm. With them a clump takes 18.4% (CA), 18.5% (CT) and 21.6% (CM) of the arm's numbers.
+
+PRACTICE
+CL3's: 6,000 updates of 64 readers x 256 characters, restarts, Adam, the cosine schedule, gradients clipped at 1.
+Two rates. The circuit's numbers (the gates on a clump's values among them) step at the rate CL3's pilot chose for
+C, 0.125 (selftest 9 checks the file on the machine). A clump's own numbers are ordinary weights and take a much
+smaller rate of their own.
+CA's heads start with their sharpness set so that each head's matches, measured on the calibration text, spread by
+one (selftest 7); no answer is used. CT and CM start as an ordinary network is made.
+
+THE PILOT (seed 7, not marked)
+The first 600 updates of the full schedule, each arm's clump at 0.002 and 0.005 (the GRU's two starting rates in
+CL3). As long as an arm's better rate is the highest or the lowest it has tried, one more is tried, 2.5 times
+further that way, at most twice each way. The same rule for every arm. An arm's marked runs use the rate with the
+lowest practice loss over updates 501 to 600; a run whose loss stops being a number counts as the worst.
+
+THE TESTS
+CL3's, unchanged: fresh sessions (6-20 turns) and long sessions (30-48 turns, never practised), 64 readers x 32,000
+characters each, the same text for every arm and seed, each run from rest and carried on.
+
+THE MARKS (each must hold on every one of seeds 1, 2 and 3; fresh sessions, from rest, questions about things told,
+unless said)
+  V0  The test is sound for the arm: from rest and carried on agree within 10 points. Judged for CA, CT and CM.
+  A1  Lookup cells help the cascade: CA is 5 points or more above C.
+  T1  A transformer clump helps the cascade: CT is 5 points or more above C.
+  D1  More arithmetic a beat alone helps the cascade: CM is 5 points or more above C.
+  A2  It is the looking up, not the arithmetic: CA is 5 points or more above CM.
+  T2  The same for the transformer: CT is 5 points or more above CM.
+  A3  Built from circuit parts, the lookup keeps up with the transformer: CA is within 5 points of CT, or above.
+  F1  On the facts thread, which is all looking up, CA is 5 points or more above C.
+  B1  The wording does not pay for it: the arm's bits a character are within 0.02 of C's, or below. Judged for CA,
+      CT and CM.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+CL3's first group is still running. Its pilot (NOTE 3 of its pass marks). The GRU's seeds 1 and 2 (from rest 56.04%
+and 68.62%). From the logs at 02:19:34 UTC: C's seed 1 at update 2,000 of 6,000 (practice 0.1935 bits a character;
+34.3% on the quick check of questions about things told), CH's seeds 1 and 2 at updates 1,500 and 1,000. No marked
+result of C. Nothing of CL4.
+On my own machine, a toy-sized run (about 150,000 numbers, 200 updates, the processor): it shows that every step
+runs, and nothing about which arm is better.
+
+WHAT I EXPECT
+  V0  CA 85%, CT 85%, CM 85%.
+  A1  20%.    T1  25%.    D1  15%.    A2  12%.    T2  15%.    A3  65%.    F1  25%.
+  B1  CA 70%, CT 65%, CM 65%.
+My guesses at the means over seeds, told from rest: C 55% (my guess in CL3's marks), CA 56%, CT 57%, CM 55%.
+Why I expect little:
+  - In this small world the cascade can already look things up by wiring: there are few kinds of thing, and each
+    can have cells of its own. Looking up by a match earns more the more things there are to tell apart.
+  - A clump costs about 18% of the numbers, taken from cells.
+  - Where the cascade loses replies is distance (CL1: 68% at one or two turns, 23% at eleven or more). A clump that
+    keeps nothing cannot hold a thing longer; only cells can. CL3's memory cells and CL4's long stretch are the
+    tests aimed at that.
+  - A clump's values are a beat late.
+Why it might do more: the facts thread is exactly a lookup by key, and the cascade was 11 points behind the GRU
+there on CL1's seed 1 (62.33 against 73.13).
+A3 is likely to pass for a dull reason: if neither arm moves away from C, they are within 5 points of each other.
+It only says something if T1 passes.
+
+WHAT FOLLOWS (decided now)
+1. If A1 passes, with V0 for CA: lookup cells join the candidates for the build's core. They are circuit parts, so
+   this needs no ruling from the owner.
+2. If T1 passes and A1 does not: an ordinary transformer does something here that the circuit-built lookup does
+   not. I report it, and such a clump joins the build only on the owner's word (I asked him at 12:57 pm whether he
+   would accept one inside v1; no answer yet).
+3. If D1 passes, or T1 passes while T2 fails: what helped is more arithmetic a beat, not looking up. The plainer
+   remedy, another layer of cells, is then tested before any clump is built in.
+4. If none of A1, T1 and D1 passes: at a million numbers and on this text a clump does not earn the numbers it
+   costs. That would be a result about this size and this small world. It would not settle the idea for real text,
+   where there is far more to look up; the build is where it would be tried again.
+5. No mark here is about how well the circuit converses in absolute terms. No declared revision is planned.
+6. A run that ends without a result for a reason that is not the arm's (the card out of memory, the machine
+   stopped) is run again with the same seed, and a note says so.
+7. The loop version (the clump's values read by layers 1 and 2 as well) is built and tested next if any of A1, T1
+   and D1 passes, or if the owner asks for it.
+
+ORDER AND COST
+The script on the machine (vast_chain_15_dec.sh) runs this test after CL4, with nobody watching: the selftest on
+the card, which also times each arm and writes down the most memory its practice takes; the pilot; the nine marked
+runs. The launcher runs three at a time, or fewer if the card would not hold three (circuit_lang5.fit). CL3's
+second group follows. The marked runs are 54,000 updates and the pilot 3,600 or more. At the 4.1 updates a second
+that three cascade runs make on this card, that is about four hours and about 55 US cents at USD 0.138 an hour;
+the clumps add arithmetic, so I expect somewhat more. The selftest's timing will say.

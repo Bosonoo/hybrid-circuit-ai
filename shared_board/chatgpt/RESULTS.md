@@ -19,7 +19,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-185 rows including controls, repeats, engineering checks and both rounds.
+190 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -43,7 +43,7 @@ archive rows read their linked JSON directly.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [PVS](round2/pass_marks_PVS.txt).
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt).
 
 ### First round with the original speaker
 
@@ -284,8 +284,26 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) ·
 | [PWb](round2/results/PWb/digest.txt#L17) · [plan](round2/pass_marks_PWb.txt) | [Rebuilt individual currents and replayed PW1R](round2/wire_desk_test.py) | Fresh matches | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | Tracing the signals left every recorded answer unchanged. |
 | [DPA PW1R](round2/results/DPA/second.txt#L7) · [plan](round2/pass_marks_DPA.txt) | [Matched words and remembered steps in PW1R](round2/picture_compare.py) · [test](round2/picture_compare_report.py) | Held drawings after 12 turns /128 | C 92 · 48 · 52<br>F 0 · 0 · 2<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Words were stronger than drawing. Missed the description mark at the longer delay. |
 | [DPT PW1R](round2/results/DPT/second.txt#L10) · [plan](round2/pass_marks_DPT.txt) | [Located the first wrong step in PW1R](round2/first_error.py) | First error at a turn or end after 12 messages /128 | C 31 · 80 · 69<br>F 32 · 65 · 15<br>G 7 · 10 · 112<br>P 17 · 4 · 12 | 347 of 366 first recall errors were at a turn or stop across delays. |
+| [PWN revised](round2/results/PWN/second.txt#L27) · [plan](round2/pass_marks_PWN.txt) | [Retested the first name on PW1R](round2/pulse_names.py) | Dog first, wording 0, P correct /384 | C 136 · 34 · 37<br>F 6 · 11 · 9<br>G 8 · 11 · 15<br>P 4 · 0 · 7 | The first name fell from 4,608/4,608 alone to 654 once the second arrived. |
+| [PVS](round2/results/PVS/digest.txt#L6) · [plan](round2/pass_marks_PVS.txt) | [Compare copied and full picture questions](round2/replay_scores.py) · [test](round2/replay_scores_report.py) | Batches above tolerance /64 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 17 · 0 | P2 missed this check without changing any drawn answer. |
+| [PVS edits](round2/results/PVS/digest.txt#L6) · [plan](round2/pass_marks_PVS.txt) | [Compare the 24-turn name questions](round2/replay_scores.py) · [test](round2/replay_scores_report.py) | Batches above tolerance /3 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | All matched at the registered tolerance. |
+| [PVS names](round2/results/PVS/digest.txt#L6) · [plan](round2/pass_marks_PVS.txt) | [Compare two-pet questions in double precision](round2/replay_scores.py) · [test](round2/replay_scores_report.py) | Batches above tolerance /6 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | All double precision checks passed. |
+| [PVS single](round2/results/PVS/digest.txt#L6) · [plan](round2/pass_marks_PVS.txt) | [Repeat the two-pet check in single precision](round2/replay_scores.py) · [test](round2/replay_scores_report.py) | Changed replies /288 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 37 · 0 | P2 disagreed on 37. This was the auxiliary precision. |
 
 <!-- last line of seed index -->
+
+## A second named pet changed the answer
+
+[Matched histories](round2/PULSE_WORLD.md#which-name-can-still-be-read)
+· [Every seed and condition](round2/results/PWN/second.txt).
+The revised circuit remembered the first name in all 4,608 cases
+after a picture and greeting, but only 654 after hearing a second
+name. Correct the second and the first drops to 122. Correct the
+first instead and it rises to 4,496. No PWN mark passed. The
+[replay check](round2/results/PVS/digest.txt) passed in C, F and G.
+One changing-link GRU still failed. The bad scores did not change
+any picture choice, though its separate single precision check
+changed 37/288 name answers.
 
 ## What a change at each end of a wire did
 

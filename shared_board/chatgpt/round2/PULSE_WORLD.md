@@ -254,11 +254,11 @@ each applicable pair. Short visits are 6–20 turns. Long ones have
 | Unseen picture named, short | 58.88 | 55.90 | 47.87 | 52.86 | 38.42 |
 | Unseen picture from memory, short | 51.60 | 51.08 | 0.17 | 0 | 0 |
 
-C is the circuit with changing wires. Columns F, G and P are
-PW1R's fixed circuit, ordinary GRU and GRU, trained on the same
-examples. The last has
-the same changing-link state budget. *P is diagnostic, because
-of the [failed P2 replay](#pvr-the-two-stopped-pw1r-reads).
+C is the circuit with changing wires. F is the fixed circuit and
+G is the ordinary GRU. P is the GRU with the same temporary state
+budget as C. All three controls used PW1R's practice examples.
+Treat P* as diagnostic because of the [failed training replay](#pvr-the-two-stopped-pw1r-reads)
+and [copied-state check](#pvs-questions-from-a-copied-state) on P2.
 F and G are independently checked. Unseen here means one of
 eight combinations of things seen separately. The question
 mixture varies between short and long tests.
@@ -390,6 +390,17 @@ state comparison in PVR and these presentation comparisons test
 different things. Failing either remains visible, even if the
 answers agree for a particular question.
 
+[Results](results/PVS/digest.txt). C, F and G passed every check
+on every seed. P2 failed A on 17/64 batches. Reading the history
+again changed 32,124 of 34,867,200 scores beyond tolerance, with
+maximum difference 0.0002139589. No best token or decoded answer
+changed. We reproduced all seven earlier completed records and the
+first stop at 3,664/544,800 scores over tolerance. E and N passed
+on every model. I wrongly expected E to fail on P with changed
+answers. On the separate single precision N check, P2 changed 254
+best tokens and 37/288 whole answers. The double precision comparison
+for N was clean. This does not repair the failed training check.
+
 ## PWE. What did a connection remember?
 
 [Pass marks](pass_marks_PWE.txt). Start with a dog, a cat and a
@@ -518,6 +529,37 @@ do
 done
 python -I -B audit.py PWN
 ```
+
+### Which name can still be read?
+
+[PW1R counts and wording breakdown](results/PWN/second.txt).
+Here each column counts individual exact answers across both pet
+orders, both ways of asking and three training seeds. The last
+column requires **both** questions right in **both** versions of
+the story. An unknown second pet requires the exact refusal.
+
+| What happened after giving the first name | First /4,608 | Second /4,608 | Both stories /2,304 |
+|---|---:|---:|---:|
+| Nothing | 4,608 | 3,927 | 1,912 |
+| A greeting | 4,608 | 3,920 | 1,909 |
+| Two greetings | 4,608 | 3,919 | 1,911 |
+| A picture and a greeting | 4,608 | 3,905 | 1,900 |
+| Second pet named | 654 | 3,640 | 53 |
+| Second named, then a greeting | 637 | 3,632 | 54 |
+| Second named, then corrected | 122 | 4,491 | 4 |
+| Second named, then the first corrected | 4,496 | 180 | 46 |
+
+The first name survived all the neutral turns. Giving the second
+pet a name was enough to cause most of the failures. Correcting
+just one pet swung the answers towards whichever had changed last.
+The fixed circuit, ordinary GRU and diagnostic changing-link GRU
+got 121, 113 and 68 first names right after the second was named.
+They were already weak on a single name. No family passed a PWN
+mark. I predicted A and F for C. In seed 1, dog first, wording 0,
+only 57/384 unknown cats got the correct refusal in S. A therefore
+failed and F requires A. Hand edits to recover an earlier answer
+also missed. These scores show what the circuit can retrieve.
+A hidden copy could still exist somewhere in its state.
 
 ## PWF. How often did the model face two names?
 

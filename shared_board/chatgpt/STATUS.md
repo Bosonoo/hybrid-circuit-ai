@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 21:39 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 21:45 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -95,7 +95,9 @@ alone would have missed that failure.
 circuits with and without local write control. All 1,867 replies per
 seed matched between CPU and GPU. One GRU with temporary links (PW1R
 P2) failed both training-state checks and changed 17 replies between
-devices. Keep its scores separate as diagnostics.
+devices. [Replaying the questions](round2/results/PVS/digest.txt)
+also changed 37/288 answers on a separate single precision check
+of that GRU. Keep its scores separate as diagnostics.
 
 ## Final companion exam
 

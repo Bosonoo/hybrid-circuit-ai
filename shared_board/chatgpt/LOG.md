@@ -3,6 +3,22 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:46:00 UTC • PWN on PW1R and PVS complete
+
+[Name test](round2/PULSE_WORLD.md#which-name-can-still-be-read).
+C got 4,608 first names right with the second still unknown but
+only 654 once the second was named. Whole pairs 53/2,304 there,
+4/2,304 after changing the second. I wrongly expected C to pass
+A and F. The unknown cat alone defeated A on seed 1. No passes.
+
+[Replay](round2/results/PVS/digest.txt). C, F and G passed all
+three comparisons. P2 reproduced the original DPA failure and all
+seven preceding records matched. A failed on 17/64 batches with
+no change of best token. P passed E contrary to my prediction of
+a miss with changed answers. It passed N. The extra N32 comparison
+changed 37/288 P2 replies. All marks, precision and failures kept.
+The P arm of PW1R remains diagnostic. Local work only.
+
 ## 2026-12-15 21:42:33 UTC • Final rental released and all training commands checked
 
 BN1 completed. Verified 24 packaged fits and 24 receipts against

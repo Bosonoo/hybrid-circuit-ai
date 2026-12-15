@@ -288,9 +288,11 @@ Script and flags are the following two columns.
   groups start from the original untrained PW1 tensors.
 
 PW1R has [two stopped reads and one failed control](PULSE_WORLD.md#pvr-the-two-stopped-pw1r-reads).
-They are included along with the diagnostic commands. BN1 has
-a separate ledger entry once its run has finished. The exact software for a failed CP1R launch is
-linked [below](#cp1r-failed-startup).
+The [comparison commands](PULSE_WORLD.md#pvs-questions-from-a-copied-state)
+preserve the failures. After exporting the revised DPA, PWE and PWN
+results run `python -I -B replay_scores_report.py --join` to compare
+the public records. All 24 BN1 fits appear in the training ledger.
+The exact software for a failed CP1R launch is linked [below](#cp1r-failed-startup).
 
 ## Later diagnostics
 

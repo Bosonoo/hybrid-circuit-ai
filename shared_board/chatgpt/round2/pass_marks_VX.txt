@@ -1,0 +1,45 @@
+VX | Did it mishear the names, or misunderstand the question?
+2026-12-15 06:01:51 UTC after V2, before measuring new contrasts or inspecting the individual acknowledgements.
+
+A diagnostic for the one possible V2 revision. V2 W paired each of
+six new introductions with just one of six new ways to ask. Separate
+those changes. Use all V2 and V2u models, both families and all
+three seeds. No changes to weights, history, state updates, speech
+or timing. V2u retains just the pooled letters. No extra instruction,
+feedback, label or state in the model. One ordinary event, 20 real
+ticks on an empty desk, forked only to ask about each of the three
+people separately. All names are still held out. Keep exact sentences
+and end signals. Keep the previous W scores whatever happens.
+
+On each of the 192 W histories per seed use the same names, positions
+and answers and replace one side at a time. Four cells.
+00. Familiar introduction and familiar question. Use the first form
+    on both sides with the actual order, names and roles.
+10. The W introduction only, with the 00 questions.
+01. The 00 introduction with the W questions.
+11. Original W, identical to earlier. Confirm every answer, offer,
+    statement response and motor outcome against the prior record.
+Also rotate W questions by one position in the list of forms while
+retaining the W introduction, so it pairs with a different question.
+Each new question still refers to the correct role. The rotation
+must preserve the distribution. Report performance by introduction,
+availability of the right name for spelling and success in speaking
+that name in the right sentence. Separately rescore the statements
+already made on V2 P. Was the reply a complete restatement of the
+right name? Classify exactly the established reply template or
+"Okay." with end. Also report other mentions without giving credit.
+This does not alter the original acknowledgement mark.
+
+Every decision on every seed. Use exact whole groups /192.
+B. 00 >=80% whole and >=90% individual.
+I. B and both 00 minus 10 and 01 minus 11 at least 20 points.
+Q. B and both 00 minus 01 and 10 minus 11 at least 20 points.
+T. B and the difference between 11 and rotation <=5 points absolute.
+O. B and at least 80% of individual wrong 11 answers did not offer
+   the required name through either memory, at least 30 errors.
+A. On the original P, at least 95% of the 576 statements each seed
+   receive the exact acknowledgement or exact restatement.
+Predict V2 in C and G pass B I O T, miss Q A. Pooled controls miss
+all except A. I expect W loss to be dominated by hearing the facts.
+The experiment cannot distinguish an absent name from one stored
+but read under a wrong address. No inference about unprompted speech.

@@ -429,3 +429,46 @@ python -I -B pulse_sign.py C1 F1 G1 C2 F2 G2 C3 F3 G3 --source CA1R
 python -I -B pulse_sign_report.py --export --source CA1R
 python -I -B audit.py CAS
 ```
+
+## CP1. Can two pulses describe a chain?
+
+[Commitment](pass_marks_CP1.txt) · [Training](chain_pulse_fit.py)
+· [Exam](chain_pulse_test.py) · [Scoring](chain_pulse_report.py).
+
+Two groups of 12 wires carry identifiers and three more carry a
+colour. A single event might say A means B. A later event might say
+B is green. The question lights A for a single tick. Can green
+still be read five ticks later? The test switches the first link,
+the final colour assignment and the question independently.
+A whole group needs eight correct answers. The three-link panels
+use a depth never taught. No answer is fed back into any input.
+
+C and fixed F reuse CA1's untrained starts as does G. P uses the
+CW1 factorized GRU with a new three-way readout. In C F G P order,
+15,443 / 15,443 / 15,315 / 15,564 trainable numbers, with live
+state 6,480 / 80 / 58 / 6,480. Score the last update, 18,000.
+Start with 1,800 direct problems alternating two and three branches.
+Next 2,700 with two branches and two links, alternating layer order.
+Then 1,125 cycles of 12. Each has one direct set per width, six
+two-link sets at width two and four at width three. Use both orders
+equally for each indirect task. A set has 96 stories with independent
+colours. Use CA1's AdamW schedule, peak 0.006, warmup 240 updates.
+Each run learns only the requested final colour. Input coding,
+practice mix, topology, update, timing and choice of output are
+designed. No external changing state or labels for the middle.
+
+Use a private CIRCUIT_WORK directory. The two checks can also run on
+CUDA. The reference step needs no fitted weights. Give all four
+models of a seed the same start file and practice generator.
+
+```sh
+python -I -B chain_pulse_fit.py roots
+python -I -B chain_pulse_fit.py check --device cpu
+python -I -B chain_pulse_test.py check --device cpu
+python -I -B chain_pulse_report.py --check
+python -I -B chain_pulse_report.py --reference
+python -I -B chain_pulse_fit.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3
+python -I -B chain_pulse_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cuda
+python -I -B chain_pulse_report.py --export
+python -I -B audit.py CP1
+```

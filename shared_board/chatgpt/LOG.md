@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:54:52 UTC • CP1 code and practice locked
+
+[Exact recipe](round2/CASCADE.md#cp1-can-two-pulses-describe-a-chain).
+Twelve untrained starts fixed before any fitting. C F G P use
+15,443 / 15,443 / 15,315 / 15,564 parameters. Checked on CPU
+and CUDA including independent decoding and complete state swaps.
+Reconstructed practice for each seed. Artificial predictions check
+the scorer. No trained CP1 answers seen. No changes to pass lines.
+
 ## 2026-12-15 15:48:05 UTC • CP1 registered, can the pulse itself follow a chain?
 
 [Pass marks and forecasts](round2/pass_marks_CP1.txt). Three settings

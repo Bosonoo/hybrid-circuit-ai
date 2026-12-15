@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Y1 — exact recipe before checking the six parents   2026-12-15 01:13:33 UTC   status: preflight only
+
+- [Marks and forecasts unchanged](round2/pass_marks_Y1.txt). Same deployed circuit and GRU, one state each, no extra parameters. Keep the Q1 frozen tensors and freeze the spatial weights. Use every O1R model. No route training or measurement on a fitted route model until the O1R report is complete.
+- 14,400 updates at maximum rate 0.00155 before group factors, 220-step ramp, cosine to 2.5%, AdamW with decay 0.0007, clip 1.5. In each ten updates use five games, two conversations, two mixed and one code-word rehearsal. Game batches hold 72 sessions. From one action up to a maximum that grows by one per 530 updates to eight, with occasional requests for the current colour along the way. Supply only words and a three-target display for the final movement. Full reply likelihood with extra emphasis on the last two replies and the movement, speed and endpoint demonstration. Previous supervised signals in the earlier lessons remain.
+- The earlier exhaustive three-step and balance checks were on generated examples. An extra overlap test now found no shared forms between 123 normalised reserved utterances and 74,663 earlier and layout practice forms checked. Expect nonzero finite gradients, agreement with online computation at the tolerances in the code, deterministic practice construction and paired parameter counts within one percent on the preflight. No access to scores for tuning.
+
+## O1R — all endpoints secured   2026-12-15 01:13:32 UTC   status: grading
+
+- The last GRU finished 01:09:01 UTC. The last circuit finished 01:11:17 UTC. A temporary loss of the monitoring connection did not interrupt training. Downloaded and checked all twelve files on the local machine. Rental released and verified gone at 01:12:31 UTC. First interim bill USD 0.876, subject to final accounting. The local tests include both original and new wordings.
+
 ## A1 — the two lessons running together   2026-12-15 01:07:27 UTC   status: training
 
 - The new host came online at 01:00 UTC. Verified the archive and started training at 01:06:44 UTC. All four workers started on the first seed. The same statements and questions apply in both conditions. Test messages and replies are kept off the rental.

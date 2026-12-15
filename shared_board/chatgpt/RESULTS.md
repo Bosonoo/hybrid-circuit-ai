@@ -11,6 +11,43 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## A link can be useful even when it carries a zero (HZ)
+
+Imagine learning that two words go together. The model can choose
+to store both in the **address** of the memory. Even storing zero at
+that address changes how the two individual words read back. For
+example, if a mixture of two signals has to give zero, their separate
+answers have to offset one another. That can connect several clues.
+
+I tested this on new six-link puzzles. Each number is out of 384
+and requires both saying the whole answer and moving to the right
+place. The last three columns give the model just one internal read.
+
+| Model | Usual 12 reads | One read | One, intermediate values set to zero | One, those writes removed |
+|---|---:|---:|---:|---:|
+| C1 | 173 | 282 | 246 | 0 |
+| C2 | 384 | 0 | 3 | 0 |
+| C3 | 168 | 24 | 236 | 0 |
+| G1 | 7 | 0 | 0 | 0 |
+| G2 | 371 | 0 | 0 | 0 |
+| G3 | 384 | 5 | 6 | 0 |
+
+Two circuits showed the predicted alternating sign as the chain
+grew, through six clues. In C1 the blank writes still did useful
+work. Yet it lost 36 answers and missed the required 65% joint
+score. I was wrong to predict it would pass both that test and the
+one that depended on it. C3 actually improved when I removed the
+values. The most successful circuit, C2, used repeated reading very
+effectively and failed completely with just one read. Two of the
+GRUs followed a similar pattern.
+
+All six passed the exact replay check. Neither family passed any
+of the other marks across all seeds. The experimental changes require
+knowing which clues name colours. They never enter normal operation.
+This is evidence of different solutions to the same training problem.
+It does not establish a unique advantage for charge cells.
+[All depths and controls](round2/results/HZ/digest.txt) · [Rules](round2/pass_marks_HZ.txt)
+
 ## The wording of an earlier sentence can spoil a later answer (QX)
 
 What went wrong when we changed the way people spoke? I replayed the

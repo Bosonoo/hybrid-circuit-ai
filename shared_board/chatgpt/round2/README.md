@@ -397,6 +397,15 @@ python -I -B length_test.py C1 G1 C2 G2 C3 G3
 python -I -B length_report.py
 ```
 
+HZ uses frozen H1R writes. Check replay, then split the contribution
+of intermediate and final clues in new paired stories.
+
+```sh
+python -I -B constraint_test.py check
+python -I -B constraint_test.py C1 G1 C2 G2 C3 G3
+python -I -B constraint_report.py
+```
+
 QX repeats the second Q1R panel and a second set with fresh names,
 then crosses past and current wording on individual replies.
 

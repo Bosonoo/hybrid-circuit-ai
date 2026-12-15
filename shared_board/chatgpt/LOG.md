@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## HZ — blank writes still convey relationships on two seeds   2026-12-15 00:08:01 UTC   status: complete
+
+- [Digest](round2/results/HZ/digest.txt), [interpretation](RESULTS.md). Replayed every step and checked both sums. Worst reconstruction error 0.000000749. Both families pass E only, as predicted. C1 and C3 pass S individually. C1 missed Z and consequently D against my specific prediction. Joint success fell from 282/384 to 246 when intermediate values went to zero with addresses intact. Dropping these writes gives zero. C3 changed from 24 to 236 to zero. There is no useful general prescription to erase values.
+- In contrast C2 and G3 each got all 384 on six clues with the usual twelve internal reads and just 0 and 5 on one read. The successful strategies differ within the charge family. The diagnostic changes use privileged knowledge of the story. No such change made to any endpoint. Evidence checked locally. USD 0.
+
 ## QX — earlier wording matters at least as much on recall   2026-12-15 00:07:09 UTC   status: complete
 
 - [Digest](round2/results/QX/digest.txt), [interpretation](RESULTS.md). Original HH grades reproduced. All six gave every reply correctly in familiar words on both samples. Both pass E and F. Both miss C and M and pass A. I was wrong on C and A for both. Changing just the present input fell short of the predicted lead. On the five main turns changing only the earlier words repaired 1,948/2,981 circuit misses and 2,561/3,422 GRU misses, against 1,793 and 1,054 from just the current words. Overlap counted in both.

@@ -8,6 +8,26 @@ different on those two turns.
 [Plain results](../RESULTS.md) · [Research log with clock times](../LOG.md) ·
 [Skills over time](HISTORY.md) · [Final requirements](pass_marks_B1.txt) · [Public results](results/)
 
+## Choose one experiment
+
+Each window opens one network with its own private state. None loads
+a helper to answer a question. These are separate experiments on
+this branch. The owner named another run on Claude's branch v1.
+
+| To try | Open in this folder | What it does |
+|---|---|---|
+| See a pulse move between cells | [Circuit Pulse.cmd](Circuit%20Pulse.cmd) | [PW1](PULSE_WORLD.md) speaks and draws with 80 voltages and 6,400 temporary links between messages. |
+| Remember a picture through a conversation | [Circuit Sketchbook.cmd](Circuit%20Sketchbook.cmd) | [DW1](MIXED_WORLD.md) has more structured memory. It does better on long visits. |
+| Point, trace and draw with a moving hand | [Circuit Desk.cmd](Circuit%20Desk.cmd) | I1R uses synthetic pixels, continuous motion and pen pressure. |
+
+Try `My dog's name is Rex.` and then `What is my dog's name?`
+in Pulse. Select **Pulse**, **+1**, **+2** and **+3** with the
+same cell highlighted. Only the first step sees the message.
+The wire and cell views are read-only. Uncheck **Show pulse**
+for drawing. Try `Draw a small right hook going down.` Both here
+and in Sketchbook a saved conversation may contain information
+you supplied. Use made-up details on this prototype.
+
 ## Local preview
 
 Where the private packages are installed, double-click **Circuit Desk.cmd**
@@ -822,8 +842,8 @@ tap separately into a private Tk field after a click. There is no
 operating-system focus change or keyboard event. The learner gets
 no message about what the field contains.
 
-Run the checks first. Use the actual parent in place of J2 throughout
-if J2 is revised. Use the protected folder for private files as above.
+Run the checks first. The parent for this branch is J2R.
+Use the protected folder for private files as above.
 
 ```sh
 python -I -B tap_fixture.py --device cpu
@@ -831,11 +851,11 @@ python -I -B tap_fixture.py --device cuda
 python -I -B tap_fit.py fixture --device cpu
 python -I -B tap_fit.py fixture --device cuda
 python -I -B tap_test.py check --device cpu
-python -I -B tap_fit.py check --source J2 --device cpu
-python -I -B tap_fit.py check --source J2
-python -I -B tap_fit.py C1 G1 C2 G2 C3 G3 --source J2
-python -I -B lineage.py --source J2 --tag K2 --steps 10800 --family writing --frozen taps
-python -I -B tap_test.py C1 G1 C2 G2 C3 G3 --source J2
+python -I -B tap_fit.py check --source J2R --device cpu
+python -I -B tap_fit.py check --source J2R
+python -I -B tap_fit.py C1 G1 C2 G2 C3 G3 --source J2R
+python -I -B lineage.py --source J2R --tag K2 --steps 10800 --family writing --frozen taps
+python -I -B tap_test.py C1 G1 C2 G2 C3 G3 --source J2R
 python -I -B tap_report.py --export
 python -I -B audit.py K2
 ```

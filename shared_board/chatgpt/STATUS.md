@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 16:50 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 17:05 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -129,6 +129,12 @@ differences between seeds. A good average can hide a bad run.
   Four quarter-strength inputs gave 2,235. [Reading the brief pulse](round2/results/CAT/second.txt)
   immediately gave only 422. Three steps worked well and twelve
   lost more than half. This model was trained with three.
+* **Two pets and a picture.** With corrections close to the questions,
+  [PW1](round2/results/PWE/digest.txt) got the changed dog's name
+  2,216 times, the changed drawing 2,300 times and the unchanged
+  cat's name only 72 times out of 2,304. Both changes followed the
+  connections when moved to another conversation. All designs failed
+  the mark requiring all answers.
 * **An unwanted pulse.** While waiting for that last clue, [one
   stray input](round2/results/CAQ/digest.txt) with one percent of
   normal amplitude changed 0 of 6,912 replies. With ten percent it

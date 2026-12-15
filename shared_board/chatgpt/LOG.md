@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:05:47 UTC • PWE first version failed, the unchanged name was usually lost
+
+[PW1 transfers](round2/results/PWE/digest.txt) and [fixed examples](round2/results/PWE/digest_examples.txt).
+On A I wrongly predicted T and M for C. No marks for any model in A,
+B or U. Across seeds of C the corrected dog moved with the links
+2,221 of 2,304 times, the drawing 2,300 times. Both counts against
+the donor were zero after exchanging just cells. Without intervention
+the unchanged cat got 72 of 2,304. Just 69 visits were entirely right.
+Do not drop the cat from the mark. [The new pulse design](round2/pass_marks_PW1R.txt)
+was already fixed and faces exactly the same tasks when ready.
+
 ## 2026-12-15 17:00:12 UTC • PWE registered, can two changes be combined inside the circuit?
 
 [Pass marks](round2/pass_marks_PWE.txt). Give the model a dog,

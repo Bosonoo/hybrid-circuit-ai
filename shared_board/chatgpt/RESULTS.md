@@ -13,6 +13,50 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## PWE • The other name mattered
+
+[All answers counted](round2/results/PWE/digest.txt) ·
+[First examples](round2/results/PWE/digest_examples.txt) ·
+[Test design](round2/pass_marks_PWE.txt)
+
+It could remember the changed dog and picture together, yet
+often gave a wrong name for the cat. In the first ordinary
+example it said Noah for the dog and drew the right square,
+but called the cat Leo. The owner in that story had said Dora.
+
+Here are PW1 results with the last correction one greeting away.
+All 2,304 histories are counted, four independent queries per
+history. No cherry-picking cases where the cat was already right.
+
+| What was correct | Circuit | Fixed wires | GRU | GRU with wires |
+|---|---:|---:|---:|---:|
+| Dog | 2,216 | 59 | 51 | 69 |
+| Cat | 72 | 53 | 49 | 56 |
+| Describe picture | 2,304 | 133 | 349 | 0 |
+| Draw picture | 2,300 | 88 | 361 | 8 |
+| All four | 69 | 0 | 0 | 0 |
+
+* Swap just the connections between conversations where both the
+  dog and picture differed. The other dog's name came out 2,221
+  times. The other picture came out 2,300 times. Swapping just
+  node values gave zero for both against the other conversation.
+  Still only 64 complete transfers including the unchanged cat.
+* [Combine the changes by hand](round2/PULSE_WORLD.md) using three
+  states, with no access to the fourth. The dog was right 2,218
+  times and the drawing 2,300. Adding without subtraction gave
+  557 and 256. These intervention counts are interesting. They
+  missed the registered requirement of a successful whole visit.
+* With 19 unrelated turns at the end the ordinary circuit got only
+  19 complete visits. With unfamiliar drawings close to the questions
+  it got 46. No family passed any decision. I predicted T and M on
+  the first panel for C. Both wrong.
+
+Same three seeds of each PW1 design, same practice. All visits go
+past the training length. All individual names came from the fixed
+vocabulary. We set the order and timing and checked responses with an
+independent grammar. Copies and arithmetic interventions belong only
+to the test. No new training, extra supervision or permanent store.
+
 ## PW1 • One pulse and three blank steps carried a conversation
 
 [Scores and all forecasts](round2/results/PW1/digest.txt) ·

@@ -190,3 +190,44 @@ checks all saved original and revised shared initial tensors and
 the counts from both the ordinary and flat versions. Flat sets
 each local multiplier to one. The two answers cannot change one
 another. Flat is strictly an offline test of trained reliance.
+
+## PWE. What did a connection remember?
+
+[Pass marks](pass_marks_PWE.txt). Start with a dog, a cat and a
+picture. Change the dog and the picture in four otherwise identical
+conversations. Each final line and each of the four questions stays
+the same. We want to know what has to change in the circuit to
+make it remember the other dog and picture, with the same cat.
+Transfer all or part of the other state before asking. A correct answer
+must have the right spacing and end. The drawing must be exact.
+
+There is another way to test how much two memories interact. Suppose
+they make independent changes to the state. Start at the same state
+s00. One change gives s10 and the other s01. Then we would expect
+the two changes together to give s10 + s01 - s00. Test that formula
+using all four corners in turn. Clip to the allowed range. None of
+those three inputs contains the missing pair of corrections. Try
+adding and averaging without subtracting too. This operation is
+done by the researcher. Only the normal reads and writes take
+place inside the model. Even a perfect intervention result does
+not mean the model chose to compose memories.
+
+```sh
+python -I -B pulse_edits.py check --device cpu
+python -I -B pulse_edits.py check --device cuda
+runs="C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3"
+for v in PW1 PW1R
+do
+  python -I -B pulse_edits.py $runs --source $v
+  python -I -B pulse_edits_report.py --source $v --export
+done
+python -I -B audit.py PWE
+```
+
+The generator cross-checks every reference reply independently with
+the original grammar. It verifies the two changed messages and
+unaffected cat. No blank separates turns. Practice has at most
+20 messages per visit. Each test has 24, then one of four questions.
+The ordinary history and each intervention are read independently.
+The public recount verifies input fingerprints and every whole
+swap. The first group always illustrates the result, correct or not.

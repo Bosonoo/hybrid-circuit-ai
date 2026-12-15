@@ -1,0 +1,489 @@
+PWE | PW1 | Answering four questions independently after 24 messages.
+Each row counts dog cat picture-description drawing and visit out of 768.
+Group is all 16 answers out of 192 groups.
+Suffix -donor scores against the changed dog and drawing, same cat.
+All other rows score against original truth. Edit never receives the original state.
+A last edits near. B same edits early. U near with unfamiliar pictures.
+Name Panel Action        dog  cat words draw visit group
+C1 A full             726   29  768  764   27    0
+C1 A opposite           0   29    0    0    0    0
+C1 A links              0   28    0    0    0    0
+C1 A cells            731   28  768  764   26    0
+C1 A edit             729   28  768  764   25    0
+C1 A linkedit         730   28  768  765   26    0
+C1 A celledit           0   28    0    0    0    0
+C1 A average          173   48  141   80    1    0
+C1 A add              173   64  138  101    1    0
+C1 A opposite-donor   726   29  768  764   27    0
+C1 A links-donor      731   28  768  764   26    0
+C1 A cells-donor        0   28    0    0    0    0
+C1 B full             542   12  756  762   10    0
+C1 B opposite           5   12    1    0    0    0
+C1 B links              5   11    1    0    0    0
+C1 B cells            540   11  755  762    9    0
+C1 B edit             534   14  757  760   11    0
+C1 B linkedit         538   13  757  760   10    0
+C1 B celledit           5   11    1    0    0    0
+C1 B average          133   24  136   76    1    0
+C1 B add              162   42  146   97    1    0
+C1 B opposite-donor   542   12  756  762   10    0
+C1 B links-donor      540   11  755  762    9    0
+C1 B cells-donor        5   11    1    0    0    0
+C1 U full             736   26  715  299   12    0
+C1 U opposite           0   26    0    0    0    0
+C1 U links              0   25    0    0    0    0
+C1 U cells            736   25  720  295    8    0
+C1 U edit             730   26  715  295    9    0
+C1 U linkedit         730   25  719  290    9    0
+C1 U celledit           0   25    0    0    0    0
+C1 U average          168   44   46    6    0    0
+C1 U add              176   44   73   10    0    0
+C1 U opposite-donor   736   26  715  299   12    0
+C1 U links-donor      736   25  720  295    8    0
+C1 U cells-donor        0   25    0    0    0    0
+F1 A full              23   28   85   47    0    0
+F1 A opposite          23   28   10    2    0    0
+F1 A links             23   28   85   47    0    0
+F1 A cells             23   28   10    2    0    0
+F1 A edit              23   28   87   47    0    0
+F1 A linkedit          23   28   10    2    0    0
+F1 A celledit          23   28   87   47    0    0
+F1 A average           17   32   32   14    0    0
+F1 A add               12   24   41   16    0    0
+F1 A opposite-donor    23   28   85   47    0    0
+F1 A links-donor       23   28   10    2    0    0
+F1 A cells-donor       23   28   85   47    0    0
+F1 B full              15   31   28   20    0    0
+F1 B opposite          15   31   16    4    0    0
+F1 B links             15   31   28   20    0    0
+F1 B cells             15   31   16    4    0    0
+F1 B edit              14   31   28   19    0    0
+F1 B linkedit          15   31   16    4    0    0
+F1 B celledit          14   31   28   19    0    0
+F1 B average           18   32   22    4    0    0
+F1 B add               18   36   22    4    0    0
+F1 B opposite-donor    15   31   28   20    0    0
+F1 B links-donor       15   31   16    4    0    0
+F1 B cells-donor       15   31   28   20    0    0
+F1 U full              20   28    3    0    0    0
+F1 U opposite          17   28    0    0    0    0
+F1 U links             20   28    3    0    0    0
+F1 U cells             17   28    0    0    0    0
+F1 U edit              21   28    3    0    0    0
+F1 U linkedit          17   28    0    0    0    0
+F1 U celledit          21   28    3    0    0    0
+F1 U average           12   28    6    0    0    0
+F1 U add               12   12    0    0    0    0
+F1 U opposite-donor    20   28    3    0    0    0
+F1 U links-donor       17   28    0    0    0    0
+F1 U cells-donor       20   28    3    0    0    0
+G1 A full              22   16    1    0    0    0
+G1 A opposite          20   16    1    0    0    0
+G1 A links             22   16    1    0    0    0
+G1 A cells             20   16    1    0    0    0
+G1 A edit              21   16    1    0    0    0
+G1 A linkedit          20   16    1    0    0    0
+G1 A celledit          21   16    1    0    0    0
+G1 A average           22   16    2    0    0    0
+G1 A add                0    0   20    0    0    0
+G1 A opposite-donor    22   16    1    0    0    0
+G1 A links-donor       20   16    1    0    0    0
+G1 A cells-donor       22   16    1    0    0    0
+G1 B full              22   16    4    0    0    0
+G1 B opposite          20   16    7    0    0    0
+G1 B links             22   16    4    0    0    0
+G1 B cells             20   16    7    0    0    0
+G1 B edit              22   16    4    0    0    0
+G1 B linkedit          20   16    7    0    0    0
+G1 B celledit          22   16    4    0    0    0
+G1 B average           18   16    6    0    0    0
+G1 B add                0    0   18    0    0    0
+G1 B opposite-donor    22   16    4    0    0    0
+G1 B links-donor       20   16    7    0    0    0
+G1 B cells-donor       22   16    4    0    0    0
+G1 U full              16   16   66    0    0    0
+G1 U opposite          17   16   46    0    0    0
+G1 U links             16   16   66    0    0    0
+G1 U cells             17   16   46    0    0    0
+G1 U edit              15   16   69    0    0    0
+G1 U linkedit          17   16   46    0    0    0
+G1 U celledit          15   16   69    0    0    0
+G1 U average           14   16   58    0    0    0
+G1 U add                0    0    8    0    0    0
+G1 U opposite-donor    16   16   66    0    0    0
+G1 U links-donor       17   16   46    0    0    0
+G1 U cells-donor       16   16   66    0    0    0
+P1 A full              38   12    0    8    0    0
+P1 A opposite          38   12    0    8    0    0
+P1 A links             38   12    0    8    0    0
+P1 A cells             38   12    0    8    0    0
+P1 A edit              38   12    0    8    0    0
+P1 A linkedit          38   12    0    8    0    0
+P1 A celledit          38   12    0    8    0    0
+P1 A average           38   12    0    8    0    0
+P1 A add               38   12    0    8    0    0
+P1 A opposite-donor    38   12    0    8    0    0
+P1 A links-donor       38   12    0    8    0    0
+P1 A cells-donor       38   12    0    8    0    0
+P1 B full              38   12    0    8    0    0
+P1 B opposite          38   12    0    8    0    0
+P1 B links             38   12    0    8    0    0
+P1 B cells             38   12    0    8    0    0
+P1 B edit              38   12    0    8    0    0
+P1 B linkedit          38   12    0    8    0    0
+P1 B celledit          38   12    0    8    0    0
+P1 B average           38   12    0    8    0    0
+P1 B add               38   20    0    8    0    0
+P1 B opposite-donor    38   12    0    8    0    0
+P1 B links-donor       38   12    0    8    0    0
+P1 B cells-donor       38   12    0    8    0    0
+P1 U full              38   12    0    0    0    0
+P1 U opposite          38   12    0    0    0    0
+P1 U links             38   12    0    0    0    0
+P1 U cells             38   12    0    0    0    0
+P1 U edit              38   12    0    0    0    0
+P1 U linkedit          38   12    0    0    0    0
+P1 U celledit          38   12    0    0    0    0
+P1 U average           38   12    0    0    0    0
+P1 U add               38   12    0    0    0    0
+P1 U opposite-donor    38   12    0    0    0    0
+P1 U links-donor       38   12    0    0    0    0
+P1 U cells-donor       38   12    0    0    0    0
+C2 A full             751   19  768  768   19    0
+C2 A opposite           0   19    0    0    0    0
+C2 A links              0   19    0    0    0    0
+C2 A cells            748   19  768  768   19    0
+C2 A edit             747   19  767  768   19    0
+C2 A linkedit         746   17  768  768   17    0
+C2 A celledit           0   19    0    0    0    0
+C2 A average          218   30  110   70    1    0
+C2 A add              197   32  125   82    1    0
+C2 A opposite-donor   751   19  768  768   19    0
+C2 A links-donor      748   19  768  768   19    0
+C2 A cells-donor        0   19    0    0    0    0
+C2 B full             495    6  742  712    2    0
+C2 B opposite           4    6    1    2    0    0
+C2 B links              5    6    2    2    0    0
+C2 B cells            490    6  741  713    2    0
+C2 B edit             494    6  741  711    2    0
+C2 B linkedit         492    6  745  711    2    0
+C2 B celledit           5    6    2    2    0    0
+C2 B average          162    4  135   69    0    0
+C2 B add              123   30  142   88    1    0
+C2 B opposite-donor   495    6  742  712    2    0
+C2 B links-donor      490    6  741  713    2    0
+C2 B cells-donor        5    6    2    2    0    0
+C2 U full             746   21  764  473   16    0
+C2 U opposite           0   21    0    0    0    0
+C2 U links              0   18    0    0    0    0
+C2 U cells            749   18  764  478   13    0
+C2 U edit             747   20  764  471   15    0
+C2 U linkedit         749   20  764  474   15    0
+C2 U celledit           0   19    0    0    0    0
+C2 U average          225   34   75    6    0    0
+C2 U add              200   44   95   15    0    0
+C2 U opposite-donor   746   21  764  473   16    0
+C2 U links-donor      749   18  764  478   13    0
+C2 U cells-donor        0   18    0    0    0    0
+F2 A full              19   17   31   33    0    0
+F2 A opposite          19   17    7   10    0    0
+F2 A links             19   17   31   33    0    0
+F2 A cells             19   17    7   10    0    0
+F2 A edit              19   16   31   33    0    0
+F2 A linkedit          19   17    7   10    0    0
+F2 A celledit          19   16   31   33    0    0
+F2 A average           22   16   10   18    0    0
+F2 A add               20    8   18   14    0    0
+F2 A opposite-donor    19   17   31   33    0    0
+F2 A links-donor       19   17    7   10    0    0
+F2 A cells-donor       19   17   31   33    0    0
+F2 B full              18   10    0    2    0    0
+F2 B opposite          18   10    0    2    0    0
+F2 B links             18   10    0    2    0    0
+F2 B cells             18   10    0    2    0    0
+F2 B edit              18   10    1    2    0    0
+F2 B linkedit          18   10    0    2    0    0
+F2 B celledit          18   10    1    2    0    0
+F2 B average           22   12    0    8    0    0
+F2 B add               12    4   16   16    0    0
+F2 B opposite-donor    18   10    0    2    0    0
+F2 B links-donor       18   10    0    2    0    0
+F2 B cells-donor       18   10    0    2    0    0
+F2 U full              20   26    2    0    0    0
+F2 U opposite          20   26   11    0    0    0
+F2 U links             20   26    2    0    0    0
+F2 U cells             20   26   11    0    0    0
+F2 U edit              20   25    2    0    0    0
+F2 U linkedit          20   26   11    0    0    0
+F2 U celledit          20   25    2    0    0    0
+F2 U average           23   28    6    0    0    0
+F2 U add               23   24   22    0    0    0
+F2 U opposite-donor    20   26    2    0    0    0
+F2 U links-donor       20   26   11    0    0    0
+F2 U cells-donor       20   26    2    0    0    0
+G2 A full              10   16    0    0    0    0
+G2 A opposite          10   16    0    0    0    0
+G2 A links             10   16    0    0    0    0
+G2 A cells             10   16    0    0    0    0
+G2 A edit              10   16    0    0    0    0
+G2 A linkedit          10   16    0    0    0    0
+G2 A celledit          10   16    0    0    0    0
+G2 A average           10   16    0    0    0    0
+G2 A add               10   16    0    0    0    0
+G2 A opposite-donor    10   16    0    0    0    0
+G2 A links-donor       10   16    0    0    0    0
+G2 A cells-donor       10   16    0    0    0    0
+G2 B full              10   17    0    0    0    0
+G2 B opposite          10   17    0    0    0    0
+G2 B links             10   17    0    0    0    0
+G2 B cells             10   17    0    0    0    0
+G2 B edit              10   17    0    0    0    0
+G2 B linkedit          10   17    0    0    0    0
+G2 B celledit          10   17    0    0    0    0
+G2 B average           10   16    0    0    0    0
+G2 B add               10   16    0    0    0    0
+G2 B opposite-donor    10   17    0    0    0    0
+G2 B links-donor       10   17    0    0    0    0
+G2 B cells-donor       10   17    0    0    0    0
+G2 U full              10   16    0    0    0    0
+G2 U opposite          10   16    0    0    0    0
+G2 U links             10   16    0    0    0    0
+G2 U cells             10   16    0    0    0    0
+G2 U edit              10   16    0    0    0    0
+G2 U linkedit          10   16    0    0    0    0
+G2 U celledit          10   16    0    0    0    0
+G2 U average           10   16    0    0    0    0
+G2 U add               10   16    0    0    0    0
+G2 U opposite-donor    10   16    0    0    0    0
+G2 U links-donor       10   16    0    0    0    0
+G2 U cells-donor       10   16    0    0    0    0
+P2 A full              12   16    0    0    0    0
+P2 A opposite          13   16    0    0    0    0
+P2 A links             12   16    0    0    0    0
+P2 A cells             13   16    0    0    0    0
+P2 A edit              13   16    0    0    0    0
+P2 A linkedit          13   16    0    0    0    0
+P2 A celledit          13   16    0    0    0    0
+P2 A average           14   16    0    0    0    0
+P2 A add               10   16    0    1    0    0
+P2 A opposite-donor    12   16    0    0    0    0
+P2 A links-donor       13   16    0    0    0    0
+P2 A cells-donor       12   16    0    0    0    0
+P2 B full              10   16    0    0    0    0
+P2 B opposite          10   16    0    0    0    0
+P2 B links             10   16    0    0    0    0
+P2 B cells             10   16    0    0    0    0
+P2 B edit              10   16    0    0    0    0
+P2 B linkedit          10   16    0    0    0    0
+P2 B celledit          10   16    0    0    0    0
+P2 B average           10   16    0    0    0    0
+P2 B add               10   16    0    0    0    0
+P2 B opposite-donor    10   16    0    0    0    0
+P2 B links-donor       10   16    0    0    0    0
+P2 B cells-donor       10   16    0    0    0    0
+P2 U full              15   16    0    0    0    0
+P2 U opposite          17   16    0    0    0    0
+P2 U links             15   16    0    0    0    0
+P2 U cells             17   16    0    0    0    0
+P2 U edit              15   16    0    0    0    0
+P2 U linkedit          17   16    0    0    0    0
+P2 U celledit          15   16    0    0    0    0
+P2 U average           18   16    0    0    0    0
+P2 U add               10   16    0    0    0    0
+P2 U opposite-donor    15   16    0    0    0    0
+P2 U links-donor       17   16    0    0    0    0
+P2 U cells-donor       15   16    0    0    0    0
+C3 A full             739   24  768  768   23    0
+C3 A opposite           0   24    0    0    0    0
+C3 A links              0   20    0    0    0    0
+C3 A cells            742   20  768  768   19    0
+C3 A edit             742   24  768  768   22    0
+C3 A linkedit         743   23  768  768   22    0
+C3 A celledit           0   21    0    0    0    0
+C3 A average          217   64  123   61    0    0
+C3 A add              187   52  110   73    0    0
+C3 A opposite-donor   739   24  768  768   23    0
+C3 A links-donor      742   20  768  768   19    0
+C3 A cells-donor        0   20    0    0    0    0
+C3 B full             584   12  765  766    7    0
+C3 B opposite           3   12    0    0    0    0
+C3 B links              5   13    0    0    0    0
+C3 B cells            575   13  765  766    7    0
+C3 B edit             579   14  765  766    8    0
+C3 B linkedit         567   16  765  768    6    0
+C3 B celledit           5   13    0    0    0    0
+C3 B average          126   24  123   69    1    0
+C3 B add              150   52  138   84    0    0
+C3 B opposite-donor   584   12  765  766    7    0
+C3 B links-donor      575   13  765  766    7    0
+C3 B cells-donor        5   13    0    0    0    0
+C3 U full             742   25  751  545   18    0
+C3 U opposite           0   25    0    0    0    0
+C3 U links              0   20    0    0    0    0
+C3 U cells            748   20  752  556   15    0
+C3 U edit             740   22  753  540   18    0
+C3 U linkedit         747   19  752  542   16    0
+C3 U celledit           0   20    0    0    0    0
+C3 U average          219   62   58   11    0    0
+C3 U add              191   70   63    7    0    0
+C3 U opposite-donor   742   25  751  545   18    0
+C3 U links-donor      748   20  752  556   15    0
+C3 U cells-donor        0   20    0    0    0    0
+F3 A full              17    8   17    8    0    0
+F3 A opposite          17    8    4    5    0    0
+F3 A links             17    8   17    8    0    0
+F3 A cells             17    8    4    5    0    0
+F3 A edit              17    8   16    8    0    0
+F3 A linkedit          17    8    4    5    0    0
+F3 A celledit          17    8   16    8    0    0
+F3 A average           16    8    8    8    0    0
+F3 A add               10   12    4    8    0    0
+F3 A opposite-donor    17    8   17    8    0    0
+F3 A links-donor       17    8    4    5    0    0
+F3 A cells-donor       17    8   17    8    0    0
+F3 B full              20   36   14    0    0    0
+F3 B opposite          20   36   14    0    0    0
+F3 B links             20   36   14    0    0    0
+F3 B cells             20   36   14    0    0    0
+F3 B edit              20   36   14    0    0    0
+F3 B linkedit          20   36   14    0    0    0
+F3 B celledit          20   36   14    0    0    0
+F3 B average           20   36   14    0    0    0
+F3 B add               20   34    8    2    0    0
+F3 B opposite-donor    20   36   14    0    0    0
+F3 B links-donor       20   36   14    0    0    0
+F3 B cells-donor       20   36   14    0    0    0
+F3 U full              17    8    0    0    0    0
+F3 U opposite          17    8    0    0    0    0
+F3 U links             17    8    0    0    0    0
+F3 U cells             17    8    0    0    0    0
+F3 U edit              17    8    0    0    0    0
+F3 U linkedit          17    8    0    0    0    0
+F3 U celledit          17    8    0    0    0    0
+F3 U average           16    8    0    0    0    0
+F3 U add               10   12    0    0    0    0
+F3 U opposite-donor    17    8    0    0    0    0
+F3 U links-donor       17    8    0    0    0    0
+F3 U cells-donor       17    8    0    0    0    0
+G3 A full              19   17  348  361    0    0
+G3 A opposite          19   17    6    6    0    0
+G3 A links             19   17  348  361    0    0
+G3 A cells             19   17    6    6    0    0
+G3 A edit              19   17  350  350    0    0
+G3 A linkedit          19   17    6    6    0    0
+G3 A celledit          19   17  350  350    0    0
+G3 A average           20   18   51   11    0    0
+G3 A add               16   28   55   23    0    0
+G3 A opposite-donor    19   17  348  361    0    0
+G3 A links-donor       19   17    6    6    0    0
+G3 A cells-donor       19   17  348  361    0    0
+G3 B full              21   13  303  302    0    0
+G3 B opposite          21   13    6    5    0    0
+G3 B links             21   13  303  302    0    0
+G3 B cells             21   13    6    5    0    0
+G3 B edit              21   13  300  299    0    0
+G3 B linkedit          21   13    6    5    0    0
+G3 B celledit          21   13  300  299    0    0
+G3 B average           14   18   53   12    0    0
+G3 B add               16   32   52   16    0    0
+G3 B opposite-donor    21   13  303  302    0    0
+G3 B links-donor       21   13    6    5    0    0
+G3 B cells-donor       21   13  303  302    0    0
+G3 U full              16   10   96    0    0    0
+G3 U opposite          13   10    0    0    0    0
+G3 U links             16   10   96    0    0    0
+G3 U cells             13   10    0    0    0    0
+G3 U edit              16   10   96    0    0    0
+G3 U linkedit          13   10    0    0    0    0
+G3 U celledit          16   10   96    0    0    0
+G3 U average           17   20    6    0    0    0
+G3 U add               14   28   18    0    0    0
+G3 U opposite-donor    16   10   96    0    0    0
+G3 U links-donor       13   10    0    0    0    0
+G3 U cells-donor       16   10   96    0    0    0
+P3 A full              19   28    0    0    0    0
+P3 A opposite          18   28    0    0    0    0
+P3 A links             19   28    0    0    0    0
+P3 A cells             18   28    0    0    0    0
+P3 A edit              19   28    0    0    0    0
+P3 A linkedit          18   28    0    0    0    0
+P3 A celledit          19   28    0    0    0    0
+P3 A average           18   28    0    0    0    0
+P3 A add               20   36    0    0    0    0
+P3 A opposite-donor    19   28    0    0    0    0
+P3 A links-donor       18   28    0    0    0    0
+P3 A cells-donor       19   28    0    0    0    0
+P3 B full              10   12    0    0    0    0
+P3 B opposite          10   12    0    0    0    0
+P3 B links             10   12    0    0    0    0
+P3 B cells             10   12    0    0    0    0
+P3 B edit              10   12    0    0    0    0
+P3 B linkedit          10   12    0    0    0    0
+P3 B celledit          10   12    0    0    0    0
+P3 B average           10   12    0    0    0    0
+P3 B add               14   12    0    0    0    0
+P3 B opposite-donor    10   12    0    0    0    0
+P3 B links-donor       10   12    0    0    0    0
+P3 B cells-donor       10   12    0    0    0    0
+P3 U full              19   28    0    0    0    0
+P3 U opposite          18   28    0    0    0    0
+P3 U links             19   28    0    0    0    0
+P3 U cells             18   28    0    0    0    0
+P3 U edit              19   28    0    0    0    0
+P3 U linkedit          18   28    0    0    0    0
+P3 U celledit          19   28    0    0    0    0
+P3 U average           19   28    0    0    0    0
+P3 U add               21   36    0    0    0    0
+P3 U opposite-donor    19   28    0    0    0    0
+P3 U links-donor       18   28    0    0    0    0
+P3 U cells-donor       19   28    0    0    0    0
+
+All marks are per family and panel. No scoring only the stories that already worked.
+A C1 T- E- M- V- L- H-
+A C2 T- E- M- V- L- H-
+A C3 T- E- M- V- L- H-
+A C pass none  wrong T M
+A F1 T- E- H-
+A F2 T- E- H-
+A F3 T- E- H-
+A F pass none  wrong none
+A G1 T- E- H-
+A G2 T- E- H-
+A G3 T- E- H-
+A G pass none  wrong none
+A P1 T- E- M- V- L- H-
+A P2 T- E- M- V- L- H-
+A P3 T- E- M- V- L- H-
+A P pass none  wrong none
+B C1 T- E- M- V- L- H-
+B C2 T- E- M- V- L- H-
+B C3 T- E- M- V- L- H-
+B C pass none  wrong none
+B F1 T- E- H-
+B F2 T- E- H-
+B F3 T- E- H-
+B F pass none  wrong none
+B G1 T- E- H-
+B G2 T- E- H-
+B G3 T- E- H-
+B G pass none  wrong none
+B P1 T- E- M- V- L- H-
+B P2 T- E- M- V- L- H-
+B P3 T- E- M- V- L- H-
+B P pass none  wrong none
+U C1 T- E- M- V- L- H-
+U C2 T- E- M- V- L- H-
+U C3 T- E- M- V- L- H-
+U C pass none  wrong none
+U F1 T- E- H-
+U F2 T- E- H-
+U F3 T- E- H-
+U F pass none  wrong none
+U G1 T- E- H-
+U G2 T- E- H-
+U G3 T- E- H-
+U G pass none  wrong none
+U P1 T- E- M- V- L- H-
+U P2 T- E- M- V- L- H-
+U P3 T- E- M- V- L- H-
+U P pass none  wrong none

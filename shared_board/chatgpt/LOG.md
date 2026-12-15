@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 06:46:27 UTC • DW1 practice reconstructed locally
+
+[Independent repeat of example selection](round2/world_practice_check.py).
+All 18,000 batches per seed regenerated. Each pool had 5,245 distinct
+question and answer pairs. Checked every one against the reserved
+picture names and step sequences, with no matches. Before publishing
+any result I will require the same fingerprints in both training
+records for that seed. The six fits are finished. Transfer is in
+progress. No thresholds changed.
+
 ## 2026-12-15 06:41:35 UTC • Z1 files secured, scoring under way
 
 All 24 Z1 and control files verified by checksum and last update.

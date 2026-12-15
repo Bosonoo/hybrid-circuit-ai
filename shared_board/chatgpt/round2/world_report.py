@@ -185,8 +185,16 @@ def report(export=False,tag="DW1",factory=make,steps=UPDATES):
             scores[n][k] = modes
         opening[n] = reopen(artifact(n,"evening"),artifact(n,"morning"),c,rows,m)
     assert len({m["practice"] for m in meta.values()})==3
+    if tag=="DW1" and export:
+        from world_practice_check import check
+        check()
     for s in "123":
         x,y = meta["C"+s],meta["G"+s]
+        if tag=="DW1":
+            row = load_json(folder/f"{tag}_input_{s}_result.json")
+            assert 0<row["distinct"]<=row["practice_count"]
+            assert all(row[j]==x[j]==y[j] for j in ("last","pool","practice","vocabulary",
+                                                     "practice_count","pairs","updates"))
         assert abs(x["total"]/y["total"]-1.)<.01
         for j in ("graph","pool","practice","vocabulary","last","state","practice_count"):
             assert x[j]==y[j],j

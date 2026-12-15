@@ -186,10 +186,15 @@ python -I -B world_desk.py --check
 python -I -B world_exam.py C1 G1 C2 G2 C3 G3
 python -I -B world_restart.py evening C1 G1 C2 G2 C3 G3
 python -I -B world_restart.py morning C1 G1 C2 G2 C3 G3
+python -I -B world_practice_check.py --replay
 python -I -B world_report.py --export
 python -I -B audit.py DW1
 ```
 
+The additional practice check rebuilds every pair from its seed,
+checks the held picture exclusions on each distinct line and
+replays the 18,000 draws. The report requires the same fingerprints
+in both matched fits, including the very last batch of questions.
 The last command requires only the published tests. It reconstructs
 the exact streams and counts, including partial final conversations
 in turn-level measures and excluding them in full-session counts.

@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:08:03 UTC • CPD complete, the right part of memory at the right time
+
+[Reconstruction and cuts](round2/results/CPD/digest.txt) passed
+every C mark. I had predicted failures on D3 and H. As forecast,
+F G P have no marks. Rebuilt the actual final memory and its
+current within 0.000001. No answer changed in the reconstruction.
+The three-link control with writes off got 424 of 576 complete.
+Omit the first contribution in the first three ticks, the middle
+one in the next three or the last in the final three. Each drops
+to zero. Omit the final one at the start instead and 401 survive.
+Both directions and all seeds met both margins. These components
+come from [an exact expansion](round2/CASCADE.md#an-exact-connection-to-attention)
+for diagnosis. The normal model stores no event sequence.
+
 ## 2026-12-15 19:06:20 UTC • CPD code and exposure alignment checked
 
 Before the fitted answers, untrained cases passed the history and

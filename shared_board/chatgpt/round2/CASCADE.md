@@ -104,6 +104,47 @@ study physical working memory. CA1 is a numerical experiment with
 active electronics and a deliberately chosen update rule. It gives
 no measurement of a physical memristor or of energy consumption.
 
+### An exact connection to attention
+
+There is also an identity for the **full** nonlinear model. Pick
+one receiver i and label the tick just about to run t. Start from
+a blank link memory. Write f for the fraction of old memory
+retained on a particular wire. Expand the update once for every
+earlier tick s. A product over no later ticks is one.
+
+```text
+f_ij(s) = 0.995 (1 - |e_ij(s)|)
+F_ij(s,t) = product of f_ij(r) over s < r < t
+D_ij = g_ij (1 - |w_ij|)
+
+m_ij(t) = sum over s<t of 0.42 u_i(s) u_j(s) F_ij(s,t)
+
+memory part of current into cell i now
+  = sum_j D_ij m_ij(t) a_j(t)
+  = sum over s<t of 0.42 u_i(s) [sum_j D_ij F_ij(s,t) u_j(s) a_j(t)]
+```
+
+The bracket measures how well the current sending pattern
+matches the transients from an earlier tick. Each receiver has
+its own comparison because the gain and retained fraction depend
+on both ends of the wire. It can be negative. An earlier pattern
+can reinforce, inhibit or cancel another one. This follows by
+substituting the actual update, even though the earlier values
+themselves depend on the history. It is exact for that trajectory.
+It does not make an input at a given time independent of earlier
+inputs. The sum describes one part of the current. The fixed
+conductances, sensor, retained voltage and readout also matter.
+
+There is no array of old inputs in the running network. It
+keeps 80 voltages and 6,400 wire histories. Expanding the sum
+afterwards takes extra space. The circuit uses just the current
+matrix each tick. Unlike the additive special case in work on
+[linear attention and fast weights](https://proceedings.mlr.press/v139/schlag21a.html),
+there is no requirement for a single scalar attention weight
+per past event. This identity alone would hold with useless
+parameters. [The following cut](#cpd-which-writes-are-needed-when)
+checks whether the learned answer actually depends on the match.
+
 ### What rejoining paths can do
 
 Consider a single input pulse x in a simpler, linear version with
@@ -686,6 +727,56 @@ fact. An answer from the network receives exactly one input.
 The study concerns simultaneous signals. No individual internal
 wire is designated A, B or C and their amplitudes can change
 inside the circuit.
+
+## CPD. Which writes are needed when?
+
+Use the frozen CP1 weights and all held CPX variants. Form a
+component for every incoming event using the exact identity above,
+with all later attenuation factors applied. Group both alternatives
+at one level with their following blank ticks. Reverse presentation
+on the reverse test while preserving which association the query
+reaches first. During the answer use the CPX control with no new
+writes. Remove one component for one block of three updates.
+Leave the other components, node state and fixed conductances
+alone. Let the voltages respond normally. Restoring that component
+does not restore what the voltages would have been without the cut.
+
+```sh
+python -I -B trace_parts_test.py check
+python -I -B trace_parts_test.py check --device cuda
+python -I -B trace_parts_report.py --check
+python -I -B trace_parts_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cuda
+python -I -B trace_parts_report.py --export
+python -I -B audit.py CP1 CPX CPD
+```
+
+[Criteria](pass_marks_CPD.txt) · [Scores per seed](results/CPD/digest.txt)
+· [Current sizes and errors](results/CPD/currents.txt).
+The maximum absolute reconstruction errors across the experiment
+were 3.58e-7 for memory and 4.77e-7 for the current, rounded in
+the digest. All choices matched before intervention. The controls
+use the same stories and practice. The fixed circuit and ordinary
+GRU have no such current to remove. The second GRU forms its own
+corresponding trace current inside its candidate update.
+
+Three associations, both orders and all three seeds together.
+The table gives correct answers out of 9,216 when one contribution
+is absent. The unchanged control gave 8,874. Its whole groups
+score was 424 of 576. Every diagonal cell below gave zero whole
+groups. Even on the diagonal, partial answers sometimes survived.
+
+| Three updates starting with | Omit first layer | Omit middle layer | Omit last layer |
+|---|---:|---:|---:|
+| The question | 4,542 | 8,938 | 8,821 |
+| Blank 3 | 8,091 | 4,840 | 8,609 |
+| Blank 6 | 8,567 | 8,412 | 3,030 |
+
+The order follows the route from the queried code to the colour,
+even when the model heard the colour first. These are numerical
+parts of the memory in an actual run. This procedure cannot
+undo the effect of the early inputs on later writes, isolate a
+single synapse or prove that the model represents statements
+as discrete records.
 
 ## CAQ. Does the pulse depend on sensitive dynamics?
 

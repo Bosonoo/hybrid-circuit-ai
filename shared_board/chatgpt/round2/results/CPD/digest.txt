@@ -1,0 +1,241 @@
+CPD | Withhold one component of the remembered current. n includes every switch.
+Usual CPX with live updates, then all fixed at query time, then without remembered current.
+Every rebuilt answer with updates fixed must be identical. Errors are maxima.
+First block sees the question and two quiet ticks. Each block has three updates.
+Columns are original associations in query order, independent of presentation order.
+Always = withhold that layer throughout. Other rows omit it during one block only.
+First half of each row is individual successes, second half full groups /96.
+C1 2f  n= 768     765  762  295   94   93    0   error 2.38e-07  8.94e-08
+C1 2f  always     329  319    0    0
+C1 2f  block 1    346  739    0   82
+C1 2f  block 2    693  202   54    0
+C1 2r  n= 768     766  764  342   95   93    0   error 2.38e-07  1.04e-07
+C1 2r  always     351  299    0    0
+C1 2r  block 1    318  762    0   92
+C1 2r  block 2    593  315   13    0
+C1 3f  n=1536    1506 1510  597   83   83    0   error 2.98e-07  8.94e-08
+C1 3f  always     760  781  735    0    0    0
+C1 3f  block 1    784 1516 1496    0   87   75
+C1 3f  block 2   1492  832 1411   74    0   47
+C1 3f  block 3   1505 1474  517   78   66    0
+C1 3r  n=1536    1500 1511  536   75   82    0   error 2.98e-07  1.19e-07
+C1 3r  always     780  758  625    0    0    0
+C1 3r  block 1    685 1507 1476    0   76   69
+C1 3r  block 2   1279  805 1485   26    0   71
+C1 3r  block 3   1402 1428  343   48   48    0
+C2 2f  n= 768     767  758  335   95   91    0   error 2.38e-07  7.45e-08
+C2 2f  always     384  364    0    0
+C2 2f  block 1    390  745    0   83
+C2 2f  block 2    700  356   60    0
+C2 2r  n= 768     767  753  347   95   87    0   error 1.79e-07  1.19e-07
+C2 2r  always     365  337    0    0
+C2 2r  block 1    360  747    0   84
+C2 2r  block 2    541  367   10    0
+C2 3f  n=1536    1477 1451  706   71   60    0   error 2.68e-07  8.94e-08
+C2 3f  always     765  783  743    0    0    0
+C2 3f  block 1    818 1480 1460    0   74   64
+C2 3f  block 2   1416  817 1386   48    0   45
+C2 3f  block 3   1411 1348  658   50   36    0
+C2 3r  n=1536    1503 1426  725   78   51    0   error 2.98e-07  1.19e-07
+C2 3r  always     785  768  686    0    0    0
+C2 3r  block 1    755 1429 1435    0   56   51
+C2 3r  block 2   1141  750 1387   10    0   46
+C2 3r  block 3   1354 1287  587   36   26    0
+C3 2f  n= 768     767  767  383   95   95    0   error 1.79e-07  5.22e-08
+C3 2f  always     374  387    0    0
+C3 2f  block 1    383  761    0   91
+C3 2f  block 2    730  389   71    0
+C3 2r  n= 768     766  765  361   95   94    0   error 1.79e-07  8.94e-08
+C3 2r  always     366  345    0    0
+C3 2r  block 1    367  762    0   92
+C3 2r  block 2    634  380   24    0
+C3 3f  n=1536    1474 1479  729   69   69    0   error 2.98e-07  7.45e-08
+C3 3f  always     818  793  779    0    0    0
+C3 3f  block 1    809 1503 1462    0   77   66
+C3 3f  block 2   1443  816 1449   56    0   59
+C3 3f  block 3   1469 1451  422   67   61    0
+C3 3r  n=1536    1479 1497  737   71   79    0   error 2.38e-07  8.94e-08
+C3 3r  always     777  757  807    0    0    0
+C3 3r  block 1    691 1503 1492    0   80   76
+C3 3r  block 2   1320  820 1491   27    0   73
+C3 3r  block 3   1426 1424  503   54   55    0
+F1 2f  n= 768     404  404  404    0    0    0   error 0  0
+F1 2f  always     404  404    0    0
+F1 2f  block 1    404  404    0    0
+F1 2f  block 2    404  404    0    0
+F1 2r  n= 768     418  418  418    1    1    1   error 0  0
+F1 2r  always     418  418    1    1
+F1 2r  block 1    418  418    1    1
+F1 2r  block 2    418  418    1    1
+F1 3f  n=1536     767  767  767    0    0    0   error 0  0
+F1 3f  always     767  767  767    0    0    0
+F1 3f  block 1    767  767  767    0    0    0
+F1 3f  block 2    767  767  767    0    0    0
+F1 3f  block 3    767  767  767    0    0    0
+F1 3r  n=1536     772  772  772    0    0    0   error 0  0
+F1 3r  always     772  772  772    0    0    0
+F1 3r  block 1    772  772  772    0    0    0
+F1 3r  block 2    772  772  772    0    0    0
+F1 3r  block 3    772  772  772    0    0    0
+F2 2f  n= 768     383  383  383    0    0    0   error 0  0
+F2 2f  always     383  383    0    0
+F2 2f  block 1    383  383    0    0
+F2 2f  block 2    383  383    0    0
+F2 2r  n= 768     387  387  387    0    0    0   error 0  0
+F2 2r  always     387  387    0    0
+F2 2r  block 1    387  387    0    0
+F2 2r  block 2    387  387    0    0
+F2 3f  n=1536     769  769  769    0    0    0   error 0  0
+F2 3f  always     769  769  769    0    0    0
+F2 3f  block 1    769  769  769    0    0    0
+F2 3f  block 2    769  769  769    0    0    0
+F2 3f  block 3    769  769  769    0    0    0
+F2 3r  n=1536     769  769  769    0    0    0   error 0  0
+F2 3r  always     769  769  769    0    0    0
+F2 3r  block 1    769  769  769    0    0    0
+F2 3r  block 2    769  769  769    0    0    0
+F2 3r  block 3    769  769  769    0    0    0
+F3 2f  n= 768     388  388  388    0    0    0   error 0  0
+F3 2f  always     388  388    0    0
+F3 2f  block 1    388  388    0    0
+F3 2f  block 2    388  388    0    0
+F3 2r  n= 768     396  396  396    0    0    0   error 0  0
+F3 2r  always     396  396    0    0
+F3 2r  block 1    396  396    0    0
+F3 2r  block 2    396  396    0    0
+F3 3f  n=1536     762  762  762    0    0    0   error 0  0
+F3 3f  always     762  762  762    0    0    0
+F3 3f  block 1    762  762  762    0    0    0
+F3 3f  block 2    762  762  762    0    0    0
+F3 3f  block 3    762  762  762    0    0    0
+F3 3r  n=1536     769  769  769    0    0    0   error 0  0
+F3 3r  always     769  769  769    0    0    0
+F3 3r  block 1    769  769  769    0    0    0
+F3 3r  block 2    769  769  769    0    0    0
+F3 3r  block 3    769  769  769    0    0    0
+G1 2f  n= 768     379  379  379    0    0    0   error 0  0
+G1 2f  always     379  379    0    0
+G1 2f  block 1    379  379    0    0
+G1 2f  block 2    379  379    0    0
+G1 2r  n= 768     379  379  379    0    0    0   error 0  0
+G1 2r  always     379  379    0    0
+G1 2r  block 1    379  379    0    0
+G1 2r  block 2    379  379    0    0
+G1 3f  n=1536     771  771  771    0    0    0   error 0  0
+G1 3f  always     771  771  771    0    0    0
+G1 3f  block 1    771  771  771    0    0    0
+G1 3f  block 2    771  771  771    0    0    0
+G1 3f  block 3    771  771  771    0    0    0
+G1 3r  n=1536     772  772  772    0    0    0   error 0  0
+G1 3r  always     772  772  772    0    0    0
+G1 3r  block 1    772  772  772    0    0    0
+G1 3r  block 2    772  772  772    0    0    0
+G1 3r  block 3    772  772  772    0    0    0
+G2 2f  n= 768     379  379  379    0    0    0   error 0  0
+G2 2f  always     379  379    0    0
+G2 2f  block 1    379  379    0    0
+G2 2f  block 2    379  379    0    0
+G2 2r  n= 768     386  386  386    0    0    0   error 0  0
+G2 2r  always     386  386    0    0
+G2 2r  block 1    386  386    0    0
+G2 2r  block 2    386  386    0    0
+G2 3f  n=1536     773  773  773    0    0    0   error 0  0
+G2 3f  always     773  773  773    0    0    0
+G2 3f  block 1    773  773  773    0    0    0
+G2 3f  block 2    773  773  773    0    0    0
+G2 3f  block 3    773  773  773    0    0    0
+G2 3r  n=1536     762  762  762    0    0    0   error 0  0
+G2 3r  always     762  762  762    0    0    0
+G2 3r  block 1    762  762  762    0    0    0
+G2 3r  block 2    762  762  762    0    0    0
+G2 3r  block 3    762  762  762    0    0    0
+G3 2f  n= 768     381  381  381    0    0    0   error 0  0
+G3 2f  always     381  381    0    0
+G3 2f  block 1    381  381    0    0
+G3 2f  block 2    381  381    0    0
+G3 2r  n= 768     382  382  382    0    0    0   error 0  0
+G3 2r  always     382  382    0    0
+G3 2r  block 1    382  382    0    0
+G3 2r  block 2    382  382    0    0
+G3 3f  n=1536     769  769  769    0    0    0   error 0  0
+G3 3f  always     769  769  769    0    0    0
+G3 3f  block 1    769  769  769    0    0    0
+G3 3f  block 2    769  769  769    0    0    0
+G3 3f  block 3    769  769  769    0    0    0
+G3 3r  n=1536     769  769  769    0    0    0   error 0  0
+G3 3r  always     769  769  769    0    0    0
+G3 3r  block 1    769  769  769    0    0    0
+G3 3r  block 2    769  769  769    0    0    0
+G3 3r  block 3    769  769  769    0    0    0
+P1 2f  n= 768     385  384  385    0    0    0   error 1.79e-07  2.38e-07
+P1 2f  always     385  385    0    0
+P1 2f  block 1    384  387    0    0
+P1 2f  block 2    385  383    0    0
+P1 2r  n= 768     380  380  384    0    0    0   error 2.38e-07  3.58e-07
+P1 2r  always     382  380    0    0
+P1 2r  block 1    380  381    0    0
+P1 2r  block 2    380  380    0    0
+P1 3f  n=1536     770  771  768    0    0    0   error 2.38e-07  3.58e-07
+P1 3f  always     771  770  768    0    0    0
+P1 3f  block 1    771  771  768    0    0    0
+P1 3f  block 2    771  771  772    0    0    0
+P1 3f  block 3    771  771  772    0    0    0
+P1 3r  n=1536     767  767  766    0    0    0   error 3.58e-07  4.77e-07
+P1 3r  always     766  767  767    0    0    0
+P1 3r  block 1    766  767  766    0    0    0
+P1 3r  block 2    767  767  767    0    0    0
+P1 3r  block 3    767  767  767    0    0    0
+P2 2f  n= 768     381  377  373    0    0    0   error 1.79e-07  3.58e-07
+P2 2f  always     377  373    0    0
+P2 2f  block 1    377  369    0    0
+P2 2f  block 2    377  379    0    0
+P2 2r  n= 768     381  376  384    0    0    0   error 2.98e-07  2.98e-07
+P2 2r  always     383  377    0    0
+P2 2r  block 1    380  381    0    0
+P2 2r  block 2    378  382    0    0
+P2 3f  n=1536     765  764  774    0    0    0   error 2.38e-07  4.77e-07
+P2 3f  always     764  769  775    0    0    0
+P2 3f  block 1    760  766  759    0    0    0
+P2 3f  block 2    762  765  767    0    0    0
+P2 3f  block 3    766  766  760    0    0    0
+P2 3r  n=1536     765  762  767    0    0    0   error 3.58e-07  4.77e-07
+P2 3r  always     760  766  764    0    0    0
+P2 3r  block 1    762  761  763    0    0    0
+P2 3r  block 2    763  763  764    0    0    0
+P2 3r  block 3    760  760  767    0    0    0
+P3 2f  n= 768     434  425  410    0    0    0   error 2.38e-07  4.77e-07
+P3 2f  always     425  413    0    0
+P3 2f  block 1    425  416    0    0
+P3 2f  block 2    424  422    0    0
+P3 2r  n= 768     401  408  399    0    0    0   error 3.58e-07  4.77e-07
+P3 2r  always     401  401    0    0
+P3 2r  block 1    402  402    0    0
+P3 2r  block 2    404  402    0    0
+P3 3f  n=1536     773  770  774    0    0    0   error 2.98e-07  4.77e-07
+P3 3f  always     767  766  761    0    0    0
+P3 3f  block 1    766  767  763    0    0    0
+P3 3f  block 2    770  771  763    0    0    0
+P3 3f  block 3    770  771  765    0    0    0
+P3 3r  n=1536     766  769  769    0    0    0   error 3.58e-07  4.77e-07
+P3 3r  always     767  765  761    0    0    0
+P3 3r  block 1    770  768  766    0    0    0
+P3 3r  block 2    767  771  766    0    0    0
+P3 3r  block 3    767  766  766    0    0    0
+C A2 PPP PASS RIGHT
+C A3 PPP PASS RIGHT
+C M2 PPP PASS RIGHT
+C M3 PPP PASS RIGHT
+C D2 PPP PASS RIGHT
+C D3 PPP PASS WRONG
+C H PPP PASS WRONG
+F A2 FFF FAIL RIGHT
+F A3 FFF FAIL RIGHT
+G A2 FFF FAIL RIGHT
+G A3 FFF FAIL RIGHT
+P A2 FFF FAIL RIGHT
+P A3 FFF FAIL RIGHT
+P M2 FFF FAIL RIGHT
+P M3 FFF FAIL RIGHT
+P D2 FFF FAIL RIGHT
+P D3 FFF FAIL RIGHT
+P H FFF FAIL RIGHT

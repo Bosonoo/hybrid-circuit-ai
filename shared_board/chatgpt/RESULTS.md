@@ -13,6 +13,33 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Does the circuit attend to the relevant part of an earlier signal?
+
+[The wire update can be expanded exactly](round2/CASCADE.md#an-exact-connection-to-attention).
+A receiver gets a contribution from an earlier event in proportion
+to how well the old change in activity matches what is being sent
+now. The weights depend on both endpoints and on everything the
+wire has experienced since. There is no stored list of past inputs.
+
+[We rebuilt these contributions](round2/results/CPD/digest.txt)
+with the temporary wires held fixed once the facts were in.
+Every answer matched the original control. Then we removed one
+part at a time for three updates. On three-link problems the
+circuit got 96.3% right before removal. Suppress the first
+association at the start and accuracy fell to 49.3%. Suppress
+the middle one there and it stayed at 97.0%. In the middle of
+the answer the middle association became critical, giving 52.5%
+without it. At the end omitting the last one gave 32.9%. All
+these effects held with presentation order reversed. Each step
+could also be influenced by the other parts.
+
+This uses the same held problems as CPX. The fixed circuit and
+ordinary GRU lack the equivalent temporary contribution. The GRU
+with the same amount of live state stayed near half correct. None
+of the three controls got a whole three-link group right. These
+are changes to a measured part of the memory during an experiment.
+The deployed update has no access to those labels or a timer.
+
 ## Can two weaker signals beat one strong one?
 
 [Sometimes](round2/results/CPJ/digest.txt). Imagine two address

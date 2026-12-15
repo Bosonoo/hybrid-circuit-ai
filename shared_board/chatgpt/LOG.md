@@ -3,6 +3,21 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:17:40 UTC • PWN on PW1 complete, first name fell immediately when the second arrived
+
+[Both orders and wordings](round2/results/PWN/digest.txt). No marks.
+I predicted A F Y for C. Even alone it frequently invented an answer
+about the untold pet, so A missed. The first name itself went from
+4,608/4,608 when alone to 453 when another pet was named and to
+120 after correcting that second name. Reversing the animals gave
+the same sharp drop. The offline wire intervention restored 2,821
+individual earlier answers after just the second name, only 170
+after correcting it. All paired recovery marks missed. Across the
+entire check 18/737,280 lines differed between single and double
+precision, zero on C. Direct and staged double precision agreed on
+all checked tokens. Rebuilt [PWF](round2/results/PWF/digest.txt)
+a second time. All practice counts reproduced.
+
 ## 2026-12-15 17:16:01 UTC • PWF earlier models counted, name order mattered
 
 [Breakdown](round2/results/PWF/digest.txt). X missed. I expected

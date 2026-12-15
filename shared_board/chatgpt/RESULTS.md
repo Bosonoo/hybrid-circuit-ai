@@ -13,6 +13,54 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## PWN • A second name, even without a correction
+
+[Tests](round2/pass_marks_PWN.txt) · [All counts](round2/results/PWN/digest.txt)
+· [First examples](round2/results/PWN/digest_examples.txt)
+
+C could retrieve the first pet's name after a picture. Saying
+another pet's name made the first one hard to use immediately.
+Either pet could be first. Both wordings, orders and all seeds
+are included in these counts out of 4,608. All queries were
+independent continuations of the current state.
+
+| Correct first name | Pulse C | Fixed F | GRU G | GRU with wires P |
+|---|---:|---:|---:|---:|
+| After the first name alone | 4,608 | 123 | 525 | 99 |
+| Picture then greeting | 4,602 | 117 | 120 | 107 |
+| Another pet's name | 453 | 121 | 113 | 102 |
+| Then correct the second | 120 | 113 | 98 | 101 |
+| Instead correct the first | 4,418 | 136 | 478 | 142 |
+
+When the second pet was named, **2,160 errors** on C were answers
+about the right pet with the other's name. The first animal's name
+was right 226 times with dog first and 227 with cat first. The two
+question forms gave 222 and 231. When we corrected the first animal,
+the other fell to 170. Even when we had only ever named one, just
+3,000 out of 4,608 questions on the untold animal got the right
+refusal. None passed all required seeds for any mark. I wrongly
+predicted A F Y for the circuit. F and Y both require the
+single-animal control including successful refusals.
+
+**Was it gone?** We estimated the effect of telling the second name
+in a separate matched history with a different first name. Reversing
+that effect on the connection histories let C give the first name
+2,821 times, versus 453 unassisted. Both members were right in
+952 of 2,304 pairs, still below our threshold. After an extra
+correction only 170 individual answers were recoverable this way.
+Some information had survived the second name. A missed answer
+cannot tell us whether all traces are gone. The intervention is an
+offline diagnostic and takes help unavailable to the real model.
+
+No new learning or additional teaching signal. We used
+the 12 PW1 models, fixed vocabulary, message clock and scoring as
+before. Twenty neutral messages precede each story. Every test
+extends beyond practice length. I reran all arms in double precision
+after the first single-precision replay discrepancy. Across all
+ordinary and altered replies 18 of 737,280 differed between precisions,
+10 F, one G, seven P and none C. Direct and staged high-precision
+replay matched on the checked tokens.
+
 ## PWF • Give the first name again
 
 [Recorded answers by timing](round2/results/PWF/digest.txt) ·

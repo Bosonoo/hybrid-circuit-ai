@@ -1,0 +1,26 @@
+PWa | Can the owner inspect a real four-step pulse without changing it?
+2026-12-15 16:28:11 UTC while PW1 trains. No trained outputs inspected.
+
+Build an optional viewer over PW1. No scoring or change to inference.
+For C and F show per-tick differential voltages and actual signed
+contributions into a selected cell. Distinguish self, sensor, largest
+outside and remaining outside contributions. The GRUs have different
+rules. Show their internal values and changes without the circuit
+labels. Expose no system pointer or other applications. Keep no
+transcript on disk. No weight, new memory or reply source. Disclose
+the four snapshots held by the interface only for display.
+
+Before shipping it, all three seeds of all four models must reproduce
+the thirteen registered PW1 restart replies, including any errors.
+Each output and the internal state after every input must be identical
+whether watched or not. On a fresh held conversation including a
+drawing also compare against the ordinary path throughout. Reopen
+after seven turns in the first set in a private test directory and
+check the remaining six in order. No use of a live saved session.
+For C F independently reconstruct all post-tick voltages with the
+shown currents within absolute tolerance 1e-5. Check both signs
+on a synthetic example in which other signals overwhelm the largest
+input. Test switching between paper and readings in a withdrawn
+window. Require all checks per model, three seeds. Predict all pass.
+This is software verification. No skill or better answer is inferred.
+No further practice. No use of the displayed values on the next line.

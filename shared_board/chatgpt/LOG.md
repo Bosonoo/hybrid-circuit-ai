@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:28:11 UTC • PWa registered, a view of the pulse in a live conversation
+
+[Preview checks](round2/pass_marks_PWa.txt). Keep the actual PW1
+model, let the owner inspect each of the four steps of one message
+and why a voltage changed. Verify the per-cell sum and compare real
+answers and states to unobserved runs. Any snapshots in the display
+are read-only observations, never inference inputs. No extra grade
+for the model. Predetermined default is C1, errors included.
+
 ## 2026-12-15 16:26:57 UTC • Both fresh click baselines finished before J2R
 
 [Recalculated JN scores](round2/checks/JN/digest.txt).

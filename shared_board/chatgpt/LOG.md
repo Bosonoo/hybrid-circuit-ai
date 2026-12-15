@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:27:20 UTC • DPT scoring checked
+
+[Each legal pair and malformed samples](round2/MIXED_WORLD.md#dpt-locate-each-first-wrong-character).
+The synthetic check caught a reversed direction labelled as a
+right turn. Corrected the order and repeated all synthetic tests
+before reading measured replies. A full audit verified all 109
+existing reports. The index also needed the new DPT registration
+which was made while that audit ran. No score changed.
+
 ## 2026-12-15 20:24:56 UTC • DPT registered, first wrong character of each path
 
 [Diagnostic plan](round2/pass_marks_DPT.txt). DPA already shows

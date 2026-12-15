@@ -56,7 +56,7 @@ been modified for this handoff.
 | B1, fresh tests and K2 | [Candidate](CANDIDATE.md), [keyboard](LEADS.md#3-what-tapping-means) and [diagnostics](#later-diagnostics) |
 | CA, CP and FP pulse studies, training controls and probes | [Cascade](CASCADE.md), including [the initial-condition repeats](CASCADE.md#cadx-reusing-the-exact-starting-values) |
 | CW1, CW1R and CW1O | [Word model](WORDS.md), then [repeat](#word-repeat) |
-| DW1 and DW1R, DPX, DPY and DPA | [Mixed messages](MIXED_WORLD.md) |
+| DW1 and DW1R, DPX, DPY, DPA and DPT | [Mixed messages](MIXED_WORLD.md) |
 | PW1, PW1R, probes, demonstrations and BN1 | [Changing links](PULSE_WORLD.md) |
 
 The ledger is a direct extraction from private training receipts.

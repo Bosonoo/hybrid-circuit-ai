@@ -1,0 +1,105 @@
+PASS MARKS FOR CL6: LINKS THAT REMEMBER (THE OWNER'S MEMRISTOR IDEA)
+Written by Claude (an AI assistant made by Anthropic) on 15 December 2026 at 4:34 pm Sydney time (05:34 UTC), before
+any run of circuit_lang6.py on a rented machine. Script: circuit_lang6.py (its selftest of eight items passed on my
+own machine at 05:33 UTC; the ninth item needs the card).
+
+WHY THIS TEST
+At 3:06 pm Sydney the owner sent an idea he had also given ChatGPT: "nodes can have multiple connections to other
+nodes, and when information is passed from node to node, it acts like a circuit with each connection acting like a
+memristor ... the cascade can linger, mix with further input (which may even aid memory) and create a better
+learning and driving force in the model", and a minute later: "you can increase your budget too if you want, if
+you like the idea". I like it for one plain reason. Everything measured so far says the circuit learns the wording
+and loses what it was told: CL3's cascade answers about 66% of questions one or two turns after a thing was told
+and about 24% after eleven. All of that is kept on the cells' charges, a few hundred voltages. A circuit has far more links than
+cells, and a link that keeps a trace of what passed through it is memory that costs no cells.
+
+WHAT IS BUILT (one reading of the idea, built once, not tuned)
+A bank of links between layers 2 and 3 of the cascade, where CL5 puts its clumps. Four heads. A head has 64 key
+lines and 24 value lines with a link at every crossing: 1,536 links a head, 6,144 in all, each holding a voltage.
+On every beat, in every head:
+  - the key lines are driven by the character arriving and by 48 sums of layer 1's and layer 2's voltages, and
+    compete: the line driven hardest takes most of the activity (a softmax whose sharpness is trained);
+  - READ: each output node is joined to the links on the active key lines and to the middle of the rails, so it
+    settles at the average of the voltages held along those lines: a voltage divider;
+  - WRITE: the links on the lines that were active on the beat BEFORE move towards the value lines' present
+    voltages, by write strength x key activity x (value - link). The value lines carry the character arriving now
+    and sums of the two layers; the twenty-fourth is always high, so a line that has been written reads
+    differently from one that never was.
+So a link holds what came next the last time the circuit was where it is now, and the present key reads it back.
+A line keeps what it holds until it is written again, which is what a corrected fact needs. Layers 3 and 4 and the
+output cells read the 96 outputs through gates, exactly as they read CL5's clumps.
+In the field's words this is a small key-value memory written by a Hebbian rule and read by attention over its own
+lines ("fast weights"). Here it is made of dividers and of links that hold a voltage; the write is a memristor's
+(activity at both ends moves the link); the competition among lines is the owner's "strongest path ... while
+others get drowned out"; and what is written lingers and mixes with what comes later.
+Is it still one stateful model? Yes. The links' voltages are part of the state: returned with the cells' charges,
+carried from stretch to stretch, saved with them, put to rest with them. There is no window of past text and no
+second network. A reader's state grows from about 740 voltages to about 7,140 (6,144 links and the last beat's
+256 key activities among them).
+The bank's own numbers (53,512 of CF's 1,002,415 and 52,456 of CFH's 1,004,267; CF has 154 cells a layer, CFH 143: the drives of the key lines, the value lines and the write
+strength) are ordinary weights, as CL5's clumps' are. They read sums of cell voltages, which signed pairs of
+conductances can make.
+It is my reading of the idea and not the only one. ChatGPT is trying its own on its branch.
+
+WHAT RUNS
+Arms: CF, the cascade with the bank; CFH, the cascade with memory cells and the bank. Three seeds each (1, 2, 3),
+about a million trained numbers, talk_world's text, circuit_lang3's practice (6,000 updates of 64 readers x 256
+characters, restarts 1 in 32) and its tests, so that CL3's C and CH runs (three seeds each, finished at 04:52 UTC
+today; pass_marks_cl3_cascade_parts.txt, NOTE 4) are the runs to beat. Their figures are written into the script.
+The circuit's numbers step at 0.125, the rate CL3 chose for C and for CH. The bank's own numbers step at a rate
+found by CL5's search: seed 7, 600 updates, 0.002 and 0.005 to start with, one more rate 2.5 times beyond the
+better one while it is at the edge of what was tried, at most twice each way.
+Two more tests of each marked run, on the fresh sessions from rest: 'wiped', with every link put back to rest at
+every line end, so the links can carry nothing from one line to the next; and 'cut', with the bank's outputs held
+at rest.
+CL3's runs were made on the first machine's card and these are made on the second's. The scripts, text and seeds
+are the same; the cards differ in how they round.
+
+THE MARKS (each must hold on every one of seeds 1, 2 and 3; fresh sessions, from rest, questions about things told,
+unless said; C's and CH's figures are CL3's: C 56.14, 55.85, 53.95; CH 61.53, 58.77, 59.90)
+  V0  The test is sound for the arm: from rest and carried on agree within 10 points. Judged arm by arm.
+  F1  The links help the cascade: CF is 5 points or more above C.
+  F2  They keep things longer: at 11 turns or more since the thing was told or changed, CF is 10 points or more
+      above C (25.00, 26.67, 21.11).
+  F3  It is the links that do it: with the links wiped at every line end, CF falls by 10 points or more.
+  F4  The wording does not pay for it: CF's bits a character are within 0.02 of C's (0.1645, 0.1693, 0.1683) or
+      below.
+  H1  The links help on top of memory cells: CFH is 5 points or more above CH.
+  H2  At 11 turns or more CFH is 10 points or more above CH (28.89, 31.67, 26.11).
+  H3  With the links wiped at every line end, CFH falls by 10 points or more.
+  H4  CFH's bits a character are within 0.02 of CH's (0.1592, 0.1625, 0.1590) or below.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+CL3's first-group digest. Toy runs of this script on my own machine (100 updates, about 120,000 numbers, replies
+all wrong, as they should be after so little). Nothing of CL4 or CL5, and no run of this script at full size.
+
+WHAT I EXPECT (my chance that the line holds on every seed)
+  V0: CF 80%, CFH 75%.   F1 45%.  F2 30%.  F3 50%.  F4 80%.   H1 30%.  H2 20%.  H3 45%.  H4 80%.
+My guess for the means: CF 61, CFH 64 (C 55.31, CH 60.07).
+Why not higher: 6,000 updates may be too few for the key lines to settle on what to file under which line; a
+stretch of 256 characters shows practice only about five turns of cause and effect, the same limit the cells have;
+and the bank hands the circuit what came next last time, which helps a name or a town more than a cup that has
+been swapped. Why not lower: the lookup needs no learning to be of use, since even an unpractised bank returns what
+followed a like moment earlier in the session.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. H1 passes: the bank has passed its own marks on top of memory cells, so v1's revision
+   (pass_marks_v1_run1.txt, rule 2) may add it.
+2. F1 passes and H1 fails: links help a cascade that has no memory cells and add less than the mark to one that
+   has them. I report both. The core for v1's revision is then the arm with the highest mean among C, CH, CF and
+   CFH (CL5's arms too, once in), the one with fewer parts if two are within 2 points.
+3. F1 or H1 passes and its wiped test (F3 or H3) fails: the gain is not from carrying things across lines, and it
+   is not claimed as memory.
+4. Neither F1 nor H1 passes: the links as built here do not earn their numbers at this size and practice, and I
+   say so plainly. The look at the bank after practice (how sharp the keys are, how hard it writes, how many links
+   moved) is reported so the owner can see whether it was used at all.
+5. No arm is run again with other settings under these marks. There is no declared revision.
+
+WHERE AND WHEN
+On the second rented machine, whose card v1's three runs fill until about 12:50 UTC. The selftest on the card and
+the rate search start now, one run at a time beside v1's runs; they are short (about half an hour in all) and slow
+v1's runs a little while they last. The six marked runs start when v1's runs have ended, by a script that waits
+for them. Nothing is stopped for this test.
+
+COST
+About an hour and a half of the second machine at USD 0.501 an hour: under USD 1. Nothing else is rented.

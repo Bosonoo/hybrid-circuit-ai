@@ -191,7 +191,7 @@ def multiplier(k):
 
 
 def fit(name,c,ds,device,source,updates=STEPS,prefix="Q1",loader=load,
-        factors=multiplier,rate=.00115,objective_fn=objective,block=BLOCK,frozen=FROZEN):
+        factors=multiplier,rate=.00115,objective_fn=objective,block=BLOCK,frozen=FROZEN,addition=None):
     seed = int(name[1])
     stem = prefix+"_"+name
     if (WORK/f"{stem}.pt").exists():
@@ -202,7 +202,11 @@ def fit(name,c,ds,device,source,updates=STEPS,prefix="Q1",loader=load,
                 total=sum(v.numel() for v in net.parameters()),trainable=count(net),
                 state=sum(v.numel() for v in net.start(1)),model_parent=digest(net.state_dict()),
                 updates=0,milestones=[])
-    assert meta["total"]==prior["total"] and meta["state"]==prior["state"]
+    if addition is None:
+        assert meta["total"]==prior["total"]
+    else:
+        addition(net,prior,meta)
+    assert meta["state"]==prior["state"]
     print(clock(),stem,meta["trainable"],flush=True)
     groups = {}
     for k,v in net.named_parameters():

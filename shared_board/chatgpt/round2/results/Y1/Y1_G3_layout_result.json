@@ -1,0 +1,1590 @@
+{
+  "D": {
+    "ack": 0,
+    "before": 0,
+    "early_ink": 0,
+    "early_move": 0,
+    "inputs": "d109e5b8951538eae93f5cd7",
+    "n": 320,
+    "normal": {
+      "ack": 0,
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "corner": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "diamond": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "heart": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "line": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "ring": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "square": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "star": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "triangle": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "zigzag": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          }
+        },
+        "coverage": 1.0,
+        "empty": 0,
+        "ends": 640,
+        "exact_count": 320,
+        "extra": 0,
+        "made": 640,
+        "n": 320,
+        "pairs": 160,
+        "pending": 0,
+        "starts": 640,
+        "stray": 0.0,
+        "strokes": 640,
+        "whole": 320
+      },
+      "finished": 320,
+      "future": 0,
+      "ink": 320,
+      "move": 320,
+      "n": 320,
+      "quiet": 0
+    }
+  },
+  "H": {
+    "ack": 400,
+    "before": 3,
+    "clear": {
+      "ack": 0,
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 0.14542936288088643,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.8062499999999999,
+            "stroke": 0,
+            "whole": 0
+          },
+          "corner": {
+            "coverage": 0.0,
+            "n": 64,
+            "starts": 0,
+            "stray": 1.0,
+            "stroke": 0,
+            "whole": 0
+          },
+          "diamond": {
+            "coverage": 0.04986149584487535,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.9,
+            "stroke": 0,
+            "whole": 0
+          },
+          "heart": {
+            "coverage": 0.01662049861495845,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.9375,
+            "stroke": 0,
+            "whole": 0
+          },
+          "line": {
+            "coverage": 0.29085872576177285,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.65,
+            "stroke": 0,
+            "whole": 0
+          },
+          "ring": {
+            "coverage": 0.0,
+            "n": 64,
+            "starts": 0,
+            "stray": 1.0,
+            "stroke": 0,
+            "whole": 0
+          },
+          "square": {
+            "coverage": 0.0,
+            "n": 64,
+            "starts": 0,
+            "stray": 1.0,
+            "stroke": 0,
+            "whole": 0
+          },
+          "star": {
+            "coverage": 0.055401662049861494,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.7625,
+            "stroke": 0,
+            "whole": 0
+          },
+          "triangle": {
+            "coverage": 0.08310249307479224,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.7375,
+            "stroke": 0,
+            "whole": 0
+          },
+          "zigzag": {
+            "coverage": 0.26869806094182824,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.3625,
+            "stroke": 0,
+            "whole": 0
+          }
+        },
+        "coverage": 0.055401662049861494,
+        "empty": 0,
+        "ends": 0,
+        "exact_count": 320,
+        "extra": 0,
+        "made": 0,
+        "n": 320,
+        "pairs": 0,
+        "pending": 0,
+        "starts": 0,
+        "stray": 0.8500000000000001,
+        "strokes": 640,
+        "whole": 0
+      },
+      "finished": 320,
+      "future": 0,
+      "ink": 320,
+      "move": 320,
+      "n": 320,
+      "quiet": 0
+    },
+    "early_ink": 0,
+    "early_move": 0,
+    "exchange": {
+      "ack": 0,
+      "donor": {
+        "by_shape": {
+          "arc": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 40,
+            "stray": 0.0,
+            "stroke": 40,
+            "whole": 22
+          },
+          "corner": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 43
+          },
+          "diamond": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 34,
+            "stray": 0.0,
+            "stroke": 34,
+            "whole": 14
+          },
+          "heart": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 60,
+            "stray": 0.0,
+            "stroke": 36,
+            "whole": 8
+          },
+          "line": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 52,
+            "stray": 0.0,
+            "stroke": 52,
+            "whole": 25
+          },
+          "ring": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 39,
+            "stray": 0.0,
+            "stroke": 39,
+            "whole": 27
+          },
+          "square": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 50,
+            "stray": 0.0,
+            "stroke": 49,
+            "whole": 34
+          },
+          "star": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 38,
+            "stray": 0.0,
+            "stroke": 38,
+            "whole": 8
+          },
+          "triangle": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 34,
+            "stray": 0.0,
+            "stroke": 34,
+            "whole": 11
+          },
+          "zigzag": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 32,
+            "stray": 0.0,
+            "stroke": 32,
+            "whole": 4
+          }
+        },
+        "coverage": 1.0,
+        "empty": 0,
+        "ends": 601,
+        "exact_count": 320,
+        "extra": 0,
+        "made": 418,
+        "n": 320,
+        "pairs": 48,
+        "pending": 0,
+        "starts": 443,
+        "stray": 0.0,
+        "strokes": 640,
+        "whole": 98
+      },
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 0.8019390581717452,
+            "n": 64,
+            "starts": 8,
+            "stray": 0.3375,
+            "stroke": 8,
+            "whole": 0
+          },
+          "corner": {
+            "coverage": 0.8642659279778393,
+            "n": 64,
+            "starts": 32,
+            "stray": 0.34375,
+            "stroke": 32,
+            "whole": 0
+          },
+          "diamond": {
+            "coverage": 0.9002770083102494,
+            "n": 64,
+            "starts": 17,
+            "stray": 0.18125000000000002,
+            "stroke": 2,
+            "whole": 0
+          },
+          "heart": {
+            "coverage": 0.461218836565097,
+            "n": 64,
+            "starts": 28,
+            "stray": 0.38125,
+            "stroke": 4,
+            "whole": 0
+          },
+          "line": {
+            "coverage": 0.6869806094182825,
+            "n": 64,
+            "starts": 20,
+            "stray": 0.44375,
+            "stroke": 20,
+            "whole": 0
+          },
+          "ring": {
+            "coverage": 0.9515235457063712,
+            "n": 64,
+            "starts": 7,
+            "stray": 0.13125,
+            "stroke": 7,
+            "whole": 0
+          },
+          "square": {
+            "coverage": 0.8739612188365651,
+            "n": 64,
+            "starts": 18,
+            "stray": 0.025,
+            "stroke": 17,
+            "whole": 0
+          },
+          "star": {
+            "coverage": 0.7756232686980609,
+            "n": 64,
+            "starts": 22,
+            "stray": 0.09375,
+            "stroke": 6,
+            "whole": 0
+          },
+          "triangle": {
+            "coverage": 0.7950138504155124,
+            "n": 64,
+            "starts": 2,
+            "stray": 0.175,
+            "stroke": 2,
+            "whole": 0
+          },
+          "zigzag": {
+            "coverage": 0.649584487534626,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.38125000000000003,
+            "stroke": 0,
+            "whole": 0
+          }
+        },
+        "coverage": 0.8642659279778393,
+        "empty": 0,
+        "ends": 328,
+        "exact_count": 320,
+        "extra": 0,
+        "made": 98,
+        "n": 320,
+        "pairs": 0,
+        "pending": 0,
+        "starts": 154,
+        "stray": 0.15,
+        "strokes": 640,
+        "whole": 0
+      },
+      "finished": 320,
+      "future": 0,
+      "ink": 320,
+      "move": 320,
+      "n": 320,
+      "quiet": 0
+    },
+    "inputs": "49932fc252f41688c8083237",
+    "n": 320,
+    "normal": {
+      "ack": 0,
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 40,
+            "stray": 0.0,
+            "stroke": 40,
+            "whole": 23
+          },
+          "corner": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 45
+          },
+          "diamond": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 34,
+            "stray": 0.0,
+            "stroke": 34,
+            "whole": 14
+          },
+          "heart": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 59,
+            "stray": 0.0,
+            "stroke": 36,
+            "whole": 8
+          },
+          "line": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 52,
+            "stray": 0.0,
+            "stroke": 52,
+            "whole": 25
+          },
+          "ring": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 41,
+            "stray": 0.0,
+            "stroke": 41,
+            "whole": 29
+          },
+          "square": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 50,
+            "stray": 0.0,
+            "stroke": 49,
+            "whole": 34
+          },
+          "star": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 38,
+            "stray": 0.0,
+            "stroke": 38,
+            "whole": 8
+          },
+          "triangle": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 34,
+            "stray": 0.0,
+            "stroke": 34,
+            "whole": 10
+          },
+          "zigzag": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 32,
+            "stray": 0.0,
+            "stroke": 32,
+            "whole": 4
+          }
+        },
+        "coverage": 1.0,
+        "empty": 0,
+        "ends": 602,
+        "exact_count": 320,
+        "extra": 0,
+        "made": 420,
+        "n": 320,
+        "pairs": 49,
+        "pending": 0,
+        "starts": 444,
+        "stray": 0.0,
+        "strokes": 640,
+        "whole": 100
+      },
+      "finished": 320,
+      "future": 0,
+      "ink": 320,
+      "move": 320,
+      "n": 320,
+      "quiet": 0
+    }
+  },
+  "L": {
+    "ack": 406,
+    "before": 27,
+    "early_ink": 0,
+    "early_move": 0,
+    "inputs": "8b2a98fe7f113b835468341c",
+    "n": 320,
+    "normal": {
+      "ack": 0,
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 35,
+            "stray": 0.0,
+            "stroke": 35,
+            "whole": 17
+          },
+          "corner": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 46
+          },
+          "diamond": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 40,
+            "stray": 0.0,
+            "stroke": 40,
+            "whole": 22
+          },
+          "heart": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 40,
+            "whole": 17
+          },
+          "line": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 52,
+            "stray": 0.0,
+            "stroke": 52,
+            "whole": 25
+          },
+          "ring": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 41,
+            "stray": 0.0,
+            "stroke": 41,
+            "whole": 27
+          },
+          "square": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 50,
+            "stray": 0.0,
+            "stroke": 50,
+            "whole": 38
+          },
+          "star": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 42,
+            "stray": 0.0,
+            "stroke": 42,
+            "whole": 14
+          },
+          "triangle": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 40,
+            "stray": 0.0,
+            "stroke": 40,
+            "whole": 17
+          },
+          "zigzag": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 32,
+            "stray": 0.0,
+            "stroke": 32,
+            "whole": 9
+          }
+        },
+        "coverage": 1.0,
+        "empty": 0,
+        "ends": 607,
+        "exact_count": 320,
+        "extra": 0,
+        "made": 436,
+        "n": 320,
+        "pairs": 57,
+        "pending": 0,
+        "starts": 460,
+        "stray": 0.0,
+        "strokes": 640,
+        "whole": 116
+      },
+      "finished": 320,
+      "future": 0,
+      "ink": 320,
+      "move": 320,
+      "n": 320,
+      "quiet": 0
+    }
+  },
+  "S": {
+    "ack": 0,
+    "before": 0,
+    "early_ink": 0,
+    "early_move": 0,
+    "inputs": "ac2d730f5da64edb0e7e7a34",
+    "n": 640,
+    "normal": {
+      "ack": 0,
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "corner": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "diamond": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "heart": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "line": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "ring": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "square": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "star": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "triangle": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "zigzag": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          }
+        },
+        "coverage": 1.0,
+        "empty": 0,
+        "ends": 640,
+        "exact_count": 640,
+        "extra": 0,
+        "made": 640,
+        "n": 640,
+        "pairs": null,
+        "pending": 0,
+        "starts": 640,
+        "stray": 0.0,
+        "strokes": 640,
+        "whole": 640
+      },
+      "finished": 640,
+      "future": 0,
+      "ink": 640,
+      "move": 640,
+      "n": 640,
+      "quiet": 0
+    },
+    "substitute": {
+      "ack": 0,
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 0.4390581717451524,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.71875,
+            "stroke": 0,
+            "whole": 0
+          },
+          "corner": {
+            "coverage": 0.3684210526315789,
+            "n": 64,
+            "starts": 9,
+            "stray": 0.8125,
+            "stroke": 0,
+            "whole": 0
+          },
+          "diamond": {
+            "coverage": 0.47506925207756234,
+            "n": 64,
+            "starts": 14,
+            "stray": 0.53125,
+            "stroke": 0,
+            "whole": 0
+          },
+          "heart": {
+            "coverage": 0.260387811634349,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.5875,
+            "stroke": 0,
+            "whole": 0
+          },
+          "line": {
+            "coverage": 0.3407202216066482,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.9125,
+            "stroke": 0,
+            "whole": 0
+          },
+          "ring": {
+            "coverage": 0.4404432132963989,
+            "n": 64,
+            "starts": 3,
+            "stray": 0.475,
+            "stroke": 0,
+            "whole": 0
+          },
+          "square": {
+            "coverage": 0.39058171745152354,
+            "n": 64,
+            "starts": 8,
+            "stray": 0.475,
+            "stroke": 0,
+            "whole": 0
+          },
+          "star": {
+            "coverage": 0.4113573407202216,
+            "n": 64,
+            "starts": 2,
+            "stray": 0.55625,
+            "stroke": 0,
+            "whole": 0
+          },
+          "triangle": {
+            "coverage": 0.3047091412742382,
+            "n": 64,
+            "starts": 11,
+            "stray": 0.6625,
+            "stroke": 0,
+            "whole": 0
+          },
+          "zigzag": {
+            "coverage": 0.2880886426592798,
+            "n": 64,
+            "starts": 0,
+            "stray": 0.75,
+            "stroke": 0,
+            "whole": 0
+          }
+        },
+        "coverage": 0.3656509695290859,
+        "empty": 0,
+        "ends": 51,
+        "exact_count": 640,
+        "extra": 0,
+        "made": 0,
+        "n": 640,
+        "pairs": null,
+        "pending": 0,
+        "starts": 47,
+        "stray": 0.63125,
+        "strokes": 640,
+        "whole": 0
+      },
+      "finished": 640,
+      "future": 0,
+      "ink": 640,
+      "move": 640,
+      "n": 640,
+      "quiet": 0
+    }
+  },
+  "WD": {
+    "ack": 0,
+    "before": 0,
+    "early_ink": 0,
+    "early_move": 0,
+    "inputs": "5c673bfebfe645e01be48ba2",
+    "n": 320,
+    "normal": {
+      "ack": 0,
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "corner": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "diamond": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "heart": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "line": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "ring": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "square": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "star": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "triangle": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          },
+          "zigzag": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 64
+          }
+        },
+        "coverage": 1.0,
+        "empty": 0,
+        "ends": 640,
+        "exact_count": 320,
+        "extra": 0,
+        "made": 640,
+        "n": 320,
+        "pairs": 160,
+        "pending": 0,
+        "starts": 640,
+        "stray": 0.0,
+        "strokes": 640,
+        "whole": 320
+      },
+      "finished": 320,
+      "future": 0,
+      "ink": 320,
+      "move": 320,
+      "n": 320,
+      "quiet": 0
+    }
+  },
+  "WH": {
+    "ack": 381,
+    "before": 3,
+    "early_ink": 0,
+    "early_move": 0,
+    "inputs": "c84515293632833ebe3ca65c",
+    "n": 320,
+    "normal": {
+      "ack": 0,
+      "draw": {
+        "by_shape": {
+          "arc": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 42,
+            "stray": 0.0,
+            "stroke": 42,
+            "whole": 23
+          },
+          "corner": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 64,
+            "stray": 0.0,
+            "stroke": 64,
+            "whole": 46
+          },
+          "diamond": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 40,
+            "stray": 0.0,
+            "stroke": 40,
+            "whole": 22
+          },
+          "heart": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 63,
+            "stray": 0.0,
+            "stroke": 42,
+            "whole": 18
+          },
+          "line": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 50,
+            "stray": 0.0,
+            "stroke": 50,
+            "whole": 27
+          },
+          "ring": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 40,
+            "stray": 0.0,
+            "stroke": 40,
+            "whole": 29
+          },
+          "square": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 53,
+            "stray": 0.0,
+            "stroke": 51,
+            "whole": 38
+          },
+          "star": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 40,
+            "stray": 0.0,
+            "stroke": 40,
+            "whole": 13
+          },
+          "triangle": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 38,
+            "stray": 0.0,
+            "stroke": 38,
+            "whole": 15
+          },
+          "zigzag": {
+            "coverage": 1.0,
+            "n": 64,
+            "starts": 32,
+            "stray": 0.0,
+            "stroke": 32,
+            "whole": 7
+          }
+        },
+        "coverage": 1.0,
+        "empty": 0,
+        "ends": 607,
+        "exact_count": 320,
+        "extra": 0,
+        "made": 439,
+        "n": 320,
+        "pairs": 59,
+        "pending": 0,
+        "starts": 462,
+        "stray": 0.0,
+        "strokes": 640,
+        "whole": 119
+      },
+      "finished": 320,
+      "future": 0,
+      "ink": 320,
+      "move": 320,
+      "n": 320,
+      "quiet": 0
+    }
+  },
+  "ended": "2026-12-15 02:32:40 UTC",
+  "interim": 20,
+  "meta": {
+    "elapsed": 2426.878,
+    "ended": "2026-12-15 02:21:35 UTC",
+    "milestones": [
+      {
+        "loss": {
+          "chat": 0.3200984,
+          "links": 0.57018897,
+          "mix": 3.33774592,
+          "route": 15.46757812
+        },
+        "step": 300
+      },
+      {
+        "loss": {
+          "chat": 0.48358905,
+          "links": 0.68727036,
+          "mix": 3.95323817,
+          "route": 4.58952474
+        },
+        "step": 600
+      },
+      {
+        "loss": {
+          "chat": 0.45332975,
+          "links": 0.66392504,
+          "mix": 3.97968572,
+          "route": 3.19413839
+        },
+        "step": 900
+      },
+      {
+        "loss": {
+          "chat": 0.39902302,
+          "links": 0.75038815,
+          "mix": 3.92633031,
+          "route": 3.1254954
+        },
+        "step": 1200
+      },
+      {
+        "loss": {
+          "chat": 0.44411087,
+          "links": 0.69452833,
+          "mix": 4.0735967,
+          "route": 2.89066854
+        },
+        "step": 1500
+      },
+      {
+        "loss": {
+          "chat": 0.34308805,
+          "links": 0.68351294,
+          "mix": 4.08599243,
+          "route": 3.42373088
+        },
+        "step": 1800
+      },
+      {
+        "loss": {
+          "chat": 0.37731425,
+          "links": 0.63576806,
+          "mix": 3.97419179,
+          "route": 2.92996236
+        },
+        "step": 2100
+      },
+      {
+        "loss": {
+          "chat": 0.31092081,
+          "links": 0.66171462,
+          "mix": 4.0550504,
+          "route": 3.08139974
+        },
+        "step": 2400
+      },
+      {
+        "loss": {
+          "chat": 0.35661904,
+          "links": 0.6750735,
+          "mix": 4.03709793,
+          "route": 2.75475952
+        },
+        "step": 2700
+      },
+      {
+        "loss": {
+          "chat": 0.36796087,
+          "links": 0.6559461,
+          "mix": 4.02411804,
+          "route": 2.78911458
+        },
+        "step": 3000
+      },
+      {
+        "loss": {
+          "chat": 0.3334753,
+          "links": 0.64482358,
+          "mix": 3.91823374,
+          "route": 2.695849
+        },
+        "step": 3300
+      },
+      {
+        "loss": {
+          "chat": 0.24352349,
+          "links": 0.64688263,
+          "mix": 3.9668335,
+          "route": 2.62826619
+        },
+        "step": 3600
+      },
+      {
+        "loss": {
+          "chat": 0.34106855,
+          "links": 0.64227683,
+          "mix": 3.99655431,
+          "route": 2.59760661
+        },
+        "step": 3900
+      },
+      {
+        "loss": {
+          "chat": 0.35329828,
+          "links": 0.64872678,
+          "mix": 3.93212763,
+          "route": 2.44490173
+        },
+        "step": 4200
+      },
+      {
+        "loss": {
+          "chat": 0.32228626,
+          "links": 0.66777261,
+          "mix": 3.91538518,
+          "route": 2.40874939
+        },
+        "step": 4500
+      },
+      {
+        "loss": {
+          "chat": 0.37736559,
+          "links": 0.65521056,
+          "mix": 3.93158162,
+          "route": 2.33412191
+        },
+        "step": 4800
+      },
+      {
+        "loss": {
+          "chat": 0.43963423,
+          "links": 0.81840509,
+          "mix": 3.86654739,
+          "route": 2.31107178
+        },
+        "step": 5100
+      },
+      {
+        "loss": {
+          "chat": 0.27949527,
+          "links": 0.64492613,
+          "mix": 3.73031235,
+          "route": 2.23660258
+        },
+        "step": 5400
+      },
+      {
+        "loss": {
+          "chat": 0.2853981,
+          "links": 0.62597758,
+          "mix": 3.65895182,
+          "route": 2.22660868
+        },
+        "step": 5700
+      },
+      {
+        "loss": {
+          "chat": 0.32706223,
+          "links": 0.60262057,
+          "mix": 3.63193715,
+          "route": 2.22664876
+        },
+        "step": 6000
+      },
+      {
+        "loss": {
+          "chat": 0.32870131,
+          "links": 0.62706305,
+          "mix": 3.5743955,
+          "route": 2.215802
+        },
+        "step": 6300
+      },
+      {
+        "loss": {
+          "chat": 0.2546881,
+          "links": 0.58024139,
+          "mix": 3.58157628,
+          "route": 2.20637492
+        },
+        "step": 6600
+      },
+      {
+        "loss": {
+          "chat": 0.24049683,
+          "links": 0.63178749,
+          "mix": 3.59856974,
+          "route": 2.21073893
+        },
+        "step": 6900
+      },
+      {
+        "loss": {
+          "chat": 0.28433329,
+          "links": 0.61111342,
+          "mix": 3.55833486,
+          "route": 2.2070284
+        },
+        "step": 7200
+      },
+      {
+        "loss": {
+          "chat": 0.25237673,
+          "links": 0.63935598,
+          "mix": 3.51566035,
+          "route": 2.20019185
+        },
+        "step": 7500
+      },
+      {
+        "loss": {
+          "chat": 0.23637919,
+          "links": 0.62027276,
+          "mix": 3.43090668,
+          "route": 2.18951986
+        },
+        "step": 7800
+      },
+      {
+        "loss": {
+          "chat": 0.27317543,
+          "links": 0.59732056,
+          "mix": 3.37932968,
+          "route": 2.17839457
+        },
+        "step": 8100
+      },
+      {
+        "loss": {
+          "chat": 0.30050793,
+          "links": 0.59004345,
+          "mix": 3.38710225,
+          "route": 2.18078979
+        },
+        "step": 8400
+      },
+      {
+        "loss": {
+          "chat": 0.28408915,
+          "links": 0.58977884,
+          "mix": 3.38727875,
+          "route": 2.17577555
+        },
+        "step": 8700
+      },
+      {
+        "loss": {
+          "chat": 0.29752477,
+          "links": 0.61185703,
+          "mix": 3.33401922,
+          "route": 2.17334859
+        },
+        "step": 9000
+      },
+      {
+        "loss": {
+          "chat": 0.27068841,
+          "links": 0.60616067,
+          "mix": 3.28483098,
+          "route": 2.16547465
+        },
+        "step": 9300
+      },
+      {
+        "loss": {
+          "chat": 0.24638575,
+          "links": 0.5653183,
+          "mix": 3.28928324,
+          "route": 2.1700885
+        },
+        "step": 9600
+      },
+      {
+        "loss": {
+          "chat": 0.24153209,
+          "links": 0.57263107,
+          "mix": 3.23045553,
+          "route": 2.16444356
+        },
+        "step": 9900
+      },
+      {
+        "loss": {
+          "chat": 0.22933362,
+          "links": 0.56989981,
+          "mix": 3.16743952,
+          "route": 2.17404867
+        },
+        "step": 10200
+      },
+      {
+        "loss": {
+          "chat": 0.20936818,
+          "links": 0.57298864,
+          "mix": 3.1367986,
+          "route": 2.17469767
+        },
+        "step": 10500
+      },
+      {
+        "loss": {
+          "chat": 0.20710063,
+          "links": 0.59243253,
+          "mix": 3.24825974,
+          "route": 2.17202047
+        },
+        "step": 10800
+      },
+      {
+        "loss": {
+          "chat": 0.20655754,
+          "links": 0.59555092,
+          "mix": 3.15503565,
+          "route": 2.171203
+        },
+        "step": 11100
+      },
+      {
+        "loss": {
+          "chat": 0.19592886,
+          "links": 0.55519613,
+          "mix": 3.10851517,
+          "route": 2.16838603
+        },
+        "step": 11400
+      },
+      {
+        "loss": {
+          "chat": 0.265189,
+          "links": 0.55893148,
+          "mix": 3.13065694,
+          "route": 2.16466736
+        },
+        "step": 11700
+      },
+      {
+        "loss": {
+          "chat": 0.22662381,
+          "links": 0.57349962,
+          "mix": 3.12240829,
+          "route": 2.16011637
+        },
+        "step": 12000
+      },
+      {
+        "loss": {
+          "chat": 0.22505914,
+          "links": 0.55403805,
+          "mix": 3.10824865,
+          "route": 2.16663106
+        },
+        "step": 12300
+      },
+      {
+        "loss": {
+          "chat": 0.22729363,
+          "links": 0.62525139,
+          "mix": 3.03031158,
+          "route": 2.16334066
+        },
+        "step": 12600
+      },
+      {
+        "loss": {
+          "chat": 0.26297628,
+          "links": 0.54088739,
+          "mix": 3.05146306,
+          "route": 2.16958496
+        },
+        "step": 12900
+      },
+      {
+        "loss": {
+          "chat": 0.27204568,
+          "links": 0.55448405,
+          "mix": 3.03639628,
+          "route": 2.16680237
+        },
+        "step": 13200
+      },
+      {
+        "loss": {
+          "chat": 0.24895144,
+          "links": 0.58123131,
+          "mix": 3.03114268,
+          "route": 2.16532471
+        },
+        "step": 13500
+      },
+      {
+        "loss": {
+          "chat": 0.18185978,
+          "links": 0.55760644,
+          "mix": 3.10303218,
+          "route": 2.16094543
+        },
+        "step": 13800
+      },
+      {
+        "loss": {
+          "chat": 0.20939482,
+          "links": 0.54814841,
+          "mix": 3.05409139,
+          "route": 2.16476135
+        },
+        "step": 14100
+      },
+      {
+        "loss": {
+          "chat": 0.18484022,
+          "links": 0.56076463,
+          "mix": 3.03419037,
+          "route": 2.16571838
+        },
+        "step": 14400
+      }
+    ],
+    "model_hash": "19e9b735f1ba9d7d37b498ea3d69563b461900063e31cf745355ec0c185adfb5",
+    "model_parent": "3cd81018cf786862dab9bdf137903eeb1f8700be313b68a5400f1e0c935cb0dd",
+    "name": "G3",
+    "parent": "03c1ea6c0212eeae03337ecf",
+    "practice": "f89f97f103826e53cd9dfbd0",
+    "previous": "O1R",
+    "started": "2026-12-15 01:41:07 UTC",
+    "state": 128081,
+    "total": 4756274,
+    "trainable": 2793434,
+    "updates": 14400
+  },
+  "name": "G3",
+  "note": {
+    "ack": 0,
+    "before": 0,
+    "early_ink": 0,
+    "early_move": 0,
+    "inputs": "322fe46a07c4c49dfbde178f",
+    "n": 320,
+    "normal": {
+      "ack": 132,
+      "finished": 320,
+      "future": 0,
+      "ink": 0,
+      "move": 0,
+      "n": 320,
+      "quiet": 320
+    }
+  },
+  "salt": 140621,
+  "started": "2026-12-15 02:32:06 UTC",
+  "talk": {
+    "ack": 0,
+    "before": 0,
+    "early_ink": 0,
+    "early_move": 0,
+    "inputs": "4a7ec45630c981b42157d67b",
+    "n": 384,
+    "normal": {
+      "ack": 0,
+      "finished": 384,
+      "future": 0,
+      "ink": 0,
+      "move": 0,
+      "n": 384,
+      "quiet": 384
+    }
+  },
+  "ticks": 320
+}

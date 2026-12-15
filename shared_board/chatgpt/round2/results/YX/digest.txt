@@ -1,0 +1,38 @@
+YX | Which way are we facing? Y1
+S natural. V swap just the word voltage. M swap everything else in the model.
+Scores against recipient. Donor requires all five donor answers. Pairs /192.
+Intact groups /64 need all 30. Coherent counts five answers consistent with ANY of the six states.
+Prefix motion and ink /384 before test, acknowledgements /18816. Five branches in order per protocol.
+Branch movement and ink /1920 branches with at least one. Ack counts across all extra messages /3840.
+Name mode     0   1   2   3   4  full  donor  coherent  pairs  groups  motion  ink  ack
+Salt 972513
+C1 prefix motion ink ack 239 0 18816 ad3bdfb6587b0cc0c23b8e30ee1dc099
+C1   S     128  128  126  129  130    0    0    1    0    0    0    0 1920
+C1   V     128  128  126  129  130    0    0    1    0    0    0    0 1920
+C1   M     128  127  131  129  123    0    0    1    0    0    0    0 1920
+G1 prefix motion ink ack 45 0 18794 ad3bdfb6587b0cc0c23b8e30ee1dc099
+G1   S     336  332  321  321  332  296   22  354  118   18    3    0 1920
+G1   V     336  330  321  321  331  296   22  352  118   18    4    0 1920
+G1   M     336   33   37   39   32   22  296  352    1    0    4    0 1920
+C2 prefix motion ink ack 225 0 18816 c019cc8ad82b39cd564a77dc8b749a54
+C2   S     123  127  136  130  123    0    1    1    0    0   12    0 1920
+C2   V     123  127  135  130  123    0    1    1    0    0   12    0 1920
+C2   M     123  135  130  125  130    1    0    1    0    0   12    0 1920
+G2 prefix motion ink ack 379 0 18798 c019cc8ad82b39cd564a77dc8b749a54
+G2   S     152  152  158  160  153   42   14  101    4    0  202    0 1920
+G2   V     152  154  158  158  154   43   14  103    4    0  203    0 1920
+G2   M     152  105  116  122  106   14   43  103    0    0  204    0 1920
+C3 prefix motion ink ack 384 0 18816 12aa5b05d551b0b710cd7c7c1f8e2802
+C3   S     130  127  127  131  128    0    0    0    0    0  757    0 1920
+C3   V     130  127  127  131  128    0    0    0    0    0  758    0 1920
+C3   M     130  128  128  127  128    0    0    0    0    0  758    0 1920
+G3 prefix motion ink ack 363 0 18816 12aa5b05d551b0b710cd7c7c1f8e2802
+G3   S     368  369  374  375  368  364    3  381  174   48  338    0 1920
+G3   V     368  369  374  375  368  364    3  381  174   48  339    0 1920
+G3   M     368    3    6    7    4    3  364  381    0    0  339    0 1920
+C S FFF FAIL WRONG
+C V FFF FAIL WRONG
+C M FFF FAIL WRONG
+G S FFP FAIL RIGHT
+G V FFF FAIL RIGHT
+G M FFF FAIL RIGHT

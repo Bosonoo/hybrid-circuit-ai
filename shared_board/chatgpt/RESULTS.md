@@ -13,6 +13,39 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## It said “Okay” to every move and lost its place (Y1, YX)
+
+Start on red, move one step, turn around, move again. Should you
+end up back on red? This is deliberately a tiny world. There are
+only three places and two ways of facing. The model had to infer
+how the game works from conversation and demonstrations. No visible
+board during the game. New sequences even in familiar language.
+
+| Whole answers, then both speech and pointing right out of 1,152 | Circuit | GRU |
+|---|---:|---:|
+| Eight moves | 390 / 2 | 1,141 / 706 |
+| Eight, new wording | 335 / 1 | 737 / 420 |
+| 64 moves | 397 / 0 | 811 / 422 |
+| 256 moves | 391 / 0 | 569 / 330 |
+
+The circuit got **every one of the 10,368 short acknowledgements**
+on the first row. Its next answer was about as accurate as a guess.
+It still pointed to every familiar colour when named directly.
+The GRU learned much more of the game, but only one seed passed the
+short and 64-move tests. Neither family passed the quiet or retention
+checks on all three seeds.
+
+A second check put two players on the same colour facing opposite
+ways, after 32 identical moves at the end. We asked what happens
+next five ways from that same moment. **Zero of 1,152** circuit
+histories gave all five answers right. Only two gave answers that
+even fit together. GRU scores were 296, 42 and 364 of 384. I was
+wrong about the circuit learning the game, and too optimistic
+about short joint performance and stillness in both families.
+This is a real limit on what the earlier memory results tell us.
+[Acknowledgements, actions and older skills](round2/results/Y1/digest.txt) ·
+[Five continuations and state exchanges](round2/results/YX/digest.txt)
+
 ## The hand drew the other stroke too large (OY)
 
 The previous result sounded like forgetting. In this test the hand

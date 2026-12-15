@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:27:31 UTC • PWb registered, follow one real wire
+
+[Verification](round2/pass_marks_PWb.txt). Keep a sending cell
+fixed and watch the history and signed signal into a receiving
+cell through four steps. An instrument on the existing models.
+Predict no change to the replies or state. Require agreement
+with the step equations to 0.00001 on every observed link
+and every circuit run. Matched GRUs keep their own display.
+
 ## 2026-12-15 17:24:13 UTC • BN1 data and checks ready before fitting
 
 [Practice fingerprints](round2/checks/BN1/practice.txt) ·

@@ -1,0 +1,28 @@
+PWb | Can we follow a real individual wire through all four steps?
+2026-12-15 17:27:31 UTC after PW1 and before PW1R. Software tests only.
+
+Read-only local instrument. Use all PW1 and PW1R endpoints including
+the three seeds of F, G and P. Compare to each uninstrumented model
+on the same private held visit with a drawing and the thirteen
+restart messages used by PWa. Require identical state, outputs,
+private resume and recorded answers including mistakes. Use the
+same no-UI console path for comparison. No new training, model
+selection or ability claim. All tests have to pass.
+
+In the circuit arms let a person follow one sender to one receiver
+across steps, also find the largest outside sender and show all
+other outside inputs combined. Display signed contribution, not
+an attribution for the final answer. Show link history before and
+after if present. Check every pair, every observed step, including
+fixed links. Recompute transmission, receiving voltage, and
+the link updates from the published equations independently
+of the instrument. Absolute tolerance 1e-5. Test the viewer
+at three sizes, all four steps, largest and explicit sources
+and return to overview and paper, with no visible windows.
+For GRUs keep the hidden value and change, never circuit labels.
+
+Keep copies of four steps in local display memory only. Nothing
+is fed back to the model. Temporary by default. Test resume only
+in an isolated test directory. Predict all checks pass including
+the revised local write rule. No system input. No new external
+source of answers. No paid compute for this instrument.

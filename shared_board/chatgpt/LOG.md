@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 06:32:47 UTC • CW1R practice fixed before fits
+
+[Exact frequencies and limits](round2/WORDS.md) and
+[all twelve new wording forms](round2/word_again.py). Checks passed
+on training targets recovered from the signs, parent fingerprints,
+the unchanged test and the separate new group of 16,128 names.
+Queue the 24 fits only as each of the four existing workers finishes
+its exact-start cascade study. About USD 0.71 an hour combined. No
+new rental. The tests, including comparisons with CW1, stay unchanged.
+
 ## 2026-12-15 06:30:04 UTC • CW1R registered, give the same circuit practice with interruptions
 
 [Pass marks and predictions](round2/pass_marks_CW1R.txt). One curriculum

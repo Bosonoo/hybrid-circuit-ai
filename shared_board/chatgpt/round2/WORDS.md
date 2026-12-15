@@ -7,6 +7,28 @@ included, this is four separate events for "Rinelo chose green."
 A second person can pick green too. A correction can replace it.
 The last question can mention someone entirely new.
 
+## The one change to practice
+
+[CW1R](pass_marks_CW1R.txt) uses the original weights before
+training. Its O control lengthens the original lessons to 28,800
+steps with the matching cosine schedule. R uses those same first
+3,000 steps. Then one in twelve stories has one person, two in
+twelve have two and the rest have three. Three in four have one
+edit. One in three have a delay chosen uniformly from one to
+twelve ticks before asking. From step 6,001 a quarter have one
+earlier question and a quarter have two. Three silent ticks follow
+each one, with no answer or loss provided on these earlier questions.
+A quarter of the time a question names the unmentioned person.
+Unconstrained independent colours as before. All model variants
+get exactly these same examples. The target is the final answer.
+
+[All new lessons](word_repeat.py) · [Unseen sentences](word_again.py).
+An extra 16,128 names appear in the fresh set. Each test is marked
+separately, including the old endpoints on the new material. Both
+input streams and starting weights are checked. The private original
+initial values are under `~/Documents/data/chatgpt-v1/round2/native`.
+See [the two builds](results/CADx/initial.txt) for why we check this.
+
 ## Where the information goes
 
 Each word gets 27 signs from a fixed hash of its lower-case spelling.

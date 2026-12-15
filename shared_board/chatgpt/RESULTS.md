@@ -13,6 +13,44 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## A moving boundary inside the circuit
+
+Think of three associations, A means B, B means C and C means
+green. These are fresh codes. [During the answer](round2/results/CPX/cuts.txt)
+we substituted the entire temporary link memory from a world
+where only one layer was different. Everything the model heard
+after the switch was identical, including the question. How
+often did it give the other world's answer?
+
+| Time of exchange | First link differs | Middle differs | Last differs |
+|---|---:|---:|---:|
+| Before the question | 94.0% | 97.1% | 96.7% |
+| After two quiet steps | 5.1% | 96.3% | 96.8% |
+| After five quiet steps | 3.0% | 3.7% | 90.6% |
+| After seven quiet steps | 3.1% | 3.0% | 12.3% |
+
+9,216 paired presentations in each cell. Each seed and both
+directions passed independently. These are donor matches among
+all cases. The two worlds can also differ in the original
+model's mistakes. The voltage-only exchange is the other side
+of the same pairing. It is a check on the procedure.
+
+[All marks](round2/results/CPX/digest.txt) survived keeping
+the connection memories fixed after the facts, except that the
+exchange itself substitutes a donor. The ordinary circuit got
+447 of 576 groups perfect at three links and 424 with writing
+disabled while answering. The fixed circuit and both GRUs got
+zero whole groups. Freezing a matrix after learning the current
+facts differs from never giving it any way to change.
+
+Our best evidence so far for a pulse consulting new facts in
+sequence. It need not rewrite the connections while answering.
+We changed a whole matrix, so we cannot name one wire for each
+association. No extra training, teacher or memory outside the
+model in ordinary operation. This remains a coded task with
+a supplied reading time, no measured claim of chaos or human
+reasoning.
+
 ## The position of a typing mistake matters
 
 [Four roles with one updated name](round2/results/B1t/digest.txt).

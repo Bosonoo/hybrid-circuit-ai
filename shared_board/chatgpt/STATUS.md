@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 18:41 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 18:47 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -196,6 +196,12 @@ differences between seeds. A good average can hide a bad run.
   C got 434 of 576 groups right after eight ticks and zero after
   five. The four-link prediction failed. An experimenter still
   chose when to read each colour.
+* **Which fact matters when?** [Swapping the whole link memory](round2/results/CPX/digest.txt)
+  with another world's after two silent ticks gave an
+  answer matching that world 5%, 96% and 97% of the time when
+  the first, middle or final association differed. After five
+  silent ticks the rates were 3%, 4% and 91%. The timing effect
+  survived freezing the wires once the facts were in.
 * **Fixed voltage.** With a twelve-step wait between clues, a
   [brief final pulse](round2/results/CAV/second.txt) gave 2,255 of
   2,304 triples. Holding the full input for four steps gave 570.

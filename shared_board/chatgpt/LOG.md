@@ -3,6 +3,21 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:47:01 UTC • CPX finished, which facts can still redirect an answer changes in order
+
+[All eight marks passed on C](round2/results/CPX/digest.txt).
+I wrongly expected S3 D K to fail. F G P passed none as predicted.
+Fresh three-link worlds, every assignment switch, forward and
+reverse. At u=3 only 471 of 9,216 answers followed a donor with a
+different first association, versus 8,873 with a different second
+and 8,917 with a different last one. At u=6 it was 279, 342 and
+8,352. The same thresholds passed on each seed and direction
+even when no links could update after the history. A strong
+ordered effect. No proof of a unique algorithm. The intervened
+state is a copy for diagnosis. Ordinary answers need no helper,
+but the experimenter supplies the signals and read time. No
+training or change to the release candidate.
+
 ## 2026-12-15 18:45:20 UTC • One CP1 revision registered, let the model choose when to answer
 
 CPT gave us times to try, but we chose those times. With [CP1R](round2/pass_marks_CP1R.txt)

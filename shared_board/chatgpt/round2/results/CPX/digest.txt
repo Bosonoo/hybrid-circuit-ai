@@ -1,0 +1,99 @@
+CPX | One association changed. Every choice measured at the same final tick.
+F and G have no live links. Their link intervention is identity by construction.
+For a given switch the donor and original swap positions for node-only exchange.
+All arms. Whole groups /96 and individual right out of size (768 or 1536).
+f definitions before colours, r reverse. Live means ordinary rule even for F G.
+run case   mode     whole right size    A L S
+C1   2f   live        94   765  768    P P P
+C1   2f   clamp       93   762  768    P P P
+C1   2r   live        95   766  768    P P P
+C1   2r   clamp       93   764  768    P P P
+C1   3f   live        83  1506 1536    P P P
+C1   3f   clamp       83  1510 1536    P P P
+C1   3r   live        75  1500 1536    P P P
+C1   3r   clamp       82  1511 1536    P P P
+C2   2f   live        95   767  768    P P P
+C2   2f   clamp       91   758  768    P P P
+C2   2r   live        95   767  768    P P P
+C2   2r   clamp       87   753  768    P P P
+C2   3f   live        71  1477 1536    P P P
+C2   3f   clamp       60  1451 1536    P P P
+C2   3r   live        78  1503 1536    P P P
+C2   3r   clamp       51  1426 1536    P P P
+C3   2f   live        95   767  768    P P P
+C3   2f   clamp       95   767  768    P P P
+C3   2r   live        95   766  768    P P P
+C3   2r   clamp       94   765  768    P P P
+C3   3f   live        69  1474 1536    P P P
+C3   3f   clamp       69  1479 1536    P P P
+C3   3r   live        71  1479 1536    P P P
+C3   3r   clamp       79  1497 1536    P P P
+F1   2f   live         0   404  768    F - -
+F1   2r   live         1   418  768    F - -
+F1   3f   live         0   767 1536    F - -
+F1   3r   live         0   772 1536    F - -
+F2   2f   live         0   383  768    F - -
+F2   2r   live         0   387  768    F - -
+F2   3f   live         0   769 1536    F - -
+F2   3r   live         0   769 1536    F - -
+F3   2f   live         0   388  768    F - -
+F3   2r   live         0   396  768    F - -
+F3   3f   live         0   762 1536    F - -
+F3   3r   live         0   769 1536    F - -
+G1   2f   live         0   379  768    F - -
+G1   2r   live         0   379  768    F - -
+G1   3f   live         0   771 1536    F - -
+G1   3r   live         0   772 1536    F - -
+G2   2f   live         0   379  768    F - -
+G2   2r   live         0   386  768    F - -
+G2   3f   live         0   773 1536    F - -
+G2   3r   live         0   762 1536    F - -
+G3   2f   live         0   381  768    F - -
+G3   2r   live         0   382  768    F - -
+G3   3f   live         0   769 1536    F - -
+G3   3r   live         0   769 1536    F - -
+P1   2f   live         0   385  768    F F F
+P1   2f   clamp        0   384  768    F F F
+P1   2r   live         0   380  768    F F F
+P1   2r   clamp        0   380  768    F F F
+P1   3f   live         0   770 1536    F F F
+P1   3f   clamp        0   771 1536    F F F
+P1   3r   live         0   767 1536    F F F
+P1   3r   clamp        0   767 1536    F F F
+P2   2f   live         0   381  768    F F F
+P2   2f   clamp        0   377  768    F F F
+P2   2r   live         0   381  768    F F F
+P2   2r   clamp        0   376  768    F F F
+P2   3f   live         0   765 1536    F F F
+P2   3f   clamp        0   764 1536    F F F
+P2   3r   live         0   765 1536    F F F
+P2   3r   clamp        0   762 1536    F F F
+P3   2f   live         0   434  768    F F F
+P3   2f   clamp        0   425  768    F F F
+P3   2r   live         0   401  768    F F F
+P3   2r   clamp        0   408  768    F F F
+P3   3f   live         0   773 1536    F F F
+P3   3f   clamp        0   770 1536    F F F
+P3   3r   live         0   766 1536    F F F
+P3   3r   clamp        0   769 1536    F F F
+Grades on the ordinary run. Only K also requires clamping.
+C A2 PPP PASS RIGHT
+C A3 PPP PASS RIGHT
+C L2 PPP PASS RIGHT
+C L3 PPP PASS RIGHT
+C S2 PPP PASS RIGHT
+C S3 PPP PASS WRONG
+C D PPP PASS WRONG
+C K PPP PASS WRONG
+F A2 FFF FAIL RIGHT
+F A3 FFF FAIL RIGHT
+G A2 FFF FAIL RIGHT
+G A3 FFF FAIL RIGHT
+P A2 FFF FAIL RIGHT
+P A3 FFF FAIL RIGHT
+P L2 FFF FAIL RIGHT
+P L3 FFF FAIL RIGHT
+P S2 FFF FAIL RIGHT
+P S3 FFF FAIL RIGHT
+P D FFF FAIL RIGHT
+P K FFF FAIL RIGHT

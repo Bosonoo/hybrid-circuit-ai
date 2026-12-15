@@ -598,6 +598,37 @@ one to four associations away from the end. Within each seed f
 and r flip presentation order only. Never treat those paired
 readings or the many switches as independent model replications.
 
+## CPX. Exchange the memory while an answer is moving
+
+Use all CP1 endpoints exactly as for CPT. In a group, a world
+with just one layer exchanged offers a different correct answer.
+Save the whole state of each variant at the same time. Swap only
+the matrix of changing connections and ask which answer wins.
+Each row counts all answers, including earlier mistakes.
+u=0 just precedes the question, u=1 follows the question tick,
+u=3 follows two additional silent steps and u=6 follows five.
+A switch at u=8 still leaves the last update before scoring.
+No observation after intervention changes the inputs or the score time.
+
+```sh
+python -I -B chain_switch_test.py check
+python -I -B chain_switch_test.py check --device cuda
+python -I -B chain_switch_report.py --check
+python -I -B chain_switch_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cuda
+python -I -B chain_switch_report.py --export
+python -I -B audit.py CP1 CPT CPX
+```
+
+[Predictions](pass_marks_CPX.txt) · [All marks](results/CPX/digest.txt)
+· [Every count](results/CPX/cuts.txt).
+All active swaps are symmetric. Observing the node-only intervention
+on the donor yields the same combination as a link-only intervention
+on its counterpart. Thus those two rows are controls on the pairing
+and the code. They are not independent bits of evidence. No wire
+here represents a named fact by design. A swap can change all
+6,400 stored numbers simultaneously. The world the donor saw differs
+in just one assignment layer.
+
 ## CAQ. Does the pulse depend on sensitive dynamics?
 
 Disturb all 27 inputs once with a vector independent of the answer

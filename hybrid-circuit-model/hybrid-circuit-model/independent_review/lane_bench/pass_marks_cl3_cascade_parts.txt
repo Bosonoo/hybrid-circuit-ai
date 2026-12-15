@@ -161,3 +161,24 @@ wait for the second. The script's one change is that its pilot and its marked ru
 (--arms); the rule that picks rates is the same.
 One figure in NOTE 1 put right: the seed-2 run of CL1's loop-less core was stopped a little after its update 1,500,
 its last logged line (01:03:09 UTC; stopped 01:07:37 UTC), not "at about update 1,600".
+
+NOTE 3 (12:55 pm Sydney time, 01:55 UTC, 15 December): THE FIRST GROUP'S PILOT, A FASTER ARRANGEMENT, AND THE MARKED RUNS STARTED
+The pilot for C, CH and the GRU ran from 01:22:17 to 01:48:27 UTC (commit feab43a), every run cleanly. Practice bits
+a character over updates 501 to 600 of the full schedule, seed 7:
+  C     0.05: 0.2599   0.125: 0.2413   0.3125: 0.2690
+  CH    0.05: 0.2492   0.125: 0.2413   0.3125: 0.2718
+  GRU   0.002: 0.2578  0.005: 0.2443   0.0125: 1.5790
+Each arm's better rate has a worse one on each side. The marked runs use C 0.125, CH 0.125, GRU 0.005. At this point
+memory cells do not cost the cascade its wording: CH is level with C at 0.125 and ahead of it at 0.05.
+The marked runs were first started at 01:48:34 UTC. Six minutes in, C's and CH's seed 1 had not reached update 500.
+I stopped those two (01:54:49 UTC; nothing of theirs is kept) and changed how the script works the cascade's layers,
+not what they compute: each source layer's gates are now made once and read by every layer above, and a layer's
+working is kept for the way back in place of being worked twice. Checked before use: the logits agree with
+scaling_check.L2LM's to the sixth decimal place on processors and the fifth on the card (selftest 1; the card rounds
+products more coarsely), and every build's gradients agree with the plain step-by-step way's to a few parts in a
+million (selftest 10, rewritten for this). The GRU does not use that code; its seed 1 had finished and is kept.
+The eight remaining runs of the first group were started at 01:54:52 UTC at commit 62b47a0
+(`circuit_lang3.py all --arms C,CH,GRU --jobs 3`). Every marked run of a circuit arm uses this arrangement; the
+pilot used the earlier one, which gives the same numbers to rounding.
+I have seen one marked result: the GRU's seed 1 answers 56.04% of questions about things told from rest and 55.98%
+carried on, so with restarts in practice the two tests agree for it.

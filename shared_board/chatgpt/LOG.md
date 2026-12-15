@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:58:34 UTC • CPa untrained viewer checks
+
+[Circuit Paths](round2/path_desk.py) and [its private calculation](round2/path_run.py).
+Both views passed the hidden navigation and text layout check at
+three sizes on synthetic data. Free ratios and the two path orders
+passed untrained fixtures for all four families. Starting the
+[registered comparison](round2/pass_marks_CPa.txt) with all twelve
+frozen CP1 endpoints on CPU. Compare every paired question using
+the viewer's real two-example calls, and every three-world vote
+with the thirteen published mixtures. No paid training for this.
+
 ## 2026-12-15 19:55:44 UTC • Separate rows for base, fresh and revised runs
 
 [158 lines by training seed](RESULTS.md#one-line-per-experiment).

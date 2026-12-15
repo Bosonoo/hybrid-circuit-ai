@@ -1,0 +1,384 @@
+{"messages":["We use the name Zaruyo for my dog.","We use the name Mavoduca for my cat.","My mistake, my cat is called Resuwoto.","Type out the name I gave my cat."]}
+{"messages":["We use the name Zaruyo for my dog.","We use the name Mavoduca for my cat.","My mistake, my cat is called Zaqopah.","Type out the name I gave my cat."]}
+{"messages":["I should mention that my cat is called Giwoj.","We use the name Keqisej for my dog.","My dog is now called Kuruuon instead.","Can you type in the name of my dog?"]}
+{"messages":["I should mention that my cat is called Giwoj.","We use the name Keqisej for my dog.","My dog is now called Vake instead.","Can you type in the name of my dog?"]}
+{"messages":["We use the name Cuniia for my cat.","For my dog I picked the name Levad.","Make that Curanubu for my dog.","Please enter my dog's name in the field."]}
+{"messages":["We use the name Cuniia for my cat.","For my dog I picked the name Levad.","Make that Payii for my dog.","Please enter my dog's name in the field."]}
+{"messages":["I should mention that my dog is called Luppde.","For my cat I picked the name Tifumel.","My cat is now called Waga instead.","Please key in the name of my cat."]}
+{"messages":["I should mention that my dog is called Luppde.","For my cat I picked the name Tifumel.","My cat is now called Pomat instead.","Please key in the name of my cat."]}
+{"messages":["People call my cat Pesime.","I gave the name Batuhevv to my dog.","I got that wrong, I call my cat Suputojo.","Enter my cat's name here please."]}
+{"messages":["People call my cat Pesime.","I gave the name Batuhevv to my dog.","I got that wrong, I call my cat Lifu.","Enter my cat's name here please."]}
+{"messages":["I gave the name Saduside to my cat.","People call my dog Wanoyay.","My mistake, my cat is called Casupaci.","Enter my cat's name here please."]}
+{"messages":["I gave the name Saduside to my cat.","People call my dog Wanoyay.","My mistake, my cat is called Zugeyix.","Enter my cat's name here please."]}
+{"messages":["When I call my dog I say Duqq.","When I call my cat I say Yaaip.","Make that Denali for my cat.","Put the name of my cat in this box."]}
+{"messages":["When I call my dog I say Duqq.","When I call my cat I say Yaaip.","Make that Zebeduto for my cat.","Put the name of my cat in this box."]}
+{"messages":["I should mention that my dog is called Bonomere.","People call my cat Vaau.","Sorry, the right name for my dog is Ladeye.","Type the name I use for my dog."]}
+{"messages":["I should mention that my dog is called Bonomere.","People call my cat Vaau.","Sorry, the right name for my dog is Lasipi.","Type the name I use for my dog."]}
+{"messages":["I gave the name Puxomu to my cat.","We use the name Joducata for my dog.","My mistake, my cat is called Ruwid.","I'd like you to type my cat's name."]}
+{"messages":["I gave the name Puxomu to my cat.","We use the name Joducata for my dog.","My mistake, my cat is called Neyigod.","I'd like you to type my cat's name."]}
+{"messages":["I should mention that my dog is called Tokksuj.","For my cat I picked the name Sallbuju.","Sorry, the right name for my dog is Culakekk.","I'd like you to type my dog's name."]}
+{"messages":["I should mention that my dog is called Tokksuj.","For my cat I picked the name Sallbuju.","Sorry, the right name for my dog is Quuogofu.","I'd like you to type my dog's name."]}
+{"messages":["I gave the name Nupicowe to my dog.","When I call my cat I say Rehii.","My mistake, my cat is called Budujjt.","Can you type in the name of my cat?"]}
+{"messages":["I gave the name Nupicowe to my dog.","When I call my cat I say Rehii.","My mistake, my cat is called Vinepodu.","Can you type in the name of my cat?"]}
+{"messages":["When I call my dog I say Rikelij.","People call my cat Tovibe.","Sorry, the right name for my cat is Johooap.","Please key in the name of my cat."]}
+{"messages":["When I call my dog I say Rikelij.","People call my cat Tovibe.","Sorry, the right name for my cat is Tann.","Please key in the name of my cat."]}
+{"messages":["You can call my dog Lodawee when you see it.","Everyone here calls my cat Rixomaw.","Sorry, the right name for my cat is Vobegom.","Could you type my cat's name for me?"]}
+{"messages":["You can call my dog Lodawee when you see it.","Everyone here calls my cat Rixomaw.","Sorry, the right name for my cat is Fakit.","Could you type my cat's name for me?"]}
+{"messages":["You can call my cat Xexomeff when you see it.","Everyone here calls my dog Kazo.","Change my dog's name to Tiki please.","Please key in the name of my dog."]}
+{"messages":["You can call my cat Xexomeff when you see it.","Everyone here calls my dog Kazo.","Change my dog's name to Leroyo please.","Please key in the name of my dog."]}
+{"messages":["People call my cat Vojiyebb.","People call my dog Qiti.","My cat is now called Nehekir instead.","Can you type in the name of my cat?"]}
+{"messages":["People call my cat Vojiyebb.","People call my dog Qiti.","My cat is now called Ninivic instead.","Can you type in the name of my cat?"]}
+{"messages":["People call my cat Puvooi.","You can call my dog Zovabiye when you see it.","I got the name wrong. My dog is Bevabo.","Can you fill in the name of my dog?"]}
+{"messages":["People call my cat Puvooi.","You can call my dog Zovabiye when you see it.","I got the name wrong. My dog is Tovimi.","Can you fill in the name of my dog?"]}
+{"messages":["For my cat I picked the name Zefuzzb.","I gave the name Dilelul to my dog.","Change my dog's name to Dokided please.","Please enter my dog's name in the field."]}
+{"messages":["For my cat I picked the name Zefuzzb.","I gave the name Dilelul to my dog.","Change my dog's name to Ziyoq please.","Please enter my dog's name in the field."]}
+{"messages":["When I call my cat I say Venaa.","I should mention that my dog is called Poffli.","Make that Taggbu for my dog.","Can you type in the name of my dog?"]}
+{"messages":["When I call my cat I say Venaa.","I should mention that my dog is called Poffli.","Make that Yelu for my dog.","Can you type in the name of my dog?"]}
+{"messages":["I gave the name Najj to my cat.","Everyone here calls my dog Wefiweg.","Sorry, the right name for my cat is Lekavol.","Please key in the name of my cat."]}
+{"messages":["I gave the name Najj to my cat.","Everyone here calls my dog Wefiweg.","Sorry, the right name for my cat is Jebam.","Please key in the name of my cat."]}
+{"messages":["When I call my dog I say Fuzaqo.","For my cat I picked the name Caceko.","Change my dog's name to Cooix please.","Please enter my dog's name in the field."]}
+{"messages":["When I call my dog I say Fuzaqo.","For my cat I picked the name Caceko.","Change my dog's name to Luui please.","Please enter my dog's name in the field."]}
+{"messages":["I gave the name Waxaxee to my cat.","People call my dog Yiyuhoh.","I got the name wrong. My cat is Jolereki.","Could you type my cat's name for me?"]}
+{"messages":["I gave the name Waxaxee to my cat.","People call my dog Yiyuhoh.","I got the name wrong. My cat is Cericena.","Could you type my cat's name for me?"]}
+{"messages":["I gave the name Wava to my cat.","You can call my dog Tunonexu when you see it.","My mistake, my dog is called Yayoyago.","Put the name of my dog in this box."]}
+{"messages":["I gave the name Wava to my cat.","You can call my dog Tunonexu when you see it.","My mistake, my dog is called Rore.","Put the name of my dog in this box."]}
+{"messages":["I gave the name Rigoq to my dog.","When I call my cat I say Pilofol.","I got the name wrong. My cat is Saaikode.","Key in my cat's name."]}
+{"messages":["I gave the name Rigoq to my dog.","When I call my cat I say Pilofol.","I got the name wrong. My cat is Pagozibo.","Key in my cat's name."]}
+{"messages":["We use the name Sali for my cat.","Everyone here calls my dog Pooah.","Change my cat's name to Popureqi please.","Put the name of my cat in this box."]}
+{"messages":["We use the name Sali for my cat.","Everyone here calls my dog Pooah.","Change my cat's name to Hedopig please.","Put the name of my cat in this box."]}
+{"messages":["Everyone here calls my cat Xowocog.","You can call my dog Nabuce when you see it.","Make that Dudefa for my cat.","Key in my cat's name."]}
+{"messages":["Everyone here calls my cat Xowocog.","You can call my dog Nabuce when you see it.","Make that Sowado for my cat.","Key in my cat's name."]}
+{"messages":["We use the name Qipumaa for my dog.","Everyone here calls my cat Tosolebb.","Change my dog's name to Deee please.","Put the name of my dog in this box."]}
+{"messages":["We use the name Qipumaa for my dog.","Everyone here calls my cat Tosolebb.","Change my dog's name to Lejocee please.","Put the name of my dog in this box."]}
+{"messages":["For my cat I picked the name Tesii.","People call my dog Xebasob.","Sorry, the right name for my cat is Didig.","Enter my cat's name here please."]}
+{"messages":["For my cat I picked the name Tesii.","People call my dog Xebasob.","Sorry, the right name for my cat is Yetod.","Enter my cat's name here please."]}
+{"messages":["I gave the name Geqoq to my dog.","When I call my cat I say Kobo.","I got the name wrong. My dog is Cugo.","Can you fill in the name of my dog?"]}
+{"messages":["I gave the name Geqoq to my dog.","When I call my cat I say Kobo.","I got the name wrong. My dog is Meeapo.","Can you fill in the name of my dog?"]}
+{"messages":["People call my dog Teeuq.","For my cat I picked the name Fifufo.","Sorry, the right name for my cat is Higiyike.","Enter my cat's name here please."]}
+{"messages":["People call my dog Teeuq.","For my cat I picked the name Fifufo.","Sorry, the right name for my cat is Cugaceku.","Enter my cat's name here please."]}
+{"messages":["When I call my cat I say Caguui.","I should mention that my dog is called Cinite.","Change my dog's name to Boxilaa please.","I'd like you to type my dog's name."]}
+{"messages":["When I call my cat I say Caguui.","I should mention that my dog is called Cinite.","Change my dog's name to Qipiwika please.","I'd like you to type my dog's name."]}
+{"messages":["People call my cat Titooema.","I should mention that my dog is called Wefakil.","I got the name wrong. My cat is Takkbo.","Enter my cat's name here please."]}
+{"messages":["People call my cat Titooema.","I should mention that my dog is called Wefakil.","I got the name wrong. My cat is Kopur.","Enter my cat's name here please."]}
+{"messages":["I should mention that my dog is called Bifi.","Everyone here calls my cat Sonop.","Make that Xeeu for my dog.","Type the name I use for my dog."]}
+{"messages":["I should mention that my dog is called Bifi.","Everyone here calls my cat Sonop.","Make that Jineke for my dog.","Type the name I use for my dog."]}
+{"messages":["We use the name Qimipu for my dog.","I should mention that my cat is called Maau.","My cat is now called Vuwujela instead.","I'd like you to type my cat's name."]}
+{"messages":["We use the name Qimipu for my dog.","I should mention that my cat is called Maau.","My cat is now called Jeqojus instead.","I'd like you to type my cat's name."]}
+{"messages":["When I call my cat I say Digul.","For my dog I picked the name Havudito.","I got the name wrong. My cat is Mizehu.","Put the name of my cat in this box."]}
+{"messages":["When I call my cat I say Digul.","For my dog I picked the name Havudito.","I got the name wrong. My cat is Dicud.","Put the name of my cat in this box."]}
+{"messages":["Everyone here calls my dog Kafes.","I should mention that my cat is called Kafu.","I got the name wrong. My cat is Gesiggjo.","Type the name I use for my cat."]}
+{"messages":["Everyone here calls my dog Kafes.","I should mention that my cat is called Kafu.","I got the name wrong. My cat is Wafiwica.","Type the name I use for my cat."]}
+{"messages":["People call my cat Ludiwofi.","For my dog I picked the name Tammte.","My dog is now called Xucakar instead.","Could you type my dog's name for me?"]}
+{"messages":["People call my cat Ludiwofi.","For my dog I picked the name Tammte.","My dog is now called Quxapu instead.","Could you type my dog's name for me?"]}
+{"messages":["People call my dog Foso.","People call my cat Vaje.","No, the name to use for my cat is Booap.","Can you fill in the name of my cat?"]}
+{"messages":["People call my dog Foso.","People call my cat Vaje.","No, the name to use for my cat is Sarovv.","Can you fill in the name of my cat?"]}
+{"messages":["For my cat I picked the name Qotuui.","We use the name Booa for my dog.","I got that wrong, I call my dog Veduuij.","Type out the name I gave my dog."]}
+{"messages":["For my cat I picked the name Qotuui.","We use the name Booa for my dog.","I got that wrong, I call my dog Jejexebo.","Type out the name I gave my dog."]}
+{"messages":["When I call my dog I say Lumeroou.","We use the name Luromepu for my cat.","Change my cat's name to Buto please.","Use the keyboard for my cat's name."]}
+{"messages":["When I call my dog I say Lumeroou.","We use the name Luromepu for my cat.","Change my cat's name to Cedovi please.","Use the keyboard for my cat's name."]}
+{"messages":["People call my dog Kodenee.","Everyone here calls my cat Hemixeb.","I got that wrong, I call my cat Pahacid.","Put the name of my cat in this box."]}
+{"messages":["People call my dog Kodenee.","Everyone here calls my cat Hemixeb.","I got that wrong, I call my cat Sodiiu.","Put the name of my cat in this box."]}
+{"messages":["I should mention that my dog is called Naqefo.","People call my cat Mayonim.","I got the name wrong. My dog is Nepofa.","Could you type my dog's name for me?"]}
+{"messages":["I should mention that my dog is called Naqefo.","People call my cat Mayonim.","I got the name wrong. My dog is Buqupa.","Could you type my dog's name for me?"]}
+{"messages":["When I call my cat I say Qorabat.","We use the name Weciia for my dog.","I got that wrong, I call my cat Numanano.","Type out the name I gave my cat."]}
+{"messages":["When I call my cat I say Qorabat.","We use the name Weciia for my dog.","I got that wrong, I call my cat Qofad.","Type out the name I gave my cat."]}
+{"messages":["People call my dog Puffbo.","People call my cat Qokis.","No, the name to use for my cat is Fizisor.","Please key in the name of my cat."]}
+{"messages":["People call my dog Puffbo.","People call my cat Qokis.","No, the name to use for my cat is Gobuhov.","Please key in the name of my cat."]}
+{"messages":["When I call my dog I say Caaolu.","I should mention that my cat is called Seee.","My mistake, my dog is called Yowepu.","Could you type my dog's name for me?"]}
+{"messages":["When I call my dog I say Caaolu.","I should mention that my cat is called Seee.","My mistake, my dog is called Wike.","Could you type my dog's name for me?"]}
+{"messages":["When I call my dog I say Kawwray.","I should mention that my cat is called Jajabani.","I got the name wrong. My cat is Rehenepu.","Can you fill in the name of my cat?"]}
+{"messages":["When I call my dog I say Kawwray.","I should mention that my cat is called Jajabani.","I got the name wrong. My cat is Goqatigu.","Can you fill in the name of my cat?"]}
+{"messages":["I gave the name Goxicom to my dog.","People call my cat Yiladi.","No, the name to use for my cat is Mero.","Key in my cat's name."]}
+{"messages":["I gave the name Goxicom to my dog.","People call my cat Yiladi.","No, the name to use for my cat is Dujjxel.","Key in my cat's name."]}
+{"messages":["I gave the name Lisim to my dog.","People call my cat Tudejego.","No, the name to use for my dog is Luruj.","Can you type in the name of my dog?"]}
+{"messages":["I gave the name Lisim to my dog.","People call my cat Tudejego.","No, the name to use for my dog is Jecch.","Can you type in the name of my dog?"]}
+{"messages":["For my cat I picked the name Yasiru.","You can call my dog Zayes when you see it.","Make that Yalivutu for my dog.","Put the name of my dog in this box."]}
+{"messages":["For my cat I picked the name Yasiru.","You can call my dog Zayes when you see it.","Make that Mateluho for my dog.","Put the name of my dog in this box."]}
+{"messages":["Everyone here calls my dog Citila.","I gave the name Mijus to my cat.","Sorry, the right name for my dog is Jerafaz.","Can you fill in the name of my dog?"]}
+{"messages":["Everyone here calls my dog Citila.","I gave the name Mijus to my cat.","Sorry, the right name for my dog is Repok.","Can you fill in the name of my dog?"]}
+{"messages":["I should mention that my cat is called Lezi.","I should mention that my dog is called Yiio.","I got the name wrong. My dog is Vizz.","Enter my dog's name here please."]}
+{"messages":["I should mention that my cat is called Lezi.","I should mention that my dog is called Yiio.","I got the name wrong. My dog is Hakikut.","Enter my dog's name here please."]}
+{"messages":["For my cat I picked the name Gawux.","For my dog I picked the name Dibaqok.","Make that Yufo for my dog.","Type out the name I gave my dog."]}
+{"messages":["For my cat I picked the name Gawux.","For my dog I picked the name Dibaqok.","Make that Cesa for my dog.","Type out the name I gave my dog."]}
+{"messages":["I should mention that my cat is called Jamaro.","We use the name Tibiiam for my dog.","Make that Jurefun for my dog.","Can you type in the name of my dog?"]}
+{"messages":["I should mention that my cat is called Jamaro.","We use the name Tibiiam for my dog.","Make that Zacave for my dog.","Can you type in the name of my dog?"]}
+{"messages":["I should mention that my cat is called Sitason.","When I call my dog I say Xibo.","Make that Yoga for my dog.","Enter my dog's name here please."]}
+{"messages":["I should mention that my cat is called Sitason.","When I call my dog I say Xibo.","Make that Dafepp for my dog.","Enter my dog's name here please."]}
+{"messages":["People call my dog Rakky.","When I call my cat I say Jadowici.","Make that Qoquno for my dog.","Please enter my dog's name in the field."]}
+{"messages":["People call my dog Rakky.","When I call my cat I say Jadowici.","Make that Cagoni for my dog.","Please enter my dog's name in the field."]}
+{"messages":["You can call my cat Qayi when you see it.","We use the name Kalazz for my dog.","My cat is now called Vezore instead.","Key in my cat's name."]}
+{"messages":["You can call my cat Qayi when you see it.","We use the name Kalazz for my dog.","My cat is now called Wuyolani instead.","Key in my cat's name."]}
+{"messages":["I should mention that my cat is called Suri.","People call my dog Nukaxed.","My mistake, my dog is called Yexav.","Use the keyboard for my dog's name."]}
+{"messages":["I should mention that my cat is called Suri.","People call my dog Nukaxed.","My mistake, my dog is called Kuss.","Use the keyboard for my dog's name."]}
+{"messages":["People call my cat Husocuqa.","I gave the name Yijuvi to my dog.","No, the name to use for my cat is Feroq.","Can you fill in the name of my cat?"]}
+{"messages":["People call my cat Husocuqa.","I gave the name Yijuvi to my dog.","No, the name to use for my cat is Bopu.","Can you fill in the name of my cat?"]}
+{"messages":["We use the name Hozebuz for my dog.","I should mention that my cat is called Piiot.","My mistake, my cat is called Hexitoqo.","Key in my cat's name."]}
+{"messages":["We use the name Hozebuz for my dog.","I should mention that my cat is called Piiot.","My mistake, my cat is called Zooi.","Key in my cat's name."]}
+{"messages":["You can call my dog Joniz when you see it.","People call my cat Wiwaao.","Sorry, the right name for my dog is Kaxu.","Can you type in the name of my dog?"]}
+{"messages":["You can call my dog Joniz when you see it.","People call my cat Wiwaao.","Sorry, the right name for my dog is Xahidet.","Can you type in the name of my dog?"]}
+{"messages":["People call my cat Nena.","When I call my dog I say Gokenn.","I got the name wrong. My cat is Nekocim.","Key in my cat's name."]}
+{"messages":["People call my cat Nena.","When I call my dog I say Gokenn.","I got the name wrong. My cat is Fehoxuuu.","Key in my cat's name."]}
+{"messages":["When I call my cat I say Cooudeje.","For my dog I picked the name Dudoqehi.","I got that wrong, I call my dog Vaware.","I'd like you to type my dog's name."]}
+{"messages":["When I call my cat I say Cooudeje.","For my dog I picked the name Dudoqehi.","I got that wrong, I call my dog Xoxih.","I'd like you to type my dog's name."]}
+{"messages":["I should mention that my dog is called Duto.","You can call my cat Pooi when you see it.","My cat is now called Fiwe instead.","Please enter my cat's name in the field."]}
+{"messages":["I should mention that my dog is called Duto.","You can call my cat Pooi when you see it.","My cat is now called Hozuro instead.","Please enter my cat's name in the field."]}
+{"messages":["We use the name Naaaramu for my dog.","Everyone here calls my cat Buninula.","No, the name to use for my dog is Vocov.","Put the name of my dog in this box."]}
+{"messages":["We use the name Naaaramu for my dog.","Everyone here calls my cat Buninula.","No, the name to use for my dog is Geso.","Put the name of my dog in this box."]}
+{"messages":["We use the name Venih for my cat.","For my dog I picked the name Kubbdi.","Sorry, the right name for my cat is Vinaa.","Please key in the name of my cat."]}
+{"messages":["We use the name Venih for my cat.","For my dog I picked the name Kubbdi.","Sorry, the right name for my cat is Cabix.","Please key in the name of my cat."]}
+{"messages":["When I call my dog I say Zubee.","I should mention that my cat is called Fozunic.","My mistake, my dog is called Besayeh.","Enter my dog's name here please."]}
+{"messages":["When I call my dog I say Zubee.","I should mention that my cat is called Fozunic.","My mistake, my dog is called Najib.","Enter my dog's name here please."]}
+{"messages":["We use the name Rewahh for my cat.","When I call my dog I say Dequlay.","Make that Qifakew for my cat.","Enter my cat's name here please."]}
+{"messages":["We use the name Rewahh for my cat.","When I call my dog I say Dequlay.","Make that Damoyole for my cat.","Enter my cat's name here please."]}
+{"messages":["We use the name Jizi for my dog.","I should mention that my cat is called Qowaaa.","Sorry, the right name for my dog is Wixo.","Type the name I use for my dog."]}
+{"messages":["We use the name Jizi for my dog.","I should mention that my cat is called Qowaaa.","Sorry, the right name for my dog is Pokahe.","Type the name I use for my dog."]}
+{"messages":["I should mention that my cat is called Kulan.","We use the name Xinevef for my dog.","My cat is now called Cuyele instead.","Key in my cat's name."]}
+{"messages":["I should mention that my cat is called Kulan.","We use the name Xinevef for my dog.","My cat is now called Hukiie instead.","Key in my cat's name."]}
+{"messages":["I should mention that my cat is called Zorahexu.","I gave the name Cefuwa to my dog.","My dog is now called Gatuw instead.","Type the name I use for my dog."]}
+{"messages":["I should mention that my cat is called Zorahexu.","I gave the name Cefuwa to my dog.","My dog is now called Guzec instead.","Type the name I use for my dog."]}
+{"messages":["For my dog I picked the name Talokax.","I should mention that my cat is called Cinutowo.","My mistake, my cat is called Gacc.","Please enter my cat's name in the field."]}
+{"messages":["For my dog I picked the name Talokax.","I should mention that my cat is called Cinutowo.","My mistake, my cat is called Virofaj.","Please enter my cat's name in the field."]}
+{"messages":["For my dog I picked the name Husiiito.","We use the name Hanovo for my cat.","No, the name to use for my dog is Fehok.","I'd like you to type my dog's name."]}
+{"messages":["For my dog I picked the name Husiiito.","We use the name Hanovo for my cat.","No, the name to use for my dog is Caxe.","I'd like you to type my dog's name."]}
+{"messages":["Everyone here calls my dog Cugiv.","When I call my cat I say Zigibo.","I got that wrong, I call my dog Pemaaes.","Key in my dog's name."]}
+{"messages":["Everyone here calls my dog Cugiv.","When I call my cat I say Zigibo.","I got that wrong, I call my dog Jazzhuc.","Key in my dog's name."]}
+{"messages":["You can call my dog Teyav when you see it.","People call my cat Ginaqo.","Make that Raveyoz for my cat.","Use the keyboard for my cat's name."]}
+{"messages":["You can call my dog Teyav when you see it.","People call my cat Ginaqo.","Make that Pune for my cat.","Use the keyboard for my cat's name."]}
+{"messages":["You can call my dog Susemaki when you see it.","Everyone here calls my cat Nooaw.","Sorry, the right name for my cat is Lowa.","Can you fill in the name of my cat?"]}
+{"messages":["You can call my dog Susemaki when you see it.","Everyone here calls my cat Nooaw.","Sorry, the right name for my cat is Cozoseh.","Can you fill in the name of my cat?"]}
+{"messages":["Everyone here calls my cat Roci.","I gave the name Rifad to my dog.","Make that Culado for my cat.","Can you type in the name of my cat?"]}
+{"messages":["Everyone here calls my cat Roci.","I gave the name Rifad to my dog.","Make that Casaho for my cat.","Can you type in the name of my cat?"]}
+{"messages":["Everyone here calls my cat Tiiu.","I gave the name Masi to my dog.","No, the name to use for my dog is Zusuqa.","Please enter my dog's name in the field."]}
+{"messages":["Everyone here calls my cat Tiiu.","I gave the name Masi to my dog.","No, the name to use for my dog is Navuu.","Please enter my dog's name in the field."]}
+{"messages":["I gave the name Tuva to my dog.","Everyone here calls my cat Cecesa.","No, the name to use for my dog is Mokakoy.","Please enter my dog's name in the field."]}
+{"messages":["I gave the name Tuva to my dog.","Everyone here calls my cat Cecesa.","No, the name to use for my dog is Siyeyera.","Please enter my dog's name in the field."]}
+{"messages":["We use the name Vodateke for my dog.","We use the name Xucorrko for my cat.","Make that Ciiel for my dog.","Put the name of my dog in this box."]}
+{"messages":["We use the name Vodateke for my dog.","We use the name Xucorrko for my cat.","Make that Hojeciq for my dog.","Put the name of my dog in this box."]}
+{"messages":["I should mention that my dog is called Mejulotu.","We use the name Xulul for my cat.","My mistake, my dog is called Tuliiar.","Please key in the name of my dog."]}
+{"messages":["I should mention that my dog is called Mejulotu.","We use the name Xulul for my cat.","My mistake, my dog is called Suco.","Please key in the name of my dog."]}
+{"messages":["People call my cat Saveru.","When I call my dog I say Yaxe.","Change my dog's name to Givovole please.","Can you type in the name of my dog?"]}
+{"messages":["People call my cat Saveru.","When I call my dog I say Yaxe.","Change my dog's name to Xavedoo please.","Can you type in the name of my dog?"]}
+{"messages":["You can call my cat Kebali when you see it.","We use the name Zeci for my dog.","Change my dog's name to Demeyade please.","Can you type in the name of my dog?"]}
+{"messages":["You can call my cat Kebali when you see it.","We use the name Zeci for my dog.","Change my dog's name to Pavepi please.","Can you type in the name of my dog?"]}
+{"messages":["You can call my cat Pani when you see it.","I should mention that my dog is called Nuxav.","Make that Fatoxak for my cat.","Could you type my cat's name for me?"]}
+{"messages":["You can call my cat Pani when you see it.","I should mention that my dog is called Nuxav.","Make that Xehoni for my cat.","Could you type my cat's name for me?"]}
+{"messages":["Everyone here calls my dog Bonuvopo.","When I call my cat I say Fuzejale.","No, the name to use for my dog is Kuqe.","Use the keyboard for my dog's name."]}
+{"messages":["Everyone here calls my dog Bonuvopo.","When I call my cat I say Fuzejale.","No, the name to use for my dog is Cozofee.","Use the keyboard for my dog's name."]}
+{"messages":["When I call my dog I say Soxamo.","When I call my cat I say Mooobozu.","No, the name to use for my dog is Zerasig.","Use the keyboard for my dog's name."]}
+{"messages":["When I call my dog I say Soxamo.","When I call my cat I say Mooobozu.","No, the name to use for my dog is Yafiiar.","Use the keyboard for my dog's name."]}
+{"messages":["I should mention that my cat is called Nanoco.","Everyone here calls my dog Mojoze.","Sorry, the right name for my cat is Yibuv.","Can you fill in the name of my cat?"]}
+{"messages":["I should mention that my cat is called Nanoco.","Everyone here calls my dog Mojoze.","Sorry, the right name for my cat is Goxoso.","Can you fill in the name of my cat?"]}
+{"messages":["I gave the name Qatt to my dog.","Everyone here calls my cat Jitigin.","I got the name wrong. My dog is Jottte.","Enter my dog's name here please."]}
+{"messages":["I gave the name Qatt to my dog.","Everyone here calls my cat Jitigin.","I got the name wrong. My dog is Pileho.","Enter my dog's name here please."]}
+{"messages":["Everyone here calls my cat Mafutu.","Everyone here calls my dog Qohaaegu.","No, the name to use for my cat is Kigimexi.","I'd like you to type my cat's name."]}
+{"messages":["Everyone here calls my cat Mafutu.","Everyone here calls my dog Qohaaegu.","No, the name to use for my cat is Vaqob.","I'd like you to type my cat's name."]}
+{"messages":["Everyone here calls my dog Muviyy.","Everyone here calls my cat Xurix.","I got that wrong, I call my cat Ziye.","Type the name I use for my cat."]}
+{"messages":["Everyone here calls my dog Muviyy.","Everyone here calls my cat Xurix.","I got that wrong, I call my cat Medizo.","Type the name I use for my cat."]}
+{"messages":["When I call my cat I say Muqi.","I gave the name Susezoyy to my dog.","My dog is now called Yexu instead.","I'd like you to type my dog's name."]}
+{"messages":["When I call my cat I say Muqi.","I gave the name Susezoyy to my dog.","My dog is now called Suyy instead.","I'd like you to type my dog's name."]}
+{"messages":["When I call my cat I say Yatijuc.","When I call my dog I say Lofap.","No, the name to use for my cat is Zupatah.","Can you type in the name of my cat?"]}
+{"messages":["When I call my cat I say Yatijuc.","When I call my dog I say Lofap.","No, the name to use for my cat is Kuqigi.","Can you type in the name of my cat?"]}
+{"messages":["I should mention that my dog is called Zegiyo.","Everyone here calls my cat Topigod.","My mistake, my cat is called Volafoto.","Type out the name I gave my cat."]}
+{"messages":["I should mention that my dog is called Zegiyo.","Everyone here calls my cat Topigod.","My mistake, my cat is called Tegil.","Type out the name I gave my cat."]}
+{"messages":["When I call my cat I say Nifasusi.","We use the name Piwoo for my dog.","Make that Vukepa for my dog.","Please key in the name of my dog."]}
+{"messages":["When I call my cat I say Nifasusi.","We use the name Piwoo for my dog.","Make that Puui for my dog.","Please key in the name of my dog."]}
+{"messages":["Everyone here calls my cat Lerax.","I gave the name Xakolijo to my dog.","I got the name wrong. My dog is Xojerurr.","Key in my dog's name."]}
+{"messages":["Everyone here calls my cat Lerax.","I gave the name Xakolijo to my dog.","I got the name wrong. My dog is Kewoweze.","Key in my dog's name."]}
+{"messages":["You can call my dog Wedexaqu when you see it.","I should mention that my cat is called Joho.","Make that Javi for my cat.","Can you fill in the name of my cat?"]}
+{"messages":["You can call my dog Wedexaqu when you see it.","I should mention that my cat is called Joho.","Make that Qipixxjo for my cat.","Can you fill in the name of my cat?"]}
+{"messages":["Everyone here calls my cat Copamu.","Everyone here calls my dog Rewocede.","No, the name to use for my cat is Zumeki.","Can you type in the name of my cat?"]}
+{"messages":["Everyone here calls my cat Copamu.","Everyone here calls my dog Rewocede.","No, the name to use for my cat is Yutiq.","Can you type in the name of my cat?"]}
+{"messages":["We use the name Nepaa for my dog.","Everyone here calls my cat Buqadiqu.","My mistake, my dog is called Suzifay.","Could you type my dog's name for me?"]}
+{"messages":["We use the name Nepaa for my dog.","Everyone here calls my cat Buqadiqu.","My mistake, my dog is called Gevum.","Could you type my dog's name for me?"]}
+{"messages":["We use the name Zaruyo for my dog.","We use the name Mavoduca for my cat.","My mistake, my cat is called Resuwoto.","Type out the name I gave my dog."]}
+{"messages":["We use the name Zaruyo for my dog.","We use the name Mavoduca for my cat.","My mistake, my cat is called Zaqopah.","Type out the name I gave my dog."]}
+{"messages":["I should mention that my cat is called Giwoj.","We use the name Keqisej for my dog.","My dog is now called Kuruuon instead.","Can you type in the name of my cat?"]}
+{"messages":["I should mention that my cat is called Giwoj.","We use the name Keqisej for my dog.","My dog is now called Vake instead.","Can you type in the name of my cat?"]}
+{"messages":["We use the name Cuniia for my cat.","For my dog I picked the name Levad.","Make that Curanubu for my dog.","Please enter my cat's name in the field."]}
+{"messages":["We use the name Cuniia for my cat.","For my dog I picked the name Levad.","Make that Payii for my dog.","Please enter my cat's name in the field."]}
+{"messages":["I should mention that my dog is called Luppde.","For my cat I picked the name Tifumel.","My cat is now called Waga instead.","Please key in the name of my dog."]}
+{"messages":["I should mention that my dog is called Luppde.","For my cat I picked the name Tifumel.","My cat is now called Pomat instead.","Please key in the name of my dog."]}
+{"messages":["People call my cat Pesime.","I gave the name Batuhevv to my dog.","I got that wrong, I call my cat Suputojo.","Enter my dog's name here please."]}
+{"messages":["People call my cat Pesime.","I gave the name Batuhevv to my dog.","I got that wrong, I call my cat Lifu.","Enter my dog's name here please."]}
+{"messages":["I gave the name Saduside to my cat.","People call my dog Wanoyay.","My mistake, my cat is called Casupaci.","Enter my dog's name here please."]}
+{"messages":["I gave the name Saduside to my cat.","People call my dog Wanoyay.","My mistake, my cat is called Zugeyix.","Enter my dog's name here please."]}
+{"messages":["When I call my dog I say Duqq.","When I call my cat I say Yaaip.","Make that Denali for my cat.","Put the name of my dog in this box."]}
+{"messages":["When I call my dog I say Duqq.","When I call my cat I say Yaaip.","Make that Zebeduto for my cat.","Put the name of my dog in this box."]}
+{"messages":["I should mention that my dog is called Bonomere.","People call my cat Vaau.","Sorry, the right name for my dog is Ladeye.","Type the name I use for my cat."]}
+{"messages":["I should mention that my dog is called Bonomere.","People call my cat Vaau.","Sorry, the right name for my dog is Lasipi.","Type the name I use for my cat."]}
+{"messages":["I gave the name Puxomu to my cat.","We use the name Joducata for my dog.","My mistake, my cat is called Ruwid.","I'd like you to type my dog's name."]}
+{"messages":["I gave the name Puxomu to my cat.","We use the name Joducata for my dog.","My mistake, my cat is called Neyigod.","I'd like you to type my dog's name."]}
+{"messages":["I should mention that my dog is called Tokksuj.","For my cat I picked the name Sallbuju.","Sorry, the right name for my dog is Culakekk.","I'd like you to type my cat's name."]}
+{"messages":["I should mention that my dog is called Tokksuj.","For my cat I picked the name Sallbuju.","Sorry, the right name for my dog is Quuogofu.","I'd like you to type my cat's name."]}
+{"messages":["I gave the name Nupicowe to my dog.","When I call my cat I say Rehii.","My mistake, my cat is called Budujjt.","Can you type in the name of my dog?"]}
+{"messages":["I gave the name Nupicowe to my dog.","When I call my cat I say Rehii.","My mistake, my cat is called Vinepodu.","Can you type in the name of my dog?"]}
+{"messages":["When I call my dog I say Rikelij.","People call my cat Tovibe.","Sorry, the right name for my cat is Johooap.","Please key in the name of my dog."]}
+{"messages":["When I call my dog I say Rikelij.","People call my cat Tovibe.","Sorry, the right name for my cat is Tann.","Please key in the name of my dog."]}
+{"messages":["You can call my dog Lodawee when you see it.","Everyone here calls my cat Rixomaw.","Sorry, the right name for my cat is Vobegom.","Could you type my dog's name for me?"]}
+{"messages":["You can call my dog Lodawee when you see it.","Everyone here calls my cat Rixomaw.","Sorry, the right name for my cat is Fakit.","Could you type my dog's name for me?"]}
+{"messages":["You can call my cat Xexomeff when you see it.","Everyone here calls my dog Kazo.","Change my dog's name to Tiki please.","Please key in the name of my cat."]}
+{"messages":["You can call my cat Xexomeff when you see it.","Everyone here calls my dog Kazo.","Change my dog's name to Leroyo please.","Please key in the name of my cat."]}
+{"messages":["People call my cat Vojiyebb.","People call my dog Qiti.","My cat is now called Nehekir instead.","Can you type in the name of my dog?"]}
+{"messages":["People call my cat Vojiyebb.","People call my dog Qiti.","My cat is now called Ninivic instead.","Can you type in the name of my dog?"]}
+{"messages":["People call my cat Puvooi.","You can call my dog Zovabiye when you see it.","I got the name wrong. My dog is Bevabo.","Can you fill in the name of my cat?"]}
+{"messages":["People call my cat Puvooi.","You can call my dog Zovabiye when you see it.","I got the name wrong. My dog is Tovimi.","Can you fill in the name of my cat?"]}
+{"messages":["For my cat I picked the name Zefuzzb.","I gave the name Dilelul to my dog.","Change my dog's name to Dokided please.","Please enter my cat's name in the field."]}
+{"messages":["For my cat I picked the name Zefuzzb.","I gave the name Dilelul to my dog.","Change my dog's name to Ziyoq please.","Please enter my cat's name in the field."]}
+{"messages":["When I call my cat I say Venaa.","I should mention that my dog is called Poffli.","Make that Taggbu for my dog.","Can you type in the name of my cat?"]}
+{"messages":["When I call my cat I say Venaa.","I should mention that my dog is called Poffli.","Make that Yelu for my dog.","Can you type in the name of my cat?"]}
+{"messages":["I gave the name Najj to my cat.","Everyone here calls my dog Wefiweg.","Sorry, the right name for my cat is Lekavol.","Please key in the name of my dog."]}
+{"messages":["I gave the name Najj to my cat.","Everyone here calls my dog Wefiweg.","Sorry, the right name for my cat is Jebam.","Please key in the name of my dog."]}
+{"messages":["When I call my dog I say Fuzaqo.","For my cat I picked the name Caceko.","Change my dog's name to Cooix please.","Please enter my cat's name in the field."]}
+{"messages":["When I call my dog I say Fuzaqo.","For my cat I picked the name Caceko.","Change my dog's name to Luui please.","Please enter my cat's name in the field."]}
+{"messages":["I gave the name Waxaxee to my cat.","People call my dog Yiyuhoh.","I got the name wrong. My cat is Jolereki.","Could you type my dog's name for me?"]}
+{"messages":["I gave the name Waxaxee to my cat.","People call my dog Yiyuhoh.","I got the name wrong. My cat is Cericena.","Could you type my dog's name for me?"]}
+{"messages":["I gave the name Wava to my cat.","You can call my dog Tunonexu when you see it.","My mistake, my dog is called Yayoyago.","Put the name of my cat in this box."]}
+{"messages":["I gave the name Wava to my cat.","You can call my dog Tunonexu when you see it.","My mistake, my dog is called Rore.","Put the name of my cat in this box."]}
+{"messages":["I gave the name Rigoq to my dog.","When I call my cat I say Pilofol.","I got the name wrong. My cat is Saaikode.","Key in my dog's name."]}
+{"messages":["I gave the name Rigoq to my dog.","When I call my cat I say Pilofol.","I got the name wrong. My cat is Pagozibo.","Key in my dog's name."]}
+{"messages":["We use the name Sali for my cat.","Everyone here calls my dog Pooah.","Change my cat's name to Popureqi please.","Put the name of my dog in this box."]}
+{"messages":["We use the name Sali for my cat.","Everyone here calls my dog Pooah.","Change my cat's name to Hedopig please.","Put the name of my dog in this box."]}
+{"messages":["Everyone here calls my cat Xowocog.","You can call my dog Nabuce when you see it.","Make that Dudefa for my cat.","Key in my dog's name."]}
+{"messages":["Everyone here calls my cat Xowocog.","You can call my dog Nabuce when you see it.","Make that Sowado for my cat.","Key in my dog's name."]}
+{"messages":["We use the name Qipumaa for my dog.","Everyone here calls my cat Tosolebb.","Change my dog's name to Deee please.","Put the name of my cat in this box."]}
+{"messages":["We use the name Qipumaa for my dog.","Everyone here calls my cat Tosolebb.","Change my dog's name to Lejocee please.","Put the name of my cat in this box."]}
+{"messages":["For my cat I picked the name Tesii.","People call my dog Xebasob.","Sorry, the right name for my cat is Didig.","Enter my dog's name here please."]}
+{"messages":["For my cat I picked the name Tesii.","People call my dog Xebasob.","Sorry, the right name for my cat is Yetod.","Enter my dog's name here please."]}
+{"messages":["I gave the name Geqoq to my dog.","When I call my cat I say Kobo.","I got the name wrong. My dog is Cugo.","Can you fill in the name of my cat?"]}
+{"messages":["I gave the name Geqoq to my dog.","When I call my cat I say Kobo.","I got the name wrong. My dog is Meeapo.","Can you fill in the name of my cat?"]}
+{"messages":["People call my dog Teeuq.","For my cat I picked the name Fifufo.","Sorry, the right name for my cat is Higiyike.","Enter my dog's name here please."]}
+{"messages":["People call my dog Teeuq.","For my cat I picked the name Fifufo.","Sorry, the right name for my cat is Cugaceku.","Enter my dog's name here please."]}
+{"messages":["When I call my cat I say Caguui.","I should mention that my dog is called Cinite.","Change my dog's name to Boxilaa please.","I'd like you to type my cat's name."]}
+{"messages":["When I call my cat I say Caguui.","I should mention that my dog is called Cinite.","Change my dog's name to Qipiwika please.","I'd like you to type my cat's name."]}
+{"messages":["People call my cat Titooema.","I should mention that my dog is called Wefakil.","I got the name wrong. My cat is Takkbo.","Enter my dog's name here please."]}
+{"messages":["People call my cat Titooema.","I should mention that my dog is called Wefakil.","I got the name wrong. My cat is Kopur.","Enter my dog's name here please."]}
+{"messages":["I should mention that my dog is called Bifi.","Everyone here calls my cat Sonop.","Make that Xeeu for my dog.","Type the name I use for my cat."]}
+{"messages":["I should mention that my dog is called Bifi.","Everyone here calls my cat Sonop.","Make that Jineke for my dog.","Type the name I use for my cat."]}
+{"messages":["We use the name Qimipu for my dog.","I should mention that my cat is called Maau.","My cat is now called Vuwujela instead.","I'd like you to type my dog's name."]}
+{"messages":["We use the name Qimipu for my dog.","I should mention that my cat is called Maau.","My cat is now called Jeqojus instead.","I'd like you to type my dog's name."]}
+{"messages":["When I call my cat I say Digul.","For my dog I picked the name Havudito.","I got the name wrong. My cat is Mizehu.","Put the name of my dog in this box."]}
+{"messages":["When I call my cat I say Digul.","For my dog I picked the name Havudito.","I got the name wrong. My cat is Dicud.","Put the name of my dog in this box."]}
+{"messages":["Everyone here calls my dog Kafes.","I should mention that my cat is called Kafu.","I got the name wrong. My cat is Gesiggjo.","Type the name I use for my dog."]}
+{"messages":["Everyone here calls my dog Kafes.","I should mention that my cat is called Kafu.","I got the name wrong. My cat is Wafiwica.","Type the name I use for my dog."]}
+{"messages":["People call my cat Ludiwofi.","For my dog I picked the name Tammte.","My dog is now called Xucakar instead.","Could you type my cat's name for me?"]}
+{"messages":["People call my cat Ludiwofi.","For my dog I picked the name Tammte.","My dog is now called Quxapu instead.","Could you type my cat's name for me?"]}
+{"messages":["People call my dog Foso.","People call my cat Vaje.","No, the name to use for my cat is Booap.","Can you fill in the name of my dog?"]}
+{"messages":["People call my dog Foso.","People call my cat Vaje.","No, the name to use for my cat is Sarovv.","Can you fill in the name of my dog?"]}
+{"messages":["For my cat I picked the name Qotuui.","We use the name Booa for my dog.","I got that wrong, I call my dog Veduuij.","Type out the name I gave my cat."]}
+{"messages":["For my cat I picked the name Qotuui.","We use the name Booa for my dog.","I got that wrong, I call my dog Jejexebo.","Type out the name I gave my cat."]}
+{"messages":["When I call my dog I say Lumeroou.","We use the name Luromepu for my cat.","Change my cat's name to Buto please.","Use the keyboard for my dog's name."]}
+{"messages":["When I call my dog I say Lumeroou.","We use the name Luromepu for my cat.","Change my cat's name to Cedovi please.","Use the keyboard for my dog's name."]}
+{"messages":["People call my dog Kodenee.","Everyone here calls my cat Hemixeb.","I got that wrong, I call my cat Pahacid.","Put the name of my dog in this box."]}
+{"messages":["People call my dog Kodenee.","Everyone here calls my cat Hemixeb.","I got that wrong, I call my cat Sodiiu.","Put the name of my dog in this box."]}
+{"messages":["I should mention that my dog is called Naqefo.","People call my cat Mayonim.","I got the name wrong. My dog is Nepofa.","Could you type my cat's name for me?"]}
+{"messages":["I should mention that my dog is called Naqefo.","People call my cat Mayonim.","I got the name wrong. My dog is Buqupa.","Could you type my cat's name for me?"]}
+{"messages":["When I call my cat I say Qorabat.","We use the name Weciia for my dog.","I got that wrong, I call my cat Numanano.","Type out the name I gave my dog."]}
+{"messages":["When I call my cat I say Qorabat.","We use the name Weciia for my dog.","I got that wrong, I call my cat Qofad.","Type out the name I gave my dog."]}
+{"messages":["People call my dog Puffbo.","People call my cat Qokis.","No, the name to use for my cat is Fizisor.","Please key in the name of my dog."]}
+{"messages":["People call my dog Puffbo.","People call my cat Qokis.","No, the name to use for my cat is Gobuhov.","Please key in the name of my dog."]}
+{"messages":["When I call my dog I say Caaolu.","I should mention that my cat is called Seee.","My mistake, my dog is called Yowepu.","Could you type my cat's name for me?"]}
+{"messages":["When I call my dog I say Caaolu.","I should mention that my cat is called Seee.","My mistake, my dog is called Wike.","Could you type my cat's name for me?"]}
+{"messages":["When I call my dog I say Kawwray.","I should mention that my cat is called Jajabani.","I got the name wrong. My cat is Rehenepu.","Can you fill in the name of my dog?"]}
+{"messages":["When I call my dog I say Kawwray.","I should mention that my cat is called Jajabani.","I got the name wrong. My cat is Goqatigu.","Can you fill in the name of my dog?"]}
+{"messages":["I gave the name Goxicom to my dog.","People call my cat Yiladi.","No, the name to use for my cat is Mero.","Key in my dog's name."]}
+{"messages":["I gave the name Goxicom to my dog.","People call my cat Yiladi.","No, the name to use for my cat is Dujjxel.","Key in my dog's name."]}
+{"messages":["I gave the name Lisim to my dog.","People call my cat Tudejego.","No, the name to use for my dog is Luruj.","Can you type in the name of my cat?"]}
+{"messages":["I gave the name Lisim to my dog.","People call my cat Tudejego.","No, the name to use for my dog is Jecch.","Can you type in the name of my cat?"]}
+{"messages":["For my cat I picked the name Yasiru.","You can call my dog Zayes when you see it.","Make that Yalivutu for my dog.","Put the name of my cat in this box."]}
+{"messages":["For my cat I picked the name Yasiru.","You can call my dog Zayes when you see it.","Make that Mateluho for my dog.","Put the name of my cat in this box."]}
+{"messages":["Everyone here calls my dog Citila.","I gave the name Mijus to my cat.","Sorry, the right name for my dog is Jerafaz.","Can you fill in the name of my cat?"]}
+{"messages":["Everyone here calls my dog Citila.","I gave the name Mijus to my cat.","Sorry, the right name for my dog is Repok.","Can you fill in the name of my cat?"]}
+{"messages":["I should mention that my cat is called Lezi.","I should mention that my dog is called Yiio.","I got the name wrong. My dog is Vizz.","Enter my cat's name here please."]}
+{"messages":["I should mention that my cat is called Lezi.","I should mention that my dog is called Yiio.","I got the name wrong. My dog is Hakikut.","Enter my cat's name here please."]}
+{"messages":["For my cat I picked the name Gawux.","For my dog I picked the name Dibaqok.","Make that Yufo for my dog.","Type out the name I gave my cat."]}
+{"messages":["For my cat I picked the name Gawux.","For my dog I picked the name Dibaqok.","Make that Cesa for my dog.","Type out the name I gave my cat."]}
+{"messages":["I should mention that my cat is called Jamaro.","We use the name Tibiiam for my dog.","Make that Jurefun for my dog.","Can you type in the name of my cat?"]}
+{"messages":["I should mention that my cat is called Jamaro.","We use the name Tibiiam for my dog.","Make that Zacave for my dog.","Can you type in the name of my cat?"]}
+{"messages":["I should mention that my cat is called Sitason.","When I call my dog I say Xibo.","Make that Yoga for my dog.","Enter my cat's name here please."]}
+{"messages":["I should mention that my cat is called Sitason.","When I call my dog I say Xibo.","Make that Dafepp for my dog.","Enter my cat's name here please."]}
+{"messages":["People call my dog Rakky.","When I call my cat I say Jadowici.","Make that Qoquno for my dog.","Please enter my cat's name in the field."]}
+{"messages":["People call my dog Rakky.","When I call my cat I say Jadowici.","Make that Cagoni for my dog.","Please enter my cat's name in the field."]}
+{"messages":["You can call my cat Qayi when you see it.","We use the name Kalazz for my dog.","My cat is now called Vezore instead.","Key in my dog's name."]}
+{"messages":["You can call my cat Qayi when you see it.","We use the name Kalazz for my dog.","My cat is now called Wuyolani instead.","Key in my dog's name."]}
+{"messages":["I should mention that my cat is called Suri.","People call my dog Nukaxed.","My mistake, my dog is called Yexav.","Use the keyboard for my cat's name."]}
+{"messages":["I should mention that my cat is called Suri.","People call my dog Nukaxed.","My mistake, my dog is called Kuss.","Use the keyboard for my cat's name."]}
+{"messages":["People call my cat Husocuqa.","I gave the name Yijuvi to my dog.","No, the name to use for my cat is Feroq.","Can you fill in the name of my dog?"]}
+{"messages":["People call my cat Husocuqa.","I gave the name Yijuvi to my dog.","No, the name to use for my cat is Bopu.","Can you fill in the name of my dog?"]}
+{"messages":["We use the name Hozebuz for my dog.","I should mention that my cat is called Piiot.","My mistake, my cat is called Hexitoqo.","Key in my dog's name."]}
+{"messages":["We use the name Hozebuz for my dog.","I should mention that my cat is called Piiot.","My mistake, my cat is called Zooi.","Key in my dog's name."]}
+{"messages":["You can call my dog Joniz when you see it.","People call my cat Wiwaao.","Sorry, the right name for my dog is Kaxu.","Can you type in the name of my cat?"]}
+{"messages":["You can call my dog Joniz when you see it.","People call my cat Wiwaao.","Sorry, the right name for my dog is Xahidet.","Can you type in the name of my cat?"]}
+{"messages":["People call my cat Nena.","When I call my dog I say Gokenn.","I got the name wrong. My cat is Nekocim.","Key in my dog's name."]}
+{"messages":["People call my cat Nena.","When I call my dog I say Gokenn.","I got the name wrong. My cat is Fehoxuuu.","Key in my dog's name."]}
+{"messages":["When I call my cat I say Cooudeje.","For my dog I picked the name Dudoqehi.","I got that wrong, I call my dog Vaware.","I'd like you to type my cat's name."]}
+{"messages":["When I call my cat I say Cooudeje.","For my dog I picked the name Dudoqehi.","I got that wrong, I call my dog Xoxih.","I'd like you to type my cat's name."]}
+{"messages":["I should mention that my dog is called Duto.","You can call my cat Pooi when you see it.","My cat is now called Fiwe instead.","Please enter my dog's name in the field."]}
+{"messages":["I should mention that my dog is called Duto.","You can call my cat Pooi when you see it.","My cat is now called Hozuro instead.","Please enter my dog's name in the field."]}
+{"messages":["We use the name Naaaramu for my dog.","Everyone here calls my cat Buninula.","No, the name to use for my dog is Vocov.","Put the name of my cat in this box."]}
+{"messages":["We use the name Naaaramu for my dog.","Everyone here calls my cat Buninula.","No, the name to use for my dog is Geso.","Put the name of my cat in this box."]}
+{"messages":["We use the name Venih for my cat.","For my dog I picked the name Kubbdi.","Sorry, the right name for my cat is Vinaa.","Please key in the name of my dog."]}
+{"messages":["We use the name Venih for my cat.","For my dog I picked the name Kubbdi.","Sorry, the right name for my cat is Cabix.","Please key in the name of my dog."]}
+{"messages":["When I call my dog I say Zubee.","I should mention that my cat is called Fozunic.","My mistake, my dog is called Besayeh.","Enter my cat's name here please."]}
+{"messages":["When I call my dog I say Zubee.","I should mention that my cat is called Fozunic.","My mistake, my dog is called Najib.","Enter my cat's name here please."]}
+{"messages":["We use the name Rewahh for my cat.","When I call my dog I say Dequlay.","Make that Qifakew for my cat.","Enter my dog's name here please."]}
+{"messages":["We use the name Rewahh for my cat.","When I call my dog I say Dequlay.","Make that Damoyole for my cat.","Enter my dog's name here please."]}
+{"messages":["We use the name Jizi for my dog.","I should mention that my cat is called Qowaaa.","Sorry, the right name for my dog is Wixo.","Type the name I use for my cat."]}
+{"messages":["We use the name Jizi for my dog.","I should mention that my cat is called Qowaaa.","Sorry, the right name for my dog is Pokahe.","Type the name I use for my cat."]}
+{"messages":["I should mention that my cat is called Kulan.","We use the name Xinevef for my dog.","My cat is now called Cuyele instead.","Key in my dog's name."]}
+{"messages":["I should mention that my cat is called Kulan.","We use the name Xinevef for my dog.","My cat is now called Hukiie instead.","Key in my dog's name."]}
+{"messages":["I should mention that my cat is called Zorahexu.","I gave the name Cefuwa to my dog.","My dog is now called Gatuw instead.","Type the name I use for my cat."]}
+{"messages":["I should mention that my cat is called Zorahexu.","I gave the name Cefuwa to my dog.","My dog is now called Guzec instead.","Type the name I use for my cat."]}
+{"messages":["For my dog I picked the name Talokax.","I should mention that my cat is called Cinutowo.","My mistake, my cat is called Gacc.","Please enter my dog's name in the field."]}
+{"messages":["For my dog I picked the name Talokax.","I should mention that my cat is called Cinutowo.","My mistake, my cat is called Virofaj.","Please enter my dog's name in the field."]}
+{"messages":["For my dog I picked the name Husiiito.","We use the name Hanovo for my cat.","No, the name to use for my dog is Fehok.","I'd like you to type my cat's name."]}
+{"messages":["For my dog I picked the name Husiiito.","We use the name Hanovo for my cat.","No, the name to use for my dog is Caxe.","I'd like you to type my cat's name."]}
+{"messages":["Everyone here calls my dog Cugiv.","When I call my cat I say Zigibo.","I got that wrong, I call my dog Pemaaes.","Key in my cat's name."]}
+{"messages":["Everyone here calls my dog Cugiv.","When I call my cat I say Zigibo.","I got that wrong, I call my dog Jazzhuc.","Key in my cat's name."]}
+{"messages":["You can call my dog Teyav when you see it.","People call my cat Ginaqo.","Make that Raveyoz for my cat.","Use the keyboard for my dog's name."]}
+{"messages":["You can call my dog Teyav when you see it.","People call my cat Ginaqo.","Make that Pune for my cat.","Use the keyboard for my dog's name."]}
+{"messages":["You can call my dog Susemaki when you see it.","Everyone here calls my cat Nooaw.","Sorry, the right name for my cat is Lowa.","Can you fill in the name of my dog?"]}
+{"messages":["You can call my dog Susemaki when you see it.","Everyone here calls my cat Nooaw.","Sorry, the right name for my cat is Cozoseh.","Can you fill in the name of my dog?"]}
+{"messages":["Everyone here calls my cat Roci.","I gave the name Rifad to my dog.","Make that Culado for my cat.","Can you type in the name of my dog?"]}
+{"messages":["Everyone here calls my cat Roci.","I gave the name Rifad to my dog.","Make that Casaho for my cat.","Can you type in the name of my dog?"]}
+{"messages":["Everyone here calls my cat Tiiu.","I gave the name Masi to my dog.","No, the name to use for my dog is Zusuqa.","Please enter my cat's name in the field."]}
+{"messages":["Everyone here calls my cat Tiiu.","I gave the name Masi to my dog.","No, the name to use for my dog is Navuu.","Please enter my cat's name in the field."]}
+{"messages":["I gave the name Tuva to my dog.","Everyone here calls my cat Cecesa.","No, the name to use for my dog is Mokakoy.","Please enter my cat's name in the field."]}
+{"messages":["I gave the name Tuva to my dog.","Everyone here calls my cat Cecesa.","No, the name to use for my dog is Siyeyera.","Please enter my cat's name in the field."]}
+{"messages":["We use the name Vodateke for my dog.","We use the name Xucorrko for my cat.","Make that Ciiel for my dog.","Put the name of my cat in this box."]}
+{"messages":["We use the name Vodateke for my dog.","We use the name Xucorrko for my cat.","Make that Hojeciq for my dog.","Put the name of my cat in this box."]}
+{"messages":["I should mention that my dog is called Mejulotu.","We use the name Xulul for my cat.","My mistake, my dog is called Tuliiar.","Please key in the name of my cat."]}
+{"messages":["I should mention that my dog is called Mejulotu.","We use the name Xulul for my cat.","My mistake, my dog is called Suco.","Please key in the name of my cat."]}
+{"messages":["People call my cat Saveru.","When I call my dog I say Yaxe.","Change my dog's name to Givovole please.","Can you type in the name of my cat?"]}
+{"messages":["People call my cat Saveru.","When I call my dog I say Yaxe.","Change my dog's name to Xavedoo please.","Can you type in the name of my cat?"]}
+{"messages":["You can call my cat Kebali when you see it.","We use the name Zeci for my dog.","Change my dog's name to Demeyade please.","Can you type in the name of my cat?"]}
+{"messages":["You can call my cat Kebali when you see it.","We use the name Zeci for my dog.","Change my dog's name to Pavepi please.","Can you type in the name of my cat?"]}
+{"messages":["You can call my cat Pani when you see it.","I should mention that my dog is called Nuxav.","Make that Fatoxak for my cat.","Could you type my dog's name for me?"]}
+{"messages":["You can call my cat Pani when you see it.","I should mention that my dog is called Nuxav.","Make that Xehoni for my cat.","Could you type my dog's name for me?"]}
+{"messages":["Everyone here calls my dog Bonuvopo.","When I call my cat I say Fuzejale.","No, the name to use for my dog is Kuqe.","Use the keyboard for my cat's name."]}
+{"messages":["Everyone here calls my dog Bonuvopo.","When I call my cat I say Fuzejale.","No, the name to use for my dog is Cozofee.","Use the keyboard for my cat's name."]}
+{"messages":["When I call my dog I say Soxamo.","When I call my cat I say Mooobozu.","No, the name to use for my dog is Zerasig.","Use the keyboard for my cat's name."]}
+{"messages":["When I call my dog I say Soxamo.","When I call my cat I say Mooobozu.","No, the name to use for my dog is Yafiiar.","Use the keyboard for my cat's name."]}
+{"messages":["I should mention that my cat is called Nanoco.","Everyone here calls my dog Mojoze.","Sorry, the right name for my cat is Yibuv.","Can you fill in the name of my dog?"]}
+{"messages":["I should mention that my cat is called Nanoco.","Everyone here calls my dog Mojoze.","Sorry, the right name for my cat is Goxoso.","Can you fill in the name of my dog?"]}
+{"messages":["I gave the name Qatt to my dog.","Everyone here calls my cat Jitigin.","I got the name wrong. My dog is Jottte.","Enter my cat's name here please."]}
+{"messages":["I gave the name Qatt to my dog.","Everyone here calls my cat Jitigin.","I got the name wrong. My dog is Pileho.","Enter my cat's name here please."]}
+{"messages":["Everyone here calls my cat Mafutu.","Everyone here calls my dog Qohaaegu.","No, the name to use for my cat is Kigimexi.","I'd like you to type my dog's name."]}
+{"messages":["Everyone here calls my cat Mafutu.","Everyone here calls my dog Qohaaegu.","No, the name to use for my cat is Vaqob.","I'd like you to type my dog's name."]}
+{"messages":["Everyone here calls my dog Muviyy.","Everyone here calls my cat Xurix.","I got that wrong, I call my cat Ziye.","Type the name I use for my dog."]}
+{"messages":["Everyone here calls my dog Muviyy.","Everyone here calls my cat Xurix.","I got that wrong, I call my cat Medizo.","Type the name I use for my dog."]}
+{"messages":["When I call my cat I say Muqi.","I gave the name Susezoyy to my dog.","My dog is now called Yexu instead.","I'd like you to type my cat's name."]}
+{"messages":["When I call my cat I say Muqi.","I gave the name Susezoyy to my dog.","My dog is now called Suyy instead.","I'd like you to type my cat's name."]}
+{"messages":["When I call my cat I say Yatijuc.","When I call my dog I say Lofap.","No, the name to use for my cat is Zupatah.","Can you type in the name of my dog?"]}
+{"messages":["When I call my cat I say Yatijuc.","When I call my dog I say Lofap.","No, the name to use for my cat is Kuqigi.","Can you type in the name of my dog?"]}
+{"messages":["I should mention that my dog is called Zegiyo.","Everyone here calls my cat Topigod.","My mistake, my cat is called Volafoto.","Type out the name I gave my dog."]}
+{"messages":["I should mention that my dog is called Zegiyo.","Everyone here calls my cat Topigod.","My mistake, my cat is called Tegil.","Type out the name I gave my dog."]}
+{"messages":["When I call my cat I say Nifasusi.","We use the name Piwoo for my dog.","Make that Vukepa for my dog.","Please key in the name of my cat."]}
+{"messages":["When I call my cat I say Nifasusi.","We use the name Piwoo for my dog.","Make that Puui for my dog.","Please key in the name of my cat."]}
+{"messages":["Everyone here calls my cat Lerax.","I gave the name Xakolijo to my dog.","I got the name wrong. My dog is Xojerurr.","Key in my cat's name."]}
+{"messages":["Everyone here calls my cat Lerax.","I gave the name Xakolijo to my dog.","I got the name wrong. My dog is Kewoweze.","Key in my cat's name."]}
+{"messages":["You can call my dog Wedexaqu when you see it.","I should mention that my cat is called Joho.","Make that Javi for my cat.","Can you fill in the name of my dog?"]}
+{"messages":["You can call my dog Wedexaqu when you see it.","I should mention that my cat is called Joho.","Make that Qipixxjo for my cat.","Can you fill in the name of my dog?"]}
+{"messages":["Everyone here calls my cat Copamu.","Everyone here calls my dog Rewocede.","No, the name to use for my cat is Zumeki.","Can you type in the name of my dog?"]}
+{"messages":["Everyone here calls my cat Copamu.","Everyone here calls my dog Rewocede.","No, the name to use for my cat is Yutiq.","Can you type in the name of my dog?"]}
+{"messages":["We use the name Nepaa for my dog.","Everyone here calls my cat Buqadiqu.","My mistake, my dog is called Suzifay.","Could you type my cat's name for me?"]}
+{"messages":["We use the name Nepaa for my dog.","Everyone here calls my cat Buqadiqu.","My mistake, my dog is called Gevum.","Could you type my cat's name for me?"]}

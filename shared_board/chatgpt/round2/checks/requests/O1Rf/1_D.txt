@@ -1,0 +1,320 @@
+{"goal":"line to the left of arc","i":0,"j":1,"r":0,"lines":["Draw me a line to the left of an arc."],"start":[75.06119484672963,97.35829950078941],"alternative":null}
+{"goal":"line to the left of arc","i":0,"j":1,"r":0,"lines":["Draw me a line to the left of an arc."],"start":[47.700444344482555,35.87504624247745],"alternative":null}
+{"goal":"line to the right of arc","i":0,"j":1,"r":1,"lines":["Could you put a line to the right of an arc?"],"start":[20.374006629226148,42.91968229517062],"alternative":null}
+{"goal":"line to the right of arc","i":0,"j":1,"r":1,"lines":["Draw a line to the right of an arc."],"start":[112.8900721625536,125.16178431329382],"alternative":null}
+{"goal":"line above arc","i":0,"j":1,"r":2,"lines":["For me, draw a line above an arc."],"start":[53.7767755556912,88.76267468701],"alternative":null}
+{"goal":"line below arc","i":0,"j":1,"r":3,"lines":["Draw a line below an arc please."],"start":[99.99558299471843,45.489056523694934],"alternative":null}
+{"goal":"line below arc","i":0,"j":1,"r":3,"lines":["Please draw a line below an arc."],"start":[124.9770799898186,29.950805957836806],"alternative":null}
+{"goal":"line below arc","i":0,"j":1,"r":3,"lines":["Can you sketch a line below an arc?"],"start":[54.13038402390814,72.89251791642886],"alternative":null}
+{"goal":"line to the right of diamond","i":0,"j":9,"r":1,"lines":["Will you draw a line to the right of a diamond?"],"start":[105.82663268086229,27.74342279242744],"alternative":null}
+{"goal":"line to the right of diamond","i":0,"j":9,"r":1,"lines":["Put a line to the right of a diamond."],"start":[105.38992875525571,62.5100525566261],"alternative":null}
+{"goal":"line to the left of diamond","i":0,"j":9,"r":0,"lines":["Sketch a line to the left of a diamond."],"start":[112.96827713128172,51.7154059259992],"alternative":null}
+{"goal":"line to the right of diamond","i":0,"j":9,"r":1,"lines":["Make a line to the right of a diamond."],"start":[84.53392425574651,69.68875668533961],"alternative":null}
+{"goal":"line below diamond","i":0,"j":9,"r":3,"lines":["Draw me a line below a diamond."],"start":[70.12258133748968,93.56686061323845],"alternative":null}
+{"goal":"line below diamond","i":0,"j":9,"r":3,"lines":["I want you to draw a line below a diamond."],"start":[85.04401203614492,19.52740608388898],"alternative":null}
+{"goal":"line below diamond","i":0,"j":9,"r":3,"lines":["Please draw a line below a diamond."],"start":[21.276428783252893,55.07944111074208],"alternative":null}
+{"goal":"line above diamond","i":0,"j":9,"r":2,"lines":["Could you put a line above a diamond?"],"start":[33.99401655966104,58.49638579978137],"alternative":null}
+{"goal":"arc to the left of line","i":1,"j":0,"r":0,"lines":["I want you to draw an arc to the left of a line."],"start":[36.3170103416268,56.253781058560456],"alternative":null}
+{"goal":"arc to the left of line","i":1,"j":0,"r":0,"lines":["Please sketch an arc to the left of a line."],"start":[87.08235704991974,97.34680695305342],"alternative":null}
+{"goal":"arc to the left of line","i":1,"j":0,"r":0,"lines":["Will you draw an arc to the left of a line?"],"start":[8.512413363093271,104.62706894662654],"alternative":null}
+{"goal":"arc to the right of line","i":1,"j":0,"r":1,"lines":["Could you put an arc to the right of a line?"],"start":[65.57623676722865,17.406906847419926],"alternative":null}
+{"goal":"arc below line","i":1,"j":0,"r":3,"lines":["Make an arc below a line."],"start":[61.387341177934715,36.65805779749331],"alternative":null}
+{"goal":"arc below line","i":1,"j":0,"r":3,"lines":["For me, draw an arc below a line."],"start":[114.0669553738632,66.45409449780814],"alternative":null}
+{"goal":"arc above line","i":1,"j":0,"r":2,"lines":["Draw an arc above a line."],"start":[55.79148144878502,109.3311629428582],"alternative":null}
+{"goal":"arc below line","i":1,"j":0,"r":3,"lines":["Sketch an arc below a line."],"start":[36.83428729669068,83.454975625327],"alternative":null}
+{"goal":"arc to the right of ring","i":1,"j":2,"r":1,"lines":["Could you put an arc to the right of a ring?"],"start":[116.98579290678127,113.68014458806577],"alternative":null}
+{"goal":"arc to the right of ring","i":1,"j":2,"r":1,"lines":["Draw me an arc to the right of a ring."],"start":[82.90278608412713,69.69681035151673],"alternative":null}
+{"goal":"arc to the right of ring","i":1,"j":2,"r":1,"lines":["I want you to draw an arc to the right of a ring."],"start":[81.99766154372287,90.63163073966626],"alternative":null}
+{"goal":"arc to the right of ring","i":1,"j":2,"r":1,"lines":["Draw an arc to the right of a ring please."],"start":[37.5713648310193,49.02662283096399],"alternative":null}
+{"goal":"arc below ring","i":1,"j":2,"r":3,"lines":["Paint an arc below a ring."],"start":[78.53290956201859,123.58078928353262],"alternative":null}
+{"goal":"arc above ring","i":1,"j":2,"r":2,"lines":["Make an arc above a ring."],"start":[74.34435677548711,40.003475144714436],"alternative":null}
+{"goal":"arc above ring","i":1,"j":2,"r":2,"lines":["Will you draw an arc above a ring?"],"start":[91.48616094652449,50.96361441357941],"alternative":null}
+{"goal":"arc below ring","i":1,"j":2,"r":3,"lines":["Make an arc below a ring."],"start":[50.85913757885331,123.91914916547258],"alternative":null}
+{"goal":"ring to the left of arc","i":2,"j":1,"r":0,"lines":["Draw a ring to the left of an arc."],"start":[57.768758506822685,85.59971526166547],"alternative":null}
+{"goal":"ring to the left of arc","i":2,"j":1,"r":0,"lines":["Please draw a ring to the left of an arc."],"start":[120.2742168795694,108.95146564663503],"alternative":null}
+{"goal":"ring to the left of arc","i":2,"j":1,"r":0,"lines":["Please put a ring to the left of an arc."],"start":[2.4055479728432716,83.73394660582242],"alternative":null}
+{"goal":"ring to the left of arc","i":2,"j":1,"r":0,"lines":["Please draw a ring to the left of an arc."],"start":[20.544952671816983,49.37093038032217],"alternative":null}
+{"goal":"ring below arc","i":2,"j":1,"r":3,"lines":["Sketch a ring below an arc."],"start":[73.45615051541009,123.9085116232242],"alternative":null}
+{"goal":"ring above arc","i":2,"j":1,"r":2,"lines":["Draw a ring above an arc please."],"start":[45.17073396754837,30.854734631222716],"alternative":null}
+{"goal":"ring below arc","i":2,"j":1,"r":3,"lines":["Make a ring below an arc."],"start":[35.22136275860154,93.35451969613315],"alternative":null}
+{"goal":"ring below arc","i":2,"j":1,"r":3,"lines":["I want you to draw a ring below an arc."],"start":[5.67823190294967,89.2660698814429],"alternative":null}
+{"goal":"ring to the right of corner","i":2,"j":3,"r":1,"lines":["Will you draw a ring to the right of a corner?"],"start":[106.47495555639576,79.65375936449621],"alternative":null}
+{"goal":"ring to the left of corner","i":2,"j":3,"r":0,"lines":["I want you to draw a ring to the left of a corner."],"start":[75.96026850632582,48.57427594062311],"alternative":null}
+{"goal":"ring to the left of corner","i":2,"j":3,"r":0,"lines":["For me, draw a ring to the left of a corner."],"start":[60.180955229410955,92.65349756384693],"alternative":null}
+{"goal":"ring to the right of corner","i":2,"j":3,"r":1,"lines":["Please draw a ring to the right of a corner."],"start":[40.86433471598774,91.57422221468426],"alternative":null}
+{"goal":"ring below corner","i":2,"j":3,"r":3,"lines":["Draw a ring below a corner please."],"start":[4.035092897094419,97.0705000337919],"alternative":null}
+{"goal":"ring below corner","i":2,"j":3,"r":3,"lines":["Sketch a ring below a corner."],"start":[24.493086684175058,126.75172966946394],"alternative":null}
+{"goal":"ring above corner","i":2,"j":3,"r":2,"lines":["For me, draw a ring above a corner."],"start":[56.47410398287977,29.05303947016138],"alternative":null}
+{"goal":"ring above corner","i":2,"j":3,"r":2,"lines":["Put a ring above a corner."],"start":[110.2652755610918,69.04347222295596],"alternative":null}
+{"goal":"corner to the left of ring","i":3,"j":2,"r":0,"lines":["Draw me a corner to the left of a ring."],"start":[81.90870439449084,99.05215769408214],"alternative":null}
+{"goal":"corner to the right of ring","i":3,"j":2,"r":1,"lines":["Please sketch a corner to the right of a ring."],"start":[82.39129872794048,94.7638614999825],"alternative":null}
+{"goal":"corner to the left of ring","i":3,"j":2,"r":0,"lines":["Paint a corner to the left of a ring."],"start":[63.62187835768406,78.63692098020833],"alternative":null}
+{"goal":"corner to the right of ring","i":3,"j":2,"r":1,"lines":["Make a corner to the right of a ring."],"start":[35.734013227262906,119.08843197576765],"alternative":null}
+{"goal":"corner below ring","i":3,"j":2,"r":3,"lines":["Draw me a corner below a ring."],"start":[87.02179907922364,123.60403076985696],"alternative":null}
+{"goal":"corner below ring","i":3,"j":2,"r":3,"lines":["Please draw a corner below a ring."],"start":[24.83587124157061,46.74560159926127],"alternative":null}
+{"goal":"corner above ring","i":3,"j":2,"r":2,"lines":["Make a corner above a ring."],"start":[110.99236313972365,106.37672231253252],"alternative":null}
+{"goal":"corner below ring","i":3,"j":2,"r":3,"lines":["Draw a corner below a ring please."],"start":[87.1639968142586,76.32739377830835],"alternative":null}
+{"goal":"corner to the left of square","i":3,"j":4,"r":0,"lines":["Make a corner to the left of a square."],"start":[119.05212731212721,79.87975662753622],"alternative":null}
+{"goal":"corner to the right of square","i":3,"j":4,"r":1,"lines":["Draw a corner to the right of a square please."],"start":[35.37451904010392,103.24047408507796],"alternative":null}
+{"goal":"corner to the right of square","i":3,"j":4,"r":1,"lines":["Will you draw a corner to the right of a square?"],"start":[96.6736157484403,1.4612289947417327],"alternative":null}
+{"goal":"corner to the left of square","i":3,"j":4,"r":0,"lines":["Can you sketch a corner to the left of a square?"],"start":[117.69505709579416,47.12100578423275],"alternative":null}
+{"goal":"corner below square","i":3,"j":4,"r":3,"lines":["Draw a corner below a square please."],"start":[85.39686703506372,6.282284230879663],"alternative":null}
+{"goal":"corner above square","i":3,"j":4,"r":2,"lines":["For me, draw a corner above a square."],"start":[52.534149130085375,84.57756726743428],"alternative":null}
+{"goal":"corner below square","i":3,"j":4,"r":3,"lines":["Draw a corner below a square please."],"start":[41.21652546381394,81.25158944611141],"alternative":null}
+{"goal":"corner below square","i":3,"j":4,"r":3,"lines":["Put a corner below a square."],"start":[109.23475359221332,114.08545431129497],"alternative":null}
+{"goal":"square to the left of corner","i":4,"j":3,"r":0,"lines":["Please put a square to the left of a corner."],"start":[124.88368868862904,62.78153237214069],"alternative":null}
+{"goal":"square to the right of corner","i":4,"j":3,"r":1,"lines":["I want you to draw a square to the right of a corner."],"start":[64.0625895513126,126.76147935609573],"alternative":null}
+{"goal":"square to the left of corner","i":4,"j":3,"r":0,"lines":["Please put a square to the left of a corner."],"start":[65.71531917691115,97.0689583580196],"alternative":null}
+{"goal":"square to the right of corner","i":4,"j":3,"r":1,"lines":["Please sketch a square to the right of a corner."],"start":[97.68646187743367,70.735025448822],"alternative":null}
+{"goal":"square above corner","i":4,"j":3,"r":2,"lines":["Please put a square above a corner."],"start":[41.82432574869418,11.258784301035442],"alternative":null}
+{"goal":"square above corner","i":4,"j":3,"r":2,"lines":["Paint a square above a corner."],"start":[57.67467212897526,89.30416516264339],"alternative":null}
+{"goal":"square above corner","i":4,"j":3,"r":2,"lines":["Could you put a square above a corner?"],"start":[59.98763881246312,108.38964330295109],"alternative":null}
+{"goal":"square below corner","i":4,"j":3,"r":3,"lines":["Put a square below a corner."],"start":[74.38025570271833,55.1708755360451],"alternative":null}
+{"goal":"square to the left of triangle","i":4,"j":5,"r":0,"lines":["Sketch a square to the left of a triangle."],"start":[85.41584146876183,47.09807917579318],"alternative":null}
+{"goal":"square to the right of triangle","i":4,"j":5,"r":1,"lines":["Could you put a square to the right of a triangle?"],"start":[16.438366594825734,48.45388659823522],"alternative":null}
+{"goal":"square to the left of triangle","i":4,"j":5,"r":0,"lines":["Could you put a square to the left of a triangle?"],"start":[29.59683753728608,79.62567746006687],"alternative":null}
+{"goal":"square to the left of triangle","i":4,"j":5,"r":0,"lines":["Can you sketch a square to the left of a triangle?"],"start":[95.50359276646378,37.11465121291416],"alternative":null}
+{"goal":"square above triangle","i":4,"j":5,"r":2,"lines":["Draw a square above a triangle please."],"start":[56.210053451207756,14.604226476191592],"alternative":null}
+{"goal":"square above triangle","i":4,"j":5,"r":2,"lines":["Please put a square above a triangle."],"start":[26.377772952794928,6.011922553944261],"alternative":null}
+{"goal":"square below triangle","i":4,"j":5,"r":3,"lines":["Can you sketch a square below a triangle?"],"start":[126.95305478430981,86.36337004296368],"alternative":null}
+{"goal":"square below triangle","i":4,"j":5,"r":3,"lines":["Could you put a square below a triangle?"],"start":[46.49420651373465,67.29134818907349],"alternative":null}
+{"goal":"triangle to the right of square","i":5,"j":4,"r":1,"lines":["Draw a triangle to the right of a square."],"start":[49.008426025765026,24.865535434944917],"alternative":null}
+{"goal":"triangle to the right of square","i":5,"j":4,"r":1,"lines":["Please draw a triangle to the right of a square."],"start":[116.81355211020453,52.61297813320627],"alternative":null}
+{"goal":"triangle to the left of square","i":5,"j":4,"r":0,"lines":["Draw a triangle to the left of a square."],"start":[3.9001781842670287,52.42627840362295],"alternative":null}
+{"goal":"triangle to the right of square","i":5,"j":4,"r":1,"lines":["Paint a triangle to the right of a square."],"start":[91.08563999572954,111.90407631629205],"alternative":null}
+{"goal":"triangle above square","i":5,"j":4,"r":2,"lines":["Sketch a triangle above a square."],"start":[13.590241011138007,109.54349683988126],"alternative":null}
+{"goal":"triangle above square","i":5,"j":4,"r":2,"lines":["Draw a triangle above a square."],"start":[63.405776813552365,48.00226130172052],"alternative":null}
+{"goal":"triangle above square","i":5,"j":4,"r":2,"lines":["Draw me a triangle above a square."],"start":[119.4320069384645,20.778670152706624],"alternative":null}
+{"goal":"triangle above square","i":5,"j":4,"r":2,"lines":["I want you to draw a triangle above a square."],"start":[123.3627038444617,29.22381165488613],"alternative":null}
+{"goal":"triangle to the left of zigzag","i":5,"j":6,"r":0,"lines":["Please draw a triangle to the left of a zigzag."],"start":[76.7351819985359,4.480692109024955],"alternative":null}
+{"goal":"triangle to the right of zigzag","i":5,"j":6,"r":1,"lines":["Make a triangle to the right of a zigzag."],"start":[26.488332406696657,24.304161405604923],"alternative":null}
+{"goal":"triangle to the left of zigzag","i":5,"j":6,"r":0,"lines":["Draw a triangle to the left of a zigzag."],"start":[97.5450278093613,58.05696262199917],"alternative":null}
+{"goal":"triangle to the right of zigzag","i":5,"j":6,"r":1,"lines":["Make a triangle to the right of a zigzag."],"start":[99.57797062964445,106.48026808639659],"alternative":null}
+{"goal":"triangle above zigzag","i":5,"j":6,"r":2,"lines":["Please sketch a triangle above a zigzag."],"start":[1.3117356847488524,50.693854698246156],"alternative":null}
+{"goal":"triangle above zigzag","i":5,"j":6,"r":2,"lines":["For me, draw a triangle above a zigzag."],"start":[70.38747789160712,105.15889420050709],"alternative":null}
+{"goal":"triangle below zigzag","i":5,"j":6,"r":3,"lines":["Sketch a triangle below a zigzag."],"start":[9.752877786824087,12.118696782546843],"alternative":null}
+{"goal":"triangle above zigzag","i":5,"j":6,"r":2,"lines":["Sketch a triangle above a zigzag."],"start":[104.79263922575028,117.44837120389886],"alternative":null}
+{"goal":"zigzag to the right of triangle","i":6,"j":5,"r":1,"lines":["I want you to draw a zigzag to the right of a triangle."],"start":[43.20122218654187,48.50902245373443],"alternative":null}
+{"goal":"zigzag to the right of triangle","i":6,"j":5,"r":1,"lines":["Draw me a zigzag to the right of a triangle."],"start":[19.59777090633887,36.05958610174822],"alternative":null}
+{"goal":"zigzag to the left of triangle","i":6,"j":5,"r":0,"lines":["Paint a zigzag to the left of a triangle."],"start":[23.294456836523672,39.28173015567944],"alternative":null}
+{"goal":"zigzag to the right of triangle","i":6,"j":5,"r":1,"lines":["Please draw a zigzag to the right of a triangle."],"start":[28.913273527202513,76.59325321665818],"alternative":null}
+{"goal":"zigzag above triangle","i":6,"j":5,"r":2,"lines":["Please draw a zigzag above a triangle."],"start":[1.5693753965579216,124.70246022489064],"alternative":null}
+{"goal":"zigzag above triangle","i":6,"j":5,"r":2,"lines":["Draw me a zigzag above a triangle."],"start":[35.08116298465265,24.977527199723806],"alternative":null}
+{"goal":"zigzag below triangle","i":6,"j":5,"r":3,"lines":["I want you to draw a zigzag below a triangle."],"start":[18.836638763051173,122.23873529999733],"alternative":null}
+{"goal":"zigzag below triangle","i":6,"j":5,"r":3,"lines":["Paint a zigzag below a triangle."],"start":[8.043380202656504,118.28487341318943],"alternative":null}
+{"goal":"zigzag to the left of star","i":6,"j":7,"r":0,"lines":["Make a zigzag to the left of a star."],"start":[91.54105623798687,111.1806280711151],"alternative":null}
+{"goal":"zigzag to the right of star","i":6,"j":7,"r":1,"lines":["Please put a zigzag to the right of a star."],"start":[32.43799751457476,35.309053234353996],"alternative":null}
+{"goal":"zigzag to the right of star","i":6,"j":7,"r":1,"lines":["For me, draw a zigzag to the right of a star."],"start":[50.827439355664914,18.936675445972426],"alternative":null}
+{"goal":"zigzag to the right of star","i":6,"j":7,"r":1,"lines":["Please put a zigzag to the right of a star."],"start":[92.66448405516935,99.58707581714327],"alternative":null}
+{"goal":"zigzag above star","i":6,"j":7,"r":2,"lines":["Draw me a zigzag above a star."],"start":[72.17025741714654,92.33242125077614],"alternative":null}
+{"goal":"zigzag below star","i":6,"j":7,"r":3,"lines":["Please put a zigzag below a star."],"start":[1.9636751904066467,54.699032647896736],"alternative":null}
+{"goal":"zigzag above star","i":6,"j":7,"r":2,"lines":["Please put a zigzag above a star."],"start":[13.82515372651071,96.7051758901468],"alternative":null}
+{"goal":"zigzag below star","i":6,"j":7,"r":3,"lines":["Paint a zigzag below a star."],"start":[112.41170970770746,35.58436448204251],"alternative":null}
+{"goal":"star to the left of zigzag","i":7,"j":6,"r":0,"lines":["Sketch a star to the left of a zigzag."],"start":[50.854077167130136,49.57644704591894],"alternative":null}
+{"goal":"star to the right of zigzag","i":7,"j":6,"r":1,"lines":["Will you draw a star to the right of a zigzag?"],"start":[66.0298932052319,54.51919225191241],"alternative":null}
+{"goal":"star to the right of zigzag","i":7,"j":6,"r":1,"lines":["Draw a star to the right of a zigzag please."],"start":[71.12980400847051,7.368382483744051],"alternative":null}
+{"goal":"star to the left of zigzag","i":7,"j":6,"r":0,"lines":["Please put a star to the left of a zigzag."],"start":[44.22499112647731,59.37047344530128],"alternative":null}
+{"goal":"star below zigzag","i":7,"j":6,"r":3,"lines":["Sketch a star below a zigzag."],"start":[121.70199441783085,6.526920350545398],"alternative":null}
+{"goal":"star above zigzag","i":7,"j":6,"r":2,"lines":["Draw a star above a zigzag please."],"start":[67.34840446947793,27.108695184650173],"alternative":null}
+{"goal":"star below zigzag","i":7,"j":6,"r":3,"lines":["For me, draw a star below a zigzag."],"start":[36.99054735506166,86.98708780034012],"alternative":null}
+{"goal":"star below zigzag","i":7,"j":6,"r":3,"lines":["For me, draw a star below a zigzag."],"start":[23.070608067448383,95.94447381587814],"alternative":null}
+{"goal":"star to the left of heart","i":7,"j":8,"r":0,"lines":["Draw a star to the left of a heart."],"start":[0.3471693784234313,106.45301963656316],"alternative":null}
+{"goal":"star to the left of heart","i":7,"j":8,"r":0,"lines":["Could you put a star to the left of a heart?"],"start":[21.059338664122645,90.55315993985657],"alternative":null}
+{"goal":"star to the left of heart","i":7,"j":8,"r":0,"lines":["Please sketch a star to the left of a heart."],"start":[27.089493056458082,68.62943605285395],"alternative":null}
+{"goal":"star to the right of heart","i":7,"j":8,"r":1,"lines":["Please draw a star to the right of a heart."],"start":[74.71090964397874,107.80895466848176],"alternative":null}
+{"goal":"star above heart","i":7,"j":8,"r":2,"lines":["Paint a star above a heart."],"start":[70.30000881055675,13.10144616552524],"alternative":null}
+{"goal":"star below heart","i":7,"j":8,"r":3,"lines":["Please put a star below a heart."],"start":[74.22205436549265,113.86538117216874],"alternative":null}
+{"goal":"star above heart","i":7,"j":8,"r":2,"lines":["Please draw a star above a heart."],"start":[35.19910306437131,122.750751906631],"alternative":null}
+{"goal":"star above heart","i":7,"j":8,"r":2,"lines":["Will you draw a star above a heart?"],"start":[63.417343490639,113.02968697581936],"alternative":null}
+{"goal":"heart to the left of star","i":8,"j":7,"r":0,"lines":["Please draw a heart to the left of a star."],"start":[58.276825518040525,120.28394282555875],"alternative":null}
+{"goal":"heart to the left of star","i":8,"j":7,"r":0,"lines":["I want you to draw a heart to the left of a star."],"start":[98.56486252079279,62.66167057238302],"alternative":null}
+{"goal":"heart to the right of star","i":8,"j":7,"r":1,"lines":["Draw a heart to the right of a star please."],"start":[24.771975727025833,39.35319385191748],"alternative":null}
+{"goal":"heart to the right of star","i":8,"j":7,"r":1,"lines":["Will you draw a heart to the right of a star?"],"start":[34.032447390593745,108.28052153912506],"alternative":null}
+{"goal":"heart above star","i":8,"j":7,"r":2,"lines":["Draw a heart above a star please."],"start":[117.63473903462865,123.19791981200034],"alternative":null}
+{"goal":"heart below star","i":8,"j":7,"r":3,"lines":["Draw me a heart below a star."],"start":[69.18171289495274,80.30234072324076],"alternative":null}
+{"goal":"heart below star","i":8,"j":7,"r":3,"lines":["For me, draw a heart below a star."],"start":[33.086680639478345,0.7362217433456875],"alternative":null}
+{"goal":"heart above star","i":8,"j":7,"r":2,"lines":["Will you draw a heart above a star?"],"start":[19.906098374528252,61.8010080896591],"alternative":null}
+{"goal":"heart to the left of diamond","i":8,"j":9,"r":0,"lines":["Please sketch a heart to the left of a diamond."],"start":[15.81316103275473,87.38744728627286],"alternative":null}
+{"goal":"heart to the left of diamond","i":8,"j":9,"r":0,"lines":["Please sketch a heart to the left of a diamond."],"start":[30.905038524051474,97.86582350609449],"alternative":null}
+{"goal":"heart to the right of diamond","i":8,"j":9,"r":1,"lines":["Will you draw a heart to the right of a diamond?"],"start":[39.15672317796051,55.04356525416314],"alternative":null}
+{"goal":"heart to the left of diamond","i":8,"j":9,"r":0,"lines":["I want you to draw a heart to the left of a diamond."],"start":[113.73448254069886,75.35436922174522],"alternative":null}
+{"goal":"heart below diamond","i":8,"j":9,"r":3,"lines":["I want you to draw a heart below a diamond."],"start":[77.0383194269587,88.15554703149697],"alternative":null}
+{"goal":"heart above diamond","i":8,"j":9,"r":2,"lines":["I want you to draw a heart above a diamond."],"start":[71.73620794004472,14.165274558342036],"alternative":null}
+{"goal":"heart above diamond","i":8,"j":9,"r":2,"lines":["Draw a heart above a diamond."],"start":[102.12375829344882,11.572912503051048],"alternative":null}
+{"goal":"heart below diamond","i":8,"j":9,"r":3,"lines":["Draw a heart below a diamond please."],"start":[31.56667704115368,81.7561967616942],"alternative":null}
+{"goal":"diamond to the right of line","i":9,"j":0,"r":1,"lines":["Can you sketch a diamond to the right of a line?"],"start":[6.477812085374205,118.77856931816922],"alternative":null}
+{"goal":"diamond to the left of line","i":9,"j":0,"r":0,"lines":["Can you sketch a diamond to the left of a line?"],"start":[40.29559528341878,33.29534413668687],"alternative":null}
+{"goal":"diamond to the left of line","i":9,"j":0,"r":0,"lines":["Could you put a diamond to the left of a line?"],"start":[69.29663497844471,89.969668823921],"alternative":null}
+{"goal":"diamond to the left of line","i":9,"j":0,"r":0,"lines":["Could you put a diamond to the left of a line?"],"start":[36.61202648338139,27.642435455054947],"alternative":null}
+{"goal":"diamond above line","i":9,"j":0,"r":2,"lines":["Draw a diamond above a line."],"start":[43.203761722900296,77.46330393979245],"alternative":null}
+{"goal":"diamond below line","i":9,"j":0,"r":3,"lines":["Put a diamond below a line."],"start":[107.14043943836363,10.797583851382784],"alternative":null}
+{"goal":"diamond below line","i":9,"j":0,"r":3,"lines":["Draw me a diamond below a line."],"start":[116.17857670219207,46.87176264412602],"alternative":null}
+{"goal":"diamond below line","i":9,"j":0,"r":3,"lines":["Can you sketch a diamond below a line?"],"start":[71.97978270983553,1.158876281963805],"alternative":null}
+{"goal":"diamond to the left of heart","i":9,"j":8,"r":0,"lines":["Could you put a diamond to the left of a heart?"],"start":[13.084007471992143,48.49313478193923],"alternative":null}
+{"goal":"diamond to the left of heart","i":9,"j":8,"r":0,"lines":["For me, draw a diamond to the left of a heart."],"start":[45.18491658511368,46.4407747115323],"alternative":null}
+{"goal":"diamond to the left of heart","i":9,"j":8,"r":0,"lines":["Sketch a diamond to the left of a heart."],"start":[63.55435898178253,86.30178516827542],"alternative":null}
+{"goal":"diamond to the left of heart","i":9,"j":8,"r":0,"lines":["Draw a diamond to the left of a heart."],"start":[105.75904562690583,1.3529123424464085],"alternative":null}
+{"goal":"diamond below heart","i":9,"j":8,"r":3,"lines":["Paint a diamond below a heart."],"start":[87.13049430293039,106.56376978645902],"alternative":null}
+{"goal":"diamond above heart","i":9,"j":8,"r":2,"lines":["Will you draw a diamond above a heart?"],"start":[88.53318863016177,40.38800497335192],"alternative":null}
+{"goal":"diamond above heart","i":9,"j":8,"r":2,"lines":["I want you to draw a diamond above a heart."],"start":[87.51508414715377,119.16141917637466],"alternative":null}
+{"goal":"diamond above heart","i":9,"j":8,"r":2,"lines":["Draw a diamond above a heart please."],"start":[84.69836285840185,12.1840787286271],"alternative":null}
+{"goal":"line to the right of arc","i":0,"j":1,"r":1,"lines":["Draw me a line to the right of an arc."],"start":[75.06119484672963,97.35829950078941],"alternative":null}
+{"goal":"line to the right of arc","i":0,"j":1,"r":1,"lines":["Draw me a line to the right of an arc."],"start":[47.700444344482555,35.87504624247745],"alternative":null}
+{"goal":"line to the left of arc","i":0,"j":1,"r":0,"lines":["Could you put a line to the left of an arc?"],"start":[20.374006629226148,42.91968229517062],"alternative":null}
+{"goal":"line to the left of arc","i":0,"j":1,"r":0,"lines":["Draw a line to the left of an arc."],"start":[112.8900721625536,125.16178431329382],"alternative":null}
+{"goal":"line below arc","i":0,"j":1,"r":3,"lines":["For me, draw a line below an arc."],"start":[53.7767755556912,88.76267468701],"alternative":null}
+{"goal":"line above arc","i":0,"j":1,"r":2,"lines":["Draw a line above an arc please."],"start":[99.99558299471843,45.489056523694934],"alternative":null}
+{"goal":"line above arc","i":0,"j":1,"r":2,"lines":["Please draw a line above an arc."],"start":[124.9770799898186,29.950805957836806],"alternative":null}
+{"goal":"line above arc","i":0,"j":1,"r":2,"lines":["Can you sketch a line above an arc?"],"start":[54.13038402390814,72.89251791642886],"alternative":null}
+{"goal":"line to the left of diamond","i":0,"j":9,"r":0,"lines":["Will you draw a line to the left of a diamond?"],"start":[105.82663268086229,27.74342279242744],"alternative":null}
+{"goal":"line to the left of diamond","i":0,"j":9,"r":0,"lines":["Put a line to the left of a diamond."],"start":[105.38992875525571,62.5100525566261],"alternative":null}
+{"goal":"line to the right of diamond","i":0,"j":9,"r":1,"lines":["Sketch a line to the right of a diamond."],"start":[112.96827713128172,51.7154059259992],"alternative":null}
+{"goal":"line to the left of diamond","i":0,"j":9,"r":0,"lines":["Make a line to the left of a diamond."],"start":[84.53392425574651,69.68875668533961],"alternative":null}
+{"goal":"line above diamond","i":0,"j":9,"r":2,"lines":["Draw me a line above a diamond."],"start":[70.12258133748968,93.56686061323845],"alternative":null}
+{"goal":"line above diamond","i":0,"j":9,"r":2,"lines":["I want you to draw a line above a diamond."],"start":[85.04401203614492,19.52740608388898],"alternative":null}
+{"goal":"line above diamond","i":0,"j":9,"r":2,"lines":["Please draw a line above a diamond."],"start":[21.276428783252893,55.07944111074208],"alternative":null}
+{"goal":"line below diamond","i":0,"j":9,"r":3,"lines":["Could you put a line below a diamond?"],"start":[33.99401655966104,58.49638579978137],"alternative":null}
+{"goal":"arc to the right of line","i":1,"j":0,"r":1,"lines":["I want you to draw an arc to the right of a line."],"start":[36.3170103416268,56.253781058560456],"alternative":null}
+{"goal":"arc to the right of line","i":1,"j":0,"r":1,"lines":["Please sketch an arc to the right of a line."],"start":[87.08235704991974,97.34680695305342],"alternative":null}
+{"goal":"arc to the right of line","i":1,"j":0,"r":1,"lines":["Will you draw an arc to the right of a line?"],"start":[8.512413363093271,104.62706894662654],"alternative":null}
+{"goal":"arc to the left of line","i":1,"j":0,"r":0,"lines":["Could you put an arc to the left of a line?"],"start":[65.57623676722865,17.406906847419926],"alternative":null}
+{"goal":"arc above line","i":1,"j":0,"r":2,"lines":["Make an arc above a line."],"start":[61.387341177934715,36.65805779749331],"alternative":null}
+{"goal":"arc above line","i":1,"j":0,"r":2,"lines":["For me, draw an arc above a line."],"start":[114.0669553738632,66.45409449780814],"alternative":null}
+{"goal":"arc below line","i":1,"j":0,"r":3,"lines":["Draw an arc below a line."],"start":[55.79148144878502,109.3311629428582],"alternative":null}
+{"goal":"arc above line","i":1,"j":0,"r":2,"lines":["Sketch an arc above a line."],"start":[36.83428729669068,83.454975625327],"alternative":null}
+{"goal":"arc to the left of ring","i":1,"j":2,"r":0,"lines":["Could you put an arc to the left of a ring?"],"start":[116.98579290678127,113.68014458806577],"alternative":null}
+{"goal":"arc to the left of ring","i":1,"j":2,"r":0,"lines":["Draw me an arc to the left of a ring."],"start":[82.90278608412713,69.69681035151673],"alternative":null}
+{"goal":"arc to the left of ring","i":1,"j":2,"r":0,"lines":["I want you to draw an arc to the left of a ring."],"start":[81.99766154372287,90.63163073966626],"alternative":null}
+{"goal":"arc to the left of ring","i":1,"j":2,"r":0,"lines":["Draw an arc to the left of a ring please."],"start":[37.5713648310193,49.02662283096399],"alternative":null}
+{"goal":"arc above ring","i":1,"j":2,"r":2,"lines":["Paint an arc above a ring."],"start":[78.53290956201859,123.58078928353262],"alternative":null}
+{"goal":"arc below ring","i":1,"j":2,"r":3,"lines":["Make an arc below a ring."],"start":[74.34435677548711,40.003475144714436],"alternative":null}
+{"goal":"arc below ring","i":1,"j":2,"r":3,"lines":["Will you draw an arc below a ring?"],"start":[91.48616094652449,50.96361441357941],"alternative":null}
+{"goal":"arc above ring","i":1,"j":2,"r":2,"lines":["Make an arc above a ring."],"start":[50.85913757885331,123.91914916547258],"alternative":null}
+{"goal":"ring to the right of arc","i":2,"j":1,"r":1,"lines":["Draw a ring to the right of an arc."],"start":[57.768758506822685,85.59971526166547],"alternative":null}
+{"goal":"ring to the right of arc","i":2,"j":1,"r":1,"lines":["Please draw a ring to the right of an arc."],"start":[120.2742168795694,108.95146564663503],"alternative":null}
+{"goal":"ring to the right of arc","i":2,"j":1,"r":1,"lines":["Please put a ring to the right of an arc."],"start":[2.4055479728432716,83.73394660582242],"alternative":null}
+{"goal":"ring to the right of arc","i":2,"j":1,"r":1,"lines":["Please draw a ring to the right of an arc."],"start":[20.544952671816983,49.37093038032217],"alternative":null}
+{"goal":"ring above arc","i":2,"j":1,"r":2,"lines":["Sketch a ring above an arc."],"start":[73.45615051541009,123.9085116232242],"alternative":null}
+{"goal":"ring below arc","i":2,"j":1,"r":3,"lines":["Draw a ring below an arc please."],"start":[45.17073396754837,30.854734631222716],"alternative":null}
+{"goal":"ring above arc","i":2,"j":1,"r":2,"lines":["Make a ring above an arc."],"start":[35.22136275860154,93.35451969613315],"alternative":null}
+{"goal":"ring above arc","i":2,"j":1,"r":2,"lines":["I want you to draw a ring above an arc."],"start":[5.67823190294967,89.2660698814429],"alternative":null}
+{"goal":"ring to the left of corner","i":2,"j":3,"r":0,"lines":["Will you draw a ring to the left of a corner?"],"start":[106.47495555639576,79.65375936449621],"alternative":null}
+{"goal":"ring to the right of corner","i":2,"j":3,"r":1,"lines":["I want you to draw a ring to the right of a corner."],"start":[75.96026850632582,48.57427594062311],"alternative":null}
+{"goal":"ring to the right of corner","i":2,"j":3,"r":1,"lines":["For me, draw a ring to the right of a corner."],"start":[60.180955229410955,92.65349756384693],"alternative":null}
+{"goal":"ring to the left of corner","i":2,"j":3,"r":0,"lines":["Please draw a ring to the left of a corner."],"start":[40.86433471598774,91.57422221468426],"alternative":null}
+{"goal":"ring above corner","i":2,"j":3,"r":2,"lines":["Draw a ring above a corner please."],"start":[4.035092897094419,97.0705000337919],"alternative":null}
+{"goal":"ring above corner","i":2,"j":3,"r":2,"lines":["Sketch a ring above a corner."],"start":[24.493086684175058,126.75172966946394],"alternative":null}
+{"goal":"ring below corner","i":2,"j":3,"r":3,"lines":["For me, draw a ring below a corner."],"start":[56.47410398287977,29.05303947016138],"alternative":null}
+{"goal":"ring below corner","i":2,"j":3,"r":3,"lines":["Put a ring below a corner."],"start":[110.2652755610918,69.04347222295596],"alternative":null}
+{"goal":"corner to the right of ring","i":3,"j":2,"r":1,"lines":["Draw me a corner to the right of a ring."],"start":[81.90870439449084,99.05215769408214],"alternative":null}
+{"goal":"corner to the left of ring","i":3,"j":2,"r":0,"lines":["Please sketch a corner to the left of a ring."],"start":[82.39129872794048,94.7638614999825],"alternative":null}
+{"goal":"corner to the right of ring","i":3,"j":2,"r":1,"lines":["Paint a corner to the right of a ring."],"start":[63.62187835768406,78.63692098020833],"alternative":null}
+{"goal":"corner to the left of ring","i":3,"j":2,"r":0,"lines":["Make a corner to the left of a ring."],"start":[35.734013227262906,119.08843197576765],"alternative":null}
+{"goal":"corner above ring","i":3,"j":2,"r":2,"lines":["Draw me a corner above a ring."],"start":[87.02179907922364,123.60403076985696],"alternative":null}
+{"goal":"corner above ring","i":3,"j":2,"r":2,"lines":["Please draw a corner above a ring."],"start":[24.83587124157061,46.74560159926127],"alternative":null}
+{"goal":"corner below ring","i":3,"j":2,"r":3,"lines":["Make a corner below a ring."],"start":[110.99236313972365,106.37672231253252],"alternative":null}
+{"goal":"corner above ring","i":3,"j":2,"r":2,"lines":["Draw a corner above a ring please."],"start":[87.1639968142586,76.32739377830835],"alternative":null}
+{"goal":"corner to the right of square","i":3,"j":4,"r":1,"lines":["Make a corner to the right of a square."],"start":[119.05212731212721,79.87975662753622],"alternative":null}
+{"goal":"corner to the left of square","i":3,"j":4,"r":0,"lines":["Draw a corner to the left of a square please."],"start":[35.37451904010392,103.24047408507796],"alternative":null}
+{"goal":"corner to the left of square","i":3,"j":4,"r":0,"lines":["Will you draw a corner to the left of a square?"],"start":[96.6736157484403,1.4612289947417327],"alternative":null}
+{"goal":"corner to the right of square","i":3,"j":4,"r":1,"lines":["Can you sketch a corner to the right of a square?"],"start":[117.69505709579416,47.12100578423275],"alternative":null}
+{"goal":"corner above square","i":3,"j":4,"r":2,"lines":["Draw a corner above a square please."],"start":[85.39686703506372,6.282284230879663],"alternative":null}
+{"goal":"corner below square","i":3,"j":4,"r":3,"lines":["For me, draw a corner below a square."],"start":[52.534149130085375,84.57756726743428],"alternative":null}
+{"goal":"corner above square","i":3,"j":4,"r":2,"lines":["Draw a corner above a square please."],"start":[41.21652546381394,81.25158944611141],"alternative":null}
+{"goal":"corner above square","i":3,"j":4,"r":2,"lines":["Put a corner above a square."],"start":[109.23475359221332,114.08545431129497],"alternative":null}
+{"goal":"square to the right of corner","i":4,"j":3,"r":1,"lines":["Please put a square to the right of a corner."],"start":[124.88368868862904,62.78153237214069],"alternative":null}
+{"goal":"square to the left of corner","i":4,"j":3,"r":0,"lines":["I want you to draw a square to the left of a corner."],"start":[64.0625895513126,126.76147935609573],"alternative":null}
+{"goal":"square to the right of corner","i":4,"j":3,"r":1,"lines":["Please put a square to the right of a corner."],"start":[65.71531917691115,97.0689583580196],"alternative":null}
+{"goal":"square to the left of corner","i":4,"j":3,"r":0,"lines":["Please sketch a square to the left of a corner."],"start":[97.68646187743367,70.735025448822],"alternative":null}
+{"goal":"square below corner","i":4,"j":3,"r":3,"lines":["Please put a square below a corner."],"start":[41.82432574869418,11.258784301035442],"alternative":null}
+{"goal":"square below corner","i":4,"j":3,"r":3,"lines":["Paint a square below a corner."],"start":[57.67467212897526,89.30416516264339],"alternative":null}
+{"goal":"square below corner","i":4,"j":3,"r":3,"lines":["Could you put a square below a corner?"],"start":[59.98763881246312,108.38964330295109],"alternative":null}
+{"goal":"square above corner","i":4,"j":3,"r":2,"lines":["Put a square above a corner."],"start":[74.38025570271833,55.1708755360451],"alternative":null}
+{"goal":"square to the right of triangle","i":4,"j":5,"r":1,"lines":["Sketch a square to the right of a triangle."],"start":[85.41584146876183,47.09807917579318],"alternative":null}
+{"goal":"square to the left of triangle","i":4,"j":5,"r":0,"lines":["Could you put a square to the left of a triangle?"],"start":[16.438366594825734,48.45388659823522],"alternative":null}
+{"goal":"square to the right of triangle","i":4,"j":5,"r":1,"lines":["Could you put a square to the right of a triangle?"],"start":[29.59683753728608,79.62567746006687],"alternative":null}
+{"goal":"square to the right of triangle","i":4,"j":5,"r":1,"lines":["Can you sketch a square to the right of a triangle?"],"start":[95.50359276646378,37.11465121291416],"alternative":null}
+{"goal":"square below triangle","i":4,"j":5,"r":3,"lines":["Draw a square below a triangle please."],"start":[56.210053451207756,14.604226476191592],"alternative":null}
+{"goal":"square below triangle","i":4,"j":5,"r":3,"lines":["Please put a square below a triangle."],"start":[26.377772952794928,6.011922553944261],"alternative":null}
+{"goal":"square above triangle","i":4,"j":5,"r":2,"lines":["Can you sketch a square above a triangle?"],"start":[126.95305478430981,86.36337004296368],"alternative":null}
+{"goal":"square above triangle","i":4,"j":5,"r":2,"lines":["Could you put a square above a triangle?"],"start":[46.49420651373465,67.29134818907349],"alternative":null}
+{"goal":"triangle to the left of square","i":5,"j":4,"r":0,"lines":["Draw a triangle to the left of a square."],"start":[49.008426025765026,24.865535434944917],"alternative":null}
+{"goal":"triangle to the left of square","i":5,"j":4,"r":0,"lines":["Please draw a triangle to the left of a square."],"start":[116.81355211020453,52.61297813320627],"alternative":null}
+{"goal":"triangle to the right of square","i":5,"j":4,"r":1,"lines":["Draw a triangle to the right of a square."],"start":[3.9001781842670287,52.42627840362295],"alternative":null}
+{"goal":"triangle to the left of square","i":5,"j":4,"r":0,"lines":["Paint a triangle to the left of a square."],"start":[91.08563999572954,111.90407631629205],"alternative":null}
+{"goal":"triangle below square","i":5,"j":4,"r":3,"lines":["Sketch a triangle below a square."],"start":[13.590241011138007,109.54349683988126],"alternative":null}
+{"goal":"triangle below square","i":5,"j":4,"r":3,"lines":["Draw a triangle below a square."],"start":[63.405776813552365,48.00226130172052],"alternative":null}
+{"goal":"triangle below square","i":5,"j":4,"r":3,"lines":["Draw me a triangle below a square."],"start":[119.4320069384645,20.778670152706624],"alternative":null}
+{"goal":"triangle below square","i":5,"j":4,"r":3,"lines":["I want you to draw a triangle below a square."],"start":[123.3627038444617,29.22381165488613],"alternative":null}
+{"goal":"triangle to the right of zigzag","i":5,"j":6,"r":1,"lines":["Please draw a triangle to the right of a zigzag."],"start":[76.7351819985359,4.480692109024955],"alternative":null}
+{"goal":"triangle to the left of zigzag","i":5,"j":6,"r":0,"lines":["Make a triangle to the left of a zigzag."],"start":[26.488332406696657,24.304161405604923],"alternative":null}
+{"goal":"triangle to the right of zigzag","i":5,"j":6,"r":1,"lines":["Draw a triangle to the right of a zigzag."],"start":[97.5450278093613,58.05696262199917],"alternative":null}
+{"goal":"triangle to the left of zigzag","i":5,"j":6,"r":0,"lines":["Make a triangle to the left of a zigzag."],"start":[99.57797062964445,106.48026808639659],"alternative":null}
+{"goal":"triangle below zigzag","i":5,"j":6,"r":3,"lines":["Please sketch a triangle below a zigzag."],"start":[1.3117356847488524,50.693854698246156],"alternative":null}
+{"goal":"triangle below zigzag","i":5,"j":6,"r":3,"lines":["For me, draw a triangle below a zigzag."],"start":[70.38747789160712,105.15889420050709],"alternative":null}
+{"goal":"triangle above zigzag","i":5,"j":6,"r":2,"lines":["Sketch a triangle above a zigzag."],"start":[9.752877786824087,12.118696782546843],"alternative":null}
+{"goal":"triangle below zigzag","i":5,"j":6,"r":3,"lines":["Sketch a triangle below a zigzag."],"start":[104.79263922575028,117.44837120389886],"alternative":null}
+{"goal":"zigzag to the left of triangle","i":6,"j":5,"r":0,"lines":["I want you to draw a zigzag to the left of a triangle."],"start":[43.20122218654187,48.50902245373443],"alternative":null}
+{"goal":"zigzag to the left of triangle","i":6,"j":5,"r":0,"lines":["Draw me a zigzag to the left of a triangle."],"start":[19.59777090633887,36.05958610174822],"alternative":null}
+{"goal":"zigzag to the right of triangle","i":6,"j":5,"r":1,"lines":["Paint a zigzag to the right of a triangle."],"start":[23.294456836523672,39.28173015567944],"alternative":null}
+{"goal":"zigzag to the left of triangle","i":6,"j":5,"r":0,"lines":["Please draw a zigzag to the left of a triangle."],"start":[28.913273527202513,76.59325321665818],"alternative":null}
+{"goal":"zigzag below triangle","i":6,"j":5,"r":3,"lines":["Please draw a zigzag below a triangle."],"start":[1.5693753965579216,124.70246022489064],"alternative":null}
+{"goal":"zigzag below triangle","i":6,"j":5,"r":3,"lines":["Draw me a zigzag below a triangle."],"start":[35.08116298465265,24.977527199723806],"alternative":null}
+{"goal":"zigzag above triangle","i":6,"j":5,"r":2,"lines":["I want you to draw a zigzag above a triangle."],"start":[18.836638763051173,122.23873529999733],"alternative":null}
+{"goal":"zigzag above triangle","i":6,"j":5,"r":2,"lines":["Paint a zigzag above a triangle."],"start":[8.043380202656504,118.28487341318943],"alternative":null}
+{"goal":"zigzag to the right of star","i":6,"j":7,"r":1,"lines":["Make a zigzag to the right of a star."],"start":[91.54105623798687,111.1806280711151],"alternative":null}
+{"goal":"zigzag to the left of star","i":6,"j":7,"r":0,"lines":["Please put a zigzag to the left of a star."],"start":[32.43799751457476,35.309053234353996],"alternative":null}
+{"goal":"zigzag to the left of star","i":6,"j":7,"r":0,"lines":["For me, draw a zigzag to the left of a star."],"start":[50.827439355664914,18.936675445972426],"alternative":null}
+{"goal":"zigzag to the left of star","i":6,"j":7,"r":0,"lines":["Please put a zigzag to the left of a star."],"start":[92.66448405516935,99.58707581714327],"alternative":null}
+{"goal":"zigzag below star","i":6,"j":7,"r":3,"lines":["Draw me a zigzag below a star."],"start":[72.17025741714654,92.33242125077614],"alternative":null}
+{"goal":"zigzag above star","i":6,"j":7,"r":2,"lines":["Please put a zigzag above a star."],"start":[1.9636751904066467,54.699032647896736],"alternative":null}
+{"goal":"zigzag below star","i":6,"j":7,"r":3,"lines":["Please put a zigzag below a star."],"start":[13.82515372651071,96.7051758901468],"alternative":null}
+{"goal":"zigzag above star","i":6,"j":7,"r":2,"lines":["Paint a zigzag above a star."],"start":[112.41170970770746,35.58436448204251],"alternative":null}
+{"goal":"star to the right of zigzag","i":7,"j":6,"r":1,"lines":["Sketch a star to the right of a zigzag."],"start":[50.854077167130136,49.57644704591894],"alternative":null}
+{"goal":"star to the left of zigzag","i":7,"j":6,"r":0,"lines":["Will you draw a star to the left of a zigzag?"],"start":[66.0298932052319,54.51919225191241],"alternative":null}
+{"goal":"star to the left of zigzag","i":7,"j":6,"r":0,"lines":["Draw a star to the left of a zigzag please."],"start":[71.12980400847051,7.368382483744051],"alternative":null}
+{"goal":"star to the right of zigzag","i":7,"j":6,"r":1,"lines":["Please put a star to the right of a zigzag."],"start":[44.22499112647731,59.37047344530128],"alternative":null}
+{"goal":"star above zigzag","i":7,"j":6,"r":2,"lines":["Sketch a star above a zigzag."],"start":[121.70199441783085,6.526920350545398],"alternative":null}
+{"goal":"star below zigzag","i":7,"j":6,"r":3,"lines":["Draw a star below a zigzag please."],"start":[67.34840446947793,27.108695184650173],"alternative":null}
+{"goal":"star above zigzag","i":7,"j":6,"r":2,"lines":["For me, draw a star above a zigzag."],"start":[36.99054735506166,86.98708780034012],"alternative":null}
+{"goal":"star above zigzag","i":7,"j":6,"r":2,"lines":["For me, draw a star above a zigzag."],"start":[23.070608067448383,95.94447381587814],"alternative":null}
+{"goal":"star to the right of heart","i":7,"j":8,"r":1,"lines":["Draw a star to the right of a heart."],"start":[0.3471693784234313,106.45301963656316],"alternative":null}
+{"goal":"star to the right of heart","i":7,"j":8,"r":1,"lines":["Could you put a star to the right of a heart?"],"start":[21.059338664122645,90.55315993985657],"alternative":null}
+{"goal":"star to the right of heart","i":7,"j":8,"r":1,"lines":["Please sketch a star to the right of a heart."],"start":[27.089493056458082,68.62943605285395],"alternative":null}
+{"goal":"star to the left of heart","i":7,"j":8,"r":0,"lines":["Please draw a star to the left of a heart."],"start":[74.71090964397874,107.80895466848176],"alternative":null}
+{"goal":"star below heart","i":7,"j":8,"r":3,"lines":["Paint a star below a heart."],"start":[70.30000881055675,13.10144616552524],"alternative":null}
+{"goal":"star above heart","i":7,"j":8,"r":2,"lines":["Please put a star above a heart."],"start":[74.22205436549265,113.86538117216874],"alternative":null}
+{"goal":"star below heart","i":7,"j":8,"r":3,"lines":["Please draw a star below a heart."],"start":[35.19910306437131,122.750751906631],"alternative":null}
+{"goal":"star below heart","i":7,"j":8,"r":3,"lines":["Will you draw a star below a heart?"],"start":[63.417343490639,113.02968697581936],"alternative":null}
+{"goal":"heart to the right of star","i":8,"j":7,"r":1,"lines":["Please draw a heart to the right of a star."],"start":[58.276825518040525,120.28394282555875],"alternative":null}
+{"goal":"heart to the right of star","i":8,"j":7,"r":1,"lines":["I want you to draw a heart to the right of a star."],"start":[98.56486252079279,62.66167057238302],"alternative":null}
+{"goal":"heart to the left of star","i":8,"j":7,"r":0,"lines":["Draw a heart to the left of a star please."],"start":[24.771975727025833,39.35319385191748],"alternative":null}
+{"goal":"heart to the left of star","i":8,"j":7,"r":0,"lines":["Will you draw a heart to the left of a star?"],"start":[34.032447390593745,108.28052153912506],"alternative":null}
+{"goal":"heart below star","i":8,"j":7,"r":3,"lines":["Draw a heart below a star please."],"start":[117.63473903462865,123.19791981200034],"alternative":null}
+{"goal":"heart above star","i":8,"j":7,"r":2,"lines":["Draw me a heart above a star."],"start":[69.18171289495274,80.30234072324076],"alternative":null}
+{"goal":"heart above star","i":8,"j":7,"r":2,"lines":["For me, draw a heart above a star."],"start":[33.086680639478345,0.7362217433456875],"alternative":null}
+{"goal":"heart below star","i":8,"j":7,"r":3,"lines":["Will you draw a heart below a star?"],"start":[19.906098374528252,61.8010080896591],"alternative":null}
+{"goal":"heart to the right of diamond","i":8,"j":9,"r":1,"lines":["Please sketch a heart to the right of a diamond."],"start":[15.81316103275473,87.38744728627286],"alternative":null}
+{"goal":"heart to the right of diamond","i":8,"j":9,"r":1,"lines":["Please sketch a heart to the right of a diamond."],"start":[30.905038524051474,97.86582350609449],"alternative":null}
+{"goal":"heart to the left of diamond","i":8,"j":9,"r":0,"lines":["Will you draw a heart to the left of a diamond?"],"start":[39.15672317796051,55.04356525416314],"alternative":null}
+{"goal":"heart to the right of diamond","i":8,"j":9,"r":1,"lines":["I want you to draw a heart to the right of a diamond."],"start":[113.73448254069886,75.35436922174522],"alternative":null}
+{"goal":"heart above diamond","i":8,"j":9,"r":2,"lines":["I want you to draw a heart above a diamond."],"start":[77.0383194269587,88.15554703149697],"alternative":null}
+{"goal":"heart below diamond","i":8,"j":9,"r":3,"lines":["I want you to draw a heart below a diamond."],"start":[71.73620794004472,14.165274558342036],"alternative":null}
+{"goal":"heart below diamond","i":8,"j":9,"r":3,"lines":["Draw a heart below a diamond."],"start":[102.12375829344882,11.572912503051048],"alternative":null}
+{"goal":"heart above diamond","i":8,"j":9,"r":2,"lines":["Draw a heart above a diamond please."],"start":[31.56667704115368,81.7561967616942],"alternative":null}
+{"goal":"diamond to the left of line","i":9,"j":0,"r":0,"lines":["Can you sketch a diamond to the left of a line?"],"start":[6.477812085374205,118.77856931816922],"alternative":null}
+{"goal":"diamond to the right of line","i":9,"j":0,"r":1,"lines":["Can you sketch a diamond to the right of a line?"],"start":[40.29559528341878,33.29534413668687],"alternative":null}
+{"goal":"diamond to the right of line","i":9,"j":0,"r":1,"lines":["Could you put a diamond to the right of a line?"],"start":[69.29663497844471,89.969668823921],"alternative":null}
+{"goal":"diamond to the right of line","i":9,"j":0,"r":1,"lines":["Could you put a diamond to the right of a line?"],"start":[36.61202648338139,27.642435455054947],"alternative":null}
+{"goal":"diamond below line","i":9,"j":0,"r":3,"lines":["Draw a diamond below a line."],"start":[43.203761722900296,77.46330393979245],"alternative":null}
+{"goal":"diamond above line","i":9,"j":0,"r":2,"lines":["Put a diamond above a line."],"start":[107.14043943836363,10.797583851382784],"alternative":null}
+{"goal":"diamond above line","i":9,"j":0,"r":2,"lines":["Draw me a diamond above a line."],"start":[116.17857670219207,46.87176264412602],"alternative":null}
+{"goal":"diamond above line","i":9,"j":0,"r":2,"lines":["Can you sketch a diamond above a line?"],"start":[71.97978270983553,1.158876281963805],"alternative":null}
+{"goal":"diamond to the right of heart","i":9,"j":8,"r":1,"lines":["Could you put a diamond to the right of a heart?"],"start":[13.084007471992143,48.49313478193923],"alternative":null}
+{"goal":"diamond to the right of heart","i":9,"j":8,"r":1,"lines":["For me, draw a diamond to the right of a heart."],"start":[45.18491658511368,46.4407747115323],"alternative":null}
+{"goal":"diamond to the right of heart","i":9,"j":8,"r":1,"lines":["Sketch a diamond to the right of a heart."],"start":[63.55435898178253,86.30178516827542],"alternative":null}
+{"goal":"diamond to the right of heart","i":9,"j":8,"r":1,"lines":["Draw a diamond to the right of a heart."],"start":[105.75904562690583,1.3529123424464085],"alternative":null}
+{"goal":"diamond above heart","i":9,"j":8,"r":2,"lines":["Paint a diamond above a heart."],"start":[87.13049430293039,106.56376978645902],"alternative":null}
+{"goal":"diamond below heart","i":9,"j":8,"r":3,"lines":["Will you draw a diamond below a heart?"],"start":[88.53318863016177,40.38800497335192],"alternative":null}
+{"goal":"diamond below heart","i":9,"j":8,"r":3,"lines":["I want you to draw a diamond below a heart."],"start":[87.51508414715377,119.16141917637466],"alternative":null}
+{"goal":"diamond below heart","i":9,"j":8,"r":3,"lines":["Draw a diamond below a heart please."],"start":[84.69836285840185,12.1840787286271],"alternative":null}

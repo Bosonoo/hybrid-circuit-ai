@@ -3,6 +3,35 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:23:17 UTC • Original requests matched to the outcomes
+
+[Drawing and typing requests](round2/checks/requests/README.md).
+Verified 21,504 drawing entries, including the control questions
+and 3,840 OX and OY histories with per-case marks, and 9,216
+typing entries. Both model families, every input hash, all three
+seeds. The public check and the independent private regeneration
+passed. The first OY seed 2 example and the first K2 seed 1 field
+request illustrate separate failures in layout and application
+focus. No screens, model weights, private practice or new grade.
+
+## 2026-12-15 21:20:34 UTC • Match the drawing and typing stories to their records
+
+The PW1R CPU reopen completed in separate processes. The seven
+existing evening records and snapshots matched before any new
+ones were saved. The wire viewer also finished. Its report was
+attempted before the PW1R archive had exported its evening files
+and stopped on the first missing file. Rerun the same reporter
+after that export. No trial needs replacing.
+
+For sharing, rebuild the ordered questions behind O1, O1R, OX,
+OY and K2. Require each original input digest and both families'
+saved files on every seed. Join the per-case drawing flags where
+recorded and the normal typing events to the questions that
+prompted them. O1 saved aggregates and examples so do not
+invent paths for the rest. Include failures and alternate
+wordings. No model, no new test or grade, no personal inputs
+or images.
+
 ## 2026-12-15 21:16:40 UTC • PVR result and handling the stopped GRU comparison
 
 [Device results](round2/results/PVR/digest.txt). All 12 PW1

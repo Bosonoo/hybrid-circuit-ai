@@ -1,0 +1,384 @@
+{"messages":["I call my cat Boduuugu.","My dog is called Wooamu.","Actually, my dog is called Qozod.","Who works at the airport?"]}
+{"messages":["I call my cat Boduuugu.","My dog is called Wooamu.","Actually, my dog is called Yopp.","Is a lake hot or cold?"]}
+{"messages":["My dog goes by Hupin.","Naaiqihe is my cat.","Actually, my cat is called Lito.","What is a lake?"]}
+{"messages":["My dog goes by Hupin.","Naaiqihe is my cat.","Actually, my cat is called Gogap.","Where do kiwis grow?"]}
+{"messages":["I call my cat Hooale.","The name of my dog is Zavota.","Wait, I call my dog Kofi.","Is popcorn good for you?"]}
+{"messages":["I call my cat Hooale.","The name of my dog is Zavota.","Wait, I call my dog Duguyo.","Why do people go to the cave?"]}
+{"messages":["I call my dog Cofedefe.","I call my cat Kexaker.","I meant my dog is called Voparrpu.","Tell me about parrots."]}
+{"messages":["I call my dog Cofedefe.","I call my cat Kexaker.","I meant my dog is called Moffxi.","What color is an owl?"]}
+{"messages":["The name of my dog is Cafihaaa.","My cat's name is Hoyuha.","Wait, I call my cat Tuju.","How big is a hippo?"]}
+{"messages":["The name of my dog is Cafihaaa.","My cat's name is Hoyuha.","Wait, I call my cat Licotak.","Why do people go to the city?"]}
+{"messages":["The name of my cat is Tecc.","The name of my dog is Xetaqa.","No, Lewess is my dog.","Where does an otter live?"]}
+{"messages":["The name of my cat is Tecc.","The name of my dog is Xetaqa.","No, Fufe is my dog.","Is a bridge heavy?"]}
+{"messages":["My cat goes by Paree.","My dog goes by Tuheney.","Actually, my cat is called Jeke.","What color is a robot?"]}
+{"messages":["My cat goes by Paree.","My dog goes by Tuheney.","Actually, my cat is called Lepikuh.","How many legs does a peacock have?"]}
+{"messages":["My cat is called Qagg.","My dog's name is Nonilu.","I meant my dog is called Sekep.","Where does a judge work?"]}
+{"messages":["My cat is called Qagg.","My dog's name is Nonilu.","I meant my dog is called Jazib.","What is a blanket made of?"]}
+{"messages":["My dog goes by Mavuquca.","I call my cat Titim.","No, Cizz is my cat.","What can you make with pineapples?"]}
+{"messages":["My dog goes by Mavuquca.","I call my cat Titim.","No, Yuca is my cat.","Do you like salad?"]}
+{"messages":["My dog goes by Nisafec.","Lexabu is my cat.","Actually, the name of my cat is Yilek.","Tell me about the playground."]}
+{"messages":["My dog goes by Nisafec.","Lexabu is my cat.","Actually, the name of my cat is Cuyaxapi.","What color is a rabbit?"]}
+{"messages":["Besooom is my cat.","I call my dog Nitaqey.","Actually, my dog is called Wepi.","What does a librarian do?"]}
+{"messages":["Besooom is my cat.","I call my dog Nitaqey.","Actually, my dog is called Mizis.","What color is a bike?"]}
+{"messages":["My cat is called Rubiziii.","My dog is called Motoyire.","No, Mejamok is my dog.","How big is a snail?"]}
+{"messages":["My cat is called Rubiziii.","My dog is called Motoyire.","No, Nehid is my dog.","What does salad taste like?"]}
+{"messages":["My dog is called Kutuyom.","My cat is called Wopoy.","Wait, I call my dog Ziqoh.","What sounds can you hear at the park?"]}
+{"messages":["My dog is called Kutuyom.","My cat is called Wopoy.","Wait, I call my dog Veluxa.","Do you like lettuce?"]}
+{"messages":["My dog is called Tibijehu.","My cat is called Jumodd.","I meant my dog is called Korr.","Can an elephant swim?"]}
+{"messages":["My dog is called Tibijehu.","My cat is called Jumodd.","I meant my dog is called Rayuv.","Is a pineapple good for you?"]}
+{"messages":["My cat goes by Wooecoqu.","My dog goes by Disubbz.","Actually, the name of my cat is Johuu.","Why do people go to the zoo?"]}
+{"messages":["My cat goes by Wooecoqu.","My dog goes by Disubbz.","Actually, the name of my cat is Pitu.","How do you use a kite?"]}
+{"messages":["My cat is called Kaneeeso.","I call my dog Mapole.","Wait, my dog's name is Guhexel.","Is a ladybug a good pet?"]}
+{"messages":["My cat is called Kaneeeso.","I call my dog Mapole.","Wait, my dog's name is Jojari.","Where does a crow live?"]}
+{"messages":["My cat is called Jugaf.","My dog goes by Caluhava.","Wait, my cat's name is Nekozu.","Who works at the cave?"]}
+{"messages":["My cat is called Jugaf.","My dog goes by Caluhava.","Wait, my cat's name is Xuuumin.","What is a robot for?"]}
+{"messages":["Zalo is my cat.","I call my dog Gayaj.","Wait, I call my dog Honuy.","How does an apricot taste?"]}
+{"messages":["Zalo is my cat.","I call my dog Gayaj.","Wait, I call my dog Citico.","What does a hippo eat?"]}
+{"messages":["My dog goes by Moramapu.","I call my cat Silipuca.","Actually, my dog is called Peeecime.","Is a watermelon a fruit or a vegetable?"]}
+{"messages":["My dog goes by Moramapu.","I call my cat Silipuca.","Actually, my dog is called Ciribbda.","Do you like melons?"]}
+{"messages":["My cat is called Wonawilo.","My dog goes by Xaaa.","Sorry, my cat's name is Ziiu.","What can you see at the cave?"]}
+{"messages":["My cat is called Wonawilo.","My dog goes by Xaaa.","Sorry, my cat's name is Demiliie.","Is a dog a good pet?"]}
+{"messages":["Funu is my dog.","Dayo is my cat.","No, Kikazey is my cat.","What is leaves?"]}
+{"messages":["Funu is my dog.","Dayo is my cat.","No, Wofica is my cat.","How do you become a judge?"]}
+{"messages":["I call my dog Bivaradu.","My cat goes by Dakugad.","Wait, my dog's name is Rawwz.","How big is a bean?"]}
+{"messages":["I call my dog Bivaradu.","My cat goes by Dakugad.","Wait, my dog's name is Zixuuo.","Where does a starfish live?"]}
+{"messages":["I call my cat Mopi.","I call my dog Panugekk.","No, my cat's name is Zirura.","What color are leaves?"]}
+{"messages":["I call my cat Mopi.","I call my dog Panugekk.","No, my cat's name is Yowux.","Tell me about radishes."]}
+{"messages":["My dog goes by Velaw.","My cat's name is Lido.","Actually, my cat is called Giiipus.","Is an olive a fruit or a vegetable?"]}
+{"messages":["My dog goes by Velaw.","My cat's name is Lido.","Actually, my cat is called Ruseqozu.","How is chocolate made?"]}
+{"messages":["My dog is called Kiioq.","Puzo is my cat.","I meant my dog is called Wute.","Is the sea hot or cold?"]}
+{"messages":["My dog is called Kiioq.","Puzo is my cat.","I meant my dog is called Yaqocc.","Can a shark swim?"]}
+{"messages":["Vatavafe is my dog.","My cat's name is Nisiwoo.","Sorry, my cat's name is Wigekoqo.","How many legs does a raccoon have?"]}
+{"messages":["Vatavafe is my dog.","My cat's name is Nisiwoo.","Sorry, my cat's name is Jupokiga.","What color is a bean?"]}
+{"messages":["My cat is called Gigu.","My dog goes by Ninu.","No, Pevurite is my cat.","How is flour made?"]}
+{"messages":["My cat is called Gigu.","My dog goes by Ninu.","No, Haaa is my cat.","How do you use a bus?"]}
+{"messages":["My cat is called Gufu.","My dog goes by Ferovu.","Actually, the name of my dog is Xixiley.","Tell me about snails."]}
+{"messages":["My cat is called Gufu.","My dog goes by Ferovu.","Actually, the name of my dog is Paxuhim.","How big is a tiger?"]}
+{"messages":["My dog is called Yocuyy.","The name of my cat is Hecah.","I meant my cat is called Kidoxu.","What is the ocean?"]}
+{"messages":["My dog is called Yocuyy.","The name of my cat is Hecah.","I meant my cat is called Wijagaci.","Who uses a map?"]}
+{"messages":["Rare is my cat.","My dog goes by Mele.","I meant my cat is called Legofii.","What tools does a dentist use?"]}
+{"messages":["Rare is my cat.","My dog goes by Mele.","I meant my cat is called Jocijevo.","Is a mango good for you?"]}
+{"messages":["My cat goes by Bavafug.","The name of my dog is Lewazu.","No, Togipo is my cat.","How many legs does a hippo have?"]}
+{"messages":["My cat goes by Bavafug.","The name of my dog is Lewazu.","No, Tagoo is my cat.","Tell me about rice."]}
+{"messages":["Xepozaff is my dog.","My cat is called Tooohe.","I meant my cat is called Penila.","What is a bed made of?"]}
+{"messages":["Xepozaff is my dog.","My cat is called Tooohe.","I meant my cat is called Pamu.","Why do we need police officers?"]}
+{"messages":["My cat is called Lovuf.","The name of my dog is Laaey.","I meant my cat is called Yipusezu.","What sound does an owl make?"]}
+{"messages":["My cat is called Lovuf.","The name of my dog is Laaey.","I meant my cat is called Tugacot.","What is salad made from?"]}
+{"messages":["The name of my dog is Saze.","My cat is called Fezoyuw.","Wait, my dog's name is Woss.","What does a librarian wear?"]}
+{"messages":["The name of my dog is Saze.","My cat is called Fezoyuw.","Wait, my dog's name is Jopay.","How does an avocado taste?"]}
+{"messages":["The name of my dog is Zooor.","My cat's name is Kanosen.","Actually, the name of my dog is Pugoxeka.","How is salt made?"]}
+{"messages":["The name of my dog is Zooor.","My cat's name is Kanosen.","Actually, the name of my dog is Bibi.","What does a chef wear?"]}
+{"messages":["My dog's name is Zagglaco.","I call my cat Pidiveli.","No, my cat's name is Zihicif.","What can you see at the toy shop?"]}
+{"messages":["My dog's name is Zagglaco.","I call my cat Pidiveli.","No, my cat's name is Xedu.","What is a basket made of?"]}
+{"messages":["Luceb is my dog.","My cat is called Hixenew.","Actually, my dog is called Xivaai.","Is a grape a fruit or a vegetable?"]}
+{"messages":["Luceb is my dog.","My cat is called Hixenew.","Actually, my dog is called Wufolaa.","Is a bean a fruit or a vegetable?"]}
+{"messages":["Zekej is my dog.","The name of my cat is Gocukomo.","Actually, the name of my dog is Xekee.","What tools does a vet use?"]}
+{"messages":["Zekej is my dog.","The name of my cat is Gocukomo.","Actually, the name of my dog is Luyukk.","What does a penguin eat?"]}
+{"messages":["I call my cat Mavitu.","I call my dog Pudammd.","Actually, the name of my dog is Cayy.","Where do oranges grow?"]}
+{"messages":["I call my cat Mavitu.","I call my dog Pudammd.","Actually, the name of my dog is Xasasox.","How do you become a mechanic?"]}
+{"messages":["I call my dog Bihufehi.","Doqajumo is my cat.","I meant my cat is called Jinay.","Is a table heavy?"]}
+{"messages":["I call my dog Bihufehi.","Doqajumo is my cat.","I meant my cat is called Bovil.","What sound does a bird make?"]}
+{"messages":["The name of my cat is Jiduj.","Pohix is my dog.","Actually, my cat is called Qarecicu.","How big is a bat?"]}
+{"messages":["The name of my cat is Jiduj.","Pohix is my dog.","Actually, my cat is called Tosowee.","How big is a penguin?"]}
+{"messages":["My dog goes by Kehi.","My cat's name is Rexu.","Actually, my dog is called Hogi.","Is a strawberry good for you?"]}
+{"messages":["My dog goes by Kehi.","My cat's name is Rexu.","Actually, my dog is called Lisuguu.","What do people do at the island?"]}
+{"messages":["I call my cat Cosekoru.","Kede is my dog.","Actually, the name of my dog is Xefefud.","Where does a cat live?"]}
+{"messages":["I call my cat Cosekoru.","Kede is my dog.","Actually, the name of my dog is Pimamah.","Can an owl swim?"]}
+{"messages":["My dog goes by Bevehake.","My cat's name is Sokayuhe.","Sorry, my dog's name is Heniz.","Why do we need judges?"]}
+{"messages":["My dog goes by Bevehake.","My cat's name is Sokayuhe.","Sorry, my dog's name is Tifu.","Who works at the bus stop?"]}
+{"messages":["I call my cat Mirajuq.","My dog's name is Taxekkba.","Actually, my cat is called Zapap.","Where does a bird live?"]}
+{"messages":["I call my cat Mirajuq.","My dog's name is Taxekkba.","Actually, my cat is called Zufaxa.","What color is a parrot?"]}
+{"messages":["My cat's name is Goduraa.","Vomoo is my dog.","Sorry, my dog's name is Daced.","How do you use a drum?"]}
+{"messages":["My cat's name is Goduraa.","Vomoo is my dog.","Sorry, my dog's name is Vusel.","Do you like bread?"]}
+{"messages":["My dog goes by Deduku.","Casoy is my cat.","Wait, my dog's name is Xijiji.","Can a sloth swim?"]}
+{"messages":["My dog goes by Deduku.","Casoy is my cat.","Wait, my dog's name is Zical.","Tell me about the cave."]}
+{"messages":["My cat's name is Kafaseq.","My dog is called Nuue.","Sorry, my cat's name is Daaoteyu.","How many legs does a snail have?"]}
+{"messages":["My cat's name is Kafaseq.","My dog is called Nuue.","Sorry, my cat's name is Dojuloko.","Are leaves hot or cold?"]}
+{"messages":["My dog goes by Hikatin.","My cat goes by Tafan.","Actually, the name of my dog is Pume.","What sound does a whale make?"]}
+{"messages":["My dog goes by Hikatin.","My cat goes by Tafan.","Actually, the name of my dog is Vikepefa.","Who works at the school?"]}
+{"messages":["Wayaj is my cat.","My dog is called Disass.","I meant my dog is called Cito.","What is yogurt made from?"]}
+{"messages":["Wayaj is my cat.","My dog is called Disass.","I meant my dog is called Liyu.","What does a shark eat?"]}
+{"messages":["The name of my dog is Nutuyezi.","The name of my cat is Dewwk.","Actually, the name of my dog is Waao.","Where do you keep a bike?"]}
+{"messages":["The name of my dog is Nutuyezi.","The name of my cat is Dewwk.","Actually, the name of my dog is Yocojako.","What color is a phone?"]}
+{"messages":["My cat's name is Xutik.","Humallj is my dog.","No, Naai is my dog.","Where does an owl live?"]}
+{"messages":["My cat's name is Xutik.","Humallj is my dog.","No, Veeup is my dog.","Where does juice come from?"]}
+{"messages":["I call my dog Wozusoye.","My cat's name is Yoddcale.","No, Masegox is my cat.","What do people do at the restaurant?"]}
+{"messages":["I call my dog Wozusoye.","My cat's name is Yoddcale.","No, Pilese is my cat.","Is a bean good for you?"]}
+{"messages":["I call my cat Dooo.","My dog is called Xucatudo.","No, Jamucane is my cat.","Where do you keep a doll?"]}
+{"messages":["I call my cat Dooo.","My dog is called Xucatudo.","No, Qetarrk is my cat.","Where does a hippo live?"]}
+{"messages":["The name of my dog is Jeeom.","Qufajej is my cat.","I meant my dog is called Bumo.","Who uses a balloon?"]}
+{"messages":["The name of my dog is Jeeom.","Qufajej is my cat.","I meant my dog is called Lamiv.","Tell me about robots."]}
+{"messages":["Yunil is my dog.","Miios is my cat.","Sorry, my cat's name is Gidusuu.","What color is a turtle?"]}
+{"messages":["Yunil is my dog.","Miios is my cat.","Sorry, my cat's name is Nuuaku.","How many legs does a penguin have?"]}
+{"messages":["The name of my cat is Naaixu.","My dog's name is Hoqi.","No, Boguha is my cat.","Where do the stars come from?"]}
+{"messages":["The name of my cat is Naaixu.","My dog's name is Hoqi.","No, Hekk is my cat.","Can a koala swim?"]}
+{"messages":["I call my dog Kokujj.","My cat's name is Febe.","Wait, my cat's name is Korip.","Is a robot heavy?"]}
+{"messages":["I call my dog Kokujj.","My cat's name is Febe.","Wait, my cat's name is Rimmjih.","Tell me about guitars."]}
+{"messages":["My cat is called Wefewu.","The name of my dog is Cenunewe.","Wait, my dog's name is Fofojok.","What does a doctor do?"]}
+{"messages":["My cat is called Wefewu.","The name of my dog is Cenunewe.","Wait, my dog's name is Taqi.","How do you use a bucket?"]}
+{"messages":["The name of my cat is Yoyo.","My dog is called Paaoye.","Wait, I call my cat Caseg.","How big is a ladybug?"]}
+{"messages":["The name of my cat is Yoyo.","My dog is called Paaoye.","Wait, I call my cat Liduni.","How big is a pineapple?"]}
+{"messages":["My dog is called Lome.","The name of my cat is Fuba.","Wait, my dog's name is Bimido.","What sounds can you hear at the library?"]}
+{"messages":["My dog is called Lome.","The name of my cat is Fuba.","Wait, my dog's name is Yosipaq.","Tell me about crayons."]}
+{"messages":["The name of my dog is Jaxaj.","My cat is called Cesisaxx.","No, Zivep is my cat.","What is a robot made of?"]}
+{"messages":["The name of my dog is Jaxaj.","My cat is called Cesisaxx.","No, Maladazu is my cat.","Why is the sky important?"]}
+{"messages":["Buwalu is my dog.","Haruvuj is my cat.","Actually, the name of my dog is Qipooub.","Where does a hamster live?"]}
+{"messages":["Buwalu is my dog.","Haruvuj is my cat.","Actually, the name of my dog is Neqe.","How does a kiwi taste?"]}
+{"messages":["My dog goes by Woveyado.","My cat goes by Yequc.","Wait, I call my cat Gawuba.","Is a snail a good pet?"]}
+{"messages":["My dog goes by Woveyado.","My cat goes by Yequc.","Wait, I call my cat Jeka.","Do you like onions?"]}
+{"messages":["I call my dog Voteeuke.","I call my cat Cuzzs.","Actually, my cat is called Motefip.","Tell me about leaves."]}
+{"messages":["I call my dog Voteeuke.","I call my cat Cuzzs.","Actually, my cat is called Mihapoo.","Is a lamp heavy?"]}
+{"messages":["I call my dog Hege.","Hefexxcu is my cat.","Actually, the name of my dog is Gucofad.","Is butter good for you?"]}
+{"messages":["I call my dog Hege.","Hefexxcu is my cat.","Actually, the name of my dog is Mopaxx.","What is a ladder for?"]}
+{"messages":["Bebb is my cat.","I call my dog Suuipa.","Wait, my cat's name is Heei.","Who uses a bucket?"]}
+{"messages":["Bebb is my cat.","I call my dog Suuipa.","Wait, my cat's name is Nopogub.","Tell me about watermelons."]}
+{"messages":["My dog goes by Pibux.","The name of my cat is Racugip.","I meant my dog is called Xaqudora.","Tell me about the forest."]}
+{"messages":["My dog goes by Pibux.","The name of my cat is Racugip.","I meant my dog is called Rooore.","Where does cake come from?"]}
+{"messages":["I call my cat Kaqogu.","Mayehep is my dog.","Actually, my dog is called Xapemir.","Tell me about the kitchen."]}
+{"messages":["I call my cat Kaqogu.","Mayehep is my dog.","Actually, my dog is called Lucc.","Tell me about judges."]}
+{"messages":["Miyixequ is my cat.","My dog is called Hogonat.","I meant my cat is called Fecepe.","What is a window made of?"]}
+{"messages":["Miyixequ is my cat.","My dog is called Hogonat.","I meant my cat is called Gohavi.","Why do we need the sun?"]}
+{"messages":["The name of my cat is Daaig.","My dog goes by Wooac.","Sorry, my cat's name is Veeox.","Why do people go to the farm?"]}
+{"messages":["The name of my cat is Daaig.","My dog goes by Wooac.","Sorry, my cat's name is Kawitofi.","How do you use a piano?"]}
+{"messages":["I call my cat Tucuh.","My dog is called Leeobuk.","No, my cat's name is Baqe.","What sound does a moose make?"]}
+{"messages":["I call my cat Tucuh.","My dog is called Leeobuk.","No, my cat's name is Tugaqajj.","Why do people go to the museum?"]}
+{"messages":["I call my cat Darivad.","Hoyude is my dog.","I meant my cat is called Doda.","What is a door for?"]}
+{"messages":["I call my cat Darivad.","Hoyude is my dog.","I meant my cat is called Viia.","What does a gorilla eat?"]}
+{"messages":["My cat goes by Mojebama.","My dog is called Quhu.","No, Nipiqa is my cat.","Tell me about waiters."]}
+{"messages":["My cat goes by Mojebama.","My dog is called Quhu.","No, Gayuxew is my cat.","How many legs does an owl have?"]}
+{"messages":["The name of my dog is Weba.","My cat is called Cadir.","I meant my cat is called Mogege.","Do you like watermelons?"]}
+{"messages":["The name of my dog is Weba.","My cat is called Cadir.","I meant my cat is called Yamo.","Who uses a robot?"]}
+{"messages":["My dog goes by Vaggzey.","My cat is called Duvoouf.","I meant my cat is called Bovipi.","Is a lemon a fruit or a vegetable?"]}
+{"messages":["My dog goes by Vaggzey.","My cat is called Duvoouf.","I meant my cat is called Vivi.","Where do you keep a robot?"]}
+{"messages":["My cat goes by Juyova.","The name of my dog is Cixez.","Actually, my cat is called Hakuvire.","What does a snail eat?"]}
+{"messages":["My cat goes by Juyova.","The name of my dog is Cixez.","Actually, my cat is called Kozexik.","How big is a panda?"]}
+{"messages":["The name of my dog is Bapodub.","The name of my cat is Paaaxo.","Actually, my cat is called Goloko.","What is lightning?"]}
+{"messages":["The name of my dog is Bapodub.","The name of my cat is Paaaxo.","Actually, my cat is called Jegg.","Where do you keep a guitar?"]}
+{"messages":["The name of my cat is Jeku.","The name of my dog is Connyela.","Wait, I call my dog Niqodi.","Tell me about buckets."]}
+{"messages":["The name of my cat is Jeku.","The name of my dog is Connyela.","Wait, I call my dog Romaxxg.","Tell me about ducks."]}
+{"messages":["The name of my cat is Fajo.","My dog goes by Qataa.","I meant my cat is called Kevu.","Do you like pineapples?"]}
+{"messages":["The name of my cat is Fajo.","My dog goes by Qataa.","I meant my cat is called Torozij.","How do you use a fork?"]}
+{"messages":["The name of my dog is Nujaheei.","The name of my cat is Deyyjefi.","No, Cige is my cat.","Tell me about the airport."]}
+{"messages":["The name of my dog is Nujaheei.","The name of my cat is Deyyjefi.","No, Vagi is my cat.","Where does a parrot live?"]}
+{"messages":["My dog's name is Kirumi.","My cat is called Bewwguq.","Sorry, my cat's name is Safun.","Where does a penguin live?"]}
+{"messages":["My dog's name is Kirumi.","My cat is called Bewwguq.","Sorry, my cat's name is Yanehe.","Where does ice come from?"]}
+{"messages":["I call my dog Nufuz.","My cat is called Resa.","I meant my dog is called Caqoyoka.","What color is a butterfly?"]}
+{"messages":["I call my dog Nufuz.","My cat is called Resa.","I meant my dog is called Nugel.","Is a kiwi a fruit or a vegetable?"]}
+{"messages":["My cat goes by Siie.","I call my dog Muhifata.","Sorry, my dog's name is Jaae.","What is winter?"]}
+{"messages":["My cat goes by Siie.","I call my dog Muhifata.","Sorry, my dog's name is Fikoy.","What is butter made from?"]}
+{"messages":["My cat goes by Cubokiz.","The name of my dog is Tufagak.","No, Xooelav is my dog.","What is snow?"]}
+{"messages":["My cat goes by Cubokiz.","The name of my dog is Tufagak.","No, Pesaa is my dog.","Why do we need sand?"]}
+{"messages":["My cat goes by Moyexuf.","My dog's name is Kodexxqu.","I meant my dog is called Pelo.","What does a waiter wear?"]}
+{"messages":["My cat goes by Moyexuf.","My dog's name is Kodexxqu.","I meant my dog is called Xuwar.","What color is a boat?"]}
+{"messages":["I call my dog Jonis.","The name of my cat is Pudone.","No, my dog's name is Sakosojo.","What does a waiter do?"]}
+{"messages":["I call my dog Jonis.","The name of my cat is Pudone.","No, my dog's name is Gakuki.","What tools does a librarian use?"]}
+{"messages":["My cat goes by Xesu.","My dog is called Vibbvopi.","No, my dog's name is Hafeyuv.","Can a penguin swim?"]}
+{"messages":["My cat goes by Xesu.","My dog is called Vibbvopi.","No, my dog's name is Dodize.","What sounds can you hear at the garden?"]}
+{"messages":["I call my cat Zavixo.","My dog's name is Quuubij.","Wait, I call my dog Ruvisuua.","Tell me about pineapples."]}
+{"messages":["I call my cat Zavixo.","My dog's name is Quuubij.","Wait, I call my dog Vuci.","How do you use a guitar?"]}
+{"messages":["I call my dog Piyabu.","My cat's name is Qukk.","Actually, the name of my dog is Qooafej.","Tell me about pilots."]}
+{"messages":["I call my dog Piyabu.","My cat's name is Qukk.","Actually, the name of my dog is Galo.","How is honey made?"]}
+{"messages":["My dog goes by Zeboyiso.","My cat is called Veyeqaya.","I meant my cat is called Cikedah.","How big is a dragonfly?"]}
+{"messages":["My dog goes by Zeboyiso.","My cat is called Veyeqaya.","I meant my cat is called Dusoo.","Is a guitar heavy?"]}
+{"messages":["My dog is called Bazitina.","My cat goes by Qicuuux.","Actually, the name of my cat is Hadiiuye.","Can a ladybug swim?"]}
+{"messages":["My dog is called Bazitina.","My cat goes by Qicuuux.","Actually, the name of my cat is Sotena.","What is a bridge for?"]}
+{"messages":["My cat is called Pehhgog.","My dog's name is Wuvaka.","No, my cat's name is Remuddce.","Can a hippo swim?"]}
+{"messages":["My cat is called Pehhgog.","My dog's name is Wuvaka.","No, my cat's name is Tiii.","Tell me about bridges."]}
+{"messages":["I call my cat Tooib.","My dog's name is Curumek.","Actually, the name of my dog is Nico.","What is spring?"]}
+{"messages":["I call my cat Tooib.","My dog's name is Curumek.","Actually, the name of my dog is Fakkqah.","Is a plane heavy?"]}
+{"messages":["The name of my cat is Foge.","I call my dog Wifogo.","Sorry, my dog's name is Cufa.","What color is a watermelon?"]}
+{"messages":["The name of my cat is Foge.","I call my dog Wifogo.","Sorry, my dog's name is Faxoxaxa.","What is a shoe for?"]}
+{"messages":["The name of my dog is Sayok.","My cat is called Zuxul.","No, Riqagij is my dog.","What is a bucket for?"]}
+{"messages":["The name of my dog is Sayok.","My cat is called Zuxul.","No, Zegeci is my dog.","Can a wolf swim?"]}
+{"messages":["I call my cat Boduuugu.","My dog is called Wooamu.","Actually, my dog is called Qozod.","What do people do at the swimming pool?"]}
+{"messages":["I call my cat Boduuugu.","My dog is called Wooamu.","Actually, my dog is called Yopp.","Who uses a truck?"]}
+{"messages":["My dog goes by Hupin.","Naaiqihe is my cat.","Actually, my cat is called Lito.","What is a volcano?"]}
+{"messages":["My dog goes by Hupin.","Naaiqihe is my cat.","Actually, my cat is called Gogap.","Can a turkey swim?"]}
+{"messages":["I call my cat Hooale.","The name of my dog is Zavota.","Wait, I call my dog Kofi.","What sound does a ladybug make?"]}
+{"messages":["I call my cat Hooale.","The name of my dog is Zavota.","Wait, I call my dog Duguyo.","What color is a shovel?"]}
+{"messages":["I call my dog Cofedefe.","I call my cat Kexaker.","I meant my dog is called Voparrpu.","Where do leaves come from?"]}
+{"messages":["I call my dog Cofedefe.","I call my cat Kexaker.","I meant my dog is called Moffxi.","Tell me about butter."]}
+{"messages":["The name of my dog is Cafihaaa.","My cat's name is Hoyuha.","Wait, I call my cat Tuju.","Where do pineapples grow?"]}
+{"messages":["The name of my dog is Cafihaaa.","My cat's name is Hoyuha.","Wait, I call my cat Licotak.","What color is a mirror?"]}
+{"messages":["The name of my cat is Tecc.","The name of my dog is Xetaqa.","No, Lewess is my dog.","Where does sugar come from?"]}
+{"messages":["The name of my cat is Tecc.","The name of my dog is Xetaqa.","No, Fufe is my dog.","Why do people go to the supermarket?"]}
+{"messages":["My cat goes by Paree.","My dog goes by Tuheney.","Actually, my cat is called Jeke.","Why is a lake important?"]}
+{"messages":["My cat goes by Paree.","My dog goes by Tuheney.","Actually, my cat is called Lepikuh.","Tell me about teddy bears."]}
+{"messages":["My cat is called Qagg.","My dog's name is Nonilu.","I meant my dog is called Sekep.","Where do you keep a bridge?"]}
+{"messages":["My cat is called Qagg.","My dog's name is Nonilu.","I meant my dog is called Jazib.","How many legs does a fish have?"]}
+{"messages":["My dog goes by Mavuquca.","I call my cat Titim.","No, Cizz is my cat.","Tell me about milk."]}
+{"messages":["My dog goes by Mavuquca.","I call my cat Titim.","No, Yuca is my cat.","Tell me about books."]}
+{"messages":["My dog goes by Nisafec.","Lexabu is my cat.","Actually, the name of my cat is Yilek.","What tools does a carpenter use?"]}
+{"messages":["My dog goes by Nisafec.","Lexabu is my cat.","Actually, the name of my cat is Cuyaxapi.","How does a watermelon taste?"]}
+{"messages":["Besooom is my cat.","I call my dog Nitaqey.","Actually, my dog is called Wepi.","Who uses a window?"]}
+{"messages":["Besooom is my cat.","I call my dog Nitaqey.","Actually, my dog is called Mizis.","How does a potato taste?"]}
+{"messages":["My cat is called Rubiziii.","My dog is called Motoyire.","No, Mejamok is my dog.","How do you use a towel?"]}
+{"messages":["My cat is called Rubiziii.","My dog is called Motoyire.","No, Nehid is my dog.","Where does butter come from?"]}
+{"messages":["My dog is called Kutuyom.","My cat is called Wopoy.","Wait, I call my dog Ziqoh.","Why do we need waiters?"]}
+{"messages":["My dog is called Kutuyom.","My cat is called Wopoy.","Wait, I call my dog Veluxa.","How is pizza made?"]}
+{"messages":["My dog is called Tibijehu.","My cat is called Jumodd.","I meant my dog is called Korr.","Is fire hot or cold?"]}
+{"messages":["My dog is called Tibijehu.","My cat is called Jumodd.","I meant my dog is called Rayuv.","What color is a bucket?"]}
+{"messages":["My cat goes by Wooecoqu.","My dog goes by Disubbz.","Actually, the name of my cat is Johuu.","What sound does a penguin make?"]}
+{"messages":["My cat goes by Wooecoqu.","My dog goes by Disubbz.","Actually, the name of my cat is Pitu.","What sound does a camel make?"]}
+{"messages":["My cat is called Kaneeeso.","I call my dog Mapole.","Wait, my dog's name is Guhexel.","What does butter taste like?"]}
+{"messages":["My cat is called Kaneeeso.","I call my dog Mapole.","Wait, my dog's name is Jojari.","Is a key heavy?"]}
+{"messages":["My cat is called Jugaf.","My dog goes by Caluhava.","Wait, my cat's name is Nekozu.","What can you see at the bakery?"]}
+{"messages":["My cat is called Jugaf.","My dog goes by Caluhava.","Wait, my cat's name is Xuuumin.","Where does a storm come from?"]}
+{"messages":["Zalo is my cat.","I call my dog Gayaj.","Wait, I call my dog Honuy.","Why do people go to the jungle?"]}
+{"messages":["Zalo is my cat.","I call my dog Gayaj.","Wait, I call my dog Citico.","What color is winter?"]}
+{"messages":["My dog goes by Moramapu.","I call my cat Silipuca.","Actually, my dog is called Peeecime.","Why do people go to the park?"]}
+{"messages":["My dog goes by Moramapu.","I call my cat Silipuca.","Actually, my dog is called Ciribbda.","Where do peppers grow?"]}
+{"messages":["My cat is called Wonawilo.","My dog goes by Xaaa.","Sorry, my cat's name is Ziiu.","What is a river?"]}
+{"messages":["My cat is called Wonawilo.","My dog goes by Xaaa.","Sorry, my cat's name is Demiliie.","Where do you keep a spoon?"]}
+{"messages":["Funu is my dog.","Dayo is my cat.","No, Kikazey is my cat.","What sounds can you hear at the airport?"]}
+{"messages":["Funu is my dog.","Dayo is my cat.","No, Wofica is my cat.","What does a ladybug eat?"]}
+{"messages":["I call my dog Bivaradu.","My cat goes by Dakugad.","Wait, my dog's name is Rawwz.","Can a snail swim?"]}
+{"messages":["I call my dog Bivaradu.","My cat goes by Dakugad.","Wait, my dog's name is Zixuuo.","How do you use a sock?"]}
+{"messages":["I call my cat Mopi.","I call my dog Panugekk.","No, my cat's name is Zirura.","Why is fog important?"]}
+{"messages":["I call my cat Mopi.","I call my dog Panugekk.","No, my cat's name is Yowux.","How do you use a bike?"]}
+{"messages":["My dog goes by Velaw.","My cat's name is Lido.","Actually, my cat is called Giiipus.","Where do you keep a coat?"]}
+{"messages":["My dog goes by Velaw.","My cat's name is Lido.","Actually, my cat is called Ruseqozu.","Tell me about dancers."]}
+{"messages":["My dog is called Kiioq.","Puzo is my cat.","I meant my dog is called Wute.","Tell me about the aquarium."]}
+{"messages":["My dog is called Kiioq.","Puzo is my cat.","I meant my dog is called Yaqocc.","What does a bus driver do?"]}
+{"messages":["Vatavafe is my dog.","My cat's name is Nisiwoo.","Sorry, my cat's name is Wigekoqo.","What tools does a gardener use?"]}
+{"messages":["Vatavafe is my dog.","My cat's name is Nisiwoo.","Sorry, my cat's name is Jupokiga.","Can a parrot swim?"]}
+{"messages":["My cat is called Gigu.","My dog goes by Ninu.","No, Pevurite is my cat.","Tell me about toothbrushes."]}
+{"messages":["My cat is called Gigu.","My dog goes by Ninu.","No, Haaa is my cat.","Where does a waiter work?"]}
+{"messages":["My cat is called Gufu.","My dog goes by Ferovu.","Actually, the name of my dog is Xixiley.","What does pasta taste like?"]}
+{"messages":["My cat is called Gufu.","My dog goes by Ferovu.","Actually, the name of my dog is Paxuhim.","Where does a donkey live?"]}
+{"messages":["My dog is called Yocuyy.","The name of my cat is Hecah.","I meant my cat is called Kidoxu.","Is a candle heavy?"]}
+{"messages":["My dog is called Yocuyy.","The name of my cat is Hecah.","I meant my cat is called Wijagaci.","Where do beans grow?"]}
+{"messages":["Rare is my cat.","My dog goes by Mele.","I meant my cat is called Legofii.","What color is a hammer?"]}
+{"messages":["Rare is my cat.","My dog goes by Mele.","I meant my cat is called Jocijevo.","Is an owl a good pet?"]}
+{"messages":["My cat goes by Bavafug.","The name of my dog is Lewazu.","No, Togipo is my cat.","How big is a deer?"]}
+{"messages":["My cat goes by Bavafug.","The name of my dog is Lewazu.","No, Tagoo is my cat.","Can a bear swim?"]}
+{"messages":["Xepozaff is my dog.","My cat is called Tooohe.","I meant my cat is called Penila.","Tell me about the fire station."]}
+{"messages":["Xepozaff is my dog.","My cat is called Tooohe.","I meant my cat is called Pamu.","What color is a train?"]}
+{"messages":["My cat is called Lovuf.","The name of my dog is Laaey.","I meant my cat is called Yipusezu.","Is a squirrel a good pet?"]}
+{"messages":["My cat is called Lovuf.","The name of my dog is Laaey.","I meant my cat is called Tugacot.","What is a chair made of?"]}
+{"messages":["The name of my dog is Saze.","My cat is called Fezoyuw.","Wait, my dog's name is Woss.","Where do you keep a window?"]}
+{"messages":["The name of my dog is Saze.","My cat is called Fezoyuw.","Wait, my dog's name is Jopay.","How many legs does a shark have?"]}
+{"messages":["The name of my dog is Zooor.","My cat's name is Kanosen.","Actually, the name of my dog is Pugoxeka.","What is a pillow for?"]}
+{"messages":["The name of my dog is Zooor.","My cat's name is Kanosen.","Actually, the name of my dog is Bibi.","What color is a shark?"]}
+{"messages":["My dog's name is Zagglaco.","I call my cat Pidiveli.","No, my cat's name is Zihicif.","What color is a window?"]}
+{"messages":["My dog's name is Zagglaco.","I call my cat Pidiveli.","No, my cat's name is Xedu.","What is a guitar for?"]}
+{"messages":["Luceb is my dog.","My cat is called Hixenew.","Actually, my dog is called Xivaai.","Do you like cheese?"]}
+{"messages":["Luceb is my dog.","My cat is called Hixenew.","Actually, my dog is called Wufolaa.","Is a beet good for you?"]}
+{"messages":["Zekej is my dog.","The name of my cat is Gocukomo.","Actually, the name of my dog is Xekee.","Is a kiwi good for you?"]}
+{"messages":["Zekej is my dog.","The name of my cat is Gocukomo.","Actually, the name of my dog is Luyukk.","Tell me about birds."]}
+{"messages":["I call my cat Mavitu.","I call my dog Pudammd.","Actually, the name of my dog is Cayy.","Where does a crocodile live?"]}
+{"messages":["I call my cat Mavitu.","I call my dog Pudammd.","Actually, the name of my dog is Xasasox.","Is a bike heavy?"]}
+{"messages":["I call my dog Bihufehi.","Doqajumo is my cat.","I meant my cat is called Jinay.","How is salad made?"]}
+{"messages":["I call my dog Bihufehi.","Doqajumo is my cat.","I meant my cat is called Bovil.","What sound does a cow make?"]}
+{"messages":["The name of my cat is Jiduj.","Pohix is my dog.","Actually, my cat is called Qarecicu.","Why do people go to the hospital?"]}
+{"messages":["The name of my cat is Jiduj.","Pohix is my dog.","Actually, my cat is called Tosowee.","What is a bridge made of?"]}
+{"messages":["My dog goes by Kehi.","My cat's name is Rexu.","Actually, my dog is called Hogi.","How do you become a waiter?"]}
+{"messages":["My dog goes by Kehi.","My cat's name is Rexu.","Actually, my dog is called Lisuguu.","Is a flamingo a good pet?"]}
+{"messages":["I call my cat Cosekoru.","Kede is my dog.","Actually, the name of my dog is Xefefud.","Where do walnuts grow?"]}
+{"messages":["I call my cat Cosekoru.","Kede is my dog.","Actually, the name of my dog is Pimamah.","Tell me about a lake."]}
+{"messages":["My dog goes by Bevehake.","My cat's name is Sokayuhe.","Sorry, my dog's name is Heniz.","Where does a shark live?"]}
+{"messages":["My dog goes by Bevehake.","My cat's name is Sokayuhe.","Sorry, my dog's name is Tifu.","Tell me about kiwis."]}
+{"messages":["I call my cat Mirajuq.","My dog's name is Taxekkba.","Actually, my cat is called Zapap.","Why are leaves important?"]}
+{"messages":["I call my cat Mirajuq.","My dog's name is Taxekkba.","Actually, my cat is called Zufaxa.","What does a horse eat?"]}
+{"messages":["My cat's name is Goduraa.","Vomoo is my dog.","Sorry, my dog's name is Daced.","What does a bird eat?"]}
+{"messages":["My cat's name is Goduraa.","Vomoo is my dog.","Sorry, my dog's name is Vusel.","How does a pineapple taste?"]}
+{"messages":["My dog goes by Deduku.","Casoy is my cat.","Wait, my dog's name is Xijiji.","Where does a librarian work?"]}
+{"messages":["My dog goes by Deduku.","Casoy is my cat.","Wait, my dog's name is Zical.","Is a watermelon good for you?"]}
+{"messages":["My cat's name is Kafaseq.","My dog is called Nuue.","Sorry, my cat's name is Daaoteyu.","Tell me about beans."]}
+{"messages":["My cat's name is Kafaseq.","My dog is called Nuue.","Sorry, my cat's name is Dojuloko.","How many legs does a sheep have?"]}
+{"messages":["My dog goes by Hikatin.","My cat goes by Tafan.","Actually, the name of my dog is Pume.","What is a wheel made of?"]}
+{"messages":["My dog goes by Hikatin.","My cat goes by Tafan.","Actually, the name of my dog is Vikepefa.","What color are mountains?"]}
+{"messages":["Wayaj is my cat.","My dog is called Disass.","I meant my dog is called Cito.","What color is a banana?"]}
+{"messages":["Wayaj is my cat.","My dog is called Disass.","I meant my dog is called Liyu.","How big is a cherry?"]}
+{"messages":["The name of my dog is Nutuyezi.","The name of my cat is Dewwk.","Actually, the name of my dog is Waao.","Is a crown heavy?"]}
+{"messages":["The name of my dog is Nutuyezi.","The name of my cat is Dewwk.","Actually, the name of my dog is Yocojako.","What color is a bridge?"]}
+{"messages":["My cat's name is Xutik.","Humallj is my dog.","No, Naai is my dog.","Is a bucket heavy?"]}
+{"messages":["My cat's name is Xutik.","Humallj is my dog.","No, Veeup is my dog.","Why do we need teachers?"]}
+{"messages":["I call my dog Wozusoye.","My cat's name is Yoddcale.","No, Masegox is my cat.","Can a lizard swim?"]}
+{"messages":["I call my dog Wozusoye.","My cat's name is Yoddcale.","No, Pilese is my cat.","How big is a kiwi?"]}
+{"messages":["I call my cat Dooo.","My dog is called Xucatudo.","No, Jamucane is my cat.","Is the earth hot or cold?"]}
+{"messages":["I call my cat Dooo.","My dog is called Xucatudo.","No, Qetarrk is my cat.","Is a pig a good pet?"]}
+{"messages":["The name of my dog is Jeeom.","Qufajej is my cat.","I meant my dog is called Bumo.","What do people do at the park?"]}
+{"messages":["The name of my dog is Jeeom.","Qufajej is my cat.","I meant my dog is called Lamiv.","Tell me about the train station."]}
+{"messages":["Yunil is my dog.","Miios is my cat.","Sorry, my cat's name is Gidusuu.","Tell me about librarians."]}
+{"messages":["Yunil is my dog.","Miios is my cat.","Sorry, my cat's name is Nuuaku.","Who uses a guitar?"]}
+{"messages":["The name of my cat is Naaixu.","My dog's name is Hoqi.","No, Boguha is my cat.","Do you like plums?"]}
+{"messages":["The name of my cat is Naaixu.","My dog's name is Hoqi.","No, Hekk is my cat.","How many legs does a dolphin have?"]}
+{"messages":["I call my dog Kokujj.","My cat's name is Febe.","Wait, my cat's name is Korip.","What is a backpack for?"]}
+{"messages":["I call my dog Kokujj.","My cat's name is Febe.","Wait, my cat's name is Rimmjih.","Tell me about the park."]}
+{"messages":["My cat is called Wefewu.","The name of my dog is Cenunewe.","Wait, my dog's name is Fofojok.","How big is a watermelon?"]}
+{"messages":["My cat is called Wefewu.","The name of my dog is Cenunewe.","Wait, my dog's name is Taqi.","What can you make with beans?"]}
+{"messages":["The name of my cat is Yoyo.","My dog is called Paaoye.","Wait, I call my cat Caseg.","How is tea made?"]}
+{"messages":["The name of my cat is Yoyo.","My dog is called Paaoye.","Wait, I call my cat Liduni.","How many legs does a chicken have?"]}
+{"messages":["My dog is called Lome.","The name of my cat is Fuba.","Wait, my dog's name is Bimido.","How is soup made?"]}
+{"messages":["My dog is called Lome.","The name of my cat is Fuba.","Wait, my dog's name is Yosipaq.","How big is a blueberry?"]}
+{"messages":["The name of my dog is Jaxaj.","My cat is called Cesisaxx.","No, Zivep is my cat.","What does a judge do?"]}
+{"messages":["The name of my dog is Jaxaj.","My cat is called Cesisaxx.","No, Maladazu is my cat.","What does a zebra eat?"]}
+{"messages":["Buwalu is my dog.","Haruvuj is my cat.","Actually, the name of my dog is Qipooub.","Is the moon hot or cold?"]}
+{"messages":["Buwalu is my dog.","Haruvuj is my cat.","Actually, the name of my dog is Neqe.","Where does noodles come from?"]}
+{"messages":["My dog goes by Woveyado.","My cat goes by Yequc.","Wait, I call my cat Gawuba.","What can you see at the airport?"]}
+{"messages":["My dog goes by Woveyado.","My cat goes by Yequc.","Wait, I call my cat Jeka.","Where does a robin live?"]}
+{"messages":["I call my dog Voteeuke.","I call my cat Cuzzs.","Actually, my cat is called Motefip.","What can you make with peanuts?"]}
+{"messages":["I call my dog Voteeuke.","I call my cat Cuzzs.","Actually, my cat is called Mihapoo.","Where do you keep a bucket?"]}
+{"messages":["I call my dog Hege.","Hefexxcu is my cat.","Actually, the name of my dog is Gucofad.","What sounds can you hear at the cave?"]}
+{"messages":["I call my dog Hege.","Hefexxcu is my cat.","Actually, the name of my dog is Mopaxx.","Why is winter important?"]}
+{"messages":["Bebb is my cat.","I call my dog Suuipa.","Wait, my cat's name is Heei.","What color are rocks?"]}
+{"messages":["Bebb is my cat.","I call my dog Suuipa.","Wait, my cat's name is Nopogub.","How does a bean taste?"]}
+{"messages":["My dog goes by Pibux.","The name of my cat is Racugip.","I meant my dog is called Xaqudora.","Why do we need autumn?"]}
+{"messages":["My dog goes by Pibux.","The name of my cat is Racugip.","I meant my dog is called Rooore.","Do you like beans?"]}
+{"messages":["I call my cat Kaqogu.","Mayehep is my dog.","Actually, my dog is called Xapemir.","How many legs does a frog have?"]}
+{"messages":["I call my cat Kaqogu.","Mayehep is my dog.","Actually, my dog is called Lucc.","What is a guitar made of?"]}
+{"messages":["Miyixequ is my cat.","My dog is called Hogonat.","I meant my cat is called Fecepe.","What color is a hippo?"]}
+{"messages":["Miyixequ is my cat.","My dog is called Hogonat.","I meant my cat is called Gohavi.","Why do people go to the airport?"]}
+{"messages":["The name of my cat is Daaig.","My dog goes by Wooac.","Sorry, my cat's name is Veeox.","Who uses a bike?"]}
+{"messages":["The name of my cat is Daaig.","My dog goes by Wooac.","Sorry, my cat's name is Kawitofi.","What color is a raspberry?"]}
+{"messages":["I call my cat Tucuh.","My dog is called Leeobuk.","No, my cat's name is Baqe.","What color is a computer?"]}
+{"messages":["I call my cat Tucuh.","My dog is called Leeobuk.","No, my cat's name is Tugaqajj.","Why do we need trees?"]}
+{"messages":["I call my cat Darivad.","Hoyude is my dog.","I meant my cat is called Doda.","What color is a kiwi?"]}
+{"messages":["I call my cat Darivad.","Hoyude is my dog.","I meant my cat is called Viia.","Who uses an umbrella?"]}
+{"messages":["My cat goes by Mojebama.","My dog is called Quhu.","No, Nipiqa is my cat.","How many legs does a mouse have?"]}
+{"messages":["My cat goes by Mojebama.","My dog is called Quhu.","No, Gayuxew is my cat.","What sound does a parrot make?"]}
+{"messages":["The name of my dog is Weba.","My cat is called Cadir.","I meant my cat is called Mogege.","Why do we need nurses?"]}
+{"messages":["The name of my dog is Weba.","My cat is called Cadir.","I meant my cat is called Yamo.","What color is a guitar?"]}
+{"messages":["My dog goes by Vaggzey.","My cat is called Duvoouf.","I meant my cat is called Bovipi.","How big is a carrot?"]}
+{"messages":["My dog goes by Vaggzey.","My cat is called Duvoouf.","I meant my cat is called Vivi.","Do you like butter?"]}
+{"messages":["My cat goes by Juyova.","The name of my dog is Cixez.","Actually, my cat is called Hakuvire.","Is a pear good for you?"]}
+{"messages":["My cat goes by Juyova.","The name of my dog is Cixez.","Actually, my cat is called Kozexik.","Tell me about farmers."]}
+{"messages":["The name of my dog is Bapodub.","The name of my cat is Paaaxo.","Actually, my cat is called Goloko.","Is a parrot a good pet?"]}
+{"messages":["The name of my dog is Bapodub.","The name of my cat is Paaaxo.","Actually, my cat is called Jegg.","Is a hippo a good pet?"]}
+{"messages":["The name of my cat is Jeku.","The name of my dog is Connyela.","Wait, I call my dog Niqodi.","Tell me about the post office."]}
+{"messages":["The name of my cat is Jeku.","The name of my dog is Connyela.","Wait, I call my dog Romaxxg.","Tell me about owls."]}
+{"messages":["The name of my cat is Fajo.","My dog goes by Qataa.","I meant my cat is called Kevu.","How do you become a librarian?"]}
+{"messages":["The name of my cat is Fajo.","My dog goes by Qataa.","I meant my cat is called Torozij.","Tell me about ladybugs."]}
+{"messages":["The name of my dog is Nujaheei.","The name of my cat is Deyyjefi.","No, Cige is my cat.","What does a goat eat?"]}
+{"messages":["The name of my dog is Nujaheei.","The name of my cat is Deyyjefi.","No, Vagi is my cat.","Is a penguin a good pet?"]}
+{"messages":["My dog's name is Kirumi.","My cat is called Bewwguq.","Sorry, my cat's name is Safun.","What do people do at the airport?"]}
+{"messages":["My dog's name is Kirumi.","My cat is called Bewwguq.","Sorry, my cat's name is Yanehe.","What is a bike for?"]}
+{"messages":["I call my dog Nufuz.","My cat is called Resa.","I meant my dog is called Caqoyoka.","Do you like pumpkins?"]}
+{"messages":["I call my dog Nufuz.","My cat is called Resa.","I meant my dog is called Nugel.","Why do we need leaves?"]}
+{"messages":["My cat goes by Siie.","I call my dog Muhifata.","Sorry, my dog's name is Jaae.","What color is a bathtub?"]}
+{"messages":["My cat goes by Siie.","I call my dog Muhifata.","Sorry, my dog's name is Fikoy.","Where does a lion live?"]}
+{"messages":["My cat goes by Cubokiz.","The name of my dog is Tufagak.","No, Xooelav is my dog.","Tell me about swans."]}
+{"messages":["My cat goes by Cubokiz.","The name of my dog is Tufagak.","No, Pesaa is my dog.","How big is a seal?"]}
+{"messages":["My cat goes by Moyexuf.","My dog's name is Kodexxqu.","I meant my dog is called Pelo.","How is butter made?"]}
+{"messages":["My cat goes by Moyexuf.","My dog's name is Kodexxqu.","I meant my dog is called Xuwar.","Tell me about windows."]}
+{"messages":["I call my dog Jonis.","The name of my cat is Pudone.","No, my dog's name is Sakosojo.","What is a camera for?"]}
+{"messages":["I call my dog Jonis.","The name of my cat is Pudone.","No, my dog's name is Gakuki.","Is an apple good for you?"]}
+{"messages":["My cat goes by Xesu.","My dog is called Vibbvopi.","No, my dog's name is Hafeyuv.","Can a bird swim?"]}
+{"messages":["My cat goes by Xesu.","My dog is called Vibbvopi.","No, my dog's name is Dodize.","What color is a ladybug?"]}
+{"messages":["I call my cat Zavixo.","My dog's name is Quuubij.","Wait, I call my dog Ruvisuua.","Who uses a bridge?"]}
+{"messages":["I call my cat Zavixo.","My dog's name is Quuubij.","Wait, I call my dog Vuci.","Tell me about the circus."]}
+{"messages":["I call my dog Piyabu.","My cat's name is Qukk.","Actually, the name of my dog is Qooafej.","Who works at the park?"]}
+{"messages":["I call my dog Piyabu.","My cat's name is Qukk.","Actually, the name of my dog is Galo.","Where do peas grow?"]}
+{"messages":["My dog goes by Zeboyiso.","My cat is called Veyeqaya.","I meant my cat is called Cikedah.","What color is a giraffe?"]}
+{"messages":["My dog goes by Zeboyiso.","My cat is called Veyeqaya.","I meant my cat is called Dusoo.","Tell me about salad."]}
+{"messages":["My dog is called Bazitina.","My cat goes by Qicuuux.","Actually, the name of my cat is Hadiiuye.","How big is a shark?"]}
+{"messages":["My dog is called Bazitina.","My cat goes by Qicuuux.","Actually, the name of my cat is Sotena.","Tell me about ovens."]}
+{"messages":["My cat is called Pehhgog.","My dog's name is Wuvaka.","No, my cat's name is Remuddce.","Is a shark a good pet?"]}
+{"messages":["My cat is called Pehhgog.","My dog's name is Wuvaka.","No, my cat's name is Tiii.","How do you become an astronaut?"]}
+{"messages":["I call my cat Tooib.","My dog's name is Curumek.","Actually, the name of my dog is Nico.","Who works at the village?"]}
+{"messages":["I call my cat Tooib.","My dog's name is Curumek.","Actually, the name of my dog is Fakkqah.","Tell me about the wind."]}
+{"messages":["The name of my cat is Foge.","I call my dog Wifogo.","Sorry, my dog's name is Cufa.","How do you use a bridge?"]}
+{"messages":["The name of my cat is Foge.","I call my dog Wifogo.","Sorry, my dog's name is Faxoxaxa.","Tell me about penguins."]}
+{"messages":["The name of my dog is Sayok.","My cat is called Zuxul.","No, Riqagij is my dog.","Where do watermelons grow?"]}
+{"messages":["The name of my dog is Sayok.","My cat is called Zuxul.","No, Zegeci is my dog.","What sound does a worm make?"]}

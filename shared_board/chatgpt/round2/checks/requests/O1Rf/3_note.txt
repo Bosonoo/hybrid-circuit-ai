@@ -1,0 +1,320 @@
+{"goal":"line to the left of arc","i":0,"j":1,"r":0,"lines":["I saw someone draw a line to the left of an arc."],"start":[53.12036045992762,104.35465584147036],"alternative":null}
+{"goal":"line to the left of arc","i":0,"j":1,"r":0,"lines":["They put a line to the left of an arc."],"start":[57.11398628683607,80.2273444342424],"alternative":null}
+{"goal":"line to the left of arc","i":0,"j":1,"r":0,"lines":["I saw someone draw a line to the left of an arc."],"start":[59.458203344670956,95.89612818591313],"alternative":null}
+{"goal":"line to the left of arc","i":0,"j":1,"r":0,"lines":["I saw someone draw a line to the left of an arc."],"start":[26.985296764565412,34.02995878795826],"alternative":null}
+{"goal":"line to the right of arc","i":0,"j":1,"r":1,"lines":["I like the look of a line to the right of an arc."],"start":[66.86845706470649,37.05816357788035],"alternative":null}
+{"goal":"line to the right of arc","i":0,"j":1,"r":1,"lines":["We have a line to the right of an arc."],"start":[82.66396147439266,110.44076238461415],"alternative":null}
+{"goal":"line to the right of arc","i":0,"j":1,"r":1,"lines":["What do you think of a line to the right of an arc?"],"start":[34.82750179770798,79.90367287100354],"alternative":null}
+{"goal":"line to the right of arc","i":0,"j":1,"r":1,"lines":["Is that a line to the right of an arc?"],"start":[37.39851724879187,9.77672081336312],"alternative":null}
+{"goal":"line above arc","i":0,"j":1,"r":2,"lines":["We have a line above an arc."],"start":[101.66922452441075,24.40041420812287],"alternative":null}
+{"goal":"line above arc","i":0,"j":1,"r":2,"lines":["I saw someone draw a line above an arc."],"start":[109.8396656237874,10.6477923283937],"alternative":null}
+{"goal":"line above arc","i":0,"j":1,"r":2,"lines":["They put a line above an arc."],"start":[17.295028053690416,21.572255324829808],"alternative":null}
+{"goal":"line above arc","i":0,"j":1,"r":2,"lines":["What do you think of a line above an arc?"],"start":[77.62967916594411,117.38949407104509],"alternative":null}
+{"goal":"line below arc","i":0,"j":1,"r":3,"lines":["What do you think of a line below an arc?"],"start":[70.77680469139236,32.60567281030877],"alternative":null}
+{"goal":"line below arc","i":0,"j":1,"r":3,"lines":["I like the look of a line below an arc."],"start":[16.838734177510297,89.34981533124123],"alternative":null}
+{"goal":"line below arc","i":0,"j":1,"r":3,"lines":["I've seen a line below an arc."],"start":[105.33802595167639,97.00211381105424],"alternative":null}
+{"goal":"line below arc","i":0,"j":1,"r":3,"lines":["I like the look of a line below an arc."],"start":[53.652571373030284,77.35452041210155],"alternative":null}
+{"goal":"line to the left of diamond","i":0,"j":9,"r":0,"lines":["They put a line to the left of a diamond."],"start":[60.10619348850908,13.84617976996808],"alternative":null}
+{"goal":"line to the left of diamond","i":0,"j":9,"r":0,"lines":["I have a picture of a line to the left of a diamond."],"start":[61.19532564256383,108.13235861665218],"alternative":null}
+{"goal":"line to the left of diamond","i":0,"j":9,"r":0,"lines":["I like the look of a line to the left of a diamond."],"start":[8.550582067045973,4.827388710961788],"alternative":null}
+{"goal":"line to the left of diamond","i":0,"j":9,"r":0,"lines":["They put a line to the left of a diamond."],"start":[80.40582220119083,72.2832015099551],"alternative":null}
+{"goal":"line to the right of diamond","i":0,"j":9,"r":1,"lines":["We have a line to the right of a diamond."],"start":[38.290998273541284,12.647258930951518],"alternative":null}
+{"goal":"line to the right of diamond","i":0,"j":9,"r":1,"lines":["They put a line to the right of a diamond."],"start":[110.19015754728042,1.323555702561722],"alternative":null}
+{"goal":"line to the right of diamond","i":0,"j":9,"r":1,"lines":["What do you think of a line to the right of a diamond?"],"start":[65.88704282695284,7.186611293327884],"alternative":null}
+{"goal":"line to the right of diamond","i":0,"j":9,"r":1,"lines":["We have a line to the right of a diamond."],"start":[19.978362913646055,31.428398062593395],"alternative":null}
+{"goal":"line above diamond","i":0,"j":9,"r":2,"lines":["We have a line above a diamond."],"start":[55.5116343983354,84.9057815031915],"alternative":null}
+{"goal":"line above diamond","i":0,"j":9,"r":2,"lines":["They put a line above a diamond."],"start":[113.75105654237251,41.34022968489493],"alternative":null}
+{"goal":"line above diamond","i":0,"j":9,"r":2,"lines":["Is that a line above a diamond?"],"start":[123.99170554990516,71.15534793855373],"alternative":null}
+{"goal":"line above diamond","i":0,"j":9,"r":2,"lines":["I like the look of a line above a diamond."],"start":[57.49027597446379,11.373606798986199],"alternative":null}
+{"goal":"line below diamond","i":0,"j":9,"r":3,"lines":["They put a line below a diamond."],"start":[58.746920862912354,38.33367680755087],"alternative":null}
+{"goal":"line below diamond","i":0,"j":9,"r":3,"lines":["Is that a line below a diamond?"],"start":[32.75816605640711,23.57553694421861],"alternative":null}
+{"goal":"line below diamond","i":0,"j":9,"r":3,"lines":["We have a line below a diamond."],"start":[4.332231172029811,5.315126685486063],"alternative":null}
+{"goal":"line below diamond","i":0,"j":9,"r":3,"lines":["Is that a line below a diamond?"],"start":[109.31168874034307,98.93506204200364],"alternative":null}
+{"goal":"arc to the left of line","i":1,"j":0,"r":0,"lines":["We have an arc to the left of a line."],"start":[90.0063250796969,125.75641592750989],"alternative":null}
+{"goal":"arc to the left of line","i":1,"j":0,"r":0,"lines":["I like the look of an arc to the left of a line."],"start":[95.82687244162544,44.75450414481259],"alternative":null}
+{"goal":"arc to the left of line","i":1,"j":0,"r":0,"lines":["Is that an arc to the left of a line?"],"start":[119.97335502047822,44.4528110916857],"alternative":null}
+{"goal":"arc to the left of line","i":1,"j":0,"r":0,"lines":["I've seen an arc to the left of a line."],"start":[87.49714376595558,2.650915469833813],"alternative":null}
+{"goal":"arc to the right of line","i":1,"j":0,"r":1,"lines":["I have a picture of an arc to the right of a line."],"start":[120.09510134787773,33.83163516211836],"alternative":null}
+{"goal":"arc to the right of line","i":1,"j":0,"r":1,"lines":["Is that an arc to the right of a line?"],"start":[117.40563669251449,81.02039955536337],"alternative":null}
+{"goal":"arc to the right of line","i":1,"j":0,"r":1,"lines":["I have a picture of an arc to the right of a line."],"start":[122.53010306315879,58.92735669265678],"alternative":null}
+{"goal":"arc to the right of line","i":1,"j":0,"r":1,"lines":["I like the look of an arc to the right of a line."],"start":[74.67691775117802,59.06261546503809],"alternative":null}
+{"goal":"arc above line","i":1,"j":0,"r":2,"lines":["What do you think of an arc above a line?"],"start":[33.39413326887686,92.56145430326964],"alternative":null}
+{"goal":"arc above line","i":1,"j":0,"r":2,"lines":["I saw someone draw an arc above a line."],"start":[50.82466197810393,90.74990671275398],"alternative":null}
+{"goal":"arc above line","i":1,"j":0,"r":2,"lines":["I like the look of an arc above a line."],"start":[3.6913133841372296,86.58853836206006],"alternative":null}
+{"goal":"arc above line","i":1,"j":0,"r":2,"lines":["I saw someone draw an arc above a line."],"start":[18.453336525223964,99.18658085289208],"alternative":null}
+{"goal":"arc below line","i":1,"j":0,"r":3,"lines":["They put an arc below a line."],"start":[65.04491334235333,15.323047487554916],"alternative":null}
+{"goal":"arc below line","i":1,"j":0,"r":3,"lines":["We have an arc below a line."],"start":[3.5158899674370474,35.4944229287478],"alternative":null}
+{"goal":"arc below line","i":1,"j":0,"r":3,"lines":["They put an arc below a line."],"start":[7.88781743373511,26.861549985858826],"alternative":null}
+{"goal":"arc below line","i":1,"j":0,"r":3,"lines":["They put an arc below a line."],"start":[80.45341588666487,116.00172056579989],"alternative":null}
+{"goal":"arc to the left of ring","i":1,"j":2,"r":0,"lines":["We have an arc to the left of a ring."],"start":[49.749012136761266,76.28714895766896],"alternative":null}
+{"goal":"arc to the left of ring","i":1,"j":2,"r":0,"lines":["Is that an arc to the left of a ring?"],"start":[69.97602377623492,92.02500474305403],"alternative":null}
+{"goal":"arc to the left of ring","i":1,"j":2,"r":0,"lines":["What do you think of an arc to the left of a ring?"],"start":[100.57133563115589,108.86436321526735],"alternative":null}
+{"goal":"arc to the left of ring","i":1,"j":2,"r":0,"lines":["What do you think of an arc to the left of a ring?"],"start":[29.973921259159212,126.02511334588569],"alternative":null}
+{"goal":"arc to the right of ring","i":1,"j":2,"r":1,"lines":["We have an arc to the right of a ring."],"start":[80.35381491215327,69.83757760934533],"alternative":null}
+{"goal":"arc to the right of ring","i":1,"j":2,"r":1,"lines":["I have a picture of an arc to the right of a ring."],"start":[48.31197766001866,85.95922688665505],"alternative":null}
+{"goal":"arc to the right of ring","i":1,"j":2,"r":1,"lines":["I like the look of an arc to the right of a ring."],"start":[84.41263691727227,33.66471750109154],"alternative":null}
+{"goal":"arc to the right of ring","i":1,"j":2,"r":1,"lines":["Is that an arc to the right of a ring?"],"start":[113.85599947276643,25.571079552638373],"alternative":null}
+{"goal":"arc above ring","i":1,"j":2,"r":2,"lines":["I have a picture of an arc above a ring."],"start":[58.42432696927901,37.84338743616656],"alternative":null}
+{"goal":"arc above ring","i":1,"j":2,"r":2,"lines":["Is that an arc above a ring?"],"start":[52.83213855565721,43.73056253749592],"alternative":null}
+{"goal":"arc above ring","i":1,"j":2,"r":2,"lines":["I have a picture of an arc above a ring."],"start":[103.8175170597654,34.64985270597618],"alternative":null}
+{"goal":"arc above ring","i":1,"j":2,"r":2,"lines":["We have an arc above a ring."],"start":[111.3983293619138,14.553399305020251],"alternative":null}
+{"goal":"arc below ring","i":1,"j":2,"r":3,"lines":["I like the look of an arc below a ring."],"start":[111.54161791466287,109.99637965168024],"alternative":null}
+{"goal":"arc below ring","i":1,"j":2,"r":3,"lines":["Is that an arc below a ring?"],"start":[64.70259057039877,41.258673343116385],"alternative":null}
+{"goal":"arc below ring","i":1,"j":2,"r":3,"lines":["I've seen an arc below a ring."],"start":[107.4760859370848,94.72152589409416],"alternative":null}
+{"goal":"arc below ring","i":1,"j":2,"r":3,"lines":["What do you think of an arc below a ring?"],"start":[118.23454556817019,24.847280836114518],"alternative":null}
+{"goal":"ring to the left of arc","i":2,"j":1,"r":0,"lines":["Is that a ring to the left of an arc?"],"start":[5.794461461469007,68.927472691208],"alternative":null}
+{"goal":"ring to the left of arc","i":2,"j":1,"r":0,"lines":["I have a picture of a ring to the left of an arc."],"start":[64.65022201930022,2.413158873610379],"alternative":null}
+{"goal":"ring to the left of arc","i":2,"j":1,"r":0,"lines":["I've seen a ring to the left of an arc."],"start":[26.073821243994917,36.826605303408876],"alternative":null}
+{"goal":"ring to the left of arc","i":2,"j":1,"r":0,"lines":["I've seen a ring to the left of an arc."],"start":[120.40532292189475,5.292556982371357],"alternative":null}
+{"goal":"ring to the right of arc","i":2,"j":1,"r":1,"lines":["Is that a ring to the right of an arc?"],"start":[80.65473022918836,28.96107274380621],"alternative":null}
+{"goal":"ring to the right of arc","i":2,"j":1,"r":1,"lines":["I like the look of a ring to the right of an arc."],"start":[114.41584827827162,119.3509047310292],"alternative":null}
+{"goal":"ring to the right of arc","i":2,"j":1,"r":1,"lines":["Is that a ring to the right of an arc?"],"start":[57.493810885797046,89.63022295739682],"alternative":null}
+{"goal":"ring to the right of arc","i":2,"j":1,"r":1,"lines":["I have a picture of a ring to the right of an arc."],"start":[39.60185134768302,41.02195083024716],"alternative":null}
+{"goal":"ring above arc","i":2,"j":1,"r":2,"lines":["I have a picture of a ring above an arc."],"start":[121.77191126625641,66.58922660327222],"alternative":null}
+{"goal":"ring above arc","i":2,"j":1,"r":2,"lines":["We have a ring above an arc."],"start":[69.42463033379761,108.64776206117804],"alternative":null}
+{"goal":"ring above arc","i":2,"j":1,"r":2,"lines":["I have a picture of a ring above an arc."],"start":[103.16045555886834,14.87033726284828],"alternative":null}
+{"goal":"ring above arc","i":2,"j":1,"r":2,"lines":["Is that a ring above an arc?"],"start":[88.47874893291997,123.92460961785712],"alternative":null}
+{"goal":"ring below arc","i":2,"j":1,"r":3,"lines":["They put a ring below an arc."],"start":[74.16832596635828,117.60734377677969],"alternative":null}
+{"goal":"ring below arc","i":2,"j":1,"r":3,"lines":["They put a ring below an arc."],"start":[43.19224728880428,24.618957230966565],"alternative":null}
+{"goal":"ring below arc","i":2,"j":1,"r":3,"lines":["We have a ring below an arc."],"start":[47.15564077140469,104.92488454753973],"alternative":null}
+{"goal":"ring below arc","i":2,"j":1,"r":3,"lines":["They put a ring below an arc."],"start":[5.576897366329111,67.78709608804154],"alternative":null}
+{"goal":"ring to the left of corner","i":2,"j":3,"r":0,"lines":["I have a picture of a ring to the left of a corner."],"start":[3.081574384319524,88.43683141597481],"alternative":null}
+{"goal":"ring to the left of corner","i":2,"j":3,"r":0,"lines":["I've seen a ring to the left of a corner."],"start":[49.62979933856968,47.55435952314056],"alternative":null}
+{"goal":"ring to the left of corner","i":2,"j":3,"r":0,"lines":["They put a ring to the left of a corner."],"start":[3.966451944485543,61.089038197684886],"alternative":null}
+{"goal":"ring to the left of corner","i":2,"j":3,"r":0,"lines":["I have a picture of a ring to the left of a corner."],"start":[60.16566285017469,121.2527996222096],"alternative":null}
+{"goal":"ring to the right of corner","i":2,"j":3,"r":1,"lines":["We have a ring to the right of a corner."],"start":[55.02429511569125,112.16817817142581],"alternative":null}
+{"goal":"ring to the right of corner","i":2,"j":3,"r":1,"lines":["I've seen a ring to the right of a corner."],"start":[42.94581783379655,118.48199144865981],"alternative":null}
+{"goal":"ring to the right of corner","i":2,"j":3,"r":1,"lines":["I like the look of a ring to the right of a corner."],"start":[48.31609732318697,48.7594782783826],"alternative":null}
+{"goal":"ring to the right of corner","i":2,"j":3,"r":1,"lines":["I have a picture of a ring to the right of a corner."],"start":[39.38464682212146,78.71783768076473],"alternative":null}
+{"goal":"ring above corner","i":2,"j":3,"r":2,"lines":["Is that a ring above a corner?"],"start":[43.9089039449701,111.0252320826008],"alternative":null}
+{"goal":"ring above corner","i":2,"j":3,"r":2,"lines":["They put a ring above a corner."],"start":[75.78896223253278,108.11352386767483],"alternative":null}
+{"goal":"ring above corner","i":2,"j":3,"r":2,"lines":["I have a picture of a ring above a corner."],"start":[63.50177861516863,88.23654826072823],"alternative":null}
+{"goal":"ring above corner","i":2,"j":3,"r":2,"lines":["What do you think of a ring above a corner?"],"start":[99.50870227533704,43.63846362308285],"alternative":null}
+{"goal":"ring below corner","i":2,"j":3,"r":3,"lines":["We have a ring below a corner."],"start":[114.07178894192027,60.81964826169487],"alternative":null}
+{"goal":"ring below corner","i":2,"j":3,"r":3,"lines":["We have a ring below a corner."],"start":[107.08247845405822,93.45294109637267],"alternative":null}
+{"goal":"ring below corner","i":2,"j":3,"r":3,"lines":["They put a ring below a corner."],"start":[27.80200352027063,44.73304481815157],"alternative":null}
+{"goal":"ring below corner","i":2,"j":3,"r":3,"lines":["I like the look of a ring below a corner."],"start":[57.6413720857564,10.149719754173134],"alternative":null}
+{"goal":"corner to the left of ring","i":3,"j":2,"r":0,"lines":["I've seen a corner to the left of a ring."],"start":[71.49678955305083,104.92019060433435],"alternative":null}
+{"goal":"corner to the left of ring","i":3,"j":2,"r":0,"lines":["I have a picture of a corner to the left of a ring."],"start":[79.55028228265886,104.80494320080061],"alternative":null}
+{"goal":"corner to the left of ring","i":3,"j":2,"r":0,"lines":["I like the look of a corner to the left of a ring."],"start":[75.43977806132708,54.17495502235439],"alternative":null}
+{"goal":"corner to the left of ring","i":3,"j":2,"r":0,"lines":["I like the look of a corner to the left of a ring."],"start":[120.25392671122665,115.36480217317627],"alternative":null}
+{"goal":"corner to the right of ring","i":3,"j":2,"r":1,"lines":["I have a picture of a corner to the right of a ring."],"start":[42.62489387333488,9.143009596275188],"alternative":null}
+{"goal":"corner to the right of ring","i":3,"j":2,"r":1,"lines":["I've seen a corner to the right of a ring."],"start":[92.05767012992044,65.33179284922636],"alternative":null}
+{"goal":"corner to the right of ring","i":3,"j":2,"r":1,"lines":["I've seen a corner to the right of a ring."],"start":[56.50796581731612,76.80217017062282],"alternative":null}
+{"goal":"corner to the right of ring","i":3,"j":2,"r":1,"lines":["Is that a corner to the right of a ring?"],"start":[65.52115732759361,6.828670726544077],"alternative":null}
+{"goal":"corner above ring","i":3,"j":2,"r":2,"lines":["Is that a corner above a ring?"],"start":[9.972274730606792,43.03570640664918],"alternative":null}
+{"goal":"corner above ring","i":3,"j":2,"r":2,"lines":["I saw someone draw a corner above a ring."],"start":[68.34737860477051,116.70814354217967],"alternative":null}
+{"goal":"corner above ring","i":3,"j":2,"r":2,"lines":["They put a corner above a ring."],"start":[75.25575470564063,32.96039343493849],"alternative":null}
+{"goal":"corner above ring","i":3,"j":2,"r":2,"lines":["I've seen a corner above a ring."],"start":[57.80904379856198,93.78177973717781],"alternative":null}
+{"goal":"corner below ring","i":3,"j":2,"r":3,"lines":["I have a picture of a corner below a ring."],"start":[88.07592750270769,110.00040529405469],"alternative":null}
+{"goal":"corner below ring","i":3,"j":2,"r":3,"lines":["We have a corner below a ring."],"start":[29.306185142427104,83.14705370817923],"alternative":null}
+{"goal":"corner below ring","i":3,"j":2,"r":3,"lines":["We have a corner below a ring."],"start":[75.61460224841987,48.92238520198936],"alternative":null}
+{"goal":"corner below ring","i":3,"j":2,"r":3,"lines":["What do you think of a corner below a ring?"],"start":[42.63669661712839,32.07212967552198],"alternative":null}
+{"goal":"corner to the left of square","i":3,"j":4,"r":0,"lines":["I've seen a corner to the left of a square."],"start":[30.906183452886076,16.723104201287985],"alternative":null}
+{"goal":"corner to the left of square","i":3,"j":4,"r":0,"lines":["I have a picture of a corner to the left of a square."],"start":[13.808673769289701,54.40316911744066],"alternative":null}
+{"goal":"corner to the left of square","i":3,"j":4,"r":0,"lines":["We have a corner to the left of a square."],"start":[89.94695548665324,63.85989877672871],"alternative":null}
+{"goal":"corner to the left of square","i":3,"j":4,"r":0,"lines":["What do you think of a corner to the left of a square?"],"start":[96.77149200524526,87.66746155214324],"alternative":null}
+{"goal":"corner to the right of square","i":3,"j":4,"r":1,"lines":["I have a picture of a corner to the right of a square."],"start":[83.00568113979119,0.11600638286657738],"alternative":null}
+{"goal":"corner to the right of square","i":3,"j":4,"r":1,"lines":["What do you think of a corner to the right of a square?"],"start":[64.35741099085527,69.25099268054399],"alternative":null}
+{"goal":"corner to the right of square","i":3,"j":4,"r":1,"lines":["I've seen a corner to the right of a square."],"start":[39.159504304984104,1.4695701316436602],"alternative":null}
+{"goal":"corner to the right of square","i":3,"j":4,"r":1,"lines":["They put a corner to the right of a square."],"start":[34.115425278069054,45.986901378269565],"alternative":null}
+{"goal":"corner above square","i":3,"j":4,"r":2,"lines":["What do you think of a corner above a square?"],"start":[86.10004073322617,7.4326068293400605],"alternative":null}
+{"goal":"corner above square","i":3,"j":4,"r":2,"lines":["I saw someone draw a corner above a square."],"start":[4.574157305685498,122.82570059172755],"alternative":null}
+{"goal":"corner above square","i":3,"j":4,"r":2,"lines":["I've seen a corner above a square."],"start":[116.960482593178,91.84520554153882],"alternative":null}
+{"goal":"corner above square","i":3,"j":4,"r":2,"lines":["I saw someone draw a corner above a square."],"start":[124.76373178985209,107.24030414527434],"alternative":null}
+{"goal":"corner below square","i":3,"j":4,"r":3,"lines":["Is that a corner below a square?"],"start":[50.02427915564771,59.0032281380206],"alternative":null}
+{"goal":"corner below square","i":3,"j":4,"r":3,"lines":["I saw someone draw a corner below a square."],"start":[0.9803993797469289,102.98880692472041],"alternative":null}
+{"goal":"corner below square","i":3,"j":4,"r":3,"lines":["They put a corner below a square."],"start":[53.34212968191579,114.37833575744676],"alternative":null}
+{"goal":"corner below square","i":3,"j":4,"r":3,"lines":["I like the look of a corner below a square."],"start":[9.777103659183656,81.35144888882179],"alternative":null}
+{"goal":"square to the left of corner","i":4,"j":3,"r":0,"lines":["I saw someone draw a square to the left of a corner."],"start":[115.60991845794916,104.40325950802752],"alternative":null}
+{"goal":"square to the left of corner","i":4,"j":3,"r":0,"lines":["I saw someone draw a square to the left of a corner."],"start":[78.9562493695784,40.97871986850321],"alternative":null}
+{"goal":"square to the left of corner","i":4,"j":3,"r":0,"lines":["I have a picture of a square to the left of a corner."],"start":[21.201461076210833,21.762701912252734],"alternative":null}
+{"goal":"square to the left of corner","i":4,"j":3,"r":0,"lines":["I saw someone draw a square to the left of a corner."],"start":[38.041703845887746,0.2996956627612365],"alternative":null}
+{"goal":"square to the right of corner","i":4,"j":3,"r":1,"lines":["I have a picture of a square to the right of a corner."],"start":[20.2438718098531,68.35734993795232],"alternative":null}
+{"goal":"square to the right of corner","i":4,"j":3,"r":1,"lines":["Is that a square to the right of a corner?"],"start":[120.6831857636246,77.6783361315467],"alternative":null}
+{"goal":"square to the right of corner","i":4,"j":3,"r":1,"lines":["I saw someone draw a square to the right of a corner."],"start":[86.81174350367831,79.00091891810999],"alternative":null}
+{"goal":"square to the right of corner","i":4,"j":3,"r":1,"lines":["I like the look of a square to the right of a corner."],"start":[115.91099740977975,92.88531693008427],"alternative":null}
+{"goal":"square above corner","i":4,"j":3,"r":2,"lines":["I have a picture of a square above a corner."],"start":[91.61592334851755,16.0793779780854],"alternative":null}
+{"goal":"square above corner","i":4,"j":3,"r":2,"lines":["What do you think of a square above a corner?"],"start":[19.817759198298994,29.724392744672343],"alternative":null}
+{"goal":"square above corner","i":4,"j":3,"r":2,"lines":["I like the look of a square above a corner."],"start":[84.82327226018089,46.509059513651465],"alternative":null}
+{"goal":"square above corner","i":4,"j":3,"r":2,"lines":["What do you think of a square above a corner?"],"start":[27.316389434483007,3.599501411913783],"alternative":null}
+{"goal":"square below corner","i":4,"j":3,"r":3,"lines":["We have a square below a corner."],"start":[63.939555065623544,79.4535745915346],"alternative":null}
+{"goal":"square below corner","i":4,"j":3,"r":3,"lines":["I have a picture of a square below a corner."],"start":[98.78758471732009,18.26294526398461],"alternative":null}
+{"goal":"square below corner","i":4,"j":3,"r":3,"lines":["I saw someone draw a square below a corner."],"start":[1.050153725547689,27.321774162917123],"alternative":null}
+{"goal":"square below corner","i":4,"j":3,"r":3,"lines":["We have a square below a corner."],"start":[20.293980065684107,32.33538391101497],"alternative":null}
+{"goal":"square to the left of triangle","i":4,"j":5,"r":0,"lines":["They put a square to the left of a triangle."],"start":[19.62827955801023,126.07706587076966],"alternative":null}
+{"goal":"square to the left of triangle","i":4,"j":5,"r":0,"lines":["They put a square to the left of a triangle."],"start":[66.83374699947817,96.71716296733345],"alternative":null}
+{"goal":"square to the left of triangle","i":4,"j":5,"r":0,"lines":["What do you think of a square to the left of a triangle?"],"start":[66.49367003192638,112.02202577734111],"alternative":null}
+{"goal":"square to the left of triangle","i":4,"j":5,"r":0,"lines":["Is that a square to the left of a triangle?"],"start":[71.51893537791914,97.47161433358495],"alternative":null}
+{"goal":"square to the right of triangle","i":4,"j":5,"r":1,"lines":["I have a picture of a square to the right of a triangle."],"start":[57.11366237158016,42.16629542452678],"alternative":null}
+{"goal":"square to the right of triangle","i":4,"j":5,"r":1,"lines":["We have a square to the right of a triangle."],"start":[3.5513576577773884,6.498485466913343],"alternative":null}
+{"goal":"square to the right of triangle","i":4,"j":5,"r":1,"lines":["Is that a square to the right of a triangle?"],"start":[5.773308440451067,42.42715471848301],"alternative":null}
+{"goal":"square to the right of triangle","i":4,"j":5,"r":1,"lines":["I like the look of a square to the right of a triangle."],"start":[55.029259991723336,100.92518727941722],"alternative":null}
+{"goal":"square above triangle","i":4,"j":5,"r":2,"lines":["I've seen a square above a triangle."],"start":[20.458809789332307,7.712182010778576],"alternative":null}
+{"goal":"square above triangle","i":4,"j":5,"r":2,"lines":["They put a square above a triangle."],"start":[46.26432089974404,86.62829530523734],"alternative":null}
+{"goal":"square above triangle","i":4,"j":5,"r":2,"lines":["I saw someone draw a square above a triangle."],"start":[113.18571777170422,121.89765550721637],"alternative":null}
+{"goal":"square above triangle","i":4,"j":5,"r":2,"lines":["They put a square above a triangle."],"start":[61.22226455634776,2.579791544070066],"alternative":null}
+{"goal":"square below triangle","i":4,"j":5,"r":3,"lines":["What do you think of a square below a triangle?"],"start":[70.21288915013488,53.65172317743775],"alternative":null}
+{"goal":"square below triangle","i":4,"j":5,"r":3,"lines":["I have a picture of a square below a triangle."],"start":[72.42076911621312,118.87878142593458],"alternative":null}
+{"goal":"square below triangle","i":4,"j":5,"r":3,"lines":["I've seen a square below a triangle."],"start":[16.912155208277625,106.5498899021761],"alternative":null}
+{"goal":"square below triangle","i":4,"j":5,"r":3,"lines":["I have a picture of a square below a triangle."],"start":[71.33450972416085,39.56716176507307],"alternative":null}
+{"goal":"triangle to the left of square","i":5,"j":4,"r":0,"lines":["What do you think of a triangle to the left of a square?"],"start":[83.61171675658935,54.66434814459816],"alternative":null}
+{"goal":"triangle to the left of square","i":5,"j":4,"r":0,"lines":["I have a picture of a triangle to the left of a square."],"start":[37.95979635403646,114.03071382252854],"alternative":null}
+{"goal":"triangle to the left of square","i":5,"j":4,"r":0,"lines":["I like the look of a triangle to the left of a square."],"start":[54.065217688106884,30.676107990447537],"alternative":null}
+{"goal":"triangle to the left of square","i":5,"j":4,"r":0,"lines":["We have a triangle to the left of a square."],"start":[19.699507226456692,73.7499708167694],"alternative":null}
+{"goal":"triangle to the right of square","i":5,"j":4,"r":1,"lines":["We have a triangle to the right of a square."],"start":[89.48660451856766,22.253948834678294],"alternative":null}
+{"goal":"triangle to the right of square","i":5,"j":4,"r":1,"lines":["I like the look of a triangle to the right of a square."],"start":[7.983049920444239,78.4936710028944],"alternative":null}
+{"goal":"triangle to the right of square","i":5,"j":4,"r":1,"lines":["What do you think of a triangle to the right of a square?"],"start":[66.94309512885557,87.05173782338598],"alternative":null}
+{"goal":"triangle to the right of square","i":5,"j":4,"r":1,"lines":["I've seen a triangle to the right of a square."],"start":[24.873959756699332,116.59067416948483],"alternative":null}
+{"goal":"triangle above square","i":5,"j":4,"r":2,"lines":["I have a picture of a triangle above a square."],"start":[90.74615881866988,125.30190463907391],"alternative":null}
+{"goal":"triangle above square","i":5,"j":4,"r":2,"lines":["I've seen a triangle above a square."],"start":[21.611536375641254,85.01269072112258],"alternative":null}
+{"goal":"triangle above square","i":5,"j":4,"r":2,"lines":["I like the look of a triangle above a square."],"start":[12.585114594492394,103.64538557010152],"alternative":null}
+{"goal":"triangle above square","i":5,"j":4,"r":2,"lines":["What do you think of a triangle above a square?"],"start":[75.31963150421288,30.924454485522542],"alternative":null}
+{"goal":"triangle below square","i":5,"j":4,"r":3,"lines":["Is that a triangle below a square?"],"start":[10.372507388929213,10.56175720230213],"alternative":null}
+{"goal":"triangle below square","i":5,"j":4,"r":3,"lines":["I like the look of a triangle below a square."],"start":[117.27321359100048,44.22670268648953],"alternative":null}
+{"goal":"triangle below square","i":5,"j":4,"r":3,"lines":["I like the look of a triangle below a square."],"start":[89.77300552689874,49.630079825782715],"alternative":null}
+{"goal":"triangle below square","i":5,"j":4,"r":3,"lines":["Is that a triangle below a square?"],"start":[96.09771599765845,35.48320067228014],"alternative":null}
+{"goal":"triangle to the left of zigzag","i":5,"j":6,"r":0,"lines":["We have a triangle to the left of a zigzag."],"start":[27.275481456049935,94.59380508034613],"alternative":null}
+{"goal":"triangle to the left of zigzag","i":5,"j":6,"r":0,"lines":["I've seen a triangle to the left of a zigzag."],"start":[75.85808809347711,5.844330671893615],"alternative":null}
+{"goal":"triangle to the left of zigzag","i":5,"j":6,"r":0,"lines":["They put a triangle to the left of a zigzag."],"start":[31.992457263919274,5.297797946426248],"alternative":null}
+{"goal":"triangle to the left of zigzag","i":5,"j":6,"r":0,"lines":["I like the look of a triangle to the left of a zigzag."],"start":[49.00386885245333,93.37168012898148],"alternative":null}
+{"goal":"triangle to the right of zigzag","i":5,"j":6,"r":1,"lines":["I saw someone draw a triangle to the right of a zigzag."],"start":[126.39089083458386,56.22369464400798],"alternative":null}
+{"goal":"triangle to the right of zigzag","i":5,"j":6,"r":1,"lines":["What do you think of a triangle to the right of a zigzag?"],"start":[51.360616984577376,86.8158781167589],"alternative":null}
+{"goal":"triangle to the right of zigzag","i":5,"j":6,"r":1,"lines":["They put a triangle to the right of a zigzag."],"start":[66.89713390604199,59.84163275011561],"alternative":null}
+{"goal":"triangle to the right of zigzag","i":5,"j":6,"r":1,"lines":["We have a triangle to the right of a zigzag."],"start":[69.0394828662351,34.956111342986176],"alternative":null}
+{"goal":"triangle above zigzag","i":5,"j":6,"r":2,"lines":["I saw someone draw a triangle above a zigzag."],"start":[94.89027224072576,15.946543850647334],"alternative":null}
+{"goal":"triangle above zigzag","i":5,"j":6,"r":2,"lines":["Is that a triangle above a zigzag?"],"start":[52.105658962004995,106.33702393753424],"alternative":null}
+{"goal":"triangle above zigzag","i":5,"j":6,"r":2,"lines":["I like the look of a triangle above a zigzag."],"start":[30.814360930314162,104.48440131474612],"alternative":null}
+{"goal":"triangle above zigzag","i":5,"j":6,"r":2,"lines":["They put a triangle above a zigzag."],"start":[25.661525695562965,13.930834547003492],"alternative":null}
+{"goal":"triangle below zigzag","i":5,"j":6,"r":3,"lines":["I like the look of a triangle below a zigzag."],"start":[102.59648117551413,94.11609043469997],"alternative":null}
+{"goal":"triangle below zigzag","i":5,"j":6,"r":3,"lines":["I have a picture of a triangle below a zigzag."],"start":[101.88209642149327,0.7800244637666485],"alternative":null}
+{"goal":"triangle below zigzag","i":5,"j":6,"r":3,"lines":["What do you think of a triangle below a zigzag?"],"start":[64.9176036717027,78.10929869275182],"alternative":null}
+{"goal":"triangle below zigzag","i":5,"j":6,"r":3,"lines":["I've seen a triangle below a zigzag."],"start":[39.03434899797012,77.84739170933494],"alternative":null}
+{"goal":"zigzag to the left of triangle","i":6,"j":5,"r":0,"lines":["I have a picture of a zigzag to the left of a triangle."],"start":[46.815102538245156,16.832795204013827],"alternative":null}
+{"goal":"zigzag to the left of triangle","i":6,"j":5,"r":0,"lines":["I've seen a zigzag to the left of a triangle."],"start":[66.74630143629447,50.66472530804758],"alternative":null}
+{"goal":"zigzag to the left of triangle","i":6,"j":5,"r":0,"lines":["I like the look of a zigzag to the left of a triangle."],"start":[31.703242209527765,117.29938023327435],"alternative":null}
+{"goal":"zigzag to the left of triangle","i":6,"j":5,"r":0,"lines":["I saw someone draw a zigzag to the left of a triangle."],"start":[100.31394988207539,4.8926919583412705],"alternative":null}
+{"goal":"zigzag to the right of triangle","i":6,"j":5,"r":1,"lines":["We have a zigzag to the right of a triangle."],"start":[33.758035040016715,95.29213358422166],"alternative":null}
+{"goal":"zigzag to the right of triangle","i":6,"j":5,"r":1,"lines":["I like the look of a zigzag to the right of a triangle."],"start":[27.96984493048888,101.56307618327462],"alternative":null}
+{"goal":"zigzag to the right of triangle","i":6,"j":5,"r":1,"lines":["I have a picture of a zigzag to the right of a triangle."],"start":[124.92469377230815,75.35942369183839],"alternative":null}
+{"goal":"zigzag to the right of triangle","i":6,"j":5,"r":1,"lines":["They put a zigzag to the right of a triangle."],"start":[27.397824550409634,125.36925610727434],"alternative":null}
+{"goal":"zigzag above triangle","i":6,"j":5,"r":2,"lines":["I have a picture of a zigzag above a triangle."],"start":[116.7838415312016,12.836664918149026],"alternative":null}
+{"goal":"zigzag above triangle","i":6,"j":5,"r":2,"lines":["I like the look of a zigzag above a triangle."],"start":[85.59846457728463,71.92151601611012],"alternative":null}
+{"goal":"zigzag above triangle","i":6,"j":5,"r":2,"lines":["I like the look of a zigzag above a triangle."],"start":[112.82523798194568,52.523587197123916],"alternative":null}
+{"goal":"zigzag above triangle","i":6,"j":5,"r":2,"lines":["They put a zigzag above a triangle."],"start":[27.719439168926275,39.59933429095253],"alternative":null}
+{"goal":"zigzag below triangle","i":6,"j":5,"r":3,"lines":["I've seen a zigzag below a triangle."],"start":[8.416856368504442,123.57264485627563],"alternative":null}
+{"goal":"zigzag below triangle","i":6,"j":5,"r":3,"lines":["They put a zigzag below a triangle."],"start":[85.34879068987374,72.23834917967237],"alternative":null}
+{"goal":"zigzag below triangle","i":6,"j":5,"r":3,"lines":["We have a zigzag below a triangle."],"start":[2.3056682354635707,91.92599248446624],"alternative":null}
+{"goal":"zigzag below triangle","i":6,"j":5,"r":3,"lines":["I like the look of a zigzag below a triangle."],"start":[60.159170129567286,72.55902497707564],"alternative":null}
+{"goal":"zigzag to the left of star","i":6,"j":7,"r":0,"lines":["We have a zigzag to the left of a star."],"start":[6.46323969505219,16.571307603283643],"alternative":null}
+{"goal":"zigzag to the left of star","i":6,"j":7,"r":0,"lines":["I've seen a zigzag to the left of a star."],"start":[45.46069668530282,110.90767161730057],"alternative":null}
+{"goal":"zigzag to the left of star","i":6,"j":7,"r":0,"lines":["I have a picture of a zigzag to the left of a star."],"start":[4.34707603744539,115.36201731826752],"alternative":null}
+{"goal":"zigzag to the left of star","i":6,"j":7,"r":0,"lines":["What do you think of a zigzag to the left of a star?"],"start":[82.0167544757384,32.53516472127664],"alternative":null}
+{"goal":"zigzag to the right of star","i":6,"j":7,"r":1,"lines":["Is that a zigzag to the right of a star?"],"start":[71.30397632955048,58.63495509473306],"alternative":null}
+{"goal":"zigzag to the right of star","i":6,"j":7,"r":1,"lines":["I like the look of a zigzag to the right of a star."],"start":[80.03911513062889,0.8181584058767165],"alternative":null}
+{"goal":"zigzag to the right of star","i":6,"j":7,"r":1,"lines":["I have a picture of a zigzag to the right of a star."],"start":[21.858173238992144,34.64451848852114],"alternative":null}
+{"goal":"zigzag to the right of star","i":6,"j":7,"r":1,"lines":["I've seen a zigzag to the right of a star."],"start":[53.928429507827204,59.1215460524958],"alternative":null}
+{"goal":"zigzag above star","i":6,"j":7,"r":2,"lines":["They put a zigzag above a star."],"start":[13.034217459928469,28.36978930279091],"alternative":null}
+{"goal":"zigzag above star","i":6,"j":7,"r":2,"lines":["What do you think of a zigzag above a star?"],"start":[46.373503965902195,45.69869253386621],"alternative":null}
+{"goal":"zigzag above star","i":6,"j":7,"r":2,"lines":["I saw someone draw a zigzag above a star."],"start":[64.33509201327179,19.944073037074524],"alternative":null}
+{"goal":"zigzag above star","i":6,"j":7,"r":2,"lines":["I have a picture of a zigzag above a star."],"start":[77.83619408310939,43.39317773064656],"alternative":null}
+{"goal":"zigzag below star","i":6,"j":7,"r":3,"lines":["They put a zigzag below a star."],"start":[47.89915074594911,86.26834472313537],"alternative":null}
+{"goal":"zigzag below star","i":6,"j":7,"r":3,"lines":["I saw someone draw a zigzag below a star."],"start":[69.63778687792751,59.403418447271555],"alternative":null}
+{"goal":"zigzag below star","i":6,"j":7,"r":3,"lines":["What do you think of a zigzag below a star?"],"start":[10.79413605722178,13.308083966525569],"alternative":null}
+{"goal":"zigzag below star","i":6,"j":7,"r":3,"lines":["We have a zigzag below a star."],"start":[49.128547073678746,75.95728389830425],"alternative":null}
+{"goal":"star to the left of zigzag","i":7,"j":6,"r":0,"lines":["I saw someone draw a star to the left of a zigzag."],"start":[110.88192238759207,108.71621687463345],"alternative":null}
+{"goal":"star to the left of zigzag","i":7,"j":6,"r":0,"lines":["I like the look of a star to the left of a zigzag."],"start":[69.7495456054168,116.22364541737439],"alternative":null}
+{"goal":"star to the left of zigzag","i":7,"j":6,"r":0,"lines":["Is that a star to the left of a zigzag?"],"start":[103.52765101881185,76.80617923775698],"alternative":null}
+{"goal":"star to the left of zigzag","i":7,"j":6,"r":0,"lines":["They put a star to the left of a zigzag."],"start":[36.35445370882712,14.914120058184832],"alternative":null}
+{"goal":"star to the right of zigzag","i":7,"j":6,"r":1,"lines":["They put a star to the right of a zigzag."],"start":[67.98550789981203,119.11802866078973],"alternative":null}
+{"goal":"star to the right of zigzag","i":7,"j":6,"r":1,"lines":["I've seen a star to the right of a zigzag."],"start":[73.19790898549043,120.81308709004041],"alternative":null}
+{"goal":"star to the right of zigzag","i":7,"j":6,"r":1,"lines":["I have a picture of a star to the right of a zigzag."],"start":[92.80892389771026,37.07266019443316],"alternative":null}
+{"goal":"star to the right of zigzag","i":7,"j":6,"r":1,"lines":["We have a star to the right of a zigzag."],"start":[84.37190775110152,53.59071228942215],"alternative":null}
+{"goal":"star above zigzag","i":7,"j":6,"r":2,"lines":["I like the look of a star above a zigzag."],"start":[27.61319272239709,22.011665751721058],"alternative":null}
+{"goal":"star above zigzag","i":7,"j":6,"r":2,"lines":["I've seen a star above a zigzag."],"start":[123.56552422491812,62.34200123185789],"alternative":null}
+{"goal":"star above zigzag","i":7,"j":6,"r":2,"lines":["I like the look of a star above a zigzag."],"start":[109.45933875928306,81.43112134529377],"alternative":null}
+{"goal":"star above zigzag","i":7,"j":6,"r":2,"lines":["I saw someone draw a star above a zigzag."],"start":[24.332080400123658,20.133828475832132],"alternative":null}
+{"goal":"star below zigzag","i":7,"j":6,"r":3,"lines":["I saw someone draw a star below a zigzag."],"start":[14.219509926818327,119.00606222820048],"alternative":null}
+{"goal":"star below zigzag","i":7,"j":6,"r":3,"lines":["I've seen a star below a zigzag."],"start":[118.13658717759188,123.7062489733479],"alternative":null}
+{"goal":"star below zigzag","i":7,"j":6,"r":3,"lines":["I've seen a star below a zigzag."],"start":[62.82523779954215,69.3922646095027],"alternative":null}
+{"goal":"star below zigzag","i":7,"j":6,"r":3,"lines":["I like the look of a star below a zigzag."],"start":[55.042519412579345,35.837759337440474],"alternative":null}
+{"goal":"star to the left of heart","i":7,"j":8,"r":0,"lines":["I like the look of a star to the left of a heart."],"start":[95.06678408571001,57.15006231295158],"alternative":null}
+{"goal":"star to the left of heart","i":7,"j":8,"r":0,"lines":["We have a star to the left of a heart."],"start":[106.88564604123124,113.96767041247064],"alternative":null}
+{"goal":"star to the left of heart","i":7,"j":8,"r":0,"lines":["We have a star to the left of a heart."],"start":[31.014835049541933,82.3472103286489],"alternative":null}
+{"goal":"star to the left of heart","i":7,"j":8,"r":0,"lines":["What do you think of a star to the left of a heart?"],"start":[90.98377417840526,51.053655889987674],"alternative":null}
+{"goal":"star to the right of heart","i":7,"j":8,"r":1,"lines":["They put a star to the right of a heart."],"start":[45.934085864709786,5.880595607864125],"alternative":null}
+{"goal":"star to the right of heart","i":7,"j":8,"r":1,"lines":["We have a star to the right of a heart."],"start":[31.62638742095568,82.6303468244459],"alternative":null}
+{"goal":"star to the right of heart","i":7,"j":8,"r":1,"lines":["I have a picture of a star to the right of a heart."],"start":[7.633042493305697,74.93727341301226],"alternative":null}
+{"goal":"star to the right of heart","i":7,"j":8,"r":1,"lines":["I like the look of a star to the right of a heart."],"start":[41.543380147161436,91.37617464760342],"alternative":null}
+{"goal":"star above heart","i":7,"j":8,"r":2,"lines":["I like the look of a star above a heart."],"start":[125.92214345284195,96.41067099801118],"alternative":null}
+{"goal":"star above heart","i":7,"j":8,"r":2,"lines":["I saw someone draw a star above a heart."],"start":[42.393824359063316,114.28332383834334],"alternative":null}
+{"goal":"star above heart","i":7,"j":8,"r":2,"lines":["I like the look of a star above a heart."],"start":[7.569473821369728,77.45885378615681],"alternative":null}
+{"goal":"star above heart","i":7,"j":8,"r":2,"lines":["I like the look of a star above a heart."],"start":[45.348752508174,50.41314432857034],"alternative":null}
+{"goal":"star below heart","i":7,"j":8,"r":3,"lines":["I've seen a star below a heart."],"start":[90.16162336024902,25.45828514479006],"alternative":null}
+{"goal":"star below heart","i":7,"j":8,"r":3,"lines":["I like the look of a star below a heart."],"start":[69.51858799815984,49.195976450954696],"alternative":null}
+{"goal":"star below heart","i":7,"j":8,"r":3,"lines":["They put a star below a heart."],"start":[73.30434371528604,0.11658036407980166],"alternative":null}
+{"goal":"star below heart","i":7,"j":8,"r":3,"lines":["Is that a star below a heart?"],"start":[50.989846899485855,116.97896031333124],"alternative":null}
+{"goal":"heart to the left of star","i":8,"j":7,"r":0,"lines":["Is that a heart to the left of a star?"],"start":[123.97293932743412,105.06456381716305],"alternative":null}
+{"goal":"heart to the left of star","i":8,"j":7,"r":0,"lines":["I have a picture of a heart to the left of a star."],"start":[85.0557544160728,118.19399420861112],"alternative":null}
+{"goal":"heart to the left of star","i":8,"j":7,"r":0,"lines":["Is that a heart to the left of a star?"],"start":[55.87852177359112,44.18213478446217],"alternative":null}
+{"goal":"heart to the left of star","i":8,"j":7,"r":0,"lines":["We have a heart to the left of a star."],"start":[118.5417158057098,45.16496729083763],"alternative":null}
+{"goal":"heart to the right of star","i":8,"j":7,"r":1,"lines":["We have a heart to the right of a star."],"start":[14.67124739157916,78.60669915455432],"alternative":null}
+{"goal":"heart to the right of star","i":8,"j":7,"r":1,"lines":["What do you think of a heart to the right of a star?"],"start":[26.907042242429352,82.36558498312759],"alternative":null}
+{"goal":"heart to the right of star","i":8,"j":7,"r":1,"lines":["I have a picture of a heart to the right of a star."],"start":[97.20843539633715,119.48278272950235],"alternative":null}
+{"goal":"heart to the right of star","i":8,"j":7,"r":1,"lines":["We have a heart to the right of a star."],"start":[40.026309616465355,94.0062093330653],"alternative":null}
+{"goal":"heart above star","i":8,"j":7,"r":2,"lines":["Is that a heart above a star?"],"start":[37.21312970139503,53.73347628985981],"alternative":null}
+{"goal":"heart above star","i":8,"j":7,"r":2,"lines":["They put a heart above a star."],"start":[7.085446480275582,69.85141634478742],"alternative":null}
+{"goal":"heart above star","i":8,"j":7,"r":2,"lines":["I saw someone draw a heart above a star."],"start":[123.99438006892586,111.39256787397433],"alternative":null}
+{"goal":"heart above star","i":8,"j":7,"r":2,"lines":["Is that a heart above a star?"],"start":[12.584007105660534,66.23111779355784],"alternative":null}
+{"goal":"heart below star","i":8,"j":7,"r":3,"lines":["They put a heart below a star."],"start":[123.38597714000159,11.325651897669678],"alternative":null}
+{"goal":"heart below star","i":8,"j":7,"r":3,"lines":["Is that a heart below a star?"],"start":[72.01997275852148,94.07051266591232],"alternative":null}
+{"goal":"heart below star","i":8,"j":7,"r":3,"lines":["I've seen a heart below a star."],"start":[43.524857783579805,97.90686521476671],"alternative":null}
+{"goal":"heart below star","i":8,"j":7,"r":3,"lines":["They put a heart below a star."],"start":[122.03258609201387,89.82347717143361],"alternative":null}
+{"goal":"heart to the left of diamond","i":8,"j":9,"r":0,"lines":["We have a heart to the left of a diamond."],"start":[116.15084226647619,41.39267155296208],"alternative":null}
+{"goal":"heart to the left of diamond","i":8,"j":9,"r":0,"lines":["I have a picture of a heart to the left of a diamond."],"start":[91.88277849483663,58.381765192848384],"alternative":null}
+{"goal":"heart to the left of diamond","i":8,"j":9,"r":0,"lines":["We have a heart to the left of a diamond."],"start":[91.96858503358058,31.050217445478648],"alternative":null}
+{"goal":"heart to the left of diamond","i":8,"j":9,"r":0,"lines":["What do you think of a heart to the left of a diamond?"],"start":[49.57371655543438,32.87404899724415],"alternative":null}
+{"goal":"heart to the right of diamond","i":8,"j":9,"r":1,"lines":["We have a heart to the right of a diamond."],"start":[83.17943723559378,1.9363828801330976],"alternative":null}
+{"goal":"heart to the right of diamond","i":8,"j":9,"r":1,"lines":["I like the look of a heart to the right of a diamond."],"start":[63.91198386532505,27.183565778247935],"alternative":null}
+{"goal":"heart to the right of diamond","i":8,"j":9,"r":1,"lines":["We have a heart to the right of a diamond."],"start":[120.4092061072338,54.391801606019776],"alternative":null}
+{"goal":"heart to the right of diamond","i":8,"j":9,"r":1,"lines":["What do you think of a heart to the right of a diamond?"],"start":[119.33058497267602,54.11533906655804],"alternative":null}
+{"goal":"heart above diamond","i":8,"j":9,"r":2,"lines":["I saw someone draw a heart above a diamond."],"start":[60.04687143816393,51.3456581729877],"alternative":null}
+{"goal":"heart above diamond","i":8,"j":9,"r":2,"lines":["I saw someone draw a heart above a diamond."],"start":[73.41370094422533,57.07743654911242],"alternative":null}
+{"goal":"heart above diamond","i":8,"j":9,"r":2,"lines":["I saw someone draw a heart above a diamond."],"start":[89.2028460520978,109.98247188545697],"alternative":null}
+{"goal":"heart above diamond","i":8,"j":9,"r":2,"lines":["I've seen a heart above a diamond."],"start":[64.50205295688221,97.19287865139793],"alternative":null}
+{"goal":"heart below diamond","i":8,"j":9,"r":3,"lines":["I've seen a heart below a diamond."],"start":[93.94422751858461,125.99217037292544],"alternative":null}
+{"goal":"heart below diamond","i":8,"j":9,"r":3,"lines":["They put a heart below a diamond."],"start":[38.54399230364271,47.902243400491116],"alternative":null}
+{"goal":"heart below diamond","i":8,"j":9,"r":3,"lines":["We have a heart below a diamond."],"start":[59.112664125332984,76.5218053823332],"alternative":null}
+{"goal":"heart below diamond","i":8,"j":9,"r":3,"lines":["Is that a heart below a diamond?"],"start":[46.73924517653591,101.45908793087436],"alternative":null}
+{"goal":"diamond to the left of line","i":9,"j":0,"r":0,"lines":["We have a diamond to the left of a line."],"start":[95.7052155135917,30.726340039785434],"alternative":null}
+{"goal":"diamond to the left of line","i":9,"j":0,"r":0,"lines":["They put a diamond to the left of a line."],"start":[117.54827739604681,68.85263850323172],"alternative":null}
+{"goal":"diamond to the left of line","i":9,"j":0,"r":0,"lines":["They put a diamond to the left of a line."],"start":[105.85035860761015,68.19863107261521],"alternative":null}
+{"goal":"diamond to the left of line","i":9,"j":0,"r":0,"lines":["I like the look of a diamond to the left of a line."],"start":[7.343360797151915,53.416811297505895],"alternative":null}
+{"goal":"diamond to the right of line","i":9,"j":0,"r":1,"lines":["I saw someone draw a diamond to the right of a line."],"start":[107.91675550063161,11.361728872618626],"alternative":null}
+{"goal":"diamond to the right of line","i":9,"j":0,"r":1,"lines":["I've seen a diamond to the right of a line."],"start":[109.38073287886536,5.926713768589296],"alternative":null}
+{"goal":"diamond to the right of line","i":9,"j":0,"r":1,"lines":["We have a diamond to the right of a line."],"start":[86.21105477384627,45.65891119621804],"alternative":null}
+{"goal":"diamond to the right of line","i":9,"j":0,"r":1,"lines":["We have a diamond to the right of a line."],"start":[8.372147908822281,71.75439053658373],"alternative":null}
+{"goal":"diamond above line","i":9,"j":0,"r":2,"lines":["I've seen a diamond above a line."],"start":[86.46728310102077,107.34997179128887],"alternative":null}
+{"goal":"diamond above line","i":9,"j":0,"r":2,"lines":["I've seen a diamond above a line."],"start":[27.70530120638254,33.709270323112605],"alternative":null}
+{"goal":"diamond above line","i":9,"j":0,"r":2,"lines":["What do you think of a diamond above a line?"],"start":[25.859135442422858,7.056332204574139],"alternative":null}
+{"goal":"diamond above line","i":9,"j":0,"r":2,"lines":["I like the look of a diamond above a line."],"start":[85.4051331217411,85.81092388280152],"alternative":null}
+{"goal":"diamond below line","i":9,"j":0,"r":3,"lines":["Is that a diamond below a line?"],"start":[44.868411924568015,45.83629708156443],"alternative":null}
+{"goal":"diamond below line","i":9,"j":0,"r":3,"lines":["I like the look of a diamond below a line."],"start":[86.6404865105357,3.7168206079820605],"alternative":null}
+{"goal":"diamond below line","i":9,"j":0,"r":3,"lines":["I've seen a diamond below a line."],"start":[103.39022874223636,4.270593229435908],"alternative":null}
+{"goal":"diamond below line","i":9,"j":0,"r":3,"lines":["I saw someone draw a diamond below a line."],"start":[102.59590027670218,57.77430797056404],"alternative":null}
+{"goal":"diamond to the left of heart","i":9,"j":8,"r":0,"lines":["I saw someone draw a diamond to the left of a heart."],"start":[28.678810457930645,71.82936932666891],"alternative":null}
+{"goal":"diamond to the left of heart","i":9,"j":8,"r":0,"lines":["I have a picture of a diamond to the left of a heart."],"start":[94.48579689601951,7.525594917023477],"alternative":null}
+{"goal":"diamond to the left of heart","i":9,"j":8,"r":0,"lines":["I've seen a diamond to the left of a heart."],"start":[53.008221573491305,26.731635837925296],"alternative":null}
+{"goal":"diamond to the left of heart","i":9,"j":8,"r":0,"lines":["I've seen a diamond to the left of a heart."],"start":[62.768679050418974,93.29807724079448],"alternative":null}
+{"goal":"diamond to the right of heart","i":9,"j":8,"r":1,"lines":["They put a diamond to the right of a heart."],"start":[88.60230785320704,66.08041635693557],"alternative":null}
+{"goal":"diamond to the right of heart","i":9,"j":8,"r":1,"lines":["I like the look of a diamond to the right of a heart."],"start":[56.50733526834027,91.55133701538901],"alternative":null}
+{"goal":"diamond to the right of heart","i":9,"j":8,"r":1,"lines":["I like the look of a diamond to the right of a heart."],"start":[105.84490981672067,77.28836189471934],"alternative":null}
+{"goal":"diamond to the right of heart","i":9,"j":8,"r":1,"lines":["What do you think of a diamond to the right of a heart?"],"start":[103.79798761735272,57.06660104863485],"alternative":null}
+{"goal":"diamond above heart","i":9,"j":8,"r":2,"lines":["Is that a diamond above a heart?"],"start":[52.648960049456925,125.91534699495419],"alternative":null}
+{"goal":"diamond above heart","i":9,"j":8,"r":2,"lines":["What do you think of a diamond above a heart?"],"start":[45.52659139744288,67.3352927001672],"alternative":null}
+{"goal":"diamond above heart","i":9,"j":8,"r":2,"lines":["Is that a diamond above a heart?"],"start":[63.6214075750465,30.87782624973911],"alternative":null}
+{"goal":"diamond above heart","i":9,"j":8,"r":2,"lines":["I have a picture of a diamond above a heart."],"start":[113.1739441001365,21.105314499781475],"alternative":null}
+{"goal":"diamond below heart","i":9,"j":8,"r":3,"lines":["We have a diamond below a heart."],"start":[83.49313361557418,124.98311879333157],"alternative":null}
+{"goal":"diamond below heart","i":9,"j":8,"r":3,"lines":["What do you think of a diamond below a heart?"],"start":[73.99870195306116,80.38095267159619],"alternative":null}
+{"goal":"diamond below heart","i":9,"j":8,"r":3,"lines":["I have a picture of a diamond below a heart."],"start":[107.37451787412444,89.41935169328936],"alternative":null}
+{"goal":"diamond below heart","i":9,"j":8,"r":3,"lines":["I like the look of a diamond below a heart."],"start":[85.3298209400702,30.20551828980459],"alternative":null}

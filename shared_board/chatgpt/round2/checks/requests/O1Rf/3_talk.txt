@@ -1,0 +1,384 @@
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why are flowers important?"],"start":[70.08389818262219,105.43655809768272],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a jellyfish a good pet?"],"start":[82.07544944741937,80.452440301717],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a storm come from?"],"start":[8.390940199664058,46.55578985688705],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How is pizza made?"],"start":[100.51749918594115,50.74613860657137],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a koala swim?"],"start":[126.09592397068077,99.45757033850637],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a rhino?"],"start":[0.7369406010265472,8.917280621666514],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a squirrel a good pet?"],"start":[80.2382351280593,4.142845635072303],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a cup?"],"start":[94.1503465602033,109.2743308562337],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about cabbages."],"start":[7.492871925770248,64.68128801257211],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about milk."],"start":[26.63043327208779,12.960910814641892],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a bathtub?"],"start":[73.42363193224129,63.609241534265244],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What can you see at the bakery?"],"start":[119.91140505012436,67.42392894720149],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about ropes."],"start":[16.409098691114792,47.12489614872402],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who uses a pencil?"],"start":[11.99224242583151,66.11417530432779],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How is pizza made?"],"start":[119.4532119440075,118.00365295177536],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a panda?"],"start":[51.5009480474458,41.53072963752614],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is snow?"],"start":[6.42506938958012,117.34829323072944],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the jungle?"],"start":[21.790296638549215,72.83540760018718],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do oranges grow?"],"start":[18.50472941778146,14.689359452944043],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is the ocean?"],"start":[80.61838673374233,12.464302390974241],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a beet good for you?"],"start":[104.15053248627947,125.90693715397795],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can an elephant swim?"],"start":[25.484879929495964,38.130324614960735],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a cat live?"],"start":[112.65777403048999,86.64985886228287],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the zoo?"],"start":[38.47776778989552,76.71534925547934],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who works at the village?"],"start":[71.65740678447185,105.07182791711733],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why is fog important?"],"start":[90.41622568234231,117.93958541331712],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why is fog important?"],"start":[110.15417108009606,5.364554249693114],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about toothbrushes."],"start":[28.261747141672526,80.11104359807031],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do oranges grow?"],"start":[88.00277334027234,7.706195078230239],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about cabbages."],"start":[125.22990228070057,33.860210820143706],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a tent?"],"start":[111.35419226705079,0.9290685276542026],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a shoe for?"],"start":[30.22614941363019,75.33470368212012],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why is summer important?"],"start":[118.65869509022333,73.51929183716896],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the kitchen."],"start":[1.8790426805515374,53.86275274023078],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a crow live?"],"start":[11.271705283171604,4.10912032181253],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a strawberry good for you?"],"start":[31.61850917795453,30.00574874154152],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about milk."],"start":[55.69447842818823,114.83688901245911],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color are rocks?"],"start":[99.49465361538282,41.054589702002616],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the train station."],"start":[3.0848988254773877,97.54044395644048],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does noodles come from?"],"start":[99.38533810337346,23.29604656498598],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a crow live?"],"start":[81.98293628614434,76.32361299698839],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a bee make?"],"start":[99.53931297588808,30.273154833607236],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about a rainbow."],"start":[110.93524658647705,72.71466992419174],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the playground."],"start":[47.2931445366569,35.57638319525453],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a wolf swim?"],"start":[51.561131059869766,97.98138086739492],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a wheel made of?"],"start":[81.61579842408099,69.21981187183319],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a shoe for?"],"start":[8.292302172945465,53.688379245622365],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is the earth hot or cold?"],"start":[66.33944244621395,115.43721041889579],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a chicken have?"],"start":[63.21791322617932,45.50772993283716],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the hospital?"],"start":[9.305351495220068,124.24491142188128],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is thunder hot or cold?"],"start":[119.62022768938758,94.53140911908369],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a zookeeper wear?"],"start":[30.418027484413294,2.768678824277271],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like melons?"],"start":[101.02607286796436,8.388137599633106],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the zoo?"],"start":[45.31186618749807,77.49189973433398],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a fork?"],"start":[61.83807316990039,87.77727293136697],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How is oatmeal made?"],"start":[32.359297194454676,32.08957381805921],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a frog have?"],"start":[125.83177245433735,56.160119215474914],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a snake have?"],"start":[33.793497468204635,33.09520052508977],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is the moon hot or cold?"],"start":[123.1503611417777,79.01320162570708],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a camera for?"],"start":[101.63799897045796,22.8855282925469],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is an octopus a good pet?"],"start":[121.25172336674582,66.06745941852184],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a grape a fruit or a vegetable?"],"start":[123.51588621762448,122.28395477474967],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a storm come from?"],"start":[63.27720906135015,125.66634153454905],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does ice come from?"],"start":[83.16717137524043,31.477188667716714],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like bread?"],"start":[80.65237769677485,83.3370310098492],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is an apple good for you?"],"start":[111.4199717703908,116.18021681100997],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a sock?"],"start":[93.24065797948131,96.309305768612],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about fishermen."],"start":[30.400628996824576,106.71852742866909],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do we need the sun?"],"start":[34.294035036080544,26.969949178589278],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do we need autumn?"],"start":[63.30220709085932,20.904891944217702],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the playground."],"start":[72.92361973251977,12.10464184401861],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a mushroom good for you?"],"start":[39.49354719161424,50.34475694088094],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What do people do at the swimming pool?"],"start":[109.75087842172206,53.43130746233939],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a hammer?"],"start":[10.524302872832038,10.688273936010207],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about hedgehogs."],"start":[101.58648327412484,91.91808677680268],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a peacock have?"],"start":[24.53514043152378,95.7040470920482],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a grape a fruit or a vegetable?"],"start":[18.125594712244038,63.95846089822239],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a leopard?"],"start":[76.84861769443035,62.690702283837936],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How does a tomato taste?"],"start":[68.61139691823888,72.02804480384889],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about radishes."],"start":[126.16740434157106,66.57669192278196],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a camera for?"],"start":[60.40302090045105,44.94156539692497],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about radishes."],"start":[75.87576362483439,33.945543808300904],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about cabbages."],"start":[55.96394545234974,108.26546549446076],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a volcano?"],"start":[48.52808776501607,102.73344139493226],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a raccoon have?"],"start":[89.32842913358775,55.633704824976384],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you become a mechanic?"],"start":[102.41488804867349,42.71527932092624],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a ball for?"],"start":[27.65917569892913,120.4928865892765],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a dragonfly?"],"start":[95.72813174282918,81.13157689485902],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does juice come from?"],"start":[126.71803903326644,55.072940462116044],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is rain hot or cold?"],"start":[34.10000606287743,74.4324369284956],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a horse eat?"],"start":[92.69342489512083,99.97793990558164],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a llama swim?"],"start":[17.27037223303264,126.48753107080164],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a bed made of?"],"start":[80.98223857069407,27.454173756998607],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like ice cream?"],"start":[24.073134938257038,100.62426856592815],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a table heavy?"],"start":[105.37923082868076,6.065339120941171],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a raccoon have?"],"start":[89.13274477591881,116.2785820005013],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the farm?"],"start":[115.47858938114923,74.3280000000683],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a gorilla eat?"],"start":[44.67821008407798,38.45078432079345],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is the moon hot or cold?"],"start":[76.99265524653282,25.869529582423038],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a mouse have?"],"start":[119.73306266240566,46.751569851450434],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How does a potato taste?"],"start":[23.851101174240895,76.34083020992063],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about bakers."],"start":[112.38279730491566,115.34574778783819],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a blueberry?"],"start":[73.91137892037298,37.066268277621226],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about fishermen."],"start":[15.344882286112762,122.62819409638014],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is the moon hot or cold?"],"start":[126.73774338849374,40.95120646282186],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why are flowers important?"],"start":[0.788950918524837,34.472826731960005],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a raspberry?"],"start":[23.710545971074858,110.30512326774615],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a pig a good pet?"],"start":[34.49730690176564,49.81736095645094],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a cat live?"],"start":[78.90057222808527,75.71705032697596],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a monkey swim?"],"start":[52.87500607622415,9.79681828975472],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What tools does a gardener use?"],"start":[96.39049916935224,90.04141880513247],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a crow live?"],"start":[4.993300154490264,86.20046001019986],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a hammer?"],"start":[75.37167406090181,93.19656126575089],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who uses an umbrella?"],"start":[124.15975068698458,91.99652681055147],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a bathtub?"],"start":[105.65451153432737,52.47944263499563],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a bathtub?"],"start":[5.776640269652428,76.85868695429302],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the zoo?"],"start":[41.77274057136456,29.516883363582295],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a robin live?"],"start":[35.959676359887986,80.10101938883885],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a turtle?"],"start":[126.94970142907712,124.5082153320261],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the playground."],"start":[9.093643779199258,104.12471248916503],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a seal?"],"start":[81.20317666862145,40.93760566887139],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does ice come from?"],"start":[123.21085677759139,115.05723507553792],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about bakers."],"start":[63.50690320458376,44.859166282582585],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a donkey live?"],"start":[86.2818057254598,124.3171965480111],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a scientist do?"],"start":[17.572964005680937,16.26672514672736],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who uses an umbrella?"],"start":[41.92257257497367,64.05311074585101],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about ropes."],"start":[84.45935608750293,13.994980234424366],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sounds can you hear at the library?"],"start":[30.283749392217036,5.815298101797376],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a grape a fruit or a vegetable?"],"start":[93.40963622304088,88.01637744373507],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What do people do at the island?"],"start":[60.36655626194968,110.23109763962402],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is lightning?"],"start":[89.4501305860322,27.71682434852037],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who works at the school?"],"start":[68.10280134359475,32.67712036957367],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like pumpkins?"],"start":[31.80754064428281,57.52109016575359],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is thunder hot or cold?"],"start":[52.18633332444058,61.68687711528141],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does cereal come from?"],"start":[114.34568338430981,91.55394407418386],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a cow make?"],"start":[12.489627852690514,92.07261666421937],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a bathtub?"],"start":[93.53020547497783,74.07125190630606],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the aquarium."],"start":[47.14405784744824,121.52534702538341],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who uses a broom?"],"start":[21.448642940186264,23.915054689516413],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a plane heavy?"],"start":[96.91592438613657,30.07974918282675],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What can you see at the toy shop?"],"start":[47.53283556026409,92.61379308328712],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the museum?"],"start":[83.14388208176456,82.94396007281752],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about crayons."],"start":[7.741614327760813,80.86145719263055],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a frog have?"],"start":[36.88311205053535,24.274787223767742],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a door for?"],"start":[54.06480359919424,5.672549237997607],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does noodles come from?"],"start":[68.71766531755253,94.95423145521464],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do you keep a bell?"],"start":[18.268059614638528,2.1373159425786183],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about cabbages."],"start":[13.188627152667939,11.929836781047515],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a sheep have?"],"start":[97.18338098488135,34.55885265105642],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a lemon a fruit or a vegetable?"],"start":[84.30627533740349,105.76986814480017],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What tools does a vet use?"],"start":[83.4840316761023,28.033219110835752],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like melons?"],"start":[96.47989320351492,54.17252197699901],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do you keep a coat?"],"start":[118.10702765854857,114.6522508468943],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a backpack for?"],"start":[8.595523349759624,41.0041834984596],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a beet good for you?"],"start":[106.91010524830986,106.2290091695658],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about a rainbow."],"start":[115.06882888233005,75.14111647137014],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a table heavy?"],"start":[73.26533980544122,95.2792342954284],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a robin live?"],"start":[100.1715368456025,88.1239268955212],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a train?"],"start":[12.277499001593327,97.91512638150388],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a ball for?"],"start":[106.3893148056981,85.78964479139526],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who uses an umbrella?"],"start":[77.38194554394572,52.76578466518133],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the supermarket?"],"start":[12.243769223240841,8.034348832214251],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a lion live?"],"start":[58.73139352205741,53.118187645766646],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do corn grow?"],"start":[55.99473670653244,81.8476942124697],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a bus?"],"start":[109.10495622750206,86.9674580618167],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a frog have?"],"start":[42.574643645050536,89.83078772622288],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a phone?"],"start":[6.726449375044048,94.3233281696748],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a chicken have?"],"start":[57.537733128653,95.01519747917386],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about a rainbow."],"start":[40.188784173672296,115.61756610343765],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What tools does a singer use?"],"start":[50.605612211252534,88.37369613594261],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does cake come from?"],"start":[49.7282545278943,68.00188588623925],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the zoo?"],"start":[55.746372718410356,26.65724308928761],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a beaver have?"],"start":[114.75917044316135,76.75943259456548],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like ice cream?"],"start":[67.91617643333127,73.1437242974123],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a hammer?"],"start":[72.58778466160553,75.78421011307363],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a fox a good pet?"],"start":[55.15378521758788,111.64410211834884],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What do people do at the swimming pool?"],"start":[85.6690404505704,12.342974076642506],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a bat?"],"start":[79.84114928579449,4.488384240151853],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is lightning?"],"start":[121.3694744551584,26.808381229811463],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about farmers."],"start":[2.183842748840531,43.01514076549],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is snow?"],"start":[77.54068326003922,1.7290317413495744],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a squirrel a good pet?"],"start":[70.00475664841956,126.7543116558446],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who works at the bus stop?"],"start":[105.88954898258228,15.668914993143247],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about ropes."],"start":[1.0163402024952326,31.863541918880482],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a camel make?"],"start":[57.492501802159055,109.74693601258708],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a rhino?"],"start":[81.85486476830283,26.270146543492697],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a train?"],"start":[49.57927543977059,37.74940848640135],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the forest."],"start":[86.60173408792284,1.9842408078565386],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about toothbrushes."],"start":[109.71741535472394,97.5203197248845],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a bee make?"],"start":[14.168870982267698,111.52260282811676],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about rice."],"start":[44.638633617715605,105.5116102203949],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a crab?"],"start":[97.30954343122845,100.44810287080848],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like lettuce?"],"start":[3.4597213352629246,86.75625246462398],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a kite?"],"start":[68.54536136352918,36.55811993788427],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a camel make?"],"start":[90.43239862219217,95.30525191639857],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like bread?"],"start":[45.46846042323837,54.888556051585994],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What do people do at the island?"],"start":[39.385614188603824,33.31378495699079],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a backpack for?"],"start":[113.11021444452227,109.5538627319953],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a car for?"],"start":[87.41309545256392,24.900620692535316],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do oranges grow?"],"start":[63.90086047101731,48.493115650120416],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do corn grow?"],"start":[80.76668570853838,58.35333313006319],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a blanket made of?"],"start":[68.73950522199205,110.49910137113922],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a bear swim?"],"start":[100.5746433632603,8.893398498065647],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a bus driver do?"],"start":[25.98639038714339,86.59823694668655],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is snow?"],"start":[82.27833121578873,103.15624947289791],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a sloth swim?"],"start":[95.56164624093776,70.79036040154458],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does sugar come from?"],"start":[13.38698546459605,59.35273619649613],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is fire hot or cold?"],"start":[79.2530845215314,55.80793478431839],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is an ant a good pet?"],"start":[43.80524921412261,117.29312669146967],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about swans."],"start":[93.7710672528825,113.00452811938968],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is yogurt made from?"],"start":[51.353530862498836,58.25906874494043],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is rain hot or cold?"],"start":[75.27879199631475,86.5636654315643],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do we need sand?"],"start":[32.859398451080416,74.4934760526837],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a drum?"],"start":[43.88537026415562,41.53869596077204],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a bed made of?"],"start":[112.25878447129404,50.51980896714345],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does cereal come from?"],"start":[80.00089972299703,83.93681455313296],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do oranges grow?"],"start":[5.294117934266865,63.565863941964054],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a rocket made of?"],"start":[24.359287626595645,47.044904882180205],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is an eagle?"],"start":[101.58645983061399,10.045939389987824],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about ropes."],"start":[61.49586412265816,61.31532048252638],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a carrot?"],"start":[122.39619668013489,48.238753622818045],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a key heavy?"],"start":[117.88059268545656,42.51019083016579],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a crown heavy?"],"start":[52.085722835521324,115.81566049652992],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do we need nurses?"],"start":[0.3226951852728761,37.773423503490115],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about books."],"start":[68.42927753103838,90.96271404561355],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does cake come from?"],"start":[51.67260875682029,27.776109583648985],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a hamster live?"],"start":[22.506068319149964,44.16013945787449],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is popcorn good for you?"],"start":[55.38559427446437,45.130283883612044],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a table heavy?"],"start":[74.36757126006873,60.42179465008041],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who uses an umbrella?"],"start":[15.39217259697165,41.97970148070274],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a cat live?"],"start":[49.29551278697756,22.779638349045975],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about ovens."],"start":[69.91393191497333,14.99881078674265],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the circus."],"start":[53.22232767131305,40.64569368383049],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a raccoon have?"],"start":[82.22429444738347,113.16830882957709],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like cheese?"],"start":[84.58981474743686,120.2415268592925],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a goose have?"],"start":[31.531266319053366,40.04625147774706],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a banana?"],"start":[114.2858475071737,0.28716287126028417],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a hamster live?"],"start":[67.36178344198865,23.882287161474938],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a turtle?"],"start":[73.38689886226136,44.89197918663041],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a raccoon have?"],"start":[97.11735740348396,78.73739066457061],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like lettuce?"],"start":[62.15867996063725,102.17325657848801],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a bee make?"],"start":[7.910163993420418,11.366478447926498],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a whale make?"],"start":[33.10237773464062,88.93648705901437],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a kangaroo?"],"start":[97.3896980560564,95.58774390252073],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a deer?"],"start":[22.953637888724643,51.60031012136755],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why is the sky important?"],"start":[107.3410954916981,6.41553554932026],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a wolf swim?"],"start":[5.400660659246082,121.63991787063713],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the hospital?"],"start":[72.04455966913739,42.833323794751635],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What can you see at the toy shop?"],"start":[110.58804278617202,2.1453994028211545],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a chicken have?"],"start":[88.72965636810133,30.3517013605338],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What can you make with garlic?"],"start":[31.489032904190168,32.397734476334534],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about firefighters."],"start":[39.62382765817706,92.02452616880409],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a mail carrier work?"],"start":[48.90174774197991,75.11827388474192],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a polar bear live?"],"start":[73.52074704789258,63.79657999537817],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a mail carrier work?"],"start":[9.247288104268549,30.75481292000026],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do walnuts grow?"],"start":[14.040529390012622,4.460795927490414],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is rain hot or cold?"],"start":[115.50143460769966,108.55069499564111],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a dragonfly?"],"start":[116.03230848767124,110.76228253819289],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How is oatmeal made?"],"start":[39.54721836796253,122.37323639365097],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What tools does a gardener use?"],"start":[104.27582532812464,39.267965050932986],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a hamster live?"],"start":[110.46307009218698,7.496481321869988],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a rocket made of?"],"start":[79.92139924185048,50.77447119172018],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a table heavy?"],"start":[37.17602999542047,89.96326848729741],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a hamster live?"],"start":[99.08435062782478,31.48379903628354],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a zookeeper wear?"],"start":[34.97242674841542,52.82330403356017],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a butterfly?"],"start":[36.2784701477156,43.765250925118174],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like ice cream?"],"start":[85.51761114375277,37.274014000549435],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a hammer?"],"start":[34.016061689276505,105.20627244212639],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a whale make?"],"start":[38.54715571755853,73.85650879710725],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What can you see at the bakery?"],"start":[14.717863523978751,19.28091899322078],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about crayons."],"start":[12.869240176265173,97.67015898313552],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How is honey made?"],"start":[100.31429244454847,90.42232027168505],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a frog have?"],"start":[47.230008620754845,102.9447039652928],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a backpack for?"],"start":[66.3794933168402,120.04356028248303],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the playground."],"start":[108.79581377201953,9.383819681943756],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a zebra eat?"],"start":[43.62720572934731,9.161912567345027],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How does an avocado taste?"],"start":[25.85002514398005,60.523876683761586],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a hamster live?"],"start":[117.35406736411866,117.29111166366556],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about books."],"start":[110.53486416817127,54.49345762326004],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a volcano?"],"start":[99.07750537977516,109.56011507077358],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does sugar come from?"],"start":[51.2380253445459,92.16015618621277],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How is soup made?"],"start":[38.524399273155026,59.37304933713229],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the hospital?"],"start":[15.193584914994931,117.722916426584],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about crayons."],"start":[64.98426864436006,13.13972809083712],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about books."],"start":[117.05943890541063,57.97748563713629],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a sheep have?"],"start":[54.29786972920595,57.212777893845626],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you become a mechanic?"],"start":[114.60211257154731,78.17426440716335],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a monkey swim?"],"start":[47.62721703705015,22.841106141586685],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like lettuce?"],"start":[117.2760760163287,62.82204766670246],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like onions?"],"start":[73.20282548395694,60.54440992621771],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do coconuts grow?"],"start":[107.66757117965065,47.027903578673985],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the supermarket?"],"start":[15.821467098187147,104.65933294167749],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How is salt made?"],"start":[41.26939603745662,71.45738039009433],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is an eagle?"],"start":[30.406401931801287,9.679580887740373],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a towel?"],"start":[116.35383899657623,55.87244435143354],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a seal?"],"start":[117.628061043242,82.03944785320222],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a tent?"],"start":[61.722314072020886,55.83751991537957],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a worm make?"],"start":[35.57958713628235,20.60161741012465],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does pasta taste like?"],"start":[17.82111971673421,120.16280313540622],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about fishermen."],"start":[107.27821116579852,58.440075256353275],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do clouds come from?"],"start":[65.50015039873489,47.03059148514933],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a lamp heavy?"],"start":[93.17747368344197,14.990605688650685],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How is chocolate made?"],"start":[88.98662341754009,85.42794798289155],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a crown heavy?"],"start":[10.77521745841369,78.15573686671745],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a shoe for?"],"start":[102.39617671703361,102.73662437461151],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a chicken have?"],"start":[75.06717985638093,1.5324046352075893],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What can you see at the toy shop?"],"start":[56.74984613882126,38.90458337228672],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does ice come from?"],"start":[67.5262097650856,83.18215936432232],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How does a tomato taste?"],"start":[118.05186439430888,95.5525370668781],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a fox a good pet?"],"start":[50.169410953147946,17.716103334039992],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do people go to the farm?"],"start":[73.29473243113853,23.532588637449578],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is snow?"],"start":[63.23791718926128,104.72538837119986],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a peacock have?"],"start":[96.34848160441828,110.36563971817439],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a bus?"],"start":[106.67446460144862,100.92814821786523],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a bat?"],"start":[107.68154360482079,21.69514138801049],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a builder do?"],"start":[8.762861478917328,58.31018497051698],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you become a mechanic?"],"start":[55.03153956654542,49.45789978985517],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is the sea hot or cold?"],"start":[25.171563387485147,122.356373797004],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a peach?"],"start":[57.3761198998863,90.61114099883895],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a piano?"],"start":[41.38224780703375,0.2678989126767164],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who uses a pencil?"],"start":[101.20798563214794,117.03262195088168],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a boat?"],"start":[126.92526355117293,9.873968029175305],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a rabbit?"],"start":[40.229537756199164,126.25233436588941],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you become an artist?"],"start":[76.51098445937072,17.587425285830378],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you become a mechanic?"],"start":[32.45621312013832,55.713606373681934],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a snake have?"],"start":[117.51315099182081,82.2065808236876],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a dog a good pet?"],"start":[4.378441965975953,65.5909400937838],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a pig a good pet?"],"start":[64.9854223681917,20.962076857194827],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a peach?"],"start":[65.82172059589057,15.150570105976579],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like bread?"],"start":[51.47537522261267,84.574003362146],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like plums?"],"start":[113.41657048905785,38.89545188563297],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a fox a good pet?"],"start":[70.79402480175129,16.494081829138725],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a cup?"],"start":[78.67934798616194,49.86368837950976],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like bread?"],"start":[17.37993352247605,6.993259960775146],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is the desert?"],"start":[65.53634367440183,83.48251102871676],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a fork?"],"start":[37.889399015984054,44.251554882893245],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a towel?"],"start":[26.80717305522255,80.74165301648783],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why is summer important?"],"start":[33.77462021588279,72.76311240664685],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a mango good for you?"],"start":[126.59552882917434,69.21769667310193],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a wolf swim?"],"start":[31.953761697362147,41.0507682876194],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a mirror?"],"start":[65.55114285937711,37.237366260873564],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a hammer?"],"start":[92.14995548287135,92.50696283031415],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do we need sand?"],"start":[123.59980619628769,45.25942230072974],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do we need autumn?"],"start":[126.67850593467755,42.00141134792525],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Can a monkey swim?"],"start":[33.76238989411443,5.711823822845274],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is thunder hot or cold?"],"start":[119.01397175760286,99.82502800330299],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a ladder for?"],"start":[13.995211723494318,80.48529128542084],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How many legs does a raccoon have?"],"start":[42.25175423129804,22.72025583460754],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a doctor do?"],"start":[36.996664930111706,10.95080678447692],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color are mountains?"],"start":[103.16352592513446,14.64457500309467],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a butterfly?"],"start":[4.231712936024878,22.84414775226132],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Who works at the castle?"],"start":[62.3350141852454,38.739391996811754],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a fox a good pet?"],"start":[53.25062857372691,24.462196730732572],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do we need sand?"],"start":[29.446758842483224,42.7347394766397],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do clouds come from?"],"start":[81.85414469110066,98.76091174812335],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How does a potato taste?"],"start":[77.04937977371607,64.29062870136119],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a cow make?"],"start":[120.9418085311317,117.86253638875563],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do peas grow?"],"start":[67.65064251137241,64.5230524281116],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Why do we need the sun?"],"start":[55.09966319099193,8.84412235763733],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a rhino?"],"start":[48.954356291694644,105.27603289747823],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you use a piano?"],"start":[49.90518995021234,103.0796693348824],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is lightning?"],"start":[52.721235797501336,72.84822732070843],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What does a bus driver do?"],"start":[59.764653315632884,30.22173181274423],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do you keep a spoon?"],"start":[120.5648432441798,99.89574867227627],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What sound does a whale make?"],"start":[71.97288973488122,39.14882603909807],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How big is a deer?"],"start":[69.9582641563468,82.4351612019724],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a lamp heavy?"],"start":[28.77086781633847,64.23449082256911],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a lamp heavy?"],"start":[47.14902163905993,63.945593056041076],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a turtle?"],"start":[34.94071416705787,70.5349765063426],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about ovens."],"start":[6.609474773896366,95.09974340567834],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is snow?"],"start":[58.99563391032601,71.69065151155709],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where do clouds come from?"],"start":[75.41542483310411,45.292376958204116],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a crocodile live?"],"start":[37.92630966988754,58.669593556540185],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a crab?"],"start":[0.7318848493931773,97.08875694162283],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about the forest."],"start":[69.18373133028201,59.19917453553805],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a mango good for you?"],"start":[68.0125412484894,118.71909457567149],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What is a camera for?"],"start":[64.24683177036397,51.98915641944894],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Where does a lion live?"],"start":[93.43973278454446,89.621446319853],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Is a lemon a fruit or a vegetable?"],"start":[26.278105339866215,86.64093545064807],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["How do you become an astronaut?"],"start":[63.16505615022823,101.13966996890544],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Do you like cheese?"],"start":[112.94592547322638,30.456009418702752],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What color is a hammer?"],"start":[23.226896706968375,49.38303854651158],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["Tell me about pilots."],"start":[93.69793274025152,33.176934644691904],"alternative":null}
+{"goal":"","i":-1,"j":-1,"r":0,"lines":["What do people do at the swimming pool?"],"start":[107.67845458609837,1.6645690007013592],"alternative":null}

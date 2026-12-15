@@ -31,7 +31,7 @@ tested four times per seed. The markers must start within two
 pixels, cover at least 90% within three, stray on at most 10%
 of contact ticks, lift near the end and do exactly both in order.
 
-[Full criteria](pass_marks_O1.txt). Whole drawings per seed out
+[Read the exact instructions](checks/requests/README.md#drawing) · [Full criteria](pass_marks_O1.txt). Whole drawings per seed out
 of 320 on the original panel. H hears the plan in pieces and a
 correction, then has to execute it. L inserts 24 other questions.
 
@@ -382,6 +382,8 @@ produce ink can be a failure at the motor output. This is a lead
 for a different circuit, not evidence about that circuit.
 
 ## 3. What tapping means
+
+[See which field received each typed word](checks/requests/README.md#tapping).
 
 [K2](pass_marks_K2.txt) asks whether the circuit can type the right
 name **from its own memory**. Tapping is a new hand action. The

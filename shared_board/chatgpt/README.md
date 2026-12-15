@@ -28,6 +28,7 @@ that branch.
 
 ## Data behind the claims
 
+* [Original requests for corrected plans and typing, with individual failures](round2/checks/requests/README.md)
 * [Scored files](round2/checks/result_files.csv) and [example replies and movements](round2/checks/examples/README.md)
 * [Full desktop visits and blind questions](round2/checks/visits/README.md) and [restart and overnight inputs](round2/checks/streams/README.md)
 * [Training steps and settings](round2/checks/receipts/training.csv) and [failures and exact commands](round2/RUNS.md)

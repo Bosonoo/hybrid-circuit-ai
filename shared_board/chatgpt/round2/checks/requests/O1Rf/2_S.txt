@@ -1,0 +1,640 @@
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Could you make the line for me?"],"start":[40.885805293721674,37.47865748916389],"alternative":"Could you make the square for me?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Please sketch the line now."],"start":[24.199596281531726,120.24341000272635],"alternative":"Please sketch the diamond now."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Will you draw the line on paper?"],"start":[33.61311092051233,14.323141330453739],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I would like to see you draw the line."],"start":[118.5907732287368,74.4068570464967],"alternative":"I would like to see you draw the arc."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Can I have one line please?"],"start":[25.44211016783161,0.6988573334359104],"alternative":"Can I have one corner please?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I'd like you to paint the line."],"start":[65.6990917413831,58.05592020235911],"alternative":"I'd like you to paint the ring."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Draw only the line."],"start":[19.36322226037138,4.896882644394946],"alternative":"Draw only the ring."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Make the line on the page."],"start":[94.8448724644544,27.60219788051373],"alternative":"Make the triangle on the page."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Could you make the line for me?"],"start":[44.634801164760425,77.67838891077426],"alternative":"Could you make the square for me?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Please sketch the line now."],"start":[77.40064687401369,67.83974692528496],"alternative":"Please sketch the arc now."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Will you draw the line on paper?"],"start":[99.99598653596783,115.89246007954193],"alternative":"Will you draw the ring on paper?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I would like to see you draw the line."],"start":[31.83313611478177,107.913929301073],"alternative":"I would like to see you draw the heart."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Can I have one line please?"],"start":[44.38149425193526,51.55556158293076],"alternative":"Can I have one corner please?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I'd like you to paint the line."],"start":[41.21292209295441,23.71214113529218],"alternative":"I'd like you to paint the star."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Draw only the line."],"start":[49.775183961769436,125.06457755266302],"alternative":"Draw only the corner."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Make the line on the page."],"start":[90.80477198091899,88.91206267821217],"alternative":"Make the star on the page."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Could you make the line for me?"],"start":[83.70089629346968,32.51041507132827],"alternative":"Could you make the corner for me?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Please sketch the line now."],"start":[33.62673616470468,23.97638641944928],"alternative":"Please sketch the diamond now."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Will you draw the line on paper?"],"start":[60.35357302007999,103.82155321657874],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I would like to see you draw the line."],"start":[7.160562324115288,23.700606212890044],"alternative":"I would like to see you draw the star."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Can I have one line please?"],"start":[22.671667817399985,62.36971925206674],"alternative":"Can I have one star please?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I'd like you to paint the line."],"start":[13.464396212268507,78.84066218779313],"alternative":"I'd like you to paint the ring."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Draw only the line."],"start":[123.00333839864534,61.32708910642773],"alternative":"Draw only the heart."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Make the line on the page."],"start":[116.7865653950222,64.2438441279518],"alternative":"Make the square on the page."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Could you make the line for me?"],"start":[72.3225278723678,69.99435494068001],"alternative":"Could you make the ring for me?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Please sketch the line now."],"start":[123.29564590351863,50.12355475364905],"alternative":"Please sketch the diamond now."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Will you draw the line on paper?"],"start":[28.83185512734814,121.37815674381207],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I would like to see you draw the line."],"start":[108.70630570297378,35.81173230545412],"alternative":"I would like to see you draw the diamond."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Can I have one line please?"],"start":[38.241658580200465,121.3991348366381],"alternative":"Can I have one ring please?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I'd like you to paint the line."],"start":[102.64727239784598,42.37239857201463],"alternative":"I'd like you to paint the zigzag."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Draw only the line."],"start":[15.843426797811894,61.11647434896024],"alternative":"Draw only the square."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Make the line on the page."],"start":[121.32609262265872,114.14586228926464],"alternative":"Make the corner on the page."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Could you make the line for me?"],"start":[2.1377889053849137,70.47452066530049],"alternative":"Could you make the square for me?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Please sketch the line now."],"start":[106.94713050385317,3.299406499228043],"alternative":"Please sketch the heart now."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Will you draw the line on paper?"],"start":[52.46776412340421,47.155851546223175],"alternative":"Will you draw the corner on paper?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I would like to see you draw the line."],"start":[26.145880783069384,97.00096375531231],"alternative":"I would like to see you draw the square."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Can I have one line please?"],"start":[119.78722258588273,43.21925298998369],"alternative":"Can I have one ring please?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I'd like you to paint the line."],"start":[109.98092889431653,13.00185507467504],"alternative":"I'd like you to paint the diamond."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Draw only the line."],"start":[38.705569315251815,65.65411430962227],"alternative":"Draw only the zigzag."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Make the line on the page."],"start":[85.7417652117533,107.10135879193582],"alternative":"Make the arc on the page."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Could you make the line for me?"],"start":[65.64078033685199,123.15254555843974],"alternative":"Could you make the ring for me?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Please sketch the line now."],"start":[76.84619606138564,117.0339190375155],"alternative":"Please sketch the triangle now."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Will you draw the line on paper?"],"start":[112.92816482728225,107.24466951047525],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I would like to see you draw the line."],"start":[14.158931362538828,54.25883444067602],"alternative":"I would like to see you draw the square."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Can I have one line please?"],"start":[92.22572933102666,67.86237960603981],"alternative":"Can I have one heart please?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I'd like you to paint the line."],"start":[66.87659728307568,15.832472023796992],"alternative":"I'd like you to paint the heart."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Draw only the line."],"start":[30.57328412828116,98.76778632225759],"alternative":"Draw only the square."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Make the line on the page."],"start":[72.42939083055994,30.001532918568454],"alternative":"Make the heart on the page."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Could you make the line for me?"],"start":[80.37407318204981,8.963296747974011],"alternative":"Could you make the ring for me?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Please sketch the line now."],"start":[40.28229494146156,97.4859952354851],"alternative":"Please sketch the corner now."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Will you draw the line on paper?"],"start":[85.49940761412117,49.940557918126096],"alternative":"Will you draw the corner on paper?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I would like to see you draw the line."],"start":[52.82893861680284,84.71020361429024],"alternative":"I would like to see you draw the corner."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Can I have one line please?"],"start":[36.87941350869665,27.320616809789943],"alternative":"Can I have one arc please?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I'd like you to paint the line."],"start":[97.71594850875856,119.55313612373592],"alternative":"I'd like you to paint the ring."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Draw only the line."],"start":[15.136060378884338,28.874124701552763],"alternative":"Draw only the diamond."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Make the line on the page."],"start":[92.24223235868425,94.14240947285437],"alternative":"Make the corner on the page."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Could you make the line for me?"],"start":[10.419806487664383,59.11123599278531],"alternative":"Could you make the arc for me?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Please sketch the line now."],"start":[19.953605390403055,75.93105700174496],"alternative":"Please sketch the ring now."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Will you draw the line on paper?"],"start":[121.66424013321493,99.90088638131101],"alternative":"Will you draw the ring on paper?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I would like to see you draw the line."],"start":[111.66588928530082,25.03203039985936],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Can I have one line please?"],"start":[107.87404154091216,76.04273902358163],"alternative":"Can I have one diamond please?"}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["I'd like you to paint the line."],"start":[100.0830935486187,70.56753984972079],"alternative":"I'd like you to paint the ring."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Draw only the line."],"start":[124.09813939688706,106.04424107557385],"alternative":"Draw only the arc."}
+{"goal":"line","i":0,"j":-1,"r":0,"lines":["Make the line on the page."],"start":[124.4700787463215,100.04691527163361],"alternative":"Make the ring on the page."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Could you make the arc for me?"],"start":[62.58210845597089,36.301779672782104],"alternative":"Could you make the corner for me?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Please sketch the arc now."],"start":[55.6521347193149,30.142837104379538],"alternative":"Please sketch the heart now."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Will you draw the arc on paper?"],"start":[63.33099255042605,28.09840612821705],"alternative":"Will you draw the corner on paper?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I would like to see you draw the arc."],"start":[118.41458834088401,16.67132190439111],"alternative":"I would like to see you draw the diamond."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Can I have one arc please?"],"start":[1.5174028945851719,105.06405032706739],"alternative":"Can I have one square please?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I'd like you to paint the arc."],"start":[22.503008458527418,98.05234466997715],"alternative":"I'd like you to paint the star."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Draw only the arc."],"start":[30.023804169594293,7.97973524233111],"alternative":"Draw only the star."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Make the arc on the page."],"start":[29.114563715065373,96.80607580290018],"alternative":"Make the heart on the page."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Could you make the arc for me?"],"start":[87.40767493993492,53.3912938846655],"alternative":"Could you make the square for me?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Please sketch the arc now."],"start":[20.19726774354637,95.30772918463092],"alternative":"Please sketch the diamond now."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Will you draw the arc on paper?"],"start":[43.64388251895327,106.84699086626338],"alternative":"Will you draw the square on paper?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I would like to see you draw the arc."],"start":[98.68480814540608,126.3631983932549],"alternative":"I would like to see you draw the ring."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Can I have one arc please?"],"start":[100.68600620110372,47.41011024411376],"alternative":"Can I have one diamond please?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I'd like you to paint the arc."],"start":[95.85631034188542,42.66115896024223],"alternative":"I'd like you to paint the star."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Draw only the arc."],"start":[71.36207835275005,31.75213022055921],"alternative":"Draw only the heart."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Make the arc on the page."],"start":[38.99606541742622,45.30956592921139],"alternative":"Make the triangle on the page."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Could you make the arc for me?"],"start":[64.89658569010453,82.00598072901526],"alternative":"Could you make the triangle for me?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Please sketch the arc now."],"start":[89.91294705789237,124.278442538976],"alternative":"Please sketch the diamond now."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Will you draw the arc on paper?"],"start":[37.79988949701537,74.70080085378082],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I would like to see you draw the arc."],"start":[5.592995680080161,42.33253362667007],"alternative":"I would like to see you draw the diamond."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Can I have one arc please?"],"start":[78.77723309959512,59.719344300228016],"alternative":"Can I have one ring please?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I'd like you to paint the arc."],"start":[122.82125100165382,25.756241402194327],"alternative":"I'd like you to paint the square."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Draw only the arc."],"start":[88.34189018330841,115.86793853253535],"alternative":"Draw only the diamond."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Make the arc on the page."],"start":[5.361837539557108,11.576689781854768],"alternative":"Make the zigzag on the page."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Could you make the arc for me?"],"start":[24.53587136131319,57.65238303947651],"alternative":"Could you make the heart for me?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Please sketch the arc now."],"start":[36.265288153411156,73.0197399495153],"alternative":"Please sketch the diamond now."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Will you draw the arc on paper?"],"start":[23.60991409197576,57.20559473001997],"alternative":"Will you draw the line on paper?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I would like to see you draw the arc."],"start":[101.04236114376619,67.99963687545032],"alternative":"I would like to see you draw the diamond."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Can I have one arc please?"],"start":[40.98373478396212,80.50392839063969],"alternative":"Can I have one ring please?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I'd like you to paint the arc."],"start":[85.74612599374318,111.96444055006332],"alternative":"I'd like you to paint the heart."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Draw only the arc."],"start":[50.64702819177405,11.394899948356382],"alternative":"Draw only the line."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Make the arc on the page."],"start":[118.89532464607916,75.51921784652464],"alternative":"Make the zigzag on the page."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Could you make the arc for me?"],"start":[25.711952508527116,58.45837649055397],"alternative":"Could you make the square for me?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Please sketch the arc now."],"start":[15.078075962633244,9.485497833630168],"alternative":"Please sketch the diamond now."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Will you draw the arc on paper?"],"start":[75.50887020911564,66.69578585294548],"alternative":"Will you draw the corner on paper?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I would like to see you draw the arc."],"start":[31.542077542857236,84.90917365961951],"alternative":"I would like to see you draw the heart."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Can I have one arc please?"],"start":[38.415726829372545,67.9204334844435],"alternative":"Can I have one square please?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I'd like you to paint the arc."],"start":[87.18186095147212,47.106759592400145],"alternative":"I'd like you to paint the heart."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Draw only the arc."],"start":[91.51153480153026,5.3568661030881515],"alternative":"Draw only the zigzag."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Make the arc on the page."],"start":[39.744657936506684,31.78814611549167],"alternative":"Make the triangle on the page."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Could you make the arc for me?"],"start":[43.89565568412389,125.00041736876558],"alternative":"Could you make the heart for me?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Please sketch the arc now."],"start":[122.05216977658455,76.80668483449612],"alternative":"Please sketch the heart now."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Will you draw the arc on paper?"],"start":[84.78726398089917,107.21554962058367],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I would like to see you draw the arc."],"start":[30.015284064824318,29.04282940514218],"alternative":"I would like to see you draw the heart."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Can I have one arc please?"],"start":[24.793792373080045,4.982070140858041],"alternative":"Can I have one heart please?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I'd like you to paint the arc."],"start":[53.96742729307737,65.26881453820789],"alternative":"I'd like you to paint the line."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Draw only the arc."],"start":[69.76160418436079,20.750357292811415],"alternative":"Draw only the heart."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Make the arc on the page."],"start":[53.496381140636835,10.43436135627822],"alternative":"Make the zigzag on the page."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Could you make the arc for me?"],"start":[72.55962435120148,118.14738537606158],"alternative":"Could you make the heart for me?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Please sketch the arc now."],"start":[12.569947434433228,17.31860326771762],"alternative":"Please sketch the diamond now."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Will you draw the arc on paper?"],"start":[4.172302095335943,14.48286016827719],"alternative":"Will you draw the corner on paper?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I would like to see you draw the arc."],"start":[45.826739171159225,119.72775763979047],"alternative":"I would like to see you draw the star."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Can I have one arc please?"],"start":[71.3969306034075,59.881835814437245],"alternative":"Can I have one diamond please?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I'd like you to paint the arc."],"start":[126.56246803043867,99.31728492640624],"alternative":"I'd like you to paint the triangle."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Draw only the arc."],"start":[107.93211735762863,27.41253559517738],"alternative":"Draw only the triangle."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Make the arc on the page."],"start":[70.43457686219573,100.91318564895066],"alternative":"Make the triangle on the page."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Could you make the arc for me?"],"start":[28.835391793860154,80.32240434865295],"alternative":"Could you make the heart for me?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Please sketch the arc now."],"start":[0.7130931220625687,18.758655662208167],"alternative":"Please sketch the corner now."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Will you draw the arc on paper?"],"start":[103.03142610751237,14.000535355454353],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I would like to see you draw the arc."],"start":[20.032014022192232,17.30151624641308],"alternative":"I would like to see you draw the corner."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Can I have one arc please?"],"start":[120.24191990184477,37.600954530990094],"alternative":"Can I have one ring please?"}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["I'd like you to paint the arc."],"start":[32.73245290210958,70.7420821285274],"alternative":"I'd like you to paint the line."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Draw only the arc."],"start":[27.419391579291066,60.86172745185589],"alternative":"Draw only the triangle."}
+{"goal":"arc","i":1,"j":-1,"r":0,"lines":["Make the arc on the page."],"start":[51.95176966425256,5.83405225896801],"alternative":"Make the square on the page."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Could you make the ring for me?"],"start":[110.4876309469365,120.52255410011185],"alternative":"Could you make the zigzag for me?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Please sketch the ring now."],"start":[56.06201765477548,92.86296698327119],"alternative":"Please sketch the zigzag now."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Will you draw the ring on paper?"],"start":[114.66153851210393,45.54925864131513],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I would like to see you draw the ring."],"start":[58.73456574936168,35.35847277184971],"alternative":"I would like to see you draw the heart."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Can I have one ring please?"],"start":[67.9749949482886,52.447761715419276],"alternative":"Can I have one triangle please?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I'd like you to paint the ring."],"start":[77.73232655009723,69.16821716030401],"alternative":"I'd like you to paint the heart."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Draw only the ring."],"start":[58.59339533776266,90.65789040406713],"alternative":"Draw only the zigzag."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Make the ring on the page."],"start":[54.0390589523905,3.868527776156072],"alternative":"Make the line on the page."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Could you make the ring for me?"],"start":[17.261617663126973,63.56508054869604],"alternative":"Could you make the arc for me?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Please sketch the ring now."],"start":[12.418402012392411,34.92958360953047],"alternative":"Please sketch the corner now."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Will you draw the ring on paper?"],"start":[92.3773011518078,103.91351868396154],"alternative":"Will you draw the diamond on paper?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I would like to see you draw the ring."],"start":[23.85544605482937,85.05349778071819],"alternative":"I would like to see you draw the line."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Can I have one ring please?"],"start":[44.94742750088641,40.249700413980996],"alternative":"Can I have one corner please?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I'd like you to paint the ring."],"start":[55.66124046216603,88.14072934029767],"alternative":"I'd like you to paint the square."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Draw only the ring."],"start":[3.883573998614668,63.90772155138482],"alternative":"Draw only the triangle."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Make the ring on the page."],"start":[68.78909733893593,62.023161513635316],"alternative":"Make the star on the page."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Could you make the ring for me?"],"start":[125.81599864436727,63.32670916859762],"alternative":"Could you make the corner for me?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Please sketch the ring now."],"start":[10.75044604406492,90.66321842928443],"alternative":"Please sketch the corner now."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Will you draw the ring on paper?"],"start":[90.56859401141315,50.620057845046944],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I would like to see you draw the ring."],"start":[41.111401975661025,40.15389956407321],"alternative":"I would like to see you draw the heart."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Can I have one ring please?"],"start":[95.17368816976224,109.2915158406954],"alternative":"Can I have one square please?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I'd like you to paint the ring."],"start":[82.50821566320907,92.29731992232637],"alternative":"I'd like you to paint the heart."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Draw only the ring."],"start":[95.75135123642414,94.5648926873666],"alternative":"Draw only the corner."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Make the ring on the page."],"start":[9.524034370618658,62.20328295576564],"alternative":"Make the heart on the page."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Could you make the ring for me?"],"start":[48.09949149144517,31.788845276971177],"alternative":"Could you make the line for me?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Please sketch the ring now."],"start":[81.29522926829281,122.38580361299466],"alternative":"Please sketch the star now."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Will you draw the ring on paper?"],"start":[91.1435338777079,28.00230504413341],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I would like to see you draw the ring."],"start":[90.71685053965318,87.76514627406426],"alternative":"I would like to see you draw the triangle."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Can I have one ring please?"],"start":[93.70538408417907,125.9028018281428],"alternative":"Can I have one corner please?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I'd like you to paint the ring."],"start":[2.837046421466895,69.00982780964631],"alternative":"I'd like you to paint the zigzag."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Draw only the ring."],"start":[54.00192635299367,44.82759386052055],"alternative":"Draw only the star."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Make the ring on the page."],"start":[89.47313536291577,125.45495079929849],"alternative":"Make the line on the page."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Could you make the ring for me?"],"start":[61.743012648602125,122.44923869467965],"alternative":"Could you make the triangle for me?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Please sketch the ring now."],"start":[47.03166504759707,7.008821113041584],"alternative":"Please sketch the diamond now."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Will you draw the ring on paper?"],"start":[12.236893068187298,44.30585246682607],"alternative":"Will you draw the diamond on paper?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I would like to see you draw the ring."],"start":[86.42117843562335,107.24947750576482],"alternative":"I would like to see you draw the line."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Can I have one ring please?"],"start":[19.426645518680512,2.350975407730675],"alternative":"Can I have one arc please?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I'd like you to paint the ring."],"start":[117.10555076747077,6.938250255856278],"alternative":"I'd like you to paint the corner."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Draw only the ring."],"start":[68.22081856496544,124.23471724217254],"alternative":"Draw only the heart."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Make the ring on the page."],"start":[31.030046045799832,89.1361738654233],"alternative":"Make the diamond on the page."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Could you make the ring for me?"],"start":[76.4432557421221,113.9632967930706],"alternative":"Could you make the zigzag for me?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Please sketch the ring now."],"start":[70.25893460683467,93.97699499582004],"alternative":"Please sketch the zigzag now."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Will you draw the ring on paper?"],"start":[44.623046399707896,114.3059674928152],"alternative":"Will you draw the diamond on paper?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I would like to see you draw the ring."],"start":[31.862645273121014,52.37330484752019],"alternative":"I would like to see you draw the line."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Can I have one ring please?"],"start":[110.42599279636273,87.49346457349272],"alternative":"Can I have one heart please?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I'd like you to paint the ring."],"start":[18.346200618650723,102.3086345764702],"alternative":"I'd like you to paint the corner."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Draw only the ring."],"start":[69.54559483106836,118.31224918455686],"alternative":"Draw only the square."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Make the ring on the page."],"start":[116.90456612440991,41.86129863042867],"alternative":"Make the heart on the page."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Could you make the ring for me?"],"start":[5.527031876666077,95.70328032837361],"alternative":"Could you make the diamond for me?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Please sketch the ring now."],"start":[78.23653651266876,49.644571741952014],"alternative":"Please sketch the arc now."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Will you draw the ring on paper?"],"start":[17.648070292621636,33.53921456450734],"alternative":"Will you draw the diamond on paper?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I would like to see you draw the ring."],"start":[31.020305538655307,44.11263086610568],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Can I have one ring please?"],"start":[108.79085307846523,40.1619273124182],"alternative":"Can I have one diamond please?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I'd like you to paint the ring."],"start":[100.43996174039304,1.1862149428472448],"alternative":"I'd like you to paint the arc."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Draw only the ring."],"start":[119.03181725250002,49.18000200031711],"alternative":"Draw only the arc."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Make the ring on the page."],"start":[103.71906404097903,109.40264691370112],"alternative":"Make the line on the page."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Could you make the ring for me?"],"start":[122.93322057019134,18.16844827778402],"alternative":"Could you make the line for me?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Please sketch the ring now."],"start":[31.33068644319226,52.87684876206552],"alternative":"Please sketch the arc now."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Will you draw the ring on paper?"],"start":[71.12164254411448,121.6021806296439],"alternative":"Will you draw the arc on paper?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I would like to see you draw the ring."],"start":[119.00547756876077,124.5084489497793],"alternative":"I would like to see you draw the heart."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Can I have one ring please?"],"start":[32.29691801366694,114.46970604303513],"alternative":"Can I have one line please?"}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["I'd like you to paint the ring."],"start":[4.339413040455788,99.76447313616076],"alternative":"I'd like you to paint the corner."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Draw only the ring."],"start":[118.39100652032234,24.077298251480123],"alternative":"Draw only the heart."}
+{"goal":"ring","i":2,"j":-1,"r":0,"lines":["Make the ring on the page."],"start":[51.37564562219767,103.78735699794403],"alternative":"Make the square on the page."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Could you make the corner for me?"],"start":[121.62999424807325,57.47988242441635],"alternative":"Could you make the triangle for me?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Please sketch the corner now."],"start":[14.277361645419186,40.5201853211791],"alternative":"Please sketch the triangle now."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Will you draw the corner on paper?"],"start":[41.304612314094236,86.9366191106255],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I would like to see you draw the corner."],"start":[6.716013397168248,25.57212041484643],"alternative":"I would like to see you draw the arc."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Can I have one corner please?"],"start":[36.40076509153991,48.79271747145092],"alternative":"Can I have one zigzag please?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I'd like you to paint the corner."],"start":[103.01619576411453,100.64975228148634],"alternative":"I'd like you to paint the line."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Draw only the corner."],"start":[103.2167634271332,46.559533529883986],"alternative":"Draw only the square."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Make the corner on the page."],"start":[100.5827098328717,8.795834592525669],"alternative":"Make the triangle on the page."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Could you make the corner for me?"],"start":[59.92011181728031,91.79276057734208],"alternative":"Could you make the diamond for me?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Please sketch the corner now."],"start":[102.61548812302175,73.35131275958246],"alternative":"Please sketch the triangle now."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Will you draw the corner on paper?"],"start":[15.229848392472938,121.62154508549733],"alternative":"Will you draw the arc on paper?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I would like to see you draw the corner."],"start":[30.274715331849094,105.11335228515092],"alternative":"I would like to see you draw the square."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Can I have one corner please?"],"start":[17.602357447691457,109.31729516433917],"alternative":"Can I have one star please?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I'd like you to paint the corner."],"start":[18.59953766770674,87.78647799350271],"alternative":"I'd like you to paint the line."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Draw only the corner."],"start":[66.48930987568818,64.38937978319385],"alternative":"Draw only the zigzag."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Make the corner on the page."],"start":[41.6148175494856,26.186649270710596],"alternative":"Make the zigzag on the page."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Could you make the corner for me?"],"start":[123.4267803667284,15.817867643549123],"alternative":"Could you make the arc for me?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Please sketch the corner now."],"start":[46.81234765244462,6.870793121825359],"alternative":"Please sketch the diamond now."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Will you draw the corner on paper?"],"start":[118.32518512010233,60.08262417995656],"alternative":"Will you draw the arc on paper?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I would like to see you draw the corner."],"start":[23.60662484727134,104.46040846196914],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Can I have one corner please?"],"start":[22.214814538804887,68.89512588744874],"alternative":"Can I have one square please?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I'd like you to paint the corner."],"start":[106.12585279851154,97.33417177360933],"alternative":"I'd like you to paint the zigzag."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Draw only the corner."],"start":[5.201875589836851,25.270866739762678],"alternative":"Draw only the ring."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Make the corner on the page."],"start":[86.46649435274726,88.11862972989024],"alternative":"Make the heart on the page."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Could you make the corner for me?"],"start":[112.90893205955331,44.05278666950904],"alternative":"Could you make the line for me?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Please sketch the corner now."],"start":[117.54389579456964,12.807195107213687],"alternative":"Please sketch the heart now."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Will you draw the corner on paper?"],"start":[89.80151135572895,93.09419055711696],"alternative":"Will you draw the square on paper?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I would like to see you draw the corner."],"start":[23.359332321210392,66.95192924587482],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Can I have one corner please?"],"start":[107.36078487574574,36.76451805344537],"alternative":"Can I have one triangle please?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I'd like you to paint the corner."],"start":[7.74006455186819,3.9871622849140005],"alternative":"I'd like you to paint the ring."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Draw only the corner."],"start":[76.48714260743348,107.90854145875477],"alternative":"Draw only the ring."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Make the corner on the page."],"start":[84.25411734448336,21.650797313168706],"alternative":"Make the star on the page."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Could you make the corner for me?"],"start":[30.370362636648057,33.80179024757454],"alternative":"Could you make the arc for me?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Please sketch the corner now."],"start":[90.79536383189294,70.50623159651805],"alternative":"Please sketch the arc now."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Will you draw the corner on paper?"],"start":[55.0683880476981,79.60309838122816],"alternative":"Will you draw the heart on paper?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I would like to see you draw the corner."],"start":[59.90784816032387,41.942178337638275],"alternative":"I would like to see you draw the star."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Can I have one corner please?"],"start":[73.8594903524949,108.1418264842739],"alternative":"Can I have one arc please?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I'd like you to paint the corner."],"start":[47.433471302422234,52.64472784020942],"alternative":"I'd like you to paint the heart."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Draw only the corner."],"start":[113.08020129142895,103.71453914409021],"alternative":"Draw only the zigzag."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Make the corner on the page."],"start":[70.650209715656,116.23957052474756],"alternative":"Make the arc on the page."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Could you make the corner for me?"],"start":[114.05426365680103,66.25365767510766],"alternative":"Could you make the square for me?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Please sketch the corner now."],"start":[85.19342110116281,6.105237912237355],"alternative":"Please sketch the zigzag now."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Will you draw the corner on paper?"],"start":[9.76731766114444,17.234763851666923],"alternative":"Will you draw the ring on paper?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I would like to see you draw the corner."],"start":[45.84758976504299,84.90511729415009],"alternative":"I would like to see you draw the square."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Can I have one corner please?"],"start":[114.4775902769144,100.6060590202915],"alternative":"Can I have one diamond please?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I'd like you to paint the corner."],"start":[107.04456992509186,116.46440403193469],"alternative":"I'd like you to paint the ring."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Draw only the corner."],"start":[120.28432603845755,40.374683293658],"alternative":"Draw only the ring."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Make the corner on the page."],"start":[96.08864047235205,91.96869484706993],"alternative":"Make the zigzag on the page."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Could you make the corner for me?"],"start":[79.65909180402889,89.18698305972875],"alternative":"Could you make the heart for me?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Please sketch the corner now."],"start":[119.15528778774053,99.2926318229443],"alternative":"Please sketch the arc now."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Will you draw the corner on paper?"],"start":[16.878479164764833,92.64244068644572],"alternative":"Will you draw the star on paper?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I would like to see you draw the corner."],"start":[123.5735936419719,14.754742917677023],"alternative":"I would like to see you draw the star."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Can I have one corner please?"],"start":[99.89876266879408,123.4863033646813],"alternative":"Can I have one ring please?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I'd like you to paint the corner."],"start":[44.85406965844341,33.92568632312904],"alternative":"I'd like you to paint the square."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Draw only the corner."],"start":[115.63880564542342,91.31651976509994],"alternative":"Draw only the ring."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Make the corner on the page."],"start":[101.52120966161384,109.5158405936088],"alternative":"Make the star on the page."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Could you make the corner for me?"],"start":[7.1293977032115805,41.3888199523083],"alternative":"Could you make the zigzag for me?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Please sketch the corner now."],"start":[97.89073227110148,62.246367789885156],"alternative":"Please sketch the diamond now."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Will you draw the corner on paper?"],"start":[107.12104142441439,53.37465033649991],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I would like to see you draw the corner."],"start":[75.54424190937122,91.39864661497168],"alternative":"I would like to see you draw the line."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Can I have one corner please?"],"start":[68.73421023952464,96.60259762884118],"alternative":"Can I have one triangle please?"}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["I'd like you to paint the corner."],"start":[68.49677869345741,40.06394549328352],"alternative":"I'd like you to paint the triangle."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Draw only the corner."],"start":[79.1993795441133,68.09917441325307],"alternative":"Draw only the ring."}
+{"goal":"corner","i":3,"j":-1,"r":0,"lines":["Make the corner on the page."],"start":[78.42663798863676,92.96533012571084],"alternative":"Make the arc on the page."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Could you make the square for me?"],"start":[80.72857461330844,13.698657585654317],"alternative":"Could you make the heart for me?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Please sketch the square now."],"start":[18.377747040223678,122.24852672929809],"alternative":"Please sketch the zigzag now."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Will you draw the square on paper?"],"start":[112.4537175924428,67.34780292066623],"alternative":"Will you draw the heart on paper?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I would like to see you draw the square."],"start":[0.08838074634821413,16.231721740974077],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Can I have one square please?"],"start":[25.976731152122035,4.9567185652768835],"alternative":"Can I have one heart please?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I'd like you to paint the square."],"start":[77.15659000973004,65.5705551445723],"alternative":"I'd like you to paint the diamond."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Draw only the square."],"start":[53.1312420755268,121.89290212220902],"alternative":"Draw only the corner."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Make the square on the page."],"start":[3.3087613023523312,83.2751754792935],"alternative":"Make the triangle on the page."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Could you make the square for me?"],"start":[12.134084908666093,50.237169169090755],"alternative":"Could you make the heart for me?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Please sketch the square now."],"start":[93.79868351471738,123.53431214373676],"alternative":"Please sketch the diamond now."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Will you draw the square on paper?"],"start":[106.86790362188715,75.95533801853232],"alternative":"Will you draw the line on paper?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I would like to see you draw the square."],"start":[62.3475532167571,80.52381423458569],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Can I have one square please?"],"start":[95.11276108636004,13.142029047110706],"alternative":"Can I have one corner please?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I'd like you to paint the square."],"start":[58.30590921607968,44.120251544053325],"alternative":"I'd like you to paint the star."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Draw only the square."],"start":[0.9882059320565111,6.011219995552206],"alternative":"Draw only the arc."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Make the square on the page."],"start":[26.08292724293182,37.08322526242051],"alternative":"Make the diamond on the page."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Could you make the square for me?"],"start":[38.62182099681207,35.85277702895706],"alternative":"Could you make the heart for me?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Please sketch the square now."],"start":[97.30998033708389,92.44097893954587],"alternative":"Please sketch the corner now."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Will you draw the square on paper?"],"start":[43.06926659044946,119.33400112510253],"alternative":"Will you draw the arc on paper?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I would like to see you draw the square."],"start":[104.87204458590979,67.17449051997319],"alternative":"I would like to see you draw the star."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Can I have one square please?"],"start":[56.575152206940565,39.21540805316449],"alternative":"Can I have one triangle please?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I'd like you to paint the square."],"start":[50.87773299859063,61.89995631403074],"alternative":"I'd like you to paint the arc."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Draw only the square."],"start":[98.03431281307327,35.800797679718016],"alternative":"Draw only the corner."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Make the square on the page."],"start":[42.47165764805087,105.09855671350851],"alternative":"Make the line on the page."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Could you make the square for me?"],"start":[87.52623035432518,40.55989094652239],"alternative":"Could you make the triangle for me?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Please sketch the square now."],"start":[57.09130152933721,64.47475234657777],"alternative":"Please sketch the line now."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Will you draw the square on paper?"],"start":[46.493490823770856,12.686147960064234],"alternative":"Will you draw the diamond on paper?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I would like to see you draw the square."],"start":[27.569812672560364,125.12305274081803],"alternative":"I would like to see you draw the corner."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Can I have one square please?"],"start":[71.84225283942781,68.15885803474663],"alternative":"Can I have one zigzag please?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I'd like you to paint the square."],"start":[87.91069516275486,47.512339579334814],"alternative":"I'd like you to paint the star."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Draw only the square."],"start":[28.117332976569102,28.477111872186605],"alternative":"Draw only the heart."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Make the square on the page."],"start":[4.653953618441827,69.40048238639991],"alternative":"Make the arc on the page."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Could you make the square for me?"],"start":[39.64057338342986,77.05862089510873],"alternative":"Could you make the ring for me?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Please sketch the square now."],"start":[2.2001881940095056,116.57154713596648],"alternative":"Please sketch the arc now."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Will you draw the square on paper?"],"start":[117.16368271302393,14.322770034079639],"alternative":"Will you draw the arc on paper?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I would like to see you draw the square."],"start":[63.53529578626309,47.68641423771757],"alternative":"I would like to see you draw the ring."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Can I have one square please?"],"start":[43.84299895685922,94.25349891831188],"alternative":"Can I have one triangle please?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I'd like you to paint the square."],"start":[0.7313806897295635,43.02773791151995],"alternative":"I'd like you to paint the ring."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Draw only the square."],"start":[15.752670286588838,95.16130897553637],"alternative":"Draw only the heart."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Make the square on the page."],"start":[113.97865748765638,126.35622896618676],"alternative":"Make the triangle on the page."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Could you make the square for me?"],"start":[86.13617314021181,63.08160582288155],"alternative":"Could you make the star for me?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Please sketch the square now."],"start":[104.98201069708051,12.562587340621619],"alternative":"Please sketch the corner now."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Will you draw the square on paper?"],"start":[80.86752625758827,17.65357327513565],"alternative":"Will you draw the corner on paper?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I would like to see you draw the square."],"start":[113.18621071059052,8.13997072433518],"alternative":"I would like to see you draw the corner."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Can I have one square please?"],"start":[42.57133926542031,66.21722292616094],"alternative":"Can I have one star please?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I'd like you to paint the square."],"start":[115.83416401180452,122.90343838856758],"alternative":"I'd like you to paint the star."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Draw only the square."],"start":[76.41400411573417,66.76009397615168],"alternative":"Draw only the arc."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Make the square on the page."],"start":[39.627927545993735,65.75948361197342],"alternative":"Make the triangle on the page."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Could you make the square for me?"],"start":[94.54665644092235,106.16961500234467],"alternative":"Could you make the corner for me?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Please sketch the square now."],"start":[100.69678853069753,82.76693460708002],"alternative":"Please sketch the triangle now."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Will you draw the square on paper?"],"start":[126.21175469579877,54.21980999045142],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I would like to see you draw the square."],"start":[39.680180325810234,34.33502427938049],"alternative":"I would like to see you draw the line."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Can I have one square please?"],"start":[111.50404083974392,34.9092088683233],"alternative":"Can I have one arc please?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I'd like you to paint the square."],"start":[113.77362448894601,3.4288693708644526],"alternative":"I'd like you to paint the star."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Draw only the square."],"start":[37.114118739095915,29.884875349124435],"alternative":"Draw only the corner."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Make the square on the page."],"start":[123.94506957616981,46.58263367499338],"alternative":"Make the diamond on the page."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Could you make the square for me?"],"start":[110.64976437498115,116.89207417851449],"alternative":"Could you make the zigzag for me?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Please sketch the square now."],"start":[33.510416380447225,73.93200364600219],"alternative":"Please sketch the zigzag now."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Will you draw the square on paper?"],"start":[52.19403353678371,56.44025446890779],"alternative":"Will you draw the arc on paper?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I would like to see you draw the square."],"start":[77.43312219863277,15.829546255282866],"alternative":"I would like to see you draw the line."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Can I have one square please?"],"start":[48.24386425959242,34.88416028145545],"alternative":"Can I have one heart please?"}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["I'd like you to paint the square."],"start":[125.77222810710097,72.73098277967703],"alternative":"I'd like you to paint the arc."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Draw only the square."],"start":[56.67664611117536,56.044468839636046],"alternative":"Draw only the arc."}
+{"goal":"square","i":4,"j":-1,"r":0,"lines":["Make the square on the page."],"start":[21.410403766347816,12.218956054087123],"alternative":"Make the corner on the page."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Could you make the triangle for me?"],"start":[79.85725147048711,1.0737857756936218],"alternative":"Could you make the corner for me?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Please sketch the triangle now."],"start":[53.29259731678262,55.784699492879454],"alternative":"Please sketch the ring now."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Will you draw the triangle on paper?"],"start":[84.20836982279266,25.757355419842213],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I would like to see you draw the triangle."],"start":[14.727985125413081,23.07888750561932],"alternative":"I would like to see you draw the corner."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Can I have one triangle please?"],"start":[83.71625237520472,64.90753763725162],"alternative":"Can I have one square please?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I'd like you to paint the triangle."],"start":[82.96298975876906,124.67475369192712],"alternative":"I'd like you to paint the corner."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Draw only the triangle."],"start":[71.99004992100146,65.46860773511561],"alternative":"Draw only the line."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Make the triangle on the page."],"start":[75.68256482866693,46.08988783472029],"alternative":"Make the line on the page."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Could you make the triangle for me?"],"start":[103.92965757543105,54.14109340241882],"alternative":"Could you make the heart for me?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Please sketch the triangle now."],"start":[85.1548276177767,96.77963912631867],"alternative":"Please sketch the line now."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Will you draw the triangle on paper?"],"start":[16.13464937396042,52.25715822021198],"alternative":"Will you draw the diamond on paper?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I would like to see you draw the triangle."],"start":[76.55131607768888,57.408089486238666],"alternative":"I would like to see you draw the diamond."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Can I have one triangle please?"],"start":[58.817237970253906,54.11392328191843],"alternative":"Can I have one heart please?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I'd like you to paint the triangle."],"start":[36.889423523249036,109.87939454399779],"alternative":"I'd like you to paint the line."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Draw only the triangle."],"start":[96.45536805555717,54.889061136018924],"alternative":"Draw only the zigzag."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Make the triangle on the page."],"start":[68.02087370577105,50.78623331762343],"alternative":"Make the square on the page."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Could you make the triangle for me?"],"start":[68.70101623298639,61.93918833470418],"alternative":"Could you make the ring for me?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Please sketch the triangle now."],"start":[51.3091638116059,85.56447351283504],"alternative":"Please sketch the heart now."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Will you draw the triangle on paper?"],"start":[27.092747683875274,44.30367047029163],"alternative":"Will you draw the star on paper?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I would like to see you draw the triangle."],"start":[28.86555062895934,88.7954273504173],"alternative":"I would like to see you draw the line."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Can I have one triangle please?"],"start":[59.72415112431285,48.732829284265804],"alternative":"Can I have one line please?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I'd like you to paint the triangle."],"start":[19.61433361106777,45.309316896622654],"alternative":"I'd like you to paint the star."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Draw only the triangle."],"start":[83.82018462405146,1.8827642870479462],"alternative":"Draw only the corner."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Make the triangle on the page."],"start":[36.863597378591344,60.010368060275916],"alternative":"Make the diamond on the page."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Could you make the triangle for me?"],"start":[16.403136434764743,44.88644929717158],"alternative":"Could you make the arc for me?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Please sketch the triangle now."],"start":[66.35066031378277,73.9683984911832],"alternative":"Please sketch the arc now."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Will you draw the triangle on paper?"],"start":[69.19529494565084,0.9395635363322019],"alternative":"Will you draw the ring on paper?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I would like to see you draw the triangle."],"start":[8.74277692282978,107.05129349121718],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Can I have one triangle please?"],"start":[14.768568993342665,6.7164948165964145],"alternative":"Can I have one heart please?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I'd like you to paint the triangle."],"start":[73.90631567639191,119.01601702554392],"alternative":"I'd like you to paint the star."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Draw only the triangle."],"start":[95.66648033262071,56.06182951135597],"alternative":"Draw only the heart."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Make the triangle on the page."],"start":[99.5972458634529,74.3187370905729],"alternative":"Make the arc on the page."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Could you make the triangle for me?"],"start":[23.958529312180698,68.56900145466834],"alternative":"Could you make the corner for me?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Please sketch the triangle now."],"start":[21.572687871389945,120.96964746901085],"alternative":"Please sketch the arc now."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Will you draw the triangle on paper?"],"start":[112.28319702983568,75.0698180605534],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I would like to see you draw the triangle."],"start":[33.78159760828629,2.334405660875513],"alternative":"I would like to see you draw the line."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Can I have one triangle please?"],"start":[10.635046966917736,85.3967525978215],"alternative":"Can I have one star please?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I'd like you to paint the triangle."],"start":[2.386889965979746,57.38657900079305],"alternative":"I'd like you to paint the heart."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Draw only the triangle."],"start":[125.38974451004027,68.38558643300314],"alternative":"Draw only the arc."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Make the triangle on the page."],"start":[87.38843399727368,45.28574137430765],"alternative":"Make the star on the page."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Could you make the triangle for me?"],"start":[35.75877118195325,25.784294196880058],"alternative":"Could you make the corner for me?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Please sketch the triangle now."],"start":[96.43822894547725,42.23462411273667],"alternative":"Please sketch the arc now."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Will you draw the triangle on paper?"],"start":[111.36244456201732,14.122659003487641],"alternative":"Will you draw the square on paper?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I would like to see you draw the triangle."],"start":[42.48914813131852,3.4250939157639646],"alternative":"I would like to see you draw the line."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Can I have one triangle please?"],"start":[75.49607604107469,11.635743056635741],"alternative":"Can I have one ring please?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I'd like you to paint the triangle."],"start":[86.94732868058323,68.30478429948957],"alternative":"I'd like you to paint the zigzag."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Draw only the triangle."],"start":[103.21502738286448,114.56630233579337],"alternative":"Draw only the arc."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Make the triangle on the page."],"start":[80.99254520167104,83.17910846068452],"alternative":"Make the heart on the page."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Could you make the triangle for me?"],"start":[17.302840288606443,5.540012402761325],"alternative":"Could you make the heart for me?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Please sketch the triangle now."],"start":[12.081935912310241,21.389571920918083],"alternative":"Please sketch the star now."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Will you draw the triangle on paper?"],"start":[120.83381100430128,123.64529419346475],"alternative":"Will you draw the corner on paper?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I would like to see you draw the triangle."],"start":[117.47813010183052,24.260745612942483],"alternative":"I would like to see you draw the square."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Can I have one triangle please?"],"start":[103.95282162071771,120.45699819330994],"alternative":"Can I have one ring please?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I'd like you to paint the triangle."],"start":[52.5664054490468,45.291289751784404],"alternative":"I'd like you to paint the zigzag."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Draw only the triangle."],"start":[73.88211243607594,10.948587189066425],"alternative":"Draw only the line."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Make the triangle on the page."],"start":[21.333031265461955,11.540199065329265],"alternative":"Make the arc on the page."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Could you make the triangle for me?"],"start":[44.12029836396057,94.61557620852527],"alternative":"Could you make the corner for me?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Please sketch the triangle now."],"start":[70.447805812943,67.39024303272083],"alternative":"Please sketch the corner now."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Will you draw the triangle on paper?"],"start":[33.866954850305596,76.90141396522203],"alternative":"Will you draw the star on paper?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I would like to see you draw the triangle."],"start":[121.48194851204609,16.30383893642807],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Can I have one triangle please?"],"start":[78.44365084299413,5.139260015827434],"alternative":"Can I have one square please?"}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["I'd like you to paint the triangle."],"start":[112.28811597182789,21.172792008566123],"alternative":"I'd like you to paint the square."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Draw only the triangle."],"start":[78.7588844434219,36.434666595659316],"alternative":"Draw only the diamond."}
+{"goal":"triangle","i":5,"j":-1,"r":0,"lines":["Make the triangle on the page."],"start":[91.40321370295983,10.677970612514867],"alternative":"Make the star on the page."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Could you make the zigzag for me?"],"start":[122.93046651632072,31.617720579795698],"alternative":"Could you make the corner for me?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Please sketch the zigzag now."],"start":[65.34233318007703,72.49492562766314],"alternative":"Please sketch the square now."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Will you draw the zigzag on paper?"],"start":[25.279007519309197,104.75296880874332],"alternative":"Will you draw the star on paper?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I would like to see you draw the zigzag."],"start":[83.96138443220636,65.46412749582551],"alternative":"I would like to see you draw the square."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Can I have one zigzag please?"],"start":[105.26048280569528,6.995521812909376],"alternative":"Can I have one square please?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I'd like you to paint the zigzag."],"start":[107.65889495905975,4.817497144156986],"alternative":"I'd like you to paint the triangle."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Draw only the zigzag."],"start":[71.84500186137132,118.2209639260849],"alternative":"Draw only the diamond."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Make the zigzag on the page."],"start":[34.41362627074789,72.93380317748546],"alternative":"Make the corner on the page."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Could you make the zigzag for me?"],"start":[116.7543358474872,71.20541486309902],"alternative":"Could you make the arc for me?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Please sketch the zigzag now."],"start":[104.3028407824691,115.05933124974564],"alternative":"Please sketch the heart now."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Will you draw the zigzag on paper?"],"start":[34.33442134444682,114.63049749256024],"alternative":"Will you draw the arc on paper?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I would like to see you draw the zigzag."],"start":[115.99938094263435,30.964911300949677],"alternative":"I would like to see you draw the arc."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Can I have one zigzag please?"],"start":[15.0072994266005,69.31276969111711],"alternative":"Can I have one arc please?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I'd like you to paint the zigzag."],"start":[10.519849041763313,67.32456669758058],"alternative":"I'd like you to paint the arc."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Draw only the zigzag."],"start":[0.6133536168066768,95.46062451124597],"alternative":"Draw only the triangle."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Make the zigzag on the page."],"start":[112.91253433028251,97.0627771396652],"alternative":"Make the corner on the page."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Could you make the zigzag for me?"],"start":[60.860499853362796,27.209231382495926],"alternative":"Could you make the corner for me?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Please sketch the zigzag now."],"start":[97.02298299646264,38.00381917477447],"alternative":"Please sketch the line now."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Will you draw the zigzag on paper?"],"start":[66.87576796500875,92.12233412239009],"alternative":"Will you draw the heart on paper?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I would like to see you draw the zigzag."],"start":[99.31153236602294,86.6844576849619],"alternative":"I would like to see you draw the ring."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Can I have one zigzag please?"],"start":[59.61689684935675,84.65087539860073],"alternative":"Can I have one diamond please?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I'd like you to paint the zigzag."],"start":[23.535019621381917,13.133326294302629],"alternative":"I'd like you to paint the heart."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Draw only the zigzag."],"start":[103.21818977099628,97.03514617956124],"alternative":"Draw only the diamond."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Make the zigzag on the page."],"start":[66.45890817683178,33.75114912303059],"alternative":"Make the arc on the page."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Could you make the zigzag for me?"],"start":[7.7763483829971705,6.2312240675919925],"alternative":"Could you make the line for me?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Please sketch the zigzag now."],"start":[62.55475214577179,42.17562236691218],"alternative":"Please sketch the square now."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Will you draw the zigzag on paper?"],"start":[111.56379802824745,105.02340382808524],"alternative":"Will you draw the corner on paper?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I would like to see you draw the zigzag."],"start":[69.77992500566016,2.2620400097556566],"alternative":"I would like to see you draw the ring."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Can I have one zigzag please?"],"start":[97.28020462803266,2.780678646341406],"alternative":"Can I have one diamond please?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I'd like you to paint the zigzag."],"start":[69.46913238013364,123.28828649530509],"alternative":"I'd like you to paint the arc."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Draw only the zigzag."],"start":[76.46471330377476,56.51741090834449],"alternative":"Draw only the diamond."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Make the zigzag on the page."],"start":[51.73240146717906,115.71491838054844],"alternative":"Make the heart on the page."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Could you make the zigzag for me?"],"start":[60.67964202816788,66.81528636967727],"alternative":"Could you make the triangle for me?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Please sketch the zigzag now."],"start":[107.30579215464233,95.70448633384716],"alternative":"Please sketch the heart now."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Will you draw the zigzag on paper?"],"start":[111.33234983763391,104.70037759477042],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I would like to see you draw the zigzag."],"start":[116.39441207717945,18.360218979794315],"alternative":"I would like to see you draw the ring."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Can I have one zigzag please?"],"start":[110.76873193460264,1.9742888651202524],"alternative":"Can I have one corner please?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I'd like you to paint the zigzag."],"start":[26.441449936580103,73.16840558247083],"alternative":"I'd like you to paint the corner."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Draw only the zigzag."],"start":[13.168249160762112,12.806945580319187],"alternative":"Draw only the ring."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Make the zigzag on the page."],"start":[104.67655596160222,20.374177365295573],"alternative":"Make the triangle on the page."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Could you make the zigzag for me?"],"start":[93.32932024580528,40.75037466549214],"alternative":"Could you make the line for me?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Please sketch the zigzag now."],"start":[37.48273763133735,62.01974426007548],"alternative":"Please sketch the arc now."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Will you draw the zigzag on paper?"],"start":[37.60437339747602,47.36505883352108],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I would like to see you draw the zigzag."],"start":[104.17618633543474,121.42782952802425],"alternative":"I would like to see you draw the diamond."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Can I have one zigzag please?"],"start":[122.346165587163,7.1688386376100945],"alternative":"Can I have one triangle please?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I'd like you to paint the zigzag."],"start":[100.13100967714819,0.8871487492016024],"alternative":"I'd like you to paint the corner."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Draw only the zigzag."],"start":[120.70702876566928,99.31317767504179],"alternative":"Draw only the star."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Make the zigzag on the page."],"start":[60.66415306252553,95.05266257331041],"alternative":"Make the heart on the page."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Could you make the zigzag for me?"],"start":[106.37168125104718,74.96034381926847],"alternative":"Could you make the square for me?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Please sketch the zigzag now."],"start":[52.57274778481284,5.808874719658977],"alternative":"Please sketch the triangle now."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Will you draw the zigzag on paper?"],"start":[5.081802588934254,82.24132304453107],"alternative":"Will you draw the arc on paper?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I would like to see you draw the zigzag."],"start":[108.70683161916878,61.748834208318264],"alternative":"I would like to see you draw the triangle."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Can I have one zigzag please?"],"start":[61.17569423908652,48.19579624152922],"alternative":"Can I have one corner please?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I'd like you to paint the zigzag."],"start":[6.288858751323692,24.364593081975922],"alternative":"I'd like you to paint the square."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Draw only the zigzag."],"start":[31.68386088307087,80.49717671001972],"alternative":"Draw only the heart."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Make the zigzag on the page."],"start":[51.927032375770715,7.66904309877714],"alternative":"Make the corner on the page."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Could you make the zigzag for me?"],"start":[109.57947285461641,31.030121928746436],"alternative":"Could you make the line for me?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Please sketch the zigzag now."],"start":[65.03521912871967,75.68856273158728],"alternative":"Please sketch the diamond now."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Will you draw the zigzag on paper?"],"start":[86.18862766214643,101.59888248099375],"alternative":"Will you draw the arc on paper?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I would like to see you draw the zigzag."],"start":[35.100858160923416,7.754696323468597],"alternative":"I would like to see you draw the square."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Can I have one zigzag please?"],"start":[49.114292303858456,6.3467068648930605],"alternative":"Can I have one corner please?"}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["I'd like you to paint the zigzag."],"start":[107.25835342671051,110.99877723284516],"alternative":"I'd like you to paint the arc."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Draw only the zigzag."],"start":[86.37565516233697,80.02959128842387],"alternative":"Draw only the line."}
+{"goal":"zigzag","i":6,"j":-1,"r":0,"lines":["Make the zigzag on the page."],"start":[8.806890630255777,0.20455427070290377],"alternative":"Make the heart on the page."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Could you make the star for me?"],"start":[15.751309810921086,63.91271822982695],"alternative":"Could you make the square for me?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Please sketch the star now."],"start":[117.7515285319379,23.342998349290244],"alternative":"Please sketch the diamond now."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Will you draw the star on paper?"],"start":[6.626639272028389,36.14224502638937],"alternative":"Will you draw the ring on paper?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I would like to see you draw the star."],"start":[86.84611179952122,49.85831241767996],"alternative":"I would like to see you draw the ring."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Can I have one star please?"],"start":[26.953224598134184,22.818627342217475],"alternative":"Can I have one triangle please?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I'd like you to paint the star."],"start":[89.42660941669628,91.22621955686553],"alternative":"I'd like you to paint the arc."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Draw only the star."],"start":[56.5009918550096,69.05901564966305],"alternative":"Draw only the line."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Make the star on the page."],"start":[31.084367542613506,56.355236511715226],"alternative":"Make the arc on the page."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Could you make the star for me?"],"start":[75.47684740947186,79.17245272053951],"alternative":"Could you make the corner for me?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Please sketch the star now."],"start":[106.74072616337853,8.750023489699306],"alternative":"Please sketch the line now."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Will you draw the star on paper?"],"start":[96.55467058542884,77.82901774325289],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I would like to see you draw the star."],"start":[54.01825621454328,27.022541912207878],"alternative":"I would like to see you draw the corner."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Can I have one star please?"],"start":[70.90029410042361,109.04896139611336],"alternative":"Can I have one corner please?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I'd like you to paint the star."],"start":[98.81623909069596,75.28235310179751],"alternative":"I'd like you to paint the corner."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Draw only the star."],"start":[80.83567274381298,113.08587459402825],"alternative":"Draw only the ring."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Make the star on the page."],"start":[119.9728148489016,86.75374148144923],"alternative":"Make the heart on the page."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Could you make the star for me?"],"start":[4.44325037738496,26.766156943735293],"alternative":"Could you make the diamond for me?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Please sketch the star now."],"start":[68.62311479394982,66.8662251407441],"alternative":"Please sketch the square now."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Will you draw the star on paper?"],"start":[19.36413930098124,102.9413332745931],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I would like to see you draw the star."],"start":[18.034547108162563,121.59325025822264],"alternative":"I would like to see you draw the ring."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Can I have one star please?"],"start":[77.61080299041087,116.18145322284371],"alternative":"Can I have one triangle please?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I'd like you to paint the star."],"start":[116.8494118369264,101.46666944384015],"alternative":"I'd like you to paint the arc."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Draw only the star."],"start":[121.94166732154326,7.004483953060993],"alternative":"Draw only the diamond."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Make the star on the page."],"start":[56.82912760933808,30.111236923602128],"alternative":"Make the line on the page."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Could you make the star for me?"],"start":[51.31441758514687,1.1768505359366195],"alternative":"Could you make the line for me?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Please sketch the star now."],"start":[120.53132100080752,14.028530331875574],"alternative":"Please sketch the square now."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Will you draw the star on paper?"],"start":[41.541605636982126,50.46995333523204],"alternative":"Will you draw the heart on paper?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I would like to see you draw the star."],"start":[107.76942119018241,10.425519281057737],"alternative":"I would like to see you draw the line."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Can I have one star please?"],"start":[24.040984761337743,53.11027764804407],"alternative":"Can I have one heart please?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I'd like you to paint the star."],"start":[54.85689157482184,114.67728446436502],"alternative":"I'd like you to paint the ring."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Draw only the star."],"start":[110.37918352913435,98.00538135274665],"alternative":"Draw only the zigzag."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Make the star on the page."],"start":[106.05269369618613,68.66212016113171],"alternative":"Make the diamond on the page."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Could you make the star for me?"],"start":[85.38004715920434,87.96327211480258],"alternative":"Could you make the zigzag for me?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Please sketch the star now."],"start":[1.8128854194987136,25.780128556675578],"alternative":"Please sketch the arc now."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Will you draw the star on paper?"],"start":[14.911175664692191,125.16944929214621],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I would like to see you draw the star."],"start":[50.56444623298564,13.293418137506393],"alternative":"I would like to see you draw the ring."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Can I have one star please?"],"start":[65.96277536361657,45.49911211393527],"alternative":"Can I have one line please?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I'd like you to paint the star."],"start":[14.561525395503347,95.27692865538835],"alternative":"I'd like you to paint the square."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Draw only the star."],"start":[1.0716863706666007,21.853971879381774],"alternative":"Draw only the arc."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Make the star on the page."],"start":[56.86372066804029,67.32834100685362],"alternative":"Make the line on the page."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Could you make the star for me?"],"start":[38.0125972655984,102.0788457165091],"alternative":"Could you make the square for me?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Please sketch the star now."],"start":[40.111489429300626,72.84055845011355],"alternative":"Please sketch the zigzag now."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Will you draw the star on paper?"],"start":[106.36634922954715,21.87198784015735],"alternative":"Will you draw the heart on paper?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I would like to see you draw the star."],"start":[117.60014398669088,88.27527469504979],"alternative":"I would like to see you draw the corner."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Can I have one star please?"],"start":[96.77179891998423,70.06452638976013],"alternative":"Can I have one square please?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I'd like you to paint the star."],"start":[18.44953100791708,79.24124860193216],"alternative":"I'd like you to paint the diamond."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Draw only the star."],"start":[120.65250987505523,71.38290703605291],"alternative":"Draw only the diamond."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Make the star on the page."],"start":[23.893548417592974,1.1871355387191584],"alternative":"Make the corner on the page."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Could you make the star for me?"],"start":[64.95484211402429,44.16702441057845],"alternative":"Could you make the ring for me?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Please sketch the star now."],"start":[72.92705714742445,10.709968765648071],"alternative":"Please sketch the heart now."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Will you draw the star on paper?"],"start":[14.774975423339479,91.2646860003623],"alternative":"Will you draw the line on paper?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I would like to see you draw the star."],"start":[32.954696327838334,14.854819734904847],"alternative":"I would like to see you draw the triangle."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Can I have one star please?"],"start":[75.57350838467175,27.452863721304155],"alternative":"Can I have one arc please?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I'd like you to paint the star."],"start":[24.80678552983062,31.771095872199417],"alternative":"I'd like you to paint the square."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Draw only the star."],"start":[95.53826205547607,114.28421941608599],"alternative":"Draw only the diamond."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Make the star on the page."],"start":[52.254104299345315,113.06212005232571],"alternative":"Make the corner on the page."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Could you make the star for me?"],"start":[84.62897307661302,16.620073833990123],"alternative":"Could you make the arc for me?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Please sketch the star now."],"start":[126.74338145180278,73.16633991097437],"alternative":"Please sketch the zigzag now."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Will you draw the star on paper?"],"start":[30.71317101226996,64.35456839017114],"alternative":"Will you draw the diamond on paper?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I would like to see you draw the star."],"start":[50.86333724529059,71.49065284249268],"alternative":"I would like to see you draw the diamond."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Can I have one star please?"],"start":[18.22630456190878,75.07609081037867],"alternative":"Can I have one arc please?"}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["I'd like you to paint the star."],"start":[104.86043019283794,76.21235695285061],"alternative":"I'd like you to paint the ring."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Draw only the star."],"start":[94.44006349931186,62.559485425392836],"alternative":"Draw only the diamond."}
+{"goal":"star","i":7,"j":-1,"r":0,"lines":["Make the star on the page."],"start":[90.5581590909595,106.77579126058126],"alternative":"Make the arc on the page."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Could you make the heart for me?"],"start":[89.52901468268186,97.91339414942675],"alternative":"Could you make the line for me?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Please sketch the heart now."],"start":[7.31844065541624,104.17164972491373],"alternative":"Please sketch the star now."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Will you draw the heart on paper?"],"start":[97.87017129647826,16.091363031628706],"alternative":"Will you draw the star on paper?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I would like to see you draw the heart."],"start":[67.57083611036866,46.95324075896109],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Can I have one heart please?"],"start":[52.720927128523726,23.92474618559845],"alternative":"Can I have one ring please?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I'd like you to paint the heart."],"start":[115.98799317994822,122.22914191189103],"alternative":"I'd like you to paint the star."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Draw only the heart."],"start":[71.68888828636936,9.116457699109523],"alternative":"Draw only the arc."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Make the heart on the page."],"start":[32.87760061569219,14.90167564492922],"alternative":"Make the corner on the page."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Could you make the heart for me?"],"start":[96.25804190326107,11.074859754586592],"alternative":"Could you make the zigzag for me?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Please sketch the heart now."],"start":[122.58815381202882,41.789266718346404],"alternative":"Please sketch the ring now."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Will you draw the heart on paper?"],"start":[72.42212633005732,33.68587293114551],"alternative":"Will you draw the diamond on paper?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I would like to see you draw the heart."],"start":[87.02307092382063,56.41855164069645],"alternative":"I would like to see you draw the diamond."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Can I have one heart please?"],"start":[21.151322214701622,53.36897065858336],"alternative":"Can I have one triangle please?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I'd like you to paint the heart."],"start":[114.95534581675956,74.54469945769198],"alternative":"I'd like you to paint the triangle."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Draw only the heart."],"start":[107.21398191774972,31.3916088468567],"alternative":"Draw only the ring."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Make the heart on the page."],"start":[106.31150267252426,77.70363974069429],"alternative":"Make the diamond on the page."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Could you make the heart for me?"],"start":[69.66618308142938,58.80356705244688],"alternative":"Could you make the line for me?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Please sketch the heart now."],"start":[117.93808878008738,94.09850580093787],"alternative":"Please sketch the star now."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Will you draw the heart on paper?"],"start":[73.4659145533672,67.0609908158154],"alternative":"Will you draw the arc on paper?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I would like to see you draw the heart."],"start":[34.03153364926322,18.14494342460264],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Can I have one heart please?"],"start":[108.9022455094757,77.44368372458649],"alternative":"Can I have one line please?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I'd like you to paint the heart."],"start":[79.63459586588107,7.493289163564116],"alternative":"I'd like you to paint the triangle."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Draw only the heart."],"start":[62.60087733492063,94.94177803539623],"alternative":"Draw only the ring."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Make the heart on the page."],"start":[78.9565663216084,1.4031988312653518],"alternative":"Make the corner on the page."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Could you make the heart for me?"],"start":[65.61485274003388,3.820522497414713],"alternative":"Could you make the corner for me?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Please sketch the heart now."],"start":[37.61590237705741,21.24317973190746],"alternative":"Please sketch the corner now."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Will you draw the heart on paper?"],"start":[23.3586060094547,8.969541206113274],"alternative":"Will you draw the zigzag on paper?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I would like to see you draw the heart."],"start":[43.24907031875884,36.75892298295472],"alternative":"I would like to see you draw the diamond."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Can I have one heart please?"],"start":[42.11119240460332,20.877730993809088],"alternative":"Can I have one square please?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I'd like you to paint the heart."],"start":[44.841203107731715,111.92413944205288],"alternative":"I'd like you to paint the corner."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Draw only the heart."],"start":[88.26991574388009,96.9763736091261],"alternative":"Draw only the zigzag."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Make the heart on the page."],"start":[30.405277953661894,70.69878979421007],"alternative":"Make the ring on the page."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Could you make the heart for me?"],"start":[117.98604203967726,25.431019911274447],"alternative":"Could you make the diamond for me?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Please sketch the heart now."],"start":[59.1432243025703,89.76197918023844],"alternative":"Please sketch the triangle now."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Will you draw the heart on paper?"],"start":[118.51264686927969,7.997516049407128],"alternative":"Will you draw the arc on paper?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I would like to see you draw the heart."],"start":[69.60835817401038,46.45014616164491],"alternative":"I would like to see you draw the arc."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Can I have one heart please?"],"start":[38.64359619820806,49.99530357484989],"alternative":"Can I have one arc please?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I'd like you to paint the heart."],"start":[6.323094128182387,1.6229005955969502],"alternative":"I'd like you to paint the triangle."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Draw only the heart."],"start":[93.30086121838809,24.022377258328994],"alternative":"Draw only the zigzag."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Make the heart on the page."],"start":[76.14310685561986,76.60931934745547],"alternative":"Make the star on the page."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Could you make the heart for me?"],"start":[117.33823793544413,118.82662687389833],"alternative":"Could you make the corner for me?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Please sketch the heart now."],"start":[124.76434593712608,19.342563088511852],"alternative":"Please sketch the zigzag now."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Will you draw the heart on paper?"],"start":[2.341192306473041,66.48835240946455],"alternative":"Will you draw the corner on paper?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I would like to see you draw the heart."],"start":[67.87803022485875,110.62311674675254],"alternative":"I would like to see you draw the square."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Can I have one heart please?"],"start":[26.751052518503933,116.2379359470407],"alternative":"Can I have one ring please?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I'd like you to paint the heart."],"start":[1.1135329274146595,113.3440957780573],"alternative":"I'd like you to paint the triangle."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Draw only the heart."],"start":[54.01973715847298,100.99308762694687],"alternative":"Draw only the triangle."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Make the heart on the page."],"start":[105.98313075305077,63.91066642410266],"alternative":"Make the square on the page."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Could you make the heart for me?"],"start":[3.997346967584826,88.99293398543254],"alternative":"Could you make the zigzag for me?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Please sketch the heart now."],"start":[10.344390073696124,71.26187783793517],"alternative":"Please sketch the line now."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Will you draw the heart on paper?"],"start":[122.3526544185131,7.972767942282767],"alternative":"Will you draw the ring on paper?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I would like to see you draw the heart."],"start":[23.144947390716727,53.42476063609402],"alternative":"I would like to see you draw the triangle."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Can I have one heart please?"],"start":[51.28251424056634,13.869111500170417],"alternative":"Can I have one zigzag please?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I'd like you to paint the heart."],"start":[111.11501034345078,7.082336730948945],"alternative":"I'd like you to paint the zigzag."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Draw only the heart."],"start":[23.166703590179356,27.7648765900526],"alternative":"Draw only the diamond."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Make the heart on the page."],"start":[81.00896386836962,28.10045232910057],"alternative":"Make the diamond on the page."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Could you make the heart for me?"],"start":[102.60766242378592,19.409737948539224],"alternative":"Could you make the ring for me?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Please sketch the heart now."],"start":[90.62763176672193,92.10863204147722],"alternative":"Please sketch the star now."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Will you draw the heart on paper?"],"start":[115.74030934387258,29.268999469337693],"alternative":"Will you draw the corner on paper?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I would like to see you draw the heart."],"start":[115.98037530711828,108.91810522689966],"alternative":"I would like to see you draw the square."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Can I have one heart please?"],"start":[12.684209733887199,38.895828690332145],"alternative":"Can I have one triangle please?"}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["I'd like you to paint the heart."],"start":[97.98784940222076,96.23019097723332],"alternative":"I'd like you to paint the star."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Draw only the heart."],"start":[62.546349773398724,73.62996737817572],"alternative":"Draw only the triangle."}
+{"goal":"heart","i":8,"j":-1,"r":0,"lines":["Make the heart on the page."],"start":[40.309480813615885,84.10018244868901],"alternative":"Make the star on the page."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Could you make the diamond for me?"],"start":[71.28133671910113,114.38629728703273],"alternative":"Could you make the ring for me?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Please sketch the diamond now."],"start":[77.0971337845915,122.92966761551344],"alternative":"Please sketch the arc now."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Will you draw the diamond on paper?"],"start":[40.353038159018176,85.77341919598572],"alternative":"Will you draw the ring on paper?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I would like to see you draw the diamond."],"start":[1.9574658530057705,25.91779370903876],"alternative":"I would like to see you draw the square."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Can I have one diamond please?"],"start":[65.86283471723459,116.61991528387786],"alternative":"Can I have one ring please?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I'd like you to paint the diamond."],"start":[121.35472861551281,104.34552550593969],"alternative":"I'd like you to paint the star."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Draw only the diamond."],"start":[67.86792598011509,86.39311099552772],"alternative":"Draw only the star."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Make the diamond on the page."],"start":[42.87573898510862,80.81806795102855],"alternative":"Make the line on the page."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Could you make the diamond for me?"],"start":[40.68864967413987,118.36062922438899],"alternative":"Could you make the square for me?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Please sketch the diamond now."],"start":[69.88453220810888,65.72450502518083],"alternative":"Please sketch the corner now."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Will you draw the diamond on paper?"],"start":[61.75581568253623,88.69677608642587],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I would like to see you draw the diamond."],"start":[34.76218716850472,88.00755033243904],"alternative":"I would like to see you draw the triangle."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Can I have one diamond please?"],"start":[2.542808713814365,65.09878575184656],"alternative":"Can I have one arc please?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I'd like you to paint the diamond."],"start":[27.43559485841076,36.099991364618205],"alternative":"I'd like you to paint the star."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Draw only the diamond."],"start":[89.55472130279891,27.133403691556754],"alternative":"Draw only the square."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Make the diamond on the page."],"start":[32.35929788955479,114.64367483213793],"alternative":"Make the star on the page."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Could you make the diamond for me?"],"start":[2.11758867218198,56.29282620194487],"alternative":"Could you make the square for me?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Please sketch the diamond now."],"start":[32.78451430501566,106.53780456874325],"alternative":"Please sketch the corner now."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Will you draw the diamond on paper?"],"start":[78.17924357039898,99.16668808642827],"alternative":"Will you draw the triangle on paper?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I would like to see you draw the diamond."],"start":[19.270927411772693,61.415688378751554],"alternative":"I would like to see you draw the line."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Can I have one diamond please?"],"start":[63.640409213521636,105.9704309493458],"alternative":"Can I have one zigzag please?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I'd like you to paint the diamond."],"start":[110.13287965136244,72.73827294986431],"alternative":"I'd like you to paint the arc."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Draw only the diamond."],"start":[21.39517490259171,119.87167504886303],"alternative":"Draw only the square."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Make the diamond on the page."],"start":[95.22729643369213,118.29349157570657],"alternative":"Make the square on the page."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Could you make the diamond for me?"],"start":[117.46724665566833,99.33491336953803],"alternative":"Could you make the arc for me?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Please sketch the diamond now."],"start":[80.02630538587692,66.68193293157242],"alternative":"Please sketch the square now."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Will you draw the diamond on paper?"],"start":[117.87252562290546,32.65054739327312],"alternative":"Will you draw the star on paper?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I would like to see you draw the diamond."],"start":[29.950943035806247,67.43808942485568],"alternative":"I would like to see you draw the star."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Can I have one diamond please?"],"start":[122.39791661766166,117.68446900216532],"alternative":"Can I have one line please?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I'd like you to paint the diamond."],"start":[114.90167176934702,53.970182182196204],"alternative":"I'd like you to paint the zigzag."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Draw only the diamond."],"start":[11.703559800514205,72.49976187153959],"alternative":"Draw only the heart."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Make the diamond on the page."],"start":[124.7109637621756,35.68326952271632],"alternative":"Make the square on the page."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Could you make the diamond for me?"],"start":[8.73418015205627,119.23841561551752],"alternative":"Could you make the zigzag for me?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Please sketch the diamond now."],"start":[47.53392359639294,117.20516502569548],"alternative":"Please sketch the ring now."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Will you draw the diamond on paper?"],"start":[24.858509236035683,46.22980455176356],"alternative":"Will you draw the heart on paper?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I would like to see you draw the diamond."],"start":[108.27723937057087,106.93401226575165],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Can I have one diamond please?"],"start":[119.88029796672406,49.07938380878487],"alternative":"Can I have one corner please?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I'd like you to paint the diamond."],"start":[51.67317746743535,109.35055973636375],"alternative":"I'd like you to paint the arc."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Draw only the diamond."],"start":[28.810016707089122,76.64167456186603],"alternative":"Draw only the corner."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Make the diamond on the page."],"start":[49.25032710770897,75.30775323184595],"alternative":"Make the ring on the page."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Could you make the diamond for me?"],"start":[65.9978665768292,15.17971557388664],"alternative":"Could you make the arc for me?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Please sketch the diamond now."],"start":[92.47967450419857,117.7283613465386],"alternative":"Please sketch the ring now."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Will you draw the diamond on paper?"],"start":[126.46369679971437,94.1042565401163],"alternative":"Will you draw the star on paper?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I would like to see you draw the diamond."],"start":[88.89731816218696,71.2610755782529],"alternative":"I would like to see you draw the zigzag."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Can I have one diamond please?"],"start":[126.71021590546214,14.948880942288055],"alternative":"Can I have one star please?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I'd like you to paint the diamond."],"start":[6.12771044408394,57.83410679320713],"alternative":"I'd like you to paint the heart."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Draw only the diamond."],"start":[111.98125751171409,104.9308179567015],"alternative":"Draw only the arc."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Make the diamond on the page."],"start":[24.788062435568555,90.3658088564126],"alternative":"Make the line on the page."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Could you make the diamond for me?"],"start":[2.1004637837481654,77.09456414937023],"alternative":"Could you make the corner for me?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Please sketch the diamond now."],"start":[93.72718500849354,93.23382072878792],"alternative":"Please sketch the zigzag now."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Will you draw the diamond on paper?"],"start":[122.80440172833286,74.0076801725556],"alternative":"Will you draw the heart on paper?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I would like to see you draw the diamond."],"start":[97.86299249742434,8.523776496451058],"alternative":"I would like to see you draw the line."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Can I have one diamond please?"],"start":[52.51607801583473,32.153051017625685],"alternative":"Can I have one arc please?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I'd like you to paint the diamond."],"start":[26.905072933275054,53.44548504678656],"alternative":"I'd like you to paint the corner."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Draw only the diamond."],"start":[8.4076911597134,27.214813469556876],"alternative":"Draw only the square."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Make the diamond on the page."],"start":[99.53325944992262,123.28452987886936],"alternative":"Make the triangle on the page."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Could you make the diamond for me?"],"start":[112.00900514345936,10.561367160971605],"alternative":"Could you make the square for me?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Please sketch the diamond now."],"start":[28.587503158016652,51.680032852835524],"alternative":"Please sketch the triangle now."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Will you draw the diamond on paper?"],"start":[54.83363054248008,32.78469716517276],"alternative":"Will you draw the heart on paper?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I would like to see you draw the diamond."],"start":[53.832417558627085,112.51743281670811],"alternative":"I would like to see you draw the square."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Can I have one diamond please?"],"start":[31.996826722603817,0.9565863817931294],"alternative":"Can I have one arc please?"}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["I'd like you to paint the diamond."],"start":[126.5875910455949,104.1346568922869],"alternative":"I'd like you to paint the star."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Draw only the diamond."],"start":[101.94223868129096,66.73630096342328],"alternative":"Draw only the star."}
+{"goal":"diamond","i":9,"j":-1,"r":0,"lines":["Make the diamond on the page."],"start":[76.55912848810966,70.20488223425657],"alternative":"Make the corner on the page."}

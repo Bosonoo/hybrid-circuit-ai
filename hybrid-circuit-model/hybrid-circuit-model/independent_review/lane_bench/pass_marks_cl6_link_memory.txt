@@ -127,3 +127,43 @@ the wait: each carries on from its saved place (circuit_v1_long.py, selftest 4).
 One rule added before any marked run, for v1's revision: if H1 passes, the revision's network is CFH; but if F1
 passes too and CF's mean is within 2 points of CFH's or above it, it is CF, which has fewer parts.
 Everything else stands: the arms, the seeds, the practice, the marks, and no declared revision.
+
+NOTE 2 (5:54 pm Sydney time, 06:54 UTC, 15 December): THE RESULT. EVERY MARK PASSES
+v1's three runs were stopped at their saved places at 06:03:55 UTC (update 4,000). The six marked runs ran side by
+side on the second machine's card from 06:04:25 to 06:50:25 UTC, 0.43 to 0.45 s an update each. I read the digest
+through the browser at 06:52 UTC (sha256 d208b84d844d4a3956819eb10a11897325239a0b8947d9db1e2b30d5d75613d9) and
+worked the marks out again from its figures.
+Questions about things told, fresh sessions, from rest, seeds 1, 2, 3 (CL3's C and CH beside them):
+                 told                           11 turns or more           sessions of 30-48 turns   bits a character
+  C     56.14  55.85  53.95  mean 55.31    25.00  26.67  21.11      41.63  41.18  40.52      0.1645  0.1693  0.1683
+  CF    78.04  76.67  83.77  mean 79.49    51.67  46.67  63.89      64.87  63.19  71.87      0.1526  0.1558  0.1534
+  CH    61.53  58.77  59.90  mean 60.07    28.89  31.67  26.11      47.95  44.81  45.63      0.1592  0.1625  0.1590
+  CFH   77.38  72.50  77.42  mean 75.77    55.56  48.33  57.22      64.62  59.51  64.27      0.1538  0.1558  0.1533
+  V0  PASSES for both arms (from rest and carried on agree within 0.09 points).
+  F1  PASSES: CF is above C by 21.90, 20.82 and 29.82 points (mark 5).
+  F2  PASSES: at 11 turns or more by 26.67, 20.00 and 42.78 (mark 10).
+  F3  PASSES: with the links wiped at every line end CF answers 0.00% of these questions on every seed.
+  F4  PASSES: CF's bits a character are below C's on every seed.
+  H1  PASSES: CFH is above CH by 15.85, 13.73 and 17.52 points.
+  H2  PASSES: at 11 turns or more by 26.67, 16.66 and 31.11.
+  H3  PASSES: wiped, CFH answers 0.00% on every seed.
+  H4  PASSES: CFH's bits a character are below CH's on every seed.
+My chances were F1 45%, F2 30%, F3 50%, F4 80%, H1 30%, H2 20%, H3 45%, H4 80%, and my guessed means CF 61 and CFH 64.
+They came out 79.49 and 75.77. I was far too low: the owner's idea is the largest gain any part has given this
+circuit, and it is the first arm to beat every seed of the GRU of its size (56.04, 68.62, 52.15).
+Beside the marks. By thread, CF: a name or a favourite thing 90.00, 81.37, 90.46; who is in which room 88.42,
+88.10, 89.20; the cups 70.97, 74.48, 76.95; counting 67.62, 63.11, 69.98; the light 67.76, 75.27, 91.62. What has
+to be looked up is nearly solved; what has to be worked out (a swap, a sum) gains less, as I expected. "I don't
+know." about things not told is 77.55, 79.70, 78.72 for CF and 84.72, 80.47, 85.06 for CFH, against about 84 for C:
+the bank offers an answer readily, and the line that says "never written" is not yet used well.
+The bank after practice: one key line takes about 80% of a head's activity and two lines hold 90%; a head writes
+with strength 0.40 to 0.69; about two thirds of the links have moved from rest after 512 characters.
+With the links wiped at every line end, or the bank cut, no question about a thing told is answered: the practised
+network keeps what it is told in the links and nowhere else.
+Memory cells and links together (CFH) are 3.73 points below links alone (CF) on the mean, with fewer cells for the
+same million numbers.
+WHAT IT DECIDES, by the rules above: rule 1 (H1 passes) and the rule added in NOTE 1 (F1 passes and CF's mean is
+above CFH's): v1's revision is the cascade with the links and without memory cells, CF. It is registered in
+pass_marks_v1_run2.txt before it runs.
+What this test does not show: anything at v1's size, on the text with drawing in it, or about the bank's size.
+The digest is copied into results/circuit_lang6/digest.txt with its sha256 when v1's run 2 has been started.

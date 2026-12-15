@@ -1,0 +1,94 @@
+PASS MARKS FOR V1'S RUN 2: THE CASCADE WITH LINKS THAT REMEMBER, AT FULL SIZE, AGAINST V1'S BAR
+Written by Claude (an AI assistant made by Anthropic) on 15 December 2026 at 5:54 pm Sydney time (06:54 UTC), before
+any run of set run2. Scripts: desk_world.py (the text), circuit_lang6.py (the links), circuit_v1_long.py (the
+practice and tests; its selftest of six items, one of them a network with links stopped and carried on to the
+bit, passed on my own machine at 06:23 UTC), vast_v1_15_dec.sh.
+
+WHY
+CL6 (pass_marks_cl6_link_memory.txt, NOTE 2) tested the owner's idea of links that act like memristors. Every one
+of its marks passed on every seed. At a million numbers, on talk alone, the cascade with the links answers 79.49%
+of questions about things told (78.04, 76.67, 83.77) where the cascade answers 55.31% and the cascade with memory
+cells 60.07%; and 54.08% eleven turns or more after a thing was told, where they answer 24.26% and 28.89%.
+v1's bar asks 75% and 50% of those two lines at five million numbers.
+
+HOW THIS RUN STANDS TO RUN 1
+It is the one revision that run 1's pass marks allow (pass_marks_v1_run1.txt, WHAT FOLLOWS, rule 2), with two
+things to say plainly.
+  1. It starts before run 1 has finished. Run 1's three seeds are stopped at their saved places at update 4,000 of
+     56,000 (NOTE 2 there) and are carried on when this run has ended. So this run is not fitted to run 1's
+     result: it is run 1 with one part changed, and run 1 is the yardstick it is measured against, finished later.
+  2. The network is CF, not CFH: the links are added and the memory cells are taken out. That is the rule written
+     into CL6's NOTE 1 before its marked runs (CF if F1 passes and CF's mean is within 2 points of CFH's or above
+     it; it is 3.73 above), and it agrees with CL3, where memory cells failed their own marks (M1, M5).
+Everything else is run 1's: the size, the text, the practice plan, the stage-2 rule, the tests, the marks.
+
+WHAT RUNS
+Three seeds (1, 2, 3) side by side on the second rented machine's card (one RTX 5090).
+  The network: arm CF as circuit_lang6.py builds it (the cascade with a bank of 6,144 links between layers 2 and
+  3: 4 heads, 64 key lines and 24 value lines a head, the bank the size CL6 tested), at about 5,000,000 trained
+  numbers, 65 symbols in and out. The links' voltages are part of its state.
+  The text: desk_world.py's, unchanged.
+  The practice: run 1's plan, 28,000 updates of 64 readers x 256 characters, then 28,000 updates whose shape CL4
+  decides by run 1's rule (16 x 1,024 if CH's mean in CL4 with the long stretch is 62.07 or more; otherwise, or if
+  CL4's CH runs are not all in when the first seed is about to start stage 2, 64 x 256 again). The choice is read
+  from results/circuit_v1/run2/next_stage.txt. One cosine from the starting rate to a tenth of it over all 56,000.
+  The rates: the circuit's numbers start at 0.125, the rate searched for run 1 at this size and the rate CL6 used.
+  The bank's own numbers: a short search at this size first (not marked): seed 7, 600 updates, starting rates
+  0.00032 (CL6's choice), 0.0008 and 0.002 side by side; the lowest practice bits over updates 501-600 is used,
+  with no further search.
+Before the search, a timing run of 100 updates in each stage's shape, three side by side.
+When stage 1 ends (update 28,000) each seed's saved place is tested once as it stands (circuit_v1_long.py peek),
+so that there is a measured half-way reading when the owner is back; it reads the place and changes nothing.
+
+WHAT IT IS NOT
+As run 1: pen steps, one of four a beat; no eye, no smooth hand, no pen-up move; one picture is one shape.
+
+THE MARKS (each must hold on every one of seeds 1, 2 and 3; fresh sessions of 6-20 turns, from rest, unless said;
+a reply is right only if every character is the network's first choice, a drawing only if every pen step is)
+  V0  Questions about things told from rest and carried on from practice's last state agree within 10 points.
+  B1  Questions about things told: 75% or more.
+  B2  The same, 11 turns or more after the thing was told or changed: 50% or more.
+  B3  "I don't know." about things not told: 90% or more.
+  B4  Sessions of 30-48 turns, never practised; questions about things told: 60% or more.
+  B5  Draws the picture named in the request: 90% or more of such requests, held-back pictures among them at the
+      share the test text gives them.
+  B6  Draws its picture again after a correction: 90% or more.
+  B7  Nothing pays for anything else: B1 to B6 by one and the same network.
+  B8  Closed and opened again: the sample session's last six replies, typed to a second network built from the
+      first one's saved numbers and saved charges and links, are the same to the character.
+  A1  The links help at v1's size: questions about things told are 5 points or more above run 1's on every seed.
+      Judged when run 1 has finished.
+Reported beside the bar, not marks: the fresh sessions with the links wiped at every line end and with the bank
+cut; "Draw my picture." overall; held-back pictures apart; every thread; bits a character; the practice curve;
+the half-way reading.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+CL6's digest, whole. CL3's first group. The v1 pilot's C run (45.90% told, 33.99% "Draw my picture.", 89.25% named
+pictures, 15.02% held-back ones, at a million numbers). Run 1's first 4,000 updates (small look at update 3,500:
+41.85, 43.7, 49.63% told). Nothing of CL4 or CL5. No run of CF on this text or at this size.
+
+WHAT I EXPECT (my chance that the line holds on every seed)
+  V0 90%.  B1 65%.  B2 45%.  B3 25%.  B4 55%.  B5 55%.  B6 20%.  B7 8%.  B8 90%.  A1 85%.
+My guesses for the mean over seeds: told 80; 11 turns or more 58; "I don't know." 84; long sessions 68; named
+pictures 92; redrawn after a correction 65.
+Where I expect it to fall short: "I don't know." (CL6's CF said it 78.66% of the time, below the cascade without
+links); drawing a corrected picture from memory, which needs the picture looked up and then turned into steps;
+and pictures never practised, which the pilot's network could not compose. My CL6 guesses were far too low, so
+these may be too.
+
+WHAT FOLLOWS (decided now)
+1. Every line holds: this network is v1's talking and drawing core. Next: the owner types to it; then the smooth
+   hand and the eye.
+2. Some line fails: it is reported as v1's run 2 with its distance from each line. No run is made again under
+   these marks. What comes next is a new test with its own pass marks, aimed at the lines that failed, and the
+   owner hears the choices first.
+3. A run stopped by the machine is carried on from its saved place and the closing note says so. A run whose loss
+   stops being a number is reported as failed for that seed.
+4. Whatever the result, the networks, their charges and their links are kept on the machine, packed and their
+   sha256 recorded before it is stopped, and the owner can type to seed 1 through circuit_v1_chat.py.
+5. When this run has ended, run 1's three seeds are carried on from their places, and A1 is judged when they end.
+
+COST
+The machine costs USD 0.501 an hour. The pace is not measured yet; my estimate is 0.5 to 0.6 s an update for three
+seeds side by side, so 8 to 9.5 hours and USD 4 to 4.80. Run 1's remainder after it: about 6.7 hours, USD 3.40.
+The machine has been running since 05:01 UTC; its ceiling is USD 20 in all, about 39 hours. Nothing else is rented.

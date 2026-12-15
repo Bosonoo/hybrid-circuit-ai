@@ -147,3 +147,11 @@ run it before this run's remainder, so that it is the first thing finished; this
 revision is measured against, finished after it. If neither passes, this run carries on at once.
 Under WHAT RUNS I wrote that the owner asked for results by 12:00 to 14:00 UTC. By then CL6's marked result will
 be in, and either this run or the revision will be well on; this run alone may not be finished.
+
+NOTE 3 (5:54 pm Sydney time, 06:54 UTC, 15 December): CL6 PASSED; THE REVISION RUNS FIRST AND THIS RUN IS CARRIED ON AFTER IT
+The three runs were stopped at 06:03:55 UTC, just after their saves at update 4,000 (06:03:34 to 06:03:37 UTC).
+CL6's marks all passed (pass_marks_cl6_link_memory.txt, NOTE 2). As NOTE 2 here said might happen, the one
+revision these marks allow is registered now, in pass_marks_v1_run2.txt, and runs before this run's remainder. It
+is this run with one part changed: the cascade with links that remember (CF) in place of the cascade with memory
+cells. When it has ended, this run's three seeds are started again with the same line and carry on from update
+4,000; nothing of this run is changed. Its closing note will give both runs side by side.

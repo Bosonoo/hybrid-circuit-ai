@@ -844,3 +844,8 @@ Use the published parent records from the same training run for the
 hash checks. Independently trained weights can differ by hardware and
 numeric kernels. When reproducing a training run, regenerate reports
 in a disposable copy, leaving the original public results intact.
+
+## A circuit that remembers a pulse
+
+[CA1](CASCADE.md) is a separate mechanism test. The notes cover the
+state equations, training and checks for memory in individual links.

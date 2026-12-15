@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CA1 — looking for an answer in the links    2026-12-15 04:17:11 UTC   status: training
+
+- [Equations, assumptions and reproduction](round2/CASCADE.md) · [trials](round2/cascade_test.py) · [scorer](round2/cascade_report.py). All training local. In S, clearing everything must prevent a correct pair for all models. In L, exchanging histories before the common first cue must have no effect. Checked both on untrained examples, as well as whole-state exchange on the fixed models and numerical parity under an explicit decomposition of the GRU currents.
+- Selection removes eight of 80 incoming contributions, six of 58 candidate contributions on G. Random comparison uses the same counts. G gates remain intact, so interpret the comparison within each architecture. Also follow an initially tiny change to voltage zero for 32 blank ticks. No decision from these checks until all nine final models are measured.
+
 ## CA1 — one tick of drive, then the same circuit in silence    2026-12-15 04:13:14 UTC    status: ready to fit
 
 - [Inputs](round2/cascade_data.py), [circuit](round2/cascade_model.py), [training](round2/cascade_fit.py) and [preflight](round2/cascade_check.py). No data or weights from v1. Three seeds. 7,200 batches of 96. Alternate full and split clues. One to three idle ticks between statements and before asking. For a split clue, zero to two idle ticks between halves. Train only on colour three ticks after the last pulse. AdamW .006 peak, 240 update warm-up, cosine to 6%, decay .001 and clip 1, all three conditions.

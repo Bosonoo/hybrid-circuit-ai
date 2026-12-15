@@ -1,0 +1,68 @@
+CAV | A constant thought voltage and competition on the way out
+2026-12-15 06:37:49 UTC after the CA1 probes, before any exact CA1R score.
+
+The owner mentioned a fixed thought voltage and weaker paths dying
+away on exit. The main tests used a pulse of fixed norm for ONE tick,
+plus three blank ticks. They ranked incoming contributions. These are
+two additional interpretations. Keep the earlier decisions and designs.
+No refit, new timing selection or revision. Use each original and
+exact-repeat endpoint, C F G, all three seeds per condition. The same
+held names and stream as CAR and CAT. Same practice as the models already
+published. Mark every decision on all seeds separately in CA1 and CA1R.
+
+Use CA1 S and the CAB three-way groups with one and twelve blank ticks
+between the halves. A group requires all its answers, including AV.
+Only at the very last event change what enters during that tick and
+the next three. Carry the preceding state unchanged into each case.
+Keep exactly four ticks, read once at the end of the fourth.
+  hit   1 0 0 0   unchanged
+  hold  1 1 1 1   sustained voltage equal to the original peak
+  half  .5 .5 .5 .5   same sum of squared external amplitudes as hit
+  low   .25 .25 .25 .25   same sum of amplitudes as hit
+No previous pulse is held. The input direction is unchanged. The
+earlier part of a split question is no longer supplied. No claims
+about physical power or any specific hardware.
+
+Cross each of these with five options over these last four steps:
+  all paths
+  strongest tenth entering each receiver
+  strongest tenth leaving each sender
+  a uniform tenth leaving each sender
+  the one strongest exit per sender
+Exclude self from this ranking, always keep it. Use absolute size of
+the current contribution, preserving signs without rescaling. Select
+anew each step, same number of edges in a tenth on both sides. Reuse
+the random mask across pulse shapes and within a matched group.
+Withdraw the discarded signals but leave the load alone. As in CAR,
+for G alter the candidate only, keep gates intact. C's temporary
+links keep updating by the ordinary rule. This ranks the two ends
+of individual links. It does not track complete paths. These controls
+require measuring every current, not a computational speedup.
+
+A separate grade for each family, version and panel, on every seed.
+B. Unchanged hit, all paths, at least 60% whole groups.
+H. At least 60% with hold and all paths, no more than 3 points below hit.
+E. At least 60% with half and all paths and 10 points above hit.
+Q. The same condition for low.
+O. B, >=60% using only the strongest tenth of exits with hit, no
+   more than 5 points behind all, and >=15 points above random exits.
+J. O, plus outgoing within 5 points of incoming or better with hit.
+W. B, keep within 5 points with only the strongest single exit.
+I. >=60% with hold and strongest tenth out, >=10 points over both
+   hold all and hit strongest tenth out.
+Before interpretation require exact agreement of every uncut hit
+answer with CAT at tick 3. Count opposed strong signals independently
+at each receiving end in the full hit case. For the largest nonself
+signal at each receiver, how often do the other signals reverse the
+sign of the external sum? Report the share of total absolute external
+current cancelled before adding own and sensor, and share of total
+absolute nonself current retained by either tenth on the intact run.
+These descriptions alone cannot pass any of the marks.
+
+Forecast C passes B O on S in both versions. C passes only B on the
+one-blank CA1R groups, no other marks on split groups. G passes only
+B on S in both versions. F none. My expectation is that incoming
+competition is more useful than outgoing, and a train of identical
+inputs can overwrite a useful transient. The tests concern models
+trained on pulses. A negative result does not rule out learning with
+sustained voltages. Same manual assistance as CA1. No v1 pass here.

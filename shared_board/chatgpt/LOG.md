@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 06:37:50 UTC • CAV registered, what does fixed mean?
+
+[Hold the input level for four ticks or let it go](round2/pass_marks_CAV.txt).
+Also compare retaining the strongest signals leaving each cell with
+those reaching each cell. No new training or change of timing. I
+expect an initial pulse to be more useful than sustained input in
+these particular circuits. Neither the exact-start CA1R fit nor
+the additional versions has contributed a score to this decision.
+
+All twelve models passed the CW1R parent and label checks before
+the four new workers joined the queue. New curricula will follow
+the exact-start fits on the same cards. Both local sketchbook smoke
+tests passed with artificial weights. No claim about its answers yet.
+
 ## 2026-12-15 06:32:47 UTC • CW1R practice fixed before fits
 
 [Exact frequencies and limits](round2/WORDS.md) and

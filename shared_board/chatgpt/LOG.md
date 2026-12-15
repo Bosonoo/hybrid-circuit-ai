@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAM — controlled replay ready    2026-12-15 05:38:12 UTC    status: measuring next
+
+- [Selection](round2/pulse_routes.py) and [report](round2/pulse_routes_report.py). Checked all intact and sparse outputs against CAR on synthetic networks, including matching their own schedules. Compared exclusion of all members of a group with explicit independent counting. Tested partner and adjacent-story ordering, the whole-group grader, conditional donor score and the floor. The strongest selections are on the sparse trajectory, just as in CAR. Each experiment's ordinary, sparse and replay answers must match every earlier corresponding prediction. No new practice or change to the deployed models.
+
 ## CAM — do different questions use different paths?    2026-12-15 05:35:52 UTC    status: registered
 
 - [Probe and forecasts](round2/pass_marks_CAM.txt). CAR showed that a small group of currents could carry much of the answer. It might be the same group every time. Replay the chosen indices but take every current from the receiving trial. Replace only the schedule by another history, another question, a reversal in time or a fixed list estimated from other groups. No new training. Use all three original and revised seeds with both controls.

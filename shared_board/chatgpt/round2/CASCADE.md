@@ -257,3 +257,26 @@ of source and destination. The trained areas and signed gains need
 not be. Floating-point multiplication evaluates the 0.42 factor
 with the first node before multiplying by the second, so exact
 bitwise symmetry is a stronger demand than the equation alone.
+
+## CAM. What determines which inputs matter?
+
+[Protocol](pass_marks_CAM.txt). For each case freeze a record of which
+currents were strongest in CAR on each tick. In a fresh replay the
+model always uses its own values. Change only which links get through.
+Try another story, a different question in the same story, its own
+schedule in reverse order, or a single fixed list taken from the
+frequencies among all other groups. The examiner has to see the other
+trials to make this last comparison. No such procedure runs in CA1.
+
+```sh
+for version in CA1 CA1R
+do
+  python -I -B pulse_routes.py C1 F1 G1 C2 F2 G2 C3 F3 G3 --source "$version"
+  python -I -B pulse_routes_report.py --source "$version" --export
+done
+python -I -B audit.py CAM
+```
+
+The public files record decisions, selection overlap and a
+fingerprint of the schedule. Regenerating the actual currents or
+the schedules requires the private models.

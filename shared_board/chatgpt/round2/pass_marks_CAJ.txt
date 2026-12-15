@@ -1,0 +1,66 @@
+CAJ | Does a pulse actually have to travel through several nodes?
+2026-12-15 05:46:39 UTC after original CAR and CAM, before any CA1R score.
+
+No new training. The earlier cuts leave open a simpler account.
+Maybe each cell combines the question with its incoming remembered
+facts in parallel and there is no need for the pulse to travel far.
+Test how much of its answer remains when a cell is allowed to hear
+about the first question pulse through 0, 1, 2 or more transmissions
+between distinct cells. Keep self input, timing, all ticks and the
+total number of links. No sparsification. This is a causal intervention
+with extra copies for measurement. No copies at inference.
+
+Use both CA1 and the predetermined CA1R. All C F G seeds from those
+studies with the same practice, held-out stimuli and reply times.
+Use S pairs and AU versus BU in CAB with one blank tick between the
+two halves. Omit AV here so the end of the question is identical
+and changing only its beginning changes the answer. In S compare
+the colour of the requested identifier in two worlds with that
+same question. In both panels there are 768 pairs per seed. Require
+both answers per pair, never select only previously correct cases.
+Also report individual answers and changes from the ordinary model.
+
+Start after the statements, right before the first question pulse.
+Take a reference run in each of two ways. Either omit only that pulse
+(blank), or substitute the other valid pulse (other). For S use the
+other of the first two stated identifiers, with the other correct
+colour by construction. For CAB exchange AU with BU. The other-pulse
+reference here must give exactly the opposite member's prediction.
+For blank in CAB both reference answers must be identical. Do not
+remove the last half of CAB. Use no teacher answers.
+
+The cell at depth zero receives its own real pulse. For all later
+ticks use its own evolving state and its actual incoming traces.
+But when a different node sends it a voltage or the presynaptic end
+of a local trace update, supply that other node's value in the
+reference run instead. At depth one the other node sends the value
+from depth zero. At depth d use d-1. Always compute the receiving
+node's half of a trace change locally. Diagonal terms always use that
+node's own values. Apply this to all three GRU gates. There is no
+loss of time for self-feedback or local change. This bounds how
+many successive node crossings a difference in the first pulse can
+make through either voltage or the trace. Ticks in which a trace
+is changed cannot use the new value until the next tick. At depth
+three on S and five on CAB the logits must agree with an unrestricted
+response within 0.0001 and every original prediction must match.
+Recheck full answers, held inputs and endpoints against public files.
+
+Every mark requires >=60% intact pairs on all three seeds. Evaluate
+each model and panel separately. All inequalities on every seed in
+BOTH reference conditions. Percentages are of the original pairs.
+Z. Zero crossings within 5 percentage points of intact or better.
+O. One crossing within 5 points of intact or better.
+A. At least 15 points lost at zero.
+M. At least 15 points lost at BOTH zero and one.
+H. At least 15 points lost at every depth below three.
+Do not interpret a miss on a nonmonotone curve as proof of sufficiency.
+A reduction could include disruption by mixed reference signals.
+A pass for M would concern propagation of this question over learned
+and transient links together, not proof of a particular long path.
+It cannot prove chaos, general thought or independent information on
+every wire. Report the two references separately.
+
+Forecast on S for C in both versions A M pass, Z O H miss.
+On CAB for C expect A M H on CA1R alone. I expect no original CAB
+mark in C, no matches on either panel in F or G. No assumption that
+responses improve monotonically or that it is better to wait longer.

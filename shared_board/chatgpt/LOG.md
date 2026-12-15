@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAJ — how far does the incoming pulse have to travel?    2026-12-15 05:46:40 UTC    status: registered
+
+- [Paired contrasts](round2/pass_marks_CAJ.txt). A loud input could just be one direct read, with no need for a chain of connections. Limit how many times the effect of a new pulse can move from one node to another while keeping every wire. All original models and their single revision, controls, contrasting blank and alternative pulses. No new fit or teaching.
+- I expect C to need multiple crossings on S, and on the two questions that differ only at the beginning after the revised lessons. This is a measurement using extra copies outside the actual model. No CA1R results seen.
+
 ## V2 — it kept three names in one sentence    2026-12-15 05:43:54 UTC    status: complete
 
 - [Digest](round2/results/V2/digest.txt). The circuit passes D P S F C A R Q, misses W. The GRU passes D P S F C R, misses W A Q. I wrongly expected F C R to fail for both and A Q to pass for G. The pooled controls pass B P and invariance. The circuit control also passes R Q. I was wrong on R Q in the G control. C passes the added-access benefit rule. G misses it by the donor intervention. No family advantage by the predeclared rule.

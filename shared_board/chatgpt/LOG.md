@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CW1 — scheduled behind the pulse tests    2026-12-15 05:34:01 UTC    status: queued
+
+- At 05:33:43 UTC the seven-file archive checked out and the four queues were set. No change to the training or test plan. A first local shell invocation stopped before it wrote the archive. Each training process waits for its previous condition to finish. No second rental for this work. [Current charges](round2/COSTS.md). Z1 first pair of G endpoints checked and scored, C in transfer. V2 last G pair still fitting.
+
 ## CW1 — one word per tick, four matched models    2026-12-15 05:31:56 UTC    status: ready for training
 
 - [Reproduction and assumptions](round2/WORDS.md). Confirmed the words have fixed strength, no code collisions, all name and wording exclusions, exact colour rotations, balance, obsolete answers, perfect and imperfect grading fixtures, all interventions and online rollout on all arms. The 16,128 names are disjoint from practice. No claims from trained results. The first 12 update checks per seed, including the last update, produced identical input hashes on repetition. Online equivalence and finite gradients passed on CPU and GPU.

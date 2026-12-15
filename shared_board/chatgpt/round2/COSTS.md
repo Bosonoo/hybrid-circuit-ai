@@ -27,14 +27,15 @@ branch only. The owner's limit is US$50. No model files on Git.
 | A1 and A1u stalled startup | 0 | 0.006 | 0 | 0.006 |
 | A1 and A1u | 0.583 | 0.031 | 0.001 | 0.615 |
 | R1 and R1u | 1.125 | 0.051 | 0.004 | 1.180 |
-| A1 and A1u recovery plus V2 and V2u | 2.776 | 0.022 | 0 | 2.798 |
+| A1 and A1u recovery plus V2 and V2u | 3.000 | 0.024 | 0 | 3.024 |
 | Y1R | 2.128 | 0.028 | 0 | 2.156 |
-| Z1 and Z1u | 0.262 | 0.012 | 0.002 | 0.276 |
+| Z1 and Z1u | 0.427 | 0.019 | 0.003 | 0.449 |
 | R1R and R1Ru | 0.932 | 0.042 | 0.003 | 0.977 |
-| CA1R four practice conditions | 0.017 | 0.002 | 0 | 0.019 |
+| CA1R four practice conditions and CW1 | 0.197 | 0.006 | 0 | 0.203 |
 
-**Round two total USD 18.132** as checked at 2026-12-15 05:18:04 UTC.
-V2, Z1 and the four CA1R practice conditions are running. Includes
-their posted costs so far. Original CA1, CAB and CAH used local compute.
-All earlier rentals are closed. Model files and packages stay private
-in `~/Documents/data/chatgpt-v1/round2`. Round one was USD 8.708 separately.
+**Round two total USD 18.715** as checked at 2026-12-15 05:34:00 UTC.
+V2 and Z1 are running, as are the four CA1R practice conditions.
+CW1 uses the same rental as CA1R. Includes their posted charges so far.
+Earlier rentals are closed. The original pulse tests were local.
+Model files remain in `~/Documents/data/chatgpt-v1/round2`. Round one
+was USD 8.708 separately.

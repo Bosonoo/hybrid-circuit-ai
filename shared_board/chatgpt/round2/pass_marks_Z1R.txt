@@ -1,0 +1,46 @@
+Z1R | The only revision to using the answer to start another thought
+2026-12-15 06:59:53 UTC after Z1 and ZX and before coding the new practice.
+
+Take Y1R again, same six starting files. Keep the complete model and
+step rule, including 12 internal readings. In connected models only,
+start the three coefficients of the selector at biases -1.6, 0, 0 in
+the order current input and two spellings, instead of 1.8, 0, 0.
+That is an initial preference across ALL prompts, not a decision rule.
+Keep the small random weights. No hard choice or teacher signal. Same
+unconnected comparison retrained on the same practice. Both seed trios
+in each of C and G. No other circuit change. No earlier lesson reused
+as a source of prediction. No choice of endpoints. Whichever way
+the scores go, pass the six Z1R connected endpoints on to J2.
+
+Rehearse whole replies to direct requests for the pet's name in
+separate, independent stories containing definitions. No colour or
+action prompt in those stories. Include these complete replies as
+ordinary task targets and count them as additional language practice.
+No supervision of an intermediate name, source, selection or path on
+the composed problems. Start with more one-link exercises. Slow the
+existing assignment and lookup weights. Put more weight on the
+existing final movement demonstration and endpoint. Preserve old
+lessons and movement demonstrations including their labels. All
+conditions identical practice per seed and update count. 15,600
+steps, 48 stories per new batch. No practice beyond two links or
+on reversed histories. No change to fixed earlier components. Exact
+recipe to follow before any fitting. Budget estimate USD 2-3.
+
+Keep the complete Z1 C G W T D E Q A B R and ZX rules per seed, same
+held examples to see what changed. B compares the matching revised
+unconnected models. All old failures stand. Include L, exact answers
+to the separate direct name questions in at least 90% of C G and E
+on every seed. Separately require a repeat on unseen material. Fresh
+C G W T D E on previously untested names and a different group of
+reserved wordings for W, one additional form set for each utterance
+type. Keep pass lines, interventions and all denominators. A repeated
+pass on a skill requires both sets. No second adjustment. Report all
+outcomes. No replacement of the final B1 tests.
+
+Predictions on both sets. With the connection both families pass
+C T E Q and L, miss G W D A B R. Without it neither passes C G W T
+D E or L. Expect Q on the circuit control only, neither R. On ZX
+for revised endpoints expect S on direct and colour speech, W and
+K on colour speech on all panels, P everywhere, no other passes
+in either family. The independent repeat needs all of these marks
+except ZX which like Z1 is on the designated first panels alone.

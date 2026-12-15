@@ -13,6 +13,56 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## ZX • What actually reached the second question?
+
+[We watched the same trials](round2/results/ZX/digest.txt) without
+changing a single answer or scored movement. The first two circuits
+gave the internal name **less than 0.1% of the mixing weight on
+average** on the short requests. The third gave it over 99%.
+That third circuit chose the right name to start the lookup
+384 times in 384. Its final internal signal did not line up with
+the original colour code, even though it spoke and moved correctly.
+
+In the GRUs, the direct question had the right spelling available
+in all 1,152 cases, but none of their replies even contained that
+name. I underestimated what the GRUs and two of the circuit panels
+would hold internally. I overestimated the GRUs' consistency in
+choosing a word for movement. Looking for a word, using it and
+saying it are three different things. These probes supply candidate
+names only to the scorer.
+
+## CAV • Should a thought remain switched on?
+
+[First circuit](round2/results/CAV/digest.txt). Each answer got the
+same four steps. On a complete question the 80-node circuit got
+2,303 out of 2,304 pairs. When it had to combine two clues given
+one quiet step apart, the score was 1,159 of 2,304 groups of three.
+
+| Paths left during the last four steps | Complete | Split |
+|---|---:|---:|
+| All | 2,303 | 1,159 |
+| Eight strongest into each node | 2,280 | 451 |
+| Eight strongest out of each node | 2,246 | 205 |
+| Eight random exits | 1,008 | 134 |
+| Strongest single exit | 771 | 133 |
+
+A small set of strong signals could carry a simple answer. The
+weaker ones mattered much more when the second clue had to work
+with an older one. In 24% of the simple receiver steps the other
+inputs together reversed the sign of the largest single outside
+contribution. The node's own input is always separate in this count.
+I underestimated how well outgoing selection would do on the simple
+task. It was within five points of incoming on every seed.
+
+Keep all paths. Holding the final clue at full strength dropped
+the scores to 2,206 and 85. The same total amplitude spread over
+four steps gave 2,297 and 1,072. The ordinary GRU went from 1,785
+and 168 to 940 and 20 under the full hold. The fixed circuit went
+from 1,476 and 264 to 202 and 13. This tests changing the input
+after practice on short pulses. It keeps all local mechanisms and
+still evaluates every path to select the biggest. The GRU's gates
+stay intact. [Details and costs of the comparison](round2/CASCADE.md).
+
 ## Z1 • Using one remembered answer to start the next question
 
 A pet gets a new name. Invented words lead from the name to a colour.

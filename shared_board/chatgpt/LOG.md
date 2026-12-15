@@ -3,6 +3,51 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 06:59:54 UTC • Z1R registered, one revision to the two-clue lesson
+
+[Thresholds and forecasts](round2/pass_marks_Z1R.txt). Start more open
+to the two spelling signals on every message. Rehearse direct replies
+in other stories, keep motion and previous skills in practice. Same
+circuit, no added labels on the two-clue task. Require fresh names
+and new W wordings. I expect C T E Q L with the new connection on both
+designs, still too weak at six links and unfamiliar language. Keep
+the comparison that lacks the connection. All six connected endpoints
+will continue to J2 and the final checks regardless of outcome.
+
+## 2026-12-15 06:59:21 UTC • ZX finished for Z1, the signal was there but could be ignored
+
+[All six probes](round2/results/ZX/digest.txt), with exact agreement
+on every scored event. On C1 and C2, out of 384 two-link questions,
+spelling took at least half the mixture zero times on either request.
+On C3, it did on all 384 for both speech and motion and the right
+first word won each time. Yet the final internal direction was never
+closest to the expected colour code there. A learned output had still
+turned that into 384 correct answers. These cosines are observer
+tests of one code, not a requirement to represent a colour that way.
+
+I missed direct S in C and E on the circuit, and direct S across
+all three panels on the GRU. The GRU reached S W K Y on the colour
+question. On movement it passed W everywhere, missed S and K
+everywhere and passed Y on the six-link panel, contrary to my
+forecast on those three. Neither family passed P. Every GRU
+contained the requested name on every two-link direct probe at
+the internal spelling signal. None said it even as a single word
+in that setting. The observer never supplied a word.
+
+## 2026-12-15 06:56:06 UTC • CAV first set finished, multiple strong exits carry a simple answer
+
+[All directions, pulse lengths and seeds](round2/results/CAV/digest.txt).
+CA1 C passed B O J on S. I expected B O and missed J. The strongest
+tenth out was closer to the strongest tenth in than I had predicted.
+All other calls matched, G only B on S, none on the two harder sets
+and none for F. C kept 2,246 simple pairs with eight exits versus 771
+with one and 1,008 at random. The strongest tenth leaving each sender
+carried just under 40% of all absolute nonself currents during the
+intact four steps. In the harder one-gap task the four-step hold cut
+whole groups from 1,159 to 85. With a quarter as much voltage held
+for those four steps the score was 1,072. The scheduled CA1R repeat
+is outstanding. No inference about circuits trained on a sustained drive.
+
 ## 2026-12-15 06:48:14 UTC • Z1 finished, one circuit found the connection
 
 [Report](round2/results/Z1/digest.txt) and [retention](round2/HISTORY.md).

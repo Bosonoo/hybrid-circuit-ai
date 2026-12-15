@@ -44,7 +44,7 @@ def report(export=False,tag="CA1"):
     lines = [tag+" | CAV. Keep the voltage on or release it. Whole groups /768.",
              "S both answers, 1 and 12 all three answers with the stated gap.",
              "One keeps one outgoing. Random is a tenth outgoing. Own always kept.",
-             "Run Gap "+(" | ".join(d.center(24) for d in DRIVE)),
+             "Run Gap "+(" | ".join(d.center(24) for d in DRIVE)).rstrip(),
              "        "+(" | ".join(" all   in  out rand  one" for d in DRIVE))]
     measure = ["","Baseline only. Four answer ticks pooled. All values below in percent.",
                "Reversal of largest input by sum, cancelled absolute current,",

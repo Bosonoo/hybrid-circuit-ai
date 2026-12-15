@@ -3,7 +3,19 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## v1 pilot 2: does a wider picture world teach it to put a picture together?     16 Dec 2026, 02:56 Sydney (15 Dec 15:56 UTC)   status: registered; it runs when CL7's revision frees the second machine's card
+## v1 is named: run 2's network. What comes next is v1.1     16 Dec 2026, 03:02 Sydney (15 Dec 16:02 UTC)   status: decided by the owner
+- 16:02 UTC, the owner: "lets call this v1". v1 is run 2's network as it stands (CF, 5,004,047 numbers, seeds 1-3):
+  six of the bar's eight lines hold on every seed; the two drawing lines miss on the eight held-back pictures
+  (`pass_marks_v1_run2.txt`, NOTES 3 and 4). 16:12 UTC, the owner: "just continue with v1.1 and trying to make it
+  better". He uploads v1 to Hugging Face himself.
+- The networks: `v1_run2_nets.tar`, 93,798,400 bytes, sha256 28cc1273...fecc1 (three network files, three result
+  files, the digest). Copies on the second rented machine, on the owner's computer (outside the repository) and
+  in Claude's workspace. No network file is in the repository.
+- Run 1 (the network without links at full size) is not carried on; run 2's mark A1 is not judged
+  (`pass_marks_v1_run1.txt`, NOTE 5).
+- v1.1's first step is the drawing gap: the entry below.
+
+## v1 pilot 2: does a wider picture world teach it to put a picture together?     16 Dec 2026, 02:56 Sydney (15 Dec 15:56 UTC)   status: registered; it is v1.1's first step (NOTE 1, 16:13 UTC) and starts when CL7's revision frees the second machine's card
 - Pass marks: `pass_marks_v1_pilot2.txt`. New text: `desk_world2.py` (selftest, 9 items). `circuit_v1_long.py` and
   `circuit_v1_chat.py` now keep a picture world for each set of runs (selftests of 8 and 5 items pass; sets made
   before today open as before). Launch script: `vast_v1_16_dec.sh`.

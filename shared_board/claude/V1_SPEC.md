@@ -74,3 +74,17 @@ this page on its own branch; the owner chooses between the two builds, or asks f
 4. Three seeds. My estimate, to be replaced by a measured one before the owner is asked: about a day on the present
    card and about USD 4, or a third of the time on a faster card for about the same money.
 5. After the marks: the owner types to it and watches it draw; then the real pointer.
+
+## 16 December 2026: v1 is named
+
+At 3:02 am Sydney time (16:02 UTC on 15 December) the owner called run 2's network v1: the cascade with links that
+remember (CF), 5,004,047 trained numbers, seeds 1, 2 and 3 (`pass_marks_v1_run2.txt`, NOTES 3 and 4). Against the
+bar above it holds six of the eight lines on every seed: replies about things told 83.84, 85.45 and 90.52%; the
+same 11 turns or more later 69.10, 67.42 and 78.09%; "I don't know." 96.02, 94.96 and 96.52%; sessions of 30-48
+turns 73.38, 76.20 and 81.00%; nothing lost between from rest and carried on; closed and opened again the same.
+It misses the two drawing lines (named picture 94.22, 89.60 and 87.80%; drawn again after a correction 85.03,
+84.23 and 82.04%), both on the eight pictures held back from practice. It talks and draws in pen steps; the
+smooth hand, the eye and the real mouse are not in it.
+
+At 3:12 am the owner said to carry on with v1.1 and make it better. v1.1 starts with the drawing gap
+(`pass_marks_v1_pilot2.txt`).

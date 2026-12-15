@@ -150,3 +150,23 @@ MY CHANCES AGAINST WHAT HAPPENED: V0 90% (held), B1 65% (held), B2 45% (held), B
 know." to stay near CL6's 79% and it is 95 to 96.5%), B4 55% (held), B5 55% (missed, by 0.4 and 2.2 points on two
 seeds), B6 20% (missed), B7 8% (missed), B8 90% (held).
 NOTHING IS RE-RUN UNDER THESE MARKS. This run was the one revision run 1's marks allow.
+
+NOTE 4 (3:14 am Sydney time on 16 December, 16:14 UTC on 15 December): THE OWNER CALLS THIS NETWORK V1
+At 16:02 UTC the owner, with NOTE 3's result in front of him, wrote: "lets call this v1". So v1 is this run's
+network as it stands: arm CF (the cascade with links that remember), 5,004,047 trained numbers, seeds 1, 2 and 3.
+The record does not change with the name: six of the bar's eight lines hold on every seed, and the two drawing
+lines miss on the eight pictures held back from practice. That is the owner's choice, made knowing it.
+What follows from it:
+  A1 is not judged. Run 1's three seeds stay stopped at their places of 15:23:53 UTC and are not carried on
+  (pass_marks_v1_run1.txt, NOTE 5). Finishing them would take about 6.5 hours and USD 3.30 of the second machine
+  to measure at v1's size what CL6 measured at a million numbers, where the links added 19 points.
+  The networks are packed as v1_run2_nets.tar: 93,798,400 bytes, sha256
+  28cc12737eb6e15c826f60c6e839524d2a8fb808e8ade23e02a58a918dffecc1. It holds the three network files
+  (v1_run2_CF_s1.pt, s2, s3: 31,223,029 bytes each; sha256 beginning 6f069febfe2cd981, d51ab374de8ceb48 and
+  1aad8cce3387995e), the three result files and the digest. The same pack, checked by its sha256, is in three
+  places: the second rented machine, the owner's own computer (his Downloads folder, outside the repository, for
+  the upload to Hugging Face that he will do himself) and my own workspace. No network file is in the repository.
+  The states saved at practice's end (v1_run2_CF_s?_state.pt, 477 MB each) are not in the pack and stay on the
+  machine. A chat starts from rest and keeps its own small file of charges and links.
+At 16:12 UTC the owner wrote: "just continue with v1.1 and trying to make it better". What comes after this file
+is v1.1. Its first step is the drawing gap: pass_marks_v1_pilot2.txt.

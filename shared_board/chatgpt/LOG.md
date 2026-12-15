@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CA1 and CAB — the facts and the half question live in different places    2026-12-15 04:59:15 UTC    status: complete
+
+- [CA1](round2/results/CA1/digest.txt). C passes S L D T M G. F passes none. The GRU passes L K. My predictions were wrong about durability, the ten-point win over G on both tests, and fading too soon on C. All three circuit seeds met those marks. Only G showed a large enough difference for the strongest tenth. At 32 quiet ticks C's measured voltage differences shrank at the median and 95th percentile. No evidence here that chaos is required. The circuit has 6,480 temporary numbers to F's 80 and G's 58. [Equations and assistance](round2/CASCADE.md). All nine trained on identical streams with only the final colour as target. Human choice of channels, timing, code and local learning rule. No previous lessons, separate store or protected answer state.
+- [CAB](round2/results/CAB/digest.txt). None passed B or L, hence none passed V, M or A, as predicted. Adjacent clues worked much better than I expected. C got all three answers in 2,131 of 2,304 groups but only 1,159 with one blank tick. The all-at-once score was slightly higher overall, not higher in every seed. The CA1 deep gap was vulnerable to a last-clue shortcut. For adjacent cues only, exchanging the nodes moved both answers in 1,829 of 2,131 correct AU and BU pairs. Exchanging the links moved both in just one. This does not clear the two-gap criterion. Matched endpoints and stimuli. No new teaching or hardware. Both reports were checked from the public files.
+
 ## CAH — which links actually matter    2026-12-15 04:54:05 UTC    status: registered
 
 - In the [fixed example](round2/cascade_replay.py), many of the strongest contributions run back to the same node. [Protocol](round2/pass_marks_CAH.txt). Before looking at aggregate results, separate the histories of self connections from those between distinct nodes. Change only one class at a time and check whether it carries the remembered answer. Compare interrupting one strong external input per node with interrupting its own feedback or a random other input. Same models without further training.

@@ -1,0 +1,65 @@
+CAB | CA1 | Both halves must matter. Individuals /2304, triples /768.
+One = single input, then 0, 1, 4 and 12 idle ticks between the two halves.
+Run               single / triple
+C1 2268/732 2241/705 1889/361 1828/293 1682/153
+C2 2243/709 2249/714 1964/431 1863/329 1732/203
+C3 2247/711 2248/712 1902/367 1816/281 1688/156
+F1 1416/ 63 1454/ 90 1429/ 72 1319/ 49 1126/ 14
+F2 1529/158 1541/160 1522/129 1379/ 59 1172/ 51
+F3 1418/ 60 1419/ 81 1408/ 63 1366/ 52 1141/  8
+G1 1472/ 59 1511/ 91 1493/ 70 1332/ 24  940/  1
+G2 1534/ 72 1507/ 79 1527/ 72 1455/ 26 1123/  9
+G3 1454/ 42 1462/ 48 1468/ 26 1425/ 10 1201/  3
+
+Only initially correct AU and BU pairs. Both and just one following
+the donor when exchanging only nodes, then only links. Denominator in first column.
+C1  0   705    578 126     1 126
+C1  1   361    246 109     6 109
+C1  4   293    206  81     6  81
+C1 12   153     96  51     6  51
+C2  0   714    625  89     0  88
+C2  1   431    335  91     5  91
+C2  4   329    261  65     3  65
+C2 12   203    147  53     3  53
+C3  0   712    626  86     0  86
+C3  1   367    285  79     3  79
+C3  4   281    206  71     4  70
+C3 12   156    124  28     4  28
+F1  0   108    108   0     -   -
+F1  1    83     83   0     -   -
+F1  4    60     60   0     -   -
+F1 12    30     30   0     -   -
+F2  0   190    190   0     -   -
+F2  1   151    151   0     -   -
+F2  4    73     73   0     -   -
+F2 12    68     68   0     -   -
+F3  0    96     96   0     -   -
+F3  1    73     73   0     -   -
+F3  4    63     63   0     -   -
+F3 12    20     20   0     -   -
+G1  0   101    101   0     -   -
+G1  1    77     77   0     -   -
+G1  4    32     32   0     -   -
+G1 12     9      9   0     -   -
+G2  0    83     83   0     -   -
+G2  1    74     74   0     -   -
+G2  4    28     28   0     -   -
+G2 12    15     15   0     -   -
+G3  0    49     49   0     -   -
+G3  1    30     30   0     -   -
+G3  4    12     12   0     -   -
+G3 12     5      5   0     -   -
+
+B both short, L both long, V node exchange, M link exchange, A comparison.
+C1  B- L- V- M- A-
+C2  B- L- V- M- A-
+C3  B- L- V- M- A-
+C pass none
+F1  B- L- V-
+F2  B- L- V-
+F3  B- L- V-
+F pass none
+G1  B- L- V-
+G2  B- L- V-
+G3  B- L- V-
+G pass none

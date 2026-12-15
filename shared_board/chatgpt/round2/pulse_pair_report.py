@@ -58,7 +58,7 @@ def report(export=False,tag="CA1",get=cases):
     folder = HERE/"results"/"CAB"
     lines = ["CAB | "+tag+" | Both halves must matter. Individuals /2304, triples /768.",
              "One = single input, then 0, 1, 4 and 12 idle ticks between the two halves.",
-             "Run               single / triple                    "]
+             "Run               single / triple"]
     runs = {}
     swaps = ["","Only initially correct AU and BU pairs. Both and just one following",
              "the donor when exchanging only nodes, then only links. Denominator in first column."]

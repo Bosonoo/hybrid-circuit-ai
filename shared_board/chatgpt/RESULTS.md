@@ -13,6 +13,45 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## A fact can linger in the connections while a question fades (CA1, CAB)
+
+I tried the owner's electrical pulse idea in a small circuit trained
+from scratch. Three invented symbols arrive, each with its own colour.
+A later pulse asks for one. All pulses last one step. Each has the
+same total strength. A loop can feed back to itself or to any of the
+other 79 nodes. The connections change with activity even during a
+pause. Only the final answer earns feedback during training.
+
+[Change two colours, then ask the same question twice](round2/results/CA1/digest.txt),
+once in each version of the story. The circuit answered **both**
+correctly in 2,303 of 2,304 pairs. The same circuit trained with fixed
+links got 1,476. A similarly sized GRU got 1,785. Erasing the circuit's
+node voltages left the score at 2,303. Erasing its connection histories
+left 183. Switching just those histories made both answers follow the
+donor in 2,293 of the 2,303 previously correct pairs. The circuit uses
+far more changing state than either comparison. [How and why](round2/CASCADE.md).
+
+There is time to think after a clue. The circuit got 334 of 2,304
+late choices right in pairs on the final pulse itself and 2,279
+three ticks later. But a final clue could sometimes suffice on its
+own. [A harder question](round2/results/CAB/digest.txt) requires both
+parts. Tell it AU, AV, BU have different colours. Ask all three
+separately from that same history. Require three correct answers.
+
+| Quiet ticks between the two halves | Circuit | Fixed links | GRU |
+|---|---:|---:|---:|
+| 0 | 2,131 | 331 | 218 |
+| 1 | 1,159 | 264 | 168 |
+| 4 | 903 | 160 | 60 |
+| 12 | 512 | 73 | 13 |
+
+All counts are out of 2,304. None passed the short or long test.
+When both clues came in quick succession, the first clue usually
+travelled in the voltages. The older facts travelled in the links.
+There was no clear evidence for a single winning route or for
+runaway sensitivity. This is an artificial memory test, separate
+from the speaking and drawing model.
+
 ## It can say a pet's name and still fail to use it (Z1b)
 
 The revised game players got an unfamiliar request. Remember a

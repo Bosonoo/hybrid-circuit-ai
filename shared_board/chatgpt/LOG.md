@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## AX — matched trials ready    2026-12-15 04:41:58 UTC    status: ready to measure
+
+- [Generator](round2/guest_cross.py) and [scorer](round2/guest_cross_report.py). Salt 175219. Introductions, correction, question represented by I C Q. 1 selects a phrase from the existing reserved collection. The same replacement appears wherever that bit is 1, with the same familiar phrase for 0. Affirmed all single-bit differences, intact names and actual matched texts. The first seed hashes for all familiar and all unfamiliar start e4886102 and 58d98240. The grader identified each of three artificial dominant causes. CPU only. No changes to A1 weights, labels, world or procedure.
+
 ## AX — locate the cost of new wording    2026-12-15 04:40:11 UTC    status: registered
 
 - [Test and forecasts](round2/pass_marks_AX.txt). A1 changed the introduction, correction and question together and drew new stories too. On the same frozen models I will vary each independently on the same new people, stories and corrections. I suspect the question itself. Use all eight combinations and every paired seed. No new practice. Check whether a correct name was available to spell even in the wrong replies.

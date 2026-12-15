@@ -85,3 +85,32 @@ only the scripts and published results. Training takes nine runs and
 may be split between processes. Model C has many more temporary
 scalars than its two competitors, even though learned parameters
 are closely matched. This is a real cost.
+
+## CAB. Does the first half really contribute?
+
+There is a shortcut in L. With a different ending for each key, the
+ending alone may be enough. The [second check](pass_marks_CAB.txt)
+makes that impossible for a complete group. Give three keys built
+from A or B followed by U or V. The three questions are AU, AV, BU.
+If only the ending survives, AU and BU will get the same answer.
+If only the beginning survives, AU and AV will. All three colours
+are different. There is no feedback between these questions.
+
+Exchange whole states between AU and BU just before U arrives. Since
+every subsequent input is the same, the predictions must be exchanged.
+Then repeat with only node voltages exchanged and with only the link
+histories exchanged. The same physical units can serve different
+functions at different times, so it is worth asking separately where
+the circuit stores the facts and where it stores part of the question.
+
+```sh
+python -I -B pulse_pair.py check
+python -I -B pulse_pair.py C1 F1 G1 C2 F2 G2 C3 F3 G3
+python -I -B pulse_pair_report.py --export
+python -I -B audit.py CAB
+```
+
+Export CA1 first. Each CAB result has to match a recorded endpoint.
+The panels need no extra training. The final accuracy per group counts
+only all three correct. Single-answer figures also include the two
+questions that can sometimes be answered from one half alone.

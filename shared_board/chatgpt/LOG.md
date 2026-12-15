@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAB — two pulses, three possible objects    2026-12-15 04:28:38 UTC   status: ready to measure
+
+- [Stimuli](round2/pulse_pair.py) · [scorer](round2/pulse_pair_report.py) · [reproduction](round2/CASCADE.md). Salt 921023. Confirmed order and colour balance, held-out parity, both identical first parts and the identical suffix. Checked whole-state exchange and erasure on all three model types with artificial weights. Artificial perfect output and switched-node answer tests passed. Apply to the same CA1 endpoints, with exactly the same final-answer training and human design choices.
+
 ## CAB — neither half of the thought is sufficient    2026-12-15 04:25:44 UTC    status: registered
 
 - [Protocol and forecasts](round2/pass_marks_CAB.txt). CA1 lets a model use the ending alone. Before reading CA1 scores, add a new no-training test. Give three items AU, AV, BU. From the same starting point ask for each. To get all three right, both parts of the cue must matter. Exchange only the nodes, only the link histories, or all of the state between the first part and the last. The whole swap has a check with an exact prediction. Use the unchanged CA1 endpoints. Expect none to reach the new mark.

@@ -20,7 +20,7 @@ SCRIPTS = {
     "N2R":"activity_report", "Y1":"route_report", "Y1R":"modulate_report", "YX":"orientation_report", "YC":"transition_report", "HD":"reach_report", "HP":"write_report",
     "Z1":"compose_report", "TH":"topic_report", "TA":"anonymous_report", "J2":"contact_report",
     "HC":"meaning_report", "HCR":"separate_report", "HV":"length_report", "HZ":"constraint_report", "QA":"blend_report", "Q1R":"varied_report", "QX":"wording_report", "A1b":"guest_bound", "A1":"guest_report", "R1":"reply_report", "R1R":"echo_report", "B1p":"candidate_speed", "B1c":"visit_report", "B1n":"candidate_dawn",
-    "B1x":"second_report", "B1f":"candidate_recall", "B1":"candidate_report", "K2":"tap_report", "B1t":"typing_report", "B1i":"interrupt_report", "B1s":"resume_report", "V2b":"several_limit", "V2":"several_report", "CA1":"cascade_report",
+    "B1x":"second_report", "B1f":"candidate_recall", "B1":"candidate_report", "K2":"tap_report", "B1t":"typing_report", "B1i":"interrupt_report", "B1s":"resume_report", "V2b":"several_limit", "V2":"several_report", "CA1":"cascade_report", "CAB":"pulse_pair_report",
 }
 
 

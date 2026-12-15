@@ -187,3 +187,45 @@ The CA1 and CAB reports must already exist. Every unmodified
 answer, question and endpoint must match. A measured contribution
 belongs to a particular time, even if the same connection carries
 a very different current at the next step.
+
+## CA1R. Can it learn to hold an unfinished thought?
+
+[The single revision](pass_marks_CA1R.txt) changes practice only.
+In the first study two objects could share the beginning of their
+names. We asked about one of those two, with almost no chance of
+the ending having two matches. There was little reason to carry
+the first part. In the new lesson there are matches at both ends.
+An independent change gives it longer gaps to practise. This yields
+four sets of checkpoints. O replicates the original training
+examples on the same devices as the other three. R is the model
+designated in advance to repeat all CA1, CAB and CAH tests.
+Q and D isolate the changes in the data. The original models
+remain unchanged.
+
+```sh
+python -I -B linger_check.py
+python -I -B linger_test.py check
+for version in CA1O CA1D CA1Q CA1R
+do
+  python -I -B linger_fit.py "$version" C1 F1 G1 C2 F2 G2 C3 F3 G3 --device cuda
+  python -I -B linger_test.py "$version"
+done
+python -I -B linger_again.py C1 F1 G1 C2 F2 G2 C3 F3 G3
+python -I -B linger_prior.py --export
+python -I -B pulse_pair_report.py --source CA1R --export
+python -I -B cascade_paths_report.py --source CA1R --export
+python -I -B linger_report.py --export
+python -I -B audit.py CA1R CAB CAH CAD
+```
+
+The public repeat checks that version O used the very same lessons as
+CA1, that all four versions started from identical weights per seed
+and model family, and that the S answers in the two R reports agree.
+Private weights live in the same location as CA1. [Extra questions](linger_test.py)
+exclude identifiers from the original tests as well as practice.
+There are 768 new sets per seed, with three related objects and a
+reserved fourth object. The four-object condition repeats a colour
+on one diagonal. A response based on a single half alone cannot be
+right on the whole group. An additional unrelated identifier is
+reserved for the interruption. Only the original case and its new
+training counterpart appear in the illustration.

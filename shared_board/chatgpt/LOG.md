@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAD — fresh comparisons ready    2026-12-15 05:09:56 UTC    status: registered inputs and scorer
+
+- [CA1R extension](round2/pass_marks_CA1R.txt), [questions](round2/linger_test.py), [grader](round2/linger_report.py), [reproduction](round2/CASCADE.md). The 11,520 fresh identifiers across seeds are unique and absent from CA1 and CAB tests. Excluded all practice codes by parity. Same triples for every pause, same facts and query in the four-tick test with one unrelated fact added two ticks after the first clue. Four corners use an extra announcement, with exactly one colour shared across a diagonal. Initial sampler, interventions and fresh answer checks on artificial weights passed, including the arithmetic for controlled contrasts. Fresh tests run locally. No fitted results consulted.
+
 ## CA1R — four practice conditions cleared    2026-12-15 05:06:20 UTC    status: fitting next
 
 - [Sampler](round2/linger_data.py), [driver](round2/linger_fit.py) and [checks](round2/linger_check.py). On each seed, confirmed 120 practice batches across all four conditions including timing, labels, disjoint parity and byte identity of the original draws. Finiteness of derivatives checked on CPU and GPU. No scores. Fixed settings from CA1. Each version uses the same initialization, training stream and hardware within each C F G group. Rotate conditions over the four cards between seeds. 36 fits total, all final checkpoints.

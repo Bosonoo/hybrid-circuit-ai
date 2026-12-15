@@ -3,6 +3,42 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## CL6: links that remember (the owner's memristor idea of 15 December)     15 Dec 2026, 05:34 UTC   status: registered; rate search running, marked runs after v1's
+- The idea: connections that act like memristors, so that what passes through a link lingers there. My reading,
+  built once: a bank of links between layers 2 and 3 of the cascade (4 heads, 64 key lines and 24 value lines a
+  head, 6,144 links). Each beat the key lines compete; the head reads the voltages held on the active lines through
+  a divider; and the links on the lines active the beat before move towards the value lines (the character arriving
+  now). So a link holds what came next the last time the circuit was where it is now. The links' voltages are part
+  of the state, carried, saved and put to rest with the cells' charges: one network, one state.
+- Pass marks: `pass_marks_cl6_link_memory.txt` (05:34 UTC). Script: `circuit_lang6.py` (selftest of nine items, on
+  the card too: a stretch read whole, in two parts and beat by beat agrees to 2e-06; nothing reaches back).
+- Arms CF (cascade with the bank) and CFH (with memory cells too), a million numbers, three seeds, against CL3's C
+  and CH. Two more tests: the links wiped at every line end, and the bank cut.
+- For anyone building on it: `circuit_lang6.LinkMemory` is the bank; `LinkCascade.forward` shows where it sits and
+  how its state travels.
+
+## v1 run 1: one network that talks and draws, at full size     15 Dec 2026, 05:16 UTC   status: three seeds running since 05:26:39 UTC on a second rented machine
+- The owner approved one more machine (one RTX 5090, at most USD 20 in all). Pass marks: `pass_marks_v1_run1.txt`
+  (05:16 UTC, NOTE 1 at 05:26). Scripts: `circuit_v1_long.py` (practice written as it is read, in stages, its place
+  saved every 500 updates and carried on from exactly), `vast_v1_15_dec.sh`.
+- Arm CH (cascade with memory cells), 5,004,731 numbers, `desk_world.py`'s text, seeds 1-3 side by side, 0.466 s an
+  update each. 56,000 updates in two stages: 64 readers x 256 characters, then 16 x 1,024 if CL4 shows CH's mean with
+  the long stretch 2 points or more above 60.07, else 64 x 256 again. Rate 0.125 (searched at this size).
+- Marks: `V1_SPEC.md`'s bar, every line on every seed. I expect it to fall short on everything that needs keeping
+  and to pass on drawing a named picture and on opening again. Ends about 12:50 UTC.
+
+## v1 pilot: talk and drawing in one small network     15 Dec 2026, 05:17 UTC   status: C done, CH running
+- `pass_marks_v1_pilot1.txt`, NOTE 2. C, seed 1, a million numbers: a picture named in the request drawn right
+  89.25% (P1 passes); "Draw my picture." 33.99% (P2 fails); talk 45.90% against 56.14% on talk alone (P3 fails);
+  held-back pictures 15.02% (P4 fails; practised ones 99.67%). Drawing is learned; keeping is the limit; pictures
+  are learned one by one, not composed.
+
+## CL3, first group: memory cells     15 Dec 2026, 05:17 UTC   status: C, CH and GRU done; CK and CKH run last tonight
+- `pass_marks_cl3_cascade_parts.txt`, NOTE 4. Questions about things told, three seeds: C 56.14, 55.85, 53.95 (mean
+  55.31); CH 61.53, 58.77, 59.90 (60.07); GRU 56.04, 68.62, 52.15 (58.94). M1 and M5 FAIL: CH is above C on every
+  seed (by 5.39, 2.92, 5.95) but the mark was 5 on every seed, and at 11 turns or more it gains 3.89 to 5.00 where
+  the mark was 10. V0 passes for all three. By CL3's rule 1 CH is the core for the build (4.75 above C).
+
 ## CL5: clumps that keep nothing, inside the cascade (the owner's idea of 15 December)     15 Dec 2026, 02:42 UTC   status: registered; runs after CL4
 - The owner asked (01:57 UTC) whether clumps of transformers could be mixed into the circuit: the circuit passes its
   own voltages to a transformer and gets something back; the transformer remembers nothing, that is the circuit's job.

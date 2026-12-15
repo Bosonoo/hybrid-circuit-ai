@@ -1,0 +1,45 @@
+CAT | Does waiting help or eventually hurt an ordinary answer?
+2026-12-15 05:57:42 UTC after the first CAJ test, before any answers from the exact-start repeat.
+
+CAJ gave an interesting curve when the model was allowed to hear
+about one of the two pulses through a limited number of crossings.
+It required extra copies of the model and did not stop the actual
+process early. Test that distinction by reading the actual ordinary
+trajectory at several times. No extra models, cuts, resets or feedback.
+Same weights, input stream and ground truth. C F G all three seeds
+of CA1 and the specified exact-start CA1R. The original CA1 L results
+had a simple late cue and are known. Here S, AU versus BU after one
+blank, and AU versus BU after twelve. In the last two also count all
+three of AU AV BU. New identifiers versus practice, same held panels
+as previously registered. Include every case. The pulse and the
+integer schedule remain supplied, as in CA1. The question itself is
+unchanged. No new instruction or label to ask the model to wait.
+
+Score at the last pulse itself and after 1 2 3 4 6 12 24 48 96 blank
+steps. At 3, the registered readout, every ordinary prediction and
+every test fingerprint must match CA1 and CAB. Separate gain from
+loss by counting the same sets of 768 histories across time. How many
+wrong at the last pulse become right at 3, how many right at 3
+become wrong at 12, and vice versa? Count the histories correct at
+every tested instant from 3 on. Do not substitute a better time for
+the registered score on any task. This experiment neither identifies
+a stopping rule nor changes what counts as a valid answer.
+
+For each family and panel all seeds. Score S pairs and AU BU pairs
+at each gap. Also the three-question groups on their own.
+B. At least 60% right at the normal time of 3.
+W. B and a gain of at least 20 percentage points from 0 to 3.
+E. At least 60% right at 2 plus at least ten points more at 2 than
+   at 3. This directly tests the conjecture that less time helps.
+H. B and a loss of at least ten points from 3 to 12.
+L. B and a gain of at least ten points from 3 to 12.
+S. B and at least 90% of the groups right at 3 stay right at all
+   later measured instants up to and including 96. A sample of
+   instants need not be a single continuous run of correct answers.
+
+Forecast C passes B W H on S in both, B W H on both one-gap groups
+in CA1R. Nothing else for C, including twelve-gap and E. For G predict
+B W H on S in both and nothing else. No F passes. An earlier time
+is not the same thing as cutting off repeated re-entry. I suspect
+the probe in CAJ helped the harder question in a way that measuring
+one tick earlier will not reproduce.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAT — can waiting too long undo a good answer?    2026-12-15 05:57:43 UTC    status: registered
+
+- [Check ordinary responses](round2/pass_marks_CAT.txt) after the nonmonotone CAJ intervention. One uninterrupted run. No artificial cut, extra copy or teaching. Read from the final pulse to 96 silent steps with the normal time still fixed at three. Both the original models and the exact repeat. I predict an early gain then a fall for C and G on S, and for revised C with one blank. I do not predict that simply reading a step early will reproduce the effect in CAJ.
+- At 05:56:31 UTC the four conditions were queued behind their existing word tasks. No additional rental needed for the exact repeat.
+
 ## CADx — both sets of initial values verified    2026-12-15 05:56:07 UTC    status: exact repeat ready
 
 - [Fingerprints and differences](round2/results/CADx/initial.txt). For the nine starts 26,369 of 138,603 numbers differed, each by less than 0.00000012. The first 36 models exactly match fresh draws on their own training platform. Original untrained values have now been transferred, reloaded and verified against the CA1 hashes. CW1 fingerprints are recorded before the first score. No changes to the actual practice or grades. All extra training will reuse the existing four cards after CW1.

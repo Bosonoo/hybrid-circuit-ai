@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## OX — page and hand checks   2026-12-15 01:39:16 UTC   status: ready for replay
+
+- [Test code](round2/page_test.py). Artificial cases with isolated first and second errors, an extra stroke and a later pending contact passed on CPU and GPU. Both synthetic layouts matched the expected page and left all immediate commands unaltered in each condition. Deterministic arithmetic for this diagnostic. Require uninstrumented physical and language replays to match on initial and revised native runs. The two O1 sources must match the published parameter hashes before and after each replay. Forecasts unchanged.
+
 ## OX — which of the two shapes gets lost?   2026-12-15 01:37:02 UTC   status: registered
 
 - [Tests and forecasts](round2/pass_marks_OX.txt). New held histories and two sets of language. Older endpoints stay frozen. Compare the hard choice on live page writes with the smooth signal from practice on the same three statements. Vary that one choice only. The known message positions and the recorded signs from O1 in one control are extra help for diagnosis. No more revisions, no dependency for Y1 or B1.

@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:52:23 UTC • PW1R registered, let each node control its contribution to a write
+
+[One revision](round2/pass_marks_PW1R.txt). The words and pen still
+use the same 80 nodes and 6,400 wires between messages. Give each
+end of a wire its own learned response to the activity right there.
+Can this protect a conversation against accidental overwrites? All
+four models, same starts from the first experiment with new weights
+set to zero. Add a fresh reader pair on all 24 endpoints. Keep
+PW1's misses. No change to the released design or to B1.
+
 ## 2026-12-15 16:50:40 UTC • PW1 and PWa finished, links and silent steps both mattered
 
 [PW1](round2/results/PW1/digest.txt). C V0 B1 B2 B3 B4 B5 B8 S M D.

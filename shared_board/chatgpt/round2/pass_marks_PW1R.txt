@@ -1,0 +1,56 @@
+PW1R | Can each end of a wire learn when to change it?
+2026-12-15 16:52:23 UTC after PW1 and CAQ. One revision. No further adaptation.
+
+PW1 got 87.95% of told questions but only 8.75% completely right on
+the longer visits. B6 missed in one run on one sample. Every transient
+during a story can write to all 6,400 connections, even when it is an
+irrelevant pulse or the circuit is about to answer. Keep all of that
+wiring. Give each node a learned sensitivity to whether its own
+transient is allowed to change a connection. No tags, time source,
+mask or second population to make the choice for it.
+
+At a node the same six learned numbers always combine the constant 1,
+its local signed sensor drive and absolute value, prior signed activity,
+signed transient u and its magnitude. Apply 1.5 sigmoid(log(2)+sum).
+Multiply u by this before calculating the existing pair update.
+At most .945 in magnitude per event. Start all six weights at zero
+to make the multiplier 1. Same passive decay, signed voltage equation,
+recurrent weights, inputs, readout and output clock as PW1. For P
+use the external input contribution to the candidate before recurrence
+and the old hidden activation, bounded like the circuit signals.
+Same 480 extra parameters and no extra state in C and P. The F and G
+controls have no such links, no inactive weights. All four total sizes
+within 1%. All three seeds for each. Start from the original saved
+initial tensors, verify their digests. Fit all twelve to step 18,000
+from scratch. Same examples, stream hashes and optimizer as PW1.
+This is one joint hypothesis about local write control. Nothing is
+trained on test answers. No learning rule for words outside the
+connection rule or in between sessions.
+
+Repeat every PW1 check, including the saved-state restart and
+interventions, on both pairs of samples. Also repeat on a third,
+short reader seed 8100 and long reader seed 8101, for all old and
+new networks. Same counts and masks. For each arm the grades from
+all three pairs must hold per seed. Key V0 B1-B8 N R A S H M D U
+as written in PW1. Three more tests, each decided on every pair
+and seed. All compare on the identical stream, no pooling.
+L. B7, and 15% of long visits successful throughout. Also >=50%
+   told answers after at least 11 messages on long readers.
+I. L, >=8 points gain on whole long visits and >=4 points on
+   ordinary long told answers over the corresponding PW1 endpoint.
+   Lose <=2 points each on short told, short corrected pictures and
+   short immediate pictures. No post hoc matching of crossing runs.
+K. C P only. B1 and B4. Remove only the additional local effect
+   after fitting by forcing the multiplier to one throughout a
+   conversation. At least ten points lost on long told and ten on
+   short told in every sample. Record corrected pictures too.
+   This tests reliance. Real improvement also needs I.
+
+Predictions across all samples. Earlier PW1 C keeps V0 B1 B2 B3 B4
+B5 B8 S M D only. Earlier F G P pass only V0 B5 B8 each. Revised C
+passes V0 B1 B2 B3 B4 B5 B6 B7 B8 A S M D L K. I expect to miss I,
+R, N, U, H. Revised F G P pass only V0 B5 B8 each. Do not promote
+a better average over any of these misses. No comparison to Claude's
+model for release. Only a joint demonstration in a synthetic language.
+All previous training help, extra state disclosures and task limits
+stand. Estimated rental USD 0.35 to 1.30.

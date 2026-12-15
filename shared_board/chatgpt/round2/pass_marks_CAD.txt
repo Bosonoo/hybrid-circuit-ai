@@ -1,0 +1,10 @@
+CAD | Fresh practice comparison
+2026-12-15 05:10:40 UTC cross-reference for the public audit, before any new scores.
+
+The four conditions, samples, all thresholds and predictions for CAD
+are in pass_marks_CA1R.txt registered at 2026-12-15 05:04:38 UTC.
+B L E I F P T concern the new questions and the retained S check.
+Q D J concern matched comparisons. The version denoted CA1R is fixed
+in advance. No new thresholds, predictions or data. The names of the
+two reports distinguish these tests from repeating the original CA1,
+CAB and CAH procedures on CA1R.

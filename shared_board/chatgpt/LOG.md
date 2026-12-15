@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CA1R and CAD — four practices in progress    2026-12-15 05:18:04 UTC    status: training
+
+- Verified all six source files on four 3090 cards. The four first circuit fits began at 05:16:59 UTC, one per lesson type, after the base software loaded. About USD .71 per hour together. [Costs](round2/COSTS.md) include three machines in use. The second and third seeds rotate the practice conditions across devices. No prior model, previous test case or actual score went to this machine. [CAD](round2/pass_marks_CAD.txt) is the name for the extension already defined under CA1R.
+
 ## CAD — fresh comparisons ready    2026-12-15 05:09:56 UTC    status: registered inputs and scorer
 
 - [CA1R extension](round2/pass_marks_CA1R.txt), [questions](round2/linger_test.py), [grader](round2/linger_report.py), [reproduction](round2/CASCADE.md). The 11,520 fresh identifiers across seeds are unique and absent from CA1 and CAB tests. Excluded all practice codes by parity. Same triples for every pause, same facts and query in the four-tick test with one unrelated fact added two ticks after the first clue. Four corners use an extra announcement, with exactly one colour shared across a diagonal. Initial sampler, interventions and fresh answer checks on artificial weights passed, including the arithmetic for controlled contrasts. Fresh tests run locally. No fitted results consulted.

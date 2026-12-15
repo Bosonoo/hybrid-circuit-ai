@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 07:34 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 15:21 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -53,11 +53,12 @@ differences between seeds. A good average can hide a bad run.
   streams of 2,048 events per seed after practising on 32. Cutting the
   feedback took accuracy near chance. The GRU also succeeded. This is
   a separate, explicitly supervised toy, with no words to interpret.
-* **One word per step.** [The 80-node circuit](round2/results/CW1/digest.txt)
-  got three colours and an unknown person all right in 976 of 1,152
-  groups with new names. A GRU with the same amount of working memory
-  got 14. One correction cut the circuit to 729, new wording to 308,
-  and asking all four questions in succession to 298. These are
+* **One word per step.** Give three new names a colour each, change
+  one and ask about all three plus a stranger. On [fresh tests](round2/results/CW1R/digest.txt)
+  the revised pulse circuit got all four right in 986 of 1,152
+  groups. Asking in succession gave 960. New wording gave only 647.
+  A GRU with longer unchanged practice got 239, 29 and 62.
+  With the same revised practice it got zero in each. These are
   single-word choices supplied at a fixed time.
 * **Memory on the wires.** [A separate 80-node circuit](round2/results/CA1/digest.txt)
   recalled both versions of the same question in 2,303 of 2,304

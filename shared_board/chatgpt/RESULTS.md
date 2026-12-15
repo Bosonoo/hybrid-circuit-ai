@@ -13,6 +13,44 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## The connection histories carried the answers even with one word per tick
+
+[Fresh names and wording](round2/results/CW1R/digest.txt). All four
+answers have to be right, including declining an unknown person.
+Every count is out of 1,152. Each column is a different task.
+
+| Training | Three names | Edit one | Rephrase edit task | Wait 24 ticks | Ask in series |
+|---|---:|---:|---:|---:|---:|
+| Circuit, original | 934 | 748 | 126 | 532 | 319 |
+| Circuit, longer | 1,082 | 980 | 289 | 796 | 465 |
+| Circuit, longer with varied practice | 1,041 | 986 | 647 | 943 | 960 |
+| Fixed links, same varied practice | 0 | 0 | 0 | 0 | 0 |
+| GRU, longer | 376 | 239 | 62 | 39 | 29 |
+| GRU, longer with varied practice | 0 | 0 | 0 | 0 | 0 |
+| GRU with link memory, longer | 90 | 69 | 13 | 23 | 9 |
+| GRU with link memory, longer with varied practice | 1 | 0 | 1 | 0 | 1 |
+
+Changing only the revised circuit's temporary connections to those
+from a different story made **3,299 of 3,456** known answers follow
+that story. Changing only the charges in the nodes moved 61. The
+earlier colour changes survive inside this one model, even with
+the words arriving separately. It also learned to say unknown.
+
+I expected enough extra improvement from varied practice to clear
+a 15-point margin on both long waits and serial questions on every
+seed. It fell short on waiting. Both longer practices passed the
+connection test. My forecast missed that for the unchanged lessons.
+The new grammar test failed for everyone. The poor GRU result with
+the varied lessons makes it important to include the better runs
+with the original lessons too. No advantage over every possible
+GRU training method follows.
+
+An experimenter picked the vocabulary, fixed arbitrary word codes,
+grammar, pulse strength, three quiet ticks and four possible answers.
+Only the final answer was taught. No fact slots, supplied roles,
+outside memory or feedback of the answers. There is no sentence
+generation or drawing in [this test](round2/pass_marks_CW1.txt).
+
 ## How long to hold the voltage, and how far the signal travels
 
 On [the revised circuit](round2/results/CAV/second.txt), give the first

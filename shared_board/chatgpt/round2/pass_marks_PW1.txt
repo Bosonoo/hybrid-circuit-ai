@@ -1,0 +1,73 @@
+PW1 | Can the 80-node pulse circuit carry a conversation and a drawing?
+2026-12-15 07:36:26 UTC before implementation, word experiments and DW1R in progress.
+
+This is a transfer test of the original CA1 rule, not another DW1 or
+CA1 revision. We know DW1 did well with message-sized key, value and
+update signals. Remove that entire memory, its controller and its
+recurrent state. Can the owner's suggested network carry a real job
+in between the same input and output populations? No claim that
+conversation in this small artificial language is open dialogue.
+
+One model per run, from scratch, with DW1's local whole-line drive
+and raw absolute output clock. These two components have no previous
+turns. The only state from one message to the next is the complete
+set of pulse nodes and local connection histories. Project the current
+line to one 27-wire vector, divide it by its Euclidean norm and present
+for one tick only. Let it run through three blank ticks exactly as in
+the smallest experiment. Use a single joint readout from those last
+node values and the current message, held steady while spelling or
+drawing. No other signal from any prior message. No outside store,
+selected targets, transcript, teacher replies, task tags, supplied
+timing of edits or trained lookup keys. No state reset at blank lines.
+A real empty line from the text is treated like any event. Batching
+alone may be padded. No classified prompts or distinct drawing path.
+
+C. CA1's complete voltage step including all 6,400 changeable links
+and 80 node voltages. F. Same circuit and same starts except no local
+histories. G. Ordinary GRU, 58 values, same as CA1. P. GRU with
+the same state budget as C, low-rank recurrent gates and the same
+local history equation as CW1. Same parameter budget within 1% for
+all four full models. C F use the DW1 circuit word and reply cells.
+G P use the DW1 GRU word and reply cells. Credit differences
+accordingly, only C vs F isolates whether local wire memory helps
+in a circuit. This is a smaller system than the DW1 key/value model.
+Include total and cross-turn memory costs and expose the wiring.
+
+Three seeds each. Inputs and practice match DW1 at the byte level.
+Identical 18,000 update schedule, 16 pairs of 6-20-turn visits per
+batch, same loss and number of messages. Only labels are correct
+reply lines or pen steps and termination. Give the small recurrent
+core the same boosted learning rate in all four. Exact recipe and
+untrained checks before fitting. Only the last update. No training
+on reserved pictures or sessions over 20 turns. No checkpoint choice.
+No initial trained weights. At most one registered revision.
+
+Repeat the DW1 short, long, fresh and extended readers, all their
+scores and the cold reopen. Same thresholds for V0, B1 to B8, N R
+A S. For H compare C with G and P on both tasks, G with C, P with C,
+F with G. Keep the original H prerequisites. At most one H mark per
+family. Include each case, no credit for pooled means. For every mark
+all three seeds on both reader pairs must pass. New tests on short
+readers, about conversations rather than single pulses, per seed:
+  M. C only. >=15 points ahead of F on told answers and >=15 points
+     lost by C when clearing the temporary links while keeping the
+     nodes every turn, >=50% intact told. For P report the drop too.
+  D. Does giving the last pulse time help? Repeat with a copy of
+     the first-tick readout on every prompt. Only read this copy.
+     Always continue the original state through the whole four ticks
+     into the next message. Require >=50% ordinary told accuracy and
+     >=15 points more correct from tick four than from tick one.
+  U. Also feed the same message for all four ticks at full strength
+     on a copy, and separately at quarter strength each. Do not pass
+     changes to the next message. U requires >=50% ordinary told,
+     no more than five points lost at quarter, at least ten lost at
+     full strength. No earlier response fed back. These are offline
+     probes of a model trained with a brief input, not new policies.
+For any revision require a fresh additional pair with new seeds.
+Estimated USD 1-2.50. No change to the primary B1 exam.
+
+Forecast V0 B3 B5 B8 pass for C F G P. Also B1 B2 B6 D for C
+and P, M on C. I predict no other passes including B4 or B7.
+I expect the drop
+from link removal to be small for a model with recurrent gates.
+No claim of positive transfer until measured.

@@ -61,14 +61,14 @@ def engine(net,rows,use_graph):
     return step
 
 
-def validate(device,graph,factory=make):
+def validate(device,graph,factory=make,names=("C1","G1")):
     c = Codec()
     pool = Pool(c,1,80)
     h = hashlib.blake2b()
     x = pool.step(7,h,device)
     other = pool.step(88,h,device)
     sizes = []
-    for n in ("C1","G1"):
+    for n in names:
         net = factory(n).to(device)
         sizes.append(size(net))
         begin = digest(net.state_dict())
@@ -109,7 +109,10 @@ def validate(device,graph,factory=make):
             for cut in ("links","cells","both"):
                 v,_ = net(z,cut=cut)
                 torch.testing.assert_close(v[:,0],whole[:,0],atol=.0004,rtol=.002)
-                assert (v[:,1:]-whole[:,1:]).abs().max()>.001
+                if cut=="links" and state.links.numel()==0:
+                    assert torch.equal(v,whole)
+                else:
+                    assert (v[:,1:]-whole[:,1:]).abs().max()>.001
         print(n,size(net),sum(v.numel() for v in net.rest(1)),"online and gradient checks passed",flush=True)
     assert abs(sizes[0]/sizes[1]-1)<.01
 
@@ -118,8 +121,8 @@ def snapshot(t):
     return {k:v.detach().cpu().clone() for k,v in t.items()}
 
 
-def fit(n,codec,pool,device,use_graph,tag="DW1",steps=UPDATES,factory=make):
-    assert n in NAMES and pool.seed==int(n[1]) and steps%300==0
+def fit(n,codec,pool,device,use_graph,tag="DW1",steps=UPDATES,factory=make,pulse_rate=1.):
+    assert n in getattr(factory,"allowed",NAMES) and pool.seed==int(n[1]) and steps%300==0
     stem = tag+"_"+n
     WORK.mkdir(exist_ok=True,parents=True)
     file = WORK/(stem+".pt")
@@ -135,6 +138,8 @@ def fit(n,codec,pool,device,use_graph,tag="DW1",steps=UPDATES,factory=make):
     groups = {}
     for k,p in net.named_parameters():
         scale = 4.4 if k.endswith((".pair",".logit_g",".rest")) else 1.
+        if k.startswith("pulsecore."):
+            scale = pulse_rate
         groups.setdefault(scale,[]).append(p)
     opt = torch.optim.AdamW([dict(params=v,scale=k) for k,v in groups.items()],
                             lr=PEAK,weight_decay=.0005,fused=device=="cuda")

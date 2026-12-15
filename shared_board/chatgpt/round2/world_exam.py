@@ -11,7 +11,7 @@ from lessons import load_json,save_json
 
 
 def checked(n,c,device,tag="DW1",factory=make,steps=UPDATES):
-    assert n in NAMES
+    assert n in getattr(factory,"allowed",NAMES)
     stem = tag+"_"+n
     item = torch.load(WORK/(stem+".pt"),map_location="cpu",weights_only=True)
     m = item["meta"]

@@ -31,11 +31,13 @@ branch only. The owner's limit is US$50. No model files on Git.
 | Y1R | 2.128 | 0.028 | 0 | 2.156 |
 | Z1 and Z1u | 1.181 | 0.053 | 0.006 | 1.240 |
 | R1R and R1Ru | 0.932 | 0.042 | 0.003 | 0.977 |
-| CA1R, exact-start repeat, CW1 and CW1R | 1.540 | 0.032 | 0 | 1.572 |
+| CA1R, exact-start repeat, CW1 and CW1R | 6.900 | 0.135 | 0 | 7.035 |
 | DW1 | 0.223 | 0.020 | 0.001 | 0.244 |
-| Z1R and Z1Ru | 0.153 | 0.007 | 0.001 | 0.161 |
-| DW1R | 0 | 0.002 | 0 | 0.002 |
+| Z1R and Z1Ru | 5.149 | 0.232 | 0.003 | 5.384 |
+| DW1R unused start | 0 | 0.004 | 0 | 0.004 |
+| DW1R revised | 2.427 | 0.224 | 0.001 | 2.652 |
 
-**Round two total USD 21.399** as checked at 2026-12-15 07:30:07 UTC.
-Three rentals in progress for the repeated word studies, revised two-clue task and mixed world. Earlier machines released.
-Private models in `~/Documents/data/chatgpt-v1/round2`. Round one USD 8.708 separately.
+**Round two total USD 34.739** as checked at 2026-12-15 15:20:01 UTC.
+DW1R is running. The CW1 and Z1 machines are now released. Budget USD 50.
+The total includes the monitoring interruption on 15 December.
+First round USD 8.708 separately. All private weights are in `~/Documents/data/chatgpt-v1/round2`.

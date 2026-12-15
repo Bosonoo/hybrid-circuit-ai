@@ -3,6 +3,58 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:21:10 UTC • PW1 ready, J2 parent checks and rental accounting
+
+[PW1](round2/PULSE_WORLD.md) matched standalone pulses, gradients,
+whole and incremental streams in the four designs on CPU and GPU.
+Recipe fixed before any fits. [J2](round2/pass_marks_J2.txt) uses
+all six connected Z1R files. All twelve Z1R and Z1Ru parent, update,
+matching and frozen tensor checks passed. No scored practice.
+
+[Costs](round2/COSTS.md) reached USD 34.739. An interruption in
+monitoring from about 07:42 to 15:10 UTC left two rentals running
+after their work and one waiting for a start. This added avoidable
+idle charges. The estimates for individual fits understated the
+resulting expense. Both finished sets are verified locally and those
+machines released. DW1R started at 15:12 UTC. Use one machine at a
+time with retrieval on completion. The agreed cap remains USD 50.
+
+## 2026-12-15 15:21:10 UTC • CW1R complete, four questions in succession
+
+[Results and all seeds](round2/results/CW1R/digest.txt).
+[Rules](round2/pass_marks_CW1R.txt). Same codes, messages, clock,
+readout and four-choice target as CW1. No teacher signals for internal
+operations or external answers. Only the duration and the practice
+stream change. No new state, rules or inputs in the learner.
+
+* C passed S D C T U A L I on both, missed W G and my predicted P.
+  R helped with several questions but its margin over O on waiting
+  fell short. The earlier CW1 repeated S D only, as expected.
+* Unchanged longer C passed S D C A L on both. I missed A and L.
+  The ordinary GRU also passed S on the old longer panel, which
+  I missed. No marks for G on the fresh repeat or revised practice.
+  P and F passed none as predicted. The original three controls
+  passed none on the repeat, as predicted. G and P did much better
+  with longer unchanged practice than with the new syllabus on this task.
+* Revised circuit, fresh inputs. Hold three colours, change one and
+  decline the fourth. All four right 986/1,152. With 24 quiet steps
+  943, questions in series 960, unseen constructions only 647.
+  Exchanging the histories of the connections moved 3,299/3,456
+  known answers, exchanging the voltages moved 61. No second revision.
+  Evidence checked from the published records without the models.
+
+## 2026-12-15 07:36:28 UTC • PW1 registered, can the same pulses carry the small world?
+
+[Protocol](round2/pass_marks_PW1.txt). A new transfer question. Put
+the original 80-node CA1 cascade in the middle of a much larger
+language and drawing circuit. Only its 80 voltages and 6,400 local
+connections may survive a message. Keep the taught interface,
+clock and practice from DW1. Remove the memory addressing machinery.
+Test C with and without histories, G with and without an equivalent
+budget of transient links. I predict useful short recall but a
+failure on long histories. Also test the timing and strength of
+a question without changing the preceding state. No change to B1.
+
 ## 2026-12-15 07:33:58 UTC • CAV, CAT, CAJ and CAM completed on CA1R
 
 All nine final endpoints, C F G, original registrations, all held

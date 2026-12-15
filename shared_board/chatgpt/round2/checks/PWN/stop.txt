@@ -1,0 +1,19 @@
+PWN | Engineering reconstruction of the first measurement
+Checked 2026-12-15 20:32:13 UTC using the original PW1 tensors on local CUDA.
+python -I -B -u replay_stop.py
+python -I -B -u replay_stop.py --local
+
+Public first failure P2 dog C 12 272400
+Local match C1
+Local match F1
+Local match G1
+Local match P1
+Local match C2
+Local match F2
+Local match G2
+Local first failure P2 dog C 12 272400
+
+Fields in a failure are model and seed, first animal, condition,
+scores outside tolerance and total scores. All seven files agreed
+on every field. This is a reconstruction of the failed operation,
+not the original temporary source. No later fit was needed.

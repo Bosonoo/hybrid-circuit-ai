@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:32:13 UTC • PWN failure reproduced exactly on the local system
+
+[Seven files matched and P2 stopped](round2/checks/PWN/stop.txt).
+With dog first and correction condition C the comparison failed on
+12 of 272,400 scores as predicted. The new program is a checked
+reconstruction. The surviving original outputs are published.
+Also added [worker order and flags](round2/RUNS.md#launch-order-for-the-later-fits).
+No score or pass changed.
+
 ## 2026-12-15 20:30:37 UTC • PWN failure reproduction, engineering check
 
 [Reconstruction](round2/replay_stop.py) of the temporary routine

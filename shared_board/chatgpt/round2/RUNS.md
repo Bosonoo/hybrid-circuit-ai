@@ -204,6 +204,46 @@ from W1R. F1R retains the F1 fit but puts back the W1R word
 embeddings. The revision tests include the new W1Rf and F1Rf
 panels. Continue at `assemble.py --base F1R` in the main recipe.
 
+## Launch order for the later fits
+
+The family files give the construction and evaluation commands.
+This table supplements those with exact trainer flags and the
+order in which a worker could claim the next name. The CPU
+thread settings for these fits were `MKL_NUM_THREADS=1`,
+`OMP_NUM_THREADS=1` and `OPENBLAS_NUM_THREADS=1`. Each worker saw
+one GPU. The initial test was `python -I -B -u SCRIPT check FLAGS`
+on a single GPU, and the fits used `python -I -B -u SCRIPT NAMES FLAGS`.
+Script and flags are the following two columns.
+
+| Fit | Script | Flags | Order |
+|---|---|---|---|
+| DW1R | [world_revision.py](world_revision.py) | `--device cuda` | two lists |
+| J2 | [contact_fit.py](contact_fit.py) | `--source Z1R --device cuda` | two lists |
+| K2 | [tap_fit.py](tap_fit.py) | `--source J2R --device cuda` | two lists |
+| PW1 | [pulse_world.py](pulse_world.py) | `--device cuda` | pulse |
+| CP1 | [chain_pulse_fit.py](chain_pulse_fit.py) | `--device cuda` | pulse |
+| FP1 | [fixed_signal_fit.py](fixed_signal_fit.py) | `--device cuda` | pulse |
+| J2R | [pressure_fit.py](pressure_fit.py) | `--source Z1R --device cuda` | clicks |
+| CP1R | [answer_time_fit.py](answer_time_fit.py) | `--device cuda` | pulse |
+| PW1R | [pulse_local.py](pulse_local.py) | `--device cuda` | pulse |
+| BN1 | [binding_fit.py](binding_fit.py) | `--device cuda` | interleaved |
+
+* Two lists used two concurrent processes. One took `C1 G2 C3`,
+  the other `G1 C2 G3`, in one invocation each.
+* With a queue each claimed name was a separate process. A
+  worker searched from the start and took the first name still
+  available. Each fit has its own seed and matching practice.
+  Completion order can differ from claim order.
+* The pulse queue was `P1 C2 P3 C1 P2 C3 G1 F2 G3 F1 G2 F3`.
+* The clicks queue was `C1 C2 C3 G1 G2 G3`.
+* The interleaved queue was `AP1 BP1 BC2 AC2 AP3 BP3 BC1 AC1 AP2 BP2 BC3 AC3 BG1 AG1 AF2 BF2 BG3 AG3 AF1 BF1 BG2 AG2 AF3 BF3`.
+  A and B denote different orders of the same examples. Both
+  groups start from the original untrained PW1 tensors.
+
+PW1R and BN1 are shown as scheduled until their receipts are in
+the ledger. The exact software for a failed CP1R launch is
+linked [below](#cp1r-failed-startup).
+
 ## Later diagnostics
 
 Use the same six names as above. Follow the [parent stages](README.md)
@@ -255,7 +295,17 @@ official evaluation uses double precision, a tolerance of
 all="C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3"
 python -I -B pulse_names.py $all --source PW1
 python -I -B receipts.py
+python -I -B replay_stop.py
+python -I -B replay_stop.py --local
 ```
+
+[Reconstruction](replay_stop.py) · [Observed stopping point](checks/PWN/stop.txt).
+The first replay needs only public files. The local version repeats
+the calculation on CUDA with the original private PW1 weights.
+It raised the expected discrepancy on P2, dog first, correction
+condition C, after matching all fields in seven complete files.
+The script treats only that exact outcome as a successful replay.
+Single precision results may depend on hardware and libraries.
 
 ### Word repeat
 

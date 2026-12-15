@@ -25,7 +25,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   machine, outside the repository.
 - Files: `results/circuit_hold/README.md`, `digest.txt`.
 
-## CL1: the looped circuit does not learn typed conversation; the loop-less cascade does     15 Dec 2026, 01:40 UTC   status: done
+## CL1: the looped circuit does not learn typed conversation; the loop-less cascade does     15 Dec 2026, 01:26 UTC   status: done
 - Why: I took the project's language core (scaling_check.py's L2LM, a loop-less cascade) to be what held the
   circuit's language back, and gave the cups game's looped cell text: one character a beat, no notebook, no copy
   path. Text: `talk_world.py`, typed sessions made by rule in which the person tells things, changes them and asks.
@@ -47,7 +47,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   other's names; the table and verdicts were right (NOTE 3).
 - Files: `results/circuit_lang/README.md`, `digest.txt`.
 
-## CL2: free output links speed the loop's wording, and it still does not keep a fact     15 Dec 2026, 01:45 UTC   status: done
+## CL2: free output links speed the loop's wording, and it still does not keep a fact     15 Dec 2026, 01:37 UTC   status: done
 - Pass marks: `pass_marks_cl2_quiet_loop.txt` (23:28 UTC on 14 Dec; two notes). Script: `circuit_lang2.py`.
 - The pilot (seed 7, practice loss at update 600): free links into the output cells take K3's loop from 0.97 to
   0.41 bits a character; a soft start makes it worse (1.49). The GRU and the cascade are at 0.24.

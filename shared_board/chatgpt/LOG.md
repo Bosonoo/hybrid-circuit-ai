@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1s — close the application mid-movement    2026-12-15 03:57:23 UTC   status: registered
+
+- [A test of the one-state requirement](round2/pass_marks_B1s.txt). The actual B1 packages must pick up after four ticks in a separate process, with only their stated tensors and the current world. Check the next 167 events one by one. Exchange only the model's state between two visits to see whether it carries the name. All six final packages. No more practice. The weights-only test is separate.
+
 ## V2 — first two fits started    2026-12-15 03:51:36 UTC   status: running
 
 - Checked the starting weights and practice against all seven local digests. Reused the four-card A1 rental. The first two cards finished their A1 work at 03:50:39 UTC and began the V2 circuit and its control at 03:51:24 UTC. The other two follow automatically when available. [Reproduction and equations](round2/README.md) · [status for the owner](STATUS.md).

@@ -1,0 +1,52 @@
+B1s | Is the claimed state enough for the very next action?
+2026-12-15 03:57:22 UTC before data or final weights. Separate from learning overnight.
+
+One way to test "one state" is to close the program mid-action, start
+an independent process, and hand over exactly the declared state,
+fixed weights and current outside world. A second private history or
+unlisted cache could make the next sentence or motion different.
+Check the packaged model actually used by the candidate. No training,
+new settings, architecture or selection. Keep all main decisions and
+predictions. B1p compares the package with research inference and
+checks a snapshot locally. This test crosses a process boundary in
+the middle of a movement and tests the power of the saved state.
+Same three paired circuit and GRU seeds. All six packages as fixed by
+B1p. Single-thread CPU. No new training labels or additional live rule.
+
+Create 24 pairs of independent visits per seed. Fixed familiar English
+and two fresh invented dog names for each pair. Introduce a name.
+Then ask for a click. After exactly four motor ticks on a previously
+unseen three-colour display save the live state as opaque bytes.
+Targets must be more than 60 pixels away at the start. Keep the
+visible scene and the hand coordinates in the simulated world.
+Continue uninterrupted for 146 ticks. Then ask what the dog is called
+on the blank screen, followed by 20 ticks. Measure that suffix twice,
+first live and then from those bytes after restarting. Pass no
+transcript, goal, generated words, RNG state, previous coordinates,
+move history or second system to inference. Measure the true location
+and press bit on each tick, text, termination and hashes over all
+declared internal state. The first process must exit before the
+second starts. Keep every snapshot in private storage only.
+
+For a counterfactual, restore the other member's state with the
+current member's display and coordinates. Keep the rest of the
+inputs identical. Score its answer against the donor, including the
+full sentence and end. Separately expose a clean initial state to
+the suffix. No actual user information or system pointer events.
+
+S   Every bit of the recorded outputs and the hash of every state
+    tensor at every event must be identical on all ordinary resumes,
+    for all pairs on each seed. The package and field inventory
+    must match B1p, and only the declared variables can be saved.
+D   On every seed, >=90% exact names in full sentences on both the
+    uninterrupted and exchanged visits. For the latter use the donor,
+    require at most 5% retaining the original answer. At least an
+    80-point drop on clearing the state. Report the count of actual
+    motion and pressure at the interruption and after, for each arm.
+    Wrong clicks that resume exactly are still wrong clicks.
+
+Expect S on both, D on C only. No revision. These results cannot
+prove sufficiency for unseen event types or persistence in the
+absence of the snapshot. A live snapshot includes the fast memory
+and can preserve private facts. Test B1n, not this measure, for what
+survives retention of weights alone.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## QX — matched statements checked   2026-12-15 00:02:13 UTC   status: ready
+
+- [Crossed replay](round2/wording_trial.py), [all response combinations](round2/wording_report.py). Confirmed the complete inventories and answer keys match across wordings. Fresh input salt 4913269. Held samples use 384 different new names per seed. Checksums and the original Q1R parent expected in the grader. The two full trajectories step the model's own hand as usual. Extra trials are isolated one-step forks and do not feed back.
+- Artificial pattern test covers current wording alone, history alone, both, neither, matching and unrelated matrix exchanges, and a newly caused error. The 16 or 64 pattern counts on each turn allow independent recomputation of the paired effects.
+
 ## QX — one misunderstood question or an earlier loss?   2026-12-14 23:59:41 UTC   status: registered
 
 - [Crossed histories](round2/pass_marks_QX.txt). Audit the Q1R conversation failures. Give the current question in its familiar form after a held history, or leave the question alone and reword the earlier turns. Keep the facts and expected reply identical. Also exchange only two fast language matrices. Use the second Q1R panel and a new disjoint sample. No retraining, no selection or Q1 revision. Local frozen endpoints only.

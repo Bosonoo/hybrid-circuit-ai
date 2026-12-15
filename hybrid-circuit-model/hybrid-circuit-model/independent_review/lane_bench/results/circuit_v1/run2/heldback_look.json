@@ -1,6 +1,7 @@
 {
  "set": "run2",
  "arm": "CF",
+ "world": 1,
  "seeds": [
   1,
   2,
@@ -23,7 +24,12 @@
      "want": "222666",
      "reply": "222666888",
      "kind": "other picture",
-     "what": "a small left hook going down",
+     "what": {
+      "drew": "a small left hook going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -32,7 +38,12 @@
      "want": "222666",
      "reply": "888444",
      "kind": "other picture",
-     "what": "a small left corner going up",
+     "what": {
+      "drew": "a small left corner going up",
+      "differ": [
+       "way"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -50,7 +61,12 @@
      "want": "666888444",
      "reply": "666888444222",
      "kind": "other picture",
-     "what": "a small left square going right",
+     "what": {
+      "drew": "a small left square going right",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -68,7 +84,12 @@
      "want": "888444222666",
      "reply": "222666888444",
      "kind": "other picture",
-     "what": "a small left square going down",
+     "what": {
+      "drew": "a small left square going down",
+      "differ": [
+       "way"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -77,7 +98,12 @@
      "want": "444222444222",
      "reply": "444222666",
      "kind": "other picture",
-     "what": "a small left hook going left",
+     "what": {
+      "drew": "a small left hook going left",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -86,7 +112,12 @@
      "want": "444222444222",
      "reply": "444444222222444444222222",
      "kind": "other size",
-     "what": "a big zigzag going left",
+     "what": {
+      "drew": "a big zigzag going left",
+      "differ": [
+       "size"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -104,7 +135,12 @@
      "want": "888888",
      "reply": "222222",
      "kind": "other picture",
-     "what": "a big line going down",
+     "what": {
+      "drew": "a big line going down",
+      "differ": [
+       "way"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -122,7 +158,12 @@
      "want": "444444888888",
      "reply": "222222444444",
      "kind": "other picture",
-     "what": "a big right corner going down",
+     "what": {
+      "drew": "a big right corner going down",
+      "differ": [
+       "way"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -140,7 +181,12 @@
      "want": "222222444444888888",
      "reply": "222222444444888888666666",
      "kind": "other picture",
-     "what": "a big right square going down",
+     "what": {
+      "drew": "a big right square going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -149,7 +195,12 @@
      "want": "666666222222444444888888",
      "reply": "666666222222444444",
      "kind": "other picture",
-     "what": "a big right hook going right",
+     "what": {
+      "drew": "a big right hook going right",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -158,7 +209,12 @@
      "want": "666666222222444444888888",
      "reply": "666666222222444444",
      "kind": "other picture",
-     "what": "a big right hook going right",
+     "what": {
+      "drew": "a big right hook going right",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     }
    ],
@@ -317,7 +373,12 @@
      "want": "222666",
      "reply": "222",
      "kind": "other picture",
-     "what": "a small line going down",
+     "what": {
+      "drew": "a small line going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -335,7 +396,12 @@
      "want": "666888444",
      "reply": "666888666888",
      "kind": "other picture",
-     "what": "a small zigzag going right",
+     "what": {
+      "drew": "a small zigzag going right",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -362,7 +428,12 @@
      "want": "888444222666",
      "reply": "888888444444222222666666",
      "kind": "other size",
-     "what": "a big left square going up",
+     "what": {
+      "drew": "a big left square going up",
+      "differ": [
+       "size"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -371,7 +442,12 @@
      "want": "444222444222",
      "reply": "444222666",
      "kind": "other picture",
-     "what": "a small left hook going left",
+     "what": {
+      "drew": "a small left hook going left",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -380,7 +456,12 @@
      "want": "444222444222",
      "reply": "666888666888",
      "kind": "other picture",
-     "what": "a small zigzag going right",
+     "what": {
+      "drew": "a small zigzag going right",
+      "differ": [
+       "way"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -389,7 +470,12 @@
      "want": "888888",
      "reply": "888888444444",
      "kind": "other picture",
-     "what": "a big left corner going up",
+     "what": {
+      "drew": "a big left corner going up",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -398,7 +484,12 @@
      "want": "888888",
      "reply": "888",
      "kind": "other size",
-     "what": "a small line going up",
+     "what": {
+      "drew": "a small line going up",
+      "differ": [
+       "size"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -407,7 +498,12 @@
      "want": "444444888888",
      "reply": "444444888888666666",
      "kind": "other picture",
-     "what": "a big right hook going left",
+     "what": {
+      "drew": "a big right hook going left",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -416,7 +512,12 @@
      "want": "444444888888",
      "reply": "666666222222",
      "kind": "other picture",
-     "what": "a big right corner going right",
+     "what": {
+      "drew": "a big right corner going right",
+      "differ": [
+       "way"
+      ]
+     },
      "echo_right": false
     },
     {
@@ -425,7 +526,12 @@
      "want": "222222444444888888",
      "reply": "222222444444888888666666",
      "kind": "other picture",
-     "what": "a big right square going down",
+     "what": {
+      "drew": "a big right square going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -434,7 +540,12 @@
      "want": "222222444444888888",
      "reply": "222222444444888888666666",
      "kind": "other picture",
-     "what": "a big right square going down",
+     "what": {
+      "drew": "a big right square going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -611,7 +722,12 @@
      "want": "222666",
      "reply": "222",
      "kind": "other picture",
-     "what": "a small line going down",
+     "what": {
+      "drew": "a small line going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -620,7 +736,12 @@
      "want": "222666",
      "reply": "222",
      "kind": "other picture",
-     "what": "a small line going down",
+     "what": {
+      "drew": "a small line going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -629,7 +750,12 @@
      "want": "666888444",
      "reply": "666888",
      "kind": "other picture",
-     "what": "a small left corner going right",
+     "what": {
+      "drew": "a small left corner going right",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -638,7 +764,12 @@
      "want": "666888444",
      "reply": "666888",
      "kind": "other picture",
-     "what": "a small left corner going right",
+     "what": {
+      "drew": "a small left corner going right",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -647,7 +778,12 @@
      "want": "888444222666",
      "reply": "888444222",
      "kind": "other picture",
-     "what": "a small left hook going up",
+     "what": {
+      "drew": "a small left hook going up",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -656,7 +792,12 @@
      "want": "888444222666",
      "reply": "888888444444222222666666",
      "kind": "other size",
-     "what": "a big left square going up",
+     "what": {
+      "drew": "a big left square going up",
+      "differ": [
+       "size"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -674,7 +815,12 @@
      "want": "444222444222",
      "reply": "444222",
      "kind": "other picture",
-     "what": "a small left corner going left",
+     "what": {
+      "drew": "a small left corner going left",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -683,7 +829,12 @@
      "want": "888888",
      "reply": "888888666666",
      "kind": "other picture",
-     "what": "a big right corner going up",
+     "what": {
+      "drew": "a big right corner going up",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -692,7 +843,12 @@
      "want": "888888",
      "reply": "888",
      "kind": "other size",
-     "what": "a small line going up",
+     "what": {
+      "drew": "a small line going up",
+      "differ": [
+       "size"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -701,7 +857,12 @@
      "want": "444444888888",
      "reply": "666666222222",
      "kind": "other picture",
-     "what": "a big right corner going right",
+     "what": {
+      "drew": "a big right corner going right",
+      "differ": [
+       "way"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -710,7 +871,12 @@
      "want": "444444888888",
      "reply": "444444222222",
      "kind": "other picture",
-     "what": "a big left corner going left",
+     "what": {
+      "drew": "a big left corner going left",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -719,7 +885,12 @@
      "want": "222222444444888888",
      "reply": "222222444444888888666666",
      "kind": "other picture",
-     "what": "a big right square going down",
+     "what": {
+      "drew": "a big right square going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -728,7 +899,12 @@
      "want": "222222444444888888",
      "reply": "222222444444888888666666",
      "kind": "other picture",
-     "what": "a big right square going down",
+     "what": {
+      "drew": "a big right square going down",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -737,7 +913,12 @@
      "want": "666666222222444444888888",
      "reply": "666666888888666666888888",
      "kind": "other picture",
-     "what": "a big zigzag going right",
+     "what": {
+      "drew": "a big zigzag going right",
+      "differ": [
+       "shape"
+      ]
+     },
      "echo_right": true
     },
     {
@@ -746,7 +927,12 @@
      "want": "666666222222444444888888",
      "reply": "666222444888",
      "kind": "other size",
-     "what": "a small right square going right",
+     "what": {
+      "drew": "a small right square going right",
+      "differ": [
+       "size"
+      ]
+     },
      "echo_right": true
     }
    ],

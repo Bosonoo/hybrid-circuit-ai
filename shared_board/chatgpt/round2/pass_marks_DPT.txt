@@ -1,0 +1,50 @@
+DPT | Where does the model FIRST depart from the required pen path?
+2026-12-15 20:24:56 UTC. Additional tabulation of the DPA replies only.
+The first three DPA designs and some substitutions are already public.
+The hypotheses below are informed by those outcomes. PW1R is still
+in training or queued and supplies the prospective comparison.
+Do not train, interpolate, re-fit or use a different group of pictures.
+This is a diagnostic for the handoff, no model or release claim.
+
+Same three seeds, all circuit families, changing-link controls and
+GRUs as DPA, with identical questions, states and independent answers.
+Include both delays, the eight familiar neighbours, and the eight
+held triples. Score all original drawings and named requests. Do
+not use the examiner's state edits. Whole answers still require a
+newline. No new labels for the models. The scoring program knows the
+correct path. It gets no credit for suggesting a different answer.
+
+Start at the beginning and stop scoring a drawing at the first wrong
+character. The required action is start for the first step, straight
+for another step of the same leg, turn for the first step of a later
+leg and end for a newline. Record opportunities at every such position
+with the entire prefix correct, including the position of a first
+error. Only score accessible decisions. A complete drawing has no
+error. A missing decision is always wrong, even a missing newline.
+Keep a table of which action was made instead. Count an invalid
+movement at a boundary as a boundary error too. Print results by shape
+and pooled, separate familiar and held, and count cases where a
+correct verbal description coexists with the first error at a leg
+boundary. Also compare normal recall with the same named request.
+These rates describe the observed prefix, never an intervention
+that fed the model the correct prefix. Exact neighbouring pictures
+and all wrong answers must reconcile with the DPA counts.
+
+For each design and family require the following on ALL three seeds
+at BOTH delays separately. Decisions on unedited held drawings from
+memory only. F at least 95% of held drawings complete the correct
+first leg and at least 95% of familiar drawings are exact. T at least
+16 errors and at least 75% of errors at a turn or end, on the held
+drawings. B requires T and at least 70% of all held drawing errors
+at a turn or end despite the correct description of the same state.
+N at least 16 held cases wrong on both questions and at least 50%
+of these with exactly the same position and wrong next character.
+A secondary table repeats the boundary calculation after dropping
+all legal wrong drawings. No pass line on this subset. Legal drawings
+with the same size and starting direction must diverge at a boundary
+by construction. Interpreting that fact alone would be circular.
+No pooling to reach a pass. Eight held pictures limit any inference.
+
+Predictions. DW1 C F T B, G F T only. DW1R C none and G F only.
+PW1 and PW1R C T only, F G P none. No family gets N. These are
+expectations after seeing the DPA tables on all but PW1R.

@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:24:56 UTC • DPT registered, first wrong character of each path
+
+[Diagnostic plan](round2/pass_marks_DPT.txt). DPA already shows
+a striking concentration of legal shape substitutions. At the
+correct size and initial heading any wrong legal shape must first
+differ at a junction or the end. What happens on the **invalid**
+paths too? Count every reached decision including the failed one,
+the required move and what the network actually did. Same frozen
+outputs, all trained controls and seeds. No rental, intervention
+or new training. Predictions for the first three designs informed
+by earlier replies. We have yet to see PW1R.
+
 ## 2026-12-15 20:20:44 UTC • DPA first three designs complete, a line that would not stop
 
 [All 24 models](round2/results/DPA/digest.txt), [scores for each

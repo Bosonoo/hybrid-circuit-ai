@@ -46,6 +46,7 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 from torch import nn
+from torch.utils.checkpoint import checkpoint
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -93,7 +94,7 @@ class Cascade(nn.Module):
     def __init__(self, V_, width, seed, dev, hold=False, loop=False):
         super().__init__()
         self.V, self.W, self.hold, self.loop = V_, width, hold, loop
-        self.cut, self.force = False, {}
+        self.cut, self.force, self.ckpt = False, {}, True
         W = width
         torch.manual_seed(seed)
         f64 = dict(dtype=torch.float64, device=dev)
@@ -266,8 +267,25 @@ class Cascade(nn.Module):
                 us.append(u.mean(1))
         if probe is not None:
             probe.update(vk=torch.stack(ends, 1), mk=torch.stack(ms, 1), uk=torch.stack(us, 1))
-        mids = torch.stack(mids, 1).view(Bn, N, n)
-        return torch.sigmoid(gk * (mids - gc)), vc
+        return torch.stack(mids, 1).view(Bn, N, n), vc
+
+    def _run(self, ck, k, lay, kinds, vs, v0, probe):
+        """Layer k from the voltages of everything it reads. kinds: for each source, the number of its gates' bank,
+        or "k" for the looped layer, whose cells are read through their own sharp gate and one minus it. With ck the
+        layer's working is not kept for the way back but worked again there (as scaling_check.L2LM does): the same
+        numbers for less memory."""
+        def f(*ts):
+            ps, ns = [], []
+            for kind, t in zip(kinds, ts):
+                if kind == "k":
+                    p = torch.sigmoid(self.k_kgain * self.k_sharp.clamp(-2.0, 2.0).exp() * (t - self.k_centre))
+                    n = 1.0 - p
+                else:
+                    p, n = self._bank(t, kind)
+                ps.append(p)
+                ns.append(n)
+            return self._layer(k, lay, ps, ns, v0, probe)
+        return checkpoint(f, *vs, use_reentrant=False) if ck else f(*vs)
 
     def forward(self, x, st, probe=None):
         """x: (B, T) symbols. Returns the logits after every beat (B, T, V) and the state after the last beat."""
@@ -279,21 +297,17 @@ class Cascade(nn.Module):
         e_in = torch.exp(-(g_in / C_in) * DT)
         v_in = ly.parallel_scan(e_in.view(1, 1, V_).expand(Bn, N, V_).contiguous(),
                                 (1.0 - e_in).view(1, 1, V_) * (cur / g_in.clamp_min(1e-12)), st["v_in"])
-        p0, n0 = self._bank(v_in, 0)
-        v1 = self._layer(1, self.L1, [p0], [n0], st["v1"], probe)
-        p1, n1 = self._bank(v1, 1)
-        v2 = self._layer(2, self.L2, [p0, p1], [n0, n1], st["v2"], probe)
-        p2, n2 = self._bank(v2, 2)
+        ck = self.ckpt and probe is None and torch.is_grad_enabled()
+        v1 = self._run(ck, 1, self.L1, (0,), (v_in,), st["v1"], probe)
+        v2 = self._run(ck, 2, self.L2, (0, 1), (v_in, v1), st["v2"], probe)
         if self.loop:
-            p3, v3_end = self._loop(torch.cat([p1, p2], dim=-1), st["v3"], probe)
-            n3 = 1.0 - p3
+            mid3, v3_end = self._loop(torch.cat([self._bank(v1, 1)[0], self._bank(v2, 2)[0]], dim=-1), st["v3"], probe)
+            third = ("k", mid3)
         else:
-            v3 = self._layer(3, self.L3, [p0, p1, p2], [n0, n1, n2], st["v3"], probe)
-            p3, n3 = self._bank(v3, 3)
-            v3_end = v3[:, -1]
-        v4 = self._layer(4, self.L4, [p0, p1, p2, p3], [n0, n1, n2, n3], st["v4"], probe)
-        p4, n4 = self._bank(v4, 4)
-        vo = self._layer(5, self.Lout, [p0, p1, p2, p3, p4], [n0, n1, n2, n3, n4], st["vo"], probe)
+            v3 = self._run(ck, 3, self.L3, (0, 1, 2), (v_in, v1, v2), st["v3"], probe)
+            third, v3_end = (3, v3), v3[:, -1]
+        v4 = self._run(ck, 4, self.L4, (0, 1, 2, third[0]), (v_in, v1, v2, third[1]), st["v4"], probe)
+        vo = self._run(ck, 5, self.Lout, (0, 1, 2, third[0], 4), (v_in, v1, v2, third[1], v4), st["vo"], probe)
         new = dict(v_in=v_in[:, -1].detach(), v1=v1[:, -1].detach(), v2=v2[:, -1].detach(), v3=v3_end.detach(),
                    v4=v4[:, -1].detach(), vo=vo[:, -1].detach())
         return self.beta.to(dt) * vo[:, S::S], new
@@ -1020,6 +1034,18 @@ def check(dev):
         losses.append(float(loss.detach()))
     tell("9. rest() puts the picked readers back to rest and leaves the others; thirty updates lower CKH's loss",
          good9 and losses[-1] < 0.9 * losses[0], f"loss {losses[0]:.3f} -> {losses[-1]:.3f}")
+    # 10. the way back with a layer's working kept, and with it worked again
+    grads = []
+    for keep in (False, True):
+        arm.net.ckpt = keep
+        arm.net.zero_grad(set_to_none=True)
+        lg, _ = arm.run(x[:, :-1], arm.start(6), train=True)
+        F.cross_entropy(lg.reshape(-1, V), x[:, 1:].reshape(-1)).backward()
+        grads.append([p.grad.detach().clone() for p in arm.live if p.grad is not None])
+    d10 = max(float((a - b).abs().max()) for a, b in zip(*grads))
+    big10 = max(float(a.abs().max()) for a in grads[0])
+    tell("10. CKH: the gradients are the same whether a layer's working is kept or worked again on the way back",
+         len(grads[0]) == len(grads[1]) and d10 < 1e-4 * max(big10, 1.0), f"largest difference {d10:.1e} (largest gradient {big10:.1e})")
     if dev == "cuda":
         cl.fast(True)
         for name in ARMS:

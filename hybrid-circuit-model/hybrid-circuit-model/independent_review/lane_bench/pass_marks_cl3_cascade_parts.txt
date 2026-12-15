@@ -136,3 +136,15 @@ COST
 The pilot: ten short runs and up to twenty more. The marked runs: fifteen, twelve of them heavy. They wait for CL1's
 and CL2's last runs to leave the card, then take about three and a half to four and a half hours, five at a time:
 about 60 cents of the rented machine.
+
+NOTE 1 (12:10 pm Sydney time, 01:10 UTC, 15 December): ONE CHANGE TO THE SCRIPT BEFORE ANY RUN, AND WHY THE CARD IS FREE SOONER
+The selftest passed on the rented machine (items 1 to 9), and then its timing step, which is not a run of the test,
+ran out of the card's memory: the card was shared with four other runs and one arm needed more than the 4.1 GB
+left. The script now works each free-link layer again on the way back in place of keeping its working, as
+scaling_check.L2LM does. The numbers are the same (selftest 10, new: the gradients agree to the last digit shown);
+it takes less memory and more time. Nothing else is changed, and no run of the test has started.
+At 01:07 UTC I stopped two launchers of mine so that this test could start sooner: CL1's (its last two runs, the
+loop-less core's seeds 2 and 3, are not finished: seed 2 was stopped at about update 1,600 of 6,000 and seed 3 was
+never started) and CL2's (its seed 3 runs were never started). Every mark of CL1 and of CL2 had already failed on
+seed 1, so none could change; the runs then under way (CL1's TH and TL on seed 3, CL2's two arms on seed 2) were left
+to finish. Their closing notes will say the same.

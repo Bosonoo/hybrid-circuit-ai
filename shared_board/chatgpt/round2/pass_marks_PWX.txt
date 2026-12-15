@@ -1,0 +1,72 @@
+PWX | Must the weak signals meet when answering in words and pen steps?
+2026-12-15 17:52:26 UTC after CA1R and PWE on PW1, before the first PWX intervention.
+PW1R is registered and its starts are fixed. No new fit or revision.
+
+Compare the owner's proposal to let the weaker exits die away with
+the full circuit on actual message tasks. The little three-colour
+experiment already showed large losses with one exit. Here take all
+four matched 18,000-step PW1 and PW1R families, three seeds apiece.
+Use PWE A B U exactly. The original scores on PW1 are known. Repeat
+every full answer and check against the PWE records. Require identical
+input and final unaltered state fingerprints in every batch. A has
+two recent corrections. B has the same corrections earlier in the
+visit. U has recent corrections to a picture never practised. All
+histories have 24 messages before the question, longer than practice.
+
+Two interventions separately. Apply to all four steps of the final
+question only, or to all eight steps of just the two corrections
+then let the model run on normally. Repeat the four independent
+questions. Keep all answers including errors, exact termination and
+movement. No new labels in the model. We choose the positions outside
+the network as a diagnostic. The four steps, message gate, alphabet,
+decoder clock and other assistance of PW1 stay. No new persistent
+state, selection based on output or extra machine. Never use an
+intervention to change a model's ordinary grade.
+
+For each window keep exactly one incoming or one outgoing contribution
+per cell, or remove that one. Rank by absolute signed contribution
+before summing, separately at each step. Recompute the ranking as the
+trajectory changes. Also keep the strongest tenth in either direction,
+and the same count selected uniformly without regard to strength.
+Round to 8 for C F P and 6 for G. Share each random mask across the
+four variants and questions of a matched group, independently per
+tick and group. Also cut ALL outside signals. Always keep the sensor,
+bias, self signal, external word pathway, readout, local update rule
+and total load. No rescaling. Apply to the GRU candidate drive after
+reset, combining fixed and plastic paths per pair for P. Other GRU
+gates remain intact and can still exchange information. The circuit
+may still change memories on connections silenced in a step. No
+compressibility, efficiency or hard-selection claim. All comparisons
+need a model trained on full signals. No information about training
+with the restriction.
+
+Counts per seed over 768 histories on each panel. D denotes the
+corrected dog's name in a whole sentence, T the current picture
+description, P its complete pen path. Report them, the uncorrected
+cat, all three changed answers together and all four together.
+Also count entire groups with all three changes right under each
+of the four combinations, out of 192. No story subset selection.
+
+Primary marks A for each family, requiring every seed. Each requires
+ordinary D, T and P individually >=80%. No pooling. Report all marks
+separately on B and U as transfer. Use absolute percentage points.
+ R. While answering, keeping one exit loses >=30 points on D T P
+    EACH. Removing one exit loses <=10 points on each.
+ W. Same but during the two corrections only.
+ I. As R for incoming contributions.
+ J. As W for incoming contributions.
+ X. While answering, keeping the strongest tenth of exits beats
+    random exits of the same count by >=15 points on each D T P.
+ Y. Same as X for incoming contributions.
+ C. Preserve D T P within 10 points each while improving untouched
+    cat by >=25 points using only the strongest tenth of exits
+    during corrections. Both the gain and each loss are against
+    ordinary responses. This would suggest a causal way of reducing
+    interference and would still require an independent trained test.
+
+Forecast C passes R I Y on A for both versions, no other marks on
+any panel. F G P none. I expect interaction to matter more during
+the question, and think weakening the exits alone while making an
+edit is unlikely to keep the other name safe. These are interventions
+on signed inputs to the 80 or 58 core units. They do not identify
+a whole route through the word encoder, pen or reply generator.

@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:52:26 UTC • PWX registered, weaker exits in the language task
+
+[Questions and thresholds](round2/pass_marks_PWX.txt). The tiny
+colour test suffered with just one strong exit per cell. Does
+that extend to spoken corrections and actual pen steps? Silence
+links only during a correction or only while answering. Include
+all three PWE panels, both versions and both GRU comparisons.
+Forecast the C loss when answering and no selective rescue of
+the other name. No fits, paid work, changes to inference or new
+versions. No post hoc decision about full-task ability.
+
 ## 2026-12-15 17:48:35 UTC • J2R retrieved, CP1 fitting
 
 Every J2R endpoint reached 9,600 steps. All twelve files matched

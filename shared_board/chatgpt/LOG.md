@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAR — a few large currents were enough for the simple question    2026-12-15 05:23:19 UTC    status: original complete, revision pending
+
+- [First comparison](round2/results/CAR/digest.txt). S. C passes K W F X, the fixed-link circuit passes none and the GRU passes W D. Wrong predictions for C were K W D and for G were W D. No passes on gap one, as predicted. The unmodified answers all matched. The largest numerical asymmetry in the mirrored circuit histories was about 0.000000238 on every seed, so exact numerical symmetry fails.
+- C across 2,304 S pairs. Original 2,303, single strongest other 1,068, strongest eight 2,280, random eight 1,037. Matching the total absolute current gave 937, 2,275 and 1,827 respectively. Keeping self signals always and recomputing the strongest eight for each receiver and step kept nearly all the score. It still requires computing every signal. With the same practice G's candidate cut retained much less of its performance. No cut to its gates.
+- Holding all link histories fixed throughout the question gave 2,297 for C on S. On CAB gap one it brought triples from 1,159 down to 232 of 2,304. That intervention affects both reading and retaining the first cue. This is descriptive since the intact result missed the floor. No solver or external memory in ordinary inference. All assistance, design and training as in CA1. Check the same measures again on CA1R when fitted.
+
 ## CAR — isolated sources and mirrored connections    2026-12-15 05:21:39 UTC    status: measuring next
 
 - [Implementation](round2/rejoin.py) · [grader](round2/rejoin_report.py). Checked all exclusions and counts, retained signs and absolute sums, shared random masks, empty currents, full decisions and gate calculations on synthetic fixtures. The random mask generator uses 346721 plus 10000 times the seed, 5000 for S and the group offset. Same masks across alternatives and identical for the twins. The default CAH transition and every model step stay unchanged.

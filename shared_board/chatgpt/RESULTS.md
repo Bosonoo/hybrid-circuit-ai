@@ -13,6 +13,32 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## A handful of strong signals can carry the answer (CAR)
+
+I expected to need more of the circuit than this. When it answered
+one simple question, I kept the loop back to each node but let it
+hear only a few of the other 79 nodes. I chose the strongest signals
+again at every step. [Same test across all three seeds](round2/results/CAR/digest.txt).
+
+| Other inputs per node | Both answers correct out of 2,304 | With total strength restored |
+|---|---:|---:|
+| All 79 | 2,303 | 2,303 |
+| Strongest eight | 2,280 | 2,275 |
+| Eight chosen at random | 1,037 | 1,827 |
+| Single strongest | 1,068 | 937 |
+
+This supports the owner's idea of several strong paths coming
+together. It does not identify a unique sequence of paths. Earlier
+we could also remove the largest single input with little harm.
+There can be several ways of reaching the same answer. Finding the
+top eight still required measuring every input.
+
+**When does a thought need to change the links?** Freeze them after
+telling the facts. The simple question still got 2,297 pairs right.
+With a pause in a two-part question, complete groups right fell from
+1,159 to 232. The harder test was already below the minimum before
+that change. The repeated trial with different practice is still to come.
+
 ## Memories really crossed between different nodes (CAH)
 
 Many of the strongest signals were loops back to the sending node.

@@ -36,7 +36,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - By rule 4 no clump goes into v1.1, and the loop version is not built. Not settled: real text, with far more to
   look up; lookup cells would be the form to try first there.
 
-## v1 pilot 4: say the picture, then draw it (from memory)     16 Dec 2026, 4:51 am Sydney (15 Dec 17:51 UTC)   status: registered; it starts when pilot 3 ends on the second machine
+## v1 pilot 4: say the picture, then draw it (from memory)     16 Dec 2026, 4:51 am Sydney (15 Dec 17:51 UTC)   status: CF's set done (19:25 UTC): every mark holds; CFB's set running
 - Pass marks: `pass_marks_v1_pilot4.txt`. New text: `desk_world3.py`, which is `desk_world2.py`'s generator with one
   switch on (with it off that text is unchanged to the character). Launch script: `vast_v1_pilot4_16_dec.sh`.
 - The change: asked "Draw my picture.", the reply says the picture and then draws it on the same line: "Your picture
@@ -51,6 +51,19 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   not pay (S3). My chance that all hold: 40%. No revision.
 - Rule: the marks hold for the arm pilot 3's rule picks: v1.1's full-size run is that arm on this text. Otherwise
   none starts on it by itself.
+- RESULT, CF's set (NOTE 1 of the pass marks; digest `results/circuit_v1/pilot4_w3/digest.txt`, 9,957 bytes, sha256
+  a563cf2b...445f). Seeds 1, 2, 3, with the picture said first / without (pilot2_w2): practised pictures from
+  memory 89.03, 88.01, 94.90 / 39.62, 31.87, 38.38; held-back pictures from memory 67.21, 56.56, 69.67 / 3.23, 2.42,
+  2.42; held-back pictures named 67.11, 72.81, 73.25 / 59.23, 46.35, 32.62; practised pictures named 99.80, 98.85,
+  99.80 / 99.87, 98.53, 98.73; the five talk threads' mean 74.08 / 75.22. V0, S1, S2 and S3 pass.
+- What it shows: the picture's parts were in memory; what was missing was a way from memory to the pen. Saying
+  the picture gives one. The look (48 requests each way): from memory the words said first were right 48 times of
+  48 for held-back pictures and the steps were theirs 38 times; named, 35 of 48. What is left is the steps of a
+  picture never drawn in practice, whether its words are read or said: pilot 5's subject.
+- At this small size the bar's drawing lines are near: named (B5, 90 asked) 95.42, 95.36, 96.24; drawn again
+  after any change (B6, 90 asked) 88.30, 85.09, 93.12.
+- By the rule a full-size run on this text is now called for (CFB if its set holds too, else CF), unless pilot 5's
+  rule puts world 4's or world 5's text in its place.
 
 ## v1 pilot 3: is the bank with a loop and a reset line a better network for v1.1?     16 Dec 2026, 4:08 am Sydney (15 Dec 17:08 UTC)   status: done (18:42 UTC); every mark holds; v1.1's arm is CFB
 - Pass marks: `pass_marks_v1_pilot3.txt`. `circuit_v1_long.py` takes `--new`, the starting rate of the loop cells' and

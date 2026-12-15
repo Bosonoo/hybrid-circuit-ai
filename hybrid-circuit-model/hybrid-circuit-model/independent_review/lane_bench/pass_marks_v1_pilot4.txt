@@ -99,3 +99,69 @@ WHAT FOLLOWS (decided now)
 COST
 The machine costs USD 0.501 an hour. Three runs side by side: about 35 minutes; with the three CFB runs beside
 them about 75 minutes. USD 0.30 to 0.65.
+
+NOTE 1 (6:30 am Sydney time on 16 December, 19:30 UTC on 15 December): CF'S SET. EVERY MARK HOLDS: SAYING ITS PICTURE
+FIRST, IT DRAWS FROM MEMORY, AND PICTURES IT NEVER PRACTISED TOO
+The three runs of set pilot4_w3 went side by side on the second machine from 18:42:11 to 19:25:22 UTC (0.41 s an
+update, 3.45 GB each; CFB's three runs were beside them from 18:45 UTC). The digest was copied out at 19:27 UTC
+(results/circuit_v1/pilot4_w3/digest.txt, 9,957 bytes, sha256
+a563cf2b534305d7546e78785927be2f9a301c5f311f6989324cb95ca835445f, checked) and the marks worked out from it and
+pilot2_w2's. Seeds 1, 2, 3.
+                                        the picture said first  without (pilot2_w2)
+  questions about things told           74.38 70.78 80.16       76.05 73.36 76.18
+  the same, 11 turns or more later      48.39 38.71 53.55       42.24 40.99 48.45
+  the five talk threads' mean           74.43 69.81 77.99       77.15 72.93 75.57
+  "I don't know."                       73.77 73.73 84.41       74.70 80.43 76.13
+  sessions of 30-48 turns               60.91 53.93 65.78       60.82 57.27 60.14
+  "Draw my picture.", every picture     86.09 83.77 91.50       34.74 27.92 33.55
+  practised pictures from memory        89.03 88.01 94.90       39.62 31.87 38.38
+  held-back pictures from memory        67.21 56.56 69.67        3.23  2.42  2.42
+  practised pictures named              99.80 98.85 99.80       99.87 98.53 98.73
+  held-back pictures named              67.11 72.81 73.25       59.23 46.35 32.62
+  drawn again after any change          88.30 85.09 93.12       33.26 27.01 31.92
+  the picture asked in words            63.40 70.70 90.60       61.11 68.81 70.78
+  questions about one word of it        36.46 49.49 84.73       40.73 64.72 57.66
+  says the whole picture after one word 75.39 77.99 94.60       64.78 66.90 70.53
+  bits a character                      .1605 .1612 .1569       .1656 .1653 .1644
+  V0  PASSES: from rest and carried on differ by 0.03 at most.
+  S1  PASSES: practised pictures from memory 89.03, 88.01 and 94.90 where they were 39.62, 31.87 and 38.38: every seed
+      above its own figure, and the mean 54.02 points above where 10 were asked.
+  S2  PASSES: held-back pictures from memory 67.21, 56.56 and 69.67 (8 or more asked on every seed), mean 64.48 (15 or
+      more asked). Without the change: 3.23, 2.42 and 2.42, mean 2.69.
+  S3  PASSES: the five talk threads' mean is 74.08 against 75.22 (within 4); practised pictures named 99.80, 98.85 and
+      99.80 (95 or more asked); held-back pictures named 67.11, 72.81 and 73.25, mean 71.06, which is 24.99 above
+      pilot2_w2's 46.07 where a fall of 10 was allowed.
+THE RULE. The arm pilot 3 picked is CFB, so CFB's set (pilot4_w3_cfb) is read first, when it ends (about 20:05 UTC).
+Whatever it shows, this pilot now calls for a full-size run on desk_world3.py's text: with CFB if the four lines hold
+for its set, with CF if they do not. Pilot 5's rule (pass_marks_v1_pilot5.txt) can put desk_world4.py's or
+desk_world5.py's text in its place, and says the full-size run does not start before desk_world4.py's set has ended.
+MY CHANCES AGAINST WHAT HAPPENED: V0 90%, S1 65%, S2 55%, S3 70%, all four 40% (all held). My guesses of the means:
+practised pictures from memory 62 (90.65); held-back pictures from memory 25 (64.48); the talk threads 75 (74.08). I
+was far too low on both drawing lines.
+WHAT IT SHOWS
+  The parts of the picture were in memory all along (pilot 2's NOTE 3). What was missing was a way from memory to the
+  pen. Once the reply says the picture, the drawing is of words just said, and that the named request had already
+  taught.
+  From memory a never-practised picture is now drawn nearly as often as when it is named (64.48 against 71.06). Memory
+  is no longer the weak step.
+  The named request gained too, though its replies are unchanged: held-back pictures named went from 46.07 to 71.06. I
+  did not expect that. One reading: steps now follow a picture's words in two kinds of reply, so that way is practised
+  about half again as often (906 drawings from memory beside 1,703 named ones in the test text).
+  Nothing else paid on the means: questions about things told 75.11 against 75.20, 11 turns or more later 46.88
+  against 43.89, "I don't know." 77.30 against 77.09, sessions of 30-48 turns 60.21 against 59.41, questions about one
+  word of the picture 56.89 against 54.37. Seed 2 is the lower one on most talk lines, here as there.
+  At a million numbers and 6,000 updates the bar's two drawing lines are already near. Draws the picture named (B5, 90
+  asked): 95.42, 95.36 and 96.24. Draws its picture again after any change (B6, 90 asked): 88.30, 85.09 and 93.12;
+  without the change 33.26, 27.01 and 31.92.
+THE LOOK at what the three networks draw for the sixteen held-back pictures and for sixteen practised neighbours
+(circuit_v1_heldback_look.py, 19:27:51 to 19:28:28 UTC; results/circuit_v1/pilot4_w3/heldback_look.json on the
+machine; 48 requests each way; the picture is told and drawn in the next turn).
+  Held-back pictures from memory: 38 of 48 right (14, 11, 13). The words said first were right 48 times of 48, and the
+  steps were those of the words said 38 times. Every miss is in the steps: 6 drew another picture (5 of them the one
+  that differs in its shape alone), 3 drew the right legs at lengths that are no one size's, 1 drew steps that are no
+  picture.
+  Held-back pictures named: 35 of 48 right (12, 12, 11); 6 drew the picture differing in its shape alone, 3 the same
+  picture at another size, 3 steps that are no picture, 1 no steps at all.
+  Practised neighbours: named 46 of 48, from memory 48 of 48 with the words right 48 times.
+  So what is left is one thing: the steps of a picture never drawn in practice, whether its words are read or said.
+  That is pilot 5's subject (the legs said before the steps, and paths).

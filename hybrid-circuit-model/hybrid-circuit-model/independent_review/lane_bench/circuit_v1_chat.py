@@ -57,13 +57,13 @@ def open_arm(set_, name, seed, place=False):
     if place:
         ck = torch.load(vl.place_path(set_, name, seed), map_location="cpu", weights_only=False)
         v1.point(ck["numbers"], 256)
-        arm = c3.Arm(name, seed, "cpu", target=ck["numbers"])
+        arm = vl.make_arm(name, seed, "cpu", target=ck["numbers"])
         arm.net.load_state_dict(ck["net"])
         told = [r["told"] for r in ck["log"] if "told" in r]
         what = (f"its place saved at update {ck['update']:,} of {sum(p[0] for p in ck['plan']):,}"
                 + (f"; on a small look it then got {told[-1]}% of questions about things told right" if told else ""))
     else:
-        arm = v1.load(set_, name, seed)
+        arm = vl.load(set_, name, seed)
         r = json.loads((v1.OUT / set_ / f"{name}_s{seed}.json").read_text())
         what = (f"in its test it got {r['fresh']['told']}% of questions about things told right, drew "
                 f"{r['fresh']['draw']['outright']}% of pictures named in the request and {r['fresh']['draw']['told']}% of "

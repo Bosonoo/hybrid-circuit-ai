@@ -52,11 +52,12 @@ sys.path.insert(0, str(HERE))
 
 import circuit_lang as cl  # noqa: E402
 import circuit_lang3 as c3  # noqa: E402
+import circuit_lang6 as c6  # noqa: E402
 import circuit_v1 as v1  # noqa: E402
 import desk_world as dw  # noqa: E402
 
 MARKS = "pass_marks_v1_run1.txt"
-ARMS = c3.ARMS
+ARMS = c3.ARMS + c6.ARMS                                     # circuit_lang3's arms, and circuit_lang6's two with links that remember
 P_256 = 1.0 / 32                                             # a reader's chance of being put to rest after 256 characters (CL3's)
 LANE, CAL_LANE = 100, 990                                    # stage k's readers are numbered from k * LANE; start_up's from CAL_LANE
 SAVE_EVERY, LOOK_EVERY = 500, 500
@@ -142,27 +143,48 @@ def tile(st, n):
     return st.repeat(1, -(-n // st.shape[1]), 1)[:, :n]
 
 
+def make_arm(name, seed, dev, target=None, cal=None):
+    """circuit_lang3's arm, or circuit_lang6's if the name is one of its two."""
+    return (c6.Arm if name in c6.ARMS else c3.Arm)(name, seed, dev, target, cal)
+
+
+def load(set_, name, seed, dev="cpu"):
+    """A finished run's network as its practice left it (circuit_v1.load, for the arms with links too). It leaves
+    the other scripts pointed at desk_world's text; circuit_v1.unpoint() puts them back."""
+    r = json.loads((v1.OUT / set_ / f"{name}_s{seed}.json").read_text())
+    v1.point(r["asked"], r["stretch"])
+    arm = make_arm(name, seed, dev, target=r["asked"])
+    arm.net.load_state_dict(torch.load(v1.net_path(set_, name, seed), map_location=dev))
+    return arm
+
+
 def place_path(set_, name, seed):
     return c3.NETS / f"v1_{set_}_{name}_s{seed}_place.pt"
 
 
 # ------------------------------------------------------------------------------------ practice
-def practise(set_, name, seed, dev, lr0, numbers, plan, stop=None, quiet=False, places=True, save_every=SAVE_EVERY):
+def practise(set_, name, seed, dev, lr0, numbers, plan, stop=None, quiet=False, places=True, save_every=SAVE_EVERY,
+             own=None):
     """The practice described at the top. Returns the arm, the log, the seconds, the last state and the stages as
-    they were run. With places, carries on from a saved place if there is one and saves its own as it goes."""
+    they were run. With places, carries on from a saved place if there is one and saves its own as it goes.
+    lr0 is the circuit's starting rate. An arm with links that remember (circuit_lang6's) also needs `own`, the
+    starting rate of the bank's own numbers; its circuit rate is circuit_lang6's, and lr0 has to be that rate."""
+    banked = name in c6.ARMS
+    assert not banked or (own and lr0 == c6.circuit_rate()), "an arm with links needs --own, and --lr at the circuit's rate"
+    base = own if banked else lr0                            # what the groups' scales are measured against
     total = sum(p[0] for p in plan)
     end = min(stop or total, total)
     edges = np.cumsum([p[0] for p in plan])
     out, place = v1.OUT / set_, place_path(set_, name, seed)
     out.mkdir(parents=True, exist_ok=True)
     v1.point(numbers, 256, total)
-    arm = c3.Arm(name, seed, dev, cal=torch.from_numpy(cal_text(seed).astype(np.int64)))
-    opt = torch.optim.Adam(arm.groups(lr0))
+    arm = make_arm(name, seed, dev, cal=torch.from_numpy(cal_text(seed).astype(np.int64)))
+    opt = torch.optim.Adam(arm.groups(base))
     ids_t, spans_t = cl.test_text(dw.PRACTICE_TURNS)
     u0, log, recent, spent, used, stream, st = 0, [], [], 0.0, [], None, None
     if places and place.exists():
         ck = torch.load(place, map_location=dev, weights_only=False)
-        assert (ck["arm"], ck["seed"], ck["lr"], ck["numbers"]) == (name, seed, lr0, numbers) \
+        assert (ck["arm"], ck["seed"], ck["lr"], ck["numbers"], ck.get("own")) == (name, seed, lr0, numbers, own) \
             and [list(p) for p in plan][:1] == ck["plan"][:1] and total == sum(p[0] for p in ck["plan"]), \
             "the saved place is another run's"
         arm.net.load_state_dict(ck["net"])
@@ -172,6 +194,7 @@ def practise(set_, name, seed, dev, lr0, numbers, plan, stop=None, quiet=False, 
     if not quiet:
         print(f"circuit_v1_long {name} s{seed}: {arm.numbers:,} trained numbers, size {arm.size}; updates {u0 + 1:,} to "
               f"{end:,} of {total:,}, plan {','.join('x'.join(map(str, p)) for p in plan)}, lr {lr0}"
+              + (f", the links' own {own}" if banked else "")
               + (f"; carrying on from the place saved at update {u0:,}" if u0 else ""), flush=True)
     t0 = time.perf_counter()
     for u in range(u0, end):
@@ -189,7 +212,7 @@ def practise(set_, name, seed, dev, lr0, numbers, plan, stop=None, quiet=False, 
         if arm.trims and u % c3.TRIM_EVERY == 0:
             c3.trim(arm.net, x, st)
         for gr in opt.param_groups:
-            gr["lr"] = lr0 * gr["scale"] * (0.1 + 0.45 * (1.0 + math.cos(math.pi * u / total)))
+            gr["lr"] = base * gr["scale"] * (0.1 + 0.45 * (1.0 + math.cos(math.pi * u / total)))
         lg, st = arm.run(x, st, train=True)
         loss = F.cross_entropy(lg.reshape(-1, c3.V), y.reshape(-1))
         opt.zero_grad(set_to_none=True)
@@ -213,7 +236,7 @@ def practise(set_, name, seed, dev, lr0, numbers, plan, stop=None, quiet=False, 
         if places and ((u + 1) % save_every == 0 or u + 1 == end):
             place.parent.mkdir(parents=True, exist_ok=True)
             tmp = place.with_suffix(".tmp")
-            torch.save(dict(arm=name, seed=seed, lr=lr0, numbers=numbers, plan=[list(p) for p in plan], update=u + 1,
+            torch.save(dict(arm=name, seed=seed, lr=lr0, own=own, numbers=numbers, plan=[list(p) for p in plan], update=u + 1,
                             net=arm.net.state_dict(), opt=opt.state_dict(), st=st, log=log, recent=recent, used=used,
                             seconds=spent + time.perf_counter() - t0, stream=stream.state()), tmp)
             os.replace(tmp, place)
@@ -251,27 +274,28 @@ def reopened(arm, name, seed, numbers):
         torch.save(arm.net.state_dict(), Path(tmp) / "net.pt")
         torch.save(st, Path(tmp) / "state.pt")
         on, _ = say_on(arm, v1.SAMPLE[HALF:], st)
-        twin = c3.Arm(name, seed, arm.dev, target=numbers)
+        twin = make_arm(name, seed, arm.dev, target=numbers)
         twin.net.load_state_dict(torch.load(Path(tmp) / "net.pt", map_location=arm.dev))
         again, _ = say_on(twin, v1.SAMPLE[HALF:], torch.load(Path(tmp) / "state.pt", map_location=arm.dev))
     return dict(lines=len(on), same=sum(a == b for a, b in zip(on, again)), straight=first + on)
 
 
 # ------------------------------------------------------------------------------------ one run
-def run(set_, name, seed, dev, lr0, numbers, plan, tag="", stop=None):
+def run(set_, name, seed, dev, lr0, numbers, plan, tag="", stop=None, own=None):
     out, total = v1.OUT / set_, sum(p[0] for p in plan)
     try:
         if dev == "cuda":
             torch.cuda.reset_peak_memory_stats()
-        arm, log, seconds, st, used = practise(set_, name, seed, dev, lr0, numbers, plan, stop=stop, places=not tag)
-        res = dict(set=set_, arm=name, seed=seed, lr=lr0, own_lr=None, updates=len(log) * 100, numbers=arm.numbers,
+        arm, log, seconds, st, used = practise(set_, name, seed, dev, lr0, numbers, plan, stop=stop, places=not tag,
+                                               own=own)
+        res = dict(set=set_, arm=name, seed=seed, lr=lr0, own_lr=own, updates=len(log) * 100, numbers=arm.numbers,
                    asked=numbers, size=arm.size, readers=used[-1]["readers"], stretch=used[-1]["stretch"],
                    plan=[list(p) for p in plan], stages=used, symbols=dw.V, log=log, seconds=round(seconds, 1),
                    device=torch.cuda.get_device_name(0) if dev == "cuda" else "cpu", marks=MARKS)
         if dev == "cuda":
             res["card_gb"] = round(torch.cuda.max_memory_allocated() / 2 ** 30, 2)
         if tag:
-            fname = f"{tag}{name}_s{seed}_lr{lr0:g}"
+            fname = f"{tag}{name}_s{seed}_lr{(own if own else lr0):g}"
             res["s_per_update"] = round(seconds / min(stop or total, total), 4)
             (out / f"{fname}.json").write_text(json.dumps(res, indent=1))
             print(f"[{set_} {fname}] practice bits, updates {len(log) * 100 - 99}-{len(log) * 100}: "
@@ -286,6 +310,14 @@ def run(set_, name, seed, dev, lr0, numbers, plan, tag="", stop=None):
         res["fresh_on"], res["long_on"] = v1.bench(arm, dw.PRACTICE_TURNS, st_all), v1.bench(arm, dw.LONG_TURNS, st_all)
         res["sample"] = cl.say(arm, v1.SAMPLE)
         res["reopened"] = reopened(arm, name, seed, numbers)
+        if name in c6.ARMS:                                  # is it the links: wiped at every line end, and cut
+            for key, flag in (("fresh_wiped", "wipe"), ("fresh_cut", "cut_links")):
+                setattr(arm.net, flag, True)
+                try:
+                    res[key] = v1.bench(arm, dw.PRACTICE_TURNS)
+                finally:
+                    setattr(arm.net, flag, False)
+            res["look_end"] = c6.look(arm.net, torch.from_numpy(dw.readers(seed, 16, 513)[:, :512].astype(np.int64)).to(dev))
         c3.NETS.mkdir(parents=True, exist_ok=True)
         torch.save(arm.net.state_dict(), v1.net_path(set_, name, seed))
         torch.save(st, c3.NETS / f"v1_{set_}_{name}_s{seed}_state.pt")
@@ -295,7 +327,9 @@ def run(set_, name, seed, dev, lr0, numbers, plan, tag="", stop=None):
               f"{f['untold']}% long {res['long']['told']}% bits {f['bits']}; drawn from what was told {d['told']}% (after a "
               f"change {d['told_after_change']}%), asked outright {d['outright']}% (held-back pictures {d['outright_new']}%); "
               f"carried on: told {res['fresh_on']['told']}%; opened again: {res['reopened']['same']} of "
-              f"{res['reopened']['lines']} replies the same", flush=True)
+              f"{res['reopened']['lines']} replies the same"
+              + (f"; links wiped at line ends: told {res['fresh_wiped']['told']}%, bank cut: told {res['fresh_cut']['told']}%"
+                 if "fresh_wiped" in res else ""), flush=True)
     finally:
         v1.unpoint()
 
@@ -367,6 +401,12 @@ def digest(set_):
                  + "; held-back pictures asked outright " + str([r["fresh"]["draw"]["outright_new"] for r in rs])
                  + "; the picture asked in words " + str([r["fresh"]["thread"]["picture"] for r in rs])
                  + "; bits a character " + str([r["fresh"]["bits"] for r in rs]))
+        if all("fresh_wiped" in r for r in rs):
+            L.append("    the links: questions about things told with every link wiped at every line end "
+                     + str([r["fresh_wiped"]["told"] for r in rs]) + ", with the bank cut "
+                     + str([r["fresh_cut"]["told"] for r in rs]) + "; drawn from what was told, wiped "
+                     + str([r["fresh_wiped"]["draw"]["told"] for r in rs]) + "; the bank's own rate "
+                     + str([r["own_lr"] for r in rs]))
         if len(rs) < 3:
             L.append(f"    only {len(rs)} of three seeds are in: no line above is a verdict yet")
     text = "\n".join(L) + "\n"
@@ -409,8 +449,8 @@ def check():
          abs(big.p - 4 * Stream(5, 0, 64, 256).p) < 1e-12 and parse_plan("200x64x256,100x16x1024") == [(200, 64, 256), (100, 16, 1024)]
          and tile(dict(a=torch.arange(8.0).view(4, 2)), 6)["a"].shape == (6, 2) and tile(torch.zeros(1, 4, 3), 6).shape == (1, 6, 3))
     keep = (v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS)
-    good3 = good4 = good5 = False
-    note3 = note4 = ""
+    good3 = good4 = good5 = good6 = False
+    note3 = note4 = note6 = ""
     with tempfile.TemporaryDirectory() as tmp:
         v1.OUT, c3.NETS = Path(tmp) / "res", Path(tmp) / "nets"
         cl.TEST_B, cl.TEST_CHARS = 8, 3000
@@ -448,6 +488,27 @@ def check():
             good4 = ck["update"] == 150 and all(torch.equal(sa[k], sb[k]) for k in sa) and len(log2) == 2 \
                 and [g["first_update"] for g in used2] == [1, 101]
             note4 = f"{len(sa)} tensors compared"
+            threads = torch.get_num_threads()                # with more than one thread two identical runs of an arm
+            torch.set_num_threads(1)                         # with links already differ in their last digits
+            run("toyF", "CFH", 1, "cpu", 0.125, 120_000, plan, own=0.005)
+            rf = json.loads((v1.OUT / "toyF" / "CFH_s1.json").read_text())
+            digest("toyF")
+            armf = load("toyF", "CFH", 1)
+            saidf = cl.say(armf, v1.SAMPLE[:3])
+            v1.unpoint()
+            f1 = practise("toyG", "CFH", 2, "cpu", 0.125, 120_000, plan, quiet=True, save_every=50, own=0.005)[0]
+            v1.unpoint()
+            practise("toyH", "CFH", 2, "cpu", 0.125, 120_000, plan, quiet=True, stop=150, save_every=50, own=0.005)
+            v1.unpoint()
+            ckf = torch.load(place_path("toyH", "CFH", 2), weights_only=False)
+            f2 = practise("toyH", "CFH", 2, "cpu", 0.125, 120_000, plan, quiet=True, save_every=50, own=0.005)[0]
+            v1.unpoint()
+            fa, fb = f1.net.state_dict(), f2.net.state_dict()
+            good6 = "fresh_wiped" in rf and "fresh_cut" in rf and rf["own_lr"] == 0.005 and saidf == rf["sample"][:3] \
+                and rf["reopened"]["same"] == rf["reopened"]["lines"] and "links" in ckf["st"] and ckf["own"] == 0.005 \
+                and all(torch.equal(fa[k], fb[k]) for k in fa) and "the links:" in (v1.OUT / "toyF" / "digest.txt").read_text()
+            note6 = f"{rf['numbers']:,} numbers; {len(fa)} tensors compared, on one processor thread"
+            torch.set_num_threads(threads)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS = keep
             v1.unpoint()
@@ -456,6 +517,10 @@ def check():
     tell("4. a run stopped at update 150 and started again ends with the same numbers, to the bit, as one never stopped",
          good4, note4)
     tell("5. closed and opened again from files, a toy network gives the same replies as when typed straight on", good5)
+    tell("6. an arm with links that remember (CFH) goes the same way: end to end with the wiped and cut tests, opened "
+         "again the same, and (on one processor thread) a run stopped and started again ends with the same numbers to the "
+         "bit, links and all",
+         good6, note6)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 
@@ -468,8 +533,9 @@ def main():
     ap.add_argument("--arm", choices=ARMS, default="CH")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--seeds", default="1,2,3")
-    ap.add_argument("--lr", type=float, default=None)
-    ap.add_argument("--lrs", default="0.05,0.125,0.3125")
+    ap.add_argument("--lr", type=float, default=None, help="the circuit's starting rate")
+    ap.add_argument("--own", type=float, default=None, help="arms CF and CFH: the starting rate of the bank's own numbers")
+    ap.add_argument("--lrs", default="0.05,0.125,0.3125", help="rates: the rates to try (the bank's own, for CF and CFH)")
     ap.add_argument("--numbers", type=int, default=5_000_000)
     ap.add_argument("--plan", default="6000x64x256")
     ap.add_argument("--tag", default="")
@@ -488,14 +554,17 @@ def main():
     elif a.cmd == "run":
         print(f"{time.strftime('%H:%M:%S')} v1 set {a.set}: arm {a.arm}, seed {a.seed}, {a.numbers:,} numbers asked, plan "
               f"{a.plan}, lr {a.lr}", flush=True)
-        run(a.set, a.arm, a.seed, dev, a.lr, a.numbers, plan, a.tag, a.stop)
+        run(a.set, a.arm, a.seed, dev, a.lr, a.numbers, plan, a.tag, a.stop, a.own)
     elif a.cmd == "rates":
+        banked = a.arm in c6.ARMS                            # for an arm with links the rates tried are the bank's own
         launch([(f"rate{a.arm}_s{PILOT_SEED}_lr{float(lr):g}",
-                 ["run", "--seed", str(PILOT_SEED), "--lr", lr, "--tag", "rate", "--stop", str(a.stop or PILOT_STOP)] + common)
+                 ["run", "--seed", str(PILOT_SEED), "--tag", "rate", "--stop", str(a.stop or PILOT_STOP)]
+                 + (["--lr", str(a.lr), "--own", lr] if banked else ["--lr", lr]) + common)
                 for lr in a.lrs.split(",")], a.set)
         v1.digest(a.set)
     elif a.cmd == "all":
-        bad = launch([(f"{a.arm}_s{s}", ["run", "--seed", s, "--lr", str(a.lr)] + common) for s in a.seeds.split(",")], a.set)
+        bad = launch([(f"{a.arm}_s{s}", ["run", "--seed", s, "--lr", str(a.lr)] + (["--own", str(a.own)] if a.own else [])
+                       + common) for s in a.seeds.split(",")], a.set)
         digest(a.set)
         sys.exit(1 if bad else 0)
     elif a.cmd == "digest":
@@ -504,11 +573,11 @@ def main():
         if a.place:
             ck = torch.load(place_path(a.set, a.arm, a.seed), map_location="cpu", weights_only=False)
             v1.point(ck["numbers"], 256)
-            arm = c3.Arm(a.arm, a.seed, "cpu", target=ck["numbers"])
+            arm = make_arm(a.arm, a.seed, "cpu", target=ck["numbers"])
             arm.net.load_state_dict(ck["net"])
             print(f"(the place saved at update {ck['update']:,} of {sum(p[0] for p in ck['plan']):,})")
         else:
-            arm = v1.load(a.set, a.arm, a.seed)
+            arm = load(a.set, a.arm, a.seed)
         for q, said in zip(a.lines, cl.say(arm, a.lines)):
             print(f"you:     {q}\ncircuit: {said}")
             if said and set(said) <= set(dw.STEPS):

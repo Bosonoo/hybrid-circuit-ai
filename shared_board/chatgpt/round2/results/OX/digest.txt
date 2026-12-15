@@ -1,0 +1,141 @@
+OX | Changing only the page during two statements and a correction.
+Initial O1 and revised O1R are autonomous. All others are interventions.
+P smooth. F all on. E correction on. B opening on. O signs from O1. Z page frozen.
+H new histories, WH held wording. Marks /320. Pairs /160 require both whole.
+New and lost are item changes vs natural O1R. Different counts a changed page
+on at least one statement relative to what the rule would do at that moment.
+Corrected and other use the positions of the first and second physical strokes.
+Run set mode    corrected other whole pairs new lost different early ink ack
+C1  H   initial  320  320  320  160    0    0    0    0  320
+C1  H   revised  320  320  320  160    0    0    0    0  320
+C1  H   P        320  320  320  160    0    0  320    0  320
+C1  H   F        320  320  320  160    0    0    0    0  320
+C1  H   E        320  320  320  160    0    0    0    0  320
+C1  H   B        320  320  320  160    0    0    0    0  320
+C1  H   O        320  320  320  160    0    0    0    0  320
+C1  H   Z          0    0    0    0    0  320  320    0  320
+C1  WH  initial  205  196  158   75   19  100    0    0  320
+C1  WH  revised  241  292  239  114    0    0    0    0  320
+C1  WH  P        236  255  202   96    1   38  320    0  320
+C1  WH  F        241  292  239  114    0    0    0    0  320
+C1  WH  E        241  292  239  114    0    0    0    0  320
+C1  WH  B        241  292  239  114    0    0    0    0  320
+C1  WH  O        201  210  156   74    0   83  181    0  320
+C1  WH  Z          0    0    0    0    0  239  320    0  320
+G1  H   initial  156  153  110   51  110    0    0    0  320
+G1  H   revised  151    0    0    0    0    0    0    0  320
+G1  H   P        159  154  115   54  115    0  320    0  320
+G1  H   F        151    0    0    0    0    0    0    0  320
+G1  H   E        151    0    0    0    0    0    0    0  320
+G1  H   B        151    0    0    0    0    0    0    0  320
+G1  H   O        151    0    0    0    0    0    0    0  320
+G1  H   Z          0    0    0    0    0    0  320    0  320
+G1  WH  initial  118  141   72   32   72    0    0    0  320
+G1  WH  revised   75    0    0    0    0    0    0    0  320
+G1  WH  P         68  155   47   15   47    0  320    0  320
+G1  WH  F         75    0    0    0    0    0    0    0  320
+G1  WH  E         75    0    0    0    0    0    0    0  320
+G1  WH  B         75    0    0    0    0    0    0    0  320
+G1  WH  O         71    0    0    0    0    0   55    0  320
+G1  WH  Z          0    0    0    0    0    0  320    0  320
+C2  H   initial  320  320  320  160  288    0    0    0  320
+C2  H   revised  320   32   32   16    0    0    0    0  320
+C2  H   P        320  320  320  160  288    0  320    0  320
+C2  H   F        320   32   32   16    0    0    0    0  320
+C2  H   E        320   32   32   16    0    0    0    0  320
+C2  H   B        320   32   32   16    0    0    0    0  320
+C2  H   O        320   32   32   16    0    0    0    0  320
+C2  H   Z          0    0    0    0    0   32  320    0  320
+C2  WH  initial  238  248  204  102  193    0    0    0  320
+C2  WH  revised  138   28   11    5    0    0    0    0  306
+C2  WH  P        107  141   61   27   57    7  320    0  306
+C2  WH  F        137   28   11    5    0    0  210    0  306
+C2  WH  E        138   28   11    5    0    0    0    0  306
+C2  WH  B        137   28   11    5    0    0  210    0  306
+C2  WH  O        136   28   11    5    0    0  238    0  306
+C2  WH  Z          0    0    0    0    0   11  320    0  306
+G2  H   initial  320  320  320  160  268    0    0    0  320
+G2  H   revised  320   52   52   25    0    0    0    0  320
+G2  H   P        320  320  320  160  268    0  320    0  320
+G2  H   F        320   52   52   25    0    0    0    0  320
+G2  H   E        320   52   52   25    0    0    0    0  320
+G2  H   B        320   52   52   25    0    0    0    0  320
+G2  H   O        320   52   52   25    0    0    0    0  320
+G2  H   Z          0    0    0    0    0   52  320    0  320
+G2  WH  initial  255  284  226  112  199    8    0    0  320
+G2  WH  revised  208   54   35   17    0    0    0    0  320
+G2  WH  P        206  265  171   82  136    0  320    0  320
+G2  WH  F        228   54   43   21    8    0   62    0  320
+G2  WH  E        228   54   43   21    8    0   62    0  320
+G2  WH  B        208   54   35   17    0    0    0    0  320
+G2  WH  O        205   54   38   18   11    8   66    0  320
+G2  WH  Z          0    0    0    0    0   35  320    0  320
+C3  H   initial  320  320  320  160  316    0    0    0  320
+C3  H   revised  320    4    4    2    0    0    0    0  320
+C3  H   P        320  320  320  160  316    0  320    0  320
+C3  H   F        320    4    4    2    0    0    0    0  320
+C3  H   E        320    4    4    2    0    0    0    0  320
+C3  H   B        320    4    4    2    0    0    0    0  320
+C3  H   O        320    4    4    2    0    0    0    0  320
+C3  H   Z          0    0    0    0    0    4  320    0  320
+C3  WH  initial  293  280  270  131  248    0    0    0  320
+C3  WH  revised  142   58   22    7    0    0    0    0  316
+C3  WH  P        102  202   66   21   59   15  320    0  316
+C3  WH  F        142   58   22    7    0    0    0    0  316
+C3  WH  E        142   58   22    7    0    0    0    0  316
+C3  WH  B        142   58   22    7    0    0    0    0  316
+C3  WH  O        142   58   22    7    0    0   48    0  316
+C3  WH  Z          0    0    0    0    0   22  320    0  316
+G3  H   initial  320  320  320  160  199    0    0    0  320
+G3  H   revised  320  121  121   59    0    0    0    0  320
+G3  H   P        320  320  320  160  199    0  320    0  320
+G3  H   F        320  121  121   59    0    0    0    0  320
+G3  H   E        320  121  121   59    0    0    0    0  320
+G3  H   B        320  121  121   59    0    0    0    0  320
+G3  H   O        320  121  121   59    0    0    0    0  320
+G3  H   Z          0    0    0    0    0  121  320    0  320
+G3  WH  initial  247  296  247  119  181   22    0    0  320
+G3  WH  revised  245  102   88   39    0    0    0    0  320
+G3  WH  P        243  276  234  102  150    4  320    0  320
+G3  WH  F        245  102   88   39    0    0    0    0  320
+G3  WH  E        245  102   88   39    0    0    0    0  320
+G3  WH  B        245  102   88   39    0    0    0    0  320
+G3  WH  O        245  102   88   39    0    0    0    0  320
+G3  WH  Z          0    0    0    0    0   88  320    0  320
+
+Unaltered choice > 0 out of 320. Messages 1 2 3 and final request, O1 then O1R.
+Also number of complete histories under each of the eight three-bit O1R patterns.
+C1 H  320 320 320 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 320/320
+C1 WH 210 226 279 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 239/320
+G1 H  320 320 320 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 0/320
+G1 WH 288 308 304 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 0/320
+C2 H  320 320 320 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 32/320
+C2 WH 280 260 258 320 200 178 320 306  000 0/0 001 0/52 010 0/0 011 4/68 100 0/0 101 1/90 110 0/0 111 6/110
+G2 H  320 320 320 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 52/320
+G2 WH 288 286 255 320 320 320 258 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/62 111 35/258
+C3 H  320 320 320 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 4/320
+C3 WH 294 298 320 320 320 320 320 316  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 22/320
+G3 H  320 320 320 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 121/320
+G3 WH 320 320 320 320 320 320 320 320  000 0/0 001 0/0 010 0/0 011 0/0 100 0/0 101 0/0 110 0/0 111 88/320
+
+Decisions from changes in whole drawings compared to O1R. Each seed must qualify.
+C P H PASS RIGHT
+C F H FAIL WRONG
+C E H FAIL RIGHT
+C B H FAIL RIGHT
+C O H FAIL WRONG
+C P WH FAIL RIGHT
+C1 corrected stroke deficit not forecast at this score
+C2 corrected stroke deficit FAIL WRONG
+C3 corrected stroke deficit FAIL WRONG
+C Z PASS RIGHT
+G P H FAIL WRONG
+G F H FAIL RIGHT
+G E H FAIL RIGHT
+G B H FAIL RIGHT
+G O H FAIL RIGHT
+G P WH PASS WRONG
+G1 corrected stroke deficit FAIL WRONG
+G2 corrected stroke deficit FAIL WRONG
+G3 corrected stroke deficit FAIL WRONG
+G Z PASS RIGHT

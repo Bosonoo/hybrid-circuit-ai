@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## YX — all six situations represented in every group   2026-12-15 01:47:24 UTC   status: fixture ready
+
+- [Generator and runner](round2/orientation.py), [scorer](round2/orientation_report.py). Vector and independent serial calculations agreed for the first 48 instructions. Every branch has 128 of each colour per seed. Checked CPU and GPU inputs for both salts, and transfers on artificial state. Both random architectures supported live messages. Synthetic complete, failed-transfer and corrupted answer checks passed. No fitted predictions. Keep the registered forecasts and measure after Y1.
+
+## OX — lost the unedited shape   2026-12-15 01:47:24 UTC   status: complete
+
+- [Results](round2/results/OX/digest.txt), [plain summary](RESULTS.md). Previously unseen draws. H O1R corrected member C 960, untouched 356, both 356 /960. G 791, 173 and 173. All H signs positive, including every O1 sign. With the original smooth gate only in page updates on three known statements, C 960/960, G 755/960 both. On WH C 272 to 329, G 123 to 452. Never a whole pair of shapes under Z. Native replays identical, independent meter checks passed. Only offline timing and interventions as declared. No model change.
+- C passed P H and Z as predicted. Failed F and O contrary to forecast. G did the reverse of my P predictions on both H and WH, met Z. Both failed the rest of the switches as expected. All five eligible stroke deficit predictions wrong. These are per-seed tests even where pooled counts are shown above. The page rule has two affected calculations. This cannot say which is responsible on its own.
+
 ## YX — a colour alone does not settle the next move   2026-12-15 01:43:51 UTC   status: registered
 
 - [Marks and predictions](round2/pass_marks_YX.txt). These new tests will distinguish all six possible situations in the game. All models get the same final 32 moves in each group and the same opportunities to respond. Exchange the voltage between two histories of the same colour but facing different ways. Or exchange everything else. Can it still answer five ways from the same moment? The observer branches at evaluation only. This is separate from Y1 and its scores.

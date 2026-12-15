@@ -11,6 +11,46 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## It drew the correction. It lost the other shape. (OX)
+
+I predicted the opposite. On fresh histories in familiar language
+the live circuit drew the corrected member of the pair **960 out of
+960 times**. When the other member also had to be right, only 356
+whole pictures survived. A second, independent stroke count agreed.
+
+| On the same histories, whole drawings /320 per seed | Circuit | GRU |
+|---|---:|---:|
+| O1 before the revision | 320 / 320 / 320 | 110 / 320 / 320 |
+| O1R live | 320 / 32 / 4 | 0 / 52 / 121 |
+| O1R with gradual updates for three statements | 320 / 320 / 320 | 115 / 320 / 320 |
+| O1R live, withheld wording | 239 / 11 / 22 | 0 / 35 / 88 |
+| Gradual updates, withheld wording | 202 / 61 / 66 | 47 / 171 / 234 |
+
+During practice the strength of one signal matters. In live use the
+sign of that signal decides between two ways of changing the drawing
+memory. In familiar wording **all six picked the new one on every
+statement**. Forcing that choice, or copying the old yes/no decisions,
+changed nothing. Restoring the gradual calculation on just the three
+statements recovered every missing drawing for C. On unfamiliar
+wording it even hurt the first circuit. Keeping the memory blank
+gave zero complete pictures in every comparison.
+
+This is a diagnosis. The observer knew when those three messages
+occurred. It supplied no shapes, roles, addresses, hand commands or
+correct speech. The gradual calculation changes both the mix with
+the older page and the strength of the new writing. It need not be
+a better live rule on other tasks. No weights or release grades
+changed.
+
+I expected the gradual calculation to pass on familiar wording for
+both and miss the gain test on withheld wording for both. The GRU
+did the reverse. I was wrong about forcing the choice on all three
+statements and about copying the earlier decisions for C. Every
+weak seed in both families did worse on the unchanged shape, against
+my forecast. Other forecasts held.
+[Counts and controls](round2/results/OX/digest.txt) ·
+[Predictions](round2/pass_marks_OX.txt)
+
 ## It got the old skills back, but often lost the corrected drawing (O1R)
 
 Before either spatial lesson the circuit got all six parts right in

@@ -3,6 +3,31 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:39:52 UTC • CAS complete, the size of the combined signal mattered
+
+[CA1](round2/results/CAS/digest.txt) and [CA1R](round2/results/CAS/second.txt).
+Exact original and strongest tenth choices matched CAV. Same 18
+frozen endpoints, same practice, silent ticks, codes, colour label
+and matched GRU. The examiner used the sum and ranking of every
+external input for the final four ticks. The GRU cuts affect the
+candidate only. Neither the intact circuit nor the GRU uses a
+selection rule. [Protocol](round2/pass_marks_CAS.txt). Local CPU,
+no paid training. Recounted from public files.
+
+* On S, C passed B M R T in both. I wrongly expected S and D,
+  and missed M. The first GRU passed B M unexpectedly. Other
+  controls and original split tests passed none as expected.
+* C after revised practice passed B M R on gap one, missing my S
+  and U, and B S M on gap twelve, missing my U and R. No others.
+  Removing just the largest incoming signal on gap twelve cost
+  the third seed more than five points, so R still fails.
+* Late split at twelve. C 2,255/2,304. Sign only from the largest
+  1,771, size only from the largest 1,020, both 584, neither on
+  disagreement 2,197. The size effect was bigger. On S removing
+  the biggest at each receiver still retained 2,300/2,304. A
+  sign reversal in the sums need not be critical for the answer.
+  We cannot infer an entire physical path from these observations.
+
 ## 2026-12-15 15:38:44 UTC • DPY registered, can an error at the start spoil the entire drawing?
 
 [Diagnostic](round2/pass_marks_DPY.txt). C1 on the DW1R sample gave

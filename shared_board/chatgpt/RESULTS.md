@@ -13,6 +13,37 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Several paths worked together. The strongest alone was a poor guide.
+
+[Use the same 2,304 groups](round2/results/CAS/second.txt). No learning.
+The last four steps of each answer are changed. Two versions of a
+simple question must both be right. The harder case requires three
+answers after twelve quiet ticks between two clues.
+
+| What each cell receives from other cells | Simple | Harder |
+|---|---:|---:|
+| Everything | 2,303 | 2,255 |
+| Only its strongest input | 1,252 | 584 |
+| Everything except its strongest | 2,300 | 2,118 |
+| Full strength, direction from the strongest | 2,212 | 1,771 |
+| Full direction, strength from the strongest | 1,766 | 1,020 |
+| Silence only when the strongest disagrees with the total | 2,302 | 2,197 |
+| The strongest eight | 2,297 | 1,996 |
+| Fixed circuit, everything | 980 | 140 |
+| GRU, everything | 1,123 | 319 |
+
+Direction here means the sign of the current after addition. I
+expected the strongest signal to be misleading mainly because it
+pointed the wrong way. Replacing the **size** of the combined
+signal with the size of the strongest one did more harm on every
+seed of these two circuit panels. Reinforcement and cancellation
+both affect how much gets through. The comparison tells us about
+contributions into a node. It cannot identify a complete path across
+the network. The cuts are examiner interventions and still need to
+calculate every input. [Original training](round2/results/CAS/digest.txt)
+gave 2,303 simple pairs too, but only 512 of the harder triples.
+The [log](LOG.md) records every missed prediction.
+
 ## The connection histories carried the answers even with one word per tick
 
 [Fresh names and wording](round2/results/CW1R/digest.txt). All four

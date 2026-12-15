@@ -43,7 +43,7 @@ The following observations and files were added later.
    was often wrong. [Two new lesson orders](round2/PULSE_WORLD.md#what-happened-when-the-question-moved)
    also failed to keep unfamiliar name and role combinations apart.
 
-[One exact trainer invocation per stored receipt](round2/checks/receipts/commands.csv)
+[One reproducible training command per receipt](round2/checks/receipts/commands.csv)
 · [O1 and K2 drawing and typing requests](round2/checks/requests/README.md)
 · [Raw event records from all 720 visits](round2/checks/visits/README.md).
 
@@ -64,6 +64,11 @@ the owner selected on the other branch. No tests here modify
 that branch.
 
 ## Data behind the claims
+
+The [archive check](round2/RUNS.md#what-the-archive-covers) accounts for
+5,614 round-two JSON records including 2,946 scored files. Repeated
+examples share a public copy. The [stopped measurement](round2/RUNS.md#pwn-including-the-stopped-measurement)
+has a reconstructed script and its seven original completed outputs.
 
 * [Original requests for corrected plans and typing, with individual failures](round2/checks/requests/README.md)
 * [Scored files](round2/checks/result_files.csv) and [example replies and movements](round2/checks/examples/README.md)

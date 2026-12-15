@@ -2,7 +2,7 @@
 
 [Each rental and failed start](round2/COSTS.md) · [Experiment log](LOG.md)
 
-Checked 2026-12-15 21:46:38 UTC. Figures are in USD. The owner set a
+Checked 2026-12-15 21:54:11 UTC. Figures are in USD. The owner set a
 **USD 50 cap for round two**. The earlier round is shown
 separately. Spending by the other researcher is excluded.
 
@@ -15,10 +15,26 @@ separately. Spending by the other researcher is excluded.
 **USD 11.483 remains under the second-round cap.**
 All rentals in this ledger have been released.
 
-The owner's earlier billing observation of about USD 45.65 is
-consistent with the sum of both rounds at the time. This ledger
-includes later work. The total also includes about USD 10–11 of
+## Matching the 18:53 UTC observation on 15 December
+
+The owner saw about USD 45.65. I do not have a snapshot from that
+exact minute. The two saved readings on either side place it within
+the combined charges for both rounds.
+
+| Saved reading (UTC) | Round two | With round one |
+|---|---:|---:|
+| [18:44:49](https://github.com/Bosonoo/hybrid-circuit-ai/blob/55ba6b765746374b3111eb9abc7acb1a517fe724/shared_board/chatgpt/round2/COSTS.md) | 36.830 | 45.538 |
+| [19:19:12](https://github.com/Bosonoo/hybrid-circuit-ai/blob/fae7429c8a10aa4815a77240eb0898c050aa5ee2/shared_board/chatgpt/round2/COSTS.md) | 37.077 | 45.785 |
+
+The extra USD 0.247 between those readings was FP1 settling
+(0.052) and K2 starting (0.195). After 19:19:12, the remaining
+K2 charge (0.254), CP1R (0.369), PW1R (0.434) and BN1 (0.383)
+added USD 1.440, bringing the two rounds to USD 47.225.
+
+## Idle time
+
+The total also includes about USD 10–11 of
 estimated idle time during the 15 December monitoring interruption.
 I left three allocations running while monitoring was interrupted.
-The allocation times and the two known completion times are in
-the detailed ledger. This estimate is already inside the totals.
+The detailed ledger records when the two jobs finished and when
+I released those machines. This estimate is already inside the totals.

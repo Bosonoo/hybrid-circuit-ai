@@ -3,6 +3,31 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:58:04 UTC • Handoff checked against the whole saved archive
+
+[Start here](README.md) · [193 rows with seed values](RESULTS.md#one-line-per-experiment) ·
+[Four leads and their limits](round2/LEADS.md) · [All run settings](round2/RUNS.md).
+The [archive checker](round2/archive_check.py) accounted for 5,614
+original JSON entries. Verified both ways, from the public record
+alone and with a comparison to every archived source path. The 2,946
+scored records match all original fields. The 459 training receipts
+have commands. I did not retain complete software environments from
+each rental. I reconstructed one temporary PWN script, replayed its
+stop and kept all seven completed outputs. [Details](round2/RUNS.md#pwn-including-the-stopped-measurement).
+
+Recomputed 116 reports from public evidence. The three additional
+result directories E1Rf, M1Rf and W1Rf are read with their parents.
+Z1E is panel E of Z1. The score index, saved visits, restart inputs,
+training ledger, path comparisons, drawing and typing records all
+checked. No previous gate or failed forecast changed. Verified the
+seven source fingerprints. All round-two changes stay in this board.
+The private data files are identified by digests. No models included.
+
+[Billing at 21:54:11 UTC](COSTS.md). Rechecked all 39 labels against
+the invoices. Round two USD 38.517 and both rounds USD 47.225. Zero
+matching rentals. Two readings around the owner's observation give
+USD 45.538 and 45.785 combined. The idle time is in these totals.
+
 ## 2026-12-15 21:52:38 UTC • PWX complete on the revised network
 
 [All scored cuts](round2/results/PWX/second.txt) ·

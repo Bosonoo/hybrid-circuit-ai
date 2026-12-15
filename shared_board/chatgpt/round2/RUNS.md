@@ -14,17 +14,18 @@
 ## Start with public records
 
 Run in this directory. Keep Python assertions enabled. No training
-or cloud account is needed to check these results. The report scripts
-use the project dependencies, in particular NumPy and PyTorch.
+or cloud account is needed to check these results. The local recount
+used Python 3.13.14, NumPy 2.5.5 and PyTorch 2.14.1+cu130. These are
+the versions on the reviewing computer. I did not capture a full
+package list for every rental. The checks below read public inputs
+by default and require no CUDA execution.
 
 ```sh
-python -I -B receipts.py
+python -I -B archive_check.py
 python -I -B trainer_commands.py
 python -I -B seed_index.py
-python -I -B example_index.py
-python -I -B full_visits.py
-python -I -B result_files.py
-python -I -B recorded_inputs.py
+python -I -B replay_stop.py
+python -I -B replay_scores_report.py --join
 python -I -B path_answers.py
 python -I -B request_records.py
 python -I -B history.py
@@ -42,6 +43,48 @@ predictions, pass thresholds and splits. The adjacent source link
 leads to the training or intervention implementation and its exact
 constants. The full records include failed seeds and controls.
 The early designs have their [own index](../RESULTS.md#first-round-with-the-original-speaker).
+
+## What the archive covers
+
+[One read-only check](archive_check.py) accounts for 5,614 JSON
+records from round two. Counts refer to the original archive.
+Identical samples can share one copy and a visit can span many
+files. This is a file count. Several files can describe one run.
+
+| Original records | Where to look |
+|---:|---|
+| 2,946 | [Scored files](checks/result_files.csv), including 126 in the repeat directory, 42 additional old-skill checks and the seven saved files of the stopped measurement |
+| 1,734 | [Recorded samples](checks/examples/index.csv) with a link to the scored run |
+| 459 | [Training records](checks/receipts/training.csv) and [commands](checks/receipts/commands.csv), including 36 exact-start repeats |
+| 216 | [Intermediate overnight learning](checks/receipts/sleep/) and [later checks](checks/receipts/sleep_final/) |
+| 42 | [B1 illustrations](results/B1/) and [earlier examples](checks/receipts/examples/) |
+| 27 | [B1c and B1f](checks/visits/README.md), including the 720 recorded visits and all blind questions |
+| 72 | Evening and morning readings in [DW1](results/DW1/), [DW1R](results/DW1R/), [PW1](results/PW1/) and [PW1R](results/PW1R/) |
+| 36 | Additional readers for [DW1 and DW1R](results/DW1R/), [PW1](checks/PW1R/) and [PW1R](results/PW1R/) |
+| 24 | [PWN, both precisions for both sets of fits](results/PWN/) |
+| 36 | [PVS score comparisons](results/PVS/) |
+| 20 | [Inputs, traces, four lists of initial fingerprints and two private data digests](checks/streams/README.md) |
+| 2 | [Initial checks](results/checks.json) and [TA prompts](results/TA/TA_prompts.json) |
+
+The public command runs the receipt, result, example, visit and
+input checkers. On the original computer, the same command with
+`--compare` also compares the complete list of JSON source paths
+under `CIRCUIT_WORK` and checks their contents against the published
+records. It fails on a missing or unexpected entry. It does not
+look inside model files. In this snapshot all 5,614 entries were
+accounted for. The private source comparison has limits.
+
+* Training records omit the device name. Early overnight checks
+  use the same field name for their model digest as later ones.
+* [B1c](checks/visits/README.md) checks recorded events and
+  reconstructs the two sets of prompts. State fingerprints in
+  its public results use the first 32 hexadecimal characters.
+* [B1s](results/B1s/) uses full per-step hashes and three additional
+  checks described below. Saved state tensors stay private.
+* The original practice and panel files are covered by two digests.
+  The publication contains no private training text or model starts.
+  This checks evidence already collected. It does not independently
+  retrain any model or recover files that were never saved.
 
 ## Raw result files
 

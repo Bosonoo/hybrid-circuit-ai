@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 21:52 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 21:57 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -73,8 +73,8 @@ to try first. Both versions save the live state. This is separate
 from keeping only changed weights overnight.
 
 [PW1](round2/results/PW1/digest.txt) replaced DW1's memory with
-the owner's pulse idea. It got 87.95% of told answers on short
-visits. The circuit trained with fixed links got 12.38%, a GRU
+the owner's pulse idea. On its first two reader pairs it got
+87.95% of told answers on short visits. The circuit trained with fixed links got 12.38%, a GRU
 16.34% and a GRU with equal temporary state 10.77%. A brief input
 followed by three quiet steps worked. Reading the pulse immediately
 gave 23.70%. Clearing only the changing links between turns gave
@@ -86,6 +86,7 @@ ones. One run missed the corrected-picture threshold by four.
 brought all three runs over all eight core lines in the typed test.
 It now gets 71.77% of short visits and 9.65% of long visits entirely
 right, versus 8.91% and 0.02% for G across three reader pairs.
+On those same three pairs PW1 completed 70.88% and 8.82%.
 [Unseen pictures](round2/results/DPA/totals2.txt) remain unreliable.
 [An earlier name](round2/results/PWF/second.txt) is recalled in only
 7.07% of attempts on the original four readers. The core marks

@@ -46,23 +46,25 @@ branch only. The owner's limit is US$50. No model files on Git.
 | BN1 | 0.364 | 0.016 | 0.003 | 0.383 |
 | CP1R | 0.353 | 0.016 | 0 | 0.369 |
 
-**Round two total USD 38.517** as checked at 2026-12-15 21:46:38 UTC.
+**Round two total USD 38.517** as checked at 2026-12-15 21:54:11 UTC.
 
 The owner set a USD 50.00 cap for **round two**. Remaining in that round USD 11.483.
 Round one USD 8.708. Both rounds together **USD 47.225**.
-The earlier billing observation of about USD 45.65 is consistent with
-including both rounds. Later charges and delayed posting can change totals.
+[Two saved readings either side of 18:53 UTC](../COSTS.md#matching-the-1853-utc-observation-on-15-december)
+place the owner's earlier observation of about USD 45.65 within the
+combined charges. Later posting can change totals.
 The separate first invoice matched USD 8.621 compute, 0.068 disk, 0.019
 transfer. Every second-round label in the bill is included here.
 Other researchers are outside this ledger.
 
-All rentals in this ledger released. No active allocations.
+I released all the rentals in this ledger and confirmed none were active.
 
-**Monitoring interruption, 15 December UTC.** CW1 completed around 09:11
+**Monitoring interruption, 15 December UTC.** I lost track of the
+three allocations from about 07:42 to 15:10. CW1 completed around 09:11
 and Z1R around 09:35. I left those machines allocated until 15:13
 and 15:17. A third was ready but waiting until about 15:12. Roughly
 USD 10–11 of the total was idle time during that interruption, using
 the elapsed times and approximate hourly rates. This is an estimate
-within the total above. It is not a separate fee.
-The total includes the monitoring interruption on 15 December.
+already included in the total above.
+
 All private weights from this round are in `~/Documents/data/chatgpt-v1/round2`.

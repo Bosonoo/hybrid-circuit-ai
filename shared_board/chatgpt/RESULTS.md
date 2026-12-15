@@ -14,7 +14,7 @@ restored the old visit counts and lost most corrected plans. The
 [One line per experiment](#one-line-per-experiment) ·
 [Retention through training](round2/HISTORY.md) ·
 [Local companion](round2/README.md#circuit-companion) ·
-[Rental costs](round2/COSTS.md).
+[Rental costs](COSTS.md) · [Which files are included](round2/RUNS.md#what-the-archive-covers).
 
 <!-- first line of seed index -->
 ## One line per experiment
@@ -302,8 +302,9 @@ On recent edits the intact circuit answered all three questions
 contribution from each cell, and each score falls to 0. Remove
 that one instead, and 600 / 705 / 683 survive. The eight strongest
 inputs per receiver beat the eight strongest outputs per sender
-in each seed on all three panels. Leaving all signals intact during the question
-beat either eight-signal restriction. Only X and Y passed on A. No transfer mark passed.
+in each seed on all three panels. Leaving all signals intact during
+the question beat either eight-signal restriction. Only X and Y
+passed on A. No transfer mark passed.
 
 ## BN1 · Moving the question changed which name was lost
 
@@ -493,7 +494,10 @@ problem is a separate measure in the small pen-step world.
   old weights alone had failed. [The revision](round2/pass_marks_O1R.txt)
   taught the competing drawing drive to stand down, included old
   messages during practice and loosened saturated page addresses.
-  It also damaged recall of the other shape. See [OX](round2/results/OX/digest.txt).
+  It also damaged recall of the other shape. On a fresh [OY replay](round2/results/OY/digest.txt),
+  changing only the strength of the two opening writes restored
+  320/320 on each seed. Applying the intervention only to the
+  correction left 320/32/2. An examiner supplied the timing.
 * **[Tapping](round2/results/K2/digest.txt) is typing.** A copy of
   J2R learnt a character or silence every 20 ms. The circuit clicked,
   released and typed the exact name 1,126/1,152 times. The GRU did so
@@ -505,9 +509,14 @@ problem is a separate measure in the small pen-step world.
   1,147/1,152 complete groups versus 2 fixed and 0 on both GRUs.
   [The causal check](round2/results/CPB/digest.txt) showed the
   quieter of two contributions was sometimes indispensable.
-  [PW1](round2/results/PW1/digest.txt) got 87.95% told replies on
-  short visits but just 8.75% of long visits entirely right. Look
+  [PW1](round2/results/PW1/digest.txt) on its original two reader pairs
+  got 87.95% of told replies on short visits right, but just 8.75%
+  of long visits entirely right. Look
   at [which name was last](round2/results/PWF/digest.txt).
+  On the [revised model](round2/PULSE_WORLD.md#does-keeping-only-the-strongest-path-work),
+  the strongest exit alone never gave all three updated answers.
+  Dropping just that exit kept 1,988 of 2,304 triples. The weaker
+  paths together are worth preserving.
 * [Round two billing](round2/COSTS.md) includes the idle period and
   separates the first invoice from the owner's second-round cap.
 

@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:37:06 UTC • All completed result folders indexed by seed
+
+[One line per experiment](RESULTS.md#one-line-per-experiment).
+134 rows cover the 108 completed round-two result directories,
+including failures, additional controls and fresh samples, plus
+first-round studies. Every row points to its settings, script
+and exact evidence. [The checker](round2/seed_index.py) rereads
+the original cells, using no weights. K2 and other pending
+studies have no final ability score yet. PWb includes the first
+model's engineering check so far. J2R is the final B1 parent.
+[Four research leads](round2/LEADS.md) translate the main findings
+into comparisons for an independent learner.
+
 ## 2026-12-15 19:27:14 UTC • Detailed transfer notes for Claude
 
 [Drawing from memory, interference, typing and link histories](round2/LEADS.md).

@@ -2,16 +2,232 @@
 
 [Four leads for Claude with per-seed comparisons](round2/LEADS.md) · [Read the v1 scorecard first](STATUS.md) · [Tests and forecasts](LOG.md)
 
-15 December 2026 in Sydney. Three paired training seeds per experiment.
-One model can carry memories through pointing, tracing and drawing.
-Another lesson taught it to use made-up words to reach the right
-spot, but damaged ordinary conversation. The models sometimes found
-surprisingly different ways to solve the same problem. No endpoint
-has cleared every requirement for the desktop companion. Try the
-[local preview](round2/README.md#local-preview) with the private model
-files. [Rental costs](round2/COSTS.md) are separate from round one.
-The small circuit that tracked swaps is a separate experiment.
-[Compare the same skills at successive checkpoints](round2/HISTORY.md).
+Updated 16 December 2026 in Sydney. [The final companion](#final-companion-exam)
+passed **5 of 9** gates against 2 for the paired GRU. It traced
+accurately on its own but failed to start tracing after speech.
+[The original drawing lesson](round2/LEADS.md#1-what-960-of-960-actually-tested)
+got 960/960 corrected plans and lost earlier skills. Its revision
+restored the old visit counts and lost most corrected plans. The
+[pulse circuit](round2/CASCADE.md) is a separate experiment.
+
+[One line per experiment](#one-line-per-experiment) ·
+[Retention through training](round2/HISTORY.md) ·
+[Local companion](round2/README.md#circuit-companion) ·
+[Rental costs](round2/COSTS.md).
+
+<!-- first line of seed index -->
+## One line per experiment
+
+134 rows including controls, repeats, engineering checks and both rounds.
+The study links to the measured figures. The change links to the
+implementation. Each line reports **one stated measure** from the
+test, including failures. Consult the linked plan and entire report
+for the other criteria, supervision, held cases and prior predictions.
+A high count in one column never replaces a missed gate.
+
+**Seeds 1 · 2 · 3**, in order. C is the circuit and G its paired GRU.
+F is the fixed circuit and P a GRU with the temporary connection
+budget. In SX, D is direct recurrence and S adds a series gate.
+In round one, M and H are the earlier circuit and GRU with a notebook.
+The three scores can reuse the same test cases. They are separate
+fits, not three independent collections of test questions.
+
+[Four leads](round2/LEADS.md) · [Skill retention](round2/HISTORY.md)
+· [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
+Run `python -I -B seed_index.py` from the round2 directory.
+
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [CPa](round2/pass_marks_CPa.txt) · [K2](round2/pass_marks_K2.txt) · [PW1R](round2/pass_marks_PW1R.txt).
+
+### First round with the original speaker
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [CF1 fixed](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_facts/digest.txt#L8) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_native_facts.txt) | [Retained a fixed list of practice values](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_native_facts.py) | Immediate real recall % | M 8.98 · 9.96 · 4.88<br>H 62.89 · 71.48 · 58.98 | The circuit barely recalled a word. |
+| [CF1 fresh](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_facts/digest.txt#L9) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_native_facts.txt) | [Generated new values during practice](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_native_facts.py) | Immediate real recall % | M 39.84 · 49.02 · 34.18<br>H 91.02 · 91.99 · 85.74 | Both improved. Neither retained them through the longest gaps. |
+| [CF1-R1](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_hold_revision/digest.txt#L7) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_hold_revision.txt) | [Added labelled writes, reads and eight fields](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_hold_revision.py) | Real words at delay 12 % | M 95.70 · 92.58 · 97.27<br>H 97.46 · 98.05 · 99.22 | Strong recall with explicit help. |
+| [CF2](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_sleep/digest.txt#L5) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_native_sleep.txt) | [Consolidated by supervised practice](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_native_sleep.py) | First morning % | M 50.000 · 62.500 · 45.312<br>H 100.000 · 100.000 · 100.000 | The earlier GRU retained far more. |
+| [CF3 base](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_stream_check/digest.txt#L8) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_stream_check.txt) | [Checked long visits without labelled fields](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_stream_check.py) | All eight % | M 0.00 · 0.00 · 0.00<br>H 0.00 · 0.00 · 0.00 | Long recall collapsed. |
+| [CF3 revised](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_stream_check/digest.txt#L32) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_stream_check.txt) | [Checked the same visits with fields](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_stream_check.py) | All eight % | M 32.03 · 40.62 · 35.16<br>H 85.16 · 86.72 · 94.53 | M still missed the half-session target. |
+| [CF4](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_route_probe/digest.txt#L6) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_route_probe.txt) | [Traced unfamiliar wording in the read path](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_route_probe.py) | Sixth form right field /512 | M 54 · 71 · 68<br>H 54 · 71 · 68 | The stored word was often never selected. |
+| [CF5](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_session_probe/digest.txt#L6) · [plan](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_session_probe.txt) | [Followed each available answer through spelling](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_session_probe.py) | Spelled /768 | M 643 · 662 · 657<br>H 749 · 748 · 760 | An intact word could still go unspoken. |
+
+### From replies to memory and tracking
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [L1](round2/results/L1/digest.txt#L36) · [plan](round2/pass_marks_L1.txt) | [Learned fact writes from replies](round2/train.py) | All eight in familiar visits /128 | C 3 · 0 · 0<br>G 7 · 10 · 20 | Short recall did not carry into long visits. |
+| [L1R](round2/results/L1R/digest.txt#L36) · [plan](round2/pass_marks_L1R.txt) | [Practised 24 messages and up to eight topics](round2/rehearse.py) | All eight in familiar visits /128 | C 109 · 79 · 107<br>G 118 · 122 · 119 | Longer practice helped. C lost too much prior skill. |
+| [LX](round2/results/LX/digest.txt#L21) · [plan](round2/pass_marks_LX.txt) | [Checked which words were available before speech](round2/readback.py) | Blind known correct % with live writes | C 38.9 · 15.8 · 29.6<br>G 43.5 · 46.1 · 71.1 | Interruptions damaged storage as well as answers. |
+| [N1](round2/results/N1/digest.txt#L6) · [plan](round2/pass_marks_N1.txt) | [Updated slow weights from daily activity](round2/overnight.py) | First cold correct /64 | C 64 · 62 · 64<br>G 63 · 64 · 64 | Both retained facts after losing the live state. |
+| [SX](round2/results/SX/digest.txt#L3) · [plan](round2/pass_marks_SX.txt) | [Taught a feedback circuit the three-cup game](round2/switches.py) | Flawless 2,048-event streams /200 | D 200 · 200 · 200<br>S 200 · 200 · 200<br>G 200 · 200 · 200 | Both circuit designs and the GRU sustained tracking. |
+| [P1](round2/results/P1/digest.txt#L3) · [plan](round2/pass_marks_P1.txt) | [Asked about three animals after six moves](round2/places_fit.py) · [test](round2/places_test.py) | Held final /384 | C 116 · 113 · 126<br>G 141 · 137 · 144 | Neither followed the exchanges reliably. |
+| [P1R](round2/results/P1R/digest.txt#L20) · [plan](round2/pass_marks_P1R.txt) | [Added learned symmetric connections](round2/links_fit.py) · [test](round2/links_test.py) | Fresh held final /384 | C 120 · 122 · 122<br>G 119 · 146 · 124 | A new matrix alone did not solve tracking. |
+| [PX](round2/results/PX/digest.txt#L9) · [plan](round2/pass_marks_PX.txt) | [Asked at each point in P1R](round2/places_probe.py) | After six changes /2,304 | C 759 · 811 · 799<br>G 804 · 846 · 784 | Knowledge broke down as moves accumulated. |
+
+### Pointing and composing drawings
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [J1](round2/results/J1/digest.txt#L17) · [plan](round2/pass_marks_J1.txt) | [Joined commands, pixels and the existing speaker](round2/joint.py) | New named reaches /384 | C 292 · 371 · 252<br>G 49 · 96 · 82 | New requests and corrections caused errors. |
+| [J1R](round2/results/J1R/digest.txt#L17) · [plan](round2/pass_marks_J1R.txt) | [Varied requests and included quiet corrections](round2/steadier.py) · [test](round2/steady_test.py) | New named reaches /384 | C 384 · 384 · 384<br>G 383 · 384 · 384 | Broader lessons rescued the hand. |
+| [JX](round2/results/JX/digest.txt#L5) · [plan](round2/pass_marks_JX.txt) | [Switched memories between histories](round2/handover.py) | Both answers followed donor after 24 /384 | C 370 · 370 · 380<br>G 379 · 360 · 374 | Speech and action shared remembered information. |
+| [D1](round2/results/D1/digest.txt#L6) · [plan](round2/pass_marks_D1.txt) | [Made the hand follow a plan from words](round2/pen_practice.py) · [test](round2/pen_test.py) | Reserved angles made /attempts | C 4/103 · 0/100 · 0/108<br>G 0/100 · 2/107 · 6/104 | Poor control on the first drawing test. |
+| [D1R](round2/results/D1R/digest.txt#L6) · [plan](round2/pass_marks_D1R.txt) | [Taught the intended aim more directly](round2/sketch_fit.py) · [test](round2/sketch_test.py) | Reserved angles made /attempts | C 0/101 · 0/101 · 280/280<br>G 109/200 · 0/101 · 0/101 | One strong C run masked two collapses. |
+| [DX](round2/results/DX/digest.txt#L3) · [plan](round2/pass_marks_DX.txt) | [Measured command polarity in D1R](round2/polarity.py) | Signed mean on commands | C -0.99973 · -0.99854 · +0.99870<br>G +0.58586 · -0.36490 · -0.99339 | Positive and negative conventions both emerged. |
+| [M1](round2/results/M1/digest.txt#L9) · [plan](round2/pass_marks_M1.txt) | [Composed three nouns into twelve strokes](round2/picture_fit.py) · [test](round2/picture_test.py) | New whole pictures /192 | C 0 · 0 · 0<br>G 0 · 0 · 0 | Held triples worked until the wording changed. |
+| [M1R](round2/results/M1R/digest.txt#L9) · [plan](round2/pass_marks_M1R.txt) | [Varied grammar independently of objects](round2/captions.py) | New whole pictures /192 | C 192 · 192 · 192<br>G 192 · 192 · 192 | Familiar pieces combined in new phrases. |
+| [M1Rf](round2/results/M1Rf/digest.txt#L9) · [plan](round2/pass_marks_M1R.txt) | [Repeated M1R with a fresh sample](round2/captions.py) | New whole pictures /192 | C 192 · 192 · 192<br>G 160 · 160 · 192 | C held up. Two G runs lost 32 pictures. |
+
+### Tracing, correcting and combining skills
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [E1](round2/results/E1/digest.txt#L8) · [plan](round2/pass_marks_E1.txt) | [Traced with a moving image patch](round2/eye_fit.py) · [test](round2/eye_test.py) | Started and finished % | C 89.26 · 90.19 · 87.77<br>G 16.08 · 86.66 · 84.56 | C narrowly missed the trace gate. |
+| [E1R](round2/results/E1R/digest.txt#L8) · [plan](round2/pass_marks_E1R.txt) | [Delayed the lift by one motor tick](round2/last_tick.py) | Started and finished % | C 98.08 · 98.36 · 98.35<br>G 16.35 · 97.99 · 80.81 | C passed after a 20 ms design change. |
+| [E1Rf](round2/results/E1Rf/digest.txt#L8) · [plan](round2/pass_marks_E1R.txt) | [Repeated tracing on fresh streams](round2/last_tick.py) | Started and finished % | C 98.48 · 98.40 · 98.57<br>G 19.24 · 98.31 · 81.71 | C retained the improvement. |
+| [W1](round2/results/W1/digest.txt#L10) · [plan](round2/pass_marks_W1.txt) | [Stored an editable picture description](round2/project_fit.py) · [test](round2/project_test.py) | Both corrected histories exact /192 | C 20 · 21 · 8<br>G 0 · 4 · 0 | Saying the right words did not ensure the strokes. |
+| [W1R](round2/results/W1R/digest.txt#L10) · [plan](round2/pass_marks_W1R.txt) | [Sharpened updates and reweighted path errors](round2/polish_fit.py) · [test](round2/polish_test.py) | Both corrected histories exact /192 | C 192 · 192 · 192<br>G 188 · 192 · 184 | Restored precision in familiar language. |
+| [W1Rf](round2/results/W1Rf/digest.txt#L12) · [plan](round2/pass_marks_W1R.txt) | [Rechecked W1R with different wording](round2/polish_test.py) | New-wording pairs exact /192 | C 71 · 90 · 112<br>G 117 · 145 · 123 | New wording still broke entire visits. |
+| [F1](round2/results/F1/dialogue.txt#L9) · [plan](round2/pass_marks_F1.txt) | [Learned which unlabelled correction to apply](round2/refer_fit.py) · [test](round2/refer_test.py) | Familiar whole pairs /224 | C 118 · 165 · 130<br>G 142 · 212 · 198 | Correcting by context alone remained unreliable. |
+| [F1R](round2/results/F1R/dialogue.txt#L9) · [plan](round2/pass_marks_F1R.txt) | [Practised contrasting correction targets](round2/contrast_fit.py) | Familiar whole pairs /224 | C 176 · 220 · 194<br>G 174 · 217 · 194 | The contrast improved follow-up behaviour. |
+| [I1](round2/results/I1R/continuous.txt#L4) · [plan](round2/pass_marks_I1.txt) | [Examined all skills on one model](round2/assemble.py) · [test](round2/integrated_test.py) | All six outcomes /128 | C 1 · 0 · 0<br>G 0 · 0 · 1 | Acting interfered with subsequent recall. |
+| [K1](round2/results/K1/digest.txt#L6) · [plan](round2/pass_marks_K1.txt) | [Reopened portable I1R on CPU](round2/deliver.py) | Ticks in exact replay | C 1424 · 1424 · 1424<br>G 1424 · 1424 · 1424 | All packages and restores matched. |
+| [IX](round2/results/IX/digest.txt#L6) · [plan](round2/pass_marks_IX.txt) | [Restored old word matrices after acting](round2/interference.py) | Restored colour /128 | C 128 · 128 · 128<br>G 128 · 128 · 128 | The interference involved word memory. |
+| [I1R](round2/results/I1R/continuous.txt#L5) · [plan](round2/pass_marks_I1R.txt) | [Mixed the activities during practice](round2/mix_fit.py) · [test](round2/mix_test.py) | All six outcomes /128 on original | C 113 · 128 · 128<br>G 0 · 128 · 123 | Improved visits. The harder repeat failed. |
+
+### Chaining clues and following a route
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [H1](round2/results/H1/digest.txt#L13) · [plan](round2/pass_marks_H1.txt) | [Linked invented words to targets](round2/alias_fit.py) · [test](round2/alias_test.py) | Both histories and outputs at six links /192 | C 0 · 0 · 0<br>G 0 · 0 · 62 | Speech could succeed while movement failed. |
+| [H1R](round2/results/H1R/digest.txt#L11) · [plan](round2/pass_marks_H1R.txt) | [Restarted movement output and rehearsed prior tasks](round2/direct_fit.py) · [test](round2/direct_test.py) | Both right at three links /384 | C 384 · 384 · 379<br>G 3 · 372 · 384 | Direct links recovered. Longer chains remained weak. |
+| [HX](round2/results/HX/digest.txt#L7) · [plan](round2/pass_marks_HX.txt) | [Decoded intermediate alias choices](round2/chain_probe.py) | Complete six-link question paths /384 | C 272 · 384 · 384<br>G 384 · 384 · 384 | A readable internal chain did not guarantee a reach. |
+| [HC](round2/results/HC/digest.txt#L8) · [plan](round2/pass_marks_HC.txt) | [Reversed two definitions of one word](round2/meaning_test.py) | Ordinary joint pairs on T /192 | C 0 · 0 · 0<br>G 0 · 0 · 0 | The latest definition was unreliable. |
+| [HCR](round2/results/HCR/digest.txt#L6) · [plan](round2/pass_marks_HCR.txt) | [Changed gain and projected keys away from their values](round2/separate_test.py) | Both interventions on T, joint pairs /192 | C 9 · 168 · 145<br>G 1 · 162 · 186 | The mechanisms did not generalize consistently. |
+| [HV](round2/results/HV/digest.txt#L5) · [plan](round2/pass_marks_HV.txt) | [Checked whether low address similarity reflected length](round2/length_test.py) | First median address cosine | C 0.4922243 · 0.9999984 · 0.5424908<br>G 0.9997335 · 0.9997643 · 0.9999904 | Normalizing addresses did not eliminate the issue. |
+| [HZ](round2/results/HZ/digest.txt#L5) · [plan](round2/pass_marks_HZ.txt) | [Blanked intermediate values for one read](round2/constraint_test.py) | Three-link joint with blanks /384 | C 382 · 1 · 278<br>G 0 · 0 · 17 | Storage could carry information beyond individual values. |
+| [HD](round2/results/HD/digest.txt#L5) · [plan](round2/pass_marks_HD.txt) | [Separated selecting a spot from moving there](round2/reach_detail.py) | Right nearest among three /384 | C 306 · 384 · 288<br>G 384 · 384 · 384 | Choosing a target and reaching it precisely differ. |
+| [HP](round2/results/HP/digest.txt#L8) · [plan](round2/pass_marks_HP.txt) | [Kept full writing time but gave one read step](round2/write_probe.py) | Six-link joint /384 | C 298 · 0 · 28<br>G 0 · 0 · 6 | Some work occurred during storage. Results varied. |
+| [Y1](round2/results/Y1/digest.txt#L6) · [plan](round2/pass_marks_Y1.txt) | [Updated a position from spoken moves](round2/route_fit.py) · [test](round2/route_test.py) | After eight, said and reached /384 | C 0 · 2 · 0<br>G 15 · 307 · 384 | Acknowledging moves gave little evidence of tracking. |
+| [Y1R](round2/results/Y1R/digest.txt#L7) · [plan](round2/pass_marks_Y1R.txt) | [Modulated feedback and practised routes](round2/modulate_fit.py) · [test](round2/modulate_test.py) | After eight, said and reached /384 | C 366 · 371 · 384<br>G 7 · 377 · 384 | Recovered short routes but not sustained tracking. |
+| [YX](round2/results/YX/digest.txt#L10) · [plan](round2/pass_marks_YX.txt) | [Asked five continuations from the same position](round2/orientation.py) | All five correct /384 | C 0 · 0 · 0<br>G 296 · 42 · 364 | Facing and location were not reliably preserved. |
+| [YC](round2/results/YC/second.txt#L4) · [plan](round2/pass_marks_YC.txt) | [Exhausted short continuations from Y1R states](round2/transition_play.py) | All sixteen familiar answers /384 | C 384 · 384 · 384<br>G 384 · 384 · 384 | Short transitions were learnable. |
+| [THb](round2/checks/THb/digest.txt#L42) · [plan](round2/pass_marks_TH.txt) | [Measured subject transfer on H1R](round2/topic_test.py) | Correct and exclusive /654 | C 61 · 106 · 69<br>G 24 · 65 · 71 | The spelling task altered topic use. |
+
+### Conversation and binding several facts
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [Q1](round2/results/Q1/digest.txt#L6) · [plan](round2/pass_marks_Q1.txt) | [Taught twelve-turn visits](round2/social_fit.py) · [test](round2/social_test.py) | Whole familiar visits /512 | C 407 · 360 · 49<br>G 330 · 476 · 452 | Individual turns hid frequent broken visits. |
+| [Q1R](round2/results/Q1R/digest.txt#L6) · [plan](round2/pass_marks_Q1R.txt) | [Used a smooth mixture and broader lessons](round2/varied_fit.py) · [test](round2/varied_test.py) | Whole familiar visits /512 | C 512 · 512 · 512<br>G 512 · 512 · 512 | Familiar visits recovered. New wording stayed hard. |
+| [QX](round2/results/QX/digest.txt#L10) · [plan](round2/pass_marks_QX.txt) | [Reworded past versus present independently](round2/wording_trial.py) | Whole fresh HH visits /512 | C 102 · 108 · 99<br>G 61 · 116 · 110 | Both earlier and current wording mattered. |
+| [QA](round2/results/QA/digest.txt#L6) · [plan](round2/pass_marks_QA.txt) | [Removed rounding from the picture mixture](round2/blend_check.py) | Familiar whole visits /512 | C 512 · 512 · 512<br>G 512 · 512 · 512 | Rounding impaired ordinary speech. |
+| [TH](round2/results/TH/digest.txt#L9) · [plan](round2/pass_marks_TH.txt) | [Changed the subject on a matched question](round2/topic_test.py) | I1R correct and exclusive /654 | C 398 · 439 · 326<br>G 270 · 363 · 342 | Topic mention overstated transfer. |
+| [TA](round2/results/TA/digest.txt#L8) · [plan](round2/pass_marks_TA.txt) | [Exchanged letter columns of the topic state](round2/anonymous_test.py) | First intro follows donor /218 | C 116 · 151 · 165<br>G 1 · 87 · 160 | Subject moved. Too few cases to grade content. |
+| [A1b](round2/results/A1b/digest.txt#L5) · [plan](round2/pass_marks_A1b.txt) | [Asked for pets of four new people before practice](round2/guest_bound.py) | Groups correct /192 | C 0 · 0 · 0<br>G 0 · 0 · 0 | Existing addresses collapsed unknown names. |
+| [A1](round2/results/A1/digest.txt#L67) · [plan](round2/pass_marks_A1.txt) | [Let the name letters affect the address](round2/guest_fit.py) · [test](round2/guest_test.py) | All four correct /192 | C 191 · 190 · 189<br>G 182 · 190 · 185 | Disjoint names worked. Wording transfer fell. |
+| [AX](round2/results/AX/digest.txt#L8) · [plan](round2/pass_marks_AX.txt) | [Changed just introductions, corrections or queries](round2/guest_cross.py) | Reworded introductions /192 groups | C 99 · 62 · 16<br>G 153 · 81 · 167 | How people were introduced mattered. |
+| [R1](round2/results/R1/digest.txt#L50) · [plan](round2/pass_marks_R1.txt) | [Fed back the model’s own answer](round2/reply_fit.py) · [test](round2/reply_test.py) | Own colour after 24 interruptions /768 | C 439 · 253 · 426<br>G 768 · 768 · 768 | G retained it more consistently. |
+| [R1R](round2/results/R1R/digest.txt#L128) · [plan](round2/pass_marks_R1R.txt) | [Let replies change the word memory](round2/echo_fit.py) · [test](round2/echo_test.py) | Fresh own colour after 24 /768 | C 764 · 766 · 768<br>G 768 · 768 · 768 | Long retention nearly recovered. |
+| [V2b](round2/results/V2b/digest.txt#L5) · [plan](round2/pass_marks_V2b.txt) | [Put three declarations into one message](round2/several_limit.py) | Whole triples /192 | C 0 · 0 · 0<br>G 0 · 0 · 0 | The pooled update could not preserve all three. |
+| [V2](round2/results/V2/digest.txt#L66) · [plan](round2/pass_marks_V2.txt) | [Updated word memory during the message](round2/several_fit.py) · [test](round2/several_test.py) | Whole triples /192 | C 192 · 192 · 192<br>G 192 · 192 · 192 | Both learned to keep the three names. |
+| [VX](round2/results/VX/digest.txt#L7) · [plan](round2/pass_marks_VX.txt) | [Changed statement or question separately](round2/several_cross.py) | Only statement changed /192 | C 169 · 65 · 34<br>G 81 · 54 · 85 | Rewording the statement broke binding. |
+| [Q1b](round2/checks/Q1b/digest.txt#L6) · [plan](round2/pass_marks_Q1.txt) | [Measured before social practice](round2/social_test.py) | Whole familiar visits /512 | C 0 · 0 · 0<br>G 0 · 0 · 0 | The untrained parent lacked dialogue coverage. |
+| [Q1Rb](round2/checks/Q1Rb/digest.txt#L7) · [plan](round2/pass_marks_Q1R.txt) | [Measured before the new Q1R lesson](round2/varied_test.py) | New wording whole /512 | C 0 · 0 · 0<br>G 0 · 0 · 4 | Fresh grammar remained difficult. |
+| [A1u](round2/results/A1/digest.txt#L7) · [plan](round2/pass_marks_A1.txt) | [Kept ordinary name addresses](round2/guest_fit.py) · [test](round2/guest_test.py) | All four groups correct /192 | C 0 · 0 · 0<br>G 0 · 0 · 0 | Without letter addresses the problem persisted. |
+| [R1u](round2/results/R1/digest.txt#L14) · [plan](round2/pass_marks_R1.txt) | [Provided user input at the reply connection](round2/reply_fit.py) · [test](round2/reply_test.py) | Own colour after 24 interruptions /768 | C 235 · 235 · 263<br>G 230 · 265 · 274 | It could not reliably know its own choice. |
+| [R1Ru](round2/results/R1R/digest.txt#L20) · [plan](round2/pass_marks_R1R.txt) | [Kept the user-input control during revision](round2/echo_fit.py) · [test](round2/echo_test.py) | Fresh own colour after 24 /768 | C 260 · 248 · 253<br>G 266 · 251 · 251 | No dependable self-recall without reply input. |
+| [V2u](round2/results/V2/digest.txt#L6) · [plan](round2/pass_marks_V2.txt) | [Pooled the three declarations before writing](round2/several_fit.py) · [test](round2/several_test.py) | Whole triples /192 | C 0 · 0 · 0<br>G 0 · 0 · 0 | Extra practice with pooling did not solve the bound. |
+
+### Drawing plans, cold restarts and clicks
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [O1](round2/results/O1/digest.txt#L8) · [plan](round2/pass_marks_O1.txt) | [Separated a shared curve from its displacement](round2/spatial_fit.py) · [test](round2/spatial_test.py) | Corrected whole plan /320 | C 320 · 320 · 320<br>G 122 · 320 · 320 | C got every pair while losing earlier visits. |
+| [O1R](round2/results/O1R/digest.txt#L8) · [plan](round2/pass_marks_O1R.txt) | [Penalized interference and rehearsed old messages](round2/position_fit.py) · [test](round2/position_test.py) | Corrected whole plan /320 | C 320 · 32 · 6<br>G 0 · 56 · 104 | Earlier visits recovered. Edited plans suffered. |
+| [OX](round2/results/OX/digest.txt#L10) · [plan](round2/pass_marks_OX.txt) | [Isolated the picture update on new histories](round2/page_test.py) | Unassisted revised pair drawn /320 | C 320 · 32 · 4<br>G 0 · 52 · 121 | The untouched shape accounted for the C losses. |
+| [OY](round2/results/OY/digest.txt#L16) · [plan](round2/pass_marks_OY.txt) | [Softened only opening write strength](round2/strength_test.py) | Rescued condition H whole /320 | C 320 · 320 · 320<br>G 105 · 320 · 320 | Recovered C in a timed intervention only. |
+| [N2](round2/results/N2/digest.txt#L9) · [plan](round2/pass_marks_N2.txt) | [Compressed the update without prompts](round2/silent_night.py) | New owners first morning /64 | C 39 · 41 · 50<br>G 50 · 53 · 55 | The compact update lost too much. |
+| [N2R](round2/results/N2R/digest.txt#L12) · [plan](round2/pass_marks_N2R.txt) | [Used simultaneous activity to change weights](round2/activity_test.py) | Full control on new N /64 | C 64 · 64 · 64<br>G 64 · 64 · 64 | The full control worked better than rank six. |
+| [Z1](round2/results/Z1/digest.txt#L118) · [plan](round2/pass_marks_Z1.txt) | [Connected spelling to a second association](round2/compose_fit.py) · [test](round2/compose_test.py) | Say and reach after correction /384 | C 0 · 0 · 384<br>G 4 · 318 · 332 | Only one circuit succeeded reliably. |
+| [Z1R](round2/results/Z1R/digest.txt#L118) · [plan](round2/pass_marks_Z1R.txt) | [Favoured spelling from the start and changed practice](round2/compose_revision.py) · [test](round2/compose_retest.py) | Say and reach after correction /384 | C 362 · 342 · 337<br>G 3 · 360 · 384 | Words recovered before reliable reaches. |
+| [ZX](round2/results/ZX/digest.txt#L7) · [plan](round2/pass_marks_ZX.txt) | [Read the intermediate spelling route in Z1](round2/compose_trace.py) | Spelling weight above half on C ask /384 | C 0 · 0 · 384<br>G 384 · 384 · 384 | Access to the spelling varied by training run. |
+| [J2](round2/results/J2/digest.txt#L8) · [plan](round2/pass_marks_J2.txt) | [Learned pressure alongside movement](round2/contact_fit.py) · [test](round2/contact_test.py) | Both click and point correct on F | C 179/192 · 180/192 · 191/192<br>G 191/192 · 192/192 · 192/192 | Familiar clicks did not ensure safe behaviour. |
+| [J2R](round2/results/J2R/digest.txt#L8) · [plan](round2/pass_marks_J2R.txt) | [Rehearsed old hand drive and negative instructions](round2/pressure_fit.py) · [test](round2/pressure_second.py) | Both click and point correct on F | C 175/192 · 180/192 · 191/192<br>G 190/192 · 189/192 · 164/192 | Recovered old visits. Some wrong presses remained. |
+| [Z1E](round2/results/Z1/digest.txt#L129) · [plan](round2/pass_marks_Z1E.txt) | [Changed which of two pets was requested](round2/compose_panels.py) · [test](round2/compose_test.py) | Both actions on E /384 | C 0 · 0 · 384<br>G 1 · 314 · 349 | The original composition did not transfer reliably. |
+| [Z1b](round2/checks/Z1b/digest.txt#L10) · [plan](round2/pass_marks_Z1.txt) | [Measured two-link use before the new lesson](round2/compose_test.py) | Say and reach /384 | C 0 · 0 · 0<br>G 0 · 0 · 0 | The parent did not already solve it. |
+| [Z1u](round2/results/Z1/digest.txt#L10) · [plan](round2/pass_marks_Z1.txt) | [Disconnected the spelling route](round2/compose_fit.py) · [test](round2/compose_test.py) | Say and reach after correction /384 | C 0 · 0 · 0<br>G 0 · 0 · 0 | Control failed the two-link task. |
+| [Z1Ru](round2/results/Z1R/digest.txt#L10) · [plan](round2/pass_marks_Z1R.txt) | [Repeated the disconnected control](round2/compose_revision.py) · [test](round2/compose_retest.py) | Say and reach after correction /384 | C 0 · 0 · 0<br>G 0 · 0 · 0 | The revision still needed that connection. |
+| [JN](round2/checks/JN/digest.txt#L4) · [plan](round2/pass_marks_J2R.txt) | [Checked fresh clicks before learning pressure](round2/pressure_second.py) | Z1R F both /192 | C 0/192 · 0/192 · 0/192<br>G 0/192 · 0/192 · 0/192 | Earlier pointing did not establish clicks. |
+
+### Final companion tests
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [B1p](round2/results/B1p/digest.txt#L5) · [plan](round2/pass_marks_B1p.txt) | [Packaged final learners with overnight state](round2/candidate_package.py) | Buttons p95 CPU ms | C 5.048 · 10.842 · 7.613<br>G 5.582 · 5.853 · 5.343 | Timed movements met the 20 ms target here. |
+| [B1n](round2/results/B1n/digest.txt#L10) · [plan](round2/pass_marks_B1n.txt) | [Restarted from changed weights twice](round2/candidate_night.py) | New owners, first held /128 | C 76 · 124 · 116<br>G 104 · 122 · 116 | Full cold-start criteria failed. |
+| [B1s](round2/results/B1s/digest.txt#L11) · [plan](round2/pass_marks_B1s.txt) | [Restored the whole state mid-action](round2/resume_run.py) | Identical resumes | C 48/48 · 48/48 · 48/48<br>G 48/48 · 48/48 · 48/48 | Exact replay included the errors. |
+| [B1c](round2/results/B1c/digest.txt#L8) · [plan](round2/pass_marks_B1c.txt) | [Combined corrections, clicks, drawing and a night](round2/visit_run.py) | Strict visits /120 | C 120 · 120 · 113<br>G 0 · 2 · 2 | C often finished this scripted scenario. |
+| [B1i](round2/results/B1i/digest.txt#L16) · [plan](round2/pass_marks_B1i.txt) | [Interrupted a successful moving pair](round2/interrupt_test.py) | Later presses after stop /eligible | C 10/192 · 39/163 · 16/192<br>G 0/188 · 0/192 · 0/163 | Unsafe presses remained. |
+| [B1t](round2/results/B1t/digest.txt#L9) · [plan](round2/pass_marks_B1t.txt) | [Misspelled the role in the question](round2/typing_test.py) | Exact replies /768 | C 75 · 89 · 106<br>G 105 · 162 · 56 | The mapping of misspelled roles collapsed. |
+| [B1x](round2/results/B1x/digest.txt#L65) · [plan](round2/pass_marks_B1x.txt) | [Repeated supplementary tests on final weights](round2/candidate_second.py) | Second corrected plan /320 | C 320 · 32 · 4<br>G 0 · 54 · 112 | Recalling the unedited shape remained brittle. |
+| [B1f](round2/results/B1f/digest.txt#L15) · [plan](round2/pass_marks_B1f.txt) | [Changed telling, correcting and asking together](round2/candidate_read.py) | All eight right /128 | C 19 · 32 · 16<br>G 16 · 30 · 41 | No seed met 64 on the new phrasing. |
+| [B1](round2/results/B1/observations.txt#L58) · [plan](round2/pass_marks_B1.txt) | [Combined nine frozen gates](round2/candidate_extra.py) · [test](round2/candidate_report.py) | Six later outcomes, fresh /128 | C 110 · 121 · 128<br>G 0 · 128 · 118 | C passed 5/9 and G 2/9. Both failed the preceding trace. |
+
+### A pulse and the signals it leaves behind
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [CA1](round2/results/CA1/digest.txt#L4) · [plan](round2/pass_marks_CA1.txt) | [Added a local trace on each connection](round2/cascade_fit.py) · [test](round2/cascade_test.py) | Both versions right /768 | C 768 · 767 · 768<br>F 448 · 536 · 492<br>G 491 · 663 · 631 | Wire history helped paired recall. |
+| [CA1R](round2/results/CA1R/digest.txt#L4) · [plan](round2/pass_marks_CA1R.txt) | [Rechecked simple recall after the delayed lessons](round2/linger_fit.py) · [test](round2/linger_test.py) | Simple paired recall /768 | C 767 · 768 · 768<br>F 279 · 412 · 289<br>G 508 · 593 · 22 | Retained recall while learning delays. |
+| [CAB](round2/results/CAB/digest.txt#L4) · [plan](round2/pass_marks_CAB.txt) | [Separated the question into two pulses](round2/pulse_pair.py) | All three after 12 quiet ticks /768 | C 153 · 203 · 156<br>F 14 · 51 · 8<br>G 1 · 9 · 3 | The first lesson failed to protect the first half. |
+| [CAD](round2/results/CAD/digest.txt#L32) · [plan](round2/pass_marks_CAD.txt) | [Combined varying the gap with shared address halves](round2/linger_fit.py) · [test](round2/linger_test.py) | Both changes, gap 12 triples /768 | C 756 · 753 · 757<br>F 46 · 68 · 36<br>G 102 · 229 · 0 | The combined lesson held incomplete questions. |
+| [CADx](round2/results/CADx/digest.txt#L33) · [plan](round2/pass_marks_CADx.txt) | [Tested platform-dependent untrained starts](round2/linger_again.py) | Initial rerun gap 12 triples /768 | C 756 · 753 · 756<br>F 46 · 68 · 36<br>G 27 · 192 · 0 | Starting tensors mattered. Kept both records. |
+| [CAH](round2/results/CAH/digest.txt#L4) · [plan](round2/pass_marks_CAH.txt) | [Removed self contributions](round2/cascade_paths.py) | Simple pairs, no self /768 | C 765 · 765 · 768<br>F 367 · 447 · 433<br>G 429 · 546 · 537 | Signals between different nodes still carried information. |
+| [CAJ](round2/results/CAJ/digest.txt#L6) · [plan](round2/pass_marks_CAJ.txt) | [Limited propagation to two crossings](round2/pulse_depth.py) | S blank comparison /768 | C 763 · 764 · 762<br>F 450 · 536 · 495<br>G 396 · 363 · 473 | Two crossings recovered most circuit answers. |
+| [CAM](round2/results/CAM/digest.txt#L6) · [plan](round2/pass_marks_CAM.txt) | [Fixed the incoming choice across stories](round2/pulse_routes.py) | Simple pairs with frequent links /768 | C 500 · 620 · 491<br>F 286 · 404 · 308<br>G 291 · 330 · 267 | One fixed list lost useful signals. |
+| [CAQ](round2/results/CAQ/digest.txt#L30) · [plan](round2/pass_marks_CAQ.txt) | [Added a 1% disturbance while waiting](round2/pulse_noise.py) | Changed replies at step 15 /2,304 | C 0 · 0 · 0<br>F 45 · 11 · 41<br>G 10 · 15 · 5 | Small perturbations need not grow. |
+| [CAR](round2/results/CAR/digest.txt#L5) · [plan](round2/pass_marks_CAR.txt) | [Kept only the largest incoming contribution](round2/rejoin.py) | Simple pairs /768 | C 334 · 407 · 327<br>F 103 · 195 · 136<br>G 202 · 281 · 172 | A single sender was insufficient. |
+| [CAS](round2/results/CAS/digest.txt#L8) · [plan](round2/pass_marks_CAS.txt) | [Removed the strongest incoming contribution](round2/pulse_sign.py) | Remaining paths, S pairs /768 | C 763 · 766 · 764<br>F 253 · 324 · 126<br>G 290 · 427 · 324 | The smaller inputs together carried answers. |
+| [CAT](round2/results/CAT/digest.txt#L5) · [plan](round2/pass_marks_CAT.txt) | [Read at different times after the last pulse](round2/pulse_time.py) | Simple pairs at tick 96 /768 | C 22 · 170 · 102<br>F 48 · 77 · 41<br>G 121 · 73 · 27 | More waiting can destroy an answer. |
+| [CAV](round2/results/CAV/digest.txt#L6) · [plan](round2/pass_marks_CAV.txt) | [Held the full pulse for four steps](round2/pulse_exit.py) | S pairs after held input /768 | C 740 · 738 · 728<br>F 45 · 91 · 66<br>G 335 · 337 · 268 | Holding input changed performance. |
+| [CA1O](round2/results/CAD/digest.txt#L5) · [plan](round2/pass_marks_CAD.txt) | [Replayed original lessons](round2/linger_fit.py) · [test](round2/linger_test.py) | Twelve quiet ticks, triples /768 | C 187 · 172 · 178<br>F 9 · 38 · 15<br>G 4 · 9 · 2 | A late clue exposed the loss. |
+| [CA1D](round2/results/CAD/digest.txt#L14) · [plan](round2/pass_marks_CAD.txt) | [Varied delay only](round2/linger_fit.py) · [test](round2/linger_test.py) | Twelve quiet ticks, triples /768 | C 312 · 307 · 291<br>F 38 · 73 · 38<br>G 10 · 13 · 6 | Delay alone was insufficient. |
+| [CA1Q](round2/results/CAD/digest.txt#L23) · [plan](round2/pass_marks_CAD.txt) | [Made distractors share half of each address](round2/linger_fit.py) · [test](round2/linger_test.py) | Twelve quiet ticks, triples /768 | C 526 · 433 · 424<br>F 22 · 30 · 12<br>G 18 · 49 · 4 | Harder distractors helped some runs. |
+
+### Following a chain and recalling words
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [CP1](round2/results/CP1/digest.txt#L36) · [plan](round2/pass_marks_CP1.txt) | [Asked a pulse to follow two associations](round2/chain_pulse_fit.py) · [test](round2/chain_pulse_test.py) | P all eight versions /384 | C 383 · 382 · 382<br>F 2 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | C chained the two facts. Extra depth exposed timing. |
+| [CPT](round2/results/CPT/digest.txt#L26) · [plan](round2/pass_marks_CPT.txt) | [Changed all internal links and tested longer paths](round2/chain_time_test.py) | A3 forward whole at tick 8 /96 | C 78 · 71 · 66<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | The three-link prediction held. Four failed. |
+| [CPD](round2/results/CPD/digest.txt#L20) · [plan](round2/pass_marks_CPD.txt) | [Subtracted a whole association layer briefly](round2/trace_parts_test.py) | 3 forward, omit final at end /1,536 | C 517 · 658 · 422<br>F 767 · 769 · 762<br>G 771 · 773 · 769<br>P 772 · 760 · 765 | The largest loss followed the order of use. |
+| [CPX](round2/results/CPX/digest.txt#L11) · [plan](round2/pass_marks_CPX.txt) | [Exchanged connections at different times](round2/chain_switch_test.py) | 3 forward live whole /96 | C 83 · 71 · 69<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Dependence moved from earlier to later links. |
+| [CPB](round2/results/CPB/digest.txt#L20) · [plan](round2/pass_marks_CPB.txt) | [Removed one of two facts for both questions](round2/branch_current_test.py) | 3 forward, last relevant cut /1,536 | C 452 · 34 · 467<br>F 767 · 769 · 762<br>G 771 · 773 · 769<br>P 771 · 710 · 679 | A weaker contribution could decide the answer. |
+| [CPJ](round2/results/CPJ/digest.txt#L8) · [plan](round2/pass_marks_CPJ.txt) | [Combined two quieter queries with a third](round2/pulse_vote_test.py) | Direct J cases /192 | C 116 · 96 · 107<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Some pairs won together. Balanced controls failed. |
+| [FP1](round2/results/FP1/digest.txt#L21) · [plan](round2/pass_marks_FP1.txt) | [Released an answer with an identical pulse](round2/fixed_signal_fit.py) · [test](round2/fixed_signal_test.py) | Split B four-step groups /384 | C 383 · 381 · 382<br>F 0 · 8 · 0<br>G 309 · 255 · 290<br>P 383 · 379 · 380 | Both C and P succeeded. P held longer. |
+| [CW1](round2/results/CW1/digest.txt#L8) · [plan](round2/pass_marks_CW1.txt) | [Sent words separately into the circuit](round2/word_fit.py) · [test](round2/word_test.py) | All four with correction /384 | C 260 · 242 · 227<br>F 0 · 0 · 0<br>G 1 · 0 · 0<br>P 2 · 0 · 0 | C could bind some words. Wording remained hard. |
+| [CW1R](round2/results/CW1R/digest.txt#L409) · [plan](round2/pass_marks_CW1R.txt) | [Changed practice and compared longer training](round2/word_again.py) · [test](round2/word_repeat.py) | Fresh corrected whole /384 | C 326 · 321 · 339<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Improved binding. New wording still failed. |
+| [CW1O](round2/results/CW1R/digest.txt#L508) · [plan](round2/pass_marks_CW1R.txt) | [Extended unmodified word practice](round2/word_again.py) · [test](round2/word_repeat.py) | Fresh corrected whole /384 | C 333 · 322 · 325<br>F 0 · 0 · 0<br>G 165 · 62 · 12<br>P 69 · 0 · 0 | Longer practice alone was competitive on C. |
+
+### Conversation and pictures with changing connections
+
+| Study | What changed | Measure | Scores | Finding |
+|---|---|---|---|---|
+| [DW1](round2/results/DW1/digest.txt#L26) · [plan](round2/pass_marks_DW1.txt) | [Learnt language and pen steps together](round2/world_fit.py) · [test](round2/world_exam.py) | Held remembered on short reader | C 64/121 · 51/121 · 63/121<br>G 75/121 · 56/121 · 90/121 | Memorized familiar pictures. Transfer was partial. |
+| [DW1R](round2/results/DW1R/digest.txt#L26) · [plan](round2/pass_marks_DW1R.txt) | [Rotated later steps relative to the first](round2/world_revision.py) | Held remembered on short reader | C 0/121 · 120/121 · 2/121<br>G 0/121 · 0/121 · 59/121 | One seed nearly solved it. Two collapsed. |
+| [DPX](round2/results/DPX/DW1_digest.txt#L9) · [plan](round2/pass_marks_DPX.txt) | [Matched recall with direct requests from one state](round2/world_pictures.py) · [test](round2/world_probes.py) | DW1 new immediate recall /128 | C 61 · 72 · 55<br>G 80 · 58 · 86 | Words could be correct while the pen failed. |
+| [DPY](round2/results/DPY/digest.txt#L258) · [plan](round2/pass_marks_DPY.txt) | [Separated first direction from later steps](round2/world_more.py) | DW1R first alone wrong /1,684 | C 1350 · 0 · 786<br>G 0 · 198 · 392 | The first movement accounted for many errors. |
+| [PW1](round2/results/PW1/digest.txt#L38) · [plan](round2/pass_marks_PW1.txt) | [Replaced the structured memory with pulse links](round2/pulse_world.py) · [test](round2/pulse_world_exam.py) | Held remembered on short reader | C 51/121 · 69/121 · 59/121<br>F 0/121 · 0/121 · 0/121<br>G 0/121 · 0/121 · 0/121<br>P 0/121 · 0/121 · 0/121 | Long conversations remained brittle. |
+| [PWa](round2/results/PWa/digest.txt#L5) · [plan](round2/pass_marks_PWa.txt) | [Inspected real voltage steps on held visits](round2/pulse_desk_test.py) | Fresh message agreement | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | The viewer preserved outputs including errors. |
+| [PWE](round2/results/PWE/digest.txt#L8) · [plan](round2/pass_marks_PWE.txt) | [Corrected a drawing and one pet](round2/pulse_edits.py) | A recent, all four /768 | C 27 · 19 · 23<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | The unchanged name was often lost. |
+| [PWX](round2/results/PWX/digest.txt#L12) · [plan](round2/pass_marks_PWX.txt) | [Removed the strongest outgoing path when asked](round2/pulse_select.py) | A, all three updated answers /768 | C 668 · 684 · 747<br>F 0 · 0 · 0<br>G 0 · 0 · 2<br>P 0 · 0 · 0 | Weaker paths together retained many answers. |
+| [PWN](round2/results/PWN/digest.txt#L27) · [plan](round2/pass_marks_PWN.txt) | [Added a second name after the first](round2/pulse_names.py) | Dog first, wording 0, P correct /384 | C 31 · 35 · 44<br>F 6 · 11 · 9<br>G 8 · 11 · 15<br>P 6 · 10 · 8 | Another name disrupted the earlier binding. |
+| [PWF](round2/results/PWF/digest.txt#L15) · [plan](round2/pass_marks_PWF.txt) | [Separated latest from earlier names](round2/pulse_frequency.py) | PW1 reader 7000 earlier /117 | C 7 · 5 · 15<br>F 2 · 3 · 0<br>G 5 · 7 · 4<br>P 6 · 6 · 8 | Overall accuracy hid a recency problem. |
+| [DPXr](round2/results/DPX/DW1R_digest.txt#L9) · [plan](round2/pass_marks_DPX.txt) | [Repeated matched recall on DW1R](round2/world_pictures.py) · [test](round2/world_probes.py) | New immediate recall /128 | C 0 · 127 · 0<br>G 0 · 0 · 64 | Severe variation across seeds persisted. |
+| [PWb](round2/checks/PWb/digest.txt#L5) · [plan](round2/pass_marks_PWb.txt) | [Rebuilt individual currents and replayed PW1](round2/wire_desk_test.py) | Fresh matches | C 13/13 · 13/13 · 13/13<br>F 13/13 · 13/13 · 13/13<br>G 13/13 · 13/13 · 13/13<br>P 13/13 · 13/13 · 13/13 | The display used the original network outputs. |
+
+<!-- last line of seed index -->
 
 ## Final companion exam
 

@@ -1,0 +1,40 @@
+B1p | Serial CPU loop. One math thread. 320 visible ticks per screen and per seed.
+Real elapsed milliseconds. Includes sensing, control and ink. No window repaint or throttle.
+Late = over 20 ms. Talk column shows each request/reply calculation in order.
+Run  screen       mean   median    p95     p99   worst   late   talk (ms)
+C1   buttons     4.270   4.305   5.048   8.060  15.760    0   31.93 23.69 21.05
+C1   paper       1.889   1.617   2.492   5.764   9.276    0   19.15 18.38 20.42 24.59
+C1   guide       2.028   1.924   2.779   4.583   5.901    0   21.85 19.32
+C1   all         2.729   2.255   4.864   5.974  15.760    0 /960
+C1   5146778 parameters, 140564 state values, 21614753 bytes, 4016 output symbols, 3722 inputs.
+G1   buttons     4.150   4.014   5.582   8.831  16.684    0   25.76 28.19 25.70
+G1   paper       2.096   2.008   2.513   7.173  11.764    0   17.82 16.99 19.16 17.55
+G1   guide       2.404   2.371   3.102   4.331   6.566    0   17.94 30.81
+G1   all         2.883   2.431   5.023   7.113  16.684    0 /960
+G1   5126892 parameters, 140412 state values, 21524679 bytes, 4016 output symbols, 3722 inputs.
+C2   buttons     4.233   2.950  10.842  14.384  18.265    0   27.43 23.09 17.27
+C2   paper       2.248   1.443   7.017   8.326   8.731    0   26.00 15.52 21.94 26.21
+C2   guide       1.995   1.479   5.117   7.869   9.538    0   13.06 13.00
+C2   all         2.825   1.761   7.764  12.857  18.265    0 /960
+C2   5146778 parameters, 140564 state values, 21614753 bytes, 4016 output symbols, 3722 inputs.
+G2   buttons     4.271   4.356   5.853   6.479   9.034    0   19.76 17.89 19.54
+G2   paper       1.954   1.792   2.599   2.752   2.880    0   25.21 25.19 23.01 21.37
+G2   guide       2.233   2.237   2.866   3.145   3.981    0   19.87 21.77
+G2   all         2.819   2.382   5.335   6.258   9.034    0 /960
+G2   5126892 parameters, 140412 state values, 21524679 bytes, 4016 output symbols, 3722 inputs.
+C3   buttons     3.723   2.951   7.613  13.176  14.519    0   21.97 25.28 18.63
+C3   paper       1.999   1.435   5.801   8.685  10.629    0   12.66 12.21 10.93 11.93
+C3   guide       2.085   2.046   2.712   6.664  11.421    0   16.67 17.45
+C3   all         2.602   2.126   6.064   9.204  14.519    0 /960
+C3   5146778 parameters, 140564 state values, 21614753 bytes, 4016 output symbols, 3722 inputs.
+G3   buttons     4.114   4.088   5.343   5.662   5.724    0   29.04 27.97 22.66
+G3   paper       2.045   1.943   2.735   3.020   3.203    0   22.03 20.64 15.67 17.50
+G3   guide       1.772   1.662   2.250   2.424   2.545    0   18.42 15.67
+G3   all         2.644   2.149   4.984   5.494   5.724    0 /960
+G3   5126892 parameters, 140412 state values, 21524679 bytes, 4016 output symbols, 3722 inputs.
+C P PPP  PASS  RIGHT
+C S PPP  PASS  RIGHT
+C T PPP  PASS  RIGHT
+G P PPP  PASS  RIGHT
+G S PPP  PASS  RIGHT
+G T PPP  PASS  RIGHT

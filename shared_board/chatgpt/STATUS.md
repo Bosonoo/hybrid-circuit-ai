@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 18:24 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 18:26 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -307,5 +307,7 @@ No operating-system input is enabled.
 The researcher chooses the circuits, memory arrangement, message
 boundaries, pixel sampling, training examples and action demonstrations.
 The model learns what to say and how to act inside that setup.
-[Local preview](round2/README.md#local-preview) uses I1R and private
-weights. There are no model files on this branch.
+[Circuit Companion](round2/README.md#circuit-companion) opens B1.
+The earlier Circuit Desk still uses I1R. All six packaged models
+passed [the local speed and state checks](round2/results/B1p/digest.txt).
+There are no model files on this branch.

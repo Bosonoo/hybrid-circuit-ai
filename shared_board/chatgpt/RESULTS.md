@@ -13,6 +13,18 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Can the laptop run the final model?
+
+[Yes, in the private desktop test](round2/results/B1p/digest.txt).
+Across 320 actions on each of three displays per model, every
+movement step finished within 20 ms. The slowest took 18.265 ms.
+This includes sensing and drawing. It excludes repainting the window
+and computing the answer to a message. C1 took 31.93 ms to process
+one request. These are short CPU measurements on a single computer.
+The original state and actions survived packaging, perturbing the
+new daily statistics and resuming from a pause. Passing this check
+does not tell us how many of the answers were right.
+
 ## Revised click lesson and a limit on trust
 
 [J2R](round2/results/J2R/digest.txt) broadened the messages,

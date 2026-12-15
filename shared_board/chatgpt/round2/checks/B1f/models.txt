@@ -1,0 +1,128 @@
+B1f | Six final J2R packages before authoring
+Run  package identity                  model fingerprint
+C1   7c6fee345d02567a22224df194ff011e  2b69de4e5f236c2dea6e04b44f711a7f
+G1   05d925591c1d060b79f43c1b2227800b  345c8373ce5919c4d54312891570a2a3
+C2   abf96031610ea5df12dfb0b172165a9f  1f9e78072593a8138abeb8af94470182
+G2   270b202fc7d79673ada1f16ebf7119bf  f0002398ef61560a4d80d002c30631a5
+C3   c6a941a0d13c8f1972a39f17ac8a2d84  c29fbc1dd33950b28f457a433e2c19d3
+G3   bcf06fc8dd2a5b476b0bd25649efb089  a4be42054140c3a440b7026e275e023f
+
+116 source files. SHA-256 prefixes of UTF-8 text with LF.
+Follow named Python imports in this folder only, including conditional imports.
+Exclude candidate_blind.py. Library and machine details are outside this check.
+activity.py  220745c9308bbea6ad4f9ed053750d57
+alias_fit.py  b98e3059ed411d20822ebcadd782acd0
+alias_model.py  c0f5b45162e170f8ec6cdc643f6a009e
+alias_panels.py  d3cd463a8bbac557ab509ee0d25975fc
+alias_practice.py  a094f45c467554f7c9697c61a491be8b
+alias_test.py  d80cf738da24b2892003122add1f8a57
+assemble.py  6ff7eeb528883b09337b11d0a6afefd1
+assess.py  1e7ccd85ca225e89192ba3849049e35b
+associations.py  1c77cc1667316b908588d83ee49bc4fc
+blend_check.py  21e7b3503dcc1587b6b4a39b1dd3da68
+board_view.py  7e0d42c3aebf2636bf1e3b24a7da66c6
+candidate_extra.py  520f95d14718d93e64ed465d81d50711
+candidate_factsets.py  0cd3f716ff5b5f9ba057e57328838637
+candidate_model.py  4e7088cf78593196ca2d5963e447fac5
+candidate_package.py  e9c92f1a620292c1d1ba125d0ee3dd6d
+candidate_path.py  4cfcd780ddaa5abac95374387a91be5e
+candidate_read.py  2483b434f4692b08393c1c1b76892af6
+candidate_recall.py  ece096c80733a733b1f02646c94a828b
+candidate_seal.py  d3857174841cc72432a6c0feda46b63c
+ch3world.py  a94fd9fb68095b10a954166acffd01eb
+chain_probe.py  312d554765a3aceceb6d3ba29245573f
+companion.py  f01df6e13b962129bc8f5870b9404ca3
+compose_book.py  8cbfe9d564b327f45f9e5d9a13d2b7c3
+compose_fit.py  83c87d122338ccccbd66c703b234bd8c
+compose_model.py  caf54d5952006bd3c0cb4a17328b3563
+compose_panels.py  67c5abc3d7b6c2a05d9fe975b1293ddf
+compose_retest.py  8cc624de8f0c8500a6854e19125dfda9
+compose_revision.py  744cd0aa2cee07bab3503bb46ba3462e
+compose_test.py  20fd127c54862fe09ddedc71351a3920
+consolidate.py  32c62ea81c31de27744c7d544212bb3a
+contact_book.py  6c96593aa3d3667dee39e69a5e56b732
+contact_mark.py  8ef17abc6adcf83cdcddbaa945df781e
+contact_model.py  e158f0e5aaa8d3fa24afedd101f9993f
+contact_panel.py  adbbb0444dae356fc0254fdd7abb2c26
+contact_panels.py  85496174549b6bb1c83483d0eb182d71
+contact_test.py  2e61075e2467da017ce351b1295ad2e5
+contrast_panels.py  da40faae5ad5697024bc10a2300bb9e0
+contrasts.py  4c94b8af40e534ac0f655fec115c1cb0
+direct_fit.py  ec0adadcd1821e53be4dca51251be461
+direct_practice.py  05f7b9dec7974aee4d088344bad17443
+direct_test.py  6f338aedc104c0ffc0ef3e7cf3bfa01c
+eye_test.py  680ee3297601244695af2f9a338131a1
+integrated_test.py  e704f00d62bbf735f1bee86de5979263
+intent.py  38970a1da22c714c736cf0ae2af48ffb
+joint.py  4f6fdba3a23f5775cd10b764cc91a484
+joint_report.py  957449bcdc71955d63d96664fba2f0af
+last_tick.py  62127fcf0f1e19aac75c5d0a14c6ed9d
+layout.py  1c4336caae8edfd2459406b6b0437069
+lessons.py  c999ad865ed8394163f3704a03cf236d
+local_model.py  b3a035b5151f9a3436e4d4d416c8c77c
+mix_fit.py  a597dd380446fe24fd5c7a2fd3ccf0dc
+modulation.py  bc338e56b130066f9928ae4277207a1e
+overnight.py  ebee84cd05e65420589c4d7199097096
+paper.py  c92f071bb6573a3751f91cd673cd1511
+pen_lesson.py  77befd1cfacb4acca30b914149c350d1
+pen_test.py  c6a4394bf5c6359771f30d8854356642
+picture.py  c39ba57a6e43b49ef950a3b0d2581ac0
+picture_book.py  8e6d18e8a9ed8a6ea67fe2e5f531704a
+picture_fit.py  c75d71683d03da64fd7c7dc45031fe82
+picture_test.py  2fb87f155315b9a79fca7b75c3f77dde
+polish.py  649a3ba05a7a6b9caa968b9006d3bb39
+polish_words.py  24049a3dc21c9428cc36749c3782e9d8
+position_book.py  50fbb1556ab1c96ab1481b158725ac76
+position_fit.py  7347c2da52d671a7b1e6715c35de9a11
+position_panels.py  fed982ba643f234a68cd92a1eefb7188
+practice_mix.py  b74b23eef3d02365c2547260e7f5fc08
+prepare.py  6478381f7b0ad881abab6d3780ca9030
+pressure_course.py  21f6ae5bb0a639c45cc22e0a6681307e
+pressure_second.py  705352feb89d6be6d77b3c922682d39e
+project.py  7dc3c2b2ad05b4f9975fdde88cd4550e
+project_report.py  6c7891e02b94913e9f48533d6acf9ee5
+project_test.py  ad04d88f3604eb770254683a92110771
+project_words.py  ecaee43cceeb737335566f8c5181dd35
+pulse.py  ade21e7dd430de4d7aba27d5f62e8de3
+refer.py  3369240b8039c8c7819ffd73b0ea6b26
+refer_panels.py  15d5bfda9962f92a72b93eebe821bb75
+refer_report.py  0ad22b445a113d73885d49816b1701c3
+refer_test.py  e510cfb5ae121703d3a3c5c2c6131d7a
+rehearse.py  1c1737434e981f6aefff15502d538b16
+reserve.py  0a9c14e1d4ccbe2d4edc27bc783e6285
+restart.py  2d16ab1f255aed3f27edeb1caceb6187
+retina.py  95566932927b91ebdc53596ca4cbd079
+revision_test.py  2f23e3229b4d07b127e39e5796a65b59
+route_book.py  58cb44fcdedf7f2d5608a0c0b7873532
+route_fit.py  ede4203533f1927680ee36684da14bb1
+route_panels.py  a7d8edb59d469ce517519d9885e1b401
+route_test.py  ed8cd2172b715de1a608433b2d82bd4f
+scenes.py  c1721b44d7693ea399ab307ab050e0f8
+sequence.py  8a0109b5938da7fcccac5d676f4242f8
+silent_night.py  9dc542f0466a71565cec22c9f2b17686
+sketch.py  cb0350944cc3cd7825c85dc991c7942f
+social_course.py  e13f501ab255b4d6aeaffee1762dd03d
+social_fit.py  0364b29b65e8755043173422497b0075
+social_panels.py  48e5eacae190dc6bb642003834027a5a
+social_test.py  61b12819900f54000c452f0bfacf1b8e
+spatial_book.py  816383f8fa0ceea3c4b4c407aedbd488
+spatial_fit.py  341344127f813466e290d2edcca4e4b6
+spatial_lesson.py  9d0b38e24e5c6490acdcf04023a2a2ee
+spatial_mark.py  64ced1abc87cab9ddc00bccea4b203a7
+spatial_model.py  beac263ea4aa87ed98976accf422f358
+spatial_panels.py  2ddcfeb55e1de180bc571941695eb5ae
+spatial_test.py  3ffed0a0ed0ba78949700fdf1e54a77a
+speak.py  16639f1e14e7bd8cc9f23f6b77bdd222
+steadier.py  783e8474fd7b97b9fbe9b910f1140b6f
+steady_test.py  5df4f7ba38fdc7825e9379416322deba
+studio.py  e8e9010aa980004bfa5d10317b1f2588
+topic_test.py  3f519f7ccebcfaffbb37f6837ce339b5
+train.py  61c04cd86c4f416c89ff43c5ffbdf8ae
+v10_world.py  0595d751fde3c1dd0e087e31ad9b96ca
+varied_fit.py  0d44238ebe7ef11e56a165937ba5b8a8
+varied_panels.py  4c97a112a6cdbdaa7497b47167e81c75
+varied_test.py  bbb7dcfd835b4337834cf82239d684cf
+varied_words.py  f21d5dfc0b27056602b0f2804d8bfd45
+visit_cases.py  60c0231a57573ae94019760d34016f00
+visit_run.py  d31d4121ad2553f8039d878d86f5abbc
+world.py  cc88f5724608a42f7048b482eaacc4bd

@@ -3,6 +3,23 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:26:33 UTC • B1p complete, six packages fixed before the new forms
+
+[Package checks](round2/results/B1p/digest.txt) P S T pass on C
+and G as forecast. Across 5,760 measured movement ticks none
+took more than 20 ms. Excludes message latency and screen repaint.
+All six match the earlier state and behaviour in this check. Read
+the day update again. It collects the two extra sums after the
+old transition. Only the sleep event uses them to change the
+weights. Scrambling them left the tested daytime actions unchanged.
+Both default hidden windows passed the layout and action checks.
+
+[Locked the six identities and 116 source files](round2/checks/B1f/models.txt)
+before authoring the new B1f questions. Verified record
+589fd43720cb2566a22a7130c429b44a. Starting the already registered
+additional checks, including the two cold nights. B1 is our own
+research preview. The owner selected a different model for v1.
+
 ## 2026-12-15 18:24:38 UTC • J2R finished, mixed results for the revised click lesson
 
 [First examination](round2/results/J2R/digest.txt) and [fresh pairs](round2/results/J2R/fresh.txt)

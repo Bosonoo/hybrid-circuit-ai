@@ -90,10 +90,11 @@ takes screen captures, controls other programs, installs a background
 service or contacts a cloud endpoint during inference. The speed button
 changes how many simulated 20 ms ticks run on each display update.
 
-### Next preview in preparation
+### Circuit Companion
 
-**Circuit Companion.cmd** uses the later B1 package. The launcher
-is prepared for testing. The final B1 files are not yet packaged.
+**Circuit Companion.cmd** opens the first of the three final B1
+circuits on this laptop. [All six packages](results/B1p/digest.txt)
+are private. C1 and its matched GRU passed the hidden window checks.
 The original Circuit Desk launcher stays available. Both
 windows act only inside their own small simulated displays. The B1
 window starts at normal speed, one 20 ms tick per update when the

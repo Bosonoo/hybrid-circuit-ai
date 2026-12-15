@@ -3,7 +3,7 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## v1 pilot 6: can the small network see, know what it drew, choose, and answer from more than one fact?     16 Dec 2026, 8:35 am Sydney (15 Dec 21:35 UTC)   status: registered; starts on the second machine's card after the selftests there
+## v1 pilot 6: can the small network see, know what it drew, choose, and answer from more than one fact?     16 Dec 2026, 8:35 am Sydney (15 Dec 21:35 UTC)   status: running on the second machine since 21:43:02 UTC (selftests passed there by 21:41:46 UTC)
 - Pass marks: `pass_marks_v1_pilot6.txt`, written 21:35 UTC before any run. Text `desk_world6.py` (base: world 4).
 - Runs: set `pilot6_w6_cfb`, arm CFB, seeds 1, 2, 3, about a million numbers, 6,000 updates of 64 x 256, rates
   0.125 / 0.00032 / 0.002: pilot 5's world-4 runs with the text changed and nothing else, on the same card.
@@ -32,8 +32,8 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Checks passed on my machine: `desk_world2.py` to `desk_world6.py` (ten items each), `circuit_v1_long.py` (eight
   items, picture world 6 run end to end as a toy, 20:32 UTC), `circuit_v1_chat.py` (five items, 20:33 UTC),
   `circuit_v1_heldback_look.py` (two items). The new kinds are scored apart: no older figure counts them.
-- Next: pass marks, then a three-seed pilot at a million numbers on the first machine when pilot 2's revision ends
-  there (`vast_v1_pilot6_16_dec.sh`).
+- Next: its pilot (the entry above), which runs on the second machine's card and not on the first as first planned
+  (`vast_v1_pilot6_16_dec.sh`).
 
 ## ChatGPT's branch read for leads     16 Dec 2026, 6:35 am Sydney (15 Dec 19:35 UTC)   status: done; nothing merged
 - The owner offered at 18:59 UTC to ask ChatGPT to share its results, and wrote at 19:31 UTC that it had pushed.

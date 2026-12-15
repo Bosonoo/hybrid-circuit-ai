@@ -110,3 +110,15 @@ The second machine costs USD 0.501 an hour. Three CFB runs of this size alone on
 about USD 0.55. The machine had been billed USD 8.06 of its ceiling of 20 at 21:11 UTC on 15 December, and its card
 has stood idle since 21:02 UTC. The full-size run (USD 5.5 to 6.8 by my estimate) still fits after this. On the first
 machine, as first planned, this pilot would have cost about USD 0.40 and started three hours later.
+
+NOTE 1 (8:44 am Sydney time on 16 December, 21:44 UTC on 15 December): THE SELFTESTS ON THE MACHINE, AND THE LAUNCH
+On the second rented machine a third folder was made from commit 3ad84a3 at 21:36 UTC. The sha256 of its ten files
+agree with the commit's: desk_world2.py f0068b77f8a6, desk_world4.py 4e4d70be69f2, desk_world6.py 82df008b7514,
+circuit_v1_long.py 802d6eec68f8, circuit_v1_chat.py c2566dd4c58d, circuit_v1.py 2d305caf326e, circuit_lang7.py
+3ecf0cd67aa0, circuit_lang7r.py 5a46f81240c9, vast_v1_pilot6_16_dec.sh d4ba03ee1cfd, this file 5b79908b9570 (as it
+stood before this note). The second folder, with the files the full-size run is to use, was not touched.
+The selftests there (vast_v1_pilot6_16_dec.sh check, started 21:36:28 UTC): the five texts passed by 21:37:50 UTC,
+circuit_v1_long.py's eight items by 21:41:27 UTC, circuit_v1_chat.py's five by 21:41:46 UTC. No line of the log holds
+a failure.
+The three runs of set pilot6_w6_cfb started side by side at 21:43:02 UTC (21:43:06 by their own logs), picture world
+6, with nothing else on the card. No result of them has been seen as this is written.

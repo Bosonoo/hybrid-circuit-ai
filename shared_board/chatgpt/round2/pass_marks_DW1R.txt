@@ -1,0 +1,67 @@
+DW1R | Keep the direction of the first pulse for the rest of a reply
+2026-12-15 07:21:58 UTC after all DW1 and initial DPX scores. One revision only.
+
+Keep the DW1 model, six untrained starting tensors, optimizer, practice
+stream and hashes, 18,000 updates, goal, clock, labels, parameters,
+turn memory, interface and grading exactly. Check the initial tensors
+against the original hash, including if rebuilt on a new machine.
+The six original DW1 endpoints are the simultaneous-design comparison
+without a new direction wire. No fine tuning. No training on any of
+the eight reserved combinations. Use only the final update, matched
+practice in C and G, all seeds. Zero earlier weights from fitted models.
+
+One change inside the shared output connections. Four pen channels
+already correspond to right, up, left, down. Use the four raw logits
+at the first tick without change. Carry their softmax for the rest
+of this one reply as four signal strengths. They can address the
+other four outputs in that cyclic order, regardless of prompt.
+At each later tick the four raw pen logits indicate turns relative
+to the first pulse. If h is the first distribution, and u[t,r] the
+unmodified pen logit for relative offset r, the new pen logit j is
+
+    log(sum over d of h[d] * exp(u[t,(j-d) mod 4])).
+
+All other logits including stop pass unchanged. The total exponential
+mass of the four channels is preserved. The comparisons retain the
+same 11,712 persistent numbers and same local decoding states. Add
+four temporary numbers inside a reply in both designs. The full first
+pulse and later logits come from the same learner. No actual pen
+step or teacher choice is fed back. The connections are an explicit
+geometry prior. They do not have access to a word, label, size,
+shape, angle, pause or answer. No route tests or extra losses in
+training. Every prompt takes the same path. This is not evidence
+for discovering rotation unaided.
+
+Repeat all DW1 marks, thresholds and readers on the new endpoints.
+Independently repeat again on two new reader sets, seeds 7600 and
+7601, same sizes, no selection or further revision, including new
+readers on the DW1 endpoints. For the new readers use the original
+B8 suffix identity outcome as the same test, no extra claim. Report
+the old and new pairs separately. DPX repeats as already registered.
+
+Additional marks required on each seed on all three short reader
+sets and their corresponding long partners. U. At least 15 points
+more correct on both namedNew and recallNew than original DW1 on
+every short panel, N throughout, no loss >3 points on any short
+told, unknown, namedOld, recallOld or long told score. X. At least
+90% on namedNew and recallNew on short and long, and >=60% complete
+long sessions. Require all six sets for this mark. Y. Evidence of
+using the first pulse. On short readers, at least 75% on new named
+and recalled drawings. Rotate the first distribution and first pen
+logits alone by one quarter, leave the subsequent raw logits fixed.
+Check every pen reply against the rotated goal, and all other output
+against the original. Two percent at most of originally correct
+drawings may fail to rotate. Also require a loss of >=30 points
+each on named and recalled new drawings if the connection from the
+first pulse alone is replaced with a uniform distribution. First
+tick still intact in the uniform case. This tests how the chosen
+wiring is used. Rotation alone follows from the wiring, not learning.
+
+Predictions C on the original readers and on new readers V0 B1 to B8
+R A S N Y pass, H U X miss. G V0 B1 to B8 N S Y pass, R A H U X
+miss. Original DW1 on new readers same verdicts as earlier, N and
+H still miss in both. DPX forecast unchanged. Report counts of the
+eight hard cases, and every wrong forecast. Use C1 for an additional
+separate local preview with no changes to saved DW1 state. Budget
+estimate USD 0.25-0.65. No real pointer, live clicks, pixel input
+or human-language claim.

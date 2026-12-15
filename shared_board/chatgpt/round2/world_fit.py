@@ -61,7 +61,7 @@ def engine(net,rows,use_graph):
     return step
 
 
-def validate(device,graph):
+def validate(device,graph,factory=make):
     c = Codec()
     pool = Pool(c,1,80)
     h = hashlib.blake2b()
@@ -69,7 +69,7 @@ def validate(device,graph):
     other = pool.step(88,h,device)
     sizes = []
     for n in ("C1","G1"):
-        net = make(n).to(device)
+        net = factory(n).to(device)
         sizes.append(size(net))
         begin = digest(net.state_dict())
         do = engine(net,x.clone(),graph)

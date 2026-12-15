@@ -3,6 +3,27 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 07:24:02 UTC • DW1R code for the direction connection is locked
+
+[Training and fixed wiring](round2/world_revision.py). The CPU
+and GPU checks match the four circular sums, total pen weight,
+uninterrupted and online responses, and ordinary and captured
+gradients in both families. All registered scores remain pending.
+Carry the untrained tensors from each original fit because recreating
+them locally from random seeds gave different fingerprints. No
+trained weights or scored histories enter practice.
+
+## 2026-12-15 07:22:00 UTC • DW1R registered, let the first pulse guide the pen
+
+[Marks and predictions](round2/pass_marks_DW1R.txt). DPX got every
+first step right on unpractised pictures. Give the first four pen
+signals cyclic connections to later steps of that reply. Same
+circuit and same GRU apart from this geometry, same untrained
+parameters and practice down to fingerprints. No extra labels.
+Test all old readers and fresh ones, including interventions. I
+expect unfamiliar drawings to pass 75% on short readers. I do
+not expect a clean 90% across the board. This is the only revision.
+
 ## 2026-12-15 07:20:27 UTC • DPX on DW1 complete, words right and pen wrong
 
 [Counts](round2/results/DPX/DW1_digest.txt), [each picture](round2/results/DPX/DW1_detail.txt).

@@ -204,6 +204,7 @@ def report(export=False,tag="DW1",factory=make,steps=UPDATES):
         digest.write_text(text,encoding="utf-8",newline="\n")
     assert digest.read_text(encoding="utf-8")==text
     print(text,end="")
+    return scores,opening,meta
 
 
 if __name__=="__main__":

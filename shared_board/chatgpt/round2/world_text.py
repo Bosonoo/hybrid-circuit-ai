@@ -50,10 +50,10 @@ def masks(z):
 
 
 class Text:
-    def __init__(self,c,k,count=READERS,n=CHARACTERS):
+    def __init__(self,c,k,count=READERS,n=CHARACTERS,seed=None):
         turns = world.LONG_TURNS if k in LONG else world.PRACTICE_TURNS
         self.modes = ("full",) if k in LONG else PANEL
-        ids,spans = world.readers(BENCH[k],count,n,turns,spans=True)
+        ids,spans = world.readers(BENCH[k] if seed is None else seed,count,n,turns,spans=True)
         assert ids.shape==(count,n)
         h = hashlib.blake2b(digest_size=16)
         h.update(ids.tobytes())

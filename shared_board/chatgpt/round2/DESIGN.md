@@ -77,6 +77,53 @@ the name of the test are withheld at ordinary inference. The deliberate
 exchange, erasure and teacher interventions in the reports are separate
 branches of the experiment.
 
+## From Q1R to the planned desktop model
+
+The later model adds connections to the same event update. Here is how
+the proposed **J2** version fits together. Its performance is subject
+to the full acceptance tests.
+
+* [Relative shapes](spatial_model.py) can change the program, the words
+  and the existing picture page. No second page is kept.
+* In [Y1R](modulation.py), the message can change which previous
+  voltages produce strong currents. Two projections are multiplied,
+  one from the message and one from the older state. Those products
+  are recomputed. They are not carried to the next message.
+* In [Z1](compose_model.py), a mixture of the two spelling signals and
+  the current words can start the existing association read. No
+  imagined word is turned into a string or given to a second listener.
+* In [J2](contact_model.py), the hand keeps eight drives, one level
+  and 32 additional voltage values on C or 34 on G. The level blends
+  two pressure signals on the same hand. If it exceeds a fixed
+  threshold, it can suppress the old drawing drive for that request.
+  The simulation interprets pressure changes as press and release.
+* In [B1](candidate_model.py), each user turn adds two sums, across
+  the two banks, with 8,192 and 4,096 values. They measure which
+  addresses were active together and how strongly the model wrote.
+  [Sleep](activity.py) uses those sums and the final fast matrices to
+  update the slow weights. The user signals the end of a day. The
+  activity rule is designed. After sleep the sums and active memories
+  are cleared.
+
+With the original J2 specification and the extra activity, C has
+5,146,778 parameters and 140,564 state values. G has 5,126,892 and
+140,412. [Verify the dimensions](candidate_state_map.py) with
+`python -I -B candidate_state_map.py`. This counts 19 fields in one
+state. Only 192 values in C are the language voltages persisting across
+messages. Much of the storage is in the two kinds of plastic matrices,
+the page, the visual memory and the movement program.
+
+A [same-day restart](pass_marks_B1s.txt) can preserve every state field.
+Changing the simulated world may then change the next action. For the
+handover test the environment preserves its display and the current
+hand position too. The interactive preview's ordinary Save state
+command saves the model state alone. Neither operation is a test of
+[remembering with only changed weights](pass_marks_B1n.txt).
+
+The separate experiments with guest names, a speaker's own replies,
+several names per sentence and typing do not all exist together in this
+model. Their scores cannot be added to its capabilities.
+
 ## Which part deserves credit?
 
 - A charge cell mixes complementary nonnegative conductances to two

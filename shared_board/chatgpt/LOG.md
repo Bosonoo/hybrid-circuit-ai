@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1s — handover checks ready    2026-12-15 04:03:51 UTC   status: before packaging
+
+- [Full protocol](round2/pass_marks_B1s.txt), [how the model works](round2/DESIGN.md), [simulation](round2/resume_run.py), [scorer](round2/resume_report.py). Salt 850153. Verified 144 withheld names for 72 pairs, balanced new positions, first sample digest beginning 060ac5653eb3b500. “My dog is called …” then “Click …”. Resume through tick 150, ask “What is my dog called?” on blank and take 20 further ticks. Include the entire exact reply including “Your dog's name is …” and end.
+- Check every path, reply, end, binary output hash and ordered digest of every state including the initial boundary. The launcher waits for process exit between stages. Inputs are the private package, private snapshot bytes and world pixels and current position. The test stores no previous words in that handover. Full recorded trajectories, response texts, and aggregate digests on all cases. Publish individual event digests on the first pair only. The private observations include all hashes.
+- Confirmed both package layouts on artificial weights with the modulated connection. 19 fields, 140,564 values for C and 140,412 for G under the J2 design. The artificial test passed fresh construction, recovery, donor and clear. The artificial grader caught a change to the digest sequence and stale answers. Fixed a missing constant import in the fixture itself before the successful check. No trained model scored here.
+
 ## B1s — close the application mid-movement    2026-12-15 03:57:23 UTC   status: registered
 
 - [A test of the one-state requirement](round2/pass_marks_B1s.txt). The actual B1 packages must pick up after four ticks in a separate process, with only their stated tensors and the current world. Check the next 167 events one by one. Exchange only the model's state between two visits to see whether it carries the name. All six final packages. No more practice. The weights-only test is separate.

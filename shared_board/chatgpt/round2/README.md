@@ -757,6 +757,36 @@ python -I -B typing_report.py --export
 python -I -B audit.py B1t
 ```
 
+### B1s · Restart during an action
+
+[Plan](pass_marks_B1s.txt) · [prefix and continuation](resume_run.py)
+· [scorer](resume_report.py)
+
+The first program tells the model a name and asks it to click a colour.
+It saves the active state four ticks later and completes the action.
+A second, fresh program starts from those weights, the saved model
+state, the visible scene and the current hand position. Compare every
+following state, position, pressure decision and spoken word. The
+second program receives the same final question in all cases. It
+cannot consult the introductory sentences or the other program's
+later responses. Exchange the two states and separately start empty.
+
+```sh
+python -I -B candidate_state_map.py
+python -I -B resume_world.py
+python -I -B resume_fixture.py
+python -I -B resume_run.py
+python -I -B resume_report.py --export
+```
+
+The last two commands need the final B1 packages and B1p manifests.
+The launcher waits for the first process to exit before starting the
+second. Per-event state digests stay private except for the first
+pair of each seed. The public records give the digest of the ordered
+sequence of digests, all output bits through a separate checksum and
+the full paths and replies. The overnight tests discard all of this
+active state and restore only learned weights.
+
 ### B1i · Stop or change the request
 
 [Requirements](pass_marks_B1i.txt) · [situations](interrupt_world.py)

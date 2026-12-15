@@ -76,7 +76,7 @@ def pair(name,source,tag,steps,frozen,family,published=False):
     assert sum(names[k] for k in free)==meta["trainable"]
     assert all(torch.equal(current[k],v) for k,v in previous.items() if k not in free)
     if published:
-        folder = "Z1" if tag=="Z1u" else tag
+        folder = tag[:-1] if tag in ("Z1u","Z1Ru") else tag
         common = ("social","alias","sequence","retention","language","memory","pictures","follow")
         for k in (("tap",) if family=="writing" else common):
             assert load_json(HERE/"results"/folder/f"{tag}_{name}_{k}_result.json")["meta"]==meta

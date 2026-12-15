@@ -209,8 +209,8 @@ def check_training(ds,c,device,source,loader,session=LayoutStream,test=objective
 
 
 def fit(name,c,ds,device,source,add,updates=STEPS,prefix="Z1",factors=scale,rate=.0013,
-        objective_fn=objective,block=BLOCK,frozen=FIXED):
-    loader = loader_for(add)
+        objective_fn=objective,block=BLOCK,frozen=FIXED,loader_override=None):
+    loader = loader_override or loader_for(add)
     seed = int(name[1])
     stem = prefix+"_"+name
     if (WORK/f"{stem}.pt").exists():

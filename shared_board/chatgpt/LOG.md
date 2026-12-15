@@ -3,6 +3,25 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 07:14:25 UTC • Z1R exact practice locked before training
+
+[Original risks, marks and forecasts](round2/pass_marks_Z1R.txt).
+[Training](round2/compose_revision.py) and [new readers](round2/compose_retest.py).
+Repeat a twenty-batch schedule 780 times, seven composed, two
+direct, three chat, three mixed, three simple code, two route.
+All composed questions in the first 2,400 updates use just one
+link. Rate 0.00115 with the published scaling, 220 warmup, cosine,
+same weight decay and clipping. The answers to direct requests
+for names are independent task targets. They do not accompany
+composed requests. All six revised endpoints and all six equally
+practised unconnected comparisons count. Keep all earlier design
+assistance and demonstrations, same state. No teacher choice of
+source. The extra test excludes 32,383 distinct earlier names.
+The wording check caught one overlap, replaced before any fit.
+The direct example check initially mishandled possessives and tried
+to differentiate a GRU in evaluation mode. Fixed the checks before
+training. The GPU checks pass for both models and both controls.
+
 ## 2026-12-15 07:13:07 UTC • DW1 complete, a single listener draws and replies
 
 [Digest including actual replies](round2/results/DW1/digest.txt) and

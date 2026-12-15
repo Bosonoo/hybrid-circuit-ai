@@ -48,7 +48,7 @@ def forms_check(d,held=RESERVE,practice=KNOWN):
     return len(unseen)
 
 
-def stories(kind,seed,d,c,salt=552901,held=RESERVE):
+def stories(kind,seed,d,c,salt=552901,held=RESERVE,excluded=()):
     rng = np.random.default_rng([salt,seed,ord(kind)])
     h = DEPTH[kind]
     width = 4 if kind=="D" else 2
@@ -56,6 +56,7 @@ def stories(kind,seed,d,c,salt=552901,held=RESERVE):
     cols = list(product(permutations(range(3),2),range(2),range(2),range(2)))*(sets//48)
     rng.shuffle(cols)
     used = vocabulary(d,c)
+    used.update(excluded)
     # A new pool for every seed and panel. No member occurs in training.
     bank = iter(new_names(rng,d,c,sets*(3*h+2),used))
     sample = lambda it:it[int(rng.integers(len(it)))]

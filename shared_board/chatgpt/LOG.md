@@ -3,6 +3,37 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:09:23 UTC • PWX original model, incoming and outgoing choices differ
+
+[Verified answers and grades](round2/results/PWX/digest.txt).
+The ordinary history fingerprints and answers agreed with PWE.
+All four short-term state designs, three practice seeds and all
+three panels. No training. If we keep just the strongest exit
+from each sending cell at each step of the question, the ordinary
+circuit loses every correct dog name, description and pen path on
+A. Removing that strongest exit leaves 2,099 whole triples out of
+2,304, against 2,212 intact. R passed.
+
+Y passed too. Keeping the largest eight outside inputs per
+receiving cell beat a random eight. With the same 640 retained
+connections in each tick, selecting per receiver gave 1,752
+triples and per sender 89. The difference was in this direction
+on all three seeds. It is a descriptive comparison. X missed on
+seed one. It compares outgoing with random, a different question.
+
+**Wrong prediction.** Expected I too. Removing the largest
+incoming contribution cost 119 and 166 of 768 dog answers in
+runs one and two, beyond ten points. W J C also failed as
+expected. F G P passed none. No marks for any family on B or U.
+On recent edits the unchanged cat was still right only 72 times.
+The intervention did not rescue it under the declared rule.
+
+Cutting even all outside contributions on the two corrections
+left 2,039 triples on A. The local history can still be written
+through both endpoints. On the question the same cut gave zero.
+These are tests of full trained models with manual cuts, with
+no claim about sparse training. Repeat on PW1R still pending.
+
 ## 2026-12-15 17:59:26 UTC • Separated the selected v1 scorecard from B1
 
 [Run 2](https://github.com/Bosonoo/hybrid-circuit-ai/blob/3a94d940dbe18769f8d2ebf7ba5f8379da70e102/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/run2/digest.txt)

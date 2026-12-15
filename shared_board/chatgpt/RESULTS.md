@@ -13,6 +13,53 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## PWX · What has to travel between cells?
+
+[Full record](round2/results/PWX/digest.txt) · [How the cuts work](round2/PULSE_WORLD.md#pwx-which-messages-need-several-paths).
+Give the model a dog's name, a cat's name and a picture. Correct
+the dog and picture. From that same state separately ask for the new
+name, the picture in words, and the picture in pen steps. Count a
+case only if it gets **all three** right. One extra question checks
+that the other pet was still there. All use the ordinary four ticks.
+This is the PW1 result, with 2,304 cases in each column.
+
+| Signals allowed during the question | Recent edits | Early edits | Recent, new picture |
+|---|---:|---:|---:|
+| All | 2,212 | 1,560 | 1,255 |
+| Strongest outside exit per sender | 0 | 0 | 0 |
+| All except that strongest exit | 2,099 | 531 | 1,013 |
+| Strongest eight exits per sender | 89 | 0 | 22 |
+| Strongest eight inputs per receiver | 1,752 | 77 | 785 |
+| Eight random inputs per receiver | 0 | 0 | 0 |
+
+For recent corrections the same eight-per-receiver choice got
+456, 660 and 636 cases. The eight-per-sender choice got 5, 32 and
+52. Both use 640 outside contributions per step. The allowed senders
+change with the signals. No extra state feeds the answer. This
+difference is descriptive. It makes selecting at the receiving
+end worth testing in a new design. It does not tell us that an
+eight-way network could learn the whole task.
+
+The time of the cut matters. Silencing every outside signal
+**only during the two corrections** still left 2,039 successes
+on recent edits. The cells still see the message. Their joint
+activity can change a wire even when its contribution to the
+current voltage is set to zero. The same cut **only when asking**
+left zero. The ordinary three-answer score counts 2,212 but just
+69 also recalled the unchanged cat. A powerful response to the
+newest event does not ensure the other fact survives.
+
+On recent edits the corresponding intact counts for fixed
+circuit, GRU and GRU with equal live state were 3, 6 and 0.
+They have little to lose under the cuts. Only the circuit passed
+the R and Y comparisons. I expected I as well. Removing the biggest
+incoming contribution damaged the name more than predicted in two
+seeds. Every other miss was predicted. No family passed any of the
+stricter comparisons on early edits or new pictures. These groups
+share contexts and are not independent users. The cuts use the
+known correction positions, route rankings and intervention clock
+outside inference. No new assistance, fit or ordinary score.
+
 ## Follow the same connection across a message
 
 [Open Circuit Wires](round2/Circuit%20Wires.cmd) locally. It uses the

@@ -1,0 +1,781 @@
+PWX | PW1 | Ordinary and restricted replies on the PWE visits.
+A recent, B early, U recent with held pictures. Ask affects only the four question ticks.
+Edit affects only the eight ticks of the two corrections. All questions independent.
+One strongest, drop strongest, top tenth, random tenth, self with no outside input.
+In selects per receiver, out per sender. GRU candidate only. No retraining.
+Dog, cat, picture words, path, three changed right, all four /768. All variants of three /192.
+Name set mode                 dog  cat text  pen  all3 all4 group
+C1    A   full               726   29  768  764  722   27  167
+C1    A   ask_one_in           0    0    0    0    0    0    0
+C1    A   ask_one_out          0    0    0    0    0    0    0
+C1    A   ask_drop_in        607   17  757  750  588   13   94
+C1    A   ask_drop_out       677   18  767  758  668   16  133
+C1    A   ask_top_in         491   17  735  732  456   11   59
+C1    A   ask_top_out        142   33  249   59    5    0    0
+C1    A   ask_rand_in          0    0    0    0    0    0    0
+C1    A   ask_rand_out         0    0    0    0    0    0    0
+C1    A   ask_self             0    0    0    0    0    0    0
+C1    A   edit_one_in        698   24  753  727  663   24  127
+C1    A   edit_one_out       695   24  742  726  653   20  128
+C1    A   edit_drop_in       734   24  768  767  733   22  167
+C1    A   edit_drop_out      733   24  768  764  729   23  170
+C1    A   edit_top_in        743   25  761  757  732   24  165
+C1    A   edit_top_out       706   23  747  730  673   21  138
+C1    A   edit_rand_in       694   21  748  733  660   19  130
+C1    A   edit_rand_out      698   22  749  736  665   20  137
+C1    A   edit_self          690   24  747  733  656   20  132
+C1    B   full               542   12  756  762  529   10   87
+C1    B   ask_one_in           0    0    0    0    0    0    0
+C1    B   ask_one_out          0    0    0    0    0    0    0
+C1    B   ask_drop_in        255    3  497  253   79    0    2
+C1    B   ask_drop_out       134    4  266  132   10    0    0
+C1    B   ask_top_in         152    2  400  313   37    0    0
+C1    B   ask_top_out         60   22    4    0    0    0    0
+C1    B   ask_rand_in          0    0    0    0    0    0    0
+C1    B   ask_rand_out         0    0    0    0    0    0    0
+C1    B   ask_self             0    0    0    0    0    0    0
+C1    B   edit_one_in        637   19  753  732  605   14  101
+C1    B   edit_one_out       665   16  756  739  640   14  125
+C1    B   edit_drop_in       568   16  766  766  565   14   95
+C1    B   edit_drop_out      546    8  751  762  530    8   89
+C1    B   edit_top_in        654   14  756  760  640   12  125
+C1    B   edit_top_out       641   21  752  742  614   20  108
+C1    B   edit_rand_in       663   18  753  745  638   14  120
+C1    B   edit_rand_out      655   17  756  744  631   16  117
+C1    B   edit_self          658   17  757  739  632   15  119
+C1    U   full               736   26  715  299  281   12   17
+C1    U   ask_one_in           0    0    1    0    0    0    0
+C1    U   ask_one_out          0    0    0    0    0    0    0
+C1    U   ask_drop_in        609   15  612  270  179    5    4
+C1    U   ask_drop_out       664   25  636  279  208    8    6
+C1    U   ask_top_in         495   21  525  208  100    2    0
+C1    U   ask_top_out        124   32  138    8    0    0    0
+C1    U   ask_rand_in          0    0    0    0    0    0    0
+C1    U   ask_rand_out         0    0    0    0    0    0    0
+C1    U   ask_self             0    0    0    0    0    0    0
+C1    U   edit_one_in        694   19  544  204  166    6    8
+C1    U   edit_one_out       689   19  542  191  149    3    5
+C1    U   edit_drop_in       730   28  708  257  239   11   14
+C1    U   edit_drop_out      739   25  721  284  271    6   16
+C1    U   edit_top_in        740   22  657  250  228    5   12
+C1    U   edit_top_out       700   21  563  213  176    6    5
+C1    U   edit_rand_in       690   30  576  212  171    7    8
+C1    U   edit_rand_out      694   31  571  210  163    6    8
+C1    U   edit_self          692   21  551  211  163    3    5
+F1    A   full                23   28   85   47    3    0    0
+F1    A   ask_one_in          21   21   11   22    0    0    0
+F1    A   ask_one_out         17   20   10    5    0    0    0
+F1    A   ask_drop_in         12   36   24   30    0    0    0
+F1    A   ask_drop_out        17   35   43    2    0    0    0
+F1    A   ask_top_in          21   31   30   20    0    0    0
+F1    A   ask_top_out         16   25   54   21    0    0    0
+F1    A   ask_rand_in         25   19   18    0    0    0    0
+F1    A   ask_rand_out        16   12   25    0    0    0    0
+F1    A   ask_self            19   34   16    0    0    0    0
+F1    A   edit_one_in         22   22   20    7    0    0    0
+F1    A   edit_one_out        23   28   43   12    0    0    0
+F1    A   edit_drop_in        19   21   75   22    0    0    0
+F1    A   edit_drop_out       15   18   46   36    1    0    0
+F1    A   edit_top_in         20   32   54   25    0    0    0
+F1    A   edit_top_out        19   30   61   33    1    0    0
+F1    A   edit_rand_in        26   26   27   12    0    0    0
+F1    A   edit_rand_out       23   28   26   12    0    0    0
+F1    A   edit_self           24   26   25    9    0    0    0
+F1    B   full                15   31   28   20    0    0    0
+F1    B   ask_one_in          21   26    4   12    0    0    0
+F1    B   ask_one_out         26   22    8    0    0    0    0
+F1    B   ask_drop_in         13   38   17    0    0    0    0
+F1    B   ask_drop_out        18   42   29    2    0    0    0
+F1    B   ask_top_in          16   18   12   15    0    0    0
+F1    B   ask_top_out         17   22   20   18    0    0    0
+F1    B   ask_rand_in         21   21    8    0    0    0    0
+F1    B   ask_rand_out        21   26    8    0    0    0    0
+F1    B   ask_self            22   32    8    0    0    0    0
+F1    B   edit_one_in         25   20   15    2    0    0    0
+F1    B   edit_one_out        22   20   26    6    0    0    0
+F1    B   edit_drop_in        22   29   18   17    0    0    0
+F1    B   edit_drop_out       21   34   16   10    0    0    0
+F1    B   edit_top_in         15   25   29   16    0    0    0
+F1    B   edit_top_out        14   29   22   15    0    0    0
+F1    B   edit_rand_in        20   22   20    5    0    0    0
+F1    B   edit_rand_out       20   24   19    2    0    0    0
+F1    B   edit_self           22   22   18    2    0    0    0
+F1    U   full                20   28    3    0    0    0    0
+F1    U   ask_one_in          25   20    0    0    0    0    0
+F1    U   ask_one_out         25   18   77    0    0    0    0
+F1    U   ask_drop_in         15   32   29    0    0    0    0
+F1    U   ask_drop_out        20   29    0    0    0    0    0
+F1    U   ask_top_in          23   30   32    0    0    0    0
+F1    U   ask_top_out         18   27   21    0    0    0    0
+F1    U   ask_rand_in         21   30    0    0    0    0    0
+F1    U   ask_rand_out        22   24    0    0    0    0    0
+F1    U   ask_self            20   33    0    0    0    0    0
+F1    U   edit_one_in         19   21   10    0    0    0    0
+F1    U   edit_one_out        20   23   13    0    0    0    0
+F1    U   edit_drop_in        20   31    1    1    0    0    0
+F1    U   edit_drop_out       19   18    1    0    0    0    0
+F1    U   edit_top_in         20   28    2    0    0    0    0
+F1    U   edit_top_out        21   23    0    0    0    0    0
+F1    U   edit_rand_in        22   22   15    0    0    0    0
+F1    U   edit_rand_out       21   25   22    0    0    0    0
+F1    U   edit_self           22   22    8    0    0    0    0
+G1    A   full                22   16    1    0    0    0    0
+G1    A   ask_one_in          15   16    6    0    0    0    0
+G1    A   ask_one_out          0    0    0    0    0    0    0
+G1    A   ask_drop_in         16   17   13    0    0    0    0
+G1    A   ask_drop_out        21   16    1    0    0    0    0
+G1    A   ask_top_in          17   16    0    0    0    0    0
+G1    A   ask_top_out         16    6    0    0    0    0    0
+G1    A   ask_rand_in          0    0    2    0    0    0    0
+G1    A   ask_rand_out         0    0    0    0    0    0    0
+G1    A   ask_self             0    0    0    0    0    0    0
+G1    A   edit_one_in         15    6    7    0    0    0    0
+G1    A   edit_one_out         9    4   16    0    0    0    0
+G1    A   edit_drop_in        15   16    5    0    0    0    0
+G1    A   edit_drop_out       15   16    3    0    0    0    0
+G1    A   edit_top_in         20   16    1    0    0    0    0
+G1    A   edit_top_out        21   16    1    0    0    0    0
+G1    A   edit_rand_in         0    0    4    0    0    0    0
+G1    A   edit_rand_out        0    0   12    0    0    0    0
+G1    A   edit_self            0    0    0    0    0    0    0
+G1    B   full                22   16    4    0    0    0    0
+G1    B   ask_one_in          17   18    6    0    0    0    0
+G1    B   ask_one_out          0    0    0    0    0    0    0
+G1    B   ask_drop_in         13   11   11    0    0    0    0
+G1    B   ask_drop_out        22   16    6    0    0    0    0
+G1    B   ask_top_in          21   16    0    0    0    0    0
+G1    B   ask_top_out         20   10    0    0    0    0    0
+G1    B   ask_rand_in          0    0    2    0    0    0    0
+G1    B   ask_rand_out         0    0    4    0    0    0    0
+G1    B   ask_self             0    0    0    0    0    0    0
+G1    B   edit_one_in         26   16    9    0    0    0    0
+G1    B   edit_one_out        14   10   14    0    0    0    0
+G1    B   edit_drop_in        24   16    5    0    0    0    0
+G1    B   edit_drop_out       21   16    5    0    0    0    0
+G1    B   edit_top_in         22   16    2    0    0    0    0
+G1    B   edit_top_out        21   16    2    0    0    0    0
+G1    B   edit_rand_in         1    2    7    0    0    0    0
+G1    B   edit_rand_out        0    0    3    0    0    0    0
+G1    B   edit_self            0    0    0    0    0    0    0
+G1    U   full                16   16   66    0    0    0    0
+G1    U   ask_one_in          16   18    7    0    0    0    0
+G1    U   ask_one_out          0    2    0    0    0    0    0
+G1    U   ask_drop_in         13   16   20    0    0    0    0
+G1    U   ask_drop_out        15   16   72    0    0    0    0
+G1    U   ask_top_in          19   17    0    0    0    0    0
+G1    U   ask_top_out         17   12    0    0    0    0    0
+G1    U   ask_rand_in          1    4    4    0    0    0    0
+G1    U   ask_rand_out         0    4    8    0    0    0    0
+G1    U   ask_self             0    0    0    0    0    0    0
+G1    U   edit_one_in         10   10   36    0    0    0    0
+G1    U   edit_one_out         5    9    4    0    0    0    0
+G1    U   edit_drop_in        12   16   68    0    0    0    0
+G1    U   edit_drop_out       12   16   73    0    0    0    0
+G1    U   edit_top_in         16   16   63    0    0    0    0
+G1    U   edit_top_out        18   16   51    0    0    0    0
+G1    U   edit_rand_in         1    3    0    0    0    0    0
+G1    U   edit_rand_out        2    2    0    0    0    0    0
+G1    U   edit_self            0    0    0    0    0    0    0
+P1    A   full                38   12    0    8    0    0    0
+P1    A   ask_one_in          38   12    0    8    0    0    0
+P1    A   ask_one_out         38    8    0    6    0    0    0
+P1    A   ask_drop_in         38   12    0    8    0    0    0
+P1    A   ask_drop_out        38   12    0    8    0    0    0
+P1    A   ask_top_in          38   12    0    8    0    0    0
+P1    A   ask_top_out         38   12    0    8    0    0    0
+P1    A   ask_rand_in         38   12    0    8    0    0    0
+P1    A   ask_rand_out        38   12    0    8    0    0    0
+P1    A   ask_self            38    8    0    8    0    0    0
+P1    A   edit_one_in         14    8    0    0    0    0    0
+P1    A   edit_one_out         0    0    0    0    0    0    0
+P1    A   edit_drop_in        38   12    0    8    0    0    0
+P1    A   edit_drop_out       38   12    0    6    0    0    0
+P1    A   edit_top_in         28   12    0    8    0    0    0
+P1    A   edit_top_out        36   16    0    8    0    0    0
+P1    A   edit_rand_in        11   13    0    0    0    0    0
+P1    A   edit_rand_out       16   20    0    2    0    0    0
+P1    A   edit_self           13   12    0    0    0    0    0
+P1    B   full                38   12    0    8    0    0    0
+P1    B   ask_one_in          38   12    0    8    0    0    0
+P1    B   ask_one_out         38   16    0    4    0    0    0
+P1    B   ask_drop_in         38   12    0    8    0    0    0
+P1    B   ask_drop_out        38   12    0    8    0    0    0
+P1    B   ask_top_in          38   12    0    8    0    0    0
+P1    B   ask_top_out         38   12    0    8    0    0    0
+P1    B   ask_rand_in         38   12    0    8    0    0    0
+P1    B   ask_rand_out        38   16    0    8    0    0    0
+P1    B   ask_self            38   16    0    8    0    0    0
+P1    B   edit_one_in         14    9    0    0    0    0    0
+P1    B   edit_one_out         1    2    0    0    0    0    0
+P1    B   edit_drop_in        38   12    0    8    0    0    0
+P1    B   edit_drop_out       38    8    0    6    0    0    0
+P1    B   edit_top_in         28   12    0    8    0    0    0
+P1    B   edit_top_out        38   16    0    8    0    0    0
+P1    B   edit_rand_in        12   10    0    2    0    0    0
+P1    B   edit_rand_out       17    6    0    2    0    0    0
+P1    B   edit_self           19   14    0    0    0    0    0
+P1    U   full                38   12    0    0    0    0    0
+P1    U   ask_one_in          38   12    0    0    0    0    0
+P1    U   ask_one_out         38    8    0    0    0    0    0
+P1    U   ask_drop_in         38   12    0    0    0    0    0
+P1    U   ask_drop_out        38   12    0    0    0    0    0
+P1    U   ask_top_in          38   12    0    0    0    0    0
+P1    U   ask_top_out         38   12    0    0    0    0    0
+P1    U   ask_rand_in         38   12    0    0    0    0    0
+P1    U   ask_rand_out        38   12    0    0    0    0    0
+P1    U   ask_self            38    8    0    0    0    0    0
+P1    U   edit_one_in         14   10    0    0    0    0    0
+P1    U   edit_one_out         0    0    0    0    0    0    0
+P1    U   edit_drop_in        38   12    0    0    0    0    0
+P1    U   edit_drop_out       38   12    0    0    0    0    0
+P1    U   edit_top_in         28   12    0    0    0    0    0
+P1    U   edit_top_out        35   16    0    0    0    0    0
+P1    U   edit_rand_in        23   11    0    0    0    0    0
+P1    U   edit_rand_out       22   14    0    0    0    0    0
+P1    U   edit_self           13   12    0    0    0    0    0
+C2    A   full               751   19  768  768  751   19  182
+C2    A   ask_one_in           0    0    0    0    0    0    0
+C2    A   ask_one_out          0    0    0    0    0    0    0
+C2    A   ask_drop_in        585   14  639  704  464    9   55
+C2    A   ask_drop_out       705   19  751  757  684   17  138
+C2    A   ask_top_in         667    4  763  766  660    3  129
+C2    A   ask_top_out        182    0  347  240   32    0    0
+C2    A   ask_rand_in          0    0    0    0    0    0    0
+C2    A   ask_rand_out         0    0    0    0    0    0    0
+C2    A   ask_self             0    0    0    0    0    0    0
+C2    A   edit_one_in        733   18  768  766  731   18  164
+C2    A   edit_one_out       738   15  767  764  734   15  166
+C2    A   edit_drop_in       749   19  768  767  748   19  177
+C2    A   edit_drop_out      753   17  768  768  753   17  182
+C2    A   edit_top_in        748   14  768  768  748   14  178
+C2    A   edit_top_out       735   18  768  767  734   18  164
+C2    A   edit_rand_in       730   18  766  765  726   16  160
+C2    A   edit_rand_out      729   19  767  763  723   17  159
+C2    A   edit_self          733   19  766  764  729   18  162
+C2    B   full               495    6  742  712  451    2   67
+C2    B   ask_one_in           0    0    0    0    0    0    0
+C2    B   ask_one_out          0    0    0    0    0    0    0
+C2    B   ask_drop_in        236    0  186   66   10    0    0
+C2    B   ask_drop_out       366    0  500  473  180    0   10
+C2    B   ask_top_in          33    1  324  298    8    0    0
+C2    B   ask_top_out          0    0    0    1    0    0    0
+C2    B   ask_rand_in          0    0    0    0    0    0    0
+C2    B   ask_rand_out         0    0    0    0    0    0    0
+C2    B   ask_self             0    0    0    0    0    0    0
+C2    B   edit_one_in        625   18  743  713  575   15   94
+C2    B   edit_one_out       645   17  748  716  593   17  100
+C2    B   edit_drop_in       500    9  737  692  448    7   63
+C2    B   edit_drop_out      490    6  738  698  444    2   63
+C2    B   edit_top_in        572    9  759  735  542    7   88
+C2    B   edit_top_out       594   15  758  728  560   13   95
+C2    B   edit_rand_in       636   15  748  715  585   15  101
+C2    B   edit_rand_out      627   16  750  715  574   15   98
+C2    B   edit_self          638   16  750  715  584   16   99
+C2    U   full               746   21  764  473  461   16   57
+C2    U   ask_one_in           0    0    0    0    0    0    0
+C2    U   ask_one_out          0    0    0    0    0    0    0
+C2    U   ask_drop_in        613   10  617  292  189    0    6
+C2    U   ask_drop_out       704   15  720  437  373    8   30
+C2    U   ask_top_in         671    3  754  448  404    2   38
+C2    U   ask_top_out        166    0  287  103   15    0    0
+C2    U   ask_rand_in          0    0    0    0    0    0    0
+C2    U   ask_rand_out         0    0    0    0    0    0    0
+C2    U   ask_self             0    0    0    0    0    0    0
+C2    U   edit_one_in        728   14  763  455  437    8   53
+C2    U   edit_one_out       731   18  753  441  419   12   48
+C2    U   edit_drop_in       744   19  763  464  452   11   58
+C2    U   edit_drop_out      751   16  766  469  460   11   60
+C2    U   edit_top_in        746   12  768  459  452    5   58
+C2    U   edit_top_out       731   15  764  448  432   10   53
+C2    U   edit_rand_in       728   18  758  449  426   11   49
+C2    U   edit_rand_out      733   18  761  451  432   12   53
+C2    U   edit_self          728   18  756  439  416   11   46
+F2    A   full                19   17   31   33    0    0    0
+F2    A   ask_one_in          18    6    0   16    0    0    0
+F2    A   ask_one_out         18   12    0    0    0    0    0
+F2    A   ask_drop_in         18   17    0    0    0    0    0
+F2    A   ask_drop_out        19   17    0    0    0    0    0
+F2    A   ask_top_in          16   14   10   36    0    0    0
+F2    A   ask_top_out         15   18    3   11    0    0    0
+F2    A   ask_rand_in         15   10    0    0    0    0    0
+F2    A   ask_rand_out        18   12    0    0    0    0    0
+F2    A   ask_self            17    8    0    0    0    0    0
+F2    A   edit_one_in         20    8    4    6    0    0    0
+F2    A   edit_one_out        20   14    2    4    0    0    0
+F2    A   edit_drop_in        16   27   23   36    0    0    0
+F2    A   edit_drop_out       16   30   22   34    0    0    0
+F2    A   edit_top_in         18   16   25   24    0    0    0
+F2    A   edit_top_out        18   12   22   21    0    0    0
+F2    A   edit_rand_in        16   10    6   12    0    0    0
+F2    A   edit_rand_out       17   10    5   14    0    0    0
+F2    A   edit_self           14    8    6    9    0    0    0
+F2    B   full                18   10    0    2    0    0    0
+F2    B   ask_one_in          17    8    0   16    0    0    0
+F2    B   ask_one_out         17   12    0    0    0    0    0
+F2    B   ask_drop_in         18    8    0    0    0    0    0
+F2    B   ask_drop_out        16    8    0    4    0    0    0
+F2    B   ask_top_in          21    4    0    4    0    0    0
+F2    B   ask_top_out         16    4    0   16    0    0    0
+F2    B   ask_rand_in         16   12    0    0    0    0    0
+F2    B   ask_rand_out        17   16    0    0    0    0    0
+F2    B   ask_self            17   12    0    0    0    0    0
+F2    B   edit_one_in         30    9    0    0    0    0    0
+F2    B   edit_one_out        24    8    0    0    0    0    0
+F2    B   edit_drop_in        18   16    0   10    0    0    0
+F2    B   edit_drop_out       18   19    0   10    0    0    0
+F2    B   edit_top_in         18   10    0    2    0    0    0
+F2    B   edit_top_out        18   10    0    2    0    0    0
+F2    B   edit_rand_in        21   14    0    2    0    0    0
+F2    B   edit_rand_out       19   14    0    3    0    0    0
+F2    B   edit_self           17   15    0    2    0    0    0
+F2    U   full                20   26    2    0    0    0    0
+F2    U   ask_one_in          18   12    0    0    0    0    0
+F2    U   ask_one_out         18   18    0    0    0    0    0
+F2    U   ask_drop_in         18   16    0    0    0    0    0
+F2    U   ask_drop_out        20   16    0    0    0    0    0
+F2    U   ask_top_in          19   19    0    0    0    0    0
+F2    U   ask_top_out         20   25    0    0    0    0    0
+F2    U   ask_rand_in         18   14    0    0    0    0    0
+F2    U   ask_rand_out        18   16    0    0    0    0    0
+F2    U   ask_self            18   16    0    0    0    0    0
+F2    U   edit_one_in         16   10    0    0    0    0    0
+F2    U   edit_one_out        19   10    0    0    0    0    0
+F2    U   edit_drop_in        17   23   32    0    0    0    0
+F2    U   edit_drop_out       18   22   25    0    0    0    0
+F2    U   edit_top_in         20   22    0    0    0    0    0
+F2    U   edit_top_out        20   21    0    0    0    0    0
+F2    U   edit_rand_in        16   14   16    0    0    0    0
+F2    U   edit_rand_out       15   14   17    0    0    0    0
+F2    U   edit_self           13   12    8    0    0    0    0
+G2    A   full                10   16    0    0    0    0    0
+G2    A   ask_one_in           0    0    0    0    0    0    0
+G2    A   ask_one_out          0    0    0    0    0    0    0
+G2    A   ask_drop_in         10   16    0    0    0    0    0
+G2    A   ask_drop_out        10   16    0    0    0    0    0
+G2    A   ask_top_in          10   16    0    0    0    0    0
+G2    A   ask_top_out         10   12    0    0    0    0    0
+G2    A   ask_rand_in          0    0    0    0    0    0    0
+G2    A   ask_rand_out         0    0    0    0    0    0    0
+G2    A   ask_self             0    0    0    0    0    0    0
+G2    A   edit_one_in         10   16    0    0    0    0    0
+G2    A   edit_one_out        15   16    0    0    0    0    0
+G2    A   edit_drop_in        10   16    0    0    0    0    0
+G2    A   edit_drop_out       15   18    0    0    0    0    0
+G2    A   edit_top_in         10   16    0    0    0    0    0
+G2    A   edit_top_out        10   16    0    0    0    0    0
+G2    A   edit_rand_in        16   14    0    0    0    0    0
+G2    A   edit_rand_out       17    8    0    1    0    0    0
+G2    A   edit_self            0    0    0    0    0    0    0
+G2    B   full                10   17    0    0    0    0    0
+G2    B   ask_one_in           0    0    0    0    0    0    0
+G2    B   ask_one_out          0    0    0    0    0    0    0
+G2    B   ask_drop_in         10   18    0    0    0    0    0
+G2    B   ask_drop_out        10   16    0    0    0    0    0
+G2    B   ask_top_in          10   16    0    0    0    0    0
+G2    B   ask_top_out         10   16    0    0    0    0    0
+G2    B   ask_rand_in          0    0    0    0    0    0    0
+G2    B   ask_rand_out         0    0    0    0    0    0    0
+G2    B   ask_self             0    0    0    0    0    0    0
+G2    B   edit_one_in         10   16    0    0    0    0    0
+G2    B   edit_one_out        26   16    0    0    0    0    0
+G2    B   edit_drop_in        10   18    0    0    0    0    0
+G2    B   edit_drop_out       10   18    0    0    0    0    0
+G2    B   edit_top_in         10   15    0    0    0    0    0
+G2    B   edit_top_out        10   16    0    0    0    0    0
+G2    B   edit_rand_in        10    0    0    0    0    0    0
+G2    B   edit_rand_out       14    4    0    0    0    0    0
+G2    B   edit_self            0    0    0    0    0    0    0
+G2    U   full                10   16    0    0    0    0    0
+G2    U   ask_one_in           0    0    0    0    0    0    0
+G2    U   ask_one_out          0    0    0    0    0    0    0
+G2    U   ask_drop_in         10   14    0    0    0    0    0
+G2    U   ask_drop_out        10   16    0    0    0    0    0
+G2    U   ask_top_in          10   16    0    0    0    0    0
+G2    U   ask_top_out         10   12    0    0    0    0    0
+G2    U   ask_rand_in          0    0    0    0    0    0    0
+G2    U   ask_rand_out         0    0    0    0    0    0    0
+G2    U   ask_self             0    0    0    0    0    0    0
+G2    U   edit_one_in         10   16    0    0    0    0    0
+G2    U   edit_one_out        19   14    0    0    0    0    0
+G2    U   edit_drop_in        10   14    0    0    0    0    0
+G2    U   edit_drop_out       12   13    0    0    0    0    0
+G2    U   edit_top_in         10   16    0    0    0    0    0
+G2    U   edit_top_out        10   16    0    0    0    0    0
+G2    U   edit_rand_in        16   20    0    0    0    0    0
+G2    U   edit_rand_out       17   18    0    0    0    0    0
+G2    U   edit_self            0    0    0    0    0    0    0
+P2    A   full                12   16    0    0    0    0    0
+P2    A   ask_one_in          10   16    0    0    0    0    0
+P2    A   ask_one_out         11   16    0    0    0    0    0
+P2    A   ask_drop_in         11   16    0    0    0    0    0
+P2    A   ask_drop_out        12   16    0    0    0    0    0
+P2    A   ask_top_in          14   16    0    0    0    0    0
+P2    A   ask_top_out         11   16    0    0    0    0    0
+P2    A   ask_rand_in         17   10    0    0    0    0    0
+P2    A   ask_rand_out        16   14    0    0    0    0    0
+P2    A   ask_self            11   16    0    0    0    0    0
+P2    A   edit_one_in         10    7    0    0    0    0    0
+P2    A   edit_one_out         0    0    0    0    0    0    0
+P2    A   edit_drop_in        15   16    0    0    0    0    0
+P2    A   edit_drop_out       19   16    0    0    0    0    0
+P2    A   edit_top_in          9   22    0    0    0    0    0
+P2    A   edit_top_out        19   12    0    2    0    0    0
+P2    A   edit_rand_in        12    0    0    0    0    0    0
+P2    A   edit_rand_out        4    1    0    0    0    0    0
+P2    A   edit_self            0    0    0    0    0    0    0
+P2    B   full                10   16    0    0    0    0    0
+P2    B   ask_one_in          10   16    0    0    0    0    0
+P2    B   ask_one_out         10   16    0    0    0    0    0
+P2    B   ask_drop_in         10   16    0    0    0    0    0
+P2    B   ask_drop_out        10   16    0    0    0    0    0
+P2    B   ask_top_in          20   16    0    0    0    0    0
+P2    B   ask_top_out         10   16    0    0    0    0    0
+P2    B   ask_rand_in         10   16    0    4    0    0    0
+P2    B   ask_rand_out         7   16    0    0    0    0    0
+P2    B   ask_self            10   16    0    0    0    0    0
+P2    B   edit_one_in         10   16    0    0    0    0    0
+P2    B   edit_one_out         4    1    0    0    0    0    0
+P2    B   edit_drop_in        10   16    0    2    0    0    0
+P2    B   edit_drop_out       10   16    0    0    0    0    0
+P2    B   edit_top_in         19   16    0    0    0    0    0
+P2    B   edit_top_out        10   16    0    0    0    0    0
+P2    B   edit_rand_in        22    4    0    0    0    0    0
+P2    B   edit_rand_out       14    8    0    0    0    0    0
+P2    B   edit_self            0    0    0    0    0    0    0
+P2    U   full                15   16    0    0    0    0    0
+P2    U   ask_one_in          13   16    0    0    0    0    0
+P2    U   ask_one_out         12   16    0    0    0    0    0
+P2    U   ask_drop_in         15   16    0    0    0    0    0
+P2    U   ask_drop_out        15   16    0    0    0    0    0
+P2    U   ask_top_in          16   16    0    0    0    0    0
+P2    U   ask_top_out         15   16    0    0    0    0    0
+P2    U   ask_rand_in         11    8    0    0    0    0    0
+P2    U   ask_rand_out        14   11    0    0    0    0    0
+P2    U   ask_self            14   16    0    0    0    0    0
+P2    U   edit_one_in         11    2    0    0    0    0    0
+P2    U   edit_one_out         1    0    0    0    0    0    0
+P2    U   edit_drop_in        19   16    0    0    0    0    0
+P2    U   edit_drop_out       15   16    0    0    0    0    0
+P2    U   edit_top_in         10   20    0    0    0    0    0
+P2    U   edit_top_out        15   13    0    0    0    0    0
+P2    U   edit_rand_in         4    4    0    0    0    0    0
+P2    U   edit_rand_out        4    1    0    0    0    0    0
+P2    U   edit_self            0    0    0    0    0    0    0
+C3    A   full               739   24  768  768  739   23  171
+C3    A   ask_one_in           0    0   62    0    0    0    0
+C3    A   ask_one_out          0    0    0    0    0    0    0
+C3    A   ask_drop_in        674   35  766  767  672   27  134
+C3    A   ask_drop_out       750   19  765  768  747   19  175
+C3    A   ask_top_in         656    8  758  754  636    4  114
+C3    A   ask_top_out        410    1  297  154   52    1    0
+C3    A   ask_rand_in          0    0    0    0    0    0    0
+C3    A   ask_rand_out         0    0    0    0    0    0    0
+C3    A   ask_self             0    0    0    0    0    0    0
+C3    A   edit_one_in        665   23  760  767  662   16  131
+C3    A   edit_one_out       662   29  756  763  654   24  131
+C3    A   edit_drop_in       730   30  768  767  729   28  167
+C3    A   edit_drop_out      739   23  768  768  739   22  172
+C3    A   edit_top_in        714   21  768  767  713   19  158
+C3    A   edit_top_out       662   20  765  768  662   15  135
+C3    A   edit_rand_in       679   24  760  766  673   20  139
+C3    A   edit_rand_out      676   24  758  766  670   20  140
+C3    A   edit_self          662   28  754  765  654   23  133
+C3    B   full               584   12  765  766  580    7   96
+C3    B   ask_one_in           0    0    0    0    0    0    0
+C3    B   ask_one_out          0    0    0    0    0    0    0
+C3    B   ask_drop_in        326   30  583  550  204    6   11
+C3    B   ask_drop_out       459    1  651  660  341    1   29
+C3    B   ask_top_in         323    0  309  137   32    0    0
+C3    B   ask_top_out          3    0    7    0    0    0    0
+C3    B   ask_rand_in          0    0    0    0    0    0    0
+C3    B   ask_rand_out         0    0    0    0    0    0    0
+C3    B   ask_self             0    0    0    0    0    0    0
+C3    B   edit_one_in        582   19  761  757  567    6   87
+C3    B   edit_one_out       589   27  757  741  563   11   89
+C3    B   edit_drop_in       601   14  759  751  582    8   96
+C3    B   edit_drop_out      548    7  762  763  540    3   85
+C3    B   edit_top_in        583   17  762  756  573    7   90
+C3    B   edit_top_out       557   26  762  752  544   10   75
+C3    B   edit_rand_in       596   22  757  752  579    9   96
+C3    B   edit_rand_out      605   22  756  754  589   10   99
+C3    B   edit_self          602   26  756  743  579   12   96
+C3    U   full               742   25  751  545  513   18   65
+C3    U   ask_one_in           0    0   32    0    0    0    0
+C3    U   ask_one_out          0    0    0    0    0    0    0
+C3    U   ask_drop_in        659   30  707  340  286    9   13
+C3    U   ask_drop_out       745   19  733  462  432   12   44
+C3    U   ask_top_in         674   13  673  368  281    5   13
+C3    U   ask_top_out        416    1  224   27    7    0    0
+C3    U   ask_rand_in          0    0    0    0    0    0    0
+C3    U   ask_rand_out         0    0    0    0    0    0    0
+C3    U   ask_self             0    0    0    0    0    0    0
+C3    U   edit_one_in        660   20  653  330  266    7   12
+C3    U   edit_one_out       655   18  637  322  249    6   12
+C3    U   edit_drop_in       733   28  728  432  391   13   34
+C3    U   edit_drop_out      738   26  740  482  449   14   43
+C3    U   edit_top_in        721   19  701  355  323    7   20
+C3    U   edit_top_out       649   25  671  338  256    8   11
+C3    U   edit_rand_in       668   16  635  323  250    4   10
+C3    U   edit_rand_out      666   18  634  325  256    6   10
+C3    U   edit_self          662   20  633  315  244    7   12
+F3    A   full                17    8   17    8    0    0    0
+F3    A   ask_one_in          17   23   16    4    0    0    0
+F3    A   ask_one_out         22    8    0    0    0    0    0
+F3    A   ask_drop_in         18   36    0    0    0    0    0
+F3    A   ask_drop_out        18   26   16    7    0    0    0
+F3    A   ask_top_in          15   19   16    3    0    0    0
+F3    A   ask_top_out         15   20   16    0    0    0    0
+F3    A   ask_rand_in         16   10    0    0    0    0    0
+F3    A   ask_rand_out        12   12    0    0    0    0    0
+F3    A   ask_self             0    8    0    0    0    0    0
+F3    A   edit_one_in          7   10    0    0    0    0    0
+F3    A   edit_one_out         8   10    0    0    0    0    0
+F3    A   edit_drop_in        18   12   20    9    0    0    0
+F3    A   edit_drop_out       18   14   13    8    0    0    0
+F3    A   edit_top_in         11   12   16   10    0    0    0
+F3    A   edit_top_out        10   11   16   10    0    0    0
+F3    A   edit_rand_in        13   14    0    0    0    0    0
+F3    A   edit_rand_out       15   14    0    0    0    0    0
+F3    A   edit_self           11   20    0    0    0    0    0
+F3    B   full                20   36   14    0    0    0    0
+F3    B   ask_one_in          20   36    0    0    0    0    0
+F3    B   ask_one_out         14   36    0    0    0    0    0
+F3    B   ask_drop_in         20   32    0    0    0    0    0
+F3    B   ask_drop_out        20   36    4    0    0    0    0
+F3    B   ask_top_in          20   36   19    2    0    0    0
+F3    B   ask_top_out         20   36   12    0    0    0    0
+F3    B   ask_rand_in          5    8    0    0    0    0    0
+F3    B   ask_rand_out         7   12    0    0    0    0    0
+F3    B   ask_self             0    8    0    0    0    0    0
+F3    B   edit_one_in         20   36   15    0    0    0    0
+F3    B   edit_one_out        21   36   15    0    0    0    0
+F3    B   edit_drop_in        20   36   14    0    0    0    0
+F3    B   edit_drop_out       20   36   14    0    0    0    0
+F3    B   edit_top_in         20   36   13    0    0    0    0
+F3    B   edit_top_out        20   36   14    0    0    0    0
+F3    B   edit_rand_in        20   31    7    0    0    0    0
+F3    B   edit_rand_out       22   30    7    0    0    0    0
+F3    B   edit_self           17   14    0    0    0    0    0
+F3    U   full                17    8    0    0    0    0    0
+F3    U   ask_one_in          19   24    0    0    0    0    0
+F3    U   ask_one_out         22    8    0    0    0    0    0
+F3    U   ask_drop_in         17   35    0    0    0    0    0
+F3    U   ask_drop_out        16   25    0    0    0    0    0
+F3    U   ask_top_in          16   20    0    0    0    0    0
+F3    U   ask_top_out         17   24    0    0    0    0    0
+F3    U   ask_rand_in         17   16    0    0    0    0    0
+F3    U   ask_rand_out        15   13    0    0    0    0    0
+F3    U   ask_self             0    8    0    0    0    0    0
+F3    U   edit_one_in          9    8    0    0    0    0    0
+F3    U   edit_one_out         7    8    0    0    0    0    0
+F3    U   edit_drop_in        21   12    0    0    0    0    0
+F3    U   edit_drop_out       19   16    0    0    0    0    0
+F3    U   edit_top_in         16   12    0    0    0    0    0
+F3    U   edit_top_out        16   12    0    0    0    0    0
+F3    U   edit_rand_in        13   10    0    0    0    0    0
+F3    U   edit_rand_out       14   11    0    0    0    0    0
+F3    U   edit_self           13   14    0    0    0    0    0
+G3    A   full                19   17  348  361    6    0    0
+G3    A   ask_one_in          15   16    2   27    0    0    0
+G3    A   ask_one_out         15   15    2    4    0    0    0
+G3    A   ask_drop_in         19   26  218  103    2    0    0
+G3    A   ask_drop_out        23   22  201  104    2    0    0
+G3    A   ask_top_in          17   23  179  161    0    0    0
+G3    A   ask_top_out         24   24   28   29    1    0    0
+G3    A   ask_rand_in         21   14    0    2    0    0    0
+G3    A   ask_rand_out        18   12    0    2    0    0    0
+G3    A   ask_self            25   10    0    0    0    0    0
+G3    A   edit_one_in         12   11   15   40    0    0    0
+G3    A   edit_one_out         8    6    2   14    0    0    0
+G3    A   edit_drop_in        20   19  346  350    6    0    0
+G3    A   edit_drop_out       14    9  339  354    9    0    0
+G3    A   edit_top_in         21   22   79  187    2    0    0
+G3    A   edit_top_out        18   21  126  189    2    0    0
+G3    A   edit_rand_in         6    2    8   16    0    0    0
+G3    A   edit_rand_out        7    2    5   17    0    0    0
+G3    A   edit_self            0    0    8   10    0    0    0
+G3    B   full                21   13  303  302    4    0    0
+G3    B   ask_one_in          18   16    8   22    2    0    0
+G3    B   ask_one_out         20   16    6    0    0    0    0
+G3    B   ask_drop_in         24   21  170  104    2    0    0
+G3    B   ask_drop_out        28   20  164   95    2    0    0
+G3    B   ask_top_in          19   22  176  149    1    0    0
+G3    B   ask_top_out         19   24   27   12    1    0    0
+G3    B   ask_rand_in         19   10    2    6    0    0    0
+G3    B   ask_rand_out        21    8    0    0    0    0    0
+G3    B   ask_self            24   12    0    0    0    0    0
+G3    B   edit_one_in          9    3   11   40    0    0    0
+G3    B   edit_one_out         1    0    2   14    0    0    0
+G3    B   edit_drop_in        20   13  290  301    4    0    0
+G3    B   edit_drop_out       13    6  285  304    7    0    0
+G3    B   edit_top_in         18   16  128  180    1    0    0
+G3    B   edit_top_out        24   16  186  218    6    0    0
+G3    B   edit_rand_in         2    0    6   20    0    0    0
+G3    B   edit_rand_out        1    0    8   20    0    0    0
+G3    B   edit_self            0    0    8   12    0    0    0
+G3    U   full                16   10   96    0    0    0    0
+G3    U   ask_one_in          16   18    0    0    0    0    0
+G3    U   ask_one_out         14   18    0    0    0    0    0
+G3    U   ask_drop_in         16   17   25    0    0    0    0
+G3    U   ask_drop_out        18   18   50    0    0    0    0
+G3    U   ask_top_in          16   18   38    0    0    0    0
+G3    U   ask_top_out         11   18    0    0    0    0    0
+G3    U   ask_rand_in         19   18    0    0    0    0    0
+G3    U   ask_rand_out        16   19    0    0    0    0    0
+G3    U   ask_self            15   18    0    0    0    0    0
+G3    U   edit_one_in         14    9    0    0    0    0    0
+G3    U   edit_one_out         6    6    0    0    0    0    0
+G3    U   edit_drop_in        12   10   96    0    0    0    0
+G3    U   edit_drop_out       12   10   96    0    0    0    0
+G3    U   edit_top_in         14   10    2   15    0    0    0
+G3    U   edit_top_out        15   17   16    0    0    0    0
+G3    U   edit_rand_in         4    1    0    0    0    0    0
+G3    U   edit_rand_out        6    0    0    0    0    0    0
+G3    U   edit_self            0    0    0    0    0    0    0
+P3    A   full                19   28    0    0    0    0    0
+P3    A   ask_one_in          20   36    0    0    0    0    0
+P3    A   ask_one_out         19   28    0    0    0    0    0
+P3    A   ask_drop_in         19   28    0    0    0    0    0
+P3    A   ask_drop_out        19   28    0    0    0    0    0
+P3    A   ask_top_in          19   30    0    0    0    0    0
+P3    A   ask_top_out         21   24    0    0    0    0    0
+P3    A   ask_rand_in         19   28    0    0    0    0    0
+P3    A   ask_rand_out        19   28    0    0    0    0    0
+P3    A   ask_self            21   26    0    0    0    0    0
+P3    A   edit_one_in          0    0    0    0    0    0    0
+P3    A   edit_one_out         0    0    0    0    0    0    0
+P3    A   edit_drop_in        19   26    0    0    0    0    0
+P3    A   edit_drop_out       18   36    0    0    0    0    0
+P3    A   edit_top_in         18   14    0    0    0    0    0
+P3    A   edit_top_out         4    0    0    0    0    0    0
+P3    A   edit_rand_in         3    2    0    0    0    0    0
+P3    A   edit_rand_out        1    1    0    0    0    0    0
+P3    A   edit_self            0    0    0    0    0    0    0
+P3    B   full                10   12    0    0    0    0    0
+P3    B   ask_one_in          20   36    0    0    0    0    0
+P3    B   ask_one_out         12   12    0    0    0    0    0
+P3    B   ask_drop_in         10   12    0    0    0    0    0
+P3    B   ask_drop_out        10   12    0    0    0    0    0
+P3    B   ask_top_in          10   12    0    0    0    0    0
+P3    B   ask_top_out         13   16    0    0    0    0    0
+P3    B   ask_rand_in         14   12    0    0    0    0    0
+P3    B   ask_rand_out        12   12    0    0    0    0    0
+P3    B   ask_self            12   16    0    0    0    0    0
+P3    B   edit_one_in          5    4    0    0    0    0    0
+P3    B   edit_one_out         4    0    0    0    0    0    0
+P3    B   edit_drop_in        10   12    0    0    0    0    0
+P3    B   edit_drop_out       14   16    0    0    0    0    0
+P3    B   edit_top_in         14    8    0    0    0    0    0
+P3    B   edit_top_out        13    8    0    0    0    0    0
+P3    B   edit_rand_in        14    9    0    0    0    0    0
+P3    B   edit_rand_out        9    4    0    0    0    0    0
+P3    B   edit_self           10    4    0    0    0    0    0
+P3    U   full                19   28    0    0    0    0    0
+P3    U   ask_one_in          20   36    0    0    0    0    0
+P3    U   ask_one_out         19   28    0    0    0    0    0
+P3    U   ask_drop_in         19   28    0    0    0    0    0
+P3    U   ask_drop_out        19   28    0    0    0    0    0
+P3    U   ask_top_in          19   32    0    0    0    0    0
+P3    U   ask_top_out         21   24    0    0    0    0    0
+P3    U   ask_rand_in         20   29    0    0    0    0    0
+P3    U   ask_rand_out        22   28    0    0    0    0    0
+P3    U   ask_self            21   26    0    0    0    0    0
+P3    U   edit_one_in          0    0    0    0    0    0    0
+P3    U   edit_one_out         0    0    0    0    0    0    0
+P3    U   edit_drop_in        19   26    0    0    0    0    0
+P3    U   edit_drop_out       18   36    0    0    0    0    0
+P3    U   edit_top_in         18   14    0    0    0    0    0
+P3    U   edit_top_out         3    0    0    0    0    0    0
+P3    U   edit_rand_in         2    2    0    0    0    0    0
+P3    U   edit_rand_out        3    8    0    0    0    0    0
+P3    U   edit_self            0    0    0    0    0    0    0
+
+R W one exit vs removing it while asking or editing. I J one input.
+X Y top tenth vs random on the question, outgoing then incoming.
+C stronger untouched memory while changing the exit pattern on edits.
+All require >=80% of each ordinary changed answer in that seed. A primary.
+Forecast C R I Y on A for both versions, no other passes.
+A C R PPP PASS RIGHT
+A C W FFF FAIL RIGHT
+A C I FFP FAIL WRONG
+A C J FFF FAIL RIGHT
+A C X FPP FAIL RIGHT
+A C Y PPP PASS RIGHT
+A C C FFF FAIL RIGHT
+A F R FFF FAIL RIGHT
+A F W FFF FAIL RIGHT
+A F I FFF FAIL RIGHT
+A F J FFF FAIL RIGHT
+A F X FFF FAIL RIGHT
+A F Y FFF FAIL RIGHT
+A F C FFF FAIL RIGHT
+A G R FFF FAIL RIGHT
+A G W FFF FAIL RIGHT
+A G I FFF FAIL RIGHT
+A G J FFF FAIL RIGHT
+A G X FFF FAIL RIGHT
+A G Y FFF FAIL RIGHT
+A G C FFF FAIL RIGHT
+A P R FFF FAIL RIGHT
+A P W FFF FAIL RIGHT
+A P I FFF FAIL RIGHT
+A P J FFF FAIL RIGHT
+A P X FFF FAIL RIGHT
+A P Y FFF FAIL RIGHT
+A P C FFF FAIL RIGHT
+B C R FFF FAIL RIGHT
+B C W FFF FAIL RIGHT
+B C I FFF FAIL RIGHT
+B C J FFF FAIL RIGHT
+B C X FFF FAIL RIGHT
+B C Y FFF FAIL RIGHT
+B C C FFF FAIL RIGHT
+B F R FFF FAIL RIGHT
+B F W FFF FAIL RIGHT
+B F I FFF FAIL RIGHT
+B F J FFF FAIL RIGHT
+B F X FFF FAIL RIGHT
+B F Y FFF FAIL RIGHT
+B F C FFF FAIL RIGHT
+B G R FFF FAIL RIGHT
+B G W FFF FAIL RIGHT
+B G I FFF FAIL RIGHT
+B G J FFF FAIL RIGHT
+B G X FFF FAIL RIGHT
+B G Y FFF FAIL RIGHT
+B G C FFF FAIL RIGHT
+B P R FFF FAIL RIGHT
+B P W FFF FAIL RIGHT
+B P I FFF FAIL RIGHT
+B P J FFF FAIL RIGHT
+B P X FFF FAIL RIGHT
+B P Y FFF FAIL RIGHT
+B P C FFF FAIL RIGHT
+U C R FFF FAIL RIGHT
+U C W FFF FAIL RIGHT
+U C I FFF FAIL RIGHT
+U C J FFF FAIL RIGHT
+U C X FFF FAIL RIGHT
+U C Y FFF FAIL RIGHT
+U C C FFF FAIL RIGHT
+U F R FFF FAIL RIGHT
+U F W FFF FAIL RIGHT
+U F I FFF FAIL RIGHT
+U F J FFF FAIL RIGHT
+U F X FFF FAIL RIGHT
+U F Y FFF FAIL RIGHT
+U F C FFF FAIL RIGHT
+U G R FFF FAIL RIGHT
+U G W FFF FAIL RIGHT
+U G I FFF FAIL RIGHT
+U G J FFF FAIL RIGHT
+U G X FFF FAIL RIGHT
+U G Y FFF FAIL RIGHT
+U G C FFF FAIL RIGHT
+U P R FFF FAIL RIGHT
+U P W FFF FAIL RIGHT
+U P I FFF FAIL RIGHT
+U P J FFF FAIL RIGHT
+U P X FFF FAIL RIGHT
+U P Y FFF FAIL RIGHT
+U P C FFF FAIL RIGHT

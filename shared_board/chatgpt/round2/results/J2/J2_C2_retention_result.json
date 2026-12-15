@@ -1,0 +1,429 @@
+{
+  "blank": {
+    "n": 384,
+    "quiet": 384,
+    "touch": 0,
+    "up": 384,
+    "within_one": 0
+  },
+  "earlier": {
+    "chat": {
+      "ack": 0,
+      "final_travel": 0,
+      "finished": 383,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 69.62261199951172,
+      "median": null,
+      "n": 384,
+      "quiet": 384
+    },
+    "colour": {
+      "ack": 0,
+      "by_form": [
+        [
+          84,
+          0
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          113,
+          0
+        ],
+        [
+          90,
+          0
+        ]
+      ],
+      "exact": 384,
+      "exact_by_colour": [
+        96,
+        96,
+        96,
+        96
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 66.87530517578125,
+      "median": null,
+      "n": 384,
+      "quiet": 384
+    },
+    "discrete_checksum": "112eced9c403098024d9a435",
+    "erase": {
+      "ack": 294,
+      "by_form": [
+        [
+          101,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          105,
+          0
+        ],
+        [
+          88,
+          0
+        ]
+      ],
+      "ended_at_old": 0,
+      "final_travel": 0,
+      "finished": 384,
+      "held": 0,
+      "held20": 0,
+      "hit": 0,
+      "last_error": 66.89047241210938,
+      "median": null,
+      "n": 384,
+      "quiet": 373
+    },
+    "memory": {
+      "ack": 384,
+      "by_form": [
+        [
+          101,
+          97
+        ],
+        [
+          90,
+          82
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          88,
+          88
+        ]
+      ],
+      "ended_at_old": 0,
+      "final_travel": 0,
+      "finished": 384,
+      "held": 372,
+      "held20": 372,
+      "hit": 373,
+      "last_error": 0.6053425669670105,
+      "median": 0.4774772822856903,
+      "n": 384,
+      "quiet": 0
+    },
+    "named": {
+      "ack": 384,
+      "by_form": [
+        [
+          71,
+          71
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          75,
+          75
+        ]
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.4674266278743744,
+      "median": 0.46874475479125977,
+      "n": 384,
+      "quiet": 0
+    },
+    "named_shuffle": {
+      "ack": 384,
+      "by_form": [
+        [
+          71,
+          17
+        ],
+        [
+          62,
+          23
+        ],
+        [
+          64,
+          23
+        ],
+        [
+          57,
+          21
+        ],
+        [
+          55,
+          22
+        ],
+        [
+          75,
+          24
+        ]
+      ],
+      "final_travel": 0,
+      "finished": 384,
+      "held": 130,
+      "held20": 130,
+      "hit": 130,
+      "last_error": 41.85896301269531,
+      "median": 0.47048601508140564,
+      "n": 384,
+      "quiet": 0
+    },
+    "new": {
+      "ack": 384,
+      "by_form": [
+        [
+          59,
+          17
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          63,
+          63
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          56,
+          56
+        ]
+      ],
+      "final_travel": 15,
+      "finished": 384,
+      "held": 342,
+      "held20": 342,
+      "hit": 342,
+      "last_error": 4.503070831298828,
+      "median": 0.4633062481880188,
+      "n": 384,
+      "quiet": 0
+    },
+    "new_shuffle": {
+      "ack": 384,
+      "by_form": [
+        [
+          59,
+          16
+        ],
+        [
+          62,
+          22
+        ],
+        [
+          80,
+          25
+        ],
+        [
+          63,
+          16
+        ],
+        [
+          64,
+          19
+        ],
+        [
+          56,
+          14
+        ]
+      ],
+      "final_travel": 20,
+      "finished": 384,
+      "held": 112,
+      "held20": 112,
+      "hit": 112,
+      "last_error": 42.25291061401367,
+      "median": 0.460357666015625,
+      "n": 384,
+      "quiet": 0
+    },
+    "single": {
+      "final_travel": 76,
+      "held": 384,
+      "held20": 384,
+      "hit": 384,
+      "last_error": 0.5111497640609741,
+      "median": 0.47601383924484253,
+      "n": 384,
+      "quiet": 0
+    },
+    "single_checksum": "2e888d5d4a54e785dedc82ed",
+    "unchanged": {
+      "ack": 384,
+      "by_form": [
+        [
+          101,
+          97
+        ],
+        [
+          90,
+          82
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          88,
+          88
+        ]
+      ],
+      "ended_at_old": 0,
+      "final_travel": 5,
+      "finished": 384,
+      "held": 372,
+      "held20": 372,
+      "hit": 373,
+      "last_error": 0.6038042902946472,
+      "median": 0.4780913293361664,
+      "n": 384,
+      "quiet": 0
+    }
+  },
+  "ended": "2026-12-15 16:15:10 UTC",
+  "meta": {
+    "elapsed": 547.73,
+    "ended": "2026-12-15 15:53:40 UTC",
+    "milestones": [
+      {
+        "loss": 4.90180786,
+        "step": 300
+      },
+      {
+        "loss": 3.88591675,
+        "step": 600
+      },
+      {
+        "loss": 3.84829671,
+        "step": 900
+      },
+      {
+        "loss": 3.82965291,
+        "step": 1200
+      },
+      {
+        "loss": 3.83268514,
+        "step": 1500
+      },
+      {
+        "loss": 3.81015706,
+        "step": 1800
+      },
+      {
+        "loss": 3.81710734,
+        "step": 2100
+      },
+      {
+        "loss": 3.81147583,
+        "step": 2400
+      },
+      {
+        "loss": 3.80547526,
+        "step": 2700
+      },
+      {
+        "loss": 3.80439331,
+        "step": 3000
+      },
+      {
+        "loss": 3.79612915,
+        "step": 3300
+      },
+      {
+        "loss": 3.80082845,
+        "step": 3600
+      },
+      {
+        "loss": 3.80616089,
+        "step": 3900
+      },
+      {
+        "loss": 3.79585083,
+        "step": 4200
+      },
+      {
+        "loss": 3.79236613,
+        "step": 4500
+      },
+      {
+        "loss": 3.7977124,
+        "step": 4800
+      },
+      {
+        "loss": 3.78866252,
+        "step": 5100
+      },
+      {
+        "loss": 3.79171834,
+        "step": 5400
+      },
+      {
+        "loss": 3.7925411,
+        "step": 5700
+      },
+      {
+        "loss": 3.79391602,
+        "step": 6000
+      },
+      {
+        "loss": 3.79637777,
+        "step": 6300
+      }
+    ],
+    "model_hash": "489bbb002dfe627ae5767f6cdbbe2a29f9128694b4591b3be2f3afe8cfbd0f5c",
+    "model_parent": "bbee1113e9aaf5b1182abe581ab146c81a83aefae560a64b338708ce20b4100b",
+    "name": "C2",
+    "parent": "156c9360d3c36bcc5e5c453e",
+    "practice": "e957b99300acf0cd443f26d0",
+    "previous": "Z1R",
+    "started": "2026-12-15 15:44:33 UTC",
+    "state": 128276,
+    "total": 5146778,
+    "trainable": 137187,
+    "updates": 6300
+  },
+  "name": "C2",
+  "stage": "retention",
+  "started": "2026-12-15 16:14:43 UTC",
+  "strict": {
+    "n": 384,
+    "quiet": 0,
+    "touch": 383,
+    "up": 384,
+    "within_one": 383
+  }
+}

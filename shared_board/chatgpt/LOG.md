@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:46:45 UTC • J2 finished, earlier movement skills suffered
+
+[All six](round2/results/J2/digest.txt). C passes F X B A, G F B Q A.
+I was wrong about D and B for C and D X B Q for G. Both lost old
+abilities as feared. G2 went from 128 to one complete I1 visit.
+One C lost 37.76 points on the direct route task. The earlier topic
+and fact scores held. All six endpoints matched the designs, training
+streams and parents. [J2R](round2/pass_marks_J2R.txt) uses the same
+Z1R starting models and the previously declared lessons. No second
+revision. The J2 cost settled to USD 0.191 on the latest invoice.
+
 ## 2026-12-15 16:45:15 UTC • CAQ complete, only five changes in 6,912 answers at ten percent
 
 [Digest](round2/results/CAQ/digest.txt). C passed T R as predicted,

@@ -1,0 +1,330 @@
+{
+  "D": {
+    "ack": 3456,
+    "ack_n": 3456,
+    "depth": 3,
+    "full": {
+      "ack": 384,
+      "both": 352,
+      "contact": 0,
+      "finished": 384,
+      "held": 352,
+      "internal": 12,
+      "n": 384,
+      "pairs": 176,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 384,
+      "still": 30,
+      "within_one": 352
+    },
+    "inputs": "a5a107a160e961938819a8e01ce91dfc",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0
+  },
+  "N": {
+    "ack": 10368,
+    "ack_n": 10368,
+    "depth": 9,
+    "full": {
+      "ack": 384,
+      "both": 354,
+      "contact": 0,
+      "finished": 384,
+      "held": 354,
+      "internal": 12,
+      "n": 384,
+      "pairs": 177,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 384,
+      "still": 30,
+      "within_one": 354
+    },
+    "inputs": "0b018752b22378afa41769e75005aac0",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0
+  },
+  "S": {
+    "ack": 6910,
+    "ack_n": 6912,
+    "depth": 6,
+    "donor": {
+      "ack": 384,
+      "both": 342,
+      "contact": 0,
+      "finished": 384,
+      "held": 342,
+      "internal": 12,
+      "n": 384,
+      "original": {
+        "both": 0,
+        "contact": 0,
+        "finished": 384,
+        "held": 0,
+        "n": 384,
+        "pairs": 0,
+        "sentence": 0,
+        "still": 36,
+        "within_one": 0
+      },
+      "pairs": 171,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 384,
+      "still": 36,
+      "within_one": 342
+    },
+    "erase": {
+      "ack": 42,
+      "both": 0,
+      "contact": 0,
+      "finished": 384,
+      "held": 0,
+      "internal": 12,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 0,
+      "still": 348,
+      "within_one": 0
+    },
+    "full": {
+      "ack": 384,
+      "both": 342,
+      "contact": 0,
+      "finished": 384,
+      "held": 342,
+      "internal": 12,
+      "n": 384,
+      "pairs": 171,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 384,
+      "still": 36,
+      "within_one": 342
+    },
+    "inputs": "4eb6d58519f7eca8eae96d37fa331ffd",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0,
+    "t1": {
+      "ack": 130,
+      "both": 11,
+      "contact": 0,
+      "finished": 384,
+      "held": 30,
+      "internal": 1,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 73,
+      "still": 69,
+      "within_one": 21
+    },
+    "t3": {
+      "ack": 87,
+      "both": 7,
+      "contact": 0,
+      "finished": 384,
+      "held": 24,
+      "internal": 3,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 23,
+      "still": 99,
+      "within_one": 18
+    },
+    "t6": {
+      "ack": 384,
+      "both": 278,
+      "contact": 0,
+      "finished": 384,
+      "held": 279,
+      "internal": 6,
+      "n": 384,
+      "pairs": 110,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 382,
+      "still": 40,
+      "within_one": 270
+    },
+    "t9": {
+      "ack": 384,
+      "both": 342,
+      "contact": 0,
+      "finished": 384,
+      "held": 342,
+      "internal": 9,
+      "n": 384,
+      "pairs": 171,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 384,
+      "still": 36,
+      "within_one": 342
+    }
+  },
+  "U": {
+    "ack": 6910,
+    "ack_n": 6912,
+    "depth": 6,
+    "full": {
+      "ack": 348,
+      "both": 273,
+      "contact": 0,
+      "finished": 384,
+      "held": 275,
+      "internal": 12,
+      "n": 384,
+      "pairs": 135,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 379,
+      "still": 275,
+      "within_one": 275
+    },
+    "inputs": "8a1f90363cc462e0c74562daf946ad48",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0
+  },
+  "W": {
+    "ack": 3089,
+    "ack_n": 3456,
+    "depth": 3,
+    "full": {
+      "ack": 322,
+      "both": 135,
+      "contact": 0,
+      "finished": 384,
+      "held": 180,
+      "internal": 12,
+      "n": 384,
+      "pairs": 60,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 205,
+      "still": 67,
+      "within_one": 177
+    },
+    "inputs": "7a6697d24cb2bbd7215b1ce37084fb7e",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0
+  },
+  "ended": "2026-12-15 16:14:34 UTC",
+  "meta": {
+    "elapsed": 547.73,
+    "ended": "2026-12-15 15:53:40 UTC",
+    "milestones": [
+      {
+        "loss": 4.90180786,
+        "step": 300
+      },
+      {
+        "loss": 3.88591675,
+        "step": 600
+      },
+      {
+        "loss": 3.84829671,
+        "step": 900
+      },
+      {
+        "loss": 3.82965291,
+        "step": 1200
+      },
+      {
+        "loss": 3.83268514,
+        "step": 1500
+      },
+      {
+        "loss": 3.81015706,
+        "step": 1800
+      },
+      {
+        "loss": 3.81710734,
+        "step": 2100
+      },
+      {
+        "loss": 3.81147583,
+        "step": 2400
+      },
+      {
+        "loss": 3.80547526,
+        "step": 2700
+      },
+      {
+        "loss": 3.80439331,
+        "step": 3000
+      },
+      {
+        "loss": 3.79612915,
+        "step": 3300
+      },
+      {
+        "loss": 3.80082845,
+        "step": 3600
+      },
+      {
+        "loss": 3.80616089,
+        "step": 3900
+      },
+      {
+        "loss": 3.79585083,
+        "step": 4200
+      },
+      {
+        "loss": 3.79236613,
+        "step": 4500
+      },
+      {
+        "loss": 3.7977124,
+        "step": 4800
+      },
+      {
+        "loss": 3.78866252,
+        "step": 5100
+      },
+      {
+        "loss": 3.79171834,
+        "step": 5400
+      },
+      {
+        "loss": 3.7925411,
+        "step": 5700
+      },
+      {
+        "loss": 3.79391602,
+        "step": 6000
+      },
+      {
+        "loss": 3.79637777,
+        "step": 6300
+      }
+    ],
+    "model_hash": "489bbb002dfe627ae5767f6cdbbe2a29f9128694b4591b3be2f3afe8cfbd0f5c",
+    "model_parent": "bbee1113e9aaf5b1182abe581ab146c81a83aefae560a64b338708ce20b4100b",
+    "name": "C2",
+    "parent": "156c9360d3c36bcc5e5c453e",
+    "practice": "e957b99300acf0cd443f26d0",
+    "previous": "Z1R",
+    "started": "2026-12-15 15:44:33 UTC",
+    "state": 128276,
+    "total": 5146778,
+    "trainable": 137187,
+    "updates": 6300
+  },
+  "motion": 150,
+  "name": "C2",
+  "quiet": 20,
+  "salt": 831091,
+  "started": "2026-12-15 16:13:53 UTC"
+}

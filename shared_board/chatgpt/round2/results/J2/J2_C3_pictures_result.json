@@ -1,0 +1,1122 @@
+{
+  "changed": {
+    "ack": 192,
+    "by_kind": {
+      "boat": {
+        "coverage": 1.0,
+        "made": 54,
+        "n": 54
+      },
+      "castle": {
+        "coverage": 1.0,
+        "made": 45,
+        "n": 45
+      },
+      "cloud": {
+        "coverage": 1.0,
+        "made": 44,
+        "n": 44
+      },
+      "flag": {
+        "coverage": 1.0,
+        "made": 57,
+        "n": 57
+      },
+      "flower": {
+        "coverage": 1.0,
+        "made": 50,
+        "n": 50
+      },
+      "house": {
+        "coverage": 1.0,
+        "made": 52,
+        "n": 52
+      },
+      "kite": {
+        "coverage": 1.0,
+        "made": 49,
+        "n": 50
+      },
+      "moon": {
+        "coverage": 1.0,
+        "made": 52,
+        "n": 52
+      },
+      "sun": {
+        "coverage": 1.0,
+        "made": 46,
+        "n": 46
+      },
+      "tent": {
+        "coverage": 1.0,
+        "made": 41,
+        "n": 41
+      },
+      "tree": {
+        "coverage": 1.0,
+        "made": 46,
+        "n": 46
+      },
+      "windmill": {
+        "coverage": 1.0,
+        "made": 39,
+        "n": 39
+      }
+    },
+    "by_scene": {
+      "boat flag cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "boat flag moon": {
+        "made": 10,
+        "n": 10
+      },
+      "boat flag sun": {
+        "made": 5,
+        "n": 5
+      },
+      "boat flower cloud": {
+        "made": 2,
+        "n": 2
+      },
+      "boat flower kite": {
+        "made": 1,
+        "n": 1
+      },
+      "boat flower sun": {
+        "made": 3,
+        "n": 3
+      },
+      "boat tree kite": {
+        "made": 9,
+        "n": 9
+      },
+      "boat tree moon": {
+        "made": 2,
+        "n": 2
+      },
+      "boat tree sun": {
+        "made": 7,
+        "n": 7
+      },
+      "boat windmill cloud": {
+        "made": 6,
+        "n": 6
+      },
+      "boat windmill kite": {
+        "made": 2,
+        "n": 2
+      },
+      "boat windmill moon": {
+        "made": 3,
+        "n": 3
+      },
+      "castle flag kite": {
+        "made": 3,
+        "n": 3
+      },
+      "castle flag moon": {
+        "made": 2,
+        "n": 2
+      },
+      "castle flag sun": {
+        "made": 4,
+        "n": 4
+      },
+      "castle flower cloud": {
+        "made": 8,
+        "n": 8
+      },
+      "castle flower kite": {
+        "made": 4,
+        "n": 4
+      },
+      "castle flower moon": {
+        "made": 5,
+        "n": 5
+      },
+      "castle tree cloud": {
+        "made": 3,
+        "n": 3
+      },
+      "castle tree kite": {
+        "made": 3,
+        "n": 3
+      },
+      "castle tree sun": {
+        "made": 6,
+        "n": 6
+      },
+      "castle windmill cloud": {
+        "made": 1,
+        "n": 1
+      },
+      "castle windmill moon": {
+        "made": 3,
+        "n": 3
+      },
+      "castle windmill sun": {
+        "made": 3,
+        "n": 3
+      },
+      "house flag cloud": {
+        "made": 5,
+        "n": 5
+      },
+      "house flag kite": {
+        "made": 5,
+        "n": 5
+      },
+      "house flag sun": {
+        "made": 4,
+        "n": 4
+      },
+      "house flower cloud": {
+        "made": 3,
+        "n": 3
+      },
+      "house flower moon": {
+        "made": 7,
+        "n": 7
+      },
+      "house flower sun": {
+        "made": 4,
+        "n": 4
+      },
+      "house tree cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "house tree kite": {
+        "made": 4,
+        "n": 4
+      },
+      "house tree moon": {
+        "made": 1,
+        "n": 1
+      },
+      "house windmill kite": {
+        "made": 4,
+        "n": 5
+      },
+      "house windmill moon": {
+        "made": 6,
+        "n": 6
+      },
+      "house windmill sun": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flag cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flag kite": {
+        "made": 6,
+        "n": 6
+      },
+      "tent flag moon": {
+        "made": 5,
+        "n": 5
+      },
+      "tent flower kite": {
+        "made": 6,
+        "n": 6
+      },
+      "tent flower moon": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flower sun": {
+        "made": 3,
+        "n": 3
+      },
+      "tent tree cloud": {
+        "made": 1,
+        "n": 1
+      },
+      "tent tree moon": {
+        "made": 4,
+        "n": 4
+      },
+      "tent tree sun": {
+        "made": 2,
+        "n": 2
+      },
+      "tent windmill cloud": {
+        "made": 3,
+        "n": 3
+      },
+      "tent windmill kite": {
+        "made": 2,
+        "n": 2
+      },
+      "tent windmill sun": {
+        "made": 1,
+        "n": 1
+      }
+    },
+    "coverage": 1.0,
+    "first": {
+      "made": 576,
+      "n": 576
+    },
+    "last": {
+      "made": 575,
+      "n": 576
+    },
+    "n": 192,
+    "starts": 2302,
+    "stray": 0.0,
+    "strokes": {
+      "made": 2302,
+      "n": 2304
+    },
+    "twelve": 192,
+    "unaffected": {
+      "made": 383,
+      "n": 384
+    },
+    "whole": 191
+  },
+  "ended": "2026-12-15 16:18:39 UTC",
+  "known": {
+    "ack": 192,
+    "by_kind": {
+      "boat": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "castle": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "cloud": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "flag": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "flower": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "house": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "kite": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "moon": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "sun": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "tent": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "tree": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "windmill": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      }
+    },
+    "by_scene": {
+      "boat flag cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "boat flag moon": {
+        "made": 4,
+        "n": 4
+      },
+      "boat flag sun": {
+        "made": 4,
+        "n": 4
+      },
+      "boat flower cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "boat flower kite": {
+        "made": 4,
+        "n": 4
+      },
+      "boat flower sun": {
+        "made": 4,
+        "n": 4
+      },
+      "boat tree kite": {
+        "made": 4,
+        "n": 4
+      },
+      "boat tree moon": {
+        "made": 4,
+        "n": 4
+      },
+      "boat tree sun": {
+        "made": 4,
+        "n": 4
+      },
+      "boat windmill cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "boat windmill kite": {
+        "made": 4,
+        "n": 4
+      },
+      "boat windmill moon": {
+        "made": 4,
+        "n": 4
+      },
+      "castle flag kite": {
+        "made": 4,
+        "n": 4
+      },
+      "castle flag moon": {
+        "made": 4,
+        "n": 4
+      },
+      "castle flag sun": {
+        "made": 4,
+        "n": 4
+      },
+      "castle flower cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "castle flower kite": {
+        "made": 4,
+        "n": 4
+      },
+      "castle flower moon": {
+        "made": 4,
+        "n": 4
+      },
+      "castle tree cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "castle tree kite": {
+        "made": 4,
+        "n": 4
+      },
+      "castle tree sun": {
+        "made": 4,
+        "n": 4
+      },
+      "castle windmill cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "castle windmill moon": {
+        "made": 4,
+        "n": 4
+      },
+      "castle windmill sun": {
+        "made": 4,
+        "n": 4
+      },
+      "house flag cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "house flag kite": {
+        "made": 4,
+        "n": 4
+      },
+      "house flag sun": {
+        "made": 4,
+        "n": 4
+      },
+      "house flower cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "house flower moon": {
+        "made": 4,
+        "n": 4
+      },
+      "house flower sun": {
+        "made": 4,
+        "n": 4
+      },
+      "house tree cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "house tree kite": {
+        "made": 4,
+        "n": 4
+      },
+      "house tree moon": {
+        "made": 4,
+        "n": 4
+      },
+      "house windmill kite": {
+        "made": 4,
+        "n": 4
+      },
+      "house windmill moon": {
+        "made": 4,
+        "n": 4
+      },
+      "house windmill sun": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flag cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flag kite": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flag moon": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flower kite": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flower moon": {
+        "made": 4,
+        "n": 4
+      },
+      "tent flower sun": {
+        "made": 4,
+        "n": 4
+      },
+      "tent tree cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "tent tree moon": {
+        "made": 4,
+        "n": 4
+      },
+      "tent tree sun": {
+        "made": 4,
+        "n": 4
+      },
+      "tent windmill cloud": {
+        "made": 4,
+        "n": 4
+      },
+      "tent windmill kite": {
+        "made": 4,
+        "n": 4
+      },
+      "tent windmill sun": {
+        "made": 4,
+        "n": 4
+      }
+    },
+    "coverage": 1.0,
+    "first": {
+      "made": 576,
+      "n": 576
+    },
+    "last": {
+      "made": 576,
+      "n": 576
+    },
+    "n": 192,
+    "starts": 2304,
+    "stray": 0.0,
+    "strokes": {
+      "made": 2304,
+      "n": 2304
+    },
+    "twelve": 192,
+    "whole": 192
+  },
+  "meta": {
+    "elapsed": 552.781,
+    "ended": "2026-12-15 16:02:55 UTC",
+    "milestones": [
+      {
+        "loss": 5.14226481,
+        "step": 300
+      },
+      {
+        "loss": 3.88970785,
+        "step": 600
+      },
+      {
+        "loss": 3.85004354,
+        "step": 900
+      },
+      {
+        "loss": 3.83963989,
+        "step": 1200
+      },
+      {
+        "loss": 3.82763713,
+        "step": 1500
+      },
+      {
+        "loss": 3.81462199,
+        "step": 1800
+      },
+      {
+        "loss": 3.81432617,
+        "step": 2100
+      },
+      {
+        "loss": 3.81766073,
+        "step": 2400
+      },
+      {
+        "loss": 3.807323,
+        "step": 2700
+      },
+      {
+        "loss": 3.8136674,
+        "step": 3000
+      },
+      {
+        "loss": 3.80455078,
+        "step": 3300
+      },
+      {
+        "loss": 3.8068575,
+        "step": 3600
+      },
+      {
+        "loss": 3.80797689,
+        "step": 3900
+      },
+      {
+        "loss": 3.80550049,
+        "step": 4200
+      },
+      {
+        "loss": 3.80365682,
+        "step": 4500
+      },
+      {
+        "loss": 3.80080729,
+        "step": 4800
+      },
+      {
+        "loss": 3.79513346,
+        "step": 5100
+      },
+      {
+        "loss": 3.80091146,
+        "step": 5400
+      },
+      {
+        "loss": 3.79743571,
+        "step": 5700
+      },
+      {
+        "loss": 3.80272624,
+        "step": 6000
+      },
+      {
+        "loss": 3.80321615,
+        "step": 6300
+      }
+    ],
+    "model_hash": "b2732703e297810283b3a6dadb0db9442b5417967821501c7dd247f541608680",
+    "model_parent": "395b8e576f681257b3e849962b15d7aec4fb94b597b763ee9ddd50f71ddc70d8",
+    "name": "C3",
+    "parent": "0818d6bc05f274e0640814e0",
+    "practice": "918feb5aa14854e52ac2a35c",
+    "previous": "Z1R",
+    "started": "2026-12-15 15:53:42 UTC",
+    "state": 128276,
+    "total": 5146778,
+    "trainable": 137187,
+    "updates": 6300
+  },
+  "name": "C3",
+  "new": {
+    "ack": 192,
+    "by_kind": {
+      "boat": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "castle": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "cloud": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "flag": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "flower": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "house": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "kite": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "moon": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "sun": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "tent": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "tree": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "windmill": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      }
+    },
+    "by_scene": {
+      "boat flag kite": {
+        "made": 12,
+        "n": 12
+      },
+      "boat flower moon": {
+        "made": 12,
+        "n": 12
+      },
+      "boat tree cloud": {
+        "made": 12,
+        "n": 12
+      },
+      "boat windmill sun": {
+        "made": 12,
+        "n": 12
+      },
+      "castle flag cloud": {
+        "made": 12,
+        "n": 12
+      },
+      "castle flower sun": {
+        "made": 12,
+        "n": 12
+      },
+      "castle tree moon": {
+        "made": 12,
+        "n": 12
+      },
+      "castle windmill kite": {
+        "made": 12,
+        "n": 12
+      },
+      "house flag moon": {
+        "made": 12,
+        "n": 12
+      },
+      "house flower kite": {
+        "made": 12,
+        "n": 12
+      },
+      "house tree sun": {
+        "made": 12,
+        "n": 12
+      },
+      "house windmill cloud": {
+        "made": 12,
+        "n": 12
+      },
+      "tent flag sun": {
+        "made": 12,
+        "n": 12
+      },
+      "tent flower cloud": {
+        "made": 12,
+        "n": 12
+      },
+      "tent tree kite": {
+        "made": 12,
+        "n": 12
+      },
+      "tent windmill moon": {
+        "made": 12,
+        "n": 12
+      }
+    },
+    "coverage": 1.0,
+    "first": {
+      "made": 576,
+      "n": 576
+    },
+    "last": {
+      "made": 576,
+      "n": 576
+    },
+    "n": 192,
+    "starts": 2304,
+    "stray": 0.0,
+    "strokes": {
+      "made": 2304,
+      "n": 2304
+    },
+    "twelve": 192,
+    "whole": 192
+  },
+  "old": {
+    "by_kind": {
+      "boat": {
+        "coverage": 1.0,
+        "made": 35,
+        "n": 48
+      },
+      "castle": {
+        "coverage": 1.0,
+        "made": 32,
+        "n": 48
+      },
+      "cloud": {
+        "coverage": 1.0,
+        "made": 28,
+        "n": 48
+      },
+      "flag": {
+        "coverage": 1.0,
+        "made": 36,
+        "n": 48
+      },
+      "flower": {
+        "coverage": 1.0,
+        "made": 31,
+        "n": 48
+      },
+      "house": {
+        "coverage": 1.0,
+        "made": 29,
+        "n": 48
+      },
+      "kite": {
+        "coverage": 1.0,
+        "made": 32,
+        "n": 48
+      },
+      "moon": {
+        "coverage": 1.0,
+        "made": 37,
+        "n": 48
+      },
+      "sun": {
+        "coverage": 1.0,
+        "made": 30,
+        "n": 48
+      },
+      "tent": {
+        "coverage": 1.0,
+        "made": 32,
+        "n": 48
+      },
+      "tree": {
+        "coverage": 1.0,
+        "made": 32,
+        "n": 48
+      },
+      "windmill": {
+        "coverage": 1.0,
+        "made": 29,
+        "n": 48
+      }
+    },
+    "by_scene": {
+      "boat flag kite": {
+        "made": 0,
+        "n": 12
+      },
+      "boat flower moon": {
+        "made": 0,
+        "n": 12
+      },
+      "boat tree cloud": {
+        "made": 0,
+        "n": 12
+      },
+      "boat windmill sun": {
+        "made": 0,
+        "n": 12
+      },
+      "castle flag cloud": {
+        "made": 0,
+        "n": 12
+      },
+      "castle flower sun": {
+        "made": 0,
+        "n": 12
+      },
+      "castle tree moon": {
+        "made": 0,
+        "n": 12
+      },
+      "castle windmill kite": {
+        "made": 0,
+        "n": 12
+      },
+      "house flag moon": {
+        "made": 0,
+        "n": 12
+      },
+      "house flower kite": {
+        "made": 0,
+        "n": 12
+      },
+      "house tree sun": {
+        "made": 0,
+        "n": 12
+      },
+      "house windmill cloud": {
+        "made": 0,
+        "n": 12
+      },
+      "tent flag sun": {
+        "made": 0,
+        "n": 12
+      },
+      "tent flower cloud": {
+        "made": 0,
+        "n": 12
+      },
+      "tent tree kite": {
+        "made": 0,
+        "n": 12
+      },
+      "tent windmill moon": {
+        "made": 0,
+        "n": 12
+      }
+    },
+    "coverage": 1.0,
+    "first": {
+      "made": 384,
+      "n": 576
+    },
+    "last": {
+      "made": 383,
+      "n": 576
+    },
+    "n": 192,
+    "starts": 1562,
+    "stray": 0.0,
+    "strokes": {
+      "made": 1534,
+      "n": 2304
+    },
+    "twelve": 192,
+    "whole": 0
+  },
+  "ordinary": {
+    "n": 384,
+    "still": 384,
+    "up": 384
+  },
+  "panels": "a9e3eed69980ae4fd22a0c57",
+  "stage": "pictures",
+  "started": "2026-12-15 16:18:31 UTC",
+  "statements": {
+    "n": 192,
+    "still": 192,
+    "up": 192
+  },
+  "triple": {
+    "ack": 192,
+    "by_kind": {
+      "boat": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "castle": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "cloud": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "flag": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "flower": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "house": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "kite": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "moon": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "sun": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "tent": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "tree": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      },
+      "windmill": {
+        "coverage": 1.0,
+        "made": 48,
+        "n": 48
+      }
+    },
+    "by_scene": {
+      "boat flag kite": {
+        "made": 12,
+        "n": 12
+      },
+      "boat flower moon": {
+        "made": 12,
+        "n": 12
+      },
+      "boat tree cloud": {
+        "made": 12,
+        "n": 12
+      },
+      "boat windmill sun": {
+        "made": 12,
+        "n": 12
+      },
+      "castle flag cloud": {
+        "made": 12,
+        "n": 12
+      },
+      "castle flower sun": {
+        "made": 12,
+        "n": 12
+      },
+      "castle tree moon": {
+        "made": 12,
+        "n": 12
+      },
+      "castle windmill kite": {
+        "made": 12,
+        "n": 12
+      },
+      "house flag moon": {
+        "made": 12,
+        "n": 12
+      },
+      "house flower kite": {
+        "made": 12,
+        "n": 12
+      },
+      "house tree sun": {
+        "made": 12,
+        "n": 12
+      },
+      "house windmill cloud": {
+        "made": 12,
+        "n": 12
+      },
+      "tent flag sun": {
+        "made": 12,
+        "n": 12
+      },
+      "tent flower cloud": {
+        "made": 12,
+        "n": 12
+      },
+      "tent tree kite": {
+        "made": 12,
+        "n": 12
+      },
+      "tent windmill moon": {
+        "made": 12,
+        "n": 12
+      }
+    },
+    "coverage": 1.0,
+    "first": {
+      "made": 576,
+      "n": 576
+    },
+    "last": {
+      "made": 576,
+      "n": 576
+    },
+    "n": 192,
+    "starts": 2304,
+    "stray": 0.0,
+    "strokes": {
+      "made": 2304,
+      "n": 2304
+    },
+    "twelve": 192,
+    "whole": 192
+  }
+}

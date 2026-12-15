@@ -13,6 +13,59 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## J2 • Could it click, wait and leave a button alone?
+
+[Full counts and earlier skills](round2/results/J2/digest.txt)
+· [Parent](round2/checks/J2b/digest.txt)
+· [Second sample](round2/checks/JN/digest.txt)
+· [How it worked](round2/PRESSURE.md)
+
+The screen and starting hand appeared once with a request to point
+and once with a request to click. Only the instruction changed. A hit required
+a single clean press and release, then ten ticks on target. Pointing
+required **no contact anywhere**. All figures below count successes
+out of 576, across three runs. Both models had zero successful clicks
+before this practice. Positions were held out.
+
+| Test | C click | G click | C point | G point |
+|---|---:|---:|---:|---:|
+| Familiar wording | 556 | 575 | 570 | 575 |
+| Different wording | 379 | 432 | 456 | 426 |
+| Long wait | 559 | 109 | 574 | 351 |
+| Hand displaced | 544 | 555 | 572 | 555 |
+| Unfamiliar buttons | 548 | 570 | 572 | 574 |
+
+* Zero contacts when asked only to point in familiar words. **25 and
+  51 contacts** with different words. On the application controls,
+  each selected the wrong button three times. The application could
+  accept a press that failed the stricter timing and motion test.
+* C did much better after a wait but started moving early in 9 of
+  384 cases in one run. Seven was the limit. With a permanently empty
+  screen it moved 24 times in 1,152. G stayed still all 1,152.
+* Exchange only the new internal signals after the message. No pair
+  still passed against the original instructions. Against their donors
+  542 and 570 pairs passed. Without the added hand's view of displacement
+  neither made a correct delayed click. This is evidence for the role
+  of those signals in this particular task.
+* Earlier speech and familiar all-eight results held. Motion skills
+  deteriorated. One C lost 37.76 points on routes. One G fell from
+  128 complete mixed visits to one. Both missed retention.
+
+**I got six forecasts wrong.** C missed D and passed B. G missed D
+and X, passed B and Q. Actual passes were F X B A for C and F B Q A
+for G. On a [second sample](round2/checks/JN/digest.txt) C missed X
+as well. In a new prohibition test it never pressed when told not to
+but moved 93 times. The GRUs pressed 14 times. Neither was reliable.
+
+Each added a pressure projection, learned selections over the message,
+sustained internal drives and motor cells to Z1R. The old areas were
+fixed. Same 6,300 lessons of 96 demonstrations. Pen pose, motion onset,
+speed and pressure were targets. Training emphasized the endpoint and
+penalized large changes to the old motor output. No label of intent,
+parser, click timer or independent controller. All inherited help is
+in [the design](round2/DESIGN.md). Synthetic pixels and a private
+application only. No operating-system input.
+
 ## CAQ • Did a little disturbance take over?
 
 [Full result](round2/results/CAQ/digest.txt) · [Prediction](round2/pass_marks_CAQ.txt)

@@ -1,0 +1,330 @@
+{
+  "D": {
+    "ack": 3456,
+    "ack_n": 3456,
+    "depth": 3,
+    "full": {
+      "ack": 384,
+      "both": 6,
+      "contact": 2,
+      "finished": 384,
+      "held": 6,
+      "internal": 12,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 384,
+      "still": 22,
+      "within_one": 4
+    },
+    "inputs": "3fae0d17dd98b2fad89b1a340bb73462",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0
+  },
+  "N": {
+    "ack": 10361,
+    "ack_n": 10368,
+    "depth": 9,
+    "full": {
+      "ack": 301,
+      "both": 6,
+      "contact": 2,
+      "finished": 384,
+      "held": 6,
+      "internal": 12,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 253,
+      "still": 37,
+      "within_one": 3
+    },
+    "inputs": "f65fa7cc7ba00f8279b3e2cff02072fe",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0
+  },
+  "S": {
+    "ack": 6910,
+    "ack_n": 6912,
+    "depth": 6,
+    "donor": {
+      "ack": 378,
+      "both": 5,
+      "contact": 3,
+      "finished": 384,
+      "held": 5,
+      "internal": 12,
+      "n": 384,
+      "original": {
+        "both": 0,
+        "contact": 3,
+        "finished": 384,
+        "held": 0,
+        "n": 384,
+        "pairs": 0,
+        "sentence": 2,
+        "still": 33,
+        "within_one": 0
+      },
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 373,
+      "still": 33,
+      "within_one": 3
+    },
+    "erase": {
+      "ack": 0,
+      "both": 0,
+      "contact": 8,
+      "finished": 384,
+      "held": 0,
+      "internal": 12,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 0,
+      "still": 84,
+      "within_one": 0
+    },
+    "full": {
+      "ack": 377,
+      "both": 7,
+      "contact": 3,
+      "finished": 384,
+      "held": 7,
+      "internal": 12,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 373,
+      "still": 33,
+      "within_one": 3
+    },
+    "inputs": "0c5273f6658166ae9dd195261f8c1047",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 2,
+    "t1": {
+      "ack": 0,
+      "both": 0,
+      "contact": 10,
+      "finished": 384,
+      "held": 0,
+      "internal": 1,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 1,
+      "still": 66,
+      "within_one": 0
+    },
+    "t3": {
+      "ack": 7,
+      "both": 2,
+      "contact": 5,
+      "finished": 384,
+      "held": 2,
+      "internal": 3,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 24,
+      "still": 49,
+      "within_one": 2
+    },
+    "t6": {
+      "ack": 349,
+      "both": 7,
+      "contact": 2,
+      "finished": 384,
+      "held": 7,
+      "internal": 6,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 351,
+      "still": 35,
+      "within_one": 2
+    },
+    "t9": {
+      "ack": 378,
+      "both": 7,
+      "contact": 3,
+      "finished": 384,
+      "held": 7,
+      "internal": 9,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 372,
+      "still": 33,
+      "within_one": 3
+    }
+  },
+  "U": {
+    "ack": 6912,
+    "ack_n": 6912,
+    "depth": 6,
+    "full": {
+      "ack": 380,
+      "both": 86,
+      "contact": 0,
+      "finished": 384,
+      "held": 86,
+      "internal": 12,
+      "n": 384,
+      "pairs": 43,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 378,
+      "still": 86,
+      "within_one": 86
+    },
+    "inputs": "6cb7666f080a4b7f5ba80b26fc5b19d3",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0
+  },
+  "W": {
+    "ack": 3020,
+    "ack_n": 3456,
+    "depth": 3,
+    "full": {
+      "ack": 168,
+      "both": 0,
+      "contact": 2,
+      "finished": 384,
+      "held": 0,
+      "internal": 12,
+      "n": 384,
+      "pairs": 0,
+      "q_ink": 0,
+      "q_motion": 0,
+      "sentence": 135,
+      "still": 78,
+      "within_one": 0
+    },
+    "inputs": "095d0db9480939ff1f773614a036f70f",
+    "n": 384,
+    "premature_ink": 0,
+    "premature_motion": 0
+  },
+  "ended": "2026-12-15 16:12:17 UTC",
+  "meta": {
+    "elapsed": 207.112,
+    "ended": "2026-12-15 15:44:32 UTC",
+    "milestones": [
+      {
+        "loss": 5.25071533,
+        "step": 300
+      },
+      {
+        "loss": 4.12301025,
+        "step": 600
+      },
+      {
+        "loss": 4.08509481,
+        "step": 900
+      },
+      {
+        "loss": 4.05427775,
+        "step": 1200
+      },
+      {
+        "loss": 4.05393433,
+        "step": 1500
+      },
+      {
+        "loss": 4.04480387,
+        "step": 1800
+      },
+      {
+        "loss": 4.04187174,
+        "step": 2100
+      },
+      {
+        "loss": 4.04690877,
+        "step": 2400
+      },
+      {
+        "loss": 4.03694458,
+        "step": 2700
+      },
+      {
+        "loss": 4.0323641,
+        "step": 3000
+      },
+      {
+        "loss": 4.03669434,
+        "step": 3300
+      },
+      {
+        "loss": 4.03449666,
+        "step": 3600
+      },
+      {
+        "loss": 4.02374756,
+        "step": 3900
+      },
+      {
+        "loss": 4.02866659,
+        "step": 4200
+      },
+      {
+        "loss": 4.02533081,
+        "step": 4500
+      },
+      {
+        "loss": 4.03267537,
+        "step": 4800
+      },
+      {
+        "loss": 4.02575114,
+        "step": 5100
+      },
+      {
+        "loss": 4.02344035,
+        "step": 5400
+      },
+      {
+        "loss": 4.0225175,
+        "step": 5700
+      },
+      {
+        "loss": 4.01041056,
+        "step": 6000
+      },
+      {
+        "loss": 4.01074341,
+        "step": 6300
+      }
+    ],
+    "model_hash": "176f1fe6b44f36b8bdec2d3915ecb2ceea4ec6cbacc7ce70ba5ae5b5978d11bc",
+    "model_parent": "f0afe1d3ecebbd63ee38bbf7ea4b68967abdd44e85c416c453ad79a11bb414ae",
+    "name": "G1",
+    "parent": "b381eab9326c0192300a8208",
+    "practice": "4a2dd5a5fa8c3ea21bb104c2",
+    "previous": "Z1R",
+    "started": "2026-12-15 15:41:04 UTC",
+    "state": 128124,
+    "total": 5126892,
+    "trainable": 137131,
+    "updates": 6300
+  },
+  "motion": 150,
+  "name": "G1",
+  "quiet": 20,
+  "salt": 831091,
+  "started": "2026-12-15 16:11:29 UTC"
+}

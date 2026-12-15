@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 16:45 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 16:46 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -63,6 +63,12 @@ differences between seeds. A good average can hide a bad run.
 
 ## What the other experiments add
 
+* **Point or click.** [J2](round2/results/J2/digest.txt) clicked
+  correctly on 556 of 576 familiar requests to the GRU's 575.
+  With a long wait those counts were 559 and 109. With new words
+  they pressed 25 and 51 times when asked to point only. Each
+  sometimes chose a wrong button in a private application. Both
+  lost earlier skills. No actions reached the operating system.
 * **Use a corrected name to choose a colour.** On [new names](round2/results/Z1R/fresh.txt)
   after two links, both families said the right colour all 1,152
   times. The circuit also reached it 1,036 times and the GRU 754.

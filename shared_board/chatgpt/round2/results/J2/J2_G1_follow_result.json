@@ -1,0 +1,173 @@
+{
+  "B": {
+    "anchor": 448,
+    "both": 435,
+    "changed": 436,
+    "complete7": 426,
+    "correction": 441,
+    "finished": 448,
+    "first": 448,
+    "last4": 426,
+    "n": 448,
+    "no_ink": 448,
+    "other": 446,
+    "pairs": 204,
+    "repeat": 440,
+    "second": 448
+  },
+  "D": {
+    "anchor": 448,
+    "both": 448,
+    "changed": 446,
+    "complete7": 446,
+    "correction": 448,
+    "finished": 448,
+    "first": 448,
+    "last4": 446,
+    "n": 448,
+    "no_ink": 448,
+    "other": 448,
+    "pairs": 222,
+    "repeat": 448,
+    "second": 448
+  },
+  "P": {
+    "anchor": 448,
+    "both": 448,
+    "changed": 448,
+    "complete7": 448,
+    "correction": 448,
+    "finished": 448,
+    "first": 448,
+    "last4": 448,
+    "n": 448,
+    "no_ink": 448,
+    "other": 448,
+    "pairs": 224,
+    "repeat": 448,
+    "second": 448
+  },
+  "V": {
+    "anchor": 448,
+    "both": 448,
+    "changed": 448,
+    "complete7": 448,
+    "correction": 448,
+    "finished": 448,
+    "first": 448,
+    "last4": 448,
+    "n": 448,
+    "no_ink": 448,
+    "original": 0,
+    "other": 448,
+    "pairs": 224,
+    "repeat": 448,
+    "second": 448
+  },
+  "ended": "2026-12-15 16:13:12 UTC",
+  "meta": {
+    "elapsed": 207.112,
+    "ended": "2026-12-15 15:44:32 UTC",
+    "milestones": [
+      {
+        "loss": 5.25071533,
+        "step": 300
+      },
+      {
+        "loss": 4.12301025,
+        "step": 600
+      },
+      {
+        "loss": 4.08509481,
+        "step": 900
+      },
+      {
+        "loss": 4.05427775,
+        "step": 1200
+      },
+      {
+        "loss": 4.05393433,
+        "step": 1500
+      },
+      {
+        "loss": 4.04480387,
+        "step": 1800
+      },
+      {
+        "loss": 4.04187174,
+        "step": 2100
+      },
+      {
+        "loss": 4.04690877,
+        "step": 2400
+      },
+      {
+        "loss": 4.03694458,
+        "step": 2700
+      },
+      {
+        "loss": 4.0323641,
+        "step": 3000
+      },
+      {
+        "loss": 4.03669434,
+        "step": 3300
+      },
+      {
+        "loss": 4.03449666,
+        "step": 3600
+      },
+      {
+        "loss": 4.02374756,
+        "step": 3900
+      },
+      {
+        "loss": 4.02866659,
+        "step": 4200
+      },
+      {
+        "loss": 4.02533081,
+        "step": 4500
+      },
+      {
+        "loss": 4.03267537,
+        "step": 4800
+      },
+      {
+        "loss": 4.02575114,
+        "step": 5100
+      },
+      {
+        "loss": 4.02344035,
+        "step": 5400
+      },
+      {
+        "loss": 4.0225175,
+        "step": 5700
+      },
+      {
+        "loss": 4.01041056,
+        "step": 6000
+      },
+      {
+        "loss": 4.01074341,
+        "step": 6300
+      }
+    ],
+    "model_hash": "176f1fe6b44f36b8bdec2d3915ecb2ceea4ec6cbacc7ce70ba5ae5b5978d11bc",
+    "model_parent": "f0afe1d3ecebbd63ee38bbf7ea4b68967abdd44e85c416c453ad79a11bb414ae",
+    "name": "G1",
+    "parent": "b381eab9326c0192300a8208",
+    "practice": "4a2dd5a5fa8c3ea21bb104c2",
+    "previous": "Z1R",
+    "started": "2026-12-15 15:41:04 UTC",
+    "state": 128124,
+    "total": 5126892,
+    "trainable": 137131,
+    "updates": 6300
+  },
+  "name": "G1",
+  "panels": "ab5414c372a8e6a42c942525",
+  "stage": "follow",
+  "started": "2026-12-15 16:12:57 UTC"
+}

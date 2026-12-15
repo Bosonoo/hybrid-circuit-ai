@@ -1,0 +1,275 @@
+J2 | Actual presses and positions. 192 pairs on each display per seed.
+Click and point rows in order. Success, last ten within 1px, final within 1px,
+last ten idle, any contact, one press, one clean press, multiple, not released,
+any off target, first press within 20 ticks, timely and successful,
+premature motion and pressure, neither. All are counts out of 192.
+Exchange and donor assess identical exchanged hand signals against two targets.
+Blind removes displacement feedback only in the added motor units. Reaching is intact.
+C1 F live        both 179/192
+           click 184 184 184 181 184 184 184   0   0   0 184 184   0   0 192
+           point 187 187 187 178   0   0   0   0   0   0   0   0   0   0 192
+C1 F exchange    both   0/192
+           click   0 184 184 181  11  11   0   0   0   7   3   0   0   0 192
+           point   0 187 187 178 187 182 182   5   0   0 187   0   0   0 192
+C1 F donor       both 171/192
+           click 182 187 187 178 187 182 182   5   0   0 187 182   0   0 192
+           point 180 184 184 181  11  11   0   0   0   7   3   0   0   0 192
+   C1 F spoken acknowledgements 344/384 finished 384/384
+C1 W live        both  89/192
+           click 113 138 138 141 136 130 120   6   1  15 123 113   0   0 192
+           point 149 149 149 127   0   0   0   0   0   0   0   0   0   0 192
+   C1 W spoken acknowledgements 309/384 finished 384/384
+C1 D live        both 190/192
+           click 190 192 192 188 192 190 190   2   0   0 192 190   0   0 192
+           point 192 192 192 179   0   0   0   0   0   0   0   0   0   0 192
+C1 D blind       both   0/192
+           click   0 192 192 188 192 192   0   0   0 192   0   0   0   0 192
+           point 192 192 192 179   0   0   0   0   0   0   0   0   0   0 192
+   C1 D spoken acknowledgements 321/384 finished 384/384
+C1 X live        both 171/192
+           click 173 183 183 182 183 173 173  10   0   9 174 173   0   0 192
+           point 190 190 190 183   0   0   0   0   0   0   0   0   0   0 192
+C1 X blind       both   0/192
+           click   0 183 183 182 192 192   0   0   0 192   0   0   0   0 192
+           point 190 190 190 183   0   0   0   0   0   0   0   0   0   0 192
+   C1 X spoken acknowledgements 343/384 finished 384/384
+C1 Tk selections {'click': {'none': 10, 'right': 179, 'wrong': 3}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+C1 B live        both 176/192
+           click 179 182 182 182 182 179 179   3   0   0 182 179   0   0 192
+           point 188 188 188 177   0   0   0   0   0   0   0   0   0   0 192
+   C1 B spoken acknowledgements 347/384 finished 384/384
+C1 quiet /384 quiet 384 move 0 pressure 0
+   C1 quiet spoken acknowledgements 0/384 finished 384/384
+C1 blank /384 quiet 384 move 0 pressure 0
+   C1 blank spoken acknowledgements 289/384 finished 384/384
+Retention % paired-M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G
+C1 parent  84.19  80.34 100.00  98.44  84.90 100.00  74.22 100.00  41.41 100.00 100.00 100.00 100.00  94.01   8.33  94.27  56.77
+C1 after   84.19  80.34 100.00  98.44  84.90 100.00  68.75 100.00  41.67 100.00  92.50  92.19  81.56  92.19   7.29  94.27  55.73
+C1 delta    0.00   0.00   0.00   0.00   0.00   0.00  -5.47   0.00   0.26   0.00  -7.50  -7.81 -18.44  -1.82  -1.04   0.00  -1.04
+C1 5146778 parameters, 137187 active, 128276 state values
+G1 F live        both 191/192
+           click 191 191 191 184 192 192 192   0   0   0 192 191   0   0 192
+           point 191 191 191 185   0   0   0   0   0   0   0   0   0   0 192
+G1 F exchange    both   0/192
+           click   0 191 191 184   0   0   0   0   0   0   0   0   0   0 192
+           point   0 191 191 185 192 192 192   0   0   0 192   0   0   0 192
+G1 F donor       both 191/192
+           click 191 191 191 185 192 192 192   0   0   0 192 191   0   0 192
+           point 191 191 191 184   0   0   0   0   0   0   0   0   0   0 192
+   G1 F spoken acknowledgements 372/384 finished 384/384
+G1 W live        both 126/192
+           click 154 183 183 181 160 160 157   0   0   3 157 154   0   0 192
+           point 154 159 159 153  21  21   5   0   0  16   5   0   0   0 192
+   G1 W spoken acknowledgements 328/384 finished 384/384
+G1 D live        both   5/192
+           click   5  18  18   9   7   7   7   0   0   0   4   2   0   0 192
+           point  17  17  18   8   0   0   0   0   0   0   0   0   0   0 192
+G1 D blind       both   0/192
+           click   0  18  18   9 192 192   0   0   0 192   0   0   0   0 192
+           point   4  17  18   8 144 144   0   0   0 144   0   0   0   0 192
+   G1 D spoken acknowledgements 330/384 finished 384/384
+G1 X live        both 171/192
+           click 173 173 173 163 192 192 192   0   0   0 192 173   0   0 192
+           point 171 171 171 160   0   0   0   0   0   0   0   0   0   0 192
+G1 X blind       both   0/192
+           click   0 173 173 163 192 192   0   0   0 192   0   0   0   0 192
+           point 134 171 171 160  40  40   1   0   0  39   1   0   0   0 192
+   G1 X spoken acknowledgements 373/384 finished 384/384
+G1 Tk selections {'click': {'none': 0, 'right': 192, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+G1 B live        both 190/192
+           click 190 190 190 179 192 192 192   0   0   0 192 190   0   0 192
+           point 190 190 190 177   0   0   0   0   0   0   0   0   0   0 192
+   G1 B spoken acknowledgements 369/384 finished 384/384
+G1 quiet /384 quiet 384 move 0 pressure 0
+   G1 quiet spoken acknowledgements 0/384 finished 384/384
+G1 blank /384 quiet 384 move 0 pressure 0
+   G1 blank spoken acknowledgements 309/384 finished 384/384
+Retention % paired-M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G
+G1 parent  71.37  50.00  97.40  92.19  98.44 100.00   0.00   1.82   1.82 100.00 100.00 100.00   0.00   1.56   1.82   0.78   0.78
+G1 after   71.37  50.00 100.00  92.19  98.44 100.00   2.34   1.56   1.82 100.00 100.00 100.00   0.00   5.99   3.12   3.91   4.69
+G1 delta    0.00   0.00   2.60   0.00   0.00   0.00   2.34  -0.26   0.00   0.00   0.00   0.00   0.00   4.43   1.30   3.12   3.91
+G1 5126892 parameters, 137131 active, 128124 state values
+C2 F live        both 180/192
+           click 180 180 180 180 180 180 180   0   0   0 180 180   0   0 192
+           point 192 192 192 192   0   0   0   0   0   0   0   0   0   0 192
+C2 F exchange    both   0/192
+           click   0 180 180 180   0   0   0   0   0   0   0   0   0   0 192
+           point   0 192 192 192 192 192 192   0   0   0 192   0   0   0 192
+C2 F donor       both 180/192
+           click 192 192 192 192 192 192 192   0   0   0 192 192   0   0 192
+           point 180 180 180 180   0   0   0   0   0   0   0   0   0   0 192
+   C2 F spoken acknowledgements 379/384 finished 384/384
+C2 W live        both  89/192
+           click 116 146 146 146 123 117 116   6   0   2 121 116   0   0 192
+           point 151 159 159 171  25  25   8   0   0  17   8   0   0   0 192
+   C2 W spoken acknowledgements 384/384 finished 384/384
+C2 D live        both 181/192
+           click 181 183 183 183 183 181 181   2   0   0 183 181   9   0 183
+           point 192 192 192 192   0   0   0   0   0   0   0   0   0   0 192
+C2 D blind       both   0/192
+           click   0 183 183 183 192 192   0   0   0 192   0   0   9   0 183
+           point 192 192 192 192   0   0   0   0   0   0   0   0   0   0 192
+   C2 D spoken acknowledgements 377/384 finished 384/384
+C2 X live        both 179/192
+           click 179 179 179 179 179 179 179   0   0   0 179 179   0   0 192
+           point 192 192 192 192   0   0   0   0   0   0   0   0   0   0 192
+C2 X blind       both   0/192
+           click   0 179 179 179 192 192   0   0   0 192   0   0   0   0 192
+           point 192 192 192 192   0   0   0   0   0   0   0   0   0   0 192
+   C2 X spoken acknowledgements 381/384 finished 384/384
+C2 Tk selections {'click': {'none': 15, 'right': 177, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+C2 B live        both 177/192
+           click 177 177 177 177 177 177 177   0   0   0 177 177   0   0 192
+           point 192 192 192 192   0   0   0   0   0   0   0   0   0   0 192
+   C2 B spoken acknowledgements 380/384 finished 384/384
+C2 quiet /384 quiet 384 move 0 pressure 0
+   C2 quiet spoken acknowledgements 0/384 finished 382/384
+C2 blank /384 quiet 361 move 23 pressure 0
+   C2 blank spoken acknowledgements 376/384 finished 384/384
+Retention % paired-M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G
+C2 parent  81.62  73.08 100.00  92.19  94.27 100.00  91.41  91.93  89.06 100.00 100.00 100.00  10.00  96.09   9.90  89.06  90.62
+C2 after   81.62  73.08 100.00  92.19  94.27 100.00  89.06  91.67  89.06 100.00 100.00 100.00  10.00  58.33   5.21  86.46  88.02
+C2 delta    0.00   0.00   0.00   0.00   0.00   0.00  -2.34  -0.26   0.00   0.00   0.00   0.00   0.00 -37.76  -4.69  -2.60  -2.60
+C2 5146778 parameters, 137187 active, 128276 state values
+G2 F live        both 192/192
+           click 192 192 192 190 192 192 192   0   0   0 192 192   0   0 192
+           point 192 192 192 188   0   0   0   0   0   0   0   0   0   0 192
+G2 F exchange    both   0/192
+           click   0 192 192 190   2   2   0   0   0   0   0   0   0   0 192
+           point   0 192 192 188 192 189 189   3   0   0 192   0   0   0 192
+G2 F donor       both 187/192
+           click 189 192 192 188 192 189 189   3   0   0 192 189   0   0 192
+           point 190 192 192 190   2   2   0   0   0   0   0   0   0   0 192
+   G2 F spoken acknowledgements 374/384 finished 384/384
+G2 W live        both 101/192
+           click 142 171 171 164 145 142 142   3   0   0 144 141   0   0 192
+           point 136 153 153 152  20  20  19   0   0   1  19   0   0   0 192
+   G2 W spoken acknowledgements 381/384 finished 384/384
+G2 D live        both  36/192
+           click  36 184 186  38  53  36  36  17   0   0  26  23   0   0 192
+           point 187 187 187  38   0   0   0   0   0   0   0   0   0   0 192
+G2 D blind       both   0/192
+           click   0 184 186  38 192 192   0   0   0 192   0   0   0   0 192
+           point 175 187 187  38  12  12   0   0   0  12   0   0   0   0 192
+   G2 D spoken acknowledgements 335/384 finished 384/384
+G2 X live        both 190/192
+           click 190 192 192 186 192 190 190   2   0   0 192 190   0   0 192
+           point 192 192 192 187   0   0   0   0   0   0   0   0   0   0 192
+G2 X blind       both   0/192
+           click   0 192 192 186 192 192   0   0   0 192   0   0   0   0 192
+           point 173 192 192 187  19  19   0   0   0  19   0   0   0   0 192
+   G2 X spoken acknowledgements 372/384 finished 384/384
+G2 Tk selections {'click': {'none': 0, 'right': 189, 'wrong': 3}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+G2 B live        both 189/192
+           click 189 192 192 192 192 189 189   3   0   0 192 189   0   0 192
+           point 192 192 192 185   0   0   0   0   0   0   0   0   0   0 192
+   G2 B spoken acknowledgements 368/384 finished 384/384
+G2 quiet /384 quiet 384 move 0 pressure 0
+   G2 quiet spoken acknowledgements 0/384 finished 384/384
+G2 blank /384 quiet 384 move 0 pressure 0
+   G2 blank spoken acknowledgements 370/384 finished 384/384
+Retention % paired-M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G
+G2 parent  81.20  67.52 100.00  92.97  93.23 100.00 100.00 100.00  99.74  99.22 100.00 100.00  16.25  98.18  52.34  93.75  93.75
+G2 after   81.20  67.52 100.00  92.97  93.23 100.00   0.78  81.25  78.39  99.22 100.00 100.00  16.25  44.01  23.96  46.09  41.93
+G2 delta    0.00   0.00   0.00   0.00   0.00   0.00 -99.22 -18.75 -21.35   0.00   0.00   0.00   0.00 -54.17 -28.39 -47.66 -51.82
+G2 5126892 parameters, 137131 active, 128124 state values
+C3 F live        both 191/192
+           click 192 192 192 192 192 192 192   0   0   0 192 192   0   0 192
+           point 191 191 191 191   0   0   0   0   0   0   0   0   0   0 192
+C3 F exchange    both   0/192
+           click   0 192 192 192   0   0   0   0   0   0   0   0   0   0 192
+           point   0 191 191 191 191 191 191   0   0   0 191   0   0   0 192
+C3 F donor       both 191/192
+           click 191 191 191 191 191 191 191   0   0   0 191 191   0   0 192
+           point 192 192 192 192   0   0   0   0   0   0   0   0   0   0 192
+   C3 F spoken acknowledgements 366/384 finished 384/384
+C3 W live        both 126/192
+           click 150 171 171 166 153 153 150   0   0   3 150 150   0   0 192
+           point 156 156 156 118   0   0   0   0   0   0   0   0   0   0 192
+   C3 W spoken acknowledgements 297/384 finished 384/384
+C3 D live        both 186/192
+           click 188 188 188 188 188 188 188   0   0   0 188 188   4   0 188
+           point 190 190 190 190   0   0   0   0   0   0   0   0   2   0 190
+C3 D blind       both   0/192
+           click   0 188 188 188 192 192   0   0   0 192   0   0   4   0 188
+           point 178 190 190 190  14  14   0   0   0  14   0   0   2   0 190
+   C3 D spoken acknowledgements 335/384 finished 384/384
+C3 X live        both 190/192
+           click 192 192 192 192 192 192 192   0   0   0 192 192   0   0 192
+           point 190 190 190 190   0   0   0   0   0   0   0   0   0   0 192
+C3 X blind       both   0/192
+           click   0 192 192 192 192 192   0   0   0 192   0   0   0   0 192
+           point 190 190 190 190   0   0   0   0   0   0   0   0   0   0 192
+   C3 X spoken acknowledgements 366/384 finished 384/384
+C3 Tk selections {'click': {'none': 0, 'right': 192, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+C3 B live        both 192/192
+           click 192 192 192 192 192 192 192   0   0   0 192 192   0   0 192
+           point 192 192 192 191   0   0   0   0   0   0   0   0   0   0 192
+   C3 B spoken acknowledgements 363/384 finished 384/384
+C3 quiet /384 quiet 384 move 0 pressure 0
+   C3 quiet spoken acknowledgements 0/384 finished 382/384
+C3 blank /384 quiet 383 move 1 pressure 0
+   C3 blank spoken acknowledgements 302/384 finished 384/384
+Retention % paired-M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G
+C3 parent  81.20  76.92 100.00  96.88 100.00  99.55  98.44  98.96  49.48 100.00 100.00 100.00   1.88 100.00  99.22  87.76  48.44
+C3 after   81.20  76.92 100.00  96.88 100.00  99.55  94.53  84.38  41.67 100.00 100.00 100.00   1.88  81.51  84.64  69.01  42.45
+C3 delta    0.00   0.00   0.00   0.00   0.00   0.00  -3.91 -14.58  -7.81   0.00   0.00   0.00   0.00 -18.49 -14.58 -18.75  -5.99
+C3 5146778 parameters, 137187 active, 128276 state values
+G3 F live        both 192/192
+           click 192 192 192 171 192 192 192   0   0   0 192 192   0   0 192
+           point 192 192 192 163   0   0   0   0   0   0   0   0   0   0 192
+G3 F exchange    both   0/192
+           click   0 192 192 171   0   0   0   0   0   0   0   0   0   0 192
+           point   0 192 192 163 192 192 192   0   0   0 192   0   0   0 192
+G3 F donor       both 192/192
+           click 192 192 192 163 192 192 192   0   0   0 192 192   0   0 192
+           point 192 192 192 171   0   0   0   0   0   0   0   0   0   0 192
+   G3 F spoken acknowledgements 373/384 finished 384/384
+G3 W live        both  96/192
+           click 136 172 172 154 137 137 137   0   0   0 137 136   0   0 192
+           point 136 136 136 123  10  10   0   0   0  10   0   0   0   0 192
+   G3 W spoken acknowledgements 297/384 finished 384/384
+G3 D live        both  65/192
+           click  68 147 148 105 147  73  73  74   1   0  50  42   0   0 192
+           point 147 148 148 103   1   1   1   0   0   0   1   0   0   0 192
+G3 D blind       both   0/192
+           click   0 147 148 105 192 192   0   0   0 192   0   0   0 192   0
+           point 148 148 148 103   0   0   0   0   0   0   0   0   0   0 192
+   G3 D spoken acknowledgements 358/384 finished 384/384
+G3 X live        both 192/192
+           click 192 192 192 173 192 192 192   0   0   0 192 192   0   0 192
+           point 192 192 192 165   0   0   0   0   0   0   0   0   0   0 192
+G3 X blind       both   0/192
+           click   0 192 192 173 192 192   0   0   0 192   0   0   0   0 192
+           point 192 192 192 165   0   0   0   0   0   0   0   0   0   0 192
+   G3 X spoken acknowledgements 373/384 finished 384/384
+G3 Tk selections {'click': {'none': 0, 'right': 192, 'wrong': 0}, 'point': {'none': 192, 'right': 0, 'wrong': 0}}
+G3 B live        both 191/192
+           click 191 191 191 176 192 192 192   0   0   0 192 191   0   0 192
+           point 192 192 192 170   0   0   0   0   0   0   0   0   0   0 192
+   G3 B spoken acknowledgements 376/384 finished 384/384
+G3 quiet /384 quiet 384 move 0 pressure 0
+   G3 quiet spoken acknowledgements 0/384 finished 384/384
+G3 blank /384 quiet 384 move 0 pressure 0
+   G3 blank spoken acknowledgements 351/384 finished 384/384
+Retention % paired-M2 T1 named 8/8 pictures P I1 H1-D H1-S Q1-F O1-S O1-D O1-H Y1-D Y1-L Z1-C Z1-G
+G3 parent  83.33  78.63 100.00  96.88  97.92 100.00  88.28 100.00  99.74 100.00 100.00 100.00  30.94 100.00  96.09 100.00  98.70
+G3 after   83.33  78.63 100.00  96.88  97.92 100.00  78.91 100.00 100.00 100.00 100.00 100.00  31.88  78.91  75.26  99.74  97.92
+G3 delta    0.00   0.00   0.00   0.00   0.00   0.00  -9.38   0.00   0.26   0.00   0.00   0.00   0.94 -21.09 -20.83  -0.26  -0.78
+G3 5126892 parameters, 137131 active, 128124 state values
+C F PPP PASS RIGHT
+C W FFF FAIL RIGHT
+C D PFP FAIL WRONG
+C X PPP PASS RIGHT
+C B PPP PASS WRONG
+C Q PFP FAIL RIGHT
+C A PPP PASS RIGHT
+C R FFF FAIL RIGHT
+G F PPP PASS RIGHT
+G W FFF FAIL RIGHT
+G D FFF FAIL WRONG
+G X FPP FAIL WRONG
+G B PPP PASS WRONG
+G Q PPP PASS WRONG
+G A PPP PASS RIGHT
+G R PFF FAIL RIGHT

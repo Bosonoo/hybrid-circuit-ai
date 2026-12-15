@@ -1,0 +1,337 @@
+{
+  "ended": "2026-12-15 16:22:56 UTC",
+  "exact_follow": {
+    "new pairing": {
+      "n": 234,
+      "same": 12
+    },
+    "new subject": {
+      "n": 207,
+      "same": 11
+    }
+  },
+  "fresh": {
+    "all8": 30,
+    "exact": 80.95703125,
+    "exact8": 30,
+    "held": 76.30208333333333,
+    "kept": 75.9765625,
+    "known": 75.91145833333333,
+    "literal": 80.72916666666667,
+    "made": 75.52083333333333,
+    "n": 128,
+    "newest": 75.78125,
+    "stale": 0.0,
+    "topic_pct": [
+      76.5625,
+      85.15625,
+      78.90625,
+      89.0625,
+      85.15625,
+      80.46875,
+      80.46875,
+      72.65625
+    ],
+    "unknown": 96.484375,
+    "used": 99.47916666666667
+  },
+  "meta": {
+    "elapsed": 203.627,
+    "ended": "2026-12-15 15:57:04 UTC",
+    "milestones": [
+      {
+        "loss": 5.30263184,
+        "step": 300
+      },
+      {
+        "loss": 3.96497152,
+        "step": 600
+      },
+      {
+        "loss": 3.92144897,
+        "step": 900
+      },
+      {
+        "loss": 3.91100057,
+        "step": 1200
+      },
+      {
+        "loss": 3.90424927,
+        "step": 1500
+      },
+      {
+        "loss": 3.89121623,
+        "step": 1800
+      },
+      {
+        "loss": 3.89206543,
+        "step": 2100
+      },
+      {
+        "loss": 3.89343465,
+        "step": 2400
+      },
+      {
+        "loss": 3.88235758,
+        "step": 2700
+      },
+      {
+        "loss": 3.88780721,
+        "step": 3000
+      },
+      {
+        "loss": 3.88183716,
+        "step": 3300
+      },
+      {
+        "loss": 3.88562215,
+        "step": 3600
+      },
+      {
+        "loss": 3.88585409,
+        "step": 3900
+      },
+      {
+        "loss": 3.88328084,
+        "step": 4200
+      },
+      {
+        "loss": 3.88124674,
+        "step": 4500
+      },
+      {
+        "loss": 3.87956502,
+        "step": 4800
+      },
+      {
+        "loss": 3.87427083,
+        "step": 5100
+      },
+      {
+        "loss": 3.88005819,
+        "step": 5400
+      },
+      {
+        "loss": 3.87693197,
+        "step": 5700
+      },
+      {
+        "loss": 3.88205037,
+        "step": 6000
+      },
+      {
+        "loss": 3.88291097,
+        "step": 6300
+      }
+    ],
+    "model_hash": "f4458e8a58a5b90a37d6ae4a5b78084499a46c78f01ae49423ecf92c6c3bb23b",
+    "model_parent": "3329a866cccdecf53cfe21dff6eff02ce99376a3bf1d5c0cfbe34bfc2d9a7ca2",
+    "name": "G3",
+    "parent": "0818d6bc05f274e0640814e0",
+    "practice": "918feb5aa14854e52ac2a35c",
+    "previous": "Z1R",
+    "started": "2026-12-15 15:53:40 UTC",
+    "state": 128124,
+    "total": 5126892,
+    "trainable": 137131,
+    "updates": 6300
+  },
+  "name": "G3",
+  "old_both": {
+    "all8": 90,
+    "exact": 95.1171875,
+    "exact8": 84,
+    "held": 94.01041666666667,
+    "kept": 96.2890625,
+    "known": 95.83333333333333,
+    "literal": 97.00520833333333,
+    "made": 97.65625,
+    "n": 128,
+    "newest": 94.921875,
+    "stale": 0.0,
+    "topic_pct": [
+      98.4375,
+      98.4375,
+      99.21875,
+      99.21875,
+      98.4375,
+      89.0625,
+      88.28125,
+      96.875
+    ],
+    "unknown": 96.484375,
+    "used": 99.609375
+  },
+  "short": {
+    "erase": {
+      "absent_n": 371,
+      "absent_score": 0.0,
+      "exact": 0.0,
+      "hits": 0,
+      "invented": null,
+      "literal": 0.0,
+      "n": 512,
+      "overlap_n": 141,
+      "overlap_score": 0.0,
+      "prior": null,
+      "score": 0.0,
+      "used": 0.0
+    },
+    "held0": {
+      "absent_n": 371,
+      "absent_score": 100.0,
+      "exact": 99.609375,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 141,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "held1": {
+      "absent_n": 360,
+      "absent_score": 100.0,
+      "exact": 99.0234375,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 152,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "held12": {
+      "absent_n": 375,
+      "absent_score": 100.0,
+      "exact": 98.6328125,
+      "hits": 507,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 137,
+      "overlap_score": 96.35036496350365,
+      "prior": null,
+      "score": 99.0234375,
+      "used": 99.0234375
+    },
+    "held2": {
+      "absent_n": 362,
+      "absent_score": 100.0,
+      "exact": 98.6328125,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 150,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "held6": {
+      "absent_n": 380,
+      "absent_score": 100.0,
+      "exact": 99.21875,
+      "hits": 510,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 132,
+      "overlap_score": 98.48484848484848,
+      "prior": null,
+      "score": 99.609375,
+      "used": 99.609375
+    },
+    "kept": {
+      "absent_n": 358,
+      "absent_score": 100.0,
+      "exact": 98.828125,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 154,
+      "overlap_score": 100.0,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made0": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made1": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "made2": {
+      "absent_n": 512,
+      "absent_score": 100.0,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": null,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "newest": {
+      "absent_n": 360,
+      "absent_score": 100.0,
+      "exact": 98.828125,
+      "hits": 512,
+      "invented": null,
+      "literal": 100.0,
+      "n": 512,
+      "overlap_n": 152,
+      "overlap_score": 100.0,
+      "prior": 0.0,
+      "score": 100.0,
+      "used": 100.0
+    },
+    "unknown": {
+      "absent_n": 0,
+      "absent_score": null,
+      "exact": 100.0,
+      "hits": 512,
+      "invented": 0.0,
+      "literal": null,
+      "n": 512,
+      "overlap_n": 0,
+      "overlap_score": null,
+      "prior": 0.0,
+      "score": 100.0,
+      "used": null
+    }
+  },
+  "stage": "memory",
+  "started": "2026-12-15 16:21:47 UTC"
+}

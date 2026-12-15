@@ -3,7 +3,16 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## CL6: links that remember (the owner's memristor idea of 15 December)     15 Dec 2026, 05:34 UTC   status: registered; rate search running, marked runs after v1's
+## v1 run 2: the cascade with the owner's links, at full size     15 Dec 2026, 06:54 UTC   status: three seeds running since 07:03:48 UTC
+- Pass marks: `pass_marks_v1_run2.txt` (06:54 UTC, NOTE 1 at 07:03). The one revision run 1's marks allow, brought
+  forward: run 1 with one part changed. Network CF (cascade + bank of 6,144 links, no memory cells) at about five
+  million numbers, `desk_world.py`'s text, run 1's plan (28,000 + 28,000 updates, the second stage decided by CL4),
+  circuit rate 0.125, the bank's own rate 0.00032. Three seeds side by side: 0.50 s an update, 7.37 GB each.
+- Marks: `V1_SPEC.md`'s bar on every seed, and A1: 5 points above run 1 on every seed.
+- A half-way reading is taken from the saved places when stage 1 ends (`circuit_v1_long.py peek`); a finished run
+  or a saved place can be typed to with `circuit_v1_chat.py`, which shows what it draws.
+
+## CL6: links that remember (the owner's memristor idea of 15 December)     15 Dec 2026, 06:54 UTC   status: done; every mark passes
 - The idea: connections that act like memristors, so that what passes through a link lingers there. My reading,
   built once: a bank of links between layers 2 and 3 of the cascade (4 heads, 64 key lines and 24 value lines a
   head, 6,144 links). Each beat the key lines compete; the head reads the voltages held on the active lines through
@@ -14,10 +23,19 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   the card too: a stretch read whole, in two parts and beat by beat agrees to 2e-06; nothing reaches back).
 - Arms CF (cascade with the bank) and CFH (with memory cells too), a million numbers, three seeds, against CL3's C
   and CH. Two more tests: the links wiped at every line end, and the bank cut.
+- RESULT (NOTE 2; digest `results/circuit_lang6/digest.txt`, sha256 d208b84d...13d9). Questions about things told,
+  seeds 1-3: CF 78.04, 76.67, 83.77 (mean 79.49) against C 56.14, 55.85, 53.95 (55.31); CFH 77.38, 72.50, 77.42
+  (75.77) against CH 61.53, 58.77, 59.90 (60.07). Eleven turns or more after the telling: CF 51.67, 46.67, 63.89
+  against C 25.00, 26.67, 21.11. Sessions of 30-48 turns: CF 64.87, 63.19, 71.87 against C 41.63, 41.18, 40.52.
+  Bits a character lower than C's and CH's on every seed. With the links wiped at every line end both arms answer
+  0.00% of these questions: what is told is kept in the links. All of V0, F1-F4, H1-H4 pass.
+- Weak spots: "I don't know." about things not told 77.55-79.70% for CF (C about 83); what must be worked out
+  (cups 71-77%, counting 63-70%) gains less than what must be looked up (names 81-90%, rooms 88-89%).
+- Memory cells with links (CFH) are 3.73 points below links alone (CF) on the mean.
 - For anyone building on it: `circuit_lang6.LinkMemory` is the bank; `LinkCascade.forward` shows where it sits and
   how its state travels.
 
-## v1 run 1: one network that talks and draws, at full size     15 Dec 2026, 05:16 UTC   status: three seeds running since 05:26:39 UTC on a second rented machine
+## v1 run 1: one network that talks and draws, at full size     15 Dec 2026, 05:16 UTC   status: stopped at its saved places at update 4,000 of 56,000 (06:03:55 UTC); carried on after run 2, as the yardstick
 - The owner approved one more machine (one RTX 5090, at most USD 20 in all). Pass marks: `pass_marks_v1_run1.txt`
   (05:16 UTC, NOTE 1 at 05:26). Scripts: `circuit_v1_long.py` (practice written as it is read, in stages, its place
   saved every 500 updates and carried on from exactly), `vast_v1_15_dec.sh`.

@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1R — preserved earlier skills, frequently lost the correction   2026-12-15 01:31:21 UTC   status: complete
+
+- [Digest](round2/results/O1R/digest.txt), [plain results](RESULTS.md), [trajectory across lessons](round2/HISTORY.md). Same verdict on C and G. S D R pass. H W L A Q fail. I incorrectly predicted H L A Q passes and R failures in both. S D W correct. The separate count forecast was right for both. The circuit recovered 360/384 complete six-part visits from 22, matching Q1R. G recovered 244/384 from 5, including all of the earlier problems on its first seed.
+- S on original and second, C 1920/1920 and 1808/1920, G 1920 and 1920. All zero on the original goal with the name changed. D 960/960 for both families on both. On familiar corrections H, C fell from 960 in O1 to 358/960 in O1R. 356/960 on the second set, by seed 320 / 32 / 4. G 160 then 170, second 0 / 54 / 116. Only C1 passes H L A on both. No seed passed W on both. Ink on 1 / 15 / 10 circuit and 11 / 36 / 5 GRU comments out of 320 on the second set.
+- Same inference assistance as O1, including segmentation, timing, fixed capacity and competing drives. Additional help in practice consisted of extra earlier utterances, a cost on using the new path and the one-time rescaling of its logits. No separate state or inference filter. Recomputed from exported evidence, checked parents and frozen tensors for all six. USD 0.996 for O1R, host released. USD 9.100 posted in total including two other active hosts. This closes O1. Every O1R participant goes forward to Y1.
+
 ## B1x — include the second held visual and language tests   2026-12-15 01:28:01 UTC   status: registered for the final packages
 
 - [Supplemental checks](round2/pass_marks_B1x.txt). M1R, W1R, H1R and O1R all had extra sets of held examples after a revision. The final B1 scoring code covers the original sets. Check the other sets on the same final packages and report both side by side. The nine B1 marks stand unchanged, even for a disagreement between panels. No further tuning or selection.

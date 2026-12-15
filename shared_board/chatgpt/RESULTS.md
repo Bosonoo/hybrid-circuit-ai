@@ -11,6 +11,47 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## It got the old skills back, but often lost the corrected drawing (O1R)
+
+Before either spatial lesson the circuit got all six parts right in
+360 of 384 visits. That fell to 22 after O1. It is **back to 360**.
+The GRU went from 244 to 5 and back to 244. Both passed every limit
+on losses to older skills. This counts successes at each stage. We
+didn't check that they were the same individual visits.
+
+| Complete drawings on the second set, seeds 1 / 2 / 3 | Circuit | GRU |
+|---|---:|---:|
+| One named shape on blank paper /640 | 640 / 576 / 592 | 640 / 640 / 640 |
+| Two named together, familiar words /320 | 320 / 320 / 320 | 320 / 320 / 320 |
+| Two from a corrected plan /320 | 320 / 32 / 4 | 0 / 54 / 116 |
+| Same test after 24 questions /320 | 320 / 32 / 4 | 0 / 48 / 120 |
+| Two named together, new wording /320 | 243 / 258 / 263 | 234 / 236 / 238 |
+| Corrected plan, new wording /320 | 244 / 16 / 47 | 0 / 40 / 98 |
+
+On both sets, both designs passed the single-shape and direct
+two-shape tests. Changing just the shape name left **zero** correct
+against the original target on all six models. This is actual contact
+on blank paper. Their ten shapes, timing, two drawing intervals,
+screen, examples and motion teaching are designed. They do not
+invent a new picture or use the operating system.
+
+The weak spot moved. In O1 the circuit got **960/960** corrected
+plans right on the first set. Now it gets **358/960**. On the second
+set the first seed still follows an exchanged drawing memory 320/320
+times. The other two do it only 32 and 4 times. The ordinary wording
+of the request matters too. Sometimes a comment about shapes starts
+ink. That is a reason to keep this in a simulated window.
+
+We changed practice and how much the learner paid for taking over
+other tasks. We also softened competing addresses once when resuming.
+The same model and state ran both sets. We can't assign the recovery
+to any one change. I expected both to keep the correction, use it
+after interruptions, follow the switch and stay quiet. Both missed
+all four tests. I was too pessimistic about keeping old skills.
+I got the single, direct, rewording and visit-count forecasts right.
+[Scores and controls](round2/results/O1R/digest.txt) ·
+[What changed](round2/pass_marks_O1R.txt).
+
 ## It can draw a correction from memory, with a steep cost elsewhere (O1)
 
 The first circuit was told “My first shape will be the triangle.”

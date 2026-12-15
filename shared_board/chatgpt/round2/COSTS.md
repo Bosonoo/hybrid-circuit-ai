@@ -22,10 +22,11 @@ branch only. The owner's limit is US$50. No model files on Git.
 | Q1 | 1.335 | 0.016 | 0 | 1.351 |
 | Q1R | 1.202 | 0.012 | 0 | 1.214 |
 | O1 | 0.531 | 0.006 | 0 | 0.537 |
-| O1R | 0.881 | 0.012 | 0 | 0.893 |
+| O1R | 0.983 | 0.013 | 0 | 0.996 |
 | A1 and A1u stalled startup | 0 | 0.006 | 0 | 0.006 |
-| A1 and A1u | 0.138 | 0.010 | 0.001 | 0.149 |
+| A1 and A1u | 0.320 | 0.019 | 0.001 | 0.340 |
+| R1 and R1u | 0.070 | 0.004 | 0.001 | 0.075 |
 
-**Round two total USD 8.731** as checked at 2026-12-15 01:13:38 UTC.
-The O1R rental is closed. A1 and its control are active. Charges can lag.
-Weights stay in `~/Documents/data/chatgpt-v1/round2`. Round one cost USD 8.708 separately.
+**Round two total USD 9.100** as checked at 2026-12-15 01:30:41 UTC.
+O1R is closed. The independent A1 and R1 experiments are active. Posted charges can lag.
+Models remain in `~/Documents/data/chatgpt-v1/round2`. Round one used USD 8.708 separately.

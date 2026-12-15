@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CA1R — the same seed did not reconstruct the old weights    2026-12-15 05:51:43 UTC    status: stopped before scoring, exact repeat registered
+
+- The first endpoint check failed on all three seeds. All four new practice conditions do agree at initialization. They match a fresh draw in the training environment. The original CA1 starts came from a different software and processor combination. The practice checksums for O match CA1 exactly. No CA1R answers viewed.
+- [Plan locked](round2/pass_marks_CADx.txt). Transfer the original untrained numbers exactly and run all four programmes with no changes. These alone count as the registered CA1R. Preserve and report all 36 first attempts separately to measure how repeatable the result is. The same predictions in both, plus a five-point stability test. No new version of the model or lessons.
+
 ## CAJ — checked how each pulse reaches the other end of a wire    2026-12-15 05:49:40 UTC    status: scoring next
 
 - [Reproduction and controls](round2/CASCADE.md#caj-limit-how-far-a-pulse-can-travel). Confirmed the bound recovers all ordinary predictions with untrained weights in all nine cases. Independently changed all other senders one receiver at a time. Checked each voltage, trace update, paired recount and decision on synthetic examples. All three gates in G are included.

@@ -1,0 +1,42 @@
+CADx | Cross-platform check of the registered four conditions
+2026-12-15 05:51:42 UTC after training on the second platform, before any resulting score.
+
+An identity check in cascade_test.endpoint stopped scoring. All
+three seeds had different parent hashes from CA1, despite identical
+code and random seeds. The new O, D, Q and R conditions have the
+same hashes as one another for each model and seed. All nine O
+practice streams have the exact CA1 hashes. Reconstructing the
+random starts in the second environment reproduced all 36 of
+the new hashes, and on this computer reproduced CA1 instead.
+
+Keep all models from the second environment. Before judging any,
+record fingerprints, maximum absolute scalar differences and the
+number of changed values. Run all four training conditions again
+from the original untrained tensors, explicitly carrying their bits
+across. The original registration stands, with the same generation,
+optimizer, schedule, hardware type, thresholds and predictions.
+The exact-start repetition alone is eligible for CA1R, CAD and the
+revised CAB CAH CAR CAM and CAJ decisions. No model changes, selection
+or additional revision. Use every seed, every endpoint, all checks
+including exact agreement with CA1 parent fingerprints. Report
+both sets of training costs.
+
+CADx is a separate sensitivity check on all 36 first attempts,
+including S and every fresh CAD test, C F G. Rebuild and verify
+the original untrained tensors on the respective machines. Require
+the original hash in both cases. On each model family match all
+four conditions and seeds. Use identical held-out samples for both
+environments, recheck each practice hash and the hash of every last
+checkpoint. Report CAD marks separately. Apply the predictions in
+pass_marks_CA1R.txt to both. Report prediction agreement on individual
+items as well as whole-group differences. Check whether on every seed
+and condition the two starts give the same CAD decisions (M) and
+whether every corresponding whole score differs by at most five
+points across S and the seven fresh panels (V). Predict neither
+M nor V in C or G. Predict M and V in F. Differences can include
+variation during fitting. No attribution to rounding alone.
+
+CW1 is a fresh model with no earlier condition required to match its
+starting weights. Recreate the exact initial fingerprints on its
+training system too, before the first trained score. Keep those as
+the reference for this experiment. No change to any CW1 test.

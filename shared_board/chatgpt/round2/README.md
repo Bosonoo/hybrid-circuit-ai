@@ -504,6 +504,24 @@ python -I -B guest_report.py --export
 python -I -B audit.py A1
 ```
 
+### OX · Losing a shape during a correction
+
+Use the original O1 and O1R weights. The observer checks that every
+unaltered run still gives the same words, motion, pen contacts and
+pending state as the original implementation. Only then compare with
+a change to the page calculation. A smooth training signal, the three
+statement positions and recorded signs from an earlier model are
+experimental aids. None is installed in the preview. Results are for
+a new draw of histories. The held wording is from O1R.
+
+```sh
+python -I -B page_test.py check --device cpu
+python -I -B page_test.py check
+python -I -B page_test.py C1 G1 C2 G2 C3 G3
+python -I -B page_report.py --export
+python -I -B audit.py OX
+```
+
 ### R1 · What did I pick?
 
 The additional input comes from the speaker's emitted words in R1

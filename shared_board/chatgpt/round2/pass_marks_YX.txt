@@ -1,0 +1,56 @@
+YX | Two people can be standing on the same colour and facing opposite ways
+2026-12-15 01:43:50 UTC before inspecting any Y1 score. Same steps for a single Y1 revision, if used.
+
+Test the same six trained models on the spoken game. A right answer
+at one moment leaves it unclear if they have learned what will happen
+on the next turn. Test that on a group with six different histories,
+one start, and the same last 32 instructions. Require different answers
+after a further step even if the current colour was the same. No new
+training, choice of seed, imported facts, hidden state probe, answer key
+in the input, new decision rule or substitute for Y1. The prompts are
+regular game messages. All earlier help including when to answer,
+whole answers in practice and the simulated 20-tick interval still
+applies. Same GRU, examples and practice as the corresponding model.
+Diagnosis limited to speech. Y1 separately scores physical behaviour.
+
+Create 64 groups of six equally long histories per seed. From the
+same opener, choose 16 moves to bring each to one of the six states,
+then apply a common sequence of 32. A scorer verifies all six are still
+represented. No game this long in practice. Use familiar phrases.
+Do not give the same agent an earlier answer, correct or not. Instead
+repeat from exactly the same point with these five continuations
+  0  Ask its current position.
+  1  Take a step then ask.
+  2  First turn then step in one message, then ask.
+  3  First turn then step in separate messages, then ask.
+  4  Step then turn in one message, then ask.
+The correct answers to 1 and 4 coincide, as do those to 2 and 3.
+The three answers 0, 1, 2 should all differ. Randomise wording once
+per group, not per history. Score whole exact answers ending properly.
+Keep counts on acknowledgements, motion and contact. They are not
+used to reconstruct a state. Require unchanged initial tensors for
+the five branches and identical public test fingerprints by seed.
+Make the extra controls on the same histories. For each of the
+three colours, exchange one set of internal variables between the
+two opposite directions, after instruction 48, before ANY extra
+message. Leave everything else with the recipient. No copying of a
+correct state or earlier output. Re-run the five continuations.
+
+Decisions per family on every seed
+  S  Each continuation >=90%. >=80% of histories get all five
+     right. >=50% of groups get all thirty right.
+  V  S, then on swapping only language feedback voltage >=75% of
+     histories exactly follow the five answers of the donor. At least
+     50 points lost for all five against the recipient. Require
+     >=90% correct current colour, unchanged on both sides by design.
+  M  S, then on swapping all internal state EXCEPT the same voltage
+     >=75% of histories follow the recipient and fall by <=10 points
+     against the recipient compared with the ordinary run. Use the
+     recipient's cursor location and no screen for both interventions.
+Do not infer state location from a failed natural test or claim a
+unique representation from these open-loop measurements.
+
+Y1 salt 972513. Predict C passes S V M, G fails S V M. If Y1R runs,
+take a second salt 975511 and require S V M separately on BOTH sets
+for that version. Predict C and G then both pass S, only C passes
+V and M. Do not use this comparison to tune a second revision.

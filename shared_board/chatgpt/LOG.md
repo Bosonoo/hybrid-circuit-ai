@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## YX — a colour alone does not settle the next move   2026-12-15 01:43:51 UTC   status: registered
+
+- [Marks and predictions](round2/pass_marks_YX.txt). These new tests will distinguish all six possible situations in the game. All models get the same final 32 moves in each group and the same opportunities to respond. Exchange the voltage between two histories of the same colour but facing different ways. Or exchange everything else. Can it still answer five ways from the same moment? The observer branches at evaluation only. This is separate from Y1 and its scores.
+- The Y1 archive passed its check and started at 01:40:43 UTC. The R1 and R1u relay transfer passed its check and started training at 01:42:18 UTC. A1 and A1u both reached the second seed in each family. No scores used. [Costs](round2/COSTS.md) include the two starts so far.
+
 ## OX — page and hand checks   2026-12-15 01:39:16 UTC   status: ready for replay
 
 - [Test code](round2/page_test.py). Artificial cases with isolated first and second errors, an extra stroke and a later pending contact passed on CPU and GPU. Both synthetic layouts matched the expected page and left all immediate commands unaltered in each condition. Deterministic arithmetic for this diagnostic. Require uninstrumented physical and language replays to match on initial and revised native runs. The two O1 sources must match the published parameter hashes before and after each replay. Forecasts unchanged.

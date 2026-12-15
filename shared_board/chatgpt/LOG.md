@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## A1 — a ceiling for spelling an answer chosen by an unfamiliar name   2026-12-15 00:18:14 UTC   status: registered
+
+- [Why there is a ceiling and how to try to break it](round2/pass_marks_A1.txt). Under specified conditions, the current speaker can spell at most two distinct new answers in four continuations of the same history. The letters do get in. They affect values but cannot always distinguish the addresses. Check this directly on all six Q1R models, under a new task about pairs of unfamiliar names, before fitting.
+- Separately learn a connection from literal signals into the existing address calculation. Compare with equal training and parameters on the same input with the new path restricted to dictionary information. No added state, extra reply mechanism or word labels. This is a separate study of the language bottleneck. It changes neither Q1R nor the committed O1 through B1 candidate sequence.
+
 ## O1 — six endpoints secured, machine released   2026-12-15 00:14:11 UTC   status: scoring locally
 
 - Last step at 00:12:39 UTC. For each arm and seed the two private files match the returned hashes and show update 8,400. Provider showed no matching rental at 00:13:21 UTC. Confirmed again afterwards. Moved verified duplicate staging archives and temporary connection files to the local Recycle Bin. [First invoice read](round2/COSTS.md) USD 0.503 for this run and USD 7.649 this round, subject to late billing.

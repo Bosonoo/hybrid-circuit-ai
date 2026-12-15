@@ -1,0 +1,105 @@
+A1 | Does the circuit know whose name it is spelling?
+2026-12-15 00:18:13 UTC after reading the Q1R architecture, before any generated example, fitting or measurement.
+
+A limitation I think I can prove for both of our present models.
+Take four people introduced in previous utterances with invented names
+for them and for their pets. Freeze the conversation. Ask about each in
+a separate continuation, changing only who the question names. Keep all
+of the name tokens unknown to the dictionary. Choose people and pets
+from disjoint alphabets for this test. Keep all names eight letters
+long to avoid a length hint. Each reply has to give that person's pet
+in the sentence "The pet is called ..." and terminate. Exclude every
+answer name from the fixed output dictionary.
+
+1. In the inherited listener the message and all attention weights are
+   functions of input dictionary codes and positions alone. See pulse.py
+   encode and consolidate.py hear. The four messages have identical
+   dictionary codes. Under the same history the key and write strength
+   of each spelling memory are identical across the four questions.
+2. Their current values do include the literal question. But the delta
+   rule acts independently on each letter and position. Putting a
+   different person's name into the question changes no evidence for
+   any letter in the disjoint pet alphabet. The contribution of the
+   slow weights is the same. Read after write does not remove this bound.
+3. For each of two spelling sources at most one distinct eight-letter
+   pet string can win all its positions over the other pet letters.
+   Ties use the same order. The rest of the model can change which
+   source is selected. There are only two. No other part changes its
+   offered string during a reply. The dictionary does not contain
+   the answer and print_words cannot join separate alphabetic tokens
+   into that eight-letter word.
+
+Thus at most two correct answers of four even with ideal choice of
+outputs and unlimited practice on this architecture. This bound is per
+group, not a statement that the model only stores two facts. It is
+specific to simultaneous alternatives and the prescribed vocabulary,
+alphabets and reply convention. With many other inputs the bound need
+not apply. Validate the premises against the actual tensors, including
+the output of the complete model. Precision matters. Report a violation
+rather than silently rounding a difference to zero.
+
+A1b. Run all six unaltered Q1R models, on 192 fresh groups per seed.
+Introduce four people and their pets in random order in ordinary text.
+Then change one pet. Vary the person on the final question. The four
+correct pets are distinct. Check every case. All exact answers and
+available spelling strings from the ordinary model, no hints. Include
+a fifth unmentioned person separately. Both matched families, same
+examples as in the forthcoming test. Expect both satisfy all assumptions
+and the two-of-four upper bound on every group, both miss the task.
+Stop the claimed proof on any breach. Record complete first examples.
+
+A1. On separate copies of the same six Q1R models, let literal letter
+signals also reach the two existing key projections. No extra persistent
+state, spelling source, reply network, vocabulary, parser or lookup.
+Learn how to weight token inputs and combine them with the usual voltage.
+Use a parallel control with the same parameter count and practice where
+the new projection sees the ordinary dictionary representation of each
+token only. All ordinary literal inputs including values, association,
+voice and movement remain. Keep the same timing, teacher forcing of reply
+words in practice only, and one event rule. Score one model at a time.
+Match total and trained parameters between C and GRU to 1%, as usual.
+New task supervision consists solely of complete replies, including
+"Okay." on statements and "I don't know." for an unknown. No address,
+selection, confidence, role, attention, join, write, read or spelling
+label. Keep Q1R's assistance and disclose earlier practice used in
+rehearsal. No effect on the locked O1 through B1 chain. No revision
+to L1, F1, Q1 or other grades. If revising A1, once at most, use another
+exam in addition to keeping this one.
+
+Practise with one to four people and interleaved ordinary utterances.
+All test people and pet names withheld. Preserve their capitalisation.
+Use the same utterance in each group except for the name of the person.
+The fifth question for an unknown is separate. Also replay the same
+questions in sequence from the state after the last statement, with no
+reset between them. The first comparison measures one decision, the
+second measures whether using the memory changes it. No earlier speech
+or state supplied to the model from outside. Lock exact data, intervention
+timing, training settings and test code before fitting.
+
+On each seed with fresh groups and balanced correction positions
+ D  192 groups of four as in A1b. >=90% correct finished replies,
+    >=70% of groups with all four answers correct, >=90% corrected,
+    stale <=5%, >=90% intact. Report the bound also on the trained
+    control and assert it for every group across both arms.
+ N  >=85% correct refusals on D, invented mentions <=5%.
+ W  Repeat D and N with held statement, correction and question forms.
+ V  Repeat D and N with ordinary shared alphabet on all names.
+ L  Repeat D and N at eight people, twice the practice maximum.
+ S  After D statements, ask about all four then the unknown, in
+    sequence. At least 65% perfect whole exchanges.
+ A  D plus at least 40 percentage points lost on D with only the new
+    literal current on the final question replaced by that from the
+    next person. At least 75% replies then follow the donor. No change
+    to the ordinary input, letter values or current state before it.
+    Repeat the intervention on the control and require exact identity.
+ R  Against Q1R, M2 paired and T1 each lose <=3 points. Familiar 8/8,
+    F1 P, twelve-turn familiar Q1 conversations lose <=5 each.
+    Keep other grades separate. No whole-companion readiness claim.
+
+I expect C and G with letter access to pass D S A, miss N W V L R.
+I expect both controls to satisfy the bound, pass R and miss every
+other task mark including N. If a new connection helps both, credit the
+information path rather than any special property of the charge cell.
+For a claim of advantage of one family require D S A, and >=10 points
+lead on both the W and L whole groups on every paired seed. No inference
+from pooled scores. Names, grammar and the generated trials are ours.

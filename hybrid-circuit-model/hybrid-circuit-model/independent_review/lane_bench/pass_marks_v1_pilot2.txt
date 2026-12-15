@@ -105,3 +105,18 @@ COST
 The machine costs USD 0.501 an hour. My estimate is 0.6 to 0.75 s an update with six side by side, so 60 to 75
 minutes and about USD 0.60. It starts when CL7's revision, which has the card now, has ended. The machine has been
 running since 05:01 UTC on 15 December; its ceiling is USD 20 in all, about 39 hours.
+
+NOTE 1 (3:13 am Sydney time on 16 December, 16:13 UTC on 15 December; no run of this pilot has started): THE OWNER
+CALLED RUN 2'S NETWORK V1, AND THIS PILOT IS V1.1'S FIRST STEP
+At 16:02 UTC the owner answered the question of 15:20 UTC: "lets call this v1". By rule 1 above nothing more was to
+be run on the wider world, so at 16:04:28 UTC I stopped my own job that was waiting to start this pilot when CL7's
+revision ended. Nothing of the pilot had run: there is no folder pilot2_w1 or pilot2_w2 on the machine.
+At 16:12 UTC the owner wrote: "just continue with v1.1 and trying to make it better". So v1 is run 2's network as
+it stands (pass_marks_v1_run2.txt, NOTE 4), and the work after it is v1.1. Closing the drawing gap is the first
+thing v1.1 has to do, and this pilot is the test already written for it. It goes ahead unchanged: the same six
+runs, the same marks, the same rule.
+One line of the rule changes with the owner's words. In rule 1 the full-size run on the wider world was to wait on
+his answer about v1. He has now given it, and has said to carry on. If W1 and W2 hold, that run is made as v1.1's
+first full-size run, without asking again, under its own pass marks and inside the second machine's ceiling of
+USD 20. Rules 2 to 5 stand as written.
+The job that waits for CL7's revision to end and then starts the six runs is set again now.

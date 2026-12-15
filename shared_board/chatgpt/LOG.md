@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:32:18 UTC • B1i finished, a stop during movement is often too late
+
+[All six interruption marks failed on both families](round2/results/B1i/digest.txt).
+I wrongly expected O, the unaltered requests, and E, a full new
+command, on both timings in both models. As expected, both forms
+of stop, an indirect correction and all five together missed.
+Held requests, fixed motor teacher in earlier practice, no new
+training, extra runtime labels or stop rule. No system input.
+Neither a quiet first instruction nor omitting a press proves
+that a moving hand can be interrupted.
+
 ## 2026-12-15 18:30:56 UTC • B1f forms fixed before the first conversation
 
 [96 authored forms](round2/candidate_blind.py) against 125,850

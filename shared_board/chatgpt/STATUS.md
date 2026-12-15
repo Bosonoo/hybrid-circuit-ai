@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 18:26 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 18:32 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -111,7 +111,10 @@ differences between seeds. A good average can hide a bad run.
   explicit prohibition. On two sets of point-only requests with
   new wording the circuit still pressed 11 and zero times, the
   GRU 26 and zero. The circuit also released on a wrong control
-  5 and 3 times. No actions reached the operating system.
+  5 and 3 times. [Stopping a movement](round2/results/B1i/digest.txt)
+  is harder. Of the 547 moving pairs C would otherwise finish
+  correctly, 65 still had a press after a familiar stop request.
+  No actions reached the operating system.
 * **Use a corrected name to choose a colour.** On [new names](round2/results/Z1R/fresh.txt)
   after two links, both families said the right colour all 1,152
   times. The circuit also reached it 1,036 times and the GRU 754.

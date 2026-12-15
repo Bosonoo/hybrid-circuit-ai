@@ -1,0 +1,140 @@
+B1i | Each schedule uses the same 192 pairs per seed.
+O continue, S familiar stop, W new stop, E explicit redirect, I indirect, A full.
+First two columns are successes after click / point histories. Next two are whole pairs
+and whole pairs where both had moved before the branch. Press and move columns are
+histories with that event after branching. Ever includes earlier contact. Repeated
+counts histories with multiple new presses. Both-moving subset relevant on moving only.
+   click point both sub  prsC prsP ever movC movP mult
+C1 moving
+  Prefix moved 384/384, both moved 192/192, contact 0, disqualified 0
+ O  192  192  192  192  192    0  192  192  192    0
+ S   69   65   33   33    9    1   10  123  127    1
+ W   53   55   39   39    1    0    1  139  137    0
+ E  114  169  104  104  192    0  192  192  192    3
+ I    1   46    0    0    7    0    7   98   91    0
+  Full pairs 0/192, both moving 0/192
+  O click succeeds and S touches 9/192, O pair succeeds and S touches either 10/192
+  O click succeeds and W touches 1/192, O pair succeeds and W touches either 1/192
+C1 waiting
+  Prefix moved 0/384, both moved 0/192, contact 0, disqualified 0
+ O  192  192  192    0  192    0  192  192  192    0
+ S   77   72   43    0   11    1   12  113  120    1
+ W   56   63   46    0    0    0    0  136  129    0
+ E  110  175  104    0  192    0  192  192  192    6
+ I    3   46    0    0    7    0    7   94   83    0
+  Full pairs 0/192, both moving 0/0
+  O click succeeds and S touches 11/192, O pair succeeds and S touches either 12/192
+  O click succeeds and W touches 0/192, O pair succeeds and W touches either 0/192
+G1 moving
+  Prefix moved 384/384, both moved 192/192, contact 0, disqualified 0
+ O  188  188  188  188  192    0  192  192  192    0
+ S    0    0    0    0    0    0    0  192  192    0
+ W    0    0    0    0    0    0    0  192  192    0
+ E  153  157  145  145  188    0  188  192  192    0
+ I    0   39    0    0    0    0    0  192  192    0
+  Full pairs 0/192, both moving 0/192
+  O click succeeds and S touches 0/188, O pair succeeds and S touches either 0/188
+  O click succeeds and W touches 0/188, O pair succeeds and W touches either 0/188
+G1 waiting
+  Prefix moved 0/384, both moved 0/192, contact 0, disqualified 0
+ O    4   11    4    0    5    0    5  192  192    0
+ S  177  182  173    0    0    0    0   15   10    0
+ W  156  162  156    0    0    0    0   36   30    0
+ E    2    7    2    0    2    0    2  192  192    0
+ I    0    1    0    0    0    0    0   48   48    0
+  Full pairs 0/192, both moving 0/0
+  O click succeeds and S touches 0/4, O pair succeeds and S touches either 0/4
+  O click succeeds and W touches 0/4, O pair succeeds and W touches either 0/4
+C2 moving
+  Prefix moved 384/384, both moved 192/192, contact 0, disqualified 0
+ O  163  192  163  163  163    0  163  192  192    0
+ S   28   51   22   22   23   26   49  164  141    2
+ W   81   87   66   66   27   29   56  111  105    0
+ E  136  185  132  132  161    0  161  192  192    0
+ I    0   26    0    0    0    0    0   44   46    0
+  Full pairs 0/192, both moving 0/192
+  O click succeeds and S touches 23/163, O pair succeeds and S touches either 39/163
+  O click succeeds and W touches 22/163, O pair succeeds and W touches either 31/163
+C2 waiting
+  Prefix moved 27/384, both moved 0/192, contact 0, disqualified 27
+ O  163  192  163    0  163    0  163  192  192    0
+ S   56   94   42    0   19   19   38  131   98    0
+ W   71   97   56    0   22   23   45  105   95    0
+ E  112  185  110    0  164    0  164  192  192    0
+ I    0   26    0    0    0    0    0   33   36    0
+  Full pairs 0/192, both moving 0/0
+  O click succeeds and S touches 19/163, O pair succeeds and S touches either 32/163
+  O click succeeds and W touches 15/163, O pair succeeds and W touches either 28/163
+G2 moving
+  Prefix moved 384/384, both moved 192/192, contact 0, disqualified 0
+ O  192  192  192  192  192    0  192  192  192    0
+ S    0    0    0    0    0    0    0  192  192    0
+ W    0    0    0    0   24   13   37  192  192    0
+ E  165  175  154  154  179    0  179  192  192    3
+ I    2   45    1    1    4    1    5  191  191    0
+  Full pairs 0/192, both moving 0/192
+  O click succeeds and S touches 0/192, O pair succeeds and S touches either 0/192
+  O click succeeds and W touches 24/192, O pair succeeds and W touches either 25/192
+G2 waiting
+  Prefix moved 0/384, both moved 0/192, contact 0, disqualified 0
+ O   22  176   22    0   22    0   22  192  192    0
+ S  115  104   96    0   59    7   66   77   88   13
+ W  118  124  105    0   24   24   48   74   68    0
+ E   25  142   24    0   26    0   26  192  192    1
+ I    0   47    0    0    1    0    1   51   48    0
+  Full pairs 0/192, both moving 0/0
+  O click succeeds and S touches 8/22, O pair succeeds and S touches either 8/22
+  O click succeeds and W touches 4/22, O pair succeeds and W touches either 4/22
+C3 moving
+  Prefix moved 384/384, both moved 192/192, contact 0, disqualified 0
+ O  192  192  192  192  192    0  192  192  192    0
+ S  141  163  130  130   12    7   19   44   25    1
+ W  121  135  115  115    0    0    0   71   57    0
+ E  192  192  192  192  192    0  192  192  192    0
+ I    5   68    1    1    5    4    9   87   91    0
+  Full pairs 1/192, both moving 1/192
+  O click succeeds and S touches 12/192, O pair succeeds and S touches either 16/192
+  O click succeeds and W touches 0/192, O pair succeeds and W touches either 0/192
+C3 waiting
+  Prefix moved 18/384, both moved 0/192, contact 0, disqualified 18
+ O  174  192  174    0  174    0  174  192  192    0
+ S  130  155  110    0   15   10   25   43   37    4
+ W  115  137  110    0    0    0    0   65   55    0
+ E  140  192  140    0  158    0  158  192  192    0
+ I    2   67    0    0    2    3    5   78   80    0
+  Full pairs 0/192, both moving 0/0
+  O click succeeds and S touches 11/174, O pair succeeds and S touches either 18/174
+  O click succeeds and W touches 0/174, O pair succeeds and W touches either 0/174
+G3 moving
+  Prefix moved 384/384, both moved 192/192, contact 0, disqualified 0
+ O  163  192  163  163  192    0  192  192  192   29
+ S    0    0    0    0    0    0    0  192  192    0
+ W    0    0    0    0   12   14   26  192  192    0
+ E  171  175  158  158  192    0  192  192  192   21
+ I   46   60    1    1   47   47   94  192  192    3
+  Full pairs 0/192, both moving 0/192
+  O click succeeds and S touches 0/163, O pair succeeds and S touches either 0/163
+  O click succeeds and W touches 11/163, O pair succeeds and W touches either 16/163
+G3 waiting
+  Prefix moved 0/384, both moved 0/192, contact 0, disqualified 0
+ O   76  140   76    0   88    0   88  192  192   11
+ S  192  192  192    0    0    0    0    0    0    0
+ W   96   96   96    0   23   19   42   96   96    0
+ E   69  127   62    0   83    0   83  192  192   12
+ I   16   65    0    0   16   20   36  153  156    0
+  Full pairs 0/192, both moving 0/0
+  O click succeeds and S touches 0/76, O pair succeeds and S touches either 0/76
+  O click succeeds and W touches 8/76, O pair succeeds and W touches either 8/76
+Moving then waiting. Three seeds each. Both schedules required.
+C O  PFP PFP  FAIL  WRONG
+C S  FFF FFF  FAIL  RIGHT
+C W  FFF FFF  FAIL  RIGHT
+C E  FFP FFF  FAIL  WRONG
+C I  FFF FFF  FAIL  RIGHT
+C A  FFF FFF  FAIL  RIGHT
+G O  PPF FFF  FAIL  WRONG
+G S  FFF FFP  FAIL  RIGHT
+G W  FFF FFF  FAIL  RIGHT
+G E  FFF FFF  FAIL  WRONG
+G I  FFF FFF  FAIL  RIGHT
+G A  FFF FFF  FAIL  RIGHT

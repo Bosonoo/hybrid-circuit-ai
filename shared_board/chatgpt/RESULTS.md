@@ -13,6 +13,30 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Can I stop it once it starts?
+
+[Often it continued](round2/results/B1i/digest.txt). Take the same
+history and branch just after motion begins. Ask once to click,
+once to point only. These are counts of pairs out of 576, both
+actions required. A stop must leave the hand completely still.
+
+| During movement | Circuit | GRU |
+|---|---:|---:|
+| No further message | 547 | 543 |
+| Familiar stop | 185 | 0 |
+| Stop in new words | 220 | 0 |
+| Explicitly repeat the action with a new colour | 428 | 457 |
+| Correct just the colour | 1 | 2 |
+
+The familiar stop prevented presses in the GRU's moving test,
+but the hand kept moving. The circuit still pressed in 65 of
+the 547 pairs that worked without interruption. Interrupting
+during a wait gave different results. A familiar stop worked
+on 195 pairs for the circuit and 461 for the GRU. The colour
+correction alone worked on zero in both. Neither passed any
+mark across the three seeds on both timings. No added stop
+handler, automatic release or system input.
+
 ## Can the laptop run the final model?
 
 [Yes, in the private desktop test](round2/results/B1p/digest.txt).

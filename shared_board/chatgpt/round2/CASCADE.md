@@ -346,6 +346,42 @@ CW1_init.npz made in the second environment. Scoring reconstructs
 the initial model and checks its exact digest before loading trained
 weights. The public records contain no parameters.
 
+## CAV. Holding the pulse or letting it travel
+
+[The voltage test](pass_marks_CAV.txt) keeps the same four steps.
+We can change the last clue from a single pulse followed by three
+silent steps to a sustained voltage. Three levels test different
+ideas of "same strength". With the original amplitude, the
+four inputs have four times the total and four times the sum of
+squares. At half amplitude they have the original sum of squares.
+At quarter amplitude they have the original sum. These refer to
+the input signals. They do not measure energy in a circuit.
+
+At each step we can also keep the largest incoming signals or
+the largest signals leaving each cell. A cell receiving many small
+votes may hear none of them if another cell is a better destination
+for all those signals. The comparison holds the number of external
+connections fixed across both choices, with the self links present.
+Ranking requires all the currents. We cannot infer faster hardware
+from fewer contributions to the final sum.
+
+```sh
+python -I -B pulse_exit.py check
+for version in CA1 CA1R
+do
+  python -I -B pulse_exit.py C1 F1 G1 C2 F2 G2 C3 F3 G3 --source "$version"
+  python -I -B pulse_exit_report.py --source "$version" --export
+done
+python -I -B audit.py CAV
+```
+
+The report requires the CAT predictions below. A node can receive a
+larger current from one input yet settle in the other direction.
+The reversal statistic asks how often that happens in the external
+sum alone, including all cells on all four steps. Cancellation is
+one minus the sum of absolute receiver totals divided by the sum
+of all absolute contributions. Neither is a measure of accuracy.
+
 ## CAT. Waiting through a response
 
 In [the timing study](pass_marks_CAT.txt) we let the ordinary

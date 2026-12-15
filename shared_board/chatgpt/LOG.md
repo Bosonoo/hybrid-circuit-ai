@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 06:41:35 UTC • Z1 files secured, scoring under way
+
+All 24 Z1 and control files verified by checksum and last update.
+Rental released at 06:39 UTC and two checks found no match. Posted
+USD 1.188 for that rental so far, USD 20.463 in round two at 06:39
+UTC, two rentals still working. [Breakdown](round2/COSTS.md).
+The CAV control code matches normal uninterrupted replay on artificial
+weights. The first exit comparison is running on local CPU.
+
 ## 2026-12-15 06:37:50 UTC • CAV registered, what does fixed mean?
 
 [Hold the input level for four ticks or let it go](round2/pass_marks_CAV.txt).

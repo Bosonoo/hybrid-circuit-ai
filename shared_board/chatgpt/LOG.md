@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## YC — a correct first step did not persist    2026-12-15 03:11:23 UTC   status: Y1 complete, Y1R pending
+
+- [Digest](round2/results/YC/digest.txt). At all 1,152 short prefixes C and G knew the current spot and the next one. C then kept the same colour after reversing but got the next colour on 825/1,152. Across all 16 answers C got 86, 245 and 4 of 384 whole short prefixes. On L, zero in each. Only G passed D. All Y1 forecasts correct. The two held tests failed on at least one seed for both families.
+- Full online blank-screen movement and reply generation. Same Y1 practice, hand-designed interfaces and earlier labels. No model changes or extra state. The observer branched only to measure alternatives. The Y1R predictions remain locked.
+
 ## R1R — write its own reply through the same plastic connections    2026-12-15 03:10:46 UTC   status: only revision registered
 
 - [Design and marks](round2/pass_marks_R1R.txt). Test whether the model can keep a choice across interruptions by writing its own spoken words into the same connections it uses for other facts. R1's direct reply-to-voltage path is absent. Same number of stored values and the same learned language and hand. No extra labels for source, address, choice, confidence or memory. Compare an otherwise identical model with no such access to its own reply.

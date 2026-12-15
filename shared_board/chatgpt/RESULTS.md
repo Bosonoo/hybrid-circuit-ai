@@ -13,6 +13,35 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## It knew the first step. Repeating the rule was hard. (YC)
+
+We started each player facing one of two ways at one of three spots.
+From that moment we tried eight short continuations. Each time we
+asked where the player was and, in a separate copy of the same
+situation, where one more step took it. The second answer exposes a
+wrong direction even when the first colour is right.
+
+On Y1 the circuit gave the right colour now and one step later at
+all **1,152** familiar starts. After one further turn it still got
+the current colour every time, but the next colour only 825 times.
+With “turn, then step” split across two requests it got both answers
+only 461 times. The GRU kept both answers right throughout the
+short familiar exercise.
+
+| Starting situations with all 16 answers right /1,152 | Circuit | GRU |
+|---|---:|---:|
+| Short, familiar | 335 | 1,152 |
+| Change the words of the actions | 122 | 935 |
+| First play 32 more moves | 0 | 770 |
+
+The short games can be familiar. The second and third rows test
+transfer. Only the GRU passed the short test across all seeds.
+All six forecasts were right. These were the same Y1 agents in
+the simulator, with time to move after every message and no added
+supervision. This locates a behavioural failure. It cannot tell us
+how the cells represent the game.
+[Every transition on every seed](round2/results/YC/digest.txt)
+
 ## It remembered a choice it made itself (R1)
 
 The model picked a colour. Later it heard the user's choice and a

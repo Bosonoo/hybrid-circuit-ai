@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:06:20 UTC • CPD code and exposure alignment checked
+
+Before the fitted answers, untrained cases passed the history and
+current reconstruction, temporary omissions and CPU and GPU
+checks. Artificial answers check each of the two required margins.
+[Forecast](round2/pass_marks_CPD.txt) unchanged. Starting the
+frozen CPX cases, with no intervention outside the marked tests.
+
 ## 2026-12-15 19:04:12 UTC • CPD registered before decomposing the actual wire histories
 
 In the simplified fast weight analogy an earlier input can come

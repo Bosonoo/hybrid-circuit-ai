@@ -1,0 +1,45 @@
+O1R | Use the drawing page without taking over the whole conversation
+2026-12-15 00:29:01 UTC after O1, before designing the revised lessons. Only O1 revision.
+
+O1 got two-shape requests right even under changes to the relative
+direction. It spent little time practising how to leave a complete
+prior task alone. Single requests in the exam used the definite article
+which had been seen on memory updates but not in the single examples.
+No individual phrase or outcome used to select examples for practice.
+
+Keep all six endpoints, every state variable and all their connections.
+Keep the old weights frozen, train only layout as before. Include a
+one-off reduction of the magnitudes of the page address weights and
+biases when resuming. That gives saturated competing addresses some
+gradient. Do this on every model. Train 12,000 more updates per seed.
+Every pupil gets the same new examples as its partner. Final update
+only. No revised speech, geometry, classifier, table or threshold.
+
+Make the pressure against using the competing drive remain effective
+when a voltage is already high. Use this penalty on every message,
+even ones requiring new drawings. Include extra unlabeled messages
+sampled from earlier practice. No target for an internal gate, address,
+role, read, write or word. The choice of the extra input distribution
+is designed to protect old skills. Report this explicitly. Use more
+training language for articles, positions and requests. No practice on
+any held combination even in a correction. Check for any contamination
+of the earlier reserved sentences and a fresh wording panel after the
+lesson is fixed. Preserve O1 help, answers, movement targets and timing.
+
+Run the same O1 grades and S D H W L A Q trials on original and fresh
+samples. Each mark has to pass on every seed on both samples. New
+sentences for S, WD, WH and comments. A new salt changes the starts,
+word choices and interruptions throughout. The original O1 held
+samples are repeats and the new ones are self-authored. Retention R
+is relative to Q1R before either layout lesson. Report the same 265
+and 234 M2 measures as O1. Show the change between O1 and its revision
+also. Unchanged thresholds and vetoes including the 3 and 5 point
+limits and the requirement for each shape individually. No change to
+any previous grade, no weaker substitute, no second revision. Y1 then
+uses all six O1R regardless of scores.
+
+Predict both families now pass S D H L A and Q. Both miss W and R.
+Expect at least 75% of all Q1R successes in the six-part I1 visit
+recovered in aggregate for each family. This last prediction is not
+a grade or a substitute for per-seed R. Count successes at each
+endpoint, not the identities of the individual successful histories.

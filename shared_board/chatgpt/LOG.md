@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1R — protect earlier behaviour while using the page   2026-12-15 00:29:01 UTC   status: registered
+
+- [One revision](round2/pass_marks_O1R.txt). Retain each O1 model. Add more kinds of requests and a cost that keeps discouraging overuse of the new drive on all inputs even when its old sigmoid saturated. Mix unlabelled practice utterances from the older tasks alongside the O1 lessons. Same old weights, movement program, page, clock and teacher. No change to an inference rule or exam threshold.
+- Compare retention against Q1R before any layout work. Use both O1 held inputs and fresh questions and histories. All six models go forward to Y1 even if the revision fails.
+
 ## O1 — the page can carry position through a correction   2026-12-15 00:28:10 UTC   status: complete
 
 - [All scores](round2/results/O1/digest.txt), [interpretation](RESULTS.md), [comparison](round2/HISTORY.md). Last measurement 00:26:38 UTC. Recounted from public files. Six terminations at step 8,400, same practice per pair, same old tensors by private identity check. Settled USD 0.537, cumulative USD 7.683.

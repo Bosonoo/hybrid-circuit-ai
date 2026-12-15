@@ -31,6 +31,7 @@ of every sentence.
 | [C O1](results/O1/digest.txt) | 203 · 186 · 184 | 188 · 171 · 177 | 17 · 16 · 11 | 125 · 118 · 126 | 67 · 84 · 110 | 109 · 199 · 102 |
 | [C O1R](results/O1R/digest.txt) | 203 · 186 · 184 | 188 · 171 · 177 | 17 · 16 · 11 | 125 · 118 · 126 | 120 · 110 · 109 | 223 · 224 · 223 |
 | [C Y1](results/Y1/digest.txt) | 202 · 183 · 186 | 183 · 175 · 175 | 15 · 18 · 13 | 126 · 117 · 128 | 116 · 108 · 118 | 224 · 224 · 223 |
+| [C Y1R](results/Y1R/digest.txt) | 197 · 186 · 186 | 187 · 169 · 179 | 15 · 18 · 10 | 108 · 107 · 117 | 108 · 95 · 110 | 224 · 224 · 223 |
 | [G I1](results/I1/digest.txt) | 167 · 189 · 195 | 128 · 163 · 187 | 9 · 13 · 11 | 124 · 128 · 128 | 126 · 122 · 111 | 174 · 217 · 194 |
 | [G I1R](results/I1R/digest.txt) | 164 · 186 · 195 | 129 · 159 · 191 | 9 · 11 · 11 | 126 · 125 · 128 | 127 · 121 · 117 | 218 · 221 · 220 |
 | [G H1](results/H1/digest.txt) | 164 · 185 · 195 | 129 · 159 · 191 | 9 · 11 · 11 | 126 · 125 · 128 | 127 · 121 · 117 | 93 · 106 · 134 |
@@ -40,6 +41,7 @@ of every sentence.
 | [G O1](results/O1/digest.txt) | 166 · 186 · 188 | 134 · 162 · 185 | 13 · 16 · 13 | 125 · 128 · 127 | 124 · 91 · 112 | 121 · 142 · 151 |
 | [G O1R](results/O1R/digest.txt) | 166 · 186 · 188 | 134 · 162 · 185 | 13 · 16 · 13 | 125 · 128 · 127 | 124 · 119 · 112 | 224 · 224 · 224 |
 | [G Y1](results/Y1/digest.txt) | 166 · 186 · 192 | 127 · 160 · 191 | 11 · 14 · 14 | 126 · 128 · 128 | 123 · 122 · 114 | 224 · 224 · 224 |
+| [G Y1R](results/Y1R/digest.txt) | 165 · 188 · 193 | 112 · 155 · 187 | 13 · 15 · 10 | 112 · 112 · 118 | 116 · 100 · 114 | 223 · 224 · 224 |
 
 ## Speaking, drawing and acting
 
@@ -59,6 +61,7 @@ after following three or six links with names absent from training.
 | [C O1](results/O1/digest.txt) | 384 · 384 · 384 | 163 · 186 · 190 | 0 · 21 · 1 |
 | [C O1R](results/O1R/digest.txt) | 384 · 384 · 384 | 163 · 186 · 190 | 108 · 128 · 124 |
 | [C Y1](results/Y1/digest.txt) | 384 · 384 · 384 | 161 · 185 · 188 | 107 · 121 · 127 |
+| [C Y1R](results/Y1R/digest.txt) | 384 · 384 · 384 | 153 · 163 · 191 | 104 · 112 · 125 |
 | [G I1](results/I1/digest.txt) | 384 · 382 · 384 | 181 · 192 · 192 | 0 · 0 · 1 |
 | [G I1R](results/I1R/digest.txt) | 384 · 384 · 384 | 192 · 192 · 192 | 0 · 128 · 123 |
 | [G H1](results/H1/digest.txt) | 306 · 384 · 384 | 190 · 187 · 192 | 0 · 80 · 119 |
@@ -68,6 +71,7 @@ after following three or six links with names absent from training.
 | [G O1](results/O1/digest.txt) | 384 · 384 · 384 | 181 · 192 · 179 | 0 · 1 · 4 |
 | [G O1R](results/O1R/digest.txt) | 384 · 384 · 384 | 181 · 192 · 179 | 0 · 127 · 117 |
 | [G Y1](results/Y1/digest.txt) | 384 · 371 · 384 | 179 · 192 · 184 | 0 · 128 · 127 |
+| [G Y1R](results/Y1R/digest.txt) | 380 · 384 · 384 | 191 · 171 · 188 | 0 · 128 · 111 |
 
 | Model | Three links /384 | Six links /384 |
 |---|---:|---:|
@@ -78,6 +82,7 @@ after following three or six links with names absent from training.
 | [C O1](results/O1/digest.txt) | 312 · 362 · 312 | 122 · 370 · 163 |
 | [C O1R](results/O1R/digest.txt) | 384 · 384 · 380 | 136 · 384 · 195 |
 | [C Y1](results/Y1/digest.txt) | 384 · 384 · 380 | 153 · 384 · 205 |
+| [C Y1R](results/Y1R/digest.txt) | 384 · 384 · 381 | 153 · 384 · 222 |
 | [G H1](results/H1/digest.txt) | 12 · 128 · 256 | 6 · 128 · 250 |
 | [G H1R](results/H1R/digest.txt) | 3 · 372 · 384 | 3 · 376 · 384 |
 | [G Q1](results/Q1/digest.txt) | 7 · 384 · 384 | 2 · 384 · 384 |
@@ -85,6 +90,7 @@ after following three or six links with names absent from training.
 | [G O1](results/O1/digest.txt) | 6 · 314 · 332 | 4 · 300 · 346 |
 | [G O1R](results/O1R/digest.txt) | 9 · 384 · 384 | 6 · 382 · 383 |
 | [G Y1](results/Y1/digest.txt) | 16 · 384 · 384 | 13 · 382 · 383 |
+| [G Y1R](results/Y1R/digest.txt) | 15 · 384 · 384 | 11 · 380 · 383 |
 
 ## A person, two pets and a choice of activity
 
@@ -101,11 +107,13 @@ effect of the signal alone.
 | [C O1](results/O1/digest.txt) | 247 · 338 · 254 | 5794 · 5958 · 5824 | 62 · 36 · 35 | 5270 · 5230 · 5024 |
 | [C O1R](results/O1R/digest.txt) | 512 · 512 · 512 | 6144 · 6144 · 6144 | 159 · 125 · 178 | 5667 · 5534 · 5649 |
 | [C Y1](results/Y1/digest.txt) | 508 · 512 · 512 | 6140 · 6144 · 6144 | 24 · 11 · 60 | 4894 · 4405 · 4941 |
+| [C Y1R](results/Y1R/digest.txt) | 508 · 512 · 512 | 6140 · 6144 · 6144 | 29 · 71 · 57 | 4598 · 4773 · 4743 |
 | [G Q1](results/Q1/digest.txt) | 330 · 476 · 452 | 5931 · 6108 · 6080 | 0 · 11 · 9 | 3531 · 3650 · 3808 |
 | [G Q1R](results/Q1R/digest.txt) | 512 · 512 · 512 | 6144 · 6144 · 6144 | 200 · 123 · 163 | 5722 · 5514 · 5484 |
 | [G O1](results/O1/digest.txt) | 352 · 355 · 204 | 5978 · 5968 · 5720 | 94 · 88 · 74 | 5373 · 5324 · 5169 |
 | [G O1R](results/O1R/digest.txt) | 512 · 496 · 512 | 6144 · 6128 · 6144 | 200 · 123 · 163 | 5722 · 5514 · 5484 |
 | [G Y1](results/Y1/digest.txt) | 512 · 508 · 512 | 6144 · 6140 · 6144 | 60 · 75 · 20 | 4792 · 4652 · 4453 |
+| [G Y1R](results/Y1R/digest.txt) | 512 · 504 · 512 | 6144 · 6136 · 6144 | 26 · 13 · 26 | 4538 · 4294 · 4560 |
 
 ## Placing two marks from words
 
@@ -120,9 +128,11 @@ intervening turns. All counts require complete drawings.
 | [C O1](results/O1/digest.txt) | 166 · 289 · 8 | 320 · 320 · 320 | 320 · 320 · 320 | 320 · 268 · 280 | 226 · 227 · 304 | 320 · 320 · 320 |
 | [C O1R](results/O1R/digest.txt) | 640 · 640 · 640 | 320 · 320 · 320 | 320 · 32 · 6 | 319 · 256 · 293 | 320 · 72 · 56 | 320 · 32 · 4 |
 | [C Y1](results/Y1/digest.txt) | 640 · 640 · 640 | 320 · 320 · 320 | 320 · 32 · 6 | 320 · 256 · 292 | 320 · 72 · 56 | 320 · 32 · 4 |
+| [C Y1R](results/Y1R/digest.txt) | 640 · 640 · 640 | 320 · 320 · 320 | 320 · 32 · 6 | 320 · 256 · 292 | 320 · 72 · 56 | 320 · 32 · 4 |
 | [G O1](results/O1/digest.txt) | 504 · 433 · 560 | 320 · 320 · 320 | 122 · 320 · 320 | 308 · 304 · 308 | 71 · 262 · 293 | 101 · 320 · 320 |
 | [G O1R](results/O1R/digest.txt) | 640 · 640 · 640 | 320 · 320 · 320 | 0 · 56 · 104 | 320 · 320 · 320 | 0 · 54 · 118 | 0 · 44 · 113 |
 | [G Y1](results/Y1/digest.txt) | 640 · 640 · 640 | 320 · 320 · 320 | 0 · 49 · 100 | 320 · 320 · 320 | 0 · 53 · 119 | 0 · 44 · 116 |
+| [G Y1R](results/Y1R/digest.txt) | 640 · 640 · 640 | 320 · 320 · 320 | 0 · 52 · 98 | 320 · 320 · 320 | 0 · 53 · 119 | 0 · 44 · 110 |
 
 ## Following a spoken route
 
@@ -133,4 +143,6 @@ history had eight actions. New also changes the wording.
 | Model | 8 /384 | 8 new /384 | 64 /384 | 256 /384 |
 |---|---:|---:|---:|---:|
 | [C Y1](results/Y1/digest.txt) | 0 · 2 · 0 | 0 · 1 · 0 | 0 · 0 · 0 | 0 · 0 · 0 |
+| [C Y1R](results/Y1R/digest.txt) | 366 · 371 · 384 | 150 · 212 · 67 | 37 · 38 · 383 | 10 · 22 · 383 |
 | [G Y1](results/Y1/digest.txt) | 15 · 307 · 384 | 16 · 186 · 218 | 27 · 30 · 365 | 15 · 21 · 294 |
+| [G Y1R](results/Y1R/digest.txt) | 7 · 377 · 384 | 16 · 329 · 239 | 6 · 223 · 381 | 6 · 105 · 374 |

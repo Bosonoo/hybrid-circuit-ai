@@ -1,0 +1,63 @@
+YX | Which way are we facing? Y1R
+S natural. V swap just the word voltage. M swap everything else in the model.
+Scores against recipient. Donor requires all five donor answers. Pairs /192.
+Intact groups /64 need all 30. Coherent counts five answers consistent with ANY of the six states.
+Prefix motion and ink /384 before test, acknowledgements /18816. Five branches in order per protocol.
+Branch movement and ink /1920 branches with at least one. Ack counts across all extra messages /3840.
+Name mode     0   1   2   3   4  full  donor  coherent  pairs  groups  motion  ink  ack
+Salt 972513
+C1 prefix motion ink ack 196 0 18815 ad3bdfb6587b0cc0c23b8e30ee1dc099
+C1   S     130  129  111  126  126    9   13   76    0    0    0    0 1920
+C1   V     127  127  119  124  132   11   13   77    0    0    0    0 1920
+C1   M     127  129  131  128  136   13   11   77    0    0    0    0 1920
+G1 prefix motion ink ack 0 0 18811 ad3bdfb6587b0cc0c23b8e30ee1dc099
+G1   S     384  384  384  384  384  384    0  384  192   64    0    0 1917
+G1   V     384    0    0    0    0    0  384  384    0    0    0    0 1917
+G1   M     384  384  384  384  384  384    0  384  192   64    0    0 1917
+C2 prefix motion ink ack 228 0 18815 c019cc8ad82b39cd564a77dc8b749a54
+C2   S     140  140  156  162  148   20   11   58    1    0   12    0 1918
+C2   V     125  147  123  132  143    6    9   41    0    0   12    0 1919
+C2   M     125  112  131  116  127    9    6   41    0    0   12    0 1919
+G2 prefix motion ink ack 368 0 18813 c019cc8ad82b39cd564a77dc8b749a54
+G2   S     276  271  266  260  270  203   28  305   56    4  105    0 1920
+G2   V     272  268  265  259  269  196   28  298   51    3  103    0 1920
+G2   M     272   67   62   72   61   28  196  298    1    0  103    0 1920
+C3 prefix motion ink ack 384 0 18816 12aa5b05d551b0b710cd7c7c1f8e2802
+C3   S     384  384  384  384  384  384    0  384  192   64  678    0 1920
+C3   V     384    0    0    0    0    0  384  384    0    0  679    0 1920
+C3   M     384  384  384  384  384  384    0  384  192   64  679    0 1920
+G3 prefix motion ink ack 114 0 18802 12aa5b05d551b0b710cd7c7c1f8e2802
+G3   S     384  383  383  384  384  383    0  383  191   63   44    0 1917
+G3   V     384    1    1    0    1    0  383  383    0    0   43    0 1915
+G3   M     384  383  383  384  383  383    0  383  191   63   43    0 1915
+Salt 975511
+C1 prefix motion ink ack 187 0 18816 9dd50209817a5f14c67326f39c62a4c2
+C1   S     122  126  125  127  123   13   15   86    0    0    0    0 1920
+C1   V     112  117  128  131  123   12   14   83    0    0    0    0 1920
+C1   M     112  127  143  139  116   14   12   83    0    0    0    0 1920
+G1 prefix motion ink ack 0 0 18816 9dd50209817a5f14c67326f39c62a4c2
+G1   S     384  384  384  384  384  384    0  384  192   64    0    0 1919
+G1   V     384    0    0    0    0    0  384  384    0    0    0    0 1919
+G1   M     384  384  384  384  384  384    0  384  192   64    0    0 1919
+C2 prefix motion ink ack 235 0 18815 46bc3b990bfef66d7333b070dacb5d18
+C2   S     162  161  171  165  175   19    3   47    2    0   24    0 1920
+C2   V     152  134  152  150  140   10   13   53    0    0   24    0 1920
+C2   M     152  136  117  121  129   13   10   53    1    0   24    0 1920
+G2 prefix motion ink ack 350 0 18815 46bc3b990bfef66d7333b070dacb5d18
+G2   S     274  258  262  263  256  192   41  318   52    1   69    0 1920
+G2   V     278  254  258  262  258  190   41  316   51    1   67    0 1920
+G2   M     278   74   62   67   69   41  190  316    2    0   68    0 1920
+C3 prefix motion ink ack 384 0 18816 6286c20fcdf6cf329e776f5d15439e71
+C3   S     384  384  384  384  384  384    0  384  192   64  640    0 1920
+C3   V     384    0    0    0    0    0  384  384    0    0  644    0 1920
+C3   M     384  384  384  384  384  384    0  384  192   64  644    0 1920
+G3 prefix motion ink ack 97 0 18799 6286c20fcdf6cf329e776f5d15439e71
+G3   S     384  384  384  384  384  384    0  384  192   64   10    0 1913
+G3   V     384    0    0    0    0    0  384  384    0    0    9    0 1910
+G3   M     384  384  384  384  384  384    0  384  192   64    9    0 1910
+C S FFP FAIL WRONG
+C V FFP FAIL WRONG
+C M FFP FAIL WRONG
+G S PFP FAIL WRONG
+G V PFP FAIL RIGHT
+G M PFP FAIL RIGHT

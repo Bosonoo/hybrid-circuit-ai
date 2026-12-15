@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 04:38 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 04:44 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -68,7 +68,12 @@ differences between seeds. A good average can hide a bad run.
   the right colour only 390 times in 1,152. The GRU got 1,141.
   [Five continuations](round2/results/YX/digest.txt) exposed that the
   circuit had no reliable grasp of location and direction together.
-  The revised feedback rule has separate tests.
+  [Revised feedback and practice](round2/results/Y1R/digest.txt)
+  brought correct speech AND pointing after eight familiar moves
+  from 2/1,152 to 1,121/1,152. After 256 moves the three circuit
+  runs got 10, 22 and 383 of 384. Even the last moved too early.
+  [Short continuations](round2/results/YC/second.txt) worked in
+  every run. Sustained reasoning is still unreliable.
 * **Drawing.** On [O1R](round2/results/O1R/digest.txt) the circuit
   could draw single named shapes and direct pairs on blank paper.
   [A corrected plan](round2/results/OX/digest.txt) kept the edited

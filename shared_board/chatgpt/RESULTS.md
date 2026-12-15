@@ -13,6 +13,52 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## A circuit can learn the short game, but the long one depends on the run (Y1R)
+
+Starting on a colour, the model hears a series of instructions to step,
+turn around, or wait. Ask it to say where it ended and point there.
+With familiar wording at eight actions the circuit went from **2 to
+1,121 correct on both out of 1,152**. A second draw gave 1,126. All
+three runs cleared the marks. The GRU got 768 and 762. It spoke almost
+perfectly but one run often pointed incorrectly.
+
+The word circuit now lets the instruction change how the previous
+state affects the next. This is a product of two learned signals.
+I also changed the practice. I cannot credit this whole gain to the
+product. Switching off just that connection at test cut the short
+circuit result from 1,126 to 89 on the second draw. Both designs got
+the same opportunity, feedback, vocabulary and earlier assistance.
+
+| Both words and pointing right, first draw | Circuit by seed /384 | GRU by seed /384 |
+|---|---|---|
+| 8 actions, familiar wording | 366, 371, 384 | 7, 377, 384 |
+| 8 actions, unfamiliar wording | 150, 212, 67 | 16, 329, 239 |
+| 64 actions | 37, 38, 383 | 6, 223, 381 |
+| 256 actions | 10, 22, 383 | 6, 105, 374 |
+
+The strongest circuit run repeated its long result on a fresh sample,
+384/384 at 256 actions. It also moved early in every one of those
+histories. No selecting that run as the answer. All three lost
+between 7.03 and 13.28 points on their earlier eight-fact conversations.
+Neither family preserved the earlier skills or met the quiet requirement.
+
+**Does it understand the moves?** From a short start, try eight
+continuations and ask where it is now and after another step. Both
+families got all 16 answers in every one of 1,152 starts. With 32
+more commands before those choices, the three circuit results were
+3, 13 and 384 out of 384. The GRU got 384, 241 and 384. Knowing how
+to make each move doesn't guarantee that repeated moves leave the
+model in the right place. On the separate five-way check after 48
+commands, neither model passed on all three seeds.
+
+[Main results and missed forecasts](round2/results/Y1R/digest.txt) ·
+[Five continuations](round2/results/YX/second.txt) ·
+[Sixteen answers](round2/results/YC/second.txt) ·
+[Earlier skills](round2/HISTORY.md). The changes add no external
+state or intermediate answer labels. The inherited tasks still use
+human-designed inputs, motor goals, timing and supervised practice.
+No further revision of this test.
+
 ## The letters in the question can now change which memory it reads (A1)
 
 Tell it four people's names and their pets. Correct one pet. Freeze

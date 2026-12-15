@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Y1R, YX and YC — learned the move, inconsistent over time    2026-12-15 04:45:14 UTC    status: complete
+
+- [Main result](round2/results/Y1R/digest.txt). C passes D only. G passes none. Missed forecasts for C were L A V M. Missed forecasts for G were D L V M. None reached the comparative margin. I expected both to clear the long game. The third pair did well there but the first two did not. Cutting the new connection cost C 1,037 of 1,152 short joint successes on fresh draws. M also required the long game. The training changed too, so the cut demonstrates use, not the source of the entire gain.
+- [YX second result](round2/results/YX/second.txt). Neither passes S V M. I was wrong on all three for C and S for G. No general claim about where direction is kept. [YC second result](round2/results/YC/second.txt). Both pass D, neither W or L. I was wrong about C at L. All three circuit seeds could do every move when tested from a short prefix. Two lost that capacity after another 32 commands. No Y1 tuning left.
+- All three published reports reproduced. The 16,800-step lineage, frozen parts and [skill table](round2/HISTORY.md) checked. [Practice, matched sizes and assistance](round2/pass_marks_Y1R.txt). No extra signal for game state, hidden steps, instructions or timing. Prior objectives and imposed turn boundaries remain. Z1b has begun on all six unselected final Y1R models.
+
 ## AX — matched trials ready    2026-12-15 04:41:58 UTC    status: ready to measure
 
 - [Generator](round2/guest_cross.py) and [scorer](round2/guest_cross_report.py). Salt 175219. Introductions, correction, question represented by I C Q. 1 selects a phrase from the existing reserved collection. The same replacement appears wherever that bit is 1, with the same familiar phrase for 0. Affirmed all single-bit differences, intact names and actual matched texts. The first seed hashes for all familiar and all unfamiliar start e4886102 and 58d98240. The grader identified each of three artificial dominant causes. CPU only. No changes to A1 weights, labels, world or procedure.

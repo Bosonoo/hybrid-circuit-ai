@@ -147,3 +147,20 @@ WHAT FOLLOWS, by the rules above
      pilot5_w5_cfb) as the card frees.
   2. The six networks are kept on the machine (circuit_v1_chat.py --set pilot3_w2 --arm CFB --seed 1).
 COST: 78 minutes of the second machine, USD 0.65, as estimated.
+
+NOTE 2 (5:50 am Sydney time on 16 December, 18:50 UTC on 15 December): THE LOOK AT THE SIX CFB NETWORKS
+circuit_v1_heldback_look.py on the second machine's processors, ended 18:49:52 UTC (/workspace/p3_look.txt there;
+results/circuit_v1/pilot3_w1/heldback_look.json and pilot3_w2/heldback_look.json). A look, not a mark; the same
+requests as the look at pilot 2's networks (pass_marks_v1_pilot2.txt, NOTE 4), whose counts are given beside.
+  Wider world, 16 held-back pictures x 3 seeds = 48 requests each way.
+    Named: 22 right (8, 9 and 5 by seed; CF 21). Of the 26 wrong, 21 are a practised picture with the size and
+    the direction asked for and another shape (CF: 19 of 27); 2 mix leg lengths, 2 are no picture, 1 has another
+    size.
+    From memory: 8 right (2, 2, 4; CF 4). 36 of the 40 wrong are a practised picture with another shape and
+    nothing else changed (CF: 27 of 44); 2 have another size (CF: 10).
+    The practised pictures beside them: 48 of 48 right when named, 44 of 48 from memory (CF: 47 and 33).
+  Old world, 8 held-back pictures x 3 seeds = 24 requests each way.
+    Named: 1 right; 19 a practised picture with another shape. From memory: none right; 20 with another shape.
+So CFB's memory keeps the size and the direction more surely than CF's (the wrong sizes from memory are nearly
+gone), and what is left wrong is one thing: the shape of a picture it never practised. The same as CF and as v1.
+Pilot 5's texts (pass_marks_v1_pilot5.txt) are aimed at that.

@@ -71,7 +71,14 @@ def report(export=False):
                            ("topic","B1","topic"),("extra","B1w","social"),("order","B1w","order")):
             r = common(export,tag,name,part)
             assert r["meta"]==meta and r["name"]==name
-            assert manifest["ended"]<=r["started"]<=r["ended"]
+            # eye_test records the finish of each panel, without
+            # duplicating the final timestamp at the top level.
+            if k in ("old","new"):
+                times = [manifest["ended"],r["started"]]
+                times += [r[p]["ended"] for p in ("official","fresh","blind","live")]
+                assert times==sorted(times)
+            else:
+                assert manifest["ended"]<=r["started"]<=r["ended"]
             tickets[name][k] = r
         for tag in ("B1","B1e"):
             trail = common(export,tag,name,"action","example")

@@ -1,0 +1,225 @@
+B1 | One model, no replacement across skills. Each triplet lists seeds 1, 2, 3.
+P pass, F fail. Every seed required. T counts naming a topic. See exact matches in observations.
+D requires both single shapes and complete pictures. U covers the daytime sequence.
+B1c additionally tests the whole evening and morning with a real local click.
+RIGHT or WRONG records a prior group forecast, never the quality of an answer.
+
+S  short facts and original talk retained
+   C        PPP  PASS  WRONG
+   G        PFP  FAIL  RIGHT
+L  original and new long conversations
+   C        FFF  FAIL  RIGHT
+   G        FFF  FAIL  RIGHT
+T  original follow-up topic
+   C        PPP  PASS  RIGHT
+   G        PPP  PASS  WRONG
+J  talk and hand retained, targeting and link controls
+   C        PFP  FAIL  RIGHT
+   G        FFF  FAIL  RIGHT
+P  point, stop and stay still
+   C        PPP  PASS  RIGHT
+   G        FFP  FAIL  WRONG
+E  V10 trace in both samples
+   C        PPP  PASS  RIGHT
+   G        FPF  FAIL  RIGHT
+D  single mark and 12 strokes
+   C        PPP  PASS  WRONG
+   G        PPP  PASS  WRONG
+N  two nights on all four panels
+   C        FPP  FAIL  RIGHT
+   G        FPF  FAIL  RIGHT
+U  six outcomes on both combined samples
+   C        FFF  FAIL  RIGHT
+   G        FFF  FAIL  RIGHT
+C passed 5 of 9 gates
+G passed 2 of 9 gates
+
+Components, paired tests and interventions. Prior R and earlier gains are not re-awarded.
+FT gives the two earlier follow-up sets. D1/D1R angle and direction remained failures.
+That older angle input is absent in this model. B1 never substitutes a drawing for that trial.
+
+FT
+C F1.P   PPP  PASS
+G F1.P   PPP  PASS
+C F1.B   PPP  PASS
+G F1.B   PFF  FAIL
+C F1.D   PPP  PASS
+G F1.D   PPP  PASS
+C F1.V   PPP  PASS
+G F1.V   PPP  PASS
+C F1R.P  PPP  PASS
+G F1R.P  PPP  PASS
+C F1R.B  PFP  FAIL
+G F1R.B  FFF  FAIL
+C F1R.D  PPP  PASS
+G F1R.D  PPP  PASS
+C F1R.V  PPP  PASS
+G F1R.V  PPP  PASS
+
+drawing
+C single PPP  PASS
+G single PPP  PASS
+C picture PPP  PASS
+G picture PPP  PASS
+
+trace
+C old    PPP  PASS
+G old    FPF  FAIL
+C new    PPP  PASS
+G new    FPF  FAIL
+
+carry
+C original FFF  FAIL
+G original FFF  FAIL
+C fresh  FFF  FAIL
+G fresh  FFF  FAIL
+
+package
+C P      PPP  PASS
+G P      PPP  PASS
+C S      PPP  PASS
+G S      PPP  PASS
+C T      PPP  PASS
+G T      PPP  PASS
+
+visit
+C C      PPP  PASS
+G C      FFF  FAIL
+C N      PPP  PASS
+G N      FPF  FAIL
+C U      PPP  PASS
+G U      FFF  FAIL
+
+TH
+C S      FFF  FAIL  RIGHT
+G S      FFF  FAIL  RIGHT
+C V      FFF  FAIL  RIGHT
+G V      FFF  FAIL  RIGHT
+C M      FFF  FAIL  RIGHT
+G M      FFF  FAIL  RIGHT
+
+Q1
+C F      PPP  PASS  RIGHT
+G F      PPP  PASS  RIGHT
+C B      FFF  FAIL  RIGHT
+G B      FFF  FAIL  RIGHT
+C L      PPP  PASS  RIGHT
+G L      PPP  PASS  RIGHT
+C A      PPP  PASS  RIGHT
+G A      PPP  PASS  RIGHT
+C C      FFF  FAIL  RIGHT
+G C      FFF  FAIL  RIGHT
+C Q      PPP  PASS  WRONG
+G Q      FFP  FAIL  RIGHT
+
+Q1R
+C F      PPP  PASS  RIGHT
+G F      PPP  PASS  RIGHT
+C B      FFF  FAIL  RIGHT
+G B      FFF  FAIL  RIGHT
+C L      PPP  PASS  RIGHT
+G L      PPP  PASS  RIGHT
+C A      PPP  PASS  RIGHT
+G A      PPP  PASS  RIGHT
+C C      FFF  FAIL  RIGHT
+G C      FFF  FAIL  RIGHT
+C Q      PPP  PASS  WRONG
+G Q      FFP  FAIL  RIGHT
+C X      FPF  FAIL  RIGHT
+G X      PPP  PASS  WRONG
+
+W1
+C D      PPP  PASS
+G D      PPP  PASS
+C C      PPP  PASS
+G C      PPP  PASS
+C N      PPP  PASS
+G N      FPF  FAIL
+C L      PPP  PASS
+G L      PPP  PASS
+C A      PPP  PASS
+G A      PPP  PASS
+C Q      PPP  PASS
+G Q      PPP  PASS
+
+H1
+C D      PPP  PASS
+G D      FPP  FAIL
+C W      FFF  FAIL
+G W      FFF  FAIL
+C S      FFF  FAIL
+G S      FPP  FAIL
+C N      FPF  FAIL
+G N      FFP  FAIL
+C T      FFF  FAIL
+G T      FPP  FAIL
+C A      FFF  FAIL
+G A      FPP  FAIL
+C U      PPP  PASS
+G U      PPP  PASS
+
+O1
+C S      PPP  PASS
+G S      PPP  PASS
+C D      PPP  PASS
+G D      PPP  PASS
+C H      PFF  FAIL
+G H      FFF  FAIL
+C W      PFF  FAIL
+G W      FFF  FAIL
+C L      PFF  FAIL
+G L      FFF  FAIL
+C A      PFF  FAIL
+G A      FFF  FAIL
+C Q      PPP  PASS
+G Q      PPP  PASS
+
+Y1
+C D      PPP  PASS
+G D      FPP  FAIL
+C W      FFF  FAIL
+G W      FFF  FAIL
+C L      FFP  FAIL
+G L      FFP  FAIL
+C X      FFP  FAIL
+G X      FFP  FAIL
+C Q      FFF  FAIL
+G Q      FFF  FAIL
+C A      FFF  FAIL
+G A      FFF  FAIL
+C V      FFF  FAIL
+G V      FFP  FAIL
+
+Z1
+C C      PFF  FAIL
+G C      FPP  FAIL
+C G      FPF  FAIL
+G G      FPP  FAIL
+C W      FFF  FAIL
+G W      FFF  FAIL
+C T      PPF  FAIL
+G T      FPP  FAIL
+C D      FPF  FAIL
+G D      FPP  FAIL
+C E      PPF  FAIL
+G E      FPP  FAIL
+C Q      PPP  PASS
+G Q      PPP  PASS
+C A      FFF  FAIL
+G A      FPP  FAIL
+
+J2
+C F      PPP  PASS
+G F      PPF  FAIL
+C W      FPF  FAIL
+G W      PPF  FAIL
+C D      PFP  FAIL
+G D      FFF  FAIL
+C X      FPP  FAIL
+G X      FPF  FAIL
+C B      PPP  PASS
+G B      PPF  FAIL
+C Q      FFP  FAIL
+G Q      PFP  FAIL
+C A      PPP  PASS
+G A      PPF  FAIL

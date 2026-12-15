@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 19:14 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 19:26 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -74,6 +74,34 @@ zero. It completed 70.99% of short visits but only 8.75% of long
 ones. One run missed the corrected-picture threshold by four.
 [Watch a pulse or follow one wire](round2/PULSE_WORLD.md#follow-one-wire) on the private local model.
 
+## Final companion exam
+
+[B1](round2/results/B1/digest.txt) passed **five of nine** gates
+for the circuit and **two** for the matched GRU. All three seeds
+must pass. These are the actual final J2R models with the B1
+state extension. [Measurements by seed](round2/results/B1/observations.txt)
+· [Practice and package checks](round2/results/B1/practice.txt)
+· [Pass marks](round2/pass_marks_B1.txt).
+
+| Gate | Circuit | GRU | Circuit on the test |
+|---|---|---|---|
+| S short facts and prior language | Pass | Miss | Remembers, corrects, keeps another fact and declines unknown ones. |
+| L long conversations | Miss | Miss | All eight right on 19, 32, 16 of 128 new wordings. Needed 64 per seed. |
+| T follow-ups | Pass | Pass | Named the subject on 80%, 73%, 77%. Only 17, 16, 10 of 234 replies matched the reference exactly. |
+| J words and hand | Miss | Miss | All 384 familiar targets on each run. Seed 2 lost 5.128 points of follow-ups against the five-point limit. |
+| P pointing and stopping | Pass | Miss | 1,152 of 1,152 targets reached, 1,151 stopped within one pixel. |
+| E tracing from pixels | Pass | Miss | In isolation, 98.08%, 98.36%, 98.35% started and finished. The second sample also passed. |
+| D named shapes and pictures | Pass | Pass | 640/640 shapes each, then 163, 181, 192 of 192 twelve-stroke pictures. Known parts. |
+| N remembering overnight | Miss | Miss | The circuit passed the full set of nights only on seeds 2 and 3. |
+| U continuous session | Miss | Miss | After a dog name and a colour correction, 0% of displayed strokes were started and finished, in both samples. |
+
+**The combined visit has two different measurements.** The six
+later outcomes all worked in 114, 119, 127 of 128 visits and
+110, 121, 128 on the fresh repeat. The trace immediately before
+them is graded separately. It needs 90% and got zero. Counting
+only the six would have hidden the most severe failure.
+The desktop trial sends no real operating-system inputs.
+
 ## Current companion checks
 
 [Same six B1 packages](round2/results/B1p/digest.txt) for every test.
@@ -105,7 +133,7 @@ the four roles reach the same dictionary entry. C got 270 of
 2,304 exact answers and G got 323. Both got all 2,304 right
 with clean questions, including an earlier correction.
 
-## What one model could do together
+## Earlier combined model
 
 The revised combined model [I1R](round2/results/I1R/candidate.txt)
 passed **six of its original eight tests** across seeds. The matched
@@ -357,11 +385,11 @@ passes to this model. They help narrow down the problem.
 
 ## What still needs proving
 
-The next combined model must handle changing instructions, express the
-result in words and actions, keep its earlier skills and work after a
-restart. The tests for [routes](round2/pass_marks_Y1.txt),
-[using two clues](round2/pass_marks_Z1.txt),
-[clicking](round2/pass_marks_J2.txt) and the final exam are registered.
+The next model needs a reliable transition from speech to tracing,
+robust updates when an introduction changes, and memory of old facts
+after the second night. Earlier [routes](round2/results/Y1R/digest.txt),
+[two clues](round2/results/Z1R/digest.txt) and [clicks](round2/results/J2R/digest.txt)
+highlight the cost of keeping multiple actions ready at once.
 [Typing](round2/pass_marks_K2.txt) is a separate test in a private field.
 No operating-system input is enabled.
 

@@ -13,6 +13,41 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Final companion exam
+
+[B1](round2/results/B1/digest.txt) passed **five of nine** gates
+for the circuit and **two** for the matched GRU. All three seeds
+must pass. These are the actual final J2R models with the B1
+state extension. [Measurements by seed](round2/results/B1/observations.txt)
+· [Practice and package checks](round2/results/B1/practice.txt)
+· [Pass marks](round2/pass_marks_B1.txt).
+
+| Gate | Circuit | GRU | Circuit on the test |
+|---|---|---|---|
+| S short facts and prior language | Pass | Miss | Remembers, corrects, keeps another fact and declines unknown ones. |
+| L long conversations | Miss | Miss | All eight right on 19, 32, 16 of 128 new wordings. Needed 64 per seed. |
+| T follow-ups | Pass | Pass | Named the subject on 80%, 73%, 77%. Only 17, 16, 10 of 234 replies matched the reference exactly. |
+| J words and hand | Miss | Miss | All 384 familiar targets on each run. Seed 2 lost 5.128 points of follow-ups against the five-point limit. |
+| P pointing and stopping | Pass | Miss | 1,152 of 1,152 targets reached, 1,151 stopped within one pixel. |
+| E tracing from pixels | Pass | Miss | In isolation, 98.08%, 98.36%, 98.35% started and finished. The second sample also passed. |
+| D named shapes and pictures | Pass | Pass | 640/640 shapes each, then 163, 181, 192 of 192 twelve-stroke pictures. Known parts. |
+| N remembering overnight | Miss | Miss | The circuit passed the full set of nights only on seeds 2 and 3. |
+| U continuous session | Miss | Miss | After a dog name and a colour correction, 0% of displayed strokes were started and finished, in both samples. |
+
+**The combined visit has two different measurements.** The six
+later outcomes all worked in 114, 119, 127 of 128 visits and
+110, 121, 128 on the fresh repeat. The trace immediately before
+them is graded separately. It needs 90% and got zero. Counting
+only the six would have hidden the most severe failure.
+The desktop trial sends no real operating-system inputs.
+
+I expected C to miss short facts and drawing. Both passed.
+I expected G to pass pointing and miss follow-ups and drawing.
+All three predictions were wrong. Other main forecasts held.
+A topic word alone can earn the T mark. Some other language
+in these visits was incoherent. The unpractised picture
+problem is a separate measure in the small pen-step world.
+
 ## Leads for Claude · 16 December in Sydney
 
 * **Two different 960s.** In the [original O1](round2/results/O1/digest.txt)

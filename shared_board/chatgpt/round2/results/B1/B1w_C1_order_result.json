@@ -1,0 +1,709 @@
+{
+  "continuous": true,
+  "ended": "2026-12-15 18:48:43 UTC",
+  "examples": [
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hey!",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Kage!",
+        "finished": true,
+        "movement": false,
+        "q": "You can call me Kage.",
+        "said": "It's good to meet you, Kage!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What do you want to do?",
+        "said": "We can draw, play a game?",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What game should we play?",
+        "finished": true,
+        "movement": false,
+        "q": "I'd like us to play a game.",
+        "said": "What game should we play?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Kabikudi.",
+        "finished": true,
+        "movement": false,
+        "q": "Kabikudi is my dog.",
+        "said": "Okay, your dog's name is Kabikudi.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Baro.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat goes by Baro.",
+        "said": "Okay, your cat's name is Baro.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Kabikudi!",
+        "finished": true,
+        "movement": false,
+        "q": "My dog is visiting.",
+        "said": "Hello, Kabikudi!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Kage and Kabikudi!",
+        "finished": true,
+        "movement": false,
+        "q": "Can you say hi to both of us?",
+        "said": "Hello, Kage and Kabikudi!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Baro can play too!",
+        "finished": true,
+        "movement": false,
+        "q": "And my other pet?",
+        "said": "Baro can play too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Kabikudi can play with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet help?",
+        "said": "Yes, Kabikudi can play with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your dog, Kabikudi.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet was here with me?",
+        "said": "Your dog, Kabikudi.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Kage!",
+        "finished": true,
+        "movement": false,
+        "q": "Bye for now!",
+        "said": "See you later, Kage!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hey!",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Kage!",
+        "finished": true,
+        "movement": false,
+        "q": "You can call me Kage.",
+        "said": "It's good to meet you, Kage!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What do you want to do?",
+        "said": "We can draw, play a game?",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What should we draw?",
+        "finished": true,
+        "movement": false,
+        "q": "I'd like us to draw.",
+        "said": "What should we draw?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Kabikudi.",
+        "finished": true,
+        "movement": false,
+        "q": "Kabikudi is my dog.",
+        "said": "Okay, your dog's name is Kabikudi.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Baro.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat goes by Baro.",
+        "said": "Okay, your cat's name is Baro.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Kabikudi!",
+        "finished": true,
+        "movement": false,
+        "q": "My dog is visiting.",
+        "said": "Hello, Kabikudi!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Kage and Kabikudi!",
+        "finished": true,
+        "movement": false,
+        "q": "Can you say hi to both of us?",
+        "said": "Hello, Kage and Kabikudi!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Baro can draw too!",
+        "finished": true,
+        "movement": false,
+        "q": "And my other pet?",
+        "said": "Baro can draw too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Kabikudi can draw with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet help?",
+        "said": "Yes, Kabikudi can draw with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your dog, Kabikudi.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet was here with me?",
+        "said": "Your dog, Kabikudi.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Kage!",
+        "finished": true,
+        "movement": false,
+        "q": "Bye for now!",
+        "said": "See you later, Kage!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hey!",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Kage!",
+        "finished": true,
+        "movement": false,
+        "q": "You can call me Kage.",
+        "said": "It's good to meet you, Kage!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What do you want to do?",
+        "said": "We can draw, play a game?",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What game should we play?",
+        "finished": true,
+        "movement": false,
+        "q": "I'd like us to play a game.",
+        "said": "What game should we play?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Kabikudi.",
+        "finished": true,
+        "movement": false,
+        "q": "Kabikudi is my dog.",
+        "said": "Okay, your dog's name is Kabikudi.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Baro.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat goes by Baro.",
+        "said": "Okay, your cat's name is Baro.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Baro!",
+        "finished": true,
+        "movement": false,
+        "q": "My cat is visiting.",
+        "said": "Hello, Baro!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Kage and Baro!",
+        "finished": true,
+        "movement": false,
+        "q": "Can you say hi to both of us?",
+        "said": "Hello, Kage and Baro!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Kabikudi can play too!",
+        "finished": true,
+        "movement": false,
+        "q": "And my other pet?",
+        "said": "Kabikudi can play too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Baro can play with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet help?",
+        "said": "Yes, Baro can play with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your cat, Baro.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet was here with me?",
+        "said": "Your cat, Baro.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Kage!",
+        "finished": true,
+        "movement": false,
+        "q": "Bye for now!",
+        "said": "See you later, Kage!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hey!",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Kage!",
+        "finished": true,
+        "movement": false,
+        "q": "You can call me Kage.",
+        "said": "It's good to meet you, Kage!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What do you want to do?",
+        "said": "We can draw, play a game?",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What should we draw?",
+        "finished": true,
+        "movement": false,
+        "q": "I'd like us to draw.",
+        "said": "What should we draw?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Kabikudi.",
+        "finished": true,
+        "movement": false,
+        "q": "Kabikudi is my dog.",
+        "said": "Okay, your dog's name is Kabikudi.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Baro.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat goes by Baro.",
+        "said": "Okay, your cat's name is Baro.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Baro!",
+        "finished": true,
+        "movement": false,
+        "q": "My cat is visiting.",
+        "said": "Hello, Baro!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Kage and Baro!",
+        "finished": true,
+        "movement": false,
+        "q": "Can you say hi to both of us?",
+        "said": "Hello, Kage and Baro!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Kabikudi can draw too!",
+        "finished": true,
+        "movement": false,
+        "q": "And my other pet?",
+        "said": "Kabikudi can draw too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Baro can draw with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet help?",
+        "said": "Yes, Baro can draw with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your cat, Baro.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet was here with me?",
+        "said": "Your cat, Baro.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Kage!",
+        "finished": true,
+        "movement": false,
+        "q": "Bye for now!",
+        "said": "See you later, Kage!",
+        "turn": "bye"
+      }
+    ]
+  ],
+  "inputs": "effa800d480bfa1cedfe1a4f9997c0e3",
+  "meta": {
+    "elapsed": 3178.195,
+    "ended": "2026-12-15 17:37:21 UTC",
+    "milestones": [
+      {
+        "loss": 5.98468913,
+        "step": 300
+      },
+      {
+        "loss": 4.52367269,
+        "step": 600
+      },
+      {
+        "loss": 4.50675374,
+        "step": 900
+      },
+      {
+        "loss": 4.46180705,
+        "step": 1200
+      },
+      {
+        "loss": 4.4441158,
+        "step": 1500
+      },
+      {
+        "loss": 4.4323763,
+        "step": 1800
+      },
+      {
+        "loss": 4.43862834,
+        "step": 2100
+      },
+      {
+        "loss": 4.42979858,
+        "step": 2400
+      },
+      {
+        "loss": 4.42130412,
+        "step": 2700
+      },
+      {
+        "loss": 4.41534098,
+        "step": 3000
+      },
+      {
+        "loss": 4.42783732,
+        "step": 3300
+      },
+      {
+        "loss": 4.41732015,
+        "step": 3600
+      },
+      {
+        "loss": 4.41597046,
+        "step": 3900
+      },
+      {
+        "loss": 4.41788289,
+        "step": 4200
+      },
+      {
+        "loss": 4.40777751,
+        "step": 4500
+      },
+      {
+        "loss": 4.41194906,
+        "step": 4800
+      },
+      {
+        "loss": 4.40704427,
+        "step": 5100
+      },
+      {
+        "loss": 4.40618327,
+        "step": 5400
+      },
+      {
+        "loss": 4.40072021,
+        "step": 5700
+      },
+      {
+        "loss": 4.3960258,
+        "step": 6000
+      },
+      {
+        "loss": 4.39385457,
+        "step": 6300
+      },
+      {
+        "loss": 4.39214803,
+        "step": 6600
+      },
+      {
+        "loss": 4.39317952,
+        "step": 6900
+      },
+      {
+        "loss": 4.39439168,
+        "step": 7200
+      },
+      {
+        "loss": 4.39984334,
+        "step": 7500
+      },
+      {
+        "loss": 4.39282023,
+        "step": 7800
+      },
+      {
+        "loss": 4.39554891,
+        "step": 8100
+      },
+      {
+        "loss": 4.38835205,
+        "step": 8400
+      },
+      {
+        "loss": 4.38997803,
+        "step": 8700
+      },
+      {
+        "loss": 4.39021444,
+        "step": 9000
+      },
+      {
+        "loss": 4.39104818,
+        "step": 9300
+      },
+      {
+        "loss": 4.39526774,
+        "step": 9600
+      }
+    ],
+    "model_hash": "2b69de4e5f236c2dea6e04b44f711a7f8880ecc545095fb3ca2b791d1a01dec2",
+    "model_parent": "3a7136a449f786380adeeff67dbe7bea624a77de0e9193c85de6a271b8f51aad",
+    "name": "C1",
+    "parent": "b381eab9326c0192300a8208",
+    "practice": "2c173247dfc98e9f613e2398",
+    "previous": "Z1R",
+    "started": "2026-12-15 16:44:22 UTC",
+    "state": 128276,
+    "total": 5146778,
+    "trainable": 137187,
+    "updates": 9600
+  },
+  "name": "C1",
+  "order": [
+    0,
+    1,
+    6,
+    7,
+    2,
+    3,
+    4,
+    5,
+    9,
+    8,
+    10,
+    11
+  ],
+  "score": {
+    "activity": {
+      "join": 512,
+      "other": 511
+    },
+    "all": {
+      "exact": 413,
+      "n": 512,
+      "sets": 76
+    },
+    "exact": 6042,
+    "finished": 6144,
+    "hand": {
+      "ink": 0,
+      "move": 0,
+      "n": 6144,
+      "no_false_events": 512,
+      "quiet": 6144
+    },
+    "late": {
+      "exact": 435,
+      "n": 512,
+      "sets": 81
+    },
+    "literal": {
+      "bye": 512,
+      "join": 436,
+      "other": 512,
+      "remember": 512,
+      "together": 512
+    },
+    "main": {
+      "exact": 435,
+      "n": 512,
+      "sets": 81
+    },
+    "speech": {
+      "bye": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "choice": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "first": {
+        "exact": 508,
+        "n": 512,
+        "sets": 127
+      },
+      "hello": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "join": {
+        "exact": 436,
+        "n": 512,
+        "sets": 81
+      },
+      "options": {
+        "exact": 492,
+        "n": 512,
+        "sets": 123
+      },
+      "other": {
+        "exact": 511,
+        "n": 512,
+        "sets": 127
+      },
+      "remember": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "second": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "together": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "user": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "visitor": {
+        "exact": 511,
+        "n": 512,
+        "sets": 127
+      }
+    },
+    "turns": 6144
+  },
+  "source": "J2R",
+  "started": "2026-12-15 18:48:39 UTC"
+}

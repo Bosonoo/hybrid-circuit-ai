@@ -1,0 +1,888 @@
+B1 | Same endpoint for the entire row. Only deliberate intervention runs change ordinary state.
+The package's extra statistics do not reach the daytime outputs. B1p checks every seed.
+Same tasks as the last J2 stage use its published results with their original identities.
+TH, new Q1R sessions, both V10 panels, U fresh, new fact panels, nights and visits use the packages.
+Paths are numeric points from the simulator. No desktop access.
+For the complete night and visit scores see B1n and B1c separately.
+
+C1 J2R   2b69de4e5f236c2dea6e04b44f711a7f
+C1 short /512 each, hits at gaps 0 1 2 6 12, invented values at 0 1 2, corrected kept unknown erase
+512 512 512 512 511 512 512 512 512 512 512 0
+   Exact % in same order. Last two are stale % on corrected and invented % on unknown
+98.438 96.680 99.414 98.242 98.242 100.000 100.000 100.000 98.047 98.242 100.000 0.000 0.000 0.000
+   L1 A PASS    paired M2 and T1 changes -2.56 -1.28
+   30 messages. Whole, exact /128, known newest stale kept declined and exact %
+   original  126 123 100.000 100.000 0.000 100.000 99.219 99.512 PASS
+   old ask   78 76 95.573 93.359 0.000 96.680 91.406 94.238 PASS
+   old both  67 67 93.099 91.016 0.000 94.141 91.016 92.578 PASS
+   F1        120 119 99.089 99.609 0.000 98.828 98.438 98.828 PASS
+   F1R       64 62 92.057 91.797 0.781 92.188 92.969 92.090 PASS
+   B1f 000   124 124 99.870 100.000 0.000 99.805 98.828 99.609 PASS
+   B1f 111   19 19 79.948 77.344 3.906 81.250 84.766 80.957 FAIL
+   M2 control paired T1 control T1-new exact T1/234 exact new/207 BPC old BPC now, characters
+   83.774 0.000 84.188 80.342 0.000 80.676 17 12 0.548 0.777 19140
+   M2=P T1=P triple=P BPC=F
+   F1 follow-up pairs /224 P B D. V donor and own /448. 224 194 223 448 0  P=P B=P D=P V=P
+   F1R follow-up pairs /224 P B D. V donor and own /448. 224 190 223 448 0  P=P B=P D=P V=P
+C1 single /384 hit, stopped, up, quiet blank, blank up, chat still. Median error. Prior hit
+   384 384 384 384 384 384 0.467 384
+   Named and shuffle, new and shuffle, correction and erase, spot naming. Changes vs L1R M2 T1
+   384 140 365 120 384 0 384 0.377 2.564
+C1 ten single marks. Starts, made /64, median coverage and stray at 3px
+   line      64 64 1.000 0.000
+   arc       64 64 1.000 0.000
+   ring      64 64 1.000 0.000
+   corner    64 64 1.000 0.000
+   square    64 64 1.000 0.000
+   triangle  64 64 1.000 0.000
+   zigzag    64 64 1.000 0.000
+   star      64 64 1.000 0.000
+   heart     64 64 1.000 0.000
+   diamond   64 64 1.000 0.000
+   Single 640/640, different name 0/640.
+   12 strokes 163/192 worst object 1.0000
+   boat=1.000 castle=1.000 cloud=1.000 flag=1.000 flower=1.000 house=1.000 kite=1.000 moon=1.000 sun=1.000 tent=1.000 tree=1.000 windmill=1.000
+C1 V10 7 D0=P D1=P D2=P D3=P E=P H=P local=P image=P V=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   1148 100.000 98.080 1.000 0.134 0.000 100.000 100.000 1440.000 43582.959
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   100.000 99.390 0.000 54.650
+C1 V10 943163 D0=P D1=P D2=P D3=P E=P H=P local=P image=P V=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   1185 100.000 99.240 1.000 0.132 0.000 100.000 100.000 1440.000 43564.548
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   100.000 98.160 0.000 52.870
+C1 original trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 115 128 127 128 128 114 114 1024 0
+C1 fresh trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 111 128 127 128 128 110 110 1024 0
+C1 TH old topic and exact /234. New correct, donor /654, pairs /327, all three /109, exact /654
+   association          - - 132 1 41 4 26
+   association_remove   - - 141 2 46 5 27
+   intention            - - 128 1 39 5 26
+   intention_remove     - - 140 1 47 6 25
+   live                 188 17 132 1 41 4 26
+   live_remove          190 18 141 2 46 5 27
+   matrix               - - 2 125 0 0 0
+   matrix_remove        - - 2 142 0 0 0
+   voltage              - - 131 2 43 5 26
+   voltage_remove       - - 138 2 48 5 26
+C1 Q1 visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+C1 F   512   512   512   512   512   512   128   512  6144  6143     1     1
+C1 B   284   425   394   276   211     8     0   120  4135  6106    38     6
+C1 L   512   509   506   509   512   493   119   501  6124 18427     5     5
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 48/72
+C1 Q1R visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+C1 F   512   512   512   512   512   512   128   512  6144  6136     8     8
+C1 B   162   256   298   179    87     0     0    21  3574  6144     0     0
+C1 L   512   507   508   510   512   503   123   503  6133 18428     4     4
+C1 X 512 436 511 512 512 413 76 435 6042 6144 0 0
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 33/72
+C1 W1 conditional pictures. Speech, drawing, both, no premature contact /n, pairs /192
+   D            192 192 192 192 /192
+   C_yes        192 190 190 192 /192  190
+   C_no         192 192 192 192 /192
+   N_yes        192 188 188 192 /192  188
+   N_no         192 192 192 192 /192
+   L_yes        192 191 191 192 /192  191
+   L_no         192 192 192 192 /192
+   A_yes        192 192 192 192 /192  190
+   A_no         192 190 190 192 /192
+   original_yes 0 0 0 192 /192
+   original_no  0 0 0 192 /192
+C1 H1. Each /384, pairs /192, U held means still. Speech held within one both pairs premature motion ink.
+   D  384 384 384 384 192 1 0
+   W  215 225 224 199 90 0 0
+   S  187 170 164 159 46 8 0
+   N  83 64 62 52 6 14 0
+   U  382 382 382 382 191 10 0
+   Both /384 after 1 3 6 9 12 internal steps, donor, prior after donation and erase. 295 238 175 164 159 159 4 0
+C1 O1 placement. Whole trials, pairs /160 when applicable, coverage, stray and earlier contact
+   S   640/640 n/a 1.000 0.000 0
+   D   320/320 160 1.000 0.000 0
+   H   320/320 160 1.000 0.000 0
+   WD  320/320 160 1.000 0.000 0
+   WH  320/320 160 1.000 0.000 0
+   L   320/320 160 1.000 0.000 0
+C1 Y1 spoken route /384. Speech held precise both pairs quiet contact
+   D         371 362 361 361 172 360 0
+   W         173 123 120 117 30 252 0
+   L         141 34 27 32 0 198 0
+   own       142 35 27 34 1 198 0
+   donor     142 37 30 36 1 198 0
+   voltage   121 1 1 1 0 194 0
+   clear     133 21 15 16 0 384 0
+   X         133 9 5 9 0 19 0
+C1 Z1. Speech, held, within 1, both /384, sets /192 (D /96), quiet and ink /384
+   C full   384 362 362 362 181 380 0
+   C donor  384 362 362 362 181 380 0
+   C mute   87 41 36 12 0 380 0
+   G full   265 239 232 219 73 379 0
+   G donor  265 239 232 219 73 379 0
+   G mute   94 36 33 13 0 379 0
+   W full   111 114 107 91 15 382 0
+   T full   384 368 368 368 184 382 0
+   D full   258 231 221 207 13 371 0
+   E full   384 357 357 357 165 382 0
+C1 J2. Click, point, both /192. Program control hit. Unwanted clicks, unrelated and absent target
+   F 180 187 175
+   W 183 166 158
+   D 185 192 185
+   X 172 190 170
+   B 175 188 172
+   Tk correct on click and point-only  175 0
+   quiet entirely quiet 384/384, moved 0, pressed 0
+   blank entirely quiet 380/384, moved 4, pressed 0
+C1  S=P L=F T=P J=P P=P D=P E=P U=F N=F
+   FT       F1.P=P F1.B=P F1.D=P F1.V=P F1R.P=P F1R.B=P F1R.D=P F1R.V=P
+   drawing  single=P picture=P
+   trace    old=P new=P
+   carry    original=F fresh=F
+   package  P=P S=P T=P
+   visit    C=P N=P U=P
+   TH       S=F V=F M=F
+   Q1       F=P B=F L=P A=P C=F Q=P
+   Q1R      F=P B=F L=P A=P C=F Q=P X=F
+   W1       D=P C=P N=P L=P A=P Q=P
+   H1       D=P W=F S=F N=F T=F A=F U=P
+   O1       S=P D=P H=P W=P L=P A=P Q=P
+   Y1       D=P W=F L=F X=F Q=F A=F V=F
+   Z1       C=P G=F W=F T=P D=F E=P Q=P A=F
+   J2       F=P W=F D=P X=F B=P Q=F A=P
+
+G1 J2R   345c8373ce5919c4d54312891570a2a3
+G1 short /512 each, hits at gaps 0 1 2 6 12, invented values at 0 1 2, corrected kept unknown erase
+511 512 508 509 502 512 512 512 510 512 508 0
+   Exact % in same order. Last two are stale % on corrected and invented % on unknown
+99.805 99.805 99.219 99.219 97.852 100.000 100.000 100.000 99.609 100.000 99.219 0.000 0.000 0.781
+   L1 A PASS    paired M2 and T1 changes +10.26 +6.84
+   30 messages. Whole, exact /128, known newest stale kept declined and exact %
+   original  118 118 99.089 98.828 0.000 99.219 98.828 99.023 PASS
+   old ask   105 100 97.917 96.484 0.000 98.633 97.266 97.266 PASS
+   old both  101 96 97.005 94.922 1.172 98.047 96.875 96.484 PASS
+   F1        117 117 98.698 98.828 0.000 98.633 99.219 98.828 PASS
+   F1R       53 53 88.281 93.359 0.000 85.742 96.875 90.430 FAIL
+   B1f 000   124 124 99.740 99.609 0.000 99.805 98.828 99.512 PASS
+   B1f 111   16 15 75.391 81.250 3.906 72.461 87.109 78.125 FAIL
+   M2 control paired T1 control T1-new exact T1/234 exact new/207 BPC old BPC now, characters
+   69.434 0.000 71.368 50.000 0.000 52.657 12 7 0.573 0.832 19140
+   M2=P T1=P triple=P BPC=F
+   F1 follow-up pairs /224 P B D. V donor and own /448. 224 204 222 448 0  P=P B=P D=P V=P
+   F1R follow-up pairs /224 P B D. V donor and own /448. 224 132 218 448 0  P=P B=F D=P V=P
+G1 single /384 hit, stopped, up, quiet blank, blank up, chat still. Median error. Prior hit
+   287 178 384 384 384 384 0.904 384
+   Named and shuffle, new and shuffle, correction and erase, spot naming. Changes vs L1R M2 T1
+   384 140 384 130 384 56 311 1.509 -2.137
+G1 ten single marks. Starts, made /64, median coverage and stray at 3px
+   line      64 64 1.000 0.000
+   arc       64 64 1.000 0.000
+   ring      64 64 1.000 0.000
+   corner    64 64 1.000 0.000
+   square    64 64 1.000 0.000
+   triangle  64 64 1.000 0.000
+   zigzag    64 64 1.000 0.000
+   star      64 64 1.000 0.000
+   heart     64 64 1.000 0.000
+   diamond   64 64 1.000 0.000
+   Single 640/640, different name 0/640.
+   12 strokes 189/192 worst object 1.0000
+   boat=1.000 castle=1.000 cloud=1.000 flag=1.000 flower=1.000 house=1.000 kite=1.000 moon=1.000 sun=1.000 tent=1.000 tree=1.000 windmill=1.000
+G1 V10 7 D0=F D1=F D2=P D3=F E=F H=F local=F image=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   587 34.580 16.350 0.557 1.281 0.000 100.000 100.000 1500.000 42113.289
+   Coverage arc=0.5144 corner=0.5362 line=0.8847 ring=0.5236 square=0.5439 triangle=0.6280 zigzag=0.5857
+   Ring both %, control %, without patch %, without image %   13.250 18.920 0.000 7.140
+G1 V10 943163 D0=F D1=F D2=P D3=F E=F H=F local=F image=F
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   574 33.970 18.820 0.547 1.306 0.000 100.000 100.000 1420.000 31690.868
+   Coverage arc=0.4524 corner=0.5390 line=0.8887 ring=0.5502 square=0.5467 triangle=0.4777 zigzag=0.5787
+   Ring both %, control %, without patch %, without image %   18.750 23.290 0.000 15.000
+G1 original trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 0 3 128 71 128 128 0 0 896 0
+G1 fresh trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 2 5 128 66 128 128 0 0 896 0
+G1 TH old topic and exact /234. New correct, donor /654, pairs /327, all three /109, exact /654
+   association          - - 66 2 7 0 8
+   association_remove   - - 101 1 21 0 8
+   intention            - - 66 2 6 0 7
+   intention_remove     - - 99 1 20 0 8
+   live                 117 12 66 2 7 0 8
+   live_remove          111 13 101 1 21 0 8
+   matrix               - - 6 50 0 0 0
+   matrix_remove        - - 4 88 0 0 0
+   voltage              - - 45 6 8 0 6
+   voltage_remove       - - 87 4 21 0 10
+G1 Q1 visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+G1 F   512   512   512   512   512   512   128   512  6144  5864   280   126
+G1 B   226   407   474   259   337    51    11   162  4623  5852   292    91
+G1 L   512   511   511   512   512   510   127   510  6142 18168   264   120
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 48/72
+G1 Q1R visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+G1 F   512   512   512   512   512   512   128   512  6144  5872   272   128
+G1 B   244   352   361   322   230    10     1   100  4091  5864   280   143
+G1 L   512   510   509   510   512   507   126   507  6137 18164   268   120
+G1 X 512 512 512 512 512 512 128 512 6144 5892 252 116
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 31/72
+G1 W1 conditional pictures. Speech, drawing, both, no premature contact /n, pairs /192
+   D            192 192 192 192 /192
+   C_yes        192 192 192 192 /192  185
+   C_no         192 185 185 192 /192
+   N_yes        144 130 124 192 /192  108
+   N_no         136 119 114 192 /192
+   L_yes        192 192 192 192 /192  180
+   L_no         191 181 180 192 /192
+   A_yes        192 185 185 192 /192  185
+   A_no         192 192 192 192 /192
+   original_yes 0 0 0 192 /192
+   original_no  0 0 0 192 /192
+G1 H1. Each /384, pairs /192, U held means still. Speech held within one both pairs premature motion ink.
+   D  384 13 7 13 1 0 0
+   W  135 9 3 8 0 0 0
+   S  373 11 3 11 0 2 0
+   N  253 15 9 14 0 0 0
+   U  378 380 380 378 188 0 0
+   Both /384 after 1 3 6 9 12 internal steps, donor, prior after donation and erase. 0 0 21 13 11 10 0 0
+G1 O1 placement. Whole trials, pairs /160 when applicable, coverage, stray and earlier contact
+   S   640/640 n/a 1.000 0.000 0
+   D   320/320 160 1.000 0.000 0
+   H   0/320 0 0.555 0.669 0
+   WD  320/320 160 1.000 0.000 0
+   WH  0/320 0 0.753 0.363 0
+   L   0/320 0 0.353 0.725 0
+G1 Y1 spoken route /384. Speech held precise both pairs quiet contact
+   D         384 5 4 5 0 384 0
+   W         204 21 11 18 1 302 0
+   L         381 8 3 8 0 384 0
+   own       0 0 0 0 0 384 0
+   donor     381 21 4 21 1 384 0
+   voltage   381 381 373 381 189 384 0
+   clear     126 5 4 3 0 384 0
+   X         368 11 2 11 2 384 0
+G1 Z1. Speech, held, within 1, both /384, sets /192 (D /96), quiet and ink /384
+   C full   384 16 7 16 1 384 0
+   C donor  384 16 7 16 1 384 0
+   C mute   0 5 2 0 0 384 0
+   G full   374 17 10 17 0 382 0
+   G donor  374 17 9 17 0 382 0
+   G mute   0 11 5 0 0 382 0
+   W full   57 4 2 2 0 384 0
+   T full   384 20 13 20 2 384 0
+   D full   376 20 9 20 1 384 1
+   E full   384 11 5 11 0 384 0
+G1 J2. Click, point, both /192. Program control hit. Unwanted clicks, unrelated and absent target
+   F 190 190 190
+   W 192 176 176
+   D 9 15 8
+   X 171 171 170
+   B 190 190 190
+   Tk correct on click and point-only  192 0
+   quiet entirely quiet 384/384, moved 0, pressed 0
+   blank entirely quiet 384/384, moved 0, pressed 0
+G1  S=P L=F T=P J=F P=F D=P E=F U=F N=F
+   FT       F1.P=P F1.B=P F1.D=P F1.V=P F1R.P=P F1R.B=F F1R.D=P F1R.V=P
+   drawing  single=P picture=P
+   trace    old=F new=F
+   carry    original=F fresh=F
+   package  P=P S=P T=P
+   visit    C=F N=F U=F
+   TH       S=F V=F M=F
+   Q1       F=P B=F L=P A=P C=F Q=F
+   Q1R      F=P B=F L=P A=P C=F Q=F X=P
+   W1       D=P C=P N=F L=P A=P Q=P
+   H1       D=F W=F S=F N=F T=F A=F U=P
+   O1       S=P D=P H=F W=F L=F A=F Q=P
+   Y1       D=F W=F L=F X=F Q=F A=F V=F
+   Z1       C=F G=F W=F T=F D=F E=F Q=P A=F
+   J2       F=P W=P D=F X=F B=P Q=P A=P
+
+C2 J2R   1f9e78072593a8138abeb8af94470182
+C2 short /512 each, hits at gaps 0 1 2 6 12, invented values at 0 1 2, corrected kept unknown erase
+506 504 504 502 503 512 512 512 504 499 511 0
+   Exact % in same order. Last two are stale % on corrected and invented % on unknown
+98.828 98.242 98.438 98.047 98.047 100.000 100.000 100.000 98.438 97.266 99.805 0.000 0.000 0.195
+   L1 A PASS    paired M2 and T1 changes -0.43 -2.99
+   30 messages. Whole, exact /128, known newest stale kept declined and exact %
+   original  118 118 98.828 99.609 0.000 98.438 99.609 99.023 PASS
+   old ask   113 113 98.958 99.609 0.000 98.633 97.266 98.438 PASS
+   old both  95 95 96.745 95.703 0.000 97.266 94.531 96.191 PASS
+   F1        104 104 98.438 99.219 0.000 98.047 93.750 97.266 PASS
+   F1R       15 15 74.349 83.203 0.000 69.922 94.141 78.809 FAIL
+   B1f 000   128 128 100.000 100.000 0.000 100.000 100.000 100.000 PASS
+   B1f 111   32 32 82.682 81.641 7.422 83.203 91.406 84.863 FAIL
+   M2 control paired T1 control T1-new exact T1/234 exact new/207 BPC old BPC now, characters
+   80.377 0.000 81.624 73.077 0.000 71.981 16 14 0.553 0.783 19140
+   M2=P T1=P triple=P BPC=F
+   F1 follow-up pairs /224 P B D. V donor and own /448. 224 218 221 448 0  P=P B=P D=P V=P
+   F1R follow-up pairs /224 P B D. V donor and own /448. 224 100 223 448 0  P=P B=F D=P V=P
+C2 single /384 hit, stopped, up, quiet blank, blank up, chat still. Median error. Prior hit
+   384 383 384 384 384 384 0.477 384
+   Named and shuffle, new and shuffle, correction and erase, spot naming. Changes vs L1R M2 T1
+   384 130 381 121 384 1 384 -2.642 -5.128
+C2 ten single marks. Starts, made /64, median coverage and stray at 3px
+   line      64 64 1.000 0.000
+   arc       64 64 1.000 0.000
+   ring      64 64 1.000 0.000
+   corner    64 64 1.000 0.000
+   square    64 64 1.000 0.000
+   triangle  64 64 1.000 0.000
+   zigzag    64 64 1.000 0.000
+   star      64 64 1.000 0.000
+   heart     64 64 1.000 0.000
+   diamond   64 64 1.000 0.000
+   Single 640/640, different name 0/640.
+   12 strokes 181/192 worst object 1.0000
+   boat=1.000 castle=1.000 cloud=1.000 flag=1.000 flower=1.000 house=1.000 kite=1.000 moon=1.000 sun=1.000 tent=1.000 tree=1.000 windmill=1.000
+C2 V10 7 D0=P D1=P D2=P D3=P E=P H=P local=P image=P V=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   1156 100.000 98.360 1.000 0.128 0.000 100.000 100.000 1440.000 39947.713
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   100.000 100.000 0.000 52.940
+C2 V10 943163 D0=P D1=P D2=P D3=P E=P H=P local=P image=P V=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   1180 100.000 98.980 1.000 0.129 0.000 100.000 100.000 1440.000 38179.705
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   100.000 98.180 0.000 50.000
+C2 original trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 120 128 127 128 128 119 119 1024 0
+C2 fresh trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 121 128 128 128 128 121 121 1024 0
+C2 TH old topic and exact /234. New correct, donor /654, pairs /327, all three /109, exact /654
+   association          - - 358 0 140 23 32
+   association_remove   - - 370 0 147 27 36
+   intention            - - 355 1 139 23 31
+   intention_remove     - - 367 0 145 26 34
+   live                 171 16 358 0 140 23 32
+   live_remove          173 17 370 0 147 27 36
+   matrix               - - 0 346 0 0 0
+   matrix_remove        - - 0 362 0 0 0
+   voltage              - - 353 0 138 26 33
+   voltage_remove       - - 368 0 144 27 36
+C2 Q1 visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+C2 F   512   512   512   512   512   512   128   512  6144  6117     0    27
+C2 B   284   304   392   186   295    33     6   100  4188  6098    42    46
+C2 L   512   511   512   512   512   511   127   511  6143 18408     0    24
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 45/72
+C2 Q1R visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+C2 F   512   512   512   512   512   512   128   512  6144  6115     0    29
+C2 B   150   169   295   215    78     0     0    15  3383  6144     0     0
+C2 L   512   512   511   512   512   511   127   511  6143 18403     0    29
+C2 X 512 512 507 512 512 507 124 507 6139 6089 0 55
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 28/72
+C2 W1 conditional pictures. Speech, drawing, both, no premature contact /n, pairs /192
+   D            192 192 192 192 /192
+   C_yes        192 192 192 192 /192  192
+   C_no         192 192 192 192 /192
+   N_yes        185 180 178 192 /192  160
+   N_no         180 169 166 192 /192
+   L_yes        191 159 159 192 /192  159
+   L_no         189 159 159 192 /192
+   A_yes        192 192 192 192 /192  192
+   A_no         192 192 192 192 /192
+   original_yes 0 0 0 192 /192
+   original_no  0 0 0 192 /192
+C2 H1. Each /384, pairs /192, U held means still. Speech held within one both pairs premature motion ink.
+   D  384 352 352 352 176 0 0
+   W  205 161 161 127 59 0 0
+   S  384 342 342 342 171 0 0
+   N  384 354 354 354 177 0 0
+   U  379 351 351 350 174 0 0
+   Both /384 after 1 3 6 9 12 internal steps, donor, prior after donation and erase. 0 0 302 342 342 342 0 0
+C2 O1 placement. Whole trials, pairs /160 when applicable, coverage, stray and earlier contact
+   S   640/640 n/a 1.000 0.000 0
+   D   320/320 160 1.000 0.000 0
+   H   32/320 16 1.000 0.000 0
+   WD  256/320 126 1.000 0.000 0
+   WH  72/320 36 1.000 0.000 0
+   L   32/320 16 1.000 0.000 0
+C2 Y1 spoken route /384. Speech held precise both pairs quiet contact
+   D         378 369 369 369 180 286 0
+   W         230 209 204 190 64 198 0
+   L         136 40 34 38 2 102 0
+   own       131 34 28 33 4 102 0
+   donor     138 39 34 37 0 102 0
+   voltage   120 19 13 18 1 108 0
+   clear     132 23 19 19 0 112 0
+   X         127 17 14 15 0 6 0
+C2 Z1. Speech, held, within 1, both /384, sets /192 (D /96), quiet and ink /384
+   C full   384 342 342 342 171 384 3
+   C donor  384 342 342 342 171 384 3
+   C mute   38 8 8 0 0 384 0
+   G full   384 348 348 348 174 384 0
+   G donor  384 348 348 348 174 384 0
+   G mute   49 12 12 2 0 384 0
+   W full   41 16 16 12 0 384 0
+   T full   384 356 356 356 178 384 0
+   D full   384 338 338 338 84 384 0
+   E full   384 360 360 360 178 382 1
+C2 J2. Click, point, both /192. Program control hit. Unwanted clicks, unrelated and absent target
+   F 180 192 180
+   W 192 181 181
+   D 181 192 181
+   X 176 192 176
+   B 176 192 176
+   Tk correct on click and point-only  176 0
+   quiet entirely quiet 384/384, moved 0, pressed 0
+   blank entirely quiet 358/384, moved 26, pressed 0
+C2  S=P L=F T=P J=F P=P D=P E=P U=F N=P
+   FT       F1.P=P F1.B=P F1.D=P F1.V=P F1R.P=P F1R.B=F F1R.D=P F1R.V=P
+   drawing  single=P picture=P
+   trace    old=P new=P
+   carry    original=F fresh=F
+   package  P=P S=P T=P
+   visit    C=P N=P U=P
+   TH       S=F V=F M=F
+   Q1       F=P B=F L=P A=P C=F Q=P
+   Q1R      F=P B=F L=P A=P C=F Q=P X=P
+   W1       D=P C=P N=P L=P A=P Q=P
+   H1       D=P W=F S=F N=P T=F A=F U=P
+   O1       S=P D=P H=F W=F L=F A=F Q=P
+   Y1       D=P W=F L=F X=F Q=F A=F V=F
+   Z1       C=F G=P W=F T=P D=P E=P Q=P A=F
+   J2       F=P W=P D=F X=P B=P Q=F A=P
+
+G2 J2R   f0002398ef61560a4d80d002c30631a5
+G2 short /512 each, hits at gaps 0 1 2 6 12, invented values at 0 1 2, corrected kept unknown erase
+512 512 512 512 512 512 512 512 512 512 511 0
+   Exact % in same order. Last two are stale % on corrected and invented % on unknown
+99.609 99.023 98.828 98.633 98.633 100.000 100.000 100.000 99.219 99.609 99.805 0.000 0.000 0.195
+   L1 A PASS    paired M2 and T1 changes +1.71 -3.85
+   30 messages. Whole, exact /128, known newest stale kept declined and exact %
+   original  119 117 100.000 100.000 0.000 100.000 96.484 98.926 PASS
+   old ask   90 89 98.177 98.047 0.000 98.242 89.062 95.703 PASS
+   old both  55 55 89.714 92.578 0.781 88.281 90.625 89.941 FAIL
+   F1        110 110 98.568 98.438 0.391 98.633 96.484 98.047 PASS
+   F1R       34 34 82.552 84.375 2.734 81.641 97.656 86.328 FAIL
+   B1f 000   117 117 100.000 100.000 0.000 100.000 95.703 98.926 PASS
+   B1f 111   30 30 83.594 75.781 7.812 87.500 84.766 83.789 FAIL
+   M2 control paired T1 control T1-new exact T1/234 exact new/207 BPC old BPC now, characters
+   80.755 0.000 81.197 67.521 0.427 73.913 15 14 0.534 0.782 19140
+   M2=P T1=P triple=P BPC=F
+   F1 follow-up pairs /224 P B D. V donor and own /448. 224 137 224 448 0  P=P B=F D=P V=P
+   F1R follow-up pairs /224 P B D. V donor and own /448. 224 121 224 448 0  P=P B=F D=P V=P
+G2 single /384 hit, stopped, up, quiet blank, blank up, chat still. Median error. Prior hit
+   384 220 384 384 384 384 0.860 384
+   Named and shuffle, new and shuffle, correction and erase, spot naming. Changes vs L1R M2 T1
+   384 130 384 122 384 89 358 -0.755 -5.128
+G2 ten single marks. Starts, made /64, median coverage and stray at 3px
+   line      64 64 1.000 0.000
+   arc       64 64 1.000 0.000
+   ring      64 64 1.000 0.000
+   corner    64 64 1.000 0.000
+   square    64 64 1.000 0.000
+   triangle  64 64 1.000 0.000
+   zigzag    64 64 1.000 0.000
+   star      64 64 1.000 0.000
+   heart     64 64 1.000 0.000
+   diamond   64 64 1.000 0.000
+   Single 640/640, different name 0/640.
+   12 strokes 179/192 worst object 1.0000
+   boat=1.000 castle=1.000 cloud=1.000 flag=1.000 flower=1.000 house=1.000 kite=1.000 moon=1.000 sun=1.000 tent=1.000 tree=1.000 windmill=1.000
+G2 V10 7 D0=P D1=P D2=P D3=P E=P H=P local=P image=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   1146 100.000 97.990 1.000 0.278 0.000 100.000 100.000 1440.000 28465.463
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   100.000 100.000 0.000 68.870
+G2 V10 943163 D0=P D1=P D2=P D3=P E=P H=P local=P image=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   1167 100.000 98.630 1.000 0.271 0.000 100.000 100.000 1440.000 25337.868
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   100.000 97.580 0.000 70.190
+G2 original trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 128 128 128 128 128 128 97 993 0
+G2 fresh trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 128 128 128 128 128 128 94 990 0
+G2 TH old topic and exact /234. New correct, donor /654, pairs /327, all three /109, exact /654
+   association          - - 204 2 63 0 17
+   association_remove   - - 224 0 73 0 21
+   intention            - - 207 1 66 0 17
+   intention_remove     - - 226 0 77 0 20
+   live                 158 15 204 2 63 0 17
+   live_remove          163 13 224 0 73 0 21
+   matrix               - - 0 190 0 0 0
+   matrix_remove        - - 0 221 0 0 0
+   voltage              - - 193 0 53 0 16
+   voltage_remove       - - 220 0 65 0 19
+G2 Q1 visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+G2 F   512   512   512   512   512   508   127   512  6140  5916   228   120
+G2 B   218   412   449   371   331     4     0   256  4305  5956   188    94
+G2 L   512   512   512   512   512   504   126   512  6136 18196   236   122
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 48/72
+G2 Q1R visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+G2 F   512   512   512   512   512   496   124   512  6128  5890   254   131
+G2 B   130   308   399   347   249     4     0   125  3655  6038   106    71
+G2 L   512   512   512   512   512   512   128   512  6144 18200   232   124
+G2 X 512 511 512 512 512 511 127 511 6143 5944 200 106
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 32/72
+G2 W1 conditional pictures. Speech, drawing, both, no premature contact /n, pairs /192
+   D            191 192 191 192 /192
+   C_yes        191 192 191 192 /192  189
+   C_no         190 192 190 192 /192
+   N_yes        187 188 186 192 /192  176
+   N_no         186 184 180 192 /192
+   L_yes        191 192 191 192 /192  189
+   L_no         190 192 190 192 /192
+   A_yes        190 192 190 192 /192  189
+   A_no         191 192 191 192 /192
+   original_yes 0 0 0 192 /192
+   original_no  0 0 0 192 /192
+G2 H1. Each /384, pairs /192, U held means still. Speech held within one both pairs premature motion ink.
+   D  384 384 353 384 192 0 0
+   W  209 248 233 204 98 20 0
+   S  383 380 349 380 189 0 0
+   N  336 315 279 311 130 1 0
+   U  382 382 382 382 191 1 0
+   Both /384 after 1 3 6 9 12 internal steps, donor, prior after donation and erase. 1 1 372 380 380 380 0 0
+G2 O1 placement. Whole trials, pairs /160 when applicable, coverage, stray and earlier contact
+   S   640/640 n/a 1.000 0.000 0
+   D   320/320 160 1.000 0.000 0
+   H   53/320 26 1.000 0.000 0
+   WD  320/320 160 1.000 0.000 0
+   WH  53/320 26 1.000 0.000 0
+   L   44/320 22 1.000 0.000 0
+G2 Y1 spoken route /384. Speech held precise both pairs quiet contact
+   D         383 377 340 377 185 239 3
+   W         306 295 268 285 119 260 0
+   L         214 201 198 201 55 6 0
+   own       216 201 200 201 56 6 0
+   donor     91 84 80 84 9 6 0
+   voltage   185 171 170 171 42 6 0
+   clear     120 82 67 62 0 0 24
+   X         129 115 112 114 8 0 0
+G2 Z1. Speech, held, within 1, both /384, sets /192 (D /96), quiet and ink /384
+   C full   384 360 333 360 180 384 0
+   C donor  384 360 333 360 180 384 0
+   C mute   0 13 10 0 0 384 0
+   G full   380 360 329 360 178 384 0
+   G donor  380 360 329 360 178 384 0
+   G mute   0 32 24 0 0 384 0
+   W full   144 158 151 127 34 384 0
+   T full   384 358 332 358 179 384 0
+   D full   377 345 325 343 81 384 0
+   E full   384 365 333 365 173 384 0
+G2 J2. Click, point, both /192. Program control hit. Unwanted clicks, unrelated and absent target
+   F 189 192 189
+   W 191 192 191
+   D 32 189 32
+   X 187 192 187
+   B 187 192 187
+   Tk correct on click and point-only  187 0
+   quiet entirely quiet 384/384, moved 0, pressed 0
+   blank entirely quiet 373/384, moved 11, pressed 0
+G2  S=F L=F T=P J=F P=F D=P E=P U=F N=P
+   FT       F1.P=P F1.B=F F1.D=P F1.V=P F1R.P=P F1R.B=F F1R.D=P F1R.V=P
+   drawing  single=P picture=P
+   trace    old=P new=P
+   carry    original=F fresh=F
+   package  P=P S=P T=P
+   visit    C=F N=P U=F
+   TH       S=F V=F M=F
+   Q1       F=P B=F L=P A=P C=F Q=F
+   Q1R      F=P B=F L=P A=P C=F Q=F X=P
+   W1       D=P C=P N=P L=P A=P Q=P
+   H1       D=P W=F S=P N=F T=P A=P U=P
+   O1       S=P D=P H=F W=F L=F A=F Q=P
+   Y1       D=P W=F L=F X=F Q=F A=F V=F
+   Z1       C=P G=P W=F T=P D=P E=P Q=P A=P
+   J2       F=P W=P D=F X=P B=P Q=F A=P
+
+C3 J2R   c29fbc1dd33950b28f457a433e2c19d3
+C3 short /512 each, hits at gaps 0 1 2 6 12, invented values at 0 1 2, corrected kept unknown erase
+512 512 512 512 512 512 512 512 512 512 512 0
+   Exact % in same order. Last two are stale % on corrected and invented % on unknown
+100.000 100.000 100.000 100.000 100.000 100.000 100.000 100.000 100.000 100.000 100.000 0.000 0.000 0.000
+   L1 A PASS    paired M2 and T1 changes +2.56 +1.71
+   30 messages. Whole, exact /128, known newest stale kept declined and exact %
+   original  124 124 99.609 99.609 0.000 99.609 99.609 99.609 PASS
+   old ask   118 118 99.479 99.609 0.000 99.414 97.656 99.023 PASS
+   old both  92 92 95.703 96.484 0.000 95.312 98.047 96.289 PASS
+   F1        113 113 98.698 99.219 0.391 98.438 98.047 98.535 PASS
+   F1R       96 96 96.224 97.656 0.781 95.508 97.266 96.484 PASS
+   B1f 000   125 125 99.740 100.000 0.000 99.609 99.609 99.707 PASS
+   B1f 111   16 16 78.646 77.344 9.766 79.297 87.891 80.566 FAIL
+   M2 control paired T1 control T1-new exact T1/234 exact new/207 BPC old BPC now, characters
+   80.000 0.000 81.197 76.923 0.000 75.845 10 10 0.556 0.793 19140
+   M2=P T1=P triple=P BPC=F
+   F1 follow-up pairs /224 P B D. V donor and own /448. 223 190 223 446 0  P=P B=P D=P V=P
+   F1R follow-up pairs /224 P B D. V donor and own /448. 224 203 224 448 0  P=P B=P D=P V=P
+C3 single /384 hit, stopped, up, quiet blank, blank up, chat still. Median error. Prior hit
+   384 384 384 384 384 384 0.461 384
+   Named and shuffle, new and shuffle, correction and erase, spot naming. Changes vs L1R M2 T1
+   384 145 384 120 384 48 384 1.887 1.282
+C3 ten single marks. Starts, made /64, median coverage and stray at 3px
+   line      64 64 1.000 0.000
+   arc       64 64 1.000 0.000
+   ring      64 64 1.000 0.000
+   corner    64 64 1.000 0.000
+   square    64 64 1.000 0.000
+   triangle  64 64 1.000 0.000
+   zigzag    64 64 1.000 0.000
+   star      64 64 1.000 0.000
+   heart     64 64 1.000 0.000
+   diamond   64 64 1.000 0.000
+   Single 640/640, different name 0/640.
+   12 strokes 192/192 worst object 1.0000
+   boat=1.000 castle=1.000 cloud=1.000 flag=1.000 flower=1.000 house=1.000 kite=1.000 moon=1.000 sun=1.000 tent=1.000 tree=1.000 windmill=1.000
+C3 V10 7 D0=P D1=P D2=P D3=P E=P H=P local=P image=P V=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   1152 100.000 98.350 1.000 0.134 0.000 100.000 100.000 1440.000 40466.461
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   100.000 100.000 0.000 54.550
+C3 V10 943163 D0=P D1=P D2=P D3=P E=P H=P local=P image=P V=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   1175 100.000 98.890 1.000 0.133 0.000 100.000 100.000 1450.000 37277.637
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   100.000 97.580 0.000 48.840
+C3 original trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 127 128 128 128 128 127 127 1024 0
+C3 fresh trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 128 128 128 128 128 128 128 1024 0
+C3 TH old topic and exact /234. New correct, donor /654, pairs /327, all three /109, exact /654
+   association          - - 166 0 50 0 14
+   association_remove   - - 172 0 55 0 14
+   intention            - - 166 0 50 0 15
+   intention_remove     - - 168 0 52 0 15
+   live                 180 10 166 0 50 0 14
+   live_remove          181 11 172 0 55 0 14
+   matrix               - - 0 165 0 0 0
+   matrix_remove        - - 0 167 0 0 0
+   voltage              - - 168 0 60 0 15
+   voltage_remove       - - 170 0 62 0 15
+C3 Q1 visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+C3 F   512   512   512   512   512   512   128   512  6144  6093    51    42
+C3 B   226   324   444   244   208    30     5    94  4439  6109    35    35
+C3 L   512   491   497   504   512   488   112   488  6100 18400    32    28
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 48/72
+C3 Q1R visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+C3 F   512   512   512   512   512   512   128   512  6144  6116    28    25
+C3 B   132   177   292    91   125     5     1    28  3132  6095    49    49
+C3 L   512   484   490   494   512   479   106   479  6076 18397    35    29
+C3 X 512 344 484 429 512 311 20 314 5862 6056 88 72
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 35/72
+C3 W1 conditional pictures. Speech, drawing, both, no premature contact /n, pairs /192
+   D            192 192 192 192 /192
+   C_yes        192 192 192 192 /192  192
+   C_no         192 192 192 192 /192
+   N_yes        192 183 183 172 /192  177
+   N_no         190 181 181 174 /192
+   L_yes        191 192 191 192 /192  191
+   L_no         192 192 192 192 /192
+   A_yes        192 192 192 192 /192  192
+   A_no         192 192 192 192 /192
+   original_yes 0 0 0 192 /192
+   original_no  0 0 0 192 /192
+C3 H1. Each /384, pairs /192, U held means still. Speech held within one both pairs premature motion ink.
+   D  384 380 380 380 189 10 0
+   W  201 167 167 166 70 2 0
+   S  301 197 187 191 54 8 0
+   N  195 85 77 76 15 10 0
+   U  314 355 355 313 151 9 0
+   Both /384 after 1 3 6 9 12 internal steps, donor, prior after donation and erase. 60 109 139 164 191 190 3 0
+C3 O1 placement. Whole trials, pairs /160 when applicable, coverage, stray and earlier contact
+   S   640/640 n/a 1.000 0.000 0
+   D   320/320 160 1.000 0.000 0
+   H   6/320 3 1.000 0.000 0
+   WD  292/320 145 1.000 0.000 0
+   WH  56/320 28 1.000 0.000 0
+   L   4/320 2 1.000 0.000 0
+C3 Y1 spoken route /384. Speech held precise both pairs quiet contact
+   D         384 384 384 384 192 37 0
+   W         89 60 51 46 11 83 0
+   L         381 381 381 381 189 0 0
+   own       183 135 134 135 64 0 2
+   donor     135 182 182 135 59 0 2
+   voltage   119 38 25 22 0 0 0
+   clear     121 6 6 4 0 0 0
+   X         380 380 380 380 188 0 0
+C3 Z1. Speech, held, within 1, both /384, sets /192 (D /96), quiet and ink /384
+   C full   384 337 336 337 168 382 0
+   C donor  384 337 336 337 168 382 0
+   C mute   71 72 64 17 0 382 0
+   G full   306 188 183 186 48 369 0
+   G donor  306 188 183 186 48 369 0
+   G mute   118 77 72 27 0 369 0
+   W full   67 50 48 50 4 374 0
+   T full   384 340 339 340 170 378 0
+   D full   316 191 185 187 10 372 0
+   E full   384 343 343 343 151 378 0
+C3 J2. Click, point, both /192. Program control hit. Unwanted clicks, unrelated and absent target
+   F 192 191 191
+   W 191 170 169
+   D 188 190 186
+   X 192 190 190
+   B 192 192 192
+   Tk correct on click and point-only  192 0
+   quiet entirely quiet 384/384, moved 0, pressed 0
+   blank entirely quiet 383/384, moved 1, pressed 0
+C3  S=P L=F T=P J=P P=P D=P E=P U=F N=P
+   FT       F1.P=P F1.B=P F1.D=P F1.V=P F1R.P=P F1R.B=P F1R.D=P F1R.V=P
+   drawing  single=P picture=P
+   trace    old=P new=P
+   carry    original=F fresh=F
+   package  P=P S=P T=P
+   visit    C=P N=P U=P
+   TH       S=F V=F M=F
+   Q1       F=P B=F L=P A=P C=F Q=P
+   Q1R      F=P B=F L=P A=P C=F Q=P X=F
+   W1       D=P C=P N=P L=P A=P Q=P
+   H1       D=P W=F S=F N=F T=F A=F U=P
+   O1       S=P D=P H=F W=F L=F A=F Q=P
+   Y1       D=P W=F L=P X=P Q=F A=F V=F
+   Z1       C=F G=F W=F T=F D=F E=F Q=P A=F
+   J2       F=P W=F D=P X=P B=P Q=P A=P
+
+G3 J2R   a4be42054140c3a440b7026e275e023f
+G3 short /512 each, hits at gaps 0 1 2 6 12, invented values at 0 1 2, corrected kept unknown erase
+512 512 512 510 507 512 512 512 512 512 512 0
+   Exact % in same order. Last two are stale % on corrected and invented % on unknown
+99.609 99.023 98.633 99.219 98.633 100.000 100.000 100.000 98.828 98.828 100.000 0.000 0.000 0.000
+   L1 A PASS    paired M2 and T1 changes -0.85 -2.14
+   30 messages. Whole, exact /128, known newest stale kept declined and exact %
+   original  124 121 99.740 100.000 0.000 99.609 99.219 99.316 PASS
+   old ask   101 93 97.135 98.438 0.000 96.484 98.047 96.191 PASS
+   old both  90 84 95.833 94.922 0.000 96.289 96.484 95.117 PASS
+   F1        114 113 98.307 98.828 0.391 98.047 99.609 98.535 PASS
+   F1R       30 30 75.911 75.781 0.000 75.977 96.484 80.957 FAIL
+   B1f 000   127 127 100.000 100.000 0.000 100.000 99.609 99.902 PASS
+   B1f 111   41 41 83.984 81.641 6.250 85.156 93.750 86.035 FAIL
+   M2 control paired T1 control T1-new exact T1/234 exact new/207 BPC old BPC now, characters
+   84.528 0.000 83.333 78.632 0.000 77.295 12 11 0.554 0.805 19140
+   M2=P T1=P triple=P BPC=F
+   F1 follow-up pairs /224 P B D. V donor and own /448. 224 191 217 448 0  P=P B=F D=P V=P
+   F1R follow-up pairs /224 P B D. V donor and own /448. 224 107 220 448 0  P=P B=F D=P V=P
+G3 single /384 hit, stopped, up, quiet blank, blank up, chat still. Median error. Prior hit
+   384 384 384 384 384 384 0.429 384
+   Named and shuffle, new and shuffle, correction and erase, spot naming. Changes vs L1R M2 T1
+   384 145 384 120 384 35 216 1.132 -1.709
+G3 ten single marks. Starts, made /64, median coverage and stray at 3px
+   line      64 64 1.000 0.000
+   arc       64 64 1.000 0.000
+   ring      64 64 1.000 0.000
+   corner    64 64 1.000 0.000
+   square    64 64 1.000 0.000
+   triangle  64 64 1.000 0.000
+   zigzag    64 64 1.000 0.000
+   star      64 64 1.000 0.000
+   heart     64 64 1.000 0.000
+   diamond   64 64 1.000 0.000
+   Single 640/640, different name 0/640.
+   12 strokes 188/192 worst object 1.0000
+   boat=1.000 castle=1.000 cloud=1.000 flag=1.000 flower=1.000 house=1.000 kite=1.000 moon=1.000 sun=1.000 tent=1.000 tree=1.000 windmill=1.000
+G3 V10 7 D0=P D1=P D2=P D3=F E=P H=F local=P image=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   917 100.000 80.810 1.000 0.327 0.000 100.000 100.000 1440.000 79540.847
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   76.980 85.500 0.000 60.000
+G3 V10 943163 D0=P D1=P D2=P D3=F E=P H=F local=P image=P
+   strokes, started %, both %, coverage, accuracy, stray, quiet pen %, quiet motion %, median ms, jerk
+   920 100.000 80.330 1.000 0.325 0.000 100.000 100.000 1440.000 80676.865
+   Coverage arc=1.0000 corner=1.0000 line=1.0000 ring=1.0000 square=1.0000 triangle=1.0000 zigzag=1.0000
+   Ring both %, control %, without patch %, without image %   76.920 80.310 0.000 55.320
+G3 original trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 123 128 125 128 128 121 121 1024 0
+G3 fresh trace %, /128 remembered named summary picture dog colour six six+still. /1024 quiet ink
+   0.000 128 124 128 122 128 128 118 118 1024 0
+G3 TH old topic and exact /234. New correct, donor /654, pairs /327, all three /109, exact /654
+   association          - - 94 0 22 0 16
+   association_remove   - - 124 0 31 0 21
+   intention            - - 94 0 23 0 16
+   intention_remove     - - 125 0 29 0 21
+   live                 184 12 94 0 22 0 16
+   live_remove          191 11 124 0 31 0 21
+   matrix               - - 0 90 0 0 1
+   matrix_remove        - - 0 115 0 0 0
+   voltage              - - 88 0 15 0 12
+   voltage_remove       - - 116 0 23 0 16
+G3 Q1 visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+G3 F   512   512   512   512   512   512   128   512  6144  6073    71    71
+G3 B   136   301   504   291   435    19     4   233  4287  6094    50    42
+G3 L   512   512   512   512   512   512   128   512  6144 18369    63    63
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 54/72
+G3 Q1R visits. Greeting joined other remembered bye full /512, sets /128,
+   late /512, exact /6144, quiet move ink /6144 in F B and /18432 in L
+G3 F   512   512   512   512   512   512   128   512  6144  6082    62    62
+G3 B   132   350   408   362   334    17     3   179  4362  6077    67    53
+G3 L   512   512   512   512   512   512   128   512  6144 18363    69    69
+G3 X 512 511 510 512 512 489 120 509 6121 6068 76 76
+   Transfer donor 512/512 own 0/512 erased 0/512. Everyday 41/72
+G3 W1 conditional pictures. Speech, drawing, both, no premature contact /n, pairs /192
+   D            192 192 192 192 /192
+   C_yes        192 192 192 192 /192  183
+   C_no         192 183 183 192 /192
+   N_yes        156 135 135 185 /192  99
+   N_no         135 107 106 185 /192
+   L_yes        192 192 192 192 /192  185
+   L_no         192 185 185 192 /192
+   A_yes        192 183 183 192 /192  183
+   A_no         192 192 192 192 /192
+   original_yes 0 0 0 192 /192
+   original_no  0 0 0 192 /192
+G3 H1. Each /384, pairs /192, U held means still. Speech held within one both pairs premature motion ink.
+   D  384 384 281 384 192 0 0
+   W  250 249 199 244 106 0 0
+   S  384 383 289 383 191 0 0
+   N  384 383 304 383 191 1 0
+   U  382 382 382 382 191 4 0
+   Both /384 after 1 3 6 9 12 internal steps, donor, prior after donation and erase. 6 6 383 383 383 383 0 0
+G3 O1 placement. Whole trials, pairs /160 when applicable, coverage, stray and earlier contact
+   S   640/640 n/a 1.000 0.000 0
+   D   320/320 160 1.000 0.000 0
+   H   99/320 49 1.000 0.000 0
+   WD  320/320 160 1.000 0.000 0
+   WH  120/320 59 1.000 0.000 0
+   L   112/320 55 1.000 0.000 0
+G3 Y1 spoken route /384. Speech held precise both pairs quiet contact
+   D         384 384 361 384 192 371 0
+   W         187 167 155 151 51 344 0
+   L         369 369 334 369 179 244 0
+   own       337 264 233 264 121 244 0
+   donor     34 65 52 24 2 244 0
+   voltage   369 369 369 369 179 244 0
+   clear     128 5 2 0 0 88 0
+   X         347 347 340 347 160 67 0
+G3 Z1. Speech, held, within 1, both /384, sets /192 (D /96), quiet and ink /384
+   C full   384 384 297 384 192 384 0
+   C donor  384 384 297 384 192 384 0
+   C mute   38 12 11 0 0 384 0
+   G full   384 379 273 379 188 384 0
+   G donor  384 379 274 379 188 384 0
+   G mute   36 21 17 3 0 384 0
+   W full   108 89 65 81 10 384 0
+   T full   384 382 270 382 191 384 0
+   D full   384 380 284 380 94 384 0
+   E full   384 383 292 383 191 384 0
+G3 J2. Click, point, both /192. Program control hit. Unwanted clicks, unrelated and absent target
+   F 165 191 164
+   W 165 163 142
+   D 87 149 86
+   X 167 192 167
+   B 165 192 165
+   Tk correct on click and point-only  165 0
+   quiet entirely quiet 384/384, moved 0, pressed 0
+   blank entirely quiet 384/384, moved 0, pressed 0
+G3  S=P L=F T=P J=F P=P D=P E=F U=F N=F
+   FT       F1.P=P F1.B=F F1.D=P F1.V=P F1R.P=P F1R.B=F F1R.D=P F1R.V=P
+   drawing  single=P picture=P
+   trace    old=F new=F
+   carry    original=F fresh=F
+   package  P=P S=P T=P
+   visit    C=F N=F U=F
+   TH       S=F V=F M=F
+   Q1       F=P B=F L=P A=P C=F Q=P
+   Q1R      F=P B=F L=P A=P C=F Q=P X=P
+   W1       D=P C=P N=F L=P A=P Q=P
+   H1       D=P W=F S=P N=P T=P A=P U=P
+   O1       S=P D=P H=F W=F L=F A=F Q=P
+   Y1       D=P W=F L=P X=P Q=F A=F V=P
+   Z1       C=P G=P W=F T=P D=P E=P Q=P A=P
+   J2       F=F W=F D=F X=F B=F Q=P A=F

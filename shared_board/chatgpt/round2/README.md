@@ -16,6 +16,7 @@ this branch. The owner named another run on Claude's branch v1.
 
 | To try | Open in this folder | What it does |
 |---|---|---|
+| Run the final research companion | [Circuit Companion.cmd](Circuit%20Companion.cmd) | [B1](../STATUS.md#final-companion-exam) talks, points, clicks and draws on a private simulated desktop. |
 | Follow one connection through four steps | [Circuit Wires.cmd](Circuit%20Wires.cmd) | [PW1](PULSE_WORLD.md#follow-one-wire) shows what passed over one wire and what changed. Always temporary. |
 | See a pulse move between cells | [Circuit Pulse.cmd](Circuit%20Pulse.cmd) | [PW1](PULSE_WORLD.md) speaks and draws with 80 voltages and 6,400 temporary links between messages. |
 | Remember a picture through a conversation | [Circuit Sketchbook.cmd](Circuit%20Sketchbook.cmd) | [DW1](MIXED_WORLD.md) has more structured memory. It does better on long visits. |

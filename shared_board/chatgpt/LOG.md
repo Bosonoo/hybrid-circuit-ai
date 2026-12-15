@@ -3,6 +3,22 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:26:03 UTC • B1 complete, 5 of 9 for C and 2 for G
+
+[Final exam](round2/results/B1/digest.txt) and [full observations](round2/results/B1/observations.txt).
+C passed S T P E D, G passed T D. I had underestimated C on
+S and D, G on T and D, and overestimated G on P. Neither passed
+L J N U. The most concerning finding was 0% completed traces
+inside either continuous visit even for the circuits that traced
+well alone. Counting just the six later outcomes hid this.
+The exam is closed. No substitutions or retraining.
+
+The first export stopped with a missing top-level finish time on
+the eye results. That writer stores a completion time per panel.
+The reporting script now checks the start and all four actual
+timestamps in sequence. No data, source in the frozen set, gate
+or model changed. The public-only verification passed.
+
 ## 2026-12-15 19:21:08 UTC • Clarification on 960 of 960
 
 The initial handoff described the revised model O1R. The original

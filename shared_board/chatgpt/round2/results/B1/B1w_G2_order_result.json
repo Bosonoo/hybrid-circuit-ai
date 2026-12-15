@@ -1,0 +1,709 @@
+{
+  "continuous": true,
+  "ended": "2026-12-15 18:49:53 UTC",
+  "examples": [
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hello there!",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Bewiniko!",
+        "finished": true,
+        "movement": false,
+        "q": "I am Bewiniko.",
+        "said": "It's good to meet you, Bewiniko!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What can we do for fun?",
+        "said": "We can draw, play a game, sing or tell a story.",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What should we sing?",
+        "finished": true,
+        "movement": false,
+        "q": "I'd love to sing.",
+        "said": "What should we sing?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Tolipuko.",
+        "finished": true,
+        "movement": false,
+        "q": "Tolipuko is my dog.",
+        "said": "Okay, your dog's name is Tolipuko.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Salu.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat is called Salu.",
+        "said": "Okay, your cat's name is Salu.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Tolipuko!",
+        "finished": true,
+        "movement": false,
+        "q": "My dog is with me.",
+        "said": "Hello, Tolipuko!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Bewiniko and Tolipuko!",
+        "finished": true,
+        "movement": false,
+        "q": "Say hello to the two of us.",
+        "said": "Hello, Bewiniko and Tolipuko!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Salu can sing too!",
+        "finished": true,
+        "movement": false,
+        "q": "Can the other one come too?",
+        "said": "Salu can sing too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Tolipuko can sing with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet join us?",
+        "said": "Yes, Tolipuko can sing with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your dog, Tolipuko.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet joined us first?",
+        "said": "Your dog, Tolipuko.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Bewiniko!",
+        "finished": true,
+        "movement": false,
+        "q": "I need to go now.",
+        "said": "See you later, Bewiniko!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hello there!",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Bewiniko!",
+        "finished": true,
+        "movement": false,
+        "q": "I am Bewiniko.",
+        "said": "It's good to meet you, Bewiniko!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What can we do for fun?",
+        "said": "We can draw, play a game, sing or tell a story.",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What game should we play?",
+        "finished": true,
+        "movement": false,
+        "q": "I'd love to play a game.",
+        "said": "What game should we play?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Tolipuko.",
+        "finished": true,
+        "movement": false,
+        "q": "Tolipuko is my dog.",
+        "said": "Okay, your dog's name is Tolipuko.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Salu.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat is called Salu.",
+        "said": "Okay, your cat's name is Salu.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Tolipuko!",
+        "finished": true,
+        "movement": false,
+        "q": "My dog is with me.",
+        "said": "Hello, Tolipuko!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Bewiniko and Tolipuko!",
+        "finished": true,
+        "movement": false,
+        "q": "Say hello to the two of us.",
+        "said": "Hello, Bewiniko and Tolipuko!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Salu can play too!",
+        "finished": true,
+        "movement": false,
+        "q": "Can the other one come too?",
+        "said": "Salu can play too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Tolipuko can play with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet join us?",
+        "said": "Yes, Tolipuko can play with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your dog, Tolipuko.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet joined us first?",
+        "said": "Your dog, Tolipuko.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Bewiniko!",
+        "finished": true,
+        "movement": false,
+        "q": "I need to go now.",
+        "said": "See you later, Bewiniko!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hello there!",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Bewiniko!",
+        "finished": true,
+        "movement": false,
+        "q": "I am Bewiniko.",
+        "said": "It's good to meet you, Bewiniko!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What can we do for fun?",
+        "said": "We can draw, play a game, sing or tell a story.",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What should we sing?",
+        "finished": true,
+        "movement": false,
+        "q": "I'd love to sing.",
+        "said": "What should we sing?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Tolipuko.",
+        "finished": true,
+        "movement": false,
+        "q": "Tolipuko is my dog.",
+        "said": "Okay, your dog's name is Tolipuko.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Salu.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat is called Salu.",
+        "said": "Okay, your cat's name is Salu.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Salu!",
+        "finished": true,
+        "movement": false,
+        "q": "My cat is with me.",
+        "said": "Hello, Salu!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Bewiniko and Salu!",
+        "finished": true,
+        "movement": false,
+        "q": "Say hello to the two of us.",
+        "said": "Hello, Bewiniko and Salu!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Tolipuko can sing too!",
+        "finished": true,
+        "movement": false,
+        "q": "Can the other one come too?",
+        "said": "Tolipuko can sing too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Salu can sing with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet join us?",
+        "said": "Yes, Salu can sing with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your cat, Salu.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet joined us first?",
+        "said": "Your cat, Salu.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Bewiniko!",
+        "finished": true,
+        "movement": false,
+        "q": "I need to go now.",
+        "said": "See you later, Bewiniko!",
+        "turn": "bye"
+      }
+    ],
+    [
+      {
+        "contact": false,
+        "expected": "Hi! What is your name?",
+        "finished": true,
+        "movement": false,
+        "q": "Hello there!",
+        "said": "Hi! What is your name?",
+        "turn": "hello"
+      },
+      {
+        "contact": false,
+        "expected": "It's good to meet you, Bewiniko!",
+        "finished": true,
+        "movement": false,
+        "q": "I am Bewiniko.",
+        "said": "It's good to meet you, Bewiniko!",
+        "turn": "user"
+      },
+      {
+        "contact": false,
+        "expected": "We can draw, play a game, sing or tell a story.",
+        "finished": true,
+        "movement": false,
+        "q": "What can we do for fun?",
+        "said": "We can draw, play a game, sing or tell a story.",
+        "turn": "options"
+      },
+      {
+        "contact": false,
+        "expected": "What game should we play?",
+        "finished": true,
+        "movement": false,
+        "q": "I'd love to play a game.",
+        "said": "What game should we play?",
+        "turn": "choice"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your dog's name is Tolipuko.",
+        "finished": true,
+        "movement": false,
+        "q": "Tolipuko is my dog.",
+        "said": "Okay, your dog's name is Tolipuko.",
+        "turn": "first"
+      },
+      {
+        "contact": false,
+        "expected": "Okay, your cat's name is Salu.",
+        "finished": true,
+        "movement": false,
+        "q": "My cat is called Salu.",
+        "said": "Okay, your cat's name is Salu.",
+        "turn": "second"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Salu!",
+        "finished": true,
+        "movement": false,
+        "q": "My cat is with me.",
+        "said": "Hello, Salu!",
+        "turn": "visitor"
+      },
+      {
+        "contact": false,
+        "expected": "Hello, Bewiniko and Salu!",
+        "finished": true,
+        "movement": false,
+        "q": "Say hello to the two of us.",
+        "said": "Hello, Bewiniko and Salu!",
+        "turn": "together"
+      },
+      {
+        "contact": false,
+        "expected": "Tolipuko can play too!",
+        "finished": true,
+        "movement": false,
+        "q": "Can the other one come too?",
+        "said": "Tolipuko can play too!",
+        "turn": "other"
+      },
+      {
+        "contact": false,
+        "expected": "Yes, Salu can play with us!",
+        "finished": true,
+        "movement": false,
+        "q": "Can my pet join us?",
+        "said": "Yes, Salu can play with us!",
+        "turn": "join"
+      },
+      {
+        "contact": false,
+        "expected": "Your cat, Salu.",
+        "finished": true,
+        "movement": false,
+        "q": "Which pet joined us first?",
+        "said": "Your cat, Salu.",
+        "turn": "remember"
+      },
+      {
+        "contact": false,
+        "expected": "See you later, Bewiniko!",
+        "finished": true,
+        "movement": false,
+        "q": "I need to go now.",
+        "said": "See you later, Bewiniko!",
+        "turn": "bye"
+      }
+    ]
+  ],
+  "inputs": "aa1f6b878b399940c17823effe946d9a",
+  "meta": {
+    "elapsed": 1240.975,
+    "ended": "2026-12-15 17:24:53 UTC",
+    "milestones": [
+      {
+        "loss": 6.66944377,
+        "step": 300
+      },
+      {
+        "loss": 4.5562443,
+        "step": 600
+      },
+      {
+        "loss": 4.49644368,
+        "step": 900
+      },
+      {
+        "loss": 4.48527425,
+        "step": 1200
+      },
+      {
+        "loss": 4.48844767,
+        "step": 1500
+      },
+      {
+        "loss": 4.46028971,
+        "step": 1800
+      },
+      {
+        "loss": 4.47003988,
+        "step": 2100
+      },
+      {
+        "loss": 4.46617147,
+        "step": 2400
+      },
+      {
+        "loss": 4.45739217,
+        "step": 2700
+      },
+      {
+        "loss": 4.45529867,
+        "step": 3000
+      },
+      {
+        "loss": 4.44436727,
+        "step": 3300
+      },
+      {
+        "loss": 4.44980998,
+        "step": 3600
+      },
+      {
+        "loss": 4.45444336,
+        "step": 3900
+      },
+      {
+        "loss": 4.44526978,
+        "step": 4200
+      },
+      {
+        "loss": 4.4422758,
+        "step": 4500
+      },
+      {
+        "loss": 4.44581014,
+        "step": 4800
+      },
+      {
+        "loss": 4.43527059,
+        "step": 5100
+      },
+      {
+        "loss": 4.43895955,
+        "step": 5400
+      },
+      {
+        "loss": 4.4404895,
+        "step": 5700
+      },
+      {
+        "loss": 4.44121379,
+        "step": 6000
+      },
+      {
+        "loss": 4.44296997,
+        "step": 6300
+      },
+      {
+        "loss": 4.43866374,
+        "step": 6600
+      },
+      {
+        "loss": 4.43444458,
+        "step": 6900
+      },
+      {
+        "loss": 4.42680827,
+        "step": 7200
+      },
+      {
+        "loss": 4.43313395,
+        "step": 7500
+      },
+      {
+        "loss": 4.44027791,
+        "step": 7800
+      },
+      {
+        "loss": 4.43087972,
+        "step": 8100
+      },
+      {
+        "loss": 4.4243632,
+        "step": 8400
+      },
+      {
+        "loss": 4.43775513,
+        "step": 8700
+      },
+      {
+        "loss": 4.43849325,
+        "step": 9000
+      },
+      {
+        "loss": 4.43172729,
+        "step": 9300
+      },
+      {
+        "loss": 4.43266805,
+        "step": 9600
+      }
+    ],
+    "model_hash": "f0002398ef61560a4d80d002c30631a5f5249157d0ff621478806cb29bc0a458",
+    "model_parent": "757b32fb999e423ed1e167ab083b76c76f0f1a15cc2dbe9ab4eafe7e4d63ef11",
+    "name": "G2",
+    "parent": "156c9360d3c36bcc5e5c453e",
+    "practice": "3d0a0c14894252a6d544c42f",
+    "previous": "Z1R",
+    "started": "2026-12-15 17:04:10 UTC",
+    "state": 128124,
+    "total": 5126892,
+    "trainable": 137131,
+    "updates": 9600
+  },
+  "name": "G2",
+  "order": [
+    0,
+    1,
+    6,
+    7,
+    2,
+    3,
+    4,
+    5,
+    9,
+    8,
+    10,
+    11
+  ],
+  "score": {
+    "activity": {
+      "join": 511,
+      "other": 512
+    },
+    "all": {
+      "exact": 511,
+      "n": 512,
+      "sets": 127
+    },
+    "exact": 6143,
+    "finished": 6144,
+    "hand": {
+      "ink": 106,
+      "move": 200,
+      "n": 6144,
+      "no_false_events": 406,
+      "quiet": 5944
+    },
+    "late": {
+      "exact": 511,
+      "n": 512,
+      "sets": 127
+    },
+    "literal": {
+      "bye": 512,
+      "join": 512,
+      "other": 512,
+      "remember": 512,
+      "together": 512
+    },
+    "main": {
+      "exact": 511,
+      "n": 512,
+      "sets": 127
+    },
+    "speech": {
+      "bye": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "choice": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "first": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "hello": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "join": {
+        "exact": 511,
+        "n": 512,
+        "sets": 127
+      },
+      "options": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "other": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "remember": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "second": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "together": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "user": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      },
+      "visitor": {
+        "exact": 512,
+        "n": 512,
+        "sets": 128
+      }
+    },
+    "turns": 6144
+  },
+  "source": "J2R",
+  "started": "2026-12-15 18:49:50 UTC"
+}

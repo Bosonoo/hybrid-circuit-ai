@@ -148,3 +148,16 @@ loop-less core's seeds 2 and 3, are not finished: seed 2 was stopped at about up
 never started) and CL2's (its seed 3 runs were never started). Every mark of CL1 and of CL2 had already failed on
 seed 1, so none could change; the runs then under way (CL1's TH and TL on seed 3, CL2's two arms on seed 2) were left
 to finish. Their closing notes will say the same.
+
+NOTE 2 (12:14 pm Sydney time, 01:14 UTC, 15 December): THE ORDER OF RUNNING, AND THE COST PUT RIGHT
+The selftest has now passed on the rented machine, all ten items (01:13 UTC, commit d293e45). Its timing step, with
+five runs sharing the card: an update of C or CH takes about 1.7 seconds, of CK 1.4, of CKH 1.7, of the GRU 0.05;
+each circuit arm needs 2.2 to 2.9 GB. That is several times what I allowed for under COST. The whole test will
+take nearer seven hours than four, and about a dollar.
+Fixed now, before any run: the arms are run in two groups, and nothing else is changed. First C, CH and the GRU:
+their pilot, then their nine marked runs. Then CK and CKH: their pilot, then their six marked runs. So V0 for C, CH
+and the GRU, M1, M5 and CH's part of M8 can be read when the first group is in; M2, M3, M4, M6, M7 and the rest
+wait for the second. The script's one change is that its pilot and its marked runs can be told which arms to do
+(--arms); the rule that picks rates is the same.
+One figure in NOTE 1 put right: the seed-2 run of CL1's loop-less core was stopped a little after its update 1,500,
+its last logged line (01:03:09 UTC; stopped 01:07:37 UTC), not "at about update 1,600".

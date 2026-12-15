@@ -29,8 +29,8 @@ Every run is tested from rest and also carried on from the state its practice st
 usage (from lane_bench/):
   python -I -B -u circuit_lang3.py check
   python -I -B -u circuit_lang3.py run --arm CKH --seed 1 --lr 0.05 [--tag pilot --stop 600] [--fast]
-  python -I -B -u circuit_lang3.py pilot [--jobs 4]      the pilot's runs, then the rates the marked runs use
-  python -I -B -u circuit_lang3.py all [--jobs 5]        the fifteen marked runs, then the digest
+  python -I -B -u circuit_lang3.py pilot [--jobs 4] [--arms C,CH,GRU]   the pilot's runs, then the rates chosen
+  python -I -B -u circuit_lang3.py all [--jobs 5] [--arms C,CH,GRU]     the marked runs, then the digest
   python -I -B -u circuit_lang3.py digest
 """
 import argparse
@@ -677,15 +677,17 @@ def launch(specs, jobs):
     print(f"{time.strftime('%H:%M:%S')} all ended; {bad} with a non-zero return code", flush=True)
 
 
-def pilot(jobs):
+def pilot(jobs, arms=ARMS):
     """Every arm at its two starting rates; then, as long as an arm's better rate is at the edge of what it has
-    tried, one more rate past that edge, at most MAX_STEPS times each way. The same rule for every arm."""
+    tried, one more rate past that edge, at most MAX_STEPS times each way. The same rule for every arm. `arms`: the
+    arms to do now (pass marks, NOTE 2: the arms are run in two groups); the rates already chosen for others stay."""
     Pl = lambda a, lr: (a, PILOT_SEED, lr, "pilot", PILOT_STOP)  # noqa: E731
+    OUT.mkdir(parents=True, exist_ok=True)
     have = {(a, lr) for a, lr, *_ in pilot_rows()}
-    launch([Pl(a, PILOT_RATES[a][i]) for i in (0, 1) for a in ARMS if (a, PILOT_RATES[a][i]) not in have], jobs)
+    launch([Pl(a, PILOT_RATES[a][i]) for i in (0, 1) for a in arms if (a, PILOT_RATES[a][i]) not in have], jobs)
     while True:
         rows = pilot_rows()
-        more = [(a, wider(rows, a)) for a in ARMS]
+        more = [(a, wider(rows, a)) for a in arms]
         more = [Pl(a, lr) for a, lr in more if lr is not None]
         if not more:
             break
@@ -693,8 +695,10 @@ def pilot(jobs):
     rows = pilot_rows()
     for row in rows:
         print("  %s lr %g: %.4f bits (%d updates, %.0f s)" % row, flush=True)
-    pick = {a: best(rows, a)[1] for a in ARMS}
-    (OUT / "rates.json").write_text(json.dumps(pick))
+    rates = OUT / "rates.json"
+    pick = json.loads(rates.read_text()) if rates.exists() else {}
+    pick.update({a: best(rows, a)[1] for a in arms})
+    rates.write_text(json.dumps(pick))
     print(f"rates for the marked runs: {pick}", flush=True)
 
 
@@ -1080,7 +1084,10 @@ def main():
     ap.add_argument("--cpu", action="store_true")
     ap.add_argument("--fast", action="store_true", help="compile the looped layer's beat function")
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--arms", default=",".join(ARMS), help="the arms to pilot or run now, for example C,CH,GRU")
     a = ap.parse_args()
+    arms = tuple(a.arms.split(","))
+    assert set(arms) <= set(ARMS), f"arms are {ARMS}"
     dev = "cuda" if torch.cuda.is_available() and not a.cpu else "cpu"
     if dev == "cuda":
         torch.backends.cuda.matmul.allow_tf32 = True
@@ -1092,12 +1099,12 @@ def main():
     elif a.cmd == "run":
         run(a.arm, a.seed, dev, a.lr, a.tag, a.stop)
     elif a.cmd == "pilot":
-        pilot(a.jobs)
+        pilot(a.jobs, arms)
     elif a.cmd == "all":
         pick = json.loads((OUT / "rates.json").read_text())
-        assert set(pick) == set(ARMS), "the pilot has not chosen a rate for every arm"
+        assert set(arms) <= set(pick), "the pilot has not chosen a rate for every arm asked for"
         todo = [(arm, s, pick[arm], "", None) for s in SEEDS for arm in ("GRU", "CKH", "CK", "CH", "C")
-                if not (OUT / f"{arm}_s{s}.json").exists()]
+                if arm in arms and not (OUT / f"{arm}_s{s}.json").exists()]
         launch(todo, a.jobs)
         digest()
     else:

@@ -141,3 +141,47 @@ WHERE: the second machine, six side by side, about two hours (about USD 1). v1 r
 15:16 UTC, is stopped again at a saved place to make room and carried on afterwards; it is the yardstick and can wait.
 MY CHANCES: L1 passes for CFL 25%, for CFB 25%; the loop cells' share rises above 0.25 on every seed 70%; T1 passes
 for either 30% (it needs seed 3 to come within 2 points of 83.77); the rule's choice changes from CF 15%.
+
+NOTE 4 (3:43 am Sydney time on 16 December, 16:43 UTC on 15 December): THE REVISION'S RESULT. STEPPING FASTER, THE LOOP IS
+USED AND HELPS ON AVERAGE; T1 AND L1 STILL MISS ON SEED 3; BY THE RULE IT STAYS CF
+The six runs went side by side on the second machine from 15:24:53 UTC to about 16:38 UTC (0.71 s an update for
+CFB, 0.66 for CFL). The digest was copied out at 16:41 UTC (results/circuit_lang7r/digest.txt in the repository,
+10,806 bytes, sha256 49bd7150d765bb486b21c2a4a7f306231c4cc8973a16bb4fb404bfea1e5e84a4, checked) and the marks
+recomputed from it. Seeds 1, 2, 3; CF is CL6's run of the same seed.
+                                  CF                     CFB, revision          CFL, revision
+  told                    78.04 76.67 83.77      84.27 82.77 80.14      80.06 78.66 79.03
+  worked (cups, count,
+  light)                  68.78 70.95 79.52      81.76 76.86 74.85      74.08 73.20 71.17
+  "I don't know."         77.55 79.70 78.72      98.37 93.70 99.11      91.02 91.17 92.62
+  11 turns or more        51.67 46.67 63.89      66.11 68.33 60.56      56.11 60.56 57.78
+  sessions of 30-48 turns 64.87 63.19 71.87      74.11 72.55 68.02      68.29 65.92 67.57
+  bits a character        0.1526 0.1558 0.1534   0.1448 0.1442 0.1451   0.1476 0.1482 0.1472
+  worked, loop cut                               56.84 35.97 25.97      24.73 34.25  3.72
+  "I don't know.", reset held shut                7.47 23.71 29.58
+  CFB  V0 PASSES.  T1 FAILS: seeds 1 and 2 are 6.23 and 6.10 above CF's, seed 3 is 3.63 below (2 are allowed).
+       L1 FAILS: 12.98 and 5.91 above on seeds 1 and 2, 4.67 below on seed 3 (the mark asks 8 above on each).
+       L2 PASSES: with the loop cut the worked threads fall by 24.92, 40.89 and 48.88 points.
+       R1 PASSES (93.70 to 99.11).  R2 PASSES.
+  CFL  V0 PASSES.  T1 FAILS (seed 3: 4.74 below).  L1 FAILS (5.30 and 2.25 above, 8.35 below).
+       L2 PASSES (the worked threads fall by 49.35, 38.95 and 67.45 points).
+  THE RULE: no arm passes T1, so by the rule written before the runs the network stays CF.
+This was the one revision. Nothing more is run under these marks.
+WHAT IT SHOWS, BESIDE THE MARKS
+  The loop was starved, not useless. At 0.00032 a step its output weights barely grew and cutting it cost CFB 3 to
+  12 points on the worked threads. At 0.002 the network leans on it: cut, CFB falls by 25 to 49 points.
+  Over the three seeds CFB's mean is above CF's on every line: told 82.39 against 79.49; worked 77.82 against
+  73.08; "I don't know." 97.06 against 78.66; 11 turns or more 65.00 against 54.08; sessions of 30-48 turns 71.56
+  against 66.64; and it pays fewer bits a character on every seed. By thread, means: cups 78.96 against 74.13,
+  counting 69.73 against 66.90, the light 84.78 against 78.22.
+  What turns T1 and L1 against it is seed 3, where CF's own run is its best by 6 to 7 points (83.77 told, 79.52
+  worked). A mark held against the same seed with a 2-point allowance cannot tell a better arm from a lucky seed
+  of the old one. I wrote it that way (NOTE 2 says so) and it stands.
+  The loop alone (CFL) is level with CF on the means (told 79.25, worked 72.82) and says "I don't know." 91 to 93
+  times in 100 without a reset line. The gain over CF is with both parts together.
+  The swap and the count are still wrong in seed 1's sample session: the ball stays under the left cup, and it
+  says four apples where five is right.
+MY CHANCES AGAINST WHAT HAPPENED: L1 25% for each arm (failed for both); T1 30% (failed); the rule's choice changes
+15% (it did not). The loop cells' share of the drive was not measured again; the loop-cut test says it directly.
+WHAT FOLLOWS: nothing changes in v1, which the owner named at 16:02 UTC (run 2's network, CF). For v1.1 he has
+asked for a better network. Whether CFB with these rates is one is a new question and gets new marks of its own,
+written before its runs, on the text v1.1 will be taught: pass_marks_v1_pilot3.txt.

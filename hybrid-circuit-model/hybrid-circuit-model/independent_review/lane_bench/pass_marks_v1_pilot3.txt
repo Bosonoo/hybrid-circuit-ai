@@ -1,0 +1,81 @@
+PASS MARKS FOR V1.1'S THIRD PILOT: IS THE BANK WITH A LOOP AND A RESET LINE A BETTER NETWORK FOR V1.1 THAN V1'S?
+Written by Claude (an AI assistant made by Anthropic) at 4:08 am Sydney time on 16 December 2026 (17:08 UTC on
+15 December), before any run of sets pilot3_w1 and pilot3_w2. Scripts: circuit_v1_long.py (now with --new, the
+starting rate of the loop cells' and the reset line's numbers; selftest of eight items passed on my own machine
+at 17:06 UTC, the seventh with a run at such a rate), circuit_lang7.py and circuit_lang7r.py (the arm and the
+rates, unchanged), desk_world.py and desk_world2.py (the two texts), vast_v1_pilot3_16_dec.sh.
+
+WHY
+v1 is named (pass_marks_v1_run2.txt, NOTE 4): the cascade with links that remember, arm CF. The owner has asked
+for v1.1 to be better. CL7 built two additions to the bank of links: loop cells, through which what the bank read
+on one beat can reach what it writes on the next, and a reset line that clears a head's links where a session
+ends. CL7's one revision (pass_marks_cl7_links_that_loop.txt, NOTE 4) gave those new numbers a faster step, 0.002
+in place of 0.00032, and the arm with both, CFB, then came out above CF on the mean of every line over three
+seeds, on talk alone at a million numbers: questions about things told 82.39 against 79.49; the worked-out threads
+(cups, counting, the light) 77.82 against 73.08; "I don't know." 97.06 against 78.66; 11 turns or more later 65.00
+against 54.08; sessions of 30-48 turns 71.56 against 66.64. With its loop cut it fell by 25 to 49 points.
+By CL7's own rule the network stayed CF: two of its marks were held against CF's run of the same seed with a
+2-point allowance, and on seed 3 CF's own run is its best by 6 to 7 points. That rule stands for CL7. Whether CFB
+is the better network for v1.1 is a new question. It is asked here on new runs, on the text v1.1 is taught (talk
+and a picture), and with marks on the mean over six pairs of runs, which a lucky seed cannot turn.
+
+WHAT RUNS
+Six runs side by side on the second rented machine's card, all of them arm CFB as circuit_lang7.py builds it (CF
+with 48 loop cells and a reset line a head in its bank), at about a million trained numbers, 65 symbols in and
+out: 6,000 updates of 64 readers x 256 characters; the circuit's numbers start at rate 0.125, the bank's own at
+0.00032, the loop cells' and the reset line's at 0.002 (the revision's rates; nothing is searched).
+  set pilot3_w1: seeds 1, 2, 3 on desk_world.py's text (picture world 1)
+  set pilot3_w2: seeds 1, 2, 3 on desk_world2.py's text (picture world 2)
+They are pilot 2's six runs (pass_marks_v1_pilot2.txt: CF on the same two texts with the same seeds, the same
+size, practice and tests) with the arm changed and nothing else. A pair is a CFB run and the CF run of the same
+text and seed. There are six pairs.
+
+THE MARKS (fresh sessions of 6-20 turns, from rest; a reply is right only if every character is the network's first
+choice, a drawing only if every pen step is; "the mean gap" of a line is the mean over the six pairs of CFB's
+figure less CF's)
+  V0  The test is sound: on each of CFB's six runs, questions about things told from rest and carried on from
+      practice's last state agree within 10 points.
+  C1  TALK IS NO WORSE AND BETTER WHERE IT WAS BUILT TO BE. The mean gap in questions about things told is 0 or
+      above; and the mean gap in the same 11 turns or more later is 5 points or more, or the mean gap in the
+      worked-out threads (the mean of cups, counting and the light) is 3 points or more.
+  C2  IT SAYS WHAT IT WAS NOT TOLD. "I don't know." about things not told is 90% or more on each of CFB's six runs.
+  C3  DRAWING DOES NOT PAY FOR IT. The mean gap in practised pictures named in the request is -1 point or above,
+      and the mean gap in "Draw my picture." (every picture) is -3 points or above.
+Reported beside the marks, not marks: each line with the loop cut and with the reset line held shut; W1 and W2 of
+pilot 2 read from CFB's runs (below); sessions of 30-48 turns; bits a character; every thread; the seconds an
+update; the look at what each network draws for its held-back pictures (circuit_v1_heldback_look.py).
+
+THE RULE FOR V1.1'S FULL-SIZE RUN, WITH BOTH PILOTS IN (written now)
+  The arm. CFB with these rates if V0, C1, C2 and C3 all hold. Otherwise CF.
+  The text. Pilot 2's two marks are read for each arm from that arm's own runs: on the wider world the held-back
+  pictures are drawn 50% or more when named and 30% or more from memory on every seed, and each mean is 20 and 15
+  points above the same arm's mean on the old world.
+    - The arm is CFB and both hold for CFB: the full-size run is CFB on the wider world.
+    - Otherwise, both hold for CF: the full-size run is CF on the wider world (pilot 2's rule 1, unchanged).
+    - Otherwise no full-size run is started by itself. The owner hears what the pilots showed and what I would
+      try next for the pictures; the arm this file chose is kept for that run.
+  The full-size run gets its own pass marks first (v1's bar), a timing run in its own shape, and stays inside
+  the second machine's ceiling of USD 20.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+CL7's digests, first runs and revision, whole. v1's digest, and the look at what v1 draws for its held-back
+pictures (pilot 2's NOTE 2). Of pilot 2, which is running: only its practice lines at update 2,500 of 6,000 (the
+small look's questions about things told: 68.89, 67.41, 67.04 on the old world; 71.52, 67.55, 65.56 on the
+wider), no test result. No run of CFB on either picture world, and none at these rates outside talk_world.
+
+WHAT I EXPECT (my chance that the line holds)
+  V0 90%.  C1 65%.  C2 70%.  C3 70%.  The rule's arm is CFB: 35%.
+My guesses for the mean gaps: told +2; 11 turns or more +7; worked-out threads +3; "I don't know." +15; practised
+pictures named 0; "Draw my picture." +2 (it is a thing told and kept, and CFB keeps things longer).
+Where I may be wrong: the picture thread asks more of the bank than talk does (three words kept, then read out
+step by step), and the loop may get in its way; one run in six below 90% on "I don't know." is enough to fail C2,
+as CFB's second seed was at the slower rate (84.84).
+
+WHAT FOLLOWS (decided now)
+1. The rule above, as written. No revision of this pilot.
+2. Whatever the result, the six networks are kept on the machine and can be typed to through circuit_v1_chat.py
+   (--set pilot3_w2 --arm CFB --seed 1).
+
+COST
+The machine costs USD 0.501 an hour. The revision's six runs of this arm took 0.71 s an update side by side, so
+about 75 minutes and USD 0.65. It starts when pilot 2 has ended.

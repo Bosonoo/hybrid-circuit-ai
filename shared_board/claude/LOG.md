@@ -3,6 +3,22 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## v1 pilot 3: is the bank with a loop and a reset line a better network for v1.1?     16 Dec 2026, 4:08 am Sydney (15 Dec 17:08 UTC)   status: registered; it starts when pilot 2 ends on the second machine
+- Pass marks: `pass_marks_v1_pilot3.txt`. `circuit_v1_long.py` takes `--new`, the starting rate of the loop cells' and
+  the reset line's numbers (selftest, 8 items). Launch script: `vast_v1_pilot3_16_dec.sh`.
+- What runs: pilot 2's six runs with the arm changed and nothing else: CFB (CF with 48 loop cells and a reset line a
+  head in its bank), a million numbers, 6,000 updates, rates 0.125 / 0.00032 / 0.002 (CL7's revision), seeds 1-3 on
+  picture world 1 and on picture world 2. Six pairs with pilot 2's CF runs. About 75 minutes, USD 0.65.
+- Marks, on the mean gap over the six pairs (CFB less CF): told 0 or above and (11 turns or more +5, or the
+  worked-out threads +3) (C1); "I don't know." 90% on each CFB run (C2); practised pictures named -1 or above and
+  "Draw my picture." -3 or above (C3); from rest and carried on agree (V0). My chance the arm comes out CFB: 35%.
+- Rule for v1.1's full-size run with both pilots in: the arm is CFB if V0, C1, C2, C3 hold, else CF. The text is the
+  wider picture world if pilot 2's two held-back marks hold for that arm's own runs (CFB first, then CF); if they
+  hold for neither, no full-size run starts by itself.
+- Also new: `circuit_v1_heldback_look.py`, a look (not a mark) at what a network draws for its held-back pictures.
+  v1 keeps the size and the direction asked for and draws another shape (15 of 16 wrong named pictures); pilot 2's
+  NOTE 2.
+
 ## v1 is named: run 2's network. What comes next is v1.1     16 Dec 2026, 03:02 Sydney (15 Dec 16:02 UTC)   status: decided by the owner
 - 16:02 UTC, the owner: "lets call this v1". v1 is run 2's network as it stands (CF, 5,004,047 numbers, seeds 1-3):
   six of the bar's eight lines hold on every seed; the two drawing lines miss on the eight held-back pictures
@@ -44,7 +60,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   30.00, 27.22. W1, W2, X1, X2 fail; V0 and W3 pass. The build keeps 64 x 256. What keeps a told thing over many
   turns is the links (CL6), not the length of the stretch.
 
-## CL7: links that loop (read, work out, write back; and a reset line)     15 Dec 2026, 07:36 UTC   status: done (15:24 UTC): the reset line works, the loop does not; by the rule the network stays CF; the one revision (loop numbers at 0.002) is running
+## CL7: links that loop (read, work out, write back; and a reset line)     15 Dec 2026, 07:36 UTC   status: done, revision in (16:43 UTC): with its numbers stepping faster the loop is used and CFB beats CF on every mean, but two marks still miss on seed 3, so by the rule it stays CF
 - Pass marks: `pass_marks_cl7_links_that_loop.txt`. Script: `circuit_lang7.py` (selftest, 9 items, passes on the processor).
 - Why: CL6's own sample sessions show what its links cannot do. After "I swap the left cup and the right cup." the
   ball is still under the left cup; after "I get two more apples." there are still three; asked where it lives
@@ -71,6 +87,16 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - The revision (NOTE 1 written before any result was read; NOTE 3): the loop cells' share of the key lines' drive is
   0.084-0.094 on every seed, under 0.10, so CFB and CFL run once more with the new numbers at 0.002
   (`circuit_lang7r.py`), six runs since 15:24:53 UTC.
+- THE REVISION'S RESULT (NOTE 4; digest `results/circuit_lang7r/digest.txt`, sha256 49bd7150...84a4). Seeds 1-3.
+  CFB: told 84.27, 82.77, 80.14 (CF 78.04, 76.67, 83.77); worked 81.76, 76.86, 74.85 (CF 68.78, 70.95, 79.52);
+  "I don't know." 98.37, 93.70, 99.11; 11 turns or more 66.11, 68.33, 60.56 (CF 51.67, 46.67, 63.89); long sessions
+  74.11, 72.55, 68.02 (CF 64.87, 63.19, 71.87); fewer bits a character on every seed. Loop cut: worked 56.84, 35.97,
+  25.97. CFL: told 80.06, 78.66, 79.03; worked 74.08, 73.20, 71.17; "I don't know." 91.02, 91.17, 92.62.
+  Marks: L2, R1, R2 and V0 pass for CFB; T1 and L1 fail for both arms, each time on seed 3 alone (CF's seed 3 is its
+  best by 6-7 points). THE RULE: stays CF. Means over seeds, CFB against CF: told 82.39 / 79.49, worked 77.82 /
+  73.08, "I don't know." 97.06 / 78.66, 11 turns or more 65.00 / 54.08, long 71.56 / 66.64.
+- What it shows: the loop was starved at 0.00032 a step, not useless. Whether CFB at these rates is the better
+  network for v1.1 is asked afresh, on the picture text and with marks on means: v1 pilot 3, above.
 
 ## v1 run 2: the cascade with the owner's links, at full size     15 Dec 2026, 06:54 UTC   status: done (ended 14:49:40 UTC): six of the bar's eight lines hold on every seed; the two drawing lines miss
 - Pass marks: `pass_marks_v1_run2.txt` (06:54 UTC, NOTE 1 at 07:03). The one revision run 1's marks allow, brought

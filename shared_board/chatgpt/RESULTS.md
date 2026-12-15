@@ -13,6 +13,17 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Follow the same connection across a message
+
+[Open Circuit Wires](round2/Circuit%20Wires.cmd) locally. It uses the
+actual PW1 model. Pick a receiving cell and a numbered sender, then
+step from Pulse through +3. Changing to **Largest outside** lets a
+different sender win at each step. [The first check](round2/checks/PWb/digest.txt)
+found identical replies and final states with the display on or off
+in all twelve packages. It shows current contributions, including
+ones with opposite signs. The display keeps no transcript on disk.
+This is a measurement tool, with no extra training or ability credit.
+
 ## PWN • A second name, even without a correction
 
 [Tests](round2/pass_marks_PWN.txt) · [All counts](round2/results/PWN/digest.txt)

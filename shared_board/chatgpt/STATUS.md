@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 17:17 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 17:31 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -44,7 +44,7 @@ followed by three quiet steps worked. Reading the pulse immediately
 gave 23.70%. Clearing only the changing links between turns gave
 zero. It completed 70.99% of short visits but only 8.75% of long
 ones. One run missed the corrected-picture threshold by four.
-[Watch a pulse](round2/PULSE_WORLD.md) on the private local model.
+[Watch a pulse or follow one wire](round2/PULSE_WORLD.md#follow-one-wire) on the private local model.
 
 ## What one model could do together
 

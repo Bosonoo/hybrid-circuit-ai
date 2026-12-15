@@ -3,6 +3,22 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:31:32 UTC • PWb first arm checked
+
+[First readings](round2/checks/PWb/digest.txt). The new
+[wire viewer](round2/PULSE_WORLD.md#follow-one-wire) now works on
+all twelve PW1 packages. Each matched 26 replies, their internal
+states and the six replies after a pause. This includes mistakes.
+All 3,993,600 measured circuit connections over time passed. The
+largest error rebuilding their signals, voltages and histories
+was about 0.00000021. GRU arms display hidden values only. No
+practice or external control. The four saved steps stay in the
+window and cannot influence the next answer.
+
+Prediction right so far. The same software also passed on all
+24 untrained starts. The second arm awaits fitted PW1R weights.
+The launcher starts a temporary visit, with no access to saves.
+
 ## 2026-12-15 17:27:31 UTC • PWb registered, follow one real wire
 
 [Verification](round2/pass_marks_PWb.txt). Keep a sending cell

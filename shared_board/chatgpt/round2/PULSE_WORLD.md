@@ -136,6 +136,49 @@ python -I -B pulse_desk_report.py --export
 python -I -B audit.py PWa
 ```
 
+## Follow one wire
+
+On the machine with the private packages, open
+[Circuit Wires.cmd](Circuit%20Wires.cmd). This starts a temporary
+PW1 C1 session. It does not load or change any saved conversation.
+Use the same examples, or send two statements with different names.
+Select **+1**, click a receiving cell and choose **Largest outside**.
+Read the number after **From**, then choose that numbered sender in
+the list. Now go back to **Pulse** and follow that pair up to **+3**.
+
+* The signed coefficient uses the stored value at the **start** of
+  the step. Multiply the coefficient by the sender's output to get
+  this wire's signed contribution. The new stored value comes into
+  play at the next step. On a fresh circuit the first pulse can
+  alter that history even when the sender's output was zero.
+* The comparison on the last line concerns other cells only. The
+  sensor and the receiving cell's own signal are separate. Select
+  **All inputs** for the whole calculation. A large current alone
+  does not tell us which word or action the model will choose.
+* **Largest outside** recalculates the largest absolute contribution
+  at each step. The sending cell can change. If tied, a single
+  representative appears. A numbered selection keeps the sender.
+  The receiving cell stays selected until another is chosen.
+* In F the coefficient is fixed. In the two GRU arms there is
+  only a display of hidden values. The console tests use private
+  throwaway copies for pause and resume. The launcher keeps no
+  conversation or state on disk.
+
+[PWb checks](pass_marks_PWb.txt) reconstruct all signed transmissions,
+voltages and local histories in double precision. The first check
+uses untrained networks. The second group checks the original pulse
+model. The final group requires the private PW1R packages and
+public PW1R evidence as well.
+
+```sh
+python -I -B wire_desk_test.py
+python -I -B wire_desk_test.py --real --model PW1
+python -I -B wire_desk_report.py --first --export
+python -I -B wire_desk_test.py --real --model PW1R
+python -I -B wire_desk_report.py --export
+python -I -B audit.py PWb
+```
+
 ## PW1R. A local change at each end of a wire
 
 [Protocol](pass_marks_PW1R.txt) · [Earlier weights on an added pair of readers](checks/PW1R/digest.txt)

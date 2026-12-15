@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:03:25 UTC • CPJ finished, two quieter votes can beat one louder vote
+
+[CPJ results](round2/results/CPJ/digest.txt). C passes all seven
+on direct addresses. J X L H were unexpected. On two links in
+either order C passes P A W only, as predicted. On four origins
+C misses even P and therefore A, both unexpected, and misses
+all other marks as predicted. No passes on F G P as predicted.
+The four-origin control is our only contrast holding colour
+counts fixed. Do not claim that counting repeated colours has
+been ruled out. All twelve networks frozen. Unit norm and a single
+externally chosen time, never practised mixtures. No targets for
+how to combine signals at training or inference.
+
 ## 2026-12-15 19:01:15 UTC • CPJ inputs and grader checked before model answers
 
 Verified the supplied signal directions, paths, unchanged queries

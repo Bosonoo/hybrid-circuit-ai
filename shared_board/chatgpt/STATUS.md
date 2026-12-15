@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 18:52 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 19:03 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -218,6 +218,10 @@ differences between seeds. A good average can hide a bad run.
   After a four-step delay C got 1,146 of 1,152 groups right.
   Removing the voltage history just before the pulse gave zero.
   At 32 steps C got 354 and the equal-memory GRU got 973.
+* **Two weaker inputs.** [Fresh simultaneous questions](round2/results/CPJ/digest.txt).
+  On direct associations each weak signal lost alone but together
+  they won in 319 of 576 cases. On a harder control keeping the
+  number of facts per colour fixed, both orders missed the mark.
 * **Which paths should meet?** On [PW1 messages](round2/results/PWX/digest.txt)
   with recent edits the circuit gave all three changed answers
   in 2,212 of 2,304 cases. Keeping the single strongest outgoing

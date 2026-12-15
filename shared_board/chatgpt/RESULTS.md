@@ -13,6 +13,33 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Can two weaker signals beat one strong one?
+
+[Sometimes](round2/results/CPJ/digest.txt). Imagine two address
+signals at 0.65 each for green, one at 1 for blue. We supply a
+single pulse and rescale its total strength to one. The model has
+only ever practised one address at a time. On direct associations
+the circuit got all individual choices right in every world. In
+398 of 576 worlds the blue signal beat both green ones separately.
+In **319** of those, the two green signals together won. In **239**
+the louder one won again under both ways to split the weaker
+votes between two different colours. Each comparison is on the
+same inputs apart from the specified switch. Actual colours and
+order varied. Neither GRU nor the fixed circuit passed any mark.
+
+Adding up the three separate answer scores afterwards would
+also have solved 213 of those 576 strict cases. The two procedures
+[disagreed on which cases](round2/results/CPJ/ratios.txt).
+It would be a mistake to infer a new kind of arithmetic from
+the count alone. The outcomes involve many internal connections.
+
+With two links, strict success fell to 159 and 107 in the two
+orders. Keeping the number of facts of each colour constant
+by using a fourth unasked address gave 58 and 49. That is more
+addresses than the model has practised, and even some single
+queries failed. We cannot yet say whether the agreement effect
+is independent of how often a colour appeared.
+
 ## One model from an evening to the following morning
 
 [The longer visit](round2/results/B1c/digest.txt) surprised me.

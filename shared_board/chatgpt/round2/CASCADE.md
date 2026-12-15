@@ -659,6 +659,34 @@ is a time slice across the variants in CPT order. The three
 colours are 0 through 2 and silence is 3. Identical runs without
 a question are duplicated across variants for matching only.
 
+## CPJ. Can two quieter questions win by agreeing?
+
+Use the frozen CP1 weights. With mutually perpendicular unit
+addresses the three components in a simultaneous query have
+unambiguous relative amplitudes. Use 1 for C, 0.65 for A and
+B, then scale the whole vector to unit length. The experiment
+compares three separate cases with the same question. Two
+sources lead to the same answer in one case. In the other
+two cases one leads somewhere else. T and U add one unasked
+fourth source to keep the counts of each colour fixed.
+
+```sh
+python -I -B pulse_vote_test.py check
+python -I -B pulse_vote_test.py check --device cuda
+python -I -B pulse_vote_report.py --check
+python -I -B pulse_vote_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cuda
+python -I -B pulse_vote_report.py --export
+python -I -B audit.py CP1 CPJ
+```
+
+[Criteria](pass_marks_CPJ.txt) · [Counts](results/CPJ/digest.txt)
+· [All three ratios](results/CPJ/ratios.txt).
+The extra calculation sums the three individual logits after the
+fact. An answer from the network receives exactly one input.
+The study concerns simultaneous signals. No individual internal
+wire is designated A, B or C and their amplitudes can change
+inside the circuit.
+
 ## CAQ. Does the pulse depend on sensitive dynamics?
 
 Disturb all 27 inputs once with a vector independent of the answer

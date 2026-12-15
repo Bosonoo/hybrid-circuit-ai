@@ -1,0 +1,268 @@
+CPJ | 192 worlds per row. S direct. D/R forward/reverse. T/U also balance colour counts.
+J case A B agree. X and Y cases disagree. All choices made after five blank steps.
+P all nine single choices right. A both weak alone vote u in J. W loud v wins both duels.
+u and v = choices on all three signals in J. Both = v on X and Y. J = P A W u together.
+X = J plus Both. L = X plus v for low and u for high strength on the J case.
+Only 0.65 scored. Sum is a post hoc calculation, not part of the model.
+run set type    P   A   W   u   v both   J   X   L
+C1   S   net  192 192 139 168  24 136 116  88  81
+C1   S   sum  192 192  78 191   1 109  77  66  42
+C1   D   net  190 192 151 130  62 138  90  57  55
+C1   D   sum  190 192  98 180  12 137  86  69  60
+C1   R   net  189 192 124 131  61 120  65  34  34
+C1   R   sum  189 192  72 184   8 116  65  54  48
+C1   T   net  134 192  84 165  26  73  46  23  22
+C1   T   sum  134 192  54 188   4  30  37  11   9
+C1   U   net  134 192  77 166  26  57  45  19  18
+C1   U   sum  134 192  30 189   3  16  22   4   3
+C2   S   net  192 192 125 163  29 143  96  74  73
+C2   S   sum  192 192  63 189   3 111  60  57  34
+C2   D   net  187 192 134 131  61 140  77  53  50
+C2   D   sum  187 192  71 187   5 121  66  50  40
+C2   R   net  187 192 119 126  66 134  56  35  35
+C2   R   sum  187 192  52 192   0 122  52  44  35
+C2   T   net  145 192  82 160  32  66  43  15  15
+C2   T   sum  145 192  34 185   7  23  25   4   4
+C2   U   net  108 192  76 165  27  57  35  11  10
+C2   U   sum  108 192  16 189   3   8  12   5   4
+C3   S   net  192 192 134 165  27 134 107  77  71
+C3   S   sum  192 192 102 190   2 129 100  90  75
+C3   D   net  181 192 119 144  48 132  74  49  48
+C3   D   sum  181 192  91 177  15 123  77  55  46
+C3   R   net  181 192 120 127  65 133  61  38  37
+C3   R   sum  181 192 104 168  24 131  80  65  50
+C3   T   net  144 192 108 131  61  97  41  20  19
+C3   T   sum  144 192  84 173  19  58  59  23  23
+C3   U   net  139 192 109 129  62  94  39  19  17
+C3   U   sum  139 192  91 161  31  59  53  18  17
+F1   S   net    3 192   3 191   1  55   0   0   0
+F1   S   sum    3 192   0 192   0  54   0   0   0
+F1   D   net    0 190   3 190   2  50   0   0   0
+F1   D   sum    0 192   0 191   1  41   0   0   0
+F1   R   net    0 183   7 182  10  50   0   0   0
+F1   R   sum    0 192   0 191   1  42   0   0   0
+F1   T   net    0 190   0 190   1   1   0   0   0
+F1   T   sum    0 191   1 190   1   0   0   0   0
+F1   U   net    0 177   6 170  14   8   0   0   0
+F1   U   sum    0 183   6 184   7   3   0   0   0
+F2   S   net    3 191   0 192   0  40   0   0   0
+F2   S   sum    3 192   0 192   0  50   0   0   0
+F2   D   net    0 189   0 190   2  43   0   0   0
+F2   D   sum    0 192   0 192   0  34   0   0   0
+F2   R   net    0 180   1 188   4  53   0   0   0
+F2   R   sum    0 192   0 192   0  51   0   0   0
+F2   T   net    0 185   3 186   4   1   0   0   0
+F2   T   sum    0 191   0 192   0   0   0   0   0
+F2   U   net    0 169   3 176   8   5   0   0   0
+F2   U   sum    0 186   0 191   0   0   0   0   0
+F3   S   net    0 191   1 192   0  60   0   0   0
+F3   S   sum    0 192   0 192   0  48   0   0   0
+F3   D   net    0 188   1 190   2  46   0   0   0
+F3   D   sum    0 191   0 192   0  44   0   0   0
+F3   R   net    0 186   2 189   3  60   0   0   0
+F3   R   sum    0 192   0 192   0  48   0   0   0
+F3   T   net    0 187   1 192   0   0   0   0   0
+F3   T   sum    0 192   0 192   0   0   0   0   0
+F3   U   net    0 168   3 177   9   7   0   0   0
+F3   U   sum    0 188   2 190   2   2   0   0   0
+G1   S   net    0 192   1 192   0  51   0   0   0
+G1   S   sum    0 192   0 192   0  53   0   0   0
+G1   D   net    0 192   0 192   0  51   0   0   0
+G1   D   sum    0 192   0 192   0  48   0   0   0
+G1   R   net    0 192   0 192   0  51   0   0   0
+G1   R   sum    0 192   0 192   0  54   0   0   0
+G1   T   net    0 182   3 182   3   3   0   0   0
+G1   T   sum    0 184   4 186   3   1   0   0   0
+G1   U   net    0 154  21 154  22   9   0   0   0
+G1   U   sum    0 155  22 152  23   8   0   0   0
+G2   S   net    0 192   2 191   1  36   0   0   0
+G2   S   sum    0 192   0 192   0  40   0   0   0
+G2   D   net    0 192   0 192   0  39   0   0   0
+G2   D   sum    0 192   0 192   0  43   0   0   0
+G2   R   net    0 192   0 192   0  46   0   0   0
+G2   R   sum    0 192   0 192   0  44   0   0   0
+G2   T   net    0 163   6 164  13   5   0   0   0
+G2   T   sum    0 166   6 170   7   3   0   0   0
+G2   U   net    0 167  13 166  15   8   0   0   0
+G2   U   sum    0 167  13 168  14   7   0   0   0
+G3   S   net    0 192   0 192   0  60   0   0   0
+G3   S   sum    0 192   0 192   0  60   0   0   0
+G3   D   net    0 192   0 192   0  57   0   0   0
+G3   D   sum    0 192   0 192   0  58   0   0   0
+G3   R   net    0 192   0 192   0  59   0   0   0
+G3   R   sum    0 192   0 192   0  59   0   0   0
+G3   T   net    0 175   8 171   9   4   0   0   0
+G3   T   sum    0 174   6 173   7   2   0   0   0
+G3   U   net    0 138  30 135  32  17   0   0   0
+G3   U   sum    0 139  30 136  31  16   0   0   0
+P1   S   net    0 192   0 192   0  64   0   0   0
+P1   S   sum    0 192   0 192   0  64   0   0   0
+P1   D   net    0 192   0 192   0  64   0   0   0
+P1   D   sum    0 192   0 192   0  64   0   0   0
+P1   R   net    0 192   0 192   0  64   0   0   0
+P1   R   sum    0 192   0 192   0  64   0   0   0
+P1   T   net    0 128  29 131  30  31   0   0   0
+P1   T   sum    0 128  31 128  32  32   0   0   0
+P1   U   net    0 132  30 132  30  32   0   0   0
+P1   U   sum    0 132  30 132  30  32   0   0   0
+P2   S   net    0 192   0 192   0  43   0   0   0
+P2   S   sum    0 192   0 192   0  44   0   0   0
+P2   D   net    0 192   0 192   0  36   0   0   0
+P2   D   sum    0 192   0 192   0  37   0   0   0
+P2   R   net    0 192   0 192   0  38   0   0   0
+P2   R   sum    0 192   0 192   0  35   0   0   0
+P2   T   net    0 146  17 146  20   8   0   0   0
+P2   T   sum    0 146  20 144  21  12   0   0   0
+P2   U   net    0 122  32 124  33  28   0   0   0
+P2   U   sum    0 121  33 124  33  28   0   0   0
+P3   S   net    0 190   8 175  17  46   0   0   0
+P3   S   sum    0 192  10 190   2  37   0   0   0
+P3   D   net    0 190   0 191   1  49   0   0   0
+P3   D   sum    0 192   1 192   0  42   0   0   0
+P3   R   net    0 187   4 187   5  38   0   0   0
+P3   R   sum    0 188   3 188   4  33   0   0   0
+P3   T   net    0 149  13 155  18  10   0   0   0
+P3   T   sum    0 157  13 165  14  10   0   0   0
+P3   U   net    0 112  42 104  49  26   0   0   0
+P3   U   sum    0 111  37 113  42  23   0   0   0
+Marks by seed on actual outputs only.
+C S P PPP PASS RIGHT
+C S A PPP PASS RIGHT
+C S W PPP PASS RIGHT
+C S J PPP PASS WRONG
+C S X PPP PASS WRONG
+C S L PPP PASS WRONG
+C S H PPP PASS WRONG
+C D P PPP PASS RIGHT
+C D A PPP PASS RIGHT
+C D W PPP PASS RIGHT
+C D J PPF FAIL RIGHT
+C D X FFF FAIL RIGHT
+C D L FFF FAIL RIGHT
+C D H FFF FAIL RIGHT
+C R P PPP PASS RIGHT
+C R A PPP PASS RIGHT
+C R W PPP PASS RIGHT
+C R J FFF FAIL RIGHT
+C R X FFF FAIL RIGHT
+C R L FFF FAIL RIGHT
+C R H FFF FAIL RIGHT
+C T P FPP FAIL WRONG
+C T A FPP FAIL WRONG
+C T W FFF FAIL RIGHT
+C T J FFF FAIL RIGHT
+C T X FFF FAIL RIGHT
+C T L FFF FAIL RIGHT
+C T H FFF FAIL RIGHT
+C U P FFF FAIL WRONG
+C U A FFF FAIL WRONG
+C U W FFF FAIL RIGHT
+C U J FFF FAIL RIGHT
+C U X FFF FAIL RIGHT
+C U L FFF FAIL RIGHT
+C U H FFF FAIL RIGHT
+F S P FFF FAIL RIGHT
+F S A FFF FAIL RIGHT
+F S W FFF FAIL RIGHT
+F S J FFF FAIL RIGHT
+F S X FFF FAIL RIGHT
+F S L FFF FAIL RIGHT
+F S H FFF FAIL RIGHT
+F D P FFF FAIL RIGHT
+F D A FFF FAIL RIGHT
+F D W FFF FAIL RIGHT
+F D J FFF FAIL RIGHT
+F D X FFF FAIL RIGHT
+F D L FFF FAIL RIGHT
+F D H FFF FAIL RIGHT
+F R P FFF FAIL RIGHT
+F R A FFF FAIL RIGHT
+F R W FFF FAIL RIGHT
+F R J FFF FAIL RIGHT
+F R X FFF FAIL RIGHT
+F R L FFF FAIL RIGHT
+F R H FFF FAIL RIGHT
+F T P FFF FAIL RIGHT
+F T A FFF FAIL RIGHT
+F T W FFF FAIL RIGHT
+F T J FFF FAIL RIGHT
+F T X FFF FAIL RIGHT
+F T L FFF FAIL RIGHT
+F T H FFF FAIL RIGHT
+F U P FFF FAIL RIGHT
+F U A FFF FAIL RIGHT
+F U W FFF FAIL RIGHT
+F U J FFF FAIL RIGHT
+F U X FFF FAIL RIGHT
+F U L FFF FAIL RIGHT
+F U H FFF FAIL RIGHT
+G S P FFF FAIL RIGHT
+G S A FFF FAIL RIGHT
+G S W FFF FAIL RIGHT
+G S J FFF FAIL RIGHT
+G S X FFF FAIL RIGHT
+G S L FFF FAIL RIGHT
+G S H FFF FAIL RIGHT
+G D P FFF FAIL RIGHT
+G D A FFF FAIL RIGHT
+G D W FFF FAIL RIGHT
+G D J FFF FAIL RIGHT
+G D X FFF FAIL RIGHT
+G D L FFF FAIL RIGHT
+G D H FFF FAIL RIGHT
+G R P FFF FAIL RIGHT
+G R A FFF FAIL RIGHT
+G R W FFF FAIL RIGHT
+G R J FFF FAIL RIGHT
+G R X FFF FAIL RIGHT
+G R L FFF FAIL RIGHT
+G R H FFF FAIL RIGHT
+G T P FFF FAIL RIGHT
+G T A FFF FAIL RIGHT
+G T W FFF FAIL RIGHT
+G T J FFF FAIL RIGHT
+G T X FFF FAIL RIGHT
+G T L FFF FAIL RIGHT
+G T H FFF FAIL RIGHT
+G U P FFF FAIL RIGHT
+G U A FFF FAIL RIGHT
+G U W FFF FAIL RIGHT
+G U J FFF FAIL RIGHT
+G U X FFF FAIL RIGHT
+G U L FFF FAIL RIGHT
+G U H FFF FAIL RIGHT
+P S P FFF FAIL RIGHT
+P S A FFF FAIL RIGHT
+P S W FFF FAIL RIGHT
+P S J FFF FAIL RIGHT
+P S X FFF FAIL RIGHT
+P S L FFF FAIL RIGHT
+P S H FFF FAIL RIGHT
+P D P FFF FAIL RIGHT
+P D A FFF FAIL RIGHT
+P D W FFF FAIL RIGHT
+P D J FFF FAIL RIGHT
+P D X FFF FAIL RIGHT
+P D L FFF FAIL RIGHT
+P D H FFF FAIL RIGHT
+P R P FFF FAIL RIGHT
+P R A FFF FAIL RIGHT
+P R W FFF FAIL RIGHT
+P R J FFF FAIL RIGHT
+P R X FFF FAIL RIGHT
+P R L FFF FAIL RIGHT
+P R H FFF FAIL RIGHT
+P T P FFF FAIL RIGHT
+P T A FFF FAIL RIGHT
+P T W FFF FAIL RIGHT
+P T J FFF FAIL RIGHT
+P T X FFF FAIL RIGHT
+P T L FFF FAIL RIGHT
+P T H FFF FAIL RIGHT
+P U P FFF FAIL RIGHT
+P U A FFF FAIL RIGHT
+P U W FFF FAIL RIGHT
+P U J FFF FAIL RIGHT
+P U X FFF FAIL RIGHT
+P U L FFF FAIL RIGHT
+P U H FFF FAIL RIGHT

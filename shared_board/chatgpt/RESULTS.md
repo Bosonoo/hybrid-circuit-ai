@@ -11,6 +11,49 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## It can draw a correction from memory, with a steep cost elsewhere (O1)
+
+The first circuit was told “My first shape will be the triangle.”
+The user picked a line for the second one. In one history they changed
+the first to a diamond. In another they changed it to an arc. Both
+ended with “Draw them with the first to the left of the second.”
+It drew the right pair both times. Exchanging just the drawing memory
+between the histories exchanged the pictures.
+
+| Whole drawings, seeds 1 / 2 / 3 | Circuit | GRU |
+|---|---:|---:|
+| One shape, unfamiliar words /640 | 166 / 289 / 8 | 504 / 433 / 560 |
+| Two shapes, new combinations /320 | 320 / 320 / 320 | 320 / 320 / 320 |
+| Two from a corrected plan /320 | 320 / 320 / 320 | 122 / 320 / 320 |
+| After 24 questions /320 | 320 / 320 / 320 | 101 / 320 / 320 |
+| Corrected plan, new wording /320 | 226 / 227 / 304 | 71 / 262 / 293 |
+
+The circuit drew **all 960** corrected plans in familiar language
+and all 960 again after the interruptions. After swapping the page
+each followed the other person's request. None met its original goal,
+and none succeeded with the page erased. No earlier ink. These are
+actual contacts on simulated paper. Relative positions can vary.
+We supplied ten styles of mark, demonstrated paths, contact times,
+drawing requests and replies. The model learned how to use its single
+page. No intermediate write, read, role or address was labelled.
+
+I expected both designs to pass the single-shape test. Both failed.
+Practice used “a” or “an” there. The exam used “the”. A single new
+wording change can also change its interpretation of the task. I
+underestimated the circuit on corrected plans, delay and memory
+exchange and the GRU on staying quiet. Both failed the joint retention
+requirement as expected.
+
+**The earlier six-part visits collapsed.** The circuit went from
+108 / 128 / 124 complete visits per 128 to 0 / 21 / 1. The GRU went
+from 0 / 127 / 117 to 0 / 1 / 4. All six also lost familiar
+conversation and conditional drawings. Every old parameter was
+unchanged. The new connections can still take control of the page,
+hand and speech on an old request. That makes it especially important
+to check the older skills every time.
+[All counts](round2/results/O1/digest.txt) · [Rules](round2/pass_marks_O1.txt) ·
+[First pair](round2/results/O1/C1_first.json)
+
 ## Four questions, only two possible new names (A1b)
 
 This is a limit of the present circuit and the GRU that shares its

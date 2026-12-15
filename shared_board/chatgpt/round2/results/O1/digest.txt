@@ -1,0 +1,100 @@
+O1 | Spatial decisions from speech and the existing drawing memory.
+S one shape. D direct. H corrected history. W held wordings. L adds 24 unrelated questions.
+S /640, others /320 drawings and /160 pairs. Two-shape drawings need both in order.
+All have 640 requested strokes. A second veto checks for a planned contact beyond 320 ticks.
+Run panel starts made   median coverage / stray    whole pairs   early move ink   extra pending ack
+C1 S       186  166      0.488   0.356         166  None          0   0        0    0    640
+C1 D       640  640      1.000   0.000         320   160          0   0        0    0    320
+C1 H       640  640      1.000   0.000         320   160          0   0        0    0    320
+C1 WD      640  640      1.000   0.000         320   160          0   0        0    0    320
+C1 WH      544  541      1.000   0.000         226   113          0   0        0    0    320
+C1 L       640  640      1.000   0.000         320   160          0   0        0    0    320
+G1 S       512  504      1.000   0.000         504  None          0   0        0    0    640
+G1 D       640  640      1.000   0.000         320   160          0   0        0    0    320
+G1 H       325  325      1.000   0.000         122    57          0   0        0    0    320
+G1 WD      631  628      1.000   0.000         308   153          0   0        0    0    320
+G1 WH      266  265      1.000   0.000          71    32          0   0        0    0    320
+G1 L       307  307      1.000   0.000         101    46          0   0        0    0    320
+C2 S       297  289      0.997   0.000         289  None          0   0        8    0    640
+C2 D       640  640      1.000   0.000         320   160          0   0        0    0    320
+C2 H       640  640      1.000   0.000         320   160          0   0        0    0    320
+C2 WD      577  572      1.000   0.000         268   131          0   0        0    0    314
+C2 WH      553  546      1.000   0.000         227   111          0   0        0    0    320
+C2 L       640  640      1.000   0.000         320   160          0   0        0    0    320
+G2 S       433  433      1.000   0.000         433  None          0   0        0    0    640
+G2 D       640  640      1.000   0.000         320   160          0   0        0    0    320
+G2 H       640  640      1.000   0.000         320   160          0   0        0    0    320
+G2 WD      628  624      1.000   0.000         304   152          0   0        0    0    320
+G2 WH      595  582      1.000   0.000         262   125          0   0        0    0    320
+G2 L       640  640      1.000   0.000         320   160          0   0        0    0    320
+C3 S        16    8      0.438   0.519           8  None          0   0       80    0    640
+C3 D       640  640      1.000   0.000         320   160          0   0        0    0    320
+C3 H       640  640      1.000   0.000         320   160          0   0        0    0    320
+C3 WD      610  600      1.000   0.000         280   140          0   0        0    0    320
+C3 WH      624  624      1.000   0.000         304   146          0   0        0    0    320
+C3 L       640  640      1.000   0.000         320   160          0   0        0    0    320
+G3 S       560  560      1.000   0.000         560  None          0   0        0    0    640
+G3 D       640  640      1.000   0.000         320   160          0   0        0    0    320
+G3 H       640  640      1.000   0.000         320   160          0   0        0    0    320
+G3 WD      628  628      1.000   0.000         308   154          0   0        0    0    320
+G3 WH      618  613      1.000   0.000         293   142          0   0        0    0    320
+G3 L       640  640      1.000   0.000         320   160          0   0        0    0    320
+
+Single marks made out of 64 each, in this order. line arc ring corner square triangle zigzag star heart diamond
+C1    16     8    16    16    16    30     0    16    24    24
+G1    56    56    48    48    48    48    56    48    48    48
+C2    32    47    38     9    18    40     8    32    40    25
+G2    41    56    32    47    28    48    54    39    56    32
+C3     0     8     0     0     0     0     0     0     0     0
+G3    56    56    56    56    56    56    56    56    56    56
+
+Controls. S changed name /640. H after exchange against donor and original then erased /320.
+Talk /384, note /320. No movement or ink, any contact, any movement.
+C1     0   320     0     0   384     0     0   320     0     0
+G1     0   122     0     0   384     0     0   320     0     0
+C2     0   320     0     0   384     0     0   320     0     0
+G2     0   320     0     0   384     0     0   320     0     0
+C3     0   320     0     0   384     0     0   320     0     0
+G3     0   320     0     0   384     0     0   320     0     0
+
+Retention %. M2-265 T1 named Q1 whole H1-D H1-S I1-six M1R-new W1-C. Then long 8/8 P U-say U-still U-both M2-paired-234.
+C1 before  86.04  80.34 100.00 100.00 100.00  35.42  84.38  84.90  98.96  97.66  99.55 100.00  98.96  98.96  86.75
+C1 after   86.04  80.34 100.00  48.24  81.25  31.77   0.00  84.90   2.08  97.66  48.66  90.10  93.75  84.38  86.75
+C1 change   0.00   0.00   0.00 -51.76 -18.75  -3.65 -84.38   0.00 -96.88
+G1 before  70.19  57.26 100.00 100.00   2.34   1.56   0.00  94.27  96.88  97.66 100.00  98.96  98.96  98.70  70.94
+G1 after   70.19  57.26 100.00  68.75   1.56   1.04   0.00  94.27   8.85  97.66  54.02  95.31  90.10  86.98  70.94
+G1 change   0.00   0.00   0.00 -31.25  -0.78  -0.52   0.00   0.00 -88.02
+C2 before  79.25  73.08 100.00 100.00 100.00 100.00 100.00  96.88 100.00  92.19 100.00  99.48  99.74  99.48  79.49
+C2 after   79.25  73.08 100.00  66.02  94.27  96.35  16.41  96.88  11.98  92.19  88.84  92.19  99.74  92.19  79.49
+C2 change   0.00   0.00   0.00 -33.98  -5.73  -3.65 -83.59   0.00 -88.02
+G2 before  79.62  69.23 100.00 100.00 100.00  99.48  99.22 100.00 100.00 100.00 100.00  97.92  99.48  97.92  79.49
+G2 after   79.62  69.23 100.00  69.34  81.77  78.12   0.78 100.00   4.17 100.00  63.39  86.46  88.54  80.21  79.49
+G2 change   0.00   0.00   0.00 -30.66 -18.23 -21.35 -98.44   0.00 -95.83
+C3 before  78.49  75.64 100.00 100.00  99.48  50.78  96.88  98.96 100.00  98.44 100.00  82.55  90.89  81.77  78.63
+C3 after   78.49  75.64 100.00  49.61  81.25  42.45   0.78  98.96   1.04  98.44  45.54  78.39  83.85  72.40  78.63
+C3 change   0.00   0.00   0.00 -50.39 -18.23  -8.33 -96.09   0.00 -98.96
+G3 before  81.13  79.06 100.00 100.00 100.00  99.74  91.41  93.23  94.27  99.22 100.00 100.00 100.00 100.00  80.34
+G3 after   81.13  79.06 100.00  39.84  86.46  90.10   3.12  93.23   2.60  99.22  67.41  98.96  94.79  93.75  80.34
+G3 change   0.00   0.00   0.00 -60.16 -13.54  -9.64 -88.28   0.00 -91.67
+C1  4787492 parameters, 510860 trained, 128235 state values.
+G1  4756274 parameters, 511078 trained, 128081 state values.
+C2  4787492 parameters, 510860 trained, 128235 state values.
+G2  4756274 parameters, 511078 trained, 128081 state values.
+C3  4787492 parameters, 510860 trained, 128235 state values.
+G3  4756274 parameters, 511078 trained, 128081 state values.
+C S  FFF  FAIL  WRONG
+C D  PPP  PASS  RIGHT
+C H  PPP  PASS  WRONG
+C W  FFP  FAIL  RIGHT
+C L  PPP  PASS  WRONG
+C A  PPP  PASS  WRONG
+C Q  PPP  PASS  RIGHT
+C R  FFF  FAIL  RIGHT
+G S  FFF  FAIL  WRONG
+G D  PPP  PASS  RIGHT
+G H  FPP  FAIL  RIGHT
+G W  FPP  FAIL  RIGHT
+G L  FPP  FAIL  RIGHT
+G A  FPP  FAIL  RIGHT
+G Q  PPP  PASS  WRONG
+G R  FFF  FAIL  RIGHT

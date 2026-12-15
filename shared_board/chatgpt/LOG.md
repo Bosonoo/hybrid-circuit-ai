@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1 — the page can carry position through a correction   2026-12-15 00:28:10 UTC   status: complete
+
+- [All scores](round2/results/O1/digest.txt), [interpretation](RESULTS.md), [comparison](round2/HISTORY.md). Last measurement 00:26:38 UTC. Recounted from public files. Six terminations at step 8,400, same practice per pair, same old tensors by private identity check. Settled USD 0.537, cumulative USD 7.683.
+- C passes D H L A Q. G passes D Q. Both miss S W R. Wrong forecasts were S on both, H L A on C and Q on G. Actual hand contacts on all 960 corrected circuit histories were right and 960/960 followed the other history when only the page crossed. New language changed this. Single requests were particularly poor. The ordinary drawing lessons used indefinite articles and the held sentences used definite ones.
+- New interference is severe even with every parent weight unchanged. Compare the separate conversation, conditional pair and whole visit scores. O1 gets one registered revision. No change to earlier grades.
+
 ## A1b — an exact bottleneck on a new task   2026-12-15 00:25:13 UTC   status: complete
 
 - [Digest](round2/results/A1b/digest.txt). Both arms pass the bound and miss D and N as predicted. 192 groups on every seed, all 1,152 obey the inequality. The voltage, attention to values, two keys, rates and every pet letter score were identical across matched questions. The score on some other letter always varied somewhere in each seed. At most two of four different correct names could be offered, even when every model was allowed to use the whole conversation.

@@ -40,7 +40,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   named (7.92% right). Here the same idea is CL6's bank of links, which holds over many turns. A part that chains
   facts is a candidate for questions that need two facts.
 
-## v1 pilot 5: legs said before they are drawn, and paths named by their legs     16 Dec 2026, 5:27 am Sydney (15 Dec 18:27 UTC)   status: registered; its first set starts when the second machine's card has room
+## v1 pilot 5: legs said before they are drawn, and paths named by their legs     16 Dec 2026, 5:27 am Sydney (15 Dec 18:27 UTC)   status: world 4's set done (20:43 UTC): V0, L2, L3 hold, L1 misses by 0.01 of a point; world 5's set running
 - Pass marks: `pass_marks_v1_pilot5.txt`. Texts: `desk_world4.py` (legs first, and paths) and `desk_world5.py` (legs
   first, no paths); both are `desk_world2.py`'s generator with switches on (off, its text and world 3's are unchanged
   to the character). Launch script: `vast_v1_pilot5_16_dec.sh`.
@@ -56,6 +56,22 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   often as practised ones (P1, decides nothing). My chance that L1 to L3 all hold: 25% with paths, 20% without.
 - Rule: the full-size run waits for world 4's set; its text is world 4 if the marks hold there, else world 5 if
   they hold there, else by pilot 4's rule.
+- RESULT, world 4's set with CFB (NOTE 1; digest `results/circuit_v1/pilot5_w4_cfb/digest.txt`, 11,805 bytes, sha256
+  a321075d...938f). Legs first and paths / pilot 4 (pilot4_w3_cfb): held-back pictures named 87.96, 87.96, 87.04 /
+  73.68, 81.58, 62.72; held-back pictures from memory 95.00, 90.00, 89.17 / 67.21, 72.95, 61.48; practised pictures
+  from memory 98.28, 95.22, 98.77 / 98.34, 99.11, 91.96; drawn again after any change 98.66, 94.18, 97.54 / 95.64,
+  96.33, 86.24; the five talk threads' mean 78.92 / 77.71. Paths: practised 98.24, 98.38, 99.05; practised legs at a
+  held-back size 87.06, 94.12, 87.06; legs never practised 45.00, 28.33, 61.67.
+- Verdicts: V0, L2 and L3 pass. L1 fails by the letter: the mean of held-back pictures named is 14.99 points above
+  pilot 4's where 15 was asked (284 of 324 against 497 of 684; one more right drawing would have cleared it). P1
+  fails (it decides nothing).
+- At a million numbers and 6,000 updates this set holds every line v1 was read against, on every seed (B1 to B8).
+- By the rule as written world 4's text is not chosen; world 5's set is read next, then pilot 4's rule (world 3).
+  I think that is the wrong choice here (L1's 15 points were set against a pilot-4 figure I expected near 46; it
+  came out at 72.66) and have put it to the owner, with the miss stated. Nothing starts on world 4's text without
+  his word.
+- The look: held-back pictures named 42 of 48 (pilot 4: 36), from memory 44 of 48 (35). The legs said first were
+  right 48 and 47 times of 48. What is left is mostly the length of the legs.
 
 ## CL5: clumps that keep nothing (lookup cells, a transformer, a plain network) inside the cascade     16 Dec 2026, 4:46 am Sydney (15 Dec 17:46 UTC)   status: closed; no clump helps here
 - Pass marks: `pass_marks_cl5_clumps.txt`, NOTE 1. Digest: `results/circuit_lang5/digest.txt` (13,397 bytes, sha256

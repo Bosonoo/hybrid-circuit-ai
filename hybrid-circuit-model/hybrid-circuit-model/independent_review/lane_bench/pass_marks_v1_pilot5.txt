@@ -119,3 +119,85 @@ WHAT FOLLOWS (decided now)
 COST
 The machine costs USD 0.501 an hour. Three runs side by side take about 35 minutes and six about 45 (CFB: 75).
 USD 0.40 to 0.65 for both sets.
+
+NOTE 1 (7:49 am Sydney time on 16 December, 20:49 UTC on 15 December): desk_world4.py'S SET (LEGS FIRST, AND PATHS).
+V0, L2 AND L3 HOLD; L1 FAILS BY THE LETTER, BY 0.01 OF A POINT. AT THIS SIZE THE SET HOLDS EVERY LINE OF V1'S BAR ON
+EVERY SEED
+The three runs of set pilot5_w4_cfb went side by side on the second machine from 19:25:25 to 20:43:12 UTC (0.73 s an
+update, 3.81 GB each, with pilot 4's CFB set and then this pilot's other set beside them). The digest was copied out
+at 20:45 UTC (results/circuit_v1/pilot5_w4_cfb/digest.txt, 11,805 bytes, sha256
+a321075d15bf93bd1c63d82c63b90bf04682ffb6777d31adec7688a08f57938f, checked) and the marks worked out from it and
+pilot4_w3_cfb's. Arm CFB, seeds 1, 2, 3.
+                                        legs first, and paths   pilot 4 (pilot4_w3_cfb)
+  questions about things told           83.63 77.87 79.65       81.00 81.12 76.74
+  the same, 11 turns or more later      66.45 67.76 61.18       63.87 65.16 54.19
+  the five talk threads' mean           82.35 77.32 77.10       79.09 78.29 75.75
+  "I don't know."                       94.73 92.82 94.09       93.22 90.95 94.87
+  sessions of 30-48 turns               71.03 65.48 67.64       69.43 69.24 63.05
+  "Draw my picture.", every picture     97.86 94.55 97.54       94.15 95.58 87.86
+  practised pictures from memory        98.28 95.22 98.77       98.34 99.11 91.96
+  held-back pictures from memory        95.00 90.00 89.17       67.21 72.95 61.48
+  practised pictures named              99.46 99.46 99.59       99.80 99.93 99.93
+  held-back pictures named              87.96 87.96 87.04       73.68 81.58 62.72
+  drawn again after any change          98.66 94.18 97.54       95.64 96.33 86.24
+  the picture asked in words            93.30 77.01 92.47       84.90 95.80 72.20
+  questions about one word of it        89.66 56.96 84.81       71.08 92.87 51.32
+  says the whole picture after one word 92.28 97.57 86.35       93.15 96.78 64.90
+  bits a character                      .1482 .1499 .1502       .1501 .1500 .1530
+  practised paths                       98.24 98.38 99.05
+  practised legs at a held-back size    87.06 94.12 87.06
+  held-back pictures asked as paths     90.00 96.00 84.00
+  legs never practised at any size      45.00 28.33 61.67
+  V0  PASSES: from rest and carried on differ by 0.03 at most.
+  L1  FAILS BY THE LETTER. Held-back pictures named: 87.96, 87.96 and 87.04, mean 87.65; pilot 4's 73.68, 81.58 and
+      62.72, mean 72.66. The mean is 14.99 points above pilot 4's where 15 or more was asked (as counts: 284 right of
+      324 against 497 of 684, 14.9935 points; one more right drawing of the 324 would have made it 15.30). The other
+      half of the line holds: all three seeds are above their own figure there.
+  L2  PASSES: held-back pictures from memory 95.00, 90.00 and 89.17, mean 91.39, against pilot 4's 67.21 (a fall of 3
+      was allowed; it is 24.18 above). Practised pictures from memory: mean 97.42 against 96.47 (a fall of 5 was
+      allowed).
+  L3  PASSES: the five talk threads' mean is 78.92 against 77.71; practised pictures named 99.46, 99.46 and 99.59 (95
+      or more asked).
+  P1  FAILS (it decides nothing): paths of legs never practised at any size are drawn 45.00, 28.33 and 61.67 times in
+      100, mean 45.00 (30 or more asked: held), against practised paths 98.24, 98.38 and 99.05 (half as often asked on
+      every seed: missed on seeds 1 and 2).
+THE RULE, AS WRITTEN. V0, L2 and L3 hold for this set and L1 does not, so this rule does not put desk_world4.py's text
+in the full-size run. desk_world5.py's set (pilot5_w5_cfb, started 20:02:51 UTC) is read next, when it ends (about
+21:20 UTC): if V0 and L1 to L3 hold for it the text is desk_world5.py's; if not, pilot 4's rule gives
+desk_world3.py's. This note changes no mark and no verdict, and the pilot has no revision.
+WHAT I HAVE PUT TO THE OWNER (20:47 UTC). I think the rule's answer is the wrong choice here, and that the choice is
+his, not mine. L1's 15 points were written against a figure for pilot 4 that I expected near 46 (this file, WHAT I
+EXPECT) and that came out at 72.66. That left 27.34 points of room, and this set took 14.99 of them. On every other
+figure this is the best text seen: see below. I have recommended the text with the best trial results and said that it
+misses my own rule by 0.01 of a point. No full-size run is started on desk_world4.py's text without his word.
+MY CHANCES AGAINST WHAT HAPPENED: V0 90% (held), L1 45% (missed by a hundredth), L2 55% (held), L3 55% (held), P1 45%
+(missed), all four 25% (no). My guesses of the means against what came: held-back pictures named 65 (87.65), with
+pilot 4's expected near 46 (72.66); practised paths 75 (98.56); practised legs at a held-back size 55 (89.41); legs
+never practised 45 (45.00). I was far too low on nearly everything, and too low on pilot 4 as well, which is what made
+L1's number a bad one.
+WHAT IT SHOWS
+  Saying the legs takes the steps apart from the size, as intended. Held-back pictures from memory go from 67.21 to
+  91.39 and named from 72.66 to 87.65; the three seeds, 62.72 to 81.58 apart in pilot 4, now stand within a point of
+  each other when the picture is named.
+  AT A MILLION NUMBERS AND 6,000 UPDATES THIS SET HOLDS EVERY LINE V1 WAS READ AGAINST, ON EVERY SEED (the digest's
+  own verdicts, B7 with them): B1 83.63, 77.87 and 79.65 (75 asked); B2 66.45, 67.76 and 61.18 (50); B3 94.73, 92.82
+  and 94.09 (90); B4 71.03, 65.48 and 67.64 (60); B5 97.98, 97.98 and 97.98 (90); B6 98.66, 94.18 and 97.54 (90); B8
+  the same 11 replies of 11. Pilot 4's set misses B6 on one seed; v1, at five times the size, misses B5 and B6. In
+  this text B5 counts the 843 requests that name a shape; the 884 paths are beside it.
+  Nothing else paid: questions about things told 80.38 against 79.62, 11 turns or more later 65.13 against 61.07, "I
+  don't know." 93.88 against 93.01, sessions of 30-48 turns 68.05 against 67.24, though each named shape is asked for
+  half as often and a path is a new kind of request.
+  The paths are part skill and part list. Practised legs at a size held back are drawn 87.06, 94.12 and 87.06 times in
+  100, so a size carries to legs it was not practised with. Legs never practised at any size are drawn 45.00, 28.33
+  and 61.67: the letters or the steps of a new run of legs still fail about half the time.
+THE LOOK at what the three networks draw (circuit_v1_heldback_look.py, 20:47:28 to 20:48:01 UTC;
+results/circuit_v1/pilot5_w4_cfb/heldback_look.json on the machine, under the second folder; 48 requests each way).
+  Held-back pictures named: 42 of 48 right (13, 15, 14; pilot 4's CFB networks: 36). The legs said first were right 48
+  times of 48 and the steps were those legs at one length 45 times. The misses: 3 the same picture at another size, 2
+  the right legs at lengths that are no one size's, 1 the picture differing in its shape alone.
+  Held-back pictures from memory: 44 of 48 right (15, 14, 15; pilot 4's: 35). The words were right 48 times, the legs
+  47 times, and the steps were those legs at one length 47 times. The misses: 2 at another size, 2 the picture
+  differing in its shape alone.
+  Practised neighbours: 48 of 48 named and 48 of 48 from memory.
+  The shape is now nearly always right, because its legs are said and said right. What is left is mostly the length:
+  the right legs drawn at another size or at no one size.

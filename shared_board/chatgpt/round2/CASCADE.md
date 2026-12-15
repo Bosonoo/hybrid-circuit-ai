@@ -833,6 +833,56 @@ taking out the weaker, relevant component made it wrong and taking
 out the stronger alternative left it correct. The last two columns
 of the digest reproduce this intersection. It is not a new mark.
 
+## CPa. Inspect the question and its competing paths
+
+On the owner's machine, open [Circuit Paths.cmd](Circuit%20Paths.cmd)
+or run the following with the private CP1 data available.
+
+```sh
+python -I -B path_desk.py --model C1
+```
+
+Use **Ask A** and **Ask B** to switch questions without changing
+the six facts. **Flip 1**, **Flip 2**, **Flip 3** exchange two
+destinations at that step. **Reverse order** tells the last two
+facts first. Each world is from the held CPB set. Click a node to
+select its route or an arrow to inspect that step. The labels A–F
+stand for input codes. Lines show the correct path through the facts.
+The viewer never supplies these labels or the correct route to the
+model. **Ordinary** allows the links to change after the question.
+**Held fixed** freezes their values at the end of the story. Both
+removals use that fixed history. Each removal takes out one fact's
+contribution on the three indicated ticks and tests both questions.
+Bar length is proportional to summed squared current within the
+pair for the highlighted query. A longer bar need not mean more
+influence. A tie is shown as such. F and G have no current of this
+kind, so removing a contribution does nothing.
+
+In **Mix pulses** the memory is shared by all seven queries. Try
+A + C, B + C and A + B + C in turn. Set the two quieter amplitudes
+as a percentage of C before normalization to unit length. The
+preset ratios are the three CPJ conditions. The rest are exploratory.
+The letters here stand for orthogonal input codes. Only the first
+three queries have a unique correct answer. Moving A or B changes
+its destination. Balanced cases include a fourth association so
+that the colour counts match across the three conditions. The
+three scores are raw output values, in red, green, blue order.
+Their largest value determines the answer.
+
+Use Page Up and Page Down to browse the worlds, Ctrl+Tab to
+switch views and Escape to close. Selecting another model replaces
+the current one. [Model calculations](path_run.py) use the frozen
+CP1 endpoints from the private folder. They never load a result or
+a saved reply. The [comparison](path_desk_test.py) uses the public
+records as references after each prediction.
+
+```sh
+python -I -B path_desk_test.py check
+python -I -B path_desk_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3
+python -I -B path_desk_report.py --export
+python -I -B audit.py CPa
+```
+
 ## CAQ. Does the pulse depend on sensitive dynamics?
 
 Disturb all 27 inputs once with a vector independent of the answer

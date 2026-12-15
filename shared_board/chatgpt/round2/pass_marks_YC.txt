@@ -1,0 +1,51 @@
+YC | Is the failure to learn a move, or to keep applying it?
+2026-12-15 03:03:32 UTC after Y1 and YX. Y1R input transfer underway, no Y1R scores.
+
+Diagnostic only. Standard word input and finished spoken answer, no
+map, no display, no correct earlier answer given. All six Y1 and
+all six Y1R models. No change to any previous mark or forecast.
+Use the same tensors, vocabulary, training and game as the corresponding
+route experiment. Identical tests for both architectures and both
+stages. No additional supervision. Designed language, event times
+and game rules in the generator remain limitations.
+
+A prefix starts on one of three colours and either waits or reverses.
+Ask where it is. Separately, from the same point, give a single
+instruction, or two, with a fixed outcome. Test eight continuations
+   none, step, reverse, wait, reverse-then-step, step-then-reverse,
+   reverse and step as two turns, step and reverse as two turns.
+For EACH continuation ask its colour immediately and separately
+after one more forward step. Together those two answers identify
+one of the six states, if the colours differ. Score against the
+actual state including direction. The same wording applies to all
+six starting states in a group. Use the same individual words in
+the two orders. No answers are fed to the model.
+
+64 groups x six prefixes x 16 answers per seed on each panel.
+ D Short prefix. Familiar wording. Tests which transitions work
+   even without a long delay. Some short histories may be familiar.
+ W Change only the words in the eight actions. Use the previous
+   held W forms, never taught on the game. Other messages unchanged.
+ L As in D but first continue the prefix for 32 more commands, all
+   shared across six starts. Always eight or fewer in training.
+Verify that each prefix group and continuation still spans all six
+true states. Report starting position, after a step, each transition
+in both directions, pairs agreeing with each other across the two
+orders of the commands, and every answer correct per starting point.
+Agreement alone gives no credit. W and L are the transfer tests.
+
+On each panel require >=90% exact sentences on each of the sixteen
+branches, >=85% right outcome including direction for each action,
+>=75% of prefixes with all sixteen right, and >=50% of groups with
+all 96 right. Report the fraction of prefixes where all eight
+reported states are consistent with the rules from ANY one of the
+six starting states, correct or wrong. Credit only actual scores.
+Expect Y1 passes D on G alone and neither passes W or L. Y1R
+both pass D, neither W, C alone L. Require every seed. No revision.
+
+Use the same 20 blank ticks between user messages as Y1 if needed.
+If scoring speech with the unused hand suppressed, prove that its
+state cannot affect speech in this setting and check exact output
+identity against normal execution in both arms on held examples.
+Do not hide disagreements under a numeric tolerance. No claims about
+motion. Use actual speech generation, termination and spelling.

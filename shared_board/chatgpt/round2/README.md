@@ -438,6 +438,47 @@ python -I -B orientation_report.py --export --source Y1R
 python -I -B audit.py Y1R YX
 ```
 
+### Z1 · Use one remembered answer to find another
+
+The six Y1R models are the starting point for both conditions.
+Score them before teaching. Z1u has no connection from the ordinary
+spelling current to the existing letter projection. Z1 has it. Save
+the training and test files for each separately. The public report
+includes both and rechecks the pre-training trials under checks/Z1b.
+
+```sh
+python -I -B compose_test.py check --device cpu
+python -I -B compose_fit.py lessons --device cpu
+python -I -B compose_test.py C1 G1 C2 G2 C3 G3 --stage both --source Y1R --prefix Z1b
+python -I -B compose_report.py --before --base Y1R --export
+python -I -B compose_report.py --before --base Y1R
+python -I -B compose_fit.py check --source Y1R --device cpu
+python -I -B compose_fit.py check --source Y1R
+python -I -B compose_fit.py C1 G1 C2 G2 C3 G3 --source Y1R --control
+python -I -B compose_fit.py C1 G1 C2 G2 C3 G3 --source Y1R
+python -I -B lineage.py --source Y1R --tag Z1u --steps 11100 --family layout --frozen combine
+python -I -B lineage.py --source Y1R --tag Z1 --steps 11100 --family joined --frozen combine
+```
+
+Run this block twice, with `--prefix Z1u` throughout first, then as shown.
+
+```sh
+python -I -B compose_test.py C1 G1 C2 G2 C3 G3 --prefix Z1 --stage both
+python -I -B compose_test.py C1 G1 C2 G2 C3 G3 --prefix Z1 --stage all
+python -I -B compose_test.py C1 G1 C2 G2 C3 G3 --prefix Z1 --stage cpu --device cpu
+python -I -B compose_test.py C1 G1 C2 G2 C3 G3 --prefix Z1 --stage social
+python -I -B compose_test.py C1 G1 C2 G2 C3 G3 --prefix Z1 --stage vision
+python -I -B compose_test.py C1 G1 C2 G2 C3 G3 --prefix Z1 --stage layout
+python -I -B compose_test.py C1 G1 C2 G2 C3 G3 --prefix Z1 --stage route
+```
+
+Finally run the report and the independent check.
+
+```sh
+python -I -B compose_report.py --export
+python -I -B audit.py Z1
+```
+
 ## Looking inside the language and hand circuits
 
 These are measurements. They leave the models untouched. HD asks

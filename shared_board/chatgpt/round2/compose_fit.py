@@ -271,7 +271,7 @@ if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("names",nargs="+")
     ap.add_argument("--device",default="cuda")
-    ap.add_argument("--source",default="Y1")
+    ap.add_argument("--source",default="Y1R")
     ap.add_argument("--control",action="store_true")
     opt = ap.parse_args()
     setup(opt.device)

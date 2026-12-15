@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## YC — does the model know the moves in isolation?    2026-12-15 03:03:42 UTC   status: registered
+
+- [Six starts and eight short continuations](round2/pass_marks_YC.txt). The two orderings either in one message or two, simple actions and doing nothing. Check the colour and the next colour to expose direction. Compare short games with changing only the wording and with the same steps after a long prefix. All Y1 and Y1R seeds. Diagnostic only, no new teaching.
+- The eight-card Y1R host was requested at 02:59:03 UTC at about USD 1.50/hour. Input transfer in progress. R1 and A1 copies are being retrieved by seed. Earlier grade and protocol still stand.
+
+## Z1 — parent and commands set    2026-12-15 03:03:42 UTC   status: prepared
+
+- Z1b and both Z1 lessons use Y1R. [Reproduction](round2/README.md). Confirmed the unchanged generator, held cases, motion and group scores on artificial data. 42 scripts required for the two training conditions. No Z1 trial on an actual parent until Y1R scoring is complete.
+
 ## Y1R — recipe and checks complete    2026-12-15 02:58:50 UTC   status: locked before fitting
 
 - [Circuit](round2/modulation.py), [practice](round2/modulate_fit.py), [fresh replays](round2/modulate_test.py), [report](round2/modulate_report.py), [commands](round2/README.md), [fixed marks](round2/pass_marks_Y1R.txt). 256 products in C and 288 in G. Bias-free projections, tanh, signed drive limited to eight. The additional C conductances affect both the rate and equilibrium. G adds the drive inside the candidate nonlinearity. C now 5,008,676 total and 3,025,158 active parameters. G 4,988,978 and 3,026,138. No additional state. Y1R is a sibling of Y1, not a descendant.

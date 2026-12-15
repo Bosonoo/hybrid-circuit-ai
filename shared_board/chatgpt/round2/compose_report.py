@@ -134,7 +134,7 @@ def inspect(info,ex,lines):
                          f" {z['ack']:5}/{z['ack_n']:5}")
 
 
-def report(export=False,prefix="Z1",base="Y1",before=False,control="Z1u",prior="Z1b",
+def report(export=False,prefix="Z1",base="Y1R",before=False,control="Z1u",prior="Z1b",
            updates=11100,expect=EXPECT,salt=552901,main=None):
     tag = prior if before else prefix
     old = HERE/"checks"/prior
@@ -228,7 +228,7 @@ if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--export",action="store_true")
     ap.add_argument("--before",action="store_true")
-    ap.add_argument("--base",default="Y1")
+    ap.add_argument("--base",default="Y1R")
     a = ap.parse_args()
     if not a.before and not a.export:
         report(False,base=a.base,before=True)

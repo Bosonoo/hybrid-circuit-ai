@@ -77,7 +77,7 @@ def pages(net,q,context,raw,hard):
     return aim,call,earlier,page,choose,layout,s.gate[:,1:]
 
 
-def group(net,q,fixed,frames=None,index=None,hard=False,read=False):
+def group(net,q,fixed,frames=None,index=None,hard=False,read=False,still=False):
     n,t = q.shape[:2]
     heard = short_stream(net,q,fixed)
     ids = q[...,0].long()
@@ -100,6 +100,9 @@ def group(net,q,fixed,frames=None,index=None,hard=False,read=False):
         drive = net.to_hand(final)
         goal = net.hand.sense(frames,drive)
     turn = heard._replace(context=voice)
+    if still:
+        all_drive = net.to_hand(z+links.amount*(links.signal-z))
+        return turn,goal,drive,all_drive
     if read:
         mark = torch.where(choose,draw>0,(call>0)&(links.amount<.5))
         return turn,goal,drive,page,links,mark

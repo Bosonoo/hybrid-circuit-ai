@@ -65,6 +65,11 @@ def pair(name,source,tag,steps,frozen,family,published=False):
         additions = set()
         if frozen=="combine" and family=="joined" and "sel.weight" not in previous:
             additions = {"sel.weight","sel.bias"}
+        if tag=="Y1R" and frozen=="route":
+            from modulation import EXTRA
+            additions = {"think.product."+k+".weight" for k in ("message","voltage","project")}
+            assert not additions.intersection(previous)
+            assert sum(names[k] for k in additions)==meta["additional"]==EXTRA[name[0]]
         assert set(previous)|additions==set(current)
     else:
         raise ValueError(frozen)

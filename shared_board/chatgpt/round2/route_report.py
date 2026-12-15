@@ -84,7 +84,7 @@ def examples(evidence,story,mode,world):
 
 
 def report(export=False,prefix="Y1",base="O1R",expect=EXPECT,updates=14400,
-           build=panel,salt=314011,against=None):
+           build=panel,salt=314011,against=None,extra=None):
     folder = HERE/"results"/prefix
     lines = [prefix+" | Follow the same spoken route. 384 histories, 192 matched pairs per row.",
              "On every row the last two columns are spoken acknowledgements after the opener and actions.",
@@ -110,7 +110,9 @@ def report(export=False,prefix="Y1",base="O1R",expect=EXPECT,updates=14400,
         assert info["quiet"]==20 and info["movement"]==150 and info["salt"]==salt
         assert meta["updates"]==updates and meta["previous"]==base
         assert prior["practice"]==meta["parent"] and meta["model_parent"]==prior["model_hash"]
-        assert meta["state"]==prior["state"] and meta["total"]==prior["total"]
+        added = 0 if extra is None else extra[name[0]]
+        assert meta.get("additional",0)==added
+        assert meta["state"]==prior["state"] and meta["total"]==prior["total"]+added
         if name[0]=="G":
             twin = records["C"+name[1]][0]
             assert all(info[k]["inputs"]==twin[k]["inputs"] for k in DEPTH)
@@ -150,6 +152,8 @@ def report(export=False,prefix="Y1",base="O1R",expect=EXPECT,updates=14400,
         after = earlier(get,prefix,paired=True)
         delta = [x-y for x,y in zip(after,before)]
         records[name] = info,z,grade(z,delta),before,after,delta
+    if expect is None:
+        return records,lines
     lines.append("\nRetention %. paired-M2 T1 named 8/8 M1R P I1 H1-D H1-S Q1-F O1-S O1-D O1-H.")
     for name,(info,z,g,b,a,d) in records.items():
         for label,v in (("before",b),("after ",a),("change",d)):

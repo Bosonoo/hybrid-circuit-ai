@@ -47,6 +47,10 @@ def stages(source):
         if source==name:
             break
         if (ROOT/(name+"R")/"digest.txt").is_file():
+            if name=="Y1":
+                # The route revision is a new experiment from O1R.
+                # Y1 itself is not a parent of the final six.
+                result.pop()
             result.append(name+"R")
         if source==name+"R":
             break

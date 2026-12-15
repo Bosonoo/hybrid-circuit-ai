@@ -411,6 +411,33 @@ python -I -B route_report.py --base O1R --export
 python -I -B audit.py Y1
 ```
 
+### Y1R · Let each message modulate internal feedback
+
+All six begin again at O1R. A product of the incoming signal and
+feedback contributes to the two supply currents or the GRU candidate.
+It carries no extra state. A separate test removes that term. Both
+sets of routes, all the old checks and the two YX panels use the
+same final weights. Use the same setup for vision checks as Y1.
+
+```sh
+python -I -B modulate_check.py
+python -I -B modulate_fit.py check --device cpu
+python -I -B modulate_fit.py check
+python -I -B modulate_fit.py C1 G1 C2 G2 C3 G3
+python -I -B lineage.py --source O1R --tag Y1R --steps 16800 --family layout --frozen route
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1R --stage all
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1R --stage cpu --device cpu
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1R --stage social
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1R --stage vision
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1R --stage layout
+python -I -B route_test.py C1 G1 C2 G2 C3 G3 --prefix Y1R
+python -I -B modulate_test.py C1 G1 C2 G2 C3 G3
+python -I -B modulate_report.py --export
+python -I -B orientation.py C1 G1 C2 G2 C3 G3 --source Y1R
+python -I -B orientation_report.py --export --source Y1R
+python -I -B audit.py Y1R YX
+```
+
 ## Looking inside the language and hand circuits
 
 These are measurements. They leave the models untouched. HD asks

@@ -16,6 +16,14 @@ class Spatial(Blended):
         torch.manual_seed(seed+703114)
         self.layout = Layout(arm,self.ink.units.width)
 
+    def _load_from_state_dict(self,state_dict,prefix,*args,**kwargs):
+        # Older spatial checkpoints have no modulated feedback. New ones
+        # always restore it, including in the later desktop subclasses.
+        if prefix+"think.product.project.weight" in state_dict:
+            from modulation import expand
+            expand(self,0)
+        return super()._load_from_state_dict(state_dict,prefix,*args,**kwargs)
+
     def currents(self,q,ink_fixed=None,fixed=None):
         ids = q[...,0].long()
         wire = self.wires(ids).tanh()

@@ -113,12 +113,12 @@ class Travels:
         self.ack = np.array(c.ids(OK,True))
         self.reply = np.array([c.ids(s,True) for s in ANSWER])
 
-    def draw(self,j,seed):
-        rng = np.random.default_rng([607533,j,seed])
+    def draw(self,j,seed,increment=530,salt=607533):
+        rng = np.random.default_rng([salt,j,seed])
         r = rng.integers
         # First learn short games. Expose the same action history from
         # all starts as well as in both orders. No model is given these groups.
-        maximum = min(8,1+j//530)
+        maximum = min(8,1+j//increment)
         length = maximum if rng.random()<.63 else r(1,maximum+1)
         mid = rng.random()<(.73 if j<3600 else .31)
         length_q = 0 if not mid else int(min(3,length))

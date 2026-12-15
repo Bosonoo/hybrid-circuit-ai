@@ -13,6 +13,25 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Does giving it longer to think help?
+
+[The same ordinary circuit, left alone](round2/results/CAT/digest.txt).
+Here are the groups where it got every answer right, out of 2,304.
+The three-step score remains the one we use.
+
+| Silent steps after the last clue | 0 | 1 | 2 | 3 | 4 | 12 | 96 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| One complete question, circuit | 31 | 1,106 | 2,293 | 2,303 | 2,293 | 2,274 | 294 |
+| One complete question, GRU | 354 | 912 | 1,586 | 1,785 | 1,299 | 426 | 221 |
+| Split question, circuit | 316 | 1,483 | 1,587 | 1,159 | 1,550 | 1,144 | 99 |
+| Split question, GRU | 6 | 45 | 123 | 168 | 88 | 1 | 0 |
+
+I did not expect the split question to work better one step early.
+Every circuit showed a dip and recovery. Between steps 3 and 12 the
+total fell by only 15, but 400 groups came right and 415 went wrong.
+Timing is part of the problem. This still uses coded pulses for the
+facts, a fixed time for reading and three possible answers.
+
 ## Does one pulse actually travel from cell to cell?
 
 [The question reached every cell at once](round2/results/CAJ/digest.txt).

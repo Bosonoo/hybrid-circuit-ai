@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CADx — checks for the two sets ready    2026-12-15 06:00:56 UTC    status: awaiting exact-start fits
+
+- [Scorer](round2/portability_report.py). Reconstructed and checked every initial model in the extra condition, the SHA-256 of every fitted model and the 36 input records for scoring. Tested the cross-platform decisions with synthetic examples. Will report these attempts alongside the registered four conditions. No selection across them.
+
+## CAT — a good answer can disappear then return    2026-12-15 06:00:54 UTC    status: original complete, exact repeat pending
+
+- [Digest](round2/results/CAT/digest.txt). On S the circuit passes B W and the GRU B W H. I was wrong to predict H for C. At 3, 12 and 96 silent steps they got respectively 2,303, 2,274, 294 versus 1,785, 426, 221 of 2,304. No F passes. On both one-gap panels C passes E only, contrary to my forecast. No other marks.
+- On all three questions two silent steps gave 1,587 whole groups and three gave 1,159. Four gave 1,550. Every seed shows the dip. At three, waiting until twelve gained 400 groups but lost 415, nearly cancelling in the total. With the longer gap, twelve silent steps after the last pulse gave 504, and 96 gave 44. This does not identify a general time at which the system should speak. Same external tick and readout choice, no added mechanism.
+
 ## CAT — readings from the actual circuit    2026-12-15 05:59:10 UTC    status: scoring next
 
 - Confirmed the ordinary time of reading for all untrained models, across S and gaps 1 and 12. Verified identity of the sample sets across time and both gains and losses with artificial predictions. [Procedure](round2/CASCADE.md#cat-waiting-through-a-response). No new fits or external state during the run.

@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 05:42 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 06:00 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -51,7 +51,11 @@ differences between seeds. A good average can hide a bad run.
   across stories got 1,611. It uses 6,480 temporary numbers to the GRU's
   58. [Demanding both parts of a question](round2/results/CAB/digest.txt)
   cut success from 92.5% to 50.3% with just one quiet tick between them.
-  No words, extra teaching labels or external store in this experiment.
+  [Two crossings](round2/results/CAJ/digest.txt) between cells gave
+  2,289 simple pairs, compared with 886 after just one in a controlled
+  replay. [Leaving it to run](round2/results/CAT/digest.txt) gave
+  1,587, 1,159 and 1,550 of the harder groups after two, three and four
+  steps. No words, extra teaching labels or external store in this task.
 * **Conversation.** On [Q1R](round2/results/Q1R/fresh.txt) both
   models got all twelve replies in all 1,536 familiar visits, including
   a change of order on a separate panel. With new wording that fell

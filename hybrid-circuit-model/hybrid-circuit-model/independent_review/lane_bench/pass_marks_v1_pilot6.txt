@@ -1,0 +1,112 @@
+PASS MARKS FOR THE SIXTH PILOT: THE EYE, ITS OWN DRAWINGS AND CHOICES, AND QUESTIONS THAT NEED MORE THAN ONE FACT
+Written by Claude (an AI assistant made by Anthropic) at 8:35 am Sydney time on 16 December 2026 (21:35 UTC on 15
+December), before any run of set pilot6_w6_cfb. Scripts: desk_world6.py (the text: desk_world4.py's with six new kinds
+of turn; selftest of ten items), desk_world2.py (the generator: one hook added, the texts of worlds 2 to 5 unchanged
+to the character on five readers and their reply tables), circuit_v1_long.py (picture world 6; selftest of eight
+items, the eighth with a set of world 6 run end to end), circuit_v1_chat.py (five items), vast_v1_pilot6_16_dec.sh.
+Every selftest passed on my own machine on 15 December: the five texts at 20:12 and 20:20 UTC, circuit_v1_long.py at
+20:32 UTC, circuit_v1_chat.py at 20:33 UTC. They are run again on the rented machine before the launch, and a note
+here gives the time.
+
+WHY
+v1 and v1.1 answer about one thing at a time: one fact, one cup, one room, one count, one picture. They never look at
+a drawing, they do not know what they themselves have drawn, and they never choose. The owner's aim for the companion
+(14 December) is that it sees, draws with intent of its own, and holds a real back-and-forth conversation. This pilot
+asks whether the same small network can take six new kinds of turn toward that, in the same text, without paying for
+them with what it already does.
+
+THE CHANGE (desk_world6.py: desk_world4.py's text, the picture and a drawing's legs said first, and paths, with about
+one turn in seven of a new kind)
+  see     steps are shown and it names them:
+          Q: What is this: 666888?                 A: ru: a small left corner going right.
+  drew    what it last drew itself, whoever asked for it and however long ago:
+          Q: What did you draw?                    A: I drew a big left square going right.
+  choose  a picture of its own choosing, with nothing or one word given; it says its choice, then draws it:
+          Q: Draw something.                       A: Here is a big zigzag going up: ruru: 666666888888666666888888
+  sum     everything told about the person, in the order told:
+          Q: What do you know about me?            A: Your dog's name is Rex and you live in Perth.
+  who     a room is asked about, not a person:
+          Q: Who is in the kitchen?                A: Ben is in the kitchen.
+  more    a count against a number said (and, rarely, against another count):
+          Q: Do I have more than three apples?     A: You have five apples, so yes.
+Each has its empty reply ("I have not drawn anything.", "I don't know anything about you.", "I don't know."). A new
+turn is one more turn of its session: the turns of the old kinds stay as many as they were going to be, so they are
+the base text's own with new turns set between them. A practice reader is never shown a held-back picture's or path's
+steps and never chooses a held-back picture; a test reader is and does.
+A picture of its own choosing has no one right reply. In the test text the picture is one drawn at random from those
+that fit, and the turn is scored from after the picture said: given that picture, are the legs and the steps its own?
+Whether the network, typing by itself, says a picture that fits and how many different ones is a look after the run,
+not a mark.
+The fixed test text of fresh sessions holds 5,356 turns of the new kinds: 1,166 of steps shown (200 of held-back
+things, 256 of paths), 1,192 choices (145 of held-back pictures) and, counted with something to say, 841 of what it
+drew, 596 of what it was told, 390 of who is in a room, 363 of a count against a number and 63 against another count.
+In 745 more turns of the last four kinds the right reply is the empty one. Counted with no network.
+
+WHAT RUNS
+On the second rented machine's card (one RTX 5090), which is free while v1.1's full-size run waits for the owner's
+word on its text: set pilot6_w6_cfb, arm CFB, seeds 1, 2, 3 side by side, about a million trained numbers, 6,000
+updates of 64 readers x 256 characters, rates 0.125 / 0.00032 / 0.002. These are pilot5_w4_cfb's three runs with the
+text changed and nothing else, on the same card, and are read against them seed for seed.
+The files are those of the commit that holds these pass marks, in a third folder on the machine. The second folder,
+which holds the files the full-size run is to use, is not touched. If the owner's word comes while this pilot runs,
+the full-size run starts when the pilot has ended: the card does not hold both, and the pilot is not stopped for it.
+THE BASE TEXT is desk_world4.py's, the one with the best trial results (pilot 5, NOTES 1 and 2). Which text the
+full-size run uses is with the owner as this is written. If it is not this one, the pilot still answers its question
+for this base, and its closing note says that the two differ.
+
+THE MARKS (fresh sessions, from rest; every seed is seeds 1, 2 and 3; a mean is over the three; a new kind's figure is
+of its turns with something to say; "the reference" is pilot5_w4_cfb)
+  V0  The test is sound: questions about things told from rest and carried on agree within 10 points.
+  K1  NOTHING ELSE PAYS. Among the old kinds of turn: the five talk threads' mean is within 4 points of the
+      reference's (78.92) or above; "I don't know." is within 5 points of its mean (93.88); practised pictures named
+      are 95% or more on every seed; practised pictures from memory are no more than 5 points below on the mean
+      (97.42); held-back pictures named (87.65) and from memory (91.39) no more than 8 below.
+  E1  IT SEES. Steps shown are named right 60% of the time or more on every seed and 70% or more on the mean;
+      held-back ones 40% or more on the mean.
+  E2  IT KNOWS WHAT IT DREW. "What did you draw?": 60% or more on the mean.
+  E3  IT DRAWS WHAT IT CHOSE. A picture of its own choosing, from after the picture said: 85% or more on the mean.
+  T1  SEVERAL FACTS AT ONCE. Everything told about the person: 50% or more on the mean.
+  T2  A THREAD READ BACKWARDS. Who is in a room: 60% or more on the mean.
+  T3  A COUNT COMPARED. A count against a number said: 45% or more on the mean.
+Reported beside the marks, not marks: each kind's empty reply; shapes and paths shown apart; held-back things drawn
+and chosen; a count against another count (rare in the text); every thread; the drawings; sessions of 30-48 turns;
+bits a character.
+
+THE RULE (written now)
+  V0 and K1 hold, and at least four of E1, E2, E3, T1, T2 and T3: desk_world6.py is the text I put to the owner for
+  the next full-size run. That run is not started under this pilot: it would cost more than he has allowed so far.
+  V0 holds and K1 fails: the new turns cost too much as they are. The kinds whose marks held are kept for a split
+  pilot (the picture's three kinds alone; the talk's three alone), with its own marks.
+  K1 holds and fewer than four of the six: the kinds that held are kept, and the look at the others says whether they
+  need more practice, a larger network or a different form.
+  No revision of this pilot.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+The digests of pilots 2 to 5 and the looks at their networks. Pilot 5's set on desk_world4.py's text, the reference
+here, holds every line of v1's bar on every seed at this size (pass_marks_v1_pilot5.txt, NOTE 1). On this text: only
+the toy run in the selftest (about 120,000 numbers, 200 updates), which shows that the steps run and nothing else. No
+network has seen a turn of a new kind.
+
+WHAT I EXPECT (my chance that the line holds)
+  V0 90%.  K1 35%.  E1 55%.  E2 45%.  E3 85%.  T1 45%.  T2 40%.  T3 60%.  V0, K1 and four of the six: 20%.
+My guesses for the means. Steps shown and named 78 (held-back ones 55). What it last drew 58. A picture of its own
+choosing drawn as said 95. Everything told about the person 50. Who is in a room 55. A count against a number 55,
+which is the count thread's own 66 less what the yes or no loses. The five talk threads 76 where the reference has
+78.92.
+Where I may be wrong, in the order I think likely:
+  - K1. A new turn is one more turn, so in a text of the same length the old kinds get about four fifths of the
+  practice they had (30,922 of their replies in the test text where desk_world4.py's has 37,989), and six new things
+  are learned by the same million numbers in the same 6,000 updates. The talk threads or the held-back drawings may
+  fall by more than is allowed. That would say the text is too much for this size, not that the kinds are wrong.
+  - Who is in a room. The links are written by person and this asks by room. It needs a second way in, and nothing in
+  the reply lets the network say what it knows first, as the other new kinds do.
+  - What it last drew changes with every drawing and is asked many turns later; it may behave like the picture thread
+  at its worst and not at its best.
+  - Steps shown may be read well for the shapes and badly for long paths, where five legs have to be counted off.
+
+COST
+The second machine costs USD 0.501 an hour. Three CFB runs of this size alone on its card take about 0.57 s an update
+(pilot 5's second set at its end, when nothing ran beside it): about an hour, and about 65 minutes with the tests:
+about USD 0.55. The machine had been billed USD 8.06 of its ceiling of 20 at 21:11 UTC on 15 December, and its card
+has stood idle since 21:02 UTC. The full-size run (USD 5.5 to 6.8 by my estimate) still fits after this. On the first
+machine, as first planned, this pilot would have cost about USD 0.40 and started three hours later.

@@ -3,7 +3,20 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## desk_world6.py: a text for after v1.1, with six new kinds of turn     16 Dec 2026, 7:36 am Sydney (15 Dec 20:36 UTC)   status: written and self-tested; its pilot is not registered yet
+## v1 pilot 6: can the small network see, know what it drew, choose, and answer from more than one fact?     16 Dec 2026, 8:35 am Sydney (15 Dec 21:35 UTC)   status: registered; starts on the second machine's card after the selftests there
+- Pass marks: `pass_marks_v1_pilot6.txt`, written 21:35 UTC before any run. Text `desk_world6.py` (base: world 4).
+- Runs: set `pilot6_w6_cfb`, arm CFB, seeds 1, 2, 3, about a million numbers, 6,000 updates of 64 x 256, rates
+  0.125 / 0.00032 / 0.002: pilot 5's world-4 runs with the text changed and nothing else, on the same card.
+- Marks: V0; K1 nothing else pays (talk within 4 points, "I don't know." within 5, practised pictures named 95 or
+  more, practised from memory no more than 5 below, held-back named and from memory no more than 8 below); E1 sees
+  (60 on every seed, 70 on the mean, held-back 40); E2 knows what it drew (60); E3 draws what it chose (85); T1
+  everything told (50); T2 who is in a room (60); T3 a count against a number (45).
+- Rule: V0, K1 and four of the six: the text is put to the owner for the next full-size run. No revision.
+- Why on the second machine: its card has been free since 21:02 UTC while the full-size run waits for the owner's
+  word on its text. If his word comes first, the full-size run starts when this pilot has ended (about 65 minutes).
+- Cost: about USD 0.55.
+
+## desk_world6.py: a text for after v1.1, with six new kinds of turn     16 Dec 2026, 7:36 am Sydney (15 Dec 20:36 UTC)   status: written and self-tested; pilot 6 registered 21:35 UTC (next entry)
 - Why: v1 and v1.1 answer about one thing at a time, never look at a drawing, do not know what they have drawn and
   never choose. The owner's aim is a companion that sees, draws with intent of its own and talks back and forth.
 - The text: `desk_world6.py`, built on `desk_world4.py`'s (the base is one line to change). About one turn in seven

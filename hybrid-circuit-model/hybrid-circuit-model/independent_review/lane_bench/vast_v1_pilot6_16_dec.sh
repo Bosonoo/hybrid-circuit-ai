@@ -1,6 +1,6 @@
 #!/bin/bash
-# The sixth pilot on the first rented machine (16 December 2026): desk_world6.py, a text for after v1.1 with five
-# new kinds of turn. Written by Claude (an AI assistant made by Anthropic). Pass marks: pass_marks_v1_pilot6.txt.
+# The sixth pilot on a rented machine (16 December 2026): desk_world6.py, a text for after v1.1 with six new
+# kinds of turn. Written by Claude (an AI assistant made by Anthropic). Pass marks: pass_marks_v1_pilot6.txt.
 # Nothing here is a setting of a test: the arm, the size, the plan and the rates are those the pass marks give.
 # usage, from anywhere:
 #   bash vast_v1_pilot6_16_dec.sh check          the selftests of the new text, the practice script and the chat

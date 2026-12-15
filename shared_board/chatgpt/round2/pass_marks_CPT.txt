@@ -1,0 +1,68 @@
+CPT | Does each association need three ticks?
+2026-12-15 18:23:33 UTC. After CP1, before writing this exam or seeing any of its answers.
+
+CP1 missed D and E at five. Its diagnostic at eight looked much
+better. For one, two and three links a candidate time is 3L-1.
+This is a separate prediction on fresh data. No change in the CP1
+marks. No new training, architecture, controls, model choice, clock
+input, stopping rule or revision. Zero additional rental cost.
+All twelve frozen CP1 endpoints. Same three seeds and all four
+families per seed. Practice had one or two links, only a final
+colour target, read five steps after the question. See CP1 for
+the hand-made signals, sizes, matching and controls. No external
+store in inference. Reading at a chosen tick is external help.
+
+Exam A. Generate 96 two-branch worlds per seed and L=1..6 with
+new odd parity identifiers, 16 of each ordered pair of different
+colours. Use the same history in forward and reverse layer order,
+within-layer order individually shuffled as in CP1. No blanks
+outside the usual one after each event until the question. Ask
+either root. Independently swap the two destinations in EACH
+layer (including the colours), crossing all changes. 4 to 128
+answers per world, no repeats removed. Gold changes with every
+individual bit. Also score the standard CP1 subset fixing all
+interior switches to zero (four at L1, eight otherwise).
+Record the colour at tick 0 (a single unit question) and every
+blank tick 1 through 20. No second input. No selection of ticks.
+
+Exam B. Independent 96 four-layer worlds per seed with all the
+same switches and both orders. Replay the very same eight events
+and ask from any of the four levels, each time from the same
+pre-question state. Thus 1..4 links remain to the colour.
+Nothing tells the model where to begin except the queried code.
+Switches above the selected level have no effect on gold. Use
+all 32 variants per level per world. The number of inputs, widths,
+assignments and layer order are held fixed between questions.
+Do timed answers still improve over ANY common reading time?
+
+Use independent salts 381217 and 381218, with seed and bank depth.
+Check the answers against a walk of the actual supplied wires.
+Preserve raw choices, hashes and gold for independent regrading.
+No evidence of conscious thought, chaos or self-timed output
+can be inferred. Nor do these exams alone isolate successive
+lookup from encoding some of the route before the question.
+
+Passes require both orders and all three seeds separately.
+For A at each length use the predicted 2 5 8 11 14 17. Every
+threshold is inclusive. One point is one percentage point.
+A1. At least 80% of groups get every variant.
+A2. >=70% of groups complete, >=90% individual, and at least
+15 points more groups complete than three ticks before.
+A3 A4 A5 A6. For the indicated length require >=50% of the CP1
+subset groups complete, >=30% of groups complete on ALL variants,
+>=85% individual on all variants and >=15 points gained on
+the subset over three ticks earlier.
+H. A1 A2 A3 A4, with at least 10 points more complete subsets
+at each of 2 3 4 than each of the other three families.
+B. On the common bank >=85% individual for EACH of the four
+query depths at its predicted tick. Averaging these four rates
+beats the best individual rate attainable at ANY single common
+tick (0..20, averaged across the same four) by >=10 points.
+Report the usual fixed five and complete groups as well.
+M. B plus >=25% of the 96 worlds right for ALL 128 questions
+on schedule, and >=10 points ahead of each of the three other
+families in scheduled individual accuracy on the common bank.
+
+Forecast C passes A1 A2 A3 A4 and H, misses A5 A6 B M. I doubt
+it learnt to start in the middle of a longer history. F G P
+pass none. All decisions refer to these frozen models only.

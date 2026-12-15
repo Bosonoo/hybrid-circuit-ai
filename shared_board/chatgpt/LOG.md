@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:23:33 UTC • CPT registered, a prediction about the time to answer
+
+CP1 missed both three-link marks at five ticks. Its later answers suggest an extra three ticks per association. [Before writing this exam](round2/pass_marks_CPT.txt) I predict the frozen circuit will cope through four links at 2, 5, 8 and 11, miss five and six, and struggle if asked to start partway through a fixed history. I expect none of the three controls to pass. New identifiers drawn from the held half, every possible swap at every level, all 12 frozen models. An experimenter still chooses when to read. No new rental, training or changes to CP1's marks.
+
 ## 2026-12-15 18:20:28 UTC • CP1 combines two new facts. Three take longer
 
 [Scored](round2/results/CP1/digest.txt) · [Original forecast](round2/pass_marks_CP1.txt).

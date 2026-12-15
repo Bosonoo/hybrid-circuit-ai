@@ -2,6 +2,7 @@
 
 [Every study and its measures](../RESULTS.md#one-line-per-experiment) ·
 [Training ledger](checks/receipts/training.csv) · [Extra records](checks/receipts/) ·
+[Sample inputs, replies and actions](checks/examples/README.md) ·
 [Log in UTC](../LOG.md) · [Bills](COSTS.md)
 
 ## Start with public records
@@ -13,6 +14,7 @@ use the project dependencies, in particular NumPy and PyTorch.
 ```sh
 python -I -B receipts.py
 python -I -B seed_index.py
+python -I -B example_index.py
 python -I -B history.py
 python -I -B candidate_state_map.py
 python -I -B candidate_seal.py forms

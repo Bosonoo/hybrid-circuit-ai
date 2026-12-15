@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:41:52 UTC • Full index of saved example replies and movement paths
+
+[1,734 entries](round2/checks/examples/README.md) linking examples
+to their scored outcomes. Of 1,245 distinct files, 402 were already
+public, often under another name. Added all other 843 examples.
+Checked every field against all 1,734 originals and reran the public
+check independently. The first index check compared a Windows
+filename order with a case-sensitive sort. Standardized that check.
+No reruns, cherry-picking, new grades or added rental.
+
+PW1R passed its GPU check and began updates after a verified
+transfer. The first direct connection failed before launching the
+job. A second route worked on the same rental.
+
 ## 2026-12-15 20:35:29 UTC • CP1R complete, answering once and choosing correctly come apart
 
 [All 12 models](round2/results/CP1R/digest.txt), [timing](round2/results/CP1R/times.txt)

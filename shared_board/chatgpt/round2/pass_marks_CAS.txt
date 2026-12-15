@@ -1,0 +1,56 @@
+CAS | Does the sign or just the size of the other votes matter?
+2026-12-15 15:27:25 UTC after CAR, CAH, CAT and CAV. A separate diagnostic, no new fit.
+
+Keeping one strong incoming current was not enough even after matching
+the sum of absolute currents. That rescaling did not keep the size of
+their signed sum. At a receiver the net input can be tiny because many
+strong signals cancelled one another. The largest input also disagreed
+with the sign of the sum about one time in four in the last CAV case.
+Do these disagreements matter for the actual answers?
+
+Same held odd-parity keys, fixed pulses, controlled clock and final
+colour label as CAV. All seeds of both CA1 and CA1R with their matching
+fixed circuit F and GRU G. Every S pair, and every three-way AU AV BU
+group with one and twelve blanks. Three ticks to read after the last
+clue. For the last four ticks only, including that last clue, leave
+sensor and self signal alone. At each receiver calculate the signed
+sum x of all the other incoming currents. Also form y from the largest
+absolute one and separately from the largest tenth (8 C,F or 6 G).
+As in CAV, only candidate for G, no change to gates. Use the actual
+state of each intervention and recalculate on each step.
+
+  full       x
+  one, eight y
+  sign       sign(y) * abs(x)
+  size       sign(x) * abs(y)
+  mute       zero if x and y disagree about sign, else x
+  rest       x minus y
+
+For exact zero of one argument keep x as the sign source if y=0
+and the size source is x. If x=0, size uses sign(y). Mute changes
+only strictly opposite signs. Size means changing only size to the
+candidate's size, sign means changing only sign to its sign. These
+interventions need all currents and use quantities from the new
+trajectory. They are not new forward rules at deployment. Changing a
+sign also changes the subsequent state of the circuit. No conclusion
+about where the entire path went or whether these effects could be
+added together. The regular and top tenth answers must match the
+earlier CAV records exactly. Require the same history checksums and
+fixed weights. No v1 mark. No extra training, labelling, outside
+memory, selection of seeds, or rule deciding the prediction.
+
+For each arm, panel and training history require all three seeds.
+B. >=60% whole groups in full. Required for every other gate.
+S. >=15 points lost by using just the strongest sign at full size.
+M. >=15 points lost by using just its size with full sign.
+D. S and >=10 points more lost from the sign change than the size
+   change. If both matter, S alone is insufficient to rank them.
+U. >=10 points lost just by muting the sign reversals on one.
+R. With the entire strongest input removed success within 5 points
+   of full or better, but with just that input >=15 points below full.
+T. With the top tenth giving just sign and just size, both within
+   five points of full or better. Report individual counts throughout.
+Forecast C on S in both versions B S D R T only. C on the two split
+panels of CA1R B S M U R only. No other passes predicted. I suspect
+several inputs agreeing about polarity outweigh one large signal,
+even with its actual influence on overall strength held fixed.

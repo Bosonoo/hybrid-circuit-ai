@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 15:27:25 UTC • CAS registered, when do many smaller currents overrule a large one?
+
+[Predictions and comparisons](round2/pass_marks_CAS.txt). The CAR
+rescaling lost the size of the final sum. Keep that exact size
+and change only its sign to the strongest input's sign. Conversely
+keep the sign of the entire group and change only its size. Also
+mute just the disputed sums. Same C, F and G models, both versions,
+all three seeds and the CAV trials. No further training.
+
+The PW1 report passed synthetic threshold, state drift and all four
+architectures' readout checks. No PW1 model has been trained yet.
+
 ## 2026-12-15 15:23:47 UTC • J2 parents complete, motor practice locked
 
 [The six Z1R parents](round2/checks/J2b/digest.txt) made zero

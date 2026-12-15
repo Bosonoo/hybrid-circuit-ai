@@ -142,3 +142,17 @@ THE GUARD. The timing run comes first. If it shows more than 1.20 s an update, t
 that speed) with an hour for its tests and packing would end the bill at about USD 19 or more, and it is not started
 without the owner's word. While it runs I look in after about 2,000 updates (the breakdown clause), then every few
 hours, and at its end; the machine is stopped, not destroyed, once the networks are packed.
+
+NOTE 1 (8:54 am Sydney time on 16 December, 21:54 UTC on 15 December; no run of set run3 or run3_time has started): MY
+COST ESTIMATE CORRECTED BEFORE THE RUN. NO MARK CHANGES
+COST above says that three CFB runs of a million numbers alone on the card take 0.57 s an update. That is wrong. 0.57
+is pilot 5's second set's figure over its whole run, and for its first 40 minutes the other set ran beside it. Alone
+such runs take 0.37 s an update: that set over its last 1,000 updates (20:53:43 to 20:59:53 UTC by its log), and pilot
+6's three runs over their first 1,500 (0.370 by their logs at 21:52:21 UTC). The loop adds less to an update than I
+wrote.
+My estimate for this run becomes 0.60 to 0.75 s an update: 9.3 to 11.7 hours and USD 4.7 to 5.8. Pilot 6 also ends
+sooner than WHEN says, at about 22:23 UTC, so about USD 8.7 will have been billed at the launch and the bill would end
+near USD 14 to 15. The timing run decides, and the guard (1.20 s an update) stands as written.
+The timing run is set to start by itself when pilot 6's launcher has ended (a waiting job on the machine, set at
+21:54:06 UTC); it prints the files' sha256 first and the card's peak memory after. The marked runs are started by hand
+after I have read it.

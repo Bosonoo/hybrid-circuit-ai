@@ -3,7 +3,7 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: registered; starts on the second machine when pilot 6 has ended there (about 22:50 UTC)
+## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: registered; its timing run starts by itself when pilot 6 has ended on the second machine (about 22:23 UTC)
 - Pass marks: `pass_marks_v1_run3.txt`, written 21:51 UTC before any run and before the timing run. Launch script
   `vast_v1_run3_16_dec.sh`. Arm CFB, about 5 million numbers, seeds 1, 2, 3 side by side, run 2's plan (56,000
   updates of 64 x 256), rates 0.125 / 0.00032 / 0.002. The code is commit eff0638's, the files pilot 5 ran from.
@@ -18,7 +18,8 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   owner's word (the second machine's ceiling is USD 20; about USD 8.9 will have been billed at the launch).
 - Breakdown clause: bits a character not a number, or above 0.25 after update 2,000: all three stopped; one revision
   allowed (the same run without `--new`).
-- Expected: 0.70 to 0.87 s an update, 11 to 13.5 hours, USD 5.5 to 6.8.
+- Expected (corrected in NOTE 1, before any run): 0.60 to 0.75 s an update, 9.3 to 11.7 hours, USD 4.7 to 5.8. My
+  first figure rested on 0.57 s for three small CFB runs alone on the card; alone they take 0.37 s.
 
 ## v1 pilot 6: can the small network see, know what it drew, choose, and answer from more than one fact?     16 Dec 2026, 8:35 am Sydney (15 Dec 21:35 UTC)   status: running on the second machine since 21:43:02 UTC (selftests passed there by 21:41:46 UTC)
 - Pass marks: `pass_marks_v1_pilot6.txt`, written 21:35 UTC before any run. Text `desk_world6.py` (base: world 4).

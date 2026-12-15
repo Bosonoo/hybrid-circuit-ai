@@ -1,0 +1,71 @@
+B1t | When one word is mistyped, is the right answer still available?
+2026-12-15 02:40:35 UTC prior to generating these histories. B1 supplements only. No B1 revision.
+
+A separate check of the actual typing interface. The earlier A1b
+result predicts a specific problem here. Four well-known nouns
+each take the same dictionary wire when the user swaps two letters
+in that word. The dictionary itself is fixed. The raw text in each
+character lane is still different. The two existing word matrices
+can hold many things but may only offer two different correct names
+to these four questions. Does this limitation matter in practice
+for the familiar facts? Can the same system handle a typing error
+on a less important word? Preserve and report all exact sentences.
+
+Use the six final B1 daytime packages and no further teaching. Same
+assistance as B1 and same inputs and counts by seed for the circuit
+and GRU. Freeze every weight and use ordinary greedy replies. No
+dictionary addition, spelling correction, role identifier, previous
+conversation, indication of a typo or new state. All histories from
+rest. Give four different names for the person's dog, cat, sister
+and teacher. In each history also correct one, balanced across the
+four. Hold out all the synthetic names. Score the four complete
+questions separately from the same state after the correction.
+Test speech with blank paper, 40 live hand ticks per message and
+no subsequent exposure to what the other branches said. Include
+a second test of asking all four in succession.
+
+192 groups of four per seed on each condition. Same patterns for
+both roles and nonessential words in each group. No variation of
+capitalisation or punctuation within a group. Withhold all typo
+versions from training. Use familiar forms of the four questions,
+and the same five prior utterances, for the following comparisons.
+The new names are eight letters and absent from the dictionary.
+
+C   Clean. >=90% exact completed answers, >=70% all four in a
+    group, >=90% corrected, >=90% of the other three, <=5% stale.
+F   As C, one transposition in a framing word of the question,
+    identical across all four, leaving the role intact.
+K   As C, one adjacent transposition in just the role. Require
+    all four resulting words to be outside the old dictionary.
+V   As K but all new names use a less restricted alphabet which
+    may share letters with the mistyped roles. New sample.
+S   As C, four clean questions in random order with no reset.
+Q   At least 99% of question intervals free of both motion and
+    pen contact on C and K. Also report the five statements.
+B   On K, in every group, verify exact equality across the four
+    questions of dictionary wires, token selection, write rates,
+    addresses, resulting language voltage and the spelling scores
+    restricted to the name letters. Require at most two exact
+    answers and at most two offered correct names in every group.
+    Any difference voids the bound. Apply only to the disjoint
+    alphabet and the one common, fixed history.
+
+Why B should hold. The literal channels can affect the motor
+response and the choice of output, but the language listener's
+token attention and keys use dictionary IDs, not the letters. With
+identical IDs the read after the write changes scores only for
+letter channels in the changed word or padding. With no overlap
+the competing name letters rank identically at each position. A
+single spelling bank cannot possibly emit two distinct correct
+names across those queries. There are only two banks. The lexicon
+cannot produce any of these words. The renderer does not join
+alphabetic tokens. Check all premises against the actual endpoints.
+This is a restriction on simultaneous alternative questions, not
+on how many facts are stored. No assertion of this limit for V.
+
+Forecast C and G pass C, Q, B and miss F, K, V, S. A shared result
+would identify a property of the language interface, not a special
+advantage of the charge cell. Results separate from the nine B1
+decisions and all historical grades. Lock salts, prompts, training
+exclusions, names, controls and grading code before measurement.
+The test is synthetic. No personal text from the user.

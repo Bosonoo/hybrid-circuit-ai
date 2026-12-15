@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## B1t — can one typing mistake hide a remembered name?    2026-12-15 02:40:36 UTC   status: registered
+
+- [Pass marks and forecasts](round2/pass_marks_B1t.txt). One transposition in a question about the user's dog, cat, sister or teacher. Compare a typo in the role to one in the framing words and to the same clean question. Use new names and reserve every role spelling. Compare a shared snapshot with four ordinary successive questions. No exam changes or additional training on B1.
+- The A1b argument makes a specific prediction about a common event at the keyboard. Check whether the candidate could answer at most two of the four questions in the disjoint case even if the speaker chose between its two spellings perfectly. This leaves the existing word and picture tests untouched. No typo correction outside the model.
+
 ## Y1 — all six sets of weights secured    2026-12-15 02:39:02 UTC   status: grading
 
 - Verified all updates on the three matched pairs, checked the parent, frozen tensors and file digests. Released the eight-card host at 02:37:25 UTC and confirmed no match. [Costs](round2/COSTS.md) include any lagged charges so far. R1 and A1 are still running independently. No Y1 decision until the old skills and every fresh and long panel are also measured.

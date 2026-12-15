@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## Z1 — paired training starts next    2026-12-15 04:52:42 UTC    status: cleared for fitting
+
+- [Original criteria](round2/pass_marks_Z1.txt) and [two-pet test](round2/pass_marks_Z1E.txt) unchanged after Z1b. The question is whether a pattern prepared for spelling a reply can launch a second association without anyone giving the model the intermediate word. One set gets this path, the other receives exactly the same practice without it. Z1 uses 5,009,591 total and 3,026,073 active parameters on C, 4,989,761 and 3,026,921 on G. Z1u has 5,008,676 and 3,025,158 on C, 4,988,978 and 3,026,138 on G. Same state as Y1R.
+- Repeated practice generation, online equivalence and gradients on actual starting weights passed on CPU and GPU in both conditions across all five batch types. Retain the 11,100-update recipe from the earlier entry, peak .0013, warm-up 220, cosine floor 2.5%, decay .0007, clip 1.5. Earlier assistance and hand-designed transition remain. Never supervise the intermediate name, memory choice or which internal link to follow. The new path is permanent during use except for the deliberate test intervention.
+- Pair on four cards below USD .96 per hour, same cap. Recorded round two total USD 17.374 at 04:46 UTC. Send only the 42 required scripts, six final parents and practice material. Keep the final step on all twelve runs. No replacement of the original results.
+
 ## Z1b — two remembered facts do not yet join    2026-12-15 04:50:24 UTC    status: complete
 
 - [Six frozen Y1R models](round2/checks/Z1b/digest.txt) before practice. Scored on every Z1 panel. Both missed C G E, as expected. W T D also missed. G met Q. These additional baseline marks were not forecast. Neither model achieved the joint outcome in any panel. In C, direct names were 816/1,152 and 911/1,152. Only one correct final colour sentence between them. Matched earlier practice, existing inputs and labels. The direct name probe is on a branch and never fed back. No new state or training.

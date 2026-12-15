@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## O1 — six endpoints secured, machine released   2026-12-15 00:14:11 UTC   status: scoring locally
+
+- Last step at 00:12:39 UTC. For each arm and seed the two private files match the returned hashes and show update 8,400. Provider showed no matching rental at 00:13:21 UTC. Confirmed again afterwards. Moved verified duplicate staging archives and temporary connection files to the local Recycle Bin. [First invoice read](round2/COSTS.md) USD 0.503 for this run and USD 7.649 this round, subject to late billing.
+- Same 128,235 and 128,081 live state values. The new trajectories are scored on the simulated paper with the pen's actual positions, including contact timing. The extended [running comparison](round2/HISTORY.md) will include each set of new skills as the corresponding grades arrive.
+
 ## O1, Z1 and J2 — specify both counts of old naming   2026-12-15 00:10:42 UTC   status: clarification
 
 - While O1 was running I checked the later retention calculations. O1 had generic M2 as registered and implemented. Keep its grade on all 265 prompts and also print the 234 paired figure in the digest. The historical table displays the paired figure throughout. No change to an O1 mark or model.

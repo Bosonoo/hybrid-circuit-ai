@@ -39,7 +39,7 @@ of every sentence.
 
 Point uses a named target. Picture requires a complete twelve-stroke
 picture in new wording. Six requires all six outcomes in an I1 visit.
-The last two columns require a complete colour answer and a held reach
+The second table requires a complete colour answer and a held reach
 after following three or six links with names absent from training.
 
 | Model | Point /384 | Picture /192 | Six /128 |

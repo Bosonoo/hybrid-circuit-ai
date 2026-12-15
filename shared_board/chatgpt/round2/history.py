@@ -47,6 +47,34 @@ def row(stage,name):
             assert chat[k]["all"]["n"]==512 and chat[k]["turns"]==6144
             scores[k] = chat[k]["all"]["exact"]
             scores[k+"1"] = chat[k]["exact"]
+    if STAGES.index(stage)>=STAGES.index("O1"):
+        layout = read("layout")
+        for k in ("S","D","H","WD","WH","L"):
+            result = layout[k]["normal"]["draw"]
+            assert result["n"]==(640 if k=="S" else 320)
+            scores["mark"+k] = result["whole"]
+            checks["mark"+k] = layout[k]["inputs"]
+    if STAGES.index(stage)>=STAGES.index("Y1"):
+        route = read("route")
+        for k in "DWLX":
+            block = route[k]
+            samples = [block["want"],block["full"]["said"],block["full"]["held"]]
+            assert all(len(r)==384 for r in samples)
+            scores["move"+k] = sum(a==b==c for a,b,c in zip(*samples))
+            checks["move"+k] = block["inputs"]
+    if STAGES.index(stage)>=STAGES.index("Z1"):
+        tied = read("both")
+        for k in "CGWTDE":
+            trial = tied[k]["full"]
+            assert tied[k]["n"]==384 and 0<=trial["both"]<=384
+            scores["tied"+k] = trial["both"]
+            checks["tied"+k] = tied[k]["inputs"]
+    if STAGES.index(stage)>=STAGES.index("J2"):
+        contact = read("contact")
+        for k in "FWDXB":
+            assert contact[k]["live"]["n"]==192
+            scores["pair"+k] = contact[k]["live"]["pairs"]
+            checks["pair"+k] = contact[k]["inputs"]
     return scores,checks
 
 
@@ -92,7 +120,7 @@ def report():
     lines += ["## Speaking, drawing and acting","",
               "Point uses a named target. Picture requires a complete twelve-stroke",
               "picture in new wording. Six requires all six outcomes in an I1 visit.",
-              "The last two columns require a complete colour answer and a held reach",
+              "The second table requires a complete colour answer and a held reach",
               "after following three or six links with names absent from training.", ""]
     table(dict(hand="Point /384",picture="Picture /192",six="Six /128"))
     table(dict(D="Three links /384",S="Six links /384"))
@@ -103,6 +131,35 @@ def report():
               "signal with more practice. [QA](results/QA/digest.txt) isolates the",
               "effect of the signal alone.", ""]
     table(dict(F="Familiar /512",F1="Replies /6,144",B="Held /512",B1="Replies /6,144"))
+    if "O1" in done:
+        lines += ["## Placing two marks from words","",
+                  "One asks for a single centred mark using new wording. Two names",
+                  "two marks and their relative positions. Memory gives them one",
+                  "at a time, makes a correction and asks for the drawing without",
+                  "repeating either name. Held changes the wording. Delay adds 24",
+                  "intervening turns. All counts require complete drawings.",""]
+        table(dict(markS="One /640",markD="Two /320",markH="Memory /320",markWD="Two held /320",
+                   markWH="Memory held /320",markL="Delay /320"))
+    if "Y1" in done:
+        lines += ["## Following a spoken route","",
+                  "Each count requires both a complete spoken answer and a held",
+                  "reach after the given number of actions. The longest practice",
+                  "history had eight actions. New also changes the wording.",""]
+        table(dict(moveD="8 /384",moveW="8 new /384",moveL="64 /384",moveX="256 /384"))
+    if "Z1" in done:
+        lines += ["## Using a corrected name as the start of a clue","",
+                  "Both the answer and the movement have to be right. All counts",
+                  "are individual trials. See each report for the stricter groups,",
+                  "controls and intended comparisons.",""]
+        table(dict(tiedC="Two /384",tiedG="Six /384",tiedW="New /384",tiedT="Reordered /384",
+                   tiedD="Crossed /384",tiedE="Two pets /384"))
+    if "J2" in done:
+        lines += ["## Clicking when asked","",
+                  "Each pair needs both a click and a point without pressing at",
+                  "the same target under different instructions. Only simulated",
+                  "displays and local button tests are involved.",""]
+        table(dict(pairF="Familiar /192",pairW="New /192",pairD="Delay /192",
+                   pairX="Displaced /192",pairB="Buttons /192"))
     return "\n".join(lines)
 
 

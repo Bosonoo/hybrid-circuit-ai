@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:58:10 UTC • CPJ registered before mixing two questions with a louder third
+
+[Protocol and forecasts](round2/pass_marks_CPJ.txt). Can two
+weaker signals win together when each loses alone? New codes
+point in perpendicular directions at the input. On four-branch
+problems we can change where they lead without changing any
+colour counts. I expect reliable single queries and some loud
+wins, but the full agreement test to fail. All twelve unchanged
+CP1 endpoints, same fixed reading time, zero extra rental.
+
 ## 2026-12-15 18:56:23 UTC • CP1R exact inputs and checks locked before training
 
 [Practice counts](round2/checks/CP1R) reconstructed for all

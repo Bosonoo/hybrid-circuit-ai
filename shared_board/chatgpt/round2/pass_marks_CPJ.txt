@@ -1,0 +1,77 @@
+CPJ | Can two weaker paths win by agreeing?
+2026-12-15 18:58:10 UTC, after CPX, before creating this task or looking at any mixed answers.
+
+The moving boundary experiment is evidence that a pulse uses more
+than one association in order. It is silent on whether simultaneous
+routes that agree can outvote a louder one by joining. Here the
+circuit has NEVER practised receiving two queries at once.
+
+Frozen CP1, all twelve endpoints and held odd-parity codes as in
+CPT. No fit, selection, change to normal updates or revision. All
+inputs last a tick and have unit length. One blank after each fact,
+no input after a single simultaneous question. Read at the five
+blank steps used in training, even for direct answers. Only the
+last colour was ever taught, no mixture or rule for winning. Use
+every world. The thresholds are our hypothesis for these invented
+questions. No assertion that there is a unique right answer, that
+one conceptual route corresponds to one wire or that a signal
+conserves its magnitude inside. No external rule in the model.
+
+Construct 192 worlds per seed on every panel. Three origins A B C
+on S D R, four on T U with unqueried fourth D. Single assignments
+on S, two links on D T (forward) and R U (reverse layers). Use the
+same worlds and random within-layer order for each forward and
+reverse comparison. Salt 381311, seed, depth, width. 32 of each
+ordered triple of colours u v w. All addresses distinct. The first
+layer of origins must be pairwise orthogonal. Sample among twelve
+signs with odd parity, rejecting sets that fail this condition.
+Thus the pulse coefficients below have an exact meaning at the
+input. Alias destinations in two-link worlds are independent new
+codes, unchanged across variants. With four origins this is more
+than ever practised.
+
+Three variants of a world. For A B C and optional D, supply
+  J  u u v [w]        Both weaker queries favour u.
+  X  w u v [u]        Change just the first of the two.
+  Y  u w v [u]        Change just the other.
+On four-origin panels this is a swap with the silent fourth branch,
+preserving the number of times each colour occurs. Nothing in the
+query differs across J X Y. Answer pure A, B, C separately from the
+same history, and a normalized pulse for A+B. For each ratio r in
+0.4, 0.65, 0.8 ask with three more single normalized pulses
+  C+rA         C+rB         C+rA+rB
+Normalize after addition. No sequential pulses for these queries.
+No merging after readout. Silent margins, positions and weights
+are the same in all four families. For diagnosis only, also form
+an external prediction by adding the independent final logits
+with the same positive amplitudes, winner by argmax. Never send
+the prediction back. Report all scores and the disagreement rate.
+No claims of a new computation based simply on which outputs win.
+
+Primary ratio 0.65. Both weaker signals together exceed the loud
+one by amplitude, but their summed squared amplitudes are smaller.
+Only this ratio decides the main marks. Compute each on every seed
+for each family separately. Whole means entire worlds, not pooled
+variants. Each score is relative to all 192 worlds.
+P  >=75% of worlds have all nine pure answers right.
+A  P and >=80% answer u on A+B in J.
+W  P and >=60% answer v on BOTH C+rA and C+rB in J.
+J  A W and >=40% of all worlds simultaneously have all nine pure
+   answers, A+B favour u in J, BOTH single weak additions give v
+   in J and both together give u in J.
+X  J and >=30% pass that entire test and give v on C+rA+rB in both
+   X and Y. This tests agreement and competition specifically.
+L  X and in >=25% pass that X test and on J keep v at 0.4 and
+   give u at 0.8 with all three activated.
+H  X and at least 10 points more X worlds than each other family.
+For A P W J X L H give a grade for S and D and R and T and U.
+An order-independent claim needs both orders of the indicated
+width. A claim distinguishing repetition of a colour from activated
+agreement requires X on T and U. Never replace a failed panel
+with a different ratio.
+
+Forecast C P A W on S D R, P A on T U only. F G P no marks.
+I think broad interference will prevent reliable joint votes.
+This is a new exam on frozen weights. No extra rental and no
+bearing on the candidate's marks. All existing limitations of
+the designed input channels and reading time remain.

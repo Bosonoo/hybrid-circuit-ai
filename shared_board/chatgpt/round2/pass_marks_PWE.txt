@@ -1,0 +1,85 @@
+PWE | Can two changes live on the same wires independently?
+2026-12-15 17:00:12 UTC after PW1 including the third readers. PW1R registered, untrained.
+
+In PW1 a name went missing when I erased every connection history.
+Erasing can also just break a reader. Try transplanting the state
+between otherwise identical conversations. Then try a stricter
+test of independent edits. Could I combine two changes made on
+different copies and ask the resulting circuit what it remembers?
+This is laboratory intervention only. In normal use the model sees
+the story intact. No external editor, transcript or stored answer is
+part of the model. A successful intervention cannot be scored as an
+improvement in the model, or proof it does the arithmetic by itself.
+
+Use all three seeds and all C F G P fits from PW1 and later PW1R.
+No training, no new decision about a revision. The same single-model
+rule and all existing assists from PW1. Each input has 24 ordinary
+message events then an independent question. Practice visits were
+at most 20 before a blank. No blank in these visits. Same finite
+dictionary. Two separate effects of interest, a changed name and
+a changed picture. Other practice is shared. All panels held out by
+length. Keep the held-out picture condition distinct.
+
+192 groups per seed and panel. Four histories in a group. Original
+dog, cat and picture. Correct the dog and the picture once each,
+in either order, counterbalanced. Two equally plausible corrections
+of the dog and two of the picture, crossed. Cat unchanged. All
+names in the group distinct. The three original facts appear in
+random order, followed immediately by both changes. Of the other
+19 messages, 15 greetings and four immediate picture requests
+mixed together. Immediate requests are not picture declarations.
+The very last message is always a greeting shared by all four.
+A. Practised picture combinations, 18 other turns before and one after.
+B. Same groups and same 19 other messages, all after the changes.
+U. As A but replace both corrected pictures by the eight held-out
+   combinations in balanced pairs. Neither dog nor cat changes
+   between panels. Use the same reserved inputs for both model
+   versions. Use only complete messages. No vocabulary changes.
+
+Independently ask the dog's name, the cat's name, what picture was
+requested, and to draw it from memory. Use the final complete output,
+including spaces and termination. No teacher feedback or chaining
+answers. Count complete 4/4 visits and entire 16/16 groups. Include
+wrong original answers. For each of the four stories, compare:
+  full       Ordinary readout after the true history.
+  opposite   All state from the story with BOTH corrections changed.
+  links      Only the temporary connection histories from opposite.
+  cells      Only the node voltages from opposite.
+  edit       Take the two neighbouring histories each differing in
+             one correction from the desired story. Add their final
+             states component by component. Subtract the state of
+             their common opposite. Clamp each result to [-1,1].
+             No state from the desired story is used.
+  linkedit   Do the same edit just on connection histories. Use
+             opposite nodes. celledit reverses this allocation.
+  average    Half the sum of the neighbours, no subtraction.
+  add        Clipped sum of the neighbours, no subtraction.
+All interventions before the question. The four questions are
+the same across histories. The new state receives the ordinary
+question pulse only. Compare swaps to both original and donor truth,
+edits to desired truth. Every opposite must match unaltered replies
+on the corresponding permutation. Fixed-link F and G have no stored
+links, their node swaps are the whole swap. Require these identities.
+Do not infer a dependence from the absence of an organ.
+
+Each decision for one version and panel on every seed separately:
+T. At least 70% complete ordinary visits, 45% of groups perfect.
+M. C P only. T, at least 60% complete link transplants against donor,
+   >=40 points better than against the old instructions and >=25
+   points better than node transfers against donor.
+V. C P only. M with the roles of nodes and links reversed.
+E. T, at least 55% complete reconstructed visits, 25% of all groups
+   reconstructed perfectly and >=20 points above BOTH simple add
+   and average on complete visits. All trials, no filtering.
+L. C P only. E and linkedit alone at least 50% complete, within
+   ten points of edit or higher, and >=25 above celledit.
+H. E and T with >=10 points more complete edits than each other
+   family. No advantage inferred from pooled scores.
+Report the unfiltered count of correct unchanged cats and each changed
+reply separately. No mark for a lucky output from a broken circuit.
+
+Forecast PW1 and PW1R C pass T and M on A only. F G P no marks
+on any panel. I predict no E even on A because the weights change
+in response to earlier activity. Each version receives its own
+digest and all misses. Effects on B and U need independent marks.
+No attempt to tune this test or to use it in training.

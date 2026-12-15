@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:00:12 UTC • PWE registered, can two changes be combined inside the circuit?
+
+[Pass marks](round2/pass_marks_PWE.txt). Give the model a dog,
+a cat and a picture. Correct two. Hold the final message and
+questions fixed. Swap only the links to see if the right name
+and the right drawing move together. Also try combining two
+separate changes before asking about them. This is a test on
+copies of the same weights, with matched GRUs. Combining copies
+is a measuring instrument, never a feature of the companion.
+
 ## 2026-12-15 16:58:50 UTC • Third PW1 pair complete, PW1R starting values and lesson locked
 
 [All old weights rechecked](round2/checks/PW1R/digest.txt). On the two

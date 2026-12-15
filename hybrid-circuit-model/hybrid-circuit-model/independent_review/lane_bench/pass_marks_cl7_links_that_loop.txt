@@ -70,3 +70,18 @@ and their digest) and start vast_chain3_15_dec.sh: CL7's selftest on the card, C
 second group as they were registered, unchanged. CL7 goes first because it is aimed at the mistakes a person meets
 in the first minute of typing to the circuit. About 4 to 6 hours of that machine: about USD 0.6 to 0.8.
 The second machine keeps running v1 run 2 untouched.
+
+NOTE 1 (7:48 pm Sydney time, 08:48 UTC, 15 December): THE ONE REVISION MADE EXACT, BEFORE ANY RESULT IS READ
+No CL7 result has been read. I have not been able to reach the rented machines since 07:50 UTC (the browser I work
+through has to be picked again by the owner); the queue script was started at 07:37:59 UTC and should have begun
+CL7's runs when CL4 ended, at about 08:20 UTC. I use the wait to pin down the revision the marks allow, so that
+nothing about it is chosen after results are seen.
+  "The loop cells' drives have stayed small" means: over 16 readers x 2,048 characters from rest, the part of the
+  key lines' drive that comes from the loop cells (centred within a head) has a root-mean-square under 10% of the
+  whole drive's, on every seed of the arm. It is measured from the saved networks: the whole drive, less the drive
+  with the loop cells' outputs set to nothing.
+  "The reset line's pull at session ends has stayed under 10%" means: the digest's mean pull on an empty line is
+  under 0.10 on every seed of the arm.
+  "Stepping faster" means: the new numbers (the loop cells' and the reset line's) step at 0.002, the lower of the
+  two rates CL5 starts ordinary weights at. The circuit's rate and the rest of the bank's stay as they are.
+  The revision is run only for the arms whose condition holds, on seeds 1 to 3, and is judged by the same marks.

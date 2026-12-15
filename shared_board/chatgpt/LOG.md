@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## R1 — what did I pick?   2026-12-15 00:54:48 UTC   status: registered separately
+
+- [Protocol](round2/pass_marks_R1.txt). Earlier scripts let the user choose. A companion may make a suggestion itself. With fresh random draws on its first reply only, can this change both a later claim about its own choice and where it points? A structural prediction on the old design is that no signal of those draws gets to the next turn. Compare a new feedback path with identical practice and a control that sees only the user at this connection.
+- This study starts independently at Q1R. It cannot change any candidate file or grade. It includes an explicit cost in teacher forcing during training. The model samples the entire reply unaided during the new task tests. Every word in later user requests is fixed independently of the sampled choice.
+
+## Y1 — parent and reproduction order fixed   2026-12-15 00:54:48 UTC   status: waiting for O1R
+
+- Both defaults now refer to O1R, the final planned spatial lesson. All six go forward regardless of grade. No update to the thresholds or predictions. Checked 38 training script dependencies separately from the reserved tests. [Reproduction](round2/README.md) now covers O1R, the independent A1 study and Y1.
+
+## A1 — startup retried   2026-12-15 00:54:47 UTC   status: provisioning
+
+- First four-card host requested 00:41:23 UTC at USD 0.722 per hour including storage. It stayed in image loading. Released and verified absent at 00:51:20 UTC. No archive uploaded to it, no model runs. USD 0.005 storage posted at the first check. Alternative host requested 00:51:28 UTC at USD 0.669 per hour including storage. Same four-card allocation and same 46 inputs.
+
 ## A1 — literal access and the equal-sized control locked   2026-12-15 00:41:12 UTC   status: ready to train
 
 - [Model](round2/guest_model.py), [course](round2/guest_lesson.py), [training](round2/guest_fit.py), [retention](round2/guest_retain.py), [recount](round2/guest_report.py). Continue independent copies of the six Q1R endpoints. Two soft selections look at words, neighbours and positions, with an early-position preference. Two projections take the existing distributed letter codes. The ordinary voltage chooses how strongly each new direction mixes into a normalised key. Both sets of numbers get gradients. A1u keeps the same literal inputs elsewhere but this one connection sees only a fixed representation of each dictionary ID. No new state, outputs or terms determining the answer.

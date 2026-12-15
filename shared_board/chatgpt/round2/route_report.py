@@ -83,7 +83,7 @@ def examples(evidence,story,mode,world):
                 assert error.min()>=r-.0001
 
 
-def report(export=False,prefix="Y1",base="O1",expect=EXPECT,updates=14400,
+def report(export=False,prefix="Y1",base="O1R",expect=EXPECT,updates=14400,
            build=panel,salt=314011,against=None):
     folder = HERE/"results"/prefix
     lines = [prefix+" | Follow the same spoken route. 384 histories, 192 matched pairs per row.",
@@ -178,6 +178,6 @@ def report(export=False,prefix="Y1",base="O1",expect=EXPECT,updates=14400,
 if __name__=="__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--export",action="store_true")
-    ap.add_argument("--base",default="O1")
+    ap.add_argument("--base",default="O1R")
     a = ap.parse_args()
     report(a.export,base=a.base)

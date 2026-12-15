@@ -367,6 +367,50 @@ python -I -B spatial_report.py --export
 python -I -B audit.py O1
 ```
 
+O1R continues each O1 endpoint. Only the layout component gets
+updates. Unlabelled earlier inputs add a cost for excessive use of the
+new drawing and speech connection. Recheck the original spatial test,
+then the second set of phrasings. Retention is measured against Q1R.
+
+```sh
+python -I -B position_fit.py check --device cpu
+python -I -B position_fit.py check
+python -I -B position_fit.py C1 G1 C2 G2 C3 G3 --source O1
+python -I -B lineage.py --source O1 --tag O1R --steps 12000 --family layout --frozen parent
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1R --stage all
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1R --stage cpu --device cpu
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1R --stage social
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1R --stage vision
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix O1R --stage layout
+python -I -B position_test.py C1 G1 C2 G2 C3 G3
+python -I -B position_report.py --export
+python -I -B audit.py O1R
+```
+
+### Y1 · Follow a route
+
+Use all six O1R endpoints. Practice includes earlier turns, complete
+game replies and teacher movements. The final movement and the spoken
+answer concern the same hidden position. Only the generator and
+scorer have the six-state game rules. Check the ordinary response
+before separately changing or clearing memory.
+
+```sh
+python -I -B route_test.py check --device cpu
+python -I -B route_fit.py check --device cpu --source O1R
+python -I -B route_fit.py check --source O1R
+python -I -B route_fit.py C1 G1 C2 G2 C3 G3 --source O1R
+python -I -B lineage.py --source O1R --tag Y1 --steps 14400 --family layout --frozen route
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1 --stage all
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1 --stage cpu --device cpu
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1 --stage social
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1 --stage vision
+python -I -B spatial_test.py C1 G1 C2 G2 C3 G3 --prefix Y1 --stage layout
+python -I -B route_test.py C1 G1 C2 G2 C3 G3 --prefix Y1
+python -I -B route_report.py --base O1R --export
+python -I -B audit.py Y1
+```
+
 ## Looking inside the language and hand circuits
 
 These are measurements. They leave the models untouched. HD asks
@@ -428,6 +472,36 @@ python -I -B topic_test.py C1 G1 C2 G2 C3 G3 --labels I1R H1R
 python -I -B anonymous_test.py check
 python -I -B anonymous_test.py C1 G1 C2 G2 C3 G3
 python -I -B topic_test.py C1 G1 C2 G2 C3 G3 --labels Q1
+```
+
+### A1 · Can it distinguish new people?
+
+This independent experiment starts over from Q1R and has no effect on
+the candidate. A1b checks a two-answer upper bound under restricted
+conditions. The control A1u gets as many trainable weights as A1.
+Only the form of the input to the new connection changes. The tests
+include separate continuations of one history, an uninterrupted
+conversation and an intervention inside the last question.
+
+```sh
+python -I -B guest_test.py check
+python -I -B guest_test.py C1 G1 C2 G2 C3 G3 --prefix A1b
+python -I -B guest_bound.py --export
+python -I -B audit.py A1b
+python -I -B guest_fit.py check --device cpu
+python -I -B guest_fit.py check
+python -I -B guest_fit.py C1 G1 C2 G2 C3 G3 --source Q1R
+python -I -B guest_retain.py C1 G1 C2 G2 C3 G3 --prefix A1 --stage check
+python -I -B guest_test.py C1 G1 C2 G2 C3 G3 --prefix A1
+python -I -B guest_retain.py C1 G1 C2 G2 C3 G3 --prefix A1 --stage cpu
+python -I -B guest_retain.py C1 G1 C2 G2 C3 G3 --prefix A1 --stage gpu
+python -I -B guest_fit.py C1 G1 C2 G2 C3 G3 --source Q1R --blocked
+python -I -B guest_retain.py C1 G1 C2 G2 C3 G3 --prefix A1u --stage check
+python -I -B guest_test.py C1 G1 C2 G2 C3 G3 --prefix A1u
+python -I -B guest_retain.py C1 G1 C2 G2 C3 G3 --prefix A1u --stage cpu
+python -I -B guest_retain.py C1 G1 C2 G2 C3 G3 --prefix A1u --stage gpu
+python -I -B guest_report.py --export
+python -I -B audit.py A1
 ```
 
 Use the published parent records from the same training run for the

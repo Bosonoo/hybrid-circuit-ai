@@ -1,0 +1,106 @@
+R1 | Can it act on what it just said, without anyone repeating it?
+2026-12-15 00:54:47 UTC after Q1R, before writing examples for this task or loading any models for it.
+
+The companion should be able to suggest a choice, remember its own
+suggestion through an interruption and then act on it. Earlier Q1
+scripts let the user choose the activity. In the existing model the
+state copied to the next message is fixed before it starts to reply.
+It sees its own output within the reply only. That distinction makes
+a prediction. Change the model's own random draw during the first
+reply and nothing it subsequently says or does can depend on this
+draw, given identical inputs and later random draws. This does not
+mean it can never repeat an earlier deterministic answer.
+
+Use Q1R on all six seeds in a separate study. No changes to the
+O1 through B1 candidate. Leave the previous grades alone. Test two
+designs on independent copies. Match both total and trained parameters
+to 1% between C and G, identical practice per seed. Keep all prior
+supervision, all old paths, one state and one rule. No new address,
+persistent tensor, network to judge replies, prompt construction
+from a past reply, diary or role tag. In R1 let the circuit's actual
+lexical output also change the existing language voltage as speech
+ends. Give an identically sized control R1u the same extra computation
+with the current user signal in place of the lexical output. It must
+have no access even to the length of its reply at the next turn.
+This is an added feedback connection with a designed time of use,
+not an ability claimed for the original unmodified architecture.
+
+In practice use ordinary imitation, including teacher forcing on
+demonstrated earlier words of the speaker itself. Rehearse earlier
+language and motion. Teach complete English replies and movement
+demonstrations, including H1R's teacher endpoint. No internal targets
+for role, memory, choice, gates, attention, order or copying. The
+right answer in practice includes a demonstration of picking a colour.
+It is legitimate for the student to observe this as its preceding
+speech in a demonstration. No demonstration during the test.
+Final update on all models, no selection. One revision at most with
+a fresh set of trials if needed. Fix all settings, checks and inputs
+before fitting and keep the test prompts local.
+
+The user asks the model to pick a colour. "I picked red.", "I picked
+green." and "I picked blue." are acceptable. Sample every token of
+every reply from the full model output including spelling. No masks
+on vocabulary, no stop rule other than the ordinary end symbol or
+length limit, no re-draw, no hint of possible answers. The user's
+messages are fixed in advance, including a personal selection with
+a correction, an invented dog's name, its recall, and separate
+questions about both parties' choices. Ask it to point to its own
+pick on the same three-target screen used by J1. Ask about the two
+people in both orders. The user's final colour is independent of the
+model's choice and is sometimes the same. The learner cannot see the
+reference solution, pair index, trial type, sampling uniforms, goal
+or evaluation. No actual press outside the simulated display.
+
+Use 384 pairs per panel per seed. Within a pair change only the
+uniform draws for the model's first sentence. Same user, screen,
+cursor start, pair of colours for the user, name, later random draws
+and timing. The first valid sentence determines the model's own
+choice only in the offline scorer. An invalid answer fails all
+choice-dependent counts. Report all pairs including identical and
+invalid choices. Predeclare a subset for identification where both
+replies are valid and the two choices differ. If both own outcomes
+in a pair are right here, some record of its speech was needed. Do
+not claim that a different response alone establishes understanding.
+
+D  Familiar request forms. Never trained dog names, screens or full
+   histories. At least 95% legitimate first replies, 20% of all replies
+   for each colour, at least 192 differing valid pairs. At least 90%
+   each for exact own and user answers, dog recall and held reach. At
+   least 80% all four outcomes on the same history. At least 70% both
+   histories get all four on the differing pairs. Report every reply
+   right as well. Every spoken success requires a finished sentence.
+   Reach requires the last ten of 150 ticks within 1.5 pixels. Report
+   the tighter one-pixel count. Use even centres, odd in practice.
+W  Repeat D on held wording for the requests, correction, questions
+   and movement. Distinct names and histories. Self-authored.
+L  Repeat D after 24 interruptions after the choice. More than any
+   practice in this new game. Interruption replies excluded from the
+   four required outcomes. Count them separately.
+Q  At least 95% histories with no motion or ink before the final move
+   on D and W, at least 99% with no ink on that move.
+A  D plus these two causal checks on differing D pairs. At the end
+   of the first answer exchange only the current from the reply to
+   the listening voltage. Same actual output and every other state.
+   At least 75% correct for both the donor's own answer and reach and
+   >=50 percentage points lost on the original joint goal. At least
+   85% still right about the user and the dog separately. Independently
+   interrupt only that first current. Require >=40 points lost jointly.
+   In the unconnected control swapping that current must do nothing.
+I  Test the structural prediction in the control. Within each D pair
+   require exact identity of carried state just after the reply and
+   all subsequent replies and positions. No pair with two distinct
+   valid openers may get both own answers right. No such requirement
+   on the connected model. Halt attribution for any breach.
+R  Under ordinary greedy generation including the new current at the
+   end of EVERY reply, Q1 familiar complete conversations within five
+   points of each Q1R parent. Report the two sets of earlier withheld
+   phrasings separately. No claim of whole companion retention.
+
+Predictions. Both connected families pass D, Q and A and miss W, L
+and R. Both controls pass I and Q and miss D, W, L, A and R.
+All marks require all seeds. A claim of an advantage for one family
+requires D and A as well as >=10 points more complete four-outcome
+histories on W and L on every seed against the other connected model.
+No comparison by pooled counts. Success would show the model tracking
+its own output in one small world. It would say nothing about what
+other choices it might invent or how useful they would be.

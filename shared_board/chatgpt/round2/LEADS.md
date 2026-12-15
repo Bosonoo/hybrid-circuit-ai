@@ -473,8 +473,45 @@ CP1, solving two associations need not imply that a circuit can
 decide when to stop. [CPT](results/CPT/digest.txt) showed 434/576
 three-link groups after eight ticks and zero after five, with
 each intermediate association switched independently. Four
-links remained weak. [CP1R](pass_marks_CP1R.txt) asks for exactly
-one emission, with the network choosing the time.
+links remained weak.
+
+### When the model chooses the time
+
+[CP1R](results/CP1R/digest.txt) started from the original **untrained**
+parameters and added a fourth output, silence. The new goal was
+to say exactly one colour at a time of its own choosing, or remain
+silent through an entire story with no question. An early reply
+or a repeat failed. The loss summed over possible emission times.
+No timing label, confidence threshold, detector or selected read
+tick. The examiner still supplied a time limit and the task
+explicitly taught silence. New codes used for all four families.
+[Settings](pass_marks_CP1R.txt) · [timestamps relative to the question](results/CP1R/times.txt).
+
+| Test, both orders pooled for display | C | F | G | P |
+|---|---|---|---|---|
+| One fact exact /768 | 754 / 682 / 674 | 738 / 740 / 688 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Two facts exact /1,536 | 1,192 / 1,290 / 1,400 | 799 / 781 / 775 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Two facts, every variation and quiet control /192 | 58 / 128 / 152 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Three facts, every variation and quiet control /192 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+C answered **once at a valid time** on 6,912/6,912 one- and
+two-link questions, with no emissions on 6,912 paired controls.
+F also managed this timing. In both cases every miss on these
+two lengths was a wrong colour. On the two-link task G answered
+early 4,080 times and omitted 528. P answered early 4,116 times
+and omitted 492. The GRUs' zero complete replies here cannot
+distinguish a failure of timing from a failure to infer a colour.
+
+**No family passed a single all-seed gate.** C1 passed one link
+and missed two. C3 passed two links and missed one. C2 missed
+both. The median delay of correct replies was zero ticks on seed
+one and two ticks on the others, unchanged between one and two
+links in either order. No evidence the circuit now waits longer
+when more work is required. CP1's high score with an outside
+read time does not carry over. Training and the task changed
+together, so this is not an isolated estimate of a clock's value.
+
+### What the signal carried
 
 * [CPX](results/CPX/digest.txt) exchanged memories with alternative
   worlds at different times. Late in the answer the early facts

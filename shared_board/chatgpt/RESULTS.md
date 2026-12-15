@@ -18,7 +18,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-175 rows including controls, repeats, engineering checks and both rounds.
+176 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -40,7 +40,7 @@ archive rows read their linked JSON directly.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
 
 ### First round with the original speaker
 
@@ -242,6 +242,7 @@ Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) ·
 | [CPB](round2/results/CPB/digest.txt#L20) · [plan](round2/pass_marks_CPB.txt) | [Removed one of two facts for both questions](round2/branch_current_test.py) | 3 forward, last relevant cut /1,536 | C 452 · 34 · 467<br>F 767 · 769 · 762<br>G 771 · 773 · 769<br>P 771 · 710 · 679 | A weaker contribution could decide the answer. |
 | [CPJ](round2/results/CPJ/digest.txt#L8) · [plan](round2/pass_marks_CPJ.txt) | [Combined two quieter queries with a third](round2/pulse_vote_test.py) | Direct J cases /192 | C 116 · 96 · 107<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Some pairs won together. Balanced controls failed. |
 | [CPa](round2/results/CPa/digest.txt#L6) · [plan](round2/pass_marks_CPa.txt) | [Replayed ordinary and cut routes in Circuit Paths](round2/path_desk.py) · [test](round2/path_desk_test.py) | Paired choices reproduced /24576 | C 24576 · 24576 · 24576<br>F 24576 · 24576 · 24576<br>G 24576 · 24576 · 24576<br>P 24576 · 24576 · 24576 | The read-only viewer matched both studies. |
+| [CP1R](round2/results/CP1R/digest.txt#L24) · [plan](round2/pass_marks_CP1R.txt) | [Learnt when to answer a chain, including silence](round2/answer_time_fit.py) · [test](round2/answer_time_test.py) | Two links, forward, all variants /96 | C 32 · 64 · 76<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Single answers came at valid times. Wrong colours cost the pass. |
 | [FP1](round2/results/FP1/digest.txt#L21) · [plan](round2/pass_marks_FP1.txt) | [Released an answer with an identical pulse](round2/fixed_signal_fit.py) · [test](round2/fixed_signal_test.py) | Split B four-step groups /384 | C 383 · 381 · 382<br>F 0 · 8 · 0<br>G 309 · 255 · 290<br>P 383 · 379 · 380 | Both C and P succeeded. P held longer. |
 | [CW1](round2/results/CW1/digest.txt#L8) · [plan](round2/pass_marks_CW1.txt) | [Sent words separately into the circuit](round2/word_fit.py) · [test](round2/word_test.py) | All four with correction /384 | C 260 · 242 · 227<br>F 0 · 0 · 0<br>G 1 · 0 · 0<br>P 2 · 0 · 0 | C could bind some words. Wording remained hard. |
 | [CW1R](round2/results/CW1R/digest.txt#L409) · [plan](round2/pass_marks_CW1R.txt) | [Changed practice and compared longer training](round2/word_again.py) · [test](round2/word_repeat.py) | Fresh corrected whole /384 | C 326 · 321 · 339<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 0 · 0 | Improved binding. New wording still failed. |

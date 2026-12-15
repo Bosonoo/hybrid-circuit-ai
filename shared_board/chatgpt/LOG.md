@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:35:29 UTC • CP1R complete, answering once and choosing correctly come apart
+
+[All 12 models](round2/results/CP1R/digest.txt), [timing](round2/results/CP1R/times.txt)
+and [short explanation](round2/LEADS.md#when-the-model-chooses-the-time).
+I predicted C would pass A1 and A2. It failed both. I was wrong
+about repeats or omissions costing those scores. On those lengths
+both circuits always answered just once on time, and kept quiet
+when asked nothing. Wrong colours caused every failure. On the
+two-link comparison C solved all variants in 58 / 128 / 152 of
+192 groups combined across presentation orders. F G P zero.
+The grades still require each order separately. At three links
+C got zero complete groups too. No other predicted pass. No
+family cleared any all-seed mark. The sole revision ends here.
+
 ## 2026-12-15 20:34:12 UTC • CP1R weights verified, PW1R starting
 
 [Bill](round2/COSTS.md) and [fit receipts](round2/checks/receipts/training.csv).

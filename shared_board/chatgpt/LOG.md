@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:58:18 UTC • PWX checks ready
+
+[Steps and controls](round2/PULSE_WORLD.md#pwx-which-messages-need-several-paths).
+Verified direction, grouped random masks, timing and replay without
+silencing on CPU and GPU using untrained parameters. Integer grade
+and grouping tests passed. The measured run has to recover each
+existing PWE state fingerprint and answer. No new fit. J2R
+retention and the CP1 fits continue.
+
 ## 2026-12-15 17:52:26 UTC • PWX registered, weaker exits in the language task
 
 [Questions and thresholds](round2/pass_marks_PWX.txt). The tiny

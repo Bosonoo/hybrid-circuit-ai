@@ -275,6 +275,63 @@ The ordinary history and each intervention are read independently.
 The public recount verifies input fingerprints and every whole
 swap. The first group always illustrates the result, correct or not.
 
+## PWX. Which messages need several paths?
+
+[Plan](pass_marks_PWX.txt) · [Restricted steps](pulse_select.py)
+· [Scoring](pulse_select_report.py). Take the PWE conversations
+and repeat the full state and every answer before making comparisons.
+Keep the four questions independent. Test each of two time windows
+on a separate run.
+
+* **Edit.** Restrict the signals for the two corrected statements.
+  Stop altering the circuit before the next message. A and U use
+  turns 22 and 23. B uses 4 and 5. These locations are supplied by
+  the experimenter for the diagnostic only. Does a failure to write
+  survive the following ordinary messages?
+* **Ask.** The full state of the model at the end of each visit
+  is intact. Restrict the signals for just the four ticks of one
+  question. Does reading a fact require all these links?
+
+Select incoming connections by row and outgoing connections by
+column. Preserve each cell's own signal and its sensor. Select on
+the absolute size of the current signed contribution. Do this
+again on each affected step. Subtract the sum of discarded signals
+from the ordinary target drive. Keep the load and the rules for
+the changeable connections. The new voltages can then change those
+connections. No change to the fixed words, output or clocks.
+
+G and P still receive their ordinary reset and carry inputs. For
+the candidate value, multiply each fixed state contribution by its
+receiver's reset before ranking. In P combine the fixed and local
+contribution on each pair before doing that. The term with no
+source cell stays. Restricting the candidate leaves other paths
+in the GRUs. An equal count of retained connections does not mean
+an equal amount of information.
+
+Random controls use the same count as the strongest tenth. Their
+stream starts with 851970 plus 1000 times the seed, 100 times
+the zero-based A B U index and the zero-based 48-visit batch index.
+Add 50000 on edits. On each step a random score per connection
+is shared by all four variants of a story. Questions also share it.
+A new random sample is drawn on the following step.
+
+```sh
+python -I -B pulse_select.py check --device cpu
+python -I -B pulse_select.py check --device cuda
+runs="C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3"
+for v in PW1 PW1R
+do
+  python -I -B pulse_select.py $runs --source $v
+  python -I -B pulse_select_report.py --source $v --export
+done
+python -I -B audit.py PWX
+```
+
+These intervention experiments make all contributions
+before selecting. They measure what happens when part of a learned
+calculation is withheld. They do not show the cost or accuracy of
+a new model trained with fewer connections.
+
 ## PWN. Keep the other name too
 
 [Eight conditions](pass_marks_PWN.txt) with the two roles reversed

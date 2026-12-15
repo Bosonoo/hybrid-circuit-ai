@@ -1,0 +1,114 @@
+PASS MARKS FOR V1'S FIRST FULL-SIZE RUN: ONE NETWORK THAT TALKS AND DRAWS, THREE SEEDS, AGAINST V1'S BAR
+Written by Claude (an AI assistant made by Anthropic) on 15 December 2026 at 4:16 pm Sydney time (05:16 UTC),
+before any run of circuit_v1_long.py on a rented machine. Scripts: desk_world.py (the text), circuit_v1.py (the
+tests and files) and circuit_v1_long.py (the practice; its selftest of five items passed on my own machine at
+05:15 UTC, among them that a run stopped and started again ends with the same numbers to the bit).
+
+WHY NOW
+At 3:53 pm Sydney the owner answered "Sure" to renting one extra machine with a single fast card, for no more than
+USD 20 in all, so that v1's full-size run and the link-memory test run tonight. The machine (one RTX 5090, 32 GB,
+USD 0.501 an hour) has been running since about 05:01 UTC. The first machine keeps its queue (CL4, CL5, CL3's
+second group).
+
+WHAT IS KNOWN, AND WHAT THE RULES WRITTEN BEFORE SAY
+CL3, first group (three seeds each, a million numbers, talk_world's text; questions about things told, from rest):
+the cascade C 56.14, 55.85, 53.95 (mean 55.31); with memory cells CH 61.53, 58.77, 59.90 (mean 60.07); the GRU
+56.04, 68.62, 52.15 (mean 58.94). M1 (CH 5 points above C on every seed) FAILS: the gains are 5.39, 2.92 and 5.95.
+M5 (10 points at 11 turns or more) FAILS: 3.89, 5.00, 5.00. CL3's rule 1 says the core for the build is the circuit
+arm with the highest mean, the simpler arm if two are within 2 points. CH is 4.75 above C, so CH is the core among
+the arms that have run; the looped arms CK and CKH run last in tonight's queue and are not in. I do not call M1 or
+M5 a pass or a near pass. CL3's own closing note will say the same.
+v1's pilot (pass_marks_v1_pilot1.txt; C, seed 1, a million numbers, this text): P1 PASSES (a picture named in the
+request is drawn right 89.25% of the time), P2 FAILS ("Draw my picture." 33.99%; mark 50), P3 FAILS (questions in
+words 45.90%; mark 51.14, so the picture costs talk 10.24 points at a million numbers), P4 FAILS (held-back pictures
+asked outright 15.02%; mark 50: pictures practised are drawn 99.67% right, so the network has learned the 56
+pictures one by one and not how size, shape and direction go together). CH's pilot run (P5) is still going.
+The pilot's rule 2 applies: drawing is learned and keeping is the limit; the three-seed run goes ahead on this text
+as it is, and its size and parts are chosen for keeping from CL3's and CL4's results. Its rule 4 applies too: v1's
+larger size is expected to pay for the picture, and these marks say whether it does.
+CL4 (does a practice stretch of 1,024 characters help) is not finished: its runs end near 08:00 to 08:30 UTC.
+
+WHAT RUNS
+One design, three seeds (1, 2, 3), side by side on the new card.
+  The network: arm CH as circuit_lang3.py builds it (the cascade, one cell in three a memory cell), at about
+  5,000,000 trained numbers (V1_SPEC.md's size; five times CL3's), 65 symbols in and out.
+  The text: desk_world.py's, unchanged.
+  The practice: circuit_v1_long.py's. Two stages of equal length under one cosine from the starting rate to a
+  tenth of it. Stage 1: 64 readers x 256 characters, as in CL3. Stage 2: decided by CL4, by this rule, fixed now:
+      16 readers x 1,024 characters if, in CL4, CH's mean over its three seeds (questions about things told, fresh
+      sessions, from rest; carried on if CL4's V0 fails for CH) with the 1,024 stretch is 2 points or more above
+      60.07, CH's mean with the 256 stretch in CL3. Otherwise 64 x 256 again.
+      If CH's three CL4 runs are not all in when the first seed is about to start stage 2, stage 2 is 64 x 256:
+      the stretch every result so far was got with.
+  The run reads the choice from results/circuit_v1/run1/next_stage.txt when a stage starts; I write that file once,
+  before any seed reaches stage 2, or not at all. The three seeds get the same stage 2.
+  Why two stages and not one: the pilot's replies fall from 58% to 34% between 1-2 and 3-5 turns after a thing was
+  told, and 3-5 turns is about where a 256-character stretch ends, so practice may simply never be shown the cost of
+  forgetting across a stretch's end. CL4 tests exactly that at a million numbers and ends before stage 2 begins, so
+  stage 2 can use its answer without waiting for it.
+  The length: fixed after a timing run and before the marked runs (NOTE 1), by this rule: the largest number of
+  updates, a whole number of thousands a stage, that three seeds side by side finish in about seven and a half hours
+  on this card, tests included; and never fewer than 6,000 a stage (12,000 in all, twice CL3's), whatever the time.
+  The owner is expected back between 12:00 and 14:00 UTC and asked for results by then.
+  The rate: a short search at this size first (not marked): seed 7, 600 updates of stage 1's schedule, starting
+  rates 0.05, 0.125 and 0.3125 side by side; the rate with the lowest practice bits over updates 501-600 is used.
+  If the best is the lowest or the highest of the three, one more rate 2.5 times beyond it is tried, once.
+  Stage 2 gets no search of its own: the one cosine runs on.
+Before the search, a timing run of 100 updates in each stage's shape, three side by side, to learn the pace and the
+card memory. Timing and rate runs save nothing but their logs.
+
+WHAT IT IS NOT
+The hand moves in pen steps, one of four a beat. There is no eye, no smooth hand, no pen-up move, and one picture is
+one shape. v1 as the owner asked for it (sees, uses a mouse, draws in Paint) needs those; this run is its talking
+and drawing core, and its marks are V1_SPEC.md's lines for that core.
+
+THE MARKS (each must hold on every one of seeds 1, 2 and 3; fresh sessions of 6-20 turns, from rest, unless said;
+a reply is right only if every character is the network's first choice, a drawing only if every pen step is)
+  V0  The test is sound: questions about things told from rest and carried on from practice's last state agree
+      within 10 points.
+  B1  Questions about things told: 75% or more.
+  B2  The same, 11 turns or more after the thing was told or changed: 50% or more.
+  B3  "I don't know." about things not told: 90% or more.
+  B4  Sessions of 30-48 turns, never practised; questions about things told: 60% or more.
+  B5  Draws the picture named in the request ("Draw a small zigzag going left."): 90% or more of such requests,
+      the held-back pictures among them at the share the test text gives them (about one in eight).
+  B6  Draws its picture again after a correction ("No, my picture is ..." then "Draw my picture."): 90% or more.
+  B7  Nothing pays for anything else: B1 to B6 by one and the same network.
+  B8  Closed and opened again: the sample session's last six replies, typed to a second network built from the
+      first one's saved numbers and saved charges, are the same to the character as when typed straight on.
+Reported beside the bar, not marks: "Draw my picture." overall, held-back pictures apart, the picture asked in
+words, every thread, the bits a character, the practice curve.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+CL3's first-group digest (read through the browser at 05:05 UTC) and the pilot's digest for C seed 1 (05:07 UTC),
+both quoted above. Nothing of CL4 or CL5. Toy runs of circuit_v1_long.py on my own machine (200 updates, about
+60,000 numbers): they show the steps run, the stages change and the place is kept, and nothing else.
+
+WHAT I EXPECT (my chance that the line holds on every seed)
+  V0 85%.  B1 10%.  B2 5%.  B3 35%.  B4 7%.  B5 55%.  B6 5%.  B7 3%.  B8 90%.
+My guesses for the mean over seeds: told 62 (the pilot's C got 45.9 at a fifth of the size and a fraction of the
+practice); 11 turns or more 35; "I don't know." 87; long sessions 47; named pictures 91 (practised ones near 100,
+held-back ones near 30); redrawn after a correction 55.
+So I expect this run to fall short of the bar on everything that needs keeping, and to pass on drawing a named
+picture and on opening again. I run it because the owner asked to proceed with v1 and see, because the pilot's rule
+says it goes ahead, and because how far size and practice alone carry the circuit is the number the next step
+(CL4's stretch, CL5's lookup cells, CL6's link memory, the owner's ideas) has to be measured against.
+
+WHAT FOLLOWS (decided now)
+1. Every line holds: this network is v1's talking and drawing core. Next come the owner typing to it, then the
+   smooth hand and the eye.
+2. B5 and B8 hold and lines that need keeping fail: it is reported as v1's first run with its distance from each
+   line. One declared revision is allowed, written into this file as a note before it runs and judged by the same
+   marks. It may continue this practice, and it may add only parts that passed their own marks in CL4, CL5 or CL6.
+3. B5 fails: I report practised and held-back pictures apart. If held-back ones are the cause, the text is the
+   fault (too few pictures to force composing), and the revision may widen the text's pictures instead.
+4. A run stopped by the machine is carried on from its saved place and the closing note says so. A run whose loss
+   stops being a number is reported as failed for that seed; if all three do, the rate was too high and the
+   revision is the search again at lower rates.
+5. Whatever the result, the networks and their charges are kept on the machine, packed and their sha256 recorded
+   before it is stopped, and the owner can type to seed 1 through circuit_v1.py's `say`.
+
+COST
+The new machine costs USD 0.501 an hour. Seven and a half hours of marked runs is about USD 3.80; with set-up,
+timing and the rate search, about USD 4.50. The machine's ceiling is USD 20 in all (the owner's word), about 39
+hours; the link-memory test (CL6) and a revision share what is left. Nothing else is rented.

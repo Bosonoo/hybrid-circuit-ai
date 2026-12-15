@@ -78,3 +78,22 @@ being empty; by my estimate they end near 05:15 and 07:00 UTC and CL5 starts nea
 CL3 or CL4 dies for lack of memory while the pilot shares the card, it is run again with the same seed and the
 test's own notes say so.
 Everything else stands: the arms, the seed, the rate, the marks.
+
+NOTE 2 (4:17 pm Sydney time, 05:17 UTC, 15 December): C'S RESULT
+C's run (seed 1; 1,001,927 numbers, 173 cells a layer; started 03:29:07 UTC as a fourth run on the card) ended
+6,000 updates at 04:51:59 UTC. I read the pilot's digest through the browser at 05:07 UTC. CH's run started when
+C's ended and is still going, so P5 has no verdict yet.
+  P1  PASSES: a picture named in the request is drawn right 89.25% of the time (1,730 requests; mark 80).
+  P2  FAILS:  "Draw my picture." 33.99% (968 requests; mark 50).
+  P3  FAILS:  questions in words about things told 45.90% (mark 51.14): the picture costs talk 10.24 points.
+  P4  FAILS:  held-back pictures asked outright 15.02% (213 requests; mark 50).
+Beside the marks: pictures practised and asked outright 99.67%; held-back pictures drawn from what was told 0 of
+121; "Draw my picture." by turns since the picture was told or changed: 55.65% at 1-2 turns, 12.29% at 3-5, 9.49%
+at 6-10, 7.69% at 11 or more; the picture asked in words 37.46%; "I don't know." 79.54%; long sessions 33.21%;
+from rest and carried on 45.90 and 45.94; 0.1768 bits a character.
+My predictions were P1 80%, P2 45%, P3 60%, P4 40%. One of four came out as the likelier side said. My guess for
+held-back pictures was 55% and it is 15%: the network has learned the 56 practised pictures one by one, not how
+size, shape and direction go together.
+What follows, by the rules above: rule 2 (P1 passes, P2 fails): the three-seed run goes ahead on this text as it
+is, its size and parts chosen for keeping. Rule 4 (P3 fails with P1 passing): reported, 10.24 points; v1's size is
+expected to pay for it and its marks say whether it does. The run's pass marks are pass_marks_v1_run1.txt.

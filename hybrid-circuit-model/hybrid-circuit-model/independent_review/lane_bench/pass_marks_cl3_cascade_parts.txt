@@ -182,3 +182,32 @@ The eight remaining runs of the first group were started at 01:54:52 UTC at comm
 pilot used the earlier one, which gives the same numbers to rounding.
 I have seen one marked result: the GRU's seed 1 answers 56.04% of questions about things told from rest and 55.98%
 carried on, so with restarts in practice the two tests agree for it.
+
+NOTE 4 (4:17 pm Sydney time, 05:17 UTC, 15 December): THE FIRST GROUP'S RESULT (C, CH, GRU)
+The nine runs ended at about 04:52 UTC; the launcher wrote the digest and tonight's queue moved on to CL4. I read
+the digest through the browser at 05:05 UTC. The second group (CK, CKH) has not run, so M2, M3, M4, M6 and M7 have
+no verdict yet, and M8 has one for CH only.
+Questions about things told, fresh sessions, from rest (carried on in brackets), seeds 1, 2, 3:
+  C    56.14 (56.17)   55.85 (55.85)   53.95 (53.97)   mean 55.31
+  CH   61.53 (61.49)   58.77 (58.77)   59.90 (59.93)   mean 60.07
+  GRU  56.04 (55.98)   68.62 (68.51)   52.15 (52.09)   mean 58.94
+At 11 turns or more since the thing was told or changed: C 25.00, 26.67, 21.11; CH 28.89, 31.67, 26.11;
+GRU 25.00, 37.78, 27.78. Long sessions: C 41.63, 41.18, 40.52; CH 47.95, 44.81, 45.63; GRU 43.70, 51.51, 39.98.
+Bits a character: C 0.1645, 0.1693, 0.1683; CH 0.1592, 0.1625, 0.1590; GRU 0.1606, 0.1536, 0.1628.
+  V0  PASSES for C, CH and the GRU (from rest and carried on agree within 0.11 points everywhere).
+  M1  FAILS. CH is above C on every seed, by 5.39, 2.92 and 5.95 points; the mark was 5 or more on every seed.
+  M5  FAILS. At 11 turns or more CH is above C by 3.89, 5.00 and 5.00 points; the mark was 10.
+  M8  holds for CH: its bits a character are below C's on every seed.
+My prediction for M1 was 35% and for M5 30%; both failed. My guessed means were C 55, CH 60, GRU 62; they came out
+55.31, 60.07 and 58.94.
+What I say plainly, as rule 2 asks: by the marks set beforehand the memory cells did not earn their place. They
+help on every seed and on every measure I look at (told, long sessions, each band of turns, bits), by about 3 to 6
+points on questions about things told, and that is less than the mark on one seed in three.
+Rule 1 is about the build: the core is the circuit arm with the highest mean, the simpler one if two are within 2
+points. CH's mean is 4.75 above C's, so of the arms that have run CH is the core, and v1's first full-size run
+(pass_marks_v1_run1.txt, written at 05:16 UTC) uses CH. Rules 1 and 2 pull against each other here and I wrote
+both; I follow rule 1 for the build because it is the rule about the build, and I report M1 and M5 as failed.
+If CK or CKH comes out higher than CH later tonight, the closing note says so and v1's revision takes it up.
+Against the GRU: CH's mean is 1.13 above the GRU's and its seeds lie within 2.76 points of each other, where the
+GRU's lie within 16.47. The GRU's best seed (68.62) is well above CH's best (61.53).
+The closing note, with the whole digest copied and its sha256, follows when the second group has run.

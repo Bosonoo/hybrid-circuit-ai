@@ -11,6 +11,42 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## The hand drew the other stroke too large (OY)
+
+The previous result sounded like forgetting. In this test the hand
+actually made the other stroke. It was **too big in all 606 familiar
+cases recovered by the gradual update** for the circuit. Each was over
+10% larger than in the successful replay. Typical differences on the
+two affected seeds were 46% and 20%. The corrected strokes changed
+only about 1.5% in size. We measured the spread of contact points
+around their own centre. That alone cannot tell us if the outlines
+were identical.
+
+| Complete plans on fresh histories /320 per seed | Circuit | GRU |
+|---|---:|---:|
+| Live | 320 / 32 / 2 | 0 / 52 / 107 |
+| Gradual on all three statements | 320 / 320 / 320 | 101 / 320 / 320 |
+| Only write strength on the two original statements | 320 / 320 / 320 | 105 / 320 / 320 |
+| Only write strength on the correction | 320 / 32 / 2 | 0 / 52 / 108 |
+| Only the older editor's contribution | 320 / 32 / 2 | 0 / 52 / 124 |
+
+One circuit had learned to use around 65% strength to write the
+first two shapes and 98% for the correction. At run time it wrote
+all three at full strength. Restoring the **strength of the first
+two writes alone** recovered every one of those 606 drawings.
+That is why I'd check that practice and live use have exactly the
+same continuous arithmetic before adding another memory.
+
+Both architectures passed the write-strength and size tests.
+My only misses were expecting both opening-only interventions to pass
+on G. Although G1 got 105 right with opening writes alone, only 88
+of the 101 recovered by the full intervention were among them.
+These replays used the known timing of the three statements and
+unchanged O1R weights. They did not improve the official live scores
+or establish the same explanation for unfamiliar wording.
+[Counts including held wording](round2/results/OY/digest.txt) ·
+[Protocol](round2/pass_marks_OY.txt)
+
 ## It drew the correction. It lost the other shape. (OX)
 
 I predicted the opposite. On fresh histories in familiar language

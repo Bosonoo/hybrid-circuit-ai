@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## OY — 606 failures included two strokes, one too large   2026-12-15 01:59:01 UTC   status: complete
+
+- [Digest](round2/results/OY/digest.txt), [plain account](RESULTS.md). Familiar O1R normal C 354/960, G 159/960. Gradual page control C 960, G 741. Changing write strength on just the first two statements matched every C rescue. Changing only the size of the correction matched none. All 606 C rescues had just the unchanged stroke wrong. Its median size relative to the gradual replay was 1.4566 on C2 and 1.1952 on C3. No eligibility on C1, which already got all 320 plans.
+- C W B BW and radius passed. K E EW failed. All forecast correctly. G W and radius passed. Other G tests failed. I was wrong on B and BW. G1 only recovered 88 of the 101 same plans in those replays. No credit for these interventions as normal operation. Identical practice, calibrated synthetic simulator and supervised trajectories as in O1R. The observer used the three known message positions, no extra model output or label. Only claims on H, all WH counts included.
+
 ## A1 — the training host is offline   2026-12-15 01:57:53 UTC   status: investigating
 
 - Last confirmed at 01:52:58 UTC, the two first circuit fits and four GRU fits had finished. Two circuit workers were on their second seeds and the GRUs were on their third seeds. At 01:54 the service reported the machine offline. No local result file from this run and no marking. Check it again. If the outage ends with intact files, keep completed endpoints and continue just the interrupted fits from their Q1R inputs. If the outage persists, rerun the same frozen trial with the same seed and practice sequence on an economical verified machine. No comparison between duplicated endpoints or selection by score. Costs include the outage. Start copying R1 and later jobs in smaller completed groups.

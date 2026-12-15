@@ -1,0 +1,146 @@
+OY | Keep mix and strength of the write. H familiar, WH held words. No change to normal operation.
+H0 live. P both smooth. K keep mix only. W strength only. B opening. E edit. W suffix strength only.
+Strength = median smooth value on each of four utterances. No change during the fourth.
+N = whole rescues by P over H0. Eligible H seeds have N >=80.
+All /320 except pairs /160 and matched rescues /N. New and lost relative to H0.
+Radius compares actual contacts H0 / P where P rescued a case with only the other mark wrong.
+eligible strokes, measured, ratios >1.10 for other, median ratios corrected then other.
+Name set mode  whole   pairs  corrected  other  matched  new  lost
+C1 H  N   0 strength 0.9613 0.9614 0.9799 0.9988
+C1 H  H0     320   160   320   320     0     0     0
+C1 H  P      320   160   320   320     0     0     0
+C1 H  K      320   160   320   320     0     0     0
+C1 H  W      320   160   320   320     0     0     0
+C1 H  B      320   160   320   320     0     0     0
+C1 H  E      320   160   320   320     0     0     0
+C1 H  BW     320   160   320   320     0     0     0
+C1 H  EW     320   160   320   320     0     0     0
+C1 H  Radius 0 0 0 - -
+C1 WH N   5 strength 0.9455 0.9478 0.9755 0.9988
+C1 WH H0     259   124   261   304     0     0     0
+C1 WH P      214   102   260   250     5     5    50
+C1 WH K      259   124   261   304     0     0     0
+C1 WH W      214   102   260   250     5     5    50
+C1 WH B      216   103   261   250     2     2    45
+C1 WH E      258   124   260   304     3     4     5
+C1 WH BW     216   103   261   250     2     2    45
+C1 WH EW     258   124   260   304     3     4     5
+C1 WH Radius 2 2 0 1.0347 1.0336
+G1 H  N 101 strength 0.5750 0.5766 0.9849 0.9988
+G1 H  H0       0     0   148     0     0     0     0
+G1 H  P      101    46   148   154   101   101     0
+G1 H  K        0     0   148     0     0     0     0
+G1 H  W      104    48   147   157   101   104     0
+G1 H  B      103    44   144   155    88   103     0
+G1 H  E        0     0   137     0     0     0     0
+G1 H  BW     105    45   144   157    88   105     0
+G1 H  EW       0     0   137     0     0     0     0
+G1 H  Radius 88 88 88 1.0077 1.5646
+G1 WH N  51 strength 0.5902 0.5864 0.9845 0.9988
+G1 WH H0       0     0    79     0     0     0     0
+G1 WH P       51    17    72   149    51    51     0
+G1 WH K        0     0    79     0     0     0     0
+G1 WH W       51    17    72   151    51    51     0
+G1 WH B       59    22    80   147    46    59     0
+G1 WH E        0     0    68     0     0     0     0
+G1 WH BW      59    22    80   149    46    59     0
+G1 WH EW       0     0    68     0     0     0     0
+G1 WH Radius 45 45 45 1.0146 1.5341
+C2 H  N 288 strength 0.6479 0.6467 0.9847 0.9988
+C2 H  H0      32    16   320    32     0     0     0
+C2 H  P      320   160   320   320   288   288     0
+C2 H  K       32    16   320    32     0     0     0
+C2 H  W      320   160   320   320   288   288     0
+C2 H  B      320   160   320   320   288   288     0
+C2 H  E       32    16   320    32     0     0     0
+C2 H  BW     320   160   320   320   288   288     0
+C2 H  EW      32    16   320    32     0     0     0
+C2 H  Radius 288 288 288 1.0145 1.4566
+C2 WH N  59 strength 0.6219 0.6140 0.9718 0.9989
+C2 WH H0      16     7   151    29     0     0     0
+C2 WH P       66    25   101   154    59    59     9
+C2 WH K       16     7   151    29     0     0     0
+C2 WH W       66    25   101   154    59    59     9
+C2 WH B       90    38   151   153    58    78     4
+C2 WH E        9     4    98    30     0     0     7
+C2 WH BW      90    38   151   153    58    78     4
+C2 WH EW       9     4    98    30     0     0     7
+C2 WH Radius 58 58 58 1.0166 1.4516
+G2 H  N 268 strength 0.8740 0.8240 0.9862 0.9988
+G2 H  H0      52    26   320    52     0     0     0
+G2 H  P      320   160   320   320   268   268     0
+G2 H  K       52    26   320    52     0     0     0
+G2 H  W      320   160   320   320   268   268     0
+G2 H  B      320   160   320   320   268   268     0
+G2 H  E       52    26   320    52     0     0     0
+G2 H  BW     320   160   320   320   268   268     0
+G2 H  EW      52    26   320    52     0     0     0
+G2 H  Radius 268 268 265 1.0126 1.1771
+G2 WH N 129 strength 0.8960 0.8901 0.9849 0.9988
+G2 WH H0      40    20   206    52     0     0     0
+G2 WH P      168    78   199   268   129   129     1
+G2 WH K       42    21   206    54     2     2     0
+G2 WH W      164    76   199   262   125   125     1
+G2 WH B      174    80   206   267   129   134     0
+G2 WH E       39    19   198    52     0     0     1
+G2 WH BW     170    78   206   261   125   130     0
+G2 WH EW      39    19   198    52     0     0     1
+G2 WH Radius 129 129 79 1.0154 1.1088
+C3 H  N 318 strength 0.8130 0.8071 0.9837 0.9987
+C3 H  H0       2     1   320     2     0     0     0
+C3 H  P      320   160   320   320   318   318     0
+C3 H  K        2     1   320     2     0     0     0
+C3 H  W      320   160   320   320   318   318     0
+C3 H  B      320   160   320   320   318   318     0
+C3 H  E        2     1   320     2     0     0     0
+C3 H  BW     320   160   320   320   318   318     0
+C3 H  EW       2     1   320     2     0     0     0
+C3 H  Radius 318 318 318 1.0150 1.1952
+C3 WH N  62 strength 0.8590 0.8676 0.9817 0.9976
+C3 WH H0      29    11   142    68     0     0     0
+C3 WH P       80    22   104   230    62    62    11
+C3 WH K       29    11   142    68     0     0     0
+C3 WH W       80    22   104   230    62    62    11
+C3 WH B      113    44   142   230    56    84     0
+C3 WH E       19     6   101    68     2     3    13
+C3 WH BW     113    44   142   230    56    84     0
+C3 WH EW      19     6   101    68     2     3    13
+C3 WH Radius 56 56 56 1.0033 1.1310
+G3 H  N 213 strength 0.8811 0.8811 0.9845 0.9988
+G3 H  H0     107    52   320   107     0     0     0
+G3 H  P      320   160   320   320   213   213     0
+G3 H  K      124    60   320   124    17    17     0
+G3 H  W      320   160   320   320   213   213     0
+G3 H  B      320   160   320   320   213   213     0
+G3 H  E      108    52   320   108     1     1     0
+G3 H  BW     320   160   320   320   213   213     0
+G3 H  EW     108    52   320   108     1     1     0
+G3 H  Radius 213 213 212 1.0159 1.1249
+G3 WH N 144 strength 0.8876 0.8857 0.9842 0.9988
+G3 WH H0     114    51   268   125     0     0     0
+G3 WH P      254   112   259   302   144   144     4
+G3 WH K      119    52   268   133     5     5     0
+G3 WH W      254   112   259   302   144   144     4
+G3 WH B      263   117   267   302   137   149     0
+G3 WH E      111    48   255   129     4     4     7
+G3 WH BW     263   117   267   302   137   149     0
+G3 WH EW     108    48   255   125     1     1     7
+G3 WH Radius 137 137 114 1.0096 1.1164
+
+Attribution on H. Lost limit on all seeds, recovery and geometry on eligible seeds only.
+C eligible C2 C3
+C K FAIL RIGHT
+C W PASS RIGHT
+C B PASS RIGHT
+C E FAIL RIGHT
+C BW PASS RIGHT
+C EW FAIL RIGHT
+C radius PASS RIGHT
+G eligible G1 G2 G3
+G K FAIL RIGHT
+G W PASS RIGHT
+G B FAIL WRONG
+G E FAIL RIGHT
+G BW FAIL WRONG
+G EW FAIL RIGHT
+G radius PASS RIGHT

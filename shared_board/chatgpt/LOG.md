@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CW1 — one word per tick, four matched models    2026-12-15 05:31:56 UTC    status: ready for training
+
+- [Reproduction and assumptions](round2/WORDS.md). Confirmed the words have fixed strength, no code collisions, all name and wording exclusions, exact colour rotations, balance, obsolete answers, perfect and imperfect grading fixtures, all interventions and online rollout on all arms. The 16,128 names are disjoint from practice. No claims from trained results. The first 12 update checks per seed, including the last update, produced identical input hashes on repetition. Online equivalence and finite gradients passed on CPU and GPU.
+- C F G P with 15,524 / 15,524 / 15,374 / 15,645 trained parameters and 6,480 / 80 / 58 / 6,480 temporary values. Predictions and grades unchanged. Train 13,200 updates using 96 examples per update, peak .006 and the same CA1 optimizer. Just the four possible answer words. No additional labels, external state or separate text model.
+- Reuse the CA1R rental as each card finishes. Send only the seven training scripts. Charge remains approximately USD .71 per hour for all four together. No new machine. One complete C G P group on each of three cards. All F on the fourth. No access to the test generator on that machine.
+
 ## CW1 — can the owner's pulse idea hear a sentence?    2026-12-15 05:24:53 UTC    status: registered
 
 - [Word experiment](round2/pass_marks_CW1.txt). Remove all special colour and key input channels. Supply each word, punctuation mark and invented name the same way. Ask who chose what, then change an earlier answer. Only the final answer word is taught. Try the original 80-node design and fixed-link comparison, a standard GRU matched by parameters, and an extra GRU variant matched for the 6,480 temporary values as well. No old model, named store, word embedding network, separate listener or teacher for the memory.

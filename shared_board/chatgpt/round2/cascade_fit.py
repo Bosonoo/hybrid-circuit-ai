@@ -44,11 +44,11 @@ def feedhash(h, trial):
     h.update(trial.y.tobytes())
 
 
-def fit(name, device="cpu", factory=make, tag="CA1", steps=STEPS, sampler=practice):
+def fit(name, device="cpu", factory=make, tag="CA1", steps=STEPS, sampler=practice, allowed=ORDER):
     torch.set_num_threads(1)
     torch.backends.cuda.matmul.allow_tf32 = False
     torch.backends.cudnn.allow_tf32 = False
-    assert name in ORDER
+    assert name in allowed
     seed = int(name[1])
     net = factory(name[0],seed).to(device)
     WORK.mkdir(parents=True,exist_ok=True)

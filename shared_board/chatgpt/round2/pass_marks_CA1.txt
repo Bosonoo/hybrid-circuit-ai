@@ -1,0 +1,86 @@
+CA1 | Can a pulse find its way back through the paths it just changed?
+2026-12-15 04:08:54 UTC before generating examples, fitting or scoring. The owner's idea.
+
+One network in each condition. Each event is one tick of input with
+unit Euclidean norm, then silence or another event. An event is never
+held high. Every blank tick runs the SAME equation. No phase flag,
+external address, attention over a list of past events, programmed
+route, protected memory or extra target. Ask whether a partly
+specified thought can persist until a final pulse resolves it.
+
+C: dense recurrent charge circuit. Each ordered pair has two rails.
+A local trace of joint excitation/inhibition changes the balance of
+those rails, including during silence and retrieval. Signals fan out,
+recombine signed, saturate and leak. Model state = voltages and link
+traces. This is a discrete active model inspired by memristors. It
+does not simulate a particular passive device. F: independently fit
+identical charge circuit, fixed links, no traces, same trainable
+tensors. G: one GRU, within 2% by trainable parameters. Report
+state counts as well. Do not imply they have equal memory or cost.
+No help from the larger companion or its earlier lessons.
+
+Each example has three different invented 24-bit bipolar keys.
+Two have identical first halves. All come with independent colours
+(red, green or blue). After the last of three brief announcements
+ask about one key. Either a full key at once, or a first half THEN
+a second half. In the latter case, use one of the similar keys.
+Train with small random gaps. Also train ordinary three independent
+keys for the full-key task. Fixed wires distinguish 24 bit positions
+and three colours. No explicit speaker, step number or query flag.
+Supervise ONLY the final colour, three ticks after the last pulse.
+Randomize order. Lock all settings before training.
+
+Tests on 768 matched pairs per panel, per seed. No test key in
+practice. Balance the six ordered distinct colour pairs and positions.
+Use the same streams across methods. Give credit for a pair only
+when BOTH answers are right. No chance to use another example's
+state. Keep original and intervened trials separate.
+
+S. Independent keys. Same question, same last statement. Swap the
+colours of the first two facts between twins. Ask about one of them.
+L. Two similar keys with different colours. Same announcements and
+partial query for both twins. Change just the final pulse. At least
+one answer must change. Which one cannot be known from the prefix.
+Q. As L, with 24 silent ticks after the announcements.
+I. As L, with two new unrelated announcements inserted before asking.
+P. As L, 12 silent ticks BETWEEN partial query and final pulse.
+Use the same L cases for Q, I and P. Report each part separately.
+No requirement that the deep challenges pass in order to report S.
+
+For S exchange ONLY link traces across the twins just before asking,
+keeping the receiving voltages. Count the number answering with the
+donor colour, including the number among previously correct pairs.
+Repeat after erasing just traces, just voltages, and both. Erasing
+both should make the pair impossible. Test L with link erasure just
+before the first cue too. F and G have only activation state.
+Exchange their entire activations as a positive control.
+
+For L at every step from the resolving pulse onward, disconnect the
+strongest tenth of incoming signed signals per node and compare with
+an equal count sampled uniformly. Neutralize the signal while leaving
+the load unchanged. Report accuracies. This looks for reliance on
+strong paths, not proof of an individual multi-hop route. Record
+all three models' paired outcomes at 0, 1, 2, 3, 6 and 12 blank
+ticks after the last pulse. Also measure the effect of a 0.0001
+voltage perturbation on L during a longer silent continuation
+(1, 4, 12 and 32 ticks, shared inputs). A finite burst neither
+establishes nor rules out mathematical chaos.
+
+Decisions require EVERY seed 1, 2, 3. Always use last checkpoint.
+Useful recall: S >=80% pairs. Late selection: L >=70% pairs.
+Durability: Q, I and P each >=60% pairs. Specific evidence for link
+memory: S >=80%, beating F by >=15 points, erasing only the links
+costs >=20 points, and >=70% of initially correct S pairs reverse
+BOTH answers to follow the transplanted links. Separately record
+whether C beats G by >=10 points on both S and L. Strong-path effect:
+L >=70%, strongest cut costs >=10 points more than uniform. Extra
+thinking helps only if L at 3 exceeds L at 0 by >=10 points and
+at 6 is within 10 points or better than 3. No best-time selection.
+
+I expect C to pass S and the link intervention, beat F on S and
+pass L, but to miss durability on P. I think it will beat G on S
+but not by ten points on both. I predict loss from strongest cuts
+but less than the ten point difference, and a transient improvement
+that fades by six ticks. F and G will miss S. One revision at most.
+This is a mechanism study with clean artificial pulses. No v1 score
+or claim about learning language, agency or creativity follows from it.

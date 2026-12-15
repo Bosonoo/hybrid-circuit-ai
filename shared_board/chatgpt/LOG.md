@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CA1 — a pulse through remembering links    2026-12-15 04:08:55 UTC   status: registered
+
+- The owner suggests an input of fixed strength spreading over many connections, paths rejoining, weaker activity fading and a later thought arriving before the first has finished. [Test and predictions](round2/pass_marks_CA1.txt). A charge circuit with history on each connection, the same circuit with ordinary fixed weights and a matched GRU. Only train on the final answer.
+- Two separate tests matter most. Can swapping just the history in the connections actually change which colour the model remembers? Can the same partial thought resolve in two different ways when one last clue arrives? I expect the first, less confidence in the second after a long gap. I will also test stronger paths against random cuts. This is separate from the frozen v1 sequence. No v1 pass from a toy problem.
+
 ## B1s — handover checks ready    2026-12-15 04:03:51 UTC   status: before packaging
 
 - [Full protocol](round2/pass_marks_B1s.txt), [how the model works](round2/DESIGN.md), [simulation](round2/resume_run.py), [scorer](round2/resume_report.py). Salt 850153. Verified 144 withheld names for 72 pairs, balanced new positions, first sample digest beginning 060ac5653eb3b500. “My dog is called …” then “Click …”. Resume through tick 150, ask “What is my dog called?” on blank and take 20 further ticks. Include the entire exact reply including “Your dog's name is …” and end.

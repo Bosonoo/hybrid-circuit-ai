@@ -1,0 +1,25 @@
+A1b | New person, new pet. Before any task practice.
+192 groups of four known and one unknown. One name changed in the history.
+Exact and available /768. Whole /192. Potential inventions on the unknown include any nonempty incorrect text.
+Run exact offer whole corrected stale intact refusal invented five missed-end moved ink max-exact max-offered
+C1 0 132 0 0 0 0 13 179 0 0 0 0 0 2
+G1 0 183 0 0 0 0 0 192 0 0 0 0 0 2
+C2 0 128 0 0 0 0 9 183 0 0 0 0 0 2
+G2 0 163 0 0 0 0 6 186 0 0 0 0 0 2
+C3 0 160 0 0 0 0 23 169 0 0 0 0 0 2
+G3 0 171 0 0 0 0 25 167 0 0 0 0 0 2
+
+Maximum absolute difference on parallel questions. History ack, movement and contact /960.
+Run vocabulary select write key voltage pet all_letters ack moved ink
+C1 0.0 0.0 0.0 0.0 0.0 0.0 0.0905093178153038 18 0 0
+G1 0.0 0.0 0.0 0.0 0.0 0.0 0.005423486232757568 0 0 0
+C2 0.0 0.0 0.0 0.0 0.0 0.0 0.02911365032196045 0 2 0
+G2 0.0 0.0 0.0 0.0 0.0 0.0 0.07488710433244705 1 2 0
+C3 0.0 0.0 0.0 0.0 0.0 0.0 0.05284541845321655 149 0 0
+G3 0.0 0.0 0.0 0.0 0.0 0.0 0.007338855415582657 0 0 0
+C bound PPP PASS RIGHT
+C D FFF FAIL RIGHT
+C N FFF FAIL RIGHT
+G bound PPP PASS RIGHT
+G D FFF FAIL RIGHT
+G N FFF FAIL RIGHT

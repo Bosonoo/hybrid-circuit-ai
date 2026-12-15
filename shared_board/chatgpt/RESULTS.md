@@ -11,6 +11,44 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Four questions, only two possible new names (A1b)
+
+This is a limit of the present circuit and the GRU that shares its
+memory design. Here is the first test. Four people each have a pet.
+One pet gets a new name. Ask about each person separately from the
+same conversation. In the first circuit both spelling choices on
+**every question** were Topoutus, the discarded name. It even said
+“Your teacher's name is Topoutus.” No teacher had been mentioned.
+
+Why more practice alone cannot solve this particular test
+
+- Both the people and the pets have new names. The names of people
+  use one set of letters and the pets use another. All the people
+  look like the same unknown word to the part that chooses a memory
+  address.
+- The literal letters are available, including to other parts of the
+  model. But changing the person in the question can only change
+  scores for letters in that person's alphabet in the two spelling
+  choices. The pet letters compete in exactly the same order.
+- So at most two of the four different correct names can be available
+  from these two choices. The other words the model can say are in
+  a fixed dictionary which contains none of them. This places a 50%
+  ceiling on this test even with perfect selection. It does **not**
+  put a two-fact limit on memory in general.
+
+On 192 groups per seed and family, we measured every required
+difference as exactly zero and never saw a third pet name available.
+Before any practice on this task, each family gave zero exact
+sentences out of 2,304 requests. Even allowing other wording, the
+first pet name mentioned was right only 236 times for the circuit
+and 377 for the GRU. A correct name was available 420 and 517 times.
+Neither reliably declined to guess about a fifth person. The names
+and sentences are made up. The test isolates a specific failure in
+choosing an answer, not the quality of normal English.
+[Proof and predictions](round2/pass_marks_A1.txt) ·
+[Counts](round2/results/A1b/digest.txt) ·
+[First group](round2/results/A1b/A1b_C1_guest_examples.json)
+
 ## A link can be useful even when it carries a zero (HZ)
 
 Imagine learning that two words go together. The model can choose

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## A1b — an exact bottleneck on a new task   2026-12-15 00:25:13 UTC   status: complete
+
+- [Digest](round2/results/A1b/digest.txt). Both arms pass the bound and miss D and N as predicted. 192 groups on every seed, all 1,152 obey the inequality. The voltage, attention to values, two keys, rates and every pet letter score were identical across matched questions. The score on some other letter always varied somewhere in each seed. At most two of four different correct names could be offered, even when every model was allowed to use the whole conversation.
+- Exact reference answers 0/2,304 known questions each. First pet name mentioned correct on C 87/84/65 and G 158/89/130 out of 768 each, from the result symbols. Whole correct refusals on C 13/9/23 and G 0/6/25 out of 192. Same Q1R assistance and state. No tuning, no rental. Next test the address change with the same spelling sources.
+
 ## A1b — identical code rows and disjoint letters checked   2026-12-15 00:23:55 UTC   status: ready
 
 - [Additional details](round2/pass_marks_A1b.txt), [generated inputs](round2/guest_panels.py), [measurements](round2/guest_test.py), [recount](round2/guest_bound.py). All twelve input panels cleared the dictionary, existing practice and shape checks using salt 370021. No Q1R weight loaded for these tests yet. Five forks per history. In addition to predicting the bound and failure on actual answers, predict both miss the unknown mark. Conservatively count any nonempty wrong refusal as a possible invention.

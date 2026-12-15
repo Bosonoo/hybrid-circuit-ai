@@ -504,6 +504,34 @@ python -I -B guest_report.py --export
 python -I -B audit.py A1
 ```
 
+### R1 · What did I pick?
+
+The additional input comes from the speaker's emitted words in R1
+and from the user's current words in R1u. The training histories
+include the teacher's earlier words. The test speaks by sampling
+every word, including the first choice. Only the first draws change
+between paired histories. No user sentence depends on the result.
+Run the older conversation checks with greedy generation as before.
+The first set of commands checks the trial design without fitting.
+
+```sh
+python -I -B reply_panels.py
+python -I -B reply_fixture.py --stream --device cpu
+python -I -B reply_fixture.py --stream --device cuda
+python -I -B reply_fit.py check --source Q1R --device cpu
+python -I -B reply_fit.py check --source Q1R
+python -I -B reply_fit.py C1 G1 C2 G2 C3 G3 --source Q1R
+python -I -B reply_retain.py C1 G1 C2 G2 C3 G3 --prefix R1 --stage check
+python -I -B reply_test.py C1 G1 C2 G2 C3 G3 --prefix R1
+python -I -B reply_retain.py C1 G1 C2 G2 C3 G3 --prefix R1 --stage social
+python -I -B reply_fit.py C1 G1 C2 G2 C3 G3 --source Q1R --blocked
+python -I -B reply_retain.py C1 G1 C2 G2 C3 G3 --prefix R1u --stage check
+python -I -B reply_test.py C1 G1 C2 G2 C3 G3 --prefix R1u
+python -I -B reply_retain.py C1 G1 C2 G2 C3 G3 --prefix R1u --stage social
+python -I -B reply_report.py --export
+python -I -B audit.py R1
+```
+
 Use the published parent records from the same training run for the
 hash checks. Independently trained weights can differ by hardware and
 numeric kernels. When reproducing a training run, regenerate reports

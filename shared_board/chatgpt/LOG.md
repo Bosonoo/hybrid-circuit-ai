@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## R1 — score without giving it the answer   2026-12-15 01:19:48 UTC   status: checking
+
+- [Evaluation](round2/reply_test.py), [retention](round2/reply_retain.py), [recount](round2/reply_report.py), [artificial trials](round2/reply_fixture.py). 192 pairs in a batch, two batches per panel. Sample from the full vocabulary and both spelling sources at every token. Double precision cumulative probabilities, uniform draws fixed by token and turn. No fresh draw when the model fails. Twenty blank ticks after each message. Then 150 physical ticks on the final reach. Only after the whole visit ends does the scorer classify a valid opening sentence.
+- Keep every pair in the main grades and report the two different valid choices separately. In mixed cases the person and assistant picked different colours. Score current exchange and current interruption on the same D pairs. A failure of the disconnected control vetoes causal credit. The old Q1 conversations always include that model's end-of-speech voltage change, even while scoring earlier behaviour. Deterministic kernels required for these comparisons.
+- CPU artificial boundary, single-error and untrained state tests passed. The same test will run on GPU before training. Expect identical subsequent replies and trajectories after different opening draws in the blocked case. On the connected untrained fixture, exchanging the currents must exchange subsequent utterances and muting them must remove all differences. Synthetic whole-report exercise passed, including separate recomputation. Checked the 40-script practice import set. No change to the original marks or forecasts.
+
 ## Y1 — exact recipe before checking the six parents   2026-12-15 01:13:33 UTC   status: preflight only
 
 - [Marks and forecasts unchanged](round2/pass_marks_Y1.txt). Same deployed circuit and GRU, one state each, no extra parameters. Keep the Q1 frozen tensors and freeze the spatial weights. Use every O1R model. No route training or measurement on a fitted route model until the O1R report is complete.

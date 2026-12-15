@@ -572,6 +572,64 @@ python -I -B guest_report.py --export
 python -I -B audit.py A1
 ```
 
+### V2 · Three names in one message
+
+[Restriction and tests](pass_marks_V2.txt) · [numeric checks](pass_marks_V2b.txt)
+· [separate and combined introductions](results/V2b/digest.txt)
+
+A name in a question can be easy to understand yet impossible to
+recover. On this test each new name has its own initial. Given one
+statement and no earlier memory, each original spelling bank stores
+one blend of the initials. After a question, multiplying that blend
+by a different strength cannot choose a different winning initial.
+The proof requires the absent tie-breaking letter and the restricted
+questions. The checks reconstruct a stored slice and its later score
+from individual measured updates. They also count what the speaker
+could actually report, including any finite-precision exceptions.
+
+[V2](several_model.py) lets each token contribute to the change in
+the same fast connections. The neighbourhood extends three words
+either way **within the present message**. A layer with the same type
+of cell as the parent sees these neighbourhoods in order. No earlier
+conversation is supplied. All proposed changes see the same old memory.
+The new signals affect the talk and the hand only through the original
+state. For each bank, before the original write and read, the rule is
+
+```text
+strength_i = a_i / (1 + sum over j != i of a_j * abs(k_i dot k_j))
+M_next = M + sum over i of strength_i * outer(k_i, v_i - k_i M)
+```
+
+Here a is a learned gate with zero at padding. k is the normalized
+address and v carries the letters, word features and a constant.
+The experiments start with zero slow weights. V2u gives every new
+change the same original blend of letters, keeping the individual
+features and strengths. The test rotates only the proposed spellings
+on the first statement. No change to the original message or the
+question. The weaker version should then give the same responses.
+
+Run the V2b comparison before fitting. Use three Q1R parents per arm.
+Each line below is a separate process. The pre-fit check uses made-up
+records and training examples. The last script checks both conditions.
+
+```sh
+python -I -B several_cases.py
+python -I -B several_test.py C1 G1 C2 G2 C3 G3 --prefix V2b
+python -I -B several_limit.py --export
+python -I -B several_fit.py check --device cpu
+python -I -B several_fit.py check --device cuda
+python -I -B several_fit.py C1 G1 C2 G2 C3 G3 --source Q1R
+python -I -B several_fit.py C1 G1 C2 G2 C3 G3 --source Q1R --blocked
+for t in V2 V2u
+do
+  python -I -B several_retain.py C1 G1 C2 G2 C3 G3 --prefix "$t" --stage check
+  python -I -B several_test.py C1 G1 C2 G2 C3 G3 --prefix "$t"
+  python -I -B several_retain.py C1 G1 C2 G2 C3 G3 --prefix "$t" --stage cpu
+  python -I -B several_retain.py C1 G1 C2 G2 C3 G3 --prefix "$t" --stage gpu
+done
+python -I -B several_report.py --export
+```
+
 ### OX · Losing a shape during a correction
 
 Use the original O1 and O1R weights. The observer checks that every

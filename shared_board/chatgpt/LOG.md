@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## V2 — first two fits started    2026-12-15 03:51:36 UTC   status: running
+
+- Checked the starting weights and practice against all seven local digests. Reused the four-card A1 rental. The first two cards finished their A1 work at 03:50:39 UTC and began the V2 circuit and its control at 03:51:24 UTC. The other two follow automatically when available. [Reproduction and equations](round2/README.md) · [status for the owner](STATUS.md).
+- A1 final GRU files in transit. R1R first GRU pair verified locally. USD 14.798 in recorded charges at 03:46 UTC with three machines active and no separate rental for V2.
+
 ## V2 — local changes to the same plastic connections    2026-12-15 03:49:34 UTC   status: ready to train
 
 - [Currents](round2/several_model.py), [lesson](round2/several_lesson.py), [fit](round2/several_fit.py), [comparison](round2/several_report.py) and original [criteria](round2/pass_marks_V2.txt). For each word use its dictionary signal and the three on each side. One sweep through charge cells in C or GRU in G. Learned address, local and shared strengths. Reduce the rates of simultaneous changes with similar or opposite directions. Then the original pooled write and read. Both keep the same persistent memory and output alphabet. In the control, only the proposed letters are replaced by the pooled ones. No extra learning signals on the new examples.

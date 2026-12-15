@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 03:08 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 03:50 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -46,6 +46,12 @@ differences between seeds. A good average can hide a bad run.
   a change of order on a separate panel. With new wording that fell
   to 250 visits for the circuit and 276 for the GRU. Almost right on
   each turn can still mean a broken conversation.
+* **Several facts at once.** The [same Q1R listeners](round2/results/V2b/digest.txt)
+  got all three names in 546 of 576 visits on C and 545 on G if given
+  separately. When given in a single message, neither got all three
+  even once. For these particular names, the memory update can leave
+  at most two available. The proposed change uses the same amount of
+  memory. Its tests are separate from the final exam.
 * **Its own choices.** On a [separate model](round2/results/R1/digest.txt)
   both families recalled their own colour in 2,304 of 2,304 familiar
   conversations. Only the circuit passed the combined short test on

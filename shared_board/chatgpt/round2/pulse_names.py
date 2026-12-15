@@ -81,7 +81,7 @@ def gap(x):
 
 
 @torch.inference_mode()
-def test(net,c,q,device,check=False):
+def test(net,c,q,device,check=False,observer=None):
     p = net.physical()
     precise = net.clock.dtype==torch.float64
     shift = []
@@ -116,7 +116,9 @@ def test(net,c,q,device,check=False):
                 shift.append(dict(peak=float(diff.max()),elements=diff.numel(),
                                   above=int((diff>.0005+.003*direct.abs()).sum()),
                                   tokens=int((lhs.argmax(-1)!=direct.argmax(-1)).sum())))
-                if precise:
+                if observer is not None:
+                    observer(lhs,direct)
+                elif precise:
                     torch.testing.assert_close(lhs,direct,atol=1e-8,rtol=1e-7)
                     assert not shift[-1]["tokens"]
             batches[k].extend(answer(c,x) for x in y.argmax(-1).tolist())

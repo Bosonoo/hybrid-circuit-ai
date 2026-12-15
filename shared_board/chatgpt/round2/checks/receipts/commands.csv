@@ -1,0 +1,436 @@
+receipt,stage,arm,seed,steps,trainer,source_blake2b_16,fit_command
+fit/A1_C1_train.json,A1,C1,1,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py C1 --source Q1R --device cuda
+fit/A1_C2_train.json,A1,C2,2,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py C2 --source Q1R --device cuda
+fit/A1_C3_train.json,A1,C3,3,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py C3 --source Q1R --device cuda
+fit/A1_G1_train.json,A1,G1,1,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G1 --source Q1R --device cuda
+fit/A1_G2_train.json,A1,G2,2,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G2 --source Q1R --device cuda
+fit/A1_G3_train.json,A1,G3,3,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G3 --source Q1R --device cuda
+fit/A1u_C1_train.json,A1u,C1,1,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py C1 --source Q1R --blocked --device cuda
+fit/A1u_C2_train.json,A1u,C2,2,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py C2 --source Q1R --blocked --device cuda
+fit/A1u_C3_train.json,A1u,C3,3,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py C3 --source Q1R --blocked --device cuda
+fit/A1u_G1_train.json,A1u,G1,1,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G1 --source Q1R --blocked --device cuda
+fit/A1u_G2_train.json,A1u,G2,2,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G2 --source Q1R --blocked --device cuda
+fit/A1u_G3_train.json,A1u,G3,3,10800,guest_fit.py,ef798338bb433e474637b382cfa8a677,python -I -B -u guest_fit.py G3 --source Q1R --blocked --device cuda
+fit/CA1_C1_train.json,CA1,C1,1,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py C1 --device cpu
+fit/CA1_C2_train.json,CA1,C2,2,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py C2 --device cpu
+fit/CA1_C3_train.json,CA1,C3,3,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py C3 --device cpu
+fit/CA1_F1_train.json,CA1,F1,1,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py F1 --device cpu
+fit/CA1_F2_train.json,CA1,F2,2,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py F2 --device cpu
+fit/CA1_F3_train.json,CA1,F3,3,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py F3 --device cpu
+fit/CA1_G1_train.json,CA1,G1,1,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py G1 --device cpu
+fit/CA1_G2_train.json,CA1,G2,2,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py G2 --device cpu
+fit/CA1_G3_train.json,CA1,G3,3,7200,cascade_fit.py,88739fdb740977423700f1a1fce5179a,python -I -B -u cascade_fit.py G3 --device cpu
+fit/CA1D_C1_train.json,CA1D,C1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D C1 --device cuda
+fit/CA1D_C2_train.json,CA1D,C2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D C2 --device cuda
+fit/CA1D_C3_train.json,CA1D,C3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D C3 --device cuda
+fit/CA1D_F1_train.json,CA1D,F1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D F1 --device cuda
+fit/CA1D_F2_train.json,CA1D,F2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D F2 --device cuda
+fit/CA1D_F3_train.json,CA1D,F3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D F3 --device cuda
+fit/CA1D_G1_train.json,CA1D,G1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D G1 --device cuda
+fit/CA1D_G2_train.json,CA1D,G2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D G2 --device cuda
+fit/CA1D_G3_train.json,CA1D,G3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1D G3 --device cuda
+fit/CA1O_C1_train.json,CA1O,C1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O C1 --device cuda
+fit/CA1O_C2_train.json,CA1O,C2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O C2 --device cuda
+fit/CA1O_C3_train.json,CA1O,C3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O C3 --device cuda
+fit/CA1O_F1_train.json,CA1O,F1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O F1 --device cuda
+fit/CA1O_F2_train.json,CA1O,F2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O F2 --device cuda
+fit/CA1O_F3_train.json,CA1O,F3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O F3 --device cuda
+fit/CA1O_G1_train.json,CA1O,G1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O G1 --device cuda
+fit/CA1O_G2_train.json,CA1O,G2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O G2 --device cuda
+fit/CA1O_G3_train.json,CA1O,G3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1O G3 --device cuda
+fit/CA1Q_C1_train.json,CA1Q,C1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q C1 --device cuda
+fit/CA1Q_C2_train.json,CA1Q,C2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q C2 --device cuda
+fit/CA1Q_C3_train.json,CA1Q,C3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q C3 --device cuda
+fit/CA1Q_F1_train.json,CA1Q,F1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q F1 --device cuda
+fit/CA1Q_F2_train.json,CA1Q,F2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q F2 --device cuda
+fit/CA1Q_F3_train.json,CA1Q,F3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q F3 --device cuda
+fit/CA1Q_G1_train.json,CA1Q,G1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q G1 --device cuda
+fit/CA1Q_G2_train.json,CA1Q,G2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q G2 --device cuda
+fit/CA1Q_G3_train.json,CA1Q,G3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1Q G3 --device cuda
+fit/CA1R_C1_train.json,CA1R,C1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R C1 --device cuda
+fit/CA1R_C2_train.json,CA1R,C2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R C2 --device cuda
+fit/CA1R_C3_train.json,CA1R,C3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R C3 --device cuda
+fit/CA1R_F1_train.json,CA1R,F1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R F1 --device cuda
+fit/CA1R_F2_train.json,CA1R,F2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R F2 --device cuda
+fit/CA1R_F3_train.json,CA1R,F3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R F3 --device cuda
+fit/CA1R_G1_train.json,CA1R,G1,1,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R G1 --device cuda
+fit/CA1R_G2_train.json,CA1R,G2,2,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R G2 --device cuda
+fit/CA1R_G3_train.json,CA1R,G3,3,7200,linger_fit.py,02c232da4642da3871401704e1ef357c,python -I -B -u linger_fit.py CA1R G3 --device cuda
+fit/CP1_C1_train.json,CP1,C1,1,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py C1 --device cuda
+fit/CP1_C2_train.json,CP1,C2,2,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py C2 --device cuda
+fit/CP1_C3_train.json,CP1,C3,3,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py C3 --device cuda
+fit/CP1_F1_train.json,CP1,F1,1,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py F1 --device cuda
+fit/CP1_F2_train.json,CP1,F2,2,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py F2 --device cuda
+fit/CP1_F3_train.json,CP1,F3,3,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py F3 --device cuda
+fit/CP1_G1_train.json,CP1,G1,1,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py G1 --device cuda
+fit/CP1_G2_train.json,CP1,G2,2,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py G2 --device cuda
+fit/CP1_G3_train.json,CP1,G3,3,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py G3 --device cuda
+fit/CP1_P1_train.json,CP1,P1,1,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py P1 --device cuda
+fit/CP1_P2_train.json,CP1,P2,2,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py P2 --device cuda
+fit/CP1_P3_train.json,CP1,P3,3,18000,chain_pulse_fit.py,0cb063ddf834a5740ae1cff58ab01d01,python -I -B -u chain_pulse_fit.py P3 --device cuda
+fit/CP1R_C1_train.json,CP1R,C1,1,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py C1 --device cuda
+fit/CP1R_C2_train.json,CP1R,C2,2,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py C2 --device cuda
+fit/CP1R_C3_train.json,CP1R,C3,3,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py C3 --device cuda
+fit/CP1R_F1_train.json,CP1R,F1,1,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py F1 --device cuda
+fit/CP1R_F2_train.json,CP1R,F2,2,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py F2 --device cuda
+fit/CP1R_F3_train.json,CP1R,F3,3,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py F3 --device cuda
+fit/CP1R_G1_train.json,CP1R,G1,1,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py G1 --device cuda
+fit/CP1R_G2_train.json,CP1R,G2,2,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py G2 --device cuda
+fit/CP1R_G3_train.json,CP1R,G3,3,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py G3 --device cuda
+fit/CP1R_P1_train.json,CP1R,P1,1,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py P1 --device cuda
+fit/CP1R_P2_train.json,CP1R,P2,2,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py P2 --device cuda
+fit/CP1R_P3_train.json,CP1R,P3,3,18000,answer_time_fit.py,baad10812408f18b12fdbb6ddfbe0c67,python -I -B -u answer_time_fit.py P3 --device cuda
+fit/CW1_C1_train.json,CW1,C1,1,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py C1 --device cuda
+fit/CW1_C2_train.json,CW1,C2,2,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py C2 --device cuda
+fit/CW1_C3_train.json,CW1,C3,3,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py C3 --device cuda
+fit/CW1_F1_train.json,CW1,F1,1,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py F1 --device cuda
+fit/CW1_F2_train.json,CW1,F2,2,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py F2 --device cuda
+fit/CW1_F3_train.json,CW1,F3,3,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py F3 --device cuda
+fit/CW1_G1_train.json,CW1,G1,1,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py G1 --device cuda
+fit/CW1_G2_train.json,CW1,G2,2,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py G2 --device cuda
+fit/CW1_G3_train.json,CW1,G3,3,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py G3 --device cuda
+fit/CW1_P1_train.json,CW1,P1,1,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py P1 --device cuda
+fit/CW1_P2_train.json,CW1,P2,2,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py P2 --device cuda
+fit/CW1_P3_train.json,CW1,P3,3,13200,word_fit.py,f9c27e9d67c9204509375771886c3f89,python -I -B -u word_fit.py P3 --device cuda
+fit/CW1O_C1_train.json,CW1O,C1,1,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O C1 --device cuda
+fit/CW1O_C2_train.json,CW1O,C2,2,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O C2 --device cuda
+fit/CW1O_C3_train.json,CW1O,C3,3,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O C3 --device cuda
+fit/CW1O_F1_train.json,CW1O,F1,1,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O F1 --device cuda
+fit/CW1O_F2_train.json,CW1O,F2,2,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O F2 --device cuda
+fit/CW1O_F3_train.json,CW1O,F3,3,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O F3 --device cuda
+fit/CW1O_G1_train.json,CW1O,G1,1,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O G1 --device cuda
+fit/CW1O_G2_train.json,CW1O,G2,2,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O G2 --device cuda
+fit/CW1O_G3_train.json,CW1O,G3,3,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O G3 --device cuda
+fit/CW1O_P1_train.json,CW1O,P1,1,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O P1 --device cuda
+fit/CW1O_P2_train.json,CW1O,P2,2,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O P2 --device cuda
+fit/CW1O_P3_train.json,CW1O,P3,3,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1O P3 --device cuda
+fit/CW1R_C1_train.json,CW1R,C1,1,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R C1 --device cuda
+fit/CW1R_C2_train.json,CW1R,C2,2,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R C2 --device cuda
+fit/CW1R_C3_train.json,CW1R,C3,3,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R C3 --device cuda
+fit/CW1R_F1_train.json,CW1R,F1,1,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R F1 --device cuda
+fit/CW1R_F2_train.json,CW1R,F2,2,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R F2 --device cuda
+fit/CW1R_F3_train.json,CW1R,F3,3,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R F3 --device cuda
+fit/CW1R_G1_train.json,CW1R,G1,1,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R G1 --device cuda
+fit/CW1R_G2_train.json,CW1R,G2,2,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R G2 --device cuda
+fit/CW1R_G3_train.json,CW1R,G3,3,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R G3 --device cuda
+fit/CW1R_P1_train.json,CW1R,P1,1,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R P1 --device cuda
+fit/CW1R_P2_train.json,CW1R,P2,2,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R P2 --device cuda
+fit/CW1R_P3_train.json,CW1R,P3,3,28800,word_repeat.py,61d3e480af47173d054d60ea12c7cda6,python -I -B -u word_repeat.py CW1R P3 --device cuda
+fit/D1_C1_train.json,D1,C1,1,3200,pen_practice.py,c2d33f2cbac9e2cf4a452f7ac3dcb13b,python -I -B -u pen_practice.py C1 --device cuda
+fit/D1_C2_train.json,D1,C2,2,3200,pen_practice.py,c2d33f2cbac9e2cf4a452f7ac3dcb13b,python -I -B -u pen_practice.py C2 --device cuda
+fit/D1_C3_train.json,D1,C3,3,3200,pen_practice.py,c2d33f2cbac9e2cf4a452f7ac3dcb13b,python -I -B -u pen_practice.py C3 --device cuda
+fit/D1_G1_train.json,D1,G1,1,3200,pen_practice.py,c2d33f2cbac9e2cf4a452f7ac3dcb13b,python -I -B -u pen_practice.py G1 --device cuda
+fit/D1_G2_train.json,D1,G2,2,3200,pen_practice.py,c2d33f2cbac9e2cf4a452f7ac3dcb13b,python -I -B -u pen_practice.py G2 --device cuda
+fit/D1_G3_train.json,D1,G3,3,3200,pen_practice.py,c2d33f2cbac9e2cf4a452f7ac3dcb13b,python -I -B -u pen_practice.py G3 --device cuda
+fit/D1R_C1_train.json,D1R,C1,1,3200,sketch_fit.py,bde4087026ec78d91320a22d93a3905b,python -I -B -u sketch_fit.py C1 --device cuda
+fit/D1R_C2_train.json,D1R,C2,2,3200,sketch_fit.py,bde4087026ec78d91320a22d93a3905b,python -I -B -u sketch_fit.py C2 --device cuda
+fit/D1R_C3_train.json,D1R,C3,3,3200,sketch_fit.py,bde4087026ec78d91320a22d93a3905b,python -I -B -u sketch_fit.py C3 --device cuda
+fit/D1R_G1_train.json,D1R,G1,1,3200,sketch_fit.py,bde4087026ec78d91320a22d93a3905b,python -I -B -u sketch_fit.py G1 --device cuda
+fit/D1R_G2_train.json,D1R,G2,2,3200,sketch_fit.py,bde4087026ec78d91320a22d93a3905b,python -I -B -u sketch_fit.py G2 --device cuda
+fit/D1R_G3_train.json,D1R,G3,3,3200,sketch_fit.py,bde4087026ec78d91320a22d93a3905b,python -I -B -u sketch_fit.py G3 --device cuda
+fit/DW1_C1_train.json,DW1,C1,1,18000,world_fit.py,7210c9f76d3a225847694d42dbd86d7f,python -I -B -u world_fit.py C1 --device cuda
+fit/DW1_C2_train.json,DW1,C2,2,18000,world_fit.py,7210c9f76d3a225847694d42dbd86d7f,python -I -B -u world_fit.py C2 --device cuda
+fit/DW1_C3_train.json,DW1,C3,3,18000,world_fit.py,7210c9f76d3a225847694d42dbd86d7f,python -I -B -u world_fit.py C3 --device cuda
+fit/DW1_G1_train.json,DW1,G1,1,18000,world_fit.py,7210c9f76d3a225847694d42dbd86d7f,python -I -B -u world_fit.py G1 --device cuda
+fit/DW1_G2_train.json,DW1,G2,2,18000,world_fit.py,7210c9f76d3a225847694d42dbd86d7f,python -I -B -u world_fit.py G2 --device cuda
+fit/DW1_G3_train.json,DW1,G3,3,18000,world_fit.py,7210c9f76d3a225847694d42dbd86d7f,python -I -B -u world_fit.py G3 --device cuda
+fit/DW1R_C1_train.json,DW1R,C1,1,18000,world_revision.py,b7be907c6750ab16447f6afe14481dc9,python -I -B -u world_revision.py C1 --device cuda
+fit/DW1R_C2_train.json,DW1R,C2,2,18000,world_revision.py,b7be907c6750ab16447f6afe14481dc9,python -I -B -u world_revision.py C2 --device cuda
+fit/DW1R_C3_train.json,DW1R,C3,3,18000,world_revision.py,b7be907c6750ab16447f6afe14481dc9,python -I -B -u world_revision.py C3 --device cuda
+fit/DW1R_G1_train.json,DW1R,G1,1,18000,world_revision.py,b7be907c6750ab16447f6afe14481dc9,python -I -B -u world_revision.py G1 --device cuda
+fit/DW1R_G2_train.json,DW1R,G2,2,18000,world_revision.py,b7be907c6750ab16447f6afe14481dc9,python -I -B -u world_revision.py G2 --device cuda
+fit/DW1R_G3_train.json,DW1R,G3,3,18000,world_revision.py,b7be907c6750ab16447f6afe14481dc9,python -I -B -u world_revision.py G3 --device cuda
+fit/E1_C1_train.json,E1,C1,1,6400,eye_fit.py,301ca2dc7754aca34abdc575c85d8415,python -I -B -u eye_fit.py C1 --device cuda
+fit/E1_C2_train.json,E1,C2,2,6400,eye_fit.py,301ca2dc7754aca34abdc575c85d8415,python -I -B -u eye_fit.py C2 --device cuda
+fit/E1_C3_train.json,E1,C3,3,6400,eye_fit.py,301ca2dc7754aca34abdc575c85d8415,python -I -B -u eye_fit.py C3 --device cuda
+fit/E1_G1_train.json,E1,G1,1,6400,eye_fit.py,301ca2dc7754aca34abdc575c85d8415,python -I -B -u eye_fit.py G1 --device cuda
+fit/E1_G2_train.json,E1,G2,2,6400,eye_fit.py,301ca2dc7754aca34abdc575c85d8415,python -I -B -u eye_fit.py G2 --device cuda
+fit/E1_G3_train.json,E1,G3,3,6400,eye_fit.py,301ca2dc7754aca34abdc575c85d8415,python -I -B -u eye_fit.py G3 --device cuda
+fit/F1_C1_train.json,F1,C1,1,4800,refer_fit.py,b35863884e7282db387afdac469c8c3b,python -I -B -u refer_fit.py C1 --device cuda
+fit/F1_C2_train.json,F1,C2,2,4800,refer_fit.py,b35863884e7282db387afdac469c8c3b,python -I -B -u refer_fit.py C2 --device cuda
+fit/F1_C3_train.json,F1,C3,3,4800,refer_fit.py,b35863884e7282db387afdac469c8c3b,python -I -B -u refer_fit.py C3 --device cuda
+fit/F1_G1_train.json,F1,G1,1,4800,refer_fit.py,b35863884e7282db387afdac469c8c3b,python -I -B -u refer_fit.py G1 --device cuda
+fit/F1_G2_train.json,F1,G2,2,4800,refer_fit.py,b35863884e7282db387afdac469c8c3b,python -I -B -u refer_fit.py G2 --device cuda
+fit/F1_G3_train.json,F1,G3,3,4800,refer_fit.py,b35863884e7282db387afdac469c8c3b,python -I -B -u refer_fit.py G3 --device cuda
+fit/F1R_C1_train.json,F1R,C1,1,8000,contrast_fit.py,b75cc058312a1e48fe64489bf0c3b4e2,python -I -B -u contrast_fit.py C1 --device cuda
+fit/F1R_C2_train.json,F1R,C2,2,8000,contrast_fit.py,b75cc058312a1e48fe64489bf0c3b4e2,python -I -B -u contrast_fit.py C2 --device cuda
+fit/F1R_C3_train.json,F1R,C3,3,8000,contrast_fit.py,b75cc058312a1e48fe64489bf0c3b4e2,python -I -B -u contrast_fit.py C3 --device cuda
+fit/F1R_G1_train.json,F1R,G1,1,8000,contrast_fit.py,b75cc058312a1e48fe64489bf0c3b4e2,python -I -B -u contrast_fit.py G1 --device cuda
+fit/F1R_G2_train.json,F1R,G2,2,8000,contrast_fit.py,b75cc058312a1e48fe64489bf0c3b4e2,python -I -B -u contrast_fit.py G2 --device cuda
+fit/F1R_G3_train.json,F1R,G3,3,8000,contrast_fit.py,b75cc058312a1e48fe64489bf0c3b4e2,python -I -B -u contrast_fit.py G3 --device cuda
+fit/FP1_C1_train.json,FP1,C1,1,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py C1 --device cuda
+fit/FP1_C2_train.json,FP1,C2,2,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py C2 --device cuda
+fit/FP1_C3_train.json,FP1,C3,3,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py C3 --device cuda
+fit/FP1_F1_train.json,FP1,F1,1,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py F1 --device cuda
+fit/FP1_F2_train.json,FP1,F2,2,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py F2 --device cuda
+fit/FP1_F3_train.json,FP1,F3,3,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py F3 --device cuda
+fit/FP1_G1_train.json,FP1,G1,1,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py G1 --device cuda
+fit/FP1_G2_train.json,FP1,G2,2,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py G2 --device cuda
+fit/FP1_G3_train.json,FP1,G3,3,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py G3 --device cuda
+fit/FP1_P1_train.json,FP1,P1,1,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py P1 --device cuda
+fit/FP1_P2_train.json,FP1,P2,2,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py P2 --device cuda
+fit/FP1_P3_train.json,FP1,P3,3,12000,fixed_signal_fit.py,d0c4651f4d2fe250b3c4ecbd00c2f519,python -I -B -u fixed_signal_fit.py P3 --device cuda
+fit/H1_C1_train.json,H1,C1,1,6000,alias_fit.py,2260444ad40c7d538119394447a7431e,python -I -B -u alias_fit.py C1 --source I1R --device cuda
+fit/H1_C2_train.json,H1,C2,2,6000,alias_fit.py,2260444ad40c7d538119394447a7431e,python -I -B -u alias_fit.py C2 --source I1R --device cuda
+fit/H1_C3_train.json,H1,C3,3,6000,alias_fit.py,2260444ad40c7d538119394447a7431e,python -I -B -u alias_fit.py C3 --source I1R --device cuda
+fit/H1_G1_train.json,H1,G1,1,6000,alias_fit.py,2260444ad40c7d538119394447a7431e,python -I -B -u alias_fit.py G1 --source I1R --device cuda
+fit/H1_G2_train.json,H1,G2,2,6000,alias_fit.py,2260444ad40c7d538119394447a7431e,python -I -B -u alias_fit.py G2 --source I1R --device cuda
+fit/H1_G3_train.json,H1,G3,3,6000,alias_fit.py,2260444ad40c7d538119394447a7431e,python -I -B -u alias_fit.py G3 --source I1R --device cuda
+fit/H1R_C1_train.json,H1R,C1,1,9600,direct_fit.py,a94ad61004b46c90bb668aa4f6c39de5,python -I -B -u direct_fit.py C1 --device cuda
+fit/H1R_C2_train.json,H1R,C2,2,9600,direct_fit.py,a94ad61004b46c90bb668aa4f6c39de5,python -I -B -u direct_fit.py C2 --device cuda
+fit/H1R_C3_train.json,H1R,C3,3,9600,direct_fit.py,a94ad61004b46c90bb668aa4f6c39de5,python -I -B -u direct_fit.py C3 --device cuda
+fit/H1R_G1_train.json,H1R,G1,1,9600,direct_fit.py,a94ad61004b46c90bb668aa4f6c39de5,python -I -B -u direct_fit.py G1 --device cuda
+fit/H1R_G2_train.json,H1R,G2,2,9600,direct_fit.py,a94ad61004b46c90bb668aa4f6c39de5,python -I -B -u direct_fit.py G2 --device cuda
+fit/H1R_G3_train.json,H1R,G3,3,9600,direct_fit.py,a94ad61004b46c90bb668aa4f6c39de5,python -I -B -u direct_fit.py G3 --device cuda
+fit/I1R_C1_train.json,I1R,C1,1,11200,mix_fit.py,d99a75708730134011b9a916ac7c3073,python -I -B -u mix_fit.py C1 --device cuda
+fit/I1R_C2_train.json,I1R,C2,2,11200,mix_fit.py,d99a75708730134011b9a916ac7c3073,python -I -B -u mix_fit.py C2 --device cuda
+fit/I1R_C3_train.json,I1R,C3,3,11200,mix_fit.py,d99a75708730134011b9a916ac7c3073,python -I -B -u mix_fit.py C3 --device cuda
+fit/I1R_G1_train.json,I1R,G1,1,11200,mix_fit.py,d99a75708730134011b9a916ac7c3073,python -I -B -u mix_fit.py G1 --device cuda
+fit/I1R_G2_train.json,I1R,G2,2,11200,mix_fit.py,d99a75708730134011b9a916ac7c3073,python -I -B -u mix_fit.py G2 --device cuda
+fit/I1R_G3_train.json,I1R,G3,3,11200,mix_fit.py,d99a75708730134011b9a916ac7c3073,python -I -B -u mix_fit.py G3 --device cuda
+fit/J1_hand_C1_train.json,J1_hand,C1,1,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py C1 --kind hand --device cuda
+fit/J1_hand_C2_train.json,J1_hand,C2,2,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py C2 --kind hand --device cuda
+fit/J1_hand_C3_train.json,J1_hand,C3,3,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py C3 --kind hand --device cuda
+fit/J1_hand_G1_train.json,J1_hand,G1,1,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py G1 --kind hand --device cuda
+fit/J1_hand_G2_train.json,J1_hand,G2,2,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py G2 --kind hand --device cuda
+fit/J1_hand_G3_train.json,J1_hand,G3,3,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py G3 --kind hand --device cuda
+fit/J1_joint_C1_train.json,J1_joint,C1,1,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py C1 --kind joint --device cuda
+fit/J1_joint_C2_train.json,J1_joint,C2,2,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py C2 --kind joint --device cuda
+fit/J1_joint_C3_train.json,J1_joint,C3,3,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py C3 --kind joint --device cuda
+fit/J1_joint_G1_train.json,J1_joint,G1,1,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py G1 --kind joint --device cuda
+fit/J1_joint_G2_train.json,J1_joint,G2,2,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py G2 --kind joint --device cuda
+fit/J1_joint_G3_train.json,J1_joint,G3,3,2400,handpractice.py,f074b5ab18d1eb747de64203c3d30167,python -I -B -u handpractice.py G3 --kind joint --device cuda
+fit/J1R_hand_C1_train.json,J1R_hand,C1,1,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py C1 --kind hand --device cpu
+fit/J1R_hand_C2_train.json,J1R_hand,C2,2,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py C2 --kind hand --device cpu
+fit/J1R_hand_C3_train.json,J1R_hand,C3,3,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py C3 --kind hand --device cpu
+fit/J1R_hand_G1_train.json,J1R_hand,G1,1,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py G1 --kind hand --device cpu
+fit/J1R_hand_G2_train.json,J1R_hand,G2,2,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py G2 --kind hand --device cpu
+fit/J1R_hand_G3_train.json,J1R_hand,G3,3,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py G3 --kind hand --device cpu
+fit/J1R_joint_C1_train.json,J1R_joint,C1,1,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py C1 --kind joint --device cuda
+fit/J1R_joint_C2_train.json,J1R_joint,C2,2,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py C2 --kind joint --device cuda
+fit/J1R_joint_C3_train.json,J1R_joint,C3,3,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py C3 --kind joint --device cuda
+fit/J1R_joint_G1_train.json,J1R_joint,G1,1,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py G1 --kind joint --device cuda
+fit/J1R_joint_G2_train.json,J1R_joint,G2,2,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py G2 --kind joint --device cuda
+fit/J1R_joint_G3_train.json,J1R_joint,G3,3,2400,steadier.py,a1521f2b25b51025516b7d05971e9509,python -I -B -u steadier.py G3 --kind joint --device cuda
+fit/J2_C1_train.json,J2,C1,1,6300,contact_fit.py,cf488c6fc8c46876618d7ea4a7f78ef5,python -I -B -u contact_fit.py C1 --source Z1R --device cuda
+fit/J2_C2_train.json,J2,C2,2,6300,contact_fit.py,cf488c6fc8c46876618d7ea4a7f78ef5,python -I -B -u contact_fit.py C2 --source Z1R --device cuda
+fit/J2_C3_train.json,J2,C3,3,6300,contact_fit.py,cf488c6fc8c46876618d7ea4a7f78ef5,python -I -B -u contact_fit.py C3 --source Z1R --device cuda
+fit/J2_G1_train.json,J2,G1,1,6300,contact_fit.py,cf488c6fc8c46876618d7ea4a7f78ef5,python -I -B -u contact_fit.py G1 --source Z1R --device cuda
+fit/J2_G2_train.json,J2,G2,2,6300,contact_fit.py,cf488c6fc8c46876618d7ea4a7f78ef5,python -I -B -u contact_fit.py G2 --source Z1R --device cuda
+fit/J2_G3_train.json,J2,G3,3,6300,contact_fit.py,cf488c6fc8c46876618d7ea4a7f78ef5,python -I -B -u contact_fit.py G3 --source Z1R --device cuda
+fit/J2R_C1_train.json,J2R,C1,1,9600,pressure_fit.py,581e66e8653230ad226af9ffed1a1269,python -I -B -u pressure_fit.py C1 --source Z1R --device cuda
+fit/J2R_C2_train.json,J2R,C2,2,9600,pressure_fit.py,581e66e8653230ad226af9ffed1a1269,python -I -B -u pressure_fit.py C2 --source Z1R --device cuda
+fit/J2R_C3_train.json,J2R,C3,3,9600,pressure_fit.py,581e66e8653230ad226af9ffed1a1269,python -I -B -u pressure_fit.py C3 --source Z1R --device cuda
+fit/J2R_G1_train.json,J2R,G1,1,9600,pressure_fit.py,581e66e8653230ad226af9ffed1a1269,python -I -B -u pressure_fit.py G1 --source Z1R --device cuda
+fit/J2R_G2_train.json,J2R,G2,2,9600,pressure_fit.py,581e66e8653230ad226af9ffed1a1269,python -I -B -u pressure_fit.py G2 --source Z1R --device cuda
+fit/J2R_G3_train.json,J2R,G3,3,9600,pressure_fit.py,581e66e8653230ad226af9ffed1a1269,python -I -B -u pressure_fit.py G3 --source Z1R --device cuda
+fit/K2_C1_train.json,K2,C1,1,10800,tap_fit.py,27368815a63dd0b50fcab58aee45ef25,python -I -B -u tap_fit.py C1 --source J2R --device cuda
+fit/K2_C2_train.json,K2,C2,2,10800,tap_fit.py,27368815a63dd0b50fcab58aee45ef25,python -I -B -u tap_fit.py C2 --source J2R --device cuda
+fit/K2_C3_train.json,K2,C3,3,10800,tap_fit.py,27368815a63dd0b50fcab58aee45ef25,python -I -B -u tap_fit.py C3 --source J2R --device cuda
+fit/K2_G1_train.json,K2,G1,1,10800,tap_fit.py,27368815a63dd0b50fcab58aee45ef25,python -I -B -u tap_fit.py G1 --source J2R --device cuda
+fit/K2_G2_train.json,K2,G2,2,10800,tap_fit.py,27368815a63dd0b50fcab58aee45ef25,python -I -B -u tap_fit.py G2 --source J2R --device cuda
+fit/K2_G3_train.json,K2,G3,3,10800,tap_fit.py,27368815a63dd0b50fcab58aee45ef25,python -I -B -u tap_fit.py G3 --source J2R --device cuda
+fit/L1_C1_train.json,L1,C1,1,4800,train.py,770b44c7d14e14229ab34cbcc7c0f1ff,python -I -B -u train.py C1 --device cuda
+fit/L1_C2_train.json,L1,C2,2,4800,train.py,770b44c7d14e14229ab34cbcc7c0f1ff,python -I -B -u train.py C2 --device cuda
+fit/L1_C3_train.json,L1,C3,3,4800,train.py,770b44c7d14e14229ab34cbcc7c0f1ff,python -I -B -u train.py C3 --device cuda
+fit/L1_G1_train.json,L1,G1,1,4800,train.py,770b44c7d14e14229ab34cbcc7c0f1ff,python -I -B -u train.py G1 --device cuda
+fit/L1_G2_train.json,L1,G2,2,4800,train.py,770b44c7d14e14229ab34cbcc7c0f1ff,python -I -B -u train.py G2 --device cuda
+fit/L1_G3_train.json,L1,G3,3,4800,train.py,770b44c7d14e14229ab34cbcc7c0f1ff,python -I -B -u train.py G3 --device cuda
+fit/L1R_C1_train.json,L1R,C1,1,4800,rehearse.py,1318f49ecf71fb5cd979563aed52673e,python -I -B -u rehearse.py C1 --device cuda
+fit/L1R_C2_train.json,L1R,C2,2,4800,rehearse.py,1318f49ecf71fb5cd979563aed52673e,python -I -B -u rehearse.py C2 --device cuda
+fit/L1R_C3_train.json,L1R,C3,3,4800,rehearse.py,1318f49ecf71fb5cd979563aed52673e,python -I -B -u rehearse.py C3 --device cuda
+fit/L1R_G1_train.json,L1R,G1,1,4800,rehearse.py,1318f49ecf71fb5cd979563aed52673e,python -I -B -u rehearse.py G1 --device cuda
+fit/L1R_G2_train.json,L1R,G2,2,4800,rehearse.py,1318f49ecf71fb5cd979563aed52673e,python -I -B -u rehearse.py G2 --device cuda
+fit/L1R_G3_train.json,L1R,G3,3,4800,rehearse.py,1318f49ecf71fb5cd979563aed52673e,python -I -B -u rehearse.py G3 --device cuda
+fit/M1_C1_train.json,M1,C1,1,4000,picture_fit.py,c38fc3acac1c3787be297ecc3751fd92,python -I -B -u picture_fit.py C1 --device cuda
+fit/M1_C2_train.json,M1,C2,2,4000,picture_fit.py,c38fc3acac1c3787be297ecc3751fd92,python -I -B -u picture_fit.py C2 --device cuda
+fit/M1_C3_train.json,M1,C3,3,4000,picture_fit.py,c38fc3acac1c3787be297ecc3751fd92,python -I -B -u picture_fit.py C3 --device cuda
+fit/M1_G1_train.json,M1,G1,1,4000,picture_fit.py,c38fc3acac1c3787be297ecc3751fd92,python -I -B -u picture_fit.py G1 --device cuda
+fit/M1_G2_train.json,M1,G2,2,4000,picture_fit.py,c38fc3acac1c3787be297ecc3751fd92,python -I -B -u picture_fit.py G2 --device cuda
+fit/M1_G3_train.json,M1,G3,3,4000,picture_fit.py,c38fc3acac1c3787be297ecc3751fd92,python -I -B -u picture_fit.py G3 --device cuda
+fit/M1R_C1_train.json,M1R,C1,1,4000,captions.py,ee836479097d22012b85a236a8ae7d9d,python -I -B -u captions.py fit C1 --device cuda
+fit/M1R_C2_train.json,M1R,C2,2,4000,captions.py,ee836479097d22012b85a236a8ae7d9d,python -I -B -u captions.py fit C2 --device cuda
+fit/M1R_C3_train.json,M1R,C3,3,4000,captions.py,ee836479097d22012b85a236a8ae7d9d,python -I -B -u captions.py fit C3 --device cuda
+fit/M1R_G1_train.json,M1R,G1,1,4000,captions.py,ee836479097d22012b85a236a8ae7d9d,python -I -B -u captions.py fit G1 --device cuda
+fit/M1R_G2_train.json,M1R,G2,2,4000,captions.py,ee836479097d22012b85a236a8ae7d9d,python -I -B -u captions.py fit G2 --device cuda
+fit/M1R_G3_train.json,M1R,G3,3,4000,captions.py,ee836479097d22012b85a236a8ae7d9d,python -I -B -u captions.py fit G3 --device cuda
+fit/O1_C1_train.json,O1,C1,1,8400,spatial_fit.py,fd4938185c27717e4bf3092b2208882e,python -I -B -u spatial_fit.py C1 --source Q1R --device cuda
+fit/O1_C2_train.json,O1,C2,2,8400,spatial_fit.py,fd4938185c27717e4bf3092b2208882e,python -I -B -u spatial_fit.py C2 --source Q1R --device cuda
+fit/O1_C3_train.json,O1,C3,3,8400,spatial_fit.py,fd4938185c27717e4bf3092b2208882e,python -I -B -u spatial_fit.py C3 --source Q1R --device cuda
+fit/O1_G1_train.json,O1,G1,1,8400,spatial_fit.py,fd4938185c27717e4bf3092b2208882e,python -I -B -u spatial_fit.py G1 --source Q1R --device cuda
+fit/O1_G2_train.json,O1,G2,2,8400,spatial_fit.py,fd4938185c27717e4bf3092b2208882e,python -I -B -u spatial_fit.py G2 --source Q1R --device cuda
+fit/O1_G3_train.json,O1,G3,3,8400,spatial_fit.py,fd4938185c27717e4bf3092b2208882e,python -I -B -u spatial_fit.py G3 --source Q1R --device cuda
+fit/O1R_C1_train.json,O1R,C1,1,12000,position_fit.py,14f8536dff8a6074ee6fb02ecab32525,python -I -B -u position_fit.py C1 --source O1 --device cuda
+fit/O1R_C2_train.json,O1R,C2,2,12000,position_fit.py,14f8536dff8a6074ee6fb02ecab32525,python -I -B -u position_fit.py C2 --source O1 --device cuda
+fit/O1R_C3_train.json,O1R,C3,3,12000,position_fit.py,14f8536dff8a6074ee6fb02ecab32525,python -I -B -u position_fit.py C3 --source O1 --device cuda
+fit/O1R_G1_train.json,O1R,G1,1,12000,position_fit.py,14f8536dff8a6074ee6fb02ecab32525,python -I -B -u position_fit.py G1 --source O1 --device cuda
+fit/O1R_G2_train.json,O1R,G2,2,12000,position_fit.py,14f8536dff8a6074ee6fb02ecab32525,python -I -B -u position_fit.py G2 --source O1 --device cuda
+fit/O1R_G3_train.json,O1R,G3,3,12000,position_fit.py,14f8536dff8a6074ee6fb02ecab32525,python -I -B -u position_fit.py G3 --source O1 --device cuda
+fit/P1_C1_train.json,P1,C1,1,4000,places_fit.py,e7c3b778a3aa1f212ef0187afe6f10a5,python -I -B -u places_fit.py C1 --device cuda
+fit/P1_C2_train.json,P1,C2,2,4000,places_fit.py,e7c3b778a3aa1f212ef0187afe6f10a5,python -I -B -u places_fit.py C2 --device cuda
+fit/P1_C3_train.json,P1,C3,3,4000,places_fit.py,e7c3b778a3aa1f212ef0187afe6f10a5,python -I -B -u places_fit.py C3 --device cuda
+fit/P1_G1_train.json,P1,G1,1,4000,places_fit.py,e7c3b778a3aa1f212ef0187afe6f10a5,python -I -B -u places_fit.py G1 --device cuda
+fit/P1_G2_train.json,P1,G2,2,4000,places_fit.py,e7c3b778a3aa1f212ef0187afe6f10a5,python -I -B -u places_fit.py G2 --device cuda
+fit/P1_G3_train.json,P1,G3,3,4000,places_fit.py,e7c3b778a3aa1f212ef0187afe6f10a5,python -I -B -u places_fit.py G3 --device cuda
+fit/P1R_C1_train.json,P1R,C1,1,6000,links_fit.py,11c1e612ff444a7c18729a88f6bea293,python -I -B -u links_fit.py C1 --device cuda
+fit/P1R_C2_train.json,P1R,C2,2,6000,links_fit.py,11c1e612ff444a7c18729a88f6bea293,python -I -B -u links_fit.py C2 --device cuda
+fit/P1R_C3_train.json,P1R,C3,3,6000,links_fit.py,11c1e612ff444a7c18729a88f6bea293,python -I -B -u links_fit.py C3 --device cuda
+fit/P1R_G1_train.json,P1R,G1,1,6000,links_fit.py,11c1e612ff444a7c18729a88f6bea293,python -I -B -u links_fit.py G1 --device cuda
+fit/P1R_G2_train.json,P1R,G2,2,6000,links_fit.py,11c1e612ff444a7c18729a88f6bea293,python -I -B -u links_fit.py G2 --device cuda
+fit/P1R_G3_train.json,P1R,G3,3,6000,links_fit.py,11c1e612ff444a7c18729a88f6bea293,python -I -B -u links_fit.py G3 --device cuda
+fit/PW1_C1_train.json,PW1,C1,1,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py C1 --device cuda
+fit/PW1_C2_train.json,PW1,C2,2,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py C2 --device cuda
+fit/PW1_C3_train.json,PW1,C3,3,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py C3 --device cuda
+fit/PW1_F1_train.json,PW1,F1,1,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py F1 --device cuda
+fit/PW1_F2_train.json,PW1,F2,2,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py F2 --device cuda
+fit/PW1_F3_train.json,PW1,F3,3,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py F3 --device cuda
+fit/PW1_G1_train.json,PW1,G1,1,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py G1 --device cuda
+fit/PW1_G2_train.json,PW1,G2,2,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py G2 --device cuda
+fit/PW1_G3_train.json,PW1,G3,3,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py G3 --device cuda
+fit/PW1_P1_train.json,PW1,P1,1,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py P1 --device cuda
+fit/PW1_P2_train.json,PW1,P2,2,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py P2 --device cuda
+fit/PW1_P3_train.json,PW1,P3,3,18000,pulse_world.py,62a04b9df658f2dae6423cbeea40c59b,python -I -B -u pulse_world.py P3 --device cuda
+fit/PW1R_C1_train.json,PW1R,C1,1,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py C1 --device cuda
+fit/PW1R_C2_train.json,PW1R,C2,2,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py C2 --device cuda
+fit/PW1R_C3_train.json,PW1R,C3,3,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py C3 --device cuda
+fit/PW1R_F1_train.json,PW1R,F1,1,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py F1 --device cuda
+fit/PW1R_F2_train.json,PW1R,F2,2,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py F2 --device cuda
+fit/PW1R_F3_train.json,PW1R,F3,3,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py F3 --device cuda
+fit/PW1R_G1_train.json,PW1R,G1,1,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py G1 --device cuda
+fit/PW1R_G2_train.json,PW1R,G2,2,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py G2 --device cuda
+fit/PW1R_G3_train.json,PW1R,G3,3,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py G3 --device cuda
+fit/PW1R_P1_train.json,PW1R,P1,1,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py P1 --device cuda
+fit/PW1R_P2_train.json,PW1R,P2,2,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py P2 --device cuda
+fit/PW1R_P3_train.json,PW1R,P3,3,18000,pulse_local.py,b30c1d352cc8d840a85ae1c146129cd5,python -I -B -u pulse_local.py P3 --device cuda
+fit/Q1_C1_train.json,Q1,C1,1,12000,social_fit.py,8accd93859166f814e6465382709f8ab,python -I -B -u social_fit.py C1 --source H1R --device cuda
+fit/Q1_C2_train.json,Q1,C2,2,12000,social_fit.py,8accd93859166f814e6465382709f8ab,python -I -B -u social_fit.py C2 --source H1R --device cuda
+fit/Q1_C3_train.json,Q1,C3,3,12000,social_fit.py,8accd93859166f814e6465382709f8ab,python -I -B -u social_fit.py C3 --source H1R --device cuda
+fit/Q1_G1_train.json,Q1,G1,1,12000,social_fit.py,8accd93859166f814e6465382709f8ab,python -I -B -u social_fit.py G1 --source H1R --device cuda
+fit/Q1_G2_train.json,Q1,G2,2,12000,social_fit.py,8accd93859166f814e6465382709f8ab,python -I -B -u social_fit.py G2 --source H1R --device cuda
+fit/Q1_G3_train.json,Q1,G3,3,12000,social_fit.py,8accd93859166f814e6465382709f8ab,python -I -B -u social_fit.py G3 --source H1R --device cuda
+fit/Q1R_C1_train.json,Q1R,C1,1,10800,varied_fit.py,7b6f7b72b8341e8896b965f0194887a4,python -I -B -u varied_fit.py C1 --source Q1 --device cuda
+fit/Q1R_C2_train.json,Q1R,C2,2,10800,varied_fit.py,7b6f7b72b8341e8896b965f0194887a4,python -I -B -u varied_fit.py C2 --source Q1 --device cuda
+fit/Q1R_C3_train.json,Q1R,C3,3,10800,varied_fit.py,7b6f7b72b8341e8896b965f0194887a4,python -I -B -u varied_fit.py C3 --source Q1 --device cuda
+fit/Q1R_G1_train.json,Q1R,G1,1,10800,varied_fit.py,7b6f7b72b8341e8896b965f0194887a4,python -I -B -u varied_fit.py G1 --source Q1 --device cuda
+fit/Q1R_G2_train.json,Q1R,G2,2,10800,varied_fit.py,7b6f7b72b8341e8896b965f0194887a4,python -I -B -u varied_fit.py G2 --source Q1 --device cuda
+fit/Q1R_G3_train.json,Q1R,G3,3,10800,varied_fit.py,7b6f7b72b8341e8896b965f0194887a4,python -I -B -u varied_fit.py G3 --source Q1 --device cuda
+fit/R1_C1_train.json,R1,C1,1,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py C1 --source Q1R --device cuda
+fit/R1_C2_train.json,R1,C2,2,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py C2 --source Q1R --device cuda
+fit/R1_C3_train.json,R1,C3,3,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py C3 --source Q1R --device cuda
+fit/R1_G1_train.json,R1,G1,1,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py G1 --source Q1R --device cuda
+fit/R1_G2_train.json,R1,G2,2,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py G2 --source Q1R --device cuda
+fit/R1_G3_train.json,R1,G3,3,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py G3 --source Q1R --device cuda
+fit/R1R_C1_train.json,R1R,C1,1,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py C1 --source Q1R --device cuda
+fit/R1R_C2_train.json,R1R,C2,2,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py C2 --source Q1R --device cuda
+fit/R1R_C3_train.json,R1R,C3,3,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py C3 --source Q1R --device cuda
+fit/R1R_G1_train.json,R1R,G1,1,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py G1 --source Q1R --device cuda
+fit/R1R_G2_train.json,R1R,G2,2,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py G2 --source Q1R --device cuda
+fit/R1R_G3_train.json,R1R,G3,3,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py G3 --source Q1R --device cuda
+fit/R1Ru_C1_train.json,R1Ru,C1,1,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py C1 --source Q1R --blocked --device cuda
+fit/R1Ru_C2_train.json,R1Ru,C2,2,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py C2 --source Q1R --blocked --device cuda
+fit/R1Ru_C3_train.json,R1Ru,C3,3,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py C3 --source Q1R --blocked --device cuda
+fit/R1Ru_G1_train.json,R1Ru,G1,1,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py G1 --source Q1R --blocked --device cuda
+fit/R1Ru_G2_train.json,R1Ru,G2,2,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py G2 --source Q1R --blocked --device cuda
+fit/R1Ru_G3_train.json,R1Ru,G3,3,10500,echo_fit.py,56c69dd8c1f754e47bf1d56a7a274e7b,python -I -B -u echo_fit.py G3 --source Q1R --blocked --device cuda
+fit/R1u_C1_train.json,R1u,C1,1,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py C1 --source Q1R --blocked --device cuda
+fit/R1u_C2_train.json,R1u,C2,2,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py C2 --source Q1R --blocked --device cuda
+fit/R1u_C3_train.json,R1u,C3,3,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py C3 --source Q1R --blocked --device cuda
+fit/R1u_G1_train.json,R1u,G1,1,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py G1 --source Q1R --blocked --device cuda
+fit/R1u_G2_train.json,R1u,G2,2,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py G2 --source Q1R --blocked --device cuda
+fit/R1u_G3_train.json,R1u,G3,3,10800,reply_fit.py,85b77e6f7c70e0af2ea38857b17abcc3,python -I -B -u reply_fit.py G3 --source Q1R --blocked --device cuda
+fit/V2_C1_train.json,V2,C1,1,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py C1 --source Q1R --device cuda
+fit/V2_C2_train.json,V2,C2,2,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py C2 --source Q1R --device cuda
+fit/V2_C3_train.json,V2,C3,3,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py C3 --source Q1R --device cuda
+fit/V2_G1_train.json,V2,G1,1,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py G1 --source Q1R --device cuda
+fit/V2_G2_train.json,V2,G2,2,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py G2 --source Q1R --device cuda
+fit/V2_G3_train.json,V2,G3,3,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py G3 --source Q1R --device cuda
+fit/V2u_C1_train.json,V2u,C1,1,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py C1 --source Q1R --blocked --device cuda
+fit/V2u_C2_train.json,V2u,C2,2,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py C2 --source Q1R --blocked --device cuda
+fit/V2u_C3_train.json,V2u,C3,3,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py C3 --source Q1R --blocked --device cuda
+fit/V2u_G1_train.json,V2u,G1,1,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py G1 --source Q1R --blocked --device cuda
+fit/V2u_G2_train.json,V2u,G2,2,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py G2 --source Q1R --blocked --device cuda
+fit/V2u_G3_train.json,V2u,G3,3,9300,several_fit.py,648fbd3763ca10c1fd18f67e94e9243a,python -I -B -u several_fit.py G3 --source Q1R --blocked --device cuda
+fit/W1_C1_train.json,W1,C1,1,4800,project_fit.py,a6e01634b9129faa1756f4a63d5763f4,python -I -B -u project_fit.py C1 --device cuda
+fit/W1_C2_train.json,W1,C2,2,4800,project_fit.py,a6e01634b9129faa1756f4a63d5763f4,python -I -B -u project_fit.py C2 --device cuda
+fit/W1_C3_train.json,W1,C3,3,4800,project_fit.py,a6e01634b9129faa1756f4a63d5763f4,python -I -B -u project_fit.py C3 --device cuda
+fit/W1_G1_train.json,W1,G1,1,4800,project_fit.py,a6e01634b9129faa1756f4a63d5763f4,python -I -B -u project_fit.py G1 --device cuda
+fit/W1_G2_train.json,W1,G2,2,4800,project_fit.py,a6e01634b9129faa1756f4a63d5763f4,python -I -B -u project_fit.py G2 --device cuda
+fit/W1_G3_train.json,W1,G3,3,4800,project_fit.py,a6e01634b9129faa1756f4a63d5763f4,python -I -B -u project_fit.py G3 --device cuda
+fit/W1R_C1_train.json,W1R,C1,1,7200,polish_fit.py,063fc6baebc98423655a49eb1cd9d9b8,python -I -B -u polish_fit.py C1 --device cuda
+fit/W1R_C2_train.json,W1R,C2,2,7200,polish_fit.py,063fc6baebc98423655a49eb1cd9d9b8,python -I -B -u polish_fit.py C2 --device cuda
+fit/W1R_C3_train.json,W1R,C3,3,7200,polish_fit.py,063fc6baebc98423655a49eb1cd9d9b8,python -I -B -u polish_fit.py C3 --device cuda
+fit/W1R_G1_train.json,W1R,G1,1,7200,polish_fit.py,063fc6baebc98423655a49eb1cd9d9b8,python -I -B -u polish_fit.py G1 --device cuda
+fit/W1R_G2_train.json,W1R,G2,2,7200,polish_fit.py,063fc6baebc98423655a49eb1cd9d9b8,python -I -B -u polish_fit.py G2 --device cuda
+fit/W1R_G3_train.json,W1R,G3,3,7200,polish_fit.py,063fc6baebc98423655a49eb1cd9d9b8,python -I -B -u polish_fit.py G3 --device cuda
+fit/Y1_C1_train.json,Y1,C1,1,14400,route_fit.py,5c8e60e3ba4c36b8fcbb29630a46633f,python -I -B -u route_fit.py C1 --source O1R --device cuda
+fit/Y1_C2_train.json,Y1,C2,2,14400,route_fit.py,5c8e60e3ba4c36b8fcbb29630a46633f,python -I -B -u route_fit.py C2 --source O1R --device cuda
+fit/Y1_C3_train.json,Y1,C3,3,14400,route_fit.py,5c8e60e3ba4c36b8fcbb29630a46633f,python -I -B -u route_fit.py C3 --source O1R --device cuda
+fit/Y1_G1_train.json,Y1,G1,1,14400,route_fit.py,5c8e60e3ba4c36b8fcbb29630a46633f,python -I -B -u route_fit.py G1 --source O1R --device cuda
+fit/Y1_G2_train.json,Y1,G2,2,14400,route_fit.py,5c8e60e3ba4c36b8fcbb29630a46633f,python -I -B -u route_fit.py G2 --source O1R --device cuda
+fit/Y1_G3_train.json,Y1,G3,3,14400,route_fit.py,5c8e60e3ba4c36b8fcbb29630a46633f,python -I -B -u route_fit.py G3 --source O1R --device cuda
+fit/Y1R_C1_train.json,Y1R,C1,1,16800,modulate_fit.py,7c1e8dc46735746038d71f6a8b2f9d3a,python -I -B -u modulate_fit.py C1 --source O1R --device cuda
+fit/Y1R_C2_train.json,Y1R,C2,2,16800,modulate_fit.py,7c1e8dc46735746038d71f6a8b2f9d3a,python -I -B -u modulate_fit.py C2 --source O1R --device cuda
+fit/Y1R_C3_train.json,Y1R,C3,3,16800,modulate_fit.py,7c1e8dc46735746038d71f6a8b2f9d3a,python -I -B -u modulate_fit.py C3 --source O1R --device cuda
+fit/Y1R_G1_train.json,Y1R,G1,1,16800,modulate_fit.py,7c1e8dc46735746038d71f6a8b2f9d3a,python -I -B -u modulate_fit.py G1 --source O1R --device cuda
+fit/Y1R_G2_train.json,Y1R,G2,2,16800,modulate_fit.py,7c1e8dc46735746038d71f6a8b2f9d3a,python -I -B -u modulate_fit.py G2 --source O1R --device cuda
+fit/Y1R_G3_train.json,Y1R,G3,3,16800,modulate_fit.py,7c1e8dc46735746038d71f6a8b2f9d3a,python -I -B -u modulate_fit.py G3 --source O1R --device cuda
+fit/Z1_C1_train.json,Z1,C1,1,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py C1 --source Y1R --device cuda
+fit/Z1_C2_train.json,Z1,C2,2,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py C2 --source Y1R --device cuda
+fit/Z1_C3_train.json,Z1,C3,3,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py C3 --source Y1R --device cuda
+fit/Z1_G1_train.json,Z1,G1,1,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py G1 --source Y1R --device cuda
+fit/Z1_G2_train.json,Z1,G2,2,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py G2 --source Y1R --device cuda
+fit/Z1_G3_train.json,Z1,G3,3,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py G3 --source Y1R --device cuda
+fit/Z1R_C1_train.json,Z1R,C1,1,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py C1 --source Y1R --device cuda
+fit/Z1R_C2_train.json,Z1R,C2,2,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py C2 --source Y1R --device cuda
+fit/Z1R_C3_train.json,Z1R,C3,3,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py C3 --source Y1R --device cuda
+fit/Z1R_G1_train.json,Z1R,G1,1,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py G1 --source Y1R --device cuda
+fit/Z1R_G2_train.json,Z1R,G2,2,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py G2 --source Y1R --device cuda
+fit/Z1R_G3_train.json,Z1R,G3,3,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py G3 --source Y1R --device cuda
+fit/Z1Ru_C1_train.json,Z1Ru,C1,1,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py C1 --source Y1R --control --device cuda
+fit/Z1Ru_C2_train.json,Z1Ru,C2,2,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py C2 --source Y1R --control --device cuda
+fit/Z1Ru_C3_train.json,Z1Ru,C3,3,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py C3 --source Y1R --control --device cuda
+fit/Z1Ru_G1_train.json,Z1Ru,G1,1,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py G1 --source Y1R --control --device cuda
+fit/Z1Ru_G2_train.json,Z1Ru,G2,2,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py G2 --source Y1R --control --device cuda
+fit/Z1Ru_G3_train.json,Z1Ru,G3,3,15600,compose_revision.py,340c6d3b9fe3a06e129c6ad115b64014,python -I -B -u compose_revision.py G3 --source Y1R --control --device cuda
+fit/Z1u_C1_train.json,Z1u,C1,1,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py C1 --source Y1R --control --device cuda
+fit/Z1u_C2_train.json,Z1u,C2,2,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py C2 --source Y1R --control --device cuda
+fit/Z1u_C3_train.json,Z1u,C3,3,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py C3 --source Y1R --control --device cuda
+fit/Z1u_G1_train.json,Z1u,G1,1,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py G1 --source Y1R --control --device cuda
+fit/Z1u_G2_train.json,Z1u,G2,2,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py G2 --source Y1R --control --device cuda
+fit/Z1u_G3_train.json,Z1u,G3,3,11100,compose_fit.py,c1ede81f5cd8be839b73e6721a6a44bd,python -I -B -u compose_fit.py G3 --source Y1R --control --device cuda
+fit_repeat/CA1D_C1_train.json,CA1D,C1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D C1 --device cuda
+fit_repeat/CA1D_C2_train.json,CA1D,C2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D C2 --device cuda
+fit_repeat/CA1D_C3_train.json,CA1D,C3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D C3 --device cuda
+fit_repeat/CA1D_F1_train.json,CA1D,F1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D F1 --device cuda
+fit_repeat/CA1D_F2_train.json,CA1D,F2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D F2 --device cuda
+fit_repeat/CA1D_F3_train.json,CA1D,F3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D F3 --device cuda
+fit_repeat/CA1D_G1_train.json,CA1D,G1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D G1 --device cuda
+fit_repeat/CA1D_G2_train.json,CA1D,G2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D G2 --device cuda
+fit_repeat/CA1D_G3_train.json,CA1D,G3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1D G3 --device cuda
+fit_repeat/CA1O_C1_train.json,CA1O,C1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O C1 --device cuda
+fit_repeat/CA1O_C2_train.json,CA1O,C2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O C2 --device cuda
+fit_repeat/CA1O_C3_train.json,CA1O,C3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O C3 --device cuda
+fit_repeat/CA1O_F1_train.json,CA1O,F1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O F1 --device cuda
+fit_repeat/CA1O_F2_train.json,CA1O,F2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O F2 --device cuda
+fit_repeat/CA1O_F3_train.json,CA1O,F3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O F3 --device cuda
+fit_repeat/CA1O_G1_train.json,CA1O,G1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O G1 --device cuda
+fit_repeat/CA1O_G2_train.json,CA1O,G2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O G2 --device cuda
+fit_repeat/CA1O_G3_train.json,CA1O,G3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1O G3 --device cuda
+fit_repeat/CA1Q_C1_train.json,CA1Q,C1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q C1 --device cuda
+fit_repeat/CA1Q_C2_train.json,CA1Q,C2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q C2 --device cuda
+fit_repeat/CA1Q_C3_train.json,CA1Q,C3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q C3 --device cuda
+fit_repeat/CA1Q_F1_train.json,CA1Q,F1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q F1 --device cuda
+fit_repeat/CA1Q_F2_train.json,CA1Q,F2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q F2 --device cuda
+fit_repeat/CA1Q_F3_train.json,CA1Q,F3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q F3 --device cuda
+fit_repeat/CA1Q_G1_train.json,CA1Q,G1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q G1 --device cuda
+fit_repeat/CA1Q_G2_train.json,CA1Q,G2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q G2 --device cuda
+fit_repeat/CA1Q_G3_train.json,CA1Q,G3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1Q G3 --device cuda
+fit_repeat/CA1R_C1_train.json,CA1R,C1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R C1 --device cuda
+fit_repeat/CA1R_C2_train.json,CA1R,C2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R C2 --device cuda
+fit_repeat/CA1R_C3_train.json,CA1R,C3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R C3 --device cuda
+fit_repeat/CA1R_F1_train.json,CA1R,F1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R F1 --device cuda
+fit_repeat/CA1R_F2_train.json,CA1R,F2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R F2 --device cuda
+fit_repeat/CA1R_F3_train.json,CA1R,F3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R F3 --device cuda
+fit_repeat/CA1R_G1_train.json,CA1R,G1,1,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R G1 --device cuda
+fit_repeat/CA1R_G2_train.json,CA1R,G2,2,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R G2 --device cuda
+fit_repeat/CA1R_G3_train.json,CA1R,G3,3,7200,seeded_fit.py,783bde5284da1730fdf1ec52eb4d69ac,python -I -B -u seeded_fit.py CA1R G3 --device cuda

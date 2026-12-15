@@ -1,6 +1,7 @@
 # Reproducing the runs
 
 [Every study and its measures](../RESULTS.md#one-line-per-experiment) ·
+[Per-run commands](checks/receipts/commands.csv) ·
 [Training ledger](checks/receipts/training.csv) · [Extra records](checks/receipts/) ·
 [Ordered plans, corrections and typing actions](checks/requests/README.md) ·
 [Drawing answers by shape](checks/drawings/README.md) ·
@@ -18,6 +19,7 @@ use the project dependencies, in particular NumPy and PyTorch.
 
 ```sh
 python -I -B receipts.py
+python -I -B trainer_commands.py
 python -I -B seed_index.py
 python -I -B example_index.py
 python -I -B full_visits.py
@@ -90,6 +92,19 @@ been modified for this handoff.
 | CW1, CW1R and CW1O | [Word model](WORDS.md), then [repeat](#word-repeat) |
 | DW1 and DW1R, DPX, DPY, DPA and DPT | [Mixed messages](MIXED_WORLD.md) |
 | PW1, PW1R, probes, demonstrations and BN1 | [Changing links](PULSE_WORLD.md) |
+
+[One trainer command per recorded fit](checks/receipts/commands.csv)
+joins to the ledger by receipt. Each row expands a seed and
+condition. For earlier fits in groups this gives the equivalent
+single-run command. The first and exact-start versions use different
+directories and programs. Use the family notes for prerequisite
+data, initial tensors, evaluations and controls. The original
+training files stay private. This index focuses on reproducing the
+runs and omits private shell activity. [The checker](trainer_commands.py)
+reads the public receipts and verifies script names and flags
+without invoking training. Its 16-byte BLAKE2b covers the published
+trainer text with LF newlines. It covers the current trainer alone.
+Hardware and libraries can still differ between runs.
 
 The ledger is a direct extraction from private training receipts.
 It includes settings the trainer actually recorded, such as the

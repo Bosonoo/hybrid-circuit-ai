@@ -107,7 +107,7 @@ def list_hash(x):
 
 
 @torch.inference_mode()
-def evaluate(net,c,book,device,first_batch_only=False):
+def evaluate(net,c,book,device,first_batch_only=False,observer=None):
     size = 48
     items = {key:[] for key in MODES}
     records = []
@@ -131,7 +131,10 @@ def evaluate(net,c,book,device,first_batch_only=False):
             if i==0 and key=="full":
                 chain = torch.cat((x,request[::4]),1)
                 direct = net(chain,params=p)[0][:,-1]
-                torch.testing.assert_close(words[::4],direct,atol=.0005,rtol=.003)
+                if observer is None:
+                    torch.testing.assert_close(words[::4],direct,atol=.0005,rtol=.003)
+                else:
+                    observer(words[::4],direct)
             items[key].extend(answer(c,v) for v in words.argmax(-1).tolist())
         assert list_hash(state)==stamp
         if first_batch_only:

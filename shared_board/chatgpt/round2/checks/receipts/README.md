@@ -1,5 +1,6 @@
 # Training and additional observations
 
+[One trainer command per receipt](commands.csv) ·
 [Training ledger](training.csv) · [Official scores](../../results/)
 · [Run log](../../../LOG.md) · [Check the records](../../receipts.py)
 

@@ -291,6 +291,44 @@ hardware, then run `unset PVR_RECORDED`. No such flag applies to
 other training runs or other checks. No score changes the failed
 replay into a success.
 
+## PVS. Questions from a copied state
+
+[Protocol](pass_marks_PVS.txt) · [Recording script](replay_scores.py)
+· [Independent counter](replay_scores_report.py)
+
+After the training-state check, the direct comparison during the
+picture test stopped on the same PW1R P2 GRU. The first seven
+completed trials are kept. To reproduce the stop, leave the PVR
+variable above set for PW1R and run
+`python -I -B picture_compare.py PW1R $runs`. An independent
+observer now counts the discrepancies on every direct comparison
+of all twelve models, including exact changes of any predicted
+character and of the visible reply after applying the usual stop.
+No choice is replaced by the direct output. The original commands
+still check and stop at the first violation by default.
+
+Run the following after the original stop, with the same PVR
+setting. The first step checks that the original seven drawing
+results and their state hashes are unchanged. For the two name
+tests use the same questions, order and batch sizes as the
+standalone measurements. For N the single precision comparison
+is supplementary. The original double precision scores stand.
+
+```sh
+python -I -B replay_scores.py DPA $runs
+python -I -B replay_scores.py PWE $runs
+python -I -B replay_scores.py PWN $runs
+python -I -B replay_scores_report.py --export
+python -I -B audit.py PVS
+```
+
+Then use the reporting steps of DPA, PWE and PWN, and
+`python -I -B replay_scores_report.py --join` to cross-check
+the recorded replies and available numerical summaries. The
+state comparison in PVR and these presentation comparisons test
+different things. Failing either remains visible, even if the
+answers agree for a particular question.
+
 ## PWE. What did a connection remember?
 
 [Pass marks](pass_marks_PWE.txt). Start with a dog, a cat and a

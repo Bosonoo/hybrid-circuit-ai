@@ -99,7 +99,7 @@ def split_four(x,n):
 
 
 @torch.inference_mode()
-def compute(net,c,g,device,short=False):
+def compute(net,c,g,device,short=False,observer=None):
     p = net.physical()
     outputs = {k:[] for k in (*TITLES,*EDITS)}
     size = 8
@@ -119,8 +119,11 @@ def compute(net,c,g,device,short=False):
         # Confirm an end-to-end replay on all 4 x 3 ordinary histories.
         direct = net(torch.cat((x.repeat_interleave(3,0),fullq),dim=1),params=p)[0][:,-1:]
         high[2] = max(high[2],float((direct-scores).abs().max()))
-        torch.testing.assert_close(direct,scores,rtol=1.e-7,atol=1.e-8)
-        assert torch.equal(direct.argmax(-1),scores.argmax(-1))
+        if observer is None:
+            torch.testing.assert_close(direct,scores,rtol=1.e-7,atol=1.e-8)
+            assert torch.equal(direct.argmax(-1),scores.argmax(-1))
+        else:
+            observer(direct,scores)
         def save(key,values):
             assert values.isfinite().all()
             outputs[key].extend(answer(c,v) for v in values.flatten(0,-3).argmax(-1).tolist())

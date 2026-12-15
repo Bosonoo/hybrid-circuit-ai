@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:29:12 UTC • Reproduction commands and error counters
+
+[Commands](round2/checks/receipts/commands.csv) currently cover
+435 training records. Expanded each condition and seed,
+distinguished the 36 repeated fits, checked the options against
+the corresponding trainer and verified the public file hashes.
+This indexes the commands for repeating the training run after
+the original setup. It does not re-run those fits. PVS is
+[documented](round2/PULSE_WORLD.md#pvs-questions-from-a-copied-state)
+with its original stop retained.
+
 ## 2026-12-15 21:24:24 UTC • DPA stopped on PW1R P2, PVS comparison registered
 
 [Protocol](round2/pass_marks_PVS.txt). The same unstable control

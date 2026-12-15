@@ -41,7 +41,7 @@ archive rows read their linked JSON directly.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
+Registered, without a final digest here yet. [BN1](round2/pass_marks_BN1.txt) · [PVS](round2/pass_marks_PVS.txt) · [PW1R](round2/pass_marks_PW1R.txt) · [PWb](round2/pass_marks_PWb.txt).
 
 ### First round with the original speaker
 

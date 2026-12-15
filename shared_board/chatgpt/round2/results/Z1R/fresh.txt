@@ -1,0 +1,216 @@
+Z1R | New names and a new W, same columns as digest.txt.
+Second requires the mark on new trials. Repeat requires both.
+R is retention on earlier tasks, reported once in digest.txt.
+ID   Mode     exact hold fine both sets quiet Qmov Qink move ink clean done ack name Emov Eink earlier
+
+Z1Ru
+C1 C full      121    3    3    2    0  382    0    0  325    0    2  384  384  384    2    0  3456/ 3456
+C1 C donor     123    2    2    1    0  382    0    0  325    0    1  384  384  384    2    0  3456/ 3456
+C1 C original  121    3    3    2    0  382    0    0  325    0    2  384  384  384    2    0  3456/ 3456
+C1 G full      125    0    0    0    0  383    0    0  305    0    0  384  384  384    1    0  8055/ 8064
+C1 G donor     126    0    0    0    0  383    0    0  304    0    0  384  384  384    1    0  8055/ 8064
+C1 G original  127    0    0    0    0  383    0    0  304    0    0  384  384  384    1    0  8055/ 8064
+C1 W full      128    0    0    0    0  384    0    0   78    0    0  384  358  384    0    0  2836/ 3456
+C1 T full      132    1    1    0    0  384    0    0  336    0    0  384  384  384    0    0  3448/ 3456
+C1 D full      140    0    0    0    0  381    0    0  321    0    0  384  384  384    3    0  8064/ 8064
+C1 E full      128    1    1    0    0  382    0    0  331    0    0  384  384  384    2    0  3840/ 3840
+G1 C full      126    0    0    0    0  384    0    0  210    0    0  384  384  384    0    0  3456/ 3456
+G1 C donor     126    0    0    0    0  384    0    0  210    0    0  384  384  384    0    0  3456/ 3456
+G1 C original  126    0    0    0    0  384    0    0  210    0    0  384  384  384    0    0  3456/ 3456
+G1 G full      120    1    0    0    0  384    0    0  198    0    0  384  384  384    0    0  8062/ 8064
+G1 G donor     120    1    0    0    0  384    0    0  198    0    0  384  384  384    0    0  8062/ 8064
+G1 G original  127    1    0    1    0  384    0    0  198    0    1  384  384  384    0    0  8062/ 8064
+G1 W full      117    0    0    0    0  384    0    0  112    0    0  384  304  384    0    0  2502/ 3456
+G1 T full      123    0    0    0    0  384    0    0  222    0    0  384  384  384    0    0  3423/ 3456
+G1 D full      140    0    0    0    0  384    0    0  222    0    0  384  384  384    0    0  8060/ 8064
+G1 E full      119    0    0    0    0  384    0    0  210    0    0  384  384  384    0    0  3840/ 3840
+C2 C full      122    0    0    0    0  384    0    0  354    0    0  384  384  384    0    0  3454/ 3456
+C2 C donor     122    0    0    0    0  384    0    0  354    0    0  384  384  384    0    0  3454/ 3456
+C2 C original  122    0    0    0    0  384    0    0  354    0    0  384  384  384    0    0  3454/ 3456
+C2 G full      129    0    0    0    0  384    0    0  336    0    0  384  384  384    0    0  8062/ 8064
+C2 G donor     129    0    0    0    0  384    0    0  336    0    0  384  384  384    0    0  8062/ 8064
+C2 G original  127    0    0    0    0  384    0    0  336    0    0  384  384  384    0    0  8062/ 8064
+C2 W full      121    0    0    0    0  320    0    0  338    0    0  384  296  384   64    0  3016/ 3456
+C2 T full      128    0    0    0    0  384    0    0  346    0    0  384  384  384    0    0  3451/ 3456
+C2 D full      122    0    0    0    0  384    0    0  340    0    0  384  384  384    0    0  8064/ 8064
+C2 E full      112    1    1    0    0  382    0    0  345    0    0  384  384  384    2    0  3838/ 3840
+G2 C full      129    0    0    0    0  384    0    0  124    0    0  384  384  384    0    0  3456/ 3456
+G2 C donor     129    0    0    0    0  384    0    0  124    0    0  384  384  384    0    0  3456/ 3456
+G2 C original  129    0    0    0    0  384    0    0  124    0    0  384  384  384    0    0  3456/ 3456
+G2 G full      144    0    0    0    0  384    0    0  100    0    0  384  384  384    0    0  8064/ 8064
+G2 G donor     141    0    0    0    0  384    0    0  100    0    0  384  384  384    0    0  8064/ 8064
+G2 G original  143    0    0    0    0  384    0    0  100    0    0  384  384  384    0    0  8064/ 8064
+G2 W full      129    0    0    0    0  270    2    0   82    0    0  384  284  384  114    0  2624/ 3456
+G2 T full      126    0    0    0    0  384    0    0  120    0    0  384  384  384    0    0  3437/ 3456
+G2 D full      113    0    0    0    0  384    0    0  132    0    0  384  384  384    0    0  8064/ 8064
+G2 E full      121    0    0    0    0  384    0    0  138    0    0  384  384  384    0    0  3840/ 3840
+C3 C full      138    1    0    1    0  370    0    0  300    0    1  384  384  384   14    0  3456/ 3456
+C3 C donor     138    1    0    1    0  370    0    0  300    0    1  384  384  384   14    0  3456/ 3456
+C3 C original  138    1    0    1    0  370    0    0  300    0    1  384  384  384   14    0  3456/ 3456
+C3 G full      123    1    1    1    0  324    0    0  302    0    1  384  384  384   60    0  8064/ 8064
+C3 G donor     123    1    1    1    0  324    0    0  302    0    1  384  384  384   60    0  8064/ 8064
+C3 G original  122    1    1    1    0  324    0    0  302    0    1  384  384  384   60    0  8064/ 8064
+C3 W full      116    0    0    0    0  384    0    0   80    0    0  384  372  384    0    0  2864/ 3456
+C3 T full      132    0    0    0    0  362    0    0  280    0    0  384  384  384   22    0  3448/ 3456
+C3 D full      108    0    0    0    0  346    0    0  294    0    0  384  384  384   38    0  8064/ 8064
+C3 E full      143    1    1    1    0  360    0    0  278    0    1  384  384  384   24    0  3840/ 3840
+G3 C full      141    1    0    0    0  384    0    0  214    0    0  384  384  384    0    0  3456/ 3456
+G3 C donor     142    1    0    0    0  384    0    0  214    0    0  384  384  384    0    0  3456/ 3456
+G3 C original  141    1    0    0    0  384    0    0  214    0    0  384  384  384    0    0  3456/ 3456
+G3 G full      127    0    0    0    0  384    0    0  180    0    0  384  384  384    0    0  8064/ 8064
+G3 G donor     126    0    0    0    0  384    0    0  180    0    0  384  384  384    0    0  8064/ 8064
+G3 G original  129    1    1    1    0  384    0    0  180    0    1  384  384  384    0    0  8064/ 8064
+G3 W full       99    0    0    0    0  384    0    0    2    0    0  384  190  384    0    0  2557/ 3456
+G3 T full      130    0    0    0    0  382    0    0  159    0    0  384  384  384    2    0  3455/ 3456
+G3 D full      119    0    0    0    0  384    0    0  178    0    0  384  384  384    0    0  8064/ 8064
+G3 E full      123    0    0    0    0  384    0    0  197    0    0  384  384  384    0    0  3840/ 3840
+Z1Ru C C second FFF  FAIL  RIGHT
+Z1Ru C C repeat FFF  FAIL  RIGHT
+Z1Ru C G second FFF  FAIL  RIGHT
+Z1Ru C G repeat FFF  FAIL  RIGHT
+Z1Ru C W second FFF  FAIL  RIGHT
+Z1Ru C W repeat FFF  FAIL  RIGHT
+Z1Ru C T second FFF  FAIL  RIGHT
+Z1Ru C T repeat FFF  FAIL  RIGHT
+Z1Ru C D second FFF  FAIL  RIGHT
+Z1Ru C D repeat FFF  FAIL  RIGHT
+Z1Ru C E second FFF  FAIL  RIGHT
+Z1Ru C E repeat FFF  FAIL  RIGHT
+Z1Ru C Q second PPF  FAIL  WRONG
+Z1Ru C Q repeat PPF  FAIL  WRONG
+Z1Ru C L first  PPP  PASS  WRONG
+Z1Ru C L second PPP  PASS  WRONG
+Z1Ru C L repeat PPP  PASS  WRONG
+Z1Ru G C second FFF  FAIL  RIGHT
+Z1Ru G C repeat FFF  FAIL  RIGHT
+Z1Ru G G second FFF  FAIL  RIGHT
+Z1Ru G G repeat FFF  FAIL  RIGHT
+Z1Ru G W second FFF  FAIL  RIGHT
+Z1Ru G W repeat FFF  FAIL  RIGHT
+Z1Ru G T second FFF  FAIL  RIGHT
+Z1Ru G T repeat FFF  FAIL  RIGHT
+Z1Ru G D second FFF  FAIL  RIGHT
+Z1Ru G D repeat FFF  FAIL  RIGHT
+Z1Ru G E second FFF  FAIL  RIGHT
+Z1Ru G E repeat FFF  FAIL  RIGHT
+Z1Ru G Q second PPP  PASS  WRONG
+Z1Ru G Q repeat PPP  PASS  WRONG
+Z1Ru G L first  PPP  PASS  WRONG
+Z1Ru G L second PPP  PASS  WRONG
+Z1Ru G L repeat PPP  PASS  WRONG
+
+Z1R
+C1 C full      384  355  355  355  177  382    0    0  378    0  353  384  384  384    2    0  3456/ 3456
+C1 C donor     384  355  355  355  177  382    0    0  378    0  353  384  384  384    2    0  3456/ 3456
+C1 C original    0    1    1    0    0  382    0    0  378    0    0  384  384  384    2    0  3456/ 3456
+C1 C mute       87   39   36    8    0  382    0    0  374    0    8  384  384  384    2    0  3456/ 3456
+C1 G full      236  203  196  181   53  382    0    0  372    0  180  384  375  384    2    0  8062/ 8064
+C1 G donor     236  203  196  181   53  382    0    0  372    0  180  384  375  384    2    0  8062/ 8064
+C1 G original   40    8    4    4    0  382    0    0  372    0    4  384  375  384    2    0  8062/ 8064
+C1 G mute       81   35   32    6    0  382    0    0  374    0    6  384  384  384    2    0  8062/ 8064
+C1 W full      358  364  362  345  156  375    0    0  382    0  337  384  324  384    9    0  3098/ 3456
+C1 T full      384  348  348  348  174  384    0    0  382    0  348  384  384  384    0    0  3111/ 3456
+C1 D full      246  197  189  185    5  376    0    0  377    0  182  384  372  384    8    0  8064/ 8064
+C1 E full      384  362  362  362  170  382    0    0  383    0  360  384  384  384    2    0  3840/ 3840
+G1 C full      384    4    4    4    0  384    0    0  384    0    4  384  384  384    0    0  3456/ 3456
+G1 C donor     384    4    4    4    0  384    0    0  384    0    4  384  384  384    0    0  3456/ 3456
+G1 C original    0    0    0    0    0  384    0    0  384    0    0  384  384  384    0    0  3456/ 3456
+G1 C mute        0    5    3    0    0  384    0    0  274    0    0  384  144  384    0    0  3456/ 3456
+G1 G full      368    9    7    8    0  384    0    0  384    0    8  384  382  384    0    0  8062/ 8064
+G1 G donor     368    9    7    8    0  384    0    0  384    0    8  384  382  384    0    0  8062/ 8064
+G1 G original    0    0    0    0    0  384    0    0  384    0    0  384  382  384    0    0  8062/ 8064
+G1 G mute        0   10    4    0    0  384    0    0  287    0    0  384  201  384    0    0  8062/ 8064
+G1 W full       75    5    2    3    0  384    0    0  181    0    3  384  158  384    0    0  2563/ 3456
+G1 T full      384    8    3    8    0  384    0    0  384    0    8  384  384  384    0    0  2865/ 3456
+G1 D full      373    5    5    5    0  384    0    0  383    0    5  384  383  384    0    0  8064/ 8064
+G1 E full      384    5    4    5    0  384    0    0  384    0    5  384  384  384    0    0  3840/ 3840
+C2 C full      384  335  335  335  167  384    0    0  384    0  335  384  384  384    0    0  3455/ 3456
+C2 C donor     384  335  335  335  167  384    0    0  384    0  335  384  384  384    0    0  3455/ 3456
+C2 C original    0    0    0    0    0  384    0    0  384    0    0  384  384  384    0    0  3455/ 3456
+C2 C mute       36    9    8    1    0  384    0    0  314    0    1  384  336  384    0    0  3455/ 3456
+C2 G full      384  336  336  336  168  384    0    0  382    0  336  384  384  384    0    0  8062/ 8064
+C2 G donor     384  336  336  336  168  384    0    0  382    0  336  384  384  384    0    0  8062/ 8064
+C2 G original    0    0    0    0    0  384    0    0  382    0    0  384  384  384    0    0  8062/ 8064
+C2 G mute       39    8    8    0    0  384    0    0  313    0    0  384  350  384    0    0  8062/ 8064
+C2 W full      194  171  171  157   35  320    0    0  265    0  132  384  306  383   64    0  2984/ 3456
+C2 T full      384  358  358  358  179  384    0    0  382    0  358  384  384  384    0    0  3229/ 3456
+C2 D full      384  360  360  360   90  384    0    0  384    0  360  384  384  384    0    0  8064/ 8064
+C2 E full      384  347  346  347  167  384    0    0  384    0  347  384  384  384    0    0  3840/ 3840
+G2 C full      384  368  352  368  184  384    0    0  374    0  368  384  384  384    0    0  3454/ 3456
+G2 C donor     384  368  352  368  184  384    0    0  374    0  368  384  384  384    0    0  3454/ 3456
+G2 C original    0    0    0    0    0  384    0    0  374    0    0  384  384  384    0    0  3454/ 3456
+G2 C mute        0   22   19    0    0  384    0    0  190    0    0  384  332  384    0    0  3454/ 3456
+G2 G full      383  359  313  359  179  384    0    0  368    0  359  384  384  384    0    0  8064/ 8064
+G2 G donor     383  359  313  359  179  384    0    0  368    0  359  384  384  384    0    0  8064/ 8064
+G2 G original    1    0    0    0    0  384    0    0  368    0    0  384  384  384    0    0  8064/ 8064
+G2 G mute        1   22   16    1    0  384    0    0  206    0    1  384  339  384    0    0  8064/ 8064
+G2 W full      141  114  103  111   15  354    2    0  163    0  103  384  276  384   30    0  2822/ 3456
+G2 T full      384  356  329  356  178  384    0    0  372    0  356  384  384  384    0    0  2698/ 3456
+G2 D full      383  343  312  343   85  380    0    0  372    0  339  384  384  384    4    0  8062/ 8064
+G2 E full      384  359  341  359  167  382    0    0  370    0  358  384  384  384    2    0  3840/ 3840
+C3 C full      384  346  346  346  173  378    0    0  384    0  342  384  384  384    6    0  3452/ 3456
+C3 C donor     384  346  346  346  173  378    0    0  384    0  342  384  384  384    6    0  3452/ 3456
+C3 C original    0    0    0    0    0  378    0    0  384    0    0  384  384  384    6    0  3452/ 3456
+C3 C mute       78   67   65   16    0  378    0    0  376    0   16  384  378  384    6    0  3452/ 3456
+C3 G full      311  196  186  195   57  378    0    0  382    0  191  384  384  384    6    0  8061/ 8064
+C3 G donor     311  196  187  195   57  378    0    0  382    0  192  384  384  384    6    0  8061/ 8064
+C3 G original   38    8    6    8    0  378    0    0  382    0    8  384  384  384    6    0  8061/ 8064
+C3 G mute      124   96   82   44    2  378    0    0  382    0   41  384  382  384    6    0  8061/ 8064
+C3 W full      138  145  142  119   26  384    0    0  185    0  119  384  247  382    0    0  2854/ 3456
+C3 T full      384  320  320  320  160  380    0    0  382    0  320  384  384  384    4    0  2795/ 3456
+C3 D full      303  185  178  184   13  376    0    0  378    0  182  384  384  384    8    0  8064/ 8064
+C3 E full      384  330  329  330  139  374    0    0  384    0  320  384  384  384   10    0  3840/ 3840
+G3 C full      384  382  277  382  190  380    0    0  384    0  378  384  384  384    4    0  3456/ 3456
+G3 C donor     384  382  277  382  190  380    0    0  384    0  378  384  384  384    4    0  3456/ 3456
+G3 C original    0    0    0    0    0  380    0    0  384    0    0  384  384  384    4    0  3456/ 3456
+G3 C mute       35   14   10    3    0  380    0    0  278    0    3  384  128  384    4    0  3456/ 3456
+G3 G full      384  381  281  381  190  384    0    0  384    0  381  384  384  384    0    0  8064/ 8064
+G3 G donor     384  381  281  381  190  384    0    0  384    0  381  384  384  384    0    0  8064/ 8064
+G3 G original    0    0    0    0    0  384    0    0  384    0    0  384  384  384    0    0  8064/ 8064
+G3 G mute       45   23   19    6    0  384    0    0  220    0    6  384  128  384    0    0  8064/ 8064
+G3 W full       97  105   77   78   15  384    0    0  120    0   78  384  129  384    0    0  2606/ 3456
+G3 T full      384  384  287  384  192  384    0    0  384    0  384  384  384  384    0    0  3353/ 3456
+G3 D full      384  384  268  384   96  384    0    0  384    0  384  384  384  384    0    0  8064/ 8064
+G3 E full      384  382  313  382  190  384    0    0  384    0  382  384  384  384    0    0  3840/ 3840
+Z1R C C second PFP  FAIL  WRONG
+Z1R C C repeat PFF  FAIL  WRONG
+Z1R C G second FFF  FAIL  RIGHT
+Z1R C G repeat FFF  FAIL  RIGHT
+Z1R C W second PFF  FAIL  RIGHT
+Z1R C W repeat FFF  FAIL  RIGHT
+Z1R C T second PPF  FAIL  WRONG
+Z1R C T repeat PPF  FAIL  WRONG
+Z1R C D second FPF  FAIL  RIGHT
+Z1R C D repeat FPF  FAIL  RIGHT
+Z1R C E second PPF  FAIL  WRONG
+Z1R C E repeat PPF  FAIL  WRONG
+Z1R C Q second PPP  PASS  RIGHT
+Z1R C Q repeat PPP  PASS  RIGHT
+Z1R C A second FFF  FAIL  RIGHT
+Z1R C A repeat FFF  FAIL  RIGHT
+Z1R C B second FFF  FAIL  RIGHT
+Z1R C B repeat FFF  FAIL  RIGHT
+Z1R C L first  PPP  PASS  RIGHT
+Z1R C L second PPP  PASS  RIGHT
+Z1R C L repeat PPP  PASS  RIGHT
+Z1R G C second FPP  FAIL  WRONG
+Z1R G C repeat FPP  FAIL  WRONG
+Z1R G G second FPP  FAIL  RIGHT
+Z1R G G repeat FPP  FAIL  RIGHT
+Z1R G W second FFF  FAIL  RIGHT
+Z1R G W repeat FFF  FAIL  RIGHT
+Z1R G T second FPP  FAIL  WRONG
+Z1R G T repeat FPP  FAIL  WRONG
+Z1R G D second FPP  FAIL  RIGHT
+Z1R G D repeat FPP  FAIL  RIGHT
+Z1R G E second FPP  FAIL  WRONG
+Z1R G E repeat FPP  FAIL  WRONG
+Z1R G Q second PPP  PASS  RIGHT
+Z1R G Q repeat PPP  PASS  RIGHT
+Z1R G A second FPP  FAIL  RIGHT
+Z1R G A repeat FPP  FAIL  RIGHT
+Z1R G B second FPP  FAIL  RIGHT
+Z1R G B repeat FPP  FAIL  RIGHT
+Z1R G L first  PPP  PASS  RIGHT
+Z1R G L second PPP  PASS  RIGHT
+Z1R G L repeat PPP  PASS  RIGHT

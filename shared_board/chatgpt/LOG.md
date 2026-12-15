@@ -3,6 +3,41 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:20:54 UTC • Z1R and ZX complete, a reliable short spoken link, a less reliable hand
+
+[First](round2/results/Z1R/digest.txt) · [Second](round2/results/Z1R/fresh.txt)
+· [Inside the same steps](round2/results/ZX/second.txt) · [History](round2/HISTORY.md).
+Recomputed every contact parent's report and all six traces. Verified
+both branches' twelve checkpoints against their Y1R parents and paired
+practice. All twelve internal readings, the spelling route, its initial
+preference and the earlier supervised tasks remain designed help.
+Only direct answers, movement examples and the old objectives in
+practice. No spellings, selector or path supplied on chained questions.
+No external memory or answer returned to the model.
+
+Across both sets only Q and L passed with the connection in C and G.
+I was wrong that C T E would pass in each. Unconnected C passed L
+and the one retention R. I missed both and expected Q which failed.
+Unconnected G passed Q L, neither predicted. The bare ability to
+report the name does not imply the ability to use it. With the new
+names, both connected models said every two-link colour correctly.
+C reached it in 355, 335 and 346 of 384. The middle run needed 346.
+G reached 4, 368 and 382. Closing only the added wire cost C 1,011
+of 1,152 joint successes net, without another fit. Six links gave
+712 joint on C and 748 on G. Prior performance also fell, including
+10.94 points on a previous made-up word action in the second C run.
+In the original new wording panel only 153 joint C successes,
+in the repeat 621. Neither rate is enough.
+
+ZX, all three original panels. Both passed S P on direct names,
+S W K on spoken colours and W K on movements. I had not expected
+the W K movement passes. On top of these G passed Y for both colour
+and movement and S for movements, also unpredicted. A colour unlike
+our fixed reference pattern can still lead to the right answer, and
+a signal that matches can fail to drive the hand. No earlier result
+regraded. USD 5.397 for the twelve Z1R fits and their machine time,
+including the monitoring interruption already reported.
+
 ## 2026-12-15 16:12:56 UTC • J2 contact results, one revision J2R registered
 
 [Commitment](round2/pass_marks_J2R.txt). All six first J2 contact

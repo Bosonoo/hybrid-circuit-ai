@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 16:08 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 16:21 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -57,6 +57,13 @@ differences between seeds. A good average can hide a bad run.
 
 ## What the other experiments add
 
+* **Use a corrected name to choose a colour.** On [new names](round2/results/Z1R/fresh.txt)
+  after two links, both families said the right colour all 1,152
+  times. The circuit also reached it 1,036 times and the GRU 754.
+  Blocking the route from the stored spelling reduced 1,036 to 25.
+  One circuit missed the minimum for pointing. Six links reduced joint
+  successes to 712. Changed words reduced them to 621. This stage,
+  Z1R, also lost some earlier skills.
 * **State.** A small feedback circuit tracked every swap in 200 new
   streams of 2,048 events per seed after practising on 32. Cutting the
   feedback took accuracy near chance. The GRU also succeeded. This is

@@ -13,6 +13,50 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## One correction can change both a reply and a movement
+
+In [Z1R](round2/results/Z1R/digest.txt) one model hears a change to
+a pet's name, has to use that name in a made-up chain, say the
+resulting colour and point to it. I gave the memory of the spelling
+a path into the earlier word associations. I changed the starting
+preference of that path and added ordinary practice answering direct
+questions about names. The model never got the intermediate name as
+a hint during the chain. The path, fixed twelve internal readings,
+earlier teaching signals and movement demonstrations are human designs.
+
+[Unseen names](round2/results/Z1R/fresh.txt), 1,152 requests per row.
+Both speech and movement must be right. The three numbers are
+independent training runs, each out of 384.
+
+| What changed | Circuit | GRU |
+|---|---:|---:|
+| Two links, ordinary language | 355 + 335 + 346 | 4 + 368 + 382 |
+| Six links after practising two | 181 + 336 + 195 | 8 + 359 + 381 |
+| Two links, different language | 345 + 157 + 119 | 3 + 111 + 78 |
+| Tell the name before the chain | 348 + 358 + 320 | 8 + 356 + 384 |
+| Two ways to change the answer | 185 + 360 + 184 | 5 + 343 + 384 |
+| Include two pets | 362 + 347 + 330 | 5 + 359 + 382 |
+
+**On the first row both families said all 1,152 colours correctly.**
+The circuit did both jobs 1,036 times and the GRU 754. The circuit
+needed at least 346 correct reaches in each run. Its middle run got
+335. On the original group it did both jobs 1,041 times, up from
+384 before the revision. Silencing the connection on the new set
+dropped 1,036 to 25. Training without that connection gave just 3,
+despite getting the direct questions about the name right 1,152 times.
+The original held phrasing was harder for C than the second set.
+Just 153 out of 1,152 on the original versus 621 on the second.
+These large swings matter to the person trying to give an instruction.
+
+On [the GRU comparison](round2/results/ZX/second.txt), the hand
+could fail even when its internal colour matched the reference
+closely. I expected both designs to pass the regular, reversed and
+second-pet tests. Both missed all three. They both passed the direct
+name and quiet tests. Some earlier skills slipped too. In one circuit
+run, following a previously taught kind of word link lost 10.94
+percentage points. Passing here would still describe a small language
+and an artificial display.
+
 ## The first direction helped one model and ruined others
 
 [DW1R](round2/results/DW1R/digest.txt) taught the same six models

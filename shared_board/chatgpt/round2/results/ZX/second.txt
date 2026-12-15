@@ -1,0 +1,78 @@
+ZX | Z1R. Original direct name, colour and action observations. Counts out of 384.
+S spelling available. W at least half the weight on spellings. K input closer to correct name.
+Y output closer to correct colour. Weight mean percent. P precise direct sentence.
+Has is the name in the direct reply. Ack is the normal answer to an introduction instead.
+Run Panel Turn      S     W     K     Y   Weight%     P   Has   Ack
+C1   C   direct   384   384   384    90    89.690   384   384     0
+C1   C   ask      384   384   384    87    95.621
+C1   C   go       362   384   370    94    98.168
+C1   G   direct   384   384   384   110    89.514   384   384     0
+C1   G   ask      384   384   384   107    95.831
+C1   G   go       360   384   366   109    98.156
+C1   E   direct   384   384   384    88    89.462   384   384     0
+C1   E   ask      384   384   384    85    95.669
+C1   E   go       357   384   364    89    97.933
+G1   C   direct   384   384   384   384    85.139   384   384     0
+G1   C   ask      384   384   384   384    87.678
+G1   C   go       384   384   384   384    86.389
+G1   G   direct   384   384   384   378    84.574   384   384     0
+G1   G   ask      384   384   384   377    87.179
+G1   G   go       384   384   384   378    86.493
+G1   E   direct   384   384   384   384    85.492   384   384     0
+G1   E   ask      384   384   384   384    87.982
+G1   E   go       384   384   384   384    87.212
+C2   C   direct   384   384   384   384    86.032   384   384     0
+C2   C   ask      384   384   384   384    87.746
+C2   C   go       345   384   357   358    95.263
+C2   G   direct   384   384   384   384    86.034   384   384     0
+C2   G   ask      382   384   384   384    87.973
+C2   G   go       344   384   364   360    95.366
+C2   E   direct   384   384   384   384    86.188   384   384     0
+C2   E   ask      384   384   384   384    88.353
+C2   E   go       360   384   366   369    95.400
+G2   C   direct   384   384   384   384    84.900   384   384     0
+G2   C   ask      384   384   384   384    84.948
+G2   C   go       360   384   371   364    93.883
+G2   G   direct   384   384   384   380    84.784   384   384     0
+G2   G   ask      384   384   384   380    85.078
+G2   G   go       358   384   366   366    93.935
+G2   E   direct   384   384   384   384    84.826   384   384     0
+G2   E   ask      384   384   384   384    85.126
+G2   E   go       364   384   375   371    94.058
+C3   C   direct   384   384   384     1    97.606   384   384     0
+C3   C   ask      384   384   384     1    95.419
+C3   C   go       336   384   351    12    98.346
+C3   G   direct   384   384   384    58    97.554   384   384     0
+C3   G   ask      384   384   384    60    95.195
+C3   G   go       346   384   366    66    98.319
+C3   E   direct   384   384   384     0    97.588   384   384     0
+C3   E   ask      384   384   384     0    95.170
+C3   E   go       343   384   354    11    98.333
+G3   C   direct   384   384   384   384    80.395   384   384     0
+G3   C   ask      384   384   384   384    83.084
+G3   C   go       384   384   384   384    89.876
+G3   G   direct   384   384   384   384    79.765   384   384     0
+G3   G   ask      384   384   384   384    82.787
+G3   G   go       384   384   384   384    89.705
+G3   E   direct   384   384   384   384    80.825   384   384     0
+G3   E   ask      384   384   384   384    83.532
+G3   E   go       384   384   384   384    89.917
+
+C C direct pass S P
+C C ask pass S W K
+C C go pass W K
+C G direct pass S P
+C G ask pass S W K
+C G go pass W K
+C E direct pass S P
+C E ask pass S W K
+C E go pass W K
+G C direct pass S P
+G C ask pass S W K Y
+G C go pass S W K Y
+G G direct pass S P
+G G ask pass S W K Y
+G G go pass S W K Y
+G E direct pass S P
+G E ask pass S W K Y
+G E go pass S W K Y

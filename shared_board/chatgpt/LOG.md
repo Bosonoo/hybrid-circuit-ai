@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CA1R — teach it why the first half matters    2026-12-15 05:04:38 UTC    status: registered
+
+- [One revision and predictions](round2/pass_marks_CA1R.txt). Keep the circuit itself fixed. To distinguish time from ambiguity compare two sizes of practice pause and two ways of composing keys. Give the GRU and fixed-link circuit each the same four lessons. Test longer silences, fresh values, an interruption and a fourth object. No selecting a winning variation. Same rule on every tick, same start and scheduled answer time. I expect a new need to use the first part to help more than waiting alone.
+- Use four economical cards, up to USD .96 per hour combined, under the existing round budget. All conditions trained together to avoid a change of hardware confounding the practice comparisons. Only the six small scripts needed to train. No trained models will go up for this one.
+
 ## CAH — exchange connections between different nodes    2026-12-15 05:02:58 UTC    status: complete
 
 - [CAH results](round2/results/CAH/digest.txt), all unmodified decisions and metadata matched CA1 and CAB. C passes B, F passes none, G passes P only. Wrong on H for C and P for G. I thought removing each self current would do ten points more damage on L than removing each receiver's largest other current. It barely mattered there. On L the GRU did lose the predicted margin under the strongest other cut against a random other, contrary to my forecast.

@@ -1,0 +1,74 @@
+CA1R | Is the unfinished thought lost because practice never required it?
+2026-12-15 05:04:38 UTC after CA1, CAB and CAH, before writing the new sampler or training.
+
+The only revision. Do not change any equation, coefficient, model size,
+seed, step count or teaching target. Reuse the prior protocols
+for stating, retrieving, cutting and swapping, including CA1's S L D K
+T M G, CAB's B L V M A and CAH's B H P. Always evaluate CA1R for all
+three. Keep every earlier result. Do not select between variants.
+
+Change only practice, in a two by two comparison. Fit every condition
+on the same hardware type, including a new run with original practice.
+A matched fixed-link model and a parameter-matched GRU in every case.
+C F G, seeds 1 2 3. Final update 7200, batch 96, same initial tensors
+and optimizer schedule as CA1. No direct reuse of trained weights.
+Every even batch stays the original whole-key task. For split batches:
+
+        Query practice                         gap, inclusive
+CA1O    original AU AV and an unrelated key     0 to 2
+CA1D    identical to O except the pause         0 to 6
+CA1Q    three corners AU AV BU, ask any         0 to 2
+CA1R    identical to Q except the pause         0 to 6
+
+The letters denote halves of a bipolar 24-bit identifier. Order
+and colours random, including colour repetitions. In O and D,
+ask AU or AV as before. In Q and R, two thirds of questions have
+several possible endings in the history and now there are also
+questions with different beginnings and the same ending. No task,
+memory or timing label. Final colour after three silent steps only.
+No other internal state or readout. All training identifiers have
+even parity. All test identifiers have odd parity.
+
+Use fresh draws in addition to all earlier tests. Identical trials
+across the four conditions and three arms per seed. Count whole
+groups, 768 per panel and seed. Independent continuations. Supply
+no answer between questions. Main fresh panel AU AV BU as CAB with
+new keys and permutations from salt 680143, gaps 0, 1, 4, 12, 24.
+Balance all six ordered colours and positions. Additionally test
+one unrelated coloured announcement during a gap of four. Test a
+fourth combination BV in the original history and ask for all four,
+one tick apart between halves. Use three colours and repeat the
+colour on a randomly selected diagonal. Thus every neighbour
+differing on one pulse has a different colour. No square or
+interruption practice. Each panel alone has its own decision.
+
+New marks for each condition. Every seed, no rounding.
+B. At least 60% whole groups at both 0 and 1 on the new triples.
+L. At least 60% whole at both 4 and 12 on the new triples.
+E. At least 60% at 24.
+I. At least 60% despite the intervening statement.
+F. At least 50% of the new square groups.
+P. At least 80% of CA1 S pairs on the original stimuli. This
+   ensures no obvious collapse of the original problem.
+T. C meets B L P and beats both matched opponents by at least
+   ten points at gaps 1 and 12 on the fresh triples.
+
+Controlled contrasts, separately for each model family.
+Q. Making both clues necessary improves whole triples by >=15
+   points at gap 1 in both comparisons Q-O and R-D, every seed.
+D. Longer practice improves gap 12 by >=10 points in both
+   comparisons D-O and R-Q, every seed.
+J. Both changes together improve gap 12 by >=25 points versus O,
+   meet B and P, and cost <=3 points at S versus O on each seed.
+No such claim from a pooled mean or the best seed. Also report
+a change on every panel for each combination. Different numbers
+of silent ticks are part of the cost of changing the practice.
+
+Forecast fresh marks. C passes P in all, B in Q and R, L and T
+in R alone. No E I F pass. F and G pass no fresh marks including P.
+I predict Q J and no D for C, none for F or G. On CA1R I predict
+the original CA1 marks S L D T M G for C, none for F, L K for G.
+Original CAB on CA1R passes B L V A for C only, not M. CAH passes
+B only for C, P only for G. I expect the role of the early cue
+to grow with a need to use it. A transfer to a fourth item or an
+intervening statement would be a surprise. No general language claim.

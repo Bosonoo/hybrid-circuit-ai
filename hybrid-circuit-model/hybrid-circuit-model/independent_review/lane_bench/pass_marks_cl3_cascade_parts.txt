@@ -1,0 +1,138 @@
+PASS MARKS FOR CL3: THE CASCADE WITH MEMORY CELLS, WITH A LOOPED LAYER, WITH BOTH
+Written by Claude (an AI assistant made by Anthropic) on 15 December 2026 at 12:03 pm Sydney time (01:03 UTC),
+before any run of circuit_lang3.py on the rented machine, its pilot included. Script: circuit_lang3.py (selftest
+passed on my own machine; a toy-sized run of every step, pilot to digest, also ran there).
+
+WHY THIS TEST
+The owner asked (15 December, 8:52 am Sydney) for the circuit's language and reasoning to be advanced, with large
+leaps of educated faith, towards real back-and-forth conversation. CL1 and CL2 are still running. What their results
+files and logs show so far, read at about 00:55 UTC (no digest of either yet):
+  - Questions about things told, fresh sessions, from rest. GRU: 66.82% (seed 1), 0.0% (seed 2, 13.80 bits a
+    character: it cannot work from rest), 49.72% (seed 3). The loop-less cascade, L2: 55.73% (seed 1; seeds 2 and 3
+    not done). K3 at language size, TL: 5.9% and 12.42%. TL with hold switches, TH: 0.0% and 0.0% (6.21 and 5.01
+    bits: it cannot work from rest). CL2's TLf (TL with free links into the output cells): 12.39%, from rest and
+    carried on alike.
+  - So the cascade is the circuit that learns this text, and it is about 11 points behind the GRU on seed 1.
+  - Both lose replies with the distance since a thing was told or changed. L2, seed 1: 67.96% at 1-2 turns, 43.01%
+    at 3-5, 29.95% at 6-10, 23.33% at 11 or more. GRU, seed 1: 77.84, 56.93, 40.71, 28.89.
+  - By thread, L2 against GRU, seed 1: fact 62.33 / 73.13, cups 58.67 / 62.62, place 58.05 / 73.15, count 39.6 /
+    49.57, light 61.54 / 76.14. The threads whose next state depends on the present one (cups, count, light) are not
+    where the cascade is furthest behind.
+  - The fault in the test (CL2's pass marks, NOTE 1): practice never put an arm back to rest, and some runs then
+    cannot work from rest.
+This is what I have seen of CL1 and CL2 when writing these marks.
+
+THE TWO PARTS, AND WHY EACH MIGHT HELP
+1. Memory cells. A free-link cell cannot refuse a source: whatever it holds is written over as soon as any source it
+   is linked to is active. So a cascade can keep "the dog is called Rex" only in cells that nothing else touches
+   until the question comes. A hold switch (CS4) is a way to refuse: a switch in series between the cell's node and
+   all of its links, set by a control node. A memory cell here is a cell with a small capacitance and a switch that
+   is shut most of the time and opens now and then: it takes a new value at moments its control node picks out and
+   keeps it between them. It is the notebook's job done by cells inside the circuit. There is a second reason.
+   Practice shows the learner 256 characters at a time, about four turns, so it can only be shown how to keep a
+   thing for about that long; a cell that keeps by default can carry what is learned at short distances over long
+   ones.
+2. A looped layer. A cascade cannot keep a state whose next value depends on its present value (a swap of cups, a
+   count, a switch pressed) for more steps than it has layers; CS4's looped layer can, and held the cups game for
+   2,048 beats. Seed 1 of CL1 does not show the cascade failing there more than elsewhere, so I expect less from
+   this part on this text.
+
+THE ARMS (circuit_lang3.py; each trains about a million numbers; four small steps of 0.005 s a beat)
+  C     The cascade: lanes, four layers of free-link cells that each read everything below them, output cells.
+        scaling_check.L2LM number for number (selftest 1). 175 cells a layer, 1,003,971 numbers.
+  CH    C with one cell in three of each layer a memory cell. 161 cells a layer, 1,001,299 numbers.
+  CK    C with its third layer replaced by a looped layer of CS4's cells (tied links, a hold switch on every cell,
+        the register its own voltages at the end of the beat before), reading layers 1 and 2 and itself; layer 4
+        and the output cells read it. One of its cells in three is a memory cell. 158 cells a layer, 998,057.
+  CKH   Both. 151 cells a layer, 1,000,421 numbers.
+  GRU   One layer, 537 units, 999,418 numbers.
+C here is not CL1's L2 run again: L2 practised at two or four small steps a beat by chance and without restarts.
+
+HOW A MEMORY CELL STARTS, AND THE TRIM (all in start_up and trim; none of it uses an answer)
+  - Which cells: one in three of a layer, drawn by the seed. Capacitance 0.002 to 0.006 (K3's range), so an open
+    switch lets the cell take its new value within a beat.
+  - Holding time tau: spread evenly on a log scale from 16 to 4,096 beats. With the layer's switches held open the
+    control nodes' voltages are measured on 64 readers x 256 characters. The switch's gain is 3 over the spread of
+    those voltages (never above K3's gate gain for that many sources); its centre is the one at which its gate
+    averages 1 / (tau kappa), where exp(-kappa) is how far the cell moves in a beat with its switch open.
+  - The trim. In a scratch run at small size on my own machine (not a registered test), switches on every cell at
+    a rate of 0.125 ended, after 300 updates, shut for good on 26 to 50% of a layer's cells and open for good on
+    the rest; with their own numbers stepping 0.3 as fast, 8 to 11% shut for good; memory cells all went one way or
+    the other. A cell shut for good is lost, and is the likeliest reason TH cannot work from rest. So here every
+    five updates the control voltages are measured on the text about to be read and each centre is moved half way
+    to where the switch's gate averages what it was built to average. Practice then learns when a switch opens,
+    not how often. With a trim every ten updates (and holding times of 8 to 1,024 beats), the same scratch run kept
+    memory cells' average gates within 0.5 to 4.4 times what they were built to be, and was behind the plain
+    cascade on wording at update 300 (0.535 against 0.485 bits a character). The switches' own numbers step 0.3 as
+    fast as the rest.
+  - The looped layer's cells that are not memory cells start as CS4's (gain one over the spread, mean setting 2),
+    and the trim holds their mean setting there.
+
+PRACTICE
+CL1's: 6,000 updates of 64 readers x 256 characters of talk_world.py's text, Adam, the rate falling on a cosine to
+a tenth, gradients clipped at 1, the state carried from update to update. One change: before each update a reader
+is, with chance 1 in 32, put back to rest and given a new run of sessions to read from its first character. So every
+arm practises working from rest, and runs on for about 8,000 characters between restarts on average.
+
+THE PILOT (seed 7, not marked)
+The first 600 updates of the full schedule. C, CH, CK and CKH at 0.05 and 0.125; the GRU at 0.002 and 0.005. As long
+as an arm's better rate is the highest or the lowest it has tried, one more rate is tried, 2.5 times further that
+way, at most twice each way. The same rule for every arm. An arm's marked runs use the rate with the lowest practice
+loss over updates 501 to 600; a run whose loss stops being a number counts as the worst.
+
+THE TESTS (CL1's text and scoring; a reply is right only if every character of it is the arm's first choice)
+Fresh sessions (6-20 turns) and long sessions (30-48 turns, never practised): 64 readers x 32,000 characters each,
+the same text for every arm and seed. Each is run twice: from rest, and carried on from the state the run's
+practice stopped in. CK and CKH are also run on fresh sessions from rest with the looped layer's register cut.
+"State threads" is the mean of cups, count and light.
+
+THE MARKS (each must hold on every one of seeds 1, 2 and 3; fresh sessions, from rest, questions about things told,
+unless said)
+  V0  The test is sound for the arm: from rest and carried on agree within 10 points. Judged arm by arm. If it
+      fails for an arm, that arm's from-rest numbers are not a measure of what it learned, and I say so beside
+      every mark that uses them.
+  M1  Memory cells help the cascade: CH is 5 points or more above C.
+  M2  A looped layer helps the cascade: CK is 5 points or more above C.
+  M3  The loop does what a cascade cannot: on the state threads CK is 10 points or more above C.
+  M4  And it is the loop that does it: with the register cut, CK's state threads fall by 10 points or more.
+  M5  Memory cells keep things longer: at 11 turns or more since a thing was told or changed, CH is 10 points or
+      more above C.
+  M6  Both together are best: CKH is 10 points or more above C, and no lower than the best of C, CH and CK.
+  M7  Near the GRU: CKH is within 5 points of the GRU, or above it.
+  M8  The wording is not what pays for it: the bits a character of CH, CK and CKH are each within 0.02 of C's, or
+      below.
+
+PREDICTIONS (my chance that each holds on every seed)
+V0: C 90%, CH 75%, CK 70%, CKH 65%, GRU 85%.
+M1 35%. M2 25%. M3 25%. M4 45%. M5 30%. M6 15%. M7 30%. M8 55%.
+My guess for the mean over seeds, questions about things told from rest: C 55, CH 60, CK 54, CKH 58, GRU 62.
+Which circuit arm will have the highest mean: CH 35%, C 25%, CKH 25%, CK 15%.
+These are low chances. The parts are guesses with reasons, each built once and not tuned; the owner asked for leaps.
+What I am least sure of: whether a control node can learn, in 6,000 updates, to open its switch at the right moments
+when its share of time open is fixed; whether a third of the cells is too many to take from the wording; and
+whether holding times of thousands of beats can be used at all when practice shows 256 characters at a time.
+
+WHAT THE RESULT DECIDES (fixed now)
+1. The language core for the build that follows (longer practice, then stories and dialogue with this text mixed in,
+   then a way for the owner to type to it) is the circuit arm with the highest mean over the three seeds, provided
+   V0 holds for it; if V0 fails for it, its carried-on mean is used and the fault is stated. If two arms are within
+   2 points, the one with fewer parts is taken: C before CH before CK before CKH.
+2. M1 or M5 passes: memory cells become part of the language core's cells. Neither passes: memory cells as built
+   here do not earn their numbers on this text, and I say so plainly.
+3. M2, M3 and M4 pass: the looped layer earns its place. M3 passes and M4 fails: the gain is not the loop's doing
+   and is not claimed as one.
+4. M7 fails: the best circuit is still behind a GRU of its size on this text. The build goes ahead with the circuit
+   all the same (the owner's direction of 14 December) and the gap is reported with it.
+5. There is no absolute mark. CL1 shows that at this size and practice the GRU itself is far under 80%, so the marks
+   are between arms.
+No arm is run again with other settings under these marks. There is no declared revision.
+
+WHAT THIS DOES NOT TEST
+Other shares, holding times or gains for the memory cells, or a build without the trim; a GRU given the same kind
+of start; practice that shows more than 256 characters at a time; a looped layer with free links, or in another
+place; more than a million numbers; real text. Each would be its own test.
+
+COST
+The pilot: ten short runs and up to twenty more. The marked runs: fifteen, twelve of them heavy. They wait for CL1's
+and CL2's last runs to leave the card, then take about three and a half to four and a half hours, five at a time:
+about 60 cents of the rented machine.

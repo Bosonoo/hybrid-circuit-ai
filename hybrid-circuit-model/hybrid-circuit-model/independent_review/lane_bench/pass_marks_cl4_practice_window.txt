@@ -80,3 +80,16 @@ if this script's fails, this test is not run. CL3's second group comes after thi
 test decides how the build practises and the second group's arms are the ones I expect least from (CL3's marks).
 CL3's marked runs of C and CH were going at 0.62 and 0.68 s an update with two of them and a GRU on the card. At that
 pace this test is about 38,400 updates, some four hours, about 55 US cents at USD 0.138 an hour.
+
+NOTE 1 (1:26 pm Sydney time, 02:26 UTC, 15 December; no run of this test has started): THREE AT A TIME, AND WHAT COMES AFTER
+Two things change in ORDER AND COST above. No mark, arm, rate or test changes.
+1. The pilots and the marked runs are queued three at a time with both arms in one queue (pilot --arm C,CH and
+   all --arm C,CH), not two at a time arm by arm. CL3's first group shows why: read at 02:19:34 UTC, three cascade
+   runs were sharing the card at 0.670, 0.742 and 0.777 s an update, about 4.1 updates a second in all, against
+   about 3.1 with two (0.618 and 0.679 at 02:05:31 UTC). The scan's memory does not grow with the length of the
+   stretch for the same number of characters (layered.parallel_scan's own backward), so three long-stretch runs
+   should fit on the card as three short ones do. At 4.1 updates a second this test is about two hours forty.
+2. The script on the machine was stopped while it was still waiting (it had run nothing) and started again in a
+   new form. After this test it runs CL5, if CL5's script and pass marks are in the folder by then, and only then
+   CL3's second group. CL5 is the owner's idea of 12:57 pm Sydney today: clumps that keep nothing of their own,
+   among them an ordinary transformer, placed inside the cascade and trained with it. Its marks are its own file.

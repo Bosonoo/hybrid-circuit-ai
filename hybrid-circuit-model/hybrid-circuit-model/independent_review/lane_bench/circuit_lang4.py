@@ -19,8 +19,8 @@ Two arms are run: C, the cascade, and CH, the cascade with memory cells (pass ma
 usage (from lane_bench/):
   python -I -B -u circuit_lang4.py check
   python -I -B -u circuit_lang4.py run --arm C --seed 1 --lr 0.125 [--tag pilot --stop 600] [--fast]
-  python -I -B -u circuit_lang4.py pilot --arm C [--jobs 2]     two short runs, then the rate the marked runs use
-  python -I -B -u circuit_lang4.py all --arm C [--jobs 2]       the three marked runs, then the arm's digest
+  python -I -B -u circuit_lang4.py pilot --arm C,CH [--jobs 3]  two short runs an arm, then the rates the marked runs use
+  python -I -B -u circuit_lang4.py all --arm C,CH [--jobs 3]    three marked runs an arm in one queue, then the digests
   python -I -B -u circuit_lang4.py digest --arm C
   python -I -B -u circuit_lang4.py cross                        C against CH on each stretch, and the marks between them
 """
@@ -141,23 +141,26 @@ def launch(specs, jobs):
     print(f"{time.strftime('%H:%M:%S')} all ended; {bad} with a non-zero return code", flush=True)
 
 
-def pilot(name, jobs):
-    """The arm on the long stretch at the rate CL3 chose for it and at that rate over STEP. The marked runs use the
-    one with the lower practice loss over updates 501 to 600 (a run whose loss stops being a number counts as the
-    worst)."""
+def pilot(names, jobs):
+    """Each arm on the long stretch at the rate CL3 chose for it and at that rate over STEP, all in one queue. An
+    arm's marked runs use the one with the lower practice loss over updates 501 to 600 (a run whose loss stops being
+    a number counts as the worst)."""
     OUT.mkdir(parents=True, exist_ok=True)
-    base = cl3_rate(name)
-    have = {lr for lr, *_ in pilot_rows(name)}
-    launch([(name, PILOT_SEED, lr, "pilot", PILOT_STOP) for lr in (base, round(base / STEP, 6)) if lr not in have], jobs)
-    rows = pilot_rows(name)
-    for row in rows:
-        print("  %s lr %g: %.4f bits (%d updates, %.0f s)" % ((name,) + row), flush=True)
-    pick = min((bits, lr) for lr, bits, *_ in rows)[1]
+    specs = []
+    for name in names:
+        base = cl3_rate(name)
+        have = {lr for lr, *_ in pilot_rows(name)}
+        specs += [(name, PILOT_SEED, lr, "pilot", PILOT_STOP) for lr in (base, round(base / STEP, 6)) if lr not in have]
+    launch(specs, jobs)
     rates = OUT / "rates.json"
     got = json.loads(rates.read_text()) if rates.exists() else {}
-    got[name] = pick
+    for name in names:
+        rows = pilot_rows(name)
+        for row in rows:
+            print("  %s lr %g: %.4f bits (%d updates, %.0f s)" % ((name,) + row), flush=True)
+        got[name] = min((bits, lr) for lr, bits, *_ in rows)[1]
+        print(f"rate for the marked runs of {name} on the long stretch: {got[name]}", flush=True)
     rates.write_text(json.dumps(got))
-    print(f"rate for the marked runs of {name} on the long stretch: {pick}", flush=True)
 
 
 # ------------------------------------------------------------------------------------ digest
@@ -339,7 +342,7 @@ def check(dev):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["check", "run", "pilot", "all", "digest", "cross"])
-    ap.add_argument("--arm", choices=c3.ARMS, default="C")
+    ap.add_argument("--arm", default="C", help="one arm; pilot and all also take several, for example C,CH")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--lr", type=float, default=None)
     ap.add_argument("--tag", default="")
@@ -348,6 +351,9 @@ def main():
     ap.add_argument("--fast", action="store_true")
     ap.add_argument("--jobs", type=int, default=3)
     a = ap.parse_args()
+    arms = tuple(a.arm.split(","))
+    assert set(arms) <= set(c3.ARMS), f"arms are {c3.ARMS}"
+    assert len(arms) == 1 or a.cmd in ("pilot", "all"), "only pilot and all take several arms"
     dev = "cuda" if torch.cuda.is_available() and not a.cpu else "cpu"
     if dev == "cuda":
         torch.backends.cuda.matmul.allow_tf32 = True
@@ -359,11 +365,16 @@ def main():
     elif a.cmd == "run":
         run(a.arm, a.seed, dev, a.lr, a.tag, a.stop)
     elif a.cmd == "pilot":
-        pilot(a.arm, a.jobs)
+        pilot(arms, a.jobs)
     elif a.cmd == "all":
-        pick = json.loads((OUT / "rates.json").read_text())[a.arm]
-        launch([(a.arm, s, pick, "", None) for s in SEEDS if not (OUT / f"{a.arm}_s{s}.json").exists()], a.jobs)
-        digest(a.arm)
+        pick = json.loads((OUT / "rates.json").read_text())
+        assert set(arms) <= set(pick), "the pilot has not chosen a rate for every arm asked for"
+        launch([(arm, s, pick[arm], "", None) for s in SEEDS for arm in arms
+                if not (OUT / f"{arm}_s{s}.json").exists()], a.jobs)
+        for arm in arms:
+            digest(arm)
+        if len(arms) > 1:
+            cross(arms[:2])
     elif a.cmd == "cross":
         cross()
     else:

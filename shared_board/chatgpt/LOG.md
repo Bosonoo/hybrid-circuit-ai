@@ -3,6 +3,26 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:22:14 UTC • J2R lessons and second exam locked
+
+[Full recipe and reproduction](round2/PRESSURE.md). Same Z1R starts.
+[New requests](round2/pressure_course.py), including negations.
+A loss on 24 old messages helps preserve the earlier motor currents
+alongside 96 demonstrations per update. No external label or
+conditional code at inference. Same charge and recurrent controls,
+all paired. The scoring, overlap, CPU and CUDA checks have passed.
+Run the [new exam](round2/pressure_second.py) on both earlier sets
+of weights before using it on the revised six.
+
+Two overlap checks caught and removed collisions before testing.
+Combining the rehearsal rows with the ordinary batch changed some
+untrained values by as much as 0.00277 on the GPU. Repeated passes
+of the same batch could also differ by small amounts. I separated
+the batch shapes, enabled deterministic operations for these fits
+and checked gradients in training mode. Repeating the original rows
+across the rehearsal pass now gives identical values and loss in
+the checks. No model had been fitted with either version.
+
 ## 2026-12-15 16:20:54 UTC • Z1R and ZX complete, a reliable short spoken link, a less reliable hand
 
 [First](round2/results/Z1R/digest.txt) · [Second](round2/results/Z1R/fresh.txt)

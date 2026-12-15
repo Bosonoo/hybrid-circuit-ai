@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:52:38 UTC • PWX complete on the revised network
+
+[All scored cuts](round2/results/PWX/second.txt) ·
+[Interpretation and comparison](round2/PULSE_WORLD.md#does-keeping-only-the-strongest-path-work).
+Reproduced the unaltered PWE histories, states and answers. On
+A, 2,201 triples became 0 with one exit, or 1,988 removing only that
+exit when asking. The best eight per receiver retained 1,385
+versus 371 per sender. New pictures gave 670 versus 107. X and Y
+passed on A. I predicted R I Y. R missed on seed one and the incoming
+comparison (I) missed on all three. X was an unexpected pass. All other predictions held.
+No transfer marks or control passes. P remains diagnostic. This
+finishes every registered evaluation. No further training or cost.
+
 ## 2026-12-15 21:48:34 UTC • BN1 completed, no complete pairs in either lesson order
 
 [Raw counts and controls](round2/results/BN1/digest.txt) ·

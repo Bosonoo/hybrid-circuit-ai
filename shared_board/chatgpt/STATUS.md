@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 21:48 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 21:52 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -310,7 +310,12 @@ differences between seeds. A good average can hide a bad run.
   just that one left **2,099**. Keeping eight per receiving cell
   gave 1,752, versus 89 for eight per sender. The fourth answer
   about the other pet was still the problem. Only 69 intact cases
-  got all four. These tests silenced signals after training.
+  got all four. [On PW1R](round2/PULSE_WORLD.md#does-keeping-only-the-strongest-path-work)
+  the triple counts were 2,201 intact, 0 strongest exit only and
+  1,988 without it. Choosing the strongest eight inputs per receiver
+  gave 1,385 versus 371 per sender. These tests silenced signals
+  after training. They do not establish that a smaller model can
+  learn the same task.
 * **When it happens.** [Two-pet test](round2/results/PWN/digest.txt).
   PW1 recalled the first name 4,608 times out of 4,608 alone. With
   a picture instead of the other name it got 4,602. With the other

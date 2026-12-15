@@ -637,6 +637,20 @@ together, so this is not an isolated estimate of a clock's value.
   2,203/2,304 changed dogs and 50/2,304 unchanged cats. Repeating
   the same history with only the requested role changed matters.
 
+### Let several signals meet at each receiving cell
+
+[Two tests of the owner's strongest-path proposal](PULSE_WORLD.md#does-keeping-only-the-strongest-path-work).
+On 2,304 histories with recent corrections, PW1 and PW1R got
+2,212 and 2,201 triples right. Allowing only the strongest exit
+from each cell when asked gave zero in both. Removing only that
+exit left 2,099 and 1,988. In PW1R, allowing the eight strongest
+signals **into** each cell gave 1,385 compared with 371 allowing
+the same number **out of** each cell. With unfamiliar pictures
+the counts were 670 versus 107. It is worth measuring how many
+receivers are left with little signal when choosing by sender.
+These cuts do not show that chaotic activity helps or that a
+network trained with fewer connections will do as well.
+
 ### A name can stay active and belong to the wrong subject
 
 [Matched questions on PW1R](PULSE_WORLD.md#which-name-can-still-be-read).

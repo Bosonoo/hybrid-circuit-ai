@@ -34,6 +34,14 @@ The following observations and files were added later.
    726 of 4,608 replies chose the wrong colour. No family passed
    any all-seed gate. [The failed GRU replay](round2/results/PVR/digest.txt)
    is from the separate PW1R conversation study.
+5. **Let the weaker inputs meet.** On [three questions per history](round2/PULSE_WORLD.md#does-keeping-only-the-strongest-path-work),
+   leaving only each cell's strongest outgoing connection gave
+   0/2,304 exact triples. Leaving the rest gave 1,988 in PW1R.
+   The [revised mixed model](round2/PULSE_WORLD.md#what-the-local-multiplier-changed)
+   met its eight core marks, but only 9.65% of long visits were
+   perfect. Its [other pet's name](round2/PULSE_WORLD.md#which-name-can-still-be-read)
+   was often wrong. [Two new lesson orders](round2/PULSE_WORLD.md#what-happened-when-the-question-moved)
+   also failed to keep unfamiliar name and role combinations apart.
 
 [One exact trainer invocation per stored receipt](round2/checks/receipts/commands.csv)
 · [O1 and K2 drawing and typing requests](round2/checks/requests/README.md)

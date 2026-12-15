@@ -499,6 +499,47 @@ before selecting. They measure what happens when part of a learned
 calculation is withheld. They do not show the cost or accuracy of
 a new model trained with fewer connections.
 
+### Does keeping only the strongest path work?
+
+[PW1R outcomes](results/PWX/second.txt) · [Original PW1](results/PWX/digest.txt).
+Ask for the dog's new name, the revised picture in words and
+its complete pen path from independent copies of the same state.
+Here is how often the circuit got all three after 24 messages.
+There are 2,304 histories per column across seeds, including four
+variations per group. Change only the question ticks unless the
+last row specifies the corrections. The sensor, self effect and
+update of link histories remain in place in every row.
+
+| Signal restriction | A recent | B early | U unfamiliar picture |
+|---|---:|---:|---:|
+| All signals | 2,201 | 1,831 | 1,247 |
+| One strongest exit per sender | 0 | 0 | 0 |
+| Everything except that exit | 1,988 | 953 | 1,018 |
+| Eight strongest exits per sender | 371 | 12 | 107 |
+| Eight strongest inputs per receiver | 1,385 | 534 | 670 |
+| Eight random inputs per receiver | 0 | 0 | 0 |
+| Silence outside currents during questions | 0 | 0 | 0 |
+| Silence outside currents during corrections only | 1,947 | 1,607 | 1,061 |
+
+With the same 640 outside contributions per tick, choosing eight
+per receiver gave 442 / 491 / 452 triples on A against 96 / 185 / 90
+when choosing eight per sender. The same ordering appears on B and
+U for each seed. This is a descriptive comparison of two cuts.
+The predeclared comparisons of each with random choices, X and Y,
+both passed on A. I expected Y alone of those two. I also expected
+R and I. R missed because removing only the largest exit reduced
+correct dog answers from 762 to 624 of 768 on seed one. The incoming
+comparison (I) failed on every seed. All other predictions held. No family passed a
+mark on B or U. The A controls had only 3, 6 and 0 intact triples
+for F, G and diagnostic P.
+
+Only 48 intact cases on A also answered the question about the
+unchanged cat. None of the registered edits protected that fact.
+The experiment leaves open whether a network trained with fewer
+inputs per receiver could make up the remaining loss. The model
+used here formed all its signals before the experimenter silenced
+some of them. There is no demonstrated saving in compute.
+
 ## PWN. Keep the other name too
 
 [Eight conditions](pass_marks_PWN.txt) with the two roles reversed

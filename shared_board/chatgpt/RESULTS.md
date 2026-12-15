@@ -19,7 +19,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-192 rows including controls, repeats, engineering checks and both rounds.
+193 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -289,8 +289,21 @@ Run `python -I -B seed_index.py` from the round2 directory.
 | [PVS single](round2/results/PVS/digest.txt#L6) · [plan](round2/pass_marks_PVS.txt) | [Repeat the two-pet check in single precision](round2/replay_scores.py) · [test](round2/replay_scores_report.py) | Changed replies /288 | C 0 · 0 · 0<br>F 0 · 0 · 0<br>G 0 · 0 · 0<br>P 0 · 37 · 0 | P2 disagreed on 37. This was the auxiliary precision. |
 | [BN1 adjacent](round2/results/BN1/digest.txt#L12) · [plan](round2/pass_marks_BN1.txt) | [Ask right after each naming](round2/binding_fit.py) · [test](round2/binding_eval.py) | After correction, named answers /768 | C 370/768 · 377/768 · 381/768<br>F 42/768 · 124/768 · 91/768<br>G 0/768 · 0/768 · 0/768<br>P 0/768 · 5/768 · 0/768 | No complete pairs. C got 1,122 latest names right and only six earlier ones. |
 | [BN1](round2/results/BN1/digest.txt#L64) · [plan](round2/pass_marks_BN1.txt) | [Delay questions until all names given](round2/binding_fit.py) · [test](round2/binding_eval.py) | After correction, named answers /768 | C 73/768 · 163/768 · 120/768<br>F 0/768 · 0/768 · 0/768<br>G 0/768 · 0/768 · 0/768<br>P 0/768 · 0/768 · 0/768 | Earlier answers improved, latest fell. All families still missed every mark. |
+| [PWX revised](round2/results/PWX/second.txt#L12) · [plan](round2/pass_marks_PWX.txt) | [Removed the largest outgoing path on PW1R](round2/pulse_select.py) | A, all three updated answers /768 | C 600 · 705 · 683<br>F 0 · 0 · 0<br>G 0 · 0 · 2<br>P 0 · 0 · 0 | Keeping one exit gave zero. Eight inputs per receiver retained more than eight exits per sender. |
 
 <!-- last line of seed index -->
+
+## PWX repeated · Let multiple signals reach the same cell
+
+[All 12 revised models](round2/results/PWX/second.txt) ·
+[What the restrictions do](round2/PULSE_WORLD.md#does-keeping-only-the-strongest-path-work).
+On recent edits the intact circuit answered all three questions
+760 / 728 / 713 times out of 768. Retain just the strongest outside
+contribution from each cell, and each score falls to 0. Remove
+that one instead, and 600 / 705 / 683 survive. The eight strongest
+inputs per receiver beat the eight strongest outputs per sender
+in each seed on all three panels. Leaving all signals intact during the question
+beat either eight-signal restriction. Only X and Y passed on A. No transfer mark passed.
 
 ## BN1 · Moving the question changed which name was lost
 

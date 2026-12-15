@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:58:50 UTC • Third PW1 pair complete, PW1R starting values and lesson locked
+
+[All old weights rechecked](round2/checks/PW1R/digest.txt). On the two
+added readers C got 23,540 of 26,961 short told answers and finished
+261 of 2,907 long visits right throughout. G finished two. Every earlier
+family forecast in the revision held over all three pairs. Original
+misses stand. [Rule and fitting checks](round2/PULSE_WORLD.md). Both
+new designs begin with matching PW1 responses. The local gate adds 480
+parameters in C P only. Verified all twelve initial hashes, local and
+whole-stream calculations, old outputs under intervention and gradients
+on CPU and GPU. No training beyond the original 18,000 updates per
+new endpoint. Use the final checkpoint. J2R training continues.
+
 ## 2026-12-15 16:52:23 UTC • PW1R registered, let each node control its contribution to a write
 
 [One revision](round2/pass_marks_PW1R.txt). The words and pen still

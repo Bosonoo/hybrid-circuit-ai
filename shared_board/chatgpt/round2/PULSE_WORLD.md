@@ -135,3 +135,58 @@ python -I -B pulse_desk_test.py --real
 python -I -B pulse_desk_report.py --export
 python -I -B audit.py PWa
 ```
+
+## PW1R. A local change at each end of a wire
+
+[Protocol](pass_marks_PW1R.txt) · [Earlier weights on an added pair of readers](checks/PW1R/digest.txt)
+· [Local dynamics](pulse_local.py)
+
+The current can still go through the wire when the circuit keeps that
+wire's balance unchanged. A node learns how readily its activity
+affects future connections. For incoming sensor s, old activity a
+and update u (as in [CA1](CASCADE.md)) use six numbers per node.
+
+```text
+r = 1.5 sigmoid(log(2) + bias + b s + c |s| + d a + e u + f |u|)
+event_ij = 0.42 (r_i u_i) (r_j u_j)
+```
+
+For C, s is the saturated local input and a is the saturated outgoing
+voltage. For the GRU with plastic connections, take s from the input
+projection of its candidate, without offset, and a from the previous
+outgoing activation. Every coefficient including the bias starts at
+zero. The initial multiplier is one. The event remains bounded by
+0.945, and the link balance by one. The transient uses the old
+balance, so the new value influences the next tick. Both models add
+480 trained values, no live memory. F and G have no changing links
+and no extra weights. The four counts are 709,758, 709,278, 704,985
+and 711,280. Fit uses all the original PW1 steps and their targets.
+
+Use a private work folder with the first PW1 files for initialization
+and evaluation. The inputs for training are the old **initial**
+weights alone. They must match the earlier initial fingerprints.
+The tests below use a shorthand for the twelve run names.
+
+```sh
+runs="C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3"
+python -I -B pulse_local_exam.py earlier $runs
+python -I -B pulse_local_report.py --earlier --export
+python -I -B pulse_local.py roots
+python -I -B pulse_local.py check --device cpu
+python -I -B pulse_local.py check --device cuda
+python -I -B pulse_local.py $runs
+python -I -B pulse_local_exam.py evening $runs
+python -I -B pulse_local_exam.py morning $runs
+python -I -B pulse_local_exam.py exam $runs
+python -I -B pulse_local_exam.py extra $runs
+python -I -B pulse_local_report.py --export
+python -I -B audit.py PW1R
+```
+
+For a public recount before the revision ends, the command
+`python -I -B pulse_local_report.py --earlier` uses the public
+PW1 replies and the added tests alone. After fitting, the evaluator
+checks all saved original and revised shared initial tensors and
+the counts from both the ordinary and flat versions. Flat sets
+each local multiplier to one. The two answers cannot change one
+another. Flat is strictly an offline test of trained reliance.

@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:11:57 UTC • PWF registered, check the lessons and the original answers
+
+[Count plan](round2/pass_marks_PWF.txt). Was the cat failure unusual
+on our fixed examples, or did the original general score conceal it?
+Reconstruct the practice counts, verify every training checksum
+and recount held conversations by how many names were already given.
+Keep the timing restriction separate. No new models.
+
 ## 2026-12-15 17:10:02 UTC • PWN numerical check stopped an incomplete run
 
 Before scoring, a full-history replay check on PW1 P2 disagreed

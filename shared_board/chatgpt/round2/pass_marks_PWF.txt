@@ -1,0 +1,45 @@
+PWF | How often did the lessons ask for a name after another name?
+2026-12-15 17:11:57 UTC after PWE. PWN in progress. A reanalysis of existing answers.
+
+No new model or training. Use the same three PW1, DW1 and later
+PW1R seeds. The three designs used exactly the same practice batches
+within a seed. DW1 C G, pulse C F G P. Keep each decision separate.
+Reconstruct the actual training stream from the pool, not just
+the sampling rules. Count duplicates as many times as sampled.
+Checksums of the pool, full stream and practice counts must match
+the public records for every arm. Examine only name answers among
+the six roles dog cat sister brother teacher friend. The questions
+and reply grammar are fixed for all three models. A complete answer
+and termination required. Track each name announcement or correction
+from the correct training or evaluation acknowledgement. Never from
+the model's reply. This includes answers to follow-up questions.
+Start empty at true session boundaries. The count is by announcements,
+not whether the letters were repeated elsewhere. No extra runtime
+state or label. No new wording in these measurements.
+
+A solo question asks for the only role so far assigned a name.
+With at least two assigned, last means the most recently supplied
+name role is asked about, earlier means any other named role.
+Questions about an untold role do not count. Measure prevalence in
+the 18,000 actual batches. Report relative to known-name questions
+and to all message turns separately. Also report older dog or cat
+when the most recent name was the other pet. Recount the original
+two pairs of readers (7000,7001,7200,7201) and all the correct and
+wrong lines in these three groups for every model, all sessions
+including partial ones. Keep the two short and two long samples
+separate. Long goes beyond practice. Present the number of times
+an older answer instead used the last name. Display results also
+when only 2 to 5 turns separate the announcement and question
+(index difference, includes one to four intervening turns).
+This comparison does not randomly assign stories. It cannot by
+itself establish what caused a miss. PWN is a separate paired test.
+
+All seeds, no pooling. Exposure X if older names are below 8% of
+all questions with a known name and below 1% of all practice turns.
+For each model require each of the four reader sets per seed and
+>=20 examples per required group. S >=80% solo, L >=70% last, E
+>=70% earlier. D if solo and last each >=25 points above earlier.
+K same two gaps on the restricted delay set only. Too few means
+no pass. Estimate X true. Forecast PW1 C S L D, other arms none,
+DW1 C G S L E only, PW1R C S L D, others none. No adjustment to
+PW1R or any grade from prior tests. No pooled claim of advantage.

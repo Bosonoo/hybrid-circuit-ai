@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 19:26 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 20:07 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -390,8 +390,11 @@ robust updates when an introduction changes, and memory of old facts
 after the second night. Earlier [routes](round2/results/Y1R/digest.txt),
 [two clues](round2/results/Z1R/digest.txt) and [clicks](round2/results/J2R/digest.txt)
 highlight the cost of keeping multiple actions ready at once.
-[Typing](round2/pass_marks_K2.txt) is a separate test in a private field.
-No operating-system input is enabled.
+[Typing](round2/results/K2/digest.txt) in a disposable text field
+worked in a separate extension of J2R. The circuit completed
+382 / 364 / 380 of 384 clicks with correct text after a second
+request. The GRU got 4 / 92 / 116. Neither reliably understood
+new ways of requesting an action. No operating-system input is enabled.
 
 The researcher chooses the circuits, memory arrangement, message
 boundaries, pixel sampling, training examples and action demonstrations.

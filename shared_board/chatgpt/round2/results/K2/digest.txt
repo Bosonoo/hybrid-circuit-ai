@@ -1,0 +1,95 @@
+K2 | Every action including extras in the following 160 ticks. 20 ms per tick.
+First two columns /192 per animal. Pairs /192. Subsequent counts /384 histories.
+Early = any earlier tap. First = right first letter. Silent = no tap on last request.
+Doubles = histories with repeats, failures among those, lost repeats, spurious repeats.
+Timing is the median first and last tick from zero on nonempty responses.
+Run mode         edit keep pairs early first silent     doubles              timing
+C1 D            192  192  192    0  384    0  115    0    0    0   3.0  13.0
+C1 W            131  109   87   12  262   55  107   41   41    2   3.0  11.0
+C1 R            192  192  192    0  384    0  384    0    0    0   3.0  13.0
+C1 L            182  178  171    0  384    0  100    5    0   19   3.0  23.0
+C1 M            192  192  192    0  384    0   92    0    0    0   3.0  13.0
+C1 exchange       0  192    0    0  200    0  115   61   43   43   3.0  13.0
+C1 donor        192  192  192    0  384    0  115    0    0    0   3.0  13.0
+C1 empty          0    0    0    0    0  384  115  115  115    0   None  None
+C1 disconnect     0    0    0    0    0  384  115  115  115    0   None  None
+G1 D            190  192  190    0  384    0  115    0    0    2   3.0  13.0
+G1 W            183  154  153    0  356   16  107   13   11    6   3.0  13.0
+G1 R            190  184  182    0  384    0  384   10    0    0   3.0  13.0
+G1 L             34   39    9    0  384    0  100   73    0  157   3.0  37.0
+G1 M            184  188  180    0  384    0   92    3    0    9   3.0  13.0
+G1 exchange       0  192    0    0  200    0  115   61   42   44   3.0  13.0
+G1 donor        190  192  190    0  384    0  115    0    0    2   3.0  13.0
+G1 empty          0    0    0    0    0  384  115  115  115    0   None  None
+G1 disconnect     0    0    0    0    0  384  115  115  115    0   None  None
+C2 D            192  192  192    0  384    0  105    0    0    0   3.0  13.0
+C2 W            108  113  100   36  240  126  112   43   37    0   3.0  13.0
+C2 R            192  192  192    0  384    0  384    0    0    0   3.0  13.0
+C2 L            192  192  192    0  384    0  118    0    0    0   3.0  23.0
+C2 M            192  192  192    0  384    0  132    0    0    0   3.0  13.0
+C2 exchange       0  192    0    0  200    0  105   45   29   29   3.0  13.0
+C2 donor        192  192  192    0  384    0  105    0    0    0   3.0  13.0
+C2 empty          0    0    0    0    0  384  105  105  105    0   None  None
+C2 disconnect     0    0    0    0    0  384  105  105  105    0   None  None
+G2 D            192  192  192    0  384    0  105    0    0    0   3.0  13.0
+G2 W            100   97   90   48  226  149  112   51   46    0   3.0  13.0
+G2 R            192  192  192    0  384    0  384    0    0    0   3.0  13.0
+G2 L            192  192  192    0  384    0  118    0    0    0   3.0  23.0
+G2 M            192  192  192    0  384    0  132    0    0    0   3.0  13.0
+G2 exchange       0  192    0    0  200    0  105   45   29   29   3.0  13.0
+G2 donor        192  192  192    0  384    0  105    0    0    0   3.0  13.0
+G2 empty          0    0    0    0    0  384  105  105  105    0   None  None
+G2 disconnect     0    0    0    0    0  384  105  105  105    0   None  None
+C3 D            192  192  192    0  384    0  133    0    0    0   3.0  13.0
+C3 W            152  134  127   10  307   56  111   30   24    2   3.0  13.0
+C3 R            192  192  192    0  384    0  384    0    0    0   3.0  13.0
+C3 L            191  184  183    0  384    0  100    2    0    7   3.0  23.0
+C3 M            192  192  192    0  384    0  104    0    0    0   3.0  13.0
+C3 exchange       0  192    0    0  200    0  133   67   43   43   3.0  13.0
+C3 donor        192  192  192    0  384    0  133    0    0    0   3.0  13.0
+C3 empty          0    0    0    0    0  384  133  133  133    0   None  None
+C3 disconnect     0    0    0    0    0  384  133  133  133    0   None  None
+G3 D            192  192  192    0  384    0  133    0    0    0   3.0  13.0
+G3 W            112  110  100    0  229  152  111   52   49    0   3.0  13.0
+G3 R            192  192  192    0  384    0  384    0    0    0   3.0  13.0
+G3 L            192  192  192    0  384    0  100    0    0    0   3.0  23.0
+G3 M            192  192  192    0  384    0  104    0    0    0   3.0  13.0
+G3 exchange       0  192    0    0  200    0  133   67   43   43   3.0  13.0
+G3 donor        192  192  192    0  384    0  133    0    0    0   3.0  13.0
+G3 empty          0    0    0    0    0  384  133  133  133    0   None  None
+G3 disconnect     0    0    0    0    0  384  133  133  133    0   None  None
+
+Q no taps in entire ask, chat, click histories. M contact on target, Tk release,
+field exact, prior press, premature tap, later press, later move, whole /384, pairs /192.
+C1  384  384  384  382  382  382    0    0    0   20  382  191    identical replay True
+C1 parameters 5316753, trained 169975, state 142052
+G1  384  384  384    4    4    4    0    0    0  384    4    2    identical replay True
+G1 parameters 5296910, trained 170018, state 141916
+C2  384  384  384  364  366  366    0    0    0   25  364  182    identical replay True
+C2 parameters 5316753, trained 169975, state 142052
+G2  384  384  384   92   92   96    0    0    0  363   92   46    identical replay True
+G2 parameters 5296910, trained 170018, state 141916
+C3  384  384  384  380  384  384    0    0    0    0  380  190    identical replay True
+C3 parameters 5316753, trained 169975, state 142052
+G3  384  384  384  116  132  154    0    0    0  367  116   58    identical replay True
+G3 parameters 5296910, trained 170018, state 141916
+C D       PPP  PASS  RIGHT
+C W       FFF  FAIL  RIGHT
+C L       PPP  PASS  WRONG
+C R       PPP  PASS  WRONG
+C Q       PPP  PASS  WRONG
+C A       PPP  PASS  RIGHT
+C M       PPP  PASS  WRONG
+C I       PPP  PASS  RIGHT
+C local   PPP  PASS  RIGHT
+C smallest lead -34.375. Comparative criterion missed
+G D       PPP  PASS  RIGHT
+G W       FFF  FAIL  RIGHT
+G L       FPP  FAIL  RIGHT
+G R       PPP  PASS  WRONG
+G Q       PPP  PASS  WRONG
+G A       PPP  PASS  RIGHT
+G M       FFF  FAIL  RIGHT
+G I       PPP  PASS  RIGHT
+G local   PPP  PASS  RIGHT
+G smallest lead -84.375. Comparative criterion missed

@@ -218,10 +218,51 @@ restricted to a disposable application. No operating-system input.
   matched quiet test. The isolated Tk exam requires the right
   field, a release, the exact contents and no unrelated action.
   [Fixtures](tap_fixture.py) use artificial successes and failures.
-* All six [training receipts](checks/receipts/training.csv) were
-  verified by 20:02 UTC. Evaluating the six endpoints locally.
-  No graded result at this checkpoint. This separate test cannot
-  raise the B1 grade.
+
+### What the finished keyboard test shows
+
+[Graded files](results/K2/digest.txt) · [six training receipts](checks/receipts/training.csv).
+New names on every test. A pair asks first for one pet, then the
+other in an **alternate continuation** of the same facts. The
+two answers must both be right, including the correction, capitals,
+timing window and all extra keys. Every trial counts.
+
+| Check | C seeds 1 / 2 / 3 | G seeds 1 / 2 / 3 |
+|---|---|---|
+| Ordinary pairs /192 | 192 / 192 / 192 | 190 / 192 / 192 |
+| Repeated letters, pairs /192 | 192 / 192 / 192 | 182 / 192 / 192 |
+| Longer names, pairs /192 | 171 / 192 / 183 | 9 / 192 / 192 |
+| New wording, pairs /192 | 87 / 100 / 127 | 153 / 90 / 100 |
+| Complete click, release and text /384 | 382 / 364 / 380 | 4 / 92 / 116 |
+| Both click and text trials /192 | 191 / 182 / 190 | 2 / 46 / 58 |
+| Quiet on speak, chat, click /1,152 | 1,152 / 1,152 / 1,152 | 1,152 / 1,152 / 1,152 |
+
+The voice and hand replay stayed identical to J2R on the checked
+histories. Changing just the word matrices changed which corrected
+name was typed. C spelled the donor name on all 576 such requests.
+Erasing those matrices, or disconnecting the current between
+adjacent positions, made every ordinary typing request silent on
+both families. That tests dependence on the word and the local
+connections. It does not establish that a particular direction of
+travel emerged, or an advantage over a GRU.
+
+**The new phrasing still failed on every seed.** It changes the
+statements, correction and action together. In C, 12 / 36 / 10
+of 384 histories already contained an early tap, and 55 / 126 / 56
+had no tap at all on the last request. These groups may overlap.
+On the click test, G emitted correct strings in 180 / 192 / 192
+pairs but often failed the click itself. C typed both correctly
+in all 192 pairs per seed before applying the field and click
+requirements. The user gave two requests in this test. The circuit
+did not have to decide to click before typing. No system keyboard,
+no desktop permission and no change to the B1 grade.
+
+I wrongly predicted failure on long names and the field test
+for C and on repeated letters and silence for both. The registered
+advantage over G also missed. Both families passed the memory,
+local connection and earlier-state tests. C adds 169,975 trainable
+parameters to the frozen parent, G 170,018. The full models have
+5,316,753 and 5,296,910 parameters respectively.
 
 With the matching private inputs, run in this folder. Set the
 same benchmark root as in [the build instructions](README.md).

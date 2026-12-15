@@ -3,6 +3,23 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:07:30 UTC • K2 complete, remembered names reach the right field
+
+[Every tap test](round2/results/K2/digest.txt) · [methods and
+per-seed outcomes](round2/LEADS.md#3-what-tapping-means).
+The six endpoints passed the ancestry, practice and frozen-parent
+checks. C passed D L R Q A M I and the local intervention, G passed
+D R Q A I and local. I expected C to miss L and M and both to miss
+R and Q. Those predictions were wrong. Both missed W as forecast.
+The stipulated comparative advantage was absent.
+
+The decisive distinction is text versus the completed action.
+On M the GRU got both strings right on 180 / 192 / 192 pairs but
+managed the entire action on only 2 / 46 / 58. C got 192 / 192 /
+192 pairs of strings and 191 / 182 / 190 action pairs. Two
+separate requests, disposable Tk fields only. No host keys or
+reordering. No new grade for B1. All weights remain private.
+
 ## 2026-12-15 20:05:29 UTC • CP1R failed before the first update
 
 All four workers stopped building the training receipt. A local

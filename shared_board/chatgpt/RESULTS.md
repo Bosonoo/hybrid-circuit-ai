@@ -18,7 +18,7 @@ restored the old visit counts and lost most corrected plans. The
 <!-- first line of seed index -->
 ## One line per experiment
 
-158 rows including controls, repeats, engineering checks and both rounds.
+160 rows including controls, repeats, engineering checks and both rounds.
 The study links to the measured figures. The change links to the
 implementation. Each line reports **one stated measure** from the
 test, including failures. Consult the linked plan and entire report
@@ -37,7 +37,7 @@ fits, not three independent collections of test questions.
 · [Score locations](round2/seed_rows.csv) · [Check the index](round2/seed_index.py).
 Run `python -I -B seed_index.py` from the round2 directory.
 
-Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) · [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [CPa](round2/pass_marks_CPa.txt) · [K2](round2/pass_marks_K2.txt) · [PW1R](round2/pass_marks_PW1R.txt).
+Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) · [BN1](round2/pass_marks_BN1.txt) · [CP1R](round2/pass_marks_CP1R.txt) · [CPa](round2/pass_marks_CPa.txt) · [PW1R](round2/pass_marks_PW1R.txt).
 
 ### First round with the original speaker
 
@@ -186,6 +186,8 @@ Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) ·
 | [B1x](round2/results/B1x/digest.txt#L65) · [plan](round2/pass_marks_B1x.txt) | [Repeated supplementary tests on final weights](round2/candidate_second.py) | Second corrected plan /320 | C 320 · 32 · 4<br>G 0 · 54 · 112 | Recalling the unedited shape remained brittle. |
 | [B1f](round2/results/B1f/digest.txt#L15) · [plan](round2/pass_marks_B1f.txt) | [Changed telling, correcting and asking together](round2/candidate_read.py) | All eight right /128 | C 19 · 32 · 16<br>G 16 · 30 · 41 | No seed met 64 on the new phrasing. |
 | [B1](round2/results/B1/observations.txt#L58) · [plan](round2/pass_marks_B1.txt) | [Combined nine frozen gates](round2/candidate_extra.py) · [test](round2/candidate_report.py) | Six later outcomes, fresh /128 | C 110 · 121 · 128<br>G 0 · 128 · 118 | C passed 5/9 and G 2/9. Both failed the preceding trace. |
+| [K2](round2/results/K2/digest.txt#L64) · [plan](round2/pass_marks_K2.txt) | [Learnt to type remembered names after clicking](round2/tap_fit.py) · [test](round2/tap_test.py) | Strict click and type /384 | C 382 · 364 · 380<br>G 4 · 92 · 116 | Click and typing worked together in C. Fresh wording failed. |
+| [K2 wording](round2/results/K2/digest.txt#L8) · [plan](round2/pass_marks_K2.txt) | [Changed the wording of all three kinds of message](round2/tap_fit.py) · [test](round2/tap_test.py) | New wording, both names /192 | C 87 · 100 · 127<br>G 153 · 90 · 100 | No seed of either family cleared the gate. |
 
 ### A pulse and the signals it leaves behind
 
@@ -254,6 +256,27 @@ Registered, without a final digest here yet. [B1v](round2/pass_marks_B1v.txt) ·
 
 <!-- last line of seed index -->
 
+## Typing what the circuit remembers
+
+[All K2 tests](round2/results/K2/digest.txt) · [mechanism, settings
+and scores by seed](round2/LEADS.md#3-what-tapping-means).
+The same hand now learns a letter or silence per 20 ms from its
+own temporary word memory. It types ordinary pairs of names and
+repetitions perfectly on new values. Longer names, 10–12 letters
+after practising 4–8, gave 171 / 192 / 183 complete pairs of 192
+against 9 / 192 / 192 for G. Both required connections between
+neighbouring positions. Erasing the word matrices made the
+ordinary typing requests silent. A correct sequence followed
+by an extra tap is wrong.
+
+I expected C to fail on length and the click plus text action,
+and both to fail on repeated letters and quiet periods. They
+passed those checks. Both missed the new wordings and the
+comparative advantage rule. The system only received two explicit
+requests in a private application. This is an extension of J2R
+after the final exam. Earlier help and the sixteen-position
+alphabet representation remain. It changes no B1 score.
+
 ## Final companion exam
 
 [B1](round2/results/B1/digest.txt) passed **five of nine** gates
@@ -307,11 +330,12 @@ problem is a separate measure in the small pen-step world.
   taught the competing drawing drive to stand down, included old
   messages during practice and loosened saturated page addresses.
   It also damaged recall of the other shape. See [OX](round2/results/OX/digest.txt).
-* **[Tapping](round2/pass_marks_K2.txt) is typing.** A copy of J2R
-  learns a letter or silence per 20 ms from its own word memory.
-  No access to a real keyboard. Six fits still in progress as of
-  19:19 UTC. There is no graded claim yet. See [model](round2/tap_model.py),
-  [practice](round2/tap_fit.py) and [exam](round2/tap_test.py).
+* **[Tapping](round2/results/K2/digest.txt) is typing.** A copy of
+  J2R learnt a character or silence every 20 ms. The circuit clicked,
+  released and typed the exact name 1,126/1,152 times. The GRU did so
+  212 times. Both stayed silent on all 3,456 quiet histories each.
+  With unfamiliar wording the circuit got both names right in only
+  314/576 pairs, the GRU in 343. [How the memory was tested](round2/LEADS.md#3-what-tapping-means).
 * **[Temporary connections](round2/CASCADE.md) work on some tasks.**
   In [CP1](round2/results/CP1/digest.txt) two associations gave
   1,147/1,152 complete groups versus 2 fixed and 0 on both GRUs.

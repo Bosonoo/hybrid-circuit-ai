@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:10:02 UTC • PWN numerical check stopped an incomplete run
+
+Before scoring, a full-history replay check on PW1 P2 disagreed
+with the staged single-precision calculation on 12 of 272,400
+logits in one batch. Largest absolute difference among those
+was about 0.00207. No grade from this run. Keep all models, names,
+timings, wordings and pass marks. Rerun every case in double
+precision including the independent replay, with a tighter check
+on logits and exact tokens. Save separately. Also compare every
+recorded reply to the matching single-precision calculation and
+report any discrepancies. This is a measurement check, no refit.
+
 ## 2026-12-15 17:06:41 UTC • PWN registered, follow the first name through the next two turns
 
 [Choices and forecasts](round2/pass_marks_PWN.txt). Ask before

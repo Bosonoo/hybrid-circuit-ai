@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## R1R — write its own reply through the same plastic connections    2026-12-15 03:10:46 UTC   status: only revision registered
+
+- [Design and marks](round2/pass_marks_R1R.txt). Test whether the model can keep a choice across interruptions by writing its own spoken words into the same connections it uses for other facts. R1's direct reply-to-voltage path is absent. Same number of stored values and the same learned language and hand. No extra labels for source, address, choice, confidence or memory. Compare an otherwise identical model with no such access to its own reply.
+- Start all six Q1R models in each condition. Original and fresh samples required and extra checks after interruptions. Practice wording locked before creating new held wording. No change to the B1 candidate or R1 marks. No score-based selection.
+
 ## R1 — I remember what I said, until the interruptions    2026-12-15 03:08:55 UTC   status: complete
 
 - [Reproduced digest](round2/results/R1/digest.txt) · [plain account](RESULTS.md). All twelve final files, no selection. C passes D A R, misses Q W L. G passes Q R, misses D A W L. Controls pass I R, G control also Q. My wrong forecasts were R for all four, Q for both C versions, D A on the connected G. No comparative pass. G1 could give every own answer yet reached only 7/768 on D. C1 and C3 made unintended pen contact on 46 and 64 final D moves.

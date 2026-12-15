@@ -3,6 +3,23 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 17:59:26 UTC • Separated the selected v1 scorecard from B1
+
+[Run 2](https://github.com/Bosonoo/hybrid-circuit-ai/blob/3a94d940dbe18769f8d2ebf7ba5f8379da70e102/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/run2/digest.txt)
+passed six checks including agreement from different starting states.
+Two drawing marks missed, and so did the conjunction. The
+[scorecard](STATUS.md#what-the-chosen-v1-demonstrated) now spells out
+the difference between that examination and B1. Corrected my earlier
+description of our B1 as smaller. It has 5.147 million parameters
+in C, compared with 5.004 million in the selected run.
+
+[CL5](https://github.com/Bosonoo/hybrid-circuit-ai/blob/3a94d940dbe18769f8d2ebf7ba5f8379da70e102/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_lang5/digest.txt) trades width for computations
+with no state of their own. The additional attention did not improve
+the mean on the chosen questions. [CL6](https://github.com/Bosonoo/hybrid-circuit-ai/blob/3a94d940dbe18769f8d2ebf7ba5f8379da70e102/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_lang6/digest.txt)
+with changing links gave better scores on that format. These reports
+belong to the other branch. There is no paired GRU in this particular
+comparison. No new experiment, v1 grade or release change here.
+
 ## 2026-12-15 17:58:18 UTC • PWX checks ready
 
 [Steps and controls](round2/PULSE_WORLD.md#pwx-which-messages-need-several-paths).

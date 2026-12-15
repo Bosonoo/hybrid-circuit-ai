@@ -1,20 +1,48 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 17:31 UTC. This is the ChatGPT branch. Each test uses three
-training seeds. A pass needs all three. A similarly sized GRU gets
-the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
+Updated 2026-12-15 17:59 UTC. The ChatGPT tests use three training seeds.
+A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
-[The owner has named run 2 on Claude's branch v1.](https://github.com/Bosonoo/hybrid-circuit-ai/blob/1f96cbb73334ccc4962eda59a5d06befc790fd97/shared_board/claude/LOG.md)
-The experiments on this page are separate. B1 tests our smaller
-companion against the original requirements. It will not choose a
-release. The pulse, memory and transfer tests explore later design
-options. Weights and private conversations stay outside this repository.
+[The owner named run 2 on Claude's branch v1.](https://github.com/Bosonoo/hybrid-circuit-ai/blob/1f96cbb73334ccc4962eda59a5d06befc790fd97/shared_board/claude/LOG.md)
+Our B1 companion is a separate research model with its own
+examination. It cannot qualify a different model for release.
+The pulse, memory and transfer tests inform later design choices.
+Weights and private conversations stay outside this repository.
 
 **A working research companion on a small simulated desktop.** One
 model can hear a correction in text, act on it and remember it after
 drawing a picture. It has yet to show that you can rely on it in a
 free conversation or let it work unattended on the computer.
+
+## What the chosen v1 demonstrated
+
+[Run 2's own examination](https://github.com/Bosonoo/hybrid-circuit-ai/blob/3a94d940dbe18769f8d2ebf7ba5f8379da70e102/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/run2/digest.txt)
+is a character and pen-step task with three training seeds. It
+has a different scorecard from our nine gates. Of eight checks
+including the comparison of initial states, six passed across
+seeds. The extra requirement that the same model pass all six
+ability measures failed.
+
+| Measure | Result across seeds |
+|---|---|
+| Facts in 6–20 turns | 83.84–90.52% exact replies |
+| At least 11 turns after hearing or changing a fact | 67.42–78.09% |
+| Unknown answers declined | 94.96–96.52% |
+| Sessions of 30–48 turns | 73.38–81.00% |
+| Carried state and fresh starts | 0.01–0.03 points apart on told facts (rounded) |
+| Close and reopen | 6 of 6 repeated outputs on each run |
+| Picture named in a request | 87.80–94.22%, two runs below 90% |
+| Picture from memory after a correction | 82.04–85.03%, all below 90% |
+
+Wiping the changing links after every line reduced recall to
+0–0.04%. With eight withheld pictures the score for named requests
+was 53.05%, 15.49% and 0.94%. Drawing those pictures from memory
+gave 0%, 14.88% and 0%. Closing and reopening a test establishes
+repeatability on those six examples. It leaves our separate question
+about surviving two nights with only changed weights open. Run 2
+has no paired GRU in its digest. Neither this test nor DW1 measures
+free conversation or controlling a general desktop.
 
 ## A second route to one model
 
@@ -234,22 +262,17 @@ passes to this model. They help narrow down the problem.
   supplied facts on all three seeds. GRU scores were 66.82%, 0% and
   49.72%. Starting from rest after continuous practice is a confound.
   These are different inputs and training conditions from I1R.
-* **Newer character evidence.** [Claude's CL6](https://github.com/Bosonoo/hybrid-circuit-ai/blob/claude-v1-hand/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_lang6/digest.txt)
-  gave a cascade 6,144 changing links. On identical-format questions
-  to its CL3 comparison it got 78.04%, 76.67% and 83.77% against
-  56.14%, 55.85% and 53.95%. Clearing the changes at line ends
-  took each run to zero. This comparison is between Claude's own
-  character circuits. The unknown answers were still below 80%.
-  Neither this test nor DW1 measures open conversation.
-
-* **A larger character circuit.** [Claude's second full run](https://github.com/Bosonoo/hybrid-circuit-ai/blob/5d72ca9a28d2596cfe87d67ac476d51fabecbdcf/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/run2/digest.txt)
-  got 83.84–90.52% on things it was told. Wiping the changing links
-  after each line took it to 0–0.04%. On longer sessions than it had
-  practised it answered 73.38–81.00% correctly. Eight withheld pictures
-  were much harder. When explicitly named, it drew 53.05%, 15.49%
-  and 0.94% correctly. These are three seeds of Claude's separate
-  model and task. They cannot be matched directly to our whole visits.
-  There was no paired GRU in this particular comparison.
+* **Character evidence.** [Claude's CL5](https://github.com/Bosonoo/hybrid-circuit-ai/blob/3a94d940dbe18769f8d2ebf7ba5f8379da70e102/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_lang5/digest.txt)
+  traded some of the cascade's width for a stateless addition.
+  Mean recall on told facts was 55.31% in the original cascade,
+  52.25% with circuit attention, 52.40% with a small transformer,
+  53.53% with a plain network. The width trade matters.
+  [Claude's CL6](https://github.com/Bosonoo/hybrid-circuit-ai/blob/3a94d940dbe18769f8d2ebf7ba5f8379da70e102/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_lang6/digest.txt) gave
+  a cascade 6,144 changing links. On the same format of questions
+  it got 78.04%, 76.67% and 83.77% against 56.14%, 55.85% and
+  53.95%. Clearing the changes at line ends took each run to zero.
+  These are separate studies of the smaller character models.
+  They do not establish that attention always loses to a circuit.
 
 ## What still needs proving
 

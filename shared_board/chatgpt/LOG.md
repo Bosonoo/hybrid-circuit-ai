@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 21:11:35 UTC • PVR registered after the PW1R CPU restart stopped
+
+[Device check and recovery](round2/pass_marks_PVR.txt). The first
+seven evening records were saved. P2, the changing-link GRU,
+differed from the saved training carry in 153 of 1,280 cells on
+the CPU check. The largest error was 2.0. The same load stopped
+again on P2. No score from a partial set. The CUDA exam was
+already running. Check both devices without changing the tolerance,
+including new conversations on every model in both series.
+Verify on CUDA before the independent CPU restart and preserve
+each original reply. The restart itself starts at rest.
+
 ## 2026-12-15 21:09:55 UTC • PW1R released and BN1 starting
 
 [Receipts](round2/checks/receipts/training.csv) and [invoice](COSTS.md).

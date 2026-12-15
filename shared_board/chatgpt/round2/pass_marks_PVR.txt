@@ -1,0 +1,48 @@
+PVR | Can we replay the final state on another calculation device?
+2026-12-15 21:11:35 UTC. Diagnostic after the first PW1R restart attempt stopped.
+PW1R P2 missed the existing CPU tolerance on the final practice block,
+153 of 1,280 voltages and a peak error of 2. First seven CPU loads
+had succeeded. Ordinary CUDA PW1R assessment already in progress.
+No change to practice, any model, the tolerance, reader or score.
+
+PW1 and PW1R, complete set of all three seeds and C F G P, same
+stored initial tensors, model parameters and end-of-practice histories
+as the appropriate tests. No additional labels or state in the model.
+Check digests for every entry before comparison. Same single precision
+execution as the original evaluation. Separately compare the supplied
+carry against a repeat forward pass on local CUDA and local CPU on
+the final 16 practice histories. Same absolute tolerance 0.0015 and
+relative tolerance 0.004 times the recomputed absolute value. Count
+all off-tolerance elements for cells and temporary links, maximum
+absolute error, and how many rows fail. Saved carry is used only by V0.
+The exact original CPU assertion failure remains on record.
+
+In addition, present every fresh conversation in the restart material
+from rest on CPU and CUDA, using each message once, no presentation
+of answers, no observer intervention. Use the same 129 histories of
+the original paired restart test, including held pictures. Compare
+decoded replies at each real message (including the stop) and score
+exact answers against the unchanged target. Report complete histories
+with any disagreement, and compare final states at the same tolerance.
+This is a device consistency test. Agreement can include agreeing errors.
+
+Scores, every training seed in each family.
+G all stored final states within tolerance on the local GPU.
+C all stored final states within tolerance on CPU.
+H exact agreement of replies on all 129 histories and consistency
+  of the fresh end states on the two devices, same tolerance.
+Prediction PW1 all families G C H. PW1R C F G pass G C H, P
+passes G only. The prediction for P is informed by the failure.
+These checks are no new grade on any model task. No rental.
+
+Recovery protocol for the interrupted PW1R restart. Validate every
+packaged state on CUDA with the original unchanged checker. For
+endpoints passing on CUDA, move just the verified weights to CPU and
+run the full CPU restart as written. Do this for all 12. Require exact
+equality of every field of the seven existing evening records before
+writing any missing record. Morning still runs from disk in a fresh
+process. The CPU restart never uses the carried state it checked.
+If CUDA fails a carry check too, retain the failure and refrain from
+calling that endpoint reproducible. In all cases keep the actual
+archived state for designated carry comparisons. No silent change
+in numerical tolerance or model selection.

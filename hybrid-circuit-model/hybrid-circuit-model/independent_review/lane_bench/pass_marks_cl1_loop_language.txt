@@ -157,3 +157,45 @@ The twelve marked runs were started at 23:12:09 UTC (commit 6575e10, `circuit_la
 them seed by seed: GRU, TH, TL, L2 of seed 1 first). From 23:38 UTC they share the card with CL2's pilot
 (pass_marks_cl2_quiet_loop.txt), which was registered at 23:28 UTC, before I had looked at any log or result of
 these runs. Since then I have read log lines of seed 1 while checking that both tests were running; no digest yet.
+
+NOTE 3 (12:26 pm Sydney time, 01:26 UTC, 15 December): THE RESULT
+From results/circuit_lang/digest.txt, made on the rented machine and copied here with its sha256 checked
+(56f456c1..., 12,232 bytes). I recomputed every mark from it in a separate cell; all agree.
+The runs. Ten of the twelve marked runs finished, the last (TH, seed 3) by 01:22:15 UTC. Two did not, by my own
+choice at 01:07:37 UTC: L2's seed 2 was stopped a little after its update 1,500 of 6,000, and L2's seed 3 was never
+started. Every mark had by then failed on seed 1, so neither run could change one; the card was wanted for CL3,
+which runs the same circuit on three seeds with a sounder test. L2 has one seed here, and I say so wherever its
+number is used.
+A slip in the digest. As first made (sha256 80a2c433...), the lines for L2, L3 and L4 printed TL's numbers under
+TH's name and TH's under TL's. The table above them was right, and so was every verdict: the slip was in
+digest(), in the order four lists were taken (commit 068facf puts it right; only those three lines changed).
+The marks, questions about things told, fresh sessions, seeds 1, 2, 3:
+  L1  FAIL. The better of TL and TH: 5.9, 12.42, 0.0. Wanted 80.
+  L2  Fails on seed 1, the only seed L2 has: TL 5.9 and TH 0.0 against L2's 55.73. Wanted 25 above; they are 50 and
+      56 below.
+  L3  FAIL. TH 0.0, 0.0, 0.0; TL 5.9, 12.42, 0.0.
+  L4  FAIL. TH 0.0, 0.0, 0.0; GRU 66.82, 0.0, 49.72.
+  L5  FAIL. TH on long sessions: 0.0, 0.0, 0.0.
+  Rule 6 holds: the GRU is under 80% on every seed. By that rule L1 and L5 are not a verdict on the circuit; the
+  text is too hard at this size and practice for any arm.
+My predictions (L1 55%, L2 70%, L3 55%, L4 40%, L5 35%) were all wrong, and so were my guesses: GRU 92, TH 80,
+TL 60, L2 30 became 66.82 / 0.0 / 49.72, zeros, 5.9 / 12.42 / 0.0, and 55.73. I had the looped circuit and the
+loop-less core the wrong way round.
+What the result says.
+ - Rule 3 applies: the loop is not what limits the circuit on this text. The loop-less core, with no notebook,
+   answers 55.73% of questions about things told (one seed); K3 at language size answers 6 to 12% where it answers
+   at all. The cause was not on the input side, as rule 3 guessed: CL2's pilot shows that tied links into the output
+   cells cost the loop more than half its early learning.
+ - Rule 4 as written says the hold switch is not worth its numbers. That would be the wrong reading. TH's zeros are
+   a fault of the test, not a measure of the switch: practice never put an arm back to rest, the test starts from
+   rest, and TH cannot work from rest (6.21, 5.01 and 2.18 bits a character on the test, against 0.43 to 0.47 at the
+   end of practice). The GRU's seed 2 has the same fault (13.80 bits on the test, 0.15 in practice). What TH learned
+   cannot be recovered, because the runs did not keep the state practice stopped in. CL2's THf, tested both ways,
+   shows the size of it: 0.03% from rest and 11.01% carried on (seed 1).
+ - Both arms that learn lose replies with distance. Told 1-2 turns before: GRU 77.84 and 58.44 (seeds 1 and 3), L2
+   67.96. Told 11 or more turns before: GRU 28.89 and 22.22, L2 23.33.
+The declared revision is not taken. Its condition is met (L1 fails; TL's practice loss was still falling by more
+than 0.005 bits over its last 500 updates on seeds 1 and 2: 0.0072 and 0.0339, and rising on seed 3), but it cannot
+be done as written, "from where they stopped", since the runs kept their networks and not their states; and 6,000
+more updates would not close a gap of 40 to 50 points to the cascade or mend the test. CL2 and CL3 follow instead.
+Cost: the marked runs shared the card from 23:12 to 01:22 UTC, about 30 cents.

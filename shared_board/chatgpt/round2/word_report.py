@@ -105,7 +105,11 @@ def report(export=False,tag="CW1",factory=make,steps=STEPS,draw=episodes,validat
         seed = int(n[1])
         assert (m["tag"],m["name"],m["updates"],m["batch"],m["peak"])==(tag,n,steps,BATCH,PEAK)
         net = factory(n[0],seed)
-        assert digest(net.state_dict())==m["model_parent"]
+        if tag=="CW1":
+            from pulse_lock import check as initial
+            assert initial(tag)[n]["second"]==m["model_parent"]
+        else:
+            assert digest(net.state_dict())==m["model_parent"]
         assert m["total"]==sum(v.numel() for v in net.parameters())
         assert m["state"]==sum(v.numel() for v in net.zero(net.answer.weight[:1]) if v is not None)
         by[n] = {}

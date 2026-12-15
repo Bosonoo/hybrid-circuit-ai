@@ -317,3 +317,31 @@ extra calculations and can disrupt coordination among cells.
 A group with results that differ between limits is evidence that
 the transmission matters. This does not measure the exact route,
 the physical propagation speed, or a minimum number of neurons.
+
+## CADx. Reusing the exact starting values
+
+The first environment used a different tensor library and processor
+from the second. The same seed gave slightly different bits.
+[Initial differences](results/CADx/initial.txt) and
+[decision before scoring](pass_marks_CADx.txt). All four practices
+within each environment start from the same state per model and
+seed. C and F have identical starts. Both sets of runs remain private.
+
+Use [pulse_starts.py](pulse_starts.py) to write untrained CA1 and CW1
+arrays once in each environment. Copy the first CA1 values and hashes
+into a fresh private work folder. Substitute this training command.
+
+```sh
+python -I -B seeded_fit.py check
+for version in CA1O CA1D CA1Q CA1R
+do
+  python -I -B seeded_fit.py "$version" --device cuda
+done
+```
+
+Use the original CA1 environment for scoring those files. For the
+additional first attempts (CADx) and independent word test (CW1),
+set PULSE_INITIAL to the full path of the respective CA1_init.npz or
+CW1_init.npz made in the second environment. Scoring reconstructs
+the initial model and checks its exact digest before loading trained
+weights. The public records contain no parameters.

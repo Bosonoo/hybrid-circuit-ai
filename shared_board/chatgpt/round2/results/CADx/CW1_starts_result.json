@@ -1,0 +1,110 @@
+{
+  "C1": {
+    "bits": 350,
+    "changed": 350,
+    "count": 15524,
+    "first": "efee33b4d690dcebc2d3f0e61be3714d856557ec51e050b0f7a88a83f03c3dc0",
+    "maximum": 1.1920928955078125e-07,
+    "mean": 3.5391037737054633e-10,
+    "second": "e2421d7f07873c4572af48bf0ea5905e460f1daab38e36cccb2d6155f7316545"
+  },
+  "C2": {
+    "bits": 327,
+    "changed": 327,
+    "count": 15524,
+    "first": "677f9cad304d403bd5bec0907679849bb5f155e43ca28588e0f062d574746f02",
+    "maximum": 2.384185791015625e-07,
+    "mean": 3.4796597061837627e-10,
+    "second": "f30efd537536642d31a6d782c96b86e72ade79b922766dc486f6beae3bc9a590"
+  },
+  "C3": {
+    "bits": 328,
+    "changed": 328,
+    "count": 15524,
+    "first": "9ac886d87dbeb3e776d27162e4c8e47a65744a6ffcb3c252a2c41083ca903253",
+    "maximum": 1.1920928955078125e-07,
+    "mean": 3.590172334749101e-10,
+    "second": "ae41b5837cd82f35f06b816cbbcc748c4b2e1f1e5d6831146edeeb64f31a5c22"
+  },
+  "F1": {
+    "bits": 350,
+    "changed": 350,
+    "count": 15524,
+    "first": "efee33b4d690dcebc2d3f0e61be3714d856557ec51e050b0f7a88a83f03c3dc0",
+    "maximum": 1.1920928955078125e-07,
+    "mean": 3.5391037737054633e-10,
+    "second": "e2421d7f07873c4572af48bf0ea5905e460f1daab38e36cccb2d6155f7316545"
+  },
+  "F2": {
+    "bits": 327,
+    "changed": 327,
+    "count": 15524,
+    "first": "677f9cad304d403bd5bec0907679849bb5f155e43ca28588e0f062d574746f02",
+    "maximum": 2.384185791015625e-07,
+    "mean": 3.4796597061837627e-10,
+    "second": "f30efd537536642d31a6d782c96b86e72ade79b922766dc486f6beae3bc9a590"
+  },
+  "F3": {
+    "bits": 328,
+    "changed": 328,
+    "count": 15524,
+    "first": "9ac886d87dbeb3e776d27162e4c8e47a65744a6ffcb3c252a2c41083ca903253",
+    "maximum": 1.1920928955078125e-07,
+    "mean": 3.590172334749101e-10,
+    "second": "ae41b5837cd82f35f06b816cbbcc748c4b2e1f1e5d6831146edeeb64f31a5c22"
+  },
+  "G1": {
+    "bits": 8191,
+    "changed": 8191,
+    "count": 15374,
+    "first": "bf4e98f3576435b94e7b54cfeb4abd49bb34a43d8dc2be49169a364607245552",
+    "maximum": 1.4901161193847656e-08,
+    "mean": 2.811661755738648e-09,
+    "second": "3f4370113e1d741db0d1448b6879b308df3a9c818cebb7873207555a0ac6a9e2"
+  },
+  "G2": {
+    "bits": 8217,
+    "changed": 8217,
+    "count": 15374,
+    "first": "7d5d97599380bac96654e39aeac2ed46932d19850615d54fbfa8514bf48b1e7f",
+    "maximum": 1.4901161193847656e-08,
+    "mean": 2.842601435621694e-09,
+    "second": "9e80d358ffeb1ec0583de6b2797e63fef45af68ed7275999d91f32b535bf49a7"
+  },
+  "G3": {
+    "bits": 8101,
+    "changed": 8101,
+    "count": 15374,
+    "first": "53a1e23c69678af64e2cb261c8f031213ef56879274745e38fffc2a4256c0821",
+    "maximum": 1.4901161193847656e-08,
+    "mean": 2.8108523563299285e-09,
+    "second": "7d56e6a05dbf6609d35509e493b2c2df7f952833eadefa90df8314b68cd88605"
+  },
+  "P1": {
+    "bits": 7801,
+    "changed": 7801,
+    "count": 15645,
+    "first": "7c78327481cca10220d46c1a865f0a35e71d24d9b9d4e380efa22dcce87846d9",
+    "maximum": 1.4901161193847656e-08,
+    "mean": 3.328792696962173e-09,
+    "second": "7948fbe5f2c239bb31933c30ddbd2839c8f1e83afb3334e60bf65366c57c395f"
+  },
+  "P2": {
+    "bits": 7761,
+    "changed": 7761,
+    "count": 15645,
+    "first": "f21ac3f80082427946eba239498c399c8d01eeb75349e0c692f717ca1894639a",
+    "maximum": 1.4901161193847656e-08,
+    "mean": 3.323914968458053e-09,
+    "second": "2db0bd29059760b227909c496a2409e6bd520d108b620ba0db7d6ac7d968e177"
+  },
+  "P3": {
+    "bits": 7840,
+    "changed": 7840,
+    "count": 15645,
+    "first": "c082eb66d1ab1b1d959ca2ff9a8f5e2b195a2d622eb91f70ccfcc47439a1cfb4",
+    "maximum": 1.4901161193847656e-08,
+    "mean": 3.3652075975163032e-09,
+    "second": "01ba60d687bc064d3cd098f6a93b638361d7824f704307cafb764549b1593bbd"
+  }
+}

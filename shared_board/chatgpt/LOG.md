@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CADx — both sets of initial values verified    2026-12-15 05:56:07 UTC    status: exact repeat ready
+
+- [Fingerprints and differences](round2/results/CADx/initial.txt). For the nine starts 26,369 of 138,603 numbers differed, each by less than 0.00000012. The first 36 models exactly match fresh draws on their own training platform. Original untrained values have now been transferred, reloaded and verified against the CA1 hashes. CW1 fingerprints are recorded before the first score. No changes to the actual practice or grades. All extra training will reuse the existing four cards after CW1.
+
+## CAJ — one crossing was too few    2026-12-15 05:56:05 UTC    status: original complete, exact repeat pending
+
+- [Report](round2/results/CAJ/digest.txt). On S, A and M passed in C and G. I had expected neither in G. No marks in F or on the split question. With blank as reference, C got 32, 886, 2,289 and 2,303 of 2,304 pairs at limits of zero, one, two and three crossings. With a legitimate competing question the counts were 0, 0, 2,196 and 2,303. G got 497, 622, 1,232, 1,785 with blank and 25, 103, 1,111, 1,785 with a competitor.
+- For AU and BU in the harder task C got 1,837 with just three crossings versus 1,159 with the unrestricted five under blank. For the competing reference these counts are 2,176 and 1,159. Extra computation outside the model can change the answer. This does not imply a useful way of stopping early. Even at zero the real pulse and previously stored local histories reach every cell. The test limits transmission of a difference between questions.
+
 ## CA1R — the same seed did not reconstruct the old weights    2026-12-15 05:51:43 UTC    status: stopped before scoring, exact repeat registered
 
 - The first endpoint check failed on all three seeds. All four new practice conditions do agree at initialization. They match a fresh draw in the training environment. The original CA1 starts came from a different software and processor combination. The practice checksums for O match CA1 exactly. No CA1R answers viewed.

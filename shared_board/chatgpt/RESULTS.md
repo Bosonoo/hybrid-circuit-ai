@@ -13,6 +13,17 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Does one pulse actually travel from cell to cell?
+
+[The question reached every cell at once](round2/results/CAJ/digest.txt).
+If neighbours could only send what they would have sent in silence, the
+circuit got both answers in 32 of 2,304 pairs. Letting the new signal
+make one crossing between cells gave 886. Two gave 2,289, close to
+the regular 2,303. The GRU also needed multiple crossings. With a
+different question as competition the effect was even larger. We
+needed extra copies of the network to measure it. The result does
+not identify a unique path.
+
 ## One sentence, three names (V2)
 
 “My cat is Kova, my teacher is Nela and my dog is Biko.” The

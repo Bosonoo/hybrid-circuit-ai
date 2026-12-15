@@ -26,7 +26,8 @@ def endpoint(name, device, tag="CA1", factory=make, steps=STEPS):
     assert m["updates"]==steps and m["name"]==name and m["tag"]==tag
     assert digest(data["model"])==m["model_hash"]
     net = factory(name[0],int(name[1]))
-    assert digest(net.state_dict())==m["model_parent"]
+    from pulse_starts import uniform
+    uniform(net,name,m)
     net.load_state_dict(data["model"])
     return net.eval().to(device),m
 

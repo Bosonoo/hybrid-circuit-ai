@@ -30,11 +30,25 @@ picture." says the picture before it draws it: "Your picture is a big left squar
 222222" (one line). Drawing from memory is then drawing a picture just said. The switch is off in this module, so
 its text is what pilots 2 and 3 were taught, to the character; desk_world3.py is this module with the switch on.
 
+SAY_LEGS and PATHS (16 December, later again; pass_marks_v1_pilot5.txt). Both are off in this module.
+  SAY_LEGS: every drawing says its legs before it draws them, a letter a leg (r right, u up, l left, d down):
+  "ruld: 666666888888444444222222". The legs depend on the shape and the way and not on the size, so they are
+  practised at every size; the steps then follow legs just said. A pen still takes what follows the last colon,
+  and every 6, 8, 4 or 2 in the text is still a pen step.
+  PATHS: half the drawings asked for outright are of a path, named by its legs and not by a shape: "Draw a big
+  path going right, up, left." is answered "rul: 666666888888444444". A path has one to five legs, each a quarter
+  turn from the one before: 124 runs of legs, 32 of them the eight shapes going their four ways. Held back from
+  practice: the sixteen held-back pictures asked for as paths; 15 runs of legs at every size; and one size of 39
+  other runs. Three more flags in a reply's last column: 8 the request is for a path, 16 its legs are never
+  practised at any size, 32 it is one of the sixteen held-back pictures.
+desk_world4.py is this module with SAY_FIRST, SAY_LEGS and PATHS on; desk_world5.py with SAY_FIRST and SAY_LEGS.
+
 usage (from lane_bench/):
   python -I -B -u desk_world2.py check
   python -I -B -u desk_world2.py show [--seed 1] [--sessions 2]
 """
 import argparse
+import itertools
 import random
 import re
 import sys
@@ -62,6 +76,10 @@ P_EDIT, P_ONE_WORD = 0.6, 0.5                                # a change is of on
 PRACTICE_TURNS, LONG_TURNS = tw.PRACTICE_TURNS, tw.LONG_TURNS
 EDITED, ONE_WORD, TO_HELD = 1, 2, 4                          # the last column's flags
 SAY_FIRST = False                                            # "Draw my picture." is answered with the picture's words, then its steps
+SAY_LEGS = False                                             # every drawing says its legs first, a letter a leg
+PATHS = False                                                # a drawing can be asked for outright as a path, named by its legs
+P_PATH, MAX_LEGS, LETTERS = 0.5, 5, "ruld"                   # the paths' share of outright requests; heading h's letter
+PATH, PATH_NEVER, PATH_OF_HELD = 8, 16, 32                   # more of the last column's flags
 points, sketch, encode, decode = dw1.points, dw1.sketch, dw1.encode, dw1.decode
 EDIT = (("Make my picture {v}.", "Make it {v}."), ("Make my picture a {v}.", "Make it a {v}."),
         ("Make my picture go {v}.", "Make it go {v}."))     # by the word changed: size, shape, way
@@ -74,9 +92,23 @@ def words(p):
     return f"a {SIZES[s][0]} {SHAPES[k][0]} going {WAYS[w]}"
 
 
+def heads_of(p):
+    """A picture's legs as headings (0 right, 1 up, 2 left, 3 down)."""
+    return tuple((h + p[2]) % 4 for h in SHAPES[p[1]][1])
+
+
+def drawn(n, heads):
+    """The reply that draws legs of n steps along these headings: the steps; with SAY_LEGS, the legs' letters first."""
+    return ("".join(LETTERS[h] for h in heads) + ": " if SAY_LEGS else "") + "".join(STEPS[h] * n for h in heads)
+
+
+def draws(p):
+    return drawn(SIZES[p[0]][1], heads_of(p))
+
+
 def from_memory(p):
-    """The reply to "Draw my picture.": the picture's steps; with SAY_FIRST, its words first."""
-    return (f"Your picture is {words(p)}: " if SAY_FIRST else "") + strokes(p)
+    """The reply to "Draw my picture.": the picture drawn; with SAY_FIRST, its words first."""
+    return (f"Your picture is {words(p)}: " if SAY_FIRST else "") + draws(p)
 
 
 def steps_of(reply):
@@ -94,6 +126,38 @@ def word(p, i):
 def strokes(p):
     s, k, w = p
     return "".join(STEPS[(h + w) % 4] * SIZES[s][1] for h in SHAPES[k][1])
+
+
+# ------------------------------------------------------------------------------------ paths (PATHS)
+def _quarter_turns(k):
+    """Every run of k headings in which each leg turns a quarter left or right from the one before."""
+    runs = [(h,) for h in range(4)]
+    for _ in range(k - 1):
+        runs = [r_ + ((r_[-1] + d) % 4,) for r_ in runs for d in (1, 3)]
+    return runs
+
+
+BY_LEGS = {k: tuple(_quarter_turns(k)) for k in range(1, MAX_LEGS + 1)}
+RUNS = tuple(hs for k in BY_LEGS for hs in BY_LEGS[k])        # 124 runs of legs
+NAMED_RUNS = frozenset(heads_of((0, k, w)) for k in range(len(SHAPES)) for w in range(len(WAYS)))   # the 32 with a shape's name
+UNNAMED = tuple(hs for hs in RUNS if hs not in NAMED_RUNS)
+NEVER = frozenset(hs for i, hs in enumerate(UNNAMED) if i % 6 == 2)                 # runs of legs held back at every size
+_SOME = [hs for i, hs in enumerate(UNNAMED) if i % 6 != 2]
+HELD_SIZE = {hs: (j // 2) % len(SIZES) for j, hs in enumerate(_SOME) if j % 2 == 0}  # runs with one size held back
+HELD_NAMED = frozenset((p[0], heads_of(p)) for p in HELD)                           # the held-back pictures, as (size, legs)
+
+
+def path_held(s, heads):
+    """(held back from practice, its flags) for the path of these legs at size s."""
+    if heads in NEVER:
+        return True, PATH_NEVER
+    if (s, heads) in HELD_NAMED:
+        return True, PATH_OF_HELD
+    return HELD_SIZE.get(heads) == s, 0
+
+
+def path_words(s, heads):
+    return f"a {SIZES[s][0]} path going {', '.join(WAYS[h] for h in heads)}"
 
 
 class Session(tw.Session):
@@ -177,6 +241,15 @@ class Session(tw.Session):
         else:
             self.add(q, f"Your picture is {words(rec[0])}.", "picture", "ask", True, rec[1], t - rec[2])
 
+    def pick_path(self):
+        """A path's size and legs: the number of legs first, then the legs, then the size; a practice reader
+        draws again until the path is not a held-back one."""
+        while True:
+            hs = self.pick(BY_LEGS[1 + int(self.r.random() * MAX_LEGS)])
+            s = int(self.r.random() * len(SIZES))
+            if not (self.practice and path_held(s, hs)[0]):
+                return s, hs
+
     def run(self):
         """desk_world.Session.run: talk_world's, with a picture asked for outright now and then, and the picture
         among the things a question can find not told."""
@@ -188,9 +261,16 @@ class Session(tw.Session):
                 self.add(q, a, "fill", "fill")
                 continue
             if r.random() < P_OUTRIGHT:
+                if PATHS and r.random() < P_PATH:
+                    s, hs = self.pick_path()
+                    held, flags = path_held(s, hs)
+                    self._m = (int(held), PATH | flags)
+                    self.add(pick(("Draw {p}.", "Please draw {p}.")).format(p=path_words(s, hs)), drawn(SIZES[s][1], hs),
+                             "draw", "draw")
+                    continue
                 p = pick(self.pool)
                 self._m = (int(p in HELD), 0)
-                self.add(pick(("Draw {p}.", "Please draw {p}.")).format(p=words(p)), strokes(p), "draw", "draw")
+                self.add(pick(("Draw {p}.", "Please draw {p}.")).format(p=words(p)), draws(p), "draw", "draw")
                 continue
             told = [(k, i) for k in self.kinds for i in self.items(k) if self.record(k, i)]
             if u < tw.P_FILL + tw.P_ASK:
@@ -216,8 +296,10 @@ class Session(tw.Session):
 
 
 def novel(q):
-    """Whether a line names one of the held-back pictures."""
-    return any(words(p) in q for p in HELD)
+    """Whether a line names one of the held-back pictures, or asks for a held-back path."""
+    m = _PATH.fullmatch(q) if PATHS else None
+    return any(words(p) in q for p in HELD) or bool(m and path_held(
+        [n for n, _ in SIZES].index(m[1]), tuple(WAYS.index(d) for d in m[2].split(", ")))[0])
 
 
 def reader(seed, n_chars, turns=PRACTICE_TURNS, spans=False):
@@ -265,10 +347,25 @@ _ONE = ((re.compile(rf"Make (?:my picture|it) ({_SIZE})\."), 0), (re.compile(rf"
         (re.compile(rf"Make (?:my picture|it) go ({_WAY})\."), 2))
 
 
+_PATH = re.compile(rf"(?:Please draw|Draw) a ({_SIZE}) path going ((?:{_WAY})(?:, (?:{_WAY}))*)\.")
+_LEG = {"right": ("r", "6"), "up": ("u", "8"), "left": ("l", "4"), "down": ("d", "2")}
+
+
 def _steps(pic):
     """A picture's pen steps worked out from its three words, apart from strokes()."""
     n, turn = _LONG[pic[0]], "right up left down".split().index(pic[2])
     return "".join("6842"[(int(h) + turn) % 4] * n for h in _LEGS[pic[1]])
+
+
+def _legs_drawn(n, ways):
+    """What draws legs of n steps going these ways (their words), apart from drawn()."""
+    return ("".join(_LEG[w][0] for w in ways) + ": " if SAY_LEGS else "") + "".join(_LEG[w][1] * n for w in ways)
+
+
+def _draws(pic):
+    """What draws a picture, worked out from its three words, apart from draws()."""
+    turn = "right up left down".split().index(pic[2])
+    return _legs_drawn(_LONG[pic[0]], ["right up left down".split()[(int(h) + turn) % 4] for h in _LEGS[pic[1]]])
 
 
 def _said(pic):
@@ -285,6 +382,7 @@ def reread(text):
         pic, wants, rest = None, [], []
         for q, a in turns:
             m = _PIC.search(q)
+            path = _PATH.fullmatch(q)
             one = next(((r_.fullmatch(q), i) for r_, i in _ONE if r_.fullmatch(q)), None)
             if m and re.fullmatch(r"(?:My picture is|I want|No, my picture is|Actually, I want) .*\.", q):
                 pic = [m[1], m[2], m[3]]
@@ -292,10 +390,12 @@ def reread(text):
             elif one:
                 pic[one[1]] = one[0][1]
                 wants.append(f"Okay, your picture is {_said(pic)}.")
+            elif path:
+                wants.append(_legs_drawn(_LONG[path[1]], path[2].split(", ")))
             elif m and re.fullmatch(r"(?:Please draw|Draw) .*\.", q):
-                wants.append(_steps([m[1], m[2], m[3]]))
+                wants.append(_draws([m[1], m[2], m[3]]))
             elif q == "Draw my picture.":
-                wants.append((f"Your picture is {_said(pic)}: " if SAY_FIRST else "") + _steps(pic) if pic else IDK)
+                wants.append((f"Your picture is {_said(pic)}: " if SAY_FIRST else "") + _draws(pic) if pic else IDK)
             elif q in ("What is my picture?", "Which picture do I want?"):
                 wants.append(f"Your picture is {_said(pic)}." if pic else IDK)
             elif q == "How big is my picture?":
@@ -336,16 +436,30 @@ def check():
         all(text[a - 3:a] == "A: " and text[a:b].endswith("\n") and "\n" not in text[a:b - 1] for a, b, *_ in sp[:4000]))
     drawn = sp[sp[:, 3] == TURNS.index("draw")]
     mem, out_ = drawn[drawn[:, 2] == SKILLS.index("picture")], drawn[drawn[:, 2] == SKILLS.index("draw")]
-    all_steps = all(set(text[a:b - 1]) <= set(STEPS) for a, b, *_ in out_) and all(
-        steps_of(text[a:b - 1]) and (text[a:b - 1].startswith("Your picture is a ") if SAY_FIRST else
-                                     steps_of(text[a:b - 1]) == text[a:b - 1]) for a, b, *_ in mem)
-    said_ok = not SAY_FIRST or all(_steps(list(_PIC.search(text[a:b - 1]).groups())) == steps_of(text[a:b - 1])
-                                   for a, b, *_ in mem)
+    named_rows = lambda rows: rows[(rows[:, 3] == TURNS.index("draw")) & (rows[:, 2] == SKILLS.index("draw"))  # noqa: E731
+                                   & (rows[:, 9] & PATH == 0)]
+
+    def well_drawn(reply, memory):
+        """A drawing as this text writes it: (with SAY_FIRST, from memory) the picture's words and a colon; (with
+        SAY_LEGS) the letters of the steps' own legs and a colon; then steps in legs of one length."""
+        steps = steps_of(reply)
+        legs_ = [(d, len(list(g))) for d, g in itertools.groupby(steps)]
+        head, said = ("".join(LETTERS[STEPS.index(d)] for d, _ in legs_) + ": " if SAY_LEGS else ""), ""
+        if memory and SAY_FIRST:
+            m_ = _PIC.search(reply)
+            if not m_ or _steps(list(m_.groups())) != steps:
+                return False
+            said = f"Your picture is {m_[0]}: "
+        return bool(steps) and reply == said + head + steps and len({n_ for _, n_ in legs_}) == 1
+
+    all_steps = all(well_drawn(text[a:b - 1], False) for a, b, *_ in out_) and all(well_drawn(text[a:b - 1], True)
+                                                                                   for a, b, *_ in mem)
     plain = sp[sp[:, 3] != TURNS.index("draw")]
     no_steps = not any(set(text[a:b - 1]) & set(STEPS) for a, b, *_ in plain[:6000])
-    say("4. a drawing is pen steps and nothing else (with SAY_FIRST a drawing from memory is the picture's words, a "
-        "colon and those words' steps), no other reply holds a pen step, and drawings come both from what was told "
-        "and from being asked outright", all_steps and said_ok and no_steps and len(mem) > 200 and len(out_) > 200,
+    say("4. a drawing is pen steps in legs of one length and nothing else (with SAY_FIRST a drawing from memory has the "
+        "picture's words and a colon first, and the steps are those words'; with SAY_LEGS the letters of the steps' "
+        "own legs and a colon come before the steps), no other reply holds a pen step, and drawings come both from "
+        "what was told and from being asked outright", all_steps and no_steps and len(mem) > 200 and len(out_) > 200,
         f"{len(mem):,} drawn from what was told, {len(out_):,} asked outright, of {len(sp):,} turns")
     lens = sorted({len(strokes(p)) for p in PICTURES})
     said = lambda p: [word(p, 0), word(p, 1), word(p, 2)]  # noqa: E731
@@ -415,6 +529,39 @@ def check():
     X, S_ = readers(3, 4, 5000, spans=True)
     say("9. long sessions and several readers work as in desk_world", len(sp_l) > 1000 and X.shape == (4, 5000)
         and not np.array_equal(X[0], X[1]) and all(s.shape[1] == 10 and int(s[:, 1].max()) <= 5000 for s in S_))
+    is_draw = lambda rows: rows[rows[:, 3] == TURNS.index("draw")]  # noqa: E731
+    paths, paths_p = (d_[d_[:, 9] & PATH > 0] for d_ in (is_draw(sp), is_draw(sp_p)))
+    if not PATHS:
+        say("10. no path is asked for (PATHS is off)", len(paths) == len(paths_p) == 0 and "path going" not in text + text_p)
+    else:
+        def asked(t, row):
+            """The size and legs the request of this reply asks for."""
+            m_ = _PATH.fullmatch(t[t.rindex("Q: ", 0, row[0]) + 3:row[0] - 4])
+            return [n_ for n_, _ in SIZES].index(m_[1]), tuple(WAYS.index(d) for d in m_[2].split(", "))
+
+        got, got_p = [(asked(text, row), row) for row in paths], [asked(text_p, row) for row in paths_p]
+        quarter = all(len(hs) <= MAX_LEGS and all((b - a) % 4 in (1, 3) for a, b in zip(hs, hs[1:])) for hs in RUNS)
+        sets_ok = (len(RUNS), len(NAMED_RUNS), len(UNNAMED), len(NEVER), len(HELD_SIZE), len(HELD_NAMED)) == (124, 32, 92, 15, 39, 16) \
+            and len(set(RUNS)) == 124 and not (NEVER & NAMED_RUNS) and not (set(HELD_SIZE) & (NEVER | NAMED_RUNS)) \
+            and all(not path_held(s_, hs)[0] for hs in HELD_SIZE for s_ in range(len(SIZES)) if s_ != HELD_SIZE[hs]) \
+            and all(sum(path_held(s_, hs)[0] for s_ in range(len(SIZES))) == (4 if hs in NEVER else 1 if hs in HELD_SIZE else
+                    sum((s_, hs) in HELD_NAMED for s_ in range(len(SIZES)))) for hs in RUNS)
+        flags_ok = all(bool(row[8]) == path_held(*run)[0] and int(row[9] & (PATH_NEVER | PATH_OF_HELD)) == path_held(*run)[1]
+                       for run, row in got) and not int((named_rows(sp)[:, 9] & (PATH | PATH_NEVER | PATH_OF_HELD)).sum())
+        n_never, n_of_held = sum(bool(row[9] & PATH_NEVER) for _, row in got), sum(bool(row[9] & PATH_OF_HELD) for _, row in got)
+        n_size = sum(bool(row[8]) for _, row in got) - n_never - n_of_held
+        clean_p = not any(path_held(*run)[0] for run in got_p) and not ({hs for _, hs in got_p} & NEVER) \
+            and not int(paths_p[:, 8].sum())
+        held_steps = {"".join(STEPS[h] * SIZES[s_][1] for h in hs) for hs in RUNS for s_ in range(len(SIZES)) if path_held(s_, hs)[0]}
+        say("10. paths: 124 runs of one to five legs, each leg a quarter turn from the one before, 32 of them the shapes'; "
+            "about half the outright requests ask for one; held back from practice are the sixteen held-back pictures "
+            "asked for as paths, 15 runs of legs at every size and one size of 39 others, each flagged in the test text; "
+            "a practice reader is never asked for one and never draws its steps in any reply", quarter and sets_ok
+            and flags_ok and clean_p and len(paths) > 150 and 0.35 < len(paths) / len(out_) < 0.65 and len(paths_p) > 150
+            and min(n_never, n_of_held) > 5 and n_size > 2 and not (drew_p & held_steps),
+            f"{len(paths):,} paths of {len(out_):,} outright requests in the test text: {n_never} of legs never practised, "
+            f"{n_of_held} of held-back pictures, {n_size} of a practised run of legs at its held-back size; "
+            f"{len(paths_p):,} in the practice text, none held back")
     print("SELFTEST PASSED" if ok else "SELFTEST FAILED", flush=True)
     return ok
 

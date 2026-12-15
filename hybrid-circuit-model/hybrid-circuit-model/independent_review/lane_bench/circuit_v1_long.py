@@ -42,6 +42,9 @@ scored with that world's added kinds of turn, and its own sample session is type
   python -I -B -u circuit_v1_long.py all --set pilot2_w2 --arm CF --lr 0.125 --own 0.00032 --numbers 1000000 --plan 6000x64x256 --world 2
 Picture world 3 is desk_world3.py: world 2 with the picture said before it is drawn from memory
 (pass_marks_v1_pilot4.txt). Its drawings from memory are scored whole: the words and the steps.
+Picture worlds 4 and 5 (desk_world4.py, desk_world5.py; pass_marks_v1_pilot5.txt) are world 3 with a drawing's legs
+said before they are drawn ("ruld: 666666888888444444222222"); in world 4 half the drawings asked for outright are
+of a path named by its legs, scored apart from the drawings of a named shape.
 """
 import argparse
 import json
@@ -69,13 +72,15 @@ import circuit_v1 as v1  # noqa: E402
 import desk_world as dw  # noqa: E402
 import desk_world2 as dw2  # noqa: E402
 import desk_world3 as dw3  # noqa: E402
+import desk_world4 as dw4  # noqa: E402
+import desk_world5 as dw5  # noqa: E402
 
 MARKS = "pass_marks_v1_run1.txt"
 MARKS_OF = dict(run2="pass_marks_v1_run2.txt", run3="pass_marks_v1_run3.txt")   # a set's own pass marks, if not run 1's
 
 
 def marks_of(set_):
-    return f"pass_marks_v1_{set_[:6]}.txt" if set_.startswith(("pilot2_", "pilot3_", "pilot4_")) else MARKS_OF.get(set_)
+    return f"pass_marks_v1_{set_[:6]}.txt" if set_.startswith(("pilot2_", "pilot3_", "pilot4_", "pilot5_")) else MARKS_OF.get(set_)
 
 
 BANKED = c6.ARMS + c7.ARMS                                   # the arms with a bank of links: circuit_lang6's two, circuit_lang7's three
@@ -91,8 +96,10 @@ BAR = dict(told=75.0, late=50.0, untold=90.0, long=60.0, drawn=90.0, redrawn=90.
 # ------------------------------------------------------------------------------------ the picture world in use
 # A set of runs practises and is tested on one picture world: 1 is desk_world.py (runs 1 and 2), 2 is desk_world2.py
 # (four sizes, the picture changed and asked about one word at a time), 3 is desk_world3.py (world 2 with the
-# picture said before it is drawn from memory). A set of world 2 or 3 has world.txt in its results folder, written
-# when its first run is launched; every later command for the set reads it.
+# picture said before it is drawn from memory), 5 is desk_world5.py (world 3 with a drawing's legs said before they
+# are drawn), 4 is desk_world4.py (world 5 with paths: drawings asked for by their legs). A set of a world other
+# than 1 has world.txt in its results folder, written when its first run is launched; every later command for the
+# set reads it.
 WORLD = 1
 _WORLD1 = dict(dw=dw, drawings=v1.drawings, sample=(v1.SAMPLE, v1.SAMPLE_WANT))
 SAMPLE2 = ["Hello.", "My dog's name is Rex.", "My picture is a small left square going right.",
@@ -102,12 +109,17 @@ SAMPLE2 = ["Hello.", "My dog's name is Rex.", "My picture is a small left square
            "Draw a medium right hook going left.", "Where do I live?"]
 SAMPLE2_WANT = [w for _, w in dw2.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE2))]
 SAMPLE3_WANT = [w for _, w in dw3.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE2))]
-WORLDS = {1: "desk_world.py", 2: "desk_world2.py", 3: "desk_world3.py"}
+SAMPLE4 = SAMPLE2[:-1] + ["Draw a small path going up, right, up, left.", SAMPLE2[-1]]   # world 4's: one path among them
+SAMPLE4_WANT = [w for _, w in dw4.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE4))]
+SAMPLE5_WANT = [w for _, w in dw5.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE2))]
+WORLDS = {1: "desk_world.py", 2: "desk_world2.py", 3: "desk_world3.py", 4: "desk_world4.py", 5: "desk_world5.py"}
+_WIDE = {2: (dw2, SAMPLE2, SAMPLE2_WANT), 3: (dw3, SAMPLE2, SAMPLE3_WANT), 4: (dw4, SAMPLE4, SAMPLE4_WANT),
+         5: (dw5, SAMPLE2, SAMPLE5_WANT)}
 
 
 def pen_steps(reply):
-    """The pen steps in a reply: all of it if it is a drawing, the part after ": " if the picture is said first
-    (picture world 3), nothing if it is not a drawing."""
+    """The pen steps in a reply: all of it if it is a drawing, what follows its last ": " if the picture or the
+    legs are said first (picture worlds 3 to 5), nothing if it is not a drawing."""
     tail = reply.rsplit(": ", 1)[-1] if reply else ""
     return tail if tail and set(tail) <= set(dw.STEPS) else ""
 
@@ -132,22 +144,32 @@ def drawings2(rows):
                says_edit=cl.pct(rows, change & edited), says_correction=cl.pct(rows, change & ~edited),
                n_says_edit=int((change & edited).sum()), says_edit_new=cl.pct(rows, change & edited & held),
                n_says_edit_new=int((change & edited & held).sum()), says_edit_old=cl.pct(rows, change & edited & ~held))
+    path = (rows[:, 9] & dw2.PATH) > 0
+    if path.any():                                           # world 4: 'outright' stays the requests that name a shape
+        named = (rows[:, 3] == v1.DRAW) & (rows[:, 2] == v1.OUTRIGHT) & ~path
+        never, of_held = (rows[:, 9] & dw2.PATH_NEVER) > 0, (rows[:, 9] & dw2.PATH_OF_HELD) > 0
+        out.update(outright=cl.pct(rows, named), n_outright=int(named.sum()), outright_old=cl.pct(rows, named & ~new),
+                   outright_new=cl.pct(rows, named & new), n_outright_new=int((named & new).sum()),
+                   path=cl.pct(rows, path), n_path=int(path.sum()), path_old=cl.pct(rows, path & ~new),
+                   path_new_size=cl.pct(rows, path & new & ~never), n_path_new_size=int((path & new & ~never).sum()),
+                   path_of_held=cl.pct(rows, path & of_held), n_path_of_held=int((path & of_held).sum()),
+                   path_never=cl.pct(rows, path & never), n_path_never=int((path & never).sum()))
     return out
 
 
 def use_world(n):
     """Point this script and circuit_v1 at picture world n, for this process."""
     global dw, WORLD
-    assert n in WORLDS, "the picture world is 1 (desk_world.py), 2 (desk_world2.py) or 3 (desk_world3.py)"
+    assert n in WORLDS, f"the picture world is one of {sorted(WORLDS)}"
     WORLD = n
     if n == 1:
         dw = v1.dw = _WORLD1["dw"]
         v1.drawings = _WORLD1["drawings"]
         v1.SAMPLE, v1.SAMPLE_WANT = _WORLD1["sample"]
     else:
-        dw = v1.dw = dw2 if n == 2 else dw3
+        dw = v1.dw = _WIDE[n][0]
         v1.drawings = drawings2
-        v1.SAMPLE, v1.SAMPLE_WANT = SAMPLE2, (SAMPLE2_WANT if n == 2 else SAMPLE3_WANT)
+        v1.SAMPLE, v1.SAMPLE_WANT = _WIDE[n][1], _WIDE[n][2]
 
 
 def world_of(set_):
@@ -532,17 +554,22 @@ def digest(set_):
     out = v1.OUT / set_
     got = {(r["arm"], r["seed"]): r for r in (json.loads(p.read_text()) for p in sorted(out.glob("*_s?.json")))
            if "fresh" in r and "stages" in r}
-    wide = any(r.get("world", 1) > 1 for r in got.values())
-    said_first = any(r.get("world") == 3 for r in got.values())
+    world = max((r.get("world", 1) for r in got.values()), default=1)
+    wide = world > 1
     marks = marks_of(set_) or next((r["marks"] for r in got.values() if "marks" in r), MARKS)
     if wide:                                                 # circuit_v1.digest words its head for desk_world.py
         text = (out / "digest.txt").read_text()
+        more = {2: "", 3: ", and that is said before it is drawn from memory (a drawing from memory is right only if "
+                       "its words and its steps are)",
+                5: ", that is said before it is drawn from memory, and whose legs are said before they are drawn, a "
+                   "letter a leg (a drawing is right only if every character of its reply is: words, letters and steps)",
+                4: ", that is said before it is drawn from memory, and whose legs are said before they are drawn, a "
+                   "letter a leg (a drawing is right only if every character of its reply is: words, letters and steps); "
+                   "half the drawings asked for outright are of a path named by its legs, and 'outright' here counts "
+                   "only the requests that name a shape (the paths are in the drawings' tables and under the bar)"}[world]
         text = text.replace("desk_world.py's text: talk_world's conversations with a picture in them",
-                            ("desk_world3.py's" if said_first else "desk_world2.py's")
-                            + " text: talk_world's conversations with a picture in them, of four sizes, "
-                            "that can be changed and asked about one word at a time"
-                            + (", and that is said before it is drawn from memory (a drawing from memory is right "
-                               "only if its words and its steps are)" if said_first else ""))
+                            f"{WORLDS[world]}'s text: talk_world's conversations with a picture in them, of four sizes, "
+                            "that can be changed and asked about one word at a time" + more)
         text = text.replace("the eight pictures practice never shows", "the sixteen pictures practice never shows")
         (out / "digest.txt").write_text(text)
     L = ["", f"THE STAGES AND THE BAR (circuit_v1_long.py; {marks})"]
@@ -596,6 +623,13 @@ def digest(set_):
                      + " replies; to a change of the whole picture "
                      + str([d["says_correction"] for d in dr]) + "); questions about one word of the picture "
                      + str([d["one_word"] for d in dr]) + " (about the whole picture " + str([d["whole_words"] for d in dr]) + ")")
+            if all("path" in d for d in dr):
+                L.append("    paths (a drawing asked for by its legs): practised paths " + str([d["path_old"] for d in dr])
+                         + "; practised legs at a size held back " + str([d["path_new_size"] for d in dr]) + " ("
+                         + str(dr[0]["n_path_new_size"]) + " replies; the held-back pictures asked for as paths among them "
+                         + str([d["path_of_held"] for d in dr]) + ", " + str(dr[0]["n_path_of_held"]) + " replies); legs never "
+                         "practised at any size " + str([d["path_never"] for d in dr]) + " (" + str(dr[0]["n_path_never"])
+                         + " replies); every path " + str([d["path"] for d in dr]) + " (" + str(dr[0]["n_path"]) + " replies)")
         if all("fresh_wiped" in r for r in rs):
             L.append("    the links: questions about things told with every link wiped at every line end "
                      + str([r["fresh_wiped"]["told"] for r in rs]) + ", with the bank cut "
@@ -836,6 +870,32 @@ def check():
                 and rx["reopened"]["same"] == rx["reopened"]["lines"] and "Your picture is a " in xtext
             note8 += "; picture world 3 runs end to end too"
             use_world(1)
+            # picture world 4: legs said before they are drawn, and paths; world 5: the legs without the paths
+            set_world("toyY", 4)
+            use_world(world_of("toyY"))
+            run("toyY", "CF", 1, "cpu", 0.125, 120_000, plan, own=0.005)
+            ry = json.loads((v1.OUT / "toyY" / "CF_s1.json").read_text())
+            v1.unpoint()
+            digest("toyY")
+            dgy, dy = (v1.OUT / "toyY" / "digest.txt").read_text(), ry["fresh"]["draw"]
+            legs_of = lambda w: "".join("ruld"["6842".index(c)] for i, c in enumerate(pen_steps(w))  # noqa: E731
+                                        if i == 0 or pen_steps(w)[i - 1] != c)
+            draws4 = [(q, w) for q, w in zip(SAMPLE4, SAMPLE4_WANT) if q.startswith(("Draw", "Please draw"))]
+            draws5 = [(q, w) for q, w in zip(SAMPLE2, SAMPLE5_WANT) if q.startswith(("Draw", "Please draw"))]
+            good8 = good8 and ry["world"] == 4 and world_of("toyY") == 4 and len(ry["sample"]) == len(SAMPLE4) == len(SAMPLE2) + 1 \
+                and "desk_world4.py's text" in dgy and "a path named by its legs" in dgy and "paths (a drawing asked for by its legs)" in dgy \
+                and len(draws4) == 5 and all(pen_steps(w) and w.endswith(f"{legs_of(w)}: {pen_steps(w)}") for _, w in draws4 + draws5) \
+                and dict(draws4)["Draw a small path going up, right, up, left."] == "urul: 888666888444" \
+                and dict(draws4)["Draw a medium right hook going left."] == "lur: 444488886666" \
+                and [w for q, w in draws4 if q == "Draw my picture."][-1] == "Your picture is a tiny zigzag going down: drdr: 22662266" \
+                and [w for _, w in draws5] == [w for q, w in draws4 if "path" not in q] \
+                and [w for q, w in zip(SAMPLE2, SAMPLE5_WANT) if not q.startswith("Draw")] \
+                == [w for q, w in zip(SAMPLE2, SAMPLE2_WANT) if not q.startswith("Draw")] \
+                and dy["n_path"] > 0 and dy["n_outright"] > 0 \
+                and all(k in dy for k in ("path", "path_old", "path_new_size", "path_of_held", "path_never", "n_path_never")) \
+                and ry["reopened"]["same"] == ry["reopened"]["lines"] and "path" not in rx["fresh"]["draw"]
+            note8 += f"; picture world 4 too, with {dy['n_path']} paths and {dy['n_outright']} named shapes asked outright in its test text"
+            use_world(1)
             torch.set_num_threads(threads)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS = keep
@@ -860,7 +920,9 @@ def check():
          "practice, the drawings scored apart after a correction and after a change of one word, questions about one "
          "word scored apart, its own sample session closed and opened again, its digest; a set keeps its world, and "
          "world 1 is untouched; a set of picture world 3 (desk_world3.py) does the same with the picture said before "
-         "it is drawn from memory, and only those replies differ", good8 and v1.dw is _WORLD1["dw"] and v1.SAMPLE is _WORLD1["sample"][0], note8)
+         "it is drawn from memory, and only those replies differ; a set of picture world 4 (desk_world4.py) does the "
+         "same with a drawing's legs said before its steps and with paths scored apart from named shapes, and world "
+         "5's sample session is world 4's without the path", good8 and v1.dw is _WORLD1["dw"] and v1.SAMPLE is _WORLD1["sample"][0], note8)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 

@@ -15,7 +15,9 @@ picture is a big line going up." then "Draw my picture."), and what comes back i
 The same is done for as many practised pictures that differ from the held-back ones in size alone, as a check
 that the sorting calls a right drawing right. A set's own picture world is used (circuit_v1_long.world_of). In
 picture world 3 a drawing from memory says the picture first: its steps are sorted as above, and beside them it
-is noted whether the words said were the picture's own and whether the steps are those of the words said.
+is noted whether the words said were the picture's own and whether the steps are those of the words said. In
+picture worlds 4 and 5 every drawing says its legs before its steps, a letter a leg: it is also noted whether the
+letters said were the picture's own and whether the steps are those of the letters said.
 
 usage (from lane_bench/; the networks must be where circuit_v1.net_path looks):
   python -I -B -u circuit_v1_heldback_look.py check
@@ -53,13 +55,30 @@ def sibling(p):
     return next(q for q in (((p[0] + i) % n, p[1], p[2]) for i in range(1, n)) if q not in dw.HELD)
 
 
+LETTERS = "ruld"                                             # a leg's letter where legs are said first: desk_world2.LETTERS
+
+
+def parts_in(reply):
+    """A drawing's three parts: (the words said first, the letters of the legs said first, the pen steps). Words
+    only where the picture is said first (picture worlds 3 to 5, from memory), letters only where legs are
+    (worlds 4 and 5); ("", "", "") where the reply ends in no steps."""
+    bits = (reply or "").split(": ")
+    if not bits[-1] or not set(bits[-1]) <= set(dw.STEPS):
+        return "", "", ""
+    lettered = len(bits) > 1 and bool(bits[-2]) and set(bits[-2]) <= set(LETTERS)
+    return ": ".join(bits[:-2] if lettered else bits[:-1]), (bits[-2] if lettered else ""), bits[-1]
+
+
 def steps_in(reply):
     """The pen steps of a reply and the words before them: ("", steps) for a plain drawing, (words, steps) where
-    the picture is said first (picture world 3), ("", "") where there are no steps."""
-    head, sep, tail = (reply or "").rpartition(": ")
-    if tail and set(tail) <= set(dw.STEPS):
-        return (head if sep else ""), tail
-    return "", ""
+    the picture is said first, ("", "") where there are no steps."""
+    words, _, steps = parts_in(reply)
+    return words, steps
+
+
+def letters_of(steps):
+    """The letters of a run of steps' own legs."""
+    return "".join(LETTERS[dw.STEPS.index(d)] for d, _ in legs(steps))
 
 
 def sort_reply(p, reply):
@@ -95,9 +114,13 @@ def look(arm, pictures):
             said, steps = steps_in(reply)
             row = dict(picture=w, how=how, want=dw.strokes(p), reply=reply, kind=kind, what=what,
                        echo_right=echo == f"Okay, your picture is {w}.")
-            if said:                                         # picture world 3, from memory: the words said, then the steps
+            if said:                                         # picture worlds 3 to 5, from memory: the words said, then the steps
                 them = [q for q in dw.PICTURES if said == f"Your picture is {dw.words(q)}"]
                 row.update(said_right=said == f"Your picture is {w}", steps_fit_words=bool(them) and dw.strokes(them[0]) == steps)
+            letters = parts_in(reply)[1]
+            if letters:                                      # picture worlds 4 and 5: the legs said, then the steps
+                row.update(legs_said=letters, legs_right=letters == letters_of(dw.strokes(p)),
+                           steps_fit_legs=letters == letters_of(steps) and len({n for _, n in legs(steps)}) == 1)
             rows.append(row)
     return rows
 
@@ -126,7 +149,10 @@ def run(set_, name, seeds):
                          if any(swap.values()) else "")
                       + (f"; the words said first were right {sum(r['said_right'] for r in mine if 'said_right' in r)} times and "
                          f"the steps fitted the words said {sum(r['steps_fit_words'] for r in mine if 'said_right' in r)} times"
-                         if any("said_right" in r for r in mine) else ""), flush=True)
+                         if any("said_right" in r for r in mine) else "")
+                      + (f"; the legs said first were right {sum(r['legs_right'] for r in mine if 'legs_right' in r)} times and "
+                         f"the steps were those legs at one length {sum(r['steps_fit_legs'] for r in mine if 'legs_right' in r)} times"
+                         if any("legs_right" in r for r in mine) else ""), flush=True)
     path = v1.OUT / set_ / "heldback_look.json"
     path.write_text(json.dumps(dict(set=set_, arm=name, world=vl.WORLD, seeds=list(seeds), kinds=KINDS, rows=out), indent=1))
     print(f"written: {path.relative_to(HERE)}")
@@ -157,6 +183,11 @@ def check():
             and sort_reply(p, "62862")[0] == "other steps" \
             and steps_in(f"Your picture is {dw.words(p)}: {want}") == (f"Your picture is {dw.words(p)}", want) \
             and sort_reply(p, f"Your picture is {dw.words(p)}: {want}")[0] == "right" and steps_in("Hello!") == ("", "") \
+            and parts_in(f"Your picture is {dw.words(p)}: {letters_of(want)}: {want}") == (f"Your picture is {dw.words(p)}", letters_of(want), want) \
+            and parts_in(f"{letters_of(want)}: {want}") == ("", letters_of(want), want) and parts_in(want) == ("", "", want) \
+            and sort_reply(p, f"Your picture is {dw.words(p)}: {letters_of(want)}: {want}")[0] == "right" \
+            and sort_reply(p, f"{letters_of(sib)}: {sib}")[0] == "other size" and parts_in("ruld: Hello!") == ("", "", "") \
+            and letters_of("666888444222") == "ruld" and letters_of("22") == "d" \
             and sort_reply(p, "I don't know.")[0] == "not steps" and sort_reply(p, "")[0] == "not steps"
         good2 &= all(sibling(q) not in dw.HELD and sibling(q)[1:] == q[1:] and sibling(q)[0] != q[0] for q in dw.HELD) \
             and all("".join(d * n for d, n in legs(dw.strokes(q))) == dw.strokes(q) for q in dw.PICTURES)
@@ -164,7 +195,8 @@ def check():
     use_world(sys.modules["desk_world"])
     tell("1. the sorting, in both picture worlds: the picture's own steps are right, a size-sibling's are the other "
          "size, legs of two lengths are mixed legs, another picture's steps are another picture with the words that "
-         "differ, loose steps are other steps, words are not steps", good1, note.rstrip("; "))
+         "differ, loose steps are other steps, words are not steps; words and legs said before the steps are told "
+         "apart from them", good1, note.rstrip("; "))
     tell("2. every held-back picture has a practised picture that differs in size alone, and legs() reads a drawing "
          "back whole", good2)
     print("selftest " + ("passed" if ok else "FAILED"), flush=True)

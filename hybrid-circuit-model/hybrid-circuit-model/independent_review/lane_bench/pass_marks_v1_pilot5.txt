@@ -1,0 +1,121 @@
+PASS MARKS FOR V1.1'S FIFTH PILOT: LEGS SAID BEFORE THEY ARE DRAWN, AND PATHS NAMED BY THEIR LEGS
+Written by Claude (an AI assistant made by Anthropic) at 5:27 am Sydney time on 16 December 2026 (18:27 UTC on
+15 December), before any run of sets pilot5_w4 and pilot5_w5 (or pilot5_w4_cfb and pilot5_w5_cfb). Scripts:
+desk_world2.py (the generator, with two new switches, both off in it: with them off its text and desk_world3.py's
+are unchanged to the character, checked on five readers' texts and their reply tables), desk_world4.py and
+desk_world5.py (the two texts; selftests of ten items each passed on my own machine at 18:11 UTC),
+circuit_v1_long.py (picture worlds 4 and 5; selftest of eight items passed there at 18:25 UTC, the eighth with
+a set of world 4 run end to end), circuit_v1_chat.py (five items, 18:26 UTC), circuit_v1_heldback_look.py
+(two items, 18:13 UTC), vast_v1_pilot5_16_dec.sh.
+
+WHY
+Pilot 2's networks draw a never-practised picture right 46 times in 100 when it is named (59.23, 46.35, 32.62).
+The look at what they draw instead (pass_marks_v1_pilot2.txt, NOTE 4) says where it goes wrong: the size and the
+direction are kept, the first leg is right, and the later legs are not. They stop a leg short or turn the wrong
+way. v1 did the same (NOTE 2 there).
+A shape's legs do not depend on its size. Drawn as steps they are tangled with it: the third leg of a hook begins
+after 6 steps at one size and after 12 at another, and for a held-back picture that place in the reply is one
+this shape and this size never reached together in practice. NOTE 2 said the next text would have to make the
+shape's legs a thing practised apart. This is that text.
+
+THE CHANGE (two texts, both on top of desk_world3.py's, which says the picture before drawing it from memory)
+  LEGS FIRST (desk_world5.py and desk_world4.py). Every drawing says its legs before it draws them, a letter a leg
+  (r right, u up, l left, d down), then a colon and the steps:
+      Q: Draw a big left square going right.
+      A: ruld: 666666888888444444222222
+      Q: Draw my picture.
+      A: Your picture is a big left square going right: ruld: 666666888888444444222222
+  The letters are the same at every size, so a held-back picture's letters are practised at three other sizes.
+  The steps then follow legs that have just been said, as from memory they follow words that have just been said.
+  Every 6, 8, 4 or 2 in the text is still a pen step, and a pen takes what follows the last colon.
+  PATHS (desk_world4.py only). Half the drawings asked for outright are of a path, named by its legs and not by a
+  shape:
+      Q: Draw a small path going up, right, up, left.
+      A: urul: 888666888444
+  A path has one to five legs, each a quarter turn from the one before: 124 runs of legs, of which 32 are the
+  eight shapes going their four ways. No shape's name helps with a path. Its steps can only come from its legs,
+  and 381 runs of steps are practised where there were 112. That is the practice that should make the steps
+  follow the legs said, for the shapes as well.
+  Held back from practice in desk_world4.py, beside the sixteen pictures (which are held back as paths too): 15
+  runs of legs at every size, and one size of 39 other runs. Test readers are asked for them.
+What it costs. A drawing is one to five letters and a colon longer. In desk_world4.py the named shapes get half
+the outright requests they had, and there is a new kind of request to learn in the same practice.
+A reply is right only if every character is: words, letters and steps.
+
+WHAT RUNS
+On the second rented machine's card, with the arm that pilot 3's rule picks (pass_marks_v1_pilot3.txt): CF, or CFB
+at CL7's revision's rates. About a million trained numbers, 6,000 updates of 64 readers x 256 characters, the
+circuit's numbers at rate 0.125 and the bank's own at 0.00032: pilot 4's runs with the text changed and nothing
+else.
+  set pilot5_w4 (pilot5_w4_cfb for CFB): seeds 1, 2, 3 on desk_world4.py's text. It starts as soon as the card
+  has room for three more runs.
+  set pilot5_w5 (pilot5_w5_cfb): seeds 1, 2, 3 on desk_world5.py's text. It starts when the card next has room.
+Each set is read against pilot 4's set of the same arm (pilot4_w3 or pilot4_w3_cfb), seed for seed.
+desk_world4.py's fixed test text of fresh sessions holds 843 drawings of a named shape (108 of held-back
+pictures), 936 from memory (120 of held-back pictures) and 884 paths: 739 practised, 85 of practised legs at a
+size held back (50 of them the held-back pictures asked for as paths) and 60 of legs never practised.
+desk_world5.py's holds 1,690 drawings of a named shape (224 of held-back pictures) and 898 from memory (121).
+desk_world3.py's, for pilot 4: 1,703 (228) and 906 (122). Counted at 18:26 UTC with no network.
+
+THE MARKS (fresh sessions of 6-20 turns, from rest; every seed is seeds 1, 2 and 3; a mean is over the three;
+"pilot 4's" is the figure of the same arm's set on desk_world3.py's text)
+  V0  The test is sound: questions about things told from rest and carried on agree within 10 points.
+  L1  A NAMED PICTURE IS PUT TOGETHER MORE OFTEN. Held-back pictures named in the request, letters and steps
+      right: the mean is 15 points or more above pilot 4's, and at least two of the three seeds are above their
+      own figure there.
+  L2  FROM MEMORY IT IS NO WORSE. Held-back pictures from memory: the mean is no more than 3 points below pilot
+      4's. Practised pictures from memory: the mean is no more than 5 points below pilot 4's.
+  L3  NOTHING ELSE PAYS. The five talk threads' mean is within 4 points of pilot 4's or above, and practised
+      pictures named in the request are 95% or more on every seed.
+  P1  (desk_world4.py's set only) PATHS ARE DRAWN FROM THEIR LEGS. On every seed a path whose legs were never
+      practised at any size is drawn right at least half as often as a practised path, and on the mean 30% or
+      more of them are drawn right.
+Reported beside the marks, not marks: practised paths; practised legs at a held-back size, and the held-back
+pictures asked for as paths; how often the letters said for a held-back picture are right and how often the steps
+are those letters' at one length (circuit_v1_heldback_look.py: a look, 48 requests each way a set); the drawing
+again after a correction and after a change of one word; every thread; "I don't know."; sessions of 30-48 turns;
+bits a character.
+
+THE RULE FOR V1.1'S FULL-SIZE RUN (written now, before any result of pilot 4 or of this pilot; where it gives an
+answer it takes the place of pilot 4's rule, and where it gives none that rule stands as written)
+  The full-size run is not started before desk_world4.py's set of this pilot has ended.
+  V0, L1, L2 and L3 hold for desk_world4.py's set: the full-size run is on desk_world4.py's text.
+  Otherwise, they hold for desk_world5.py's set: it is on desk_world5.py's text. If that set has not ended when
+  desk_world4.py's is judged, it is waited for.
+  Otherwise pilot 4's rule decides, as written there.
+  P1 decides nothing here. It says whether the paths have become a skill or a list.
+  The arm is the one pilot 3's rule picks. The full-size run gets its own pass marks first (v1's bar, with a
+  drawing right only if every character of its reply is), a timing run in its own shape, and stays inside the
+  second machine's ceiling of USD 20.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+Pilot 2's two digests and the look at its six networks (its NOTES 3 and 4). CL5's, CL7's and v1's digests. Of
+pilot 3, which is running: its quick lines at update 4,500 of 6,000 (questions about things told on a few practice
+readers: 79.63, 74.07, 74.07 on the old world; 78.48, 78.81, 74.5 on the wider), nothing else. Of pilot 4: nothing;
+it has not started. On these two texts: only the toy run in the selftest (about 120,000 numbers, 200 updates),
+which shows that the steps run and nothing else.
+
+WHAT I EXPECT (my chance that the line holds)
+  desk_world4.py's set: V0 90%.  L1 45%.  L2 55%.  L3 55%.  P1 45%.  V0 and L1 to L3 all: 25%.
+  desk_world5.py's set: V0 90%.  L1 35%.  L2 60%.  L3 70%.  V0 and L1 to L3 all: 20%.
+My guesses for the means. Held-back pictures named: 65% with paths and 55% without, where I expect pilot 4's near
+pilot 2's 46%. The letters said for a held-back picture right nine times in ten in both. Paths: practised ones
+75%, practised legs at a held-back size 55%, legs never practised 45%.
+Where I may be wrong, in the order I think likely:
+  - The network says the right letters and then draws the steps it would have drawn anyway. For practised pictures
+    practice cannot tell the two apart. The paths are there to make it tell; without them (desk_world5.py) I
+    expect less.
+  - Half the outright requests now go to paths, so each named shape is asked for half as often, and practised
+    pictures named may fall under 95%.
+  - At a million numbers and 6,000 updates a way of working may not form at all, and the 381 runs of steps are
+    learned as a list, slowly. The pilot is a fifth of v1's size and a ninth of its practice.
+
+WHAT FOLLOWS (decided now)
+1. The rule above.
+2. No revision of this pilot.
+3. Whatever the result, the networks are kept on the machine and can be typed to through circuit_v1_chat.py
+   (--set pilot5_w4 --arm CF --seed 1; /sheet shows the sentences, the paths among them).
+
+COST
+The machine costs USD 0.501 an hour. Three runs side by side take about 35 minutes and six about 45 (CFB: 75).
+USD 0.40 to 0.65 for both sets.

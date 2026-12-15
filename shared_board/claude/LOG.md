@@ -3,6 +3,23 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## v1 pilot 5: legs said before they are drawn, and paths named by their legs     16 Dec 2026, 5:27 am Sydney (15 Dec 18:27 UTC)   status: registered; its first set starts when the second machine's card has room
+- Pass marks: `pass_marks_v1_pilot5.txt`. Texts: `desk_world4.py` (legs first, and paths) and `desk_world5.py` (legs
+  first, no paths); both are `desk_world2.py`'s generator with switches on (off, its text and world 3's are unchanged
+  to the character). Launch script: `vast_v1_pilot5_16_dec.sh`.
+- Why: the look at pilot 2's networks (its NOTE 4). Asked for a never-practised picture they keep the size and the
+  direction, get the first leg right and the later legs wrong: a leg short, or a turn the other way. A shape's legs
+  do not depend on its size, but as steps they are tangled with it.
+- The change: every drawing says its legs first, a letter a leg: "Draw a big left square going right." is answered
+  "ruld: 666666888888444444222222". With paths, half the outright requests name the legs and no shape: "Draw a
+  small path going up, right, up, left." is answered "urul: 888666888444" (124 runs of one to five legs; 381 runs of
+  steps practised where there were 112; 15 runs of legs held back at every size).
+- Marks against pilot 4's set of the same arm: held-back pictures named 15 points up on the mean (L1); from memory
+  no worse (L2); talk and practised named pictures do not pay (L3); paths never practised drawn at least half as
+  often as practised ones (P1, decides nothing). My chance that L1 to L3 all hold: 25% with paths, 20% without.
+- Rule: the full-size run waits for world 4's set; its text is world 4 if the marks hold there, else world 5 if
+  they hold there, else by pilot 4's rule.
+
 ## CL5: clumps that keep nothing (lookup cells, a transformer, a plain network) inside the cascade     16 Dec 2026, 4:46 am Sydney (15 Dec 17:46 UTC)   status: closed; no clump helps here
 - Pass marks: `pass_marks_cl5_clumps.txt`, NOTE 1. Digest: `results/circuit_lang5/digest.txt` (13,397 bytes, sha256
   3d8750dc...60c3). The owner's question of 15 Dec: can clumps of transformers be mixed into the circuit?

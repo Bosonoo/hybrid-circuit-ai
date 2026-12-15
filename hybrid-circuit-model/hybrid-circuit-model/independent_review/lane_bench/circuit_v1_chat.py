@@ -66,9 +66,20 @@ SHEET3 = SHEET2.replace("(desk_world2.py:", "(desk_world3.py:").replace(
     "    draw       Draw my picture.              (from memory: it says the picture, then draws it on the same line)")
 
 
+SHEET5 = SHEET3.replace("(desk_world3.py:", "(desk_world5.py:").replace(
+    "A drawing is a reply made of pen steps, one a beat: 6 right, 8 up, 4 left, 2 down. This script shows the line.",
+    "A drawing says its legs first, a letter a leg (r right, u up, l left, d down), then a colon and the pen steps,\n"
+    "one a beat: 6 right, 8 up, 4 left, 2 down (\"ruld: 666888444222\"). This script shows the line the steps make.")
+SHEET4 = SHEET5.replace("(desk_world5.py:", "(desk_world4.py:").replace(
+    "Please draw a big zigzag going up.    (named in the request)",
+    "Please draw a big zigzag going up.    (named in the request)\n"
+    "    a path     Draw a small path going up, right, up, left.   Please draw a big path going down, left.\n"
+    "               (one to five legs, each a quarter turn from the one before; no leg goes straight on or back)")
+
+
 def sheet():
     """What the set's network was taught to understand: by its picture world."""
-    return {1: SHEET, 2: SHEET2, 3: SHEET3}[vl.WORLD]
+    return {1: SHEET, 2: SHEET2, 3: SHEET3, 4: SHEET4, 5: SHEET5}[vl.WORLD]
 
 
 def chat_file(set_, name, seed, place):
@@ -205,6 +216,14 @@ def check():
             wants3 = [w for _, w in vl.dw.reread("Q: My picture is a big line going up.\nA: x\nQ: Draw my picture.\nA: x\n")]
             third = SHEET3 != SHEET2 and sheet() == SHEET3 and "it says the picture, then draws it" in SHEET3 \
                 and wants3[1] == "Your picture is a big line going up: 888888" and vl.pen_steps(wants3[1]) == "888888"
+            vl.use_world(4)                                  # world 4: legs first, and paths
+            wants4 = [w for _, w in vl.dw.reread("Q: My picture is a big line going up.\nA: x\nQ: Draw my picture.\nA: x\n"
+                                                 "Q: Draw a tiny path going left, down, left.\nA: x\n")]
+            third = third and sheet() == SHEET4 and "a path     Draw a small path going up, right, up, left." in SHEET4 \
+                and "ruld: 666888444222" in SHEET4 and "a path" not in SHEET5 and "ruld: 666888444222" in SHEET5 \
+                and wants4[1:] == ["Your picture is a big line going up: u: 888888", "ldl: 442244"] \
+                and [vl.pen_steps(w) for w in wants4[1:]] == ["888888", "442244"] \
+                and cc.strange("Draw a tiny path going left, down, left.") == []
             vl.use_world(1)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS, cc.tw = keep
@@ -220,7 +239,7 @@ def check():
     tell("5. a set of picture world 2 opens with its own world: the replies to changes of one word and to questions about "
          "one word are worked out without the network, its sample session is said as its test said it, the sheet is "
          "that world's, and a set of world 1 opens as before afterwards; world 3's sheet and right replies say the "
-         "picture before the drawing from memory", wide and back and third)
+         "picture before the drawing from memory; world 4's say the legs before the steps and have paths", wide and back and third)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all
 

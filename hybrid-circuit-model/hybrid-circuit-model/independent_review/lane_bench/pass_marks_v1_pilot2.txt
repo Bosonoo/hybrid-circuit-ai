@@ -120,3 +120,28 @@ his answer about v1. He has now given it, and has said to carry on. If W1 and W2
 first full-size run, without asking again, under its own pass marks and inside the second machine's ceiling of
 USD 20. Rules 2 to 5 stand as written.
 The job that waits for CL7's revision to end and then starts the six runs is set again now.
+
+NOTE 2 (3:21 am Sydney time on 16 December, 16:21 UTC on 15 December; no run of this pilot has started): A LOOK AT
+WHAT V1 DRAWS FOR ITS HELD-BACK PICTURES, AND WHAT IT DOES TO MY EXPECTATIONS
+With v1's three networks now in my own workspace I asked each one for each of its eight held-back pictures, from
+rest, named in the request and from memory (circuit_v1_heldback_look.py; results/circuit_v1/run2/
+heldback_look.json; 24 requests each way, so a look and not a measurement).
+  Named: 6 right (5, 1 and 0 by seed, as the test's 53, 15 and 1% would lead one to expect). In 16 it draws a
+  practised picture instead, and in 15 of those 16 the picture drawn has the size and the direction asked for
+  and another shape: one leg too many or too few (a line for a corner, a square for a hook). Never once the
+  same shape at the other size. 2 are steps that are no picture.
+  From memory: 2 right; 6 the same picture at the other size; 15 another practised picture (9 with another
+  shape, 6 going another way); 1 no picture. When it is told a held-back picture, its "Okay, your picture is
+  ..." says the picture right 17 times in 24: seven times it already says a practised picture instead.
+  The eight practised pictures that differ from the held-back ones in size alone: 24 of 24 right both ways.
+So WHY above is wrong in one thing. I wrote that v1 had not learned what a size does. It has: a named picture
+comes out at the size and in the direction asked. What it has not got apart from the whole picture is the shape:
+how many legs, and which way to turn. It draws the legs it is sure of and then stops or carries on as a picture
+it knows would.
+What that changes. The wider world still gives it what it lacks: a shape going a way is met at three other leg
+lengths where it was met at one, and "Make it a zigzag." changes the shape alone while the size and the direction
+stay in memory. But four sizes were chosen to teach size, which was not the trouble, and one shape is still
+missing for every size and direction, as in desk_world.py. I leave the text as registered and lower one chance:
+W1 from 55% to 45%. W2 stays at 35%, W3 at 60%, W4 at 65%.
+After the six runs the same look is taken at each of them (not a mark): if the wider world's networks still keep
+the size and direction and swap the shape, the next text has to make the shape's legs a thing practised apart.

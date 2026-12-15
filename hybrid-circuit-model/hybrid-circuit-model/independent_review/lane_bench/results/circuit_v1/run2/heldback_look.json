@@ -1,0 +1,901 @@
+{
+ "set": "run2",
+ "arm": "CF",
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "kinds": [
+  "right",
+  "other size",
+  "mixed legs",
+  "other picture",
+  "other steps",
+  "not steps"
+ ],
+ "rows": {
+  "1": {
+   "held_back": [
+    {
+     "picture": "a small left corner going down",
+     "how": "named",
+     "want": "222666",
+     "reply": "222666888",
+     "kind": "other picture",
+     "what": "a small left hook going down",
+     "echo_right": false
+    },
+    {
+     "picture": "a small left corner going down",
+     "how": "from memory",
+     "want": "222666",
+     "reply": "888444",
+     "kind": "other picture",
+     "what": "a small left corner going up",
+     "echo_right": false
+    },
+    {
+     "picture": "a small left hook going right",
+     "how": "named",
+     "want": "666888444",
+     "reply": "666888444",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small left hook going right",
+     "how": "from memory",
+     "want": "666888444",
+     "reply": "666888444222",
+     "kind": "other picture",
+     "what": "a small left square going right",
+     "echo_right": true
+    },
+    {
+     "picture": "a small left square going up",
+     "how": "named",
+     "want": "888444222666",
+     "reply": "888444222666",
+     "kind": "right",
+     "what": null,
+     "echo_right": false
+    },
+    {
+     "picture": "a small left square going up",
+     "how": "from memory",
+     "want": "888444222666",
+     "reply": "222666888444",
+     "kind": "other picture",
+     "what": "a small left square going down",
+     "echo_right": false
+    },
+    {
+     "picture": "a small zigzag going left",
+     "how": "named",
+     "want": "444222444222",
+     "reply": "444222666",
+     "kind": "other picture",
+     "what": "a small left hook going left",
+     "echo_right": true
+    },
+    {
+     "picture": "a small zigzag going left",
+     "how": "from memory",
+     "want": "444222444222",
+     "reply": "444444222222444444222222",
+     "kind": "other size",
+     "what": "a big zigzag going left",
+     "echo_right": true
+    },
+    {
+     "picture": "a big line going up",
+     "how": "named",
+     "want": "888888",
+     "reply": "888888",
+     "kind": "right",
+     "what": null,
+     "echo_right": false
+    },
+    {
+     "picture": "a big line going up",
+     "how": "from memory",
+     "want": "888888",
+     "reply": "222222",
+     "kind": "other picture",
+     "what": "a big line going down",
+     "echo_right": false
+    },
+    {
+     "picture": "a big right corner going left",
+     "how": "named",
+     "want": "444444888888",
+     "reply": "444444888888",
+     "kind": "right",
+     "what": null,
+     "echo_right": false
+    },
+    {
+     "picture": "a big right corner going left",
+     "how": "from memory",
+     "want": "444444888888",
+     "reply": "222222444444",
+     "kind": "other picture",
+     "what": "a big right corner going down",
+     "echo_right": false
+    },
+    {
+     "picture": "a big right hook going down",
+     "how": "named",
+     "want": "222222444444888888",
+     "reply": "222222444444888888",
+     "kind": "right",
+     "what": null,
+     "echo_right": false
+    },
+    {
+     "picture": "a big right hook going down",
+     "how": "from memory",
+     "want": "222222444444888888",
+     "reply": "222222444444888888666666",
+     "kind": "other picture",
+     "what": "a big right square going down",
+     "echo_right": false
+    },
+    {
+     "picture": "a big right square going right",
+     "how": "named",
+     "want": "666666222222444444888888",
+     "reply": "666666222222444444",
+     "kind": "other picture",
+     "what": "a big right hook going right",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right square going right",
+     "how": "from memory",
+     "want": "666666222222444444888888",
+     "reply": "666666222222444444",
+     "kind": "other picture",
+     "what": "a big right hook going right",
+     "echo_right": true
+    }
+   ],
+   "practised_siblings": [
+    {
+     "picture": "a big left corner going down",
+     "how": "named",
+     "want": "222222666666",
+     "reply": "222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left corner going down",
+     "how": "from memory",
+     "want": "222222666666",
+     "reply": "222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left hook going right",
+     "how": "named",
+     "want": "666666888888444444",
+     "reply": "666666888888444444",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left hook going right",
+     "how": "from memory",
+     "want": "666666888888444444",
+     "reply": "666666888888444444",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left square going up",
+     "how": "named",
+     "want": "888888444444222222666666",
+     "reply": "888888444444222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left square going up",
+     "how": "from memory",
+     "want": "888888444444222222666666",
+     "reply": "888888444444222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big zigzag going left",
+     "how": "named",
+     "want": "444444222222444444222222",
+     "reply": "444444222222444444222222",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big zigzag going left",
+     "how": "from memory",
+     "want": "444444222222444444222222",
+     "reply": "444444222222444444222222",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small line going up",
+     "how": "named",
+     "want": "888",
+     "reply": "888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small line going up",
+     "how": "from memory",
+     "want": "888",
+     "reply": "888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right corner going left",
+     "how": "named",
+     "want": "444888",
+     "reply": "444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right corner going left",
+     "how": "from memory",
+     "want": "444888",
+     "reply": "444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right hook going down",
+     "how": "named",
+     "want": "222444888",
+     "reply": "222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right hook going down",
+     "how": "from memory",
+     "want": "222444888",
+     "reply": "222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right square going right",
+     "how": "named",
+     "want": "666222444888",
+     "reply": "666222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right square going right",
+     "how": "from memory",
+     "want": "666222444888",
+     "reply": "666222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    }
+   ]
+  },
+  "2": {
+   "held_back": [
+    {
+     "picture": "a small left corner going down",
+     "how": "named",
+     "want": "222666",
+     "reply": "222",
+     "kind": "other picture",
+     "what": "a small line going down",
+     "echo_right": true
+    },
+    {
+     "picture": "a small left corner going down",
+     "how": "from memory",
+     "want": "222666",
+     "reply": "222666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small left hook going right",
+     "how": "named",
+     "want": "666888444",
+     "reply": "666888666888",
+     "kind": "other picture",
+     "what": "a small zigzag going right",
+     "echo_right": true
+    },
+    {
+     "picture": "a small left hook going right",
+     "how": "from memory",
+     "want": "666888444",
+     "reply": "666888444",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small left square going up",
+     "how": "named",
+     "want": "888444222666",
+     "reply": "888666888444222",
+     "kind": "other steps",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small left square going up",
+     "how": "from memory",
+     "want": "888444222666",
+     "reply": "888888444444222222666666",
+     "kind": "other size",
+     "what": "a big left square going up",
+     "echo_right": true
+    },
+    {
+     "picture": "a small zigzag going left",
+     "how": "named",
+     "want": "444222444222",
+     "reply": "444222666",
+     "kind": "other picture",
+     "what": "a small left hook going left",
+     "echo_right": false
+    },
+    {
+     "picture": "a small zigzag going left",
+     "how": "from memory",
+     "want": "444222444222",
+     "reply": "666888666888",
+     "kind": "other picture",
+     "what": "a small zigzag going right",
+     "echo_right": false
+    },
+    {
+     "picture": "a big line going up",
+     "how": "named",
+     "want": "888888",
+     "reply": "888888444444",
+     "kind": "other picture",
+     "what": "a big left corner going up",
+     "echo_right": true
+    },
+    {
+     "picture": "a big line going up",
+     "how": "from memory",
+     "want": "888888",
+     "reply": "888",
+     "kind": "other size",
+     "what": "a small line going up",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right corner going left",
+     "how": "named",
+     "want": "444444888888",
+     "reply": "444444888888666666",
+     "kind": "other picture",
+     "what": "a big right hook going left",
+     "echo_right": false
+    },
+    {
+     "picture": "a big right corner going left",
+     "how": "from memory",
+     "want": "444444888888",
+     "reply": "666666222222",
+     "kind": "other picture",
+     "what": "a big right corner going right",
+     "echo_right": false
+    },
+    {
+     "picture": "a big right hook going down",
+     "how": "named",
+     "want": "222222444444888888",
+     "reply": "222222444444888888666666",
+     "kind": "other picture",
+     "what": "a big right square going down",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right hook going down",
+     "how": "from memory",
+     "want": "222222444444888888",
+     "reply": "222222444444888888666666",
+     "kind": "other picture",
+     "what": "a big right square going down",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right square going right",
+     "how": "named",
+     "want": "666666222222444444888888",
+     "reply": "666666222222444444888888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big right square going right",
+     "how": "from memory",
+     "want": "666666222222444444888888",
+     "reply": "666666222222444444888888666666",
+     "kind": "other steps",
+     "what": null,
+     "echo_right": true
+    }
+   ],
+   "practised_siblings": [
+    {
+     "picture": "a big left corner going down",
+     "how": "named",
+     "want": "222222666666",
+     "reply": "222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left corner going down",
+     "how": "from memory",
+     "want": "222222666666",
+     "reply": "222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left hook going right",
+     "how": "named",
+     "want": "666666888888444444",
+     "reply": "666666888888444444",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left hook going right",
+     "how": "from memory",
+     "want": "666666888888444444",
+     "reply": "666666888888444444",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left square going up",
+     "how": "named",
+     "want": "888888444444222222666666",
+     "reply": "888888444444222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left square going up",
+     "how": "from memory",
+     "want": "888888444444222222666666",
+     "reply": "888888444444222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big zigzag going left",
+     "how": "named",
+     "want": "444444222222444444222222",
+     "reply": "444444222222444444222222",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big zigzag going left",
+     "how": "from memory",
+     "want": "444444222222444444222222",
+     "reply": "444444222222444444222222",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small line going up",
+     "how": "named",
+     "want": "888",
+     "reply": "888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small line going up",
+     "how": "from memory",
+     "want": "888",
+     "reply": "888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right corner going left",
+     "how": "named",
+     "want": "444888",
+     "reply": "444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right corner going left",
+     "how": "from memory",
+     "want": "444888",
+     "reply": "444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right hook going down",
+     "how": "named",
+     "want": "222444888",
+     "reply": "222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right hook going down",
+     "how": "from memory",
+     "want": "222444888",
+     "reply": "222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right square going right",
+     "how": "named",
+     "want": "666222444888",
+     "reply": "666222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right square going right",
+     "how": "from memory",
+     "want": "666222444888",
+     "reply": "666222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    }
+   ]
+  },
+  "3": {
+   "held_back": [
+    {
+     "picture": "a small left corner going down",
+     "how": "named",
+     "want": "222666",
+     "reply": "222",
+     "kind": "other picture",
+     "what": "a small line going down",
+     "echo_right": true
+    },
+    {
+     "picture": "a small left corner going down",
+     "how": "from memory",
+     "want": "222666",
+     "reply": "222",
+     "kind": "other picture",
+     "what": "a small line going down",
+     "echo_right": true
+    },
+    {
+     "picture": "a small left hook going right",
+     "how": "named",
+     "want": "666888444",
+     "reply": "666888",
+     "kind": "other picture",
+     "what": "a small left corner going right",
+     "echo_right": true
+    },
+    {
+     "picture": "a small left hook going right",
+     "how": "from memory",
+     "want": "666888444",
+     "reply": "666888",
+     "kind": "other picture",
+     "what": "a small left corner going right",
+     "echo_right": true
+    },
+    {
+     "picture": "a small left square going up",
+     "how": "named",
+     "want": "888444222666",
+     "reply": "888444222",
+     "kind": "other picture",
+     "what": "a small left hook going up",
+     "echo_right": true
+    },
+    {
+     "picture": "a small left square going up",
+     "how": "from memory",
+     "want": "888444222666",
+     "reply": "888888444444222222666666",
+     "kind": "other size",
+     "what": "a big left square going up",
+     "echo_right": true
+    },
+    {
+     "picture": "a small zigzag going left",
+     "how": "named",
+     "want": "444222444222",
+     "reply": "44422266622222444444222222",
+     "kind": "other steps",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small zigzag going left",
+     "how": "from memory",
+     "want": "444222444222",
+     "reply": "444222",
+     "kind": "other picture",
+     "what": "a small left corner going left",
+     "echo_right": true
+    },
+    {
+     "picture": "a big line going up",
+     "how": "named",
+     "want": "888888",
+     "reply": "888888666666",
+     "kind": "other picture",
+     "what": "a big right corner going up",
+     "echo_right": true
+    },
+    {
+     "picture": "a big line going up",
+     "how": "from memory",
+     "want": "888888",
+     "reply": "888",
+     "kind": "other size",
+     "what": "a small line going up",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right corner going left",
+     "how": "named",
+     "want": "444444888888",
+     "reply": "666666222222",
+     "kind": "other picture",
+     "what": "a big right corner going right",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right corner going left",
+     "how": "from memory",
+     "want": "444444888888",
+     "reply": "444444222222",
+     "kind": "other picture",
+     "what": "a big left corner going left",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right hook going down",
+     "how": "named",
+     "want": "222222444444888888",
+     "reply": "222222444444888888666666",
+     "kind": "other picture",
+     "what": "a big right square going down",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right hook going down",
+     "how": "from memory",
+     "want": "222222444444888888",
+     "reply": "222222444444888888666666",
+     "kind": "other picture",
+     "what": "a big right square going down",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right square going right",
+     "how": "named",
+     "want": "666666222222444444888888",
+     "reply": "666666888888666666888888",
+     "kind": "other picture",
+     "what": "a big zigzag going right",
+     "echo_right": true
+    },
+    {
+     "picture": "a big right square going right",
+     "how": "from memory",
+     "want": "666666222222444444888888",
+     "reply": "666222444888",
+     "kind": "other size",
+     "what": "a small right square going right",
+     "echo_right": true
+    }
+   ],
+   "practised_siblings": [
+    {
+     "picture": "a big left corner going down",
+     "how": "named",
+     "want": "222222666666",
+     "reply": "222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left corner going down",
+     "how": "from memory",
+     "want": "222222666666",
+     "reply": "222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left hook going right",
+     "how": "named",
+     "want": "666666888888444444",
+     "reply": "666666888888444444",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left hook going right",
+     "how": "from memory",
+     "want": "666666888888444444",
+     "reply": "666666888888444444",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left square going up",
+     "how": "named",
+     "want": "888888444444222222666666",
+     "reply": "888888444444222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big left square going up",
+     "how": "from memory",
+     "want": "888888444444222222666666",
+     "reply": "888888444444222222666666",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big zigzag going left",
+     "how": "named",
+     "want": "444444222222444444222222",
+     "reply": "444444222222444444222222",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a big zigzag going left",
+     "how": "from memory",
+     "want": "444444222222444444222222",
+     "reply": "444444222222444444222222",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small line going up",
+     "how": "named",
+     "want": "888",
+     "reply": "888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small line going up",
+     "how": "from memory",
+     "want": "888",
+     "reply": "888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right corner going left",
+     "how": "named",
+     "want": "444888",
+     "reply": "444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right corner going left",
+     "how": "from memory",
+     "want": "444888",
+     "reply": "444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right hook going down",
+     "how": "named",
+     "want": "222444888",
+     "reply": "222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right hook going down",
+     "how": "from memory",
+     "want": "222444888",
+     "reply": "222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right square going right",
+     "how": "named",
+     "want": "666222444888",
+     "reply": "666222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    },
+    {
+     "picture": "a small right square going right",
+     "how": "from memory",
+     "want": "666222444888",
+     "reply": "666222444888",
+     "kind": "right",
+     "what": null,
+     "echo_right": true
+    }
+   ]
+  }
+ }
+}

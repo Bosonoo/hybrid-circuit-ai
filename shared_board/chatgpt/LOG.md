@@ -3,6 +3,15 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 19:55:44 UTC • Separate rows for base, fresh and revised runs
+
+[158 lines by training seed](RESULTS.md#one-line-per-experiment).
+Added the early platform controls, second sets of pulse and route
+diagnostics, paired screens and pen, held histories and the next
+independent drawing reader. The lower-rank N2R primary test now
+sits next to the stronger full comparison on its own line. No
+new training or grading. The earlier judgments stand.
+
 ## 2026-12-15 19:53:24 UTC • Replay commands, paired settings and first PWN stop checked
 
 [Run book](round2/RUNS.md). The main results table now links

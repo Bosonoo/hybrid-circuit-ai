@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 16:01:34 UTC • FP1 starts, checks and reader fixed
+
+[Reproduction](round2/CASCADE.md#fp1-a-fixed-pulse-after-the-question-has-ended).
+Untrained CPU and CUDA checks passed on all four families including
+gradients, the silent partner, identical triggers, complete swaps
+and three checked practice fingerprints. Score and transfer tests on
+artificial predictions passed. No fitted FP1 work yet. Only the
+colour or silence class at the final step trains the models. The
+input itself requests release, the model can learn to use that signal.
+
 ## 2026-12-15 15:57:21 UTC • FP1 registered, the same trigger for every answer
 
 [Fixed signal and forecasts](round2/pass_marks_FP1.txt). The earlier

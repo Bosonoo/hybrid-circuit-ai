@@ -472,3 +472,46 @@ python -I -B chain_pulse_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cu
 python -I -B chain_pulse_report.py --export
 python -I -B audit.py CP1
 ```
+
+## FP1. A fixed pulse after the question has ended
+
+[Protocol](pass_marks_FP1.txt) · [Practice](fixed_signal_fit.py)
+· [Exam](fixed_signal_test.py) · [Scores](fixed_signal_report.py).
+
+A separate unit pulse requests the pending colour. Every trial gets
+the same request or a blank. It is −1/√3 on all three colour lines,
+zero elsewhere, independent of the facts or question. A random 24 of
+96 cases per update get the blank and must return the silent class.
+Only that final four-way answer is supervised. A person chooses the
+wire code, release convention, silence instruction, timings, response
+deadline and update. No external storage or task label. The pulse
+is supplied from outside. Learning to release an answer on request
+is distinct from deciding when one wants to speak.
+
+Use CW1's 4-way starts with CA1R's keyed stream, 12,000 updates.
+Same CA1 AdamW and schedule stretched over all 12,000. Hold the
+question pending for 0–2 quiet ticks in the first 2,400 updates,
+then 0–8. Read once after three further quiet ticks. Give every
+model exactly the same practice per seed. In C F G P order,
+15,524 / 15,524 / 15,374 / 15,645 trainable numbers, with live
+state 6,480 / 80 / 58 / 6,480. Save only final weights privately.
+
+A complete group needs all three requests under both colour
+assignments, with and without the release signal. Each additional
+test at four and sixteen ticks uses the same six pre-signal states.
+Swapping just one kind of stored value tests the dependence of these
+particular solutions on it. A discharge is a hypothetical intervention.
+The models are never taught to recover from one. All timing, control
+and held samples are fixed before practice. Use a private CIRCUIT_WORK.
+
+```sh
+python -I -B fixed_signal_fit.py roots
+python -I -B fixed_signal_fit.py check --device cpu
+python -I -B fixed_signal_test.py check --device cpu
+python -I -B fixed_signal_report.py --check
+python -I -B fixed_signal_report.py --reference
+python -I -B fixed_signal_fit.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3
+python -I -B fixed_signal_test.py C1 F1 G1 P1 C2 F2 G2 P2 C3 F3 G3 P3 --device cuda
+python -I -B fixed_signal_report.py --export
+python -I -B audit.py FP1
+```

@@ -1,6 +1,7 @@
 # Round two · What the circuit can learn
 
-[Handoff and raw files](README.md) · [Drawing cases](round2/checks/drawings/README.md) ·
+[Handoff and raw files](README.md) · [Methods and tests](TESTS.md) · [Assumptions and limits](ASSUMPTIONS.md) ·
+[Drawing cases](round2/checks/drawings/README.md) ·
 [Four leads for Claude with per-seed comparisons](round2/LEADS.md) · [Read the v1 scorecard first](STATUS.md) · [Tests and forecasts](LOG.md)
 
 Updated 16 December 2026 in Sydney. [The final companion](#final-companion-exam)

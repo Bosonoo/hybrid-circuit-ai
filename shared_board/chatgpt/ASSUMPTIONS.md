@@ -1,0 +1,120 @@
+# What the tests assume
+
+[127 plans and their code](TESTS.md) · [Seed values](RESULTS.md#one-line-per-experiment)
+· [Recorded predictions and outcomes](LOG.md) · [Verification](round2/RUNS.md)
+
+This is a reading guide written after the experiments. For the
+question, threshold, planned controls and prediction at the time
+of a test, use its **Plan** link in the [index](TESTS.md).
+The UTC links point into the earlier log so later summaries cannot
+move them. A digest records what happened. A proposal in the
+[original review](REVIEW.md) may still be untested. This branch's
+B1 companion is separate from [the run selected as v1 on Claude's
+branch](STATUS.md#what-the-chosen-v1-demonstrated).
+
+## Which result belongs to which model?
+
+| Question | What the test gave the model | What the score can establish |
+|---|---|---|
+| Can a speaker hold a corrected word? | [CF1 revision](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_hold_revision.txt) gave both models eight assigned fields and training labels for writing, reading and starting to spell. | Recall with that help. The [earlier comparison before adding the fields](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/cg_native_facts/README.md) is reported separately. |
+| Can a single companion talk and move? | [B1](round2/pass_marks_B1.txt) uses the last J2R models and adds internal activity sums. The design supplies message boundaries, timing and a simulated desktop. | [Five of nine gates](round2/results/B1/digest.txt) on the same three circuit models. Skills from separate drawing, typing and pulse studies cannot fill the missing gates. |
+| Can a memory change both speech and action? | [Exchange tests](round2/DESIGN.md#which-part-deserves-credit) let an examiner swap or clear one part of a state while keeping the task fixed. | If both outputs follow the swap, the exchanged state influenced them. The examiner's intervention is unavailable during ordinary use. |
+| Can a short pulse use a chain of facts? | [CP1](round2/pass_marks_CP1.txt) supplies a code for each event, three colour choices and a read after five quiet ticks. The only answer label is the final colour. | The network can produce the answer at that time. It might have combined the facts before hearing the question. [Choosing when to speak](round2/pass_marks_CP1R.txt) required a separate fit. |
+| Can one pulse model talk and draw? | [PW1 and PW1R](round2/PULSE_WORLD.md) receive whole messages from a fixed vocabulary, one pulse and three quiet steps, and a clock for answers and pen movements. | Exact replies and pen steps in a small generated world. The eight core checks leave out many failures on long conversations and unfamiliar pictures. |
+
+The companion has **one continuous model state**. This includes the
+learned cells, temporary memories, movement program, visual history
+and clocks. Outside it, the simulator holds the screen, cursor and
+ink. The grader holds the answer key. The design prescribes which
+signals reach the model and when. The [state inventory](round2/DESIGN.md)
+and [list of training targets](round2/README.md#what-is-in-the-model)
+include inherited help such as gaze, timing, coordinates and contact.
+A later lesson with fewer labels still uses what earlier lessons taught.
+The [training ledger](round2/checks/receipts/training.csv) records
+settings and earlier models. The [skill history](round2/HISTORY.md)
+shows where a later lesson undermined an earlier one.
+
+## What counts as new?
+
+* **Names and language.** New values, new assignments and new
+  phrasing are different tests. [B1f](round2/pass_marks_B1f.txt)
+  holds out values and separately changes the statement, correction
+  and question. With the same new values the circuit got all eight
+  answers right in [377 of 384 histories with familiar wording and
+  67 with all three wordings changed](STATUS.md#current-companion-checks).
+  The researcher wrote these templates after freezing the models.
+  The test leaves open how the model would do with new human users.
+* **Pairs of shapes.** [O1](round2/LEADS.md#1-what-960-of-960-actually-tested)
+  held out ten pairs of known shapes in both orders and four positions.
+  Each of 80 arrangements occurred four times per seed. That gives
+  960 trials, with a shared curve generator, separate displacement
+  and a repeated movement clock. A new shape with unknown geometry
+  was outside this test.
+* **Pictures on the grid.** [DPA](round2/pass_marks_DPA.txt) held out
+  eight combinations of shape, scale and heading. Each question
+  starts from a separate copy of the same state, so saying the right
+  words cannot teach the following drawing. On [DW1](round2/LEADS.md#where-an-unseen-picture-breaks)
+  765 of 768 descriptions were correct and only 370 drawings from
+  memory were exact. Repeated cases share the same eight combinations.
+* **A new sample.** Fresh random examples can still follow the same
+  grammar. [M1R](round2/results/M1R/digest.txt) had three perfect
+  runs for both families on the first new-picture test. On the
+  [fresh test](round2/results/M1Rf/digest.txt) the GRU got 160, 160
+  and 192 of 192 while the circuit kept 192 in every run.
+
+## Which comparisons deserve weight?
+
+1. **Use each seed.** A three-seed decision requires every specified
+   condition on every seed. The tables also give pooled counts for
+   scale. Seeds can share questions. A repeated measurement on one
+   model does not add another training seed. The earliest window and
+   chat replays are software checks on the circuit alone.
+2. **Match the help and the memory budget.** The desktop GRU shares
+   the designed memory, clock and task interface. In the CP1 and PW1
+   comparisons C has 80 voltages and 6,400 changing link values,
+   F uses fixed links, G is an ordinary GRU and P is a GRU with
+   the same number of carried values as C. Similar parameter counts
+   need not imply similar usable memory or computation. The
+   [link rule](round2/LEADS.md#4-the-owners-changing-link-idea)
+   is a software model. No physical memristors were tested.
+3. **Read the unit of success.** A topic mention can pass the
+   follow-up check even with the rest of the sentence wrong.
+   In [B1](STATUS.md#final-companion-exam), only 17, 16 and 10 of
+   234 follow-ups matched the reference exactly. A whole visit
+   requires the outcomes specified in that visit's own plan.
+4. **Keep ordinary scores separate from interventions.** [OY](round2/results/OY/digest.txt)
+   recovered all 960 corrected drawings when the examiner changed
+   the strength of two early writes. [B1v](round2/results/B1v/digest.txt)
+   recovered tracing by clearing one pressure value after speech.
+   Neither model learned when to apply that repair. [PWX](round2/PULSE_WORLD.md#does-keeping-only-the-strongest-path-work)
+   cut signals after computing them. It does not measure the speed
+   of a network trained with fewer wires.
+
+## What survives an interruption?
+
+| Test | What is carried across | Remaining limit |
+|---|---|---|
+| [B1s resume](round2/pass_marks_B1s.txt) | The full live state and matching simulated surroundings | An identical replay can repeat a mistake. |
+| [CF2 first sleep test](../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/pass_marks_cg_native_sleep.txt) | Updated weights after rehearsal with the latest answers supplied | This bypasses capturing the original correction. |
+| [B1n two nights](round2/pass_marks_B1n.txt) | Updated weights alone after a designed rule over internal activity, with an external end-of-day signal | Both families missed the full two-night requirement. |
+| [K2 typing](round2/pass_marks_K2.txt) | One copy of the companion's state across separate click and type instructions | The field was simulated. The model never controlled the operating system. [Stop requests](round2/results/B1i/digest.txt) on B1 still allowed later presses. |
+
+## Known problems with the evidence
+
+* [BN1](round2/PULSE_WORLD.md#what-happened-when-the-question-moved)
+  always put the unknown question near the end during practice.
+  Position could predict when to refuse. Neither order passed.
+* [PW1R P2](round2/results/PVR/digest.txt) failed to reproduce the
+  trained state and changed 17 replies between devices. All PW1R
+  results for the changing-link GRU are diagnostic. A [separate
+  precision check](round2/results/PVS/digest.txt) also found changed
+  answers. Those failures remain in the records.
+* The [first interrupted PWN measurement](round2/RUNS.md#pwn-including-the-stopped-measurement)
+  has seven original outputs and a reconstruction of the lost
+  temporary script. The reconstruction matched the saved fields
+  and reproduced the failure. Complete package lists were not
+  captured for every rental.
+* [Public checks](round2/RUNS.md#what-the-archive-covers) verify the
+  recorded data, totals and test decisions. Retraining from the same
+  inputs needs private data or starting tensors for some studies.
+  Weights, private source text and live state files stay off GitHub.

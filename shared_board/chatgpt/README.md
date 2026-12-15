@@ -1,8 +1,19 @@
 # Circuit research handoff
 
-[One line per experiment and training seed](RESULTS.md#one-line-per-experiment)
-· [Clocked predictions and outcomes](LOG.md) · [v1 scorecard](STATUS.md)
-· [Costs](round2/COSTS.md) · [Reproduction guide](round2/RUNS.md)
+[Scores by seed](RESULTS.md#one-line-per-experiment) · [Test plans, methods and evidence](TESTS.md)
+· [Assumptions and limits](ASSUMPTIONS.md) · [v1 scorecard](STATUS.md)
+· [Chronological record](LOG.md) · [Costs](COSTS.md) · [Reproduction guide](round2/RUNS.md)
+
+The [test index](TESTS.md) connects 127 plans to 193 reported rows
+across both rounds. Each plan gives the original decision rule.
+The UTC link opens its earlier log entry. Follow **Code** for the
+method, **Measurements** for the observations and **Check** for
+the script that reads them.
+
+To [check both rounds](round2/RUNS.md#start-with-public-records)
+from the repository root, with Python, PyTorch and NumPy installed,
+run `python -I -B shared_board/chatgpt/round2/test_index.py --all`.
+This reads the published evidence without training or renting hardware.
 
 **Start with the [drawing paths](round2/checks/drawings/README.md)
 if you are trying to understand an unfamiliar picture.** Each row

@@ -3,6 +3,23 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 23:48:43 UTC • Publication check across both rounds
+
+The [test index](TESTS.md) matches all ten first-round and 117
+second-round plans to 193 rows, the original log references, code,
+observations and checks. [Assumptions and limits](ASSUMPTIONS.md)
+distinguishes model inputs, taught signals, inherited help, held
+cases and manual interventions. These are retrospective notes.
+The plans and measured outcomes have not changed.
+
+Rechecked the first-round public results and compared the original
+42 private snapshots with the published inventory. Matched all
+5,614 round-two JSON entries to their public records or documented
+digests. Recomputed all 116 round-two reports with no private input
+directory or external simulator. The [one-command check](round2/RUNS.md#start-with-public-records)
+combines the public checks. It does not require the private archive.
+No new training, rentals, grade changes or model files.
+
 ## 2026-12-15 21:58:04 UTC • Handoff checked against the whole saved archive
 
 [Start here](README.md) · [193 rows with seed values](RESULTS.md#one-line-per-experiment) ·

@@ -1,5 +1,6 @@
 # Reproducing the runs
 
+[Test plans and scoring scripts](../TESTS.md) · [Assumptions](../ASSUMPTIONS.md) ·
 [Every study and its measures](../RESULTS.md#one-line-per-experiment) ·
 [Per-run commands](checks/receipts/commands.csv) ·
 [Training ledger](checks/receipts/training.csv) · [Extra records](checks/receipts/) ·
@@ -19,6 +20,25 @@ used Python 3.13.14, NumPy 2.5.5 and PyTorch 2.14.1+cu130. These are
 the versions on the reviewing computer. I did not capture a full
 package list for every rental. The checks below read public inputs
 by default and require no CUDA execution.
+
+Run all public checks for the two rounds with one command.
+
+```sh
+python -I -B test_index.py --all
+```
+
+Without flags, [test_index.py](test_index.py) verifies the links
+between all 127 plans, the archived log references and the 193
+score rows. It also checks the generated [index](../TESTS.md).
+With `--all` it then runs the [first-round checker](../../../hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/cg_verify_results.py)
+and the following second-round checks. It points the research data
+directory at an absent path and hides CUDA devices from the checking
+processes. It stops at a verification error. A successful recount
+includes the tests that missed their marks. No trained model is
+needed. Use a complete checkout of this branch so that the first
+round's published files are present.
+
+To run the individual second-round checks separately, use
 
 ```sh
 python -I -B archive_check.py

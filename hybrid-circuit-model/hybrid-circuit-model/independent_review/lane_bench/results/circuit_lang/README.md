@@ -38,7 +38,7 @@ below), L3 (the switch 5 points above no switch), L4 (within 10 of the GRU) and 
   55.73% of questions about things told, 11 points behind the GRU's better seed. I had predicted the opposite.
 - **A fault in the test.** Practice never put an arm back to rest, and the test starts every arm from rest. Four runs
   learned the practice text and cannot work from rest: all three of TH (6.21, 5.01 and 2.18 bits a character on the
-  test against about 0.45 in practice) and the GRU's seed 2 (13.80 against 0.15). Their zeros measure the fault, not
+  test against 0.42 to 0.44 late in practice, by their logs) and the GRU's seed 2 (13.80 against 0.15). Their zeros measure the fault, not
   what they learned. For v1 this means a network's charges are part of the model and must be saved with it; and
   later tests practise with restarts and test both from rest and carried on.
 - **Both arms that learn forget with distance.** Told one or two turns before: GRU 77.84%, L2 67.96% (seed 1). Told

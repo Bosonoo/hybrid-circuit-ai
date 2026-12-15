@@ -188,8 +188,8 @@ What the result says.
    cells cost the loop more than half its early learning.
  - Rule 4 as written says the hold switch is not worth its numbers. That would be the wrong reading. TH's zeros are
    a fault of the test, not a measure of the switch: practice never put an arm back to rest, the test starts from
-   rest, and TH cannot work from rest (6.21, 5.01 and 2.18 bits a character on the test, against 0.43 to 0.47 at the
-   end of practice). The GRU's seed 2 has the same fault (13.80 bits on the test, 0.15 in practice). What TH learned
+   rest, and TH cannot work from rest (6.21, 5.01 and 2.18 bits a character on the test, against 0.42 to 0.44 in the
+   last lines of its practice logs that I read, at updates 4,500 to 6,000). The GRU's seed 2 has the same fault (13.80 bits on the test, 0.15 in practice). What TH learned
    cannot be recovered, because the runs did not keep the state practice stopped in. CL2's THf, tested both ways,
    shows the size of it: 0.03% from rest and 11.01% carried on (seed 1).
  - Both arms that learn lose replies with distance. Told 1-2 turns before: GRU 77.84 and 58.44 (seeds 1 and 3), L2

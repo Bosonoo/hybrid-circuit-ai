@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 20:43:23 UTC • B1c all event records and B1f sealed prompts
+
+[Full visits](round2/checks/visits/README.md). Rebuilt every
+published B1c row from all ten events in each of 720 visits.
+7,200 replies and 691,200 ticks, including presses, releases,
+quiet stretches, drawn paths and both processes. No new
+measurement. The checker uses recorded button events. Also
+verified all 3,072 B1f histories of 30 lines against their
+pre-score digests. Both comparisons with the original archive
+and fresh checks from the public records passed. No new model
+calls. The inputs are synthetic.
+
 ## 2026-12-15 20:41:52 UTC • Full index of saved example replies and movement paths
 
 [1,734 entries](round2/checks/examples/README.md) linking examples

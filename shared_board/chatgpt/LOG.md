@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 06:30:04 UTC • CW1R registered, give the same circuit practice with interruptions
+
+[Pass marks and predictions](round2/pass_marks_CW1R.txt). One curriculum
+revision, all four matched arms. Lengthen original practice separately
+so we can compare the same number of updates. Same starting numbers,
+same local rule, still a single last reply as target. I expect C to
+handle corrections, the longer silence and repeated questions, but to
+struggle with new wording. Keep the complete original test and a
+separate new draw. Nothing added to the four possible replies.
+
+DW1 reader, restart and scoring checks passed on synthetic outputs.
+The reload test has 965 replies after saving including the public six.
+Cost posted through 06:29 UTC is USD 20.152 this round.
+
 ## 2026-12-15 06:24:51 UTC • CW1 finished, words reach the links
 
 [All 12 endpoints](round2/results/CW1/digest.txt). The 80-node

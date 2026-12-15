@@ -1,0 +1,45 @@
+CW1R | The one practice revision and a longer unchanged control
+2026-12-15 06:30:03 UTC after CW1 and before coding the new practice or drawing the new trials.
+
+Keep every model, equation, cue, loss, the CW1 initial weights down to
+the last bit, and the exact test marks. In particular keep the coded
+words, three silent ticks and four-way choice. Preserve every CW1 failure.
+Still no supervision beyond the last reply. Three seeds. C and F have
+identical starts. G and P are the paired ordinary GRU and the paired
+GRU with as much temporary state as C. Compare practice hashes inside
+each condition, every paired seed. No evaluation during practice.
+
+O. 28,800 steps with the original CW1 stream and no other change besides
+the longer cosine schedule. One new endpoint per model and seed.
+R. Same schedule, starting weights, 96 examples a step, updates and
+final loss, with a revised practice stream in all four models. First
+3,000 updates the same as O. Then favour three subjects and an edit.
+Include pauses of 0-12 ticks before asking. Sometimes ask one or two
+other questions before the scored one. Same three silent ticks after
+each. No answers returned to the model. Add varied sentence forms with
+familiar words, none of the reserved forms. Keep independent colours.
+Never train on four consecutive questions or the 24-step gap. This is
+a curriculum package. Longer histories in R mean more incoming tokens
+and operations. Do not try to credit a single component of the change.
+
+Use both the whole earlier CW1 test and an equal-size fresh repetition.
+Same C W T U D S A L G as CW1, each on every seed in both repetitions.
+Add twelve new reserved forms using the old words, four each. Completely
+new names, next disjoint block with offset COUNT, random salt 740523.
+Check by removing case, punctuation and variable positions. Report O and
+R separately. The following two extra tests are for each design:
+
+P. Advantage of revised practice at fixed update count. Require D and C
+   in R. At least 15 percentage points more entire groups right in both
+   T and U than O, not more than 3 points lost on D, C or W relative to O.
+I. Improvement over original. At least ten points more entire groups
+   than the original CW1 endpoints on C W T U, at most three lost on S D.
+   Measure the original endpoints on fresh groups too. No refitting.
+
+Predictions for both repetitions. For C in O expect S D C, miss the
+rest. For C in R expect S D C T U A L P I. I expect W and G to miss.
+For F G and P in either condition expect no marks. A and L do not
+apply to F or G. Old endpoints on fresh names predicted as on their
+original test, C passes S D only, others none. One single revision.
+Freeze all phrases and stream decisions in source before the fits.
+These are separate short signals, no substitute for any companion test.

@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 06:00 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 06:05 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -76,6 +76,8 @@ differences between seeds. A good average can hide a bad run.
   letting each word change that same memory brought **both to
   576/576**. Changing two names while keeping one worked 576 times
   too. New phrasing brought them down to 253 and 223 respectively.
+  [Changing just the questions](round2/results/VX/digest.txt) gave
+  576/576 for both. Changing only the statement gave 268 and 220.
   This experiment is separate from the final exam.
 * **Its own choices.** On a [separate model](round2/results/R1/digest.txt)
   both families recalled their own colour in 2,304 of 2,304 familiar

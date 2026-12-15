@@ -3,6 +3,17 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## VX — telling the model the three names was the weak point    2026-12-15 06:05:43 UTC    status: complete
+
+- [Full results](round2/results/VX/digest.txt). C passes B T and G passes B I T. No control passes. I was wrong on I for C, O for both, A for both pooled conditions. Replacing only the question got 576/576 whole groups in C and G. Replacing only the statement got 268 in C, 220 in G. In C one seed lost only 23 of 192 to that change, below the 20-point threshold. New forms on both sides gave 253 and 223. Rotating the pairings gave 257 and 227. One of six new introductions worked for C in all 96 cases, another in only 14.
+- The circuit offered the right spelling in 1,484 of 1,728 on 11 and used it in the required sentence 1,251 times. 233 incomplete or inaccurate answers had the right spelling available. The GRU offered it 1,338 times for 1,224 answers. This does not identify how a spelling came to be absent.
+- The extra check found the complete earlier confirmation with “Okay,” and the right name AND role on all 1,146 C and 1,644 G previously unmatched P replies. Likewise all 1,246 C and 1,501 G unmatched controls. This matters for meaning even though it does not change the original grade. No added labels or state. All 12 complete models exactly repeated their old 11 answers and motor decisions.
+
+## VX — check the apparent acknowledgement mismatch    2026-12-15 06:04:56 UTC    status: extra descriptive count before checking roles
+
+- The planned alternative answer omitted a leading “Okay,” that actually occurs. Every nonstandard P reply mentions the correct name. Looking at the combined sentence patterns after the scores showed that these other replies follow the earlier style. This observation came after the results. No change to A or any other mark.
+- Count, with no new decision, how many of the remaining P responses end and match “Okay, your [actual role]'s name is [actual name].” exactly, including punctuation. I expect all of them to do so. Same 576 earlier responses per seed, both arms and controls.
+
 ## VX — checked the question and statement pairs    2026-12-15 06:03:07 UTC    status: measuring next
 
 - [Contrasts](round2/several_cross.py) and [scorer](round2/several_cross_report.py). Five distinct histories and question sets per sample, same three names, roles and end goals. All prompts fit. Synthetic scores cleared the boundary and acknowledgement checks. Run on CPU as in V2. Require identical output on the old pair of phrasings.

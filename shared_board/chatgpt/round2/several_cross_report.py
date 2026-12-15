@@ -10,7 +10,7 @@ from several_limit import HERE,N,counts,roll,finish,decision,ACK,build
 def history(x,seed):
     rows,h = build(seed,"P")
     assert x["P"]["inputs"]==h
-    values = [0]*4
+    values = [0]*5
     for r,said in zip(rows,x["P"]["history"],strict=True):
         for v,t,z in zip(r["current"],r["targets"],said,strict=True):
             if z["ended"] and z["said"]==ACK:
@@ -19,9 +19,10 @@ def history(x,seed):
                 values[1] += 1
             elif v in words(z["said"]):
                 values[2] += 1
+                values[4] += int(z["ended"] and z["said"]=="Okay, y"+t[1:])
             else:
                 values[3] += 1
-    assert sum(values)==3*N
+    assert sum(values[:4])==3*N and 0<=values[4]<=values[2]
     return values
 
 
@@ -41,7 +42,8 @@ def report(export=False):
     lines = ["VX | V2 and V2u. 00 familiar, 10 statement held, 01 question held, 11 both, rot shifted.",
              "Individual answers, offered names /576. Whole histories /192. Correct groups by",
              "introductory wording index in the W set /32. P reuses the 576 earlier acknowledgements.",
-             "Run cell  exact  offers  whole  groups per introduction | P Okay, restated, other mention, neither"]
+             "Run cell  exact  offers  whole  groups per introduction | P Okay, restated, other mention, neither,",
+             "last column of other mentions matching the exact earlier confirmation with Okay and correct role."]
     grades = {}
     for tag in ("V2","V2u"):
         for n in ORDER:

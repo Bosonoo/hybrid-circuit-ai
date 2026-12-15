@@ -13,6 +13,31 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## Was it the introduction or the question?
+
+We [changed just one side](round2/results/VX/digest.txt) of a
+conversation about three names. Each visit needs all three complete
+sentences. The two models heard exactly the same words.
+
+| Visits right out of 576 | Circuit | GRU |
+|---|---:|---:|
+| Both familiar | 576 | 576 |
+| Just the questions new | 576 | 576 |
+| Just the statement new | 268 | 220 |
+| Both new | 253 | 223 |
+| Different pairings, both new | 257 | 227 |
+
+It matters how the model hears the facts. For the circuit one
+new statement pattern worked 96 times in 96, another only 14.
+In 233 incorrect individual replies on the fourth row, the right
+spelling was still available to the speaking part.
+
+A correction to how I read the earlier results. We demanded “Okay.”
+on each individual statement. **Every other reply actually repeated
+the right name and role**, in the form “Okay, your dog's name is
+Kova.” That was a useful reply. The additional check came after
+inspecting the response types and does not change the original grade.
+
 ## Does giving it longer to think help?
 
 [The same ordinary circuit, left alone](round2/results/CAT/digest.txt).

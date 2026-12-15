@@ -1,0 +1,89 @@
+VX | V2 and V2u. 00 familiar, 10 statement held, 01 question held, 11 both, rot shifted.
+Individual answers, offered names /576. Whole histories /192. Correct groups by
+introductory wording index in the W set /32. P reuses the 576 earlier acknowledgements.
+Run cell  exact  offers  whole  groups per introduction | P Okay, restated, other mention, neither,
+last column of other mentions matching the exact earlier confirmation with Okay and correct role.
+V2 C1 00    576  576  192     32 32 32 32 32 32
+V2 C1 10    553  562  169     32 15 31 29 30 32
+V2 C1 01    576  576  192     32 32 32 32 32 32
+V2 C1 11    546  566  162     32  7 29 31 31 32 | 268   0 308   0 308
+V2 C1 rot   547  554  163     32 12 29 31 27 32
+V2 G1 00    576  576  192     32 32 32 32 32 32
+V2 G1 10    450  473   81      2  2 29 12  4 32
+V2 G1 01    576  576  192     32 32 32 32 32 32
+V2 G1 11    453  476   83      1  2 29 13  6 32 |  76   0 500   0 500
+V2 G1 rot   449  477   82      1  2 29 14  4 32
+V2 C2 00    576  576  192     32 32 32 32 32 32
+V2 C2 10    430  511   65     13  5  6  0  9 32
+V2 C2 01    576  576  192     32 32 32 32 32 32
+V2 C2 11    369  504   56      9  7  1  0  7 32 |  58   0 518   0 518
+V2 C2 rot   389  499   60      6 11  0  0 11 32
+V2 G2 00    576  576  192     32 32 32 32 32 32
+V2 G2 10    374  420   54      0  2  3 16  1 32
+V2 G2 01    576  576  192     32 32 32 32 32 32
+V2 G2 11    372  421   45      0  2  4 12  2 25 |   1   0 575   0 575
+V2 G2 rot   371  410   54      0  1  3 16  2 32
+V2 C3 00    576  576  192     32 32 32 32 32 32
+V2 C3 10    346  431   34      0  0  0  2  0 32
+V2 C3 01    576  576  192     32 32 32 32 32 32
+V2 C3 11    336  414   35      0  0  1  2  0 32 | 256   0 320   0 320
+V2 C3 rot   333  407   34      0  0  0  2  0 32
+V2 G3 00    576  576  192     32 32 32 32 32 32
+V2 G3 10    400  436   85      0 23 10 20  0 32
+V2 G3 01    576  576  192     32 32 32 32 32 32
+V2 G3 11    399  441   95      0 32 10 21  0 32 |   7   0 569   0 569
+V2 G3 rot   396  436   91      0 27 10 22  0 32
+V2 C B PPP PASS RIGHT
+V2 C I FPP FAIL WRONG
+V2 C Q FFF FAIL RIGHT
+V2 C T PPP PASS RIGHT
+V2 C O FFF FAIL WRONG
+V2 C A FFF FAIL RIGHT
+V2 G B PPP PASS RIGHT
+V2 G I PPP PASS RIGHT
+V2 G Q FFF FAIL RIGHT
+V2 G T PPP PASS RIGHT
+V2 G O PFF FAIL WRONG
+V2 G A FFF FAIL RIGHT
+V2u C1 00    384  384    0      0  0  0  0  0  0
+V2u C1 10    302  321    0      0  0  0  0  0  0
+V2u C1 01    384  384    0      0  0  0  0  0  0
+V2u C1 11    308  316    0      0  0  0  0  0  0 | 178   0 398   0 398
+V2u C1 rot   302  313    0      0  0  0  0  0  0
+V2u G1 00    384  384    0      0  0  0  0  0  0
+V2u G1 10    253  266    0      0  0  0  0  0  0
+V2u G1 01    384  384    0      0  0  0  0  0  0
+V2u G1 11    251  266    0      0  0  0  0  0  0 | 156   0 420   0 420
+V2u G1 rot   253  266    0      0  0  0  0  0  0
+V2u C2 00    265  265    0      0  0  0  0  0  0
+V2u C2 10    235  324    0      0  0  0  0  0  0
+V2u C2 01    263  263    0      0  0  0  0  0  0
+V2u C2 11    235  312    0      0  0  0  0  0  0 |  92   0 484   0 484
+V2u C2 rot   247  318    0      0  0  0  0  0  0
+V2u G2 00    384  384    0      0  0  0  0  0  0
+V2u G2 10    268  307    0      0  0  0  0  0  0
+V2u G2 01    384  384    0      0  0  0  0  0  0
+V2u G2 11    274  307    0      0  0  0  0  0  0 |  35   0 541   0 541
+V2u G2 rot   278  306    0      0  0  0  0  0  0
+V2u C3 00    357  357    0      0  0  0  0  0  0
+V2u C3 10    305  323    0      0  0  0  0  0  0
+V2u C3 01    355  355    0      0  0  0  0  0  0
+V2u C3 11    291  323    0      0  0  0  0  0  0 | 212   0 364   0 364
+V2u C3 rot   292  323    0      0  0  0  0  0  0
+V2u G3 00    360  360    0      0  0  0  0  0  0
+V2u G3 10    233  257    0      0  0  0  0  0  0
+V2u G3 01    344  356    0      0  0  0  0  0  0
+V2u G3 11    211  251    0      0  0  0  0  0  0 |  36   0 540   0 540
+V2u G3 rot   206  255    0      0  0  0  0  0  0
+V2u C B FFF FAIL RIGHT
+V2u C I FFF FAIL RIGHT
+V2u C Q FFF FAIL RIGHT
+V2u C T FFF FAIL RIGHT
+V2u C O FFF FAIL RIGHT
+V2u C A FFF FAIL WRONG
+V2u G B FFF FAIL RIGHT
+V2u G I FFF FAIL RIGHT
+V2u G Q FFF FAIL RIGHT
+V2u G T FFF FAIL RIGHT
+V2u G O FFF FAIL RIGHT
+V2u G A FFF FAIL WRONG

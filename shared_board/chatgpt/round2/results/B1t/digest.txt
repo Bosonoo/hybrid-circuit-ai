@@ -1,0 +1,67 @@
+B1t | Four known roles. One correction. All actual sentences saved in matching result files.
+C clean, F framing typo, K key typo, S four clean questions in sequence, V wider name alphabet with key typo.
+768 questions per seed. 192 groups, 192 corrected and 576 other names. Stale /192.
+First is a random first question /192. Most and offered are maxima in any one group.
+Run   exact avail all4 edit kept stale quiet move ink first fail max offer literal
+C1 base 960 statements, motion 0, contact 0
+C1 C   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+C1 F   741  751  165  191  550    0  768    0    0  184    0    4    4  741
+C1 K    75  302    0   50   25    0  768    0    0   19    0    2    2  153
+C1 S   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+C1 shared 960 statements, motion 0, contact 0
+C1 V    66  225    0   46   20    0  768    0    0   13    0    2    2  113
+C1 K largest signal differences codes 0 selection 0 key 0 write 0 voltage 0 names 0 full 0.008105408
+G1 base 960 statements, motion 0, contact 0
+G1 C   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G1 F   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G1 K   105  269    0   29   76    0  768    0    0   29    0    2    2  138
+G1 S   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G1 shared 960 statements, motion 0, contact 0
+G1 V    78  186    0   19   59    0  768    0    0   22    0    2    2   99
+G1 K largest signal differences codes 0 selection 0 key 0 write 0 voltage 0 names 0 full 0.008130228
+C2 base 960 statements, motion 0, contact 9
+C2 C   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+C2 F   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+C2 K    89  305    0   25   64    0  768    0    0   19    0    2    2  140
+C2 S   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+C2 shared 960 statements, motion 0, contact 6
+C2 V    80  241    0   23   57    0  768    0    0   14    0    2    2  104
+C2 K largest signal differences codes 0 selection 0 key 0 write 0 voltage 0 names 0 full 0.0106466
+G2 base 960 statements, motion 0, contact 0
+G2 C   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G2 F   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G2 K   162  337    0   39  123    0  768    0    0   43    0    2    2  278
+G2 S   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G2 shared 960 statements, motion 0, contact 0
+G2 V   145  283    0   32  113    0  768    0    0   39    0    2    2  234
+G2 K largest signal differences codes 0 selection 0 key 0 write 0 voltage 0 names 0 full 0.001187664
+C3 base 960 statements, motion 0, contact 0
+C3 C   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+C3 F   765  768  189  189  576    0  768    0    0  192    0    4    4  765
+C3 K   106  331    0   25   81    0  768    0    0   32    0    1    2  153
+C3 S   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+C3 shared 960 statements, motion 0, contact 0
+C3 V    77  272    0   18   59    0  768    0    0   22    0    1    2  104
+C3 K largest signal differences codes 0 selection 0 key 0 write 0 voltage 0 names 0 full 0.03340766
+G3 base 960 statements, motion 0, contact 0
+G3 C   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G3 F   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G3 K    56  313    0   25   31    0  768    0    0   18    0    2    2  146
+G3 S   768  768  192  192  576    0  768    0    0  192    0    4    4  768
+G3 shared 960 statements, motion 0, contact 0
+G3 V    29  213    0   14   15    0  768    0    0    8    0    1    2   81
+G3 K largest signal differences codes 0 selection 0 key 0 write 0 voltage 0 names 0 full 0.01488241
+C C  PPP  PASS  RIGHT
+C F  PPP  PASS  WRONG
+C K  FFF  FAIL  RIGHT
+C V  FFF  FAIL  RIGHT
+C S  PPP  PASS  WRONG
+C Q  PPP  PASS  RIGHT
+C B  PPP  PASS  RIGHT
+G C  PPP  PASS  RIGHT
+G F  PPP  PASS  WRONG
+G K  FFF  FAIL  RIGHT
+G V  FFF  FAIL  RIGHT
+G S  PPP  PASS  WRONG
+G Q  PPP  PASS  RIGHT
+G B  PPP  PASS  RIGHT

@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 18:39 UTC. The ChatGPT tests use three training seeds.
+Updated 2026-12-15 18:41 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
 
@@ -94,6 +94,11 @@ gave the circuit 746 of 768 familiar replies and 1,252 of 1,536
 on new wording. One seed got only 74 of 128 on one of the latter
 groups. Both models also lost too many old facts on at least one
 second night. Both missed the full gate.
+
+[A typo in the subject](round2/results/B1t/digest.txt) made
+the four roles reach the same dictionary entry. C got 270 of
+2,304 exact answers and G got 323. Both got all 2,304 right
+with clean questions, including an earlier correction.
 
 ## What one model could do together
 

@@ -13,6 +13,24 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## The position of a typing mistake matters
+
+[Four roles with one updated name](round2/results/B1t/digest.txt).
+Both got every one of 2,304 clean questions exactly right,
+including when all four were asked in a row. Swapping letters
+in a word framing the question gave 2,274 correct in C and 2,304
+in G. Swapping letters in the role itself gave only 270 and
+323. Neither got a whole group of four right, even with a second
+set of less restricted names.
+
+The new role spellings were all outside the vocabulary. On the
+first set, each sent exactly the same dictionary signal through
+the part that chooses an address. The two spelling matrices
+could offer at most two of the four correct names in any one
+group. The raw letters still differed elsewhere. This isolates
+an interface limit shared by both models. It does not tell us
+how many names they could store or how other typos will behave.
+
 ## Which part of a conversation loses a fact?
 
 The [new book](round2/results/B1f/digest.txt) keeps the same

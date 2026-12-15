@@ -3,6 +3,19 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:41:53 UTC • B1t finished, one typing mistake can hide the difference between four facts
+
+[Four names after a correction](round2/results/B1t/digest.txt)
+gave both families C F S Q B. I wrongly expected both to miss
+the word-around-the-name test F and questions in sequence S.
+Both missed K and V as predicted. On the restricted name alphabet
+the word selection and address were identical for the four
+mistyped roles from each shared state. No group offered more
+than two correct names. Even when the name alphabet was wider,
+neither model got all four right once. No extra runtime rule,
+spelling correction or retraining. Only the synthetic prompts
+and local movements. A limitation of this shared input design.
+
 ## 2026-12-15 18:40:15 UTC • CPX registered before moving the memories mid-answer
 
 [CPT](round2/results/CPT/digest.txt) showed a time difference.

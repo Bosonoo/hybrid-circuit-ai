@@ -131,3 +131,36 @@ What I do about it, fixed now, before any marked run of CL2:
  e. The practice loop is CL1's, copied into circuit_lang2.py so that it can hand back its last state; nothing else
     in it is changed. Checked end to end at toy size on my own machine before this note.
 The next test (CL3) will practise with readers put back to rest now and then, so that working from rest is practised.
+
+NOTE 2 (12:37 pm Sydney time, 01:37 UTC, 15 December): THE RESULT
+From results/circuit_lang2/digest.txt, made on the rented machine and copied here with its sha256 checked
+(e78cd9bc..., 17,404 bytes). I recomputed every mark from it in a separate cell; all agree.
+The runs. The marked runs started at 00:05:41 UTC (commit 601e763). Seeds 1 and 2 of both arms finished (the last
+two by 01:34 UTC). Seed 3 was never started: at 01:07:39 UTC I stopped the launcher, by my own choice, because every
+mark had already failed on seed 1 and the card was wanted for CL3. The digest prints "not all in" beside each mark
+for that reason; each mark must hold on every seed, and each fails on seed 1.
+The marks, questions about things told, fresh sessions, from rest, seeds 1 and 2 (HX is THf, NX is TLf):
+  Q1  FAIL. HX 0.03 and 0.0; CL1's TH 0.0 and 0.0. Wanted 10 above. HX's bits a character are lower (1.37 and 1.90
+      against 6.21 and 5.01), but all four are numbers of builds that cannot work from rest.
+  Q2  FAIL. HX 0.03 and 0.0. Wanted 80.
+  Q3  FAIL. Seed 1: HX 0.03, GRU 66.82. On seed 2 the GRU's number is the 0.0 of a run that cannot work from rest,
+      and I do not read HX's 0.0 beside it as a pass.
+  Q4  FAIL. HX is 12.36 and 11.89 points below NX from rest. Carried on, it is 1.38 and 1.2 below.
+  Q5  FAIL. HX on long sessions: 0.04 and 0.0.
+  Rule 5 holds as in CL1: the GRU is under 80% on every seed.
+My predictions (Q1 60%, Q2 40%, Q3 30%, Q4 55%, Q5 25%) were all wrong.
+From rest and carried on (NOTE 1's added test). TLf is the same both ways: 12.39 and 11.89. THf is not: 0.03 and 0.0
+from rest (1.37 and 1.90 bits a character), 11.01 and 10.69 carried on (0.31 and 0.30 bits). A build with hold
+switches practised without restarts cannot work from rest.
+What the two builds do answer. Carried on, by thread: the cups 33 to 37%, the light 24 to 26%, facts 2 to 4%, places
+1 to 9%, counts 0 to 1.5%. There are three cups, so a guess is right a third of the time. Neither build keeps what
+it is told; both have learned the wording of the replies (0.25 and 0.31 bits a character) and not their content.
+What it says, by the rules fixed above. Rule 3 applies. Free links into the output cells were a real cause of the
+slow wording (the pilot: 0.97 to 0.41 bits at update 600; after 6,000 updates TLf is at 0.25 where TL is at 0.39),
+the soft start was not, and neither makes K3's loop keep a fact. The loop-less cascade keeps 55.73% of them on the
+same text. The looped circuit as built for the cups game is not the language core.
+The switches after practice. Their gates average 0.58 and 0.55 open, but not evenly: the 10th and 50th per cent
+points of the cells' holding times are 0.1 and 0.2 beats and the 90th is a thousand million. More than a tenth of
+the cells are shut for good and most of the rest are open for good. That is why the build cannot work from rest, and
+it is what CL3's trim is for.
+Cost: the pilot and the four marked runs shared the card from 23:38 to 01:34 UTC: about 25 cents.

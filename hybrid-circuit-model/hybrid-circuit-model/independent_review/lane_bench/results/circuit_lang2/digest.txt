@@ -1,0 +1,289 @@
+CL2 (circuit_lang2.py; pass_marks_cl2_quiet_loop.txt): why the looped circuit learns wording slowly, and a loop that remembers by holding.
+Builds: 'q' the soft start (gate settings spread by about one), 'f' free links into the output cells, 'c' CL1's build; TH.. has a hold switch on every looped cell, with holding times spread from 1 to 1024 beats at the start. NX = TLf and HX = THf are the builds the pilot chose.
+TH, TL, GRU and L2 are CL1's own runs (results/circuit_lang/), on the same text, seeds, size and practice.
+A reply is right only if every character of it is the arm's first choice. 'told': questions about things the session told; 'not told': questions whose right reply is "I don't know.". 'fresh', 'long', 'cut', 'bits': as in CL1's digest.
+
+The pilot (seed 7, not marked): practice bits a character over updates 501-600 of the full schedule; '*' is an arm's better rate. TL's rows are CL1's pilot runs.
+  TL    lr 0.008  1.8689    (600 updates, 0.304 s/update)
+  TL    lr 0.02   1.4699    (600 updates, 0.304 s/update)
+  TL    lr 0.05   0.9709 *  (600 updates, 0.305 s/update)
+  TL    lr 0.125  1.2544    (600 updates, 0.259 s/update)
+  TLf   lr 0.05   0.4816    (600 updates, 0.412 s/update)
+  TLf   lr 0.125  0.4066 *  (600 updates, 0.379 s/update)
+  TLf   lr 0.3    0.7605    (600 updates, 0.296 s/update)
+  TLq   lr 0.05   1.6281    (600 updates, 0.373 s/update)
+  TLq   lr 0.125  1.4908 *  (600 updates, 0.380 s/update)
+  TLqf  lr 0.05   0.5015 *  (600 updates, 0.412 s/update)
+  TLqf  lr 0.125  1.1997    (600 updates, 0.372 s/update)
+  THf   lr 0.05   0.7799 *  (600 updates, 0.480 s/update)
+  THf   lr 0.125  1.4027    (600 updates, 0.479 s/update)
+  THf   lr 0.3    2.0558    (600 updates, 0.407 s/update)
+
+arm   seed    lr  numbers  size   bits | fresh: told not-told  tell change | long: told not-told |   cut | s/update
+THf      1  0.05  998,472   363 1.3705 |        0.03     0.00   0.0   48.6 |       0.04     0.00 |   0.0 |    0.477
+THf      2  0.05  998,472   363 1.8981 |        0.00     0.00   0.0    8.4 |       0.00     0.00 |   0.0 |    0.434
+TLf      1 0.125 1,000,608   477 0.2460 |       12.39     0.22  16.5   76.4 |      12.77     0.27 |   0.0 |    0.375
+TLf      2 0.125 1,000,608   477 0.2604 |       11.89     1.75  14.8   76.0 |      11.25     1.49 |   0.0 |    0.321
+TH       1 0.125  998,749   368 6.2136 |        0.00     0.00   0.0    0.0 |       0.00     0.00 |   0.0 |    0.434
+TH       2 0.125  998,749   368 5.0120 |        0.00     0.00   0.0    0.0 |       0.00     0.00 |   0.0 |    0.445
+TH       3 0.125  998,749   368 2.1825 |        0.00     0.00   0.0    0.0 |       0.00     0.00 |   0.0 |    0.435
+TL       1  0.05  999,167   485 0.3873 |        5.90    20.36   0.0   63.8 |       5.77    18.62 |   0.0 |    0.304
+TL       2  0.05  999,167   485 0.3949 |       12.42    16.05   7.6   54.3 |      11.90    18.19 |   0.0 |    0.357
+TL       3  0.05  999,167   485 0.5351 |        0.00    37.52   0.0    0.0 |       0.00    34.84 |   0.0 |    0.343
+GRU      1 0.005  999,418   537 0.1528 |       66.82    93.76 100.0  100.0 |      48.88    78.03 |     - |    0.029
+GRU      2 0.005  999,418   537 13.7969 |        0.00     0.00   0.0    0.0 |       0.00     0.00 |     - |    0.061
+GRU      3 0.005  999,418   537 0.1614 |       49.72    89.91  99.6  100.0 |      40.19    73.40 |     - |    0.060
+L2       1 0.125 1,003,971   175 0.1672 |       55.73    84.23  98.8   99.9 |      41.56    62.93 |     - |    0.794
+
+The same two tests carried on from the state practice stopped in, in place of from rest (pass marks, NOTE 1; not a mark). Each reader's first test session follows whatever session its practice text stopped in.
+arm   seed   bits | fresh: told not-told  tell change | long: told not-told | fresh told, by thread
+THf      1 0.3144 |       11.01     8.83   0.7   63.5 |      10.64     9.26 | fact 1.79 cups 36.55 place 2.34 count 1.45 light 23.96
+THf      2 0.3038 |       10.69     7.84   7.8   56.4 |      10.11     9.20 | fact 2.39 cups 33.48 place 1.27 count 1.18 light 25.76
+TLf      1 0.2455 |       12.39     0.18  16.5   76.4 |      12.77     0.21 | fact 3.79 cups 33.48 place 8.5 count 1.45 light 24.47
+TLf      2 0.2593 |       11.89     1.81  14.8   76.0 |      11.25     1.49 | fact 2.98 cups 35.95 place 6.9 count 0.0 light 24.22
+
+Practice bits a character at each hundred of updates named (seed 1): how fast each arm learns the text
+arm      100    300    600   1000   2000   3000   4000   5000   6000
+THf    3.307  0.952  0.682  0.507  0.403  0.359  0.358  0.322  0.321
+TLf    2.534  0.582  0.410  0.348  0.301  0.281  0.257  0.248  0.247
+TH     3.058  1.488  1.120  0.901  0.649  0.566  0.468  0.436  0.419
+TL     3.068  1.785  1.123  0.783  0.640  0.466  0.403  0.449  0.393
+GRU    2.113  0.263  0.223  0.186  0.168  0.163  0.158  0.155  0.153
+L2     1.755  0.279  0.243  0.214  0.192  0.181  0.175  0.170  0.168
+
+Questions about things told, fresh, by thread (per cent of replies right)
+arm   seed    fact    cups   place   count   light
+THf      1    0.00    0.00    0.12    0.00    0.00
+THf      2    0.00    0.00    0.00    0.00    0.00
+TLf      1    3.79   33.48    8.50    1.45   24.47
+TLf      2    2.98   35.95    6.90    0.00   24.22
+TH       1    0.00    0.00    0.00    0.00    0.00
+TH       2    0.00    0.00    0.00    0.00    0.00
+TH       3    0.00    0.00    0.00    0.00    0.00
+TL       1    0.00   35.95    0.00    1.14    0.00
+TL       2    0.11   35.95    0.00    1.49   38.30
+TL       3    0.00    0.00    0.00    0.00    0.00
+GRU      1   73.13   62.62   73.15   49.57   76.14
+GRU      2    0.00    0.00    0.00    0.00    0.00
+GRU      3   65.03   50.60   69.75   13.62   48.69
+L2       1   62.33   58.67   58.05   39.60   61.54
+
+Questions about things told, long, by thread (per cent of replies right)
+arm   seed    fact    cups   place   count   light
+THf      1    0.00    0.00    0.18    0.00    0.00
+THf      2    0.00    0.00    0.00    0.00    0.00
+TLf      1    4.83   32.66    8.38    1.25   26.19
+TLf      2    3.07   33.94    6.71    0.00   22.02
+TH       1    0.00    0.00    0.00    0.00    0.00
+TH       2    0.00    0.00    0.00    0.00    0.00
+TH       3    0.00    0.00    0.00    0.00    0.00
+TL       1    0.00   33.94    0.00    0.91    0.00
+TL       2    0.15   33.94    0.00    1.52   37.21
+TL       3    0.00    0.00    0.00    0.00    0.00
+GRU      1   50.37   46.00   57.72   28.35   66.49
+GRU      2    0.00    0.00    0.00    0.00    0.00
+GRU      3   45.79   38.69   56.98   12.53   49.58
+L2       1   42.41   47.42   39.69   26.20   58.11
+
+Questions about things told, fresh, by the number of changes since the thing was first told (per cent of replies right)
+arm   seed       0       1       2       3      4+
+THf      1    0.00    0.07    0.00    0.00    0.14
+THf      2    0.00    0.00    0.00    0.00    0.00
+TLf      1   12.40   11.49   13.67   12.42   13.23
+TLf      2   10.66   11.82   13.49   13.16   16.22
+TH       1    0.00    0.00    0.00    0.00    0.00
+TH       2    0.00    0.00    0.00    0.00    0.00
+TH       3    0.00    0.00    0.00    0.00    0.00
+TL       1    5.32    5.60    7.10    6.15    8.39
+TL       2   12.34   11.82   13.25   12.42   13.66
+TL       3    0.00    0.00    0.00    0.00    0.00
+GRU      1   71.62   61.73   62.93   65.44   63.16
+GRU      2    0.00    0.00    0.00    0.00    0.00
+GRU      3   51.14   47.07   49.55   50.55   49.93
+L2       1   62.62   47.63   51.40   51.66   53.49
+
+Questions about things told, long, by the number of changes since the thing was first told (per cent of replies right)
+arm   seed       0       1       2       3      4+
+THf      1    0.06    0.04    0.05    0.00    0.03
+THf      2    0.00    0.00    0.00    0.00    0.00
+TLf      1   12.03   11.69   13.30   12.08   14.20
+TLf      2   10.70   11.62   12.25    9.95   11.46
+TH       1    0.00    0.00    0.00    0.00    0.00
+TH       2    0.00    0.00    0.00    0.00    0.00
+TH       3    0.00    0.00    0.00    0.00    0.00
+TL       1    5.90    5.86    5.89    4.91    5.88
+TL       2   13.50   10.79   11.05    9.02   12.87
+TL       3    0.00    0.00    0.00    0.00    0.00
+GRU      1   56.13   47.03   43.68   44.79   48.17
+GRU      2    0.00    0.00    0.00    0.00    0.00
+GRU      3   42.51   37.89   37.85   38.02   41.91
+L2       1   51.30   39.55   35.98   36.36   39.34
+
+Questions about things told, fresh, by the number of turns since it was last told or changed (per cent of replies right)
+arm   seed     1-2     3-5    6-10     11+
+THf      1    0.04    0.00    0.00    0.00
+THf      2    0.00    0.00    0.00    0.00
+TLf      1   12.04   12.79   13.19   12.22
+TLf      2   12.49   11.33   10.16   12.22
+TH       1    0.00    0.00    0.00    0.00
+TH       2    0.00    0.00    0.00    0.00
+TH       3    0.00    0.00    0.00    0.00
+TL       1    6.12    5.82    4.85    6.67
+TL       2   12.41   12.79   11.75   10.56
+TL       3    0.00    0.00    0.00    0.00
+GRU      1   77.84   56.93   40.71   28.89
+GRU      2    0.00    0.00    0.00    0.00
+GRU      3   58.44   41.28   30.33   22.22
+L2       1   67.96   43.01   29.95   23.33
+
+Questions about things told, long, by the number of turns since it was last told or changed (per cent of replies right)
+arm   seed     1-2     3-5    6-10     11+
+THf      1    0.00    0.08    0.08    0.00
+THf      2    0.00    0.00    0.00    0.00
+TLf      1   12.20   13.21   13.43   12.45
+TLf      2   12.10   10.80    9.68   12.14
+TH       1    0.00    0.00    0.00    0.00
+TH       2    0.00    0.00    0.00    0.00
+TH       3    0.00    0.00    0.00    0.00
+TL       1    6.04    5.52    5.33    6.23
+TL       2   11.67   12.49   11.54   11.82
+TL       3    0.00    0.00    0.00    0.00
+GRU      1   64.81   44.43   34.95   30.31
+GRU      2    0.00    0.00    0.00    0.00
+GRU      3   54.92   35.67   26.82   24.78
+L2       1   57.43   36.09   28.29   24.53
+
+The new arms after practice, on 16 readers x 512 characters of their seed's text (look() in circuit_lang2.py), and the gain their output voltages are read with (8 at the start)
+  THf s1: {'gate_spread_looped': 67.53, 'gate_spread_input': 133.14, 'gain_looped': 673.6, 'gain_input': 68.0, 'switch_open': 0.5803, 'switch_gain': 206.7, 'hold_beats_10_50_90': [0.1, 0.2, 1000000000.0], 'left_after_1': 0.943, 'left_after_8': 1.077}; output gain 43.976
+  THf s2: {'gate_spread_looped': 40.32, 'gate_spread_input': 131.7, 'gain_looped': 673.6, 'gain_input': 68.0, 'switch_open': 0.5451, 'switch_gain': 205.4, 'hold_beats_10_50_90': [0.1, 0.2, 983535168.0], 'left_after_1': 0.977, 'left_after_8': 1.05}; output gain 41.32
+  TLf s1: {'gate_spread_looped': 155.37, 'gate_spread_input': 150.18, 'gain_looped': 747.7, 'gain_input': 68.0, 'left_after_1': 0.456, 'left_after_8': 0.051}; output gain 49.808
+  TLf s2: {'gate_spread_looped': 216.7, 'gate_spread_input': 157.98, 'gain_looped': 747.7, 'gain_input': 68.0, 'left_after_1': 0.336, 'left_after_8': 0.057}; output gain 66.777
+
+MARKS (each on every one of seeds 1-3; fresh sessions, questions about things told, unless said; HX = THf, NX = TLf)
+  Q1  the new build beats CL1's: HX [0.03, 0.0] is 10 points or more above TH [0.0, 0.0, 0.0], and its bits a character [1.3705, 1.8981] are below TH's [6.2136, 5.012, 2.1825]: not all in
+  Q2  it keeps what it is told: HX [0.03, 0.0] is 80% or more: not all in
+  Q3  near the GRU: HX [0.03, 0.0] is within 10 points of the GRU [66.82, 0.0, 49.72] or above it: not all in
+  Q4  holding is what remembers: HX [0.03, 0.0] is 10 points or more above NX [12.39, 11.89]: not all in
+  Q5  long sessions: HX [0.04, 0.0] is 60% or more: not all in
+
+A session typed to seed 1 of each arm (the line typed; the right reply; each arm's reply)
+  Hello.
+      right: Hello!
+      THf  : Henny is is is is is is is is is is is is is is is is is is is is is is is is is    <- wrong
+      TLf  : Hello!
+      TH   : Okc ks kfcokkn the kcoks the kikz kknokke kknookke mive sks tupp lice ghes kokks    <- wrong
+      TL   : Okay, your favourite colour is called Anna walks to the shed.    <- wrong
+      GRU  : Hello!
+      L2   : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      THf  : Hela seve athank you.    <- wrong
+      TLf  : Okay, your dog's name is Alice.    <- wrong
+      TH   : Ok coknoks ks the kikz te che kices gogo ghes give skx kes coknes six che kic th    <- wrong
+      TL   : Okay, your favourite colour is called Anna walks to the shed.    <- wrong
+      GRU  : Okay, your dog's name is Rex.
+      L2   : Okay, your dog's name is Rex.
+  I have three apples.
+      right: Okay, you have three apples.
+      THf  : Okay, yora?    <- wrong
+      TLf  : Okay, you have five coins.    <- wrong
+      TH   : Ok cke is cooko wkes sk kfcou kin the kcok kkn sks ks the kikz te che kices goig    <- wrong
+      TL   : Okay, your favourite colour is called Anna walks to the shed.    <- wrong
+      GRU  : Okay, you have three apples.
+      L2   : Okay, you have three apples.
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      THf  : Okay, yora?    <- wrong
+      TLf  : Okay, the ball is under the right cup.    <- wrong
+      TH   : Okc sis coop kices give skx kes coicp kiz't kcoks tu chek kknok.    <- wrong
+      TL   : Okay.    <- wrong
+      GRU  : Okay, the ball is under the left cup.
+      L2   : Okay, the ball is under the left cup.
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      THf  : I don's do Ivy.    <- wrong
+      TLf  : Your dog's name is Ava.    <- wrong
+      TH   :  ffvoup skn the kkno gigp ghcche kices goigp ghcche kices goigp ghcche kices goi    <- wrong
+      TL   : Your favourite colour is called Anna walks to the shed.    <- wrong
+      GRU  : Your dog's name is Rex.
+      L2   : Your dog's name is Bella.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      THf  : Okay, yora?    <- wrong
+      TLf  : Okay.
+      TH   : Oks kfop kcokn the kcok kkn sks ks the kikz te che kice che kikz kcok kknok.    <- wrong
+      TL   : Okay.
+      GRU  : Okay.
+      L2   : Okay.
+  I get two more apples.
+      right: Okay.
+      THf  : Okay, yora?    <- wrong
+      TLf  : Okay.
+      TH   : Ok cke is cooko wk coknne.    <- wrong
+      TL   : Okay, your favourite colour is called Anna walks to the shed.    <- wrong
+      GRU  : Okay.
+      L2   : Okay.
+  Where is the ball?
+      right: The ball is under the right cup.
+      THf  : Mox?    <- wrong
+      TLf  : The ball is under the left cup.    <- wrong
+      TH   :  ffvoup skn the kkno gigp hiccks ks th tu coknne sks ks tk cke coup skn the kcok    <- wrong
+      TL   : The ball is under the right cup.
+      GRU  : The ball is under the right cup.
+      L2   : The ball is under the right cup.
+  How many apples do I have?
+      right: You have five apples.
+      THf  : Loos.    <- wrong
+      TLf  : You have two stamps.    <- wrong
+      TH   :  ffvoup skn the kcok kkn sks ks tk cke coup skn the kcok kkn sks kfooufffip cokn    <- wrong
+      TL   : You have three cards.    <- wrong
+      GRU  : You have two apples.    <- wrong
+      L2   : You have three apples.    <- wrong
+  No, my dog's name is Max.
+      right: Okay, your dog's name is Max.
+      THf  : What is your doby?    <- wrong
+      TLf  : Okay, your dog's name is Alice.    <- wrong
+      TH   : Ok cke is cooko wk ckokk kfve sk cooko wkek kknok.    <- wrong
+      TL   : Okay, your favourite colour is called Anna walks to the shed.    <- wrong
+      GRU  : Okay, your dog's name is Max.
+      L2   : Okay, your dog's name is Max.
+  Thank you.
+      right: You are welcome.
+      THf  : Ava is ie is ie is is in Bave seve three book.    <- wrong
+      TLf  : You are welcome.
+      TH   : I kcok kkn sks kfooufkoke ig coinge.    <- wrong
+      TL   : You are welcome.
+      GRU  : You are welcome.
+      L2   : You are welcome.
+  I swap the right cup and the middle cup.
+      right: Okay.
+      THf  : Okay, yora?    <- wrong
+      TLf  : Okay.
+      TH   : Oks kfop kcokn the kcok kkn sks ks the kikz kcok kknoke is chek kknok.    <- wrong
+      TL   : Okay.
+      GRU  : Okay.
+      L2   : Okay.
+  What is my dog called?
+      right: Your dog's name is Max.
+      THf  : Is Ivy is ie is is in Bave seve three book.    <- wrong
+      TLf  : Your dog's name is Ava.    <- wrong
+      TH   :  fffvoup skn the kcok kkn sks ks the kices goig ches gige chek kcok kcok kcok kn    <- wrong
+      TL   : Your favourite colour is called Anna walks to the shed.    <- wrong
+      GRU  : Your dog's name is Max.
+      L2   : Your dog's name is Molly.    <- wrong
+  Which cup is the ball under?
+      right: The ball is under the middle cup.
+      THf  : Moles.    <- wrong
+      TLf  : The ball is under the left cup.    <- wrong
+      TH   :  ffvoup skn the kcok kkn sks ks the kikz kcok kknokek Ok coknoke ig che kikz kco    <- wrong
+      TL   : The ball is under the right cup.    <- wrong
+      GRU  : The ball is under the right cup.    <- wrong
+      L2   : The ball is under the left cup.    <- wrong
+  Where do I live?
+      right: I don't know.
+      THf  : I am goes tevea.    <- wrong
+      TLf  : You live in Armidale.    <- wrong
+      TH   : Anckk kfcou pp ghe che kices goigp giccks kkno ghe kikz te che kiz't kknokkn the    <- wrong
+      TL   : You have three cards.    <- wrong
+      GRU  : I don't know.
+      L2   : You live in Mildura.    <- wrong

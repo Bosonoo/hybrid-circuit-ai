@@ -47,14 +47,19 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   other's names; the table and verdicts were right (NOTE 3).
 - Files: `results/circuit_lang/README.md`, `digest.txt`.
 
-## CL2: why the looped circuit learns wording slowly     15 Dec 2026, 00:05 UTC   status: running (two seeds an arm)
-- Pass marks: `pass_marks_cl2_quiet_loop.txt` (23:28 UTC on 14 Dec; NOTE 1). Script: `circuit_lang2.py`.
+## CL2: free output links speed the loop's wording, and it still does not keep a fact     15 Dec 2026, 01:45 UTC   status: done
+- Pass marks: `pass_marks_cl2_quiet_loop.txt` (23:28 UTC on 14 Dec; two notes). Script: `circuit_lang2.py`.
 - The pilot (seed 7, practice loss at update 600): free links into the output cells take K3's loop from 0.97 to
   0.41 bits a character; a soft start makes it worse (1.49). The GRU and the cascade are at 0.24.
-- Marked runs: TLf (free output links) and THf (the same with hold switches and long holding times). Each also keeps
-  the state practice stopped in and is tested a second time carried on from it. Seed 1, from its results files: TLf
-  12.39% of questions about things told, from rest and carried on alike; THf 0.03% from rest and 11.01% carried on.
-  I stopped the launcher at 01:07 UTC once every mark had failed on seed 1; seed 2 runs were left to finish.
+- Marked runs, from `results/circuit_lang2/digest.txt` (sha256 e78cd9bc...), questions about things told, seeds 1
+  and 2: TLf (free output links) 12.39 and 11.89, from rest and carried on alike. THf (the same with hold switches
+  and long holding times) 0.03 and 0.0 from rest, 11.01 and 10.69 carried on from the state practice stopped in.
+  Every mark failed (Q1 to Q5). What they get right is mostly the cups at one in three, a guess's share.
+- What it says: the looped circuit as built for the cups game is not the language core; the loop-less cascade is
+  (55.73% on the same text, CL1). And a hold switch left to practice alone goes open for good or shut for good:
+  after practice more than a tenth of THf's cells hold for ever and most of the rest not at all.
+- Limits: two seeds an arm (I stopped the launcher before seed 3 once every mark had failed on seed 1).
+- Files: `results/circuit_lang2/README.md`, `digest.txt`.
 
 ## CL3: the cascade with memory cells, with a looped layer, with both     15 Dec 2026, 01:22 UTC   status: running
 - Pass marks: `pass_marks_cl3_cascade_parts.txt` (01:03 UTC, two notes). Script: `circuit_lang3.py`.

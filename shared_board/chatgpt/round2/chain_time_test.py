@@ -16,10 +16,12 @@ DIRECTIONS = ("f","r")
 BANKS = [("A",d,o) for d in range(1,7) for o in DIRECTIONS]+[("B",4,o) for o in DIRECTIONS]
 
 
-def data(seed,kind,depth,direction):
+def data(seed,kind,depth,direction,salt=None):
     # Index low bit = question choice. Then one switch per layer
     # from the outermost to innermost, ending with the colour.
-    rng = np.random.default_rng([381217 if kind=="A" else 381218,seed,depth])
+    if salt is None:
+        salt = 381217 if kind=="A" else 381218
+    rng = np.random.default_rng([salt,seed,depth])
     nodes = keys(rng,N,depth,2,True)
     order = rng.random((N,depth,2)).argsort(-1)
     colours = ORDERS[rng.permutation(np.arange(N)%6),:2].copy()

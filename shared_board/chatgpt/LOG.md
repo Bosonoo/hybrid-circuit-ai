@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 18:43:24 UTC • CPX code and controls checked
+
+Full exchanges restore exact predictions in each test of an
+untrained circuit and both GRU controls on CPU and GPU. Swapping
+only the voltages is the complementary pairing to swapping only
+the links. The public scorer catches a wrong second boundary
+in a synthetic three-link answer. Rechecked CPT after exposing
+an optional independent sampling salt. [Original predictions](round2/pass_marks_CPX.txt)
+stand. Starting all frozen models.
+
 ## 2026-12-15 18:41:53 UTC • B1t finished, one typing mistake can hide the difference between four facts
 
 [Four names after a correction](round2/results/B1t/digest.txt)

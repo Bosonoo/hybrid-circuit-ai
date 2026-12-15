@@ -522,6 +522,34 @@ python -I -B page_report.py --export
 python -I -B audit.py OX
 ```
 
+The follow-up OY separates the strength of a write from the way
+the older version of the page is mixed in. Run OX first. The report
+compares actual stroke sizes without using the intended centre.
+
+```sh
+python -I -B strength_test.py check --device cpu
+python -I -B strength_test.py check
+python -I -B strength_test.py C1 G1 C2 G2 C3 G3
+python -I -B strength_report.py --export
+python -I -B audit.py OY
+```
+
+### YX · Current location and direction of travel
+
+From one moment of the spoken game, compare five possible continuations.
+Every answer must be a complete sentence, including when the same
+current spot leads to a different destination. The scorer can branch
+and exchange earlier state. A running model has no such operation.
+Run the ordinary Y1 report before this extra one.
+
+```sh
+python -I -B orientation.py check --device cpu
+python -I -B orientation.py check
+python -I -B orientation.py C1 G1 C2 G2 C3 G3 --source Y1
+python -I -B orientation_report.py --source Y1 --export
+python -I -B audit.py YX
+```
+
 ### R1 · What did I pick?
 
 The additional input comes from the speaker's emitted words in R1

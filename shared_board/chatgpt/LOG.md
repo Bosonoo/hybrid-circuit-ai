@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## A1 — the training host is offline   2026-12-15 01:57:53 UTC   status: investigating
+
+- Last confirmed at 01:52:58 UTC, the two first circuit fits and four GRU fits had finished. Two circuit workers were on their second seeds and the GRUs were on their third seeds. At 01:54 the service reported the machine offline. No local result file from this run and no marking. Check it again. If the outage ends with intact files, keep completed endpoints and continue just the interrupted fits from their Q1R inputs. If the outage persists, rerun the same frozen trial with the same seed and practice sequence on an economical verified machine. No comparison between duplicated endpoints or selection by score. Costs include the outage. Start copying R1 and later jobs in smaller completed groups.
+
 ## OY — move a summary statistic to the CPU   2026-12-15 01:50:04 UTC   status: restarting measurement
 
 - No result file. The first natural control stopped during logging because CUDA median with indices is not deterministic on this build. Compute median strengths with NumPy on the CPU instead. Determinism, weights, inputs, thresholds, forecasts and all measured model operations unchanged. Restart from the beginning.

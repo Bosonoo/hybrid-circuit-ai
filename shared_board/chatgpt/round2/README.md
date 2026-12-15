@@ -661,6 +661,28 @@ python -I -B reply_report.py --export
 python -I -B audit.py R1
 ```
 
+### R1R · Write the choice through the same memory
+
+The projection now affects the existing fact matrices when speech
+ends. It no longer changes the language voltage at that time.
+The control sees the current incoming words. Earlier R1 commands
+and reports remain available. Keep the original R1 test results
+for the comparison of inputs. Use one process per fit if desired.
+
+```sh
+python -I -B echo_panels.py
+python -I -B echo_fixture.py --device cpu
+python -I -B echo_fixture.py --device cuda
+python -I -B echo_fit.py check --device cpu
+python -I -B echo_fit.py check --device cuda
+python -I -B echo_fit.py C1 G1 C2 G2 C3 G3 --source Q1R
+python -I -B echo_fit.py C1 G1 C2 G2 C3 G3 --source Q1R --blocked
+python -I -B echo_test.py C1 G1 C2 G2 C3 G3 --prefix R1Ru
+python -I -B echo_test.py C1 G1 C2 G2 C3 G3 --prefix R1R
+python -I -B echo_report.py --export
+python -I -B audit.py R1 R1R
+```
+
 ### B1t · Reading a mistyped question
 
 An additional test on the unchanged packaged models. The four

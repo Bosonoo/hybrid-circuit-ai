@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## R1R — fresh questions locked    2026-12-15 03:18:38 UTC   status: ready for training
+
+- [New forms](round2/echo_panels.py), [checks](round2/echo_fixture.py), [evaluation](round2/echo_test.py), [recount](round2/echo_report.py). Across original and fresh panels 6,912 held dog names. 102 expanded held forms in each inventory. Both disjoint from each other and the 52,769 normalized forms screened. Fresh salt 461817. First D input digest 6050b4f8e6c09b80d3cd2e6a. All previous and new tests apply including the intervention after 24 interruptions.
+- No fitting yet. On both CPU and CUDA, both designs and both sources passed four online comparisons, term gradients, the test for no influence of future speaker words and the zero-update and greedy checks. Paired counts and synthetic decision thresholds checked. Both devices also passed the untouched repetition, control and one-time disconnection checks on short and long sample conversations with random models. Earlier R1 and YC still replay. Training requires 43 selected files, the same six private Q1R inputs and the practice data. No held material sent. All forecasts stand.
+
 ## R1R — practice wording and rule locked    2026-12-15 03:14:29 UTC   status: before fresh questions
 
 - [Speaker update](round2/echo_model.py), [forms](round2/echo_book.py), [lessons](round2/echo_fit.py). After every sentence take its ordinary word codes, excluding padding and the stop signal, and project the length-normalized sum. A normalized address, a strength and a continuous semantic value in each of the original two banks. Same delta update, no new spelling, state, voltage or readout. The control uses user codes alone. 12,610 new parameters either way. The paired counts are C 4,289,242 total and 2,816,584 active, G 4,257,806 and 2,806,044. The inherited Q1R sensors, speech interface, labels and actuator remain.

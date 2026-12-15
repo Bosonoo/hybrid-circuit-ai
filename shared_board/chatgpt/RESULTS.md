@@ -13,6 +13,49 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## One circuit learned the small conversation and drawing world from scratch
+
+[DW1](round2/results/DW1/digest.txt) has one state for the whole visit.
+The same output that spells the dog's name sends the pen right, up,
+left and down. Close and reopen the [local sketchbook](round2/MIXED_WORLD.md)
+mid-visit and the saved numbers continue. No old transcript, separate
+picture model or table of facts. Claude designed this small world.
+We gave our two learners whole lines, a lossless vocabulary, a clock
+and the end of each user turn. This is easier than learning from a
+continuous stream of letters. Both learned from the same final answers.
+
+Two independent reader sets. Each seen by three seeds of each design.
+Whole visits require **every** line of speech and pen step to match.
+
+| Test | Circuit | GRU |
+|---|---:|---:|
+| Whole visits of 6–20 turns | 93.54% | 80.73% |
+| Whole visits of 30–48 turns | 67.03% | 25.88% |
+| Asked about something told, short / long | 99.27% / 96.86% | 92.36% / 82.29% |
+| After at least 11 turns, short / long | 97.38% / 93.47% | 85.74% / 72.53% |
+| Told questions in the first short visit of each reader | 99.83% | 93.93% |
+| Unknown answers, short / long | 99.87% / 99.12% | 99.66% / 98.01% |
+| Draw on request, short / long | 95.17% / 95.00% | 96.01% / 95.66% |
+| Draw after a correction, short / long | 92.56% / 94.24% | 94.50% / 94.93% |
+| Unseen combinations on request, short / long | 62.77% / 56.84% | 69.24% / 62.98% |
+| Unseen combinations from memory, short / long | 47.54% / 48.79% | 60.42% / 58.45% |
+
+All six runs passed the core tests. All thirteen answers in the
+example were right, including after a restart. Every one of 959 more
+replies per model matched an uninterrupted visit. On the circuit,
+clearing only the temporary links before each message took answers
+to told questions from **53,618 of 54,012 to zero** in short visits.
+Drawings described in the current request barely changed. The
+matched GRU received the same kind and amount of link memory.
+
+The eight held combinations of shape, size and direction deserve
+their own test. On familiar ones in short visits the circuit got
+9,117 of 9,117 immediate pictures and 5,108 of 5,109 recalled ones.
+Performance on the new combinations explains why the all-picture
+score overstates what the circuit understands. A diagnostic of
+the saved numbers is different from learning something permanently.
+No real desktop actions or open conversation are tested here.
+
 ## The same circuit can learn to wait for a missing piece
 
 Imagine three entries AU, AV and BU, each with its own colour. You

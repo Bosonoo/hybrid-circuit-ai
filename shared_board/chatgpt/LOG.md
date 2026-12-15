@@ -3,6 +3,36 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-15 07:13:07 UTC • DW1 complete, a single listener draws and replies
+
+[Digest including actual replies](round2/results/DW1/digest.txt) and
+[protocol, assistance and local preview](round2/MIXED_WORLD.md).
+Both sets and all seeds. C passed V0 B1–B8 R A S. N H missed. I was
+wrong to expect R and S failures. G passed V0 B1–B8 S and missed N
+R A H. I was wrong about S and A. Both designs learn the same type
+of changeable links. On fresh G3, clearing them did not have the
+required effect. No credit for an advantage under H. One circuit
+used 1,415,512 parameters, the GRU 1,417,297. Both carry 11,712
+numbers. The only labels were complete answers and pen steps.
+
+Pooled across the two sets, three fits on the same test cases. Short
+whole sessions 16,431/17,565 C, 14,180 G. Long 3,885/5,796 C, 1,500 G.
+Told in the first session only 1,168/1,170 C, 1,099 G on short.
+Complete answers to unknowns 17,764/17,787 C, 17,727 G. Named new
+drawings only 853/1,359 C, 941 G. Recalled new drawings 358/753 C,
+455 G. Near-perfect on the familiar combinations hides a big gap.
+Every actual suffix matched the uninterrupted one for both families
+including on the 128 extra histories. Each of the six desktop sessions
+also reproduced all thirteen answers singly, including a cold restore.
+
+This is a controlled typed world with word units and whole prompts.
+It uses a learned clock and fixed reply window. The same alphabet
+drives language and a grid pen. No separate movement model, external
+fact fields, answer feedback or labels for what to store. Neither a
+win against a character learner nor an assertion about everyday speech.
+Training, storage and transfer USD 0.244 at last accounting. Rental
+released, verified weights and live preview in the private directory.
+
 ## 2026-12-15 07:10:01 UTC • CA1R, CAB, CAH, CAD, CADx and CAR completed on identical starting weights
 
 [Memory](round2/results/CA1R/digest.txt), [both clues](round2/results/CAB/second.txt),

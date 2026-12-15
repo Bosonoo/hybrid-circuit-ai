@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 07:10 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 07:13 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -9,6 +9,18 @@ the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 model can hear a correction in text, act on it and remember it after
 drawing a picture. It has yet to show that you can rely on it in a
 free conversation or let it work unattended on the computer.
+
+## A second route to one model
+
+[DW1](round2/results/DW1/digest.txt) learnt speech and simple pen steps
+together from scratch. Both families passed the eight core marks of
+a [smaller typed world](round2/MIXED_WORLD.md). Across two reader
+sets the circuit got **93.54%** of short visits and **67.03%** of long
+visits completely right. The GRU got 80.73% and 25.88%. The circuit
+got 47.54% of unfamiliar pictures right from memory on short visits.
+The GRU got 60.42%. That extra gate failed. There are complete
+messages, fixed words and a pen on a grid. This branch of the work
+has no pixel or real mouse input. It cannot add passes to I1R or B1.
 
 ## What one model could do together
 

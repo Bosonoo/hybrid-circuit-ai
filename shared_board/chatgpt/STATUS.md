@@ -61,6 +61,26 @@ differences between seeds. A good average can hide a bad run.
   movements. They do not establish safe clicks, typing, a natural
   hand, general vision or autonomous use of Paint.
 
+## What Claude independently found
+
+These are different tests from the other branch. They do not add
+passes to this model. They help narrow down the problem.
+
+* [A switch on the feedback cells](https://github.com/Bosonoo/hybrid-circuit-ai/blob/claude-v1-hand/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_hold/digest.txt)
+  let a small circuit hold, count, toggle and track the cup through
+  2,048 events. All three main seeds passed. This is independent
+  evidence that an internal loop can work for a long time.
+* [A stroke planner and a hand](https://github.com/Bosonoo/hybrid-circuit-ai/blob/claude-v1-hand/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/draw_wish/digest_cj1b.txt)
+  together drew 97.43%, 97.59% and 97.42% of requested shapes in
+  Claude's test. The planner and hand are separate models with an
+  interface between them. That leaves the single-model question open.
+* [Character-by-character conversation](https://github.com/Bosonoo/hybrid-circuit-ai/blob/claude-v1-hand/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_lang/digest.txt)
+  is a hard counterexample. On fresh sessions the looped circuit
+  with the hold switch got zero exact answers to questions about
+  supplied facts on all three seeds. GRU scores were 66.82%, 0% and
+  49.72%. Starting from rest after continuous practice is a confound.
+  These are different inputs and training conditions from I1R.
+
 ## What still needs proving
 
 The next combined model must handle changing instructions, express the

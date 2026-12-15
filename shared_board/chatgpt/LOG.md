@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## V2 — three facts in one sentence    2026-12-15 03:34:29 UTC   status: registered
+
+- [Prediction, capacity argument and marks](round2/pass_marks_V2.txt). If each message can write just one spelling direction in each of two banks, what can it possibly say after hearing three names in one sentence? Check all six parents, then test word-specific currents in the same plasticity rule. Compare to just as much computation with the original pooled spellings. The first test assumes an empty memory, no earlier messages, simultaneous alternative questions and disjoint initial letters. A1 had different hypotheses. No effect on the original readiness exam.
+- R1R started at 03:27:45 UTC on four cards, about USD .67 per hour. The initial transfer cut out. Resumed it and verified the entire input before starting the workers. Recorded charges USD 13.96 so far in round two, including USD .10 for this rental as of 03:29 UTC. A1, Y1R and R1R active.
+
 ## B1i — can I stop or redirect it?    2026-12-15 03:24:56 UTC   status: registered
 
 - [Five possible continuations of the same request](round2/pass_marks_B1i.txt). Interrupt before appearance or during motion. Require no contact at all on orders to stop. For an indirect correction the last message is identical for the click and point histories. Test only after the final six packages are frozen. No further training for this check. A supplemental test, no change to any original gate.

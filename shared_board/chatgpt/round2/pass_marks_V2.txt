@@ -1,0 +1,104 @@
+V2 | Several new facts in one breath
+2026-12-15 03:34:14 UTC before writing the lesson, generating the panels or testing any weight.
+
+A person can say "My cat is Kova, my teacher is Nela and my dog
+is Biko." Shouldn't a single circuit be able to remember all three?
+The previous A1 limitation concerned who was named in the question.
+This one concerns how many independent changes one sentence can
+make, even when each question is perfectly clear and every role
+has a familiar dictionary entry. Test a change to the plasticity
+rule itself, with the same conversation memory and speaker.
+
+Claim in exact arithmetic for the Q1R starting point. Start with a
+blank conversation and empty slow memory. In bank b a statement
+writes a single outer product of an address and its value. Choose
+new words whose first letters are different capitals absent from
+the first letters of all the questions. Include a lower-index letter
+that is absent from the start of any word on either turn. Restrict
+the first spelling position to those capitals. The statement's
+value there is a vector v of nonnegative attention weights. After
+any one question from that same state, spelling scores on those
+channels are a scalar times v. This follows directly from the
+delta rule with no contribution from the question on those channels.
+If the multiplier is positive the same capital wins, ties decided
+in the same order. Zero or negative cannot win against the absent
+channel. There are two sources, hence at most two different correct
+new names available, even though each question can find its own
+address. The statement's precise names are not in the lexicon and
+a word cannot be assembled by concatenating alphabetic speech events.
+
+V2b. Measure all six unmodified Q1R parents first. Check the claim on
+actual tensors, including the offered words, winners, absent letter,
+empty state, vocabulary, rendering and ordinary voice. Check the
+factorization separately in double precision. Differences in finite
+precision can change a ranking so report any violation, never repair
+it in the grader. Predict both families satisfy B below and fail D.
+Also score the other conversation conditions before fitting. A failure
+of the hypotheses or the measured bound voids a claim about those runs.
+
+V2. Keep both spelling banks, vocabulary and state sizes. Let each
+word in a message contribute current to an additional change of
+those same two matrices. Learn its address and strength from the
+message, through local gates and the existing circuit. The control
+has the same architecture, but the spelling component of each added
+change must come from that bank's ordinary pooled word. Keep the
+ordinary pooled update and read on both. This control can do just
+as much calculation while its changes are limited to one spelling
+direction per bank on a single message from rest. In particular, its
+feature and charge dynamics are allowed to attend to every word.
+
+Start from each Q1R parent independently in both conditions. Use the
+same practice, last step, three paired seeds per arm and condition,
+active and total parameters matched to 1%. No extra persistent state,
+outside memory, parsing clauses or split events, address labels,
+attention hints or supervision of a gate. New examples supervised
+only by whole replies. Rehearse earlier conversations with all prior
+assistance disclosed. Familiar roles are dog, cat, sister, teacher.
+Teach at most three new names per message. Register the exact code,
+practice, exclusions, diagnostics and timing before any fit.
+One revision at most and a new set of cases in addition if used.
+Separate study. No selection for B1, no revision of earlier grades.
+
+Per seed, 192 groups on each panel, from rest. New personal names,
+not in the lexicon or practice. All permutations allowed. Use ordinary
+question and answer sentences and greedy decoding. One common state,
+forked only by the examiner for separate questions. Retain the real
+hand, blank screen and 20 action ticks per message. Report the
+statement replies. No correct reply as input. Require the complete
+answer with end signal. Prior roles and the meaning of each question
+are never labelled. A group is perfect only with all answers right.
+
+ B  Original and pooled control on D. At most two available and
+    correct, every group. All assumptions checked as above.
+ D  Three different names in one statement. Ask for each of them
+    separately. At least 90% finished answers and 80% whole groups.
+ P  Same facts as D, three separate messages in the same order
+    and identical questions. Same marks. Checks the ordinary ability.
+ S  D but keep going after each question and ask all three in a
+    shuffled order from the same visit. Same marks.
+ W  As D with new wording, both introductions and questions. Same
+    marks. Check overlap even after stripping names and punctuation.
+ F  Four names in one message, beyond training. Same thresholds.
+ C  A triple then change two of those names in one new message.
+    Same marks plus 90% of corrections and of retained names and
+    at most 5% stale. Never overwrite from outside the model.
+ A  Require D. On the original statement pass the three names'
+    spelling evidence to the next name in cyclic order on the new
+    connections only. Do not change the ordinary letter, dictionary,
+    semantic, motor or pooled signals. Require >=80% replies following
+    these alternative names and a loss of >=60 points on the original
+    answers. Require the control unchanged under the same experiment.
+ R  Compared to Q1R, M2 and T1 within three points. Familiar long
+    eight of eight, F1 P and Q1 F within five each, as in A1.
+ Q  No movement or pressure in >=99% of message intervals on D and C,
+    each separately.
+
+Forecast for both trained families with word-specific writes is
+D P S A Q pass, W F C R miss. For both trained pooled controls
+B P R Q pass and D S W F C miss. Expect exact invariance in controls.
+Value of the new access requires D, P and A plus 25 points on whole
+D groups over the respective control on each seed. A claim of a
+family advantage additionally requires 10 points on W and F whole
+groups on every paired seed. An architectural restriction can apply
+to both the charge model and the GRU. It is not evidence of a unique
+strength or weakness of either recurrent cell.

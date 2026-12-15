@@ -13,6 +13,52 @@ files. [Rental costs](round2/COSTS.md) are separate from round one.
 The small circuit that tracked swaps is a separate experiment.
 [Compare the same skills at successive checkpoints](round2/HISTORY.md).
 
+## It remembered a choice it made itself (R1)
+
+The model picked a colour. Later it heard the user's choice and a
+correction, answered a question about a new dog, recalled both
+choices and pointed to its own. In two otherwise identical visits,
+only its random draw during the **first reply** changed. A new
+connection let the outgoing words affect the ordinary memory voltage.
+Both versions trained on the same conversations and movements. The
+control took the user's words at that connection instead.
+
+| Out of 2,304 visits in each row | Circuit | GRU |
+|---|---:|---:|
+| Recalled own colour, familiar wording | 2,304 | 2,304 |
+| All three answers and a held reach | 2,192 | 1,543 |
+| All four with new wording | 554 | 387 |
+| Recalled own colour after 24 interruptions | 1,118 | 2,304 |
+| All four after 24 interruptions | 977 | 1,506 |
+| All four in familiar controls without own words | 0 | 0 |
+
+On 1,526 familiar visits the circuit had made a different choice
+from its matched partner. When I exchanged **just the signal from
+the first reply**, it said and reached its partner's colour 1,448
+times and its original colour zero times. It still got the user's
+colour right 1,524 times and the dog's name all 1,526 times. Silencing
+that signal once cut joint success to 460. Neither control ever got
+both self-reports right when the two first choices differed.
+
+The circuit passed the short test and the swap test. One GRU reached
+only 7 of 768 familiar choices despite saying them all correctly.
+The other two reached every one. Two circuits made unwanted contacts
+during pointing. The GRU had none on these familiar requests. Only
+the GRU family passed the quiet test. Neither family passed new
+wording or long interruptions on every seed. Both kept their earlier
+familiar conversation scores within the limit, including the controls.
+I got that last forecast wrong throughout, and missed the circuit
+contact failures and the GRU failures on the short and swap tests.
+
+This was a separate copy of Q1R with a designed reply boundary,
+a new path into the same cells and demonstrated words in practice.
+At test the agent sampled its own words freely. The scorer checked
+what it said. No diary, external answer or access to the random draw
+at the next turn. This finding is specific to a taught three-colour
+choice. It is not part of the final candidate.
+[All counts and interventions](round2/results/R1/digest.txt) ·
+[What was predicted](round2/pass_marks_R1.txt)
+
 ## It said “Okay” to every move and lost its place (Y1, YX)
 
 Start on red, move one step, turn around, move again. Should you

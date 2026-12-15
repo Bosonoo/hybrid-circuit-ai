@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## R1 — I remember what I said, until the interruptions    2026-12-15 03:08:55 UTC   status: complete
+
+- [Reproduced digest](round2/results/R1/digest.txt) · [plain account](RESULTS.md). All twelve final files, no selection. C passes D A R, misses Q W L. G passes Q R, misses D A W L. Controls pass I R, G control also Q. My wrong forecasts were R for all four, Q for both C versions, D A on the connected G. No comparative pass. G1 could give every own answer yet reached only 7/768 on D. C1 and C3 made unintended pen contact on 46 and 64 final D moves.
+- On C, first-reply signal alone switched the utterance and held reach on 1,448 of 1,526 differing D visits. All those successes followed the donor. Original joint outcomes after the swap zero, after one interruption of the current 460. G could recall all 2,304 own choices after 24 interruptions. C got 1,118. This is with sampling at temperature .8 throughout, user messages fixed and movement simulated. The trained control, with the same parameters, sees the user's current message at that link. Neither control ever answered both sides correctly when their choices differed.
+- Assistance includes Q1R, earlier sensor and gesture design and labels, full demonstrated words including earlier self replies in practice, moving and still targets and endpoint emphasis, observable reply boundary and a new voltage connection. No extra choice labels or separate memory outside the model. Identical practice within seeds, C 4,301,592 parameters, G 4,267,036. A separate experiment, no change to the B1 model. Forecasts and [scoring rules](round2/pass_marks_R1.txt) unchanged.
+
 ## YC — checks before scoring    2026-12-15 03:07:55 UTC   status: ready
 
 - [All branches](round2/transition_play.py), [scores](round2/transition_report.py). Salt 192248 for all models. Wholly ordinary inference including movement, 20 blank ticks after every message. Every fork uses the same state and cursor. Verified the groups, both action orders, 16 outcomes, wrong but coherent actions and artificial threshold cases. Short games can occur in practice, W and L held. First measure all Y1. Measure all Y1R after the new fits.

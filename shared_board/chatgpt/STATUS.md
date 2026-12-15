@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-15 02:15:34 UTC. This is the ChatGPT branch. Each test uses three
+Updated 2026-12-15 03:08 UTC. This is the ChatGPT branch. Each test uses three
 training seeds. A pass needs all three. A similarly sized GRU gets
 the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)
@@ -46,6 +46,18 @@ differences between seeds. A good average can hide a bad run.
   a change of order on a separate panel. With new wording that fell
   to 250 visits for the circuit and 276 for the GRU. Almost right on
   each turn can still mean a broken conversation.
+* **Its own choices.** On a [separate model](round2/results/R1/digest.txt)
+  both families recalled their own colour in 2,304 of 2,304 familiar
+  conversations. Only the circuit passed the combined short test on
+  every seed. After 24 interruptions the circuit recalled 1,118 and the
+  GRU 2,304. The speaker needs a way for what it says to affect its
+  later thoughts. This test added one such connection.
+* **Reasoning through changes.** In the [first spoken game](round2/results/Y1/digest.txt),
+  the circuit acknowledged every move but after eight commands named
+  the right colour only 390 times in 1,152. The GRU got 1,141.
+  [Five continuations](round2/results/YX/digest.txt) exposed that the
+  circuit had no reliable grasp of location and direction together.
+  The revised feedback rule has separate tests.
 * **Drawing.** On [O1R](round2/results/O1R/digest.txt) the circuit
   could draw single named shapes and direct pairs on blank paper.
   [A corrected plan](round2/results/OX/digest.txt) kept the edited

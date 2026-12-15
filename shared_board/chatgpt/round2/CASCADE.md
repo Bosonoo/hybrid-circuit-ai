@@ -280,3 +280,40 @@ python -I -B audit.py CAM
 The public files record decisions, selection overlap and a
 fingerprint of the schedule. Regenerating the actual currents or
 the schedules requires the private models.
+
+## CAJ. Limit how far a pulse can travel
+
+[Protocol](pass_marks_CAJ.txt) · [Calculation](pulse_depth.py).
+Take the first pulse of the question. Run a copy without it, and
+separately one with a different, legitimate question. Let the actual
+model hear the real question, but make it hear from its neighbours
+as if they were answering the other one. That is the zero limit.
+To allow one crossing, give it neighbours from the zero limit.
+For two, take them from one. Repeat until the effect of the pulse
+could have gone as far as it would in an unrestricted response.
+
+The incoming trace belongs to its receiver. Its local end changes
+with the receiver. Its far end uses the neighbour's transient from
+the same comparison that supplied the neighbour's voltage. The
+neighbour sends its old voltage before the update. Its transient
+can change the trace, which only affects voltage on the next tick.
+The readout sees all neurons as usual. Every diagonal source sees
+the unmodified local value. A GRU gets this restriction on reset,
+carry and candidate. Unlike earlier cuts this includes the gates.
+It is important to allow both kinds of cross-cell signal in C.
+
+```sh
+python -I -B pulse_depth.py check
+for version in CA1 CA1R
+do
+  python -I -B pulse_depth.py C1 F1 G1 C2 F2 G2 C3 F3 G3 --source "$version"
+  python -I -B pulse_depth_report.py --source "$version" --export
+done
+python -I -B audit.py CAJ
+```
+
+These restrictions examine the effect of one pulse. They use
+extra calculations and can disrupt coordination among cells.
+A group with results that differ between limits is evidence that
+the transmission matters. This does not measure the exact route,
+the physical propagation speed, or a minimum number of neurons.

@@ -3,6 +3,11 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## CAJ — checked how each pulse reaches the other end of a wire    2026-12-15 05:49:40 UTC    status: scoring next
+
+- [Reproduction and controls](round2/CASCADE.md#caj-limit-how-far-a-pulse-can-travel). Confirmed the bound recovers all ordinary predictions with untrained weights in all nine cases. Independently changed all other senders one receiver at a time. Checked each voltage, trace update, paired recount and decision on synthetic examples. All three gates in G are included.
+- The 72 private files for the four practices are now checked against their last updates. The same four cards have switched to CW1. The registration preceded reading any result from these practices.
+
 ## CAJ — how far does the incoming pulse have to travel?    2026-12-15 05:46:40 UTC    status: registered
 
 - [Paired contrasts](round2/pass_marks_CAJ.txt). A loud input could just be one direct read, with no need for a chain of connections. Limit how many times the effect of a new pulse can move from one node to another while keeping every wire. All original models and their single revision, controls, contrasting blank and alternative pulses. No new fit or teaching.

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3FLOOD](round3/results/R3FLOOD/per_panel.csv) After 16 updates C-S and G-S completed 192 / 192 / 192 short routes. After 96 C-S completed **0 / 2 / 4** and G-S zero. Twin fork first turns C-S 93 / 93 / 93 of 96 at 64 updates fell to 0 / 3 / 40 at 96. No paired completions. All final gates failed as a group.
+
 - [R3STUDIO](round3/results/R3STUDIO/) Single-person teaching window. All checks together across **6 / 6 / 6** of six lessons in both families, including exact ink, spoken names, motion after restoring and editable SVG groups. [Local guide](round3/STUDIO.md).
 
 - [R3GLYPH](round3/results/R3GLYPH/per_panel.csv) From three teaching gestures, all 48 / 48 / 48 pairs of full 19-turn plans correct on each ordinary panel in all four arms. New-wording five-task pairs CU **33 / 47 / 41** both sets, CA 42 / 48 / 47, GU 34 / 44 / 39 and 34 / 45 / 39, GA 41 / 48 / 33. Three separate disconnections took the original joint rate to zero.

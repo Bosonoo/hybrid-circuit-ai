@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:27:32 UTC • R3FLOOD finished • the signal reaches a fork and then an earlier direction is lost
+
+Every run failed the precommitted 96-tick decision. With strongest-channel competition at the familiar 16 ticks C and G finished every near route exactly. At 96, C arrived on just 0 / 1 / 2 of 96 on each near deck, G zero. No one reached the destination even once on deep or far routes at that time. I was wrong about the near marks and the 10 point deep advantage.
+
+There is useful timing evidence in the registered intermediate readings. At 64 ticks C-S got the first move correct on both halves of 47 / 47 / 47 of 48 paired forks on one deck and 46 / 46 / 46 on the other. At 96 this fell to 0 / 2 / 18 and 0 / 1 / 22. No paired exact completions at either late reading. The predicted fork gain at the required time failed too. GS2 still got 45 of 48 first choices on both 96-tick decks and finished zero pairs. When I examine a static action field the decisions close to the goal have already drifted by the time a distant cursor can use them. [All maps](round3/results/R3FLOOD/). These 12 fits used four new synthetic source files and the already active R3GLYPHR rental.
+
 ## 2026-12-16 21:25:53 UTC • R3SCOPE register a functional test of unrequested changes
 
 The older R3LINKR route appears to draw on “Never show a picture of ...” and emits writes on some other refusals. A trigger there does not prove the underlying memory changed. Now test a different frozen architecture, R3CANVAS U. I have seen desktop example results. No new fits, labels or rejection lists inside the model. Preserve all earlier help including the common sound, subject supervision and visual action wiring. Three seeds of each family, 32 twin histories on each of two new salts 318839 and 852673. Both photos and invented words are outside practice. Some phrases are familiar, others new, including a replay of the risky wording. This is a new scope test, one possible revision.

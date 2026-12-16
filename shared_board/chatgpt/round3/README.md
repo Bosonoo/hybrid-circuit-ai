@@ -6,6 +6,52 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FLOOD • A useful answer can disappear while the circuit thinks
+
+[Transition](flood_cell.py) · [Pictures and grading](flood_world.py) · [Practice](flood_fit.py) · [Free fields](results/R3FLOOD/) · [Scores](results/R3FLOOD/per_panel.csv) · [Differences](results/R3FLOOD/differences.csv)
+
+The entire learned board rule has 533 C parameters, 531 G. The same cell sees one RGB pixel, its own previous hidden charges and four neighbours, combined by strongest channel S or average A. A learned scalar from each neighbour competes with local wait and finish scores. No information travels faster than one square per step. No text, distance number, target detector or route list. The examiner generated shortest next actions for **every** valid start up to distance 13 and unreachable positions, including ties. A separate frozen action map was recorded at each time. During grading the cursor reads each site's actual winning terminal, with a wall collision, loop or premature end counted against completion.
+
+**All failed.** The registered time was 96 even though training used 16. At 16 all six strongest models and all three average GRUs finished all 192 near boards exactly. C with average inputs was weaker. At 96 no model finished any of the deep or far boards. The predicted 80% near arrivals, ten point S advantage on deep arrivals and 50 point C gain on first moves on each fork set all missed.
+
+| Model | Scene | Set | Time | first | arrived | exact | crash |
+|---|---|---|---|---|---|---|---|
+| CS | near | 648553 | t96 | 55.21 / 53.13 / 67.71 | 0 / 1.04 / 2.08 | 0 / 1.04 / 2.08 | 0 / 1.04 / 0 |
+| CS | near | 997307 | t96 | 42.71 / 40.63 / 52.08 | 0 / 1.04 / 2.08 | 0 / 1.04 / 2.08 | 0 / 2.08 / 0 |
+| CS | deep | 648553 | t96 | 67.71 / 56.25 / 68.75 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CS | deep | 997307 | t96 | 56.25 / 64.58 / 64.58 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 1.04 / 0 |
+| GS | near | 648553 | t96 | 48.96 / 17.71 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 2.08 / 0 |
+| GS | near | 997307 | t96 | 40.63 / 11.46 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 3.13 / 0 |
+| GS | deep | 648553 | t96 | 53.13 / 19.79 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 51.04 / 0 |
+| GS | deep | 997307 | t96 | 60.42 / 17.71 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 48.96 / 0 |
+| CA | near | 648553 | t96 | 60.42 / 22.92 / 69.79 | 3.13 / 0 / 1.04 | 2.08 / 0 / 1.04 | 5.21 / 0 / 4.17 |
+| CA | near | 997307 | t96 | 56.25 / 20.83 / 54.17 | 1.04 / 0 / 1.04 | 1.04 / 0 / 1.04 | 4.17 / 0 / 5.21 |
+| CA | deep | 648553 | t96 | 75 / 27.08 / 63.54 | 0 / 0 / 0 | 0 / 0 / 0 | 5.21 / 0 / 5.21 |
+| CA | deep | 997307 | t96 | 68.75 / 13.54 / 63.54 | 0 / 0 / 0 | 0 / 0 / 0 | 5.21 / 0 / 4.17 |
+| GA | near | 648553 | t96 | 40.63 / 12.5 / 48.96 | 0 / 0 / 0 | 0 / 0 / 0 | 3.13 / 0 / 0 |
+| GA | near | 997307 | t96 | 39.58 / 7.29 / 55.21 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GA | deep | 648553 | t96 | 72.92 / 11.46 / 58.33 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GA | deep | 997307 | t96 | 68.75 / 8.33 / 46.88 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+On the two-pixel fork, the same cursor must go one way in one history, the other way in the twin. Every C-S and G-S pair failed to pick both first turns by step 16. The results at step 64 show delayed information used well, before some fields lost that ability. The policy at any one time was insufficient for the entire journey. Timing the readout from the answers would be cheating. We keep the 96-tick misses.
+
+| Model | Scene | Set | Time | pair_first | pair_exact |
+|---|---|---|---|---|---|
+| CS | fork | 648553 | t64 | 97.92 / 97.92 / 97.92 | 0 / 0 / 0 |
+| CS | fork | 997307 | t64 | 95.83 / 95.83 / 95.83 | 0 / 0 / 0 |
+| CS | fork | 648553 | t96 | 0 / 4.17 / 37.5 | 0 / 0 / 0 |
+| CS | fork | 997307 | t96 | 0 / 2.08 / 45.83 | 0 / 0 / 0 |
+| CS | fork | 648553 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CS | fork | 997307 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GS | fork | 648553 | t64 | 100 / 62.5 / 95.83 | 0 / 0 / 0 |
+| GS | fork | 997307 | t64 | 97.92 / 56.25 / 100 | 0 / 0 / 0 |
+| GS | fork | 648553 | t96 | 0 / 93.75 / 0 | 0 / 0 / 0 |
+| GS | fork | 997307 | t96 | 0 / 93.75 / 0 | 0 / 0 / 0 |
+| GS | fork | 648553 | change96 | 0 / 4.17 / 0 | 0 / 0 / 0 |
+| GS | fork | 997307 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+Two new decks with 96 boards or 48 pairs per condition. Full time course, hidden-state donor, broken links, alternate pooling, changed gate, sealed loop and blank trials appear in the linked records. The partial transfer forecast for G is supported by its earlier results. Run `flood_test.py --jobs CS1 CA1 GS2 GA2 CS3 CA3` and a second time with `GS1 GA1 CS2 CA2 GS3 GA3`. No checkpoint required for `flood_report.py`. The scripts use synthetic images only.
+
 ## R3STUDIO • Teach two symbols in a local window
 
 [Open the guide](STUDIO.md) · [Launcher](Circuit%20Studio.cmd) · [Recorded speech and motion](results/R3STUDIO/) · [Test script](studio_test.py)

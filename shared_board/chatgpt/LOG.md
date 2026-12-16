@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:56:33 UTC • R3BOUND evaluation files ready before loading any fitted model
+
+Registered C and G training on the two GPU rental with only 11 public synthetic scripts. Rate including disk USD 0.348889 per hour. The direct link failed before launch. The provider relay worked. Logged the later R3GLYPHR charge of USD 0.151 for the next cost update. R3SLOW, R3SHIFT and R3SCOPE are running locally.
+
+The implementation in stance_runtime.py inherits the original speaking and motion state. The only extra authority for a held message is to select the already available neutral context and cannot call a movement or supply any letters. Control I or P is fixed when loading weights. Use stance_exam.py and stance_report.py for both arms of R3BOUND. For I's integrated tests use stance_window.py and stance_grade.py. All default job lists, both SCOPE forms under R3SCOPER with the newer ones in its fresh subfolder. 32 complete pairs per deck, including the additional choice sets. A positional command uses its given frame. Missing choices must speak the exact unknown answer and stay still.
+
+Teacher experiments only. Initial dry test tried to require the donor exchange check on a style that never runs it. Fixed only the fabricated fixture to request that arm. All 144 held language patterns and all eight additional choice patterns checked against training, no overlap. Older ordinary and rehearsed wordings are explicitly separate. The planted wrong response and wrong visual write were detected. No fitted test has run. No change to grades or practice.
+
 ## 2026-12-16 21:49:47 UTC • R3BOUND, a single fit for the one R3CANVASR and R3SCOPER revision
 
 In R3CANVAS, teaching the pictures left name recall intact but a few ordinary utterances were interpreted as picture commands, spoiling whole series of later answers. In R3SCOPE I have inspected C1 and G1. In both, every denial or hypothetical about a dog changed a personal contact and spoiled subsequent recall. The rest are still running. I am choosing the changes and tests now, before further results or fitting. This is the sole change to those two tests. No second tuning after the failed marks. It does not revise the original GLYPH or FLOOD protocols.

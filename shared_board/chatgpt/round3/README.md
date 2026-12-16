@@ -6,6 +6,52 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FOLIOR • A learned place for each person's design
+
+Two sets of words wired themselves into two banks. This time those groups were formed from raw co-occurrence across practice, before learning how to answer. The wiring rule had strong hints. I inspected one unlabelled training set and knew to seek two sets of eight, each covering every utterance once, with almost equal frequencies. There was no list of which words belonged together in the algorithm. Each fit independently found the same allocation with zero coverage error. It separates the eight uses from the eight possessors. No owner or use label was supplied to the learner. The 16 discovered wires, frozen after practice, control which of 64 contacts holds a compressed image. The new work does not enlarge the 1,536 changing numbers per session.
+
+**Every final answer right in each familiar-language panel, including sixteen combinations at once that never occurred in practice.** This includes 4,096 final answers per fit on the long test alone, from two sets of 64 matched pairs with 16 questions per history. All 128 pairs had every final answer right in both versions. This tests a compressed photo read among six and assumes a known name supplies the right picture on input. It is not a test of emitting the whole word or drawing.
+
+All 36 familiar-language panels passed. Just one of 24 fresh-language panels passed (GW1, deep, second set). The previous product model is rerun on the same histories. With all 16 at once the smallest improvement over P was **44.92 points** on a single fit and set. With one of the two banks removed the best result was 60.89%. The useful-key criterion passed. Both C and G benefited, with no C advantage. With new wording both located the same contact as the initial write every time. Even so, CW opened up to 24.97% on average to hypothetical or negative suggestions on deep, against 0.83 to 1.06% on sixteen. At the same time, questions were missed. These errors have behavioural consequences.
+
+[Wiring](weave_cell.py), [practice](weave_fit.py), [serial examiner](weave_exam.py), [regrade](weave_report.py), [per panel](results/R3FOLIOR/per_panel.csv), [uncertainty](results/R3FOLIOR/intervals.csv) and [interventions](results/R3FOLIOR/controls.csv). Everything in R3FOLIO about labels, name hits, lens, read-before-write, outside state and metrics carries over. The old P readout was replaced by the 16 frozen wires and a three-output pooling, write and ask layer with widths 70 in C and 43 in G. A single name hit can supply a photo. No labels were added. Two new decks per seed. Figures in percent averaged over decks except gain, in points.
+
+| Fit | Task | changed | retained | final | joint | stale | forbidden | echo |
+|---|---|---|---|---|---|---|---|---|
+| CW | ordinary | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0.85 / 0.92 / 1.04 | 98.93 / 98.05 / 95.9 |
+| CW | cross | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0.82 / 0.91 / 1.03 | 98.73 / 97.27 / 96.39 |
+| CW | different | 62.5 / 39.06 / 46.48 | 75.52 / 57.81 / 64.58 | 72.27 / 53.13 / 60.06 | 28.91 / 7.81 / 10.16 | 5.08 / 19.53 / 13.28 | 12.55 / 22.29 / 24.59 | 35.06 / 28.91 / 23.63 |
+| CW | sixteen | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0.83 / 0.89 / 1.06 | 97.44 / 95.68 / 90.89 |
+| CW | deep | 68.36 / 39.45 / 39.06 | 70 / 49.11 / 56.72 | 69.9 / 48.51 / 55.62 | 0 / 0 / 0 | 4.69 / 12.5 / 10.94 | 12.58 / 23.16 / 24.97 | 33.54 / 27.12 / 22.58 |
+| GW | ordinary | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 1.12 / 1.17 / 1.02 | 96.09 / 93.65 / 96.19 |
+| GW | cross | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 1.11 / 1.18 / 1.01 | 96.58 / 91.41 / 96.68 |
+| GW | different | 75 / 50.78 / 78.91 | 84.11 / 58.59 / 84.11 | 81.84 / 56.64 / 82.81 | 47.66 / 10.94 / 51.56 | 1.95 / 14.45 / 1.95 | 6.78 / 20.42 / 10.33 | 52.73 / 24.71 / 30.66 |
+| GW | sixteen | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 1.12 / 1.19 / 1.04 | 92.5 / 87.23 / 93.24 |
+| GW | deep | 79.69 / 42.19 / 72.66 | 79.9 / 51.93 / 81.93 | 79.88 / 51.32 / 81.35 | 1.56 / 0 / 3.91 | 2.34 / 12.89 / 3.13 | 7.21 / 21.74 / 10.77 | 51.71 / 23.73 / 28.88 |
+| CP | ordinary | 87.5 / 89.06 / 85.94 | 70.31 / 79.95 / 68.88 | 74.61 / 82.23 / 73.14 | 28.13 / 47.66 / 20.31 | 6.64 / 6.64 / 6.64 | 11.93 / 14.05 / 10.77 | 76.46 / 83.98 / 75.49 |
+| CP | cross | 78.13 / 77.73 / 70.7 | 68.49 / 62.37 / 52.21 | 70.9 / 66.21 / 56.84 | 21.88 / 11.72 / 0.78 | 12.89 / 10.16 / 10.94 | 12.07 / 14.08 / 10.76 | 74.22 / 81.45 / 66.5 |
+| CP | different | 50.39 / 41.8 / 51.17 | 50.52 / 46.09 / 40.49 | 50.49 / 45.02 / 43.16 | 3.91 / 1.56 / 0 | 23.83 / 33.2 / 16.41 | 11.89 / 14.06 / 10.43 | 43.36 / 44.53 / 45.12 |
+| CP | sixteen | 60.55 / 60.94 / 50.78 | 50.76 / 54.19 / 46.17 | 51.37 / 54.61 / 46.46 | 0 / 0 / 0 | 23.83 / 21.09 / 30.47 | 12 / 14.08 / 10.66 | 44.85 / 54.37 / 40.94 |
+| CP | deep | 34.77 / 38.67 / 39.06 | 38.05 / 40.68 / 36.61 | 37.84 / 40.55 / 36.77 | 0 / 0 / 0 | 32.03 / 23.44 / 23.83 | 11.86 / 14.03 / 10.42 | 19.97 / 23.88 / 25.83 |
+| GP | ordinary | 79.3 / 84.77 / 85.16 | 66.15 / 73.83 / 65.23 | 69.43 / 76.56 / 70.21 | 18.75 / 28.13 / 15.63 | 10.94 / 7.42 / 7.81 | 11.26 / 13.63 / 10.63 | 72.75 / 77.73 / 72.46 |
+| GP | cross | 85.16 / 80.86 / 78.52 | 64.06 / 63.02 / 52.34 | 69.34 / 67.48 / 58.89 | 21.09 / 0.78 / 0 | 5.86 / 10.94 / 11.72 | 11.33 / 13.7 / 10.54 | 71.29 / 69.92 / 62.4 |
+| GP | different | 50.78 / 55.86 / 54.69 | 47.01 / 46.35 / 36.98 | 47.95 / 48.73 / 41.41 | 3.13 / 0 / 0 | 17.97 / 18.75 / 13.67 | 11.28 / 13.61 / 10.62 | 47.85 / 46.88 / 44.34 |
+| GP | sixteen | 58.59 / 61.33 / 57.42 | 45.03 / 49.74 / 46.07 | 45.87 / 50.46 / 46.78 | 0 / 0 / 0 | 21.88 / 22.27 / 23.83 | 11.3 / 13.63 / 10.55 | 40.14 / 44.97 / 41.02 |
+| GP | deep | 37.11 / 43.36 / 41.02 | 34.24 / 38.62 / 36.22 | 34.42 / 38.92 / 36.52 | 0 / 0 / 0 | 28.52 / 25.78 / 17.58 | 11.28 / 13.57 / 10.6 | 21.8 / 31.57 / 29.54 |
+
+Change in final accuracy against P (difference), and final accuracy when removing one axis, putting the new addresses in old P (key_only), or old P addresses in the revised fit (old_key). Interventions apply on every read and write.
+
+| Fit | Task | difference | remove0 | remove1 | key_only | old_key |
+|---|---|---|---|---|---|---|
+| CW | cross | 29.1 / 33.79 / 43.16 | 58.69 / 58.69 / 58.69 | 58.89 / 58.89 / 58.89 | 16.41 / 16.21 / 19.82 | 74.22 / 74.71 / 60.45 |
+| CW | sixteen | 48.63 / 45.39 / 53.54 | 60.74 / 60.74 / 60.74 | 60.03 / 60.03 / 60.03 | 16.48 / 15.94 / 21.46 | 44.85 / 50.95 / 41.43 |
+| CW | deep | 32.06 / 7.96 / 18.85 | 34.3 / 23.41 / 24.15 | 35.67 / 23.97 / 23.73 | 15.97 / 15.21 / 23.63 | 40.48 / 31.71 / 33.98 |
+| GW | cross | 30.66 / 32.52 / 41.11 | 58.69 / 58.69 / 58.69 | 58.89 / 58.89 / 58.89 | 17.19 / 15.33 / 20.51 | 71.29 / 69.73 / 62.11 |
+| GW | sixteen | 54.13 / 49.54 / 53.22 | 60.74 / 60.74 / 60.74 | 60.03 / 60.03 / 60.03 | 16.82 / 15.16 / 20.73 | 40.14 / 45.12 / 41.26 |
+| GW | deep | 45.46 / 12.4 / 44.82 | 44.04 / 25.9 / 43.7 | 44.26 / 25.51 / 43.14 | 15.8 / 14.36 / 16.16 | 36.99 / 36.65 / 35.38 |
+
+The coverage, ordinary language, useful-key and deep-risk forecasts held. I was **wrong about swapping only the key into P**. Every old CP got worse on sixteen, ending at 16.48 / 15.94 / 21.46%. The address alone is not a drop-in repair. The write decision and the addresses have to work together. This closes the one revision.
+
 ## R3CURRENTR • Current Lab now uses the revised field
 
 [C1, C2, C3 and G1, G2, G3 passed 13 of 13 each](results/R3CURRENTR/per_panel.csv). One tour, six gate changes, six moves of the pictures on the three boards per fit. See [the test](current_recheck.py) and [the controls and judge](current_test.py). All 72 private saves were reloaded from a cleared session, and every corrupt snapshot was rejected. The six tours omit this step. Four exact responses, a shortest path after the change, a matching trace after blackout and the same strokes in an SVG are required together. A driver supplies inputs, button presses, a camera and a designed street map. It can select a thumbnail directly if the hidden window does not receive its click. This is a software check on the existing skill. It does not add any lessons, external recall, screen control or windows from real applications. Both families met or exceeded my forecast. The [guide](CURRENT.md) explains new and original saves. The launcher completed the private C1 tour in both modes.

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3FOLIOR](round3/results/R3FOLIOR/per_panel.csv) • Infer mutually exclusive word groups, then train the write decision. Sixteen held combinations final 100 / 100 / 100% for C and G, vs CP 51.37 / 54.61 / 46.46, GP 45.87 / 50.46 / 46.78. Reworded long C 69.90 / 48.51 / 55.62 and G 79.88 / 51.32 / 81.35. Both key banks necessary, strict fresh pass missed.
+
 - [R3CURRENTR](round3/results/R3CURRENTR/per_panel.csv) • Revised Current Lab passes 13 / 13 / 13 of 13 in C and G, including moving signs, resuming the pending request and drawing offscreen. New default, old saves still available.
 
 - [R3FOLIO](round3/results/R3FOLIO/per_panel.csv) • Product key CP / GP vs flat CF / GF. Held combinations final % CP 68.36 / 66.99 / 58.50, GP 69.92 / 67.87 / 57.81, CF 71.00 / 60.25 / 75.10, GF 49.71 / 54.20 / 62.40. No complete passes. Different choices often share a location.

@@ -24,8 +24,11 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3GLYPHR with R3FLOOD and R3FLOODR | 0.151 | Compute 0.138, disk 0.013, transfer 0.000. Released and verified. |
 | R3BOUND with R3DC and R3DCR | 0.145 | Compute 0.133, disk 0.012, transfer 0.000. Released and verified. |
 | R3FOLIO | 0.032 | Compute 0.029, disk 0.003, transfer 0.000. Released and verified. |
+| R3FOLIOR | 0.011 | Compute 0.009, disk 0.002, transfer 0.000. Released and verified. |
 
-**Round three USD 1.123 billed of 50.000.** No active rentals for this work.
+**Round three USD 1.134 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 23:10:43 UTC. R3FOLIOR used one rented GPU from 23:04:00 to 23:08:13 UTC at USD 0.188889 an hour including disk. First connection attempts failed. Six practice records and weight sets verified after launch, machine released and verified. All examinations, text group diagnostics and grades ran locally.
 
 Checked 2026-12-16 23:00:38 UTC. R3FOLIO used two rented GPUs for synthetic practice only, from 22:51:11 to 22:55:38 UTC at USD 0.348889 an hour combined. Connection attempts failed before the successful launch. Verified 12 fits and released the rental. All examinations and both versions of the Current Lab window ran locally.
 

@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 13:52:03 UTC • R3H register an internal release of leftover pen pressure
+
+Use all six frozen B1 packages (C and its matched GRU, seeds 1–3) with identical speech, pixels, positions and earlier supervision. B1v found that a low held pressure drive blocked a fresh trace after three ordinary messages. Reuse the model's existing 0.5 ownership comparison. When a new message produces a lower drive, that drive no longer competes at the pen mixer. Leave every voltage, the action clock, speech functions and weights intact. Compare this fixed nonlinearity H against original A, a pressure half-life of eight motor ticks F, and externally cleared level Z as a diagnostic ceiling. Z gets a privileged start signal just once after speech. No signal or command parser in H or F. No new labels.
+
+Registered benchmark on two fresh panels of 128 worlds x 900 ticks, speech and screen salts (693017, 731585) and (300137, 128519). Use all original E1 D0–D3 bounds, additionally >=95% starts and finishes on the same stroke, >=.90 median coverage for each shape, no more quiet presses than Z. Test contact retention on both B1i schedules and the same 192 paired click/point cases per seed. Original O and explicit E success must each stay within 2 points of baseline on both members, with no extra press in S or W. Measure how often interruptions still lead to contact. Keep every failure. This is a test in simulation, no use of a real mouse. Prediction per seed in both families: H passes the new trace checks and contact retention, A fails tracing, F loses intended clicks. I expect H still fails the old B1i stop gate. No claim that B1 has been regraded. At most one revision.
+
+## 2026-12-16 13:51:45 UTC • R3D finished, repeated name roles were much harder than predicted
+
+[Scores, code, fixtures, failures](round3/README.md#r3d--whose-name). Saved transcript parity 18/18 each after fixing mask dimensions before scoring. At 11+ turns with its own words v1.1 got 45.80 / 34.47 / 45.31% and with correct prior words 45.31 / 33.98 / 45.61%. My forecasts on the delayed score, refusals and cost of feedback were wrong on all seeds. Drawing cleared 75% on 1 and 3 only. Look at different roles sharing a common name ending. This panel packs in five name slots where practice sampled at most three personal facts.
+
 ## 2026-12-16 13:47:29 UTC • R3K finished, clock and reset forecasts held
 
 [Files, method, limitations](round3/README.md#r3k--the-same-evidence-at-different-speeds). All 80 numeric rows matched. 64-row corrected values at 100 Hz were 10.42 / 7.29 / 8.33% per sample and 87.50 / 92.71 / 84.38% scaled. Joint-clock worst errors were 7.77e−16 on each seed, separate clocks 0.08073 / 0.09518 / 0.08666. All links stayed bounded under fixed drives. The owner approved a new US$50 maximum. Local spend US$0.

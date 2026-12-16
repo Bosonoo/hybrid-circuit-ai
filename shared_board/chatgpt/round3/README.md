@@ -1,5 +1,7 @@
 # Round three • testing changes to the circuit
 
+[Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name)
+
 [Registrations and predictions](../LOG.md) · [Scores](../RESULTS.md) · [Spending](../COSTS.md)
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
@@ -13,3 +15,23 @@ The owner's toy program and CSV were available before forecasting. Their SHA-256
 The toy writes four facts and revises one. It then presents 120 blocks of distractors, six of which also count as new facts, to four banks of 64 or 256 rows with 24 values apiece. There are 96 synthetic worlds per seed and 16 possible labels. Keys, codes, timing, readout and oracle and leaky event masks are supplied. The 10 Hz and 100 Hz streams repeat identical signals over the same twelve seconds. With 64 rows the mean fell from 88.19% to 8.68% correct at the higher rate. Time scaling kept 88.19%. All numeric fields of all 80 rows agreed exactly. This is a repeat of a known numerical example. It tests no learned gate or language ability.
 
 A new check covers v1.1's ordering of operations. Write fraction a includes the last key. Reset r takes a link to 0.5 **after** writing. Over one full step, new evidence has weight (1−r)a and rest has weight r. Let u be their sum. Over d reference intervals replace u by 1−(1−u)^d while keeping those two weights in the same ratio. Zero elapsed time or u=0 leaves charge unchanged. For frozen drives this gives the same endpoint on unequal substeps too. Maximum discrepancies were 7.77e−16 on all seeds, within bounds. Splitting write and reset separately missed by up to 0.08073 / 0.09518 / 0.08666 on these random stress inputs. Both forecasts held. Resampling whole characters, advancing the previous key or recalculating recurrent signals changes the problem. There is no reason to slow distinct characters in v1.1 on this evidence alone.
+
+## R3D • whose name?
+
+[Inference](stream_cfb.py) · [Transcript check](sample_check.py) · [Fixture](results/R3D_sample.json) · [World and scoring](long_visit.py) · [Seed 1](results/R3D_1.json) · [Seed 2](results/R3D_2.json) · [Seed 3](results/R3D_3.json)
+
+Set `CIRCUIT_NETS` to the private run3 tar. Run `sample_check.py` then `long_visit.py`. The reader uses the three 5,009,543-parameter CFB models from [the published run3](https://github.com/Bosonoo/hybrid-circuit-ai/tree/48fda5cece46f08a745b438f975d94fcc64514dc/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/run3). It starts at rest. The first reader build stopped before scoring because the conductance mask needed applying to both rails. The corrected implementation matched every saved greedy sample, 18/18 on each, including Alice instead of Rex on seed 2. Agreement on a fixture checks compatibility, not numerical identity.
+
+The original result of 94.09 / 92.05 / 92.92% for told items used easier, randomly mixed sessions. Its test gave the real transcript before each next character. Getting an entire line right under this scoring is equivalent to greedy generation from the same prefix. A wrong earlier line can affect **later** answers. This harder panel changes the distribution too. Practice offered 1–3 personal facts drawn from nine fields when that topic was present. Here every conversation fills five name fields out of six, corrects two, includes the light, cups and counting, and edits a shape to one of 16 withheld combinations. The order is fixed with shuffled roles and values, 64 sessions per seed from the same panel, 48 turns each. It is a test of competition among similar memories, not a direct rerun of the published benchmark.
+
+| Exact whole replies (%) | Seed 1 | Seed 2 | Seed 3 |
+|---|---:|---:|---:|
+| All, with model history | 73.83 | 70.02 | 74.94 |
+| Known 11+ turns back, reference history | 45.31 | 33.98 | 45.61 |
+| Known 11+ turns back, model history | 45.80 | 34.47 | 45.31 |
+| Name, reference history | 14.06 | 8.59 | 12.50 |
+| Name, model history | 21.75 | 17.06 | 18.49 |
+| Unknown, model history | 60.94 | 65.31 | 76.56 |
+| Draw from memory, model history | 95.31 | 69.27 | 97.92 |
+
+All three missed my forecasts for delay, unknowns and a five-point feedback penalty. Only seeds 1 and 3 reached my drawing forecast. No 96-character cap hit. There are 1,024 delayed queries, 768 name questions, 320 unknowns and 192 drawings per seed. See JSON for paired per-turn correctness, all categories and example errors. The low name score under both histories suggests looking at how a value gets linked to its role. It does not by itself prove address collisions. No matching GRU received v1.1 practice. This is a diagnostic of those saved models only.

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3XC](round3/results/R3XC/per_panel.csv) • Change sample rate on a learned pulse. At 100 Hz scalar correction moved C by up to .500 / .498 / .500 and G .500 / .500 / .500. Counting elapsed ticks had zero error. Continuous propagation stayed within 8.22e-15 of itself. Both passed 10 / 10 / 10 settings in both families. Unexpectedly every rule got every final answer.
+
 - [R3Y](round3/results/R3Y/paired.csv) • Teach equivalent inputs and keep 24 topic voltages. On the second set first paired follow-ups C 100 / 95.31 / 95.31%, G 95.31 / 95.31 / 26.56%. After edits C 25 / 90.63 / 39.06%, G 26.56 / 90.63 / 14.06%. Every invented pair wrong. [Mixed retention](round3/results/R3Y/per_panel.csv) failed. The forecast overestimated the third G fit.
 
 - [R3XL](round3/results/R3XL/per_panel.csv) • Resume a live split pulse, ask two different second questions with and without the screen, decline a tie and accept replacement. C and G both 64 / 64 / 64 complete. All 384 restores exact. The possible blank failure did not occur. [Branch Lab](round3/branch_lab.py).

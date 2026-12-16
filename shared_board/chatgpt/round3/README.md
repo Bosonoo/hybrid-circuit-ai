@@ -6,6 +6,27 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3XC • A held write and a moving pulse obey different clocks
+
+With the old bank, repeating an identical held write can be made exact by scaling the fraction overwritten. A pulse on directed links can arrive, depart again and travel too far within one interval. We tested actual frozen R3XR circuits with the same words, gestures, three ticks before distractions and eight ticks after the new clue. No message was duplicated. The clock update is the only difference. Each table entry shows three seeds. Peak is the largest absolute difference at any monitored state coordinate across the two sets against that rule's own 10 Hz reference. Each of the 64 worlds per set supplies two histories. Changes count histories with a different categorical decision at any monitored boundary, including the raw name and drawing during uncertainty. The time of the first correct card can include a transient lucky choice.
+
+| Family | Rule | Maximum Δ at 100 Hz | Any output changed at 100 Hz, of 256 | Earlier first hit than old rule, of 256 | Clock and task passes of 10 |
+|---|---|---|---|---|---|
+| C | samples | 0.50053 / 0.49836 / 0.50123 | 256 / 256 / 256 | 109 / 115 / 124 | 2 / 2 / 2 |
+| C | scalar | 0.50015 / 0.49763 / 0.50048 | 256 / 256 / 256 | 109 / 115 / 124 | 2 / 2 / 2 |
+| C | counter | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 10 / 10 / 10 |
+| C | continuous | 7.8271e-15 / 7.4385e-15 / 8.0491e-15 | 0 / 0 / 0 | 109 / 115 / 124 | 10 / 10 / 10 |
+| G | samples | 0.50034 / 0.50071 / 0.5005 | 256 / 256 / 256 | 128 / 126 / 121 | 2 / 2 / 2 |
+| G | scalar | 0.49998 / 0.5002 / 0.49967 | 256 / 256 / 256 | 128 / 126 / 121 | 2 / 2 / 2 |
+| G | counter | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 10 / 10 / 10 |
+| G | continuous | 7.9936e-15 / 7.9381e-15 / 8.2157e-15 | 0 / 0 / 0 | 128 / 126 / 121 | 10 / 10 / 10 |
+
+No output changed with rate for the counter or continuous clock. Both match their own 10 Hz trajectories. Their travel times differ from one another. Every seed in every condition correctly pointed on both histories in 64 / 64 pairs in each set at the final instant. The same held for blank naming, exact blank drawing and refusal when the cue repeated. This endpoint success hid large changes to the intervening state for the two unstable rules. Even the continuous version passed the endpoint checks, contrary to my prediction. Rewording remains a different problem.
+
+For a row vector of charges let P = I + r (W − diag(W1)), the ordinary silent transition. The sample rule applies P on every arrival. The scalar rule substitutes 1 − (1 − r)^Δ for r with Δ measured in 100 ms intervals. The counter carries a phase and advances only after a full interval. The continuous rule uses exp(Δ(P − I)), evaluated as a weighted sum of P raised to nonnegative integer powers with Poisson weights. The self-test compares to a direct matrix exponential on an independent graph. These are programmed clock laws and one extra integer phase for the counter. No trained timing, target labels, additional speaker or direct effect on the stored edges.
+
+Run `branch_clock_test.py --check`, then `branch_clock_test.py` on CPU for all six frozen controllers. Silent propagation uses float64, restoring the usual float32 input at each real event or probe. Test 10 / 30 / 50 / 100 Hz and an uneven subdivision. Use `branch_clock_report.py` to recount [all 240 settings](results/R3XC/per_panel.csv). Each readout is compared at equal 100 ms boundaries. Intervening fine samples are not compared. No wall-clock or deployment speed claim. [Transition](branch_clock.py) · [Stored outcomes](results/R3XC/).
+
 ## R3Y • The same follow-up with different answers
 
 Test two conversations with identical facts. They ask about different subjects on the third line. After three identical interruptions, they ask the same question without naming the subject. Only the desired answer differs. For example a brother is called Willa and a sister Nessa. A name inquiry directs attention to one or the other. After three pleasantries, ask for that name again. The control T could answer canonical prompts but never got both follow-ups right on a twin pair. In Y a learned topic voltage often got this right for names in the original word set. Swapping only the voltage usually moved the reply to the other subject. The Willa/Nessa example is deliberately harder. For invented names, the native circuit repeatedly substituted words from its practiced set.

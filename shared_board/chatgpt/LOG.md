@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 18:48:29 UTC • R3XC finished • different laws for a link and a travelling pulse
+
+On the trained four-edge task, at 100 Hz the largest change to a charge was about .50 in both a hop per sample and scaled scalar departures. All 256 histories per seed had an intermediate decision change in both of those settings. Elapsed tick counting gave exactly the 10 Hz trajectory. Continuous-time propagation differed from its own 10 Hz trajectory by at most 8.22e-15 and changed no readout across schedules. Both passed 60 / 60 comparisons each. Every final task decision was right including under the unstable clocks. Forecasts on the trajectory held. My prediction of a final failure for the continuous rule was wrong. Keep elapsed tick counting when preserving an existing model's timing matters. [Rate sweep](round3/results/R3XC/per_panel.csv).
+
 ## 2026-12-16 18:47:43 UTC • R3Y finished • the focus really moves the answer, stale answers and unrelated mistakes remain
 
 After three unrelated lines the held-out subject-free question scored both twins correct in C 100 / 95.31 / 95.31% on each set, versus 0 / 0 / 0 in the matched T controls. Changing just 24 topic values flipped individual answers to the donor target C 100 / 96.88 / 96.09%. The 40 point first-question gain held in C. In G the third seed gained just 26.56 points on the second set. The broader forecast fails for G and for the later question after a correction. Only C2 and G2 passed all four paired sets with names from the original 40. No seed preserved the mixed panel within three points. Each C understood the primary novel six-line first question and acknowledged the correction at 100%, but later recall was 65.63 / 100 / 71.88%. Invented name pairs all scored zero, as feared. Fails the full test. The new trained stage translated the user's input with explicit help. [Paired](round3/results/R3Y/paired.csv) and [all retained skills](round3/results/R3Y/per_panel.csv).

@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 19:41:29 UTC • R3VIEW append settings before its interface runs
+
+Use the first six cards (six distinct primary targets from the first half of 16 open strokes) from fresh salt 541657, plus a mouse stroke through positions (7,35), (7,18), (16,9), (31,9), (39,17), (39,31). The two distractors come from the other half and the next example. The inverse permutation is visible in the test. Ordinary scene starts with the selected item in the left position, which moves to the right after one shuffle. This is a seven-case interface check.
+
+## 2026-12-16 19:41:12 UTC • R3VIEW register a local window for the frozen R3LINK state
+
+Software and transfer check alongside the larger ongoing R3LINK test, with the same priors, no new fitting or revision. A teacher can click one of three cards. A red spot appears in the pixels. A word can be entered in the same event. Every reply, identification and physical step comes from one live CPU model. The window may redraw cards, show and animate the actual moves, and display a transcript for the user. Only current pixels and the latest typed line enter the next step. It never supplies a card index or keeps a label map. No system pointer or personal input.
+
+Use both C and G, 1 / 2 / 3, a fresh family of six held long open strokes and one manually specified, previously unpractised stroke for the mouse tool. Same episodes for each. Show a card, say “My dog's name is Virello.”, rearrange, indicate that card again and ask “Who is this?”, blank the scene and say “Draw Virello.”, rename with “Actually, my dog's name is Tosniva.”, save, draw again with the new name, clear, load, draw again and ask for the old name. Require at least six of seven exact full spoken identifications, initial and corrected one-pixel drawings, and quiet stale requests on each seed. Also show refusals and exact rasters. Byte-identical restored and uninterrupted continuation every time. GUI controls and damaged-state rejection on C1. I predict at least one failed spoken or stale check on G and identical continuation across reload. The first R3LINK cases are already being collected, these are different examples. Do not pick an example after seeing a failure.
+
 ## 2026-12-16 19:31:13 UTC • R3LINK register one name binding for speech and a moving hand
 
 The earlier hands and speakers cannot be added on paper. Can an observation change an answer and a blank drawing by changing the same internal link? Start from the actual six frozen v1.1 + T + YR + Z speakers and the six corresponding R3OR policies with all their failures. R3Z tests are still in progress. One expanded state and asynchronous transition. No second speaker. No key/value dictionary or external past image. Each learned assertion can associate its own context and its 24 focus voltages with a weighted image. The link to the spelling is the existing set of 14 × 54 contacts. Teach from a three-card scene with a transient red pointer and a name statement about a role. In the opposite directions, see a card, ask a question with no role or name and speak the original full reply, or hear a name on a blank screen, identify it and use the moving pen. Preserve a picture through a change of name.

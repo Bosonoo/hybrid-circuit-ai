@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:18:34 UTC • R3HEAR register loss of information before and after the current
+
+Reproduce a supplied numerical diagnostic independently from the 38 public practice forms, with the actual recovered operands and count fields. No source notes attached to the repo. The relevant files have no changes since e62350d8. This is a replication with known answers, including the archived panel means which I have already inspected. Expect 92 of 92 supplied rows to match including denominator and value at six places. In particular 38 / 37 / 38 at ridge 1 on development, transfer and distinct, 18 / 18 on distinct after excluding matches on active columns. Arity given by the circuit, nine operation classes given to the linear probe, separate regressions for one and two operands with no bias, no normalisation and ties counted wrong. These extra labels are for diagnosis only.
+
+Next, run the same penalty-one probe on R3XR's actual pooled, hidden, pre-output and final gate values, three circuit and three GRU listeners, frozen. Test the supplied pair of unseen verbs accept and reject from two different interrupted states per fit after three beats and on two more operand pairs drawn per state. Rewind the whole electrical state before each input. Compare full state and readout immediately and after eight silent steps. Third prefix ignore is a known-word control. Also preserve exact ordered character codes as an information test only. No new training of the listener, no task pass claimed. Use hearing_recount.py then hearing_probe.py --run.
+
+Prediction. In every pair accept and reject leave the same entire electrical state and answers, despite different full word codes. Expect ignore to differ in the post-message state in all fits on at least five of six cases each. Expect at least 30 / 38 on distinct after pooling and under 30 / 38 at final control for at least two fits in each family. Success on the labelled feature task would leave real end-to-end language transfer an open question.
+
 ## 2026-12-16 23:15:49 UTC • R3PORT ends with correct spoken recall and no completed trip
 
 All six got every familiar post-rename answer right. Swapping only the choice connections reversed that answer on every visit. The command that followed yielded no trips and no drawings. Only 12 of 60 panels passed, all erasure controls. Expected good familiar recall, unfamiliar wording failures, missed actions and some unwanted actions. The latter affected G on questions. Wrong about the exchange reversing an entire sequence. Corrected a CSV column mismatch on interval export and regraded the same six raw records without rerunning anything. [Grade](round3/results/R3PORT/per_panel.csv).

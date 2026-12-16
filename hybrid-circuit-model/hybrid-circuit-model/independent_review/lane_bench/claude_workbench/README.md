@@ -28,11 +28,23 @@ out of the rented machines 41 were here byte for byte (the other 8 are in `machi
   numbers its state has (8,150), and how fast its cells move while it reads a 2,048-character session (each
   layer's time constants and trained capacitances). It trains nothing. Written on 16 December 2026 for the paper
   on V1, whose tables of sections 4.4 to 4.6 quote it. It needs a folder with the network file (`--nets`).
+- `v1_sample_on_cpu.py`: types V1's thirteen-line sample session to each of the three seeds on a processor: as the
+  network is, with its links wiped at every line end, and with the bank cut. It counts the replies that are the same
+  as the ones each seed's result file recorded on the training machine (13 of 13 on every seed, 16 December 2026)
+  and holds each reply to the right reply by the text's own rule (12 of 13 on every seed). A look, not a test.
+- `v1_paper_figures.py`: draws the six figures of the paper on V1 from result files that are in this repository
+  (V1's three result files, `counts/v1_anatomy_s1.json`, the digests of CL5 and CL6, the result tables in the
+  pass marks of CL3 and CL4). It runs no network.
 
 `counts/`: what those programs printed: the counted parts for run 3 and pilot 6, the counts for picture worlds 9 and
 10, and the texts' fingerprints before and after pilot 6's and pilot 9's changes. `v1_anatomy_s1.json` is what
 `v1_anatomy.py` printed for seed 1 (its `seconds` depends on the machine: 2.5 on the first run, 1.0 on the second;
 every other figure was the same on both).
+`v1_sample_cpu_16_dec.json` is what `v1_sample_on_cpu.py` gave on 16 December 2026.
+
+`figures_v1_paper/`: the six figures as they stand in the paper on V1, drawn by `tools/v1_paper_figures.py`'s
+functions on 16 December 2026 under my figure checker's style settings. Run stand-alone, the script uses its own
+equal settings, and its pictures can differ from these in small details of spacing.
 
 `check_logs/`: the output of the scripts' own selftests (`check`) on my machine, run before each set was registered.
 The notes in the pass-marks files quote the times at which these passed. `gate_sim.log` and `gate_bad.log` are the

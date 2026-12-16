@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 16:47:32 UTC • R3BR implementation details before fitting
+
+Use the lowest occupancy across the four addressed heads. Pair permission ramps from zero at .10 to full at .30. The sensory side also requires joint evidence, using the mean of the old three simultaneous or adjacent write paths, ramping from .35 to .475 to inhibit isolated charge. This is a further fixed threshold in the supplied design. Training gain 2, evaluation gain 4. [Source](round3/exchange_rails.py). Practice-only CPU checks passed for pose exchange, absent rows, reversal, bounded state, incremental replay, matched inputs and gradients. No changes to the marks or forecast.
+
 ## 2026-12-16 16:46:01 UTC • R3BR register the single R3B revision
 
 Two changes together. Treat an occupied terminal as permission for a full exchange. Require support across heads and normalize the remaining unordered pair mass to one where possible. Factor the five-way choice into independent learned permissions for sensing, proposing, committing, refreshing and reading the imagined state. Sharpen sigmoids twofold after training. Keep the same number of parameters, actual displacement, temporary state, frozen R3A bodies and the same R3B course for all three C and G pairs. Only pointing answers taught. These are supplied operations and state structure. A pass cannot assign causal credit to one of the combined changes.

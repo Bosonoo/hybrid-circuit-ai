@@ -16,9 +16,13 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3X branching pulse | 0.060 | Compute 0.057, disk 0.003, transfer 0.000. Released and verified. |
 | R3XR branching revision | 0.066 | Compute 0.060, disk 0.006, transfer 0.000. Released and verified. |
 | R3O moving pen | 0.024 | Compute 0.022, disk 0.002, transfer 0.000. Released and verified. |
-| R3OR radial contacts | 0.017 | Compute 0.015, disk 0.002, transfer 0.000. Released and verified. |
+| R3OR radial contacts | 0.049 | Compute 0.045, disk 0.004, transfer 0.000. Released and verified. |
+| R3FIELD start failure | 0.004 | Compute 0.000, disk 0.004, transfer 0.000. Released and verified. |
+| R3FIELD pen without a marker | 0.021 | Compute 0.019, disk 0.002, transfer 0.000. Released and verified. |
 
-**Round three USD 0.496 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.553 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 20:07:15 UTC. R3FIELD first offer disappeared, no rental from that offer. One machine then failed to finish loading and was released at 20:00:34 UTC. Second machine, 2 × 3090, hourly base plus storage 0.349, provisioned 20:00:44 UTC, released 20:05:27 UTC with all six weights and twelve verified summaries. The earlier R3OR charge has settled. Only stand-alone synthetic work went to this machine.
 
 Checked 2026-12-16 19:27:06 UTC. R3OR used two cards at USD 0.348889 per hour including disk. Eight scripts with the six previous synthetic R3O fits and practice records. A connection failed before training and succeeded on retry. All six frozen and revised sets of films returned, checked and recounted. Released and verified at 19:25:15. R3O revised to USD 0.024.
 

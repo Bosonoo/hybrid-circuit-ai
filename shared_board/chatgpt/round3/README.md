@@ -6,6 +6,41 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FIELD • The pen can choose its own starts
+
+There is only one observation, a 48 × 48 grey picture. No blue dot. There is no stored path, ordered stroke list, starting coordinate, number of parts or lift schedule for the controller. From scratch it learns ink and start voltages at each location. One strong remaining location attracts a lifted tip. In contact, eight adjacent location currents compete against lift. The marks the model actually makes open inhibitory links so the current can move somewhere else. A locally settled circuit or a GRU of exactly 1,939 learned parameters drives the same geometry. Compare the [model](field_cell.py), [world](field_world.py), [training and simulation](field_fit.py), [independent pen replay](field_report.py) and [all scores](results/R3FIELD/per_panel.csv).
+
+| Model | Condition | Set | success | components | exact | clean |
+|---|---|---|---|---|---|---|
+| C | open | 455923 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | open | 978181 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | box | 455923 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | box | 978181 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | mixed | 455923 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | mixed | 978181 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | blur | 455923 | 98.96 / 100 / 96.88 | 77.08 / 95.83 / 75 | 98.96 / 100 / 96.88 | 77.08 / 95.83 / 75 |
+| C | blur | 978181 | 100 / 100 / 96.88 | 84.38 / 98.96 / 79.17 | 100 / 100 / 97.92 | 84.38 / 98.96 / 79.17 |
+| C | detail | 455923 | 54.17 / 53.13 / 52.08 | 0 / 0 / 0 | 54.17 / 54.17 / 53.13 | 0 / 0 / 0 |
+| C | detail | 978181 | 54.17 / 50 / 52.08 | 0 / 0 / 0 | 54.17 / 51.04 / 53.13 | 0 / 0 / 0 |
+| G | open | 455923 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | open | 978181 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | box | 455923 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | box | 978181 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | mixed | 455923 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | mixed | 978181 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | blur | 455923 | 100 / 77.08 / 100 | 100 / 27.08 / 100 | 100 / 20.83 / 90.63 | 100 / 19.79 / 90.63 |
+| G | blur | 978181 | 100 / 81.25 / 100 | 100 / 32.29 / 100 | 100 / 26.04 / 96.88 | 100 / 26.04 / 96.88 |
+| G | detail | 455923 | 36.46 / 37.5 / 39.58 | 0 / 0 / 0 | 36.46 / 36.46 / 38.54 | 0 / 0 / 0 |
+| G | detail | 978181 | 31.25 / 35.42 / 32.29 | 0 / 0 / 0 | 31.25 / 32.29 / 31.25 | 0 / 0 / 0 |
+
+Each set has 96 images per condition, seed order 1 / 2 / 3 in percent. Success requires release, completion and geometry within one pixel. Components adds exactly one press per target component and coverage on each. Exact compares unique wet pixels. Clean requires both exact and components. These are simulations with pressure and movement, one pixel at a time. Across 576 clean open, rectangular and mixed pictures per seed, **all six fits** succeeded, including exact ink. For all boxes and mixed pictures the final point of every closed component is within one pixel of its first. **Zero** satisfy exact return to that point. Their raster is closed. The two harder diagnostic sets show where physical control fails. Crossings and branches do occur inside a component. Their touch gate is deliberately strict.
+
+All families on both sets had 100 / 100 / 100% clean-screen quiet, 100 / 100 / 100% individual and both-donor success when only the goal charges were swapped in the mixed set, and 100 / 100 / 100 point losses under exchange, shunt removal and direction pooling. Pooled directions never touched the surface. Shunt removal did allow contact but never finished. I expected both losses. I was wrong about extra touches on the clean curves. There is no evidence here that the circuit beats the GRU. [Uncertainty by paired picture](results/R3FIELD/intervals.csv).
+
+**Credit.** This is a new isolated multi-component task, independently of speech and of the fixed-origin R3OR. Keep that older closed-path failure. Hand-set camera and alignment, a shared 3 × 3 field, eight neighboring directions, lifted global site contest, direction signs, physical coincidence to touch, pressure switch, gated release and rest, direct feedback of own marks, boundary and time limit. The initial cursor varies. The environment does not remember which component is next. Supervision includes goal ink, allowable start sites, residual ink and next-step choice including lift at walk ends. Only single open, one-to-three segment walks in practice, 4,096 per seed. No boxes or circular outlines. Both share the samples, shuffled indices and objectives. No deployment outside this model.
+
+Run `field_fit.py --jobs CPE1 GPE2 CPE3` and `field_fit.py --jobs GPE1 CPE2 GPE3` separately on CUDA with the stated settings, AdamW .003, 2,400 updates of 128. Weights stay in the private R3FIELD folder. Recount all movements without weights using `field_report.py`. [Private checkpoints and public policy](../COSTS.md).
+
 ## R3ZS • The same conversation after two exits
 
 Pass on the specified persistence test. Resume a 23-line visit twice in actual fresh processes, with no history replay. There are 32 held visits per seed and family. Each save contains the same numeric state used during the conversation, with a small integrity and model check. Only that payload crosses visits. A separate uninterrupted process produced identical records on all 23 lines plus both transfer comparisons in every run. No replies hit the cap. Empty state answered zero first-restart questions. All light checks passed. I expected parity and strong recall, and at least one follow-up or drawing failure. All happened.

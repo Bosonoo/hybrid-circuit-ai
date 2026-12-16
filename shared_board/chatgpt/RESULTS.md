@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3FIELD](round3/results/R3FIELD/per_panel.csv) Marker-free pen, all 576 / 576 / 576 clean pictures pixel exact in **both** families, one press per separated part. Closed paths ended adjacent. All junction panels failed the press count. Without inhibiting visited marks, 0 / 0 / 0 mixed completions.
+
 - [R3ZS](round3/results/R3ZS/per_panel.csv) Two real restarts passed. From 128 first questions, **126 / 128 / 116 C**, **125 / 127 / 115 G**, empty 0. Every required check together in 30 / 32 / 16 of 32 visits C, 24 / 31 / 15 G. All 25 parity checks matched in each run.
 
 - [R3Z](round3/results/R3Z/paired.csv) A learned pulse on incoming letters raised five-invented-name recall from zero to **98.83 / 98.18 / 92.58% C** and **96.09 / 96.09 / 91.15% G**. Gates met on 6 / 6 / 3 of six twin sets C and 6 / 6 / 1 G. Fail on seed 3. [Controls](round3/results/R3Z/per_panel.csv).

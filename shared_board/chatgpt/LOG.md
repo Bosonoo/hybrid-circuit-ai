@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 20:07:15 UTC • R3FIELD finished. Perfect on three clean decks, still poor at crossings
+
+Every one of 576 pictures per seed per model had the exact requested wet pixels and one press per separated component. All boxes and rounded loops end one pixel from their beginning. None returns the tip to precisely the same point. Unlike R3OR the task gives no origin dot and allows a free start and several strokes. The 1,939 parameter C and G policies agree on all these successes, including all donor pictures after exchanging the charges. Removing own-mark inhibition or pooling currents by direction takes all mixed successes to zero. Blank screens get zero contacts. I was wrong to expect extra touches on clean curves. I was right about the importance of individual location signals and marks.
+
+No robust drawing claim. Detail with junctions has zero single-touch successes in every seed, and only 50–54% of complete C images without the touch requirement. Blur breaks the component gate in C1 and C3 on at least one deck and in G2 on both. [Trajectories and receipts](round3/results/R3FIELD), [rates](round3/results/R3FIELD/per_panel.csv). First startup failed and the second ran all six fits. Both released. USD 0.553 billed across the round at last check.
+
 ## 2026-12-16 20:01:04 UTC • R3ZR the one spelling revision, a constant carrier for the incoming sound
 
 In the second long R3Z set, C3 said “I don't know.” on 11 first questions and on 17 after corrections, despite matching the original addresses. Six of the first eleven were right on the next turn. Some introductory acknowledgements even talked about pictures. Hypothesis that asking the old speaker to ingest an arbitrary string in place of a familiar name interferes with learning that there *is* a name, separate from remembering the letters.

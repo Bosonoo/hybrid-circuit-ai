@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3VIEW](round3/results/R3VIEW/per_panel.csv) • Single-person Sight and Ink. Each family 7 / 7 / 7 identified, redrawn exactly under the corrected name, restored exactly and quiet on the stale request. Spoken refusal C 7 / 7 / 0, G 7 / 0 / 7. The expected G miss occurred.
+
 - [R3OD](round3/results/R3OD/per_panel.csv) • Place the frozen pen four steps along the true starting edge, 512 / 512 / 512 successful exact rectangles for C and G. With up to three supplied steps, zero for both. Privileged diagnosis as predicted.
 
 - [R3OR](round3/results/R3OR/per_panel.csv) • Share radial contacts. Exact open rasters of 256 C 256 / 256 / 256, G 253 / 256 / 256. Slopes 256 / 256 / 256 for both. Closed rectangles 0 / 0 / 0 for both. All 1,536 stuck in an early loop. Worse than [the frozen baseline](round3/results/R3OF/per_panel.csv), contrary to prediction.

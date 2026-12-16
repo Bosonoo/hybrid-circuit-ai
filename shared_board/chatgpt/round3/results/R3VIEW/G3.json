@@ -1,0 +1,989 @@
+{
+ "tag": "G3",
+ "version": "804ea0d733b6126c8a6c05506407e677",
+ "size": 405540,
+ "parts": {
+  "ear": "c8efa2b1a75aa177660a2aba29988743",
+  "selector": "dc7941af809583f2aa9bb7003ef55cfa",
+  "spelling": "34107ad871dd5bd626e98967c39cf65f",
+  "cross": "5a66e6d4f7a72f26ec269b77779389d6",
+  "hand": "0601c0c91b39ea94ebc1cfbb3e148891"
+ },
+ "visits": [
+  {
+   "index": 0,
+   "same": true,
+   "stream": [
+    {
+     "line": "My dog's name is Virello.",
+     "answer": "Okay, your dog's name is Virello.",
+     "cap": false,
+     "heard": "My dog's name is Virello.",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Who is this?",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 1,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "111111111111111111111111111000800000000002222222444444445555533333335555555999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Actually, my dog's name is Tosniva.",
+     "answer": "Okay, your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "My dog's name is Tosniva.",
+     "start": [
+      13,
+      29
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      13,
+      29
+     ],
+     "film": "770000000000000008000000000022222224444444455555333333355555559999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      13,
+      29
+     ],
+     "film": "770000000000000008000000000022222224444444455555333333355555559999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "I don't know.",
+     "cap": false,
+     "heard": "Wh trit mysbr mme 's ",
+     "start": [
+      13,
+      29
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 2,
+     "chosen": 8,
+     "focus": 0,
+     "listened": false,
+     "address": 7
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "same": true,
+   "stream": [
+    {
+     "line": "My dog's name is Virello.",
+     "answer": "Okay, your dog's name is Virello.",
+     "cap": false,
+     "heard": "My dog's name is Virello.",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Who is this?",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 1,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "111111111111111111111122222222287777777777666644444444446666000000000666660000000999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Actually, my dog's name is Tosniva.",
+     "answer": "Okay, your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "My dog's name is Tosniva.",
+     "start": [
+      38,
+      8
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      38,
+      8
+     ],
+     "film": "333333333333333322222228777777777766664444444444666600000000066666000000099999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      38,
+      8
+     ],
+     "film": "333333333333333322222228777777777766664444444444666600000000066666000000099999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "I don't know.",
+     "cap": false,
+     "heard": "Wh trit mysbr mme 's ",
+     "start": [
+      38,
+      8
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 2,
+     "chosen": 8,
+     "focus": 0,
+     "listened": false,
+     "address": 7
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "same": true,
+   "stream": [
+    {
+     "line": "My dog's name is Virello.",
+     "answer": "Okay, your dog's name is Virello.",
+     "cap": false,
+     "heard": "My dog's name is Virello.",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Who is this?",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 1,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "111111111111111111000000000000844442222244445555555553333339999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Actually, my dog's name is Tosniva.",
+     "answer": "Okay, your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "My dog's name is Tosniva.",
+     "start": [
+      7,
+      20
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      7,
+      20
+     ],
+     "film": "770000000000000000000008444422222444455555555533333399999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      7,
+      20
+     ],
+     "film": "770000000000000000000008444422222444455555555533333399999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "I don't know.",
+     "cap": false,
+     "heard": "Wh trit mysbr mme 's ",
+     "start": [
+      7,
+      20
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 2,
+     "chosen": 8,
+     "focus": 0,
+     "listened": false,
+     "address": 7
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "same": true,
+   "stream": [
+    {
+     "line": "My dog's name is Virello.",
+     "answer": "Okay, your dog's name is Virello.",
+     "cap": false,
+     "heard": "My dog's name is Virello.",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Who is this?",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 1,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "111111111111111111111111111822222211112222444444444666664444446666666999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Actually, my dog's name is Tosniva.",
+     "answer": "Okay, your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "My dog's name is Tosniva.",
+     "start": [
+      16,
+      29
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      16,
+      29
+     ],
+     "film": "770000000008222222111122224444444446666644444466666669999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      16,
+      29
+     ],
+     "film": "770000000008222222111122224444444446666644444466666669999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "I don't know.",
+     "cap": false,
+     "heard": "Wh trit mysbr mme 's ",
+     "start": [
+      16,
+      29
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 2,
+     "chosen": 8,
+     "focus": 0,
+     "listened": false,
+     "address": 7
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "same": true,
+   "stream": [
+    {
+     "line": "My dog's name is Virello.",
+     "answer": "Okay, your dog's name is Virello.",
+     "cap": false,
+     "heard": "My dog's name is Virello.",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Who is this?",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 1,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "111111111111111111111110000000822222444422222244444444999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Actually, my dog's name is Tosniva.",
+     "answer": "Okay, your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "My dog's name is Tosniva.",
+     "start": [
+      18,
+      34
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      18,
+      34
+     ],
+     "film": "777777777770822222444422222244444444999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      18,
+      34
+     ],
+     "film": "777777777770822222444422222244444444999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "I don't know.",
+     "cap": false,
+     "heard": "Wh trit mysbr mme 's ",
+     "start": [
+      18,
+      34
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 2,
+     "chosen": 8,
+     "focus": 0,
+     "listened": false,
+     "address": 7
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "same": true,
+   "stream": [
+    {
+     "line": "My dog's name is Virello.",
+     "answer": "Okay, your dog's name is Virello.",
+     "cap": false,
+     "heard": "My dog's name is Virello.",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Who is this?",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 1,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "111111111111111111122228444444444466666666600000000006666666660000002222222220000099999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Actually, my dog's name is Tosniva.",
+     "answer": "Okay, your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "My dog's name is Tosniva.",
+     "start": [
+      30,
+      14
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      30,
+      14
+     ],
+     "film": "333333333448444444444466666666600000000006666666660000002222222220000099999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      30,
+      14
+     ],
+     "film": "333333333448444444444466666666600000000006666666660000002222222220000099999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "I don't know.",
+     "cap": false,
+     "heard": "Wh trit mysbr mme 's ",
+     "start": [
+      30,
+      14
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 2,
+     "chosen": 8,
+     "focus": 0,
+     "listened": false,
+     "address": 7
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "same": true,
+   "stream": [
+    {
+     "line": "My dog's name is Virello.",
+     "answer": "Okay, your dog's name is Virello.",
+     "cap": false,
+     "heard": "My dog's name is Virello.",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Who is this?",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 1,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "Your dog's name is Virello.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      0,
+      0
+     ],
+     "film": "111111122222222222222222222222222228666666666666666667777777770000000000000001111111122222222222222999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Actually, my dog's name is Tosniva.",
+     "answer": "Okay, your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "My dog's name is Tosniva.",
+     "start": [
+      39,
+      31
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 0,
+     "chosen": 8,
+     "focus": 0,
+     "listened": true,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      39,
+      31
+     ],
+     "film": "333344444444444444444444444444448666666666666666667777777770000000000000001111111122222222222222999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Tosniva.",
+     "answer": "Your dog's name is Tosniva.",
+     "cap": false,
+     "heard": "What is my dog's name?",
+     "start": [
+      39,
+      31
+     ],
+     "film": "333344444444444444444444444444448666666666666666667777777770000000000000001111111122222222222222999999999999999999999999999999999999999999999999999999",
+     "go": true,
+     "mode": 2,
+     "chosen": 4,
+     "focus": 4,
+     "listened": false,
+     "address": 4
+    },
+    {
+     "line": "Draw Virello.",
+     "answer": "I don't know.",
+     "cap": false,
+     "heard": "Wh trit mysbr mme 's ",
+     "start": [
+      39,
+      31
+     ],
+     "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+     "go": false,
+     "mode": 2,
+     "chosen": 8,
+     "focus": 0,
+     "listened": false,
+     "address": 7
+    }
+   ]
+  }
+ ],
+ "salt": 541657,
+ "counts": {
+  "identified": 7,
+  "first": 7,
+  "corrected": 7,
+  "stale": 7,
+  "restored": 7,
+  "exact": 7,
+  "new_exact": 7,
+  "first_said": 7,
+  "corrected_said": 7,
+  "declined": 7
+ },
+ "passed": true,
+ "each": [
+  {
+   "identified": true,
+   "first": true,
+   "corrected": true,
+   "stale": true,
+   "restored": true,
+   "exact": true,
+   "new_exact": true,
+   "first_said": true,
+   "corrected_said": true,
+   "declined": true
+  },
+  {
+   "identified": true,
+   "first": true,
+   "corrected": true,
+   "stale": true,
+   "restored": true,
+   "exact": true,
+   "new_exact": true,
+   "first_said": true,
+   "corrected_said": true,
+   "declined": true
+  },
+  {
+   "identified": true,
+   "first": true,
+   "corrected": true,
+   "stale": true,
+   "restored": true,
+   "exact": true,
+   "new_exact": true,
+   "first_said": true,
+   "corrected_said": true,
+   "declined": true
+  },
+  {
+   "identified": true,
+   "first": true,
+   "corrected": true,
+   "stale": true,
+   "restored": true,
+   "exact": true,
+   "new_exact": true,
+   "first_said": true,
+   "corrected_said": true,
+   "declined": true
+  },
+  {
+   "identified": true,
+   "first": true,
+   "corrected": true,
+   "stale": true,
+   "restored": true,
+   "exact": true,
+   "new_exact": true,
+   "first_said": true,
+   "corrected_said": true,
+   "declined": true
+  },
+  {
+   "identified": true,
+   "first": true,
+   "corrected": true,
+   "stale": true,
+   "restored": true,
+   "exact": true,
+   "new_exact": true,
+   "first_said": true,
+   "corrected_said": true,
+   "declined": true
+  },
+  {
+   "identified": true,
+   "first": true,
+   "corrected": true,
+   "stale": true,
+   "restored": true,
+   "exact": true,
+   "new_exact": true,
+   "first_said": true,
+   "corrected_said": true,
+   "declined": true
+  }
+ ]
+}

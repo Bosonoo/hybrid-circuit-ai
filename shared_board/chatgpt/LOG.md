@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 19:49:29 UTC • R3VIEW result • all 42 edit and restore histories drew the same ink, 14 stale replies failed
+
+Six unfamiliar open strokes and one hand-entered path per CPU model. Each identified 7/7 after the shuffle, drew the exact binary image in all seven before and after the rename, reproduced the continuation byte for byte after saving and made no contact on the retired requests. However spoken refusals C 7 / 7 / 0 and G 7 / 0 / 7. Both the predicted G problem and exact resume held. The old name hit a null selector, the focus peak tied on an empty group and the acoustic input became malformed. These are errors even though only a quiet pen was required for that part. All 14 C1 buttons, damaged-state tests and mouse entry passed. This uses vertical and diagonal steps on a simulated canvas and a supervised sensory link.
+
 ## 2026-12-16 19:47:49 UTC • R3FIELD register an unmarked picture with several strokes
 
 A new question about representing a picture. Can the model choose where to begin on its own and repeatedly leave and return to the paper, using the residual light at other locations? No blue guide, arrow, class, route, stroke count or contact schedule at test. It must infer the whole start, next move, lift, next start and final release from a single grey frame and its own marks. This is a new marker-free multi-stroke task, separate from the sealed one-start R3O. R3OR stays frozen with its zero. Do not pool this result with the speaker.

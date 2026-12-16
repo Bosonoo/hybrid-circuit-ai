@@ -1,0 +1,143 @@
+{
+ "samples": [
+  {
+   "line": "My dog's name is Virello.",
+   "answer": "Okay, your dog's name is Virello.",
+   "cap": false,
+   "heard": "My dog's name is Virello.",
+   "start": [
+    0,
+    0
+   ],
+   "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+   "go": false,
+   "mode": 0,
+   "chosen": 8,
+   "focus": 0,
+   "listened": true,
+   "address": 6
+  },
+  {
+   "line": "Who is this?",
+   "answer": "Your dog's name is Virello.",
+   "cap": false,
+   "heard": "What is my dog's name?",
+   "start": [
+    0,
+    0
+   ],
+   "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+   "go": false,
+   "mode": 1,
+   "chosen": 6,
+   "focus": 6,
+   "listened": false,
+   "address": 6
+  },
+  {
+   "line": "Draw Virello.",
+   "answer": "Your dog's name is Virello.",
+   "cap": false,
+   "heard": "What is my dog's name?",
+   "start": [
+    0,
+    0
+   ],
+   "film": "111111111111111111111111111000800000000002222222444444445555533333335555555999999999999999999999999999999999999999999999999999999999999999999999999999",
+   "go": true,
+   "mode": 2,
+   "chosen": 6,
+   "focus": 6,
+   "listened": false,
+   "address": 6
+  },
+  {
+   "line": "Actually, my dog's name is Tosniva.",
+   "answer": "Okay, your dog's name is Tosniva.",
+   "cap": false,
+   "heard": "My dog's name is Tosniva.",
+   "start": [
+    13,
+    29
+   ],
+   "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+   "go": false,
+   "mode": 0,
+   "chosen": 8,
+   "focus": 0,
+   "listened": true,
+   "address": 6
+  },
+  {
+   "line": "Draw Tosniva.",
+   "answer": "Your dog's name is Tosniva.",
+   "cap": false,
+   "heard": "What is my dog's name?",
+   "start": [
+    13,
+    29
+   ],
+   "film": "770000000000000008000000000022222224444444455555333333355555559999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+   "go": true,
+   "mode": 2,
+   "chosen": 6,
+   "focus": 6,
+   "listened": false,
+   "address": 6
+  },
+  {
+   "line": "Draw Tosniva.",
+   "answer": "Your dog's name is Tosniva.",
+   "cap": false,
+   "heard": "What is my dog's name?",
+   "start": [
+    13,
+    29
+   ],
+   "film": "770000000000000008000000000022222224444444455555333333355555559999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+   "go": true,
+   "mode": 2,
+   "chosen": 6,
+   "focus": 6,
+   "listened": false,
+   "address": 6
+  },
+  {
+   "line": "Draw Virello.",
+   "answer": "I don't know.",
+   "cap": false,
+   "heard": "What is my brnthers e?",
+   "start": [
+    13,
+    29
+   ],
+   "film": "999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+   "go": false,
+   "mode": 2,
+   "chosen": 8,
+   "focus": 0,
+   "listened": false,
+   "address": 7
+  }
+ ],
+ "buttons": [
+  "Blank",
+  "Draw",
+  "Draw again",
+  "Identify",
+  "New",
+  "New cards",
+  "Old name",
+  "Rename",
+  "Resume latest",
+  "Save",
+  "Send",
+  "Shuffle",
+  "Sketch",
+  "Teach a name"
+ ],
+ "mouse_points": 6,
+ "case_count": 4,
+ "match": true,
+ "private_bytes": 405585
+}

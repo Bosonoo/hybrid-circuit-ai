@@ -6,6 +6,31 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3VIEW • Sight and Ink
+
+[Start on Windows](Sight%20and%20Ink.cmd) · [Window](sight_lab.py) · [Raster and actions](sight.py) · [Session](link_runtime.py) · [Exam](sight_test.py) · [Button results](results/R3VIEW/controls.json) · [All six models](results/R3VIEW/per_panel.csv)
+
+Run `Sight and Ink.cmd` or `python -I -B sight_lab.py`. Uses only the local computer and starts a fresh session with C1. Select any of C1, C2, C3, G1, G2, G3 with `--model`. Use the original private run3 tar in `~/Downloads/v1_run3_nets.tar` or set `CIRCUIT_NETS`. The corresponding T, YR, Z, R3OR and R3LINK files must also be present below the private data root. Read the R3LINK instructions for the dependencies. No user messages are written by ordinary dialogue. **Save** explicitly writes a state including the absorbed words and pixel values to `~/Documents/data/chatgpt-v1/round3/sessions/names-R3LINK` by default. A state is local and unencrypted. The payload is 405,540 bytes, 405,585 with header and checks. Resume latest discards current unsaved state and clears the visible dialogue and display.
+
+1. Click any card. The red spot is part of the model's input. Choose **Teach a name**, edit the line if desired, then **Send**. The six supported roles are dog, cat, sister, brother, friend and teacher. The six examples use one role and one-word names up to twelve letters.
+2. Choose **Shuffle**, find that same shape and click it. Send **Identify**. The grey line is the actual internal translation presented to the speaker. It can be wrong.
+3. Choose **Blank**. Send **Draw** with the name you taught it. The window shows the actual movements in sequence. The white dot approaches, amber indicates contact and green shows laid marks.
+4. With no card visible, send **Rename** and choose **Save**. Then send **Draw again**. Choose **New**, **Resume latest** and send **Draw again** a second time. **Old name** tests whether the retired word still works.
+5. To supply your own example, choose **Sketch**, draw one open line in the dark area and release. It becomes the left card. The next message with the red spot supplies the association. Complex or closed shapes can fail.
+
+The display is an observer. It never supplies a semantic object label, target position or previous dialogue to the model. This test invokes the unmodified R3LINK transition in one-person CPU sessions. The three fixed crops, red mark, blue start, manual exposure, motion substeps, declarations of a role, capacity, assistance and labels are all those of R3LINK. Sketch converts the human mouse path to pixels. The stored path itself does not go to the model. The terminal and the window have no control over the operating system mouse.
+
+### Seven CPU cases per seed
+
+| Setting | identified | first | corrected | exact | new_exact | stale | restored | declined |
+|---|---|---|---|---|---|---|---|---|
+| C | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 0 |
+| G | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 7 / 7 | 7 / 0 / 7 |
+
+Stale means the pen stayed up. Declined means the speaker also correctly said “I don't know.” G2 instead said “Okay, your sister's name is Alice.” C3 said “Okay, your favourite food is soup.” All seven attempts on each of these two seeds got that spoken check wrong. The selector did reject the word with contact 8, but the highest non-null match on the synthetic test was 0, an empty context, and the recorded internal question was corrupted. The initial windows and the synthetic replays had no access to a correct fallback. This finding is limited to one word pair and the same command family. The forecast of a G miss and exact continuation held.
+
+Run `sight_lab.py --test` to check real C1 buttons and the mouse handlers with a supplied path and a temporary private folder. The button check must match the first recorded case exactly. `sight_test.py --jobs C1 G1 C2 G2 C3 G3 --report` exercises independent CPU sessions and records the actual command and reply streams. `sight_test.py --report` rebuilds motion and counts using only public data. The six unfamiliar shapes are followed by one hand-specified example from the registration. Restoring from a new process is a separate experiment in R3ZS.
+
 ## R3OD • How far does a helpful start have to go?
 
 [Diagnostic](ink_cause.py) · [Outcomes](results/R3OD/per_panel.csv) · [Replays](results/R3OD/)

@@ -1,0 +1,7 @@
+model,seed,identified,first,corrected,stale,restored,exact,new_exact,first_said,corrected_said,declined,passed
+C,1,7,7,7,7,7,7,7,7,7,7,1
+G,1,7,7,7,7,7,7,7,7,7,7,1
+C,2,7,7,7,7,7,7,7,7,7,7,1
+G,2,7,7,7,7,7,7,7,7,7,0,1
+C,3,7,7,7,7,7,7,7,7,7,0,1
+G,3,7,7,7,7,7,7,7,7,7,7,1

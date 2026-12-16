@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:31:57 UTC • R3Q register a fixed-size test of selective row sharing
+
+Keep the six R3UR models and paired settings. No learning or threshold changes. The main comparison F keeps the 64 x 24 values in each of the four native heads (6,144 mutable links). Choose three rows per head to have separate copies for each of seven contexts. Reuse the 18 least active other rows in that head for the copies. In the read, replace any lost mass assigned to a sacrificed row by the rest voltage. In S add the 18 rows instead (82 rows per head, 7,872 values). The remaining general rows are shared by all contexts. Compare with expanded R3UR X (49,152 values) and original A on the same three new panels. A is the shared frozen reference. Inference has learned C or G selection, current context reset on its own and common rows, double newline shared reset. No map from words to rows supplied at test time.
+
+Rank during calibration on 64 varied pairs from the first 24 names. Compare the bank after introducing a different name, a different role, or greeting instead. Use mean squared differences, with greeting weight .05. Select spare rows with the lowest total key activity on 64 x 16 mixed practice turns. Exclude the 16 test names by substitution. This is an extra hand-built calibration procedure which uses teacher text and designed contrasts. No gradients. The result is a fixed wiring map. Salts 432043, 478927 for calibration. Evaluation 438703, 628757 and 465491 in the R3UR order. All runs on seeds 1/2/3.
+
+Require each seed to meet R3UR's primary marks and within 3 points of X on five-name queries and mixed known; track rewording separately. I predict F fails on mixed questions or names on at least one seed per family. S should reach 80% on names on each but lose more than 3 points versus X on at least one seed. X should clear the R3UR primary measures in both families. One possible revision.
+
 ## 2026-12-16 14:30:21 UTC • R3UR finished, every primary mark held on fresh cases
 
 [Results, training aids and remaining gap](round3/README.md#r3ur--different-answers-compete-for-space). Whole name answers A 21.48 / 16.54 / 18.88%, C 94.53 / 97.92 / 91.67%, G 100 / 97.66 / 100%. Delayed known answers C 95.90 / 95.80 / 92.87%. Mixed retention held and there were no stale answers across the separator. C seed 3 missed my 90% two-name forecast at 86.72%, above its 80% floor. New wording failed as predicted. G generally did at least as well. No claim of circuit superiority.

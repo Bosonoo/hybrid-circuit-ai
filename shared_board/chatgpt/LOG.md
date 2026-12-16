@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:07:46 UTC • R3DCR register one revision to voltage range
+
+The fitted transmissions that solved practice attenuate too rapidly. Freeze every trained R3DC weight, including its wait threshold. Use the same saturating terminal law on all 12 fits. If the predicted isolated supply beats the wait voltage, connect a standard 1/8 supply, otherwise zero. A link above half of the .94 ceiling transmits .94, otherwise zero. Keep the learned speed and the earlier log comparison. These are deliberately engineered switches. They assign no meaning to any colour. For S they also make this close to a shortest-path algorithm when the optical projections work. I chose this scale using the R3DC diagnostic. A typical .0007–.0008 threshold leaves an ideal range of roughly 82–85 wires, while .125 × .946 raised to the power 96 falls below these thresholds. No claim of arbitrary range.
+
+Repeat all R3DC tasks, gates, three seeds, primaries and continuous switches on new salts 471481 and 822349. Add simultaneous comparison on duel and far at 256 against the old network, changing just transmission, or changing just supply. Also test a deliberately folded channel, two actual trajectories at every even length 50 to 144 on each set. Predict a first move when .125 × .94^(distance−1) exceeds the individual wait voltage. For CS and GS require at least 90% shortest paths within that predicted reach and 90% wait beyond it per salt, at least 95% correct prediction of proceed versus wait over all distances. No claim about the range of the averaging rule using this expression. The range check is in addition to all earlier grades.
+
+My forecast is CS and GS ≥90% paired shortest duel and reversal, a ≥50 point CS improvement over its unmodified twin, a ≥10 point average gain for both switches over wire alone on CS duel where two source amplitudes may be close, and ≥90% CS wait beyond the predicted range. I expect at least one averaging failure. No change to data or practice. Only ground truth and path reconstruction have been checked on the new track. Run relay_exam.py with both R3DC job lists then relay_report.py. This is the single revision.
+
 ## 2026-12-16 22:06:23 UTC • R3DC finished. The stable field learned the length of practice.
 
 The expectation of successful choice and a 20 point strongest-current advantage was wrong. Zero pairs in every family at 256 on duel and lost. Strongest C and G both 192 / 192 / 192 of 192 near. The expected settling and failures on long distances did happen. A subsequent drive check estimates an ideal open-line range of 13.4–13.9 steps. [Measured drives](round3/results/R3DC/diagnosis.csv) and [results](round3/results/R3DC/per_panel.csv).

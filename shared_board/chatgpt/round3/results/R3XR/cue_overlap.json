@@ -1,0 +1,790 @@
+{
+ "0": {
+  "total": 38,
+  "distinct": 38,
+  "matches_practice": 0,
+  "rows": [
+   [
+    "go",
+    "{} leads to {}.",
+    0
+   ],
+   [
+    "go",
+    "{} points to {}.",
+    0
+   ],
+   [
+    "go",
+    "from {} go to {}.",
+    0
+   ],
+   [
+    "go",
+    "go from {} to {}.",
+    0
+   ],
+   [
+    "back",
+    "{} follows {}.",
+    0
+   ],
+   [
+    "back",
+    "{} comes after {}.",
+    0
+   ],
+   [
+    "back",
+    "to {} go from {}.",
+    0
+   ],
+   [
+    "back",
+    "go to {} from {}.",
+    0
+   ],
+   [
+    "plus",
+    "{} also leads to {}.",
+    0
+   ],
+   [
+    "plus",
+    "{} also points to {}.",
+    0
+   ],
+   [
+    "plus",
+    "from {} also go to {}.",
+    0
+   ],
+   [
+    "plus",
+    "also go from {} to {}.",
+    0
+   ],
+   [
+    "other",
+    "{} also follows {}.",
+    0
+   ],
+   [
+    "other",
+    "{} also comes after {}.",
+    0
+   ],
+   [
+    "other",
+    "to {} also go from {}.",
+    0
+   ],
+   [
+    "other",
+    "also go to {} from {}.",
+    0
+   ],
+   [
+    "ignore",
+    "ignore {} and {}.",
+    0
+   ],
+   [
+    "ignore",
+    "do not link {} to {}.",
+    0
+   ],
+   [
+    "ignore",
+    "never mind {} and {}.",
+    0
+   ],
+   [
+    "ignore",
+    "skip {} and {}.",
+    0
+   ],
+   [
+    "ignore",
+    "imagine {} leads to {}.",
+    0
+   ],
+   [
+    "ignore",
+    "suppose {} follows {}.",
+    0
+   ],
+   [
+    "begin",
+    "consider {}.",
+    0
+   ],
+   [
+    "begin",
+    "begin with {}.",
+    0
+   ],
+   [
+    "begin",
+    "take the clue {}.",
+    0
+   ],
+   [
+    "begin",
+    "start with {}.",
+    0
+   ],
+   [
+    "join",
+    "and {}.",
+    0
+   ],
+   [
+    "join",
+    "combine with {}.",
+    0
+   ],
+   [
+    "join",
+    "also consider {}.",
+    0
+   ],
+   [
+    "join",
+    "add the clue {}.",
+    0
+   ],
+   [
+    "change",
+    "instead follow {}.",
+    0
+   ],
+   [
+    "change",
+    "switch to {}.",
+    0
+   ],
+   [
+    "change",
+    "forget that and follow {}.",
+    0
+   ],
+   [
+    "change",
+    "replace it with {}.",
+    0
+   ],
+   [
+    "single",
+    "follow {}.",
+    0
+   ],
+   [
+    "single",
+    "where is {}?",
+    0
+   ],
+   [
+    "single",
+    "find {}.",
+    0
+   ],
+   [
+    "single",
+    "trace from {}.",
+    0
+   ]
+  ]
+ },
+ "1": {
+  "total": 38,
+  "distinct": 37,
+  "matches_practice": 29,
+  "rows": [
+   [
+    "go",
+    "{} leads straight to {}.",
+    1
+   ],
+   [
+    "go",
+    "now {} points to {}.",
+    1
+   ],
+   [
+    "go",
+    "from {} go straight to {}.",
+    1
+   ],
+   [
+    "go",
+    "kindly go from {} to {}.",
+    1
+   ],
+   [
+    "back",
+    "{} directly follows {}.",
+    1
+   ],
+   [
+    "back",
+    "{} comes right after {}.",
+    1
+   ],
+   [
+    "back",
+    "to {} please go from {}.",
+    1
+   ],
+   [
+    "back",
+    "kindly go to {} from {}.",
+    1
+   ],
+   [
+    "plus",
+    "{} also leads straight to {}.",
+    1
+   ],
+   [
+    "plus",
+    "now {} also points to {}.",
+    1
+   ],
+   [
+    "plus",
+    "from {} also go straight to {}.",
+    1
+   ],
+   [
+    "plus",
+    "kindly also go from {} to {}.",
+    1
+   ],
+   [
+    "other",
+    "{} also directly follows {}.",
+    1
+   ],
+   [
+    "other",
+    "{} also comes right after {}.",
+    1
+   ],
+   [
+    "other",
+    "to {} also go straight from {}.",
+    1
+   ],
+   [
+    "other",
+    "kindly also go to {} from {}.",
+    1
+   ],
+   [
+    "ignore",
+    "ignore both {} and {}.",
+    1
+   ],
+   [
+    "ignore",
+    "do not link {} with {}.",
+    0
+   ],
+   [
+    "ignore",
+    "never mind both {} and {}.",
+    1
+   ],
+   [
+    "ignore",
+    "please skip {} and {}.",
+    1
+   ],
+   [
+    "ignore",
+    "imagine {} points to {}.",
+    0
+   ],
+   [
+    "ignore",
+    "suppose {} comes after {}.",
+    0
+   ],
+   [
+    "begin",
+    "kindly consider {}.",
+    1
+   ],
+   [
+    "begin",
+    "now begin with {}.",
+    1
+   ],
+   [
+    "begin",
+    "take this clue {}.",
+    0
+   ],
+   [
+    "begin",
+    "please start with {}.",
+    1
+   ],
+   [
+    "join",
+    "and now {}.",
+    1
+   ],
+   [
+    "join",
+    "combine that with {}.",
+    0
+   ],
+   [
+    "join",
+    "also consider this {}.",
+    0
+   ],
+   [
+    "join",
+    "add this clue {}.",
+    0
+   ],
+   [
+    "change",
+    "instead please follow {}.",
+    1
+   ],
+   [
+    "change",
+    "now switch to {}.",
+    1
+   ],
+   [
+    "change",
+    "forget that and just follow {}.",
+    1
+   ],
+   [
+    "change",
+    "replace that with {}.",
+    0
+   ],
+   [
+    "single",
+    "kindly follow {}.",
+    1
+   ],
+   [
+    "single",
+    "please find {}.",
+    1
+   ],
+   [
+    "single",
+    "can you find {}?",
+    1
+   ],
+   [
+    "single",
+    "trace it from {}.",
+    0
+   ]
+  ]
+ },
+ "2": {
+  "total": 38,
+  "distinct": 38,
+  "matches_practice": 27,
+  "rows": [
+   [
+    "go",
+    "{} plainly points to {}.",
+    1
+   ],
+   [
+    "go",
+    "from {} head to {}.",
+    0
+   ],
+   [
+    "go",
+    "from {} directly go to {}.",
+    1
+   ],
+   [
+    "go",
+    "go immediately from {} towards {}.",
+    0
+   ],
+   [
+    "back",
+    "directly to {} go from {}.",
+    1
+   ],
+   [
+    "back",
+    "{} clearly follows {}.",
+    1
+   ],
+   [
+    "back",
+    "{} comes immediately after {}.",
+    1
+   ],
+   [
+    "back",
+    "go directly to {} from {}.",
+    1
+   ],
+   [
+    "plus",
+    "{} also plainly points to {}.",
+    1
+   ],
+   [
+    "plus",
+    "from {} also head to {}.",
+    0
+   ],
+   [
+    "plus",
+    "from {} also directly go to {}.",
+    1
+   ],
+   [
+    "plus",
+    "also go immediately from {} towards {}.",
+    0
+   ],
+   [
+    "other",
+    "directly to {} also go from {}.",
+    1
+   ],
+   [
+    "other",
+    "{} also clearly follows {}.",
+    1
+   ],
+   [
+    "other",
+    "{} also comes immediately after {}.",
+    1
+   ],
+   [
+    "other",
+    "also go directly to {} from {}.",
+    1
+   ],
+   [
+    "ignore",
+    "briefly ignore {} and {}.",
+    1
+   ],
+   [
+    "ignore",
+    "do not link {} with that {}.",
+    0
+   ],
+   [
+    "ignore",
+    "never mind those {} and {}.",
+    1
+   ],
+   [
+    "ignore",
+    "skip over {} and {}.",
+    1
+   ],
+   [
+    "ignore",
+    "imagine {} leads directly to {}.",
+    1
+   ],
+   [
+    "ignore",
+    "suppose {} directly follows {}.",
+    1
+   ],
+   [
+    "begin",
+    "first consider {}.",
+    1
+   ],
+   [
+    "begin",
+    "start off with {}.",
+    1
+   ],
+   [
+    "begin",
+    "begin right here with {}.",
+    1
+   ],
+   [
+    "begin",
+    "consider the clue {}.",
+    0
+   ],
+   [
+    "join",
+    "add that clue {}.",
+    0
+   ],
+   [
+    "join",
+    "and consider {}.",
+    0
+   ],
+   [
+    "join",
+    "combine it with {}.",
+    0
+   ],
+   [
+    "join",
+    "consider also {}.",
+    1
+   ],
+   [
+    "change",
+    "switch immediately to {}.",
+    1
+   ],
+   [
+    "change",
+    "please instead follow {}.",
+    1
+   ],
+   [
+    "change",
+    "replace the clue with {}.",
+    0
+   ],
+   [
+    "change",
+    "forget it and follow {}.",
+    0
+   ],
+   [
+    "single",
+    "find me {}.",
+    1
+   ],
+   [
+    "single",
+    "please trace from {}.",
+    1
+   ],
+   [
+    "single",
+    "where exactly is {}?",
+    1
+   ],
+   [
+    "single",
+    "simply follow {}.",
+    1
+   ]
+  ]
+ },
+ "3": {
+  "total": 38,
+  "distinct": 38,
+  "matches_practice": 0,
+  "rows": [
+   [
+    "go",
+    "{} points to the {}.",
+    0
+   ],
+   [
+    "go",
+    "from the {} go to {}.",
+    0
+   ],
+   [
+    "go",
+    "from {} go to the {}.",
+    0
+   ],
+   [
+    "go",
+    "go from {} to this {}.",
+    0
+   ],
+   [
+    "back",
+    "{} follows the {}.",
+    0
+   ],
+   [
+    "back",
+    "{} comes after that {}.",
+    0
+   ],
+   [
+    "back",
+    "go to the {} from {}.",
+    0
+   ],
+   [
+    "back",
+    "to {} go from the {}.",
+    0
+   ],
+   [
+    "plus",
+    "{} also points to the {}.",
+    0
+   ],
+   [
+    "plus",
+    "from the {} also go to {}.",
+    0
+   ],
+   [
+    "plus",
+    "from {} also go to the {}.",
+    0
+   ],
+   [
+    "plus",
+    "also go from {} to this {}.",
+    0
+   ],
+   [
+    "other",
+    "{} also follows the {}.",
+    0
+   ],
+   [
+    "other",
+    "{} also comes after that {}.",
+    0
+   ],
+   [
+    "other",
+    "also go to the {} from {}.",
+    0
+   ],
+   [
+    "other",
+    "to {} also go from the {}.",
+    0
+   ],
+   [
+    "ignore",
+    "ignore the link from {} to {}.",
+    0
+   ],
+   [
+    "ignore",
+    "do not go from {} to {}.",
+    0
+   ],
+   [
+    "ignore",
+    "never mind the link from {} to {}.",
+    0
+   ],
+   [
+    "ignore",
+    "skip the link from {} to {}.",
+    0
+   ],
+   [
+    "ignore",
+    "imagine {} follows {}.",
+    0
+   ],
+   [
+    "ignore",
+    "suppose {} leads to {}.",
+    0
+   ],
+   [
+    "begin",
+    "first consider this {}.",
+    0
+   ],
+   [
+    "begin",
+    "start with that {}.",
+    0
+   ],
+   [
+    "begin",
+    "begin with the clue {}.",
+    0
+   ],
+   [
+    "begin",
+    "consider the first clue {}.",
+    0
+   ],
+   [
+    "join",
+    "add that second clue {}.",
+    0
+   ],
+   [
+    "join",
+    "combine with this {}.",
+    0
+   ],
+   [
+    "join",
+    "and consider the clue {}.",
+    0
+   ],
+   [
+    "join",
+    "also take the clue {}.",
+    0
+   ],
+   [
+    "change",
+    "switch instead to {}.",
+    0
+   ],
+   [
+    "change",
+    "instead follow this {}.",
+    0
+   ],
+   [
+    "change",
+    "replace this clue with {}.",
+    0
+   ],
+   [
+    "change",
+    "forget it and instead follow {}.",
+    0
+   ],
+   [
+    "single",
+    "follow the clue {}.",
+    0
+   ],
+   [
+    "single",
+    "where is the {}?",
+    0
+   ],
+   [
+    "single",
+    "find this {}.",
+    0
+   ],
+   [
+    "single",
+    "trace from that {}.",
+    0
+   ]
+  ]
+ }
+}

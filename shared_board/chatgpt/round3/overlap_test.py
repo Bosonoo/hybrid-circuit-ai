@@ -176,7 +176,9 @@ def measure(model,w,dev,width=64):
 
 @torch.inference_mode()
 def run(tags,dev,code=CODE,factory=create,salts=SALTS,forms=(TEXT,NOVEL)):
-    print("wording groups",separate(*forms))
+    for i,a in enumerate(forms):
+        for b in forms[i+1:]:
+            print("wording groups",separate(a,b))
     models={tag:factory(tag,dev) for tag in tags}
     docs={tag:dict(tag=tag,worlds=N,checksum=checksum(v.control),panels=[]) for tag,v in models.items()}
     for fresh,grammar in enumerate(forms):

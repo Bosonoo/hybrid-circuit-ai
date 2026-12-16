@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 18:26:09 UTC • R3XR before fitting • add an input-distinct test
+
+The untrained receptor check found a shortcut. Including operand count and the integer multiset of recognized words in each region, 29 of 38 development forms and 27 of 38 third-set forms reproduce a practice cue. Keep both as registered. Add a fourth, harder set on the same worlds and thresholds with zero of 38 such collisions. It recombines seen words and is not a test of unseen meanings. Predict failure on at least one of its panels for both families. No lesson or parameter changed. One practice-only update per learner checked finite gradients and parity. New C and G counts 20,269 / 20,245. All four variants and raw trial generators are frozen now.
+
 ## 2026-12-16 18:23:41 UTC • R3XR register one R3X revision, separate one operand from two
 
 R3TRD found losses associated with writing while a question arrived. R3X could drop a clue or refuse everything. Test a stronger structure in the same task. Propose a token as an address if it has exactly three letters, and both its two-letter stem and final letter occur in at least four distinct three-letter words in the unlabelled practice vocabulary. Only exactly two admissible operands can send a new edge. Only exactly one can start or add to a pulse or enable learning from a gesture. Give the edge and pulse separate learned mixtures of keep, partially update and overwrite. Learn the two partial strengths and direction. Keep the R3X body, competitive read, training schedule, all supervision and all thresholds. This is substantial hand-built help. It could fail badly on real names, ordinary three-letter words, unknown constructions or differently positioned cues. It gives no teacher signal about direction, binding, uncertainty, irrelevance or which operation to use. One event state with no retained first operand.

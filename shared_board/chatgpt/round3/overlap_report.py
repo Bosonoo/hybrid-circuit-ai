@@ -38,9 +38,9 @@ def verdict(d,early,rate):
     return [k for k,v in marks.items() if rate[k]<v]
 
 
-def count(code="R3X",salts=(719483,218237),steps=4800):
+def count(code="R3X",salts=(719483,218237),steps=4800,groups=2):
     path=RESULTS/code
-    conditions=set(product(salts,(1,4),(0,32),(True,False),(0,1)))
+    conditions=set(product(salts,(1,4),(0,32),(True,False),range(groups)))
     stamps={}
     sizes=[]
     practice={}
@@ -104,14 +104,14 @@ def count(code="R3X",salts=(719483,218237),steps=4800):
     return rows,limits,diffs
 
 
-def report(code="R3X",salts=(719483,218237),steps=4800):
+def report(code="R3X",salts=(719483,218237),steps=4800,groups=2):
     folder=RESULTS/code
-    rows,panels,diff=count(code,salts,steps)
+    rows,panels,diff=count(code,salts,steps,groups)
     export(folder/"per_panel.csv",rows)
     export(folder/"differences.csv",diff)
     (folder/"intervals.json").write_text(json.dumps(dict(draws=DRAWS,worlds=N,panels=panels),
                       sort_keys=True,separators=(",",":")),encoding="utf8",newline="\n")
-    for fam,fresh in product("CG",(0,1)):
+    for fam,fresh in product("CG",range(groups)):
         subset=[x for x in rows if x["family"]==fam and x["fresh"]==fresh]
         print(fam,fresh,sum(x["passed"] for x in subset),"/",len(subset),min(x["pair_point"] for x in subset))
 

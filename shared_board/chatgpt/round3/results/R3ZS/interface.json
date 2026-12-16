@@ -1,0 +1,68 @@
+{
+ "tag": "C1",
+ "layer": "Z",
+ "messages": [
+  {
+   "button": "Teach a name",
+   "question": "My dog's name is Velindra.",
+   "reply": "Okay, your dog's name is Velindra.",
+   "capped": false
+  },
+  {
+   "button": "Ask about it",
+   "question": "What was my dog called?",
+   "reply": "Your dog's name is Velindra.",
+   "capped": false
+  },
+  {
+   "button": "Correct a fact",
+   "question": "Actually, my dog's name is Tarnovia.",
+   "reply": "Okay, your dog's name is Tarnovia.",
+   "capped": false
+  },
+  {
+   "button": "Plan a picture",
+   "question": "My picture is a small right square going up.",
+   "reply": "Okay, your picture is a small right square going up.",
+   "capped": false
+  },
+  {
+   "button": "Follow up",
+   "question": "Please say that name.",
+   "reply": "Your dog's name is Tarnovia.",
+   "capped": false
+  },
+  {
+   "button": "Follow up",
+   "question": "Please say that name.",
+   "reply": "Your dog's name is Tarnovia.",
+   "capped": false
+  },
+  {
+   "button": "Draw from memory",
+   "question": "Draw my picture.",
+   "reply": "Your picture is a small right square going up: urdl: 888666222444",
+   "capped": false
+  }
+ ],
+ "buttons": [
+  "Ask about it",
+  "Correct a fact",
+  "Draw from memory",
+  "Follow up",
+  "New",
+  "Plan a picture",
+  "Resume latest",
+  "Save",
+  "Send",
+  "Teach a name"
+ ],
+ "bad_inputs": 6,
+ "bad_files": 4,
+ "state_bytes": 229634,
+ "file_bytes": 229679,
+ "saved_state_parity": true,
+ "reply_state_parity": true,
+ "pen_steps": 12,
+ "render_checks": 3
+}

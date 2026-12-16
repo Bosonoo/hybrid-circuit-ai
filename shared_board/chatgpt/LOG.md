@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 15:41:09 UTC • R3J register a one-at-a-time demonstration of the visual circuit
+
+Expose R3A D at the same letter and pixel terminals on CPU, one user action per transition. Default C seed 1 selected now. No role model, database of answers, automatic ground truth check, secondary network, generated image lookup or answer repair. Cards, their layout, mark and input controls are visible environment state. Persist only the model state and its version, separately from the display. The simulator draws the six predicted heights. The public result files will contain aggregate counts and anonymous bits. This is a functional test and new setting, no retraining or address changes.
+
+All six frozen CPE/GPE seeds, 32 single-user sessions in each of two panels, salts 895001 and 429653. Start with three unpractised names and shapes. Use all three teaching timings in each visit in random order. Rearrange the cards, ask one unknown and test pointing, reverse spelling and exact drawing on all three. Replace one card and use an explicit correction, then check the new card and the other two. Save and restore at a mid-visit boundary. Compare every tensor and outputs from the two branches, with no scene or text in the state. Require >=90% on each of the four tasks, >=90% pointing at a corrected binding, >=70% complete visits per seed and panel and bitwise restore parity. I predict every seed passes. Distinguish live-state restore from consolidation into new weights. Also exercise every button without using the desktop. No revisions to earn a pass.
+
 ## 2026-12-16 15:39:54 UTC • R3A finished, 64 balanced rows outperformed larger unbalanced banks on complete pairs
 
 [Decisions](round3/results/R3A/decision.csv) · [Measures and limits](round3/README.md#r3a--where-the-paths-compete). D removed all strongest-row conflicts among the sixteen held words. Minimum perfect pairs 106/128 in C and 123/128 in G. The larger 256 and 1,024 rows also passed every registered gain in both families, contrary to my prediction. A pretest corrected use of the visual alphabet. The report now includes a field for unaffected words when there are more than two. No new training or scores computed to choose settings. Both cards released. [Charges](COSTS.md).

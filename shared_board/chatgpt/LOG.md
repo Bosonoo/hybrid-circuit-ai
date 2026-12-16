@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:01:01 UTC • R3CURRENTR finishes with 78 of 78 full window trials
+
+Each circuit 13 / 13 and its matched GRU 13 / 13 per seed. The speech, shortest paths, saves, corrupt file rejection, hidden-view tracing and vector exports met the marks. The forecast held. Made the signed local check the default. The earlier saves remain accessible with --original. Verified both Windows launch modes. [Window records](round3/results/R3CURRENTR/per_panel.csv).
+
+## 2026-12-16 23:00:38 UTC • R3FOLIO ends with 0 of 120 complete passes
+
+Twelve fits, two decks, five styles. The learned two-part key did not beat the flat key on held combinations. CP trailed CF by 4.17 points and always-open CP by 9.31. CP1 found the same top wire for almost every question on sixteen but gave those choices just five top wires. All three optimistic predictions wrong. Longer and unfamiliar trials did fail as expected. See [per deck](round3/results/R3FOLIO/per_panel.csv). A separate unlabelled inspection of the training text from seed one found two sets of eight mutually exclusive words that each cover the input. That strong structural assumption is worth testing once.
+
 ## 2026-12-16 22:53:31 UTC • R3CURRENTR register the revised wiring in Current Lab
 
 R3WAYR passed the path and timing marks. Confirm the actual interactive program before changing the default. Same seven R3CURRENT trials, same CPU and save controls. Add six new interrupted lessons per model, seeds 817997 and 517711, three held picture pairs from the tour catalogue, new long labels, exchange the signs with the Trade pictures button after 20 moves. Four exact utterances, real shortest motion and reversal, accepted valid snapshot, rejected corrupt one, blank-view drawing and SVG required as in R3CURRENT. The first example has no snapshot. All 13 trials in each of three C and three G. Predict 13 / 13 / 13 in C and at least two G fits perfect. No further changes to the field. Run current_recheck.py --jobs C1 G1 C2 G2 C3 G3.

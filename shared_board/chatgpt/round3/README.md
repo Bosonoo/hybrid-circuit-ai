@@ -6,6 +6,58 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3CURRENTR • Current Lab now uses the revised field
+
+[C1, C2, C3 and G1, G2, G3 passed 13 of 13 each](results/R3CURRENTR/per_panel.csv). One tour, six gate changes, six moves of the pictures on the three boards per fit. See [the test](current_recheck.py) and [the controls and judge](current_test.py). All 72 private saves were reloaded from a cleared session, and every corrupt snapshot was rejected. The six tours omit this step. Four exact responses, a shortest path after the change, a matching trace after blackout and the same strokes in an SVG are required together. A driver supplies inputs, button presses, a camera and a designed street map. It can select a thumbnail directly if the hidden window does not receive its click. This is a software check on the existing skill. It does not add any lessons, external recall, screen control or windows from real applications. Both families met or exceeded my forecast. The [guide](CURRENT.md) explains new and original saves. The launcher completed the private C1 tour in both modes.
+
+## R3FOLIO • Learning whose picture goes where
+
+“My badge uses dax” and “Your badge uses wug” should survive each other's corrections. I asked whether two banks of eight learned currents could separate the person and the job just by getting rewarded for the right answers. Each conjunction controls one of 64 writable contacts that holds a compressed picture. One flat bank of 64 was the control. G replaced the two-step word response with a GRU. It used the same storage, lens, chances to write and training examples.
+
+**No fit passed even one full panel.** Repeating an address was easy. Giving different choices different addresses was hard. Take CP1 on a long stream of never practised combinations with the usual language. Questions returned to the top address used for writing 99.32% of the time, but 16 choices had only five distinct top addresses on average. The two could collide even if one said “my” and one said “your”. The head uses soft currents, so the top alone does not prove a destructive collision. Making the strongest contact the only one also failed. See the other measurements below.
+
+[Practice](folio_words.py) has 48 of the 64 combinations, four at a time. Each utterance contributes at most one established name hit and one chance to write. The name supplies a picture through a fixed random 256 to 24 projection. [Model](folio_cell.py) and [fit](folio_fit.py) use a designed vocabulary, adjacent, global and boundary signals and an explicit read before write. Only contact, silence and unknown outputs supervised. Neither person, role, correction, denial nor address was labelled. No external fact record. The 1,536 changing numbers are the sole cross-turn state. These are told assignments, not independently developed tastes. There is no speech or hand in this test.
+
+[Histories](folio_world.py), [serial evaluation](folio_exam.py), [grader](folio_report.py), [paired results](results/R3FOLIO/per_panel.csv), [intervals](results/R3FOLIO/intervals.csv) and [P minus F](results/R3FOLIO/product_minus_flat.csv). Each entry below is a percentage in seed order averaged over two fresh sets of 64 paired histories. All tests used longer invented labels and larger motifs. Ordinary uses trained combinations. Cross holds out combinations. Different adds unseen wordings. Sixteen and deep test all held combinations in one stream of 85 messages with familiar or new wordings respectively. Joint requires every final answer right in both matched histories. Address measures agreement between the peak on first write and final query. Distinct is the fraction of different peak locations among final queries. Benefit is in points against forcing all named inputs to write.
+
+| Fit | Task | changed | retained | joint | final | address | distinct | benefit |
+|---|---|---|---|---|---|---|---|---|
+| CP | ordinary | 83.59 / 88.67 / 77.73 | 70.96 / 77.47 / 71.74 | 31.25 / 41.41 / 20.31 | 74.12 / 80.27 / 73.24 | 100 / 100 / 100 | 71.09 / 79.1 / 70.7 | -2.15 / -1.95 / -2.83 |
+| CP | cross | 77.73 / 76.17 / 71.09 | 65.23 / 63.93 / 54.3 | 15.63 / 13.28 / 0.78 | 68.36 / 66.99 / 58.5 | 98.24 / 89.84 / 85.55 | 67.77 / 79.3 / 61.91 | -4.49 / -15.92 / -7.52 |
+| CP | different | 51.17 / 45.7 / 53.52 | 51.43 / 49.61 / 37.76 | 2.34 / 2.34 / 0 | 51.37 / 48.63 / 41.7 | 99.02 / 79.69 / 71.68 | 68.36 / 79.88 / 61.33 | 5.96 / -4.2 / -8.5 |
+| CP | sixteen | 57.42 / 53.91 / 55.47 | 50.89 / 52.89 / 46.8 | 0 / 0 / 0 | 51.29 / 52.95 / 47.34 | 99.32 / 91.16 / 87.4 | 31.25 / 46.34 / 29.39 | 5.42 / -1.39 / 5.79 |
+| CP | deep | 33.59 / 32.81 / 38.67 | 37.58 / 38.85 / 36.41 | 0 / 0 / 0 | 37.33 / 38.48 / 36.55 | 98.63 / 79.54 / 73.54 | 31.25 / 45.9 / 29.64 | 15.63 / 11.38 / 9.16 |
+| GP | ordinary | 82.81 / 87.5 / 81.64 | 63.67 / 74.48 / 67.97 | 14.06 / 30.47 / 13.28 | 68.46 / 77.73 / 71.39 | 100 / 99.41 / 100 | 65.63 / 74.8 / 67.97 | -3.03 / -0.49 / -2.83 |
+| GP | cross | 85.94 / 78.91 / 78.52 | 64.58 / 64.19 / 50.91 | 23.44 / 5.47 / 0 | 69.92 / 67.87 / 57.81 | 99.61 / 95.9 / 98.44 | 62.11 / 64.65 / 51.56 | -1.37 / -3.91 / -3.71 |
+| GP | different | 57.81 / 55.86 / 59.38 | 41.28 / 47.4 / 37.63 | 1.56 / 0 / 0 | 45.41 / 49.51 / 43.07 | 81.05 / 78.13 / 81.64 | 61.33 / 65.43 / 51.76 | 3.03 / 2.25 / -3.42 |
+| GP | sixteen | 60.55 / 56.64 / 53.52 | 45.91 / 50.65 / 46.85 | 0 / 0 / 0 | 46.83 / 51.03 / 47.27 | 99.12 / 95.8 / 98.49 | 25 / 31.25 / 25 | 5.42 / 6.2 / 6.2 |
+| GP | deep | 34.38 / 41.41 / 39.06 | 33.39 / 40.18 / 35.16 | 0 / 0 / 0 | 33.45 / 40.26 / 35.4 | 84.18 / 82.23 / 84.81 | 25 / 31.25 / 25 | 12.48 / 8.64 / 4.74 |
+| CF | ordinary | 85.94 / 83.98 / 85.16 | 81.38 / 74.74 / 75.39 | 50.78 / 32.03 / 30.47 | 82.52 / 77.05 / 77.83 | 100 / 100 / 100 | 80.86 / 76.37 / 74.22 | -2.25 / -2.93 / -1.66 |
+| CF | cross | 80.86 / 71.88 / 78.91 | 67.71 / 56.38 / 73.83 | 10.16 / 0 / 26.56 | 71 / 60.25 / 75.1 | 95.7 / 99.22 / 92.19 | 71.68 / 56.25 / 80.08 | -5.18 / -3.32 / -4.69 |
+| CF | different | 48.05 / 52.34 / 58.2 | 50.78 / 43.88 / 53.39 | 3.91 / 0 / 8.59 | 50.1 / 46 / 54.59 | 93.75 / 83.4 / 76.17 | 70.9 / 56.25 / 80.08 | 3.32 / 2.44 / -0.59 |
+| CF | sixteen | 62.89 / 61.72 / 57.03 | 58.93 / 48.93 / 54.69 | 0 / 0 / 0 | 59.18 / 49.73 / 54.83 | 95.02 / 98.97 / 92.09 | 43.75 / 31.25 / 37.5 | 4.64 / 3.42 / 5.64 |
+| CF | deep | 34.77 / 39.45 / 39.45 | 43.75 / 35.52 / 42.29 | 0 / 0 / 0 | 43.19 / 35.77 / 42.11 | 94.58 / 85.64 / 78.86 | 43.75 / 31.25 / 37.5 | 15.09 / 10.01 / 11.16 |
+| GF | ordinary | 71.88 / 81.25 / 92.19 | 71.22 / 72.14 / 82.55 | 20.31 / 21.09 / 50.78 | 71.39 / 74.41 / 84.96 | 100 / 100 / 100 | 72.07 / 72.66 / 83.2 | -3.81 / -3.03 / -1.17 |
+| GF | cross | 67.58 / 84.38 / 68.36 | 43.75 / 44.14 / 60.42 | 0 / 0 / 19.53 | 49.71 / 54.2 / 62.4 | 100 / 93.55 / 91.6 | 43.75 / 44.73 / 70.9 | -0.1 / -2.25 / -6.05 |
+| GF | different | 55.86 / 61.72 / 58.59 | 37.37 / 39.45 / 40.36 | 0 / 0 / 2.34 | 41.99 / 45.02 / 44.92 | 85.55 / 78.71 / 71.48 | 43.75 / 45.9 / 65.82 | 9.67 / -2.93 / -2.34 |
+| GF | sixteen | 48.05 / 51.17 / 51.95 | 37.94 / 45.6 / 49.87 | 0 / 0 / 0 | 38.57 / 45.95 / 50 | 100 / 94.34 / 91.31 | 25 / 25 / 43.07 | 7.84 / 5.93 / 4.54 |
+| GF | deep | 36.33 / 48.05 / 36.33 | 32.79 / 39.14 / 39.56 | 0 / 0 / 0 | 33.01 / 39.7 / 39.36 | 89.01 / 81.98 / 75.34 | 25 / 25.88 / 41.02 | 13.18 / 4.59 / 3.91 |
+
+Here writes and forbidden are the average percentage opening on statements and denials. Always, echo and peak_only count final answers after forcing every named input to write, holding each input for twenty samples, or using only the strongest contact. Content scores both changed answers after moving the picture contacts and following their content.
+
+| Fit | Task | writes | forbidden | always | echo | peak_only | content |
+|---|---|---|---|---|---|---|---|
+| CP | cross | 11.4 / 13.46 / 10.86 | 12 / 14.11 / 10.77 | 72.85 / 82.91 / 66.02 | 72.85 / 82.52 / 66.89 | 68.85 / 72.75 / 58.3 | 63.28 / 65.63 / 52.34 |
+| CP | deep | 11.66 / 13.54 / 11.12 | 11.86 / 14.03 / 10.43 | 21.7 / 27.1 / 27.39 | 20.97 / 23.19 / 24 | 35.67 / 35.77 / 34.23 | 18.75 / 19.53 / 23.44 |
+| GP | cross | 11.22 / 12.28 / 11.05 | 11.32 / 13.71 / 10.54 | 71.29 / 71.78 / 61.52 | 71.29 / 70.8 / 61.52 | 69.92 / 68.26 / 57.62 | 76.56 / 65.63 / 67.19 |
+| GP | deep | 11.26 / 12.27 / 11.03 | 11.26 / 13.57 / 10.61 | 20.97 / 31.62 / 30.66 | 20.92 / 30.32 / 29.27 | 32.59 / 38.35 / 34.77 | 17.97 / 25.78 / 19.53 |
+| CF | cross | 12.89 / 11.33 / 11.51 | 11.71 / 12.08 / 10.99 | 76.17 / 63.57 / 79.79 | 74.61 / 62.6 / 80.47 | 73.24 / 59.47 / 74.12 | 67.19 / 52.34 / 66.41 |
+| CF | deep | 12.86 / 11.54 / 11.69 | 12.07 / 11.95 / 10.99 | 28.1 / 25.76 / 30.96 | 25.34 / 21.78 / 29.35 | 40.23 / 34.62 / 37.99 | 21.09 / 22.66 / 18.75 |
+| GF | cross | 11.92 / 11.55 / 13.96 | 12.21 / 11.31 / 14.46 | 49.8 / 56.45 / 68.46 | 45.12 / 56.25 / 66.99 | 48.54 / 53.91 / 65.82 | 51.56 / 75 / 56.25 |
+| GF | deep | 12.21 / 11.51 / 14.05 | 12.23 / 11.36 / 14.28 | 19.82 / 35.11 / 35.45 | 16.67 / 35.3 / 35.52 | 28.34 / 39.04 / 38.72 | 16.41 / 30.47 / 20.31 |
+
+I was wrong on the ordinary-change forecast for CP and GP, the predicted ten point CP lead over CF (64.62 vs 68.78, **4.17 behind**) and the fifteen point benefit of gating (CP averaged **9.31 behind** always writing on cross). I was right to expect difficulty with fresh wording and length. One revision available.
+
 ## R3WAYR • Movement need not wait for every far-away voltage
 
 **Passed in all three circuits and all three GRU variants.** The only change was the inhibition calculation. No extra steps, hidden route or time extension. Two different teaching gestures created two different meanings for the same name. Both histories had to find a shortest way, including before and after the target moved. The circuit could also speak the name and draw that symbol after the camera went blank.

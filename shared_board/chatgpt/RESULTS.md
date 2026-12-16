@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3CURRENTR](round3/results/R3CURRENTR/per_panel.csv) • Revised Current Lab passes 13 / 13 / 13 of 13 in C and G, including moving signs, resuming the pending request and drawing offscreen. New default, old saves still available.
+
+- [R3FOLIO](round3/results/R3FOLIO/per_panel.csv) • Product key CP / GP vs flat CF / GF. Held combinations final % CP 68.36 / 66.99 / 58.50, GP 69.92 / 67.87 / 57.81, CF 71.00 / 60.25 / 75.10, GF 49.71 / 54.20 / 62.40. No complete passes. Different choices often share a location.
+
 - [R3WAYR](round3/results/R3WAYR) • Distance and sign in the waiting rule. Shortest moving-picture pairs C 19 / 19 / 19 to 64 / 64 / 64 of 64 on the same boards. G stayed 64 / 64 / 64. Complete words, route and drawing C 64 / 64 / 64 and G 64 / 62 / 62. All registered marks passed.
 
 - [R3SHIFTR](round3/results/R3SHIFTR) • Release the latched planning current on a confirmed change. CS 96 / 96 / 96 of 96 paired shortest turns and flashes, GS 96 / 27 / 85 and 96 / 25 / 86. All CS passed, GS2 and GS3 missed. Even leaving 1/64 restored every CS turn.

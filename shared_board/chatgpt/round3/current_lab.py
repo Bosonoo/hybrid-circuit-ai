@@ -557,11 +557,13 @@ def main():
     cli.add_argument("--model",choices=TAGS,default="C1")
     cli.add_argument("--page",type=int,choices=(1,2,3),default=1)
     cli.add_argument("--test",action="store_true")
-    cli.add_argument("--local-bound",action="store_true")
+    version=cli.add_mutually_exclusive_group()
+    version.add_argument("--local-bound",action="store_true",help="use the default local bounds")
+    version.add_argument("--original",action="store_true",help="use the older global bounds and saves")
     args=cli.parse_args()
     torch.set_num_threads(1)
     try:
-        if args.local_bound:
+        if not args.original:
             from quiet_cell import LocalTrip
             net=LocalTrip(args.model)
         else:

@@ -77,17 +77,24 @@ class CFB:
         a, b = params
         return torch.sigmoid(v.repeat(1, 2) * a + b).chunk(2, -1)
 
+    def initial(self, batch):
+        return start(batch, self.dev)
+
+    def address(self, key, extras):
+        return key
+
     def bank(self, x, state, extras=None):
         b = len(x)
         prev, kp, prevout = state[-3:]
-        prev = prev.view(b, 4, 64, 24)
-        kp = kp.view(b, 4, 64)
+        prev = prev.view(b, 4, -1, 24)
+        kp = kp.view(b, 4, -1)
         feat = (torch.cat(state[1:3], 1) - 0.5) @ self.w["feat"]
         direct, update = (self.letter.index_select(0, x) + feat @ self.feature).split((356, 48), 1)
         update = torch.tanh(update + (prevout - 0.5) @ self.w["l_o"])
         drive = direct + update @ self.w["l_out"]
         kd, vd, wd, rd = drive.split((256, 92, 4, 4), 1)
         key = torch.softmax(kd.reshape(b, 4, 64) * self.sharp, -1)
+        key = self.address(key, extras)
         read = (key.unsqueeze(2) @ prev).squeeze(2)
         out = (read + 0.5 * self.null) / (1 + self.null)
         value = torch.cat((vd.sigmoid().reshape(b, 4, 23), torch.ones_like(key[:, :, :1])), 2)
@@ -133,7 +140,7 @@ class Player:
         self.b = batch
         self.x = torch.zeros(batch, dtype=torch.long, device=net.dev)
         self.extras = extras
-        self.state = start(batch, net.dev)
+        self.state = net.initial(batch)
         self.graph = None
         if self.x.is_cuda and capture:
             side = torch.cuda.Stream()
@@ -148,7 +155,7 @@ class Player:
             self.reset()
 
     def reset(self):
-        for dst, src in zip(self.state, start(self.b, self.net.dev)):
+        for dst, src in zip(self.state, self.net.initial(self.b)):
             dst.copy_(src)
 
     def _next(self):

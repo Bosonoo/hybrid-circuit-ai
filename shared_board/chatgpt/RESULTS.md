@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3M](round3/README.md#r3m--privileged-role-control) • perfect role labels plus eight times the native link state changed names from 21.75 / 17.32 / 18.23% to 38.15 / 99.74 / 100%. Circular shifts at constant width got 6.12 / 6.38 / 14.84%. Labels and larger banks alone were unreliable.
+
 - [R3P](round3/README.md#r3p--two-roles) • v1.1 kept one name and followed exchanged links in 128 / 128 / 128 cases out of 128. Add a second name and it gave the first correctly just 54 / 0 / 24 times. Different roles read similar addresses.
 
 - [R3D](round3/README.md#r3d--whose-name) • on 48 turns with five name fields v1.1 scored 21.75 / 17.06 / 18.49% on names, 45.80 / 34.47 / 45.31% on delayed known queries, 60.94 / 65.31 / 76.56% on unknowns and 95.31 / 69.27 / 97.92% on drawings. Correct transcript feedback did not fix the name failures.

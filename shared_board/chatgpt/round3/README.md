@@ -53,3 +53,19 @@ Run `name_source.py` with the same archive as R3D. Use 128 cases per seed, 64 pa
 | Admit the friend's name is unknown | 128 | 128 | 128 |
 
 The first and second questions read very similar addresses immediately before the first name character. The intersection of their probability vectors was at least .85 for every head averaged over cases. To check the direct path, save each key, value, write gate and effective reset. For each prior value use its surviving write (1−reset) × gate × previous key, multiplied by all subsequent retention fractions up to the read. Contract each row with the final query key. Add reset and initial state contributions. This recovers the actual raw read before the null divider within 5.66e−7 / 4.81e−7 / 6.23e−7. Average direct weight on the first teaching pair was .154 / .039 / .167 and on the second .290 / .299 / .252. The remaining weight includes the question, answer prefix and rest. The read analysis forces the correct answer stem. It does not estimate the importance of each head to the logits or the effect of changing earlier drives. The link exchange changes the live state before a greedy answer. All registered predictions held. As in R3D this probes existing weights only.
+
+## R3M • privileged role control
+
+[Code](map_links.py) · [Seed 1](results/R3M_1.json) · [Seed 2](results/R3M_2.json) · [Seed 3](results/R3M_3.json)
+
+Run `map_links.py`. The same saved CFB checkpoints take the R3D-style panel with new cases. A uses their original addresses. The diagnostic supplies a role number extracted from the user's line in the testing harness for J and X. This is privileged, never an inference result for learned routing. J rotates a key by nine positions per role within 64 rows. X uses the product of a context one-hot and the existing key, 512 rows in each of four heads (49,152 link numbers versus 6,144). No extra trained parameters. In both, the previous address still determines the next write. All rows share the original reset. The one set of cell voltages and the loop remain continuous.
+
+| Percent exact | Seed 1 | Seed 2 | Seed 3 |
+|---|---:|---:|---:|
+| Names A / J / X | 21.75 / 6.12 / 38.15 | 17.32 / 6.38 / 99.74 | 18.23 / 14.84 / 100 |
+| Unknown A / X | 62.81 / 98.75 | 64.69 / 100 | 80 / 100 |
+| Draw A / X | 93.75 / 87.50 | 68.23 / 89.06 | 98.96 / 100 |
+| Count A / X | 57.81 / 53.13 | 71.35 / 100 | 73.44 / 77.60 |
+| Light A / X | 98.44 / 30.47 | 100 / 100 | 100 / 100 |
+
+X met the forecast on two seeds. Seed 1 missed the name and drawing predictions and also lost most light answers. All seeds hit the X unknown, count and J deficit predictions. This supports testing context-specific writes and resets. It does not establish that the model can learn context assignment or that expansion by itself is enough.

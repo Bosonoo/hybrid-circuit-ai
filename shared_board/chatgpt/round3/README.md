@@ -6,6 +6,37 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FIELDR • A fading signal back through the marks
+
+A branch can need a second visit to the same junction while the pen is still down. Fresh locations excite their neighbours. Links under wet pixels transmit the strongest incoming charge, retaining 92% per hop. The tip can follow it back to another unfinished branch. No stack, assigned component number, path table, new camera frames or examiner endpoints. The original R3FIELD fits are frozen.
+
+| Model | Condition | Set | finished | success | components | exact | steps |
+|---|---|---|---|---|---|---|---|
+| C | detail | 656357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 216.33 / 215.44 / 214.92 |
+| C | detail | 894067 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 225.36 / 222.21 / 226.08 |
+| C | detail_brief | 656357 | 98.96 / 98.96 / 100 | 98.96 / 98.96 / 100 | 9.38 / 11.46 / 9.38 | 100 / 98.96 / 100 | 242.23 / 242.03 / 238.97 |
+| C | detail_brief | 894067 | 98.96 / 100 / 96.88 | 98.96 / 100 / 96.88 | 13.54 / 15.63 / 13.54 | 98.96 / 100 / 97.92 | 240.81 / 242.9 / 244.68 |
+| C | open_flat | 656357 | 93.75 / 93.75 / 93.75 | 93.75 / 93.75 / 93.75 | 44.79 / 44.79 / 44.79 | 93.75 / 93.75 / 93.75 | 235.03 / 235.03 / 235.03 |
+| C | open_flat | 894067 | 95.83 / 95.83 / 95.83 | 95.83 / 95.83 / 95.83 | 36.46 / 36.46 / 36.46 | 95.83 / 95.83 / 95.83 | 239.13 / 239.13 / 239.13 |
+| C | blur_soft | 656357 | 100 / 100 / 100 | 100 / 100 / 100 | 98.96 / 100 / 95.83 | 100 / 100 / 100 | 220.1 / 219.27 / 222.52 |
+| C | blur_soft | 894067 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 98.96 | 100 / 100 / 100 | 221.95 / 218.74 / 221.32 |
+| G | detail | 656357 | 100 / 98.96 / 98.96 | 100 / 98.96 / 98.96 | 100 / 87.5 / 87.5 | 94.79 / 87.5 / 87.5 | 221.43 / 222.83 / 221.41 |
+| G | detail | 894067 | 98.96 / 92.71 / 95.83 | 98.96 / 92.71 / 95.83 | 98.96 / 75 / 75 | 89.58 / 75 / 75 | 228.4 / 234.72 / 235.39 |
+| G | detail_brief | 656357 | 98.96 / 94.79 / 97.92 | 98.96 / 94.79 / 97.92 | 9.38 / 9.38 / 9.38 | 94.79 / 87.5 / 87.5 | 245.06 / 245.95 / 246.47 |
+| G | detail_brief | 894067 | 96.88 / 92.71 / 91.67 | 96.88 / 92.71 / 91.67 | 13.54 / 13.54 / 13.54 | 89.58 / 75 / 75 | 243.72 / 249.71 / 251.51 |
+| G | open_flat | 656357 | 93.75 / 93.75 / 93.75 | 93.75 / 93.75 / 93.75 | 44.79 / 44.79 / 44.79 | 93.75 / 93.75 / 93.75 | 235.03 / 235.03 / 235.03 |
+| G | open_flat | 894067 | 95.83 / 95.83 / 95.83 | 95.83 / 95.83 / 95.83 | 36.46 / 36.46 / 36.46 | 95.83 / 95.83 / 95.83 | 239.13 / 239.13 / 239.13 |
+| G | blur_soft | 656357 | 100 / 88.54 / 100 | 100 / 88.54 / 100 | 100 / 31.25 / 97.92 | 98.96 / 28.13 / 67.71 | 219.54 / 268.83 / 220.27 |
+| G | blur_soft | 894067 | 100 / 82.29 / 100 | 100 / 82.29 / 100 | 100 / 30.21 / 100 | 98.96 / 23.96 / 72.92 | 219.99 / 264.66 / 219.76 |
+
+These are the junction test at 24 and four propagation steps, the fixed open control, and the blur test without new contrast clipping. Steps is the mean motor duration, up to 384. All other entries are percentages, seed order 1 / 2 / 3. [Every scored condition](results/R3FIELDR/per_panel.csv) and [2,000 resamples by pair](results/R3FIELDR/intervals.csv).
+
+**The effect is causal, primarily structural.** Each set has 96 new pictures per condition. Both the frozen parent and the revised version with zero spread score zero on the junction component mark in every seed. C rises to 96 / 96 / 96 twice with full spread. G reaches 96 / 84 / 84 and 95 / 72 / 72. G2 misses finish and components, G3 components on the second set. The fixed no-weight version also gets 96/96 junctions twice. This comparison rules out crediting that behaviour to learned circuitry alone.
+
+All six trained policies got 100 / 100 / 100% on each clean, blurred and blank gate in both sets. They returned to the exact touch on all closed components in the rectangular and mixed sets. Without the first-touch attraction every box failed that exact closure check. Exchange gives 100 / 100 / 100% donor success and zero original success. Removing the shunt or pooling directions gives zero mixed success. The fixed control gets only 44.79% and 36.46% exact one-touch open pictures, 100% on boxes and 88.54% and 86.46% on mixed. I expected strong gains for open control from learning and for junctions from propagation. Both held. Fewer than 15% timed out in every main condition. My concern about that bar was misplaced.
+
+**Help and reproduction.** All R3FIELD training priors. Fixed contrast saturation around half brightness. New mechanical constraints include eligibility from a learned cutoff and shunt, a hierarchy between fresh choices, wet paths, one-step home and release, a first-touch voltage and 24 local settling iterations at a dead end. The no-weights policy replaces optics with raw clipped brightness, uses a half cutoff, equal starting and movement preferences, full inhibition and the same spread. [Wiring](return_field.py), [controls](return_test.py), [independent replay](return_report.py). Run `return_test.py --jobs CPE1 GPE2 CPE3` and `return_test.py --jobs GPE1 CPE2 GPE3` on CUDA with the original R3FIELD weights, then `return_report.py` to score the public films alone. No new fitting. A restricted pixel simulator, separate from the speech score.
+
 ## R3LINK • Speak a name from a picture, draw the picture from a name
 
 Each new history starts by pointing to one of three pictures and telling the model an invented name for a role, then doing the same for another role. Its twin hears every word identically with just those two pointing gestures exchanged. Later both look at the same rearranged cards and are asked the same question. The correct answer differs. On a blank screen the same name now calls for a different drawing. The model must then handle a rename without seeing the picture again. It has a single numeric state (405,540 bytes per user) driving the same v1.1 speaker and a pen on a separate clock.

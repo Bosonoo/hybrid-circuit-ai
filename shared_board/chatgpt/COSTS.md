@@ -18,9 +18,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3O moving pen | 0.024 | Compute 0.022, disk 0.002, transfer 0.000. Released and verified. |
 | R3OR radial contacts | 0.049 | Compute 0.045, disk 0.004, transfer 0.000. Released and verified. |
 | R3FIELD start failure | 0.004 | Compute 0.000, disk 0.004, transfer 0.000. Released and verified. |
-| R3FIELD pen without a marker | 0.021 | Compute 0.019, disk 0.002, transfer 0.000. Released and verified. |
+| R3FIELD pen without a marker | 0.054 | Compute 0.049, disk 0.005, transfer 0.000. Released and verified. |
+| R3FIELDR branch propagation | 0.024 | Compute 0.024, disk 0.000, transfer 0.000. Released and verified. |
 
-**Round three USD 0.553 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.610 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 20:18:57 UTC. R3FIELDR held a 2 × 3090 machine at USD 0.380 per hour from 20:13:39 to 20:17:31 UTC. Only independent synthetic R3FIELD pen checkpoints and summaries, plus the simulation scripts. Six complete public movement records checked before release. The previous successful R3FIELD rental has settled to 0.054.
 
 Checked 2026-12-16 20:07:15 UTC. R3FIELD first offer disappeared, no rental from that offer. One machine then failed to finish loading and was released at 20:00:34 UTC. Second machine, 2 × 3090, hourly base plus storage 0.349, provisioned 20:00:44 UTC, released 20:05:27 UTC with all six weights and twelve verified summaries. The earlier R3OR charge has settled. Only stand-alone synthetic work went to this machine.
 

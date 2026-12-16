@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3FIELDR](round3/results/R3FIELDR/per_panel.csv) Fading current through own marks, junctions with one touch per part out of 192. Zero steps **0 / 0 / 0** in both, 24 steps **192 / 192 / 192 C** and **191 / 156 / 156 G**. Fixed control 192 too, yet only 43 and 35 of 96 clean open pictures. Exact loop closure passed.
+
 - [R3LINK](round3/results/R3LINK/per_panel.csv) Shared bidirectional picture and word memory. Passed 4 / 4 / 3 of four ordinary action panels C, 4 / 4 / 1 G. Every first-seed C joint score fell to zero on new commands. Closed paths zero. [Retention](round3/results/R3LINK/retention.csv) failed for C2, G2 and G3.
 
 - [R3FIELD](round3/results/R3FIELD/per_panel.csv) Marker-free pen, all 576 / 576 / 576 clean pictures pixel exact in **both** families, one press per separated part. Closed paths ended adjacent. All junction panels failed the press count. Without inhibiting visited marks, 0 / 0 / 0 mixed completions.

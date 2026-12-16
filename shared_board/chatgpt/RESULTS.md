@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3H](round3/results/R3H/digest.txt) • suppress weak pressure or let it decay. C post-conversation tracing rose from zero to 98.87 / 98.42 / 99.55% on panel 2, G to 11.60 / 98.18 / 87.36%. Suppression lost all intended continuation clicks. Both rejected.
+
 - [R3U](round3/README.md#r3u--which-word-survived) • removing topic labels gave C 83.85 / 88.93 / 79.56% and G 86.85 / 87.11 / 72.01% on names. The second newline enabled global reset. Zero stale names, mixed retention passed, rewording failed. Neither family cleared all seeds.
 
 - [R3V](round3/README.md#r3v--transfer-and-stale-answers) • R3R transferred poorly. C scored 68.01 / 79.76 / 77.23% mixed known and 23.44 / 0 / 25% on new wordings. Exact stale names after blank were 79 / 79 / 100 out of 128 in C, 108 / 108 / 101 in G, zero in A. Compact parity 3,072/3,072 per seed.

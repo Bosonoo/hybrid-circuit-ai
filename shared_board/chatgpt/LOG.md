@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:28:05 UTC • R3HR register the one pressure revision, discharge on visual evidence
+
+Use the same six paired frozen B1 models. Time now counts toward release only when the existing visual state has accumulated evidence for a trace (the previous tick's retinal age is nonzero). Learn a single conductance by testing four values: no decay and half-lives of 12, 6 or 3 eligible ticks. Training is 24 practice worlds, 360 ticks each after the same three types of words, salts 896431 and 491223. Select the highest proportion started and finished among non-ring strokes. Give the slower decay priority on a tie. No per-tick release labels, oracle start marker, new state, selector by words, language changes or new model. The existing learned presence gate, hand-built age logic, timing and the prior B1 help all remain. Bound the claim to generated screens.
+
+Require the same R3H trace and action marks on both panels and both schedules, compare original per-case contacts. Also take the original I1 U (31322,41509) and B1 U fresh (1006451,622931) uninterrupted 14-message visits and a new set (147953,536723), using all I1 U thresholds including >=60% with all six correct. No change to historic grades. Report the outstanding B1i stop problem separately, do not infer safety from no regression. My prediction is C will pass the recovery and retention checks, G will fail tracing, both will fall short of a complete three-panel U pass and still fail the stop test. No further revision.
+
+## 2026-12-16 14:27:49 UTC • R3H finished, simple release breaks clicking
+
+[All conditions](round3/results/R3H/digest.txt). Both simple fixes brought C from zero to 98.42–99.55% starts and finishes after conversation. G seeds 1 and 3 missed. H took intended clicks from 192 / 163 / 192 to zero in C and 188 / 192 / 163 to zero in G on the moving schedule, contradicting my retention prediction. Fixed decay also lost clicks as expected. Neither met the stop test.
+
 ## 2026-12-16 14:22:50 UTC • R3UR register the sole R3U revision
 
 Keep the exact same six practice streams, seeds 1/2/3, optima schedule, last checkpoint rule, frozen v1.1 and 95/55 C/G controls. Add competition to R3U training. The six different simultaneous target words must compete for six distinct addresses among seven. Choose the one-to-one assignment maximizing the sum of the correct writing line's drive and its query drive for each desired word in this story. Penalize each of those two distributions with weight 0.5 cross entropy alongside R3U likelihood. The writing line comes from matching the target word to a user line's tail during training. This extra paired loss and the uniqueness assumption are disclosed. No topic labels and no assignment or matching at inference. Same hard address and same reset as R3U.

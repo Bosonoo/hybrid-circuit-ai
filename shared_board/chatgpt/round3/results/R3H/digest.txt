@@ -1,0 +1,33 @@
+R3H   A original, H threshold, F fixed decay, Z external clear for tracing only.
+First two columns give start and finish % on each held screen set. Worst is the
+minimum per-shape coverage median. T includes quiet and every trace requirement.
+O,C and O,P are correct clicks and points of 192 each. E is explicit redirect.
+S and W count histories with contact on the two types of stop request, of 384 each.
+R tests retention including zero additional contacts. X is the stop test.
+
+                             moving                           waiting
+      Set 1  Set 2  Worst   T   O,C O,P E,C E,P   S   W   R X    O,C O,P E,C E,P   S   W   R X
+C1 A    0.00   0.00  0.0000  0    192 192 114 169  10   1   - -    192 192 110 175  12   0   - -
+C1 H   99.31  98.87  1.0000  1      0 192   0 169   0   1   0 0      0 192   0 175   6   0   0 0
+C1 F   99.31  98.87  1.0000  1      0 192  21 169   5   1   0 0      0 192   7 175   6   0   0 0
+C1 Z   99.31  98.87  1.0000  1
+C2 A    0.00   0.00  0.0000  0    163 192 136 185  49  56   - -    163 192 112 185  38  45   - -
+C2 H   99.31  98.42  1.0000  1      0 192   0 185 102  43   0 0      0 192   0 185  40  52   0 0
+C2 F   99.31  98.42  1.0000  1      0 192  25 185 102  43   0 0      0 192   7 185  40  52   0 0
+C2 Z   99.31  98.42  1.0000  1
+C3 A    0.00   0.00  0.0000  0    192 192 192 192  19   0   - -    174 192 140 192  25   0   - -
+C3 H   99.31  99.55  1.0000  1      0 192   0 192   5   0   0 0      0 192   0 192  38  18   0 0
+C3 F   99.31  99.55  1.0000  1      0 192  41 192  12   0   0 0      0 192  20 192  39  18   0 0
+C3 Z   99.31  99.55  1.0000  1
+G1 A    0.00   0.00  0.0000  0    188 188 153 157   0   0   - -      4  11   2   7   0   0   - -
+G1 H   10.93  11.60  0.2126  0      0 188   0 157   0   0   0 0      0  11   0   7   0   0   0 0
+G1 F   10.93  11.60  0.2126  0      6 188  41 157   0   0   0 0      0  11   0   7   0   0   0 0
+G1 Z   10.93  11.60  0.2126  0
+G2 A    0.00   0.00  0.0000  0    192 192 165 175   0  37   - -     22 176  25 142  66  48   - -
+G2 H   99.30  98.18  1.0000  1      0 192   0 175  18  36   0 0      0 176   0 142 165  48   0 0
+G2 F   99.30  98.18  1.0000  1      0 192  35 175  18  36   0 0      0 176   1 142 165  48   0 0
+G2 Z   99.30  98.18  1.0000  1
+G3 A    0.00   0.00  0.0000  0    163 192 171 175   0  26   - -     76 140  69 127   0  42   - -
+G3 H   85.55  87.36  1.0000  0      0 192   0 175   0  26   0 0      0 140   0 127   0  42   0 0
+G3 F   85.55  87.36  1.0000  0      0 192  74 175   0  26   0 0      0 140   5 127   0  42   0 0
+G3 Z   85.55  87.36  1.0000  0

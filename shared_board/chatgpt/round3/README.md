@@ -67,6 +67,16 @@ One extra state bit holds the previous newline pulse. It lets the existing reset
 
 Every seed preserved the five mixed measures and produced zero stale names on this test. Both families missed the 85% five-name threshold on at least one seed. C seed 2 also failed on two names. G seed 3 missed unknown and delayed marks. The rewording failure was universal. These match the registered forecasts for instability, session separation and rewording. The categorical grouping supervision of R3R was removable, but these learners still made inconsistent assignments.
 
+## R3H • pressure after speech
+
+[Model and test](hand_release.py) · [Recompute](hand_digest.py) · [All 24 rows](results/R3H/digest.txt) · [Per-case flags](results/R3H/)
+
+This study uses the separate B1 circuit and its matched GRU with all earlier training and hand-designed parts intact. It does not connect B1 to the CFB language model. Set `BENCH_ROOT` to the original lane_bench directory checked by the round-two V10 reader and `ROUND_TWO` to the private practice and B1 directory. Run `hand_release.py C1 G1 C2 G2 C3 G3` and `hand_digest.py`.
+
+After conversation, A keeps a pressure level until the next message. H suppresses its effect below 0.5 at the pen only. F halves it every eight motor ticks. Z clears the level externally after the three messages, a privileged trace-only control. In each of two new 128-screen, 900-tick runs, H and F restored C to the externally cleared result. On the first panel, 99.31 / 99.31 / 99.31% started and finished. On the other, 98.87 / 98.42 / 99.55%. A was zero throughout. G with H or F got 10.93 / 99.30 / 85.55% then 11.60 / 98.18 / 87.36%.
+
+**Rejected.** On 192 intended clicks during ongoing movement, A scored 192 / 163 / 192 in C and 188 / 192 / 163 in G. H scored zero in all six. F scored zero except for 6/192 in G1. Some interruptions became less safe. H failed contact retention across both families, contrary to my prediction. I also overestimated G tracing. The fixed decay loss and stop failures were expected. The scoring script checks the raw counts. During collection I corrected the direction of the quiet percentage, which measures absence of presses, before consulting these outcomes.
+
 ## R3K • the same evidence at different speeds
 
 [Independent reset calculation](clock_check.py) · [80 reproduced rows and numerical tests](results/R3K.json)

@@ -1,0 +1,811 @@
+model,seed,site,story,turn,raw,heard,expected,said,capped
+CY,1,pressure,1,0,I have a dog named Hugo.,I have a dog named Hugo.,"Okay, your dog's name is Hugo.","Okay, you have no shells.",0
+CY,1,pressure,33,0,I have a brother named Ellie.,I have a brother named Ellie.,"Okay, your brother's name is Ellie.","Okay, you have one apple.",0
+CY,1,pressure,41,0,I have a brother named Hugo.,I have a brother named Hugo.,"Okay, your brother's name is Hugo.","Okay, you have one book.",0
+CY,1,pressure,1,1,Remind me what I call my dog.,What is my dog's name?,Your dog's name is Hugo.,I don't know.,0
+CY,1,pressure,33,1,My brother has what name?,What is my brother's name?,Your brother's name is Ellie.,I don't know.,0
+CY,1,pressure,41,1,Can I have my brother's name again?,What is my brother's name?,Your brother's name is Hugo.,I don't know.,0
+CY,1,pressure,16,2,Can you change my cat's name to Dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+CY,1,pressure,17,2,Can you change my sister's name to Evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+CY,1,pressure,18,2,Can you change my teacher's name to Ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+CY,1,pressure,19,2,Can you change my sister's name to Ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+CY,1,pressure,20,2,Can you change my brother's name to Lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+CY,1,pressure,21,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,1,pressure,22,2,Can you change my teacher's name to Hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+CY,1,pressure,23,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,1,pressure,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+CY,1,pressure,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+CY,1,pressure,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+CY,1,pressure,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+CY,1,pressure,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+CY,1,pressure,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,1,pressure,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+CY,1,pressure,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,1,lower,1,0,I have a dog named hugo.,I have a dog named hugo.,"Okay, your dog's name is Hugo.",What is your dog's name?,0
+CY,1,lower,2,0,You should know my brother as pearl.,My brother's name is As.,"Okay, your brother's name is Pearl.","Okay, your brother's name is Ava.",0
+CY,1,lower,33,0,I have a brother named ellie.,I have a brother named ellie.,"Okay, your brother's name is Ellie.","Okay, you have eight apples.",0
+CY,1,lower,41,0,I have a brother named hugo.,I have a brother named hugo.,"Okay, your brother's name is Hugo.","Okay, you have eight apples.",0
+CY,1,lower,1,1,Remind me what I call my dog.,What is my dog's name?,Your dog's name is Hugo.,I don't know.,0
+CY,1,lower,2,1,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Pearl.,Your brother's name is Ava.,0
+CY,1,lower,33,1,My brother has what name?,What is my brother's name?,Your brother's name is Ellie.,I don't know.,0
+CY,1,lower,41,1,Can I have my brother's name again?,What is my brother's name?,Your brother's name is Hugo.,I don't know.,0
+CY,1,lower,16,2,Can you change my cat's name to dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+CY,1,lower,17,2,Can you change my sister's name to evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+CY,1,lower,18,2,Can you change my teacher's name to ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+CY,1,lower,19,2,Can you change my sister's name to ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+CY,1,lower,20,2,Can you change my brother's name to lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+CY,1,lower,21,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,1,lower,22,2,Can you change my teacher's name to hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+CY,1,lower,23,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,1,lower,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+CY,1,lower,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+CY,1,lower,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+CY,1,lower,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+CY,1,lower,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+CY,1,lower,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,1,lower,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+CY,1,lower,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,1,302999_title,25,6,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Fred.,I don't know.,0
+CY,1,302999_title,0,8,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Ned.,I don't know.,0
+CY,1,302999_title,20,8,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Pearl.,I don't know.,0
+CY,1,302999_lower,25,6,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Fred.,I don't know.,0
+CY,1,302999_lower,0,8,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Ned.,I don't know.,0
+CY,1,302999_lower,20,8,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Pearl.,I don't know.,0
+CY,1,104729_title,14,6,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Fred.,I don't know.,0
+CY,1,104729_title,64,6,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Evie.,I don't know.,0
+CY,1,104729_lower,14,6,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Fred.,I don't know.,0
+CY,1,104729_lower,64,6,I'd like to know what I called them.,What is my friee 's name?,Your friend's name is Evie.,I don't know.,0
+GY,1,pressure,16,2,Can you change my cat's name to Dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+GY,1,pressure,17,2,Can you change my sister's name to Evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+GY,1,pressure,18,2,Can you change my teacher's name to Ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+GY,1,pressure,19,2,Can you change my sister's name to Ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+GY,1,pressure,20,2,Can you change my brother's name to Lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+GY,1,pressure,21,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,1,pressure,22,2,Can you change my teacher's name to Hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+GY,1,pressure,23,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,1,pressure,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+GY,1,pressure,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+GY,1,pressure,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+GY,1,pressure,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+GY,1,pressure,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+GY,1,pressure,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,1,pressure,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+GY,1,pressure,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,1,lower,16,2,Can you change my cat's name to dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+GY,1,lower,17,2,Can you change my sister's name to evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+GY,1,lower,18,2,Can you change my teacher's name to ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+GY,1,lower,19,2,Can you change my sister's name to ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+GY,1,lower,20,2,Can you change my brother's name to lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+GY,1,lower,21,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,1,lower,22,2,Can you change my teacher's name to hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+GY,1,lower,23,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,1,lower,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+GY,1,lower,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+GY,1,lower,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+GY,1,lower,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+GY,1,lower,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+GY,1,lower,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,1,lower,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+GY,1,lower,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,2,pressure,9,0,I have a teacher named Nora.,I have a teacher named Nora.,"Okay, your teacher's name is Nora.","Okay, you have three marbles.",0
+CY,2,pressure,25,0,I have a teacher named Dora.,I have a teacher named Dora.,"Okay, your teacher's name is Dora.","Okay, you have eight books.",0
+CY,2,pressure,9,1,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Nora.,I don't know.,0
+CY,2,pressure,25,1,What was it I called my teacher?,What is my teacher's name?,Your teacher's name is Dora.,I don't know.,0
+CY,2,pressure,16,2,Can you change my cat's name to Dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+CY,2,pressure,17,2,Can you change my sister's name to Evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+CY,2,pressure,18,2,Can you change my teacher's name to Ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+CY,2,pressure,19,2,Can you change my sister's name to Ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+CY,2,pressure,20,2,Can you change my brother's name to Lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+CY,2,pressure,21,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,2,pressure,22,2,Can you change my teacher's name to Hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+CY,2,pressure,23,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,2,pressure,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+CY,2,pressure,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+CY,2,pressure,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+CY,2,pressure,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+CY,2,pressure,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+CY,2,pressure,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,2,pressure,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+CY,2,pressure,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,2,lower,9,0,I have a teacher named nora.,I have a teacher named nora.,"Okay, your teacher's name is Nora.","Okay, you have eight pens.",0
+CY,2,lower,25,0,I have a teacher named dora.,I have a teacher named dora.,"Okay, your teacher's name is Dora.","Okay, you have books.",0
+CY,2,lower,9,1,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Nora.,I don't know.,0
+CY,2,lower,25,1,What was it I called my teacher?,What is my teacher's name?,Your teacher's name is Dora.,I don't know.,0
+CY,2,lower,16,2,Can you change my cat's name to dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+CY,2,lower,17,2,Can you change my sister's name to evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+CY,2,lower,18,2,Can you change my teacher's name to ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+CY,2,lower,19,2,Can you change my sister's name to ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+CY,2,lower,20,2,Can you change my brother's name to lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+CY,2,lower,21,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,2,lower,22,2,Can you change my teacher's name to hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+CY,2,lower,23,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,2,lower,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+CY,2,lower,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+CY,2,lower,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+CY,2,lower,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+CY,2,lower,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+CY,2,lower,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,2,lower,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+CY,2,lower,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,2,302999_title,5,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_title,7,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+CY,2,302999_title,10,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Evie.,"Okay, your cat's name is Ted.",0
+CY,2,302999_title,22,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Nora.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,25,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Fred.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,26,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,49,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Lola.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,51,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Hugo.,"Okay, your dog's name is Ted.",0
+CY,2,302999_title,69,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Anna.,"Okay, your friend's name is Ted.",0
+CY,2,302999_title,71,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Nora.,"Okay, your friend's name is Ted.",0
+CY,2,302999_title,74,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_title,86,6,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Anna.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,89,6,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,90,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Ivy.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,113,6,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Ellie.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,115,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Ned.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_title,0,8,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Ned.,"Okay, your favourite colour is green.",0
+CY,2,302999_title,2,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Fred.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,14,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+CY,2,302999_title,20,8,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Pearl.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,35,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_title,36,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+CY,2,302999_title,47,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+CY,2,302999_title,58,8,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Evie.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,64,8,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,66,8,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Ted.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,78,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_title,84,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Penny.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_title,99,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ted.,"Okay, your dog's name is Ted.",0
+CY,2,302999_title,100,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_title,111,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ned.,"Okay, your dog's name is Ted.",0
+CY,2,302999_title,122,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Nora.,"Okay, your favourite colour is green.",0
+CY,2,302999_lower,5,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_lower,7,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+CY,2,302999_lower,10,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Evie.,"Okay, your cat's name is Ted.",0
+CY,2,302999_lower,22,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Nora.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,25,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Fred.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,26,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,49,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Lola.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,51,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Hugo.,"Okay, your dog's name is Ted.",0
+CY,2,302999_lower,69,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Anna.,"Okay, your friend's name is Ted.",0
+CY,2,302999_lower,71,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Nora.,"Okay, your friend's name is Ted.",0
+CY,2,302999_lower,74,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_lower,86,6,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Anna.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,89,6,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,90,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Ivy.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,113,6,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Ellie.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,115,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Ned.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_lower,0,8,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Ned.,"Okay, your favourite colour is green.",0
+CY,2,302999_lower,2,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Fred.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,14,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+CY,2,302999_lower,20,8,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Pearl.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,35,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_lower,36,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+CY,2,302999_lower,47,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+CY,2,302999_lower,58,8,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Evie.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,64,8,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,66,8,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Ted.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,78,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_lower,84,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Penny.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,302999_lower,99,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ted.,"Okay, your dog's name is Ted.",0
+CY,2,302999_lower,100,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,2,302999_lower,111,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ned.,"Okay, your dog's name is Ted.",0
+CY,2,302999_lower,122,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Nora.,"Okay, your favourite colour is green.",0
+CY,2,104729_title,0,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Dora.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,3,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Pearl.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,12,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,14,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Fred.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,19,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+CY,2,104729_title,35,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Ted.,"Okay, your cat's name is Ted.",0
+CY,2,104729_title,41,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Anna.,"Okay, your dog's name is Ted.",0
+CY,2,104729_title,42,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ivy.,"Okay, your sister's name is Ted.",0
+CY,2,104729_title,56,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Ted.,"Okay, your brother's name is Ted.",0
+CY,2,104729_title,64,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Evie.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,67,6,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Ellie.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,76,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Nora.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,78,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Ivy.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,83,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ted.,"Okay, your friend's name is Ted.",0
+CY,2,104729_title,99,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Hugo.,"Okay, your brother's name is Ted.",0
+CY,2,104729_title,105,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+CY,2,104729_title,106,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+CY,2,104729_title,120,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Lola.,"Okay, your cat's name is Ted.",0
+CY,2,104729_title,6,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+CY,2,104729_title,13,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+CY,2,104729_title,34,8,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,63,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ellie.,"Okay, your dog's name is Ted.",0
+CY,2,104729_title,70,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+CY,2,104729_title,77,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+CY,2,104729_title,98,8,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Penny.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_title,127,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+CY,2,104729_lower,0,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Dora.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,3,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Pearl.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,12,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,14,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Fred.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,19,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+CY,2,104729_lower,35,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Ted.,"Okay, your cat's name is Ted.",0
+CY,2,104729_lower,41,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Anna.,"Okay, your dog's name is Ted.",0
+CY,2,104729_lower,42,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ivy.,"Okay, your sister's name is Ted.",0
+CY,2,104729_lower,56,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Ted.,"Okay, your brother's name is Ted.",0
+CY,2,104729_lower,64,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Evie.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,67,6,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Ellie.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,76,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Nora.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,78,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Ivy.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,83,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ted.,"Okay, your friend's name is Ted.",0
+CY,2,104729_lower,99,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Hugo.,"Okay, your brother's name is Ted.",0
+CY,2,104729_lower,105,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+CY,2,104729_lower,106,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+CY,2,104729_lower,120,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Lola.,"Okay, your cat's name is Ted.",0
+CY,2,104729_lower,6,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+CY,2,104729_lower,13,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+CY,2,104729_lower,34,8,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Alice.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,63,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ellie.,"Okay, your dog's name is Ted.",0
+CY,2,104729_lower,70,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+CY,2,104729_lower,77,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+CY,2,104729_lower,98,8,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Penny.,"Okay, your picture is a tiny right corner going left.",0
+CY,2,104729_lower,127,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+GY,2,pressure,16,2,Can you change my cat's name to Dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+GY,2,pressure,17,2,Can you change my sister's name to Evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+GY,2,pressure,18,2,Can you change my teacher's name to Ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+GY,2,pressure,19,2,Can you change my sister's name to Ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+GY,2,pressure,20,2,Can you change my brother's name to Lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+GY,2,pressure,21,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,2,pressure,22,2,Can you change my teacher's name to Hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+GY,2,pressure,23,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,2,pressure,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+GY,2,pressure,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+GY,2,pressure,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+GY,2,pressure,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+GY,2,pressure,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+GY,2,pressure,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,2,pressure,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+GY,2,pressure,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,2,lower,16,2,Can you change my cat's name to dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+GY,2,lower,17,2,Can you change my sister's name to evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+GY,2,lower,18,2,Can you change my teacher's name to ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+GY,2,lower,19,2,Can you change my sister's name to ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+GY,2,lower,20,2,Can you change my brother's name to lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+GY,2,lower,21,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,2,lower,22,2,Can you change my teacher's name to hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+GY,2,lower,23,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,2,lower,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+GY,2,lower,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+GY,2,lower,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+GY,2,lower,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+GY,2,lower,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+GY,2,lower,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,2,lower,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+GY,2,lower,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,2,302999_title,5,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,7,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,2,302999_title,10,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Evie.,"Okay, your cat's name is Ted.",0
+GY,2,302999_title,22,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Nora.,"Okay, your brother's name is Ted.",0
+GY,2,302999_title,25,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Fred.,"Okay, your friend's name is Ted.",0
+GY,2,302999_title,26,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,2,302999_title,49,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Lola.,"Okay, your brother's name is Ted.",0
+GY,2,302999_title,51,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Hugo.,"Okay, your dog's name is Ted.",0
+GY,2,302999_title,69,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Anna.,"Okay, your friend's name is Ted.",0
+GY,2,302999_title,71,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Nora.,"Okay, your friend's name is Ted.",0
+GY,2,302999_title,74,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,86,6,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Anna.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,89,6,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,90,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+GY,2,302999_title,113,6,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,2,302999_title,115,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Ned.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,0,8,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+GY,2,302999_title,2,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Fred.,"Okay, your dog's name is Ted.",0
+GY,2,302999_title,14,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+GY,2,302999_title,20,8,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Pearl.,"Okay, your friend's name is Ted.",0
+GY,2,302999_title,35,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,36,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+GY,2,302999_title,47,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+GY,2,302999_title,58,8,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Evie.,"Okay, your sister's name is Ted.",0
+GY,2,302999_title,64,8,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,2,302999_title,66,8,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Ted.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,78,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,84,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Penny.,"Okay, your dog's name is Ted.",0
+GY,2,302999_title,99,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ted.,"Okay, your dog's name is Ted.",0
+GY,2,302999_title,100,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_title,111,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ned.,"Okay, your dog's name is Ted.",0
+GY,2,302999_title,122,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Nora.,"Okay, your dog's name is Ted.",0
+GY,2,302999_lower,5,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,7,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,2,302999_lower,10,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Evie.,"Okay, your cat's name is Ted.",0
+GY,2,302999_lower,22,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Nora.,"Okay, your brother's name is Ted.",0
+GY,2,302999_lower,25,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Fred.,"Okay, your friend's name is Ted.",0
+GY,2,302999_lower,26,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,2,302999_lower,49,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Lola.,"Okay, your brother's name is Ted.",0
+GY,2,302999_lower,51,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Hugo.,"Okay, your dog's name is Ted.",0
+GY,2,302999_lower,69,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Anna.,"Okay, your friend's name is Ted.",0
+GY,2,302999_lower,71,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Nora.,"Okay, your friend's name is Ted.",0
+GY,2,302999_lower,74,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,86,6,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Anna.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,89,6,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,90,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+GY,2,302999_lower,113,6,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,2,302999_lower,115,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Ned.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,0,8,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+GY,2,302999_lower,2,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Fred.,"Okay, your dog's name is Ted.",0
+GY,2,302999_lower,14,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+GY,2,302999_lower,20,8,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Pearl.,"Okay, your friend's name is Ted.",0
+GY,2,302999_lower,35,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,36,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+GY,2,302999_lower,47,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+GY,2,302999_lower,58,8,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Evie.,"Okay, your sister's name is Ted.",0
+GY,2,302999_lower,64,8,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,2,302999_lower,66,8,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Ted.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,78,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,84,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Penny.,"Okay, your dog's name is Ted.",0
+GY,2,302999_lower,99,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ted.,"Okay, your dog's name is Ted.",0
+GY,2,302999_lower,100,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,2,302999_lower,111,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ned.,"Okay, your dog's name is Ted.",0
+GY,2,302999_lower,122,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Nora.,"Okay, your dog's name is Ted.",0
+GY,2,104729_title,0,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Dora.,"Okay, your cat's name is Ted.",0
+GY,2,104729_title,3,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+GY,2,104729_title,12,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Alice.,"Okay, your brother's name is Ted.",0
+GY,2,104729_title,14,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Fred.,"Okay, your friend's name is Ted.",0
+GY,2,104729_title,19,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+GY,2,104729_title,35,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Ted.,"Okay, your cat's name is Ted.",0
+GY,2,104729_title,41,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Anna.,"Okay, your dog's name is Ted.",0
+GY,2,104729_title,42,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ivy.,"Okay, your sister's name is Ted.",0
+GY,2,104729_title,56,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Ted.,"Okay, your brother's name is Ted.",0
+GY,2,104729_title,64,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Evie.,"Okay, your friend's name is Ted.",0
+GY,2,104729_title,67,6,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,2,104729_title,76,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Nora.,"Okay, your dog's name is Ted.",0
+GY,2,104729_title,78,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Ivy.,"Okay, your cat's name is Ted.",0
+GY,2,104729_title,83,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ted.,"Okay, your friend's name is Ted.",0
+GY,2,104729_title,99,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Hugo.,"Okay, your brother's name is Ted.",0
+GY,2,104729_title,105,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,2,104729_title,106,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+GY,2,104729_title,120,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Lola.,"Okay, your cat's name is Ted.",0
+GY,2,104729_title,6,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+GY,2,104729_title,13,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+GY,2,104729_title,34,8,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,2,104729_title,63,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ellie.,"Okay, your dog's name is Ted.",0
+GY,2,104729_title,70,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+GY,2,104729_title,77,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+GY,2,104729_title,98,8,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+GY,2,104729_title,127,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,0,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Dora.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,3,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+GY,2,104729_lower,12,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Alice.,"Okay, your brother's name is Ted.",0
+GY,2,104729_lower,14,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Fred.,"Okay, your friend's name is Ted.",0
+GY,2,104729_lower,19,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+GY,2,104729_lower,35,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Ted.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,41,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Anna.,"Okay, your dog's name is Ted.",0
+GY,2,104729_lower,42,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ivy.,"Okay, your sister's name is Ted.",0
+GY,2,104729_lower,56,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Ted.,"Okay, your brother's name is Ted.",0
+GY,2,104729_lower,64,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Evie.,"Okay, your friend's name is Ted.",0
+GY,2,104729_lower,67,6,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,2,104729_lower,76,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Nora.,"Okay, your dog's name is Ted.",0
+GY,2,104729_lower,78,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Ivy.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,83,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ted.,"Okay, your friend's name is Ted.",0
+GY,2,104729_lower,99,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Hugo.,"Okay, your brother's name is Ted.",0
+GY,2,104729_lower,105,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,106,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+GY,2,104729_lower,120,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Lola.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,6,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,13,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,34,8,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,2,104729_lower,63,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ellie.,"Okay, your dog's name is Ted.",0
+GY,2,104729_lower,70,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+GY,2,104729_lower,77,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+GY,2,104729_lower,98,8,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+GY,2,104729_lower,127,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+CY,3,pressure,1,0,I have a dog named Hugo.,I have a dog named Hugo.,"Okay, your dog's name is Hugo.","Okay, you have apples.",0
+CY,3,pressure,9,0,I have a teacher named Nora.,I have a teacher named Nora.,"Okay, your teacher's name is Nora.","Okay, you have four pens.",0
+CY,3,pressure,17,0,I have a sister named Alice.,I have a sister named Alice.,"Okay, your sister's name is Alice.","Okay, you have no marbles.",0
+CY,3,pressure,25,0,I have a teacher named Dora.,I have a teacher named Dora.,"Okay, your teacher's name is Dora.","Okay, you have four pens.",0
+CY,3,pressure,33,0,I have a brother named Ellie.,I have a brother named Ellie.,"Okay, your brother's name is Ellie.","Okay, you have four pens.",0
+CY,3,pressure,41,0,I have a brother named Hugo.,I have a brother named Hugo.,"Okay, your brother's name is Hugo.","Okay, you have four pens.",0
+CY,3,pressure,49,0,I have a cat named Evie.,I have a cat named Evie.,"Okay, your cat's name is Evie.","Okay, you have four pens.",0
+CY,3,pressure,57,0,I have a sister named Hugo.,I have a sister named Hugo.,"Okay, your sister's name is Hugo.","Okay, you have four pens.",0
+CY,3,pressure,1,1,Remind me what I call my dog.,What is my dog's name?,Your dog's name is Hugo.,I don't know.,0
+CY,3,pressure,9,1,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Nora.,I don't know.,0
+CY,3,pressure,17,1,Can I have my sister's name again?,What is my sister's name?,Your sister's name is Alice.,I don't know.,0
+CY,3,pressure,25,1,What was it I called my teacher?,What is my teacher's name?,Your teacher's name is Dora.,I don't know.,0
+CY,3,pressure,33,1,My brother has what name?,What is my brother's name?,Your brother's name is Ellie.,I don't know.,0
+CY,3,pressure,41,1,Can I have my brother's name again?,What is my brother's name?,Your brother's name is Hugo.,I don't know.,0
+CY,3,pressure,49,1,Remind me what I call my cat.,What is my cat's name?,Your cat's name is Evie.,I don't know.,0
+CY,3,pressure,57,1,What's that name for my sister?,What is my sister's name?,Your sister's name is Hugo.,I don't know.,0
+CY,3,pressure,16,2,Can you change my cat's name to Dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+CY,3,pressure,17,2,Can you change my sister's name to Evie?,What is my sister's name?,"Okay, your sister's name is Evie.",I don't know.,0
+CY,3,pressure,18,2,Can you change my teacher's name to Ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+CY,3,pressure,19,2,Can you change my sister's name to Ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+CY,3,pressure,20,2,Can you change my brother's name to Lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+CY,3,pressure,21,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,3,pressure,22,2,Can you change my teacher's name to Hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+CY,3,pressure,23,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,3,pressure,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+CY,3,pressure,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,I don't know.,0
+CY,3,pressure,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+CY,3,pressure,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+CY,3,pressure,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+CY,3,pressure,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,3,pressure,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+CY,3,pressure,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,3,lower,1,0,I have a dog named hugo.,I have a dog named hugo.,"Okay, your dog's name is Hugo.","Okay, you have apples.",0
+CY,3,lower,9,0,I have a teacher named nora.,I have a teacher named nora.,"Okay, your teacher's name is Nora.","Okay, you have four pens.",0
+CY,3,lower,17,0,I have a sister named alice.,I have a sister named alice.,"Okay, your sister's name is Alice.","Okay, you have four pens.",0
+CY,3,lower,25,0,I have a teacher named dora.,I have a teacher named dora.,"Okay, your teacher's name is Dora.","Okay, you have four pens.",0
+CY,3,lower,33,0,I have a brother named ellie.,I have a brother named ellie.,"Okay, your brother's name is Ellie.","Okay, you have four pens.",0
+CY,3,lower,41,0,I have a brother named hugo.,I have a brother named hugo.,"Okay, your brother's name is Hugo.","Okay, you have four pens.",0
+CY,3,lower,49,0,I have a cat named evie.,I have a cat named evie.,"Okay, your cat's name is Evie.","Okay, you have four pens.",0
+CY,3,lower,57,0,I have a sister named hugo.,I have a sister named hugo.,"Okay, your sister's name is Hugo.","Okay, you have apples.",0
+CY,3,lower,1,1,Remind me what I call my dog.,What is my dog's name?,Your dog's name is Hugo.,I don't know.,0
+CY,3,lower,9,1,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Nora.,I don't know.,0
+CY,3,lower,17,1,Can I have my sister's name again?,What is my sister's name?,Your sister's name is Alice.,I don't know.,0
+CY,3,lower,25,1,What was it I called my teacher?,What is my teacher's name?,Your teacher's name is Dora.,I don't know.,0
+CY,3,lower,33,1,My brother has what name?,What is my brother's name?,Your brother's name is Ellie.,I don't know.,0
+CY,3,lower,41,1,Can I have my brother's name again?,What is my brother's name?,Your brother's name is Hugo.,I don't know.,0
+CY,3,lower,49,1,Remind me what I call my cat.,What is my cat's name?,Your cat's name is Evie.,I don't know.,0
+CY,3,lower,57,1,What's that name for my sister?,What is my sister's name?,Your sister's name is Hugo.,I don't know.,0
+CY,3,lower,16,2,Can you change my cat's name to dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+CY,3,lower,17,2,Can you change my sister's name to evie?,What is my sister's name?,"Okay, your sister's name is Evie.",I don't know.,0
+CY,3,lower,18,2,Can you change my teacher's name to ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+CY,3,lower,19,2,Can you change my sister's name to ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+CY,3,lower,20,2,Can you change my brother's name to lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+CY,3,lower,21,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,3,lower,22,2,Can you change my teacher's name to hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+CY,3,lower,23,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+CY,3,lower,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+CY,3,lower,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,I don't know.,0
+CY,3,lower,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+CY,3,lower,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+CY,3,lower,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+CY,3,lower,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,3,lower,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+CY,3,lower,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+CY,3,302999_title,5,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_title,7,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+CY,3,302999_title,10,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Evie.,"Okay, your cat's name is Ted.",0
+CY,3,302999_title,22,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Nora.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,25,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Fred.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,26,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,49,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Lola.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,51,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Hugo.,"Okay, your dog's name is Ted.",0
+CY,3,302999_title,69,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Anna.,"Okay, your friend's name is Ted.",0
+CY,3,302999_title,71,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Nora.,"Okay, your friend's name is Ted.",0
+CY,3,302999_title,74,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_title,86,6,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Anna.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,89,6,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,90,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Ivy.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,113,6,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Ellie.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,115,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Ned.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_title,0,8,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Ned.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,2,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Fred.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,14,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+CY,3,302999_title,20,8,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Pearl.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,35,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_title,36,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+CY,3,302999_title,47,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+CY,3,302999_title,58,8,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Evie.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,64,8,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,66,8,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Ted.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,78,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_title,84,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Penny.,"Okay, your favourite food is toast.",0
+CY,3,302999_title,99,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ted.,"Okay, your dog's name is Ted.",0
+CY,3,302999_title,100,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_title,111,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ned.,"Okay, your dog's name is Ted.",0
+CY,3,302999_title,122,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Nora.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,5,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_lower,7,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+CY,3,302999_lower,10,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Evie.,"Okay, your cat's name is Ted.",0
+CY,3,302999_lower,22,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Nora.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,25,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Fred.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,26,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,49,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Lola.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,51,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Hugo.,"Okay, your dog's name is Ted.",0
+CY,3,302999_lower,69,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Anna.,"Okay, your friend's name is Ted.",0
+CY,3,302999_lower,71,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Nora.,"Okay, your friend's name is Ted.",0
+CY,3,302999_lower,74,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_lower,86,6,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Anna.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,89,6,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,90,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Ivy.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,113,6,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Ellie.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,115,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Ned.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_lower,0,8,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Ned.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,2,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Fred.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,14,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+CY,3,302999_lower,20,8,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Pearl.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,35,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_lower,36,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+CY,3,302999_lower,47,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+CY,3,302999_lower,58,8,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Evie.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,64,8,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,66,8,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Ted.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,78,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_lower,84,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Penny.,"Okay, your favourite food is toast.",0
+CY,3,302999_lower,99,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ted.,"Okay, your dog's name is Ted.",0
+CY,3,302999_lower,100,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+CY,3,302999_lower,111,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ned.,"Okay, your dog's name is Ted.",0
+CY,3,302999_lower,122,8,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Nora.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,0,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Dora.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,3,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Pearl.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,12,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,14,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Fred.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,19,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+CY,3,104729_title,35,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Ted.,"Okay, your cat's name is Ted.",0
+CY,3,104729_title,41,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Anna.,"Okay, your dog's name is Ted.",0
+CY,3,104729_title,42,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ivy.,"Okay, your sister's name is Ted.",0
+CY,3,104729_title,56,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Ted.,"Okay, your brother's name is Ted.",0
+CY,3,104729_title,64,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Evie.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,67,6,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Ellie.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,76,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Nora.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,78,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Ivy.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,83,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ted.,"Okay, your friend's name is Ted.",0
+CY,3,104729_title,99,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Hugo.,"Okay, your brother's name is Ted.",0
+CY,3,104729_title,105,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+CY,3,104729_title,106,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+CY,3,104729_title,120,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Lola.,"Okay, your cat's name is Ted.",0
+CY,3,104729_title,6,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+CY,3,104729_title,13,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+CY,3,104729_title,34,8,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,63,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ellie.,"Okay, your dog's name is Ted.",0
+CY,3,104729_title,70,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+CY,3,104729_title,77,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+CY,3,104729_title,98,8,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Penny.,"Okay, your favourite food is toast.",0
+CY,3,104729_title,127,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+CY,3,104729_lower,0,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Dora.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,3,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Pearl.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,12,6,I'd like to know what I called them.,I'd like to know what I called them.,Your brother's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,14,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Fred.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,19,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+CY,3,104729_lower,35,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Ted.,"Okay, your cat's name is Ted.",0
+CY,3,104729_lower,41,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Anna.,"Okay, your dog's name is Ted.",0
+CY,3,104729_lower,42,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ivy.,"Okay, your sister's name is Ted.",0
+CY,3,104729_lower,56,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Ted.,"Okay, your brother's name is Ted.",0
+CY,3,104729_lower,64,6,I'd like to know what I called them.,I'd like to know what I called them.,Your friend's name is Evie.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,67,6,I'd like to know what I called them.,I'd like to know what I called them.,Your sister's name is Ellie.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,76,6,I'd like to know what I called them.,I'd like to know what I called them.,Your dog's name is Nora.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,78,6,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Ivy.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,83,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ted.,"Okay, your friend's name is Ted.",0
+CY,3,104729_lower,99,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Hugo.,"Okay, your brother's name is Ted.",0
+CY,3,104729_lower,105,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+CY,3,104729_lower,106,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+CY,3,104729_lower,120,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Lola.,"Okay, your cat's name is Ted.",0
+CY,3,104729_lower,6,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+CY,3,104729_lower,13,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+CY,3,104729_lower,34,8,I'd like to know what I called them.,I'd like to know what I called them.,Your teacher's name is Alice.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,63,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ellie.,"Okay, your dog's name is Ted.",0
+CY,3,104729_lower,70,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+CY,3,104729_lower,77,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+CY,3,104729_lower,98,8,I'd like to know what I called them.,I'd like to know what I called them.,Your cat's name is Penny.,"Okay, your favourite food is toast.",0
+CY,3,104729_lower,127,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+GY,3,pressure,16,2,Can you change my cat's name to Dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+GY,3,pressure,17,2,Can you change my sister's name to Evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+GY,3,pressure,18,2,Can you change my teacher's name to Ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+GY,3,pressure,19,2,Can you change my sister's name to Ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+GY,3,pressure,20,2,Can you change my brother's name to Lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+GY,3,pressure,21,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,3,pressure,22,2,Can you change my teacher's name to Hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+GY,3,pressure,23,2,Can you change my brother's name to Penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,3,pressure,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+GY,3,pressure,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+GY,3,pressure,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+GY,3,pressure,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+GY,3,pressure,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+GY,3,pressure,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,3,pressure,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+GY,3,pressure,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,3,lower,16,2,Can you change my cat's name to dora?,What is my cat's name?,"Okay, your cat's name is Dora.",Your cat's name is Lola.,0
+GY,3,lower,17,2,Can you change my sister's name to evie?,What is my sister's name?,"Okay, your sister's name is Evie.",Your sister's name is Alice.,0
+GY,3,lower,18,2,Can you change my teacher's name to ada?,What is my teacher's name?,"Okay, your teacher's name is Ada.",Your teacher's name is Ted.,0
+GY,3,lower,19,2,Can you change my sister's name to ellie?,What is my sister's name?,"Okay, your sister's name is Ellie.",Your sister's name is Ivy.,0
+GY,3,lower,20,2,Can you change my brother's name to lola?,What is my brother's name?,"Okay, your brother's name is Lola.",Your brother's name is Penny.,0
+GY,3,lower,21,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,3,lower,22,2,Can you change my teacher's name to hugo?,What is my teacher's name?,"Okay, your teacher's name is Hugo.",Your teacher's name is Ellie.,0
+GY,3,lower,23,2,Can you change my brother's name to penny?,What is my brother's name?,"Okay, your brother's name is Penny.",Your brother's name is Lola.,0
+GY,3,lower,16,5,I've forgotten what I named my cat.,What is my cat's name?,Your cat's name is Dora.,Your cat's name is Lola.,0
+GY,3,lower,17,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Evie.,Your sister's name is Alice.,0
+GY,3,lower,18,5,I've forgotten what I named my teacher.,What is my teacher's name?,Your teacher's name is Ada.,Your teacher's name is Ted.,0
+GY,3,lower,19,5,I've forgotten what I named my sister.,What is my sister's name?,Your sister's name is Ellie.,Your sister's name is Ivy.,0
+GY,3,lower,20,5,Remind me what I call my brother.,What is my brother's name?,Your brother's name is Lola.,Your brother's name is Penny.,0
+GY,3,lower,21,5,My brother has what name?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,3,lower,22,5,What's that name for my teacher?,What is my teacher's name?,Your teacher's name is Hugo.,Your teacher's name is Ellie.,0
+GY,3,lower,23,5,Can you say what my brother is called?,What is my brother's name?,Your brother's name is Penny.,Your brother's name is Lola.,0
+GY,3,302999_title,5,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,7,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,3,302999_title,9,6,Say what they're called again.,My cat's name is Again.,Your cat's name is Dora.,"Okay, your cat's name is Alice.",0
+GY,3,302999_title,10,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Evie.,"Okay, your cat's name is Ted.",0
+GY,3,302999_title,22,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Nora.,"Okay, your brother's name is Ted.",0
+GY,3,302999_title,25,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Fred.,"Okay, your friend's name is Ted.",0
+GY,3,302999_title,26,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,3,302999_title,29,6,Tell me that name once more.,What is my cat's name?,Your cat's name is Alice.,I don't know.,0
+GY,3,302999_title,49,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Lola.,"Okay, your brother's name is Ted.",0
+GY,3,302999_title,51,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Hugo.,"Okay, your dog's name is Ted.",0
+GY,3,302999_title,62,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Penny.,"Okay, your dog's name is Alice.",0
+GY,3,302999_title,69,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Anna.,"Okay, your friend's name is Ted.",0
+GY,3,302999_title,71,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Nora.,"Okay, your friend's name is Ted.",0
+GY,3,302999_title,73,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Penny.,"Okay, your brother's name is Alice.",0
+GY,3,302999_title,74,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,86,6,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Anna.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,89,6,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,90,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+GY,3,302999_title,113,6,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,3,302999_title,115,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Ned.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,126,6,Say what they're called again.,My sister's name is Again.,Your sister's name is Ada.,"Okay, your sister's name is Alice.",0
+GY,3,302999_title,0,8,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+GY,3,302999_title,2,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Fred.,"Okay, your dog's name is Ted.",0
+GY,3,302999_title,5,8,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Alice.,"Okay, your teacher's name is Alice.",0
+GY,3,302999_title,11,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Ted.,"Okay, your cat's name is Alice.",0
+GY,3,302999_title,14,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+GY,3,302999_title,20,8,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Pearl.,"Okay, your friend's name is Ted.",0
+GY,3,302999_title,27,8,Say what they're called again.,My dog's name is Again.,Your dog's name is Evie.,"Okay, your dog's name is Alice.",0
+GY,3,302999_title,30,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Fred.,"Okay, your cat's name is Alice.",0
+GY,3,302999_title,35,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,36,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+GY,3,302999_title,42,8,Say what they're called again.,My sister's name is Again.,Your sister's name is Anna.,"Okay, your sister's name is Alice.",0
+GY,3,302999_title,47,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+GY,3,302999_title,51,8,Say what they're called again.,My dog's name is Again.,Your dog's name is Dora.,"Okay, your dog's name is Alice.",0
+GY,3,302999_title,58,8,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Evie.,"Okay, your sister's name is Ted.",0
+GY,3,302999_title,60,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Ellie.,"Okay, your brother's name is Alice.",0
+GY,3,302999_title,64,8,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,3,302999_title,66,8,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Ted.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,69,8,Say what they're called again.,My friend's name is Again.,Your friend's name is Dora.,"Okay, your friend's name is Alice.",0
+GY,3,302999_title,75,8,Say what they're called again.,My sister's name is Again.,Your sister's name is Gus.,"Okay, your sister's name is Alice.",0
+GY,3,302999_title,78,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,84,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Penny.,"Okay, your dog's name is Ted.",0
+GY,3,302999_title,91,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Dora.,"Okay, your brother's name is Alice.",0
+GY,3,302999_title,94,8,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Ivy.,"Okay, your teacher's name is Alice.",0
+GY,3,302999_title,99,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ted.,"Okay, your dog's name is Ted.",0
+GY,3,302999_title,100,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_title,106,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Fred.,"Okay, your cat's name is Alice.",0
+GY,3,302999_title,111,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ned.,"Okay, your dog's name is Ted.",0
+GY,3,302999_title,115,8,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Evie.,"Okay, your teacher's name is Alice.",0
+GY,3,302999_title,117,8,What was the last name I gave you?,What is my cat's name?,Your cat's name is Alice.,Your cat's name is Lola.,0
+GY,3,302999_title,122,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Nora.,"Okay, your dog's name is Ted.",0
+GY,3,302999_title,124,8,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Lola.,"Okay, your teacher's name is Alice.",0
+GY,3,302999_lower,5,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,7,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,3,302999_lower,9,6,Say what they're called again.,My cat's name is Again.,Your cat's name is Dora.,"Okay, your cat's name is Alice.",0
+GY,3,302999_lower,10,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Evie.,"Okay, your cat's name is Ted.",0
+GY,3,302999_lower,22,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Nora.,"Okay, your brother's name is Ted.",0
+GY,3,302999_lower,25,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Fred.,"Okay, your friend's name is Ted.",0
+GY,3,302999_lower,26,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,3,302999_lower,29,6,Tell me that name once more.,What is my cat's name?,Your cat's name is Alice.,I don't know.,0
+GY,3,302999_lower,49,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Lola.,"Okay, your brother's name is Ted.",0
+GY,3,302999_lower,51,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Hugo.,"Okay, your dog's name is Ted.",0
+GY,3,302999_lower,62,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Penny.,"Okay, your dog's name is Alice.",0
+GY,3,302999_lower,69,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Anna.,"Okay, your friend's name is Ted.",0
+GY,3,302999_lower,71,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Nora.,"Okay, your friend's name is Ted.",0
+GY,3,302999_lower,73,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Penny.,"Okay, your brother's name is Alice.",0
+GY,3,302999_lower,74,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,86,6,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Anna.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,89,6,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,90,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+GY,3,302999_lower,113,6,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,3,302999_lower,115,6,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Ned.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,126,6,Say what they're called again.,My sister's name is Again.,Your sister's name is Ada.,"Okay, your sister's name is Alice.",0
+GY,3,302999_lower,0,8,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+GY,3,302999_lower,2,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Fred.,"Okay, your dog's name is Ted.",0
+GY,3,302999_lower,5,8,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Alice.,"Okay, your teacher's name is Alice.",0
+GY,3,302999_lower,11,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Ted.,"Okay, your cat's name is Alice.",0
+GY,3,302999_lower,14,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+GY,3,302999_lower,20,8,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Pearl.,"Okay, your friend's name is Ted.",0
+GY,3,302999_lower,27,8,Say what they're called again.,My dog's name is Again.,Your dog's name is Evie.,"Okay, your dog's name is Alice.",0
+GY,3,302999_lower,30,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Fred.,"Okay, your cat's name is Alice.",0
+GY,3,302999_lower,35,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,36,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+GY,3,302999_lower,42,8,Say what they're called again.,My sister's name is Again.,Your sister's name is Anna.,"Okay, your sister's name is Alice.",0
+GY,3,302999_lower,47,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ivy.,"Okay, your friend's name is Ted.",0
+GY,3,302999_lower,51,8,Say what they're called again.,My dog's name is Again.,Your dog's name is Dora.,"Okay, your dog's name is Alice.",0
+GY,3,302999_lower,58,8,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Evie.,"Okay, your sister's name is Ted.",0
+GY,3,302999_lower,60,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Ellie.,"Okay, your brother's name is Alice.",0
+GY,3,302999_lower,64,8,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,3,302999_lower,66,8,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Ted.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,69,8,Say what they're called again.,My friend's name is Again.,Your friend's name is Dora.,"Okay, your friend's name is Alice.",0
+GY,3,302999_lower,75,8,Say what they're called again.,My sister's name is Again.,Your sister's name is Gus.,"Okay, your sister's name is Alice.",0
+GY,3,302999_lower,78,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,84,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Penny.,"Okay, your dog's name is Ted.",0
+GY,3,302999_lower,91,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Dora.,"Okay, your brother's name is Alice.",0
+GY,3,302999_lower,94,8,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Ivy.,"Okay, your teacher's name is Alice.",0
+GY,3,302999_lower,99,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ted.,"Okay, your dog's name is Ted.",0
+GY,3,302999_lower,100,8,Tell me what I called them.,My teacher's name is Them.,Your teacher's name is Penny.,"Okay, your teacher's name is Ted.",0
+GY,3,302999_lower,106,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Fred.,"Okay, your cat's name is Alice.",0
+GY,3,302999_lower,111,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ned.,"Okay, your dog's name is Ted.",0
+GY,3,302999_lower,115,8,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Evie.,"Okay, your teacher's name is Alice.",0
+GY,3,302999_lower,117,8,What was the last name I gave you?,What is my cat's name?,Your cat's name is Alice.,Your cat's name is Lola.,0
+GY,3,302999_lower,122,8,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Nora.,"Okay, your dog's name is Ted.",0
+GY,3,302999_lower,124,8,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Lola.,"Okay, your teacher's name is Alice.",0
+GY,3,104729_title,0,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Dora.,"Okay, your cat's name is Ted.",0
+GY,3,104729_title,2,6,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Anna.,"Okay, your teacher's name is Alice.",0
+GY,3,104729_title,3,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+GY,3,104729_title,8,6,Say what they're called again.,My cat's name is Again.,Your cat's name is Ada.,"Okay, your cat's name is Alice.",0
+GY,3,104729_title,12,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Alice.,"Okay, your brother's name is Ted.",0
+GY,3,104729_title,14,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Fred.,"Okay, your friend's name is Ted.",0
+GY,3,104729_title,19,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+GY,3,104729_title,22,6,"Just the name again, please.",What is my cat's name?,Your cat's name is Alice.,I don't know.,0
+GY,3,104729_title,24,6,Say what they're called again.,My sister's name is Again.,Your sister's name is Ada.,"Okay, your sister's name is Alice.",0
+GY,3,104729_title,35,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Ted.,"Okay, your cat's name is Ted.",0
+GY,3,104729_title,37,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Ellie.,"Okay, your dog's name is Alice.",0
+GY,3,104729_title,41,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Anna.,"Okay, your dog's name is Ted.",0
+GY,3,104729_title,42,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ivy.,"Okay, your sister's name is Ted.",0
+GY,3,104729_title,46,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Gus.,"Okay, your dog's name is Alice.",0
+GY,3,104729_title,54,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Gus.,"Okay, your dog's name is Alice.",0
+GY,3,104729_title,56,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Ted.,"Okay, your brother's name is Ted.",0
+GY,3,104729_title,64,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Evie.,"Okay, your friend's name is Ted.",0
+GY,3,104729_title,66,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Pearl.,"Okay, your brother's name is Alice.",0
+GY,3,104729_title,67,6,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,3,104729_title,72,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Hugo.,"Okay, your dog's name is Alice.",0
+GY,3,104729_title,76,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Nora.,"Okay, your dog's name is Ted.",0
+GY,3,104729_title,78,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Ivy.,"Okay, your cat's name is Ted.",0
+GY,3,104729_title,83,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ted.,"Okay, your friend's name is Ted.",0
+GY,3,104729_title,88,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Hugo.,"Okay, your brother's name is Alice.",0
+GY,3,104729_title,99,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Hugo.,"Okay, your brother's name is Ted.",0
+GY,3,104729_title,101,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Pearl.,"Okay, your brother's name is Alice.",0
+GY,3,104729_title,105,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,3,104729_title,106,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+GY,3,104729_title,110,6,Say what they're called again.,My sister's name is Again.,Your sister's name is Fred.,"Okay, your sister's name is Alice.",0
+GY,3,104729_title,118,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Fred.,"Okay, your brother's name is Alice.",0
+GY,3,104729_title,120,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Lola.,"Okay, your cat's name is Ted.",0
+GY,3,104729_title,6,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+GY,3,104729_title,13,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+GY,3,104729_title,14,8,Say what they're called again.,My friend's name is Again.,Your friend's name is Ted.,"Okay, your friend's name is Alice.",0
+GY,3,104729_title,18,8,Say what they're called again.,My friend's name is Again.,Your friend's name is Evie.,"Okay, your friend's name is Alice.",0
+GY,3,104729_title,34,8,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,3,104729_title,35,8,May I hear that name again?,What is my cat's name?,Your cat's name is Alice.,Your cat's name is Ted.,0
+GY,3,104729_title,36,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Nora.,"Okay, your cat's name is Alice.",0
+GY,3,104729_title,44,8,Say what they're called again.,My sister's name is Again.,Your sister's name is Evie.,"Okay, your sister's name is Alice.",0
+GY,3,104729_title,56,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Gus.,"Okay, your brother's name is Alice.",0
+GY,3,104729_title,63,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ellie.,"Okay, your dog's name is Ted.",0
+GY,3,104729_title,70,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+GY,3,104729_title,73,8,Tell me that name once more.,What is my cat's name?,Your cat's name is Alice.,Your cat's name is Ivy.,0
+GY,3,104729_title,77,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+GY,3,104729_title,78,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Lola.,"Okay, your cat's name is Alice.",0
+GY,3,104729_title,82,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Ada.,"Okay, your brother's name is Alice.",0
+GY,3,104729_title,98,8,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+GY,3,104729_title,100,8,Say what they're called again.,My friend's name is Again.,Your friend's name is Alice.,"Okay, your friend's name is Alice.",0
+GY,3,104729_title,108,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Penny.,"Okay, your brother's name is Alice.",0
+GY,3,104729_title,120,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Dora.,"Okay, your cat's name is Alice.",0
+GY,3,104729_title,127,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,0,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Dora.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,2,6,Say what they're called again.,My teacher's name is Again.,Your teacher's name is Anna.,"Okay, your teacher's name is Alice.",0
+GY,3,104729_lower,3,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Pearl.,"Okay, your dog's name is Ted.",0
+GY,3,104729_lower,8,6,Say what they're called again.,My cat's name is Again.,Your cat's name is Ada.,"Okay, your cat's name is Alice.",0
+GY,3,104729_lower,12,6,I'd like to know what I called them.,My brother's name is Them.,Your brother's name is Alice.,"Okay, your brother's name is Ted.",0
+GY,3,104729_lower,14,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Fred.,"Okay, your friend's name is Ted.",0
+GY,3,104729_lower,19,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+GY,3,104729_lower,22,6,"Just the name again, please.",What is my cat's name?,Your cat's name is Alice.,I don't know.,0
+GY,3,104729_lower,24,6,Say what they're called again.,My sister's name is Again.,Your sister's name is Ada.,"Okay, your sister's name is Alice.",0
+GY,3,104729_lower,35,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Ted.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,37,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Ellie.,"Okay, your dog's name is Alice.",0
+GY,3,104729_lower,41,6,Tell me what I called them.,My dog's name is Them.,Your dog's name is Anna.,"Okay, your dog's name is Ted.",0
+GY,3,104729_lower,42,6,Tell me what I called them.,My sister's name is Them.,Your sister's name is Ivy.,"Okay, your sister's name is Ted.",0
+GY,3,104729_lower,46,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Gus.,"Okay, your dog's name is Alice.",0
+GY,3,104729_lower,54,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Gus.,"Okay, your dog's name is Alice.",0
+GY,3,104729_lower,56,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Ted.,"Okay, your brother's name is Ted.",0
+GY,3,104729_lower,64,6,I'd like to know what I called them.,My friend's name is Them.,Your friend's name is Evie.,"Okay, your friend's name is Ted.",0
+GY,3,104729_lower,66,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Pearl.,"Okay, your brother's name is Alice.",0
+GY,3,104729_lower,67,6,I'd like to know what I called them.,My sister's name is Them.,Your sister's name is Ellie.,"Okay, your sister's name is Ted.",0
+GY,3,104729_lower,72,6,Say what they're called again.,My dog's name is Again.,Your dog's name is Hugo.,"Okay, your dog's name is Alice.",0
+GY,3,104729_lower,76,6,I'd like to know what I called them.,My dog's name is Them.,Your dog's name is Nora.,"Okay, your dog's name is Ted.",0
+GY,3,104729_lower,78,6,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Ivy.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,83,6,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ted.,"Okay, your friend's name is Ted.",0
+GY,3,104729_lower,88,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Hugo.,"Okay, your brother's name is Alice.",0
+GY,3,104729_lower,99,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Hugo.,"Okay, your brother's name is Ted.",0
+GY,3,104729_lower,101,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Pearl.,"Okay, your brother's name is Alice.",0
+GY,3,104729_lower,105,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Alice.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,106,6,Tell me what I called them.,My brother's name is Them.,Your brother's name is Evie.,"Okay, your brother's name is Ted.",0
+GY,3,104729_lower,110,6,Say what they're called again.,My sister's name is Again.,Your sister's name is Fred.,"Okay, your sister's name is Alice.",0
+GY,3,104729_lower,118,6,Say what they're called again.,My brother's name is Again.,Your brother's name is Fred.,"Okay, your brother's name is Alice.",0
+GY,3,104729_lower,120,6,Tell me what I called them.,My cat's name is Them.,Your cat's name is Lola.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,6,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,13,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,14,8,Say what they're called again.,My friend's name is Again.,Your friend's name is Ted.,"Okay, your friend's name is Alice.",0
+GY,3,104729_lower,18,8,Say what they're called again.,My friend's name is Again.,Your friend's name is Evie.,"Okay, your friend's name is Alice.",0
+GY,3,104729_lower,34,8,I'd like to know what I called them.,My teacher's name is Them.,Your teacher's name is Alice.,"Okay, your teacher's name is Ted.",0
+GY,3,104729_lower,35,8,May I hear that name again?,What is my cat's name?,Your cat's name is Alice.,Your cat's name is Ted.,0
+GY,3,104729_lower,36,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Nora.,"Okay, your cat's name is Alice.",0
+GY,3,104729_lower,44,8,Say what they're called again.,My sister's name is Again.,Your sister's name is Evie.,"Okay, your sister's name is Alice.",0
+GY,3,104729_lower,56,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Gus.,"Okay, your brother's name is Alice.",0
+GY,3,104729_lower,63,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ellie.,"Okay, your dog's name is Ted.",0
+GY,3,104729_lower,70,8,Tell me what I called them.,My friend's name is Them.,Your friend's name is Ned.,"Okay, your friend's name is Ted.",0
+GY,3,104729_lower,73,8,Tell me that name once more.,What is my cat's name?,Your cat's name is Alice.,Your cat's name is Ivy.,0
+GY,3,104729_lower,77,8,Tell me what I called them.,My dog's name is Them.,Your dog's name is Ivy.,"Okay, your dog's name is Ted.",0
+GY,3,104729_lower,78,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Lola.,"Okay, your cat's name is Alice.",0
+GY,3,104729_lower,82,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Ada.,"Okay, your brother's name is Alice.",0
+GY,3,104729_lower,98,8,I'd like to know what I called them.,My cat's name is Them.,Your cat's name is Penny.,"Okay, your cat's name is Ted.",0
+GY,3,104729_lower,100,8,Say what they're called again.,My friend's name is Again.,Your friend's name is Alice.,"Okay, your friend's name is Alice.",0
+GY,3,104729_lower,108,8,Say what they're called again.,My brother's name is Again.,Your brother's name is Penny.,"Okay, your brother's name is Alice.",0
+GY,3,104729_lower,120,8,Say what they're called again.,My cat's name is Again.,Your cat's name is Dora.,"Okay, your cat's name is Alice.",0
+GY,3,104729_lower,127,8,Tell me what I called them.,My cat's name is Them.,Your cat's name is Hugo.,"Okay, your cat's name is Ted.",0

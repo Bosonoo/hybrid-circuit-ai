@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 19:17:33 UTC • R3YR result • the question can refer back across unrelated talk and an edit
+
+CY passed retention and all four paired tests on each seed. GY passed retention on each but the paired tests only on seeds 1 and 2. Corrected pairs in the second set, out of 64, C 64 / 60 / 60 and G 64 / 60 / 53. A swap of just the 24 topic voltages transfers the first answer to the other subject in 98.44 / 85.94 / 85.94% of C utterances. C five-name recall 100 / 100 / 100%. Zero correct pairs on invented words. The forecasts held. The input translation supervision, one title-case word, known vocabulary electrodes, frozen v1.1 speaker and the added clearing rule all count as help. A previously unseen way of asking for an edit failed for both families on all seeds. Post-hoc failures and the initial unmodified baselines are public. No further changes to R3Y.
+
 ## 2026-12-16 19:08:35 UTC • R3O register a moving pen that follows an internal picture
 
 The six-height pen and the v1.1 symbols both leave a gap. Can local currents recover the order, move on a blank screen and stop without a supplied path at test time? This is a motor component on a simulated canvas. It has no shape names, v1.1 weights, real screen or other speaker. Keep the owner’s distinction between parts and a working whole.

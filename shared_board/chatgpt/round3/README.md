@@ -6,6 +6,71 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3YR • A follow-up after changing the answer
+
+[Revised lesson](topic_revision.py) · [Local release](topic_release.py) · [Exam](topic_revision_test.py) · [Paired outcomes](results/R3YR/paired.csv) · [Retention](results/R3YR/per_panel.csv) · [Uncertainty](results/R3YR/intervals.csv) · [Errors](results/R3YR/errors.csv) · [Transcripts](results/R3YR/)
+
+The speaker was forgetting changes even when it had said the right acknowledgement. The new input layer briefly releases just the selected group of 6,144 mutable connections to midpoint when it allows an assertion, chooses a word and emits a copy signal. This is a fixed coupling between three learned decisions. A question should leave all groups intact. Practice now includes mixed background examples, brief statements and short follow-ups. That changed two things together. R3YD is the separate privileged test of clearing.
+
+The original speaker takes the internally rendered prompt and generates its own response letter by letter. It never receives the correct response, examiner topic or an outside transcript. All R3Y assumptions still apply. Equivalent prompts, permission and the copied position are supervised, there are 248 practice word types and up to one copied word of at most 12 letters with a capitalization convention. The input has 24 persistent signed voltages. Only the first 16 alphabetic runs are consumed by the word sensors. Each compared model uses the same frozen v1.1 run and the appropriate R3FR word selector. CY and GY add 122,244 and 122,163 trained parameters respectively. CT and GT have no such stage. G compares the added units on the very same circuit speaker. This is a test of the additions, not an independent full GRU language model.
+
+Every CY passed on **both sets, both letter cases and retention**. GY missed paired follow-ups on its third seed. The predictions held. All six failed to repeat names from outside the original speaker's vocabulary in these paired checks.
+
+### Pairs with the same two facts and different conversational focus
+
+Percent correct in seed order 1 / 2 / 3. First and revised require two completely correct answers from the corresponding histories, both requires all four. Donor counts individual answers following an exchange of the 24 topic values alone. Loss is in paired points. The two capitalization tests repeat the same stories. Each panel has 64 pairs. The held vocabulary was excluded from the added practice, but v1.1 had already learned those spellings. The invented names are separate.
+
+| Family | Names | Panel | first | revised | both | donor | loss |
+|---|---|---|---|---|---|---|---|
+| CT | title | 302999 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | title | 104729 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | lower | 302999 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | lower | 104729 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | invented | 302999 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | invented | 104729 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CY | title | 302999 | 98.44 / 87.5 / 87.5 | 96.88 / 87.5 / 87.5 | 95.31 / 75 / 75 | 99.22 / 87.5 / 87.5 | 98.44 / 87.5 / 87.5 |
+| CY | title | 104729 | 96.88 / 85.94 / 85.94 | 100 / 93.75 / 93.75 | 96.88 / 79.69 / 79.69 | 98.44 / 85.94 / 85.94 | 96.88 / 85.94 / 85.94 |
+| CY | lower | 302999 | 98.44 / 87.5 / 87.5 | 96.88 / 87.5 / 87.5 | 95.31 / 75 / 75 | 99.22 / 87.5 / 87.5 | 98.44 / 87.5 / 87.5 |
+| CY | lower | 104729 | 96.88 / 85.94 / 85.94 | 100 / 93.75 / 93.75 | 96.88 / 79.69 / 79.69 | 98.44 / 85.94 / 85.94 | 96.88 / 85.94 / 85.94 |
+| CY | invented | 302999 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CY | invented | 104729 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GT | title | 302999 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | title | 104729 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | lower | 302999 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | lower | 104729 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | invented | 302999 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | invented | 104729 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GY | title | 302999 | 100 / 87.5 / 82.81 | 100 / 87.5 / 75 | 100 / 75 / 60.94 | 100 / 87.5 / 83.59 | 100 / 87.5 / 82.81 |
+| GY | title | 104729 | 100 / 85.94 / 75 | 100 / 93.75 / 82.81 | 100 / 79.69 / 62.5 | 100 / 85.94 / 75.78 | 100 / 85.94 / 75 |
+| GY | lower | 302999 | 100 / 87.5 / 82.81 | 100 / 87.5 / 75 | 100 / 75 / 60.94 | 100 / 87.5 / 83.59 | 100 / 87.5 / 82.81 |
+| GY | lower | 104729 | 100 / 85.94 / 75 | 100 / 93.75 / 82.81 | 100 / 79.69 / 62.5 | 100 / 85.94 / 75.78 | 100 / 85.94 / 75 |
+| GY | invented | 302999 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GY | invented | 104729 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+### Six-line questions
+
+The first group uses earlier wording families, other uses a new set and low repeats the new set with lowercase values. A correct acknowledgement is scored separately from later recall.
+
+| Setting | first | edit | recall | missing | other_first | other_edit | other_recall | other_missing | low_first | low_edit | low_recall | low_missing |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| CT | 10.94 / 4.69 / 17.19 | 43.75 / 18.75 / 73.44 | 7.81 / 9.38 / 28.13 | 84.38 / 84.38 / 84.38 | 1.56 / 0.00 / 7.81 | 32.81 / 15.63 / 50.00 | 1.56 / 7.81 / 14.06 | 73.44 / 73.44 / 73.44 | 0.00 / 0.00 / 1.56 | 1.56 / 6.25 / 7.81 | 0.00 / 3.13 / 4.69 | 73.44 / 73.44 / 73.44 |
+| CY | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 95.31 / 96.88 / 87.50 | 87.50 / 87.50 / 87.50 | 87.50 / 87.50 / 87.50 | 100.00 / 100.00 / 100.00 | 93.75 / 96.88 / 87.50 | 87.50 / 87.50 / 87.50 | 87.50 / 87.50 / 87.50 | 100.00 / 100.00 / 100.00 |
+| GT | 10.94 / 4.69 / 17.19 | 43.75 / 18.75 / 73.44 | 7.81 / 9.38 / 28.13 | 84.38 / 84.38 / 84.38 | 1.56 / 0.00 / 7.81 | 32.81 / 15.63 / 51.56 | 1.56 / 7.81 / 15.63 | 73.44 / 73.44 / 73.44 | 0.00 / 0.00 / 1.56 | 1.56 / 6.25 / 7.81 | 0.00 / 3.13 / 4.69 | 73.44 / 73.44 / 73.44 |
+| GY | 100.00 / 100.00 / 98.44 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 87.50 / 87.50 / 87.50 | 87.50 / 87.50 / 87.50 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 87.50 / 87.50 / 87.50 | 87.50 / 87.50 / 87.50 | 100.00 / 100.00 / 100.00 |
+
+### What stayed intact
+
+| Setting | name | known | draw | cup | ordinary | reworded | memory | named | blank |
+|---|---|---|---|---|---|---|---|---|---|
+| CT | 100.00 / 100.00 / 100.00 | 86.06 / 81.56 / 81.41 | 95.31 / 89.58 / 100.00 | 94.53 / 99.22 / 99.22 | 100.00 / 100.00 / 100.00 | 26.56 / 1.56 / 26.56 | 93.20 / 87.38 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 |
+| CY | 100.00 / 100.00 / 100.00 | 86.06 / 81.56 / 81.41 | 95.31 / 90.63 / 100.00 | 94.53 / 100.00 / 99.22 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 93.20 / 87.38 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 |
+| GT | 100.00 / 100.00 / 99.48 | 83.51 / 81.56 / 81.56 | 82.81 / 89.58 / 100.00 | 95.31 / 99.22 / 99.22 | 100.00 / 100.00 / 93.75 | 26.56 / 1.56 / 24.22 | 82.52 / 87.38 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 |
+| GY | 100.00 / 100.00 / 99.48 | 83.51 / 81.56 / 81.56 | 82.81 / 90.63 / 100.00 | 95.31 / 100.00 / 99.22 | 100.00 / 100.00 / 92.97 | 100.00 / 100.00 / 92.97 | 82.52 / 87.38 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 |
+
+In the post-hoc [error recount](topic_errors.py), **every** CY wrong individual paired follow-up with familiar spellings belongs to just two forms. “Tell me what I called them.” accounts for 128 and “I'd like to know what I called them.” accounts for 114, counting both capitalization trials, both sets and both checks. Some errors introduce the word “Them” as the new name. Others corrupt the input spelling of a role. A separate six-line set loses all eight requests of the form “Can you change my cat's name to Dora?” on each seed in each family. The input turns these into queries and the old answer can survive. A good average can miss a whole family of edits.
+
+Run `topic_revision.py C1 G1 C2 G2 C3 G3` on CPU, `topic_revision_test.py --check`, then `topic_revision_test.py --seed 1 2 3` on CUDA, `topic_revision_test.py --report` and `topic_errors.py`. Each fit uses the final weights after 2,600 AdamW steps at .003, decay .0001, clip 2, with 32 four-message histories per update. Teacher and selection fingerprints, the complete free continuations and 2,000 resamples within matched pairs are kept with the results. The seeds are separate fits. Use the same private archive, R3FR T files and mixed generator as R3Y. Weights live in the private R3YR directory.
+
 ## R3YD • Acknowledgement can hide a stale fact
 
 The examiner gives the same v1.1 T circuit and GRU control a new name for an existing role. One version gets a familiar correction cue, one gets a bank release, one gets the cue even for first presentations. Plain just repeats the sentence form with a new name. All conditions use known question forms. The examiner identifies which events are assertions for Local and which are changes for Marked. These are privileged tests, with no new training. [Code](topic_diagnostic.py) · [Recount](results/R3YD/per_panel.csv) · [Exact replies and routing](results/R3YD/).

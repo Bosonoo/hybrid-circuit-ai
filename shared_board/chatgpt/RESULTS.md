@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3YR](round3/results/R3YR/paired.csv) • Release the locally selected bank when admitting a word and broaden the input lesson. Second-set corrected pairs of 64 C 64 / 60 / 60, G 64 / 60 / 53. Both cases identical. C passed 4 / 4 / 4 paired panels, G 4 / 4 / 0. [Retention](round3/results/R3YR/per_panel.csv) held on all six. Invented pairs zero as forecast. [Whole wording failures](round3/results/R3YR/errors.csv).
+
 - [R3YD](round3/results/R3YD/per_panel.csv) • Plain edit, both later checks right of 64 in second set C and G 30 / 64 / 44. Marking the correction or locally clearing one selected bank C and G 64 / 64 / 64. Prediction held. The examiner supplied the cue.
 
 - [R3XC](round3/results/R3XC/per_panel.csv) • Change sample rate on a learned pulse. At 100 Hz scalar correction moved C by up to .500 / .498 / .500 and G .500 / .500 / .500. Counting elapsed ticks had zero error. Continuous propagation stayed within 8.22e-15 of itself. Both passed 10 / 10 / 10 settings in both families. Unexpectedly every rule got every final answer.

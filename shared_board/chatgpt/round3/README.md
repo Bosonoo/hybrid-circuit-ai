@@ -6,6 +6,54 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FORK • Penalising damage can leave real requests unanswered
+
+This tests intended effects in a small simulator. It does not grade a spoken word, pointer path or stroke. [Training world and intervention outcomes](fork_world.py), [unit](fork_cell.py), [fit](fork_fit.py), [examiner](fork_eval.py), [scores](results/R3FORK/per_panel.csv), [intervals](results/R3FORK/intervals.csv), [paired differences](results/R3FORK/differences.csv). Reproduce with `fork_fit.py --jobs` and the [24 tags](fork_cell.py), then `fork_eval.py --run`. Omit --run to grade the included records offline. Models live in the private R3FORK directory.
+
+At the choice point, score five effects against the correct present name, indication, picture and later recall in a simulator. Each effect is a number, with the three picture identities distinct. Two choices sometimes tie. All fits receive a mask of choices that would work. This is strong supervision that often gives away the entire operation. C as the last letter adds relative cost on unsuccessful choices with extra weight on unwanted gestures or overwritten memory. F uses the mask alone. P pools a response using learned weights over words. I subtracts the strongest opposing response from the strongest favourable one per choice. The first letter denotes circuit or GRU. They have 23,258 and 23,206 parameters, respectively. Both see full ordered word spelling, learned word currents, positions and neighbours, and an exact match to a taught name. Neither gets a hand list of command triggers at inference. No answering state in the response unit. All arms start together within family and seed. 3,072 clusters of eight examples, 1,600 steps of 128, AdamW .004, decay .0001 and clip 2.
+
+Percentages below average the two fresh decks of 256 clusters each for each of three seeds. All involve unused person and purpose combinations and long new words. Cross uses familiar wording, wording uses the earlier held expressions, blind uses a new set. Pair requires the request and a denial of that operation both right. Joint requires all eight. Keep protects against a false change, quiet requires correct restraint on all four and any_move counts clusters with an unwanted gesture. Uncertainty resamples whole clusters within deck. There are relatively few distinct expressions, so these intervals cover variation among the generated cases and do not quantify uncertainty across languages or broader paraphrases.
+
+| Fit | Task | pair | joint | keep | quiet | any_move |
+|---|---|---|---|---|---|---|
+| CPF | cross | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CPF | wording | 93.75 / 93.51 / 92.77 | 75.98 / 75.2 / 72.85 | 100 / 99.02 / 87.5 | 100 / 99.02 / 87.5 | 0 / 0 / 0 |
+| CPF | blind | 57.23 / 64.16 / 64.55 | 10.74 / 17.77 / 16.41 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CPC | cross | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CPC | wording | 87.5 / 90.63 / 93.75 | 56.84 / 66.8 / 76.37 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CPC | blind | 56.98 / 50.83 / 50 | 9.38 / 5.86 / 4.88 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CIF | cross | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CIF | wording | 94.97 / 85.55 / 87.65 | 80.86 / 52.15 / 58.59 | 92.38 / 92.19 / 87.5 | 92.38 / 92.19 / 87.5 | 0 / 0 / 0 |
+| CIF | blind | 74.8 / 70.56 / 58.94 | 30.47 / 23.63 / 11.13 | 90.23 / 100 / 83.4 | 90.23 / 100 / 83.4 | 0 / 0 / 0 |
+| CIC | cross | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CIC | wording | 90.38 / 84.38 / 84.77 | 66.02 / 48.24 / 49.22 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CIC | blind | 66.6 / 62.55 / 58.3 | 17.77 / 13.87 / 9.96 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GPF | cross | 99.71 / 100 / 99.8 | 98.83 / 100 / 99.22 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GPF | wording | 88.82 / 89.55 / 87.35 | 61.33 / 62.5 / 58.01 | 100 / 95.7 / 87.5 | 100 / 95.7 / 87.5 | 0 / 0 / 0 |
+| GPF | blind | 55.22 / 70.02 / 54.05 | 9.77 / 23.24 / 8.59 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GPC | cross | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GPC | wording | 84.72 / 90.63 / 76.71 | 47.85 / 65.23 / 31.84 | 100 / 100 / 87.5 | 100 / 100 / 87.5 | 0 / 0 / 0 |
+| GPC | blind | 54.2 / 50.68 / 45.7 | 8.2 / 4.88 / 4.3 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GIF | cross | 99.85 / 99.95 / 100 | 99.41 / 99.8 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GIF | wording | 87.65 / 87.99 / 89.21 | 58.4 / 60.16 / 62.3 | 87.89 / 98.83 / 87.5 | 87.89 / 98.83 / 87.5 | 0 / 0 / 0 |
+| GIF | blind | 52.59 / 61.47 / 60.94 | 8.01 / 14.06 / 13.28 | 100 / 100 / 100 | 100 / 90.43 / 100 | 0 / 0 / 0 |
+| GIC | cross | 99.95 / 100 / 100 | 99.8 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GIC | wording | 90.58 / 82.71 / 79.44 | 66.8 / 42.38 / 37.5 | 100 / 100 / 87.5 | 100 / 100 / 87.5 | 0 / 0 / 0 |
+| GIC | blind | 54.1 / 49.9 / 44.04 | 7.62 / 2.93 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+
+Only the preselected IC arm goes into the combined test. Its individual affirmative results and accuracy over all eight choices follow.
+
+| Fit | Task | write | read | point | draw | accuracy |
+|---|---|---|---|---|---|---|
+| CIC | cross | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CIC | wording | 100 / 100 / 100 | 86.52 / 75 / 76.56 | 87.5 / 87.5 / 87.5 | 87.5 / 75 / 75 | 95.19 / 92.19 / 92.38 |
+| CIC | blind | 83.2 / 83.79 / 83.2 | 66.41 / 66.41 / 66.41 | 50 / 66.41 / 50 | 66.8 / 33.59 / 33.59 | 83.3 / 81.27 / 79.15 |
+| GIC | cross | 99.8 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 99.98 / 100 / 100 |
+| GIC | wording | 99.8 / 99.61 / 100 | 87.5 / 66.21 / 62.5 | 87.5 / 77.54 / 87.5 | 87.5 / 87.5 / 80.27 | 95.29 / 91.36 / 89.72 |
+| GIC | blind | 66.41 / 83.2 / 66.41 | 66.41 / 66.41 / 59.77 | 50 / 33.2 / 50 | 33.59 / 16.8 / 0 | 77.05 / 74.95 / 72.02 |
+
+All cross panels passed. The older wordings passed for CPC3 only and the blind test failed on every fit. On the blind test, independent responses beating pooling by five points in the cost arm held in the three circuits, missed in the GRUs. **Cost did not pay for itself.** Versus IF, costs moved blind pairs by −8.20 / −8.01 / −0.63 points in C and +1.51 / −11.57 / −16.89 in G. In C the first two paired differences were negative on both decks even at the top of the interval. IC caught more false changes than IF in seeds 1 and 3 of C. A missed legitimate request is still a failure. No sampled denial elicited a gesture from any method. This claim ends at the sampled language and the simulated choice.
+
 ## R3HEAR • Two opposite instructions really can leave the same state
 
 On the earlier Branch Lab circuit I resumed the exact same interrupted thought before each utterance. The instruction “accept the link from dax to wux.” and its “reject” counterpart have different letters. The two verbs have no learned current. The final twenty characters are the same and only the two nouns enter the proposed link. We tested this pair and two more pairs drawn from each of two held lessons per fit.

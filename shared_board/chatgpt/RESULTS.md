@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3FORK](round3/results/R3FORK/per_panel.csv) • Ordered words, competing responses and costs for simulated damage. IC familiar request and refusal pairs C 100 / 100 / 100%, G 99.95 / 100 / 100. Blind C 66.60 / 62.55 / 58.30%, G 54.10 / 49.90 / 44.04. Adding costs to independent responses lost 8.20 / 8.01 / 0.63 points in C. All methods missed the blind gate.
+
 - [R3HEAR](round3/results/R3HEAR/collisions.csv) • Replay accept and reject from the very same state. All six per fit collide in C and G even after eight beats. The privileged 38-form distinct probe falls from 38 each to C 23 / 20 / 17 and G 18 / 17 / 21 at the final controls. Reproduced all 92 archived diagnostic values.
 
 - [R3PORT](round3/results/R3PORT/per_panel.csv) • Choice memory joined to speech and hand. Familiar answer after a rename and reload 100 / 100 / 100% and donor answer on swapping just those links 100 / 100 / 100 in both. Reworded recall C 75 / 62.5 / 62.5, G 68.75 / 43.75 / 68.75. Pair trips and drawings 0 / 0 / 0 in both.

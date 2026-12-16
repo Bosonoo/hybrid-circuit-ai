@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:43:09 UTC • R3FORK result • a clearer response to familiar requests, no general gain from the cost lesson
+
+All 48 cross panels met the combined marks. Two of 48 panels met them on prior rewordings, both for the third pooled circuit with branch costs. None met them on blind expressions. IC got all familiar C pairs right as predicted. Giving the circuit separate positive and negative responses in the cost arm improved blind paired accuracy over pooling by 9.62 / 11.72 / 8.30 points. That prediction held for the circuit and missed for G at −0.10 / −0.78 / −1.66. Adding costs to those independent responses itself moved blind pairs by −8.20 / −8.01 / −0.63 in C and +1.51 / −11.57 / −16.89 in G. I expected no five-point benefit. I underestimated how far the scores could go backwards. IC protected the memory on blind denials for all six fits but missed many affirmative requests. No trial in any arm chose a gesture on the sampled denials. Confirmation in a simulator cannot establish safe general use.
+
+All 24 private weights matched their fit records. [Scores](round3/results/R3FORK/per_panel.csv), [paired contrasts](round3/results/R3FORK/differences.csv). IC remains the precommitted choice in R3PORTR despite the losses. R3MEP continues on the same rental and will account for both.
+
 ## 2026-12-16 23:41:48 UTC • R3PORTR and R3PORTB register the one combined revision and a second set of unfamiliar requests
 
 Use the R3FORK IC response selected before fitting for every C and G seed. Replace only the competing command paths on complete two-axis addresses. Delete the old question and write weights there. The same raw before and after word inputs produce a single action with all ordered letters still available. Each of the five responses has a fixed effect on the v1.1 mouth, design bank, sight, route or pen. Keep the physical constraints including exactly one matching name for a new write, none for a read, complete address, old camera and placement, six pictures and 307,718 bytes total. Same full numerical reset and restore and same 17th-tick reload at the gate. All prior engineered parts still count. Both families get the same procedure with the respective matched responses in R3FORK. No change in practice here. The public IC intervention labels, relative damage supervision and cues described for R3FORK count against independence of this test.

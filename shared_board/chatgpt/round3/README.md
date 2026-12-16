@@ -6,6 +6,26 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3L • the wrong state to copy
+
+[Training](question_fit.py) · [Model](question_stream.py) · [Test and privileged condition](question_test.py) · [Table](results/R3L/per_panel.csv) · [Training and individual outcomes](results/R3L/)
+
+This is the v1.1 CFB experiment, independent of the gesture and hand models. A is v1.1. X is R3UR. L learns the state of the circuit just after a canonical role question from an empty memory. P supplies that state exactly with the true role as a diagnostic. Neither L nor P changes the user's links when setting the question. All generated answers come from CFB. Letter input is paused for the duration of a recognized question, then the actual newline, answer prefix and feedback run normally. The controls use the full X bank and its assistance.
+
+| Setting | names | ordinary | reworded | independent | refusal | correction |
+|---|---|---|---|---|---|---|
+| A | 23.96 / 17.45 / 18.36 | 49.22 / 50.00 / 50.00 | 10.16 / 3.91 / 10.16 | 5.63 / 3.75 / 6.25 | 84.38 / 81.25 / 73.44 | 12.50 / 23.44 / 29.69 |
+| CX | 94.53 / 98.18 / 92.06 | 95.31 / 96.88 / 85.16 | 21.88 / 1.56 / 20.31 | 13.44 / 10.63 / 19.38 | 85.94 / 82.81 / 84.38 | 7.81 / 9.38 / 21.88 |
+| CL | 0.00 / 90.89 / 0.00 | 0.00 / 70.31 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.31 | 95.31 / 100.00 / 98.44 | 0.00 / 0.00 / 1.56 |
+| CP | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 100.00 / 100.00 / 100.00 | 0.00 / 0.00 / 0.00 |
+| GX | 100.00 / 96.48 / 99.48 | 100.00 / 97.66 / 100.00 | 21.88 / 2.34 / 21.88 | 15.31 / 12.19 / 25.00 | 85.94 / 81.25 / 85.94 | 10.94 / 10.94 / 25.00 |
+| GL | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 4.69 | 100.00 / 100.00 / 100.00 | 0.00 / 0.00 / 7.81 |
+| GP | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 100.00 / 100.00 / 100.00 | 0.00 / 0.00 / 0.00 |
+
+Numbers are exact whole replies in percent per seed. The new set asks for five known roles, one missing one and a changed one. L lost all the reworded pair questions. P also missed every one despite being given the exact role and target voltage. In the saved examples the model often says it does not know. The learned C on seed 2 still got 90.89% right on familiar five-role questions. Its gate switched off for all 12 canonical strings, so this is largely preservation of the old route. This test rules out replacing a question with that particular empty state. It does not prove that the live memory is lost or that a different charge target could never work.
+
+Run `question_fit.py`, `question_test.py smoke`, `question_test.py test`, `question_report.py R3L`. The full raw names and wordings here are invented. The test records when enabled and how often the address agreed. Extra guides are 34 training paraphrases per role, an enable label, a standard phrase paired by meaning, and its charge, key and address from the original weights. No guide answers. C and G add 77,677 and 77,564 parameters. Both train 900 times with identical user text. Curves list step, total, enable, standardized state and address loss. The six small private files live in `~/Documents/data/chatgpt-v1/round3/R3L`.
+
 ## R3NR • two cues that arrive at different times
 
 [One model transition](adjacent.py) · [Training and scoring](adjacent_train.py) · [Check the marks](adjacent_report.py) · [Decisions](results/R3NR/decision.csv) · [Old F](results/R3NRF/per_panel.csv) · [Current only O](results/R3NRO/per_panel.csv) · [Previous or current T](results/R3NRT/per_panel.csv)

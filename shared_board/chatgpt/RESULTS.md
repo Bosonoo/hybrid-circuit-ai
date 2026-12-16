@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3L](round3/README.md#r3l--the-wrong-state-to-copy) • setting the charge of an empty question gave 0 / 0 / 0% on reworded pairs for both C and G, including the exact guide. Independent questions C 0 / 0 / 0.31%, G 0 / 0 / 4.69%. Rejected.
+
 - [R3NR](round3/README.md#r3nr--two-cues-that-arrive-at-different-times) • keep one event of pending evidence. Exact drawing on an early gesture C 93.36 / 89.71 / 92.32%, G 89.39 / 94.14 / 94.34% on lower panels. Both cue orders and new wording passed. Twelve meanings still failed.
 
 - [R3QR](round3/README.md#r3qr--keep-the-quiet-links) • compression to 48 KiB kept C names 93.62 / 97.53 / 91.93%, G 100 / 95.83 / 99.61% with other tasks retained. 24 and 30 KiB lost cup tracking on seed 3 in both families.

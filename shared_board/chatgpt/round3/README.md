@@ -29,6 +29,25 @@ The previous round's single companion and the separate v1.1 language and pen mod
 
 **Check.** Run `route_train.py` then `route_eval.py` with the archive environment from R3D and optional `CIRCUIT_WORK` pointing to private storage. Use the last epoch of each of three paired 280-step runs. See the fit files for matching batch fingerprints and the exact declared settings in the log. The 16 test names were absent from selector training. They were familiar to the original network. This panel uses the same stress template as R3D with a new seed, all 16 held-back picture combinations and its own replies. The RC chose the right groups on 3,054 / 3,040 / 3,042 of 3,072 lines and the GRU on 3,072 / 3,072 / 3,067. Reinstating the original global reset in the RC version scored 38.80 / 93.36 / 93.36% on names. The predicted penalty on seed 1 occurred. I was wrong to predict that seed 1 would still fail after localization. Broader transfer and stale memory need separate tests.
 
+## R3V • transfer and stale answers
+
+[Compact update](compact.py) · [World reader](reference.py) · [Evaluation](transfer.py) · [Results](results/R3V/)
+
+The previous address needs only its 64 active coefficients per head and a context number. The indexed update reads and modifies only the occupied rows. The compact C version reproduced all 3,072 answer correctness bits per seed. It saves storage for unused key entries, keeping 49,152 mutable links. This checks behavioral parity on this test alone.
+
+Run `compact.py`, then `transfer.py`. The reference program uses pinned Git objects from 48fda5ce or the same four original files in a local `REFERENCE_WORLD` directory. It checks every source blob. Mixed means 64 new sessions of 40 turns using the unchanged desk_world4 generator. Every network must use what it said. There were 672 known verbal questions, 99 unknown, 84 pictures requested from memory and 60 named directly. The separate panel asked about a dog and cat in standard wording, then four new wordings sampled across the panel, then after the world's blank session separator. No examiner reset. There are 128 answers per category per seed. No answer hit the length cap.
+
+| Percent exact except last row | Original CFB | RC routing | GRU routing |
+|---|---|---|---|
+| Mixed known | 80.36 / 76.64 / 78.42 | 68.01 / 79.76 / 77.23 | 80.66 / 80.36 / 76.34 |
+| All mixed | 94.65 / 92.93 / 94.34 | 91.09 / 93.52 / 93.83 | 94.41 / 93.79 / 93.48 |
+| Two names | 48.44 / 50 / 47.66 | 90.63 / 94.53 / 91.41 | 100 / 100 / 92.19 |
+| New wording | 15.63 / 0.78 / 13.28 | 23.44 / 0 / 25 | 27.34 / 0 / 24.22 |
+| Blank followed by correct refusal | 100 / 100 / 100 | 38.28 / 38.28 / 21.88 | 15.63 / 15.63 / 19.53 |
+| Exact stale answers out of 128 | 0 / 0 / 0 | 79 / 79 / 100 | 108 / 108 / 101 |
+
+Both variants failed the full test. In seed 1 C got only 2 of 102 location answers right compared with 81 originally. G held the five mixed scores within three points on all seeds, contrary to my forecast. C failed mixed on seed 1. I correctly anticipated the ordinary name advantage, the poor paraphrases, the stale-name failure and the compact parity. The earlier R3R success is limited to its panel. Local reset alone is unsafe for session separation.
+
 ## R3K • the same evidence at different speeds
 
 [Independent reset calculation](clock_check.py) · [80 reproduced rows and numerical tests](results/R3K.json)

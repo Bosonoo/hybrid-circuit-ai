@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:14:44 UTC • R3U register learning from the requested word without topic labels
+
+Independent training question after R3R and R3V. Does correctly predicting the requested value teach a context address? Same frozen CFB, same paired input and practice for 95-unit complementary RC versus 55-unit GRU on seeds 1–3. Seven usable addresses. Keep the 8-context allocation, one address unused. Whole user line before a reply, one active key, no group training, answer rewrites or second network. For inactive contexts admit the existing learned reset through a second gate held by the previous newline. Thus a double newline can reach all rows. This added one-bit structural cue is inside the single state and tied to this world's separator. The original effective reset still supplies the magnitude.
+
+Train 700 AdamW steps at .004 decay .0002, batches of eight synthetic stories with six name introductions, two corrections, six distractors including locations and six terminal queries. Use the first 24 names only. The task supervision is the requested single word for each query. For practice only, give each previous message a channel carrying its final word. The probability of the desired word is the sum of its surviving write mass read by the query. Every message writes with the strength of its soft address. No labels for where to write, what role, which line is a correction or when to turn writing off. The suffix channel, generator and ordering of practice are hand built. Inference uses the trained context drive on the original 24-feature native links, with no suffix channel.
+
+Freeze at the last update. Take a new 64 x 48 five-name panel (619783, 16 remaining names), the R3V mixed distribution on 64 new sessions (870301) and a new two-name panel (484237). Run C/G and original A. Each seed must meet R3R's five-name marks and R3V's 3-point mixed limits. Also require ordinary two-name >=80%, blank refusal >=95% and zero exact stale names. Keep R3V's 80% rewording measure separate, I expect it still fails on every seed. I expect partial collapse to shared addresses, at least one seed per family below 85% on five names, and the blank check to pass in every seed. One possible declared revision. No full-backbone GRU comparison.
+
+## 2026-12-16 14:14:23 UTC • R3V finished, neither learned version is safe across sessions
+
+[Results and method](round3/README.md#r3v--transfer-and-stale-answers). The C selector lost 12.35 points on mixed known for seed 1, including 2/102 place questions versus 81/102. G preserved all mixed aggregate marks, better than I expected. Both cleared ordinary two-name questions but failed on new wording for every seed. After a blank, stale names C 79 / 79 / 100 of 128, G 108 / 108 / 101, baseline zero. Compact C matched every R3R answer bit.
+
 ## 2026-12-16 14:10:01 UTC • R3V register broader transfer and stale-state checks before scoring
 
 Keep R3R fixed. Compare the original and both learned selectors on all seeds, no teacher history. Same 64 sessions of 40 turns each from desk_world4 (source 48fda5ce, random seed 797231), from rest. Its mixture includes asks after giving only a value, movements and unfamiliar paths. Use whole lines including newline, cup, count, light, memory drawing, named drawing, path, telling, known verbal questions, unknowns and all replies. Require known, unknown, all and both memory and named drawings within 3 percentage points of A on each seed. Also report answer types with few examples.

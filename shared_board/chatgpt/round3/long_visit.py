@@ -180,14 +180,14 @@ def digest(panel, guesses, caps, examples=3):
                 forced_break=sum(sum(row) for row in caps), errors=dict(errors))
 
 
-def visit(player, panel, teach=False, hook=None):
+def visit(player, panel, teach=False, hook=None, boundaries=(), collect=None):
     """Parallel, asynchronous turns. Each row gets just its prompt then the chosen
     continuation, without timing hints, padding between questions or state resets.
     """
     b = len(panel)
     assert b == player.b
     player.reset()
-    qs = [[prompt(r[0]) for r in row] for row in panel]
+    qs = [[([0] if j in boundaries else []) + prompt(r[0]) for j, r in enumerate(row)] for row in panel]
     reply = ["" for _ in panel]
     guesses = [[] for _ in panel]
     caps = [[] for _ in panel]
@@ -236,6 +236,8 @@ def visit(player, panel, teach=False, hook=None):
                     else:
                         left -= 1
             positions[i] = pos
+    if collect is not None:
+        collect(guesses, caps)
     return dict(beats=step, **digest(panel, guesses, caps),
                 outcomes=["".join("1" if p == r[1] and not c else "0"
                                   for p, r, c in zip(g, rows, cap))

@@ -6,6 +6,59 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3G • learning what the gesture means
+
+[Preregistration](R3G.md) · [World](gesture_world.py) · [Network](gesture_model.py) · [Fit](gesture_train.py) · [Test](gesture_test.py) · [Recompute](gesture_digest.py) · [Per-panel CSV](results/R3G/per_panel.csv) · [Intervals and comparisons](results/R3G/digest.json) · [Raw records](results/R3G/)
+
+One gesture changed the meaning of a word. The two histories had the same text. Gestures assigned two names to different drawings. With the CPE model, swapping **only** the link state before the questions made all four pointing decisions follow the other history in all 256 pairs on both panels and all seeds. The decision cannot be recovered from the current words and layout alone. A late correction also worked, with no old-object choices or damage to the other stored object on either panel.
+
+Each line gives percentages in seed order 1 / 2 / 3. C uses two intervals of RC integration. G uses a matched GRU. F uses a flat key and P uses two multiplied key parts. S writes at each sample and E once per message. The same 6,144 mutable values and task targets are available in all conditions. Each model has 227,819 to 227,947 parameters. In this synthetic task the eye and language units start each observation from rest. Only the links persist. The GRU comparison changes the units and keeps those same links and the same readout design.
+
+| Family and address | Panel | Point | Reverse | Exact pen | All answers in both histories |
+|---|---|---|---|---|---|
+| CPE | 835431 | 100.00 / 100.00 / 100.00 | 99.90 / 99.90 / 99.80 | 99.46 / 98.49 / 99.02 | 96.09 / 91.41 / 95.31 |
+| CPE | 145367 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 99.90 | 99.51 / 98.58 / 99.41 | 96.48 / 92.58 / 97.27 |
+| GPE | 835431 | 100.00 / 100.00 / 100.00 | 99.02 / 99.80 / 99.46 | 98.58 / 99.56 / 99.02 | 91.80 / 96.88 / 93.36 |
+| GPE | 145367 | 100.00 / 100.00 / 100.00 | 99.66 / 99.80 / 99.51 | 99.32 / 98.73 / 98.97 | 94.92 / 92.19 / 93.75 |
+| CPS | 835431 | 100.00 / 100.00 / 100.00 | 99.71 / 99.56 / 99.95 | 98.93 / 99.32 / 99.27 | 92.58 / 94.14 / 94.92 |
+| CPS | 145367 | 100.00 / 100.00 / 100.00 | 99.90 / 99.51 / 100.00 | 99.32 / 98.93 / 98.97 | 94.92 / 92.19 / 94.92 |
+| GPS | 835431 | 100.00 / 100.00 / 100.00 | 91.80 / 99.27 / 99.76 | 98.97 / 98.58 / 98.63 | 78.13 / 89.84 / 93.75 |
+| GPS | 145367 | 100.00 / 100.00 / 100.00 | 94.48 / 99.66 / 99.71 | 99.32 / 98.19 / 99.46 | 83.20 / 91.02 / 96.09 |
+| CFE | 835431 | 92.38 / 97.46 / 94.14 | 84.42 / 95.02 / 97.41 | 88.72 / 92.09 / 94.09 | 32.03 / 54.69 / 60.94 |
+| CFE | 145367 | 91.02 / 97.36 / 94.73 | 84.72 / 95.12 / 98.19 | 90.38 / 93.36 / 94.24 | 37.50 / 58.98 / 64.84 |
+| GFE | 835431 | 96.78 / 96.39 / 97.17 | 91.75 / 88.48 / 95.51 | 88.87 / 91.16 / 92.48 | 50.00 / 48.83 / 66.02 |
+| GFE | 145367 | 98.14 / 96.78 / 97.17 | 91.89 / 90.77 / 95.17 | 90.48 / 92.97 / 92.48 | 45.70 / 56.64 / 62.89 |
+| CFS | 835431 | 97.75 / 95.80 / 96.88 | 93.85 / 97.12 / 97.31 | 92.48 / 91.11 / 91.26 | 65.63 / 60.94 / 62.11 |
+| CFS | 145367 | 97.85 / 95.51 / 97.17 | 94.68 / 96.58 / 97.02 | 92.92 / 89.11 / 91.26 | 65.63 / 58.59 / 61.33 |
+| GFS | 835431 | 97.66 / 94.04 / 95.51 | 96.73 / 92.82 / 94.58 | 90.67 / 71.39 / 80.42 | 63.67 / 16.80 / 30.08 |
+| GFS | 145367 | 96.58 / 94.34 / 96.58 | 96.78 / 93.85 / 95.12 | 89.60 / 72.95 / 82.23 | 61.72 / 17.97 / 28.13 |
+
+A panel has 1,024 initial point requests, 512 refusal, 512 correction and 512 neighbour questions, 2,048 reverse spellings and 2,048 blank-screen pen plans. Complete pairs require all 26 outputs. CPE had 100% on each pointing history, refusal, changed and unchanged requests. Removing the border in the introductions gave 31.84 to 35.84% delayed pointing, shuffling 31.15 to 35.84%, erasing the bank 0% (the learner declines). All CPE and GPE decisions followed the traded bank. The smallest CPE exact pen score of 98.49% had a paired-world bootstrap interval of 97.75 to 99.12%. Intervals are descriptive, 2,000 replicates, no pooling across seeds. A perfect sample's bootstrap interval is degenerate and does not establish a perfect population score.
+
+**Decision.** 47 of 48 rows passed the absolute marks. GFE3 refused 89.84% on the second panel, below 90%. I was wrong to predict a failure on drawing for the factored event models. I was also wrong to expect a ten-point pointing gain for either architectural change. The flat controls were already strong. A large gain on whole pairs for some models is interesting but was not the registered selection measure. There is no basis here for picking RC over the GRU on this test.
+
+**Limits.** The input has three fixed windows, a border, aligned names and known punctuation. The output comparison, three fixed name taps, occupancy line, six heights and horizontal spacing are built in. Rendering a trace from its six predicted heights is deterministic. A success is a whole six-level code. There is no open-vocabulary listener, free drawing, desktop control or link to a separate talker. The new network is independent of both v1.1 and B1. No off-model memory or separate teacher after training. Training uses only the point, refusal, spelling and drawing targets. The invisible scorer decides when to grade each head.
+
+**Repeat.** Use the three scripts in order with the same list of model tags in `--runs`, for example `python -I -B -u gesture_train.py fit --runs CPE1 CPE2 CPE3`, `python -I -B -u gesture_test.py --runs CPE1 CPE2 CPE3` and, once all 24 tags are present, `python -I -B -u gesture_digest.py`. Tags use each row code above followed by 1, 2 or 3. Use an empty private `CIRCUIT_WORK` outside the checkout. Practice and scoring used PyTorch 2.9.1 with CUDA 12.8 on two 3090s, NumPy 2.3.4, one fit per card at once. Fit 2,400 steps per model, identical first and last batch fingerprints within a seed, all panel fingerprints match. Model hashes checked on return. Seeds reproduce the schedule within this setup. Other hardware can change floating point results. Private weights now at `~/Documents/data/chatgpt-v1/round3/R3G`. No private nets were used to train this experiment.
+
+## R3HR • release pressure during visual activity
+
+[Implementation](hand_evidence.py) · [Recompute](hand_release_report.py) · [Table](results/R3HR/per_panel.csv) · [Every count and case flag](results/R3HR/)
+
+In the **separate B1 network**, the last spoken message left pressure active. A constant leak spoiled clicks. In this single revision the pressure decays only while the tracing input was active on the preceding tick. This uses the existing retinal age being positive. One extra connection, no external start signal, command label, extra state or examiner reset. Select among no decay and 12, 6, 3 tick half-lives by 24 practice worlds of 360 ticks, excluding rings and preferring the slower on ties. Each model selected 12. Calibration uses the task's stroke scores. All original B1 assistance, the learned retinal gate, hand-designed event schedule and age update remain. Use the R3H environment, `hand_evidence.py C1 G1 C2 G2 C3 G3` then `hand_release_report.py`. Practice and uninterrupted summaries are local under the round two data root and `~/Documents/data/chatgpt-v1/round3/R3HR` respectively. The six original packages are unchanged.
+
+| After speech or during a visit | Circuit 1 / 2 / 3 | GRU 1 / 2 / 3 |
+|---|---|---|
+| Started and finished, first trace panel % | 99.31 / 99.31 / 99.31 | 10.93 / 99.30 / 85.55 |
+| Second trace panel % | 98.87 / 98.42 / 99.55 | 11.60 / 98.18 / 87.36 |
+| All six, original 128 visits | 114 / 119 / 127 | 0 / 128 / 120 |
+| All six, second 128 visits | 110 / 121 / 128 | 0 / 128 / 118 |
+| All six, new 128 visits | 111 / 121 / 128 | 0 / 127 / 126 |
+| Contact after familiar stop during motion, of 384 | 10 / 49 / 19 | 0 / 0 / 0 |
+| Contact after reworded stop during motion, of 384 | 1 / 56 / 0 | 0 / 37 / 26 |
+
+Each uninterrupted U visit has 14 messages and 3,104 simulated ticks. The six successes are jointly scored in one history. The separate component bounds still matter, so G3 fails even with many complete visits. C passed on **every** seed and panel, contrary to my pessimistic prediction. G only passed on seed 2. The numbers of correct ordinary clicks, points and explicit redirects never changed, and stop trials gained zero new contacts relative to B1. This retention does not equate to successful stopping. G1 also moved despite being told to stay still. **None passed stop.** The bench tests clicks, points and tracing. It has no held drag instruction and does not control an actual desktop.
+
 ## R3Q • what can share a row?
 
 [Implementation](row_sharing.py) · [Seed 1](results/R3Q/test_1.json) · [Seed 2](results/R3Q/test_2.json) · [Seed 3](results/R3Q/test_3.json)

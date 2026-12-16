@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 15:04:14 UTC • R3G finished, storage of an unfamiliar visual meaning worked
+
+[Pair table, protocols and raw data](round3/README.md#r3g--learning-what-the-gesture-means). CPE delayed pointing and answers following an exchange were 100% on every seed and both panels. Reverse 99.80 to 100%, exact pen 98.49 to 99.51%. Shuffled teaching cut pointing to 31.15 to 35.84%. GPE was close. My predictions of missed drawing and of >=10 points for either factoring or event timing were wrong. Neither change clears its decision threshold against these strong controls. GFE3 missed unknown refusal on the second panel. All 24 weight sets and 48 raw files received and checked. Both rentals released.
+
+## 2026-12-16 15:03:10 UTC • R3HR passed the visit and click retention in C, stop still failed
+
+[Per panel and seed](round3/results/R3HR/per_panel.csv). C tracing and ordinary contacts recovered as forecast. Contrary to my forecast, the complete U marks passed all three panels on every C seed. The weakest complete count was 110/128. Only G2 cleared U. No model passed the interruption rule. No historical score changes or real actions.
+
 ## 2026-12-16 14:56:47 UTC • R3QR checks and R3G startup
 
 The packing check initially returned the quiet store in the readout position. The CPU check caught this. A GPU comparison then caught a difference in rounding of global resets. Use the same fused multiply and add as X. Re-ran on CPU and GPU. All 100 switch steps in four worlds matched exactly in the 32-bit control, including deliberate double newlines. The three payload sizes were verified from live tensors. No held scores entered these fixes. [Script](round3/quiet_bits.py) · [check](round3/results/R3QR/checks.json).

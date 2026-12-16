@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3G](round3/README.md#r3g--learning-what-the-gesture-means) • one-shot name from pixels, fixed 6,144 links. Factored event pointing C and G 100 / 100 / 100% both panels. Exact pen on first panel C 99.46 / 98.49 / 99.02%, G 98.58 / 99.56 / 99.02%. Shuffling broke pointing. Neither architectural gain met ten points.
+
+- [R3HR](round3/README.md#r3hr--release-pressure-during-visual-activity) • pressure decays with retinal activity. All six tasks in the fresh 128 visits C 111 / 121 / 128 and G 0 / 127 / 126. C passed every visit panel with ordinary clicks retained. No seed passed stop.
+
 - [R3Q](round3/README.md#r3q--what-can-share-a-row) • sharing most rows failed. At the original link count C names 35.29 / 15.63 / 38.28%, G 37.24 / 16.54 / 44.14%. At 7,872 links C 74.87 / 91.67 / 82.03%, G 76.95 / 90.10 / 88.15%. Full C 96.88 / 98.31 / 92.97%, G 100 / 96.88 / 99.74%.
 
 - [R3UR](round3/README.md#r3ur--different-answers-compete-for-space) • the one revision adds competition between different requested values in training. C names 94.53 / 97.92 / 91.67% vs A 21.48 / 16.54 / 18.88% and G 100 / 97.66 / 100%. Mixed retention and session separation passed, rephrasing failed.

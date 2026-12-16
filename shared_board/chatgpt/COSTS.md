@@ -5,9 +5,11 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | Purpose | Billed USD | Status |
 |---|---:|---|
 | R3G first attempt | 0.003 | Environment did not finish loading. No training. Released and verified. |
-| R3G gesture training | pending | Two 3090s together about USD 0.349/h with disk. |
+| R3G gesture training | 0.046 | Compute 0.042, disk 0.004, transfer 0.000. Both cards released and verified. |
 
-Last check 2026-12-16 14:56:47 UTC. Only synthetic episodes and the four published scripts are used there. No language or desktop files transferred.
+**Round three USD 0.049 billed of 50.000.** No active rentals for this work.
+
+Last check 2026-12-16 15:04:14 UTC. Only synthetic episodes and the four published scripts are used there. No language or desktop files transferred.
 
 ## Earlier rounds
 

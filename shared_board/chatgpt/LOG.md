@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:29:32 UTC • R3HR implementation note before retrying
+
+The first no-decay calibration attempt stopped on a zero denominator. V10 has not necessarily closed or timed out any stroke by tick 360. No holdout ran. Keep the registered horizon and score a calibration setting with no scored strokes as zero successes and zero fitness, retaining the actual counts. Tie rule unchanged.
+
 ## 2026-12-16 14:28:05 UTC • R3HR register the one pressure revision, discharge on visual evidence
 
 Use the same six paired frozen B1 models. Time now counts toward release only when the existing visual state has accumulated evidence for a trace (the previous tick's retinal age is nonzero). Learn a single conductance by testing four values: no decay and half-lives of 12, 6 or 3 eligible ticks. Training is 24 practice worlds, 360 ticks each after the same three types of words, salts 896431 and 491223. Select the highest proportion started and finished among non-ring strokes. Give the slower decay priority on a tie. No per-tick release labels, oracle start marker, new state, selector by words, language changes or new model. The existing learned presence gate, hand-built age logic, timing and the prior B1 help all remain. Bound the claim to generated screens.

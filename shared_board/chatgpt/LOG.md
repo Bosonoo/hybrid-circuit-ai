@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 19:27:06 UTC • R3OR result • a two-pixel cycle defeats the new hand
+
+Exact open and sloping ink C 256 / 256 / 256 of 256 each, G open 253 / 256 / 256 and slope 256 / 256 / 256. All six perfect to tolerance, blank untouched, donor 100%, deletion cost 100 points. One-pixel slip test success on the second panel C 91.41 / 91.41 / 91.41%, G 91.41 / 90.63 / 91.41% after a two-pixel displacement. Every one of the 1,536 rectangles ends in a two-pixel cycle right after the first movement. Correct starts, zero completed strokes. The first C forecast and the predicted gain were wrong. G prediction held. No further revision to this test. Released R3OR, currently USD 0.017 for this run and USD 0.496 total.
+
 ## 2026-12-16 19:22:42 UTC • R3ZS register two real process restarts with new names and a drawing
 
 Keep the six final R3Z policies exactly as they are, including weak seeds. Compare matching C/G additions on the same frozen CFB. A pass here never rescues a primary R3Z miss. No new practice. Same priors as R3YR and R3Z, plus synchronous line input per visitor, explicit manual save and restore between replies, a fresh-start control and operating system persistence of a single numeric state. The raw tensor payload has no text, question history, pending answer or training data. A state can contain readable names and must stay private. Each process receives fresh weights and its next lines from the synthetic examiner. It receives only the state across process boundaries. The output examiner records complete generated lines, not a prefix supplied by the teacher.

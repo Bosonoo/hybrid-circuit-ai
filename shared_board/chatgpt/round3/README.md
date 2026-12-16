@@ -6,6 +6,85 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3OR • Smaller competing contacts, exact open paths, no closed paths
+
+[Revised contact and frozen replay](ink_radial.py) · [Rebuild](ink_radial_report.py) · [Revised scores](results/R3OR/per_panel.csv) · [Old policies on the same pictures](results/R3OF/per_panel.csv) · [Uncertainty](results/R3OR/intervals.csv)
+
+**All 768 open and all 768 sloping drawings had the exact target ink in the circuit arm. All 768 rectangles failed.** G had 765 and 768 exact respectively and the same zero rectangles. The blurred pictures repeat the open geometries. All were exact in both families. With a two-pixel upset, at least 90.62% still met the one-pixel tolerance. Only 41–45% of these pictures were exact. I was right on G open and slope and on a G miss. I was wrong about C passing all shapes and gaining 20 points on closed. Every C and G got worse on closed in both sets.
+
+In R3O, one unit looked at a whole patch. Here pressure selects an approach circuit from the coarse starting offset and marker strength, or an ink circuit that scores each of 48 offsets with the very same weights. An offset sees its own grey level, past ink, signed difference, Euclidean distance, squared distance, Manhattan distance and alignment with the last movement. Summed positive currents compete with a learned release. Direction signs and the pressure switch are wired. There is no rule to walk the perimeter. A common error at one offset therefore repeats at every similar location. We also varied brightness and added low intensity background during practice. The effects of symmetry, pressure and noise have not been isolated. Same priors, labels and budgets as R3O. Both new policies have exactly 2,495 trainable values. This is a separate moving hand, with no speech circuit.
+
+### Both new sets, percentages
+
+| Model | Condition | Set | start | finished | coverage1 | stray1 | success1 | success3 | exact |
+|---|---|---|---|---|---|---|---|---|---|
+| C | open | 806153 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | open | 915383 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | closed | 806153 | 100 / 100 / 100 | 0 / 0 / 0 | 11.32 / 11.32 / 11.32 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | closed | 915383 | 100 / 100 / 100 | 0 / 0 / 0 | 11.13 / 11.13 / 11.13 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | slope | 806153 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | slope | 915383 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | style | 806153 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | style | 915383 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | slip | 806153 | 100 / 100 / 100 | 95.31 / 95.31 / 95.31 | 98.25 / 98.25 / 98.1 | 0.46 / 0.46 / 0.58 | 95.31 / 95.31 / 95.31 | 95.31 / 95.31 / 95.31 | 43.75 / 43.75 / 43.75 |
+| C | slip | 915383 | 100 / 100 / 100 | 91.41 / 91.41 / 91.41 | 96.39 / 96.39 / 96.39 | 0.61 / 0.61 / 0.61 | 91.41 / 91.41 / 91.41 | 91.41 / 91.41 / 91.41 | 43.75 / 43.75 / 43.75 |
+| G | open | 806153 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0.07 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 97.66 / 100 / 100 |
+| G | open | 915383 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | closed | 806153 | 100 / 100 / 100 | 0 / 0 / 0 | 11.32 / 11.32 / 11.32 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | closed | 915383 | 100 / 100 / 100 | 0 / 0 / 0 | 11.13 / 11.13 / 11.13 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | slope | 806153 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | slope | 915383 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | style | 806153 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | style | 915383 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | slip | 806153 | 100 / 100 / 100 | 95.31 / 95.31 / 95.31 | 98.1 / 98.09 / 98.1 | 0.65 / 0.58 / 0.58 | 95.31 / 95.31 / 95.31 | 95.31 / 95.31 / 95.31 | 42.97 / 41.41 / 43.75 |
+| G | slip | 915383 | 100 / 100 / 100 | 91.41 / 90.63 / 91.41 | 96.39 / 96.02 / 96.39 | 0.61 / 0.64 / 0.61 | 91.41 / 90.63 / 91.41 | 91.41 / 90.63 / 91.41 | 43.75 / 42.19 / 43.75 |
+
+### Interventions
+
+| Model | Condition | Set | success1 | donor | loss | untouched |
+|---|---|---|---|---|---|---|
+| C | exchange | 806153 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | — |
+| C | exchange | 915383 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | — |
+| C | forget | 806153 | 0 / 0 / 0 | — | 100 / 100 / 100 | — |
+| C | forget | 915383 | 0 / 0 / 0 | — | 100 / 100 / 100 | — |
+| C | blank | 806153 | — | — | — | 100 / 100 / 100 |
+| C | blank | 915383 | — | — | — | 100 / 100 / 100 |
+| G | exchange | 806153 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | — |
+| G | exchange | 915383 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | — |
+| G | forget | 806153 | 0 / 0 / 0 | — | 100 / 100 / 100 | — |
+| G | forget | 915383 | 0 / 0 / 0 | — | 100 / 100 / 100 | — |
+| G | blank | 806153 | — | — | — | 100 / 100 / 100 |
+| G | blank | 915383 | — | — | — | 100 / 100 / 100 |
+
+### Original R3O on the same new tasks
+
+| Model | Condition | Set | start | finished | coverage1 | stray1 | success1 | success3 | exact |
+|---|---|---|---|---|---|---|---|---|---|
+| C | open | 806153 | 85.94 / 92.97 / 90.63 | 97.66 / 99.22 / 98.44 | 90.58 / 96.17 / 94.22 | 0 / 0 / 0.02 | 85.16 / 92.97 / 89.84 | 85.16 / 92.97 / 89.84 | 85.94 / 92.97 / 89.06 |
+| C | open | 915383 | 88.28 / 91.41 / 90.63 | 94.53 / 99.22 / 95.31 | 92.65 / 94.83 / 93.66 | 0 / 0 / 0 | 88.28 / 91.41 / 90.63 | 88.28 / 91.41 / 90.63 | 89.06 / 92.19 / 90.63 |
+| C | closed | 806153 | 66.41 / 77.34 / 92.19 | 34.38 / 27.34 / 65.63 | 83.59 / 100 / 100 | 0 / 0 / 0 | 24.22 / 23.44 / 64.84 | 24.22 / 23.44 / 64.84 | 0 / 27.34 / 39.06 |
+| C | closed | 915383 | 58.59 / 80.47 / 92.19 | 26.56 / 24.22 / 70.31 | 79.69 / 100 / 100 | 0 / 0 / 0 | 16.41 / 19.53 / 69.53 | 16.41 / 19.53 / 69.53 | 0.78 / 24.22 / 47.66 |
+| C | slope | 806153 | 70.31 / 81.25 / 66.41 | 85.16 / 89.84 / 96.09 | 75.98 / 85.88 / 84.58 | 0.54 / 1.74 / 1.47 | 62.5 / 73.44 / 61.72 | 62.5 / 73.44 / 62.5 | 27.34 / 39.84 / 19.53 |
+| C | slope | 915383 | 62.5 / 86.72 / 67.19 | 84.38 / 93.75 / 96.88 | 74.69 / 88.8 / 81.39 | 0.54 / 1.09 / 1.86 | 55.47 / 75.78 / 59.38 | 55.47 / 75.78 / 59.38 | 21.88 / 40.63 / 16.41 |
+| C | style | 806153 | 92.19 / 95.31 / 92.97 | 99.22 / 98.44 / 99.22 | 95.39 / 96.36 / 95.77 | 4.12 / 2.18 / 5 | 79.69 / 87.5 / 70.31 | 89.84 / 92.97 / 88.28 | 34.38 / 53.13 / 23.44 |
+| C | style | 915383 | 94.53 / 96.09 / 96.09 | 98.44 / 98.44 / 99.22 | 95.88 / 97.95 / 95.11 | 2.68 / 2.34 / 4.03 | 85.94 / 87.5 / 73.44 | 92.19 / 92.97 / 86.72 | 47.66 / 55.47 / 25 |
+| C | slip | 806153 | 85.94 / 92.97 / 90.63 | 97.66 / 99.22 / 97.66 | 89.84 / 95.45 / 92.43 | 0.56 / 0.47 / 0.7 | 83.59 / 90.63 / 85.94 | 83.59 / 90.63 / 85.94 | 37.5 / 44.53 / 40.63 |
+| C | slip | 915383 | 88.28 / 91.41 / 90.63 | 92.97 / 98.44 / 94.53 | 91.55 / 93.39 / 92.56 | 0.53 / 0.57 / 0.56 | 85.94 / 89.06 / 88.28 | 85.94 / 89.06 / 88.28 | 41.41 / 41.41 / 42.19 |
+| G | open | 806153 | 96.88 / 88.28 / 97.66 | 100 / 99.22 / 100 | 97.85 / 91.7 / 98.92 | 0 / 0 / 0 | 96.88 / 88.28 / 97.66 | 96.88 / 88.28 / 97.66 | 96.88 / 81.25 / 96.88 |
+| G | open | 915383 | 98.44 / 92.97 / 97.66 | 99.22 / 99.22 / 100 | 98.81 / 96.87 / 98.02 | 0 / 0 / 0 | 98.44 / 92.97 / 97.66 | 98.44 / 92.97 / 97.66 | 98.44 / 83.59 / 97.66 |
+| G | closed | 806153 | 78.13 / 85.16 / 90.63 | 85.94 / 100 / 97.66 | 85.94 / 100 / 100 | 0 / 0 / 1.51 | 78.13 / 85.16 / 84.38 | 78.13 / 85.16 / 88.28 | 5.47 / 63.28 / 0 |
+| G | closed | 915383 | 69.53 / 83.59 / 86.72 | 80.47 / 100 / 98.44 | 80.47 / 100 / 100 | 0 / 0 / 2.45 | 69.53 / 83.59 / 76.56 | 69.53 / 83.59 / 85.16 | 4.69 / 71.09 / 0 |
+| G | slope | 806153 | 82.81 / 83.59 / 100 | 84.38 / 92.19 / 100 | 83.29 / 83.99 / 97.83 | 1.64 / 0.61 / 0.61 | 71.88 / 77.34 / 92.97 | 71.88 / 77.34 / 92.97 | 48.44 / 39.84 / 48.44 |
+| G | slope | 915383 | 77.34 / 79.69 / 97.66 | 86.72 / 92.97 / 99.22 | 82.64 / 81.92 / 96.69 | 1.28 / 0.58 / 0.3 | 67.19 / 70.31 / 93.75 | 67.19 / 71.09 / 93.75 | 40.63 / 35.94 / 53.13 |
+| G | style | 806153 | 96.88 / 95.31 / 99.22 | 87.5 / 100 / 95.31 | 97.35 / 98.19 / 99.04 | 9.9 / 3.99 / 12.5 | 66.41 / 83.59 / 51.56 | 70.31 / 89.06 / 67.19 | 43.75 / 35.16 / 21.88 |
+| G | style | 915383 | 100 / 97.66 / 100 | 92.19 / 99.22 / 94.53 | 99.57 / 98.66 / 100 | 7.43 / 2.86 / 10.67 | 76.56 / 88.28 / 61.72 | 81.25 / 93.75 / 72.66 | 59.38 / 41.41 / 30.47 |
+| G | slip | 806153 | 96.88 / 88.28 / 97.66 | 100 / 99.22 / 100 | 97.47 / 90.29 / 98.18 | 0.48 / 0.46 / 0.6 | 96.09 / 84.38 / 96.09 | 96.09 / 85.16 / 96.09 | 45.31 / 35.94 / 43.75 |
+| G | slip | 915383 | 98.44 / 92.97 / 97.66 | 99.22 / 100 / 100 | 96.83 / 97.01 / 96.46 | 0.64 / 0.49 / 0.67 | 93.75 / 92.97 / 94.53 | 93.75 / 92.97 / 94.53 | 46.09 / 38.28 / 43.75 |
+
+Each rectangle started correctly and none finished. In all 1,536 closed films across both families there is one movement after touch and then a two-step reversal for the rest of the timeout. This is a post-hoc read of the action codes. For instance the first closed film of C1 starts with 55554448 then 0 then 51 repeating. Only 11.32% and 11.13% mean coverage within one pixel. It is important to report this even though the stray rate is zero. The 150-tick cut-off comes from the examiner and does not count as a learned release.
+
+Use `ink_radial.py --ref --jobs CPE1 GPE2 CPE3` and the other group `GPE1 CPE2 GPE3` with the private R3O weights. Repeat without `--ref` to train and test R3OR on CUDA. `ink_radial_report.py` checks all eight conditions and both salts in each stored film without network access or weights. R3OF holds reruns of the earlier model with the original fit records. R3OR holds the only revision and the corresponding new fit records. Weights are under R3OR outside Git.
+
 ## R3O • Follow a remembered raster on a blank screen
 
 [World](ink_world.py) · [Current and hand](ink_hand.py) · [Practice](ink_fit.py) · [Trials](ink_test.py) · [Independent scoring](ink_report.py) · [Results](results/R3O/per_panel.csv) · [Intervals](results/R3O/intervals.csv) · [Action recordings](results/R3O/)

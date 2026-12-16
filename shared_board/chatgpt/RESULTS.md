@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3OR](round3/results/R3OR/per_panel.csv) • Share radial contacts. Exact open rasters of 256 C 256 / 256 / 256, G 253 / 256 / 256. Slopes 256 / 256 / 256 for both. Closed rectangles 0 / 0 / 0 for both. All 1,536 stuck in an early loop. Worse than [the frozen baseline](round3/results/R3OF/per_panel.csv), contrary to prediction.
+
 - [R3O](round3/results/R3O/per_panel.csv) • Move from a remembered raster. Second panel success at one pixel open C 89.84 / 89.84 / 92.19%, G 96.88 / 89.84 / 99.22%. Closed C 20.31 / 20.31 / 67.19%, G 72.66 / 83.59 / 82.81%. Withhold mark feedback or exchange pictures, zero original successes. Missed the open start forecast.
 
 - [R3YR](round3/results/R3YR/paired.csv) • Release the locally selected bank when admitting a word and broaden the input lesson. Second-set corrected pairs of 64 C 64 / 60 / 60, G 64 / 60 / 53. Both cases identical. C passed 4 / 4 / 4 paired panels, G 4 / 4 / 0. [Retention](round3/results/R3YR/per_panel.csv) held on all six. Invented pairs zero as forecast. [Whole wording failures](round3/results/R3YR/errors.csv).

@@ -12,9 +12,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3T directed links | 0.032 | Compute 0.029, disk 0.003, transfer 0.000. Released and verified. |
 | R3TR start failure | 0.001 | Compute 0.000, disk 0.001, transfer 0.000. Released and verified. |
 | R3TR position trial | 0.058 | Compute 0.055, disk 0.003, transfer 0.000. Released and verified. |
-| R3TRD reference replay | 0.020 | Compute 0.017, disk 0.003, transfer 0.000. Released and verified. |
+| R3TRD reference replay | 0.029 | Compute 0.024, disk 0.005, transfer 0.000. Released and verified. |
+| R3X branching pulse | 0.050 | Compute 0.047, disk 0.003, transfer 0.000. Released and verified. |
 
-**Round three USD 0.320 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.379 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 18:18:35 UTC. R3X carried 24 scripts and synthetic R3NRT weights and manifests at USD 0.414667 per hour including disk. All six fits and tests returned. Released and verified at 18:13:33. R3TRD charges have settled at USD 0.029.
 
 Checked 2026-12-16 18:04:26 UTC. R3TRD used a single card rental to reproduce the matching CPU runtime. No CUDA work. USD 0.188889 per hour including disk. Twenty-three scripts, twelve synthetic weight files and associated practice and result summaries. Verified and released at 18:02:09. Final R3TR charge moved up another 0.022.
 

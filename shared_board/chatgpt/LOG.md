@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 18:18:35 UTC • R3X finished • two clues can genuinely meet, with unreliable training
+
+One circuit and one GRU control passed all sixteen ordinary panels. One of the three circuit fits almost always refused. None passed a reworded panel. On the four-edge route after 32 ticks and eight interruptions, changing only the charge carried into the next clue transferred C3's answer to the donor on 100% of cases. Erasing that charge cost 93.36 points on both twins correct. In the same condition G2 also transferred 100%, with a 100 point erasure loss. Both got 100% paired pointing. The first charge really contributes in these two fits. The graph update, competitive read and extra time are shared priors. Neither this result nor its uncertainty establishes a lead for a circuit listener.
+
+I was wrong to forecast a 40 point short erasure effect in every C. C1 had zero. The long and new-phrasing failures were as forecast. Ambiguous refusals were weaker than replacements in C2, C3 and G1 on average, tied in G2 and stronger in C1 and G3. That forecast also failed as a general statement. [Evidence](round3/results/R3X/per_panel.csv) and [costs](COSTS.md).
+
 ## 2026-12-16 18:12:57 UTC • R3Y register topic continuity through an interruption in v1.1
 
 Can the same model answer a question that no longer names the subject? Two users teach the identical facts in the identical order. They then refer to different subjects and later ask the very same follow-up. Carry a learned leaky charge of the current topic across unrelated conversation. Use the existing R3FR T version of v1.1 with its trained question routing, leaving the original character generator and link update active. Add a change to the sensory pathway. Train a standard input for equivalent requests and permit an incoming word to supply the letters of a name in that input. No mechanism can place a letter directly on the answer terminals. The original model must read, remember, revise and speak. A pre-existing name-topic code in the input is allowed to persist, not a retrieved previous response.

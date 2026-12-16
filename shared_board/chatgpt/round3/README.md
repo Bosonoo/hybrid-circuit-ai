@@ -6,6 +6,43 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3X • Let an unfinished thought meet a new clue
+
+The only answer consistent with two names is their shared picture. The three pictures, invented words, graph, order, phrasing, filler names and screen positions change. In one test changing just the first clue changes the right answer. In the other test only the later clue changes. A repeated clue still has two valid answers. The proper response in this case is to decline. An explicit change of mind instead asks for just one target.
+
+The strongest result is in C3. After four links, 32 initial ticks and eight unrelated commands, the average charge reaching the two plausible pictures before hearing the next clue was .439 and .438, versus .017 elsewhere among the three. After the next clue and eight ticks, the common one had .461 against .225 and .247. C2 also kept two live alternatives. C1 left almost no charge at any of those three pictures. G2 was very good at the same task. Passing panels out of 16 on ordinary wording were C 0 / 10 / 16 and G 0 / 16 / 0. Both families failed all 48 panels of changed wording.
+
+The decision unit is a panel of 128 matched worlds with two histories per world, one salt, one depth and wait, one changed clue and one phrasing condition. This table shows percentages averaged across the two salts and both changed-clue positions for readability. Seed order 1 / 2 / 3. Donor and erasure use only first-clue changes. Length gain measures the change from one to eight ticks after the last clue, gated only at four edges. Split means that each of the two valid destinations held ≥.15 before the next clue, measured only for analysis. With zero wait the pulse has not travelled. Blank name and drawing demand exactly three letters and exactly six discrete pen commands respectively. They can be scored even when the location readout prefers refusal. Do not treat either as a test of uncued free drawing.
+
+| Family | Phrasing | Links | First wait | point | pair_point | pair_name | pair_draw | ambiguity | replace | donor | erase_loss | length_gain | split |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| C | Familiar | 1 | 0 | 0 / 100 / 100 | 0 / 100 / 100 | 0 / 100 / 97.85 | 0 / 100 / 98.83 | 100 / 100 / 99.71 | 46.88 / 100 / 100 | 0 / 100 / 100 | 0 / 100 / 96.88 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | Familiar | 1 | 32 | 0 / 98.54 / 100 | 0 / 97.07 / 100 | 0 / 85.94 / 96.88 | 0 / 87.3 / 97.85 | 99.71 / 80.96 / 98.34 | 46.88 / 100 / 100 | 0 / 98.24 / 100 | 0 / 96.48 / 96.88 | 0 / -2.93 / 0 | 0 / 100 / 100 |
+| C | Familiar | 4 | 0 | 0 / 100 / 100 | 0 / 100 / 100 | 0 / 100 / 99.8 | 0 / 100 / 100 | 100 / 100 / 99.9 | 47.66 / 100 / 100 | 0 / 100 / 100 | 0 / 100 / 93.36 | 0 / 100 / 100 | 0 / 0 / 0 |
+| C | Familiar | 4 | 32 | 0 / 98.24 / 100 | 0 / 96.68 / 100 | 0 / 85.74 / 98.63 | 0 / 85.74 / 99.61 | 100 / 91.31 / 99.9 | 47.66 / 100 / 100 | 0 / 98.24 / 100 | 0 / 96.48 / 93.36 | 0 / 85.74 / 100 | 0 / 100 / 100 |
+| C | New | 1 | 0 | 0 / 25.68 / 42.29 | 0 / 23.24 / 29.69 | 0 / 33.2 / 41.02 | 0 / 32.03 / 37.89 | 99.22 / 94.34 / 64.45 | 46.88 / 99.61 / 90.63 | 0 / 26.17 / 42.38 | 0 / 23.44 / 24.61 | 0 / 0.39 / 0.78 | 0 / 0 / 0 |
+| C | New | 1 | 32 | 0 / 34.38 / 33.2 | 0 / 18.16 / 13.87 | 0 / 20.7 / 16.21 | 0 / 18.75 / 14.45 | 99.22 / 50.1 / 41.41 | 46.88 / 99.61 / 92.09 | 0 / 33.2 / 32.03 | 0 / 19.14 / 4.69 | 0 / -4.3 / 4.1 | 0 / 51.95 / 13.87 |
+| C | New | 4 | 0 | 0 / 26.17 / 37.7 | 0 / 24.02 / 17.58 | 0 / 31.64 / 18.16 | 0 / 29.49 / 17.77 | 99.22 / 96.39 / 43.85 | 47.66 / 99.61 / 90.63 | 0 / 25.39 / 37.5 | 0 / 23.05 / 19.53 | 0 / 24.02 / 17.58 | 0 / 0 / 0 |
+| C | New | 4 | 32 | 0 / 34.38 / 29.79 | 0 / 19.14 / 8.01 | 0 / 17.58 / 9.96 | 0 / 15.23 / 10.35 | 99.12 / 49.41 / 32.91 | 47.66 / 99.61 / 89.75 | 0 / 32.03 / 29.88 | 0 / 17.58 / 7.03 | 0 / 15.63 / 5.86 | 0 / 56.93 / 10.74 |
+| G | Familiar | 1 | 0 | 99.8 / 100 / 61.23 | 99.61 / 100 / 51.56 | 93.95 / 100 / 98.05 | 93.16 / 100 / 98.05 | 86.33 / 100 / 94.04 | 100 / 100 / 76.76 | 100 / 100 / 74.61 | 98.83 / 99.22 / 53.52 | -0.39 / 0 / -48.44 | 0 / 0 / 0 |
+| G | Familiar | 1 | 32 | 96.58 / 100 / 0 | 94.34 / 100 / 0 | 84.38 / 100 / 47.66 | 81.25 / 100 / 42.38 | 81.64 / 100 / 100 | 100 / 100 / 60.94 | 97.27 / 100 / 0 | 94.53 / 99.61 / 0 | -4.1 / 0 / -93.95 | 100 / 100 / 12.11 |
+| G | Familiar | 4 | 0 | 100 / 100 / 99.02 | 100 / 100 / 98.44 | 94.34 / 100 / 98.83 | 97.07 / 100 / 98.44 | 81.84 / 100 / 90.43 | 100 / 100 / 83.89 | 100 / 100 / 100 | 94.92 / 99.22 / 98.44 | 100 / 100 / 98.44 | 0 / 0 / 0 |
+| G | Familiar | 4 | 32 | 98.73 / 100 / 15.63 | 97.46 / 100 / 8.2 | 84.77 / 100 / 68.95 | 85.16 / 100 / 61.72 | 76.95 / 100 / 100 | 100 / 100 / 72.07 | 98.05 / 100 / 15.04 | 92.58 / 100 / 8.2 | 97.46 / 92.19 / 8.2 | 100 / 100 / 29.88 |
+| G | New | 1 | 0 | 85.25 / 32.13 / 28.81 | 76.95 / 21.68 / 18.55 | 90.63 / 40.63 / 57.62 | 91.6 / 35.35 / 58.01 | 91.99 / 77.64 / 92.87 | 90.23 / 74.61 / 58.69 | 82.23 / 32.62 / 39.45 | 78.91 / 20.31 / 18.75 | 3.71 / -0.78 / -28.52 | 0 / 0 / 0 |
+| G | New | 1 | 32 | 82.23 / 30.08 / 16.6 | 70.7 / 9.18 / 2.73 | 73.24 / 16.02 / 12.7 | 74.02 / 12.89 / 10.74 | 80.76 / 42.48 / 82.81 | 90.23 / 77.64 / 61.23 | 80.47 / 31.84 / 22.07 | 69.14 / 7.03 / 0.39 | -7.81 / 0.39 / -7.23 | 100 / 22.46 / 1.37 |
+| G | New | 4 | 0 | 83.98 / 29.39 / 19.04 | 76.56 / 18.36 / 11.72 | 90.63 / 39.06 / 25.78 | 90.82 / 32.81 / 24.22 | 90.82 / 76.37 / 94.82 | 92.19 / 73.73 / 58.69 | 81.25 / 27.73 / 26.56 | 74.22 / 17.58 / 13.67 | 76.56 / 18.36 / 11.72 | 0 / 0 / 0 |
+| G | New | 4 | 32 | 87.01 / 31.25 / 9.28 | 77.15 / 9.96 / 2.34 | 79.49 / 17.19 / 11.33 | 76.56 / 14.65 / 10.74 | 84.47 / 45.41 / 91.99 | 92.19 / 76.86 / 57.52 | 87.7 / 30.86 / 13.67 | 77.73 / 7.03 / 0.39 | 76.56 / 8.4 / 2.34 | 100 / 24.8 / 1.95 |
+
+Check all [decisions](results/R3X/per_panel.csv), [conditional intervals](results/R3X/intervals.json), [paired differences](results/R3X/differences.csv) and all [predictions and fits](results/R3X/). Intervals resample worlds in a cell, with no adjustment for many comparisons. Wait also changes the volume of distracting text. This test cannot isolate time from interference. The new phrasing set keeps the original two picture-teaching forms. The other 38 forms are distinct.
+
+### Mechanism and assumptions
+
+The R3A D body, with its original supervised practice for pictures, words and pen commands, stays frozen. Each learner controls the same directed 4 × 64 × 64 conductances and a single traveling charge of 4 × 64. Each silent step subtracts the charge leaving each source and adds arrivals along learned links. Its global speed is learned. The three-letter address code, sorted lexical receptors from practice, up to two proposed operand positions per message, link rewrite, visual eligibility, four pooled text regions, event boundaries, blank ticks, short three-picture display and zero start are built in. The new C/G listener adds 35,496 / 35,478 parameters. It learns participation, direction, how much to write, and how much of an existing pulse to replace. A learned power sharpens the final read. A small uncertainty output sees the top two charges at occupied rows, their sum across all occupied rows and total charge. No answer search, supplied edges, two-clue label, intermediate destinations, private history or separate first-clue register. The only new target is final location or refusal. One combined state, 23,333 numbers. No second model runs at inference.
+
+### Reproduce
+
+Use the R3A D files in the private work directory. Run `overlap_train.py smoke --device cpu` for a synthetic update, then `overlap_test.py --check --device cpu` for generator invariants. Fit `overlap_train.py fit --jobs CPE1 GPE2 CPE3` and the complementary list `GPE1 CPE2 GPE3`. Evaluate both lists with `overlap_test.py --jobs ...` and run `overlap_report.py` on CPU for the public recount. The lessons and hyperparameters are in [overlap_world.py](overlap_world.py), [overlap_train.py](overlap_train.py) and the [prospective log](../LOG.md). Final controllers stay in the private R3X directory.
+
 ## R3TRD • where a question can change the answer
 
 [Replay](region_diagnostic.py) · [Environment checks](region_inputs.py) · [All eight combinations and paired intervals](results/R3TRD/per_panel.csv)

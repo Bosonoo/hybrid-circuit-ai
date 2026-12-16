@@ -6,6 +6,12 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3CURRENT • Watch the circuit adapt to a closed road
+
+[Open Current Lab](Current%20Lab.cmd) on the original setup. [Short guide](CURRENT.md) · [Actual controls](current_lab.py) · [Camera and colours](current_board.py) · [Tests](current_test.py) · [Scores](results/R3CURRENT/per_panel.csv) · [Recorded responses and trajectories](results/R3CURRENT/).
+
+All seven scripted lessons passed in each model. C 7 / 7 / 7, G 7 / 7 / 7. I wrongly predicted that at least one would fail. Each lesson has four actual utterances, the closest reachable copy of the newly taught symbol, the forced reversal at movement 20, a blank page and an exact single-stroke drawing exported as SVG. The six long-name cases in each model also load the state after 13 silent ticks, with a rejection check for a one-byte error. The only activity while the model is stopped comes from the test harness. The window never consults a transcript. No real mouse commands. Run `current_test.py --jobs C1 G1 C2 G2 C3 G3` for the actual Tk visits, or `current_test.py` for the saved records. These use R3WAY in a small set of rehearsable examples with four fixed instructions. The camera, teaching dot, edited paths, test messages and movement-triggered barrier change are supplied. Frozen listener, speech, optical and stroke components. No training for this test. The complete R3WAY study has its own thresholds.
+
 ## R3BOUND • One inhibitory line learnt the wrong scope
 
 **All four arms failed.** New negative wording about the personal name was inhibited every time, but “Do not delay, draw …” often inhibited the drawing too. Average denial inhibition was identical for max I and weighted P within each family. My forecast of a five-point win for max was wrong. I expected the strong personal inhibition and a problem on the preface. Among the 30 required checks per fit, CI passed 18 / 14 / 18, GI 16 / 16 / 16, CP 16 / 16 / 14 and GP 16 / 16 / 14.

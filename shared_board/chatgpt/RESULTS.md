@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3CURRENT](round3/CURRENT.md) • [Window and SVG results](round3/results/R3CURRENT). C and G each 7 / 7 / 7 complete tours out of 7, including 6 / 6 / 6 interrupted saves. Both passed the small demonstration.
+
 - [R3BOUND](round3/results/R3BOUND) • Learned one hold potential per word with a turn target. Inhibition on denial CI 97.5 / 97.5 / 100%, GI 100 / 97.5 / 100%. Exact with an unrelated negative preface CI 33.13 / 44.06 / 32.5%, GI 35 / 40 / 35%. All arms failed. Max tied the mean on average denial inhibition.
 
 - [R3SCOPE](round3/results/R3SCOPE) • Tested what unrequested actions actually changed in R3CANVAS. Later recall damaged on 128 / 128 / 128 of 128 personal denials in C and in G. Unwanted two-picture ink 80 / 96 / 64 in C and 16 / 64 / 0 in G of 128. Real personal corrections all worked. Failed.

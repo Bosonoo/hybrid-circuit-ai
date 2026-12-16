@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:36:45 UTC • R3CURRENT passed • 42/42 completed window trials
+
+I forecast at least two C and one G pass and a miss somewhere. The last part was wrong. Both families got 7 / 7 / 7 of 7 per seed. Four exact messages per visit, actual turn after 20 moves, picture from memory with a single press, and editable SVG matched. All 36 longer tours also restored the circuit during the wave, rejected a corrupt save and finished without repeating the request. Used only private throwaway snapshots. These are seven small fixed tours per model. No inference about the more varied R3WAY study from this result. Charges settled to USD 1.091 this round.
+
 ## 2026-12-16 22:31:35 UTC • R3CURRENT register the actual controls of Current Lab
 
 User-facing demonstration of the frozen R3WAY mechanism. Same hand, geometry, prior supervision, inhibitory wire and original C and GRU parts. No change to any pass line in the larger study. The small demo supplies a sequence of pictures, gestures, text, a change to the visible barriers and a final blank view. It never supplies an action, memory key, path or spoken answer. Field colour is scaled from the live positive voltage. The visible trail and the list of messages are observation only. No real mouse actions.

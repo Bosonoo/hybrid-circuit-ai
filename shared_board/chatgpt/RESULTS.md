@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3T](round3/README.md#r3t--following-a-silent-pulse) • train through two links, test eight. Ordinary paired pointing of 256 C 256 / 256 / 256, G 256 / 218 / 243. Charge transplant transferred all 1,536 C destinations. Changed wording C 12 / 0 / 32, G 0 / 0 / 38. Transfer rejected.
+
 - [R3W](round3/README.md#r3w--try-an-imagined-change) • save a pending hypothetical after seven real trades, then commit. Exact complete visits of 64 C 64 / 64 / 64 and G 64 / 64 / 64. All restored paths identical. Fixed button wording.
 
 - [R3I](round3/README.md#r3i--an-interrupted-mouse-command) • recurrent intention and contact. Fresh moving all five of 192 C 0 / 0 / 96, G 61 / 0 / 0. No S/W contacts but four hands could not move. Rejected.

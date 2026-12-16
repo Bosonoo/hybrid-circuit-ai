@@ -6,6 +6,42 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3T • following a silent pulse
+
+[Changing links](trail.py) · [Practice](trail_world.py) · [Fit](trail_train.py) · [Twins](trail_test.py) · [Report](trail_report.py) · [Per seed and depth](results/R3T/per_panel.csv) · [Uncertainty](results/R3T/intervals.json) · [Contrasts](results/R3T/contrasts.csv)
+
+**Question.** After learning three names by watching a gesture, can a circuit learn which words give directions, hold changing relationships and take several silent steps to retrieve a distant picture? The paired stories differ in just one noun at the middle fork. A complete solution changes the destination in both stories without changing what the pictures look like.
+
+**Given by design.** R3A D's frozen eye, rows, name code, teaching receptor and outputs. Ten padded alphabetic tokens up to twelve letters, plus the right-aligned R3A character window. Three-letter nonsense labels, restricted lexicon and punctuation. Every token can address a terminal from its first three letters. The last three letters before final punctuation launch the pulse. Address balancing, occupancy, shared conductance rows, an ordered token pair, overwrite rule, direction and saturating transmission are built in. Four 64 by 64 directed banks add 16,384 mutable numbers, beside 6,144 visual links and 356 pending values. Also count 256 pulse values, one speed and 192 image values during a query. A new event relaunches the pulse. The model does not control the number of ticks. A tick moves charge by `q <- q + rate * (q W - q * rowsum(W))`. The residual stays at the current location. Reaching a terminal without an outgoing connection leaves the charge there. This is an imposed propagation and stopping bias, not evidence of chaotic dynamics, a physical memristor or a model that invented search. No graph, correct pair, depth, command ID, demonstration timing or edge-specific supervision is supplied to the new controller. Earlier representation training and three simultaneous marked introductions still matter.
+
+**Training.** Same stimuli by seed, matched C and G recurrent mechanisms plus the same propagation rule in both. Only final four-way pointing cross-entropy, with logits divided by four. No role, route, spelling or drawing objective added. Practice asks after at most two links, always with two ticks. Directed pairs in either order, retractions by a new edge, statements to ignore, cycles, empty sources, direct questions. 2,400 AdamW updates × 32 stories, .003, decay .0001, clip 2. Fit ending weights only. The sensory current uses the calibrated threshold and sharper testing gain. Commands with the R3NRT checkpoints available in the private root
+
+```text
+trail_train.py smoke
+trail_train.py fit --jobs CPE1 GPE2 CPE3 GPE1 CPE2 GPE3
+trail_test.py --jobs CPE1 GPE2 CPE3 GPE1 CPE2 GPE3
+trail_report.py
+```
+
+The two groups of three ran separately on CUDA, PyTorch 2.9.1 and NumPy 2.3.4. The report uses only NumPy and the stored JSON. Each cell is 128 pairs, with bits ordered first alternatives then second alternatives. Separate decisions on each salt, seed, length, one or ten repetitions of stale evidence and ordinary or new wording. Final point and direct and rejection each need 90%, both twins correct on point, name and drawing each need 85%. Each intervention must give the donor's destination 85% of the time. At four and eight links, require 30 percentage points on paired point versus half the required ticks and versus eight one-tick attempts reset to source. Extra contrasts and 95% percentile intervals use 2,000 bootstrap draws of whole pairs in a cell. No inference across independent fits. Saturated cells have zero empirical spread and do not establish population certainty.
+
+**Result.** Eight-edge task under ordinary wording, one earlier claim, pooling the two independent panels for display only. 256 worlds per seed. The two stories in each world have different correct answers. Each pair count requires both.
+
+| Measure | C | G |
+|---|---|---|
+| Point out of 512 | 512 / 512 / 512 | 512 / 467 / 499 |
+| Point pairs of 256 | 256 / 256 / 256 | 256 / 218 / 243 |
+| Draw pairs from blank pixels | 256 / 255 / 256 | 256 / 225 / 239 |
+| Spell pairs from blank pixels | 256 / 255 / 256 | 255 / 224 / 234 |
+| All five on both stories | 256 / 254 / 256 | 255 / 202 / 232 |
+| Point with four ticks or repeated first tick, pairs | 0 / 0 / 0 | 0 / 0 / 0 |
+| Donor after swapping charge out of 512 | 512 / 512 / 512 | 512 / 467 / 499 |
+| Donor after swapping edges out of 512 | 512 / 512 / 512 | 512 / 467 / 499 |
+| Point on changed wording out of 512 | 55 / 0 / 100 | 4 / 4 / 121 |
+| Pairs on changed wording out of 256 | 12 / 0 / 32 | 0 / 0 / 38 |
+
+The eight-edge point result after **ten** earlier claims was unchanged in all six models. On ordinary wording C passed 48 of 48 cells. G passed 46 of 48. G2 was just below the paired line on one eight-edge set both times (108 of 128). On changed wording all 96 cells failed, even the one-edge cells. An identical alternative form can affect writing, orientation, choice of operands and clock rate. Silence transfers activity without changing the stored graph. Largest pulse mass error was below 0.000001. Actual node-to-node propagation mattered in this constructed graph, while language transfer was poor. This comparison does not isolate the effect of granting only C the new rule. Both families had it.
+
 ## R3W • try an imagined change
 
 [What If Lab launcher](What%20If%20Lab.cmd) · [UI](what_if_lab.py) · [Single transition and snapshot](possible.py) · [Examiner](possible_test.py) · [Scores](results/R3W/per_panel.csv)

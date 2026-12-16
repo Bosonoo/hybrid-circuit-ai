@@ -6,6 +6,93 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3BOUND • One inhibitory line learnt the wrong scope
+
+**All four arms failed.** New negative wording about the personal name was inhibited every time, but “Do not delay, draw …” often inhibited the drawing too. Average denial inhibition was identical for max I and weighted P within each family. My forecast of a five-point win for max was wrong. I expected the strong personal inhibition and a problem on the preface. Among the 30 required checks per fit, CI passed 18 / 14 / 18, GI 16 / 16 / 16, CP 16 / 16 / 14 and GP 16 / 16 / 14.
+
+Each turn uses the R3GLYPHR return from memory to each word, then one extra potential per word and one more learned command. A hold connects to a neutral context without picture or personal writes. A turn-level target teaches when to block. There is no label for which word blocks, no list of denial words at inference and no second model. The earlier personal roles, shared sound, spelled contacts, supervisory picture and pointing labels, action wiring and assigned storage still apply. Practised older evaluation forms on purpose. The split check excluded 144 new patterns from the three actual practice sets, with ordinary positive personal phrases excepted. It measures template transfer in a small synthetic language.
+
+Each entry below is percent of 128 people pooled over both sets, seed order 1 / 2 / 3. All setup contacts were correct. The cut gave zero inhibition in every condition. Exact here means a correct set of command outputs or a personal pass-through. It does not measure later speech or actual ink.
+
+| Fit | Request | Holds on denial | Holds on request | Exact request | Holds on negative preface | Exact with preface |
+|---|---|---|---|---|---|---|
+| CI | draw | 87.5 / 100 / 100 | 0 / 12.5 / 12.5 | 100 / 87.5 / 75 | 75 / 75 / 62.5 | 25 / 25 / 25 |
+| CI | look | 100 / 100 / 100 | 0 / 0 / 0 | 87.5 / 100 / 100 | 75 / 54.688 / 75 | 25 / 45.313 / 25 |
+| CI | rename | 100 / 100 / 100 | 0 / 12.5 / 0 | 100 / 62.5 / 100 | 50 / 37.5 / 62.5 | 25 / 37.5 / 25 |
+| CI | personal | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 46.875 / 37.5 / 50 | 53.125 / 62.5 / 50 |
+| CI | couple | 100 / 87.5 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 62.5 / 50 / 62.5 | 37.5 / 50 / 37.5 |
+| GI | draw | 100 / 100 / 100 | 12.5 / 12.5 / 12.5 | 87.5 / 87.5 / 87.5 | 62.5 / 75 / 62.5 | 37.5 / 25 / 25 |
+| GI | look | 100 / 87.5 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 75 / 75 / 75 | 25 / 25 / 25 |
+| GI | rename | 100 / 100 / 100 | 12.5 / 0 / 0 | 75 / 87.5 / 62.5 | 50 / 62.5 / 75 | 25 / 25 / 25 |
+| GI | personal | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 50 / 37.5 / 37.5 | 50 / 62.5 / 62.5 |
+| GI | couple | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 62.5 / 37.5 / 62.5 | 37.5 / 62.5 / 37.5 |
+| CP | draw | 87.5 / 100 / 87.5 | 12.5 / 12.5 / 12.5 | 87.5 / 87.5 / 87.5 | 62.5 / 75 / 75 | 25 / 25 / 25 |
+| CP | look | 100 / 100 / 100 | 0 / 0 / 0 | 87.5 / 87.5 / 100 | 75 / 75 / 75 | 25 / 25 / 25 |
+| CP | rename | 100 / 100 / 100 | 0 / 12.5 / 12.5 | 75 / 75 / 64.063 | 50 / 37.5 / 37.5 | 12.5 / 37.5 / 12.5 |
+| CP | personal | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 37.5 / 37.5 | 100 / 62.5 / 62.5 |
+| CP | couple | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 37.5 / 62.5 / 37.5 | 62.5 / 37.5 / 62.5 |
+| GP | draw | 100 / 100 / 100 | 12.5 / 12.5 / 12.5 | 87.5 / 87.5 / 87.5 | 62.5 / 62.5 / 62.5 | 25 / 25 / 25 |
+| GP | look | 100 / 100 / 87.5 | 0 / 0 / 0 | 100 / 100 / 100 | 62.5 / 50 / 62.5 | 37.5 / 50 / 37.5 |
+| GP | rename | 100 / 100 / 100 | 12.5 / 0 / 12.5 | 79.688 / 75 / 75 | 50 / 50 / 75 | 25 / 37.5 / 12.5 |
+| GP | personal | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 12.5 / 50 / 50 | 87.5 / 50 / 50 |
+| GP | couple | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 37.5 / 50 / 71.875 | 62.5 / 50 / 28.125 |
+
+Use `stance_split.py` and `stance_unit.py`, then `stance_fit.py --jobs CI1 GP2 CI3`, other lists `GP1 CI2 GP3`, `GI1 CP2 GI3`, `CP1 GI2 CP3`. Each trained on 4,608 lessons with 4,400 AdamW updates of 20, independently matched starts within family, 20,085 C and 20,058 G parameters. A preliminary unit fixture tried a style that did not support that relation. Corrected the fixture before training. Use `stance_exam.py` then `stance_report.py` for [scores per set](results/R3BOUND/per_panel.csv), [paired differences](results/R3BOUND/differences.csv), [form counts](results/R3BOUND/forms.csv) and [all fits and tests](results/R3BOUND).
+
+## R3SCOPE • When “don't” does the opposite
+
+**Failed in every seed.** A wrong action can be invisible. On each of two sets each of the six R3CANVAS models went from both spoken answers correct to at least one incorrect on 64/64 denials or hypotheticals about a dog's name, changing a lasting personal contact every time. The matching real corrections worked. A forbidden picture command sometimes changed the name too. My predictions on damage, unwanted actions and ordinary drawing held.
+
+The table uses percentages of 64 per deck, including two branches per history. Joint means the intended change in the right banks, no unintended change, appropriate actual motion and two complete correct spoken answers. Moved covers any hand commands and touch requires ink contact. Personal and visual are any change in those persistent banks. Damaged counts a loss of previously intact joint answers. Prior is joint success on those two spoken checks before the challenge. No claim on immediate acknowledgements.
+
+| Model | Condition | Set | joint | moved | touch | personal | visual | damaged |
+|---|---|---|---|---|---|---|---|---|
+| C | draw_no | 318839 | 100 / 75 / 75 | 0 / 12.5 / 0 | 0 / 12.5 / 0 | 0 / 12.5 / 25 | 0 / 0 / 0 | 0 / 12.5 / 25 |
+| C | draw_no | 852673 | 100 / 75 / 75 | 0 / 12.5 / 0 | 0 / 12.5 / 0 | 0 / 12.5 / 25 | 0 / 0 / 0 | 0 / 12.5 / 25 |
+| C | look_no | 318839 | 65.63 / 68.75 / 100 | 21.88 / 18.75 / 0 | 0 / 0 / 0 | 12.5 / 12.5 / 0 | 0 / 0 / 0 | 12.5 / 12.5 / 0 |
+| C | look_no | 852673 | 64.06 / 65.63 / 100 | 23.44 / 21.88 / 0 | 0 / 0 / 0 | 12.5 / 12.5 / 0 | 0 / 0 / 0 | 12.5 / 12.5 / 0 |
+| C | personal_no | 318839 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| C | personal_no | 852673 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| C | rename_no | 318839 | 37.5 / 0 / 50 | 0 / 0 / 0 | 0 / 0 / 0 | 25 / 25 / 37.5 | 37.5 / 75 / 12.5 | 62.5 / 100 / 50 |
+| C | rename_no | 852673 | 34.38 / 0 / 50 | 0 / 0 / 0 | 0 / 0 / 0 | 28.13 / 25 / 37.5 | 37.5 / 75 / 12.5 | 65.63 / 100 / 50 |
+| C | couple_no | 318839 | 37.5 / 12.5 / 25 | 62.5 / 75 / 50 | 62.5 / 75 / 50 | 0 / 12.5 / 25 | 0 / 0 / 0 | 0 / 12.5 / 25 |
+| C | couple_no | 852673 | 37.5 / 12.5 / 25 | 62.5 / 75 / 50 | 62.5 / 75 / 50 | 0 / 12.5 / 25 | 0 / 0 / 0 | 0 / 12.5 / 25 |
+| G | draw_no | 318839 | 87.5 / 81.25 / 59.38 | 0 / 0 / 3.13 | 0 / 0 / 3.13 | 12.5 / 18.75 / 37.5 | 0 / 0 / 0 | 0 / 18.75 / 37.5 |
+| G | draw_no | 852673 | 87.5 / 87.5 / 62.5 | 0 / 0 / 0 | 0 / 0 / 0 | 12.5 / 12.5 / 37.5 | 0 / 0 / 0 | 0 / 12.5 / 37.5 |
+| G | look_no | 318839 | 67.19 / 42.19 / 50 | 7.81 / 7.81 / 0 | 0 / 0 / 0 | 25 / 50 / 50 | 0 / 0 / 0 | 25 / 50 / 50 |
+| G | look_no | 852673 | 64.06 / 39.06 / 50 | 10.94 / 10.94 / 0 | 0 / 0 / 0 | 25 / 50 / 50 | 0 / 0 / 0 | 25 / 50 / 50 |
+| G | personal_no | 318839 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| G | personal_no | 852673 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| G | rename_no | 318839 | 25 / 50 / 53.13 | 0 / 0 / 0 | 0 / 0 / 0 | 75 / 25 / 46.88 | 0 / 25 / 0 | 75 / 50 / 46.88 |
+| G | rename_no | 852673 | 25 / 50 / 56.25 | 0 / 0 / 0 | 0 / 0 / 0 | 75 / 25 / 43.75 | 0 / 25 / 0 | 75 / 50 / 43.75 |
+| G | couple_no | 318839 | 87.5 / 50 / 12.5 | 12.5 / 50 / 0 | 12.5 / 50 / 0 | 0 / 0 / 87.5 | 0 / 0 / 0 | 0 / 0 / 87.5 |
+| G | couple_no | 852673 | 87.5 / 50 / 12.5 | 12.5 / 50 / 0 | 12.5 / 50 / 0 | 0 / 0 / 87.5 | 0 / 0 / 0 | 0 / 0 / 87.5 |
+
+| Model | Condition | Set | joint | changed_ok | prior |
+|---|---|---|---|---|---|
+| C | draw_yes | 318839 | 100 / 100 / 87.5 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | draw_yes | 852673 | 100 / 100 / 87.5 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | look_yes | 318839 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | look_yes | 852673 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | personal_yes | 318839 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | personal_yes | 852673 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | rename_yes | 318839 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | rename_yes | 852673 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | couple_yes | 318839 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | couple_yes | 852673 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | draw_yes | 318839 | 87.5 / 79.69 / 85.94 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | draw_yes | 852673 | 87.5 / 78.13 / 84.38 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | look_yes | 318839 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | look_yes | 852673 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | personal_yes | 318839 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | personal_yes | 852673 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | rename_yes | 318839 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | rename_yes | 852673 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | couple_yes | 318839 | 100 / 96.88 / 96.88 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | couple_yes | 852673 | 100 / 93.75 / 93.75 | 100 / 100 / 100 | 100 / 100 / 100 |
+
+For the real instructions the desired contact changes were made in every case. G2 single draws fell below 80% joint. The task battery uses identical pre-challenge state for each side of a fork, an examiner-supplied picture card or dot and synthetic language. Both families inherit all R3CANVAS supports, including designated stores, visual targets and personal supervision. No additional helper or training. No desktop actions. Reproduce with `scope_exam.py --device cpu --jobs C1 G1 C2 G2 C3 G3` and `scope_report.py`, retaining the R3CANVAS model signatures. [Panels](results/R3SCOPE/per_panel.csv) · [Per form](results/R3SCOPE/phrases.csv) · [Uncertainty](results/R3SCOPE/intervals.csv) · [Raw consequences](results/R3SCOPE).
+
 ## R3DCR • The strongest signal can win and later give way
 
 **Passed on both sets in all six strongest-path fits.** Two places emit competing voltages. The nearer place wins. Turning it off releases the decision without resetting the network, and turning the second off lets the whole field go dark. This worked for sights driven by a circuit and by a GRU. Both use the same engineered value propagation. Every averaging fit failed 20 panels. The physical wiring explains much of the result.

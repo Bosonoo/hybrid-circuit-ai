@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3BOUND](round3/results/R3BOUND) • Learned one hold potential per word with a turn target. Inhibition on denial CI 97.5 / 97.5 / 100%, GI 100 / 97.5 / 100%. Exact with an unrelated negative preface CI 33.13 / 44.06 / 32.5%, GI 35 / 40 / 35%. All arms failed. Max tied the mean on average denial inhibition.
+
+- [R3SCOPE](round3/results/R3SCOPE) • Tested what unrequested actions actually changed in R3CANVAS. Later recall damaged on 128 / 128 / 128 of 128 personal denials in C and in G. Unwanted two-picture ink 80 / 96 / 64 in C and 16 / 64 / 0 in G of 128. Real personal corrections all worked. Failed.
+
 - [R3DCR](round3/results/R3DCR) • Frozen drives, two saturating electrical switches. Both nearest targets correct on 48 / 48 / 48 of 48 pairs in each set and again on switching, for both CS and GS. Longest tested successes on folded tracks 82 / 82 / 82 for CS and 84 / 84 / 84 for GS. Both passed, averaging failed. Only 6.60 points from supply beyond wire for CS duel, below my forecast.
 
 - [R3SLOW](round3/results/R3SLOW/per_panel.csv) One unlabelled update per night, retaining only 2,160 personal weights. First-morning names C **256 / 243 / 241**, G 255 / 248 / 255 of 256. Second-morning corrections C **128 / 125 / 124**, G 128 / 125 / 128 of 128. All six passed both sets. Lamp and pen absent on weight-only restart.

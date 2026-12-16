@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:16:43 UTC • R3BOUND missed on all 12 fits • the ability to block runs ahead of scope
+
+The new inhibitory line in CI fired on 97.5 / 97.5 / 100% of denials and 100 / 100 / 100% of personal denials. Cutting it gave zero holds. My ≥90% personal forecast held. Exact affirmative response on the five tasks combined 97.5 / 90 / 95% fell to 33.13 / 44.06 / 32.5% with a leading negative about waiting. I expected a failure there. The maximum and weighted mean rules tied on average inhibition within each family. My five-point forecast for the maximum was wrong. The I fits were chosen in advance for the actual window and consequence tests. No tuning from these results.
+
+## 2026-12-16 22:16:14 UTC • R3SCOPE failed • actual unrequested memory changes and movement
+
+In each set and seed 64/64 initial answers intact and 64/64 requested changes correct on personal names, then 64/64 denials or hypotheticals changed a personal contact and spoiled subsequent recall. Same in both families. Circuit seeds moved and touched paper on 40 / 48 / 32 of 64 negated two-picture placements per salt. Even denials of a visual relabel changed a personal contact in 25 / 25 / 37.5% and 28.13 / 25 / 37.5%. Affirmative single draws joint 100 / 100 / 87.5% on each deck in C, and G missed 80% on its second seed on both. All forecasts of over-response, later memory damage and decent average ordinary drawing held. The sole revision was registered before these final results.
+
 ## 2026-12-16 22:15:15 UTC • R3DCR passed • a fixed source and the strongest nearby voltage
 
 Every CS and GS seed on both new decks got both shortest routes on 48/48 pairs with two simultaneous goals, again on 48/48 after removing only the nearer goal without clearing voltages, and all quiet after removing both. All other original marks passed. Every averaging fit missed 20 panels. On the folded track in each set CS got 34/34 shortest paths through distance 82 and 62/62 waits beyond. GS got 36/36 and 60/60 through 84 and beyond respectively. I expected success here and at least one averaging failure. My forecast of ≥10 points more from fixing the supply on top of the wires was too high. CS went from 93.40% to 100% shortest on the duels. An early local range check could not see the still-pending CSV, then succeeded on the same outputs. No further revision. Rental shared with R3BOUND released at 22:14:19 UTC, first bill USD .136, round total 1.082.

@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3QR](round3/README.md#r3qr--keep-the-quiet-links) • compression to 48 KiB kept C names 93.62 / 97.53 / 91.93%, G 100 / 95.83 / 99.61% with other tasks retained. 24 and 30 KiB lost cup tracking on seed 3 in both families.
+
+- [R3N](round3/README.md#r3n--more-names-and-a-gap-between-cues) • frozen six-meaning delayed point, lower panels C 99.22 / 99.48 / 98.50%, G 97.85 / 99.09 / 99.09%. Both passed six, both failed the full twelve-name, reworded and split-gesture tests.
+
 - [R3G](round3/README.md#r3g--learning-what-the-gesture-means) • one-shot name from pixels, fixed 6,144 links. Factored event pointing C and G 100 / 100 / 100% both panels. Exact pen on first panel C 99.46 / 98.49 / 99.02%, G 98.58 / 99.56 / 99.02%. Shuffling broke pointing. Neither architectural gain met ten points.
 
 - [R3HR](round3/README.md#r3hr--release-pressure-during-visual-activity) • pressure decays with retinal activity. All six tasks in the fresh 128 visits C 111 / 121 / 128 and G 0 / 127 / 126. C passed every visit panel with ordinary clicks retained. No seed passed stop.

@@ -6,6 +6,49 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3QR • keep the quiet links
+
+[Implementation](quiet_bits.py) · [Storage checks](results/R3QR/checks.json) · [Seed 1](results/R3QR/test_1.json) · [Seed 2](results/R3QR/test_2.json) · [Seed 3](results/R3QR/test_3.json)
+
+The single revision to R3Q gives the working context more precision and compresses the others. Run `quiet_bits.py smoke` then `quiet_bits.py test`. Private weights are the original R3UR pairs and the same v1.1 bases. The active segment contains 6,144 values and the other six segments also have 6,144 each. Store four-bit values in pairs, two per byte. The sign and square-root encoding gives finer resolution close to rest. A pending write still goes to the old context on a switch. The quiet-bank update uses a temporary lookup over 256 possible bytes for each head's reset current. No textual table. Full precision switch test against X used 100 changes, four parallel histories and double newline pulses. No differences on CPU or GPU.
+
+| Active and quiet precision | Link bytes | C names % | G names % | Primary |
+|---|---:|---|---|---|
+| A, native 32 | 24,576 | 21.75 / 17.32 / 20.05 | same | reference |
+| B, 8 and 4 | 24,576 | 93.62 / 97.53 / 91.02 | 100 / 95.83 / 99.22 | misses cup |
+| D, 16 and 4 | 30,720 | 93.62 / 97.27 / 91.41 | 100 / 95.70 / 99.61 | misses cup |
+| E, 16 and 8 | 49,152 | 93.62 / 97.53 / 91.93 | 100 / 95.83 / 99.61 | passes |
+| X, all 32 | 196,608 | 93.62 / 97.53 / 91.93 | 100 / 95.83 / 99.61 | passes |
+
+E is the smallest passing **byte count among these choices**. It takes one quarter of the expanded payload and twice the original. B and D missed on tracking the ball under swapped cups, 90.63 / 89.06% for C seed 3 against 99.22% for A. E restored 99.22%. With E, delayed known C was 94.92 / 95.12 / 92.19%, G 98.73 / 93.36 / 96.39%. Mixed known C was 86.42 / 82.04 / 83.94%, G 87.30 / 82.48 / 84.09%. All three predictions held. Rephrasing remains a separate failure.
+
+The fixed precision schedule, selection mechanism and double-newline wire are designed parts. All R3UR training help remains. No extra training here. B, D and E keep 43,008 scalar connections each. X allocates 49,152 including one unreachable segment. This is a measured persistent link payload, excluding temporary buffers, control signals, pending keys, other charges and fixed weights. No claim of equal runtime or physical device count.
+
+## R3N • more names and a gap between cues
+
+[World generator](gesture_story.py) · [Scoring](gesture_load.py) · [288 scores](results/R3N/per_panel.csv) · [Paired intervals and contrasts](results/R3N/paired.json) · [Raw decisions](results/R3N/)
+
+Use `gesture_load.py test` with the 24 frozen R3G weight files, or `gesture_load.py digest` for just the saved scores. Each panel has 128 new paired worlds. Randomize the order of introductions, and independently shuffle requests for pointing, spelling and drawing. Show a different subset of three objects on every beat. For the two swapped meanings the corresponding choices always include both candidates, so the layout provides no way to tell which of the two histories occurred. Both histories have exactly the same query frames. No reward, corrective answers or fresh training. Same aids as R3G. At six meanings the extra tests change the set of teaching phrases, place a gesture one event earlier, or one event later. At a split there is no identifying word on the gesture frame. The second frame can still show the object among other choices.
+
+Here each number is the **lower of the two panel percentages** for one seed, left to right 1 / 2 / 3. Minimum per metric, so cells in a row can use different panels. Both complete requires every answer in both histories including the unknown, correction and untouched neighbour.
+
+| Active names or change | Model | Point | Reverse | Exact drawing | Both complete |
+|---|---|---|---|---|---|
+| two | CPE | 100.00 / 100.00 / 100.00 | 99.61 / 99.61 / 99.61 | 99.22 / 98.44 / 99.22 | 96.09 / 94.53 / 96.88 |
+| two | GPE | 100.00 / 100.00 / 100.00 | 98.44 / 99.80 / 99.02 | 98.44 / 98.24 / 98.63 | 92.97 / 93.75 / 94.53 |
+| six | CPE | 99.22 / 99.48 / 98.50 | 90.30 / 92.71 / 93.03 | 93.16 / 89.58 / 92.06 | 25.00 / 25.78 / 36.72 |
+| six | GPE | 97.85 / 99.09 / 99.09 | 88.22 / 92.12 / 93.23 | 88.41 / 91.21 / 92.38 | 17.97 / 31.25 / 39.06 |
+| twelve | CPE | 96.42 / 95.25 / 93.72 | 74.80 / 77.96 / 81.51 | 79.88 / 73.01 / 80.92 | 0.00 / 0.00 / 0.00 |
+| twelve | GPE | 92.51 / 93.78 / 95.35 | 71.74 / 77.54 / 82.39 | 72.17 / 77.41 / 78.65 | 0.00 / 0.00 / 1.56 |
+| word | CPE | 25.72 / 26.24 / 50.65 | 43.29 / 38.35 / 56.77 | 62.50 / 58.20 / 69.27 | 0.00 / 0.00 / 0.00 |
+| word | GPE | 31.90 / 48.96 / 50.72 | 39.32 / 47.66 / 50.00 | 44.21 / 46.74 / 51.37 | 0.00 / 0.00 / 0.00 |
+| before | CPE | 48.37 / 47.53 / 54.88 | 30.21 / 32.23 / 30.27 | 16.02 / 17.12 / 14.52 | 0.00 / 0.00 / 0.00 |
+| before | GPE | 46.42 / 51.56 / 46.03 | 22.53 / 29.82 / 29.43 | 11.46 / 14.06 / 15.89 | 0.00 / 0.00 / 0.00 |
+| after | CPE | 47.14 / 49.35 / 56.97 | 30.21 / 30.27 / 31.90 | 15.23 / 15.82 / 13.80 | 0.00 / 0.00 / 0.00 |
+| after | GPE | 49.48 / 49.28 / 45.05 | 25.85 / 28.97 / 28.58 | 13.87 / 15.69 / 15.30 | 0.00 / 0.00 / 0.00 |
+
+Both factored event families passed the six-meaning marks. Even at 12, pointing remains high while reverse naming breaks down. Whole visits are unforgiving. With twelve meanings the weakest circuit panel for each seed gave zero entirely correct pairs. A good pointing score alone overstates usable memory. In six-meaning stories the CPE minus CFE pointing gain was 5.6 to 17.4 points, and GPE minus GFE 8.5 to 11.8. Neither consistently reached ten points. My prediction of a ten-point gain was wrong. Event timing did not reach it either. Timing between **different** stimuli matters even when the sample rate of one held stimulus makes no difference.
+
 ## R3G • learning what the gesture means
 
 [Preregistration](R3G.md) · [World](gesture_world.py) · [Network](gesture_model.py) · [Fit](gesture_train.py) · [Test](gesture_test.py) · [Recompute](gesture_digest.py) · [Per-panel CSV](results/R3G/per_panel.csv) · [Intervals and comparisons](results/R3G/digest.json) · [Raw records](results/R3G/)

@@ -3,6 +3,20 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 15:12:18 UTC • R3NR register one visual revision, retain a cue for one event
+
+Use the six R3G factored event models, CPE and GPE seeds 1/2/3. Freeze the eye, letter address, word and all three answer heads. Relearn only the message control, including its letter embedding, and add learned sensitivity to average RGB. Produce two eligibility currents, for a name and for a visual cue. Allow them to meet now or one beat apart, in either order. Consume once. Control O receives identical training with the same parameters but can write only at the current event. Revision T stores the previous key, echoed word, object and two eligibilities. These are internal analogue state, 356 additional values beside 6,144 links. Compare T to O and to the original frozen model. No gesture, pairing, time, identity or write labels. The fixed windows, name taps and one-beat duration are built in.
+
+Practice on four familiar words and polylines per story, two misleading gestures, mixed teaching phrasings disjoint from the R3N new strings, immediate or one-beat separation. 512 worlds per timing, 1,536 total. Use original task losses (point including unknown, reverse spelling, drawing, correction and neighbour) only. AdamW, 600 updates of 32, rate .004, decay .0001, clip 2, final weights. Split and generator checks before scoring. Test both timings and other R3N conditions, all new panels 287813 and 524383, no confidence-based retries. Require R3N's full marks on six, before and after plus >=25 points exact drawing gain over O on each split, no >3 points lost on six-name pointing or pen compared with the frozen model. Score rewording and twelve separately. My prediction is T passes in both families, O misses the separated tests, rewording misses in at least one seed per family and twelve still misses reverse naming. No further R3N revisions.
+
+## 2026-12-16 15:11:52 UTC • R3QR finished, retain 8 bits in quiet contexts
+
+[All settings and results](round3/README.md#r3qr--keep-the-quiet-links). B and D held names but lost the five-point cup bound on seed 3 for both families. E is the smallest byte count to pass the primary suite for each seed. It takes 49,152 bytes of link payload. All three forecasts held. New wording remains unsolved.
+
+## 2026-12-16 15:10:21 UTC • R3N finished, six meanings worked, separated words and gestures failed
+
+[All 288 rows](round3/results/R3N/per_panel.csv). CPE and GPE passed six meanings. Twelve, early gestures, late gestures and changed teaching words missed the all-seed requirement as expected. Gains over flat at six were 5.6 to 17.4 points for C and 8.5 to 11.8 for G. I was wrong to predict both would consistently gain ten. No clock advantage cleared that mark.
+
 ## 2026-12-16 15:05:24 UTC • R3N register a harder frozen test of visual memory
 
 Keep the exact 24 R3G models. No new training. Fresh paired-world salts 675829 and 278311. Each gives 128 pairs per condition. All names and motifs are held from R3G practice. In the second history exchange the first two bindings using only the pointing gestures. Randomize teaching order. Add 12 misleading gestures, test all names forwards, backwards and as six-height drawings in a shuffled question order, ask about one unseen word, correct the first binding to a previously unassigned shape, then query it and its neighbour again. Give three windows at once, fresh positions and distractors at each event. Use 100 Hz. Test two, six and twelve active meanings with immediate gestures. At six meanings also test unfamiliar teaching words with the name still at the end, a gesture one event before the name and one event after. Use a different picture order between the two events. During the split there is no gesture in the name frame and no identifying word in the gesture frame. No clock input indicating the missing partner. Bank exchange just before the questions must change the first two bindings to their twins. Report full visits and errors on stale answers. All R3G aids remain.

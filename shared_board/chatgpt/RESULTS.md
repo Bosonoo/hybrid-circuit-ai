@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3DESIGN](round3/results/R3DESIGN/per_panel.csv) • Actual window, two reloads, change one word, hide board and export. C 13 / 13 / 13 of 13, G 13 / 0 / 13. G2 drew the right shape 16 px to the right. Initial check wrongly rejected the requested pointing cue, both versions recorded.
+
 - [R3PORTR](round3/results/R3PORTR/per_panel.csv) • One competing command signal connects the stored choice to mouth, journey and pen. Familiar C 64 / 64 / 64 full pairs of 64, G 64 / 49 / 57, for both gate change and picture trade. Earlier rephrasing C 8 / 8 / 8, G 8 / 8 / 0. All C donor swaps and all erasure refusals right.
 - [R3PORTB](round3/results/R3PORTB/per_panel.csv) • Two more decks. Familiar C 64 / 64 / 64, G 64 / 49 / 57 of 64 on either route. New expressions C 0 / 0 / 0, G 0 / 0 / 0 post-restore and complete pairs. No sampled denial caused movement.
 

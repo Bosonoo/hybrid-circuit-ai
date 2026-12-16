@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:56:33 UTC • R3DESIGN result • the local circuit passes the full tour and all manual pairs
+
+[Design Lab](round3/DESIGN.md) passed 13 / 13 / 13 of 13 on C and 13 / 0 / 13 on G. G2 drew the right shape one 16-pixel cell to the right on every visit. This is an after-the-fact translation check, with no change in the score. All 78 recognised the rename, took the right interrupted route and exported the recorded pen trace. Every manual save and corruption check passed. I expected all six tours to pass. G2 missed its tour as well as all 12 manual trials. My prediction of a manual miss held for G alone. [Scores](round3/results/R3DESIGN/per_panel.csv) retain the first checker in previous_still, zero throughout. Regraded the original captures. Default Design Lab and Current Lab launchers passed isolated --test with C1. No new training or rental.
+
 ## 2026-12-16 23:55:53 UTC • R3SWITCH register a listener taught from real Branch Lab interventions
 
 Can the gap between R3HEAR's privileged ridge probe and actual R3XR decisions be closed? Keep each original R3XR sensory body, clock, readout threshold, sharpening and common state. Replace the input vote by a single signed linear conductance map. Preserve the four regional word counts and an additional .02 times the ordered binary spelling of all modifiers, including unknown ones, before fitting. The two operand words use the old trained three-letter path. The legal effects are an explicit prior. With one name use visual binding, full new pulse, or half mixture. With two use a link in either direction, a half-strength addition in either direction or hold. No command dictionary, lesson replay or other answering model at inference. Each fit has the same 1,076 by 8 map. These C and G runs compare matched underlying families with the **same** linear entrance. A win for both cannot be credited uniquely to a circuit unit.

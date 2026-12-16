@@ -6,6 +6,47 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3LINKR • The old speaker stays steady but a denial can trigger the hand
+
+This is the single revision of the two personal roles with open paths. A global utterance signal, occupancy, pointer and current requirements, and broader training restore all eight earlier speech or drawing scores exactly on all six fits. This is a bundled change with extra action and subject labels. The seven familiar CPU window scenarios pass every test in every fit. An explicit refusal still causes real trouble.
+
+| Model | Condition | Set | visual | first_paired | changed_paired | neighbour_paired | joint | donor_draw | retired_spoken |
+|---|---|---|---|---|---|---|---|---|---|
+| C | open | 149113 | 96.88 / 100 / 78.13 | 96.88 / 100 / 100 | 96.88 / 100 / 100 | 100 / 100 / 100 | 93.75 / 100 / 75 | 96.88 / 100 / 100 | 96.88 / 100 / 100 |
+| C | open | 851497 | 96.88 / 100 / 81.25 | 96.88 / 100 / 96.88 | 93.75 / 100 / 96.88 | 100 / 100 / 100 | 93.75 / 100 / 78.13 | 96.88 / 100 / 96.88 | 93.75 / 100 / 96.88 |
+| C | slope | 149113 | 100 / 100 / 84.38 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 96.88 / 100 / 78.13 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | slope | 851497 | 90.63 / 100 / 87.5 | 96.88 / 100 / 100 | 96.88 / 100 / 100 | 96.88 / 100 / 100 | 90.63 / 100 / 78.13 | 96.88 / 100 / 100 | 96.88 / 100 / 100 |
+| C | opennew | 149113 | 96.88 / 100 / 78.13 | 71.88 / 87.5 / 87.5 | 75 / 75 / 75 | 78.13 / 75 / 75 | 40.63 / 50 / 37.5 | 71.88 / 87.5 / 87.5 | 84.38 / 81.25 / 82.81 |
+| C | opennew | 851497 | 96.88 / 96.88 / 81.25 | 71.88 / 87.5 / 84.38 | 75 / 75 / 75 | 75 / 75 / 75 | 40.63 / 46.88 / 43.75 | 71.88 / 87.5 / 84.38 | 81.25 / 81.25 / 79.69 |
+| C | slopenew | 149113 | 100 / 100 / 84.38 | 78.13 / 87.5 / 87.5 | 78.13 / 75 / 75 | 84.38 / 75 / 75 | 46.88 / 50 / 37.5 | 78.13 / 87.5 / 87.5 | 87.5 / 81.25 / 81.25 |
+| C | slopenew | 851497 | 90.63 / 100 / 87.5 | 78.13 / 87.5 / 87.5 | 75 / 75 / 75 | 75 / 75 / 75 | 37.5 / 50 / 34.38 | 78.13 / 87.5 / 87.5 | 84.38 / 81.25 / 81.25 |
+| C | openmore | 149113 | 96.88 / 87.5 / 78.13 | 75 / 87.5 / 87.5 | 75 / 87.5 / 87.5 | 75 / 87.5 / 87.5 | 37.5 / 50 / 50 | 75 / 87.5 / 87.5 | 71.88 / 87.5 / 90.63 |
+| C | openmore | 851497 | 96.88 / 87.5 / 81.25 | 71.88 / 87.5 / 84.38 | 68.75 / 87.5 / 84.38 | 75 / 87.5 / 87.5 | 31.25 / 50 / 43.75 | 71.88 / 87.5 / 84.38 | 68.75 / 87.5 / 87.5 |
+| C | slopemore | 149113 | 100 / 87.5 / 84.38 | 75 / 87.5 / 87.5 | 75 / 87.5 / 87.5 | 75 / 87.5 / 87.5 | 37.5 / 50 / 50 | 75 / 87.5 / 87.5 | 75 / 87.5 / 87.5 |
+| C | slopemore | 851497 | 90.63 / 87.5 / 87.5 | 71.88 / 87.5 / 87.5 | 71.88 / 87.5 / 87.5 | 75 / 87.5 / 87.5 | 31.25 / 50 / 50 | 71.88 / 87.5 / 87.5 | 71.88 / 87.5 / 87.5 |
+| C | closed | 149113 | 96.88 / 100 / 81.25 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 96.88 / 100 / 100 |
+| C | closed | 851497 | 100 / 96.88 / 78.13 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| G | open | 149113 | 93.75 / 100 / 78.13 | 93.75 / 100 / 100 | 93.75 / 100 / 96.88 | 93.75 / 100 / 100 | 87.5 / 100 / 71.88 | 93.75 / 100 / 100 | 93.75 / 100 / 96.88 |
+| G | open | 851497 | 93.75 / 100 / 71.88 | 93.75 / 100 / 96.88 | 93.75 / 100 / 96.88 | 100 / 100 / 84.38 | 93.75 / 100 / 68.75 | 93.75 / 100 / 96.88 | 93.75 / 100 / 100 |
+| G | slope | 149113 | 96.88 / 100 / 84.38 | 96.88 / 100 / 100 | 87.5 / 100 / 100 | 100 / 100 / 100 | 84.38 / 100 / 78.13 | 96.88 / 100 / 100 | 87.5 / 100 / 100 |
+| G | slope | 851497 | 87.5 / 96.88 / 84.38 | 93.75 / 96.88 / 96.88 | 90.63 / 93.75 / 96.88 | 93.75 / 100 / 100 | 84.38 / 93.75 / 75 | 93.75 / 96.88 / 96.88 | 93.75 / 96.88 / 96.88 |
+| G | opennew | 149113 | 93.75 / 100 / 78.13 | 81.25 / 87.5 / 87.5 | 81.25 / 75 / 84.38 | 81.25 / 75 / 87.5 | 50 / 50 / 43.75 | 81.25 / 87.5 / 87.5 | 81.25 / 81.25 / 84.38 |
+| G | opennew | 851497 | 93.75 / 100 / 71.88 | 81.25 / 87.5 / 84.38 | 84.38 / 75 / 87.5 | 87.5 / 75 / 78.13 | 59.38 / 50 / 53.13 | 81.25 / 87.5 / 84.38 | 81.25 / 81.25 / 87.5 |
+| G | slopenew | 149113 | 96.88 / 100 / 84.38 | 84.38 / 87.5 / 87.5 | 75 / 75 / 87.5 | 87.5 / 75 / 87.5 | 53.13 / 50 / 50 | 84.38 / 87.5 / 87.5 | 75 / 81.25 / 87.5 |
+| G | slopenew | 851497 | 87.5 / 96.88 / 84.38 | 81.25 / 84.38 / 84.38 | 78.13 / 68.75 / 84.38 | 84.38 / 75 / 87.5 | 53.13 / 46.88 / 43.75 | 81.25 / 84.38 / 84.38 | 81.25 / 78.13 / 87.5 |
+| G | openmore | 149113 | 93.75 / 87.5 / 78.13 | 81.25 / 87.5 / 87.5 | 81.25 / 87.5 / 71.88 | 81.25 / 87.5 / 75 | 53.13 / 50 / 37.5 | 81.25 / 87.5 / 87.5 | 84.38 / 75 / 79.69 |
+| G | openmore | 851497 | 93.75 / 87.5 / 71.88 | 81.25 / 87.5 / 84.38 | 81.25 / 87.5 / 71.88 | 87.5 / 87.5 / 59.38 | 56.25 / 50 / 21.88 | 81.25 / 87.5 / 84.38 | 81.25 / 75 / 81.25 |
+| G | slopemore | 149113 | 96.88 / 87.5 / 84.38 | 84.38 / 87.5 / 87.5 | 78.13 / 87.5 / 75 | 87.5 / 87.5 / 75 | 53.13 / 50 / 37.5 | 84.38 / 87.5 / 87.5 | 78.13 / 75 / 82.81 |
+| G | slopemore | 851497 | 87.5 / 84.38 / 84.38 | 81.25 / 84.38 / 84.38 | 78.13 / 81.25 / 71.88 | 81.25 / 87.5 / 75 | 50 / 43.75 / 40.63 | 81.25 / 84.38 / 84.38 | 81.25 / 71.88 / 78.13 |
+| G | closed | 149113 | 96.88 / 100 / 78.13 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 93.75 |
+| G | closed | 851497 | 78.13 / 100 / 78.13 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 93.75 / 96.88 / 93.75 |
+
+All values in percent. Each joint point counts a complete pair of histories. The first four rows for each family test familiar language on fresh names and ink. New tests earlier unfamiliar wording again and more tests a further held set. On the previous held wording C1 gained 37.5–46.88 points over the old zero as predicted. This still misses. Closed shapes remain at zero. Same priors and 32 pairs per condition as R3LINK. No selection of the better seeds.
+
+[Negative controls](results/R3LINKR/negative.csv) contain 512 attempts on each of two sets. C issued 64 / 64 / 64 commands on each and actually put the pen down 62 / 64 / 64 and 62 / 64 / 62 times. G issued and touched 0 / 64 / 0 times per set. Every trigger was the sixth phrase “Never show a picture of ...” in the eight held forms. To reproduce that count take the go flag at person i in questions[j] of each negative panel in each checks file, grouped by (i + j) mod 8 starting at zero. The write line also fired on 172 / 192 / 256 and 174 / 192 / 256 of these 512 C attempts, G 128 / 320 / 192 both times. It fired for other phrases, even where the pen stayed still. This observation cannot tell us whether a stored name actually changed. R3SCOPE tests later recall on the newer architecture.
+
+[Full results](results/R3LINKR/per_panel.csv) · [Earlier skills](results/R3LINKR/retention.csv) · [Scoring and replay](intent_bound.py). All specific forecasts including at least one language failure held. This configuration fails the combined gate. No second revision.
+
 ## R3FLOOD • A useful answer can disappear while the circuit thinks
 
 [Transition](flood_cell.py) · [Pictures and grading](flood_world.py) · [Practice](flood_fit.py) · [Free fields](results/R3FLOOD/) · [Scores](results/R3FLOOD/per_panel.csv) · [Differences](results/R3FLOOD/differences.csv)

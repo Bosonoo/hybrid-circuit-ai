@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:33:07 UTC • R3LINKR ended. Old skills restored. Unrequested drawing remains.
+
+All six restored every prior score and all seven familiar lessons. New phrasing still fails. C1 improved as predicted. C on all seeds and G2 drew after “Never show a picture of ...” despite negatives in training. Other negatives emitted writes. Closed shapes still zero. All forecasts held, combined gate missed. See [the actual counts](round3/results/R3LINKR/negative.csv) and the full grade in round3. This was the sole revision.
+
 ## 2026-12-16 21:31:34 UTC • R3FLOODR register one revision of R3FLOOD
 
 The first move peaked at a different time for different distances. Give every site one latch. Starting at the familiar 16th tick, hold its first non-wait decision, even if wrong. One six-valued state per site and a global count to 16 are explicit priors in both cell types. No change to the continuing voltages and no further training. No label, route, distance or gate-change flag at test. Exchange the whole state at tick 64 and continue without clearing. This can leave a stale decision indefinitely. Test all 12 frozen R3FLOOD models on fresh salts 822739 and 436691, same tasks, counts, interventions, independent pass lines, primary time 96, and scorer. Also save the unlatched policy at 96 from exactly the same hidden values for a paired check.

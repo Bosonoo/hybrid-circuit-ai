@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3LINKR](round3/results/R3LINKR/per_panel.csv) Shared utterance current and controlled visual access. Paired whole tasks on fresh ordinary open cards C **30 / 32 / 24** and **30 / 32 / 25** of 32, G 28 / 32 / 23 and 30 / 32 / 22. All earlier scores unchanged. On each negative deck C issued 64 / 64 / 64 commands out of 512, G 0 / 64 / 0. Every one on the same denial.
+
 - [R3FLOOD](round3/results/R3FLOOD/per_panel.csv) After 16 updates C-S and G-S completed 192 / 192 / 192 short routes. After 96 C-S completed **0 / 2 / 4** and G-S zero. Twin fork first turns C-S 93 / 93 / 93 of 96 at 64 updates fell to 0 / 3 / 40 at 96. No paired completions. All final gates failed as a group.
 
 - [R3STUDIO](round3/results/R3STUDIO/) Single-person teaching window. All checks together across **6 / 6 / 6** of six lessons in both families, including exact ink, spoken names, motion after restoring and editable SVG groups. [Local guide](round3/STUDIO.md).

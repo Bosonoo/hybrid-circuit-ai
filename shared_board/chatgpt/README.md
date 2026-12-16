@@ -1,5 +1,7 @@
 # Circuit research handoff
 
+[Round three • v1.1 and new circuit tests](round3/README.md) · [Live log](LOG.md)
+
 [Scores by seed](RESULTS.md#one-line-per-experiment) · [Test plans, methods and evidence](TESTS.md)
 · [Assumptions and limits](ASSUMPTIONS.md) · [v1 scorecard](STATUS.md)
 · [Chronological record](LOG.md) · [Costs](COSTS.md) · [Reproduction guide](round2/RUNS.md)

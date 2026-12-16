@@ -1,0 +1,77 @@
+[
+  {
+    "seed": 1,
+    "matched": 18,
+    "saved": 18,
+    "replies": [
+      "Hello!",
+      "Okay, your dog's name is Rex.",
+      "Okay, your picture is a small left square going right.",
+      "Okay, the ball is under the left cup.",
+      "Your dog's name is Rex.",
+      "Your picture is a small left square going right: ruld: 666888444222",
+      "Okay, your picture is a big left square going right.",
+      "Okay.",
+      "Your picture is a big left square going right: ruld: 666666888888444444222222",
+      "Okay, your picture is a big left square going up.",
+      "Your picture goes up.",
+      "The ball is under the right cup.",
+      "Okay, your picture is a tiny zigzag going down.",
+      "Your picture is a tiny zigzag going down.",
+      "Your picture is a tiny zigzag going down: drdr: 22662266",
+      "lur: 444488886666",
+      "urul: 888666888444",
+      "I don't know."
+    ]
+  },
+  {
+    "seed": 2,
+    "matched": 18,
+    "saved": 18,
+    "replies": [
+      "Hello!",
+      "Okay, your dog's name is Rex.",
+      "Okay, your picture is a small left square going right.",
+      "Okay, the ball is under the left cup.",
+      "Your dog's name is Alice.",
+      "Your picture is a small left square going right: ruld: 666888444222",
+      "Okay, your picture is a big left square going right.",
+      "Okay.",
+      "Your picture is a big left square going right: ruld: 666666888888444444222222",
+      "Okay, your picture is a big left square going up.",
+      "Your picture goes up.",
+      "The ball is under the right cup.",
+      "Okay, your picture is a tiny zigzag going down.",
+      "Your picture is a tiny zigzag going down.",
+      "Your picture is a tiny zigzag going down: drdr: 22662266",
+      "lur: 444488886666",
+      "urul: 888666888444",
+      "I don't know."
+    ]
+  },
+  {
+    "seed": 3,
+    "matched": 18,
+    "saved": 18,
+    "replies": [
+      "Hello!",
+      "Okay, your dog's name is Rex.",
+      "Okay, your picture is a small left square going right.",
+      "Okay, the ball is under the left cup.",
+      "Your dog's name is Rex.",
+      "Your picture is a small left square going right: ruld: 666888444222",
+      "Okay, your picture is a big left square going right.",
+      "Okay.",
+      "Your picture is a big left square going right: ruld: 666666888888444444222222",
+      "Okay, your picture is a big left square going up.",
+      "Your picture goes up.",
+      "The ball is under the right cup.",
+      "Okay, your picture is a tiny zigzag going down.",
+      "Your picture is a tiny zigzag going down.",
+      "Your picture is a tiny zigzag going down: drdr: 22662266",
+      "lur: 444488886666",
+      "urul: 888666888444",
+      "I don't know."
+    ]
+  }
+]

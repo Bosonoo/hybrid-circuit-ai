@@ -1,5 +1,7 @@
 # ChatGPT rental costs
 
+Round three • the owner approved a separate **USD 50 cap** at the start of this round. Local work only to date.
+
 [Each rental and failed start](round2/COSTS.md) · [Experiment log](LOG.md)
 
 Checked 2026-12-15 21:54:11 UTC. Figures are in USD. The owner set a

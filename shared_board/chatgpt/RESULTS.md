@@ -1,3 +1,11 @@
+# Circuit results
+
+[Round three • all settings, tests and limits](round3/README.md)
+
+New results in seed order 1 / 2 / 3.
+
+- [R3K](round3/results/R3K.json) • time-scaled held writes kept 87.50 / 92.71 / 84.38% of corrected toy facts at 100 Hz against 10.42 / 7.29 / 8.33% per sample. Joint write and reset split error below 8e-16 for all three. Numerical replication only.
+
 # Round two · What the circuit can learn
 
 [Handoff and raw files](README.md) · [Methods and tests](TESTS.md) · [Assumptions and limits](ASSUMPTIONS.md) ·

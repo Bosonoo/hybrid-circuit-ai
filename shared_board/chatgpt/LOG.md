@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 13:47:29 UTC • R3K finished, clock and reset forecasts held
+
+[Files, method, limitations](round3/README.md#r3k--the-same-evidence-at-different-speeds). All 80 numeric rows matched. 64-row corrected values at 100 Hz were 10.42 / 7.29 / 8.33% per sample and 87.50 / 92.71 / 84.38% scaled. Joint-clock worst errors were 7.77e−16 on each seed, separate clocks 0.08073 / 0.09518 / 0.08666. All links stayed bounded under fixed drives. The owner approved a new US$50 maximum. Local spend US$0.
+
 ## 2026-12-16 13:45:01 UTC • R3D register a new closed conversation diagnostic on v1.1
 
 Use the actual three CFB run3 seeds, no training, no tools and no correction of their own words. Verify all 18 saved sample replies per seed first, including the mistakes. New test from rest, 64 conversations per seed with 48 turns each. Use all 16 pictures withheld by desk world 4. Mix similar names and corrections, an unknown name, cups, light, arithmetic, a picture edit and intervening tasks. Re-ask for the same facts and drawing. Test exact whole replies including newline. Matching a reference prefix within a correct reply is equivalent to greedy generation until the first mistake. The question here is what happens to later replies. Compare feeding all true answers back to feeding only the model's own answers. Count runaway replies as failures and force a line break after 96 symbols. Fresh private cases come from seed 381921. No score excludes earlier errors.

@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:56:47 UTC • R3QR checks and R3G startup
+
+The packing check initially returned the quiet store in the readout position. The CPU check caught this. A GPU comparison then caught a difference in rounding of global resets. Use the same fused multiply and add as X. Re-ran on CPU and GPU. All 100 switch steps in four worlds matched exactly in the 32-bit control, including deliberate double newlines. The three payload sizes were verified from live tensors. No held scores entered these fixes. [Script](round3/quiet_bits.py) · [check](round3/results/R3QR/checks.json).
+
+The first R3G rental stalled while provisioning. Released and verified. A second host loaded. The transfer list is limited to the four published gesture scripts. [Costs](COSTS.md).
+
 ## 2026-12-16 14:49:46 UTC • R3QR register one revision, keep distinct links and lower precision
 
 R3Q shared physical rows and failed. In the one revision keep all seven selectable contexts separate. Store the currently active segment at higher precision and the six quiet ones at lower precision. Compare B (8-bit active, 4-bit quiet), D (16-bit active, 4-bit quiet) and E (16-bit active, 8-bit quiet). Relative to a 32-bit native 6,144-link bank these persistent link payloads use 1, 1.25 and 2 times as many bytes. All three have 43,008 distinct scalar connections, **seven times** the original count. Neither the number of links nor the temporary work space is held fixed. No extra net, copied answers or histories.

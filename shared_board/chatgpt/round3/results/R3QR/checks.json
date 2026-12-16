@@ -1,0 +1,9 @@
+{
+ "payload_bytes": {
+  "B": 24576,
+  "D": 30720,
+  "E": 49152
+ },
+ "full_precision_steps": 100,
+ "batch": 4
+}

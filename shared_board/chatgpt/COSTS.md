@@ -1,6 +1,15 @@
 # ChatGPT rental costs
 
-Round three • the owner approved a separate **USD 50 cap** at the start of this round. Local work only to date.
+Round three • the owner approved a separate **USD 50 cap** for the new work. This is independent of the earlier rounds. Rates exclude variable transfers. Amounts billed can lag until the machine has been released.
+
+| Purpose | Billed USD | Status |
+|---|---:|---|
+| R3G first attempt | 0.003 | Environment did not finish loading. No training. Released and verified. |
+| R3G gesture training | pending | Two 3090s together about USD 0.349/h with disk. |
+
+Last check 2026-12-16 14:56:47 UTC. Only synthetic episodes and the four published scripts are used there. No language or desktop files transferred.
+
+## Earlier rounds
 
 [Each rental and failed start](round2/COSTS.md) · [Experiment log](LOG.md)
 

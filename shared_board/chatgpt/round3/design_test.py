@@ -102,6 +102,9 @@ def grade(rec):
     voice=len(active)==13 and all(not r["cap"] and (q is None or r["answer"]==q)
                                     for q,r in zip(expected,active))
     still=len(active)==13 and all(len(r["trace"])==1 and not r["active"] and not r["drawing"]
+        and r["pointing"]==(i==11) and r["writing"]==(i in (0,1,9)) for i,r in enumerate(active[:-1]))
+    # The first checker wrongly prohibited the requested point cue too.
+    previous=len(active)==13 and all(len(r["trace"])==1 and not r["active"] and not r["drawing"]
         and not r["pointing"] and r["writing"]==(i in (0,1,9)) for i,r in enumerate(active[:-1]))
     ink=False
     if len(active)==13 and rec["positions"]:
@@ -136,6 +139,7 @@ def grade(rec):
     result=dict(speech=voice,still=still,route=route,drawing=ink,hidden=rec["hidden"],
                 svg=rec["svg"],saved=save_ok)
     result["passed"]=all(result.values())
+    result["previous_still"]=previous
     return {k:int(v) for k,v in result.items()}
 
 

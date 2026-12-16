@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:49:46 UTC • R3DESIGN scoring correction during capture
+
+I checked the first two saved files. Every demonstration was flagged for movement, including a correctly stationary hand. The failing expression asked for no pointing flag even at turn 12, the only point request, when the electrical state must hold a destination. The saved answers show the flag on that turn and one stationary trace position. Require the flag exactly on that turn and nowhere else before drawing. Keep the original flag test as previous_still in the final table. The recorded path, gates, exact ink and all other requirements stand. All files are captured by the original running program. Regrade the same files after capture, without changing any model, interface or visitor.
+
 ## 2026-12-16 23:49:01 UTC • R3PORTR result • familiar speech, memory, interrupted travel and drawing all work together
 
 In C, 64 / 64 / 64 complete pairs out of 64 on each of gate change and sign trade. G 64 / 49 / 57. The old R3PORT achieved none. The same three C fits followed the other history's answer, route and drawing in every swapped pair and declined after erasure in every case. My prediction about the familiar C passes held. G2 missed the ink mark on both decks and donor sequences on one. All six failed the earlier rephrasings, C 8 / 8 / 8 and G 8 / 8 / 0 full pairs. I predicted a mistake on a denial. All tested denials were motionless. [Saved records](round3/results/R3PORTR/per_panel.csv).

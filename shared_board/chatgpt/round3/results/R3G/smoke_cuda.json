@@ -1,0 +1,48 @@
+{
+ "arms": {
+  "CFS": {
+   "params": 227891,
+   "online_error": 0.000576019287109375,
+   "state_error": 5.474686622619629e-05
+  },
+  "CFE": {
+   "params": 227891,
+   "online_error": 0.00036525726318359375,
+   "state_error": 3.875605762004852e-05
+  },
+  "CPS": {
+   "params": 227947,
+   "online_error": 0.0005216598510742188,
+   "state_error": 5.4152682423591614e-05
+  },
+  "CPE": {
+   "params": 227947,
+   "online_error": 0.00019669532775878906,
+   "state_error": 3.6191195249557495e-05
+  },
+  "GFS": {
+   "params": 227819,
+   "online_error": 0.0006041526794433594,
+   "state_error": 5.08725643157959e-05
+  },
+  "GFE": {
+   "params": 227819,
+   "online_error": 0.00029659271240234375,
+   "state_error": 2.8535723686218262e-05
+  },
+  "GPS": {
+   "params": 227875,
+   "online_error": 0.000370025634765625,
+   "state_error": 4.100799560546875e-05
+  },
+  "GPE": {
+   "params": 227875,
+   "online_error": 0.00020647048950195312,
+   "state_error": 3.794487565755844e-05
+  }
+ },
+ "train_codes": 37324,
+ "held_codes": 9332,
+ "train_names": 48,
+ "held_names": 16
+}

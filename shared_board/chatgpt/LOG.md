@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:47:31 UTC • R3Q failed, shared rows lost important work
+
+[Three seeds and wiring](round3/README.md#r3q--what-can-share-a-row). F kept 6,144 links but lost most of the gain, as forecast. With 7,872 links S kept more, yet C and G missed my 80% forecast on names in seed 1. S failed the primary suite on every seed. X passed in both families. No tuning on these cases.
+
 ## 2026-12-16 14:38:08 UTC • R3G register teaching unfamiliar shapes with a gesture
 
 [Full protocol, marks, forecasts and help](round3/R3G.md). Identical words and pictures, two different gestures. Can the model point to the right object after a shuffle, name it backwards, draw it from memory and use a correction? New single research circuit. Fixed 6,144 links. Flat versus factored, per-sample versus event timing, RC versus matched GRU. Three seeds each and a second confirmation panel. I predict factored event addressing meets the pointing and naming marks but will miss exact pen plans on at least one seed. The original v1.1 and B1 are separate. No cloud instance has yet been hired for round three.

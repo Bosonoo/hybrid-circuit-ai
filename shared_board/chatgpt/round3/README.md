@@ -6,6 +6,21 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3Q • what can share a row?
+
+[Implementation](row_sharing.py) · [Seed 1](results/R3Q/test_1.json) · [Seed 2](results/R3Q/test_2.json) · [Seed 3](results/R3Q/test_3.json)
+
+Run `row_sharing.py` after R3UR. Use the same private weights, frozen. Each file records the new panel seeds and signatures, calibration activity and contrast per row, allocation and raw scores. The two selector families use exactly the same calibration and allocation within a seed. The broad and fresh five-name tests use the R3U marks, with a further three-point margin to X on mixed known and names. Rewording is separate. The GRU replaces the selector alone.
+
+| Design and mutable link values | C names % | G names % | C mixed known % | G mixed known % |
+|---|---|---|---|---|
+| Original A, 6,144 | 22.14 / 17.32 / 17.84 | same | 83.71 / 76.32 / 82.81 | same |
+| Reuse F, 6,144 | 35.29 / 15.63 / 38.28 | 37.24 / 16.54 / 44.14 | 31.98 / 31.52 / 32.13 | 31.98 / 31.98 / 32.28 |
+| Add S, 7,872 | 74.87 / 91.67 / 82.03 | 76.95 / 90.10 / 88.15 | 85.67 / 81.30 / 85.22 | 86.12 / 81.30 / 85.67 |
+| Full X, 49,152 | 96.88 / 98.31 / 92.97 | 100 / 96.88 / 99.74 | 87.03 / 81.30 / 85.82 | 87.48 / 80.54 / 84.01 |
+
+This tests a specific way of packing the bank. Pick the three rows per head that change most in designed practice contrasts after hearing a new name or role. Give each its own version in seven contexts and reset it only when that context is selected or a session clears. Other rows keep shared reads, writes and resets. F pays for the 18 extra rows by removing the 18 with least average key weight in mixed practice. Their total activity was just 3 to 6% per head, yet omitting them cost 44 to 52 points on mixed known answers relative to A. S keeps those rows. S gave 99.69 / 76.25 / 77.50% unknown refusal with C. Simple row selection failed on both families. Low mean activity is a poor deletion test here. The procedure uses calibration transcripts with correct answers and designed contrasts, fixed wiring, the existing trained selector and its training aids. No labels at inference. Counts above exclude the separate charges, pending key and control bits.
+
 ## R3UR • different answers compete for space
 
 [Training and evaluation](word_competition.py) · [Setup](#r3u--which-word-survived) · [Curves](results/R3UR/) · [Seed 1](results/R3UR/test_1.json) · [Seed 2](results/R3UR/test_2.json) · [Seed 3](results/R3UR/test_3.json)

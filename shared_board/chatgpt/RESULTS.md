@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3Q](round3/README.md#r3q--what-can-share-a-row) • sharing most rows failed. At the original link count C names 35.29 / 15.63 / 38.28%, G 37.24 / 16.54 / 44.14%. At 7,872 links C 74.87 / 91.67 / 82.03%, G 76.95 / 90.10 / 88.15%. Full C 96.88 / 98.31 / 92.97%, G 100 / 96.88 / 99.74%.
+
 - [R3UR](round3/README.md#r3ur--different-answers-compete-for-space) • the one revision adds competition between different requested values in training. C names 94.53 / 97.92 / 91.67% vs A 21.48 / 16.54 / 18.88% and G 100 / 97.66 / 100%. Mixed retention and session separation passed, rephrasing failed.
 
 - [R3H](round3/results/R3H/digest.txt) • suppress weak pressure or let it decay. C post-conversation tracing rose from zero to 98.87 / 98.42 / 99.55% on panel 2, G to 11.60 / 98.18 / 87.36%. Suppression lost all intended continuation clicks. Both rejected.

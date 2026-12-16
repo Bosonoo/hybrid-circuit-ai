@@ -83,6 +83,9 @@ class CFB:
     def address(self, key, extras):
         return key
 
+    def read(self, key, prev):
+        return (key.unsqueeze(2) @ prev).squeeze(2)
+
     def bank(self, x, state, extras=None):
         b = len(x)
         prev, kp, prevout = state[-3:]
@@ -95,7 +98,7 @@ class CFB:
         kd, vd, wd, rd = drive.split((256, 92, 4, 4), 1)
         key = torch.softmax(kd.reshape(b, 4, 64) * self.sharp, -1)
         key = self.address(key, extras)
-        read = (key.unsqueeze(2) @ prev).squeeze(2)
+        read = self.read(key, prev)
         out = (read + 0.5 * self.null) / (1 + self.null)
         value = torch.cat((vd.sigmoid().reshape(b, 4, 23), torch.ones_like(key[:, :, :1])), 2)
         eta = wd.sigmoid()

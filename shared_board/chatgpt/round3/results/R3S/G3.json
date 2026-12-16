@@ -1,0 +1,366 @@
+{
+ "tag": "G3",
+ "salt": 603077,
+ "percent": {
+  "teach": 100.0,
+  "set": 100.0,
+  "recalled": 100.0,
+  "edit": 100.0,
+  "flip": 100.0,
+  "resize": 100.0,
+  "old": 100.0,
+  "changed": 100.0,
+  "refuse": 100.0,
+  "light": 100.0,
+  "draw": 100.0,
+  "empty": 0.0
+ },
+ "checks": {
+  "recalled": true,
+  "old": true,
+  "changed": true,
+  "refuse": true,
+  "light": true,
+  "draw": true,
+  "advantage": true,
+  "complete": true,
+  "identical": true
+ },
+ "matches": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "passed": true,
+ "details": [
+  {
+   "tag": "G3",
+   "phase": 0,
+   "steps": [
+    {
+     "day": 1,
+     "state": "fe26aece941795f5d1d9b108f1327302",
+     "output": "f227ffd25ff5b3115195da8ca9985709",
+     "reference": "919ab089d3ef7187fbd38c09e3074b4e"
+    },
+    {
+     "day": 1,
+     "state": "048ed9285e59bd771ed97dafe7a8053e",
+     "output": "7d7052281a5581bdd786553a505fe3c1",
+     "reference": "f9000c16908188738ed39e4a961f9cf5"
+    },
+    {
+     "day": 1,
+     "state": "63064f3429c736e839618ceef97e1a88",
+     "output": "a9d7f45bc9a499cf25922506947affa4",
+     "reference": "94e4838668bd1d73b778d248023e861b"
+    },
+    {
+     "day": 1,
+     "state": "43b7798e621af9c76b85bfb3f93c756c",
+     "output": "19c7234d1691a2571d8eea926a1e7723",
+     "reference": "de9495accb7a2271bbfd6a909a6f4ae8"
+    },
+    {
+     "day": 1,
+     "state": "5b766ded55447713ca85af1b1b15eabb",
+     "output": "2b77d52c1002a3d0a7a6516b1e8c17a7",
+     "reference": "5b904d93ed9a02abed38652c7c610d0d"
+    },
+    {
+     "day": 2,
+     "state": "203c7a0ed836d84319fe86884f36854d",
+     "output": "500fdee43019831d69f1bee3ddabcfa3",
+     "reference": "102940b89a5a196cbb686cd0edecf45a"
+    },
+    {
+     "day": 2,
+     "state": "fac10e676599c8733c3ee4674f1633dd",
+     "output": "95b19d5c5633277428f7cf7046e5f736",
+     "reference": "373d744879d4c04cb25c6da939b6526a"
+    },
+    {
+     "day": 2,
+     "state": "30bfe9c5fc7fde3a37da70c57f74e08d",
+     "output": "bd7eae0fb13c1b12be1ce67e59ab11a8",
+     "reference": "a6835d79b55dbac44308db62ec8c6d64"
+    },
+    {
+     "day": 2,
+     "state": "ac2faaa2d87529ef3caf29a557ffc5e3",
+     "output": "9ce9ad43b8dc2bf906b4511ecc954a9e",
+     "reference": "fff5bb356a0917302a20278411ffad88"
+    },
+    {
+     "day": 2,
+     "state": "d97c5f51af7ce79031626567c542b8de",
+     "output": "58466f200edb2ba765a4be618a1d6958",
+     "reference": "16af07f8e6697f8d0477fd1b0d5e1403"
+    },
+    {
+     "day": 2,
+     "state": "2285f895ccbb45464edeb829b18c6d14",
+     "output": "f453558750e7b14ed3c212096fd2cca8",
+     "reference": "6a905976a92e7cf734d61352437d7378"
+    },
+    {
+     "day": 3,
+     "state": "16eac56fe0aa11b3577b14f3b53ed6f6",
+     "output": "4e95b1148518fae352ec217961f1e5bc",
+     "reference": "b0ac5dc78186e9f8c2a86e59285e6cc4"
+    },
+    {
+     "day": 3,
+     "state": "f20815a5eb6568bc22d2dc003068cffa",
+     "output": "92579e5f0e8aeda591bc2122844e3f6c",
+     "reference": "a8c4067eee86bf81d6e68338bb8f98f9"
+    },
+    {
+     "day": 3,
+     "state": "c2d6d3979e2fd154cd86b44287061d26",
+     "output": "cf7a7aea8462055b1753f929d4acc432",
+     "reference": "5295de5271367cc66cdc43f85970bf62"
+    },
+    {
+     "day": 3,
+     "state": "02e06f6d06a52d4da82b3f8df4cf46d2",
+     "output": "311d863729c6bb3c6c1f07e3398bc474",
+     "reference": "32a8b7b3c7cfa3b39567a60c9f85ecbb"
+    },
+    {
+     "day": 3,
+     "state": "c9fb98d2faa5d81cf226461204edef34",
+     "output": "7987b302a59fef018e2201a0a52403d1",
+     "reference": "de952f1dadeedd08028a8fe86e7316ba"
+    },
+    {
+     "day": 3,
+     "state": "89e69c58d4bcd88a493ac026364698fc",
+     "output": "51f46b75e25eb715f43a38112093dd37",
+     "reference": "1f86837ada176aeab309495d927c37c5"
+    }
+   ],
+   "cases": {
+    "teach": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+    "set": "1111111111111111111111111111111111111111111111111111111111111111",
+    "recalled": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+    "edit": "11111111111111111111111111111111",
+    "flip": "11111111111111111111111111111111",
+    "resize": "11111111111111111111111111111111",
+    "old": "1111111111111111111111111111111111111111111111111111111111111111",
+    "changed": "11111111111111111111111111111111",
+    "refuse": "11111111111111111111111111111111",
+    "light": "11111111111111111111111111111111",
+    "draw": "11111111111111111111111111111111"
+   },
+   "cap": 0,
+   "rows": 32,
+   "model": "d4d2e480c4a280ce3d7d253de4fb7070",
+   "state_bytes": 57561,
+   "file_bytes": 1841995,
+   "seconds": 63.68
+  },
+  {
+   "tag": "G3",
+   "phase": 1,
+   "steps": [
+    {
+     "day": 1,
+     "state": "fe26aece941795f5d1d9b108f1327302",
+     "output": "f227ffd25ff5b3115195da8ca9985709",
+     "reference": "919ab089d3ef7187fbd38c09e3074b4e"
+    },
+    {
+     "day": 1,
+     "state": "048ed9285e59bd771ed97dafe7a8053e",
+     "output": "7d7052281a5581bdd786553a505fe3c1",
+     "reference": "f9000c16908188738ed39e4a961f9cf5"
+    },
+    {
+     "day": 1,
+     "state": "63064f3429c736e839618ceef97e1a88",
+     "output": "a9d7f45bc9a499cf25922506947affa4",
+     "reference": "94e4838668bd1d73b778d248023e861b"
+    },
+    {
+     "day": 1,
+     "state": "43b7798e621af9c76b85bfb3f93c756c",
+     "output": "19c7234d1691a2571d8eea926a1e7723",
+     "reference": "de9495accb7a2271bbfd6a909a6f4ae8"
+    },
+    {
+     "day": 1,
+     "state": "5b766ded55447713ca85af1b1b15eabb",
+     "output": "2b77d52c1002a3d0a7a6516b1e8c17a7",
+     "reference": "5b904d93ed9a02abed38652c7c610d0d"
+    }
+   ],
+   "cases": {
+    "teach": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+    "set": "1111111111111111111111111111111111111111111111111111111111111111"
+   },
+   "cap": 0,
+   "rows": 32,
+   "model": "d4d2e480c4a280ce3d7d253de4fb7070",
+   "state_bytes": 57561,
+   "file_bytes": 1841995,
+   "seconds": 20.069
+  },
+  {
+   "tag": "G3",
+   "phase": 2,
+   "steps": [
+    {
+     "day": 2,
+     "state": "203c7a0ed836d84319fe86884f36854d",
+     "output": "500fdee43019831d69f1bee3ddabcfa3",
+     "reference": "102940b89a5a196cbb686cd0edecf45a"
+    },
+    {
+     "day": 2,
+     "state": "fac10e676599c8733c3ee4674f1633dd",
+     "output": "95b19d5c5633277428f7cf7046e5f736",
+     "reference": "373d744879d4c04cb25c6da939b6526a"
+    },
+    {
+     "day": 2,
+     "state": "30bfe9c5fc7fde3a37da70c57f74e08d",
+     "output": "bd7eae0fb13c1b12be1ce67e59ab11a8",
+     "reference": "a6835d79b55dbac44308db62ec8c6d64"
+    },
+    {
+     "day": 2,
+     "state": "ac2faaa2d87529ef3caf29a557ffc5e3",
+     "output": "9ce9ad43b8dc2bf906b4511ecc954a9e",
+     "reference": "fff5bb356a0917302a20278411ffad88"
+    },
+    {
+     "day": 2,
+     "state": "d97c5f51af7ce79031626567c542b8de",
+     "output": "58466f200edb2ba765a4be618a1d6958",
+     "reference": "16af07f8e6697f8d0477fd1b0d5e1403"
+    },
+    {
+     "day": 2,
+     "state": "2285f895ccbb45464edeb829b18c6d14",
+     "output": "f453558750e7b14ed3c212096fd2cca8",
+     "reference": "6a905976a92e7cf734d61352437d7378"
+    }
+   ],
+   "cases": {
+    "recalled": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+    "edit": "11111111111111111111111111111111",
+    "flip": "11111111111111111111111111111111",
+    "resize": "11111111111111111111111111111111"
+   },
+   "cap": 0,
+   "rows": 32,
+   "model": "d4d2e480c4a280ce3d7d253de4fb7070",
+   "state_bytes": 57561,
+   "file_bytes": 1841995,
+   "seconds": 18.037
+  },
+  {
+   "tag": "G3",
+   "phase": 3,
+   "steps": [
+    {
+     "day": 3,
+     "state": "16eac56fe0aa11b3577b14f3b53ed6f6",
+     "output": "4e95b1148518fae352ec217961f1e5bc",
+     "reference": "b0ac5dc78186e9f8c2a86e59285e6cc4"
+    },
+    {
+     "day": 3,
+     "state": "f20815a5eb6568bc22d2dc003068cffa",
+     "output": "92579e5f0e8aeda591bc2122844e3f6c",
+     "reference": "a8c4067eee86bf81d6e68338bb8f98f9"
+    },
+    {
+     "day": 3,
+     "state": "c2d6d3979e2fd154cd86b44287061d26",
+     "output": "cf7a7aea8462055b1753f929d4acc432",
+     "reference": "5295de5271367cc66cdc43f85970bf62"
+    },
+    {
+     "day": 3,
+     "state": "02e06f6d06a52d4da82b3f8df4cf46d2",
+     "output": "311d863729c6bb3c6c1f07e3398bc474",
+     "reference": "32a8b7b3c7cfa3b39567a60c9f85ecbb"
+    },
+    {
+     "day": 3,
+     "state": "c9fb98d2faa5d81cf226461204edef34",
+     "output": "7987b302a59fef018e2201a0a52403d1",
+     "reference": "de952f1dadeedd08028a8fe86e7316ba"
+    },
+    {
+     "day": 3,
+     "state": "89e69c58d4bcd88a493ac026364698fc",
+     "output": "51f46b75e25eb715f43a38112093dd37",
+     "reference": "1f86837ada176aeab309495d927c37c5"
+    }
+   ],
+   "cases": {
+    "old": "1111111111111111111111111111111111111111111111111111111111111111",
+    "changed": "11111111111111111111111111111111",
+    "refuse": "11111111111111111111111111111111",
+    "light": "11111111111111111111111111111111",
+    "draw": "11111111111111111111111111111111"
+   },
+   "cap": 0,
+   "rows": 32,
+   "model": "d4d2e480c4a280ce3d7d253de4fb7070",
+   "state_bytes": 57561,
+   "file_bytes": 1841995,
+   "seconds": 22.35
+  },
+  {
+   "tag": "G3",
+   "phase": 4,
+   "steps": [
+    {
+     "day": 2,
+     "state": "f5c03f0636fe67f3006f7f5951500d0f",
+     "output": "311d863729c6bb3c6c1f07e3398bc474",
+     "reference": "102940b89a5a196cbb686cd0edecf45a"
+    },
+    {
+     "day": 2,
+     "state": "3766e4642a51ac803f2ac0b8c46cbe1c",
+     "output": "311d863729c6bb3c6c1f07e3398bc474",
+     "reference": "373d744879d4c04cb25c6da939b6526a"
+    },
+    {
+     "day": 2,
+     "state": "669a1a9e45c1b64ef3ddb0a9ffc950bb",
+     "output": "311d863729c6bb3c6c1f07e3398bc474",
+     "reference": "a6835d79b55dbac44308db62ec8c6d64"
+    }
+   ],
+   "cases": {
+    "recalled": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "cap": 0,
+   "rows": 32,
+   "model": "d4d2e480c4a280ce3d7d253de4fb7070",
+   "state_bytes": 57561,
+   "file_bytes": 1841995,
+   "seconds": 9.061
+  }
+ ]
+}

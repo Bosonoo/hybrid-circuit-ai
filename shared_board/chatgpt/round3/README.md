@@ -6,6 +6,28 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3S • conversation and pen
+
+[Windows launcher](Conversation%20and%20Pen.cmd) · [Interface](local_chat.py) · [Model and file format](local_session.py) · [Restart examiner](session_test.py) · [Launcher test](session_smoke.py) · [All seeds](results/R3S/per_panel.csv) · [Checker](session_report.py)
+
+Double-click **Conversation and Pen.cmd**. Click a sample to fill the box. Press Enter to send it. Try **Plan a picture**, **Make an edit**, then **Draw from memory**. To tell it a name, try “My dog's name is Rex.” Then ask “What is my dog's name?” Try a correction and ask again. Use **Save**, close the program, reopen it, then use **Resume latest**. New and Resume replace what is currently in memory. Only explicit saves are kept. The visible chat is cleared at each new session. The circuit is small. Use single English lines of up to 80 characters and expect errors on unfamiliar wording. This window never controls other apps.
+
+The default is R3QR E with the C1 selector. Set `CIRCUIT_PY` to the appropriate Python interpreter if needed. Use `local_chat.py --console` for a terminal or `--model G3` to try a different selector and its matching base. Put the validated archive at `~/Downloads/v1_run3_nets.tar` or set `CIRCUIT_NETS`. Use the R3UR checkpoints under the private data root. No Internet is needed. Saves in `sessions/conversation/` beneath that root contain the model identifier, check digits and the running tensor bytes. Keep them private. They may encode personal information and have no encryption. A new filename is used for each save.
+
+| Exact answers, out of | Circuit 1 / 2 / 3 | GRU 1 / 2 / 3 |
+|---|---:|---:|
+| After reopening, 96 names | 94 / 96 / 92 | 96 / 95 / 96 |
+| Fresh process without state, 96 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Second restart, 64 unchanged names | 62 / 64 / 60 | 64 / 63 / 64 |
+| Second restart, 32 corrected names | 32 / 32 / 31 | 32 / 31 / 32 |
+| One untold name, 32 refusals | 32 / 32 / 32 | 32 / 32 / 32 |
+| Flipped light, 32 answers | 32 / 32 / 32 | 32 / 32 / 32 |
+| Edited held picture, 32 complete replies | 32 / 32 / 32 | 32 / 32 / 32 |
+
+Each row comes from 32 synthetic histories per seed. A new interpreter ran each visit on CPU, carrying only a state file and the same weights. No history replay. All 102 batched comparisons of outputs and states matched the uninterrupted computation. The 16 withheld size, shape and direction combinations occur twice each. The examiner scores the whole raw text including every pen step. The UI displays only an emitted suffix of 6, 8, 4 or 2. The same R3UR training support, message boundaries, context selection, fixed letter set, pen convention and precision schedule apply. No change to weights. This is evidence of continuity through explicit snapshots. It does not demonstrate that information was consolidated during sleep.
+
+Reproduce with `local_chat.py --check` (ten buttons, save and reload, malformed files, invalid inputs and drawing), then `session_test.py` and `session_report.py`. Each single-user snapshot is 57,604 bytes including 43 bytes of framing. The larger files in the examination held 32 independent users at once. The zero-load control asks the same three questions from rest.
+
 ## R3LR • listening to a whole question
 
 [Training](wave_fit.py) · [State](wave_stream.py) · [Examiner](wave_test.py) · [All measures](results/R3LR/per_panel.csv)

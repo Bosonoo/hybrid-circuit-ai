@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 16:18:46 UTC • R3S passed both restarts
+
+[Single-user app](round3/README.md#r3s--conversation-and-pen) · [Measured by seed](round3/results/R3S/per_panel.csv). Every model matched its uninterrupted state after every message. Both families drew the edited picture on all 96 visits. I predicted a drawing miss and was wrong. All name, light and unknown marks passed. First recall across C 282/288, G 287/288. No load 0/288 each. Restoring 57,561 bytes of private state for one person is enough for this continuation. No claim about overnight weight learning or unfamiliar free-form speech.
+
 ## 2026-12-16 16:08:37 UTC • R3I register interruptions to an intended movement
 
 The 12-tick R3HR retention of B1 tracing did not solve an urgent problem. It can still make contact after a stop request. Use an internal, recurrent command voltage in the motion vector, updated on each utterance from the same token spellings. The new drive can yield to the old circuit, inhibit movement and contact, or select the existing hand's colour and motion currents and an added transient contact current. Within one live state the same command can be revised while waiting or moving. Comparisons replace the new charging layers with matched GRUs, on the corresponding G body. No target list, text branch, retrospective lookup, separate planner or interpreter. No change to the old model files. Test strictly on generated frames.

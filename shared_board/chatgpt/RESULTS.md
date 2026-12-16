@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3S](round3/README.md#r3s--conversation-and-pen) • real process restarts. Names of 96 C 94 / 96 / 92, G 96 / 95 / 96. Changes of 32 C 32 / 32 / 31, G 32 / 31 / 32. Both drew 32 / 32 / 32 held pictures. State matched in every comparison.
+
 - [R3LR](round3/README.md#r3lr--listening-to-a-whole-question) • learn the input waveform. Reworded C 0 / 0 / 2.34%, G 0 / 0 / 0%. True-role diagnostic C 92.19 / 97.66 / 76.56%, G 100 / 92.19 / 100%. Rejected.
 
 - [R3J](round3/README.md#r3j--try-the-visual-circuit) • single-user CPU demo, complete visits of 64 C 63 / 64 / 64 and G 61 / 52 / 62. Exact saved-state parity in every visit. G2 missed drawing and completeness.

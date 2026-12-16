@@ -97,7 +97,7 @@ def identity(src, family, model, dev):
     print("initial zero-current parity ok", flush=True)
 
 
-def run(seed, family, dev, smoke):
+def run(seed, family, dev, smoke, laptop=False):
     sizes = [sum(p.numel() for p in Modulator(f).parameters()) for f in "CG"]
     assert max(sizes) <= 1.01*min(sizes)
     torch.manual_seed(738159+seed)
@@ -139,6 +139,9 @@ def run(seed, family, dev, smoke):
             curve.append(record)
             print(f"{family}{seed} {step}  ce {loss:.5f}  grad {norm:.4f}  {good}/{total}  "
                   f"{(time.time()-last)/len(span):.4f}s/step", flush=True)
+            if laptop:
+                from local_cooling import cool
+                cool()
             span = []
             last = time.time()
     after = checksum(modulator)
@@ -163,9 +166,10 @@ if __name__ == "__main__":
     parser.add_argument("seed", type=int, choices=[1, 2, 3])
     parser.add_argument("--device", default="cuda")
     parser.add_argument("--smoke", action="store_true")
+    parser.add_argument("--laptop", action="store_true")
     opt = parser.parse_args()
     torch.set_num_threads(1)
     if opt.device == "cuda":
         torch.backends.cuda.matmul.allow_tf32 = True
         torch.backends.cudnn.allow_tf32 = True
-    run(opt.seed, opt.family, opt.device, opt.smoke)
+    run(opt.seed, opt.family, opt.device, opt.smoke, opt.laptop)

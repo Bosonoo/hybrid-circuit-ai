@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:46:45 UTC • R3SHIFTR passed in CS • releasing the planning voltage
+
+Each CS fit 96/96 pairs of shortest turns, also 96/96 with stray flashes. GS 96 / 27 / 85 and 96 / 25 / 86. For sealed CS 96 / 95 / 96, GS 96 / 19 / 4. All CS marks passed and only GS1 met all marks in the other family. Retaining as much as 1/64 already restored every CS turn. At 1/16 the same weights got only 0 / 0 / 57 pairs. All registered forecasts held. No more revision.
+
 ## 2026-12-16 22:46:14 UTC • R3WAYR register one revision to the waiting signal
 
 Keep every trained weight, voltage, emitter, activation threshold, direction and 256-tick deadline. A small change at the far end cannot immediately interfere with an action here. Split increases from decreases. For a cursor at p, group the absolute signed perturbations by Manhattan distance from p. At the nth subsequent field update a neighbour voltage can depend only on changes at most n+1 wires away. Its error due to that term is bounded by qⁿ times the largest signed perturbation in this region, with q=.9461 rounding the .946 contraction up. The fixed-current rule is monotone. Sum these bounds, grouping future offsets in blocks of eight with each block using its largest radius and its full geometric mass. The final block includes the infinite remainder. Allow .000001 for rounding. This yields an upper and lower bound for each possible next direction. It uses the current cursor and one spatial reduction, no extra field advances or history. The proof holds in real arithmetic for the current held frame. Checked the numerical envelopes on artificial voltages without any fit.

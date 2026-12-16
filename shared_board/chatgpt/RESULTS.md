@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3SHIFTR](round3/results/R3SHIFTR) • Release the latched planning current on a confirmed change. CS 96 / 96 / 96 of 96 paired shortest turns and flashes, GS 96 / 27 / 85 and 96 / 25 / 86. All CS passed, GS2 and GS3 missed. Even leaving 1/64 restored every CS turn.
+
 - [R3WAY](round3/results/R3WAY) • Taught names energise multiple real terminals. Gate shortest and complete C 64 / 64 / 64 pairs of 64, G shortest 64 / 64 / 64, complete 64 / 56 / 56. Moving pictures C 19 / 19 / 19 pairs finished, G 64 / 64 / 64. Every C miss one or three moves short. C failed and G passed.
 
 - [R3CANVASR](round3/results/R3CANVASR) • Hold plus rehearsal. Ordinary long central task C 64 / 64 / 64, G 64 / 60 / 60 of 64. Earlier drawing lost ≤0.53 points on any seed. All either/or and retention tests passed. Unseen wording central C 40 / 32 / 32, G 40 / 45 / 30. Overall missed.

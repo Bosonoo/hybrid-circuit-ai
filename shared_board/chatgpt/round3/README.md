@@ -6,6 +6,46 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SHIFTR • How much of a stale moving signal can remain?
+
+The primary change was to release the whole latched planning field on a confirmed change. No speech, word or picture memories are involved. Every CS and only GS1 passed. My forecasts for the live CS marks, the 1/16 comparison, 1/65536 performance and a GS failure held. In fact even at **1/64** remaining all three CS models recovered every turn. Full discharge was sufficient. This test gives no reason to clear a person's whole history or assume every type of voltage has the same tolerance.
+
+Primary results as percentages from 96 pairs or 192 individual sessions per seed across two new sets. All physical marks were still applied per set. On sealed boards the cursor must stop moving for the remainder after five correct moves. The two-frame detector is designed and gets no change labels. This is the old latched moving circuit, a different mechanism from the steady field in Current Lab.
+
+| Fit | Task | first | arrival | pair_exact | crash | detector |
+|---|---|---|---|---|---|---|
+| CS | still | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CS | early | 100 / 99.48 / 100 | 100 / 99.48 / 100 | 100 / 98.96 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CS | turn | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CS | flash | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 99.48 / 99.48 / 98.96 |
+| CS | sealed | 100 / 99.48 / 100 | 100 / 99.48 / 100 | 100 / 98.96 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GS | still | 100 / 79.17 / 98.44 | 100 / 52.6 / 98.44 | 100 / 44.79 / 96.88 | 0 / 0.52 / 0 | 100 / 100 / 100 |
+| GS | early | 100 / 80.21 / 98.44 | 100 / 52.6 / 98.44 | 100 / 43.75 / 96.88 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GS | turn | 100 / 66.15 / 95.83 | 100 / 38.54 / 94.79 | 100 / 28.13 / 88.54 | 0 / 1.04 / 0 | 100 / 100 / 100 |
+| GS | flash | 100 / 65.63 / 96.35 | 100 / 37.5 / 95.31 | 100 / 26.04 / 89.58 | 0 / 1.04 / 0 | 100 / 100 / 99.48 |
+| GS | sealed | 100 / 24.48 / 4.17 | 100 / 24.48 / 4.17 | 100 / 19.79 / 4.17 | 0 / 6.77 / 0 | 100 / 100 / 100 |
+
+For the reversal alone, p4 means 2⁻⁴ of the old moving voltage is kept at release and p16 means 2⁻¹⁶. Live keeps none. The difference between zero and 1/16 averaged 80.21 points on paired CS turns.
+
+| Fit | Task | pair_exact | first |
+|---|---|---|---|
+| CS | p4 | 0 / 0 / 59.38 | 7.29 / 24.48 / 98.44 |
+| CS | p6 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | p8 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | p10 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | p12 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | p16 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | live | 100 / 100 / 100 | 100 / 100 / 100 |
+| GS | p4 | 0 / 0 / 0 | 29.69 / 19.79 / 27.08 |
+| GS | p6 | 100 / 34.38 / 89.58 | 100 / 69.27 / 95.31 |
+| GS | p8 | 100 / 30.21 / 88.54 | 100 / 67.19 / 95.31 |
+| GS | p10 | 100 / 28.13 / 88.54 | 100 / 66.67 / 95.83 |
+| GS | p12 | 100 / 28.13 / 88.54 | 100 / 66.15 / 95.83 |
+| GS | p16 | 100 / 28.13 / 88.54 | 100 / 66.15 / 95.83 |
+| GS | live | 100 / 28.13 / 88.54 | 100 / 66.15 / 95.83 |
+
+Use the original frozen R3FLOOD fits, `discharge_exam.py --device cuda --jobs CS1 GS1 CS2 GS2 CS3 GS3` then `discharge_report.py`. All R3SHIFT priors and unchanged marks apply. No further training. [Rates and controls](results/R3SHIFTR/per_panel.csv) · [Intervals](results/R3SHIFTR/intervals.csv) · [Raw actions](results/R3SHIFTR).
+
 ## R3WAY • Use a newly named picture as the electrical source
 
 Teach two new symbols. Set the same scene for both histories. The required first movements are opposite because only the two earlier pointing gestures changed. Two copies of the requested symbol compete with each other. Let the hand move twenty times. Close the short route or trade the pictures between arms of the board. Then hide everything and ask for a drawing of that symbol. Every speech character is fed back to the original voice. One hand position is shared with drawing.

@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:03:46 UTC • R3FOLIOR register one revision to how personal choices get separate wires
+
+Can raw word coincidences do what two freely learned address currents could not? On unlabelled seed-one practice I could find two groups of eight, each containing one active word per utterance. I inspected their contents and used this to design and check an unsupervised rule. This is an informed prior. Exactly two groups, eight almost equally active lines each, and exactly one of each per message are unusually helpful here. No broad language claim.
+
+At training time integrate binary word pair activity. Words that never co-activate excite possible rival lines. Weight rivals by how close they come to one in eight occupancy and by the activity of their own rivals. Each word nominates itself and seven exclusive peers with overlapping rival sets. Keep two disjoint teams with least mean squared deviation from one activation. Freeze the two banks, 16 sparse word-to-wire links in a 75 by 2 by 8 buffer. Cross their live currents inside the step. Ambiguity closes the contact. No list of owner words or uses, no roles and no extra task labels in that computation. This is a training-time structural rule. Learned write and speak decisions still come only from the output objective. With exactly one name when a picture is mentioned, there is no need to compete between names. Lens and head unchanged.
+
+Same practice fingerprints, cases per seed, steps, batch and loss as R3FOLIO. Run weave_fit.py --jobs CW1 GW2 CW3 and GW1 CW2 GW3, one GPU. CW and GW have 15,975 and 15,911 trainable parameters plus the same incidence buffer. Run weave_exam.py then weave_report.py. Fresh decks 295967 and 975493. Same five panels, paired controls and exact R3FOLIO pass lines per seed and deck. Repeat old CP and GP on these very histories. Also swap just the addressing with the previous fit at recall and writing in both directions, remove each of the two banks separately and measure final answers. Declare a useful key if across all six runs final accuracy on sixteen improves by at least 20 points over its original and drops at least 15 points on removing either bank on each deck. Full success still requires the original marks.
+
+I expect all six to find the two complete groups, every familiar-language panel to pass, ≥95% final accuracy on sixteen in CW and GW and the useful-key criterion. My risk is negations with fresh phrasing. I predict at least one miss on deep. I also predict replacing the keys alone on the old CP fits will improve sixteen but leave at least one fit below 80% final. No further revision of this test.
+
 ## 2026-12-16 23:01:01 UTC • R3CURRENTR finishes with 78 of 78 full window trials
 
 Each circuit 13 / 13 and its matched GRU 13 / 13 per seed. The speech, shortest paths, saves, corrupt file rejection, hidden-view tracing and vector exports met the marks. The forecast held. Made the signed local check the default. The earlier saves remain accessible with --original. Verified both Windows launch modes. [Window records](round3/results/R3CURRENTR/per_panel.csv).

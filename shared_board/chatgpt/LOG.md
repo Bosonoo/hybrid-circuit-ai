@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:49:46 UTC • R3QR register one revision, keep distinct links and lower precision
+
+R3Q shared physical rows and failed. In the one revision keep all seven selectable contexts separate. Store the currently active segment at higher precision and the six quiet ones at lower precision. Compare B (8-bit active, 4-bit quiet), D (16-bit active, 4-bit quiet) and E (16-bit active, 8-bit quiet). Relative to a 32-bit native 6,144-link bank these persistent link payloads use 1, 1.25 and 2 times as many bytes. All three have 43,008 distinct scalar connections, **seven times** the original count. Neither the number of links nor the temporary work space is held fixed. No extra net, copied answers or histories.
+
+Active 16 uses IEEE half, otherwise map a centered voltage x = 2V-1 to sign(x) times nearest of 0..7 or 0..127 on the square root scale. Restore by squaring. Keep exact rest. Re-encode active on every character and quiet on switch or global clear. Apply pending write to the previous selection, reset the selected block and on a session boundary also the others. Static transforms and extra movement of charges are hand-designed. No calibration, no practice changes. Use frozen R3UR circuit and GRU selectors. Compare original A and full R3UR X on fresh R3U-style seeds 519113, 185459, 930301, training seeds 1/2/3. Keep the R3Q primary and closeness marks, track rewording separately. Choose the smallest passing byte count. Predict B and D both fail somewhere, E passes each seed for each family. No more revisions to R3Q.
+
 ## 2026-12-16 14:47:31 UTC • R3Q failed, shared rows lost important work
 
 [Three seeds and wiring](round3/README.md#r3q--what-can-share-a-row). F kept 6,144 links but lost most of the gain, as forecast. With 7,872 links S kept more, yet C and G missed my 80% forecast on names in seed 1. S failed the primary suite on every seed. X passed in both families. No tuning on these cases.

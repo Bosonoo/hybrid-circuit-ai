@@ -152,3 +152,130 @@ world.txt). At update 500 (00:08:27 to 00:08:29 UTC; read at 00:12:33 UTC): prac
 character; 1.007, 1.006 and 1.003 s an update; 4,372 MiB each, 13,136 MiB on the card.
 COST, CORRECTED. I expected 1.2 to 1.6 s an update. At 1.005 the 6,000 updates take 1 hour 41 minutes: the practice
 ends at about 01:41 UTC and the tests a few minutes later, for about USD 0.24. Pilot 7's two sets follow at once.
+
+NOTE 2 (1:14 pm Sydney time on 16 December, 02:14 UTC): THE RESULT. IT TELLS A REAL THING FROM A DRAWING AND DRAWS ITS
+OWN CLEAN DRAWING OF IT; THE NEW TURNS COST THE SMALL NETWORK SOME OF ITS TALK AND ITS MEMORY OF PICTURES NEVER
+PRACTISED. V0, R1, R2 AND R3 HOLD; K1 FAILS
+The three runs of set pilot8_w9_cfb went side by side, alone on the first machine's card, from 23:59:58 UTC on 15
+December to 01:46:35 UTC on 16 December (1.004 to 1.011 s an update; 1.69, 1.67 and 1.68 hours; 3.81 GB each). The
+digest was copied out at 01:50 UTC (results/circuit_v1/pilot8_w9_cfb/digest.txt, 16,573 bytes, sha256
+719cf95873fcba3926a9686fc95fa2eb32a489c70758d7138be55b539913706f, checked) and the marks worked out from it and
+pilot5_w4_cfb's. Arm CFB, seeds 1, 2, 3.
+  the old kinds of turn                   with the new turns     pilot5_w4_cfb (without)
+  questions about things told              75.08  71.46  75.15      83.63  77.87  79.65
+  the same, 11 turns or more later         59.70  57.84  60.07      66.45  67.76  61.18
+  the five talk threads' mean              74.33  69.21  75.55      82.35  77.32  77.10
+  "I don't know."                          94.77  92.59  93.23      94.73  92.82  94.09
+  sessions of 30-48 turns                  63.92  62.59  63.32      71.03  65.48  67.64
+  practised pictures named                100.00  99.43  99.14      99.46  99.46  99.59
+  held-back pictures named                 89.11  93.07  75.25      87.96  87.96  87.04
+  practised pictures from memory           93.58  93.85  95.77      98.28  95.22  98.77
+  held-back pictures from memory           80.70  85.09  73.68      95.00  90.00  89.17
+  drawn again after any change             90.07  93.46  92.25      98.66  94.18  97.54
+  the picture asked in words               75.24  88.84  70.35      93.30  77.01  92.47
+  practised paths                          96.98  98.73  94.92      98.24  98.38  99.05
+  practised legs at a held-back size       92.77  81.93  79.52      87.06  94.12  87.06
+  legs never practised at any size         37.21  44.19  37.21      45.00  28.33  61.67
+  bits a character                         .1681  .1718  .1686      .1482  .1499  .1502
+  the new kinds of turn
+  a drawing shown and named (R1)           90.05  87.57  87.96
+  a real thing called real and named (R2)  85.01  87.44  90.29
+    held-back real things                  50.28  57.46  72.38
+  its own drawing of a real thing (R3)     91.57  88.90  89.47
+    of a held-back real thing (R3)         63.75  43.75  51.25
+  its own drawing of a drawing (a copy)    94.31  91.26  90.65
+  its own drawing of a held-back thing     66.45  50.32  53.55
+  its own drawing of a path                77.53  75.66  71.54
+  things shown and named, all              87.67  87.51  89.06
+    shapes                                 92.24  96.02  94.26
+    paths                                  70.28  55.12  69.29
+    held-back things                       54.11  58.62  61.54
+  V0  PASSES: from rest and carried on differ by 0.04 at most.
+  K1  FAILS. FAILS: the five talk threads' mean 73.03 against 78.92 (within 4 asked: -5.89); holds: "I don't know."
+      93.53 against 93.88 (within 5 asked: -0.35); holds: practised pictures named 100.00, 99.43 and 99.14 (95 or more
+      on every seed asked); holds: practised pictures from memory 94.40 against 97.42 (no more than 5 below asked:
+      -3.02); holds: held-back pictures named 85.81 against 87.65 (no more than 8 below asked: -1.84); FAILS:
+      held-back pictures from memory 79.82 against 91.39 (no more than 8 below asked: -11.57).
+  R1  PASSES: a drawing shown and named 90.05, 87.57 and 87.96, mean 88.53 (70 on the mean asked).
+  R2  PASSES: a real thing shown, called real and named 85.01, 87.44 and 90.29, mean 87.58 (50 on the mean asked).
+  R3  PASSES: its own drawing of a real thing 91.57, 88.90 and 89.47, mean 89.98 (50 on the mean asked); of a
+      held-back real thing 63.75, 43.75 and 51.25, mean 52.92 (25 on the mean asked).
+THE RULE, AS WRITTEN. V0 holds and K1 fails: these turns cost too much at this size as they are. R1, R2 and R3 held,
+each on every seed's figure as well as on the mean. What it paid is set out below. The next step is the rule's: fewer
+of these turns (one turn in twenty), with its own marks written before any run; it can go on the first machine when
+pilot 7's two sets have ended. desk_world9.py as it stands is not put to the owner for a full-size run. No revision of
+this pilot.
+MY CHANCES AGAINST WHAT HAPPENED: V0 90% (held), K1 40% (failed), R1 75% (held), R2 40% (held), R3 30% (held); all
+five 8% (no). My guesses of the means against what came: a drawing shown and named 82 (88.53), a real thing called
+real and named 45 (87.58), its own drawing of a real thing 40 (89.98), of a held-back real thing 18 (52.92), of a
+drawing shown 80 (92.07), the five talk threads 76 (73.03), "Draw my picture." 88 (92.43). I was far too low on what
+the new turns ask for, by 43 and 50 points on the two I thought hardest, and 3 points too high on the talk. I named
+the cost as the likeliest thing to go wrong, and it was; but I looked for it in practised pictures from memory, which
+lost 3 points and held, and it came in the talk threads and in never-practised pictures from memory. I wrote that its
+own drawing might need the thing named first; it did not.
+WHAT IT SHOWS
+  It tells the two apart and sees the same thing in both. Shown a drawing's steps, it names the drawing and does not
+  call it real 90.05, 87.57 and 87.96 times in 100. Shown a real thing's, it calls it real and names the same thing
+  85.01, 87.44 and 90.29 times in 100. The bumps cost the naming one point on the mean (88.53 against 87.58).
+  It draws its own. Shown a real thing and asked for its own drawing of it, it says the legs and draws them clean
+  91.57, 88.90 and 89.47 times in 100. A drawing shown, which is only to be copied, it draws 94.31, 91.26 and 90.65
+  times in 100: reading through the bumps costs two points. A real thing held back from its practice it draws 63.75,
+  43.75 and 51.25 times in 100; that figure rests on 80 replies a seed, so one reply is 1.25 points and the spread
+  between the seeds is no finding.
+  Paths are read better than in pilot 6: a path shown is named 70.28, 55.12 and 69.29 times in 100, where that text's
+  networks had 35.94, 41.41 and 30.08. There the turns that show steps shared the practice with five other new kinds.
+  What it paid: talk. The five threads' mean is 73.03 where the same text without these turns has 78.92. The threads
+  that follow a thing as it changes fell: place 82.03 against 91.14, count 52.92 against 65.79 (37.59 on seed 2), cups
+  72.66 against 78.75. The fact thread (84.55 against 85.82) and the light (73.01 against 73.10) did not move.
+  Questions 11 turns or more after the thing was told are right 59.20 times in 100 against 65.13.
+  What it paid: pictures never practised, from memory. They are drawn 80.70, 85.09 and 73.68 times in 100 against
+  95.00, 90.00 and 89.17. Practised pictures from memory lost three points (94.40 against 97.42), which K1 allows. The
+  picture asked in words fell from 87.59 to 78.14, and a picture drawn again after a change from 96.79 to 91.93.
+  Against pilot 6. There "Draw my picture." fell from 96.65 to 79.24 with six new kinds in the text; here, with steps
+  shown in one turn in ten, it is 92.43. So steps passing through a session are not what broke the picture's memory in
+  pilot 6. That leaves what it last drew, as I guessed there; pilot 7's picture set, which is running, is the test of
+  it.
+  What this does not show. Whether the cost is these turns crowding the links that remember, or only a tenth less
+  practice at the old kinds in the same 6,000 updates: the digest cannot tell the two apart, and half as many of these
+  turns (the rule's next step) will say something of it. Nor that a network five times the size would pay the same: no
+  run has tried these turns at full size. Bits a character are higher here (0.1681, 0.1718 and 0.1686 against 0.1482,
+  0.1499 and 0.1502) and are no fair comparison: where a real thing's bumps fall is chance, and no reader can foretell
+  the steps it is shown.
+THE LOOK (circuit_v1_real_look.py; a look, not a mark; the rule above does not read it). It ran on the machine's
+processors from 01:49:29 UTC and had written its file by 02:00 UTC (results/circuit_v1/pilot8_w9_cfb/real_look.json,
+82,444 bytes, sha256 890a9710547995734c98746a53d7a91a03ba2176a04f44b58260143c48851091). Only its 72 replies that were
+not right were copied out; the file in this repository was built again on my machine from them and the fixed list, and
+has the machine's sha256. 36 things were typed to each network, 108 to the three: the 12 held-back pictures that are
+not tiny, 12 practised pictures that differ from those in size alone, and 12 practised paths. Right replies for seeds
+1, 2 and 3 and their sum (12 things a group for each seed):
+                        a drawing shown     the real thing shown    its own drawing of the real thing
+  held-back pictures     5 11  8 = 24        6 10 10 = 26           10  7  7 = 24
+  practised pictures    12 12 11 = 35       12 12 11 = 35           12 11 11 = 34
+  practised paths        9  7  7 = 23        9  7  6 = 22           11  8 10 = 29
+  all 36 things         26 30 26 = 82       27 29 27 = 83           33 26 28 = 87
+  No bump in any drawing of its own. Of the 108, none gave the real thing's steps back and none kept part of a bump:
+  every reply was the legs said and clean steps drawn, and in 107 the steps follow the legs said. Keeping what matters
+  and leaving the rest out is the part of the owner's idea that I thought hardest, and on this list it did not fail
+  once.
+  A wrong drawing of its own is mostly the right shape at the wrong size. 14 of the 21 wrong ones have the right legs,
+  all of one length, at a size next to the right one (a small square drawn tiny or medium); 9 of those 14 are
+  held-back pictures, whose legs it has practised at other sizes only. The other 7 have other legs: a bump taken for
+  legs (3), legs left out (2), a path turned the other way (1), steps that ran on past the legs said (1). Six of those
+  7 are seed 2's.
+  The word real is nearly always right. It was said for 101 of the 108 real things and for 4 of the 108 drawings, all
+  four of them paths.
+  The legs are read as well through the bumps as without them: the legs' letters, which it says before the name, are
+  right 104 times in 108 for drawings and 104 for real things. The name is what goes wrong. Of the 51 wrong names, 36
+  have the legs right: a path's list of ways muddled (16: down, right, up, left, down said as down, left, up, left,
+  down), a shape's legs listed as a path (7: a medium zigzag going down called a medium path going down, right, down),
+  the size word (6), the shape's word (6: a right corner called a left corner), a path called a shape (1).
+  Held-back pictures are where it is weakest and where the three networks differ most: a drawing shown is named 5, 11
+  and 8 times in 12, and its own drawing of the real thing is right 10, 7 and 7 times in 12.
+THE LOOK SLOWED PILOT 7'S START. It ran beside the first updates of pilot 7's picture set, which had started at
+01:46:36 UTC, and took processor time from them: their first 500 updates went at 1.900 to 1.915 s an update, and the
+next 500, when the look had ended, at 1.02 (seeds 2 and 3 at update 1,000, 02:11:13 and 02:11:04 UTC; read at 02:12:06
+UTC). Nothing of pilot 7 changes but its clock: its picture set ends about 7 minutes later than it would have, at
+about 03:42 UTC. I did not wait for a quiet machine because the owner's answer was due the same evening; a look costs
+nothing if it waits.
+COST, AS IT CAME. From the start at 23:59:58 UTC to the tests' end at 01:46:35 UTC is 1 hour 47 minutes of the first
+machine: about USD 0.25 at USD 0.138 an hour. I wrote 0.28 to 0.38 before the run and 0.24 at update 500.

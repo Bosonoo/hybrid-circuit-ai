@@ -3,7 +3,7 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: RUNNING on the first machine since 23:59:58 UTC 15 Dec; practice ends about 01:41 UTC 16 Dec
+## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: done (01:46:35 UTC 16 Dec): V0, R1, R2, R3 hold; K1 fails. It tells a real thing from a drawing and draws its own clean drawing of it; the turns cost talk and never-practised pictures from memory. Next by the rule: half as many of these turns, with its own marks
 - Pass marks: `pass_marks_v1_pilot8.txt`, written 23:19 UTC before any run.
 - The idea: the owner sent a photograph of a fox beside a drawing of the same fox in the same pose, and asked whether
   the model could come to understand the difference and then try its own. A photograph is out of reach of a model with
@@ -34,8 +34,37 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   (12 held-back pictures, 12 practised ones, 12 practised paths), each shown clean, shown real and asked for as the
   network's own drawing; the replies are sorted by which part went wrong (the word real, the name, the bumps copied or
   left in, other lengths, other legs). It runs after the three runs end.
+- RESULT (NOTE 2, 02:14 UTC 16 Dec; digest `results/circuit_v1/pilot8_w9_cfb/digest.txt`, 16,573 bytes, sha256
+  719cf958...706f; the runs 23:59:58 to 01:46:35 UTC, 1.004 to 1.011 s an update), seeds 1, 2, 3, against
+  pilot5_w4_cfb in brackets where there is one.
+  New kinds: a drawing shown, named and not called real 90.05, 87.57, 87.96; a real thing shown, called real and
+  named 85.01, 87.44, 90.29 (held-back real things 50.28, 57.46, 72.38); its own drawing of a real thing 91.57, 88.90,
+  89.47 (of a held-back real thing 63.75, 43.75, 51.25; of a drawing shown, a copy, 94.31, 91.26, 90.65; of a path
+  77.53, 75.66, 71.54); things shown and named: shapes 92.24, 96.02, 94.26, paths 70.28, 55.12, 69.29.
+  Old kinds: the five talk threads' mean 73.03 (78.92); "I don't know." 93.53 (93.88); practised pictures from memory
+  94.40 (97.42); held-back pictures from memory 79.82 (91.39); held-back pictures named 85.81 (87.65); "Draw my
+  picture." 92.43 (96.65; pilot 6 had 79.24).
+- Verdicts: V0 pass; K1 fail (talk -5.89 where 4 is allowed; held-back pictures from memory -11.57 where 8 is); R1
+  pass (88.53; 70 asked); R2 pass (87.58; 50 asked); R3 pass (89.98 and 52.92; 50 and 25 asked). Rule as written: V0
+  holds and K1 fails, so these turns cost too much at this size as they are; the next step is fewer of them (one turn
+  in twenty) with its own marks. `desk_world9.py` as it stands is not put to the owner for a full-size run. No revision.
+- The look (`results/circuit_v1/pilot8_w9_cfb/real_look.json`, sha256 890a9710...1091; 36 things to each network, 108
+  in all): a drawing shown named right 82, the real thing 83, its own drawing of the real thing 87. Of its 108 own
+  drawings none has a bump in it. 14 of the 21 wrong ones are the right legs at a size next to the right one (9 of
+  them held-back pictures); 7 have other legs (6 of those seed 2's). The word real: said for 101 of 108 real things
+  and 4 of 108 drawings. The legs' letters are right 104 times in 108 with bumps and 104 without; the name is what
+  goes wrong (36 of the 51 wrong names have the legs right).
+- FINDINGS: the owner's idea works in the model's world at pilot size, bumps cost the naming one point and its own
+  drawing two, and it never copies the roughness. What it pays: the talk threads that follow a thing as it changes
+  (place 91.14 to 82.03, count 65.79 to 52.92, cups 78.75 to 72.66; fact and light do not move) and never-practised
+  pictures from memory. Steps shown are not what broke "Draw my picture." in pilot 6 (79.24 there, 92.43 here). Not
+  shown: whether the cost is the new turns or a tenth less practice at the old ones; nor what a full-size network pays.
+- My chances against what happened: K1 40 (failed), R1 75, R2 40, R3 30 (all held). My guesses were far too low on the
+  new turns (45 and 40 where 87.58 and 89.98 came) and 3 points too high on the talk.
+- The look ran on the machine's processors from 01:49:29 to about 02:00 UTC, beside pilot 7's first updates, and
+  slowed them (1.9 s an update over the first 500; 1.02 after). Cost of the pilot: about USD 0.25.
 
-## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: registered; selftests passed on the machine (23:34:14 UTC); queued behind pilot 8, starts about 01:45 UTC 16 Dec
+## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: RUNNING on the first machine since 01:46:36 UTC 16 Dec (the picture's set first, ends about 03:42 UTC; the talk's set follows, ends about 05:30 UTC)
 - Pass marks: `pass_marks_v1_pilot7.txt`, written 22:53 UTC before any run. By pilot 6's rule.
 - Texts: `desk_world7.py` (see, drew, choose) and `desk_world8.py` (sum, who, more): `desk_world6.py` with one new
   switch (ACTIVE) that leaves out the turns of kinds not asked; with all six asked world 6's text is unchanged to
@@ -53,6 +82,10 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   22:55:16 to 23:34:14 UTC. Pilot 8 runs first on the same card (the owner's own idea; the card cannot hold two sets);
   this pilot's two sets start when it ends. Nothing of the pilot changes. By then I shall have seen pilot 2's revision
   and pilot 8's result; my chances were written before both.
+- Started by the queue job at 01:46:36 UTC 16 Dec, one second after pilot 8 ended; the picture's set's three runs
+  side by side from update 1 at 01:46:43 UTC, picture world 7. Pilot 8's look ran on the machine's processors beside
+  its first updates and slowed them: 1.900 to 1.915 s an update over the first 500, 1.02 over the next 500 (read
+  02:12:06 UTC). Nothing but its clock changes.
 
 ## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: RUNNING on the second machine since 22:28:32 UTC 15 Dec; practice ends about 09:00 UTC 16 Dec
 - Pass marks: `pass_marks_v1_run3.txt`, written 21:51 UTC before any run and before the timing run. Launch script

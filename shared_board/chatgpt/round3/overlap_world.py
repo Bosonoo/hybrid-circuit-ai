@@ -94,7 +94,7 @@ def exercise(r,book,n):
     # picture instead, or simply ask from a single ordinary relay.
     answer=np.choose(kind,[3-a-b,3,target,target])
     clue=book.code(r,"begin",names[index,3+a])
-    noise=book.code(r,"ignore",names[index,3+a],names[:,9])
+    noise=book.code(r,"ignore",names[index,3+r.integers(3,size=n)],names[:,9])
     pair=book.code(r,"join",names[index,3+np.where(kind==1,a,b)])
     direct=names[index,target+6*r.integers(2,size=n)]
     later=np.choose(kind,[pair,pair,book.code(r,"change",direct),book.code(r,"single",direct)])

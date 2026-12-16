@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 18:06:53 UTC • R3X remove an accidental practice cue before fitting
+
+The first draft of the course repeated the first clue as one of the nouns in the irrelevant line. Choose that noun independently, as in the test. No change in target, event count, optimizer, model or marks. The revised practice-only update has matching streams in both families. Checked random untrained input invariants, two 38-form nonteaching vocabularies with no overlap, and a single differing token between matched alternatives. No held results yet.
+
 ## 2026-12-16 18:05:02 UTC • R3X implementation and extra observations before fitting
 
 All original rules stand. The new practice balance is .56 complementary clues, .19 ambiguous repeat, .15 interruption by a replacement, .10 single question following the first clue. Train at zero or one intermediate silent step, one ignored utterance and two final ticks. Both addresses' own learned token activations multiply the fraction written to a directed link. This is a prior against accidental writes on single-word questions, with no noun labels. A learning unit sets the fourth output using top two amounts on occupied rows, their total and total excitation. A learned exponent sharpens the final read only. On the longer tests add a descriptive check before the later clue, how often each of the two possible pictures carries at least .15 of the charge per head on average. Inspect each endpoint's share after the second clue as well. Keep the previously specified causal and task marks unchanged. The only practice check so far was a single synthetic update in each family and a hand check of the two-cue generator. C/G additions have 35,496 and 35,478 parameters. R3T, R3TR and their scores remain frozen.

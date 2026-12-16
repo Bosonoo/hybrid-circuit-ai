@@ -6,6 +6,41 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3LINK • Speak a name from a picture, draw the picture from a name
+
+Each new history starts by pointing to one of three pictures and telling the model an invented name for a role, then doing the same for another role. Its twin hears every word identically with just those two pointing gestures exchanged. Later both look at the same rearranged cards and are asked the same question. The correct answer differs. On a blank screen the same name now calls for a different drawing. The model must then handle a rename without seeing the picture again. It has a single numeric state (405,540 bytes per user) driving the same v1.1 speaker and a pen on a separate clock.
+
+| Model | Condition | Set | visual | first_paired | changed_paired | neighbour_paired | joint | donor_draw | retired_spoken |
+|---|---|---|---|---|---|---|---|---|---|
+| C | open | 709663 | 96.88 / 100 / 90.63 | 100 / 100 / 100 | 100 / 100 / 100 | 96.88 / 100 / 100 | 96.88 / 100 / 78.13 | 100 / 100 / 100 | 100 / 100 / 90.63 |
+| C | open | 368117 | 90.63 / 100 / 81.25 | 96.88 / 100 / 93.75 | 96.88 / 100 / 93.75 | 96.88 / 100 / 100 | 87.5 / 100 / 71.88 | 96.88 / 100 / 93.75 | 96.88 / 100 / 84.38 |
+| C | slope | 709663 | 100 / 100 / 78.13 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 68.75 | 100 / 100 / 100 | 100 / 100 / 84.38 |
+| C | slope | 368117 | 96.88 / 100 / 84.38 | 96.88 / 100 / 100 | 93.75 / 100 / 100 | 100 / 100 / 100 | 93.75 / 100 / 75 | 96.88 / 100 / 100 | 93.75 / 100 / 93.75 |
+| C | opennew | 709663 | 71.88 / 87.5 / 90.63 | 50 / 100 / 100 | 50 / 87.5 / 100 | 37.5 / 96.88 / 100 | 0 / 71.88 / 78.13 | 50 / 100 / 100 | 50 / 87.5 / 93.75 |
+| C | opennew | 368117 | 68.75 / 87.5 / 81.25 | 50 / 100 / 93.75 | 50 / 87.5 / 93.75 | 37.5 / 100 / 100 | 0 / 75 / 71.88 | 50 / 100 / 93.75 | 46.88 / 87.5 / 87.5 |
+| C | slopenew | 709663 | 75 / 87.5 / 78.13 | 50 / 96.88 / 100 | 50 / 84.38 / 100 | 37.5 / 96.88 / 100 | 0 / 71.88 / 68.75 | 50 / 96.88 / 100 | 50 / 85.94 / 90.63 |
+| C | slopenew | 368117 | 75 / 87.5 / 84.38 | 46.88 / 100 / 100 | 46.88 / 87.5 / 100 | 37.5 / 100 / 100 | 0 / 75 / 75 | 46.88 / 100 / 100 | 46.88 / 87.5 / 90.63 |
+| C | closed | 709663 | 100 / 100 / 68.75 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 96.88 / 100 / 90.63 |
+| C | closed | 368117 | 96.88 / 100 / 81.25 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 84.38 |
+| G | open | 709663 | 90.63 / 90.63 / 90.63 | 100 / 96.88 / 96.88 | 96.88 / 96.88 / 96.88 | 90.63 / 93.75 / 100 | 90.63 / 90.63 / 78.13 | 100 / 96.88 / 96.88 | 96.88 / 87.5 / 100 |
+| G | open | 368117 | 93.75 / 96.88 / 78.13 | 96.88 / 96.88 / 93.75 | 96.88 / 96.88 / 93.75 | 100 / 100 / 96.88 | 90.63 / 96.88 / 68.75 | 96.88 / 96.88 / 93.75 | 96.88 / 84.38 / 93.75 |
+| G | slope | 709663 | 93.75 / 96.88 / 68.75 | 100 / 96.88 / 96.88 | 93.75 / 96.88 / 93.75 | 93.75 / 100 / 93.75 | 87.5 / 96.88 / 62.5 | 100 / 96.88 / 96.88 | 93.75 / 84.38 / 100 |
+| G | slope | 368117 | 90.63 / 100 / 78.13 | 93.75 / 100 / 93.75 | 87.5 / 100 / 90.63 | 90.63 / 100 / 100 | 81.25 / 100 / 71.88 | 93.75 / 100 / 93.75 | 84.38 / 93.75 / 96.88 |
+| G | opennew | 709663 | 78.13 / 90.63 / 78.13 | 62.5 / 96.88 / 71.88 | 62.5 / 96.88 / 71.88 | 40.63 / 93.75 / 75 | 12.5 / 90.63 / 25 | 62.5 / 96.88 / 71.88 | 50 / 87.5 / 75 |
+| G | opennew | 368117 | 81.25 / 96.88 / 68.75 | 62.5 / 96.88 / 71.88 | 59.38 / 96.88 / 68.75 | 46.88 / 100 / 71.88 | 12.5 / 96.88 / 18.75 | 62.5 / 96.88 / 71.88 | 50 / 96.88 / 68.75 |
+| G | slopenew | 709663 | 81.25 / 96.88 / 59.38 | 62.5 / 96.88 / 75 | 59.38 / 96.88 / 71.88 | 40.63 / 100 / 71.88 | 12.5 / 96.88 / 25 | 62.5 / 96.88 / 75 | 46.88 / 87.5 / 75 |
+| G | slopenew | 368117 | 81.25 / 100 / 65.63 | 56.25 / 100 / 68.75 | 56.25 / 100 / 68.75 | 37.5 / 100 / 75 | 9.38 / 100 / 31.25 | 56.25 / 100 / 68.75 | 43.75 / 87.5 / 75 |
+| G | closed | 709663 | 96.88 / 96.88 / 65.63 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 84.38 / 93.75 |
+| G | closed | 368117 | 93.75 / 96.88 / 78.13 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 96.88 / 81.25 / 96.88 |
+
+Each percentage is in seed order. 32 paired worlds per set. Visual requires the full reply in each world. First, changed and neighbouring checks require correctly started and completed drawings within one pixel in both worlds. Joint requires the visual plus all three drawings **and** the associated full spoken answers in both. Retired spoken grades a refusal per individual. Donor draw exchanges only the recalled image contacts. [Scores](results/R3LINK/per_panel.csv) include all exchange/erasure and exact ink checks. [Intervals](results/R3LINK/intervals.csv) resample pairs within a set. [Public movements and replies](results/R3LINK).
+
+**Fail.** Ordinary open and sloped action checks passed 4 / 4 / 3 of four panels C, 4 / 4 / 1 G. Exchanging images moves both drawing and speech. Removing letters before the first request costs at least 93.75 points on these panels. The less familiar commands break C1 completely on joint scores, and rectangles fail in every model. [Earlier reworded questions](results/R3LINK/retention.csv) changed by 0 / −12.5 / 0 points C and 0 / −50 / −14.06 G. Some simple questions were treated as visual. No action was taken in the long invented-name or mixed controls. I anticipated ordinary visual and exchange success in at least two seeds, trouble on some ordinary panels or refusals, unfamiliar commands and rectangles. All occurred.
+
+**Credit and replication.** The [single-state transition](link_state.py) freezes [R3Z](spelling_current.py) and R3OR with all priors above. Hand-designed red pointer pooling, three registered 48 × 48 colour crops, simultaneous cue, blue start, fixed orientation and scale, normalized dot product, learned null, 8 groups of ink, blue coordinates and 24 topic voltages alongside the existing spelling contacts. A rejected cue opens the otherwise spare row, the retrieved topic drives a familiar question, ordinary assertions can rename without a new image, and one intent can launch the pen. No external remembered picture, word lookup, second answer model or supplied correct selector at test. The [practice loss](link_lesson.py) uses clean simulated occupied contacts, additional action labels, explicit target **contact identity** or null and requested image reconstruction. C/G parts 10,195 / 10,192 plus the same earlier equipment. This compares the added controllers, not entire independent language models.
+
+Run `link_lesson.py --seeds 1 2 3` on CPU (2,000 × 64, AdamW .003), `link_test.py --seeds 1 2 3` locally on CUDA and `link_report.py` for weight-free replay. [New cases](link_cases.py), [coupling](link_cell.py), [state files](link_runtime.py), [scorer](link_report.py).
+
 ## R3FIELD • The pen can choose its own starts
 
 There is only one observation, a 48 × 48 grey picture. No blue dot. There is no stored path, ordered stroke list, starting coordinate, number of parts or lift schedule for the controller. From scratch it learns ink and start voltages at each location. One strong remaining location attracts a lifted tip. In contact, eight adjacent location currents compete against lift. The marks the model actually makes open inhibitory links so the current can move somewhere else. A locally settled circuit or a GRU of exactly 1,939 learned parameters drives the same geometry. Compare the [model](field_cell.py), [world](field_world.py), [training and simulation](field_fit.py), [independent pen replay](field_report.py) and [all scores](results/R3FIELD/per_panel.csv).

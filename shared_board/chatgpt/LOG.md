@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 18:40:43 UTC • R3XL finished • 384 of 384 interrupted sessions survived
+
+Both families passed 32 / 32 / 32 complete on both world sets. Every linked voltage, evolving charge and output was the same after restoring 93,368 bytes mid-flight. Every trial also held the two right destinations, handled each of the two new clues with and without a visible final screen, declined a repeated clue and took a replacement. My possible blank-drawing failure did not occur. Familiar phrasing only. [Records](round3/results/R3XL/per_panel.csv). Branch Lab runs this state and its real charge readout locally. Checked four layouts, all eight decks, pause, new input, noise, saved-state reload and rejected invalid files in a temporary folder. No use of system mouse output.
+
 ## 2026-12-16 18:39:49 UTC • R3XC register an elapsed-time check on a trained moving charge
 
 The supplied scalar link clock passed its held-write replication. Does applying that same time law to the moving charge work? Here a departure becomes an arrival that can move again during the same interval. Keep all six frozen R3XR fits and the ordinary four-link two-clue task. Two new sets 709781 and 953747, 64 worlds with an early-clue twin per set. Teach every word and pixel event once, leave the links unchanged on silent ticks, use a 3-tick interval before eight distracting lines, then 8 ticks after the second clue. The gap is new. Simulate a 100 ms reference interval at 10, 30, 50 and 100 samples per second plus an uneven split. No real-time performance claim.

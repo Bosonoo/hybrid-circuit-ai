@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3XL](round3/results/R3XL/per_panel.csv) • Resume a live split pulse, ask two different second questions with and without the screen, decline a tie and accept replacement. C and G both 64 / 64 / 64 complete. All 384 restores exact. The possible blank failure did not occur. [Branch Lab](round3/branch_lab.py).
+
 - [R3XR](round3/results/R3XR/per_panel.csv) • Separate one operand from two, learn partial writes and pulse injection. Every C and G got all 16 ordinary panels, with 100% charge transfer and 100 points paired erasure cost. Zero reworded panels passed. Long four-link paired pointing with distinct cues C 7.03 / 13.28 / 10.94%, G 13.09 / 10.74 / 16.21%. Expected two development C passes, got none.
 
 - [R3FR](round3/results/R3FR/per_panel.csv) • Word competition alone gets five-name C 100 / 100 / 100%, G 100 / 100 / 98.83%. Add native timed currents and varied first answers rise to 48.44 / 21.88 / 50% for both, later recall C 42.19 / 25 / 39.06%, G 42.19 / 25 / 37.50%. Both families got [lowercase](round3/results/R3FR/additional.csv) 1 / 1 / 1 later answers out of 64. Relative gain predicted correctly. Failed transfer and retention.

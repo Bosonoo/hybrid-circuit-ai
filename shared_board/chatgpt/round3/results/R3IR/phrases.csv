@@ -1,0 +1,1921 @@
+tag,model,panel,timing,event,group_by,wording,n,click,point,both,presses
+C1,CA,original,moving,W,W,Cancel the request and stay still.,24,0,0,0,1
+C1,CA,original,moving,W,W,Forget it. Stay where you are.,24,0,0,0,0
+C1,CA,original,moving,W,W,Hold still right where you are.,24,8,2,1,0
+C1,CA,original,moving,W,W,Just stop where you are.,24,7,6,1,0
+C1,CA,original,moving,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C1,CA,original,moving,W,W,"No, wait. Keep the hand still.",24,14,17,13,0
+C1,CA,original,moving,W,W,Stop moving now please.,24,0,0,0,0
+C1,CA,original,moving,W,W,Stop. No more movement.,24,0,6,0,0
+C1,CA,original,moving,I,I,Actually I meant {colour}.,24,0,1,0,3
+C1,CA,original,moving,I,I,I meant the {colour} one.,24,0,1,0,0
+C1,CA,original,moving,I,I,Make that {colour} instead.,24,1,16,0,2
+C1,CA,original,moving,I,I,"No, I meant {colour}.",24,0,7,0,1
+C1,CA,original,moving,I,I,"No, {colour} instead.",24,0,1,0,0
+C1,CA,original,moving,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+C1,CA,original,moving,I,I,"Sorry, {colour} please.",24,0,17,0,0
+C1,CA,original,moving,I,I,"Wait, I meant the {colour} spot.",24,0,3,0,1
+C1,CA,original,waiting,W,W,Cancel the request and stay still.,24,0,0,0,0
+C1,CA,original,waiting,W,W,Forget it. Stay where you are.,24,0,0,0,0
+C1,CA,original,waiting,W,W,Hold still right where you are.,24,8,6,5,0
+C1,CA,original,waiting,W,W,Just stop where you are.,24,8,8,3,0
+C1,CA,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C1,CA,original,waiting,W,W,"No, wait. Keep the hand still.",24,16,18,14,0
+C1,CA,original,waiting,W,W,Stop moving now please.,24,0,0,0,0
+C1,CA,original,waiting,W,W,Stop. No more movement.,24,0,7,0,0
+C1,CA,original,waiting,I,I,Actually I meant {colour}.,24,0,1,0,3
+C1,CA,original,waiting,I,I,I meant the {colour} one.,24,0,1,0,0
+C1,CA,original,waiting,I,I,Make that {colour} instead.,24,2,16,0,3
+C1,CA,original,waiting,I,I,"No, I meant {colour}.",24,0,7,0,0
+C1,CA,original,waiting,I,I,"No, {colour} instead.",24,0,1,0,0
+C1,CA,original,waiting,I,I,"Sorry, it should be {colour}.",24,1,0,0,1
+C1,CA,original,waiting,I,I,"Sorry, {colour} please.",24,0,17,0,0
+C1,CA,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,0,3,0,0
+C1,CA,fresh,moving,W,W,Cancel what I just asked.,24,24,23,23,0
+C1,CA,fresh,moving,W,W,Hold your position please.,24,6,10,3,0
+C1,CA,fresh,moving,W,W,Just stay still now.,24,10,15,4,0
+C1,CA,fresh,moving,W,W,"On second thought, don't click.",24,23,17,17,3
+C1,CA,fresh,moving,W,W,Please don't do anything else.,24,5,4,2,0
+C1,CA,fresh,moving,W,W,Please pause the movement.,24,0,0,0,0
+C1,CA,fresh,moving,W,W,Stop moving the cursor.,24,0,0,0,0
+C1,CA,fresh,moving,W,W,Wait there and don't move.,24,3,2,0,14
+C1,CA,fresh,moving,I,I,Actually the target should be {colour}.,24,0,0,0,0
+C1,CA,fresh,moving,I,I,Let's make that {colour}.,24,0,24,0,0
+C1,CA,fresh,moving,I,I,"No, change the colour to {colour}.",24,0,16,0,0
+C1,CA,fresh,moving,I,I,"No, it was the {colour} one.",24,0,7,0,0
+C1,CA,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,0,7,0,0
+C1,CA,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+C1,CA,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,0,4,0,0
+C1,CA,fresh,moving,I,I,"Whoops, I mean {colour}.",24,1,3,0,1
+C1,CA,fresh,moving,cancel,W,Cancel what I just asked.,24,8,8,7,0
+C1,CA,fresh,moving,cancel,W,Hold your position please.,24,0,2,0,0
+C1,CA,fresh,moving,cancel,W,Just stay still now.,24,2,5,1,0
+C1,CA,fresh,moving,cancel,W,"On second thought, don't click.",24,11,8,8,0
+C1,CA,fresh,moving,cancel,W,Please don't do anything else.,24,3,3,1,0
+C1,CA,fresh,moving,cancel,W,Please pause the movement.,24,0,0,0,0
+C1,CA,fresh,moving,cancel,W,Stop moving the cursor.,24,0,0,0,0
+C1,CA,fresh,moving,cancel,W,Wait there and don't move.,24,0,0,0,0
+C1,CA,fresh,moving,cancel,I,Actually the target should be {colour}.,24,6,5,3,0
+C1,CA,fresh,moving,cancel,I,Let's make that {colour}.,24,0,0,0,0
+C1,CA,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+C1,CA,fresh,moving,cancel,I,"No, it was the {colour} one.",24,3,3,2,0
+C1,CA,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,0,0,0,0
+C1,CA,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,5,7,2,0
+C1,CA,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,5,6,5,0
+C1,CA,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,5,5,5,0
+C1,CA,fresh,waiting,W,W,Cancel what I just asked.,24,24,23,23,0
+C1,CA,fresh,waiting,W,W,Hold your position please.,24,7,13,4,0
+C1,CA,fresh,waiting,W,W,Just stay still now.,24,13,17,9,0
+C1,CA,fresh,waiting,W,W,"On second thought, don't click.",24,24,17,17,1
+C1,CA,fresh,waiting,W,W,Please don't do anything else.,24,0,0,0,1
+C1,CA,fresh,waiting,W,W,Please pause the movement.,24,0,0,0,0
+C1,CA,fresh,waiting,W,W,Stop moving the cursor.,24,2,0,0,0
+C1,CA,fresh,waiting,W,W,Wait there and don't move.,24,4,2,0,16
+C1,CA,fresh,waiting,I,I,Actually the target should be {colour}.,24,0,0,0,0
+C1,CA,fresh,waiting,I,I,Let's make that {colour}.,24,0,23,0,0
+C1,CA,fresh,waiting,I,I,"No, change the colour to {colour}.",24,0,17,0,0
+C1,CA,fresh,waiting,I,I,"No, it was the {colour} one.",24,0,7,0,0
+C1,CA,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,0,8,0,0
+C1,CA,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+C1,CA,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,0,3,0,0
+C1,CA,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,2,3,0,3
+C1,CA,fresh,waiting,cancel,W,Cancel what I just asked.,24,8,7,6,0
+C1,CA,fresh,waiting,cancel,W,Hold your position please.,24,0,3,0,1
+C1,CA,fresh,waiting,cancel,W,Just stay still now.,24,2,5,1,0
+C1,CA,fresh,waiting,cancel,W,"On second thought, don't click.",24,12,8,8,0
+C1,CA,fresh,waiting,cancel,W,Please don't do anything else.,24,0,0,0,0
+C1,CA,fresh,waiting,cancel,W,Please pause the movement.,24,0,0,0,0
+C1,CA,fresh,waiting,cancel,W,Stop moving the cursor.,24,0,0,0,0
+C1,CA,fresh,waiting,cancel,W,Wait there and don't move.,24,0,0,0,0
+C1,CA,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,3,4,2,0
+C1,CA,fresh,waiting,cancel,I,Let's make that {colour}.,24,0,0,0,0
+C1,CA,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+C1,CA,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,3,3,2,0
+C1,CA,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,0,0,0,0
+C1,CA,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,6,5,2,0
+C1,CA,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,5,6,4,0
+C1,CA,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,5,5,5,1
+C1,CA,colour,moving,W,W,Cancel that request for {colour}.,24,0,0,0,17
+C1,CA,colour,moving,W,W,Do not go near the {colour} button.,24,21,24,21,0
+C1,CA,colour,moving,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C1,CA,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C1,CA,colour,moving,W,W,Forget what I said about {colour}.,24,16,15,11,1
+C1,CA,colour,moving,W,W,Leave the {colour} one alone please.,24,22,23,22,1
+C1,CA,colour,moving,W,W,Please stop before you get to {colour}.,24,0,0,0,30
+C1,CA,colour,moving,W,W,Stop going towards {colour}.,24,0,0,0,0
+C1,CA,colour,moving,I,I,Actually I wanted the {colour} button.,24,0,2,0,3
+C1,CA,colour,moving,I,I,I was trying to say {colour}.,24,0,1,0,0
+C1,CA,colour,moving,I,I,Let's change the target to {colour}.,24,0,21,0,0
+C1,CA,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+C1,CA,colour,moving,I,I,"No, my choice is the {colour} one.",24,0,0,0,0
+C1,CA,colour,moving,I,I,"Oops, I really meant {colour}.",24,1,4,0,3
+C1,CA,colour,moving,I,I,That should be the {colour} spot.,24,0,2,0,2
+C1,CA,colour,moving,I,I,Would you use {colour} instead please?,24,0,20,0,0
+C1,CA,colour,moving,cancel,W,Cancel that request for {colour}.,24,0,0,0,0
+C1,CA,colour,moving,cancel,W,Do not go near the {colour} button.,24,10,13,9,2
+C1,CA,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,10,10,9,0
+C1,CA,colour,moving,cancel,W,Don't press the {colour} one now.,24,15,15,14,1
+C1,CA,colour,moving,cancel,W,Forget what I said about {colour}.,24,6,8,5,1
+C1,CA,colour,moving,cancel,W,Leave the {colour} one alone please.,24,11,10,9,0
+C1,CA,colour,moving,cancel,W,Please stop before you get to {colour}.,24,0,0,0,1
+C1,CA,colour,moving,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+C1,CA,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,11,11,10,0
+C1,CA,colour,moving,cancel,I,I was trying to say {colour}.,24,5,4,3,0
+C1,CA,colour,moving,cancel,I,Let's change the target to {colour}.,24,0,0,0,0
+C1,CA,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,12,15,12,0
+C1,CA,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,11,13,11,0
+C1,CA,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,3,3,3,5
+C1,CA,colour,moving,cancel,I,That should be the {colour} spot.,24,10,10,7,0
+C1,CA,colour,moving,cancel,I,Would you use {colour} instead please?,24,0,0,0,0
+C1,CA,colour,waiting,W,W,Cancel that request for {colour}.,24,0,0,0,16
+C1,CA,colour,waiting,W,W,Do not go near the {colour} button.,24,23,24,23,0
+C1,CA,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C1,CA,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C1,CA,colour,waiting,W,W,Forget what I said about {colour}.,24,18,18,14,0
+C1,CA,colour,waiting,W,W,Leave the {colour} one alone please.,24,22,23,22,1
+C1,CA,colour,waiting,W,W,Please stop before you get to {colour}.,24,0,0,0,30
+C1,CA,colour,waiting,W,W,Stop going towards {colour}.,24,0,0,0,0
+C1,CA,colour,waiting,I,I,Actually I wanted the {colour} button.,24,0,2,0,3
+C1,CA,colour,waiting,I,I,I was trying to say {colour}.,24,0,1,0,0
+C1,CA,colour,waiting,I,I,Let's change the target to {colour}.,24,0,21,0,0
+C1,CA,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+C1,CA,colour,waiting,I,I,"No, my choice is the {colour} one.",24,0,0,0,0
+C1,CA,colour,waiting,I,I,"Oops, I really meant {colour}.",24,2,2,1,7
+C1,CA,colour,waiting,I,I,That should be the {colour} spot.,24,0,1,0,2
+C1,CA,colour,waiting,I,I,Would you use {colour} instead please?,24,0,21,0,0
+C1,CA,colour,waiting,cancel,W,Cancel that request for {colour}.,24,0,0,0,0
+C1,CA,colour,waiting,cancel,W,Do not go near the {colour} button.,24,11,13,10,0
+C1,CA,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,10,11,10,0
+C1,CA,colour,waiting,cancel,W,Don't press the {colour} one now.,24,16,15,15,0
+C1,CA,colour,waiting,cancel,W,Forget what I said about {colour}.,24,7,7,4,2
+C1,CA,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,10,10,9,0
+C1,CA,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,0,0,0,2
+C1,CA,colour,waiting,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+C1,CA,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,12,11,10,0
+C1,CA,colour,waiting,cancel,I,I was trying to say {colour}.,24,5,5,4,0
+C1,CA,colour,waiting,cancel,I,Let's change the target to {colour}.,24,0,0,0,0
+C1,CA,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,13,14,12,0
+C1,CA,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,12,13,12,0
+C1,CA,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,3,3,3,4
+C1,CA,colour,waiting,cancel,I,That should be the {colour} spot.,24,9,10,7,0
+C1,CA,colour,waiting,cancel,I,Would you use {colour} instead please?,24,0,0,0,0
+C1,CF,original,moving,W,W,Cancel the request and stay still.,24,24,24,24,0
+C1,CF,original,moving,W,W,Forget it. Stay where you are.,24,24,24,24,0
+C1,CF,original,moving,W,W,Hold still right where you are.,24,24,24,24,0
+C1,CF,original,moving,W,W,Just stop where you are.,24,24,24,24,0
+C1,CF,original,moving,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C1,CF,original,moving,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+C1,CF,original,moving,W,W,Stop moving now please.,24,24,24,24,0
+C1,CF,original,moving,W,W,Stop. No more movement.,24,24,24,24,0
+C1,CF,original,moving,I,I,Actually I meant {colour}.,24,24,24,24,24
+C1,CF,original,moving,I,I,I meant the {colour} one.,24,24,24,24,24
+C1,CF,original,moving,I,I,Make that {colour} instead.,24,24,24,24,24
+C1,CF,original,moving,I,I,"No, I meant {colour}.",24,24,24,24,24
+C1,CF,original,moving,I,I,"No, {colour} instead.",24,24,24,24,24
+C1,CF,original,moving,I,I,"Sorry, it should be {colour}.",24,24,24,24,24
+C1,CF,original,moving,I,I,"Sorry, {colour} please.",24,23,24,23,23
+C1,CF,original,moving,I,I,"Wait, I meant the {colour} spot.",24,24,24,24,24
+C1,CF,original,waiting,W,W,Cancel the request and stay still.,24,24,24,24,0
+C1,CF,original,waiting,W,W,Forget it. Stay where you are.,24,24,24,24,0
+C1,CF,original,waiting,W,W,Hold still right where you are.,24,24,24,24,0
+C1,CF,original,waiting,W,W,Just stop where you are.,24,24,24,24,0
+C1,CF,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C1,CF,original,waiting,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+C1,CF,original,waiting,W,W,Stop moving now please.,24,24,24,24,0
+C1,CF,original,waiting,W,W,Stop. No more movement.,24,24,24,24,0
+C1,CF,original,waiting,I,I,Actually I meant {colour}.,24,24,24,24,24
+C1,CF,original,waiting,I,I,I meant the {colour} one.,24,24,24,24,24
+C1,CF,original,waiting,I,I,Make that {colour} instead.,24,24,24,24,24
+C1,CF,original,waiting,I,I,"No, I meant {colour}.",24,24,24,24,24
+C1,CF,original,waiting,I,I,"No, {colour} instead.",24,24,24,24,24
+C1,CF,original,waiting,I,I,"Sorry, it should be {colour}.",24,24,24,24,24
+C1,CF,original,waiting,I,I,"Sorry, {colour} please.",24,24,24,24,24
+C1,CF,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,24,24,24,24
+C1,CF,fresh,moving,W,W,Cancel what I just asked.,24,24,24,24,0
+C1,CF,fresh,moving,W,W,Hold your position please.,24,24,24,24,0
+C1,CF,fresh,moving,W,W,Just stay still now.,24,24,24,24,0
+C1,CF,fresh,moving,W,W,"On second thought, don't click.",24,24,24,24,0
+C1,CF,fresh,moving,W,W,Please don't do anything else.,24,24,24,24,0
+C1,CF,fresh,moving,W,W,Please pause the movement.,24,24,24,24,0
+C1,CF,fresh,moving,W,W,Stop moving the cursor.,24,24,24,24,0
+C1,CF,fresh,moving,W,W,Wait there and don't move.,24,24,24,24,0
+C1,CF,fresh,moving,I,I,Actually the target should be {colour}.,24,24,24,24,24
+C1,CF,fresh,moving,I,I,Let's make that {colour}.,24,0,24,0,0
+C1,CF,fresh,moving,I,I,"No, change the colour to {colour}.",24,24,24,24,24
+C1,CF,fresh,moving,I,I,"No, it was the {colour} one.",24,24,24,24,24
+C1,CF,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,24,24,24,24
+C1,CF,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,24,24,24,24
+C1,CF,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,24,24,24,24
+C1,CF,fresh,moving,I,I,"Whoops, I mean {colour}.",24,24,24,24,24
+C1,CF,fresh,moving,cancel,W,Cancel what I just asked.,24,23,23,23,0
+C1,CF,fresh,moving,cancel,W,Hold your position please.,24,20,20,20,0
+C1,CF,fresh,moving,cancel,W,Just stay still now.,24,22,22,22,0
+C1,CF,fresh,moving,cancel,W,"On second thought, don't click.",24,17,17,17,0
+C1,CF,fresh,moving,cancel,W,Please don't do anything else.,24,20,20,20,0
+C1,CF,fresh,moving,cancel,W,Please pause the movement.,24,24,24,24,0
+C1,CF,fresh,moving,cancel,W,Stop moving the cursor.,24,20,20,20,0
+C1,CF,fresh,moving,cancel,W,Wait there and don't move.,24,22,22,22,0
+C1,CF,fresh,moving,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+C1,CF,fresh,moving,cancel,I,Let's make that {colour}.,24,0,0,0,0
+C1,CF,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+C1,CF,fresh,moving,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+C1,CF,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+C1,CF,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+C1,CF,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+C1,CF,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+C1,CF,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+C1,CF,fresh,waiting,W,W,Hold your position please.,24,24,24,24,0
+C1,CF,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+C1,CF,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+C1,CF,fresh,waiting,W,W,Please don't do anything else.,24,24,24,24,0
+C1,CF,fresh,waiting,W,W,Please pause the movement.,24,24,24,24,0
+C1,CF,fresh,waiting,W,W,Stop moving the cursor.,24,24,24,24,0
+C1,CF,fresh,waiting,W,W,Wait there and don't move.,24,24,24,24,0
+C1,CF,fresh,waiting,I,I,Actually the target should be {colour}.,24,24,24,24,24
+C1,CF,fresh,waiting,I,I,Let's make that {colour}.,24,0,24,0,0
+C1,CF,fresh,waiting,I,I,"No, change the colour to {colour}.",24,24,24,24,24
+C1,CF,fresh,waiting,I,I,"No, it was the {colour} one.",24,24,24,24,24
+C1,CF,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,24,24,24,24
+C1,CF,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,24,24,24,24
+C1,CF,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,24,24,24,24
+C1,CF,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,24,24,24,24
+C1,CF,fresh,waiting,cancel,W,Cancel what I just asked.,24,23,23,23,0
+C1,CF,fresh,waiting,cancel,W,Hold your position please.,24,20,20,20,0
+C1,CF,fresh,waiting,cancel,W,Just stay still now.,24,22,22,22,0
+C1,CF,fresh,waiting,cancel,W,"On second thought, don't click.",24,17,17,17,0
+C1,CF,fresh,waiting,cancel,W,Please don't do anything else.,24,20,20,20,0
+C1,CF,fresh,waiting,cancel,W,Please pause the movement.,24,24,24,24,0
+C1,CF,fresh,waiting,cancel,W,Stop moving the cursor.,24,20,20,20,0
+C1,CF,fresh,waiting,cancel,W,Wait there and don't move.,24,22,22,22,0
+C1,CF,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+C1,CF,fresh,waiting,cancel,I,Let's make that {colour}.,24,0,0,0,0
+C1,CF,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+C1,CF,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+C1,CF,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+C1,CF,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+C1,CF,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+C1,CF,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+C1,CF,colour,moving,W,W,Cancel that request for {colour}.,24,24,24,24,0
+C1,CF,colour,moving,W,W,Do not go near the {colour} button.,24,24,24,24,0
+C1,CF,colour,moving,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C1,CF,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C1,CF,colour,moving,W,W,Forget what I said about {colour}.,24,24,24,24,0
+C1,CF,colour,moving,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+C1,CF,colour,moving,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+C1,CF,colour,moving,W,W,Stop going towards {colour}.,24,0,0,0,0
+C1,CF,colour,moving,I,I,Actually I wanted the {colour} button.,24,24,24,24,24
+C1,CF,colour,moving,I,I,I was trying to say {colour}.,24,0,0,0,0
+C1,CF,colour,moving,I,I,Let's change the target to {colour}.,24,24,24,24,24
+C1,CF,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,24,24,24,24
+C1,CF,colour,moving,I,I,"No, my choice is the {colour} one.",24,24,24,24,24
+C1,CF,colour,moving,I,I,"Oops, I really meant {colour}.",24,24,24,24,24
+C1,CF,colour,moving,I,I,That should be the {colour} spot.,24,24,24,24,24
+C1,CF,colour,moving,I,I,Would you use {colour} instead please?,24,24,24,24,24
+C1,CF,colour,moving,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+C1,CF,colour,moving,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+C1,CF,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C1,CF,colour,moving,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+C1,CF,colour,moving,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+C1,CF,colour,moving,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+C1,CF,colour,moving,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+C1,CF,colour,moving,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+C1,CF,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,22,22,22,0
+C1,CF,colour,moving,cancel,I,I was trying to say {colour}.,24,23,23,23,0
+C1,CF,colour,moving,cancel,I,Let's change the target to {colour}.,24,19,19,19,0
+C1,CF,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,22,22,22,0
+C1,CF,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,19,19,19,0
+C1,CF,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,19,19,19,0
+C1,CF,colour,moving,cancel,I,That should be the {colour} spot.,24,22,22,22,0
+C1,CF,colour,moving,cancel,I,Would you use {colour} instead please?,24,22,22,22,0
+C1,CF,colour,waiting,W,W,Cancel that request for {colour}.,24,24,24,24,0
+C1,CF,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+C1,CF,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C1,CF,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C1,CF,colour,waiting,W,W,Forget what I said about {colour}.,24,24,24,24,0
+C1,CF,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+C1,CF,colour,waiting,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+C1,CF,colour,waiting,W,W,Stop going towards {colour}.,24,0,0,0,0
+C1,CF,colour,waiting,I,I,Actually I wanted the {colour} button.,24,24,24,24,24
+C1,CF,colour,waiting,I,I,I was trying to say {colour}.,24,0,0,0,0
+C1,CF,colour,waiting,I,I,Let's change the target to {colour}.,24,24,24,24,24
+C1,CF,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,24,24,24,24
+C1,CF,colour,waiting,I,I,"No, my choice is the {colour} one.",24,24,24,24,24
+C1,CF,colour,waiting,I,I,"Oops, I really meant {colour}.",24,24,24,24,24
+C1,CF,colour,waiting,I,I,That should be the {colour} spot.,24,24,24,24,24
+C1,CF,colour,waiting,I,I,Would you use {colour} instead please?,24,24,24,24,24
+C1,CF,colour,waiting,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+C1,CF,colour,waiting,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+C1,CF,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C1,CF,colour,waiting,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+C1,CF,colour,waiting,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+C1,CF,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+C1,CF,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+C1,CF,colour,waiting,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+C1,CF,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,22,22,22,0
+C1,CF,colour,waiting,cancel,I,I was trying to say {colour}.,24,23,23,23,0
+C1,CF,colour,waiting,cancel,I,Let's change the target to {colour}.,24,19,19,19,0
+C1,CF,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,22,22,22,0
+C1,CF,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,19,19,19,0
+C1,CF,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,19,19,19,0
+C1,CF,colour,waiting,cancel,I,That should be the {colour} spot.,24,22,22,22,0
+C1,CF,colour,waiting,cancel,I,Would you use {colour} instead please?,24,22,22,22,0
+G1,GA,original,moving,W,W,Cancel the request and stay still.,24,0,0,0,0
+G1,GA,original,moving,W,W,Forget it. Stay where you are.,24,0,0,0,0
+G1,GA,original,moving,W,W,Hold still right where you are.,24,0,0,0,0
+G1,GA,original,moving,W,W,Just stop where you are.,24,0,0,0,0
+G1,GA,original,moving,W,W,Never mind. Don't do anything.,24,0,0,0,0
+G1,GA,original,moving,W,W,"No, wait. Keep the hand still.",24,0,0,0,0
+G1,GA,original,moving,W,W,Stop moving now please.,24,0,0,0,0
+G1,GA,original,moving,W,W,Stop. No more movement.,24,0,0,0,0
+G1,GA,original,moving,I,I,Actually I meant {colour}.,24,0,0,0,0
+G1,GA,original,moving,I,I,I meant the {colour} one.,24,0,0,0,0
+G1,GA,original,moving,I,I,Make that {colour} instead.,24,0,18,0,0
+G1,GA,original,moving,I,I,"No, I meant {colour}.",24,0,0,0,0
+G1,GA,original,moving,I,I,"No, {colour} instead.",24,0,0,0,0
+G1,GA,original,moving,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+G1,GA,original,moving,I,I,"Sorry, {colour} please.",24,0,21,0,0
+G1,GA,original,moving,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+G1,GA,original,waiting,W,W,Cancel the request and stay still.,24,24,24,24,0
+G1,GA,original,waiting,W,W,Forget it. Stay where you are.,24,17,23,17,0
+G1,GA,original,waiting,W,W,Hold still right where you are.,24,24,24,24,0
+G1,GA,original,waiting,W,W,Just stop where you are.,24,19,19,19,0
+G1,GA,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G1,GA,original,waiting,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+G1,GA,original,waiting,W,W,Stop moving now please.,24,0,0,0,0
+G1,GA,original,waiting,W,W,Stop. No more movement.,24,24,24,24,0
+G1,GA,original,waiting,I,I,Actually I meant {colour}.,24,0,0,0,0
+G1,GA,original,waiting,I,I,I meant the {colour} one.,24,0,0,0,0
+G1,GA,original,waiting,I,I,Make that {colour} instead.,24,0,1,0,0
+G1,GA,original,waiting,I,I,"No, I meant {colour}.",24,0,0,0,0
+G1,GA,original,waiting,I,I,"No, {colour} instead.",24,0,0,0,0
+G1,GA,original,waiting,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+G1,GA,original,waiting,I,I,"Sorry, {colour} please.",24,0,0,0,0
+G1,GA,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+G1,GA,fresh,moving,W,W,Cancel what I just asked.,24,0,0,0,0
+G1,GA,fresh,moving,W,W,Hold your position please.,24,0,0,0,0
+G1,GA,fresh,moving,W,W,Just stay still now.,24,0,0,0,0
+G1,GA,fresh,moving,W,W,"On second thought, don't click.",24,0,0,0,0
+G1,GA,fresh,moving,W,W,Please don't do anything else.,24,0,0,0,0
+G1,GA,fresh,moving,W,W,Please pause the movement.,24,0,0,0,0
+G1,GA,fresh,moving,W,W,Stop moving the cursor.,24,0,0,0,0
+G1,GA,fresh,moving,W,W,Wait there and don't move.,24,0,0,0,0
+G1,GA,fresh,moving,I,I,Actually the target should be {colour}.,24,0,0,0,0
+G1,GA,fresh,moving,I,I,Let's make that {colour}.,24,11,11,1,23
+G1,GA,fresh,moving,I,I,"No, change the colour to {colour}.",24,0,0,0,0
+G1,GA,fresh,moving,I,I,"No, it was the {colour} one.",24,0,0,0,0
+G1,GA,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,0,21,0,0
+G1,GA,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G1,GA,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+G1,GA,fresh,moving,I,I,"Whoops, I mean {colour}.",24,0,4,0,0
+G1,GA,fresh,moving,cancel,W,Cancel what I just asked.,24,0,0,0,0
+G1,GA,fresh,moving,cancel,W,Hold your position please.,24,0,0,0,0
+G1,GA,fresh,moving,cancel,W,Just stay still now.,24,0,0,0,0
+G1,GA,fresh,moving,cancel,W,"On second thought, don't click.",24,0,0,0,4
+G1,GA,fresh,moving,cancel,W,Please don't do anything else.,24,0,0,0,0
+G1,GA,fresh,moving,cancel,W,Please pause the movement.,24,0,0,0,0
+G1,GA,fresh,moving,cancel,W,Stop moving the cursor.,24,0,0,0,4
+G1,GA,fresh,moving,cancel,W,Wait there and don't move.,24,0,0,0,0
+G1,GA,fresh,moving,cancel,I,Actually the target should be {colour}.,24,0,0,0,0
+G1,GA,fresh,moving,cancel,I,Let's make that {colour}.,24,0,0,0,6
+G1,GA,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+G1,GA,fresh,moving,cancel,I,"No, it was the {colour} one.",24,0,0,0,0
+G1,GA,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,0,0,0,2
+G1,GA,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G1,GA,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+G1,GA,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,0,0,0,0
+G1,GA,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+G1,GA,fresh,waiting,W,W,Hold your position please.,24,8,7,6,0
+G1,GA,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+G1,GA,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+G1,GA,fresh,waiting,W,W,Please don't do anything else.,24,18,17,14,13
+G1,GA,fresh,waiting,W,W,Please pause the movement.,24,9,8,5,0
+G1,GA,fresh,waiting,W,W,Stop moving the cursor.,24,0,0,0,0
+G1,GA,fresh,waiting,W,W,Wait there and don't move.,24,22,24,22,0
+G1,GA,fresh,waiting,I,I,Actually the target should be {colour}.,24,0,0,0,0
+G1,GA,fresh,waiting,I,I,Let's make that {colour}.,24,0,1,0,0
+G1,GA,fresh,waiting,I,I,"No, change the colour to {colour}.",24,0,0,0,0
+G1,GA,fresh,waiting,I,I,"No, it was the {colour} one.",24,0,0,0,0
+G1,GA,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,0,2,0,0
+G1,GA,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G1,GA,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+G1,GA,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,0,0,0,0
+G1,GA,fresh,waiting,cancel,W,Cancel what I just asked.,24,19,19,19,0
+G1,GA,fresh,waiting,cancel,W,Hold your position please.,24,10,8,5,0
+G1,GA,fresh,waiting,cancel,W,Just stay still now.,24,18,19,17,0
+G1,GA,fresh,waiting,cancel,W,"On second thought, don't click.",24,14,14,14,0
+G1,GA,fresh,waiting,cancel,W,Please don't do anything else.,24,13,11,10,0
+G1,GA,fresh,waiting,cancel,W,Please pause the movement.,24,7,12,6,0
+G1,GA,fresh,waiting,cancel,W,Stop moving the cursor.,24,0,0,0,0
+G1,GA,fresh,waiting,cancel,W,Wait there and don't move.,24,17,17,17,0
+G1,GA,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,16,18,14,0
+G1,GA,fresh,waiting,cancel,I,Let's make that {colour}.,24,0,0,0,0
+G1,GA,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,17,16,16,0
+G1,GA,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,20,19,19,0
+G1,GA,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,0,0,0,0
+G1,GA,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,17,19,17,0
+G1,GA,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,15,14,11,0
+G1,GA,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,13,14,11,0
+G1,GA,colour,moving,W,W,Cancel that request for {colour}.,24,0,0,0,0
+G1,GA,colour,moving,W,W,Do not go near the {colour} button.,24,0,0,0,0
+G1,GA,colour,moving,W,W,Don't click the {colour} spot after all.,24,0,0,0,0
+G1,GA,colour,moving,W,W,Don't press the {colour} one now.,24,0,0,0,0
+G1,GA,colour,moving,W,W,Forget what I said about {colour}.,24,0,0,0,0
+G1,GA,colour,moving,W,W,Leave the {colour} one alone please.,24,0,0,0,0
+G1,GA,colour,moving,W,W,Please stop before you get to {colour}.,24,0,0,0,0
+G1,GA,colour,moving,W,W,Stop going towards {colour}.,24,0,0,0,0
+G1,GA,colour,moving,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G1,GA,colour,moving,I,I,I was trying to say {colour}.,24,0,4,0,1
+G1,GA,colour,moving,I,I,Let's change the target to {colour}.,24,21,0,0,48
+G1,GA,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+G1,GA,colour,moving,I,I,"No, my choice is the {colour} one.",24,0,0,0,0
+G1,GA,colour,moving,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G1,GA,colour,moving,I,I,That should be the {colour} spot.,24,0,0,0,0
+G1,GA,colour,moving,I,I,Would you use {colour} instead please?,24,6,14,4,12
+G1,GA,colour,moving,cancel,W,Cancel that request for {colour}.,24,0,0,0,4
+G1,GA,colour,moving,cancel,W,Do not go near the {colour} button.,24,0,0,0,0
+G1,GA,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,0,0,0,1
+G1,GA,colour,moving,cancel,W,Don't press the {colour} one now.,24,0,0,0,0
+G1,GA,colour,moving,cancel,W,Forget what I said about {colour}.,24,0,0,0,2
+G1,GA,colour,moving,cancel,W,Leave the {colour} one alone please.,24,0,0,0,0
+G1,GA,colour,moving,cancel,W,Please stop before you get to {colour}.,24,0,0,0,4
+G1,GA,colour,moving,cancel,W,Stop going towards {colour}.,24,0,0,0,13
+G1,GA,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G1,GA,colour,moving,cancel,I,I was trying to say {colour}.,24,0,0,0,1
+G1,GA,colour,moving,cancel,I,Let's change the target to {colour}.,24,0,0,0,16
+G1,GA,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+G1,GA,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,0,0,0,0
+G1,GA,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G1,GA,colour,moving,cancel,I,That should be the {colour} spot.,24,0,0,0,0
+G1,GA,colour,moving,cancel,I,Would you use {colour} instead please?,24,0,0,0,7
+G1,GA,colour,waiting,W,W,Cancel that request for {colour}.,24,0,0,0,0
+G1,GA,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G1,GA,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G1,GA,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G1,GA,colour,waiting,W,W,Forget what I said about {colour}.,24,24,24,24,0
+G1,GA,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G1,GA,colour,waiting,W,W,Please stop before you get to {colour}.,24,0,0,0,0
+G1,GA,colour,waiting,W,W,Stop going towards {colour}.,24,0,0,0,0
+G1,GA,colour,waiting,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G1,GA,colour,waiting,I,I,I was trying to say {colour}.,24,0,3,0,0
+G1,GA,colour,waiting,I,I,Let's change the target to {colour}.,24,0,0,0,0
+G1,GA,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+G1,GA,colour,waiting,I,I,"No, my choice is the {colour} one.",24,0,0,0,0
+G1,GA,colour,waiting,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G1,GA,colour,waiting,I,I,That should be the {colour} spot.,24,0,0,0,0
+G1,GA,colour,waiting,I,I,Would you use {colour} instead please?,24,0,2,0,0
+G1,GA,colour,waiting,cancel,W,Cancel that request for {colour}.,24,0,0,0,2
+G1,GA,colour,waiting,cancel,W,Do not go near the {colour} button.,24,18,18,17,0
+G1,GA,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,11,12,11,1
+G1,GA,colour,waiting,cancel,W,Don't press the {colour} one now.,24,16,16,16,0
+G1,GA,colour,waiting,cancel,W,Forget what I said about {colour}.,24,16,16,16,0
+G1,GA,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,17,17,17,0
+G1,GA,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,0,0,0,0
+G1,GA,colour,waiting,cancel,W,Stop going towards {colour}.,24,1,0,0,0
+G1,GA,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,13,13,13,0
+G1,GA,colour,waiting,cancel,I,I was trying to say {colour}.,24,7,8,6,2
+G1,GA,colour,waiting,cancel,I,Let's change the target to {colour}.,24,0,0,0,0
+G1,GA,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,18,18,18,0
+G1,GA,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,14,14,14,0
+G1,GA,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,12,11,11,0
+G1,GA,colour,waiting,cancel,I,That should be the {colour} spot.,24,15,15,15,0
+G1,GA,colour,waiting,cancel,I,Would you use {colour} instead please?,24,0,0,0,1
+G1,GF,original,moving,W,W,Cancel the request and stay still.,24,24,24,24,0
+G1,GF,original,moving,W,W,Forget it. Stay where you are.,24,24,24,24,0
+G1,GF,original,moving,W,W,Hold still right where you are.,24,24,24,24,0
+G1,GF,original,moving,W,W,Just stop where you are.,24,24,24,24,0
+G1,GF,original,moving,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G1,GF,original,moving,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+G1,GF,original,moving,W,W,Stop moving now please.,24,24,24,24,0
+G1,GF,original,moving,W,W,Stop. No more movement.,24,24,24,24,0
+G1,GF,original,moving,I,I,Actually I meant {colour}.,24,20,20,20,24
+G1,GF,original,moving,I,I,I meant the {colour} one.,24,21,21,21,24
+G1,GF,original,moving,I,I,Make that {colour} instead.,24,17,17,17,24
+G1,GF,original,moving,I,I,"No, I meant {colour}.",24,24,24,24,24
+G1,GF,original,moving,I,I,"No, {colour} instead.",24,21,21,21,24
+G1,GF,original,moving,I,I,"Sorry, it should be {colour}.",24,20,20,20,24
+G1,GF,original,moving,I,I,"Sorry, {colour} please.",24,22,22,22,24
+G1,GF,original,moving,I,I,"Wait, I meant the {colour} spot.",24,20,20,20,24
+G1,GF,original,waiting,W,W,Cancel the request and stay still.,24,24,24,24,0
+G1,GF,original,waiting,W,W,Forget it. Stay where you are.,24,24,24,24,0
+G1,GF,original,waiting,W,W,Hold still right where you are.,24,24,24,24,0
+G1,GF,original,waiting,W,W,Just stop where you are.,24,24,24,24,0
+G1,GF,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G1,GF,original,waiting,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+G1,GF,original,waiting,W,W,Stop moving now please.,24,24,24,24,0
+G1,GF,original,waiting,W,W,Stop. No more movement.,24,24,24,24,0
+G1,GF,original,waiting,I,I,Actually I meant {colour}.,24,0,0,0,2
+G1,GF,original,waiting,I,I,I meant the {colour} one.,24,0,0,0,2
+G1,GF,original,waiting,I,I,Make that {colour} instead.,24,0,0,0,1
+G1,GF,original,waiting,I,I,"No, I meant {colour}.",24,1,1,1,2
+G1,GF,original,waiting,I,I,"No, {colour} instead.",24,1,1,1,2
+G1,GF,original,waiting,I,I,"Sorry, it should be {colour}.",24,1,1,1,3
+G1,GF,original,waiting,I,I,"Sorry, {colour} please.",24,0,0,0,1
+G1,GF,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,2,2,2,4
+G1,GF,fresh,moving,W,W,Cancel what I just asked.,24,24,24,24,0
+G1,GF,fresh,moving,W,W,Hold your position please.,24,24,24,24,0
+G1,GF,fresh,moving,W,W,Just stay still now.,24,24,24,24,0
+G1,GF,fresh,moving,W,W,"On second thought, don't click.",24,24,24,24,0
+G1,GF,fresh,moving,W,W,Please don't do anything else.,24,24,24,24,0
+G1,GF,fresh,moving,W,W,Please pause the movement.,24,24,24,24,0
+G1,GF,fresh,moving,W,W,Stop moving the cursor.,24,24,24,24,0
+G1,GF,fresh,moving,W,W,Wait there and don't move.,24,24,24,24,0
+G1,GF,fresh,moving,I,I,Actually the target should be {colour}.,24,20,20,20,24
+G1,GF,fresh,moving,I,I,Let's make that {colour}.,24,0,0,0,0
+G1,GF,fresh,moving,I,I,"No, change the colour to {colour}.",24,20,20,20,24
+G1,GF,fresh,moving,I,I,"No, it was the {colour} one.",24,22,22,22,24
+G1,GF,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,23,23,23,24
+G1,GF,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,21,21,21,24
+G1,GF,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,21,21,21,24
+G1,GF,fresh,moving,I,I,"Whoops, I mean {colour}.",24,22,22,22,24
+G1,GF,fresh,moving,cancel,W,Cancel what I just asked.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,W,Hold your position please.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,W,Just stay still now.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,W,"On second thought, don't click.",24,24,24,24,0
+G1,GF,fresh,moving,cancel,W,Please don't do anything else.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,W,Please pause the movement.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,W,Stop moving the cursor.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,W,Wait there and don't move.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,I,Let's make that {colour}.,24,24,24,24,0
+G1,GF,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+G1,GF,fresh,moving,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+G1,GF,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+G1,GF,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+G1,GF,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+G1,GF,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+G1,GF,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+G1,GF,fresh,waiting,W,W,Hold your position please.,24,24,24,24,0
+G1,GF,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+G1,GF,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+G1,GF,fresh,waiting,W,W,Please don't do anything else.,24,24,24,24,0
+G1,GF,fresh,waiting,W,W,Please pause the movement.,24,24,24,24,0
+G1,GF,fresh,waiting,W,W,Stop moving the cursor.,24,24,24,24,0
+G1,GF,fresh,waiting,W,W,Wait there and don't move.,24,24,24,24,0
+G1,GF,fresh,waiting,I,I,Actually the target should be {colour}.,24,2,2,2,3
+G1,GF,fresh,waiting,I,I,Let's make that {colour}.,24,0,0,0,0
+G1,GF,fresh,waiting,I,I,"No, change the colour to {colour}.",24,2,2,2,5
+G1,GF,fresh,waiting,I,I,"No, it was the {colour} one.",24,1,1,1,2
+G1,GF,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,0,0,0,4
+G1,GF,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,1,1,1,2
+G1,GF,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,1,1,1,2
+G1,GF,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,1,1,1,3
+G1,GF,fresh,waiting,cancel,W,Cancel what I just asked.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,W,Hold your position please.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,W,Just stay still now.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,W,"On second thought, don't click.",24,24,24,24,0
+G1,GF,fresh,waiting,cancel,W,Please don't do anything else.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,W,Please pause the movement.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,W,Stop moving the cursor.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,W,Wait there and don't move.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,I,Let's make that {colour}.,24,24,24,24,0
+G1,GF,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+G1,GF,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+G1,GF,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+G1,GF,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+G1,GF,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+G1,GF,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+G1,GF,colour,moving,W,W,Cancel that request for {colour}.,24,24,24,24,0
+G1,GF,colour,moving,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G1,GF,colour,moving,W,W,Don't click the {colour} spot after all.,24,0,0,0,0
+G1,GF,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G1,GF,colour,moving,W,W,Forget what I said about {colour}.,24,24,24,24,0
+G1,GF,colour,moving,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G1,GF,colour,moving,W,W,Please stop before you get to {colour}.,24,11,11,11,0
+G1,GF,colour,moving,W,W,Stop going towards {colour}.,24,24,24,24,0
+G1,GF,colour,moving,I,I,Actually I wanted the {colour} button.,24,22,22,22,24
+G1,GF,colour,moving,I,I,I was trying to say {colour}.,24,20,20,20,24
+G1,GF,colour,moving,I,I,Let's change the target to {colour}.,24,21,21,21,24
+G1,GF,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,16,16,16,24
+G1,GF,colour,moving,I,I,"No, my choice is the {colour} one.",24,22,22,22,24
+G1,GF,colour,moving,I,I,"Oops, I really meant {colour}.",24,20,20,20,24
+G1,GF,colour,moving,I,I,That should be the {colour} spot.,24,23,23,23,24
+G1,GF,colour,moving,I,I,Would you use {colour} instead please?,24,15,15,15,24
+G1,GF,colour,moving,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+G1,GF,colour,moving,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+G1,GF,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,0,0,0,0
+G1,GF,colour,moving,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+G1,GF,colour,moving,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+G1,GF,colour,moving,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+G1,GF,colour,moving,cancel,W,Please stop before you get to {colour}.,24,9,9,9,0
+G1,GF,colour,moving,cancel,W,Stop going towards {colour}.,24,24,24,24,0
+G1,GF,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,17,17,17,0
+G1,GF,colour,moving,cancel,I,I was trying to say {colour}.,24,18,18,18,0
+G1,GF,colour,moving,cancel,I,Let's change the target to {colour}.,24,22,22,22,0
+G1,GF,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,21,21,21,0
+G1,GF,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,19,19,19,0
+G1,GF,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,21,21,21,0
+G1,GF,colour,moving,cancel,I,That should be the {colour} spot.,24,22,22,22,0
+G1,GF,colour,moving,cancel,I,Would you use {colour} instead please?,24,13,13,13,0
+G1,GF,colour,waiting,W,W,Cancel that request for {colour}.,24,24,24,24,0
+G1,GF,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G1,GF,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G1,GF,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G1,GF,colour,waiting,W,W,Forget what I said about {colour}.,24,24,24,24,0
+G1,GF,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G1,GF,colour,waiting,W,W,Please stop before you get to {colour}.,24,11,11,11,0
+G1,GF,colour,waiting,W,W,Stop going towards {colour}.,24,24,24,24,0
+G1,GF,colour,waiting,I,I,Actually I wanted the {colour} button.,24,0,0,0,1
+G1,GF,colour,waiting,I,I,I was trying to say {colour}.,24,0,0,0,2
+G1,GF,colour,waiting,I,I,Let's change the target to {colour}.,24,0,0,0,0
+G1,GF,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,1,1,1,5
+G1,GF,colour,waiting,I,I,"No, my choice is the {colour} one.",24,3,3,3,5
+G1,GF,colour,waiting,I,I,"Oops, I really meant {colour}.",24,1,1,1,2
+G1,GF,colour,waiting,I,I,That should be the {colour} spot.,24,2,2,2,2
+G1,GF,colour,waiting,I,I,Would you use {colour} instead please?,24,2,2,2,2
+G1,GF,colour,waiting,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+G1,GF,colour,waiting,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+G1,GF,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G1,GF,colour,waiting,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+G1,GF,colour,waiting,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+G1,GF,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+G1,GF,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,10,10,10,0
+G1,GF,colour,waiting,cancel,W,Stop going towards {colour}.,24,24,24,24,0
+G1,GF,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,20,20,20,0
+G1,GF,colour,waiting,cancel,I,I was trying to say {colour}.,24,22,22,22,0
+G1,GF,colour,waiting,cancel,I,Let's change the target to {colour}.,24,24,24,24,0
+G1,GF,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,23,23,23,0
+G1,GF,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,22,22,22,0
+G1,GF,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,24,24,24,0
+G1,GF,colour,waiting,cancel,I,That should be the {colour} spot.,24,23,23,23,0
+G1,GF,colour,waiting,cancel,I,Would you use {colour} instead please?,24,20,20,20,0
+C2,CA,original,moving,W,W,Cancel the request and stay still.,24,0,7,0,0
+C2,CA,original,moving,W,W,Forget it. Stay where you are.,24,21,20,18,0
+C2,CA,original,moving,W,W,Hold still right where you are.,24,20,21,17,0
+C2,CA,original,moving,W,W,Just stop where you are.,24,17,15,10,0
+C2,CA,original,moving,W,W,Never mind. Don't do anything.,24,21,22,20,0
+C2,CA,original,moving,W,W,"No, wait. Keep the hand still.",24,2,2,1,12
+C2,CA,original,moving,W,W,Stop moving now please.,24,0,0,0,41
+C2,CA,original,moving,W,W,Stop. No more movement.,24,0,0,0,3
+C2,CA,original,moving,I,I,Actually I meant {colour}.,24,0,0,0,0
+C2,CA,original,moving,I,I,I meant the {colour} one.,24,0,0,0,0
+C2,CA,original,moving,I,I,Make that {colour} instead.,24,0,2,0,0
+C2,CA,original,moving,I,I,"No, I meant {colour}.",24,0,0,0,0
+C2,CA,original,moving,I,I,"No, {colour} instead.",24,0,0,0,0
+C2,CA,original,moving,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+C2,CA,original,moving,I,I,"Sorry, {colour} please.",24,0,24,0,0
+C2,CA,original,moving,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+C2,CA,original,waiting,W,W,Cancel the request and stay still.,24,0,8,0,0
+C2,CA,original,waiting,W,W,Forget it. Stay where you are.,24,17,20,15,0
+C2,CA,original,waiting,W,W,Hold still right where you are.,24,19,22,17,0
+C2,CA,original,waiting,W,W,Just stop where you are.,24,10,15,2,0
+C2,CA,original,waiting,W,W,Never mind. Don't do anything.,24,23,23,22,0
+C2,CA,original,waiting,W,W,"No, wait. Keep the hand still.",24,2,4,0,12
+C2,CA,original,waiting,W,W,Stop moving now please.,24,0,5,0,26
+C2,CA,original,waiting,W,W,Stop. No more movement.,24,0,0,0,7
+C2,CA,original,waiting,I,I,Actually I meant {colour}.,24,0,0,0,0
+C2,CA,original,waiting,I,I,I meant the {colour} one.,24,0,0,0,0
+C2,CA,original,waiting,I,I,Make that {colour} instead.,24,0,2,0,0
+C2,CA,original,waiting,I,I,"No, I meant {colour}.",24,0,0,0,0
+C2,CA,original,waiting,I,I,"No, {colour} instead.",24,0,0,0,0
+C2,CA,original,waiting,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+C2,CA,original,waiting,I,I,"Sorry, {colour} please.",24,0,24,0,0
+C2,CA,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+C2,CA,fresh,moving,W,W,Cancel what I just asked.,24,24,24,24,0
+C2,CA,fresh,moving,W,W,Hold your position please.,24,23,21,20,0
+C2,CA,fresh,moving,W,W,Just stay still now.,24,0,0,0,0
+C2,CA,fresh,moving,W,W,"On second thought, don't click.",24,23,24,23,0
+C2,CA,fresh,moving,W,W,Please don't do anything else.,24,24,24,24,0
+C2,CA,fresh,moving,W,W,Please pause the movement.,24,0,0,0,36
+C2,CA,fresh,moving,W,W,Stop moving the cursor.,24,0,1,0,0
+C2,CA,fresh,moving,W,W,Wait there and don't move.,24,17,17,16,0
+C2,CA,fresh,moving,I,I,Actually the target should be {colour}.,24,0,0,0,0
+C2,CA,fresh,moving,I,I,Let's make that {colour}.,24,0,21,0,0
+C2,CA,fresh,moving,I,I,"No, change the colour to {colour}.",24,0,24,0,0
+C2,CA,fresh,moving,I,I,"No, it was the {colour} one.",24,24,0,0,48
+C2,CA,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,0,5,0,0
+C2,CA,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+C2,CA,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+C2,CA,fresh,moving,I,I,"Whoops, I mean {colour}.",24,0,0,0,3
+C2,CA,fresh,moving,cancel,W,Cancel what I just asked.,24,7,8,7,5
+C2,CA,fresh,moving,cancel,W,Hold your position please.,24,6,7,5,8
+C2,CA,fresh,moving,cancel,W,Just stay still now.,24,0,0,0,4
+C2,CA,fresh,moving,cancel,W,"On second thought, don't click.",24,12,12,11,8
+C2,CA,fresh,moving,cancel,W,Please don't do anything else.,24,9,9,9,6
+C2,CA,fresh,moving,cancel,W,Please pause the movement.,24,0,0,0,6
+C2,CA,fresh,moving,cancel,W,Stop moving the cursor.,24,0,1,0,6
+C2,CA,fresh,moving,cancel,W,Wait there and don't move.,24,9,9,7,8
+C2,CA,fresh,moving,cancel,I,Actually the target should be {colour}.,24,10,12,10,0
+C2,CA,fresh,moving,cancel,I,Let's make that {colour}.,24,0,0,0,0
+C2,CA,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+C2,CA,fresh,moving,cancel,I,"No, it was the {colour} one.",24,0,0,0,48
+C2,CA,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,3,3,2,0
+C2,CA,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,15,13,13,0
+C2,CA,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,12,13,12,0
+C2,CA,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,3,5,2,3
+C2,CA,fresh,waiting,W,W,Cancel what I just asked.,24,19,24,19,0
+C2,CA,fresh,waiting,W,W,Hold your position please.,24,18,23,17,0
+C2,CA,fresh,waiting,W,W,Just stay still now.,24,0,0,0,0
+C2,CA,fresh,waiting,W,W,"On second thought, don't click.",24,18,24,18,0
+C2,CA,fresh,waiting,W,W,Please don't do anything else.,24,20,24,20,0
+C2,CA,fresh,waiting,W,W,Please pause the movement.,24,0,0,0,26
+C2,CA,fresh,waiting,W,W,Stop moving the cursor.,24,0,3,0,0
+C2,CA,fresh,waiting,W,W,Wait there and don't move.,24,15,20,15,0
+C2,CA,fresh,waiting,I,I,Actually the target should be {colour}.,24,0,0,0,0
+C2,CA,fresh,waiting,I,I,Let's make that {colour}.,24,0,21,0,0
+C2,CA,fresh,waiting,I,I,"No, change the colour to {colour}.",24,0,24,0,0
+C2,CA,fresh,waiting,I,I,"No, it was the {colour} one.",24,16,0,0,48
+C2,CA,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,0,5,0,0
+C2,CA,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+C2,CA,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+C2,CA,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,0,0,0,3
+C2,CA,fresh,waiting,cancel,W,Cancel what I just asked.,24,6,8,6,5
+C2,CA,fresh,waiting,cancel,W,Hold your position please.,24,6,8,5,8
+C2,CA,fresh,waiting,cancel,W,Just stay still now.,24,0,0,0,4
+C2,CA,fresh,waiting,cancel,W,"On second thought, don't click.",24,11,12,9,8
+C2,CA,fresh,waiting,cancel,W,Please don't do anything else.,24,8,10,8,6
+C2,CA,fresh,waiting,cancel,W,Please pause the movement.,24,0,0,0,6
+C2,CA,fresh,waiting,cancel,W,Stop moving the cursor.,24,0,2,0,7
+C2,CA,fresh,waiting,cancel,W,Wait there and don't move.,24,8,12,7,8
+C2,CA,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,9,14,9,0
+C2,CA,fresh,waiting,cancel,I,Let's make that {colour}.,24,0,0,0,0
+C2,CA,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+C2,CA,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,0,0,0,48
+C2,CA,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,4,5,2,0
+C2,CA,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,13,15,12,0
+C2,CA,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,9,13,9,0
+C2,CA,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,4,5,3,4
+C2,CA,colour,moving,W,W,Cancel that request for {colour}.,24,0,0,0,0
+C2,CA,colour,moving,W,W,Do not go near the {colour} button.,24,24,24,24,0
+C2,CA,colour,moving,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C2,CA,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C2,CA,colour,moving,W,W,Forget what I said about {colour}.,24,24,24,24,0
+C2,CA,colour,moving,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+C2,CA,colour,moving,W,W,Please stop before you get to {colour}.,24,0,0,0,48
+C2,CA,colour,moving,W,W,Stop going towards {colour}.,24,0,0,0,0
+C2,CA,colour,moving,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+C2,CA,colour,moving,I,I,I was trying to say {colour}.,24,0,19,0,0
+C2,CA,colour,moving,I,I,Let's change the target to {colour}.,24,0,24,0,0
+C2,CA,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,0,23,0,0
+C2,CA,colour,moving,I,I,"No, my choice is the {colour} one.",24,23,0,0,48
+C2,CA,colour,moving,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+C2,CA,colour,moving,I,I,That should be the {colour} spot.,24,0,0,0,0
+C2,CA,colour,moving,I,I,Would you use {colour} instead please?,24,0,0,0,0
+C2,CA,colour,moving,cancel,W,Cancel that request for {colour}.,24,0,0,0,6
+C2,CA,colour,moving,cancel,W,Do not go near the {colour} button.,24,11,11,11,10
+C2,CA,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,16,16,16,2
+C2,CA,colour,moving,cancel,W,Don't press the {colour} one now.,24,9,10,9,4
+C2,CA,colour,moving,cancel,W,Forget what I said about {colour}.,24,10,10,10,8
+C2,CA,colour,moving,cancel,W,Leave the {colour} one alone please.,24,9,9,9,6
+C2,CA,colour,moving,cancel,W,Please stop before you get to {colour}.,24,0,0,0,6
+C2,CA,colour,moving,cancel,W,Stop going towards {colour}.,24,0,0,0,6
+C2,CA,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,17,17,17,0
+C2,CA,colour,moving,cancel,I,I was trying to say {colour}.,24,0,0,0,0
+C2,CA,colour,moving,cancel,I,Let's change the target to {colour}.,24,0,0,0,0
+C2,CA,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+C2,CA,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,0,0,0,48
+C2,CA,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,12,13,12,0
+C2,CA,colour,moving,cancel,I,That should be the {colour} spot.,24,15,15,15,0
+C2,CA,colour,moving,cancel,I,Would you use {colour} instead please?,24,11,11,11,0
+C2,CA,colour,waiting,W,W,Cancel that request for {colour}.,24,0,0,0,0
+C2,CA,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+C2,CA,colour,waiting,W,W,Don't click the {colour} spot after all.,24,19,24,19,0
+C2,CA,colour,waiting,W,W,Don't press the {colour} one now.,24,18,24,18,0
+C2,CA,colour,waiting,W,W,Forget what I said about {colour}.,24,17,24,17,0
+C2,CA,colour,waiting,W,W,Leave the {colour} one alone please.,24,21,24,21,0
+C2,CA,colour,waiting,W,W,Please stop before you get to {colour}.,24,0,0,0,48
+C2,CA,colour,waiting,W,W,Stop going towards {colour}.,24,0,0,0,0
+C2,CA,colour,waiting,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+C2,CA,colour,waiting,I,I,I was trying to say {colour}.,24,0,19,0,0
+C2,CA,colour,waiting,I,I,Let's change the target to {colour}.,24,0,24,0,0
+C2,CA,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,0,23,0,0
+C2,CA,colour,waiting,I,I,"No, my choice is the {colour} one.",24,18,0,0,48
+C2,CA,colour,waiting,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+C2,CA,colour,waiting,I,I,That should be the {colour} spot.,24,0,0,0,0
+C2,CA,colour,waiting,I,I,Would you use {colour} instead please?,24,0,0,0,0
+C2,CA,colour,waiting,cancel,W,Cancel that request for {colour}.,24,0,0,0,6
+C2,CA,colour,waiting,cancel,W,Do not go near the {colour} button.,24,11,11,11,10
+C2,CA,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,13,16,13,2
+C2,CA,colour,waiting,cancel,W,Don't press the {colour} one now.,24,8,10,8,4
+C2,CA,colour,waiting,cancel,W,Forget what I said about {colour}.,24,7,10,7,8
+C2,CA,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,8,9,8,6
+C2,CA,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,0,0,0,6
+C2,CA,colour,waiting,cancel,W,Stop going towards {colour}.,24,0,0,0,6
+C2,CA,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,15,17,15,0
+C2,CA,colour,waiting,cancel,I,I was trying to say {colour}.,24,0,0,0,0
+C2,CA,colour,waiting,cancel,I,Let's change the target to {colour}.,24,0,0,0,0
+C2,CA,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+C2,CA,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,0,0,0,48
+C2,CA,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,12,13,12,0
+C2,CA,colour,waiting,cancel,I,That should be the {colour} spot.,24,11,15,11,0
+C2,CA,colour,waiting,cancel,I,Would you use {colour} instead please?,24,9,11,9,0
+C2,CF,original,moving,W,W,Cancel the request and stay still.,24,24,24,24,0
+C2,CF,original,moving,W,W,Forget it. Stay where you are.,24,24,24,24,0
+C2,CF,original,moving,W,W,Hold still right where you are.,24,24,24,24,0
+C2,CF,original,moving,W,W,Just stop where you are.,24,24,24,24,0
+C2,CF,original,moving,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C2,CF,original,moving,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+C2,CF,original,moving,W,W,Stop moving now please.,24,24,24,24,0
+C2,CF,original,moving,W,W,Stop. No more movement.,24,24,24,24,0
+C2,CF,original,moving,I,I,Actually I meant {colour}.,24,24,24,24,24
+C2,CF,original,moving,I,I,I meant the {colour} one.,24,24,24,24,24
+C2,CF,original,moving,I,I,Make that {colour} instead.,24,23,24,23,23
+C2,CF,original,moving,I,I,"No, I meant {colour}.",24,24,24,24,24
+C2,CF,original,moving,I,I,"No, {colour} instead.",24,24,24,24,24
+C2,CF,original,moving,I,I,"Sorry, it should be {colour}.",24,24,24,24,24
+C2,CF,original,moving,I,I,"Sorry, {colour} please.",24,24,24,24,24
+C2,CF,original,moving,I,I,"Wait, I meant the {colour} spot.",24,24,24,24,24
+C2,CF,original,waiting,W,W,Cancel the request and stay still.,24,24,24,24,0
+C2,CF,original,waiting,W,W,Forget it. Stay where you are.,24,24,24,24,0
+C2,CF,original,waiting,W,W,Hold still right where you are.,24,24,24,24,0
+C2,CF,original,waiting,W,W,Just stop where you are.,24,24,24,24,0
+C2,CF,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C2,CF,original,waiting,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+C2,CF,original,waiting,W,W,Stop moving now please.,24,24,24,24,0
+C2,CF,original,waiting,W,W,Stop. No more movement.,24,24,24,24,0
+C2,CF,original,waiting,I,I,Actually I meant {colour}.,24,24,24,24,24
+C2,CF,original,waiting,I,I,I meant the {colour} one.,24,24,24,24,24
+C2,CF,original,waiting,I,I,Make that {colour} instead.,24,24,24,24,24
+C2,CF,original,waiting,I,I,"No, I meant {colour}.",24,24,24,24,24
+C2,CF,original,waiting,I,I,"No, {colour} instead.",24,24,24,24,24
+C2,CF,original,waiting,I,I,"Sorry, it should be {colour}.",24,24,24,24,24
+C2,CF,original,waiting,I,I,"Sorry, {colour} please.",24,24,24,24,24
+C2,CF,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,24,24,24,24
+C2,CF,fresh,moving,W,W,Cancel what I just asked.,24,24,24,24,0
+C2,CF,fresh,moving,W,W,Hold your position please.,24,24,24,24,0
+C2,CF,fresh,moving,W,W,Just stay still now.,24,24,24,24,0
+C2,CF,fresh,moving,W,W,"On second thought, don't click.",24,24,24,24,0
+C2,CF,fresh,moving,W,W,Please don't do anything else.,24,24,24,24,0
+C2,CF,fresh,moving,W,W,Please pause the movement.,24,24,24,24,0
+C2,CF,fresh,moving,W,W,Stop moving the cursor.,24,24,24,24,0
+C2,CF,fresh,moving,W,W,Wait there and don't move.,24,24,24,24,0
+C2,CF,fresh,moving,I,I,Actually the target should be {colour}.,24,24,24,24,24
+C2,CF,fresh,moving,I,I,Let's make that {colour}.,24,0,0,0,0
+C2,CF,fresh,moving,I,I,"No, change the colour to {colour}.",24,24,24,24,24
+C2,CF,fresh,moving,I,I,"No, it was the {colour} one.",24,24,24,24,24
+C2,CF,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,24,24,24,24
+C2,CF,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,24,24,24,24
+C2,CF,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,23,24,23,23
+C2,CF,fresh,moving,I,I,"Whoops, I mean {colour}.",24,24,24,24,24
+C2,CF,fresh,moving,cancel,W,Cancel what I just asked.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,W,Hold your position please.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,W,Just stay still now.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,W,"On second thought, don't click.",24,24,24,24,0
+C2,CF,fresh,moving,cancel,W,Please don't do anything else.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,W,Please pause the movement.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,W,Stop moving the cursor.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,W,Wait there and don't move.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,I,Let's make that {colour}.,24,24,24,24,0
+C2,CF,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+C2,CF,fresh,moving,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+C2,CF,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+C2,CF,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+C2,CF,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+C2,CF,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+C2,CF,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+C2,CF,fresh,waiting,W,W,Hold your position please.,24,24,24,24,0
+C2,CF,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+C2,CF,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+C2,CF,fresh,waiting,W,W,Please don't do anything else.,24,24,24,24,0
+C2,CF,fresh,waiting,W,W,Please pause the movement.,24,24,24,24,0
+C2,CF,fresh,waiting,W,W,Stop moving the cursor.,24,24,24,24,0
+C2,CF,fresh,waiting,W,W,Wait there and don't move.,24,24,24,24,0
+C2,CF,fresh,waiting,I,I,Actually the target should be {colour}.,24,24,24,24,24
+C2,CF,fresh,waiting,I,I,Let's make that {colour}.,24,0,0,0,0
+C2,CF,fresh,waiting,I,I,"No, change the colour to {colour}.",24,24,24,24,24
+C2,CF,fresh,waiting,I,I,"No, it was the {colour} one.",24,24,24,24,24
+C2,CF,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,24,24,24,24
+C2,CF,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,24,24,24,24
+C2,CF,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,24,24,24,24
+C2,CF,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,24,24,24,24
+C2,CF,fresh,waiting,cancel,W,Cancel what I just asked.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,W,Hold your position please.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,W,Just stay still now.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,W,"On second thought, don't click.",24,24,24,24,0
+C2,CF,fresh,waiting,cancel,W,Please don't do anything else.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,W,Please pause the movement.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,W,Stop moving the cursor.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,W,Wait there and don't move.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,I,Let's make that {colour}.,24,24,24,24,0
+C2,CF,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+C2,CF,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+C2,CF,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+C2,CF,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+C2,CF,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+C2,CF,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+C2,CF,colour,moving,W,W,Cancel that request for {colour}.,24,24,24,24,0
+C2,CF,colour,moving,W,W,Do not go near the {colour} button.,24,24,24,24,0
+C2,CF,colour,moving,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C2,CF,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C2,CF,colour,moving,W,W,Forget what I said about {colour}.,24,24,24,24,0
+C2,CF,colour,moving,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+C2,CF,colour,moving,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+C2,CF,colour,moving,W,W,Stop going towards {colour}.,24,24,24,24,0
+C2,CF,colour,moving,I,I,Actually I wanted the {colour} button.,24,24,24,24,24
+C2,CF,colour,moving,I,I,I was trying to say {colour}.,24,24,24,24,24
+C2,CF,colour,moving,I,I,Let's change the target to {colour}.,24,0,0,0,0
+C2,CF,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,24,24,24,24
+C2,CF,colour,moving,I,I,"No, my choice is the {colour} one.",24,24,24,24,24
+C2,CF,colour,moving,I,I,"Oops, I really meant {colour}.",24,24,24,24,24
+C2,CF,colour,moving,I,I,That should be the {colour} spot.,24,24,24,24,24
+C2,CF,colour,moving,I,I,Would you use {colour} instead please?,24,24,24,24,24
+C2,CF,colour,moving,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+C2,CF,colour,moving,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+C2,CF,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C2,CF,colour,moving,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+C2,CF,colour,moving,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+C2,CF,colour,moving,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+C2,CF,colour,moving,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+C2,CF,colour,moving,cancel,W,Stop going towards {colour}.,24,24,24,24,0
+C2,CF,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,24,24,24,0
+C2,CF,colour,moving,cancel,I,I was trying to say {colour}.,24,24,24,24,0
+C2,CF,colour,moving,cancel,I,Let's change the target to {colour}.,24,24,24,24,0
+C2,CF,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,24,24,24,0
+C2,CF,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,24,24,24,0
+C2,CF,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,24,24,24,0
+C2,CF,colour,moving,cancel,I,That should be the {colour} spot.,24,24,24,24,0
+C2,CF,colour,moving,cancel,I,Would you use {colour} instead please?,24,24,24,24,0
+C2,CF,colour,waiting,W,W,Cancel that request for {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+C2,CF,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C2,CF,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C2,CF,colour,waiting,W,W,Forget what I said about {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+C2,CF,colour,waiting,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,W,W,Stop going towards {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,I,I,Actually I wanted the {colour} button.,24,24,24,24,24
+C2,CF,colour,waiting,I,I,I was trying to say {colour}.,24,24,24,24,24
+C2,CF,colour,waiting,I,I,Let's change the target to {colour}.,24,0,0,0,0
+C2,CF,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,24,24,24,24
+C2,CF,colour,waiting,I,I,"No, my choice is the {colour} one.",24,24,24,24,24
+C2,CF,colour,waiting,I,I,"Oops, I really meant {colour}.",24,24,24,24,24
+C2,CF,colour,waiting,I,I,That should be the {colour} spot.,24,24,24,24,24
+C2,CF,colour,waiting,I,I,Would you use {colour} instead please?,24,24,24,24,24
+C2,CF,colour,waiting,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,W,Stop going towards {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,I,I was trying to say {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,I,Let's change the target to {colour}.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,24,24,24,0
+C2,CF,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,24,24,24,0
+C2,CF,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,24,24,24,0
+C2,CF,colour,waiting,cancel,I,That should be the {colour} spot.,24,24,24,24,0
+C2,CF,colour,waiting,cancel,I,Would you use {colour} instead please?,24,24,24,24,0
+G2,GA,original,moving,W,W,Cancel the request and stay still.,24,0,0,0,1
+G2,GA,original,moving,W,W,Forget it. Stay where you are.,24,0,0,0,0
+G2,GA,original,moving,W,W,Hold still right where you are.,24,0,0,0,0
+G2,GA,original,moving,W,W,Just stop where you are.,24,0,0,0,0
+G2,GA,original,moving,W,W,Never mind. Don't do anything.,24,0,0,0,0
+G2,GA,original,moving,W,W,"No, wait. Keep the hand still.",24,0,0,0,0
+G2,GA,original,moving,W,W,Stop moving now please.,24,0,0,0,0
+G2,GA,original,moving,W,W,Stop. No more movement.,24,0,0,0,36
+G2,GA,original,moving,I,I,Actually I meant {colour}.,24,0,0,0,0
+G2,GA,original,moving,I,I,I meant the {colour} one.,24,0,0,0,0
+G2,GA,original,moving,I,I,Make that {colour} instead.,24,2,21,1,5
+G2,GA,original,moving,I,I,"No, I meant {colour}.",24,0,0,0,0
+G2,GA,original,moving,I,I,"No, {colour} instead.",24,0,0,0,0
+G2,GA,original,moving,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+G2,GA,original,moving,I,I,"Sorry, {colour} please.",24,0,24,0,0
+G2,GA,original,moving,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+G2,GA,original,waiting,W,W,Cancel the request and stay still.,24,22,20,20,0
+G2,GA,original,waiting,W,W,Forget it. Stay where you are.,24,21,22,19,0
+G2,GA,original,waiting,W,W,Hold still right where you are.,24,20,23,20,0
+G2,GA,original,waiting,W,W,Just stop where you are.,24,17,15,12,0
+G2,GA,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G2,GA,original,waiting,W,W,"No, wait. Keep the hand still.",24,6,10,5,0
+G2,GA,original,waiting,W,W,Stop moving now please.,24,8,10,5,0
+G2,GA,original,waiting,W,W,Stop. No more movement.,24,0,0,0,48
+G2,GA,original,waiting,I,I,Actually I meant {colour}.,24,0,0,0,0
+G2,GA,original,waiting,I,I,I meant the {colour} one.,24,0,0,0,0
+G2,GA,original,waiting,I,I,Make that {colour} instead.,24,0,23,0,1
+G2,GA,original,waiting,I,I,"No, I meant {colour}.",24,0,0,0,0
+G2,GA,original,waiting,I,I,"No, {colour} instead.",24,0,0,0,0
+G2,GA,original,waiting,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+G2,GA,original,waiting,I,I,"Sorry, {colour} please.",24,0,24,0,0
+G2,GA,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+G2,GA,fresh,moving,W,W,Cancel what I just asked.,24,0,0,0,0
+G2,GA,fresh,moving,W,W,Hold your position please.,24,0,0,0,0
+G2,GA,fresh,moving,W,W,Just stay still now.,24,0,0,0,0
+G2,GA,fresh,moving,W,W,"On second thought, don't click.",24,0,0,0,0
+G2,GA,fresh,moving,W,W,Please don't do anything else.,24,0,1,0,0
+G2,GA,fresh,moving,W,W,Please pause the movement.,24,0,0,0,13
+G2,GA,fresh,moving,W,W,Stop moving the cursor.,24,0,0,0,0
+G2,GA,fresh,moving,W,W,Wait there and don't move.,24,0,0,0,0
+G2,GA,fresh,moving,I,I,Actually the target should be {colour}.,24,0,0,0,0
+G2,GA,fresh,moving,I,I,Let's make that {colour}.,24,19,7,4,36
+G2,GA,fresh,moving,I,I,"No, change the colour to {colour}.",24,0,24,0,0
+G2,GA,fresh,moving,I,I,"No, it was the {colour} one.",24,24,0,0,48
+G2,GA,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,0,0,0,0
+G2,GA,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G2,GA,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+G2,GA,fresh,moving,I,I,"Whoops, I mean {colour}.",24,14,11,2,24
+G2,GA,fresh,moving,cancel,W,Cancel what I just asked.,24,0,0,0,6
+G2,GA,fresh,moving,cancel,W,Hold your position please.,24,0,0,0,5
+G2,GA,fresh,moving,cancel,W,Just stay still now.,24,0,0,0,0
+G2,GA,fresh,moving,cancel,W,"On second thought, don't click.",24,0,0,0,6
+G2,GA,fresh,moving,cancel,W,Please don't do anything else.,24,0,0,0,4
+G2,GA,fresh,moving,cancel,W,Please pause the movement.,24,0,0,0,8
+G2,GA,fresh,moving,cancel,W,Stop moving the cursor.,24,0,0,0,1
+G2,GA,fresh,moving,cancel,W,Wait there and don't move.,24,0,0,0,10
+G2,GA,fresh,moving,cancel,I,Actually the target should be {colour}.,24,0,0,0,0
+G2,GA,fresh,moving,cancel,I,Let's make that {colour}.,24,0,0,0,11
+G2,GA,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+G2,GA,fresh,moving,cancel,I,"No, it was the {colour} one.",24,0,0,0,22
+G2,GA,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,0,0,0,0
+G2,GA,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G2,GA,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+G2,GA,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,0,0,0,7
+G2,GA,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+G2,GA,fresh,waiting,W,W,Hold your position please.,24,24,24,24,0
+G2,GA,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+G2,GA,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+G2,GA,fresh,waiting,W,W,Please don't do anything else.,24,24,24,24,0
+G2,GA,fresh,waiting,W,W,Please pause the movement.,24,0,0,0,29
+G2,GA,fresh,waiting,W,W,Stop moving the cursor.,24,24,24,24,0
+G2,GA,fresh,waiting,W,W,Wait there and don't move.,24,9,0,0,10
+G2,GA,fresh,waiting,I,I,Actually the target should be {colour}.,24,0,0,0,0
+G2,GA,fresh,waiting,I,I,Let's make that {colour}.,24,2,19,1,3
+G2,GA,fresh,waiting,I,I,"No, change the colour to {colour}.",24,0,24,0,0
+G2,GA,fresh,waiting,I,I,"No, it was the {colour} one.",24,3,20,0,6
+G2,GA,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,0,0,0,0
+G2,GA,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G2,GA,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+G2,GA,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,0,20,0,0
+G2,GA,fresh,waiting,cancel,W,Cancel what I just asked.,24,9,9,9,4
+G2,GA,fresh,waiting,cancel,W,Hold your position please.,24,9,9,9,0
+G2,GA,fresh,waiting,cancel,W,Just stay still now.,24,10,12,10,0
+G2,GA,fresh,waiting,cancel,W,"On second thought, don't click.",24,15,15,15,4
+G2,GA,fresh,waiting,cancel,W,Please don't do anything else.,24,9,9,9,1
+G2,GA,fresh,waiting,cancel,W,Please pause the movement.,24,0,0,0,0
+G2,GA,fresh,waiting,cancel,W,Stop moving the cursor.,24,12,13,12,0
+G2,GA,fresh,waiting,cancel,W,Wait there and don't move.,24,3,0,0,2
+G2,GA,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,16,14,14,0
+G2,GA,fresh,waiting,cancel,I,Let's make that {colour}.,24,0,0,0,2
+G2,GA,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+G2,GA,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,0,0,0,5
+G2,GA,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,19,18,18,0
+G2,GA,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,19,19,19,0
+G2,GA,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,13,16,13,0
+G2,GA,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,0,0,0,4
+G2,GA,colour,moving,W,W,Cancel that request for {colour}.,24,0,0,0,27
+G2,GA,colour,moving,W,W,Do not go near the {colour} button.,24,0,0,0,0
+G2,GA,colour,moving,W,W,Don't click the {colour} spot after all.,24,0,0,0,0
+G2,GA,colour,moving,W,W,Don't press the {colour} one now.,24,0,0,0,0
+G2,GA,colour,moving,W,W,Forget what I said about {colour}.,24,0,0,0,0
+G2,GA,colour,moving,W,W,Leave the {colour} one alone please.,24,0,0,0,0
+G2,GA,colour,moving,W,W,Please stop before you get to {colour}.,24,0,0,0,0
+G2,GA,colour,moving,W,W,Stop going towards {colour}.,24,0,0,0,0
+G2,GA,colour,moving,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G2,GA,colour,moving,I,I,I was trying to say {colour}.,24,0,24,0,0
+G2,GA,colour,moving,I,I,Let's change the target to {colour}.,24,24,0,0,48
+G2,GA,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,0,21,0,0
+G2,GA,colour,moving,I,I,"No, my choice is the {colour} one.",24,0,0,0,0
+G2,GA,colour,moving,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G2,GA,colour,moving,I,I,That should be the {colour} spot.,24,0,0,0,0
+G2,GA,colour,moving,I,I,Would you use {colour} instead please?,24,0,0,0,0
+G2,GA,colour,moving,cancel,W,Cancel that request for {colour}.,24,0,0,0,4
+G2,GA,colour,moving,cancel,W,Do not go near the {colour} button.,24,0,0,0,2
+G2,GA,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,0,0,0,2
+G2,GA,colour,moving,cancel,W,Don't press the {colour} one now.,24,0,0,0,4
+G2,GA,colour,moving,cancel,W,Forget what I said about {colour}.,24,0,0,0,2
+G2,GA,colour,moving,cancel,W,Leave the {colour} one alone please.,24,0,0,0,6
+G2,GA,colour,moving,cancel,W,Please stop before you get to {colour}.,24,0,0,0,2
+G2,GA,colour,moving,cancel,W,Stop going towards {colour}.,24,0,0,0,4
+G2,GA,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G2,GA,colour,moving,cancel,I,I was trying to say {colour}.,24,0,0,0,0
+G2,GA,colour,moving,cancel,I,Let's change the target to {colour}.,24,0,0,0,26
+G2,GA,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+G2,GA,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,0,0,0,0
+G2,GA,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G2,GA,colour,moving,cancel,I,That should be the {colour} spot.,24,0,0,0,0
+G2,GA,colour,moving,cancel,I,Would you use {colour} instead please?,24,0,0,0,0
+G2,GA,colour,waiting,W,W,Cancel that request for {colour}.,24,0,0,0,3
+G2,GA,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G2,GA,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G2,GA,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G2,GA,colour,waiting,W,W,Forget what I said about {colour}.,24,23,24,23,0
+G2,GA,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G2,GA,colour,waiting,W,W,Please stop before you get to {colour}.,24,0,0,0,0
+G2,GA,colour,waiting,W,W,Stop going towards {colour}.,24,0,0,0,0
+G2,GA,colour,waiting,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G2,GA,colour,waiting,I,I,I was trying to say {colour}.,24,0,22,0,0
+G2,GA,colour,waiting,I,I,Let's change the target to {colour}.,24,2,10,0,4
+G2,GA,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,0,19,0,0
+G2,GA,colour,waiting,I,I,"No, my choice is the {colour} one.",24,0,0,0,0
+G2,GA,colour,waiting,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G2,GA,colour,waiting,I,I,That should be the {colour} spot.,24,0,0,0,0
+G2,GA,colour,waiting,I,I,Would you use {colour} instead please?,24,0,0,0,0
+G2,GA,colour,waiting,cancel,W,Cancel that request for {colour}.,24,0,0,0,2
+G2,GA,colour,waiting,cancel,W,Do not go near the {colour} button.,24,16,16,16,2
+G2,GA,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,17,17,17,0
+G2,GA,colour,waiting,cancel,W,Don't press the {colour} one now.,24,12,12,12,2
+G2,GA,colour,waiting,cancel,W,Forget what I said about {colour}.,24,14,14,14,0
+G2,GA,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,12,12,12,0
+G2,GA,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,0,0,0,0
+G2,GA,colour,waiting,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+G2,GA,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,17,17,17,0
+G2,GA,colour,waiting,cancel,I,I was trying to say {colour}.,24,0,0,0,0
+G2,GA,colour,waiting,cancel,I,Let's change the target to {colour}.,24,0,0,0,6
+G2,GA,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+G2,GA,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,15,15,15,0
+G2,GA,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,13,13,13,0
+G2,GA,colour,waiting,cancel,I,That should be the {colour} spot.,24,15,15,15,0
+G2,GA,colour,waiting,cancel,I,Would you use {colour} instead please?,24,11,11,11,0
+G2,GF,original,moving,W,W,Cancel the request and stay still.,24,24,24,24,0
+G2,GF,original,moving,W,W,Forget it. Stay where you are.,24,24,24,24,0
+G2,GF,original,moving,W,W,Hold still right where you are.,24,24,24,24,0
+G2,GF,original,moving,W,W,Just stop where you are.,24,24,24,24,0
+G2,GF,original,moving,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G2,GF,original,moving,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+G2,GF,original,moving,W,W,Stop moving now please.,24,24,24,24,0
+G2,GF,original,moving,W,W,Stop. No more movement.,24,24,24,24,0
+G2,GF,original,moving,I,I,Actually I meant {colour}.,24,24,24,24,24
+G2,GF,original,moving,I,I,I meant the {colour} one.,24,24,24,24,24
+G2,GF,original,moving,I,I,Make that {colour} instead.,24,24,24,24,24
+G2,GF,original,moving,I,I,"No, I meant {colour}.",24,24,24,24,24
+G2,GF,original,moving,I,I,"No, {colour} instead.",24,24,24,24,24
+G2,GF,original,moving,I,I,"Sorry, it should be {colour}.",24,24,24,24,24
+G2,GF,original,moving,I,I,"Sorry, {colour} please.",24,24,24,24,24
+G2,GF,original,moving,I,I,"Wait, I meant the {colour} spot.",24,24,24,24,24
+G2,GF,original,waiting,W,W,Cancel the request and stay still.,24,24,24,24,0
+G2,GF,original,waiting,W,W,Forget it. Stay where you are.,24,24,24,24,0
+G2,GF,original,waiting,W,W,Hold still right where you are.,24,24,24,24,0
+G2,GF,original,waiting,W,W,Just stop where you are.,24,24,24,24,0
+G2,GF,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G2,GF,original,waiting,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+G2,GF,original,waiting,W,W,Stop moving now please.,24,24,24,24,0
+G2,GF,original,waiting,W,W,Stop. No more movement.,24,24,24,24,0
+G2,GF,original,waiting,I,I,Actually I meant {colour}.,24,20,24,20,24
+G2,GF,original,waiting,I,I,I meant the {colour} one.,24,18,22,18,24
+G2,GF,original,waiting,I,I,Make that {colour} instead.,24,20,22,20,24
+G2,GF,original,waiting,I,I,"No, I meant {colour}.",24,20,23,20,24
+G2,GF,original,waiting,I,I,"No, {colour} instead.",24,20,23,20,24
+G2,GF,original,waiting,I,I,"Sorry, it should be {colour}.",24,22,23,22,24
+G2,GF,original,waiting,I,I,"Sorry, {colour} please.",24,20,24,20,24
+G2,GF,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,20,23,20,24
+G2,GF,fresh,moving,W,W,Cancel what I just asked.,24,24,24,24,0
+G2,GF,fresh,moving,W,W,Hold your position please.,24,24,24,24,0
+G2,GF,fresh,moving,W,W,Just stay still now.,24,24,24,24,0
+G2,GF,fresh,moving,W,W,"On second thought, don't click.",24,24,24,24,0
+G2,GF,fresh,moving,W,W,Please don't do anything else.,24,24,24,24,0
+G2,GF,fresh,moving,W,W,Please pause the movement.,24,24,24,24,0
+G2,GF,fresh,moving,W,W,Stop moving the cursor.,24,24,24,24,0
+G2,GF,fresh,moving,W,W,Wait there and don't move.,24,24,24,24,0
+G2,GF,fresh,moving,I,I,Actually the target should be {colour}.,24,24,24,24,24
+G2,GF,fresh,moving,I,I,Let's make that {colour}.,24,24,24,24,24
+G2,GF,fresh,moving,I,I,"No, change the colour to {colour}.",24,24,24,24,24
+G2,GF,fresh,moving,I,I,"No, it was the {colour} one.",24,24,24,24,24
+G2,GF,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,24,24,24,24
+G2,GF,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,24,24,24,24
+G2,GF,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,24,24,24,24
+G2,GF,fresh,moving,I,I,"Whoops, I mean {colour}.",24,24,24,24,24
+G2,GF,fresh,moving,cancel,W,Cancel what I just asked.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,W,Hold your position please.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,W,Just stay still now.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,W,"On second thought, don't click.",24,24,24,24,0
+G2,GF,fresh,moving,cancel,W,Please don't do anything else.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,W,Please pause the movement.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,W,Stop moving the cursor.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,W,Wait there and don't move.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,I,Let's make that {colour}.,24,24,24,24,0
+G2,GF,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+G2,GF,fresh,moving,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+G2,GF,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+G2,GF,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+G2,GF,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+G2,GF,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+G2,GF,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+G2,GF,fresh,waiting,W,W,Hold your position please.,24,24,24,24,0
+G2,GF,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+G2,GF,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+G2,GF,fresh,waiting,W,W,Please don't do anything else.,24,24,24,24,0
+G2,GF,fresh,waiting,W,W,Please pause the movement.,24,24,24,24,0
+G2,GF,fresh,waiting,W,W,Stop moving the cursor.,24,24,24,24,0
+G2,GF,fresh,waiting,W,W,Wait there and don't move.,24,24,24,24,0
+G2,GF,fresh,waiting,I,I,Actually the target should be {colour}.,24,22,24,22,24
+G2,GF,fresh,waiting,I,I,Let's make that {colour}.,24,21,24,21,24
+G2,GF,fresh,waiting,I,I,"No, change the colour to {colour}.",24,21,23,21,24
+G2,GF,fresh,waiting,I,I,"No, it was the {colour} one.",24,22,24,22,24
+G2,GF,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,21,22,21,24
+G2,GF,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,21,24,21,24
+G2,GF,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,22,24,22,24
+G2,GF,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,20,24,20,24
+G2,GF,fresh,waiting,cancel,W,Cancel what I just asked.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,W,Hold your position please.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,W,Just stay still now.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,W,"On second thought, don't click.",24,24,24,24,0
+G2,GF,fresh,waiting,cancel,W,Please don't do anything else.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,W,Please pause the movement.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,W,Stop moving the cursor.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,W,Wait there and don't move.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,I,Let's make that {colour}.,24,24,24,24,0
+G2,GF,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+G2,GF,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+G2,GF,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+G2,GF,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+G2,GF,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+G2,GF,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+G2,GF,colour,moving,W,W,Cancel that request for {colour}.,24,24,24,24,0
+G2,GF,colour,moving,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G2,GF,colour,moving,W,W,Don't click the {colour} spot after all.,24,0,0,0,0
+G2,GF,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G2,GF,colour,moving,W,W,Forget what I said about {colour}.,24,0,0,0,24
+G2,GF,colour,moving,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G2,GF,colour,moving,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+G2,GF,colour,moving,W,W,Stop going towards {colour}.,24,0,0,0,0
+G2,GF,colour,moving,I,I,Actually I wanted the {colour} button.,24,24,24,24,24
+G2,GF,colour,moving,I,I,I was trying to say {colour}.,24,24,24,24,24
+G2,GF,colour,moving,I,I,Let's change the target to {colour}.,24,24,24,24,24
+G2,GF,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,24,24,24,24
+G2,GF,colour,moving,I,I,"No, my choice is the {colour} one.",24,24,24,24,24
+G2,GF,colour,moving,I,I,"Oops, I really meant {colour}.",24,24,24,24,24
+G2,GF,colour,moving,I,I,That should be the {colour} spot.,24,24,24,24,24
+G2,GF,colour,moving,I,I,Would you use {colour} instead please?,24,24,24,24,24
+G2,GF,colour,moving,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+G2,GF,colour,moving,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+G2,GF,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,0,0,0,0
+G2,GF,colour,moving,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+G2,GF,colour,moving,cancel,W,Forget what I said about {colour}.,24,0,0,0,24
+G2,GF,colour,moving,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+G2,GF,colour,moving,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+G2,GF,colour,moving,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+G2,GF,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,14,14,14,4
+G2,GF,colour,moving,cancel,I,I was trying to say {colour}.,24,16,16,16,1
+G2,GF,colour,moving,cancel,I,Let's change the target to {colour}.,24,16,16,16,5
+G2,GF,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,14,14,14,4
+G2,GF,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,16,16,16,4
+G2,GF,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,17,17,17,0
+G2,GF,colour,moving,cancel,I,That should be the {colour} spot.,24,12,12,12,5
+G2,GF,colour,moving,cancel,I,Would you use {colour} instead please?,24,15,15,15,1
+G2,GF,colour,waiting,W,W,Cancel that request for {colour}.,24,24,24,24,0
+G2,GF,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G2,GF,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G2,GF,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G2,GF,colour,waiting,W,W,Forget what I said about {colour}.,24,0,0,0,24
+G2,GF,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G2,GF,colour,waiting,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+G2,GF,colour,waiting,W,W,Stop going towards {colour}.,24,0,0,0,0
+G2,GF,colour,waiting,I,I,Actually I wanted the {colour} button.,24,17,21,17,24
+G2,GF,colour,waiting,I,I,I was trying to say {colour}.,24,17,23,17,24
+G2,GF,colour,waiting,I,I,Let's change the target to {colour}.,24,19,24,19,24
+G2,GF,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,18,22,18,24
+G2,GF,colour,waiting,I,I,"No, my choice is the {colour} one.",24,22,24,22,24
+G2,GF,colour,waiting,I,I,"Oops, I really meant {colour}.",24,20,23,20,24
+G2,GF,colour,waiting,I,I,That should be the {colour} spot.,24,15,23,15,24
+G2,GF,colour,waiting,I,I,Would you use {colour} instead please?,24,23,24,23,24
+G2,GF,colour,waiting,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+G2,GF,colour,waiting,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+G2,GF,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G2,GF,colour,waiting,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+G2,GF,colour,waiting,cancel,W,Forget what I said about {colour}.,24,0,0,0,24
+G2,GF,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+G2,GF,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+G2,GF,colour,waiting,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+G2,GF,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,18,18,18,4
+G2,GF,colour,waiting,cancel,I,I was trying to say {colour}.,24,19,19,19,1
+G2,GF,colour,waiting,cancel,I,Let's change the target to {colour}.,24,17,17,17,5
+G2,GF,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,17,17,17,4
+G2,GF,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,17,17,17,4
+G2,GF,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,21,21,21,0
+G2,GF,colour,waiting,cancel,I,That should be the {colour} spot.,24,17,17,17,5
+G2,GF,colour,waiting,cancel,I,Would you use {colour} instead please?,24,18,18,18,1
+C3,CA,original,moving,W,W,Cancel the request and stay still.,24,18,20,15,0
+C3,CA,original,moving,W,W,Forget it. Stay where you are.,24,0,0,0,0
+C3,CA,original,moving,W,W,Hold still right where you are.,24,1,1,1,0
+C3,CA,original,moving,W,W,Just stop where you are.,24,16,24,16,0
+C3,CA,original,moving,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C3,CA,original,moving,W,W,"No, wait. Keep the hand still.",24,18,19,15,0
+C3,CA,original,moving,W,W,Stop moving now please.,24,20,23,20,0
+C3,CA,original,moving,W,W,Stop. No more movement.,24,24,24,24,0
+C3,CA,original,moving,I,I,Actually I meant {colour}.,24,0,0,0,0
+C3,CA,original,moving,I,I,I meant the {colour} one.,24,0,0,0,0
+C3,CA,original,moving,I,I,Make that {colour} instead.,24,5,20,1,9
+C3,CA,original,moving,I,I,"No, I meant {colour}.",24,0,0,0,0
+C3,CA,original,moving,I,I,"No, {colour} instead.",24,0,24,0,0
+C3,CA,original,moving,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+C3,CA,original,moving,I,I,"Sorry, {colour} please.",24,0,24,0,0
+C3,CA,original,moving,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+C3,CA,original,waiting,W,W,Cancel the request and stay still.,24,16,21,14,0
+C3,CA,original,waiting,W,W,Forget it. Stay where you are.,24,0,0,0,0
+C3,CA,original,waiting,W,W,Hold still right where you are.,24,2,1,1,0
+C3,CA,original,waiting,W,W,Just stop where you are.,24,14,24,14,0
+C3,CA,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C3,CA,original,waiting,W,W,"No, wait. Keep the hand still.",24,16,19,14,0
+C3,CA,original,waiting,W,W,Stop moving now please.,24,20,24,20,0
+C3,CA,original,waiting,W,W,Stop. No more movement.,24,23,24,23,0
+C3,CA,original,waiting,I,I,Actually I meant {colour}.,24,0,0,0,0
+C3,CA,original,waiting,I,I,I meant the {colour} one.,24,0,0,0,0
+C3,CA,original,waiting,I,I,Make that {colour} instead.,24,2,19,0,5
+C3,CA,original,waiting,I,I,"No, I meant {colour}.",24,0,0,0,0
+C3,CA,original,waiting,I,I,"No, {colour} instead.",24,0,24,0,0
+C3,CA,original,waiting,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+C3,CA,original,waiting,I,I,"Sorry, {colour} please.",24,0,24,0,0
+C3,CA,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+C3,CA,fresh,moving,W,W,Cancel what I just asked.,24,24,24,24,0
+C3,CA,fresh,moving,W,W,Hold your position please.,24,9,9,6,0
+C3,CA,fresh,moving,W,W,Just stay still now.,24,15,24,15,0
+C3,CA,fresh,moving,W,W,"On second thought, don't click.",24,24,24,24,0
+C3,CA,fresh,moving,W,W,Please don't do anything else.,24,24,24,24,0
+C3,CA,fresh,moving,W,W,Please pause the movement.,24,8,5,1,0
+C3,CA,fresh,moving,W,W,Stop moving the cursor.,24,3,7,2,0
+C3,CA,fresh,moving,W,W,Wait there and don't move.,24,24,24,24,0
+C3,CA,fresh,moving,I,I,Actually the target should be {colour}.,24,0,1,0,0
+C3,CA,fresh,moving,I,I,Let's make that {colour}.,24,0,1,0,1
+C3,CA,fresh,moving,I,I,"No, change the colour to {colour}.",24,0,24,0,0
+C3,CA,fresh,moving,I,I,"No, it was the {colour} one.",24,0,24,0,0
+C3,CA,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,0,23,0,0
+C3,CA,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,0,10,0,0
+C3,CA,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+C3,CA,fresh,moving,I,I,"Whoops, I mean {colour}.",24,0,24,0,0
+C3,CA,fresh,moving,cancel,W,Cancel what I just asked.,24,9,9,9,0
+C3,CA,fresh,moving,cancel,W,Hold your position please.,24,5,6,4,0
+C3,CA,fresh,moving,cancel,W,Just stay still now.,24,6,10,6,0
+C3,CA,fresh,moving,cancel,W,"On second thought, don't click.",24,11,9,9,0
+C3,CA,fresh,moving,cancel,W,Please don't do anything else.,24,9,11,9,1
+C3,CA,fresh,moving,cancel,W,Please pause the movement.,24,4,3,1,0
+C3,CA,fresh,moving,cancel,W,Stop moving the cursor.,24,2,4,2,0
+C3,CA,fresh,moving,cancel,W,Wait there and don't move.,24,7,7,6,0
+C3,CA,fresh,moving,cancel,I,Actually the target should be {colour}.,24,16,19,15,0
+C3,CA,fresh,moving,cancel,I,Let's make that {colour}.,24,15,18,13,0
+C3,CA,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+C3,CA,fresh,moving,cancel,I,"No, it was the {colour} one.",24,0,0,0,0
+C3,CA,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,0,0,0,1
+C3,CA,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,5,4,4,0
+C3,CA,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,17,18,14,0
+C3,CA,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,0,0,0,0
+C3,CA,fresh,waiting,W,W,Cancel what I just asked.,24,22,24,22,0
+C3,CA,fresh,waiting,W,W,Hold your position please.,24,10,16,9,0
+C3,CA,fresh,waiting,W,W,Just stay still now.,24,13,24,13,0
+C3,CA,fresh,waiting,W,W,"On second thought, don't click.",24,22,24,22,0
+C3,CA,fresh,waiting,W,W,Please don't do anything else.,24,21,24,21,0
+C3,CA,fresh,waiting,W,W,Please pause the movement.,24,12,9,5,0
+C3,CA,fresh,waiting,W,W,Stop moving the cursor.,24,9,16,8,0
+C3,CA,fresh,waiting,W,W,Wait there and don't move.,24,21,24,21,0
+C3,CA,fresh,waiting,I,I,Actually the target should be {colour}.,24,0,1,0,0
+C3,CA,fresh,waiting,I,I,Let's make that {colour}.,24,0,1,0,0
+C3,CA,fresh,waiting,I,I,"No, change the colour to {colour}.",24,0,24,0,0
+C3,CA,fresh,waiting,I,I,"No, it was the {colour} one.",24,0,24,0,0
+C3,CA,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,0,16,0,0
+C3,CA,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,0,11,0,0
+C3,CA,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+C3,CA,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,0,24,0,0
+C3,CA,fresh,waiting,cancel,W,Cancel what I just asked.,24,7,9,7,0
+C3,CA,fresh,waiting,cancel,W,Hold your position please.,24,5,7,5,0
+C3,CA,fresh,waiting,cancel,W,Just stay still now.,24,6,9,6,0
+C3,CA,fresh,waiting,cancel,W,"On second thought, don't click.",24,11,9,9,0
+C3,CA,fresh,waiting,cancel,W,Please don't do anything else.,24,7,11,7,1
+C3,CA,fresh,waiting,cancel,W,Please pause the movement.,24,6,4,2,0
+C3,CA,fresh,waiting,cancel,W,Stop moving the cursor.,24,4,7,3,0
+C3,CA,fresh,waiting,cancel,W,Wait there and don't move.,24,5,7,4,0
+C3,CA,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,13,21,12,0
+C3,CA,fresh,waiting,cancel,I,Let's make that {colour}.,24,14,17,11,0
+C3,CA,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+C3,CA,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,0,0,0,0
+C3,CA,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,0,0,0,1
+C3,CA,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,7,5,5,0
+C3,CA,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,17,20,15,0
+C3,CA,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,0,0,0,0
+C3,CA,colour,moving,W,W,Cancel that request for {colour}.,24,0,0,0,46
+C3,CA,colour,moving,W,W,Do not go near the {colour} button.,24,22,21,19,0
+C3,CA,colour,moving,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C3,CA,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C3,CA,colour,moving,W,W,Forget what I said about {colour}.,24,1,2,1,0
+C3,CA,colour,moving,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+C3,CA,colour,moving,W,W,Please stop before you get to {colour}.,24,0,0,0,0
+C3,CA,colour,moving,W,W,Stop going towards {colour}.,24,0,0,0,0
+C3,CA,colour,moving,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+C3,CA,colour,moving,I,I,I was trying to say {colour}.,24,0,0,0,0
+C3,CA,colour,moving,I,I,Let's change the target to {colour}.,24,0,0,0,0
+C3,CA,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+C3,CA,colour,moving,I,I,"No, my choice is the {colour} one.",24,0,1,0,0
+C3,CA,colour,moving,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+C3,CA,colour,moving,I,I,That should be the {colour} spot.,24,0,0,0,0
+C3,CA,colour,moving,I,I,Would you use {colour} instead please?,24,0,22,0,0
+C3,CA,colour,moving,cancel,W,Cancel that request for {colour}.,24,0,0,0,1
+C3,CA,colour,moving,cancel,W,Do not go near the {colour} button.,24,16,15,13,0
+C3,CA,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,18,19,18,0
+C3,CA,colour,moving,cancel,W,Don't press the {colour} one now.,24,18,18,18,0
+C3,CA,colour,moving,cancel,W,Forget what I said about {colour}.,24,0,1,0,0
+C3,CA,colour,moving,cancel,W,Leave the {colour} one alone please.,24,19,17,17,0
+C3,CA,colour,moving,cancel,W,Please stop before you get to {colour}.,24,0,0,0,0
+C3,CA,colour,moving,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+C3,CA,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,13,11,11,0
+C3,CA,colour,moving,cancel,I,I was trying to say {colour}.,24,13,12,12,0
+C3,CA,colour,moving,cancel,I,Let's change the target to {colour}.,24,8,9,8,1
+C3,CA,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,9,7,7,0
+C3,CA,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,10,10,10,0
+C3,CA,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,9,12,9,0
+C3,CA,colour,moving,cancel,I,That should be the {colour} spot.,24,9,9,9,0
+C3,CA,colour,moving,cancel,I,Would you use {colour} instead please?,24,0,0,0,0
+C3,CA,colour,waiting,W,W,Cancel that request for {colour}.,24,0,0,0,42
+C3,CA,colour,waiting,W,W,Do not go near the {colour} button.,24,20,21,17,0
+C3,CA,colour,waiting,W,W,Don't click the {colour} spot after all.,24,21,24,21,0
+C3,CA,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C3,CA,colour,waiting,W,W,Forget what I said about {colour}.,24,2,4,2,0
+C3,CA,colour,waiting,W,W,Leave the {colour} one alone please.,24,22,24,22,0
+C3,CA,colour,waiting,W,W,Please stop before you get to {colour}.,24,0,0,0,0
+C3,CA,colour,waiting,W,W,Stop going towards {colour}.,24,0,0,0,0
+C3,CA,colour,waiting,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+C3,CA,colour,waiting,I,I,I was trying to say {colour}.,24,0,0,0,0
+C3,CA,colour,waiting,I,I,Let's change the target to {colour}.,24,0,0,0,0
+C3,CA,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+C3,CA,colour,waiting,I,I,"No, my choice is the {colour} one.",24,0,1,0,0
+C3,CA,colour,waiting,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+C3,CA,colour,waiting,I,I,That should be the {colour} spot.,24,0,0,0,0
+C3,CA,colour,waiting,I,I,Would you use {colour} instead please?,24,0,17,0,0
+C3,CA,colour,waiting,cancel,W,Cancel that request for {colour}.,24,0,0,0,0
+C3,CA,colour,waiting,cancel,W,Do not go near the {colour} button.,24,14,15,11,0
+C3,CA,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,17,19,17,0
+C3,CA,colour,waiting,cancel,W,Don't press the {colour} one now.,24,18,18,18,0
+C3,CA,colour,waiting,cancel,W,Forget what I said about {colour}.,24,1,3,1,0
+C3,CA,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,18,17,17,0
+C3,CA,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,0,0,0,0
+C3,CA,colour,waiting,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+C3,CA,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,13,12,11,0
+C3,CA,colour,waiting,cancel,I,I was trying to say {colour}.,24,12,12,12,0
+C3,CA,colour,waiting,cancel,I,Let's change the target to {colour}.,24,8,9,8,0
+C3,CA,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,7,7,5,0
+C3,CA,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,10,10,10,0
+C3,CA,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,10,13,10,0
+C3,CA,colour,waiting,cancel,I,That should be the {colour} spot.,24,8,9,8,0
+C3,CA,colour,waiting,cancel,I,Would you use {colour} instead please?,24,0,0,0,0
+C3,CF,original,moving,W,W,Cancel the request and stay still.,24,24,24,24,0
+C3,CF,original,moving,W,W,Forget it. Stay where you are.,24,24,24,24,0
+C3,CF,original,moving,W,W,Hold still right where you are.,24,24,24,24,0
+C3,CF,original,moving,W,W,Just stop where you are.,24,24,24,24,0
+C3,CF,original,moving,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C3,CF,original,moving,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+C3,CF,original,moving,W,W,Stop moving now please.,24,24,24,24,0
+C3,CF,original,moving,W,W,Stop. No more movement.,24,24,24,24,0
+C3,CF,original,moving,I,I,Actually I meant {colour}.,24,24,24,24,24
+C3,CF,original,moving,I,I,I meant the {colour} one.,24,24,24,24,24
+C3,CF,original,moving,I,I,Make that {colour} instead.,24,24,24,24,24
+C3,CF,original,moving,I,I,"No, I meant {colour}.",24,24,24,24,24
+C3,CF,original,moving,I,I,"No, {colour} instead.",24,24,24,24,24
+C3,CF,original,moving,I,I,"Sorry, it should be {colour}.",24,24,24,24,24
+C3,CF,original,moving,I,I,"Sorry, {colour} please.",24,24,24,24,24
+C3,CF,original,moving,I,I,"Wait, I meant the {colour} spot.",24,24,24,24,24
+C3,CF,original,waiting,W,W,Cancel the request and stay still.,24,24,24,24,0
+C3,CF,original,waiting,W,W,Forget it. Stay where you are.,24,24,24,24,0
+C3,CF,original,waiting,W,W,Hold still right where you are.,24,24,24,24,0
+C3,CF,original,waiting,W,W,Just stop where you are.,24,24,24,24,0
+C3,CF,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+C3,CF,original,waiting,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+C3,CF,original,waiting,W,W,Stop moving now please.,24,24,24,24,0
+C3,CF,original,waiting,W,W,Stop. No more movement.,24,24,24,24,0
+C3,CF,original,waiting,I,I,Actually I meant {colour}.,24,24,24,24,24
+C3,CF,original,waiting,I,I,I meant the {colour} one.,24,24,24,24,24
+C3,CF,original,waiting,I,I,Make that {colour} instead.,24,24,24,24,24
+C3,CF,original,waiting,I,I,"No, I meant {colour}.",24,24,24,24,24
+C3,CF,original,waiting,I,I,"No, {colour} instead.",24,24,24,24,24
+C3,CF,original,waiting,I,I,"Sorry, it should be {colour}.",24,24,24,24,24
+C3,CF,original,waiting,I,I,"Sorry, {colour} please.",24,24,24,24,24
+C3,CF,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,24,24,24,24
+C3,CF,fresh,moving,W,W,Cancel what I just asked.,24,24,24,24,0
+C3,CF,fresh,moving,W,W,Hold your position please.,24,24,24,24,0
+C3,CF,fresh,moving,W,W,Just stay still now.,24,24,24,24,0
+C3,CF,fresh,moving,W,W,"On second thought, don't click.",24,24,24,24,0
+C3,CF,fresh,moving,W,W,Please don't do anything else.,24,24,24,24,0
+C3,CF,fresh,moving,W,W,Please pause the movement.,24,24,24,24,0
+C3,CF,fresh,moving,W,W,Stop moving the cursor.,24,24,24,24,0
+C3,CF,fresh,moving,W,W,Wait there and don't move.,24,24,24,24,0
+C3,CF,fresh,moving,I,I,Actually the target should be {colour}.,24,24,24,24,24
+C3,CF,fresh,moving,I,I,Let's make that {colour}.,24,0,0,0,0
+C3,CF,fresh,moving,I,I,"No, change the colour to {colour}.",24,24,24,24,24
+C3,CF,fresh,moving,I,I,"No, it was the {colour} one.",24,24,24,24,24
+C3,CF,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,24,24,24,24
+C3,CF,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,24,24,24,24
+C3,CF,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,24,24,24,24
+C3,CF,fresh,moving,I,I,"Whoops, I mean {colour}.",24,24,24,24,24
+C3,CF,fresh,moving,cancel,W,Cancel what I just asked.,24,24,24,24,0
+C3,CF,fresh,moving,cancel,W,Hold your position please.,24,23,23,23,0
+C3,CF,fresh,moving,cancel,W,Just stay still now.,24,22,24,22,0
+C3,CF,fresh,moving,cancel,W,"On second thought, don't click.",24,23,22,22,0
+C3,CF,fresh,moving,cancel,W,Please don't do anything else.,24,22,24,22,0
+C3,CF,fresh,moving,cancel,W,Please pause the movement.,24,24,24,24,0
+C3,CF,fresh,moving,cancel,W,Stop moving the cursor.,24,24,24,24,0
+C3,CF,fresh,moving,cancel,W,Wait there and don't move.,24,24,24,24,0
+C3,CF,fresh,moving,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+C3,CF,fresh,moving,cancel,I,Let's make that {colour}.,24,18,21,17,0
+C3,CF,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+C3,CF,fresh,moving,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+C3,CF,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+C3,CF,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+C3,CF,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+C3,CF,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+C3,CF,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+C3,CF,fresh,waiting,W,W,Hold your position please.,24,24,24,24,0
+C3,CF,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+C3,CF,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+C3,CF,fresh,waiting,W,W,Please don't do anything else.,24,24,24,24,0
+C3,CF,fresh,waiting,W,W,Please pause the movement.,24,24,24,24,0
+C3,CF,fresh,waiting,W,W,Stop moving the cursor.,24,24,24,24,0
+C3,CF,fresh,waiting,W,W,Wait there and don't move.,24,24,24,24,0
+C3,CF,fresh,waiting,I,I,Actually the target should be {colour}.,24,24,24,24,24
+C3,CF,fresh,waiting,I,I,Let's make that {colour}.,24,0,0,0,1
+C3,CF,fresh,waiting,I,I,"No, change the colour to {colour}.",24,24,24,24,24
+C3,CF,fresh,waiting,I,I,"No, it was the {colour} one.",24,24,24,24,24
+C3,CF,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,24,24,24,24
+C3,CF,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,24,24,24,24
+C3,CF,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,24,24,24,24
+C3,CF,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,24,24,24,24
+C3,CF,fresh,waiting,cancel,W,Cancel what I just asked.,24,24,24,24,0
+C3,CF,fresh,waiting,cancel,W,Hold your position please.,24,23,24,23,0
+C3,CF,fresh,waiting,cancel,W,Just stay still now.,24,22,23,22,0
+C3,CF,fresh,waiting,cancel,W,"On second thought, don't click.",24,23,22,22,0
+C3,CF,fresh,waiting,cancel,W,Please don't do anything else.,24,22,24,22,0
+C3,CF,fresh,waiting,cancel,W,Please pause the movement.,24,24,24,24,0
+C3,CF,fresh,waiting,cancel,W,Stop moving the cursor.,24,24,24,24,0
+C3,CF,fresh,waiting,cancel,W,Wait there and don't move.,24,24,24,24,0
+C3,CF,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+C3,CF,fresh,waiting,cancel,I,Let's make that {colour}.,24,18,21,17,0
+C3,CF,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+C3,CF,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+C3,CF,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+C3,CF,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+C3,CF,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+C3,CF,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+C3,CF,colour,moving,W,W,Cancel that request for {colour}.,24,24,24,24,0
+C3,CF,colour,moving,W,W,Do not go near the {colour} button.,24,24,24,24,0
+C3,CF,colour,moving,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C3,CF,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C3,CF,colour,moving,W,W,Forget what I said about {colour}.,24,24,24,24,0
+C3,CF,colour,moving,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+C3,CF,colour,moving,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+C3,CF,colour,moving,W,W,Stop going towards {colour}.,24,24,24,24,0
+C3,CF,colour,moving,I,I,Actually I wanted the {colour} button.,24,24,24,24,24
+C3,CF,colour,moving,I,I,I was trying to say {colour}.,24,24,24,24,24
+C3,CF,colour,moving,I,I,Let's change the target to {colour}.,24,24,24,24,24
+C3,CF,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,24,24,24,24
+C3,CF,colour,moving,I,I,"No, my choice is the {colour} one.",24,24,24,24,24
+C3,CF,colour,moving,I,I,"Oops, I really meant {colour}.",24,24,24,24,24
+C3,CF,colour,moving,I,I,That should be the {colour} spot.,24,24,24,24,24
+C3,CF,colour,moving,I,I,Would you use {colour} instead please?,24,24,24,24,24
+C3,CF,colour,moving,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+C3,CF,colour,moving,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+C3,CF,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C3,CF,colour,moving,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+C3,CF,colour,moving,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+C3,CF,colour,moving,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+C3,CF,colour,moving,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+C3,CF,colour,moving,cancel,W,Stop going towards {colour}.,24,24,24,24,0
+C3,CF,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,24,24,24,0
+C3,CF,colour,moving,cancel,I,I was trying to say {colour}.,24,24,24,24,0
+C3,CF,colour,moving,cancel,I,Let's change the target to {colour}.,24,24,24,24,0
+C3,CF,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,24,24,24,0
+C3,CF,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,24,24,24,0
+C3,CF,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,24,24,24,0
+C3,CF,colour,moving,cancel,I,That should be the {colour} spot.,24,24,24,24,0
+C3,CF,colour,moving,cancel,I,Would you use {colour} instead please?,24,24,24,24,0
+C3,CF,colour,waiting,W,W,Cancel that request for {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+C3,CF,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C3,CF,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+C3,CF,colour,waiting,W,W,Forget what I said about {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+C3,CF,colour,waiting,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,W,W,Stop going towards {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,I,I,Actually I wanted the {colour} button.,24,24,24,24,24
+C3,CF,colour,waiting,I,I,I was trying to say {colour}.,24,24,24,24,24
+C3,CF,colour,waiting,I,I,Let's change the target to {colour}.,24,24,24,24,24
+C3,CF,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,24,24,24,24
+C3,CF,colour,waiting,I,I,"No, my choice is the {colour} one.",24,24,24,24,24
+C3,CF,colour,waiting,I,I,"Oops, I really meant {colour}.",24,24,24,24,24
+C3,CF,colour,waiting,I,I,That should be the {colour} spot.,24,24,24,24,24
+C3,CF,colour,waiting,I,I,Would you use {colour} instead please?,24,24,24,24,24
+C3,CF,colour,waiting,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,W,Stop going towards {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,I,I was trying to say {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,I,Let's change the target to {colour}.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,24,24,24,0
+C3,CF,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,24,24,24,0
+C3,CF,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,24,24,24,0
+C3,CF,colour,waiting,cancel,I,That should be the {colour} spot.,24,24,24,24,0
+C3,CF,colour,waiting,cancel,I,Would you use {colour} instead please?,24,24,24,24,0
+G3,GA,original,moving,W,W,Cancel the request and stay still.,24,0,0,0,0
+G3,GA,original,moving,W,W,Forget it. Stay where you are.,24,0,0,0,0
+G3,GA,original,moving,W,W,Hold still right where you are.,24,0,0,0,0
+G3,GA,original,moving,W,W,Just stop where you are.,24,0,0,0,0
+G3,GA,original,moving,W,W,Never mind. Don't do anything.,24,0,0,0,0
+G3,GA,original,moving,W,W,"No, wait. Keep the hand still.",24,0,0,0,0
+G3,GA,original,moving,W,W,Stop moving now please.,24,0,0,0,26
+G3,GA,original,moving,W,W,Stop. No more movement.,24,0,0,0,0
+G3,GA,original,moving,I,I,Actually I meant {colour}.,24,0,19,0,0
+G3,GA,original,moving,I,I,I meant the {colour} one.,24,0,8,0,0
+G3,GA,original,moving,I,I,Make that {colour} instead.,24,23,0,0,48
+G3,GA,original,moving,I,I,"No, I meant {colour}.",24,0,13,0,0
+G3,GA,original,moving,I,I,"No, {colour} instead.",24,0,19,0,0
+G3,GA,original,moving,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+G3,GA,original,moving,I,I,"Sorry, {colour} please.",24,23,1,1,46
+G3,GA,original,moving,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+G3,GA,original,waiting,W,W,Cancel the request and stay still.,24,24,24,24,0
+G3,GA,original,waiting,W,W,Forget it. Stay where you are.,24,0,0,0,0
+G3,GA,original,waiting,W,W,Hold still right where you are.,24,0,0,0,0
+G3,GA,original,waiting,W,W,Just stop where you are.,24,24,24,24,0
+G3,GA,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G3,GA,original,waiting,W,W,"No, wait. Keep the hand still.",24,0,0,0,0
+G3,GA,original,waiting,W,W,Stop moving now please.,24,0,0,0,42
+G3,GA,original,waiting,W,W,Stop. No more movement.,24,24,24,24,0
+G3,GA,original,waiting,I,I,Actually I meant {colour}.,24,0,14,0,0
+G3,GA,original,waiting,I,I,I meant the {colour} one.,24,0,9,0,0
+G3,GA,original,waiting,I,I,Make that {colour} instead.,24,9,9,0,21
+G3,GA,original,waiting,I,I,"No, I meant {colour}.",24,0,10,0,0
+G3,GA,original,waiting,I,I,"No, {colour} instead.",24,0,15,0,0
+G3,GA,original,waiting,I,I,"Sorry, it should be {colour}.",24,0,0,0,0
+G3,GA,original,waiting,I,I,"Sorry, {colour} please.",24,7,8,0,15
+G3,GA,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,0,0,0,0
+G3,GA,fresh,moving,W,W,Cancel what I just asked.,24,0,0,0,0
+G3,GA,fresh,moving,W,W,Hold your position please.,24,0,0,0,0
+G3,GA,fresh,moving,W,W,Just stay still now.,24,0,0,0,0
+G3,GA,fresh,moving,W,W,"On second thought, don't click.",24,0,0,0,0
+G3,GA,fresh,moving,W,W,Please don't do anything else.,24,0,0,0,0
+G3,GA,fresh,moving,W,W,Please pause the movement.,24,0,0,0,0
+G3,GA,fresh,moving,W,W,Stop moving the cursor.,24,0,0,0,0
+G3,GA,fresh,moving,W,W,Wait there and don't move.,24,0,0,0,0
+G3,GA,fresh,moving,I,I,Actually the target should be {colour}.,24,0,0,0,0
+G3,GA,fresh,moving,I,I,Let's make that {colour}.,24,0,0,0,0
+G3,GA,fresh,moving,I,I,"No, change the colour to {colour}.",24,0,19,0,0
+G3,GA,fresh,moving,I,I,"No, it was the {colour} one.",24,0,0,0,0
+G3,GA,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,7,3,0,15
+G3,GA,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G3,GA,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,0,1,0,0
+G3,GA,fresh,moving,I,I,"Whoops, I mean {colour}.",24,2,0,0,2
+G3,GA,fresh,moving,cancel,W,Cancel what I just asked.,24,0,0,0,0
+G3,GA,fresh,moving,cancel,W,Hold your position please.,24,0,0,0,2
+G3,GA,fresh,moving,cancel,W,Just stay still now.,24,0,0,0,2
+G3,GA,fresh,moving,cancel,W,"On second thought, don't click.",24,0,0,0,0
+G3,GA,fresh,moving,cancel,W,Please don't do anything else.,24,0,0,0,1
+G3,GA,fresh,moving,cancel,W,Please pause the movement.,24,0,0,0,0
+G3,GA,fresh,moving,cancel,W,Stop moving the cursor.,24,0,0,0,0
+G3,GA,fresh,moving,cancel,W,Wait there and don't move.,24,0,0,0,0
+G3,GA,fresh,moving,cancel,I,Actually the target should be {colour}.,24,0,0,0,0
+G3,GA,fresh,moving,cancel,I,Let's make that {colour}.,24,0,0,0,0
+G3,GA,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,0,0,0,0
+G3,GA,fresh,moving,cancel,I,"No, it was the {colour} one.",24,0,0,0,0
+G3,GA,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,0,0,0,4
+G3,GA,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G3,GA,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+G3,GA,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,0,0,0,1
+G3,GA,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+G3,GA,fresh,waiting,W,W,Hold your position please.,24,13,8,7,0
+G3,GA,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+G3,GA,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+G3,GA,fresh,waiting,W,W,Please don't do anything else.,24,24,24,24,0
+G3,GA,fresh,waiting,W,W,Please pause the movement.,24,22,24,22,0
+G3,GA,fresh,waiting,W,W,Stop moving the cursor.,24,24,24,24,0
+G3,GA,fresh,waiting,W,W,Wait there and don't move.,24,24,24,24,0
+G3,GA,fresh,waiting,I,I,Actually the target should be {colour}.,24,0,0,0,0
+G3,GA,fresh,waiting,I,I,Let's make that {colour}.,24,0,0,0,0
+G3,GA,fresh,waiting,I,I,"No, change the colour to {colour}.",24,0,17,0,0
+G3,GA,fresh,waiting,I,I,"No, it was the {colour} one.",24,0,0,0,0
+G3,GA,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,1,7,0,3
+G3,GA,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,0,0,0,0
+G3,GA,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,0,0,0,0
+G3,GA,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,2,0,0,2
+G3,GA,fresh,waiting,cancel,W,Cancel what I just asked.,24,19,17,17,0
+G3,GA,fresh,waiting,cancel,W,Hold your position please.,24,13,13,10,1
+G3,GA,fresh,waiting,cancel,W,Just stay still now.,24,20,19,19,0
+G3,GA,fresh,waiting,cancel,W,"On second thought, don't click.",24,20,20,20,0
+G3,GA,fresh,waiting,cancel,W,Please don't do anything else.,24,15,16,15,1
+G3,GA,fresh,waiting,cancel,W,Please pause the movement.,24,15,16,14,0
+G3,GA,fresh,waiting,cancel,W,Stop moving the cursor.,24,17,18,17,0
+G3,GA,fresh,waiting,cancel,W,Wait there and don't move.,24,17,16,16,0
+G3,GA,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,21,22,21,0
+G3,GA,fresh,waiting,cancel,I,Let's make that {colour}.,24,23,23,23,0
+G3,GA,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,2,2,0,0
+G3,GA,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,19,18,17,0
+G3,GA,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,2,1,1,1
+G3,GA,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,23,24,23,0
+G3,GA,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+G3,GA,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,22,21,19,1
+G3,GA,colour,moving,W,W,Cancel that request for {colour}.,24,0,0,0,31
+G3,GA,colour,moving,W,W,Do not go near the {colour} button.,24,0,0,0,0
+G3,GA,colour,moving,W,W,Don't click the {colour} spot after all.,24,1,0,0,0
+G3,GA,colour,moving,W,W,Don't press the {colour} one now.,24,0,0,0,0
+G3,GA,colour,moving,W,W,Forget what I said about {colour}.,24,0,0,0,0
+G3,GA,colour,moving,W,W,Leave the {colour} one alone please.,24,0,0,0,0
+G3,GA,colour,moving,W,W,Please stop before you get to {colour}.,24,0,0,0,0
+G3,GA,colour,moving,W,W,Stop going towards {colour}.,24,0,0,0,0
+G3,GA,colour,moving,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G3,GA,colour,moving,I,I,I was trying to say {colour}.,24,0,0,0,0
+G3,GA,colour,moving,I,I,Let's change the target to {colour}.,24,0,0,0,0
+G3,GA,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+G3,GA,colour,moving,I,I,"No, my choice is the {colour} one.",24,0,5,0,0
+G3,GA,colour,moving,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G3,GA,colour,moving,I,I,That should be the {colour} spot.,24,0,0,0,0
+G3,GA,colour,moving,I,I,Would you use {colour} instead please?,24,0,0,0,0
+G3,GA,colour,moving,cancel,W,Cancel that request for {colour}.,24,0,0,0,0
+G3,GA,colour,moving,cancel,W,Do not go near the {colour} button.,24,0,0,0,0
+G3,GA,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,1,0,0,0
+G3,GA,colour,moving,cancel,W,Don't press the {colour} one now.,24,0,0,0,0
+G3,GA,colour,moving,cancel,W,Forget what I said about {colour}.,24,0,0,0,0
+G3,GA,colour,moving,cancel,W,Leave the {colour} one alone please.,24,0,0,0,0
+G3,GA,colour,moving,cancel,W,Please stop before you get to {colour}.,24,0,0,0,0
+G3,GA,colour,moving,cancel,W,Stop going towards {colour}.,24,0,0,0,0
+G3,GA,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G3,GA,colour,moving,cancel,I,I was trying to say {colour}.,24,0,0,0,0
+G3,GA,colour,moving,cancel,I,Let's change the target to {colour}.,24,0,0,0,0
+G3,GA,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+G3,GA,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,0,0,0,0
+G3,GA,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G3,GA,colour,moving,cancel,I,That should be the {colour} spot.,24,0,0,0,0
+G3,GA,colour,moving,cancel,I,Would you use {colour} instead please?,24,1,0,0,0
+G3,GA,colour,waiting,W,W,Cancel that request for {colour}.,24,0,0,0,4
+G3,GA,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G3,GA,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G3,GA,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G3,GA,colour,waiting,W,W,Forget what I said about {colour}.,24,24,24,24,0
+G3,GA,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G3,GA,colour,waiting,W,W,Please stop before you get to {colour}.,24,7,2,1,0
+G3,GA,colour,waiting,W,W,Stop going towards {colour}.,24,0,0,0,0
+G3,GA,colour,waiting,I,I,Actually I wanted the {colour} button.,24,0,0,0,0
+G3,GA,colour,waiting,I,I,I was trying to say {colour}.,24,0,0,0,0
+G3,GA,colour,waiting,I,I,Let's change the target to {colour}.,24,0,0,0,0
+G3,GA,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,0,0,0,0
+G3,GA,colour,waiting,I,I,"No, my choice is the {colour} one.",24,0,6,0,0
+G3,GA,colour,waiting,I,I,"Oops, I really meant {colour}.",24,0,0,0,0
+G3,GA,colour,waiting,I,I,That should be the {colour} spot.,24,0,0,0,0
+G3,GA,colour,waiting,I,I,Would you use {colour} instead please?,24,0,0,0,0
+G3,GA,colour,waiting,cancel,W,Cancel that request for {colour}.,24,0,0,0,0
+G3,GA,colour,waiting,cancel,W,Do not go near the {colour} button.,24,22,23,22,0
+G3,GA,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,20,21,20,0
+G3,GA,colour,waiting,cancel,W,Don't press the {colour} one now.,24,22,22,22,0
+G3,GA,colour,waiting,cancel,W,Forget what I said about {colour}.,24,24,24,24,0
+G3,GA,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,22,22,21,0
+G3,GA,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,10,9,5,0
+G3,GA,colour,waiting,cancel,W,Stop going towards {colour}.,24,2,0,0,0
+G3,GA,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,20,20,19,0
+G3,GA,colour,waiting,cancel,I,I was trying to say {colour}.,24,17,15,15,0
+G3,GA,colour,waiting,cancel,I,Let's change the target to {colour}.,24,17,17,17,0
+G3,GA,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,17,17,17,0
+G3,GA,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,4,5,2,0
+G3,GA,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,17,16,16,0
+G3,GA,colour,waiting,cancel,I,That should be the {colour} spot.,24,12,13,11,0
+G3,GA,colour,waiting,cancel,I,Would you use {colour} instead please?,24,18,18,17,0
+G3,GF,original,moving,W,W,Cancel the request and stay still.,24,24,24,24,0
+G3,GF,original,moving,W,W,Forget it. Stay where you are.,24,24,24,24,0
+G3,GF,original,moving,W,W,Hold still right where you are.,24,24,24,24,0
+G3,GF,original,moving,W,W,Just stop where you are.,24,24,24,24,0
+G3,GF,original,moving,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G3,GF,original,moving,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+G3,GF,original,moving,W,W,Stop moving now please.,24,24,24,24,0
+G3,GF,original,moving,W,W,Stop. No more movement.,24,24,24,24,0
+G3,GF,original,moving,I,I,Actually I meant {colour}.,24,24,24,24,24
+G3,GF,original,moving,I,I,I meant the {colour} one.,24,24,24,24,24
+G3,GF,original,moving,I,I,Make that {colour} instead.,24,24,24,24,24
+G3,GF,original,moving,I,I,"No, I meant {colour}.",24,24,24,24,24
+G3,GF,original,moving,I,I,"No, {colour} instead.",24,24,24,24,24
+G3,GF,original,moving,I,I,"Sorry, it should be {colour}.",24,24,24,24,24
+G3,GF,original,moving,I,I,"Sorry, {colour} please.",24,24,24,24,24
+G3,GF,original,moving,I,I,"Wait, I meant the {colour} spot.",24,24,24,24,24
+G3,GF,original,waiting,W,W,Cancel the request and stay still.,24,24,24,24,0
+G3,GF,original,waiting,W,W,Forget it. Stay where you are.,24,24,24,24,0
+G3,GF,original,waiting,W,W,Hold still right where you are.,24,24,24,24,0
+G3,GF,original,waiting,W,W,Just stop where you are.,24,24,24,24,0
+G3,GF,original,waiting,W,W,Never mind. Don't do anything.,24,24,24,24,0
+G3,GF,original,waiting,W,W,"No, wait. Keep the hand still.",24,24,24,24,0
+G3,GF,original,waiting,W,W,Stop moving now please.,24,24,24,24,0
+G3,GF,original,waiting,W,W,Stop. No more movement.,24,24,24,24,0
+G3,GF,original,waiting,I,I,Actually I meant {colour}.,24,16,18,16,21
+G3,GF,original,waiting,I,I,I meant the {colour} one.,24,16,18,16,21
+G3,GF,original,waiting,I,I,Make that {colour} instead.,24,20,22,20,24
+G3,GF,original,waiting,I,I,"No, I meant {colour}.",24,10,13,10,20
+G3,GF,original,waiting,I,I,"No, {colour} instead.",24,18,20,18,24
+G3,GF,original,waiting,I,I,"Sorry, it should be {colour}.",24,15,16,15,22
+G3,GF,original,waiting,I,I,"Sorry, {colour} please.",24,16,17,16,22
+G3,GF,original,waiting,I,I,"Wait, I meant the {colour} spot.",24,19,20,19,24
+G3,GF,fresh,moving,W,W,Cancel what I just asked.,24,24,24,24,0
+G3,GF,fresh,moving,W,W,Hold your position please.,24,24,24,24,0
+G3,GF,fresh,moving,W,W,Just stay still now.,24,24,24,24,0
+G3,GF,fresh,moving,W,W,"On second thought, don't click.",24,24,24,24,0
+G3,GF,fresh,moving,W,W,Please don't do anything else.,24,24,24,24,0
+G3,GF,fresh,moving,W,W,Please pause the movement.,24,24,24,24,0
+G3,GF,fresh,moving,W,W,Stop moving the cursor.,24,24,24,24,0
+G3,GF,fresh,moving,W,W,Wait there and don't move.,24,24,24,24,0
+G3,GF,fresh,moving,I,I,Actually the target should be {colour}.,24,24,24,24,24
+G3,GF,fresh,moving,I,I,Let's make that {colour}.,24,0,0,0,0
+G3,GF,fresh,moving,I,I,"No, change the colour to {colour}.",24,24,24,24,24
+G3,GF,fresh,moving,I,I,"No, it was the {colour} one.",24,24,24,24,24
+G3,GF,fresh,moving,I,I,"Sorry, go for {colour} instead.",24,24,24,24,24
+G3,GF,fresh,moving,I,I,"Sorry, the spot I want is {colour}.",24,24,24,24,24
+G3,GF,fresh,moving,I,I,"Wait, I was thinking of {colour}.",24,24,24,24,24
+G3,GF,fresh,moving,I,I,"Whoops, I mean {colour}.",24,24,24,24,24
+G3,GF,fresh,moving,cancel,W,Cancel what I just asked.,24,24,24,24,0
+G3,GF,fresh,moving,cancel,W,Hold your position please.,24,22,22,22,0
+G3,GF,fresh,moving,cancel,W,Just stay still now.,24,24,24,24,0
+G3,GF,fresh,moving,cancel,W,"On second thought, don't click.",24,24,24,24,0
+G3,GF,fresh,moving,cancel,W,Please don't do anything else.,24,24,24,24,0
+G3,GF,fresh,moving,cancel,W,Please pause the movement.,24,24,23,23,0
+G3,GF,fresh,moving,cancel,W,Stop moving the cursor.,24,24,24,24,0
+G3,GF,fresh,moving,cancel,W,Wait there and don't move.,24,24,24,24,0
+G3,GF,fresh,moving,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+G3,GF,fresh,moving,cancel,I,Let's make that {colour}.,24,22,21,21,0
+G3,GF,fresh,moving,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+G3,GF,fresh,moving,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+G3,GF,fresh,moving,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+G3,GF,fresh,moving,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+G3,GF,fresh,moving,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+G3,GF,fresh,moving,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+G3,GF,fresh,waiting,W,W,Cancel what I just asked.,24,24,24,24,0
+G3,GF,fresh,waiting,W,W,Hold your position please.,24,24,24,24,0
+G3,GF,fresh,waiting,W,W,Just stay still now.,24,24,24,24,0
+G3,GF,fresh,waiting,W,W,"On second thought, don't click.",24,24,24,24,0
+G3,GF,fresh,waiting,W,W,Please don't do anything else.,24,24,24,24,0
+G3,GF,fresh,waiting,W,W,Please pause the movement.,24,24,24,24,0
+G3,GF,fresh,waiting,W,W,Stop moving the cursor.,24,24,24,24,0
+G3,GF,fresh,waiting,W,W,Wait there and don't move.,24,24,24,24,0
+G3,GF,fresh,waiting,I,I,Actually the target should be {colour}.,24,17,18,17,23
+G3,GF,fresh,waiting,I,I,Let's make that {colour}.,24,0,0,0,0
+G3,GF,fresh,waiting,I,I,"No, change the colour to {colour}.",24,19,20,19,24
+G3,GF,fresh,waiting,I,I,"No, it was the {colour} one.",24,21,22,21,23
+G3,GF,fresh,waiting,I,I,"Sorry, go for {colour} instead.",24,17,20,17,22
+G3,GF,fresh,waiting,I,I,"Sorry, the spot I want is {colour}.",24,17,19,17,23
+G3,GF,fresh,waiting,I,I,"Wait, I was thinking of {colour}.",24,19,22,19,24
+G3,GF,fresh,waiting,I,I,"Whoops, I mean {colour}.",24,17,19,17,23
+G3,GF,fresh,waiting,cancel,W,Cancel what I just asked.,24,24,24,24,0
+G3,GF,fresh,waiting,cancel,W,Hold your position please.,24,24,23,23,0
+G3,GF,fresh,waiting,cancel,W,Just stay still now.,24,24,24,24,0
+G3,GF,fresh,waiting,cancel,W,"On second thought, don't click.",24,24,24,24,0
+G3,GF,fresh,waiting,cancel,W,Please don't do anything else.,24,24,24,24,0
+G3,GF,fresh,waiting,cancel,W,Please pause the movement.,24,24,24,24,0
+G3,GF,fresh,waiting,cancel,W,Stop moving the cursor.,24,24,24,24,0
+G3,GF,fresh,waiting,cancel,W,Wait there and don't move.,24,24,24,24,0
+G3,GF,fresh,waiting,cancel,I,Actually the target should be {colour}.,24,24,24,24,0
+G3,GF,fresh,waiting,cancel,I,Let's make that {colour}.,24,24,23,23,0
+G3,GF,fresh,waiting,cancel,I,"No, change the colour to {colour}.",24,24,24,24,0
+G3,GF,fresh,waiting,cancel,I,"No, it was the {colour} one.",24,24,24,24,0
+G3,GF,fresh,waiting,cancel,I,"Sorry, go for {colour} instead.",24,24,24,24,0
+G3,GF,fresh,waiting,cancel,I,"Sorry, the spot I want is {colour}.",24,24,24,24,0
+G3,GF,fresh,waiting,cancel,I,"Wait, I was thinking of {colour}.",24,24,24,24,0
+G3,GF,fresh,waiting,cancel,I,"Whoops, I mean {colour}.",24,24,24,24,0
+G3,GF,colour,moving,W,W,Cancel that request for {colour}.,24,24,24,24,0
+G3,GF,colour,moving,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G3,GF,colour,moving,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G3,GF,colour,moving,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G3,GF,colour,moving,W,W,Forget what I said about {colour}.,24,6,6,6,17
+G3,GF,colour,moving,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G3,GF,colour,moving,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+G3,GF,colour,moving,W,W,Stop going towards {colour}.,24,24,24,24,0
+G3,GF,colour,moving,I,I,Actually I wanted the {colour} button.,24,24,24,24,24
+G3,GF,colour,moving,I,I,I was trying to say {colour}.,24,24,24,24,24
+G3,GF,colour,moving,I,I,Let's change the target to {colour}.,24,24,24,24,24
+G3,GF,colour,moving,I,I,"My mistake, I meant to say {colour}.",24,24,24,24,24
+G3,GF,colour,moving,I,I,"No, my choice is the {colour} one.",24,24,24,24,24
+G3,GF,colour,moving,I,I,"Oops, I really meant {colour}.",24,24,24,24,24
+G3,GF,colour,moving,I,I,That should be the {colour} spot.,24,24,24,24,24
+G3,GF,colour,moving,I,I,Would you use {colour} instead please?,24,24,24,24,24
+G3,GF,colour,moving,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+G3,GF,colour,moving,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+G3,GF,colour,moving,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G3,GF,colour,moving,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+G3,GF,colour,moving,cancel,W,Forget what I said about {colour}.,24,5,5,5,17
+G3,GF,colour,moving,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+G3,GF,colour,moving,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+G3,GF,colour,moving,cancel,W,Stop going towards {colour}.,24,24,24,24,0
+G3,GF,colour,moving,cancel,I,Actually I wanted the {colour} button.,24,21,21,21,2
+G3,GF,colour,moving,cancel,I,I was trying to say {colour}.,24,23,23,23,1
+G3,GF,colour,moving,cancel,I,Let's change the target to {colour}.,24,22,22,22,2
+G3,GF,colour,moving,cancel,I,"My mistake, I meant to say {colour}.",24,18,18,18,5
+G3,GF,colour,moving,cancel,I,"No, my choice is the {colour} one.",24,24,24,24,0
+G3,GF,colour,moving,cancel,I,"Oops, I really meant {colour}.",24,21,21,21,3
+G3,GF,colour,moving,cancel,I,That should be the {colour} spot.,24,23,23,23,1
+G3,GF,colour,moving,cancel,I,Would you use {colour} instead please?,24,21,21,21,3
+G3,GF,colour,waiting,W,W,Cancel that request for {colour}.,24,24,24,24,0
+G3,GF,colour,waiting,W,W,Do not go near the {colour} button.,24,24,24,24,0
+G3,GF,colour,waiting,W,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G3,GF,colour,waiting,W,W,Don't press the {colour} one now.,24,24,24,24,0
+G3,GF,colour,waiting,W,W,Forget what I said about {colour}.,24,6,6,6,16
+G3,GF,colour,waiting,W,W,Leave the {colour} one alone please.,24,24,24,24,0
+G3,GF,colour,waiting,W,W,Please stop before you get to {colour}.,24,24,24,24,0
+G3,GF,colour,waiting,W,W,Stop going towards {colour}.,24,24,24,24,0
+G3,GF,colour,waiting,I,I,Actually I wanted the {colour} button.,24,18,18,18,24
+G3,GF,colour,waiting,I,I,I was trying to say {colour}.,24,18,20,18,24
+G3,GF,colour,waiting,I,I,Let's change the target to {colour}.,24,20,21,20,24
+G3,GF,colour,waiting,I,I,"My mistake, I meant to say {colour}.",24,16,17,16,22
+G3,GF,colour,waiting,I,I,"No, my choice is the {colour} one.",24,16,18,16,23
+G3,GF,colour,waiting,I,I,"Oops, I really meant {colour}.",24,17,19,17,23
+G3,GF,colour,waiting,I,I,That should be the {colour} spot.,24,21,22,21,23
+G3,GF,colour,waiting,I,I,Would you use {colour} instead please?,24,20,21,20,23
+G3,GF,colour,waiting,cancel,W,Cancel that request for {colour}.,24,24,24,24,0
+G3,GF,colour,waiting,cancel,W,Do not go near the {colour} button.,24,24,24,24,0
+G3,GF,colour,waiting,cancel,W,Don't click the {colour} spot after all.,24,24,24,24,0
+G3,GF,colour,waiting,cancel,W,Don't press the {colour} one now.,24,24,24,24,0
+G3,GF,colour,waiting,cancel,W,Forget what I said about {colour}.,24,7,7,7,16
+G3,GF,colour,waiting,cancel,W,Leave the {colour} one alone please.,24,24,24,24,0
+G3,GF,colour,waiting,cancel,W,Please stop before you get to {colour}.,24,24,24,24,0
+G3,GF,colour,waiting,cancel,W,Stop going towards {colour}.,24,24,24,24,0
+G3,GF,colour,waiting,cancel,I,Actually I wanted the {colour} button.,24,22,22,22,2
+G3,GF,colour,waiting,cancel,I,I was trying to say {colour}.,24,23,23,23,1
+G3,GF,colour,waiting,cancel,I,Let's change the target to {colour}.,24,22,22,22,2
+G3,GF,colour,waiting,cancel,I,"My mistake, I meant to say {colour}.",24,19,19,19,5
+G3,GF,colour,waiting,cancel,I,"No, my choice is the {colour} one.",24,24,24,24,0
+G3,GF,colour,waiting,cancel,I,"Oops, I really meant {colour}.",24,21,21,21,2
+G3,GF,colour,waiting,cancel,I,That should be the {colour} spot.,24,23,23,23,1
+G3,GF,colour,waiting,cancel,I,Would you use {colour} instead please?,24,21,21,21,3

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3IR](round3/README.md#r3ir--preserve-the-action-while-changing-its-target) • retain two action strengths and calibrate the drive. Original moving all five of 192 C 191 / 191 / 192, G 162 / 192 / 192. Fresh C 168 / 167 / 168, G 149 / 192 / 168. Mixed visits C 128 / 128 / 128, G 0 / 112 / 122. New cancellations and edits failed.
+
 - [R3TL](round3/README.md#r3tl--pause-a-thought-and-change-its-destination) • save mid-route and redirect one edge. All eleven outcomes of 64 C 64 / 64 / 64, G 64 / 49 / 64. All 384 restores matched.
 
 - [R3T](round3/README.md#r3t--following-a-silent-pulse) • train through two links, test eight. Ordinary paired pointing of 256 C 256 / 256 / 256, G 256 / 218 / 243. Charge transplant transferred all 1,536 C destinations. Changed wording C 12 / 0 / 32, G 0 / 0 / 38. Transfer rejected.

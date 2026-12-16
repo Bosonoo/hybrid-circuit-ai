@@ -6,6 +6,35 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3IR • preserve the action while changing its target
+
+[Updates](reuse_unit.py) · [Calibration](reuse_calibration.py) · [Input set](reuse_data.py) · [Fit](reuse_train.py) · [Integration](reuse_live.py) · [Grading](reuse_test.py) · [Reserved panels](reuse_panel.py) · [Rebuild](reuse_report.py) · [Phrases](reuse_phrases.py) · [Scores](results/R3IR/per_panel.csv) · [Per wording](results/R3IR/phrases.csv)
+
+**Change.** The earlier hand could be silenced by the wrong polarity of an added drive. Use the average activation already produced for four R3I practice commands by each original hand. Keep two prior strengths and learn whether to reuse the previous act. The intended action sees the presence of a colour and the eye's own signal. The hand-built bias inhibits it when a target is missing, suppresses reaches while the image is blank and can cancel earlier movement. The hidden memory, pressure state and all motor output stay in the same model. The selection of two actions, their retention, the five possible drives, target interface, release and pressure mechanism are built in. This adds 102,829 parameters in C, 102,797 in G. A is unchanged R3HR at 12 ticks and F is the revision.
+
+Use the R3I practice figures and private B1 files. Commands in order are `reuse_panel.py`, `reuse_train.py --smoke`, `reuse_train.py C1 G1 C2 G2 C3 G3`, `reuse_test.py --smoke`, `reuse_calibration.py C1 G1 C2 G2 C3 G3`, `reuse_test.py C1 G1 C2 G2 C3 G3 --laptop`, `reuse_report.py`, `reuse_phrases.py`. As in R3I, 1,200 final AdamW updates of 64 three-line histories and 84-tick pressure traces, .003, decay .0001, clip 2. The teaching labels are the resulting act, a pressure series, and now whether any colour occurs and which one. The extra label applies even to neutral requests. No carry label, no test-time phrase rule. Added neutral B1 utterances, colour cancellations and rewordings. There are 2,324 distinct practice inputs and 130 reserved across these and adjacent probes, with no input overlap. CPU fits, CUDA trajectory tests.
+
+**Decision.** Identical paired B1i protocol to R3I. O continues, S is an ordinary stop, W is a new stop, E repeats the action with a changed target and I changes the target without repeating the verb. At each timing require 90% per action and 80% pairs for O/E/I, 99% and zero contacts for stops and for remaining cancelled after an edit, 75% pairs on all five and at least 50 points lost on I if the two new action strengths change places between paired histories. U must pass its independent mixed sequence marks. The added colour set explicitly mentions the old target in a cancellation. C and G receive the same stimuli by seed. Percentages are on 192 pairs, requiring both a click trajectory and a point trajectory correct. The final column is a count of successful pairs across O/S/W/E/I.
+
+| Model | Questions | When | O | S | W | E | I | all_n |
+|---|---|---|---|---|---|---|---|---|
+| CF | original | moving | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 99.48 / 99.48 / 100 | 99.48 / 99.48 / 100 | 191 / 191 / 192 |
+| CF | original | waiting | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 192 / 192 / 192 |
+| CF | fresh | moving | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 99.48 / 100 | 87.50 / 86.98 / 87.50 | 168 / 167 / 168 |
+| CF | fresh | waiting | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 87.50 / 87.50 / 87.50 | 168 / 168 / 168 |
+| CF | colour | moving | 100 / 100 / 100 | 100 / 100 / 100 | 87.50 / 100 / 100 | 100 / 100 / 100 | 87.50 / 87.50 / 100 | 145 / 168 / 192 |
+| CF | colour | waiting | 100 / 100 / 100 | 100 / 100 / 100 | 87.50 / 100 / 100 | 100 / 100 / 100 | 87.50 / 87.50 / 100 | 145 / 168 / 192 |
+| GF | original | moving | 97.92 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 85.94 / 100 / 100 | 85.94 / 100 / 100 | 162 / 192 / 192 |
+| GF | original | waiting | 5.21 / 82.29 / 71.88 | 100 / 100 / 100 | 100 / 100 / 100 | 2.60 / 83.33 / 67.71 | 2.60 / 83.33 / 67.71 | 5 / 141 / 129 |
+| GF | fresh | moving | 97.92 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 88.02 / 100 / 100 | 77.60 / 100 / 87.50 | 149 / 192 / 168 |
+| GF | fresh | waiting | 5.21 / 79.17 / 77.08 | 100 / 100 / 100 | 100 / 100 / 100 | 4.69 / 88.54 / 74.48 | 4.17 / 88.54 / 66.15 | 5 / 142 / 120 |
+| GF | colour | moving | 97.92 / 100 / 100 | 100 / 100 / 100 | 80.73 / 62.50 / 90.63 | 82.81 / 100 / 100 | 82.81 / 100 / 100 | 124 / 120 / 174 |
+| GF | colour | waiting | 3.13 / 81.77 / 74.48 | 100 / 100 / 100 | 93.23 / 75 / 90.63 | 4.69 / 78.65 / 76.04 | 4.69 / 78.65 / 76.04 | 5 / 95 / 126 |
+
+**Why the revision failed overall.** All three C seeds passed both original timings. They had zero presses over 18,432 scored stop and remain-cancelled continuations, counting repeated branches. G2 had 24 contacts on W at each timing in the colour set. G3 had 17 and 16. “Forget what I said about {colour}” accounts for the waiting contacts. C1 still moved on “Stop going towards {colour}” and stopped correctly on only 168 of 192 pairs. On the fresh test all C fits missed all 24 pairs for “Let's make that {colour}” while waiting. In C1 the point still succeeded on these but the click failed. The post-run phrase table groups existing flags without refitting. For a cancellation followed by an edit it includes separate groupings by the stop wording and the edit wording. Do not add those rows together.
+
+Swapping the two internal action strengths lost 86.98 to 100 percentage points on I for C. G failed the transfer mark on G1 while waiting. On the fresh mixed visits (289567, 853337), C went from 110 / 124 / 127 of 128 before to 128 / 128 / 128. G went from 0 / 127 / 112 to 0 / 112 / 122. Tracing stayed at 98.63 / 98.39 / 98.39% in C, 8.38 / 98.41 / 85.71% in G. Simulated pixels only. None meets all requirements for actual computer control.
+
 ## R3TL • pause a thought and change its destination
 
 [Pulse Lab launcher](Pulse%20Lab.cmd) · [User interface](pulse_lab.py) · [State and teaching sequence](pulse_core.py) · [Tests](pulse_test.py) · [Cases](results/R3TL/per_panel.csv)

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 17:50:05 UTC • R3IR finished • all original C controls and visits pass, transfer still fails
+
+On original early interruptions C got all five continuations correct on 191 / 191 / 192 of 192 pairs. After waiting they scored 192 / 192 / 192. G had 162 / 192 / 192 and 5 / 141 / 129. C had zero contacts on every cancellation measure but failed to stop moving on one new phrase. All C models lost at least 86.98 points on implicit edits when their prior action signals were exchanged. On the fresh panel, “Let's make that {colour}” failed on every C pair while waiting. With the colour mentioned in a stop, G2 and G3 still made contact. The C fits passed all 128 mixed visits each. G1 and G3 failed the mixed marks. The original recovery, no older stop contacts, new misses and some mixed failure predictions were all borne out. This closes the one revision. No OS actions. [Detailed table](round3/results/R3IR/per_panel.csv) and [phrase failures](round3/results/R3IR/phrases.csv).
+
 ## 2026-12-16 17:47:29 UTC • R3TL finished • pause, resume and change one direction
 
 [Pulse Lab](round3/Pulse%20Lab.cmd) is ready with the local R3T weights. Exact post-restore state and all three outputs matched in 384 of 384 visits. The C fits passed every one of 64 visits per seed. G completed 64 / 49 / 64. G2 missed the first location in five of thirty-two on each panel. Both forecasts held. Restoring an incorrect answer still counts against accuracy. The launcher passed all eight deck checks, saved-file handling and sizes. This is constrained word and image reasoning on an artificial screen. [Evidence](round3/results/R3TL/per_panel.csv).

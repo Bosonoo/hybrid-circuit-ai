@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 18:28:42 UTC • R3Y before testing • verify the new input delivery
+
+The six stages have finished locally. The test delivers each message only after the preceding answer newline and feeds the circuit's own answer back. On five short practice-only streams it agreed on every reply, limit and selected context against the original R3FR T replay of the exact same stimuli. Checked both with and without the new sensory stage and a double-newline boundary. The topic is 24 values added to the one state and clears with that boundary. The paired test holds everything up to the first follow-up fixed except the role named on line 3. It then changes that role's name, so line 8 also differs. Exchange just the 24 values immediately before line 7 in the intervention. Score both seeds of cases, three training seeds, three name challenges and six other panels. Previously unscored follow-ups and an extra six-line wording set fixed in topic_cases.py. No free-answer results read yet.
+
 ## 2026-12-16 18:26:09 UTC • R3XR before fitting • add an input-distinct test
 
 The untrained receptor check found a shortcut. Including operand count and the integer multiset of recognized words in each region, 29 of 38 development forms and 27 of 38 third-set forms reproduce a practice cue. Keep both as registered. Add a fourth, harder set on the same worlds and thresholds with zero of 38 such collisions. It recombines seen words and is not a test of unseen meanings. Predict failure on at least one of its panels for both families. No lesson or parameter changed. One practice-only update per learner checked finite gradients and parity. New C and G counts 20,269 / 20,245. All four variants and raw trial generators are frozen now.

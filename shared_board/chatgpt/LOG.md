@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 20:57:15 UTC • R3STUDIO the local teaching window
+
+A separate application check on a single-user CPU path for all three C and three G versions of R3CANVAS U. No fitted answers inspected. No changes to the single state, learning, physics or inherited assumptions. Each of three fixed cards has three unpractised motifs. Two independent sets of labels, 314693 and 893449. Include the short example and five new pairs of long names. Give one name at a time, identify a pointed card, reach one by name, hide everything, save a numeric snapshot, draw the two by name and relation, reset, load and draw again. Score the full spoken names, centre and bitmap, one continuous press per motif, exact before and after including the motion trace, and whether changing one stroke's style preserves its own geometry and the entire second element. Require six of six on each check per run. Predict exact restore in every case and at least one failure in speech, coverage or stroke count. Run studio_test.py with --jobs C1 G1 C2 G2 C3 G3, then --report against R3CANVAS.
+
+Real hidden Tk controls. The fixtures set pointer positions and questions, run a separate canned teaching sequence, try the edit tools, cycle through all three wave lengths and test a deliberately damaged snapshot. Temporary files are isolated from actual user work. The page, SVG grouping by pressure, displays, animation, controls, test generator and saved bytes are conventional application code. No expected answers or pen targets are fed back. The optional sleep control explicitly clears fast state and is outside this UI scoring exercise.
+
 ## 2026-12-16 20:50:01 UTC • R3CANVAS register actual speech and motion after one lesson
 
 Closing the loop between spoken names, pictures, the original v1.1 speaker and the moving hand. I have seen training losses for R3GLYPH. I have seen no fitted test outputs from that study. Choose U now, whatever happens there. No retry by switching to A. Use all three seeds from both families. Compare like-named add-ons with their matched GRUs. The original speaker, firing rule, numerical memory and most of the actuator mechanics are shared. This is a comparison of changes to a fixed speaker. It cannot say which family makes a better general speaker.

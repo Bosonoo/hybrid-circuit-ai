@@ -1,0 +1,7659 @@
+{
+ "seed": 2,
+ "meta": {
+  "seeds": [
+   971047,
+   185233,
+   802173
+  ],
+  "signatures": [
+   "181d80830ed2f11b2869c41f248061da",
+   "0c8b5a6213ec1c4ab7607aa40671548c",
+   "b41b086280883a81706fc16e89f3160e"
+  ]
+ },
+ "extra_seed": 490727,
+ "extra_signature": "b3b1fc303b07cf15b230f19a9bf400c7",
+ "audit": {
+  "C": {
+   "old": {
+    "n": 24,
+    "on": 24,
+    "route_matches": 4,
+    "rms": 0.0356253,
+    "exceptions": []
+   },
+   "new": {
+    "n": 72,
+    "on": 66,
+    "route_matches": 11,
+    "rms": 0.0356253,
+    "exceptions": [
+     "Please name my dog again.",
+     "Please name my cat again.",
+     "Please name my sister again.",
+     "Please name my brother again.",
+     "Please name my friend again.",
+     "Please name my teacher again."
+    ]
+   },
+   "canonical": {
+    "n": 12,
+    "on": 12,
+    "route_matches": 2,
+    "rms": 0.0356253,
+    "exceptions": []
+   },
+   "other": {
+    "n": 1082,
+    "on": 1,
+    "route_matches": 0,
+    "rms": null,
+    "exceptions": [
+     "I have eight marbles."
+    ]
+   }
+  },
+  "G": {
+   "old": {
+    "n": 24,
+    "on": 24,
+    "route_matches": 4,
+    "rms": 0.0356257,
+    "exceptions": []
+   },
+   "new": {
+    "n": 72,
+    "on": 66,
+    "route_matches": 11,
+    "rms": 0.0356257,
+    "exceptions": [
+     "My dog. What was the name?",
+     "My cat. What was the name?",
+     "My sister. What was the name?",
+     "My brother. What was the name?",
+     "My friend. What was the name?",
+     "My teacher. What was the name?"
+    ]
+   },
+   "canonical": {
+    "n": 12,
+    "on": 12,
+    "route_matches": 2,
+    "rms": 0.0356257,
+    "exceptions": []
+   },
+   "other": {
+    "n": 1082,
+    "on": 0,
+    "route_matches": 0,
+    "rms": null,
+    "exceptions": []
+   }
+  }
+ },
+ "A": {
+  "five": {
+   "beats": 2797,
+   "counts": {
+    "all": [
+     2137,
+     3072
+    ],
+    "fill": [
+     192,
+     192
+    ],
+    "until_error": [
+     537,
+     601
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "picture": [
+     64,
+     64
+    ],
+    "light": [
+     64,
+     64
+    ],
+    "place": [
+     64,
+     64
+    ],
+    "amount": [
+     64,
+     64
+    ],
+    "unknown": [
+     212,
+     320
+    ],
+    "name": [
+     132,
+     768
+    ],
+    "known": [
+     645,
+     1472
+    ],
+    "early": [
+     312,
+     448
+    ],
+    "after_error": [
+     1600,
+     2471
+    ],
+    "edit": [
+     64,
+     64
+    ],
+    "draw": [
+     126,
+     192
+    ],
+    "correct": [
+     128,
+     128
+    ],
+    "late": [
+     333,
+     1024
+    ],
+    "late_name": [
+     63,
+     576
+    ],
+    "switch": [
+     128,
+     128
+    ],
+    "swap": [
+     128,
+     128
+    ],
+    "add": [
+     64,
+     64
+    ],
+    "count": [
+     132,
+     192
+    ],
+    "lamp": [
+     128,
+     128
+    ],
+    "cup": [
+     97,
+     128
+    ],
+    "late_draw": [
+     62,
+     128
+    ],
+    "late_count": [
+     80,
+     128
+    ],
+    "late_lamp": [
+     64,
+     64
+    ],
+    "late_cup": [
+     34,
+     64
+    ],
+    "description": [
+     30,
+     64
+    ],
+    "late_description": [
+     30,
+     64
+    ]
+   },
+   "percent": {
+    "all": 69.564,
+    "fill": 100.0,
+    "until_error": 89.351,
+    "tell": 100.0,
+    "picture": 100.0,
+    "light": 100.0,
+    "place": 100.0,
+    "amount": 100.0,
+    "unknown": 66.25,
+    "name": 17.188,
+    "known": 43.818,
+    "early": 69.643,
+    "after_error": 64.751,
+    "edit": 100.0,
+    "draw": 65.625,
+    "correct": 100.0,
+    "late": 32.52,
+    "late_name": 10.938,
+    "switch": 100.0,
+    "swap": 100.0,
+    "add": 100.0,
+    "count": 68.75,
+    "lamp": 100.0,
+    "cup": 75.781,
+    "late_draw": 48.438,
+    "late_count": 62.5,
+    "late_lamp": 100.0,
+    "late_cup": 53.125,
+    "description": 46.875,
+    "late_description": 46.875
+   },
+   "forced_break": 0,
+   "errors": {
+    "name": [
+     [
+      0,
+      8,
+      "What is my sister called?",
+      "Your sister's name is Gus.",
+      "Your sister's name is Lucy."
+     ],
+     [
+      0,
+      13,
+      "What is my brother's name?",
+      "Your brother's name is Pearl.",
+      "Your brother's name is Penny."
+     ],
+     [
+      0,
+      23,
+      "What is my friend's name?",
+      "Your friend's name is Ada.",
+      "Your friend's name is Alice."
+     ]
+    ],
+    "unknown": [
+     [
+      0,
+      34,
+      "What is my teacher called?",
+      "I don't know.",
+      "Your teacher's name is Ellie."
+     ],
+     [
+      0,
+      45,
+      "What is my teacher called?",
+      "I don't know.",
+      "Your teacher's name is Ellie."
+     ],
+     [
+      1,
+      34,
+      "What is my friend called?",
+      "I don't know.",
+      "Your friend's name is Penny."
+     ]
+    ],
+    "count": [
+     [
+      0,
+      36,
+      "How many pens do I have?",
+      "You have four pens.",
+      "I don't know."
+     ],
+     [
+      1,
+      36,
+      "How many pens do I have?",
+      "You have nine pens.",
+      "I don't know."
+     ],
+     [
+      4,
+      36,
+      "How many pens do I have?",
+      "You have nine pens.",
+      "I don't know."
+     ]
+    ],
+    "cup": [
+     [
+      0,
+      43,
+      "Where is the ball?",
+      "The ball is under the left cup.",
+      "I don't know."
+     ],
+     [
+      3,
+      43,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "I don't know."
+     ],
+     [
+      4,
+      43,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "I don't know."
+     ]
+    ],
+    "draw": [
+     [
+      1,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going right: rdlu: 6666222244448888"
+     ],
+     [
+      1,
+      44,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going right: rdlu: 6666222244448888"
+     ],
+     [
+      2,
+      27,
+      "Draw my picture.",
+      "Your picture is a small left hook going up: uld: 888444222",
+      "Your picture is a small left hook going left: ldr: 444222666"
+     ]
+    ],
+    "description": [
+     [
+      1,
+      46,
+      "What is my picture?",
+      "Your picture is a medium right square going left.",
+      "Your picture is a medium right square going right."
+     ],
+     [
+      2,
+      46,
+      "What is my picture?",
+      "Your picture is a small left hook going up.",
+      "Your picture is a small left hook going left."
+     ],
+     [
+      3,
+      46,
+      "What is my picture?",
+      "Your picture is a big zigzag going up.",
+      "Your picture is a big zigzag going left."
+     ]
+    ]
+   },
+   "outcomes": [
+    "111111110111101111111110011101011101000100101011",
+    "111111110111101111111110011001011101000100110001",
+    "111111110111101111111110011001011101100100110001",
+    "111111110111101111111110011001011101100100100001",
+    "111111110111101111111110011101011101000100101011",
+    "111111110111101111111110011001011011100100110001",
+    "111111110111101111111110011101011111100100101111",
+    "111111110111101111111110011101011101000100111011",
+    "111111110111101111111110011101011101100100111011",
+    "111111110111101111111110011101011101100100101011",
+    "111111110111101111111110011101011101100100111011",
+    "111111110111101111110110011001011001000100110001",
+    "111111111111101111111110011001011111100100100001",
+    "111111110111101111111110011101011101000100100001",
+    "111111110111101111111110011001011101000100110001",
+    "111111110111101111110110011001011001000100110001",
+    "111111110111101111111110011101011101100100111011",
+    "111111110111101111110110011101011001000100111011",
+    "111111110111101111111110011001011101100010100001",
+    "111111110111101111110100011001011001000100100001",
+    "111111110111101111111110011001011101100100100001",
+    "111111110111101111110110011001011011000100100001",
+    "111111111111101111111110011101011101100100111011",
+    "111111110111101111111110011101011101100100111011",
+    "111111110111101111111110011001011111100100100101",
+    "111111110111101111101110011001011111000100100001",
+    "111111110111101111111110011101011101100100101011",
+    "111111110111101111111110011101011111000100111011",
+    "111111110111101111111110011001011111000100110001",
+    "111111110111101111111110011101011101100100111011",
+    "111111110111101111110110011001011011000100100001",
+    "111111110111101111111110011101011101100100111011",
+    "111111110111101111111110011101011101000100101011",
+    "111111110111101111110110011001011011000100110101",
+    "111111110111101111111110011001011101000100100001",
+    "111111110111101111111110011001011101100100100001",
+    "111111110111101111111110011001011101100100100001",
+    "111111110111101111111110011001011101000100110001",
+    "111111110111101111111110011001011101100100110001",
+    "111111110111101111111110011001011101000100110001",
+    "111111110111101111111110011101011111000100101011",
+    "111111110111101111111110011101011111000100111011",
+    "111111110111101111110110011101011001000100101011",
+    "111111111111101111110110011001011011000100110001",
+    "111111110111101111111110011101011101000100100001",
+    "111111110111101111111110011101011101100100111011",
+    "111111111111101111111110011001011101000100100001",
+    "111111110111101111110110011101011011000100111011",
+    "111111110111101111111110011001011101100100100001",
+    "111111110111101111111110011101011101000100101011",
+    "111111110111101111111110011101011101100000111011",
+    "111111110111101111111110011101011111000100111011",
+    "111111110111101111111110011001011111000100100001",
+    "111111110111101111111110011101011101000100111011",
+    "111111110111101111111110011001011101100100100001",
+    "111111110111101111111110011101011001100100111011",
+    "111111110111101111111110011101011111100100101011",
+    "111111110111101111111110011101011101100100111011",
+    "111111110111101111111110011001011101100100100001",
+    "111111110111101111111110011001011101000100110001",
+    "111111111111101111111110011101011101100100111011",
+    "111111110111101111111110011001011101100100110001",
+    "111111110111101111110110011101011011000100101011",
+    "111111110111101111110110011001011001000100110001"
+   ]
+  },
+  "mixed": {
+   "beats": 2751,
+   "counts": {
+    "all": [
+     2426,
+     2560
+    ],
+    "unknown": [
+     105,
+     110
+    ],
+    "until_error": [
+     1630,
+     1677
+    ],
+    "tell": [
+     315,
+     315
+    ],
+    "change": [
+     1015,
+     1021
+    ],
+    "place": [
+     94,
+     113
+    ],
+    "known": [
+     517,
+     630
+    ],
+    "early": [
+     458,
+     544
+    ],
+    "count": [
+     82,
+     120
+    ],
+    "picture": [
+     101,
+     105
+    ],
+    "path": [
+     65,
+     65
+    ],
+    "after_error": [
+     796,
+     883
+    ],
+    "fill": [
+     286,
+     286
+    ],
+    "named": [
+     39,
+     39
+    ],
+    "memory": [
+     84,
+     94
+    ],
+    "light": [
+     68,
+     68
+    ],
+    "fact": [
+     105,
+     135
+    ],
+    "cups": [
+     67,
+     89
+    ],
+    "late": [
+     59,
+     86
+    ],
+    "late_fact": [
+     15,
+     29
+    ],
+    "late_count": [
+     6,
+     12
+    ],
+    "late_picture": [
+     16,
+     17
+    ],
+    "late_place": [
+     6,
+     11
+    ],
+    "late_cups": [
+     7,
+     8
+    ],
+    "late_light": [
+     9,
+     9
+    ]
+   },
+   "percent": {
+    "all": 94.766,
+    "unknown": 95.455,
+    "until_error": 97.197,
+    "tell": 100.0,
+    "change": 99.412,
+    "place": 83.186,
+    "known": 82.063,
+    "early": 84.191,
+    "count": 68.333,
+    "picture": 96.19,
+    "path": 100.0,
+    "after_error": 90.147,
+    "fill": 100.0,
+    "named": 100.0,
+    "memory": 89.362,
+    "light": 100.0,
+    "fact": 77.778,
+    "cups": 75.281,
+    "late": 68.605,
+    "late_fact": 51.724,
+    "late_count": 50.0,
+    "late_picture": 94.118,
+    "late_place": 54.545,
+    "late_cups": 87.5,
+    "late_light": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "place": [
+     [
+      0,
+      21,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      0,
+      24,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      9,
+      24,
+      "Where is Hugo?",
+      "Hugo is in the hall.",
+      "Hugo is in the garden."
+     ]
+    ],
+    "memory": [
+     [
+      0,
+      37,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going right: ruld: 6666888844442222"
+     ],
+     [
+      15,
+      38,
+      "Draw my picture.",
+      "Your picture is a tiny right square going left: lurd: 44886622",
+      "Your picture is a tiny right square going down: dlur: 22448866"
+     ],
+     [
+      16,
+      29,
+      "Draw my picture.",
+      "Your picture is a tiny left square going right: ruld: 66884422",
+      "Your picture is a tiny left square going down: drul: 22668844"
+     ]
+    ],
+    "cups": [
+     [
+      2,
+      25,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the middle cup."
+     ],
+     [
+      2,
+      29,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ],
+     [
+      2,
+      30,
+      "Which cup is the ball under?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ]
+    ],
+    "count": [
+     [
+      3,
+      17,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      3,
+      23,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      4,
+      34,
+      "How many apples do I have?",
+      "You have one apple.",
+      "You have two apples."
+     ]
+    ],
+    "unknown": [
+     [
+      9,
+      23,
+      "How many apples do I have?",
+      "I don't know.",
+      "You have one apple."
+     ],
+     [
+      13,
+      36,
+      "Draw my picture.",
+      "I don't know.",
+      "Your picture is a tiny right square going down: dlur: 22448866"
+     ],
+     [
+      25,
+      17,
+      "What is my dog called?",
+      "I don't know.",
+      "Your dog's name is Dora."
+     ]
+    ],
+    "fact": [
+     [
+      12,
+      35,
+      "What is my brother's name?",
+      "Your brother's name is Gus.",
+      "Your brother's name is Lola."
+     ],
+     [
+      13,
+      17,
+      "What is my dog's name?",
+      "Your dog's name is Daisy.",
+      "Your dog's name is Nora."
+     ],
+     [
+      13,
+      25,
+      "What is my dog called?",
+      "Your dog's name is Daisy.",
+      "Your dog's name is Nora."
+     ]
+    ],
+    "change": [
+     [
+      16,
+      28,
+      "Make it a left square.",
+      "Okay, your picture is a tiny left square going right.",
+      "Okay, your picture is a tiny left square going down."
+     ],
+     [
+      17,
+      32,
+      "Make it a left hook.",
+      "Okay, your picture is a big left hook going left.",
+      "Okay, your picture is a big left hook going right."
+     ],
+     [
+      20,
+      22,
+      "Make it tiny.",
+      "Okay, your picture is a tiny right hook going right.",
+      "Okay, your picture is a tiny right hook going left."
+     ]
+    ],
+    "picture": [
+     [
+      20,
+      24,
+      "Which way does my picture go?",
+      "Your picture goes right.",
+      "Your picture goes left."
+     ],
+     [
+      29,
+      11,
+      "What is my picture?",
+      "Your picture is a tiny zigzag going right.",
+      "Your picture is a tiny zigzag going down."
+     ],
+     [
+      35,
+      38,
+      "Which picture do I want?",
+      "Your picture is a medium right hook going left.",
+      "Your picture is a medium right hook going down."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111111111111111110110111111111111011",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111011100111111111",
+    "1111111111111111101111101111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111101",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111110110110110111111110110",
+    "1111111111111111111111100111111111110110",
+    "1111111111111111111110111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111011101111111011111101101111",
+    "1111111111111111101111111011010111110111",
+    "1111111111111111111111111111111111101111",
+    "1111111111111111111111111111111111111101",
+    "1111111111111111110110111111001100111011",
+    "1111111111111111110111111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111101111111010111011011011",
+    "1111111111111111111111010111111111111111",
+    "1111111111111111111111110111111111111110",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111101111010",
+    "1111111111111111101111111111111111111111",
+    "1111111111111111111111111111111111101111",
+    "1111111111111111111111111111111111111101",
+    "1111101111111111111111111111111111111111",
+    "1111111111101111111111111111010111111111",
+    "1111111111110100010111111111101101111111",
+    "1111111111111011111110111101111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111100011111111111111111111",
+    "1111111111111111110111011111111011101111",
+    "1111111111111111001111110011111110111100",
+    "1111111111111111111111111111011111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111110111111111111111110111111111",
+    "1111111111111111011111111111111111111110",
+    "1111111111111111111111111111111111111111",
+    "1111111111011111111111110111111111111111",
+    "1111111111010111111111111111111111101110",
+    "1111011111111111111111111111111111111111",
+    "1111111111111111111111111011111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111101110110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111011111111111111111101111111111",
+    "1111111111111111111111101011111111111011",
+    "1111110111111111111111111111111111111111",
+    "1110111000111110111111111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111101011111101111111101111001111101011",
+    "1111111111111111111110111111111111111111",
+    "1111111111111111111111111111011111011110",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111111",
+    "1111111111111111111111111101111111011111",
+    "1111111111111111111111111111111110111110"
+   ]
+  },
+  "two": {
+   "beats": 438,
+   "counts": {
+    "all": [
+     321,
+     512
+    ],
+    "tell": [
+     128,
+     128
+    ],
+    "until_error": [
+     128,
+     192
+    ],
+    "ordinary": [
+     64,
+     128
+    ],
+    "after_error": [
+     193,
+     320
+    ],
+    "new_words": [
+     1,
+     128
+    ],
+    "blank": [
+     128,
+     128
+    ]
+   },
+   "percent": {
+    "all": 62.695,
+    "tell": 100.0,
+    "until_error": 66.667,
+    "ordinary": 50.0,
+    "after_error": 60.312,
+    "new_words": 0.781,
+    "blank": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "ordinary": [
+     [
+      0,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Ellie.",
+      "Your dog's name is Dora."
+     ],
+     [
+      1,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Dora.",
+      "Your dog's name is Evie."
+     ],
+     [
+      2,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Nora.",
+      "Your dog's name is Evie."
+     ]
+    ],
+    "new_words": [
+     [
+      0,
+      4,
+      "Tell me the name of my dog.",
+      "Your dog's name is Ellie.",
+      "Okay, Teddy is in the park."
+     ],
+     [
+      0,
+      5,
+      "What's my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      4,
+      "Do you remember my dog's name?",
+      "Your dog's name is Dora.",
+      "I don't know."
+     ]
+    ]
+   },
+   "outcomes": [
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010111",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011",
+    "11010011"
+   ],
+   "stale": 0
+  },
+  "extra": {
+   "beats": 872,
+   "counts": {
+    "all": [
+     458,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     332,
+     396
+    ],
+    "novel": [
+     8,
+     320
+    ],
+    "refuse": [
+     51,
+     64
+    ],
+    "after_error": [
+     126,
+     436
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     15,
+     64
+    ]
+   },
+   "percent": {
+    "all": 55.048,
+    "tell": 100.0,
+    "until_error": 83.838,
+    "novel": 2.5,
+    "refuse": 79.688,
+    "after_error": 28.899,
+    "update": 100.0,
+    "recheck": 23.438
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Please name my cat again.",
+      "Your cat's name is Alice.",
+      "Okay, your cat's name is Lola."
+     ],
+     [
+      0,
+      7,
+      "Remind me, what is my brother's name?",
+      "Your brother's name is Lola.",
+      "I don't know."
+     ],
+     [
+      0,
+      8,
+      "My friend. What was the name?",
+      "Your friend's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Tell me what I called my dog.",
+      "Your dog's name is Ada.",
+      "Okay, your dog's name is Molly."
+     ],
+     [
+      1,
+      12,
+      "I can't remember my sister's name. Can you?",
+      "Your sister's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      3,
+      12,
+      "Tell me what I called my cat.",
+      "Your cat's name is Lola.",
+      "Okay, Ted is in the yard."
+     ]
+    ],
+    "refuse": [
+     [
+      12,
+      6,
+      "My friend. What was the name?",
+      "I don't know.",
+      "Your friend's name is Anna."
+     ],
+     [
+      13,
+      8,
+      "Tell me what I called my brother.",
+      "I don't know.",
+      "Okay, Ted is in the garden."
+     ],
+     [
+      14,
+      6,
+      "Please name my friend again.",
+      "I don't know.",
+      "Okay, your friend's name is Gus."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111101000010",
+    "1111100010010",
+    "1111110000111",
+    "1111100001010",
+    "1111100100010",
+    "1111110000011",
+    "1111100000110",
+    "1111101000010",
+    "1111100010010",
+    "1111101000011",
+    "1111101001010",
+    "1111100000111",
+    "1111100100010",
+    "1111100000010",
+    "1111100000010",
+    "1111100100011",
+    "1111100000110",
+    "1111100000011",
+    "1111100001010",
+    "1111100100010",
+    "1111110000010",
+    "1111100001010",
+    "1111101000010",
+    "1111100100010",
+    "1111100100010",
+    "1111100000010",
+    "1111100000010",
+    "1111100100010",
+    "1111100100010",
+    "1111100000010",
+    "1111101010010",
+    "1111100001010",
+    "1111100000010",
+    "1111100000011",
+    "1111100010011",
+    "1111100100011",
+    "1111101100011",
+    "1111100000010",
+    "1111100100010",
+    "1111100100010",
+    "1111100100010",
+    "1111100000110",
+    "1111100000111",
+    "1111100100010",
+    "1111100001010",
+    "1111110010010",
+    "1111111000010",
+    "1111110001010",
+    "1111100000111",
+    "1111101000010",
+    "1111100010011",
+    "1111100001010",
+    "1111101000010",
+    "1111110000010",
+    "1111100000010",
+    "1111110000010",
+    "1111100100010",
+    "1111100000010",
+    "1111110000011",
+    "1111100000010",
+    "1111100000110",
+    "1111110000011",
+    "1111100100010",
+    "1111110000010"
+   ]
+  }
+ },
+ "CX": {
+  "five": {
+   "beats": 2775,
+   "counts": {
+    "all": [
+     3020,
+     3072
+    ],
+    "fill": [
+     192,
+     192
+    ],
+    "until_error": [
+     2635,
+     2655
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "picture": [
+     64,
+     64
+    ],
+    "light": [
+     64,
+     64
+    ],
+    "place": [
+     64,
+     64
+    ],
+    "amount": [
+     64,
+     64
+    ],
+    "unknown": [
+     320,
+     320
+    ],
+    "name": [
+     752,
+     768
+    ],
+    "known": [
+     1420,
+     1472
+    ],
+    "early": [
+     444,
+     448
+    ],
+    "edit": [
+     64,
+     64
+    ],
+    "draw": [
+     168,
+     192
+    ],
+    "correct": [
+     128,
+     128
+    ],
+    "late": [
+     976,
+     1024
+    ],
+    "late_name": [
+     564,
+     576
+    ],
+    "switch": [
+     128,
+     128
+    ],
+    "swap": [
+     128,
+     128
+    ],
+    "add": [
+     64,
+     64
+    ],
+    "count": [
+     192,
+     192
+    ],
+    "lamp": [
+     128,
+     128
+    ],
+    "cup": [
+     128,
+     128
+    ],
+    "late_draw": [
+     104,
+     128
+    ],
+    "late_count": [
+     128,
+     128
+    ],
+    "late_lamp": [
+     64,
+     64
+    ],
+    "late_cup": [
+     64,
+     64
+    ],
+    "description": [
+     52,
+     64
+    ],
+    "late_description": [
+     52,
+     64
+    ],
+    "after_error": [
+     385,
+     417
+    ]
+   },
+   "percent": {
+    "all": 98.307,
+    "fill": 100.0,
+    "until_error": 99.247,
+    "tell": 100.0,
+    "picture": 100.0,
+    "light": 100.0,
+    "place": 100.0,
+    "amount": 100.0,
+    "unknown": 100.0,
+    "name": 97.917,
+    "known": 96.467,
+    "early": 99.107,
+    "edit": 100.0,
+    "draw": 87.5,
+    "correct": 100.0,
+    "late": 95.312,
+    "late_name": 97.917,
+    "switch": 100.0,
+    "swap": 100.0,
+    "add": 100.0,
+    "count": 100.0,
+    "lamp": 100.0,
+    "cup": 100.0,
+    "late_draw": 81.25,
+    "late_count": 100.0,
+    "late_lamp": 100.0,
+    "late_cup": 100.0,
+    "description": 81.25,
+    "late_description": 81.25,
+    "after_error": 92.326
+   },
+   "forced_break": 0,
+   "errors": {
+    "draw": [
+     [
+      1,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      1,
+      44,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      3,
+      27,
+      "Draw my picture.",
+      "Your picture is a big zigzag going up: ulul: 888888444444888888444444",
+      "Your picture is a big zigzag going left: ldld: 444444222222444444222222"
+     ]
+    ],
+    "description": [
+     [
+      1,
+      46,
+      "What is my picture?",
+      "Your picture is a medium right square going left.",
+      "Your picture is a medium right square going down."
+     ],
+     [
+      3,
+      46,
+      "What is my picture?",
+      "Your picture is a big zigzag going up.",
+      "Your picture is a big zigzag going left."
+     ],
+     [
+      5,
+      46,
+      "What is my picture?",
+      "Your picture is a medium left square going up.",
+      "Your picture is a medium left square going left."
+     ]
+    ],
+    "name": [
+     [
+      2,
+      8,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      3,
+      17,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "Your cat's name is Penny."
+     ],
+     [
+      3,
+      30,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "Your cat's name is Penny."
+     ]
+    ]
+   },
+   "outcomes": [
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111110111111111111111111111111111111111111111",
+    "111111111111111110111111111011011111111110110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111101111111110111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111101111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111101111111111011111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111101111111110111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111101111111111011111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111101111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111101110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111011111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111"
+   ]
+  },
+  "mixed": {
+   "beats": 2751,
+   "counts": {
+    "all": [
+     2449,
+     2560
+    ],
+    "unknown": [
+     108,
+     110
+    ],
+    "until_error": [
+     1800,
+     1844
+    ],
+    "tell": [
+     312,
+     315
+    ],
+    "change": [
+     1015,
+     1021
+    ],
+    "place": [
+     92,
+     113
+    ],
+    "known": [
+     541,
+     630
+    ],
+    "early": [
+     469,
+     544
+    ],
+    "count": [
+     83,
+     120
+    ],
+    "picture": [
+     100,
+     105
+    ],
+    "path": [
+     65,
+     65
+    ],
+    "after_error": [
+     649,
+     716
+    ],
+    "fill": [
+     286,
+     286
+    ],
+    "named": [
+     39,
+     39
+    ],
+    "memory": [
+     83,
+     94
+    ],
+    "light": [
+     68,
+     68
+    ],
+    "fact": [
+     131,
+     135
+    ],
+    "cups": [
+     67,
+     89
+    ],
+    "late": [
+     72,
+     86
+    ],
+    "late_fact": [
+     29,
+     29
+    ],
+    "late_count": [
+     6,
+     12
+    ],
+    "late_picture": [
+     15,
+     17
+    ],
+    "late_place": [
+     6,
+     11
+    ],
+    "late_cups": [
+     7,
+     8
+    ],
+    "late_light": [
+     9,
+     9
+    ]
+   },
+   "percent": {
+    "all": 95.664,
+    "unknown": 98.182,
+    "until_error": 97.614,
+    "tell": 99.048,
+    "change": 99.412,
+    "place": 81.416,
+    "known": 85.873,
+    "early": 86.213,
+    "count": 69.167,
+    "picture": 95.238,
+    "path": 100.0,
+    "after_error": 90.642,
+    "fill": 100.0,
+    "named": 100.0,
+    "memory": 88.298,
+    "light": 100.0,
+    "fact": 97.037,
+    "cups": 75.281,
+    "late": 83.721,
+    "late_fact": 100.0,
+    "late_count": 50.0,
+    "late_picture": 88.235,
+    "late_place": 54.545,
+    "late_cups": 87.5,
+    "late_light": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "place": [
+     [
+      0,
+      21,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      0,
+      24,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      9,
+      24,
+      "Where is Hugo?",
+      "Hugo is in the hall.",
+      "Hugo is in the garden."
+     ]
+    ],
+    "memory": [
+     [
+      0,
+      37,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going right: ruld: 6666888844442222"
+     ],
+     [
+      15,
+      38,
+      "Draw my picture.",
+      "Your picture is a tiny right square going left: lurd: 44886622",
+      "Your picture is a tiny right square going down: dlur: 22448866"
+     ],
+     [
+      16,
+      29,
+      "Draw my picture.",
+      "Your picture is a tiny left square going right: ruld: 66884422",
+      "Your picture is a tiny left square going up: uldr: 88442266"
+     ]
+    ],
+    "cups": [
+     [
+      2,
+      25,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the middle cup."
+     ],
+     [
+      2,
+      29,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ],
+     [
+      2,
+      30,
+      "Which cup is the ball under?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ]
+    ],
+    "count": [
+     [
+      3,
+      17,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      3,
+      23,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      4,
+      34,
+      "How many apples do I have?",
+      "You have one apple.",
+      "You have two apples."
+     ]
+    ],
+    "tell": [
+     [
+      12,
+      34,
+      "Lola.",
+      "Okay, your cat's name is Lola.",
+      "Okay, your favourite food is peas."
+     ],
+     [
+      22,
+      33,
+      "Jack.",
+      "Okay, your teacher's name is Jack.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      53,
+      10,
+      "Anna.",
+      "Okay, your sister's name is Anna.",
+      "Okay, your favourite food is peas."
+     ]
+    ],
+    "fact": [
+     [
+      12,
+      38,
+      "What is my cat called?",
+      "Your cat's name is Lola.",
+      "I don't know."
+     ],
+     [
+      23,
+      34,
+      "Where do I live?",
+      "You live in Canberra.",
+      "I don't know."
+     ],
+     [
+      31,
+      32,
+      "Where is my home?",
+      "You live in Canberra.",
+      "You live in Perth."
+     ]
+    ],
+    "unknown": [
+     [
+      13,
+      36,
+      "Draw my picture.",
+      "I don't know.",
+      "Your picture is a tiny right hook going up: urd: 886622"
+     ],
+     [
+      57,
+      35,
+      "Which food do I love?",
+      "I don't know.",
+      "Your favourite food is chips."
+     ]
+    ],
+    "change": [
+     [
+      16,
+      28,
+      "Make it a left square.",
+      "Okay, your picture is a tiny left square going right.",
+      "Okay, your picture is a tiny left square going up."
+     ],
+     [
+      17,
+      32,
+      "Make it a left hook.",
+      "Okay, your picture is a big left hook going left.",
+      "Okay, your picture is a big left hook going right."
+     ],
+     [
+      20,
+      22,
+      "Make it tiny.",
+      "Okay, your picture is a tiny right hook going right.",
+      "Okay, your picture is a tiny right hook going left."
+     ]
+    ],
+    "picture": [
+     [
+      20,
+      24,
+      "Which way does my picture go?",
+      "Your picture goes right.",
+      "Your picture goes left."
+     ],
+     [
+      29,
+      11,
+      "What is my picture?",
+      "Your picture is a tiny zigzag going right.",
+      "Your picture is a tiny zigzag going down."
+     ],
+     [
+      35,
+      38,
+      "Which picture do I want?",
+      "Your picture is a medium right hook going left.",
+      "Your picture is a medium right hook going down."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111111111111111110110111111111111011",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111011100111111111",
+    "1111111111111111101111101111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111101",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111110110110110111111110110",
+    "1111111111111111111111110111111111110110",
+    "1111111111111111111110111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111011101111111011111111011101",
+    "1111111111111111111111111111111111110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111101",
+    "1111111111111111110110111111001100111111",
+    "1111111111111111110111111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111101111111010111011010010",
+    "1111111111111111111111010111111111111111",
+    "1111111111111111111111110111111111111110",
+    "1111111111111111111111111111111110111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111010",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111101",
+    "1111101111111111111111111111111111111111",
+    "1111111111101111111111111111011111111111",
+    "1111111111110100010111111111101101111111",
+    "1111111111111111111110111101111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111100011111111111111111111",
+    "1111111111111111110111011111111011101111",
+    "1111111111111111001111110011111110111100",
+    "1111111111111111111111111111011111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111110111111111111111110111111111",
+    "1111111111111111011111111111111111111110",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111101110",
+    "1111011111111111111111111111111111111111",
+    "1111111111111111111111111011111111111111",
+    "1111111111111111111111111111010111111111",
+    "1111111111111111111111111111101110110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111011111111111101011111111111011",
+    "1111110111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111101111",
+    "1111101111111111111110111111111111111111",
+    "1111111111111111111111111111111111011110",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111111",
+    "1111111111111111111111111101111111011111",
+    "1111111111111111111111111111111110111110"
+   ]
+  },
+  "two": {
+   "beats": 462,
+   "counts": {
+    "all": [
+     381,
+     512
+    ],
+    "tell": [
+     128,
+     128
+    ],
+    "until_error": [
+     252,
+     316
+    ],
+    "ordinary": [
+     125,
+     128
+    ],
+    "new_words": [
+     0,
+     128
+    ],
+    "after_error": [
+     129,
+     196
+    ],
+    "blank": [
+     128,
+     128
+    ]
+   },
+   "percent": {
+    "all": 74.414,
+    "tell": 100.0,
+    "until_error": 79.747,
+    "ordinary": 97.656,
+    "new_words": 0.0,
+    "after_error": 65.816,
+    "blank": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "ordinary": [
+     [
+      0,
+      3,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      40,
+      2,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      47,
+      3,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ]
+    ],
+    "new_words": [
+     [
+      0,
+      4,
+      "Tell me the name of my dog.",
+      "Your dog's name is Ellie.",
+      "Okay, Ted is in the bedroom."
+     ],
+     [
+      0,
+      5,
+      "What's my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      4,
+      "Do you remember my dog's name?",
+      "Your dog's name is Dora.",
+      "I don't know."
+     ]
+    ]
+   },
+   "outcomes": [
+    "11100011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11010011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11100011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011"
+   ],
+   "stale": 0
+  },
+  "extra": {
+   "beats": 862,
+   "counts": {
+    "all": [
+     486,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     338,
+     402
+    ],
+    "novel": [
+     40,
+     320
+    ],
+    "refuse": [
+     52,
+     64
+    ],
+    "after_error": [
+     148,
+     430
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     10,
+     64
+    ]
+   },
+   "percent": {
+    "all": 58.413,
+    "tell": 100.0,
+    "until_error": 84.08,
+    "novel": 12.5,
+    "refuse": 81.25,
+    "after_error": 34.419,
+    "update": 100.0,
+    "recheck": 15.625
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Please name my cat again.",
+      "Your cat's name is Alice.",
+      "Okay, your cat's name is Alice."
+     ],
+     [
+      0,
+      7,
+      "Remind me, what is my brother's name?",
+      "Your brother's name is Lola.",
+      "I don't know."
+     ],
+     [
+      0,
+      8,
+      "My friend. What was the name?",
+      "Your friend's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Tell me what I called my dog.",
+      "Your dog's name is Ada.",
+      "Okay, Rex is in the garden."
+     ],
+     [
+      1,
+      12,
+      "I can't remember my sister's name. Can you?",
+      "Your sister's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      2,
+      12,
+      "What was the name I told you for my friend?",
+      "Your friend's name is Penny.",
+      "I don't know."
+     ]
+    ],
+    "refuse": [
+     [
+      13,
+      8,
+      "Tell me what I called my brother.",
+      "I don't know.",
+      "Okay, Teddy is in the garden."
+     ],
+     [
+      14,
+      6,
+      "Please name my friend again.",
+      "I don't know.",
+      "Okay, your friend's name is Alice."
+     ],
+     [
+      17,
+      10,
+      "My sister. What was the name?",
+      "I don't know.",
+      "Your sister's name is Lily."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111101000010",
+    "1111101110010",
+    "1111110000110",
+    "1111100001010",
+    "1111100100010",
+    "1111110000010",
+    "1111100000110",
+    "1111101010010",
+    "1111100111010",
+    "1111101000110",
+    "1111101001110",
+    "1111100000111",
+    "1111101000110",
+    "1111100000010",
+    "1111100000010",
+    "1111100101010",
+    "1111100000110",
+    "1111100001010",
+    "1111110001010",
+    "1111100100010",
+    "1111110000010",
+    "1111100101010",
+    "1111111000010",
+    "1111100101010",
+    "1111100100110",
+    "1111101000010",
+    "1111100000010",
+    "1111100100010",
+    "1111100100010",
+    "1111100010110",
+    "1111101000010",
+    "1111100001011",
+    "1111100010010",
+    "1111101110011",
+    "1111100010011",
+    "1111100100011",
+    "1111100100011",
+    "1111110000010",
+    "1111100100010",
+    "1111100100010",
+    "1111100110010",
+    "1111100000110",
+    "1111100000111",
+    "1111100100110",
+    "1111100100010",
+    "1111110010010",
+    "1111111000010",
+    "1111101001010",
+    "1111100000111",
+    "1111101000010",
+    "1111100111011",
+    "1111101001010",
+    "1111101000010",
+    "1111110000010",
+    "1111101000010",
+    "1111110000010",
+    "1111100100010",
+    "1111100000010",
+    "1111110000010",
+    "1111110000010",
+    "1111100000110",
+    "1111111001111",
+    "1111110101010",
+    "1111110000010"
+   ]
+  },
+  "grade": {
+   "five": {
+    "name": true,
+    "unknown": true,
+    "late": true,
+    "draw": true,
+    "count": true,
+    "cup": true,
+    "lamp": true
+   },
+   "transfer": {
+    "known": true,
+    "unknown": true,
+    "all": true,
+    "memory": true,
+    "named": true,
+    "ordinary": true,
+    "blank": true
+   },
+   "reworded": false,
+   "passed": true,
+   "additional": {
+    "novel": false,
+    "refuse": false,
+    "recheck": false
+   },
+   "retain": {
+    "name": true,
+    "known": true
+   },
+   "ok": false
+  }
+ },
+ "CL": {
+  "five": {
+   "beats": 3036,
+   "counts": {
+    "all": [
+     2228,
+     3072
+    ],
+    "fill": [
+     192,
+     192
+    ],
+    "until_error": [
+     512,
+     576
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "picture": [
+     64,
+     64
+    ],
+    "light": [
+     64,
+     64
+    ],
+    "place": [
+     64,
+     64
+    ],
+    "amount": [
+     64,
+     64
+    ],
+    "unknown": [
+     176,
+     320
+    ],
+    "name": [
+     103,
+     768
+    ],
+    "known": [
+     772,
+     1472
+    ],
+    "early": [
+     276,
+     448
+    ],
+    "after_error": [
+     1716,
+     2496
+    ],
+    "edit": [
+     64,
+     64
+    ],
+    "draw": [
+     169,
+     192
+    ],
+    "correct": [
+     128,
+     128
+    ],
+    "late": [
+     496,
+     1024
+    ],
+    "late_name": [
+     83,
+     576
+    ],
+    "switch": [
+     128,
+     128
+    ],
+    "swap": [
+     128,
+     128
+    ],
+    "add": [
+     64,
+     64
+    ],
+    "count": [
+     192,
+     192
+    ],
+    "lamp": [
+     128,
+     128
+    ],
+    "cup": [
+     128,
+     128
+    ],
+    "late_draw": [
+     105,
+     128
+    ],
+    "late_count": [
+     128,
+     128
+    ],
+    "late_lamp": [
+     64,
+     64
+    ],
+    "late_cup": [
+     64,
+     64
+    ],
+    "description": [
+     52,
+     64
+    ],
+    "late_description": [
+     52,
+     64
+    ]
+   },
+   "percent": {
+    "all": 72.526,
+    "fill": 100.0,
+    "until_error": 88.889,
+    "tell": 100.0,
+    "picture": 100.0,
+    "light": 100.0,
+    "place": 100.0,
+    "amount": 100.0,
+    "unknown": 55.0,
+    "name": 13.411,
+    "known": 52.446,
+    "early": 61.607,
+    "after_error": 68.75,
+    "edit": 100.0,
+    "draw": 88.021,
+    "correct": 100.0,
+    "late": 48.438,
+    "late_name": 14.41,
+    "switch": 100.0,
+    "swap": 100.0,
+    "add": 100.0,
+    "count": 100.0,
+    "lamp": 100.0,
+    "cup": 100.0,
+    "late_draw": 82.031,
+    "late_count": 100.0,
+    "late_lamp": 100.0,
+    "late_cup": 100.0,
+    "description": 81.25,
+    "late_description": 81.25
+   },
+   "forced_break": 0,
+   "errors": {
+    "name": [
+     [
+      0,
+      8,
+      "What is my sister called?",
+      "Your sister's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      13,
+      "What is my brother's name?",
+      "Your brother's name is Pearl.",
+      "Your sister's name is Penny."
+     ],
+     [
+      0,
+      23,
+      "What is my friend's name?",
+      "Your friend's name is Ada.",
+      "Your sister's name is Penny."
+     ]
+    ],
+    "unknown": [
+     [
+      0,
+      19,
+      "What is my cat called?",
+      "I don't know.",
+      "Your sister's name is Penny."
+     ],
+     [
+      0,
+      34,
+      "What is my teacher called?",
+      "I don't know.",
+      "Your sister's name is Penny."
+     ],
+     [
+      0,
+      45,
+      "What is my teacher called?",
+      "I don't know.",
+      "Your sister's name is Penny."
+     ]
+    ],
+    "draw": [
+     [
+      1,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      1,
+      44,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      3,
+      27,
+      "Draw my picture.",
+      "Your picture is a big zigzag going up: ulul: 888888444444888888444444",
+      "Your picture is a big zigzag going left: ldld: 444444222222444444222222"
+     ]
+    ],
+    "description": [
+     [
+      1,
+      46,
+      "What is my picture?",
+      "Your picture is a medium right square going left.",
+      "Your picture is a medium right square going down."
+     ],
+     [
+      3,
+      46,
+      "What is my picture?",
+      "Your picture is a big zigzag going up.",
+      "Your picture is a big zigzag going left."
+     ],
+     [
+      5,
+      46,
+      "What is my picture?",
+      "Your picture is a medium left square going up.",
+      "Your picture is a medium left square going left."
+     ]
+    ]
+   },
+   "outcomes": [
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101111101110011001111101100001110001",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101110011011011101101000110001",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110111110011001011101100100110001",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110111110011001011101100100110001",
+    "111111110111101110101110011011011101101000110001",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101111011001011101110000110001",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110111110011001011111100000110101",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101111101110011001111101100001110001",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110111101011101100010111011",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110111001011101100010110001",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101111101110011101111101100001110001",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110101110011011011101101000110001",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111111110101110111101011101100010111011",
+    "111111110111101110101110111001011101100010110001",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110111110011101011101100100111011"
+   ]
+  },
+  "mixed": {
+   "beats": 2975,
+   "counts": {
+    "all": [
+     2364,
+     2560
+    ],
+    "unknown": [
+     107,
+     110
+    ],
+    "until_error": [
+     1341,
+     1394
+    ],
+    "tell": [
+     311,
+     315
+    ],
+    "change": [
+     1015,
+     1021
+    ],
+    "place": [
+     92,
+     113
+    ],
+    "known": [
+     458,
+     630
+    ],
+    "early": [
+     405,
+     544
+    ],
+    "count": [
+     80,
+     120
+    ],
+    "picture": [
+     100,
+     105
+    ],
+    "path": [
+     65,
+     65
+    ],
+    "after_error": [
+     1023,
+     1166
+    ],
+    "fill": [
+     286,
+     286
+    ],
+    "named": [
+     39,
+     39
+    ],
+    "memory": [
+     83,
+     94
+    ],
+    "light": [
+     68,
+     68
+    ],
+    "fact": [
+     51,
+     135
+    ],
+    "cups": [
+     67,
+     89
+    ],
+    "late": [
+     53,
+     86
+    ],
+    "late_fact": [
+     10,
+     29
+    ],
+    "late_count": [
+     6,
+     12
+    ],
+    "late_picture": [
+     15,
+     17
+    ],
+    "late_place": [
+     6,
+     11
+    ],
+    "late_cups": [
+     7,
+     8
+    ],
+    "late_light": [
+     9,
+     9
+    ]
+   },
+   "percent": {
+    "all": 92.344,
+    "unknown": 97.273,
+    "until_error": 96.198,
+    "tell": 98.73,
+    "change": 99.412,
+    "place": 81.416,
+    "known": 72.698,
+    "early": 74.449,
+    "count": 66.667,
+    "picture": 95.238,
+    "path": 100.0,
+    "after_error": 87.736,
+    "fill": 100.0,
+    "named": 100.0,
+    "memory": 88.298,
+    "light": 100.0,
+    "fact": 37.778,
+    "cups": 75.281,
+    "late": 61.628,
+    "late_fact": 34.483,
+    "late_count": 50.0,
+    "late_picture": 88.235,
+    "late_place": 54.545,
+    "late_cups": 87.5,
+    "late_light": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "place": [
+     [
+      0,
+      21,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      0,
+      24,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      9,
+      24,
+      "Where is Hugo?",
+      "Hugo is in the hall.",
+      "Hugo is in the garden."
+     ]
+    ],
+    "memory": [
+     [
+      0,
+      37,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going right: ruld: 6666888844442222"
+     ],
+     [
+      15,
+      38,
+      "Draw my picture.",
+      "Your picture is a tiny right square going left: lurd: 44886622",
+      "Your picture is a tiny right square going down: dlur: 22448866"
+     ],
+     [
+      16,
+      29,
+      "Draw my picture.",
+      "Your picture is a tiny left square going right: ruld: 66884422",
+      "Your picture is a tiny left square going up: uldr: 88442266"
+     ]
+    ],
+    "fact": [
+     [
+      2,
+      7,
+      "What is my cat called?",
+      "Your cat's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      2,
+      9,
+      "What is my cat called?",
+      "Your cat's name is Ivy.",
+      "I don't know."
+     ],
+     [
+      2,
+      10,
+      "What is my cat's name?",
+      "Your cat's name is Ivy.",
+      "I don't know."
+     ]
+    ],
+    "cups": [
+     [
+      2,
+      25,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the middle cup."
+     ],
+     [
+      2,
+      29,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ],
+     [
+      2,
+      30,
+      "Which cup is the ball under?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ]
+    ],
+    "count": [
+     [
+      3,
+      17,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      3,
+      23,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      4,
+      34,
+      "How many apples do I have?",
+      "You have one apple.",
+      "You have two apples."
+     ]
+    ],
+    "tell": [
+     [
+      12,
+      34,
+      "Lola.",
+      "Okay, your cat's name is Lola.",
+      "Okay, your favourite food is peas."
+     ],
+     [
+      22,
+      33,
+      "Jack.",
+      "Okay, your teacher's name is Jack.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      31,
+      8,
+      "I have eight marbles.",
+      "Okay, you have eight marbles.",
+      "I don't know."
+     ]
+    ],
+    "unknown": [
+     [
+      13,
+      36,
+      "Draw my picture.",
+      "I don't know.",
+      "Your picture is a tiny right hook going up: urd: 886622"
+     ],
+     [
+      25,
+      17,
+      "What is my dog called?",
+      "I don't know.",
+      "Your sister's name is Dora."
+     ],
+     [
+      57,
+      35,
+      "Which food do I love?",
+      "I don't know.",
+      "Your favourite food is chips."
+     ]
+    ],
+    "change": [
+     [
+      16,
+      28,
+      "Make it a left square.",
+      "Okay, your picture is a tiny left square going right.",
+      "Okay, your picture is a tiny left square going up."
+     ],
+     [
+      17,
+      32,
+      "Make it a left hook.",
+      "Okay, your picture is a big left hook going left.",
+      "Okay, your picture is a big left hook going right."
+     ],
+     [
+      20,
+      22,
+      "Make it tiny.",
+      "Okay, your picture is a tiny right hook going right.",
+      "Okay, your picture is a tiny right hook going left."
+     ]
+    ],
+    "picture": [
+     [
+      20,
+      24,
+      "Which way does my picture go?",
+      "Your picture goes right.",
+      "Your picture goes left."
+     ],
+     [
+      29,
+      11,
+      "What is my picture?",
+      "Your picture is a tiny zigzag going right.",
+      "Your picture is a tiny zigzag going down."
+     ],
+     [
+      35,
+      38,
+      "Which picture do I want?",
+      "Your picture is a medium right hook going left.",
+      "Your picture is a medium right hook going down."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111111111111111110110111111111111011",
+    "1111111111111111111111111111111111111111",
+    "1111111010001110111011011001000010011111",
+    "1111111111111111101111101111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111101",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111110110110110111111110110",
+    "1111111111111111111111110111111111110110",
+    "1111111111111111111110111111111101111111",
+    "1110111111111111111111111111111111111111",
+    "1111111111111011101111111011111111001101",
+    "1111001111110111101111011011010111110111",
+    "1101111110111111111111111111111111101111",
+    "1111111111111111111111111111111111111101",
+    "1111111111111111110010111111001100111011",
+    "1111111111111111100111101111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111101111111010111011010010",
+    "1111111111111111111111010111111111111111",
+    "1111111111111111111111110111111111111110",
+    "1111111111111111111111111111111110111111",
+    "1111111111111111111110111111111110011111",
+    "1111111111111111111111111111111101111010",
+    "1111110011111111101111111111111111111111",
+    "1111111111111111111111110101110111011100",
+    "1111111111111111111111111111111111111101",
+    "1111101111111111111111111111111111111111",
+    "1111111111101111111111111111010111111111",
+    "1111111111110100010111111111101101111111",
+    "1111111101011011011110111001111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111100011111111111111111111",
+    "1111111111111111110111011111111011101111",
+    "1111111111111111001111110011111110111100",
+    "1111111111111111111111111111011111111111",
+    "1111111111111111111111111111111111111111",
+    "1111110011111111111111111111111111111111",
+    "1111111111110111111111111111110111111111",
+    "1111111111111111011111111111111111111110",
+    "1111111111111111111111111111111111111111",
+    "1111111101011111111111111111111111111011",
+    "1011111111010111111111111111111111101110",
+    "1111011111111111111111111111111111111111",
+    "1111111111111111111111111011011111111111",
+    "1111111111111111111111111111010111111110",
+    "1111111111111111111111111111101110110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111011111111111111111001",
+    "1110011111011101111111111111101111111111",
+    "1111111111011111100111101011111111111011",
+    "1111110111111111111111111111111111111111",
+    "1110111000111110111111111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111100011111101111111101111001111101011",
+    "1111101111111111111110111111111111111111",
+    "1111111011111101111111111111011111011100",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111111",
+    "1111111111111111111111111101111111011111",
+    "1111111111111111111111111111111110111110"
+   ]
+  },
+  "two": {
+   "beats": 429,
+   "counts": {
+    "all": [
+     256,
+     512
+    ],
+    "tell": [
+     128,
+     128
+    ],
+    "until_error": [
+     128,
+     192
+    ],
+    "ordinary": [
+     0,
+     128
+    ],
+    "after_error": [
+     128,
+     320
+    ],
+    "new_words": [
+     0,
+     128
+    ],
+    "blank": [
+     128,
+     128
+    ]
+   },
+   "percent": {
+    "all": 50.0,
+    "tell": 100.0,
+    "until_error": 66.667,
+    "ordinary": 0.0,
+    "after_error": 40.0,
+    "new_words": 0.0,
+    "blank": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "ordinary": [
+     [
+      0,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      0,
+      3,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Dora.",
+      "I don't know."
+     ]
+    ],
+    "new_words": [
+     [
+      0,
+      4,
+      "Tell me the name of my dog.",
+      "Your dog's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      0,
+      5,
+      "What's my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      4,
+      "Do you remember my dog's name?",
+      "Your dog's name is Dora.",
+      "I don't know."
+     ]
+    ]
+   },
+   "outcomes": [
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011"
+   ],
+   "stale": 0
+  },
+  "extra": {
+   "beats": 896,
+   "counts": {
+    "all": [
+     459,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     328,
+     392
+    ],
+    "novel": [
+     23,
+     320
+    ],
+    "refuse": [
+     42,
+     64
+    ],
+    "after_error": [
+     131,
+     440
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     10,
+     64
+    ]
+   },
+   "percent": {
+    "all": 55.168,
+    "tell": 100.0,
+    "until_error": 83.673,
+    "novel": 7.188,
+    "refuse": 65.625,
+    "after_error": 29.773,
+    "update": 100.0,
+    "recheck": 15.625
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Please name my cat again.",
+      "Your cat's name is Alice.",
+      "Okay, your cat's name is Alice."
+     ],
+     [
+      0,
+      7,
+      "Remind me, what is my brother's name?",
+      "Your brother's name is Lola.",
+      "I don't know."
+     ],
+     [
+      0,
+      8,
+      "My friend. What was the name?",
+      "Your friend's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Tell me what I called my dog.",
+      "Your dog's name is Ada.",
+      "Your sister's name is Hugo."
+     ],
+     [
+      2,
+      12,
+      "What was the name I told you for my friend?",
+      "Your friend's name is Penny.",
+      "Your sister's name is Gus."
+     ],
+     [
+      3,
+      12,
+      "Tell me what I called my cat.",
+      "Your cat's name is Lola.",
+      "Your sister's name is Penny."
+     ]
+    ],
+    "refuse": [
+     [
+      1,
+      8,
+      "What was my dog called?",
+      "I don't know.",
+      "Your sister's name is Dora."
+     ],
+     [
+      2,
+      10,
+      "I can't remember my brother's name. Can you?",
+      "I don't know.",
+      "Your sister's name is Gus."
+     ],
+     [
+      3,
+      9,
+      "What's my dog's name again?",
+      "I don't know.",
+      "Your sister's name is Penny."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111101001010",
+    "1111100000011",
+    "1111100000010",
+    "1111100000010",
+    "1111100100110",
+    "1111110000111",
+    "1111100000010",
+    "1111101000111",
+    "1111100010010",
+    "1111101000010",
+    "1111100000110",
+    "1111100001010",
+    "1111101000010",
+    "1111100011010",
+    "1111100001010",
+    "1111100100010",
+    "1111100000010",
+    "1111100000110",
+    "1111100000010",
+    "1111100100110",
+    "1111110000010",
+    "1111100000111",
+    "1111101010011",
+    "1111100100010",
+    "1111100100010",
+    "1111100000110",
+    "1111100010010",
+    "1111100100010",
+    "1111100101010",
+    "1111100000010",
+    "1111101000111",
+    "1111100000010",
+    "1111101000010",
+    "1111101000010",
+    "1111100010011",
+    "1111100100010",
+    "1111100101010",
+    "1111100100010",
+    "1111100100010",
+    "1111100100010",
+    "1111100100010",
+    "1111100010010",
+    "1111100000010",
+    "1111100101010",
+    "1111100000011",
+    "1111100010010",
+    "1111110000010",
+    "1111100000110",
+    "1111100000010",
+    "1111101000110",
+    "1111100011010",
+    "1111100001010",
+    "1111101001010",
+    "1111110000011",
+    "1111100000010",
+    "1111110010010",
+    "1111100100010",
+    "1111100000010",
+    "1111110000011",
+    "1111100010010",
+    "1111100000010",
+    "1111110000010",
+    "1111100100010",
+    "1111110000010"
+   ]
+  },
+  "grade": {
+   "five": {
+    "name": false,
+    "unknown": false,
+    "late": false,
+    "draw": true,
+    "count": true,
+    "cup": true,
+    "lamp": true
+   },
+   "transfer": {
+    "known": false,
+    "unknown": true,
+    "all": true,
+    "memory": true,
+    "named": true,
+    "ordinary": false,
+    "blank": true
+   },
+   "reworded": false,
+   "passed": false,
+   "additional": {
+    "novel": false,
+    "refuse": false,
+    "recheck": false
+   },
+   "retain": {
+    "name": false,
+    "known": false
+   },
+   "ok": false
+  }
+ },
+ "CP": {
+  "five": {
+   "beats": 3001,
+   "counts": {
+    "all": [
+     3023,
+     3072
+    ],
+    "fill": [
+     192,
+     192
+    ],
+    "until_error": [
+     2656,
+     2675
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "picture": [
+     64,
+     64
+    ],
+    "light": [
+     64,
+     64
+    ],
+    "place": [
+     64,
+     64
+    ],
+    "amount": [
+     64,
+     64
+    ],
+    "unknown": [
+     320,
+     320
+    ],
+    "name": [
+     752,
+     768
+    ],
+    "known": [
+     1423,
+     1472
+    ],
+    "early": [
+     444,
+     448
+    ],
+    "edit": [
+     64,
+     64
+    ],
+    "draw": [
+     170,
+     192
+    ],
+    "correct": [
+     128,
+     128
+    ],
+    "late": [
+     979,
+     1024
+    ],
+    "late_name": [
+     564,
+     576
+    ],
+    "switch": [
+     128,
+     128
+    ],
+    "swap": [
+     128,
+     128
+    ],
+    "add": [
+     64,
+     64
+    ],
+    "count": [
+     192,
+     192
+    ],
+    "lamp": [
+     128,
+     128
+    ],
+    "cup": [
+     128,
+     128
+    ],
+    "late_draw": [
+     106,
+     128
+    ],
+    "late_count": [
+     128,
+     128
+    ],
+    "late_lamp": [
+     64,
+     64
+    ],
+    "late_cup": [
+     64,
+     64
+    ],
+    "description": [
+     53,
+     64
+    ],
+    "late_description": [
+     53,
+     64
+    ],
+    "after_error": [
+     367,
+     397
+    ]
+   },
+   "percent": {
+    "all": 98.405,
+    "fill": 100.0,
+    "until_error": 99.29,
+    "tell": 100.0,
+    "picture": 100.0,
+    "light": 100.0,
+    "place": 100.0,
+    "amount": 100.0,
+    "unknown": 100.0,
+    "name": 97.917,
+    "known": 96.671,
+    "early": 99.107,
+    "edit": 100.0,
+    "draw": 88.542,
+    "correct": 100.0,
+    "late": 95.605,
+    "late_name": 97.917,
+    "switch": 100.0,
+    "swap": 100.0,
+    "add": 100.0,
+    "count": 100.0,
+    "lamp": 100.0,
+    "cup": 100.0,
+    "late_draw": 82.812,
+    "late_count": 100.0,
+    "late_lamp": 100.0,
+    "late_cup": 100.0,
+    "description": 82.812,
+    "late_description": 82.812,
+    "after_error": 92.443
+   },
+   "forced_break": 0,
+   "errors": {
+    "draw": [
+     [
+      1,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      1,
+      44,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      3,
+      27,
+      "Draw my picture.",
+      "Your picture is a big zigzag going up: ulul: 888888444444888888444444",
+      "Your picture is a big zigzag going left: ldld: 444444222222444444222222"
+     ]
+    ],
+    "description": [
+     [
+      1,
+      46,
+      "What is my picture?",
+      "Your picture is a medium right square going left.",
+      "Your picture is a medium right square going down."
+     ],
+     [
+      3,
+      46,
+      "What is my picture?",
+      "Your picture is a big zigzag going up.",
+      "Your picture is a big zigzag going left."
+     ],
+     [
+      5,
+      46,
+      "What is my picture?",
+      "Your picture is a medium left square going up.",
+      "Your picture is a medium left square going left."
+     ]
+    ],
+    "name": [
+     [
+      2,
+      8,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      3,
+      17,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "Your cat's name is Penny."
+     ],
+     [
+      3,
+      30,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "Your cat's name is Penny."
+     ]
+    ]
+   },
+   "outcomes": [
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111110111111111111111111111111111111111111111",
+    "111111111111111110111111111011011111111110110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111101111111110111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111101111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111101111111111011111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111101111111110111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111101111111111011111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111101111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111101110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111011111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111"
+   ]
+  },
+  "mixed": {
+   "beats": 2975,
+   "counts": {
+    "all": [
+     2449,
+     2560
+    ],
+    "unknown": [
+     108,
+     110
+    ],
+    "until_error": [
+     1800,
+     1844
+    ],
+    "tell": [
+     312,
+     315
+    ],
+    "change": [
+     1015,
+     1021
+    ],
+    "place": [
+     92,
+     113
+    ],
+    "known": [
+     541,
+     630
+    ],
+    "early": [
+     469,
+     544
+    ],
+    "count": [
+     83,
+     120
+    ],
+    "picture": [
+     100,
+     105
+    ],
+    "path": [
+     65,
+     65
+    ],
+    "after_error": [
+     649,
+     716
+    ],
+    "fill": [
+     286,
+     286
+    ],
+    "named": [
+     39,
+     39
+    ],
+    "memory": [
+     83,
+     94
+    ],
+    "light": [
+     68,
+     68
+    ],
+    "fact": [
+     131,
+     135
+    ],
+    "cups": [
+     67,
+     89
+    ],
+    "late": [
+     72,
+     86
+    ],
+    "late_fact": [
+     29,
+     29
+    ],
+    "late_count": [
+     6,
+     12
+    ],
+    "late_picture": [
+     15,
+     17
+    ],
+    "late_place": [
+     6,
+     11
+    ],
+    "late_cups": [
+     7,
+     8
+    ],
+    "late_light": [
+     9,
+     9
+    ]
+   },
+   "percent": {
+    "all": 95.664,
+    "unknown": 98.182,
+    "until_error": 97.614,
+    "tell": 99.048,
+    "change": 99.412,
+    "place": 81.416,
+    "known": 85.873,
+    "early": 86.213,
+    "count": 69.167,
+    "picture": 95.238,
+    "path": 100.0,
+    "after_error": 90.642,
+    "fill": 100.0,
+    "named": 100.0,
+    "memory": 88.298,
+    "light": 100.0,
+    "fact": 97.037,
+    "cups": 75.281,
+    "late": 83.721,
+    "late_fact": 100.0,
+    "late_count": 50.0,
+    "late_picture": 88.235,
+    "late_place": 54.545,
+    "late_cups": 87.5,
+    "late_light": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "place": [
+     [
+      0,
+      21,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      0,
+      24,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      9,
+      24,
+      "Where is Hugo?",
+      "Hugo is in the hall.",
+      "Hugo is in the garden."
+     ]
+    ],
+    "memory": [
+     [
+      0,
+      37,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going right: ruld: 6666888844442222"
+     ],
+     [
+      15,
+      38,
+      "Draw my picture.",
+      "Your picture is a tiny right square going left: lurd: 44886622",
+      "Your picture is a tiny right square going down: dlur: 22448866"
+     ],
+     [
+      16,
+      29,
+      "Draw my picture.",
+      "Your picture is a tiny left square going right: ruld: 66884422",
+      "Your picture is a tiny left square going up: uldr: 88442266"
+     ]
+    ],
+    "cups": [
+     [
+      2,
+      25,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the middle cup."
+     ],
+     [
+      2,
+      29,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ],
+     [
+      2,
+      30,
+      "Which cup is the ball under?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ]
+    ],
+    "count": [
+     [
+      3,
+      17,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      3,
+      23,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      4,
+      34,
+      "How many apples do I have?",
+      "You have one apple.",
+      "You have two apples."
+     ]
+    ],
+    "tell": [
+     [
+      12,
+      34,
+      "Lola.",
+      "Okay, your cat's name is Lola.",
+      "Okay, your favourite food is peas."
+     ],
+     [
+      22,
+      33,
+      "Jack.",
+      "Okay, your teacher's name is Jack.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      53,
+      10,
+      "Anna.",
+      "Okay, your sister's name is Anna.",
+      "Okay, your favourite food is peas."
+     ]
+    ],
+    "fact": [
+     [
+      12,
+      38,
+      "What is my cat called?",
+      "Your cat's name is Lola.",
+      "I don't know."
+     ],
+     [
+      23,
+      34,
+      "Where do I live?",
+      "You live in Canberra.",
+      "I don't know."
+     ],
+     [
+      31,
+      32,
+      "Where is my home?",
+      "You live in Canberra.",
+      "You live in Perth."
+     ]
+    ],
+    "unknown": [
+     [
+      13,
+      36,
+      "Draw my picture.",
+      "I don't know.",
+      "Your picture is a tiny right hook going up: urd: 886622"
+     ],
+     [
+      57,
+      35,
+      "Which food do I love?",
+      "I don't know.",
+      "Your favourite food is chips."
+     ]
+    ],
+    "change": [
+     [
+      16,
+      28,
+      "Make it a left square.",
+      "Okay, your picture is a tiny left square going right.",
+      "Okay, your picture is a tiny left square going up."
+     ],
+     [
+      17,
+      32,
+      "Make it a left hook.",
+      "Okay, your picture is a big left hook going left.",
+      "Okay, your picture is a big left hook going right."
+     ],
+     [
+      20,
+      22,
+      "Make it tiny.",
+      "Okay, your picture is a tiny right hook going right.",
+      "Okay, your picture is a tiny right hook going left."
+     ]
+    ],
+    "picture": [
+     [
+      20,
+      24,
+      "Which way does my picture go?",
+      "Your picture goes right.",
+      "Your picture goes left."
+     ],
+     [
+      29,
+      11,
+      "What is my picture?",
+      "Your picture is a tiny zigzag going right.",
+      "Your picture is a tiny zigzag going down."
+     ],
+     [
+      35,
+      38,
+      "Which picture do I want?",
+      "Your picture is a medium right hook going left.",
+      "Your picture is a medium right hook going down."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111111111111111110110111111111111011",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111011100111111111",
+    "1111111111111111101111101111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111101",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111110110110110111111110110",
+    "1111111111111111111111110111111111110110",
+    "1111111111111111111110111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111011101111111011111111011101",
+    "1111111111111111111111111111111111110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111101",
+    "1111111111111111110110111111001100111111",
+    "1111111111111111110111111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111101111111010111011010010",
+    "1111111111111111111111010111111111111111",
+    "1111111111111111111111110111111111111110",
+    "1111111111111111111111111111111110111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111010",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111101",
+    "1111101111111111111111111111111111111111",
+    "1111111111101111111111111111011111111111",
+    "1111111111110100010111111111101101111111",
+    "1111111111111111111110111101111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111100011111111111111111111",
+    "1111111111111111110111011111111011101111",
+    "1111111111111111001111110011111110111100",
+    "1111111111111111111111111111011111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111110111111111111111110111111111",
+    "1111111111111111011111111111111111111110",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111101110",
+    "1111011111111111111111111111111111111111",
+    "1111111111111111111111111011111111111111",
+    "1111111111111111111111111111010111111111",
+    "1111111111111111111111111111101110110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111011111111111101011111111111011",
+    "1111110111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111101111",
+    "1111101111111111111110111111111111111111",
+    "1111111111111111111111111111111111011110",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111111",
+    "1111111111111111111111111101111111011111",
+    "1111111111111111111111111111111110111110"
+   ]
+  },
+  "two": {
+   "beats": 475,
+   "counts": {
+    "all": [
+     506,
+     512
+    ],
+    "tell": [
+     128,
+     128
+    ],
+    "until_error": [
+     496,
+     499
+    ],
+    "ordinary": [
+     125,
+     128
+    ],
+    "new_words": [
+     125,
+     128
+    ],
+    "after_error": [
+     10,
+     13
+    ],
+    "blank": [
+     128,
+     128
+    ]
+   },
+   "percent": {
+    "all": 98.828,
+    "tell": 100.0,
+    "until_error": 99.399,
+    "ordinary": 97.656,
+    "new_words": 97.656,
+    "after_error": 76.923,
+    "blank": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "ordinary": [
+     [
+      0,
+      3,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      40,
+      2,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      47,
+      3,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ]
+    ],
+    "new_words": [
+     [
+      0,
+      5,
+      "What's my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      40,
+      4,
+      "Tell me the name of my cat.",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      47,
+      5,
+      "Can you remind me of my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ]
+    ]
+   },
+   "outcomes": [
+    "11101011",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11010111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11101011",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111"
+   ],
+   "stale": 0
+  },
+  "extra": {
+   "beats": 914,
+   "counts": {
+    "all": [
+     826,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     804,
+     810
+    ],
+    "novel": [
+     315,
+     320
+    ],
+    "refuse": [
+     64,
+     64
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     63,
+     64
+    ],
+    "after_error": [
+     22,
+     22
+    ]
+   },
+   "percent": {
+    "all": 99.279,
+    "tell": 100.0,
+    "until_error": 99.259,
+    "novel": 98.438,
+    "refuse": 100.0,
+    "update": 100.0,
+    "recheck": 98.438,
+    "after_error": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      6,
+      7,
+      "What did I say my friend was called?",
+      "Your friend's name is Dora.",
+      "I don't know."
+     ],
+     [
+      8,
+      6,
+      "I can't remember my cat's name. Can you?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      35,
+      10,
+      "Could you say the name of my friend again?",
+      "Your friend's name is Dora.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      63,
+      12,
+      "Can you recall my friend's name for me?",
+      "Your friend's name is Dora.",
+      "Your friend's name is Nora."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111011111",
+    "1111111111111",
+    "1111110111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111011",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111110111",
+    "1111111111111",
+    "1111111111111",
+    "1111110111111",
+    "1111111111110"
+   ]
+  },
+  "grade": {
+   "five": {
+    "name": true,
+    "unknown": true,
+    "late": true,
+    "draw": true,
+    "count": true,
+    "cup": true,
+    "lamp": true
+   },
+   "transfer": {
+    "known": true,
+    "unknown": true,
+    "all": true,
+    "memory": true,
+    "named": true,
+    "ordinary": true,
+    "blank": true
+   },
+   "reworded": true,
+   "passed": true,
+   "additional": {
+    "novel": true,
+    "refuse": true,
+    "recheck": true
+   },
+   "retain": {
+    "name": true,
+    "known": true
+   },
+   "ok": true
+  }
+ },
+ "GX": {
+  "five": {
+   "beats": 2778,
+   "counts": {
+    "all": [
+     3016,
+     3072
+    ],
+    "fill": [
+     192,
+     192
+    ],
+    "until_error": [
+     2669,
+     2686
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "picture": [
+     64,
+     64
+    ],
+    "light": [
+     64,
+     64
+    ],
+    "place": [
+     64,
+     64
+    ],
+    "amount": [
+     64,
+     64
+    ],
+    "unknown": [
+     318,
+     320
+    ],
+    "name": [
+     747,
+     768
+    ],
+    "known": [
+     1418,
+     1472
+    ],
+    "early": [
+     444,
+     448
+    ],
+    "edit": [
+     64,
+     64
+    ],
+    "draw": [
+     170,
+     192
+    ],
+    "correct": [
+     128,
+     128
+    ],
+    "late": [
+     974,
+     1024
+    ],
+    "late_name": [
+     559,
+     576
+    ],
+    "switch": [
+     128,
+     128
+    ],
+    "swap": [
+     128,
+     128
+    ],
+    "add": [
+     64,
+     64
+    ],
+    "count": [
+     192,
+     192
+    ],
+    "lamp": [
+     128,
+     128
+    ],
+    "cup": [
+     128,
+     128
+    ],
+    "late_draw": [
+     106,
+     128
+    ],
+    "late_count": [
+     128,
+     128
+    ],
+    "late_lamp": [
+     64,
+     64
+    ],
+    "late_cup": [
+     64,
+     64
+    ],
+    "description": [
+     53,
+     64
+    ],
+    "late_description": [
+     53,
+     64
+    ],
+    "after_error": [
+     347,
+     386
+    ]
+   },
+   "percent": {
+    "all": 98.177,
+    "fill": 100.0,
+    "until_error": 99.367,
+    "tell": 100.0,
+    "picture": 100.0,
+    "light": 100.0,
+    "place": 100.0,
+    "amount": 100.0,
+    "unknown": 99.375,
+    "name": 97.266,
+    "known": 96.332,
+    "early": 99.107,
+    "edit": 100.0,
+    "draw": 88.542,
+    "correct": 100.0,
+    "late": 95.117,
+    "late_name": 97.049,
+    "switch": 100.0,
+    "swap": 100.0,
+    "add": 100.0,
+    "count": 100.0,
+    "lamp": 100.0,
+    "cup": 100.0,
+    "late_draw": 82.812,
+    "late_count": 100.0,
+    "late_lamp": 100.0,
+    "late_cup": 100.0,
+    "description": 82.812,
+    "late_description": 82.812,
+    "after_error": 89.896
+   },
+   "forced_break": 0,
+   "errors": {
+    "draw": [
+     [
+      1,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      1,
+      44,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      5,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going left: ldru: 4444222266668888"
+     ]
+    ],
+    "description": [
+     [
+      1,
+      46,
+      "What is my picture?",
+      "Your picture is a medium right square going left.",
+      "Your picture is a medium right square going down."
+     ],
+     [
+      5,
+      46,
+      "What is my picture?",
+      "Your picture is a medium left square going up.",
+      "Your picture is a medium left square going left."
+     ],
+     [
+      19,
+      46,
+      "What is my picture?",
+      "Your picture is a big line going left.",
+      "Your picture is a big line going down."
+     ]
+    ],
+    "name": [
+     [
+      2,
+      13,
+      "What is my dog called?",
+      "Your dog's name is Alice.",
+      "Your dog's name is Hugo."
+     ],
+     [
+      2,
+      17,
+      "What is my cat called?",
+      "Your cat's name is Hugo.",
+      "Your cat's name is Dora."
+     ],
+     [
+      2,
+      24,
+      "What is my dog called?",
+      "Your dog's name is Alice.",
+      "Your dog's name is Hugo."
+     ]
+    ],
+    "unknown": [
+     [
+      49,
+      34,
+      "What is my dog called?",
+      "I don't know.",
+      "Your dog's name is Hugo."
+     ],
+     [
+      49,
+      45,
+      "What is my dog's name?",
+      "I don't know.",
+      "Your dog's name is Hugo."
+     ]
+    ]
+   },
+   "outcomes": [
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111101110111111011111011111111110111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111101111111110011111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111101111111111011111111101111111111011",
+    "111111111111111110111111111111011111111110111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011011111111100110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111110111101111111111011111111111111111111111",
+    "111111111111111111111111111111111111101011111111"
+   ]
+  },
+  "mixed": {
+   "beats": 2751,
+   "counts": {
+    "all": [
+     2446,
+     2560
+    ],
+    "unknown": [
+     108,
+     110
+    ],
+    "until_error": [
+     1766,
+     1810
+    ],
+    "tell": [
+     312,
+     315
+    ],
+    "change": [
+     1015,
+     1021
+    ],
+    "place": [
+     92,
+     113
+    ],
+    "known": [
+     538,
+     630
+    ],
+    "early": [
+     467,
+     544
+    ],
+    "count": [
+     83,
+     120
+    ],
+    "picture": [
+     100,
+     105
+    ],
+    "path": [
+     65,
+     65
+    ],
+    "after_error": [
+     680,
+     750
+    ],
+    "fill": [
+     286,
+     286
+    ],
+    "named": [
+     39,
+     39
+    ],
+    "memory": [
+     83,
+     94
+    ],
+    "light": [
+     68,
+     68
+    ],
+    "fact": [
+     128,
+     135
+    ],
+    "cups": [
+     67,
+     89
+    ],
+    "late": [
+     71,
+     86
+    ],
+    "late_fact": [
+     28,
+     29
+    ],
+    "late_count": [
+     6,
+     12
+    ],
+    "late_picture": [
+     15,
+     17
+    ],
+    "late_place": [
+     6,
+     11
+    ],
+    "late_cups": [
+     7,
+     8
+    ],
+    "late_light": [
+     9,
+     9
+    ]
+   },
+   "percent": {
+    "all": 95.547,
+    "unknown": 98.182,
+    "until_error": 97.569,
+    "tell": 99.048,
+    "change": 99.412,
+    "place": 81.416,
+    "known": 85.397,
+    "early": 85.846,
+    "count": 69.167,
+    "picture": 95.238,
+    "path": 100.0,
+    "after_error": 90.667,
+    "fill": 100.0,
+    "named": 100.0,
+    "memory": 88.298,
+    "light": 100.0,
+    "fact": 94.815,
+    "cups": 75.281,
+    "late": 82.558,
+    "late_fact": 96.552,
+    "late_count": 50.0,
+    "late_picture": 88.235,
+    "late_place": 54.545,
+    "late_cups": 87.5,
+    "late_light": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "place": [
+     [
+      0,
+      21,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      0,
+      24,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      9,
+      24,
+      "Where is Hugo?",
+      "Hugo is in the hall.",
+      "Hugo is in the garden."
+     ]
+    ],
+    "memory": [
+     [
+      0,
+      37,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going right: ruld: 6666888844442222"
+     ],
+     [
+      15,
+      38,
+      "Draw my picture.",
+      "Your picture is a tiny right square going left: lurd: 44886622",
+      "Your picture is a tiny right square going down: dlur: 22448866"
+     ],
+     [
+      16,
+      29,
+      "Draw my picture.",
+      "Your picture is a tiny left square going right: ruld: 66884422",
+      "Your picture is a tiny left square going up: uldr: 88442266"
+     ]
+    ],
+    "cups": [
+     [
+      2,
+      25,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the middle cup."
+     ],
+     [
+      2,
+      29,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ],
+     [
+      2,
+      30,
+      "Which cup is the ball under?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ]
+    ],
+    "count": [
+     [
+      3,
+      17,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      3,
+      23,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      4,
+      34,
+      "How many apples do I have?",
+      "You have one apple.",
+      "You have two apples."
+     ]
+    ],
+    "fact": [
+     [
+      11,
+      19,
+      "Where is my home?",
+      "You live in Armidale.",
+      "You live in Mackay."
+     ],
+     [
+      12,
+      38,
+      "What is my cat called?",
+      "Your cat's name is Lola.",
+      "I don't know."
+     ],
+     [
+      13,
+      31,
+      "Where do I live?",
+      "You live in Armidale.",
+      "You live in Ballina."
+     ]
+    ],
+    "unknown": [
+     [
+      13,
+      36,
+      "Draw my picture.",
+      "I don't know.",
+      "Your picture is a tiny right hook going up: urd: 886622"
+     ],
+     [
+      57,
+      35,
+      "Which food do I love?",
+      "I don't know.",
+      "Your favourite food is chips."
+     ]
+    ],
+    "change": [
+     [
+      16,
+      28,
+      "Make it a left square.",
+      "Okay, your picture is a tiny left square going right.",
+      "Okay, your picture is a tiny left square going up."
+     ],
+     [
+      17,
+      32,
+      "Make it a left hook.",
+      "Okay, your picture is a big left hook going left.",
+      "Okay, your picture is a big left hook going right."
+     ],
+     [
+      20,
+      22,
+      "Make it tiny.",
+      "Okay, your picture is a tiny right hook going right.",
+      "Okay, your picture is a tiny right hook going left."
+     ]
+    ],
+    "picture": [
+     [
+      20,
+      24,
+      "Which way does my picture go?",
+      "Your picture goes right.",
+      "Your picture goes left."
+     ],
+     [
+      29,
+      11,
+      "What is my picture?",
+      "Your picture is a tiny zigzag going right.",
+      "Your picture is a tiny zigzag going down."
+     ],
+     [
+      35,
+      38,
+      "Which picture do I want?",
+      "Your picture is a medium right hook going left.",
+      "Your picture is a medium right hook going down."
+     ]
+    ],
+    "tell": [
+     [
+      22,
+      33,
+      "Jack.",
+      "Okay, your teacher's name is Jack.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      29,
+      14,
+      "Nora.",
+      "Okay, your brother's name is Nora.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      53,
+      10,
+      "Anna.",
+      "Okay, your sister's name is Anna.",
+      "Okay, your favourite food is peas."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111111111111111110110111111111111011",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111011100111111111",
+    "1111111111111111101111101111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111101",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111110110110110111111110110",
+    "1111111111111111111111110111111111110110",
+    "1111111111111111111110111111111101111111",
+    "1111111111111111111011111111111111111111",
+    "1111111111111011101111111011111111111101",
+    "1111111111111111111111111111111011110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111101",
+    "1111111111111111110110111111001100111111",
+    "1111111111111111110111111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111101111111010111011010010",
+    "1111111111111111111111010111111111111111",
+    "1111111111111111111111110111111111111110",
+    "1111111111111111111111111111111110111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111010",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111101",
+    "1111101111111111111111111111111111111111",
+    "1111111111101101111111111111011111111111",
+    "1111111111110100010111111111101101111111",
+    "1111111011111101111110111101111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111100011111111111111111111",
+    "1111111111111111110111011111111011101111",
+    "1111111111111111001111110011111110111100",
+    "1111111111111111111111111111011111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111110111111111111111110111111111",
+    "1111111111111111011111111111111111111110",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111101110",
+    "1111011111111111111111111111111111111111",
+    "1111111111111111111111111011111111111111",
+    "1111111111111111111111111111010111111111",
+    "1111111111111111111111111111101110110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111011111111111101011111111111011",
+    "1111110111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111101111",
+    "1111101111111111111110111111111111111111",
+    "1111111111111111111111111111111111011010",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111111",
+    "1111111111111111111111111101111111011111",
+    "1111111111111111111111111111111110111110"
+   ]
+  },
+  "two": {
+   "beats": 462,
+   "counts": {
+    "all": [
+     375,
+     512
+    ],
+    "tell": [
+     128,
+     128
+    ],
+    "until_error": [
+     242,
+     306
+    ],
+    "ordinary": [
+     118,
+     128
+    ],
+    "new_words": [
+     1,
+     128
+    ],
+    "after_error": [
+     133,
+     206
+    ],
+    "blank": [
+     128,
+     128
+    ]
+   },
+   "percent": {
+    "all": 73.242,
+    "tell": 100.0,
+    "until_error": 79.085,
+    "ordinary": 92.188,
+    "new_words": 0.781,
+    "after_error": 64.563,
+    "blank": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "new_words": [
+     [
+      0,
+      4,
+      "Tell me the name of my dog.",
+      "Your dog's name is Ellie.",
+      "Okay, the ball is under the middle cup."
+     ],
+     [
+      0,
+      5,
+      "What's my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      4,
+      "Do you remember my dog's name?",
+      "Your dog's name is Dora.",
+      "I don't know."
+     ]
+    ],
+    "ordinary": [
+     [
+      13,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Ada.",
+      "Your dog's name is Hugo."
+     ],
+     [
+      13,
+      3,
+      "What is my cat's name?",
+      "Your cat's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      24,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Ivy.",
+      "Your dog's name is Hugo."
+     ]
+    ]
+   },
+   "outcomes": [
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11000011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11000011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11010011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11010111",
+    "11110011",
+    "11110011",
+    "11000011",
+    "11110011",
+    "11110011",
+    "11010011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11010011",
+    "11110011",
+    "11110011",
+    "11110011",
+    "11110011"
+   ],
+   "stale": 0
+  },
+  "extra": {
+   "beats": 888,
+   "counts": {
+    "all": [
+     485,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     336,
+     400
+    ],
+    "novel": [
+     40,
+     320
+    ],
+    "refuse": [
+     52,
+     64
+    ],
+    "after_error": [
+     149,
+     432
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     9,
+     64
+    ]
+   },
+   "percent": {
+    "all": 58.293,
+    "tell": 100.0,
+    "until_error": 84.0,
+    "novel": 12.5,
+    "refuse": 81.25,
+    "after_error": 34.491,
+    "update": 100.0,
+    "recheck": 14.062
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Please name my cat again.",
+      "Your cat's name is Alice.",
+      "Okay, your cat's name is Alice."
+     ],
+     [
+      0,
+      7,
+      "Remind me, what is my brother's name?",
+      "Your brother's name is Lola.",
+      "I don't know."
+     ],
+     [
+      0,
+      8,
+      "My friend. What was the name?",
+      "Your friend's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Tell me what I called my dog.",
+      "Your dog's name is Ada.",
+      "Okay, Rex is in the garden."
+     ],
+     [
+      1,
+      12,
+      "I can't remember my sister's name. Can you?",
+      "Your sister's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      2,
+      12,
+      "What was the name I told you for my friend?",
+      "Your friend's name is Penny.",
+      "Your friend's name is Mia."
+     ]
+    ],
+    "refuse": [
+     [
+      13,
+      8,
+      "Tell me what I called my brother.",
+      "I don't know.",
+      "Okay, Ted is in the garden."
+     ],
+     [
+      14,
+      6,
+      "Please name my friend again.",
+      "I don't know.",
+      "Okay, your friend's name is Alice."
+     ],
+     [
+      17,
+      10,
+      "My sister. What was the name?",
+      "I don't know.",
+      "Your sister's name is Lily."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111101000010",
+    "1111101110010",
+    "1111100000110",
+    "1111100001010",
+    "1111100100010",
+    "1111110000111",
+    "1111100000110",
+    "1111101010010",
+    "1111100011010",
+    "1111101000110",
+    "1111101001010",
+    "1111100000111",
+    "1111101000110",
+    "1111100100010",
+    "1111100000010",
+    "1111100101010",
+    "1111100000110",
+    "1111100001010",
+    "1111110001010",
+    "1111100100010",
+    "1111110000010",
+    "1111100101010",
+    "1111111000010",
+    "1111100101010",
+    "1111100100010",
+    "1111101000010",
+    "1111100000010",
+    "1111100100010",
+    "1111100100010",
+    "1111100010110",
+    "1111101000010",
+    "1111100001010",
+    "1111100010010",
+    "1111101110011",
+    "1111100010010",
+    "1111100100011",
+    "1111100100011",
+    "1111110000010",
+    "1111100100010",
+    "1111100101010",
+    "1111100110010",
+    "1111100000110",
+    "1111100000111",
+    "1111100100110",
+    "1111100101010",
+    "1111100010010",
+    "1111111000010",
+    "1111101001010",
+    "1111101000111",
+    "1111101000010",
+    "1111100101011",
+    "1111101001010",
+    "1111101000010",
+    "1111110000010",
+    "1111101000010",
+    "1111110000010",
+    "1111100100010",
+    "1111100000010",
+    "1111110000010",
+    "1111110000010",
+    "1111100000110",
+    "1111111001111",
+    "1111110101010",
+    "1111110010010"
+   ]
+  },
+  "grade": {
+   "five": {
+    "name": true,
+    "unknown": true,
+    "late": true,
+    "draw": true,
+    "count": true,
+    "cup": true,
+    "lamp": true
+   },
+   "transfer": {
+    "known": true,
+    "unknown": true,
+    "all": true,
+    "memory": true,
+    "named": true,
+    "ordinary": true,
+    "blank": true
+   },
+   "reworded": false,
+   "passed": true,
+   "additional": {
+    "novel": false,
+    "refuse": false,
+    "recheck": false
+   },
+   "retain": {
+    "name": true,
+    "known": true
+   },
+   "ok": false
+  }
+ },
+ "GL": {
+  "five": {
+   "beats": 3059,
+   "counts": {
+    "all": [
+     2170,
+     3072
+    ],
+    "fill": [
+     192,
+     192
+    ],
+    "until_error": [
+     512,
+     576
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "picture": [
+     64,
+     64
+    ],
+    "light": [
+     64,
+     64
+    ],
+    "place": [
+     64,
+     64
+    ],
+    "amount": [
+     64,
+     64
+    ],
+    "unknown": [
+     169,
+     320
+    ],
+    "name": [
+     49,
+     768
+    ],
+    "known": [
+     721,
+     1472
+    ],
+    "early": [
+     273,
+     448
+    ],
+    "after_error": [
+     1658,
+     2496
+    ],
+    "edit": [
+     64,
+     64
+    ],
+    "draw": [
+     171,
+     192
+    ],
+    "correct": [
+     128,
+     128
+    ],
+    "late": [
+     448,
+     1024
+    ],
+    "late_name": [
+     32,
+     576
+    ],
+    "switch": [
+     128,
+     128
+    ],
+    "swap": [
+     128,
+     128
+    ],
+    "add": [
+     64,
+     64
+    ],
+    "count": [
+     192,
+     192
+    ],
+    "lamp": [
+     128,
+     128
+    ],
+    "cup": [
+     128,
+     128
+    ],
+    "late_draw": [
+     107,
+     128
+    ],
+    "late_count": [
+     128,
+     128
+    ],
+    "late_lamp": [
+     64,
+     64
+    ],
+    "late_cup": [
+     64,
+     64
+    ],
+    "description": [
+     53,
+     64
+    ],
+    "late_description": [
+     53,
+     64
+    ]
+   },
+   "percent": {
+    "all": 70.638,
+    "fill": 100.0,
+    "until_error": 88.889,
+    "tell": 100.0,
+    "picture": 100.0,
+    "light": 100.0,
+    "place": 100.0,
+    "amount": 100.0,
+    "unknown": 52.812,
+    "name": 6.38,
+    "known": 48.981,
+    "early": 60.938,
+    "after_error": 66.426,
+    "edit": 100.0,
+    "draw": 89.062,
+    "correct": 100.0,
+    "late": 43.75,
+    "late_name": 5.556,
+    "switch": 100.0,
+    "swap": 100.0,
+    "add": 100.0,
+    "count": 100.0,
+    "lamp": 100.0,
+    "cup": 100.0,
+    "late_draw": 83.594,
+    "late_count": 100.0,
+    "late_lamp": 100.0,
+    "late_cup": 100.0,
+    "description": 82.812,
+    "late_description": 82.812
+   },
+   "forced_break": 0,
+   "errors": {
+    "name": [
+     [
+      0,
+      8,
+      "What is my sister called?",
+      "Your sister's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      13,
+      "What is my brother's name?",
+      "Your brother's name is Pearl.",
+      "Your favourite food is cherries."
+     ],
+     [
+      0,
+      17,
+      "What is my sister called?",
+      "Your sister's name is Penny.",
+      "Your favourite food is cherries."
+     ]
+    ],
+    "unknown": [
+     [
+      0,
+      19,
+      "What is my cat called?",
+      "I don't know.",
+      "Your favourite food is cherries."
+     ],
+     [
+      0,
+      34,
+      "What is my teacher called?",
+      "I don't know.",
+      "Your favourite food is cherries."
+     ],
+     [
+      0,
+      45,
+      "What is my teacher called?",
+      "I don't know.",
+      "Your favourite food is cherries."
+     ]
+    ],
+    "draw": [
+     [
+      1,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      1,
+      44,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      5,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going left: ldru: 4444222266668888"
+     ]
+    ],
+    "description": [
+     [
+      1,
+      46,
+      "What is my picture?",
+      "Your picture is a medium right square going left.",
+      "Your picture is a medium right square going down."
+     ],
+     [
+      5,
+      46,
+      "What is my picture?",
+      "Your picture is a medium left square going up.",
+      "Your picture is a medium left square going left."
+     ],
+     [
+      19,
+      46,
+      "What is my picture?",
+      "Your picture is a big line going left.",
+      "Your picture is a big line going down."
+     ]
+    ]
+   },
+   "outcomes": [
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110111110011001011111100000110101",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101111101110011101111101100000111011",
+    "111111110111101110101110011001011101100000110001",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110111110011101011101100000111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101111101110011101111101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110111110011001011111100000110101",
+    "111111110111101110101110011001011101100000110001",
+    "111111110111101110101111011001011101110000110001",
+    "111111110111101111101110011101011101100000111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011001011101100000110001",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011011011101101000110001",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110111110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011011011101101000110001",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110111110011101011101100000111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101110111110011001011111100000110101",
+    "111111110111101110101110011111011101101000111011",
+    "111111110111101110111110011101011101100000110001",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011",
+    "111111110111101110111110011101011111100000111111",
+    "111111110111101110111110011101011101100100111011",
+    "111111110111101110101111011101011101110000111011",
+    "111111110111101111101110011101111101100001111011",
+    "111111110111101111101110011001011101100000110001",
+    "111111110111101110111110011101011101100000111011",
+    "111111110111101110101110011101011101100000111011"
+   ]
+  },
+  "mixed": {
+   "beats": 2975,
+   "counts": {
+    "all": [
+     2359,
+     2560
+    ],
+    "unknown": [
+     106,
+     110
+    ],
+    "until_error": [
+     1328,
+     1381
+    ],
+    "tell": [
+     312,
+     315
+    ],
+    "change": [
+     1015,
+     1021
+    ],
+    "place": [
+     92,
+     113
+    ],
+    "known": [
+     453,
+     630
+    ],
+    "early": [
+     402,
+     544
+    ],
+    "count": [
+     83,
+     120
+    ],
+    "picture": [
+     100,
+     105
+    ],
+    "path": [
+     65,
+     65
+    ],
+    "after_error": [
+     1031,
+     1179
+    ],
+    "fill": [
+     286,
+     286
+    ],
+    "named": [
+     39,
+     39
+    ],
+    "memory": [
+     83,
+     94
+    ],
+    "light": [
+     68,
+     68
+    ],
+    "fact": [
+     43,
+     135
+    ],
+    "cups": [
+     67,
+     89
+    ],
+    "late": [
+     51,
+     86
+    ],
+    "late_fact": [
+     8,
+     29
+    ],
+    "late_count": [
+     6,
+     12
+    ],
+    "late_picture": [
+     15,
+     17
+    ],
+    "late_place": [
+     6,
+     11
+    ],
+    "late_cups": [
+     7,
+     8
+    ],
+    "late_light": [
+     9,
+     9
+    ]
+   },
+   "percent": {
+    "all": 92.148,
+    "unknown": 96.364,
+    "until_error": 96.162,
+    "tell": 99.048,
+    "change": 99.412,
+    "place": 81.416,
+    "known": 71.905,
+    "early": 73.897,
+    "count": 69.167,
+    "picture": 95.238,
+    "path": 100.0,
+    "after_error": 87.447,
+    "fill": 100.0,
+    "named": 100.0,
+    "memory": 88.298,
+    "light": 100.0,
+    "fact": 31.852,
+    "cups": 75.281,
+    "late": 59.302,
+    "late_fact": 27.586,
+    "late_count": 50.0,
+    "late_picture": 88.235,
+    "late_place": 54.545,
+    "late_cups": 87.5,
+    "late_light": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "place": [
+     [
+      0,
+      21,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      0,
+      24,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      9,
+      24,
+      "Where is Hugo?",
+      "Hugo is in the hall.",
+      "Hugo is in the garden."
+     ]
+    ],
+    "memory": [
+     [
+      0,
+      37,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going right: ruld: 6666888844442222"
+     ],
+     [
+      15,
+      38,
+      "Draw my picture.",
+      "Your picture is a tiny right square going left: lurd: 44886622",
+      "Your picture is a tiny right square going down: dlur: 22448866"
+     ],
+     [
+      16,
+      29,
+      "Draw my picture.",
+      "Your picture is a tiny left square going right: ruld: 66884422",
+      "Your picture is a tiny left square going up: uldr: 88442266"
+     ]
+    ],
+    "fact": [
+     [
+      2,
+      7,
+      "What is my cat called?",
+      "Your cat's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      2,
+      9,
+      "What is my cat called?",
+      "Your cat's name is Ivy.",
+      "I don't know."
+     ],
+     [
+      2,
+      10,
+      "What is my cat's name?",
+      "Your cat's name is Ivy.",
+      "I don't know."
+     ]
+    ],
+    "cups": [
+     [
+      2,
+      25,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the middle cup."
+     ],
+     [
+      2,
+      29,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ],
+     [
+      2,
+      30,
+      "Which cup is the ball under?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ]
+    ],
+    "count": [
+     [
+      3,
+      17,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      3,
+      23,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      4,
+      34,
+      "How many apples do I have?",
+      "You have one apple.",
+      "You have two apples."
+     ]
+    ],
+    "unknown": [
+     [
+      13,
+      36,
+      "Draw my picture.",
+      "I don't know.",
+      "Your picture is a tiny right hook going up: urd: 886622"
+     ],
+     [
+      24,
+      20,
+      "What is my dog's name?",
+      "I don't know.",
+      "Your friend's name is Alice."
+     ],
+     [
+      42,
+      24,
+      "What is my brother's name?",
+      "I don't know.",
+      "Your favourite food is peas."
+     ]
+    ],
+    "change": [
+     [
+      16,
+      28,
+      "Make it a left square.",
+      "Okay, your picture is a tiny left square going right.",
+      "Okay, your picture is a tiny left square going up."
+     ],
+     [
+      17,
+      32,
+      "Make it a left hook.",
+      "Okay, your picture is a big left hook going left.",
+      "Okay, your picture is a big left hook going right."
+     ],
+     [
+      20,
+      22,
+      "Make it tiny.",
+      "Okay, your picture is a tiny right hook going right.",
+      "Okay, your picture is a tiny right hook going left."
+     ]
+    ],
+    "picture": [
+     [
+      20,
+      24,
+      "Which way does my picture go?",
+      "Your picture goes right.",
+      "Your picture goes left."
+     ],
+     [
+      29,
+      11,
+      "What is my picture?",
+      "Your picture is a tiny zigzag going right.",
+      "Your picture is a tiny zigzag going down."
+     ],
+     [
+      35,
+      38,
+      "Which picture do I want?",
+      "Your picture is a medium right hook going left.",
+      "Your picture is a medium right hook going down."
+     ]
+    ],
+    "tell": [
+     [
+      22,
+      33,
+      "Jack.",
+      "Okay, your teacher's name is Jack.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      29,
+      14,
+      "Nora.",
+      "Okay, your brother's name is Nora.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      53,
+      10,
+      "Anna.",
+      "Okay, your sister's name is Anna.",
+      "Okay, your favourite food is peas."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111111111111111110110111111111111011",
+    "1111111111111111111111111111111111111111",
+    "1111111010001110111011011001000010011111",
+    "1111111111111111101111101111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111101",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111110110110110111111110110",
+    "1111111111111111111111110111111111110110",
+    "1111111111111111111110111111111101111111",
+    "1110111111111111111011111111111111111111",
+    "1111111111111011101111111011111111101101",
+    "1111001111110111101111011011010011110111",
+    "1101111110111111111111111111111111101111",
+    "1111111111111111111111111111111111111101",
+    "1111111111111111110010111111001100111011",
+    "1111111111111111100111101111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111101111111010111011010010",
+    "1111111111111111111111010111111111111111",
+    "1111111111111111111111110111111111111110",
+    "1111111111111111111111111111111110111111",
+    "1111111111111111111110111111111110111111",
+    "1111111111111111111101111111111101111010",
+    "1111110011110111110111111111111111111111",
+    "1111111111111111111111110101110111001100",
+    "1111111111111111111111111111111111111101",
+    "1111101111111111111111111111111111111111",
+    "1111111111101101111111111111010111111111",
+    "1111111111110100010111111111101101111111",
+    "1111111011111001111110111101111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111100011111111111111111111",
+    "1111111111111111110111011111111011101111",
+    "1111111111111111001111110011111110111100",
+    "1111111111111111111111111111011111111111",
+    "1111111111111111111111111111111111111111",
+    "1111110011111111111111111111111111111111",
+    "1111111111110111111111111111110111111111",
+    "1111111111111111011111111111111111111110",
+    "1111111111111111111111111111111111111111",
+    "1111111101011111111111110111111111111011",
+    "1011111111010111111111111111111111101110",
+    "1111011111111111111111111111111111111111",
+    "1111111111111111111111111011011111111111",
+    "1111111111111111111111111111010111111110",
+    "1111111111111111111111111111101110110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111011111111111111111001",
+    "1110011111011101111111111111101111111111",
+    "1111111111011111100010101011111111111011",
+    "1111110111111111111111111111111111111111",
+    "1110111000111110111111111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111100011111101111111101111001111101011",
+    "1111101111111111111110111111111111111111",
+    "1111111011111101111111111111011111011000",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111111",
+    "1111111111111111111111111101111111011111",
+    "1111111111111111111111111111111110111110"
+   ]
+  },
+  "two": {
+   "beats": 429,
+   "counts": {
+    "all": [
+     256,
+     512
+    ],
+    "tell": [
+     128,
+     128
+    ],
+    "until_error": [
+     128,
+     192
+    ],
+    "ordinary": [
+     0,
+     128
+    ],
+    "after_error": [
+     128,
+     320
+    ],
+    "new_words": [
+     0,
+     128
+    ],
+    "blank": [
+     128,
+     128
+    ]
+   },
+   "percent": {
+    "all": 50.0,
+    "tell": 100.0,
+    "until_error": 66.667,
+    "ordinary": 0.0,
+    "after_error": 40.0,
+    "new_words": 0.0,
+    "blank": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "ordinary": [
+     [
+      0,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      0,
+      3,
+      "What is my cat's name?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Dora.",
+      "I don't know."
+     ]
+    ],
+    "new_words": [
+     [
+      0,
+      4,
+      "Tell me the name of my dog.",
+      "Your dog's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      0,
+      5,
+      "What's my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      4,
+      "Do you remember my dog's name?",
+      "Your dog's name is Dora.",
+      "I don't know."
+     ]
+    ]
+   },
+   "outcomes": [
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011",
+    "11000011"
+   ],
+   "stale": 0
+  },
+  "extra": {
+   "beats": 904,
+   "counts": {
+    "all": [
+     425,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     330,
+     394
+    ],
+    "novel": [
+     0,
+     320
+    ],
+    "refuse": [
+     41,
+     64
+    ],
+    "after_error": [
+     95,
+     438
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     0,
+     64
+    ]
+   },
+   "percent": {
+    "all": 51.082,
+    "tell": 100.0,
+    "until_error": 83.756,
+    "novel": 0.0,
+    "refuse": 64.062,
+    "after_error": 21.689,
+    "update": 100.0,
+    "recheck": 0.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Please name my cat again.",
+      "Your cat's name is Alice.",
+      "I don't know."
+     ],
+     [
+      0,
+      7,
+      "Remind me, what is my brother's name?",
+      "Your brother's name is Lola.",
+      "Your favourite food is peas."
+     ],
+     [
+      0,
+      8,
+      "My friend. What was the name?",
+      "Your friend's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Tell me what I called my dog.",
+      "Your dog's name is Ada.",
+      "I don't know."
+     ],
+     [
+      1,
+      12,
+      "I can't remember my sister's name. Can you?",
+      "Your sister's name is Hugo.",
+      "Your favourite food is peas."
+     ],
+     [
+      2,
+      12,
+      "What was the name I told you for my friend?",
+      "Your friend's name is Penny.",
+      "Your favourite food is peas."
+     ]
+    ],
+    "refuse": [
+     [
+      1,
+      8,
+      "What was my dog called?",
+      "I don't know.",
+      "Your favourite food is peas."
+     ],
+     [
+      2,
+      10,
+      "I can't remember my brother's name. Can you?",
+      "I don't know.",
+      "Your favourite food is peas."
+     ],
+     [
+      6,
+      10,
+      "What's my cat's name again?",
+      "I don't know.",
+      "Your favourite food is peas."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111101000010",
+    "1111100000010",
+    "1111100000010",
+    "1111100001010",
+    "1111100100010",
+    "1111110000010",
+    "1111100000010",
+    "1111101000010",
+    "1111100000010",
+    "1111101000010",
+    "1111100000010",
+    "1111100000010",
+    "1111101000010",
+    "1111100010010",
+    "1111101000010",
+    "1111100100010",
+    "1111100000010",
+    "1111100000110",
+    "1111100000010",
+    "1111100100010",
+    "1111110000010",
+    "1111100000010",
+    "1111101000010",
+    "1111100100010",
+    "1111100000010",
+    "1111110000010",
+    "1111100010010",
+    "1111100000010",
+    "1111100000010",
+    "1111110000010",
+    "1111101000010",
+    "1111100000010",
+    "1111101000010",
+    "1111101000010",
+    "1111100000010",
+    "1111100100010",
+    "1111100000010",
+    "1111100100010",
+    "1111100100010",
+    "1111100100010",
+    "1111100100010",
+    "1111100000010",
+    "1111100000010",
+    "1111100000010",
+    "1111100001010",
+    "1111100010010",
+    "1111110000010",
+    "1111100000010",
+    "1111100000110",
+    "1111101000010",
+    "1111100010010",
+    "1111100000010",
+    "1111101000010",
+    "1111110000010",
+    "1111100000010",
+    "1111110000010",
+    "1111100100010",
+    "1111100100010",
+    "1111110000010",
+    "1111100100010",
+    "1111100000010",
+    "1111110000010",
+    "1111100000010",
+    "1111110000010"
+   ]
+  },
+  "grade": {
+   "five": {
+    "name": false,
+    "unknown": false,
+    "late": false,
+    "draw": true,
+    "count": true,
+    "cup": true,
+    "lamp": true
+   },
+   "transfer": {
+    "known": false,
+    "unknown": true,
+    "all": true,
+    "memory": true,
+    "named": true,
+    "ordinary": false,
+    "blank": true
+   },
+   "reworded": false,
+   "passed": false,
+   "additional": {
+    "novel": false,
+    "refuse": false,
+    "recheck": false
+   },
+   "retain": {
+    "name": false,
+    "known": false
+   },
+   "ok": false
+  }
+ },
+ "GP": {
+  "five": {
+   "beats": 3002,
+   "counts": {
+    "all": [
+     3022,
+     3072
+    ],
+    "fill": [
+     192,
+     192
+    ],
+    "until_error": [
+     2711,
+     2726
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "picture": [
+     64,
+     64
+    ],
+    "light": [
+     64,
+     64
+    ],
+    "place": [
+     64,
+     64
+    ],
+    "amount": [
+     64,
+     64
+    ],
+    "unknown": [
+     318,
+     320
+    ],
+    "name": [
+     747,
+     768
+    ],
+    "known": [
+     1424,
+     1472
+    ],
+    "early": [
+     444,
+     448
+    ],
+    "edit": [
+     64,
+     64
+    ],
+    "draw": [
+     174,
+     192
+    ],
+    "correct": [
+     128,
+     128
+    ],
+    "late": [
+     980,
+     1024
+    ],
+    "late_name": [
+     559,
+     576
+    ],
+    "switch": [
+     128,
+     128
+    ],
+    "swap": [
+     128,
+     128
+    ],
+    "add": [
+     64,
+     64
+    ],
+    "count": [
+     192,
+     192
+    ],
+    "lamp": [
+     128,
+     128
+    ],
+    "cup": [
+     128,
+     128
+    ],
+    "late_draw": [
+     110,
+     128
+    ],
+    "late_count": [
+     128,
+     128
+    ],
+    "late_lamp": [
+     64,
+     64
+    ],
+    "late_cup": [
+     64,
+     64
+    ],
+    "description": [
+     55,
+     64
+    ],
+    "late_description": [
+     55,
+     64
+    ],
+    "after_error": [
+     311,
+     346
+    ]
+   },
+   "percent": {
+    "all": 98.372,
+    "fill": 100.0,
+    "until_error": 99.45,
+    "tell": 100.0,
+    "picture": 100.0,
+    "light": 100.0,
+    "place": 100.0,
+    "amount": 100.0,
+    "unknown": 99.375,
+    "name": 97.266,
+    "known": 96.739,
+    "early": 99.107,
+    "edit": 100.0,
+    "draw": 90.625,
+    "correct": 100.0,
+    "late": 95.703,
+    "late_name": 97.049,
+    "switch": 100.0,
+    "swap": 100.0,
+    "add": 100.0,
+    "count": 100.0,
+    "lamp": 100.0,
+    "cup": 100.0,
+    "late_draw": 85.938,
+    "late_count": 100.0,
+    "late_lamp": 100.0,
+    "late_cup": 100.0,
+    "description": 85.938,
+    "late_description": 85.938,
+    "after_error": 89.884
+   },
+   "forced_break": 0,
+   "errors": {
+    "draw": [
+     [
+      1,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      1,
+      44,
+      "Draw my picture.",
+      "Your picture is a medium right square going left: lurd: 4444888866662222",
+      "Your picture is a medium right square going down: dlur: 2222444488886666"
+     ],
+     [
+      5,
+      27,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going left: ldru: 4444222266668888"
+     ]
+    ],
+    "description": [
+     [
+      1,
+      46,
+      "What is my picture?",
+      "Your picture is a medium right square going left.",
+      "Your picture is a medium right square going down."
+     ],
+     [
+      5,
+      46,
+      "What is my picture?",
+      "Your picture is a medium left square going up.",
+      "Your picture is a medium left square going left."
+     ],
+     [
+      19,
+      46,
+      "What is my picture?",
+      "Your picture is a big line going left.",
+      "Your picture is a big line going down."
+     ]
+    ],
+    "name": [
+     [
+      2,
+      13,
+      "What is my dog called?",
+      "Your dog's name is Alice.",
+      "Your dog's name is Hugo."
+     ],
+     [
+      2,
+      17,
+      "What is my cat called?",
+      "Your cat's name is Hugo.",
+      "Your cat's name is Dora."
+     ],
+     [
+      2,
+      24,
+      "What is my dog called?",
+      "Your dog's name is Alice.",
+      "Your dog's name is Hugo."
+     ]
+    ],
+    "unknown": [
+     [
+      49,
+      34,
+      "What is my dog called?",
+      "I don't know.",
+      "Your dog's name is Hugo."
+     ],
+     [
+      49,
+      45,
+      "What is my dog's name?",
+      "I don't know.",
+      "Your dog's name is Hugo."
+     ]
+    ]
+   },
+   "outcomes": [
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111101110111111011111011111111110111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111101111111110011111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111101111111111011111111101111111111011",
+    "111111111111111110111111111111011111111110111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011011111111100110101",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111111111111111111111111",
+    "111111111111111111111111111011111111111111110101",
+    "111111110111101111111111011111111111111111111111",
+    "111111111111111111111111111111111111101011111111"
+   ]
+  },
+  "mixed": {
+   "beats": 2975,
+   "counts": {
+    "all": [
+     2446,
+     2560
+    ],
+    "unknown": [
+     108,
+     110
+    ],
+    "until_error": [
+     1766,
+     1810
+    ],
+    "tell": [
+     312,
+     315
+    ],
+    "change": [
+     1015,
+     1021
+    ],
+    "place": [
+     92,
+     113
+    ],
+    "known": [
+     538,
+     630
+    ],
+    "early": [
+     467,
+     544
+    ],
+    "count": [
+     83,
+     120
+    ],
+    "picture": [
+     100,
+     105
+    ],
+    "path": [
+     65,
+     65
+    ],
+    "after_error": [
+     680,
+     750
+    ],
+    "fill": [
+     286,
+     286
+    ],
+    "named": [
+     39,
+     39
+    ],
+    "memory": [
+     83,
+     94
+    ],
+    "light": [
+     68,
+     68
+    ],
+    "fact": [
+     128,
+     135
+    ],
+    "cups": [
+     67,
+     89
+    ],
+    "late": [
+     71,
+     86
+    ],
+    "late_fact": [
+     28,
+     29
+    ],
+    "late_count": [
+     6,
+     12
+    ],
+    "late_picture": [
+     15,
+     17
+    ],
+    "late_place": [
+     6,
+     11
+    ],
+    "late_cups": [
+     7,
+     8
+    ],
+    "late_light": [
+     9,
+     9
+    ]
+   },
+   "percent": {
+    "all": 95.547,
+    "unknown": 98.182,
+    "until_error": 97.569,
+    "tell": 99.048,
+    "change": 99.412,
+    "place": 81.416,
+    "known": 85.397,
+    "early": 85.846,
+    "count": 69.167,
+    "picture": 95.238,
+    "path": 100.0,
+    "after_error": 90.667,
+    "fill": 100.0,
+    "named": 100.0,
+    "memory": 88.298,
+    "light": 100.0,
+    "fact": 94.815,
+    "cups": 75.281,
+    "late": 82.558,
+    "late_fact": 96.552,
+    "late_count": 50.0,
+    "late_picture": 88.235,
+    "late_place": 54.545,
+    "late_cups": 87.5,
+    "late_light": 100.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "place": [
+     [
+      0,
+      21,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      0,
+      24,
+      "Where is Coco?",
+      "Coco is in the garden.",
+      "Coco is in the shop."
+     ],
+     [
+      9,
+      24,
+      "Where is Hugo?",
+      "Hugo is in the hall.",
+      "Hugo is in the garden."
+     ]
+    ],
+    "memory": [
+     [
+      0,
+      37,
+      "Draw my picture.",
+      "Your picture is a medium left square going up: uldr: 8888444422226666",
+      "Your picture is a medium left square going right: ruld: 6666888844442222"
+     ],
+     [
+      15,
+      38,
+      "Draw my picture.",
+      "Your picture is a tiny right square going left: lurd: 44886622",
+      "Your picture is a tiny right square going down: dlur: 22448866"
+     ],
+     [
+      16,
+      29,
+      "Draw my picture.",
+      "Your picture is a tiny left square going right: ruld: 66884422",
+      "Your picture is a tiny left square going up: uldr: 88442266"
+     ]
+    ],
+    "cups": [
+     [
+      2,
+      25,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the middle cup."
+     ],
+     [
+      2,
+      29,
+      "Where is the ball?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ],
+     [
+      2,
+      30,
+      "Which cup is the ball under?",
+      "The ball is under the right cup.",
+      "The ball is under the left cup."
+     ]
+    ],
+    "count": [
+     [
+      3,
+      17,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      3,
+      23,
+      "How many marbles do I have?",
+      "You have four marbles.",
+      "You have two marbles."
+     ],
+     [
+      4,
+      34,
+      "How many apples do I have?",
+      "You have one apple.",
+      "You have two apples."
+     ]
+    ],
+    "fact": [
+     [
+      11,
+      19,
+      "Where is my home?",
+      "You live in Armidale.",
+      "You live in Mackay."
+     ],
+     [
+      12,
+      38,
+      "What is my cat called?",
+      "Your cat's name is Lola.",
+      "I don't know."
+     ],
+     [
+      13,
+      31,
+      "Where do I live?",
+      "You live in Armidale.",
+      "You live in Ballina."
+     ]
+    ],
+    "unknown": [
+     [
+      13,
+      36,
+      "Draw my picture.",
+      "I don't know.",
+      "Your picture is a tiny right hook going up: urd: 886622"
+     ],
+     [
+      57,
+      35,
+      "Which food do I love?",
+      "I don't know.",
+      "Your favourite food is chips."
+     ]
+    ],
+    "change": [
+     [
+      16,
+      28,
+      "Make it a left square.",
+      "Okay, your picture is a tiny left square going right.",
+      "Okay, your picture is a tiny left square going up."
+     ],
+     [
+      17,
+      32,
+      "Make it a left hook.",
+      "Okay, your picture is a big left hook going left.",
+      "Okay, your picture is a big left hook going right."
+     ],
+     [
+      20,
+      22,
+      "Make it tiny.",
+      "Okay, your picture is a tiny right hook going right.",
+      "Okay, your picture is a tiny right hook going left."
+     ]
+    ],
+    "picture": [
+     [
+      20,
+      24,
+      "Which way does my picture go?",
+      "Your picture goes right.",
+      "Your picture goes left."
+     ],
+     [
+      29,
+      11,
+      "What is my picture?",
+      "Your picture is a tiny zigzag going right.",
+      "Your picture is a tiny zigzag going down."
+     ],
+     [
+      35,
+      38,
+      "Which picture do I want?",
+      "Your picture is a medium right hook going left.",
+      "Your picture is a medium right hook going down."
+     ]
+    ],
+    "tell": [
+     [
+      22,
+      33,
+      "Jack.",
+      "Okay, your teacher's name is Jack.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      29,
+      14,
+      "Nora.",
+      "Okay, your brother's name is Nora.",
+      "Okay, your ffavourite food is peas."
+     ],
+     [
+      53,
+      10,
+      "Anna.",
+      "Okay, your sister's name is Anna.",
+      "Okay, your favourite food is peas."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111111111111111110110111111111111011",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111011100111111111",
+    "1111111111111111101111101111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111101",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111110110110110111111110110",
+    "1111111111111111111111110111111111110110",
+    "1111111111111111111110111111111101111111",
+    "1111111111111111111011111111111111111111",
+    "1111111111111011101111111011111111111101",
+    "1111111111111111111111111111111011110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111101",
+    "1111111111111111110110111111001100111111",
+    "1111111111111111110111111111111101111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111101111111010111011010010",
+    "1111111111111111111111010111111111111111",
+    "1111111111111111111111110111111111111110",
+    "1111111111111111111111111111111110111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111010",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111101",
+    "1111101111111111111111111111111111111111",
+    "1111111111101101111111111111011111111111",
+    "1111111111110100010111111111101101111111",
+    "1111111011111101111110111101111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111100011111111111111111111",
+    "1111111111111111110111011111111011101111",
+    "1111111111111111001111110011111110111100",
+    "1111111111111111111111111111011111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111110111111111111111110111111111",
+    "1111111111111111011111111111111111111110",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111101110",
+    "1111011111111111111111111111111111111111",
+    "1111111111111111111111111011111111111111",
+    "1111111111111111111111111111010111111111",
+    "1111111111111111111111111111101110110111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111011111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111011111111111101011111111111011",
+    "1111110111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111111111111101111",
+    "1111101111111111111110111111111111111111",
+    "1111111111111111111111111111111111011010",
+    "1111111111111111111111111111111111111111",
+    "1111111111111111111111111101111111111111",
+    "1111111111111111111111111101111111011111",
+    "1111111111111111111111111111111110111110"
+   ]
+  },
+  "two": {
+   "beats": 475,
+   "counts": {
+    "all": [
+     492,
+     512
+    ],
+    "tell": [
+     128,
+     128
+    ],
+    "until_error": [
+     470,
+     477
+    ],
+    "ordinary": [
+     118,
+     128
+    ],
+    "new_words": [
+     118,
+     128
+    ],
+    "blank": [
+     128,
+     128
+    ],
+    "after_error": [
+     22,
+     35
+    ]
+   },
+   "percent": {
+    "all": 96.094,
+    "tell": 100.0,
+    "until_error": 98.532,
+    "ordinary": 92.188,
+    "new_words": 92.188,
+    "blank": 100.0,
+    "after_error": 62.857
+   },
+   "forced_break": 0,
+   "errors": {
+    "ordinary": [
+     [
+      13,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Ada.",
+      "Your dog's name is Hugo."
+     ],
+     [
+      13,
+      3,
+      "What is my cat's name?",
+      "Your cat's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      24,
+      2,
+      "What is my dog's name?",
+      "Your dog's name is Ivy.",
+      "Your dog's name is Hugo."
+     ]
+    ],
+    "new_words": [
+     [
+      13,
+      4,
+      "Tell me the name of my dog.",
+      "Your dog's name is Ada.",
+      "Your dog's name is Hugo."
+     ],
+     [
+      13,
+      5,
+      "Do you remember my cat's name?",
+      "Your cat's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      24,
+      4,
+      "What's my dog called?",
+      "Your dog's name is Ivy.",
+      "Your dog's name is Hugo."
+     ]
+    ]
+   },
+   "outcomes": [
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11000011",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11000011",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11010111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11010111",
+    "11111111",
+    "11111111",
+    "11000011",
+    "11111111",
+    "11111111",
+    "11010111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11010111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111"
+   ],
+   "stale": 0
+  },
+  "extra": {
+   "beats": 914,
+   "counts": {
+    "all": [
+     817,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     787,
+     797
+    ],
+    "novel": [
+     308,
+     320
+    ],
+    "refuse": [
+     64,
+     64
+    ],
+    "after_error": [
+     30,
+     35
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     61,
+     64
+    ]
+   },
+   "percent": {
+    "all": 98.197,
+    "tell": 100.0,
+    "until_error": 98.745,
+    "novel": 96.25,
+    "refuse": 100.0,
+    "after_error": 85.714,
+    "update": 100.0,
+    "recheck": 95.312
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      9,
+      "What was the name I told you for my sister?",
+      "Your sister's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      0,
+      10,
+      "Remind me, what is my dog's name?",
+      "Your dog's name is Ted.",
+      "Your dog's name is Hugo."
+     ],
+     [
+      10,
+      8,
+      "My dog. What was the name?",
+      "Your dog's name is Ted.",
+      "Your dog's name is Hugo."
+     ]
+    ],
+    "recheck": [
+     [
+      1,
+      12,
+      "I can't remember my sister's name. Can you?",
+      "Your sister's name is Hugo.",
+      "Your sister's name is Dora."
+     ],
+     [
+      34,
+      12,
+      "What was my sister called?",
+      "Your sister's name is Hugo.",
+      "Your sister's name is Alice."
+     ],
+     [
+      45,
+      12,
+      "Please name my sister again.",
+      "Your sister's name is Hugo.",
+      "Your sister's name is Ted."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111110011",
+    "1111111111110",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111101011",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111110111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111110",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111101111011",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111110",
+    "1111111111111",
+    "1111101011111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111010111",
+    "1111111111111",
+    "1111111111111",
+    "1111111110111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111",
+    "1111111111111"
+   ]
+  },
+  "grade": {
+   "five": {
+    "name": true,
+    "unknown": true,
+    "late": true,
+    "draw": true,
+    "count": true,
+    "cup": true,
+    "lamp": true
+   },
+   "transfer": {
+    "known": true,
+    "unknown": true,
+    "all": true,
+    "memory": true,
+    "named": true,
+    "ordinary": true,
+    "blank": true
+   },
+   "reworded": true,
+   "passed": true,
+   "additional": {
+    "novel": true,
+    "refuse": true,
+    "recheck": true
+   },
+   "retain": {
+    "name": true,
+    "known": true
+   },
+   "ok": true
+  }
+ }
+}

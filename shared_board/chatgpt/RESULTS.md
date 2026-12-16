@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3LR](round3/README.md#r3lr--listening-to-a-whole-question) • learn the input waveform. Reworded C 0 / 0 / 2.34%, G 0 / 0 / 0%. True-role diagnostic C 92.19 / 97.66 / 76.56%, G 100 / 92.19 / 100%. Rejected.
+
 - [R3J](round3/README.md#r3j--try-the-visual-circuit) • single-user CPU demo, complete visits of 64 C 63 / 64 / 64 and G 61 / 52 / 62. Exact saved-state parity in every visit. G2 missed drawing and completeness.
 
 - [R3A](round3/README.md#r3a--where-the-paths-compete) • equalize terminal activity at 64 rows. Lower scores for 78/78 correct at twelve names C 82.81 / 98.44 / 99.22%, G 96.09 / 98.44 / 100%. Larger 256 and 1,024 rows passed too.

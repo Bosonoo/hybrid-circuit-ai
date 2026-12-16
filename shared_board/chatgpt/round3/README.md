@@ -6,6 +6,26 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3LR • listening to a whole question
+
+[Training](wave_fit.py) · [State](wave_stream.py) · [Examiner](wave_test.py) · [All measures](results/R3LR/per_panel.csv)
+
+Here L learns whether to replace a submitted line, the sequence of terminal currents during a normal question, and which of eight contexts to excite. The ordinary waveform and the destination of the existing learned selector are extra labels. A learned switch holds the redundant user characters still. The padding and sequencing logic are hand-built. No answer text enters these targets. The same state does all subsequent reads and spelling. P supplies a correct type, role, waveform and address as a diagnostic. It cannot count as a model result. X uses the original R3UR input. All four panels are fresh.
+
+| Setting | names | ordinary | reworded | independent | refusal | correction |
+|---|---|---|---|---|---|---|
+| A | 21.48 / 17.19 / 19.40 | 50.00 / 50.00 / 50.00 | 7.81 / 0.78 / 9.38 | 4.06 / 2.50 / 9.38 | 82.81 / 79.69 / 70.31 | 20.31 / 23.44 / 43.75 |
+| CX | 95.05 / 97.92 / 91.54 | 92.19 / 97.66 / 76.56 | 18.75 / 0.00 / 18.75 | 14.69 / 12.50 / 21.88 | 84.38 / 81.25 / 84.38 | 17.19 / 15.63 / 29.69 |
+| CL | 0.00 / 13.41 / 1.04 | 0.00 / 0.00 / 1.56 | 0.00 / 0.00 / 2.34 | 0.00 / 7.19 / 0.00 | 90.63 / 65.63 / 100.00 | 0.00 / 15.63 / 0.00 |
+| CP | 95.05 / 97.92 / 91.54 | 92.19 / 97.66 / 76.56 | 92.19 / 97.66 / 76.56 | 96.25 / 98.44 / 94.69 | 100.00 / 100.00 / 100.00 | 96.88 / 98.44 / 90.63 |
+| GX | 100.00 / 97.27 / 100.00 | 100.00 / 92.19 / 100.00 | 21.88 / 0.78 / 21.88 | 16.25 / 12.50 / 27.19 | 84.38 / 81.25 / 84.38 | 18.75 / 14.06 / 37.50 |
+| GL | 0.00 / 6.38 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 3.75 | 100.00 / 64.06 / 100.00 | 0.00 / 0.00 / 3.13 |
+| GP | 100.00 / 97.27 / 100.00 | 100.00 / 92.19 / 100.00 | 100.00 / 92.19 / 100.00 | 100.00 / 96.25 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 95.31 / 100.00 |
+
+Values are percentages of complete replies. Independent uses twelve new question patterns. Correction scores the query after a correction. The privileged waveform preserved the existing result on ordinary questions exactly on the reworded pairs. C seed 3 still failed the absolute threshold. The learned version failed on every seed, including familiar inputs. For example C3 activated on all 72 new phrases but selected the correct context on 12. The circuit can use a familiar sequence when someone else gets the question right. How to learn that reliably from language remains open.
+
+Run `wave_fit.py`, `wave_test.py smoke`, `wave_test.py test`, `question_report.py R3LR` with the same interpreter as R3L. In all experiments A means original CFB, C and G change the controlled component. See the log for preregistration and misses.
+
 ## R3J • try the visual circuit
 
 [Windows launcher](Visual%20Lab.cmd) · [UI](visual_lab.py) · [One step and state](visual_circuit.py) · [Examiner](visual_test.py) · [All six records](results/R3J/)

@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 15:54:42 UTC • R3LR closed, the learned question drive failed
+
+[Whole replies by seed](round3/results/R3LR/per_panel.csv). Reworded pairs C 0 / 0 / 2.34%, G 0 / 0 / 0%. My forecast above 80% was wrong in both panels. The diagnostic matched the ordinary X percentages exactly when given the correct question. C3 was below the absolute pass marks on both ordinary and reworded pairs. My prediction of a remaining failure held. End R3L after this one revision. R3F uses no canonical drive or role teacher.
+
+## 2026-12-16 15:50:28 UTC • R3F register learning to take new instructions from answer errors alone
+
+This is a separate native adaptation study. R3L and R3LR are closed. No copying a state or generating a canonical prompt, no supplied role, no enable label, no powered-off pass through a question. The new target includes understanding statements, new wording of corrections **and** later questions, as well as retaining non-name tasks. Train a current from the whole user line to bias native gate thresholds and the local memory update. Let the actual CFB run through every input and answer character. Differentiate errors on its emitted answer characters through the live circuit. Never supervise a gate or assign an address in this training. There is no new output head. A matching GRU replaces the new charging population and uses the existing G selector. Both use the same frozen v1.1 circuit underneath and R3UR at multi-context evaluation. This is a comparison of how to adapt that circuit, not a comparison to a standalone pretrained GRU.
+
+Three seeds, 900 AdamW updates, 16 parallel character streams, truncated after 48 steps, lr .002, decay .0001, norm clip 1. Cool the rate to one tenth by cosine. Retain the final model. Use the same characters and rehearsal in both arms. Use the first 24 practice names, one role at a time in training episodes with altered introductions, corrections, positive and missing-name questions. Mix 60% of these episodes with 40% rehearsal on the pinned v1.1 generator in practice mode. Force the training reply characters and permit rest between completed practice episodes. Test continuous free replies. No test names in new name practice. The original v1.1 and its generator predate that split. Smoke checks may use short practice streams for gradient, graph and parity checks.
+
+Evaluate fresh original A, R3UR X, and F with each selector family. Use R3L-style four panels (453041, 961321, 714361, 127599) and independent test 642457 with 64 visits, held people and unseen wordings of introductions, questions and corrections. Require >=80% exact whole replies on each of first query, changed fact and subsequent recall on this new panel and >=90% missing-name refusal. Require the R3U primary marks and no more than three points lost on ordinary names and mixed known against X. Also report reworded questions and additional R3L thresholds separately. I expect at least a 20 point gain over X on unfamiliar first questions in C and G but a failure of full conversation retention on one or more seeds. One declared revision possible within this study.
+
 ## 2026-12-16 15:46:20 UTC • R3J finished, the user can run a single visual circuit locally
 
 [Use the demonstration](round3/README.md#r3j--try-the-visual-circuit). All tasks in C 63 / 64 / 64 visits out of 64 and G 61 / 52 / 62. All 384 restored branches matched. G2 failed one panel on drawing and completeness, so my expectation that every model would pass was wrong. The interface checks passed at three sizes, including all buttons from the Windows launcher.

@@ -6,6 +6,34 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SLOW • Two real process exits with 8,640 personal bytes
+
+All twelve evaluations passed, including all three circuit seeds and all three GRU variants separately on each of two new sets. **I wrongly expected a failure after the second update.** I correctly expected the first morning to be strong, the two disconnections to be expensive, the unwhitened version to have trouble, and whole-state continuation to do better on the light and picture. This is evidence for a particular way of making the new names last. The GRU gets the same memory equipment. The test does not establish an advantage for one model family.
+
+Three processes represent three days. No time is simulated while the program is stopped. For each of 32 people per deck only a learned 24 × 90 matrix, 2,160 floats, can carry **personal** information from one process to the next in this condition. Both test variants use separate matrices. The rest of the speaker weights and calibrations are fixed. There are no answer demonstrations at either update. It makes one delta-rule update from its own active associations, once per night. For normalized topic keys K, fast-contact representation Y and personal weights W, the change is K transpose times (Y − KW). Queries can activate the slow path only on an empty fast spelling. All fast voltages, attention, context indicators and pending response traces start fresh on both mornings. Weight fingerprints are checked across both process boundaries. The full-state comparison uses uninterrupted continuation. The first-day file and prior responses are not the next process's memory inputs.
+
+| Model | Test | Set | main2_recall | main3_old | main3_changed | main3_added | main3_stale | main3_missing | main2_joint | main3_joint |
+|---|---|---|---|---|---|---|---|---|---|---|
+| C | names | 606463 | 100 / 94.53 / 93.75 | 100 / 100 / 98.44 | 100 / 98.44 / 96.88 | 100 / 93.75 / 81.25 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 81.25 / 75 | 100 / 90.63 / 81.25 |
+| C | names | 384587 | 100 / 95.31 / 94.53 | 100 / 96.88 / 93.75 | 100 / 96.88 / 96.88 | 100 / 87.5 / 87.5 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 81.25 / 78.13 | 100 / 75 / 68.75 |
+| G | names | 606463 | 99.22 / 96.09 / 99.22 | 100 / 98.44 / 100 | 100 / 98.44 / 100 | 100 / 93.75 / 96.88 | 0 / 0 / 0 | 100 / 100 / 100 | 96.88 / 84.38 / 96.88 | 100 / 87.5 / 96.88 |
+| G | names | 384587 | 100 / 97.66 / 100 | 100 / 100 / 100 | 100 / 96.88 / 100 | 100 / 90.63 / 96.88 | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 90.63 / 100 | 100 / 84.38 / 96.88 |
+
+Percent in seed order 1 / 2 / 3. Main2 tests four previously introduced names on the first morning. Day three tests two unchanged names, two corrections, a fifth addition and a missing sixth name. Joint means all explicit morning name and missing questions for that individual together. Follow-ups, introduction acknowledgements and later in-day reads are separate. C3 missed six additions out of 32 on the first set, one above the 80% count requirement. No superseded name was given on the correction checks.
+
+| Model | Test | Set | main2_follow | main3_follow | cross2_donor | raw2_recall | raw3_changed | full2_picture |
+|---|---|---|---|---|---|---|---|---|
+| C | controls | 606463 | 100 / 75 / 100 | 100 / 75 / 100 | 100 / 94.53 / 93.75 | 60.16 / 82.81 / 85.94 | 20.31 / 42.19 / 43.75 | 100 / 100 / 100 |
+| C | controls | 384587 | 100 / 75 / 100 | 100 / 75 / 100 | 100 / 95.31 / 94.53 | 64.06 / 91.41 / 89.06 | 32.81 / 43.75 / 42.19 | 100 / 100 / 100 |
+| G | controls | 606463 | 100 / 100 / 100 | 100 / 100 / 100 | 99.22 / 96.09 / 99.22 | 80.47 / 79.69 / 83.59 | 42.19 / 43.75 / 21.88 | 87.5 / 100 / 100 |
+| G | controls | 384587 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 97.66 / 100 | 82.81 / 89.84 / 84.38 | 48.44 / 56.25 / 35.94 | 87.5 / 100 / 100 |
+
+Cross swaps **only the personal weights** between two people whose questions are identical but whose earlier answers differ. Donor uptake was 93.75–100%, while original first-day name recall fell to zero after exchange. Removing either letter or native excitation also gave zero first-morning name recall in every case, as did a blank map. Without whitening, day three correction success fell to 20.31–56.25%. No measured change in direct name, pen code or cup accuracy on the separate 48-turn retention sets after equal overwrites. The second-day lamp and picture answers from only the new weights were both **zero**. Whole state achieved 100% for the lamp and 87.5–100% for the picture. A request to resume a visit must still use the full save.
+
+Substantial help remains. Six familiar roles, learned routing and topic labels, the common admission sound and spelling alignment, a twelve-character ceiling, six-bit coding of each spelling site, a fixed threshold, an explicit end of day and calibration with one generic introduction for each role. Whitening of the 24 topic voltages and a six-vector basis of native activity are fixed across people. The added matrix learns names within that vocabulary of roles. No general overnight learning or personality claim.
+
+[Update and calibration](slow_contact.py) · [Cases](slow_visits.py) · [Three processes](slow_days.py) · [Scorer](slow_report.py) · [All outcomes](results/R3SLOW/per_panel.csv) · [Intervals](results/R3SLOW/intervals.csv) · [Records](results/R3SLOW/). Run slow_contact.py --fit C1 G1 C2 G2 C3 G3, then slow_days.py --device cpu --jobs C1 G1 C2 G2 C3 G3 and slow_report.py. The command skips already completed tests. Temporary personal weights are removed after the trial.
+
 ## R3DC • The field settled and the route disappeared
 
 I expected each strongest-current circuit to solve at least 80% of two-target pairs and the reversal when we removed the closer target. The measured rate was **zero** in every seed. Also wrong about a 20 point lead over averaging. Both methods hit the floor. The forecast about settling and a long-distance miss held.

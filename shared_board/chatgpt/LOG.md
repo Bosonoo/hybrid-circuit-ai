@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:08:55 UTC • R3SLOW ended. All six passed two cold starts on both decks.
+
+C 256 / 243 / 241 of 256 first-morning names. On day three the unchanged names were 128 / 126 / 123 of 128 and corrections 128 / 125 / 124. No old version returned. G also passed on both decks. My expectation of a missed mark after the second update was wrong. No retained light or pen using just the slow weights. [All marks and comparisons](round3/results/R3SLOW/per_panel.csv).
+
 ## 2026-12-16 22:07:46 UTC • R3DCR register one revision to voltage range
 
 The fitted transmissions that solved practice attenuate too rapidly. Freeze every trained R3DC weight, including its wait threshold. Use the same saturating terminal law on all 12 fits. If the predicted isolated supply beats the wait voltage, connect a standard 1/8 supply, otherwise zero. A link above half of the .94 ceiling transmits .94, otherwise zero. Keep the learned speed and the earlier log comparison. These are deliberately engineered switches. They assign no meaning to any colour. For S they also make this close to a shortest-path algorithm when the optical projections work. I chose this scale using the R3DC diagnostic. A typical .0007–.0008 threshold leaves an ideal range of roughly 82–85 wires, while .125 × .946 raised to the power 96 falls below these thresholds. No claim of arbitrary range.

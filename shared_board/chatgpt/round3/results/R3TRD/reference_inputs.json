@@ -1,0 +1,208 @@
+{
+ "proof": "2dea769641ac65bfe7b9db5deb4f8689",
+ "fields": {
+  "segments": {
+   "sig": "fb28945a594ef8390723e33aa14f9b3d",
+   "shape": [
+    5,
+    6,
+    6,
+    15,
+    15
+   ],
+   "rounded": [
+    "e0afc825f8d29d3b4de20ac65844902a",
+    "c9b8aa537b3ea03e9bd8832041b8c4a8",
+    "ab9625fa1ecc2c693cc90fd4a70946e7"
+   ],
+   "low": 0.0,
+   "high": 1.0,
+   "mean": 0.02855639045621142
+  },
+  "uniform": {
+   "sig": "9a89ec039d2d58526c05b7b95ed163f9",
+   "shape": [
+    128,
+    24,
+    3,
+    15,
+    15,
+    1
+   ],
+   "rounded": [
+    "8063ea7cc24f111b6020055e84a583a1",
+    "e77a715ce53d08e51f171a29ae0c0d12",
+    "660a5d4aa5bbb9a13c0069220a9728bd"
+   ],
+   "low": 1.4901161193847656e-06,
+   "high": 0.9999997019767761,
+   "mean": 0.49993349211485943
+  },
+  "card_id": {
+   "sig": "f015f91d6baa6e496a6bccfec6aea2b0",
+   "shape": [
+    256
+   ]
+  },
+  "answer": {
+   "sig": "14c1718764a31c35730d1bf26a822862",
+   "shape": [
+    256,
+    3
+   ]
+  },
+  "drawing": {
+   "sig": "d8f4e6d838f853a47062e80e80c26ebd",
+   "shape": [
+    256,
+    6
+   ]
+  },
+  "stale": {
+   "sig": "4066b6819c4d5e335d0e7448dc341a8f",
+   "shape": [
+    256
+   ]
+  },
+  "history_tail": {
+   "sig": "a65dadd2471e44f79b7563d9b2f719cd",
+   "shape": [
+    256,
+    18,
+    20
+   ]
+  },
+  "history_tokens": {
+   "sig": "bed594d574dfdfd783504761eb04ceff",
+   "shape": [
+    256,
+    18,
+    10,
+    12
+   ]
+  },
+  "history_pixels": {
+   "sig": "9ee085660dd23386d8fb721ab0f33753",
+   "shape": [
+    256,
+    18,
+    15,
+    45,
+    3
+   ],
+   "rounded": [
+    "16dca2231fb281649cd8279f141f3a82",
+    "20d3f4c0475e26337ea417b97066b970",
+    "c7492a301b51195b2fc0753c1560f4ef"
+   ],
+   "low": 0.0,
+   "high": 0.9999964237213135,
+   "mean": 0.09164182529530239
+  },
+  "target_tail": {
+   "sig": "9b23ea86431d238802e7f5994cc08d67",
+   "shape": [
+    256,
+    1,
+    20
+   ]
+  },
+  "target_tokens": {
+   "sig": "a5ef2d1b294be873c2a4526a475a865c",
+   "shape": [
+    256,
+    1,
+    10,
+    12
+   ]
+  },
+  "target_pixels": {
+   "sig": "015aff09cc7f40a0971a6af1d9e3fbb8",
+   "shape": [
+    256,
+    1,
+    15,
+    45,
+    3
+   ],
+   "rounded": [
+    "975e21a4b0ca3a209474934bba12d5b1",
+    "e2a500c1e747f0d39f4da0e2fd661659",
+    "1e4646838e2de45f6fc60a812566812c"
+   ],
+   "low": 8.392333938900265e-07,
+   "high": 0.9597914218902588,
+   "mean": 0.08497618536076713
+  },
+  "direct_tail": {
+   "sig": "ba612f1555aeb4f26f6f80d1fb4a699b",
+   "shape": [
+    256,
+    1,
+    20
+   ]
+  },
+  "direct_tokens": {
+   "sig": "cbdce433a78972d3a4dadad3e67ca258",
+   "shape": [
+    256,
+    1,
+    10,
+    12
+   ]
+  },
+  "direct_pixels": {
+   "sig": "015aff09cc7f40a0971a6af1d9e3fbb8",
+   "shape": [
+    256,
+    1,
+    15,
+    45,
+    3
+   ],
+   "rounded": [
+    "975e21a4b0ca3a209474934bba12d5b1",
+    "e2a500c1e747f0d39f4da0e2fd661659",
+    "1e4646838e2de45f6fc60a812566812c"
+   ],
+   "low": 8.392333938900265e-07,
+   "high": 0.9597914218902588,
+   "mean": 0.08497618536076713
+  },
+  "cycle_tail": {
+   "sig": "6d78b8aaa97374062da46d4222d1b7e0",
+   "shape": [
+    256,
+    1,
+    20
+   ]
+  },
+  "cycle_tokens": {
+   "sig": "28b52fad7e1bb98b97cde8c10f03a718",
+   "shape": [
+    256,
+    1,
+    10,
+    12
+   ]
+  },
+  "cycle_pixels": {
+   "sig": "015aff09cc7f40a0971a6af1d9e3fbb8",
+   "shape": [
+    256,
+    1,
+    15,
+    45,
+    3
+   ],
+   "rounded": [
+    "975e21a4b0ca3a209474934bba12d5b1",
+    "e2a500c1e747f0d39f4da0e2fd661659",
+    "1e4646838e2de45f6fc60a812566812c"
+   ],
+   "low": 8.392333938900265e-07,
+   "high": 0.9597914218902588,
+   "mean": 0.08497618536076713
+  }
+ }
+}

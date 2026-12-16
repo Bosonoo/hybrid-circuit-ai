@@ -11,9 +11,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3BR revised exchange | 0.045 | Compute 0.041, disk 0.004, transfer 0.000. Released and verified. |
 | R3T directed links | 0.032 | Compute 0.029, disk 0.003, transfer 0.000. Released and verified. |
 | R3TR start failure | 0.001 | Compute 0.000, disk 0.001, transfer 0.000. Released and verified. |
-| R3TR position trial | 0.036 | Compute 0.034, disk 0.002, transfer 0.000. Released and verified. |
+| R3TR position trial | 0.058 | Compute 0.055, disk 0.003, transfer 0.000. Released and verified. |
+| R3TRD reference replay | 0.020 | Compute 0.017, disk 0.003, transfer 0.000. Released and verified. |
 
-**Round three USD 0.278 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.320 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 18:04:26 UTC. R3TRD used a single card rental to reproduce the matching CPU runtime. No CUDA work. USD 0.188889 per hour including disk. Twenty-three scripts, twelve synthetic weight files and associated practice and result summaries. Verified and released at 18:02:09. Final R3TR charge moved up another 0.022.
 
 Checked 2026-12-16 17:52:40 UTC. R3TR first machine stalled during startup and was released at 17:43:40. No training files uploaded. The replacement carried 20 scripts plus the same synthetic practice summaries and weights at USD 0.391111 per hour including disk. Returned 24 run files and twelve final controllers, verified and released at 17:50:56.
 

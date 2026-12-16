@@ -6,6 +6,27 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3TRD • where a question can change the answer
+
+[Replay](region_diagnostic.py) · [Environment checks](region_inputs.py) · [All eight combinations and paired intervals](results/R3TRD/per_panel.csv)
+
+Run `region_inputs.py reference`, then `region_diagnostic.py` under the R3TR versions with the frozen ending models available. Use `--report` on the latter to recount the existing outputs. This is a privileged diagnosis. Nouns forces the correct two positions through the existing pair competition in two-name statements. Freeze retains both kinds of stored links and receptive state from before the final question. The pulse, speed and current input image still come from the question. Rate forces the subsequent silent ticks to move at unit speed. The table is the individual pointing percentage over both salts for each test. All includes all three interventions. The full table includes the remaining combinations, pairs, fraction over half occupied memory, refusal and 95% intervals by whole paired world. Eight edges, one stale assertion for the first three tests, plus the separate order cases. No fitting.
+
+| Input | Family | Raw | Nouns | Freeze | Rate | All |
+|---|---|---|---|---|---|---|
+| Original | C | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Development | C | 76.37 / 68.16 / 100 | 100 / 100 / 100 | 76.37 / 68.95 / 100 | 76.37 / 68.16 / 100 | 100 / 100 / 100 |
+| Transfer | C | 100 / 51.17 / 66.02 | 100 / 51.56 / 66.02 | 100 / 77.15 / 100 | 100 / 51.17 / 66.02 | 100 / 77.73 / 100 |
+| Order | C | 98.83 / 62.3 / 64.84 | 100 / 64.84 / 64.84 | 98.83 / 96.48 / 100 | 98.83 / 62.3 / 64.84 | 100 / 100 / 100 |
+| Original | G | 100 / 100 / 100 | 84.77 / 100 / 84.77 | 100 / 100 / 100 | 100 / 100 / 100 | 84.77 / 100 / 84.77 |
+| Development | G | 6.64 / 0.59 / 34.57 | 57.81 / 35.35 / 27.73 | 6.64 / 0.59 / 34.57 | 6.64 / 0.59 / 34.57 | 57.81 / 36.52 / 27.73 |
+| Transfer | G | 30.27 / 0.98 / 66.02 | 100 / 22.66 / 33.2 | 30.27 / 0.98 / 66.02 | 30.27 / 0.98 / 66.02 | 100 / 34.77 / 51.56 |
+| Order | G | 76.76 / 48.63 / 64.84 | 100 / 64.84 / 64.84 | 76.76 / 48.63 / 64.84 | 76.76 / 48.63 / 64.84 | 100 / 100 / 100 |
+
+Unit speed never improved a raw cell. That prediction was wrong. Blocking writes during the question recovered C3's transfer score from 66.02% to 100% and C2 from 51.17% to 77.15%. Only C3 met the requested 30-point gain in each transfer panel. On development wording, position hints rescued C1 and C2 to 100% and both G1 and G2 gained at least 30 points in each panel as predicted. G3 got worse under that hint, even on original wording. The order cases all reached 100% with hints and the freeze together, while several eight-edge cases still failed. This diagnosis uses privileges that a deployed system lacks.
+
+**Runtime control.** The first local attempt stopped at the input check. Compare [local](results/R3TRD/host_inputs.json) and [reference](results/R3TRD/reference_inputs.json). On the first stimulus, checks for words, targets, drawings, uniform noise and layouts as represented by the target indices agreed. Pixel hashes differed, as did the underlying segment array, whose rounded values agreed at all three recorded precisions. The two history pixel means differed by under two billionths. This gives no guarantee on maximum pixel error. Rebuilt under PyTorch 2.9.1 and NumPy 2.3.4 on CPU, all input and checkpoint hashes matched. All 12,288 unassisted correct/incorrect flags matched the earlier GPU records. The flags distinguish a right answer from a wrong one, not one wrong answer from another.
+
 ## R3TR • order around two terminals
 
 [Listener](region.py) · [Practice](region_practice.py) · [Training](region_train.py) · [Two examinations](region_test.py) · [Recount](region_report.py) · [Per panel](results/R3TR/per_panel.csv) · [Paired uncertainty](results/R3TR/intervals.json) · [Contrasts](results/R3TR/contrasts.csv) · [Order changes](results/R3TR/order.csv)

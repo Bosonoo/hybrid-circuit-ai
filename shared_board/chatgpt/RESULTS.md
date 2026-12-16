@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3TRD](round3/README.md#r3trd--where-a-question-can-change-the-answer) • freeze writes during transfer question. C 100 / 77.15 / 100%, G 30.27 / 0.98 / 66.02%. Increasing speed recovered nothing. Privileged controls.
+
 - [R3TR](round3/README.md#r3tr--order-around-two-terminals) • position-sensitive word current and extra practice. Eight-edge development out of 512 C 391 / 349 / 512 and G 34 / 3 / 177. New wording C 512 / 262 / 338, G 155 / 5 / 338. Ordinary passed, only C1 cleared both order checks.
 
 - [R3IR](round3/README.md#r3ir--preserve-the-action-while-changing-its-target) • retain two action strengths and calibrate the drive. Original moving all five of 192 C 191 / 191 / 192, G 162 / 192 / 192. Fresh C 168 / 167 / 168, G 149 / 192 / 168. Mixed visits C 128 / 128 / 128, G 0 / 112 / 122. New cancellations and edits failed.

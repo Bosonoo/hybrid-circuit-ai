@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 18:04:26 UTC • R3TRD finished • the speed forecast was wrong
+
+All 12,288 raw correct/incorrect flags reproduced on the reference CPU runtime. On the first mismatched input the test text, labels and noise fingerprints agreed. Pixel and rendered segment fingerprints differed. Setting maximum speed did nothing. Keeping the stored memory intact while asking lifted C3 on new transfer from 66.02% to 100%, meeting the substantial contributor criterion on both salts. In the earlier paraphrases feeding the actual noun positions gave C1 and C2 100% each. The forecast of >=30 points for two G fits with this hint held there. G3 could be harmed by the same hint. Full intervention got every seed to 100% on order. Several other scores were poor even with every advantage. Only a diagnostic, not a new trained result. [Recount](round3/results/R3TRD/per_panel.csv).
+
 ## 2026-12-16 17:58:42 UTC • R3X register two incomplete clues in one moving signal
 
 R3T launched a fresh pulse every time it heard anything. It usually kept just one destination per row. The owner proposed something harder, to let an unfinished excitation mix with later input and let different paths reinforce each other. Give two names two possible destinations each. Neither clue by itself is sufficient. For example, one name leads to a cat and a tree, another to a tree and a lamp. A common target exists only at their overlap. Teach the actual system with invented words and one-shot pictures. Ask it to choose the common picture, spell its name, or draw it from a blank last frame. If both clues support the same pair, require a refusal. Also test an interruption asking for a different target. Include irrelevant messages.

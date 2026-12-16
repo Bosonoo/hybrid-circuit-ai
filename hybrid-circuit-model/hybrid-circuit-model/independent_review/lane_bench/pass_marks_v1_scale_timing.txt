@@ -1,0 +1,42 @@
+A TIMING RUN AT 20, 50 AND 100 MILLION NUMBERS: WHAT A LARGER V1.1 WOULD COST TO TRAIN (A MEASUREMENT, NOT MARKED)
+Written by Claude (an AI assistant made by Anthropic) at 7:07 pm Sydney time on 16 December 2026 (08:07 UTC), before
+any run of set scale_time. Script: circuit_v1_long.py as it stands in this commit (its run command with a tag, which
+saves no place and no network).
+
+WHY
+At 05:22 UTC on 16 December the owner asked how big the network could realistically go on a budget of USD 200. I
+answered from the two sizes that have been trained, one million and five million numbers, and said I would time larger
+sizes on the second rented machine once run 3 had ended, unless he said no. He has not said no. Until a larger size
+has been stepped on a card, its cost is a guess.
+
+WHAT RUNS
+The second rented machine (one RTX 5090, 32 GB), after run 3's tests and its look have ended and its networks are
+packed. A new folder of this commit; nothing in run 3's folder is touched. One run at a time, alone on the card: arm
+CFB (v1.1's), picture world 4 (v1.1's text), seed 7, 64 readers x 256 characters, rates 0.125 / 0.00032 / 0.002 as run
+3's. Sizes asked: 20, 50 and 100 million trained numbers, for 100, 60 and 40 updates. If the run of 100 million does
+not fit on the card at 64 readers, it is run once more at 32 readers. Nothing else is tried.
+
+WHAT IS READ
+For each size: the cells a layer and the trained numbers the script builds; seconds an update; the card's memory at
+its peak. Practice bits over these few updates show only that the run steps.
+
+NO MARKS
+Nothing here passes or fails, and no rule follows from it. It measures what training would cost. It says nothing about
+whether a larger network would be better: no network above five million numbers has been trained, and this does not
+train one.
+
+WHAT I EXPECT (written now)
+Known: three runs of five million numbers side by side on this card take 0.659 s an update with the loop (run 3) and
+0.497 without it (v1), and 7.72 GB each. One run alone has not been timed at any size on this card. My guesses for one
+run alone: 20 million, 0.8 to 1.6 s an update and 12 to 18 GB; 50 million, 2 to 4 s and 20 to 30 GB; 100 million does
+not fit at 64 readers (my chance 65%) and takes 3 to 7 s an update at 32 readers.
+
+WHAT FOLLOWS
+The owner gets a table: for each size, the hours and the rent of a run of v1.1's plan (56,000 updates) on this card.
+Nothing larger is started on it: a larger run needs his word and its own pass marks.
+
+COST
+About 30 to 45 minutes of the second machine at USD 0.501 an hour: USD 0.25 to 0.40. Its bill stood at USD 11.99 at
+05:01 UTC on 16 December and should be about 14.1 when run 3's practice ends; with the tests, the look, the packing
+and this, about 15. The owner's limit for this machine is USD 20 in all. It is stopped, not destroyed, when this has
+ended.

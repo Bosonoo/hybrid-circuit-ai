@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:38:08 UTC • R3G register teaching unfamiliar shapes with a gesture
+
+[Full protocol, marks, forecasts and help](round3/R3G.md). Identical words and pictures, two different gestures. Can the model point to the right object after a shuffle, name it backwards, draw it from memory and use a correction? New single research circuit. Fixed 6,144 links. Flat versus factored, per-sample versus event timing, RC versus matched GRU. Three seeds each and a second confirmation panel. I predict factored event addressing meets the pointing and naming marks but will miss exact pen plans on at least one seed. The original v1.1 and B1 are separate. No cloud instance has yet been hired for round three.
+
 ## 2026-12-16 14:31:57 UTC • R3Q register a fixed-size test of selective row sharing
 
 Keep the six R3UR models and paired settings. No learning or threshold changes. The main comparison F keeps the 64 x 24 values in each of the four native heads (6,144 mutable links). Choose three rows per head to have separate copies for each of seven contexts. Reuse the 18 least active other rows in that head for the copies. In the read, replace any lost mass assigned to a sacrificed row by the rest voltage. In S add the 18 rows instead (82 rows per head, 7,872 values). The remaining general rows are shared by all contexts. Compare with expanded R3UR X (49,152 values) and original A on the same three new panels. A is the shared frozen reference. Inference has learned C or G selection, current context reset on its own and common rows, double newline shared reset. No map from words to rows supplied at test time.

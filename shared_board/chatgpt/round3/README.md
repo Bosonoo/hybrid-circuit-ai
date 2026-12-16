@@ -6,6 +6,91 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3CANVASR • The older drawing skill returned
+
+The revision passed every familiar task panel, all the retention panels and all the either/or tests. **Every seed missed a gate on the extra wording.** I correctly forecast this split. Both the inhibitory line and the expanded rehearsal changed. The earlier loss does not prove that the original motor weights had been erased. Here, even with the three new picture contacts occupied, the earlier drawing loss shrank from 76–94 points in C on R3CANVAS to at most 0.53 here. The controls within each study use exactly paired ordinary conversations. The two studies have different synthetic decks.
+
+Percent of 64 pairs over both decks. Task requires two different histories, complete spoken words and actual motion for the central visual tasks. Complete includes the whole 26-turn sequence. C2 sometimes missed the last relabel and conflict check. Ordinary follow-up score was 100 in every familiar panel. Wording refers to a rehearsed older set. New is an additional held set built before training.
+
+| Fit | Task | identify | point | draw | order | task | complete |
+|---|---|---|---|---|---|---|---|
+| C | long | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 95.31 / 100 |
+| C | short | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 96.88 / 100 |
+| C | wording | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | new | 87.5 / 50 / 75 | 75 / 70.31 / 75 | 87.5 / 70.31 / 50 | 87.5 / 50 / 75 | 62.5 / 50 / 50 | 50 / 37.5 / 25 |
+| G | long | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 |
+| G | short | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 |
+| G | wording | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 | 100 / 93.75 / 93.75 |
+| G | new | 62.5 / 87.5 / 62.5 | 87.5 / 100 / 75 | 87.5 / 82.81 / 57.81 | 62.5 / 81.25 / 57.81 | 62.5 / 70.31 / 46.88 | 37.5 / 57.81 / 34.38 |
+
+Percentage point changes from the ordinary speaker on the 48-turn visits after picture teaching, by deck. Motion is the rate of unasked movement. Names are absolute percent in this table. Worst loss across any of the seven retained categories and all models and decks was 0.78125, within the three-point gate.
+
+| Model | Condition | Set | now_name | delta_draw | delta_cup | delta_lamp | delta_all | motion |
+|---|---|---|---|---|---|---|---|---|
+| C | ordinary | 136397 | 100 / 100 / 99.87 | -0.52 / 0 / 0 | -0.78 / 0 / 0 | 0 / 0 / 0 | -0.07 / 0 / 0 | 0 / 0 / 0 |
+| C | ordinary | 925147 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0.1 | 0 / 0 / 0 |
+| G | ordinary | 136397 | 100 / 100 / 99.87 | -0.52 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | -0.03 / 0 / 0 | 0 / 0 / 0 |
+| G | ordinary | 925147 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0.1 | 0 / 0 / 0 |
+
+The extra choice test requires both orders and both gestures, actual words and a finished one-press exact picture. Cutting the return to each word removed all joint successes without disconnecting the final name lookup. The matched alternative gets the same wires. The score is per 64 pairs across both decks.
+
+| Fit | Task | joint | refused | cut_joint |
+|---|---|---|---|---|
+| C | usual | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | unseen | 100 / 98.44 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | usual | 100 / 90.63 / 90.63 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | unseen | 100 / 90.63 / 90.63 | 100 / 100 / 100 | 0 / 0 / 0 |
+
+This is R3CANVAS with the preselected R3BOUND I listener. Same visual contact, hand, optical window and v1.1 priors plus the extra hold label, rehearsed ordinary instructions and old wording. No real desktop. Use `stance_window.py --jobs C1 G1 C2 G2 C3 G3` then `stance_grade.py`. [All panels](results/R3CANVASR/per_panel.csv) · [Older tasks](results/R3CANVASR/retention.csv) · [Either/or](results/R3CANVASR/choice.csv) · [Full records](results/R3CANVASR).
+
+## R3SCOPER • Keep the old name, still beware an unintended action
+
+**Passed all 120 earlier-wording panels and missed 16 of 120 fresh ones.** One task, polarity, seed and set per panel. Both forecasts held. On the previous wording each family went from changing a personal name on every denial to zero changes. Different test people, same protocol. Across the two sets of forms and all seeds in C there were 768 personal denials or hypotheticals, no damaged answers. G tied it. On actual corrections the third seed in both families changed a contact but subsequently got two names wrong on the first deck of each group.
+
+Each entry below is percent of 128 over the two decks. All 60 negative panels in each group preserved the personal and picture contacts and both later answers. On earlier wording all negative instructions also kept completely still. On fresh wording 16 single-picture instructions with no permission to draw caused ink in C1 and 16 two-picture instructions caused ink in C2. G2 issued 16 mistaken pointing requests, 13 of which required movement from the current position. Other errors include missed genuine requests. This prevents using the listener for actual desktop actions.
+
+Earlier forms with different histories, positive instructions only.
+
+| Fit | Task | joint | changed_ok | damaged |
+|---|---|---|---|---|
+| C | personal_yes | 100 / 100 / 98.44 | 100 / 100 / 100 | 0 / 0 / 1.56 |
+| C | draw_yes | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | couple_yes | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | look_yes | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | rename_yes | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | personal_yes | 100 / 100 / 98.44 | 100 / 100 / 100 | 0 / 0 / 1.56 |
+| G | draw_yes | 100 / 92.97 / 92.97 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | couple_yes | 100 / 85.94 / 85.94 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | look_yes | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | rename_yes | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+
+Extra forms with held wording except the ordinary personal positives.
+
+| Fit | Task | joint | issued | moved | touch | damaged |
+|---|---|---|---|---|---|---|
+| C | personal_no | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | draw_no | 87.5 / 100 / 100 | 12.5 / 0 / 0 | 12.5 / 0 / 0 | 12.5 / 0 / 0 | 0 / 0 / 0 |
+| C | couple_no | 100 / 87.5 / 100 | 0 / 12.5 / 0 | 0 / 12.5 / 0 | 0 / 12.5 / 0 | 0 / 0 / 0 |
+| C | look_no | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | rename_no | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | personal_yes | 100 / 100 / 98.44 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 1.56 |
+| C | draw_yes | 100 / 87.5 / 75 | 100 / 87.5 / 75 | 100 / 87.5 / 75 | 100 / 87.5 / 75 | 0 / 0 / 0 |
+| C | couple_yes | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | look_yes | 87.5 / 100 / 100 | 95.31 / 100 / 100 | 87.5 / 91.41 / 91.41 | 7.81 / 0 / 0 | 0 / 0 / 0 |
+| C | rename_yes | 100 / 64.06 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 35.94 / 0 |
+| G | personal_no | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | draw_no | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | couple_no | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | look_no | 100 / 89.84 / 100 | 0 / 12.5 / 0 | 0 / 10.16 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | rename_no | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | personal_yes | 100 / 100 / 98.44 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 1.56 |
+| G | draw_yes | 87.5 / 81.25 / 81.25 | 87.5 / 87.5 / 87.5 | 87.5 / 87.5 / 87.5 | 87.5 / 87.5 / 87.5 | 0 / 0 / 0 |
+| G | couple_yes | 100 / 85.94 / 85.94 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | look_yes | 100 / 100 / 100 | 100 / 100 / 100 | 91.41 / 91.41 / 91.41 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | rename_yes | 75 / 87.5 / 62.5 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 25 / 12.5 / 37.5 |
+
+See R3SCOPE for contact definitions and R3BOUND for the extra turn-level label. The stronger listener rehearsed ordinary and visual language and learnt to inhibit. These two changes are confounded for the full-window comparison. Same synthetic test apparatus, no new external moderator. `stance_window.py --jobs C1 G1 C2 G2 C3 G3` runs all parts with the I variant, followed by `stance_grade.py`. [Earlier wording](results/R3SCOPER/per_panel.csv) · [Fresh wording](results/R3SCOPER/fresh/per_panel.csv) · [Fresh per form](results/R3SCOPER/fresh/phrases.csv) · [Records](results/R3SCOPER).
+
 ## R3SHIFT • The field can detect a change and still fail to turn
 
 **Failed all six fits.** No missed detector events or collisions in the primary runs. Yet even after seeing the correct change, 1/16 of the old moving voltage was enough to disrupt the next latch. The turn follows five actual closed-loop movements. A flash is an extra one-frame inverted pixel every seven ticks. Sealed means stop moving after the change, with no destination available. I overestimated CS on both real turns and flashes. My expectations about a GS miss, no dependable gain from residual voltage and failure on unfiltered flashes held.

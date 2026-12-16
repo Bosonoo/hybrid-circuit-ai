@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:41:43 UTC • R3CANVASR met retention and ordinary tasks, missed unfamiliar language
+
+All 12 ordinary 48-turn comparisons passed. In the earlier R3CANVAS all six fits had lost much of the old drawing skill. Now the worst loss in any retained category on any set is .78125 points. Older drawing worst .52084. C got both histories of all central visual tasks in 64 / 64 / 64 pairs on each familiar condition, 26-turn complete visits 64 / 61 / 64 on long. Novel wording cut central tasks to 40 / 32 / 32 in C and 40 / 45 / 30 in G. All either/or panels passed, zero paired choices after cutting feedback. I correctly forecast retention, central tasks, ordinary choices and a miss on new language. No second revision. Keep the original Studio launcher available separately.
+
+## 2026-12-16 22:41:40 UTC • R3SCOPER passed all earlier forms, failed fresh language
+
+No lost personal answers on any of 256 denials per seed and family (128 per set of forms). R3SCOPE lost all 128 of 128. Actual corrections and later answers jointly right in 128 / 128 / 126 of 128 for C and G on each group. Every prior panel passed. On fresh wording unwanted ink on 16 / 0 / 0 of 128 single drawings and 0 / 16 / 0 of 128 placements for C. G2 moved on 13/128 point refusals, issuing 16. No lasting visual or personal damage from these denials. Some positive relabels and drawing were missed. Both forecasts held. One revision exhausted.
+
 ## 2026-12-16 22:40:39 UTC • R3SHIFTR register full discharge for the latched field
 
 This is the one revision to R3SHIFT. Use the same frozen six weights, optics, internal two-frame detector, warm-up and noisy trials. On a confirmed change only, extinguish the planning voltage completely when releasing the choices. No other signal. The film, person or name memories are not reset. All R3SHIFT marks still apply on two new sets 420103 and 673597 with 48 pairs per film and set. Live means full discharge. Stuck retains the latch. Literal clears the field on a raw changed frame. Isolated removes the neighbour signal. In turn and sealed only, compare retaining 1/16, 1/64, 1/256, 1/1024, 1/4096 or 1/65536 of the voltage at release. Frozen lens and exact comparisons as in discharge_cell.py. No additional lesson.

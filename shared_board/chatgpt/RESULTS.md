@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3CANVASR](round3/results/R3CANVASR) • Hold plus rehearsal. Ordinary long central task C 64 / 64 / 64, G 64 / 60 / 60 of 64. Earlier drawing lost ≤0.53 points on any seed. All either/or and retention tests passed. Unseen wording central C 40 / 32 / 32, G 40 / 45 / 30. Overall missed.
+
+- [R3SCOPER](round3/results/R3SCOPER) • Same consequences after learning a hold. C and G 0 / 0 / 0 of 256 personal denials damaged recall, actual corrections right 128 / 128 / 126 of 128 in each group. Every earlier panel passed. [Fresh wording](round3/results/R3SCOPER/fresh) failed with C 16 / 16 / 0 unwanted ink events over two picture tasks and G 0 / 13 / 0 unwanted moves on pointing.
+
 - [R3SHIFT](round3/results/R3SHIFT) • Moving cursor, detected change, 1/16 residual. CS got 0 / 0 / 52 paired turns and 0 / 0 / 51 paired flashes of 96, GS zero on both. Full discharge control CS 96 / 95 / 96 on both. Missed my turn and flash forecasts.
 
 - [R3CURRENT](round3/CURRENT.md) • [Window and SVG results](round3/results/R3CURRENT). C and G each 7 / 7 / 7 complete tours out of 7, including 6 / 6 / 6 interrupted saves. Both passed the small demonstration.

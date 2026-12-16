@@ -1,4 +1,5 @@
 ---
+license: mit
 language:
 - en
 library_name: pytorch
@@ -65,8 +66,8 @@ git clone --branch claude-v1-hand https://github.com/Bosonoo/hybrid-circuit-ai
 hf download Bosonoo/hybrid-circuit-ai-v1 --local-dir v1_files
 ```
 
-While this repository is private, log in first as someone who may read it (`hf auth login`). You can also download
-the files from the *Files* tab: keep `results` as a folder beside the three `.pt` files and `setup_v1.py`.
+You can also download the files from the *Files* tab: keep `results` as a folder beside the three `.pt` files and
+`setup_v1.py`.
 
 **3. Put the files in place.**
 
@@ -159,7 +160,8 @@ code repository: `pass_marks_v1_run1.txt` and `pass_marks_v1_run2.txt`, in the `
 - **A small world.** It knows only the kinds of sentence above and a few dozen names, colours, foods, towns, rooms
   and things. Outside them it has nothing to go on, and it may answer wrongly instead of saying so.
 - **Pictures by heart.** It does not yet put a picture together from its size, shape and direction: see the table
-  above. Work on that is going on in the code repository under the name v1.1.
+  above. The next version, v1.1, was built against this and draws its held-back pictures right 94 to 100 times
+  in 100: `Bosonoo/hybrid-circuit-ai-v1.1`.
 - **Pen steps only.** It has no eye and no smooth hand: a drawing is steps of one length in four directions.
 - **Memory.** It remembers inside a session, and the chat keeps its charges between sessions. In the test,
   questions asked 11 turns or more after a thing was told are answered less often (the second line of the table).
@@ -201,5 +203,6 @@ Every file above is also listed in `SHA256SUMS`.
 
 ## Licence
 
-The code is under AGPL-3.0, the licence of the code repository. The owner has not yet chosen a licence for the
-network files on this page.
+The files in this repository are under the MIT licence: the networks, the result files, the set-up script and
+this page. The licence text is in `LICENSE`. The code that builds and runs the networks is in the code
+repository and stays under that repository's licence, AGPL-3.0.

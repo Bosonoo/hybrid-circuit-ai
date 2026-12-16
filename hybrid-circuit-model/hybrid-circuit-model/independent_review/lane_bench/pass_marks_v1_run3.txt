@@ -328,3 +328,19 @@ the nine into one file, checked its sha256 against NOTE 4's, and only then gave 
 the commit. I typed, saw and stored no token and no password.
 WHAT IS LEFT TO THE OWNER. The repository is private; making it public is his to say. The code's licence is AGPL-3.0.
 He has not chosen a licence for the network files, and the card says so.
+
+NOTE 7 (1:26 am Sydney time on 17 December, 14:26 UTC on 16 December): BOTH HUGGING FACE REPOSITORIES ARE PUBLIC UNDER
+MIT; THE RESET LINE'S ROLE IS CHECKED
+THE OWNER'S WORD (13:55 UTC 16 December): "make public under MIT and make necissary correction". Both Hugging Face
+repositories are now public, with a LICENSE file (MIT, "Copyright (c) 2026 Bosonoo") and "license: mit" in their
+cards; v1.1's at 14:26 UTC (commit 129a53c), checked without sign-in. The code repository stays AGPL-3.0.
+THE RESET LINE, CHECKED. NOTE 4's figures say that held shut, "I don't know." falls to about 20 in 100. I had told the
+owner it was because the network answers from the session before, then told him the opposite; neither was checked.
+claude_workbench/tools/v1_1_reset_shut_look.py now checks it on the first 2,000 characters of every test reader
+(claude_workbench/counts/v1_1_reset_shut_look.json; seeds 1 and 2; seed 3 was stopped once for lack of memory and had
+not finished when this was written). As trained, "I don't know." is right every time. Held shut: in a reader's first
+session 72 of 72 on both seeds; in a later session about a thing never told 104 and 99 of 105; in a later session
+about a thing that an earlier session told 1 and 0 of 46. Typed as a chat (seed 1, six readers, 16 lines asked again
+after a new session): as trained 16 "I don't know."; held shut 0, with 13 replies that were right at the end of the
+session before and 3 right earlier in it. So the first claim was right and my later "correction" was wrong. v1.1's
+card now says this, with the figures.

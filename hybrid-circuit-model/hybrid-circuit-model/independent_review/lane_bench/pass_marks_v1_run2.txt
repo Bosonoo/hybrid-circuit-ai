@@ -196,3 +196,36 @@ in as nine parts; a few lines of script in the page joined the nine into one fil
 password.
 WHAT IS LEFT TO THE OWNER. The repository is private; making it public is his to say. The code's licence is AGPL-3.0.
 He has not chosen a licence for the network files, and the card says so.
+
+NOTE 6 (1:15 am Sydney time on 17 December, 14:15 UTC on 16 December): V1'S HUGGING FACE REPOSITORY IS PUBLIC, UNDER
+THE MIT LICENCE, ON THE OWNER'S WORD
+THE OWNER'S WORD. At 12:55 am Sydney time on 17 December (13:55 UTC on 16 December) he wrote: "make public under MIT
+and make necissary correction". I read it as three things: make the two Hugging Face repositories public (this one and
+v1.1's); put their files under the MIT licence; and correct what I had flagged about v1.1's reset line
+(pass_marks_v1_run3.txt, NOTE 7). The code repository on GitHub is left as it is, under AGPL-3.0: he did not name it,
+it is public already, and I do not push to its main branch.
+WHAT CHANGED IN Bosonoo/hybrid-circuit-ai-v1: one commit (52c5338, 14:07 UTC), made through Hugging Face's upload page
+in his Chrome as in NOTE 5. A new file LICENSE: the MIT licence's text with the line "Copyright (c) 2026 Bosonoo"
+(1,064 bytes, sha256 de9620cb0dbca411a1d490ed45dd87c15ffc802e06b348b8bff204fd231ed476). The card (README.md, now
+11,167 bytes, sha256 70576e0fc12d301d203af6f1c54181e5ec822632b5ea70d239d3eee396742f45): "license: mit" in its head,
+which gives the page its licence tag; step 2 no longer tells the reader to log in; under Limits, the line on pictures
+by heart now points to v1.1, which draws its held-back pictures right 94 to 100 times in 100
+(results/circuit_v1/run3/digest.txt: asked outright 96.3, 100.0, 100.0; drawn from what was told 98.33, 94.17, 100.0);
+and the Licence section says that the files in the repository are under MIT (the networks, the result files, the
+set-up script, the page) and that the code that builds and runs the networks stays under the code repository's
+AGPL-3.0. Nothing else changed: the three networks, the result files, the digest, setup_v1.py and SHA256SUMS are as
+NOTE 5 left them. The card and the licence file are also in hf_v1/ here.
+CHECKED BEFORE IT WENT PUBLIC. Every text file of the repository was searched for a path on anyone's computer, an
+address, a person's or a machine's name, a key or a machine's number: nothing. The three network files were opened as
+archives and not run: beside its numbers each holds only the names of its parts and the device word cuda:0, and their
+sha256 are NOTE 5's.
+MADE PUBLIC at 14:08 UTC by the visibility setting on the repository's Settings page in his Chrome, where he is signed
+in; Hugging Face asked for no confirmation. Checked after it: Hugging Face's record says private: false and licence
+mit; a request sent without his sign-in gets that record and the LICENSE file; the card's and the licence file's git
+ids there are those of my copies. I typed, saw and stored no token and no password. The same setting makes the
+repository private again; copies taken while it was public cannot be called back.
+THE V1 PAPER (the owner's Claude Doc; its text is not in this repository) said that the three network files were in a
+private repository. Two facts were corrected there at about 14:09 UTC: its section 12 now says that they are public on
+Hugging Face under the MIT licence, and so does the networks' row of its table. One more change is laid in the doc as
+a suggestion, his to accept or reject: in section 13, "It is being trained as this paper is written" to "It finished
+training on 16 December 2026" (run 3 ended at 08:47 UTC that day: pass_marks_v1_run3.txt, NOTE 4).

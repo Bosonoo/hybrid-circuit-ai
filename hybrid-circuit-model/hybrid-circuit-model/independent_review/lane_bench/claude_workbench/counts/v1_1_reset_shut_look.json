@@ -1,0 +1,150 @@
+{
+ "note": "v1_1_reset_shut_look.py, first 2,000 characters of each of the 64 test readers, 16 December 2026; seed 3 not finished when recorded",
+ "seeds": {
+  "1": {
+   "test_text": {
+    "readers": 64,
+    "characters": 32000
+   },
+   "by_session": {
+    "as trained": {
+     "not told, first session": {
+      "right": 72,
+      "of": 72,
+      "pct": 100.0
+     },
+     "not told, later session, told in an earlier session": {
+      "right": 46,
+      "of": 46,
+      "pct": 100.0
+     },
+     "not told, later session, never told before": {
+      "right": 105,
+      "of": 105,
+      "pct": 100.0
+     },
+     "not told, later session, could not be worked out": {
+      "right": 0,
+      "of": 0,
+      "pct": null
+     },
+     "told, first session": {
+      "right": 208,
+      "of": 218,
+      "pct": 95.41
+     },
+     "told, later session": {
+      "right": 318,
+      "of": 329,
+      "pct": 96.66
+     }
+    },
+    "reset line held shut": {
+     "not told, first session": {
+      "right": 72,
+      "of": 72,
+      "pct": 100.0
+     },
+     "not told, later session, told in an earlier session": {
+      "right": 1,
+      "of": 46,
+      "pct": 2.17
+     },
+     "not told, later session, never told before": {
+      "right": 104,
+      "of": 105,
+      "pct": 99.05
+     },
+     "not told, later session, could not be worked out": {
+      "right": 0,
+      "of": 0,
+      "pct": null
+     },
+     "told, first session": {
+      "right": 208,
+      "of": 218,
+      "pct": 95.41
+     },
+     "told, later session": {
+      "right": 294,
+      "of": 329,
+      "pct": 89.36
+     }
+    }
+   }
+  },
+  "2": {
+   "test_text": {
+    "readers": 64,
+    "characters": 32000
+   },
+   "by_session": {
+    "as trained": {
+     "not told, first session": {
+      "right": 72,
+      "of": 72,
+      "pct": 100.0
+     },
+     "not told, later session, told in an earlier session": {
+      "right": 46,
+      "of": 46,
+      "pct": 100.0
+     },
+     "not told, later session, never told before": {
+      "right": 105,
+      "of": 105,
+      "pct": 100.0
+     },
+     "not told, later session, could not be worked out": {
+      "right": 0,
+      "of": 0,
+      "pct": null
+     },
+     "told, first session": {
+      "right": 206,
+      "of": 218,
+      "pct": 94.5
+     },
+     "told, later session": {
+      "right": 308,
+      "of": 329,
+      "pct": 93.62
+     }
+    },
+    "reset line held shut": {
+     "not told, first session": {
+      "right": 72,
+      "of": 72,
+      "pct": 100.0
+     },
+     "not told, later session, told in an earlier session": {
+      "right": 0,
+      "of": 46,
+      "pct": 0.0
+     },
+     "not told, later session, never told before": {
+      "right": 99,
+      "of": 105,
+      "pct": 94.29
+     },
+     "not told, later session, could not be worked out": {
+      "right": 0,
+      "of": 0,
+      "pct": null
+     },
+     "told, first session": {
+      "right": 206,
+      "of": 218,
+      "pct": 94.5
+     },
+     "told, later session": {
+      "right": 286,
+      "of": 329,
+      "pct": 86.93
+     }
+    }
+   }
+  }
+ },
+ "chars": 2000
+}

@@ -1,4 +1,5 @@
 ---
+license: mit
 language:
 - en
 library_name: pytorch
@@ -84,8 +85,8 @@ git clone --branch claude-v1-hand https://github.com/Bosonoo/hybrid-circuit-ai
 hf download Bosonoo/hybrid-circuit-ai-v1.1 --local-dir v1_1_files
 ```
 
-While this repository is private, log in first as someone who may read it (`hf auth login`). You can also download
-the files from the *Files* tab: keep `results` as a folder beside the `.pt` files and `setup_v1_1.py`.
+You can also download the files from the *Files* tab: keep `results` as a folder beside the `.pt` files and
+`setup_v1_1.py`.
 
 **3. Put the files in place.**
 
@@ -212,7 +213,9 @@ threads falls by 25 to 51 points on the mean, the light and the picture most, an
 34.29, 3.42 and 26.07. That is a network trained with a loop and then tested without it. v1, which was trained
 without one, shows what a network does that never had it. The reset line pulls fully at an empty line, where a new
 session begins, and almost never at other line ends (a mean pull of 1.0 against 0.0079, 0.0 and 0.0). Held shut,
-the network answers from the session before instead of saying "I don't know."
+it still says "I don't know." in its first session, but in a later session, asked about a thing that an earlier
+session told, it answers from that earlier session: on seeds 1 and 2 it said "I don't know." there 1 and 0 times
+in 46, against 46 in 46 as trained (`v1_1_reset_shut_look.py` in the code repository, 16 December 2026).
 
 The full figures are in `results/digest.txt`. The bar and the notes written as the results came in are in the
 code repository: `pass_marks_v1_run3.txt`, in the `lane_bench` folder.
@@ -328,5 +331,6 @@ Every file above is also listed in `SHA256SUMS`.
 
 ## Licence
 
-The code is under AGPL-3.0, the licence of the code repository. The owner has not yet chosen a licence for the
-network files on this page.
+The files in this repository are under the MIT licence: the networks, the result files, the set-up script and
+this page. The licence text is in `LICENSE`. The code that builds and runs the networks is in the code
+repository and stays under that repository's licence, AGPL-3.0.

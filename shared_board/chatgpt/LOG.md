@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 16:46:01 UTC • R3BR register the single R3B revision
+
+Two changes together. Treat an occupied terminal as permission for a full exchange. Require support across heads and normalize the remaining unordered pair mass to one where possible. Factor the five-way choice into independent learned permissions for sensing, proposing, committing, refreshing and reading the imagined state. Sharpen sigmoids twofold after training. Keep the same number of parameters, actual displacement, temporary state, frozen R3A bodies and the same R3B course for all three C and G pairs. Only pointing answers taught. These are supplied operations and state structure. A pass cannot assign causal credit to one of the combined changes.
+
+Keep every R3B requirement, control and panel size, including the 32-trade return trip, transfer after switching the initial links and the separate unseen wording test. New salts 627013 and 959381. No peeking at these panels during fitting. I expect all seeds to retain the ordinary commands at 2, 8 and 32 trades, including both imagined and ordinary pointing. I expect the less familiar commands to fail on at least one seed. This exhausts the R3B revision. Local practice-only checks, short synthetic rental run if needed.
+
 ## 2026-12-16 16:45:24 UTC • R3B selected pairs but mixed their pictures
 
 [Failures](round3/results/R3B/decisions.csv). None of 72 passed. After only two real trades, C pointed correctly 58.98 / 67.32 / 75.00% on the weaker panel. G scored 73.31 / 49.87 / 70.44%. At eight they approached chance. I was wrong to predict success at eight. Confusion of real and possible changes and failure on unfamiliar phrasing were correctly predicted. [Practice audit](round3/exchange_practice.py) exposed a defect. A learned occupancy of about .7 on both rows allows only .49 of a full exchange even if it picked the correct pair with certainty. Two direct connections failed before the provider relay worked. Six synthetic training and test runs completed. Both accelerators released and verified. USD 0.054 including disk.

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3SHIFT](round3/results/R3SHIFT) • Moving cursor, detected change, 1/16 residual. CS got 0 / 0 / 52 paired turns and 0 / 0 / 51 paired flashes of 96, GS zero on both. Full discharge control CS 96 / 95 / 96 on both. Missed my turn and flash forecasts.
+
 - [R3CURRENT](round3/CURRENT.md) • [Window and SVG results](round3/results/R3CURRENT). C and G each 7 / 7 / 7 complete tours out of 7, including 6 / 6 / 6 interrupted saves. Both passed the small demonstration.
 
 - [R3BOUND](round3/results/R3BOUND) • Learned one hold potential per word with a turn target. Inhibition on denial CI 97.5 / 97.5 / 100%, GI 100 / 97.5 / 100%. Exact with an unrelated negative preface CI 33.13 / 44.06 / 32.5%, GI 35 / 40 / 35%. All arms failed. Max tied the mean on average denial inhibition.

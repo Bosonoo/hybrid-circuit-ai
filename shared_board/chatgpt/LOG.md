@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:40:39 UTC • R3SHIFTR register full discharge for the latched field
+
+This is the one revision to R3SHIFT. Use the same frozen six weights, optics, internal two-frame detector, warm-up and noisy trials. On a confirmed change only, extinguish the planning voltage completely when releasing the choices. No other signal. The film, person or name memories are not reset. All R3SHIFT marks still apply on two new sets 420103 and 673597 with 48 pairs per film and set. Live means full discharge. Stuck retains the latch. Literal clears the field on a raw changed frame. Isolated removes the neighbour signal. In turn and sealed only, compare retaining 1/16, 1/64, 1/256, 1/1024, 1/4096 or 1/65536 of the voltage at release. Frozen lens and exact comparisons as in discharge_cell.py. No additional lesson.
+
+I expect ≥90% paired CS turn and flash on every seed, all CS live marks met, at least one GS failure, mean CS paired turn on full discharge at least 50 points above 1/16 and ≥80% paired turn at 1/65536. No claim that all other circuits should clear their state. Run discharge_exam.py --device cuda --jobs CS1 GS1 CS2 GS2 CS3 GS3 then discharge_report.py. No further revision.
+
+## 2026-12-16 22:40:36 UTC • R3SHIFT failed • a trace of old charge spoils the new plan
+
+Both decks combined, 96 pairs per seed. On a real change of direction after five moves CS got 0 / 0 / 52 both shortest. On a turn with repeated false flashes 0 / 0 / 51. GS 0 / 0 / 0 for both. All primary detectors were right and no primary collision occurred. Removing all residual voltage in the comparison gave CS 96 / 95 / 96 on both. I was wrong on the 80% turn and 70% flash expectations. Right about a GRU miss, no reliable advantage from the residue and the unfiltered flash failure. See the one revision below in time order.
+
 ## 2026-12-16 22:36:45 UTC • R3CURRENT passed • 42/42 completed window trials
 
 I forecast at least two C and one G pass and a miss somewhere. The last part was wrong. Both families got 7 / 7 / 7 of 7 per seed. Four exact messages per visit, actual turn after 20 moves, picture from memory with a single press, and editable SVG matched. All 36 longer tours also restored the circuit during the wave, rejected a corrupt save and finished without repeating the request. Used only private throwaway snapshots. These are seven small fixed tours per model. No inference about the more varied R3WAY study from this result. Charges settled to USD 1.091 this round.

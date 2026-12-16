@@ -6,6 +6,27 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SHIFT • The field can detect a change and still fail to turn
+
+**Failed all six fits.** No missed detector events or collisions in the primary runs. Yet even after seeing the correct change, 1/16 of the old moving voltage was enough to disrupt the next latch. The turn follows five actual closed-loop movements. A flash is an extra one-frame inverted pixel every seven ticks. Sealed means stop moving after the change, with no destination available. I overestimated CS on both real turns and flashes. My expectations about a GS miss, no dependable gain from residual voltage and failure on unfiltered flashes held.
+
+Percentages pooled over two decks. Pair exact requires 96 pairs to be checked separately for each seed. First and arrival refer to 192 individual movements or required quiet. Gain cold is the signed gap in paired points between keeping 1/16 of the field on a change and clearing the whole field. The latter alone got CS 96 / 95 / 96 paired turn and 96 / 95 / 96 paired flash. GS cold got 96 / 26 / 90 and 96 / 26 / 88. With unfiltered release on each transient, both families got zero paired shortest on flash.
+
+| Fit | Task | pair_exact | first | arrival | gain_cold | crash |
+|---|---|---|---|---|---|---|
+| CS | still | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CS | early | 95.83 / 100 / 100 | 100 / 100 / 100 | 97.92 / 100 / 100 | -4.17 / 1.04 / 0 | 0 / 0 / 0 |
+| CS | turn | 0 / 0 / 54.17 | 5.21 / 27.08 / 97.92 | 0.52 / 5.21 / 73.96 | -100 / -98.96 / -45.83 | 0 / 0 / 0 |
+| CS | flash | 0 / 0 / 53.13 | 5.73 / 27.6 / 97.92 | 0.52 / 4.69 / 73.96 | -100 / -98.96 / -46.88 | 0 / 0 / 0 |
+| CS | sealed | 0 / 5.21 / 95.83 | 2.08 / 23.44 / 97.92 | 2.08 / 23.44 / 97.92 | -100 / -92.71 / -4.17 | 0 / 0 / 0 |
+| GS | still | 100 / 37.5 / 96.88 | 100 / 73.96 / 98.44 | 100 / 44.27 / 98.44 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GS | early | 87.5 / 41.67 / 70.83 | 99.48 / 73.96 / 100 | 93.75 / 46.35 / 84.38 | -12.5 / 5.21 / -26.04 | 0 / 0 / 0 |
+| GS | turn | 0 / 0 / 0 | 22.92 / 23.96 / 25.52 | 1.04 / 4.17 / 0 | -100 / -27.08 / -93.75 | 0 / 0 / 0 |
+| GS | flash | 0 / 0 / 0 | 22.4 / 22.92 / 26.56 | 1.04 / 5.21 / 0 | -100 / -27.08 / -91.67 | 0 / 0 / 0 |
+| GS | sealed | 2.08 / 0 / 0 | 8.85 / 0 / 0 | 8.85 / 0 / 0 | -97.92 / -16.67 / -5.21 | 0 / 0 / 0 |
+
+R3FLOOD frozen strongest-current fits with R3FLOODR's 16-tick warm-up and designed per-pixel latch. Two consecutive agreeing RGB samples confirm a large change. A global pause, release wire, previous colours and plan are engineered state. No additional teaching. The observer supplies a noisy frame and terminates a lane on a collision or stop. No map, change label, route or real desktop. Use `shift_report.py --check` for the teacher, then `shift_exam.py --device cpu --jobs CS1 GS1 CS2 GS2 CS3 GS3` and `shift_report.py`. [All rates and controls](results/R3SHIFT/per_panel.csv) · [Intervals](results/R3SHIFT/intervals.csv) · [Action records](results/R3SHIFT).
+
 ## R3CURRENT • Watch the circuit adapt to a closed road
 
 [Open Current Lab](Current%20Lab.cmd) on the original setup. [Short guide](CURRENT.md) · [Actual controls](current_lab.py) · [Camera and colours](current_board.py) · [Tests](current_test.py) · [Scores](results/R3CURRENT/per_panel.csv) · [Recorded responses and trajectories](results/R3CURRENT/).

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3WAY](round3/results/R3WAY) • Taught names energise multiple real terminals. Gate shortest and complete C 64 / 64 / 64 pairs of 64, G shortest 64 / 64 / 64, complete 64 / 56 / 56. Moving pictures C 19 / 19 / 19 pairs finished, G 64 / 64 / 64. Every C miss one or three moves short. C failed and G passed.
+
 - [R3CANVASR](round3/results/R3CANVASR) • Hold plus rehearsal. Ordinary long central task C 64 / 64 / 64, G 64 / 60 / 60 of 64. Earlier drawing lost ≤0.53 points on any seed. All either/or and retention tests passed. Unseen wording central C 40 / 32 / 32, G 40 / 45 / 30. Overall missed.
 
 - [R3SCOPER](round3/results/R3SCOPER) • Same consequences after learning a hold. C and G 0 / 0 / 0 of 256 personal denials damaged recall, actual corrections right 128 / 128 / 126 of 128 in each group. Every earlier panel passed. [Fresh wording](round3/results/R3SCOPER/fresh) failed with C 16 / 16 / 0 unwanted ink events over two picture tasks and G 0 / 13 / 0 unwanted moves on pointing.

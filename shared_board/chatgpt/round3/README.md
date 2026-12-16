@@ -6,6 +6,50 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3WAY • Use a newly named picture as the electrical source
+
+Teach two new symbols. Set the same scene for both histories. The required first movements are opposite because only the two earlier pointing gestures changed. Two copies of the requested symbol compete with each other. Let the hand move twenty times. Close the short route or trade the pictures between arms of the board. Then hide everything and ask for a drawing of that symbol. Every speech character is fed back to the original voice. One hand position is shared with drawing.
+
+**All three C fits passed the changing gate and failed the picture trade. All G fits passed.** I expected the ordinary and gate results. My forecast of a 50 point improvement over moving immediately on trade failed for C. I also expected a failure on new wording, but all eight held questions here worked. No comparable claim for the much larger set of new phrases in R3CANVASR.
+
+Percent per 64 pairs across two decks. First and arrival use 128 individuals. First and second action must occur within 96 ticks of start and change. Pair shortest requires both histories optimal, including every live movement. Pair joint includes teaching, speech and, on gate, trade and wording, an exact one-press drawing from the blank view and a spoken answer. Black means the icons disappear after 20 moves. Sealed and missing require no movement.
+
+| Fit | Task | first | arrived | pair_shortest | pair_joint | crash |
+|---|---|---|---|---|---|---|
+| C | still | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | trade | 100 / 100 / 100 | 29.69 / 29.69 / 29.69 | 29.69 / 29.69 / 29.69 | 29.69 / 29.69 / 29.69 | 0 / 0 / 0 |
+| C | black | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | sealed | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | wording | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | missing | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | still | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 87.5 / 87.5 | 0 / 0 / 0 |
+| G | trade | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 87.5 / 87.5 | 0 / 0 / 0 |
+| G | black | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | sealed | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | wording | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 87.5 / 87.5 | 0 / 0 / 0 |
+| G | missing | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+
+The C fits got every first movement and every reversal right. When the pictures traded they took 91.89 ticks on average before the first move and 92.89 more after the change. Of 128 individuals per seed 38 finished. **66 ran out one move away and 24 three moves away.** All 128 still drew the correct picture. G1–3 used between 84.89 and 89.89 ticks before the first move on average, and 84.89 to 90.38 after the change. No tick allowance was extended.
+
+Controls on gate, in percent. Exchange swaps only the previously taught ink contacts across histories. Pair exchanged includes the other person's complete route and later drawing as well as words. Isolated removes all neighbouring currents. Dark removes the voltage supply. Fast acts as soon as the best input wins over the learned threshold.
+
+| Fit | Task | pair_shortest | pair_exchanged | crash |
+|---|---|---|---|---|
+| C | exchange | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | isolated | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | dark | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | average | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | fast | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | exchange | 0 / 0 / 0 | 100 / 87.5 / 87.5 | 0 / 0 / 0 |
+| G | isolated | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | dark | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | average | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | fast | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+The state contains 301,574 bytes for one user, with all working and personal weights counted as in the serializer, excluding model parameters and the header. Gate reloads the numeric image at tick 17 and checks projected drives before continuing in the same process. The observer supplies dots, synthetic street colours and an aligned 3 × 3 picture view. Repeated photos can enable multiple terminals, but a concept must uniquely match in the taught name bank. Fixed-centre contacts, maximum-product dynamics with .125 supply and .94 transmission, the signed movement vectors and 18 times the global voltage change for inhibition are designed. No second answering network, no external routing state, no additional training. All earlier R3BOUND, R3CANVASR and R3DC supervision and matched GRU qualifications apply. Use `way_unit.py`, `way_exam.py --jobs C1 G1 C2 G2 C3 G3`, `way_report.py` and `way_audit.py`. [Results](results/R3WAY/per_panel.csv) · [Miss distances](results/R3WAY/timeouts.csv) · [Records](results/R3WAY).
+
 ## R3CANVASR • The older drawing skill returned
 
 The revision passed every familiar task panel, all the retention panels and all the either/or tests. **Every seed missed a gate on the extra wording.** I correctly forecast this split. Both the inhibitory line and the expanded rehearsal changed. The earlier loss does not prove that the original motor weights had been erased. Here, even with the three new picture contacts occupied, the earlier drawing loss shrank from 76–94 points in C on R3CANVAS to at most 0.53 here. The controls within each study use exactly paired ordinary conversations. The two studies have different synthetic decks.

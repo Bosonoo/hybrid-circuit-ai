@@ -1,0 +1,126 @@
+PASS MARKS FOR THE NINTH PILOT: A REAL THING AND A DRAWING OF IT, HALF AS OFTEN (THE NEXT STEP BY PILOT 8'S RULE)
+Written by Claude (an AI assistant made by Anthropic) at 1:38 pm Sydney time on 16 December 2026 (02:38 UTC), before
+any run of set pilot9_w10_cfb. Scripts: desk_world10.py (the text: desk_world9.py's with half as many of its two kinds
+of turn), desk_world6.py (the generator; its text is not changed, only the third item of its selftest, which now asks
+for the share the text itself sets; the texts of worlds 4, 6, 7, 8 and 9 are the last commit's to the character,
+compared on four readers and two session lengths at 02:22:31 UTC), circuit_v1_long.py (picture world 10, scored and
+its sample session typed as world 9's), circuit_v1_chat.py, circuit_v1_real_look.py (the look, for worlds 9 and 10;
+its list and its sorting unchanged), vast_v1_pilot9_16_dec.sh. On my machine, on these files: the nine texts'
+selftests passed at 02:22:08 to 02:22:25 UTC, the look's five items at 02:22:25 UTC, the practice script's eight items
+at 02:36:26 UTC and the chat's five at 02:37:16 UTC. The files' sha256 begin: desk_world10.py 614b05bbd29d,
+desk_world6.py fc84a570832e, circuit_v1_long.py ac8bf2dd08ae, circuit_v1_chat.py f165823e76c8, circuit_v1_real_look.py
+d9773b6027be, vast_v1_pilot9_16_dec.sh 5d456055d622.
+
+WHY
+Pilot 8 (pass_marks_v1_pilot8.txt, NOTE 2) put the owner's idea of 15 December, a real thing and a drawing of it, into
+this model's world of pen steps, with one turn in ten of two new kinds. The three small networks learnt it: a drawing
+shown was named 88.53 times in 100, a real thing shown was called real and named 87.58, and their own drawing of a
+real thing was right 89.98 (of a held-back real thing 52.92). The same networks lost more of what they could already
+do than that pilot's K1 allows: the five talk threads' mean fell to 73.03 from 78.92 (4 points allowed) and held-back
+pictures from memory to 79.82 from 91.39 (8 allowed). Its rule, written before it ran: V0 holds and K1 fails, so these
+turns cost too much at this size as they are, and the next step is fewer of them (one turn in twenty), with its own
+marks. This is that step.
+
+WHAT IT ASKS
+Two things, each on three seeds. First, whether at half the share nothing else pays more than K1 allows. Second,
+whether the turns are still learnt with half the practice: pilot 8's three marks, at the same heights. One answer
+without the other is no use: a text that keeps the talk and does not teach the turns gains nothing, and pilot 8 was
+already the other way round.
+
+THE TEXT (desk_world10.py)
+  desk_world9.py's with one switch at half: about one turn in twenty is of the two new kinds (5.0% in the test text;
+  desk_world9.py's has 9.9%). The kinds, their proportion to each other (two things shown to be named for each one to
+  be drawn), the real things (each leg has a bump with chance one in two, nothing tiny is real), the paths among the
+  things shown (about one in five) and the held-back things shown only to test readers are desk_world9.py's. Every
+  other turn is desk_world4.py's.
+  see   steps are shown and it says what they are. A real thing it calls real, and names the same thing:
+            Q: What is this: 666888?        A: ru: a small left corner going right.
+            Q: What is this: 68626888?      A: ru: a real small left corner going right.
+  own   it is shown a thing, most often a real one, and asked for its own drawing of it:
+            Q: Draw this: 68626888.         A: ru: 666888
+  The fixed test text of fresh sessions holds 37,247 replies, 35,401 of them desk_world4.py's kinds and 1,846 these.
+  Shown and to be named: 640 drawings and 609 real things (90 of the real things held-back ones; 257 of the 1,249
+  paths, 131 of those real). Its own drawing: 597 turns, 378 of a real thing (45 of a held-back real thing) and 219 of
+  a drawing; 85 of a held-back thing and 119 of a path in all. Counted with no network at 02:37 UTC. Pilot 8's test
+  text had 3,645 of these turns, so each mark here rests on about half as many replies: one reply of a held-back real
+  thing drawn is 2.2 points on a seed.
+
+WHAT RUNS
+The first rented machine (one RTX 5060 Ti, 16 GB), from a new folder of this commit, when pilot 7's two sets have
+ended there (about 05:30 UTC). The machine's own selftests run in that gap and not before: pilot 8's look showed that
+work on the machine's processors beside a running set slows the set (1.9 s an update against 1.02). The launch
+script's checkgo runs the selftests and starts the three runs only if every one passes; if one fails, nothing starts.
+Set pilot9_w10_cfb: arm CFB, seeds 1, 2, 3 side by side, about a million trained numbers, 6,000 updates of 64 readers
+x 256 characters, rates 0.125 / 0.00032 / 0.002. These are pilot8_w9_cfb's three runs with the share changed and
+nothing else. They are read against pilot5_w4_cfb (the same text with none of these turns) and stand beside
+pilot8_w9_cfb (one turn in ten). When they have ended, pilot 8's look (circuit_v1_real_look.py: the same 36 things,
+the same sorting) is run on the three networks.
+
+THE MARKS (fresh sessions, from rest; every seed is seeds 1, 2 and 3; a mean is over the three; a reply is right only
+if every character is; "the reference" is pilot5_w4_cfb, the same text with none of these turns)
+  V0  The test is sound: questions about things told from rest and carried on agree within 10 points.
+  K1  NOTHING ELSE PAYS. Among desk_world4.py's kinds of turn: the five talk threads' mean is within 4 points of the
+      reference's (78.92) or above; "I don't know." is within 5 points of its mean (93.88); practised pictures named
+      are 95% or more on every seed; practised pictures from memory are no more than 5 points below on the mean
+      (97.42); held-back pictures named (87.65) and from memory (91.39) no more than 8 below. (K1 of pilots 6, 7 and
+      8, unchanged.)
+  R1  IT NAMES A DRAWING IT IS SHOWN. A drawing's steps shown (640 replies): named right, and not called real, 70% of
+      the time or more on the mean.
+  R2  IT KNOWS THE REAL THING. A real thing's steps shown (609): called real and named right 50% of the time or more
+      on the mean.
+  R3  ITS OWN DRAWING OF A REAL THING. Shown a real thing and asked to draw it (378): the legs said and the steps
+      drawn clean, right 50% of the time or more on the mean; and of a held-back real thing (45), 25% or more on the
+      mean. (R1, R2 and R3 are pilot 8's, unchanged.)
+Reported beside the marks, not marks: each part of K1 beside pilot 8's (does half the share cost half as much?);
+held-back real things named; its own drawing of a drawing shown (a copy), of paths, of every held-back thing; things
+named with shapes and paths apart; every thread; the drawings; sessions of 30-48 turns; bits a character; what each
+network types for the sample session's three new lines; and the look's counts beside pilot 8's.
+
+THE RULE (written now)
+  V0 fails: the test itself is in doubt, and no other line is read until it is understood.
+  V0, K1, R1, R2 and R3 hold: at one turn in twenty the small network carries the owner's idea and nothing else pays
+  more than the marks allow. desk_world10.py is put to the owner as the text of the next full-size run after v1.1's,
+  and with it the next steps: a harder real thing (legs of uneven length, extra marks), and how these turns stand with
+  pilot 7's picture kinds if that half holds.
+  V0 and K1 hold and one or more of R1 to R3 fail: at this size the turns are learnt at one in ten, where they cost,
+  and not at one in twenty, where they do not. Reported as that, with which part fell short and by how much. No third
+  share is tried at this size: whether a full-size network carries them goes to the owner as a question, with both
+  pilots' figures.
+  V0 holds and K1 fails: half the share did not buy back what the old kinds lost. Reported with K1's parts beside
+  pilot 8's. If the loss is about half of pilot 8's, the cost goes with the share; if it is as large as pilot 8's, the
+  small network pays for having the skill at all. In both cases no further pilot of these turns at this size: whether
+  they go into a full-size run is the owner's to decide, with both pilots' figures.
+  No revision of this pilot.
+
+WHAT I HAVE SEEN WHEN WRITING THIS
+Everything of pilot 8: its digest, its look (108 replies) and its closing note. Of pilot 7, which is running: its
+first 1,000 updates' practice lines (bits and told-questions during practice), which are no result. On this text: only
+the toy run in the selftest (about 120,000 numbers, 200 updates), which shows that the steps run and nothing else. No
+network has practised on desk_world10.py.
+
+WHAT I EXPECT (my chance that the line holds)
+  V0 90%.  K1 55%.  R1 85%.  R2 90%.  R3 75%.  All five: 30%.
+My guesses for the means. A drawing shown and named 81. A real thing shown, called real and named 78. Its own drawing
+of a real thing 80; of a held-back real thing 40; of a drawing shown (a copy) 84. The five talk threads 76.0 where the
+reference has 78.92 and pilot 8 had 73.03; held-back pictures from memory 85 (91.39; 79.82); "Draw my picture." 94.5
+(96.65; 92.43).
+Where I may be wrong, in the order I think likely:
+  - The cost may not go with the share. I guess that it halves: each such turn passes another picture's steps through
+  a session in which the person's picture, the cups and the counts have to be kept, and half as many turns disturb
+  half as often. If instead the small network pays for having the skill at all (its numbers shared between the old
+  kinds and the new), the loss stays near pilot 8's while R1 to R3 hold, and K1 fails again.
+  - Three seeds are few for K1. The talk threads' mean differs between seeds by more than the 4 points K1 allows
+  (pilot 8: 74.33, 69.21 and 75.55; the reference: 82.35, 77.32 and 77.10), so a true loss of 3 points can read as 5.
+  Seed 2's count thread (37.59 in pilot 8) is the kind of thing that decides it.
+  - With half the practice the turns may be learnt less than I guess. R1's 70 is the nearest height: pilot 6's
+  networks, in a text with five other new kinds, named things shown 80.16 times in 100, and a path shown, a fifth of
+  the things here, was named 35.81 times there and 64.90 in pilot 8.
+  - A held-back real thing drawn rests on 45 replies a seed. The mark is of the mean of three seeds, and it can still
+  move by several points by chance.
+
+COST
+The first machine costs USD 0.138 an hour. The selftests alone on it: I expect 10 to 20 minutes (pilot 8's took 25
+beside a running set). The three runs with their tests: 1 hour 47 minutes, as pilot 8's at 1.005 s an update. The
+look: about 10 minutes. About 2 hours 15 minutes in all, USD 0.31. The machine had been billed about USD 5.6 of its
+ceiling of 25 by 02:15 UTC by my estimate (USD 4.76 on the billing page at 20:18 UTC on 15 December and the rent
+since). It is stopped, not destroyed, when the look has ended, if nothing else is planned for it.

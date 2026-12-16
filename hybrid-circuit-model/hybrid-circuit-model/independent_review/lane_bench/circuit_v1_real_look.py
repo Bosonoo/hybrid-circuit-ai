@@ -19,6 +19,11 @@ and each reply is sorted.
                     headings) | other legs (clean steps along other headings) | not steps
 Beside each: whether the word real was said, and whether the legs' letters said were the thing's own.
 
+A set of picture world 10 (desk_world10.py: the same turns, half as many; pass_marks_v1_pilot9.txt) is looked at
+the same way: the list, the lines typed and the sorting are those above, unchanged, so its counts stand beside
+pilot 8's. That was added on 16 December after pilot 8's look and before any run of pilot 9; for a set of world 9
+the file written is the same to the byte as before.
+
 usage (from lane_bench/; the networks must be where circuit_v1.net_path looks):
   python -I -B -u circuit_v1_real_look.py check
   python -I -B -u circuit_v1_real_look.py run [--set pilot8_w9_cfb --arm CFB --seeds 1,2,3]
@@ -127,8 +132,9 @@ def tally(rows):
 def run(set_, name, seeds):
     import circuit_v1 as v1
     import circuit_v1_long as vl
-    assert vl.world_of(set_) == 9, f"set {set_} is of picture world {vl.world_of(set_)}: this look is for world 9"
-    vl.use_world(9)
+    world = vl.world_of(set_)
+    assert world in vl.REAL_WORLDS, f"set {set_} is of picture world {world}: this look is for worlds {vl.REAL_WORLDS}"
+    vl.use_world(world)
     out = {}
     for seed in seeds:
         arm = vl.load(set_, name, seed)
@@ -140,7 +146,7 @@ def run(set_, name, seeds):
         for line in tally(out[str(seed)]):
             print(f"[{set_} {name}_s{seed}] {line}", flush=True)
     path = v1.OUT / set_ / "real_look.json"
-    path.write_text(json.dumps(dict(set=set_, arm=name, world=9, seeds=list(seeds), list_seed=SEED, named=NAMED, own=OWN,
+    path.write_text(json.dumps(dict(set=set_, arm=name, world=world, seeds=list(seeds), list_seed=SEED, named=NAMED, own=OWN,
                                     rows=out), indent=1))
     print(f"written: {path.relative_to(HERE) if HERE in path.parents else path.name}")
 
@@ -199,6 +205,14 @@ def check():
     good4 = len(lines) == 9 and all(f"({n})" in ln for ln in lines) and sum("bumps copied" in ln for ln in lines) == 3 \
         and sum(f"real wrong {n}" in ln for ln in lines) == 3
     tell("4. the tally prints a line for each group and each of the three lines typed", good4)
+    import desk_world10 as dw10
+    good5 = dw10.HELD == dw.HELD and dw10.SIZES == dw.SIZES and dw10.UNNAMED == dw.UNNAMED and dw10.P_NEW < dw.P_NEW \
+        and all(dw10.seen(s, hs) == dw.seen(s, hs) and dw10.seen(s, hs, True) == dw.seen(s, hs, True)
+                and dw10._text.drawn(dw10.SIZES[s][1], hs) == t.drawn(dw.SIZES[s][1], hs)
+                and dw10._named(real) == dw._named(real) and dw10._own_drawing(real) == dw._own_drawing(real)
+                for _, s, hs, clean, real in rows)
+    tell("5. picture world 10 (desk_world10.py) has the same pictures, held-back pictures, paths and right replies "
+         "for every thing of the list as world 9, and fewer of the new turns", good5)
     print("selftest " + ("passed" if ok else "FAILED"), flush=True)
     return ok
 

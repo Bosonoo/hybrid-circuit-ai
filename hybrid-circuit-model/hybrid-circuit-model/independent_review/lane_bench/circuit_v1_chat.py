@@ -100,7 +100,7 @@ side, a step on, a step back; nothing tiny is real).
 def sheet():
     """What the set's network was taught to understand: by its picture world."""
     return {1: SHEET, 2: SHEET2, 3: SHEET3, 4: SHEET4, 5: SHEET5, 6: SHEET6, 7: SHEET6, 8: SHEET6,   # 7, 8: parts of 6's
-            9: SHEET9}[vl.WORLD]
+            9: SHEET9, 10: SHEET9.replace("desk_world9.py", "desk_world10.py")}[vl.WORLD]   # 10: world 9's kinds, half as often
 
 
 def chat_file(set_, name, seed, place):

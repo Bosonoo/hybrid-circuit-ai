@@ -78,13 +78,14 @@ import desk_world6 as dw6  # noqa: E402
 import desk_world7 as dw7  # noqa: E402
 import desk_world8 as dw8  # noqa: E402
 import desk_world9 as dw9  # noqa: E402
+import desk_world10 as dw10  # noqa: E402
 
 MARKS = "pass_marks_v1_run1.txt"
 MARKS_OF = dict(run2="pass_marks_v1_run2.txt", run3="pass_marks_v1_run3.txt")   # a set's own pass marks, if not run 1's
 
 
 def marks_of(set_):
-    return f"pass_marks_v1_{set_[:6]}.txt" if set_.startswith(tuple(f"pilot{k}_" for k in range(2, 9))) else MARKS_OF.get(set_)
+    return f"pass_marks_v1_{set_[:6]}.txt" if set_.startswith(tuple(f"pilot{k}_" for k in range(2, 10))) else MARKS_OF.get(set_)
 
 
 BANKED = c6.ARMS + c7.ARMS                                   # the arms with a bank of links: circuit_lang6's two, circuit_lang7's three
@@ -106,7 +107,8 @@ BAR = dict(told=75.0, late=50.0, untold=90.0, long=60.0, drawn=90.0, redrawn=90.
 # person, who is in a room, a count compared, a picture of its own choosing), 7 and 8 are world 6 with the picture's
 # three new kinds alone (desk_world7.py: see, drew, choose) and the talk's three alone (desk_world8.py: sum, who,
 # more), 9 is desk_world9.py (the base world with things shown, clean and real, and its own drawing of a thing
-# shown). A set of a world other than 1 has
+# shown), 10 is desk_world10.py (world 9 with half as many of those turns: one turn in twenty, and nothing else
+# changed; it is scored and its sample session typed as world 9's). A set of a world other than 1 has
 # world.txt in its results folder, written when its first run is launched; every later command for the set reads it.
 WORLD = 1
 _WORLD1 = dict(dw=dw, drawings=v1.drawings, sample=(v1.SAMPLE, v1.SAMPLE_WANT))
@@ -134,11 +136,13 @@ SAMPLE9 = _SAMPLE_OF[BASE6][:-1] + ["What is this: 666888?", "What is this: 6862
 SAMPLE7_WANT = [w for _, w in dw7.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE7))]
 SAMPLE9_WANT = [w for _, w in dw9.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE9))]
 SAMPLE8_WANT = [w for _, w in dw8.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE8))]
+SAMPLE10_WANT = [w for _, w in dw10.reread("".join(f"Q: {q}\nA: x\n" for q in SAMPLE9))]   # world 10's session is world 9's
 WORLDS = {1: "desk_world.py", 2: "desk_world2.py", 3: "desk_world3.py", 4: "desk_world4.py", 5: "desk_world5.py",
-          6: "desk_world6.py", 7: "desk_world7.py", 8: "desk_world8.py", 9: "desk_world9.py"}
+          6: "desk_world6.py", 7: "desk_world7.py", 8: "desk_world8.py", 9: "desk_world9.py", 10: "desk_world10.py"}
+REAL_WORLDS = (9, 10)                                        # the worlds with real things: desk_world9.py and its half share
 _WIDE = {2: (dw2, SAMPLE2, SAMPLE2_WANT), 3: (dw3, SAMPLE2, SAMPLE3_WANT), 4: (dw4, SAMPLE4, SAMPLE4_WANT),
          5: (dw5, SAMPLE2, SAMPLE5_WANT), 6: (dw6, SAMPLE6, SAMPLE6_WANT), 7: (dw7, SAMPLE7, SAMPLE7_WANT),
-         8: (dw8, SAMPLE8, SAMPLE8_WANT), 9: (dw9, SAMPLE9, SAMPLE9_WANT)}
+         8: (dw8, SAMPLE8, SAMPLE8_WANT), 9: (dw9, SAMPLE9, SAMPLE9_WANT), 10: (dw10, SAMPLE9, SAMPLE10_WANT)}
 
 
 def pen_steps(reply):
@@ -205,7 +209,7 @@ def drawings6(rows):
                n_choose_new=int((choose & new).sum()),
                new_kinds=cl.pct(rows, see | drew | sm | who | more | choose),
                n_new_kinds=int((see | drew | sm | who | more | choose).sum()))
-    if WORLD == 9:                                           # desk_world9.py: real things, and its own drawing of a thing shown
+    if WORLD in REAL_WORLDS:                                 # desk_world9.py and 10: real things, and its own drawing of a thing shown
         own, real = rows[:, 3] == dw6.TURNS.index(dw6.OWN), (rows[:, 9] & dw6.REAL) > 0
         out.update(see_clean=cl.pct(rows, see & ~real), n_see_clean=int((see & ~real).sum()),
                    see_real=cl.pct(rows, see & real), n_see_real=int((see & real).sum()),
@@ -642,6 +646,7 @@ def digest(set_):
                                  "named, the real thing called real, or to be drawn clean as its own drawing; these turns "
                                  "are counted in none of the older figures and scored apart in the drawings' tables and "
                                  "under the bar")
+        more[10] = more[9].replace("about one turn in ten shows steps", "about one turn in twenty shows steps")
         more = more[world]
         text = text.replace("desk_world.py's text: talk_world's conversations with a picture in them",
                             f"{WORLDS[world]}'s text: talk_world's conversations with a picture in them, of four sizes, "
@@ -1073,6 +1078,24 @@ def check():
             note8 += (f"; picture world 9 too, with {d9['n_see_clean']} drawings and {d9['n_see_real']} real things shown "
                       f"and {d9['n_own']} drawings of its own of a thing shown ({d9['n_own_real']} of real things)")
             use_world(1)
+            # picture world 10: world 9 with half as many of its turns, scored and its session typed as world 9's
+            set_world("toyS", 10)
+            use_world(world_of("toyS"))
+            run("toyS", "CF", 1, "cpu", 0.125, 120_000, plan, own=0.005)
+            rq = json.loads((v1.OUT / "toyS" / "CF_s1.json").read_text())
+            v1.unpoint()
+            digest("toyS")
+            dgq, d10 = (v1.OUT / "toyS" / "digest.txt").read_text(), rq["fresh"]["draw"]
+            good8 = good8 and rq["world"] == 10 and world_of("toyS") == 10 and SAMPLE10_WANT == SAMPLE9_WANT \
+                and len(rq["sample"]) == len(SAMPLE9) and "desk_world10.py's text" in dgq \
+                and "about one turn in twenty shows steps" in dgq and "a real thing shown, called real and named" in dgq \
+                and min(d10[k] for k in ("n_see_clean", "n_see_real", "n_own", "n_own_real")) > 0 \
+                and d10["n_see"] == d10["n_see_clean"] + d10["n_see_real"] and d10["n_new_kinds"] == d10["n_see"] + d10["n_own"] \
+                and 0.35 * d9["n_new_kinds"] < d10["n_new_kinds"] < 0.7 * d9["n_new_kinds"] \
+                and all(d10["n_" + k] == 0 for k in ("drew", "sum", "who", "more", "choose")) \
+                and rq["reopened"]["same"] == rq["reopened"]["lines"] == len(SAMPLE9) - HALF
+            note8 += f"; picture world 10 too, with {d10['n_new_kinds']} such turns where world 9 has {d9['n_new_kinds']}"
+            use_world(1)
             torch.set_num_threads(threads)
         finally:
             v1.OUT, c3.NETS, cl.TEST_B, cl.TEST_CHARS = keep
@@ -1103,7 +1126,8 @@ def check():
          "with its six new kinds of turn scored apart, and the lines its sample session shares with its base world's "
          "have that world's replies; sets of picture worlds 7 and 8 (desk_world7.py, desk_world8.py) do the same with "
          "the picture's three new kinds alone and the talk's three alone; a set of picture world 9 (desk_world9.py) "
-         "does the same with drawings and real things shown and its own drawing of a thing shown, scored apart",
+         "does the same with drawings and real things shown and its own drawing of a thing shown, scored apart; a set "
+         "of picture world 10 (desk_world10.py) is world 9's with about half as many of those turns",
          good8 and v1.dw is _WORLD1["dw"] and v1.SAMPLE is _WORLD1["sample"][0], note8)
     print("selftest " + ("passed" if ok_all else "FAILED"), flush=True)
     return ok_all

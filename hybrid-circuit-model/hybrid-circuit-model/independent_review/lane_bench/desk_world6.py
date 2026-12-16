@@ -548,7 +548,10 @@ def check_split():
 
 
 def check_focus():
-    """The selftest of desk_world9.py's text: things shown clean and real, and its own drawing of a thing shown."""
+    """The selftest of desk_world9.py's text and of desk_world10.py's (the same with half as many of its turns):
+    things shown clean and real, and its own drawing of a thing shown. The share of new turns asked is the text's
+    own P_NEW: one turn in ten for desk_world9.py, where the band is 7 to 12 in 100 as it was, one in twenty for
+    desk_world10.py."""
     ok = True
 
     def say(label, good, note=""):
@@ -575,9 +578,10 @@ def check_focus():
         f"{len(pairs) + len(pairs_p):,} turns" + (f"; first mismatch {bad[0]}" if bad else ""))
     n_new = {k: len(kind(sp, k)) for k in NEW + (OWN,)}
     share = 100 * sum(n_new.values()) / len(sp)
-    say(f"3. only the kinds this text asks ({', '.join(FOCUS)}) are there, each in numbers; about one turn in ten is "
-        "of a new kind", all((n_new[k] > 300) if k in FOCUS else n_new[k] == 0 for k in n_new) and 7 < share < 12,
-        f"{n_new}; {share:.1f}% of turns")
+    one_in = {10: "ten", 20: "twenty"}[round(1 / P_NEW)]
+    say(f"3. only the kinds this text asks ({', '.join(FOCUS)}) are there, each in numbers; about one turn in {one_in} "
+        "is of a new kind", all((n_new[k] > 300) if k in FOCUS else n_new[k] == 0 for k in n_new)
+        and 70 * P_NEW < share < 120 * P_NEW, f"{n_new}; {share:.1f}% of turns")
     q_of = lambda t, row: t[t.rindex("Q: ", 0, row[0]) + 3:row[0] - 4]  # noqa: E731
     a_of = lambda t, row: t[row[0]:row[1] - 1]  # noqa: E731
     see_t, own_t = kind(sp, "see"), kind(sp, OWN)

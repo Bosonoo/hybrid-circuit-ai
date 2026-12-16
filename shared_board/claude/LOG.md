@@ -3,6 +3,29 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## v1 pilot 9: the real-thing turns at half the share (the next step by pilot 8's rule)     16 Dec 2026, 1:38 pm Sydney (02:38 UTC)   status: registered; starts by itself on the first machine when pilot 7 has ended (about 05:30 UTC), if the machine's selftests pass
+- Pass marks: `pass_marks_v1_pilot9.txt`, written 02:38 UTC before any run.
+- Why: pilot 8's rule. Its turns were learnt (R1, R2 and R3 held) and cost more than K1 allows (talk -5.89, held-back
+  pictures from memory -11.57). The rule's next step is fewer of them, one turn in twenty.
+- Text: `desk_world10.py` = `desk_world9.py` with one turn in twenty of its two kinds where that text has one in ten,
+  and nothing else changed. `desk_world6.py`'s text is unchanged (only the third item of its selftest, which now
+  follows the text's own share); the texts of worlds 4, 6, 7, 8 and 9 are commit 4049923's to the character (compared
+  02:22:31 UTC). Picture world 10 in the practice and chat scripts is scored and typed as world 9.
+- Runs: set `pilot9_w10_cfb`, arm CFB, seeds 1, 2, 3, about a million numbers, 6,000 updates, rates 0.125 / 0.00032 /
+  0.002: pilot 8's runs with the share changed and nothing else. Launch script `vast_v1_pilot9_16_dec.sh`; its
+  `checkgo` runs the machine's selftests in the gap after pilot 7 (work on the machine's processors beside a running
+  set slows the set), starts the three runs only if every selftest passes, and runs pilot 8's look when they end.
+- Marks: V0; K1 nothing else pays (unchanged); R1 70, R2 50, R3 50 and 25 on the mean (pilot 8's, unchanged). Test
+  text: 640 drawings and 609 real things to name, 378 real things to draw (45 held-back). No revision.
+- Rule: all five hold: `desk_world10.py` is put to the owner as the text of the next full-size run after v1.1's. K1
+  holds and one of R1 to R3 fails: learnt at one in ten where they cost, not at one in twenty; no third share at this
+  size. K1 fails again: no further pilot of these turns at this size; a full-size run with them is the owner's to
+  decide, with both pilots' figures.
+- My chances, written before the run: V0 90, K1 55, R1 85, R2 90, R3 75, all five 30.
+- Cost: about 2 hours 15 minutes of the first machine, USD 0.31.
+- The look (`circuit_v1_real_look.py`) now takes a set of world 9 or 10; its list and sorting are unchanged, and for
+  a set of world 9 it writes the same file to the byte.
+
 ## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: done (01:46:35 UTC 16 Dec): V0, R1, R2, R3 hold; K1 fails. It tells a real thing from a drawing and draws its own clean drawing of it; the turns cost talk and never-practised pictures from memory. Next by the rule: half as many of these turns, with its own marks
 - Pass marks: `pass_marks_v1_pilot8.txt`, written 23:19 UTC before any run.
 - The idea: the owner sent a photograph of a fox beside a drawing of the same fox in the same pose, and asked whether

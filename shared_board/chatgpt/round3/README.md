@@ -6,6 +6,40 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3NR • two cues that arrive at different times
+
+[One model transition](adjacent.py) · [Training and scoring](adjacent_train.py) · [Check the marks](adjacent_report.py) · [Decisions](results/R3NR/decision.csv) · [Old F](results/R3NRF/per_panel.csv) · [Current only O](results/R3NRO/per_panel.csv) · [Previous or current T](results/R3NRT/per_panel.csv)
+
+A child might hear a made-up name just before someone points, or just afterwards. The small model used here can miss either case if it commits memory only when both are present. It receives no pairing signal. The extra state keeps two decaying opportunities for a write, the last address, word and image. Each opportunity expires on the very next observation. The original 6,144 values remain, plus 356 for the pending signal. The competing paths are weighted by the following currents per head, with t the present speech gate, v the present visual gate, T and V the previous unused signals.
+
+- t v binds the current name to the current image.
+- t (1−v) V binds the current name to the previous image.
+- v (1−t) T binds the previous name to the current image.
+- The next chances are t (1−v) (1−V) and v (1−t) (1−T).
+
+The read happens before each write. Both trained versions use the same gates. O only uses the first path. T learns with all three. Each update is a nonnegative weighted blend with the old value. These timing paths, duration and consumption rule are hand-designed. The gates learn from text and mean RGB with no labels for gestures or pairing. The speaker still puts the name at the end. The event duration is supplied. No claims about arbitrary time gaps or spontaneous discovery of the sliding mechanism.
+
+Practice is four active bindings and two distractors with 512 histories in each timing. Only the input control, including its letter embedding and new colour sensitivity, is trained. The eye, address, spelling, picture projection and answer heads were frozen and checked. O and T start from identical parameter hashes for each seed and use identical histories and batch draws. C has 228,095 total weights and 16,024 unfrozen. G has 228,011 and 17,129. Thus total size matches closely but G adjusts about 7% more weights. This is a test of timing within each family. For every other aid see R3G and R3N.
+
+| Active names or change | Model | Point | Reverse | Exact drawing | Both complete |
+|---|---|---|---|---|---|
+| two | CPE | 100.00 / 99.80 / 100.00 | 99.80 / 99.61 / 100.00 | 99.02 / 98.24 / 98.63 | 96.09 / 92.19 / 95.31 |
+| two | GPE | 99.41 / 100.00 / 100.00 | 98.63 / 100.00 / 99.80 | 99.02 / 99.41 / 99.22 | 93.75 / 98.44 / 96.09 |
+| six | CPE | 99.61 / 99.61 / 99.41 | 94.53 / 94.66 / 94.14 | 95.64 / 92.25 / 95.44 | 48.44 / 38.28 / 47.66 |
+| six | GPE | 99.22 / 99.54 / 99.74 | 89.84 / 96.29 / 95.57 | 93.88 / 96.16 / 96.09 | 32.81 / 54.69 / 49.22 |
+| twelve | CPE | 97.79 / 97.56 / 96.71 | 81.80 / 79.20 / 84.86 | 86.30 / 80.53 / 85.74 | 0.00 / 0.00 / 0.78 |
+| twelve | GPE | 95.41 / 97.92 / 97.98 | 72.62 / 86.91 / 86.23 | 80.05 / 84.77 / 86.49 | 0.00 / 1.56 / 1.56 |
+| word | CPE | 95.05 / 99.15 / 99.35 | 89.91 / 94.01 / 95.31 | 94.40 / 91.93 / 95.05 | 31.25 / 39.06 / 50.78 |
+| word | GPE | 99.15 / 99.41 / 99.48 | 89.84 / 96.61 / 95.38 | 93.29 / 96.29 / 95.57 | 30.47 / 53.13 / 48.44 |
+| before | CPE | 99.74 / 99.54 / 99.67 | 91.08 / 93.16 / 94.34 | 93.36 / 89.71 / 92.32 | 32.03 / 25.00 / 42.19 |
+| before | GPE | 99.61 / 99.54 / 99.67 | 88.48 / 94.14 / 94.86 | 89.39 / 94.14 / 94.34 | 19.53 / 43.75 / 40.63 |
+| after | CPE | 99.93 / 99.87 / 99.87 | 91.28 / 94.21 / 94.86 | 90.04 / 93.82 / 91.99 | 21.88 / 35.94 / 39.06 |
+| after | GPE | 99.74 / 99.93 / 99.93 | 88.61 / 96.29 / 96.42 | 91.08 / 94.92 / 96.55 | 23.44 / 50.00 / 58.59 |
+
+These are lower panel percentages as in R3N. The actual circuit range across both panels for split-cue drawing is **89.71 to 94.08%**, compared with 3.71 to 8.85% in O and 14.52 to 17.19% in frozen F. T passed the registered decision in all 12 comparisons, including a gain on ordinary six-meaning drawing of 2.02 to 3.97 points in C. O failed every split trial. Both timing predictions held. I was wrong about the unfamiliar teaching phrasings. Both T families passed them. At twelve meanings C seed 2 and G seed 1 still missed reverse naming. Complete visits remain much harder.
+
+Run `adjacent_train.py smoke` then `adjacent_train.py fit`, `adjacent_train.py test` and `adjacent_report.py` locally. Uses private R3G parents and saves under `~/Documents/data/chatgpt-v1/round3/{R3NRO,R3NRT}`. The original R3N generator now accepts a practice-only wording function. Its default remains the original. Rebuild the 216 scores and paired intervals with `gesture_load.digest` for each of R3NRF, R3NRO and R3NRT with `adjacent.SALTS`. The script records the first and final loss, interim losses, example and weight hashes and checks all non-trained parameters. CUDA printed a gradient stream warning during graph warmup. Both CPU and GPU passed gradient finiteness, an actual update and step-by-step prediction checks.
+
 ## R3QR • keep the quiet links
 
 [Implementation](quiet_bits.py) · [Storage checks](results/R3QR/checks.json) · [Seed 1](results/R3QR/test_1.json) · [Seed 2](results/R3QR/test_2.json) · [Seed 3](results/R3QR/test_3.json)

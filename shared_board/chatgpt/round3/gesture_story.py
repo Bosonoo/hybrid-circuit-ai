@@ -77,7 +77,7 @@ def rival_set(r, n, target):
     return r.permutation(items)
 
 
-def create(dev, salt, n, kind, batch=PANEL, held=True, clutter=12):
+def create(dev, salt, n, kind, batch=PANEL, held=True, clutter=12, language=words_for):
     resource = World("cpu", 1154, held, clutter, False)
     r = np.random.default_rng([salt, n])
     stories = [task_list(r, n, kind, clutter) for _ in range(batch)]
@@ -100,7 +100,7 @@ def create(dev, salt, n, kind, batch=PANEL, held=True, clutter=12):
     for j, (events, stop) in enumerate(stories):
         assert stop == start
         for t, (task, i) in enumerate(events):
-            labels[j, t] = encode(words_for(r, task, VOCAB[names[j, i]], kind))
+            labels[j, t] = encode(language(r, task, VOCAB[names[j, i]], kind))
             replacing = task == "correct" or (task in ("change", "gesture") and t >= start)
             if replacing:
                 view = r.permutation([0, 1, n])

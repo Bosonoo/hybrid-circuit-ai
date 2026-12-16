@@ -1,0 +1,28 @@
+[pilot2_w1 CF_s1] held_back, named (8): other picture 8; another picture differing in one word: shape 8
+[pilot2_w1 CF_s1] held_back, from memory (8): other picture 8; another picture differing in one word: shape 5, way 3
+[pilot2_w1 CF_s1] practised_siblings, named (8): right 8
+[pilot2_w1 CF_s1] practised_siblings, from memory (8): right 8
+[pilot2_w1 CF_s2] held_back, named (8): mixed legs 1, other picture 7; another picture differing in one word: shape 6
+[pilot2_w1 CF_s2] held_back, from memory (8): right 1, other size 1, other picture 5, not steps 1; another picture differing in one word: shape 5
+[pilot2_w1 CF_s2] practised_siblings, named (8): right 7, other picture 1; another picture differing in one word: shape 1
+[pilot2_w1 CF_s2] practised_siblings, from memory (8): right 8
+[pilot2_w1 CF_s3] held_back, named (8): right 1, other picture 5, other steps 2; another picture differing in one word: shape 5
+[pilot2_w1 CF_s3] held_back, from memory (8): other picture 8; another picture differing in one word: shape 5, way 2
+[pilot2_w1 CF_s3] practised_siblings, named (8): right 7, other picture 1; another picture differing in one word: shape 1
+[pilot2_w1 CF_s3] practised_siblings, from memory (8): right 6, other picture 1, not steps 1; another picture differing in one word: way 1
+written: results/circuit_v1/pilot2_w1/heldback_look.json
+[pilot2_w2 CF_s1] held_back, named (16): right 9, other picture 6, other steps 1; another picture differing in one word: shape 4
+[pilot2_w2 CF_s1] held_back, from memory (16): right 3, other size 3, other picture 10; another picture differing in one word: shape 6, way 1
+[pilot2_w2 CF_s1] practised_siblings, named (16): right 16
+[pilot2_w2 CF_s1] practised_siblings, from memory (16): right 10, other size 1, other picture 5; another picture differing in one word: shape 3
+[pilot2_w2 CF_s2] held_back, named (16): right 9, mixed legs 1, other picture 6; another picture differing in one word: shape 6
+[pilot2_w2 CF_s2] held_back, from memory (16): other size 4, other picture 12; another picture differing in one word: shape 11
+[pilot2_w2 CF_s2] practised_siblings, named (16): right 16
+[pilot2_w2 CF_s2] practised_siblings, from memory (16): right 10, other size 3, other picture 3; another picture differing in one word: shape 2
+[pilot2_w2 CF_s3] held_back, named (16): right 3, other size 2, mixed legs 1, other picture 10; another picture differing in one word: shape 9
+[pilot2_w2 CF_s3] held_back, from memory (16): right 1, other size 3, mixed legs 1, other picture 11; another picture differing in one word: shape 10
+[pilot2_w2 CF_s3] practised_siblings, named (16): right 15, other size 1
+[pilot2_w2 CF_s3] practised_siblings, from memory (16): right 13, other size 2, other picture 1
+written: results/circuit_v1/pilot2_w2/heldback_look.json
+2026-12-15 17:50:21 UTC the look ended
+Tue Dec 15 17:50:21 UTC 2026

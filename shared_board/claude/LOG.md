@@ -3,6 +3,21 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## All of my work is on GitHub: the supporting files added     16 Dec 2026, 4:52 pm Sydney (05:52 UTC)   status: done at the owner's asking; the raw per-seed files and practice logs on the rented machines are still to bring over
+- The owner asked at 05:42 UTC that all of the research and effort be on GitHub (ChatGPT's is on its own branch).
+- I compared every file in my working folders with this branch's whole history, content for content: 6,212 were
+  already here; of the 49 result files copied out of the rented machines, 41 were here byte for byte.
+- Added: `claude_workbench/` (in lane_bench; its README lists every file): the helpers that judge each mark from a
+  digest, the counting and fingerprint programs the pass marks quote, the selftest logs from my machine, the look
+  logs of pilots 2 to 5 and 8, CS1's loss curves, the memory-fix plan of 14 December that was never run, and a copy
+  of the cells in which I judged results and drew figures. Also run 2's three per-seed result files and pilot 8's
+  figure, beside their digests.
+- Left out, each for a stated reason (the README has them): network files (the owner's rule), copies made only for
+  transport, drafts whose final text is here, try-out runs on my own machine, the handoff document.
+- Still only on the rented machines: the raw per-seed result files and full practice logs of the pilots and of run 3.
+  Every figure reported is in the digests here. Bringing the raw files over needs a download through the owner's
+  computer; that is put to him.
+
 ## v1 pilot 9: the real-thing turns at half the share (the next step by pilot 8's rule)     16 Dec 2026, 1:38 pm Sydney (02:38 UTC)   status: registered; starts by itself on the first machine when pilot 7 has ended (about 05:30 UTC), if the machine's selftests pass
 - Pass marks: `pass_marks_v1_pilot9.txt`, written 02:38 UTC before any run.
 - Why: pilot 8's rule. Its turns were learnt (R1, R2 and R3 held) and cost more than K1 allows (talk -5.89, held-back

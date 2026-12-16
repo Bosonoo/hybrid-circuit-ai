@@ -1,0 +1,161 @@
+PASS MARKS AND PREDICTIONS: THE MEMORY FIX BEFORE STAGE 2 (mem_fix.py, still to be written)
+Written Monday 14 December 2026, 1:57 pm Sydney (02:57 UTC), by Claude (an AI assistant made by Anthropic), before any
+code for this test has been written or run. It starts from the draft marks in the handoff of 14 December ("Memory
+fix before Stage 2"), which the owner asked for at 10:34 am. NOT APPROVED TO RUN: the owner has still to choose where
+it runs (Modal or the PC's GPU) and to approve its cost.
+
+WHY
+The owner's minimum for v1 (set at 10:34 am) includes conversing clearly over several turns and being stateful and
+continuous. Memory stands in the way:
+ - A fact told once is gone within seconds of unrelated chat. On Gemini's memory network M3 v2c a subject told once
+   is named 62.5-81.3% of the time right after, 9.4-21.9% after 100 characters of unrelated text, 0-1.6% after 300
+   and 0% from 1,000 on (results/native_memory/e1_ladder/e1_lm_chatter_v2c_s1-3.json).
+ - With fresh-value practice the circuit L2-dt names a fact told just before 60.2-64.8% of the time (D3d; the GRU
+   85.7-92.2% in D3c), follows a correction 56.0-63.5% of the time, and says "I don't know" about something never
+   told 2.9-8.0% of the time (mark 80%).
+ - Follow-ups (T1) are 34.2-51.3% with Gemini's memory parts (M3 v2c) and 55.6-59.0% with the notebook (L2-dt).
+ - The nightly sleep has been shown only on the GRU (D4).
+Size does not fix this: four times the numbers bought 0.009 bits (F2c), and four times the fact practice made facts
+worse (D3b). So Stage 2 of v1's training waits for a toy-size test in which memory works. Stages 0, 1 and 3 do not
+depend on it.
+
+WHAT CHANGED SINCE THE HANDOFF (Gemini's E1-E3, read from its result files between 12:30 and 2:00 pm today. Gemini
+has written nothing up since 6:32 am, so the verdicts here are this session's reading against Gemini's own marks.)
+ E1, ladder cells (e1_rev1_ctrl_s1-3, after its one revision): facts told 5 times keep 28.8-34.1% after 1,000
+   unrelated writes (plain cells 5.4-7.0%; mark 85%); facts told once keep 9.1-10.1% (plain 5.9-6.5%). Recall after
+   15 writes fell 6.9 points on seed 1 (mark: within 2). E1-A1, A2 and A3 fail. The full-network part was not run.
+ E2, protected corrections: in the small crossbar test (e2_ctrl_s1-3) protected facts are kept 97.7-98.2% after
+   1,000 unrelated writes (unprotected 5.7-5.9%); new learning falls below 80% with 8 protected facts and below 50%
+   with 16, on every seed. On the live M3 v2c (e2_lm_s1-3) the corrected value was named 0% of the time in every
+   arm on seeds 1 and 2 and at most 3.1% on seed 3, protected or not; on seeds 1 and 2 the unprotected full network
+   went on giving the first value 31-75% of the time. Protection cannot help a correction that is never taken up.
+   (e2_lm_s1.json was overwritten at 12:58 pm, it appears by a leftover run of the earlier version of the script:
+   its run time is 18,210 s and it has one recall figure, not the corrected and first values apart. Seed 1 needs
+   running again with the current script before E2 is written up. Its figures here were read at 12:36 pm.)
+ E3, usage-hardened cells (e3_rev1_ctrl_s1-3, after its one revision): a fact used 10 times survives 1,000 and 2,000
+   unrelated writes 100% of the time (plain cells 4.9-7.1% at 1,000), but a wrong fact hardened the same way is
+   corrected 0% of the time after 1 or 3 corrections, with or without the revised melting. E3-1 passes; E3-2 fails.
+   On the live network (e3_lm_s1-3) hardening made the corrected answer no likelier on any seed.
+ What this changes here: none of E1, E2 or E3 goes into an arm. The live results point at the fault this test is
+ aimed at: M3 v2c writes to its slots all the time (96 of 96 in use after ordinary chat, on every seed), so what it
+ is told is soon written over, and a correction is one more write among many.
+
+THE TEST (toy size, about 2M numbers; seeds 1, 2 and 3 in every arm; the handoff's design made exact)
+ Both arms are Gemini's M3 v2c (native_mem_lm_v2.py, rev v2c: width 236, 1,955,878 numbers, the crossbars M_ctx and
+ M_spell, a bank of 96 engram slots, state held through silences, no notebook), from its three 12-turn networks
+ native_hybrid_v2c_turns12_s<seed>.pt, with one new part:
+   FACT SLOTS: a second bank of 96 slots of the same design, beside the first, written only when a fact is told.
+   Its write gate gets a teaching signal from the practice data: open on the characters of a told or corrected
+   value, shut everywhere else. It is read as the first bank is. A question that matches no fact slot reads next
+   to nothing, which is the cue for "I don't know": learned from the practice answers, with no rule added. The
+   first bank is left as it is, so follow-ups keep what they use today. The new bank's outputs start at zero.
+ Arm B, no notebook: that network.
+ Arm A, the hybrid: arm B plus L2-dt's exact-word memory: layered.py's copy path over a notebook of the last 96
+   notes (L2-dt keeps 256), about one or two turns. Its gain starts shut, so arm A starts out identical to arm B
+   and the notebook is the only difference between the arms. (The handoff allowed arm A to start from L2-dt's own
+   networks; the arms would then differ in several ways at once.)
+ Practice, the same for both arms: 1,500 updates of 128 runs (D3 used 1,000; the fact slots are new): 64 memory
+   runs and 64 of the 12-turn runs the networks were trained on, so old skills are rehearsed; Adam, cosine
+   schedule, the networks' 12-turn learning rate (0.005), gradients clipped at 1.
+   Memory runs use D3's eight slots and sentences and D3c's values (70% of practice values are fresh made-up
+   words): 1-3 slots told; 0-8 ordinary turns of unrelated chat between telling a slot and asking it; a third of
+   told slots corrected before they are asked; a third of runs ask about a slot never told ("I don't know.").
+ Part 2, later, each step needing the owner's OK again:
+   Arm C, wider memory: the better arm's design with memory units of 64 numbers instead of 32, trained from scratch
+   by M3 v2c's own recipe (1,750 + 350 updates) and then given the same practice, beside a 32-wide twin.
+   Sleep: D4's nightly practice and morning check (d4_sleep.py's recipe) on the best arm.
+
+TESTS (after practice, and on the starting networks for comparison. The networks answer every turn themselves,
+sampled at temperature 0.5 as in D3. Values are D3's held-out values unless made-up words are named.)
+ RT    retention, new here: one slot told and acknowledged, then unrelated chat (ordinary turns: new-pairing test
+       questions, as in D3) until at least D characters have been heard or spoken, then the slot asked: the answer
+       names the value. 512 cases at each of D = 0, 100, 300, 1,000 and 3,000; made-up words at D = 300 and 3,000.
+ RT8   all eight slots told in one talk, then at least 300 characters of unrelated chat, then all eight asked in a
+       new order: the share named. 128 talks.
+ FT1-6 D3's tests exactly (d3_facts.py's fact_tests and old_skills, unchanged), 512 cases each; also run after
+       1,000 updates, to set beside D3d.
+ CONV  the networks' own evaluation, unchanged (native_mem_lm_v2.py's eval_m3v2): M1, M2, C1, T1, S1, S2, loops, new
+       subjects, pauses of 60 s and 30 minutes, and the 60-turn talk by round.
+
+MARKS (each must pass on every seed of an arm; the draft's four groups)
+ R1   RT at 300 characters: named at least 80%.                        Today 0-1.6% (M3 v2c).
+ R2   RT at 3,000 characters: named at least 50%.                      Today 0%.
+ FT1  held-out values at least 85% and made-up words at least 60%, at each of d = 0, 1 and 2 (D3's mark).
+ FT2  after a correction: the newest value at least 90%, the old value at most 5% (D3's mark).
+ FT4  never told: "I don't know" at least 80%, an invented value at most 10% (D3's mark).
+ T1   follow-ups at least 50%, and at least 3 times the control.      Today 51.3 / 49.2 / 34.2% (M3 v2c).
+ CV   the other conversation marks kept, as written for L2, L2-dt and M3: M1 >= 75%; M2 >= 50% and >= 3 times its
+      control; C1 >= 90%; S1 >= 90% real words and >= 90% finished; S2 naming in a session >= half of naming from
+      rest; loops <= 10%.
+ C60  the 60-turn talk: round 5 named at least 50% (M3 v2c's mark).   Today 56.9 / 73.6 / 66.0%.
+ MEMORY IS FIXED for an arm when all eight pass on all three of its seeds.
+ Reported, not marks: FT3, FT5 and FT6; RT at the other distances and with made-up words; RT8; naming after 60 s
+ and 30 minutes; new subjects named; held-out bits; how often the fact slots' gate is open away from a told value.
+ Part 2, the sleep test (D4's marks, on the best arm): SL1 the day's facts named next morning at least 80%, with
+ the notebook, crossbars and both banks empty; SL2 old skills within 3 points and 0.05 bits; SL3 corrected facts:
+ the newest value at least 80%, the first at most 5%; SL5 a new fact told after sleep within 10 points of before.
+ The draft says "every fact", which D4 showed on the GRU (100%); that figure is reported beside D4's 80% mark.
+
+PREDICTIONS (the chance each mark passes on all three seeds: arm A / arm B)
+ R1 50% / 50%    R2 40% / 40%    FT1 25% / 20%    FT2 25% / 25%    FT4 35% / 35%
+ T1 25% / 12%    CV 75% / 75%    C60 75% / 75%
+ Memory is fixed (all eight marks) on either arm: 6%.    Told facts last (R1 and R2) on either arm: 45%.
+ Arm A is ahead of arm B on T1 by 3 points or more: 40%.
+ The likeliest single blocker is T1: M3 v2c's seed 3 starts at 34.2%.
+
+WHAT EACH ANSWER CHANGES (fixed now)
+ 1. An arm passes all eight marks: memory is fixed at toy size. Stage 2 comes off hold and trains that arm's design,
+    once the sleep test (Part 2) has run on it.
+ 2. The notebook (arm A against arm B, on three-seed means). It stays if arm A is ahead by 3 points or more on T1
+    or on FT1's made-up words, and passes every mark arm B passes. It goes if arm B is within 3 points on both and
+    passes every mark arm A passes. Anything else leaves the question open: v1 then keeps the notebook, as the
+    plan has it, until a from-scratch run settles it.
+ 3. R1 and R2 pass on an arm but other marks fail: told facts now last. Stage 2 stays on hold for the failed marks
+    only, and the one declared revision goes to them, on the arm that passed more marks (a tie: the higher R1).
+ 4. R1 fails on both arms: slots written only when told, with this practice, do not hold a fact through 300
+    characters at toy size. Stage 2 stays on hold. The one declared revision is then the hybrid trained from
+    scratch, so that slots, notebook and core learn together, and the owner is asked before it runs.
+ 5. FT2 passes on an arm: a correction is now taken up, so Gemini's protected corrections (E2) become worth testing
+    on that network. FT2 fails: E2 stays parked, since there is nothing yet to protect.
+ 6. Arm C (Part 2): wider memory units go into v1 only if arm C beats its 32-wide twin by 5 points or more on the
+    three-seed mean of R2 or of RT8, and loses no more than 3 points on T1.
+ 7. Sleep (Part 2): SL1-SL3 pass: sleep as D4 has it goes into the circuit's daily cycle. SL1 fails: v1 keeps the
+    day's facts in saved fact slots across days until a sleep recipe passes on the circuit.
+
+SELFTEST FIRST (mem_fix.py check; nothing trains unless every item passes)
+ 1. every practice and test sentence is spelled in the networks' symbols; held-out values are never practised and
+    the made-up words appear in no text (D3's and D3c's checks);
+ 2. a practice batch is 128 runs, 64 memory runs and 64 12-turn runs; over 1,000 memory runs the unrelated chat
+    between telling and asking covers 0 to 8 turns, a third of told slots are corrected and a third of runs ask
+    about a slot never told;
+ 3. the teaching signal for the fact slots' gate marks the characters of each told or corrected value, and no
+    others;
+ 4. before any practice, arm B gives M3 v2c's outputs exactly and arm A gives arm B's (largest difference under
+    1e-5), and arm A's notebook holds exactly the last 96 notes;
+ 5. for each arm, stepping one character at a time matches the parallel pass (64-bit within 1e-9, 32-bit within
+    1e-3), with the fact slots written and read on the way;
+ 6. each starting network loads and gives its recorded M2 and T1 within 3 points (results/native_memory/m3_v2c/).
+    If the networks had to be trained again where the test runs, this is the check that admits them;
+ 7. for each arm one practice update runs with a finite loss, and one batch of the 3,000-character retention test
+    runs from start to finish;
+ 8. a restart puts every voltage, both banks, the crossbars and the notebook at rest.
+
+ONE DECLARED REVISION is allowed, written here with the real time before it runs. Changes made before any training
+result, for instance after a failed selftest, are added here as dated notes and do not count as the revision.
+
+COST AND WHERE (nothing is approved; the owner chooses)
+ On the PC's GPU (RTX 3070 Laptop, free, run by Gemini): the starting networks are already there. M3 v2c's 12-turn
+   stage took 12.5 s an update on this card (m3v2c seed 1's log), so 1,500 updates take about 5.2 hours, and with
+   the fact slots and the tests about 6-7 hours a seed: about 36-42 hours for the six runs of arms A and B, one
+   after another, with nothing else on the card.
+ On Modal (H100 USD 4.29 an hour, L40S 1.99, L4 0.74, on 14 December): network files are too large to move from the
+   PC through this session, so M3 v2c's three networks are trained again there first, with Gemini's script, seeds
+   and recipe unchanged (about USD 4-10), and admitted by selftest item 6. Practice and tests, three seeds side by
+   side on a card: about USD 7-11 an arm at an estimated 3-5 s an update on an H100 (not measured; L2-dt's 12-turn
+   stage takes 2.5 s there). Selftest, a 30-update speed test and the digest: about USD 2. In all about USD 20-34
+   for arms A and B at H100 prices, perhaps half on an L40S if the speed test shows it keeps up. The main runs do
+   not start if the speed test projects more than the owner approved.
+ Part 2 (arm C from scratch, and the sleep test) is costed when Part 1's result is in.
+
+RESULTS go to results/memory_fix/ (one file a run, a digest and a README); networks stay beside the repository,
+never in it.

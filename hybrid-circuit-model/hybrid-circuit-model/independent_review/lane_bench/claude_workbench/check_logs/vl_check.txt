@@ -1,0 +1,8 @@
+  ok   1. the text written as it is read: y is x one character on, a reader put to rest starts a session, no held-back picture is in it, a s
+  ok   2. a stretch four times as long ends a piece four times as often, and a plan is read as written
+  ok   3. toy runs go end to end in two stages: the plan's stages, or next_stage.txt's for the second; the tests, the files, the digest with
+  ok   4. a run stopped at update 150 and started again ends with the same numbers, to the bit, as one never stopped: 72 tensors compared
+  ok   5. closed and opened again from files, a toy network gives the same replies as when typed straight on
+  ok   6. an arm with links that remember (CFH) goes the same way: end to end with the wiped and cut tests, opened again the same, and (on o
+selftest passed
+05:56:46

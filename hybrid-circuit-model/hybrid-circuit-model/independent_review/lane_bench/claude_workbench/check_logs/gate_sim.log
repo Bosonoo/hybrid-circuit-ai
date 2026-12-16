@@ -1,0 +1,31 @@
+desk_world2.py: SELFTEST PASSED
+desk_world3.py: SELFTEST PASSED
+desk_world4.py: SELFTEST PASSED
+desk_world5.py: SELFTEST PASSED
+desk_world6.py: SELFTEST PASSED
+desk_world7.py: SELFTEST PASSED
+desk_world8.py: SELFTEST PASSED
+desk_world9.py: SELFTEST PASSED
+desk_world10.py: SELFTEST PASSED
+    only 1 of three seeds are in: no line above is a verdict yet
+
+  ok   3. toy runs go end to end in two stages: the plan's stages, or next_stage.txt's for the second; the tests, the files, the digest with the bar, circuit_v1.load opens the result, and a peek at the saved place reads what the run's own test reads: practice bits at updates 100 and 200: 2.5885, 1.4663
+  ok   4. a run stopped at update 150 and started again ends with the same numbers, to the bit, as one never stopped: 72 tensors compared
+  ok   5. closed and opened again from files, a toy network gives the same replies as when typed straight on
+  ok   6. an arm with links that remember (CFH) goes the same way: end to end with the wiped and cut tests, opened again the same, and (on one processor thread) a run stopped and started again ends with the same numbers to the bit, links and all: 123,363 numbers; 86 tensors compared, on one processor thread
+  ok   7. an arm with links that loop (CFB) goes the same way: end to end with the loop cut and the reset held shut, opened again the same, the bank's last outputs in its saved place, and a run stopped and started again ends with the same numbers to the bit; with --new the loop's and the reset line's numbers step at their own rate, a place saved that way is not carried on without it, and a state is saved as its own numbers and no more: 147,127 numbers; 65 tensors compared, on one processor thread; with --new, 7 tensors of the bank step at their own rate
+  ok   8. a set of picture world 2 (desk_world2.py) practises and is tested on that text: no held-back picture in its practice, the drawings scored apart after a correction and after a change of one word, questions about one word scored apart, its own sample session closed and opened again, its digest; a set keeps its world, and world 1 is untouched; a set of picture world 3 (desk_world3.py) does the same with the picture said before it is drawn from memory, and only those replies differ; a set of picture world 4 (desk_world4.py) does the same with a drawing's legs said before its steps and with paths scored apart from named shapes, and world 5's sample session is world 4's without the path; a set of picture world 6 (desk_world6.py) does the same with its six new kinds of turn scored apart, and the lines its sample session shares with its base world's have that world's replies; sets of picture worlds 7 and 8 (desk_world7.py, desk_world8.py) do the same with the picture's three new kinds alone and the talk's three alone; a set of picture world 9 (desk_world9.py) does the same with drawings and real things shown and its own drawing of a thing shown, scored apart; a set of picture world 10 (desk_world10.py) is world 9's with about half as many of those turns: 119,763 numbers; on 320,000 characters of test text 42 drawings after a change of one word, 19 after a correction, 64 questions about one word, 6 held-back pictures drawn from memory, 11 changes of one word that make a held-back picture; picture world 3 runs end to end too; picture world 4 too, with 10 paths and 9 named shapes asked outright in its test text; picture world 6 too, with 60 turns of its six new kinds in its test text (8 steps shown, 3 of what it drew, 10 of what it was told, 8 of who is in a room, 6 counts against a number, 11 pictures of its own choosing); picture world 7 too, with 37 turns of its three new kinds (14 see, 4 drew, 16 choose) and none of the other three; picture world 8 too, with 25 turns of its three new kinds (5 sum, 2 who, 9 more) and none of the other three; picture world 9 too, with 13 drawings and 15 real things shown and 16 drawings of its own of a thing shown (10 of real things); picture world 10 too, with 21 such turns where world 9 has 44
+selftest passed
+  ok   1. typed through this script a toy network says what its test's sample session says, and the right replies (a drawing among them) are worked out without it: v1 set toy, arm CH, seed 1 (61,003 trained numbers): in its 
+  ok   2. closed and opened again from its file it carries on mid-session and still says the same
+  ok   3. a run's saved place opens too
+  ok   4. pen steps are shown as the line they make, the sheet names the pictures, and a character it has no signal for is not typed to it
+  ok   5. a set of picture world 2 opens with its own world: the replies to changes of one word and to questions about one word are worked out without the network, its sample session is said as its test said it, the sheet is that world's, and a set of world 1 opens as before afterwards; world 3's sheet and right replies say the picture before the drawing from memory; world 4's say the legs before the steps and have paths; world 6's have its six new kinds of turn
+selftest passed
+  ok   1. the list is the same each time it is made: the held-back pictures that are not tiny, as many practised pictures that differ from them in size alone, as many practised paths that are no shape's, no thing twice: 12 of each
+  ok   2. every real thing of the list has a bump and reads back to its clean steps, and the right replies are the same worked out two ways (from the thing, and from its steps alone)
+  ok   3. the sorting: a right reply is right; the word real missing or wrongly there is told from a wrong name; the real steps given back are bumps copied, other rough steps are bumps left in, clean steps along the right headings at another length and along other headings are told apart; words are not steps
+  ok   4. the tally prints a line for each group and each of the three lines typed
+  ok   5. picture world 10 (desk_world10.py) has the same pictures, held-back pictures, paths and right replies for every thing of the list as world 9, and fewer of the new turns
+selftest passed
+2026-12-16 00:00:00 UTC the selftests ended

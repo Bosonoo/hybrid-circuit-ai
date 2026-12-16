@@ -1,0 +1,15 @@
+nohup: ignoring input
+[pilot4_w3 CF_s1] held_back, named (16): right 12, other size 1, other picture 2, other steps 1; another picture differing in one word: shape 2
+[pilot4_w3 CF_s1] held_back, from memory (16): right 14, mixed legs 1, other picture 1; another picture differing in one word: shape 1; the words said first were right 16 times and the steps fitted the words said 14 times
+[pilot4_w3 CF_s1] practised_siblings, named (16): right 15, other picture 1; another picture differing in one word: shape 1
+[pilot4_w3 CF_s1] practised_siblings, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times
+[pilot4_w3 CF_s2] held_back, named (16): right 12, other picture 3, other steps 1; another picture differing in one word: shape 3
+[pilot4_w3 CF_s2] held_back, from memory (16): right 11, mixed legs 1, other picture 3, other steps 1; another picture differing in one word: shape 3; the words said first were right 16 times and the steps fitted the words said 11 times
+[pilot4_w3 CF_s2] practised_siblings, named (16): right 16
+[pilot4_w3 CF_s2] practised_siblings, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times
+[pilot4_w3 CF_s3] held_back, named (16): right 11, other size 2, other picture 1, other steps 1, not steps 1; another picture differing in one word: shape 1
+[pilot4_w3 CF_s3] held_back, from memory (16): right 13, mixed legs 1, other picture 2; another picture differing in one word: shape 1; the words said first were right 16 times and the steps fitted the words said 13 times
+[pilot4_w3 CF_s3] practised_siblings, named (16): right 15, not steps 1
+[pilot4_w3 CF_s3] practised_siblings, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times
+written: results/circuit_v1/pilot4_w3/heldback_look.json
+2026-12-15 19:28:28 UTC the look ended

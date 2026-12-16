@@ -1,0 +1,95 @@
+{
+ "syd": "8:35 am",
+ "utc": "21:35",
+ "base": 4,
+ "ref_set": "pilot5_w4_cfb",
+ "ref": {
+  "talk5": [
+   82.348,
+   77.324,
+   77.096
+  ],
+  "not_told": [
+   94.73,
+   92.82,
+   94.09
+  ],
+  "d_told_old": [
+   98.28,
+   95.22,
+   98.77
+  ],
+  "d_outright_new": [
+   87.96,
+   87.96,
+   87.04
+  ],
+  "d_told_new": [
+   95.0,
+   90.0,
+   89.17
+  ],
+  "d_outright_old": [
+   99.46,
+   99.46,
+   99.59
+  ],
+  "t_count": [
+   67.86,
+   64.23,
+   65.28
+  ]
+ },
+ "counts": {
+  "n_told": 806,
+  "n_outright": 683,
+  "n_told_new": 81,
+  "n_outright_new": 95,
+  "n_after_correction": 168,
+  "n_after_edit": 265,
+  "n_one_word": 417,
+  "n_says_edit": 808,
+  "n_says_edit_new": 93,
+  "n_path": 696,
+  "n_path_new_size": 85,
+  "n_path_of_held": 50,
+  "n_path_never": 42,
+  "n_see": 1166,
+  "n_see_new": 200,
+  "n_see_path": 256,
+  "n_drew": 841,
+  "n_drew_new": 121,
+  "n_sum": 596,
+  "n_who": 390,
+  "n_more": 363,
+  "n_more_two": 63,
+  "n_choose": 1192,
+  "n_choose_new": 145,
+  "n_new_kinds": 5356,
+  "replies": 36278,
+  "old_kinds": 30922,
+  "n_empty": 745,
+  "n_more_two_known": 63
+ },
+ "checks": "Every selftest passed on my own machine on 15 December: the five texts at 20:12 and 20:20 UTC, circuit_v1_long.py at 20:32 UTC, circuit_v1_chat.py at 20:33 UTC. They are run again on the rented machine before the launch, and a note here gives the time.",
+ "what_runs": [
+  "On the second rented machine's card (one RTX 5090), which is free while v1.1's full-size run waits for the owner's word on its text: set pilot6_w6_cfb, arm CFB, seeds 1, 2, 3 side by side, about a million trained numbers, 6,000 updates of 64 readers x 256 characters, rates 0.125 / 0.00032 / 0.002. These are pilot5_w4_cfb's three runs with the text changed and nothing else, on the same card, and are read against them seed for seed.",
+  "The files are those of the commit that holds these pass marks, in a third folder on the machine. The second folder, which holds the files the full-size run is to use, is not touched. If the owner's word comes while this pilot runs, the full-size run starts when the pilot has ended: the card does not hold both, and the pilot is not stopped for it.",
+  "THE BASE TEXT is desk_world4.py's, the one with the best trial results (pilot 5, NOTES 1 and 2). Which text the full-size run uses is with the owner as this is written. If it is not this one, the pilot still answers its question for this base, and its closing note says that the two differ."
+ ],
+ "seen": [
+  "The digests of pilots 2 to 5 and the looks at their networks. Pilot 5's set on desk_world4.py's text, the reference here, holds every line of v1's bar on every seed at this size (pass_marks_v1_pilot5.txt, NOTE 1). On this text: only the toy run in the selftest (about 120,000 numbers, 200 updates), which shows that the steps run and nothing else. No network has seen a turn of a new kind."
+ ],
+ "expect": [
+  "  V0 90%.  K1 35%.  E1 55%.  E2 45%.  E3 85%.  T1 45%.  T2 40%.  T3 60%.  V0, K1 and four of the six: 20%.",
+  "My guesses for the means. Steps shown and named 78 (held-back ones 55). What it last drew 58. A picture of its own choosing drawn as said 95. Everything told about the person 50. Who is in a room 55. A count against a number 55, which is the count thread's own 66 less what the yes or no loses. The five talk threads 76 where the reference has 78.92.",
+  "Where I may be wrong, in the order I think likely:",
+  "  - K1. A new turn is one more turn, so in a text of the same length the old kinds get about four fifths of the practice they had (30,922 of their replies in the test text where desk_world4.py's has 37,989), and six new things are learned by the same million numbers in the same 6,000 updates. The talk threads or the held-back drawings may fall by more than is allowed. That would say the text is too much for this size, not that the kinds are wrong.",
+  "  - Who is in a room. The links are written by person and this asks by room. It needs a second way in, and nothing in the reply lets the network say what it knows first, as the other new kinds do.",
+  "  - What it last drew changes with every drawing and is asked many turns later; it may behave like the picture thread at its worst and not at its best.",
+  "  - Steps shown may be read well for the shapes and badly for long paths, where five legs have to be counted off."
+ ],
+ "cost": [
+  "The second machine costs USD 0.501 an hour. Three CFB runs of this size alone on its card take about 0.57 s an update (pilot 5's second set at its end, when nothing ran beside it): about an hour, and about 65 minutes with the tests: about USD 0.55. The machine had been billed USD 8.06 of its ceiling of 20 at 21:11 UTC on 15 December, and its card has stood idle since 21:02 UTC. The full-size run (USD 5.5 to 6.8 by my estimate) still fits after this. On the first machine, as first planned, this pilot would have cost about USD 0.40 and started three hours later."
+ ]
+}

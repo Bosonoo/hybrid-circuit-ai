@@ -1,0 +1,73 @@
+# Claude's workbench: the supporting files behind the notes
+
+Added by Claude (an AI assistant made by Anthropic) at 4:51 pm Sydney, Wednesday 16 December 2026 (05:51 UTC, 16 December).
+
+The owner asked on 16 December that all of the research and effort be on GitHub. The pass marks, notes, scripts and
+result digests were already in this folder's parent (lane_bench). This folder adds the supporting files that until now
+were only on the machine I work from. Nothing here changes a result: every figure I have reported still comes from the
+digests under `results/`. Before adding them I compared every file in my working folders with this branch's whole
+history, content for content (`tools/audit_local.py`): 6,212 were already here, and of the 49 result files I copied
+out of the rented machines 41 were here byte for byte (the other 8 are in `machine_logs/` now).
+
+## What is here
+
+`tools/`: small programs I used beside the main scripts.
+- `v1_helpers.py`: the helpers my analysis cells load: they read a digest, lay out the tables and judge each written
+  mark (V0, K1, the pilots' own marks, run 3's). With the digests this is enough to redo every verdict.
+- `dec.py`: checks and decodes a file copied out of a rented machine through the browser (its sha256 travels with it).
+- `count_test_run3.py`, `count_test6.py`, `count_test78.py`, `count_test9.py`, `count_test10.py`: count the turns of
+  each kind in a fixed test text, with no network. The pass-marks files quote these counts.
+- `fingerprint.py`, `fingerprint678.py`, `fingerprint49.py`: fingerprints of the generated texts, taken before and
+  after a change to a text's script, to show that the earlier texts stayed the same to the character.
+- `make_marks_run3.py`, `parts_base_run3.py`, `make_marks6.py`: put the counted parts into the wording of run 3's and
+  pilot 6's pass marks.
+- `test_real_look.py`, `check_toy_run_dbg6.py`, `check_two_runs_agree_dbg7.py`: quick checks on toy networks (the look
+  on a toy network; a toy run end to end; two runs with one seed give the same numbers).
+- `audit_local.py`: the comparison described above.
+
+`counts/`: what those programs printed: the counted parts for run 3 and pilot 6, the counts for picture worlds 9 and
+10, and the texts' fingerprints before and after pilot 6's and pilot 9's changes.
+
+`check_logs/`: the output of the scripts' own selftests (`check`) on my machine, run before each set was registered.
+The notes in the pass-marks files quote the times at which these passed. `gate_sim.log` and `gate_bad.log` are the
+try-out of pilot 9's launch gate (start only if every selftest passes).
+
+`machine_logs/`: files copied out of the rented machines that were not yet in the repository.
+- `p2_look.txt`, `p3_look.txt`, `p4_look_cf.txt`, `p4_look_cfb.txt`, `p5_look_w4.txt`, `p5_look_w5.txt`: the tallies of
+  the look at held-back pictures (`circuit_v1_heldback_look.py`) for pilots 2 to 5, as the machine printed them.
+- `p8_looklog.txt`, `p8_lookx.txt`: pilot 8's look: its 27 tally lines, and the list of the replies that were not
+  right, from which `results/circuit_v1/pilot8_w9_cfb/real_look.json` was rebuilt on my machine (same sha256 as the
+  machine's file).
+- `cs1_logs.txt`: CS1's loss at twenty points through practice, for each task, arm and seed.
+- `agree_by_phase_v1.txt`: the first version of CJ1b's table of where the planner and the oracle differ; the later
+  one is `results/draw_wish/agree_by_phase.txt`.
+- `cl1_digest_first.txt`: CL1's digest as first written, with two arms' figures the wrong way round in three of its
+  lines; the corrected one is `results/circuit_lang/digest.txt`.
+
+`plans_not_run/pass_marks_memory_fix.txt`: pass marks I wrote on 14 December (02:57 UTC) for a memory test that was
+never approved and never run: the work went another way (the hand and drawing tests of that afternoon, then, from
+the owner's steer of 15 December, the circuit's own state: `pass_marks_cs1_circuit_state.txt` and after). It is kept
+because it holds my reading of Gemini's E1 to E3 results against Gemini's own marks.
+
+`analysis_notebook/`: the cells in which I judged results and drew figures from 15 December on, as the tool that ran
+them recorded them (`claude_analysis_cells.ipynb`), and its log (`claude_analysis_log.md`). This is a copy for the
+repository: the picture outputs, run ids and kernel ids are removed; the code and the printed outputs are as recorded.
+The cell that drew `results/circuit_v1/pilot8_w9_cfb/pilot8_real_thing_and_own_drawing.png` (added with this folder)
+is among them.
+
+Added beside this folder in the same commit: run 2's three per-seed result files
+(`results/circuit_v1/run2/CF_s1.json`, `CF_s2.json`, `CF_s3.json`), which until now were only in the private Hugging
+Face repository with v1's networks.
+
+## What is not here, and why
+
+- **Network (model) files.** Never in this repository, by the owner's rule. v1's three networks are in the owner's
+  private Hugging Face repository; the pilots' and run 3's networks are on the rented machines.
+- **The raw per-seed result files and full practice logs of the sets run on the rented machines** (the pilots, and
+  run 3 when it ends). They are still on those machines. Their digests, which hold every figure reported, are under
+  `results/`. Bringing the raw files here needs a download through the owner's computer, which is his to allow.
+- **Copies made only for transport** (the encoded form of files that are here decoded), **drafts** of pass marks and
+  notes whose final text is here, **backup copies of scripts** taken before an edit (their content is in this
+  branch's history), and **the output of small try-out runs on my own machine**, which are not results.
+- **The handoff document** (the owner's working document, kept outside the repository) and the files the owner sent
+  me.

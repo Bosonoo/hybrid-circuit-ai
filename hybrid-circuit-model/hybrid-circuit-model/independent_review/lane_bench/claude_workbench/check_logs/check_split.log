@@ -1,0 +1,34 @@
+== desk_world6.py 22:36:42
+  [ok] 1. every character is in desk_world's character set (65 symbols, none added), and the text is the same when made twice: 600,000 characters
+  [ok] 2. an independent reading of the questions alone gives every reply of a test reader's text and of a practice reader's, the new kinds of turn included: 21,189 turns
+  [ok] 3. with no turn of a new kind this text is desk_world4.py's to the character, reply tables too (three readers, two session lengths)
+  [ok] 4. each new kind of turn is there in numbers, about one turn in seven is of a new kind, and each kind with an empty reply has it in a part of its turns and not in most: {'see': 341, 'drew': 296, 'sum': 185, 'who': 201, 'more': 199, 'choose': 363}; 15.0% of turns; with something to say {'drew': 89.9, 'sum': 75.7, 'who': 62
+  [ok] 5. steps shown are named: shapes and paths both, a held-back picture's or path's steps only to test readers, each such turn flagged; no reply of a new kind holds a pen step: 341 shown to the test reader, 79 of them paths with no shape's name, 45 held back; 355 to the practice reader, none held back
+  [ok] 6. the replies have their variety: what was drawn is a held-back thing only for test readers; rooms with one and with two people; one, two and three things known about the person; a count against a number and against another count; yes and no both: 29 test replies say a held-back thing was drawn; 7 rooms with two people i
+  [ok] 7. among the old kinds of turn every thread is asked about in the same share as in desk_world4.py, to within 2 points (three readers of a million characters): {'fact': 21.3, 'cups': 14.5, 'place': 19.2, 'count': 18.2, 'light': 14.2, 'picture': 12.5} (desk_world4: {'fact': 20.9, 'cups': 14.3, 'place': 19.3, 'count': 19.0, 
+  [ok] 8. each recorded reply starts after 'A: ' and ends with its newline
+  [ok] 9. a picture of its own choosing: the reply says a picture that fits the request and then draws that picture; it is recorded from after the colon; with nothing given and with a size, a shape or a way given; many different pictures are chosen; a practice reader never chooses a held-back one and a test reader does, flagged:
+  [ok] 10. long sessions and several readers work as in desk_world
+SELFTEST PASSED
+== desk_world7.py 22:36:45
+  [ok] 1. every character is in desk_world's character set (65 symbols, none added), and the text is the same when made twice: 600,000 characters
+  [ok] 2. an independent reading of the questions alone gives every reply of a test reader's text and of a practice reader's: 21,505 turns
+  [ok] 3. only the kinds this text asks (see, drew, choose) are there, each in numbers, for a test reader and a practice reader: {'see': 371, 'drew': 277, 'sum': 0, 'who': 0, 'more': 0, 'choose': 395}
+  [ok] 4. each kind asked comes as often, by the turns of the old kinds, as in the text with all six (to within a sixth): {'see': 1.01, 'drew': 0.87, 'choose': 1.01}; 9.7% of this text's turns are of a new kind
+  [ok] 5. with no turn of a new kind this text is desk_world4.py's to the character, reply tables too (three readers, two session lengths)
+  [ok] 6. among the old kinds of turn every thread is asked about in the same share as in desk_world4.py, to within 2 points (three readers of a million characters): {'fact': 21.6, 'cups': 14.6, 'place': 18.9, 'count': 18.8, 'light': 14.1, 'picture': 12.0} (desk_world4: {'fact': 20.9, 'cups': 14.3, 'place': 19.3, 'count': 19.0, 
+  [ok] 7. each recorded reply starts after 'A: ' and ends with its newline; no new turn carries an older flag; a practice reader's new turns show, say and choose nothing held back
+  [ok] 8. a picture of its own choosing is recorded from after the colon and is the picture it says, drawn; many different pictures are chosen: 395 choices, 119 different pictures
+  [ok] 9. long sessions and several readers work as in desk_world
+SELFTEST PASSED
+== desk_world8.py 22:36:47
+  [ok] 1. every character is in desk_world's character set (65 symbols, none added), and the text is the same when made twice: 600,000 characters
+  [ok] 2. an independent reading of the questions alone gives every reply of a test reader's text and of a practice reader's: 21,937 turns
+  [ok] 3. only the kinds this text asks (sum, who, more) are there, each in numbers, for a test reader and a practice reader: {'see': 0, 'drew': 0, 'sum': 236, 'who': 192, 'more': 204, 'choose': 0}
+  [FAILED] 4. each kind asked comes as often, by the turns of the old kinds, as in the text with all six (to within a sixth): {'sum': 1.11, 'who': 0.83, 'more': 0.89}; 5.8% of this text's turns are of a new kind
+  [ok] 5. with no turn of a new kind this text is desk_world4.py's to the character, reply tables too (three readers, two session lengths)
+  [ok] 6. among the old kinds of turn every thread is asked about in the same share as in desk_world4.py, to within 2 points (three readers of a million characters): {'fact': 22.4, 'cups': 14.3, 'place': 18.5, 'count': 18.8, 'light': 14.1, 'picture': 11.9} (desk_world4: {'fact': 20.9, 'cups': 14.3, 'place': 19.3, 'count': 19.0, 
+  [ok] 7. each recorded reply starts after 'A: ' and ends with its newline; no new turn carries an older flag; a practice reader's new turns show, say and choose nothing held back
+  [ok] 9. long sessions and several readers work as in desk_world
+SELFTEST FAILED
+== ended 22:36:49

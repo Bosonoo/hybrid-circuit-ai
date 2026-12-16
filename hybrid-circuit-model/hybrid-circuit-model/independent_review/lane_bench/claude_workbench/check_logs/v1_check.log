@@ -1,0 +1,134 @@
+  ok   1. pointed at the new text: practice reads desk_world's 65 symbols, 16 readers x 1,024 characters, every reader starting a session, and no held-back picture: restart chance 0.125 an update
+  ok   2. every arm is built with 65 symbols in and 65 out
+  ok   3. unpointed, the other scripts are as they were
+  ok   4. a drawing's score counts drawings only, apart by where the picture came from, and a question in words about the picture is scored with the other questions
+  ok   5. the sample session's right replies are the ones an independent reading gives
+circuit_lang3 CH s1: 61,003 trained numbers, size 22; 100 updates of 8 readers x 64 characters, lr 0.125
+02:56:29 CH s1 update   100/100  practice 2.6583 bits  told-questions 0.0%  0.060 s/update
+[toy CH_s1] from rest: told 0.0% not-told 0.0% long 0.0% bits 1.8587; drawn from what was told 0.0%, asked outright 0.0% (held-back pictures None%); carried on: told 0.0%
+circuit_lang3 CA s1: 151,907 trained numbers, size 33; 100 updates of 8 readers x 64 characters, lr 0.005
+02:56:42 CA s1 update   100/100  practice 2.3649 bits  told-questions 0.0%  0.076 s/update
+[toy CA_s1] from rest: told 0.0% not-told 48.98% long 0.0% bits 1.3684; drawn from what was told 0.0%, asked outright 0.0% (held-back pictures None%); carried on: told 0.0%
+circuit_lang3 C s7: 60,843 trained numbers, size 24; 100 updates of 8 readers x 64 characters, lr 0.125
+02:56:53 C s7 update   100/100  practice 2.5318 bits  told-questions 0.0%  0.046 s/update
+[toy rateC_s7_lr0.125] practice bits, updates 1-100: 2.5318
+v1, set toy (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+Short runs to choose a rate (not marked): practice bits a character over their last hundred updates
+  C    s7 lr 0.125   2.5318  (100 updates, 0.046 s/update)
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CA      1     33    151,907    1024     100  0.125 1.3684 |   0.00  48.98   0.00 |             0.00      0.00 |                    -         - |             0.00       0.00 |    0.076
+CH      1     22     61,003     256     100  0.125 1.8587 |   0.00   0.00   0.00 |             0.00      0.00 |                    -         - |             0.00       0.00 |    0.060
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CA      1              0.00              0.00              0.00              0.00              0.00              0.00
+CH      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CA      1              0.00              0.00              0.00                 -
+CH      1              0.00              0.00              0.00                 -
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CA      1              0.00              0.00              0.00                 -
+CH      1              0.00              0.00              0.00                 -
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new
+CA      1              0.00              0.00              0.00              0.00              0.00                 -              0.00                 -
+CH      1              0.00              0.00              0.00              0.00              0.00                 -              0.00                 -
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new
+CA      1                13                13                 0                 0
+CH      1                13                13                 0                 0
+
+A session typed to CA, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  Draw my picture.
+      right: 666888444222
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  No, my picture is a big zigzag going up.
+      right: Okay, your picture is a big zigzag going up.
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CA   : I don't know.    <- wrong
+  What is my picture?
+      right: Your picture is a big zigzag going up.
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  Draw my picture.
+      right: 888888444444888888444444
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  Draw a small right hook going down.
+      right: 222444888
+      CA   : Okay, your picture is a small under the light cup.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CA   : I don't know.
+
+A session typed to CH, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  Draw my picture.
+      right: 666888444222
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  No, my picture is a big zigzag going up.
+      right: Okay, your picture is a big zigzag going up.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  What is my picture?
+      right: Your picture is a big zigzag going up.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  Draw my picture.
+      right: 888888444444888888444444
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  Draw a small right hook going down.
+      right: 222444888
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+  Where do I live?
+      right: I don't know.
+      CH   : Okay, your is the light is the light is the light is the light is the light is t    <- wrong
+
+  ok   6. toy runs go end to end: practice, the four tests with drawings scored, the sample, the files, the digest, and a saved network opened again says what it said
+selftest passed

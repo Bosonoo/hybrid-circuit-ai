@@ -1,0 +1,18 @@
+circuit_v1_long CH s1: 61,003 trained numbers, size 22; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125
+07:11:02 CH s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+07:11:07 CH s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+07:11:13 CH s1 update    200/200  practice 1.4663 bits  told-questions 0.0%  0.058 s/update
+[toy CH_s1] from rest: told 0.0% (11 turns or more: None%) not-told 0.0% long 0.0% bits 1.2444; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); carried on: told 0.0%; opened again: 6 of 6 replies the same
+circuit_v1_long CH s1: 61,003 trained numbers, size 22; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125
+07:11:25 CH s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+07:11:30 CH s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+07:11:36 CH s1 update    200/200  practice 1.5631 bits  told-questions 0.0%  0.058 s/update
+[toy2 CH_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 11.43% long 0.0% bits 1.3765; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 10 of 10 replies the same
+  ok   1. typed through this script a toy network says what its test's sample session says, and the right replies (a drawing among them) are worked out without it: v1 set toy, arm CH, seed 1 (61,003 trained numbers): in its 
+  ok   2. closed and opened again from its file it carries on mid-session and still says the same
+  ok   3. a run's saved place opens too
+  ok   4. pen steps are shown as the line they make, the sheet names the pictures, and a character it has no signal for is not typed to it
+  ok   5. a set of picture world 2 opens with its own world: the replies to changes of one word and to questions about one word are worked out without the network, its sample session is said as its test said it, the sheet is that world's, and a set of world 1 opens as before afterwards; world 3's sheet and right replies say the picture before the drawing from memory; world 4's say the legs before the steps and have paths; world 6's have its six new kinds of turn
+selftest passed
+exit 0
+Tue Dec 15 20:11:53 UTC 2026

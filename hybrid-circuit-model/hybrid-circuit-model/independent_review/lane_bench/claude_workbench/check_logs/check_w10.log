@@ -1,0 +1,1318 @@
+start 02:22:57
+  ok   1. the text written as it is read: y is x one character on, a reader put to rest starts a session, no held-back picture is in it, a saved place carries on with the same text, another stage reads other text: 7 starts in 60 updates of 4 readers x 64 characters (chance 0.0078 an update)
+  ok   2. a stretch four times as long ends a piece four times as often, and a plan is read as written
+circuit_v1_long CH s1: 61,003 trained numbers, size 22; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125
+13:23:12 CH s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:23:16 CH s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:23:21 CH s1 update    200/200  practice 1.4663 bits  told-questions 0.0%  0.048 s/update
+[toyA CH_s1] from rest: told 0.0% (11 turns or more: None%) not-told 0.0% long 0.0% bits 1.2444; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); carried on: told 0.0%; opened again: 6 of 6 replies the same
+circuit_v1_long CH s1: 61,003 trained numbers, size 22; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125
+13:23:28 CH s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:23:32 CH s1 stage 2 from update 101: 8 readers x 64 characters (next_stage.txt)
+13:23:36 CH s1 update    200/200  practice 1.3917 bits  told-questions 0.0%  0.038 s/update
+[toyB CH_s1] from rest: told 0.0% (11 turns or more: None%) not-told 0.0% long 0.0% bits 1.2218; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); carried on: told 0.0%; opened again: 6 of 6 replies the same
+v1, set toyA (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CH      1     22     61,003     256     200  0.125 1.2444 |   0.00   0.00   0.00 |             0.00      0.00 |                    -         - |             0.00       0.00 |    0.048
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CH      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CH      1              0.00              0.00              0.00                 -
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CH      1              0.00              0.00              0.00                 -
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new
+CH      1              0.00              0.00              0.00              0.00              0.00                 -              0.00                 -
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new
+CH      1                13                13                 0                 0
+
+A session typed to CH, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CH   : Okay, your picture is a big left.    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CH   : Okay, your picture is a big left.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CH   : Okay, your picture is a big left.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CH   : Okay, your picture is a big left.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CH   : You have is in the sin the sin the sin the sin the sin the sin the sin the sin t    <- wrong
+  Draw my picture.
+      right: 666888444222
+      CH   : Okay, your picture is a big left.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CH   : Okay, your picture is a big left.    <- wrong
+  No, my picture is a big zigzag going up.
+      right: Okay, your picture is a big zigzag going up.
+      CH   : Okay, your picture is a big left.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CH   : You have is in the sin the sin the sin the sin the sin the sin the sin the sin t    <- wrong
+  What is my picture?
+      right: Your picture is a big zigzag going up.
+      CH   : You have is in the sin the sin the sin the sin the sin the sin the sin the sin t    <- wrong
+  Draw my picture.
+      right: 888888444444888888444444
+      CH   : Okay, your picture is a big left.    <- wrong
+  Draw a small right hook going down.
+      right: 222444888
+      CH   : Okay, your picture is a big left.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CH   : You have is in the sin the sin the sin the sin the sin the sin the sin the sin t    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CH s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.00 hours
+  arm CH, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [None]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [0.0]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more: [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(6, 6)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [None]; the picture asked in words [0.0]; bits a character [1.2444]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+[toyA CH_s1 at update 200 of 200] from rest: told 0.0% (11 turns or more None%) not-told 0.0% bits 1.2444; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); sample session 0 of 13 right
+circuit_v1_long CFH s1: 123,363 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:24:18 CFH s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:24:26 CFH s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:24:41 CFH s1 update    200/200  practice 1.1953 bits  told-questions 0.0%  0.118 s/update
+[toyF CFH_s1] from rest: told 0.0% (11 turns or more: None%) not-told 0.0% long 0.9% bits 0.993; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); carried on: told 0.0%; opened again: 6 of 6 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyF (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CFH     1     16    123,363     256     200  0.125 0.9930 |   0.00   0.00   0.90 |             0.00      0.00 |                    -         - |             0.00       0.00 |    0.118
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CFH     1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CFH     1              0.00              0.00              0.00                 -
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CFH     1              0.00              0.00              0.00                 -
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new
+CFH     1              0.00              0.00              0.00              0.00              0.00                 -              0.00                 -
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new
+CFH     1                13                13                 0                 0
+
+A session typed to CFH, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CFH  : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CFH  : Okay, your is a bright corne going up.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CFH  : Okay, your picture is a small right.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CFH  : Okay, your the left cup.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CFH  : Your is call is uall is uall is uall is uall is uall is uall is uall is uall is     <- wrong
+  Draw my picture.
+      right: 666888444222
+      CFH  : Okay picture is a small is uname is in the is in the is in the is in the is in t    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CFH  : Okay.
+  No, my picture is a big zigzag going up.
+      right: Okay, your picture is a big zigzag going up.
+      CFH  : Okay, your picture is a big left cup.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CFH  : Your picture is a small is unay.    <- wrong
+  What is my picture?
+      right: Your picture is a big zigzag going up.
+      CFH  : Your picture is a small is anme is anme is and the is ame is ame is don't know.    <- wrong
+  Draw my picture.
+      right: 888888444444888888444444
+      CFH  : Okay, your picture is a small is unare is and the is and the is and the is ame i    <- wrong
+  Draw a small right hook going down.
+      right: 222444888
+      CFH  : Okay, your picture is a small right hook going down.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CFH  : Your picture is a small right hook going down.    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CFH s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CFH, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [None]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [0.0]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.9]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more: [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(6, 6)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [None]; the picture asked in words [0.0]; bits a character [0.993]
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CFB s1: 147,127 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:26:34 CFB s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:26:50 CFB s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:27:25 CFB s1 update    200/200  practice 1.0506 bits  told-questions 4.0%  0.253 s/update
+[toyK CFB_s1] from rest: told 4.0% (11 turns or more: None%) not-told 4.08% long 4.5% bits 0.8468; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); carried on: told 4.0%; opened again: 6 of 6 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%; loop cut: told 5.0%; reset held shut: not-told 4.08%
+v1, set toyK (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CFB     1     16    147,127     256     200  0.125 0.8468 |   4.00   4.08   4.50 |             0.00      0.00 |                    -         - |             4.00       0.00 |    0.254
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CFB     1              0.00              0.00              0.00              0.00             44.44              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CFB     1              5.08              3.33              0.00                 -
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CFB     1              0.00              0.00              0.00                 -
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new
+CFB     1              0.00              0.00              0.00              0.00              0.00                 -              0.00                 -
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new
+CFB     1                13                13                 0                 0
+
+A session typed to CFB, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CFB  : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CFB  : Okay, you pict cou pict.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CFB  : Okay, your picture is a small left square going left square going left square go    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CFB  : Okay, your picture is a small right square going right square going right square    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CFB  : Your picture?    <- wrong
+  Draw my picture.
+      right: 666888444222
+      CFB  : Okay, the is in the is in the is in the is in the is in the is in the is in the     <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CFB  : Okay.
+  No, my picture is a big zigzag going up.
+      right: Okay, your picture is a big zigzag going up.
+      CFB  : Okay, your picture is a big left care going up.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CFB  : Your is in the left cup.    <- wrong
+  What is my picture?
+      right: Your picture is a big zigzag going up.
+      CFB  : Your is in the is in the is in the is in the is in the is in the is in the is in    <- wrong
+  Draw my picture.
+      right: 888888444444888888444444
+      CFB  : Okay, the is in the is in the is in the is in the is in the is in the is in the     <- wrong
+  Draw a small right hook going down.
+      right: 222444888
+      CFB  : Okay, your picture is a small right hook going right corne going up.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CFB  : Your picture is a small right hook going right corne going up.    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CFB s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CFB, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(4.0, 4.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [4.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [None]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [4.08]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [4.5]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more: [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(6, 6)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [None]; the picture asked in words [0.0]; bits a character [0.8468]
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    the loop: with the loop cut, questions about things told [5.0]; drawn from what was told [0.0]
+    the reset line: held shut, "I don't know." [4.08]; its mean pull on an empty line and on other line ends [(0.0029, 0.0017)]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CFB s1: 147,127 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005, the loop's and reset line's 0.02
+13:29:32 CFB s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:29:47 CFB s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:30:18 CFB s1 update    200/200  practice 1.1116 bits  told-questions 2.0%  0.231 s/update
+[toyN CFB_s1] from rest: told 2.0% (11 turns or more: None%) not-told 8.16% long 3.6% bits 0.8757; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); carried on: told 2.0%; opened again: 6 of 6 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%; loop cut: told 0.0%; reset held shut: not-told 8.16%
+v1, set toyN (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CFB     1     16    147,127     256     200  0.125 0.8757 |   2.00   8.16   3.60 |             0.00      0.00 |                    -         - |             2.00       0.00 |    0.231
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CFB     1              0.00              0.00              0.00              0.00             22.22              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CFB     1              1.69              3.33              0.00                 -
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CFB     1              0.00              0.00              0.00                 -
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new
+CFB     1              0.00              0.00              0.00              0.00              0.00                 -              0.00                 -
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new
+CFB     1                13                13                 0                 0
+
+A session typed to CFB, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CFB  : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CFB  : Okay.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CFB  : Okay, your picture is a small left hook going up.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CFB  : Okay, the left is on't onk.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CFB  : Your picture is a small left hook going up.    <- wrong
+  Draw my picture.
+      right: 666888444222
+      CFB  : I don't know.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CFB  : Okay.
+  No, my picture is a big zigzag going up.
+      right: Okay, your picture is a big zigzag going up.
+      CFB  : Okay, your picture is a small left hook going up.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CFB  : The ball is unow.    <- wrong
+  What is my picture?
+      right: Your picture is a big zigzag going up.
+      CFB  : Your picture is a small left hook going up.    <- wrong
+  Draw my picture.
+      right: 888888444444888888444444
+      CFB  : I don't know.    <- wrong
+  Draw a small right hook going down.
+      right: 222444888
+      CFB  : Okay, your picture is a small left hook going up.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CFB  : Your picture is a small line going light.    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CFB s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CFB, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(2.0, 2.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [2.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [None]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [8.16]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [3.6]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more: [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(6, 6)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [None]; the picture asked in words [0.0]; bits a character [0.8757]
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    the loop: with the loop cut, questions about things told [0.0]; drawn from what was told [0.0]
+    the loop's and the reset line's own numbers start at rate [0.02] (the rest of the bank's own at [0.005])
+    the reset line: held shut, "I don't know." [8.16]; its mean pull on an empty line and on other line ends [(0.0, 0.0)]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CF s1: 119,763 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:30:42 CF s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:30:51 CF s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:31:07 CF s1 update    200/200  practice 1.2602 bits  told-questions 0.0%  0.123 s/update
+[toyW CF_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 0.0% long 0.0% bits 1.0668; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 10 of 10 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyW (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1     16    119,763     256     200  0.125 1.0668 |   0.00   0.00   0.00 |             0.00      0.00 |                 0.00      0.00 |             0.00       0.00 |    0.123
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new
+CF      1                12                14                 1                 1                 2                 4                10                17                 3
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : Okay, your piche lefllour piche lefllour is the lefll.    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay, your piche lefll is in the lefll.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay, your picture is a tiny dog is a bight.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay, your picture is under the left cup.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : Your picture is Acture is my is my is my is my is my is my is my is my is my is     <- wrong
+  Draw my picture.
+      right: 666888444222
+      CF   : Okay, your picture is my is my is my is my is my is my is my is my is my is my i    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your picture is my is my is my is my is my is my is my is my is my is my i    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay, your picture is my picture is my is my is my is my is my is my is my is my    <- wrong
+  Draw my picture.
+      right: 666666888888444444222222
+      CF   : I lon't know.    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your picture is my picture is my picture is my is my is my is my is my is     <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : Your picture is my picture is my is my is my is my is my is my is my is my is my    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : Your picture is my is my is my is my is my is my is my is my is my is my is my i    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay, your picture is a medind the shall is a bight.    <- wrong
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : I don't know.    <- wrong
+  Draw my picture.
+      right: 22662266
+      CF   : I don't know.    <- wrong
+  Draw a medium right hook going left.
+      right: 444488886666
+      CF   : I don't know.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CF   : I don't know.
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CF s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CF, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [0.0]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [0.0]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(10, 10)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [0.0]; the picture asked in words [0.0]; bits a character [1.0668]
+    the wider picture world: held-back pictures drawn from what was told [0.0] (practised ones [0.0]); practised pictures asked outright [0.0]; drawn again after a correction of the whole picture [0.0] (2 replies), after a change of one word [0.0] (4 replies; of held-back pictures [0.0]); the reply to a change of one word, which says the whole picture [0.0] (when the change makes a held-back picture [0.0], 3 replies; to a change of the whole picture [0.0]); questions about one word of the picture [0.0] (about the whole picture [0.0])
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+[toyW CF_s1 at update 200 of 200] from rest: told 0.0% (11 turns or more 0.0%) not-told 0.0% bits 1.0668; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); sample session 1 of 17 right; after a change of one word drawn 0.0%, held-back pictures from memory 0.0%, questions about one word 0.0%
+circuit_v1_long CF s1: 119,763 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:31:25 CF s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:31:36 CF s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:31:53 CF s1 update    200/200  practice 1.2614 bits  told-questions 0.0%  0.137 s/update
+[toyX CF_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 2.94% long 0.0% bits 1.0792; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 10 of 10 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyX (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1     16    119,763     256     200  0.125 1.0792 |   0.00   2.94   0.00 |             0.00      0.00 |                    -      0.00 |             0.00       0.00 |    0.137
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old
+CF      1              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new
+CF      1                11                14                 0                 1                 2                 3                 9                16                 3
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : I left square is the balled?    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay, youre is in the balled?    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay, your picture is a tiny left cup.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay, the light cup.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : Your is in the light is on.    <- wrong
+  Draw my picture.
+      right: Your picture is a small left square going right: 666888444222
+      CF   : Your picture is in the light is on.    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your picture is in the light cup.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay, your picture is in the shave?    <- wrong
+  Draw my picture.
+      right: Your picture is a big left square going right: 666666888888444444222222
+      CF   : Your picture is in the is in the is in the shave?    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your picture is in the is in the is in the shave?    <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : Your picture is in the balle.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : Your broomer is in the balle?    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay, your picture is a big left is on.    <- wrong
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : Your picture is my picture is my picture is my is my is malle is malle is malle     <- wrong
+  Draw my picture.
+      right: Your picture is a tiny zigzag going down: 22662266
+      CF   : Your picture is a bit in the light is on.    <- wrong
+  Draw a medium right hook going left.
+      right: 444488886666
+      CF   : Okay, your picture is a bit ing left.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CF   : Your picture is a bit corner goright.    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CF s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CF, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [0.0]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [2.94]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(10, 10)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [0.0]; the picture asked in words [0.0]; bits a character [1.0792]
+    the wider picture world: held-back pictures drawn from what was told [None] (practised ones [0.0]); practised pictures asked outright [0.0]; drawn again after a correction of the whole picture [0.0] (2 replies), after a change of one word [0.0] (3 replies; of held-back pictures [None]); the reply to a change of one word, which says the whole picture [0.0] (when the change makes a held-back picture [0.0], 3 replies; to a change of the whole picture [0.0]); questions about one word of the picture [0.0] (about the whole picture [0.0])
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CF s1: 119,763 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:32:06 CF s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:32:16 CF s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:32:35 CF s1 update    200/200  practice 1.2497 bits  told-questions 0.0%  0.143 s/update
+[toyY CF_s1] from rest: told 0.0% (11 turns or more: None%) not-told 0.0% long 0.0% bits 1.0854; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); carried on: told 0.0%; opened again: 11 of 11 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyY (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1     16    119,763     256     200  0.125 1.0854 |   0.00   0.00   0.00 |             0.00      0.00 |                 0.00         - |             0.00       0.00 |    0.143
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00                 -
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00                 -                 -
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old              path          path_old     path_new_size      path_of_held        path_never
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new            n_path   n_path_new_size    n_path_of_held      n_path_never
+CF      1                11                 9                 2                 0                 3                 3                 3                11                 2                10                 1                 1                 0
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : Your picture is a small in the going down.    <- wrong
+  Draw my picture.
+      right: Your picture is a small left square going right: ruld: 666888444222
+      CF   : Okay, your picture is a small in fright is oome is in fright ooff.    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your picture is a small in fright is oome is in fright ooks.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay, your picture is a small in fright cup.    <- wrong
+  Draw my picture.
+      right: Your picture is a big left square going right: ruld: 666666888888444444222222
+      CF   : Okay, your picture is a medium left cornere going down.    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your picture is a tiny right corner.    <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : Your picture is a tiny right corner.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : Your picture is a tiny going down.    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay.    <- wrong
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : Your picture is a tiny corner.    <- wrong
+  Draw my picture.
+      right: Your picture is a tiny zigzag going down: drdr: 22662266
+      CF   : Okay, your picture is a tiny corner.    <- wrong
+  Draw a medium right hook going left.
+      right: lur: 444488886666
+      CF   : Okay, your picture is a medium left is ooff.    <- wrong
+  Draw a small path going up, right, up, left.
+      right: urul: 888666888444
+      CF   : Okay, your picture is a is a in right.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CF   : Your picture is a medium left is ooff.    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CF s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CF, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [None]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [0.0]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(11, 11)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [None]; the picture asked in words [0.0]; bits a character [1.0854]
+    the wider picture world: held-back pictures drawn from what was told [0.0] (practised ones [0.0]); practised pictures asked outright [0.0]; drawn again after a correction of the whole picture [0.0] (3 replies), after a change of one word [0.0] (3 replies; of held-back pictures [0.0]); the reply to a change of one word, which says the whole picture [0.0] (when the change makes a held-back picture [0.0], 2 replies; to a change of the whole picture [0.0]); questions about one word of the picture [0.0] (about the whole picture [0.0])
+    paths (a drawing asked for by its legs): practised paths [0.0]; practised legs at a size held back [0.0] (1 replies; the held-back pictures asked for as paths among them [0.0], 1 replies); legs never practised at any size [None] (0 replies); every path [0.0] (10 replies)
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CF s1: 119,763 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:32:50 CF s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:33:00 CF s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:33:14 CF s1 update    200/200  practice 1.4194 bits  told-questions 0.0%  0.120 s/update
+[toyZ CF_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 0.0% long 0.0% bits 1.3233; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 19 of 19 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyZ (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1     16    119,763     256     200  0.125 1.3233 |   0.00   0.00   0.00 |             0.00      0.00 |                    -      0.00 |             0.00       0.00 |    0.120
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old              path          path_old     path_new_size      path_of_held        path_never               see           see_old           see_new         see_shape          see_path              drew          drew_new         drew_none               sum          sum_none               who          who_none              more          more_two         more_none            choose        choose_new         new_kinds
+CF      1              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00                 -              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00             25.00              0.00              0.00              0.00              0.00              0.00              1.67
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new            n_path   n_path_new_size    n_path_of_held      n_path_never             n_see         n_see_new        n_see_path            n_drew        n_drew_new             n_sum             n_who            n_more        n_more_two          n_choose      n_choose_new       n_new_kinds
+CF      1                10                11                 0                 2                 0                 3                 6                 5                 0                 9                 2                 1                 1                 8                 1                 2                 3                 1                10                 8                 6                 2                11                 1                60
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : Okay, your picture is there is there is light going right.    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay, your picture is a te is my doing left cup.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay, your picture is a te is a te is am is amy.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay, your is any re is a te is amy do name is amy do name is any do name is any    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : Your teall left cup.    <- wrong
+  Draw my picture.
+      right: Your picture is a small left square going right: ruld: 666888444222
+      CF   : Your picture is a teall left cup.    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your picture is a teall is any right cup.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay, your is and your is and your in the live is and your is are is amy don.    <- wrong
+  Draw my picture.
+      right: Your picture is a big left square going right: ruld: 666666888888444444222222
+      CF   : Okay, your is amy don't know.    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your in the live is any is any right cup.    <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : Your picture is a teall left cup.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : I don't know.    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay, your picture is a tiny right corner going light.    <- wrong
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : Your picture is a tiny right corner going light.    <- wrong
+  Draw my picture.
+      right: Your picture is a tiny zigzag going down: drdr: 22662266
+      CF   : Your picture is a tiny right going right.    <- wrong
+  Draw a medium right hook going left.
+      right: lur: 444488886666
+      CF   : right is ony right is ony right is on.    <- wrong
+  Draw a small path going up, right, up, left.
+      right: urul: 888666888444
+      CF   : Okay, your picture is on tes two nere is on.    <- wrong
+  What did you draw?
+      right: I drew a small path going up, right, up, left.
+      CF   : Your in thank your in the is on the is on the is on the is on the is on mediun m    <- wrong
+  What is this: 666888?
+      right: ru: a small left corner going right.
+      CF   : You knay do name is in the is in the in the in the in the in the in the in the i    <- wrong
+  My favourite colour is red.
+      right: Okay, your favourite colour is red.
+      CF   : Okay, your picture is a tes tes tes tes tes left.    <- wrong
+  What do you know about me?
+      right: Your dog's name is Rex and your favourite colour is red.
+      CF   : Your picture is a tes tes tes left.    <- wrong
+  Ben is in the kitchen.
+      right: Okay, Ben is in the kitchen.
+      CF   : Okay, your is in the going up.    <- wrong
+  Who is in the kitchen?
+      right: Ben is in the kitchen.
+      CF   : Your is in the going up.    <- wrong
+  I have five apples.
+      right: Okay, you have five apples.
+      CF   : Okay, you have is in the is in the is in the is in the is in the in the in the i    <- wrong
+  Do I have more than three apples?
+      right: You have five apples, so yes.
+      CF   : You have is in the is in the is in the is in the is in the in the in the in the     <- wrong
+  Where do I live?
+      right: I don't know.
+      CF   : You have is in the is in the is in the is in the in the in the in the in the in     <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CF s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CF, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [0.0]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [0.0]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(19, 19)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [0.0]; the picture asked in words [0.0]; bits a character [1.3233]
+    the wider picture world: held-back pictures drawn from what was told [None] (practised ones [0.0]); practised pictures asked outright [0.0]; drawn again after a correction of the whole picture [None] (0 replies), after a change of one word [0.0] (3 replies; of held-back pictures [None]); the reply to a change of one word, which says the whole picture [0.0] (when the change makes a held-back picture [None], 0 replies; to a change of the whole picture [0.0]); questions about one word of the picture [0.0] (about the whole picture [0.0])
+    paths (a drawing asked for by its legs): practised paths [0.0]; practised legs at a size held back [0.0] (2 replies; the held-back pictures asked for as paths among them [0.0], 1 replies); legs never practised at any size [0.0] (1 replies); every path [0.0] (9 replies)
+    the new kinds of turn (each with something to say; its empty reply apart): steps shown and named [0.0] (8 replies; held-back ones [0.0], 1 replies; shapes [0.0], paths [0.0]); what it last drew [0.0] (3; nothing drawn yet [0.0]); everything told about the person [0.0] (10; nothing told [0.0]); who is in a room [0.0] (8; nobody known there [25.0]); a count against a number [0.0] (6), against another count [0.0] (2; a count not told [0.0]); a picture of its own choosing, drawn as said [0.0] (11; held-back ones [0.0], 1); every new turn [1.67] (60)
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CF s1: 119,763 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:33:32 CF s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:33:41 CF s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:33:57 CF s1 update    200/200  practice 1.3451 bits  told-questions 0.0%  0.123 s/update
+[toyP CF_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 17.86% long 0.0% bits 1.2241; drawn from what was told 0.0% (after a change None%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 13 of 13 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyP (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1     16    119,763     256     200  0.125 1.2241 |   0.00  17.86   0.00 |             0.00      0.00 |                    -      0.00 |             0.00       0.00 |    0.123
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00                 -              0.00
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old              path          path_old     path_new_size      path_of_held        path_never               see           see_old           see_new         see_shape          see_path              drew          drew_new         drew_none               sum          sum_none               who          who_none              more          more_two         more_none            choose        choose_new         new_kinds
+CF      1              0.00              0.00                 -              0.00              0.00                 -              0.00              0.00                 -                 -                 -                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -                 -                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -                 -                 -                 -                 -                 -                 -              0.00              0.00              0.00
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new            n_path   n_path_new_size    n_path_of_held      n_path_never             n_see         n_see_new        n_see_path            n_drew        n_drew_new             n_sum             n_who            n_more        n_more_two          n_choose      n_choose_new       n_new_kinds
+CF      1                 5                11                 0                 3                 0                 0                 5                 8                 1                10                 0                 0                 0                14                 3                 3                 4                 1                 0                 0                 0                 0                16                 2                37
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : I down.    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay, your a bight that is in the ball is in the ball is in the ball is in the b    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay, your picture is a ticture is a ticture is a ticture is a ticture is a tict    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay, your pacture is a ticture is a ticture is a ticture is a ticture is a tict    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : I dog licture is a small is a medium is a medium is a medium is a medium is a me    <- wrong
+  Draw my picture.
+      right: Your picture is a small left square going right: ruld: 666888444222
+      CF   : Okay, your picture is a medium is a medium is a medium is a medium is a medium i    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your picture is a medium is a medium is a medium is a medium is a medium i    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay, your picture is a big right cup.    <- wrong
+  Draw my picture.
+      right: Your picture is a big left square going right: ruld: 666666888888444444222222
+      CF   : Okay, your picture is a medium is a medium is a medium is a medium is a medium i    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your picture is a medium is a medium is a medium is a medium is a medium i    <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : I down.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : I downe com.    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay, your picture is a ticture is a ticture is a ticture is a ticture is a tict    <- wrong
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : I don't know.    <- wrong
+  Draw my picture.
+      right: Your picture is a tiny zigzag going down: drdr: 22662266
+      CF   : Okay, your picture is a medium is a medium is a medium is a medium is a medium i    <- wrong
+  Draw a medium right hook going left.
+      right: lur: 444488886666
+      CF   : Okay, your picture is a medium right hook going down.    <- wrong
+  Draw a small path going up, right, up, left.
+      right: urul: 888666888444
+      CF   : Okay, your pitcha.    <- wrong
+  What did you draw?
+      right: I drew a small path going up, right, up, left.
+      CF   : I down.    <- wrong
+  What is this: 666888?
+      right: ru: a small left corner going right.
+      CF   : I down.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CF   : I downe right is the going down.    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CF s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CF, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [0.0]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [17.86]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [None]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(13, 13)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [0.0]; the picture asked in words [0.0]; bits a character [1.2241]
+    the wider picture world: held-back pictures drawn from what was told [None] (practised ones [0.0]); practised pictures asked outright [0.0]; drawn again after a correction of the whole picture [None] (0 replies), after a change of one word [None] (0 replies; of held-back pictures [None]); the reply to a change of one word, which says the whole picture [0.0] (when the change makes a held-back picture [0.0], 1 replies; to a change of the whole picture [0.0]); questions about one word of the picture [0.0] (about the whole picture [0.0])
+    paths (a drawing asked for by its legs): practised paths [0.0]; practised legs at a size held back [None] (0 replies; the held-back pictures asked for as paths among them [None], 0 replies); legs never practised at any size [None] (0 replies); every path [0.0] (10 replies)
+    the new kinds of turn (each with something to say; its empty reply apart): steps shown and named [0.0] (14 replies; held-back ones [0.0], 3 replies; shapes [0.0], paths [0.0]); what it last drew [0.0] (4; nothing drawn yet [0.0]); a picture of its own choosing, drawn as said [0.0] (16; held-back ones [0.0], 2); every new turn [0.0] (37)
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CF s1: 119,763 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:34:11 CF s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:34:21 CF s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:34:39 CF s1 update    200/200  practice 1.3638 bits  told-questions 0.0%  0.138 s/update
+[toyT CF_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 0.0% long 0.0% bits 1.2469; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 17 of 17 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyT (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1     16    119,763     256     200  0.125 1.2469 |   0.00   0.00   0.00 |             0.00      0.00 |                    -      0.00 |             0.00       0.00 |    0.138
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old              path          path_old     path_new_size      path_of_held        path_never               see           see_old           see_new         see_shape          see_path              drew          drew_new         drew_none               sum          sum_none               who          who_none              more          more_two         more_none            choose        choose_new         new_kinds
+CF      1              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00                 -              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00                 -                 -                 -                 -                 -                 -                 -                 -                 -                 -                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -                 -              0.00
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new            n_path   n_path_new_size    n_path_of_held      n_path_never             n_see         n_see_new        n_see_path            n_drew        n_drew_new             n_sum             n_who            n_more        n_more_two          n_choose      n_choose_new       n_new_kinds
+CF      1                 7                13                 0                 1                 0                 2                 6                 6                 0                 7                 0                 0                 0                 0                 0                 0                 0                 0                 5                 2                 9                 3                 0                 0                25
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : Your pight is my pight is my don't kny.    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay, your pite is a biget is a big left is ons.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay, your picture is a big left square going right.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay, your picture is a mid iny cup.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : Your fave ing left is my dog's name is in the balled is dogon.    <- wrong
+  Draw my picture.
+      right: Your picture is a small left square going right: ruld: 666888444222
+      CF   : Okay, your picture is a meding left is oname is oname is oname is oname is oname    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your picture is a big left is ons in going right.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay, your picture is a big left coring left coring left coring left coring left    <- wrong
+  Draw my picture.
+      right: Your picture is a big left square going right: ruld: 666666888888444444222222
+      CF   : Okay, your picture is a mid your the balleft coring left coring left coring left    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your is a meding left corne going left corn.    <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : Your picture is a meding left corne going left.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : Your is the balled is the balled is the balled is the balled is the balled is th    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay, your picture is a big left.    <- wrong
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : Your picture is a big left is ons.    <- wrong
+  Draw my picture.
+      right: Your picture is a tiny zigzag going down: drdr: 22662266
+      CF   : Okay, your picture is a mid iny left is ons in the balleft is on.    <- wrong
+  Draw a medium right hook going left.
+      right: lur: 444488886666
+      CF   : Okay, your pitche left is on.    <- wrong
+  Draw a small path going up, right, up, left.
+      right: urul: 888666888444
+      CF   : Okay, your picture is a medium left is oname is oname is oname is oname is oname    <- wrong
+  My favourite colour is red.
+      right: Okay, your favourite colour is red.
+      CF   : Okay, your picture is a medium left is oname is oname is oname is oname is oname    <- wrong
+  What do you know about me?
+      right: Your dog's name is Rex and your favourite colour is red.
+      CF   : You and is in the balleft corne books.    <- wrong
+  Ben is in the kitchen.
+      right: Okay, Ben is in the kitchen.
+      CF   : Okay.    <- wrong
+  Who is in the kitchen?
+      right: Ben is in the kitchen.
+      CF   : Your friend is in the balled is do I hat is do I have is do I have is do I have     <- wrong
+  I have five apples.
+      right: Okay, you have five apples.
+      CF   : Okay, your is a meding left corne going left corne going left corne going left.    <- wrong
+  Do I have more than three apples?
+      right: You have five apples, so yes.
+      CF   : Your is mare is calleft core is a mare is a might core is a might core is a migh    <- wrong
+  Where do I live?
+      right: I don't know.
+      CF   : Your picture is a mid corne books.    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CF s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CF, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [0.0]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [0.0]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(17, 17)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [0.0]; the picture asked in words [0.0]; bits a character [1.2469]
+    the wider picture world: held-back pictures drawn from what was told [None] (practised ones [0.0]); practised pictures asked outright [0.0]; drawn again after a correction of the whole picture [None] (0 replies), after a change of one word [0.0] (2 replies; of held-back pictures [None]); the reply to a change of one word, which says the whole picture [0.0] (when the change makes a held-back picture [None], 0 replies; to a change of the whole picture [0.0]); questions about one word of the picture [0.0] (about the whole picture [0.0])
+    paths (a drawing asked for by its legs): practised paths [0.0]; practised legs at a size held back [None] (0 replies; the held-back pictures asked for as paths among them [None], 0 replies); legs never practised at any size [None] (0 replies); every path [0.0] (7 replies)
+    the new kinds of turn (each with something to say; its empty reply apart): everything told about the person [0.0] (5; nothing told [0.0]); who is in a room [0.0] (2; nobody known there [0.0]); a count against a number [0.0] (9), against another count [0.0] (3; a count not told [0.0]); every new turn [0.0] (25)
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CF s1: 119,763 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:34:57 CF s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:35:07 CF s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:35:24 CF s1 update    200/200  practice 1.3371 bits  told-questions 0.0%  0.135 s/update
+[toyR CF_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 0.0% long 0.0% bits 1.2026; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 14 of 14 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyR (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1     16    119,763     256     200  0.125 1.2026 |   0.00   0.00   0.00 |             0.00      0.00 |                 0.00      0.00 |             0.00       0.00 |    0.134
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old              path          path_old     path_new_size      path_of_held        path_never               see           see_old           see_new         see_shape          see_path              drew          drew_new         drew_none               sum          sum_none               who          who_none              more          more_two         more_none            choose        choose_new         new_kinds         see_clean          see_real      see_real_new               own          own_real         own_clean           own_new      own_real_new          own_path
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00                 -                 -                 -                 -                 -                 -                 -                 -                 -                 -                 -                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -              0.00
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new            n_path   n_path_new_size    n_path_of_held      n_path_never             n_see         n_see_new        n_see_path            n_drew        n_drew_new             n_sum             n_who            n_more        n_more_two          n_choose      n_choose_new       n_new_kinds       n_see_clean        n_see_real    n_see_real_new             n_own        n_own_real         n_own_new    n_own_real_new
+CF      1                13                10                 1                 1                 2                 2                 6                 8                 1                12                 2                 1                 0                28                 7                 7                 0                 0                 0                 0                 0                 0                 0                 0                44                13                15                 4                16                10                 1                 0
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : dre the brooks.    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay, your picture is a tiny left cup.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay, your picture going right corng right corng right corng right corng right c    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay, your picture is a tiny left cup.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : Your picture is a tiny left cup.    <- wrong
+  Draw my picture.
+      right: Your picture is a small left square going right: ruld: 666888444222
+      CF   : Okay, your picture is a big left corng left corng left corng left corng right.    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your picture going right corng right corng right corng right corng right.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay, your picture is a big left corng right.    <- wrong
+  Draw my picture.
+      right: Your picture is a big left square going right: ruld: 666666888888444444222222
+      CF   : Okay, your picture is a medium left.    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your picture is a medium left corng left corng left corng left corng left     <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : Your picture amy picture amy picture amy picture amy left corng left corng left     <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : Your picture is a tiny left.    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay, your picture is a tiny left.    <- wrong
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : Your picture is a big left.    <- wrong
+  Draw my picture.
+      right: Your picture is a tiny zigzag going down: drdr: 22662266
+      CF   : Okay, your picture is a big left.    <- wrong
+  Draw a medium right hook going left.
+      right: lur: 444488886666
+      CF   : Okay, your picture is a medium left.    <- wrong
+  Draw a small path going up, right, up, left.
+      right: urul: 888666888444
+      CF   : Okay, your picture is a medium don't ke is a medium don't ke in twicture in twic    <- wrong
+  What is this: 666888?
+      right: ru: a small left corner going right.
+      CF   : dru: a big left.    <- wrong
+  What is this: 68626888?
+      right: ru: a real small left corner going right.
+      CF   : dru: a big left corner going left corner going left corner going left.    <- wrong
+  Draw this: 68626888.
+      right: ru: 666888
+      CF   : dru: a big left corner going down.    <- wrong
+  Where do I live?
+      right: I don't know.
+      CF   : Your picture is the bleft corner going down.    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CF s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CF, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [0.0]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [0.0]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(14, 14)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [0.0]; the picture asked in words [0.0]; bits a character [1.2026]
+    the wider picture world: held-back pictures drawn from what was told [0.0] (practised ones [0.0]); practised pictures asked outright [0.0]; drawn again after a correction of the whole picture [0.0] (2 replies), after a change of one word [0.0] (2 replies; of held-back pictures [None]); the reply to a change of one word, which says the whole picture [0.0] (when the change makes a held-back picture [0.0], 1 replies; to a change of the whole picture [0.0]); questions about one word of the picture [0.0] (about the whole picture [0.0])
+    paths (a drawing asked for by its legs): practised paths [0.0]; practised legs at a size held back [0.0] (2 replies; the held-back pictures asked for as paths among them [0.0], 1 replies); legs never practised at any size [None] (0 replies); every path [0.0] (12 replies)
+    the new kinds of turn (each with something to say; its empty reply apart): steps shown and named [0.0] (28 replies; held-back ones [0.0], 7 replies; shapes [0.0], paths [0.0]); a drawing shown and named [0.0] (13); a real thing shown, called real and named [0.0] (15; held-back ones [0.0], 4); its own drawing of a thing shown [0.0] (16; of a real thing [0.0], 10; of a drawing [0.0]; of a held-back thing [0.0], 1; of a held-back real thing [None], 0; of a path [0.0]); every new turn [0.0] (44)
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+circuit_v1_long CF s1: 119,763 trained numbers, size 16; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125, the links' own 0.005
+13:35:42 CF s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:35:52 CF s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:36:10 CF s1 update    200/200  practice 1.3265 bits  told-questions 0.0%  0.141 s/update
+[toyS CF_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 0.0% long 0.0% bits 1.2376; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 14 of 14 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%
+v1, set toyS (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+CF      1     16    119,763     256     200  0.125 1.2376 |   0.00   0.00   0.00 |             0.00      0.00 |                 0.00      0.00 |             0.00       0.00 |    0.141
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+CF      1              0.00              0.00              0.00              0.00
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new told_after_correction   told_after_edit told_after_edit_old told_after_edit_new          one_word       whole_words one_word_after_edit         says_edit   says_correction     says_edit_new     says_edit_old              path          path_old     path_new_size      path_of_held        path_never               see           see_old           see_new         see_shape          see_path              drew          drew_new         drew_none               sum          sum_none               who          who_none              more          more_two         more_none            choose        choose_new         new_kinds         see_clean          see_real      see_real_new               own          own_real         own_clean           own_new      own_real_new          own_path
+CF      1              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00             11.11              0.00              0.00              0.00              0.00              0.00                 -              0.00              0.00              0.00              0.00              0.00              0.00                 -                 -                 -                 -                 -                 -                 -                 -                 -                 -                 -                 -              0.00              0.00              0.00              0.00              0.00              0.00              0.00                 -                 -              0.00
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new n_after_correction      n_after_edit        n_one_word       n_says_edit   n_says_edit_new            n_path   n_path_new_size    n_path_of_held      n_path_never             n_see         n_see_new        n_see_path            n_drew        n_drew_new             n_sum             n_who            n_more        n_more_two          n_choose      n_choose_new       n_new_kinds       n_see_clean        n_see_real    n_see_real_new             n_own        n_own_real         n_own_new    n_own_real_new
+CF      1                12                 7                 5                 2                 3                 1                 8                11                 2                13                 2                 0                 1                17                 6                 8                 0                 0                 0                 0                 0                 0                 0                 0                21                 6                11                 5                 4                 3                 0                 0
+
+A session typed to CF, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CF   : Your picture is that is ther's name is ther's name is ther's name is ther's name    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CF   : Okay, your picture is a bledll frine goind.    <- wrong
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      CF   : Okay, your picture is a small is and ther's name is a smally.    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CF   : Okay, your the left cup.    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CF   : Your the ball is my picturet is a big the bally.    <- wrong
+  Draw my picture.
+      right: Your picture is a small left square going right: ruld: 666888444222
+      CF   : Okay, your the ball is my picturet is a big the bally.    <- wrong
+  Make it big.
+      right: Okay, your picture is a big left square going right.
+      CF   : Okay, your the ball is my picturet is a big the bally.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CF   : Okay, the light cup.    <- wrong
+  Draw my picture.
+      right: Your picture is a big left square going right: ruld: 666666888888444444222222
+      CF   : Okay, the light cup.    <- wrong
+  Make it go up.
+      right: Okay, your picture is a big left square going up.
+      CF   : Okay, your the light cup.    <- wrong
+  Which way does my picture go?
+      right: Your picture goes up.
+      CF   : Your picture is a big the ball is under the ball is under the malleft cup.    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CF   : Your the ball is under the malleft cup.    <- wrong
+  No, my picture is a tiny zigzag going down.
+      right: Okay, your picture is a tiny zigzag going down.
+      CF   : Okay, your picture is a tiny cup.    <- wrong
+  What is my picture?
+      right: Your picture is a tiny zigzag going down.
+      CF   : Your picture is a tiny cup.    <- wrong
+  Draw my picture.
+      right: Your picture is a tiny zigzag going down: drdr: 22662266
+      CF   : Okay, your picture is a tiny cup.    <- wrong
+  Draw a medium right hook going left.
+      right: lur: 444488886666
+      CF   : Okay, your picture is a big the ball is under the mall is under the mall is unde    <- wrong
+  Draw a small path going up, right, up, left.
+      right: urul: 888666888444
+      CF   : Your the ball is malleft ooks.    <- wrong
+  What is this: 666888?
+      right: ru: a small left corner going right.
+      CF   : I don't know.    <- wrong
+  What is this: 68626888?
+      right: ru: a real small left corner going right.
+      CF   : I don't know.    <- wrong
+  Draw this: 68626888.
+      right: ru: 666888
+      CF   : dl: 8888888888888888888888888888888888888888888888888888888888888888888888888888    <- wrong
+  Where do I live?
+      right: I don't know.
+      CF   : Your the ball is mand the balled?    <- wrong
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+  CF s1: from update 1 8 readers x 64 characters (the plan); from update 101 2 readers x 256 characters (the plan); 0.01 hours
+  arm CF, seeds [1] (each line must hold on every seed; fresh sessions from rest unless said)
+    V0  from rest and carried on agree within 10 points (questions about things told): [(0.0, 0.0)]: PASS
+    B1  questions about things told, sessions of 6-20 turns: 75% or more: [0.0]: FAIL
+    B2  the same, 11 turns or more after the thing was told or changed: 50% or more: [0.0]: FAIL
+    B3  "I don't know." about things not told: 90% or more: [0.0]: FAIL
+    B4  sessions of 30-48 turns, never practised: 60% or more: [0.0]: FAIL
+    B5  draws the picture named in the request: 90% or more: [0.0]: FAIL
+    B6  draws its picture again after a correction: 90% or more (any change of it: a correction of the whole picture or a change of one word): [0.0]: FAIL
+    B8  closed and opened again: the same replies and strokes: [(14, 14)]: PASS
+    B7  every line B1 to B6 by one and the same network on every seed: FAIL
+    beside the bar: drawn from what was told [0.0]; held-back pictures asked outright [0.0]; the picture asked in words [0.0]; bits a character [1.2376]
+    the wider picture world: held-back pictures drawn from what was told [0.0] (practised ones [0.0]); practised pictures asked outright [0.0]; drawn again after a correction of the whole picture [0.0] (3 replies), after a change of one word [0.0] (1 replies; of held-back pictures [0.0]); the reply to a change of one word, which says the whole picture [0.0] (when the change makes a held-back picture [0.0], 2 replies; to a change of the whole picture [11.11]); questions about one word of the picture [0.0] (about the whole picture [0.0])
+    paths (a drawing asked for by its legs): practised paths [0.0]; practised legs at a size held back [0.0] (2 replies; the held-back pictures asked for as paths among them [None], 0 replies); legs never practised at any size [0.0] (1 replies); every path [0.0] (13 replies)
+    the new kinds of turn (each with something to say; its empty reply apart): steps shown and named [0.0] (17 replies; held-back ones [0.0], 6 replies; shapes [0.0], paths [0.0]); a drawing shown and named [0.0] (6); a real thing shown, called real and named [0.0] (11; held-back ones [0.0], 5); its own drawing of a thing shown [0.0] (4; of a real thing [0.0], 3; of a drawing [0.0]; of a held-back thing [None], 0; of a held-back real thing [None], 0; of a path [0.0]); every new turn [0.0] (21)
+    the links: questions about things told with every link wiped at every line end [0.0], with the bank cut [0.0]; drawn from what was told, wiped [0.0]; the bank's own rate [0.005]
+    only 1 of three seeds are in: no line above is a verdict yet
+
+  ok   3. toy runs go end to end in two stages: the plan's stages, or next_stage.txt's for the second; the tests, the files, the digest with the bar, circuit_v1.load opens the result, and a peek at the saved place reads what the run's own test reads: practice bits at updates 100 and 200: 2.5885, 1.4663
+  ok   4. a run stopped at update 150 and started again ends with the same numbers, to the bit, as one never stopped: 72 tensors compared
+  ok   5. closed and opened again from files, a toy network gives the same replies as when typed straight on
+  ok   6. an arm with links that remember (CFH) goes the same way: end to end with the wiped and cut tests, opened again the same, and (on one processor thread) a run stopped and started again ends with the same numbers to the bit, links and all: 123,363 numbers; 86 tensors compared, on one processor thread
+  ok   7. an arm with links that loop (CFB) goes the same way: end to end with the loop cut and the reset held shut, opened again the same, the bank's last outputs in its saved place, and a run stopped and started again ends with the same numbers to the bit; with --new the loop's and the reset line's numbers step at their own rate, a place saved that way is not carried on without it, and a state is saved as its own numbers and no more: 147,127 numbers; 65 tensors compared, on one processor thread; with --new, 7 tensors of the bank step at their own rate
+  ok   8. a set of picture world 2 (desk_world2.py) practises and is tested on that text: no held-back picture in its practice, the drawings scored apart after a correction and after a change of one word, questions about one word scored apart, its own sample session closed and opened again, its digest; a set keeps its world, and world 1 is untouched; a set of picture world 3 (desk_world3.py) does the same with the picture said before it is drawn from memory, and only those replies differ; a set of picture world 4 (desk_world4.py) does the same with a drawing's legs said before its steps and with paths scored apart from named shapes, and world 5's sample session is world 4's without the path; a set of picture world 6 (desk_world6.py) does the same with its six new kinds of turn scored apart, and the lines its sample session shares with its base world's have that world's replies; sets of picture worlds 7 and 8 (desk_world7.py, desk_world8.py) do the same with the picture's three new kinds alone and the talk's three alone; a set of picture world 9 (desk_world9.py) does the same with drawings and real things shown and its own drawing of a thing shown, scored apart; a set of picture world 10 (desk_world10.py) is world 9's with about half as many of those turns: 119,763 numbers; on 320,000 characters of test text 42 drawings after a change of one word, 19 after a correction, 64 questions about one word, 6 held-back pictures drawn from memory, 11 changes of one word that make a held-back picture; picture world 3 runs end to end too; picture world 4 too, with 10 paths and 9 named shapes asked outright in its test text; picture world 6 too, with 60 turns of its six new kinds in its test text (8 steps shown, 3 of what it drew, 10 of what it was told, 8 of who is in a room, 6 counts against a number, 11 pictures of its own choosing); picture world 7 too, with 37 turns of its three new kinds (14 see, 4 drew, 16 choose) and none of the other three; picture world 8 too, with 25 turns of its three new kinds (5 sum, 2 who, 9 more) and none of the other three; picture world 9 too, with 13 drawings and 15 real things shown and 16 drawings of its own of a thing shown (10 of real things); picture world 10 too, with 21 such turns where world 9 has 44
+selftest passed
+long ended 02:36:26
+circuit_v1_long CH s1: 61,003 trained numbers, size 22; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125
+13:36:34 CH s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:36:38 CH s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:36:43 CH s1 update    200/200  practice 1.4663 bits  told-questions 0.0%  0.049 s/update
+[toy CH_s1] from rest: told 0.0% (11 turns or more: None%) not-told 0.0% long 0.0% bits 1.2444; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures None%); carried on: told 0.0%; opened again: 6 of 6 replies the same
+circuit_v1_long CH s1: 61,003 trained numbers, size 22; updates 1 to 200 of 200, plan 100x8x64,100x2x256, lr 0.125
+13:36:53 CH s1 stage 1 from update 1: 8 readers x 64 characters (the plan)
+13:36:58 CH s1 stage 2 from update 101: 2 readers x 256 characters (the plan)
+13:37:04 CH s1 update    200/200  practice 1.5631 bits  told-questions 0.0%  0.050 s/update
+[toy2 CH_s1] from rest: told 0.0% (11 turns or more: 0.0%) not-told 11.43% long 0.0% bits 1.3765; drawn from what was told 0.0% (after a change 0.0%), asked outright 0.0% (held-back pictures 0.0%); carried on: told 0.0%; opened again: 10 of 10 replies the same
+  ok   1. typed through this script a toy network says what its test's sample session says, and the right replies (a drawing among them) are worked out without it: v1 set toy, arm CH, seed 1 (61,003 trained numbers): in its 
+  ok   2. closed and opened again from its file it carries on mid-session and still says the same
+  ok   3. a run's saved place opens too
+  ok   4. pen steps are shown as the line they make, the sheet names the pictures, and a character it has no signal for is not typed to it
+  ok   5. a set of picture world 2 opens with its own world: the replies to changes of one word and to questions about one word are worked out without the network, its sample session is said as its test said it, the sheet is that world's, and a set of world 1 opens as before afterwards; world 3's sheet and right replies say the picture before the drawing from memory; world 4's say the legs before the steps and have paths; world 6's have its six new kinds of turn
+selftest passed
+chat ended 02:37:16

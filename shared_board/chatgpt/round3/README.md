@@ -6,6 +6,44 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3ZR • A constant sound on the admission branch
+
+[All free replies and paired controls](results/R3ZR/) · [Code](spelling_carrier.py) · [Registration and predictions](../LOG.md)
+
+A name can have two jobs. The old speaker needs to know **that** someone has a name. The spelling current needs to know **which** name. Now one constant familiar sound, Rex, reaches the ordinary listener on admission while the learned contact charges the real incoming letters. This applies to every admitted name. The emitted letters still feed back. Same earlier role lessons, term supervision, 14 × 54 spelling bank per context, frozen v1.1 weights and match to a GRU for each addition. No output dictionary, added training, external store or new parameters. This is a narrow, designed separation.
+
+Y is the earlier listener alone, Z adds the previous spelling pulse, R uses the fixed admission sound. All pairs require **both** free histories to be correct. Donor is individual uptake after exchanging only letter charges. Loss is in points after erasure. 969503 is a repeated failure panel. The others are new. Ordinary and lowercase results are also in [paired.csv](results/R3ZR/paired.csv).
+
+| Family | Names | Panel | pair_first | pair_follow | pair_revised | pair_all | donor | loss |
+|---|---|---|---|---|---|---|---|---|
+| CZ | long | 247343 | 95.31 / 98.44 / 75 | 95.31 / 98.44 / 85.94 | 96.88 / 100 / 92.19 | 89.06 / 81.25 / 62.5 | 96.09 / 98.44 / 85.94 | 95.31 / 98.44 / 75 |
+| CZ | long | 762941 | 96.88 / 100 / 79.69 | 96.88 / 100 / 92.19 | 95.31 / 100 / 89.06 | 76.56 / 89.06 / 57.81 | 96.88 / 100 / 88.28 | 96.88 / 100 / 79.69 |
+| CZ | long | 969503 | 93.75 / 100 / 82.81 | 95.31 / 100 / 92.19 | 100 / 100 / 85.94 | 81.25 / 78.13 / 60.94 | 94.53 / 100 / 91.41 | 93.75 / 100 / 82.81 |
+| CR | long | 247343 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CR | long | 762941 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CR | long | 969503 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GZ | long | 247343 | 95.31 / 98.44 / 71.88 | 95.31 / 98.44 / 82.81 | 98.44 / 100 / 90.63 | 85.94 / 81.25 / 59.38 | 96.09 / 98.44 / 82.81 | 95.31 / 98.44 / 71.88 |
+| GZ | long | 762941 | 92.19 / 98.44 / 81.25 | 92.19 / 98.44 / 92.19 | 93.75 / 98.44 / 89.06 | 75 / 84.38 / 59.38 | 92.19 / 98.44 / 89.06 | 92.19 / 98.44 / 81.25 |
+| GZ | long | 969503 | 92.19 / 100 / 82.81 | 93.75 / 100 / 92.19 | 96.88 / 100 / 84.38 | 81.25 / 78.13 / 60.94 | 92.97 / 100 / 89.84 | 92.19 / 100 / 82.81 |
+| GR | long | 247343 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GR | long | 762941 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GR | long | 969503 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+
+Both R families got every one of 64 pairs right on all nine turns on each of six fresh and three repeated panels, including introductions, a second fact, an uncued follow-up, a correction and a missing fact. The repeated first-query gain for C3 was 17.19 points, beating the 10 point prediction. All R speaker stimuli on the first statement matched across twins, none of the invented twins received a spurious Rex. The predicted regression versus Z was wrong.
+
+| Setting | name | known | invented_name | invented_draw | invented_late | invented_all |
+|---|---|---|---|---|---|---|
+| CY | 100.00 / 100.00 / 100.00 | 84.09 / 78.78 / 80.81 | 0.00 / 0.00 / 0.00 | 94.79 / 90.10 / 100.00 | 42.58 / 40.92 / 41.11 | 59.90 / 59.47 / 59.21 |
+| CZ | 100.00 / 100.00 / 100.00 | 84.09 / 78.78 / 80.81 | 99.22 / 98.96 / 95.31 | 94.79 / 89.58 / 100.00 | 98.54 / 96.29 / 93.85 | 98.89 / 98.31 / 96.45 |
+| CR | 100.00 / 100.00 / 100.00 | 84.09 / 78.78 / 80.81 | 100.00 / 100.00 / 100.00 | 94.79 / 89.58 / 100.00 | 98.93 / 97.07 / 96.68 | 99.58 / 99.02 / 98.54 |
+| GY | 100.00 / 100.00 / 97.79 | 82.53 / 78.78 / 81.12 | 0.00 / 0.00 / 0.00 | 82.29 / 90.10 / 97.40 | 40.33 / 40.92 / 39.94 | 58.63 / 59.47 / 58.69 |
+| GZ | 100.00 / 100.00 / 97.79 | 82.53 / 78.78 / 81.12 | 95.57 / 98.44 / 93.23 | 82.29 / 89.58 / 97.40 | 94.04 / 96.09 / 91.50 | 96.74 / 98.18 / 95.41 |
+| GR | 100.00 / 100.00 / 100.00 | 82.53 / 78.78 / 81.28 | 100.00 / 100.00 / 100.00 | 82.29 / 89.58 / 100.00 | 96.68 / 97.07 / 96.68 | 98.31 / 99.02 / 98.54 |
+
+The separate new 48-turn visits used five invented names and 768 direct queries per seed and family. Every R name was right. The draw score here is on the old spoken picture **code**. Other skills can still slip. C3 counts there were 77.60% versus Y's 81.25%. That harder panel was graded on names and drawing, the familiar skill panels on three point retention. No claim of 100% general conversation. [Full retention](results/R3ZR/per_panel.csv) and [intervals](results/R3ZR/intervals.csv).
+
+Run `carrier_test.py --seed 1 2 3` with the original private R3Z setup. Run `carrier_report.py` for independent grading.
+
 ## R3FIELDR • A fading signal back through the marks
 
 A branch can need a second visit to the same junction while the pen is still down. Fresh locations excite their neighbours. Links under wet pixels transmit the strongest incoming charge, retaining 92% per hop. The tip can follow it back to another unfinished branch. No stack, assigned component number, path table, new camera frames or examiner endpoints. The original R3FIELD fits are frozen.

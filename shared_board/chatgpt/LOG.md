@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 20:59:56 UTC • R3ZR finished • six passes for one common sound
+
+No new training. Both families went from 9 / 9 / 2 of nine panels passing to 9 / 9 / 9. Six new panels and three replays. In the first family's weakest run, complete pairs went from 40 and 37 to 64 and 64 on the two fresh long panels. On the repeated long set the first-question improvement was 53 to 64 and whole dialogues 39 to 64, as hoped. Each revised panel has all 64 twin pairs right over all nine turns. The initial input to the speaker was identical in each pair. No false Rex answers. Exchange spelling alone and all the first answers switched to the other person's name. Erase it and zero pairs remained correct there.
+
+The old and reworded question regression I forecast against R3Z did not occur. All 768 / 768 / 768 invented-name queries in the separate 48-turn visits were right in each family. Other skills are imperfect. The third circuit's counts on those same visits were only 77.60%, below the older no-spelling Y control's 81.25%. The three point gates are on the registered familiar skill panels. See [exact films and controls](round3/results/R3ZR/). A useful wiring result for both families on templated inputs, with no evidence of a C advantage.
+
 ## 2026-12-16 20:57:15 UTC • R3STUDIO the local teaching window
 
 A separate application check on a single-user CPU path for all three C and three G versions of R3CANVAS U. No fitted answers inspected. No changes to the single state, learning, physics or inherited assumptions. Each of three fixed cards has three unpractised motifs. Two independent sets of labels, 314693 and 893449. Include the short example and five new pairs of long names. Give one name at a time, identify a pointed card, reach one by name, hide everything, save a numeric snapshot, draw the two by name and relation, reset, load and draw again. Score the full spoken names, centre and bitmap, one continuous press per motif, exact before and after including the motion trace, and whether changing one stroke's style preserves its own geometry and the entire second element. Require six of six on each check per run. Predict exact restore in every case and at least one failure in speech, coverage or stroke count. Run studio_test.py with --jobs C1 G1 C2 G2 C3 G3, then --report against R3CANVAS.

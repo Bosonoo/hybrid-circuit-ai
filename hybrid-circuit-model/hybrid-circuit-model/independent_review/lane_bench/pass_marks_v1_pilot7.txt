@@ -120,3 +120,80 @@ from /workspace/hca_p7).
 WHAT I SHALL HAVE SEEN BY THEN that I had not when the marks were written: pilot 2's revision and pilot 8's result.
 Pilot 8's K1 bears on my reading of pilot 6 (whether steps shown cost the memory of the picture). My chances and
 guesses above were written before it and stand as written.
+
+NOTE 2 (2:45 pm Sydney time on 16 December, 03:45 UTC): THE PICTURE'S SET. IT SEES AND DRAWS WHAT IT CHOSE, AS IN
+PILOT 6; ITS THREE KINDS ALONE STILL COST THE TALK AND THE MEMORY OF THE PICTURE. V0, E1 AND E3 HOLD; K1 AND E2 FAIL
+The three runs of set pilot7_w7_cfb went side by side on the first machine's card from 01:46:36 to 03:42:43 UTC on 16
+December (1.84, 1.84 and 1.82 hours; 1.092 to 1.104 s an update over the whole run; 3.81 GB each). Their first 500
+updates were slowed by pilot 8's look, which ran on the machine's processors beside them (1.900 to 1.915 s an update,
+and about 1.02 once it had ended: pass_marks_v1_pilot8.txt, NOTE 2). The digest was copied out at 03:44 UTC
+(results/circuit_v1/pilot7_w7_cfb/digest.txt, 15,003 bytes, sha256
+03ddf10bc6acffee01a95d04c2ed14e2f176893e3e5e8aef12c398d54ebef4df, checked) and the marks worked out from it and
+pilot5_w4_cfb's. Arm CFB, seeds 1, 2, 3.
+  the old kinds of turn                   the picture's kinds    pilot5_w4_cfb (without)
+  questions about things told              78.36  72.61  72.03      83.63  77.87  79.65
+  the same, 11 turns or more later         60.09  52.29  55.05      66.45  67.76  61.18
+  the five talk threads' mean              76.93  73.67  73.11      82.35  77.32  77.10
+  "I don't know."                          94.00  87.72  94.27      94.73  92.82  94.09
+  sessions of 30-48 turns                  65.71  59.03  60.57      71.03  65.48  67.64
+  practised pictures named                 99.70  99.55  99.70      99.46  99.46  99.59
+  held-back pictures named                 70.11  94.25  90.80      87.96  87.96  87.04
+  practised pictures from memory           91.09  79.07  91.51      98.28  95.22  98.77
+  held-back pictures from memory           76.77  57.58  78.79      95.00  90.00  89.17
+  drawn again after any change             89.02  72.20  90.49      98.66  94.18  97.54
+  the picture asked in words               86.24  64.51  65.90      93.30  77.01  92.47
+  practised paths                          97.34  97.18  98.34      98.24  98.38  99.05
+  practised legs at a held-back size       86.59  67.07  89.02      87.06  94.12  87.06
+  legs never practised at any size         64.58  39.58  75.00      45.00  28.33  61.67
+  bits a character                         .1576  .1619  .1608      .1482  .1499  .1502
+  the new kinds of turn
+  steps shown and named (E1)               78.63  84.21  78.63
+    held-back ones                         45.24  58.57  50.48
+    shapes                                 89.26  94.09  90.74
+    paths                                  36.82  45.35  31.01
+  what it last drew (E2)                   51.49  36.98  53.15
+    nothing drawn yet                      55.96  33.03  60.55
+  its own choice, drawn as said (E3)       98.17  98.49  98.33
+    held-back pictures chosen for it       85.53  89.31  87.42
+  V0  PASSES: from rest and carried on differ by 0.07 at most.
+  K1  FAILS. FAILS: the five talk threads' mean 74.57 against 78.92 (within 4 asked: -4.35); holds: "I don't know."
+      92.00 against 93.88 (within 5 asked: -1.88); holds: practised pictures named 99.70, 99.55 and 99.70 (95 or more
+      on every seed asked); FAILS: practised pictures from memory 87.22 against 97.42 (no more than 5 below asked:
+      -10.20); holds: held-back pictures named 85.05 against 87.65 (no more than 8 below asked: -2.60); FAILS:
+      held-back pictures from memory 71.05 against 91.39 (no more than 8 below asked: -20.34).
+  E1  PASSES: steps shown and named 78.63, 84.21 and 78.63, mean 80.49 (60 on every seed asked); the same 78.63, 84.21
+      and 78.63, mean 80.49 (70 on the mean asked); held-back ones 45.24, 58.57 and 50.48, mean 51.43 (40 on the mean
+      asked).
+  E2  FAILS: what it last drew 51.49, 36.98 and 53.15, mean 47.21 (60 on the mean asked: missed).
+  E3  PASSES: a picture of its own choosing, from after the picture said 98.17, 98.49 and 98.33, mean 98.33 (85 on the
+      mean asked).
+THE RULE, AS WRITTEN, FOR THIS SET. V0 holds and K1 fails: the picture's three kinds cost too much at this size even
+alone. What it paid with is below. The next step for this half is one kind at a time, or a larger network, which is
+the owner's to allow. The step kept for the case that this half held (the owner's idea of a real thing and a drawing
+of it built on this half's text) is not taken, because the half does not hold; the owner's idea goes on by pilot 8's
+own rule (pilot 9, registered at 02:38 UTC). No revision of this pilot.
+MY CHANCES AGAINST WHAT HAPPENED, FOR THIS SET: V0 90% (held), K1 30% (failed), E1 65% (held), E2 40% (failed), E3 90%
+(held); V0, K1 and two of the three 25% (no). My guesses of the means against what came: steps shown and named 82
+(80.49), what it last drew 52 (47.21), its own choice 99 (98.33), "Draw my picture." 82 (85.24), the five talk threads
+76 (74.57).
+WHAT IT SHOWS SO FAR (the talk's set is still to come; my reading of pilot 6 is judged when both sets are in)
+  Three kinds are learnt no better than six. Steps shown and named 80.49 (pilot 6: 80.16), what it last drew 47.21
+  (46.65), its own choice drawn as said 98.33 (99.13). Each kind has about as many turns as it had there, and its
+  figure goes with that.
+  The cost is smaller than with six kinds and still more than K1 allows. The five talk threads' mean is 74.57 (78.92
+  without the new kinds; 71.21 with six), 0.35 beyond the 4 points allowed. Practised pictures from memory 87.22
+  (97.42; 80.37), held-back ones 71.05 (91.39; 69.13), drawn again after a change 83.90 (96.79; 76.06), the picture
+  asked in words 72.22 (87.59; 60.82).
+  Against pilot 8, whose text shows steps and has neither of the other two kinds: there practised pictures from memory
+  lost 3 points and held-back ones 12; here 10 and 20. So most of what the picture's memory loses here goes with the
+  two kinds pilot 8 does not have, what it last drew and a picture of its own choosing. Both put a second picture into
+  the session beside the person's. That is as my reading of pilot 6 has it; the test of that reading is whether the
+  talk's set keeps "Draw my picture.".
+  A path shown is named 36.82, 45.35 and 31.01 times in 100, as in pilot 6 (35.81 on the mean). Pilot 8's networks,
+  with about twice as many things shown to be named and their own drawings of things shown besides, named 64.90:
+  reading a path's legs goes with practice at this size.
+  Seed 2 is the weak one for the picture's memory ("Draw my picture." 76.43 where seeds 1 and 3 have 89.33 and 89.95;
+  what it last drew 36.98), and it is the one that names steps shown best (84.21).
+THE TALK'S SET (pilot7_w8_cfb, picture world 8) started by itself at 03:42:44 UTC, its three runs from update 1 at
+03:42:50 UTC. It ends at about 05:30 UTC. Its result and the closing of this pilot follow in a further note.
+COST OF THIS SET: 1 hour 56 minutes of the first machine, about USD 0.27.

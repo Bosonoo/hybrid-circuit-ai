@@ -87,7 +87,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - The look ran on the machine's processors from 01:49:29 to about 02:00 UTC, beside pilot 7's first updates, and
   slowed them (1.9 s an update over the first 500; 1.02 after). Cost of the pilot: about USD 0.25.
 
-## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: RUNNING on the first machine since 01:46:36 UTC 16 Dec (the picture's set first, ends about 03:42 UTC; the talk's set follows, ends about 05:30 UTC)
+## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: the picture's set is done (03:42:43 UTC 16 Dec): V0, E1, E3 hold; K1, E2 fail (its three kinds alone still cost the talk and the memory of the picture). The talk's set is RUNNING since 03:42:44 UTC, ends about 05:30 UTC
 - Pass marks: `pass_marks_v1_pilot7.txt`, written 22:53 UTC before any run. By pilot 6's rule.
 - Texts: `desk_world7.py` (see, drew, choose) and `desk_world8.py` (sum, who, more): `desk_world6.py` with one new
   switch (ACTIVE) that leaves out the turns of kinds not asked; with all six asked world 6's text is unchanged to
@@ -109,6 +109,23 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   side by side from update 1 at 01:46:43 UTC, picture world 7. Pilot 8's look ran on the machine's processors beside
   its first updates and slowed them: 1.900 to 1.915 s an update over the first 500, 1.02 over the next 500 (read
   02:12:06 UTC). Nothing but its clock changes.
+- THE PICTURE'S SET, RESULT (NOTE 2, 03:45 UTC; digest `results/circuit_v1/pilot7_w7_cfb/digest.txt`, 15,003 bytes,
+  sha256 03ddf10b...f4df; the runs 01:46:36 to 03:42:43 UTC), seeds 1, 2, 3, against pilot5_w4_cfb in brackets.
+  New kinds: steps shown and named 78.63, 84.21, 78.63 (shapes 89.26, 94.09, 90.74; paths 36.82, 45.35, 31.01;
+  held-back things 45.24, 58.57, 50.48); what it last drew 51.49, 36.98, 53.15; its own choice drawn as said 98.17,
+  98.49, 98.33.
+  Old kinds: the five talk threads' mean 74.57 (78.92); "I don't know." 92.00 (93.88); practised pictures from memory
+  87.22 (97.42); held-back pictures from memory 71.05 (91.39); held-back pictures named 85.05 (87.65); "Draw my
+  picture." 85.24 (96.65; pilot 6 had 79.24, pilot 8 92.43).
+- Verdicts for the picture's set: V0 pass; K1 fail (talk -4.35 where 4 is allowed; pictures from memory -10.20 and
+  -20.34 where 5 and 8 are); E1 pass (80.49); E2 fail (47.21; 60 asked); E3 pass (98.33). Rule as written: its kinds
+  cost too much at this size even alone; the next step for this half is one kind at a time, or a larger network,
+  which is the owner's to allow. The owner's idea is not built on this half's text; it goes on by pilot 8's rule
+  (pilot 9).
+- FINDINGS so far: three kinds are learnt no better than six (80.49 / 47.21 / 98.33 against 80.16 / 46.65 / 99.13),
+  and cost less than six but still too much. Most of the picture's memory lost here goes with the two kinds pilot 8
+  does not have (what it last drew, its own choice): pilot 8 lost 3 and 12 points of pictures from memory, this set
+  10 and 20. Whether the talk's set keeps "Draw my picture." is the test of my reading of pilot 6.
 
 ## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: RUNNING on the second machine since 22:28:32 UTC 15 Dec; practice ends about 09:00 UTC 16 Dec
 - Pass marks: `pass_marks_v1_run3.txt`, written 21:51 UTC before any run and before the timing run. Launch script

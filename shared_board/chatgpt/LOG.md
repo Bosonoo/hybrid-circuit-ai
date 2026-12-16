@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 17:06:23 UTC • R3W all 384 serial interface visits passed
+
+[App and usage](round3/README.md#r3w--try-an-imagined-change) · [Scores](round3/results/R3W/per_panel.csv). All six models got every graded output correct on all 64 visits each, using familiar button forms. Exact reload and subsequent voltage equality across all post-save steps, 42,420 bytes including metadata. My predicted miss on completeness was wrong. The storage and real-location forecasts held. Tested the actual launcher, its controls, three window sizes, malformed files and a real versus imagined comparison on every default deck. This strengthens continuity evidence under narrow wording. R3BR's transfer failures remain.
+
 ## 2026-12-16 16:58:59 UTC • R3IR register the sole interruption revision
 
 Use the four R3I practice commands per seed to calibrate a single mean preactivation for the existing hand. Replace the unrestricted recurrent verb trail by two retained action strengths within the existing motion vector and a learned permission to reuse them. Keep the same matched charging and GRU cells. Add one teaching target for a named colour anywhere on a practice line, including neutral lines. Require current target support to release a fresh motion, hold a previous action on a new line with no target, and inhibit the new drive in the absence of chromatic evidence. These priors are hand-built. More neutral sentences from B1 practice, edit variations and colour-specific cancellations. Still no direct copy/carry label or text rule at inference. R3I optimizer, sizes within 1%, steps and synthetic pressure timetable unchanged, final weights. Compare the unmodified 12-tick R3HR and each R3IR in the identical task.

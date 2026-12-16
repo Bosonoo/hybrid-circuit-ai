@@ -6,6 +6,22 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3W • try an imagined change
+
+[What If Lab launcher](What%20If%20Lab.cmd) · [UI](what_if_lab.py) · [Single transition and snapshot](possible.py) · [Examiner](possible_test.py) · [Scores](results/R3W/per_panel.csv)
+
+Run the launcher or `python -I -B what_if_lab.py`. It defaults to CPE1. Each seed needs its own private R3NRT and R3BR weights. For example, use `--model GPE2` for the second GRU. The original [Visual Lab](Visual%20Lab.cmd) remains available for the two-step hearing and seeing lesson. Each window uses a single frozen model.
+
+1. **Teach all three** introduces one artificial word per card from left to right, with a visible gesture each time. Or pick a card, a word and teach just one at a time.
+2. **Shuffle** moves the pictures. Select a first word and a different partner. **Imagine** sends one possible exchange.
+3. **Compare** asks two questions through one live state using identical pixels. Green is the current location. Purple is the hypothetical one. The orange rows show differences in the actual image feature values. **Keep** requests no change.
+4. **Swap now** sends an actual exchange. **Compare** should now give the same location for both views. **Name card** reads the spelling from a selected card. **Draw** sends a blank image and shows the six heights.
+5. **Save** and **Restore** use the current deck number and model to locate one private local file. Saving again replaces that copy. There are eight decks, each with its own reproducible three pictures and three candidate words. **Next deck** and **Clear state** reset unsaved voltages. **Type a line** passes a short sentence to the same listener. Its three output heads can give guesses. Arbitrary language is outside the verified capability.
+
+The file in `~/Documents/data/chatgpt-v1/round3/sessions/whatif/` contains a 36-byte version, model and integrity header/trailer and 10,596 float32 values (6,144 links, 356 pending features, 4,096 imagined features). No target assignments, display state, saved commands or answer history. The UI knows the current deck and user selections. Only words and actual pixels enter the model. Keep the snapshot private. The integrity check detects accidental damage.
+
+**Evidence.** Run `possible_test.py` on CPU or add `--report` to rebuild the table from the existing cases. Two 32-visit panels per seed at 419629 and 720569. Each has three marked teachings, seven actual trades, one imagined trade, a distracting keep request, a serialization boundary, actual and hypothetical probes in randomized order, a corresponding real trade, then probes of all names, spellings and blank drawings. The same held-out scenes and lines go to all six models. Per panel require 90% on each of five scores and 80% on all fifteen outputs together. Require identical outputs and serialized tensors on every post-save step. Complete visits out of 64 were C 64 / 64 / 64 and G 64 / 64 / 64. Every measure was 100%. The script checks all 384 saved and uninterrupted pairs. A separate `What If Lab.cmd --test` exercises the launcher, controls, three sizes and private save corruption. This result uses the R3BR button wordings only. It does not change the conclusion on unfamiliar wording or imply preferred plans, freehand drawing or general counterfactual reasoning.
+
 ## R3I • an interrupted mouse command
 
 [Listener](intent_unit.py) · [Practice data](intent_practice.py) · [Fit](intent_train.py) · [Full model](intent_live.py) · [Reserved forms](intent_panel.py) · [Trajectories](intent_test.py) · [Count verification](intent_report.py) · [Full table](results/R3I/per_panel.csv)

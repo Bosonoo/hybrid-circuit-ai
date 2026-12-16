@@ -6,6 +6,22 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3OD • How far does a helpful start have to go?
+
+[Diagnostic](ink_cause.py) · [Outcomes](results/R3OD/per_panel.csv) · [Replays](results/R3OD/)
+
+The examiner places the pen on the start and presses it. It also supplies the first few correct marks together with the cursor, pressure and last movement the hand would have had at that point. Every subsequent choice including the release comes from the unchanged R3OR policy. Run `ink_cause.py` with the private R3OR fits. Use `ink_cause.py --report` to verify all public action codes including the original 1,536 two-pixel cycles and both directions of each new deck.
+
+| Supplied movements | C 1 / 2 / 3 successful, of 512 each | G 1 / 2 / 3 successful, of 512 each | What the first free movements did |
+|---|---|---|---|
+| 0 | 0 / 0 / 0 | 0 / 0 / 0 | Moved once, then got stuck |
+| 1 | 0 / 0 / 0 | 0 / 0 / 0 | All reversed repeatedly |
+| 2 | 0 / 0 / 0 | 0 / 0 / 0 | All reversed repeatedly |
+| 3 | 0 / 0 / 0 | 0 / 0 / 0 | All reversed repeatedly |
+| 4 | 512 / 512 / 512 | 512 / 512 / 512 | All continued straight, then finished with exact ink |
+
+The field extends three pixels in either direction. Four supplied steps remove the other arm of the starting corner from that field. The abrupt improvement is consistent with competition at the fork. It does not isolate that cause from the simultaneous changes to the visited pixels and cursor. The same two sets of 128 rectangles were used in both directions. Both forecasts held. **The opening was provided. The unaided result remains zero.**
+
 ## R3OR • Smaller competing contacts, exact open paths, no closed paths
 
 [Revised contact and frozen replay](ink_radial.py) · [Rebuild](ink_radial_report.py) · [Revised scores](results/R3OR/per_panel.csv) · [Old policies on the same pictures](results/R3OF/per_panel.csv) · [Uncertainty](results/R3OR/intervals.csv)

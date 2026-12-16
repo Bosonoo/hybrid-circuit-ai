@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3OD](round3/results/R3OD/per_panel.csv) • Place the frozen pen four steps along the true starting edge, 512 / 512 / 512 successful exact rectangles for C and G. With up to three supplied steps, zero for both. Privileged diagnosis as predicted.
+
 - [R3OR](round3/results/R3OR/per_panel.csv) • Share radial contacts. Exact open rasters of 256 C 256 / 256 / 256, G 253 / 256 / 256. Slopes 256 / 256 / 256 for both. Closed rectangles 0 / 0 / 0 for both. All 1,536 stuck in an early loop. Worse than [the frozen baseline](round3/results/R3OF/per_panel.csv), contrary to prediction.
 
 - [R3O](round3/results/R3O/per_panel.csv) • Move from a remembered raster. Second panel success at one pixel open C 89.84 / 89.84 / 92.19%, G 96.88 / 89.84 / 99.22%. Closed C 20.31 / 20.31 / 67.19%, G 72.66 / 83.59 / 82.81%. Withhold mark feedback or exchange pictures, zero original successes. Missed the open start forecast.

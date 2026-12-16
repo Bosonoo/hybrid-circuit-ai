@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 19:29:42 UTC • R3OD result • one more supplied step leaves the other edge outside the local field
+
+Both directions and both new decks on every C and G. Supply zero, one, two or three movements and every rectangle fails. Supply four, and all 512 paths per policy including their starts have exact ink and a successful release. The unrevised 1,536 two-cycles also recounted exactly. Prediction confirmed. The pre-drawn prefix, contact and origin are privileged. This localises a failure, never a pass on R3OR.
+
 ## 2026-12-16 19:27:27 UTC • R3OD register an examiner-only localisation of the closed-path loop
 
 Read frozen R3OR. Do not change or retrain its weights, transition, approach, geometry grades or gates. Replay each old closed film and require agreement with the claim about an immediate two-cycle. On two new decks of 128 rectangles each, salts 595171 and 256393, let all six policies start from the blue pixel with their pen down. This privilege removes approach. Present the physical state after the examiner has already travelled 0, 1, 2, 3 or 4 steps along the correct opening edge, testing both clockwise directions with the true first part of the ink present. No recommendation is given after that point. Reconstruct the rest of the path from actions. Verify the outcome in the normal replay scorer, counting a prefix in the reference coverage and indicating that it was supplied.

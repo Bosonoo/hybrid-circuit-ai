@@ -1,0 +1,23 @@
+{
+ "tag": "C1",
+ "buttons": [
+  "Ask about it",
+  "Correct a fact",
+  "Draw from memory",
+  "Make an edit",
+  "New",
+  "Plan a picture",
+  "Resume latest",
+  "Save",
+  "Send",
+  "Teach a name"
+ ],
+ "bad_inputs": 4,
+ "bad_files": 4,
+ "state_bytes": 57561,
+ "file_bytes": 57604,
+ "saved_state_parity": true,
+ "reply_state_parity": true,
+ "pen_steps": 24,
+ "render_checks": 3
+}

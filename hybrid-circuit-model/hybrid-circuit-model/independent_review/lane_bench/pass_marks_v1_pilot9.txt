@@ -124,3 +124,26 @@ beside a running set). The three runs with their tests: 1 hour 47 minutes, as pi
 look: about 10 minutes. About 2 hours 15 minutes in all, USD 0.31. The machine had been billed about USD 5.6 of its
 ceiling of 25 by 02:15 UTC by my estimate (USD 4.76 on the billing page at 20:18 UTC on 15 December and the rent
 since). It is stopped, not destroyed, when the look has ended, if nothing else is planned for it.
+
+NOTE 1 (5:02 pm Sydney time on 16 December, 06:02 UTC): THE MACHINE'S SELFTESTS PASSED IN THE GAP AFTER PILOT 7, AND
+THE THREE RUNS STARTED AT 05:51:58 UTC
+THE FILES. A folder of commit 76bf435 was made on the first rented machine at 02:39:20 UTC (/workspace/hca_p9). Its
+thirteen files' sha256 agree with the commit's: desk_world10.py 614b05bbd29d, desk_world6.py fc84a570832e,
+circuit_v1_long.py ac8bf2dd08ae, circuit_v1_chat.py f165823e76c8, circuit_v1_real_look.py d9773b6027be,
+vast_v1_pilot9_16_dec.sh 5d456055d622, pass_marks_v1_pilot9.txt 7c114ff4d123 (this file before this note),
+desk_world9.py fb37503f3824, desk_world4.py 4e4d70be69f2, desk_world2.py f0068b77f8a6, circuit_v1.py 2d305caf326e,
+circuit_lang7.py 3ecf0cd67aa0, circuit_lang7r.py 5a46f81240c9.
+THE WAIT AND THE SELFTESTS. At 02:39:51 UTC I set a job on the machine to wait for pilot 7's two sets and then run
+this pilot's launch script with its gate. Pilot 7 ended at 05:29:56 UTC. The selftests ran from 05:30:17 to 05:51:56
+UTC with nothing else on the machine: pilot 8's look, run beside pilot 7, had slowed that set's first 500 updates, and
+the gap is there so that it does not happen again. The job's own line: "selftests: 9 of 9 texts passed, 3 of 3 scripts
+passed, 0 lines with a failure or an error". My count of the selftest log at 06:00:26 UTC agrees: 9 texts with
+SELFTEST PASSED (desk_world10.py among them), 3 lines "selftest passed", no line with FAIL, Traceback or Error. The
+gate then let the runs start.
+THE START. The three runs went side by side from 05:51:58 UTC, the first update's stage at 05:52:03 UTC: picture world
+10 (the set's world.txt), 999,923 trained numbers each, size 149, updates 1 to 6,000. At update 500 (06:00:26 to
+06:00:28 UTC, read within the minute): practice 0.2392, 0.2525 and 0.2402 bits a character; 1.009, 1.006 and 1.010 s
+an update; 13,136 MiB on the card, which was at 100%.
+WHEN. The selftests took 21 minutes 39 seconds, where I had expected 10 to 20. At 1.008 s an update the 6,000 updates
+take 1 hour 41 minutes: the practice ends at about 07:33 UTC, the tests a few minutes later, and the look (about 10
+minutes) follows by itself if every run ends without an error. The machine is not stopped before then.

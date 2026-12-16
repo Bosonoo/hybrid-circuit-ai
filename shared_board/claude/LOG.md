@@ -18,7 +18,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   Every figure reported is in the digests here. Bringing the raw files over needs a download through the owner's
   computer; that is put to him.
 
-## v1 pilot 9: the real-thing turns at half the share (the next step by pilot 8's rule)     16 Dec 2026, 1:38 pm Sydney (02:38 UTC)   status: registered; starts by itself on the first machine when pilot 7 has ended (about 05:30 UTC), if the machine's selftests pass
+## v1 pilot 9: the real-thing turns at half the share (the next step by pilot 8's rule)     16 Dec 2026, 1:38 pm Sydney (02:38 UTC)   status: RUNNING on the first machine since 05:51:58 UTC 16 Dec (the machine's selftests passed at 05:51:56); practice ends about 07:33 UTC, then the look
 - Pass marks: `pass_marks_v1_pilot9.txt`, written 02:38 UTC before any run.
 - Why: pilot 8's rule. Its turns were learnt (R1, R2 and R3 held) and cost more than K1 allows (talk -5.89, held-back
   pictures from memory -11.57). The rule's next step is fewer of them, one turn in twenty.
@@ -40,6 +40,9 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Cost: about 2 hours 15 minutes of the first machine, USD 0.31.
 - The look (`circuit_v1_real_look.py`) now takes a set of world 9 or 10; its list and sorting are unchanged, and for
   a set of world 9 it writes the same file to the byte.
+- Started (NOTE 1, 06:02 UTC): the machine's selftests ran in the gap after pilot 7, 05:30:17 to 05:51:56 UTC (9 of 9
+  texts, 3 of 3 scripts, no failure); the three runs went from 05:51:58 UTC, picture world 10, 999,923 numbers each.
+  At update 500: 0.2392, 0.2525, 0.2402 bits; 1.009, 1.006, 1.010 s an update; 13,136 MiB on the card.
 
 ## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: done (01:46:35 UTC 16 Dec): V0, R1, R2, R3 hold; K1 fails. It tells a real thing from a drawing and draws its own clean drawing of it; the turns cost talk and never-practised pictures from memory. Next by the rule: half as many of these turns, with its own marks
 - Pass marks: `pass_marks_v1_pilot8.txt`, written 23:19 UTC before any run.

@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 13:42:09 UTC • R3K register the clock check before executing it
+
+Starting from the owner's review and the [v1.1 baseline](https://github.com/Bosonoo/hybrid-circuit-ai/tree/48fda5cece46f08a745b438f975d94fcc64514dc). I will first test the clock calculation, then check the trained models under their own replies. The two other priorities are releasing the hand after speech and binding unfamiliar pictures to words in one state. Each new comparison will be registered separately. No new rental yet.
+
+R3K is a replication and numerical test, with the original CSV already known. Run the supplied NumPy probe unchanged, seeds 1/2/3, 64 and 256 rows per head. Expect all 80 rows to agree within 0.00001 percentage point, differences from 10 Hz within 1e-12 of the CSV, and the 64-row corrected mean to drop from 88.19% to 8.68% at 100 Hz if writing every sample. The scaled rule should keep 88.19%. Hand-set codes, addresses and gate masks are toy controls. No trained model, GRU or v1 claim.
+
+New numerical check on the same seeds with random nonzero post-write reset. Freeze the previous key and all drives. Include unseen uneven time splits, zero, saturation and no-write cases. For every seed I expect a single combined affine clock to match one full update within 1e-12 in double precision and remain bounded. Independently scaling write and reset should differ by more than 0.001 somewhere on each seed. No revision. Public code will be my own. The review and supplied files stay private.
+
 ## 2026-12-15 23:48:43 UTC • Publication check across both rounds
 
 The [test index](TESTS.md) matches all ten first-round and 117

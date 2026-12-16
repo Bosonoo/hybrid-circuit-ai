@@ -6,6 +6,33 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3GLYPH • A picture learns a name from a gesture
+
+[What the network did](results/R3GLYPH/per_panel.csv) · [Direct supervision comparison](results/R3GLYPH/effects.csv) · [Mechanism](glyph_cell.py) · [Lesson](glyph_world.py)
+
+No familiar role was required. The same bank lets the pixels recover a name or two names drive a new layout. The sensory input has two 48 × 48 planes and the words of this turn. Pairs see identical cards and text. Reverse only the first two gestures through the first 14 turns. Distinct teaching histories must survive a rearrangement, two-noun reversal, relabelling, a retired name, a missing item and a conflict. C and G each have 16,302 fitted parameters plus the same 6,144 fast connections. U sees final behaviour including a confirmation name. A also sees action class and term positions. Both have strong priors including the six anonymous groups, fixed tiling, letter representation, red teacher pointer, occupancy, ambiguity suppression, monotone selection of two nouns and same-size pixel transfer. No general scene parsing or learned coordinate system.
+
+All four arms at all three seeds got **48 / 48 pairs entirely correct across 19 events** on both long and both short ordinary panels. They also did this in the lower-contrast diagnostic. Planned pixels had to match exactly. The held motifs have at least 18 ink cells, the training motifs at most 15. Held names were excluded from training by a spelling partition. All three interventions took the original five-task joint rate to zero. Exchange only ink and all were correct for the other history. This demonstrates binding in these contacts, not learning the ideas of drawing, meaning or memory from scratch. These are output plans and contacts. Use the R3CANVAS exam for spoken words and actual completed strokes.
+
+### Additional wording
+
+Table entries are paired percentages. Order requires both noun orders, task requires all five primary positive requests and whole all 19 events. Donor requires the five correct swapped results.
+
+| Model | Condition | Set | identify | point | draw | order | task | whole | donor |
+|---|---|---|---|---|---|---|---|---|---|
+| CU | wording | 177299 | 87.5 / 100 / 100 | 75 / 100 / 87.5 | 87.5 / 100 / 100 | 81.25 / 97.92 / 97.92 | 68.75 / 97.92 / 85.42 | 56.25 / 97.92 / 85.42 | 68.75 / 97.92 / 85.42 |
+| CU | wording | 811871 | 87.5 / 100 / 100 | 75 / 100 / 87.5 | 87.5 / 100 / 100 | 81.25 / 97.92 / 97.92 | 68.75 / 97.92 / 85.42 | 56.25 / 97.92 / 85.42 | 68.75 / 97.92 / 85.42 |
+| CA | wording | 177299 | 87.5 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 87.5 / 100 / 97.92 | 87.5 / 100 / 97.92 | 50 / 87.5 / 97.92 | 87.5 / 100 / 97.92 |
+| CA | wording | 811871 | 87.5 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 87.5 / 100 / 97.92 | 87.5 / 100 / 97.92 | 50 / 87.5 / 97.92 | 87.5 / 100 / 97.92 |
+| GU | wording | 177299 | 100 / 100 / 100 | 87.5 / 100 / 87.5 | 100 / 100 / 100 | 83.33 / 91.67 / 93.75 | 70.83 / 91.67 / 81.25 | 70.83 / 91.67 / 81.25 | 70.83 / 91.67 / 81.25 |
+| GU | wording | 811871 | 100 / 100 / 100 | 87.5 / 100 / 87.5 | 100 / 100 / 100 | 83.33 / 93.75 / 93.75 | 70.83 / 93.75 / 81.25 | 70.83 / 93.75 / 81.25 | 70.83 / 93.75 / 81.25 |
+| GA | wording | 177299 | 87.5 / 100 / 100 | 87.5 / 100 / 87.5 | 87.5 / 100 / 87.5 | 85.42 / 100 / 93.75 | 85.42 / 100 / 68.75 | 72.92 / 100 / 45.83 | 85.42 / 100 / 68.75 |
+| GA | wording | 811871 | 87.5 / 100 / 100 | 87.5 / 100 / 87.5 | 87.5 / 100 / 87.5 | 85.42 / 100 / 93.75 | 85.42 / 100 / 68.75 | 72.92 / 100 / 45.83 | 85.42 / 100 / 68.75 |
+
+All failures were on this wording condition. CU1 missed pointing, a new view and donor transfer. CA1 missed retired and conflict, CA2 the quiet test. GU1 and GA3 missed donor transfer. GA1 missed a new view. I expected weak uncoached transfer. Coaching gained 11.11 points for C but only 3.12 for G on task, 7.12 together, below the 10 forecast. More labels were no guarantee of better refusals. The two decks share the same word schedule, so the same phrase can fail twice. [Pair bootstrap](results/R3GLYPH/intervals.csv) is conditional on this grammar.
+
+Run `glyph_exam.py --jobs CU1 CA1 GU2 GA2 CU3 CA3` and `glyph_exam.py --jobs GU1 GA1 CU2 CA2 GU3 GA3` separately on CUDA, 2,600 updates of 24 groups from 3,072 lessons, fixed seeds and final fits. Public-only verification with `glyph_report.py`.
+
 ## R3ZR • A constant sound on the admission branch
 
 [All free replies and paired controls](results/R3ZR/) · [Code](spelling_carrier.py) · [Registration and predictions](../LOG.md)

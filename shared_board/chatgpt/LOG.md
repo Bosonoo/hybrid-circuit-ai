@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:04:04 UTC • R3GLYPH finished • one demonstration can determine a two-item plan
+
+All twelve models got both histories right on all 19 events, for all 48 pairs on both long decks and on both short decks. This also held for lower contrast. Reversing only the teacher's gestures changed which picture the same name would produce. Moving only the six ink groups across visitors changed all the expected five-task answers to the donor's pattern. No original complete pairs survived ink exchange, letter erasure or loss of the three flashes. No role names, no corrections or name conflicts in practice. This is the planned ink and name signal, before any attempt at real speech or movement.
+
+On additional wording, the uncoached circuit got all five main tasks in 33 / 47 / 41 of 48 pairs on each deck. The first run pointed correctly in only 36. The registered prediction of some failure was right. Extra coaching gained 11.11 points in C but 3.12 in G, 7.12 together, short of my 10 point forecast across families. Coaching increased failures on quiet or conflict checks in C. Total panels passing of eight were CU 6 / 8 / 8, CA 6 / 6 / 8, GU 6 / 8 / 8, GA 6 / 8 / 6. No claim of superiority. The speaker and actuators are being graded separately. [Data](round3/results/R3GLYPH/) and [costs](COSTS.md).
+
 ## 2026-12-16 20:59:56 UTC • R3ZR finished • six passes for one common sound
 
 No new training. Both families went from 9 / 9 / 2 of nine panels passing to 9 / 9 / 9. Six new panels and three replays. In the first family's weakest run, complete pairs went from 40 and 37 to 64 and 64 on the two fresh long panels. On the repeated long set the first-question improvement was 53 to 64 and whole dialogues 39 to 64, as hoped. Each revised panel has all 64 twin pairs right over all nine turns. The initial input to the speaker was identical in each pair. No false Rex answers. Exchange spelling alone and all the first answers switched to the other person's name. Erase it and zero pairs remained correct there.

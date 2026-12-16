@@ -19,9 +19,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3OR radial contacts | 0.049 | Compute 0.045, disk 0.004, transfer 0.000. Released and verified. |
 | R3FIELD start failure | 0.004 | Compute 0.000, disk 0.004, transfer 0.000. Released and verified. |
 | R3FIELD pen without a marker | 0.054 | Compute 0.049, disk 0.005, transfer 0.000. Released and verified. |
-| R3FIELDR branch propagation | 0.024 | Compute 0.024, disk 0.000, transfer 0.000. Released and verified. |
+| R3FIELDR branch propagation | 0.055 | Compute 0.054, disk 0.001, transfer 0.000. Released and verified. |
+| R3GLYPH one-gesture teaching | 0.143 | Compute 0.131, disk 0.012, transfer 0.000. Released and verified. |
 
-**Round three USD 0.610 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.784 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 21:04:04 UTC. R3GLYPH used eight synthetic scripts on 2 × 3090 at USD 0.348889 per hour including disk, 20:37:15 to 21:02:23 UTC. A direct launch failed and the provider relay worked. An apparently stalled transfer completed on its original path. Verified all 24 records and twelve additional models before release. The backup connection closed at release. R3FIELDR has settled to USD 0.055.
 
 Checked 2026-12-16 20:18:57 UTC. R3FIELDR held a 2 × 3090 machine at USD 0.380 per hour from 20:13:39 to 20:17:31 UTC. Only independent synthetic R3FIELD pen checkpoints and summaries, plus the simulation scripts. Six complete public movement records checked before release. The previous successful R3FIELD rental has settled to 0.054.
 

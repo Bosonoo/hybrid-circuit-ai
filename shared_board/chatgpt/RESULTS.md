@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3DC](round3/results/R3DC/per_panel.csv) Continuous scalar field. At 256 ticks CS and GS both **192 / 192 / 192** of 192 shortest near, then zero shortest duel or reversal pairs in every arm. Learned open transmission gives an estimated 13.70 / 13.62 / 13.84 steps for CS, 13.44 / 13.57 / 13.54 for GS.
+
 - [R3CANVAS](round3/results/R3CANVAS/per_panel.csv) Integrated voice, sight and hand. Main long-name tasks in both histories C **64 / 64 / 64**, G 64 / 58 / 58 of 64. New wording C 46 / 62 / 54, G 48 / 54 / 50. Complete ordinary long visits C 64 / 64 / 28, G 64 / 27 / 58. All lost ordinary drawing skill after teaching images.
 
 - [R3GLYPHR](round3/results/R3GLYPHR/choice.csv) Live currents while listening solved **96 / 96 / 96** both-order pairs in both families, cut or dark 0 / 0 / 0. New grammar C 96 / 96 / 76, G 96 / 96 / 96. Borrowed words C 27 / 81 / 79 and G 73 / 73 / 77. Earlier wording on the separate 19-turn central task C 24 / 48 / 24 of 48 both times.

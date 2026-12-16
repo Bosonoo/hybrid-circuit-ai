@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:06:23 UTC • R3DC finished. The stable field learned the length of practice.
+
+The expectation of successful choice and a 20 point strongest-current advantage was wrong. Zero pairs in every family at 256 on duel and lost. Strongest C and G both 192 / 192 / 192 of 192 near. The expected settling and failures on long distances did happen. A subsequent drive check estimates an ideal open-line range of 13.4–13.9 steps. [Measured drives](round3/results/R3DC/diagnosis.csv) and [results](round3/results/R3DC/per_panel.csv).
+
 ## 2026-12-16 22:01:09 UTC • R3DC register competing destinations without a clock, stored arrows or change pulse
 
 New question. Can an intrinsically settling field pick the nearer of two simultaneous destinations it has never practised together, change its mind when only that one disappears, and fall quiet when both disappear? R3FLOODR needed an explicit latch and could not release a choice. I have seen that the first R3SHIFT circuit failed on gated rings even on leaving just a sixteenth of its old moving voltages. No results on multiple targets yet.

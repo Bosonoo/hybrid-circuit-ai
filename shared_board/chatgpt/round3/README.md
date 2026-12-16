@@ -6,6 +6,53 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3DC • The field settled and the route disappeared
+
+I expected each strongest-current circuit to solve at least 80% of two-target pairs and the reversal when we removed the closer target. The measured rate was **zero** in every seed. Also wrong about a 20 point lead over averaging. Both methods hit the floor. The forecast about settling and a long-distance miss held.
+
+The state contains one continuous voltage per pixel. A learned shared pixel detector sets the local supply, transmission and charging speed. The two-step detector is a circuit or a GRU from rest. Both use the same scalar voltage transfer. The strongest neighbour or their average competes with the local source. A fixed upper limit on transmission makes the voltage contract towards equilibrium. This is a strong shortest-path prior. There is no delayed read permission, latch, supplied change flag, target class, separate obstacle sensor or clock input. The graded route follows the frozen field at each named inspection time. Neural input is just noisy RGB. Practice was on at most one target with next actions supervised to 13 steps, identical examples, draws, optimizer and budget to R3FLOOD. All tests below use fresh boards, with the two-destination task wholly new.
+
+| Model | Scene | Set | Time | first | arrived | exact | still |
+|---|---|---|---|---|---|---|---|
+| CS | near | 603119 | t256 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CS | near | 256729 | t256 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| CS | far | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CS | far | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CS | duel | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CS | duel | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CS | lost | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CS | lost | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GS | near | 603119 | t256 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GS | near | 256729 | t256 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| GS | far | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GS | far | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GS | duel | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GS | duel | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GS | lost | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GS | lost | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CA | near | 603119 | t256 | 91.67 / 92.71 / 96.88 | 91.67 / 92.71 / 96.88 | 91.67 / 92.71 / 96.88 | 8.33 / 7.29 / 3.13 |
+| CA | near | 256729 | t256 | 85.42 / 88.54 / 93.75 | 85.42 / 88.54 / 93.75 | 85.42 / 88.54 / 93.75 | 14.58 / 11.46 / 6.25 |
+| CA | far | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CA | far | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CA | duel | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CA | duel | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CA | lost | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CA | lost | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GA | near | 603119 | t256 | 70.83 / 70.83 / 70.83 | 70.83 / 70.83 / 70.83 | 70.83 / 70.83 / 70.83 | 29.17 / 29.17 / 29.17 |
+| GA | near | 256729 | t256 | 59.38 / 59.38 / 59.38 | 59.38 / 59.38 / 59.38 | 59.38 / 59.38 / 59.38 | 40.63 / 40.63 / 40.63 |
+| GA | far | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GA | far | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GA | duel | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GA | duel | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GA | lost | 603119 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GA | lost | 256729 | t256 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+
+Above, percentages on 96 boards per row, seeds 1 / 2 / 3. First, arrival with a correct stop, shortest arrival, and waiting at the start. All four arms also got zero exact static fork pairs. All quiet cases were at 100% at 256, including removing both targets. The largest final one-step voltage difference was zero in the saved precision. This last number establishes numerical settling on these examples only. More time did not solve the missing route.
+
+After scoring I measured the learned colour drives on 8,192 new random samples per colour. The approximate distance for a supply to decay to the learned wait threshold on a homogeneous open line is log(threshold / mean source) divided by log(mean open transmission). For the strongest rule CS gives **13.70 / 13.62 / 13.84** and GS **13.44 / 13.57 / 13.54**. The direction terminal looks one edge closer, and local variations also matter. This is an estimate of an idealised line. It does not account for dilution under averaging. It is strikingly close to the maximum supervised distance. A fully settled field can still be too weak to act.
+
+[Cell](steady_cell.py) · [Training](steady_fit.py) · [Boards](steady_world.py) · [Experiment](steady_exam.py) · [Scorer](steady_report.py) · [All grades](results/R3DC/per_panel.csv) · [Matched contrasts](results/R3DC/differences.csv) · [Post-test diagnosis](steady_range.py) · [Drives](results/R3DC/diagnosis.csv).
+
 ## R3CANVAS • Same learned name in speech, sight and actual strokes
 
 The more demanding test of the [window](STUDIO.md). This time it has to live through both sides of 32 pairs of 26-turn visits per condition and deck. Both people tell it the same names. The position of a teaching gesture is the difference. We change positions, remove the display, change a name and ask for combinations in both orders. Every spoken letter comes from the v1.1 speaker with feedback, and every point and line must be executed and released. One integrated numerical state, no history lookup or examiner-supplied roles. Handwired help includes the sensor tiles and dot, word encoding, common admission sound, temporary eighth speaking context, visual name pulse, fixed point motion, taught topic and spelling alignment, and the ink dynamics. C versus G compares matched additions to the **same** speaker and common physical design. The ordinary comparator is the original R3ZR with zero learned personal weights in the same R3SLOW implementation.

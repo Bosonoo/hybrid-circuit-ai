@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:32:17 UTC • R3MEP add the frozen examination code
+
+Two GPUs are running practice. No fitted test results yet. The serial evaluator replays a whole A bank and a swapped lesson as separate controls, restores the state before the third query, checks every predicted alternative, records 95 single-visitor CPU timings, and reports variation separately for stored effects, current decisions and the future projection. The test cases and criteria were set at registration. Confirmed the grading logic on an untrained system and reference actions on a separate deck. The two available tool groups differ by visible patterns only. No index or extra colour code supplied.
+
 ## 2026-12-16 23:29:20 UTC • R3MEP register adaptation, branch utility and joint embedding prediction
 
 Can a new verb acquire a convention from a visible change and retain it when the user switches tools? First isolate this question in a small editor with one circuit and one persistent bank. No v1.1 listener, known verb list in the learner, other answering network or action dispatcher. This is a controlled learner for an editor, not a claim about the full companion.

@@ -6,6 +6,38 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3BR • a real change and a possible one
+
+[Revised current and entry point](exchange_rails.py) · [Paired tests](exchange_test.py) · [Full scores and controls](results/R3BR/per_panel.csv) · [Decisions](results/R3BR/decisions.csv) · [Uncertainty](results/R3BR/intervals.json) · [All trials and training curves](results/R3BR/)
+
+All [R3B](#r3b--exchange-two-pictures-or-only-imagine-it) details carry over except as specified here. Use `exchange_rails.py smoke`, then `fit`, `test`, `report` and `audit` in that order with the same script and optional job division. Practice hashes match the corresponding R3B models. Test salts 627013 and 959381. The original four heads must each see a strong enough occupancy. Clip five times (minimum occupancy − .1) to [0,1]. Inhibit pairs by both factors then renormalize by the remaining unordered mass, with a floor of one millionth. Only two tokens typically refer to occupied addresses. This is strong help selecting the operands. A further threshold suppresses weak sensory writes. It scales the mean simultaneous or adjacent evidence from zero at .35 to full at .475. The five listener outputs now control permission to sense, propose a change, commit it, refresh an image and read the proposed image independently. Sigmoid multiplier 2 during practice and 4 in use. These are several changes in one revision.
+
+Each row below reports the weaker of two 128-pair panels separately for each seed. The ordinary actions use new objects, words, order, displays and longer sequences with familiar wording. The shortest depth remains within training length. Joint twins requires the correct real, possible and real answer in that order on both histories. Complete twins requires **every** graded answer including the pen, reverse naming and undo.
+
+| Model | Trades | point | reverse | pen | undo | joint_twins | complete_twins |
+|---|---|---|---|---|---|---|---|
+| C | 2 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 |
+| C | 8 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 |
+| C | 32 | 100.00 / 100.00 / 100.00 | 99.22 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 99.74 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 96.09 / 100.00 / 100.00 |
+| G | 2 | 100.00 / 100.00 / 100.00 | 99.74 / 100.00 / 100.00 | 100.00 / 100.00 / 99.87 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 99.22 / 100.00 / 99.22 |
+| G | 8 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 99.87 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 99.22 |
+| G | 32 | 100.00 / 100.00 / 100.00 | 99.74 / 100.00 / 100.00 | 100.00 / 100.00 / 99.74 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 98.44 / 100.00 / 99.22 |
+
+At 32 trades all six models passed both ordinary panels. C chose the right card and drew the right six heights every time (1,536 of each per seed). Both families always answered the imagined and real questions correctly. Transplanting only the original link bank between histories transferred 100% of changed pointing answers. C losses on blocking were >=67.18 points and on limiting transfer to half >=66.14 points. Each trained G model had the same operator, and did similarly well. The raw pair score in the practice audit is measured before normalization. The product of occupancies is a diagnostic of the old rule only.
+
+**Different wording on the operations and forecast questions**
+
+| Model | Trades | point | reverse | pen | undo | possible | joint_twins |
+|---|---|---|---|---|---|---|---|
+| C | 2 | 100.00 / 65.63 / 100.00 | 100.00 / 65.23 / 100.00 | 100.00 / 61.85 / 100.00 | 80.34 / 65.23 / 100.00 | 98.05 / 67.58 / 100.00 | 67.19 / 48.44 / 100.00 |
+| C | 8 | 100.00 / 39.32 / 100.00 | 100.00 / 36.07 / 100.00 | 100.00 / 25.00 / 100.00 | 83.07 / 37.63 / 100.00 | 98.83 / 38.28 / 100.00 | 73.44 / 15.63 / 100.00 |
+| C | 32 | 100.00 / 33.07 / 100.00 | 100.00 / 25.91 / 100.00 | 100.00 / 2.73 / 100.00 | 79.17 / 31.12 / 100.00 | 98.05 / 30.47 / 100.00 | 68.75 / 1.56 / 100.00 |
+| G | 2 | 100.00 / 100.00 / 96.35 | 100.00 / 100.00 / 95.83 | 100.00 / 100.00 / 95.18 | 100.00 / 100.00 / 94.79 | 74.22 / 100.00 / 86.33 | 74.22 / 100.00 / 85.16 |
+| G | 8 | 100.00 / 100.00 / 94.14 | 100.00 / 100.00 / 94.66 | 100.00 / 100.00 / 91.67 | 100.00 / 99.87 / 89.97 | 67.19 / 100.00 / 82.42 | 67.19 / 100.00 / 78.13 |
+| G | 32 | 100.00 / 99.74 / 79.56 | 99.87 / 99.74 / 78.13 | 100.00 / 98.96 / 69.40 | 100.00 / 98.96 / 74.22 | 69.53 / 100.00 / 77.73 | 69.53 / 99.22 / 64.06 |
+
+Only C3 and G2 passed all the new forms at all depths on both panels. On the weaker 32-trade panel C1 gave the imagined answer as fact 31.25% of the time. C2 lost nearly all the drawings. The ability to keep these states distinct is real within the task and sensitive to the language. The model saw only one hypothetical exchange at a time. No decision about a preferred plan, general drawing or unconstrained imagination was tested.
+
 ## R3B • exchange two pictures or only imagine it
 
 [Model](exchange.py) · [Practice](exchange_world.py) · [Training](exchange_train.py) · [Paired exam](exchange_test.py) · [Checks](exchange_report.py) · [Decisions](results/R3B/decisions.csv) · [Controls](results/R3B/per_panel.csv) · [Intervals](results/R3B/intervals.json)

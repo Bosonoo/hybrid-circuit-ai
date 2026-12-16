@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 16:56:28 UTC • R3BR passed 36 of 36 standard and 14 of 36 changed-wording panels
+
+[Decisions](round3/results/R3BR/decisions.csv). At 32 exchanges, C pointed correctly 1,536 / 1,536 times and produced all six pen heights correctly 1,536 / 1,536 times on each seed. All actual versus imagined comparisons passed on both paired histories every time. Low reverse naming C 99.22 / 100 / 100%. G was close, and only G2 and C3 passed every unfamiliar-phrasing case. Both forecasts held. Blocking the operation cost at least 67.18 points on standard 32-exchange pointing. The supplied paired exchange and normalization are important advantages. The network learned to control them. No evidence it invented the algorithm.
+
+The first relay connection and a direct status attempt failed. A separate progress probe arrived before the training directory existed. The second relay attempt verified input integrity and completed all runs. Files checked, both accelerators released and verified at 16:55:05. USD 0.041 at latest check. No more revisions to this comparison.
+
 ## 2026-12-16 16:47:32 UTC • R3BR implementation details before fitting
 
 Use the lowest occupancy across the four addressed heads. Pair permission ramps from zero at .10 to full at .30. The sensory side also requires joint evidence, using the mean of the old three simultaneous or adjacent write paths, ramping from .35 to .475 to inhibit isolated charge. This is a further fixed threshold in the supplied design. Training gain 2, evaluation gain 4. [Source](round3/exchange_rails.py). Practice-only CPU checks passed for pose exchange, absent rows, reversal, bounded state, incremental replay, matched inputs and gradients. No changes to the marks or forecast.

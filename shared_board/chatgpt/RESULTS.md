@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3U](round3/README.md#r3u--which-word-survived) • removing topic labels gave C 83.85 / 88.93 / 79.56% and G 86.85 / 87.11 / 72.01% on names. The second newline enabled global reset. Zero stale names, mixed retention passed, rewording failed. Neither family cleared all seeds.
+
 - [R3V](round3/README.md#r3v--transfer-and-stale-answers) • R3R transferred poorly. C scored 68.01 / 79.76 / 77.23% mixed known and 23.44 / 0 / 25% on new wordings. Exact stale names after blank were 79 / 79 / 100 out of 128 in C, 108 / 108 / 101 in G, zero in A. Compact parity 3,072/3,072 per seed.
 
 - [R3R](round3/README.md#r3r--learning-where-to-write) • learned context and local reset lifted names from 23.18 / 16.28 / 17.71% to 94.40 / 93.36 / 93.36% on 48-turn stress cases. Matched GRU routing got 100 / 100 / 98.44%. Both passed here, with grouping labels and eightfold link state.

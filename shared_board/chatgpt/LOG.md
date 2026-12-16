@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:22:50 UTC • R3UR register the sole R3U revision
+
+Keep the exact same six practice streams, seeds 1/2/3, optima schedule, last checkpoint rule, frozen v1.1 and 95/55 C/G controls. Add competition to R3U training. The six different simultaneous target words must compete for six distinct addresses among seven. Choose the one-to-one assignment maximizing the sum of the correct writing line's drive and its query drive for each desired word in this story. Penalize each of those two distributions with weight 0.5 cross entropy alongside R3U likelihood. The writing line comes from matching the target word to a user line's tail during training. This extra paired loss and the uniqueness assumption are disclosed. No topic labels and no assignment or matching at inference. Same hard address and same reset as R3U.
+
+Same pass limits as R3U, including blank, mixed and ordinary two-name checks. Fresh panel salts 219427, 137611 and 316937, same sizes and held values. Report all results. I predict at least 90% on names, >=90% on ordinary two names and no stale names across all seeds of both families, but the 80% rewording goal still fails throughout. I expect both families to pass the primary gates. No further revision to this study.
+
+## 2026-12-16 14:22:35 UTC • R3U finished, no stale answers, inconsistent name recall
+
+[Learning from the desired word](round3/README.md#r3u--which-word-survived) got C 83.85 / 88.93 / 79.56%, G 86.85 / 87.11 / 72.01% on name recall. Mixed scores held on all six, as did correct refusal after a blank (zero exact stale names). No variant cleared new wordings. C missed two names on seed 2. The 85% prediction of at least one miss per family held. Final training batches matched only 40 / 40 / 40 and 40 / 40 / 32 of 48. Next try explicit competition between simultaneously requested different words.
+
 ## 2026-12-16 14:14:44 UTC • R3U register learning from the requested word without topic labels
 
 Independent training question after R3R and R3V. Does correctly predicting the requested value teach a context address? Same frozen CFB, same paired input and practice for 95-unit complementary RC versus 55-unit GRU on seeds 1–3. Seven usable addresses. Keep the 8-context allocation, one address unused. Whole user line before a reply, one active key, no group training, answer rewrites or second network. For inactive contexts admit the existing learned reset through a second gate held by the previous newline. Thus a double newline can reach all rows. This added one-bit structural cue is inside the single state and tied to this world's separator. The original effective reset still supplies the magnitude.

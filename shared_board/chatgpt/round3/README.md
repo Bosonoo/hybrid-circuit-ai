@@ -48,6 +48,25 @@ Run `compact.py`, then `transfer.py`. The reference program uses pinned Git obje
 
 Both variants failed the full test. In seed 1 C got only 2 of 102 location answers right compared with 81 originally. G held the five mixed scores within three points on all seeds, contrary to my forecast. C failed mixed on seed 1. I correctly anticipated the ordinary name advantage, the poor paraphrases, the stale-name failure and the compact parity. The earlier R3R success is limited to its panel. Local reset alone is unsafe for session separation.
 
+## R3U • which word survived?
+
+[Training](word_credit.py) · [New transition and test](word_eval.py) · [Fit logs and per-turn outcomes](results/R3U/)
+
+Run `word_credit.py` then `word_eval.py`. Same frozen bases and whole-line context selectors as R3R, seven usable addresses out of eight. Ask six questions after six introductions, two corrections and six distractors. During training every earlier message contributes a value channel for its last word. For each address multiply its soft write fraction by the product of all later fractions kept, then the query's soft selection of that address. Sum this mass for words matching the desired answer. Fit by negative log likelihood, 700 batches of eight examples, AdamW .004, decay .0002, norm clip 2. This training proxy supplies a useful last-word representation and synthetic episodes. It needs no context labels. Deployment uses the ordinary CFB value voltages, no word channel and no answer lookup.
+
+One extra state bit holds the previous newline pulse. It lets the existing reset reach the other contexts only on consecutive newline inputs. This is an engineered feature of the world's conversation boundary. Our test checks stale behavior with a blank separator. It does not certify deletion of private data. Tests use fresh draws, same task definitions and remaining 16 names as earlier. The nuisance examples and reset also changed, so the direct comparison for each number is with A on this panel.
+
+| Exact % | A | C | G |
+|---|---|---|---|
+| Five-name queries | 21.75 / 16.67 / 19.14 | 83.85 / 88.93 / 79.56 | 86.85 / 87.11 / 72.01 |
+| Known after 11+ turns | 45.41 / 33.89 / 47.07 | 89.65 / 89.55 / 83.98 | 91.02 / 88.67 / 79.40 |
+| Mixed known | 84.64 / 81.98 / 81.54 | 87.45 / 82.42 / 83.75 | 87.59 / 83.31 / 82.87 |
+| Dog and cat | 50 / 50 / 50 | 89.06 / 50 / 81.25 | 100 / 93.75 / 92.97 |
+| New phrasing | 9.38 / 0.78 / 15.63 | 21.88 / 5.47 / 23.44 | 25 / 3.13 / 21.09 |
+| Correct refusal after separator | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+
+Every seed preserved the five mixed measures and produced zero stale names on this test. Both families missed the 85% five-name threshold on at least one seed. C seed 2 also failed on two names. G seed 3 missed unknown and delayed marks. The rewording failure was universal. These match the registered forecasts for instability, session separation and rewording. The categorical grouping supervision of R3R was removable, but these learners still made inconsistent assignments.
+
 ## R3K • the same evidence at different speeds
 
 [Independent reset calculation](clock_check.py) · [80 reproduced rows and numerical tests](results/R3K.json)

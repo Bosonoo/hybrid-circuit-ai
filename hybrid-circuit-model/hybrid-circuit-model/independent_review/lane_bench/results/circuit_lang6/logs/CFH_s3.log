@@ -1,0 +1,14 @@
+circuit_lang3 CFH s3: 1,004,267 trained numbers, size 143; 6,000 updates of 64 readers x 256 characters, lr 0.00032
+06:08:23 CFH s3 update   500/6000  practice 0.2192 bits  told-questions 45.64%  0.458 s/update
+06:12:10 CFH s3 update  1000/6000  practice 0.1859 bits  told-questions 59.01%  0.456 s/update
+06:15:56 CFH s3 update  1500/6000  practice 0.1765 bits  told-questions 68.6%  0.455 s/update
+06:19:42 CFH s3 update  2000/6000  practice 0.1709 bits  told-questions 69.19%  0.454 s/update
+06:23:29 CFH s3 update  2500/6000  practice 0.1664 bits  told-questions 72.67%  0.454 s/update
+06:27:15 CFH s3 update  3000/6000  practice 0.1634 bits  told-questions 75.29%  0.454 s/update
+06:31:02 CFH s3 update  3500/6000  practice 0.1605 bits  told-questions 77.03%  0.454 s/update
+06:34:48 CFH s3 update  4000/6000  practice 0.1586 bits  told-questions 77.03%  0.454 s/update
+06:38:35 CFH s3 update  4500/6000  practice 0.1557 bits  told-questions 78.78%  0.454 s/update
+06:42:21 CFH s3 update  5000/6000  practice 0.1552 bits  told-questions 76.45%  0.453 s/update
+06:46:08 CFH s3 update  5500/6000  practice 0.1534 bits  told-questions 77.62%  0.453 s/update
+06:49:34 CFH s3 update  6000/6000  practice 0.1536 bits  told-questions 78.78%  0.450 s/update
+[CFH_s3] from rest: told 77.42% (11 turns or more 57.22%) long 64.27% bits 0.1533; carried on: told 77.4%; links wiped at line ends: told 0.0%; bank cut: told 0.0%

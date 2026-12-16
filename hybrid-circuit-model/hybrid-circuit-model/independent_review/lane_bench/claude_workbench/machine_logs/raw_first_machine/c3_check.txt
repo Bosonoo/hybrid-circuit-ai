@@ -1,0 +1,11 @@
+=== 2026-12-14 08:41:10 UTC the way front end, then the selftest
+09:10:21 way front end s1 (1743 s): {"guide_ticks": 1851, "guide_yes_pct": 99.95, "guide_no_pct": 98.82, "way_ticks": 863, "way_cos_median": 0.994, "way_cos_p10": 0.878, "left_err_median_px": 0.0, "left_err_p95_px": 0.866, "unfinished_said_pct": 96.98, "finished_said_pct": 100.0, "unfinished_far_said_pct": 99.88, "stage_yes_pct": 100.0, "stage_no_pct": 100.0, "press_ticks": 313, "press_yes_pct": 100.0, "press_no_pct": 99.87, "press_err_median_px": 0.423, "press_err_p95_px": 0.779}
+ok   1a. a fresh start square, on fresh streams: {"guide_ticks": 1851, "guide_yes_pct": 99.95, "guide_no_pct": 98.82, "way_ticks": 863, "way_cos_median": 0.994, "way_cos_p10": 0.878, "left_err_median_px": 0.0, "left_err_p95_px": 0.866, "unfinished_said_pct": 96.98, "finished_said_pct": 100.0, "unfinished_far_said_pct": 99.88, "stage_yes_pct": 100.0, "stage_no_pct": 100.0, "press_ticks": 313, "press_yes_pct": 100.0, "press_no_pct": 99.87, "press_err_median_px": 0.423, "press_err_p95_px": 0.779}
+ok   1b. the way front end on fresh streams: 
+ok   2. the lanes stay in 0-1: range 0.00-1.00; press point shown on 12.0% of ticks, path on 11.9%, end shown on 1.7%; teacher: move 18.0%, pen 11.9%
+     3. a hand-written controller on the pixel lanes (100 streams of V10's bench, 64 s): {"strokes": 430, "coverage_median": 0.9543, "accuracy_median_px": 0.3658, "stray_median": 0.0, "started_pct": 95.58, "finished_pct": 63.02, "start_and_finish_pct": 63.02, "ms_median": 1020.0, "jerk_median": 45705.3561, "quiet_pen_pct": 100.0, "quiet_move_pct": 100.0, "stretches": 521} marks {"D0": true, "D1": true, "D2": true, "D3": false, "every_shape": false} coverage by shape {"line": 1.0, "arc": 1.0, "ring": 1.0, "corner": 0.987, "square": 0.9017, "triangle": 0.7049, "zigzag": 0.6387}
+     4. G: 9.4 s an update with the teacher driving
+     4. L0: 9.3 s an update with the teacher driving
+     4. LB: 10.0 s an update with the teacher driving
+SELFTEST PASSED
+=== 2026-12-14 09:12:34 UTC rc=0

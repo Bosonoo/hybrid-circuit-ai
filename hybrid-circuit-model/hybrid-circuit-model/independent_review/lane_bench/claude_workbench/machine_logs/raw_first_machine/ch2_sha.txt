@@ -1,0 +1,20 @@
+15484040117841e277916bffd48f563aa87e901b475a698d445481cf6561b27c  digest.txt
+f6ab58c83f68f2cbe2b1ca5239c4bbfc00f0afa1026c8d5939106a8b8adc54f5  G_s1.json
+cd887ada7dd994ef7719e33b41d766eb553cf986e1bcb1a78143f83fe0f7fcfe  G_s2.json
+68267fad3eb0c0bb01fe1e366811aa8dd2cbf3f7766731780ed4deb887c548c0  G_s3.json
+fa85587e0bd3b0871aff8ae10696858d39e55bfc7a3e612d7590abbd2be77ff5  L0_s1.json
+9b3dd3c7300e6eff0346c259647c1d92e82c753381efbcae2cf2a273617f5149  L0_s2.json
+b68d8d34660fe962e8a7d5a0cd11c367c91182404de6fc4e4122b64f380126ca  L0_s3.json
+0a622f673a8da3c73e128cd8779fdb6464fcd52b1517ba5a636c83a01afa80e8  LB_s1.json
+cf1d8eea9e928d11c73654ad7984735ec583205d979dd34cdf1ac33ebd87006d  LB_s2.json
+d3164bd692062c72be4b611739ee6ed7412ba7bfa2f0e620121d37b5cc2e3157  LB_s3.json
+3642 digest.txt
+G_s1.json 602.4 16.8 {'update': 1500, 'move_loss': 0.0241, 'vel_loss': 0.003, 'pen_loss': 0.0095, 'move_right_pct': 98.96, 'pen_right_pct': 99.68}
+G_s2.json 612.3 16.3 {'update': 1500, 'move_loss': 0.0239, 'vel_loss': 0.0029, 'pen_loss': 0.0093, 'move_right_pct': 98.99, 'pen_right_pct': 99.69}
+G_s3.json 585.5 16.9 {'update': 1500, 'move_loss': 0.0238, 'vel_loss': 0.003, 'pen_loss': 0.0093, 'move_right_pct': 99.0, 'pen_right_pct': 99.71}
+L0_s1.json 1412.7 36.1 {'update': 1500, 'move_loss': 0.0366, 'vel_loss': 0.0059, 'pen_loss': 0.0238, 'move_right_pct': 98.34, 'pen_right_pct': 98.77}
+L0_s2.json 1479.3 36.1 {'update': 1500, 'move_loss': 0.0271, 'vel_loss': 0.0056, 'pen_loss': 0.011, 'move_right_pct': 98.77, 'pen_right_pct': 99.56}
+L0_s3.json 1507.9 34.5 {'update': 1500, 'move_loss': 0.0296, 'vel_loss': 0.005, 'pen_loss': 0.0136, 'move_right_pct': 98.6, 'pen_right_pct': 99.41}
+LB_s1.json 1644.5 31.2 {'update': 1500, 'move_loss': 0.0187, 'vel_loss': 0.0018, 'pen_loss': 0.0043, 'move_right_pct': 99.14, 'pen_right_pct': 99.83}
+LB_s2.json 1632.1 29.4 {'update': 1500, 'move_loss': 0.018, 'vel_loss': 0.0018, 'pen_loss': 0.0047, 'move_right_pct': 99.15, 'pen_right_pct': 99.81}
+LB_s3.json 1567.6 32.1 {'update': 1500, 'move_loss': 0.0181, 'vel_loss': 0.0017, 'pen_loss': 0.0051, 'move_right_pct': 99.14, 'pen_right_pct': 99.8}

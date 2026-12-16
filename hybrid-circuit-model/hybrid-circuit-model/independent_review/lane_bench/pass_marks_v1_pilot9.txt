@@ -280,3 +280,17 @@ Packed for the stop, and for bringing the raw files to GitHub if he agrees to th
 /workspace/hca_raw_first_machine.tar.gz on the machine, 13,449,300 bytes, sha256
 f015e3c67bdace583acf998ff6c4d1b3098106821b594c0843b2f2264df4d22d, 6,974 files: the results folders of the machine's
 four copies of the code and the logs and texts at the top of its work folder. No network file is in it.
+
+NOTE 4 (12:32 am Sydney time on 17 December, 13:32 UTC on 16 December): THE OWNER SAID YES: THE RAW FILES ARE OFF THE
+MACHINE, AND IT IS STOPPED
+At 13:19 UTC on 16 December the owner answered yes: download the archive of raw result files through his browser, then
+stop the machine, which closes his chat program on it. The archive's sha256 was read again on the machine at 13:23:27
+UTC (unchanged) and it went to his Downloads folder at 13:22 UTC: 13,449,300 bytes, sha256
+f015e3c67bdace583acf998ff6c4d1b3098106821b594c0843b2f2264df4d22d there and in my workspace, NOTE 3's.
+What it held that was not yet in the repository is here now: the per-seed result files and practice logs of this pilot
+and of the others that ran on this machine, under results/, and the logs from the top of its work folder in
+claude_workbench/machine_logs/raw_first_machine/. claude_workbench/raw_files_manifest_16_dec.txt lists each file.
+The machine was stopped on its provider's page between 13:24 and 13:25 UTC, not destroyed; the page then showed it as
+inactive. Its bill by the billing page just after: USD 7.08 (ceiling USD 25). Its disk is billed at USD 0.11 a day
+while it is stopped. Only on its disk now: the networks of the pilots that ran on it (pilots 8 and 9's sha256 are in
+NOTE 2's record). Destroying it would lose them; that is the owner's to say.

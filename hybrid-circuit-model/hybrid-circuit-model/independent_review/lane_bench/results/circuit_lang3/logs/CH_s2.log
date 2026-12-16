@@ -1,0 +1,14 @@
+circuit_lang3 CH s2: 1,001,299 trained numbers, size 161; 6,000 updates of 64 readers x 256 characters, lr 0.125
+02:07:06 CH s2 update   500/6000  practice 0.2576 bits  told-questions 12.79%  0.777 s/update
+02:13:34 CH s2 update  1000/6000  practice 0.2191 bits  told-questions 21.51%  0.777 s/update
+02:20:02 CH s2 update  1500/6000  practice 0.2015 bits  told-questions 33.14%  0.776 s/update
+02:26:29 CH s2 update  2000/6000  practice 0.1950 bits  told-questions 35.47%  0.776 s/update
+02:32:57 CH s2 update  2500/6000  practice 0.1866 bits  told-questions 37.21%  0.776 s/update
+02:39:26 CH s2 update  3000/6000  practice 0.1808 bits  told-questions 43.9%  0.776 s/update
+02:45:54 CH s2 update  3500/6000  practice 0.1757 bits  told-questions 48.84%  0.776 s/update
+02:52:22 CH s2 update  4000/6000  practice 0.1697 bits  told-questions 55.23%  0.776 s/update
+02:58:51 CH s2 update  4500/6000  practice 0.1670 bits  told-questions 57.85%  0.776 s/update
+03:05:20 CH s2 update  5000/6000  practice 0.1650 bits  told-questions 55.23%  0.776 s/update
+03:11:34 CH s2 update  5500/6000  practice 0.1624 bits  told-questions 58.72%  0.774 s/update
+03:17:29 CH s2 update  6000/6000  practice 0.1619 bits  told-questions 62.79%  0.769 s/update
+[CH_s2] from rest: told 58.77% long 44.81% bits 0.1625; carried on: told 58.77% long 44.75% bits 0.1627

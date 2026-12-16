@@ -1,0 +1,65 @@
+w2 1 named tiny line going right -> other steps 662
+w2 1 from  tiny line going right -> a tiny left corner going right
+w2 1 from  tiny left corner going up -> a small line going up
+w2 1 from  tiny right corner going left -> a tiny left corner going left
+w2 1 named small right corner going right -> a big line going right
+w2 1 from  small right corner going right -> a big line going right
+w2 1 from  small left hook going up -> a big left hook going up
+w2 1 from  small right hook going left -> a small left hook going left
+w2 1 from  medium left square going up -> a small left square going up
+w2 1 named medium right square going left -> a medium left square going left
+w2 1 from  medium right square going left -> a medium left square going left
+w2 1 named medium zigzag going down -> a medium left hook going down
+w2 1 from  medium zigzag going down -> a big left hook going down
+w2 1 named big line going left -> a medium left corner going left
+w2 1 from  big line going left -> a medium line going left
+w2 1 from  big left corner going down -> a big line going down
+w2 1 named big right square going right -> a big right hook going right
+w2 1 from  big right square going right -> a big right hook going right
+w2 1 named big zigzag going up -> a big left hook going up
+w2 1 from  big zigzag going up -> a big zigzag going left
+w2 1 from  small left corner going up -> a big line going up
+w2 1 from  small right corner going left -> a small left corner going left
+w2 1 from  medium left hook going up -> a medium zigzag going up
+w2 1 from  medium right hook going left -> a medium right corner going left
+w2 1 from  big left square going up -> a small left square going up
+w2 1 from  tiny zigzag going up -> a big right hook going up
+w2 2 from  tiny line going right -> a big line going right
+w2 2 from  tiny left corner going up -> a tiny zigzag going up
+w2 2 from  tiny right corner going left -> a big right corner going left
+w2 2 from  tiny left hook going down -> a tiny left corner going down
+w2 2 from  small right corner going right -> a small right hook going right
+w2 2 from  small left hook going up -> a small left square going up
+w2 2 named small right hook going left -> a small right corner going left
+w2 2 from  small right hook going left -> a big right corner going left
+w2 2 named small left square going down -> a small left hook going down
+w2 2 from  small left square going down -> a small left hook going down
+w2 2 from  medium right hook going right -> a big right hook going right
+w2 2 named medium left square going up -> a medium left hook going up
+w2 2 from  medium left square going up -> a medium right square going up
+w2 2 from  medium right square going left -> a medium left square going left
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+AttributeError: 'list' object has no attribute 'get'
+w1 1 named small left corner going down -> a small right corner going down
+w1 1 from  small left corner going down -> a small right corner going down
+w1 1 named small left hook going right -> a small left square going right
+w1 1 from  small left hook going right -> a small left hook going down
+w1 1 named small left square going up -> a small left hook going up
+w1 1 from  small left square going up -> a small left square going left
+w1 1 named small zigzag going left -> a small left square going left
+w1 1 from  small zigzag going left -> a small left hook going left
+w1 1 named big line going up -> a big left corner going up
+w1 1 from  big line going up -> a big left corner going up
+w1 1 named big right corner going left -> a big right hook going left
+w1 1 from  big right corner going left -> a big right hook going left
+w1 1 named big right hook going down -> a big right corner going down
+w1 1 from  big right hook going down -> a big right corner going down
+w1 1 named big right square going right -> a big right hook going right
+w1 1 from  big right square going right -> a big right square going down
+w1 2 named small left corner going down -> a big line going down
+w1 2 named small left hook going right -> a small left corner going right
+w1 2 from  small left hook going right -> a small left corner going right
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+AttributeError: 'list' object has no attribute 'get'

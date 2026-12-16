@@ -1,0 +1,17 @@
+  ok   1. each arm's logits and end state are those of the same network worked one small step at a time, the clump asked once a beat with the voltages at the beat's start: largest difference in a logit 2.4e-06
+  ok   2. nothing later in the text reaches an earlier reply: changing the text from character 26 on leaves the first 25 logits as they were and moves later ones: largest change before 0.0e+00
+  ok   3. a clump keeps nothing: the state carried on is the cascade's six sets of cell voltages and nothing else, and the text read in two parts with only that state handed on gives what it gives read whole: largest difference in a logit 1.4e-06
+  ok   4. each arm trains a million numbers to within half of one per cent, and the count is every number the network holds less the links the masks leave out and the lanes' unused falling gates (true of CL3's cascade too): CA: 155 cells a layer, 999,199 numbers, 40,620 the clump's own, 18 slots; CT: 155 cells a layer, 1,000,715 numbers, 42,136 the clump's own, 18 slots; CM: 151 cells a layer, 995,651 numbers, 75,488 the clump's own, 18 slots
+  ok   5. CA: a head's output lies between the voltages it is tied to, its links' shares sum to one, and a head whose query matches one slot's key reads out that slot's cells (slots showing the same key are averaged): shares off one by 1.2e-07; read-out off by 0.0e+00; 4 slots
+  ok   6. practice reaches every number of a clump and of its gates, and the two rates go to the right numbers: the circuit's to the circuit's, the clump's to the clump's own
+  ok   7. CA's start-up leaves each head's matches spread by one on the calibration text: spreads [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]; sharpness [22.5, 21.5, 23.9, 23.7, 22.0, 23.4]
+  ok   8. any other arm asked of this script is circuit_lang3's own, number for number
+  ok   9. CL3's pilot chose 0.125 for the cascade, the rate the pass marks name for the circuit's numbers: rates.json says 0.125
+/workspace/hybrid-circuit-ai/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_lang5.py:744: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  f"loss {float(loss):.3f}", flush=True)
+       CA on the card: 0.204 s an update, 2.70 GB at most, loss 3.204
+       CT on the card: 0.288 s an update, 4.49 GB at most, loss 3.206
+       CM on the card: 0.195 s an update, 2.61 GB at most, loss 3.204
+       the card holds 15.48 GB: 2 runs at a time at most
+selftest passed

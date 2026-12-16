@@ -1,0 +1,383 @@
+{
+ "arm": "TH",
+ "seed": 2,
+ "lr": 0.125,
+ "updates": 6000,
+ "numbers": 998749,
+ "size": 368,
+ "log": [
+  {
+   "update": 100,
+   "bits": 2.8555
+  },
+  {
+   "update": 200,
+   "bits": 1.7634
+  },
+  {
+   "update": 300,
+   "bits": 1.6062
+  },
+  {
+   "update": 400,
+   "bits": 1.2943
+  },
+  {
+   "update": 500,
+   "bits": 1.1852,
+   "told": 0.0,
+   "test_bits": 1.9031
+  },
+  {
+   "update": 600,
+   "bits": 1.1011
+  },
+  {
+   "update": 700,
+   "bits": 0.9777
+  },
+  {
+   "update": 800,
+   "bits": 0.85
+  },
+  {
+   "update": 900,
+   "bits": 0.7856
+  },
+  {
+   "update": 1000,
+   "bits": 0.7882,
+   "told": 0.0,
+   "test_bits": 2.0727
+  },
+  {
+   "update": 1100,
+   "bits": 0.763
+  },
+  {
+   "update": 1200,
+   "bits": 0.7901
+  },
+  {
+   "update": 1300,
+   "bits": 0.7353
+  },
+  {
+   "update": 1400,
+   "bits": 0.7096
+  },
+  {
+   "update": 1500,
+   "bits": 0.6676,
+   "told": 0.0,
+   "test_bits": 2.807
+  },
+  {
+   "update": 1600,
+   "bits": 0.6959
+  },
+  {
+   "update": 1700,
+   "bits": 0.7048
+  },
+  {
+   "update": 1800,
+   "bits": 0.6674
+  },
+  {
+   "update": 1900,
+   "bits": 0.6115
+  },
+  {
+   "update": 2000,
+   "bits": 0.583,
+   "told": 0.0,
+   "test_bits": 3.3839
+  },
+  {
+   "update": 2100,
+   "bits": 0.5785
+  },
+  {
+   "update": 2200,
+   "bits": 0.5397
+  },
+  {
+   "update": 2300,
+   "bits": 0.561
+  },
+  {
+   "update": 2400,
+   "bits": 0.5335
+  },
+  {
+   "update": 2500,
+   "bits": 0.4984,
+   "told": 0.0,
+   "test_bits": 3.7433
+  },
+  {
+   "update": 2600,
+   "bits": 0.515
+  },
+  {
+   "update": 2700,
+   "bits": 0.5611
+  },
+  {
+   "update": 2800,
+   "bits": 0.5193
+  },
+  {
+   "update": 2900,
+   "bits": 0.4854
+  },
+  {
+   "update": 3000,
+   "bits": 0.4707,
+   "told": 0.0,
+   "test_bits": 4.1151
+  },
+  {
+   "update": 3100,
+   "bits": 0.5152
+  },
+  {
+   "update": 3200,
+   "bits": 0.4962
+  },
+  {
+   "update": 3300,
+   "bits": 0.5076
+  },
+  {
+   "update": 3400,
+   "bits": 0.5073
+  },
+  {
+   "update": 3500,
+   "bits": 0.4954,
+   "told": 0.0,
+   "test_bits": 4.2899
+  },
+  {
+   "update": 3600,
+   "bits": 0.4736
+  },
+  {
+   "update": 3700,
+   "bits": 0.4519
+  },
+  {
+   "update": 3800,
+   "bits": 0.4484
+  },
+  {
+   "update": 3900,
+   "bits": 0.4404
+  },
+  {
+   "update": 4000,
+   "bits": 0.4726,
+   "told": 0.0,
+   "test_bits": 4.3407
+  },
+  {
+   "update": 4100,
+   "bits": 0.4719
+  },
+  {
+   "update": 4200,
+   "bits": 0.4372
+  },
+  {
+   "update": 4300,
+   "bits": 0.4224
+  },
+  {
+   "update": 4400,
+   "bits": 0.4239
+  },
+  {
+   "update": 4500,
+   "bits": 0.4242,
+   "told": 0.0,
+   "test_bits": 4.6673
+  },
+  {
+   "update": 4600,
+   "bits": 0.5007
+  },
+  {
+   "update": 4700,
+   "bits": 0.4448
+  },
+  {
+   "update": 4800,
+   "bits": 0.433
+  },
+  {
+   "update": 4900,
+   "bits": 0.4497
+  },
+  {
+   "update": 5000,
+   "bits": 0.4214,
+   "told": 0.0,
+   "test_bits": 4.7966
+  },
+  {
+   "update": 5100,
+   "bits": 0.4121
+  },
+  {
+   "update": 5200,
+   "bits": 0.4066
+  },
+  {
+   "update": 5300,
+   "bits": 0.4158
+  },
+  {
+   "update": 5400,
+   "bits": 0.4007
+  },
+  {
+   "update": 5500,
+   "bits": 0.4806,
+   "told": 0.0,
+   "test_bits": 5.1128
+  },
+  {
+   "update": 5600,
+   "bits": 0.4397
+  },
+  {
+   "update": 5700,
+   "bits": 0.4142
+  },
+  {
+   "update": 5800,
+   "bits": 0.4028
+  },
+  {
+   "update": 5900,
+   "bits": 0.3998
+  },
+  {
+   "update": 6000,
+   "bits": 0.3935,
+   "told": 0.0,
+   "test_bits": 5.0907
+  }
+ ],
+ "seconds": 2670.3,
+ "device": "NVIDIA GeForce RTX 5060 Ti",
+ "fresh": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 0.0,
+  "n_untold": 3252,
+  "tell": 0.0,
+  "change": 0.0,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 5.012
+ },
+ "long": {
+  "told": 0.0,
+  "n_told": 13340,
+  "untold": 0.0,
+  "n_untold": 1880,
+  "tell": 0.0,
+  "change": 0.0,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 4.9969
+ },
+ "fresh_cut": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 0.0,
+  "n_untold": 3252,
+  "tell": 0.0,
+  "change": 0.0,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 10.5683
+ },
+ "sample": [
+  "Yooe coe io teis care coome io teest oceest ice toe io teeis coes coe io teeis c",
+  "Yooe eice coooo.",
+  "Yooe eice coooo.",
+  "Yooe eice coooo.",
+  "Yooe cooooe io teeis carstee is care io teescteex are io are io teeis aat is car",
+  "Yoooe oore oer ic teacee io are facare fanceepse bacset is care eiscare ie cet i",
+  "Yooe eice are io are fana coer is care is care io teeis aat is care io are fana ",
+  "Yooe coes coe io are io are io are igee tecteex cooooe io are facare fanceepse b",
+  "Yooe foobe coare fare io teest oceest ice toe ie eis care io are facare nie enie",
+  "Yooe care io are facare nie enies carstee io teis care fana coer is care eige co",
+  "Yoooe oore oore io are facare nie enies carst is carstee iony is care io are fac",
+  "Yooe eice coooo.",
+  "Yooe siteesttee io teis care io are facare nie enies carstee io teis care io are",
+  "Yooe sttee coobe coer is care eiscoeistee io teis care io are facare nie enies c",
+  "Yooe eice apeest is care io teest oceest ice toe ie eis care io are facare nie e"
+ ]
+}

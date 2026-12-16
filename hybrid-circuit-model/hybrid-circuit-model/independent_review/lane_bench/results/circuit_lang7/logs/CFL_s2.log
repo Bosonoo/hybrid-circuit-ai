@@ -1,0 +1,14 @@
+circuit_lang3 CFL s2: 1,000,171 trained numbers, size 151; 6,000 updates of 64 readers x 256 characters, lr 0.00032
+10:15:19 CFL s2 update   500/6000  practice 0.2043 bits  told-questions 50.29%  0.939 s/update
+10:23:10 CFL s2 update  1000/6000  practice 0.1796 bits  told-questions 70.93%  0.941 s/update
+10:31:06 CFL s2 update  1500/6000  practice 0.1719 bits  told-questions 69.77%  0.945 s/update
+10:38:56 CFL s2 update  2000/6000  practice 0.1690 bits  told-questions 70.35%  0.943 s/update
+10:46:52 CFL s2 update  2500/6000  practice 0.1651 bits  told-questions 75.0%  0.945 s/update
+10:54:41 CFL s2 update  3000/6000  practice 0.1627 bits  told-questions 72.97%  0.944 s/update
+11:02:36 CFL s2 update  3500/6000  practice 0.1604 bits  told-questions 74.42%  0.945 s/update
+11:10:30 CFL s2 update  4000/6000  practice 0.1573 bits  told-questions 77.91%  0.945 s/update
+11:18:25 CFL s2 update  4500/6000  practice 0.1563 bits  told-questions 78.78%  0.946 s/update
+11:26:15 CFL s2 update  5000/6000  practice 0.1550 bits  told-questions 75.58%  0.945 s/update
+11:34:06 CFL s2 update  5500/6000  practice 0.1531 bits  told-questions 78.78%  0.945 s/update
+11:41:57 CFL s2 update  6000/6000  practice 0.1533 bits  told-questions 80.52%  0.945 s/update
+[CFL_s2] from rest: told 78.31% (cups, count, light: 72.71%) not-told 79.74% long 64.79% bits 0.1533; carried on: told 78.31%; loop cut: cups, count, light 64.53%

@@ -1,0 +1,95 @@
+14:33:26 36 runs to do, 24 at a time
+14:54:41 ended rc=0 ('TOGGLE', 'LF', 3); 12 waiting, 23 running
+14:54:41 ended rc=0 ('COUNT3', 'LF', 3); 12 waiting, 22 running
+14:54:51 ended rc=0 ('LATEST', 'LF', 2); 10 waiting, 23 running
+14:55:06 ended rc=0 ('SHELL', 'LF', 2); 9 waiting, 23 running
+14:55:11 ended rc=0 ('TOGGLE', 'L', 3); 8 waiting, 23 running
+14:55:16 ended rc=0 ('COUNT3', 'LF', 1); 7 waiting, 23 running
+14:55:16 ended rc=0 ('COUNT3', 'LF', 2); 7 waiting, 22 running
+14:55:21 ended rc=0 ('TOGGLE', 'LF', 2); 5 waiting, 23 running
+14:55:21 ended rc=0 ('SHELL', 'LF', 1); 5 waiting, 22 running
+14:55:21 ended rc=0 ('TOGGLE', 'L', 1); 5 waiting, 21 running
+14:55:26 ended rc=0 ('TOGGLE', 'L', 2); 2 waiting, 23 running
+14:55:31 ended rc=0 ('LATEST', 'L', 2); 1 waiting, 23 running
+14:55:36 ended rc=0 ('SHELL', 'L', 2); 0 waiting, 23 running
+14:55:41 ended rc=0 ('LATEST', 'LF', 3); 0 waiting, 22 running
+14:55:41 ended rc=0 ('SHELL', 'LF', 3); 0 waiting, 21 running
+14:55:46 ended rc=0 ('LATEST', 'G', 2); 0 waiting, 20 running
+14:55:51 ended rc=0 ('COUNT3', 'L', 2); 0 waiting, 19 running
+14:55:51 ended rc=0 ('LATEST', 'G', 1); 0 waiting, 18 running
+14:55:56 ended rc=0 ('SHELL', 'L', 3); 0 waiting, 17 running
+14:55:56 ended rc=0 ('LATEST', 'G', 3); 0 waiting, 16 running
+14:56:06 ended rc=0 ('LATEST', 'LF', 1); 0 waiting, 15 running
+14:56:06 ended rc=0 ('SHELL', 'L', 1); 0 waiting, 14 running
+14:56:11 ended rc=0 ('LATEST', 'L', 1); 0 waiting, 13 running
+14:56:16 ended rc=0 ('LATEST', 'L', 3); 0 waiting, 12 running
+14:56:16 ended rc=0 ('TOGGLE', 'G', 1); 0 waiting, 11 running
+14:56:21 ended rc=0 ('COUNT3', 'L', 3); 0 waiting, 10 running
+14:56:21 ended rc=0 ('TOGGLE', 'G', 2); 0 waiting, 9 running
+14:56:26 ended rc=0 ('TOGGLE', 'LF', 1); 0 waiting, 8 running
+14:56:26 ended rc=0 ('TOGGLE', 'G', 3); 0 waiting, 7 running
+14:56:26 ended rc=0 ('COUNT3', 'G', 1); 0 waiting, 6 running
+14:56:26 ended rc=0 ('COUNT3', 'G', 2); 0 waiting, 5 running
+14:56:26 ended rc=0 ('SHELL', 'G', 1); 0 waiting, 4 running
+14:56:31 ended rc=0 ('COUNT3', 'L', 1); 0 waiting, 3 running
+14:56:31 ended rc=0 ('COUNT3', 'G', 3); 0 waiting, 2 running
+14:56:36 ended rc=0 ('SHELL', 'G', 2); 0 waiting, 1 running
+14:56:36 ended rc=0 ('SHELL', 'G', 3); 0 waiting, 0 running
+14:56:36 all ended; 0 with a non-zero return code
+CS1 (circuit_state.py; pass_marks_cs1_circuit_state.txt): can the circuit keep real state by itself?
+Per cent of beats with the right state, by band of beats, on 200 fresh streams of 256 beats (bench seed 7).
+Practice: 2000 updates of 64 streams of 32 beats. 'cut': LF tested with its loop cut, beats 129-256. Loss: last 100 updates.
+
+task    arm seed updates trainable   1-32  33-64 65-128 129-256     cut    loss s/update
+LATEST  G      1    2000    89,549 100.00 100.00 100.00  100.00       -  0.0013    0.031
+LATEST  G      2    2000    89,549 100.00 100.00 100.00  100.00       -  0.0012    0.029
+LATEST  G      3    2000    89,549 100.00 100.00 100.00  100.00       -  0.0013    0.030
+LATEST  L      1    2000    89,989 100.00 100.00 100.00  100.00       -  0.0002    0.679
+LATEST  L      2    2000    89,989 100.00 100.00 100.00  100.00       -  0.0003    0.659
+LATEST  L      3    2000    89,989 100.00 100.00 100.00  100.00       -  0.0003    0.680
+LATEST  LF     1    2000    89,121 100.00 100.00 100.00  100.00  100.00  0.0002    0.675
+LATEST  LF     2    2000    89,121 100.00 100.00 100.00  100.00  100.00  0.0002    0.639
+LATEST  LF     3    2000    89,121 100.00 100.00 100.00  100.00  100.00  0.0002    0.662
+TOGGLE  G      1    2000    85,492 100.00 100.00 100.00  100.00       -  0.0004    0.031
+TOGGLE  G      2    2000    85,492 100.00 100.00 100.00  100.00       -  0.0004    0.031
+TOGGLE  G      3    2000    85,492 100.00 100.00 100.00  100.00       -  0.0004    0.031
+TOGGLE  L      1    2000    85,810  63.39  50.30  50.11   49.69       -  0.4810    0.655
+TOGGLE  L      2    2000    85,810  70.83  49.86  49.45   49.71       -  0.3890    0.656
+TOGGLE  L      3    2000    85,810  70.84  50.11  50.44   49.79       -  0.4172    0.649
+TOGGLE  LF     1    2000    85,302 100.00 100.00 100.00  100.00   50.54  0.0000    0.686
+TOGGLE  LF     2    2000    85,302 100.00 100.00 100.00  100.00   49.45  0.0001    0.654
+TOGGLE  LF     3    2000    85,302 100.00 100.00 100.00  100.00   50.54  0.0001    0.632
+COUNT3  G      1    2000    85,659 100.00 100.00 100.00  100.00       -  0.0009    0.031
+COUNT3  G      2    2000    85,659 100.00 100.00 100.00  100.00       -  0.0010    0.030
+COUNT3  G      3    2000    85,659 100.00 100.00 100.00  100.00       -  0.0008    0.031
+COUNT3  L      1    2000    86,731  87.28  34.56  33.31   33.54       -  0.2565    0.690
+COUNT3  L      2    2000    86,731  90.64  35.84  33.62   33.47       -  0.1793    0.670
+COUNT3  L      3    2000    86,731  92.11  35.64  33.07   33.00       -  0.1559    0.685
+COUNT3  LF     1    2000    86,143 100.00 100.00 100.00  100.00   33.59  0.0001    0.651
+COUNT3  LF     2    2000    86,143 100.00 100.00 100.00  100.00   33.47  0.0002    0.649
+COUNT3  LF     3    2000    86,143 100.00 100.00 100.00  100.00   33.36  0.0006    0.632
+SHELL   G      1    2000    86,655 100.00 100.00 100.00  100.00       -  0.0068    0.030
+SHELL   G      2    2000    86,655 100.00 100.00 100.00  100.00       -  0.0039    0.032
+SHELL   G      3    2000    86,655 100.00 100.00 100.00  100.00       -  0.0042    0.030
+SHELL   L      1    2000    87,667  51.13  32.05  32.74   32.96       -  0.8255    0.675
+SHELL   L      2    2000    87,667  48.44  32.39  33.23   33.00       -  0.8657    0.661
+SHELL   L      3    2000    87,667  51.02  33.78  33.66   33.24       -  0.8446    0.672
+SHELL   LF     1    2000    86,999  50.78  34.39  34.49   32.78   33.98  0.8573    0.654
+SHELL   LF     2    2000    86,999  52.08  32.89  32.63   32.80   33.97  0.8235    0.644
+SHELL   LF     3    2000    86,999  48.39  32.62  33.56   34.31   32.06  0.8397    0.662
+
+MARKS at 2000 updates (each on every one of seeds 1-3; FAR is beats 129-256)
+  V   LATEST  G FAR [100.0, 100.0, 100.0]: PASS
+  V   TOGGLE  G FAR [100.0, 100.0, 100.0]: PASS
+  V   COUNT3  G FAR [100.0, 100.0, 100.0]: PASS
+  V   SHELL   G FAR [100.0, 100.0, 100.0]: PASS
+  C   LATEST  L FAR [100.0, 100.0, 100.0]: PASS
+  H   TOGGLE  L FAR [49.69, 49.71, 49.79] against chance 50.0 + 15: PASS (the limit is real)
+  H   COUNT3  L FAR [33.54, 33.47, 33.0] against chance 33.3 + 15: PASS (the limit is real)
+  H   SHELL   L FAR [32.96, 33.0, 33.24] against chance 33.3 + 15: PASS (the limit is real)
+  F   TOGGLE  LF FAR [100.0, 100.0, 100.0]: PASS
+  F   COUNT3  LF FAR [100.0, 100.0, 100.0]: PASS
+  F   SHELL   LF FAR [32.78, 32.8, 34.31]: FAIL
+  F   LATEST  LF FAR [100.0, 100.0, 100.0]: PASS
+  H overall: PASS      F overall: FAIL
+

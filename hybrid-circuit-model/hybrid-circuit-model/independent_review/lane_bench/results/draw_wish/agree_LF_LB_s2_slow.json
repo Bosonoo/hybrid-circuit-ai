@@ -1,0 +1,70 @@
+{
+ "seed": 2,
+ "slow": true,
+ "wishes": 1247,
+ "right_pct": 97.59,
+ "planner_agrees_pct": 94.68,
+ "by_wish": {
+  "line": 100.0,
+  "corner-left": 100.0,
+  "corner-right": 100.0,
+  "hook-left": 100.0,
+  "hook-right": 99.34,
+  "square-left": 94.55,
+  "square-right": 95.39,
+  "zigzag": 90.58
+ },
+ "counts": [
+  [
+   "approach",
+   "pen up",
+   "same answer",
+   36275
+  ],
+  [
+   "trace",
+   "pen down",
+   "same answer",
+   38824
+  ],
+  [
+   "trace",
+   "pen up",
+   "other answer, other lanes",
+   4595
+  ],
+  [
+   "trace",
+   "pen up",
+   "same answer",
+   6661
+  ]
+ ],
+ "pairs": [
+  [
+   "trace",
+   "DONE",
+   "way 1",
+   2277
+  ],
+  [
+   "trace",
+   "DONE",
+   "way 3",
+   1304
+  ],
+  [
+   "trace",
+   "DONE",
+   "way 2",
+   1012
+  ],
+  [
+   "trace",
+   "DONE",
+   "way 0",
+   2
+  ]
+ ],
+ "seconds": 42.5
+}

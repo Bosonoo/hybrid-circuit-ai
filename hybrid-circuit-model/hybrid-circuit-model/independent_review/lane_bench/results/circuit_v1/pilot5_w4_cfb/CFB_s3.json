@@ -1,0 +1,994 @@
+{
+ "set": "pilot5_w4_cfb",
+ "arm": "CFB",
+ "seed": 3,
+ "lr": 0.125,
+ "own_lr": 0.00032,
+ "new_lr": 0.002,
+ "updates": 6000,
+ "numbers": 999923,
+ "asked": 1000000,
+ "size": 149,
+ "readers": 64,
+ "stretch": 256,
+ "plan": [
+  [
+   6000,
+   64,
+   256
+  ]
+ ],
+ "stages": [
+  {
+   "stage": 0,
+   "first_update": 1,
+   "readers": 64,
+   "stretch": 256,
+   "by": "the plan"
+  }
+ ],
+ "symbols": 65,
+ "log": [
+  {
+   "update": 100,
+   "bits": 1.7882
+  },
+  {
+   "update": 200,
+   "bits": 0.3504
+  },
+  {
+   "update": 300,
+   "bits": 0.2597
+  },
+  {
+   "update": 400,
+   "bits": 0.2321
+  },
+  {
+   "update": 500,
+   "bits": 0.2153,
+   "told": 53.76,
+   "test_bits": 0.2089
+  },
+  {
+   "update": 600,
+   "bits": 0.2051
+  },
+  {
+   "update": 700,
+   "bits": 0.1981
+  },
+  {
+   "update": 800,
+   "bits": 0.1912
+  },
+  {
+   "update": 900,
+   "bits": 0.1882
+  },
+  {
+   "update": 1000,
+   "bits": 0.1857,
+   "told": 59.14,
+   "test_bits": 0.1843
+  },
+  {
+   "update": 1100,
+   "bits": 0.1826
+  },
+  {
+   "update": 1200,
+   "bits": 0.1806
+  },
+  {
+   "update": 1300,
+   "bits": 0.1786
+  },
+  {
+   "update": 1400,
+   "bits": 0.1761
+  },
+  {
+   "update": 1500,
+   "bits": 0.1744,
+   "told": 67.03,
+   "test_bits": 0.1734
+  },
+  {
+   "update": 1600,
+   "bits": 0.1732
+  },
+  {
+   "update": 1700,
+   "bits": 0.172
+  },
+  {
+   "update": 1800,
+   "bits": 0.1703
+  },
+  {
+   "update": 1900,
+   "bits": 0.1701
+  },
+  {
+   "update": 2000,
+   "bits": 0.1667,
+   "told": 68.1,
+   "test_bits": 0.1658
+  },
+  {
+   "update": 2100,
+   "bits": 0.167
+  },
+  {
+   "update": 2200,
+   "bits": 0.1649
+  },
+  {
+   "update": 2300,
+   "bits": 0.1648
+  },
+  {
+   "update": 2400,
+   "bits": 0.1643
+  },
+  {
+   "update": 2500,
+   "bits": 0.1623,
+   "told": 70.61,
+   "test_bits": 0.1604
+  },
+  {
+   "update": 2600,
+   "bits": 0.1614
+  },
+  {
+   "update": 2700,
+   "bits": 0.1612
+  },
+  {
+   "update": 2800,
+   "bits": 0.1606
+  },
+  {
+   "update": 2900,
+   "bits": 0.1583
+  },
+  {
+   "update": 3000,
+   "bits": 0.1583,
+   "told": 71.33,
+   "test_bits": 0.1582
+  },
+  {
+   "update": 3100,
+   "bits": 0.1583
+  },
+  {
+   "update": 3200,
+   "bits": 0.1577
+  },
+  {
+   "update": 3300,
+   "bits": 0.157
+  },
+  {
+   "update": 3400,
+   "bits": 0.1561
+  },
+  {
+   "update": 3500,
+   "bits": 0.1559,
+   "told": 69.53,
+   "test_bits": 0.1556
+  },
+  {
+   "update": 3600,
+   "bits": 0.1552
+  },
+  {
+   "update": 3700,
+   "bits": 0.1548
+  },
+  {
+   "update": 3800,
+   "bits": 0.1543
+  },
+  {
+   "update": 3900,
+   "bits": 0.1545
+  },
+  {
+   "update": 4000,
+   "bits": 0.1552,
+   "told": 72.4,
+   "test_bits": 0.1536
+  },
+  {
+   "update": 4100,
+   "bits": 0.1535
+  },
+  {
+   "update": 4200,
+   "bits": 0.1546
+  },
+  {
+   "update": 4300,
+   "bits": 0.1524
+  },
+  {
+   "update": 4400,
+   "bits": 0.1523
+  },
+  {
+   "update": 4500,
+   "bits": 0.1526,
+   "told": 73.12,
+   "test_bits": 0.1515
+  },
+  {
+   "update": 4600,
+   "bits": 0.1528
+  },
+  {
+   "update": 4700,
+   "bits": 0.1515
+  },
+  {
+   "update": 4800,
+   "bits": 0.1525
+  },
+  {
+   "update": 4900,
+   "bits": 0.1521
+  },
+  {
+   "update": 5000,
+   "bits": 0.151,
+   "told": 75.63,
+   "test_bits": 0.15
+  },
+  {
+   "update": 5100,
+   "bits": 0.1497
+  },
+  {
+   "update": 5200,
+   "bits": 0.151
+  },
+  {
+   "update": 5300,
+   "bits": 0.151
+  },
+  {
+   "update": 5400,
+   "bits": 0.1501
+  },
+  {
+   "update": 5500,
+   "bits": 0.1511,
+   "told": 75.99,
+   "test_bits": 0.1499
+  },
+  {
+   "update": 5600,
+   "bits": 0.1505
+  },
+  {
+   "update": 5700,
+   "bits": 0.1511
+  },
+  {
+   "update": 5800,
+   "bits": 0.1511
+  },
+  {
+   "update": 5900,
+   "bits": 0.1499
+  },
+  {
+   "update": 6000,
+   "bits": 0.1507,
+   "told": 75.99,
+   "test_bits": 0.1491
+  }
+ ],
+ "seconds": 4404.6,
+ "device": "NVIDIA GeForce RTX 5090",
+ "marks": "pass_marks_v1_pilot5.txt",
+ "world": 4,
+ "card_gb": 3.81,
+ "fresh": {
+  "told": 79.65,
+  "n_told": 8890,
+  "untold": 94.09,
+  "n_untold": 2979,
+  "tell": 99.89,
+  "change": 98.72,
+  "fill": 100.0,
+  "thread": {
+   "fact": 86.44,
+   "cups": 75.66,
+   "place": 90.53,
+   "count": 65.28,
+   "light": 67.57,
+   "picture": 92.47
+  },
+  "changes": {
+   "0": 88.58,
+   "1": 70.78,
+   "2": 71.24,
+   "3": 71.72,
+   "4+": 72.75
+  },
+  "gap": {
+   "1-2": 82.06,
+   "3-5": 80.24,
+   "6-10": 69.52,
+   "11+": 61.18
+  },
+  "bits": 0.1502,
+  "draw": {
+   "told": 97.54,
+   "n_told": 936,
+   "outright": 97.98,
+   "n_outright": 843,
+   "told_after_change": 97.54,
+   "told_no_change": 97.55,
+   "told_old": 98.77,
+   "told_new": 89.17,
+   "n_told_new": 120,
+   "outright_old": 99.59,
+   "outright_new": 87.04,
+   "n_outright_new": 108,
+   "gap": {
+    "1-2": 99.18,
+    "3-5": 96.98,
+    "6-10": 95.24,
+    "11+": 85.19
+   },
+   "told_after_correction": 97.18,
+   "told_after_edit": 97.78,
+   "n_after_correction": 177,
+   "n_after_edit": 270,
+   "told_after_edit_old": 97.91,
+   "told_after_edit_new": 96.77,
+   "one_word": 84.81,
+   "whole_words": 99.8,
+   "n_one_word": 474,
+   "one_word_after_edit": 85.71,
+   "says_edit": 86.35,
+   "says_correction": 99.67,
+   "n_says_edit": 945,
+   "says_edit_new": 79.17,
+   "n_says_edit_new": 120,
+   "says_edit_old": 87.39,
+   "path": 95.36,
+   "n_path": 884,
+   "path_old": 99.05,
+   "path_new_size": 87.06,
+   "n_path_new_size": 85,
+   "path_of_held": 84.0,
+   "n_path_of_held": 50,
+   "path_never": 61.67,
+   "n_path_never": 60
+  }
+ },
+ "long": {
+  "told": 67.64,
+  "n_told": 9850,
+  "untold": 81.53,
+  "n_untold": 1597,
+  "tell": 99.71,
+  "change": 98.58,
+  "fill": 100.0,
+  "thread": {
+   "fact": 70.91,
+   "cups": 60.9,
+   "place": 77.0,
+   "count": 50.03,
+   "light": 57.84,
+   "picture": 89.62
+  },
+  "changes": {
+   "0": 77.25,
+   "1": 63.94,
+   "2": 62.52,
+   "3": 64.22,
+   "4+": 63.5
+  },
+  "gap": {
+   "1-2": 75.86,
+   "3-5": 69.08,
+   "6-10": 61.59,
+   "11+": 52.88
+  },
+  "bits": 0.1629,
+  "draw": {
+   "told": 94.06,
+   "n_told": 1381,
+   "outright": 97.91,
+   "n_outright": 863,
+   "told_after_change": 94.29,
+   "told_no_change": 93.46,
+   "told_old": 95.68,
+   "told_new": 83.15,
+   "n_told_new": 178,
+   "outright_old": 99.61,
+   "outright_new": 84.69,
+   "n_outright_new": 98,
+   "gap": {
+    "1-2": 97.49,
+    "3-5": 95.08,
+    "6-10": 94.14,
+    "11+": 86.35
+   },
+   "told_after_correction": 93.67,
+   "told_after_edit": 94.73,
+   "n_after_correction": 411,
+   "n_after_edit": 588,
+   "told_after_edit_old": 95.79,
+   "told_after_edit_new": 86.36,
+   "one_word": 83.18,
+   "whole_words": 96.1,
+   "n_one_word": 672,
+   "one_word_after_edit": 81.37,
+   "says_edit": 84.13,
+   "says_correction": 98.94,
+   "n_says_edit": 1273,
+   "says_edit_new": 81.94,
+   "n_says_edit_new": 155,
+   "says_edit_old": 84.44,
+   "path": 94.6,
+   "n_path": 907,
+   "path_old": 99.2,
+   "path_new_size": 83.7,
+   "n_path_new_size": 92,
+   "path_of_held": 80.77,
+   "n_path_of_held": 52,
+   "path_never": 54.1,
+   "n_path_never": 61
+  }
+ },
+ "fresh_on": {
+  "told": 79.64,
+  "n_told": 8890,
+  "untold": 93.45,
+  "n_untold": 2979,
+  "tell": 99.86,
+  "change": 98.72,
+  "fill": 100.0,
+  "thread": {
+   "fact": 86.44,
+   "cups": 75.58,
+   "place": 90.53,
+   "count": 65.28,
+   "light": 67.57,
+   "picture": 92.47
+  },
+  "changes": {
+   "0": 88.58,
+   "1": 70.74,
+   "2": 71.24,
+   "3": 71.72,
+   "4+": 72.75
+  },
+  "gap": {
+   "1-2": 82.04,
+   "3-5": 80.24,
+   "6-10": 69.52,
+   "11+": 61.18
+  },
+  "bits": 0.1509,
+  "draw": {
+   "told": 97.54,
+   "n_told": 936,
+   "outright": 97.98,
+   "n_outright": 843,
+   "told_after_change": 97.54,
+   "told_no_change": 97.55,
+   "told_old": 98.77,
+   "told_new": 89.17,
+   "n_told_new": 120,
+   "outright_old": 99.59,
+   "outright_new": 87.04,
+   "n_outright_new": 108,
+   "gap": {
+    "1-2": 99.18,
+    "3-5": 96.98,
+    "6-10": 95.24,
+    "11+": 85.19
+   },
+   "told_after_correction": 97.18,
+   "told_after_edit": 97.78,
+   "n_after_correction": 177,
+   "n_after_edit": 270,
+   "told_after_edit_old": 97.91,
+   "told_after_edit_new": 96.77,
+   "one_word": 84.81,
+   "whole_words": 99.8,
+   "n_one_word": 474,
+   "one_word_after_edit": 85.71,
+   "says_edit": 86.35,
+   "says_correction": 99.67,
+   "n_says_edit": 945,
+   "says_edit_new": 79.17,
+   "n_says_edit_new": 120,
+   "says_edit_old": 87.39,
+   "path": 95.25,
+   "n_path": 884,
+   "path_old": 99.05,
+   "path_new_size": 87.06,
+   "n_path_new_size": 85,
+   "path_of_held": 84.0,
+   "n_path_of_held": 50,
+   "path_never": 60.0,
+   "n_path_never": 60
+  }
+ },
+ "long_on": {
+  "told": 67.65,
+  "n_told": 9850,
+  "untold": 79.65,
+  "n_untold": 1597,
+  "tell": 99.58,
+  "change": 98.58,
+  "fill": 100.0,
+  "thread": {
+   "fact": 70.91,
+   "cups": 60.9,
+   "place": 77.0,
+   "count": 50.03,
+   "light": 57.99,
+   "picture": 89.54
+  },
+  "changes": {
+   "0": 77.22,
+   "1": 64.08,
+   "2": 62.46,
+   "3": 64.22,
+   "4+": 63.5
+  },
+  "gap": {
+   "1-2": 75.86,
+   "3-5": 69.08,
+   "6-10": 61.59,
+   "11+": 52.95
+  },
+  "bits": 0.1638,
+  "draw": {
+   "told": 94.06,
+   "n_told": 1381,
+   "outright": 97.8,
+   "n_outright": 863,
+   "told_after_change": 94.29,
+   "told_no_change": 93.46,
+   "told_old": 95.68,
+   "told_new": 83.15,
+   "n_told_new": 178,
+   "outright_old": 99.48,
+   "outright_new": 84.69,
+   "n_outright_new": 98,
+   "gap": {
+    "1-2": 97.49,
+    "3-5": 95.08,
+    "6-10": 94.14,
+    "11+": 86.35
+   },
+   "told_after_correction": 93.67,
+   "told_after_edit": 94.73,
+   "n_after_correction": 411,
+   "n_after_edit": 588,
+   "told_after_edit_old": 95.79,
+   "told_after_edit_new": 86.36,
+   "one_word": 83.04,
+   "whole_words": 96.1,
+   "n_one_word": 672,
+   "one_word_after_edit": 81.37,
+   "says_edit": 84.13,
+   "says_correction": 98.94,
+   "n_says_edit": 1273,
+   "says_edit_new": 81.94,
+   "n_says_edit_new": 155,
+   "says_edit_old": 84.44,
+   "path": 94.6,
+   "n_path": 907,
+   "path_old": 99.2,
+   "path_new_size": 83.7,
+   "n_path_new_size": 92,
+   "path_of_held": 80.77,
+   "n_path_of_held": 52,
+   "path_never": 54.1,
+   "n_path_never": 61
+  }
+ },
+ "sample": [
+  "Hello!",
+  "Okay, your dog's name is Rex.",
+  "Okay, your picture is a small left square going right.",
+  "Okay, the ball is under the left cup.",
+  "Your dog's name is Rex.",
+  "Your picture is a small left square going right: ruld: 666888444222",
+  "Okay, your picture is a big left square going right.",
+  "Okay.",
+  "Your picture is a big left square going right: ruld: 666666888888444444222222",
+  "Okay, your picture is a big left square going left.",
+  "Your picture goes left.",
+  "The ball is under the left cup.",
+  "Okay, your picture is a tiny zigzag going down.",
+  "Your picture is a tiny zigzag going down.",
+  "Your picture is a tiny zigzag going down: drdr: 22662266",
+  "lur: 444488886666",
+  "urul: 888666888444",
+  "You live in Sydney."
+ ],
+ "reopened": {
+  "lines": 11,
+  "same": 11,
+  "straight": [
+   "Hello!",
+   "Okay, your dog's name is Rex.",
+   "Okay, your picture is a small left square going right.",
+   "Okay, the ball is under the left cup.",
+   "Your dog's name is Rex.",
+   "Your picture is a small left square going right: ruld: 666888444222",
+   "Okay, your picture is a big left square going right.",
+   "Okay.",
+   "Your picture is a big left square going right: ruld: 666666888888444444222222",
+   "Okay, your picture is a big left square going left.",
+   "Your picture goes left.",
+   "The ball is under the left cup.",
+   "Okay, your picture is a tiny zigzag going down.",
+   "Your picture is a tiny zigzag going down.",
+   "Your picture is a tiny zigzag going down: drdr: 22662266",
+   "lur: 444488886666",
+   "urul: 888666888444",
+   "You live in Sydney."
+  ]
+ },
+ "fresh_wiped": {
+  "told": 0.0,
+  "n_told": 8890,
+  "untold": 91.57,
+  "n_untold": 2979,
+  "tell": 0.19,
+  "change": 27.39,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0,
+   "picture": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 1.0256,
+  "draw": {
+   "told": 0.0,
+   "n_told": 936,
+   "outright": 0.0,
+   "n_outright": 843,
+   "told_after_change": 0.0,
+   "told_no_change": 0.0,
+   "told_old": 0.0,
+   "told_new": 0.0,
+   "n_told_new": 120,
+   "outright_old": 0.0,
+   "outright_new": 0.0,
+   "n_outright_new": 108,
+   "gap": {
+    "1-2": 0.0,
+    "3-5": 0.0,
+    "6-10": 0.0,
+    "11+": 0.0
+   },
+   "told_after_correction": 0.0,
+   "told_after_edit": 0.0,
+   "n_after_correction": 177,
+   "n_after_edit": 270,
+   "told_after_edit_old": 0.0,
+   "told_after_edit_new": 0.0,
+   "one_word": 0.0,
+   "whole_words": 0.0,
+   "n_one_word": 474,
+   "one_word_after_edit": 0.0,
+   "says_edit": 0.0,
+   "says_correction": 0.0,
+   "n_says_edit": 945,
+   "says_edit_new": 0.0,
+   "n_says_edit_new": 120,
+   "says_edit_old": 0.0,
+   "path": 0.0,
+   "n_path": 884,
+   "path_old": 0.0,
+   "path_new_size": 0.0,
+   "n_path_new_size": 85,
+   "path_of_held": 0.0,
+   "n_path_of_held": 50,
+   "path_never": 0.0,
+   "n_path_never": 60
+  }
+ },
+ "fresh_cut": {
+  "told": 0.0,
+  "n_told": 8890,
+  "untold": 0.0,
+  "n_untold": 2979,
+  "tell": 0.0,
+  "change": 63.81,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0,
+   "picture": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 1.5159,
+  "draw": {
+   "told": 0.0,
+   "n_told": 936,
+   "outright": 0.0,
+   "n_outright": 843,
+   "told_after_change": 0.0,
+   "told_no_change": 0.0,
+   "told_old": 0.0,
+   "told_new": 0.0,
+   "n_told_new": 120,
+   "outright_old": 0.0,
+   "outright_new": 0.0,
+   "n_outright_new": 108,
+   "gap": {
+    "1-2": 0.0,
+    "3-5": 0.0,
+    "6-10": 0.0,
+    "11+": 0.0
+   },
+   "told_after_correction": 0.0,
+   "told_after_edit": 0.0,
+   "n_after_correction": 177,
+   "n_after_edit": 270,
+   "told_after_edit_old": 0.0,
+   "told_after_edit_new": 0.0,
+   "one_word": 0.0,
+   "whole_words": 0.0,
+   "n_one_word": 474,
+   "one_word_after_edit": 0.0,
+   "says_edit": 0.0,
+   "says_correction": 0.0,
+   "n_says_edit": 945,
+   "says_edit_new": 0.0,
+   "n_says_edit_new": 120,
+   "says_edit_old": 0.0,
+   "path": 0.0,
+   "n_path": 884,
+   "path_old": 0.0,
+   "path_new_size": 0.0,
+   "n_path_new_size": 85,
+   "path_of_held": 0.0,
+   "n_path_of_held": 50,
+   "path_never": 0.0,
+   "n_path_never": 60
+  }
+ },
+ "fresh_noloop": {
+  "told": 41.75,
+  "n_told": 8890,
+  "untold": 87.88,
+  "n_untold": 2979,
+  "tell": 69.25,
+  "change": 87.38,
+  "fill": 94.25,
+  "thread": {
+   "fact": 73.59,
+   "cups": 0.0,
+   "place": 44.47,
+   "count": 56.03,
+   "light": 0.0,
+   "picture": 48.97
+  },
+  "changes": {
+   "0": 45.47,
+   "1": 38.29,
+   "2": 38.72,
+   "3": 33.94,
+   "4+": 41.68
+  },
+  "gap": {
+   "1-2": 48.95,
+   "3-5": 35.28,
+   "6-10": 26.67,
+   "11+": 21.71
+  },
+  "bits": 0.2288,
+  "draw": {
+   "told": 0.0,
+   "n_told": 936,
+   "outright": 36.06,
+   "n_outright": 843,
+   "told_after_change": 0.0,
+   "told_no_change": 0.0,
+   "told_old": 0.0,
+   "told_new": 0.0,
+   "n_told_new": 120,
+   "outright_old": 38.78,
+   "outright_new": 17.59,
+   "n_outright_new": 108,
+   "gap": {
+    "1-2": 0.0,
+    "3-5": 0.0,
+    "6-10": 0.0,
+    "11+": 0.0
+   },
+   "told_after_correction": 0.0,
+   "told_after_edit": 0.0,
+   "n_after_correction": 177,
+   "n_after_edit": 270,
+   "told_after_edit_old": 0.0,
+   "told_after_edit_new": 0.0,
+   "one_word": 26.37,
+   "whole_words": 70.56,
+   "n_one_word": 474,
+   "one_word_after_edit": 27.27,
+   "says_edit": 26.46,
+   "says_correction": 57.52,
+   "n_says_edit": 945,
+   "says_edit_new": 30.83,
+   "n_says_edit_new": 120,
+   "says_edit_old": 25.82,
+   "path": 33.82,
+   "n_path": 884,
+   "path_old": 38.29,
+   "path_new_size": 12.94,
+   "n_path_new_size": 85,
+   "path_of_held": 22.0,
+   "n_path_of_held": 50,
+   "path_never": 8.33,
+   "n_path_never": 60
+  }
+ },
+ "fresh_noreset": {
+  "told": 78.85,
+  "n_told": 8890,
+  "untold": 13.02,
+  "n_untold": 2979,
+  "tell": 99.25,
+  "change": 98.54,
+  "fill": 100.0,
+  "thread": {
+   "fact": 87.1,
+   "cups": 75.91,
+   "place": 87.72,
+   "count": 62.82,
+   "light": 67.41,
+   "picture": 92.68
+  },
+  "changes": {
+   "0": 87.1,
+   "1": 70.36,
+   "2": 71.59,
+   "3": 71.53,
+   "4+": 72.75
+  },
+  "gap": {
+   "1-2": 81.13,
+   "3-5": 79.21,
+   "6-10": 69.8,
+   "11+": 61.18
+  },
+  "bits": 0.1937,
+  "draw": {
+   "told": 97.01,
+   "n_told": 936,
+   "outright": 96.92,
+   "n_outright": 843,
+   "told_after_change": 97.09,
+   "told_no_change": 96.93,
+   "told_old": 98.41,
+   "told_new": 87.5,
+   "n_told_new": 120,
+   "outright_old": 98.64,
+   "outright_new": 85.19,
+   "n_outright_new": 108,
+   "gap": {
+    "1-2": 99.18,
+    "3-5": 95.97,
+    "6-10": 93.65,
+    "11+": 85.19
+   },
+   "told_after_correction": 96.61,
+   "told_after_edit": 97.41,
+   "n_after_correction": 177,
+   "n_after_edit": 270,
+   "told_after_edit_old": 97.49,
+   "told_after_edit_new": 96.77,
+   "one_word": 85.65,
+   "whole_words": 99.4,
+   "n_one_word": 474,
+   "one_word_after_edit": 86.36,
+   "says_edit": 84.55,
+   "says_correction": 99.5,
+   "n_says_edit": 945,
+   "says_edit_new": 78.33,
+   "n_says_edit_new": 120,
+   "says_edit_old": 85.45,
+   "path": 94.23,
+   "n_path": 884,
+   "path_old": 98.92,
+   "path_new_size": 82.35,
+   "n_path_new_size": 85,
+   "path_of_held": 82.0,
+   "n_path_of_held": 50,
+   "path_never": 53.33,
+   "n_path_never": 60
+  }
+ },
+ "look_end": {
+  "strongest": [
+   0.815,
+   0.798,
+   0.811,
+   0.798
+  ],
+  "lines_for_90": [
+   2.106,
+   2.144,
+   2.056,
+   2.023
+  ],
+  "strength": [
+   0.605,
+   0.498,
+   0.544,
+   0.526
+  ],
+  "moved": [
+   0.598,
+   0.613,
+   0.604,
+   0.601
+  ],
+  "sharpness": [
+   2.337,
+   2.218,
+   2.443,
+   2.27
+  ],
+  "null": [
+   0.125,
+   0.126,
+   0.126,
+   0.125
+  ],
+  "reset_at_empty_line": 0.9934,
+  "reset_at_other_line_ends": 0.0288
+ }
+}

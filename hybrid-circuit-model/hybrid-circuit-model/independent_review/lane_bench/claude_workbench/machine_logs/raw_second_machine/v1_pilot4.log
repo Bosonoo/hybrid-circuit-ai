@@ -1,0 +1,9 @@
+nohup: ignoring input
+Tue Dec 15 18:42:11 UTC 2026
+7ece8ca4c4d3  circuit_v1_long.py
+51b51d90b35c  desk_world2.py
+0f2a45c860f8  desk_world3.py
+590f6cf04fcf  vast_v1_pilot4_16_dec.sh
+2026-12-15 18:42:11 UTC pilot 4: arm CF, a million numbers, 6000 updates of 64 x 256, picture world 3, three side by side
+2026-12-15 19:25:22 UTC pilot 4 (CF) ended
+19:25:22 all ended; 0 with a non-zero return code

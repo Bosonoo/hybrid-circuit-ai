@@ -3,6 +3,24 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## The rented machines are stopped; v1.1's networks and every raw result file are off them     17 Dec 2026, 12:32 am Sydney (16 Dec 13:32 UTC)   status: done on the owner's yes (13:19 UTC 16 Dec). Nothing is destroyed
+- The owner answered yes at 13:19 UTC to: download v1.1's networks and the two archives of raw result files through
+  his computer, then stop both rented machines (which closed his chat programs on them).
+- v1.1's networks: `v1_run3_nets.tar`, 99,952,640 bytes, sha256 be0c9bca..., on the owner's computer outside the
+  repository since 13:21 UTC and in my workspace; each file's sha256 is `pass_marks_v1_run3.txt` NOTE 4's. No network
+  file is in this repository.
+- The raw files: 1,243 files (4.6 MB) that were not in this branch are added. 1,085 are per-seed result files and
+  practice logs, under `results/` beside their digests: every set run on the two machines, v1.1's among them
+  (`results/circuit_v1/run3/`: three result files, the look's file, three practice logs). 158 are logs from the tops
+  of the machines' work folders (`claude_workbench/machine_logs/raw_first_machine/` and `raw_second_machine/`).
+  `claude_workbench/raw_files_manifest_16_dec.txt` gives each file's sha256, size and place in its archive. Of the
+  archives' 14,560 files, 13,257 were already here byte for byte and 60 are copies made only for transport.
+- Both machines were stopped on the provider's page between 13:24 and 13:25 UTC, not destroyed. Bills just after: the
+  second USD 16.19 (the owner's limit was 20), the first USD 7.08 (ceiling 25). Their disks cost USD 0.18 and 0.11 a
+  day while stopped. Only on those disks now: the places from which runs 1 to 3 could be carried on, and the pilots'
+  networks. Destroying a machine would lose them; that is the owner's to say.
+- Next, at the owner's asking (13:26 UTC): v1.1 on Hugging Face with a technical summary and setup steps.
+
 ## What a larger v1.1 would cost to train: a timing run at 20, 50 and 100 million numbers     16 Dec 2026, 7:07 pm Sydney (08:07 UTC)   status: done (08:59:12 to 09:01:55 UTC 16 Dec). A measurement, not marked. An update's time grows far less than the numbers; nothing larger than 5 million numbers has been trained
 - Note: `pass_marks_v1_scale_timing.txt`, written 08:07 UTC before any run; NOTE 1 at 08:14 UTC, also before; NOTE 2
   the result. Why: the owner asked at 05:22 UTC how big the network could go on USD 200.
@@ -41,7 +59,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   (2,048 is for the arms with a loop); CL1's from-rest fault hit four networks (TH on three seeds and the GRU on seed
   2).
 
-## All of my work is on GitHub: the supporting files added     16 Dec 2026, 4:52 pm Sydney (05:52 UTC)   status: done at the owner's asking; the raw per-seed files and practice logs on the rented machines are still to bring over
+## All of my work is on GitHub: the supporting files added     16 Dec 2026, 4:52 pm Sydney (05:52 UTC)   status: done at the owner's asking; the raw per-seed files and practice logs came over on 16 Dec at 13:23 UTC (the entry at the top of this log)
 - The owner asked at 05:42 UTC that all of the research and effort be on GitHub (ChatGPT's is on its own branch).
 - I compared every file in my working folders with this branch's whole history, content for content: 6,212 were
   already here; of the 49 result files copied out of the rented machines, 41 were here byte for byte.

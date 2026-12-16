@@ -1,0 +1,3 @@
+nohup: ignoring input
+03:22:16 v1 set pilot1: arm C, seed 7, 1,000,000 numbers asked, stretch 256, 6,000 updates, lr 0.125
+circuit_lang3 C s7: 1,001,927 trained numbers, size 173; 100 updates of 64 readers x 256 characters, lr 0.125

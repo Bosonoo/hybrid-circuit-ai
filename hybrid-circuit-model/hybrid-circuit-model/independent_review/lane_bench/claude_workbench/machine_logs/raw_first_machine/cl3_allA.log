@@ -1,0 +1,223 @@
+nohup: ignoring input
+01:54:52 8 runs to do, 3 at a time
+02:00:17 ended rc=0 GRU_s2; 5 waiting, 2 running
+03:06:12 ended rc=0 C_s1; 4 waiting, 2 running
+03:14:02 ended rc=0 CH_s1; 3 waiting, 2 running
+03:19:32 ended rc=0 GRU_s3; 2 waiting, 2 running
+03:19:37 ended rc=0 CH_s2; 1 waiting, 2 running
+04:32:07 ended rc=0 C_s2; 0 waiting, 2 running
+04:45:52 ended rc=0 C_s3; 0 waiting, 1 running
+04:51:57 ended rc=0 CH_s3; 0 waiting, 0 running
+04:51:57 all ended; 0 with a non-zero return code
+CL3 (circuit_lang3.py; pass_marks_cl3_cascade_parts.txt): the cascade, with hold switches, with a looped layer, with both.
+C: the cascade (L2's wiring). CH: C with one cell in three of each layer a memory cell (a small capacitance and a hold switch that is shut most of the time). CK: C with its third layer a looped layer of CS4's cells. CKH: both. GRU: one layer.
+Each about 1,000,000 trained numbers; 6,000 updates of 64 readers x 256 characters of talk_world.py's text; a reader is put to rest and given new sessions with chance 1 in 32 an update.
+A reply is right only if every character of it is the arm's first choice. 'told': questions about things the session told; 'not told': questions whose right reply is "I don't know.".
+'fresh': 64 readers x 32,000 characters of sessions like practice's (6-20 turns); 'long': sessions of 30-48 turns, never practised. 'from rest': every reader starts the test at rest; 'carried on': from the state its practice stopped in. 'state threads': the mean of cups, count and light.
+
+The pilot (seed 7, not marked): practice bits a character over updates 501-600 of the full schedule, by starting rate; '*' is the rate the arm's marked runs use
+  C    lr 0.05    0.2599    (600 updates, 1.376 s/update)
+  C    lr 0.125   0.2413 *  (600 updates, 1.336 s/update)
+  C    lr 0.3125  0.2690    (600 updates, 0.751 s/update)
+  CH   lr 0.05    0.2492    (600 updates, 1.456 s/update)
+  CH   lr 0.125   0.2413 *  (600 updates, 0.414 s/update)
+  CH   lr 0.3125  0.2718    (600 updates, 0.774 s/update)
+  GRU  lr 0.002   0.2578    (600 updates, 0.083 s/update)
+  GRU  lr 0.005   0.2443 *  (600 updates, 0.032 s/update)
+  GRU  lr 0.0125  1.5790    (600 updates, 0.050 s/update)
+
+FROM REST
+arm  seed     lr   numbers size   bits | fresh: told not-told  tell change state-threads | long: told not-told state-threads | s/update
+C       1  0.125 1,003,971  175 0.1645 |       56.14    84.53  99.2   99.8         54.41 |      41.63    61.60         43.59 |    0.686
+C       2  0.125 1,003,971  175 0.1693 |       55.85    83.06  97.6   99.5         54.56 |      41.18    62.87         42.94 |    0.824
+C       3  0.125 1,003,971  175 0.1683 |       53.95    82.44  97.7   99.2         52.99 |      40.52    59.04         43.50 |    0.835
+CH      1  0.125 1,001,299  161 0.1592 |       61.53    86.78  99.4   99.8         58.80 |      47.95    67.50         47.63 |    0.764
+CH      2  0.125 1,001,299  161 0.1625 |       58.77    84.44  98.6   99.7         60.34 |      44.81    67.50         47.97 |    0.769
+CH      3  0.125 1,001,299  161 0.1590 |       59.90    85.27  98.9   99.7         53.69 |      45.63    66.28         43.34 |    0.904
+GRU     1  0.005   999,418  537 0.1606 |       56.04    83.89  99.9  100.0         45.73 |      43.70    63.88         37.58 |    0.051
+GRU     2  0.005   999,418  537 0.1536 |       68.62    91.70  99.9  100.0         64.26 |      51.51    76.65         49.37 |    0.049
+GRU     3  0.005   999,418  537 0.1628 |       52.15    84.23  96.7  100.0         45.61 |      39.98    64.52         38.26 |    0.049
+
+CARRIED ON
+arm  seed   bits | fresh: told not-told  tell change state-threads | long: told not-told state-threads
+C       1 0.1648 |       56.17    83.49  99.2   99.8         54.44 |      41.59    60.37         43.60
+C       2 0.1695 |       55.85    82.53  97.6   99.5         54.54 |      41.20    61.70         42.96
+C       3 0.1687 |       53.97    81.67  97.7   99.2         53.02 |      40.49    58.03         43.47
+CH      1 0.1596 |       61.49    86.01  99.4   99.8         58.70 |      47.98    66.12         47.70
+CH      2 0.1627 |       58.77    83.89  98.7   99.7         60.38 |      44.75    66.06         47.85
+CH      3 0.1594 |       59.93    84.66  98.9   99.7         53.71 |      45.58    64.89         43.36
+GRU     1 0.1623 |       55.98    83.00  99.7  100.0         45.67 |      43.60    62.02         37.54
+GRU     2 0.1554 |       68.51    91.36  99.7  100.0         64.15 |      51.30    75.43         49.07
+GRU     3 0.1646 |       52.09    83.36  96.5  100.0         45.60 |      39.87    63.09         38.08
+
+Practice bits a character at each hundred of updates named (seed 1)
+arm     100    300    600   1000   2000   3000   4000   5000   6000
+C     1.731  0.277  0.242  0.215  0.194  0.180  0.172  0.168  0.165
+CH    1.819  0.292  0.241  0.215  0.189  0.175  0.167  0.163  0.159
+GRU   2.127  0.266  0.228  0.195  0.178  0.171  0.166  0.164  0.161
+
+Questions about things told, fresh, from rest, by thread (per cent of replies right)
+arm  seed    fact    cups   place   count   light
+C       1   61.45   60.15   59.15   36.30   66.79
+C       2   61.24   57.90   57.39   37.13   68.64
+C       3   56.51   58.89   58.17   35.09   64.99
+CH      1   63.35   67.07   71.10   41.92   67.40
+CH      2   65.31   62.29   50.29   47.72   71.00
+CH      3   67.80   58.01   71.47   35.56   67.51
+GRU     1   71.66   59.50   72.82   14.87   62.83
+GRU     2   73.76   58.45   74.96   58.75   75.58
+GRU     3   70.05   62.29   57.35   11.77   62.78
+
+Questions about things told, long, from rest, by thread (per cent of replies right)
+arm  seed    fact    cups   place   count   light
+C       1   41.92   48.24   42.07   23.57   58.95
+C       2   41.98   47.69   41.78   22.12   59.00
+C       3   38.79   46.69   40.26   24.85   58.95
+CH      1   46.59   57.24   56.12   27.44   58.20
+CH      2   46.47   49.98   39.01   33.30   60.64
+CH      3   48.08   45.73   53.89   25.86   58.43
+GRU     1   51.83   46.73   57.29   13.06   52.95
+GRU     2   52.48   46.60   58.86   39.80   61.72
+GRU     3   47.28   45.87   43.52   12.59   56.33
+
+Questions about things told, fresh, from rest, by the number of changes since the thing was first told (per cent of replies right)
+arm  seed       0       1       2       3      4+
+C       1   63.03   48.90   51.46   49.45   53.91
+C       2   63.41   48.28   50.81   49.69   50.36
+C       3   60.98   45.40   50.03   50.80   50.50
+CH      1   71.15   52.41   54.33   52.15   55.90
+CH      2   69.66   48.38   52.00   46.62   51.21
+CH      3   68.00   51.19   55.82   52.89   53.91
+GRU     1   57.95   53.29   54.39   55.60   57.89
+GRU     2   74.72   63.37   63.22   63.10   64.15
+GRU     3   54.72   48.48   51.28   50.31   52.63
+
+Questions about things told, long, from rest, by the number of changes since the thing was first told (per cent of replies right)
+arm  seed       0       1       2       3      4+
+C       1   51.30   39.44   35.12   36.76   39.99
+C       2   50.56   38.35   36.03   37.09   39.18
+C       3   49.94   37.18   35.74   34.84   39.28
+CH      1   58.84   44.62   42.73   42.80   45.38
+CH      2   57.02   40.49   40.53   38.89   41.53
+CH      3   55.48   41.43   41.58   41.21   43.70
+GRU     1   48.61   41.58   41.15   40.48   43.46
+GRU     2   60.91   48.12   47.66   45.32   50.04
+GRU     3   44.93   38.80   36.27   36.96   39.61
+
+Questions about things told, fresh, from rest, by the number of turns since it was last told or changed (per cent of replies right)
+arm  seed     1-2     3-5    6-10     11+
+C       1   66.89   45.51   32.37   25.00
+C       2   66.49   45.00   32.98   26.67
+C       3   64.65   43.10   31.24   21.11
+CH      1   69.19   55.38   42.46   28.89
+CH      2   67.07   50.61   40.79   31.67
+CH      3   68.56   53.15   37.38   26.11
+GRU     1   65.26   47.48   34.87   25.00
+GRU     2   79.16   59.41   42.30   37.78
+GRU     3   60.50   44.53   32.07   27.78
+
+Questions about things told, long, from rest, by the number of turns since it was last told or changed (per cent of replies right)
+arm  seed     1-2     3-5    6-10     11+
+C       1   58.06   35.26   28.82   24.15
+C       2   58.25   34.48   27.57   23.71
+C       3   55.13   35.52   28.29   24.78
+CH      1   61.91   45.26   34.91   30.06
+CH      2   58.39   41.87   32.03   28.36
+CH      3   60.08   42.25   32.60   27.80
+GRU     1   58.88   39.27   29.88   27.30
+GRU     2   68.13   47.46   36.38   31.70
+GRU     3   54.19   35.93   27.50   23.65
+
+The memory cells' switches after practice, by layer, on 16 readers x 512 characters from rest (look() in circuit_lang3.py): the median of a gate's average over what it was built to average; the share of small steps a switch is more than half open; the 10th, 50th and 90th per cent points of the holding times in beats; for the looped layer (3) its other cells' mean gate. And the gain the output voltages are read with (8 at the start)
+  CH s1: {'1': {'gate_over_built': 1.0, 'more_than_half_open': 6e-05, 'hold_10_50_90': [30.4, 381.3, 2888.1]}, '2': {'gate_over_built': 0.981, 'more_than_half_open': 7e-05, 'hold_10_50_90': [36.9, 584.1, 3138.0]}, '3': {'gate_over_built': 1.076, 'more_than_half_open': 0.00012, 'hold_10_50_90': [35.4, 200.9, 1845.1]}, '4': {'gate_over_built': 1.01, 'more_than_half_open': 0.00019, 'hold_10_50_90': [31.5, 302.3, 2782.9]}}; output gain 31.413
+  CH s2: {'1': {'gate_over_built': 1.006, 'more_than_half_open': 0.00013, 'hold_10_50_90': [27.0, 200.4, 3128.5]}, '2': {'gate_over_built': 0.985, 'more_than_half_open': 0.00014, 'hold_10_50_90': [30.0, 273.8, 2454.0]}, '3': {'gate_over_built': 0.987, 'more_than_half_open': 0.00012, 'hold_10_50_90': [31.3, 321.9, 3349.0]}, '4': {'gate_over_built': 0.996, 'more_than_half_open': 9e-05, 'hold_10_50_90': [39.6, 339.8, 2025.2]}}; output gain 33.161
+  CH s3: {'1': {'gate_over_built': 0.994, 'more_than_half_open': 0.00031, 'hold_10_50_90': [25.8, 174.8, 2234.0]}, '2': {'gate_over_built': 1.074, 'more_than_half_open': 0.00022, 'hold_10_50_90': [22.9, 202.1, 3050.1]}, '3': {'gate_over_built': 1.033, 'more_than_half_open': 0.00033, 'hold_10_50_90': [20.8, 302.5, 2839.7]}, '4': {'gate_over_built': 1.0, 'more_than_half_open': 0.00012, 'hold_10_50_90': [22.6, 232.2, 2253.3]}}; output gain 31.015
+
+MARKS (each on every one of seeds 1-3; fresh sessions from rest, questions about things told, unless said)
+  V0  from rest and carried on agree within 10 points, by arm: C [56.14, 55.85, 53.95] / [56.17, 55.85, 53.97]: PASS; CH [61.53, 58.77, 59.9] / [61.49, 58.77, 59.93]: PASS; CK [] / []: not all in; CKH [] / []: not all in; GRU [56.04, 68.62, 52.15] / [55.98, 68.51, 52.09]: PASS
+  M1  hold switches help the cascade: CH [61.53, 58.77, 59.9] is 5 points or more above C [56.14, 55.85, 53.95]: FAIL
+  M2  a looped layer helps the cascade: CK [] is 5 points or more above C [56.14, 55.85, 53.95]: not all in
+  M3  the loop does what a cascade cannot: on the state threads CK [] is 10 points or more above C [54.41, 54.56, 52.99]: not all in
+  M4  and it is the loop that does it: with the register cut CK's state threads [] are 10 points or more below whole []: not all in
+  M5  switches keep things longer: at 11 turns or more since a thing was told CH [28.89, 31.67, 26.11] is 10 points or more above C [25.0, 26.67, 21.11]: FAIL
+  M6  both together are best: CKH [] is 10 points or more above C [56.14, 55.85, 53.95] and no lower than the better of C, CH and CK []: not all in
+  M7  near the GRU: CKH [] is within 5 points of the GRU [56.04, 68.62, 52.15] or above it: not all in
+  M8  the wording is not paid for it: the bits a character of CH [0.1592, 0.1625, 0.159], CK [] and CKH [] are each within 0.02 of C's [0.1645, 0.1693, 0.1683] or below: not all in
+
+A session typed to seed 1 of each arm, from rest (the line typed; the right reply; each arm's reply)
+  Hello.
+      right: Hello!
+      C    : Hello!
+      CH   : Hello!
+      GRU  : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      C    : Okay, your dog's name is Rex.
+      CH   : Okay, your dog's name is Rex.
+      GRU  : Okay, your dog's name is Rex.
+  I have three apples.
+      right: Okay, you have three apples.
+      C    : Okay, you have three apples.
+      CH   : Okay, you have three apples.
+      GRU  : Okay, you have three apples.
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      C    : Okay, the ball is under the left cup.
+      CH   : Okay, the ball is under the left cup.
+      GRU  : Okay, the ball is under the left cup.
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      C    : Your dog's name is Teddy.    <- wrong
+      CH   : Your dog's name is Rex.
+      GRU  : Your dog's name is Rex.
+  I swap the left cup and the right cup.
+      right: Okay.
+      C    : Okay.
+      CH   : Okay.
+      GRU  : Okay.
+  I get two more apples.
+      right: Okay.
+      C    : Okay.
+      CH   : Okay.
+      GRU  : Okay.
+  Where is the ball?
+      right: The ball is under the right cup.
+      C    : The ball is under the left cup.    <- wrong
+      CH   : The ball is under the left cup.    <- wrong
+      GRU  : The ball is under the right cup.
+  How many apples do I have?
+      right: You have five apples.
+      C    : You have three apples.    <- wrong
+      CH   : You have three apples.    <- wrong
+      GRU  : You have three apples.    <- wrong
+  No, my dog's name is Max.
+      right: Okay, your dog's name is Max.
+      C    : Okay, your dog's name is Max.
+      CH   : Okay, your dog's name is Max.
+      GRU  : Okay, your dog's name is Max.
+  Thank you.
+      right: You are welcome.
+      C    : You are welcome.
+      CH   : You are welcome.
+      GRU  : You are welcome.
+  I swap the right cup and the middle cup.
+      right: Okay.
+      C    : Okay.
+      CH   : Okay.
+      GRU  : Okay.
+  What is my dog called?
+      right: Your dog's name is Max.
+      C    : Your dog's name is Milo.    <- wrong
+      CH   : Your dog's name is Max.
+      GRU  : Your dog's name is Max.
+  Which cup is the ball under?
+      right: The ball is under the middle cup.
+      C    : The ball is under the middle cup.
+      CH   : The ball is under the middle cup.
+      GRU  : The ball is under the right cup.    <- wrong
+  Where do I live?
+      right: I don't know.
+      C    : You live in Mildura.    <- wrong
+      CH   : You live in Mackay.    <- wrong
+      GRU  : I don't know.
+

@@ -1,0 +1,22 @@
+circuit_state2e E1 s1: 87,487 trainable, 153 cells; 2000 updates of 64 streams x 32 beats, lr 0.02
+16:34:56 E1 s1 update   100/2000  loss 1.0224 (39.56% right)  0.037 s/update
+16:35:00 E1 s1 update   200/2000  loss 0.9597 (44.23% right)  0.037 s/update
+16:35:04 E1 s1 update   300/2000  loss 0.9343 (46.35% right)  0.037 s/update
+16:35:07 E1 s1 update   400/2000  loss 0.9355 (47.24% right)  0.037 s/update
+16:35:11 E1 s1 update   500/2000  loss 0.9150 (49.28% right)  0.037 s/update
+16:35:14 E1 s1 update   600/2000  loss 0.9288 (47.81% right)  0.036 s/update
+16:35:18 E1 s1 update   700/2000  loss 0.9263 (48.90% right)  0.036 s/update
+16:35:21 E1 s1 update   800/2000  loss 0.8930 (50.80% right)  0.036 s/update
+16:35:25 E1 s1 update   900/2000  loss 0.8722 (53.22% right)  0.036 s/update
+16:35:28 E1 s1 update  1000/2000  loss 0.8766 (53.19% right)  0.036 s/update
+16:35:32 E1 s1 update  1100/2000  loss 0.8119 (57.81% right)  0.035 s/update
+16:35:35 E1 s1 update  1200/2000  loss 0.8811 (55.27% right)  0.035 s/update
+16:35:39 E1 s1 update  1300/2000  loss 0.8600 (54.37% right)  0.035 s/update
+16:35:42 E1 s1 update  1400/2000  loss 0.8209 (57.80% right)  0.035 s/update
+16:35:45 E1 s1 update  1500/2000  loss 0.7850 (60.95% right)  0.035 s/update
+16:35:49 E1 s1 update  1600/2000  loss 0.7503 (66.88% right)  0.035 s/update
+16:35:52 E1 s1 update  1700/2000  loss 0.7248 (67.58% right)  0.035 s/update
+16:35:56 E1 s1 update  1800/2000  loss 0.5501 (81.21% right)  0.035 s/update
+16:35:59 E1 s1 update  1900/2000  loss 0.4529 (85.90% right)  0.035 s/update
+16:36:03 E1 s1 update  2000/2000  loss 0.3139 (93.11% right)  0.035 s/update
+[E1 s1 u2000] start 0.9589 bands {'1-32': 92.61, '33-64': 78.89, '65-128': 65.52, '129-256': 47.97} loop cut {'1-32': 35.97, '33-64': 33.09, '65-128': 31.8, '129-256': 34.07} long {'streams': 200, 'beats': 2048, 'late_pct': 34.261, 'all_pct': 39.063, 'perfect_streams': 0}

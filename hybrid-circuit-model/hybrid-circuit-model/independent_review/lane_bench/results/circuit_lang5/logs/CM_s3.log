@@ -1,0 +1,14 @@
+circuit_lang3 CM s3: 995,651 trained numbers, size 151; 6,000 updates of 64 readers x 256 characters, lr 0.0008
+17:11:36 CM s3 update   500/6000  practice 0.2478 bits  told-questions 8.43%  0.432 s/update
+17:15:10 CM s3 update  1000/6000  practice 0.2125 bits  told-questions 26.16%  0.429 s/update
+17:18:44 CM s3 update  1500/6000  practice 0.2010 bits  told-questions 30.23%  0.429 s/update
+17:22:19 CM s3 update  2000/6000  practice 0.1949 bits  told-questions 28.2%  0.429 s/update
+17:25:51 CM s3 update  2500/6000  practice 0.1894 bits  told-questions 34.3%  0.428 s/update
+17:27:30 CM s3 update  3000/6000  practice 0.1847 bits  told-questions 37.21%  0.390 s/update
+17:29:08 CM s3 update  3500/6000  practice 0.1813 bits  told-questions 40.99%  0.362 s/update
+17:30:47 CM s3 update  4000/6000  practice 0.1782 bits  told-questions 44.48%  0.342 s/update
+17:32:25 CM s3 update  4500/6000  practice 0.1743 bits  told-questions 45.93%  0.326 s/update
+17:34:04 CM s3 update  5000/6000  practice 0.1730 bits  told-questions 48.26%  0.313 s/update
+17:35:42 CM s3 update  5500/6000  practice 0.1700 bits  told-questions 50.0%  0.302 s/update
+17:37:20 CM s3 update  6000/6000  practice 0.1707 bits  told-questions 53.2%  0.293 s/update
+[CM_s3] from rest: told 54.83% long 40.16% bits 0.1698; carried on: told 54.79% long 40.19% bits 0.1701

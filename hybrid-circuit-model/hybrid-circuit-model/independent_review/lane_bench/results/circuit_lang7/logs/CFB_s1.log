@@ -1,0 +1,14 @@
+circuit_lang3 CFB s1: 1,000,559 trained numbers, size 151; 6,000 updates of 64 readers x 256 characters, lr 0.00032
+08:29:18 CFB s1 update   500/6000  practice 0.1941 bits  told-questions 56.1%  0.988 s/update
+08:37:35 CFB s1 update  1000/6000  practice 0.1742 bits  told-questions 71.8%  0.991 s/update
+08:46:00 CFB s1 update  1500/6000  practice 0.1661 bits  told-questions 73.84%  0.997 s/update
+08:54:27 CFB s1 update  2000/6000  practice 0.1615 bits  told-questions 75.29%  1.001 s/update
+09:02:54 CFB s1 update  2500/6000  practice 0.1563 bits  told-questions 76.16%  1.004 s/update
+09:11:22 CFB s1 update  3000/6000  practice 0.1533 bits  told-questions 77.03%  1.006 s/update
+09:19:45 CFB s1 update  3500/6000  practice 0.1523 bits  told-questions 78.2%  1.006 s/update
+09:28:15 CFB s1 update  4000/6000  practice 0.1493 bits  told-questions 81.4%  1.008 s/update
+09:36:46 CFB s1 update  4500/6000  practice 0.1486 bits  told-questions 79.94%  1.009 s/update
+09:45:12 CFB s1 update  5000/6000  practice 0.1480 bits  told-questions 82.56%  1.010 s/update
+09:53:36 CFB s1 update  5500/6000  practice 0.1471 bits  told-questions 82.27%  1.010 s/update
+10:01:58 CFB s1 update  6000/6000  practice 0.1470 bits  told-questions 83.72%  1.009 s/update
+[CFB_s1] from rest: told 80.1% (cups, count, light: 74.24%) not-told 94.16% long 68.58% bits 0.1465; carried on: told 80.12%; loop cut: cups, count, light 70.77%; reset held shut: not-told 14.58%

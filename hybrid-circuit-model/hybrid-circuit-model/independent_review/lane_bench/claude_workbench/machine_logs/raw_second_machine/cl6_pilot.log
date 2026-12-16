@@ -1,0 +1,23 @@
+05:36:07 4 runs to do, 1 at a time
+05:39:12 ended rc=0 pilotCF_s7_lr0.002; 3 waiting, 0 running
+05:42:27 ended rc=0 pilotCFH_s7_lr0.002; 2 waiting, 0 running
+05:45:32 ended rc=0 pilotCF_s7_lr0.005; 1 waiting, 0 running
+05:48:47 ended rc=0 pilotCFH_s7_lr0.005; 0 waiting, 0 running
+05:48:47 all ended; 0 with a non-zero return code
+05:48:47 2 runs to do, 1 at a time
+05:51:52 ended rc=0 pilotCF_s7_lr0.0008; 1 waiting, 0 running
+05:55:07 ended rc=0 pilotCFH_s7_lr0.0008; 0 waiting, 0 running
+05:55:07 all ended; 0 with a non-zero return code
+05:55:07 2 runs to do, 1 at a time
+05:58:12 ended rc=0 pilotCF_s7_lr0.00032; 1 waiting, 0 running
+06:01:27 ended rc=0 pilotCFH_s7_lr0.00032; 0 waiting, 0 running
+06:01:27 all ended; 0 with a non-zero return code
+  CF links' own lr 0.00032: 0.1989 bits (600 updates, 179 s)
+  CF links' own lr 0.0008: 0.2009 bits (600 updates, 178 s)
+  CF links' own lr 0.002: 0.2027 bits (600 updates, 178 s)
+  CF links' own lr 0.005: 0.2084 bits (600 updates, 179 s)
+  CFH links' own lr 0.00032: 0.1959 bits (600 updates, 189 s)
+  CFH links' own lr 0.0008: 0.1961 bits (600 updates, 189 s)
+  CFH links' own lr 0.002: 0.1982 bits (600 updates, 190 s)
+  CFH links' own lr 0.005: 0.2134 bits (600 updates, 190 s)
+the links' rates for the marked runs: {'CF': 0.00032, 'CFH': 0.00032}

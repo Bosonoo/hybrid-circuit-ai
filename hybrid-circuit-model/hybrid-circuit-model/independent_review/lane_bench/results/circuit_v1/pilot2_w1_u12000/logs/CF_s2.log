@@ -1,0 +1,28 @@
+20:57:04 v1 set pilot2_w1_u12000: arm CF, seed 2, 1,000,000 numbers asked, plan 12000x64x256, lr 0.125, picture world 1
+circuit_v1_long CF s2: 1,001,587 trained numbers, size 152; updates 1 to 12,000 of 12,000, plan 12000x64x256, lr 0.125, the links' own 0.00032
+20:57:07 CF s2 stage 1 from update 1: 64 readers x 256 characters (the plan)
+21:04:02 CF s2 update    500/12000  practice 0.2238 bits  told-questions 45.19%  0.830 s/update
+21:10:56 CF s2 update   1000/12000  practice 0.1942 bits  told-questions 60.37%  0.828 s/update
+21:17:48 CF s2 update   1500/12000  practice 0.1832 bits  told-questions 62.59%  0.827 s/update
+21:24:42 CF s2 update   2000/12000  practice 0.1776 bits  told-questions 67.04%  0.827 s/update
+21:31:36 CF s2 update   2500/12000  practice 0.1720 bits  told-questions 70.37%  0.827 s/update
+21:38:29 CF s2 update   3000/12000  practice 0.1696 bits  told-questions 68.15%  0.827 s/update
+21:45:22 CF s2 update   3500/12000  practice 0.1679 bits  told-questions 71.11%  0.827 s/update
+21:52:15 CF s2 update   4000/12000  practice 0.1642 bits  told-questions 71.85%  0.827 s/update
+21:59:08 CF s2 update   4500/12000  practice 0.1626 bits  told-questions 73.7%  0.827 s/update
+22:06:01 CF s2 update   5000/12000  practice 0.1623 bits  told-questions 75.56%  0.827 s/update
+22:12:54 CF s2 update   5500/12000  practice 0.1604 bits  told-questions 74.81%  0.827 s/update
+22:19:47 CF s2 update   6000/12000  practice 0.1586 bits  told-questions 74.44%  0.827 s/update
+22:26:39 CF s2 update   6500/12000  practice 0.1578 bits  told-questions 76.67%  0.826 s/update
+22:33:32 CF s2 update   7000/12000  practice 0.1566 bits  told-questions 77.04%  0.826 s/update
+22:40:25 CF s2 update   7500/12000  practice 0.1543 bits  told-questions 74.44%  0.826 s/update
+22:47:16 CF s2 update   8000/12000  practice 0.1541 bits  told-questions 78.52%  0.826 s/update
+22:54:08 CF s2 update   8500/12000  practice 0.1539 bits  told-questions 76.67%  0.826 s/update
+23:04:07 CF s2 update   9000/12000  practice 0.1533 bits  told-questions 78.15%  0.847 s/update
+23:14:00 CF s2 update   9500/12000  practice 0.1514 bits  told-questions 81.11%  0.864 s/update
+23:20:49 CF s2 update  10000/12000  practice 0.1528 bits  told-questions 80.74%  0.862 s/update
+23:31:46 CF s2 update  10500/12000  practice 0.1523 bits  told-questions 82.59%  0.884 s/update
+23:40:22 CF s2 update  11000/12000  practice 0.1501 bits  told-questions 82.22%  0.890 s/update
+23:47:16 CF s2 update  11500/12000  practice 0.1517 bits  told-questions 81.11%  0.888 s/update
+23:54:09 CF s2 update  12000/12000  practice 0.1501 bits  told-questions 83.33%  0.885 s/update
+[pilot2_w1_u12000 CF_s2] from rest: told 80.68% (11 turns or more: 57.3%) not-told 86.7% long 68.54% bits 0.1564; drawn from what was told 72.93% (after a change 73.05%), asked outright 87.57% (held-back pictures 0.0%); carried on: told 80.7%; opened again: 6 of 6 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.02%

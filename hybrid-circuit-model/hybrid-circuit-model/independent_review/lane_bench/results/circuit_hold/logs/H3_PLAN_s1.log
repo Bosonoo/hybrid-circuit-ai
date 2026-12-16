@@ -1,0 +1,22 @@
+circuit_plan H3 s1: 202,742 trainable, 11 lanes, 6 answers; 2000 updates of 64 streams x 48 beats, lr 0.02
+22:15:11 H3 s1 update   100/2000  loss 0.6420 (81.49% right)  0.823 s/update
+22:16:35 H3 s1 update   200/2000  loss 0.1093 (98.46% right)  0.827 s/update
+22:17:58 H3 s1 update   300/2000  loss 0.0430 (99.92% right)  0.831 s/update
+22:19:24 H3 s1 update   400/2000  loss 0.0241 (100.00% right)  0.838 s/update
+22:20:51 H3 s1 update   500/2000  loss 0.0167 (100.00% right)  0.844 s/update
+22:22:17 H3 s1 update   600/2000  loss 0.0118 (100.00% right)  0.847 s/update
+22:23:40 H3 s1 update   700/2000  loss 0.5225 (81.58% right)  0.844 s/update
+22:25:03 H3 s1 update   800/2000  loss 0.5046 (82.72% right)  0.843 s/update
+22:26:27 H3 s1 update   900/2000  loss 0.3604 (88.21% right)  0.842 s/update
+22:27:50 H3 s1 update  1000/2000  loss 0.1914 (95.17% right)  0.841 s/update
+22:29:15 H3 s1 update  1100/2000  loss 0.0942 (98.63% right)  0.841 s/update
+22:30:37 H3 s1 update  1200/2000  loss 0.0613 (99.89% right)  0.840 s/update
+22:32:19 H3 s1 update  1300/2000  loss 0.0521 (99.81% right)  0.854 s/update
+22:34:03 H3 s1 update  1400/2000  loss 0.0366 (99.99% right)  0.867 s/update
+22:35:24 H3 s1 update  1500/2000  loss 0.0302 (99.99% right)  0.863 s/update
+22:37:08 H3 s1 update  1600/2000  loss 0.0264 (100.00% right)  0.874 s/update
+22:38:32 H3 s1 update  1700/2000  loss 0.0239 (100.00% right)  0.872 s/update
+22:40:20 H3 s1 update  1800/2000  loss 0.0220 (100.00% right)  0.884 s/update
+22:41:41 H3 s1 update  1900/2000  loss 0.0209 (100.00% right)  0.880 s/update
+22:43:02 H3 s1 update  2000/2000  loss 0.0198 (100.00% right)  0.877 s/update
+[H3 PLAN s1] normal {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0, 'all': 100.0, 'shapes': 4279, 'whole_shapes_pct': 100.0} slow {'1-32': 99.86, '33-64': 99.89, '65-128': 99.91, '129-256': 99.73, 'all': 99.81, 'shapes': 1954, 'whole_shapes_pct': 99.13}

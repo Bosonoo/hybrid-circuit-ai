@@ -1,0 +1,27 @@
+13:22:53 6 runs to do, 2 at a time
+13:27:28 ended rc=0 pilotCA_s7_lr0.002; 4 waiting, 1 running
+13:29:08 ended rc=0 pilotCT_s7_lr0.002; 3 waiting, 1 running
+13:31:43 ended rc=0 pilotCM_s7_lr0.002; 2 waiting, 1 running
+13:33:33 ended rc=0 pilotCA_s7_lr0.005; 1 waiting, 1 running
+13:37:53 ended rc=0 pilotCT_s7_lr0.005; 0 waiting, 1 running
+13:37:53 ended rc=0 pilotCM_s7_lr0.005; 0 waiting, 0 running
+13:37:53 all ended; 0 with a non-zero return code
+13:37:53 3 runs to do, 2 at a time
+13:42:33 ended rc=0 pilotCA_s7_lr0.0125; 1 waiting, 1 running
+13:44:13 ended rc=0 pilotCT_s7_lr0.0008; 0 waiting, 1 running
+13:45:28 ended rc=0 pilotCM_s7_lr0.0008; 0 waiting, 0 running
+13:45:28 all ended; 0 with a non-zero return code
+13:45:28 1 runs to do, 2 at a time
+13:47:33 ended rc=0 pilotCM_s7_lr0.00032; 0 waiting, 0 running
+13:47:33 all ended; 0 with a non-zero return code
+  CA clump lr 0.002: 0.2584 bits (600 updates, 265 s)
+  CA clump lr 0.005: 0.2564 bits (600 updates, 258 s)
+  CA clump lr 0.0125: 0.2567 bits (600 updates, 271 s)
+  CM clump lr 0.00032: 0.2525 bits (600 updates, 119 s)
+  CM clump lr 0.0008: 0.2483 bits (600 updates, 168 s)
+  CM clump lr 0.002: 0.2501 bits (600 updates, 246 s)
+  CM clump lr 0.005: 0.2551 bits (600 updates, 251 s)
+  CT clump lr 0.0008: 0.2450 bits (600 updates, 370 s)
+  CT clump lr 0.002: 0.2401 bits (600 updates, 364 s)
+  CT clump lr 0.005: 0.2410 bits (600 updates, 361 s)
+clump rates for the marked runs: {'CA': 0.005, 'CT': 0.002, 'CM': 0.0008}

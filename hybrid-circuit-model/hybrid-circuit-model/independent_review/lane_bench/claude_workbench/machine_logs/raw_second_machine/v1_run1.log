@@ -1,0 +1,25 @@
+nohup: ignoring input
+2026-12-15 05:26:39 UTC the marked runs: rate 0.125, plan 28000x64x256,28000x64x256
+05:26:40 3 runs side by side
+06:04:00 ended rc=-15 CH_s1; 2 running
+06:04:00 ended rc=-15 CH_s2; 1 running
+06:04:00 ended rc=-15 CH_s3; 0 running
+06:04:00 all ended; 3 with a non-zero return code
+v1, set run1 (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+Short runs to choose a rate (not marked): practice bits a character over their last hundred updates
+  CH   s7 lr 0.05    0.2391  (600 updates, 0.463 s/update)
+  CH   s7 lr 0.125   0.2309  (600 updates, 0.464 s/update)
+  CH   s7 lr 0.3125  0.2670  (600 updates, 0.464 s/update)
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+
+
+THE STAGES AND THE BAR (circuit_v1_long.py; pass_marks_v1_run1.txt)
+
+2026-12-15 06:04:00 UTC the marked runs ended
+nohup: ignoring input
+2026-12-15 15:16:04 UTC the marked runs of set run1, arm CH: rate 0.125, plan 28000x64x256,28000x64x256
+15:16:05 3 runs side by side

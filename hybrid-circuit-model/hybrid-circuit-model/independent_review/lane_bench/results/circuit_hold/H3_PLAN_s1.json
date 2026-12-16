@@ -1,0 +1,142 @@
+{
+ "task": "PLAN",
+ "arm": "H3",
+ "seed": 1,
+ "updates": 2000,
+ "trained": 112326,
+ "widths": [
+  32,
+  132
+ ],
+ "gain": 115.388,
+ "log": [
+  {
+   "update": 100,
+   "loss": 0.642,
+   "right_pct": 81.49
+  },
+  {
+   "update": 200,
+   "loss": 0.1093,
+   "right_pct": 98.46
+  },
+  {
+   "update": 300,
+   "loss": 0.043,
+   "right_pct": 99.92
+  },
+  {
+   "update": 400,
+   "loss": 0.0241,
+   "right_pct": 100.0
+  },
+  {
+   "update": 500,
+   "loss": 0.0167,
+   "right_pct": 100.0
+  },
+  {
+   "update": 600,
+   "loss": 0.0118,
+   "right_pct": 100.0
+  },
+  {
+   "update": 700,
+   "loss": 0.5225,
+   "right_pct": 81.58
+  },
+  {
+   "update": 800,
+   "loss": 0.5046,
+   "right_pct": 82.72
+  },
+  {
+   "update": 900,
+   "loss": 0.3604,
+   "right_pct": 88.21
+  },
+  {
+   "update": 1000,
+   "loss": 0.1914,
+   "right_pct": 95.17
+  },
+  {
+   "update": 1100,
+   "loss": 0.0942,
+   "right_pct": 98.63
+  },
+  {
+   "update": 1200,
+   "loss": 0.0613,
+   "right_pct": 99.89
+  },
+  {
+   "update": 1300,
+   "loss": 0.0521,
+   "right_pct": 99.81
+  },
+  {
+   "update": 1400,
+   "loss": 0.0366,
+   "right_pct": 99.99
+  },
+  {
+   "update": 1500,
+   "loss": 0.0302,
+   "right_pct": 99.99
+  },
+  {
+   "update": 1600,
+   "loss": 0.0264,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1700,
+   "loss": 0.0239,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1800,
+   "loss": 0.022,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1900,
+   "loss": 0.0209,
+   "right_pct": 100.0
+  },
+  {
+   "update": 2000,
+   "loss": 0.0198,
+   "right_pct": 100.0
+  }
+ ],
+ "seconds": 1753.2,
+ "normal": {
+  "1-32": 100.0,
+  "33-64": 100.0,
+  "65-128": 100.0,
+  "129-256": 100.0,
+  "all": 100.0,
+  "shapes": 4279,
+  "whole_shapes_pct": 100.0
+ },
+ "slow": {
+  "1-32": 99.86,
+  "33-64": 99.89,
+  "65-128": 99.91,
+  "129-256": 99.73,
+  "all": 99.81,
+  "shapes": 1954,
+  "whole_shapes_pct": 99.13
+ },
+ "normal_cut": {
+  "1-32": 62.77,
+  "33-64": 59.45,
+  "65-128": 58.44,
+  "129-256": 59.4,
+  "all": 59.59,
+  "shapes": 4279,
+  "whole_shapes_pct": 6.36
+ }
+}

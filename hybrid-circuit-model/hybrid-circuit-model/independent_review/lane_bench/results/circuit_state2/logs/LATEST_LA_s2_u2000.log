@@ -1,0 +1,22 @@
+circuit_state2 LATEST LA s2: 93,301 trainable, 6 lanes, 5 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+15:22:24 LATEST LA s2 update   100/2000  loss 0.6388 (83.96% right)  0.648 s/update
+15:23:26 LATEST LA s2 update   200/2000  loss 0.0171 (99.92% right)  0.637 s/update
+15:24:31 LATEST LA s2 update   300/2000  loss 0.0060 (100.00% right)  0.640 s/update
+15:25:36 LATEST LA s2 update   400/2000  loss 0.0036 (100.00% right)  0.643 s/update
+15:26:41 LATEST LA s2 update   500/2000  loss 0.0022 (100.00% right)  0.644 s/update
+15:27:42 LATEST LA s2 update   600/2000  loss 0.0013 (100.00% right)  0.638 s/update
+15:28:43 LATEST LA s2 update   700/2000  loss 0.0008 (100.00% right)  0.634 s/update
+15:29:46 LATEST LA s2 update   800/2000  loss 0.0006 (100.00% right)  0.634 s/update
+15:30:48 LATEST LA s2 update   900/2000  loss 0.0005 (100.00% right)  0.632 s/update
+15:31:49 LATEST LA s2 update  1000/2000  loss 0.0004 (100.00% right)  0.630 s/update
+15:32:50 LATEST LA s2 update  1100/2000  loss 0.0004 (100.00% right)  0.628 s/update
+15:33:52 LATEST LA s2 update  1200/2000  loss 0.0003 (100.00% right)  0.627 s/update
+15:34:54 LATEST LA s2 update  1300/2000  loss 0.0003 (100.00% right)  0.627 s/update
+15:35:55 LATEST LA s2 update  1400/2000  loss 0.0003 (100.00% right)  0.625 s/update
+15:37:05 LATEST LA s2 update  1500/2000  loss 0.0003 (100.00% right)  0.631 s/update
+15:38:16 LATEST LA s2 update  1600/2000  loss 0.0003 (100.00% right)  0.635 s/update
+15:39:24 LATEST LA s2 update  1700/2000  loss 0.0003 (100.00% right)  0.638 s/update
+15:40:34 LATEST LA s2 update  1800/2000  loss 0.0002 (100.00% right)  0.642 s/update
+15:41:43 LATEST LA s2 update  1900/2000  loss 0.0002 (100.00% right)  0.644 s/update
+15:42:54 LATEST LA s2 update  2000/2000  loss 0.0002 (100.00% right)  0.648 s/update
+[LATEST LA s2 u2000] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} loop cut {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0}

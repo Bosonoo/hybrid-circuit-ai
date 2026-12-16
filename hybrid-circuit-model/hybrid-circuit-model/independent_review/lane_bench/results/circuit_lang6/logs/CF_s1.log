@@ -1,0 +1,14 @@
+circuit_lang3 CF s1: 1,002,415 trained numbers, size 154; 6,000 updates of 64 readers x 256 characters, lr 0.00032
+06:08:11 CF s1 update   500/6000  practice 0.1989 bits  told-questions 58.43%  0.436 s/update
+06:11:46 CF s1 update  1000/6000  practice 0.1784 bits  told-questions 67.44%  0.433 s/update
+06:15:22 CF s1 update  1500/6000  practice 0.1732 bits  told-questions 66.86%  0.432 s/update
+06:18:57 CF s1 update  2000/6000  practice 0.1689 bits  told-questions 74.71%  0.432 s/update
+06:22:32 CF s1 update  2500/6000  practice 0.1642 bits  told-questions 75.87%  0.431 s/update
+06:26:07 CF s1 update  3000/6000  practice 0.1616 bits  told-questions 73.26%  0.431 s/update
+06:29:42 CF s1 update  3500/6000  practice 0.1600 bits  told-questions 75.0%  0.431 s/update
+06:33:17 CF s1 update  4000/6000  practice 0.1566 bits  told-questions 77.33%  0.431 s/update
+06:36:53 CF s1 update  4500/6000  practice 0.1556 bits  told-questions 77.33%  0.431 s/update
+06:40:28 CF s1 update  5000/6000  practice 0.1551 bits  told-questions 77.91%  0.431 s/update
+06:44:03 CF s1 update  5500/6000  practice 0.1534 bits  told-questions 80.52%  0.431 s/update
+06:47:38 CF s1 update  6000/6000  practice 0.1534 bits  told-questions 81.1%  0.431 s/update
+[CF_s1] from rest: told 78.04% (11 turns or more 51.67%) long 64.87% bits 0.1526; carried on: told 78.06%; links wiped at line ends: told 0.0%; bank cut: told 0.0%

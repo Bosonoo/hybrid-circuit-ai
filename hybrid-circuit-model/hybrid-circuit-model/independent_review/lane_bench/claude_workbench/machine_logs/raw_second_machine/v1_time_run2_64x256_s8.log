@@ -1,0 +1,5 @@
+06:54:30 v1 set run2: arm CF, seed 8, 5,000,000 numbers asked, plan 12000x64x256, lr 0.125
+circuit_v1_long CF s8: 5,004,047 trained numbers, size 405; updates 1 to 100 of 12,000, plan 12000x64x256, lr 0.125, the links' own 0.00032
+06:54:34 CF s8 stage 1 from update 1: 64 readers x 256 characters (the plan)
+06:55:24 CF s8 update    100/12000  practice 1.7079 bits  told-questions 6.3%  0.502 s/update
+[run2 time64x256CF_s8_lr0.00032] practice bits, updates 1-100: 1.7079; 0.502 s/update; 7.37 GB of the card at most

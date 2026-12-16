@@ -1,0 +1,22 @@
+circuit_state TOGGLE L s2: 85,810 trainable, 3 lanes, 2 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+14:34:39 TOGGLE L s2 update   100/2000  loss 0.6930 (51.01% right)  0.695 s/update
+14:35:46 TOGGLE L s2 update   200/2000  loss 0.6888 (51.88% right)  0.683 s/update
+14:36:56 TOGGLE L s2 update   300/2000  loss 0.6569 (53.84% right)  0.691 s/update
+14:38:07 TOGGLE L s2 update   400/2000  loss 0.6143 (56.05% right)  0.693 s/update
+14:39:12 TOGGLE L s2 update   500/2000  loss 0.5901 (58.23% right)  0.685 s/update
+14:40:18 TOGGLE L s2 update   600/2000  loss 0.5543 (60.96% right)  0.681 s/update
+14:41:23 TOGGLE L s2 update   700/2000  loss 0.5218 (62.30% right)  0.676 s/update
+14:42:30 TOGGLE L s2 update   800/2000  loss 0.5025 (64.69% right)  0.675 s/update
+14:43:34 TOGGLE L s2 update   900/2000  loss 0.4788 (65.06% right)  0.673 s/update
+14:44:39 TOGGLE L s2 update  1000/2000  loss 0.4683 (64.92% right)  0.669 s/update
+14:45:43 TOGGLE L s2 update  1100/2000  loss 0.4537 (68.22% right)  0.667 s/update
+14:46:46 TOGGLE L s2 update  1200/2000  loss 0.4364 (68.18% right)  0.664 s/update
+14:47:50 TOGGLE L s2 update  1300/2000  loss 0.4159 (70.88% right)  0.662 s/update
+14:48:53 TOGGLE L s2 update  1400/2000  loss 0.4028 (71.77% right)  0.660 s/update
+14:49:53 TOGGLE L s2 update  1500/2000  loss 0.3988 (71.64% right)  0.656 s/update
+14:50:56 TOGGLE L s2 update  1600/2000  loss 0.3956 (71.06% right)  0.654 s/update
+14:52:03 TOGGLE L s2 update  1700/2000  loss 0.3939 (70.88% right)  0.655 s/update
+14:53:09 TOGGLE L s2 update  1800/2000  loss 0.3913 (70.38% right)  0.655 s/update
+14:54:14 TOGGLE L s2 update  1900/2000  loss 0.3886 (70.11% right)  0.655 s/update
+14:55:21 TOGGLE L s2 update  2000/2000  loss 0.3890 (70.07% right)  0.656 s/update
+[TOGGLE L s2] bands {'1-32': 70.83, '33-64': 49.86, '65-128': 49.45, '129-256': 49.71}

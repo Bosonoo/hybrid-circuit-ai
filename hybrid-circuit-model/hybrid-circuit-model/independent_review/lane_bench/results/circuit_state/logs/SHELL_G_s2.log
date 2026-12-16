@@ -1,0 +1,22 @@
+circuit_state SHELL G s2: 86,655 trainable, 5 lanes, 3 classes; 2000 updates of 64 streams x 32 beats, lr 0.001
+14:55:32 SHELL G s2 update   100/2000  loss 1.0925 (35.69% right)  0.032 s/update
+14:55:36 SHELL G s2 update   200/2000  loss 1.0783 (35.38% right)  0.033 s/update
+14:55:39 SHELL G s2 update   300/2000  loss 1.0259 (40.65% right)  0.033 s/update
+14:55:42 SHELL G s2 update   400/2000  loss 0.9945 (41.70% right)  0.033 s/update
+14:55:45 SHELL G s2 update   500/2000  loss 0.9780 (41.55% right)  0.032 s/update
+14:55:49 SHELL G s2 update   600/2000  loss 0.9622 (43.19% right)  0.032 s/update
+14:55:52 SHELL G s2 update   700/2000  loss 0.9220 (47.32% right)  0.032 s/update
+14:55:55 SHELL G s2 update   800/2000  loss 0.5828 (74.10% right)  0.032 s/update
+14:55:58 SHELL G s2 update   900/2000  loss 0.0449 (99.98% right)  0.032 s/update
+14:56:01 SHELL G s2 update  1000/2000  loss 0.0188 (100.00% right)  0.032 s/update
+14:56:04 SHELL G s2 update  1100/2000  loss 0.0122 (100.00% right)  0.032 s/update
+14:56:07 SHELL G s2 update  1200/2000  loss 0.0090 (100.00% right)  0.032 s/update
+14:56:11 SHELL G s2 update  1300/2000  loss 0.0073 (100.00% right)  0.032 s/update
+14:56:14 SHELL G s2 update  1400/2000  loss 0.0062 (100.00% right)  0.032 s/update
+14:56:17 SHELL G s2 update  1500/2000  loss 0.0054 (100.00% right)  0.032 s/update
+14:56:21 SHELL G s2 update  1600/2000  loss 0.0049 (100.00% right)  0.032 s/update
+14:56:24 SHELL G s2 update  1700/2000  loss 0.0045 (100.00% right)  0.032 s/update
+14:56:27 SHELL G s2 update  1800/2000  loss 0.0042 (100.00% right)  0.032 s/update
+14:56:30 SHELL G s2 update  1900/2000  loss 0.0040 (100.00% right)  0.032 s/update
+14:56:33 SHELL G s2 update  2000/2000  loss 0.0039 (100.00% right)  0.032 s/update
+[SHELL G s2] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0}

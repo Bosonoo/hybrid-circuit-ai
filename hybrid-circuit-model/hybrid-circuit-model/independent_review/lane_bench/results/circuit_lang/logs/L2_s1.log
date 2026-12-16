@@ -1,0 +1,14 @@
+circuit_lang L2 s1: 1,003,971 trained numbers, size 175; 6,000 updates of 64 readers x 256 characters, lr 0.125
+23:20:32 L2 s1 update   500/6000  practice 0.2493 bits  told-questions 13.95%  0.582 s/update
+23:25:28 L2 s1 update  1000/6000  practice 0.2137 bits  told-questions 20.06%  0.587 s/update
+23:30:14 L2 s1 update  1500/6000  practice 0.2006 bits  told-questions 27.33%  0.582 s/update
+23:33:44 L2 s1 update  2000/6000  practice 0.1916 bits  told-questions 32.27%  0.541 s/update
+23:36:54 L2 s1 update  2500/6000  practice 0.1886 bits  told-questions 40.12%  0.509 s/update
+23:44:24 L2 s1 update  3000/6000  practice 0.1813 bits  told-questions 47.97%  0.574 s/update
+23:52:30 L2 s1 update  3500/6000  practice 0.1777 bits  told-questions 45.06%  0.631 s/update
+23:59:51 L2 s1 update  4000/6000  practice 0.1748 bits  told-questions 51.45%  0.662 s/update
+00:05:49 L2 s1 update  4500/6000  practice 0.1715 bits  told-questions 52.62%  0.668 s/update
+00:15:28 L2 s1 update  5000/6000  practice 0.1698 bits  told-questions 55.81%  0.717 s/update
+00:25:31 L2 s1 update  5500/6000  practice 0.1672 bits  told-questions 56.4%  0.762 s/update
+00:35:03 L2 s1 update  6000/6000  practice 0.1676 bits  told-questions 53.78%  0.794 s/update
+[L2_s1] fresh 55.73% long 41.56% bits 0.1672

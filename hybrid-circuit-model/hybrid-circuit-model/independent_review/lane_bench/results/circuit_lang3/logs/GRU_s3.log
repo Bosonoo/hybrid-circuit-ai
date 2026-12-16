@@ -1,0 +1,14 @@
+circuit_lang3 GRU s3: 999,418 trained numbers, size 537; 6,000 updates of 64 readers x 256 characters, lr 0.005
+03:14:45 GRU s3 update   500/6000  practice 0.2472 bits  told-questions 17.73%  0.050 s/update
+03:15:09 GRU s3 update  1000/6000  practice 0.2169 bits  told-questions 20.06%  0.049 s/update
+03:15:33 GRU s3 update  1500/6000  practice 0.1977 bits  told-questions 21.8%  0.049 s/update
+03:15:58 GRU s3 update  2000/6000  practice 0.1871 bits  told-questions 35.17%  0.049 s/update
+03:16:22 GRU s3 update  2500/6000  practice 0.1808 bits  told-questions 33.14%  0.049 s/update
+03:16:46 GRU s3 update  3000/6000  practice 0.1763 bits  told-questions 43.02%  0.049 s/update
+03:17:11 GRU s3 update  3500/6000  practice 0.1727 bits  told-questions 46.8%  0.049 s/update
+03:17:35 GRU s3 update  4000/6000  practice 0.1702 bits  told-questions 47.67%  0.049 s/update
+03:18:00 GRU s3 update  4500/6000  practice 0.1665 bits  told-questions 44.48%  0.049 s/update
+03:18:24 GRU s3 update  5000/6000  practice 0.1650 bits  told-questions 49.13%  0.049 s/update
+03:18:48 GRU s3 update  5500/6000  practice 0.1626 bits  told-questions 55.52%  0.049 s/update
+03:19:13 GRU s3 update  6000/6000  practice 0.1634 bits  told-questions 53.49%  0.049 s/update
+[GRU_s3] from rest: told 52.15% long 39.98% bits 0.1628; carried on: told 52.09% long 39.87% bits 0.1646

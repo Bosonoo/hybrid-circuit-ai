@@ -1,0 +1,146 @@
+{
+ "task": "SHELL",
+ "arm": "LFv",
+ "seed": 1,
+ "updates": 2000,
+ "trainable": 86999,
+ "widths": [
+  48,
+  48,
+  48,
+  48,
+  16
+ ],
+ "start": {
+  "radius": 0.6232,
+  "mean_stretch": 0.5181,
+  "spread_V": 0.00135
+ },
+ "end": {
+  "radius": 0.0,
+  "mean_stretch": 0.0,
+  "spread_V": 0.00393
+ },
+ "bands": {
+  "1-32": 46.63,
+  "33-64": 34.45,
+  "65-128": 34.16,
+  "129-256": 32.43
+ },
+ "bands_cut": {
+  "1-32": 36.53,
+  "33-64": 33.41,
+  "65-128": 32.8,
+  "129-256": 34.02
+ },
+ "log": [
+  {
+   "update": 100,
+   "loss": 1.0909,
+   "right_pct": 35.55
+  },
+  {
+   "update": 200,
+   "loss": 1.0776,
+   "right_pct": 36.01
+  },
+  {
+   "update": 300,
+   "loss": 1.0227,
+   "right_pct": 39.8
+  },
+  {
+   "update": 400,
+   "loss": 0.9961,
+   "right_pct": 40.7
+  },
+  {
+   "update": 500,
+   "loss": 0.975,
+   "right_pct": 42.01
+  },
+  {
+   "update": 600,
+   "loss": 0.9628,
+   "right_pct": 42.98
+  },
+  {
+   "update": 700,
+   "loss": 0.9579,
+   "right_pct": 43.47
+  },
+  {
+   "update": 800,
+   "loss": 0.9494,
+   "right_pct": 44.18
+  },
+  {
+   "update": 900,
+   "loss": 0.9341,
+   "right_pct": 44.83
+  },
+  {
+   "update": 1000,
+   "loss": 0.9243,
+   "right_pct": 45.32
+  },
+  {
+   "update": 1100,
+   "loss": 0.9137,
+   "right_pct": 45.19
+  },
+  {
+   "update": 1200,
+   "loss": 0.9033,
+   "right_pct": 45.43
+  },
+  {
+   "update": 1300,
+   "loss": 0.8984,
+   "right_pct": 46.1
+  },
+  {
+   "update": 1400,
+   "loss": 0.8969,
+   "right_pct": 45.73
+  },
+  {
+   "update": 1500,
+   "loss": 0.8918,
+   "right_pct": 46.2
+  },
+  {
+   "update": 1600,
+   "loss": 0.8873,
+   "right_pct": 46.69
+  },
+  {
+   "update": 1700,
+   "loss": 0.8862,
+   "right_pct": 46.81
+  },
+  {
+   "update": 1800,
+   "loss": 0.8823,
+   "right_pct": 47.37
+  },
+  {
+   "update": 1900,
+   "loss": 0.8849,
+   "right_pct": 47.08
+  },
+  {
+   "update": 2000,
+   "loss": 0.8807,
+   "right_pct": 47.44
+  }
+ ],
+ "seconds": 1466.4,
+ "long": {
+  "streams": 200,
+  "beats": 2048,
+  "late_pct": 33.379,
+  "all_pct": 33.622,
+  "perfect_streams": 0
+ }
+}

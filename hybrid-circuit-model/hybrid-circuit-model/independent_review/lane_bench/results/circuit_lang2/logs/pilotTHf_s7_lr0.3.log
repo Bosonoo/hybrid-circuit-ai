@@ -1,0 +1,4 @@
+circuit_lang THf s7: 998,472 trained numbers, size 363; 600 updates of 64 readers x 256 characters, lr 0.3
+00:02:54 THf s7 update   500/600  practice 2.0997 bits  told-questions 0.0%  0.404 s/update
+00:03:36 THf s7 update   600/600  practice 2.0558 bits  told-questions 0.0%  0.407 s/update
+[pilotTHf_s7_lr0.3] practice bits, updates 501-600: 2.0558

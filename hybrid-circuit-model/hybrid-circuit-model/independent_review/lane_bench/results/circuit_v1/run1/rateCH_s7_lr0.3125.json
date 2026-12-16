@@ -1,0 +1,70 @@
+{
+ "set": "run1",
+ "arm": "CH",
+ "seed": 7,
+ "lr": 0.3125,
+ "own_lr": null,
+ "updates": 600,
+ "numbers": 5004731,
+ "asked": 5000000,
+ "size": 392,
+ "readers": 64,
+ "stretch": 256,
+ "plan": [
+  [
+   28000,
+   64,
+   256
+  ],
+  [
+   28000,
+   64,
+   256
+  ]
+ ],
+ "stages": [
+  {
+   "stage": 0,
+   "first_update": 1,
+   "readers": 64,
+   "stretch": 256,
+   "by": "the plan"
+  }
+ ],
+ "symbols": 65,
+ "log": [
+  {
+   "update": 100,
+   "bits": 1.3616
+  },
+  {
+   "update": 200,
+   "bits": 0.3482
+  },
+  {
+   "update": 300,
+   "bits": 0.2981
+  },
+  {
+   "update": 400,
+   "bits": 0.2825
+  },
+  {
+   "update": 500,
+   "bits": 0.2718,
+   "told": 13.7,
+   "test_bits": 0.2569
+  },
+  {
+   "update": 600,
+   "bits": 0.267,
+   "told": 8.89,
+   "test_bits": 0.2534
+  }
+ ],
+ "seconds": 278.2,
+ "device": "NVIDIA GeForce RTX 5090",
+ "marks": "pass_marks_v1_run1.txt",
+ "card_gb": 6.69,
+ "s_per_update": 0.4637
+}

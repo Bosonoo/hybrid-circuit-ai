@@ -1,0 +1,4 @@
+circuit_lang TH s7: 998,749 trained numbers, size 368; 600 updates of 64 readers x 256 characters, lr 0.125
+23:06:49 TH s7 update   500/600  practice 0.9499 bits  told-questions 0.0%  0.362 s/update
+23:07:24 TH s7 update   600/600  practice 0.8683 bits  told-questions 0.0%  0.360 s/update
+[pilotTH_s7_lr0.125] practice bits, updates 501-600: 0.8683

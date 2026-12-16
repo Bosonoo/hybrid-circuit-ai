@@ -1,0 +1,72 @@
+{
+ "kind": "toy",
+ "arm": "L0",
+ "seed": 1,
+ "trainable": 110760,
+ "test_seconds": 310.9,
+ "test": {
+  "strokes": 446,
+  "coverage_median": 0.9408,
+  "accuracy_median_px": 1.2368,
+  "stray_median": 0.1194,
+  "started_pct": 88.34,
+  "finished_pct": 4.04,
+  "start_and_finish_pct": 4.04,
+  "ms_median": 1160.0,
+  "jerk_median": 213259.3114,
+  "quiet_pen_pct": 100.0,
+  "quiet_move_pct": 100.0,
+  "stretches": 645,
+  "by_shape": {
+   "line": {
+    "n": 49,
+    "coverage": 1.0,
+    "accuracy": 1.2352,
+    "start_finish_pct": 6.12
+   },
+   "arc": {
+    "n": 66,
+    "coverage": 1.0,
+    "accuracy": 0.9757,
+    "start_finish_pct": 1.52
+   },
+   "ring": {
+    "n": 62,
+    "coverage": 1.0,
+    "accuracy": 0.8084,
+    "start_finish_pct": 4.84
+   },
+   "corner": {
+    "n": 59,
+    "coverage": 0.9929,
+    "accuracy": 0.8463,
+    "start_finish_pct": 8.47
+   },
+   "square": {
+    "n": 66,
+    "coverage": 0.9264,
+    "accuracy": 1.011,
+    "start_finish_pct": 7.58
+   },
+   "triangle": {
+    "n": 79,
+    "coverage": 0.6828,
+    "accuracy": 2.1507,
+    "start_finish_pct": 0.0
+   },
+   "zigzag": {
+    "n": 65,
+    "coverage": 0.6441,
+    "accuracy": 2.014,
+    "start_finish_pct": 1.54
+   }
+  }
+ },
+ "marks": {
+  "D0": false,
+  "D1": false,
+  "D2": false,
+  "D3": false,
+  "every_shape": false
+ }
+}

@@ -1,0 +1,515 @@
+{
+ "arm": "CF",
+ "seed": 3,
+ "lr": 0.00032,
+ "circuit_lr": 0.125,
+ "updates": 6000,
+ "numbers": 1002415,
+ "size": 154,
+ "own": 53512,
+ "log": [
+  {
+   "update": 100,
+   "bits": 1.665
+  },
+  {
+   "update": 200,
+   "bits": 0.3088
+  },
+  {
+   "update": 300,
+   "bits": 0.2369
+  },
+  {
+   "update": 400,
+   "bits": 0.2136
+  },
+  {
+   "update": 500,
+   "bits": 0.2018,
+   "told": 57.27,
+   "test_bits": 0.1938
+  },
+  {
+   "update": 600,
+   "bits": 0.1939
+  },
+  {
+   "update": 700,
+   "bits": 0.1884
+  },
+  {
+   "update": 800,
+   "bits": 0.1854
+  },
+  {
+   "update": 900,
+   "bits": 0.1822
+  },
+  {
+   "update": 1000,
+   "bits": 0.1791,
+   "told": 71.8,
+   "test_bits": 0.175
+  },
+  {
+   "update": 1100,
+   "bits": 0.1778
+  },
+  {
+   "update": 1200,
+   "bits": 0.177
+  },
+  {
+   "update": 1300,
+   "bits": 0.1749
+  },
+  {
+   "update": 1400,
+   "bits": 0.1735
+  },
+  {
+   "update": 1500,
+   "bits": 0.1713,
+   "told": 72.09,
+   "test_bits": 0.1692
+  },
+  {
+   "update": 1600,
+   "bits": 0.1715
+  },
+  {
+   "update": 1700,
+   "bits": 0.1705
+  },
+  {
+   "update": 1800,
+   "bits": 0.168
+  },
+  {
+   "update": 1900,
+   "bits": 0.1689
+  },
+  {
+   "update": 2000,
+   "bits": 0.1685,
+   "told": 77.03,
+   "test_bits": 0.165
+  },
+  {
+   "update": 2100,
+   "bits": 0.1686
+  },
+  {
+   "update": 2200,
+   "bits": 0.1667
+  },
+  {
+   "update": 2300,
+   "bits": 0.1662
+  },
+  {
+   "update": 2400,
+   "bits": 0.1653
+  },
+  {
+   "update": 2500,
+   "bits": 0.165,
+   "told": 79.94,
+   "test_bits": 0.1624
+  },
+  {
+   "update": 2600,
+   "bits": 0.1643
+  },
+  {
+   "update": 2700,
+   "bits": 0.1647
+  },
+  {
+   "update": 2800,
+   "bits": 0.1636
+  },
+  {
+   "update": 2900,
+   "bits": 0.161
+  },
+  {
+   "update": 3000,
+   "bits": 0.1626,
+   "told": 79.94,
+   "test_bits": 0.16
+  },
+  {
+   "update": 3100,
+   "bits": 0.1609
+  },
+  {
+   "update": 3200,
+   "bits": 0.1616
+  },
+  {
+   "update": 3300,
+   "bits": 0.1595
+  },
+  {
+   "update": 3400,
+   "bits": 0.16
+  },
+  {
+   "update": 3500,
+   "bits": 0.1599,
+   "told": 81.4,
+   "test_bits": 0.1587
+  },
+  {
+   "update": 3600,
+   "bits": 0.1581
+  },
+  {
+   "update": 3700,
+   "bits": 0.1587
+  },
+  {
+   "update": 3800,
+   "bits": 0.1581
+  },
+  {
+   "update": 3900,
+   "bits": 0.1581
+  },
+  {
+   "update": 4000,
+   "bits": 0.1586,
+   "told": 81.69,
+   "test_bits": 0.1568
+  },
+  {
+   "update": 4100,
+   "bits": 0.1588
+  },
+  {
+   "update": 4200,
+   "bits": 0.1563
+  },
+  {
+   "update": 4300,
+   "bits": 0.157
+  },
+  {
+   "update": 4400,
+   "bits": 0.1565
+  },
+  {
+   "update": 4500,
+   "bits": 0.1557,
+   "told": 83.72,
+   "test_bits": 0.1542
+  },
+  {
+   "update": 4600,
+   "bits": 0.1553
+  },
+  {
+   "update": 4700,
+   "bits": 0.1556
+  },
+  {
+   "update": 4800,
+   "bits": 0.1555
+  },
+  {
+   "update": 4900,
+   "bits": 0.1553
+  },
+  {
+   "update": 5000,
+   "bits": 0.1554,
+   "told": 83.72,
+   "test_bits": 0.1535
+  },
+  {
+   "update": 5100,
+   "bits": 0.1547
+  },
+  {
+   "update": 5200,
+   "bits": 0.1543
+  },
+  {
+   "update": 5300,
+   "bits": 0.1545
+  },
+  {
+   "update": 5400,
+   "bits": 0.1559
+  },
+  {
+   "update": 5500,
+   "bits": 0.1534,
+   "told": 86.34,
+   "test_bits": 0.1527
+  },
+  {
+   "update": 5600,
+   "bits": 0.1538
+  },
+  {
+   "update": 5700,
+   "bits": 0.1539
+  },
+  {
+   "update": 5800,
+   "bits": 0.1539
+  },
+  {
+   "update": 5900,
+   "bits": 0.1533
+  },
+  {
+   "update": 6000,
+   "bits": 0.1537,
+   "told": 86.05,
+   "test_bits": 0.152
+  }
+ ],
+ "seconds": 2578.9,
+ "device": "NVIDIA GeForce RTX 5090",
+ "card_gb": 3.48,
+ "fresh": {
+  "told": 83.77,
+  "n_told": 11602,
+  "untold": 78.72,
+  "n_untold": 3252,
+  "tell": 99.82,
+  "change": 100.0,
+  "fill": 100.0,
+  "thread": {
+   "fact": 90.46,
+   "cups": 76.95,
+   "place": 89.2,
+   "count": 69.98,
+   "light": 91.62
+  },
+  "changes": {
+   "0": 93.05,
+   "1": 78.72,
+   "2": 72.72,
+   "3": 75.4,
+   "4+": 70.98
+  },
+  "gap": {
+   "1-2": 85.24,
+   "3-5": 84.34,
+   "6-10": 77.48,
+   "11+": 63.89
+  },
+  "bits": 0.1534
+ },
+ "long": {
+  "told": 71.87,
+  "n_told": 13340,
+  "untold": 60.37,
+  "n_untold": 1880,
+  "tell": 99.94,
+  "change": 99.99,
+  "fill": 100.0,
+  "thread": {
+   "fact": 78.27,
+   "cups": 66.1,
+   "place": 79.02,
+   "count": 54.11,
+   "light": 83.41
+  },
+  "changes": {
+   "0": 85.61,
+   "1": 70.94,
+   "2": 64.64,
+   "3": 65.76,
+   "4+": 66.51
+  },
+  "gap": {
+   "1-2": 75.3,
+   "3-5": 72.77,
+   "6-10": 68.99,
+   "11+": 63.21
+  },
+  "bits": 0.1625
+ },
+ "fresh_on": {
+  "told": 83.78,
+  "n_told": 11602,
+  "untold": 77.8,
+  "n_untold": 3252,
+  "tell": 99.78,
+  "change": 100.0,
+  "fill": 100.0,
+  "thread": {
+   "fact": 90.49,
+   "cups": 76.95,
+   "place": 89.2,
+   "count": 70.02,
+   "light": 91.57
+  },
+  "changes": {
+   "0": 93.07,
+   "1": 78.82,
+   "2": 72.6,
+   "3": 75.28,
+   "4+": 70.98
+  },
+  "gap": {
+   "1-2": 85.26,
+   "3-5": 84.34,
+   "6-10": 77.48,
+   "11+": 63.89
+  },
+  "bits": 0.1537
+ },
+ "long_on": {
+  "told": 71.87,
+  "n_told": 13340,
+  "untold": 59.15,
+  "n_untold": 1880,
+  "tell": 99.87,
+  "change": 99.99,
+  "fill": 100.0,
+  "thread": {
+   "fact": 78.27,
+   "cups": 66.1,
+   "place": 79.02,
+   "count": 54.11,
+   "light": 83.41
+  },
+  "changes": {
+   "0": 85.61,
+   "1": 70.94,
+   "2": 64.69,
+   "3": 65.76,
+   "4+": 66.49
+  },
+  "gap": {
+   "1-2": 75.3,
+   "3-5": 72.77,
+   "6-10": 68.99,
+   "11+": 63.21
+  },
+  "bits": 0.1629
+ },
+ "fresh_wiped": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 98.99,
+  "n_untold": 3252,
+  "tell": 5.45,
+  "change": 12.34,
+  "fill": 68.61,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 0.6233
+ },
+ "fresh_cut": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 98.62,
+  "n_untold": 3252,
+  "tell": 1.03,
+  "change": 13.01,
+  "fill": 17.01,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 0.9494
+ },
+ "sample": [
+  "Hello!",
+  "Okay, your dog's name is Rex.",
+  "Okay, you have three apples.",
+  "Okay, the ball is under the left cup.",
+  "Your dog's name is Rex.",
+  "Okay.",
+  "Okay.",
+  "The ball is under the left cup.",
+  "You have four apples.",
+  "Okay, your dog's name is Max.",
+  "You are welcome.",
+  "Okay.",
+  "Your dog's name is Max.",
+  "The ball is under the middle cup.",
+  "You live in Canberra."
+ ],
+ "look_end": {
+  "strongest": [
+   0.805,
+   0.789,
+   0.813,
+   0.856
+  ],
+  "lines_for_90": [
+   1.991,
+   2.17,
+   2.024,
+   1.674
+  ],
+  "strength": [
+   0.396,
+   0.495,
+   0.538,
+   0.498
+  ],
+  "moved": [
+   0.62,
+   0.691,
+   0.718,
+   0.637
+  ],
+  "sharpness": [
+   2.596,
+   2.536,
+   2.649,
+   2.767
+  ],
+  "null": [
+   0.124,
+   0.125,
+   0.128,
+   0.127
+  ]
+ },
+ "beta": 25.743
+}

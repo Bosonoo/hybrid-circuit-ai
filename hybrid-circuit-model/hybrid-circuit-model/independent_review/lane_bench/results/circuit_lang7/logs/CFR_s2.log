@@ -1,0 +1,14 @@
+circuit_lang3 CFR s2: 1,002,611 trained numbers, size 154; 6,000 updates of 64 readers x 256 characters, lr 0.00032
+11:53:28 CFR s2 update   500/6000  practice 0.2067 bits  told-questions 51.74%  0.915 s/update
+12:01:08 CFR s2 update  1000/6000  practice 0.1791 bits  told-questions 65.12%  0.918 s/update
+12:08:51 CFR s2 update  1500/6000  practice 0.1705 bits  told-questions 70.06%  0.921 s/update
+12:16:32 CFR s2 update  2000/6000  practice 0.1685 bits  told-questions 71.51%  0.921 s/update
+12:24:14 CFR s2 update  2500/6000  practice 0.1630 bits  told-questions 76.74%  0.921 s/update
+12:31:54 CFR s2 update  3000/6000  practice 0.1599 bits  told-questions 77.91%  0.921 s/update
+12:39:35 CFR s2 update  3500/6000  practice 0.1573 bits  told-questions 75.0%  0.921 s/update
+12:47:14 CFR s2 update  4000/6000  practice 0.1549 bits  told-questions 79.65%  0.921 s/update
+12:54:52 CFR s2 update  4500/6000  practice 0.1542 bits  told-questions 81.1%  0.921 s/update
+13:02:32 CFR s2 update  5000/6000  practice 0.1528 bits  told-questions 79.07%  0.920 s/update
+13:10:11 CFR s2 update  5500/6000  practice 0.1511 bits  told-questions 79.65%  0.920 s/update
+13:17:54 CFR s2 update  6000/6000  practice 0.1516 bits  told-questions 81.1%  0.921 s/update
+[CFR_s2] from rest: told 78.47% (cups, count, light: 73.24%) not-told 98.4% long 65.2% bits 0.1511; carried on: told 78.44%; reset held shut: not-told 6.06%

@@ -1,0 +1,45 @@
+{
+ "set": "run3_time",
+ "arm": "CFB",
+ "seed": 7,
+ "lr": 0.125,
+ "own_lr": 0.00032,
+ "new_lr": 0.002,
+ "updates": 100,
+ "numbers": 5009543,
+ "asked": 5000000,
+ "size": 404,
+ "readers": 64,
+ "stretch": 256,
+ "plan": [
+  [
+   12000,
+   64,
+   256
+  ]
+ ],
+ "stages": [
+  {
+   "stage": 0,
+   "first_update": 1,
+   "readers": 64,
+   "stretch": 256,
+   "by": "the plan"
+  }
+ ],
+ "symbols": 65,
+ "log": [
+  {
+   "update": 100,
+   "bits": 1.8103,
+   "told": 7.17,
+   "test_bits": 0.4451
+  }
+ ],
+ "seconds": 67.6,
+ "device": "NVIDIA GeForce RTX 5090",
+ "marks": "pass_marks_v1_run1.txt",
+ "world": 4,
+ "card_gb": 7.72,
+ "s_per_update": 0.6761
+}

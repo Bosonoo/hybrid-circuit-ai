@@ -1,0 +1,148 @@
+CL4 (circuit_lang4.py; pass_marks_cl4_practice_window.txt): the stretch of text practice sees at once. Arm CH of circuit_lang3.py.
+W256: 64 readers x 256 characters, CL3's own runs. W1024: 16 readers x 1024 characters. The same 16,384 characters an update, 6,000 updates, the same text, tests and seeds.
+'told': questions about things the session told, per cent of replies right, every character the arm's first choice. 'from rest': every reader starts the test at rest; 'carried on': from the state practice stopped in. 'state threads': the mean of cups, count and light.
+
+The pilot on the long stretch (seed 7, not marked): practice bits a character over updates 501-600; '*' is the rate the marked runs use
+  lr 0.05    0.2487    (600 updates, 0.538 s/update)
+  lr 0.125   0.2343 *  (600 updates, 1.001 s/update)
+
+stretch seed     lr   bits | from rest: told not-told state-threads  long-told | carried on: told long-told | s/update
+W256       1  0.125 0.1592 |           61.53    86.78         58.80      47.95 |            61.49     47.98 |    0.764
+W256       2  0.125 0.1625 |           58.77    84.44         60.34      44.81 |            58.77     44.75 |    0.769
+W256       3  0.125 0.1590 |           59.90    85.27         53.69      45.63 |            59.93     45.58 |    0.904
+W1024      1  0.125 0.1605 |           59.83    88.16         55.55      45.39 |            59.81     45.42 |    0.992
+W1024      2  0.125 0.1635 |           60.96    80.78         57.07      45.88 |            61.01     45.88 |    0.759
+W1024      3  0.125 0.1599 |           58.21    85.09         54.50      43.50 |            58.15     43.57 |    0.714
+
+Questions about things told, fresh sessions, from rest, by thread
+stretch seed    fact    cups   place   count   light
+W256       1   63.35   67.07   71.10   41.92   67.40
+W256       2   65.31   62.29   50.29   47.72   71.00
+W256       3   67.80   58.01   71.47   35.56   67.51
+W1024      1   65.10   58.45   68.02   42.97   65.24
+W1024      2   63.87   59.28   71.14   43.25   68.69
+W1024      3   63.84   57.90   64.66   41.37   64.22
+
+Questions about things told, long sessions, from rest, by thread
+stretch seed    fact    cups   place   count   light
+W256       1   46.59   57.24   56.12   27.44   58.20
+W256       2   46.47   49.98   39.01   33.30   60.64
+W256       3   48.08   45.73   53.89   25.86   58.43
+W1024      1   46.87   46.41   52.04   29.60   55.30
+W1024      2   45.88   45.87   55.48   28.55   57.31
+W1024      3   46.07   45.64   46.15   26.73   57.26
+
+Questions about things told, fresh sessions, from rest, by the number of turns since it was last told or changed
+stretch seed     1-2     3-5    6-10     11+
+W256       1   69.19   55.38   42.46   28.89
+W256       2   67.07   50.61   40.79   31.67
+W256       3   68.56   53.15   37.38   26.11
+W1024      1   69.82   50.49   37.68   21.67
+W1024      2   69.56   53.77   39.42   30.00
+W1024      3   67.82   48.85   37.00   27.22
+
+Questions about things told, long sessions, from rest, by the number of turns since it was last told or changed
+stretch seed     1-2     3-5    6-10     11+
+W256       1   61.91   45.26   34.91   30.06
+W256       2   58.39   41.87   32.03   28.36
+W256       3   60.08   42.25   32.60   27.80
+W1024      1   61.61   42.18   30.94   23.71
+W1024      2   60.29   43.58   33.32   24.78
+W1024      3   57.03   40.28   32.15   25.53
+
+Questions about things told, fresh sessions, from rest, by the number of changes since the thing was first told
+stretch seed       0       1       2       3      4+
+W256       1   71.15   52.41   54.33   52.15   55.90
+W256       2   69.66   48.38   52.00   46.62   51.21
+W256       3   68.00   51.19   55.82   52.89   53.91
+W1024      1   68.61   50.38   54.03   53.14   55.62
+W1024      2   68.89   51.78   57.01   55.35   56.19
+W1024      3   66.56   48.97   53.19   51.66   54.20
+
+Questions about things told, long sessions, from rest, by the number of changes since the thing was first told
+stretch seed       0       1       2       3      4+
+W256       1   58.84   44.62   42.73   42.80   45.38
+W256       2   57.02   40.49   40.53   38.89   41.53
+W256       3   55.48   41.43   41.58   41.21   43.70
+W1024      1   56.04   42.14   40.38   40.08   42.94
+W1024      2   56.19   42.29   40.05   39.88   44.73
+W1024      3   54.04   39.36   39.90   36.96   41.51
+
+Practice bits a character at each hundred of updates named (seed 1)
+stretch    100    300    600   1000   2000   3000   4000   5000   6000
+W256     1.819  0.292  0.241  0.215  0.189  0.175  0.167  0.163  0.159
+W1024    1.835  0.297  0.242  0.215  0.186  0.173  0.168  0.163  0.160
+
+W1024: the memory cells' switches after practice (look() in circuit_lang3.py)
+  s1: {'1': {'gate_over_built': 1.004, 'more_than_half_open': 8e-05, 'hold_10_50_90': [31.4, 398.8, 2684.6]}, '2': {'gate_over_built': 1.003, 'more_than_half_open': 0.0001, 'hold_10_50_90': [35.1, 441.9, 2570.3]}, '3': {'gate_over_built': 1.0, 'more_than_half_open': 0.0001, 'hold_10_50_90': [31.7, 214.9, 1832.0]}, '4': {'gate_over_built': 0.994, 'more_than_half_open': 0.0003, 'hold_10_50_90': [27.6, 361.1, 2636.2]}}
+  s2: {'1': {'gate_over_built': 1.003, 'more_than_half_open': 0.00052, 'hold_10_50_90': [27.0, 172.8, 3012.8]}, '2': {'gate_over_built': 1.003, 'more_than_half_open': 0.00019, 'hold_10_50_90': [42.2, 276.9, 2126.6]}, '3': {'gate_over_built': 0.997, 'more_than_half_open': 0.00014, 'hold_10_50_90': [38.1, 333.2, 2556.2]}, '4': {'gate_over_built': 0.942, 'more_than_half_open': 0.00017, 'hold_10_50_90': [40.9, 360.4, 2714.3]}}
+  s3: {'1': {'gate_over_built': 1.001, 'more_than_half_open': 0.00031, 'hold_10_50_90': [25.4, 153.3, 2754.0]}, '2': {'gate_over_built': 0.987, 'more_than_half_open': 0.0002, 'hold_10_50_90': [23.2, 170.0, 3420.1]}, '3': {'gate_over_built': 0.973, 'more_than_half_open': 0.00028, 'hold_10_50_90': [25.6, 259.5, 2369.5]}, '4': {'gate_over_built': 0.934, 'more_than_half_open': 0.00015, 'hold_10_50_90': [24.6, 260.3, 2510.4]}}
+
+MARKS (each on every one of seeds 1-3; fresh sessions from rest, questions about things told, unless said)
+  V0  W1024 from rest [59.83, 60.96, 58.21] and carried on [59.81, 61.01, 58.15] agree within 10 points: PASS
+  W1  a longer stretch keeps more of what is told: W1024 [59.83, 60.96, 58.21] is 5 points or more above W256 [61.53, 58.77, 59.9]: FAIL
+  W2  and it is distance that it mends: at 11 turns or more since a thing was told, W1024 [21.67, 30.0, 27.22] is 10 points or more above W256 [28.89, 31.67, 26.11]: FAIL
+  W3  the wording is not what pays for it: W1024's bits a character [0.1605, 0.1635, 0.1599] are within 0.02 of W256's [0.1592, 0.1625, 0.159] or below: PASS
+  Means over seeds, told from rest: W256 60.07, W1024 59.67; at 11 turns or more: W256 28.89, W1024 26.30
+
+A session typed to seed 1, from rest (the line typed; the right reply; each run's reply)
+  Hello.
+      right: Hello!
+      W256  : Hello!
+      W1024 : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      W256  : Okay, your dog's name is Rex.
+      W1024 : Okay, your dog's name is Rex.
+  I have three apples.
+      right: Okay, you have three apples.
+      W256  : Okay, you have three apples.
+      W1024 : Okay, you have three apples.
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      W256  : Okay, the ball is under the left cup.
+      W1024 : Okay, the ball is under the left cup.
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      W256  : Your dog's name is Rex.
+      W1024 : I don't know.    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      W256  : Okay.
+      W1024 : Okay.
+  I get two more apples.
+      right: Okay.
+      W256  : Okay.
+      W1024 : Okay.
+  Where is the ball?
+      right: The ball is under the right cup.
+      W256  : The ball is under the left cup.    <- wrong
+      W1024 : The ball is under the right cup.
+  How many apples do I have?
+      right: You have five apples.
+      W256  : You have three apples.    <- wrong
+      W1024 : You have five apples.
+  No, my dog's name is Max.
+      right: Okay, your dog's name is Max.
+      W256  : Okay, your dog's name is Max.
+      W1024 : Okay, your dog's name is Max.
+  Thank you.
+      right: You are welcome.
+      W256  : You are welcome.
+      W1024 : You are welcome.
+  I swap the right cup and the middle cup.
+      right: Okay.
+      W256  : Okay.
+      W1024 : Okay.
+  What is my dog called?
+      right: Your dog's name is Max.
+      W256  : Your dog's name is Max.
+      W1024 : Your dog's name is Max.
+  Which cup is the ball under?
+      right: The ball is under the middle cup.
+      W256  : The ball is under the middle cup.
+      W1024 : The ball is under the middle cup.
+  Where do I live?
+      right: I don't know.
+      W256  : You live in Mackay.    <- wrong
+      W1024 : You live in Mackay.    <- wrong

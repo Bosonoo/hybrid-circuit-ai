@@ -1,0 +1,4 @@
+circuit_lang3 CFH s7: 1,004,267 trained numbers, size 143; 600 updates of 64 readers x 256 characters, lr 0.0008
+05:54:33 CFH s7 update   500/600  practice 0.2021 bits  told-questions 54.07%  0.315 s/update
+05:55:05 CFH s7 update   600/600  practice 0.1961 bits  told-questions 56.98%  0.316 s/update
+[pilotCFH_s7_lr0.0008] practice bits, updates 501-600: 0.1961

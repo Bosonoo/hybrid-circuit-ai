@@ -1,0 +1,24 @@
+== G s1
+13:51:44 G s1 update  1500/1500  move 0.4025 (78.34% right)  pen 0.1550 (91.40% right)  velocity 0.1614  11.00 s/update
+trained in 16496 s
+13:53:37 [pix G s1] {"strokes": 432, "coverage_median": 0.0, "accuracy_median_px": 1.3642, "stray_median": 0.1026, "started_pct": 43.29, "finished_pct": 0.23, "start_and_finish_pct": 0.23, "ms_median": 7040.0, "jerk_median": 3972467136.3974, "quiet_pen_pct": 75.47, "quiet_move_pct": 46.04, "stretches": 632} marks {"D0": false, "D1": false, "D2": false, "D3": false, "every_shape": false}
+=== 2026-12-14 13:53:38 UTC rc=0
+== G s2
+13:56:13 G s2 update  1500/1500  move 0.3717 (78.92% right)  pen 0.1276 (91.74% right)  velocity 0.1508  11.18 s/update
+trained in 16764 s
+13:58:46 [pix G s2] {"strokes": 445, "coverage_median": 0.9044, "accuracy_median_px": 1.3403, "stray_median": 0.0919, "started_pct": 90.34, "finished_pct": 4.04, "start_and_finish_pct": 4.04, "ms_median": 3940.0, "jerk_median": 5039605666.5952, "quiet_pen_pct": 61.65, "quiet_move_pct": 51.24, "stretches": 644} marks {"D0": true, "D1": false, "D2": false, "D3": false, "every_shape": false}
+=== 2026-12-14 13:58:47 UTC rc=0
+== G s3
+13:52:57 G s3 update  1500/1500  move 0.3533 (81.22% right)  pen 0.0902 (95.91% right)  velocity 0.1532  11.05 s/update
+trained in 16568 s
+13:55:23 [pix G s3] {"strokes": 435, "coverage_median": 0.9053, "accuracy_median_px": 1.4705, "stray_median": 0.1249, "started_pct": 88.97, "finished_pct": 1.15, "start_and_finish_pct": 1.15, "ms_median": 4440.0, "jerk_median": 7968507891.8581, "quiet_pen_pct": 55.28, "quiet_move_pct": 54.17, "stretches": 635} marks {"D0": false, "D1": false, "D2": false, "D3": false, "every_shape": false}
+=== 2026-12-14 13:55:24 UTC rc=0
+c3_G_s1.log
+c3_G_s2.log
+c3_G_s3.log
+c3_LB_s1.log
+c3_LB_s2.log
+c3_LB_s3.log
+c3_digest.log
+c3_fronts_check.log
+Mon Dec 14 14:06:42 UTC 2026

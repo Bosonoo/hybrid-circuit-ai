@@ -1,0 +1,22 @@
+circuit_state2d D3 s2: 87,103 trainable, 153 cells; 2000 updates of 64 streams x 32 beats, lr 0.02
+16:14:52 D3 s2 update   100/2000  loss 1.0348 (38.86% right)  0.041 s/update
+16:14:56 D3 s2 update   200/2000  loss 0.9749 (42.17% right)  0.041 s/update
+16:15:00 D3 s2 update   300/2000  loss 0.9470 (45.14% right)  0.040 s/update
+16:15:03 D3 s2 update   400/2000  loss 0.9270 (47.29% right)  0.040 s/update
+16:15:07 D3 s2 update   500/2000  loss 0.9215 (47.59% right)  0.040 s/update
+16:15:11 D3 s2 update   600/2000  loss 0.9101 (49.88% right)  0.039 s/update
+16:15:15 D3 s2 update   700/2000  loss 0.8940 (50.65% right)  0.039 s/update
+16:15:19 D3 s2 update   800/2000  loss 0.8727 (53.00% right)  0.039 s/update
+16:15:23 D3 s2 update   900/2000  loss 0.9049 (51.21% right)  0.039 s/update
+16:15:26 D3 s2 update  1000/2000  loss 0.8965 (51.82% right)  0.039 s/update
+16:15:30 D3 s2 update  1100/2000  loss 0.9068 (51.47% right)  0.039 s/update
+16:15:34 D3 s2 update  1200/2000  loss 0.9023 (52.19% right)  0.039 s/update
+16:15:38 D3 s2 update  1300/2000  loss 0.8786 (56.46% right)  0.039 s/update
+16:15:42 D3 s2 update  1400/2000  loss 0.8783 (55.26% right)  0.039 s/update
+16:15:46 D3 s2 update  1500/2000  loss 0.8695 (60.48% right)  0.039 s/update
+16:15:50 D3 s2 update  1600/2000  loss 0.7698 (67.63% right)  0.039 s/update
+16:15:54 D3 s2 update  1700/2000  loss 0.5990 (80.04% right)  0.039 s/update
+16:15:58 D3 s2 update  1800/2000  loss 0.4558 (88.56% right)  0.039 s/update
+16:16:01 D3 s2 update  1900/2000  loss 0.3366 (93.65% right)  0.039 s/update
+16:16:05 D3 s2 update  2000/2000  loss 0.2689 (95.78% right)  0.039 s/update
+[D3 s2] start 1.089 bands {'1-32': 93.95, '33-64': 86.59, '65-128': 80.45, '129-256': 67.91} loop cut {'1-32': 35.97, '33-64': 33.09, '65-128': 31.8, '129-256': 34.07} long {'streams': 200, 'beats': 2048, 'late_pct': 33.761, 'all_pct': 42.43, 'perfect_streams': 0}

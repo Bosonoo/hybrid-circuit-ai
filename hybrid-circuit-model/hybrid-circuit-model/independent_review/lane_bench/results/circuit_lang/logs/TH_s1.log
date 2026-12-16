@@ -1,0 +1,14 @@
+circuit_lang TH s1: 998,749 trained numbers, size 368; 6,000 updates of 64 readers x 256 characters, lr 0.125
+23:15:27 TH s1 update   500/6000  practice 1.1706 bits  told-questions 0.0%  0.353 s/update
+23:18:22 TH s1 update  1000/6000  practice 0.9009 bits  told-questions 0.0%  0.352 s/update
+23:21:21 TH s1 update  1500/6000  practice 0.8203 bits  told-questions 0.0%  0.354 s/update
+23:24:21 TH s1 update  2000/6000  practice 0.6491 bits  told-questions 0.0%  0.355 s/update
+23:27:20 TH s1 update  2500/6000  practice 0.6345 bits  told-questions 0.0%  0.356 s/update
+23:30:19 TH s1 update  3000/6000  practice 0.5664 bits  told-questions 0.0%  0.356 s/update
+23:37:37 TH s1 update  3500/6000  practice 0.5117 bits  told-questions 0.0%  0.430 s/update
+23:41:13 TH s1 update  4000/6000  practice 0.4675 bits  told-questions 0.0%  0.431 s/update
+23:45:02 TH s1 update  4500/6000  practice 0.4797 bits  told-questions 0.0%  0.434 s/update
+23:48:56 TH s1 update  5000/6000  practice 0.4356 bits  told-questions 0.0%  0.437 s/update
+23:52:28 TH s1 update  5500/6000  practice 0.4416 bits  told-questions 0.0%  0.436 s/update
+23:55:54 TH s1 update  6000/6000  practice 0.4190 bits  told-questions 0.0%  0.434 s/update
+[TH_s1] fresh 0.0% long 0.0% bits 6.2136

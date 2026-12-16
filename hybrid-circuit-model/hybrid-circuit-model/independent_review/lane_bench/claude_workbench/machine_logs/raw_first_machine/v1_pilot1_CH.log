@@ -1,0 +1,15 @@
+04:52:56 v1 set pilot1: arm CH, seed 1, 1,000,000 numbers asked, stretch 256, 6,000 updates, lr 0.125
+circuit_lang3 CH s1: 997,251 trained numbers, size 159; 6,000 updates of 64 readers x 256 characters, lr 0.125
+05:01:36 CH s1 update   500/6000  practice 0.2532 bits  told-questions 7.04%  1.005 s/update
+05:06:40 CH s1 update  1000/6000  practice 0.2245 bits  told-questions 8.15%  0.806 s/update
+05:12:27 CH s1 update  1500/6000  practice 0.2036 bits  told-questions 21.11%  0.769 s/update
+05:21:15 CH s1 update  2000/6000  practice 0.1943 bits  told-questions 30.0%  0.840 s/update
+05:30:13 CH s1 update  2500/6000  practice 0.1846 bits  told-questions 28.89%  0.888 s/update
+05:38:59 CH s1 update  3000/6000  practice 0.1780 bits  told-questions 33.33%  0.915 s/update
+05:47:49 CH s1 update  3500/6000  practice 0.1733 bits  told-questions 31.48%  0.936 s/update
+05:56:37 CH s1 update  4000/6000  practice 0.1682 bits  told-questions 33.7%  0.951 s/update
+06:05:21 CH s1 update  4500/6000  practice 0.1664 bits  told-questions 40.37%  0.962 s/update
+06:14:06 CH s1 update  5000/6000  practice 0.1648 bits  told-questions 43.7%  0.970 s/update
+06:22:51 CH s1 update  5500/6000  practice 0.1623 bits  told-questions 41.48%  0.978 s/update
+06:31:35 CH s1 update  6000/6000  practice 0.1616 bits  told-questions 44.07%  0.984 s/update
+[pilot1 CH_s1] from rest: told 48.38% not-told 85.74% long 36.84% bits 0.1654; drawn from what was told 35.74%, asked outright 90.69% (held-back pictures 27.23%); carried on: told 48.37%

@@ -1,0 +1,4 @@
+circuit_lang L2 s2: 1,003,971 trained numbers, size 175; 6,000 updates of 64 readers x 256 characters, lr 0.125
+00:44:17 L2 s2 update   500/6000  practice 0.2542 bits  told-questions 10.47%  1.110 s/update
+00:53:34 L2 s2 update  1000/6000  practice 0.2267 bits  told-questions 25.87%  1.111 s/update
+01:03:09 L2 s2 update  1500/6000  practice 0.2079 bits  told-questions 25.58%  1.124 s/update

@@ -1,0 +1,7 @@
+SELFTEST PASSED
+SELFTEST PASSED
+  ok   8. a set of picture world 2 (desk_world2.py) practises and is tested on that text: no held-back picture in its practice, the drawings scored apart after a correction and after a change of one word, questions about one word scored apart, its own sample session closed and opened again, its digest; a set keeps its world, and world 1 is untouched; a set of picture world 3 (desk_world3.py) does the same with the picture said before it is drawn from memory, and only those replies differ; a set of picture world 4 (desk_world4.py) does the same with a drawing's legs said before its steps and with paths scored apart from named shapes, and world 5's sample session is world 4's without the path: 119,763 numbers; on 320,000 characters of test text 42 drawings after a change of one word, 19 after a correction, 64 questions about one word, 6 held-back pictures drawn from memory, 11 changes of one word that make a held-back picture; picture world 3 runs end to end too; picture world 4 too, with 10 paths and 9 named shapes asked outright in its test text
+selftest passed
+selftest passed
+selftest passed
+Tue Dec 15 18:33:05 UTC 2026

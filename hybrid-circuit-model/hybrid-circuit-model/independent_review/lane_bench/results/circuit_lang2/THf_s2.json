@@ -1,0 +1,459 @@
+{
+ "arm": "THf",
+ "seed": 2,
+ "lr": 0.05,
+ "updates": 6000,
+ "numbers": 998472,
+ "size": 363,
+ "log": [
+  {
+   "update": 100,
+   "bits": 3.2014
+  },
+  {
+   "update": 200,
+   "bits": 1.2346
+  },
+  {
+   "update": 300,
+   "bits": 0.8888
+  },
+  {
+   "update": 400,
+   "bits": 0.7564
+  },
+  {
+   "update": 500,
+   "bits": 0.6456,
+   "told": 0.0,
+   "test_bits": 1.2192
+  },
+  {
+   "update": 600,
+   "bits": 0.5804
+  },
+  {
+   "update": 700,
+   "bits": 0.5653
+  },
+  {
+   "update": 800,
+   "bits": 0.5384
+  },
+  {
+   "update": 900,
+   "bits": 0.5058
+  },
+  {
+   "update": 1000,
+   "bits": 0.4919,
+   "told": 0.0,
+   "test_bits": 1.2637
+  },
+  {
+   "update": 1100,
+   "bits": 0.4829
+  },
+  {
+   "update": 1200,
+   "bits": 0.4696
+  },
+  {
+   "update": 1300,
+   "bits": 0.4543
+  },
+  {
+   "update": 1400,
+   "bits": 0.4409
+  },
+  {
+   "update": 1500,
+   "bits": 0.433,
+   "told": 0.0,
+   "test_bits": 1.4051
+  },
+  {
+   "update": 1600,
+   "bits": 0.4133
+  },
+  {
+   "update": 1700,
+   "bits": 0.4047
+  },
+  {
+   "update": 1800,
+   "bits": 0.4516
+  },
+  {
+   "update": 1900,
+   "bits": 0.3957
+  },
+  {
+   "update": 2000,
+   "bits": 0.3875,
+   "told": 0.0,
+   "test_bits": 1.5163
+  },
+  {
+   "update": 2100,
+   "bits": 0.385
+  },
+  {
+   "update": 2200,
+   "bits": 0.3755
+  },
+  {
+   "update": 2300,
+   "bits": 0.4249
+  },
+  {
+   "update": 2400,
+   "bits": 0.3863
+  },
+  {
+   "update": 2500,
+   "bits": 0.4114,
+   "told": 0.0,
+   "test_bits": 1.5775
+  },
+  {
+   "update": 2600,
+   "bits": 0.378
+  },
+  {
+   "update": 2700,
+   "bits": 0.4437
+  },
+  {
+   "update": 2800,
+   "bits": 0.3679
+  },
+  {
+   "update": 2900,
+   "bits": 0.3819
+  },
+  {
+   "update": 3000,
+   "bits": 0.3596,
+   "told": 0.0,
+   "test_bits": 1.7279
+  },
+  {
+   "update": 3100,
+   "bits": 0.3554
+  },
+  {
+   "update": 3200,
+   "bits": 0.3987
+  },
+  {
+   "update": 3300,
+   "bits": 0.3523
+  },
+  {
+   "update": 3400,
+   "bits": 0.3429
+  },
+  {
+   "update": 3500,
+   "bits": 0.4124,
+   "told": 0.0,
+   "test_bits": 1.5724
+  },
+  {
+   "update": 3600,
+   "bits": 0.3534
+  },
+  {
+   "update": 3700,
+   "bits": 0.35
+  },
+  {
+   "update": 3800,
+   "bits": 0.3383
+  },
+  {
+   "update": 3900,
+   "bits": 0.3552
+  },
+  {
+   "update": 4000,
+   "bits": 0.3378,
+   "told": 0.0,
+   "test_bits": 1.8139
+  },
+  {
+   "update": 4100,
+   "bits": 0.3338
+  },
+  {
+   "update": 4200,
+   "bits": 0.3383
+  },
+  {
+   "update": 4300,
+   "bits": 0.3307
+  },
+  {
+   "update": 4400,
+   "bits": 0.3278
+  },
+  {
+   "update": 4500,
+   "bits": 0.3356,
+   "told": 0.0,
+   "test_bits": 1.9739
+  },
+  {
+   "update": 4600,
+   "bits": 0.3161
+  },
+  {
+   "update": 4700,
+   "bits": 0.3356
+  },
+  {
+   "update": 4800,
+   "bits": 0.319
+  },
+  {
+   "update": 4900,
+   "bits": 0.3154
+  },
+  {
+   "update": 5000,
+   "bits": 0.3248,
+   "told": 0.0,
+   "test_bits": 2.0589
+  },
+  {
+   "update": 5100,
+   "bits": 0.3176
+  },
+  {
+   "update": 5200,
+   "bits": 0.3131
+  },
+  {
+   "update": 5300,
+   "bits": 0.3152
+  },
+  {
+   "update": 5400,
+   "bits": 0.3064
+  },
+  {
+   "update": 5500,
+   "bits": 0.3137,
+   "told": 0.0,
+   "test_bits": 2.1014
+  },
+  {
+   "update": 5600,
+   "bits": 0.3089
+  },
+  {
+   "update": 5700,
+   "bits": 0.3065
+  },
+  {
+   "update": 5800,
+   "bits": 0.3074
+  },
+  {
+   "update": 5900,
+   "bits": 0.3039
+  },
+  {
+   "update": 6000,
+   "bits": 0.3032,
+   "told": 0.0,
+   "test_bits": 2.2541
+  }
+ ],
+ "seconds": 2604.9,
+ "device": "NVIDIA GeForce RTX 5060 Ti",
+ "fresh": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 0.0,
+  "n_untold": 3252,
+  "tell": 0.0,
+  "change": 8.44,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 1.8981
+ },
+ "long": {
+  "told": 0.0,
+  "n_told": 13340,
+  "untold": 0.0,
+  "n_untold": 1880,
+  "tell": 0.0,
+  "change": 8.66,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 1.9068
+ },
+ "fresh_cut": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 0.0,
+  "n_untold": 3252,
+  "tell": 0.0,
+  "change": 0.0,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 7.6346
+ },
+ "fresh_on": {
+  "told": 10.69,
+  "n_told": 11602,
+  "untold": 7.84,
+  "n_untold": 3252,
+  "tell": 7.77,
+  "change": 56.41,
+  "fill": 100.0,
+  "thread": {
+   "fact": 2.39,
+   "cups": 33.48,
+   "place": 1.27,
+   "count": 1.18,
+   "light": 25.76
+  },
+  "changes": {
+   "0": 11.05,
+   "1": 10.15,
+   "2": 10.75,
+   "3": 9.47,
+   "4+": 11.52
+  },
+  "gap": {
+   "1-2": 10.04,
+   "3-5": 11.87,
+   "6-10": 11.45,
+   "11+": 7.22
+  },
+  "bits": 0.3038
+ },
+ "long_on": {
+  "told": 10.11,
+  "n_told": 13340,
+  "untold": 9.2,
+  "n_untold": 1880,
+  "tell": 7.58,
+  "change": 55.81,
+  "fill": 100.0,
+  "thread": {
+   "fact": 1.64,
+   "cups": 32.66,
+   "place": 1.38,
+   "count": 0.98,
+   "light": 24.04
+  },
+  "changes": {
+   "0": 9.79,
+   "1": 9.66,
+   "2": 9.47,
+   "3": 8.76,
+   "4+": 11.65
+  },
+  "gap": {
+   "1-2": 10.48,
+   "3-5": 9.92,
+   "6-10": 10.1,
+   "11+": 9.37
+  },
+  "bits": 0.2973
+ },
+ "sample": [
+  "Okay, you have thoroores te one les te cark is gel are yaur the rie gardo is in ",
+  "Okat os ood she start on marro is in How many ste stardo is in the shed in How m",
+  "Okay, you have to the shed in How many starthre is one starike berro is in How m",
+  "Okay, you have to the shed in How many sta.",
+  "Okay, you have to the shed in How many ste stam.",
+  "Okay, the rie nanas.",
+  "Okay.",
+  "Your ste start the rie ate one les te one stalike rie at the rie goe have thoree",
+  "Ostame is to the shop.",
+  "Okay, you have tho the red have thoree gard the rie gardo is in the shop.",
+  "Okay.",
+  "Okay, you have tho the red have thoree gard the rie gardo is in the shop.",
+  "Okay, the shop.",
+  "Your ste start the rie atame is to the shop.",
+  "Ostam."
+ ],
+ "look_end": {
+  "gate_spread_looped": 40.32,
+  "gate_spread_input": 131.7,
+  "gain_looped": 673.6,
+  "gain_input": 68.0,
+  "switch_open": 0.5451,
+  "switch_gain": 205.4,
+  "hold_beats_10_50_90": [
+   0.1,
+   0.2,
+   983535168.0
+  ],
+  "left_after_1": 0.977,
+  "left_after_8": 1.05
+ },
+ "beta": 41.32
+}

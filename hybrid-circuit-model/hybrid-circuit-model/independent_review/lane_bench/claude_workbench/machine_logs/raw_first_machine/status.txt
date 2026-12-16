@@ -1,0 +1,73 @@
+2026-12-14 19:39:32 UTC
+ 19:39:32 up 6 days, 16:31,  0 user,  load average: 75.46, 69.94, 64.12
+c2d_PIXF_G_s1: === 2026-12-14 12:02:40 UTC rc=0
+c2d_PIXF_G_s2: === 2026-12-14 12:03:18 UTC rc=0
+c2d_PIXF_G_s3: === 2026-12-14 12:04:18 UTC rc=0
+c2d_PIXF_LBH_s1: === 2026-12-14 12:43:44 UTC rc=0
+c2d_PIXF_LBH_s2: === 2026-12-14 12:42:26 UTC rc=0
+c2d_PIXF_LBH_s3: === 2026-12-14 12:42:58 UTC rc=0
+c2d_PIXF_LB_s1: === 2026-12-14 12:36:30 UTC rc=0
+c2d_PIXF_LB_s2: === 2026-12-14 12:35:41 UTC rc=0
+c2d_PIXF_LB_s3: === 2026-12-14 12:37:16 UTC rc=0
+c2d_PIX_G_s1: === 2026-12-14 12:06:57 UTC rc=0
+c2d_PIX_G_s2: === 2026-12-14 12:07:12 UTC rc=0
+c2d_PIX_G_s3: === 2026-12-14 12:08:03 UTC rc=0
+c2d_PIX_L0_s1: === 2026-12-14 12:33:43 UTC rc=0
+c2d_PIX_L0_s2: === 2026-12-14 12:33:58 UTC rc=0
+c2d_PIX_L0_s3: === 2026-12-14 12:31:35 UTC rc=0
+c2d_PIX_LB_s1: === 2026-12-14 12:37:55 UTC rc=0
+c2d_PIX_LB_s2: === 2026-12-14 12:37:16 UTC rc=0
+c2d_PIX_LB_s3: === 2026-12-14 12:37:08 UTC rc=0
+c2d_digest: PIX   LB      3 seed7    92.01     839    0.538   99.80      640          0.00
+c2d_fronts_check: SELFTEST PASSED
+c3_G_s1: === 2026-12-14 13:53:38 UTC rc=0
+c3_G_s2: === 2026-12-14 13:58:47 UTC rc=0
+c3_G_s3: === 2026-12-14 13:55:24 UTC rc=0
+c3_LB_s1: === 2026-12-14 14:40:16 UTC rc=0
+c3_LB_s2: === 2026-12-14 14:41:37 UTC rc=0
+c3_LB_s3: === 2026-12-14 14:40:29 UTC rc=0
+c3_digest: V10's bench on the staged display: 200 streams of 1,500 ticks, bench seed 7. pix: trained on pixels. toy: CH2's network, never trained on pixels.
+c3_fronts_check: === 2026-12-14 09:12:34 UTC rc=0
+c3b: === 2026-12-14 12:01:43 UTC rc=0
+c3b_diag_hand: 
+c3b_digest: V10's bench on the staged display: 200 streams of 1,500 ticks, bench seed 7. pix: trained on pixels. toy: CH2's network, never trained on pixels.
+c3b_toy_G: 11:57:56 [toy G s3] {"strokes": 865, "coverage_median": 0.9624, "accuracy_median_px": 0.3894, "stray_median": 0.0, "started_pct": 87.63, "finished_pct": 64.16, "start_and_finish_pct": 63.24, "ms_median": 1080.0, "jerk_median": 306
+c3b_toy_L0: 11:58:25 [toy L0 s3] {"strokes": 519, "coverage_median": 0.9572, "accuracy_median_px": 0.6607, "stray_median": 0.0168, "started_pct": 91.52, "finished_pct": 20.04, "start_and_finish_pct": 20.04, "ms_median": 1160.0, "jerk_median":
+c3b_toy_LB: 12:01:38 [toy LB s3] {"strokes": 431, "coverage_median": 0.9545, "accuracy_median_px": 26.2843, "stray_median": 0.7511, "started_pct": 93.27, "finished_pct": 0.0, "start_and_finish_pct": 0.0, "ms_median": null, "jerk_median": 4224
+c3c: === 2026-12-14 13:03:59 UTC rc=0
+c3c_diag_hand: 
+c3c_digest: V10's bench on the staged display: 200 streams of 1,500 ticks, bench seed 7. pix: trained on pixels. toy: CH2's network, never trained on pixels.
+c3c_toy_G: 13:00:56 [toy G s3] {"strokes": 880, "coverage_median": 0.9332, "accuracy_median_px": 0.5184, "stray_median": 0.0, "started_pct": 87.61, "finished_pct": 61.48, "start_and_finish_pct": 60.8, "ms_median": 1080.0, "jerk_median": 1360
+c3c_toy_L0: 13:01:19 [toy L0 s3] {"strokes": 703, "coverage_median": 0.9335, "accuracy_median_px": 0.5972, "stray_median": 0.0, "started_pct": 92.18, "finished_pct": 46.51, "start_and_finish_pct": 46.09, "ms_median": 1120.0, "jerk_median": 44
+c3c_toy_LB: 13:03:57 [toy LB s3] {"strokes": 468, "coverage_median": 0.9366, "accuracy_median_px": 2.0924, "stray_median": 0.2386, "started_pct": 93.8, "finished_pct": 7.05, "start_and_finish_pct": 7.05, "ms_median": 1690.0, "jerk_median": 14
+c3toy_G_s1: === 2026-12-14 09:34:16 UTC rc=0
+c3toy_G_s2: === 2026-12-14 09:37:21 UTC rc=0
+c3toy_G_s3: === 2026-12-14 09:40:56 UTC rc=0
+c3toy_L0_s1: === 2026-12-14 09:43:58 UTC rc=0
+c3toy_L0_s2: === 2026-12-14 09:47:20 UTC rc=0
+c3toy_L0_s3: === 2026-12-14 09:50:35 UTC rc=0
+c3toy_LB_s1: === 2026-12-14 09:21:09 UTC rc=0
+c3toy_LB_s2: === 2026-12-14 09:25:42 UTC rc=0
+c3toy_LB_s3: === 2026-12-14 09:30:49 UTC rc=0
+ch2_G_s1: === 2026-12-14 07:37:55 UTC rc=0
+ch2_G_s2: === 2026-12-14 07:38:04 UTC rc=0
+ch2_G_s3: === 2026-12-14 07:37:38 UTC rc=0
+ch2_L0_s1: === 2026-12-14 07:51:45 UTC rc=0
+ch2_L0_s2: === 2026-12-14 07:52:52 UTC rc=0
+ch2_L0_s3: === 2026-12-14 07:53:19 UTC rc=0
+ch2_LB_s1: === 2026-12-14 07:55:32 UTC rc=0
+ch2_LB_s2: === 2026-12-14 07:55:17 UTC rc=0
+ch2_LB_s3: === 2026-12-14 07:54:16 UTC rc=0
+ch2_check: SELFTEST PASSED
+ch2_digest: arm seed updates trainable strokes started% coverage  acc px  stray st+fin% pen up% still% aim cos  speed D0 D1 D2 D3 shapes
+ch3_G_s1: === 2026-12-14 13:00:14 UTC rc=0
+ch3_G_s2: === 2026-12-14 13:00:26 UTC rc=0
+ch3_G_s3: === 2026-12-14 12:59:50 UTC rc=0
+ch3_L0_s1: === 2026-12-14 13:13:48 UTC rc=0
+ch3_L0_s2: === 2026-12-14 13:14:47 UTC rc=0
+ch3_L0_s3: === 2026-12-14 13:14:00 UTC rc=0
+ch3_LB_s1: === 2026-12-14 13:17:39 UTC rc=0
+ch3_LB_s2: === 2026-12-14 13:19:12 UTC rc=0
+ch3_LB_s3: === 2026-12-14 13:19:01 UTC rc=0
+ch3_check: SELFTEST PASSED
+ch3_digest: MARKS at 1500 updates (each on every one of seeds 1-3)

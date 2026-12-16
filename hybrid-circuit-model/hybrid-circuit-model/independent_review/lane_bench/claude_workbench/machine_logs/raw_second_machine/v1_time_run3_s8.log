@@ -1,0 +1,5 @@
+22:22:17 v1 set run3_time: arm CFB, seed 8, 5,000,000 numbers asked, plan 12000x64x256, lr 0.125, picture world 4
+circuit_v1_long CFB s8: 5,009,543 trained numbers, size 404; updates 1 to 100 of 12,000, plan 12000x64x256, lr 0.125, the links' own 0.00032, the loop's and reset line's 0.002
+22:22:21 CFB s8 stage 1 from update 1: 64 readers x 256 characters (the plan)
+22:23:29 CFB s8 update    100/12000  practice 1.7446 bits  told-questions 2.51%  0.679 s/update
+[run3_time time64x256CFB_s8_lr0.00032] practice bits, updates 1-100: 1.7446; 0.679 s/update; 7.72 GB of the card at most

@@ -1,0 +1,3 @@
+  ok   1. the practice text is 16 readers x 1024 characters an update, the same characters an update as before, and every piece starts a session: 52 restarts in 24 updates of 16 readers; chance 0.125 an update, 8,192 characters between restarts on average (before: 8,192)
+  ok   2. a state of 16 readers is handed to 64 test readers in turn
+selftest passed

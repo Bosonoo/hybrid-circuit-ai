@@ -1,0 +1,452 @@
+{
+ "arm": "TLf",
+ "seed": 2,
+ "lr": 0.125,
+ "updates": 6000,
+ "numbers": 1000608,
+ "size": 477,
+ "log": [
+  {
+   "update": 100,
+   "bits": 3.2815
+  },
+  {
+   "update": 200,
+   "bits": 1.2634
+  },
+  {
+   "update": 300,
+   "bits": 0.8948
+  },
+  {
+   "update": 400,
+   "bits": 0.6601
+  },
+  {
+   "update": 500,
+   "bits": 0.5791,
+   "told": 0.0,
+   "test_bits": 0.57
+  },
+  {
+   "update": 600,
+   "bits": 0.5683
+  },
+  {
+   "update": 700,
+   "bits": 0.4966
+  },
+  {
+   "update": 800,
+   "bits": 0.4554
+  },
+  {
+   "update": 900,
+   "bits": 0.441
+  },
+  {
+   "update": 1000,
+   "bits": 0.4292,
+   "told": 6.69,
+   "test_bits": 0.4023
+  },
+  {
+   "update": 1100,
+   "bits": 0.427
+  },
+  {
+   "update": 1200,
+   "bits": 0.3994
+  },
+  {
+   "update": 1300,
+   "bits": 0.3878
+  },
+  {
+   "update": 1400,
+   "bits": 0.4061
+  },
+  {
+   "update": 1500,
+   "bits": 0.3748,
+   "told": 2.62,
+   "test_bits": 0.3701
+  },
+  {
+   "update": 1600,
+   "bits": 0.3554
+  },
+  {
+   "update": 1700,
+   "bits": 0.3648
+  },
+  {
+   "update": 1800,
+   "bits": 0.3404
+  },
+  {
+   "update": 1900,
+   "bits": 0.3331
+  },
+  {
+   "update": 2000,
+   "bits": 0.3547,
+   "told": 7.56,
+   "test_bits": 0.3603
+  },
+  {
+   "update": 2100,
+   "bits": 0.3377
+  },
+  {
+   "update": 2200,
+   "bits": 0.3292
+  },
+  {
+   "update": 2300,
+   "bits": 0.3266
+  },
+  {
+   "update": 2400,
+   "bits": 0.3146
+  },
+  {
+   "update": 2500,
+   "bits": 0.3168,
+   "told": 6.1,
+   "test_bits": 0.3107
+  },
+  {
+   "update": 2600,
+   "bits": 0.3218
+  },
+  {
+   "update": 2700,
+   "bits": 0.3039
+  },
+  {
+   "update": 2800,
+   "bits": 0.3032
+  },
+  {
+   "update": 2900,
+   "bits": 0.2976
+  },
+  {
+   "update": 3000,
+   "bits": 0.3016,
+   "told": 10.47,
+   "test_bits": 0.3049
+  },
+  {
+   "update": 3100,
+   "bits": 0.289
+  },
+  {
+   "update": 3200,
+   "bits": 0.2867
+  },
+  {
+   "update": 3300,
+   "bits": 0.2869
+  },
+  {
+   "update": 3400,
+   "bits": 0.2816
+  },
+  {
+   "update": 3500,
+   "bits": 0.2876,
+   "told": 9.59,
+   "test_bits": 0.2861
+  },
+  {
+   "update": 3600,
+   "bits": 0.2782
+  },
+  {
+   "update": 3700,
+   "bits": 0.2904
+  },
+  {
+   "update": 3800,
+   "bits": 0.2827
+  },
+  {
+   "update": 3900,
+   "bits": 0.2791
+  },
+  {
+   "update": 4000,
+   "bits": 0.2806,
+   "told": 14.24,
+   "test_bits": 0.2801
+  },
+  {
+   "update": 4100,
+   "bits": 0.2741
+  },
+  {
+   "update": 4200,
+   "bits": 0.272
+  },
+  {
+   "update": 4300,
+   "bits": 0.2687
+  },
+  {
+   "update": 4400,
+   "bits": 0.2683
+  },
+  {
+   "update": 4500,
+   "bits": 0.268,
+   "told": 13.66,
+   "test_bits": 0.2784
+  },
+  {
+   "update": 4600,
+   "bits": 0.2653
+  },
+  {
+   "update": 4700,
+   "bits": 0.2664
+  },
+  {
+   "update": 4800,
+   "bits": 0.2652
+  },
+  {
+   "update": 4900,
+   "bits": 0.2652
+  },
+  {
+   "update": 5000,
+   "bits": 0.2644,
+   "told": 15.12,
+   "test_bits": 0.2704
+  },
+  {
+   "update": 5100,
+   "bits": 0.2604
+  },
+  {
+   "update": 5200,
+   "bits": 0.2637
+  },
+  {
+   "update": 5300,
+   "bits": 0.26
+  },
+  {
+   "update": 5400,
+   "bits": 0.2595
+  },
+  {
+   "update": 5500,
+   "bits": 0.2614,
+   "told": 12.5,
+   "test_bits": 0.2676
+  },
+  {
+   "update": 5600,
+   "bits": 0.2602
+  },
+  {
+   "update": 5700,
+   "bits": 0.2592
+  },
+  {
+   "update": 5800,
+   "bits": 0.2576
+  },
+  {
+   "update": 5900,
+   "bits": 0.2589
+  },
+  {
+   "update": 6000,
+   "bits": 0.2583,
+   "told": 11.63,
+   "test_bits": 0.2663
+  }
+ ],
+ "seconds": 1923.3,
+ "device": "NVIDIA GeForce RTX 5060 Ti",
+ "fresh": {
+  "told": 11.89,
+  "n_told": 11602,
+  "untold": 1.75,
+  "n_untold": 3252,
+  "tell": 14.82,
+  "change": 76.03,
+  "fill": 99.9,
+  "thread": {
+   "fact": 2.98,
+   "cups": 35.95,
+   "place": 6.9,
+   "count": 0.0,
+   "light": 24.22
+  },
+  "changes": {
+   "0": 10.66,
+   "1": 11.82,
+   "2": 13.49,
+   "3": 13.16,
+   "4+": 16.22
+  },
+  "gap": {
+   "1-2": 12.49,
+   "3-5": 11.33,
+   "6-10": 10.16,
+   "11+": 12.22
+  },
+  "bits": 0.2604
+ },
+ "long": {
+  "told": 11.25,
+  "n_told": 13340,
+  "untold": 1.49,
+  "n_untold": 1880,
+  "tell": 14.08,
+  "change": 74.94,
+  "fill": 99.98,
+  "thread": {
+   "fact": 3.07,
+   "cups": 33.94,
+   "place": 6.71,
+   "count": 0.0,
+   "light": 22.02
+  },
+  "changes": {
+   "0": 10.7,
+   "1": 11.62,
+   "2": 12.25,
+   "3": 9.95,
+   "4+": 11.46
+  },
+  "gap": {
+   "1-2": 12.1,
+   "3-5": 10.8,
+   "6-10": 9.68,
+   "11+": 12.14
+  },
+  "bits": 0.2567
+ },
+ "fresh_cut": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 0.0,
+  "n_untold": 3252,
+  "tell": 0.0,
+  "change": 0.0,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 15.0653
+ },
+ "fresh_on": {
+  "told": 11.89,
+  "n_told": 11602,
+  "untold": 1.81,
+  "n_untold": 3252,
+  "tell": 14.82,
+  "change": 76.03,
+  "fill": 99.93,
+  "thread": {
+   "fact": 2.98,
+   "cups": 35.95,
+   "place": 6.9,
+   "count": 0.0,
+   "light": 24.22
+  },
+  "changes": {
+   "0": 10.66,
+   "1": 11.82,
+   "2": 13.49,
+   "3": 13.16,
+   "4+": 16.22
+  },
+  "gap": {
+   "1-2": 12.49,
+   "3-5": 11.33,
+   "6-10": 10.16,
+   "11+": 12.22
+  },
+  "bits": 0.2593
+ },
+ "long_on": {
+  "told": 11.25,
+  "n_told": 13340,
+  "untold": 1.49,
+  "n_untold": 1880,
+  "tell": 14.06,
+  "change": 74.94,
+  "fill": 100.0,
+  "thread": {
+   "fact": 3.07,
+   "cups": 33.94,
+   "place": 6.71,
+   "count": 0.0,
+   "light": 22.02
+  },
+  "changes": {
+   "0": 10.7,
+   "1": 11.62,
+   "2": 12.25,
+   "3": 9.95,
+   "4+": 11.46
+  },
+  "gap": {
+   "1-2": 12.1,
+   "3-5": 10.8,
+   "6-10": 9.68,
+   "11+": 12.14
+  },
+  "bits": 0.2556
+ },
+ "sample": [
+  "Okay, Ava is in the shed.",
+  "Okay, your friend's name is Lily.",
+  "Okay, you have three cards.",
+  "Okay, the ball is under the right cup.",
+  "Your dog's name is Lily.",
+  "Okay.",
+  "Okay.",
+  "The ball is under the right cup.",
+  "You have three cards.",
+  "Okay, your friend's name is Lily.",
+  "You are welcome.",
+  "Okay.",
+  "Your dog's name is Lily.",
+  "The ball is under the right cup.",
+  "You live in Bathurst."
+ ],
+ "look_end": {
+  "gate_spread_looped": 216.7,
+  "gate_spread_input": 157.98,
+  "gain_looped": 747.7,
+  "gain_input": 68.0,
+  "left_after_1": 0.336,
+  "left_after_8": 0.057
+ },
+ "beta": 66.777
+}

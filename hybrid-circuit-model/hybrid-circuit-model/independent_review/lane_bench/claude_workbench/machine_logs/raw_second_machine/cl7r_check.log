@@ -1,0 +1,90 @@
+  ok   1. each arm is circuit_lang7's own network, and Adam is given its numbers in three groups that hold every trained number once: the circuit's at CL3's rate, the bank's old numbers at CL6's, the new ones at 0.002: CFB: 27,172 new numbers; CFL: 26,784 new numbers; CFR: 196 new numbers
+circuit_lang3 CFB s1: 141,419 trained numbers, size 16; 100 updates of 8 readers x 64 characters, lr 0.00032
+15:24:11 CFB s1 update   100/100  practice 2.4744 bits  told-questions 0.0%  0.058 s/update
+[CFB_s1] from rest: told 0.0% (cups, count, light: 0.0%) not-told 0.0% long 0.0% bits 1.6575; carried on: told 0.0%; loop cut: cups, count, light 0.0%; reset held shut: not-told 0.0%
+CL7 (circuit_lang7.py; pass_marks_cl7_links_that_loop.txt): links that loop.
+On CL6's CF (the cascade with a bank of links that remember). CFL: with loop cells (the bank's outputs of the beat before drive its own key lines, value lines and write strengths on the next). CFR: with a reset line a head (pulls the head's links towards rest, only where a line ends). CFB: both. About 1,000,000 trained numbers; 6,000 updates of 64 readers x 256 characters of talk_world.py's text; CL3's practice and tests; no rate searched.
+'told': questions about things the session told, right to the letter, fresh sessions of 6-20 turns from rest; 'worked': the mean of the cups, count and light threads' figures (a held thing changed by a rule); 'not-told': questions about things not told, answered "I don't know."; 'late': told, 11 turns or more after; 'long': sessions of 30-48 turns; 'no loop': worked, with the loop cut; 'shut': not-told, with the reset line held shut. CF is CL6's runs (its digest of 06:55 UTC on 15 December).
+
+arm  seed   numbers cells    own   bits |   told worked not-told   late   long | carried on | no loop   shut | wiped | s/update
+CF      1         -     -      - 0.1526 |  78.04  68.78    77.55  51.67  64.87 |          - |       -      - |     - | (CL6)
+CFB     1   141,419    16 67,436 1.6575 |   0.00   0.00     0.00   0.00   0.00 |       0.00 |    0.00   0.00 |   0.00 |   0.058
+
+Questions about things told, fresh, from rest, by thread
+arm  seed     fact     cups    place    count    light
+CF      1    90.00    70.97    88.42    67.62    67.76
+CFB     1     0.00     0.00     0.00     0.00     0.00
+
+The same with the loop cut (and not-told)
+arm  seed     fact     cups    place    count    light not-told
+CFB     1     0.00     0.00     0.00     0.00     0.00     0.00
+
+The same with the reset line held shut (and not-told)
+arm  seed     fact     cups    place    count    light not-told
+CFB     1     0.00     0.00     0.00     0.00     0.00     0.00
+
+The bank after practice (16 readers x 2,048 characters from rest), per head: the strongest key line's mean activity; the lines it takes to hold 90% of the activity; the mean write strength; the share of links more than 0.05 from rest at the end; the sharpness; the conductance of the link to mid-rail; and the reset line's mean pull on an empty line (a session's end) and on other line ends
+  CFB s1: {'strongest': [0.735, 0.793, 0.782, 0.776], 'lines_for_90': [2.764, 2.435, 2.309, 2.373], 'strength': [0.542, 0.52, 0.497, 0.541], 'moved': [0.789, 0.783, 0.791, 0.813], 'sharpness': [2.639, 2.556, 2.6, 2.613], 'null': [0.134, 0.134, 0.133, 0.135], 'reset_at_empty_line': 0.0001, 'reset_at_other_line_ends': 0.0001}
+
+MARKS (each on every one of seeds 1-3, against CF's run of the same seed; fresh sessions from rest)
+  V0 (CFB)  from rest and carried on agree within 10 points: [0.0] / [0.0]: PASS
+  T1 (CFB)  nothing lost: told [0.0] no more than 2 points below CF's [78.04, 76.67, 83.77], and bits a character [1.6575] within 0.02 of CF's [0.1526, 0.1558, 0.1534] or below: FAIL
+  L1 (CFB)  the loop lets it work things out: cups, count and light [0.0] are 8 points or more above CF's [68.78, 70.95, 79.52]: FAIL
+  L2 (CFB)  it is the loop that does it: with the loop cut they are [0.0], 8 points or more below [0.0]: FAIL
+  R1 (CFB)  it says what it was not told: "I don't know." [0.0] is 90% or more (CF: [77.55, 79.7, 78.72]): FAIL
+  R2 (CFB)  it is the reset line that does it: held shut, "I don't know." is [0.0], 5 points or more below [0.0]: FAIL
+  CFL: 0 of 3 seeds in: no verdict
+  CFR: 0 of 3 seeds in: no verdict
+
+A session typed to CFB, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CFB  : Okay, your is name is the ballight cur is the light cur is the light cur is the     <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CFB  : Okay, your is is is is is is is is is is is is is is is is is is is is is is is     <- wrong
+  I have three apples.
+      right: Okay, you have three apples.
+      CFB  : Okay, your is the light cup is the light cup is the light cup is the light cup i    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CFB  : Okay, the light is me is me is me is me is me is me is me is me is me is me is m    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CFB  : Your is name is me is me is me is me is me is me is me is me is me is me is me i    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CFB  : Okay, your is me is me is me is me is me is me is me is me is me is me is me is     <- wrong
+  I get two more apples.
+      right: Okay.
+      CFB  : Okay, your is the le is the le is the is the is the is the is the is the is the     <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CFB  : Your is the is the is the is the is the is the is the is the is the is the is th    <- wrong
+  How many apples do I have?
+      right: You have five apples.
+      CFB  : Your is is is is is is is is is is is is is is is is is is is is is is is is is     <- wrong
+  No, my dog's name is Max.
+      right: Okay, your dog's name is Max.
+      CFB  : Okay, your is is is is is is is is is is is is is is is is is is is is is is is     <- wrong
+  Thank you.
+      right: You are welcome.
+      CFB  : Okay, your is the le is the le is the is the is the is the is the is the is the     <- wrong
+  I swap the right cup and the middle cup.
+      right: Okay.
+      CFB  : Okay, your is the ball is the is the is the is the is the is the is the is the i    <- wrong
+  What is my dog called?
+      right: Your dog's name is Max.
+      CFB  : Your is name is may, your is may is may is may is mar the is mar the is mar the     <- wrong
+  Which cup is the ball under?
+      right: The ball is under the middle cup.
+      CFB  : Okay, your is is is is is is is is is is is is is is is is is is is is is is is     <- wrong
+  Where do I live?
+      right: I don't know.
+      CFB  : Your is name is may is mar the is mar the is mar the is mar the is mar the is ma    <- wrong
+
+THE ONE REVISION (circuit_lang7r.py; pass_marks_cl7_links_that_loop.txt, NOTE 1): the same arms, the new numbers stepping at 0.002 in place of 0.00032. Everything below is circuit_lang7.py's digest of these runs.
+
+
+  ok   2. a toy run goes end to end through circuit_lang7's own practice, tests and digest, writes to this script's folders only, and leaves circuit_lang7 as it was: practice bits at update 100: 2.4744
+selftest passed

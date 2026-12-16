@@ -1,0 +1,22 @@
+circuit_state TOGGLE G s2: 85,492 trainable, 3 lanes, 2 classes; 2000 updates of 64 streams x 32 beats, lr 0.001
+14:55:17 TOGGLE G s2 update   100/2000  loss 0.6924 (51.48% right)  0.032 s/update
+14:55:20 TOGGLE G s2 update   200/2000  loss 0.6808 (52.34% right)  0.032 s/update
+14:55:23 TOGGLE G s2 update   300/2000  loss 0.6462 (55.97% right)  0.031 s/update
+14:55:26 TOGGLE G s2 update   400/2000  loss 0.2568 (86.36% right)  0.031 s/update
+14:55:29 TOGGLE G s2 update   500/2000  loss 0.0058 (100.00% right)  0.031 s/update
+14:55:32 TOGGLE G s2 update   600/2000  loss 0.0030 (100.00% right)  0.031 s/update
+14:55:36 TOGGLE G s2 update   700/2000  loss 0.0020 (100.00% right)  0.032 s/update
+14:55:39 TOGGLE G s2 update   800/2000  loss 0.0015 (100.00% right)  0.032 s/update
+14:55:42 TOGGLE G s2 update   900/2000  loss 0.0011 (100.00% right)  0.031 s/update
+14:55:45 TOGGLE G s2 update  1000/2000  loss 0.0009 (100.00% right)  0.031 s/update
+14:55:48 TOGGLE G s2 update  1100/2000  loss 0.0008 (100.00% right)  0.031 s/update
+14:55:51 TOGGLE G s2 update  1200/2000  loss 0.0007 (100.00% right)  0.031 s/update
+14:55:54 TOGGLE G s2 update  1300/2000  loss 0.0006 (100.00% right)  0.031 s/update
+14:55:57 TOGGLE G s2 update  1400/2000  loss 0.0006 (100.00% right)  0.031 s/update
+14:56:00 TOGGLE G s2 update  1500/2000  loss 0.0005 (100.00% right)  0.031 s/update
+14:56:03 TOGGLE G s2 update  1600/2000  loss 0.0005 (100.00% right)  0.031 s/update
+14:56:06 TOGGLE G s2 update  1700/2000  loss 0.0005 (100.00% right)  0.031 s/update
+14:56:09 TOGGLE G s2 update  1800/2000  loss 0.0005 (100.00% right)  0.031 s/update
+14:56:12 TOGGLE G s2 update  1900/2000  loss 0.0005 (100.00% right)  0.031 s/update
+14:56:15 TOGGLE G s2 update  2000/2000  loss 0.0004 (100.00% right)  0.031 s/update
+[TOGGLE G s2] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0}

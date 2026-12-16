@@ -1,0 +1,61 @@
+{
+ "wishes": 1138,
+ "right_pct": 66.78,
+ "started_pct": 99.91,
+ "lifted_pct": 96.05,
+ "cover3_median": 1.0,
+ "stray3_median": 0.0,
+ "v10_coverage_median": 0.903,
+ "v10_accuracy_median_px": 1.0609,
+ "v10_start_and_finish_pct": 53.51,
+ "ms_median": 1400.0,
+ "planner_agrees_pct": 66.94,
+ "idle_pen_down_pct": 0.09,
+ "by_wish": {
+  "line": {
+   "n": 150,
+   "right_pct": 99.33,
+   "cover3": 1.0
+  },
+  "corner-left": {
+   "n": 148,
+   "right_pct": 98.65,
+   "cover3": 1.0
+  },
+  "corner-right": {
+   "n": 145,
+   "right_pct": 91.72,
+   "cover3": 1.0
+  },
+  "hook-left": {
+   "n": 141,
+   "right_pct": 100.0,
+   "cover3": 1.0
+  },
+  "hook-right": {
+   "n": 129,
+   "right_pct": 13.95,
+   "cover3": 0.7098
+  },
+  "square-left": {
+   "n": 158,
+   "right_pct": 98.1,
+   "cover3": 1.0
+  },
+  "square-right": {
+   "n": 135,
+   "right_pct": 1.48,
+   "cover3": 0.6355
+  },
+  "zigzag": {
+   "n": 132,
+   "right_pct": 12.12,
+   "cover3": 0.5455
+  }
+ },
+ "planner": "G",
+ "hand": "G",
+ "seed": 1,
+ "slow": false,
+ "seconds": 29.8
+}

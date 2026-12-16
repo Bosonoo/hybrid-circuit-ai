@@ -1,0 +1,4 @@
+circuit_lang L2 s7: 1,003,971 trained numbers, size 175; 600 updates of 64 readers x 256 characters, lr 0.125
+23:07:36 L2 s7 update   500/600  practice 0.2530 bits  told-questions 19.77%  0.464 s/update
+23:07:59 L2 s7 update   600/600  practice 0.2422 bits  told-questions 20.93%  0.425 s/update
+[pilotL2_s7_lr0.125] practice bits, updates 501-600: 0.2422

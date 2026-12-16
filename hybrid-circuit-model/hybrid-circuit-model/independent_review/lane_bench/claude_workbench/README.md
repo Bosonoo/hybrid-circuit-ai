@@ -50,6 +50,12 @@ equal settings, and its pictures can differ from these in small details of spaci
 The notes in the pass-marks files quote the times at which these passed. `gate_sim.log` and `gate_bad.log` are the
 try-out of pilot 9's launch gate (start only if every selftest passes).
 
+`raw_files_manifest_16_dec.txt`: every raw file brought from the two rented machines on 16 December, when the owner
+allowed the download: 1,243 files that were not here yet, each with its sha256, its size, the archive it came in and
+its path there. 1,085 of them are the per-seed result files and practice logs of the sets run on those machines; they
+are under `results/`, beside their digests (for v1.1: `results/circuit_v1/run3/`). The other 158 are in
+`machine_logs/raw_first_machine/` and `machine_logs/raw_second_machine/`.
+
 `machine_logs/`: files copied out of the rented machines that were not yet in the repository.
 - `p2_look.txt`, `p3_look.txt`, `p4_look_cf.txt`, `p4_look_cfb.txt`, `p5_look_w4.txt`, `p5_look_w5.txt`: the tallies of
   the look at held-back pictures (`circuit_v1_heldback_look.py`) for pilots 2 to 5, as the machine printed them.
@@ -62,6 +68,9 @@ try-out of pilot 9's launch gate (start only if every selftest passes).
   every seed. The look's own file, `heldback_look.json`, is still on the machine.
 - `scale_time_16_dec.txt`: the timing runs at 20, 50 and 100 million numbers (`pass_marks_v1_scale_timing.txt`):
   each run's lines and the card's memory at most during it.
+- `raw_first_machine/`, `raw_second_machine/`: the logs and records from the top of each rented machine's work folder
+  that were not here yet (100 and 58 files): each set's launcher log, the selftests' logs on the machine, the timing
+  logs, and the records I made while copying results out. As the machines wrote them.
 - `cs1_logs.txt`: CS1's loss at twenty points through practice, for each task, arm and seed.
 - `agree_by_phase_v1.txt`: the first version of CJ1b's table of where the planner and the oracle differ; the later
   one is `results/draw_wish/agree_by_phase.txt`.
@@ -96,10 +105,9 @@ Face repository with v1's networks.
 ## What is not here, and why
 
 - **Network (model) files.** Never in this repository, by the owner's rule. v1's three networks are in the owner's
-  private Hugging Face repository; the pilots' and run 3's networks are on the rented machines.
-- **The raw per-seed result files and full practice logs of the sets run on the rented machines** (the pilots, and
-  run 3 when it ends). They are still on those machines. Their digests, which hold every figure reported, are under
-  `results/`. Bringing the raw files here needs a download through the owner's computer, which is his to allow.
+  private Hugging Face repository. v1.1's (run 3's) are on the owner's computer since 16 December, outside the
+  repository. The pilots' networks and the places from which the full-size runs could be carried on are only on the
+  disks of the two rented machines, which are stopped.
 - **Copies made only for transport** (the encoded form of files that are here decoded), **drafts** of pass marks and
   notes whose final text is here, **backup copies of scripts** taken before an edit (their content is in this
   branch's history), and **the output of small try-out runs on my own machine**, which are not results.

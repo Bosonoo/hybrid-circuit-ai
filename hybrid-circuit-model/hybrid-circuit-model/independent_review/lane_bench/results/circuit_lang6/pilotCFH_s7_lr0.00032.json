@@ -1,0 +1,43 @@
+{
+ "arm": "CFH",
+ "seed": 7,
+ "lr": 0.00032,
+ "circuit_lr": 0.125,
+ "updates": 600,
+ "numbers": 1004267,
+ "size": 143,
+ "own": 52456,
+ "log": [
+  {
+   "update": 100,
+   "bits": 1.77
+  },
+  {
+   "update": 200,
+   "bits": 0.3383
+  },
+  {
+   "update": 300,
+   "bits": 0.2466
+  },
+  {
+   "update": 400,
+   "bits": 0.2176
+  },
+  {
+   "update": 500,
+   "bits": 0.2019,
+   "told": 53.49,
+   "test_bits": 0.1957
+  },
+  {
+   "update": 600,
+   "bits": 0.1959,
+   "told": 61.63,
+   "test_bits": 0.19
+  }
+ ],
+ "seconds": 189.3,
+ "device": "NVIDIA GeForce RTX 5090",
+ "card_gb": 3.51
+}

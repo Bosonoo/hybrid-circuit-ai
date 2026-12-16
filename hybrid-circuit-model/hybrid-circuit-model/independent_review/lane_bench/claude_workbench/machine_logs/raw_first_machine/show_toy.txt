@@ -1,0 +1,2 @@
+nohup: ignoring input
+wrote drawn_toy_LB_s1.svg: 40,542 characters; 72 strokes on 24 streams (median coverage 0.9439, started and finished 0.0%)

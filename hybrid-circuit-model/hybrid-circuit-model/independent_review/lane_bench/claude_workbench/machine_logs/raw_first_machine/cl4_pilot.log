@@ -1,0 +1,12 @@
+04:53:13 4 runs to do, 3 at a time
+05:02:43 ended rc=0 pilotC_s7_lr0.125; 1 waiting, 2 running
+05:02:43 ended rc=0 pilotC_s7_lr0.05; 1 waiting, 1 running
+05:03:28 ended rc=0 pilotCH_s7_lr0.125; 0 waiting, 1 running
+05:08:18 ended rc=0 pilotCH_s7_lr0.05; 0 waiting, 0 running
+05:08:18 all ended; 0 with a non-zero return code
+  C lr 0.05: 0.2584 bits (600 updates, 559 s)
+  C lr 0.125: 0.2402 bits (600 updates, 557 s)
+rate for the marked runs of C on the long stretch: 0.125
+  CH lr 0.05: 0.2487 bits (600 updates, 323 s)
+  CH lr 0.125: 0.2343 bits (600 updates, 601 s)
+rate for the marked runs of CH on the long stretch: 0.125

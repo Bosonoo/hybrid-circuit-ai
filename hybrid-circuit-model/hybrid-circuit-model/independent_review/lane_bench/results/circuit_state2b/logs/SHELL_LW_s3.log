@@ -1,0 +1,22 @@
+circuit_state2 SHELL LW s3: 87,411 trainable, 5 lanes, 3 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+15:37:00 SHELL LW s3 update   100/2000  loss 1.0946 (35.73% right)  0.682 s/update
+15:38:08 SHELL LW s3 update   200/2000  loss 1.0684 (36.32% right)  0.681 s/update
+15:39:16 SHELL LW s3 update   300/2000  loss 1.0069 (40.80% right)  0.682 s/update
+15:40:24 SHELL LW s3 update   400/2000  loss 0.9621 (42.41% right)  0.682 s/update
+15:41:32 SHELL LW s3 update   500/2000  loss 0.9363 (44.35% right)  0.682 s/update
+15:42:41 SHELL LW s3 update   600/2000  loss 0.9143 (45.76% right)  0.683 s/update
+15:43:49 SHELL LW s3 update   700/2000  loss 0.8977 (46.85% right)  0.682 s/update
+15:44:55 SHELL LW s3 update   800/2000  loss 0.8692 (49.13% right)  0.680 s/update
+15:46:00 SHELL LW s3 update   900/2000  loss 0.8395 (51.90% right)  0.676 s/update
+15:47:05 SHELL LW s3 update  1000/2000  loss 0.8183 (52.88% right)  0.674 s/update
+15:48:10 SHELL LW s3 update  1100/2000  loss 0.8096 (53.53% right)  0.672 s/update
+15:49:16 SHELL LW s3 update  1200/2000  loss 0.8016 (53.70% right)  0.670 s/update
+15:50:18 SHELL LW s3 update  1300/2000  loss 0.7978 (53.63% right)  0.666 s/update
+15:51:20 SHELL LW s3 update  1400/2000  loss 0.7831 (54.32% right)  0.663 s/update
+15:52:23 SHELL LW s3 update  1500/2000  loss 0.7794 (54.74% right)  0.661 s/update
+15:53:27 SHELL LW s3 update  1600/2000  loss 0.7849 (54.19% right)  0.660 s/update
+15:54:29 SHELL LW s3 update  1700/2000  loss 0.7731 (54.53% right)  0.658 s/update
+15:55:31 SHELL LW s3 update  1800/2000  loss 0.7681 (54.99% right)  0.655 s/update
+15:56:32 SHELL LW s3 update  1900/2000  loss 0.7672 (55.02% right)  0.653 s/update
+15:57:33 SHELL LW s3 update  2000/2000  loss 0.7619 (55.80% right)  0.651 s/update
+[SHELL LW s3] bands {'1-32': 55.8, '33-64': 32.58, '65-128': 33.38, '129-256': 34.02} loop cut {'1-32': 38.47, '33-64': 32.98, '65-128': 33.27, '129-256': 33.93} long {'streams': 200, 'beats': 2048, 'late_pct': 33.392, 'all_pct': 33.687, 'perfect_streams': 0}

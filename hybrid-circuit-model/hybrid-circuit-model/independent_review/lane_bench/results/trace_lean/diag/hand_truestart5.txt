@@ -1,0 +1,40 @@
+c3_diag.py: CH2's hand-written controller on C3's pixel lanes; WHAT IF: the teacher's direction for the first 5 pen-down ticks; 100 streams of 1,500 ticks, bench seed 7
+bench: 552 strokes, started 95.47%, median coverage 0.9703, started and finished 81.88%
+
+Share of each tenth of the path that was covered (first tenth ... last tenth), all strokes of the shape:
+  line     n= 75  0.88 0.89 0.89 0.89 0.89 0.89 0.89 0.89 0.89 0.86
+  arc      n= 76  0.92 0.93 0.93 0.93 0.93 0.93 0.93 0.93 0.93 0.93
+  ring     n= 84  0.96 0.96 0.96 0.96 0.94 0.94 0.94 0.93 0.93 0.92
+  corner   n= 96  0.94 0.95 0.95 0.89 0.83 0.87 0.93 0.95 0.95 0.94
+  square   n= 91  0.92 0.91 0.78 0.91 0.90 0.75 0.89 0.75 0.85 0.82
+  triangle n= 88  0.89 0.90 0.83 0.26 0.88 0.88 0.40 0.64 0.82 0.69
+  zigzag   n= 74  0.94 0.94 0.86 0.69 0.58 0.60 0.39 0.45 0.75 0.86
+
+Strokes whose pen did not lift at the end. 'at a turn': the hand's progress stopped within 4 px (along the path) of a sharp turn. 'at the end': within 3 px of the end.
+  shape       n lifted at end % not: n never pressed % stopped at, median share of path at a turn % at the end % pen lifts a stroke
+  line       75            89.3      8           100.0                                -           -            -               0.00
+  arc        76            93.4      5           100.0                                -           -            -               0.00
+  ring       84            90.5      8            37.5                             0.70         0.0         40.0               0.02
+  corner     96            92.7      7            71.4                             0.95         0.0         50.0               0.01
+  square     91            81.3     17            35.3                             0.93         0.0         45.5               0.08
+  triangle   88            67.0     29            31.0                             0.94         0.0         45.0               0.22
+  zigzag     74            83.8     12            33.3                             0.86        25.0         50.0               0.08
+
+What the lanes showed at the last tick of those 46 strokes (pressed, pen never lifted at the end):
+  up nothing 76.1%, up press 0.0%, down path 23.9%, down nopath 0.0%; the hand was 2.1 px from the path in the median
+What the front ends themselves said at that last tick:
+  WAY: guide under the pen 100.0%, finished 78.3%, a guide in view 100.0%, path left read as 0.0 px in the median (truly 3.1 px); the fovea front end: a square in view 97.8%
+  the hand was 2.2 px from where its progress stood, 7.5 px from the stroke's start and 3.8 px from its end (medians)
+
+The start of each stroke, and the strokes that did not end properly. 'set off along the end': five ticks into its ink the hand was on the last half of the path, not the first.
+  shape    pressed set off along the end % of those, lifted at end % not lifted at end: median coverage stood within the first 15% of the path %
+  line          67                     3.0                     100.0                                  -                                        -
+  arc           71                     4.2                     100.0                                  -                                        -
+  ring          81                     0.0                         -                               0.72                                      0.0
+  corner        91                     0.0                         -                               0.96                                      0.0
+  square        85                     0.0                         -                               0.88                                     18.2
+  triangle      79                     0.0                         -                               0.75                                      0.0
+  zigzag        70                     0.0                         -                               0.56                                      0.0
+What the lanes showed on the tick the pen was lifted in mid-stroke (35 lifts): no path lane 0.0%, finished 100.0%, other 0.0%
+
+SUMMARY hand_truestart5: started 95.47%, coverage 0.9703, started and finished 81.88%; lifted at the end, by shape: line 89%, arc 93%, ring 90%, corner 93%, square 81%, triangle 67%, zigzag 84%; median coverage by shape: line 1.0, arc 1.0, ring 1.0, corner 0.9825, square 0.9414, triangle 0.8357, zigzag 0.7652

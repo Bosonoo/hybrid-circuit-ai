@@ -1,0 +1,3 @@
+ok   2. C3b's lanes equal C3's outside a stroke's first 5 pen-down ticks, and stay in 0-1: (6246 of 6246 ticks equal; 154 ticks in a hold; range 0.00-1.00)
+SELFTEST PASSED
+SUMMARY hand: started 94.93%, coverage 0.9647, started and finished 70.19%; lifted at the end, by shape: line 92%, arc 89%, ring 86%, corner 90%, square 71%, triangle 5%, zigzag 88%; median coverage by shape: line 1.0, arc 1.0, ring 1.0, corner 0.9778, square 0.9196, triangle 0.6926, zigzag 0.6432

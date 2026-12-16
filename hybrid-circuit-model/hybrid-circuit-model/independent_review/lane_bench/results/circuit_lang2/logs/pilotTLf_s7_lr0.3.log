@@ -1,0 +1,4 @@
+circuit_lang TLf s7: 1,000,608 trained numbers, size 477; 600 updates of 64 readers x 256 characters, lr 0.3
+23:53:38 TLf s7 update   500/600  practice 0.8437 bits  told-questions 0.0%  0.293 s/update
+23:54:10 TLf s7 update   600/600  practice 0.7605 bits  told-questions 2.91%  0.297 s/update
+[pilotTLf_s7_lr0.3] practice bits, updates 501-600: 0.7605

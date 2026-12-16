@@ -1,0 +1,4 @@
+circuit_lang3 CH s7: 1,001,299 trained numbers, size 161; 600 updates of 16 readers x 1024 characters, lr 0.125
+05:02:00 CH s7 update   500/600  practice 0.2500 bits  told-questions 14.53%  1.037 s/update
+05:03:22 CH s7 update   600/600  practice 0.2343 bits  told-questions 14.53%  1.001 s/update
+[pilotCH_s7_lr0.125] practice bits, updates 501-600: 0.2343

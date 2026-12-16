@@ -1,0 +1,10 @@
+nohup: ignoring input
+2026-12-15 05:19:01 UTC timing 64x256, three side by side
+[run1 time64x256CH_s7_lr0.125] practice bits, updates 1-100: 1.8623; 0.466 s/update; 6.69 GB of the card at most
+[run1 time64x256CH_s8_lr0.125] practice bits, updates 1-100: 1.8218; 0.466 s/update; 6.69 GB of the card at most
+[run1 time64x256CH_s9_lr0.125] practice bits, updates 1-100: 1.8164; 0.466 s/update; 6.69 GB of the card at most
+2026-12-15 05:19:53 UTC timing 16x1024, three side by side
+[run1 time16x1024CH_s7_lr0.125] practice bits, updates 1-100: 1.9008; 0.455 s/update; 6.69 GB of the card at most
+[run1 time16x1024CH_s8_lr0.125] practice bits, updates 1-100: 1.8447; 0.462 s/update; 6.69 GB of the card at most
+[run1 time16x1024CH_s9_lr0.125] practice bits, updates 1-100: 1.8431; 0.462 s/update; 6.69 GB of the card at most
+2026-12-15 05:20:44 UTC timing ended

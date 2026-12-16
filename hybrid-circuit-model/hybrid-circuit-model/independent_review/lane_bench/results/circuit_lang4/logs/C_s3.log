@@ -1,0 +1,14 @@
+circuit_lang3 C s3: 1,003,971 trained numbers, size 175; 6,000 updates of 16 readers x 1024 characters, lr 0.125
+06:48:44 C s3 update   500/6000  practice 0.2498 bits  told-questions 20.93%  0.700 s/update
+06:54:20 C s3 update  1000/6000  practice 0.2194 bits  told-questions 20.93%  0.686 s/update
+07:00:10 C s3 update  1500/6000  practice 0.2018 bits  told-questions 33.72%  0.690 s/update
+07:05:59 C s3 update  2000/6000  practice 0.1990 bits  told-questions 28.49%  0.693 s/update
+07:11:49 C s3 update  2500/6000  practice 0.1878 bits  told-questions 37.5%  0.694 s/update
+07:17:38 C s3 update  3000/6000  practice 0.1825 bits  told-questions 38.37%  0.695 s/update
+07:23:28 C s3 update  3500/6000  practice 0.1797 bits  told-questions 44.48%  0.695 s/update
+07:29:17 C s3 update  4000/6000  practice 0.1758 bits  told-questions 47.09%  0.696 s/update
+07:35:07 C s3 update  4500/6000  practice 0.1711 bits  told-questions 50.87%  0.696 s/update
+07:40:58 C s3 update  5000/6000  practice 0.1707 bits  told-questions 52.03%  0.697 s/update
+07:46:46 C s3 update  5500/6000  practice 0.1693 bits  told-questions 56.69%  0.697 s/update
+07:52:35 C s3 update  6000/6000  practice 0.1681 bits  told-questions 54.36%  0.697 s/update
+[C_s3] from rest: told 54.1% long 41.3% bits 0.1686; carried on: told 54.09% long 41.3% bits 0.1689

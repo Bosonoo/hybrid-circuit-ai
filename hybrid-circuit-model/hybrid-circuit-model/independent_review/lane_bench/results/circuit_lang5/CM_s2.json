@@ -1,0 +1,417 @@
+{
+ "arm": "CM",
+ "seed": 2,
+ "lr": 0.0008,
+ "circuit_lr": 0.125,
+ "updates": 6000,
+ "numbers": 995651,
+ "size": 151,
+ "own": 75488,
+ "log": [
+  {
+   "update": 100,
+   "bits": 1.8765
+  },
+  {
+   "update": 200,
+   "bits": 0.3712
+  },
+  {
+   "update": 300,
+   "bits": 0.2881
+  },
+  {
+   "update": 400,
+   "bits": 0.2659
+  },
+  {
+   "update": 500,
+   "bits": 0.2564,
+   "told": 7.56,
+   "test_bits": 0.2492
+  },
+  {
+   "update": 600,
+   "bits": 0.247
+  },
+  {
+   "update": 700,
+   "bits": 0.2387
+  },
+  {
+   "update": 800,
+   "bits": 0.2322
+  },
+  {
+   "update": 900,
+   "bits": 0.2263
+  },
+  {
+   "update": 1000,
+   "bits": 0.2223,
+   "told": 19.19,
+   "test_bits": 0.2185
+  },
+  {
+   "update": 1100,
+   "bits": 0.2175
+  },
+  {
+   "update": 1200,
+   "bits": 0.2147
+  },
+  {
+   "update": 1300,
+   "bits": 0.2132
+  },
+  {
+   "update": 1400,
+   "bits": 0.2111
+  },
+  {
+   "update": 1500,
+   "bits": 0.2073,
+   "told": 29.65,
+   "test_bits": 0.2035
+  },
+  {
+   "update": 1600,
+   "bits": 0.2055
+  },
+  {
+   "update": 1700,
+   "bits": 0.2054
+  },
+  {
+   "update": 1800,
+   "bits": 0.2034
+  },
+  {
+   "update": 1900,
+   "bits": 0.2016
+  },
+  {
+   "update": 2000,
+   "bits": 0.2012,
+   "told": 27.91,
+   "test_bits": 0.1969
+  },
+  {
+   "update": 2100,
+   "bits": 0.1986
+  },
+  {
+   "update": 2200,
+   "bits": 0.1968
+  },
+  {
+   "update": 2300,
+   "bits": 0.197
+  },
+  {
+   "update": 2400,
+   "bits": 0.1953
+  },
+  {
+   "update": 2500,
+   "bits": 0.1953,
+   "told": 31.4,
+   "test_bits": 0.1931
+  },
+  {
+   "update": 2600,
+   "bits": 0.1947
+  },
+  {
+   "update": 2700,
+   "bits": 0.1934
+  },
+  {
+   "update": 2800,
+   "bits": 0.1919
+  },
+  {
+   "update": 2900,
+   "bits": 0.1912
+  },
+  {
+   "update": 3000,
+   "bits": 0.1906,
+   "told": 36.63,
+   "test_bits": 0.1889
+  },
+  {
+   "update": 3100,
+   "bits": 0.1886
+  },
+  {
+   "update": 3200,
+   "bits": 0.1882
+  },
+  {
+   "update": 3300,
+   "bits": 0.1876
+  },
+  {
+   "update": 3400,
+   "bits": 0.1857
+  },
+  {
+   "update": 3500,
+   "bits": 0.1865,
+   "told": 42.15,
+   "test_bits": 0.1838
+  },
+  {
+   "update": 3600,
+   "bits": 0.1854
+  },
+  {
+   "update": 3700,
+   "bits": 0.1828
+  },
+  {
+   "update": 3800,
+   "bits": 0.1838
+  },
+  {
+   "update": 3900,
+   "bits": 0.1835
+  },
+  {
+   "update": 4000,
+   "bits": 0.1808,
+   "told": 39.53,
+   "test_bits": 0.1801
+  },
+  {
+   "update": 4100,
+   "bits": 0.1809
+  },
+  {
+   "update": 4200,
+   "bits": 0.1808
+  },
+  {
+   "update": 4300,
+   "bits": 0.1796
+  },
+  {
+   "update": 4400,
+   "bits": 0.1789
+  },
+  {
+   "update": 4500,
+   "bits": 0.1786,
+   "told": 44.19,
+   "test_bits": 0.1763
+  },
+  {
+   "update": 4600,
+   "bits": 0.1778
+  },
+  {
+   "update": 4700,
+   "bits": 0.1765
+  },
+  {
+   "update": 4800,
+   "bits": 0.1757
+  },
+  {
+   "update": 4900,
+   "bits": 0.175
+  },
+  {
+   "update": 5000,
+   "bits": 0.1762,
+   "told": 47.09,
+   "test_bits": 0.1747
+  },
+  {
+   "update": 5100,
+   "bits": 0.1758
+  },
+  {
+   "update": 5200,
+   "bits": 0.1747
+  },
+  {
+   "update": 5300,
+   "bits": 0.1752
+  },
+  {
+   "update": 5400,
+   "bits": 0.1738
+  },
+  {
+   "update": 5500,
+   "bits": 0.1733,
+   "told": 47.67,
+   "test_bits": 0.1731
+  },
+  {
+   "update": 5600,
+   "bits": 0.1732
+  },
+  {
+   "update": 5700,
+   "bits": 0.1738
+  },
+  {
+   "update": 5800,
+   "bits": 0.1726
+  },
+  {
+   "update": 5900,
+   "bits": 0.1715
+  },
+  {
+   "update": 6000,
+   "bits": 0.1728,
+   "told": 53.49,
+   "test_bits": 0.1702
+  }
+ ],
+ "seconds": 2601.9,
+ "device": "NVIDIA GeForce RTX 5060 Ti",
+ "fresh": {
+  "told": 52.11,
+  "n_told": 11602,
+  "untold": 79.64,
+  "n_untold": 3252,
+  "tell": 97.69,
+  "change": 99.64,
+  "fill": 100.0,
+  "thread": {
+   "fact": 55.03,
+   "cups": 59.06,
+   "place": 49.34,
+   "count": 37.91,
+   "light": 63.39
+  },
+  "changes": {
+   "0": 60.53,
+   "1": 42.85,
+   "2": 47.34,
+   "3": 44.77,
+   "4+": 48.08
+  },
+  "gap": {
+   "1-2": 62.13,
+   "3-5": 41.69,
+   "6-10": 31.16,
+   "11+": 23.89
+  },
+  "bits": 0.1726
+ },
+ "long": {
+  "told": 38.18,
+  "n_told": 13340,
+  "untold": 56.65,
+  "n_untold": 1880,
+  "tell": 97.68,
+  "change": 99.59,
+  "fill": 100.0,
+  "thread": {
+   "fact": 38.2,
+   "cups": 48.79,
+   "place": 33.55,
+   "count": 22.59,
+   "light": 55.06
+  },
+  "changes": {
+   "0": 48.11,
+   "1": 34.62,
+   "2": 33.92,
+   "3": 33.64,
+   "4+": 35.87
+  },
+  "gap": {
+   "1-2": 53.11,
+   "3-5": 32.07,
+   "6-10": 25.91,
+   "11+": 24.15
+  },
+  "bits": 0.1904
+ },
+ "fresh_on": {
+  "told": 52.15,
+  "n_told": 11602,
+  "untold": 79.21,
+  "n_untold": 3252,
+  "tell": 97.7,
+  "change": 99.64,
+  "fill": 100.0,
+  "thread": {
+   "fact": 55.07,
+   "cups": 59.06,
+   "place": 49.38,
+   "count": 37.95,
+   "light": 63.5
+  },
+  "changes": {
+   "0": 60.59,
+   "1": 42.95,
+   "2": 47.34,
+   "3": 44.65,
+   "4+": 48.08
+  },
+  "gap": {
+   "1-2": 62.19,
+   "3-5": 41.69,
+   "6-10": 31.24,
+   "11+": 23.89
+  },
+  "bits": 0.1729
+ },
+ "long_on": {
+  "told": 38.19,
+  "n_told": 13340,
+  "untold": 55.8,
+  "n_untold": 1880,
+  "tell": 97.6,
+  "change": 99.59,
+  "fill": 100.0,
+  "thread": {
+   "fact": 38.2,
+   "cups": 48.79,
+   "place": 33.58,
+   "count": 22.63,
+   "light": 55.06
+  },
+  "changes": {
+   "0": 48.11,
+   "1": 34.77,
+   "2": 33.88,
+   "3": 33.64,
+   "4+": 35.84
+  },
+  "gap": {
+   "1-2": 53.13,
+   "3-5": 32.1,
+   "6-10": 25.91,
+   "11+": 24.15
+  },
+  "bits": 0.1908
+ },
+ "sample": [
+  "Hello!",
+  "Okay, your dog's name is Rex.",
+  "Okay, you have three apples.",
+  "Okay, the ball is under the left cup.",
+  "Your dog's name is Rosie.",
+  "Okay.",
+  "Okay.",
+  "The ball is under the middle cup.",
+  "You have six apples.",
+  "Okay, your dog's name is Max.",
+  "You are welcome.",
+  "Okay.",
+  "Your dog's name is Mia.",
+  "The ball is under the middle cup.",
+  "You live in Mildura."
+ ],
+ "look_end": null,
+ "beta": 32.356
+}

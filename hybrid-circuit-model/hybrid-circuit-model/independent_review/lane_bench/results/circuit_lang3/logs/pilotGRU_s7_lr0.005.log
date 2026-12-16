@@ -1,0 +1,4 @@
+circuit_lang3 GRU s7: 999,418 trained numbers, size 537; 600 updates of 64 readers x 256 characters, lr 0.005
+01:37:16 GRU s7 update   500/600  practice 0.2453 bits  told-questions 15.99%  0.032 s/update
+01:37:19 GRU s7 update   600/600  practice 0.2443 bits  told-questions 17.73%  0.032 s/update
+[pilotGRU_s7_lr0.005] practice bits, updates 501-600: 0.2443

@@ -1,0 +1,14 @@
+circuit_lang GRU s1: 999,418 trained numbers, size 537; 6,000 updates of 64 readers x 256 characters, lr 0.005
+23:12:36 GRU s1 update   500/6000  practice 0.2346 bits  told-questions 15.41%  0.019 s/update
+23:12:51 GRU s1 update  1000/6000  practice 0.1865 bits  told-questions 25.58%  0.024 s/update
+23:13:06 GRU s1 update  1500/6000  practice 0.1755 bits  told-questions 40.7%  0.026 s/update
+23:13:20 GRU s1 update  2000/6000  practice 0.1681 bits  told-questions 43.6%  0.027 s/update
+23:13:35 GRU s1 update  2500/6000  practice 0.1669 bits  told-questions 45.35%  0.028 s/update
+23:13:50 GRU s1 update  3000/6000  practice 0.1626 bits  told-questions 55.52%  0.028 s/update
+23:14:05 GRU s1 update  3500/6000  practice 0.1598 bits  told-questions 56.4%  0.028 s/update
+23:14:20 GRU s1 update  4000/6000  practice 0.1579 bits  told-questions 60.17%  0.028 s/update
+23:14:34 GRU s1 update  4500/6000  practice 0.1558 bits  told-questions 58.72%  0.028 s/update
+23:14:49 GRU s1 update  5000/6000  practice 0.1552 bits  told-questions 63.66%  0.028 s/update
+23:15:04 GRU s1 update  5500/6000  practice 0.1531 bits  told-questions 60.76%  0.029 s/update
+23:15:18 GRU s1 update  6000/6000  practice 0.1535 bits  told-questions 63.66%  0.029 s/update
+[GRU_s1] fresh 66.82% long 48.88% bits 0.1528

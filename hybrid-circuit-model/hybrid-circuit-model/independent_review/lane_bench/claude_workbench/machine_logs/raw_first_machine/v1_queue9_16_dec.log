@@ -1,0 +1,10 @@
+nohup: ignoring input
+Wed Dec 16 05:30:17 UTC 2026
+2026-12-16 05:30:17 UTC pilot 9: the selftests start
+2026-12-16 05:51:56 UTC pilot 9: selftests: 9 of 9 texts passed, 3 of 3 scripts passed, 0 lines with a failure or an error
+2026-12-16 05:51:56 UTC pilot 9: arm CFB, new numbers at 0.002, a million numbers, 6000 updates of 64 x 256, picture world 10
+07:38:53 all ended; 0 with a non-zero return code
+2026-12-16 07:38:54 UTC pilot 9: ended
+2026-12-16 07:38:54 UTC pilot 9: the look starts
+written: results/circuit_v1/pilot9_w10_cfb/real_look.json
+2026-12-16 07:49:17 UTC pilot 9: the look ended

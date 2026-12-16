@@ -1,0 +1,22 @@
+circuit_state2 SHELL F1 s2: 87,295 trainable, 5 lanes, 3 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+16:51:36 SHELL F1 s2 update   100/2000  loss 1.0518 (38.11% right)  0.336 s/update
+16:52:09 SHELL F1 s2 update   200/2000  loss 0.9983 (40.95% right)  0.336 s/update
+16:52:43 SHELL F1 s2 update   300/2000  loss 0.9815 (41.48% right)  0.337 s/update
+16:53:21 SHELL F1 s2 update   400/2000  loss 0.9598 (42.51% right)  0.347 s/update
+16:53:56 SHELL F1 s2 update   500/2000  loss 0.9513 (42.65% right)  0.347 s/update
+16:54:34 SHELL F1 s2 update   600/2000  loss 0.9485 (43.07% right)  0.353 s/update
+16:55:11 SHELL F1 s2 update   700/2000  loss 0.9410 (43.27% right)  0.355 s/update
+16:55:48 SHELL F1 s2 update   800/2000  loss 0.9399 (43.28% right)  0.357 s/update
+16:56:24 SHELL F1 s2 update   900/2000  loss 0.9412 (42.80% right)  0.358 s/update
+16:57:00 SHELL F1 s2 update  1000/2000  loss 0.9388 (43.48% right)  0.358 s/update
+16:57:36 SHELL F1 s2 update  1100/2000  loss 0.9382 (43.27% right)  0.358 s/update
+16:58:12 SHELL F1 s2 update  1200/2000  loss 0.9353 (43.41% right)  0.358 s/update
+16:58:48 SHELL F1 s2 update  1300/2000  loss 0.9353 (43.58% right)  0.358 s/update
+16:59:23 SHELL F1 s2 update  1400/2000  loss 0.9362 (43.10% right)  0.358 s/update
+17:00:00 SHELL F1 s2 update  1500/2000  loss 0.9338 (43.83% right)  0.359 s/update
+17:00:37 SHELL F1 s2 update  1600/2000  loss 0.9352 (43.35% right)  0.360 s/update
+17:01:15 SHELL F1 s2 update  1700/2000  loss 0.9340 (43.71% right)  0.360 s/update
+17:01:48 SHELL F1 s2 update  1800/2000  loss 0.9322 (43.37% right)  0.359 s/update
+17:02:22 SHELL F1 s2 update  1900/2000  loss 0.9338 (43.73% right)  0.358 s/update
+17:02:55 SHELL F1 s2 update  2000/2000  loss 0.9329 (43.41% right)  0.357 s/update
+[F1 s2 u2000] start {'radius': 0.7507, 'mean_stretch': 0.4221, 'spread_V': 0.00509} bands {'1-32': 45.41, '33-64': 33.11, '65-128': 33.55, '129-256': 32.19} loop cut {'1-32': 41.95, '33-64': 33.39, '65-128': 31.66, '129-256': 32.63} long {'streams': 200, 'beats': 2048, 'late_pct': 33.199, 'all_pct': 33.461, 'perfect_streams': 0}

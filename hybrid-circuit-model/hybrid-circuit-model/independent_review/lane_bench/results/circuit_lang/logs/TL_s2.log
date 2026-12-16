@@ -1,0 +1,14 @@
+circuit_lang TL s2: 999,167 trained numbers, size 485; 6,000 updates of 64 readers x 256 characters, lr 0.05
+00:00:34 TL s2 update   500/6000  practice 1.2974 bits  told-questions 0.0%  0.326 s/update
+00:03:04 TL s2 update  1000/6000  practice 0.7250 bits  told-questions 0.0%  0.313 s/update
+00:05:14 TL s2 update  1500/6000  practice 0.6787 bits  told-questions 0.0%  0.296 s/update
+00:08:01 TL s2 update  2000/6000  practice 0.5574 bits  told-questions 0.0%  0.305 s/update
+00:11:12 TL s2 update  2500/6000  practice 0.4978 bits  told-questions 0.0%  0.320 s/update
+00:14:22 TL s2 update  3000/6000  practice 0.5602 bits  told-questions 0.29%  0.330 s/update
+00:17:33 TL s2 update  3500/6000  practice 0.5345 bits  told-questions 1.45%  0.338 s/update
+00:20:45 TL s2 update  4000/6000  practice 0.5252 bits  told-questions 5.52%  0.343 s/update
+00:23:57 TL s2 update  4500/6000  practice 0.4553 bits  told-questions 7.56%  0.348 s/update
+00:27:08 TL s2 update  5000/6000  practice 0.4326 bits  told-questions 6.98%  0.351 s/update
+00:30:20 TL s2 update  5500/6000  practice 0.4188 bits  told-questions 6.4%  0.354 s/update
+00:33:30 TL s2 update  6000/6000  practice 0.3973 bits  told-questions 10.47%  0.357 s/update
+[TL_s2] fresh 12.42% long 11.9% bits 0.3949

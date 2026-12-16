@@ -1,0 +1,22 @@
+circuit_state2 LATEST K3 s2: 155,797 trainable, 6 lanes, 5 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+18:27:16 LATEST K3 s2 update   100/2000  loss 0.3957 (94.27% right)  0.358 s/update
+18:27:49 LATEST K3 s2 update   200/2000  loss 0.0231 (100.00% right)  0.347 s/update
+18:28:24 LATEST K3 s2 update   300/2000  loss 0.0107 (100.00% right)  0.347 s/update
+18:28:59 LATEST K3 s2 update   400/2000  loss 0.0067 (100.00% right)  0.348 s/update
+18:29:34 LATEST K3 s2 update   500/2000  loss 0.0048 (100.00% right)  0.349 s/update
+18:30:09 LATEST K3 s2 update   600/2000  loss 0.0036 (100.00% right)  0.349 s/update
+18:30:43 LATEST K3 s2 update   700/2000  loss 0.0029 (100.00% right)  0.348 s/update
+18:31:19 LATEST K3 s2 update   800/2000  loss 0.0024 (100.00% right)  0.349 s/update
+18:31:53 LATEST K3 s2 update   900/2000  loss 0.0021 (100.00% right)  0.348 s/update
+18:32:29 LATEST K3 s2 update  1000/2000  loss 0.0018 (100.00% right)  0.349 s/update
+18:33:05 LATEST K3 s2 update  1100/2000  loss 0.0016 (100.00% right)  0.350 s/update
+18:33:40 LATEST K3 s2 update  1200/2000  loss 0.0015 (100.00% right)  0.350 s/update
+18:34:15 LATEST K3 s2 update  1300/2000  loss 0.0014 (100.00% right)  0.350 s/update
+18:34:50 LATEST K3 s2 update  1400/2000  loss 0.0013 (100.00% right)  0.350 s/update
+18:35:26 LATEST K3 s2 update  1500/2000  loss 0.0012 (100.00% right)  0.351 s/update
+18:36:01 LATEST K3 s2 update  1600/2000  loss 0.0012 (100.00% right)  0.351 s/update
+18:36:37 LATEST K3 s2 update  1700/2000  loss 0.0011 (100.00% right)  0.351 s/update
+18:37:16 LATEST K3 s2 update  1800/2000  loss 0.0011 (100.00% right)  0.353 s/update
+18:37:53 LATEST K3 s2 update  1900/2000  loss 0.0010 (100.00% right)  0.354 s/update
+18:38:28 LATEST K3 s2 update  2000/2000  loss 0.0010 (100.00% right)  0.354 s/update
+[K3 LATEST s2] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} loop cut {'1-32': 87.61, '33-64': 84.34, '65-128': 83.73, '129-256': 84.05}

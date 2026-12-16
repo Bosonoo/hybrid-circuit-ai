@@ -1,0 +1,120 @@
+{
+ "world": "PIX",
+ "arm": "LB",
+ "seed": 2,
+ "trainable": 105104,
+ "lanes": 14,
+ "updates": 1500,
+ "streams": 32,
+ "ticks": 512,
+ "lr": 0.02,
+ "seconds": 17136.0,
+ "torch": "2.15.0+cpu",
+ "log": [
+  {
+   "update": 100,
+   "move_loss": 0.2546,
+   "vel_loss": 0.1277,
+   "move_right_pct": 91.11,
+   "s_per_update": 10.34
+  },
+  {
+   "update": 200,
+   "move_loss": 0.1346,
+   "vel_loss": 0.0654,
+   "move_right_pct": 95.05,
+   "s_per_update": 9.84
+  },
+  {
+   "update": 300,
+   "move_loss": 0.1129,
+   "vel_loss": 0.074,
+   "move_right_pct": 96.75,
+   "s_per_update": 9.61
+  },
+  {
+   "update": 400,
+   "move_loss": 0.1097,
+   "vel_loss": 0.0707,
+   "move_right_pct": 97.41,
+   "s_per_update": 9.58
+  },
+  {
+   "update": 500,
+   "move_loss": 0.1114,
+   "vel_loss": 0.0687,
+   "move_right_pct": 97.31,
+   "s_per_update": 9.59
+  },
+  {
+   "update": 600,
+   "move_loss": 0.1254,
+   "vel_loss": 0.0863,
+   "move_right_pct": 96.9,
+   "s_per_update": 9.71
+  },
+  {
+   "update": 700,
+   "move_loss": 0.1397,
+   "vel_loss": 0.0982,
+   "move_right_pct": 96.4,
+   "s_per_update": 10.19
+  },
+  {
+   "update": 800,
+   "move_loss": 0.1338,
+   "vel_loss": 0.0891,
+   "move_right_pct": 96.47,
+   "s_per_update": 10.49
+  },
+  {
+   "update": 900,
+   "move_loss": 0.1477,
+   "vel_loss": 0.0988,
+   "move_right_pct": 95.95,
+   "s_per_update": 10.74
+  },
+  {
+   "update": 1000,
+   "move_loss": 0.1579,
+   "vel_loss": 0.1201,
+   "move_right_pct": 95.69,
+   "s_per_update": 10.94
+  },
+  {
+   "update": 1100,
+   "move_loss": 0.1721,
+   "vel_loss": 0.1309,
+   "move_right_pct": 95.25,
+   "s_per_update": 11.13
+  },
+  {
+   "update": 1200,
+   "move_loss": 0.1657,
+   "vel_loss": 0.1273,
+   "move_right_pct": 95.15,
+   "s_per_update": 11.29
+  },
+  {
+   "update": 1300,
+   "move_loss": 0.161,
+   "vel_loss": 0.129,
+   "move_right_pct": 95.56,
+   "s_per_update": 11.46
+  },
+  {
+   "update": 1400,
+   "move_loss": 0.1678,
+   "vel_loss": 0.1486,
+   "move_right_pct": 95.19,
+   "s_per_update": 11.52
+  },
+  {
+   "update": 1500,
+   "move_loss": 0.1687,
+   "vel_loss": 0.1386,
+   "move_right_pct": 95.17,
+   "s_per_update": 11.42
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+circuit_lang3 C s7: 1,003,971 trained numbers, size 175; 600 updates of 16 readers x 1024 characters, lr 0.125
+05:01:05 C s7 update   500/600  practice 0.2520 bits  told-questions 13.95%  0.928 s/update
+05:02:38 C s7 update   600/600  practice 0.2402 bits  told-questions 16.57%  0.929 s/update
+[pilotC_s7_lr0.125] practice bits, updates 501-600: 0.2402

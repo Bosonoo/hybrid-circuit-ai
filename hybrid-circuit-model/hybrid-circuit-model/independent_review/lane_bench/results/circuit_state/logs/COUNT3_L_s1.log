@@ -1,0 +1,22 @@
+circuit_state COUNT3 L s1: 86,731 trainable, 3 lanes, 3 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+14:34:39 COUNT3 L s1 update   100/2000  loss 1.0932 (35.47% right)  0.694 s/update
+14:35:50 COUNT3 L s1 update   200/2000  loss 1.0293 (38.35% right)  0.704 s/update
+14:36:58 COUNT3 L s1 update   300/2000  loss 0.9409 (43.29% right)  0.697 s/update
+14:38:08 COUNT3 L s1 update   400/2000  loss 0.8594 (48.00% right)  0.696 s/update
+14:39:17 COUNT3 L s1 update   500/2000  loss 0.7940 (52.06% right)  0.696 s/update
+14:40:28 COUNT3 L s1 update   600/2000  loss 0.7145 (56.88% right)  0.698 s/update
+14:41:36 COUNT3 L s1 update   700/2000  loss 0.6583 (61.03% right)  0.696 s/update
+14:42:40 COUNT3 L s1 update   800/2000  loss 0.6057 (65.07% right)  0.689 s/update
+14:43:43 COUNT3 L s1 update   900/2000  loss 0.5471 (66.36% right)  0.682 s/update
+14:44:49 COUNT3 L s1 update  1000/2000  loss 0.4842 (72.14% right)  0.679 s/update
+14:45:54 COUNT3 L s1 update  1100/2000  loss 0.4374 (74.13% right)  0.677 s/update
+14:46:59 COUNT3 L s1 update  1200/2000  loss 0.4136 (73.71% right)  0.675 s/update
+14:48:06 COUNT3 L s1 update  1300/2000  loss 0.3906 (77.36% right)  0.674 s/update
+14:49:14 COUNT3 L s1 update  1400/2000  loss 0.3716 (77.53% right)  0.675 s/update
+14:50:30 COUNT3 L s1 update  1500/2000  loss 0.3421 (78.47% right)  0.681 s/update
+14:52:10 COUNT3 L s1 update  1600/2000  loss 0.3148 (82.58% right)  0.701 s/update
+14:53:17 COUNT3 L s1 update  1700/2000  loss 0.2950 (83.25% right)  0.698 s/update
+14:54:22 COUNT3 L s1 update  1800/2000  loss 0.2761 (84.96% right)  0.696 s/update
+14:55:28 COUNT3 L s1 update  1900/2000  loss 0.2671 (85.17% right)  0.694 s/update
+14:56:29 COUNT3 L s1 update  2000/2000  loss 0.2565 (85.34% right)  0.690 s/update
+[COUNT3 L s1] bands {'1-32': 87.28, '33-64': 34.56, '65-128': 33.31, '129-256': 33.54}

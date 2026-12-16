@@ -1,0 +1,22 @@
+circuit_state2 SHELL LA s1: 89,507 trainable, 5 lanes, 3 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+15:22:21 SHELL LA s1 update   100/2000  loss 1.0915 (36.01% right)  0.623 s/update
+15:23:26 SHELL LA s1 update   200/2000  loss 1.0504 (37.52% right)  0.633 s/update
+15:24:30 SHELL LA s1 update   300/2000  loss 0.9998 (40.85% right)  0.638 s/update
+15:25:35 SHELL LA s1 update   400/2000  loss 0.9643 (42.35% right)  0.640 s/update
+15:26:40 SHELL LA s1 update   500/2000  loss 0.9420 (44.64% right)  0.642 s/update
+15:27:46 SHELL LA s1 update   600/2000  loss 0.9265 (45.29% right)  0.645 s/update
+15:28:52 SHELL LA s1 update   700/2000  loss 0.9088 (45.85% right)  0.648 s/update
+15:29:58 SHELL LA s1 update   800/2000  loss 0.8925 (46.77% right)  0.649 s/update
+15:31:05 SHELL LA s1 update   900/2000  loss 0.8780 (47.97% right)  0.651 s/update
+15:32:12 SHELL LA s1 update  1000/2000  loss 0.8697 (48.86% right)  0.653 s/update
+15:33:19 SHELL LA s1 update  1100/2000  loss 0.8641 (49.04% right)  0.654 s/update
+15:34:23 SHELL LA s1 update  1200/2000  loss 0.8555 (49.68% right)  0.653 s/update
+15:35:28 SHELL LA s1 update  1300/2000  loss 0.8483 (49.99% right)  0.653 s/update
+15:36:35 SHELL LA s1 update  1400/2000  loss 0.8446 (49.98% right)  0.655 s/update
+15:37:45 SHELL LA s1 update  1500/2000  loss 0.8392 (50.16% right)  0.658 s/update
+15:38:56 SHELL LA s1 update  1600/2000  loss 0.8349 (50.37% right)  0.661 s/update
+15:40:09 SHELL LA s1 update  1700/2000  loss 0.8322 (50.75% right)  0.665 s/update
+15:41:22 SHELL LA s1 update  1800/2000  loss 0.8283 (50.95% right)  0.668 s/update
+15:42:35 SHELL LA s1 update  1900/2000  loss 0.8306 (50.59% right)  0.672 s/update
+15:43:49 SHELL LA s1 update  2000/2000  loss 0.8276 (50.90% right)  0.675 s/update
+[SHELL LA s1 u2000] bands {'1-32': 52.17, '33-64': 33.72, '65-128': 34.0, '129-256': 32.96} loop cut {'1-32': 38.52, '33-64': 33.47, '65-128': 34.59, '129-256': 34.09}

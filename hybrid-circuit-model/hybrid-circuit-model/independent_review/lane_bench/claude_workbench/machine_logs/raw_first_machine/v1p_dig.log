@@ -1,0 +1,68 @@
+v1, set pilot1 (circuit_v1.py; desk_world.py's text: talk_world's conversations with a picture in them).
+A reply is right only if every character of it is the arm's first choice; a drawing only if every pen step is.
+'told': questions in words about things the session told; 'not told': the right reply is "I don't know.". Drawings: 'from told' is "Draw my picture.", the picture told earlier; 'outright' names the picture in the request; 'held back': the eight pictures practice never shows.
+
+arm  seed  cells    numbers stretch updates     lr   bits | told not-told  long | drawn: from told  outright | held back: from told  outright | carried on: told  from told | s/update
+C       1    173  1,001,927     256    6000  0.125 0.1768 |  45.90  79.54  33.21 |            33.99     89.25 |                 0.00     15.02 |            45.94      33.99 |    0.826
+
+Questions in words about things told, by thread (fresh sessions, from rest)
+arm  seed              fact              cups             place             count             light           picture
+C       1             44.66             58.41             51.28             26.65             62.32             37.46
+
+The same, by the number of turns since the thing was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+C       1             58.29             33.59             23.72             15.73
+
+Drawn from what was told, by the number of turns since the picture was last told or changed (fresh sessions, from rest)
+arm  seed               1-2               3-5              6-10               11+
+C       1             55.65             12.29              9.49              7.69
+
+Drawings, by kind (fresh sessions, from rest)
+arm  seed              told          outright told_after_change    told_no_change          told_old          told_new      outright_old      outright_new
+C       1             33.99             89.25             37.33             30.41             38.84              0.00             99.67             15.02
+
+How many replies each drawing figure rests on (fresh sessions, from rest)
+arm  seed            n_told        n_outright        n_told_new    n_outright_new
+C       1               968              1730               121               213
+
+A session typed to C, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      C    : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      C    : Okay, your dog's name is Rex.
+  My picture is a small left square going right.
+      right: Okay, your picture is a small left square going right.
+      C    : Okay, your picture is a small left square going right.
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      C    : Okay, the ball is under the left cup.
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      C    : Your dog's name is Penny.    <- wrong
+  Draw my picture.
+      right: 666888444222
+      C    : 888888444444888888444444    <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      C    : Okay.
+  No, my picture is a big zigzag going up.
+      right: Okay, your picture is a big zigzag going up.
+      C    : Okay, your picture is a big zigzag going up.
+  Where is the ball?
+      right: The ball is under the right cup.
+      C    : The ball is under the right cup.
+  What is my picture?
+      right: Your picture is a big zigzag going up.
+      C    : Your picture is a big zigzag going up.
+  Draw my picture.
+      right: 888888444444888888444444
+      C    : 888888444444888888444444
+  Draw a small right hook going down.
+      right: 222444888
+      C    : 222444888
+  Where do I live?
+      right: I don't know.
+      C    : You live in Bathurst.    <- wrong
+

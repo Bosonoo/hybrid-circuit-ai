@@ -1,0 +1,22 @@
+circuit_state2 COUNT3 LP s2: 86,591 trainable, 3 lanes, 3 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+16:18:42 COUNT3 LP s2 update   100/2000  loss 1.0975 (35.07% right)  0.249 s/update
+16:19:06 COUNT3 LP s2 update   200/2000  loss 1.0648 (36.48% right)  0.244 s/update
+16:19:30 COUNT3 LP s2 update   300/2000  loss 0.9503 (43.84% right)  0.243 s/update
+16:19:54 COUNT3 LP s2 update   400/2000  loss 0.6145 (66.55% right)  0.244 s/update
+16:20:19 COUNT3 LP s2 update   500/2000  loss 0.0029 (100.00% right)  0.245 s/update
+16:20:45 COUNT3 LP s2 update   600/2000  loss 0.0011 (100.00% right)  0.247 s/update
+16:21:10 COUNT3 LP s2 update   700/2000  loss 0.0007 (100.00% right)  0.248 s/update
+16:21:35 COUNT3 LP s2 update   800/2000  loss 0.0005 (100.00% right)  0.248 s/update
+16:22:00 COUNT3 LP s2 update   900/2000  loss 0.0004 (100.00% right)  0.248 s/update
+16:22:25 COUNT3 LP s2 update  1000/2000  loss 0.0003 (100.00% right)  0.248 s/update
+16:22:49 COUNT3 LP s2 update  1100/2000  loss 0.0003 (100.00% right)  0.248 s/update
+16:23:13 COUNT3 LP s2 update  1200/2000  loss 0.0003 (100.00% right)  0.247 s/update
+16:23:36 COUNT3 LP s2 update  1300/2000  loss 0.0002 (100.00% right)  0.246 s/update
+16:24:00 COUNT3 LP s2 update  1400/2000  loss 0.0002 (100.00% right)  0.245 s/update
+16:24:24 COUNT3 LP s2 update  1500/2000  loss 0.0002 (100.00% right)  0.245 s/update
+16:24:48 COUNT3 LP s2 update  1600/2000  loss 0.0002 (100.00% right)  0.244 s/update
+16:25:12 COUNT3 LP s2 update  1700/2000  loss 0.0002 (100.00% right)  0.244 s/update
+16:25:36 COUNT3 LP s2 update  1800/2000  loss 0.0002 (100.00% right)  0.244 s/update
+16:25:59 COUNT3 LP s2 update  1900/2000  loss 0.0002 (100.00% right)  0.243 s/update
+16:26:23 COUNT3 LP s2 update  2000/2000  loss 0.0002 (100.00% right)  0.243 s/update
+[COUNT3 LP s2] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} loop cut {'1-32': 34.06, '33-64': 32.58, '65-128': 33.13, '129-256': 33.05}

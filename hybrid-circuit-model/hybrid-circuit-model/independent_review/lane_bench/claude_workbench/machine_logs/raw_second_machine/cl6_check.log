@@ -1,0 +1,103 @@
+/workspace/hybrid-circuit-ai/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_lang6.py:556: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  good1 &= float((ow[0, 10:, 0, :] - REST).abs().max()) < 1e-6 and torch.equal(ow[0, :10], o[0, :10]) \
+  ok   1. the bank alone, set by hand: reading a key gives what followed that key the last time, a later write replaces an earlier one, a key never written reads the middle of the rails, the always-high line tells the two apart, and a wipe at a line end empties every link
+  ok   2. both arms are built near the size asked for, the count of trained numbers is the count of what Adam is given less the links the masks leave out, and the state has the links and the last key in it: CF: 151,515 numbers, 27 cells, 41,320 of the links' own; CFH: 150,675 numbers, 25 cells, 41,128 of the links' own
+  ok   3. a stretch read whole, in two parts, and beat by beat (the state handed on each time) gives the same logits and ends in the same state, the links among it: largest difference 1.43e-06
+  ok   4. nothing reaches back: a character changed at beat 51 leaves every earlier logit as it was and changes later ones: before 0.0e+00, after 1.5e+00
+  ok   5. a reader put to rest has its links at the middle of the rails and no last key, and the others keep theirs
+  ok   6. the two extra tests do what they say: wiping at line ends changes nothing before the first line end and something after; a bank that is cut gives what a bank that never writes gives: first line end at beat 2
+  ok   7. the last beat's logits depend, through the links, on what was written long before: the gradient reaches the value drive of a character read 90 beats earlier, and every one of the links' own numbers
+circuit_lang3 CFH s1: 121,595 trained numbers, size 17; 100 updates of 8 readers x 64 characters, lr 0.005
+05:35:50 CFH s1 update   100/100  practice 2.5270 bits  told-questions 0.0%  0.048 s/update
+[CFH_s1] from rest: told 0.0% (11 turns or more 0.0%) long 0.0% bits 1.7106; carried on: told 0.0%; links wiped at line ends: told 0.0%; bank cut: told 0.0%
+circuit_lang3 CF s7: 120,591 trained numbers, size 18; 100 updates of 8 readers x 64 characters, lr 0.005
+05:35:59 CF s7 update   100/100  practice 2.4237 bits  told-questions 0.0%  0.037 s/update
+[pilotCF_s7_lr0.005] practice bits, updates 1-100: 2.4237
+CL6 (circuit_lang6.py; pass_marks_cl6_link_memory.txt): links that remember, the owner's idea of 15 December.
+CF: the cascade with a bank of links between layers 2 and 3 (4 heads, 64 key lines and 24 value lines a head; a link is written when its key line was active on the beat before, and read through the present key). CFH: the same on the cascade with memory cells. About 1,000,000 trained numbers; 6,000 updates of 64 readers x 256 characters of talk_world.py's text; CL3's practice and tests.
+'told': questions about things the session told, right to the letter, fresh sessions of 6-20 turns from rest; 'late': the same 11 turns or more after the thing was told or changed; 'long': sessions of 30-48 turns; 'wiped': fresh sessions again with every link put back to rest at every line end; 'cut': with the bank's outputs held at rest. C and CH are CL3's runs (its digest of 04:52 UTC on 15 December).
+
+The rate search (seed 7, not marked): practice bits a character over updates 501-600, by the links' own starting rate; '*' is the rate the arm's marked runs use
+  CF   lr 0.005    inf    (100 updates, 0.037 s/update)
+
+arm  seed  own lr   numbers cells    own   bits |   told   late not-told   long | carried on | wiped    cut | s/update
+C       1       -         -     -      - 0.1645 |  56.14  25.00        -  41.63 |          - |     -      - | (CL3)
+C       2       -         -     -      - 0.1693 |  55.85  26.67        -  41.18 |          - |     -      - | (CL3)
+C       3       -         -     -      - 0.1683 |  53.95  21.11        -  40.52 |          - |     -      - | (CL3)
+CH      1       -         -     -      - 0.1592 |  61.53  28.89        -  47.95 |          - |     -      - | (CL3)
+CH      2       -         -     -      - 0.1625 |  58.77  31.67        -  44.81 |          - |     -      - | (CL3)
+CH      3       -         -     -      - 0.1590 |  59.90  26.11        -  45.63 |          - |     -      - | (CL3)
+CFH     1   0.005   121,595    17 40,360 1.7106 |   0.00   0.00     0.00   0.00 |       0.00 |   0.00   0.00 |   0.048
+
+Questions about things told, fresh, from rest, by thread
+arm  seed     fact     cups    place    count    light
+CFH     1     0.00     0.00     0.00     0.00     0.00
+
+The same, by the number of turns since the thing was last told or changed
+arm  seed      1-2      3-5     6-10      11+
+CFH     1     0.00     0.00     0.00     0.00
+
+The same with the links wiped at every line end, by turns since
+arm  seed      1-2      3-5     6-10      11+
+CFH     1     0.00     0.00     0.00     0.00
+
+The bank after practice (look() in circuit_lang6.py, 16 readers x 512 characters from rest), per head: the strongest key line's mean activity; the lines it takes to hold 90% of the activity; the mean write strength; the share of links more than 0.05 from rest at the end; the sharpness; the conductance of the link to mid-rail
+  CFH s1: {'strongest': [0.809, 0.821, 0.826, 0.846], 'lines_for_90': [1.963, 1.977, 1.956, 1.75], 'strength': [0.507, 0.518, 0.568, 0.464], 'moved': [0.63, 0.647, 0.636, 0.582], 'sharpness': [3.291, 3.366, 3.395, 3.283], 'null': [0.125, 0.111, 0.11, 0.114]}
+
+MARKS (each on every one of seeds 1-3; fresh sessions from rest, questions about things told, unless said)
+  CF: 0 of 3 seeds in: no verdict
+  CFH: 1 of 3 seeds in: no verdict
+
+A session typed to CFH, seed 1, from rest (the line typed; the right reply; its reply)
+  Hello.
+      right: Hello!
+      CFH  : Okay, you have have is is in the is in the is in the is in the is in the is in t    <- wrong
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      CFH  : Okay, you have is in the is in the is in the is in the is in the is in the is in    <- wrong
+  I have three apples.
+      right: Okay, you have three apples.
+      CFH  : Okay, you have is the is the is in the is in the is in the is in the is in the i    <- wrong
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      CFH  : Okay, you have fou is the is the is in the is in the is in the is in the is in t    <- wrong
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      CFH  : I don the is in the is in the is in the is in the is in the is in the is in the     <- wrong
+  I swap the left cup and the right cup.
+      right: Okay.
+      CFH  : Okay, you have is in the is in the is in the is in the is in the is in the is in    <- wrong
+  I get two more apples.
+      right: Okay.
+      CFH  : Okay, you have is the is the is in the is in the is in the is in the is in the i    <- wrong
+  Where is the ball?
+      right: The ball is under the right cup.
+      CFH  : I don the is in the is in the is in the is in the is in the is in the is in the     <- wrong
+  How many apples do I have?
+      right: You have five apples.
+      CFH  : I have the is the is in the is in the is in the is in the is in the is in the is    <- wrong
+  No, my dog's name is Max.
+      right: Okay, your dog's name is Max.
+      CFH  : Okay, you the is in the is in the is in the is in the is in the is in the is in     <- wrong
+  Thank you.
+      right: You are welcome.
+      CFH  : Okay, your is in the is in the is in the is in the is in the is in the is in the    <- wrong
+  I swap the right cup and the middle cup.
+      right: Okay.
+      CFH  : Okay, your is the is in the is in the is in the is in the is in the is in the is    <- wrong
+  What is my dog called?
+      right: Your dog's name is Max.
+      CFH  : I don the cup.    <- wrong
+  Which cup is the ball under?
+      right: The ball is under the middle cup.
+      CFH  : I don the is the is the is in the is in the is in the is in the is in the is in     <- wrong
+  Where do I live?
+      right: I don't know.
+      CFH  : I don the is in the is in the is in the is in the is in the is in the is in the     <- wrong
+
+  ok   8. toy runs go end to end: practice with trims, the tests with the links wiped and cut, the look, the files, the digest, and a saved network opened again says what it said: practice bits at update 100: 2.527
+  timing CF: 0.282 s an update, 3.48 GB of the card at most; 1,002,415 numbers, 154 cells, loss 3.027
+  timing CFH: 0.297 s an update, 3.51 GB of the card at most; 1,004,267 numbers, 143 cells, loss 3.038
+  ok   9. on the card: both arms practise at full size, and the card's free memory and each arm's most are written down for the launcher: 7.0 GB free of 31.4
+selftest passed

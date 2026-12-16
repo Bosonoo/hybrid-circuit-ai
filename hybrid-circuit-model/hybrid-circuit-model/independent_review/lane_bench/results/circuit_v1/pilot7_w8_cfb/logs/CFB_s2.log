@@ -1,0 +1,16 @@
+03:42:47 v1 set pilot7_w8_cfb: arm CFB, seed 2, 1,000,000 numbers asked, plan 6000x64x256, lr 0.125, picture world 8
+circuit_v1_long CFB s2: 999,923 trained numbers, size 149; updates 1 to 6,000 of 6,000, plan 6000x64x256, lr 0.125, the links' own 0.00032, the loop's and reset line's 0.002
+03:42:50 CFB s2 stage 1 from update 1: 64 readers x 256 characters (the plan)
+03:51:21 CFB s2 update    500/6000  practice 0.2426 bits  told-questions 25.49%  1.022 s/update
+03:59:45 CFB s2 update   1000/6000  practice 0.2028 bits  told-questions 40.0%  1.015 s/update
+04:08:19 CFB s2 update   1500/6000  practice 0.1898 bits  told-questions 54.51%  1.019 s/update
+04:16:53 CFB s2 update   2000/6000  practice 0.1832 bits  told-questions 55.29%  1.021 s/update
+04:25:23 CFB s2 update   2500/6000  practice 0.1756 bits  told-questions 58.43%  1.021 s/update
+04:33:50 CFB s2 update   3000/6000  practice 0.1714 bits  told-questions 61.57%  1.020 s/update
+04:42:17 CFB s2 update   3500/6000  practice 0.1672 bits  told-questions 56.86%  1.019 s/update
+04:50:43 CFB s2 update   4000/6000  practice 0.1656 bits  told-questions 62.35%  1.018 s/update
+04:58:59 CFB s2 update   4500/6000  practice 0.1616 bits  told-questions 65.49%  1.015 s/update
+05:07:22 CFB s2 update   5000/6000  practice 0.1605 bits  told-questions 69.8%  1.014 s/update
+05:15:42 CFB s2 update   5500/6000  practice 0.1598 bits  told-questions 64.31%  1.013 s/update
+05:24:06 CFB s2 update   6000/6000  practice 0.1588 bits  told-questions 65.88%  1.013 s/update
+[pilot7_w8_cfb CFB_s2] from rest: told 70.88% (11 turns or more: 47.17%) not-told 96.39% long 56.81% bits 0.1591; drawn from what was told 92.09% (after a change 91.72%), asked outright 95.54% (held-back pictures 69.9%); carried on: told 70.9%; opened again: 17 of 17 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%; loop cut: told 28.63%; reset held shut: not-told 6.25%

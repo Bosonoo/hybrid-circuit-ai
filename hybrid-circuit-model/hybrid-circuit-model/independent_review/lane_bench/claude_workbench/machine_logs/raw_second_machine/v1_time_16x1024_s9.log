@@ -1,0 +1,5 @@
+05:19:54 v1 set run1: arm CH, seed 9, 5,000,000 numbers asked, plan 12000x16x1024, lr 0.125
+circuit_v1_long CH s9: 5,004,731 trained numbers, size 392; updates 1 to 100 of 12,000, plan 12000x16x1024, lr 0.125
+05:19:57 CH s9 stage 1 from update 1: 16 readers x 1024 characters (the plan)
+05:20:43 CH s9 update    100/12000  practice 1.8431 bits  told-questions 6.3%  0.462 s/update
+[run1 time16x1024CH_s9_lr0.125] practice bits, updates 1-100: 1.8431; 0.462 s/update; 6.69 GB of the card at most

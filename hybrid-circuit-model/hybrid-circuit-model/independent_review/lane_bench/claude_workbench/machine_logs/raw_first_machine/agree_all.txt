@@ -1,0 +1,38 @@
+nohup: ignoring input
+[agree s3] right 86.5% agrees 96.73% {'approach / pen down / same answer': 1, 'approach / pen up / other answer, same lanes': 195, 'approach / pen up / same answer': 36809, 'trace / pen down / other answer, other lanes': 782, 'trace / pen down / same answer': 37100, 'trace / pen up / other answer, other lanes': 1848, 'trace / pen up / same answer': 9589}
+[agree s2_slow] right 97.59% agrees 94.68% {'approach / pen up / same answer': 36275, 'trace / pen down / same answer': 38824, 'trace / pen up / other answer, other lanes': 4595, 'trace / pen up / same answer': 6661}
+[agree s1_slow] right 97.43% agrees 96.74% {'approach / pen down / same answer': 2, 'approach / pen up / same answer': 36082, 'trace / pen down / same answer': 38990, 'trace / pen up / other answer, other lanes': 2814, 'trace / pen up / same answer': 8457}
+[agree s1] right 95.75% agrees 99.52% {'approach / pen down / same answer': 2, 'approach / pen up / same answer': 36082, 'trace / pen down / other answer, other lanes': 123, 'trace / pen down / same answer': 38663, 'trace / pen up / other answer, other lanes': 293, 'trace / pen up / same answer': 11006}
+[agree s2] right 97.35% agrees 98.34% {'approach / pen up / same answer': 36269, 'trace / pen down / other answer, other lanes': 56, 'trace / pen down / same answer': 38739, 'trace / pen up / other answer, other lanes': 1381, 'trace / pen up / same answer': 9869}
+[agree s3_slow] right 97.42% agrees 95.75% {'approach / pen down / same answer': 1, 'approach / pen up / same answer': 36954, 'trace / pen down / same answer': 38773, 'trace / pen up / other answer, other lanes': 3699, 'trace / pen up / same answer': 7529}
+19:35:14 all ended; 0 with a non-zero return code
+CJ1b, measured after its marks were judged (draw_wish_agree.py; pass_marks_cj1b_slow_planner.txt, NOTE 2): on which ticks does the planner's answer differ from the oracle's?
+Pair LF + LB in draw_wish.py's own test (200 streams of 1,500 ticks, bench seed 7). Ticks with a wish on. 'approach': on the way to the start; 'trace': from the first press.
+'same lanes': the answers differ and the hand's lanes do not read the difference (Glue.hand_lanes); 'other lanes': they do. 'right' and 'agrees' are the test's own figures and must equal the digest's.
+
+practice seed wishes  right agrees |    ticks      same | other answer: approach, same lanes | trace, same lanes | trace, other lanes | other-lanes ticks a wish
+CS3         1   1247  95.75  99.52 |   86,169    85,753 |                                  0 |                 0 |                416 |                    0.334
+CS3         2   1246  97.35  98.34 |   86,314    84,877 |                                  0 |                 0 |              1,437 |                    1.153
+CS3         3   1244  86.50  96.73 |   86,324    83,499 |                                195 |                 0 |              2,630 |                    2.114
+slow        1   1247  97.43  96.74 |   86,345    83,531 |                                  0 |                 0 |              2,814 |                    2.257
+slow        2   1247  97.59  94.68 |   86,355    81,760 |                                  0 |                 0 |              4,595 |                    3.685
+slow        3   1242  97.42  95.75 |   86,956    83,257 |                                  0 |                 0 |              3,699 |                    2.978
+
+The commonest differing answers (phase: the oracle's answer -> the planner's, ticks)
+  CS3  s1: trace: way 1 -> DONE, 269; trace: way 3 -> DONE, 129; trace: way 2 -> DONE, 18
+  CS3  s2: trace: DONE -> way 2, 663; trace: DONE -> way 3, 382; trace: DONE -> way 1, 293; trace: way 3 -> DONE, 71; trace: way 1 -> DONE, 28
+  CS3  s3: trace: way 0 -> DONE, 1,474; trace: DONE -> way 1, 634; approach: way 0 -> DONE, 195; trace: way 2 -> DONE, 189; trace: way 1 -> DONE, 189
+  slow s1: trace: DONE -> way 1, 1,643; trace: DONE -> way 3, 1,171
+  slow s2: trace: DONE -> way 1, 2,277; trace: DONE -> way 3, 1,304; trace: DONE -> way 2, 1,012; trace: DONE -> way 0, 2
+  slow s3: trace: DONE -> way 1, 1,648; trace: DONE -> way 2, 1,106; trace: DONE -> way 3, 945
+
+CHECKS
+  CS3  s1: same answers 99.52% of ticks; the test's own 'agrees' 99.52%
+  CS3  s2: same answers 98.34% of ticks; the test's own 'agrees' 98.34%
+  CS3  s3: same answers 96.73% of ticks; the test's own 'agrees' 96.73%
+  slow s1: same answers 96.74% of ticks; the test's own 'agrees' 96.74%
+  slow s2: same answers 94.68% of ticks; the test's own 'agrees' 94.68%
+  slow s3: same answers 95.75% of ticks; the test's own 'agrees' 95.75%
+
+PREDICTION (85%): with the slow-practised planners every differing tick leaves the hand's lanes the same, and at least nine in ten are in the approach. Differing ticks 11,108; of them in the approach 0 (0.00%); changing the lanes 11,108: DID NOT HOLD
+

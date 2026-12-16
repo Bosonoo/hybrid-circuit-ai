@@ -1,0 +1,14 @@
+circuit_lang3 GRU s2: 999,418 trained numbers, size 537; 6,000 updates of 64 readers x 256 characters, lr 0.005
+01:55:33 GRU s2 update   500/6000  practice 0.2297 bits  told-questions 25.29%  0.049 s/update
+01:55:58 GRU s2 update  1000/6000  practice 0.1900 bits  told-questions 37.79%  0.049 s/update
+01:56:22 GRU s2 update  1500/6000  practice 0.1753 bits  told-questions 47.67%  0.049 s/update
+01:56:46 GRU s2 update  2000/6000  practice 0.1707 bits  told-questions 51.45%  0.049 s/update
+01:57:10 GRU s2 update  2500/6000  practice 0.1665 bits  told-questions 61.34%  0.049 s/update
+01:57:35 GRU s2 update  3000/6000  practice 0.1635 bits  told-questions 67.73%  0.049 s/update
+01:57:59 GRU s2 update  3500/6000  practice 0.1615 bits  told-questions 63.08%  0.049 s/update
+01:58:23 GRU s2 update  4000/6000  practice 0.1582 bits  told-questions 68.02%  0.049 s/update
+01:58:48 GRU s2 update  4500/6000  practice 0.1569 bits  told-questions 68.02%  0.049 s/update
+01:59:12 GRU s2 update  5000/6000  practice 0.1552 bits  told-questions 69.77%  0.049 s/update
+01:59:36 GRU s2 update  5500/6000  practice 0.1532 bits  told-questions 70.06%  0.049 s/update
+02:00:00 GRU s2 update  6000/6000  practice 0.1538 bits  told-questions 71.22%  0.049 s/update
+[GRU_s2] from rest: told 68.62% long 51.51% bits 0.1536; carried on: told 68.51% long 51.3% bits 0.1554

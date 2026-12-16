@@ -1,0 +1,73 @@
+seed 1 sample 21 last4 ["ru: a small left corner going right.", "ru: a real small left corner going right.", "ru: 666888", "I don't know."] seconds 6078.3 device NVIDIA GeForce RTX 5060 Ti
+seed 2 sample 21 last4 ["ru: a real small left corner going right.", "ru: a real small left corner going right.", "ru: 666888", "I don't know."] seconds 6055.1 device NVIDIA GeForce RTX 5060 Ti
+seed 3 sample 21 last4 ["ru: a small left corner going right.", "ru: a real small left corner going right.", "ru: 666888", "I don't know."] seconds 6074.6 device NVIDIA GeForce RTX 5060 Ti
+Wed Dec 16 07:58:16 UTC 2026
+-rw-rw-r-- 1 root root   1831197 Dec 15 20:56 v1_pilot2_w2_u12000_CF_s2_state.pt
+-rw-rw-r-- 1 root root   6455413 Dec 15 20:56 v1_pilot2_w2_u12000_CF_s3.pt
+-rw-rw-r-- 1 root root  17094565 Dec 15 20:53 v1_pilot2_w2_u12000_CF_s3_place.pt
+-rw-rw-r-- 1 root root   1831197 Dec 15 20:56 v1_pilot2_w2_u12000_CF_s3_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 03:42 v1_pilot7_w7_cfb_CFB_s1.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 03:36 v1_pilot7_w7_cfb_CFB_s1_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 03:42 v1_pilot7_w7_cfb_CFB_s1_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 03:42 v1_pilot7_w7_cfb_CFB_s2.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 03:37 v1_pilot7_w7_cfb_CFB_s2_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 03:42 v1_pilot7_w7_cfb_CFB_s2_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 03:41 v1_pilot7_w7_cfb_CFB_s3.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 03:35 v1_pilot7_w7_cfb_CFB_s3_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 03:41 v1_pilot7_w7_cfb_CFB_s3_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 05:29 v1_pilot7_w8_cfb_CFB_s1.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 05:24 v1_pilot7_w8_cfb_CFB_s1_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 05:29 v1_pilot7_w8_cfb_CFB_s1_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 05:29 v1_pilot7_w8_cfb_CFB_s2.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 05:24 v1_pilot7_w8_cfb_CFB_s2_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 05:29 v1_pilot7_w8_cfb_CFB_s2_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 05:29 v1_pilot7_w8_cfb_CFB_s3.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 05:23 v1_pilot7_w8_cfb_CFB_s3_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 05:29 v1_pilot7_w8_cfb_CFB_s3_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 01:46 v1_pilot8_w9_cfb_CFB_s1.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 01:41 v1_pilot8_w9_cfb_CFB_s1_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 01:46 v1_pilot8_w9_cfb_CFB_s1_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 01:45 v1_pilot8_w9_cfb_CFB_s2.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 01:40 v1_pilot8_w9_cfb_CFB_s2_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 01:45 v1_pilot8_w9_cfb_CFB_s2_state.pt
+-rw-rw-r-- 1 root root   6383056 Dec 16 01:46 v1_pilot8_w9_cfb_CFB_s3.pt
+-rw-rw-r-- 1 root root  17020251 Dec 16 01:40 v1_pilot8_w9_cfb_CFB_s3_place.pt
+-rw-rw-r-- 1 root root   1852947 Dec 16 01:46 v1_pilot8_w9_cfb_CFB_s3_state.pt
+-rw-rw-r-- 1 root root   6383127 Dec 16 07:38 v1_pilot9_w10_cfb_CFB_s1.pt
+-rw-rw-r-- 1 root root  17021919 Dec 16 07:33 v1_pilot9_w10_cfb_CFB_s1_place.pt
+-rw-rw-r-- 1 root root   1852962 Dec 16 07:38 v1_pilot9_w10_cfb_CFB_s1_state.pt
+-rw-rw-r-- 1 root root   6383127 Dec 16 07:38 v1_pilot9_w10_cfb_CFB_s2.pt
+-rw-rw-r-- 1 root root  17021919 Dec 16 07:32 v1_pilot9_w10_cfb_CFB_s2_place.pt
+-rw-rw-r-- 1 root root   1852962 Dec 16 07:38 v1_pilot9_w10_cfb_CFB_s2_state.pt
+-rw-rw-r-- 1 root root   6383127 Dec 16 07:38 v1_pilot9_w10_cfb_CFB_s3.pt
+-rw-rw-r-- 1 root root  17021919 Dec 16 07:33 v1_pilot9_w10_cfb_CFB_s3_place.pt
+-rw-rw-r-- 1 root root   1852962 Dec 16 07:38 v1_pilot9_w10_cfb_CFB_s3_state.pt
+fa17421fc9da287e5211f3dc1576acec021b7f4e7c4d6fc63adcdcb69e4a7514  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s1.pt
+adb0b1203d782534ffd332cf5285d151cb4d877400b1ebb277660c1e62d3732c  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s1_place.pt
+917d38bfbd937938900a80b3680981364efba44cdeed5b1616b4807a7493c233  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s1_state.pt
+ef20a499af62e3b0f6a2dab19d475ed6b8cab0088ddb8a68d4a2c8826bcfc780  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s2.pt
+f7beec0172914ce2697a23a54da697433e461992f7d2b1c9b266ba15cb8b1fe2  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s2_place.pt
+b9aa1f37b747df49b859ff861cbfd8435bb41ba99f254a0098ec1407bb48a602  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s2_state.pt
+efbe23288100f0688e1a9c463325b376f9469cfbff1ac1a07e60c50cd9defdfb  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s3.pt
+62f73154f0af36e35ffcbe14e8b44bed16c1142cd1da66d2b8201d11d3d087a9  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s3_place.pt
+0a72c7f3ff80b22d970f18b52ba3fec9543b287cd1541d33193d93224180758f  /root/Documents/data/talk_world/v1_pilot8_w9_cfb_CFB_s3_state.pt
+7b55371ef68a9eb3e1968449639585795552bc44e87ecc0d353dffcdfba6d443  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s1.pt
+2ebb956f42389ef4761ec3e75d65886781cdb52d42a2bafad7b8dbbfab5b1012  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s1_place.pt
+38de6f3f8c3b912461ce020a5a8873f09bb371ba3271e0f5b70132dcf94b77a7  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s1_state.pt
+6973c42c28e74572977959c06717166ea4e012687c60459189479d748d75dfdb  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s2.pt
+a24a02325bc1567164548ebac9a228d3ba7b7b82557c7b7a470aa27e440d874e  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s2_place.pt
+40c338273ffc0cb3e16703972621aa5363accfb8cbc7f5882aaa07e8ea59e73a  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s2_state.pt
+500960967734e62728d64be40eb5ef5dba17210a5685dfdd271e5ef97c0cbac1  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s3.pt
+2c49034fd1d29c980dcf35b93f8cc066932ce3ca5597d6ed72bd6bd66b02fd43  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s3_place.pt
+925c362506266f26778160c159c84a6ec55f05a03d7440bde524be7aff0c2515  /root/Documents/data/talk_world/v1_pilot9_w10_cfb_CFB_s3_state.pt
+83M	/workspace/hybrid-circuit-ai
+44M	/workspace/hca_p7
+44M	/workspace/hca_p8
+44M	/workspace/hca_p9
+6.9G	/root/Documents/data/talk_world
+overlay          16G   11G  5.5G  66% /
+0 %, 2 MiB
+processes of the runs: 0
+2026-12-16 07:38:54 UTC pilot 9: the look starts
+written: results/circuit_v1/pilot9_w10_cfb/real_look.json
+2026-12-16 07:49:17 UTC pilot 9: the look ended

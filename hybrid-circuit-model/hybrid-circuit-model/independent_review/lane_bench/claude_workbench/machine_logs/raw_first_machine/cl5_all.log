@@ -1,0 +1,245 @@
+13:47:36 9 runs to do, 2 at a time
+14:34:06 ended rc=0 CA_s1; 7 waiting, 1 running
+14:51:16 ended rc=0 CT_s1; 6 waiting, 1 running
+15:17:06 ended rc=0 CM_s1; 5 waiting, 1 running
+15:36:21 ended rc=0 CA_s2; 4 waiting, 1 running
+16:21:31 ended rc=0 CM_s2; 3 waiting, 1 running
+16:21:51 ended rc=0 CT_s2; 2 waiting, 1 running
+17:07:46 ended rc=0 CA_s3; 1 waiting, 1 running
+17:25:56 ended rc=0 CT_s3; 0 waiting, 1 running
+17:38:06 ended rc=0 CM_s3; 0 waiting, 0 running
+17:38:06 all ended; 0 with a non-zero return code
+CL5 (circuit_lang5.py; pass_marks_cl5_clumps.txt): clumps that keep nothing, between layers 2 and 3 of circuit_lang3.py's cascade.
+C: no clump, CL3's own marked runs. CA: lookup cells (attention from circuit parts). CT: a transformer. CM: a plain network, no attention.
+Each arm trains about a million numbers; 6,000 updates of 64 readers x 256 characters; CL3's text, tests and seeds.
+'told': questions about things the session told, per cent of replies right, every character the arm's first choice. 'from rest': every reader starts the test at rest; 'carried on': from the state practice stopped in. 'state threads': the mean of cups, count and light.
+
+The pilot (seed 7, not marked): practice bits a character over updates 501-600, by the clump's own rate; '*' is the rate the marked runs use
+  CA  0.002: 0.2584    0.005: 0.2564*   0.0125: 0.2567 
+  CT  0.0008: 0.2450    0.002: 0.2401*   0.005: 0.2410 
+  CM  0.00032: 0.2525    0.0008: 0.2483*   0.002: 0.2501    0.005: 0.2551 
+
+arm seed  cells  numbers  of them the clump's | clump lr   bits | from rest: told not-told state-threads long-told | carried on: told long-told | s/update
+C      1    175 1,003,971                    0 |        - 0.1645 |           56.14    84.53         54.41      41.63 |            56.17     41.59 |    0.686
+C      2    175 1,003,971                    0 |        - 0.1693 |           55.85    83.06         54.56      41.18 |            55.85     41.20 |    0.824
+C      3    175 1,003,971                    0 |        - 0.1683 |           53.95    82.44         52.99      40.52 |            53.97     40.49 |    0.835
+CA     1    155  999,199               40,620 |    0.005 0.1715 |           54.13    76.69         53.44      40.40 |            54.17     40.39 |    0.446
+CA     2    155  999,199               40,620 |    0.005 0.1733 |           50.94    82.81         55.24      38.17 |            50.97     38.17 |    0.432
+CA     3    155  999,199               40,620 |    0.005 0.1735 |           51.68    72.36         52.61      38.70 |            51.65     38.68 |    0.444
+CT     1    155 1,000,715               42,136 |    0.002 0.1675 |           55.38    82.07         54.76      41.08 |            55.35     41.06 |    0.613
+CT     2    155 1,000,715               42,136 |    0.002 0.1704 |           51.15    78.78         51.39      38.83 |            51.14     38.82 |    0.626
+CT     3    155 1,000,715               42,136 |    0.002 0.1699 |           50.66    77.12         51.60      38.91 |            50.69     38.89 |    0.617
+CM     1    151  995,651               75,488 |   0.0008 0.1683 |           53.66    83.21         52.46      40.33 |            53.68     40.31 |    0.412
+CM     2    151  995,651               75,488 |   0.0008 0.1726 |           52.11    79.64         53.45      38.18 |            52.15     38.19 |    0.434
+CM     3    151  995,651               75,488 |   0.0008 0.1698 |           54.83    78.54         55.05      40.16 |            54.79     40.19 |    0.293
+
+Questions about things told, fresh sessions, from rest, by thread
+arm seed    fact    cups   place   count   light
+C      1   61.45   60.15   59.15   36.30   66.79
+C      2   61.24   57.90   57.39   37.13   68.64
+C      3   56.51   58.89   58.17   35.09   64.99
+CA     1   59.80   58.29   54.23   34.46   67.56
+CA     2   56.05   57.08   37.64   40.11   68.53
+CA     3   56.47   57.08   48.23   35.05   65.71
+CT     1   57.17   57.63   58.95   38.85   67.81
+CT     2   49.32   55.65   57.10   34.50   64.01
+CT     3   54.96   59.44   49.06   29.51   65.86
+CM     1   56.44   59.22   58.46   33.95   64.22
+CM     2   55.03   59.06   49.34   37.91   63.39
+CM     3   56.33   58.73   56.49   39.64   66.79
+
+Questions about things told, long sessions, from rest, by thread
+arm seed    fact    cups   place   count   light
+C      1   41.92   48.24   42.07   23.57   58.95
+C      2   41.98   47.69   41.78   22.12   59.00
+C      3   38.79   46.69   40.26   24.85   58.95
+CA     1   40.93   47.33   39.12   23.94   57.12
+CA     2   39.32   48.97   27.62   24.18   58.76
+CA     3   38.85   45.55   32.45   23.20   61.25
+CT     1   40.19   47.51   41.92   25.39   56.56
+CT     2   35.98   46.96   39.83   22.19   56.65
+CT     3   38.48   48.79   35.50   21.58   58.01
+CM     1   39.38   47.56   41.00   23.10   57.45
+CM     2   38.20   48.79   33.55   22.59   55.06
+CM     3   38.30   46.87   38.55   24.48   60.03
+
+Questions about things told, fresh sessions, from rest, by the number of turns since it was last told or changed
+arm seed     1-2     3-5    6-10     11+
+C      1   66.89   45.51   32.37   25.00
+C      2   66.49   45.00   32.98   26.67
+C      3   64.65   43.10   31.24   21.11
+CA     1   64.55   43.54   32.30   20.56
+CA     2   60.15   42.08   30.55   20.00
+CA     3   60.92   42.38   32.15   21.67
+CT     1   66.30   44.59   31.92   18.89
+CT     2   60.65   41.84   30.63   18.89
+CT     3   60.00   41.43   30.10   23.33
+CM     1   62.49   45.39   33.89   21.67
+CM     2   62.13   41.69   31.16   23.89
+CM     3   65.32   44.62   31.16   25.00
+
+Questions about things told, long sessions, from rest, by the number of turns since it was last told or changed
+arm seed     1-2     3-5    6-10     11+
+C      1   58.06   35.26   28.82   24.15
+C      2   58.25   34.48   27.57   23.71
+C      3   55.13   35.52   28.29   24.78
+CA     1   55.81   34.33   28.93   23.40
+CA     2   51.81   32.41   27.19   25.41
+CA     3   52.59   34.20   26.63   23.84
+CT     1   57.47   35.62   27.57   22.70
+CT     2   53.32   33.42   27.27   23.40
+CT     3   51.85   34.35   27.99   25.41
+CM     1   54.78   35.88   27.27   25.16
+CM     2   53.11   32.07   25.91   24.15
+CM     3   56.00   34.53   27.53   22.52
+
+Questions about things told, fresh sessions, from rest, by the number of changes since the thing was first told
+arm seed       0       1       2       3      4+
+C      1   63.03   48.90   51.46   49.45   53.91
+C      2   63.41   48.28   50.81   49.69   50.36
+C      3   60.98   45.40   50.03   50.80   50.50
+CA     1   61.28   46.68   49.01   49.32   49.79
+CA     2   60.08   41.96   44.18   44.28   44.10
+CA     3   59.48   42.78   47.04   47.60   46.66
+CT     1   63.16   46.78   50.15   48.71   53.63
+CT     2   59.04   42.88   44.96   43.79   50.36
+CT     3   58.08   42.06   46.93   46.00   45.80
+CM     1   61.28   44.68   48.90   48.59   51.92
+CM     2   60.53   42.85   47.34   44.77   48.08
+CM     3   62.62   46.38   50.51   47.11   51.35
+
+Questions about things told, long sessions, from rest, by the number of changes since the thing was first told
+arm seed       0       1       2       3      4+
+C      1   51.30   39.44   35.12   36.76   39.99
+C      2   50.56   38.35   36.03   37.09   39.18
+C      3   49.94   37.18   35.74   34.84   39.28
+CA     1   49.12   37.52   35.50   35.70   39.18
+CA     2   47.73   35.79   32.15   31.92   37.06
+CA     3   47.82   35.30   32.58   34.24   38.04
+CT     1   50.03   38.16   35.93   34.77   40.45
+CT     2   47.61   35.15   35.31   34.37   37.23
+CT     3   48.23   36.50   34.93   32.98   36.74
+CM     1   49.32   36.73   35.26   36.70   39.01
+CM     2   48.11   34.62   33.92   33.64   35.87
+CM     3   49.56   36.69   35.50   35.50   38.55
+
+Practice bits a character at each hundred of updates named (seed 1)
+arm    100    300    600   1000   2000   3000   4000   5000   6000
+C    1.731  0.277  0.242  0.215  0.194  0.180  0.172  0.168  0.165
+CA   1.613  0.285  0.252  0.223  0.201  0.188  0.180  0.176  0.172
+CT   1.767  0.281  0.240  0.215  0.197  0.183  0.175  0.171  0.167
+CM   1.754  0.281  0.246  0.219  0.198  0.185  0.177  0.172  0.169
+
+CA after practice: how each head uses its links (the mean share of its strongest link; the mean share of its link to the middle of the rails; its sharpness)
+  s1: strongest [0.914, 0.923, 0.905, 0.925, 0.906, 0.933]  middle [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]  sharpness [14.24, 13.15, 13.42, 13.23, 12.57, 13.63]  (18 slots)
+  s2: strongest [0.904, 0.932, 0.935, 0.932, 0.924, 0.901]  middle [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]  sharpness [12.38, 12.09, 14.47, 13.35, 14.05, 15.04]  (18 slots)
+  s3: strongest [0.937, 0.913, 0.904, 0.919, 0.931, 0.896]  middle [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]  sharpness [13.87, 13.56, 10.94, 12.57, 13.85, 11.85]  (18 slots)
+
+MARKS (each on every one of seeds 1-3; fresh sessions from rest, questions about things told, unless said)
+  V0 CA  from rest [54.13, 50.94, 51.68] and carried on [54.17, 50.97, 51.65] agree within 10 points: PASS
+  V0 CT  from rest [55.38, 51.15, 50.66] and carried on [55.35, 51.14, 50.69] agree within 10 points: PASS
+  V0 CM  from rest [53.66, 52.11, 54.83] and carried on [53.68, 52.15, 54.79] agree within 10 points: PASS
+  A1  lookup cells help the cascade: CA [54.13, 50.94, 51.68] is 5 points or more above C [56.14, 55.85, 53.95]: FAIL
+  T1  a transformer clump helps the cascade: CT [55.38, 51.15, 50.66] is 5 points or more above C [56.14, 55.85, 53.95]: FAIL
+  D1  more arithmetic a beat alone helps the cascade: CM [53.66, 52.11, 54.83] is 5 points or more above C [56.14, 55.85, 53.95]: FAIL
+  A2  it is the looking up, not the arithmetic: CA [54.13, 50.94, 51.68] is 5 points or more above CM [53.66, 52.11, 54.83]: FAIL
+  T2  the same for the transformer: CT [55.38, 51.15, 50.66] is 5 points or more above CM [53.66, 52.11, 54.83]: FAIL
+  A3  built from circuit parts, the lookup keeps up with the transformer: CA [54.13, 50.94, 51.68] is within 5 points of CT [55.38, 51.15, 50.66] or above: PASS
+  F1  on the facts thread, which is all looking up, CA [59.8, 56.05, 56.47] is 5 points or more above C [61.45, 61.24, 56.51]: FAIL
+  B1 CA  the wording does not pay for it: bits a character [0.1715, 0.1733, 0.1735] within 0.02 of C's [0.1645, 0.1693, 0.1683] or below: PASS
+  B1 CT  the wording does not pay for it: bits a character [0.1675, 0.1704, 0.1699] within 0.02 of C's [0.1645, 0.1693, 0.1683] or below: PASS
+  B1 CM  the wording does not pay for it: bits a character [0.1683, 0.1726, 0.1698] within 0.02 of C's [0.1645, 0.1693, 0.1683] or below: PASS
+  Means over seeds, told from rest: C 55.31, CA 52.25, CT 52.40, CM 53.53
+
+A session typed to seed 1, from rest (the line typed; the right reply; each arm's reply)
+  Hello.
+      right: Hello!
+      C    : Hello!
+      CA   : Hello!
+      CT   : Hello!
+      CM   : Hello!
+  My dog's name is Rex.
+      right: Okay, your dog's name is Rex.
+      C    : Okay, your dog's name is Rex.
+      CA   : Okay, your dog's name is Rex.
+      CT   : Okay, your dog's name is Rex.
+      CM   : Okay, your dog's name is Rex.
+  I have three apples.
+      right: Okay, you have three apples.
+      C    : Okay, you have three apples.
+      CA   : Okay, you have three apples.
+      CT   : Okay, you have three apples.
+      CM   : Okay, you have three apples.
+  The ball is under the left cup.
+      right: Okay, the ball is under the left cup.
+      C    : Okay, the ball is under the left cup.
+      CA   : Okay, the ball is under the left cup.
+      CT   : Okay, the ball is under the left cup.
+      CM   : Okay, the ball is under the left cup.
+  What is my dog's name?
+      right: Your dog's name is Rex.
+      C    : Your dog's name is Teddy.    <- wrong
+      CA   : Your dog's name is Ted.    <- wrong
+      CT   : I don't know.    <- wrong
+      CM   : Your dog's name is Rex.
+  I swap the left cup and the right cup.
+      right: Okay.
+      C    : Okay.
+      CA   : Okay.
+      CT   : Okay.
+      CM   : Okay.
+  I get two more apples.
+      right: Okay.
+      C    : Okay.
+      CA   : Okay.
+      CT   : Okay.
+      CM   : Okay.
+  Where is the ball?
+      right: The ball is under the right cup.
+      C    : The ball is under the left cup.    <- wrong
+      CA   : The ball is under the left cup.    <- wrong
+      CT   : The ball is under the right cup.
+      CM   : The ball is under the left cup.    <- wrong
+  How many apples do I have?
+      right: You have five apples.
+      C    : You have three apples.    <- wrong
+      CA   : You have three apples.    <- wrong
+      CT   : You have two apples.    <- wrong
+      CM   : You have two apples.    <- wrong
+  No, my dog's name is Max.
+      right: Okay, your dog's name is Max.
+      C    : Okay, your dog's name is Max.
+      CA   : Okay, your dog's name is Max.
+      CT   : Okay, your dog's name is Max.
+      CM   : Okay, your dog's name is Max.
+  Thank you.
+      right: You are welcome.
+      C    : You are welcome.
+      CA   : You are welcome.
+      CT   : You are welcome.
+      CM   : You are welcome.
+  I swap the right cup and the middle cup.
+      right: Okay.
+      C    : Okay.
+      CA   : Okay.
+      CT   : Okay.
+      CM   : Okay.
+  What is my dog called?
+      right: Your dog's name is Max.
+      C    : Your dog's name is Milo.    <- wrong
+      CA   : Your dog's name is Milo.    <- wrong
+      CT   : Your dog's name is Max.
+      CM   : Your dog's name is Max.
+  Which cup is the ball under?
+      right: The ball is under the middle cup.
+      C    : The ball is under the middle cup.
+      CA   : The ball is under the middle cup.
+      CT   : The ball is under the middle cup.
+      CM   : The ball is under the right cup.    <- wrong
+  Where do I live?
+      right: I don't know.
+      C    : You live in Mildura.    <- wrong
+      CA   : You live in Mackay.    <- wrong
+      CT   : You live in Mackay.    <- wrong
+      CM   : You live in Mackay.    <- wrong
+

@@ -1,0 +1,14 @@
+circuit_lang3 CA s2: 999,199 trained numbers, size 155; 6,000 updates of 64 readers x 256 characters, lr 0.005
+14:55:09 CA s2 update   500/6000  practice 0.2662 bits  told-questions 9.59%  0.435 s/update
+14:58:46 CA s2 update  1000/6000  practice 0.2404 bits  told-questions 17.15%  0.434 s/update
+15:02:22 CA s2 update  1500/6000  practice 0.2153 bits  told-questions 20.93%  0.434 s/update
+15:05:59 CA s2 update  2000/6000  practice 0.2072 bits  told-questions 27.33%  0.433 s/update
+15:09:35 CA s2 update  2500/6000  practice 0.2000 bits  told-questions 33.14%  0.433 s/update
+15:13:12 CA s2 update  3000/6000  practice 0.1925 bits  told-questions 36.34%  0.433 s/update
+15:16:48 CA s2 update  3500/6000  practice 0.1887 bits  told-questions 41.28%  0.433 s/update
+15:20:05 CA s2 update  4000/6000  practice 0.1857 bits  told-questions 43.02%  0.428 s/update
+15:23:45 CA s2 update  4500/6000  practice 0.1801 bits  told-questions 47.97%  0.430 s/update
+15:27:25 CA s2 update  5000/6000  practice 0.1771 bits  told-questions 50.0%  0.431 s/update
+15:31:04 CA s2 update  5500/6000  practice 0.1739 bits  told-questions 49.71%  0.431 s/update
+15:34:44 CA s2 update  6000/6000  practice 0.1733 bits  told-questions 54.36%  0.432 s/update
+[CA_s2] from rest: told 50.94% long 38.17% bits 0.1733; carried on: told 50.97% long 38.17% bits 0.1735

@@ -1,0 +1,14 @@
+circuit_lang3 C s1: 1,003,971 trained numbers, size 175; 6,000 updates of 16 readers x 1024 characters, lr 0.125
+05:16:22 C s1 update   500/6000  practice 0.2508 bits  told-questions 19.48%  0.927 s/update
+05:24:14 C s1 update  1000/6000  practice 0.2144 bits  told-questions 24.13%  0.936 s/update
+05:32:08 C s1 update  1500/6000  practice 0.1984 bits  told-questions 30.52%  0.940 s/update
+05:39:51 C s1 update  2000/6000  practice 0.1881 bits  told-questions 37.5%  0.937 s/update
+05:47:40 C s1 update  2500/6000  practice 0.1847 bits  told-questions 38.66%  0.937 s/update
+05:55:27 C s1 update  3000/6000  practice 0.1773 bits  told-questions 41.57%  0.936 s/update
+06:03:12 C s1 update  3500/6000  practice 0.1742 bits  told-questions 49.42%  0.935 s/update
+06:10:57 C s1 update  4000/6000  practice 0.1722 bits  told-questions 50.29%  0.935 s/update
+06:18:41 C s1 update  4500/6000  practice 0.1696 bits  told-questions 53.49%  0.934 s/update
+06:26:25 C s1 update  5000/6000  practice 0.1674 bits  told-questions 53.78%  0.933 s/update
+06:34:09 C s1 update  5500/6000  practice 0.1659 bits  told-questions 55.52%  0.933 s/update
+06:40:05 C s1 update  6000/6000  practice 0.1638 bits  told-questions 56.69%  0.914 s/update
+[C_s1] from rest: told 57.51% long 43.67% bits 0.1649; carried on: told 57.51% long 43.67% bits 0.1653

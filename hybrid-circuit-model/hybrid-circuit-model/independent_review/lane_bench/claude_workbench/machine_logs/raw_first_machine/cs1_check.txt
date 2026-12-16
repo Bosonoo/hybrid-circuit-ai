@@ -1,0 +1,21 @@
+K_MAX 2.0, V_S 1.0, beat 4 x 5 ms
+  [ok] 1. LATEST: states follow the rule, one lane on a beat: actions on 50.2% of beats; late-beat share of each state [0.0, 0.245, 0.261, 0.231, 0.262]
+  [ok] 1. TOGGLE: states follow the rule, one lane on a beat: actions on 50.5% of beats; late-beat share of each state [0.504, 0.496]
+  [ok] 1. COUNT3: states follow the rule, one lane on a beat: actions on 49.3% of beats; late-beat share of each state [0.334, 0.335, 0.331]
+  [ok] 1. SHELL: states follow the rule, one lane on a beat: actions on 49.9% of beats; late-beat share of each state [0.327, 0.339, 0.334]
+  [ok] 2. LATEST: trainable counts within 10%: G 89,549 (hidden 168), L 89,989 (width 53), LF 89,121 (width 48)
+  [ok] 2. TOGGLE: trainable counts within 10%: G 85,492 (hidden 166), L 85,810 (width 53), LF 85,302 (width 48)
+  [ok] 2. COUNT3: trainable counts within 10%: G 85,659 (hidden 166), L 86,731 (width 53), LF 86,143 (width 48)
+  [ok] 2. SHELL: trainable counts within 10%: G 86,655 (hidden 166), L 87,667 (width 53), LF 86,999 (width 48)
+  [ok] 3a. L's output does not move when the register is filled with noise: moved 0.0e+00
+  [ok] 3b. LF's output does move: moved 7.7e-03
+  [ok] 3c. LF with its loop cut equals L of the same width and seed: largest gap 0.0e+00
+  [ok] 3d. with the loop on, LF differs from L from the start: largest gap 1.7e-02
+  [ok] 4. G: one update is finite: loss 1.0992 (chance 1.0986)
+  [ok] 4. L: one update is finite and the loop's links are dead: loss 1.1126 (chance 1.0986); gradient on the loop's links 0.00e+00
+  [ok] 4. LF: one update is finite and the loop's links are live: loss 1.1416 (chance 1.0986); gradient on the loop's links 3.75e-02
+  [ok] 5. the bench streams repeat exactly
+  timing G: 0.04 s an update on one thread (1 min for 2000); the test takes 0.3 s
+  timing L: 0.67 s an update on one thread (22 min for 2000); the test takes 2.3 s
+  timing LF: 0.67 s an update on one thread (22 min for 2000); the test takes 1.9 s
+SELFTEST PASSED

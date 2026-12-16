@@ -1,0 +1,14 @@
+circuit_lang3 CA s3: 999,199 trained numbers, size 155; 6,000 updates of 64 readers x 256 characters, lr 0.005
+16:25:05 CA s3 update   500/6000  practice 0.2599 bits  told-questions 11.63%  0.400 s/update
+16:28:50 CA s3 update  1000/6000  practice 0.2262 bits  told-questions 15.99%  0.425 s/update
+16:32:34 CA s3 update  1500/6000  practice 0.2087 bits  told-questions 31.1%  0.432 s/update
+16:36:19 CA s3 update  2000/6000  practice 0.2030 bits  told-questions 31.1%  0.437 s/update
+16:40:03 CA s3 update  2500/6000  practice 0.1956 bits  told-questions 35.47%  0.439 s/update
+16:43:48 CA s3 update  3000/6000  practice 0.1903 bits  told-questions 42.15%  0.441 s/update
+16:47:31 CA s3 update  3500/6000  practice 0.1855 bits  told-questions 42.44%  0.442 s/update
+16:51:16 CA s3 update  4000/6000  practice 0.1819 bits  told-questions 45.93%  0.443 s/update
+16:55:00 CA s3 update  4500/6000  practice 0.1776 bits  told-questions 50.58%  0.443 s/update
+16:58:44 CA s3 update  5000/6000  practice 0.1763 bits  told-questions 50.29%  0.444 s/update
+17:02:26 CA s3 update  5500/6000  practice 0.1734 bits  told-questions 51.45%  0.444 s/update
+17:06:10 CA s3 update  6000/6000  practice 0.1738 bits  told-questions 51.45%  0.444 s/update
+[CA_s3] from rest: told 51.68% long 38.7% bits 0.1735; carried on: told 51.65% long 38.68% bits 0.1738

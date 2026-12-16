@@ -1,0 +1,14 @@
+circuit_lang3 CM s2: 995,651 trained numbers, size 151; 6,000 updates of 64 readers x 256 characters, lr 0.0008
+15:40:13 CM s2 update   500/6000  practice 0.2564 bits  told-questions 7.56%  0.434 s/update
+15:43:49 CM s2 update  1000/6000  practice 0.2223 bits  told-questions 19.19%  0.433 s/update
+15:47:25 CM s2 update  1500/6000  practice 0.2073 bits  told-questions 29.65%  0.433 s/update
+15:51:04 CM s2 update  2000/6000  practice 0.2012 bits  told-questions 27.91%  0.434 s/update
+15:54:41 CM s2 update  2500/6000  practice 0.1953 bits  told-questions 31.4%  0.434 s/update
+15:58:17 CM s2 update  3000/6000  practice 0.1906 bits  told-questions 36.63%  0.434 s/update
+16:01:54 CM s2 update  3500/6000  practice 0.1865 bits  told-questions 42.15%  0.434 s/update
+16:05:31 CM s2 update  4000/6000  practice 0.1808 bits  told-questions 39.53%  0.434 s/update
+16:09:08 CM s2 update  4500/6000  practice 0.1786 bits  told-questions 44.19%  0.434 s/update
+16:12:44 CM s2 update  5000/6000  practice 0.1762 bits  told-questions 47.09%  0.434 s/update
+16:16:21 CM s2 update  5500/6000  practice 0.1733 bits  told-questions 47.67%  0.434 s/update
+16:19:58 CM s2 update  6000/6000  practice 0.1728 bits  told-questions 53.49%  0.434 s/update
+[CM_s2] from rest: told 52.11% long 38.18% bits 0.1726; carried on: told 52.15% long 38.19% bits 0.1729

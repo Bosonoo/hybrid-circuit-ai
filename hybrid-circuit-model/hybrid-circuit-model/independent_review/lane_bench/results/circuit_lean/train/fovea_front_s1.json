@@ -1,0 +1,17 @@
+{
+ "seed": 1,
+ "updates": 1000,
+ "streams": 16,
+ "ticks": 128,
+ "lr": 0.003,
+ "weights": 1456,
+ "seconds": 648.0,
+ "quality": {
+  "in_view_ticks": 1422,
+  "said_yes_pct": 100.0,
+  "no_view_ticks": 6770,
+  "said_no_pct": 99.93,
+  "err_median_px": 0.01,
+  "err_p95_px": 0.279
+ }
+}

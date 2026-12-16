@@ -1,0 +1,16 @@
+18:42:13 v1 set pilot4_w3: arm CF, seed 3, 1,000,000 numbers asked, plan 6000x64x256, lr 0.125, picture world 3
+circuit_v1_long CF s3: 1,001,587 trained numbers, size 152; updates 1 to 6,000 of 6,000, plan 6000x64x256, lr 0.125, the links' own 0.00032
+18:42:14 CF s3 stage 1 from update 1: 64 readers x 256 characters (the plan)
+18:44:04 CF s3 update    500/6000  practice 0.2217 bits  told-questions 48.83%  0.219 s/update
+18:46:18 CF s3 update   1000/6000  practice 0.1883 bits  told-questions 61.87%  0.243 s/update
+18:49:57 CF s3 update   1500/6000  practice 0.1782 bits  told-questions 67.22%  0.309 s/update
+18:53:37 CF s3 update   2000/6000  practice 0.1709 bits  told-questions 63.88%  0.341 s/update
+18:57:17 CF s3 update   2500/6000  practice 0.1671 bits  told-questions 74.92%  0.361 s/update
+19:00:56 CF s3 update   3000/6000  practice 0.1650 bits  told-questions 72.58%  0.374 s/update
+19:04:36 CF s3 update   3500/6000  practice 0.1620 bits  told-questions 74.25%  0.383 s/update
+19:08:16 CF s3 update   4000/6000  practice 0.1598 bits  told-questions 75.59%  0.390 s/update
+19:11:55 CF s3 update   4500/6000  practice 0.1572 bits  told-questions 78.6%  0.396 s/update
+19:15:35 CF s3 update   5000/6000  practice 0.1568 bits  told-questions 80.27%  0.400 s/update
+19:19:15 CF s3 update   5500/6000  practice 0.1559 bits  told-questions 79.93%  0.404 s/update
+19:22:55 CF s3 update   6000/6000  practice 0.1545 bits  told-questions 82.27%  0.407 s/update
+[pilot4_w3 CF_s3] from rest: told 80.16% (11 turns or more: 53.55%) not-told 84.41% long 65.78% bits 0.1569; drawn from what was told 91.5% (after a change 93.12%), asked outright 96.24% (held-back pictures 73.25%); carried on: told 80.19%; opened again: 10 of 10 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%

@@ -1,0 +1,24 @@
+nohup: ignoring input
+01:22:17 6 runs to do, 3 at a time
+01:23:17 ended rc=0 pilotGRU_s7_lr0.002; 3 waiting, 2 running
+01:36:12 ended rc=0 pilotC_s7_lr0.05; 2 waiting, 2 running
+01:36:52 ended rc=0 pilotC_s7_lr0.125; 1 waiting, 2 running
+01:37:02 ended rc=0 pilotCH_s7_lr0.05; 0 waiting, 2 running
+01:37:22 ended rc=0 pilotGRU_s7_lr0.005; 0 waiting, 1 running
+01:40:32 ended rc=0 pilotCH_s7_lr0.125; 0 waiting, 0 running
+01:40:32 all ended; 0 with a non-zero return code
+01:40:32 3 runs to do, 3 at a time
+01:41:12 ended rc=0 pilotGRU_s7_lr0.0125; 0 waiting, 2 running
+01:48:12 ended rc=0 pilotC_s7_lr0.3125; 0 waiting, 1 running
+01:48:27 ended rc=0 pilotCH_s7_lr0.3125; 0 waiting, 0 running
+01:48:27 all ended; 0 with a non-zero return code
+  C lr 0.05: 0.2599 bits (600 updates, 826 s)
+  C lr 0.125: 0.2413 bits (600 updates, 802 s)
+  C lr 0.3125: 0.2690 bits (600 updates, 450 s)
+  CH lr 0.05: 0.2492 bits (600 updates, 873 s)
+  CH lr 0.125: 0.2413 bits (600 updates, 248 s)
+  CH lr 0.3125: 0.2718 bits (600 updates, 464 s)
+  GRU lr 0.002: 0.2578 bits (600 updates, 50 s)
+  GRU lr 0.005: 0.2443 bits (600 updates, 19 s)
+  GRU lr 0.0125: 1.5790 bits (600 updates, 30 s)
+rates for the marked runs: {'C': 0.125, 'CH': 0.125, 'GRU': 0.005}

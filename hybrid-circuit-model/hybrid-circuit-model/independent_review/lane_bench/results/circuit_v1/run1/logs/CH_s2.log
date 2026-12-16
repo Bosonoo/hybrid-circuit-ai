@@ -1,0 +1,15 @@
+05:26:41 v1 set run1: arm CH, seed 2, 5,000,000 numbers asked, plan 28000x64x256,28000x64x256, lr 0.125
+circuit_v1_long CH s2: 5,004,731 trained numbers, size 392; updates 1 to 56,000 of 56,000, plan 28000x64x256,28000x64x256, lr 0.125
+05:26:43 CH s2 stage 1 from update 1: 64 readers x 256 characters (the plan)
+05:30:34 CH s2 update    500/56000  practice 0.2476 bits  told-questions 14.81%  0.464 s/update
+05:34:27 CH s2 update   1000/56000  practice 0.2126 bits  told-questions 22.22%  0.464 s/update
+05:39:01 CH s2 update   1500/56000  practice 0.1936 bits  told-questions 31.48%  0.492 s/update
+05:44:03 CH s2 update   2000/56000  practice 0.1852 bits  told-questions 35.93%  0.520 s/update
+05:49:06 CH s2 update   2500/56000  practice 0.1796 bits  told-questions 37.41%  0.537 s/update
+05:54:09 CH s2 update   3000/56000  practice 0.1808 bits  told-questions 40.74%  0.549 s/update
+05:59:11 CH s2 update   3500/56000  practice 0.1732 bits  told-questions 43.7%  0.557 s/update
+06:03:36 CH s2 update   4000/56000  practice 0.1708 bits  told-questions 50.0%  0.553 s/update
+15:16:06 v1 set run1: arm CH, seed 2, 5,000,000 numbers asked, plan 28000x64x256,28000x64x256, lr 0.125
+circuit_v1_long CH s2: 5,004,731 trained numbers, size 392; updates 4,001 to 56,000 of 56,000, plan 28000x64x256,28000x64x256, lr 0.125; carrying on from the place saved at update 4,000
+15:20:02 CH s2 update   4500/56000  practice 0.1695 bits  told-questions 45.56%  0.464 s/update
+15:23:54 CH s2 update   5000/56000  practice 0.1690 bits  told-questions 50.74%  0.465 s/update

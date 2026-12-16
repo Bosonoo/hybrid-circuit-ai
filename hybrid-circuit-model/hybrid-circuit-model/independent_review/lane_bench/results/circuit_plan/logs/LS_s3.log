@@ -1,0 +1,22 @@
+circuit_plan LS s3: 91,674 trainable, 11 lanes, 6 answers; 2000 updates of 64 streams x 48 beats, lr 0.02
+16:30:46 LS s3 update   100/2000  loss 1.0239 (61.16% right)  1.113 s/update
+16:32:42 LS s3 update   200/2000  loss 0.1535 (95.90% right)  1.136 s/update
+16:34:35 LS s3 update   300/2000  loss 0.0256 (99.46% right)  1.135 s/update
+16:36:37 LS s3 update   400/2000  loss 0.0058 (100.00% right)  1.155 s/update
+16:38:47 LS s3 update   500/2000  loss 0.0027 (100.00% right)  1.185 s/update
+16:40:39 LS s3 update   600/2000  loss 0.0052 (99.89% right)  1.174 s/update
+16:42:27 LS s3 update   700/2000  loss 0.0030 (99.96% right)  1.161 s/update
+16:44:04 LS s3 update   800/2000  loss 0.0011 (100.00% right)  1.136 s/update
+16:45:41 LS s3 update   900/2000  loss 0.0009 (100.00% right)  1.119 s/update
+16:47:23 LS s3 update  1000/2000  loss 0.0008 (100.00% right)  1.108 s/update
+16:49:00 LS s3 update  1100/2000  loss 0.0007 (100.00% right)  1.096 s/update
+16:50:35 LS s3 update  1200/2000  loss 0.0006 (100.00% right)  1.083 s/update
+16:52:10 LS s3 update  1300/2000  loss 0.0006 (100.00% right)  1.074 s/update
+16:53:50 LS s3 update  1400/2000  loss 0.0005 (100.00% right)  1.068 s/update
+16:55:34 LS s3 update  1500/2000  loss 0.0005 (100.00% right)  1.066 s/update
+16:57:22 LS s3 update  1600/2000  loss 0.0005 (100.00% right)  1.067 s/update
+16:59:12 LS s3 update  1700/2000  loss 0.0005 (100.00% right)  1.069 s/update
+17:00:59 LS s3 update  1800/2000  loss 0.0004 (100.00% right)  1.069 s/update
+17:02:40 LS s3 update  1900/2000  loss 0.0004 (100.00% right)  1.066 s/update
+17:04:19 LS s3 update  2000/2000  loss 0.0004 (100.00% right)  1.062 s/update
+[LS s3] normal {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0, 'all': 100.0, 'shapes': 4279, 'whole_shapes_pct': 100.0} slow {'1-32': 100.0, '33-64': 99.75, '65-128': 99.74, '129-256': 99.61, 'all': 99.71, 'shapes': 1954, 'whole_shapes_pct': 97.85}

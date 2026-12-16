@@ -1,0 +1,6 @@
+nohup: ignoring input
+downloaded TinyStories-valid.txt: 19,447,282 bytes in 1 s
+TinyStories-valid.txt: 19,447,282 bytes, sha256 94e431816c4cce81...
+downloaded TinyStories-train.txt: 1,924,281,556 bytes in 20 s
+TinyStories-train.txt: 1,924,281,556 bytes, sha256 c5cf5e22ff13614e...
+TinyStories-valid.txt matches scaling_check.py's: True

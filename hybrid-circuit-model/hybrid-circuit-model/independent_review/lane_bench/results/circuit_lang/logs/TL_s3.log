@@ -1,0 +1,14 @@
+circuit_lang TL s3: 999,167 trained numbers, size 485; 6,000 updates of 64 readers x 256 characters, lr 0.05
+00:46:53 TL s3 update   500/6000  practice 1.0642 bits  told-questions 0.0%  0.354 s/update
+00:49:55 TL s3 update  1000/6000  practice 0.6368 bits  told-questions 0.0%  0.359 s/update
+00:52:57 TL s3 update  1500/6000  practice 0.4902 bits  told-questions 4.65%  0.360 s/update
+00:55:57 TL s3 update  2000/6000  practice 0.4666 bits  told-questions 9.3%  0.360 s/update
+00:58:57 TL s3 update  2500/6000  practice 0.4742 bits  told-questions 0.0%  0.360 s/update
+01:02:05 TL s3 update  3000/6000  practice 0.7752 bits  told-questions 0.0%  0.363 s/update
+01:05:13 TL s3 update  3500/6000  practice 0.4983 bits  told-questions 0.29%  0.365 s/update
+01:08:12 TL s3 update  4000/6000  practice 0.4637 bits  told-questions 0.0%  0.364 s/update
+01:10:41 TL s3 update  4500/6000  practice 0.4617 bits  told-questions 1.45%  0.357 s/update
+01:13:25 TL s3 update  5000/6000  practice 0.4508 bits  told-questions 0.0%  0.354 s/update
+01:15:47 TL s3 update  5500/6000  practice 0.4089 bits  told-questions 3.2%  0.348 s/update
+01:18:12 TL s3 update  6000/6000  practice 0.6240 bits  told-questions 0.0%  0.343 s/update
+[TL_s3] fresh 0.0% long 0.0% bits 0.5351

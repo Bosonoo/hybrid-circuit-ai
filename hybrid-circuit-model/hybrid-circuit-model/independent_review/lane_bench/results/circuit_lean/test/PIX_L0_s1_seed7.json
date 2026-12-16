@@ -1,0 +1,46 @@
+{
+ "V2_hit_within_2s_pct": 92.36,
+ "V2_targets": 838,
+ "V2_median_ms": 640.0,
+ "V2_directness": 0.981,
+ "stop_err_median_px": 0.806,
+ "stop_err_mean_px": 0.851,
+ "V2s_hit_within_2s_pct": 0.0,
+ "V2s_targets": 61,
+ "V3_quiet_pct": 99.8,
+ "V3_stretches": 991,
+ "diag": {
+  "broken": 2,
+  "after": {
+   "target_gone": 0,
+   "target_missed": 0,
+   "distract": 2,
+   "power_on": 0
+  },
+  "first_tick": {
+   "0-4": 0,
+   "5-24": 0,
+   "25-99": 1,
+   "100+": 1
+  },
+  "after_age_median_ticks": 12.0,
+  "logit_at_first_median": 0.27,
+  "bout_median_ticks": 130.0,
+  "travel_median_px_broken": 110.499,
+  "travel_mean_px_quiet": 0.0,
+  "broken_pct_by_began": {
+   "target_gone": 0.27,
+   "target_missed": 0.0,
+   "power_on": 0.0
+  },
+  "broken_pct_with_distract": 0.42,
+  "broken_pct_without_distract": 0.0
+ },
+ "bench_seeds": [
+  7
+ ],
+ "streams": 200,
+ "world": "PIX",
+ "arm": "L0",
+ "net_seed": 1
+}

@@ -1,0 +1,138 @@
+{
+ "task": "PLAN",
+ "arm": "DL",
+ "seed": 2,
+ "updates": 2000,
+ "trainable": 92030,
+ "size": 158,
+ "normal": {
+  "1-32": 100.0,
+  "33-64": 100.0,
+  "65-128": 100.0,
+  "129-256": 100.0,
+  "all": 100.0,
+  "shapes": 4279,
+  "whole_shapes_pct": 100.0
+ },
+ "slow": {
+  "1-32": 100.0,
+  "33-64": 100.0,
+  "65-128": 100.0,
+  "129-256": 100.0,
+  "all": 100.0,
+  "shapes": 1954,
+  "whole_shapes_pct": 100.0
+ },
+ "log": [
+  {
+   "update": 100,
+   "loss": 0.4698,
+   "right_pct": 82.22
+  },
+  {
+   "update": 200,
+   "loss": 0.0129,
+   "right_pct": 99.78
+  },
+  {
+   "update": 300,
+   "loss": 0.0014,
+   "right_pct": 100.0
+  },
+  {
+   "update": 400,
+   "loss": 0.0007,
+   "right_pct": 100.0
+  },
+  {
+   "update": 500,
+   "loss": 0.0005,
+   "right_pct": 100.0
+  },
+  {
+   "update": 600,
+   "loss": 0.0003,
+   "right_pct": 100.0
+  },
+  {
+   "update": 700,
+   "loss": 0.0002,
+   "right_pct": 100.0
+  },
+  {
+   "update": 800,
+   "loss": 0.0002,
+   "right_pct": 100.0
+  },
+  {
+   "update": 900,
+   "loss": 0.0002,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1000,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1100,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1200,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1300,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1400,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1500,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1600,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1700,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1800,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1900,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  },
+  {
+   "update": 2000,
+   "loss": 0.0001,
+   "right_pct": 100.0
+  }
+ ],
+ "seconds": 96.6,
+ "normal_cut": {
+  "1-32": 63.31,
+  "33-64": 61.33,
+  "65-128": 60.18,
+  "129-256": 61.16,
+  "all": 61.2,
+  "shapes": 4279,
+  "whole_shapes_pct": 6.17
+ }
+}

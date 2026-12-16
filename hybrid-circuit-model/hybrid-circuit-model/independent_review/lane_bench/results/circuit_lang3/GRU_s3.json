@@ -1,0 +1,413 @@
+{
+ "arm": "GRU",
+ "seed": 3,
+ "lr": 0.005,
+ "updates": 6000,
+ "numbers": 999418,
+ "size": 537,
+ "log": [
+  {
+   "update": 100,
+   "bits": 2.0253
+  },
+  {
+   "update": 200,
+   "bits": 0.3814
+  },
+  {
+   "update": 300,
+   "bits": 0.2735
+  },
+  {
+   "update": 400,
+   "bits": 0.2555
+  },
+  {
+   "update": 500,
+   "bits": 0.2472,
+   "told": 17.73,
+   "test_bits": 0.2411
+  },
+  {
+   "update": 600,
+   "bits": 0.2418
+  },
+  {
+   "update": 700,
+   "bits": 0.2321
+  },
+  {
+   "update": 800,
+   "bits": 0.2261
+  },
+  {
+   "update": 900,
+   "bits": 0.219
+  },
+  {
+   "update": 1000,
+   "bits": 0.2169,
+   "told": 20.06,
+   "test_bits": 0.2128
+  },
+  {
+   "update": 1100,
+   "bits": 0.2106
+  },
+  {
+   "update": 1200,
+   "bits": 0.2072
+  },
+  {
+   "update": 1300,
+   "bits": 0.2028
+  },
+  {
+   "update": 1400,
+   "bits": 0.1986
+  },
+  {
+   "update": 1500,
+   "bits": 0.1977,
+   "told": 21.8,
+   "test_bits": 0.1961
+  },
+  {
+   "update": 1600,
+   "bits": 0.1945
+  },
+  {
+   "update": 1700,
+   "bits": 0.1918
+  },
+  {
+   "update": 1800,
+   "bits": 0.1896
+  },
+  {
+   "update": 1900,
+   "bits": 0.1896
+  },
+  {
+   "update": 2000,
+   "bits": 0.1871,
+   "told": 35.17,
+   "test_bits": 0.1849
+  },
+  {
+   "update": 2100,
+   "bits": 0.1886
+  },
+  {
+   "update": 2200,
+   "bits": 0.185
+  },
+  {
+   "update": 2300,
+   "bits": 0.1831
+  },
+  {
+   "update": 2400,
+   "bits": 0.1799
+  },
+  {
+   "update": 2500,
+   "bits": 0.1808,
+   "told": 33.14,
+   "test_bits": 0.1796
+  },
+  {
+   "update": 2600,
+   "bits": 0.1797
+  },
+  {
+   "update": 2700,
+   "bits": 0.178
+  },
+  {
+   "update": 2800,
+   "bits": 0.1777
+  },
+  {
+   "update": 2900,
+   "bits": 0.175
+  },
+  {
+   "update": 3000,
+   "bits": 0.1763,
+   "told": 43.02,
+   "test_bits": 0.1743
+  },
+  {
+   "update": 3100,
+   "bits": 0.1736
+  },
+  {
+   "update": 3200,
+   "bits": 0.1743
+  },
+  {
+   "update": 3300,
+   "bits": 0.1722
+  },
+  {
+   "update": 3400,
+   "bits": 0.1721
+  },
+  {
+   "update": 3500,
+   "bits": 0.1727,
+   "told": 46.8,
+   "test_bits": 0.1703
+  },
+  {
+   "update": 3600,
+   "bits": 0.1702
+  },
+  {
+   "update": 3700,
+   "bits": 0.1716
+  },
+  {
+   "update": 3800,
+   "bits": 0.1703
+  },
+  {
+   "update": 3900,
+   "bits": 0.1693
+  },
+  {
+   "update": 4000,
+   "bits": 0.1702,
+   "told": 47.67,
+   "test_bits": 0.1673
+  },
+  {
+   "update": 4100,
+   "bits": 0.1702
+  },
+  {
+   "update": 4200,
+   "bits": 0.1673
+  },
+  {
+   "update": 4300,
+   "bits": 0.1683
+  },
+  {
+   "update": 4400,
+   "bits": 0.1682
+  },
+  {
+   "update": 4500,
+   "bits": 0.1665,
+   "told": 44.48,
+   "test_bits": 0.1651
+  },
+  {
+   "update": 4600,
+   "bits": 0.1663
+  },
+  {
+   "update": 4700,
+   "bits": 0.1663
+  },
+  {
+   "update": 4800,
+   "bits": 0.166
+  },
+  {
+   "update": 4900,
+   "bits": 0.1661
+  },
+  {
+   "update": 5000,
+   "bits": 0.165,
+   "told": 49.13,
+   "test_bits": 0.1635
+  },
+  {
+   "update": 5100,
+   "bits": 0.1643
+  },
+  {
+   "update": 5200,
+   "bits": 0.164
+  },
+  {
+   "update": 5300,
+   "bits": 0.164
+  },
+  {
+   "update": 5400,
+   "bits": 0.1657
+  },
+  {
+   "update": 5500,
+   "bits": 0.1626,
+   "told": 55.52,
+   "test_bits": 0.1623
+  },
+  {
+   "update": 5600,
+   "bits": 0.1629
+  },
+  {
+   "update": 5700,
+   "bits": 0.163
+  },
+  {
+   "update": 5800,
+   "bits": 0.163
+  },
+  {
+   "update": 5900,
+   "bits": 0.1621
+  },
+  {
+   "update": 6000,
+   "bits": 0.1634,
+   "told": 53.49,
+   "test_bits": 0.1617
+  }
+ ],
+ "seconds": 293.0,
+ "device": "NVIDIA GeForce RTX 5060 Ti",
+ "fresh": {
+  "told": 52.15,
+  "n_told": 11602,
+  "untold": 84.23,
+  "n_untold": 3252,
+  "tell": 96.72,
+  "change": 100.0,
+  "fill": 100.0,
+  "thread": {
+   "fact": 70.05,
+   "cups": 62.29,
+   "place": 57.35,
+   "count": 11.77,
+   "light": 62.78
+  },
+  "changes": {
+   "0": 54.72,
+   "1": 48.48,
+   "2": 51.28,
+   "3": 50.31,
+   "4+": 52.63
+  },
+  "gap": {
+   "1-2": 60.5,
+   "3-5": 44.53,
+   "6-10": 32.07,
+   "11+": 27.78
+  },
+  "bits": 0.1628
+ },
+ "long": {
+  "told": 39.98,
+  "n_told": 13340,
+  "untold": 64.52,
+  "n_untold": 1880,
+  "tell": 96.8,
+  "change": 100.0,
+  "fill": 100.0,
+  "thread": {
+   "fact": 47.28,
+   "cups": 45.87,
+   "place": 43.52,
+   "count": 12.59,
+   "light": 56.33
+  },
+  "changes": {
+   "0": 44.93,
+   "1": 38.8,
+   "2": 36.27,
+   "3": 36.96,
+   "4+": 39.61
+  },
+  "gap": {
+   "1-2": 54.19,
+   "3-5": 35.93,
+   "6-10": 27.5,
+   "11+": 23.65
+  },
+  "bits": 0.1771
+ },
+ "fresh_on": {
+  "told": 52.09,
+  "n_told": 11602,
+  "untold": 83.36,
+  "n_untold": 3252,
+  "tell": 96.52,
+  "change": 100.0,
+  "fill": 99.95,
+  "thread": {
+   "fact": 69.94,
+   "cups": 62.24,
+   "place": 57.22,
+   "count": 11.77,
+   "light": 62.78
+  },
+  "changes": {
+   "0": 54.69,
+   "1": 48.38,
+   "2": 51.22,
+   "3": 50.06,
+   "4+": 52.77
+  },
+  "gap": {
+   "1-2": 60.44,
+   "3-5": 44.44,
+   "6-10": 32.07,
+   "11+": 27.78
+  },
+  "bits": 0.1646
+ },
+ "long_on": {
+  "told": 39.87,
+  "n_told": 13340,
+  "untold": 63.09,
+  "n_untold": 1880,
+  "tell": 96.39,
+  "change": 100.0,
+  "fill": 99.91,
+  "thread": {
+   "fact": 47.18,
+   "cups": 45.59,
+   "place": 43.52,
+   "count": 12.56,
+   "light": 56.09
+  },
+  "changes": {
+   "0": 44.63,
+   "1": 38.95,
+   "2": 36.12,
+   "3": 36.96,
+   "4+": 39.45
+  },
+  "gap": {
+   "1-2": 54.04,
+   "3-5": 35.83,
+   "6-10": 27.42,
+   "11+": 23.58
+  },
+  "bits": 0.1792
+ },
+ "sample": [
+  "Hello!",
+  "Okay, your dog's name is Rex.",
+  "Okay, you have three apples.",
+  "Okay, the ball is under the left cup.",
+  "Your dog's name is Ruby.",
+  "Okay.",
+  "Okay.",
+  "The ball is under the left cup.",
+  "You have two apples.",
+  "Okay, your dog's name is Max.",
+  "You are welcome.",
+  "Okay.",
+  "Your dog's name is Ned.",
+  "The ball is under the middle cup.",
+  "You live in Albury."
+ ]
+}

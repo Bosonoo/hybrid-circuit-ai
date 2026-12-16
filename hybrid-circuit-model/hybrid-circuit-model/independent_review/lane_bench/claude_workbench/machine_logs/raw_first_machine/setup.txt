@@ -1,0 +1,8 @@
+d6c036c A launcher for C2d and CH2 on one rented machine (14 Dec)
+python 3.12.16 torch 2.15.0+cpu numpy 2.5.5
+cores 256
+Mem:             503         190          74           8         249         312
+1f5b893fcfb7660f9af9626414a3760858c20ba3416083b3d56052d751123101  hand_toy.py
+d63ff3c6c720107f11cacb0e74883487dcb2b5e2da5d9b78e994ebd6e7b93ba8  vision_circuit_lean.py
+0d9fdbfbf311174f7d562bacd8b0ce00ae8226f7722b673440b0747fd7fb465a  hand_trace_toy.py
+SETUP-DONE

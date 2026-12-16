@@ -1,0 +1,14 @@
+circuit_lang3 C s2: 1,003,971 trained numbers, size 175; 6,000 updates of 16 readers x 1024 characters, lr 0.125
+05:16:22 C s2 update   500/6000  practice 0.2558 bits  told-questions 15.41%  0.929 s/update
+05:24:15 C s2 update  1000/6000  practice 0.2197 bits  told-questions 22.67%  0.937 s/update
+05:32:09 C s2 update  1500/6000  practice 0.2045 bits  told-questions 27.33%  0.941 s/update
+05:39:53 C s2 update  2000/6000  practice 0.1977 bits  told-questions 33.43%  0.938 s/update
+05:47:43 C s2 update  2500/6000  practice 0.1920 bits  told-questions 28.49%  0.938 s/update
+05:55:31 C s2 update  3000/6000  practice 0.1859 bits  told-questions 41.28%  0.938 s/update
+06:03:16 C s2 update  3500/6000  practice 0.1812 bits  told-questions 41.28%  0.937 s/update
+06:11:01 C s2 update  4000/6000  practice 0.1776 bits  told-questions 50.29%  0.936 s/update
+06:18:46 C s2 update  4500/6000  practice 0.1752 bits  told-questions 49.42%  0.935 s/update
+06:26:30 C s2 update  5000/6000  practice 0.1732 bits  told-questions 50.58%  0.935 s/update
+06:34:15 C s2 update  5500/6000  practice 0.1711 bits  told-questions 49.71%  0.934 s/update
+06:40:11 C s2 update  6000/6000  practice 0.1705 bits  told-questions 54.36%  0.915 s/update
+[C_s2] from rest: told 49.75% long 38.68% bits 0.1701; carried on: told 49.78% long 38.71% bits 0.1703

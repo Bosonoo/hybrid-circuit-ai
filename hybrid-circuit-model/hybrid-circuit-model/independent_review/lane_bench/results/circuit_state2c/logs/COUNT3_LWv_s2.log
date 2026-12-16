@@ -1,0 +1,22 @@
+circuit_state2 COUNT3 LWv s2: 86,731 trainable, 3 lanes, 3 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+16:24:48 COUNT3 LWv s2 update   100/2000  loss 1.0863 (35.11% right)  0.634 s/update
+16:25:53 COUNT3 LWv s2 update   200/2000  loss 1.0257 (39.15% right)  0.641 s/update
+16:26:59 COUNT3 LWv s2 update   300/2000  loss 0.9490 (43.43% right)  0.649 s/update
+16:28:06 COUNT3 LWv s2 update   400/2000  loss 0.8959 (47.09% right)  0.653 s/update
+16:29:11 COUNT3 LWv s2 update   500/2000  loss 0.8754 (48.94% right)  0.652 s/update
+16:30:16 COUNT3 LWv s2 update   600/2000  loss 0.8390 (49.74% right)  0.652 s/update
+16:31:22 COUNT3 LWv s2 update   700/2000  loss 0.8054 (51.89% right)  0.653 s/update
+16:32:29 COUNT3 LWv s2 update   800/2000  loss 0.7770 (54.36% right)  0.656 s/update
+16:33:32 COUNT3 LWv s2 update   900/2000  loss 0.7460 (55.97% right)  0.653 s/update
+16:34:35 COUNT3 LWv s2 update  1000/2000  loss 0.7125 (57.16% right)  0.650 s/update
+16:35:43 COUNT3 LWv s2 update  1100/2000  loss 0.6902 (57.91% right)  0.653 s/update
+16:36:51 COUNT3 LWv s2 update  1200/2000  loss 0.6628 (60.77% right)  0.655 s/update
+16:37:59 COUNT3 LWv s2 update  1300/2000  loss 0.6382 (61.48% right)  0.658 s/update
+16:39:11 COUNT3 LWv s2 update  1400/2000  loss 0.6142 (63.59% right)  0.662 s/update
+16:40:19 COUNT3 LWv s2 update  1500/2000  loss 0.5946 (65.11% right)  0.663 s/update
+16:41:25 COUNT3 LWv s2 update  1600/2000  loss 0.5783 (65.46% right)  0.663 s/update
+16:42:27 COUNT3 LWv s2 update  1700/2000  loss 0.5699 (65.41% right)  0.660 s/update
+16:43:24 COUNT3 LWv s2 update  1800/2000  loss 0.5565 (65.81% right)  0.655 s/update
+16:44:20 COUNT3 LWv s2 update  1900/2000  loss 0.5505 (66.49% right)  0.650 s/update
+16:45:19 COUNT3 LWv s2 update  2000/2000  loss 0.5457 (67.73% right)  0.647 s/update
+[COUNT3 LWv s2] start {'radius': 0.721, 'mean_stretch': 0.3737, 'spread_V': 0.00155} bands {'1-32': 70.69, '33-64': 32.52, '65-128': 33.44, '129-256': 33.55} loop cut {'1-32': 38.11, '33-64': 33.36, '65-128': 32.93, '129-256': 33.13}

@@ -1,0 +1,5 @@
+W1214 23:38:38.329000 9633 site-packages/torch/_inductor/utils.py:1806] [0/0] Not enough SMs to use max_autotune_gemm mode
+circuit_lang TLf s7: 1,000,608 trained numbers, size 477; 600 updates of 64 readers x 256 characters, lr 0.05
+23:42:09 TLf s7 update   500/600  practice 0.5580 bits  told-questions 0.0%  0.413 s/update
+23:42:50 TLf s7 update   600/600  practice 0.4816 bits  told-questions 0.0%  0.412 s/update
+[pilotTLf_s7_lr0.05] practice bits, updates 501-600: 0.4816

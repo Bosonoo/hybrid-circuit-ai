@@ -1,0 +1,22 @@
+circuit_state2 TOGGLE LP s2: 84,837 trainable, 3 lanes, 2 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+16:09:58 TOGGLE LP s2 update   100/2000  loss 0.6935 (51.12% right)  0.266 s/update
+16:10:25 TOGGLE LP s2 update   200/2000  loss 0.6922 (51.82% right)  0.264 s/update
+16:10:50 TOGGLE LP s2 update   300/2000  loss 0.6643 (53.30% right)  0.261 s/update
+16:11:15 TOGGLE LP s2 update   400/2000  loss 0.4898 (68.73% right)  0.259 s/update
+16:11:40 TOGGLE LP s2 update   500/2000  loss 0.0023 (100.00% right)  0.257 s/update
+16:12:05 TOGGLE LP s2 update   600/2000  loss 0.0007 (100.00% right)  0.256 s/update
+16:12:31 TOGGLE LP s2 update   700/2000  loss 0.0005 (100.00% right)  0.256 s/update
+16:12:56 TOGGLE LP s2 update   800/2000  loss 0.0003 (100.00% right)  0.255 s/update
+16:13:21 TOGGLE LP s2 update   900/2000  loss 0.0003 (100.00% right)  0.254 s/update
+16:13:54 TOGGLE LP s2 update  1000/2000  loss 0.0002 (100.00% right)  0.262 s/update
+16:14:28 TOGGLE LP s2 update  1100/2000  loss 0.0002 (100.00% right)  0.269 s/update
+16:15:02 TOGGLE LP s2 update  1200/2000  loss 0.0002 (100.00% right)  0.275 s/update
+16:15:35 TOGGLE LP s2 update  1300/2000  loss 0.0001 (100.00% right)  0.279 s/update
+16:16:10 TOGGLE LP s2 update  1400/2000  loss 0.0001 (100.00% right)  0.284 s/update
+16:16:35 TOGGLE LP s2 update  1500/2000  loss 0.0001 (100.00% right)  0.282 s/update
+16:16:59 TOGGLE LP s2 update  1600/2000  loss 0.0001 (100.00% right)  0.280 s/update
+16:17:23 TOGGLE LP s2 update  1700/2000  loss 0.0001 (100.00% right)  0.277 s/update
+16:17:48 TOGGLE LP s2 update  1800/2000  loss 0.0001 (100.00% right)  0.275 s/update
+16:18:12 TOGGLE LP s2 update  1900/2000  loss 0.0001 (100.00% right)  0.274 s/update
+16:18:36 TOGGLE LP s2 update  2000/2000  loss 0.0001 (100.00% right)  0.272 s/update
+[TOGGLE LP s2] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} loop cut {'1-32': 52.73, '33-64': 49.75, '65-128': 49.63, '129-256': 50.27}

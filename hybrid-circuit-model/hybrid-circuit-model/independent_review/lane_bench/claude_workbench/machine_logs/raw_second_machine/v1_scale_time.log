@@ -1,0 +1,73 @@
+nohup: ignoring input
+08:59:12 start time20m_
+08:59:13 v1 set scale_time: arm CFB, seed 7, 20,000,000 numbers asked, plan 56000x64x256, lr 0.125, picture world 4
+circuit_v1_long CFB s7: 20,004,627 trained numbers, size 861; updates 1 to 100 of 56,000, plan 56000x64x256, lr 0.125, the links' own 0.00032, the loop's and reset line's 0.002
+08:59:16 CFB s7 stage 1 from update 1: 64 readers x 256 characters (the plan)
+09:00:07 CFB s7 update    100/56000  practice 1.8089 bits  told-questions 5.38%  0.512 s/update
+[scale_time time20m_CFB_s7_lr0.00032] practice bits, updates 1-100: 1.8089; 0.512 s/update; 14.93 GB of the card at most
+09:00:07 end time20m_ exit 0
+09:00:07 start time50m_
+09:00:08 v1 set scale_time: arm CFB, seed 7, 50,000,000 numbers asked, plan 56000x64x256, lr 0.125, picture world 4
+circuit_v1_long CFB s7: 50,018,871 trained numbers, size 1392; updates 1 to 60 of 56,000, plan 56000x64x256, lr 0.125, the links' own 0.00032, the loop's and reset line's 0.002
+09:00:16 CFB s7 stage 1 from update 1: 64 readers x 256 characters (the plan)
+[scale_time time50m_CFB_s7_lr0.00032] practice bits, updates -99-0: None; 0.731 s/update; 23.6 GB of the card at most
+09:01:00 end time50m_ exit 0
+09:01:00 start time100m_
+09:01:01 v1 set scale_time: arm CFB, seed 7, 100,000,000 numbers asked, plan 56000x64x256, lr 0.125, picture world 4
+circuit_v1_long CFB s7: 100,023,631 trained numbers, size 1990; updates 1 to 40 of 56,000, plan 56000x64x256, lr 0.125, the links' own 0.00032, the loop's and reset line's 0.002
+09:01:14 CFB s7 stage 1 from update 1: 64 readers x 256 characters (the plan)
+[W1216 09:01:14.059664647 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 522190848 bytes (free: 316407808, total: 33668726784).
+[W1216 09:01:14.249401653 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 522190848 bytes (free: 308019200, total: 33668726784).
+[W1216 09:01:14.249474440 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 522190848 bytes (free: 308019200, total: 33668726784).
+Traceback (most recent call last):
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_v1_scale_time.py", line 90, in <module>
+    main()
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_v1_scale_time.py", line 86, in main
+    vl.main()
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_v1_long.py", line 1175, in main
+    run(a.set, a.arm, a.seed, dev, a.lr, a.numbers, plan, a.tag, a.stop, a.own, a.new)
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_v1_long.py", line 508, in run
+    arm, log, seconds, st, used = practise(set_, name, seed, dev, lr0, numbers, plan, stop=stop, places=not tag,
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_v1_long.py", line 434, in practise
+    lg, st = arm.run(x, st, train=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_lang3.py", line 484, in run
+    return self.net(x, self.net.start(x.shape[0]) if st is None else st)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_lang7.py", line 190, in forward
+    lg, new = super().forward(x, st, probe)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_lang6.py", line 222, in forward
+    v4 = self._layer(4, self.L4, [g0, g1, g2, gc, g3], st["v4"], probe)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_lang3.py", line 235, in _layer
+    return ly.parallel_scan(a, b, v0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/layered.py", line 128, in parallel_scan
+    return _ParallelScanFn.apply(a, b, v0, chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/layered.py", line 101, in forward
+    v_all = _parallel_scan_raw(a, b, v0, chunk)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/layered.py", line 82, in _parallel_scan_raw
+    PA, PB = _hillis_steele(Ac, Bc)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hca_t1/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/layered.py", line 62, in _hillis_steele
+    A = torch.cat([A[..., :d, :], A_cur * A_prev], dim=-2)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 498.00 MiB. GPU 0 has a total capacity of 31.36 GiB of which 293.75 MiB is free. Including non-PyTorch memory, this process has 31.06 GiB memory in use. Of the allocated memory 29.70 GiB is allocated by PyTorch, and 804.70 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+09:01:15 end time100m_ exit 1
+09:01:15 start time100m32_
+09:01:15 v1 set scale_time: arm CFB, seed 7, 100,000,000 numbers asked, plan 56000x32x256, lr 0.125, picture world 4
+circuit_v1_long CFB s7: 100,023,631 trained numbers, size 1990; updates 1 to 40 of 56,000, plan 56000x32x256, lr 0.125, the links' own 0.00032, the loop's and reset line's 0.002
+09:01:28 CFB s7 stage 1 from update 1: 32 readers x 256 characters (the plan)
+[scale_time time100m32_CFB_s7_lr0.00032] practice bits, updates -99-0: None; 0.655 s/update; 18.15 GB of the card at most
+09:01:55 end time100m32_ exit 0
+09:01:55 all ended

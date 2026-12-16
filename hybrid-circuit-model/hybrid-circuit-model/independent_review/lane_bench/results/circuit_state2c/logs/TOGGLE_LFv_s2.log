@@ -1,0 +1,22 @@
+circuit_state2 TOGGLE LFv s2: 85,302 trainable, 3 lanes, 2 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+15:59:50 TOGGLE LFv s2 update   100/2000  loss 0.6931 (50.97% right)  0.821 s/update
+16:01:12 TOGGLE LFv s2 update   200/2000  loss 0.6873 (51.97% right)  0.822 s/update
+16:02:35 TOGGLE LFv s2 update   300/2000  loss 0.6629 (53.13% right)  0.824 s/update
+16:03:57 TOGGLE LFv s2 update   400/2000  loss 0.6545 (52.88% right)  0.824 s/update
+16:05:20 TOGGLE LFv s2 update   500/2000  loss 0.6200 (55.69% right)  0.825 s/update
+16:06:44 TOGGLE LFv s2 update   600/2000  loss 0.5822 (58.95% right)  0.827 s/update
+16:07:59 TOGGLE LFv s2 update   700/2000  loss 0.5549 (59.19% right)  0.816 s/update
+16:09:04 TOGGLE LFv s2 update   800/2000  loss 0.5364 (61.97% right)  0.796 s/update
+16:10:09 TOGGLE LFv s2 update   900/2000  loss 0.5159 (62.44% right)  0.780 s/update
+16:11:14 TOGGLE LFv s2 update  1000/2000  loss 0.4991 (65.54% right)  0.766 s/update
+16:12:19 TOGGLE LFv s2 update  1100/2000  loss 0.4851 (65.76% right)  0.756 s/update
+16:13:28 TOGGLE LFv s2 update  1200/2000  loss 0.4855 (65.00% right)  0.750 s/update
+16:14:58 TOGGLE LFv s2 update  1300/2000  loss 0.4731 (64.50% right)  0.762 s/update
+16:16:23 TOGGLE LFv s2 update  1400/2000  loss 0.4680 (66.08% right)  0.768 s/update
+16:17:28 TOGGLE LFv s2 update  1500/2000  loss 0.4618 (67.98% right)  0.760 s/update
+16:18:33 TOGGLE LFv s2 update  1600/2000  loss 0.4572 (68.35% right)  0.754 s/update
+16:19:35 TOGGLE LFv s2 update  1700/2000  loss 0.4546 (68.46% right)  0.746 s/update
+16:20:39 TOGGLE LFv s2 update  1800/2000  loss 0.4517 (69.13% right)  0.740 s/update
+16:21:44 TOGGLE LFv s2 update  1900/2000  loss 0.4485 (69.33% right)  0.735 s/update
+16:22:49 TOGGLE LFv s2 update  2000/2000  loss 0.4491 (69.42% right)  0.731 s/update
+[TOGGLE LFv s2] start {'radius': 0.6552, 'mean_stretch': 0.5705, 'spread_V': 0.0016} bands {'1-32': 70.75, '33-64': 49.97, '65-128': 50.15, '129-256': 49.78} loop cut {'1-32': 51.5, '33-64': 50.25, '65-128': 50.25, '129-256': 49.7}

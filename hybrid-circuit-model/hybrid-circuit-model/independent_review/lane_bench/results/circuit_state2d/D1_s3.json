@@ -1,0 +1,168 @@
+{
+ "task": "SHELL",
+ "arm": "D1",
+ "seed": 3,
+ "updates": 2000,
+ "trainable": 87205,
+ "width": 154,
+ "start_radius": 0.3628,
+ "end_radius": 0.8555,
+ "bands": {
+  "1-32": 40.05,
+  "33-64": 33.67,
+  "65-128": 33.65,
+  "129-256": 33.63
+ },
+ "bands_cut": {
+  "1-32": 35.97,
+  "33-64": 33.09,
+  "65-128": 31.8,
+  "129-256": 34.07
+ },
+ "long": {
+  "streams": 200,
+  "beats": 2048,
+  "late_pct": 33.279,
+  "all_pct": 33.435,
+  "perfect_streams": 0
+ },
+ "log": [
+  {
+   "update": 100,
+   "loss": 1.0928,
+   "right_pct": 36.21
+  },
+  {
+   "update": 200,
+   "loss": 1.0877,
+   "right_pct": 35.31
+  },
+  {
+   "update": 300,
+   "loss": 1.0873,
+   "right_pct": 35.53
+  },
+  {
+   "update": 400,
+   "loss": 1.0867,
+   "right_pct": 35.3
+  },
+  {
+   "update": 500,
+   "loss": 1.087,
+   "right_pct": 35.34
+  },
+  {
+   "update": 600,
+   "loss": 1.0854,
+   "right_pct": 35.55
+  },
+  {
+   "update": 700,
+   "loss": 1.0857,
+   "right_pct": 35.49
+  },
+  {
+   "update": 800,
+   "loss": 1.0856,
+   "right_pct": 35.37
+  },
+  {
+   "update": 900,
+   "loss": 1.0854,
+   "right_pct": 35.36
+  },
+  {
+   "update": 1000,
+   "loss": 1.0856,
+   "right_pct": 35.53
+  },
+  {
+   "update": 1100,
+   "loss": 1.0849,
+   "right_pct": 35.48
+  },
+  {
+   "update": 1200,
+   "loss": 1.08,
+   "right_pct": 36.07
+  },
+  {
+   "update": 1300,
+   "loss": 1.0466,
+   "right_pct": 38.03
+  },
+  {
+   "update": 1400,
+   "loss": 1.0194,
+   "right_pct": 39.82
+  },
+  {
+   "update": 1500,
+   "loss": 1.0141,
+   "right_pct": 40.09
+  },
+  {
+   "update": 1600,
+   "loss": 1.0162,
+   "right_pct": 39.87
+  },
+  {
+   "update": 1700,
+   "loss": 1.0139,
+   "right_pct": 40.12
+  },
+  {
+   "update": 1800,
+   "loss": 1.0133,
+   "right_pct": 40.15
+  },
+  {
+   "update": 1900,
+   "loss": 1.0132,
+   "right_pct": 40.1
+  },
+  {
+   "update": 2000,
+   "loss": 1.0114,
+   "right_pct": 40.01
+  }
+ ],
+ "checkpoints": [
+  [
+   250,
+   1.090589
+  ],
+  [
+   500,
+   1.088026
+  ],
+  [
+   750,
+   1.085277
+  ],
+  [
+   1000,
+   1.08652
+  ],
+  [
+   1250,
+   1.052705
+  ],
+  [
+   1500,
+   1.02896
+  ],
+  [
+   1750,
+   1.010784
+  ],
+  [
+   2000,
+   1.010967
+  ]
+ ],
+ "practice": "fc8546db871e77cabb94c2cc",
+ "seconds": 72.0,
+ "torch": "2.15.0+cpu"
+}

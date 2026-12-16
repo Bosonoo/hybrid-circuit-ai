@@ -1,0 +1,28 @@
+nohup: ignoring input
+23:03:39 4 runs to do, 4 at a time
+23:04:09 ended rc=0 pilotGRU_s7_lr0.0125; 0 waiting, 3 running
+23:06:29 ended rc=0 pilotTL_s7_lr0.125; 0 waiting, 2 running
+23:07:29 ended rc=0 pilotTH_s7_lr0.125; 0 waiting, 1 running
+23:08:04 ended rc=0 pilotL2_s7_lr0.125; 0 waiting, 0 running
+23:08:04 all ended; 0 with a non-zero return code
+23:08:04 2 runs to do, 4 at a time
+23:11:29 ended rc=0 pilotTH_s7_lr0.3; 0 waiting, 1 running
+23:11:34 ended rc=0 pilotL2_s7_lr0.3; 0 waiting, 0 running
+23:11:34 all ended; 0 with a non-zero return code
+  TL lr 0.008: 1.8689 bits (600 updates, 182 s)
+  TL lr 0.02: 1.4699 bits (600 updates, 183 s)
+  TL lr 0.05: 0.9709 bits (600 updates, 183 s)
+  TL lr 0.125: 1.2544 bits (600 updates, 155 s)
+  TH lr 0.008: 1.7199 bits (600 updates, 239 s)
+  TH lr 0.02: 1.5167 bits (600 updates, 242 s)
+  TH lr 0.05: 1.0990 bits (600 updates, 244 s)
+  TH lr 0.125: 0.8683 bits (600 updates, 216 s)
+  TH lr 0.3: 1.7425 bits (600 updates, 193 s)
+  GRU lr 0.002: 0.2549 bits (600 updates, 31 s)
+  GRU lr 0.005: 0.2378 bits (600 updates, 31 s)
+  GRU lr 0.0125: 2.1048 bits (600 updates, 24 s)
+  L2 lr 0.02: 0.3099 bits (600 updates, 401 s)
+  L2 lr 0.05: 0.2582 bits (600 updates, 368 s)
+  L2 lr 0.125: 0.2422 bits (600 updates, 255 s)
+  L2 lr 0.3: 0.2698 bits (600 updates, 203 s)
+rates for the marked runs: {'TL': 0.05, 'TH': 0.125, 'GRU': 0.005, 'L2': 0.125}

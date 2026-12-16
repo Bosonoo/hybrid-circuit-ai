@@ -1,0 +1,17 @@
+circuit_lang TLf s1: 1,000,608 trained numbers, size 477; 6,000 updates of 64 readers x 256 characters, lr 0.125
+00:09:11 TLf s1 update   500/6000  practice 0.4357 bits  told-questions 2.62%  0.382 s/update
+00:12:21 TLf s1 update  1000/6000  practice 0.3478 bits  told-questions 5.23%  0.381 s/update
+00:15:30 TLf s1 update  1500/6000  practice 0.3184 bits  told-questions 9.88%  0.380 s/update
+00:18:40 TLf s1 update  2000/6000  practice 0.3011 bits  told-questions 4.94%  0.380 s/update
+00:21:51 TLf s1 update  2500/6000  practice 0.2913 bits  told-questions 16.86%  0.380 s/update
+00:25:02 TLf s1 update  3000/6000  practice 0.2807 bits  told-questions 10.17%  0.381 s/update
+00:28:13 TLf s1 update  3500/6000  practice 0.2732 bits  told-questions 10.76%  0.381 s/update
+00:31:24 TLf s1 update  4000/6000  practice 0.2567 bits  told-questions 7.56%  0.381 s/update
+00:34:31 TLf s1 update  4500/6000  practice 0.2524 bits  told-questions 13.08%  0.380 s/update
+00:37:24 TLf s1 update  5000/6000  practice 0.2482 bits  told-questions 10.47%  0.377 s/update
+00:40:27 TLf s1 update  5500/6000  practice 0.2424 bits  told-questions 14.83%  0.376 s/update
+00:43:32 TLf s1 update  6000/6000  practice 0.2473 bits  told-questions 13.66%  0.375 s/update
+/workspace/hybrid-circuit-ai/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_lang2.py:397: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  res["beta"] = round(float(arm.net.beta), 3)
+[TLf_s1] fresh 12.39% long 12.77% bits 0.246; carried on: fresh 12.39% long 12.77% bits 0.2455

@@ -1,0 +1,14 @@
+circuit_lang3 CH s3: 1,001,299 trained numbers, size 161; 6,000 updates of 16 readers x 1024 characters, lr 0.125
+06:57:10 CH s3 update   500/6000  practice 0.2530 bits  told-questions 17.44%  0.784 s/update
+07:03:41 CH s3 update  1000/6000  practice 0.2182 bits  told-questions 22.67%  0.783 s/update
+07:10:12 CH s3 update  1500/6000  practice 0.1975 bits  told-questions 27.91%  0.783 s/update
+07:16:44 CH s3 update  2000/6000  practice 0.1893 bits  told-questions 34.01%  0.783 s/update
+07:23:15 CH s3 update  2500/6000  practice 0.1807 bits  told-questions 40.12%  0.783 s/update
+07:29:46 CH s3 update  3000/6000  practice 0.1748 bits  told-questions 45.64%  0.783 s/update
+07:36:18 CH s3 update  3500/6000  practice 0.1716 bits  told-questions 47.09%  0.783 s/update
+07:42:49 CH s3 update  4000/6000  practice 0.1670 bits  told-questions 51.74%  0.783 s/update
+07:49:19 CH s3 update  4500/6000  practice 0.1627 bits  told-questions 55.52%  0.782 s/update
+07:55:32 CH s3 update  5000/6000  practice 0.1623 bits  told-questions 58.14%  0.779 s/update
+07:59:52 CH s3 update  5500/6000  practice 0.1608 bits  told-questions 56.98%  0.755 s/update
+08:02:02 CH s3 update  6000/6000  practice 0.1593 bits  told-questions 60.47%  0.714 s/update
+[CH_s3] from rest: told 58.21% long 43.5% bits 0.1599; carried on: told 58.15% long 43.57% bits 0.1603

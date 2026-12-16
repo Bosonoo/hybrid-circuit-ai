@@ -1,0 +1,4 @@
+be394a9 C3: script, pass marks NOTE 1 (front ends reworked), launcher commands (14 Dec, 08:50 UTC)
+b8e6eb89fbd497425a858cb442a2c22746ea8f8183c3fc2dcdf350316f3acb6c  vision_trace_lean.py
+15484040117841e277916bffd48f563aa87e901b475a698d445481cf6561b27c  results/hand_trace_toy/digest.txt
+15484040117841e277916bffd48f563aa87e901b475a698d445481cf6561b27c  /workspace/ch2_digest_made_here.txt

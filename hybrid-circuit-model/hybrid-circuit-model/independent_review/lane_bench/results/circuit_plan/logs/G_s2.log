@@ -1,0 +1,22 @@
+circuit_plan G s2: 92,238 trainable, 11 lanes, 6 answers; 2000 updates of 64 streams x 48 beats, lr 0.001
+16:27:10 G s2 update   100/2000  loss 1.2545 (53.51% right)  0.056 s/update
+16:27:15 G s2 update   200/2000  loss 0.5517 (80.49% right)  0.054 s/update
+16:27:21 G s2 update   300/2000  loss 0.2934 (92.44% right)  0.053 s/update
+16:27:26 G s2 update   400/2000  loss 0.1736 (95.73% right)  0.053 s/update
+16:27:31 G s2 update   500/2000  loss 0.1078 (97.53% right)  0.053 s/update
+16:27:36 G s2 update   600/2000  loss 0.0657 (98.96% right)  0.052 s/update
+16:27:41 G s2 update   700/2000  loss 0.0395 (99.69% right)  0.052 s/update
+16:27:47 G s2 update   800/2000  loss 0.0247 (99.97% right)  0.052 s/update
+16:27:52 G s2 update   900/2000  loss 0.0168 (100.00% right)  0.052 s/update
+16:27:57 G s2 update  1000/2000  loss 0.0123 (100.00% right)  0.052 s/update
+16:28:02 G s2 update  1100/2000  loss 0.0098 (100.00% right)  0.052 s/update
+16:28:07 G s2 update  1200/2000  loss 0.0080 (100.00% right)  0.052 s/update
+16:28:12 G s2 update  1300/2000  loss 0.0068 (100.00% right)  0.052 s/update
+16:28:18 G s2 update  1400/2000  loss 0.0060 (100.00% right)  0.052 s/update
+16:28:23 G s2 update  1500/2000  loss 0.0055 (100.00% right)  0.052 s/update
+16:28:28 G s2 update  1600/2000  loss 0.0050 (100.00% right)  0.052 s/update
+16:28:33 G s2 update  1700/2000  loss 0.0047 (100.00% right)  0.052 s/update
+16:28:38 G s2 update  1800/2000  loss 0.0045 (100.00% right)  0.052 s/update
+16:28:43 G s2 update  1900/2000  loss 0.0042 (100.00% right)  0.052 s/update
+16:28:48 G s2 update  2000/2000  loss 0.0041 (100.00% right)  0.052 s/update
+[G s2] normal {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0, 'all': 100.0, 'shapes': 4279, 'whole_shapes_pct': 100.0} slow {'1-32': 100.0, '33-64': 99.67, '65-128': 99.59, '129-256': 99.43, 'all': 99.57, 'shapes': 1954, 'whole_shapes_pct': 97.7}

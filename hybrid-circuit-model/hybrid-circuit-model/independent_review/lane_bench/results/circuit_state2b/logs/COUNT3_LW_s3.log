@@ -1,0 +1,22 @@
+circuit_state2 COUNT3 LW s3: 86,731 trainable, 3 lanes, 3 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+15:59:57 COUNT3 LW s3 update   100/2000  loss 1.0996 (34.14% right)  0.794 s/update
+16:01:15 COUNT3 LW s3 update   200/2000  loss 1.0722 (36.15% right)  0.790 s/update
+16:02:33 COUNT3 LW s3 update   300/2000  loss 0.9655 (41.98% right)  0.787 s/update
+16:03:52 COUNT3 LW s3 update   400/2000  loss 0.8698 (48.53% right)  0.786 s/update
+16:05:10 COUNT3 LW s3 update   500/2000  loss 0.7990 (52.78% right)  0.785 s/update
+16:06:27 COUNT3 LW s3 update   600/2000  loss 0.4926 (73.90% right)  0.783 s/update
+16:07:40 COUNT3 LW s3 update   700/2000  loss 0.0033 (99.99% right)  0.776 s/update
+16:08:42 COUNT3 LW s3 update   800/2000  loss 0.0094 (99.88% right)  0.756 s/update
+16:09:42 COUNT3 LW s3 update   900/2000  loss 0.0012 (100.00% right)  0.739 s/update
+16:10:40 COUNT3 LW s3 update  1000/2000  loss 0.0007 (100.00% right)  0.723 s/update
+16:11:48 COUNT3 LW s3 update  1100/2000  loss 0.0005 (100.00% right)  0.719 s/update
+16:12:53 COUNT3 LW s3 update  1200/2000  loss 0.0004 (100.00% right)  0.713 s/update
+16:14:08 COUNT3 LW s3 update  1300/2000  loss 0.0003 (100.00% right)  0.716 s/update
+16:15:31 COUNT3 LW s3 update  1400/2000  loss 0.0003 (100.00% right)  0.724 s/update
+16:16:44 COUNT3 LW s3 update  1500/2000  loss 0.0003 (100.00% right)  0.724 s/update
+16:17:47 COUNT3 LW s3 update  1600/2000  loss 0.0002 (100.00% right)  0.719 s/update
+16:18:48 COUNT3 LW s3 update  1700/2000  loss 0.0002 (100.00% right)  0.712 s/update
+16:19:50 COUNT3 LW s3 update  1800/2000  loss 0.0002 (100.00% right)  0.707 s/update
+16:20:52 COUNT3 LW s3 update  1900/2000  loss 0.0002 (100.00% right)  0.702 s/update
+16:21:53 COUNT3 LW s3 update  2000/2000  loss 0.0002 (100.00% right)  0.698 s/update
+[COUNT3 LW s3] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} loop cut {'1-32': 35.92, '33-64': 33.56, '65-128': 32.57, '129-256': 33.16}

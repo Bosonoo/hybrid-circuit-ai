@@ -1,0 +1,143 @@
+{
+ "task": "SHELL",
+ "arm": "F1",
+ "seed": 1,
+ "updates": 2000,
+ "trainable": 87295,
+ "widths": [
+  32,
+  130
+ ],
+ "start": {
+  "radius": 0.8887,
+  "mean_stretch": 0.4861,
+  "spread_V": 0.00488
+ },
+ "end": {
+  "radius": 0.0139,
+  "mean_stretch": 0.0003,
+  "spread_V": 0.01035
+ },
+ "bands": {
+  "1-32": 47.03,
+  "33-64": 34.2,
+  "65-128": 34.16,
+  "129-256": 33.63
+ },
+ "bands_cut": {
+  "1-32": 37.41,
+  "33-64": 32.52,
+  "65-128": 31.99,
+  "129-256": 33.61
+ },
+ "long": {
+  "streams": 200,
+  "beats": 2048,
+  "late_pct": 33.4,
+  "all_pct": 33.677,
+  "perfect_streams": 0
+ },
+ "log": [
+  {
+   "update": 100,
+   "loss": 1.0562,
+   "right_pct": 37.59
+  },
+  {
+   "update": 200,
+   "loss": 0.9959,
+   "right_pct": 41.11
+  },
+  {
+   "update": 300,
+   "loss": 0.9629,
+   "right_pct": 42.6
+  },
+  {
+   "update": 400,
+   "loss": 0.9714,
+   "right_pct": 42.7
+  },
+  {
+   "update": 500,
+   "loss": 0.9516,
+   "right_pct": 43.46
+  },
+  {
+   "update": 600,
+   "loss": 0.9465,
+   "right_pct": 43.84
+  },
+  {
+   "update": 700,
+   "loss": 0.9441,
+   "right_pct": 43.58
+  },
+  {
+   "update": 800,
+   "loss": 0.9419,
+   "right_pct": 44.17
+  },
+  {
+   "update": 900,
+   "loss": 0.9359,
+   "right_pct": 44.4
+  },
+  {
+   "update": 1000,
+   "loss": 0.9348,
+   "right_pct": 44.9
+  },
+  {
+   "update": 1100,
+   "loss": 0.9389,
+   "right_pct": 44.5
+  },
+  {
+   "update": 1200,
+   "loss": 0.9314,
+   "right_pct": 45.3
+  },
+  {
+   "update": 1300,
+   "loss": 0.92,
+   "right_pct": 46.1
+  },
+  {
+   "update": 1400,
+   "loss": 0.9111,
+   "right_pct": 46.15
+  },
+  {
+   "update": 1500,
+   "loss": 0.9043,
+   "right_pct": 46.01
+  },
+  {
+   "update": 1600,
+   "loss": 0.8997,
+   "right_pct": 46.34
+  },
+  {
+   "update": 1700,
+   "loss": 0.8983,
+   "right_pct": 46.41
+  },
+  {
+   "update": 1800,
+   "loss": 0.8932,
+   "right_pct": 46.48
+  },
+  {
+   "update": 1900,
+   "loss": 0.8955,
+   "right_pct": 46.56
+  },
+  {
+   "update": 2000,
+   "loss": 0.8943,
+   "right_pct": 46.43
+  }
+ ],
+ "seconds": 718.0
+}

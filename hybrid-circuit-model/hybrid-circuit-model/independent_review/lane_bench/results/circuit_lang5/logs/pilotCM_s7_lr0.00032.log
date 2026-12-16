@@ -1,0 +1,4 @@
+circuit_lang3 CM s7: 995,651 trained numbers, size 151; 600 updates of 64 readers x 256 characters, lr 0.00032
+13:47:12 CM s7 update   500/600  practice 0.2578 bits  told-questions 15.7%  0.198 s/update
+13:47:32 CM s7 update   600/600  practice 0.2525 bits  told-questions 13.08%  0.199 s/update
+[pilotCM_s7_lr0.00032] practice bits, updates 501-600: 0.2525

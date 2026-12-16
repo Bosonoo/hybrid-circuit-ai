@@ -1,0 +1,9 @@
+  [ok] 1. every character of the text is in the character set, the text is the same when made twice, and the first 60 symbols are talk_world's own: 65 symbols, 400,000 characters
+  [ok] 2. an independent reading of the questions alone gives every reply in the text, drawings included: 7,550 turns
+  [ok] 3. each recorded reply starts after 'A: ' and ends with its newline
+  [ok] 4. a drawing is pen steps and nothing else, no other reply holds a pen step, and drawings come both from what was told and from being asked outright: 212 drawn from what was told (gap up to 17 turns, 94 after a change), 334 asked outright, of 7,560 turns
+  [ok] 5. the 64 pictures are 64 different runs of steps, the two ways of working them out agree, and a square ends where it began: 3 to 24 steps
+  [ok] 6. practice readers never meet a held-back picture, in words or as a drawing, test readers do, and every word of a held-back picture is practised in other pictures: 167 namings in the test text, 83 test replies turn on a held-back picture
+  [ok] 7. the rest of the text is still talk_world's: every thread is asked about, about a third of the turns are questions, and a turn is a little longer than talk_world's: questions by thread {'fact': 22.9, 'cups': 16.3, 'place': 19.6, 'count': 15.1, 'light': 13.9, 'picture': 12.2}; characters a turn 52.9 (talk_world 48.5)
+  [ok] 8. long sessions and several readers work as in talk_world
+SELFTEST PASSED

@@ -1,0 +1,147 @@
+{
+ "task": "COUNT3",
+ "arm": "H3",
+ "seed": 2,
+ "updates": 2000,
+ "trained": 106129,
+ "widths": [
+  32,
+  129
+ ],
+ "gain": 121.153,
+ "log": [
+  {
+   "update": 100,
+   "loss": 0.6573,
+   "right_pct": 73.29
+  },
+  {
+   "update": 200,
+   "loss": 0.0309,
+   "right_pct": 100.0
+  },
+  {
+   "update": 300,
+   "loss": 0.0133,
+   "right_pct": 100.0
+  },
+  {
+   "update": 400,
+   "loss": 0.0078,
+   "right_pct": 100.0
+  },
+  {
+   "update": 500,
+   "loss": 0.0055,
+   "right_pct": 100.0
+  },
+  {
+   "update": 600,
+   "loss": 0.0042,
+   "right_pct": 100.0
+  },
+  {
+   "update": 700,
+   "loss": 0.0035,
+   "right_pct": 100.0
+  },
+  {
+   "update": 800,
+   "loss": 0.0029,
+   "right_pct": 100.0
+  },
+  {
+   "update": 900,
+   "loss": 0.0025,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1000,
+   "loss": 0.0022,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1100,
+   "loss": 0.002,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1200,
+   "loss": 0.0018,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1300,
+   "loss": 0.0017,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1400,
+   "loss": 0.0016,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1500,
+   "loss": 0.0015,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1600,
+   "loss": 0.0014,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1700,
+   "loss": 0.0014,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1800,
+   "loss": 0.0013,
+   "right_pct": 100.0
+  },
+  {
+   "update": 1900,
+   "loss": 0.0013,
+   "right_pct": 100.0
+  },
+  {
+   "update": 2000,
+   "loss": 0.0013,
+   "right_pct": 100.0
+  }
+ ],
+ "seconds": 1087.6,
+ "bands": {
+  "1-32": 100.0,
+  "33-64": 100.0,
+  "65-128": 100.0,
+  "129-256": 100.0
+ },
+ "bands_cut": {
+  "1-32": 35.7,
+  "33-64": 34.17,
+  "65-128": 33.45,
+  "129-256": 33.49
+ },
+ "switch_start": {
+  "all": 0.8408,
+  "action": 0.8435,
+  "empty": 0.8379,
+  "action_change": 0.8435,
+  "action_same": null,
+  "action_beats": 6416,
+  "empty_beats": 6384,
+  "change_beats": 6416
+ },
+ "switch_end": {
+  "all": 0.7725,
+  "action": 0.8079,
+  "empty": 0.737,
+  "action_change": 0.8079,
+  "action_same": null,
+  "action_beats": 6416,
+  "empty_beats": 6384,
+  "change_beats": 6416
+ }
+}

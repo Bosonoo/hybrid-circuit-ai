@@ -1,0 +1,22 @@
+circuit_state TOGGLE LF s3: 85,302 trainable, 3 lanes, 2 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+14:34:34 TOGGLE LF s3 update   100/2000  loss 0.6930 (51.18% right)  0.645 s/update
+14:35:38 TOGGLE LF s3 update   200/2000  loss 0.6925 (51.39% right)  0.645 s/update
+14:36:43 TOGGLE LF s3 update   300/2000  loss 0.6585 (53.82% right)  0.646 s/update
+14:37:46 TOGGLE LF s3 update   400/2000  loss 0.4576 (70.81% right)  0.642 s/update
+14:38:51 TOGGLE LF s3 update   500/2000  loss 0.0029 (100.00% right)  0.643 s/update
+14:39:55 TOGGLE LF s3 update   600/2000  loss 0.0008 (100.00% right)  0.644 s/update
+14:40:59 TOGGLE LF s3 update   700/2000  loss 0.0004 (100.00% right)  0.643 s/update
+14:42:02 TOGGLE LF s3 update   800/2000  loss 0.0003 (100.00% right)  0.641 s/update
+14:43:03 TOGGLE LF s3 update   900/2000  loss 0.0002 (100.00% right)  0.637 s/update
+14:44:05 TOGGLE LF s3 update  1000/2000  loss 0.0002 (100.00% right)  0.635 s/update
+14:45:06 TOGGLE LF s3 update  1100/2000  loss 0.0001 (100.00% right)  0.634 s/update
+14:46:08 TOGGLE LF s3 update  1200/2000  loss 0.0001 (100.00% right)  0.633 s/update
+14:47:10 TOGGLE LF s3 update  1300/2000  loss 0.0001 (100.00% right)  0.631 s/update
+14:48:12 TOGGLE LF s3 update  1400/2000  loss 0.0001 (100.00% right)  0.631 s/update
+14:49:16 TOGGLE LF s3 update  1500/2000  loss 0.0001 (100.00% right)  0.632 s/update
+14:50:20 TOGGLE LF s3 update  1600/2000  loss 0.0001 (100.00% right)  0.632 s/update
+14:51:23 TOGGLE LF s3 update  1700/2000  loss 0.0001 (100.00% right)  0.632 s/update
+14:52:31 TOGGLE LF s3 update  1800/2000  loss 0.0001 (100.00% right)  0.634 s/update
+14:53:33 TOGGLE LF s3 update  1900/2000  loss 0.0001 (100.00% right)  0.633 s/update
+14:54:33 TOGGLE LF s3 update  2000/2000  loss 0.0001 (100.00% right)  0.632 s/update
+[TOGGLE LF s3] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} loop cut {'1-32': 52.58, '33-64': 49.45, '65-128': 49.52, '129-256': 50.54}

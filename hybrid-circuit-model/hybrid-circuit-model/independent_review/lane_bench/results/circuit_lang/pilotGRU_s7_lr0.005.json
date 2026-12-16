@@ -1,0 +1,40 @@
+{
+ "arm": "GRU",
+ "seed": 7,
+ "lr": 0.005,
+ "updates": 600,
+ "numbers": 999418,
+ "size": 537,
+ "log": [
+  {
+   "update": 100,
+   "bits": 1.9723
+  },
+  {
+   "update": 200,
+   "bits": 0.3266
+  },
+  {
+   "update": 300,
+   "bits": 0.2689
+  },
+  {
+   "update": 400,
+   "bits": 0.2538
+  },
+  {
+   "update": 500,
+   "bits": 0.2474,
+   "told": 16.86,
+   "test_bits": 0.2415
+  },
+  {
+   "update": 600,
+   "bits": 0.2378,
+   "told": 14.53,
+   "test_bits": 0.2314
+  }
+ ],
+ "seconds": 30.6,
+ "device": "NVIDIA GeForce RTX 5060 Ti"
+}

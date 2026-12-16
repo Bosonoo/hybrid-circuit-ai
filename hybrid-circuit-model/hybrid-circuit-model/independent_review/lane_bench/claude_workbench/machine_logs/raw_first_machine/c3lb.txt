@@ -1,0 +1,15 @@
+== LB s1
+14:37:51 LB s1 update  1500/1500  move 0.2677 (87.71% right)  pen 0.0420 (99.05% right)  velocity 0.2098  12.84 s/update
+trained in 19262 s
+14:40:15 [pix LB s1] {"strokes": 469, "coverage_median": 0.9451, "accuracy_median_px": 0.9985, "stray_median": 0.017, "started_pct": 95.1, "finished_pct": 9.59, "start_and_finish_pct": 9.59, "ms_median": 1460.0, "jerk_median": 4259008006.8089, "quiet_pen_pct": 98.51, "quiet_move_pct": 68.76, "stretches": 669} marks {"D0": true, "D1": true, "D2": true, "D3": false, "every_shape": false}
+=== 2026-12-14 14:40:16 UTC rc=0
+== LB s2
+14:39:04 LB s2 update  1500/1500  move 0.2376 (88.75% right)  pen 0.0453 (98.87% right)  velocity 0.2194  12.89 s/update
+trained in 19336 s
+14:41:36 [pix LB s2] {"strokes": 438, "coverage_median": 0.9467, "accuracy_median_px": 0.9594, "stray_median": 0.0078, "started_pct": 93.15, "finished_pct": 2.51, "start_and_finish_pct": 2.51, "ms_median": 1780.0, "jerk_median": 8491182837.4443, "quiet_pen_pct": 100.0, "quiet_move_pct": 78.37, "stretches": 638} marks {"D0": true, "D1": true, "D2": true, "D3": false, "every_shape": false}
+=== 2026-12-14 14:41:37 UTC rc=0
+== LB s3
+14:37:56 LB s3 update  1500/1500  move 0.2402 (88.63% right)  pen 0.0491 (98.86% right)  velocity 0.1983  12.84 s/update
+trained in 19267 s
+14:40:28 [pix LB s3] {"strokes": 451, "coverage_median": 0.9347, "accuracy_median_px": 1.0772, "stray_median": 0.0176, "started_pct": 93.35, "finished_pct": 4.88, "start_and_finish_pct": 4.88, "ms_median": 1980.0, "jerk_median": 8478037609.4593, "quiet_pen_pct": 99.69, "quiet_move_pct": 78.49, "stretches": 651} marks {"D0": true, "D1": false, "D2": true, "D3": false, "every_shape": false}
+=== 2026-12-14 14:40:29 UTC rc=0

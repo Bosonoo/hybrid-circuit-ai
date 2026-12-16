@@ -1,0 +1,32 @@
+{
+ "CFB_s1": {
+  "key_share": 0.0944,
+  "strength_change": 0.1474,
+  "out_weight": 0.0293
+ },
+ "CFB_s2": {
+  "key_share": 0.0877,
+  "strength_change": 0.1581,
+  "out_weight": 0.0288
+ },
+ "CFB_s3": {
+  "key_share": 0.0843,
+  "strength_change": 0.1364,
+  "out_weight": 0.0285
+ },
+ "CFL_s1": {
+  "key_share": 0.0877,
+  "strength_change": 0.1262,
+  "out_weight": 0.0286
+ },
+ "CFL_s2": {
+  "key_share": 0.0919,
+  "strength_change": 0.1586,
+  "out_weight": 0.0287
+ },
+ "CFL_s3": {
+  "key_share": 0.0883,
+  "strength_change": 0.1784,
+  "out_weight": 0.0283
+ }
+}

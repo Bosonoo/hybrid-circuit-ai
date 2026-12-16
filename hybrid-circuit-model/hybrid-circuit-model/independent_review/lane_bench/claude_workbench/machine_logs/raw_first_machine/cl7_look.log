@@ -1,0 +1,8 @@
+  CFB s1: {'key_share': 0.0944, 'strength_change': 0.1474, 'out_weight': 0.0293}
+  CFB s2: {'key_share': 0.0877, 'strength_change': 0.1581, 'out_weight': 0.0288}
+  CFB s3: {'key_share': 0.0843, 'strength_change': 0.1364, 'out_weight': 0.0285}
+  CFL s1: {'key_share': 0.0877, 'strength_change': 0.1262, 'out_weight': 0.0286}
+  CFL s2: {'key_share': 0.0919, 'strength_change': 0.1586, 'out_weight': 0.0287}
+  CFL s3: {'key_share': 0.0883, 'strength_change': 0.1784, 'out_weight': 0.0283}
+  CFB: the loop cells' share of the key lines' drive is [0.0944, 0.0877, 0.0843]; under 0.1 on every seed ("stayed small", NOTE 1): YES
+  CFL: the loop cells' share of the key lines' drive is [0.0877, 0.0919, 0.0883]; under 0.1 on every seed ("stayed small", NOTE 1): YES

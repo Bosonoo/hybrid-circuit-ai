@@ -1,0 +1,383 @@
+{
+ "arm": "TH",
+ "seed": 1,
+ "lr": 0.125,
+ "updates": 6000,
+ "numbers": 998749,
+ "size": 368,
+ "log": [
+  {
+   "update": 100,
+   "bits": 3.0581
+  },
+  {
+   "update": 200,
+   "bits": 1.8073
+  },
+  {
+   "update": 300,
+   "bits": 1.4877
+  },
+  {
+   "update": 400,
+   "bits": 1.3189
+  },
+  {
+   "update": 500,
+   "bits": 1.1706,
+   "told": 0.0,
+   "test_bits": 2.0521
+  },
+  {
+   "update": 600,
+   "bits": 1.1204
+  },
+  {
+   "update": 700,
+   "bits": 1.002
+  },
+  {
+   "update": 800,
+   "bits": 0.9085
+  },
+  {
+   "update": 900,
+   "bits": 0.8601
+  },
+  {
+   "update": 1000,
+   "bits": 0.9009,
+   "told": 0.0,
+   "test_bits": 2.5606
+  },
+  {
+   "update": 1100,
+   "bits": 0.9815
+  },
+  {
+   "update": 1200,
+   "bits": 0.8823
+  },
+  {
+   "update": 1300,
+   "bits": 0.7844
+  },
+  {
+   "update": 1400,
+   "bits": 0.7349
+  },
+  {
+   "update": 1500,
+   "bits": 0.8203,
+   "told": 0.0,
+   "test_bits": 2.8401
+  },
+  {
+   "update": 1600,
+   "bits": 0.7531
+  },
+  {
+   "update": 1700,
+   "bits": 0.7833
+  },
+  {
+   "update": 1800,
+   "bits": 0.7149
+  },
+  {
+   "update": 1900,
+   "bits": 0.708
+  },
+  {
+   "update": 2000,
+   "bits": 0.6491,
+   "told": 0.0,
+   "test_bits": 3.3444
+  },
+  {
+   "update": 2100,
+   "bits": 0.7087
+  },
+  {
+   "update": 2200,
+   "bits": 0.7263
+  },
+  {
+   "update": 2300,
+   "bits": 0.7217
+  },
+  {
+   "update": 2400,
+   "bits": 0.654
+  },
+  {
+   "update": 2500,
+   "bits": 0.6345,
+   "told": 0.0,
+   "test_bits": 3.6837
+  },
+  {
+   "update": 2600,
+   "bits": 0.6115
+  },
+  {
+   "update": 2700,
+   "bits": 0.609
+  },
+  {
+   "update": 2800,
+   "bits": 0.5577
+  },
+  {
+   "update": 2900,
+   "bits": 0.5479
+  },
+  {
+   "update": 3000,
+   "bits": 0.5664,
+   "told": 0.0,
+   "test_bits": 4.0179
+  },
+  {
+   "update": 3100,
+   "bits": 0.5542
+  },
+  {
+   "update": 3200,
+   "bits": 0.5393
+  },
+  {
+   "update": 3300,
+   "bits": 0.5527
+  },
+  {
+   "update": 3400,
+   "bits": 0.5106
+  },
+  {
+   "update": 3500,
+   "bits": 0.5117,
+   "told": 0.0,
+   "test_bits": 4.4438
+  },
+  {
+   "update": 3600,
+   "bits": 0.5291
+  },
+  {
+   "update": 3700,
+   "bits": 0.5114
+  },
+  {
+   "update": 3800,
+   "bits": 0.4918
+  },
+  {
+   "update": 3900,
+   "bits": 0.4855
+  },
+  {
+   "update": 4000,
+   "bits": 0.4675,
+   "told": 0.0,
+   "test_bits": 5.2012
+  },
+  {
+   "update": 4100,
+   "bits": 0.4657
+  },
+  {
+   "update": 4200,
+   "bits": 0.464
+  },
+  {
+   "update": 4300,
+   "bits": 0.5169
+  },
+  {
+   "update": 4400,
+   "bits": 0.482
+  },
+  {
+   "update": 4500,
+   "bits": 0.4797,
+   "told": 0.0,
+   "test_bits": 5.5323
+  },
+  {
+   "update": 4600,
+   "bits": 0.4502
+  },
+  {
+   "update": 4700,
+   "bits": 0.4584
+  },
+  {
+   "update": 4800,
+   "bits": 0.4656
+  },
+  {
+   "update": 4900,
+   "bits": 0.4573
+  },
+  {
+   "update": 5000,
+   "bits": 0.4356,
+   "told": 0.0,
+   "test_bits": 5.8775
+  },
+  {
+   "update": 5100,
+   "bits": 0.4346
+  },
+  {
+   "update": 5200,
+   "bits": 0.4338
+  },
+  {
+   "update": 5300,
+   "bits": 0.4353
+  },
+  {
+   "update": 5400,
+   "bits": 0.4297
+  },
+  {
+   "update": 5500,
+   "bits": 0.4416,
+   "told": 0.0,
+   "test_bits": 6.1317
+  },
+  {
+   "update": 5600,
+   "bits": 0.427
+  },
+  {
+   "update": 5700,
+   "bits": 0.4191
+  },
+  {
+   "update": 5800,
+   "bits": 0.4224
+  },
+  {
+   "update": 5900,
+   "bits": 0.4166
+  },
+  {
+   "update": 6000,
+   "bits": 0.419,
+   "told": 0.0,
+   "test_bits": 6.1886
+  }
+ ],
+ "seconds": 2603.9,
+ "device": "NVIDIA GeForce RTX 5060 Ti",
+ "fresh": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 0.0,
+  "n_untold": 3252,
+  "tell": 0.0,
+  "change": 0.0,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 6.2136
+ },
+ "long": {
+  "told": 0.0,
+  "n_told": 13340,
+  "untold": 0.0,
+  "n_untold": 1880,
+  "tell": 0.0,
+  "change": 0.0,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 6.2232
+ },
+ "fresh_cut": {
+  "told": 0.0,
+  "n_told": 11602,
+  "untold": 0.0,
+  "n_untold": 3252,
+  "tell": 0.0,
+  "change": 0.0,
+  "fill": 0.0,
+  "thread": {
+   "fact": 0.0,
+   "cups": 0.0,
+   "place": 0.0,
+   "count": 0.0,
+   "light": 0.0
+  },
+  "changes": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4+": 0.0
+  },
+  "gap": {
+   "1-2": 0.0,
+   "3-5": 0.0,
+   "6-10": 0.0,
+   "11+": 0.0
+  },
+  "bits": 11.0103
+ },
+ "sample": [
+  "Okc ks kfcokkn the kcoks the kikz kknokke kknookke mive sks tupp lice ghes kokks",
+  "Ok coknoks ks the kikz te che kices gogo ghes give skx kes coknes six che kic th",
+  "Ok cke is cooko wkes sk kfcou kin the kcok kkn sks ks the kikz te che kices goig",
+  "Okc sis coop kices give skx kes coicp kiz't kcoks tu chek kknok.",
+  " ffvoup skn the kkno gigp ghcche kices goigp ghcche kices goigp ghcche kices goi",
+  "Oks kfop kcokn the kcok kkn sks ks the kikz te che kice che kikz kcok kknok.",
+  "Ok cke is cooko wk coknne.",
+  " ffvoup skn the kkno gigp hiccks ks th tu coknne sks ks tk cke coup skn the kcok",
+  " ffvoup skn the kcok kkn sks ks tk cke coup skn the kcok kkn sks kfooufffip cokn",
+  "Ok cke is cooko wk ckokk kfve sk cooko wkek kknok.",
+  "I kcok kkn sks kfooufkoke ig coinge.",
+  "Oks kfop kcokn the kcok kkn sks ks the kikz kcok kknoke is chek kknok.",
+  " fffvoup skn the kcok kkn sks ks the kices goig ches gige chek kcok kcok kcok kn",
+  " ffvoup skn the kcok kkn sks ks the kikz kcok kknokek Ok coknoke ig che kikz kco",
+  "Anckk kfcou pp ghe che kices goigp giccks kkno ghe kikz te che kiz't kknokkn the"
+ ]
+}

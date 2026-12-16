@@ -1,0 +1,42 @@
+{
+ "arm": "CH",
+ "seed": 7,
+ "lr": 0.125,
+ "updates": 600,
+ "numbers": 1001299,
+ "size": 161,
+ "log": [
+  {
+   "update": 100,
+   "bits": 1.8457
+  },
+  {
+   "update": 200,
+   "bits": 0.3726
+  },
+  {
+   "update": 300,
+   "bits": 0.2891
+  },
+  {
+   "update": 400,
+   "bits": 0.2625
+  },
+  {
+   "update": 500,
+   "bits": 0.25,
+   "told": 14.53,
+   "test_bits": 0.2393
+  },
+  {
+   "update": 600,
+   "bits": 0.2343,
+   "told": 14.53,
+   "test_bits": 0.2294
+  }
+ ],
+ "readers": 16,
+ "stretch": 1024,
+ "seconds": 600.7,
+ "device": "NVIDIA GeForce RTX 5060 Ti"
+}

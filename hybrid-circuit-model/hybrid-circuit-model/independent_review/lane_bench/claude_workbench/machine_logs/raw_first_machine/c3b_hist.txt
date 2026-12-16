@@ -1,0 +1,8 @@
+Where the progress of the strokes that did not end properly stood at the last tick, as tenths of the path (first tenth ... last tenth, counts): those that set off along the beginning | along the end
+  arc       1  0  0  0  0  0  0  0  0  0  |   0  0  0  0  0  0  0  0  0  0
+  ring      0  0  1  0  1  0  0  0  0  2  |   0  0  0  0  0  0  0  0  0  0
+  corner    0  0  0  0  0  0  0  0  0  1  |   0  0  0  0  0  0  0  0  0  0
+  square    0  1  0  1  2  0  1  0  0  4  |   0  0  0  0  6  1  0  0  0  0
+  triangle  0  1  1  2 15  0  0  1  3 14  |   1  1  5  0 26  1  0  2  2  0
+  zigzag    0  0  0  0  0  0  0  0  2  1  |   0  0  0  0  0  0  0  0  0  0
+What the lanes showed on the tick the pen was lifted in mid-stroke (92 lifts): no path lane 0.0%, finished 100.0%, other 0.0%

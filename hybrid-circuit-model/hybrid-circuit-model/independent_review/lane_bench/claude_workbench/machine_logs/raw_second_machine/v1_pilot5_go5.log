@@ -1,0 +1,4 @@
+nohup: ignoring input
+2026-12-15 20:02:51 UTC pilot 5: arm CFB, new numbers at 0.002, a million numbers, 6000 updates of 64 x 256, picture world 5, three side by side
+21:01:52 all ended; 0 with a non-zero return code
+2026-12-15 21:01:52 UTC pilot 5, picture world 5, arm cfb: ended

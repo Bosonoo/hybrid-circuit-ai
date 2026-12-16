@@ -1,0 +1,31 @@
+{
+ "seed": 1,
+ "updates": 1500,
+ "streams": 16,
+ "ticks": 128,
+ "lr": 0.001,
+ "p_ctrl": 0.7,
+ "p_ramp": 1000,
+ "seconds": 3474.8,
+ "quality": {
+  "guide_ticks": 1851,
+  "guide_yes_pct": 100.0,
+  "guide_no_pct": 96.26,
+  "way_ticks": 863,
+  "way_cos_median": 0.988,
+  "way_cos_p10": 0.818,
+  "left_err_median_px": 0.001,
+  "left_err_p95_px": 1.25,
+  "unfinished_said_pct": 98.21,
+  "finished_said_pct": 84.52,
+  "unfinished_far_said_pct": 100.0,
+  "stage_yes_pct": 96.92,
+  "stage_no_pct": 100.0,
+  "press_ticks": 313,
+  "press_yes_pct": 100.0,
+  "press_no_pct": 99.1,
+  "press_err_median_px": 0.423,
+  "press_err_p95_px": 0.779
+ },
+ "W1": false
+}

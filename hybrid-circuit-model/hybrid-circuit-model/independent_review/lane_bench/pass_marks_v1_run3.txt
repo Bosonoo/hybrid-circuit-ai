@@ -272,3 +272,24 @@ this machine is USD 20, reached at about 21:00 UTC at USD 0.501 an hour. If he h
 destroy) at about 19:00 UTC, as I told him; its disk keeps the networks.
 COST. The run itself: 10.32 hours of the machine, USD 5.17. After it and before this note: the look (40 seconds) and
 the timing runs of pass_marks_v1_scale_timing.txt (under three minutes).
+
+NOTE 5 (12:32 am Sydney time on 17 December, 13:32 UTC on 16 December): THE NETWORKS AND THE RESULT FILES ARE OFF THE
+MACHINE, AND IT IS STOPPED
+THE OWNER'S WORD. At 13:19 UTC on 16 December he answered yes to my question of 09:12 UTC: download v1.1's networks
+and the two archives of raw result files through his browser into his Downloads folder, then stop both rented
+machines, which closes his open chats on them.
+THE NETWORKS ARE OFF THE MACHINE. Before anything was moved I read the archive's sha256 again on the machine (13:21:02
+UTC): unchanged. v1_run3_nets.tar went to his Downloads folder at 13:21 UTC, outside the repository. Its sha256 there
+is be0c9bca202a243dc32ed1fe5fcd3eb69bb61f794959d88cd49dc54baf59e91d at 99,952,640 bytes, NOTE 4's. A copy brought to
+my workspace has the same sha256, and each of the six files in it has NOTE 4's. No network file is in the repository.
+THE RESULT FILES ARE HERE NOW. results/circuit_v1/run3/ has CFB_s1.json, CFB_s2.json, CFB_s3.json and
+heldback_look.json with NOTE 4's sha256, each run's practice log (logs/) and world.txt. They came in
+hca_raw_second_machine.tar.gz (sha256 a6eb413bc15f88a36700e6c569c382b2d8d453605df75c3a5c64ec43d9e0f694 on his computer
+and in my workspace, as on the machine); claude_workbench/raw_files_manifest_16_dec.txt lists every file brought over.
+THE MACHINE IS STOPPED, NOT DESTROYED. Stopped on its provider's page between 13:24 and 13:25 UTC; the page then
+showed it as inactive. His two chat programs on it ended with it, as he had been told. Its bill by the billing page
+just after: USD 16.19, under his limit of USD 20. While it is stopped its disk is billed at USD 0.18 a day, and the
+provider does not promise that a stopped machine can be started again.
+WHAT IS ONLY ON ITS DISK NOW: the places from which runs 1, 2 and 3 could be carried on (run 3's are three files of
+75,308,727 bytes), and the networks of the pilots that ran on it. Nothing reported rests on them. Destroying the
+machine would lose them; that is the owner's to say.

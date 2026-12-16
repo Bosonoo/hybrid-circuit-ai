@@ -1,0 +1,63 @@
+{
+ "seed": 1,
+ "updates": 1500,
+ "frames": 256,
+ "lr": 0.003,
+ "press_px": 2.0,
+ "weights": 5618,
+ "seconds": 735.3,
+ "quality": {
+  "frames": 4000,
+  "line": {
+   "frames": 581,
+   "start_right_pct": 100.0,
+   "way_right_pct": 95.01,
+   "start_cos_median": 0.997,
+   "way_cos_median": 0.978
+  },
+  "arc": {
+   "frames": 590,
+   "start_right_pct": 100.0,
+   "way_right_pct": 92.71,
+   "start_cos_median": 0.997,
+   "way_cos_median": 0.976
+  },
+  "ring": {
+   "frames": 567,
+   "start_right_pct": 99.82,
+   "way_right_pct": 66.49,
+   "start_cos_median": 0.997,
+   "way_cos_median": 0.864
+  },
+  "corner": {
+   "frames": 581,
+   "start_right_pct": 100.0,
+   "way_right_pct": 92.77,
+   "start_cos_median": 0.998,
+   "way_cos_median": 0.974
+  },
+  "square": {
+   "frames": 595,
+   "start_right_pct": 97.65,
+   "way_right_pct": 72.61,
+   "start_cos_median": 0.991,
+   "way_cos_median": 0.703
+  },
+  "triangle": {
+   "frames": 553,
+   "start_right_pct": 99.64,
+   "way_right_pct": 91.14,
+   "start_cos_median": 0.918,
+   "way_cos_median": 0.835
+  },
+  "zigzag": {
+   "frames": 533,
+   "start_right_pct": 99.81,
+   "way_right_pct": 92.31,
+   "start_cos_median": 0.996,
+   "way_cos_median": 0.964
+  }
+ },
+ "F1": true,
+ "F2": true
+}

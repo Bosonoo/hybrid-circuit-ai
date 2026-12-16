@@ -1,0 +1,4 @@
+circuit_lang3 CF s7: 1,002,415 trained numbers, size 154; 600 updates of 64 readers x 256 characters, lr 0.00032
+05:57:38 CF s7 update   500/600  practice 0.2092 bits  told-questions 53.2%  0.297 s/update
+05:58:09 CF s7 update   600/600  practice 0.1989 bits  told-questions 61.05%  0.298 s/update
+[pilotCF_s7_lr0.00032] practice bits, updates 501-600: 0.1989

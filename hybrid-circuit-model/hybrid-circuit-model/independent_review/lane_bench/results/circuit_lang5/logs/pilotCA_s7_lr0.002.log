@@ -1,0 +1,4 @@
+circuit_lang3 CA s7: 999,199 trained numbers, size 155; 600 updates of 64 readers x 256 characters, lr 0.002
+13:26:39 CA s7 update   500/600  practice 0.2600 bits  told-questions 13.66%  0.441 s/update
+13:27:23 CA s7 update   600/600  practice 0.2584 bits  told-questions 14.83%  0.441 s/update
+[pilotCA_s7_lr0.002] practice bits, updates 501-600: 0.2584

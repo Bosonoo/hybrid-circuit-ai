@@ -1,0 +1,353 @@
+{
+ "arm": "GRU",
+ "seed": 1,
+ "lr": 0.005,
+ "updates": 6000,
+ "numbers": 999418,
+ "size": 537,
+ "log": [
+  {
+   "update": 100,
+   "bits": 2.1127
+  },
+  {
+   "update": 200,
+   "bits": 0.3222
+  },
+  {
+   "update": 300,
+   "bits": 0.2627
+  },
+  {
+   "update": 400,
+   "bits": 0.2471
+  },
+  {
+   "update": 500,
+   "bits": 0.2346,
+   "told": 15.41,
+   "test_bits": 0.2274
+  },
+  {
+   "update": 600,
+   "bits": 0.2234
+  },
+  {
+   "update": 700,
+   "bits": 0.211
+  },
+  {
+   "update": 800,
+   "bits": 0.2034
+  },
+  {
+   "update": 900,
+   "bits": 0.1934
+  },
+  {
+   "update": 1000,
+   "bits": 0.1865,
+   "told": 25.58,
+   "test_bits": 0.1874
+  },
+  {
+   "update": 1100,
+   "bits": 0.184
+  },
+  {
+   "update": 1200,
+   "bits": 0.1819
+  },
+  {
+   "update": 1300,
+   "bits": 0.1782
+  },
+  {
+   "update": 1400,
+   "bits": 0.1771
+  },
+  {
+   "update": 1500,
+   "bits": 0.1755,
+   "told": 40.7,
+   "test_bits": 0.1738
+  },
+  {
+   "update": 1600,
+   "bits": 0.1736
+  },
+  {
+   "update": 1700,
+   "bits": 0.1729
+  },
+  {
+   "update": 1800,
+   "bits": 0.1716
+  },
+  {
+   "update": 1900,
+   "bits": 0.1716
+  },
+  {
+   "update": 2000,
+   "bits": 0.1681,
+   "told": 43.6,
+   "test_bits": 0.1684
+  },
+  {
+   "update": 2100,
+   "bits": 0.1685
+  },
+  {
+   "update": 2200,
+   "bits": 0.1683
+  },
+  {
+   "update": 2300,
+   "bits": 0.1669
+  },
+  {
+   "update": 2400,
+   "bits": 0.1658
+  },
+  {
+   "update": 2500,
+   "bits": 0.1669,
+   "told": 45.35,
+   "test_bits": 0.1655
+  },
+  {
+   "update": 2600,
+   "bits": 0.1652
+  },
+  {
+   "update": 2700,
+   "bits": 0.165
+  },
+  {
+   "update": 2800,
+   "bits": 0.164
+  },
+  {
+   "update": 2900,
+   "bits": 0.1644
+  },
+  {
+   "update": 3000,
+   "bits": 0.1626,
+   "told": 55.52,
+   "test_bits": 0.1615
+  },
+  {
+   "update": 3100,
+   "bits": 0.1623
+  },
+  {
+   "update": 3200,
+   "bits": 0.162
+  },
+  {
+   "update": 3300,
+   "bits": 0.1612
+  },
+  {
+   "update": 3400,
+   "bits": 0.1615
+  },
+  {
+   "update": 3500,
+   "bits": 0.1598,
+   "told": 56.4,
+   "test_bits": 0.1594
+  },
+  {
+   "update": 3600,
+   "bits": 0.1596
+  },
+  {
+   "update": 3700,
+   "bits": 0.1594
+  },
+  {
+   "update": 3800,
+   "bits": 0.1588
+  },
+  {
+   "update": 3900,
+   "bits": 0.1596
+  },
+  {
+   "update": 4000,
+   "bits": 0.1579,
+   "told": 60.17,
+   "test_bits": 0.1585
+  },
+  {
+   "update": 4100,
+   "bits": 0.1585
+  },
+  {
+   "update": 4200,
+   "bits": 0.1565
+  },
+  {
+   "update": 4300,
+   "bits": 0.1564
+  },
+  {
+   "update": 4400,
+   "bits": 0.1562
+  },
+  {
+   "update": 4500,
+   "bits": 0.1558,
+   "told": 58.72,
+   "test_bits": 0.1568
+  },
+  {
+   "update": 4600,
+   "bits": 0.1565
+  },
+  {
+   "update": 4700,
+   "bits": 0.1569
+  },
+  {
+   "update": 4800,
+   "bits": 0.1551
+  },
+  {
+   "update": 4900,
+   "bits": 0.1562
+  },
+  {
+   "update": 5000,
+   "bits": 0.1552,
+   "told": 63.66,
+   "test_bits": 0.1551
+  },
+  {
+   "update": 5100,
+   "bits": 0.155
+  },
+  {
+   "update": 5200,
+   "bits": 0.1549
+  },
+  {
+   "update": 5300,
+   "bits": 0.1528
+  },
+  {
+   "update": 5400,
+   "bits": 0.1532
+  },
+  {
+   "update": 5500,
+   "bits": 0.1531,
+   "told": 60.76,
+   "test_bits": 0.1541
+  },
+  {
+   "update": 5600,
+   "bits": 0.1535
+  },
+  {
+   "update": 5700,
+   "bits": 0.1518
+  },
+  {
+   "update": 5800,
+   "bits": 0.1535
+  },
+  {
+   "update": 5900,
+   "bits": 0.153
+  },
+  {
+   "update": 6000,
+   "bits": 0.1535,
+   "told": 63.66,
+   "test_bits": 0.1537
+  }
+ ],
+ "seconds": 172.1,
+ "device": "NVIDIA GeForce RTX 5060 Ti",
+ "fresh": {
+  "told": 66.82,
+  "n_told": 11602,
+  "untold": 93.76,
+  "n_untold": 3252,
+  "tell": 99.95,
+  "change": 99.97,
+  "fill": 100.0,
+  "thread": {
+   "fact": 73.13,
+   "cups": 62.62,
+   "place": 73.15,
+   "count": 49.57,
+   "light": 76.14
+  },
+  "changes": {
+   "0": 71.62,
+   "1": 61.73,
+   "2": 62.93,
+   "3": 65.44,
+   "4+": 63.16
+  },
+  "gap": {
+   "1-2": 77.84,
+   "3-5": 56.93,
+   "6-10": 40.71,
+   "11+": 28.89
+  },
+  "bits": 0.1528
+ },
+ "long": {
+  "told": 48.88,
+  "n_told": 13340,
+  "untold": 78.03,
+  "n_untold": 1880,
+  "tell": 100.0,
+  "change": 99.98,
+  "fill": 100.0,
+  "thread": {
+   "fact": 50.37,
+   "cups": 46.0,
+   "place": 57.72,
+   "count": 28.35,
+   "light": 66.49
+  },
+  "changes": {
+   "0": 56.13,
+   "1": 47.03,
+   "2": 43.68,
+   "3": 44.79,
+   "4+": 48.17
+  },
+  "gap": {
+   "1-2": 64.81,
+   "3-5": 44.43,
+   "6-10": 34.95,
+   "11+": 30.31
+  },
+  "bits": 0.1665
+ },
+ "sample": [
+  "Hello!",
+  "Okay, your dog's name is Rex.",
+  "Okay, you have three apples.",
+  "Okay, the ball is under the left cup.",
+  "Your dog's name is Rex.",
+  "Okay.",
+  "Okay.",
+  "The ball is under the right cup.",
+  "You have two apples.",
+  "Okay, your dog's name is Max.",
+  "You are welcome.",
+  "Okay.",
+  "Your dog's name is Max.",
+  "The ball is under the right cup.",
+  "I don't know."
+ ]
+}

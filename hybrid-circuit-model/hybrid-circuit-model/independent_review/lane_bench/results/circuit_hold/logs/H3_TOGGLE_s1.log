@@ -1,0 +1,22 @@
+circuit_state2 TOGGLE H3 s1: 190,491 trainable, 3 lanes, 2 classes; 2000 updates of 64 streams x 32 beats, lr 0.02
+22:14:42 TOGGLE H3 s1 update   100/2000  loss 0.4301 (79.49% right)  0.525 s/update
+22:15:36 TOGGLE H3 s1 update   200/2000  loss 0.0214 (100.00% right)  0.537 s/update
+22:16:30 TOGGLE H3 s1 update   300/2000  loss 0.0088 (100.00% right)  0.536 s/update
+22:17:23 TOGGLE H3 s1 update   400/2000  loss 0.0058 (100.00% right)  0.534 s/update
+22:18:17 TOGGLE H3 s1 update   500/2000  loss 0.0042 (100.00% right)  0.535 s/update
+22:19:10 TOGGLE H3 s1 update   600/2000  loss 0.0031 (100.00% right)  0.535 s/update
+22:20:02 TOGGLE H3 s1 update   700/2000  loss 0.0026 (100.00% right)  0.533 s/update
+22:20:55 TOGGLE H3 s1 update   800/2000  loss 0.0022 (100.00% right)  0.532 s/update
+22:21:47 TOGGLE H3 s1 update   900/2000  loss 0.0019 (100.00% right)  0.531 s/update
+22:22:40 TOGGLE H3 s1 update  1000/2000  loss 0.0017 (100.00% right)  0.530 s/update
+22:23:35 TOGGLE H3 s1 update  1100/2000  loss 0.0016 (100.00% right)  0.533 s/update
+22:24:30 TOGGLE H3 s1 update  1200/2000  loss 0.0015 (100.00% right)  0.534 s/update
+22:25:25 TOGGLE H3 s1 update  1300/2000  loss 0.0014 (100.00% right)  0.536 s/update
+22:26:20 TOGGLE H3 s1 update  1400/2000  loss 0.0013 (100.00% right)  0.537 s/update
+22:27:17 TOGGLE H3 s1 update  1500/2000  loss 0.0012 (100.00% right)  0.538 s/update
+22:28:10 TOGGLE H3 s1 update  1600/2000  loss 0.0012 (100.00% right)  0.538 s/update
+22:29:03 TOGGLE H3 s1 update  1700/2000  loss 0.0011 (100.00% right)  0.538 s/update
+22:29:56 TOGGLE H3 s1 update  1800/2000  loss 0.0011 (100.00% right)  0.537 s/update
+22:30:52 TOGGLE H3 s1 update  1900/2000  loss 0.0011 (100.00% right)  0.538 s/update
+22:31:59 TOGGLE H3 s1 update  2000/2000  loss 0.0011 (100.00% right)  0.545 s/update
+[H3 TOGGLE s1] bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} loop cut {'1-32': 51.02, '33-64': 50.34, '65-128': 50.53, '129-256': 49.45} switches {'all': 0.7989, 'action': 0.8132, 'empty': 0.7846, 'action_change': 0.8132, 'action_same': None, 'action_beats': 6386, 'empty_beats': 6414, 'change_beats': 6386}

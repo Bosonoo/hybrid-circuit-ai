@@ -1,0 +1,32 @@
+nohup: ignoring input
+23:38:27 6 runs to do, 2 at a time
+23:42:57 ended rc=0 pilotTLqf_s7_lr0.05; 4 waiting, 1 running
+23:42:57 ended rc=0 pilotTLf_s7_lr0.05; 4 waiting, 0 running
+23:46:57 ended rc=0 pilotTLq_s7_lr0.05; 2 waiting, 1 running
+23:46:57 ended rc=0 pilotTLqf_s7_lr0.125; 2 waiting, 0 running
+23:51:02 ended rc=0 pilotTLf_s7_lr0.125; 0 waiting, 1 running
+23:51:02 ended rc=0 pilotTLq_s7_lr0.125; 0 waiting, 0 running
+23:51:02 all ended; 0 with a non-zero return code
+23:51:02 1 runs to do, 2 at a time
+23:54:12 ended rc=0 pilotTLf_s7_lr0.3; 0 waiting, 0 running
+23:54:12 all ended; 0 with a non-zero return code
+23:54:12 3 runs to do, 2 at a time
+23:59:22 ended rc=0 pilotTHf_s7_lr0.05; 1 waiting, 1 running
+23:59:22 ended rc=0 pilotTHf_s7_lr0.125; 1 waiting, 0 running
+00:03:42 ended rc=0 pilotTHf_s7_lr0.3; 0 waiting, 0 running
+00:03:42 all ended; 0 with a non-zero return code
+  TL lr 0.008: 1.8689 bits (600 updates, 182 s)
+  TL lr 0.02: 1.4699 bits (600 updates, 183 s)
+  TL lr 0.05: 0.9709 bits (600 updates, 183 s)
+  TL lr 0.125: 1.2544 bits (600 updates, 155 s)
+  TLf lr 0.05: 0.4816 bits (600 updates, 247 s)
+  TLf lr 0.125: 0.4066 bits (600 updates, 227 s)
+  TLf lr 0.3: 0.7605 bits (600 updates, 178 s)
+  TLq lr 0.05: 1.6281 bits (600 updates, 224 s)
+  TLq lr 0.125: 1.4908 bits (600 updates, 228 s)
+  TLqf lr 0.05: 0.5015 bits (600 updates, 247 s)
+  TLqf lr 0.125: 1.1997 bits (600 updates, 223 s)
+  THf lr 0.05: 0.7799 bits (600 updates, 288 s)
+  THf lr 0.125: 1.4027 bits (600 updates, 287 s)
+  THf lr 0.3: 2.0558 bits (600 updates, 244 s)
+the marked runs (NX, its rate, HX, its rate): ('TLf', 0.125, 'THf', 0.05)

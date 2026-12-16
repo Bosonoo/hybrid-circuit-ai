@@ -1,0 +1,25 @@
+c3_diag.py: CH2's hand-written controller on C3's pixel lanes; 100 streams of 1,500 ticks, bench seed 7
+bench: 430 strokes, started 95.58%, median coverage 0.9543, started and finished 63.02%
+
+Share of each tenth of the path that was covered (first tenth ... last tenth), all strokes of the shape:
+  line     n= 56  0.91 0.93 0.93 0.93 0.93 0.93 0.93 0.93 0.93 0.91
+  arc      n= 63  0.86 0.87 0.87 0.87 0.87 0.87 0.87 0.86 0.86 0.84
+  ring     n= 83  0.76 0.91 0.92 0.92 0.91 0.90 0.90 0.90 0.90 0.88
+  corner   n= 73  0.94 0.95 0.95 0.88 0.88 0.86 0.92 0.95 0.95 0.93
+  square   n= 64  0.59 0.86 0.75 0.91 0.91 0.76 0.91 0.79 0.86 0.75
+  triangle n= 87  0.47 0.49 0.61 0.30 0.67 0.70 0.53 0.51 0.60 0.28
+  zigzag   n= 58  0.87 0.62 0.49 0.57 0.56 0.58 0.38 0.46 0.74 0.86
+
+Strokes whose pen did not lift at the end. 'at a turn': the hand's progress stopped within 4 px (along the path) of a sharp turn. 'at the end': within 3 px of the end.
+  shape       n lifted at end % not: n never pressed % stopped at, median share of path at a turn % at the end % pen lifts a stroke
+  line       56            92.9      4           100.0                                -           -            -               0.00
+  arc        63            85.7      9            88.9                             0.64         0.0          0.0               0.00
+  ring       83            68.7     26            26.9                             0.45         0.0          0.0               0.20
+  corner     73            94.5      4           100.0                                -           -            -               0.00
+  square     64            40.6     38            13.2                             0.47        27.3          9.1               0.48
+  triangle   87             2.3     85             8.2                             0.47        15.4          3.8               0.89
+  zigzag     58            86.2      8            50.0                             0.94        25.0         75.0               0.07
+
+What the lanes showed at the last tick of those 135 strokes (pressed, pen never lifted at the end):
+  up nothing 95.6%, up press 0.0%, down path 4.4%, down nopath 0.0%; the hand was 1.7 px from the path in the median
+

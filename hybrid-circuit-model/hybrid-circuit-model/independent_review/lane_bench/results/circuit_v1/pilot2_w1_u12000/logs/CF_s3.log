@@ -1,0 +1,28 @@
+20:57:04 v1 set pilot2_w1_u12000: arm CF, seed 3, 1,000,000 numbers asked, plan 12000x64x256, lr 0.125, picture world 1
+circuit_v1_long CF s3: 1,001,587 trained numbers, size 152; updates 1 to 12,000 of 12,000, plan 12000x64x256, lr 0.125, the links' own 0.00032
+20:57:08 CF s3 stage 1 from update 1: 64 readers x 256 characters (the plan)
+21:04:02 CF s3 update    500/12000  practice 0.2175 bits  told-questions 54.07%  0.829 s/update
+21:10:55 CF s3 update   1000/12000  practice 0.1871 bits  told-questions 63.33%  0.828 s/update
+21:17:48 CF s3 update   1500/12000  practice 0.1777 bits  told-questions 67.04%  0.827 s/update
+21:24:42 CF s3 update   2000/12000  practice 0.1712 bits  told-questions 73.33%  0.827 s/update
+21:31:35 CF s3 update   2500/12000  practice 0.1678 bits  told-questions 71.48%  0.827 s/update
+21:38:28 CF s3 update   3000/12000  practice 0.1650 bits  told-questions 76.3%  0.827 s/update
+21:45:21 CF s3 update   3500/12000  practice 0.1625 bits  told-questions 75.56%  0.827 s/update
+21:52:14 CF s3 update   4000/12000  practice 0.1601 bits  told-questions 78.15%  0.827 s/update
+21:59:07 CF s3 update   4500/12000  practice 0.1586 bits  told-questions 79.63%  0.827 s/update
+22:06:00 CF s3 update   5000/12000  practice 0.1578 bits  told-questions 77.78%  0.826 s/update
+22:12:53 CF s3 update   5500/12000  practice 0.1566 bits  told-questions 78.89%  0.826 s/update
+22:19:45 CF s3 update   6000/12000  practice 0.1558 bits  told-questions 71.48%  0.826 s/update
+22:26:38 CF s3 update   6500/12000  practice 0.1543 bits  told-questions 80.74%  0.826 s/update
+22:33:32 CF s3 update   7000/12000  practice 0.1525 bits  told-questions 82.96%  0.826 s/update
+22:40:25 CF s3 update   7500/12000  practice 0.1524 bits  told-questions 83.7%  0.826 s/update
+22:47:19 CF s3 update   8000/12000  practice 0.1531 bits  told-questions 78.89%  0.826 s/update
+22:54:12 CF s3 update   8500/12000  practice 0.1507 bits  told-questions 84.07%  0.826 s/update
+23:06:07 CF s3 update   9000/12000  practice 0.1500 bits  told-questions 86.3%  0.860 s/update
+23:15:51 CF s3 update   9500/12000  practice 0.1496 bits  told-questions 85.19%  0.876 s/update
+23:23:44 CF s3 update  10000/12000  practice 0.1491 bits  told-questions 85.56%  0.880 s/update
+23:36:48 CF s3 update  10500/12000  practice 0.1487 bits  told-questions 86.3%  0.912 s/update
+23:43:41 CF s3 update  11000/12000  practice 0.1496 bits  told-questions 85.19%  0.909 s/update
+23:50:34 CF s3 update  11500/12000  practice 0.1472 bits  told-questions 86.3%  0.905 s/update
+23:57:20 CF s3 update  12000/12000  practice 0.1478 bits  told-questions 83.7%  0.901 s/update
+[pilot2_w1_u12000 CF_s3] from rest: told 84.27% (11 turns or more: 64.04%) not-told 84.58% long 72.81% bits 0.1544; drawn from what was told 71.49% (after a change 70.46%), asked outright 89.6% (held-back pictures 15.49%); carried on: told 84.29%; opened again: 6 of 6 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%

@@ -1,0 +1,16 @@
+17:24:19 v1 set pilot3_w1: arm CFB, seed 3, 1,000,000 numbers asked, plan 6000x64x256, lr 0.125, picture world 1
+circuit_v1_long CFB s3: 999,923 trained numbers, size 149; updates 1 to 6,000 of 6,000, plan 6000x64x256, lr 0.125, the links' own 0.00032, the loop's and reset line's 0.002
+17:24:21 CFB s3 stage 1 from update 1: 64 readers x 256 characters (the plan)
+17:30:30 CFB s3 update    500/6000  practice 0.2028 bits  told-questions 58.52%  0.738 s/update
+17:36:39 CFB s3 update   1000/6000  practice 0.1761 bits  told-questions 65.93%  0.738 s/update
+17:42:48 CFB s3 update   1500/6000  practice 0.1676 bits  told-questions 69.63%  0.738 s/update
+17:48:57 CFB s3 update   2000/6000  practice 0.1612 bits  told-questions 72.59%  0.738 s/update
+17:55:07 CFB s3 update   2500/6000  practice 0.1575 bits  told-questions 67.78%  0.738 s/update
+18:01:16 CFB s3 update   3000/6000  practice 0.1547 bits  told-questions 72.59%  0.738 s/update
+18:07:26 CFB s3 update   3500/6000  practice 0.1519 bits  told-questions 74.81%  0.739 s/update
+18:13:35 CFB s3 update   4000/6000  practice 0.1496 bits  told-questions 78.52%  0.739 s/update
+18:19:44 CFB s3 update   4500/6000  practice 0.1487 bits  told-questions 74.07%  0.739 s/update
+18:25:54 CFB s3 update   5000/6000  practice 0.1481 bits  told-questions 78.15%  0.739 s/update
+18:32:03 CFB s3 update   5500/6000  practice 0.1474 bits  told-questions 79.63%  0.739 s/update
+18:38:12 CFB s3 update   6000/6000  practice 0.1468 bits  told-questions 79.26%  0.739 s/update
+[pilot3_w1 CFB_s3] from rest: told 79.24% (11 turns or more: 60.11%) not-told 96.02% long 68.38% bits 0.1523; drawn from what was told 74.07% (after a change 72.85%), asked outright 87.4% (held-back pictures 0.0%); carried on: told 79.3%; opened again: 6 of 6 replies the same; links wiped at line ends: told 0.0%, bank cut: told 0.0%; loop cut: told 63.61%; reset held shut: not-told 5.67%

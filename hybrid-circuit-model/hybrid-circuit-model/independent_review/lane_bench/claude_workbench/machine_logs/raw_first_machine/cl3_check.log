@@ -1,0 +1,23 @@
+nohup: ignoring input
+  ok   1. C gives scaling_check.L2LM's logits at four small steps a beat, and counts the same numbers: largest difference 0.0e+00; 57,503 numbers
+  ok   2. CH with every switch held open gives C's logits, and with its own start does not: 0.0e+00; 4.8e-02
+  ok   3. every build's fast arithmetic agrees with one small step at a time: C 1.2e-04, CH 1.2e-04, CK 1.3e-04, CKH 1.1e-04
+  ok   4. CKH: a text read in two stretches gives what it gives in one; a later character changes nothing earlier: 1.9e-05; 0.0e+00
+  ok   5. CKH: cutting the looped layer's register changes its replies: largest change 0.07
+  ok   6. start_up: a memory cell's gate averages what its holding time asks and is rarely more than half open; the looped layer's other switches start near CS4's 0.88; trim brings centres that were moved back: gate over built, by layer [1.003, 1.004, 1.064, 1.012]; more than half open [0.0, 0.0, 0.0, 0.0]; the looped layer's others 0.853; after moving the centres [0.0, 0.0, 1617.938, 0.0], after trimming [0.831, 0.766, 1.328, 0.799]; holding times [[29.8, 171.7, 2186.9], [26.8, 132.9, 2030.4], [23.9, 251.0, 1755.5], [28.8, 185.6, 1292.5]]
+  ok   7. practice text: every piece starts a session, Y is the character after X inside a piece, restarts come at about 1 in 32: 82 restarts in 40 updates of 64 readers (0.0329 a reader an update)
+  ok   8. every arm trains about a million numbers: {'C': (175, 1003971), 'CH': (161, 1001299), 'CK': (158, 998057), 'CKH': (151, 1000421)}; GRU 999,418
+  ok   9. rest() puts the picked readers back to rest and leaves the others; thirty updates lower CKH's loss: loss 4.121 -> 1.954
+  ok   10. CKH: the gradients are the same whether a layer's working is kept or worked again on the way back: largest difference 0.0e+00 (largest gradient 8.4e-02)
+  timing C: 1.656 s an update, 2.2 GB at most so far
+  timing CH: 1.656 s an update, 2.3 GB at most so far
+W1215 01:12:16.827000 16250 site-packages/torch/_inductor/utils.py:1806] [0/0] Not enough SMs to use max_autotune_gemm mode
+  timing CK: 1.392 s an update, 2.6 GB at most so far
+W1215 01:12:55.832000 16250 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1215 01:12:55.832000 16250 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: '_beat_hold' (/workspace/hybrid-circuit-ai/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/circuit_lang.py:114)
+W1215 01:12:55.832000 16250 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/7: GLOBAL_STATE changed: grad_mode 
+W1215 01:12:55.832000 16250 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1215 01:12:55.832000 16250 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+  timing CKH: 1.669 s an update, 2.9 GB at most so far
+  timing GRU: 0.046 s an update, 2.9 GB at most so far
+selftest passed

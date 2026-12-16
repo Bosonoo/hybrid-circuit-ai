@@ -1,0 +1,104 @@
+circuit_state2 SHELL K3 s6: 151,807 trainable, 5 lanes, 3 classes; 6000 updates of 64 streams x 32 beats, lr 0.02
+18:27:17 SHELL K3 s6 update   100/6000  loss 1.0264 (40.11% right)  0.371 s/update
+18:27:55 SHELL K3 s6 update   200/6000  loss 0.9623 (44.26% right)  0.372 s/update
+18:28:33 SHELL K3 s6 update   300/6000  loss 0.9363 (46.48% right)  0.375 s/update
+18:29:10 SHELL K3 s6 update   400/6000  loss 0.9363 (46.56% right)  0.374 s/update
+18:29:47 SHELL K3 s6 update   500/6000  loss 0.9770 (44.56% right)  0.373 s/update
+18:30:24 SHELL K3 s6 update   600/6000  loss 0.9402 (46.15% right)  0.374 s/update
+18:31:03 SHELL K3 s6 update   700/6000  loss 0.9272 (47.21% right)  0.375 s/update
+18:31:41 SHELL K3 s6 update   800/6000  loss 0.9122 (47.99% right)  0.376 s/update
+18:32:18 SHELL K3 s6 update   900/6000  loss 0.9121 (48.27% right)  0.375 s/update
+18:32:55 SHELL K3 s6 update  1000/6000  loss 0.8930 (49.67% right)  0.374 s/update
+18:33:31 SHELL K3 s6 update  1100/6000  loss 0.9432 (47.90% right)  0.374 s/update
+18:34:08 SHELL K3 s6 update  1200/6000  loss 0.9177 (49.18% right)  0.373 s/update
+18:34:44 SHELL K3 s6 update  1300/6000  loss 0.9033 (50.31% right)  0.372 s/update
+18:35:21 SHELL K3 s6 update  1400/6000  loss 0.8891 (50.66% right)  0.372 s/update
+18:35:59 SHELL K3 s6 update  1500/6000  loss 0.8043 (58.29% right)  0.372 s/update
+18:36:37 SHELL K3 s6 update  1600/6000  loss 0.8903 (51.61% right)  0.373 s/update
+18:37:15 SHELL K3 s6 update  1700/6000  loss 0.8641 (53.94% right)  0.374 s/update
+18:37:53 SHELL K3 s6 update  1800/6000  loss 0.8770 (52.53% right)  0.374 s/update
+18:38:29 SHELL K3 s6 update  1900/6000  loss 0.8218 (57.68% right)  0.373 s/update
+18:39:06 SHELL K3 s6 update  2000/6000  loss 0.9221 (51.29% right)  0.373 s/update
+18:39:40 SHELL K3 s6 update  2100/6000  loss 0.9142 (49.22% right)  0.371 s/update
+18:40:15 SHELL K3 s6 update  2200/6000  loss 0.8974 (50.19% right)  0.370 s/update
+18:40:48 SHELL K3 s6 update  2300/6000  loss 0.8765 (51.45% right)  0.369 s/update
+18:41:24 SHELL K3 s6 update  2400/6000  loss 0.8678 (55.59% right)  0.368 s/update
+18:42:00 SHELL K3 s6 update  2500/6000  loss 0.8219 (61.15% right)  0.368 s/update
+18:42:35 SHELL K3 s6 update  2600/6000  loss 0.7878 (67.46% right)  0.367 s/update
+18:43:10 SHELL K3 s6 update  2700/6000  loss 0.4584 (89.04% right)  0.367 s/update
+18:43:45 SHELL K3 s6 update  2800/6000  loss 0.2490 (96.72% right)  0.366 s/update
+18:44:22 SHELL K3 s6 update  2900/6000  loss 0.1185 (99.44% right)  0.366 s/update
+18:44:58 SHELL K3 s6 update  3000/6000  loss 0.0725 (99.99% right)  0.366 s/update
+18:45:34 SHELL K3 s6 update  3100/6000  loss 0.0548 (99.98% right)  0.366 s/update
+18:46:11 SHELL K3 s6 update  3200/6000  loss 0.0414 (99.99% right)  0.366 s/update
+18:46:46 SHELL K3 s6 update  3300/6000  loss 0.0310 (100.00% right)  0.365 s/update
+18:47:20 SHELL K3 s6 update  3400/6000  loss 0.0248 (100.00% right)  0.365 s/update
+18:47:55 SHELL K3 s6 update  3500/6000  loss 0.0199 (100.00% right)  0.364 s/update
+18:48:29 SHELL K3 s6 update  3600/6000  loss 0.0170 (100.00% right)  0.364 s/update
+18:49:02 SHELL K3 s6 update  3700/6000  loss 0.0149 (100.00% right)  0.363 s/update
+18:49:37 SHELL K3 s6 update  3800/6000  loss 0.0133 (100.00% right)  0.362 s/update
+18:50:12 SHELL K3 s6 update  3900/6000  loss 0.0123 (100.00% right)  0.362 s/update
+18:50:46 SHELL K3 s6 update  4000/6000  loss 0.0112 (100.00% right)  0.362 s/update
+18:51:21 SHELL K3 s6 update  4100/6000  loss 0.0113 (99.99% right)  0.361 s/update
+18:51:55 SHELL K3 s6 update  4200/6000  loss 0.0097 (100.00% right)  0.361 s/update
+18:52:30 SHELL K3 s6 update  4300/6000  loss 0.0091 (100.00% right)  0.360 s/update
+18:53:05 SHELL K3 s6 update  4400/6000  loss 0.0085 (100.00% right)  0.360 s/update
+18:53:41 SHELL K3 s6 update  4500/6000  loss 0.0080 (100.00% right)  0.360 s/update
+18:54:15 SHELL K3 s6 update  4600/6000  loss 0.0079 (100.00% right)  0.360 s/update
+18:54:50 SHELL K3 s6 update  4700/6000  loss 0.0074 (100.00% right)  0.359 s/update
+18:55:25 SHELL K3 s6 update  4800/6000  loss 0.0071 (100.00% right)  0.359 s/update
+18:56:00 SHELL K3 s6 update  4900/6000  loss 0.0068 (100.00% right)  0.359 s/update
+18:56:35 SHELL K3 s6 update  5000/6000  loss 0.0066 (100.00% right)  0.359 s/update
+18:57:09 SHELL K3 s6 update  5100/6000  loss 0.0063 (100.00% right)  0.359 s/update
+18:57:43 SHELL K3 s6 update  5200/6000  loss 0.0062 (100.00% right)  0.358 s/update
+18:58:18 SHELL K3 s6 update  5300/6000  loss 0.0067 (99.99% right)  0.358 s/update
+18:58:52 SHELL K3 s6 update  5400/6000  loss 0.0058 (100.00% right)  0.358 s/update
+18:59:29 SHELL K3 s6 update  5500/6000  loss 0.0057 (100.00% right)  0.358 s/update
+19:00:05 SHELL K3 s6 update  5600/6000  loss 0.0055 (100.00% right)  0.358 s/update
+19:00:44 SHELL K3 s6 update  5700/6000  loss 0.0054 (100.00% right)  0.359 s/update
+19:01:22 SHELL K3 s6 update  5800/6000  loss 0.0052 (100.00% right)  0.359 s/update
+19:01:58 SHELL K3 s6 update  5900/6000  loss 0.0051 (100.00% right)  0.359 s/update
+19:02:36 SHELL K3 s6 update  6000/6000  loss 0.0050 (100.00% right)  0.359 s/update
+[KX s6] before: bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} long {'streams': 200, 'beats': 2048, 'late_pct': 100.0, 'all_pct': 100.0, 'perfect_streams': 200}
+19:03:45 SHELL KX s6 carry update   100/2000  loss 0.0042 (100.00% right)  old streams 100.0% right  0.344 s/update
+19:04:20 SHELL KX s6 carry update   200/2000  loss 0.0032 (100.00% right)  old streams 100.0% right  0.346 s/update
+19:04:55 SHELL KX s6 carry update   300/2000  loss 0.0026 (100.00% right)  old streams 100.0% right  0.350 s/update
+19:05:30 SHELL KX s6 carry update   400/2000  loss 0.0022 (100.00% right)  old streams 100.0% right  0.350 s/update
+19:06:05 SHELL KX s6 carry update   500/2000  loss 0.0020 (100.00% right)  old streams 100.0% right  0.350 s/update
+19:06:40 SHELL KX s6 carry update   600/2000  loss 0.0020 (100.00% right)  old streams 100.0% right  0.350 s/update
+19:07:16 SHELL KX s6 carry update   700/2000  loss 0.0016 (100.00% right)  old streams 100.0% right  0.351 s/update
+19:07:52 SHELL KX s6 carry update   800/2000  loss 0.0014 (100.00% right)  old streams 100.0% right  0.352 s/update
+19:08:27 SHELL KX s6 carry update   900/2000  loss 0.0013 (100.00% right)  old streams 100.0% right  0.352 s/update
+19:09:03 SHELL KX s6 carry update  1000/2000  loss 0.0011 (100.00% right)  old streams 100.0% right  0.353 s/update
+19:09:39 SHELL KX s6 carry update  1100/2000  loss 0.0010 (100.00% right)  old streams 100.0% right  0.354 s/update
+19:10:15 SHELL KX s6 carry update  1200/2000  loss 0.0009 (100.00% right)  old streams 100.0% right  0.353 s/update
+19:10:50 SHELL KX s6 carry update  1300/2000  loss 0.0009 (100.00% right)  old streams 100.0% right  0.353 s/update
+19:11:24 SHELL KX s6 carry update  1400/2000  loss 0.0008 (100.00% right)  old streams 100.0% right  0.353 s/update
+19:11:59 SHELL KX s6 carry update  1500/2000  loss 0.0007 (100.00% right)  old streams 100.0% right  0.352 s/update
+19:12:34 SHELL KX s6 carry update  1600/2000  loss 0.0006 (100.00% right)  old streams 100.0% right  0.352 s/update
+19:13:09 SHELL KX s6 carry update  1700/2000  loss 1.2870 (73.11% right)  old streams 67.17% right  0.352 s/update
+19:13:45 SHELL KX s6 carry update  1800/2000  loss 1.3921 (36.27% right)  old streams 33.52% right  0.352 s/update
+19:14:20 SHELL KX s6 carry update  1900/2000  loss 1.1051 (36.22% right)  old streams 33.68% right  0.353 s/update
+19:14:56 SHELL KX s6 carry update  2000/2000  loss 1.0816 (36.41% right)  old streams 33.67% right  0.353 s/update
+[KX s6] carry: bands {'1-32': 46.44, '33-64': 32.75, '65-128': 32.63, '129-256': 33.07} long {'streams': 200, 'beats': 2048, 'late_pct': 33.252, 'all_pct': 33.508, 'perfect_streams': 0}
+19:16:08 SHELL KX s6 rest update   100/2000  loss 0.0044 (100.00% right)  0.364 s/update
+19:16:44 SHELL KX s6 rest update   200/2000  loss 0.0036 (100.00% right)  0.361 s/update
+19:17:20 SHELL KX s6 rest update   300/2000  loss 0.0031 (100.00% right)  0.360 s/update
+19:17:55 SHELL KX s6 rest update   400/2000  loss 0.0027 (100.00% right)  0.358 s/update
+19:18:30 SHELL KX s6 rest update   500/2000  loss 0.0025 (100.00% right)  0.357 s/update
+19:19:05 SHELL KX s6 rest update   600/2000  loss 0.0022 (100.00% right)  0.356 s/update
+19:19:40 SHELL KX s6 rest update   700/2000  loss 0.0020 (100.00% right)  0.355 s/update
+19:20:15 SHELL KX s6 rest update   800/2000  loss 0.0019 (100.00% right)  0.355 s/update
+19:20:51 SHELL KX s6 rest update   900/2000  loss 0.0017 (100.00% right)  0.355 s/update
+19:21:26 SHELL KX s6 rest update  1000/2000  loss 0.0016 (100.00% right)  0.354 s/update
+19:22:01 SHELL KX s6 rest update  1100/2000  loss 0.0014 (100.00% right)  0.354 s/update
+19:22:36 SHELL KX s6 rest update  1200/2000  loss 0.0013 (100.00% right)  0.354 s/update
+19:23:11 SHELL KX s6 rest update  1300/2000  loss 0.0012 (100.00% right)  0.354 s/update
+19:23:47 SHELL KX s6 rest update  1400/2000  loss 0.0043 (99.97% right)  0.354 s/update
+19:24:22 SHELL KX s6 rest update  1500/2000  loss 0.0028 (99.98% right)  0.354 s/update
+19:24:58 SHELL KX s6 rest update  1600/2000  loss 0.0013 (100.00% right)  0.354 s/update
+19:25:33 SHELL KX s6 rest update  1700/2000  loss 0.0012 (100.00% right)  0.354 s/update
+19:26:09 SHELL KX s6 rest update  1800/2000  loss 0.0011 (100.00% right)  0.354 s/update
+19:26:45 SHELL KX s6 rest update  1900/2000  loss 0.0010 (100.00% right)  0.354 s/update
+19:27:21 SHELL KX s6 rest update  2000/2000  loss 0.0010 (100.00% right)  0.355 s/update
+[KX s6] rest: bands {'1-32': 100.0, '33-64': 100.0, '65-128': 100.0, '129-256': 100.0} long {'streams': 200, 'beats': 2048, 'late_pct': 100.0, 'all_pct': 100.0, 'perfect_streams': 200}

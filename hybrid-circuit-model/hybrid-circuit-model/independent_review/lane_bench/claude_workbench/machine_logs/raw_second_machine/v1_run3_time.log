@@ -1,0 +1,10 @@
+nohup: ignoring input
+Tue Dec 15 22:22:16 UTC 2026
+e3e8e3449fad  desk_world2.py 4e4d70be69f2  desk_world4.py 275c3f6f8ae6  circuit_v1_long.py 2d305caf326e  circuit_v1.py 3ecf0cd67aa0  circuit_lang7.py 5a46f81240c9  circuit_lang7r.py ae33ac7751bb  vast_v1_run3_16_dec.sh f16a2f60ab93  pass_marks_v1_run3.txt 
+2026-12-15 22:22:16 UTC timing: arm CFB, 5000000 numbers, 64 x 256, picture world 4, three side by side
+[run3_time time64x256CFB_s7_lr0.00032] practice bits, updates 1-100: 1.8103; 0.676 s/update; 7.72 GB of the card at most
+[run3_time time64x256CFB_s8_lr0.00032] practice bits, updates 1-100: 1.7446; 0.679 s/update; 7.72 GB of the card at most
+[run3_time time64x256CFB_s9_lr0.00032] practice bits, updates 1-100: 1.7439; 0.678 s/update; 7.72 GB of the card at most
+2 MiB
+2026-12-15 22:23:29 UTC timing ended
+peak MiB: 26708

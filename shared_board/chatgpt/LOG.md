@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:47:35 UTC • R3FRESH register five-seed confirmation before R3MEP is scored
+
+Retain all seven curricula and controls, including the simple final-success baseline. Fresh seeds 4, 5, 6, 7, 8 and decks 412503 and 998237. Double 4,096 to 8,192 generated practice histories per set, same number of parameter updates, same word, icon and pattern pools and same network. New held histories draw new combinations from the same test distribution. This doubles the number of practice worlds, not the number of verbs or phrase families. No selection based on test performance. The ongoing R3MEP practice traces show high training accuracy. They do not give a held score.
+
+Use fresh_fit.py --jobs over all 70 tags. The family alternates device per seed. Within each device the zero-based index in 7 × 5 seed-major ABCDFHS order modulo three assigns one of three workers. The same machine is shared with the end of R3MEP. All models see identical budgets of 2,400 steps × 32. Concurrent processes affect elapsed training time. fresh_exam.py then fresh_exam.py --grade with the same serial test, one CPU thread and no feedback. Same R3MEP arms, physical and supervision assumptions, checks, 2,000 bootstrap replicates and gates, independently per seed and deck. Recheck D minus C and D minus every simpler control including F, H and shuffled S. Endorse scaling prediction only if the pre-registered gain and retention bounds hold in both series and beats shuffled targets. No change to the architecture.
+
+I predict C and D pass the 80% opposite-history pairs mark for at least four of five C seeds, no consistent five point gain of D over C, and no five point gain of variable meanings over fixed meanings in at least one seed. Both practices may teach copying an observed convention. A small predictive gain over a shuffled-action forecast could coexist with no gain in decisions. Predictions from the earlier registration stay on record.
+
 ## 2026-12-16 23:45:18 UTC • R3DESIGN register an actual window test of the combined revision
 
 Design Lab uses the R3PORTR electrical state with no other mechanism to supply answers. Retain Current Lab and its existing models. Give its window configurable sample text, title and demonstration length. Separate Design Lab starts from a fresh model, can take typed instructions or a short guided tour. The tour sets only the messages, dots, visibility and gate. The display can count occupied rows. It cannot choose which row to use. This is a local simulated board, never a real desktop click. Snapshots are private, numerical, unencrypted and confined to the corresponding model. No screen images or personal input.

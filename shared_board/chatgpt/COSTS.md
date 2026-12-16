@@ -21,9 +21,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3FIELD pen without a marker | 0.054 | Compute 0.049, disk 0.005, transfer 0.000. Released and verified. |
 | R3FIELDR branch propagation | 0.055 | Compute 0.054, disk 0.001, transfer 0.000. Released and verified. |
 | R3GLYPH one-gesture teaching | 0.154 | Compute 0.141, disk 0.013, transfer 0.000. Released and verified. |
-| R3GLYPHR with R3FLOOD and R3FLOODR | 0.126 | Compute 0.115, disk 0.011, transfer 0.000. Released and verified. |
+| R3GLYPHR with R3FLOOD and R3FLOODR | 0.151 | Compute 0.138, disk 0.013, transfer 0.000. Released and verified. |
+| R3BOUND with R3DC and R3DCR | 0.136 | Compute 0.125, disk 0.011, transfer 0.000. Released and verified. |
 
-**Round three USD 0.921 billed of 50.000.** No active rentals for this work.
+**Round three USD 1.082 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 22:15:15 UTC. R3BOUND, R3DC and R3DCR shared two 3090 GPUs from 21:50:29 to 22:14:19 UTC on 16 December. Quoted total USD .348889 per hour, initial direct connection failed, relay worked. Verified downloads, release and first bill. R3GLYPHR settled at .151. The newest charges can change on settlement.
 
 Checked 2026-12-16 21:37:03 UTC. The R3GLYPHR machine ran 21:12:47–21:35:23 UTC for R3GLYPHR, R3FLOOD and R3FLOODR. Latest invoice 0.126. The previous R3GLYPH amount has settled at 0.154. Billing may post additional lines after release.
 

@@ -6,6 +6,39 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3DCR • The strongest signal can win and later give way
+
+**Passed on both sets in all six strongest-path fits.** Two places emit competing voltages. The nearer place wins. Turning it off releases the decision without resetting the network, and turning the second off lets the whole field go dark. This worked for sights driven by a circuit and by a GRU. Both use the same engineered value propagation. Every averaging fit failed 20 panels. The physical wiring explains much of the result.
+
+On the two unseen decks at both 96 and 256 ticks, all CS and GS seeds got 100% shortest on near, far, fork, duel and remaining goal. Both twins exact on 48/48 duels in each deck, again 48/48 with the nearer goal gone. Every required sealed, empty and extinguished test waited. Maximum final change below 5 × 10⁻⁹. Only the field runs through both changes. At inspection we check the whole route of the current decisions from the original start. We did not walk the cursor during the change.
+
+These are the percentages of individual shortest trips in the duel at 256 ticks with two separate switches on the frozen weights. Original uses neither. Wire connects at .94 when transmission exceeds .47, supply connects to .125 when the predicted source exceeds the learned wait voltage. Both keeps both switches. The learned time constant and wait threshold are untouched.
+
+| Model | Scene | Set | Case | exact |
+|---|---|---|---|---|
+| CS | duel | 471481 | original | 0 / 0 / 0 |
+| CS | duel | 822349 | original | 0 / 0 / 0 |
+| CS | duel | 471481 | wire | 93.75 / 97.92 / 87.5 |
+| CS | duel | 822349 | wire | 93.75 / 95.83 / 91.67 |
+| CS | duel | 471481 | supply | 0 / 0 / 0 |
+| CS | duel | 822349 | supply | 0 / 0 / 0 |
+| CS | duel | 471481 | both | 100 / 100 / 100 |
+| CS | duel | 822349 | both | 100 / 100 / 100 |
+| GS | duel | 471481 | original | 0 / 0 / 0 |
+| GS | duel | 822349 | original | 0 / 0 / 0 |
+| GS | duel | 471481 | wire | 100 / 100 / 100 |
+| GS | duel | 822349 | wire | 100 / 100 / 100 |
+| GS | duel | 471481 | supply | 0 / 18.75 / 0 |
+| GS | duel | 822349 | supply | 0 / 12.5 / 0 |
+| GS | duel | 471481 | both | 100 / 100 / 100 |
+| GS | duel | 822349 | both | 100 / 100 / 100 |
+
+On far boards the wire switch alone also gave 100% shortest, versus zero on the original and just the supply. The supply made the CS duel result more consistent, but the mean gain was 6.60 points. I had predicted ≥10. My forecasts on switching destinations, gain over unmodified CS, range and a failure for averaging held.
+
+When signals travel through a uniform open channel, the nearest candidate's steady voltage at the neighbour compared by the action head is .125 × .94^(distance − 1). No absolute distance enters the model. At each even distance 50–144 we ran two new tracks per deck. That formula and the learned threshold predicted move or wait correctly on all 96 per deck and seed for both strongest families. CS last successful tested length 82 / 82 / 82, shortest 34 / 34 / 34 of 34 within and waits 62 / 62 / 62 of 62 beyond on each salt. GS last 84 / 84 / 84 with 36 / 36 / 36 and 60 / 60 / 60 of 36 and 60. **The long-range limit is real.** The local optical treatment was trained on short noisy boards, with action teaching. Selecting the largest product of fixed transmissions already encodes a powerful shortest-path algorithm. No untrained general reasoning or general GRU advantage follows.
+
+Use R3DC fits with `relay_exam.py` using the two R3DC lists, then `relay_report.py` before `relay_range.py` in order. [All panels](results/R3DCR/per_panel.csv) · [Separate changes](results/R3DCR/controls.csv) · [Track](results/R3DCR/range.csv) · [Boundary](results/R3DCR/limits.csv) · [Full records](results/R3DCR).
+
 ## R3SLOW • Two real process exits with 8,640 personal bytes
 
 All twelve evaluations passed, including all three circuit seeds and all three GRU variants separately on each of two new sets. **I wrongly expected a failure after the second update.** I correctly expected the first morning to be strong, the two disconnections to be expensive, the unwhitened version to have trouble, and whole-state continuation to do better on the light and picture. This is evidence for a particular way of making the new names last. The GRU gets the same memory equipment. The test does not establish an advantage for one model family.

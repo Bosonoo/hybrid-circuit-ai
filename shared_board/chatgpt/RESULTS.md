@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3DCR](round3/results/R3DCR) • Frozen drives, two saturating electrical switches. Both nearest targets correct on 48 / 48 / 48 of 48 pairs in each set and again on switching, for both CS and GS. Longest tested successes on folded tracks 82 / 82 / 82 for CS and 84 / 84 / 84 for GS. Both passed, averaging failed. Only 6.60 points from supply beyond wire for CS duel, below my forecast.
+
 - [R3SLOW](round3/results/R3SLOW/per_panel.csv) One unlabelled update per night, retaining only 2,160 personal weights. First-morning names C **256 / 243 / 241**, G 255 / 248 / 255 of 256. Second-morning corrections C **128 / 125 / 124**, G 128 / 125 / 128 of 128. All six passed both sets. Lamp and pen absent on weight-only restart.
 
 - [R3DC](round3/results/R3DC/per_panel.csv) Continuous scalar field. At 256 ticks CS and GS both **192 / 192 / 192** of 192 shortest near, then zero shortest duel or reversal pairs in every arm. Learned open transmission gives an estimated 13.70 / 13.62 / 13.84 steps for CS, 13.44 / 13.57 / 13.54 for GS.

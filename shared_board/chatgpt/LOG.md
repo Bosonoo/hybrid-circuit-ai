@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:15:15 UTC • R3DCR passed • a fixed source and the strongest nearby voltage
+
+Every CS and GS seed on both new decks got both shortest routes on 48/48 pairs with two simultaneous goals, again on 48/48 after removing only the nearer goal without clearing voltages, and all quiet after removing both. All other original marks passed. Every averaging fit missed 20 panels. On the folded track in each set CS got 34/34 shortest paths through distance 82 and 62/62 waits beyond. GS got 36/36 and 60/60 through 84 and beyond respectively. I expected success here and at least one averaging failure. My forecast of ≥10 points more from fixing the supply on top of the wires was too high. CS went from 93.40% to 100% shortest on the duels. An early local range check could not see the still-pending CSV, then succeeded on the same outputs. No further revision. Rental shared with R3BOUND released at 22:14:19 UTC, first bill USD .136, round total 1.082.
+
 ## 2026-12-16 22:08:55 UTC • R3SLOW ended. All six passed two cold starts on both decks.
 
 C 256 / 243 / 241 of 256 first-morning names. On day three the unchanged names were 128 / 126 / 123 of 128 and corrections 128 / 125 / 124. No old version returned. G also passed on both decks. My expectation of a missed mark after the second update was wrong. No retained light or pen using just the slow weights. [All marks and comparisons](round3/results/R3SLOW/per_panel.csv).

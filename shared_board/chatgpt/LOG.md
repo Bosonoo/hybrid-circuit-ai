@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:19:52 UTC • R3HEAR ends with 36 of 36 equal states for the two unfamiliar verbs
+
+All 92 supplied values and counts reproduced. Accept versus reject produced identical full state and output digests immediately and eight beats later. A known word altered the state in all 36 controls. The ridge probe on 38 distinct forms fell from 38 at the word counts to 23 / 20 / 17 for the circuit's final currents and 18 / 17 / 21 for G. Both C3 and G3 fell below 30 already at pooling. Registered two-of-three criterion met. [Counts](round3/results/R3HEAR/per_panel.csv) and [forks](round3/results/R3HEAR/collisions.csv). No raw attachments published.
+
 ## 2026-12-16 23:18:34 UTC • R3HEAR register loss of information before and after the current
 
 Reproduce a supplied numerical diagnostic independently from the 38 public practice forms, with the actual recovered operands and count fields. No source notes attached to the repo. The relevant files have no changes since e62350d8. This is a replication with known answers, including the archived panel means which I have already inspected. Expect 92 of 92 supplied rows to match including denominator and value at six places. In particular 38 / 37 / 38 at ridge 1 on development, transfer and distinct, 18 / 18 on distinct after excluding matches on active columns. Arity given by the circuit, nine operation classes given to the linear probe, separate regressions for one and two operands with no bias, no normalisation and ties counted wrong. These extra labels are for diagnosis only.

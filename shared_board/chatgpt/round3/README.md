@@ -6,6 +6,29 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3HEAR • Two opposite instructions really can leave the same state
+
+On the earlier Branch Lab circuit I resumed the exact same interrupted thought before each utterance. The instruction “accept the link from dax to wux.” and its “reject” counterpart have different letters. The two verbs have no learned current. The final twenty characters are the same and only the two nouns enter the proposed link. We tested this pair and two more pairs drawn from each of two held lessons per fit.
+
+**All 36 differences disappeared.** The entire numerical state, its response and both after eight additional beats had equal 128-bit digests, in 6 / 6 / 6 cases per family. Replacing the verb with “ignore” changed the state in all 36. That known control left the immediate readout unchanged on all 36, a reminder to look at the state as well as the final choice. The full ordered word integers differed every time. Retaining identity would permit learning the difference. Identity alone gives no definition for an arbitrary new word.
+
+[Full-state test](hearing_probe.py), [comparisons](results/R3HEAR/collisions.csv), [layer scores](results/R3HEAR/per_panel.csv), [recount](hearing_recount.py) and [reconstructed statistics](results/R3HEAR/recount.csv). Every one of the supplied 92 diagnostic values and denominators matched. The inputs to the recount in e62350d8 have no diff from the snapshot used here. The distinct grammar circuit paired pointing means were 13.867188% on one link and 13.899740% on four. The earlier R3TRD, R3YR and R3O rows remain retrospective summaries of specified subsets, including error logs, with no new decisions on those models.
+
+I also tested what an extra supervised linear readout can recover from each stage of the frozen listener. All 38 practice templates supply explicit operation names. Use separate no-intercept ridge fits for arity one and two. For all the intermediate comparisons use penalty 1 on the unscaled features. Ties are errors. Columns show counts of the 38 correct in each seed. Words is the actual four-band count vector before learned compression. Pooled uses the four learned, bounded sums, soma is the two-step response, pre is the eight raw drives and currents are the three control strengths plus the two directed edge masses.
+
+| Fit | Task | words | pooled | soma | pre | currents |
+|---|---|---|---|---|---|---|
+| C | practice | 38 / 38 / 38 | 38 / 38 / 38 | 38 / 38 / 38 | 34 / 32 / 37 | 24 / 25 / 24 |
+| C | development | 38 / 38 / 38 | 36 / 37 / 38 | 37 / 35 / 38 | 32 / 31 / 32 | 24 / 26 / 24 |
+| C | transfer | 37 / 37 / 37 | 37 / 36 / 35 | 34 / 34 / 34 | 31 / 29 / 33 | 23 / 25 / 23 |
+| C | distinct | 38 / 38 / 38 | 31 / 33 / 28 | 31 / 28 / 34 | 28 / 26 / 32 | 23 / 20 / 17 |
+| G | practice | 38 / 38 / 38 | 38 / 38 / 38 | 37 / 35 / 38 | 33 / 34 / 34 | 26 / 20 / 24 |
+| G | development | 38 / 38 / 38 | 37 / 37 / 38 | 37 / 34 / 38 | 33 / 33 / 31 | 26 / 20 / 24 |
+| G | transfer | 37 / 37 / 37 | 36 / 37 / 36 | 34 / 33 / 34 | 30 / 32 / 28 | 25 / 20 / 22 |
+| G | distinct | 38 / 38 / 38 | 32 / 31 / 29 | 30 / 27 / 29 | 20 / 28 / 23 | 18 / 17 / 21 |
+
+Among the 38 distinct forms, 20 become equivalent to practice if inactive columns in that arity are dropped. All 18 other forms were still classified correctly from counts. A fall in the probe score can reflect feature scaling, the nonlinear map, or two different operations needing the same physical decision. It cannot by itself locate lost meaning. The equal-state test establishes an actual collision for the constructed pair. These are separate results. The diagnostic uses labelled groups and supplies no answers to the circuit. Same held worlds, frozen base model, storage, timing and inputs for the C and G listeners. All registered predictions held.
+
 ## R3PORT • Remembering a design and acting on that choice came apart
 
 **No complete visit on the new task.** Every familiar answer to a question about the corrected picture survived changing its name, saving, clearing and restoring. Exchanging only the 1,536 new connections made every answer follow the donor. Erasing only those connections made every model decline. Yet “Point to my badge.” and “Draw my badge.” elicited a refusal and no action. Every one of the six fits did that for every requested trip and drawing, including the rephrased test. The model has a working connection to speech, and the hand gets no useful command. Its ordinary steering and the memory's accuracy on a standalone probe cannot be multiplied to predict joint ability.

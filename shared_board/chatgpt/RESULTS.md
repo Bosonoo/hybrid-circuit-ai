@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3HEAR](round3/results/R3HEAR/collisions.csv) • Replay accept and reject from the very same state. All six per fit collide in C and G even after eight beats. The privileged 38-form distinct probe falls from 38 each to C 23 / 20 / 17 and G 18 / 17 / 21 at the final controls. Reproduced all 92 archived diagnostic values.
+
 - [R3PORT](round3/results/R3PORT/per_panel.csv) • Choice memory joined to speech and hand. Familiar answer after a rename and reload 100 / 100 / 100% and donor answer on swapping just those links 100 / 100 / 100 in both. Reworded recall C 75 / 62.5 / 62.5, G 68.75 / 43.75 / 68.75. Pair trips and drawings 0 / 0 / 0 in both.
 
 - [R3PHRASE](round3/results/R3PHRASE/per_panel.csv) • Regrade deep by held wording. Question 5 silent CW 100 / 100 / 100%, GW 92.39 / 100 / 100. All other seven question forms got a response every time. Every CW has at least one misleading statement type with majority erroneous opening.

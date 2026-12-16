@@ -170,3 +170,29 @@ What follows from it:
   machine. A chat starts from rest and keeps its own small file of charges and links.
 At 16:12 UTC the owner wrote: "just continue with v1.1 and trying to make it better". What comes after this file
 is v1.1. Its first step is the drawing gap: pass_marks_v1_pilot2.txt.
+
+NOTE 5 (11:54 am Sydney time on 16 December, 00:54 UTC): V1 IS ON HUGGING FACE, AT THE OWNER'S ASKING
+At 00:31 UTC on 16 December the owner wrote that he had connected Hugging Face and asked me to upload v1 with its
+documentation and instructions. This takes the place of NOTE 4's "the upload to Hugging Face that he will do himself".
+WHAT IS THERE. A private model repository, Bosonoo/hybrid-circuit-ai-v1, made at 00:38 UTC and filled by 00:53 UTC:
+the three network files, whole (v1_run2_CF_s1.pt, s2 and s3, 31,223,029 bytes each); results/CF_s1.json, CF_s2.json,
+CF_s3.json and results/digest.txt; a model card (README.md: what v1 is, a session, how to run it, what it was taught,
+the bar and the figures from the digest, where the drawing misses, the limits, how it was made, the files);
+setup_v1.py, which checks each file's sha256 and copies the networks and the result files to the two places the
+scripts look; and SHA256SUMS. Copies of the card, the script and the sums are in this repository, in
+lane_bench/hf_v1/. No network file is in this repository.
+HOW IT WAS CHECKED. (1) Before anything was uploaded the instructions were followed from nothing on my machine: a
+fresh clone of branch claude-v1-hand at commit bcb5819, an empty home folder, setup_v1.py, then circuit_v1_chat.py.
+Seed 1 answered six lines right (a fact told and asked, a picture told and drawn from memory, "I don't know." for a
+thing not told); seeds 2 and 3 opened and answered four lines right (00:44 to 00:45 UTC; Python 3.13, PyTorch 2.15,
+NumPy 2.5, processors only). (2) After the upload, Hugging Face's own record gives the three networks' sha256 as
+6f069febfe2cd981..., d51ab374de8ceb48... and 1aad8cce3387995e..., NOTE 4's, at 31,223,029 bytes each, and the seven
+text files' git ids are those of my copies (read at 00:53:53 UTC).
+HOW IT WAS UPLOADED, said plainly. The connection the owner made lets me make a repository and write text to it, but a
+file's bytes would have to pass through me as text, which 31 MB cannot. So the files went through Hugging Face's own
+upload page in his Chrome, where he is signed in. My tool hands that page at most 3.8 MB a call, so each network went
+in as nine parts; a few lines of script in the page joined the nine into one file, checked its sha256 against NOTE
+4's, and only then gave it to the page's uploader, which made the commit. I typed, saw and stored no token and no
+password.
+WHAT IS LEFT TO THE OWNER. The repository is private; making it public is his to say. The code's licence is AGPL-3.0.
+He has not chosen a licence for the network files, and the card says so.

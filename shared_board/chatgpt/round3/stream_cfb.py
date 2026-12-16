@@ -117,14 +117,18 @@ class CFB:
         moved = prev + alpha.unsqueeze(-1) * (value.unsqueeze(2) - prev)
         return moved + reset[:, :, None, None] * (0.5 - moved)
 
+    def control_gates(self, x):
+        return self.gates
+
     def step(self, x, state, extras=None):
+        gates = self.control_gates(x)
         memory, record = self.bank(x, state, extras)
         pair = self.gates_at(memory[-1], self.cg)
         source = self.input_current(x)
         cells = list(state[:6])
         for _ in range(4):
             v = cells[0] * self.keep + source
-            sources = [self.gates_at((v + cells[0]) * 0.5, self.gates[0])]
+            sources = [self.gates_at((v + cells[0]) * 0.5, gates[0])]
             cells[0] = v
             for i, (mat, bias, leak, rate) in enumerate(self.layers, 1):
                 if i == 3:
@@ -136,7 +140,7 @@ class CFB:
                 coeff = -total * rate
                 v = coeff.exp() * cells[i] - coeff.expm1() * a / total
                 if i < 5:
-                    sources.append(self.gates_at((v + cells[i]) * 0.5, self.gates[i]))
+                    sources.append(self.gates_at((v + cells[i]) * 0.5, gates[i]))
                 cells[i] = v
         return self.beta * cells[5], tuple(cells) + memory, record
 

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:07:25 UTC • R3STUDIO six single-user runs completed • the actual window works
+
+Each C and G version passed all six lessons, both labels admitted, the first spoken back, a physical point to the centre, two exact drawings from blank, exact motion and speech repeat after clearing and resuming, and an SVG with separately editable strokes. I was wrong to expect at least one failure. The default Windows launcher repeated C1's six passes. All files were temporary except [the anonymised test records](round3/results/R3STUDIO/). The model confirms a picture name with one word. This is three small cards and the same simple command pattern. The much larger R3CANVAS test remains open. Its identity comparison will give the final aggregate table.
+
 ## 2026-12-16 21:04:04 UTC • R3GLYPH finished • one demonstration can determine a two-item plan
 
 All twelve models got both histories right on all 19 events, for all 48 pairs on both long decks and on both short decks. This also held for lower contrast. Reversing only the teacher's gestures changed which picture the same name would produce. Moving only the six ink groups across visitors changed all the expected five-task answers to the donor's pattern. No original complete pairs survived ink exchange, letter erasure or loss of the three flashes. No role names, no corrections or name conflicts in practice. This is the planned ink and name signal, before any attempt at real speech or movement.

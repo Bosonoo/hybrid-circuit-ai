@@ -6,6 +6,14 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3STUDIO • Teach two symbols in a local window
+
+[Open the guide](STUDIO.md) · [Launcher](Circuit%20Studio.cmd) · [Recorded speech and motion](results/R3STUDIO/) · [Test script](studio_test.py)
+
+Use **Run example** or draw and name your own picture. This is the actual asynchronous R3CANVAS circuit, U arm. Both C and G variants in all three seeds scored 6 / 6 on each of two admissions, name from sight, centre reached, two exact motifs in a blank drawing, exact save and restore, redraw and independent styling of the first stroke without changing either stroke's geometry or the neighbour's colour. Every run passed all six lessons together. I forecast at least one clear failure. These are small user-interface checks with three new motifs per card, two labels per lesson and one relation. They overlap the standard teaching syntax. The physical SVG groups reflect the model's presses, with XML produced by the app. New user gestures, arbitrary pictures and conversation are much harder questions.
+
+The launcher also ran C1 with `--test`. The grade in each raw file can be reconstructed by `grade` in the test script. Run `studio_test.py --jobs C1 G1 C2 G2 C3 G3` to repeat on the original CPU setup, then `studio_test.py --report` with the corresponding R3CANVAS files for the additional identity check. All UI checks used isolated temporary data. Saves in normal use are private unencrypted numeric snapshots.
+
 ## R3GLYPH • A picture learns a name from a gesture
 
 [What the network did](results/R3GLYPH/per_panel.csv) · [Direct supervision comparison](results/R3GLYPH/effects.csv) · [Mechanism](glyph_cell.py) · [Lesson](glyph_world.py)

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3STUDIO](round3/results/R3STUDIO/) Single-person teaching window. All checks together across **6 / 6 / 6** of six lessons in both families, including exact ink, spoken names, motion after restoring and editable SVG groups. [Local guide](round3/STUDIO.md).
+
 - [R3GLYPH](round3/results/R3GLYPH/per_panel.csv) From three teaching gestures, all 48 / 48 / 48 pairs of full 19-turn plans correct on each ordinary panel in all four arms. New-wording five-task pairs CU **33 / 47 / 41** both sets, CA 42 / 48 / 47, GU 34 / 44 / 39 and 34 / 45 / 39, GA 41 / 48 / 33. Three separate disconnections took the original joint rate to zero.
 
 - [R3ZR](round3/results/R3ZR/paired.csv) One familiar admission sound. Every one of 64 pairs on each of six fresh sets answered all nine turns correctly in each family. Panels passed including three replays, **9 / 9 / 9 C and G** from 9 / 9 / 2. All 768 / 768 / 768 invented-name queries right on [longer visits](round3/results/R3ZR/per_panel.csv). C3 counts there 77.60%.

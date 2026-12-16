@@ -130,9 +130,9 @@ def grade(code=CODE,salts=SALTS,design=Visit,verify=parts,size=301574+6144):
                     for u in ("cut","exchange"):
                         if law=="live" and u in scores:
                             v["drop_"+u]=v["pair_sequence"]-scores[u]["pair_sequence"]
-                        else:
-                            meta["drop_"+u]=""
                     panel=stats(v,meta,*bars(k,law),intervals)
+                    panel.setdefault("drop_cut","")
+                    panel.setdefault("drop_exchange","")
                     panels.append(panel)
                     print(tag,s,k,law,round(panel["pair_joint"],2),panel["failed"])
     write(root/"per_panel.csv",panels)

@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3PORT](round3/results/R3PORT/per_panel.csv) • Choice memory joined to speech and hand. Familiar answer after a rename and reload 100 / 100 / 100% and donor answer on swapping just those links 100 / 100 / 100 in both. Reworded recall C 75 / 62.5 / 62.5, G 68.75 / 43.75 / 68.75. Pair trips and drawings 0 / 0 / 0 in both.
+
+- [R3PHRASE](round3/results/R3PHRASE/per_panel.csv) • Regrade deep by held wording. Question 5 silent CW 100 / 100 / 100%, GW 92.39 / 100 / 100. All other seven question forms got a response every time. Every CW has at least one misleading statement type with majority erroneous opening.
+
 - [R3FOLIOR](round3/results/R3FOLIOR/per_panel.csv) • Infer mutually exclusive word groups, then train the write decision. Sixteen held combinations final 100 / 100 / 100% for C and G, vs CP 51.37 / 54.61 / 46.46, GP 45.87 / 50.46 / 46.78. Reworded long C 69.90 / 48.51 / 55.62 and G 79.88 / 51.32 / 81.35. Both key banks necessary, strict fresh pass missed.
 
 - [R3CURRENTR](round3/results/R3CURRENTR/per_panel.csv) • Revised Current Lab passes 13 / 13 / 13 of 13 in C and G, including moving signs, resuming the pending request and drawing offscreen. New default, old saves still available.

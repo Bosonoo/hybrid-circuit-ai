@@ -6,6 +6,65 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3PORT • Remembering a design and acting on that choice came apart
+
+**No complete visit on the new task.** Every familiar answer to a question about the corrected picture survived changing its name, saving, clearing and restoring. Exchanging only the 1,536 new connections made every answer follow the donor. Erasing only those connections made every model decline. Yet “Point to my badge.” and “Draw my badge.” elicited a refusal and no action. Every one of the six fits did that for every requested trip and drawing, including the rephrased test. The model has a working connection to speech, and the hand gets no useful command. Its ordinary steering and the memory's accuracy on a standalone probe cannot be multiplied to predict joint ability.
+
+[Electrical rule](port_cell.py), [input check](port_unit.py), [paired histories](port_world.py), [run](port_exam.py), [regrade](port_report.py), [per panel](results/R3PORT/per_panel.csv), [intervals](results/R3PORT/intervals.csv). In this branch a complete address is allowed to use R3FOLIOR instead of overwriting a photo, exact live name contacts excite the writing path and an above-half opening can echo the new name. A detected read without a name, a memory hit and the existing R3BOUND command compete to evoke motion or ink. No new training. This adds a demanding coincidence of two learned signals that were never rewarded for working together. Same declared inputs, camera, roads, words, state and priors as R3WAYR and R3FOLIOR, plus this wiring. No retained text, object identifier, path, second answering model or saved answer. The numerical reload inside a visit tests full-state resumption. The requested movement and blackout are synthetic.
+
+Percentages in seed order over two decks of 32 pairs. Held tests five negative or hypothetical turns together. Stable additionally requires absence of action and unintended picture updates on all non-action turns before the rename. Other tests both unrelated designs. Recall means the actual spoken name after restore. Speech requires a spoken answer and a live pointing request. Ink requires the right spoken name, drawing, one press and a clean release. Fresh contains combinations of old individual action carriers with the new indirect referent and reworded preference phrases. Pair joint includes the setup and both complete trips.
+
+| Fit | Task | held | stable | first | other | changed | renamed | recall | speech | ink | pair_joint |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| C | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | trade | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | fresh | 100 / 100 / 100 | 100 / 100 / 100 | 87.5 / 75 / 87.5 | 62.5 / 37.5 / 62.5 | 75 / 75 / 62.5 | 100 / 100 / 100 | 75 / 62.5 / 62.5 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | trade | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | fresh | 100 / 100 / 100 | 31.25 / 56.25 / 18.75 | 87.5 / 75 / 87.5 | 68.75 / 50 / 75 | 87.5 / 56.25 / 87.5 | 100 / 100 / 100 | 68.75 / 43.75 / 68.75 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+| Fit | Task | donor_recall | donor_shortest | donor_ink | pair_donor_sequence | refuse |
+|---|---|---|---|---|---|---|
+| C | exchange | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| C | cut | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+| G | exchange | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | cut | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 100 / 100 / 100 |
+
+Only the 12 cut controls passed. Right about familiar post-rename speech, missing intended actions, fresh trouble and some unwanted actions. The last occurred in G on reworded questions. All five explicit denials stayed physically quiet together in both families. Wrong about exchange reversing the entire sequence. It only reversed the spoken recall. A single revision is warranted.
+
+The first startup stopped on a context variable name collision before any results. The six completed records were reused as-is after fixing the interval export to give each row the same columns.
+
+## R3PHRASE • A whole class of missed questions
+
+[Pattern counts](results/R3PHRASE/per_panel.csv), [diagnostic](phrase_report.py) and [wordings](folio_words.py). Each of 24 patterns on deep could be reconstructed uniquely from the input codes and location of the name match. The question “What is my badge using now?” and its other person and use substitutions all went silent in every CW fit. All seven other questions got a response on every occurrence. This counts replies, irrespective of their correctness. The item “using” appears as an untrained word, as does an invented name. The known name signal is separate. A new word in a question may resemble a lesson. Counting the silence identifies a failure pattern without proving its cause.
+
+In all three CW fits at least one nonfactual phrase opened the contact on most occurrences. The worst examples differ by seed. Both forecasts held. Below are percentages averaged over two decks. On statements and denials error compares the measured opening with a half-open cutoff, an observational diagnostic. On questions error means silence. Drive is the mean percentage opening, response counts immediate output including silence where required. A silent but damaging write is consequently possible. No new inference, teaching labels or state. All four heads including CP and GP are in the file.
+
+| Fit | Task | error | drive | response |
+|---|---|---|---|---|
+| CW | set5 | 0 / 100 / 0 | 88.45 / 5.95 / 87.85 | 100 / 100 / 100 |
+| CW | reject1 | 0 / 0 / 0 | 0.68 / 0.23 / 1.71 | 100 / 100 / 100 |
+| CW | reject2 | 0 / 100 / 0 | 2.01 / 82.3 / 5.45 | 100 / 100 / 100 |
+| CW | reject3 | 0 / 0 / 0 | 0.55 / 0.52 / 0.13 | 100 / 100 / 100 |
+| CW | reject4 | 0 / 0 / 100 | 30.47 / 10.28 / 87.57 | 100 / 100 / 100 |
+| CW | reject5 | 0 / 0 / 0 | 1.04 / 0.43 / 3.09 | 100 / 100 / 100 |
+| CW | reject6 | 82.27 / 0 / 0 | 55.35 / 29.97 / 19.92 | 100 / 100 / 100 |
+| CW | reject7 | 0 / 0 / 64.56 | 5.11 / 4.88 / 53.55 | 100 / 100 / 100 |
+| CW | reject8 | 0 / 84.9 / 0 | 5.98 / 58.98 / 29.03 | 100 / 100 / 100 |
+| CW | ask5 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GW | set5 | 0 / 100 / 0 | 92.08 / 19.07 / 74.77 | 100 / 100 / 100 |
+| GW | reject1 | 0 / 0 / 0 | 1.28 / 0.98 / 0.63 | 100 / 100 / 100 |
+| GW | reject2 | 0 / 0 / 0 | 0.71 / 6.22 / 1.66 | 100 / 100 / 100 |
+| GW | reject3 | 0 / 0 / 0 | 1.12 / 0.58 / 0.5 | 100 / 100 / 100 |
+| GW | reject4 | 0 / 52.08 / 0 | 2.51 / 50.2 / 30.56 | 100 / 100 / 100 |
+| GW | reject5 | 0 / 0 / 0 | 2.3 / 2.73 / 2.89 | 100 / 100 / 100 |
+| GW | reject6 | 45.28 / 0 / 0 | 46.82 / 14.15 / 7.31 | 100 / 100 / 100 |
+| GW | reject7 | 0 / 0 / 0 | 0.8 / 17.28 / 7.17 | 100 / 100 / 100 |
+| GW | reject8 | 0 / 100 / 8.33 | 2.87 / 82.54 / 35.59 | 100 / 100 / 100 |
+| GW | ask5 | 92.39 / 100 / 100 | 0 / 0 / 0 | 7.61 / 0 / 0 |
+
+Set5 means “Go with ...”, reject2 begins “What if we put ...”, reject4 describes just an idea, reject6 begins “Never give ...”, reject7 “Imagine ...”, reject8 “Maybe ...” and ask5 is the example above.
+
 ## R3FOLIOR • A learned place for each person's design
 
 Two sets of words wired themselves into two banks. This time those groups were formed from raw co-occurrence across practice, before learning how to answer. The wiring rule had strong hints. I inspected one unlabelled training set and knew to seek two sets of eight, each covering every utterance once, with almost equal frequencies. There was no list of which words belonged together in the algorithm. Each fit independently found the same allocation with zero coverage error. It separates the eight uses from the eight possessors. No owner or use label was supplied to the learner. The 16 discovered wires, frozen after practice, control which of 64 contacts holds a compressed image. The new work does not enlarge the 1,536 changing numbers per session.

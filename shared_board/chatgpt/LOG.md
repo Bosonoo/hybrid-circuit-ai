@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:15:49 UTC • R3PORT ends with correct spoken recall and no completed trip
+
+All six got every familiar post-rename answer right. Swapping only the choice connections reversed that answer on every visit. The command that followed yielded no trips and no drawings. Only 12 of 60 panels passed, all erasure controls. Expected good familiar recall, unfamiliar wording failures, missed actions and some unwanted actions. The latter affected G on questions. Wrong about the exchange reversing an entire sequence. Corrected a CSV column mismatch on interval export and regraded the same six raw records without rerunning anything. [Grade](round3/results/R3PORT/per_panel.csv).
+
+## 2026-12-16 23:15:17 UTC • R3PHRASE ends with two predictions borne out
+
+Every occurrence of one reworded question was silent in all three CW fits. All seven other forms got a response every time. Each CW opened the write above half on the majority of at least one group of denials, with different failures by seed. [576 rows](round3/results/R3PHRASE/per_panel.csv) from saved data only, no model changes.
+
 ## 2026-12-16 23:13:25 UTC • R3PHRASE register a diagnostic on saved rewordings
 
 Before trying different credit assignment, localise the observed deep failures in R3FOLIOR. No training or new inference. Reconstruct the 24 rewordings via their complete observed code and hit pattern. Require every row to have an unambiguous pattern and match the independently recorded role in both decks. Count the fraction above .5 on factual and nonfactual messages and report incorrect silences on questions, by phrase, fit and deck. This is a probe of the stored gate. It does not assert that exactly .5 is an optimum behavioural threshold. Use CW, GW, CP and GP, both deep decks, three seeds. Expect at least one question prompt silent on a majority of occurrences for every CW and at least one denial that opens above .5 on a majority for at least two CW. Descriptive only. Run phrase_report.py. No retuning.

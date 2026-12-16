@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:46:09 UTC • R3CANVAS ended. All ordinary picture tasks in C, major interference with ordinary talk.
+
+C 64 / 64 / 64 on all five main tasks in the long paired sets, G 64 / 58 / 58. Including all other speech and activity C 64 / 64 / 28 and G 64 / 27 / 58 of 64. No physical motion in the separate ordinary conversations, yet all seeds lose older skills. The expected miss on novel refusals did happen. [Files](round3/results/R3CANVAS/). All earlier R3STUDIO button results passed independent signature checks.
+
 ## 2026-12-16 21:40:43 UTC • R3SHIFT register a moving cursor under continuous optical changes
 
 New question after R3FLOODR. Can the continuous field take one real step per tick through noisy sensor input, back up after a turn becomes wrong, and recover from flashes while doing it? The earlier fixed-policy test was already closed. No further training. Use the strongest channel model from each of the original three C and three GRU pairs. No average variant or selection by seed. Grade new paths, 48 paired rings per salt 105763 and 917963 per case. Same two noisy images except at the distant gates. Each frame adds up to .013 jitter. A trial has 220 beats. Every beat advances the actual simulation even when the model stays still. No route can be looked up from the examiner.

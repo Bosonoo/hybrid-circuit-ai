@@ -6,6 +6,38 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3CANVAS • Same learned name in speech, sight and actual strokes
+
+The more demanding test of the [window](STUDIO.md). This time it has to live through both sides of 32 pairs of 26-turn visits per condition and deck. Both people tell it the same names. The position of a teaching gesture is the difference. We change positions, remove the display, change a name and ask for combinations in both orders. Every spoken letter comes from the v1.1 speaker with feedback, and every point and line must be executed and released. One integrated numerical state, no history lookup or examiner-supplied roles. Handwired help includes the sensor tiles and dot, word encoding, common admission sound, temporary eighth speaking context, visual name pulse, fixed point motion, taught topic and spelling alignment, and the ink dynamics. C versus G compares matched additions to the **same** speaker and common physical design. The ordinary comparator is the original R3ZR with zero learned personal weights in the same R3SLOW implementation.
+
+| Model | Condition | Set | identify | point | draw | order | task | complete | paint_ok | follow |
+|---|---|---|---|---|---|---|---|---|---|---|
+| C | long | 578257 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 46.88 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | long | 392299 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 40.63 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | short | 578257 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 43.75 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | short | 392299 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 40.63 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | wording | 578257 | 87.5 / 100 / 100 | 75 / 100 / 87.5 | 87.5 / 100 / 100 | 84.38 / 96.88 / 96.88 | 71.88 / 96.88 / 84.38 | 59.38 / 96.88 / 40.63 | 92.5 / 98.75 / 98.75 | 100 / 100 / 100 |
+| C | wording | 392299 | 87.5 / 100 / 100 | 75 / 100 / 87.5 | 87.5 / 100 / 100 | 84.38 / 96.88 / 96.88 | 71.88 / 96.88 / 84.38 | 59.38 / 96.88 / 31.25 | 92.5 / 98.75 / 98.75 | 100 / 100 / 100 |
+| G | long | 578257 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 84.38 / 84.38 | 100 / 84.38 / 84.38 | 100 / 84.38 / 84.38 | 100 / 43.75 / 84.38 | 100 / 89.06 / 89.06 | 100 / 100 / 100 |
+| G | long | 392299 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 96.88 / 96.88 | 100 / 96.88 / 96.88 | 100 / 96.88 / 96.88 | 100 / 40.63 / 96.88 | 100 / 97.81 / 97.81 | 100 / 100 / 100 |
+| G | short | 578257 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 84.38 / 84.38 | 100 / 84.38 / 84.38 | 100 / 84.38 / 84.38 | 100 / 43.75 / 81.25 | 100 / 89.06 / 89.06 | 100 / 100 / 100 |
+| G | short | 392299 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 96.88 / 96.88 | 100 / 96.88 / 96.88 | 100 / 96.88 / 96.88 | 100 / 40.63 / 96.88 | 100 / 97.81 / 97.81 | 100 / 100 / 100 |
+| G | wording | 578257 | 100 / 100 / 100 | 87.5 / 100 / 87.5 | 100 / 84.38 / 84.38 | 87.5 / 78.13 / 81.25 | 75 / 78.13 / 75 | 75 / 40.63 / 75 | 95 / 86.56 / 87.81 | 100 / 100 / 100 |
+| G | wording | 392299 | 100 / 100 / 100 | 87.5 / 100 / 87.5 | 100 / 96.88 / 96.88 | 87.5 / 90.63 / 93.75 | 75 / 90.63 / 81.25 | 75 / 37.5 / 81.25 | 95 / 95.31 / 96.56 | 100 / 100 / 100 |
+
+Values are percentages in seed order 1 / 2 / 3. Task requires both people to speak and execute **all five** main requests, complete also requires the rest including the light and follow-up. Paint_ok measures finished strokes meeting the coverage and stray limits over wanted drawings individually. In long the C3 lamp introduction and later check each succeeded in 15/32 and 13/32 pairs. The zero word error on the central tasks would hide this. C1 pointed correctly in only 24/32 pairs and refused the novel image correctly in 28/32 on each unfamiliar wording set. The forecast was right, including the voice miss. On long all C seeds switched perfectly with a swap of just the visual pixels and fell from 100% to zero on their own task. Removing the name signal or withholding the gestures also took that score to zero.
+
+| Model | Condition | Set | motion | capture | older_draw | now_draw | delta_cup | delta_name | delta_all |
+|---|---|---|---|---|---|---|---|---|---|
+| C | ordinary | 578257 | 0 / 0 / 0 | 1.95 / 6.9 / 7.65 | 94.79 / 88.54 / 100 | 18.75 / 0 / 6.25 | 0 / -100 / -97.66 | 0 / 0 / 0 | -8.53 / -14.68 / -16.86 |
+| C | ordinary | 392299 | 0 / 0 / 0 | 1.95 / 6.9 / 7.55 | 95.31 / 89.06 / 100 | 18.75 / 0 / 6.25 | 0 / -99.22 / -99.22 | 0 / 0 / 0 | -8.56 / -14.68 / -16.86 |
+| G | ordinary | 578257 | 0 / 0 / 0 | 2.12 / 6.74 / 2.51 | 82.29 / 88.54 / 100 | 25 / 25 / 18.75 | -27.34 / -100 / -26.56 | 0 / 0 / 0 | -7.88 / -12.99 / -10.19 |
+| G | ordinary | 392299 | 0 / 0 / 0 | 2.31 / 6.64 / 2.7 | 82.81 / 89.06 / 100 | 25 / 25 / 18.75 | -35.16 / -99.22 / -35.94 | 0 / 0 / 0 | -8.43 / -12.73 / -10.55 |
+
+This is a separate 48-turn test, 64 people per seed and deck. Capture measures ordinary lines routed to the new picture path. Motion counts actual movement. Draw is the older spoken pen code. Even when the cursor stays still, a few captured instructions can spoil a much later answer. In the C1 saved record, 48 out of 48 lines asking to make the existing picture big, medium or tiny are captured in both sets. In C2 all 128 questions about the ball in each set are captured. Name scores stayed unchanged. Every retention panel failed. Earlier forecasts about good ordinary pictures, a wording miss, transfer and retention held. We need a way for both established commands and deferred actions to coexist with the new picture language.
+
+[Model](canvas_cell.py) · [Session](canvas_runtime.py) · [Test](canvas_exam.py) · [Independent replay](canvas_report.py) · [Scores](results/R3CANVAS/per_panel.csv) · [Ordinary retention](results/R3CANVAS/retention.csv) · [Intervals](results/R3CANVAS/intervals.csv) · [Original window check, now cross-checked against the six model signatures](results/R3STUDIO/per_panel.csv). All calls operate on the generated screen.
+
 ## R3GLYPHR • Let every word briefly touch memory
 
 “Draw whichever you remember” needs a selection **before** drawing. Two otherwise identical sessions have heard different names while seeing a teaching gesture. They now get identical requests containing both names in both orders. Four independent outputs must all be correct to count a pair. With live return current L, each candidate gets a read of existing spelling contacts during listening. With D those six channels are dark throughout practice and testing. The final lookup is still present. In a second control, cut the returning current only at test time after the teaching phase. No new target for finding a familiar word. These are predictions of exact ink and name signals, **before** speaking aloud or executing a movement.

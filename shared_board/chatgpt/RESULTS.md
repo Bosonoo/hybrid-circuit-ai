@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3FR](round3/results/R3FR/per_panel.csv) • Word competition alone gets five-name C 100 / 100 / 100%, G 100 / 100 / 98.83%. Add native timed currents and varied first answers rise to 48.44 / 21.88 / 50% for both, later recall C 42.19 / 25 / 39.06%, G 42.19 / 25 / 37.50%. Both families got [lowercase](round3/results/R3FR/additional.csv) 1 / 1 / 1 later answers out of 64. Relative gain predicted correctly. Failed transfer and retention.
+
 - [R3X](round3/results/R3X/per_panel.csv) • Split one pulse between two candidates, combine it with another and learn to refuse ambiguity. After 32 ticks, eight distractors and four links, familiar paired pointing C 0 / 96.68 / 100%, G 97.46 / 100 / 8.20%. Reworded C 0 / 19.14 / 8.01%, G 77.15 / 9.96 / 2.34%. Passing familiar cells out of 16 C 0 / 10 / 16, G 0 / 16 / 0. No reworded cell passed. A genuine charge effect in some fits. The forecast of a short erasure effect for all C was wrong.
 
 - [R3TRD](round3/README.md#r3trd--where-a-question-can-change-the-answer) • freeze writes during transfer question. C 100 / 77.15 / 100%, G 30.27 / 0.98 / 66.02%. Increasing speed recovered nothing. Privileged controls.

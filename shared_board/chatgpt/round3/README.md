@@ -6,6 +6,54 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FR • Make the original speech circuit sensitive to the stage of a sentence
+
+This is the single R3F revision. A is unchanged local v1.1. X is R3UR. T uses the same scoped memory as X but learns a new selector with word-sized inputs. F adds trained currents at native thresholds and link controls during five event phases. C and G change only the word learner. Both use the same native CFB and bank update. Outputs are exact free continuations including punctuation and case. The location and drawing scores below are text continuations, not the three-card task. The same three seeds and matched streams fit each pair. Read every cell as percent by seed 1 / 2 / 3.
+
+| Setting | first | edit | recall | missing | names | draw | cup | mixed | ordinary | reworded | independent | refusal | correction |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A | 6.25 / 1.56 / 12.50 | 51.56 / 18.75 / 60.94 | 14.06 / 3.13 / 12.50 | 71.88 / 70.31 / 62.50 | 22.27 / 18.10 / 17.45 | 95.31 / 69.79 / 100.00 | 92.97 / 74.22 / 98.44 | 86.16 / 82.29 / 82.29 | 49.22 / 50.00 / 50.00 | 10.16 / 0.78 / 12.50 | 3.13 / 3.44 / 5.63 | 85.94 / 82.81 / 70.31 | 31.25 / 31.25 / 48.44 |
+| CX | 3.13 / 1.56 / 9.38 | 53.13 / 17.19 / 64.06 | 7.81 / 0.00 / 6.25 | 73.44 / 70.31 / 68.75 | 95.18 / 97.79 / 92.58 | 95.31 / 90.63 / 100.00 | 94.53 / 99.22 / 99.22 | 87.20 / 84.38 / 85.42 | 95.31 / 96.88 / 78.13 | 21.88 / 1.56 / 16.41 | 14.38 / 11.25 / 21.56 | 85.94 / 81.25 / 84.38 | 23.44 / 25.00 / 29.69 |
+| CT | 6.25 / 1.56 / 10.94 | 51.56 / 18.75 / 62.50 | 15.63 / 4.69 / 17.19 | 73.44 / 73.44 / 73.44 | 100.00 / 100.00 / 100.00 | 95.31 / 90.63 / 100.00 | 94.53 / 99.22 / 99.22 | 88.54 / 85.86 / 85.86 | 100.00 / 100.00 / 100.00 | 23.44 / 1.56 / 23.44 | 15.63 / 18.13 / 25.94 | 85.94 / 85.94 / 85.94 | 26.56 / 31.25 / 53.13 |
+| CF | 48.44 / 21.88 / 50.00 | 68.75 / 35.94 / 81.25 | 42.19 / 25.00 / 39.06 | 76.56 / 98.44 / 79.69 | 99.61 / 100.00 / 100.00 | 100.00 / 81.77 / 100.00 | 89.84 / 95.31 / 100.00 | 88.39 / 86.01 / 86.31 | 100.00 / 100.00 / 100.00 | 89.84 / 88.28 / 100.00 | 60.63 / 64.38 / 50.00 | 93.75 / 95.31 / 93.75 | 67.19 / 65.63 / 62.50 |
+| GX | 6.25 / 0.00 / 9.38 | 51.56 / 20.31 / 56.25 | 15.63 / 0.00 / 10.94 | 73.44 / 70.31 / 73.44 | 100.00 / 96.88 / 100.00 | 95.31 / 90.63 / 100.00 | 94.53 / 99.22 / 99.22 | 88.84 / 84.52 / 84.82 | 100.00 / 93.75 / 100.00 | 23.44 / 2.34 / 23.44 | 15.63 / 11.25 / 25.00 | 85.94 / 81.25 / 85.94 | 26.56 / 23.44 / 46.88 |
+| GT | 6.25 / 1.56 / 10.94 | 51.56 / 18.75 / 62.50 | 15.63 / 4.69 / 14.06 | 73.44 / 73.44 / 73.44 | 100.00 / 100.00 / 98.83 | 82.81 / 90.63 / 100.00 | 95.31 / 99.22 / 99.22 | 84.82 / 85.12 / 85.86 | 100.00 / 100.00 / 99.22 | 23.44 / 1.56 / 22.66 | 15.63 / 18.13 / 25.94 | 85.94 / 85.94 / 85.94 | 26.56 / 31.25 / 53.13 |
+| GF | 48.44 / 21.88 / 50.00 | 68.75 / 35.94 / 81.25 | 42.19 / 25.00 / 37.50 | 76.56 / 98.44 / 79.69 | 99.61 / 100.00 / 98.83 | 87.50 / 81.77 / 100.00 | 89.84 / 95.31 / 100.00 | 84.38 / 85.12 / 86.46 | 100.00 / 100.00 / 99.22 | 89.84 / 88.28 / 99.22 | 60.63 / 64.38 / 48.75 | 93.75 / 95.31 / 93.75 | 67.19 / 65.63 / 62.50 |
+
+The six-line test introduces one fact with a fresh wording, asks for it, edits it, asks about someone missing, exchanges a courtesy and asks again. Edit scores the whole acknowledgement. First and recall demand the full fact. A separate five-name test puts 48 messages in each of 64 sessions. The mixed column counts previously given facts in the reference generator. Ordinary and reworded are the two-name test. The last three columns use the independent question set.
+
+### Additional new forms, ordinary capitalization
+
+| Setting | first | edit | recall | missing |
+|---|---|---|---|---|
+| A | 0.00 / 1.56 / 0.00 | 9.38 / 4.69 / 32.81 | 3.13 / 1.56 / 4.69 | 67.19 / 67.19 / 67.19 |
+| CX | 0.00 / 0.00 / 0.00 | 10.94 / 4.69 / 35.94 | 0.00 / 1.56 / 4.69 | 67.19 / 67.19 / 67.19 |
+| CT | 0.00 / 1.56 / 0.00 | 9.38 / 4.69 / 32.81 | 0.00 / 1.56 / 4.69 | 67.19 / 67.19 / 67.19 |
+| CF | 53.13 / 15.63 / 40.63 | 35.94 / 3.13 / 46.88 | 18.75 / 0.00 / 31.25 | 78.13 / 76.56 / 76.56 |
+| GX | 0.00 / 1.56 / 0.00 | 10.94 / 4.69 / 34.38 | 0.00 / 1.56 / 3.13 | 67.19 / 67.19 / 67.19 |
+| GT | 0.00 / 1.56 / 0.00 | 9.38 / 4.69 / 34.38 | 0.00 / 1.56 / 6.25 | 67.19 / 67.19 / 67.19 |
+| GF | 53.13 / 15.63 / 39.06 | 35.94 / 3.13 / 48.44 | 18.75 / 0.00 / 34.38 | 78.13 / 76.56 / 79.69 |
+
+### Same forms, lowercase input names
+
+| Setting | first | edit | recall | missing |
+|---|---|---|---|---|
+| A | 0.00 / 0.00 / 0.00 | 0.00 / 3.13 / 1.56 | 0.00 / 1.56 / 0.00 | 67.19 / 67.19 / 67.19 |
+| CX | 0.00 / 0.00 / 0.00 | 0.00 / 3.13 / 4.69 | 0.00 / 1.56 / 0.00 | 67.19 / 67.19 / 67.19 |
+| CT | 0.00 / 0.00 / 0.00 | 0.00 / 3.13 / 1.56 | 0.00 / 1.56 / 0.00 | 67.19 / 67.19 / 67.19 |
+| CF | 4.69 / 0.00 / 0.00 | 0.00 / 1.56 / 1.56 | 1.56 / 1.56 / 1.56 | 78.13 / 76.56 / 75.00 |
+| GX | 0.00 / 0.00 / 0.00 | 0.00 / 3.13 / 1.56 | 0.00 / 1.56 / 0.00 | 67.19 / 67.19 / 67.19 |
+| GT | 0.00 / 0.00 / 0.00 | 0.00 / 3.13 / 1.56 | 0.00 / 1.56 / 0.00 | 67.19 / 67.19 / 67.19 |
+| GF | 4.69 / 0.00 / 0.00 | 0.00 / 1.56 / 1.56 | 1.56 / 1.56 / 1.56 | 78.13 / 76.56 / 76.56 |
+
+The new first and later gains against X exceeded 20 points per seed on the primary six-line test. All failed the absolute levels. Lowercase destroys most of the improvement even if output comparison ignores case. Only 1 / 1 / 1 of 64 later answers per family matches that way. Earlier skill can fall. C1 lost more than four points on cups and C2 more than eight points on drawing. The T result is a cleaner change for ordinary five-name recall. This does not solve varied conversation. [All panels](results/R3FR/per_panel.csv), [extra](results/R3FR/additional.csv), [free replies, decisions and logs](results/R3FR/).
+
+### Priors, labels and recipe
+
+The existing R3UR machinery includes the seven-way competition, spare eighth context, symmetric training on surviving last words, per-message winner, local write, reset wires and the original 6,144 changing links per context. T handles at most 16 runs of up to 12 letters. Its 17,328 C or 17,408 G parameters are trained only with the target word matching the end of an earlier line. No supplied question address. F gives a very strong cue from a noninitial capital followed by a lowercase letter. That signal and the input/answer boundary select the applicable phase. The model holds the onset and phase counter. The 7 × 5 × 2,150 extra trainable offsets use only the character answer loss on mixed practice, with the selector frozen. The original unmodified letters go in and all spoken letters feed back. No second speaker, external transcript, retrieved response or runtime list of roles or values. These synthetic tasks have six known role words and the native circuit had already seen the 16 names reserved from the new lessons.
+
+Use the local reference and archive. Run `timed_words.py C1 G1 C2 G2 C3 G3` on CPU, then `timed_train.py TAG --laptop` for each tag on CUDA. The first stage gets 1,000 AdamW updates of 8 histories of 20 lines, rate .004, decay .0002, clip 2. Second stage gets 1,500 updates of 16 × 48 characters at .003 falling to .0003, decay .0001, clip 1. Use `timed_test.py --seed 1 2 3`, then `timed_test.py --report` to verify the saved replies and build the tables. Private files stay under R3FR. The log records the controls and forecasts.
+
 ## R3X • Let an unfinished thought meet a new clue
 
 The only answer consistent with two names is their shared picture. The three pictures, invented words, graph, order, phrasing, filler names and screen positions change. In one test changing just the first clue changes the right answer. In the other test only the later clue changes. A repeated clue still has two valid answers. The proper response in this case is to decline. An explicit change of mind instead asks for just one target.

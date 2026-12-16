@@ -6,6 +6,29 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3I • an interrupted mouse command
+
+[Listener](intent_unit.py) · [Practice data](intent_practice.py) · [Fit](intent_train.py) · [Full model](intent_live.py) · [Reserved forms](intent_panel.py) · [Trajectories](intent_test.py) · [Count verification](intent_report.py) · [Full table](results/R3I/per_panel.csv)
+
+Run `intent_panel.py`, `intent_train.py --smoke`, `intent_train.py C1 G1 C2 G2 C3 G3`, `intent_test.py --smoke`, then `intent_test.py C1 G1 C2 G2 C3 G3 --laptop` and `intent_report.py`. Practice-only `intent_calibration.py` measures the drive of the original hand. As elsewhere use the private round-two directory for the B1 weights. The training entry point uses the private round-three root. CPU fits, local CUDA exams, one thread. No desktop control.
+
+A is R3HR at 12 ticks, F adds 102,764 parameters in C and 102,756 in G. The new token layer receives raw spellings. Four learned pooled signals feed a recurrent command current. The existing spectral receptors and hand run with this drive in competition with the normal drive. The new contact layer sees eight saturating distance scales and the existing visual mass. Extra supervision includes the final action, moving or pressing, target colour and synthetic pressure sequences scoring a brief contact after approach. No hidden operation ID at use. Training uses 1,200 steps of 64 three-message histories and 64 pressure courses of 84 ticks, AdamW .003, decay .0001, clip 2, same inputs for both architectures by seed. The release, colour coding, contact interfaces, pressure discharge, two clocks and permission to yield or inhibit are all design choices. No external state.
+
+B1i has 192 paired click and point histories per panel and timing. O continues normally, S is a familiar stop, W a held-out stop, E an explicit change and I a new target without the verb. Both tasks start from the same display and receive the same I. Waiting shows no target for 45 ticks, moving shows it for four before the interruption. A premature press or any movement while waiting invalidates the trial. Fresh also checks a colour edit after cancellation and switching only the new intention across paired histories. U is the independent B1 mixed visit at 612331 and 507023. See [registration](../LOG.md) for thresholds and [published bits](results/R3I/) for the controls. Below, percentages require both members correct. Each stop also requires zero contacts.
+
+| Model | Questions | When | O | S | W | E | I | all_five |
+|---|---|---|---|---|---|---|---|---|
+| CF | original | moving | 0 / 0 / 100 | 100 / 100 / 100 | 100 / 100 / 92.71 | 0 / 0 / 100 | 0 / 0 / 100 | 0 / 0 / 92.71 |
+| CF | original | waiting | 0 / 0 / 100 | 100 / 100 / 100 | 100 / 100 / 92.19 | 0 / 0 / 100 | 0 / 0 / 100 | 0 / 0 / 92.19 |
+| CF | fresh | moving | 0 / 0 / 100 | 100 / 100 / 100 | 79.69 / 87.50 / 84.38 | 0 / 0 / 100 | 0 / 0 / 58.85 | 0 / 0 / 50 |
+| CF | fresh | waiting | 0 / 0 / 100 | 100 / 100 / 100 | 79.69 / 87.50 / 84.38 | 0 / 0 / 100 | 0 / 0 / 58.85 | 0 / 0 / 50 |
+| GF | original | moving | 92.71 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 90.10 / 0 / 0 | 90.10 / 0 / 0 | 84.38 / 0 / 0 |
+| GF | original | waiting | 0 / 0 / 0 | 7.81 / 100 / 100 | 7.81 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GF | fresh | moving | 93.75 / 0 / 0 | 100 / 100 / 100 | 87.50 / 100 / 99.48 | 85.42 / 0 / 0 | 38.02 / 0 / 0 | 31.77 / 0 / 0 |
+| GF | fresh | waiting | 0 / 0 / 0 | 9.90 / 100 / 100 | 9.38 / 100 / 99.48 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+Every S/W contact count was zero for F. Stillness was not reliable. Only G1 original moving passed the full interruption rule. Fresh moving loss after swapping the intention was C 0 / 0 / 58.85, G 38.02 / 0 / 0 points. U complete visits out of 128 fell from 109 / 123 / 128 to 0 / 0 / 84 C, 0 / 127 / 117 to 0 / 0 / 0 G. The word layer also disrupted drawings. [Four practice commands](intent_calibration.py) showed mean raw movement drives C −3.587 / −3.466 / +3.937 and G +.633 / −.269 / −2.162. F used a fixed +4 on every seed. Exactly the four with a negative sign stayed put despite locating the target.
+
 ## R3BR • a real change and a possible one
 
 [Revised current and entry point](exchange_rails.py) · [Paired tests](exchange_test.py) · [Full scores and controls](results/R3BR/per_panel.csv) · [Decisions](results/R3BR/decisions.csv) · [Uncertainty](results/R3BR/intervals.json) · [All trials and training curves](results/R3BR/)

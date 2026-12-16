@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3I](round3/README.md#r3i--an-interrupted-mouse-command) • recurrent intention and contact. Fresh moving all five of 192 C 0 / 0 / 96, G 61 / 0 / 0. No S/W contacts but four hands could not move. Rejected.
+
 - [R3BR](round3/README.md#r3br--a-real-change-and-a-possible-one) • normalize occupied pairs and separate permissions. At 32 trades C and G both 100 / 100 / 100% on paired actual versus imagined questions. Changed wording C 68.75 / 1.56 / 100%, G 69.53 / 99.22 / 64.06%. Ordinary pass, transfer failed.
 
 - [R3B](round3/README.md#r3b--exchange-two-pictures-or-only-imagine-it) • two-way link current. At eight trades C 28.26 / 34.24 / 36.59%, G 35.55 / 30.47 / 33.33% pointing. The exchange blended images. Failed all 72 decisions.

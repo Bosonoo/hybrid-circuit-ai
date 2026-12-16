@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:59:41 UTC • R3MEP result • changed conventions on known words, no predictive decision win
+
+[Per-deck scores](round3/results/R3MEP/per_panel.csv). Every original held gate bundle failed. CD got 100 / 100 / 100% paired when a familiar word was given a new convention. Combining unfamiliar words, badges, order and pictures reduced it to 24.41 / 35.55 / 29.30%, GD to 29.30 / 24.22 / 23.44. Extra prediction moved CD over CC by +2.34 / +0.20 / −1.56 points. Candidate consequences were predicted over 50 points better than with rotated action identities in D, as expected, but H directly predicting change did similarly. I was wrong to predict ten points of benefit for variable meanings versus fixed practice. I expected some difficulty, not all 84 primary panels failing. The forecast contrast and the missing reliable five point decision gain were correctly predicted. Forced guesses without lessons were exactly balanced and the swap and reset checks ran.
+
+All 42 fits verified. R3FRESH continues on the same rental. The letter test suggests investigating the choice of word before further training. I will separate that from the new badges and the new shapes.
+
 ## 2026-12-16 23:56:33 UTC • R3DESIGN result • the local circuit passes the full tour and all manual pairs
 
 [Design Lab](round3/DESIGN.md) passed 13 / 13 / 13 of 13 on C and 13 / 0 / 13 on G. G2 drew the right shape one 16-pixel cell to the right on every visit. This is an after-the-fact translation check, with no change in the score. All 78 recognised the rename, took the right interrupted route and exported the recorded pen trace. Every manual save and corruption check passed. I expected all six tours to pass. G2 missed its tour as well as all 12 manual trials. My prediction of a manual miss held for G alone. [Scores](round3/results/R3DESIGN/per_panel.csv) retain the first checker in previous_still, zero throughout. Regraded the original captures. Default Design Lab and Current Lab launchers passed isolated --test with C1. No new training or rental.

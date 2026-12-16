@@ -80,7 +80,8 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   the pictures from memory more than the marks allow. Whether a five-million-number network pays the same has not been
   run.
 - Cost: 2 hours 19 minutes of the first machine, about USD 0.32. The machine holds pilot 8's and pilot 9's networks
-  (sha256 in NOTE 2); it is stopped, not destroyed, after this entry.
+  (sha256 in NOTE 2). It is not stopped yet: a chat program of the owner's is still open on it, so the stop waits
+  for his word (NOTE 3, 08:04 UTC). Its results and logs are packed there in one archive (sha256 f015e3c6...).
 
 ## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: done (01:46:35 UTC 16 Dec): V0, R1, R2, R3 hold; K1 fails. It tells a real thing from a drawing and draws its own clean drawing of it; the turns cost talk and never-practised pictures from memory. Next by the rule: half as many of these turns, with its own marks
 - Pass marks: `pass_marks_v1_pilot8.txt`, written 23:19 UTC before any run.

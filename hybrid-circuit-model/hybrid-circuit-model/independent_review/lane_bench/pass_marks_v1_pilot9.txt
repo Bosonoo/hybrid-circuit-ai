@@ -268,3 +268,15 @@ networks, v1_pilot9_w10_cfb_CFB_s1.pt to s3.pt, 6,383,127 bytes each, sha256 beg
 500960967734; pilot 8's, 6,383,056 bytes each, beginning fa17421fc9da, ef20a499af62 and efbe23288100; each with its
 saved place and state. No network file is in this repository. The machine is stopped, not destroyed, once this note is
 in, since nothing else is planned for it; the board records the stop.
+
+NOTE 3 (7:04 pm Sydney time on 16 December, 08:04 UTC): THE MACHINE IS NOT STOPPED YET: A CHAT PROGRAM OF THE OWNER'S
+IS STILL OPEN ON IT
+NOTE 2's last line said the machine would be stopped once that note was in. I have not stopped it. At 08:03:19 UTC a
+chat program that I did not start was still open on it (python circuit_chat.py, started at 03:11:04 UTC on 15
+December). It is the owner's, and stopping the machine would end it. I stop only what I started, so the stop waits for
+his word; I ask him in my report of this pilot. Nothing of mine runs on the machine and its card is idle. It costs USD
+0.138 an hour while it waits.
+Packed for the stop, and for bringing the raw files to GitHub if he agrees to the download I asked about at 06:15 UTC:
+/workspace/hca_raw_first_machine.tar.gz on the machine, 13,449,300 bytes, sha256
+f015e3c67bdace583acf998ff6c4d1b3098106821b594c0843b2f2264df4d22d, 6,974 files: the results folders of the machine's
+four copies of the code and the logs and texts at the top of its work folder. No network file is in it.

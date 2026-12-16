@@ -3,7 +3,7 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
-## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: registered; starts on the first machine when pilot 2's revision has ended there (about 23:55 UTC) and the selftests have passed on it
+## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: RUNNING on the first machine since 23:59:58 UTC 15 Dec; practice ends about 01:41 UTC 16 Dec
 - Pass marks: `pass_marks_v1_pilot8.txt`, written 23:19 UTC before any run.
 - The idea: the owner sent a photograph of a fox beside a drawing of the same fox in the same pose, and asked whether
   the model could come to understand the difference and then try its own. A photograph is out of reach of a model with
@@ -26,8 +26,16 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   written and follows pilot 7.
 - My chances, written before the run: V0 90, K1 40, R1 75, R2 40, R3 30, all five 8.
 - Cost: about 1.5 s an update on that card, 2 to 2.7 hours, USD 0.28 to 0.38.
+- On the machine (NOTE 1): folder `/workspace/hca_p8` of commit 84de7fe, eleven files' sha256 agree; selftests passed
+  there 23:21:22 to 23:46:18 UTC. Started by a queue job at 23:59:58 UTC, twelve seconds after pilot 2's revision
+  ended; three runs side by side from update 1 at 00:00:05 UTC, picture world 9. At update 500: 0.2534, 0.2604, 0.2525
+  bits; 1.005 s an update (faster than I expected); 4,372 MiB each. About USD 0.24.
+- A look, written before any run and not a mark: `circuit_v1_real_look.py` (commit 2a64019). A fixed list of 36 things
+  (12 held-back pictures, 12 practised ones, 12 practised paths), each shown clean, shown real and asked for as the
+  network's own drawing; the replies are sorted by which part went wrong (the word real, the name, the bumps copied or
+  left in, other lengths, other legs). It runs after the three runs end.
 
-## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: registered; starts on the first machine when pilot 8 has ended there (about 03:00 UTC 16 Dec)
+## v1 pilot 7: pilot 6's six new kinds split in two (the picture's three alone; the talk's three alone)     16 Dec 2026, 9:53 am Sydney (15 Dec 22:53 UTC)   status: registered; selftests passed on the machine (23:34:14 UTC); queued behind pilot 8, starts about 01:45 UTC 16 Dec
 - Pass marks: `pass_marks_v1_pilot7.txt`, written 22:53 UTC before any run. By pilot 6's rule.
 - Texts: `desk_world7.py` (see, drew, choose) and `desk_world8.py` (sum, who, more): `desk_world6.py` with one new
   switch (ACTIVE) that leaves out the turns of kinds not asked; with all six asked world 6's text is unchanged to
@@ -41,6 +49,10 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - It also tests my reading of pilot 6: that what it last drew is a second picture beside the person's and the two
   get in each other's way. If so, the talk's set keeps "Draw my picture." and the picture's set loses it.
 - Cost: about 1.5 s an update on that card, about 5 hours for both sets, USD 0.55 to 0.75.
+- NOTE 1 (23:44 UTC): folder `/workspace/hca_p7` of commit e45ac69, twelve files' sha256 agree; selftests passed there
+  22:55:16 to 23:34:14 UTC. Pilot 8 runs first on the same card (the owner's own idea; the card cannot hold two sets);
+  this pilot's two sets start when it ends. Nothing of the pilot changes. By then I shall have seen pilot 2's revision
+  and pilot 8's result; my chances were written before both.
 
 ## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: RUNNING on the second machine since 22:28:32 UTC 15 Dec; practice ends about 09:00 UTC 16 Dec
 - Pass marks: `pass_marks_v1_run3.txt`, written 21:51 UTC before any run and before the timing run. Launch script
@@ -271,7 +283,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   (`pass_marks_v1_run1.txt`, NOTE 5).
 - v1.1's first step is the drawing gap: the entry below.
 
-## v1 pilot 2: does a wider picture world teach it to put a picture together?     16 Dec 2026, 02:56 Sydney (15 Dec 15:56 UTC)   status: run at 6,000 updates (16:38-17:24 UTC): the wider world teaches putting together when the picture is named (46% against 9%), not from memory; its one revision (12,000 updates) is due and runs on the first machine
+## v1 pilot 2: does a wider picture world teach it to put a picture together?     16 Dec 2026, 02:56 Sydney (15 Dec 15:56 UTC)   status: done; the one revision (12,000 updates) ended 23:59:47 UTC 15 Dec: V0, W3, W4 hold; W1 fails on one seed, W2 fails. Twice the practice teaches the networks to keep their picture, not to put one together. Nothing starts from it
 - Pass marks: `pass_marks_v1_pilot2.txt`. New text: `desk_world2.py` (selftest, 9 items). `circuit_v1_long.py` and
   `circuit_v1_chat.py` now keep a picture world for each set of runs (selftests of 8 and 5 items pass; sets made
   before today open as before). Launch script: `vast_v1_16_dec.sh`.
@@ -304,6 +316,19 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   named. From memory nothing is put together, though in words memory holds the picture in parts. The revision
   (rule 4: practised pictures from memory are under 70% on every seed) asks whether longer practice is enough;
   pilot 4, above, asks whether saying the picture first is.
+- THE REVISION at 12,000 updates (NOTE 5; three runs at a time on the first machine, 18:01:41 to 23:59:47 UTC; digests
+  `results/circuit_v1/pilot2_w2_u12000/digest.txt`, sha256 be88d643...7890, and `pilot2_w1_u12000/digest.txt`, sha256
+  cb8711f2...72ab). Seeds 1-3, old world / wider world. Held-back pictures named: 26.76, 0.00, 15.49 / 51.50, 40.34,
+  55.79 (means 14.08 / 49.21; at 6,000: 8.76 / 46.07). From memory: 0, 0, 0.83 / 6.45, 0.81, 24.19. Practised pictures
+  from memory: 77.69, 83.35, 81.58 / 53.62, 55.88, 84.00 (wider world at 6,000: 36.62 on the mean). Wider world: the
+  whole picture said after a change of one word 87.59, 91.32, 93.95. Talk threads 81.37 / 79.97. V0, W3 and W4 pass;
+  W1 fails on seed 2's floor (50 on every seed) with its gap held (35.13 where 20 was asked); W2 fails (30 on every
+  seed; gap 10.21 where 15 was asked).
+- What the revision shows: more practice makes the wider world's networks keep their picture (in words 85, after a
+  change of one word 91) and does not make them put a never-practised one together (named 46 then 49; from memory 3
+  then 10, nearly all one seed). The form of the text did that instead: the picture said first (pilot 4: 72.66 named,
+  67.21 from memory) and the legs said first with paths (pilot 5: 87.65 and 91.39), both at 6,000 updates with arm
+  CFB. By rule 3, and by pilot 4's clause for a full-size run already started, nothing starts from this result.
 
 ## CL4: a longer practice stretch (16 readers x 1,024 characters)     16 Dec 2026, 02:25 Sydney (15 Dec 15:25 UTC)   status: done; it brings nothing
 - NOTE 2 of `pass_marks_cl4_practice_window.txt`. Told, seeds 1-3: C 57.51, 49.75, 54.10 (short stretch: 56.14,

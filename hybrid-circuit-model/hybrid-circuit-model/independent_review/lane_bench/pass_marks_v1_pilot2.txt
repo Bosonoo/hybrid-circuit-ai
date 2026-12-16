@@ -229,3 +229,71 @@ stood. Nothing else about the runs differs from the first six but the number of 
 and three side by side in place of six.
 Pilot 4 (pass_marks_v1_pilot4.txt, written 17:51 UTC) is the test named at the end of NOTE 3. Its rule says what
 happens if the full-size run has already started on its text when this revision ends.
+
+NOTE 5 (11:05 am Sydney time on 16 December, 00:05 UTC): THE REVISION'S RESULT AT 12,000 UPDATES. TWICE THE PRACTICE
+TEACHES THE WIDER WORLD'S NETWORKS TO KEEP THEIR PICTURE AND NOT TO PUT ONE TOGETHER: V0, W3 AND W4 HOLD; W1 FAILS ON
+ONE SEED AND W2 FAILS
+The six runs went three at a time on the first rented machine: the wider world's set from 18:01:41 to 20:56:59 UTC
+(0.857 to 0.858 s an update, 3.45 GB each), the old world's from 20:57 to 23:59:47 UTC (0.885 to 0.901 s an update;
+the selftests of pilots 7 and 8 ran beside its last hour). Both digests were copied out, at 23:25 UTC on 15 December
+and 00:03 UTC on 16 December (results/circuit_v1/pilot2_w2_u12000/digest.txt, 9,572 bytes, sha256
+be88d643becb2db2577f902f7c8db33d2a9a6819ea1bd381e46ee1e16c257890; pilot2_w1_u12000/digest.txt, 7,038 bytes, sha256
+cb8711f2c580d61b6b3b730727f878e1f2326982c5a28f77b313cd2cd8d472ab; both checked), and the marks worked out from them.
+Arm CF, seeds 1, 2, 3.
+                                              old world (12,000)        wider world (12,000)
+  held-back pictures named                     26.76   0.00  15.49        51.50  40.34  55.79
+  held-back pictures from memory                0.00   0.00   0.83         6.45   0.81  24.19
+  practised pictures named                     99.74  99.87 100.00        99.47  99.60  99.60
+  practised pictures from memory               77.69  83.35  81.58        53.62  55.88  84.00
+  "Draw my picture.", every picture            67.98  72.93  71.49        47.29  48.48  75.97
+  the picture asked in words                   90.09  89.69  90.58        82.23  80.85  92.40
+  questions about things told                  82.44  80.68  84.27        80.12  80.70  83.22
+  the five talk threads' mean                  81.43  79.59  83.10        78.59  80.48  80.84
+  "I don't know."                              83.72  86.70  84.58        80.09  87.30  86.42
+  the means, 6,000 updates -> 12,000        old world              wider world
+  held-back pictures named                    8.76 ->  14.08        46.07 ->  49.21
+  held-back pictures from memory              0.00 ->   0.28         2.69 ->  10.48
+  practised pictures named                   99.60 ->  99.87        99.04 ->  99.56
+  practised pictures from memory             63.12 ->  80.87        36.62 ->  64.50
+  "Draw my picture.", every picture          55.23 ->  70.80        32.07 ->  57.25
+  the picture asked in words                 88.11 ->  90.12        66.90 ->  85.16
+  questions about things told                75.89 ->  82.46        75.20 ->  81.35
+  the five talk threads' mean                73.62 ->  81.37        75.22 ->  79.97
+  "I don't know."                            71.45 ->  85.00        77.09 ->  84.60
+  wider world only, at 12,000: the whole picture said after a change of one word 87.59, 91.32 and 93.95 (when the
+  change makes a held-back picture 84.73, 85.50 and 90.84); drawn again after a change of one word 42.03, 43.48 and
+  74.64 (held-back pictures 13.16, 0.00 and 28.95); after a correction of the whole picture 49.42, 55.23 and 79.65;
+  questions about one word 70.77, 77.62 and 85.69.
+  V0  PASSES in both sets (from rest and carried on differ by 0.05 at most).
+  W1  FAILS: held-back pictures named 51.50, 40.34 and 55.79 against 50 on every seed; the mean is 49.21 against the
+      old world's 14.08, a gap of 35.13 where 20 was asked.
+  W2  FAILS: held-back pictures from memory 6.45, 0.81 and 24.19 against 30 on every seed; the mean is 10.48 against
+      the old world's 0.28, a gap of 10.21 where 15 was asked.
+  W3  PASSES: the whole picture said after a change of one word 87.59, 91.32 and 93.95 against 80 on every seed.
+  W4  PASSES: the talk threads' mean is 79.97 against 81.37 (within 4 asked), and practised pictures named are 99.47
+      to 99.60 (95 on every seed asked).
+THE RULES AS WRITTEN. W1 fails, on one seed's floor, so rule 3 applies: no full-size run is made on the wider world's
+text as it stands, and the result is reported with what the figures show. This was the one revision (rule 4); there is
+no other. Pilot 4's pass marks said that if the full-size run had started when this revision ended, its result would
+be reported and start nothing: run 3 started at 22:28:32 UTC on 15 December on desk_world4.py's text, the owner's
+choice (pass_marks_v1_run3.txt). Nothing starts from this result.
+No chances were written for the revision apart from those above, which were for the first six runs.
+WHAT IT SHOWS
+  Twice the practice teaches the wider world's networks to keep their picture, and does not teach them to put one
+  together. What they keep: practised pictures drawn from memory go from 36.62 to 64.50 on the mean (53.62, 55.88 and
+  84.00: one seed far ahead of the other two), the picture asked in words from 66.90 to 85.16, and the whole picture
+  said after a change of one word from 67.40 to 90.95, which is W3 held on every seed.
+  What they do not learn: a never-practised picture named in the request is drawn 49.21 times in 100 where 6,000
+  updates gave 46.07. The seeds change places (59.23, 46.35 and 32.62 then 51.50, 40.34 and 55.79) and the mean hardly
+  moves. From memory it is 10.48 where it was 2.69, nearly all of it one seed's (6.45, 0.81 and 24.19).
+  The old world's networks, with twice the practice, draw their held-back pictures 14.08 times in 100 when named and
+  0.28 from memory: the gap between the worlds stays (35.13 where 37.30 stood at 6,000 updates; NOTE 3 gave 37.31, the
+  difference of the two rounded means). The wider text is what teaches putting together when the picture is named;
+  more of the same practice adds little to it.
+  Nothing else paid for it: at 12,000 updates the wider world's talk is within a point and a half of the old world's
+  (79.97 against 81.37), and "I don't know." is level (84.60 and 85.00).
+  Set beside the pilots that followed, the form of the text did what more practice did not. At 6,000 updates, with the
+  picture said before it is drawn from memory (pilot 4, arm CFB) the held-back pictures came to 72.66 named and 67.21
+  from memory; with the legs said first and paths practised (pilot 5, desk_world4.py's text) to 87.65 and 91.39. Those
+  sets have another arm (CFB) and are not this pilot's comparison; they are why run 3 is on that text, and this result
+  gives no reason to think the wider world's text alone would have served it better.

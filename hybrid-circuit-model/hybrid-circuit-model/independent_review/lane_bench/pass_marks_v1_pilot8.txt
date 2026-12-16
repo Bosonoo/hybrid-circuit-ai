@@ -124,3 +124,31 @@ revision); with them and a selftest going the card held 12.1 of its 16.3 GB at 2
 sets to share it. CFB's runs are slower, by a part I have not measured on that card. I expect 1.2 to 1.6 s an update:
 2 to 2.7 hours with the tests, USD 0.28 to 0.38. The machine had been billed about USD 5.1 of its ceiling of 25 by
 22:48 UTC (USD 4.76 at 20:18 UTC and the rent since).
+
+NOTE 1 (11:13 am Sydney time on 16 December, 00:13 UTC): THE SELFTESTS PASSED ON THE MACHINE, A LOOK WAS WRITTEN
+BEFORE ANY RUN, AND THE THREE RUNS STARTED AT 23:59:58 UTC ON 15 DECEMBER
+THE FILES. A folder of commit 84de7fe was made on the first rented machine at 23:21:22 UTC on 15 December
+(/workspace/hca_p8). Its eleven files' sha256 agree with the commit's: desk_world2.py f0068b77f8a6, desk_world4.py
+4e4d70be69f2, desk_world6.py 89a2790b99e8, desk_world9.py fb37503f3824, circuit_v1_long.py 8e9446d195a5,
+circuit_v1_chat.py 61579a7fa37e, circuit_v1.py 2d305caf326e, circuit_lang7.py 3ecf0cd67aa0, circuit_lang7r.py
+5a46f81240c9, vast_v1_pilot8_16_dec.sh a6054faa39ab, pass_marks_v1_pilot8.txt fae17afce4b8 (this file before this
+note). The selftests ran there from 23:21:22 to 23:46:18 UTC, beside pilot 2's revision: the eight texts' selftests
+passed, the practice script's passed and the chat's passed (the log, read at 23:52:17 UTC: 8 texts passed, two last
+lines "selftest passed", no line with FAIL, no error).
+A LOOK, NOT A MARK. The marks say how often a whole reply is right; the digest cannot say which part of a wrong reply
+went wrong beyond its three sample lines. So before any run I wrote circuit_v1_real_look.py (commit 2a64019, pushed at
+23:43:02 UTC; sha256 ef2a3d5155ff). It types a fixed list of 36 things to each finished network, the same for every
+network and chosen apart from any of them: the 12 held-back pictures that are not tiny, 12 practised pictures that
+differ from those in size alone, and 12 practised paths. Each is shown clean, shown real and asked for as the
+network's own drawing, each line from rest in a session of its own, and the replies are sorted: for a thing named,
+whether only the word real is wrong, or the legs are right and the name wrong; for its own drawing, whether the bumps
+were copied, left in part, or the steps are clean and of other lengths or other legs. Its selftest (4 items) passed on
+my machine at 23:42:59 UTC and its run was tried end to end there on a toy network (23:39:41 to 23:41:22 UTC). It runs
+on the machine's processors after the three runs have ended. No mark rests on it and the rule above does not read it.
+THE START. At 23:52:53 UTC I set a job on the machine to start this pilot when pilot 2's revision had ended, and pilot
+7 when this pilot has ended. Pilot 2's revision ended at 23:59:47 UTC. This pilot's command started at 23:59:58 UTC
+and its three runs went side by side from update 1 at 00:00:05 UTC on 16 December, picture world 9 (the set's
+world.txt). At update 500 (00:08:27 to 00:08:29 UTC; read at 00:12:33 UTC): practice 0.2534, 0.2604 and 0.2525 bits a
+character; 1.007, 1.006 and 1.003 s an update; 4,372 MiB each, 13,136 MiB on the card.
+COST, CORRECTED. I expected 1.2 to 1.6 s an update. At 1.005 the 6,000 updates take 1 hour 41 minutes: the practice
+ends at about 01:41 UTC and the tests a few minutes later, for about USD 0.24. Pilot 7's two sets follow at once.

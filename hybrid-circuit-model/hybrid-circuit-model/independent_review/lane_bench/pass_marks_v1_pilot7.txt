@@ -100,3 +100,23 @@ The first machine costs USD 0.138 an hour. Three CF runs side by side take 0.86 
 revision); CFB's are slower, by a part I have not measured on that card. I expect 1.2 to 1.6 s an update: 2 to 2.7
 hours a set, 4 to 5.5 hours for both with their tests, USD 0.55 to 0.75. The machine had been billed about USD 5.1 of
 its ceiling of 25 by 22:48 UTC (USD 4.76 at 20:18 UTC and the rent since).
+
+NOTE 1 (10:44 am Sydney time on 16 December, 23:44 UTC on 15 December; no run of this pilot has started): THE
+SELFTESTS PASSED ON THE MACHINE; PILOT 8 RUNS FIRST ON THE SAME CARD AND THIS PILOT STARTS WHEN IT ENDS
+A folder of commit e45ac69 was made on the first rented machine at 22:55:16 UTC (/workspace/hca_p7). Its twelve files'
+sha256 agree with the commit's: desk_world2.py f0068b77f8a6, desk_world4.py 4e4d70be69f2, desk_world6.py 27258128ecde,
+desk_world7.py c2b107b62636, desk_world8.py 9ba63e15b4be, circuit_v1_long.py c51677cc74c6, circuit_v1_chat.py
+bd0a7996b745, circuit_v1.py 2d305caf326e, circuit_lang7.py 3ecf0cd67aa0, circuit_lang7r.py 5a46f81240c9,
+vast_v1_pilot7_16_dec.sh 464aafb5dbe2, pass_marks_v1_pilot7.txt 9655b8ee42e1 (this file before this note). The
+selftests ran there from 22:55:16 to 23:34:14 UTC, beside pilot 2's revision: the seven texts' selftests passed, the
+practice script's passed and the chat's passed (the log, read at 23:44:10 UTC: 7 texts passed, two last lines
+"selftest passed", no line with FAIL, no error).
+THE ORDER. Pilot 8 (pass_marks_v1_pilot8.txt, written at 23:19 UTC: the owner's idea of a real thing and a drawing of
+it, on desk_world4.py's text with two kinds of turn alone) runs first on the same card, because it is the owner's own
+idea and a first answer can reach him the same evening. The card cannot hold two sets: three small runs fill 12 of its
+16 GB. This pilot's two sets start when pilot 8's three runs have ended, between two and a half and three hours later
+than they would have. Nothing of this pilot changes: the sets, the marks, the rule and the files (commit e45ac69's,
+from /workspace/hca_p7).
+WHAT I SHALL HAVE SEEN BY THEN that I had not when the marks were written: pilot 2's revision and pilot 8's result.
+Pilot 8's K1 bears on my reading of pilot 6 (whether steps shown cost the memory of the picture). My chances and
+guesses above were written before it and stand as written.

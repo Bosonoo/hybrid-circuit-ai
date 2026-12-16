@@ -40,3 +40,28 @@ About 30 to 45 minutes of the second machine at USD 0.501 an hour: USD 0.25 to 0
 05:01 UTC on 16 December and should be about 14.1 when run 3's practice ends; with the tests, the look, the packing
 and this, about 15. The owner's limit for this machine is USD 20 in all. It is stopped, not destroyed, when this has
 ended.
+
+NOTE 1 (7:14 pm Sydney time on 16 December, 08:14 UTC): THE SCRIPT AS IT STANDS CANNOT BUILD THESE SIZES. A SMALL NEW
+SCRIPT LIFTS ITS LIMIT. WRITTEN BEFORE ANY RUN
+The head of this note says the run uses circuit_v1_long.py as it stands. It cannot. That script finds an arm's width
+with circuit_lang7.width_for, which looks between 16 and 512 cells a layer, and an arm 512 wide trains about eight
+million numbers. Asked for 20, 50 or 100 million, it would have built the same arm of about eight million three times
+and said so only in each run's first line. I found this reading the code before anything ran. No run of set scale_time
+has started.
+The run uses a new script, circuit_v1_scale_time.py (sha256 6e9c7139a8b5). It is circuit_v1_long.py's own run command
+with that search's upper bound raised: where an arm 512 wide is large enough, the old search is called as it is;
+otherwise the bound doubles until an arm that wide is large enough, and the same halving search runs between the last
+two bounds. It takes only a run with a tag and a stop, which saves no place and no network. Nothing else differs: the
+arm, its start, the text, the rates and the update are circuit_v1_long.py's. None of the seven fingerprinted files and
+no script of a marked run is changed.
+Checked on a processor at 08:12 UTC, picture world 4: for 1,000,000 numbers asked it gives 149 cells a layer and
+999,923 numbers, and for 5,000,000 asked 404 cells and 5,009,543 numbers. Those are the width and the numbers that
+circuit_v1_long.py's own runs of those sizes printed (pilot 5 and run 3). A run of 9,000,000 asked built an arm 560
+wide and stepped twice; a run without a tag was refused.
+The sizes this note's runs will build, by the same check: 20 million, 861 cells a layer and 20,004,627 numbers; 50
+million, 1,392 cells and 50,018,871; 100 million, 1,990 cells and 100,023,631. v1.1's arm has 404.
+One more thing I read in the code: a stop at a whole number of hundreds also runs circuit_v1_long.py's small look at
+questions (eight readers, 8,000 characters each), and its seconds count in the seconds an update. So the run of 100
+updates includes that look and the runs of 60 and 40 do not. I leave the stops as written and say so with the figures.
+Every run's first update also carries the card's start-up.
+What I expect, what follows and the cost stand as written.

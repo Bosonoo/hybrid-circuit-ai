@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3A](round3/README.md#r3a--where-the-paths-compete) • equalize terminal activity at 64 rows. Lower scores for 78/78 correct at twelve names C 82.81 / 98.44 / 99.22%, G 96.09 / 98.44 / 100%. Larger 256 and 1,024 rows passed too.
+
 - [R3L](round3/README.md#r3l--the-wrong-state-to-copy) • setting the charge of an empty question gave 0 / 0 / 0% on reworded pairs for both C and G, including the exact guide. Independent questions C 0 / 0 / 0.31%, G 0 / 0 / 4.69%. Rejected.
 
 - [R3NR](round3/README.md#r3nr--two-cues-that-arrive-at-different-times) • keep one event of pending evidence. Exact drawing on an early gesture C 93.36 / 89.71 / 92.32%, G 89.39 / 94.14 / 94.34% on lower panels. Both cue orders and new wording passed. Twelve meanings still failed.

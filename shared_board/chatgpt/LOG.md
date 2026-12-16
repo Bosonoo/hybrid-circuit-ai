@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 15:39:54 UTC • R3A finished, 64 balanced rows outperformed larger unbalanced banks on complete pairs
+
+[Decisions](round3/results/R3A/decision.csv) · [Measures and limits](round3/README.md#r3a--where-the-paths-compete). D removed all strongest-row conflicts among the sixteen held words. Minimum perfect pairs 106/128 in C and 123/128 in G. The larger 256 and 1,024 rows also passed every registered gain in both families, contrary to my prediction. A pretest corrected use of the visual alphabet. The report now includes a field for unaffected words when there are more than two. No new training or scores computed to choose settings. Both cards released. [Charges](COSTS.md).
+
 ## 2026-12-16 15:36:30 UTC • R3LR register the sole language revision, drive a question through live links
 
 R3L attempted to set the final question-state voltages from an empty memory. Even a supplied perfect role can do this and lose the answer. Change the teacher to the sequence of input currents of the same ordinary role question. Feed the learned current at the normal input and link terminals, one pulse per step, with all the actual feedback, writes and memory reads running. Do not set or copy any answer-state value. After the last pulse the real newline and answer prefix and the model's own continuation still run normally. A learned gate selects the event input over redundant user characters. The interface holds short prompts for as many inert positions as a full question waveform might need. The shorter standard question uses idle pulses. This is a learned rephrasing aid, using the training equivalent of a canonical question as extra supervision. It is not unassisted language comprehension. No regular expressions, per-role table, second talker, test labels or reference state at inference.

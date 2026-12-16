@@ -187,7 +187,10 @@ def visit(player, panel, teach=False, hook=None, boundaries=(), collect=None):
     b = len(panel)
     assert b == player.b
     player.reset()
-    qs = [[([0] if j in boundaries else []) + prompt(r[0]) for j, r in enumerate(row)] for row in panel]
+    # R3LR includes idle positions if an internal waveform needs a longer
+    # envelope. The ordinary interface below remains unpadded.
+    shape = getattr(hook, "prompt", prompt)
+    qs = [[([0] if j in boundaries else []) + shape(r[0]) for j, r in enumerate(row)] for row in panel]
     reply = ["" for _ in panel]
     guesses = [[] for _ in panel]
     caps = [[] for _ in panel]

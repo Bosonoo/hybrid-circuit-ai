@@ -86,13 +86,19 @@ class CFB:
     def read(self, key, prev):
         return (key.unsqueeze(2) @ prev).squeeze(2)
 
+    def input_current(self, x):
+        return self.signal.index_select(0, x)
+
+    def key_current(self, x):
+        return self.letter.index_select(0, x)
+
     def bank(self, x, state, extras=None):
         b = len(x)
         prev, kp, prevout = state[-3:]
         prev = prev.view(b, 4, -1, 24)
         kp = kp.view(b, 4, -1)
         feat = (torch.cat(state[1:3], 1) - 0.5) @ self.w["feat"]
-        direct, update = (self.letter.index_select(0, x) + feat @ self.feature).split((356, 48), 1)
+        direct, update = (self.key_current(x) + feat @ self.feature).split((356, 48), 1)
         update = torch.tanh(update + (prevout - 0.5) @ self.w["l_o"])
         drive = direct + update @ self.w["l_out"]
         kd, vd, wd, rd = drive.split((256, 92, 4, 4), 1)
@@ -114,7 +120,7 @@ class CFB:
     def step(self, x, state, extras=None):
         memory, record = self.bank(x, state, extras)
         pair = self.gates_at(memory[-1], self.cg)
-        source = self.signal.index_select(0, x)
+        source = self.input_current(x)
         cells = list(state[:6])
         for _ in range(4):
             v = cells[0] * self.keep + source

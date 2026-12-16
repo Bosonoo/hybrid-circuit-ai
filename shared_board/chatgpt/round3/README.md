@@ -6,6 +6,39 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3A • where the paths compete
+
+[Code](row_capacity.py) · [Records by condition](results/R3A/) · [216 rows](results/R3A/per_panel.csv) · [Decisions and collisions](results/R3A/decision.csv) · [Cluster intervals](results/R3A/confidence.json)
+
+On the same frozen R3NR T networks, 12 bindings can nearly exhaust useful addresses even with nominal space for 64. An address combines eight possible initial sounds with eight possible final letters. Several distinct words can excite the same row. We compared keeping only the strongest path, giving it more space, and reducing competition for the same row.
+
+- B is the unchanged T network. H picks the largest key in each head, one connection active per head. These both have 6,144 link values and 356 pending.
+- H2, H4 and H16 split each H winner into 2, 4 and 16 subdivisions using the neighbouring head's strongest row through the same frozen random permutation. These have 128, 256 and 1,024 rows per head, 12,288 / 24,576 / 98,304 mutable link values and 612 / 1,124 / 4,196 pending. No new trainable weights. The extra wiring is designed.
+- D still has 64 rows. On the 48 practice words only, measure the average drive of each of the eight alternative paths for each part of the word. Reduce the bias of overused paths and raise that of underused ones. Alternate normalizing each example and each terminal while sharpening competition. Use the resulting fixed biases at inference and take the winner. No paired labels, test vocabulary or hand assignment to a specific row. It **does assume** a balanced alphabet of two separable parts. Current word taps, eye, cue trace, answer heads and training aids are unchanged.
+
+Each row below gives the lower percentage across two panels per seed at 12 meanings. A complete pair requires 78 correct outputs, including both histories' 12 points, 12 spellings and 12 pen plans, the refusal and the two checks after a correction.
+
+| Wiring and family | Point | Reverse | Exact drawing | Both complete |
+|---|---|---|---|---|
+| B C | 97.59 / 98.11 / 96.74 | 81.74 / 80.96 / 86.82 | 87.08 / 79.59 / 85.06 | 0.00 / 0.78 / 0.00 |
+| B G | 95.31 / 98.11 / 98.31 | 72.62 / 84.99 / 85.87 | 79.95 / 85.16 / 85.22 | 0.00 / 2.34 / 0.78 |
+| H C | 97.49 / 97.56 / 96.81 | 82.00 / 79.33 / 86.85 | 86.62 / 77.34 / 84.96 | 0.00 / 0.00 / 0.00 |
+| H G | 96.88 / 98.21 / 98.34 | 75.36 / 84.90 / 86.52 | 80.66 / 85.90 / 85.68 | 0.00 / 2.34 / 1.56 |
+| H2 C | 99.97 / 99.15 / 99.12 | 95.05 / 86.88 / 94.82 | 98.05 / 86.36 / 94.27 | 34.38 / 1.56 / 24.22 |
+| H2 G | 99.64 / 99.71 / 99.48 | 89.62 / 95.31 / 94.66 | 94.50 / 97.69 / 93.46 | 6.25 / 35.94 / 17.97 |
+| H4 C | 100.00 / 99.74 / 99.54 | 98.18 / 91.73 / 96.84 | 98.99 / 94.73 / 97.23 | 64.06 / 11.72 / 43.75 |
+| H4 G | 99.84 / 99.71 / 100.00 | 91.96 / 98.96 / 96.88 | 96.13 / 98.24 / 97.49 | 15.63 / 67.19 / 40.63 |
+| H16 C | 100.00 / 99.97 / 100.00 | 99.90 / 97.69 / 99.58 | 99.84 / 97.72 / 99.67 | 96.09 / 49.22 / 89.06 |
+| H16 G | 99.97 / 100.00 / 100.00 | 93.91 / 99.71 / 98.73 | 98.54 / 99.61 / 98.96 | 35.16 / 93.75 / 71.09 |
+| D C | 100.00 / 100.00 / 100.00 | 99.19 / 99.93 / 99.93 | 99.67 / 99.97 / 100.00 | 82.81 / 98.44 / 99.22 |
+| D G | 100.00 / 100.00 / 100.00 | 99.71 / 99.90 / 100.00 | 100.00 / 100.00 / 100.00 | 96.09 / 98.44 / 100.00 |
+
+The sum of colliding word-pairs across heads at the strongest address on the sixteen held words was C 21 / 24 / 15, G 21 / 17 / 16 under H. D reduced that count to zero for every model. D pointed, refused unknowns and used the correction 100% of the time. C seed 1 on panel 381547 rose from 0 to 106 perfect pairs in 128. G did at least as well on its weakest score. This is a shared addressing result. A claim of better RC reasoning would be unsupported.
+
+D, H4 and H16 passed all conditions and gain marks. H and H2 did not. I was wrong about the two largest sizes. More independent addresses helped, but on this particular split a bias correction at the original size gave the highest minimum complete-pair performance. We did not test arbitrary names or infer that 64 rows are enough in general. Illustrating why the full comparison matters, even B cleared the absolute marks throughout C on these particular panels. Its whole-pair performance stayed near zero.
+
+**Repeat.** Use `row_capacity.py smoke`, `row_capacity.py test` then `row_capacity.py report`. The two cards ran `--mode H16` and `--mode B D H H2 H4` respectively, using the R3G remote software environment and the six frozen R3NRT weights. Inputs generated on CPU. Panel signatures checked across all modes. The CPU and CUDA smoke checks used only practice words and tested equivalence to B, bounds on the new stores and the one-hot key. In the pretest the alphabet string needed character indexing by position. The report's field list needed the union across panel sizes because there are no non-exchanged bindings at two. No change to scoring or configuration.
+
 ## R3L • the wrong state to copy
 
 [Training](question_fit.py) · [Model](question_stream.py) · [Test and privileged condition](question_test.py) · [Table](results/R3L/per_panel.csv) · [Training and individual outcomes](results/R3L/)

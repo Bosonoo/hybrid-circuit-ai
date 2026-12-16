@@ -3,6 +3,27 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## What a larger v1.1 would cost to train: a timing run at 20, 50 and 100 million numbers     16 Dec 2026, 7:07 pm Sydney (08:07 UTC)   status: done (08:59:12 to 09:01:55 UTC 16 Dec). A measurement, not marked. An update's time grows far less than the numbers; nothing larger than 5 million numbers has been trained
+- Note: `pass_marks_v1_scale_timing.txt`, written 08:07 UTC before any run; NOTE 1 at 08:14 UTC, also before; NOTE 2
+  the result. Why: the owner asked at 05:22 UTC how big the network could go on USD 200.
+- FOR ANYONE SCALING THIS UP: `circuit_v1_long.py` cannot build an arm above 512 cells a layer (about 8 million
+  numbers). `circuit_lang7.width_for` looks no further, and a run asked for more quietly gets 512. Found reading the
+  code before the run. `circuit_v1_scale_time.py` lifts the bound for tagged timing runs only (nothing is saved);
+  below the old bound it calls the old search as it is (149 cells and 999,923 numbers, 404 cells and 5,009,543, as
+  pilot 5 and run 3 printed).
+- Measured on the second machine (one RTX 5090, 32 GB), v1.1's arm and text, one run alone on the card, 64 readers x
+  256 characters: 20,004,627 numbers (861 cells a layer) 0.512 s an update, 14.93 GB; 50,018,871 numbers (1,392 cells)
+  0.731 s, 23.60 GB; 100,023,631 numbers (1,990 cells) out of memory at 64 readers, and at 32 readers 0.655 s, 18.15
+  GB. Record: `claude_workbench/machine_logs/scale_time_16_dec.txt`.
+- A run of v1.1's plan (56,000 updates of 64 x 256) at USD 0.501 an hour, one network: 20 million 7.96 hours, USD
+  3.99; 50 million 11.37 hours, USD 5.70; 100 million, the same characters at 32 readers, 20.38 hours, USD 10.21.
+  Three seeds one after another: USD 11.97, 17.09 and 30.63. v1.1's own three networks together took 10.25 hours, USD
+  5.14.
+- My speed guesses were wrong, all too slow by two to five times; the memory guesses held. What this does not say:
+  whether a larger network learns better or trains to the end. v1.1 already holds 92 to 100 in 100 on most lines of
+  this text, so size has little left to gain on it: a larger network needs a richer text to show anything.
+- Cost: 2 minutes 43 seconds of the machine, about USD 0.02.
+
 ## The paper on V1, and three looks made for it     16 Dec 2026, 7:00 pm Sydney (08:00 UTC)   status: written for the owner's website; its text is not in this repository
 - The owner asked at 06:49 UTC for a whole paper on V1: continuity and statefulness in a learning memory system, not a
   claim to beat transformers. It is a document of his, private until he publishes it; a second paper on v1.1 follows
@@ -210,7 +231,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   and a drawing of it) in a richer text for a larger network after v1.1's result. Neither is started until he says.
 - Cost of the pilot: 3 hours 43 minutes of the first machine, about USD 0.51.
 
-## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: RUNNING on the second machine since 22:28:32 UTC 15 Dec; practice ends about 09:00 UTC 16 Dec
+## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: done (08:47:29 UTC 16 Dec): EVERY LINE HOLDS ON EVERY SEED (V0, B1 to B8, D1, D2). By its rule this network is v1.1. Its networks are on the second machine only, packed, until the owner agrees to a download
 - Pass marks: `pass_marks_v1_run3.txt`, written 21:51 UTC before any run and before the timing run. Launch script
   `vast_v1_run3_16_dec.sh`. Arm CFB, about 5 million numbers, seeds 1, 2, 3 side by side, run 2's plan (56,000
   updates of 64 x 256), rates 0.125 / 0.00032 / 0.002. The code is commit eff0638's, the files pilot 5 ran from.
@@ -233,6 +254,30 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   launch; about USD 14.4 expected at the end. Watch at update 2,000 (breakdown clause), then every few hours.
 - Watch at update 2,000 (NOTE 3; logs read 22:51:57 UTC): bits 0.1617, 0.1612, 0.1567, falling; the breakdown
   clause is not met. 0.659 s an update: practice ends about 08:43 UTC on 16 Dec. Bill USD 8.85 at 22:48 UTC.
+- RESULT (NOTE 4, 09:07 UTC 16 Dec; digest `results/circuit_v1/run3/digest.txt`, sha256 b0be3886...). Seeds 1, 2, 3.
+  V0 holds. B1 questions about things told 94.09, 92.05, 92.92. B2 the same 11 turns or more later 86.84, 80.92,
+  85.53. B3 "I don't know." 99.90, 99.90, 99.97. B4 sessions of 30-48 turns 85.08, 82.09, 83.81. B5 the picture named
+  99.53, 100.00, 100.00. B6 drawn again after a change 99.78, 93.06, 100.00. B8 11 of 11 replies the same after
+  closing and opening. D1 held-back pictures named 96.30, 100.00, 100.00 and from memory 98.33, 94.17, 100.00. D2
+  their means 98.77 and 97.50 against the pilot's 87.65 and 91.39.
+- Against v1 (not the same test: v1 is on world 1's text), means, v1 first: told 86.60 and 93.02; 11 turns or more
+  later 71.54 and 84.43; "I don't know." 95.83 and 99.92; long sessions 76.86 and 83.66; the picture named 90.54 and
+  99.84; held-back pictures named 23.16 and 98.77, from memory 4.96 and 97.50. Against the pilot at a million numbers
+  on the same text and test: told 80.38 and 93.02, the five talk threads 78.92 and 92.83.
+- What carries it: links wiped at every line end, questions about things told 0.00 on every seed; bank cut 0.00; loop
+  cut 60.70, 54.45, 50.66; reset line held shut, "I don't know." 23.60, 16.78, 17.93. The reset line pulls fully at an
+  empty line (a new session) and almost never at other line ends: it learned to clear the links between sessions.
+- The look (`claude_workbench/machine_logs/r3_look.txt`): all 192 drawings right, 16 of 16 in each of four groups on
+  every seed (held-back pictures and their practised siblings, named and from memory).
+- Thinnest places: B6 on seed 2 (93.06 where 90 is asked); seed 2's drawings from memory 11 turns or more after the
+  picture was told, 70.37; legs never practised at any size on seed 1, 75.00. The choice of text was not blind, every
+  test is of the text's own kind, and it is one small made-up world.
+- Networks: `/workspace/v1_run3_nets.tar` on the second machine, 99,952,640 bytes, sha256 be0c9bca... (NOTE 4 has
+  every file's). They are nowhere else yet: a download goes through the owner's computer and needs his yes. The three
+  per-seed result files and the look's file are on the machine too, not here. The machine is not stopped: two chat
+  programs of the owner's are open on it. Bill USD 14.02 at 09:06 UTC; his limit is USD 20; I stop it at about 19:00
+  UTC if he has not answered.
+- Cost of the run: 10.32 hours of the machine, USD 5.17.
 
 ## v1 pilot 6: can the small network see, know what it drew, choose, and answer from more than one fact?     16 Dec 2026, 8:35 am Sydney (15 Dec 21:35 UTC)   status: done (22:22 UTC): V0, E1, E3 hold; K1, E2, T1, T2, T3 fail. It sees and draws what it chose; six kinds at once cost its talk and its memory of the picture
 - Pass marks: `pass_marks_v1_pilot6.txt`, written 21:35 UTC before any run. Text `desk_world6.py` (base: world 4).

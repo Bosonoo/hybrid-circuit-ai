@@ -1,0 +1,15 @@
+nohup: ignoring input
+[run3 CFB_s1] held_back, named (16): right 16; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s1] held_back, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s1] practised_siblings, named (16): right 16; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s1] practised_siblings, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s2] held_back, named (16): right 16; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s2] held_back, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s2] practised_siblings, named (16): right 16; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s2] practised_siblings, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s3] held_back, named (16): right 16; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s3] held_back, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s3] practised_siblings, named (16): right 16; the legs said first were right 16 times and the steps were those legs at one length 16 times
+[run3 CFB_s3] practised_siblings, from memory (16): right 16; the words said first were right 16 times and the steps fitted the words said 16 times; the legs said first were right 16 times and the steps were those legs at one length 16 times
+written: results/circuit_v1/run3/heldback_look.json
+2026-12-16 08:57:02 UTC the look ended

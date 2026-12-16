@@ -58,6 +58,10 @@ try-out of pilot 9's launch gate (start only if every selftest passes).
   machine's file).
 - `p9_looklog.txt`, `p9_lookx.txt`: the same for pilot 9's look (129 replies that were not right), from which
   `results/circuit_v1/pilot9_w10_cfb/real_look.json` was rebuilt (same sha256 as the machine's file).
+- `r3_look.txt`: the log of the look at v1.1's three networks (set run3): 16 of 16 right in each of four groups on
+  every seed. The look's own file, `heldback_look.json`, is still on the machine.
+- `scale_time_16_dec.txt`: the timing runs at 20, 50 and 100 million numbers (`pass_marks_v1_scale_timing.txt`):
+  each run's lines and the card's memory at most during it.
 - `cs1_logs.txt`: CS1's loss at twenty points through practice, for each task, arm and seed.
 - `agree_by_phase_v1.txt`: the first version of CJ1b's table of where the planner and the oracle differ; the later
   one is `results/draw_wish/agree_by_phase.txt`.

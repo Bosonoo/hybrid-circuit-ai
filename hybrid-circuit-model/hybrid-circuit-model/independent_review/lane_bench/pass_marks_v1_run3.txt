@@ -184,3 +184,91 @@ does not apply and the runs go on. Questions about things told on a few practice
 and 73.84 times in 100. Nothing else of the runs has been seen.
 The speed is 0.659 s an update with 26,810 MiB on the card: practice ends at about 08:43 UTC on 16 December, 10.25
 hours after its start. The machine's bill stood at USD 8.85 at 22:48 UTC (its billing page).
+
+NOTE 4 (8:07 pm Sydney time on 16 December, 09:07 UTC): THE RESULT. EVERY LINE HOLDS ON EVERY SEED: THIS NETWORK IS
+V1.1
+The three runs went from their launch at 22:28:32 UTC on 15 December to 08:47:29 UTC on 16 December without a stop
+(the launcher's log; WHAT FOLLOWS 4 was not needed): 56,000 updates each at 0.659 s an update, 10.25 hours, 7.72 GB of
+the card each. The digest (11,963 bytes, sha256 b0be3886473ef832eec9cab673c534bb18d5f07c5565d1986b36b2606effb309) was
+copied through the browser, decoded to that sha256 on my machine, and is results/circuit_v1/run3/digest.txt. Every
+figure below is from it or from the look's log; I recomputed each verdict from its tables, and its own nine verdict
+lines say the same.
+THE MARKS, seeds 1, 2, 3:
+  V0  from rest and carried on: 94.09 and 93.96, 92.05 and 91.98, 92.92 and 92.82. HOLDS.
+  B1  questions about things told: 94.09, 92.05 and 92.92 (75 asked). HOLDS.
+  B2  the same, 11 turns or more later: 86.84, 80.92 and 85.53 (50). HOLDS.
+  B3  "I don't know." about things not told: 99.90, 99.90 and 99.97 (90). HOLDS.
+  B4  sessions of 30-48 turns: 85.08, 82.09 and 83.81 (60). HOLDS.
+  B5  draws the picture named: 99.53, 100.00 and 100.00 (90; 843 requests). HOLDS.
+  B6  draws its picture again after a change: 99.78, 93.06 and 100.00 (90; 447 requests). HOLDS.
+  B7  B1 to B6 by one and the same network. HOLDS.
+  B8  closed and opened again: 11 of 11 replies the same on every seed. HOLDS.
+  D1  held-back pictures named: 96.30, 100.00 and 100.00 (50 asked; v1: 53.05, 15.49 and 0.94). From memory:
+      98.33, 94.17 and 100.00 (30 asked; v1: 0.00, 14.88 and 0.00). HOLDS.
+  D2  their means, 98.77 and 97.50, stand above the pilot's 87.65 and 91.39, where no more than 8 below was
+      asked. HOLDS.
+EVERY LINE HOLDS ON EVERY SEED. By WHAT FOLLOWS 1 this network is v1.1, and the owner hears.
+BESIDE THE BAR, as the marks list it. Drawn again after a correction of the whole picture 100.00, 93.22 and 100.00
+(177 requests), after a change of one word 99.63, 92.96 and 100.00 (270; of held-back pictures 96.77, 90.32 and
+100.00). The reply to a change of one word 100.00, 96.72 and 100.00. Questions about one word of the picture 100.00,
+96.41 and 100.00. Practised pictures from memory 100.00, 93.50 and 100.00, named 100.00, 100.00 and 100.00. The
+threads: fact 93.08, 89.95 and 93.27; cups 94.62, 93.87 and 92.47; place 92.36, 91.94 and 92.36; count 88.99, 85.54
+and 84.43; light 99.92, 100.00 and 99.60; picture 100.00, 95.67 and 100.00. Bits a character 0.1416, 0.1436, 0.1424.
+Paths: practised ones 99.86, 99.46 and 100.00; practised legs at a size held back 97.65, 98.82 and 98.82 (85
+requests); the held-back pictures asked for as paths 96.00, 100.00 and 98.00 (50); legs never practised at any size
+75.00, 86.67 and 98.33 (60).
+What carries it. With every link wiped at every line end, questions about things told: 0.00, 0.00 and 0.00; with the
+bank cut: 0.00, 0.00 and 0.00; drawings from memory with the links wiped: 0.00, 0.00 and 0.00. With the loop cut:
+questions 60.70, 54.45 and 50.66, drawings from memory 34.29, 3.42 and 26.07. With the reset line held shut, "I don't
+know.": 23.60, 16.78 and 17.93. The reset line's mean pull is 1.0 at an empty line on every seed, and 0.0079, 0.0 and
+0.0 at other line ends: it has learned to clear the links where a new session begins and nowhere else. So what the
+network knows of a session is in its links, the loop is needed to use them well, and "I don't know." rests on the
+reset.
+THE LOOK (circuit_v1_heldback_look.py, 08:56:22 to 08:57:02 UTC; its log is
+claude_workbench/machine_logs/r3_look.txt). Each network was asked for its 16 held-back pictures and for 16 practised
+ones that differ from them in one word, by name and from memory. Every one of the 192 drawings is right on every seed
+(16 of 16 in each of the four groups), the legs said first are right every time, and the steps are those legs every
+time.
+AGAINST V1. Not the same test: v1 was practised and tested on desk_world.py's text and this network on
+desk_world4.py's, whose talk is of the same kinds and whose pictures are more and are drawn differently. Means of
+three seeds, v1 first: questions about things told 86.60 and 93.02; 11 turns or more later 71.54 and 84.43; "I don't
+know." 95.83 and 99.92; sessions of 30-48 turns 76.86 and 83.66; the picture named 90.54 and 99.84; drawn again after
+a change 83.77 and 97.61; held-back pictures named 23.16 and 98.77, from memory 4.96 and 97.50.
+AGAINST THE PILOT, the same arm at a million numbers and 6,000 updates on the same text and the same test
+(pilot5_w4_cfb), the pilot first: questions about things told 80.38 and 93.02; 11 turns or more later 65.13 and 84.43;
+"I don't know." 93.88 and 99.92; sessions of 30-48 turns 68.05 and 83.66; the five talk threads' mean 78.92 and 92.83;
+held-back pictures named 87.65 and 98.77, from memory 91.39 and 97.50. Five times the numbers and nine times the
+updates gained on every line, and most on the talk.
+WHAT I EXPECTED. I gave every line of the bar on every seed 45%, D1 85% and D2 65%. All held. None of the three ways I
+thought I might be wrong happened: practice did not break down (it ended at 0.1416, 0.1436 and 0.1424 bits a
+character), the larger network did not learn its practised pictures by heart at the held-back ones' cost, and no seed
+missed a line. The thinnest places: B6 on seed 2 (93.06 where 90 is asked); seed 2's drawings from memory 11 turns or
+more after the picture was told, 70.37 where seeds 1 and 3 have 100.00; legs never practised at any size on seed 1,
+75.00.
+HOW FAR THIS REACHES. The choice of text was not blind (the head of this file). Every test is of the text's own kind:
+the practice text's generator writes the test sessions too, with other seeds, and what practice never showed is the 16
+held-back pictures, sizes and legs held back for the paths, and sessions of 30-48 turns. It is one small made-up
+world. The result says nothing about open conversation.
+THE NETWORKS (WHAT FOLLOWS 5). Packed on the second machine at 09:03:58 UTC: /workspace/v1_run3_nets.tar, 99,952,640
+bytes, sha256 be0c9bca202a243dc32ed1fe5fcd3eb69bb61f794959d88cd49dc54baf59e91d. It holds the three networks
+(v1_run3_CFB_s1.pt, _s2, _s3; 31,200,849 bytes each) and their states at practice's end (2,113,868 bytes each). Their
+sha256:
+  v1_run3_CFB_s1.pt        8d6ad016f4fcaaa8bfb9eab095c307b7de170de317ae25b0801f69658191a719
+  v1_run3_CFB_s2.pt        aacb18021795e3ae2744eb420a0451d330db17ae0d2f7f148eae8f5c49ffbc9f
+  v1_run3_CFB_s3.pt        8575640cb9eb96914624dbd7d8ac6ec7db13398ac6dbedf9bf5c70a4b9476d8b
+  v1_run3_CFB_s1_state.pt  485a50c12686819f49661375cb88f361bda5940c260d27e52891f9198b289aad
+  v1_run3_CFB_s2_state.pt  82c7488f28b86af152240a80322e8159debf075987d2ded41e7fda2c79480c2b
+  v1_run3_CFB_s3_state.pt  b1e13bd2bc22e7640aa9ee6b59c448932a356bdcf8d90015bfc36ce507bd3acc
+The networks are on that machine only. Each run's results file (CFB_s1.json to CFB_s3.json; sha256 begin 9d294d15ca66,
+ae9e706840ee, 250915fe4a47) and the look's file (heldback_look.json, 23ef8227e056) are there too and not yet in the
+repo; they are in /workspace/hca_raw_second_machine.tar.gz (16,469,027 bytes, sha256
+a6eb413bc15f88a36700e6c569c382b2d8d453605df75c3a5c64ec43d9e0f694, 7,586 files, no network files). Bringing any of
+these off the machine goes through the owner's browser and needs his yes; I ask him in my report.
+THE MACHINE IS NOT STOPPED. COST above says it is stopped once the networks are packed. Two chat programs of the
+owner's are open on it (started 07:14 and 15:19 UTC on 15 December), stopping it would end them, and the networks are
+nowhere else yet. I asked him at 08:19 UTC and ask again in my report. Nothing of mine runs on it since 09:04 UTC. Its
+bill stood at USD 14.02 at 09:06 UTC by its billing page, which says recent activity may be delayed. His limit for
+this machine is USD 20, reached at about 21:00 UTC at USD 0.501 an hour. If he has not answered I stop it (stop, not
+destroy) at about 19:00 UTC, as I told him; its disk keeps the networks.
+COST. The run itself: 10.32 hours of the machine, USD 5.17. After it and before this note: the look (40 seconds) and
+the timing runs of pass_marks_v1_scale_timing.txt (under three minutes).

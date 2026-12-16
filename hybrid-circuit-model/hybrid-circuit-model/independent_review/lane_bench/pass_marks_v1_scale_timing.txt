@@ -65,3 +65,46 @@ questions (eight readers, 8,000 characters each), and its seconds count in the s
 updates includes that look and the runs of 60 and 40 do not. I leave the stops as written and say so with the figures.
 Every run's first update also carries the card's start-up.
 What I expect, what follows and the cost stand as written.
+
+NOTE 2 (8:08 pm Sydney time on 16 December, 09:08 UTC): THE MEASUREMENT
+On the second rented machine, after run 3's tests and its look had ended and with the card at 0% and 2 MiB. A new
+folder at commit 5aacddd; circuit_v1_scale_time.py's sha256 there begins 6e9c7139a8b5, as NOTE 1 gives it. One run at
+a time, as written. The runs' lines and the card's memory, sampled every 2 seconds, are
+claude_workbench/machine_logs/scale_time_16_dec.txt (sha256
+67f6b64a73e4baeaabf2f794eca5e438cf3f3e2f5aa11df1f504790b2458de35), copied through the browser and decoded to the
+machine's sha256. Every figure below is from that file.
+  asked        cells a layer  trained numbers  readers  updates  s an update  GB, its own count  MiB on the card
+  20 million       861          20,004,627      64       100      0.512          14.93             16,370
+  50 million     1,392          50,018,871      64        60      0.731          23.60             26,032
+  100 million    1,990         100,023,631      64       out of memory in its first update                  31,808
+  100 million    1,990         100,023,631      32        40      0.655          18.15             20,602
+The widths and the numbers are those NOTE 1 gave. The run of 100 million at 64 readers failed as the note allowed for
+(the card has 31.36 GiB), and was run once more at 32 readers. Nothing else was tried.
+WHAT A RUN OF V1.1'S PLAN WOULD TAKE on this card at USD 0.501 an hour, one network alone on the card. v1.1's plan is
+56,000 updates of 64 readers x 256 characters.
+  20 million:  7.96 hours, USD 3.99 a network; three seeds one after another 23.9 hours, USD 11.97.
+  50 million:  11.37 hours, USD 5.70 a network; three seeds 34.1 hours, USD 17.09.
+  100 million, at 32 readers: 56,000 updates take 10.19 hours (USD 5.10) and read half the characters;
+               v1.1's characters take 112,000 updates: 20.38 hours, USD 10.21 a network; three seeds 61.1 hours,
+               USD 30.63. At 64 readers it needs a card with more than 32 GB.
+For scale: v1.1's own three networks, side by side on this card, took 10.25 hours and USD 5.14 together. Characters
+read a second: 32,000 at 20 million, 22,413 at 50 million, 12,507 at 100 million; v1.1's three networks together
+74,586. Two networks of 20 million do not fit side by side on this card.
+HOW EXACT. Each figure is over 40 to 100 updates and carries the first update's start-up. The 20 million figure also
+carries the small look at update 100 (NOTE 1). Both make the cost look a little higher than it is. I take the figures
+as good to about a tenth.
+WHAT I EXPECTED. The memory came out as guessed (12 to 18 GB: 14.93; 20 to 30 GB: 23.60; 100 million does not fit at
+64 readers: it did not). The speed did not: I guessed 0.8 to 1.6 s an update at 20 million and it is 0.512; 2 to 4 s
+at 50 million and it is 0.731; 3 to 7 s at 100 million with 32 readers and it is 0.655. I had assumed an update's
+seconds would follow the numbers. They do not: from 20 to 50 million, 2.5 times the numbers take 1.43 times the
+seconds. These runs do not show where the time goes, and no run of v1.1's size alone on the card was timed (v1.1's
+0.659 s is with three side by side).
+WHAT THIS DOES NOT SAY. Whether a larger network learns better, or trains at all to the end. Over its first 100
+updates the network of 20 million read at 1.8089 practice bits a character (run 3's three timing runs at five million:
+1.8103, 1.7446 and 1.7439), which shows only that it steps. No network above five million numbers has been trained.
+And v1.1, at five million, already holds 92 to 100 in 100 on most lines of this text (pass_marks_v1_run3.txt, NOTE 4),
+so on this text size has little left to gain: a larger network would need a richer text to show anything.
+WHAT FOLLOWS, as written: the owner gets this table. Nothing larger is started without his word and pass marks of its
+own. A larger run would also need circuit_v1_long.py's search bound lifted for marked runs, which this script does not
+do: it refuses a run without a tag.
+COST. 2 minutes 43 seconds of the machine (08:59:12 to 09:01:55 UTC), about USD 0.02. I had written 30 to 45 minutes.

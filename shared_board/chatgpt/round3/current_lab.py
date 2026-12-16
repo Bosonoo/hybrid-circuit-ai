@@ -36,6 +36,11 @@ def sheet(panel,**kw):
 
 
 class Lab:
+    title="Current Lab"
+    prompts=PROMPTS
+    example_messages=PROMPTS
+    travel=2
+
     def __init__(self,root,model,seed=241769,page=0):
         self.root,self.net=root,model
         self.seed,self.page=seed,page
@@ -66,7 +71,7 @@ class Lab:
         self.best=0.
         self.closed=False
         root.configure(bg=DEEP)
-        root.title("Current Lab   /   Hybrid Circuit")
+        root.title(self.title+"   /   Hybrid Circuit")
         root.minsize(965,650)
         w,h=min(1260,round(root.winfo_screenwidth()*.94)),min(820,round(root.winfo_screenheight()*.91))
         root.geometry(f"{w}x{h}")
@@ -78,7 +83,7 @@ class Lab:
         logo.create_line(7,34,17,34,24,17,30,41,35,29,42,29,width=2,fill=MINT)
         disk(logo,7,34,3,MINT)
         disk(logo,42,29,3,GOLD)
-        label(head,"Current Lab",WHITE,23,True).pack(side="left")
+        label(head,self.title,WHITE,23,True).pack(side="left")
         label(head,"  /   "+model.tag+"   ·   LOCAL",HUSH,12,True).pack(side="left",padx=6)
         for key,title,fn in (("demo","Run example",self.example),("new","New",self.reset),
                 ("load","Resume",self.resume),("save","Save",self.save)):
@@ -110,7 +115,7 @@ class Lab:
             self.cards.append(c)
         label(box,"",GOLD,12,True,textvariable=self.selection).pack(anchor="w",padx=14)
         label(box,"Try a message",HUSH,13).pack(anchor="w",padx=14,pady=(12,4))
-        for i,title in enumerate(PROMPTS):
+        for i,title in enumerate(self.prompts):
             self.btn(box,"text"+str(i),title,lambda t=title:self.insert(t),left=True).pack(
                 fill="x",padx=12,pady=2)
         self.log=tk.Text(box,height=2,width=10,relief="flat",padx=10,pady=8,
@@ -358,10 +363,10 @@ class Lab:
             return
         self.render()
         if self.demo:
-            if self.stage<2:
+            if self.stage<self.travel:
                 self.stage+=1
                 self.later(self.example_turn,480)
-            elif self.stage==2:
+            elif self.stage==self.travel:
                 self.demo=False
                 self.note.set("No destination activated. The example stopped.")
             else:
@@ -418,7 +423,7 @@ class Lab:
                 self.stop()
                 self.read.set("Stopped at source")
                 self.note.set("The model issued its own stop. The orange line shows its actual route.")
-                if self.demo and self.stage==2:
+                if self.demo and self.stage==self.travel:
                     self.stage+=1
                     self.later(self.example_turn,850)
                 else:
@@ -434,7 +439,7 @@ class Lab:
                     self.read.set("Collision")
                     self.note.set("The simulated cursor hit a wall. Use New for a fresh attempt.")
                     break
-                if self.demo and self.stage==2 and len(self.trace)==21:
+                if self.demo and self.stage==self.travel and len(self.trace)==21:
                     self.scene("gate")
                     self.note.set("The example has closed the short route. Watch for the reversal.")
             else:
@@ -462,10 +467,10 @@ class Lab:
         if not self.demo:
             return
         self.world.focus=self.world.slot[self.stage] if self.stage<2 else None
-        self.world.black=self.stage==3
+        self.world.black=self.stage==self.travel+1
         self.buttons["black"].configure(text="Show" if self.world.black else "Hide")
         self.render()
-        self.insert(PROMPTS[self.stage])
+        self.insert(self.example_messages[self.stage])
         self.send(True)
 
     def replace(self):
@@ -545,7 +550,7 @@ class Lab:
     def close(self):
         self.stop()
         if self.dirty and not self.testing and not messagebox.askyesno(
-             "Close Current Lab","Close without saving your current circuit state?"):
+             "Close "+self.title,"Close without saving your current circuit state?"):
             return
         self.closed=True
         self.work.shutdown(wait=False,cancel_futures=True)

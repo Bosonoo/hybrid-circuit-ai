@@ -1,0 +1,205 @@
+{
+ "symbols": 65,
+ "cells_a_layer": 405,
+ "trained_numbers": 5004047,
+ "parts": {
+  "input lanes (gain, output scale, each lane's leak and capacitance)": 132,
+  "layer 1: links to the two rails": 52650,
+  "layer 1: bias, leak and capacitance of each cell": 1215,
+  "layer 2: links to the two rails": 708750,
+  "layer 2: bias, leak and capacitance of each cell": 1215,
+  "layer 3: links to the two rails": 1520370,
+  "layer 3: bias, leak and capacitance of each cell": 1215,
+  "layer 4: links to the two rails": 2176470,
+  "layer 4: bias, leak and capacitance of each cell": 1215,
+  "output cells: links to the two rails": 454610,
+  "output cells: bias, leak and capacitance of each cell": 195,
+  "gates of the lanes and of the four layers' cells": 6610,
+  "gates that read the bank's 96 outputs": 384,
+  "the bank's own numbers (drives of key lines, value lines, write strength)": 79016
+ },
+ "bank_own": {
+  "feat": 38880,
+  "k_x": 16640,
+  "k_f": 12288,
+  "k_b": 256,
+  "temp": 4,
+  "v_x": 5980,
+  "v_f": 4416,
+  "v_b": 92,
+  "w_x": 260,
+  "w_f": 192,
+  "w_b": 4,
+  "null": 4
+ },
+ "sum_parts": 5004047,
+ "state": {
+  "v_in": 65,
+  "v1": 405,
+  "v2": 405,
+  "v3": 405,
+  "v4": 405,
+  "vo": 65,
+  "links": 6144,
+  "lkey": 256
+ },
+ "state_total": 8150,
+ "links": {
+  "heads": 4,
+  "key_lines": 64,
+  "value_lines": 24,
+  "shared_sums": 48,
+  "outputs": 96
+ },
+ "time": {
+  "substeps_a_beat": 4,
+  "dt_s": 0.005,
+  "beat_s": 0.02
+ },
+ "typed": {
+  "characters": 2048,
+  "seconds": 1.0,
+  "next_character_first_choice_right_pct": 95.8
+ },
+ "time_constants": {
+  "input lanes": {
+   "shape": [
+    1,
+    8192,
+    65
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.002001,
+    0.002226,
+    0.002608,
+    0.002869,
+    0.006962
+   ],
+   "share_slower_than_100ms": 0.0,
+   "share_slower_than_1s": 0.0,
+   "share_slower_than_10s": 0.0
+  },
+  "layer 1": {
+   "shape": [
+    1,
+    8192,
+    405
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.001004,
+    0.002141,
+    0.09324,
+    0.5015,
+    676.5
+   ],
+   "share_slower_than_100ms": 49.44,
+   "share_slower_than_1s": 22.19,
+   "share_slower_than_10s": 19.51
+  },
+  "layer 2": {
+   "shape": [
+    1,
+    8192,
+    405
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.0002758,
+    0.0004888,
+    0.0008933,
+    0.08028,
+    0.3949
+   ],
+   "share_slower_than_100ms": 22.75,
+   "share_slower_than_1s": 1.67,
+   "share_slower_than_10s": 0.14
+  },
+  "layer 3": {
+   "shape": [
+    1,
+    8192,
+    405
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.0001627,
+    0.0003911,
+    0.04734,
+    0.2497,
+    0.679
+   ],
+   "share_slower_than_100ms": 42.17,
+   "share_slower_than_1s": 3.2,
+   "share_slower_than_10s": 0.06
+  },
+  "layer 4": {
+   "shape": [
+    1,
+    8192,
+    405
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.0001687,
+    0.0004263,
+    0.09485,
+    0.3397,
+    1.026
+   ],
+   "share_slower_than_100ms": 49.52,
+   "share_slower_than_1s": 5.13,
+   "share_slower_than_10s": 0.17
+  },
+  "output cells": {
+   "shape": [
+    1,
+    8192,
+    65
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    8.924e-05,
+    0.0001436,
+    0.0002441,
+    0.0005149,
+    0.001368
+   ],
+   "share_slower_than_100ms": 0.0,
+   "share_slower_than_1s": 0.0,
+   "share_slower_than_10s": 0.0
+  }
+ },
+ "capacitance_min_q1_median_q3_max": {
+  "layer 1": [
+   0.002,
+   0.002005,
+   0.03305,
+   0.4706,
+   0.5
+  ],
+  "layer 2": [
+   0.002,
+   0.002001,
+   0.00201,
+   0.2153,
+   0.5
+  ],
+  "layer 3": [
+   0.002,
+   0.002074,
+   0.08831,
+   0.4693,
+   0.5
+  ],
+  "layer 4": [
+   0.002,
+   0.002155,
+   0.1589,
+   0.4757,
+   0.5
+  ],
+  "output cells": [
+   0.002,
+   0.002,
+   0.002004,
+   0.002235,
+   0.01928
+  ]
+ }
+}

@@ -24,9 +24,15 @@ out of the rented machines 41 were here byte for byte (the other 8 are in `machi
 - `test_real_look.py`, `check_toy_run_dbg6.py`, `check_two_runs_agree_dbg7.py`: quick checks on toy networks (the look
   on a toy network; a toy run end to end; two runs with one seed give the same numbers).
 - `audit_local.py`: the comparison described above.
+- `v1_anatomy.py`: opens one of V1's three networks and counts where its 5,004,047 trained numbers are, how many
+  numbers its state has (8,150), and how fast its cells move while it reads a 2,048-character session (each
+  layer's time constants and trained capacitances). It trains nothing. Written on 16 December 2026 for the paper
+  on V1, whose tables of sections 4.4 to 4.6 quote it. It needs a folder with the network file (`--nets`).
 
 `counts/`: what those programs printed: the counted parts for run 3 and pilot 6, the counts for picture worlds 9 and
-10, and the texts' fingerprints before and after pilot 6's and pilot 9's changes.
+10, and the texts' fingerprints before and after pilot 6's and pilot 9's changes. `v1_anatomy_s1.json` is what
+`v1_anatomy.py` printed for seed 1 (its `seconds` depends on the machine: 2.5 on the first run, 1.0 on the second;
+every other figure was the same on both).
 
 `check_logs/`: the output of the scripts' own selftests (`check`) on my machine, run before each set was registered.
 The notes in the pass-marks files quote the times at which these passed. `gate_sim.log` and `gate_bad.log` are the

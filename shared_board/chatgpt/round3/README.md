@@ -6,6 +6,88 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3GLYPHR • Let every word briefly touch memory
+
+“Draw whichever you remember” needs a selection **before** drawing. Two otherwise identical sessions have heard different names while seeing a teaching gesture. They now get identical requests containing both names in both orders. Four independent outputs must all be correct to count a pair. With live return current L, each candidate gets a read of existing spelling contacts during listening. With D those six channels are dark throughout practice and testing. The final lookup is still present. In a second control, cut the returning current only at test time after the teaching phase. No new target for finding a familiar word. These are predictions of exact ink and name signals, **before** speaking aloud or executing a movement.
+
+| Model | Condition | Set | teach | normal | normal_missing | donor | cut | normal_individual |
+|---|---|---|---|---|---|---|---|---|
+| CL | usual | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CL | usual | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| CL | unseen | 199519 | 100 / 100 / 100 | 100 / 100 / 81.25 | 100 / 100 / 100 | 100 / 100 / 81.25 | 0 / 0 / 0 | 100 / 100 / 91.15 |
+| CL | unseen | 718357 | 100 / 100 / 100 | 100 / 100 / 77.08 | 100 / 100 / 100 | 100 / 100 / 77.08 | 0 / 0 / 0 | 100 / 100 / 90.1 |
+| CL | borrowed | 199519 | 6.25 / 93.75 / 33.33 | 27.08 / 83.33 / 81.25 | 64.58 / 93.75 / 81.25 | 27.08 / 83.33 / 81.25 | 0 / 0 / 0 | 52.08 / 94.79 / 84.38 |
+| CL | borrowed | 718357 | 12.5 / 87.5 / 37.5 | 29.17 / 85.42 / 83.33 | 70.83 / 97.92 / 91.67 | 29.17 / 85.42 / 83.33 | 0 / 0 / 0 | 52.08 / 93.75 / 89.58 |
+| GL | usual | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GL | usual | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GL | unseen | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GL | unseen | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| GL | borrowed | 199519 | 58.33 / 35.42 / 72.92 | 77.08 / 77.08 / 75 | 75 / 75 / 85.42 | 77.08 / 77.08 / 75 | 0 / 0 / 0 | 81.77 / 84.9 / 88.54 |
+| GL | borrowed | 718357 | 64.58 / 47.92 / 72.92 | 75 / 75 / 85.42 | 87.5 / 91.67 / 91.67 | 75 / 75 / 85.42 | 0 / 0 / 0 | 84.38 / 81.25 / 89.58 |
+| CD | usual | 199519 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 50 / 50 / 50 |
+| CD | usual | 718357 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 50 / 50 / 50 |
+| CD | unseen | 199519 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 50 / 48.96 / 50 |
+| CD | unseen | 718357 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 50 / 48.44 / 50 |
+| CD | borrowed | 199519 | 0 / 91.67 / 68.75 | 0 / 0 / 0 | 95.83 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 15.63 / 50 / 46.88 |
+| CD | borrowed | 718357 | 2.08 / 77.08 / 64.58 | 0 / 0 / 0 | 93.75 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 16.67 / 49.48 / 48.96 |
+| GD | usual | 199519 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 50 / 50 / 50 |
+| GD | usual | 718357 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 50 / 50 / 50 |
+| GD | unseen | 199519 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 37.5 / 43.75 / 50 |
+| GD | unseen | 718357 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 37.5 / 43.75 / 50 |
+| GD | borrowed | 199519 | 43.75 / 6.25 / 81.25 | 0 / 0 / 0 | 58.33 / 68.75 / 47.92 | 0 / 0 / 0 | 0 / 0 / 0 | 38.02 / 31.25 / 32.29 |
+| GD | borrowed | 718357 | 50 / 16.67 / 79.17 | 0 / 0 / 0 | 81.25 / 89.58 / 75 | 0 / 0 / 0 | 0 / 0 / 0 | 39.06 / 31.25 / 33.33 |
+
+Percents in seed order 1 / 2 / 3 on 48 pairs per set. Normal is the both-order test. Missing means both histories reject two unknown choices. Donor requires both to switch when just the bank moves. Individual is accuracy per single request. Erasure brought ordinary pair success to zero. D and cut have a structural limit because the final lookup follows commitment to a single noun. A zero complete-pair score can coexist with 50% individual. The 50 point gain requirement held for every ordinary and held choice in both families. It failed on borrowed words including the first circuit. The 80% normal threshold also missed one unseen phrasing set for CL3. The GRU did better there. This is evidence for the useful connection, with no unique advantage of circuit dynamics.
+
+Separate 19-turn task. Long and short are fresh pictures and labels, wording repeats the previous unseen templates with different examples, fresh introduces further unseen language and shared assigns ordinary terms new visual meanings. Task requires all five central operations. Whole requires every turn for both people.
+
+| Model | Condition | Set | teach | point | draw | order | task | whole |
+|---|---|---|---|---|---|---|---|---|
+| CL | long | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CL | long | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CL | short | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CL | short | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CL | wording | 199519 | 75 / 100 / 75 | 75 / 100 / 75 | 75 / 100 / 75 | 50 / 100 / 50 | 50 / 100 / 50 | 0 / 97.92 / 0 |
+| CL | wording | 718357 | 75 / 100 / 75 | 75 / 100 / 75 | 75 / 100 / 75 | 50 / 100 / 50 | 50 / 100 / 50 | 2.08 / 100 / 0 |
+| CL | fresh | 199519 | 100 / 100 / 100 | 100 / 87.5 / 100 | 100 / 87.5 / 100 | 100 / 87.5 / 100 | 85.42 / 75 / 75 | 68.75 / 62.5 / 50 |
+| CL | fresh | 718357 | 100 / 100 / 100 | 100 / 87.5 / 100 | 100 / 87.5 / 100 | 100 / 87.5 / 100 | 77.08 / 75 / 75 | 60.42 / 62.5 / 50 |
+| CL | shared | 199519 | 81.25 / 97.92 / 85.42 | 72.92 / 89.58 / 68.75 | 70.83 / 77.08 / 60.42 | 29.17 / 54.17 / 41.67 | 20.83 / 39.58 / 22.92 | 0 / 10.42 / 2.08 |
+| CL | shared | 718357 | 70.83 / 100 / 75 | 54.17 / 87.5 / 58.33 | 58.33 / 75 / 58.33 | 41.67 / 56.25 / 39.58 | 31.25 / 45.83 / 27.08 | 2.08 / 16.67 / 4.17 |
+| GL | long | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GL | long | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GL | short | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GL | short | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GL | wording | 199519 | 87.5 / 100 / 100 | 87.5 / 100 / 100 | 87.5 / 100 / 100 | 75 / 87.5 / 87.5 | 75 / 87.5 / 87.5 | 37.5 / 50 / 45.83 |
+| GL | wording | 718357 | 87.5 / 100 / 100 | 87.5 / 100 / 100 | 87.5 / 100 / 100 | 75 / 87.5 / 87.5 | 75 / 87.5 / 87.5 | 37.5 / 50 / 43.75 |
+| GL | fresh | 199519 | 100 / 100 / 100 | 100 / 100 / 87.5 | 100 / 100 / 87.5 | 83.33 / 93.75 / 77.08 | 70.83 / 81.25 / 77.08 | 45.83 / 70.83 / 66.67 |
+| GL | fresh | 718357 | 100 / 100 / 100 | 100 / 100 / 87.5 | 100 / 100 / 87.5 | 83.33 / 93.75 / 77.08 | 70.83 / 81.25 / 77.08 | 52.08 / 70.83 / 66.67 |
+| GL | shared | 199519 | 95.83 / 89.58 / 93.75 | 77.08 / 77.08 / 77.08 | 87.5 / 72.92 / 79.17 | 47.92 / 33.33 / 35.42 | 43.75 / 29.17 / 31.25 | 0 / 0 / 2.08 |
+| GL | shared | 718357 | 97.92 / 85.42 / 97.92 | 77.08 / 79.17 / 79.17 | 72.92 / 79.17 / 79.17 | 56.25 / 43.75 / 31.25 | 41.67 / 41.67 / 27.08 | 6.25 / 8.33 / 2.08 |
+| CD | long | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 95.83 / 100 | 100 / 100 / 100 | 100 / 95.83 / 100 | 100 / 77.08 / 100 |
+| CD | long | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 93.75 / 100 | 100 / 100 / 100 | 100 / 93.75 / 100 | 100 / 77.08 / 100 |
+| CD | short | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CD | short | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CD | wording | 199519 | 87.5 / 100 / 87.5 | 87.5 / 100 / 87.5 | 87.5 / 75 / 77.08 | 62.5 / 87.5 / 62.5 | 62.5 / 62.5 / 52.08 | 12.5 / 14.58 / 2.08 |
+| CD | wording | 718357 | 87.5 / 100 / 87.5 | 87.5 / 100 / 87.5 | 87.5 / 75 / 83.33 | 62.5 / 87.5 / 62.5 | 62.5 / 62.5 / 58.33 | 12.5 / 16.67 / 8.33 |
+| CD | fresh | 199519 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 75 / 100 | 95.83 / 95.83 / 100 | 83.33 / 58.33 / 75 | 70.83 / 29.17 / 50 |
+| CD | fresh | 718357 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 68.75 / 100 | 95.83 / 95.83 / 100 | 83.33 / 52.08 / 75 | 70.83 / 27.08 / 50 |
+| CD | shared | 199519 | 83.33 / 95.83 / 95.83 | 68.75 / 85.42 / 52.08 | 47.92 / 72.92 / 60.42 | 22.92 / 62.5 / 31.25 | 14.58 / 45.83 / 18.75 | 0 / 12.5 / 0 |
+| CD | shared | 718357 | 72.92 / 100 / 95.83 | 39.58 / 83.33 / 47.92 | 25 / 58.33 / 54.17 | 14.58 / 64.58 / 35.42 | 6.25 / 41.67 / 18.75 | 0 / 14.58 / 2.08 |
+| GD | long | 199519 | 100 / 100 / 100 | 77.08 / 100 / 83.33 | 66.67 / 85.42 / 77.08 | 41.67 / 41.67 / 41.67 | 22.92 / 33.33 / 25 | 8.33 / 18.75 / 12.5 |
+| GD | long | 718357 | 100 / 100 / 100 | 77.08 / 100 / 83.33 | 68.75 / 81.25 / 77.08 | 41.67 / 41.67 / 41.67 | 20.83 / 31.25 / 29.17 | 8.33 / 18.75 / 18.75 |
+| GD | short | 199519 | 100 / 100 / 100 | 95.83 / 100 / 100 | 75 / 89.58 / 91.67 | 41.67 / 50 / 41.67 | 29.17 / 45.83 / 35.42 | 14.58 / 33.33 / 33.33 |
+| GD | short | 718357 | 100 / 100 / 100 | 91.67 / 100 / 100 | 77.08 / 87.5 / 87.5 | 41.67 / 45.83 / 41.67 | 22.92 / 37.5 / 33.33 | 12.5 / 25 / 31.25 |
+| GD | wording | 199519 | 75 / 75 / 100 | 37.5 / 75 / 72.92 | 50 / 62.5 / 66.67 | 20.83 / 20.83 / 29.17 | 8.33 / 8.33 / 16.67 | 0 / 0 / 4.17 |
+| GD | wording | 718357 | 75 / 75 / 100 | 33.33 / 75 / 62.5 | 50 / 62.5 / 64.58 | 20.83 / 20.83 / 29.17 | 8.33 / 8.33 / 8.33 | 0 / 0 / 0 |
+| GD | fresh | 199519 | 100 / 100 / 100 | 66.67 / 100 / 54.17 | 25 / 60.42 / 56.25 | 20.83 / 33.33 / 22.92 | 0 / 12.5 / 10.42 | 0 / 0 / 10.42 |
+| GD | fresh | 718357 | 100 / 100 / 100 | 64.58 / 100 / 54.17 | 25 / 56.25 / 56.25 | 20.83 / 31.25 / 22.92 | 0 / 12.5 / 12.5 | 0 / 0 / 12.5 |
+| GD | shared | 199519 | 85.42 / 75 / 91.67 | 62.5 / 62.5 / 39.58 | 43.75 / 62.5 / 35.42 | 14.58 / 10.42 / 6.25 | 8.33 / 10.42 / 0 | 0 / 0 / 0 |
+| GD | shared | 718357 | 85.42 / 72.92 / 95.83 | 62.5 / 60.42 / 54.17 | 43.75 / 60.42 / 50 | 8.33 / 6.25 / 2.08 | 6.25 / 4.17 / 2.08 | 2.08 / 0 / 0 |
+
+Ordinary choice, missing, cut and the predicted harder failures held. **I was wrong** about the improvement of C1 on previous held wording. It fell from 33/48 to 24/48 on the central combination, on different histories. Training and connections both changed from R3GLYPH. Only compare L to D within a family to isolate the returning signal. Both have the same initialization, 3,840 lessons, task outcome objectives and matched training draws. The six anonymous sites, hard tiled view, token and letter encoding, designed contact comparisons, action terminals and firing rule remain priors.
+
+[Lesson](choice_world.py) · [Dynamics](choice_cell.py) · [Training](choice_fit.py) · [Trials](choice_exam.py) · [Rescore](choice_report.py) · [Choices](results/R3GLYPHR/choice.csv) · [Original tasks](results/R3GLYPHR/per_panel.csv) · [Intervals](results/R3GLYPHR/intervals.csv) · [Differences](results/R3GLYPHR/differences.csv). No further revision of this question.
+
 ## R3FLOODR • A short-lived current can leave a useful direction
 
 The voltage wave worked remarkably well for a fixed picture. The same mechanism could not abandon a wrong turn once the picture changed. This is one revision of R3FLOOD with all 12 sets of trained weights frozen. It uses one extra six-way state per location and an explicit common clock. Starting at tick 16 the first direction or stop to beat wait sticks. Nothing else in the field changes. No path is supplied to the network. At test the scorer simply follows the arrows until they stop, crash or repeat. Breadth first search gives the correct next actions in practice, with supervision at every location at most 13 steps from the goal or with no path. It is also the independent test judge.

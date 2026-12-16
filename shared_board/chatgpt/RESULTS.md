@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3GLYPHR](round3/results/R3GLYPHR/choice.csv) Live currents while listening solved **96 / 96 / 96** both-order pairs in both families, cut or dark 0 / 0 / 0. New grammar C 96 / 96 / 76, G 96 / 96 / 96. Borrowed words C 27 / 81 / 79 and G 73 / 73 / 77. Earlier wording on the separate 19-turn central task C 24 / 48 / 24 of 48 both times.
+
 - [R3FLOODR](round3/results/R3FLOODR/per_panel.csv) Holding the first useful direction from tick 16 gave shortest 34–53 move routes CS **192 / 191 / 191**, GS 192 / 145 / 190 out of 192. Static fork pairs out of 96 CS 96 / 95 / 96, GS 96 / 42 / 91, CA 0 / 0 / 0 and GA 96 / 87 / 96. CS and GS both fell to zero on changed gates.
 
 - [R3LINKR](round3/results/R3LINKR/per_panel.csv) Shared utterance current and controlled visual access. Paired whole tasks on fresh ordinary open cards C **30 / 32 / 24** and **30 / 32 / 25** of 32, G 28 / 32 / 23 and 30 / 32 / 22. All earlier scores unchanged. On each negative deck C issued 64 / 64 / 64 commands out of 512, G 0 / 64 / 0. Every one on the same denial.

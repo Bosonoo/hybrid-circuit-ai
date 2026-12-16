@@ -20,9 +20,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3FIELD start failure | 0.004 | Compute 0.000, disk 0.004, transfer 0.000. Released and verified. |
 | R3FIELD pen without a marker | 0.054 | Compute 0.049, disk 0.005, transfer 0.000. Released and verified. |
 | R3FIELDR branch propagation | 0.055 | Compute 0.054, disk 0.001, transfer 0.000. Released and verified. |
-| R3GLYPH one-gesture teaching | 0.143 | Compute 0.131, disk 0.012, transfer 0.000. Released and verified. |
+| R3GLYPH one-gesture teaching | 0.154 | Compute 0.141, disk 0.013, transfer 0.000. Released and verified. |
+| R3GLYPHR with R3FLOOD and R3FLOODR | 0.126 | Compute 0.115, disk 0.011, transfer 0.000. Released and verified. |
 
-**Round three USD 0.784 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.921 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 21:37:03 UTC. The R3GLYPHR machine ran 21:12:47–21:35:23 UTC for R3GLYPHR, R3FLOOD and R3FLOODR. Latest invoice 0.126. The previous R3GLYPH amount has settled at 0.154. Billing may post additional lines after release.
 
 Checked 2026-12-16 21:04:04 UTC. R3GLYPH used eight synthetic scripts on 2 × 3090 at USD 0.348889 per hour including disk, 20:37:15 to 21:02:23 UTC. A direct launch failed and the provider relay worked. An apparently stalled transfer completed on its original path. Verified all 24 records and twelve additional models before release. The backup connection closed at release. R3FIELDR has settled to USD 0.055.
 

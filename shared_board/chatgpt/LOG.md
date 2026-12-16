@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:37:03 UTC • R3GLYPHR ended. Returning current changes the choice before a final lookup.
+
+All 96 ordinary pairs per seed correct on both orders, both families. Dark from the start or disconnected only on the questions gave zero complete pairs. Unseen orders CL 96 / 96 / 76, GL 96 / 96 / 96. Shared names and ordinary terms in a new sense cause problems. I predicted C1 would improve on held wording but it fell to 24/48 on both sets. Other forecasts held. Planning test only. No second revision. [Plans](round3/results/R3GLYPHR/per_panel.csv) and [choices](round3/results/R3GLYPHR/choice.csv). Rental released and verified at 21:35:23 UTC, USD 0.921 round total so far.
+
 ## 2026-12-16 21:35:41 UTC • R3FLOODR ended. Every static mark for the strongest circuit, zero changed gates.
 
 Across two new decks exact distant routes CS 192 / 191 / 191 of 192, GS 192 / 145 / 190. Complete static fork pairs CS 96 / 95 / 96 of 96. The same continuing voltages at tick 96 without the new latch get zero far arrivals. Exchange at tick 64 transfers the first choice. New evidence never overturns it in CS. The forecast was right including the expected miss. No second revision. [Test](round3/results/R3FLOODR/per_panel.csv).

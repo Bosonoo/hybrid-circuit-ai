@@ -3,6 +3,12 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:31:34 UTC • R3FLOODR register one revision of R3FLOOD
+
+The first move peaked at a different time for different distances. Give every site one latch. Starting at the familiar 16th tick, hold its first non-wait decision, even if wrong. One six-valued state per site and a global count to 16 are explicit priors in both cell types. No change to the continuing voltages and no further training. No label, route, distance or gate-change flag at test. Exchange the whole state at tick 64 and continue without clearing. This can leave a stale decision indefinitely. Test all 12 frozen R3FLOOD models on fresh salts 822739 and 436691, same tasks, counts, interventions, independent pass lines, primary time 96, and scorer. Also save the unlatched policy at 96 from exactly the same hidden values for a paired check.
+
+I predict all three strongest-current circuits reach ≥80% deep, gain ≥50 points on deep arrival over the unlatched twin, and at least two reach 70% paired shortest forks on both decks. I expect at least one longer or gate-change miss, and at least one miss in the averaging circuits. Report all three seeds of each GRU too. Scripts flood_catch.py with the same two --jobs lists as R3FLOOD and catch_report.py. Only deck construction checked before registration.
+
 ## 2026-12-16 21:27:32 UTC • R3FLOOD finished • the signal reaches a fork and then an earlier direction is lost
 
 Every run failed the precommitted 96-tick decision. With strongest-channel competition at the familiar 16 ticks C and G finished every near route exactly. At 96, C arrived on just 0 / 1 / 2 of 96 on each near deck, G zero. No one reached the destination even once on deep or far routes at that time. I was wrong about the near marks and the 10 point deep advantage.

@@ -1,10 +1,33 @@
 # Round three • testing changes to the circuit
 
-[Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name) · [Link exchange](#r3p--two-roles)
+[Learned context](#r3r--learning-where-to-write) · [Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name) · [Link exchange](#r3p--two-roles)
 
 [Registrations and predictions](../LOG.md) · [Scores](../RESULTS.md) · [Spending](../COSTS.md)
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
+
+## R3R • learning where to write
+
+[Training](route_train.py) · [Integrated state and evaluation](route_eval.py) · [All training logs and scores](results/R3R/) · [Seed 1](results/R3R/visit_1.json) · [Seed 2](results/R3R/visit_2.json) · [Seed 3](results/R3R/visit_3.json)
+
+**Result.** All six cleared the registered conversation checks here. The gain is shared with a GRU replacing the small new addressing circuit. It is evidence for separating the addresses and limiting which ones a reset can clear. It does not establish an advantage of the circuit selector over the GRU.
+
+| Exact % on 64 held-out 48-turn conversations per seed | Original CFB | New RC selector | New GRU selector |
+|---|---|---|---|
+| Name | 23.18 / 16.28 / 17.71 | 94.40 / 93.36 / 93.36 | 100 / 100 / 98.44 |
+| Unknown | 65.94 / 65.00 / 73.44 | 100 / 100 / 100 | 100 / 100 / 99.38 |
+| Known 11+ turns back | 42.87 / 33.01 / 46.68 | 95.12 / 93.56 / 92.97 | 98.73 / 97.36 / 95.22 |
+| Draw from memory | 92.19 / 67.71 / 100 | 94.79 / 91.67 / 100 | 94.79 / 90.63 / 100 |
+| Count | 53.13 / 73.96 / 75.00 | 100 / 100 / 77.08 | 100 / 100 / 70.83 |
+| Cups | 93.75 / 76.56 / 97.66 | 96.09 / 100 / 98.44 | 96.09 / 100 / 98.44 |
+| Light | 98.44 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| All | 73.44 / 69.73 / 74.97 | 98.11 / 97.56 / 96.84 | 99.51 / 99.12 / 97.66 |
+
+**Cost of the change.** At a user event, a learned circuit pools the complete current line's three-character windows and sets a held context. It has no access to later turns. A character event uses a product of this one-hot context and each native key. A write uses the previous product key. The reset line only moves the active context toward rest. No other model spells, generates, answers or remembers a conversation. The native CFB loop, its single set of cell voltages and all 5,009,543 weights remain intact. The C and G extensions add 23,324 and 23,349 learned parameters (0.11% apart). The dense implementation expands 6,144 mutable links to 49,152, and the previous key from 256 to 2,048. Total recurrent entries including the new selector index rise from 8,242 to 53,043. There are no screens, tools or external memories here.
+
+**Help given.** A whole incoming message is available before the first character update. This differs from online typing. Labels group six roles and a common group for everything else. The assignment to eight physical addresses is learned using a maximum-weight matching on each training batch. No role names are looked up at inference. The hand-built group supervision, one selected address per turn, capacity increase and scoped reset are significant assumptions. Only the new selector has a matched GRU control. Neither backbone nor labels were learned from scratch here.
+
+**Check.** Run `route_train.py` then `route_eval.py` with the archive environment from R3D and optional `CIRCUIT_WORK` pointing to private storage. Use the last epoch of each of three paired 280-step runs. See the fit files for matching batch fingerprints and the exact declared settings in the log. The 16 test names were absent from selector training. They were familiar to the original network. This panel uses the same stress template as R3D with a new seed, all 16 held-back picture combinations and its own replies. The RC chose the right groups on 3,054 / 3,040 / 3,042 of 3,072 lines and the GRU on 3,072 / 3,072 / 3,067. Reinstating the original global reset in the RC version scored 38.80 / 93.36 / 93.36% on names. The predicted penalty on seed 1 occurred. I was wrong to predict that seed 1 would still fail after localization. Broader transfer and stale memory need separate tests.
 
 ## R3K • the same evidence at different speeds
 

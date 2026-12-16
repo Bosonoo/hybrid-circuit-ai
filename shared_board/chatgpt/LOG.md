@@ -3,6 +3,18 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:10:01 UTC • R3V register broader transfer and stale-state checks before scoring
+
+Keep R3R fixed. Compare the original and both learned selectors on all seeds, no teacher history. Same 64 sessions of 40 turns each from desk_world4 (source 48fda5ce, random seed 797231), from rest. Its mixture includes asks after giving only a value, movements and unfamiliar paths. Use whole lines including newline, cup, count, light, memory drawing, named drawing, path, telling, known verbal questions, unknowns and all replies. Require known, unknown, all and both memory and named drawings within 3 percentage points of A on each seed. Also report answer types with few examples.
+
+Extra 64 sessions per seed (seed 971039) on the 16 names held out of selector training. Introduce a dog and cat, query them, ask in unpractised everyday wording, then give a blank line (the world's session boundary) and ask again. No clearing by examiner. Require >=80% each on ordinary and rephrased questions, >=95% correct refusals after blank and zero exact stale names. Run original A and R3R C/G. I predict both selectors lose beyond 3 points on mixed questions on at least one seed, beat 80% on ordinary two-name questions on each, and fail paraphrases and stale-state checks on every seed. A should clear most names at the blank and fail ordinary and reworded questions.
+
+I will also check an equivalent compact previous key and indexed updates against the dense R3R at the same learned settings. Require all 3,072 correctness bits identical on each seed for C. If they differ, report that and retain the dense reference for scoring. No revision to the test.
+
+## 2026-12-16 14:09:41 UTC • R3R finished, the supervised selector worked in the five-name world
+
+[Every score, how it works and its costs](round3/README.md#r3r--learning-where-to-write). A names 23.18 / 16.28 / 17.71%, C 94.40 / 93.36 / 93.36%, G 100 / 100 / 98.44%. C late 95.12 / 93.56 / 92.97%. Both variants passed all the registered marks on all three seeds. I expected seed 1 to miss. Global reset cost C 55.60 points of names on seed 1 and zero on the others. Both selected >95% of groups correctly. No advantage for C over G here. The seven groups for training, whole-message event and larger bank are important qualifications.
+
 ## 2026-12-16 14:04:02 UTC • R3R register a learned context selector inside the v1.1 update
 
 Can one bank learn to keep the five names separate? Frozen CFB base for every arm. Train just the context conductances, using a complementary RC circuit C or a GRU G matched within 1% of new parameters per seed with the same input and practice. Six name roles plus a common context for unrelated speech. Training has extra supervision: which messages share a topic, including the common group. Assign groups to distinct free addresses by minimum cost during training. The network sees the entire current user line as characters before answering. It must select once for the whole turn without any test labels, history lookup, role dictionary, output rewrite or separate model. The selected address steers the native links. No state is kept outside the circuit. Eightfold link capacity as in R3M. Only reset the active context at the usual learned rate. This risks carrying stale facts across session boundaries, which must be tested separately.

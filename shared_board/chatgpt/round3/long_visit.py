@@ -31,11 +31,11 @@ def picture(s, w):
     return f"a {name} {shape} going {WAYS[w]}", code
 
 
-def session(r, i):
+def session(r, i, people=PEOPLE):
     """A shuffled held picture, similar keys, unobserved fact and state changes."""
     rows, last = [], {}
     roles = r.sample("dog cat sister brother friend teacher".split(), 6)
-    names = r.sample(PEOPLE, 7)
+    names = r.sample(people, 7)
     s, w = divmod(i % 16, 4)
     pic, path = picture(s, w)
     light = r.choice(["on", "off"])
@@ -145,11 +145,11 @@ def session(r, i):
     return rows
 
 
-def make_panel(seed=381921, size=64):
+def make_panel(seed=381921, size=64, people=PEOPLE):
     rng = random.Random(seed)
     index = list(range(size))
     rng.shuffle(index)
-    return [session(rng, i) for i in index]
+    return [session(rng, i, people) for i in index]
 
 
 def prompt(q):

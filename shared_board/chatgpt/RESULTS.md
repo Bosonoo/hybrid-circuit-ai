@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3R](round3/README.md#r3r--learning-where-to-write) • learned context and local reset lifted names from 23.18 / 16.28 / 17.71% to 94.40 / 93.36 / 93.36% on 48-turn stress cases. Matched GRU routing got 100 / 100 / 98.44%. Both passed here, with grouping labels and eightfold link state.
+
 - [R3M](round3/README.md#r3m--privileged-role-control) • perfect role labels plus eight times the native link state changed names from 21.75 / 17.32 / 18.23% to 38.15 / 99.74 / 100%. Circular shifts at constant width got 6.12 / 6.38 / 14.84%. Labels and larger banks alone were unreliable.
 
 - [R3P](round3/README.md#r3p--two-roles) • v1.1 kept one name and followed exchanged links in 128 / 128 / 128 cases out of 128. Add a second name and it gave the first correctly just 54 / 0 / 24 times. Different roles read similar addresses.

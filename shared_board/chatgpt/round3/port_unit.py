@@ -16,8 +16,7 @@ def check():
     z=Port.__new__(Port)
     z.dev="cpu"
     z.plate=trained("CW1")
-    z.contacts=name_code(list(vocab()))
-    z.letters=letters(z.contacts)
+    z.letters=letters(name_code(list(vocab())))
     labels=["helixp","wug","dax","nonword","foog","dint"]
     bank=torch.zeros(5,6,1024)
     bank[:,:,:756]=letters(name_code(labels))

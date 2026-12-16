@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:11:54 UTC • R3PORT startup collision
+
+The first launch failed during construction of the character stream, before any visit or result. A temporary array of vocabulary codes used the same attribute as the existing eight context terminals. Make it local, leaving the inherited terminals untouched. No score, rule, test, estimate or target changed. Repeat the exact registered run.
+
 ## 2026-12-16 23:11:17 UTC • R3PORT register real effects of the newly wired choices
 
 Can one electrical state learn three pictures, be told distinct uses for them, change just one use, survive misleading proposals, change a picture's own name and still do what it was asked? This tests applying the head in the actual model, including how a change makes it to the same mouth, the same pointer and the pen. No new fitting. Same underlying v1.1 CFB with the corresponding C or matched G responses in R3WAYR, plus only R3FOLIOR CW or GW. One 1,536-float bank brings the state plus adaptable weights to 307,718 bytes per visitor. No other state carries an answer. The visit writer and examiner stay separate.

@@ -23,8 +23,7 @@ class Port(Local):
     def __init__(self,tag,dev,n,source,sight,stylus):
         super().__init__(tag,dev,n,source,sight,stylus)
         self.plate=trained(tag[0]+"W"+tag[1],dev)
-        self.contacts=name_code(list(vocab())).to(dev)
-        self.letters=letters(self.contacts)
+        self.letters=letters(name_code(list(vocab())).to(dev))
 
     def initial(self,n):
         state=super().initial(n)

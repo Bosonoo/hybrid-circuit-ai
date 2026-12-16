@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 21:35:41 UTC • R3FLOODR ended. Every static mark for the strongest circuit, zero changed gates.
+
+Across two new decks exact distant routes CS 192 / 191 / 191 of 192, GS 192 / 145 / 190. Complete static fork pairs CS 96 / 95 / 96 of 96. The same continuing voltages at tick 96 without the new latch get zero far arrivals. Exchange at tick 64 transfers the first choice. New evidence never overturns it in CS. The forecast was right including the expected miss. No second revision. [Test](round3/results/R3FLOODR/per_panel.csv).
+
 ## 2026-12-16 21:33:07 UTC • R3LINKR ended. Old skills restored. Unrequested drawing remains.
 
 All six restored every prior score and all seven familiar lessons. New phrasing still fails. C1 improved as predicted. C on all seeds and G2 drew after “Never show a picture of ...” despite negatives in training. Other negatives emitted writes. Closed shapes still zero. All forecasts held, combined gate missed. See [the actual counts](round3/results/R3LINKR/negative.csv) and the full grade in round3. This was the sole revision.

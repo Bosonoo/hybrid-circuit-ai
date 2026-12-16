@@ -6,6 +6,66 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FLOODR • A short-lived current can leave a useful direction
+
+The voltage wave worked remarkably well for a fixed picture. The same mechanism could not abandon a wrong turn once the picture changed. This is one revision of R3FLOOD with all 12 sets of trained weights frozen. It uses one extra six-way state per location and an explicit common clock. Starting at tick 16 the first direction or stop to beat wait sticks. Nothing else in the field changes. No path is supplied to the network. At test the scorer simply follows the arrows until they stop, crash or repeat. Breadth first search gives the correct next actions in practice, with supervision at every location at most 13 steps from the goal or with no path. It is also the independent test judge.
+
+CS uses the strongest incoming neighbour per channel. CA uses the mean. GS and GA have the analogous GRU cells. Each row is percent for seeds 1 / 2 / 3 on one of two disjoint sets, 96 boards per row. Exact means a shortest route with an explicit stop at the goal. Gain is in percentage points over the raw response at the same time on the very same trial.
+
+| Model | Scene | Set | Time | first | arrived | exact | gain_arrived |
+|---|---|---|---|---|---|---|---|
+| CS | near | 822739 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | near | 436691 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 98.96 / 96.88 |
+| CS | deep | 822739 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | deep | 436691 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | far | 822739 | t96 | 100 / 100 / 100 | 100 / 98.96 / 100 | 100 / 98.96 / 100 | 100 / 98.96 / 100 |
+| CS | far | 436691 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 98.96 | 100 / 100 / 100 |
+| GS | near | 822739 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GS | near | 436691 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GS | deep | 822739 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GS | deep | 436691 | t96 | 100 / 97.92 / 100 | 100 / 98.96 / 100 | 100 / 97.92 / 100 | 100 / 98.96 / 100 |
+| GS | far | 822739 | t96 | 100 / 93.75 / 100 | 100 / 79.17 / 100 | 100 / 78.13 / 100 | 100 / 79.17 / 100 |
+| GS | far | 436691 | t96 | 100 / 90.63 / 100 | 100 / 73.96 / 98.96 | 100 / 72.92 / 97.92 | 100 / 73.96 / 98.96 |
+| CA | near | 822739 | t96 | 91.67 / 97.92 / 97.92 | 46.88 / 95.83 / 89.58 | 42.71 / 92.71 / 88.54 | 46.88 / 95.83 / 89.58 |
+| CA | near | 436691 | t96 | 93.75 / 98.96 / 96.88 | 54.17 / 97.92 / 92.71 | 50 / 94.79 / 90.63 | 54.17 / 97.92 / 90.63 |
+| CA | deep | 822739 | t96 | 87.5 / 100 / 84.38 | 22.92 / 92.71 / 54.17 | 21.88 / 87.5 / 44.79 | 22.92 / 92.71 / 54.17 |
+| CA | deep | 436691 | t96 | 84.38 / 97.92 / 84.38 | 19.79 / 93.75 / 64.58 | 16.67 / 83.33 / 53.13 | 19.79 / 93.75 / 64.58 |
+| CA | far | 822739 | t96 | 86.46 / 90.63 / 38.54 | 0 / 65.63 / 5.21 | 0 / 48.96 / 3.13 | 0 / 65.63 / 5.21 |
+| CA | far | 436691 | t96 | 77.08 / 90.63 / 33.33 | 3.13 / 73.96 / 5.21 | 3.13 / 56.25 / 2.08 | 3.13 / 73.96 / 5.21 |
+| GA | near | 822739 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GA | near | 436691 | t96 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GA | deep | 822739 | t96 | 98.96 / 100 / 100 | 93.75 / 97.92 / 100 | 92.71 / 97.92 / 100 | 93.75 / 97.92 / 100 |
+| GA | deep | 436691 | t96 | 98.96 / 100 / 100 | 97.92 / 98.96 / 100 | 95.83 / 97.92 / 98.96 | 97.92 / 98.96 / 100 |
+| GA | far | 822739 | t96 | 93.75 / 90.63 / 100 | 26.04 / 51.04 / 100 | 26.04 / 44.79 / 98.96 | 26.04 / 51.04 / 100 |
+| GA | far | 436691 | t96 | 85.42 / 88.54 / 100 | 39.58 / 68.75 / 100 | 36.46 / 53.13 / 98.96 | 39.58 / 68.75 / 100 |
+
+The 34–53 move boards are nearly three times as wide as in practice. CS took a shortest path on 192 / 191 / 191 of 192 boards, GS 192 / 145 / 190. All CS arrived on 192 of 192 deep boards at 17–25 moves per seed. Cutting neighbour current reduced this to zero. The unlatched CS policies read from exactly the same moving voltages at 96 ticks had zero arrivals on either long condition. Even the matched GRU can use the timing fix. The evidence supports strongest-current competition in this circuit with this training. It gives no universal ranking of recurrence families.
+
+Here the first move must be right on **both** members of a pair, and both entire paths must be shortest in pair_exact. 48 pairs per set. Two pixels choose the open gate. The unchanging fork is graded at 96. For change96 we let the two histories swap their whole states after 64 ticks, then keep each photo in place and run for 96 more ticks, equivalent to changing the distant gates while thinking. Neither timing nor a reset is supplied at the change.
+
+| Model | Scene | Set | Time | pair_first | pair_exact |
+|---|---|---|---|---|---|
+| CS | fork | 822739 | t96 | 100 / 97.92 / 100 | 100 / 97.92 / 100 |
+| CS | fork | 436691 | t96 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CS | fork | 822739 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CS | fork | 436691 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GS | fork | 822739 | t96 | 100 / 58.33 / 93.75 | 100 / 50 / 93.75 |
+| GS | fork | 436691 | t96 | 100 / 56.25 / 95.83 | 100 / 37.5 / 95.83 |
+| GS | fork | 822739 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GS | fork | 436691 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CA | fork | 822739 | t96 | 2.08 / 0 / 0 | 0 / 0 / 0 |
+| CA | fork | 436691 | t96 | 6.25 / 0 / 0 | 0 / 0 / 0 |
+| CA | fork | 822739 | change96 | 0 / 0 / 25 | 0 / 0 / 4.17 |
+| CA | fork | 436691 | change96 | 0 / 2.08 / 25 | 0 / 0 / 0 |
+| GA | fork | 822739 | t96 | 100 / 95.83 / 100 | 100 / 95.83 / 100 |
+| GA | fork | 436691 | t96 | 100 / 85.42 / 100 | 100 / 85.42 / 100 |
+| GA | fork | 822739 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GA | fork | 436691 | change96 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+On immediate transfer at tick 64 CS gave the donor's first move for both members on 96 / 93 / 96 of 96 pairs. Without the switch it eventually solved 96 / 95 / 96 complete pairs, against GS 96 / 42 / 91, CA 0 / 0 / 0, GA 96 / 87 / 96. CS cleared every mark except the changed fork, which stayed at zero in all seeds. The stated forecasts all held. Static success fails to carry over to replanning. No further R3FLOOD revision.
+
+[Single change](flood_catch.py) · [Scorer](catch_report.py) · [All policies and records](results/R3FLOODR/) · [All grades including wait, cuts, delays, collisions and swaps](results/R3FLOODR/per_panel.csv) · [Matched differences](results/R3FLOODR/differences.csv) · [Intervals](results/R3FLOODR/intervals.csv).
+
 ## R3LINKR • The old speaker stays steady but a denial can trigger the hand
 
 This is the single revision of the two personal roles with open paths. A global utterance signal, occupancy, pointer and current requirements, and broader training restore all eight earlier speech or drawing scores exactly on all six fits. This is a bundled change with extra action and subject labels. The seven familiar CPU window scenarios pass every test in every fit. An explicit refusal still causes real trouble.

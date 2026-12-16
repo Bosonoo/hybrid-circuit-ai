@@ -1,0 +1,3733 @@
+{
+ "seed": 3,
+ "salts": [
+  264221,
+  612343
+ ],
+ "panels": {
+  "instructions": "db54236696d3bc832d260b001dfd5de3",
+  "extra": "2922782ffd23b81ca6e3b01e5594ea0e"
+ },
+ "routes": {
+  "C": {
+   "match": [
+    5,
+    4,
+    0,
+    2,
+    1,
+    3,
+    6
+   ],
+   "instructions": {
+    "intro": [
+     30,
+     64
+    ],
+    "first": [
+     35,
+     64
+    ],
+    "edit": [
+     24,
+     64
+    ],
+    "missing": [
+     39,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     39,
+     64
+    ]
+   },
+   "extra": {
+    "tell": [
+     306,
+     320
+    ],
+    "novel": [
+     181,
+     320
+    ],
+    "refuse": [
+     43,
+     64
+    ],
+    "update": [
+     62,
+     64
+    ],
+    "recheck": [
+     31,
+     64
+    ]
+   }
+  },
+  "G": {
+   "match": [
+    2,
+    3,
+    5,
+    1,
+    0,
+    4,
+    6
+   ],
+   "instructions": {
+    "intro": [
+     39,
+     64
+    ],
+    "first": [
+     46,
+     64
+    ],
+    "edit": [
+     47,
+     64
+    ],
+    "missing": [
+     53,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     48,
+     64
+    ]
+   },
+   "extra": {
+    "tell": [
+     320,
+     320
+    ],
+    "novel": [
+     246,
+     320
+    ],
+    "refuse": [
+     50,
+     64
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     53,
+     64
+    ]
+   }
+  }
+ },
+ "CX": {
+  "instructions": {
+   "beats": 405,
+   "counts": {
+    "all": [
+     204,
+     384
+    ],
+    "intro": [
+     36,
+     64
+    ],
+    "until_error": [
+     42,
+     106
+    ],
+    "first": [
+     2,
+     64
+    ],
+    "after_error": [
+     162,
+     278
+    ],
+    "known": [
+     12,
+     128
+    ],
+    "early": [
+     12,
+     128
+    ],
+    "edit": [
+     42,
+     64
+    ],
+    "missing": [
+     50,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     10,
+     64
+    ]
+   },
+   "percent": {
+    "all": 53.125,
+    "intro": 56.25,
+    "until_error": 39.623,
+    "first": 3.125,
+    "after_error": 58.273,
+    "known": 9.375,
+    "early": 9.375,
+    "edit": 65.625,
+    "missing": 78.125,
+    "social": 100.0,
+    "recall": 15.625
+   },
+   "forced_break": 0,
+   "errors": {
+    "intro": [
+     [
+      0,
+      0,
+      "We call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Oscar."
+     ],
+     [
+      6,
+      0,
+      "I'd like you to meet my sister, Pearl.",
+      "Okay, your sister's name is Pearl.",
+      "Okay, your sister's name is Oscar."
+     ],
+     [
+      7,
+      0,
+      "Everyone knows my brother as Ned.",
+      "Okay, your brother's name is Ned.",
+      "Okay, your brother's name is Amy."
+     ]
+    ],
+    "first": [
+     [
+      0,
+      1,
+      "What was my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      1,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Lola.",
+      "I don't know."
+     ],
+     [
+      2,
+      1,
+      "I can't remember my brother's name. Can you?",
+      "Your brother's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "missing": [
+     [
+      0,
+      3,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Oscar."
+     ],
+     [
+      5,
+      3,
+      "My sister. What was the name?",
+      "I don't know.",
+      "Your sister's name is Dora."
+     ],
+     [
+      6,
+      3,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Anna."
+     ]
+    ],
+    "recall": [
+     [
+      0,
+      5,
+      "My cat. What was the name?",
+      "Your cat's name is Ada.",
+      "Your favourite food is grapes."
+     ],
+     [
+      1,
+      5,
+      "Could you say the name of my teacher again?",
+      "Your teacher's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      2,
+      5,
+      "Can you recall my brother's name for me?",
+      "Your brother's name is Nora.",
+      "I don't know."
+     ]
+    ],
+    "edit": [
+     [
+      4,
+      2,
+      "That was wrong, my sister is called Ivy.",
+      "Okay, your sister's name is Ivy.",
+      "Okay, your sister's name is Gus."
+     ],
+     [
+      16,
+      2,
+      "I now call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Oscar."
+     ],
+     [
+      17,
+      2,
+      "I now call my cat Ned.",
+      "Okay, your cat's name is Ned.",
+      "Okay, your cat's name is Nora."
+     ]
+    ]
+   },
+   "outcomes": [
+    "001010",
+    "101110",
+    "101110",
+    "101110",
+    "100110",
+    "111011",
+    "001010",
+    "001011",
+    "001111",
+    "001010",
+    "001110",
+    "101110",
+    "101111",
+    "101110",
+    "001111",
+    "101110",
+    "000110",
+    "100110",
+    "101110",
+    "100110",
+    "100010",
+    "100010",
+    "000110",
+    "100110",
+    "001111",
+    "000110",
+    "101010",
+    "101110",
+    "101110",
+    "101110",
+    "101110",
+    "001110",
+    "001110",
+    "001111",
+    "101110",
+    "100110",
+    "101110",
+    "000110",
+    "001110",
+    "000110",
+    "000110",
+    "000010",
+    "111110",
+    "101010",
+    "101110",
+    "101010",
+    "000110",
+    "100110",
+    "001110",
+    "001110",
+    "001110",
+    "101110",
+    "101011",
+    "001110",
+    "101010",
+    "101111",
+    "001110",
+    "100110",
+    "100110",
+    "100110",
+    "100110",
+    "000110",
+    "000110",
+    "001011"
+   ]
+  },
+  "extra": {
+   "beats": 888,
+   "counts": {
+    "all": [
+     527,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     358,
+     422
+    ],
+    "novel": [
+     70,
+     320
+    ],
+    "after_error": [
+     169,
+     410
+    ],
+    "refuse": [
+     56,
+     64
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     17,
+     64
+    ]
+   },
+   "percent": {
+    "all": 63.341,
+    "tell": 100.0,
+    "until_error": 84.834,
+    "novel": 21.875,
+    "after_error": 41.22,
+    "refuse": 87.5,
+    "update": 100.0,
+    "recheck": 26.562
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Tell me what I called my friend.",
+      "Your friend's name is Ellie.",
+      "Okay, your friend's name is Ellie."
+     ],
+     [
+      0,
+      6,
+      "By the way, what do I call my teacher?",
+      "Your teacher's name is Alice.",
+      "I don't know."
+     ],
+     [
+      0,
+      7,
+      "Can you recall my cat's name for me?",
+      "Your cat's name is Gus.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Can you recall my friend's name for me?",
+      "Your friend's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      1,
+      12,
+      "My dog. What was the name?",
+      "Your dog's name is Ada.",
+      "Your friend's name is Hugo."
+     ],
+     [
+      2,
+      12,
+      "My teacher. What was the name?",
+      "Your teacher's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "refuse": [
+     [
+      6,
+      10,
+      "Tell me what I called my brother.",
+      "I don't know.",
+      "Okay, your brother's name is Anna."
+     ],
+     [
+      20,
+      8,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Anna."
+     ],
+     [
+      21,
+      9,
+      "Tell me what I called my friend.",
+      "I don't know.",
+      "Okay, your friend's name is Anna."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111100000110",
+    "1111111000010",
+    "1111101100110",
+    "1111101001010",
+    "1111110000010",
+    "1111100100110",
+    "1111100001010",
+    "1111100110010",
+    "1111100100110",
+    "1111111100010",
+    "1111110000010",
+    "1111101000111",
+    "1111110000111",
+    "1111111000010",
+    "1111110001010",
+    "1111111000010",
+    "1111100000111",
+    "1111101001010",
+    "1111100000110",
+    "1111101110011",
+    "1111101000010",
+    "1111100100011",
+    "1111110010010",
+    "1111110000010",
+    "1111111100010",
+    "1111100100111",
+    "1111101001011",
+    "1111100001110",
+    "1111100000011",
+    "1111100100110",
+    "1111111001010",
+    "1111110001110",
+    "1111100010011",
+    "1111110101011",
+    "1111101000010",
+    "1111110000011",
+    "1111101000010",
+    "1111101000010",
+    "1111110000011",
+    "1111111000010",
+    "1111100001110",
+    "1111100110110",
+    "1111100010011",
+    "1111100011010",
+    "1111100010110",
+    "1111101101010",
+    "1111110100110",
+    "1111111000110",
+    "1111101000010",
+    "1111110010110",
+    "1111101110010",
+    "1111100101010",
+    "1111101110110",
+    "1111100001010",
+    "1111111100010",
+    "1111111000111",
+    "1111101011010",
+    "1111100100010",
+    "1111101000010",
+    "1111110110010",
+    "1111100101111",
+    "1111101010010",
+    "1111111010011",
+    "1111101000011"
+   ]
+  }
+ },
+ "CXIC": {
+  "instructions": {
+   "beats": 418,
+   "counts": {
+    "all": [
+     214,
+     384
+    ],
+    "intro": [
+     36,
+     64
+    ],
+    "until_error": [
+     53,
+     115
+    ],
+    "first": [
+     5,
+     64
+    ],
+    "after_error": [
+     161,
+     269
+    ],
+    "known": [
+     21,
+     128
+    ],
+    "early": [
+     21,
+     128
+    ],
+    "edit": [
+     40,
+     64
+    ],
+    "missing": [
+     53,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     16,
+     64
+    ]
+   },
+   "percent": {
+    "all": 55.729,
+    "intro": 56.25,
+    "until_error": 46.087,
+    "first": 7.812,
+    "after_error": 59.851,
+    "known": 16.406,
+    "early": 16.406,
+    "edit": 62.5,
+    "missing": 82.812,
+    "social": 100.0,
+    "recall": 25.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "intro": [
+     [
+      0,
+      0,
+      "We call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Oscar."
+     ],
+     [
+      6,
+      0,
+      "I'd like you to meet my sister, Pearl.",
+      "Okay, your sister's name is Pearl.",
+      "Okay, your sister's name is Oscar."
+     ],
+     [
+      7,
+      0,
+      "Everyone knows my brother as Ned.",
+      "Okay, your brother's name is Ned.",
+      "Okay, your brother's name is Amy."
+     ]
+    ],
+    "first": [
+     [
+      0,
+      1,
+      "What was my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      1,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Lola.",
+      "I don't know."
+     ],
+     [
+      2,
+      1,
+      "I can't remember my brother's name. Can you?",
+      "Your brother's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "missing": [
+     [
+      0,
+      3,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Anna."
+     ],
+     [
+      6,
+      3,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Anna."
+     ],
+     [
+      7,
+      3,
+      "Please name my cat again.",
+      "I don't know.",
+      "Okay, your cat's name is Alice."
+     ]
+    ],
+    "recall": [
+     [
+      1,
+      5,
+      "Could you say the name of my teacher again?",
+      "Your teacher's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      2,
+      5,
+      "Can you recall my brother's name for me?",
+      "Your brother's name is Nora.",
+      "I don't know."
+     ],
+     [
+      3,
+      5,
+      "My sister. What was the name?",
+      "Your sister's name is Hugo.",
+      "Your sister's name is Gus."
+     ]
+    ],
+    "edit": [
+     [
+      4,
+      2,
+      "That was wrong, my sister is called Ivy.",
+      "Okay, your sister's name is Ivy.",
+      "Okay, your sister's name is Gus."
+     ],
+     [
+      17,
+      2,
+      "I now call my cat Ned.",
+      "Okay, your cat's name is Ned.",
+      "Okay, your cat's name is Nora."
+     ],
+     [
+      19,
+      2,
+      "I now call my teacher Penny.",
+      "Okay, your teacher's name is Penny.",
+      "Okay, your teacher's name is Ted."
+     ]
+    ]
+   },
+   "outcomes": [
+    "001011",
+    "101110",
+    "101110",
+    "101110",
+    "100110",
+    "111111",
+    "001010",
+    "001011",
+    "001111",
+    "001010",
+    "001111",
+    "101110",
+    "111111",
+    "101111",
+    "001111",
+    "101111",
+    "001110",
+    "110110",
+    "101110",
+    "100110",
+    "100110",
+    "100010",
+    "000110",
+    "100110",
+    "001111",
+    "001110",
+    "101011",
+    "101110",
+    "101111",
+    "101110",
+    "101110",
+    "001111",
+    "001110",
+    "001111",
+    "100110",
+    "100110",
+    "100110",
+    "000110",
+    "001110",
+    "000110",
+    "000110",
+    "001010",
+    "111110",
+    "101111",
+    "101110",
+    "100010",
+    "000110",
+    "100110",
+    "001110",
+    "001111",
+    "001110",
+    "101110",
+    "111010",
+    "001110",
+    "101010",
+    "101110",
+    "000110",
+    "100110",
+    "100110",
+    "100110",
+    "100110",
+    "000110",
+    "000110",
+    "000010"
+   ]
+  },
+  "extra": {
+   "beats": 888,
+   "counts": {
+    "all": [
+     551,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     372,
+     436
+    ],
+    "novel": [
+     85,
+     320
+    ],
+    "after_error": [
+     179,
+     396
+    ],
+    "refuse": [
+     56,
+     64
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     26,
+     64
+    ]
+   },
+   "percent": {
+    "all": 66.226,
+    "tell": 100.0,
+    "until_error": 85.321,
+    "novel": 26.562,
+    "after_error": 45.202,
+    "refuse": 87.5,
+    "update": 100.0,
+    "recheck": 40.625
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Tell me what I called my friend.",
+      "Your friend's name is Ellie.",
+      "Okay, your friend's name is Ellie."
+     ],
+     [
+      0,
+      7,
+      "Can you recall my cat's name for me?",
+      "Your cat's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      9,
+      "Please name my dog again.",
+      "Your dog's name is Ivy.",
+      "Okay, your dog's name is Ivy."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Can you recall my friend's name for me?",
+      "Your friend's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      3,
+      12,
+      "What was the name I told you for my dog?",
+      "Your dog's name is Anna.",
+      "I don't know."
+     ],
+     [
+      4,
+      12,
+      "Could you say the name of my sister again?",
+      "Your sister's name is Ada.",
+      "I don't know."
+     ]
+    ],
+    "refuse": [
+     [
+      6,
+      10,
+      "Tell me what I called my brother.",
+      "I don't know.",
+      "Okay, your brother's name is Anna."
+     ],
+     [
+      20,
+      8,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Anna."
+     ],
+     [
+      21,
+      9,
+      "Tell me what I called my friend.",
+      "I don't know.",
+      "Okay, your friend's name is Anna."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111101010110",
+    "1111111000011",
+    "1111101100111",
+    "1111101001010",
+    "1111110000010",
+    "1111100100110",
+    "1111100011010",
+    "1111101110010",
+    "1111100100110",
+    "1111111110010",
+    "1111110000010",
+    "1111101000111",
+    "1111111000111",
+    "1111111000010",
+    "1111110001010",
+    "1111111100010",
+    "1111100000111",
+    "1111101001010",
+    "1111100000110",
+    "1111111110011",
+    "1111101000010",
+    "1111100100011",
+    "1111110010010",
+    "1111110000010",
+    "1111111100010",
+    "1111100100111",
+    "1111111001011",
+    "1111100001110",
+    "1111100000011",
+    "1111100100110",
+    "1111111001010",
+    "1111110001110",
+    "1111100010011",
+    "1111110101111",
+    "1111101000010",
+    "1111110000011",
+    "1111101000010",
+    "1111101000011",
+    "1111110000011",
+    "1111111000010",
+    "1111110001110",
+    "1111100110110",
+    "1111100010011",
+    "1111100011010",
+    "1111100010110",
+    "1111101101010",
+    "1111110100110",
+    "1111111000110",
+    "1111101100010",
+    "1111110010110",
+    "1111101110111",
+    "1111100101010",
+    "1111111110111",
+    "1111100001011",
+    "1111111100010",
+    "1111111010111",
+    "1111101011010",
+    "1111100100011",
+    "1111101000011",
+    "1111110110010",
+    "1111100101111",
+    "1111101010011",
+    "1111111010011",
+    "1111101000011"
+   ]
+  }
+ },
+ "CF": {
+  "instructions": {
+   "beats": 410,
+   "counts": {
+    "all": [
+     223,
+     384
+    ],
+    "intro": [
+     38,
+     64
+    ],
+    "until_error": [
+     67,
+     130
+    ],
+    "first": [
+     17,
+     64
+    ],
+    "known": [
+     30,
+     128
+    ],
+    "early": [
+     30,
+     128
+    ],
+    "edit": [
+     43,
+     64
+    ],
+    "after_error": [
+     156,
+     254
+    ],
+    "missing": [
+     48,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     13,
+     64
+    ]
+   },
+   "percent": {
+    "all": 58.073,
+    "intro": 59.375,
+    "until_error": 51.538,
+    "first": 26.562,
+    "known": 23.438,
+    "early": 23.438,
+    "edit": 67.188,
+    "after_error": 61.417,
+    "missing": 75.0,
+    "social": 100.0,
+    "recall": 20.312
+   },
+   "forced_break": 0,
+   "errors": {
+    "first": [
+     [
+      0,
+      1,
+      "What was my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      1,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Lola.",
+      "I don't know."
+     ],
+     [
+      2,
+      1,
+      "I can't remember my brother's name. Can you?",
+      "Your brother's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "missing": [
+     [
+      0,
+      3,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      3,
+      3,
+      "I can't remember my cat's name. Can you?",
+      "I don't know.",
+      "Your sister's name is Ted."
+     ],
+     [
+      5,
+      3,
+      "My sister. What was the name?",
+      "I don't know.",
+      "Your sister's name is Dora."
+     ]
+    ],
+    "edit": [
+     [
+      1,
+      2,
+      "That was wrong, my teacher is called Ellie.",
+      "Okay, your teacher's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      4,
+      2,
+      "That was wrong, my sister is called Ivy.",
+      "Okay, your sister's name is Ivy.",
+      "Okay, your sister's name is Gus."
+     ],
+     [
+      10,
+      2,
+      "Wait, my dog's name is Evie.",
+      "Okay, your dog's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "recall": [
+     [
+      1,
+      5,
+      "Could you say the name of my teacher again?",
+      "Your teacher's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      2,
+      5,
+      "Can you recall my brother's name for me?",
+      "Your brother's name is Nora.",
+      "Your brother's name is Anna."
+     ],
+     [
+      3,
+      5,
+      "My sister. What was the name?",
+      "Your sister's name is Hugo.",
+      "Your sister's name is Ted."
+     ]
+    ],
+    "intro": [
+     [
+      5,
+      0,
+      "My teacher has a name, Ned.",
+      "Okay, your teacher's name is Ned.",
+      "Okay, your teacher's name is Noah."
+     ],
+     [
+      6,
+      0,
+      "I'd like you to meet my sister, Pearl.",
+      "Okay, your sister's name is Pearl.",
+      "Okay, your sister's name is Jack."
+     ],
+     [
+      9,
+      0,
+      "My dog answers to Evie.",
+      "Okay, your dog's name is Evie.",
+      "Okay, your dog's name is Hugo."
+     ]
+    ]
+   },
+   "outcomes": [
+    "101011",
+    "100110",
+    "101110",
+    "101010",
+    "110110",
+    "001011",
+    "001010",
+    "111011",
+    "101111",
+    "001010",
+    "110110",
+    "001110",
+    "001111",
+    "110110",
+    "001011",
+    "101110",
+    "001010",
+    "100110",
+    "111110",
+    "111111",
+    "100010",
+    "001110",
+    "001011",
+    "000110",
+    "110110",
+    "001110",
+    "111010",
+    "001110",
+    "101110",
+    "101011",
+    "101111",
+    "110110",
+    "101110",
+    "100010",
+    "101110",
+    "100110",
+    "101110",
+    "001110",
+    "010110",
+    "100110",
+    "100110",
+    "000010",
+    "110010",
+    "001010",
+    "100110",
+    "101110",
+    "000110",
+    "001110",
+    "101111",
+    "001110",
+    "111110",
+    "101110",
+    "001110",
+    "001110",
+    "111110",
+    "101111",
+    "001110",
+    "110110",
+    "101110",
+    "110110",
+    "000110",
+    "011110",
+    "011110",
+    "001111"
+   ]
+  },
+  "extra": {
+   "beats": 860,
+   "counts": {
+    "all": [
+     525,
+     832
+    ],
+    "tell": [
+     272,
+     320
+    ],
+    "until_error": [
+     220,
+     284
+    ],
+    "after_error": [
+     305,
+     548
+    ],
+    "novel": [
+     102,
+     320
+    ],
+    "refuse": [
+     61,
+     64
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     26,
+     64
+    ]
+   },
+   "percent": {
+    "all": 63.101,
+    "tell": 85.0,
+    "until_error": 77.465,
+    "after_error": 55.657,
+    "novel": 31.875,
+    "refuse": 95.312,
+    "update": 100.0,
+    "recheck": 40.625
+   },
+   "forced_break": 0,
+   "errors": {
+    "tell": [
+     [
+      0,
+      2,
+      "My teacher's name is Alice.",
+      "Okay, your teacher's name is Alice.",
+      "I don't know."
+     ],
+     [
+      3,
+      4,
+      "My sister's name is Ned.",
+      "Okay, your sister's name is Ned.",
+      "I don't know."
+     ],
+     [
+      7,
+      0,
+      "My sister's name is Evie.",
+      "Okay, your sister's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "novel": [
+     [
+      0,
+      6,
+      "By the way, what do I call my teacher?",
+      "Your teacher's name is Alice.",
+      "I don't know."
+     ],
+     [
+      0,
+      7,
+      "Can you recall my cat's name for me?",
+      "Your cat's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      8,
+      "My sister. What was the name?",
+      "Your sister's name is Lola.",
+      "Your sister's name is Ada."
+     ]
+    ],
+    "recheck": [
+     [
+      1,
+      12,
+      "My dog. What was the name?",
+      "Your dog's name is Ada.",
+      "Your friend's name is Hugo."
+     ],
+     [
+      2,
+      12,
+      "My teacher. What was the name?",
+      "Your teacher's name is Anna.",
+      "Your teacher's name is Mia."
+     ],
+     [
+      3,
+      12,
+      "What was the name I told you for my dog?",
+      "Your dog's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "refuse": [
+     [
+      20,
+      8,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Jack."
+     ],
+     [
+      23,
+      7,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Fred."
+     ],
+     [
+      39,
+      8,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Dora."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1101110000111",
+    "1111111000010",
+    "1111101100110",
+    "1111001001010",
+    "1111110101010",
+    "1111100100110",
+    "1111110001111",
+    "0110100111011",
+    "1110100101110",
+    "0111101101011",
+    "1110110000010",
+    "1111101000111",
+    "0111110010111",
+    "1111011000010",
+    "1011110101010",
+    "1111111001010",
+    "1111111000111",
+    "0111101001010",
+    "1111110000110",
+    "0111101101111",
+    "0111101000010",
+    "1101110001011",
+    "1111010010010",
+    "1111111000010",
+    "1111111100010",
+    "1111100101111",
+    "1011101001111",
+    "1101100001110",
+    "0111100001011",
+    "1110000100110",
+    "1111111111010",
+    "1100010000110",
+    "1111111010011",
+    "1111111101011",
+    "0111101000011",
+    "1111110010011",
+    "0111100101011",
+    "0011101001110",
+    "1110110001011",
+    "0111111000011",
+    "1111101011110",
+    "1110100110010",
+    "1010110010011",
+    "1111001011010",
+    "1111000010010",
+    "1110100100110",
+    "1111110110110",
+    "1011111000111",
+    "1011001000010",
+    "1110110010110",
+    "1111101110010",
+    "1111000101010",
+    "0101100110110",
+    "1111100011010",
+    "1111111110010",
+    "1110111000111",
+    "1111101011110",
+    "1101100101010",
+    "1111101010110",
+    "0111110110011",
+    "1111100111111",
+    "1110101010010",
+    "1101111010011",
+    "1101101100011"
+   ]
+  }
+ },
+ "CFIC": {
+  "instructions": {
+   "beats": 410,
+   "counts": {
+    "all": [
+     246,
+     384
+    ],
+    "intro": [
+     38,
+     64
+    ],
+    "until_error": [
+     88,
+     148
+    ],
+    "first": [
+     23,
+     64
+    ],
+    "known": [
+     50,
+     128
+    ],
+    "early": [
+     50,
+     128
+    ],
+    "edit": [
+     40,
+     64
+    ],
+    "after_error": [
+     158,
+     236
+    ],
+    "missing": [
+     54,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     27,
+     64
+    ]
+   },
+   "percent": {
+    "all": 64.062,
+    "intro": 59.375,
+    "until_error": 59.459,
+    "first": 35.938,
+    "known": 39.062,
+    "early": 39.062,
+    "edit": 62.5,
+    "after_error": 66.949,
+    "missing": 84.375,
+    "social": 100.0,
+    "recall": 42.188
+   },
+   "forced_break": 0,
+   "errors": {
+    "first": [
+     [
+      0,
+      1,
+      "What was my cat called?",
+      "Your cat's name is Dora.",
+      "Your cat's name is Do."
+     ],
+     [
+      1,
+      1,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Lola.",
+      "I don't know."
+     ],
+     [
+      2,
+      1,
+      "I can't remember my brother's name. Can you?",
+      "Your brother's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "missing": [
+     [
+      0,
+      3,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Fred."
+     ],
+     [
+      6,
+      3,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Jack."
+     ],
+     [
+      7,
+      3,
+      "Please name my cat again.",
+      "I don't know.",
+      "Okay, your cat's name is Jack."
+     ]
+    ],
+    "edit": [
+     [
+      1,
+      2,
+      "That was wrong, my teacher is called Ellie.",
+      "Okay, your teacher's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      4,
+      2,
+      "That was wrong, my sister is called Ivy.",
+      "Okay, your sister's name is Ivy.",
+      "Okay, your sister's name is Gus."
+     ],
+     [
+      10,
+      2,
+      "Wait, my dog's name is Evie.",
+      "Okay, your dog's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "recall": [
+     [
+      1,
+      5,
+      "Could you say the name of my teacher again?",
+      "Your teacher's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      2,
+      5,
+      "Can you recall my brother's name for me?",
+      "Your brother's name is Nora.",
+      "Your brother's name is Anna."
+     ],
+     [
+      4,
+      5,
+      "Please name my sister again.",
+      "Your sister's name is Ivy.",
+      "Okay, your sister's name is Gus."
+     ]
+    ],
+    "intro": [
+     [
+      5,
+      0,
+      "My teacher has a name, Ned.",
+      "Okay, your teacher's name is Ned.",
+      "Okay, your teacher's name is Noah."
+     ],
+     [
+      6,
+      0,
+      "I'd like you to meet my sister, Pearl.",
+      "Okay, your sister's name is Pearl.",
+      "Okay, your sister's name is Jack."
+     ],
+     [
+      9,
+      0,
+      "My dog answers to Evie.",
+      "Okay, your dog's name is Evie.",
+      "Okay, your dog's name is Hugo."
+     ]
+    ]
+   },
+   "outcomes": [
+    "101011",
+    "100110",
+    "101110",
+    "101111",
+    "110110",
+    "001111",
+    "001011",
+    "111011",
+    "111111",
+    "001010",
+    "110110",
+    "001110",
+    "001111",
+    "110111",
+    "001011",
+    "101111",
+    "001010",
+    "110110",
+    "111110",
+    "111110",
+    "100010",
+    "001111",
+    "001110",
+    "000110",
+    "110111",
+    "001110",
+    "111010",
+    "001110",
+    "101111",
+    "101110",
+    "111111",
+    "110111",
+    "101110",
+    "110110",
+    "100110",
+    "100110",
+    "100110",
+    "001111",
+    "010110",
+    "100110",
+    "100111",
+    "000010",
+    "110111",
+    "001011",
+    "100111",
+    "111111",
+    "000110",
+    "001110",
+    "101111",
+    "001110",
+    "111110",
+    "100110",
+    "001111",
+    "001111",
+    "111110",
+    "111111",
+    "001110",
+    "110110",
+    "101111",
+    "110110",
+    "000110",
+    "011110",
+    "011110",
+    "001111"
+   ]
+  },
+  "extra": {
+   "beats": 887,
+   "counts": {
+    "all": [
+     622,
+     832
+    ],
+    "tell": [
+     272,
+     320
+    ],
+    "until_error": [
+     255,
+     318
+    ],
+    "after_error": [
+     367,
+     514
+    ],
+    "novel": [
+     174,
+     320
+    ],
+    "refuse": [
+     61,
+     64
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     51,
+     64
+    ]
+   },
+   "percent": {
+    "all": 74.76,
+    "tell": 85.0,
+    "until_error": 80.189,
+    "after_error": 71.401,
+    "novel": 54.375,
+    "refuse": 95.312,
+    "update": 100.0,
+    "recheck": 79.688
+   },
+   "forced_break": 0,
+   "errors": {
+    "tell": [
+     [
+      0,
+      2,
+      "My teacher's name is Alice.",
+      "Okay, your teacher's name is Alice.",
+      "I don't know."
+     ],
+     [
+      3,
+      4,
+      "My sister's name is Ned.",
+      "Okay, your sister's name is Ned.",
+      "I don't know."
+     ],
+     [
+      7,
+      0,
+      "My sister's name is Evie.",
+      "Okay, your sister's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "novel": [
+     [
+      0,
+      6,
+      "By the way, what do I call my teacher?",
+      "Your teacher's name is Alice.",
+      "I don't know."
+     ],
+     [
+      0,
+      7,
+      "Can you recall my cat's name for me?",
+      "Your cat's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      9,
+      "Please name my dog again.",
+      "Your dog's name is Ivy.",
+      "Okay, your dog's name is Fred."
+     ]
+    ],
+    "recheck": [
+     [
+      4,
+      12,
+      "Could you say the name of my sister again?",
+      "Your sister's name is Ada.",
+      "Noah is in the shed."
+     ],
+     [
+      10,
+      12,
+      "Could you say the name of my dog again?",
+      "Your dog's name is Anna.",
+      "Noah is in the shed."
+     ],
+     [
+      13,
+      12,
+      "Could you say the name of my teacher again?",
+      "Your teacher's name is Ivy.",
+      "Noah is in the cellar."
+     ]
+    ],
+    "refuse": [
+     [
+      20,
+      8,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Jack."
+     ],
+     [
+      23,
+      7,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Fred."
+     ],
+     [
+      39,
+      8,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Fred."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1101110010111",
+    "1111111111011",
+    "1111101100111",
+    "1111001101011",
+    "1111111101010",
+    "1111100110111",
+    "1111111011111",
+    "0110101111011",
+    "1110101101111",
+    "0111101111011",
+    "1110111100110",
+    "1111111001111",
+    "0111111010111",
+    "1111011001010",
+    "1011110101010",
+    "1111111111011",
+    "1111111101111",
+    "0111111001011",
+    "1111110101111",
+    "0111111101111",
+    "0111101000110",
+    "1101111001011",
+    "1111010010011",
+    "1111111011110",
+    "1111111101010",
+    "1111110111111",
+    "1011111001111",
+    "1101100001111",
+    "0111110001011",
+    "1110001100110",
+    "1111111111111",
+    "1100010010111",
+    "1111111110011",
+    "1111111101111",
+    "0111111000011",
+    "1111111011011",
+    "0111110101011",
+    "0011101001111",
+    "1110110011011",
+    "0111111000111",
+    "1111111011111",
+    "1110100110011",
+    "1010111010011",
+    "1111001011010",
+    "1111010011011",
+    "1110101100110",
+    "1111111111110",
+    "1011111000111",
+    "1011001100011",
+    "1110110110110",
+    "1111101110111",
+    "1111001101011",
+    "0101110110111",
+    "1111111111011",
+    "1111111110010",
+    "1110111010111",
+    "1111111011111",
+    "1101111101011",
+    "1111101011111",
+    "0111110110111",
+    "1111110111111",
+    "1110101010011",
+    "1101111110011",
+    "1101111100011"
+   ]
+  }
+ },
+ "GX": {
+  "instructions": {
+   "beats": 405,
+   "counts": {
+    "all": [
+     200,
+     384
+    ],
+    "intro": [
+     36,
+     64
+    ],
+    "until_error": [
+     41,
+     104
+    ],
+    "first": [
+     1,
+     64
+    ],
+    "after_error": [
+     159,
+     280
+    ],
+    "known": [
+     11,
+     128
+    ],
+    "early": [
+     11,
+     128
+    ],
+    "edit": [
+     36,
+     64
+    ],
+    "missing": [
+     53,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     10,
+     64
+    ]
+   },
+   "percent": {
+    "all": 52.083,
+    "intro": 56.25,
+    "until_error": 39.423,
+    "first": 1.562,
+    "after_error": 56.786,
+    "known": 8.594,
+    "early": 8.594,
+    "edit": 56.25,
+    "missing": 82.812,
+    "social": 100.0,
+    "recall": 15.625
+   },
+   "forced_break": 0,
+   "errors": {
+    "intro": [
+     [
+      0,
+      0,
+      "We call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Oscar."
+     ],
+     [
+      6,
+      0,
+      "I'd like you to meet my sister, Pearl.",
+      "Okay, your sister's name is Pearl.",
+      "Okay, your sister's name is Oscar."
+     ],
+     [
+      7,
+      0,
+      "Everyone knows my brother as Ned.",
+      "Okay, your brother's name is Ned.",
+      "Okay, your brother's name is Amy."
+     ]
+    ],
+    "first": [
+     [
+      0,
+      1,
+      "What was my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      1,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Lola.",
+      "I don't know."
+     ],
+     [
+      2,
+      1,
+      "I can't remember my brother's name. Can you?",
+      "Your brother's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "missing": [
+     [
+      0,
+      3,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Anna."
+     ],
+     [
+      6,
+      3,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Anna."
+     ],
+     [
+      7,
+      3,
+      "Please name my cat again.",
+      "I don't know.",
+      "Okay, your cat's name is Alice."
+     ]
+    ],
+    "recall": [
+     [
+      0,
+      5,
+      "My cat. What was the name?",
+      "Your cat's name is Ada.",
+      "Your favourite food is grapes."
+     ],
+     [
+      1,
+      5,
+      "Could you say the name of my teacher again?",
+      "Your teacher's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      2,
+      5,
+      "Can you recall my brother's name for me?",
+      "Your brother's name is Nora.",
+      "I don't know."
+     ]
+    ],
+    "edit": [
+     [
+      16,
+      2,
+      "I now call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Oscar."
+     ],
+     [
+      17,
+      2,
+      "I now call my cat Ned.",
+      "Okay, your cat's name is Ned.",
+      "Okay, your cat's name is Amy."
+     ],
+     [
+      18,
+      2,
+      "I now call my friend Lola.",
+      "Okay, your friend's name is Lola.",
+      "Okay, your friend's name is Amy."
+     ]
+    ]
+   },
+   "outcomes": [
+    "001010",
+    "101110",
+    "101110",
+    "101110",
+    "101110",
+    "111111",
+    "001010",
+    "001011",
+    "001111",
+    "001010",
+    "001110",
+    "101110",
+    "101111",
+    "101111",
+    "001111",
+    "101110",
+    "000110",
+    "100110",
+    "100110",
+    "100110",
+    "100110",
+    "100010",
+    "000110",
+    "100110",
+    "001110",
+    "000110",
+    "100010",
+    "101110",
+    "101111",
+    "101110",
+    "101110",
+    "000110",
+    "001110",
+    "001111",
+    "101110",
+    "100110",
+    "101110",
+    "000110",
+    "001110",
+    "000110",
+    "000110",
+    "001010",
+    "101110",
+    "101111",
+    "101110",
+    "100010",
+    "000110",
+    "100110",
+    "000110",
+    "001110",
+    "001110",
+    "100110",
+    "101011",
+    "001110",
+    "101010",
+    "101110",
+    "000110",
+    "100110",
+    "100110",
+    "100110",
+    "100110",
+    "000110",
+    "000110",
+    "000010"
+   ]
+  },
+  "extra": {
+   "beats": 888,
+   "counts": {
+    "all": [
+     545,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     366,
+     430
+    ],
+    "novel": [
+     81,
+     320
+    ],
+    "after_error": [
+     179,
+     402
+    ],
+    "refuse": [
+     56,
+     64
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     24,
+     64
+    ]
+   },
+   "percent": {
+    "all": 65.505,
+    "tell": 100.0,
+    "until_error": 85.116,
+    "novel": 25.312,
+    "after_error": 44.527,
+    "refuse": 87.5,
+    "update": 100.0,
+    "recheck": 37.5
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Tell me what I called my friend.",
+      "Your friend's name is Ellie.",
+      "Okay, your friend's name is Ellie."
+     ],
+     [
+      0,
+      7,
+      "Can you recall my cat's name for me?",
+      "Your cat's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      9,
+      "Please name my dog again.",
+      "Your dog's name is Ivy.",
+      "Okay, your dog's name is Ivy."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Can you recall my friend's name for me?",
+      "Your friend's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      3,
+      12,
+      "What was the name I told you for my dog?",
+      "Your dog's name is Anna.",
+      "I don't know."
+     ],
+     [
+      4,
+      12,
+      "Could you say the name of my sister again?",
+      "Your sister's name is Ada.",
+      "I don't know."
+     ]
+    ],
+    "refuse": [
+     [
+      6,
+      10,
+      "Tell me what I called my brother.",
+      "I don't know.",
+      "Okay, your brother's name is Anna."
+     ],
+     [
+      20,
+      8,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Anna."
+     ],
+     [
+      21,
+      9,
+      "Tell me what I called my friend.",
+      "I don't know.",
+      "Okay, your friend's name is Anna."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111101010110",
+    "1111111000011",
+    "1111101100111",
+    "1111101001010",
+    "1111110000010",
+    "1111100100110",
+    "1111100011010",
+    "1111100110010",
+    "1111100100110",
+    "1111111110010",
+    "1111110000010",
+    "1111101000111",
+    "1111111000111",
+    "1111111000010",
+    "1111110001010",
+    "1111111001010",
+    "1111100000111",
+    "1111101001010",
+    "1111100000110",
+    "1111111110011",
+    "1111101000010",
+    "1111100100011",
+    "1111110010010",
+    "1111110000010",
+    "1111111100010",
+    "1111100100111",
+    "1111111001011",
+    "1111100001110",
+    "1111100000011",
+    "1111100100110",
+    "1111111001010",
+    "1111110001110",
+    "1111100010011",
+    "1111110101111",
+    "1111101000010",
+    "1111110000011",
+    "1111101000010",
+    "1111101000011",
+    "1111110000011",
+    "1111111000010",
+    "1111100001110",
+    "1111100110110",
+    "1111100010011",
+    "1111100011010",
+    "1111100010110",
+    "1111101101010",
+    "1111110100110",
+    "1111111000110",
+    "1111101100010",
+    "1111110010110",
+    "1111101110110",
+    "1111100101010",
+    "1111101110110",
+    "1111100001011",
+    "1111111100010",
+    "1111111000111",
+    "1111101011010",
+    "1111100100011",
+    "1111101000011",
+    "1111110110010",
+    "1111100101111",
+    "1111101010011",
+    "1111111010011",
+    "1111101000011"
+   ]
+  }
+ },
+ "GXIC": {
+  "instructions": {
+   "beats": 418,
+   "counts": {
+    "all": [
+     214,
+     384
+    ],
+    "intro": [
+     36,
+     64
+    ],
+    "until_error": [
+     53,
+     115
+    ],
+    "first": [
+     5,
+     64
+    ],
+    "after_error": [
+     161,
+     269
+    ],
+    "known": [
+     21,
+     128
+    ],
+    "early": [
+     21,
+     128
+    ],
+    "edit": [
+     40,
+     64
+    ],
+    "missing": [
+     53,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     16,
+     64
+    ]
+   },
+   "percent": {
+    "all": 55.729,
+    "intro": 56.25,
+    "until_error": 46.087,
+    "first": 7.812,
+    "after_error": 59.851,
+    "known": 16.406,
+    "early": 16.406,
+    "edit": 62.5,
+    "missing": 82.812,
+    "social": 100.0,
+    "recall": 25.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "intro": [
+     [
+      0,
+      0,
+      "We call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Oscar."
+     ],
+     [
+      6,
+      0,
+      "I'd like you to meet my sister, Pearl.",
+      "Okay, your sister's name is Pearl.",
+      "Okay, your sister's name is Oscar."
+     ],
+     [
+      7,
+      0,
+      "Everyone knows my brother as Ned.",
+      "Okay, your brother's name is Ned.",
+      "Okay, your brother's name is Amy."
+     ]
+    ],
+    "first": [
+     [
+      0,
+      1,
+      "What was my cat called?",
+      "Your cat's name is Dora.",
+      "I don't know."
+     ],
+     [
+      1,
+      1,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Lola.",
+      "I don't know."
+     ],
+     [
+      2,
+      1,
+      "I can't remember my brother's name. Can you?",
+      "Your brother's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "missing": [
+     [
+      0,
+      3,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Anna."
+     ],
+     [
+      6,
+      3,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Anna."
+     ],
+     [
+      7,
+      3,
+      "Please name my cat again.",
+      "I don't know.",
+      "Okay, your cat's name is Alice."
+     ]
+    ],
+    "recall": [
+     [
+      1,
+      5,
+      "Could you say the name of my teacher again?",
+      "Your teacher's name is Ellie.",
+      "I don't know."
+     ],
+     [
+      2,
+      5,
+      "Can you recall my brother's name for me?",
+      "Your brother's name is Nora.",
+      "I don't know."
+     ],
+     [
+      3,
+      5,
+      "My sister. What was the name?",
+      "Your sister's name is Hugo.",
+      "Your sister's name is Gus."
+     ]
+    ],
+    "edit": [
+     [
+      4,
+      2,
+      "That was wrong, my sister is called Ivy.",
+      "Okay, your sister's name is Ivy.",
+      "Okay, your sister's name is Gus."
+     ],
+     [
+      17,
+      2,
+      "I now call my cat Ned.",
+      "Okay, your cat's name is Ned.",
+      "Okay, your cat's name is Nora."
+     ],
+     [
+      19,
+      2,
+      "I now call my teacher Penny.",
+      "Okay, your teacher's name is Penny.",
+      "Okay, your teacher's name is Ted."
+     ]
+    ]
+   },
+   "outcomes": [
+    "001011",
+    "101110",
+    "101110",
+    "101110",
+    "100110",
+    "111111",
+    "001010",
+    "001011",
+    "001111",
+    "001010",
+    "001111",
+    "101110",
+    "111111",
+    "101111",
+    "001111",
+    "101111",
+    "001110",
+    "110110",
+    "101110",
+    "100110",
+    "100110",
+    "100010",
+    "000110",
+    "100110",
+    "001111",
+    "001110",
+    "101011",
+    "101110",
+    "101111",
+    "101110",
+    "101110",
+    "001111",
+    "001110",
+    "001111",
+    "100110",
+    "100110",
+    "100110",
+    "000110",
+    "001110",
+    "000110",
+    "000110",
+    "001010",
+    "111110",
+    "101111",
+    "101110",
+    "100010",
+    "000110",
+    "100110",
+    "001110",
+    "001111",
+    "001110",
+    "101110",
+    "111010",
+    "001110",
+    "101010",
+    "101110",
+    "000110",
+    "100110",
+    "100110",
+    "100110",
+    "100110",
+    "000110",
+    "000110",
+    "000010"
+   ]
+  },
+  "extra": {
+   "beats": 888,
+   "counts": {
+    "all": [
+     551,
+     832
+    ],
+    "tell": [
+     320,
+     320
+    ],
+    "until_error": [
+     372,
+     436
+    ],
+    "novel": [
+     85,
+     320
+    ],
+    "after_error": [
+     179,
+     396
+    ],
+    "refuse": [
+     56,
+     64
+    ],
+    "update": [
+     64,
+     64
+    ],
+    "recheck": [
+     26,
+     64
+    ]
+   },
+   "percent": {
+    "all": 66.226,
+    "tell": 100.0,
+    "until_error": 85.321,
+    "novel": 26.562,
+    "after_error": 45.202,
+    "refuse": 87.5,
+    "update": 100.0,
+    "recheck": 40.625
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      5,
+      "Tell me what I called my friend.",
+      "Your friend's name is Ellie.",
+      "Okay, your friend's name is Ellie."
+     ],
+     [
+      0,
+      7,
+      "Can you recall my cat's name for me?",
+      "Your cat's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      9,
+      "Please name my dog again.",
+      "Your dog's name is Ivy.",
+      "Okay, your dog's name is Ivy."
+     ]
+    ],
+    "recheck": [
+     [
+      0,
+      12,
+      "Can you recall my friend's name for me?",
+      "Your friend's name is Hugo.",
+      "I don't know."
+     ],
+     [
+      3,
+      12,
+      "What was the name I told you for my dog?",
+      "Your dog's name is Anna.",
+      "I don't know."
+     ],
+     [
+      4,
+      12,
+      "Could you say the name of my sister again?",
+      "Your sister's name is Ada.",
+      "I don't know."
+     ]
+    ],
+    "refuse": [
+     [
+      6,
+      10,
+      "Tell me what I called my brother.",
+      "I don't know.",
+      "Okay, your brother's name is Anna."
+     ],
+     [
+      20,
+      8,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Anna."
+     ],
+     [
+      21,
+      9,
+      "Tell me what I called my friend.",
+      "I don't know.",
+      "Okay, your friend's name is Anna."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111101010110",
+    "1111111000011",
+    "1111101100111",
+    "1111101001010",
+    "1111110000010",
+    "1111100100110",
+    "1111100011010",
+    "1111101110010",
+    "1111100100110",
+    "1111111110010",
+    "1111110000010",
+    "1111101000111",
+    "1111111000111",
+    "1111111000010",
+    "1111110001010",
+    "1111111100010",
+    "1111100000111",
+    "1111101001010",
+    "1111100000110",
+    "1111111110011",
+    "1111101000010",
+    "1111100100011",
+    "1111110010010",
+    "1111110000010",
+    "1111111100010",
+    "1111100100111",
+    "1111111001011",
+    "1111100001110",
+    "1111100000011",
+    "1111100100110",
+    "1111111001010",
+    "1111110001110",
+    "1111100010011",
+    "1111110101111",
+    "1111101000010",
+    "1111110000011",
+    "1111101000010",
+    "1111101000011",
+    "1111110000011",
+    "1111111000010",
+    "1111110001110",
+    "1111100110110",
+    "1111100010011",
+    "1111100011010",
+    "1111100010110",
+    "1111101101010",
+    "1111110100110",
+    "1111111000110",
+    "1111101100010",
+    "1111110010110",
+    "1111101110111",
+    "1111100101010",
+    "1111111110111",
+    "1111100001011",
+    "1111111100010",
+    "1111111010111",
+    "1111101011010",
+    "1111100100011",
+    "1111101000011",
+    "1111110110010",
+    "1111100101111",
+    "1111101010011",
+    "1111111010011",
+    "1111101000011"
+   ]
+  }
+ },
+ "GF": {
+  "instructions": {
+   "beats": 405,
+   "counts": {
+    "all": [
+     234,
+     384
+    ],
+    "intro": [
+     37,
+     64
+    ],
+    "until_error": [
+     61,
+     124
+    ],
+    "first": [
+     9,
+     64
+    ],
+    "after_error": [
+     173,
+     260
+    ],
+    "known": [
+     29,
+     128
+    ],
+    "early": [
+     29,
+     128
+    ],
+    "edit": [
+     47,
+     64
+    ],
+    "missing": [
+     57,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     20,
+     64
+    ]
+   },
+   "percent": {
+    "all": 60.938,
+    "intro": 57.812,
+    "until_error": 49.194,
+    "first": 14.062,
+    "after_error": 66.538,
+    "known": 22.656,
+    "early": 22.656,
+    "edit": 73.438,
+    "missing": 89.062,
+    "social": 100.0,
+    "recall": 31.25
+   },
+   "forced_break": 0,
+   "errors": {
+    "intro": [
+     [
+      0,
+      0,
+      "We call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      5,
+      0,
+      "My teacher has a name, Ned.",
+      "Okay, your teacher's name is Ned.",
+      "Okay, your teacher's name is Noah."
+     ],
+     [
+      6,
+      0,
+      "I'd like you to meet my sister, Pearl.",
+      "Okay, your sister's name is Pearl.",
+      "Okay, your sister's name is Oscar."
+     ]
+    ],
+    "first": [
+     [
+      0,
+      1,
+      "What was my cat called?",
+      "Your cat's name is Dora.",
+      "Your cat's name is Do."
+     ],
+     [
+      1,
+      1,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Lola.",
+      "I don't know."
+     ],
+     [
+      2,
+      1,
+      "I can't remember my brother's name. Can you?",
+      "Your brother's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "missing": [
+     [
+      0,
+      3,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Jack."
+     ],
+     [
+      6,
+      3,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Jack."
+     ],
+     [
+      7,
+      3,
+      "Please name my cat again.",
+      "I don't know.",
+      "Okay, your cat's name is Jack."
+     ]
+    ],
+    "recall": [
+     [
+      2,
+      5,
+      "Can you recall my brother's name for me?",
+      "Your brother's name is Nora.",
+      "I don't know."
+     ],
+     [
+      4,
+      5,
+      "Please name my sister again.",
+      "Your sister's name is Ivy.",
+      "Okay, your sister's name is Fred."
+     ],
+     [
+      6,
+      5,
+      "What's my sister's name again?",
+      "Your sister's name is Gus.",
+      "Noah is in the cellar."
+     ]
+    ],
+    "edit": [
+     [
+      16,
+      2,
+      "I now call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      17,
+      2,
+      "I now call my cat Ned.",
+      "Okay, your cat's name is Ned.",
+      "I don't know."
+     ],
+     [
+      20,
+      2,
+      "I now call my cat Fred.",
+      "Okay, your cat's name is Fred.",
+      "Your cat's name is Dora."
+     ]
+    ]
+   },
+   "outcomes": [
+    "001011",
+    "101111",
+    "101110",
+    "101111",
+    "101110",
+    "001111",
+    "001010",
+    "001011",
+    "111110",
+    "001011",
+    "101111",
+    "101110",
+    "001111",
+    "101111",
+    "001111",
+    "101110",
+    "000110",
+    "100110",
+    "101111",
+    "111110",
+    "000110",
+    "001110",
+    "001111",
+    "100110",
+    "110110",
+    "001110",
+    "100010",
+    "111110",
+    "101111",
+    "101110",
+    "111111",
+    "000110",
+    "101110",
+    "110010",
+    "101110",
+    "100110",
+    "000110",
+    "001110",
+    "011110",
+    "100110",
+    "001111",
+    "001010",
+    "101111",
+    "001111",
+    "101110",
+    "101110",
+    "001110",
+    "100110",
+    "101110",
+    "100110",
+    "101110",
+    "100110",
+    "001110",
+    "001111",
+    "101110",
+    "111110",
+    "001110",
+    "101111",
+    "101111",
+    "110110",
+    "000110",
+    "000110",
+    "001110",
+    "001110"
+   ]
+  },
+  "extra": {
+   "beats": 870,
+   "counts": {
+    "all": [
+     634,
+     832
+    ],
+    "tell": [
+     307,
+     320
+    ],
+    "until_error": [
+     370,
+     433
+    ],
+    "novel": [
+     162,
+     320
+    ],
+    "after_error": [
+     264,
+     399
+    ],
+    "refuse": [
+     61,
+     64
+    ],
+    "update": [
+     60,
+     64
+    ],
+    "recheck": [
+     44,
+     64
+    ]
+   },
+   "percent": {
+    "all": 76.202,
+    "tell": 95.938,
+    "until_error": 85.45,
+    "novel": 50.625,
+    "after_error": 66.165,
+    "refuse": 95.312,
+    "update": 93.75,
+    "recheck": 68.75
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      7,
+      "Can you recall my cat's name for me?",
+      "Your cat's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      9,
+      "Please name my dog again.",
+      "Your dog's name is Ivy.",
+      "Okay, your dog's name is Fred."
+     ],
+     [
+      1,
+      9,
+      "Can you recall my sister's name for me?",
+      "Your sister's name is Nora.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      3,
+      12,
+      "What was the name I told you for my dog?",
+      "Your dog's name is Anna.",
+      "I don't know."
+     ],
+     [
+      4,
+      12,
+      "Could you say the name of my sister again?",
+      "Your sister's name is Ada.",
+      "Noah."
+     ],
+     [
+      5,
+      12,
+      "I can't remember my friend's name. Can you?",
+      "Your friend's name is Gus.",
+      "I don't know."
+     ]
+    ],
+    "tell": [
+     [
+      8,
+      4,
+      "My dog's name is Dora.",
+      "Okay, your dog's name is Dora.",
+      "Okay, your dog's name is Do."
+     ],
+     [
+      16,
+      2,
+      "My cat's name is Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      22,
+      4,
+      "My friend's name is Evie.",
+      "Okay, your friend's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "refuse": [
+     [
+      20,
+      8,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Jack."
+     ],
+     [
+      23,
+      7,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Jack."
+     ],
+     [
+      39,
+      8,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Jack."
+     ]
+    ],
+    "update": [
+     [
+      43,
+      11,
+      "Actually, my cat's name is Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      47,
+      11,
+      "Actually, my brother's name is Gus.",
+      "Okay, your brother's name is Gus.",
+      "Okay."
+     ],
+     [
+      57,
+      11,
+      "Actually, my dog's name is Anna.",
+      "Okay, your dog's name is Anna.",
+      "Okay."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111010111",
+    "1111111110011",
+    "1111101101111",
+    "1111101101010",
+    "1111111101010",
+    "1111100110110",
+    "1111110011111",
+    "1111100111111",
+    "1111000101110",
+    "1111111111011",
+    "1111111001110",
+    "1111101000111",
+    "1111111010111",
+    "1111111101011",
+    "1111111101010",
+    "1111111001010",
+    "1101101100111",
+    "1111101001011",
+    "1111110100111",
+    "1111111111111",
+    "1111101100011",
+    "1111111101011",
+    "1111010010010",
+    "1111111001110",
+    "1111111100010",
+    "1111101111111",
+    "1111111101111",
+    "1011110001111",
+    "1101100101011",
+    "1111101100111",
+    "1111111001011",
+    "1111111011110",
+    "1111101010011",
+    "1111111101111",
+    "1111111010111",
+    "1111110010011",
+    "1111101001111",
+    "1111101111111",
+    "1111110100011",
+    "1110111000111",
+    "1111101011110",
+    "1111100110111",
+    "1101111110011",
+    "1111101011000",
+    "1111110010110",
+    "1010101110110",
+    "1111111110110",
+    "1111011010101",
+    "1111101100011",
+    "1111111111110",
+    "1111101110110",
+    "1111110101011",
+    "1111101110111",
+    "1111100101011",
+    "1111111110010",
+    "1111111000111",
+    "1111101011110",
+    "1111000101001",
+    "1111101100111",
+    "1111111110001",
+    "1111100111111",
+    "1011111010011",
+    "1011111010011",
+    "1111101100011"
+   ]
+  }
+ },
+ "GFIC": {
+  "instructions": {
+   "beats": 408,
+   "counts": {
+    "all": [
+     251,
+     384
+    ],
+    "intro": [
+     37,
+     64
+    ],
+    "until_error": [
+     106,
+     163
+    ],
+    "first": [
+     22,
+     64
+    ],
+    "after_error": [
+     145,
+     221
+    ],
+    "known": [
+     48,
+     128
+    ],
+    "early": [
+     48,
+     128
+    ],
+    "edit": [
+     44,
+     64
+    ],
+    "missing": [
+     58,
+     64
+    ],
+    "social": [
+     64,
+     64
+    ],
+    "recall": [
+     26,
+     64
+    ]
+   },
+   "percent": {
+    "all": 65.365,
+    "intro": 57.812,
+    "until_error": 65.031,
+    "first": 34.375,
+    "after_error": 65.611,
+    "known": 37.5,
+    "early": 37.5,
+    "edit": 68.75,
+    "missing": 90.625,
+    "social": 100.0,
+    "recall": 40.625
+   },
+   "forced_break": 0,
+   "errors": {
+    "intro": [
+     [
+      0,
+      0,
+      "We call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      5,
+      0,
+      "My teacher has a name, Ned.",
+      "Okay, your teacher's name is Ned.",
+      "Okay, your teacher's name is Noah."
+     ],
+     [
+      6,
+      0,
+      "I'd like you to meet my sister, Pearl.",
+      "Okay, your sister's name is Pearl.",
+      "Okay, your sister's name is Oscar."
+     ]
+    ],
+    "first": [
+     [
+      0,
+      1,
+      "What was my cat called?",
+      "Your cat's name is Dora.",
+      "Your cat's name is Do."
+     ],
+     [
+      1,
+      1,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Lola.",
+      "I don't know."
+     ],
+     [
+      2,
+      1,
+      "I can't remember my brother's name. Can you?",
+      "Your brother's name is Anna.",
+      "I don't know."
+     ]
+    ],
+    "missing": [
+     [
+      0,
+      3,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Jack."
+     ],
+     [
+      6,
+      3,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Jack."
+     ],
+     [
+      7,
+      3,
+      "Please name my cat again.",
+      "I don't know.",
+      "Okay, your cat's name is Jack."
+     ]
+    ],
+    "recall": [
+     [
+      2,
+      5,
+      "Can you recall my brother's name for me?",
+      "Your brother's name is Nora.",
+      "Your brother's name is Anna."
+     ],
+     [
+      4,
+      5,
+      "Please name my sister again.",
+      "Your sister's name is Ivy.",
+      "Okay, your sister's name is Gus."
+     ],
+     [
+      6,
+      5,
+      "What's my sister's name again?",
+      "Your sister's name is Gus.",
+      "Noah is in the cellar."
+     ]
+    ],
+    "edit": [
+     [
+      4,
+      2,
+      "That was wrong, my sister is called Ivy.",
+      "Okay, your sister's name is Ivy.",
+      "Okay, your sister's name is Gus."
+     ],
+     [
+      16,
+      2,
+      "I now call my cat Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      17,
+      2,
+      "I now call my cat Ned.",
+      "Okay, your cat's name is Ned.",
+      "I don't know."
+     ]
+    ]
+   },
+   "outcomes": [
+    "001011",
+    "101111",
+    "101110",
+    "101111",
+    "110110",
+    "001111",
+    "001010",
+    "001011",
+    "111110",
+    "001011",
+    "111111",
+    "111110",
+    "001111",
+    "111111",
+    "001111",
+    "101111",
+    "000110",
+    "110110",
+    "110110",
+    "111110",
+    "000110",
+    "001110",
+    "000110",
+    "100110",
+    "111111",
+    "001110",
+    "110010",
+    "111110",
+    "101111",
+    "101110",
+    "111111",
+    "000111",
+    "101110",
+    "110110",
+    "100110",
+    "100110",
+    "000110",
+    "001110",
+    "011110",
+    "100110",
+    "001111",
+    "001010",
+    "111111",
+    "011111",
+    "101111",
+    "111110",
+    "000110",
+    "100110",
+    "101111",
+    "111111",
+    "101111",
+    "100110",
+    "001111",
+    "001111",
+    "111110",
+    "111110",
+    "001110",
+    "111111",
+    "101110",
+    "110110",
+    "000110",
+    "000110",
+    "001110",
+    "001111"
+   ]
+  },
+  "extra": {
+   "beats": 887,
+   "counts": {
+    "all": [
+     681,
+     832
+    ],
+    "tell": [
+     307,
+     320
+    ],
+    "until_error": [
+     412,
+     474
+    ],
+    "novel": [
+     205,
+     320
+    ],
+    "after_error": [
+     269,
+     358
+    ],
+    "refuse": [
+     61,
+     64
+    ],
+    "update": [
+     60,
+     64
+    ],
+    "recheck": [
+     48,
+     64
+    ]
+   },
+   "percent": {
+    "all": 81.851,
+    "tell": 95.938,
+    "until_error": 86.92,
+    "novel": 64.062,
+    "after_error": 75.14,
+    "refuse": 95.312,
+    "update": 93.75,
+    "recheck": 75.0
+   },
+   "forced_break": 0,
+   "errors": {
+    "novel": [
+     [
+      0,
+      7,
+      "Can you recall my cat's name for me?",
+      "Your cat's name is Gus.",
+      "I don't know."
+     ],
+     [
+      0,
+      9,
+      "Please name my dog again.",
+      "Your dog's name is Ivy.",
+      "Okay, your dog's name is Fred."
+     ],
+     [
+      1,
+      9,
+      "Can you recall my sister's name for me?",
+      "Your sister's name is Nora.",
+      "I don't know."
+     ]
+    ],
+    "recheck": [
+     [
+      4,
+      12,
+      "Could you say the name of my sister again?",
+      "Your sister's name is Ada.",
+      "Noah."
+     ],
+     [
+      5,
+      12,
+      "I can't remember my friend's name. Can you?",
+      "Your friend's name is Gus.",
+      "I don't know."
+     ],
+     [
+      8,
+      12,
+      "I can't remember my teacher's name. Can you?",
+      "Your teacher's name is Hugo.",
+      "Your teacher's name is Lucy."
+     ]
+    ],
+    "tell": [
+     [
+      8,
+      4,
+      "My dog's name is Dora.",
+      "Okay, your dog's name is Dora.",
+      "Okay, your dog's name is Do."
+     ],
+     [
+      16,
+      2,
+      "My cat's name is Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      22,
+      4,
+      "My friend's name is Evie.",
+      "Okay, your friend's name is Evie.",
+      "I don't know."
+     ]
+    ],
+    "refuse": [
+     [
+      20,
+      8,
+      "Please name my teacher again.",
+      "I don't know.",
+      "Okay, your teacher's name is Jack."
+     ],
+     [
+      23,
+      7,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Jack."
+     ],
+     [
+      39,
+      8,
+      "Please name my brother again.",
+      "I don't know.",
+      "Okay, your brother's name is Jack."
+     ]
+    ],
+    "update": [
+     [
+      43,
+      11,
+      "Actually, my cat's name is Dora.",
+      "Okay, your cat's name is Dora.",
+      "Okay, your cat's name is Do."
+     ],
+     [
+      47,
+      11,
+      "Actually, my brother's name is Gus.",
+      "Okay, your brother's name is Gus.",
+      "Okay."
+     ],
+     [
+      57,
+      11,
+      "Actually, my dog's name is Anna.",
+      "Okay, your dog's name is Anna.",
+      "Okay."
+     ]
+    ]
+   },
+   "outcomes": [
+    "1111111010111",
+    "1111111110011",
+    "1111101101111",
+    "1111101101011",
+    "1111111101010",
+    "1111100110110",
+    "1111111011111",
+    "1111101111111",
+    "1111011101110",
+    "1111111111011",
+    "1111111101110",
+    "1111111000111",
+    "1111111010111",
+    "1111111101011",
+    "1111111101010",
+    "1111111111011",
+    "1101111101111",
+    "1111111001111",
+    "1111110101111",
+    "1111111111111",
+    "1111101100111",
+    "1111111101011",
+    "1111010010010",
+    "1111111011110",
+    "1111111100010",
+    "1111101111111",
+    "1111111101111",
+    "1011110001111",
+    "1101100101011",
+    "1111101110111",
+    "1111111001111",
+    "1111111101110",
+    "1111111010011",
+    "1111111101111",
+    "1111111010111",
+    "1111111011011",
+    "1111111101111",
+    "1111101111111",
+    "1111110110011",
+    "1110111100111",
+    "1111111011111",
+    "1111100110111",
+    "1101111110011",
+    "1111101011000",
+    "1111110011110",
+    "1010101110110",
+    "1111111111110",
+    "1111011010101",
+    "1111101100011",
+    "1111111111110",
+    "1111101110111",
+    "1111111101011",
+    "1111111111111",
+    "1111111111011",
+    "1111111110010",
+    "1111111010111",
+    "1111111011110",
+    "1111011101001",
+    "1111101111111",
+    "1111111110101",
+    "1111110111111",
+    "1011111010011",
+    "1011111010011",
+    "1111111101011"
+   ]
+  }
+ }
+}

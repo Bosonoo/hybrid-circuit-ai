@@ -4,6 +4,10 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3B](round3/README.md#r3b--exchange-two-pictures-or-only-imagine-it) • two-way link current. At eight trades C 28.26 / 34.24 / 36.59%, G 35.55 / 30.47 / 33.33% pointing. The exchange blended images. Failed all 72 decisions.
+
+- [R3FD](round3/README.md#r3fd--give-the-examiner-the-true-role) • force correct context with a hint. F recall C 35.94 / 17.19 / 42.19%, G 39.06 / 17.19 / 40.63%. Even true roles leave most corrections unrecalled.
+
 - [R3F](round3/README.md#r3f--feedback-from-the-reply-itself) • train threshold currents using answer errors. New first questions C 39.06 / 6.25 / 34.38%, G 57.81 / 6.25 / 26.56%. New correction recalled C 15.63 / 4.69 / 15.63%, G 35.94 / 7.81 / 31.25%. Rejected.
 
 - [R3S](round3/README.md#r3s--conversation-and-pen) • real process restarts. Names of 96 C 94 / 96 / 92, G 96 / 95 / 96. Changes of 32 C 32 / 32 / 31, G 32 / 31 / 32. Both drew 32 / 32 / 32 held pictures. State matched in every comparison.

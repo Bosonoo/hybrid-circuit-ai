@@ -6,6 +6,57 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3B • exchange two pictures or only imagine it
+
+[Model](exchange.py) · [Practice](exchange_world.py) · [Training](exchange_train.py) · [Paired exam](exchange_test.py) · [Checks](exchange_report.py) · [Decisions](results/R3B/decisions.csv) · [Controls](results/R3B/per_panel.csv) · [Intervals](results/R3B/intervals.json)
+
+Teach three nonce labels on three pictures by showing a bright border. Move them around on every frame. A real command exchanges the pictures associated with two names. An imagined one should change only the answer to a question about the possibility. Reverse the real commands and test all three again. On twin histories only the demonstration borders change. Words, layouts and all subsequent pixels match. Every test uses unfamiliar pictures and labels. Tests of new phrasings are separate.
+
+Retain R3A D's eye, three windows, hard address by the first three letters, 6,144 link values, one-event eligibility and heads for pointing, spelling and six pen heights. Add a 4,096-value field for the imagined image features, plus a current-message listener. Its tokenization uses at most ten words of twelve letters in parallel with the old final twenty characters. The circuit learned which two tokens to join and how to use five predesigned paths. If the two image feature rows are x and y, change x by adding g(y−x) and y by the opposite. Each possible pair contributes in proportion to the listener's output and both occupancy signals. The exchange operation, use of the same addressing as the eye, read-before-write order, temporary field and five control meanings are supplied. No target pair, operation label, preview bit, explicit positions, external history or answer store. All new feedback is pointing to one of three patches. The previous visual and spelling lessons remain necessary.
+
+The final listener has 41,442 trained parameters in C and 41,472 in G. Run `exchange_train.py smoke`, then `exchange_train.py fit --jobs CPE1 GPE1 CPE2 GPE2 CPE3 GPE3` and `exchange_test.py --jobs` with the same names. Jobs were divided C1 G2 C3 and G1 C2 G3 across two GPUs. Use `exchange_report.py` and `exchange_practice.py` locally. AdamW .003, decay .0001, clip 2, 1,800 updates of 48 histories of 16 events and nine answers. No more than four actions in practice. Training input hashes match between families per seed. For each of two salts (483527 and 258279) test 128 twin histories at 2, 8 and 32 trades with distracting no-ops. A removes the added listener, B runs normally, P limits exchange to half, Z blocks it, X exchanges only the 6,144 original links between twins after teaching. All three names are probed. The joint twin mark needs actual, possible and actual again on both histories. Intervals use 2,000 resamples of the pair of histories as one unit. Values below are the lower panel percentage per measure and seed.
+
+| Model | Trades | point | pen | possible | joint_twins |
+|---|---|---|---|---|---|
+| C | 2 | 58.98 / 67.32 / 75.00 | 23.31 / 34.24 / 43.88 | 44.53 / 42.58 / 43.36 | 0.00 / 0.00 / 0.00 |
+| C | 8 | 28.26 / 34.24 / 36.59 | 1.82 / 1.69 / 1.69 | 28.91 / 34.38 / 35.94 | 0.00 / 0.00 / 0.00 |
+| C | 32 | 27.60 / 32.16 / 32.68 | 0.78 / 1.95 / 1.43 | 23.44 / 28.91 / 27.73 | 0.00 / 0.00 / 0.00 |
+| G | 2 | 73.31 / 49.87 / 70.44 | 34.64 / 18.49 / 32.29 | 46.88 / 43.75 / 40.63 | 0.00 / 0.00 / 0.00 |
+| G | 8 | 35.55 / 30.47 / 33.33 | 2.08 / 0.78 / 2.21 | 32.42 / 31.25 / 33.98 | 0.00 / 0.00 / 0.00 |
+| G | 32 | 30.86 / 28.52 / 31.90 | 1.30 / 1.04 / 1.56 | 25.39 / 25.00 / 29.69 | 0.00 / 0.00 / 0.00 |
+
+New wording
+
+| Model | Trades | point | possible |
+|---|---|---|---|
+| C | 2 | 43.75 / 52.34 / 72.14 | 39.06 / 36.33 / 35.94 |
+| C | 8 | 27.86 / 31.90 / 36.20 | 26.56 / 33.98 / 33.98 |
+| C | 32 | 29.30 / 33.07 / 32.03 | 33.20 / 33.20 / 31.64 |
+| G | 2 | 55.08 / 41.54 / 51.30 | 42.58 / 40.23 / 33.59 |
+| G | 8 | 33.33 / 28.65 / 30.47 | 32.03 / 32.03 / 32.03 |
+| G | 32 | 31.12 / 29.69 / 32.55 | 31.64 / 29.69 / 35.55 |
+
+[Post-run practice inspection](exchange_practice.py) on four batches measured the product of the occupancies for the first pair. C .493 / .543 / .578, G .549 / .466 / .550. This can turn a desired complete exchange into a nearly even blend. Even the listener that chose the right two names could lose their image differences. A second problem was that imagined requests could trigger an actual exchange. No use in either app.
+
+## R3FD • give the examiner the true role
+
+[Examiner and digest](feedback_diagnostic.py) · [Measurements](results/R3FD/per_panel.csv)
+
+Run `feedback_diagnostic.py` and then with `--report`. Use the same thresholds as registered and the frozen R3F weights. X is the R3UR selector with the reference language circuit. F adds the current from R3F. IC means privileged identification in the examiner. For the six known roles and the unrelated context, solve one matching problem using two ordinary probes each. On a new question, force the correct matched terminal by reading the true role in the input. No change to characters or reply process, no access to names as answers. This measures the benefit of replacing this selector with that specific privileged assignment. It cannot be used for a normal pass.
+
+| Setting | first | edit | recall | novel | refuse | recheck |
+|---|---|---|---|---|---|---|
+| CX | 3.13 / 1.56 / 3.13 | 46.88 / 17.19 / 65.63 | 4.69 / 1.56 / 15.63 | 11.25 / 13.44 / 21.88 | 85.94 / 87.50 / 87.50 | 14.06 / 14.06 / 26.56 |
+| CXIC | 6.25 / 1.56 / 7.81 | 39.06 / 18.75 / 62.50 | 10.94 / 6.25 / 25.00 | 13.13 / 19.06 / 26.56 | 87.50 / 87.50 / 87.50 | 20.31 / 20.31 / 40.63 |
+| CF | 34.38 / 6.25 / 26.56 | 45.31 / 29.69 / 67.19 | 25.00 / 6.25 / 20.31 | 56.56 / 24.38 / 31.88 | 89.06 / 67.19 / 95.31 | 59.38 / 18.75 / 40.63 |
+| CFIC | 56.25 / 14.06 / 35.94 | 48.44 / 28.13 / 62.50 | 35.94 / 17.19 / 42.19 | 74.69 / 56.25 / 54.38 | 95.31 / 81.25 / 95.31 | 75.00 / 57.81 / 79.69 |
+| GX | 6.25 / 1.56 / 1.56 | 42.19 / 15.63 / 56.25 | 10.94 / 4.69 / 15.63 | 13.13 / 15.94 / 25.31 | 87.50 / 84.38 / 87.50 | 20.31 / 17.19 / 37.50 |
+| GXIC | 6.25 / 1.56 / 7.81 | 39.06 / 18.75 / 62.50 | 10.94 / 6.25 / 25.00 | 13.13 / 19.06 / 26.56 | 87.50 / 87.50 / 87.50 | 20.31 / 20.31 / 40.63 |
+| GF | 53.13 / 9.38 / 14.06 | 48.44 / 21.88 / 73.44 | 37.50 / 7.81 / 31.25 | 75.31 / 22.81 / 50.63 | 92.19 / 67.19 / 95.31 | 79.69 / 21.88 / 68.75 |
+| GFIC | 56.25 / 14.06 / 34.38 | 46.88 / 23.44 / 68.75 | 39.06 / 17.19 / 40.63 | 76.88 / 50.94 / 64.06 | 92.19 / 78.13 / 95.31 | 79.69 / 53.13 / 75.00 |
+
+Two 64-history sets with seeds for the stories 264221 and 612343. First, edit and later recall use new wording on statements too. Novel, refusal and recheck concern rephrased questions after familiar statements. The per-panel file also measures agreement with the reference selection. Perfect route hints can matter, especially on seed two, but still leave most changes unrecalled. The selector is only part of the problem.
+
 ## R3F • feedback from the reply itself
 
 [New current](feedback_current.py) · [Data](feedback_data.py) · [Training](feedback_train.py) · [Blind continuations](feedback_test.py) · [All scores and pass flags](results/R3F/per_panel.csv)

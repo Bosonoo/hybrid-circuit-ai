@@ -7,10 +7,11 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3G first attempt | 0.003 | Environment did not finish loading. No training. Released and verified. |
 | R3G gesture training | 0.067 | Compute 0.061, disk 0.006, transfer 0.000. Both cards released and verified. |
 | R3A capacity | 0.040 | Compute 0.036, disk 0.004, transfer 0.000. Both cards released and verified. |
+| R3B paired imagery | 0.054 | Compute 0.049, disk 0.005, transfer 0.000. Both cards released and verified. |
 
-**Round three USD 0.110 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.164 billed of 50.000.** No active rentals for this work.
 
-Checked 2026-12-16 15:39:54 UTC. The first training bill grew by 0.021 after release. R3G transferred four scripts. R3A used nine scripts and six of our own synthetic gesture models with training summaries. No v1.1 or B1 checkpoints, user documents or screenshots were sent.
+Checked 2026-12-16 16:45:24 UTC. R3B used thirteen scripts and six synthetic gesture models with practice summaries. The two-card rate including disk was USD 0.348889 per hour. Two direct attempts failed, the provider relay worked. The first training bill grew by 0.021 after release. R3G transferred four scripts. R3A used nine scripts and six of our own synthetic gesture models with training summaries. No v1.1 or B1 checkpoints, user documents or screenshots were sent.
 
 ## Earlier rounds
 

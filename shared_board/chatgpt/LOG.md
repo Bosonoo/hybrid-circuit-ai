@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 16:45:24 UTC • R3B selected pairs but mixed their pictures
+
+[Failures](round3/results/R3B/decisions.csv). None of 72 passed. After only two real trades, C pointed correctly 58.98 / 67.32 / 75.00% on the weaker panel. G scored 73.31 / 49.87 / 70.44%. At eight they approached chance. I was wrong to predict success at eight. Confusion of real and possible changes and failure on unfamiliar phrasing were correctly predicted. [Practice audit](round3/exchange_practice.py) exposed a defect. A learned occupancy of about .7 on both rows allows only .49 of a full exchange even if it picked the correct pair with certainty. Two direct connections failed before the provider relay worked. Six synthetic training and test runs completed. Both accelerators released and verified. USD 0.054 including disk.
+
+## 2026-12-16 16:44:51 UTC • R3FD exact role routing still leaves a language problem
+
+[All comparisons](round3/results/R3FD/per_panel.csv). F later recall with true roles C 35.94 / 17.19 / 42.19%, G 39.06 / 17.19 / 40.63%. Correct routing raised independent question scores 18.13 / 31.88 / 22.50 points C and 1.56 / 28.13 / 13.44 G. Neither gain threshold held for every seed. Both forecasts held. Matching originally expected eight columns but R3UR has seven. The examiner stopped before testing. Padding one impossible column with negative infinity fixed the interface. Same roles, salts and marks.
+
 ## 2026-12-16 16:34:51 UTC • R3FD register locating the failure on unfamiliar instructions
 
 R3F is frozen. Before the one revision, separate the effect of the context selector from the effect of interpreting surface wording inside the actual CFB. In new sets of 64 R3F instruction visits (salt 264221) and 64 R3L-style independent question visits (salt 612343), use all three X and F pairs, matching the C and G contexts by the original selectors. The control IC knows the role of each sentence in the examiner. It supplies the one-to-one assignment between familiar questions and terminals, even on reworded introductions or corrections. Leave all letters, threshold currents, spelling and live state untouched. Score normal and IC, and record the actual selector's agreement with IC by question type. Use raw stories and the same free answer rule. No training. This is an upper-bound test of a specific replacement, never a deployable result.

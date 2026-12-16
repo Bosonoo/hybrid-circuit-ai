@@ -1,0 +1,15 @@
+{
+ "tag": "C1",
+ "practice": "9ac032da08cad933477751c431a1a599",
+ "voice": "9c1ee10ddf9bd3fab9e63e379d0b91af",
+ "heard": "9ac032da08cad933477751c431a1a599",
+ "basis": "6a2cc8031ac5eb955b51325922de736b",
+ "white": "18e25c125a6f0ff4e896f85516ae6ff5",
+ "ear": "1a8ff247acf35b36f88da67a72ddf4dc",
+ "selector": "28d1419ce0b7e88fd2f7d6d536517ad8",
+ "bridge": "1d984ae98800ba86ab509d52d8d19e0b",
+ "basis_error": 1.1920928955078125e-07,
+ "residual": 0.00017717266746331006,
+ "count": 6,
+ "elements": 2160
+}

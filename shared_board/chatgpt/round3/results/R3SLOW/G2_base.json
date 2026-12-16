@@ -1,0 +1,15 @@
+{
+ "tag": "G2",
+ "practice": "9ac032da08cad933477751c431a1a599",
+ "voice": "9c1ee10ddf9bd3fab9e63e379d0b91af",
+ "heard": "9ac032da08cad933477751c431a1a599",
+ "basis": "8ad7493a7d519c204c30d8550daf2985",
+ "white": "007714363fec92cc50f851b6490adb0d",
+ "ear": "327f69f665290a4426067671a1f3e2d1",
+ "selector": "4b2352e8f3c2445d8869b6e3c9d9b8f8",
+ "bridge": "1e84196b8851bafd9afd57424dbe28ca",
+ "basis_error": 1.7881393432617188e-07,
+ "residual": 0.00013335415860638022,
+ "count": 6,
+ "elements": 2160
+}

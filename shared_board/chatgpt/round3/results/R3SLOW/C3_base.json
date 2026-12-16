@@ -1,0 +1,15 @@
+{
+ "tag": "C3",
+ "practice": "9ac032da08cad933477751c431a1a599",
+ "voice": "9c1ee10ddf9bd3fab9e63e379d0b91af",
+ "heard": "9ac032da08cad933477751c431a1a599",
+ "basis": "7d1510100eb04c00e45b553bfe94b0cd",
+ "white": "243dc3e0f5df6e49db5137bbec5c1f39",
+ "ear": "0c87b7f8c3a59ced31153a888ac6fd45",
+ "selector": "e4bbf0ceb972a580ab7abe199ab1897c",
+ "bridge": "96c3d1bf23510054a5e8f7c5decea7b9",
+ "basis_error": 1.2665987014770508e-07,
+ "residual": 0.00019701023120433092,
+ "count": 6,
+ "elements": 2160
+}

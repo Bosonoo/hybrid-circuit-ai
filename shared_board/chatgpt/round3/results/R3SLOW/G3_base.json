@@ -1,0 +1,15 @@
+{
+ "tag": "G3",
+ "practice": "9ac032da08cad933477751c431a1a599",
+ "voice": "9c1ee10ddf9bd3fab9e63e379d0b91af",
+ "heard": "9ac032da08cad933477751c431a1a599",
+ "basis": "7d1510100eb04c00e45b553bfe94b0cd",
+ "white": "d07aed4a2cc8e36b74c1277f9996014c",
+ "ear": "c8efa2b1a75aa177660a2aba29988743",
+ "selector": "dc7941af809583f2aa9bb7003ef55cfa",
+ "bridge": "34107ad871dd5bd626e98967c39cf65f",
+ "basis_error": 1.2665987014770508e-07,
+ "residual": 0.0002112916554324329,
+ "count": 6,
+ "elements": 2160
+}

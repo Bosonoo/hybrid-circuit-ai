@@ -28,6 +28,8 @@ out of the rented machines 41 were here byte for byte (the other 8 are in `machi
   numbers its state has (8,150), and how fast its cells move while it reads a 2,048-character session (each
   layer's time constants and trained capacitances). It trains nothing. Written on 16 December 2026 for the paper
   on V1, whose tables of sections 4.4 to 4.6 quote it. It needs a folder with the network file (`--nets`).
+- `v1_1_anatomy.py`: the same for v1.1 (set run3, arm CFB), with the loop and the reset line counted apart; its
+  figures for seed 1 are `counts/v1_1_anatomy_s1.json`. Made for v1.1's page on Hugging Face (`../hf_v1_1/`).
 - `v1_sample_on_cpu.py`: types V1's thirteen-line sample session to each of the three seeds on a processor: as the
   network is, with its links wiped at every line end, and with the bank cut. It counts the replies that are the same
   as the ones each seed's result file recorded on the training machine (13 of 13 on every seed, 16 December 2026)
@@ -104,10 +106,10 @@ Face repository with v1's networks.
 
 ## What is not here, and why
 
-- **Network (model) files.** Never in this repository, by the owner's rule. v1's three networks are in the owner's
-  private Hugging Face repository. v1.1's (run 3's) are on the owner's computer since 16 December, outside the
-  repository. The pilots' networks and the places from which the full-size runs could be carried on are only on the
-  disks of the two rented machines, which are stopped.
+- **Network (model) files.** Never in this repository, by the owner's rule. v1's and v1.1's networks are in the
+  owner's two private Hugging Face repositories (`../hf_v1/` and `../hf_v1_1/` hold their cards and setup scripts),
+  and v1.1's are also on the owner's computer, outside the repository. The pilots' networks and the places from which
+  the full-size runs could be carried on are only on the disks of the two rented machines, which are stopped.
 - **Copies made only for transport** (the encoded form of files that are here decoded), **drafts** of pass marks and
   notes whose final text is here, **backup copies of scripts** taken before an edit (their content is in this
   branch's history), and **the output of small try-out runs on my own machine**, which are not results.

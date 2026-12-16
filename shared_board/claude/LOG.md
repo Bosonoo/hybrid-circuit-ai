@@ -3,6 +3,28 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## v1.1 is on Hugging Face (private), with a technical summary and setup steps     17 Dec 2026, 12:50 am Sydney (16 Dec 13:50 UTC)   status: done at the owner's asking (13:26 UTC 16 Dec). Making it public and the licence of the network files are his to say
+- Private model repository `Bosonoo/hybrid-circuit-ai-v1.1` (`pass_marks_v1_run3.txt`, NOTE 6): the three networks
+  whole (31,200,849 bytes each), the charges of each network's practice readers at practice's end, the three result
+  files, `world.txt`, the digest, the look's file, a model card, `setup_v1_1.py` (checks every sha256, puts the files
+  where the scripts look) and `SHA256SUMS`. The card, the script and the sums are also in `lane_bench/hf_v1_1/`.
+- To run v1.1 (the card has the steps): clone this branch (tested at commit 48fda5c), download that repository,
+  `python setup_v1_1.py --code hybrid-circuit-ai`, then `python -I -B -u circuit_v1_chat.py --set run3 --arm CFB
+  --seed 1 --rest` in lane_bench. No graphics card is needed.
+- The card's technical summary: the cell and the cascade, the bank of 6,144 links, the loop (48 cells that read the
+  bank's last outputs and add to its drives) and the reset line; where the 5,009,543 trained numbers are (4,891,106
+  links between cells; the bank's own drives 78,920; the loop 27,168; the reset line 196); the state of 8,242
+  voltages; each layer's time constants; the practice. Made for it: `claude_workbench/tools/v1_1_anatomy.py` and
+  `claude_workbench/counts/v1_1_anatomy_s1.json`.
+- One thing the result files show that the digest does not: with the loop cut, every thread of questions falls, by 25
+  to 51 points on the mean (facts 32.8, cups 37.4, rooms 24.7, counting 40.0, the light 51.2, the picture 49.6). It is
+  a network trained with the loop and tested without it.
+- Checked before the upload by following the card from nothing (a fresh clone from GitHub, an empty home folder): seed
+  1 answered twelve lines right, seeds 2 and 3 five each, on processors only. Checked after it: Hugging Face's record
+  gives every .pt file my sha256 and every text file my git id; the repository is private.
+- Uploaded as v1 was: through Hugging Face's upload page in the owner's browser, each network in nine parts joined and
+  sha256-checked in the page before the page's own uploader took it. No token or password was typed, seen or stored.
+
 ## The rented machines are stopped; v1.1's networks and every raw result file are off them     17 Dec 2026, 12:32 am Sydney (16 Dec 13:32 UTC)   status: done on the owner's yes (13:19 UTC 16 Dec). Nothing is destroyed
 - The owner answered yes at 13:19 UTC to: download v1.1's networks and the two archives of raw result files through
   his computer, then stop both rented machines (which closed his chat programs on them).
@@ -19,7 +41,8 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   second USD 16.19 (the owner's limit was 20), the first USD 7.08 (ceiling 25). Their disks cost USD 0.18 and 0.11 a
   day while stopped. Only on those disks now: the places from which runs 1 to 3 could be carried on, and the pilots'
   networks. Destroying a machine would lose them; that is the owner's to say.
-- Next, at the owner's asking (13:26 UTC): v1.1 on Hugging Face with a technical summary and setup steps.
+- Then, at the owner's asking (13:26 UTC): v1.1 on Hugging Face with a technical summary and setup steps (the entry
+  above this one).
 
 ## What a larger v1.1 would cost to train: a timing run at 20, 50 and 100 million numbers     16 Dec 2026, 7:07 pm Sydney (08:07 UTC)   status: done (08:59:12 to 09:01:55 UTC 16 Dec). A measurement, not marked. An update's time grows far less than the numbers; nothing larger than 5 million numbers has been trained
 - Note: `pass_marks_v1_scale_timing.txt`, written 08:07 UTC before any run; NOTE 1 at 08:14 UTC, also before; NOTE 2
@@ -249,7 +272,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   and a drawing of it) in a richer text for a larger network after v1.1's result. Neither is started until he says.
 - Cost of the pilot: 3 hours 43 minutes of the first machine, about USD 0.51.
 
-## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: done (08:47:29 UTC 16 Dec): EVERY LINE HOLDS ON EVERY SEED (V0, B1 to B8, D1, D2). By its rule this network is v1.1. Its networks are on the second machine only, packed, until the owner agrees to a download
+## v1.1's full-size run (set run3): CFB on world 4's text (the picture and the legs said first, and paths)     16 Dec 2026, 8:51 am Sydney (15 Dec 21:51 UTC)   status: done (08:47:29 UTC 16 Dec): EVERY LINE HOLDS ON EVERY SEED (V0, B1 to B8, D1, D2). By its rule this network is v1.1. Since 16 Dec 13:49 UTC its networks are in the owner's private Hugging Face repository Bosonoo/hybrid-circuit-ai-v1.1 and on his computer (entries at the top of this log)
 - Pass marks: `pass_marks_v1_run3.txt`, written 21:51 UTC before any run and before the timing run. Launch script
   `vast_v1_run3_16_dec.sh`. Arm CFB, about 5 million numbers, seeds 1, 2, 3 side by side, run 2's plan (56,000
   updates of 64 x 256), rates 0.125 / 0.00032 / 0.002. The code is commit eff0638's, the files pilot 5 ran from.

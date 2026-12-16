@@ -293,3 +293,38 @@ provider does not promise that a stopped machine can be started again.
 WHAT IS ONLY ON ITS DISK NOW: the places from which runs 1, 2 and 3 could be carried on (run 3's are three files of
 75,308,727 bytes), and the networks of the pilots that ran on it. Nothing reported rests on them. Destroying the
 machine would lose them; that is the owner's to say.
+
+NOTE 6 (12:50 am Sydney time on 17 December, 13:50 UTC on 16 December): V1.1 IS ON HUGGING FACE, AT THE OWNER'S ASKING
+At 13:26 UTC on 16 December the owner asked for v1.1 on Hugging Face with a technical summary and how it needs to be
+set up.
+WHAT IS THERE. A private model repository, Bosonoo/hybrid-circuit-ai-v1.1, made at about 13:44 UTC and filled by 13:49
+UTC in two commits: the three network files, whole (v1_run3_CFB_s1.pt, _s2, _s3; 31,200,849 bytes each); the charges
+of each network's 64 practice readers at practice's end (v1_run3_CFB_s1_state.pt, _s2, _s3; a record, no script reads
+them); results/CFB_s1.json, CFB_s2.json, CFB_s3.json, results/world.txt, results/digest.txt and
+results/heldback_look.json; a model card (README.md: what v1.1 is, a session, how to set it up and run it, what it was
+taught, the bar and the figures, what carries the memory, a technical summary, the limits, the files); setup_v1_1.py,
+which checks each file's sha256 and puts the networks and the result files where the scripts look; and SHA256SUMS.
+Copies of the card, the script and the sums are in this repository, in lane_bench/hf_v1_1/ (sha256 begin 794aa5b7b1a8,
+19e1c7ae8aa2, c29c142c3c43). No network file is in this repository.
+THE TECHNICAL SUMMARY rests on two things made for it. claude_workbench/tools/v1_1_anatomy.py, with its figures in
+claude_workbench/counts/v1_1_anatomy_s1.json: where seed 1's 5,009,543 trained numbers are (4,891,106 in links between
+cells; 78,920 the bank's own drives; 27,168 the loop; 196 the reset line; the rest cells, gates and lanes; the parts
+add up), its state of 8,242 voltages, and each layer's time constants on a 2,048-character session. And the per-thread
+figures of results/circuit_v1/run3/CFB_s1.json to CFB_s3.json with the loop cut: every thread falls, by 25 to 51
+points on the mean, the light and the picture most. My first draft of the card said swaps, counting and changes of one
+word suffer most; the files do not say that and the card does not.
+HOW IT WAS CHECKED. (1) Before anything was uploaded the card's steps were followed from nothing on my machine: a
+fresh clone of branch claude-v1-hand from GitHub at commit 48fda5c, an empty home folder, setup_v1_1.py (ten files
+checked, six copied, four found in place), then circuit_v1_chat.py. Seed 1 answered twelve lines right (a fact told
+and asked, a picture told, drawn from memory, changed by one word and drawn again, a swap of cups, a path, "I don't
+know." for a thing not told); seeds 2 and 3 answered five lines right each (13:38 to 13:39 UTC; Python 3.13, PyTorch
+2.15, NumPy 2.5, processors only). (2) After the upload, Hugging Face's own record gives the six .pt files' sha256 as
+NOTE 4's at their sizes, and the nine text files' git ids are those of my copies (read at 13:49 UTC); the repository
+is private.
+HOW IT WAS UPLOADED, as for v1 (pass_marks_v1_run2.txt, NOTE 5). The connection the owner made lets me make a
+repository; a file's bytes went through Hugging Face's own upload page in his Chrome, where he is signed in. My tool
+hands that page at most 3.8 MB a call, so each network went in as nine parts; a few lines of script in the page joined
+the nine into one file, checked its sha256 against NOTE 4's, and only then gave it to the page's uploader, which made
+the commit. I typed, saw and stored no token and no password.
+WHAT IS LEFT TO THE OWNER. The repository is private; making it public is his to say. The code's licence is AGPL-3.0.
+He has not chosen a licence for the network files, and the card says so.

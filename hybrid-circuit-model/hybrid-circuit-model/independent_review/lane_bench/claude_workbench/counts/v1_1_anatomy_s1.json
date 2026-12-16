@@ -1,0 +1,223 @@
+{
+ "symbols": 65,
+ "cells_a_layer": 404,
+ "trained_numbers": 5009543,
+ "parts": {
+  "input lanes (gain, output scale, each lane's leak and capacitance)": 132,
+  "layer 1: links to the two rails": 52520,
+  "layer 1: bias, leak and capacitance of each cell": 1212,
+  "layer 2: links to the two rails": 705384,
+  "layer 2: bias, leak and capacitance of each cell": 1212,
+  "layer 3: links to the two rails": 1513384,
+  "layer 3: bias, leak and capacitance of each cell": 1212,
+  "layer 4: links to the two rails": 2166248,
+  "layer 4: bias, leak and capacitance of each cell": 1212,
+  "output cells: links to the two rails": 453570,
+  "output cells: bias, leak and capacitance of each cell": 195,
+  "gates of the lanes and of the four layers' cells": 6594,
+  "gates that read the bank's 96 outputs": 384,
+  "the bank's own numbers (drives of key lines, value lines, write strength)": 78920,
+  "the loop (48 cells that read the bank's last outputs and drive its lines)": 27168,
+  "the reset line (one pull a head)": 196
+ },
+ "bank_own": {
+  "feat": 38784,
+  "k_x": 16640,
+  "k_f": 12288,
+  "k_b": 256,
+  "temp": 4,
+  "v_x": 5980,
+  "v_f": 4416,
+  "v_b": 92,
+  "w_x": 260,
+  "w_f": 192,
+  "w_b": 4,
+  "null": 4,
+  "l_o": 4608,
+  "l_f": 2304,
+  "l_x": 3120,
+  "l_b": 48,
+  "l_out": 17088,
+  "r_f": 192,
+  "r_b": 4
+ },
+ "sum_parts": 5009543,
+ "state": {
+  "v_in": 65,
+  "v1": 404,
+  "v2": 404,
+  "v3": 404,
+  "v4": 404,
+  "vo": 65,
+  "links": 6144,
+  "lkey": 256,
+  "lread": 96
+ },
+ "state_total": 8242,
+ "links": {
+  "heads": 4,
+  "key_lines": 64,
+  "value_lines": 24,
+  "shared_sums": 48,
+  "outputs": 96,
+  "loop_cells": 48
+ },
+ "sources_read_by_each_layer": {
+  "layer 1": 130,
+  "layer 2": 938,
+  "layer 3": 1938,
+  "layer 4": 2746,
+  "output cells": 3554
+ },
+ "time": {
+  "substeps_a_beat": 4,
+  "dt_s": 0.005,
+  "beat_s": 0.02
+ },
+ "typed": {
+  "characters": 2048,
+  "seconds": 3.6,
+  "next_character_first_choice_right_pct": 95.55
+ },
+ "time_constants": {
+  "input lanes": {
+   "shape": [
+    1,
+    8192,
+    65
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.002001,
+    0.00227,
+    0.002508,
+    0.003001,
+    0.005466
+   ],
+   "share_slower_than_100ms": 0.0,
+   "share_slower_than_1s": 0.0,
+   "share_slower_than_10s": 0.0
+  },
+  "layer 1": {
+   "shape": [
+    1,
+    8192,
+    404
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.0009945,
+    0.002052,
+    0.07626,
+    0.4817,
+    73.2
+   ],
+   "share_slower_than_100ms": 47.4,
+   "share_slower_than_1s": 18.23,
+   "share_slower_than_10s": 13.4
+  },
+  "layer 2": {
+   "shape": [
+    1,
+    8192,
+    404
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.0002798,
+    0.000494,
+    0.0009307,
+    0.1187,
+    0.3894
+   ],
+   "share_slower_than_100ms": 27.87,
+   "share_slower_than_1s": 1.58,
+   "share_slower_than_10s": 0.01
+  },
+  "layer 3": {
+   "shape": [
+    1,
+    8192,
+    404
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.0001646,
+    0.0003665,
+    0.0113,
+    0.2282,
+    0.5735
+   ],
+   "share_slower_than_100ms": 40.32,
+   "share_slower_than_1s": 2.35,
+   "share_slower_than_10s": 0.14
+  },
+  "layer 4": {
+   "shape": [
+    1,
+    8192,
+    404
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.0001765,
+    0.0004481,
+    0.06928,
+    0.283,
+    0.7368
+   ],
+   "share_slower_than_100ms": 46.4,
+   "share_slower_than_1s": 3.4,
+   "share_slower_than_10s": 0.24
+  },
+  "output cells": {
+   "shape": [
+    1,
+    8192,
+    65
+   ],
+   "tau_s_p5_p25_p50_p75_p95": [
+    0.0001109,
+    0.0001758,
+    0.0002869,
+    0.0005255,
+    0.001124
+   ],
+   "share_slower_than_100ms": 0.0,
+   "share_slower_than_1s": 0.0,
+   "share_slower_than_10s": 0.0
+  }
+ },
+ "capacitance_min_q1_median_q3_max": {
+  "layer 1": [
+   0.002,
+   0.002007,
+   0.03698,
+   0.4017,
+   0.5
+  ],
+  "layer 2": [
+   0.002,
+   0.002002,
+   0.002051,
+   0.3955,
+   0.5
+  ],
+  "layer 3": [
+   0.002,
+   0.002042,
+   0.02684,
+   0.4602,
+   0.5
+  ],
+  "layer 4": [
+   0.002,
+   0.002261,
+   0.1411,
+   0.4789,
+   0.5
+  ],
+  "output cells": [
+   0.002,
+   0.002001,
+   0.002022,
+   0.003012,
+   0.01277
+  ]
+ }
+}

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3Y](round3/results/R3Y/paired.csv) • Teach equivalent inputs and keep 24 topic voltages. On the second set first paired follow-ups C 100 / 95.31 / 95.31%, G 95.31 / 95.31 / 26.56%. After edits C 25 / 90.63 / 39.06%, G 26.56 / 90.63 / 14.06%. Every invented pair wrong. [Mixed retention](round3/results/R3Y/per_panel.csv) failed. The forecast overestimated the third G fit.
+
 - [R3XL](round3/results/R3XL/per_panel.csv) • Resume a live split pulse, ask two different second questions with and without the screen, decline a tie and accept replacement. C and G both 64 / 64 / 64 complete. All 384 restores exact. The possible blank failure did not occur. [Branch Lab](round3/branch_lab.py).
 
 - [R3XR](round3/results/R3XR/per_panel.csv) • Separate one operand from two, learn partial writes and pulse injection. Every C and G got all 16 ordinary panels, with 100% charge transfer and 100 points paired erasure cost. Zero reworded panels passed. Long four-link paired pointing with distinct cues C 7.03 / 13.28 / 10.94%, G 13.09 / 10.74 / 16.21%. Expected two development C passes, got none.

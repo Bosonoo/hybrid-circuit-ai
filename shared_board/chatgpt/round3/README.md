@@ -6,6 +6,69 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3Y • The same follow-up with different answers
+
+Test two conversations with identical facts. They ask about different subjects on the third line. After three identical interruptions, they ask the same question without naming the subject. Only the desired answer differs. For example a brother is called Willa and a sister Nessa. A name inquiry directs attention to one or the other. After three pleasantries, ask for that name again. The control T could answer canonical prompts but never got both follow-ups right on a twin pair. In Y a learned topic voltage often got this right for names in the original word set. Swapping only the voltage usually moved the reply to the other subject. The Willa/Nessa example is deliberately harder. For invented names, the native circuit repeatedly substituted words from its practiced set.
+
+### What is taught and where the state lives
+
+The R3FR T character model, context selector and eight-bank update are frozen. To those add 24 values in the same state that can change at a user-message event. The new [sensory circuit](topic.py) receives up to 16 words of 12 letters, with frequency-independent vocabulary receptors for 197 practice words, case, punctuation, neighbours, position and length. A learned mixture changes the topic gradually. It has no response channel. The training data explicitly give a standard **user input** for equivalent assertions and questions, a pass-through mask for background lines and the position of one copied word or none. The readout can use the selected word with first-letter capitalization. No trainable new unit gets an answer target in this stage. The renderer uses the emitted characters as the entire input to the existing model. It has no memory of a past value. The old context selector and native CFB handle the resulting message with free feedback, including punctuation and newlines. The topic also clears at a double newline. No user conversations or earlier transcripts enter these tests.
+
+### Exact paired follow-ups
+
+First and revised demand two exact answers in each pair. Both demands all four. Donor scores single answers under the intervention, loss is in points of paired first accuracy. Upper/lower refer to initial capitalization, with the last 16 names excluded from new practice but known to v1.1. Invented words are outside its 40 names. Each world set has 64 pairs and each cell gives seeds 1 / 2 / 3 in percent. The first question gain forecast was right in C but wrong in the third G fit on one panel. The warning about lowercase or retention and the earlier concern about invented words were borne out.
+
+| Family | Names | Panel | first | revised | both | donor | loss |
+|---|---|---|---|---|---|---|---|
+| CT | title | 491237 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | title | 695071 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | lower | 491237 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | lower | 695071 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | invented | 491237 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CT | invented | 695071 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| CY | title | 491237 | 100 / 95.31 / 95.31 | 28.13 / 95.31 / 32.81 | 28.13 / 90.63 / 29.69 | 100 / 96.88 / 96.09 | 100 / 95.31 / 95.31 |
+| CY | title | 695071 | 100 / 95.31 / 95.31 | 25 / 90.63 / 39.06 | 25 / 85.94 / 35.94 | 100 / 96.88 / 96.09 | 100 / 95.31 / 95.31 |
+| CY | lower | 491237 | 100 / 95.31 / 95.31 | 28.13 / 95.31 / 32.81 | 28.13 / 90.63 / 29.69 | 100 / 96.88 / 96.09 | 100 / 95.31 / 95.31 |
+| CY | lower | 695071 | 100 / 95.31 / 95.31 | 25 / 90.63 / 39.06 | 25 / 85.94 / 35.94 | 100 / 96.88 / 96.09 | 100 / 95.31 / 95.31 |
+| CY | invented | 491237 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CY | invented | 695071 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GT | title | 491237 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | title | 695071 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | lower | 491237 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | lower | 695071 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | invented | 491237 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GT | invented | 695071 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | — | — |
+| GY | title | 491237 | 95.31 / 95.31 / 45.31 | 25 / 93.75 / 15.63 | 23.44 / 89.06 / 12.5 | 95.31 / 96.09 / 67.19 | 95.31 / 95.31 / 45.31 |
+| GY | title | 695071 | 95.31 / 95.31 / 26.56 | 26.56 / 90.63 / 14.06 | 25 / 85.94 / 12.5 | 96.88 / 96.09 / 55.47 | 95.31 / 95.31 / 26.56 |
+| GY | lower | 491237 | 95.31 / 95.31 / 45.31 | 25 / 93.75 / 15.63 | 23.44 / 89.06 / 12.5 | 95.31 / 96.09 / 67.19 | 95.31 / 95.31 / 45.31 |
+| GY | lower | 695071 | 95.31 / 95.31 / 26.56 | 26.56 / 90.63 / 14.06 | 25 / 85.94 / 12.5 | 96.88 / 96.09 / 55.47 | 95.31 / 95.31 / 26.56 |
+| GY | invented | 491237 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GY | invented | 695071 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+### First report, correction, later recall and unknown answer
+
+The second group uses additional forms. Low uses the same additional forms with lowercase names.
+
+| Setting | first | edit | recall | missing | other_first | other_edit | other_recall | other_missing | low_first | low_edit | low_recall | low_missing |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| CT | 4.69 / 1.56 / 7.81 | 46.88 / 14.06 / 68.75 | 4.69 / 4.69 / 21.88 | 85.94 / 85.94 / 85.94 | 0.00 / 1.56 / 4.69 | 28.13 / 18.75 / 48.44 | 9.38 / 4.69 / 10.94 | 70.31 / 70.31 / 70.31 | 0.00 / 1.56 / 3.13 | 0.00 / 4.69 / 4.69 | 0.00 / 1.56 / 1.56 | 70.31 / 70.31 / 70.31 |
+| CY | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 65.63 / 100.00 / 71.88 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 62.50 / 100.00 / 65.63 | 100.00 / 100.00 / 100.00 | 87.50 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 62.50 / 100.00 / 65.63 | 100.00 / 100.00 / 100.00 |
+| GT | 4.69 / 1.56 / 7.81 | 46.88 / 14.06 / 68.75 | 4.69 / 4.69 / 21.88 | 85.94 / 85.94 / 85.94 | 0.00 / 1.56 / 3.13 | 28.13 / 18.75 / 48.44 | 9.38 / 4.69 / 9.38 | 70.31 / 70.31 / 70.31 | 0.00 / 1.56 / 1.56 | 0.00 / 4.69 / 6.25 | 0.00 / 1.56 / 3.13 | 70.31 / 70.31 / 70.31 |
+| GY | 100.00 / 100.00 / 54.69 | 87.50 / 100.00 / 84.38 | 59.38 / 100.00 / 40.63 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 70.31 | 100.00 / 100.00 / 87.50 | 62.50 / 100.00 / 48.44 | 100.00 / 100.00 / 100.00 | 87.50 / 100.00 / 70.31 | 100.00 / 100.00 / 87.50 | 62.50 / 100.00 / 48.44 | 100.00 / 100.00 / 100.00 |
+
+### Retention
+
+| Setting | name | known | cup | draw | memory | named | ordinary | reworded | blank |
+|---|---|---|---|---|---|---|---|---|---|
+| CT | 100.00 / 100.00 / 99.48 | 81.09 / 81.38 / 81.52 | 93.75 / 100.00 / 99.22 | 95.31 / 90.63 / 100.00 | 98.98 / 79.59 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 35.16 / 0.78 / 35.16 | 100.00 / 100.00 / 100.00 |
+| CY | 88.80 / 100.00 / 88.15 | 69.05 / 75.07 / 75.07 | 92.97 / 100.00 / 99.22 | 95.31 / 90.63 / 100.00 | 81.63 / 79.59 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 |
+| GT | 100.00 / 100.00 / 98.57 | 79.51 / 81.23 / 82.09 | 93.75 / 100.00 / 99.22 | 82.81 / 90.63 / 100.00 | 83.67 / 79.59 / 100.00 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 96.88 | 35.16 / 0.78 / 34.38 | 100.00 / 100.00 / 100.00 |
+| GY | 88.80 / 100.00 / 58.72 | 69.91 / 70.49 / 68.05 | 92.97 / 100.00 / 99.22 | 82.81 / 90.63 / 100.00 | 83.67 / 65.31 / 82.65 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 96.88 | 100.00 / 100.00 / 96.88 | 100.00 / 100.00 / 100.00 |
+
+An acknowledged edit can still leave a stale answer. Mixed is also down. Some questions about pictures and changes to other activities turned into questions about relatives. G3 sometimes mistranscribed even the subject. The data contain both the delivered stimuli and actual replies. None passed all required controls. This test is assisted input learning, separate from the underlying capacity to learn by listening to conversational feedback.
+
+Run `topic_train.py C1 G1 C2 G2 C3 G3` on CPU. 1,800 updates with AdamW .003, decay .0001 and clip 2. Each batch has 32 four-message histories. C 120,153 and G 120,072 new learned parameters. With the private archive and R3FR selectors, run `topic_test.py --check`, then `topic_test.py --seed 1 2 3` on CUDA. This uses the exact [prompt and response schedule](topic_session.py), with no injected correct replies. Run `topic_report.py` to recount [all retained panels](results/R3Y/per_panel.csv), [paired tests](results/R3Y/paired.csv) and [intervals](results/R3Y/intervals.csv) by resampling 64 pairs within a panel 2,000 times. No correction for multiple comparisons. Recount checks [the complete synthetic transcripts](results/R3Y/) without model weights. It uses the pinned reference generator.
+
 ## R3XL • Branch Lab
 
 Run [Branch Lab.cmd](Branch%20Lab.cmd) with the R3XR and R3NRT files installed. Or run `branch_lab.py --model CPE1`. **Play 8 ticks → Save → Add wup → Play 8 ticks**. On the first deck the circuit chooses the first card and spells *sof*. **Restore → Add dax → Play 8 ticks** gives the third card and *kik*. Restore again and add *lap* instead. The two candidates are still tied. The model declines to pick a card. A word and line remain visible because they are raw guesses, including on ambiguous inputs. **Blank + wup** submits the second clue with zero pixels. Ignore the slot number on a blank screen.

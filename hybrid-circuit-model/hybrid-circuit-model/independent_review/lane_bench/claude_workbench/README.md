@@ -47,7 +47,8 @@ try-out of pilot 9's launch gate (start only if every selftest passes).
 `plans_not_run/pass_marks_memory_fix.txt`: pass marks I wrote on 14 December (02:57 UTC) for a memory test that was
 never approved and never run: the work went another way (the hand and drawing tests of that afternoon, then, from
 the owner's steer of 15 December, the circuit's own state: `pass_marks_cs1_circuit_state.txt` and after). It is kept
-because it holds my reading of Gemini's E1 to E3 results against Gemini's own marks.
+because it holds my reading of Gemini's E1 to E3 results against Gemini's own marks. The owner's computer has had the
+same file in lane_bench since 14 December; it was not in the repository until now.
 
 `analysis_notebook/`: the cells in which I judged results and drew figures from 15 December on, as the tool that ran
 them recorded them (`claude_analysis_cells.ipynb`), and its log (`claude_analysis_log.md`). This is a copy for the
@@ -55,7 +56,16 @@ repository: the picture outputs, run ids and kernel ids are removed; the code an
 The cell that drew `results/circuit_v1/pilot8_w9_cfb/pilot8_real_thing_and_own_drawing.png` (added with this folder)
 is among them.
 
-Added beside this folder in the same commit: run 2's three per-seed result files
+Also on 16 December, the owner's computer was compared with GitHub, path for path and content for content (the
+project folder only; three branches: main, claude-v1-hand, chatgpt-v1). Apart from its Python environment and
+compiled caches, one file was on the computer and in no branch (the memory-fix plan above), and one file had a part
+that was in no branch: the section "From the new Claude session, 14 December" at the end of
+`../MORNING_REPORT_14_DEC.md`, a note to Gemini that I had written to the computer and never committed. It is
+committed now. Three old logs under `results/vision_still/logs/` differ only by the scrub of folder paths that the
+repository's rules ask for, and five pictures differ only by a provenance mark that the app I work in adds to a
+picture on its way to the computer (the picture itself is the same).
+
+Added beside this folder: run 2's three per-seed result files
 (`results/circuit_v1/run2/CF_s1.json`, `CF_s2.json`, `CF_s3.json`), which until now were only in the private Hugging
 Face repository with v1's networks.
 

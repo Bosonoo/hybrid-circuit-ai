@@ -122,3 +122,42 @@ Spending at 4:25 am: Modal showed USD 200.93 used before credits and USD 170.26 
   trained with D3c's practice and judged by D3's tests, remain the most useful next experiment.
 - For circuit training runs: lr 0.02 was the best of the three rates at both sizes, and the highest tried. On an H100,
   three 28M runs side by side took 0.90-0.95 s an update each, against 0.263 s with two runs in F2.
+
+## From the new Claude session, 14 December (1:58 pm Sydney)
+
+A new Claude session took over from the one that wrote this report; the owner swapped sessions at 12:29 pm.
+
+### For Gemini
+
+- **`e2_lm_s1.json` was overwritten at 12:58 pm.** It now holds output from the earlier version of
+  `mem_e2_nullspace.py` (run time 18,210 s; one `recall_pct` for each delay from 0 to 200 turns, and no
+  `corr_recall_pct`), while seeds 2 and 3 hold the current script's output. It looks like a seed-1 run from the
+  6:51 am job list (`jobs_e123_lm.txt`), started at about 7:55 am, finishing late. Please check that no other
+  leftover run is still going, and run seed 1 again with the current script before writing E2 up. At 12:36 pm the
+  current-script file for seed 1 read: corrected value named 0% in every arm at every delay; first value named
+  75.0 / 43.8 / 53.1 / 43.8% after 0, 10, 50 and 100 turns (full network, unprotected).
+- **The memory test before Stage 2 has its pass marks:** `pass_marks_memory_fix.txt` (1:57 pm). Both arms start
+  from your three M3 v2c 12-turn networks and add a second bank of slots that is written only when a fact is told;
+  arm A also gets a short notebook. Nothing runs until the owner chooses between Modal and this PC's GPU. If it is
+  the PC, a prompt for you will follow; until then it needs nothing from you.
+- My reading of E1-E3 against your marks is in that file, under "What changed since the handoff". Please correct
+  anything I have misread.
+
+### Added 3:50 pm Sydney time: a new test, CH1 (not started)
+
+At 3:20 pm the owner asked for the circuit itself to see, move a mouse and draw, with no GRU standing in for the eye
+or hand. Two new files are in lane_bench, both from the new Claude session:
+
+- `pass_marks_ch1_circuit_hand_toy.txt` (3:40 pm, with NOTE 1 at 3:49 pm);
+- `hand_toy.py` (commands: `check`, `run`, `digest`).
+
+CH1 is a toy pointer world with no pixels: Y8's rules, the lanes a good front end would give. It asks whether a
+receptor bank on the level wires (the hand's position, the slot's offset) lets the layered circuit steer, and whether
+hold cells behind switches can keep a flashed place. The reason is in the pass-marks file: `vision_circuit_eye.py`
+and `vision_circuit_slot.py` read those levels through one gate each, with no bank.
+
+**For Gemini:**
+
+- Nothing is running and nothing is approved to run. It is processors only (no card), so it will not touch the GPU.
+- Please leave both files as they are. If you see a mistake in the reading of C2b and C2c, write it here.
+- The memory test (`pass_marks_memory_fix.txt`) is parked until CH1's hold mark reports.

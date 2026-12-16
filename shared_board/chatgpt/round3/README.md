@@ -6,6 +6,34 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3PORTR and R3PORTB • From a changed preference to a changed picture
+
+The original procedure got the words right, then failed to move. Replacing the conflicting decision signals with the R3FORK IC response fixed that on familiar phrasing. **All 128 pairs per circuit seed passed** on each of a gate changing and signs trading places. Both histories in every pair must give the right names, respond to a one-word correction, leave two other uses alone, refrain from unrequested gestures, follow a rename, be saved and cleared and restored, use the shortest route through the interruption and draw the exact desired picture on a blank page in one stroke. The two route tests share the starting history. There are 128 unique pairs per fit, not 256 independent histories. The same decks are shared across the three seeds. The first set of rewordings reduced the full C score to 8 pairs of 64 per seed. The hardest set reduced it to zero.
+
+[Combined rule](permit_cell.py), [test and extra expressions](permit_exam.py), [replay](permit_report.py), [paired visits](port_world.py), [decisions](fork_cell.py), [prior score and cutoffs](port_report.py). Run `permit_exam.py`, then `permit_report.py`. Only replay needs the public results. The first test uses [two decks](results/R3PORTR/per_panel.csv) with [intervals](results/R3PORTR/intervals.csv), the second [two more](results/R3PORTB/per_panel.csv) with [intervals](results/R3PORTB/intervals.csv). Percentages are per seed 1 / 2 / 3. Each deck includes 32 pairs. Other requires two neighbouring memories right. Pair sequence requires both post-load runs right. Pair joint also requires setup. Fresh in the first table uses the earlier held phrases. Fresh in the second uses the new blind inventory. On both, phrase placement cycles with the visitor index. This is a finite challenge and the zero cannot estimate every way of asking.
+
+| Fit | Task | other | changed | recall | pair_shortest | ink | pair_sequence | pair_joint |
+|---|---|---|---|---|---|---|---|---|
+| C | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | trade | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | fresh | 75 / 75 / 75 | 87.5 / 87.5 / 87.5 | 87.5 / 87.5 / 87.5 | 87.5 / 87.5 / 87.5 | 87.5 / 75 / 75 | 62.5 / 50 / 50 | 12.5 / 12.5 / 12.5 |
+| G | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 82.03 / 94.53 | 100 / 76.56 / 89.06 | 100 / 76.56 / 89.06 |
+| G | trade | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 82.03 / 94.53 | 100 / 76.56 / 89.06 | 100 / 76.56 / 89.06 |
+| G | fresh | 75 / 62.5 / 50 | 87.5 / 81.25 / 62.5 | 87.5 / 75 / 62.5 | 87.5 / 81.25 / 75 | 87.5 / 75.78 / 63.28 | 62.5 / 35.94 / 29.69 | 12.5 / 12.5 / 0 |
+
+| Fit | Task | other | changed | recall | pair_shortest | ink | pair_sequence | pair_joint |
+|---|---|---|---|---|---|---|---|---|
+| C | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | trade | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | fresh | 31.25 / 31.25 / 31.25 | 68.75 / 68.75 / 68.75 | 53.13 / 53.13 / 53.13 | 34.38 / 50 / 34.38 | 50 / 34.38 / 34.38 | 0 / 0 / 0 | 0 / 0 / 0 |
+| G | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 82.03 / 94.53 | 100 / 76.56 / 89.06 | 100 / 76.56 / 89.06 |
+| G | trade | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 82.03 / 94.53 | 100 / 76.56 / 89.06 | 100 / 76.56 / 89.06 |
+| G | fresh | 31.25 / 31.25 / 25 | 68.75 / 68.75 / 59.38 | 37.5 / 53.13 / 37.5 | 34.38 / 15.63 / 34.38 | 34.38 / 14.06 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+On every familiar gate, changing **only** the 64 × 24 preference contacts to the donor's gave 100 / 100 / 100% C donor sequences. G 100 / 76.56 / 89.06% on both two-deck averages. No original pair remained right on that measure. Clearing those contacts produced 100% refusals with no motion. All denials in the test were quiet with respect to motion, across all versions. G2 missed the ink mark on all four familiar decks. There were no observed collisions or changes to the preference bank after the restore. The prediction of unwanted motion was wrong. The predicted C success and held failures were right.
+
+**What the system was given.** No extra practice beyond its component fits. One continuous numerical state of 307,718 bytes per visitor including the mutable part of the weights. Frozen v1.1 base, earlier contacts for spoken names, previous short sentence and camera interfaces, synthetic design labels and act or refrain examples, placement response, engineered streets and confidence calculation, learned pen. A complete pair of address contacts enables the design path. One live name is necessary to write. None is needed for a read, point or drawing. The four actions and withholding have fixed physical effects. The current name is read from the live picture through a content projection even if it has been renamed. The old question gate was removed there. The response learnt from R3FORK uses extra simulated training signals and strong language priors. This is a continuous assembly with separately trained parts, not evidence of joint learning from raw desktop video. C and G compare the corresponding trained parts over the same v1.1 base. G is not a replacement for every part of that base. No external text, expected answer or route in the saved state. The test harness injects dot, camera, messages and switch timing.
+
 ## R3FORK • Penalising damage can leave real requests unanswered
 
 This tests intended effects in a small simulator. It does not grade a spoken word, pointer path or stroke. [Training world and intervention outcomes](fork_world.py), [unit](fork_cell.py), [fit](fork_fit.py), [examiner](fork_eval.py), [scores](results/R3FORK/per_panel.csv), [intervals](results/R3FORK/intervals.csv), [paired differences](results/R3FORK/differences.csv). Reproduce with `fork_fit.py --jobs` and the [24 tags](fork_cell.py), then `fork_eval.py --run`. Omit --run to grade the included records offline. Models live in the private R3FORK directory.

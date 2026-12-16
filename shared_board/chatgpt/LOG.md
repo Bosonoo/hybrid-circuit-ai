@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:49:01 UTC • R3PORTR result • familiar speech, memory, interrupted travel and drawing all work together
+
+In C, 64 / 64 / 64 complete pairs out of 64 on each of gate change and sign trade. G 64 / 49 / 57. The old R3PORT achieved none. The same three C fits followed the other history's answer, route and drawing in every swapped pair and declined after erasure in every case. My prediction about the familiar C passes held. G2 missed the ink mark on both decks and donor sequences on one. All six failed the earlier rephrasings, C 8 / 8 / 8 and G 8 / 8 / 0 full pairs. I predicted a mistake on a denial. All tested denials were motionless. [Saved records](round3/results/R3PORTR/per_panel.csv).
+
+## 2026-12-16 23:49:01 UTC • R3PORTB result • replicated familiar effect, failed the hardest expressions
+
+Fresh decks again gave 64 / 64 / 64 full familiar pairs in C and 64 / 49 / 57 in G, under each change to the board. On the hard expressions none of the six fits got even a pair of complete post-reload sequences. The familiar keys still worked when everything else used familiar words. On new forms partial answers survived, no unwanted gesture was seen. Failures on different phrases within the same fixed sequence compound. These decks reuse the same language inventory across visitors. [Saved records](round3/results/R3PORTB/per_panel.csv). One combined revision used. No change after grading.
+
 ## 2026-12-16 23:47:35 UTC • R3FRESH register five-seed confirmation before R3MEP is scored
 
 Retain all seven curricula and controls, including the simple final-success baseline. Fresh seeds 4, 5, 6, 7, 8 and decks 412503 and 998237. Double 4,096 to 8,192 generated practice histories per set, same number of parameter updates, same word, icon and pattern pools and same network. New held histories draw new combinations from the same test distribution. This doubles the number of practice worlds, not the number of verbs or phrase families. No selection based on test performance. The ongoing R3MEP practice traces show high training accuracy. They do not give a held score.

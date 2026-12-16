@@ -4,6 +4,9 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3PORTR](round3/results/R3PORTR/per_panel.csv) • One competing command signal connects the stored choice to mouth, journey and pen. Familiar C 64 / 64 / 64 full pairs of 64, G 64 / 49 / 57, for both gate change and picture trade. Earlier rephrasing C 8 / 8 / 8, G 8 / 8 / 0. All C donor swaps and all erasure refusals right.
+- [R3PORTB](round3/results/R3PORTB/per_panel.csv) • Two more decks. Familiar C 64 / 64 / 64, G 64 / 49 / 57 of 64 on either route. New expressions C 0 / 0 / 0, G 0 / 0 / 0 post-restore and complete pairs. No sampled denial caused movement.
+
 - [R3FORK](round3/results/R3FORK/per_panel.csv) • Ordered words, competing responses and costs for simulated damage. IC familiar request and refusal pairs C 100 / 100 / 100%, G 99.95 / 100 / 100. Blind C 66.60 / 62.55 / 58.30%, G 54.10 / 49.90 / 44.04. Adding costs to independent responses lost 8.20 / 8.01 / 0.63 points in C. All methods missed the blind gate.
 
 - [R3HEAR](round3/results/R3HEAR/collisions.csv) • Replay accept and reject from the very same state. All six per fit collide in C and G even after eight beats. The privileged 38-form distinct probe falls from 38 each to C 23 / 20 / 17 and G 18 / 17 / 21 at the final controls. Reproduced all 92 archived diagnostic values.

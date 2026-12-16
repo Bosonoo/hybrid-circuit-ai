@@ -344,3 +344,29 @@ about a thing that an earlier session told 1 and 0 of 46. Typed as a chat (seed 
 after a new session): as trained 16 "I don't know."; held shut 0, with 13 replies that were right at the end of the
 session before and 3 right earlier in it. So the first claim was right and my later "correction" was wrong. v1.1's
 card now says this, with the figures.
+
+NOTE 8 (1:33 am Sydney time on 17 December, 14:33 UTC on 16 December): THE RESET LINE ON ALL THREE SEEDS; THE CHAT
+TEST IN FULL; WHERE THE WHOLE TEST'S QUESTIONS FALL
+WHAT NOTE 7 LEFT OPEN: seed 3, and the chat test on more than six readers. Seed 3's first try was stopped by the
+machine for lack of memory when three ran side by side (14:14 UTC); it ran again alone from 14:20:40 to 14:31:15 UTC.
+Seeds 1 and 2 ended at 14:27:43 UTC. Same script and settings on all three: the first 2,000 characters of every test
+reader, and 16 readers typed as a chat. claude_workbench/counts/v1_1_reset_shut_look.json now holds all three seeds in
+full and replaces the copy with seeds 1 and 2 only.
+BY SESSION, seeds 1, 2 and 3. As trained, "I don't know." is right every time: 72 of 72 in first sessions, 46 of 46 in
+later sessions about a thing an earlier session told, 105 of 105 about a thing never told. With the reset line held
+shut: 72, 72 and 72 of 72; 1, 0 and 0 of 46; 104, 99 and 103 of 105. Questions about things told: in first sessions
+208, 206 and 209 of 218 either way; in later sessions 318, 308 and 317 of 329 as trained, 294, 286 and 292 held shut.
+TYPED AS A CHAT. Of 16 readers on each seed, 15 had lines to ask again: a reader's first session typed, an empty line,
+then the 32 lines of that session that asked for a told thing asked again. The right reply to each is "I don't know."
+As trained: 32 of 32 on every seed. Held shut: none on any seed; the reply right at the end of the session before 27,
+28 and 29 times, a reply right earlier in that session 4, 4 and 1, something else 1, 0 and 2. The same 32 lines first
+thing from rest, held shut: 32 of 32 "I don't know." on every seed. NOTE 7's chat figures came from a trial on six
+readers of seed 1; these replace them.
+THE WHOLE TEST (the script's --text-only part; no network opened). Of the 3,252 questions in all 32,000 characters of
+the 64 readers whose right reply is "I don't know.", 66 are in a reader's first session, 799 in a later session about
+a thing never told, and 2,387 (73.4 in 100) in a later session about a thing an earlier session told. Weighted by each
+seed's held-shut rates above, that split gives 27.96, 25.20 and 26.13 in 100. NOTE 4's test measured 23.60, 16.78 and
+17.93 on its own count of 2,979 such questions, counted another way. So the fall is mostly the network answering from
+an earlier session.
+ON HUGGING FACE, v1.1's card now gives the three seeds' figure, "1, 0 and 0 times in 46" (commit 4bb4069); its git id
+there is that of hf_v1_1/README.md here. Nothing else changed.

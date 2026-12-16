@@ -214,8 +214,8 @@ threads falls by 25 to 51 points on the mean, the light and the picture most, an
 without one, shows what a network does that never had it. The reset line pulls fully at an empty line, where a new
 session begins, and almost never at other line ends (a mean pull of 1.0 against 0.0079, 0.0 and 0.0). Held shut,
 it still says "I don't know." in its first session, but in a later session, asked about a thing that an earlier
-session told, it answers from that earlier session: on seeds 1 and 2 it said "I don't know." there 1 and 0 times
-in 46, against 46 in 46 as trained (`v1_1_reset_shut_look.py` in the code repository, 16 December 2026).
+session told, it answers from that earlier session: on the three seeds it said "I don't know." there 1, 0 and 0
+times in 46, against 46 in 46 as trained (`v1_1_reset_shut_look.py` in the code repository, 16 December 2026).
 
 The full figures are in `results/digest.txt`. The bar and the notes written as the results came in are in the
 code repository: `pass_marks_v1_run3.txt`, in the `lane_bench` folder.

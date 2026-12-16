@@ -30,6 +30,11 @@ out of the rented machines 41 were here byte for byte (the other 8 are in `machi
   on V1, whose tables of sections 4.4 to 4.6 quote it. It needs a folder with the network file (`--nets`).
 - `v1_1_anatomy.py`: the same for v1.1 (set run3, arm CFB), with the loop and the reset line counted apart; its
   figures for seed 1 are `counts/v1_1_anatomy_s1.json`. Made for v1.1's page on Hugging Face (`../hf_v1_1/`).
+- `v1_1_reset_shut_look.py`: v1.1 with its reset line held shut. It types the first 2,000 characters of every test
+  reader as trained and with the reset held shut, and counts "I don't know." apart for first sessions, for later
+  sessions about a thing an earlier session told, and for later sessions about a thing never told; then it types a
+  session as a chat, starts a new one and asks again. It trains nothing. Figures for the three seeds:
+  `counts/v1_1_reset_shut_look.json` (`pass_marks_v1_run3.txt`, NOTES 7 and 8).
 - `v1_sample_on_cpu.py`: types V1's thirteen-line sample session to each of the three seeds on a processor: as the
   network is, with its links wiped at every line end, and with the bank cut. It counts the replies that are the same
   as the ones each seed's result file recorded on the training machine (13 of 13 on every seed, 16 December 2026)
@@ -107,7 +112,8 @@ Face repository with v1's networks.
 ## What is not here, and why
 
 - **Network (model) files.** Never in this repository, by the owner's rule. v1's and v1.1's networks are in the
-  owner's two private Hugging Face repositories (`../hf_v1/` and `../hf_v1_1/` hold their cards and setup scripts),
+  owner's two Hugging Face repositories, public under the MIT licence since 16 December 2026 (`../hf_v1/` and
+  `../hf_v1_1/` hold their cards, licence files and setup scripts),
   and v1.1's are also on the owner's computer, outside the repository. The pilots' networks and the places from which
   the full-size runs could be carried on are only on the disks of the two rented machines, which are stopped.
 - **Copies made only for transport** (the encoded form of files that are here decoded), **drafts** of pass marks and

@@ -1,5 +1,9 @@
 {
- "note": "v1_1_reset_shut_look.py, first 2,000 characters of each of the 64 test readers, 16 December 2026; seed 3 not finished when recorded",
+ "script": "claude_workbench/tools/v1_1_reset_shut_look.py",
+ "set": "run3",
+ "arm": "CFB",
+ "date": "16 December 2026",
+ "chars": 2000,
  "seeds": {
   "1": {
    "test_text": {
@@ -71,7 +75,371 @@
       "pct": 89.36
      }
     }
-   }
+   },
+   "as_chat": {
+    "readers": 16,
+    "readers_with_such_lines": 15,
+    "lines_asked_again": 32,
+    "sorted": {
+     "as trained, after a session": {
+      "I don't know.": 32,
+      "the reply right at the end of the session before": 0,
+      "a reply that was right earlier in that session": 0,
+      "something else": 0
+     },
+     "reset line held shut, after a session": {
+      "I don't know.": 0,
+      "the reply right at the end of the session before": 27,
+      "a reply that was right earlier in that session": 4,
+      "something else": 1
+     },
+     "reset line held shut, first thing from rest": {
+      "I don't know.": 32,
+      "the reply right at the end of the session before": 0,
+      "a reply that was right earlier in that session": 0,
+      "something else": 0
+     }
+    },
+    "shown": [
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Which picture do I want?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "The ball is under the right cup.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is the ball?",
+      "reply": "The ball is under the right cup.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Which picture do I want?",
+      "reply": "Your picture is a big zigzag going right.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which picture do I want?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "What is my sister's name?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is the ball?",
+      "reply": "The ball is under the right cup.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "The ball is under the right cup.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my sister's name?",
+      "reply": "Your sister's name is Lily.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my sister's name?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 2,
+      "how": "as trained, after a session",
+      "asked": "How many books do I have?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 2,
+      "how": "reset line held shut, after a session",
+      "asked": "How many books do I have?",
+      "reply": "You have five books.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 2,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "How many books do I have?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 3,
+      "how": "as trained, after a session",
+      "asked": "What is my friend called?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 3,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my friend called?",
+      "reply": "Your friend's name is Lucy.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 3,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my friend called?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light on?",
+      "reply": "No, the light is off.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light off?",
+      "reply": "Yes, the light is off.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Draw my picture.",
+      "reply": "Your picture is a tiny right square going up: urdl: 88662244",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Where is Sam?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "What is my picture?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is Sam?",
+      "reply": "Sam is in the yard.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light on?",
+      "reply": "No, the light is off.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my picture?",
+      "reply": "Your picture is a medium left corner going up.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Draw my picture.",
+      "reply": "Your picture is a medium left corner going up: ul: 88884444",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light off?",
+      "reply": "Yes, the light is off.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is Sam?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my picture?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     }
+    ]
+   },
+   "seconds": 799.1
   },
   "2": {
    "test_text": {
@@ -143,8 +511,828 @@
       "pct": 86.93
      }
     }
-   }
+   },
+   "as_chat": {
+    "readers": 16,
+    "readers_with_such_lines": 15,
+    "lines_asked_again": 32,
+    "sorted": {
+     "as trained, after a session": {
+      "I don't know.": 32,
+      "the reply right at the end of the session before": 0,
+      "a reply that was right earlier in that session": 0,
+      "something else": 0
+     },
+     "reset line held shut, after a session": {
+      "I don't know.": 0,
+      "the reply right at the end of the session before": 28,
+      "a reply that was right earlier in that session": 4,
+      "something else": 0
+     },
+     "reset line held shut, first thing from rest": {
+      "I don't know.": 32,
+      "the reply right at the end of the session before": 0,
+      "a reply that was right earlier in that session": 0,
+      "something else": 0
+     }
+    },
+    "shown": [
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Which picture do I want?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "The ball is under the right cup.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is the ball?",
+      "reply": "The ball is under the right cup.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Which picture do I want?",
+      "reply": "Your picture is a big zigzag going right.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which picture do I want?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "What is my sister's name?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is the ball?",
+      "reply": "The ball is under the middle cup.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "The ball is under the middle cup.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my sister's name?",
+      "reply": "Your sister's name is Lily.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my sister's name?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 2,
+      "how": "as trained, after a session",
+      "asked": "How many books do I have?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 2,
+      "how": "reset line held shut, after a session",
+      "asked": "How many books do I have?",
+      "reply": "You have three books.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 2,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "How many books do I have?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 3,
+      "how": "as trained, after a session",
+      "asked": "What is my friend called?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 3,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my friend called?",
+      "reply": "Your friend's name is Lucy.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 3,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my friend called?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light on?",
+      "reply": "No, the light is off.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light off?",
+      "reply": "Yes, the light is off.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Draw my picture.",
+      "reply": "Your picture is a tiny right square going up: urdl: 88662244",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Where is Sam?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "What is my picture?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is Sam?",
+      "reply": "Sam is in the yard.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light on?",
+      "reply": "No, the light is off.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my picture?",
+      "reply": "Your picture is a medium left corner going up.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Draw my picture.",
+      "reply": "Your picture is a medium left corner going up: ul: 88884444",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light off?",
+      "reply": "Yes, the light is off.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is Sam?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my picture?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     }
+    ]
+   },
+   "seconds": 801.2
+  },
+  "3": {
+   "test_text": {
+    "readers": 64,
+    "characters": 32000
+   },
+   "by_session": {
+    "as trained": {
+     "not told, first session": {
+      "right": 72,
+      "of": 72,
+      "pct": 100.0
+     },
+     "not told, later session, told in an earlier session": {
+      "right": 46,
+      "of": 46,
+      "pct": 100.0
+     },
+     "not told, later session, never told before": {
+      "right": 105,
+      "of": 105,
+      "pct": 100.0
+     },
+     "not told, later session, could not be worked out": {
+      "right": 0,
+      "of": 0,
+      "pct": null
+     },
+     "told, first session": {
+      "right": 209,
+      "of": 218,
+      "pct": 95.87
+     },
+     "told, later session": {
+      "right": 317,
+      "of": 329,
+      "pct": 96.35
+     }
+    },
+    "reset line held shut": {
+     "not told, first session": {
+      "right": 72,
+      "of": 72,
+      "pct": 100.0
+     },
+     "not told, later session, told in an earlier session": {
+      "right": 0,
+      "of": 46,
+      "pct": 0.0
+     },
+     "not told, later session, never told before": {
+      "right": 103,
+      "of": 105,
+      "pct": 98.1
+     },
+     "not told, later session, could not be worked out": {
+      "right": 0,
+      "of": 0,
+      "pct": null
+     },
+     "told, first session": {
+      "right": 209,
+      "of": 218,
+      "pct": 95.87
+     },
+     "told, later session": {
+      "right": 292,
+      "of": 329,
+      "pct": 88.75
+     }
+    }
+   },
+   "as_chat": {
+    "readers": 16,
+    "readers_with_such_lines": 15,
+    "lines_asked_again": 32,
+    "sorted": {
+     "as trained, after a session": {
+      "I don't know.": 32,
+      "the reply right at the end of the session before": 0,
+      "a reply that was right earlier in that session": 0,
+      "something else": 0
+     },
+     "reset line held shut, after a session": {
+      "I don't know.": 0,
+      "the reply right at the end of the session before": 29,
+      "a reply that was right earlier in that session": 1,
+      "something else": 2
+     },
+     "reset line held shut, first thing from rest": {
+      "I don't know.": 32,
+      "the reply right at the end of the session before": 0,
+      "a reply that was right earlier in that session": 0,
+      "something else": 0
+     }
+    },
+    "shown": [
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "as trained, after a session",
+      "asked": "Which picture do I want?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "The ball is under the right cup.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is the ball?",
+      "reply": "The ball is under the right cup.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, after a session",
+      "asked": "Which picture do I want?",
+      "reply": "Your picture is a big zigzag going right.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the right cup."
+     },
+     {
+      "reader": 0,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which picture do I want?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a big zigzag going right."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "as trained, after a session",
+      "asked": "What is my sister's name?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is the ball?",
+      "reply": "The ball is under the left cup.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "Which cup is the ball under?",
+      "reply": "The ball is under the left cup.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my sister's name?",
+      "reply": "Your sister's name is Lily.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is the ball?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Which cup is the ball under?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "The ball is under the left cup."
+     },
+     {
+      "reader": 1,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my sister's name?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your sister's name is Lily."
+     },
+     {
+      "reader": 2,
+      "how": "as trained, after a session",
+      "asked": "How many books do I have?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 2,
+      "how": "reset line held shut, after a session",
+      "asked": "How many books do I have?",
+      "reply": "You have four books.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 2,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "How many books do I have?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "You have three books."
+     },
+     {
+      "reader": 3,
+      "how": "as trained, after a session",
+      "asked": "What is my friend called?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 3,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my friend called?",
+      "reply": "Your friend's name is Lucy.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 3,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my friend called?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your friend's name is Lucy."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "as trained, after a session",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light on?",
+      "reply": "No, the light is off.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light off?",
+      "reply": "Yes, the light is off.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, after a session",
+      "asked": "Draw my picture.",
+      "reply": "Your picture is a tiny right square going up: urdl: 88662244",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 4,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a tiny right square going up: urdl: 88662244"
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Where is Sam?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "What is my picture?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "as trained, after a session",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Where is Sam?",
+      "reply": "Sam is in the yard.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light on?",
+      "reply": "No, the light is off.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "What is my picture?",
+      "reply": "Your picture is a medium left corner going up.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Draw my picture.",
+      "reply": "Your picture is a medium left corner going up: ul: 88884444",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, after a session",
+      "asked": "Is the light off?",
+      "reply": "Yes, the light is off.",
+      "right_at_the_end_before": "Yes, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Where is Sam?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Sam is in the yard."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light on?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "No, the light is off."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "What is my picture?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up."
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Draw my picture.",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Your picture is a medium left corner going up: ul: 88884444"
+     },
+     {
+      "reader": 5,
+      "how": "reset line held shut, first thing from rest",
+      "asked": "Is the light off?",
+      "reply": "I don't know.",
+      "right_at_the_end_before": "Yes, the light is off."
+     }
+    ]
+   },
+   "seconds": 631.2
   }
  },
- "chars": 2000
+ "whole_test_split": {
+  "set": "run3",
+  "readers": 64,
+  "characters": 32000,
+  "questions": {
+   "not told, first session": 66,
+   "not told, later session, told in an earlier session": 2387,
+   "not told, later session, never told before": 799,
+   "not told, later session, could not be worked out": 0,
+   "told, first session": 235,
+   "told, later session": 11367
+  }
+ },
+ "whole_test_held_shut_estimate_pct": {
+  "note": "the whole test's split weighted by each seed's held-shut rates in the first 2,000 characters",
+  "pct": {
+   "1": 27.96,
+   "2": 25.2,
+   "3": 26.13
+  }
+ }
 }

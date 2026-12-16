@@ -3,6 +3,24 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## Both Hugging Face repositories are public under MIT; v1.1's reset line checked on all three seeds     17 Dec 2026, 1:40 am Sydney (16 Dec 14:40 UTC)   status: done on the owner's word (13:55 UTC 16 Dec)
+- His word: "make public under MIT and make necissary correction". `Bosonoo/hybrid-circuit-ai-v1` (14:08 UTC) and
+  `Bosonoo/hybrid-circuit-ai-v1.1` (14:26 UTC) are public, each with a `LICENSE` file (MIT, "Copyright (c) 2026
+  Bosonoo") and `license: mit` in its card; both checked without sign-in. Every file was searched for private strings
+  first; the network files hold only their parts' names and the word cuda:0. The code repository stays AGPL-3.0.
+  Notes: `pass_marks_v1_run2.txt` NOTE 6; `pass_marks_v1_run3.txt` NOTES 7 and 8. Copies: `lane_bench/hf_v1/`,
+  `lane_bench/hf_v1_1/`.
+- The correction, checked (`claude_workbench/tools/v1_1_reset_shut_look.py`; figures in
+  `claude_workbench/counts/v1_1_reset_shut_look.json`). With the reset line held shut, v1.1 still says "I don't know."
+  in a reader's first session (72 of 72 on every seed), but in a later session, asked about a thing an earlier session
+  told, it answers from that session: "I don't know." 1, 0 and 0 of 46 (46 of 46 as trained). Typed as a chat after a
+  new session: 0 of 32 on every seed, 27 to 29 replies the same as at the end of the session before. In the whole test
+  2,387 of the 3,252 "I don't know." questions are of that kind, which is why its figure falls to 17-24 in 100. My
+  later statement that it does not answer from the session before was wrong; the card now gives these figures.
+- The V1 paper (the owner's doc): section 12 says the networks are public under MIT. One suggestion in section 13
+  ("finished training on 16 December 2026") waits for him.
+- The rented machines: both stopped since 13:25 UTC, not destroyed; ChatGPT's not touched.
+
 ## v1.1 is on Hugging Face (private), with a technical summary and setup steps     17 Dec 2026, 12:50 am Sydney (16 Dec 13:50 UTC)   status: done at the owner's asking (13:26 UTC 16 Dec). Making it public and the licence of the network files are his to say
 - Private model repository `Bosonoo/hybrid-circuit-ai-v1.1` (`pass_marks_v1_run3.txt`, NOTE 6): the three networks
   whole (31,200,849 bytes each), the charges of each network's practice readers at practice's end, the three result

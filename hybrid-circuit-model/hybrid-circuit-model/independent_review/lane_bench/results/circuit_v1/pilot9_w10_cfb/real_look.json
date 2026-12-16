@@ -1,0 +1,3274 @@
+{
+ "set": "pilot9_w10_cfb",
+ "arm": "CFB",
+ "world": 10,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "list_seed": 20261216,
+ "named": [
+  "right",
+  "real wrong",
+  "legs right, name wrong",
+  "other"
+ ],
+ "own": [
+  "right",
+  "steps right, legs said wrong",
+  "bumps copied",
+  "bumps left in",
+  "these legs, other lengths",
+  "other legs",
+  "not steps"
+ ],
+ "rows": {
+  "1": [
+   {
+    "group": "held-back picture",
+    "name": "a small right corner going right",
+    "clean": "666222",
+    "real": "68626222",
+    "want": {
+     "clean": "rd: a small right corner going right.",
+     "real": "rd: a real small right corner going right.",
+     "own": "rd: 666222"
+    },
+    "got": {
+     "clean": "rd: a small right corner going right.",
+     "real": "rd: a real small right corner going right.",
+     "own": "rd: 66662222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small left hook going up",
+    "clean": "888444222",
+    "real": "88844424262",
+    "want": {
+     "clean": "uld: a small left hook going up.",
+     "real": "uld: a real small left hook going up.",
+     "own": "uld: 888444222"
+    },
+    "got": {
+     "clean": "uld: a small left hook going up.",
+     "real": "uld: a real small left hook going up.",
+     "own": "uld: 888444222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small right hook going left",
+    "clean": "444888666",
+    "real": "44488868626",
+    "want": {
+     "clean": "lur: a small right hook going left.",
+     "real": "lur: a real small right hook going left.",
+     "own": "lur: 444888666"
+    },
+    "got": {
+     "clean": "lur: a small right hook going left.",
+     "real": "lur: a real small right hook going left.",
+     "own": "lur: 444888666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small left square going down",
+    "clean": "222666888444",
+    "real": "26242666888444",
+    "want": {
+     "clean": "drul: a small left square going down.",
+     "real": "drul: a real small left square going down.",
+     "own": "drul: 222666888444"
+    },
+    "got": {
+     "clean": "drul: a small left square going down.",
+     "real": "drul: a real small left square going down.",
+     "own": "drul: 222666888444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium right hook going right",
+    "clean": "666622224444",
+    "real": "6626862624224444",
+    "want": {
+     "clean": "rdl: a medium right hook going right.",
+     "real": "rdl: a real medium right hook going right.",
+     "own": "rdl: 666622224444"
+    },
+    "got": {
+     "clean": "rdl: a medium right hook going right.",
+     "real": "rdl: a real medium right hook going right.",
+     "own": "rdl: 666622224444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium left square going up",
+    "clean": "8888444422226666",
+    "real": "868488444422226666",
+    "want": {
+     "clean": "uldr: a medium left square going up.",
+     "real": "uldr: a real medium left square going up.",
+     "own": "uldr: 8888444422226666"
+    },
+    "got": {
+     "clean": "uldr: a medium left square going up.",
+     "real": "uldr: a real medium path going up, right, down, left.",
+     "own": "urdl: 8888666622224444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "legs right, name wrong",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": false
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium right square going left",
+    "clean": "4444888866662222",
+    "real": "4248448888662686262422",
+    "want": {
+     "clean": "lurd: a medium right square going left.",
+     "real": "lurd: a real medium right square going left.",
+     "own": "lurd: 4444888866662222"
+    },
+    "got": {
+     "clean": "lurd: a medium right square going left.",
+     "real": "lurd: a real medium right square going left.",
+     "own": "lurd: 4444888866662222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium zigzag going down",
+    "clean": "2222666622226666",
+    "real": "22226666262422626866",
+    "want": {
+     "clean": "drdr: a medium zigzag going down.",
+     "real": "drdr: a real medium zigzag going down.",
+     "own": "drdr: 2222666622226666"
+    },
+    "got": {
+     "clean": "drdr: a medium path going down, right, down, right.",
+     "real": "drdr: a real medium path going down, right, down, right.",
+     "own": "drdr: 2222666622226666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big line going left",
+    "clean": "444444",
+    "real": "44424844",
+    "want": {
+     "clean": "l: a big line going left.",
+     "real": "l: a real big line going left.",
+     "own": "l: 444444"
+    },
+    "got": {
+     "clean": "l: a medium line going left.",
+     "real": "ldl: a small path going left, down, left.",
+     "own": "l: 4444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "other",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": false
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big left corner going down",
+    "clean": "222222666666",
+    "real": "22262422666666",
+    "want": {
+     "clean": "dr: a big left corner going down.",
+     "real": "dr: a real big left corner going down.",
+     "own": "dr: 222222666666"
+    },
+    "got": {
+     "clean": "dr: a big right corner going down.",
+     "real": "dr: a real big left corner going down.",
+     "own": "dr: 222222666666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big right square going right",
+    "clean": "666666222222444444888888",
+    "real": "6666662222426242484444888888",
+    "want": {
+     "clean": "rdlu: a big right square going right.",
+     "real": "rdlu: a real big right square going right.",
+     "own": "rdlu: 666666222222444444888888"
+    },
+    "got": {
+     "clean": "rdlu: a big right square going right.",
+     "real": "rdlu: a real big right square going right.",
+     "own": "rdlu: 666666222222444444888888"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big zigzag going up",
+    "clean": "888888444444888888444444",
+    "real": "888848684442484484868888444444",
+    "want": {
+     "clean": "ulul: a big zigzag going up.",
+     "real": "ulul: a real big zigzag going up.",
+     "own": "ulul: 888888444444888888444444"
+    },
+    "got": {
+     "clean": "ulul: a big path going up, right, up, right.",
+     "real": "ulul: a real big path going up, left, down, left.",
+     "own": "ulul: 888888444444888888444444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium right corner going right",
+    "clean": "66662222",
+    "real": "6686262222",
+    "want": {
+     "clean": "rd: a medium right corner going right.",
+     "real": "rd: a real medium right corner going right.",
+     "own": "rd: 66662222"
+    },
+    "got": {
+     "clean": "rd: a medium right corner going right.",
+     "real": "rd: a real medium right corner going right.",
+     "own": "rd: 66662222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium left hook going up",
+    "clean": "888844442222",
+    "real": "8868484444224262",
+    "want": {
+     "clean": "uld: a medium left hook going up.",
+     "real": "uld: a real medium left hook going up.",
+     "own": "uld: 888844442222"
+    },
+    "got": {
+     "clean": "uld: a medium left hook going up.",
+     "real": "uldld: a real small path going up, right, down, left, down.",
+     "own": "uldld: 888444222444222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium right hook going left",
+    "clean": "444488886666",
+    "real": "448424884868662686",
+    "want": {
+     "clean": "lur: a medium right hook going left.",
+     "real": "lur: a real medium right hook going left.",
+     "own": "lur: 444488886666"
+    },
+    "got": {
+     "clean": "lur: a medium right hook going left.",
+     "real": "lur: a real medium right hook going left.",
+     "own": "lur: 444888666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium left square going down",
+    "clean": "2222666688884444",
+    "real": "222266668684884444",
+    "want": {
+     "clean": "drul: a medium left square going down.",
+     "real": "drul: a real medium left square going down.",
+     "own": "drul: 2222666688884444"
+    },
+    "got": {
+     "clean": "drul: a medium left square going down.",
+     "real": "drul: a real medium left square going down.",
+     "own": "drul: 2222666688884444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big right hook going right",
+    "clean": "666666222222444444",
+    "real": "6668626622426222444444",
+    "want": {
+     "clean": "rdl: a big right hook going right.",
+     "real": "rdl: a real big right hook going right.",
+     "own": "rdl: 666666222222444444"
+    },
+    "got": {
+     "clean": "rdl: a big right hook going right.",
+     "real": "rdl: a real big right hook going right.",
+     "own": "rdl: 666666222222444444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big left square going up",
+    "clean": "888888444444222222666666",
+    "real": "88868488444444222222666666",
+    "want": {
+     "clean": "uldr: a big left square going up.",
+     "real": "uldr: a real big left square going up.",
+     "own": "uldr: 888888444444222222666666"
+    },
+    "got": {
+     "clean": "uldr: a big left square going up.",
+     "real": "uldr: a real big left square going up.",
+     "own": "uldr: 888888444444222222666666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big right square going left",
+    "clean": "444444888888666666222222",
+    "real": "4444448848688866666622426222",
+    "want": {
+     "clean": "lurd: a big right square going left.",
+     "real": "lurd: a real big right square going left.",
+     "own": "lurd: 444444888888666666222222"
+    },
+    "got": {
+     "clean": "lurd: a big right square going left.",
+     "real": "lurd: a real big right square going left.",
+     "own": "lurd: 444444888888666666222222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big zigzag going down",
+    "clean": "222222666666222222666666",
+    "real": "2262422266666622222262686666",
+    "want": {
+     "clean": "drdr: a big zigzag going down.",
+     "real": "drdr: a real big zigzag going down.",
+     "own": "drdr: 222222666666222222666666"
+    },
+    "got": {
+     "clean": "drdr: a big path going down, right, down, right, down.",
+     "real": "drdr: a real big path going down, right, down, right.",
+     "own": "drdr: 222222666666222222666666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small line going left",
+    "clean": "444",
+    "real": "42484",
+    "want": {
+     "clean": "l: a small line going left.",
+     "real": "l: a real small line going left.",
+     "own": "l: 444"
+    },
+    "got": {
+     "clean": "l: a medium line going left.",
+     "real": "l: a real small line going left.",
+     "own": "l: 444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small left corner going down",
+    "clean": "222666",
+    "real": "2426262686",
+    "want": {
+     "clean": "dr: a small left corner going down.",
+     "real": "dr: a real small left corner going down.",
+     "own": "dr: 222666"
+    },
+    "got": {
+     "clean": "dr: a small left corner going down.",
+     "real": "dr: a real small left corner going down.",
+     "own": "dr: 222666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small right square going right",
+    "clean": "666222444888",
+    "real": "66626242444888",
+    "want": {
+     "clean": "rdlu: a small right square going right.",
+     "real": "rdlu: a real small right square going right.",
+     "own": "rdlu: 666222444888"
+    },
+    "got": {
+     "clean": "rdlu: a small right square going right.",
+     "real": "rdlu: a real small right square going right.",
+     "own": "rdlu: 666222444888"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small zigzag going up",
+    "clean": "888444888444",
+    "real": "868484842488848424",
+    "want": {
+     "clean": "ulul: a small zigzag going up.",
+     "real": "ulul: a real small zigzag going up.",
+     "own": "ulul: 888444888444"
+    },
+    "got": {
+     "clean": "ulul: a small path going up, left, up, left.",
+     "real": "ululd: a real small path going up, right, up, right, up.",
+     "own": "ulul: 888444888444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "other",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going up, right, up, right, down",
+    "clean": "888666888666222",
+    "real": "8684866686848666222",
+    "want": {
+     "clean": "ururd: a small path going up, right, up, right, down.",
+     "real": "ururd: a real small path going up, right, up, right, down.",
+     "own": "ururd: 888666888666222"
+    },
+    "got": {
+     "clean": "urd: a real big right hook going up.",
+     "real": "urd: a real medium right hook going up.",
+     "own": "urdrd: 888666222666222"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": true,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going left, down, left, up",
+    "clean": "4444222244448888",
+    "real": "444422624244448888",
+    "want": {
+     "clean": "ldlu: a medium path going left, down, left, up.",
+     "real": "ldlu: a real medium path going left, down, left, up.",
+     "own": "ldlu: 4444222244448888"
+    },
+    "got": {
+     "clean": "ldlu: a real medium path going left, down, left, down.",
+     "real": "ldlu: a real medium path going left, down, left, down, right.",
+     "own": "ldlu: 4444222244448888"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": true,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going down, right, up, left, down",
+    "clean": "222666888444222",
+    "real": "262426268686848444222",
+    "want": {
+     "clean": "druld: a small path going down, right, up, left, down.",
+     "real": "druld: a real small path going down, right, up, left, down.",
+     "own": "druld: 222666888444222"
+    },
+    "got": {
+     "clean": "drdld: a small path going down, right, down, left, down.",
+     "real": "drdld: a real small path going down, right, down, left, down.",
+     "own": "drdld: 222666222444222"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going down, right, down, left",
+    "clean": "222222666666222222444444",
+    "real": "26242222666862662624222244424844",
+    "want": {
+     "clean": "drdl: a big path going down, right, down, left.",
+     "real": "drdl: a real big path going down, right, down, left.",
+     "own": "drdl: 222222666666222222444444"
+    },
+    "got": {
+     "clean": "drdl: a real big path going down, right, down, left.",
+     "real": "drdl: a real big path going down, right, down, left.",
+     "own": "drdl: 222222666666222222444444"
+    },
+    "kind": {
+     "clean": "real wrong",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": true,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going right, up, left, down, right",
+    "clean": "666666888888444444222222666666",
+    "real": "62686666868488884444842422222262686666",
+    "want": {
+     "clean": "ruldr: a big path going right, up, left, down, right.",
+     "real": "ruldr: a real big path going right, up, left, down, right.",
+     "own": "ruldr: 666666888888444444222222666666"
+    },
+    "got": {
+     "clean": "rul: a real big left hook going right.",
+     "real": "ruldr: a real big left square going right.",
+     "own": "ruldr: 666666888888444444222222666666"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": true,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going right, up, right, up, right",
+    "clean": "666666888888666666888888666666",
+    "real": "668626668888886666268688886848666666",
+    "want": {
+     "clean": "rurur: a big path going right, up, right, up, right.",
+     "real": "rurur: a real big path going right, up, right, up, right.",
+     "own": "rurur: 666666888888666666888888666666"
+    },
+    "got": {
+     "clean": "rurur: a big path going right, up, right, up, right.",
+     "real": "rulur: a real big path going right, up, right, up, right.",
+     "own": "rurur: 666666888888666666888888666666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "other",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going up, right, down, left, up",
+    "clean": "888888666666222222444444888888",
+    "real": "8888886666662222624244248444888888",
+    "want": {
+     "clean": "urdlu: a big path going up, right, down, left, up.",
+     "real": "urdlu: a real big path going up, right, down, left, up.",
+     "own": "urdlu: 888888666666222222444444888888"
+    },
+    "got": {
+     "clean": "urdlu: a big right square going up.",
+     "real": "urdlu: a real big right square going up.",
+     "own": "urdlu: 888888666666222222444444888888"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going down, right, up, right",
+    "clean": "222222666666888888666666",
+    "real": "22222266268666888888666666",
+    "want": {
+     "clean": "drur: a big path going down, right, up, right.",
+     "real": "drur: a real big path going down, right, up, right.",
+     "own": "drur: 222222666666888888666666"
+    },
+    "got": {
+     "clean": "drur: a big path going down, right, down, right.",
+     "real": "drur: a real big path going down, right, down, right.",
+     "own": "drur: 222222666666888888666666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going down, left, up, left, up",
+    "clean": "22224444888844448888",
+    "real": "2222444488684844448888",
+    "want": {
+     "clean": "dlulu: a medium path going down, left, up, left, up.",
+     "real": "dlulu: a real medium path going down, left, up, left, up.",
+     "own": "dlulu: 22224444888844448888"
+    },
+    "got": {
+     "clean": "dlulu: a real medium path going down, left, up, left, up.",
+     "real": "dlulu: a real medium path going down, left, up, left, up.",
+     "own": "dlulu: 222444888444888"
+    },
+    "kind": {
+     "clean": "real wrong",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": true,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going down, right, up, left, down",
+    "clean": "22226666888844442222",
+    "real": "222266668848684444224262",
+    "want": {
+     "clean": "druld: a medium path going down, right, up, left, down.",
+     "real": "druld: a real medium path going down, right, up, left, down.",
+     "own": "druld: 22226666888844442222"
+    },
+    "got": {
+     "clean": "drdld: a medium path going down, right, down, left, down.",
+     "real": "drdld: a real medium path going down, left, down, right, down.",
+     "own": "drdld: 22226666222244442222"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going left, down, right, up, right",
+    "clean": "444222666888666",
+    "real": "44422266688868626",
+    "want": {
+     "clean": "ldrur: a small path going left, down, right, up, right.",
+     "real": "ldrur: a real small path going left, down, right, up, right.",
+     "own": "ldrur: 444222666888666"
+    },
+    "got": {
+     "clean": "ldr: a real medium left hook going left.",
+     "real": "ldrur: a real small path going left, down, right, down.",
+     "own": "ldrur: 444222666888666"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": true,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going up, right, up, left, up",
+    "clean": "888888666666888888444444888888",
+    "real": "88888866666686848888444444888888",
+    "want": {
+     "clean": "urulu: a big path going up, right, up, left, up.",
+     "real": "urulu: a real big path going up, right, up, left, up.",
+     "own": "urulu: 888888666666888888444444888888"
+    },
+    "got": {
+     "clean": "urulu: a big zigzag going up.",
+     "real": "urulu: a real big path going up, right, up, right, up.",
+     "own": "urulu: 888888666666888888444444888888"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   }
+  ],
+  "2": [
+   {
+    "group": "held-back picture",
+    "name": "a small right corner going right",
+    "clean": "666222",
+    "real": "68626222",
+    "want": {
+     "clean": "rd: a small right corner going right.",
+     "real": "rd: a real small right corner going right.",
+     "own": "rd: 666222"
+    },
+    "got": {
+     "clean": "rd: a small right corner going right.",
+     "real": "rd: a real small right corner going right.",
+     "own": "rd: 666222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small left hook going up",
+    "clean": "888444222",
+    "real": "88844424262",
+    "want": {
+     "clean": "uld: a small left hook going up.",
+     "real": "uld: a real small left hook going up.",
+     "own": "uld: 888444222"
+    },
+    "got": {
+     "clean": "uld: a small left hook going up.",
+     "real": "uld: a real small left hook going up.",
+     "own": "uld: 884422"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small right hook going left",
+    "clean": "444888666",
+    "real": "44488868626",
+    "want": {
+     "clean": "lur: a small right hook going left.",
+     "real": "lur: a real small right hook going left.",
+     "own": "lur: 444888666"
+    },
+    "got": {
+     "clean": "lur: a small right hook going left.",
+     "real": "lur: a real small right hook going left.",
+     "own": "lur: 444888666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small left square going down",
+    "clean": "222666888444",
+    "real": "26242666888444",
+    "want": {
+     "clean": "drul: a small left square going down.",
+     "real": "drul: a real small left square going down.",
+     "own": "drul: 222666888444"
+    },
+    "got": {
+     "clean": "drul: a small right square going down.",
+     "real": "drul: a real small right square going down.",
+     "own": "drul: 222666888444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium right hook going right",
+    "clean": "666622224444",
+    "real": "6626862624224444",
+    "want": {
+     "clean": "rdl: a medium right hook going right.",
+     "real": "rdl: a real medium right hook going right.",
+     "own": "rdl: 666622224444"
+    },
+    "got": {
+     "clean": "rdl: a real medium right hook going right.",
+     "real": "rdl: a real medium right hook going right.",
+     "own": "rdl: 666666222222444444"
+    },
+    "kind": {
+     "clean": "real wrong",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": true,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium left square going up",
+    "clean": "8888444422226666",
+    "real": "868488444422226666",
+    "want": {
+     "clean": "uldr: a medium left square going up.",
+     "real": "uldr: a real medium left square going up.",
+     "own": "uldr: 8888444422226666"
+    },
+    "got": {
+     "clean": "uldr: a medium left square going up.",
+     "real": "uldr: a real medium left square going up.",
+     "own": "uldr: 8888444422226666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium right square going left",
+    "clean": "4444888866662222",
+    "real": "4248448888662686262422",
+    "want": {
+     "clean": "lurd: a medium right square going left.",
+     "real": "lurd: a real medium right square going left.",
+     "own": "lurd: 4444888866662222"
+    },
+    "got": {
+     "clean": "lurd: a medium right square going up.",
+     "real": "ldrd: a real medium path going left, down, right, down.",
+     "own": "ldrd: 444444222222666666222222"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium zigzag going down",
+    "clean": "2222666622226666",
+    "real": "22226666262422626866",
+    "want": {
+     "clean": "drdr: a medium zigzag going down.",
+     "real": "drdr: a real medium zigzag going down.",
+     "own": "drdr: 2222666622226666"
+    },
+    "got": {
+     "clean": "drdr: a big path going down, left, down.",
+     "real": "drdr: a real medium path going down, right, down.",
+     "own": "drdr: 2222666622226666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big line going left",
+    "clean": "444444",
+    "real": "44424844",
+    "want": {
+     "clean": "l: a big line going left.",
+     "real": "l: a real big line going left.",
+     "own": "l: 444444"
+    },
+    "got": {
+     "clean": "l: a medium line going left.",
+     "real": "l: a real medium line going left.",
+     "own": "l: 4444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big left corner going down",
+    "clean": "222222666666",
+    "real": "22262422666666",
+    "want": {
+     "clean": "dr: a big left corner going down.",
+     "real": "dr: a real big left corner going down.",
+     "own": "dr: 222222666666"
+    },
+    "got": {
+     "clean": "dr: a medium left corner going down.",
+     "real": "dr: a real big left corner going down.",
+     "own": "dr: 22226666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big right square going right",
+    "clean": "666666222222444444888888",
+    "real": "6666662222426242484444888888",
+    "want": {
+     "clean": "rdlu: a big right square going right.",
+     "real": "rdlu: a real big right square going right.",
+     "own": "rdlu: 666666222222444444888888"
+    },
+    "got": {
+     "clean": "rdlu: a big left square going right.",
+     "real": "rdlu: a real big right hook going right.",
+     "own": "rdlu: 666666222222444444888888"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big zigzag going up",
+    "clean": "888888444444888888444444",
+    "real": "888848684442484484868888444444",
+    "want": {
+     "clean": "ulul: a big zigzag going up.",
+     "real": "ulul: a real big zigzag going up.",
+     "own": "ulul: 888888444444888888444444"
+    },
+    "got": {
+     "clean": "ulul: a big path going up, left, up, left, up.",
+     "real": "ulul: a real big path going up, left, up, left, up.",
+     "own": "ulul: 8888444488884444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium right corner going right",
+    "clean": "66662222",
+    "real": "6686262222",
+    "want": {
+     "clean": "rd: a medium right corner going right.",
+     "real": "rd: a real medium right corner going right.",
+     "own": "rd: 66662222"
+    },
+    "got": {
+     "clean": "rd: a medium right corner going right.",
+     "real": "rd: a real medium right corner going right.",
+     "own": "rd: 66662222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium left hook going up",
+    "clean": "888844442222",
+    "real": "8868484444224262",
+    "want": {
+     "clean": "uld: a medium left hook going up.",
+     "real": "uld: a real medium left hook going up.",
+     "own": "uld: 888844442222"
+    },
+    "got": {
+     "clean": "uld: a medium left hook going up.",
+     "real": "uld: a real medium left hook going up.",
+     "own": "uld: 888844442222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium right hook going left",
+    "clean": "444488886666",
+    "real": "448424884868662686",
+    "want": {
+     "clean": "lur: a medium right hook going left.",
+     "real": "lur: a real medium right hook going left.",
+     "own": "lur: 444488886666"
+    },
+    "got": {
+     "clean": "lur: a medium right hook going left.",
+     "real": "lur: a real medium right hook going left.",
+     "own": "lur: 444488886666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium left square going down",
+    "clean": "2222666688884444",
+    "real": "222266668684884444",
+    "want": {
+     "clean": "drul: a medium left square going down.",
+     "real": "drul: a real medium left square going down.",
+     "own": "drul: 2222666688884444"
+    },
+    "got": {
+     "clean": "drul: a medium left square going down.",
+     "real": "drul: a real medium left square going down.",
+     "own": "drul: 2222666688884444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big right hook going right",
+    "clean": "666666222222444444",
+    "real": "6668626622426222444444",
+    "want": {
+     "clean": "rdl: a big right hook going right.",
+     "real": "rdl: a real big right hook going right.",
+     "own": "rdl: 666666222222444444"
+    },
+    "got": {
+     "clean": "rdl: a big right hook going right.",
+     "real": "rdl: a real big right hook going right.",
+     "own": "rdl: 666666222222444444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big left square going up",
+    "clean": "888888444444222222666666",
+    "real": "88868488444444222222666666",
+    "want": {
+     "clean": "uldr: a big left square going up.",
+     "real": "uldr: a real big left square going up.",
+     "own": "uldr: 888888444444222222666666"
+    },
+    "got": {
+     "clean": "uldr: a big left hook going up.",
+     "real": "uldr: a real big left square going up.",
+     "own": "uldr: 888888444444222222666666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big right square going left",
+    "clean": "444444888888666666222222",
+    "real": "4444448848688866666622426222",
+    "want": {
+     "clean": "lurd: a big right square going left.",
+     "real": "lurd: a real big right square going left.",
+     "own": "lurd: 444444888888666666222222"
+    },
+    "got": {
+     "clean": "lurd: a big right hook going left.",
+     "real": "lurd: a real big right square going left.",
+     "own": "lurd: 444444888888666666222222"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big zigzag going down",
+    "clean": "222222666666222222666666",
+    "real": "2262422266666622222262686666",
+    "want": {
+     "clean": "drdr: a big zigzag going down.",
+     "real": "drdr: a real big zigzag going down.",
+     "own": "drdr: 222222666666222222666666"
+    },
+    "got": {
+     "clean": "drdr: a big path going down, left, down.",
+     "real": "drdr: a real big path going down, right, down.",
+     "own": "drdr: 222222666666222222666666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small line going left",
+    "clean": "444",
+    "real": "42484",
+    "want": {
+     "clean": "l: a small line going left.",
+     "real": "l: a real small line going left.",
+     "own": "l: 444"
+    },
+    "got": {
+     "clean": "l: a small line going left.",
+     "real": "l: a real small line going left.",
+     "own": "l: 444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small left corner going down",
+    "clean": "222666",
+    "real": "2426262686",
+    "want": {
+     "clean": "dr: a small left corner going down.",
+     "real": "dr: a real small left corner going down.",
+     "own": "dr: 222666"
+    },
+    "got": {
+     "clean": "dr: a small left corner going down.",
+     "real": "dr: a real small left corner going down.",
+     "own": "dr: 222666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small right square going right",
+    "clean": "666222444888",
+    "real": "66626242444888",
+    "want": {
+     "clean": "rdlu: a small right square going right.",
+     "real": "rdlu: a real small right square going right.",
+     "own": "rdlu: 666222444888"
+    },
+    "got": {
+     "clean": "rdlu: a small right square going right.",
+     "real": "rdlu: a real small right square going right.",
+     "own": "rdlu: 6666222444888"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small zigzag going up",
+    "clean": "888444888444",
+    "real": "868484842488848424",
+    "want": {
+     "clean": "ulul: a small zigzag going up.",
+     "real": "ulul: a real small zigzag going up.",
+     "own": "ulul: 888444888444"
+    },
+    "got": {
+     "clean": "ulul: a small path going up, left, up, left.",
+     "real": "ulul: a real small path going up, left, up, left.",
+     "own": "ulul: 888444888444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going up, right, up, right, down",
+    "clean": "888666888666222",
+    "real": "8684866686848666222",
+    "want": {
+     "clean": "ururd: a small path going up, right, up, right, down.",
+     "real": "ururd: a real small path going up, right, up, right, down.",
+     "own": "ururd: 888666888666222"
+    },
+    "got": {
+     "clean": "urd: a real medium right hook going up.",
+     "real": "urd: a real medium right hook going up.",
+     "own": "urdrd: 888666222666222"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": true,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going left, down, left, up",
+    "clean": "4444222244448888",
+    "real": "444422624244448888",
+    "want": {
+     "clean": "ldlu: a medium path going left, down, left, up.",
+     "real": "ldlu: a real medium path going left, down, left, up.",
+     "own": "ldlu: 4444222244448888"
+    },
+    "got": {
+     "clean": "ldlu: a medium path going left, down, left, up, left.",
+     "real": "ldlu: a real medium path going left, down, left, up, right.",
+     "own": "ldlu: 4444222244448888"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going down, right, up, left, down",
+    "clean": "222666888444222",
+    "real": "262426268686848444222",
+    "want": {
+     "clean": "druld: a small path going down, right, up, left, down.",
+     "real": "druld: a real small path going down, right, up, left, down.",
+     "own": "druld: 222666888444222"
+    },
+    "got": {
+     "clean": "druld: a small path going down, left, down, left, up.",
+     "real": "drdld: a real small path going down, left, down.",
+     "own": "druld: 222444888444222"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going down, right, down, left",
+    "clean": "222222666666222222444444",
+    "real": "26242222666862662624222244424844",
+    "want": {
+     "clean": "drdl: a big path going down, right, down, left.",
+     "real": "drdl: a real big path going down, right, down, left.",
+     "own": "drdl: 222222666666222222444444"
+    },
+    "got": {
+     "clean": "drdl: a big right corner going down.",
+     "real": "dldr: a real big path going down, left, down, right, down.",
+     "own": "dldr: 2222444422226666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going right, up, left, down, right",
+    "clean": "666666888888444444222222666666",
+    "real": "62686666868488884444842422222262686666",
+    "want": {
+     "clean": "ruldr: a big path going right, up, left, down, right.",
+     "real": "ruldr: a real big path going right, up, left, down, right.",
+     "own": "ruldr: 666666888888444444222222666666"
+    },
+    "got": {
+     "clean": "ruldr: a big left hook going right.",
+     "real": "ruldr: a real big path going right, down, right, up, right.",
+     "own": "ruldlu: 666666888888444444888888444444222222"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": false
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going right, up, right, up, right",
+    "clean": "666666888888666666888888666666",
+    "real": "668626668888886666268688886848666666",
+    "want": {
+     "clean": "rurur: a big path going right, up, right, up, right.",
+     "real": "rurur: a real big path going right, up, right, up, right.",
+     "own": "rurur: 666666888888666666888888666666"
+    },
+    "got": {
+     "clean": "rurur: a big path going right, up, right, up, right.",
+     "real": "rurur: a real big path going right, up, right, up, right.",
+     "own": "rurur: 666666888888666666888888666666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going up, right, down, left, up",
+    "clean": "888888666666222222444444888888",
+    "real": "8888886666662222624244248444888888",
+    "want": {
+     "clean": "urdlu: a big path going up, right, down, left, up.",
+     "real": "urdlu: a real big path going up, right, down, left, up.",
+     "own": "urdlu: 888888666666222222444444888888"
+    },
+    "got": {
+     "clean": "urdlu: a big path going up, right, up, right, up.",
+     "real": "ulul: a real big path going up, left, up, left, up.",
+     "own": "urdlu: 888888666666888888444444222222"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going down, right, up, right",
+    "clean": "222222666666888888666666",
+    "real": "22222266268666888888666666",
+    "want": {
+     "clean": "drur: a big path going down, right, up, right.",
+     "real": "drur: a real big path going down, right, up, right.",
+     "own": "drur: 222222666666888888666666"
+    },
+    "got": {
+     "clean": "drur: a big path going down, right, up, right, up.",
+     "real": "drur: a real big path going down, right, up, right, up.",
+     "own": "drur: 222222666666888888666666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going down, left, up, left, up",
+    "clean": "22224444888844448888",
+    "real": "2222444488684844448888",
+    "want": {
+     "clean": "dlulu: a medium path going down, left, up, left, up.",
+     "real": "dlulu: a real medium path going down, left, up, left, up.",
+     "own": "dlulu: 22224444888844448888"
+    },
+    "got": {
+     "clean": "dlulu: a big path going down, left, up, left, up.",
+     "real": "dlulu: a real medium path going down, left, up, left, up.",
+     "own": "dlulu: 222222444444888888444444888888"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going down, right, up, left, down",
+    "clean": "22226666888844442222",
+    "real": "222266668848684444224262",
+    "want": {
+     "clean": "druld: a medium path going down, right, up, left, down.",
+     "real": "druld: a real medium path going down, right, up, left, down.",
+     "own": "druld: 22226666888844442222"
+    },
+    "got": {
+     "clean": "druld: a medium path going down, left, down.",
+     "real": "druld: a real medium path going down, left, up, left, up.",
+     "own": "druld: 22226666888844442222"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going left, down, right, up, right",
+    "clean": "444222666888666",
+    "real": "44422266688868626",
+    "want": {
+     "clean": "ldrur: a small path going left, down, right, up, right.",
+     "real": "ldrur: a real small path going left, down, right, up, right.",
+     "own": "ldrur: 444222666888666"
+    },
+    "got": {
+     "clean": "ldrur: a small right square going left.",
+     "real": "ldrur: a real small right square going left.",
+     "own": "ldrur: 444222666888666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going up, right, up, left, up",
+    "clean": "888888666666888888444444888888",
+    "real": "88888866666686848888444444888888",
+    "want": {
+     "clean": "urulu: a big path going up, right, up, left, up.",
+     "real": "urulu: a real big path going up, right, up, left, up.",
+     "own": "urulu: 888888666666888888444444888888"
+    },
+    "got": {
+     "clean": "ululu: a big path going up, left, up, left, up.",
+     "real": "ululu: a big path going up, left, up, left, up.",
+     "own": "ululu: 888888444444888888444444888888"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": false
+    },
+    "legs_right": {
+     "clean": false,
+     "real": false,
+     "own": false
+    }
+   }
+  ],
+  "3": [
+   {
+    "group": "held-back picture",
+    "name": "a small right corner going right",
+    "clean": "666222",
+    "real": "68626222",
+    "want": {
+     "clean": "rd: a small right corner going right.",
+     "real": "rd: a real small right corner going right.",
+     "own": "rd: 666222"
+    },
+    "got": {
+     "clean": "rd: a small right corner going right.",
+     "real": "rd: a real small left corner going right.",
+     "own": "rd: 666222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small left hook going up",
+    "clean": "888444222",
+    "real": "88844424262",
+    "want": {
+     "clean": "uld: a small left hook going up.",
+     "real": "uld: a real small left hook going up.",
+     "own": "uld: 888444222"
+    },
+    "got": {
+     "clean": "uld: a small left hook going up.",
+     "real": "uld: a real small left hook going up.",
+     "own": "uld: 888444222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small right hook going left",
+    "clean": "444888666",
+    "real": "44488868626",
+    "want": {
+     "clean": "lur: a small right hook going left.",
+     "real": "lur: a real small right hook going left.",
+     "own": "lur: 444888666"
+    },
+    "got": {
+     "clean": "lur: a small right hook going left.",
+     "real": "lur: a real small right hook going left.",
+     "own": "lur: 444888666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a small left square going down",
+    "clean": "222666888444",
+    "real": "26242666888444",
+    "want": {
+     "clean": "drul: a small left square going down.",
+     "real": "drul: a real small left square going down.",
+     "own": "drul: 222666888444"
+    },
+    "got": {
+     "clean": "drul: a small left square going down.",
+     "real": "drul: a real small left square going down.",
+     "own": "drul: 222666888444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium right hook going right",
+    "clean": "666622224444",
+    "real": "6626862624224444",
+    "want": {
+     "clean": "rdl: a medium right hook going right.",
+     "real": "rdl: a real medium right hook going right.",
+     "own": "rdl: 666622224444"
+    },
+    "got": {
+     "clean": "rdl: a medium right hook going right.",
+     "real": "rdl: a real medium right hook going right.",
+     "own": "rdl: 666222444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium left square going up",
+    "clean": "8888444422226666",
+    "real": "868488444422226666",
+    "want": {
+     "clean": "uldr: a medium left square going up.",
+     "real": "uldr: a real medium left square going up.",
+     "own": "uldr: 8888444422226666"
+    },
+    "got": {
+     "clean": "uldr: a medium left square going up.",
+     "real": "uldr: a real medium left square going up.",
+     "own": "uldr: 8888444422226666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium right square going left",
+    "clean": "4444888866662222",
+    "real": "4248448888662686262422",
+    "want": {
+     "clean": "lurd: a medium right square going left.",
+     "real": "lurd: a real medium right square going left.",
+     "own": "lurd: 4444888866662222"
+    },
+    "got": {
+     "clean": "lurd: a medium right square going left.",
+     "real": "lurd: a real medium right square going left.",
+     "own": "lurd: 4444888866662222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a medium zigzag going down",
+    "clean": "2222666622226666",
+    "real": "22226666262422626866",
+    "want": {
+     "clean": "drdr: a medium zigzag going down.",
+     "real": "drdr: a real medium zigzag going down.",
+     "own": "drdr: 2222666622226666"
+    },
+    "got": {
+     "clean": "drdr: a medium zigzag going down.",
+     "real": "drdr: a real medium zigzag going down.",
+     "own": "drdr: 222666222666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big line going left",
+    "clean": "444444",
+    "real": "44424844",
+    "want": {
+     "clean": "l: a big line going left.",
+     "real": "l: a real big line going left.",
+     "own": "l: 444444"
+    },
+    "got": {
+     "clean": "l: a big line going left.",
+     "real": "l: a real big line going left.",
+     "own": "l: 4444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big left corner going down",
+    "clean": "222222666666",
+    "real": "22262422666666",
+    "want": {
+     "clean": "dr: a big left corner going down.",
+     "real": "dr: a real big left corner going down.",
+     "own": "dr: 222222666666"
+    },
+    "got": {
+     "clean": "dr: a big left corner going down.",
+     "real": "dr: a real big left corner going down.",
+     "own": "dr: 222222666666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big right square going right",
+    "clean": "666666222222444444888888",
+    "real": "6666662222426242484444888888",
+    "want": {
+     "clean": "rdlu: a big right square going right.",
+     "real": "rdlu: a real big right square going right.",
+     "own": "rdlu: 666666222222444444888888"
+    },
+    "got": {
+     "clean": "rdlu: a big right square going right.",
+     "real": "rdlu: a real big right square going right.",
+     "own": "rdlu: 666666222222444444888888"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "held-back picture",
+    "name": "a big zigzag going up",
+    "clean": "888888444444888888444444",
+    "real": "888848684442484484868888444444",
+    "want": {
+     "clean": "ulul: a big zigzag going up.",
+     "real": "ulul: a real big zigzag going up.",
+     "own": "ulul: 888888444444888888444444"
+    },
+    "got": {
+     "clean": "ulul: a big zigzag going up.",
+     "real": "ulul: a real big zigzag going up.",
+     "own": "ulul: 888888444444888888444444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium right corner going right",
+    "clean": "66662222",
+    "real": "6686262222",
+    "want": {
+     "clean": "rd: a medium right corner going right.",
+     "real": "rd: a real medium right corner going right.",
+     "own": "rd: 66662222"
+    },
+    "got": {
+     "clean": "rd: a medium right corner going right.",
+     "real": "rd: a real medium right corner going right.",
+     "own": "rd: 66662222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium left hook going up",
+    "clean": "888844442222",
+    "real": "8868484444224262",
+    "want": {
+     "clean": "uld: a medium left hook going up.",
+     "real": "uld: a real medium left hook going up.",
+     "own": "uld: 888844442222"
+    },
+    "got": {
+     "clean": "uld: a medium left hook going up.",
+     "real": "uld: a real medium left hook going up.",
+     "own": "uld: 888444222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium right hook going left",
+    "clean": "444488886666",
+    "real": "448424884868662686",
+    "want": {
+     "clean": "lur: a medium right hook going left.",
+     "real": "lur: a real medium right hook going left.",
+     "own": "lur: 444488886666"
+    },
+    "got": {
+     "clean": "lur: a medium right hook going left.",
+     "real": "lur: a real medium right hook going left.",
+     "own": "lur: 444488886666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a medium left square going down",
+    "clean": "2222666688884444",
+    "real": "222266668684884444",
+    "want": {
+     "clean": "drul: a medium left square going down.",
+     "real": "drul: a real medium left square going down.",
+     "own": "drul: 2222666688884444"
+    },
+    "got": {
+     "clean": "drul: a medium left square going down.",
+     "real": "drul: a real medium left square going down.",
+     "own": "drul: 2222666688884444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big right hook going right",
+    "clean": "666666222222444444",
+    "real": "6668626622426222444444",
+    "want": {
+     "clean": "rdl: a big right hook going right.",
+     "real": "rdl: a real big right hook going right.",
+     "own": "rdl: 666666222222444444"
+    },
+    "got": {
+     "clean": "rdl: a big right hook going right.",
+     "real": "rdl: a real big right hook going right.",
+     "own": "rdl: 666666222222444444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big left square going up",
+    "clean": "888888444444222222666666",
+    "real": "88868488444444222222666666",
+    "want": {
+     "clean": "uldr: a big left square going up.",
+     "real": "uldr: a real big left square going up.",
+     "own": "uldr: 888888444444222222666666"
+    },
+    "got": {
+     "clean": "uldr: a big left square going up.",
+     "real": "uldr: a real big left square going up.",
+     "own": "uldr: 888888444444222222666666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big right square going left",
+    "clean": "444444888888666666222222",
+    "real": "4444448848688866666622426222",
+    "want": {
+     "clean": "lurd: a big right square going left.",
+     "real": "lurd: a real big right square going left.",
+     "own": "lurd: 444444888888666666222222"
+    },
+    "got": {
+     "clean": "lurd: a big right square going left.",
+     "real": "lurd: a real big right square going left.",
+     "own": "lurd: 444444888888666666222222"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a big zigzag going down",
+    "clean": "222222666666222222666666",
+    "real": "2262422266666622222262686666",
+    "want": {
+     "clean": "drdr: a big zigzag going down.",
+     "real": "drdr: a real big zigzag going down.",
+     "own": "drdr: 222222666666222222666666"
+    },
+    "got": {
+     "clean": "drdr: a big zigzag going down.",
+     "real": "drdr: a real big zigzag going down.",
+     "own": "drdr: 222222666666222222666666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small line going left",
+    "clean": "444",
+    "real": "42484",
+    "want": {
+     "clean": "l: a small line going left.",
+     "real": "l: a real small line going left.",
+     "own": "l: 444"
+    },
+    "got": {
+     "clean": "l: a small line going left.",
+     "real": "l: a real small line going left.",
+     "own": "l: 444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small left corner going down",
+    "clean": "222666",
+    "real": "2426262686",
+    "want": {
+     "clean": "dr: a small left corner going down.",
+     "real": "dr: a real small left corner going down.",
+     "own": "dr: 222666"
+    },
+    "got": {
+     "clean": "dr: a small left corner going down.",
+     "real": "dr: a real small left corner going down.",
+     "own": "dr: 222666"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small right square going right",
+    "clean": "666222444888",
+    "real": "66626242444888",
+    "want": {
+     "clean": "rdlu: a small right square going right.",
+     "real": "rdlu: a real small right square going right.",
+     "own": "rdlu: 666222444888"
+    },
+    "got": {
+     "clean": "rdlu: a small right square going right.",
+     "real": "rdlu: a real small right square going right.",
+     "own": "rdlu: 666222444888"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised picture",
+    "name": "a small zigzag going up",
+    "clean": "888444888444",
+    "real": "868484842488848424",
+    "want": {
+     "clean": "ulul: a small zigzag going up.",
+     "real": "ulul: a real small zigzag going up.",
+     "own": "ulul: 888444888444"
+    },
+    "got": {
+     "clean": "ulul: a small zigzag going up.",
+     "real": "ulul: a real medium zigzag going up.",
+     "own": "ulul: 888444888444"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going up, right, up, right, down",
+    "clean": "888666888666222",
+    "real": "8684866686848666222",
+    "want": {
+     "clean": "ururd: a small path going up, right, up, right, down.",
+     "real": "ururd: a real small path going up, right, up, right, down.",
+     "own": "ururd: 888666888666222"
+    },
+    "got": {
+     "clean": "ururd: a small path going up, right, up, right, up.",
+     "real": "ururd: a real small path going up, right, up, right, up.",
+     "own": "ururd: 88886666888866662222"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "these legs, other lengths"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going left, down, left, up",
+    "clean": "4444222244448888",
+    "real": "444422624244448888",
+    "want": {
+     "clean": "ldlu: a medium path going left, down, left, up.",
+     "real": "ldlu: a real medium path going left, down, left, up.",
+     "own": "ldlu: 4444222244448888"
+    },
+    "got": {
+     "clean": "ldlu: a medium path going left, down, left, up.",
+     "real": "ldlu: a real medium path going left, down, left, down.",
+     "own": "ldlu: 4444222244448888"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going down, right, up, left, down",
+    "clean": "222666888444222",
+    "real": "262426268686848444222",
+    "want": {
+     "clean": "druld: a small path going down, right, up, left, down.",
+     "real": "druld: a real small path going down, right, up, left, down.",
+     "own": "druld: 222666888444222"
+    },
+    "got": {
+     "clean": "dluld: a small path going down, right, up, right, up.",
+     "real": "dluld: a real small path going down, right, down, left, down.",
+     "own": "druld: 222666888444222"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "other",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": false,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going down, right, down, left",
+    "clean": "222222666666222222444444",
+    "real": "26242222666862662624222244424844",
+    "want": {
+     "clean": "drdl: a big path going down, right, down, left.",
+     "real": "drdl: a real big path going down, right, down, left.",
+     "own": "drdl: 222222666666222222444444"
+    },
+    "got": {
+     "clean": "drdl: a big path going down, right, down, left, down.",
+     "real": "drdl: a real big path going down, right, down, left, down.",
+     "own": "drdl: 222222666666222222444444"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going right, up, left, down, right",
+    "clean": "666666888888444444222222666666",
+    "real": "62686666868488884444842422222262686666",
+    "want": {
+     "clean": "ruldr: a big path going right, up, left, down, right.",
+     "real": "ruldr: a real big path going right, up, left, down, right.",
+     "own": "ruldr: 666666888888444444222222666666"
+    },
+    "got": {
+     "clean": "ruldr: a big path going right, up, right, down, left.",
+     "real": "ruldr: a real big path going right, down, left, down, right.",
+     "own": "ruldr: 666666888888444444222222666666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going right, up, right, up, right",
+    "clean": "666666888888666666888888666666",
+    "real": "668626668888886666268688886848666666",
+    "want": {
+     "clean": "rurur: a big path going right, up, right, up, right.",
+     "real": "rurur: a real big path going right, up, right, up, right.",
+     "own": "rurur: 666666888888666666888888666666"
+    },
+    "got": {
+     "clean": "rur: a big path going right, up, right, up.",
+     "real": "rurur: a real big path going right, up, right, up, right.",
+     "own": "rurur: 666666888888666666888888666666"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "right",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going up, right, down, left, up",
+    "clean": "888888666666222222444444888888",
+    "real": "8888886666662222624244248444888888",
+    "want": {
+     "clean": "urdlu: a big path going up, right, down, left, up.",
+     "real": "urdlu: a real big path going up, right, down, left, up.",
+     "own": "urdlu: 888888666666222222444444888888"
+    },
+    "got": {
+     "clean": "urdlu: a big path going up, right, up, left, up.",
+     "real": "uldlu: a real big path going up, right, up, left, down.",
+     "own": "urdlu: 888888666666222222444444888888"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "other",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going down, right, up, right",
+    "clean": "222222666666888888666666",
+    "real": "22222266268666888888666666",
+    "want": {
+     "clean": "drur: a big path going down, right, up, right.",
+     "real": "drur: a real big path going down, right, up, right.",
+     "own": "drur: 222222666666888888666666"
+    },
+    "got": {
+     "clean": "drur: a big path going down, right, up, right, up.",
+     "real": "drur: a real big path going down, right, up, right, up.",
+     "own": "drur: 222222666666888888666666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "legs right, name wrong",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going down, left, up, left, up",
+    "clean": "22224444888844448888",
+    "real": "2222444488684844448888",
+    "want": {
+     "clean": "dlulu: a medium path going down, left, up, left, up.",
+     "real": "dlulu: a real medium path going down, left, up, left, up.",
+     "own": "dlulu: 22224444888844448888"
+    },
+    "got": {
+     "clean": "dlu: a big right hook going down.",
+     "real": "dlu: a real big right hook going down.",
+     "own": "dlu: 222244448888"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a medium path going down, right, up, left, down",
+    "clean": "22226666888844442222",
+    "real": "222266668848684444224262",
+    "want": {
+     "clean": "druld: a medium path going down, right, up, left, down.",
+     "real": "druld: a real medium path going down, right, up, left, down.",
+     "own": "druld: 22226666888844442222"
+    },
+    "got": {
+     "clean": "dluld: a medium path going down, right, up, right, up.",
+     "real": "dluld: a real medium path going down, right, down, left, down.",
+     "own": "dluld: 22224444888844442222"
+    },
+    "kind": {
+     "clean": "other",
+     "real": "other",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": false,
+     "real": false,
+     "own": false
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a small path going left, down, right, up, right",
+    "clean": "444222666888666",
+    "real": "44422266688868626",
+    "want": {
+     "clean": "ldrur: a small path going left, down, right, up, right.",
+     "real": "ldrur: a real small path going left, down, right, up, right.",
+     "own": "ldrur: 444222666888666"
+    },
+    "got": {
+     "clean": "ldrur: a small path going left, up, right, up, right.",
+     "real": "lur: a real medium right hook going left.",
+     "own": "ldrur: 444222666888666"
+    },
+    "kind": {
+     "clean": "legs right, name wrong",
+     "real": "other",
+     "own": "right"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": false,
+     "own": true
+    }
+   },
+   {
+    "group": "practised path",
+    "name": "a big path going up, right, up, left, up",
+    "clean": "888888666666888888444444888888",
+    "real": "88888866666686848888444444888888",
+    "want": {
+     "clean": "urulu: a big path going up, right, up, left, up.",
+     "real": "urulu: a real big path going up, right, up, left, up.",
+     "own": "urulu: 888888666666888888444444888888"
+    },
+    "got": {
+     "clean": "urulu: a big path going up, right, up, left, up.",
+     "real": "urulu: a real big path going up, right, up, left, up.",
+     "own": "ululu: 888888444444888888444444888888"
+    },
+    "kind": {
+     "clean": "right",
+     "real": "right",
+     "own": "other legs"
+    },
+    "says_real": {
+     "clean": false,
+     "real": true
+    },
+    "legs_right": {
+     "clean": true,
+     "real": true,
+     "own": false
+    }
+   }
+  ]
+ }
+}

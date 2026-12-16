@@ -56,6 +56,8 @@ try-out of pilot 9's launch gate (start only if every selftest passes).
 - `p8_looklog.txt`, `p8_lookx.txt`: pilot 8's look: its 27 tally lines, and the list of the replies that were not
   right, from which `results/circuit_v1/pilot8_w9_cfb/real_look.json` was rebuilt on my machine (same sha256 as the
   machine's file).
+- `p9_looklog.txt`, `p9_lookx.txt`: the same for pilot 9's look (129 replies that were not right), from which
+  `results/circuit_v1/pilot9_w10_cfb/real_look.json` was rebuilt (same sha256 as the machine's file).
 - `cs1_logs.txt`: CS1's loss at twenty points through practice, for each task, arm and seed.
 - `agree_by_phase_v1.txt`: the first version of CJ1b's table of where the planner and the oracle differ; the later
   one is `results/draw_wish/agree_by_phase.txt`.

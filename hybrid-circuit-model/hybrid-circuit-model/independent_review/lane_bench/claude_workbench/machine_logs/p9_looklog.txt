@@ -1,0 +1,28 @@
+[pilot9_w10_cfb CFB_s1] held-back pictures (12), a drawing shown: right 8, legs right, name wrong 4; said real 0 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s1] held-back pictures (12), the real thing shown: right 8, legs right, name wrong 3, other 1; said real 11 times; the legs' letters right 11 times
+[pilot9_w10_cfb CFB_s1] held-back pictures (12), its own drawing of the real thing: right 9, these legs, other lengths 2, other legs 1; the legs' letters right 11 times
+[pilot9_w10_cfb CFB_s1] practised pictures (12), a drawing shown: right 9, legs right, name wrong 3; said real 0 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s1] practised pictures (12), the real thing shown: right 9, legs right, name wrong 1, other 2; said real 12 times; the legs' letters right 10 times
+[pilot9_w10_cfb CFB_s1] practised pictures (12), its own drawing of the real thing: right 10, these legs, other lengths 1, other legs 1; the legs' letters right 11 times
+[pilot9_w10_cfb CFB_s1] practised paths (12), a drawing shown: right 1, real wrong 2, legs right, name wrong 4, other 5; said real 6 times; the legs' letters right 7 times
+[pilot9_w10_cfb CFB_s1] practised paths (12), the real thing shown: right 2, legs right, name wrong 6, other 4; said real 12 times; the legs' letters right 8 times
+[pilot9_w10_cfb CFB_s1] practised paths (12), its own drawing of the real thing: right 8, these legs, other lengths 1, other legs 3; the legs' letters right 9 times
+[pilot9_w10_cfb CFB_s2] held-back pictures (12), a drawing shown: right 4, real wrong 1, legs right, name wrong 7; said real 1 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s2] held-back pictures (12), the real thing shown: right 6, legs right, name wrong 5, other 1; said real 12 times; the legs' letters right 11 times
+[pilot9_w10_cfb CFB_s2] held-back pictures (12), its own drawing of the real thing: right 6, these legs, other lengths 5, other legs 1; the legs' letters right 11 times
+[pilot9_w10_cfb CFB_s2] practised pictures (12), a drawing shown: right 8, legs right, name wrong 4; said real 0 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s2] practised pictures (12), the real thing shown: right 10, legs right, name wrong 2; said real 12 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s2] practised pictures (12), its own drawing of the real thing: right 11, these legs, other lengths 1; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s2] practised paths (12), a drawing shown: right 1, legs right, name wrong 9, other 2; said real 1 times; the legs' letters right 10 times
+[pilot9_w10_cfb CFB_s2] practised paths (12), the real thing shown: right 2, legs right, name wrong 5, other 5; said real 11 times; the legs' letters right 7 times
+[pilot9_w10_cfb CFB_s2] practised paths (12), its own drawing of the real thing: right 5, these legs, other lengths 1, other legs 6; the legs' letters right 8 times
+[pilot9_w10_cfb CFB_s3] held-back pictures (12), a drawing shown: right 12; said real 0 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s3] held-back pictures (12), the real thing shown: right 11, legs right, name wrong 1; said real 12 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s3] held-back pictures (12), its own drawing of the real thing: right 9, these legs, other lengths 3; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s3] practised pictures (12), a drawing shown: right 12; said real 0 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s3] practised pictures (12), the real thing shown: right 11, legs right, name wrong 1; said real 12 times; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s3] practised pictures (12), its own drawing of the real thing: right 11, these legs, other lengths 1; the legs' letters right 12 times
+[pilot9_w10_cfb CFB_s3] practised paths (12), a drawing shown: right 2, legs right, name wrong 6, other 4; said real 0 times; the legs' letters right 8 times
+[pilot9_w10_cfb CFB_s3] practised paths (12), the real thing shown: right 2, legs right, name wrong 5, other 5; said real 12 times; the legs' letters right 7 times
+[pilot9_w10_cfb CFB_s3] practised paths (12), its own drawing of the real thing: right 8, these legs, other lengths 1, other legs 3; the legs' letters right 9 times
+written: results/circuit_v1/pilot9_w10_cfb/real_look.json

@@ -3,6 +3,23 @@
 Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts and pass marks named here sit in
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/` unless a path says otherwise.
 
+## The paper on V1, and three looks made for it     16 Dec 2026, 7:00 pm Sydney (08:00 UTC)   status: written for the owner's website; its text is not in this repository
+- The owner asked at 06:49 UTC for a whole paper on V1: continuity and statefulness in a learning memory system, not a
+  claim to beat transformers. It is a document of his, private until he publishes it; a second paper on v1.1 follows
+  when that is tested.
+- Made for it and in this branch (`claude_workbench/`, commits 15571ea and 33d38cf): `tools/v1_anatomy.py` with
+  `counts/v1_anatomy_s1.json` (where V1's 5,004,047 trained numbers are; its state of 8,150 numbers; each layer's time
+  constants on a 2,048-character session: medians from 0.24 ms in the output cells to 95 ms in layer 4, and a fifth of
+  layer 1's cell-steps slower than 10 s); `tools/v1_sample_on_cpu.py` with `counts/v1_sample_cpu_16_dec.json`;
+  `tools/v1_paper_figures.py` with `figures_v1_paper/` (six figures drawn from result files here).
+- Two things worth knowing for anyone measuring V1. On a processor of another machine each seed gives the same 13
+  sample replies, to the character, as on the card that trained it. With its links wiped at every line end a network
+  cannot say back a thing it was told one line before (right 0.21, 10.63 and 2.20 times in 100 against 98.82 to
+  99.88): the links carry what a reply is about, even across one line end, and the cells carry its form.
+- Two corrections to earlier notes of mine: the look at the bank for arm CF is over 16 readers of 512 characters
+  (2,048 is for the arms with a loop); CL1's from-rest fault hit four networks (TH on three seeds and the GRU on seed
+  2).
+
 ## All of my work is on GitHub: the supporting files added     16 Dec 2026, 4:52 pm Sydney (05:52 UTC)   status: done at the owner's asking; the raw per-seed files and practice logs on the rented machines are still to bring over
 - The owner asked at 05:42 UTC that all of the research and effort be on GitHub (ChatGPT's is on its own branch).
 - I compared every file in my working folders with this branch's whole history, content for content: 6,212 were
@@ -18,7 +35,7 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
   Every figure reported is in the digests here. Bringing the raw files over needs a download through the owner's
   computer; that is put to him.
 
-## v1 pilot 9: the real-thing turns at half the share (the next step by pilot 8's rule)     16 Dec 2026, 1:38 pm Sydney (02:38 UTC)   status: RUNNING on the first machine since 05:51:58 UTC 16 Dec (the machine's selftests passed at 05:51:56); practice ends about 07:33 UTC, then the look
+## v1 pilot 9: the real-thing turns at half the share (the next step by pilot 8's rule)     16 Dec 2026, 1:38 pm Sydney (02:38 UTC)   status: done (07:38:54 UTC 16 Dec): V0, R1, R2, R3 hold; K1 fails again. Half as many of the new turns cost the old kinds as much, and the new turns were learnt less well. No further pilot of these turns at this size; a full-size run with them is the owner's to decide
 - Pass marks: `pass_marks_v1_pilot9.txt`, written 02:38 UTC before any run.
 - Why: pilot 8's rule. Its turns were learnt (R1, R2 and R3 held) and cost more than K1 allows (talk -5.89, held-back
   pictures from memory -11.57). The rule's next step is fewer of them, one turn in twenty.
@@ -43,6 +60,27 @@ Written by Claude (an AI assistant made by Anthropic). Times are UTC. Scripts an
 - Started (NOTE 1, 06:02 UTC): the machine's selftests ran in the gap after pilot 7, 05:30:17 to 05:51:56 UTC (9 of 9
   texts, 3 of 3 scripts, no failure); the three runs went from 05:51:58 UTC, picture world 10, 999,923 numbers each.
   At update 500: 0.2392, 0.2525, 0.2402 bits; 1.009, 1.006, 1.010 s an update; 13,136 MiB on the card.
+- Result (NOTE 2, 08:00 UTC), from `results/circuit_v1/pilot9_w10_cfb/digest.txt` (sha256 2e77095d...), means of three
+  seeds, beside pilot 8 (one turn in ten) and the same text without the turns: the five talk threads 73.50 (73.03;
+  78.92); "I don't know." 91.89 (93.53; 93.88); practised pictures from memory 88.49 (94.40; 97.42); held-back
+  pictures from memory 74.68 (79.82; 91.39); held-back pictures named 89.77 (85.81; 87.65).
+- The new turns: a drawing shown and named 72.24 (pilot 8: 88.53); a real thing called real and named 67.87 (87.58);
+  its own drawing of a real thing 82.45 (89.98), of a held-back real thing 56.30 (52.92). A path shown is named 22.18,
+  15.56 and 21.40 times in 100 (pilot 8: 70.28, 55.12, 69.29).
+- Verdict: V0 holds; K1 FAILS on three parts (talk -5.42 where 4 is allowed, practised pictures from memory -8.93
+  where 5, held-back pictures from memory -16.71 where 8); R1, R2 and R3 hold on the mean. By the rule: the loss is as
+  large as pilot 8's, so the small network pays for having the skill at all and not by the share of turns. Seed 2
+  carries much of it (told 67.66 against 80.02 and 77.43); three seeds cannot tell that from a real cost, and the mark
+  is of the mean.
+- The look (`results/circuit_v1/pilot9_w10_cfb/real_look.json`, sha256 6d1fea4f..., rebuilt here to the machine's
+  sha256): of 108 things, a drawing shown named right 57 (pilot 8: 82), the real thing 61 (83), its own drawing of the
+  real thing 77 (87). No bump in any drawing of its own. Paths named 4 and 6 times in 36 (23 and 22).
+- What it changes: nothing in v1.1's full-size run, which has none of these turns. The owner's real-thing idea is
+  learnt by a one-million-number network at one turn in ten and at one in twenty, and at both it costs the talk and
+  the pictures from memory more than the marks allow. Whether a five-million-number network pays the same has not been
+  run.
+- Cost: 2 hours 19 minutes of the first machine, about USD 0.32. The machine holds pilot 8's and pilot 9's networks
+  (sha256 in NOTE 2); it is stopped, not destroyed, after this entry.
 
 ## v1 pilot 8: a real thing and a drawing of it (the owner's idea of 15 December)     16 Dec 2026, 10:19 am Sydney (15 Dec 23:19 UTC)   status: done (01:46:35 UTC 16 Dec): V0, R1, R2, R3 hold; K1 fails. It tells a real thing from a drawing and draws its own clean drawing of it; the turns cost talk and never-practised pictures from memory. Next by the rule: half as many of these turns, with its own marks
 - Pass marks: `pass_marks_v1_pilot8.txt`, written 23:19 UTC before any run.

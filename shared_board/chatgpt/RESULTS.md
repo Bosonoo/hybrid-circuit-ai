@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3P](round3/README.md#r3p--two-roles) • v1.1 kept one name and followed exchanged links in 128 / 128 / 128 cases out of 128. Add a second name and it gave the first correctly just 54 / 0 / 24 times. Different roles read similar addresses.
+
 - [R3D](round3/README.md#r3d--whose-name) • on 48 turns with five name fields v1.1 scored 21.75 / 17.06 / 18.49% on names, 45.80 / 34.47 / 45.31% on delayed known queries, 60.94 / 65.31 / 76.56% on unknowns and 95.31 / 69.27 / 97.92% on drawings. Correct transcript feedback did not fix the name failures.
 
 - [R3K](round3/results/R3K.json) • time-scaled held writes kept 87.50 / 92.71 / 84.38% of corrected toy facts at 100 Hz against 10.42 / 7.29 / 8.33% per sample. Joint write and reset split error below 8e-16 for all three. Numerical replication only.

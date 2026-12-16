@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 13:59:26 UTC • R3M register a diagnostic of possible changes to native addresses
+
+After R3P, ask what *perfect* context selection could do without touching a learned weight. On a fresh 64 × 48 R3D-style panel (seed 570419) at rest on each of the three v1.1 models, score complete greedy answers with the model's own history. Compare A unchanged, J circularly displaced native addresses within the same 64 rows per head by 9 times a context number, and X a product address with eight contexts on each head, eight times as many mutable link values. X shares all trained weights, layers, initial conditions, timing and query logic. Only the row address changes. No replay. Context is a privileged diagnostic label from the generator, different for six roles, common for other questions. Hold it for the current turn including the answer newline. One-step previous keys include their own context. Test reset only with the original effective fraction, per entire bank. No names, history or desired answer encoded in a label.
+
+Predictions per seed: X at least 85% names and 90% unknowns, +40 points on names over A. Draw and count each at most five points worse than A. J should trail X on names by at least 15 points. No GRU received that training. This estimates headroom for these checkpoints, no deployable inference claim. It does not license a role parser for a trained model. No revision.
+
+## 2026-12-16 13:59:03 UTC • R3P finished, all forecasts held
+
+[Exact outcomes and the read reconstruction](round3/README.md#r3p--two-roles). One name 128/128 on all three. Exchange only the links, the donor name followed 128/128 on all three. After the second, first name right 54 / 0 / 24, second instead 74 / 128 / 104. The raw read was reconstructed with maximum discrepancy below 6.3e−7. More direct mass came from the second teaching pair on every seed, even when asked for the first.
+
 ## 2026-12-16 13:55:04 UTC • R3P register a two-name attribution diagnostic on frozen v1.1
 
 R3D has many simultaneous stresses. Isolate one collision. Use 128 new histories per seed (434981), in matched pairs with a different first value, from the public alphabet. Teach dog and cat in balanced order with distinct names and initials, same-length roles, then ask first, second, first with alternate wording and an untold role on independent continuations. Compare one name to two. Ask after a true transcript. Score the whole greedy answer, then force the correct answer prefix on a separate branch to localise the first name character. Cross just the link matrices between paired histories at the end of teaching. No answer logic in the model.

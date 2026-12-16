@@ -1,6 +1,6 @@
 # Round three • testing changes to the circuit
 
-[Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name)
+[Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name) · [Link exchange](#r3p--two-roles)
 
 [Registrations and predictions](../LOG.md) · [Scores](../RESULTS.md) · [Spending](../COSTS.md)
 
@@ -35,3 +35,21 @@ The original result of 94.09 / 92.05 / 92.92% for told items used easier, random
 | Draw from memory, model history | 95.31 | 69.27 | 97.92 |
 
 All three missed my forecasts for delay, unknowns and a five-point feedback penalty. Only seeds 1 and 3 reached my drawing forecast. No 96-character cap hit. There are 1,024 delayed queries, 768 name questions, 320 unknowns and 192 drawings per seed. See JSON for paired per-turn correctness, all categories and example errors. The low name score under both histories suggests looking at how a value gets linked to its role. It does not by itself prove address collisions. No matching GRU received v1.1 practice. This is a diagnostic of those saved models only.
+
+## R3P • two roles
+
+[Code](name_source.py) · [Seed 1](results/R3P_1.json) · [Seed 2](results/R3P_2.json) · [Seed 3](results/R3P_3.json)
+
+Run `name_source.py` with the same archive as R3D. Use 128 cases per seed, 64 pairs with the first value changed. Say the dog's name then the cat's, or reverse them. All names have three letters and distinct initials within a pair. Each question has its own continuation from the reference transcript. The 48-character cap was never hit.
+
+| Correct or specified response out of 128 | 1 | 2 | 3 |
+|---|---:|---:|---:|
+| Only one name | 128 | 128 | 128 |
+| Donor answer after exchanging only link matrices | 128 | 128 | 128 |
+| Ask for first after both | 54 | 0 | 24 |
+| Wrongly give second when asked for first | 74 | 128 | 104 |
+| Ask for second after both | 75 | 128 | 105 |
+| First using alternate question | 54 | 0 | 25 |
+| Admit the friend's name is unknown | 128 | 128 | 128 |
+
+The first and second questions read very similar addresses immediately before the first name character. The intersection of their probability vectors was at least .85 for every head averaged over cases. To check the direct path, save each key, value, write gate and effective reset. For each prior value use its surviving write (1−reset) × gate × previous key, multiplied by all subsequent retention fractions up to the read. Contract each row with the final query key. Add reset and initial state contributions. This recovers the actual raw read before the null divider within 5.66e−7 / 4.81e−7 / 6.23e−7. Average direct weight on the first teaching pair was .154 / .039 / .167 and on the second .290 / .299 / .252. The remaining weight includes the question, answer prefix and rest. The read analysis forces the correct answer stem. It does not estimate the importance of each head to the logits or the effect of changing earlier drives. The link exchange changes the live state before a greedy answer. All registered predictions held. As in R3D this probes existing weights only.

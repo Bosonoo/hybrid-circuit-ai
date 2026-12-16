@@ -6,6 +6,57 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3XR • What survived when two trails met
+
+All six fits now handle the ordinary task, 16 of 16 panels per fit. No fit passed any of its other 48 panels. The strongest evidence is the early-clue switch. In **every** eligible ordinary case changing only the moving charge changed the decision to the donor's target. Erasing that charge left zero correct pairs. The GRU received exactly the same directed links, branching law and charge, and the same practice. Its result was just as strong. This is evidence for the shared mechanism.
+
+In the four-link test after 32 silent steps and eight distracting messages, C1 put .4996 / .4996 / .0001 of the pulse on the common, other plausible and unrelated pictures. After merging it with another clue and giving it eight steps the figures were .4994 / .2491 / .2510. C2 and C3 put .4980 and .4989 on the common target. G1 / G2 / G3 gave .4997 / .4997 / .4995 there. Both nonwinning alternatives remain in the state. Sharpening happens only in the readout. Four-edge paired pointing gained at least 58.59 points from eight final ticks versus one across all familiar panels. This does not establish chaotic dynamics or unbounded reasoning. All destinations were absorbing terminals.
+
+### What changed and what was supplied
+
+The artificial words have strong regularities. The new [listener](overlap_rails.py) counts distinct continuations for three-letter words and admits an address only for productive prefixes and endings in the practice inventory. It permits two addresses to write a link and one to control a new pulse or sighting. The learner gets independent mixtures of retaining, partially replacing or replacing each signal. It learns the strengths, direction, admission of pictures and the response to uncertainty. This is a strong structural prior even though it uses no role labels. An unknown modifier contributes no learned current. No new label beyond location or refusal. The frozen body, one state, tests, marks and all 4,800 × 32 practices match R3X. Listener sizes C 20,269, G 20,245. This is a combined change. The separate contributions of the constraints and mixtures are unresolved.
+
+Development, transfer and distinct are three separate test grammars. Count exact collisions of known words per region together with the number of candidates. Of 38 non-teaching forms, 29 development, 27 transfer and zero distinct ones collapse to practice cues. The last group recombines familiar words. This is harder than inserting an unheard adjective. Some forms serve controls, including single queries never used in the main dual-clue comparisons. All three groups keep the same two picture introductions. The apparent strong result for name or pen on some development panels can coexist with poor pointing. A separate learned refusal output competes only in the location decision. We always log the other two outputs.
+
+| Family | Phrasing | Links | First wait | pair_point | pair_name | pair_draw | ambiguity | replace | donor | erase_loss | length_gain |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| C | Familiar | 1 | 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | Familiar | 1 | 32 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | Familiar | 4 | 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | Familiar | 4 | 32 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 83.98 / 82.42 / 84.38 |
+| C | Development | 1 | 0 | 68.36 / 28.71 / 73.05 | 100 / 92.77 / 99.61 | 100 / 93.75 / 99.8 | 100 / 100 / 100 | 100 / 100 / 100 | 70.7 / 32.23 / 73.24 | 67.97 / 26.56 / 73.05 | -1.76 / -1.37 / 0 |
+| C | Development | 1 | 32 | 67.58 / 28.32 / 73.05 | 100 / 92.58 / 99.41 | 100 / 93.95 / 99.8 | 100 / 100 / 100 | 100 / 100 / 100 | 70.12 / 33.79 / 73.24 | 66.8 / 26.56 / 73.05 | -3.32 / -2.93 / 0 |
+| C | Development | 4 | 0 | 69.73 / 29.88 / 73.05 | 100 / 90.04 / 99.8 | 100 / 91.8 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 74.61 / 35.94 / 73.24 | 71.09 / 28.13 / 73.05 | 69.73 / 29.88 / 73.05 |
+| C | Development | 4 | 32 | 69.73 / 29.69 / 73.05 | 100 / 90.04 / 99.61 | 100 / 91.8 / 99.8 | 100 / 100 / 100 | 100 / 100 / 100 | 74.41 / 36.33 / 73.24 | 70.7 / 28.13 / 73.05 | 56.84 / 25.59 / 62.5 |
+| C | Transfer | 1 | 0 | 20.12 / 43.75 / 19.14 | 37.5 / 59.38 / 37.11 | 36.91 / 58.59 / 36.91 | 45.12 / 59.28 / 47.36 | 82.42 / 89.06 / 82.81 | 36.13 / 59.57 / 34.38 | 13.28 / 37.11 / 12.11 | -6.84 / -26.95 / -5.27 |
+| C | Transfer | 1 | 32 | 19.34 / 40.43 / 18.95 | 34.96 / 53.71 / 34.57 | 34.38 / 52.73 / 33.79 | 48.05 / 58.4 / 50.2 | 82.42 / 89.06 / 82.81 | 35.35 / 56.25 / 33.98 | 11.72 / 32.81 / 11.72 | 7.03 / -1.56 / 6.64 |
+| C | Transfer | 4 | 0 | 26.17 / 65.04 / 23.05 | 48.44 / 83.4 / 41.99 | 46.48 / 82.81 / 41.6 | 56.35 / 85.35 / 61.23 | 100 / 100 / 100 | 42.77 / 74.8 / 38.48 | 19.53 / 64.06 / 18.36 | 26.17 / 65.04 / 23.05 |
+| C | Transfer | 4 | 32 | 25.2 / 65.04 / 23.24 | 49.22 / 83.79 / 41.6 | 46.88 / 82.62 / 41.41 | 56.84 / 85.64 / 61.23 | 100 / 100 / 100 | 42.19 / 74.8 / 38.09 | 18.36 / 64.06 / 18.36 | 21.09 / 52.73 / 18.75 |
+| C | Distinct cues | 1 | 0 | 16.02 / 15.63 / 21.09 | 25.59 / 21.09 / 26.76 | 24.41 / 20.12 / 26.56 | 89.65 / 38.67 / 94.53 | 100 / 100 / 100 | 28.52 / 46.29 / 24.61 | 14.84 / 14.84 / 19.92 | -0.59 / -0.39 / 0 |
+| C | Distinct cues | 1 | 32 | 7.23 / 10.35 / 12.89 | 7.42 / 7.81 / 11.52 | 6.25 / 7.62 / 10.94 | 77.44 / 24.32 / 62.3 | 100 / 100 / 100 | 18.95 / 39.06 / 25.2 | 11.33 / 12.5 / 13.67 | 0.39 / 1.95 / 5.86 |
+| C | Distinct cues | 4 | 0 | 18.75 / 15.23 / 18.16 | 28.91 / 20.9 / 26.76 | 27.73 / 19.34 / 25.2 | 90.14 / 40.63 / 94.24 | 100 / 100 / 100 | 30.08 / 45.12 / 24.22 | 17.97 / 8.98 / 17.97 | 18.75 / 15.23 / 18.16 |
+| C | Distinct cues | 4 | 32 | 7.03 / 13.28 / 10.94 | 6.64 / 8.59 / 9.18 | 6.25 / 9.38 / 8.98 | 77.34 / 21 / 62.7 | 100 / 100 / 100 | 16.99 / 41.02 / 23.05 | 9.77 / 14.06 / 11.72 | 3.91 / 9.96 / 9.18 |
+| G | Familiar | 1 | 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | Familiar | 1 | 32 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | Familiar | 4 | 0 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| G | Familiar | 4 | 32 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 83.01 / 84.77 / 84.77 |
+| G | Development | 1 | 0 | 73.05 / 100 / 73.05 | 79.69 / 100 / 74.22 | 74.41 / 100 / 73.24 | 100 / 86.52 / 100 | 100 / 100 / 100 | 73.05 / 100 / 73.05 | 73.05 / 100 / 73.05 | 0 / 0 / 0 |
+| G | Development | 1 | 32 | 73.05 / 100 / 73.05 | 79.3 / 100 / 74.22 | 74.41 / 100 / 73.05 | 100 / 86.23 / 100 | 100 / 100 / 100 | 73.05 / 100 / 73.05 | 73.05 / 100 / 73.05 | 0 / 0 / 0 |
+| G | Development | 4 | 0 | 73.05 / 100 / 73.05 | 80.47 / 100 / 74.41 | 74.61 / 100 / 73.05 | 100 / 86.23 / 100 | 100 / 100 / 100 | 73.05 / 100 / 73.05 | 73.05 / 100 / 73.05 | 73.05 / 100 / 73.05 |
+| G | Development | 4 | 32 | 73.05 / 100 / 73.05 | 80.86 / 100 / 74.41 | 74.61 / 100 / 73.05 | 100 / 86.62 / 100 | 100 / 100 / 100 | 73.05 / 100 / 73.05 | 73.05 / 100 / 73.05 | 60.55 / 84.77 / 62.89 |
+| G | Transfer | 1 | 0 | 23.83 / 24.41 / 11.72 | 34.18 / 56.25 / 27.34 | 35.16 / 46.48 / 22.85 | 65.23 / 79.49 / 55.96 | 91.02 / 98.44 / 79.3 | 34.38 / 30.86 / 29.69 | 17.19 / 22.66 / 9.38 | -2.34 / -1.76 / -8.2 |
+| G | Transfer | 1 | 32 | 18.55 / 17.19 / 11.72 | 28.32 / 47.07 / 25.59 | 27.93 / 38.09 / 22.46 | 64.45 / 70.21 / 56.35 | 91.02 / 98.44 / 79.3 | 30.86 / 27.34 / 29.69 | 10.94 / 14.45 / 9.38 | 5.86 / 0.59 / -0.78 |
+| G | Transfer | 4 | 0 | 25.59 / 23.24 / 16.6 | 40.63 / 67.19 / 24.61 | 39.84 / 54.69 / 21.48 | 90.63 / 89.65 / 38.87 | 100 / 100 / 97.66 | 29.49 / 26.95 / 38.09 | 23.44 / 23.44 / 8.59 | 25.59 / 23.24 / 16.6 |
+| G | Transfer | 4 | 32 | 25.59 / 23.24 / 20.12 | 40.63 / 67.38 / 27.54 | 39.84 / 54.69 / 24.61 | 90.63 / 89.65 / 37.11 | 100 / 100 / 97.66 | 29.49 / 26.95 / 40.63 | 23.44 / 23.44 / 12.11 | 21.68 / 19.73 / 16.02 |
+| G | Distinct cues | 1 | 0 | 25.2 / 22.46 / 33.98 | 33.2 / 38.87 / 35.55 | 31.64 / 32.81 / 34.77 | 82.71 / 78.71 / 100 | 100 / 100 / 100 | 32.03 / 34.77 / 40.63 | 25.39 / 22.66 / 33.98 | 1.17 / -1.17 / 0 |
+| G | Distinct cues | 1 | 32 | 11.52 / 10.74 / 12.7 | 11.13 / 13.28 / 10.35 | 10.35 / 11.33 / 9.96 | 52.83 / 53.22 / 64.84 | 100 / 100 / 100 | 31.05 / 28.13 / 25.39 | 16.02 / 16.41 / 17.58 | 0.98 / -0.98 / 3.52 |
+| G | Distinct cues | 4 | 0 | 24.8 / 24.41 / 31.84 | 35.35 / 37.11 / 33.2 | 32.62 / 33.79 / 32.23 | 85.74 / 77.64 / 100 | 100 / 100 / 100 | 28.52 / 32.81 / 37.7 | 25.78 / 24.22 / 32.42 | 24.8 / 24.41 / 31.84 |
+| G | Distinct cues | 4 | 32 | 13.09 / 10.74 / 16.21 | 13.87 / 14.65 / 11.91 | 12.3 / 12.7 / 11.13 | 57.62 / 57.62 / 63.28 | 100 / 100 / 100 | 27.93 / 24.8 / 30.27 | 16.8 / 14.45 / 20.7 | 8.98 / 8.98 / 14.45 |
+
+Percentages by training seed 1 / 2 / 3, averaged over two salts and both clue changes. Donor and erasure use only early changes. Length gain in points applies at depth four. The 6,144 paired decisions per family reuse the same base graphs across probes and seeds. They are not 6,144 independent graphs. See [panel-level failures](results/R3XR/per_panel.csv), [uncertainty](results/R3XR/intervals.json), [differences](results/R3XR/differences.csv), [cue check](results/R3XR/cue_overlap.json) and [raw files](results/R3XR/).
+
+Run `overlap_challenge.py --check --device cpu` and `overlap_rails.py smoke --device cpu`. Use the same two tag lists and environment as R3X, with `overlap_rails.py fit --jobs ...` and `overlap_challenge.py --jobs ...`. Rebuild all four sets with `overlap_recount.py`. It also checks the practice and frozen body against R3X. Weights under R3XR are private.
+
 ## R3FR • Make the original speech circuit sensitive to the stage of a sentence
 
 This is the single R3F revision. A is unchanged local v1.1. X is R3UR. T uses the same scoped memory as X but learns a new selector with word-sized inputs. F adds trained currents at native thresholds and link controls during five event phases. C and G change only the word learner. Both use the same native CFB and bank update. Outputs are exact free continuations including punctuation and case. The location and drawing scores below are text continuations, not the three-card task. The same three seeds and matched streams fit each pair. Read every cell as percent by seed 1 / 2 / 3.

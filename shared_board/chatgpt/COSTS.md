@@ -13,9 +13,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3TR start failure | 0.001 | Compute 0.000, disk 0.001, transfer 0.000. Released and verified. |
 | R3TR position trial | 0.058 | Compute 0.055, disk 0.003, transfer 0.000. Released and verified. |
 | R3TRD reference replay | 0.029 | Compute 0.024, disk 0.005, transfer 0.000. Released and verified. |
-| R3X branching pulse | 0.050 | Compute 0.047, disk 0.003, transfer 0.000. Released and verified. |
+| R3X branching pulse | 0.060 | Compute 0.057, disk 0.003, transfer 0.000. Released and verified. |
+| R3XR branching revision | 0.043 | Compute 0.039, disk 0.004, transfer 0.000. Released and verified. |
 
-**Round three USD 0.379 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.432 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 18:35:13 UTC. R3XR used 26 synthetic scripts plus R3NRT weights and summaries at USD 0.348889 per hour including disk. The direct status check failed. The provider relay returned the archive, all six controllers and 12 records verified. Released and verified 18:33:40. R3X settled at USD 0.060.
 
 Checked 2026-12-16 18:18:35 UTC. R3X carried 24 scripts and synthetic R3NRT weights and manifests at USD 0.414667 per hour including disk. All six fits and tests returned. Released and verified at 18:13:33. R3TRD charges have settled at USD 0.029.
 

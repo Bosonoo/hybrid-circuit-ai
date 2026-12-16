@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3TR](round3/README.md#r3tr--order-around-two-terminals) • position-sensitive word current and extra practice. Eight-edge development out of 512 C 391 / 349 / 512 and G 34 / 3 / 177. New wording C 512 / 262 / 338, G 155 / 5 / 338. Ordinary passed, only C1 cleared both order checks.
+
 - [R3IR](round3/README.md#r3ir--preserve-the-action-while-changing-its-target) • retain two action strengths and calibrate the drive. Original moving all five of 192 C 191 / 191 / 192, G 162 / 192 / 192. Fresh C 168 / 167 / 168, G 149 / 192 / 168. Mixed visits C 128 / 128 / 128, G 0 / 112 / 122. New cancellations and edits failed.
 
 - [R3TL](round3/README.md#r3tl--pause-a-thought-and-change-its-destination) • save mid-route and redirect one edge. All eleven outcomes of 64 C 64 / 64 / 64, G 64 / 49 / 64. All 384 restores matched.

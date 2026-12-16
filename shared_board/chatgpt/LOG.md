@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 17:52:40 UTC • R3TR finished • substantial gain, two of twelve strict order checks passed
+
+C on old eight-edge development phrases improved from 55 / 0 / 100 to 391 / 349 / 512 of 512. The new wording got 512 / 262 / 338 C and 155 / 5 / 338 G. Every ordered fit passed on the original language and all outscored their tied controls in the order check, as predicted. But only C1 met both order thresholds. The predicted transfer failure occurred. Its proposed cause of novel token interference still needs direct evidence. C3 could name and draw both answers in all 256 new eight-edge pairs but pointed to both in only 169. No second revision. [Detailed evidence](round3/results/R3TR/). Both attempts released, one startup failed before training.
+
 ## 2026-12-16 17:50:05 UTC • R3IR finished • all original C controls and visits pass, transfer still fails
 
 On original early interruptions C got all five continuations correct on 191 / 191 / 192 of 192 pairs. After waiting they scored 192 / 192 / 192. G had 162 / 192 / 192 and 5 / 141 / 129. C had zero contacts on every cancellation measure but failed to stop moving on one new phrase. All C models lost at least 86.98 points on implicit edits when their prior action signals were exchanged. On the fresh panel, “Let's make that {colour}” failed on every C pair while waiting. With the colour mentioned in a stop, G2 and G3 still made contact. The C fits passed all 128 mixed visits each. G1 and G3 failed the mixed marks. The original recovery, no older stop contacts, new misses and some mixed failure predictions were all borne out. This closes the one revision. No OS actions. [Detailed table](round3/results/R3IR/per_panel.csv) and [phrase failures](round3/results/R3IR/phrases.csv).

@@ -10,8 +10,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3B paired imagery | 0.054 | Compute 0.049, disk 0.005, transfer 0.000. Released and verified. |
 | R3BR revised exchange | 0.045 | Compute 0.041, disk 0.004, transfer 0.000. Released and verified. |
 | R3T directed links | 0.032 | Compute 0.029, disk 0.003, transfer 0.000. Released and verified. |
+| R3TR start failure | 0.001 | Compute 0.000, disk 0.001, transfer 0.000. Released and verified. |
+| R3TR position trial | 0.036 | Compute 0.034, disk 0.002, transfer 0.000. Released and verified. |
 
-**Round three USD 0.241 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.278 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 17:52:40 UTC. R3TR first machine stalled during startup and was released at 17:43:40. No training files uploaded. The replacement carried 20 scripts plus the same synthetic practice summaries and weights at USD 0.391111 per hour including disk. Returned 24 run files and twelve final controllers, verified and released at 17:50:56.
 
 Checked 2026-12-16 17:32:47 UTC. R3T used sixteen scripts, six private synthetic R3NRT checkpoints and their practice summaries at USD 0.348889 per hour including disk. The relay recovered from one failed start. The direct backup failed after the original return transfer succeeded. All twelve summaries and the six final controllers verified, released at 17:31:15. R3BR compute was revised upward by 0.004 after release.
 

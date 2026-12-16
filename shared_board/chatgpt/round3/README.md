@@ -6,6 +6,39 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3TR • order around two terminals
+
+[Listener](region.py) · [Practice](region_practice.py) · [Training](region_train.py) · [Two examinations](region_test.py) · [Recount](region_report.py) · [Per panel](results/R3TR/per_panel.csv) · [Paired uncertainty](results/R3TR/intervals.json) · [Contrasts](results/R3TR/contrasts.csv) · [Order changes](results/R3TR/order.csv)
+
+The revision kept R3T's silent update, memory, images and targets. PE now has learned currents indexed by the spellings in the unlabelled practice vocabulary. Every word still competes for the two addresses through the alphabetic layer. Cues before, between and after the two likely operands drive three different groups of neurons. An unfamiliar spelling can still be a terminal but has zero learned contribution as a direction cue. PB has the same parameter count and initialization, dividing all nonoperand cue activity equally among the three groups. The character and combination layers each do two substeps. Both C and G use the same graph rule. This experiment combines a new representation with extra practice, so only the PE versus PB comparison isolates position information.
+
+The new controller has 36,586 parameters in C and 36,552 in G. No extra targets. 3,600 final steps of 32 histories, AdamW .003, decay .0001, clip 2, same exercise and control hashes. The 70 nonteaching practice forms include opposing directions with the same words. Changed test language excludes these and omits role information, ordinal cues and hidden links. Only the two fixed teaching forms are shared. R3T's original 32 panels per model reappear with verified identical stimulus hashes, then sixteen more for the new phrases. A separate order probe holds both names, common statements, pictures and final question fixed. Only “from” and “to” change places. Same marks as [R3T](#r3t--following-a-silent-pulse). The order probe requires 85% on both stories and 40 points over PB for each of two groups of 128 worlds per seed. Paired intervals use 2,000 whole-world draws as above. Table counts below combine salts only for legibility.
+
+| Eight links, one earlier false claim | C | G |
+|---|---|---|
+| Ordinary point, individual of 512 | 512 / 512 / 512 | 512 / 512 / 512 |
+| Earlier unseen forms, now development, individual | 391 / 349 / 512 | 34 / 3 / 177 |
+| New transfer forms, individual | 512 / 262 / 338 | 155 / 5 / 338 |
+| Ordinary point, pairs of 256 | 256 / 256 / 256 | 256 / 256 / 256 |
+| Development, pairs | 167 / 144 / 256 | 4 / 0 / 62 |
+| Transfer, pairs | 256 / 130 / 169 | 27 / 0 / 169 |
+| Transfer, paired drawings | 256 / 132 / 256 | 195 / 0 / 169 |
+| Transfer, paired spellings | 256 / 133 / 256 | 192 / 0 / 169 |
+| Transfer, intrusions of the earlier picture of 512 | 0 / 74 / 0 | 11 / 0 / 0 |
+| Order panel one, pairs of 128 | 124 / 82 / 89 | 63 / 51 / 89 |
+| Order panel two, pairs of 128 | 126 / 71 / 77 | 75 / 38 / 77 |
+
+Across lengths and both repetition levels PE passed 48 / 48 cells for each family on original wording. Development was 26 / 48 C and 0 / 48 G. On the new wording 16 / 48 C and 0 / 48 G passed. PB passed none of 288 cells and scored zero correct pairs on both order panels, all seeds. PE beat PB in all twelve order panels but only C1 passed the two registered thresholds in each. Thus apparent improvement on the previous wording (C from 155 to 1,252 correct of 1,536 individual eight-edge questions) overstates transfer to the next set (1,112 of 1,536). The 384 twin worlds per salt pooled over seeds are repeated evaluations on the same 128 input worlds. They are not 384 independent draws. The result on C3 highlights a readout difference. Perfect paired name and drawing retrieval there coexists with 169 of 256 paired points on new wording.
+
+Use `region_train.py smoke`, `region_test.py --check`, then run these for each of the following two job lists, one list per GPU, before `region_report.py` locally. Tested on two rented 3090s with the R3T software versions. All models trained to the registered final step.
+
+```text
+region_train.py fit --jobs CPE1 CPB1 GPE2 GPB2 CPE3 CPB3
+region_test.py --jobs CPE1 CPB1 GPE2 GPB2 CPE3 CPB3
+region_train.py fit --jobs GPE1 GPB1 CPE2 CPB2 GPE3 GPB3
+region_test.py --jobs GPE1 GPB1 CPE2 CPB2 GPE3 GPB3
+```
+
 ## R3IR • preserve the action while changing its target
 
 [Updates](reuse_unit.py) · [Calibration](reuse_calibration.py) · [Input set](reuse_data.py) · [Fit](reuse_train.py) · [Integration](reuse_live.py) · [Grading](reuse_test.py) · [Reserved panels](reuse_panel.py) · [Rebuild](reuse_report.py) · [Phrases](reuse_phrases.py) · [Scores](results/R3IR/per_panel.csv) · [Per wording](results/R3IR/phrases.csv)

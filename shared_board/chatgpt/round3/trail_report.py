@@ -60,9 +60,10 @@ def export(path,rows):
         writer.writeheader()
         writer.writerows(rows)
 
-def assemble(code="R3T",salts=(134111,883213),suffix="PE",updates=2400,folder=None):
+def assemble(code="R3T",salts=(134111,883213),suffix="PE",updates=2400,folder=None,extra=()):
     folder=RESULTS/code if folder is None else folder
     cases=list(product(salts,(1,2,4,8),(False,True),(False,True)))
+    cases.extend(extra)
     markers={}
     practice={}
     sizes=[]
@@ -119,7 +120,7 @@ def assemble(code="R3T",salts=(134111,883213),suffix="PE",updates=2400,folder=No
             comparison["c_minus_g"]=series["G",*k[1:]]
         if e:
             comparison["echo_minus_once"]=series[*k[:-1],False]
-        if f:
+        if f==1:
             comparison["new_minus_known"]=series[*k[:-2],False,e]
         for pair,target in comparison.items():
             diff={z:series[k][z]-target[z] for z in

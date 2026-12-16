@@ -6,6 +6,62 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3O • Follow a remembered raster on a blank screen
+
+[World](ink_world.py) · [Current and hand](ink_hand.py) · [Practice](ink_fit.py) · [Trials](ink_test.py) · [Independent scoring](ink_report.py) · [Results](results/R3O/per_panel.csv) · [Intervals](results/R3O/intervals.csv) · [Action recordings](results/R3O/)
+
+This separate component stores a 48 × 48 example in two voltage planes at presentation. The first is the target ink and the second a single blue guide at the start. Remove the entire example. A third plane accumulates the learner's own wet marks. A supplied moving 7 × 7 field reads local goal, visited marks and signed error. Last movement, pressure, a coarse offset to the centroid of blue charge and the mass of that charge complete the 155 inputs. One learned policy chooses each movement, touch and release. The motor alphabet has eight one-pixel directions, touch and stop. The cursor begins at an independent location. No target trajectory, shape, position label or decision time in the input. The sensory copy at exposure, external go, marking on contact, address relative to the cursor, one stroke, 150-tick timeout and the marker are explicit priors. The simulator has the canvas and cursor. There is no external plan. No names, language model, real desktop or code that searches for the next target pixel.
+
+Training has 4,096 open walks, one to three segments, compass axes and diagonals only. Supervise next actions at correct and displaced states. The policy never practised four to seven segments, a completed rectangle or the intermediate slopes. The two-layer circuit has 72,258 parameters and the matching GRU 72,278. R3G units are evaluated afresh at a tick, with memory through the planes and actuator. Both get identical practice and sampled indices. Last update only. The high practice accuracy hid poor reliability on some sequences. Both missed my open forecast and met the expected mark interference. Both missed a closed or slope bar.
+
+### Motor outcomes
+
+Each set uses 128 episodes per condition, including 64 same-origin open pairs. Start requires contact within one pixel of the blue marker. Finish requires a touch and a subsequent finish command. Success requires both and at least 90% coverage with at most 10% stray ink. One and three denote Euclidean tolerance in pixels. Coverage and stray are means over episodes. Exact compares binary rasters independent of start and finish, so an exact picture can still miss a control mark. Style adds blur, a lower contrast and noise. Slip shifts the cursor two pixels without laying ink halfway through the reference contact count. The model only observes the new cursor. Each condition has its own score. All figures are percentages.
+
+| Model | Condition | Set | start | finished | coverage1 | stray1 | success1 | success3 | exact |
+|---|---|---|---|---|---|---|---|---|---|
+| C | open | 427351 | 87.5 / 92.19 / 92.19 | 96.09 / 99.22 / 97.66 | 92.84 / 95.58 / 95.4 | 0 / 0 / 0 | 87.5 / 92.19 / 91.41 | 87.5 / 92.19 / 91.41 | 88.28 / 92.19 / 92.19 |
+| C | open | 187987 | 90.63 / 89.84 / 92.97 | 97.66 / 99.22 / 98.44 | 93.3 / 92.71 / 95.6 | 0 / 0 / 0 | 89.84 / 89.84 / 92.19 | 89.84 / 89.84 / 92.19 | 90.63 / 89.84 / 92.19 |
+| C | closed | 427351 | 64.06 / 81.25 / 92.19 | 26.56 / 21.88 / 68.75 | 80.47 / 100 / 100 | 0 / 0 / 0 | 20.31 / 20.31 / 67.19 | 20.31 / 20.31 / 67.19 | 0.78 / 21.88 / 46.09 |
+| C | closed | 187987 | 63.28 / 78.13 / 92.19 | 29.69 / 25 / 68.75 | 82.03 / 100 / 100 | 0 / 0 / 0 | 20.31 / 20.31 / 67.19 | 20.31 / 20.31 / 67.19 | 0 / 25 / 46.09 |
+| C | slope | 427351 | 68.75 / 81.25 / 67.19 | 82.81 / 92.97 / 96.09 | 73.39 / 85.62 / 80.6 | 0.42 / 1.16 / 1.28 | 66.41 / 76.56 / 61.72 | 66.41 / 76.56 / 62.5 | 22.66 / 39.84 / 23.44 |
+| C | slope | 187987 | 66.41 / 79.69 / 75 | 81.25 / 89.84 / 96.88 | 72.06 / 84.66 / 88.66 | 0.26 / 1.57 / 1.34 | 60.94 / 72.66 / 70.31 | 60.94 / 72.66 / 70.31 | 28.91 / 43.75 / 34.38 |
+| C | style | 427351 | 96.09 / 92.19 / 93.75 | 99.22 / 99.22 / 100 | 96.74 / 95.07 / 93.2 | 2.72 / 1.99 / 5.84 | 89.06 / 86.72 / 71.09 | 93.75 / 89.84 / 84.38 | 45.31 / 56.25 / 21.88 |
+| C | style | 187987 | 95.31 / 95.31 / 95.31 | 99.22 / 98.44 / 100 | 95.87 / 97.71 / 94.77 | 2.99 / 3.24 / 4.8 | 88.28 / 84.38 / 75.78 | 91.41 / 88.28 / 83.59 | 49.22 / 54.69 / 25 |
+| C | slip | 427351 | 87.5 / 92.19 / 92.19 | 94.53 / 98.44 / 95.31 | 91.32 / 93.38 / 93.53 | 0.63 / 0.59 / 0.69 | 84.38 / 87.5 / 87.5 | 84.38 / 87.5 / 87.5 | 40.63 / 41.41 / 39.06 |
+| C | slip | 187987 | 90.63 / 89.84 / 92.97 | 97.66 / 98.44 / 97.66 | 92.16 / 91.6 / 94.37 | 0.36 / 0.38 / 0.64 | 87.5 / 87.5 / 89.06 | 87.5 / 87.5 / 89.06 | 41.41 / 39.84 / 40.63 |
+| G | open | 427351 | 96.88 / 92.97 / 99.22 | 100 / 99.22 / 100 | 97.53 / 96.15 / 99.31 | 0 / 0 / 0 | 96.88 / 92.97 / 99.22 | 96.88 / 92.97 / 99.22 | 96.88 / 84.38 / 98.44 |
+| G | open | 187987 | 96.88 / 89.84 / 100 | 100 / 100 / 99.22 | 98.03 / 94.01 / 99.38 | 0.02 / 0.03 / 0 | 96.88 / 89.84 / 99.22 | 96.88 / 89.84 / 99.22 | 96.88 / 79.69 / 99.22 |
+| G | closed | 427351 | 74.22 / 84.38 / 89.84 | 79.69 / 100 / 96.88 | 79.69 / 100 / 100 | 0 / 0 / 1.38 | 74.22 / 84.38 / 83.59 | 74.22 / 84.38 / 85.94 | 1.56 / 64.06 / 0 |
+| G | closed | 187987 | 72.66 / 83.59 / 90.63 | 81.25 / 100 / 96.09 | 81.25 / 100 / 100 | 0 / 0 / 1.77 | 72.66 / 83.59 / 82.81 | 72.66 / 83.59 / 86.72 | 4.69 / 65.63 / 0 |
+| G | slope | 427351 | 87.5 / 87.5 / 100 | 89.06 / 95.31 / 100 | 84.74 / 83.57 / 98.11 | 0.88 / 0.58 / 0.44 | 78.91 / 75.78 / 92.19 | 78.91 / 75.78 / 92.19 | 50 / 38.28 / 54.69 |
+| G | slope | 187987 | 87.5 / 82.03 / 99.22 | 86.72 / 91.41 / 100 | 85.98 / 80.77 / 97.92 | 1.43 / 0.39 / 0.65 | 75.78 / 73.44 / 92.97 | 75.78 / 73.44 / 92.97 | 48.44 / 36.72 / 53.91 |
+| G | style | 427351 | 98.44 / 96.88 / 100 | 86.72 / 100 / 95.31 | 98.21 / 99.26 / 99.51 | 9.88 / 2.17 / 10.69 | 68.75 / 92.97 / 58.59 | 71.88 / 96.88 / 70.31 | 50.78 / 35.94 / 27.34 |
+| G | style | 187987 | 96.88 / 93.75 / 100 | 88.28 / 100 / 95.31 | 97.81 / 96.42 / 99.77 | 7.49 / 2.2 / 12.5 | 75.78 / 87.5 / 50 | 77.34 / 92.97 / 68.75 | 48.44 / 34.38 / 21.09 |
+| G | slip | 427351 | 96.88 / 92.97 / 99.22 | 100 / 99.22 / 100 | 96.78 / 95.77 / 98.55 | 0.55 / 0.54 / 0.55 | 95.31 / 92.19 / 97.66 | 95.31 / 92.19 / 97.66 | 42.19 / 41.41 / 45.31 |
+| G | slip | 187987 | 96.88 / 89.84 / 100 | 100 / 100 / 99.22 | 96.65 / 92.22 / 98.1 | 0.56 / 0.4 / 0.59 | 93.75 / 85.94 / 96.09 | 93.75 / 85.94 / 96.09 | 42.97 / 36.72 / 43.75 |
+
+### Does the model use both planes?
+
+Donor measures success against the other picture. Loss is change against the original, in percentage points. Forget withholds just the feedback plane each tick. The examiner still keeps the actual marks. Blank removes the entire demonstration. Reconstruct the paired bootstrap using 2,500 draws, grouping common starts.
+
+| Model | Condition | Set | success1 | donor | loss | untouched |
+|---|---|---|---|---|---|---|
+| C | exchange | 427351 | 0 / 0 / 0 | 87.5 / 92.19 / 91.41 | 87.5 / 92.19 / 91.41 | — |
+| C | exchange | 187987 | 0 / 0 / 0 | 89.84 / 89.84 / 92.19 | 89.84 / 89.84 / 92.19 | — |
+| C | forget | 427351 | 0 / 0 / 0 | — | 87.5 / 92.19 / 91.41 | — |
+| C | forget | 187987 | 0 / 0 / 0 | — | 89.84 / 89.84 / 92.19 | — |
+| C | blank | 427351 | — | — | — | 100 / 100 / 100 |
+| C | blank | 187987 | — | — | — | 100 / 100 / 100 |
+| G | exchange | 427351 | 0 / 0 / 0 | 96.88 / 92.97 / 99.22 | 96.88 / 92.97 / 99.22 | — |
+| G | exchange | 187987 | 0 / 0 / 0 | 96.88 / 89.84 / 99.22 | 96.88 / 89.84 / 99.22 | — |
+| G | forget | 427351 | 0 / 0 / 0 | — | 96.88 / 92.97 / 99.22 | — |
+| G | forget | 187987 | 0 / 0 / 0 | — | 96.88 / 89.84 / 99.22 | — |
+| G | blank | 427351 | — | — | — | 100 / 100 / 100 |
+| G | blank | 187987 | — | — | — | 100 / 100 / 100 |
+
+Use `ink_fit.py --jobs CPE1 GPE2 CPE3` and `ink_fit.py --jobs GPE1 CPE2 GPE3`, then `ink_test.py --jobs` with those same tags. Both use CUDA. The PE suffix is just a common filename convention. Train for 3,000 AdamW updates of 512 practice frames at .003, decay .0001, clip 2. Save the six weights under private R3O. `ink_smoke.py` checks perfect teacher films on practice. `ink_report.py` reconstructs every mark, gate and intervention from public decimal action strings without weights. Filenames and the two salts fully determine the reference.
+
 ## R3YR • A follow-up after changing the answer
 
 [Revised lesson](topic_revision.py) · [Local release](topic_release.py) · [Exam](topic_revision_test.py) · [Paired outcomes](results/R3YR/paired.csv) · [Retention](results/R3YR/per_panel.csv) · [Uncertainty](results/R3YR/intervals.csv) · [Errors](results/R3YR/errors.csv) · [Transcripts](results/R3YR/)

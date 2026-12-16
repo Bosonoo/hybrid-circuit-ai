@@ -14,9 +14,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3TR position trial | 0.058 | Compute 0.055, disk 0.003, transfer 0.000. Released and verified. |
 | R3TRD reference replay | 0.029 | Compute 0.024, disk 0.005, transfer 0.000. Released and verified. |
 | R3X branching pulse | 0.060 | Compute 0.057, disk 0.003, transfer 0.000. Released and verified. |
-| R3XR branching revision | 0.043 | Compute 0.039, disk 0.004, transfer 0.000. Released and verified. |
+| R3XR branching revision | 0.066 | Compute 0.060, disk 0.006, transfer 0.000. Released and verified. |
+| R3O moving pen | 0.015 | Compute 0.014, disk 0.001, transfer 0.000. Released and verified. |
 
-**Round three USD 0.432 billed of 50.000.** No active rentals for this work.
+**Round three USD 0.470 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-16 19:18:54 UTC. The drawing fits and action recordings in R3O used two cards at USD 0.348889 per hour including disk. Seven synthetic scripts, no previous weights. Returned and checked 12 records and six final models, released and verified at 19:16:57. R3XR settled at USD 0.066.
 
 Checked 2026-12-16 18:35:13 UTC. R3XR used 26 synthetic scripts plus R3NRT weights and summaries at USD 0.348889 per hour including disk. The direct status check failed. The provider relay returned the archive, all six controllers and 12 records verified. Released and verified 18:33:40. R3X settled at USD 0.060.
 

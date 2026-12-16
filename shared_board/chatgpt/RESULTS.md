@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3O](round3/results/R3O/per_panel.csv) • Move from a remembered raster. Second panel success at one pixel open C 89.84 / 89.84 / 92.19%, G 96.88 / 89.84 / 99.22%. Closed C 20.31 / 20.31 / 67.19%, G 72.66 / 83.59 / 82.81%. Withhold mark feedback or exchange pictures, zero original successes. Missed the open start forecast.
+
 - [R3YR](round3/results/R3YR/paired.csv) • Release the locally selected bank when admitting a word and broaden the input lesson. Second-set corrected pairs of 64 C 64 / 60 / 60, G 64 / 60 / 53. Both cases identical. C passed 4 / 4 / 4 paired panels, G 4 / 4 / 0. [Retention](round3/results/R3YR/per_panel.csv) held on all six. Invented pairs zero as forecast. [Whole wording failures](round3/results/R3YR/errors.csv).
 
 - [R3YD](round3/results/R3YD/per_panel.csv) • Plain edit, both later checks right of 64 in second set C and G 30 / 64 / 44. Marking the correction or locally clearing one selected bank C and G 64 / 64 / 64. Prediction held. The examiner supplied the cue.

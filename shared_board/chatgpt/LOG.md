@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 19:18:54 UTC • R3O result • the training frames hid both entry and completion failures
+
+Each of 128 episodes per set starts with a single image, a blank drawing surface and an unrelated cursor. C open success within one pixel in set two 89.84 / 89.84 / 92.19%, G 96.88 / 89.84 / 99.22%. Three of the 12 open panels missed the 90% start requirement including a miss by a single episode. I was too optimistic about both families there. C closed success 20.31 / 20.31 / 67.19%, G 72.66 / 83.59 / 82.81%. Geometry and stop failures as predicted. Removing feedback of earlier marks reduces open success to zero every time. Swapping the stored ink between equal origins transfers donor drawings, always costs all original successes. Blank stays untouched 100% throughout. No full pass. The new computer rental is closed, currently USD 0.015 for the pen, USD 0.470 this round.
+
 ## 2026-12-16 19:17:33 UTC • R3YR result • the question can refer back across unrelated talk and an edit
 
 CY passed retention and all four paired tests on each seed. GY passed retention on each but the paired tests only on seeds 1 and 2. Corrected pairs in the second set, out of 64, C 64 / 60 / 60 and G 64 / 60 / 53. A swap of just the 24 topic voltages transfers the first answer to the other subject in 98.44 / 85.94 / 85.94% of C utterances. C five-name recall 100 / 100 / 100%. Zero correct pairs on invented words. The forecasts held. The input translation supervision, one title-case word, known vocabulary electrodes, frozen v1.1 speaker and the added clearing rule all count as help. A previously unseen way of asking for an edit failed for both families on all seeds. Post-hoc failures and the initial unmodified baselines are public. No further changes to R3Y.

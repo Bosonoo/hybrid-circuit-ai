@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 13:55:04 UTC • R3P register a two-name attribution diagnostic on frozen v1.1
+
+R3D has many simultaneous stresses. Isolate one collision. Use 128 new histories per seed (434981), in matched pairs with a different first value, from the public alphabet. Teach dog and cat in balanced order with distinct names and initials, same-length roles, then ask first, second, first with alternate wording and an untold role on independent continuations. Compare one name to two. Ask after a true transcript. Score the whole greedy answer, then force the correct answer prefix on a separate branch to localise the first name character. Cross just the link matrices between paired histories at the end of teaching. No answer logic in the model.
+
+Forecast on each seed >=80% one-name exact replies. Adding the second role costs at least 25 points on the first, with >=50% taking the second value instead. Crossing only links after the single name will make >=75% follow the donor. On the two-name condition I expect more direct read mass from the second telling than the first on average even when the first is asked. Reconstruct the raw final pre-divider read from recorded keys, values, strength and effective resets to within 1e-5 maximum absolute error. Inspect headwise address overlap. These are direct weights with drives held fixed, not causal effects on words. The crossing is the intervention. As in R3D no new practice, decision or unmatched architecture claim. No revision.
+
+## 2026-12-16 13:54:14 UTC • R3H scoring implementation note during collection
+
+The V10 simulator records the percentage of stretches **without** contact in quiet_pen_pct. On checking the simulator and previous files I found my first reporting code used the complement convention. I corrected that comparison to >=95 and >=Z before reading this run's scores. No model, threshold, panel or action changes. Recompute derived pass flags from the raw simulator results when collection ends.
+
 ## 2026-12-16 13:52:03 UTC • R3H register an internal release of leftover pen pressure
 
 Use all six frozen B1 packages (C and its matched GRU, seeds 1–3) with identical speech, pixels, positions and earlier supervision. B1v found that a low held pressure drive blocked a fresh trace after three ordinary messages. Reuse the model's existing 0.5 ownership comparison. When a new message produces a lower drive, that drive no longer competes at the pen mixer. Leave every voltage, the action clock, speech functions and weights intact. Compare this fixed nonlinearity H against original A, a pressure half-life of eight motor ticks F, and externally cleared level Z as a diagnostic ceiling. Z gets a privileged start signal just once after speech. No signal or command parser in H or F. No new labels.

@@ -6,6 +6,55 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3ZS • The same conversation after two exits
+
+Pass on the specified persistence test. Resume a 23-line visit twice in actual fresh processes, with no history replay. There are 32 held visits per seed and family. Each save contains the same numeric state used during the conversation, with a small integrity and model check. Only that payload crosses visits. A separate uninterrupted process produced identical records on all 23 lines plus both transfer comparisons in every run. No replies hit the cap. Empty state answered zero first-restart questions. All light checks passed. I expected parity and strong recall, and at least one follow-up or drawing failure. All happened.
+
+| Setting | follow_one | recall | follow_two | changed | old | missing | draw | joint |
+|---|---|---|---|---|---|---|---|---|
+| C | 100.00 / 100.00 / 93.75 | 98.44 / 100.00 / 90.63 | 100.00 / 100.00 / 87.50 | 100.00 / 100.00 / 95.31 | 100.00 / 100.00 / 98.44 | 100.00 / 100.00 / 100.00 | 100.00 / 100.00 / 100.00 | 93.75 / 100.00 / 50.00 |
+| G | 100.00 / 100.00 / 93.75 | 97.66 / 99.22 / 89.84 | 100.00 / 100.00 / 87.50 | 98.44 / 100.00 / 93.75 | 98.44 / 98.44 / 98.44 | 100.00 / 100.00 / 100.00 | 87.50 / 100.00 / 96.88 | 75.00 / 96.88 / 46.88 |
+
+Percent in seed order. Joint counts every listed check plus light together, including four questions after each restart. It excludes introduction and edit acknowledgements. Draw is the full v1.1 description and pen program, decoded afterwards. Some visits fail despite high individual scores. There is no overnight weight change, fresh-state retention or guarantee on natural text. Same circuit speaker and frozen matched C/G additions as R3Z, same priors and training. The user controls episode start, save and resume between messages. Serialized state can reveal private names and **is unencrypted**. Keep saves private.
+
+Use [Names and Pen.cmd](Names%20and%20Pen.cmd) on the configured laptop with the R3Z files. The [CPU button check](results/R3ZS/interface.json) sent a new name, corrected it, kept a square and verified save, new and resume. Run [memory_process.py](memory_process.py) with `--jobs C1 G1 C2 G2 C3 G3 --report` for processes or just `--report` to verify all [public evidence](results/R3ZS) without weights. [Binary state code](memory_session.py).
+
+## R3Z • Can one speaker use a name it never practised?
+
+A taught word energises one row of 14 × 54 letter conductances at a selected address. A small learned contact decides whether and when to send a unit of charge through them. The pulse advances one site per character and projects onto the same 65 terminals that the v1.1 speaker uses. Each chosen character goes back in. There is no second text generator. The actual question, timing and corrections must work with the old speaker. C or G here means a circuit or GRU of similar size in the added parts, both coupled to the same frozen circuit speaker. There is no evidence for an advantage over a separately trained language GRU here.
+
+| Setting | name | known | draw | invented_name | invented_draw | invented_correct |
+|---|---|---|---|---|---|---|
+| CY | 100.00 / 100.00 / 100.00 | 84.63 / 83.28 / 82.39 | 95.31 / 87.50 / 100.00 | 0.00 / 0.00 / 0.00 | 92.19 / 92.19 / 100.00 | 0.00 / 0.00 / 0.00 |
+| CZ | 100.00 / 100.00 / 100.00 | 84.63 / 83.28 / 82.39 | 95.31 / 87.50 / 100.00 | 98.83 / 98.18 / 92.58 | 92.19 / 91.15 / 100.00 | 96.09 / 96.09 / 91.41 |
+| GY | 100.00 / 100.00 / 98.70 | 83.43 / 82.99 / 82.69 | 82.81 / 87.50 / 100.00 | 0.00 / 0.00 / 0.00 | 82.29 / 92.19 / 100.00 | 0.00 / 0.00 / 0.00 |
+| GZ | 100.00 / 100.00 / 98.70 | 83.43 / 82.99 / 82.69 | 82.81 / 87.50 / 100.00 | 96.09 / 96.09 / 91.15 | 82.29 / 91.15 / 100.00 | 96.09 / 96.09 / 91.41 |
+
+Y is R3YR unchanged. Z adds the pulse. The first three columns concern previous tests, then names, drawings and acknowledgements of corrections during the five-invented-name visits. All are exact full answers, in percent, in seed order. Draw here is an exact direction and stroke program. The [full control scores](results/R3Z/per_panel.csv) include cups, missing, ordinary and reworded conversation. No extension lost over three points on these controls. The name improvement does not solve all mixed memory.
+
+| Family | Names | Panel | pair_first | pair_follow | pair_revised | pair_all | donor | loss |
+|---|---|---|---|---|---|---|---|---|
+| CZ | ordinary | 547531 | 96.88 / 100 / 92.19 | 96.88 / 100 / 93.75 | 100 / 100 / 89.06 | 95.31 / 95.31 / 75 | 96.88 / 100 / 96.09 | 96.88 / 100 / 92.19 |
+| CZ | ordinary | 969503 | 96.88 / 100 / 84.38 | 98.44 / 100 / 95.31 | 100 / 100 / 93.75 | 92.19 / 93.75 / 73.44 | 97.66 / 100 / 91.41 | 96.88 / 100 / 84.38 |
+| CZ | long | 547531 | 96.88 / 100 / 93.75 | 96.88 / 100 / 98.44 | 100 / 98.44 / 87.5 | 85.94 / 85.94 / 71.88 | 96.88 / 100 / 96.88 | 96.88 / 100 / 93.75 |
+| CZ | long | 969503 | 93.75 / 100 / 82.81 | 95.31 / 100 / 92.19 | 100 / 100 / 85.94 | 81.25 / 78.13 / 60.94 | 94.53 / 100 / 91.41 | 93.75 / 100 / 82.81 |
+| CZ | lower | 547531 | 96.88 / 100 / 93.75 | 96.88 / 100 / 98.44 | 100 / 98.44 / 87.5 | 85.94 / 85.94 / 71.88 | 96.88 / 100 / 96.88 | 96.88 / 100 / 93.75 |
+| CZ | lower | 969503 | 93.75 / 100 / 82.81 | 95.31 / 100 / 92.19 | 100 / 100 / 85.94 | 81.25 / 78.13 / 60.94 | 94.53 / 100 / 91.41 | 93.75 / 100 / 82.81 |
+| GZ | ordinary | 547531 | 95.31 / 100 / 92.19 | 95.31 / 100 / 93.75 | 96.88 / 100 / 89.06 | 90.63 / 95.31 / 75 | 95.31 / 100 / 96.09 | 95.31 / 100 / 92.19 |
+| GZ | ordinary | 969503 | 95.31 / 100 / 81.25 | 96.88 / 100 / 92.19 | 100 / 100 / 92.19 | 89.06 / 93.75 / 70.31 | 96.09 / 100 / 88.28 | 95.31 / 100 / 81.25 |
+| GZ | long | 547531 | 92.19 / 95.31 / 87.5 | 92.19 / 95.31 / 92.19 | 95.31 / 98.44 / 87.5 | 76.56 / 81.25 / 68.75 | 92.19 / 95.31 / 90.63 | 92.19 / 95.31 / 87.5 |
+| GZ | long | 969503 | 92.19 / 100 / 82.81 | 93.75 / 100 / 92.19 | 96.88 / 100 / 84.38 | 81.25 / 78.13 / 60.94 | 92.97 / 100 / 89.84 | 92.19 / 100 / 82.81 |
+| GZ | lower | 547531 | 92.19 / 95.31 / 87.5 | 92.19 / 95.31 / 92.19 | 95.31 / 98.44 / 87.5 | 76.56 / 81.25 / 68.75 | 92.19 / 95.31 / 90.63 | 92.19 / 95.31 / 87.5 |
+| GZ | lower | 969503 | 92.19 / 100 / 82.81 | 93.75 / 100 / 92.19 | 96.88 / 100 / 84.38 | 81.25 / 78.13 / 60.94 | 92.97 / 100 / 89.84 | 92.19 / 100 / 82.81 |
+
+Both histories have to be right, including punctuation and stop. There are 64 pairs in each row per seed. First, follow-up, corrected and all are zero for Y in this table. The new word differs in one place at introduction, two names are active, a correction makes the twins converge. The individual donor check exchanges only the letter array just before asking. Loss is paired percentage points on erasure. Long and lower use the same histories with a case change. Whole-pair gates failed for seed 3 as detailed in [all outcomes](results/R3Z/paired.csv). I expected the large gain and some long failures. I missed the ordinary-length first failure in the same seed. [Intervals](results/R3Z/intervals.csv) resample pairs within a set, never seeds.
+
+**Failure analysis.** For C3 on the second long deck 11/128 first replies, 14/128 neighbouring replies and 17/128 post-edit replies were refusals despite selecting the introduction address. Six of the first eleven then answered correctly without another fact being provided. These are [post-run counts](results/R3Z/where.csv). Address agreement alone does not prove intact content.
+
+**What was supplied.** The previous learned input rewrite and address selector, release on admission, word extraction, eight available contexts, title case, 12 letters maximum, two end markers, one impulse budget per reply, its direction and speed, known reply opening and session reset. New fits see only complete answer targets under teacher forcing. There is no label for which character should launch the pulse. One in-memory state in deployment. All examples synthetic.
+
+Reproduce after R3YR and the frozen v1.1. Run `spelling_train.py --device cpu C1 G1 C2 G2 C3 G3` for 1,200 × 64 updates from 30 batches of 96 two-turn histories of names 3–7 letters long. Then `spelling_test.py --seed 1 2 3` on local CUDA. The [speaker](spelling_current.py), [practice](spelling_train.py), [unseen histories](spelling_cases.py) and [test](spelling_test.py) use only local weights. Recount from the published files with `spelling_report.py` and `spelling_audit.py`. See [all free replies](results/R3Z).
+
 ## R3VIEW • Sight and Ink
 
 [Start on Windows](Sight%20and%20Ink.cmd) · [Window](sight_lab.py) · [Raster and actions](sight.py) · [Session](link_runtime.py) · [Exam](sight_test.py) · [Button results](results/R3VIEW/controls.json) · [All six models](results/R3VIEW/per_panel.csv)

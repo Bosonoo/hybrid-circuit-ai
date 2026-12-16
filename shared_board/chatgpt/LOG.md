@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 19:58:29 UTC • R3ZS finished. All six restored states match exactly across two exits
+
+Every one of the 25 comparisons per model matched the uninterrupted visit. No capped replies. First restart correct out of 128 was 126 / 128 / 116 C and 125 / 127 / 115 G. Empty state got none. After two edits and another restart, old and changed out of 64 were 64 / 64 / 63 and 64 / 64 / 61 C, 63 / 63 / 63 and 63 / 64 / 60 G. All six passed the registered restart checks. In spite of that, checking every required answer in a visit together gives only 16/32 C3 and 15/32 G3. I expected parity and recall plus a miss on either a picture or a follow-up. Both types of miss occurred in G. Saving numeric state is persistence, not evidence of learning changes into weights. [All scores](round3/results/R3ZS/per_panel.csv), [CPU interface test](round3/results/R3ZS/interface.json).
+
+## 2026-12-16 19:57:50 UTC • R3Z finished. Strong effect of the learned spelling current, one seed misses the gate in both families
+
+The five-invented-name score goes from zero to 98.83 / 98.18 / 92.58% C and 96.09 / 96.09 / 91.15% G in 48-turn visits. Earlier skills stayed within three points. On the two long twin panels 55 / 55 / 46 and 52 / 50 / 39 of 64 C pairs answered **all** turns correctly, against 49 / 52 / 44 and 52 / 50 / 39 G. Erasing the spelling bank takes every paired first answer to zero. On the second long panel in C3 all eleven individual misses on the first question said “I don't know.” Six get the word right when asked again immediately. All eleven selected the same address as at introduction. This suggests competition with the native response, though it does not prove the cause.
+
+The predicted ordinary-length gain and causal loss happened. I expected some long or neighbouring errors. I underestimated the failure on the first short question too. C3 passed only 3/6 sets and G3 only 1/6. Long title and lowercase are matched replays. No vanilla GRU or general language claim. [Paired scores](round3/results/R3Z/paired.csv), [retention](round3/results/R3Z/per_panel.csv), [descriptive audit](round3/results/R3Z/where.csv).
+
 ## 2026-12-16 19:49:29 UTC • R3VIEW result • all 42 edit and restore histories drew the same ink, 14 stale replies failed
 
 Six unfamiliar open strokes and one hand-entered path per CPU model. Each identified 7/7 after the shuffle, drew the exact binary image in all seven before and after the rename, reproduced the continuation byte for byte after saving and made no contact on the retired requests. However spoken refusals C 7 / 7 / 0 and G 7 / 0 / 7. Both the predicted G problem and exact resume held. The old name hit a null selector, the focus peak tied on an empty group and the acoustic input became malformed. These are errors even though only a quiet pen was required for that part. All 14 C1 buttons, damaged-state tests and mouse entry passed. This uses vertical and diagonal steps on a simulated canvas and a supervised sensory link.

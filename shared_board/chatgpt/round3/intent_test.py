@@ -134,7 +134,7 @@ def retention(vd, tag, d, revised, dev, code, salt, bench, loader):
 
 
 @torch.inference_mode()
-def evaluate(vd, tag, dev, code="R3I", loader=restore, writer=store, pair=panel, world=U):
+def evaluate(vd, tag, dev, code="R3I", loader=restore, writer=store, pair=panel, world=U, laptop=False):
     seed = int(tag[1])
     ensure(seed, code)
     inputs = [pair(seed, b) for b in (False, True)]
@@ -156,6 +156,9 @@ def evaluate(vd, tag, dev, code="R3I", loader=restore, writer=store, pair=panel,
                                for k in KINDS), "Reference drift"
                 writer(tag, out)
                 print(tag, name, fresh, wait, "saved", flush=True)
+                if laptop:
+                    from local_cooling import cool
+                    cool()
         del body
         row["U"] = retention(vd, tag, d, revised, dev, code, *world, loader)
         row["passed"] = all(v["decision"]["passed"] for k in ("original","fresh")
@@ -205,6 +208,7 @@ if __name__ == "__main__":
     p.add_argument("tags", nargs="*")
     p.add_argument("--device", default="cuda")
     p.add_argument("--smoke", action="store_true")
+    p.add_argument("--laptop", action="store_true")
     args = p.parse_args()
     setup(args.device)
     if args.smoke:
@@ -212,4 +216,4 @@ if __name__ == "__main__":
     else:
         vd = referee()
         for tag in args.tags:
-            evaluate(vd, tag, args.device)
+            evaluate(vd, tag, args.device, laptop=args.laptop)

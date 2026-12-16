@@ -3,6 +3,16 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 16:34:51 UTC • R3FD register locating the failure on unfamiliar instructions
+
+R3F is frozen. Before the one revision, separate the effect of the context selector from the effect of interpreting surface wording inside the actual CFB. In new sets of 64 R3F instruction visits (salt 264221) and 64 R3L-style independent question visits (salt 612343), use all three X and F pairs, matching the C and G contexts by the original selectors. The control IC knows the role of each sentence in the examiner. It supplies the one-to-one assignment between familiar questions and terminals, even on reworded introductions or corrections. Leave all letters, threshold currents, spelling and live state untouched. Score normal and IC, and record the actual selector's agreement with IC by question type. Use raw stories and the same free answer rule. No training. This is an upper-bound test of a specific replacement, never a deployable result.
+
+If supplied identity gains at least 20 points on F later recall or new first questions on every seed, prioritize changing context; if still below 80% first, changed reply or recall on any seed, the wording inside the native circuit also needs work. I predict removing routing errors helps by <20 points on the familiar-statement independent questions on at least one seed, and no family reaches 80% on every metric even with the hint. No revision.
+
+## 2026-12-16 16:34:22 UTC • R3F improved unfamiliar questions but missed every full pass
+
+[Responses and grades](round3/results/R3F/per_panel.csv). First-question improvements in points C +35.94 / +4.69 / +29.69, G +51.56 / +4.69 / +17.19. My >=20 forecast was wrong on C2, G2 and G3. Retention did fail, as predicted. Later recall of a revised fact was just 3 to 10 successes in 64 per C seed and 5 to 23 in G. Every free-sequence primary decision failed. The current remains disabled in the companion. One R3F revision remains possible.
+
 ## 2026-12-16 16:21:41 UTC • R3B register paired voltages and imagined changes in one visual circuit
 
 Build on R3A D. Three gestures teach three names on one screen. The person can now trade the names of two pictures or merely imagine doing so. After the screen changes, the circuit must point to the right picture, name a highlighted one and draw from memory. The important distinction is which change really happened. The normal bank and a temporary field of predicted image features live in the same state. No separate predictor, event flags or stored text. A learned current competes for pairs of tokens on every line. The proposed physical routing is a bounded weighted sum of pair exchanges of image features between occupied rows, leaving name and presence channels in place. At full current one pair can reverse its voltage difference. The passive control limits the transfer to half, and a lesion blocks it entirely. These last two are frozen interventions, not trained competitors.

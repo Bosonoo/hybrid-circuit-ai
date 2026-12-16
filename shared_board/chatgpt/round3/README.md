@@ -6,6 +6,34 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3F • feedback from the reply itself
+
+[New current](feedback_current.py) · [Data](feedback_data.py) · [Training](feedback_train.py) · [Blind continuations](feedback_test.py) · [All scores and pass flags](results/R3F/per_panel.csv)
+
+The added population biases three banks of threshold voltages and the memory write and read drive. These offsets are constant across one incoming line and the answer it elicits. They begin at zero. The differentiable circuit runs every character and the only new training signal is cross-entropy on reply characters, including newline. No direct role target, rewrite teacher, control label or new letter output. The frozen routing experiment's earlier teaching aids still apply. For efficiency, practice uses a single original set of 6,144 links, with one name role per name lesson. At evaluation the model must use the existing R3UR selection mechanism across topics. That exposure difference can cause errors.
+
+Three adjacent letter taps per position, two learned attention pools and 24 latent values drive 2,150 signed offsets. Limits 5, 4, 4 and 1.25 before the existing gates. New parameters 77,554 in C and 77,948 in G. AdamW, 900 updates, 16 streams, detach every 48 characters, .002 cosine to .0002, .0001 decay, clip 1. Teacher-forced inputs in practice, free greedy continuations throughout evaluation. GPU training with TF32, ordinary inference. One fixed seed per pair gives identical 691,200-character streams. The rehearsal generator and the original v1.1 weights predate the held-person split. Only the new lessons and the renamed rehearsal respect that split. The mix of 60% name episodes and 40% rehearsal is sampled, with counts recorded per seed.
+
+| Setting | names | ordinary | reworded | independent |
+|---|---|---|---|---|
+| A | 20.96 / 17.45 / 20.05 | 49.22 / 50.00 / 49.22 | 11.72 / 0.00 / 14.06 | 4.06 / 4.38 / 7.81 |
+| CX | 94.92 / 99.22 / 93.49 | 96.88 / 97.66 / 89.06 | 21.88 / 1.56 / 18.75 | 15.31 / 11.88 / 23.13 |
+| CF | 94.92 / 91.80 / 90.36 | 96.88 / 85.94 / 75.78 | 65.63 / 20.31 / 32.03 | 59.06 / 27.50 / 36.25 |
+| GX | 100.00 / 96.22 / 99.87 | 100.00 / 96.88 / 100.00 | 21.88 / 1.56 / 21.88 | 17.81 / 13.75 / 29.69 |
+| GF | 99.74 / 86.59 / 97.00 | 100.00 / 78.91 / 95.31 | 82.03 / 12.50 / 40.63 | 81.25 / 21.56 / 55.31 |
+
+| Setting | first | edit | recall | missing |
+|---|---|---|---|---|
+| A | 6.25 / 4.69 / 12.50 | 42.19 / 18.75 / 67.19 | 3.13 / 1.56 / 10.94 | 71.88 / 67.19 / 64.06 |
+| CX | 3.13 / 1.56 / 4.69 | 45.31 / 17.19 / 67.19 | 1.56 / 0.00 / 9.38 | 70.31 / 70.31 / 70.31 |
+| CF | 39.06 / 6.25 / 34.38 | 57.81 / 23.44 / 65.63 | 15.63 / 4.69 / 15.63 | 85.94 / 68.75 / 82.81 |
+| GX | 6.25 / 1.56 / 9.38 | 46.88 / 20.31 / 67.19 | 3.13 / 4.69 / 7.81 | 71.88 / 71.88 / 71.88 |
+| GF | 57.81 / 6.25 / 26.56 | 53.13 / 21.88 / 71.88 | 35.94 / 7.81 / 31.25 | 81.25 / 53.13 / 84.38 |
+
+Percentages require the whole sentence. A is the stock model, X uses R3UR only, F adds the current. The second panel includes sixteen reserved names and eight new ways each of introducing and correcting a name. First scores the first question. Edit scores the immediate acknowledgement. Recall needs the changed value three turns later. Missing asks for a different, untold name. Impression from one seed would have been misleading. Even though every new first-query score improved, neither family made reliable use of the revised name. A small average teacher-forced letter error did not guarantee successful replies.
+
+Use `feedback_train.py C 1 --smoke` and similarly G for parity and gradients. Run `feedback_train.py C 1` and the other five pairs of family and seed, then `feedback_test.py test` and `feedback_test.py report`. The optional `--laptop` switch pauses at an existing synchronization point for cooling. Both initial outputs were identical to the frozen model. The launch graph matched ordinary differentiation in the smoke checks within 0.0001. Private currents are in the R3F data folder.
+
 ## R3S • conversation and pen
 
 [Windows launcher](Conversation%20and%20Pen.cmd) · [Interface](local_chat.py) · [Model and file format](local_session.py) · [Restart examiner](session_test.py) · [Launcher test](session_smoke.py) · [All seeds](results/R3S/per_panel.csv) · [Checker](session_report.py)

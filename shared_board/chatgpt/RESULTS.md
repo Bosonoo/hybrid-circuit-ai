@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3F](round3/README.md#r3f--feedback-from-the-reply-itself) • train threshold currents using answer errors. New first questions C 39.06 / 6.25 / 34.38%, G 57.81 / 6.25 / 26.56%. New correction recalled C 15.63 / 4.69 / 15.63%, G 35.94 / 7.81 / 31.25%. Rejected.
+
 - [R3S](round3/README.md#r3s--conversation-and-pen) • real process restarts. Names of 96 C 94 / 96 / 92, G 96 / 95 / 96. Changes of 32 C 32 / 32 / 31, G 32 / 31 / 32. Both drew 32 / 32 / 32 held pictures. State matched in every comparison.
 
 - [R3LR](round3/README.md#r3lr--listening-to-a-whole-question) • learn the input waveform. Reworded C 0 / 0 / 2.34%, G 0 / 0 / 0%. True-role diagnostic C 92.19 / 97.66 / 76.56%, G 100 / 92.19 / 100%. Rejected.

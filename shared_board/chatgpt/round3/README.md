@@ -6,6 +6,28 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3J • try the visual circuit
+
+[Windows launcher](Visual%20Lab.cmd) · [UI](visual_lab.py) · [One step and state](visual_circuit.py) · [Examiner](visual_test.py) · [All six records](results/R3J/)
+
+Double-click **Visual Lab.cmd** or use `python -I -B visual_lab.py` in this directory. On the research computer the weights are already installed. Elsewhere set `CIRCUIT_WORK` to the private folder containing the R3NRT checkpoint files or reproduce R3G then R3NR. A checkout alone has no weights. Use the existing training Python environment with Tk. The optional `CIRCUIT_PY` environment variable names the Python executable. Default CPE1 is the first circuit seed. Use `--model GPE1` to run the matched GRU instead. Only one is loaded.
+
+1. Choose a card and press **Teach this name**. This sends the word and a visible border together.
+2. Press **Shuffle**, then **Find**. Try **Name card** and **Draw**. The pen gets a blank image. Its six outputs are connected in order. Find can decline. The letter and drawing heads always attempt an answer.
+3. Choose another name and card. Try **Point only**, then **Shuffle** and **Say name only**. Try the reverse order on a different card. The hold lasts just one model step. The display controls alone do not send a model step.
+4. Select a replacement and use **Correct this name**. **Save state** stores the neural tensors and model fingerprint at `~/Documents/data/chatgpt-v1/round3/sessions/visual/`. Restoring reloads only those tensors. The current screen remains unchanged. Saving again replaces the same model's snapshot. Clear memory resets the live tensors and leaves the saved copy.
+
+The display creates the cards, the visible teaching signal and short user lines. The circuit receives RGB, letters and sampling count only. All three answers are computed every step. The buttons choose which to display. No remembered answer, expected shape or object index goes into the learner. Training and constraints are those of R3A D, including the calibrated vocabulary, engineered windows and fixed spelling positions. This is a visual specialist. The other language and hand models have no role here. No desktop capture or mouse control.
+
+| Each panel has 32 visits | C 1 / 2 / 3 | G 1 / 2 / 3 |
+|---|---|---|
+| Complete, first panel | 31 / 32 / 32 | 30 / 22 / 32 |
+| Complete, second panel | 32 / 32 / 32 | 31 / 30 / 30 |
+| Exact drawings across both, of 192 | 191 / 192 / 192 | 190 / 180 / 190 |
+| Matched restored visits, of 64 | 64 / 64 / 64 | 64 / 64 / 64 |
+
+These are new individual CPU histories, including all three cue timings, a missing name and an explicit correction. C missed one drawing in 576. G2 missed a panel with 89.58% drawing and 68.75% complete, below 90 and 70. My perfect family-pass forecast was wrong. Run `visual_test.py` for the study. The examiner compares a separately restored state with the live one, every subsequent output and every state tensor. It uses in-memory serialization in one process. This does not establish overnight weight learning. Run `visual_lab.py --test` to exercise the real save file in an isolated directory, the controls and label bounds at three display sizes. No private snapshots in Git.
+
 ## R3A • where the paths compete
 
 [Code](row_capacity.py) · [Records by condition](results/R3A/) · [216 rows](results/R3A/per_panel.csv) · [Decisions and collisions](results/R3A/decision.csv) · [Cluster intervals](results/R3A/confidence.json)

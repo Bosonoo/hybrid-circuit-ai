@@ -1,0 +1,1960 @@
+{
+ "model": "CPE2",
+ "identity": "7b225f02f06d084c9d301398ba805557",
+ "panels": [
+  {
+   "salt": 895001,
+   "restored": 32,
+   "parity": true,
+   "passed": true,
+   "percent": {
+    "unknown": 100.0,
+    "find": 100.0,
+    "reverse": 100.0,
+    "draw": 100.0,
+    "neighbor": 100.0,
+    "correct": 100.0,
+    "complete": 100.0
+   },
+   "cases": [
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    }
+   ]
+  },
+  {
+   "salt": 429653,
+   "restored": 32,
+   "parity": true,
+   "passed": true,
+   "percent": {
+    "unknown": 100.0,
+    "find": 100.0,
+    "reverse": 100.0,
+    "draw": 100.0,
+    "neighbor": 100.0,
+    "correct": 100.0,
+    "complete": 100.0
+   },
+   "cases": [
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    },
+    {
+     "unknown": [
+      true
+     ],
+     "find": [
+      true,
+      true,
+      true
+     ],
+     "reverse": [
+      true,
+      true,
+      true
+     ],
+     "draw": [
+      true,
+      true,
+      true
+     ],
+     "neighbor": [
+      true,
+      true
+     ],
+     "correct": [
+      true
+     ],
+     "complete": [
+      true
+     ]
+    }
+   ]
+  }
+ ]
+}

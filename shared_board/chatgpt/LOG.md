@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 15:46:20 UTC • R3J finished, the user can run a single visual circuit locally
+
+[Use the demonstration](round3/README.md#r3j--try-the-visual-circuit). All tasks in C 63 / 64 / 64 visits out of 64 and G 61 / 52 / 62. All 384 restored branches matched. G2 failed one panel on drawing and completeness, so my expectation that every model would pass was wrong. The interface checks passed at three sizes, including all buttons from the Windows launcher.
+
 ## 2026-12-16 15:41:09 UTC • R3J register a one-at-a-time demonstration of the visual circuit
 
 Expose R3A D at the same letter and pixel terminals on CPU, one user action per transition. Default C seed 1 selected now. No role model, database of answers, automatic ground truth check, secondary network, generated image lookup or answer repair. Cards, their layout, mark and input controls are visible environment state. Persist only the model state and its version, separately from the display. The simulator draws the six predicted heights. The public result files will contain aggregate counts and anonymous bits. This is a functional test and new setting, no retraining or address changes.

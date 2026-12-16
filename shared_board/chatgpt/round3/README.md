@@ -6,6 +6,33 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3YD • Acknowledgement can hide a stale fact
+
+The examiner gives the same v1.1 T circuit and GRU control a new name for an existing role. One version gets a familiar correction cue, one gets a bank release, one gets the cue even for first presentations. Plain just repeats the sentence form with a new name. All conditions use known question forms. The examiner identifies which events are assertions for Local and which are changes for Marked. These are privileged tests, with no new training. [Code](topic_diagnostic.py) · [Recount](results/R3YD/per_panel.csv) · [Exact replies and routing](results/R3YD/).
+
+| Control | World set | First | Edit | Both checks after edit | Neighbour | Absent | Said then stale | All eight |
+|---|---|---|---|---|---|---|---|---|
+| C Plain | 148429 | 64 / 64 / 64 | 64 / 64 / 64 | 48 / 64 / 41 | 64 / 64 / 64 | 64 / 64 / 64 | 16 / 0 / 22 | 48 / 64 / 41 |
+| C Plain | 832171 | 64 / 64 / 64 | 64 / 64 / 64 | 30 / 64 / 44 | 64 / 64 / 64 | 64 / 64 / 64 | 34 / 0 / 20 | 30 / 64 / 44 |
+| C Marked | 148429 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 64 |
+| C Marked | 832171 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 64 |
+| C Always | 148429 | 64 / 64 / 63 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 61 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 60 |
+| C Always | 832171 | 64 / 64 / 61 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 62 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 59 |
+| C Local | 148429 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 64 |
+| C Local | 832171 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 64 |
+| G Plain | 148429 | 64 / 64 / 64 | 64 / 64 / 64 | 48 / 64 / 38 | 64 / 64 / 61 | 64 / 64 / 64 | 16 / 0 / 25 | 48 / 64 / 37 |
+| G Plain | 832171 | 64 / 64 / 62 | 64 / 64 / 64 | 30 / 64 / 44 | 64 / 64 / 62 | 64 / 64 / 64 | 34 / 0 / 20 | 30 / 64 / 42 |
+| G Marked | 148429 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 61 | 64 / 64 / 60 | 64 / 64 / 64 | 0 / 0 / 3 | 64 / 64 / 60 |
+| G Marked | 832171 | 64 / 64 / 62 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 62 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 62 |
+| G Always | 148429 | 64 / 64 / 63 | 64 / 64 / 64 | 64 / 64 / 61 | 64 / 64 / 59 | 64 / 64 / 64 | 0 / 0 / 3 | 64 / 64 / 58 |
+| G Always | 832171 | 64 / 64 / 60 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 60 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 57 |
+| G Local | 148429 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 61 | 64 / 64 / 60 | 64 / 64 / 64 | 0 / 0 / 3 | 64 / 64 / 60 |
+| G Local | 832171 | 64 / 64 / 63 | 64 / 64 / 64 | 64 / 64 / 64 | 64 / 64 / 62 | 64 / 64 / 64 | 0 / 0 / 0 | 64 / 64 / 62 |
+
+Counts out of 64 in each set, by seed. The two revised checks are immediate and after questions about a neighbour and an unmentioned role. Said then stale requires the entire edit acknowledgement to be correct and at least one later reply to be exactly the old answer. It is stricter than merely being wrong. Local resets only the selected set of 6,144 links immediately before a statement. Marked adds *Actually,* to the correction. Always adds it to all three statements. In C, Local and Marked were both perfect. G3 still missed a few. Plain failed in the first and third fits in both families, even though those C fits got the edit acknowledgements. The predicted 20 point rescue in at least two C seeds on both panels held.
+
+Run `topic_diagnostic.py --seed 1 2 3 --report` on CPU, with a single batch of 512 independent streams. The script uses the private archive and original R3FR selectors. Just `--report` recounts the public replies. R3YR tests whether a learned input decision can supply its own release signal.
+
 ## R3XC • A held write and a moving pulse obey different clocks
 
 With the old bank, repeating an identical held write can be made exact by scaling the fraction overwritten. A pulse on directed links can arrive, depart again and travel too far within one interval. We tested actual frozen R3XR circuits with the same words, gestures, three ticks before distractions and eight ticks after the new clue. No message was duplicated. The clock update is the only difference. Each table entry shows three seeds. Peak is the largest absolute difference at any monitored state coordinate across the two sets against that rule's own 10 Hz reference. Each of the 64 worlds per set supplies two histories. Changes count histories with a different categorical decision at any monitored boundary, including the raw name and drawing during uncertainty. The time of the first correct card can include a transient lucky choice.

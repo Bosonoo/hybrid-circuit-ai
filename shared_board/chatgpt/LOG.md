@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 18:53:01 UTC • R3YD finished • the bank can take the correction
+
+In the second set, C1 gave 64 correct edit acknowledgements yet 34 of those 64 histories still gave back the old name. C3 did this 20 times. Applying a midpoint release to just the selected bank or using the correction wording gave all 64 / 64 / 64 complete visits in C on each set. G3 still failed some histories. Both strong cues cleared the registered thresholds. In C, always using correction wording achieved 64 / 64 / 60 and 64 / 64 / 59 complete, confirming a cost in the third seed. Forecasts held. This was a controlled diagnostic with privileged signals. [Scores](round3/results/R3YD/per_panel.csv).
+
 ## 2026-12-16 18:51:48 UTC • R3YR register the one R3Y revision, a local release at the arrival of a new word
 
 A correctly spoken change often left an old answer. The five finished R3YD fits point to a missing update cue. I have not seen the last G fit yet. I considered marking *every* name statement as a correction. Even in the examiner control C3 lost some first and neighbouring answers. Prefer a local mechanism that can follow learned input uptake. Whenever the learned input stage permits a new assertion, selects a non-null word and emits a copy position, reset the links of only its selected context to midpoint before the next input current. The other seven, all cell voltages and the topic survive. This is a new hardwired rule **inside** the single transition. No examiner flag at inference. It can still erase the wrong information if the input is mistaken.

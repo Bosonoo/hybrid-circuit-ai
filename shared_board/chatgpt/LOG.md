@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 23:13:25 UTC • R3PHRASE register a diagnostic on saved rewordings
+
+Before trying different credit assignment, localise the observed deep failures in R3FOLIOR. No training or new inference. Reconstruct the 24 rewordings via their complete observed code and hit pattern. Require every row to have an unambiguous pattern and match the independently recorded role in both decks. Count the fraction above .5 on factual and nonfactual messages and report incorrect silences on questions, by phrase, fit and deck. This is a probe of the stored gate. It does not assert that exactly .5 is an optimum behavioural threshold. Use CW, GW, CP and GP, both deep decks, three seeds. Expect at least one question prompt silent on a majority of occurrences for every CW and at least one denial that opens above .5 on a majority for at least two CW. Descriptive only. Run phrase_report.py. No retuning.
+
 ## 2026-12-16 23:11:54 UTC • R3PORT startup collision
 
 The first launch failed during construction of the character stream, before any visit or result. A temporary array of vocabulary codes used the same attribute as the existing eight context terminals. Make it local, leaving the inherited terminals untouched. No score, rule, test, estimate or target changed. Repeat the exact registered run.

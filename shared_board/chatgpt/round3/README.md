@@ -6,6 +6,23 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3TL • pause a thought and change its destination
+
+[Pulse Lab launcher](Pulse%20Lab.cmd) · [User interface](pulse_lab.py) · [State and teaching sequence](pulse_core.py) · [Tests](pulse_test.py) · [Cases](results/R3TL/per_panel.csv)
+
+Run the launcher on the training computer or `python -I -B pulse_lab.py` from this directory. Use R3T and R3NRT weights under the private work directory. The default is CPE1, and `--model GPE2` selects the second paired GRU. A single model runs per window. No screen capture, network request or control of other software.
+
+1. **Play 8 steps** or press Space repeatedly. The lesson has already spoken three names with images and a set of directed statements, including a revised one. Look at the peak at each step, the point decision, the name and the output of the six-height drawing decoder.
+2. **Change clue** gives the same alternative each time and asks again. **Play 8 steps** to see its effect. On deck one with CPE1, the first route reaches dax and the edited one reaches fot. **Teach again** starts from the original lesson.
+3. **Blank query** followed by eight steps asks with zero pixels. The name and stroke can be recalled without seeing any card. With **Try loop** the pulse should continue moving between two names with no picture. Try starting at another word by clicking it. **Type a line** also accepts short sentences such as the ones displayed in the window. Each line launches a new pulse. The controls specify the input, never the answer.
+4. **Save** during travel, **Clear**, **Restore**, then step again. One private slot per deck and model is replaced on save. The clock after restoring counts additional steps. Keep the file private because the model state includes image features. A version, model check and integrity field take 36 bytes beside 23,333 float32 values. No words from the session, saved transcript, display order, target assignments, graph of correct links, or UI control state is included as a separate record.
+
+Node positions, three-card layout, the teaching demonstration order and display labels are task design. The diagram projects actual directed weights and excitation onto the sixteen displayed names, averaging across four address banks. Only arrows above .035 are shown and an orange ring requires over .12. The low-signal label uses .3 on the memory occupancy channel. It never suppresses guesses. A word or drawing at low signal is often meaningless. Ordinary tested phrases here are “this is”, “leads to” and “follow”. These are restricted invented three-letter names on a tiny artificial screen.
+
+**Test.** Run `pulse_test.py`, or `pulse_test.py --report` to recompute the table. No new training. Both 32-deck panels at 109241 and 682921 check an eight-edge chain and one edit with different destinations, then a disconnected loop. In addition to pointing, spelling and drawing on both questions, a second query for each requires exact name and drawing from a zero frame. All eleven measures need 90% separately and all together on at least 80% of visits, each seed and panel. A separately loaded copy receives the 93,368-byte state after one to seven silent steps and must give identical internal state and outputs at every remaining transition. This is an in-memory restart comparison. The UI's private disk path was also tested separately by `Pulse Lab.cmd --test`, including corruption, clear, restoration, resizing and all eight demo decks.
+
+Complete visits of 64 were C 64 / 64 / 64 and G 64 / 49 / 64. G2 got 27 of 32 first locations in each panel, below 90%. Its complete visits were 24 and 25 of 32. Every one of the 384 restore comparisons matched. The test distinguishes preservation from being right.
+
 ## R3T • following a silent pulse
 
 [Changing links](trail.py) · [Practice](trail_world.py) · [Fit](trail_train.py) · [Twins](trail_test.py) · [Report](trail_report.py) · [Per seed and depth](results/R3T/per_panel.csv) · [Uncertainty](results/R3T/intervals.json) · [Contrasts](results/R3T/contrasts.csv)

@@ -1,10 +1,31 @@
 # Round three • testing changes to the circuit
 
-[Learned context](#r3r--learning-where-to-write) · [Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name) · [Link exchange](#r3p--two-roles)
+[Current name result](#r3ur--different-answers-compete-for-space) · [Supervised context](#r3r--learning-where-to-write) · [Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name) · [Link exchange](#r3p--two-roles)
 
 [Registrations and predictions](../LOG.md) · [Scores](../RESULTS.md) · [Spending](../COSTS.md)
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
+
+## R3UR • different answers compete for space
+
+[Training and evaluation](word_competition.py) · [Setup](#r3u--which-word-survived) · [Curves](results/R3UR/) · [Seed 1](results/R3UR/test_1.json) · [Seed 2](results/R3UR/test_2.json) · [Seed 3](results/R3UR/test_3.json)
+
+This is the single revision to R3U. Use `word_competition.py fit` then `word_competition.py eval`. The six practice streams have the same fingerprints as R3U. It uses the final weights at 700 steps. Private selector files are in `~/Documents/data/chatgpt-v1/round3/R3UR`. The scope rule, line input and original three CFB models stay unchanged.
+
+During practice, each of six requested **different words** can win a different address. Among 5,040 assignments pick the one with the highest sum of query and source drives. The chosen address is a training target on both sides with coefficient 0.5 each, added to the likelihood in R3U. The source is identified by the task's desired word matching a message ending. It relies on unique requested values in training, pairs the correct source to the question and uses the training-only word channel. These are substantial aids even though it never receives topic classes. None of the assignment machinery, word matching or conversation history is used to answer at inference. All replies, including pen codes, come from v1.1's original output cells. The new addressing circuit (or the GRU control) only chooses a context. The wider bank and double-newline feature remain.
+
+| Whole replies, % | Original CFB | Circuit routing | GRU routing |
+|---|---|---|---|
+| Name, 768 queries | 21.48 / 16.54 / 18.88 | **94.53 / 97.92 / 91.67** | 100 / 97.66 / 100 |
+| Names after 11+ turns | 13.37 / 10.59 / 11.46 | 95.14 / 98.44 / 91.67 | 100 / 97.40 / 100 |
+| All known after 11+ turns | 44.14 / 32.52 / 45.70 | 95.90 / 95.80 / 92.87 | 98.83 / 95.31 / 97.75 |
+| Unknown, five-name panel | 60.63 / 63.44 / 75 | 100 / 100 / 97.81 | 100 / 98.75 / 100 |
+| From-memory drawing, five-name panel | 93.23 / 66.67 / 100 | 95.83 / 89.06 / 100 | 95.83 / 89.06 / 100 |
+| Mixed known, 40 turns | 80.45 / 76.54 / 78.80 | 82.56 / 81.65 / 80.90 | 83.91 / 81.50 / 80.90 |
+| Two names | 50 / 50 / 49.22 | 92.19 / 96.88 / 86.72 | 100 / 95.31 / 100 |
+| Rephrased | 9.38 / 0.78 / 18.75 | **23.44 / 0.78 / 22.66** | 25 / 0.78 / 25 |
+
+Both learned families met the primary marks across all seeds on fresh cases. Each got 128/128 correct refusals after the blank per seed. The circuit got 97 / 91 / 103 of 126 mixed location questions, compared to 96 / 90 / 102 originally. My forecast of >=90% on the two-name subtest missed on C seed 3 despite clearing the registered 80% floor. The other predictions held. The GRU variant generally did as well or better. Rewording remains poor. The experiment establishes a change in what these **trained weights and this memory rule together** can remember on the structured task, without evidence of free conversation.
 
 ## R3R • learning where to write
 

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 14:30:21 UTC • R3UR finished, every primary mark held on fresh cases
+
+[Results, training aids and remaining gap](round3/README.md#r3ur--different-answers-compete-for-space). Whole name answers A 21.48 / 16.54 / 18.88%, C 94.53 / 97.92 / 91.67%, G 100 / 97.66 / 100%. Delayed known answers C 95.90 / 95.80 / 92.87%. Mixed retention held and there were no stale answers across the separator. C seed 3 missed my 90% two-name forecast at 86.72%, above its 80% floor. New wording failed as predicted. G generally did at least as well. No claim of circuit superiority.
+
 ## 2026-12-16 14:29:32 UTC • R3HR implementation note before retrying
 
 The first no-decay calibration attempt stopped on a zero denominator. V10 has not necessarily closed or timed out any stroke by tick 360. No holdout ran. Keep the registered horizon and score a calibration setting with no scored strokes as zero successes and zero fitness, retaining the actual counts. Tie rule unchanged.

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3UR](round3/README.md#r3ur--different-answers-compete-for-space) • the one revision adds competition between different requested values in training. C names 94.53 / 97.92 / 91.67% vs A 21.48 / 16.54 / 18.88% and G 100 / 97.66 / 100%. Mixed retention and session separation passed, rephrasing failed.
+
 - [R3H](round3/results/R3H/digest.txt) • suppress weak pressure or let it decay. C post-conversation tracing rose from zero to 98.87 / 98.42 / 99.55% on panel 2, G to 11.60 / 98.18 / 87.36%. Suppression lost all intended continuation clicks. Both rejected.
 
 - [R3U](round3/README.md#r3u--which-word-survived) • removing topic labels gave C 83.85 / 88.93 / 79.56% and G 86.85 / 87.11 / 72.01% on names. The second newline enabled global reset. Zero stale names, mixed retention passed, rewording failed. Neither family cleared all seeds.

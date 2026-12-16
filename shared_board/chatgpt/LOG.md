@@ -3,6 +3,14 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-16 22:53:31 UTC • R3CURRENTR register the revised wiring in Current Lab
+
+R3WAYR passed the path and timing marks. Confirm the actual interactive program before changing the default. Same seven R3CURRENT trials, same CPU and save controls. Add six new interrupted lessons per model, seeds 817997 and 517711, three held picture pairs from the tour catalogue, new long labels, exchange the signs with the Trade pictures button after 20 moves. Four exact utterances, real shortest motion and reversal, accepted valid snapshot, rejected corrupt one, blank-view drawing and SVG required as in R3CURRENT. The first example has no snapshot. All 13 trials in each of three C and three G. Predict 13 / 13 / 13 in C and at least two G fits perfect. No further changes to the field. Run current_recheck.py --jobs C1 G1 C2 G2 C3 G3.
+
+## 2026-12-16 22:53:29 UTC • R3WAYR passed • decisions can take account of distance without extra ticks
+
+Both families achieved 64 / 64 / 64 of 64 shortest pairs for each change. Full words, action and drawing together on trade C 64 / 64 / 64 and G 64 / 62 / 62. Also all required silence, control and timing checks. Old versus revised binding identical. On those same moving targets the original inhibition got only 19 / 19 / 19 CS-labelled field pairs inside C, and 64 / 64 / 64 inside G. Mean combined waiting fell by 26.15 / 26.15 / 26.16 ticks on C and 17.30 / 23.68 / 23.40 on G. Even the simpler single changes restored all trips. The combined rule saved additional steps. All forecasts held. Timing criterion also included explicitly in timing.csv.
+
 ## 2026-12-16 22:50:46 UTC • R3FOLIO register choices for different people and different jobs
 
 New question inspired by the owner's request. Can the circuit infer which of eight people and which of eight design uses are meant, learn a favourite symbol once, correct it once and still keep the other answers? This asks something different from teaching a picture name. Each image already has a name. Test one 64 by 24 head for choices, in isolation first. No new answer model in the companion. The initial task measures the output contact, unknown or silence, without claiming full speech, physical drawing or self-directed preference formation.

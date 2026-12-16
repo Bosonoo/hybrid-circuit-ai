@@ -411,7 +411,7 @@ class Lab:
             a,(best,residue)=self.net.tick(self.sources)
             k=int(a[0])
             self.best=float(best[0])
-            self.err=BOUND*float(residue[0])
+            self.err=getattr(self.net.model,"error_scale",BOUND)*float(residue[0])
             self.moves.append(ALPHA[k])
             self.dirty=True
             if k==ARRIVE:
@@ -557,10 +557,15 @@ def main():
     cli.add_argument("--model",choices=TAGS,default="C1")
     cli.add_argument("--page",type=int,choices=(1,2,3),default=1)
     cli.add_argument("--test",action="store_true")
+    cli.add_argument("--local-bound",action="store_true")
     args=cli.parse_args()
     torch.set_num_threads(1)
     try:
-        net=Journey(args.model)
+        if args.local_bound:
+            from quiet_cell import LocalTrip
+            net=LocalTrip(args.model)
+        else:
+            net=Journey(args.model)
     except (OSError,ValueError,AssertionError):
         sys.exit("Missing or changed private weights. Please see CURRENT.md.")
     root=tk.Tk()

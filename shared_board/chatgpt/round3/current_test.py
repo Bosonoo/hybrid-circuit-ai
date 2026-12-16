@@ -78,7 +78,8 @@ def names(seed,page):
     return [name(r,used,True,r.randint(8,12)) for _ in range(2)]
 
 
-def watch(ui,salt,page,root,example=False):
+def watch(ui,salt,page,root,example=False,motion="gate"):
+    assert motion in ("gate","trade") and (not example or motion=="gate")
     ui.seed,ui.page=salt,page
     change(ui,"new")
     ui.speed.set(3)
@@ -116,18 +117,21 @@ def watch(ui,salt,page,root,example=False):
         change(ui,"load")
         check=dict(restored=ui.net.dump()==saved,prefix=prefix,corrupt_rejected=True)
         # Flip after the twentieth actual step. A hot field gets no reset.
+        switched=False
         for _ in range(256-len(prefix)):
             if not ui.charged:
                 break
             change(ui,"one")
-            if len(ui.trace)==WALK+1 and ui.world.index==0:
-                change(ui,"flip")
+            if len(ui.trace)==WALK+1 and not switched:
+                change(ui,"flip" if motion=="gate" else "swap")
+                switched=True
         change(ui,"black")
         sessions.append(submit(ui,"Draw "+words[0]+"."))
     assert not errors,errors
     tape=check.get("prefix","")+"".join(ui.moves)
     art=verify_svg(ui,root)
-    return dict(example=example,salt=salt,page=page,words=words,gate=ui.world.index,
+    extra={} if motion=="gate" else dict(motion=motion,traded=ui.world.keys.tolist())
+    return dict(**extra,example=example,salt=salt,page=page,words=words,gate=ui.world.index,
                 hidden=ui.world.black,path=tape,positions=ui.trace,turns=[data(q) for q in sessions],
                 check=check,svg=art)
 
@@ -169,13 +173,17 @@ def grade(rec):
         ink=(active[-1]["drawing"] and shown==goal and len(strokes(trip))==1 and
              not active[-1]["active"] and tuple(trip[0][:2])==tuple(rec["positions"][-1]))
     fields=[]
-    for scene in (w.original,w.other):
+    law=rec.get("motion","gate")
+    for j,scene in enumerate((w.original,w.other if law=="gate" else w.original)):
+        if law=="trade" and j:
+            w.trade()
+            assert rec["traded"]==w.keys.tolist()
         m=mark(scene,w.keys,first)
         fields.append((m,paths(m)))
     route=False
-    if rec["path"] and rec["positions"] and rec["gate"]==1:
+    if rec["path"] and rec["positions"] and rec["gate"]==int(law=="gate"):
         v=dict(origin=[[24,24]],finish=[list(rec["positions"][-1])],path=[rec["path"]])
-        route=bool(follow(v,0,fields,"gate")["shortest"])
+        route=bool(follow(v,0,fields,law)["shortest"])
         trail=[(24,24)]
         for c in rec["path"]:
             a=ALPHA.index(c)

@@ -67,6 +67,9 @@ def grade():
                               row["failed"],flush=True)
     write(root/"per_panel.csv",rows)
     write(root/"intervals.csv",intervals)
+    for row in timing:
+        needed=row["style"]=="trade" and row["law"]=="live"
+        row.update(required=int(needed),passed=int(not needed or row["saved"]>=4))
     write(root/"timing.csv",timing)
     summary(CODE,SALTS)
 

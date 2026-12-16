@@ -6,6 +6,40 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3WAYR • Movement need not wait for every far-away voltage
+
+**Passed in all three circuits and all three GRU variants.** The only change was the inhibition calculation. No extra steps, hidden route or time extension. Two different teaching gestures created two different meanings for the same name. Both histories had to find a shortest way, including before and after the target moved. The circuit could also speak the name and draw that symbol after the camera went blank.
+
+Percentages over 64 pairs or 128 individuals, each threshold assessed per set. Latency and delay are mean ticks before the initial and changed movements. No primary collisions. Every seed achieved 100% complete pairs on the original still, blocked, vanished-picture and untaught-name conditions. Exchanging the old ink contacts switched the paired route and drawing together to the other history in C 64 / 64 / 64 and G 64 / 62 / 62 out of 64. The new wording is eight held question forms in this setting. The other language failures still stand.
+
+| Fit | Task | pair_shortest | pair_joint | ink | latency | delay |
+|---|---|---|---|---|---|---|
+| C | gate | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 73.77 / 73.77 / 73.76 | 31.1 / 31.1 / 31.1 |
+| C | trade | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 73.77 / 73.77 / 73.76 | 84.92 / 84.92 / 84.92 |
+| C | wording | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 73.77 / 73.77 / 73.76 | 31.1 / 31.1 / 31.1 |
+| G | gate | 100 / 100 / 100 | 100 / 96.88 / 96.88 | 100 / 98.44 / 98.44 | 72.63 / 72.77 / 72.52 | 32.4 / 30.97 / 30.55 |
+| G | trade | 100 / 100 / 100 | 100 / 96.88 / 96.88 | 100 / 98.44 / 98.44 | 72.63 / 72.77 / 72.52 | 79.92 / 83.92 / 82.92 |
+| G | wording | 100 / 100 / 100 | 100 / 96.88 / 96.88 | 100 / 98.44 / 98.44 | 72.63 / 72.77 / 72.52 | 32.4 / 30.97 / 30.55 |
+
+**Why this helps.** Under the currently held frame, the steady rule contracts in the maximum norm by at most .946. The positive and negative parts of the latest change can be propagated separately for a bound because the update is monotone. At future step n each adjacent input can be influenced only by the last changes within n+1 links of the cursor. Group future steps by eights and multiply the greatest relevant change in each enlarged radius by the sum of .9461 to those powers. Include the entire remaining infinite tail in the last group. This gives one-sided bounds for the candidate inputs at this tick. No more settling is done to calculate them. The guard uses the larger error for display, with padding for rounding. The mathematical argument assumes real arithmetic and no further change to the present frame.
+
+A winner acts if its lower bound is above the wait voltage and above the next upper bound. It can also act if above wait and above .94 times the highest upper bound. Separate levels of the saturated optical field have at least this relative gap, so that test can allow equal shortest choices. This is deliberate use of strong geometry and transmission assumptions. See [the rule](quiet_cell.py) and [synthetic bound checks](quiet_unit.py).
+
+Trade with the old rule, signed global change with the new margin, distance groups with the original symmetric margin, and both together (live). Combined waits are in field ticks. The last column is percent of paired shortest trips. Neither component alone was necessary to reach the target within this deadline. Each sped up the decision, and the combination was fastest. Forecasts on both families, paired travel, time saving and extra gain held.
+
+| Fit | Task | wait | saved | paired |
+|---|---|---|---|---|
+| C | original | 184.84 / 184.84 / 184.84 | 0 / 0 / 0 | 29.69 / 29.69 / 29.69 |
+| C | global | 173.84 / 173.84 / 173.84 | 11 / 11 / 11 | 100 / 100 / 100 |
+| C | shells | 178.92 / 178.92 / 178.92 | 5.92 / 5.92 / 5.92 | 100 / 100 / 100 |
+| C | live | 158.7 / 158.7 / 158.68 | 26.15 / 26.15 / 26.16 | 100 / 100 / 100 |
+| G | original | 169.84 / 180.38 / 178.84 | 0 / 0 / 0 | 100 / 100 / 100 |
+| G | global | 162.96 / 170.84 / 169.92 | 6.88 / 9.53 / 8.92 | 100 / 100 / 100 |
+| G | shells | 166.84 / 175.38 / 174.4 | 3 / 4.99 / 4.45 | 100 / 100 / 100 |
+| G | live | 152.55 / 156.7 / 155.45 | 17.3 / 23.68 / 23.4 | 100 / 100 / 100 |
+
+Same inputs, supervision, pre-trained components and design aids as R3WAY. Run `quiet_unit.py`, `quiet_exam.py --jobs C1 G1 C2 G2 C3 G3`, then `quiet_report.py` including the time and distance checks. [Main scores](results/R3WAYR/per_panel.csv) · [Waiting time](results/R3WAYR/timing.csv) · [Endpoint counts](results/R3WAYR/timeouts.csv) · [Raw motions and words](results/R3WAYR).
+
 ## R3SHIFTR • How much of a stale moving signal can remain?
 
 The primary change was to release the whole latched planning field on a confirmed change. No speech, word or picture memories are involved. Every CS and only GS1 passed. My forecasts for the live CS marks, the 1/16 comparison, 1/65536 performance and a GS failure held. In fact even at **1/64** remaining all three CS models recovered every turn. Full discharge was sufficient. This test gives no reason to clear a person's whole history or assume every type of voltage has the same tolerance.

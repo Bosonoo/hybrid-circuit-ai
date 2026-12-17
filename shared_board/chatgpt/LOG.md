@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 03:51:26 UTC • R3ROLE finished • A local contact learned four words and passed all 180 main panels. On both retaught names C 190/192/192 of 192, G 192/192/192. Prior and shuffled zero. The action-last case passed too. All gap collisions failed. [Scores](round3/results/R3ROLE/per_panel.csv).
+
 ## 2026-12-17 03:47:25 UTC • R3ROLE register when an action is also an object
 
 The R3RETEACHR failures suggested that a memory of doing something to “nuk” might be interfering with its use as an object name. Change only the words of two extra demonstrated actions after two corrected visits in different tools. Both extra meanings oppose the original action in A. Teach neutral words, the source, the destination, or both as actions. Finally ask to act using the destination word itself as the verb in the same sentence. In that case the last lesson for that word governs the change. In all cases ask for the proposed picture, return via another name four steps away and check a separate route. Hold the pre-query state fixed across requests and controls. The earlier responses are part of the history, outside this grade.

@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3ROLE](round3/results/R3ROLE/per_panel.csv) Learned local word context from practice occurrences. With both names also taught as actions, 0 to C 190/192/192, G 192/192/192 out of 192 in each main frame. All six fell to zero with an intervening article.
+
 - [R3GUIDER](round3/results/R3GUIDER/per_panel.csv) predicted the view from adjacent pen choices and reused that pen to verify a match. C 190/190/190 and G 190/185/187 out of 192 complete visits on grid, off grid, reversed and lookalike sets. At 17 instead of 15 pixels C 11/19/6 and G 15/23/5.
 
 - [R3STILLR](round3/results/R3STILLR/per_panel.csv) varied contrast and tried local edges and repeat inspections. Faint cold C 0/0/0 to 47/47/47 of 51, G 0/1/1 to 47/47/47. Later faint C 94.02/94.03/93.49%, G 92.69/92.73/93.02%. Practice alone did better on the lowest contrast.

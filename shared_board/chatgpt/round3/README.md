@@ -8,6 +8,24 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3ROLE • A word can name the picture and tell us what to do
+
+[All panels](results/R3ROLE/per_panel.csv) · [Paired differences](results/R3ROLE/differences.csv) · [Use of context](role_cell.py) · [Examiners](role_report.py)
+
+A word that had just been taught as an action could silence the identical word when it named an object. Changing **only the wording** on two intervening demonstrations took the original reader from 190 / 192 / 192 right in the circuit and 192 / 192 / 192 in the GRU to zero on every collision. No requested graph changes went through there. This isolates a real failure of the old rule in these paired histories.
+
+From the previous 1,024 practice histories, count how often the next word resembles a name already seen in this conversation. In each fit the four strongest preceding words were “to”, “find”, “from” and “follow”. Suppress action recall at the following word alone. This allows the same spelling at two different positions to activate two different contacts. The 180 primary panels passed. It also worked with the action at the end, where I had doubts. With shuffled evidence no word passed the threshold. Reserving the very first word for an action failed completely on the two main frames that do not put it first.
+
+| Complete out of 192 in each of three main frames | Prior C1 / C2 / C3 | Local C1 / C2 / C3 | Prior G1 / G2 / G3 | Local G1 / G2 / G3 |
+|---|---|---|---|---|
+| Extra words unrelated | 190 / 192 / 192 | 190 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 |
+| Source, destination or both retaught, each | 0 / 0 / 0 | 190 / 192 / 192 | 0 / 0 / 0 | 192 / 192 / 192 |
+| Destination also used as this very action | 0 / 0 / 0 | 192 / 192 / 192 | 0 / 0 / 0 | 192 / 192 / 192 |
+
+On the additional gap diagnostic, “from the” and “to the” defeated the local rule. Zero complete with any collision in both families. This also met the negative prediction. The clear case retained the same performance. No correction of this result by tuning.
+
+Three final reports and a graph decision are required, with the first two visits already in the history. Opposing extra lessons, two contexts, paired changes and unchanged requests. Each set reuses exactly the same 48 distinct worlds in four versions. No independent replication across frames. Same R3RETEACHR state and names, structured demonstrations, fixed name eligibility, pen, graph and response rules. The extra 103 integer keys and 103 gains per active condition use recurrence in unlabelled text, supplied locality, smoothing and a .75 gate. This does not establish general grammar or a special advantage for the circuit.
+
 ## R3GUIDER • One drawing plan can guide both looking and verification
 
 [All visits and controls](results/R3GUIDER/per_panel.csv) · [Registered comparisons](results/R3GUIDER/decisions.csv) · [Spatial reader](step_cell.py) · [Learning from paired views](step_fit.py) · [Galleries](step_world.py)

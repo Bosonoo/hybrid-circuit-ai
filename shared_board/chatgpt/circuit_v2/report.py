@@ -348,9 +348,24 @@ def live_lessons():
 
 
 def instructions():
+    checks=[]
+    for p in sorted(DATA.glob("v2*contact/v2*.json")):
+        if p.stem=="settings":
+            continue
+        d=json.loads(p.read_bytes())
+        if not {"model","results","seed"}<=d.keys():
+            continue
+        obj=read(p.relative_to(DATA).as_posix())
+        for score in obj["results"]:
+            checks.append(dict(run=p.parent.name,seed=obj["seed"],model=obj["model"],
+                **subset(score,"reading over allowed inconsistencies"),
+                strongest_spurious=max(score["spurious"].values(),default=0)))
+    if checks:
+        output("word_contacts.csv",checks)
+    headings=[]
     paths=[]
     for path in sorted(DATA.glob("v2*/observations.jsonl")):
-        if not path.parent.name.startswith(("v2pen","v2bearing","v2glide")):
+        if not path.parent.name.startswith(("v2pen","v2bearing","v2glide","v2orth")):
             continue
         summary=path.parent/"summary.json"
         if not summary.exists():
@@ -359,11 +374,17 @@ def instructions():
         obs=read(path.relative_to(DATA).as_posix(),True)
         if "exposure" not in d or not obs or "targets" not in obs[0]:
             continue
-        paths.append(dict(run=path.parent.name,**subset(d,"seed stage verified checkpoint fitted step n episodes layouts per_stream exposure elapsed seconds reused usd"),
+        if "holdout" in d:
+            for name,group in d["holdout"].items():
+                headings.append(dict(run=path.parent.name,seed=d["seed"],features=name,
+                                     **subset(group,"n mean_angle median over10 loss")))
+        paths.append(dict(run=path.parent.name,**subset(d,"seed stage verified checkpoint fitted step n episodes layouts per_stream exposure elapsed seconds reused usd solves updates inherited"),
              **{"total_"+k:sum(r[k] for r in obs) for k in ("exact","targets","watch","held","proposed","blocked","other","ink")},
              **{phase+"_"+k:d[phase][k] for phase in ("first","last") for k in ("loss","mean_angle","over10")}))
     if paths:
         output("pen.csv",paths)
+    if headings:
+        output("pen_validation.csv",headings)
     apertures=[]
     for path in sorted(DATA.glob("v2*/veil_*.json")):
         d=read(path.relative_to(DATA).as_posix())
@@ -461,8 +482,8 @@ def instructions():
         m=read(q.relative_to(DATA).as_posix())
         if "distinct" in m and "per_stream" in m:
             z=read(f.relative_to(DATA).as_posix())
-            fitted.append(dict(run=f.parent.name,**subset(m,"seed through checkpoint verified per_stream seconds elapsed n distinct exact initial final keys buttons motion usd practice_gap local_patterns reused"),
-                        **{"label_"+k:v for k,v in subset(m.get("support",{}),"denied_seen positive_seen inhibitory patterns").items()},
+            fitted.append(dict(run=f.parent.name,**subset(m,"seed through checkpoint verified per_stream seconds elapsed n distinct exact initial final keys buttons motion usd practice_gap local_patterns reused solves updates inherited"),
+                        **{"label_"+k:v for k,v in subset(m.get("support",{}),"denied_seen positive_seen inhibitory patterns uncovered eligible specific").items()},
                         **{"verify_"+k:v for k,v in subset(m.get("after",{}),"tested gap exact").items()}))
     if fitted:
         output("lessons.csv",fitted)

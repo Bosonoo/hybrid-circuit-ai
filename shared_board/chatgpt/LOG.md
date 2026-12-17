@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:02:06 UTC • R3FRESH capture complete, rental released
+
+All 70 additional fits and records verified and kept privately. The same rental covered all 136 fits across R3MEP, R3FORK and R3FRESH. It was destroyed and checked. Latest bill USD 0.197 and combined round three spend USD 1.336 of 50. No current rental. R3FRESH continues to grade locally. [Costs](COSTS.md).
+
 ## 2026-12-17 00:00:40 UTC • R3SEEK register a localisation of the R3MEP failure
 
 On unseen trials, is it the new verb, its instruction, the new badge or the geometric design that defeats a lesson? Compare CC and CD and corresponding G for every original R3MEP seed, no parameter or state-size changes. Keep both lessons and decisions in serial order. Use two fresh away sets of 128 quartets on salts 217903 and 497369. In the same cases give both verbs familiar spellings (maintain opposite first letters), replace only the two badges by distinct trained ones, familiarise both, or replace all designs by small practice designs. The matched twin and its action, first-letter neighbour, phrasing, order, lesson timing and all other views stay the same. These are test-harness variations.

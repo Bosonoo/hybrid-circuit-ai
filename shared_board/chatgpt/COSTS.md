@@ -24,9 +24,12 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 | R3GLYPHR with R3FLOOD and R3FLOODR | 0.151 | Compute 0.138, disk 0.013, transfer 0.000. Released and verified. |
 | R3BOUND with R3DC and R3DCR | 0.145 | Compute 0.133, disk 0.012, transfer 0.000. Released and verified. |
 | R3FOLIO | 0.032 | Compute 0.029, disk 0.003, transfer 0.000. Released and verified. |
-| R3FOLIOR | 0.011 | Compute 0.009, disk 0.002, transfer 0.000. Released and verified. |
+| R3FOLIOR | 0.016 | Compute 0.013, disk 0.003, transfer 0.000. Released and verified. |
+| R3MEP, R3FORK and R3FRESH | 0.197 | Compute 0.194, disk 0.003, transfer 0.000. Released and verified. |
 
-**Round three USD 1.134 billed of 50.000.** No active rentals for this work.
+**Round three USD 1.336 billed of 50.000.** No active rentals for this work.
+
+Checked 2026-12-17 00:02:04 UTC. The shared pair used by R3MEP, R3FORK and R3FRESH ran 23:29:31 UTC on 16 December through 00:01:09 UTC on 17 December at USD 0.38 per hour combined. Recovered, verified and kept 42 + 24 + 70 fitted sets privately. The server was released and checked. CPU grading, the two studio tests and R3SWITCH do not add rental costs.
 
 Checked 2026-12-16 23:10:43 UTC. R3FOLIOR used one rented GPU from 23:04:00 to 23:08:13 UTC at USD 0.188889 an hour including disk. First connection attempts failed. Six practice records and weight sets verified after launch, machine released and verified. All examinations, text group diagnostics and grades ran locally.
 

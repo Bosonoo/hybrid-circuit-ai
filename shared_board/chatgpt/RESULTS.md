@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- **R3SWITCH** [all restored branches](round3/results/R3SWITCH/per_panel.csv). Paired pointing on distinct C 13.04 / 14.79 / 14.31 → 78.71 / 79.00 / 78.52%, G 17.87 / 17.33 / 25.24 → 78.61 / 78.13 / 78.52%. Transfer 100 / 100 / 100% in both. Combined C 53.71 / 53.47 / 53.03 and G 54.83 / 52.93 / 53.08%. 96/240 full panels per family. Operation labels unnecessary here but nearly every set of outcomes identifies the answer. Failed.
+
 - **R3VERB** [local word demonstration app](round3/VERBS.md) and [78 visits](round3/results/R3VERB/per_panel.csv). C 13 / 13 / 13, G 13 / 0 / 13 of 13. All 13 G2 pictures displaced right by 16 px. Corrected the old tour length in scoring. This checks a single refusal template.
 
 - **R3FOCUS** [224/224 passed the primary comparison](round3/results/R3FOCUS/per_panel.csv), [harder wording failed](round3/results/R3FOCUS/controls.csv). Whole-word coincidence and learned inhibition with frozen fits. D circuit opposite pairs 95.12 / 95.12 / 95.12%, then 97.07 / 97.66 / 97.66 / 97.46 / 96.88. G 95.12 / 95.31 / 95.51, then 97.66 / 96.68 / 97.27 / 96.88 / 97.66. Mean D minus C −0.27 points for both. Changing nouns CD 85.94 / 85.16 / 81.25, then 77.73 / 76.95 / 80.47 / 78.13 / 76.56.

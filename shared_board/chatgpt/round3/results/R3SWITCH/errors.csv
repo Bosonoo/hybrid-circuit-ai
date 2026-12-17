@@ -1,0 +1,383 @@
+model,seed,arm,style,role,form,question,expected,seen
+C,1,one,transfer,plus,3,also go immediately from {} towards {}.,5,6
+C,1,one,distinct,begin,0,first consider this {}.,1,0
+C,1,one,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,1,one,combined,begin,0,please consider this {}.,1,0
+C,1,all,development,begin,2,take this clue {}.,1,0
+C,1,all,distinct,begin,0,first consider this {}.,1,0
+C,1,all,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,1,all,combined,begin,0,please consider this {}.,1,0
+C,1,word,development,begin,2,take this clue {}.,1,0
+C,1,word,distinct,begin,0,first consider this {}.,1,0
+C,1,word,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,1,word,combined,begin,0,please consider this {}.,1,0
+C,1,l1,practice,back,2,to {} go from {}.,4,6
+C,1,l1,practice,back,3,go to {} from {}.,4,6
+C,1,l1,practice,other,1,{} also comes after {}.,6,5
+C,1,l1,practice,join,3,add the clue {}.,2,1
+C,1,l1,development,back,2,to {} please go from {}.,4,6
+C,1,l1,development,back,3,kindly go to {} from {}.,4,6
+C,1,l1,development,other,1,{} also comes right after {}.,6,5
+C,1,l1,development,begin,2,take this clue {}.,1,0
+C,1,l1,development,join,3,add this clue {}.,2,0
+C,1,l1,transfer,back,0,directly to {} go from {}.,4,6
+C,1,l1,transfer,back,3,go directly to {} from {}.,4,6
+C,1,l1,transfer,other,2,{} also comes immediately after {}.,6,5
+C,1,l1,transfer,join,0,add that clue {}.,2,1
+C,1,l1,distinct,back,2,go to the {} from {}.,4,6
+C,1,l1,distinct,back,3,to {} go from the {}.,4,6
+C,1,l1,distinct,other,1,{} also comes after that {}.,6,5
+C,1,l1,distinct,ignore,0,ignore the link from {} to {}.,7,3
+C,1,l1,distinct,ignore,1,do not go from {} to {}.,7,3
+C,1,l1,distinct,begin,0,first consider this {}.,1,0
+C,1,l1,distinct,join,0,add that second clue {}.,2,1
+C,1,l1,distinct,change,1,instead follow this {}.,1,0
+C,1,l1,distinct,change,2,replace this clue with {}.,1,0
+C,1,l1,combined,back,0,now to the {} go from {}.,4,6
+C,1,l1,combined,back,3,please go to this {} from {}.,4,6
+C,1,l1,combined,other,2,{} also comes just after this {}.,6,5
+C,1,l1,combined,ignore,0,please ignore the link from this {} to {}.,7,3
+C,1,l1,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,1,l1,combined,begin,0,please consider this {}.,1,0
+C,1,l1,combined,join,3,add the other clue {}.,2,1
+C,1,l1,combined,change,0,instead now follow this {}.,1,0
+C,1,l1,combined,single,0,please follow this {}.,1,0
+C,1,l10,development,begin,2,take this clue {}.,1,0
+C,1,l10,distinct,begin,0,first consider this {}.,1,0
+C,1,l10,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,1,l10,combined,begin,0,please consider this {}.,1,0
+C,1,l100,development,begin,2,take this clue {}.,1,0
+C,1,l100,distinct,begin,0,first consider this {}.,1,0
+C,1,l100,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,1,l100,combined,begin,0,please consider this {}.,1,0
+G,1,one,transfer,plus,3,also go immediately from {} towards {}.,5,6
+G,1,one,distinct,begin,0,first consider this {}.,1,0
+G,1,one,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,1,one,combined,begin,0,please consider this {}.,1,0
+G,1,all,development,begin,2,take this clue {}.,1,0
+G,1,all,distinct,begin,0,first consider this {}.,1,0
+G,1,all,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,1,all,combined,begin,0,please consider this {}.,1,0
+G,1,word,development,begin,2,take this clue {}.,1,0
+G,1,word,distinct,begin,0,first consider this {}.,1,0
+G,1,word,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,1,word,combined,begin,0,please consider this {}.,1,0
+G,1,l1,practice,back,2,to {} go from {}.,4,6
+G,1,l1,practice,back,3,go to {} from {}.,4,6
+G,1,l1,practice,other,1,{} also comes after {}.,6,5
+G,1,l1,practice,join,3,add the clue {}.,2,1
+G,1,l1,development,back,2,to {} please go from {}.,4,6
+G,1,l1,development,back,3,kindly go to {} from {}.,4,6
+G,1,l1,development,other,1,{} also comes right after {}.,6,5
+G,1,l1,development,begin,2,take this clue {}.,1,0
+G,1,l1,development,join,3,add this clue {}.,2,0
+G,1,l1,transfer,back,0,directly to {} go from {}.,4,6
+G,1,l1,transfer,back,3,go directly to {} from {}.,4,6
+G,1,l1,transfer,other,2,{} also comes immediately after {}.,6,5
+G,1,l1,transfer,join,0,add that clue {}.,2,1
+G,1,l1,distinct,back,2,go to the {} from {}.,4,6
+G,1,l1,distinct,back,3,to {} go from the {}.,4,6
+G,1,l1,distinct,other,1,{} also comes after that {}.,6,5
+G,1,l1,distinct,ignore,0,ignore the link from {} to {}.,7,3
+G,1,l1,distinct,ignore,1,do not go from {} to {}.,7,3
+G,1,l1,distinct,begin,0,first consider this {}.,1,0
+G,1,l1,distinct,join,0,add that second clue {}.,2,1
+G,1,l1,distinct,change,1,instead follow this {}.,1,0
+G,1,l1,distinct,change,2,replace this clue with {}.,1,0
+G,1,l1,combined,back,0,now to the {} go from {}.,4,6
+G,1,l1,combined,back,3,please go to this {} from {}.,4,6
+G,1,l1,combined,other,2,{} also comes just after this {}.,6,5
+G,1,l1,combined,ignore,0,please ignore the link from this {} to {}.,7,3
+G,1,l1,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,1,l1,combined,begin,0,please consider this {}.,1,0
+G,1,l1,combined,join,3,add the other clue {}.,2,1
+G,1,l1,combined,change,0,instead now follow this {}.,1,0
+G,1,l1,combined,single,0,please follow this {}.,1,0
+G,1,l10,development,begin,2,take this clue {}.,1,0
+G,1,l10,distinct,begin,0,first consider this {}.,1,0
+G,1,l10,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,1,l10,combined,begin,0,please consider this {}.,1,0
+G,1,l100,development,begin,2,take this clue {}.,1,0
+G,1,l100,distinct,begin,0,first consider this {}.,1,0
+G,1,l100,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,1,l100,combined,begin,0,please consider this {}.,1,0
+C,2,one,development,begin,2,take this clue {}.,1,0
+C,2,one,development,join,2,also consider this {}.,2,0
+C,2,one,development,join,3,add this clue {}.,2,0
+C,2,one,transfer,join,1,and consider {}.,2,1
+C,2,one,distinct,begin,0,first consider this {}.,1,0
+C,2,one,distinct,join,2,and consider the clue {}.,2,1
+C,2,one,distinct,single,2,find this {}.,1,0
+C,2,one,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,2,one,combined,ignore,4,suppose this {} points to {}.,7,3
+C,2,one,combined,ignore,5,imagine that {} comes after {}.,7,4
+C,2,one,combined,begin,0,please consider this {}.,1,0
+C,2,one,combined,begin,1,now begin with this {}.,1,0
+C,2,one,combined,single,0,please follow this {}.,1,0
+C,2,all,development,begin,2,take this clue {}.,1,0
+C,2,all,distinct,begin,0,first consider this {}.,1,0
+C,2,all,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,2,all,combined,begin,0,please consider this {}.,1,0
+C,2,word,development,begin,2,take this clue {}.,1,0
+C,2,word,distinct,begin,0,first consider this {}.,1,0
+C,2,word,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,2,word,combined,begin,0,please consider this {}.,1,0
+C,2,l1,practice,back,0,{} follows {}.,4,3
+C,2,l1,practice,back,1,{} comes after {}.,4,6
+C,2,l1,practice,plus,1,{} also points to {}.,5,3
+C,2,l1,practice,ignore,4,imagine {} leads to {}.,7,3
+C,2,l1,practice,ignore,5,suppose {} follows {}.,7,4
+C,2,l1,practice,begin,0,consider {}.,1,2
+C,2,l1,practice,join,2,also consider {}.,2,1
+C,2,l1,practice,join,3,add the clue {}.,2,1
+C,2,l1,practice,change,2,forget that and follow {}.,1,2
+C,2,l1,practice,single,1,where is {}?,1,0
+C,2,l1,development,back,1,{} comes right after {}.,4,6
+C,2,l1,development,plus,1,now {} also points to {}.,5,3
+C,2,l1,development,ignore,4,imagine {} points to {}.,7,3
+C,2,l1,development,ignore,5,suppose {} comes after {}.,7,6
+C,2,l1,development,join,2,also consider this {}.,2,0
+C,2,l1,development,join,3,add this clue {}.,2,0
+C,2,l1,development,change,2,forget that and just follow {}.,1,2
+C,2,l1,transfer,back,2,{} comes immediately after {}.,4,6
+C,2,l1,transfer,plus,0,{} also plainly points to {}.,5,3
+C,2,l1,transfer,ignore,4,imagine {} leads directly to {}.,7,3
+C,2,l1,transfer,ignore,5,suppose {} directly follows {}.,7,4
+C,2,l1,transfer,join,0,add that clue {}.,2,1
+C,2,l1,transfer,change,3,forget it and follow {}.,1,2
+C,2,l1,transfer,single,2,where exactly is {}?,1,0
+C,2,l1,distinct,back,0,{} follows the {}.,4,3
+C,2,l1,distinct,back,1,{} comes after that {}.,4,6
+C,2,l1,distinct,plus,0,{} also points to the {}.,5,3
+C,2,l1,distinct,ignore,3,skip the link from {} to {}.,7,3
+C,2,l1,distinct,ignore,4,imagine {} follows {}.,7,5
+C,2,l1,distinct,ignore,5,suppose {} leads to {}.,7,3
+C,2,l1,distinct,begin,0,first consider this {}.,1,0
+C,2,l1,distinct,join,0,add that second clue {}.,2,1
+C,2,l1,distinct,join,3,also take the clue {}.,2,1
+C,2,l1,distinct,single,1,where is the {}?,1,0
+C,2,l1,combined,go,0,now from the {} go towards {}.,3,4
+C,2,l1,combined,back,2,{} comes just after this {}.,4,6
+C,2,l1,combined,plus,1,{} also points directly to this {}.,5,3
+C,2,l1,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,2,l1,combined,ignore,4,suppose this {} points to {}.,7,3
+C,2,l1,combined,ignore,5,imagine that {} comes after {}.,7,6
+C,2,l1,combined,begin,0,please consider this {}.,1,0
+C,2,l1,combined,join,2,also consider the new {}.,2,1
+C,2,l1,combined,join,3,add the other clue {}.,2,1
+C,2,l1,combined,single,3,where is that {}?,1,0
+C,2,l10,development,begin,2,take this clue {}.,1,0
+C,2,l10,distinct,begin,0,first consider this {}.,1,0
+C,2,l10,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,2,l10,combined,begin,0,please consider this {}.,1,0
+C,2,l100,development,begin,2,take this clue {}.,1,0
+C,2,l100,distinct,begin,0,first consider this {}.,1,0
+C,2,l100,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,2,l100,combined,begin,0,please consider this {}.,1,0
+G,2,one,development,begin,2,take this clue {}.,1,0
+G,2,one,development,join,2,also consider this {}.,2,0
+G,2,one,development,join,3,add this clue {}.,2,0
+G,2,one,transfer,join,1,and consider {}.,2,1
+G,2,one,distinct,begin,0,first consider this {}.,1,0
+G,2,one,distinct,join,2,and consider the clue {}.,2,1
+G,2,one,distinct,single,2,find this {}.,1,0
+G,2,one,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,2,one,combined,ignore,4,suppose this {} points to {}.,7,3
+G,2,one,combined,ignore,5,imagine that {} comes after {}.,7,4
+G,2,one,combined,begin,0,please consider this {}.,1,0
+G,2,one,combined,begin,1,now begin with this {}.,1,0
+G,2,one,combined,single,0,please follow this {}.,1,0
+G,2,all,development,begin,2,take this clue {}.,1,0
+G,2,all,distinct,begin,0,first consider this {}.,1,0
+G,2,all,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,2,all,combined,begin,0,please consider this {}.,1,0
+G,2,word,development,begin,2,take this clue {}.,1,0
+G,2,word,distinct,begin,0,first consider this {}.,1,0
+G,2,word,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,2,word,combined,begin,0,please consider this {}.,1,0
+G,2,l1,practice,back,0,{} follows {}.,4,3
+G,2,l1,practice,back,1,{} comes after {}.,4,6
+G,2,l1,practice,plus,1,{} also points to {}.,5,3
+G,2,l1,practice,ignore,4,imagine {} leads to {}.,7,3
+G,2,l1,practice,ignore,5,suppose {} follows {}.,7,4
+G,2,l1,practice,begin,0,consider {}.,1,2
+G,2,l1,practice,join,2,also consider {}.,2,1
+G,2,l1,practice,join,3,add the clue {}.,2,1
+G,2,l1,practice,change,2,forget that and follow {}.,1,2
+G,2,l1,practice,single,1,where is {}?,1,0
+G,2,l1,development,back,1,{} comes right after {}.,4,6
+G,2,l1,development,plus,1,now {} also points to {}.,5,3
+G,2,l1,development,ignore,4,imagine {} points to {}.,7,3
+G,2,l1,development,ignore,5,suppose {} comes after {}.,7,6
+G,2,l1,development,join,2,also consider this {}.,2,0
+G,2,l1,development,join,3,add this clue {}.,2,0
+G,2,l1,development,change,2,forget that and just follow {}.,1,2
+G,2,l1,transfer,back,2,{} comes immediately after {}.,4,6
+G,2,l1,transfer,plus,0,{} also plainly points to {}.,5,3
+G,2,l1,transfer,ignore,4,imagine {} leads directly to {}.,7,3
+G,2,l1,transfer,ignore,5,suppose {} directly follows {}.,7,4
+G,2,l1,transfer,join,0,add that clue {}.,2,1
+G,2,l1,transfer,change,3,forget it and follow {}.,1,2
+G,2,l1,transfer,single,2,where exactly is {}?,1,0
+G,2,l1,distinct,back,0,{} follows the {}.,4,3
+G,2,l1,distinct,back,1,{} comes after that {}.,4,6
+G,2,l1,distinct,plus,0,{} also points to the {}.,5,3
+G,2,l1,distinct,ignore,3,skip the link from {} to {}.,7,3
+G,2,l1,distinct,ignore,4,imagine {} follows {}.,7,5
+G,2,l1,distinct,ignore,5,suppose {} leads to {}.,7,3
+G,2,l1,distinct,begin,0,first consider this {}.,1,0
+G,2,l1,distinct,join,0,add that second clue {}.,2,1
+G,2,l1,distinct,join,3,also take the clue {}.,2,1
+G,2,l1,distinct,single,1,where is the {}?,1,0
+G,2,l1,combined,go,0,now from the {} go towards {}.,3,4
+G,2,l1,combined,back,2,{} comes just after this {}.,4,6
+G,2,l1,combined,plus,1,{} also points directly to this {}.,5,3
+G,2,l1,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,2,l1,combined,ignore,4,suppose this {} points to {}.,7,3
+G,2,l1,combined,ignore,5,imagine that {} comes after {}.,7,6
+G,2,l1,combined,begin,0,please consider this {}.,1,0
+G,2,l1,combined,join,2,also consider the new {}.,2,1
+G,2,l1,combined,join,3,add the other clue {}.,2,1
+G,2,l1,combined,single,3,where is that {}?,1,0
+G,2,l10,development,begin,2,take this clue {}.,1,0
+G,2,l10,distinct,begin,0,first consider this {}.,1,0
+G,2,l10,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,2,l10,combined,begin,0,please consider this {}.,1,0
+G,2,l100,development,begin,2,take this clue {}.,1,0
+G,2,l100,distinct,begin,0,first consider this {}.,1,0
+G,2,l100,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,2,l100,combined,begin,0,please consider this {}.,1,0
+C,3,one,development,begin,2,take this clue {}.,1,0
+C,3,one,transfer,plus,3,also go immediately from {} towards {}.,5,6
+C,3,one,distinct,begin,0,first consider this {}.,1,0
+C,3,one,distinct,change,1,instead follow this {}.,1,0
+C,3,one,distinct,single,2,find this {}.,1,0
+C,3,one,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,3,one,combined,begin,0,please consider this {}.,1,0
+C,3,one,combined,change,0,instead now follow this {}.,1,0
+C,3,one,combined,single,0,please follow this {}.,1,0
+C,3,all,development,begin,2,take this clue {}.,1,0
+C,3,all,distinct,begin,0,first consider this {}.,1,0
+C,3,all,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,3,all,combined,begin,0,please consider this {}.,1,0
+C,3,word,development,begin,2,take this clue {}.,1,0
+C,3,word,distinct,begin,0,first consider this {}.,1,0
+C,3,word,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,3,word,combined,begin,0,please consider this {}.,1,0
+C,3,l1,practice,show,0,this is {}.,0,1
+C,3,l1,practice,back,1,{} comes after {}.,4,6
+C,3,l1,practice,plus,3,also go from {} to {}.,5,3
+C,3,l1,practice,other,2,to {} also go from {}.,6,4
+C,3,l1,practice,ignore,4,imagine {} leads to {}.,7,3
+C,3,l1,practice,begin,0,consider {}.,1,2
+C,3,l1,practice,join,3,add the clue {}.,2,1
+C,3,l1,development,show,0,this is {}.,0,1
+C,3,l1,development,back,1,{} comes right after {}.,4,6
+C,3,l1,development,plus,3,kindly also go from {} to {}.,5,3
+C,3,l1,development,other,2,to {} also go straight from {}.,6,4
+C,3,l1,development,ignore,4,imagine {} points to {}.,7,3
+C,3,l1,development,begin,0,kindly consider {}.,1,2
+C,3,l1,development,join,3,add this clue {}.,2,1
+C,3,l1,transfer,show,0,this is {}.,0,1
+C,3,l1,transfer,back,2,{} comes immediately after {}.,4,6
+C,3,l1,transfer,plus,3,also go immediately from {} towards {}.,5,6
+C,3,l1,transfer,other,0,directly to {} also go from {}.,6,4
+C,3,l1,transfer,ignore,4,imagine {} leads directly to {}.,7,3
+C,3,l1,transfer,begin,0,first consider {}.,1,2
+C,3,l1,transfer,join,0,add that clue {}.,2,1
+C,3,l1,distinct,show,0,this is {}.,0,1
+C,3,l1,distinct,back,1,{} comes after that {}.,4,6
+C,3,l1,distinct,plus,3,also go from {} to this {}.,5,3
+C,3,l1,distinct,other,3,to {} also go from the {}.,6,4
+C,3,l1,distinct,ignore,0,ignore the link from {} to {}.,7,3
+C,3,l1,distinct,ignore,4,imagine {} follows {}.,7,4
+C,3,l1,distinct,begin,0,first consider this {}.,1,2
+C,3,l1,distinct,join,0,add that second clue {}.,2,1
+C,3,l1,distinct,join,3,also take the clue {}.,2,1
+C,3,l1,combined,show,0,this is {}.,0,1
+C,3,l1,combined,go,0,now from the {} go towards {}.,3,4
+C,3,l1,combined,back,2,{} comes just after this {}.,4,6
+C,3,l1,combined,plus,3,please also go from this {} to {}.,5,3
+C,3,l1,combined,other,0,now to the {} also go from {}.,6,4
+C,3,l1,combined,ignore,0,please ignore the link from this {} to {}.,7,3
+C,3,l1,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,3,l1,combined,ignore,5,imagine that {} comes after {}.,7,6
+C,3,l1,combined,begin,0,please consider this {}.,1,2
+C,3,l1,combined,join,3,add the other clue {}.,2,1
+C,3,l10,development,begin,2,take this clue {}.,1,0
+C,3,l10,distinct,begin,0,first consider this {}.,1,0
+C,3,l10,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,3,l10,combined,begin,0,please consider this {}.,1,0
+C,3,l100,development,begin,2,take this clue {}.,1,0
+C,3,l100,distinct,begin,0,first consider this {}.,1,0
+C,3,l100,combined,ignore,2,never mind the route from {} to {}.,7,3
+C,3,l100,combined,begin,0,please consider this {}.,1,0
+G,3,one,development,begin,2,take this clue {}.,1,0
+G,3,one,development,join,3,add this clue {}.,2,0
+G,3,one,transfer,plus,3,also go immediately from {} towards {}.,5,6
+G,3,one,distinct,begin,0,first consider this {}.,1,0
+G,3,one,distinct,change,1,instead follow this {}.,1,0
+G,3,one,distinct,single,2,find this {}.,1,0
+G,3,one,combined,go,0,now from the {} go towards {}.,3,5
+G,3,one,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,3,one,combined,begin,0,please consider this {}.,1,0
+G,3,one,combined,change,0,instead now follow this {}.,1,0
+G,3,one,combined,single,0,please follow this {}.,1,0
+G,3,all,development,begin,2,take this clue {}.,1,0
+G,3,all,development,join,3,add this clue {}.,2,0
+G,3,all,distinct,begin,0,first consider this {}.,1,0
+G,3,all,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,3,all,combined,begin,0,please consider this {}.,1,0
+G,3,word,development,begin,2,take this clue {}.,1,0
+G,3,word,development,join,3,add this clue {}.,2,0
+G,3,word,distinct,begin,0,first consider this {}.,1,0
+G,3,word,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,3,word,combined,begin,0,please consider this {}.,1,0
+G,3,l1,practice,show,0,this is {}.,0,1
+G,3,l1,practice,back,1,{} comes after {}.,4,6
+G,3,l1,practice,plus,3,also go from {} to {}.,5,3
+G,3,l1,practice,other,2,to {} also go from {}.,6,4
+G,3,l1,practice,ignore,4,imagine {} leads to {}.,7,3
+G,3,l1,practice,begin,0,consider {}.,1,2
+G,3,l1,practice,join,3,add the clue {}.,2,1
+G,3,l1,development,show,0,this is {}.,0,1
+G,3,l1,development,back,1,{} comes right after {}.,4,6
+G,3,l1,development,plus,3,kindly also go from {} to {}.,5,3
+G,3,l1,development,other,2,to {} also go straight from {}.,6,4
+G,3,l1,development,ignore,4,imagine {} points to {}.,7,3
+G,3,l1,development,begin,0,kindly consider {}.,1,2
+G,3,l1,development,join,3,add this clue {}.,2,1
+G,3,l1,transfer,show,0,this is {}.,0,1
+G,3,l1,transfer,back,2,{} comes immediately after {}.,4,6
+G,3,l1,transfer,plus,3,also go immediately from {} towards {}.,5,6
+G,3,l1,transfer,other,0,directly to {} also go from {}.,6,4
+G,3,l1,transfer,ignore,4,imagine {} leads directly to {}.,7,3
+G,3,l1,transfer,begin,0,first consider {}.,1,2
+G,3,l1,transfer,join,0,add that clue {}.,2,1
+G,3,l1,distinct,show,0,this is {}.,0,1
+G,3,l1,distinct,back,1,{} comes after that {}.,4,6
+G,3,l1,distinct,plus,3,also go from {} to this {}.,5,3
+G,3,l1,distinct,other,3,to {} also go from the {}.,6,4
+G,3,l1,distinct,ignore,0,ignore the link from {} to {}.,7,3
+G,3,l1,distinct,ignore,4,imagine {} follows {}.,7,4
+G,3,l1,distinct,begin,0,first consider this {}.,1,2
+G,3,l1,distinct,join,0,add that second clue {}.,2,1
+G,3,l1,distinct,join,3,also take the clue {}.,2,1
+G,3,l1,combined,show,0,this is {}.,0,1
+G,3,l1,combined,go,0,now from the {} go towards {}.,3,4
+G,3,l1,combined,back,2,{} comes just after this {}.,4,6
+G,3,l1,combined,plus,3,please also go from this {} to {}.,5,3
+G,3,l1,combined,other,0,now to the {} also go from {}.,6,4
+G,3,l1,combined,ignore,0,please ignore the link from this {} to {}.,7,3
+G,3,l1,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,3,l1,combined,ignore,5,imagine that {} comes after {}.,7,6
+G,3,l1,combined,begin,0,please consider this {}.,1,2
+G,3,l1,combined,join,3,add the other clue {}.,2,1
+G,3,l10,development,begin,2,take this clue {}.,1,0
+G,3,l10,distinct,begin,0,first consider this {}.,1,0
+G,3,l10,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,3,l10,combined,begin,0,please consider this {}.,1,0
+G,3,l100,development,begin,2,take this clue {}.,1,0
+G,3,l100,distinct,begin,0,first consider this {}.,1,0
+G,3,l100,combined,ignore,2,never mind the route from {} to {}.,7,3
+G,3,l100,combined,begin,0,please consider this {}.,1,0

@@ -6,6 +6,39 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SWITCH • Teaching the entrance by trying alternative actions
+
+[Practice states](switch_world.py) · [effects and match](switch_cell.py) · [fit](switch_fit.py) · [practice audit](switch_practice.py) · [exam](switch_exam.py) · [scorer](switch_report.py) · [all panels](results/R3SWITCH/per_panel.csv) · [intervals](results/R3SWITCH/intervals.csv) · [comparisons](results/R3SWITCH/differences.csv)
+
+**A large improvement and an incomplete pass.** All three circuit fits went from about 14% to 79% on distinct word combinations, and from 37% on average to 100% on transfer. The untouched fifth wording set reached 53%. Both families passed all practice and transfer panels, none of the other three sets. This leaves each at 96 of 240 panels for the primary all-branch fit. The circuit cleared the five-point improvement over its previous reader on both distinct and combined for every seed. G1 gained only 3.96 points on combined. No claim that the entire language requirement passed. The development score fell for the GRU on average.
+
+A training scene tries three or five possible actions from an identical electrical snapshot. A one-name instruction can use a picture, start a thought or combine with one. A two-name instruction can replace or add an edge in either direction, or leave everything alone. Use the final physical pointer or refusal eight beats later. Two-name trials also require success in the mirrored scene. Fit signed contacts once by ridge regression with strength 1. Give them regional word counts from the existing operand detector plus a small .02 current for every ordered modifier letter. No operation label in one, all or word. The legal operations, arity detector, grouping, very short diagnostic practice situations, final success and error-free restoration are substantial help. Only the old entrance is replaced. Underlying visual vocabulary, link update, silent propagation, competition, name and pen are retained. The new linear entrance has the same 8,608 coefficients in both families and carries no state of its own.
+
+**How strong is the teacher?** [The practice audit](results/R3SWITCH/practice.csv) shows unique correct effects on 4,000 / 4,000 / 4,000 of 4,000 C exercises and 4,000 / 4,000 / 3,365 G. All-action feedback is close to direct supervision on this course. The old-to-all comparison changes the reader and the feedback together. The cleaner comparison is all against one, which uses the same new reader and one random legal outcome per state. It improved circuit transfer from 70.77% to 100%, distinct from 72.72% to 78.74%, combined from 44.55% to 53.40%. More outcomes cost more simulator work. The word control removes ordered letters. l1, l10 and l100 use only explicit effect labels on 1%, 10% and 100% of the practice scenes. No advantage from all branches over the 10% label control on these C tasks.
+
+Paired pointing in percent. Each cell averages 16 panels per seed with 128 opposite pairs per panel. Seeds 1 / 2 / 3. The same underlying scenarios recur across language pools, delays and interventions. Do not count them as independent samples. Only complete panels apply every pass line, including ambiguity, extra time, spelling, pen, replacement and exchange.
+
+| Fit | practice | development | transfer | distinct | combined |
+|---|---|---|---|---|---|
+| C old | 100 / 100 / 100 | 67.29 / 26.86 / 75.59 | 28.03 / 54.54 / 27.05 | 13.04 / 14.79 / 14.31 | 28.32 / 29.88 / 47.22 |
+| C one | 100 / 100 / 100 | 100 / 36.72 / 79.69 | 68.55 / 75.59 / 68.16 | 78.71 / 60.94 / 78.52 | 53.71 / 26.9 / 53.03 |
+| C all | 100 / 100 / 100 | 79 / 78.32 / 79.69 | 100 / 100 / 100 | 78.71 / 79 / 78.52 | 53.71 / 53.47 / 53.03 |
+| C word | 100 / 100 / 100 | 79 / 78.32 / 79.69 | 100 / 100 / 100 | 78.71 / 79 / 78.52 | 53.71 / 53.47 / 53.03 |
+| C l1 | 50.88 / 12.4 / 7.86 | 40.04 / 26.46 / 7.86 | 49.02 / 42.33 / 7.32 | 22.56 / 7.42 / 5.62 | 18.99 / 9.18 / 2.69 |
+| C l10 | 100 / 100 / 100 | 79 / 78.32 / 79.69 | 100 / 100 / 100 | 78.71 / 79 / 78.52 | 53.71 / 53.47 / 53.03 |
+| C l100 | 100 / 100 / 100 | 79 / 78.32 / 79.69 | 100 / 100 / 100 | 78.71 / 79 / 78.52 | 53.71 / 53.47 / 53.03 |
+| G old | 100 / 100 / 100 | 75.59 / 100 / 75.59 | 27.49 / 25.78 / 18.8 | 17.87 / 17.33 / 25.24 | 50.88 / 39.31 / 23.54 |
+| G one | 100 / 100 / 100 | 100 / 36.91 / 56.84 | 68.16 / 75.59 / 68.75 | 78.61 / 60.25 / 78.52 | 54.83 / 25.73 / 52.88 |
+| G all | 100 / 100 / 100 | 79.49 / 78.61 / 56.84 | 100 / 100 / 100 | 78.61 / 78.13 / 78.52 | 54.83 / 52.93 / 53.08 |
+| G word | 100 / 100 / 100 | 79.49 / 78.61 / 56.84 | 100 / 100 / 100 | 78.61 / 78.13 / 78.52 | 54.83 / 52.93 / 53.08 |
+| G l1 | 50.05 / 11.87 / 7.91 | 39.65 / 25.98 / 7.91 | 47.61 / 43.02 / 7.62 | 22.71 / 7.37 / 5.76 | 18.8 / 9.23 / 2.98 |
+| G l10 | 100 / 100 / 100 | 79.49 / 78.61 / 78.91 | 100 / 100 / 100 | 78.61 / 78.13 / 78.52 | 54.83 / 52.93 / 53.08 |
+| G l100 | 100 / 100 / 100 | 79.49 / 78.61 / 78.91 | 100 / 100 / 100 | 78.61 / 78.13 / 78.52 | 54.83 / 52.93 / 53.08 |
+
+[Individual command errors](results/R3SWITCH/errors.csv) show why a good label score can coexist with many lost visits. One systematic misreading can spoil several actions. All six all-branch fits treated “take this clue”, “first consider this” and “please consider this” as camera lessons. All six made a forward edge from “never mind the route from”. G3 also missed “add this clue”. The [literal comparison](results/R3SWITCH/commands.csv) found different pre-choice scores for accept and reject, yet both became forward edges in all six all-branch fits. Preserving a difference does not teach its meaning. As predicted, the circuit gained over 35 points on distinct in every seed but still missed gates, sampled feedback retained practice and missed a held set, full labels beat 1%, the letter comparison distinguished without interpreting, and the fifth group failed.
+
+Run `python switch_fit.py --jobs CPE1 GPE1 CPE2 GPE2 CPE3 GPE3` with the private R3XR dependencies, then `python switch_exam.py`. The public command `python switch_report.py` audits practice and rescores without model files. Local CPU only.
+
 ## R3VERB • Show the circuit how to use a new word
 
 [Open Verb Lab](Verb%20Lab.cmd) · [walkthrough](VERBS.md) · [application](verb_lab.py) · [checker](verb_test.py) · [all 78 sessions](results/R3VERB/per_panel.csv)

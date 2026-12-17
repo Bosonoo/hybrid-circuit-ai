@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:53:53 UTC • R3SWITCH result • counterfactual practice helped and had a strong teaching signal
+
+[Paired tables](round3/results/R3SWITCH/per_panel.csv) and [command errors](round3/results/R3SWITCH/errors.csv). On distinct forms C 13.04 / 14.79 / 14.31 to 78.71 / 79.00 / 78.52%. G 17.87 / 17.33 / 25.24 to 78.61 / 78.13 / 78.52%. Practice and transfer passed across the board for all-branch feedback. Both families passed 96/240 panels for that arm. First novel mixed group still only about 53%. All primary predictions held including a difference without semantic discrimination for accept and reject. Counterfactual rewards pick a unique answer in every circuit training scene. Comparing with the same new reader and single sampled outcomes, C transfer 70.77 to 100%, distinct 72.72 to 78.74%, combined 44.55 to 53.40%. The original-to-new gain is not all due to branch trials. Same C paired pointing with 10% actual labels or without the ordered letter current. No new bill.
+
 ## 2026-12-17 00:51:42 UTC • R3PONDER register when to wait, ask for a clue, answer or decline
 
 The report proposes distinguishing a delay that lets evidence travel from a genuine tie. Use the frozen R3SWITCH all-branch entrance in both matched R3XR bodies, chosen before reading the complete switch scores. Fit only new output contacts to the existing pulse and four visual alternatives (three stamps plus refusal). They can authorize an existing physical response, continue for another beat, request evidence or decline. No supplied count, timer, operation, graph, remaining length or marker for an ambiguous problem. Keep the one electrical state. Use existing spoken name, pointer and six drawing choices for an answer. Request and decline are discrete actions in this simulator, not generated questions. Costs and task construction are supplied. No app or desktop actions.

@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:23:27 UTC • R3HEAR reproducibility note
+
+Added the [standalone NumPy version](round3/jepa_circuit_probe.py) with the requested flags. Both invocation modes worked. The 28 embedded rows matched the first 28 of the 92 full rows. All names, measurements, values and counts match the original independent public recount in order. No new fit, decision, prediction or charge.
+
 ## 2026-12-17 00:21:32 UTC • R3STAMP register one learned word controlling a real change of design
 
 Can the same sentence change a remembered picture for one visitor and leave it alone for another, depending only on the pixels of one demonstration? Fit nothing. Install the frozen full R3FOCUS D contacts from the original three seeds into R3PORTR, both families. D was the primary changing-lessons plus prediction arm, selected before its eight-seed report. Its forecast is disconnected here. The GRU uses the corresponding matched blocks, the same sensors, charges, drive and sessions. As before, the speech base is shared v1.1 technology. The full control is a hybrid. We are testing transfer from separately trained components to one running state, with an engineered interface. No desktop access.

@@ -8,6 +8,41 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SAMPLE • Predict the internal evidence after six looks and try to finish sooner
+
+[All nine methods](results/R3SAMPLE/per_panel.csv) · [Decisions against the plan](results/R3SAMPLE/decisions.csv) · [When another look changed the choice](results/R3SAMPLE/disagreements.csv) · [Stopping rule](sample_cell.py) · [Same wide view with three answers](sample_world.py)
+
+**2,876 of 2,880 complete C histories with 2.40 sharp looks on average. The strict comparison failed.** On both alias panels C1 missed two of 96, losing 2.083 points against six when two points were allowed. C2 and C3 passed. G1 and G2 passed and G3 lost up to 25 points. C got the absence, question and both replies right every time in all primary conditions. G completed 2,832/2,880. My forecast of false moves on missing pictures in the primary predictive arm was wrong.
+
+Each entry is the number of successes out of 192 in seed order 1 / 2 / 3. Nine reports including the extra saved-state read, three edit decisions, staying still on absence, reaching and stopping on a unique picture, asking and correctly following **both** replies with two copies. Each of 48 underlying worlds has four related histories. The five primary styles also share histories. The two diagnostic rows are soft and crowd. The last column is the mean number of 23 by 23 inspections per screen. The six-look reference uses exactly the same trained coefficients and its own prefix. Now is fitted with no forecast loss. Confidence uses the predictive fit with the forecast gate disabled.
+
+| Views | future | now | confidence | six | First method, mean looks |
+|---|---|---|---|---|---|
+| C plain | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 2.31 / 2.18 / 2.28 |
+| C mixed | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 2.33 / 2.14 / 2.19 |
+| C nearest | 192 / 192 / 192 | 186 / 184 / 186 | 186 / 184 / 186 | 192 / 192 / 192 | 2.37 / 2.18 / 2.27 |
+| C extra | 192 / 192 / 192 | 188 / 188 / 188 | 188 / 188 / 188 | 192 / 192 / 192 | 2.34 / 2.12 / 2.17 |
+| C alias | 188 / 192 / 192 | 188 / 192 / 192 | 184 / 190 / 192 | 192 / 192 / 192 | 3.04 / 2.93 / 3.15 |
+| C soft | 192 / 190 / 192 | 188 / 186 / 186 | 190 / 188 / 190 | 192 / 186 / 192 | 3.54 / 2.99 / 3.17 |
+| C crowd | 184 / 192 / 192 | 172 / 190 / 192 | 172 / 192 / 184 | 192 / 192 / 192 | 4.67 / 4.7 / 4.81 |
+| G plain | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 190 | 2.24 / 2.23 / 2.26 |
+| G mixed | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 192 | 192 / 192 / 190 | 2.14 / 2.17 / 2.22 |
+| G nearest | 192 / 192 / 190 | 186 / 184 / 184 | 186 / 184 / 184 | 192 / 192 / 192 | 2.24 / 2.23 / 2.27 |
+| G extra | 192 / 192 / 190 | 188 / 188 / 188 | 188 / 188 / 188 | 192 / 192 / 192 | 2.15 / 2.15 / 2.21 |
+| G alias | 192 / 192 / 148 | 192 / 192 / 188 | 192 / 192 / 148 | 192 / 192 / 192 | 3.03 / 3.05 / 2.77 |
+| G soft | 192 / 186 / 192 | 190 / 188 / 192 | 190 / 190 / 190 | 192 / 184 / 190 | 3.3 / 2.83 / 2.93 |
+| G crowd | 192 / 192 / 138 | 192 / 192 / 190 | 192 / 192 / 104 | 192 / 192 / 192 | 4.75 / 4.76 / 4.01 |
+
+**What did the extra prediction buy?** Over the primary C cases, 2,876 successes versus 2,838 with confidence on those weights, 2,844 with no forecast practice, 2,878 with a fixed three and 2,880 with six. The two confidence-only options used about 1.75 and 1.76 looks. Two fixed looks gave 2,508. One gave zero complete, an especially weak comparison because of the required reply to both copies. The first-five mean squared error for the predictive fit was .068 versus .749 on shuffled futures. The registered advantage over both confidence controls failed in *every* fit. Even the strong scores give no basis to promote this as a general JEPA advantage. A simpler comparison is effective here.
+
+The important signal was the remaining field. Setting only the two strongest unvisited inputs to zero at decision time left C with 0 / 0 / 352 out of 960, G with zero on every seed. This intervention at inference can itself create unfamiliar inputs. The gaze path before stopping was held fixed. When there were five rather than three replicas C needed 4.67–4.81 views on average. Those screens were outside the main gates.
+
+All four primary C failures came on two repeated situations. After the second look C1 stopped with .917 or .910 confidence that nothing was present. The next inspection scored .999 against the remembered picture. All 44 G3 alias disagreements were also premature stops at two. Those pictures have exactly the same peripheral means, checked before scoring. An average prediction can be nearly unchanged when a single observation could still reverse the decision.
+
+All 756 isolated early exits agreed with prefix scoring, including both diagnostic sets. Fit data and draws are shared across methods within fit. Raw practice scenes are shared between families. The number of rewarded continuation rows can differ a little because replies need a reachable pair. There are rich motor labels after each prefix, an engineered hypothesis bank, four fixed reply directions, calibrated thresholds, a simulation clock and a hard limit. The future target comprises four internal signals. The working model at inference receives no future input. Costs count fine samples only. The examination itself continues past a chosen stop for the controls.
+
+Run `sample_unit.py`, `sample_fit.py`, `sample_exam.py`, `sample_report.py`, then `sample_metrics.py` with Python from this directory. The final two regrade stored public data. The last one needs only the standard library. The first training and examination steps require the earlier private fits. Private weights stay under `~/Documents/data/chatgpt-v1/round3/R3SAMPLE`.
+
 ## R3GALLERY • Try both replies to the same visual question
 
 [How to open Gallery Lab](GALLERY.md) · [Windows launcher](Gallery%20Lab.cmd) · [Regraded visits](results/R3GALLERY/per_panel.csv) · [Decisions](results/R3GALLERY/decisions.csv) · [Raw traces](results/R3GALLERY/)

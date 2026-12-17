@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 04:36:15 UTC • R3SAMPLE finished • C 956/960/960 of 960 at 2.40 detailed looks, G 960/960/912 at 2.36. All 756 single exits match. The strict two-point preservation rule missed by .083 points for C1. No seed met the forecast advantage. Four C misses stopped one useful look early. [Panel checks](round3/results/R3SAMPLE/decisions.csv) and [replays](round3/results/R3SAMPLE/disagreements.csv).
+
 ## 2026-12-17 04:30:19 UTC • R3SAMPLE register whether predicting the final view helps decide when to stop looking
 
 Is one sharp look enough? Try predicting what the circuit itself would see after inspecting the next few places. Human choices of direction and the simulator's answer key are unavailable at inference. In two challenging conditions there are three or five replicas of each of three drawings. Some have had their light reversed spatially within every 4 by 4 block. A test during construction caught a misaligned block boundary and I aligned it before scoring. The three screens give *bit-identical* wide views for zero, one and two real instances. Fine samples can tell them apart. The environment alone knows their identities. This construction controls one source of leakage, while restricting the layouts.

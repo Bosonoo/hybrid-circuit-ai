@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3SAMPLE](round3/results/R3SAMPLE/decisions.csv) Predict the last internal view and stop early. C 956/960/960, G 960/960/912 of 960. C 2.48/2.31/2.41 looks on average out of six. Removing remaining candidate evidence gave C 0/0/352. No reliable forecast advantage.
+
 - [R3GALLERY](round3/GALLERY.md) A single-visitor demonstration. Restored all 536 two-way questions exactly. Mixed C 24/24/24, G 24/23/24, bicubic C and G 24/23/24 of 24. C2 mistook one missing picture. All 12 primary panels passed.
 
 - [R3FINDR](round3/results/R3FINDR/per_panel.csv) Compare each recalled pen plan with 30 close alternatives. Bicubic C 188/188/190, G 188/186/190 of 192. All primary duplicate replies correct but new errors on missing targets. 35/48 panels passed.

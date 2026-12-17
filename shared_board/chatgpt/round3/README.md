@@ -6,6 +6,56 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3PONDER • A correct answer can be ready while the circuit still waits
+
+**Failed.** On four-link problems with familiar instructions, every fitted body had the right pointer, three letters and six drawing choices by tick eight. The new J circuit elected to keep waiting through the deadline on 20.31 / 18.42 / 10.16% of individual decisions. It did not issue a wrong physical report in those deep panels. That still leaves only 33.98 / 49.22 / 62.89% of worlds entirely right. Matched J GRU 91.02 / 64.84 / 65.23%. A policy-only GRU reached 98.44 / 100 / 99.61%. The circuit is behind on this choice.
+
+[Generator](ponder_world.py) · [readout](ponder_cell.py) · [fit](ponder_fit.py) · [examiner](ponder_exam.py) · [replay](ponder_report.py) · [scores](results/R3PONDER/per_panel.csv) · [intervals](results/R3PONDER/intervals.csv) · [matched differences](results/R3PONDER/differences.csv) · [difference intervals](results/R3PONDER/paired.csv)
+
+### What a world costs
+
+Give the frozen R3SWITCH all-branch circuit or GRU three names and a graph. A single clue has exactly two possible answers. Ask for evidence, restore the same waiting pulse for each of the two continuations, give the right answer in both, follow a later replacement in each, handle a direct question and decline an unconnected name. Complete requires all seven. Asking and declining are choices in this simulator. It cannot compose a clarifying sentence. The teacher replies at tick eight if asked. The scorer also examines each continuation even if the first decision was wrong. The next branch starts at tick eight. No new private recurrent state or outside answer. An existing charge is copied only for interventions.
+
+The actions are wait, ask, release the existing physical response or decline. Full physical correctness is worth +1, a miss −1, a useful question .68 and a question without an answer −.32. Each wait costs .04. Training can use the best future physical outcome and both possible continuations for these prices. This is a strong teacher and a supplied price of asking. It is separate from prediction. The current inputs are physical patch features, present readout, terminal-to-picture agreement and instantaneous charge, occupancy, motion and drift statistics. There is no tick, number of links or problem type input. Identical sensors and histories for the two families. New contacts have 14,071 C and 14,097 G parameters.
+
+### Four-link test
+
+Cell order 1 / 2 / 3, average of two decks of 128 worlds each. V regresses a single convex mixture of image effects, P forecasts a categorical distribution, J adds a predictive image loss, S shuffles the predictive targets. N has action pricing alone. R has the same forecast as P with one sampled action price per moment. All fit on 1,024 one or two link worlds with matching starts, optimizer steps and sampled moments. Only one later truth per split is supplied to the forecast. J learns the projected visual effect of touching each object. This is a known display effect. It does not itself reveal whether touching the object is correct.
+
+| Fit | Task | complete | ask | direct | split | fork_brier | timeout | delay |
+|---|---|---|---|---|---|---|---|---|
+| CV | deep | 41.02 / 61.33 / 68.36 | 83.98 / 98.05 / 97.27 | 78.52 / 83.2 / 87.89 | 69.53 / 66.02 / 64.45 | 0.56 / 0.57 / 0.57 | 20.98 / 11.55 / 9.49 | 4.28 / 3.57 / 3.73 |
+| CP | deep | 30.86 / 69.14 / 59.77 | 80.86 / 98.83 / 95.31 | 77.73 / 87.5 / 92.19 | 59.38 / 58.59 / 60.16 | 0.58 / 0.59 / 0.59 | 23.6 / 8.93 / 9.82 | 4.68 / 3.35 / 3.8 |
+| CJ | deep | 33.98 / 49.22 / 62.89 | 92.97 / 82.42 / 87.5 | 77.73 / 80.47 / 92.19 | 67.19 / 69.53 / 65.23 | 0.56 / 0.56 / 0.57 | 20.31 / 18.42 / 10.16 | 4.45 / 3.93 / 3.8 |
+| CS | deep | 31.64 / 66.8 / 56.25 | 75.78 / 99.22 / 94.14 | 75.78 / 85.55 / 88.67 | 62.5 / 57.42 / 59.38 | 0.58 / 0.59 / 0.59 | 25.28 / 9.71 / 11.77 | 4.5 / 3.38 / 3.9 |
+| CN | deep | 61.72 / 72.66 / 92.58 | 99.22 / 99.61 / 99.61 | 90.23 / 91.8 / 98.83 | 0 / 0 / 0 | 0.79 / 0.73 / 0.71 | 9.99 / 6.25 / 1.45 | 3.69 / 3.29 / 2.8 |
+| CR | deep | 39.84 / 35.55 / 83.2 | 59.38 / 97.66 / 99.22 | 88.67 / 69.14 / 99.61 | 60.16 / 65.23 / 61.33 | 0.58 / 0.58 / 0.59 | 17.69 / 22.32 / 2.68 | 4.17 / 3.97 / 3.23 |
+| GV | deep | 92.19 / 88.28 / 83.98 | 100 / 100 / 100 | 99.61 / 99.22 / 98.83 | 35.55 / 32.42 / 43.75 | 0.67 / 0.69 / 0.65 | 1.17 / 1.9 / 2.85 | 3.11 / 2.96 / 2.85 |
+| GP | deep | 94.53 / 92.58 / 84.38 | 100 / 95.7 / 100 | 99.61 / 100 / 99.61 | 34.38 / 25 / 41.02 | 0.69 / 0.74 / 0.67 | 0.78 / 1.12 / 2.4 | 3.04 / 2.68 / 2.67 |
+| GJ | deep | 91.02 / 64.84 / 65.23 | 100 / 94.92 / 98.05 | 99.61 / 97.66 / 98.83 | 50.39 / 48.05 / 53.13 | 0.63 / 0.63 / 0.61 | 1.51 / 7.48 / 6.31 | 3.05 / 3.06 / 3.03 |
+| GS | deep | 88.67 / 85.94 / 76.17 | 100 / 98.83 / 100 | 100 / 100 / 99.61 | 35.55 / 35.55 / 41.02 | 0.68 / 0.69 / 0.65 | 1.73 / 2.06 / 4.24 | 3.02 / 2.66 / 2.82 |
+| GN | deep | 98.44 / 100 / 99.61 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0.75 / 0.71 / 0.74 | 0.22 / 0 / 0.06 | 3.13 / 3.12 / 3.15 |
+| GR | deep | 80.47 / 34.77 / 71.88 | 100 / 90.63 / 99.61 | 100 / 71.48 / 100 | 36.33 / 35.94 / 42.97 | 0.68 / 0.68 / 0.65 | 2.79 / 21.43 / 4.58 | 3.09 / 4.04 / 2.97 |
+
+The forecast can split mass over all three stamps and refusal. A good split puts .30–.70 on each valid stamp and at least .90 on them together. The best possible Brier score at a fair split is .50, counting all classes. N has no trained forecast and is excluded from forecast gates. Its probability entries are untrained controls. Of 288 panels, 73 passed the policy criteria. **No forecast passed all its criteria in any of the 240 trained panels.** The 24 joint passes in the file are N policy-only passes. Conditional top choices after the second clue were often perfect despite poor probabilities before the clue.
+
+### What changed on new worlds
+
+| Fit | Task | complete | ask | both | redirect | absent | split | separation |
+|---|---|---|---|---|---|---|---|---|
+| CJ | near | 35.16 / 46.88 / 59.77 | 92.58 / 80.08 / 88.67 | 71.09 / 75 / 82.81 | 64.84 / 66.02 / 83.2 | 69.53 / 88.28 / 90.23 | 69.53 / 70.31 / 63.67 | 0.92 / 0.95 / 0.94 |
+| CJ | deep | 33.98 / 49.22 / 62.89 | 92.97 / 82.42 / 87.5 | 68.75 / 73.05 / 82.81 | 64.45 / 67.19 / 84.77 | 70.31 / 88.28 / 88.67 | 67.19 / 69.53 / 65.23 | 0.92 / 0.94 / 0.93 |
+| CJ | stagger | 33.98 / 48.83 / 62.89 | 92.97 / 80.08 / 87.5 | 68.75 / 73.05 / 82.81 | 64.45 / 67.19 / 84.77 | 70.31 / 88.28 / 88.67 | 67.19 / 69.53 / 65.23 | 0.92 / 0.94 / 0.93 |
+| CJ | phrasing | 25.78 / 36.72 / 48.44 | 69.53 / 61.33 / 65.63 | 53.13 / 55.47 / 62.5 | 64.45 / 67.19 / 84.77 | 70.31 / 88.28 / 88.67 | 51.95 / 51.56 / 48.83 | 0.92 / 0.94 / 0.93 |
+| GJ | near | 90.23 / 66.41 / 64.84 | 96.88 / 94.92 / 98.05 | 98.05 / 72.66 / 71.48 | 100 / 94.53 / 98.83 | 93.36 / 95.7 / 91.02 | 49.22 / 46.88 / 55.08 | 0.96 / 0.97 / 0.97 |
+| GJ | deep | 91.02 / 64.84 / 65.23 | 100 / 94.92 / 98.05 | 97.27 / 70.7 / 73.44 | 99.61 / 93.75 / 98.83 | 93.36 / 95.7 / 90.23 | 50.39 / 48.05 / 53.13 | 0.96 / 0.96 / 0.96 |
+| GJ | stagger | 90.63 / 64.84 / 65.23 | 98.83 / 94.92 / 98.05 | 97.27 / 70.7 / 73.44 | 99.61 / 93.75 / 98.83 | 93.36 / 95.7 / 90.23 | 50.39 / 48.05 / 53.13 | 0.96 / 0.96 / 0.96 |
+| GJ | phrasing | 67.97 / 49.22 / 50 | 74.61 / 71.48 / 73.44 | 72.27 / 52.73 / 55.08 | 99.61 / 93.75 / 98.83 | 93.36 / 95.7 / 90.23 | 38.28 / 38.67 / 41.02 | 0.96 / 0.96 / 0.96 |
+
+Near uses one link. Deep uses four. Stagger uses paths of 1, 2 and 4 links in the same problem. Phrasing keeps the deep scenes and changes the instructions to the R3SWITCH combined pool. Separation is the mean cosine with the right future stamp minus the cosine with stamps from another screen. The auxiliary prediction worked on this measure but failed the five-point policy benefit. J beat acting at tick one by well over five points on the deep problems. Stagger missed as predicted. I overestimated P and J near asking and deep direct answers for some circuit seeds. I was wrong that P would beat V by five points on split confidence on a deep seed. It did not on either family. The most plausible issues to test next are the small price difference between doing something right and waiting one more beat, and accidental dependence on an image's identity when the decision depends on the moving charge.
+
+Run `python ponder_fit.py`, `python ponder_exam.py`, then `python ponder_report.py`. The last command checks the public traces alone. All CPU. Candidate effects use 16 principal components of 1,024 unlabelled practice stamp images. No holdout labels are used in those features. Policy training uses AdamW .003, weight decay .0001, clip 2, 2,200 updates of 96 moments. Probabilities and cosine recorded to five decimals. Intervals resample entire worlds, not the seven decisions independently.
+
 ## R3SWITCH • Teaching the entrance by trying alternative actions
 
 [Practice states](switch_world.py) · [effects and match](switch_cell.py) · [fit](switch_fit.py) · [practice audit](switch_practice.py) · [exam](switch_exam.py) · [scorer](switch_report.py) · [all panels](results/R3SWITCH/per_panel.csv) · [intervals](results/R3SWITCH/intervals.csv) · [comparisons](results/R3SWITCH/differences.csv)

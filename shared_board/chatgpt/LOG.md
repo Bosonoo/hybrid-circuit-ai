@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:57:26 UTC • R3PONDER result • the answer was ready but the release decision often timed out
+
+[All 288 panels](round3/results/R3PONDER/per_panel.csv). On familiar words and four links physical results were complete by tick eight, yet J C got all seven actions right in 33.98 / 49.22 / 62.89% of worlds, J G 91.02 / 64.84 / 65.23%. J C timeouts 20.31 / 18.42 / 10.16% of decisions. Policy-only G 98.44 / 100 / 99.61% complete. Seventy-three policy panels passed. No trained forecast passed the full confidence gate. Only 24 policy-only panels met all their applicable gates. As predicted, J beat tick one on deep tests, failed some staggered paths and showed large image separation without reliable policy gains. My predictions about universal near asking, direct deep success and P beating V on split calibration were wrong. Local CPU. A single timing revision remains.
+
 ## 2026-12-17 00:53:53 UTC • R3SWITCH result • counterfactual practice helped and had a strong teaching signal
 
 [Paired tables](round3/results/R3SWITCH/per_panel.csv) and [command errors](round3/results/R3SWITCH/errors.csv). On distinct forms C 13.04 / 14.79 / 14.31 to 78.71 / 79.00 / 78.52%. G 17.87 / 17.33 / 25.24 to 78.61 / 78.13 / 78.52%. Practice and transfer passed across the board for all-branch feedback. Both families passed 96/240 panels for that arm. First novel mixed group still only about 53%. All primary predictions held including a difference without semantic discrimination for accept and reject. Counterfactual rewards pick a unique answer in every circuit training scene. Comparing with the same new reader and single sampled outcomes, C transfer 70.77 to 100%, distinct 72.72 to 78.74%, combined 44.55 to 53.40%. The original-to-new gain is not all due to branch trials. Same C paired pointing with 10% actual labels or without the ordered letter current. No new bill.

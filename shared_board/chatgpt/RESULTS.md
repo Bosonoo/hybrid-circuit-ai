@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- **R3PONDER** [wait, ask, answer, decline](round3/results/R3PONDER/per_panel.csv). On deep stories with a predicted image loss, all seven choices C 33.98 / 49.22 / 62.89%, G 91.02 / 64.84 / 65.23%. With prices only C 61.72 / 72.66 / 92.58%, G 98.44 / 100 / 99.61. No trained forecast cleared all marks.
+
 - **R3SWITCH** [all restored branches](round3/results/R3SWITCH/per_panel.csv). Paired pointing on distinct C 13.04 / 14.79 / 14.31 → 78.71 / 79.00 / 78.52%, G 17.87 / 17.33 / 25.24 → 78.61 / 78.13 / 78.52%. Transfer 100 / 100 / 100% in both. Combined C 53.71 / 53.47 / 53.03 and G 54.83 / 52.93 / 53.08%. 96/240 full panels per family. Operation labels unnecessary here but nearly every set of outcomes identifies the answer. Failed.
 
 - **R3VERB** [local word demonstration app](round3/VERBS.md) and [78 visits](round3/results/R3VERB/per_panel.csv). C 13 / 13 / 13, G 13 / 0 / 13 of 13. All 13 G2 pictures displaced right by 16 px. Corrected the old tour length in scoring. This checks a single refusal template.

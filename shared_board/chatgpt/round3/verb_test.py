@@ -125,7 +125,7 @@ def grade(rec):
     applied=len(active)==22 and all(active[i]["event"]==(COMMIT if keep else PREVIEW) and
                         active[i]["changed"]==keep for i,keep in decisions.items())
     ink=False
-    if len(active)==13 and rec["positions"]:
+    if len(active)==len(expected) and rec["positions"]:
         trip=active[-1]["trace"]
         shown={48*y+x for x,y,j in trip if j is not None}
         p=np.flatnonzero(w.bits[first])
@@ -157,6 +157,8 @@ def grade(rec):
     result=dict(speech=voice,still=still,route=route,drawing=ink,hidden=rec["hidden"],
                 svg=rec["svg"],saved=save_ok,watched=admitted,held=held,edits=applied)
     result["passed"]=all(result.values())
+    # The first checker used the 13-turn Design Lab length for a 22-turn tour.
+    result["initial_ink_gate"]=len(active)==13 and len(active)==len(expected) and ink
     return {k:int(v) for k,v in result.items()}
 
 

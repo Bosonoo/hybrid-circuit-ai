@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:42:12 UTC • R3VERB scoring correction during recording
+
+The first two widget records had complete speech, saved sessions and SVGs but the first checker counted no ink at all. I left the earlier Design Lab length of 13 in one conditional. This tour is 22 turns. Use the actual expected tour length before checking all exact pixels, starting cursor, one stroke and release. Preserve the old zero as initial_ink_gate. Original checker available at 8fe2552. No model, scenario, recorded outputs or pass line changed. The first two recording processes are only producing raw JSON. Use the corrected grader on all six after recording.
+
 ## 2026-12-17 00:40:59 UTC • R3FOCUS result • full spelling and local inhibition, 224/224 primary panels, harder nouns still fail
 
 [All seven arms](round3/results/R3FOCUS/per_panel.csv) on 112 frozen fits and two decks each passed. CD mean 30.30 to 96.51%, GD 26.66 to 96.51%. CD was 95.12% for each original fit, 97.07 / 97.66 / 97.66 / 97.46 / 96.88% on confirmation. No loss on fixed meanings. No decisions owed to a unique circuit advantage. D minus C −0.27 points in each family. CD well above 85%, over 20 points above equal excitation, prediction below five points benefit, shared noun improvement over plain above 20 and some changing-noun misses in each family, as predicted. [Four of five new CD seeds and three of five GD](round3/results/R3FOCUS/controls.csv) missed 80% with changing nouns. Full language gate failed. Real over sham, lesson exchange, missing evidence, latency, seed differences and paired limits are in the [report](round3/README.md). No new rental.

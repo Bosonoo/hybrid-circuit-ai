@@ -112,3 +112,4 @@ topic,code,files
 "Active vision and spatial memory",R3GUIDER,"step_world.py|step_cell.py|step_fit.py|step_exam.py|step_report.py|step_unit.py"
 "Active vision and spatial memory",R3ZOOM,"zoom_world.py|zoom_cell.py|zoom_exam.py|zoom_report.py|zoom_unit.py"
 "Active vision and spatial memory",R3ZOOMR,"image_world.py|image_cell.py|image_fit.py|image_exam.py|image_report.py|image_unit.py"
+"Active vision and spatial memory",R3FIND*,"find_world.py|find_cell.py|find_fit.py|find_exam.py|find_report.py|find_unit.py"

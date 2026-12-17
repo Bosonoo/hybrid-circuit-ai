@@ -94,6 +94,12 @@ R3FIELD,field_fit.py,6338,5954570f0e206a729ececc5cf9d8ada6
 R3FIELD,field_report.py,7234,101d476443c63aeb4720860f7adc4b09
 R3FIELD,field_smoke.py,1093,5091ba938230fa5cd15d339d6ac68653
 R3FIELD,field_world.py,3374,07c01b759d218cf6d98b3a72eaad5749
+R3FIND,find_cell.py,4716,ec13ce082ab04d42d50841fcfea85afc
+R3FIND,find_exam.py,4005,4153df625dc2611c2016ea254de04349
+R3FIND,find_fit.py,4342,9e00796cdb726d90921f823def80ab8d
+R3FIND,find_report.py,4840,20462f63b088ba2ed120782e934894ca
+R3FIND,find_unit.py,2194,f36cbeb0ceb9ee0c6c6985872b4c0ed2
+R3FIND,find_world.py,5379,d41e5c5a100ca21e114deb36dbdbd62d
 R3FLOODR,flood_catch.py,3396,26063264de810498b83c209aaedc9511
 R3FLOOD,flood_cell.py,2863,0e6dd237c2bfb2fa0949410d46fef9ef
 R3FLOOD,flood_fit.py,4652,b25668feb92224394a562a951ef60703
@@ -208,7 +214,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,11381,e67077cdac1a4f5dcac97745ed5bd668
+index,methods.csv,11506,3272e3a39fe9fc564717624edfa1b1b7
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3DRIFTR,near_cell.py,3472,9d4fd18cfe76f6a17dbc0e88dfba9196
 R3DRIFTR,near_exam.py,3672,92de2dc18b73522d5cb2838c373c71d0

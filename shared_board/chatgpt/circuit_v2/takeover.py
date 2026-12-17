@@ -51,6 +51,27 @@ def visits(m,i,level="integration"):
 
 
 def plan():
+    for i in (1,2,3):
+        yield Check("postcard","v2pigment"+str(i),"ink_current",fitted("v2huer",i),"","subtraction.json",1)
+        yield Check("gamut","v2gamut"+str(i),"fit_gamut",fitted("v2pigment",i),"","reflectance.json",1)
+    for arm in ("base","resume","parent","swapped"):
+        for i in (1,2,3):
+            label="v2cardr"+arm+str(i)
+            if arm=="resume":
+                yield Check("postcard",label,"postcard",f"v2cardrbase{i}/interrupted.pt","","replay.json",1)
+            else:
+                m="v2huer" if arm=="parent" else "v2pigment"
+                args="--arm "+("base" if arm=="parent" else arm)+(" --save" if arm=="base" else "")
+                args+=" --origins 12110107 12130109"
+                yield Check("postcard",label,"postcard",fitted(m,i),args,"postcard_*.json",2)
+    for arm in ("base","swapped","erased","one","parent","jitter","duplicate","old"):
+        for i in (1,2,3):
+            label="v2gamut"+arm+str(i)
+            if arm=="old":
+                yield Check("gamut",label,"hue_test",fitted("v2gamut",i),"--arm base","hue_*.json",2)
+            else:
+                m="v2pigment" if arm=="parent" else "v2gamut"
+                yield Check("gamut",label,"gamut_test",fitted(m,i),"--arm "+arm,"gamut_*.json",2)
     for arm in ("base","resume","grey","swapped"):
         for i in (1,2,3):
             label="v2card"+arm+str(i)
@@ -135,7 +156,7 @@ def main(a):
         raise SystemExit("Set CIRCUIT_V2_HOME to the private result directory first.")
     print("Read only. Do not duplicate a process or overwrite partial work. No paid resources.")
     if a.verify:
-        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave","v2tight","v2easea","v2hue","v2easer","v2huer"):
+        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave","v2tight","v2easea","v2hue","v2easer","v2huer","v2pigment","v2gamut"):
             for i in (1,2,3):
                 parent=prefix+str(i)
                 pt=transitions(ROOT/parent,True)

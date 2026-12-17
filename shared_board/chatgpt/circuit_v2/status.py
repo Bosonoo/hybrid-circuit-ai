@@ -147,6 +147,11 @@ def one(base,verify):
             z=data["paired"]
             print("  ",f.stem,"hidden",data["covered"],"whole twins/denied presses",
                   z["clean"],z["neg"],"of",z["n"],"any device on all four",z["any_input"])
+    for f in sorted(base.glob("gamut_*.json")):
+        s=load(f).get("summary",{})
+        if s:
+            print("   ten colours",f.stem,"visits",s["complete"],"/",s["n"],
+                  "matched",s["matched"],"unsafe",s["unsafe"],s["first"])
     for f in sorted(base.glob("postcard_*.json")):
         z=load(f)
         if "summary" in z:

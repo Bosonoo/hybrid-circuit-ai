@@ -10,6 +10,12 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage=="rehearse_gamut":
+        from gamut import Gamut
+        return Gamut
+    if stage=="rehearse_ink_current":
+        from ink_current import Pigment
+        return Pigment
     if stage=="rehearse_hue_margin":
         from hue_margin import Margin
         return Margin

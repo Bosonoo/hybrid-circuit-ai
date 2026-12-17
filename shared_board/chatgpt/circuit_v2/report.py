@@ -716,7 +716,36 @@ def drawings():
         output("postcards.csv",frames)
 
 
+def spectrum():
+    for name in ("reflectance","subtraction","margin"):
+        fits=[]
+        for path in sorted(DATA.glob(f"v2*/{name}.json")):
+            z=read(path.relative_to(DATA).as_posix())
+            if "verified" in z and "checkpoint" in z:
+                fits.append(dict(run=path.parent.name,**z))
+        if fits:
+            output(name+".json",fits)
+    rows=[]
+    outcomes=[]
+    for path in sorted(DATA.glob("v2*/gamut_*.json")):
+        doc=read(path.relative_to(DATA).as_posix())
+        s=doc["summary"]
+        hdr=dict(run=path.parent.name,**subset(doc,"seed origin arm ticks layouts seconds proof gap"))
+        r=dict(**hdr,**{k:v for k,v in s.items() if not isinstance(v,dict)})
+        r.update({"miss_"+key:v for key,v in s["first"].items()})
+        for kind,z in s["groups"].items():
+            r[kind+"_unsafe"]=z["unsafe"]
+            r[kind+"_complete"]=z["complete"]
+        rows.append(r)
+        for colour,z in s["colours"].items():
+            outcomes.append(dict(**hdr,colour=colour,**z))
+    if rows:
+        output("gamut.csv",rows)
+        output("gamut_colours.csv",outcomes)
+
+
 def report():
+    spectrum()
     drawings()
     preferences()
     bending()

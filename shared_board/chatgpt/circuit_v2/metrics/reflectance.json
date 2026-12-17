@@ -1,0 +1,57 @@
+[
+ {
+  "checkpoint": "v2gamut1/u000250.pt",
+  "coefficients": 18432,
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "parent": "v2pigment1/u000250.pt",
+  "per_stream": 320,
+  "run": "v2gamut1",
+  "seconds": 188.63413059999584,
+  "seed": 1,
+  "sha256": "7696dd3de4afeda2795eef71f500f99510b6d3830488e4e97d609ce6498ac767",
+  "solves": 1,
+  "training": {
+   "mean": 2.7919368221773766e-06,
+   "n": 256,
+   "within40": 256,
+   "worst": 1.3525206668418832e-05
+  },
+  "turns": [
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   },
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   }
+  ],
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

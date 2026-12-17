@@ -1,0 +1,92 @@
+[
+ {
+  "checkpoint": "v2pigment1/u000250.pt",
+  "device": "cpu",
+  "digest": "86ebdaf1a2d78a1cda6c7f51952a4e85190fa55d96963400fde25d9e53e7277e",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 396083,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2huer1/u000250.pt",
+  "run": "v2pigment1",
+  "seed": 1,
+  "sha256": "668ac0bc18e251d36093b8109a64e85b81537efc9784ef23bf9e8741d90cd896",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2pigment2/u000250.pt",
+  "device": "cpu",
+  "digest": "d3fba7fd344846b844ba804981cefeea94f921cdf630f76a8ad7e8174d22bac5",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 396083,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2huer2/u000250.pt",
+  "run": "v2pigment2",
+  "seed": 2,
+  "sha256": "8e39ee6e3b081ce58407fa367031774ed721f39c69de49a88a2e17b6a3be021e",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2pigment3/u000250.pt",
+  "device": "cpu",
+  "digest": "5475d59f980ed73b674e54f4ff31c8903da219674f9269854a58244685eb2416",
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 396083,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "inherited": true,
+  "os_input": false,
+  "parent": "v2huer3/u000250.pt",
+  "run": "v2pigment3",
+  "seed": 3,
+  "sha256": "ac508c3bfd6a027911cea813972910d208669f70fc47a9a1aedaa988779ecf8e",
+  "solves": 0,
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

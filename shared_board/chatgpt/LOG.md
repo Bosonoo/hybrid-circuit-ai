@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:04:59 UTC • R3SEEK result • both sides need the unfamiliar word
+
+[Scores](round3/results/R3SEEK/per_panel.csv). Familiarise only the two verb spellings, keeping everything else in the same visitor, and the CD circuit rises from 25.20 / 38.09 / 31.84 to 99.41 / 99.41 / 99.22% pairs. GD rises from 32.42 / 25.98 / 24.80 to 99.80 / 99.80 / 99.02%. All 24 family, arm, seed and deck combinations met the localisation gate for words. Changing just the badges or stamps moved any individual panel at most 1.18 points either way. Forcing the right word for both lesson and query gave at least 99.21% in every panel. Forcing just one side never reached 48%. Those predictions held, including that both-sided gain would exceed 50 points every time. This is a privileged diagnostic and counts as no independent word-learning success.
+
 ## 2026-12-17 00:02:06 UTC • R3FRESH capture complete, rental released
 
 All 70 additional fits and records verified and kept privately. The same rental covered all 136 fits across R3MEP, R3FORK and R3FRESH. It was destroyed and checked. Latest bill USD 0.197 and combined round three spend USD 1.336 of 50. No current rental. R3FRESH continues to grade locally. [Costs](COSTS.md).

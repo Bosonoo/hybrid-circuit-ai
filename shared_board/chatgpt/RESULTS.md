@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3SEEK](round3/results/R3SEEK/per_panel.csv) • Change just two verb spellings to familiar ones. CD paired 25.20 / 38.09 / 31.84 → 99.41 / 99.41 / 99.22%, GD 32.42 / 25.98 / 24.80 → 99.80 / 99.80 / 99.02. Changing just the stamps or badges moved at most 1.18 points. Privileged word selection helped only when corrected at both ends.
+
 - [R3MEP](round3/results/R3MEP/per_panel.csv) • Learn a verb in two editors then return. D with varied conventions and prediction got familiar pairs C and G 100 / 100 / 100%, full new pairs C 24.41 / 35.55 / 29.30%, G 29.30 / 24.22 / 23.44. Predicting the future gained +2.34 / +0.20 / −1.56 points in C over no prediction. Failed all 84 primary panels.
 
 - [R3DESIGN](round3/results/R3DESIGN/per_panel.csv) • Actual window, two reloads, change one word, hide board and export. C 13 / 13 / 13 of 13, G 13 / 0 / 13. G2 drew the right shape 16 px to the right. Initial check wrongly rejected the requested pointing cue, both versions recorded.

@@ -6,6 +6,47 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SEEK • One input accounts for most lost decisions
+
+[Interventions](seek_exam.py), [grading](seek_report.py), [scores](results/R3SEEK/per_panel.csv), [intervals](results/R3SEEK/intervals.csv) and [paired changes](results/R3SEEK/differences.csv). Keep the same 12 frozen CC, CD, GC and GD fits from R3MEP. Two new decks of 128 quartets each. Percentages in order for the three seeds, averaging decks. Pair requires all six choices across the two opposite A histories. Gain is paired points over raw. Lesson and question show the actual intended spelling recoverable exactly from the word current.
+
+| Fit | Task | pair | gain | lesson | question |
+|---|---|---|---|---|---|
+| CC | raw | 23.63 / 37.5 / 32.42 | 0 / 0 / 0 | 25 / 41.41 / 35.74 | 22.79 / 39.84 / 33.85 |
+| CC | words | 98.24 / 99.41 / 99.02 | 74.61 / 61.91 / 66.6 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CC | icons | 23.24 / 37.3 / 31.84 | -0.39 / -0.2 / -0.59 | 25 / 41.41 / 35.74 | 22.79 / 39.84 / 33.85 |
+| CC | both | 98.24 / 99.41 / 98.63 | 74.61 / 61.91 / 66.21 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CC | shapes | 23.44 / 37.11 / 32.23 | -0.2 / -0.39 / -0.2 | 25 / 41.41 / 35.74 | 22.79 / 39.84 / 33.85 |
+| CC | demo | 18.75 / 35.35 / 29.3 | -4.88 / -2.15 / -3.13 | 100 / 100 / 100 | 22.79 / 39.84 / 33.85 |
+| CC | query | 24.02 / 40.04 / 38.09 | 0.39 / 2.54 / 5.66 | 25 / 41.41 / 35.74 | 100 / 100 / 100 |
+| CC | privileged | 99.8 / 100 / 99.22 | 76.17 / 62.5 / 66.8 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CD | raw | 25.2 / 38.09 / 31.84 | 0 / 0 / 0 | 27.54 / 46.09 / 39.55 | 24.74 / 42.97 / 38.28 |
+| CD | words | 99.41 / 99.41 / 99.22 | 74.22 / 61.33 / 67.38 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CD | icons | 25.39 / 39.06 / 32.03 | 0.2 / 0.98 / 0.2 | 27.54 / 46.09 / 39.55 | 24.74 / 42.97 / 38.28 |
+| CD | both | 99.41 / 99.41 / 99.22 | 74.22 / 61.33 / 67.38 | 100 / 100 / 100 | 100 / 100 / 100 |
+| CD | shapes | 25 / 37.7 / 32.42 | -0.2 / -0.39 / 0.59 | 27.54 / 46.09 / 39.55 | 24.74 / 42.97 / 38.28 |
+| CD | demo | 20.12 / 36.33 / 30.66 | -5.08 / -1.76 / -1.17 | 100 / 100 / 100 | 24.74 / 42.97 / 38.28 |
+| CD | query | 25.78 / 42.58 / 40.43 | 0.59 / 4.49 / 8.59 | 27.54 / 46.09 / 39.55 | 100 / 100 / 100 |
+| CD | privileged | 99.8 / 100 / 100 | 74.61 / 61.91 / 68.16 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GC | raw | 31.45 / 25.78 / 22.07 | 0 / 0 / 0 | 32.71 / 27.15 / 26.07 | 31.64 / 24.48 / 25.65 |
+| GC | words | 99.8 / 99.41 / 99.02 | 68.36 / 73.63 / 76.95 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GC | icons | 32.03 / 25.78 / 21.88 | 0.59 / 0 / -0.2 | 32.71 / 27.15 / 26.07 | 31.64 / 24.48 / 25.65 |
+| GC | both | 99.8 / 99.8 / 99.02 | 68.36 / 74.02 / 76.95 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GC | shapes | 32.23 / 25.59 / 22.27 | 0.78 / -0.2 / 0.2 | 32.71 / 27.15 / 26.07 | 31.64 / 24.48 / 25.65 |
+| GC | demo | 27.15 / 22.46 / 19.73 | -4.3 / -3.32 / -2.34 | 100 / 100 / 100 | 31.64 / 24.48 / 25.65 |
+| GC | query | 31.25 / 25.59 / 22.46 | -0.2 / -0.2 / 0.39 | 32.71 / 27.15 / 26.07 | 100 / 100 / 100 |
+| GC | privileged | 100 / 100 / 99.61 | 68.55 / 74.22 / 77.54 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GD | raw | 32.42 / 25.98 / 24.8 | 0 / 0 / 0 | 34.67 / 27.73 / 27.15 | 32.94 / 25 / 27.34 |
+| GD | words | 99.8 / 99.8 / 99.02 | 67.38 / 73.83 / 74.22 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GD | icons | 32.23 / 25.98 / 24.8 | -0.2 / 0 / 0 | 34.67 / 27.73 / 27.15 | 32.94 / 25 / 27.34 |
+| GD | both | 99.8 / 99.8 / 99.02 | 67.38 / 73.83 / 74.22 | 100 / 100 / 100 | 100 / 100 / 100 |
+| GD | shapes | 32.42 / 25.98 / 24.8 | 0 / 0 / 0 | 34.67 / 27.73 / 27.15 | 32.94 / 25 / 27.34 |
+| GD | demo | 28.71 / 23.24 / 22.46 | -3.71 / -2.73 / -2.34 | 100 / 100 / 100 | 32.94 / 25 / 27.34 |
+| GD | query | 33.98 / 26.56 / 24.8 | 1.56 / 0.59 / 0 | 34.67 / 27.73 / 27.15 | 100 / 100 / 100 |
+| GD | privileged | 100 / 100 / 100 | 67.58 / 74.02 / 75.2 | 100 / 100 / 100 | 100 / 100 / 100 |
+
+**Words** substitutes the two first-letter rivals by two spellings encountered in practice. Nothing else changes. **Icons** replaces both visible tools by known badges. **Both** changes words and icons. **Shapes** replaces designs using the same sequence of visible outcomes. Substituting only spellings restored 97.27–100% of pairs on these decks. The largest absolute change from just familiarising the icons or the designs was 1.18 points rounded up. This separates two causes that the first R3MEP comparison varied together. Demo, query and privileged supply the true word position for demonstrations, decisions, or both, overriding only the compressed word. Using both restored 99.22–100%. Supplying it only on the lesson side sometimes hurt, because it no longer matched the same mistaken compression of a request. The other learned sentence current, visual network and all memory rules remain unchanged. Selection given by the experimenter cannot earn an autonomous score.
+
 ## R3MEP • A changed verb meaning survives a tool switch, until the words get unfamiliar
 
 Can a held demonstration change a decision with frozen weights? With a recognised word and tools it can. All three CD fits solve every paired familiar case even when meanings are assigned afresh and when just the wording changes. **The full new-word challenge fails across all methods.** In CD the paired scores are 24.41 / 35.55 / 29.30%, compared with 22.07 / 35.35 / 30.86% in CC. A useful prediction of what would happen did not provide the required decision improvement. Variable versus fixed practice also gave no reliable benefit on this distribution. Both arms receive visual examples in practice.

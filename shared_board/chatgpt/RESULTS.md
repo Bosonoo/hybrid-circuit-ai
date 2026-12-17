@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3STILL](round3/results/R3STILL/per_panel.csv) added a sustained surface to changes. Every C/G reached 1,871/1,871 new and 117/122 initial targets across grey and night. Quiet C 2152/2152/2152, G 2152/2148/2152 out of 2152. Delayed view 189/200 in each fit versus zero from a single glance. Faint C 1/0/1 and G 0/2/1 of 66.
+
 - [R3DRIFT](round3/results/R3DRIFT/per_panel.csv) split opposing visual changes and checked detail every four ticks. C and G each 640/640 triplets in seeds 1/2/3. Whole-block means 0/0/0. Late scrolling failed 0/128 per fit and the intervention often coincided with a scheduled review.
 
 - [R3LOOK](round3/results/R3LOOK/per_panel.csv) asked the hand to teach a second focus on seven new badges. C and G each 1,024/1,024 pairs in seeds 1/2/3. Identical means cut first views to C 14.94/15.72/13.57%, G 14.75/11.72/14.75%. With no trace of past looks, hard pairs 0/0/0. No extra gain from training ten alternatives.

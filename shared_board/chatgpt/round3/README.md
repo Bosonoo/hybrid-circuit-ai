@@ -8,6 +8,31 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3STILL • Give the hand another chance to see a stationary target
+
+[Use Sight Lab](SIGHT.md) · [Results and denominators](results/R3STILL/per_panel.csv) · [CPU timings](results/R3STILL/latency.csv) · [Eye](still_cell.py) · [Practice](still_fit.py) · [Exam](still_exam.py)
+
+**Keeping both a surface and changes passes the proposed cold-start comparison.** Each circuit fit reached 936/936 new targets on grey and 935/935 on night, plus 58/61 and 59/61 already on screen respectively. Each stayed motionless on 1,076/1,076 quiet stretches on each theme. The matching GRUs had identical hit counts. G2 moved on four grey quiet stretches and confirmed something on 15 idle ticks. No other combined fit did. Median holding error on hits was about .40 px for initial targets and .41 px for later ones. The original forecast of a failure on night or quiet was wrong. The six fitted contacts all passed every primary threshold.
+
+| Search input | C1 / C2 / C3 | G1 / G2 / G3 |
+|---|---|---|
+| Changes only, cold hits, either theme | 0 / 0 / 0 of 61 | 0 / 0 / 0 of 61 |
+| First look then changes, grey cold | 58 / 58 / 58 of 61 | 58 / 58 / 58 of 61 |
+| Surface alone, later grey targets | 95.15 / 95.15 / 95.15% | 95.15 / 95.26 / 95.15% |
+| Both, later grey and separately night | 100 / 100 / 100% | 100 / 100 / 100% |
+| Both, total quiet stretches | 2,152 / 2,152 / 2,152 of 2,152 | 2,152 / 2,148 / 2,152 of 2,152 |
+| First look with sharp samples eight ticks late | 0 / 0 / 0 of 200 | 0 / 0 / 0 of 200 |
+| Both with the same delay | 189 / 189 / 189 of 200 | 189 / 189 / 189 of 200 |
+| Both, faint at startup | 1 / 0 / 1 of 66 | 0 / 2 / 1 of 66 |
+| Both, CPU median per simulation step | 2.88 / 3.12 / 3.62 ms | 2.94 / 3.11 / 3.39 ms |
+| Both, CPU p95 per simulation step | 4.39 / 4.33 / 5.77 ms | 4.34 / 4.49 / 5.30 ms |
+
+An immediate first look alone recovers the same initial targets on these ordinary screens. The **94.5-point advantage under delay** is the useful evidence for a sustained image. The biggest cost in later or quiet percentage was only 0.28 points relative to a single opening glance. For a .07 reduction in local brightness, the sharp view covered 54/66 faint targets by the deadline in every fit, but almost none was accepted. Improving search alone cannot repair most of these misses.
+
+Use the original Y8 world, stop and quiet conventions, inverted palette for the dark version. Per fit per theme 200 streams by 1,500 ticks. Independent feedback can change the number of trials each method sees. A hit is within 1.5 pixels by 100 ticks. Stopping error averages the holding samples per hit before taking the median. The registered single-stream CPU timing samples included rendering and simulated movement after warmup. All 384/384 per fit were under 20 ms. The main tests in batches were not latency benchmarks. Other experiments ran concurrently.
+
+Fresh fits, no retrofit score on an old controller. One 12,301-byte numerical state and 1,313 learned parameters per model. The contact decides whether a proposed location is credible, trained with additional .75-pixel candidate labels. Hand-built local contrast, change, extrema features, pointer mask, competition, geometry, confidence decay, brake and motion. The 32-square overview still needs every source pixel. No real desktop capture, natural application semantics or click capability.
+
 ## R3DRIFT • Watch an unfinished movement when the picture changes
 
 [Matched trials](results/R3DRIFT/per_panel.csv) · [Gates by fit and deck](results/R3DRIFT/decisions.csv) · [Code](drift_cell.py) · [Counterfactual screens](drift_world.py)

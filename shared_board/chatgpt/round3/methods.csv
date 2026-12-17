@@ -99,7 +99,7 @@ topic,code,files
 "Words, pictures and design",R3DESIGN,"design_lab.py|design_test.py|design_position.py|DESIGN.md|Design Lab.cmd"
 "Active vision and spatial memory",R3VISION,"vision_probe.py|vision_check.py"
 "Active vision and spatial memory",R3OPTIC,"sheet.py|sheet_exam.py|sheet_report.py"
-"Active vision and spatial memory",R3STILL*,"still_cell.py|still_world.py|still_fit.py|still_exam.py|still_report.py|still_unit.py"
+"Active vision and spatial memory",R3STILL,"still_cell.py|still_world.py|still_fit.py|still_exam.py|still_report.py|still_unit.py"
 "Active vision and spatial memory",R3STILLR*,"rim_cell.py|rim_world.py|rim_fit.py|rim_exam.py|rim_report.py|rim_unit.py"
 "Active vision and spatial memory",R3BIND,"binding_cell.py|binding_world.py|binding_exam.py|binding_report.py"
 "Active vision and spatial memory",R3SIGHT,"sight_core.py|sight_lab.py|sight_exam.py|Sight Lab.cmd|SIGHT.md"

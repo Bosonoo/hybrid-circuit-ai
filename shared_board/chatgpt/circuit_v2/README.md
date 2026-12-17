@@ -1,0 +1,58 @@
+# Circuit V2 • local research build
+
+A learned hand runs on the released 5M CFB. This is a simulator research project. There is no screen capture, OS input, clipboard, mail, shell, live owner window or Paint automation in its action interface. All Git work is isolated on `codex/circuit-v2`. Publication and owner-desktop operation are outside this build.
+
+## Start here
+
+- [The frozen protocol](PROTOCOL.md) lists the three branch tips, decision tests, budgets and numerical gates.
+- [The ledger](LEDGER.md) records predictions, failed attempts and changes with the measured times.
+- The code below uses the Python environment that already held CUDA-enabled PyTorch and NumPy. Default private locations are `~/Downloads/v1_run3_nets.tar` and `~/Documents/data/hybrid-circuit-v2`. Override those through `CFB_RELEASE` and `CIRCUIT_V2_HOME`. The release archive and all checkpoints stay outside the repository. Every new run requires an unused name. Existing output cannot be silently overwritten.
+
+From this directory in PowerShell, in an environment with PyTorch and NumPy, run the following. The release check verifies the manifest on disk, the six supporting files and six archive members before opening model data.
+
+```powershell
+python -I -B -u release.py
+python -I -B -u v2.py check --seed 1 --ticks 10000
+python -I -B -u test_v2.py -v
+python -I -B -u v2.py train --stage small --seed 1 --name example_tiny
+python -I -B -u v2.py train --stage smoke --seed 1 --name example_a --until 110
+python -I -B -u v2.py resume --checkpoint example_a/u000100.pt --name example_b --until 200 --compare example_a/u000110.pt
+python -I -B -u v2.py evaluate --checkpoint example_b/u000200.pt --name example_panel --stress
+python -I -B -u v2.py ghost --checkpoint example_b/u000200.pt --name example_ghost --ticks 128
+```
+
+Training defaults to CUDA. For a CPU run add `--device cpu` to the initial training invocation. Resume uses saved training settings. The check command tests the CPU implementation at the original clock resolution. Ghost writes only a virtual trace for generated scenes. It has no path to move an OS pointer.
+
+## What the circuit does
+
+One tick processes one observation, preserves a single state and advances four 5 ms internal steps. The observation has screen RGB, actual cursor, applied displacement, button and key levels, elapsed time, frame age and freshness. The simulator has its own scene and teacher objects. The controller never receives their target coordinates, intended actions, events or future frames. A hidden-label swap is one of the regression tests.
+
+The sensor pays for the full 128 × 128 raster and its 32 × 32 overview. It uses 1,024 additional sharp samples at hand, gaze and three checks. There are 128 visual and 32 body currents in the first experiment. Colour contrast, separate horizontal and vertical profile measurements on small patches, contrast peaks, elapsed time and relative visual differences are engineered. The candidate estimate can drive the **reference** servo directly. The learned arm has to derive its own drive through the CFB and output electrodes. No coordinates from a teacher enter its input. The later grey-screen comparator counts another full-raster operation and assumes small, flat regions. It can mistake window fragments for a mark.
+
+The four motor rail outputs are bounded. Relative horizontal and vertical speeds are six times the difference of their opposing rails. An activation gate and an .08 px neutral band stop the hand. The vector magnitude is capped at 6 px. Fractional simulator motion is logged. The optional bounded integer adapter carries residue only while moving. There is no added tremor.
+
+The hand starts with 5,009,543 trained CFB parameters, plus 189,675 additional coefficients. Of those additions, 160,515 are trained in the first phase. The release's masked dense storage contains extra elements. The initial state has 8,242 CFB values, 5,189 visual values, 512 reserved recent values, 2,160 reserved slow values and 69 held-device values. The recent and slow rows are write-disabled in the first experiment. The retained-clock variant adds 1,373 internal sampled voltages with a single bank of 6,144 links, one key and one shared set of weights. No text, history list, scene labels or alternative policy are saved in those contacts.
+
+The legacy strobe is available only for compatibility and training here. A valid zero is a newline. Silence has no text current and suppresses boundary resets, writing and previous-key replacement. V2QR holds the input and first layer. V2H samples the remaining text junctions on valid strobes. V2CR holds the earlier contact while presenting a resting direct drive between strobes. Link activity and the hand continue. A held fact can still affect the system through its bank. These tests establish compatibility only for the specified inputs. They do not establish reading an owner message from pixels or typing a reply.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `release.py`, `core.py`, `companion.py` | Hash checks, the released CFB, differentiable state update and motor output |
+| `contract.py`, `device.py` | Numerical input/output types, bounded adapter, release on stop and single-surface virtual guard |
+| `sensor.py`, `achromatic.py`, `sight_probe.py` | Eye, visual evidence and the grey-screen diagnostic |
+| `world.py`, `runtime.py` | Hidden scene, teacher, time, own-trajectory simulation and CUDA graph capture |
+| `trainer.py`, `checkpoint.py`, `v2.py` | Training, reproducible settings, integrity-protected local checkpoint and CLI |
+| `checks.py`, `test_v2.py`, `probe.py`, `clock_probe.py` | Invariants and causal examiner interventions |
+| `evaluate.py`, `streams.py`, `y8.py` | Development panels, long streams and unmodified Y8 environment |
+| `interleave.py`, `strobes.py`, `clocked.py`, `visits.py`, `move_fit.py` | Retention, clock coupling, interrupted histories and learned move quiescence |
+| `actuator.py`, `surface.py`, `buttons.py`, `action_eval.py`, `action_control.py` | Visible owner gestures, button learning, interaction outcomes and independent pressure diagnostics |
+
+## Limitations of the controls
+
+The reference servo is a fixed function of observed location. The ideal and trajectory-teacher comparators receive privileged geometry. They cannot be credited to the learned arm. An untrained fit uses the same release and initial new weights. The frame permutation tests visible dependence, while the grey and duplicate tests address narrower failure modes. Direct text tests use the legacy alphabet and labels. The original full release scorer checks every next character against the fixed historical corpus. Free replies, keyboard actions, verified visual effects and complete visits are separate quantities.
+
+Training unrolls the differentiable cascade over recorded packets from the actual closed loop. Neither the simulated UI nor the sampled crop index receives gradients. Each packet was observed before its corresponding teacher label. The first movement objective has active normalised Huber loss with beta .10, .25 idle velocity, balanced move BCE, .20 gaze and .05 acceleration error. New coefficients use Adam at .0003 and gradient clipping at one. The checkpoint stores model, optimizer, scheduler, RNG, current world, simulated body, teacher, stream position, all recurrent voltages, gaze, device and sensor history, plus configuration and source hashes. An interrupted experiment resumes in a new private output folder. The separate move-only replay reuses frozen activities and makes no fictitious simulator advances.
+
+The private results are the source of each reported number. Development results and repeated layouts are distinguished from sealed confirmation. No sealed final cases are generated by the starter commands.

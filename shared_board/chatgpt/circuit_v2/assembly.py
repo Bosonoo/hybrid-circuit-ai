@@ -1,0 +1,32 @@
+"""Resolve the saved transition from its own training stamp, never a filename."""
+import checkpoint as ck
+from companion import Circuit
+from clocked import Grounded
+from actuator import Actuator
+import terminal
+from rehearse import ARMS
+
+
+def architecture(stage):
+    if stage in ("small","smoke","pilot"):
+        return Circuit
+    if stage=="move":
+        return Grounded
+    if stage=="buttons":
+        return Actuator
+    if stage=="tap":
+        return terminal.Terminal
+    if stage.startswith("rehearse_") and stage[9:] in ARMS:
+        return ARMS[stage[9:]]
+    raise ValueError("Unregistered checkpoint stage "+stage)
+
+
+def load(item,device):
+    d=terminal.read(item)
+    seed=d["config"]["seed"]
+    ck.initialise(seed)
+    cls=architecture(d["config"]["stage"])
+    net=cls(seed)
+    net.load_state_dict(d["model"],strict=True)
+    net.core.refresh()
+    return net.to(device).eval(),d

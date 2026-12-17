@@ -1,0 +1,7 @@
+run,theme,V2_targets,V2_hit_within_2s_pct,V2s_targets,V2s_hit_within_2s_pct,V2_directness,V2_median_ms,V3_quiet_pct,V3_stretches,stop_err_median_px,stop_err_mean_px,proposed_moves,unavailable_devices,seconds
+v2aysm,day,863,99.54,61,98.36,0.975,700.0,99.21,1018,0.459,0.47,39350,0,90.0776812999975
+v2aysm,dark,865,99.65,61,98.36,0.975,680.0,99.31,1019,0.488,0.491,38506,0,147.75351770000998
+v2yfixed,day,880,100.0,61,100.0,1.0,600.0,100.0,1039,0.487,0.487,,,43.39267159998417
+v2yfixed,dark,880,100.0,61,100.0,1.0,600.0,100.0,1039,0.487,0.487,,,43.403404700016836
+v2ysm,day,675,0.0,61,0.0,,,100.0,822,,,0,0,431.8316847999813
+v2ysm,dark,675,0.0,61,0.0,,,100.0,822,,,0,0,445.21878920000745

@@ -1,0 +1,213 @@
+"""Rebuild compact, share-safe measurements from local results.
+
+This is a reader. It never loads network checkpoints or runs a model.
+Private trajectories, glyph samples, synthetic state and restarts remain
+in the private data root. Only enumerated aggregate fields are copied.
+"""
+import argparse
+import csv
+import hashlib
+import io
+import json
+import os
+from pathlib import Path
+
+DATA=Path(os.environ.get("CIRCUIT_V2_HOME",Path.home()/"Documents/data/hybrid-circuit-v2"))
+HERE=Path(__file__).resolve().parent
+FILES={}
+
+
+def read(name,lines=False):
+    raw=(DATA/name).read_bytes()
+    FILES[name]=hashlib.sha256(raw).hexdigest()
+    return [json.loads(line) for line in raw.splitlines()] if lines else json.loads(raw)
+
+
+def subset(row,fields):
+    return {key:row[key] for key in fields.split() if key in row}
+
+
+def output(name,values):
+    root=HERE/"metrics"
+    root.mkdir(exist_ok=True)
+    p=root/name
+    if name.endswith(".csv"):
+        fields=list(dict.fromkeys(x for row in values for x in row))
+        f=io.StringIO()
+        w=csv.DictWriter(f,fieldnames=fields,lineterminator="\n")
+        w.writeheader()
+        w.writerows(values)
+        data=f.getvalue()
+    else:
+        data=json.dumps(values,indent=1,sort_keys=True,allow_nan=False)+"\n"
+    if str(Path.home()).lower() in data.lower() or ":\\" in data:
+        raise ValueError("Local path leaked into results")
+    if not p.exists() or p.read_text(encoding="utf-8")!=data:
+        p.write_text(data,encoding="utf-8",newline="\n")
+
+
+def gate_fields(z):
+    out=subset(z,"n median_hold median_final median_arrival motion_n bell leap jerk secondary mean_overshoot mean_braking_moves raw_device applied_buttons pointer movement")
+    for k in "hits held located quiet empty twin relocate remove delay ordinary_cold ordinary_later faint_cold faint_later".split():
+        if k in z:
+            out[k]=z[k]["ok"]
+            out[k+"_n"]=z[k]["n"]
+    return out
+
+
+def compact(names):
+    rows=[]
+    for rel,u in names:
+        p=read(rel)
+        for tag,summary in p["summary"].items():
+            rows.append(dict(seed=p["seed"],update=u,method=tag,run=rel.split("/")[0],
+                 dataset="alternate" if p["fresh"] else "development",
+                 active_loss=p["active_demonstration"].get(tag),**gate_fields(summary)))
+    return rows
+
+
+def pilots():
+    runs=[]
+    files=[("v2smokeeval/panel.json",200),("v2n15fresh/panel.json",1000)]
+    for seed in (1,2,3):
+        dirs=["v2m1s1","v2m1s1b","v2m1s1c"] if seed==1 else [f"v2m1s{seed}r{i}" for i in range(1,5)]
+        steps=[]
+        for run in dirs:
+            if not (DATA/run/"settings.json").exists():
+                continue
+            settings=read(run+"/settings.json")
+            for u in range(250,2001,250):
+                f=f"{run}/dev_{u:06}.json"
+                if (DATA/f).exists():
+                    files.append((f,u))
+            end=settings["end"]
+            if run in ("v2m1s1","v2m1s1b"):
+                end=750 if run=="v2m1s1" else 1500
+            if (DATA/run/f"u{end:06}.sha256").exists():
+                chunk=read(run+"/steps.jsonl",True)
+                assert len(chunk)==end-settings["start"]+1
+                steps.extend(chunk)
+        if steps:
+            assert [z["step"] for z in steps]==list(range(1,len(steps)+1))
+            seconds=sum(r["seconds"] for r in steps)
+            runs.append(dict(seed=seed,first=1,last=len(steps),ticks=len(steps)*2048,seconds=seconds,
+                       ticks_per_second=len(steps)*2048/seconds,complete=len(steps)==2000,
+                       max_drive_recompute_delta=max(r["delta"] for r in steps),usd=0))
+    output("pilot.csv",runs)
+    output("panels.csv",compact(files))
+
+
+def continuous():
+    rows=[]
+    for path in sorted(DATA.glob("v2*/digest.json")):
+        p=read(path.relative_to(DATA).as_posix())
+        if "learned" not in p or not isinstance(p["learned"],list):
+            continue
+        for kind,scores in p.items():
+            for k,z in enumerate(scores):
+                rows.append(dict(run=path.parent.name,policy=kind,theme=("day","dark")[k],**gate_fields(z)))
+    output("streams.csv",rows)
+
+
+def vision():
+    rows=[]
+    for run in ("v2a_run","v2ar0","v2ar97000"):
+        for r in read(run+"/probe.json")["rows"]:
+            rows.append(dict(run=run,**subset(r,"rule theme kind seed seen error"),
+                         hit=r["located"]["ok"],empty=r["quiet"]["ok"],pairs=r["quiet"]["n"]))
+    output("vision.csv",rows)
+    worlds=[]
+    for p in sorted(DATA.glob("v2*/day.json")):
+        for k in ("day","dark"):
+            if (p.parent/(k+".json")).exists():
+                q=read(p.parent.name+"/"+k+".json")
+                if "V2_targets" in q:
+                    worlds.append(dict(run=p.parent.name,theme=k,
+                     **subset(q,"V2_targets V2_hit_within_2s_pct V2s_targets V2s_hit_within_2s_pct V2_directness V2_median_ms V3_quiet_pct V3_stretches stop_err_median_px stop_err_mean_px proposed_moves unavailable_devices seconds")))
+    output("y8.csv",worlds)
+
+
+def retention():
+    rows=[]
+    base=read("release.json")
+    for r in base["fixtures"]:
+        rows.append(dict(run="release",seed=r["seed"],test="short",correct=r["exact"],n=12))
+    for path in sorted(DATA.glob("v2*/retention.json")):
+        r=read(path.relative_to(DATA).as_posix())
+        hdr=dict(run=path.parent.name,seed=r["seed"],**subset(r,"arm impedance hold gap checkpoint"))
+        if "live" in r:
+            live=r["live"]
+            rows.append(dict(**hdr,test="live",n=12,**subset(live,"correct same moves ticks raw")))
+        if "delay" in r:
+            z=r["delay"]
+            for i,k in enumerate(("quiet","paused","reach")):
+                rows.append(dict(**hdr,test=k,n=4,same=z["agreement"][i],neutral=z["neutral"][i],
+                         drift=z["drift"],ticks=z["ticks"],moves=sum(z["moves"][4*i:4*i+4]),
+                         raw=sum(z["proposals"][4*i:4*i+4])))
+        if "bench" in r:
+            for mode,data in r["bench"].items():
+                v=data["measured"]
+                rows.append(dict(**hdr,test=mode,**subset(v,"n_told told n_untold untold bits"),
+                                 new_picture=v["draw"]["outright_new"],min_change=data["minimum"]))
+    output("retention.csv",rows)
+    pairs=[]
+    for path in sorted(DATA.glob("v2*/visits.json")):
+        r=read(path.relative_to(DATA).as_posix())
+        z=r["summary"]
+        if "pairs" not in z:
+            continue
+        u=dict(run=path.parent.name,**subset(r,"checkpoint seed scene ground"),layouts=z["unique_layouts"],
+               hold=z["after"]["hold"],hits=z["after"]["hits"]["ok"])
+        for k in ("told","corrected","recall","clean","complete","pairs","swap_ok","unknown"):
+            u[k]=z[k]["ok"]
+        pairs.append(u)
+    output("paired.csv",pairs)
+
+
+def buttons():
+    rows=[]
+    for p in sorted(DATA.glob("v2*/*.json")):
+        if not (p.name.startswith("panel") or p.name=="audit.json"):
+            continue
+        q=json.loads(p.read_bytes())
+        if "single" not in q.get("summary",{}):
+            continue
+        read(p.relative_to(DATA).as_posix())
+        z=q["summary"]
+        u=dict(run=p.parent.name,record=p.name,**subset(q,"epoch full new shuffle arm seed"),
+           **subset(z,"n wrong wrong_applied early stuck blocked violations drag_px dwell screen"))
+        for k in ("single","double","drag","interrupted","negative"):
+            u[k]=z[k]["ok"]
+            u[k+"_n"]=z[k]["n"]
+        for k,v in z["failures"].items():
+            u["fail_"+k]=v
+        rows.append(u)
+    if rows:
+        output("buttons.csv",rows)
+
+
+def report():
+    pilots()
+    continuous()
+    vision()
+    retention()
+    buttons()
+    controls={}
+    for name in ("v2m0a","v2m0ra","v2m0rb","v2tiny"):
+        r=read(name+"/summary.json")
+        controls[name]=subset(r,"from_step through training_seconds training_ticks ticks_per_sec max_replay checkpoint")
+        for k in ("first","last"):
+            controls[name][k]=subset(r[k],"step loss active grad eye_grad mix_grad head_grad")
+    for name in ("v2m0b","v2m0rb"):
+        controls[name+"_restart"]=read(name+"/replay.json")
+    for file in ("quiet_probe.json","quiet_probe10000.json","v2qr_all.json"):
+        controls[file]=[subset(r,"seed ticks columns correct") for r in read(file)]
+    for p in sorted(DATA.glob("v2*/timing.json")):
+        controls[p.parent.name]=read(p.relative_to(DATA).as_posix())
+    output("controls.json",controls)
+    output("source_digests.json",FILES)
+    print("Reviewed aggregates from",len(FILES),"local measurement files.")
+
+
+if __name__=="__main__":
+    report()

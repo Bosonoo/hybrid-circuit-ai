@@ -1,0 +1,11 @@
+run,seed,origin,arm,style,complete,pairs,passed,drift,lesson_n,lesson_requested,lesson_ticks,lesson_pressed,lesson_matched,lesson_correct,lesson_complete,lesson_changed,lesson_assigned,lesson_full,lesson_invalid,lesson_wrong,lesson_moved,lesson_misorder,lesson_held,extra_n,extra_requested,extra_ticks,extra_pressed,extra_matched,extra_correct,extra_complete,extra_changed,extra_assigned,extra_full,extra_invalid,extra_wrong,extra_moved,extra_misorder,extra_held
+v2echoctl1,1,8010037,erased,2,0,0,False,0.0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0,,,,,,,,,,,,,,,
+v2echoctl1,1,8010037,sham,2,0,0,False,0.0,128,8192,384,8192,8192,128,128,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,
+v2echoctl1,1,8010037,exchange,2,0,0,False,0.0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0,,,,,,,,,,,,,,,
+v2echoctl1,1,8010037,stale,2,0,0,False,0.0,128,8192,384,8192,8192,128,128,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,
+v2echoctl1,1,8010037,shuffled,2,0,0,False,0.0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0,,,,,,,,,,,,,,,
+v2echoctl1,1,8010037,corrected,2,128,64,True,0.0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0
+v2echoctl1,1,8010037,delayed,2,128,64,True,0.0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0,128,4096,192,4096,4096,128,128,0,8192,128,0,0,0,0,0
+v2echoctl1,1,8010037,old,2,128,64,True,0.0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0,,,,,,,,,,,,,,,
+v2echoctl1,1,8010037,foreign,2,128,64,True,0.0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0,,,,,,,,,,,,,,,
+v2echop,1,8010037,learned,2,128,64,True,0.0,128,8192,384,8192,8192,128,128,8192,8192,128,0,0,0,0,0,,,,,,,,,,,,,,,

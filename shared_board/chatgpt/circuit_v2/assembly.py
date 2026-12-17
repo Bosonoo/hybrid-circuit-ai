@@ -38,6 +38,15 @@ def architecture(stage):
     if stage=="rehearse_varied":
         from varied_print import Varied
         return Varied
+    if stage=="rehearse_echo":
+        from optical_links import Echo
+        return Echo
+    if stage=="pulse_fresh":
+        from fresh_pressure import Fresh
+        return Fresh
+    if stage=="pulse_peak":
+        from shared_peak import Paired
+        return Paired
     if stage=="pulse_settle":
         from settle import Settled
         return Settled

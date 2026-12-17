@@ -317,3 +317,46 @@ foreach ($s in 3,1,2) {
 ```
 
 An existing frozen checkpoint can be rescored under a fresh name with `settle.py check`. The four default tests are short, full, extra and fresh.
+
+## V2ECHO, the acknowledged key experiment
+
+```powershell
+foreach ($s in 1,2,3) {
+  & $py -I -B -u echo_test.py build --name "v2echo$s" --checkpoint "v2dec$s/u001000.pt"
+}
+& $py -I -B -u test_echo.py -v
+& $py -I -B -u echo_test.py run --checkpoint v2echo1/u001000.pt --name v2echop --styles 2 --origins 8010037 --save
+& $py -I -B -u echo_test.py resume --checkpoint v2echop/after_keys.pt --name v2echopr
+foreach ($s in 1,2,3) {
+  $pt="v2echo$s/u001000.pt"
+  & $py -I -B -u echo_test.py run --checkpoint $pt --name "v2echoctl$s" --styles 2 --origins 8010037 --arms erased sham exchange stale shuffled corrected delayed old foreign
+  & $py -I -B -u echo_test.py run --checkpoint $pt --name "v2echomain$s" --save
+  & $py -I -B -u echo_test.py resume --checkpoint "v2echomain$s/after_keys.pt" --name "v2echomain${s}r"
+}
+```
+
+The smoke panel and first broad panel overlap. Do not add their denominators. Each arm has a fresh simulator history. Stale shows the echo but flags it expired. In the erased control the learned currents are zeroed. Exchange here permutes physical-to-light associations by seven rows. Shuffled instead changes the displayed effect by seven ASCII bins. Corrected follows the latter with a true echo in a different key order. Thirty-two further copying trials with inactive teaching bezel make the delayed control. The model's recent voltages are used for these optical contacts. Slow personal writes are off.
+
+## Table replay diagnosis
+
+```powershell
+& $py -I -B -u influence.py --name v2influence2 --checkpoint v2batch2/u000024.pt
+& $py -I -B -u influence.py --name v2influence3 --checkpoint v2batch3/u000024.pt
+& $py -I -B -u influence.py --name v2influence1 --checkpoint v2batch1/u000008.pt
+```
+
+## Disambiguating peaks and recomputing readiness
+
+```powershell
+foreach ($spec in '3u32','1u32','2u24','2u32') {
+  $step=$spec.Substring(2)
+  & $py -I -B -u shared_peak.py freeze --name "v2peak$spec" --checkpoint "v2settle$spec/u0000$step.pt"
+}
+foreach ($s in 2,1,3) {
+  & $py -I -B -u fresh_pressure.py --name "v2fresh$s" --warm "v2shade$s/u001000.pt"
+  $step=if ($s -eq 1) {'08'} else {'24'}
+  & $py -I -B -u influence.py --name "v2fresh${s}i" --checkpoint "v2fresh$s/u0000$step.pt"
+}
+```
+
+Use `status.py` and the local digest to check actual progress. The paired peak screen gives each initial world a second version with a competitor. Do not count these twins as separate layouts.

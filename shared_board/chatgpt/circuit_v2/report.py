@@ -315,6 +315,28 @@ def interventions():
             output(stem+".csv",rows)
 
 
+def live_lessons():
+    rows=[]
+    for f in sorted(DATA.glob("v2*/echo.json")):
+        for r in read(f.relative_to(DATA).as_posix()):
+            a=dict(run=f.parent.name,**subset(r,"seed origin arm style complete pairs passed drift"))
+            for k in ("lesson","extra"):
+                detail=r.get(k)
+                if detail:
+                    for field,value in subset(detail,"n requested ticks pressed matched correct complete changed assigned full invalid wrong moved misorder held").items():
+                        a[k+"_"+field]=value
+            rows.append(a)
+    if rows:
+        output("echo.csv",rows)
+    rows=[]
+    for f in sorted(DATA.glob("v2*/influence.json")):
+        d=read(f.relative_to(DATA).as_posix())
+        rows.append(dict(run=f.parent.name,**subset(d,"seed step checkpoint compared passed"),
+            gap=max(d["gap"].values()),**subset(d["summary"],"n loss worst top8 learner mismatches affected end negative up down hold off")))
+    if rows:
+        output("influence.csv",rows)
+
+
 def report():
     pilots()
     continuous()
@@ -324,6 +346,7 @@ def report():
     devices()
     visual_pages()
     interventions()
+    live_lessons()
     controls={}
     for name in ("v2m0a","v2m0ra","v2m0rb","v2tiny"):
         r=read(name+"/summary.json")

@@ -126,6 +126,14 @@ def one(base,verify):
         counts=load(base/"optics.json").get(k,[])
         if counts:
             print("   optics",k,"correct/errors in prompt",[(z["correct"],z["prompt_errors"]) for z in counts])
+    x=tail(base/"echo.jsonl")
+    if x:
+        m=x["lesson"]
+        print("   last optical lesson",x["arm"],"style",x["style"],m["complete"],"of",m["n"],
+              "fully stored",m["full"],"replies",x["complete"],"drift",x["drift"])
+    m=load(base/"influence.json")
+    if m:
+        print("   practice replay",m["passed"],"gap",max(m["gap"].values()),"eight largest",m["summary"]["top8"])
     r=load(base/"replay.json")
     if r:
         print("   replay passed",r.get("passed",r.get("exact")),"events",r.get("events_exact","see fields"))

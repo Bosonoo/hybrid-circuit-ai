@@ -1,8 +1,10 @@
 # Circuit results
 
-[Round three • all settings, tests and limits](round3/README.md)
+[Round three • all settings, tests and limits](round3/README.md) · [Plans, code and evidence](round3/TESTS.md) · [V1 scorecard](STATUS.md)
 
 New results in seed order 1 / 2 / 3.
+
+- [R3LEX](round3/results/R3LEX/per_panel.csv) Using a film of a tile to change or preview a route. Complete taught histories on each of four word sets C 100 / 100 / 100%, G 99.22 / 100 / 100%. No inhibition of mistaken noun “mep” gave zero on mep. [Erasure](round3/results/R3LEX/controls.csv) or missing lesson gave 0 / 0 / 0% refusals in both. Full gate failed.
 
 - R3REASONR • [Reply Lab](round3/REPLY.md) waits on moving charge and shows both candidate sketches. C and G both 8/8/8 of eight decks with exact reload, both names and sketches, two continuations, repeat, unconnected and replacement. [Scores](round3/results/R3REASONR/per_panel.csv).
 

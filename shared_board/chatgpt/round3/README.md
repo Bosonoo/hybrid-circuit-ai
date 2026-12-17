@@ -1,10 +1,51 @@
 # Round three • testing changes to the circuit
 
-[Current name result](#r3ur--different-answers-compete-for-space) · [Supervised context](#r3r--learning-where-to-write) · [Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name) · [Link exchange](#r3p--two-roles)
+[Test index](TESTS.md) · [Reply Lab](REPLY.md) · [Verb Lab](VERBS.md) · [Design Lab](DESIGN.md) · [V1 scorecard](../STATUS.md)
+
+[Early name test](#r3ur--different-answers-compete-for-space) · [Supervised context](#r3r--learning-where-to-write) · [Clock](#r3k--the-same-evidence-at-different-speeds) · [v1.1 stress test](#r3d--whose-name) · [Link exchange](#r3p--two-roles)
 
 [Registrations and predictions](../LOG.md) · [Scores](../RESULTS.md) · [Spending](../COSTS.md)
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
+
+## R3LEX • a demonstrated change travels from a picture to an instruction
+
+We gave a word a different meaning in each of two tools. In a short film a changed tile either stayed changed or sprang back on release. We then asked for a change to a network of paths. Both interpretations should show the proposed destination, but only the lasting one should change where a later clue leads. The third edit takes place back in the first tool. No demonstrations of editing a path during the test.
+
+**The circuit transferred the convention on every taught case. It failed the full test.** Even when the lesson for the word was absent it showed a preview or waited. It never declined. It did keep the previous connection. Erasing the lessons exposed the same failure in the taught tests. The matched GRU had very similar results.
+
+Percentages in seed order. Two panels of 64 quartets in each row. A quartet changes one release at a time. Each complete history needs nine exact replies and the correct three writes or holds. Counts across word sets and fits reuse layouts. A report requires location, spelling and six pen choices together.
+
+| Fit | Task | proposed | recalled | unaffected | complete |
+|---|---|---|---|---|---|
+| Call | english | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Call | mep | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Call | fresh | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Call | reverse | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Call | none | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| Gall | english | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gall | mep | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gall | fresh | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gall | reverse | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gall | none | 0 / 0 / 0 | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 0 / 0 / 0 |
+| Cunmasked | english | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Cunmasked | mep | 0 / 0 / 0 | 25 / 25 / 25 | 25 / 25 / 25 | 0 / 0 / 0 |
+| Cunmasked | fresh | 99.22 / 99.22 / 99.22 | 99.41 / 99.41 / 99.41 | 99.41 / 99.41 / 99.41 | 99.22 / 99.22 / 99.22 |
+| Cunmasked | reverse | 99.22 / 99.22 / 99.22 | 99.41 / 99.41 / 99.41 | 99.41 / 99.41 / 99.41 | 99.22 / 99.22 / 99.22 |
+| Cunmasked | none | 0 / 0 / 0 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| Gunmasked | english | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gunmasked | mep | 0 / 0 / 0 | 24.8 / 25 / 25 | 24.8 / 25 / 25 | 0 / 0 / 0 |
+| Gunmasked | fresh | 98.44 / 99.22 / 99.22 | 98.63 / 99.41 / 99.41 | 99.02 / 99.41 / 99.41 | 98.44 / 99.22 / 99.22 |
+| Gunmasked | reverse | 98.44 / 99.22 / 99.22 | 98.63 / 99.41 / 99.41 | 99.02 / 99.41 / 99.41 | 98.44 / 99.22 / 99.22 |
+| Gunmasked | none | 0 / 0 / 0 | 99.22 / 100 / 100 | 99.22 / 100 / 100 | 0 / 0 / 0 |
+
+- The actual “accept the link from dax to wux.” and “reject the link from dax to wux.” examples now have distinguishable consequences. We randomize **both** meanings independently. In the opposed cases the first response and later checks agreed with both meanings on 100 / 100 / 100% for C and 99.22 / 100 / 100% for G. The English verbs have no predetermined semantics here. A matched lesson can inhibit treating the verb as a name. Removing that contact took complete **mep** histories from 100% to zero on C. There was no such loss on English. Each fit had zero false writes and zero missed writes in the full arm.
+- Transplanting only the two lesson rows made C follow the other history's first triple and write on 100% of the taught pairs. Erasure left 100% of C's earlier routes but 0% refusals. Hence **0/30** full-arm panels passed for each family, including the controls. The sampled arm matched complete histories but did not receive the extra erasure checks. Comparing the number of passed panels across arms would be misleading.
+- The fit tried discharge, preview and commit at the *same* moment. A uniquely successful choice on 784 / 796 / 728 of 1,024 practice examples supplied effectively a label. On the other 240 / 228 / 296 all three choices failed. Discharge gave a timeout at tick eight in C1, C3 and G2, an immediate report in C2, G1 and G3. On all 1,536 missing-lesson edits per fit the full fit selected preview. The refusal failed at training time too. The counterfactual method has no way to reward a missing action. The prediction of good taught transfer, a large mep effect, refusal trouble and no five-point advantage held. Reverse order was as good as forward here.
+
+**What is supplied.** One 102,100-byte state with 16 demonstration rows, a motion trigger, aligned crops, a visible badge, an event boundary and a detector for possible names. The old listener supplies direction. The new mechanism is enabled by the badge, a still frame and at least two candidate names. Three physical switches are specified. Only 42 weights learn what effect to use. Earlier training supplied action targets to the visual pathway. This is a restricted test of transfer to new histories, names, paths and phrasings. Practice already teaches the mapping between the two tasks. It does not establish spontaneous English comprehension or a circuit advantage.
+
+[World](lex_world.py) · [Model](lex_cell.py) · [Practice](lex_fit.py) · [Exam](lex_exam.py) · [Audit](lex_report.py) · [Mechanical checks](lex_unit.py) · [Fit counts](results/R3LEX/training.csv) · [All scores](results/R3LEX/per_panel.csv) · [Lesson swaps](results/R3LEX/controls.csv) · [Paired intervals](results/R3LEX/differences.csv) · [Raw replies](results/R3LEX)
 
 ## R3REASONR • Try the question, save it and give it two different answers
 

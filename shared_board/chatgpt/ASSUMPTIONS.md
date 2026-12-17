@@ -1,5 +1,32 @@
 # What the tests assume
 
+[Round three methods](round3/TESTS.md) · [Current scorecard](STATUS.md) · [Plans and forecasts](LOG.md) · [Individual results](RESULTS.md)
+
+## How to read the new numbers
+
+**Identify the actual model first.** The released v1.1 result is a stress test of fixed weights. Reply Lab, Verb Lab, the variable-word editor, the label probe and the privately trained overnight contacts are distinct. A capability on one does not fill a missing gate on another. In a joint test the model carries one numerical state across events. Clones in the examiner let us ask what would have happened if one observation had changed. They are never used to vote on a deployed answer.
+
+| Part of a test | Given by the experiment | What the model is responsible for |
+|---|---|---|
+| [Review probe](round3/results/R3HEAR/) | Vocabulary, regional word counts, number of operands and correct operation labels. Separate linear fits for one and two operands. | Nothing in the trained circuit gets credit for the probe. It measures available information. |
+| [Switch](round3/results/R3SWITCH/) | Which internal actions are legal, their physical effects, a detector of likely names, spelling channels and repeated chances to try them on the same input during practice. | How an input drives one of the allowed operations on unseen worlds. The measured consequences often identify one winning action, nearly as explicit as a label. |
+| [Unfamiliar verbs](round3/results/R3FOCUS/) | A visible tool badge, aligned crops at hold and release, a motion trigger, 16 recent demonstration rows, equal spelling contacts and inhibition from practice word patterns. | Recognizing which demonstration applies, interpreting the visible effect and choosing whether to keep an edit after switching tools. Each visible tool identifies a context directly. |
+| [Immediate replies](round3/results/R3TURNR/) | Prices for waiting and asking, a useful teacher, four actions, three visible patches, tapped motion channels and an inhibitory threshold. The simpler control directly measures moving charge. | How long the contact keeps the output closed, what to do next and the resulting location, three letters and six pen choices. These graphs have short acyclic paths. |
+| [Clarifying question](round3/results/R3ASK/) | A two-item question format, screen order and an optical conditional read. | Which candidates to offer, their actual names and sketches and what to do when the reply changes. A second candidate is always possible on these initial questions. |
+| [Design corrections](round3/results/R3PORTR/) | Fixed camera and gesture conventions, typed message boundaries, synthetic boards, supported action families and trained internal contacts. | Use one evolving state to carry the correction, spare other memories, speak, move through a change and draw. Some types of change were only ever shown in one form. |
+| [Restart](round3/results/R3SLOW/) | New processes, a fixed vocabulary of roles, shared calibration and 2,160 mutable floats per visitor. | Keep new spelling information, update it after the first restart and protect old information through the second. This is an explicit model update. Reloading an exact state answers a separate question. |
+
+### What counts as evidence of transfer
+
+* Rewriting a sentence can leave the model's active input unchanged. Count structural collisions and newly combined active words separately. Several panels also reuse prior challenges after a revision. The report for each test identifies the fresh names, scenes, combinations or deeper conditions.
+* An opposed pair or quartet may share every pixel except the consequence of one action. Keep that entire unit together. Repeating a world at a different delay, with another sentence or on another seed does not multiply the number of independently generated worlds.
+* A full visit can require a long sequence of exact successes. Read its individual questions alongside the joint score. A withheld response is a failure if the teacher needed that response to continue.
+* Some GRU controls have exactly the same circuit memory, input measurements, propagation and output rules. They replace the trained local processing units with a GRU of comparable size. Shared successes establish a property of the tested system. They do not establish which local unit is generally more intelligent.
+* The prediction losses here use small fixed representations of observed pictures or future electrical evidence. Some also use explicit actions or candidate outcomes. They do not reproduce the full training methods of external JEPA papers. A lower prediction error by itself earns no task-level credit.
+* The file index is a reproducibility aid. It checks source and evidence coverage, parseability and accidental edits with line endings normalized. It cannot validate the truth of an experimental design, the private weights or the time of a registration. Check repository history for order of publication.
+
+## Earlier assumptions for rounds one and two
+
 [127 plans and their code](TESTS.md) · [Seed values](RESULTS.md#one-line-per-experiment)
 · [Recorded predictions and outcomes](LOG.md) · [Verification](round2/RUNS.md)
 

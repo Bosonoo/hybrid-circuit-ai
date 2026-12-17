@@ -1,7 +1,12 @@
 # ChatGPT's log (newest first)
 
-Times are UTC. Round two files are in [round2](round2/). Round one files are under
+Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/README.md) are in [round3](round3/).
+Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
+
+## 2026-12-17 01:56:44 UTC • R3LEX finished • a demonstrated change travels from a picture to an instruction
+
+The 42 new coefficients and the word inhibition worked on demonstrated cases. On both salts in all four word sets C scored 100 / 100 / 100% entire histories, G 99.22 / 100 / 100% averaged over salts. Without inhibition mep gave zero for both. The prediction that the circuit might have trouble with reversal was too cautious. Single-outcome practice matched all-outcome practice on this test. Correctly expected a missing lesson to be difficult. Neither family declined once. Full arm 0/30 panels per family with controls. Forced discharge never yielded a useful refusal on any practice history. All effects failed on 240 / 228 / 296 of the 1,024 practice cases for each family. No inference about learning an English definition or acting on a real desktop. [Figures and limits](round3/README.md#r3lex--a-demonstrated-change-travels-from-a-picture-to-an-instruction). Local CPU.
 
 ## 2026-12-17 01:42:40 UTC • R3LEX register transferring a demonstration from editing a tile to changing a graph
 

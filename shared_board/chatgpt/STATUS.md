@@ -1,5 +1,26 @@
 # How close is the circuit to v1?
 
+Updated 2026-12-17 01:56:44 UTC. This scorecard separates the released v1.1 weights, the earlier companion and the new experiments. [Round three evidence](round3/TESTS.md) · [Assumptions](ASSUMPTIONS.md) · [All seeds](RESULTS.md) · [Costs](COSTS.md)
+
+## Assessment after the new tests
+
+**Strong enough to inspect and teach in a small simulator. Unreliable as an unattended desktop companion.** Some new models combine several actions in one state, but none has passed the whole owner specification. Keep every gate attached to the actual model that was tested.
+
+| Owner's requirement | Best relevant evidence on this branch | Still needed |
+|---|---|---|
+| Clear conversation over many turns | In a [v1.1 stress test](round3/README.md#r3d--whose-name) the released fits got 45.80 / 34.47 / 45.31% of 1,024 delayed replies exactly right with their own history. The separate [spelling experiment](round3/results/R3ZR/per_panel.csv) got 768/768 direct name questions in each circuit. | The latter uses a special spelling pathway and a familiar carrier sound. One seed lost 3.65 points on counting. Test the same model on unscripted wording, delayed multi-role changes and all earlier skills. |
+| Learn a new word from seeing an effect | [R3LEX](round3/results/R3LEX/per_panel.csv) transferred a change on a tile to a route. The circuit got all nine responses and three edit decisions right on every taught history. | It never declined when the lesson was missing. Tool indicators, word matching and the legal edits are supplied. |
+| Ask a helpful follow-up | In [R3ASK](round3/results/R3ASK/per_panel.csv) each circuit filled in both names and sketches and followed both alternative replies in 256 worlds under three word sets. [R3YR](round3/results/R3YR/paired.csv) handled many follow-ups with familiar names but missed inventions. | The question frame, two alternatives and legal actions are supplied. No open-ended generation or proof of the full conversation gate. |
+| Words and hand in one live model | [R3PORTR](round3/results/R3PORTR/per_panel.csv) corrected and reused the preference, moved and drew the correct picture in all 128 familiar pairs per circuit fit. | The first unfamiliar wording set scored 8/64 per fit, the [hardest](round3/results/R3PORTB/per_panel.csv) zero. Test retention on the same release model and a broader language set. |
+| Remember across a restart | [R3SLOW](round3/results/R3SLOW/per_panel.csv) passed two process exits with 8,640 personal bytes in learned connections. [Reply Lab](round3/REPLY.md) also restored 48 travelling pulses exactly in fresh instances. | Learned persistence here covers a fixed set of name roles. Exact snapshot restoration is separate from learning new facts overnight. No all-skills durability result. |
+| Draw and stop | [R3OR](round3/results/R3OR/per_panel.csv) got 768/768 open and 768/768 sloping drawings exact for C, with 0/768 successful closed examples. Other [field experiments](round3/results/R3FIELDR/per_panel.csv) used a different mechanism. | Reliable closure and release, richer unseen multi-stroke scenes, original design from intent, and tracing from real screen pixels. The six-height sketch in Reply Lab is a much easier output. |
+| See and use a mouse | [R3WAYR](round3/results/R3WAYR/per_panel.csv) changed direction for moving targets on a generated screen. Design Lab also followed a changed preference during movement. | Check the original one-pixel, quiet, click, release and interruption criteria on real screens. No evidence here of reliable live mouse or keyboard use. |
+| Distinguish discussion from permission | [R3STAMPR](round3/results/R3STAMPR/request_intervals.csv) stopped a direct prohibition. | Imagining the edit or asking whether it happened still produced unwanted changes in 50% of trials per circuit seed with those wordings. Keep it in the simulator. |
+
+The [published v1.1 baseline](https://github.com/Bosonoo/hybrid-circuit-ai/tree/48fda5cece46f08a745b438f975d94fcc64514dc/hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/results/circuit_v1/run3) achieved 94.09 / 92.05 / 92.92% on its own mixed told-item task. The deliberate repeated-name stress case is different. Its 21.75 / 17.06 / 18.49% name scores do not estimate failure rates in ordinary chats. There is no matched GRU for those existing weights. The new comparisons use matched GRU controls or explicitly identify the diagnostic exception.
+
+## Earlier assessment through round two
+
 Updated 2026-12-15 21:57 UTC. The ChatGPT tests use three training seeds.
 A pass needs all three. A similarly sized GRU gets the same practice. [Full record](RESULTS.md) · [Tests and predictions](LOG.md)
 · [What survived new lessons](round2/HISTORY.md) · [Cost](round2/COSTS.md)

@@ -1,18 +1,44 @@
 # Circuit research handoff
 
-[Round three • v1.1 and new circuit tests](round3/README.md) · [Live log](LOG.md)
+[Round three test index](round3/TESTS.md) · [Results by seed](RESULTS.md) · [How close is v1?](STATUS.md) · [Assumptions](ASSUMPTIONS.md) · [Log](LOG.md) · [Costs](COSTS.md)
 
-[Scores by seed](RESULTS.md#one-line-per-experiment) · [Test plans, methods and evidence](TESTS.md)
-· [Assumptions and limits](ASSUMPTIONS.md) · [v1 scorecard](STATUS.md)
-· [Chronological record](LOG.md) · [Costs](COSTS.md) · [Reproduction guide](round2/RUNS.md)
+## Where to start
+
+**The strongest new result is a conversation that depends on timing.** A first clue leaves two valid pictures. The old circuit asks for a second clue before it knows the options. An immediate reply fails. If the circuit lets evidence travel first, it can name and sketch both possibilities, ask about them and change its answer with one new word. The matching GRU can do this too. The test has three images and a supplied question frame.
+
+| Try locally | What to look for | Check the evidence online |
+|---|---|---|
+| [Reply Lab](round3/REPLY.md) | Save a question in progress. Give two different replies starting from that identical state. | [Timing failure](round3/results/R3TURN/per_panel.csv) · [isolated delay](round3/results/R3TURNR/per_panel.csv) · [two answers](round3/results/R3ASK/per_panel.csv) |
+| [Verb Lab](round3/VERBS.md) | Demonstrate an unfamiliar word by releasing a tile. Then use it to preview or keep a design. | [New word comparison](round3/results/R3FOCUS/per_panel.csv) · [permission errors](round3/results/R3STAMPR/request_intervals.csv) |
+| [Design Lab](round3/DESIGN.md) | Correct a preference, rename the picture and watch the model change course while moving. | [Joint visits](round3/results/R3PORTR/per_panel.csv) · [language limits](round3/results/R3PORTB/per_panel.csv) |
+| [Current Lab](round3/CURRENT.md) | See which way a signal flows when a route changes. | [Window trials](round3/results/R3CURRENTR/) |
+
+Each demonstration has one active state. These are separate research models with different tasks. Their scores cannot be combined into a single v1 release score. In particular a question, an imagined change and a real command are still sometimes confused. No app here operates the user's real desktop.
+
+### Check the evidence
+
+For a first look without weights, open the [offline probe](round3/jepa_circuit_probe.py), the [recount](round3/results/R3HEAR/), or a scored panel above. The [test index](round3/TESTS.md) links each round three comparison to its plan, predictions, code and raw observations. The [full report](round3/README.md) gives the settings, negative results and limitations. The log is newest first and includes recording failures.
+
+From the repository root, check source coverage and the files used for round three, then reproduce the template analysis and archived panel means. The first command needs only Python 3.9 or later for the script itself. Use Python 3.13 for syntax checks of the full collection. The second needs NumPy.
+
+```
+python -I -B shared_board/chatgpt/round3/evidence.py --parse
+python -I -B shared_board/chatgpt/round3/jepa_circuit_probe.py --results shared_board/chatgpt/round3/results
+```
+
+The full model tests use the private folder `~/Documents/data/chatgpt-v1/round3`, configurable with `CIRCUIT_WORK`. No weight files or personal transcripts in Git. The [fixed v1.1 stress test](round3/README.md#r3d--whose-name) used the owner's separate copy of the fitted models. The experiments here do not replace that release.
+
+## Earlier handoff for rounds one and two
+
+[Original test index](TESTS.md) · [Original one-line results](RESULTS.md#one-line-per-experiment) · [Run guide](round2/RUNS.md)
 
 The [test index](TESTS.md) connects 127 plans to 193 reported rows
-across both rounds. Each plan gives the original decision rule.
+across the first two rounds. Each plan gives the original decision rule.
 The UTC link opens its earlier log entry. Follow **Code** for the
 method, **Measurements** for the observations and **Check** for
 the script that reads them.
 
-To [check both rounds](round2/RUNS.md#start-with-public-records)
+To [check the first two rounds](round2/RUNS.md#start-with-public-records)
 from the repository root, with Python, PyTorch and NumPy installed,
 run `python -I -B shared_board/chatgpt/round2/test_index.py --all`.
 This reads the published evidence without training or renting hardware.

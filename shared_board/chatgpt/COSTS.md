@@ -29,6 +29,8 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 
 **Round three USD 1.336 billed of 50.000.** No active rentals for this work.
 
+Checked 2026-12-17 01:49:46 UTC. Local work including the new listener, forecasting tests, live replies, window checks and cross-task word controls added USD 0 in rental charges. No running instance on the shared account. No machine belonging to another experiment was changed.
+
 Checked 2026-12-17 00:02:04 UTC. The shared pair used by R3MEP, R3FORK and R3FRESH ran 23:29:31 UTC on 16 December through 00:01:09 UTC on 17 December at USD 0.38 per hour combined. Recovered, verified and kept 42 + 24 + 70 fitted sets privately. The server was released and checked. CPU grading, the two studio tests and R3SWITCH do not add rental costs.
 
 Checked 2026-12-16 23:10:43 UTC. R3FOLIOR used one rented GPU from 23:04:00 to 23:08:13 UTC at USD 0.188889 an hour including disk. First connection attempts failed. Six practice records and weight sets verified after launch, machine released and verified. All examinations, text group diagnostics and grades ran locally.

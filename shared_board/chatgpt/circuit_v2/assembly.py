@@ -35,7 +35,19 @@ def architecture(stage):
     if stage=="rehearse_shade":
         from shade import Shade
         return Shade
-    if stage in ("rehearse_pulse","rehearse_mix"):
+    if stage=="rehearse_varied":
+        from varied_print import Varied
+        return Varied
+    if stage=="pulse_settle":
+        from settle import Settled
+        return Settled
+    if stage=="rehearse_print":
+        from print_fit import Adapted
+        return Adapted
+    if stage=="rehearse_sampled":
+        from decouple import Sampled
+        return Sampled
+    if stage in ("rehearse_pulse","rehearse_mix","pulse_newton","pulse_balanced"):
         from pulse import Pulse
         return Pulse
     if stage=="tap":

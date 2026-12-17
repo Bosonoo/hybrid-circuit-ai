@@ -264,3 +264,56 @@ foreach ($s in 1,2,3) {
 ```
 
 The schedule is prospective. A command here is not evidence it passed. Use the latest measurements.
+
+## Bank interference on printed visits and full pressure tables
+
+```powershell
+& $py -I -B -u test_persistence.py -v
+foreach ($s in 3,1,2) {
+  & $py -I -B -u decouple.py --name "v2dec$s" --checkpoint "v2shade$s/u001000.pt"
+  $pt="v2dec$s/u001000.pt"
+  & $py -I -B -u visit_full.py --name "v2decvis$s" --checkpoint $pt --save --origins 6760027 6850027 6970027
+  & $py -I -B -u visit_full.py --name "v2decre$s" --resume "v2decvis$s/interrupted.pt"
+  & $py -I -B -u joint.py --name "v2decj$s" --checkpoint $pt --fresh --tests panel short
+}
+foreach ($s in 1,2,3) {
+  & $py -I -B -u batch_pressure.py --name "v2batch$s" --warm "v2shade$s/u001000.pt"
+}
+& $py -I -B -u linger.py --checkpoint v2mix2/u001000.pt --name v2mix2f --tests full extra
+```
+
+## Negative role balance, persistent screen replay and optical transfer
+
+```powershell
+foreach ($s in 1,2,3) {
+  & $py -I -B -u balanced_batch.py --name "v2bal$s" --warm "v2shade$s/u001000.pt"
+  & $py -I -B -u linger.py --name "v2batch${s}f32" --checkpoint "v2batch$s/u000032.pt" --tests full extra
+}
+& $py -I -B -u linger.py --name v2batch2f24 --checkpoint v2batch2/u000024.pt --tests full extra
+& $py -I -B -u pulse_trace.py --name v2b3trace --device cuda --checkpoint v2batch3/u000032.pt --panel-run v2batch3f32 --indices 92 89 86 1 0
+$py2=Join-Path $HOME '.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe'
+if (!(Test-Path "$env:CIRCUIT_V2_HOME/practice_type.npy")) {
+  & $py2 -I -B -u training_fonts.py
+}
+foreach ($s in 1,2,3) {
+  $pt="v2dec$s/u001000.pt"
+  & $py -I -B -u print_fit.py fit --name "v2print$s" --checkpoint $pt
+  & $py -I -B -u varied_print.py fit --name "v2varied$s" --checkpoint $pt
+  foreach ($head in 'v2print','v2varied') {
+    & $py -I -B -u print_fit.py evaluate --name "$head${s}e" --checkpoint "$head$s/u001000.pt"
+  }
+}
+```
+
+The evaluation script selects styles only in the simulator. The eye gets the same observation fields in all conditions.
+
+## Frozen proximity test
+
+```powershell
+foreach ($s in 3,1,2) {
+  & $py -I -B -u settle.py freeze --name "v2settle${s}u32" --checkpoint "v2batch$s/u000032.pt"
+}
+& $py -I -B -u settle.py freeze --name v2settle2u24 --checkpoint v2batch2/u000024.pt
+```
+
+An existing frozen checkpoint can be rescored under a fresh name with `settle.py check`. The four default tests are short, full, extra and fresh.

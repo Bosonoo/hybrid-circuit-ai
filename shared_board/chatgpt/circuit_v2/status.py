@@ -118,6 +118,14 @@ def one(base,verify):
             u=z["language"]["turns"][-1]
             print("  ",f.name,"complete",z["complete"],"of",z["n"],"hand misses",z["failed_hand"],
                   "final read/typed",u["seen"],u["typed"],"pass",z["passed"])
+    for k,b in load(base/"readout.json").items():
+        if "complete" in b:
+            print("  ",k,"complete",b["complete"]["ok"],"of",b["complete"]["n"],
+                  "recall",b["recall"]["ok"],"hits",b["after"]["hits"]["ok"])
+    for k in ("baseline","candidate"):
+        counts=load(base/"optics.json").get(k,[])
+        if counts:
+            print("   optics",k,"correct/errors in prompt",[(z["correct"],z["prompt_errors"]) for z in counts])
     r=load(base/"replay.json")
     if r:
         print("   replay passed",r.get("passed",r.get("exact")),"events",r.get("events_exact","see fields"))

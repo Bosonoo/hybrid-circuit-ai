@@ -54,3 +54,21 @@ Keep the icon visible and the dropped object in place. `v2persist1` and `v2persi
 ## Still out of scope for these scores
 
 No owner-desktop control, isolated Windows trial, full tool inventory, original requested Paint picture, visual understanding of arbitrary text, long-term personal learning, consented human movement reference, four-hour result on the combined reader, or sealed acceptance run has been demonstrated. All retained weights are private. The monitor and CLI refuse real-device execution.
+
+## Keeping text from disturbing a movement
+
+V2MREAD is a frozen intervention. On beats without a valid character, the upper two layers receive .5 from the speech bank. The bank, internal read loop, contact samples, hand and eye stay alive. At the next valid character the original conduction resumes. No extra parameters or state, no reset to an earlier episode. Each row reuses exactly the same cases before and after. [Direct controls](metrics/read_drive.csv) use direct characters and [printed visits](metrics/visits.csv) include visual reading, typed replies and eight gestures. A count in each cell is out of 128.
+
+| Seed | Two direct origins before → after | Three printed origins before → after | Failed safety check after |
+|---|---|---|---|
+| 1 | 128, 128 → 128, 128 | 127, 126, 128 → 128, 126, 128 | None on these origins |
+| 2 | 128, 128 → 128, 128 | 121, 120, 118 → 128, 122, 124 | Eight early |
+| 3 | 98, 83 → 128, 128 | 13, 18, 12 → 123, 122, 127 | Ten early |
+
+Seed 3 went from 43 to 372 complete printed visits out of 384. There had been 343 stuck actions and 444 early attempts, compared with zero and ten after. It still fails. Every seed gave all 256 expected answers on the direct visits with both connections. Exchanges and erasures produced the expected response every time. The original 12 short items stayed at 12/11/12 and all three fresh motion screens hit 128 with all 96 quiet. All three revised snapshots passed the 142-tick exact reply continuation. The new gestures still rely on a currently visible action cue. Isolating speech could damage an action that actually needs stored words.
+
+## Pressure and print follow-ups
+
+- Seed 3 without a persistent-action trace got 1/1,500 ordinary gestures, 629 held at the end. V2PULSE seed 3 got 63/63/21/63 in its final short panel. With half demonstration pressure kept in later tables, seeds 1, 2, 3 got 64/22/63/63, 64/64/64/64 and 61/64/58/59. The one clean short endpoint had 11 early presses on each full panel. The failed event indices differ.
+- Replacing minibatch Adam with full-table logistic Newton fitting preserved 262,144 ticks. V2BATCH at 32 attempts gave 64/64/64/64, 64/64/42/37, 64/64/64/64. Seed 1 had stale-frame failures in the preceding screen. Seed 2 collapsed after three clean panels. Seed 3 passed four short screens but one of 500 drags on the first larger bank stayed down. A single stuck button fails the gate.
+- [Optical controls](metrics/type.csv) use 66 printed marks. Each seed has the same fitted alphabet. In the order regular, bold, Courier, Lucida Console, small Consolas, medium Consolas, the unchanged receptor got 66/66/15/44/14/31. V2PRINT practiced geometric variations and got 66/66/41/62/52/63. V2PRINTR added other families without training on the withheld families or sizes and scored 65/65/47/59/51/61. Both missed. A glyph score gives no credit for completing a dialogue.

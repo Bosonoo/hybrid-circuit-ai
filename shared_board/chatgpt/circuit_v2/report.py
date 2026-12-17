@@ -291,6 +291,30 @@ def visual_pages():
             output(stem+".csv",rows)
 
 
+def interventions():
+    drive=[]
+    print_rows=[]
+    for f in sorted(DATA.glob("v2*/readout.json")):
+        values=read(f.relative_to(DATA).as_posix())
+        for tag,b in values.items():
+            if "before" not in b or "after" not in b:
+                continue
+            k,origin=tag.split("_")
+            drive.append(dict(run=f.parent.name,arm=k,origin=origin,layouts=b["unique_layouts"],
+                         n=b["complete"]["n"],**{key:b[key]["ok"] for key in
+                         ("told","corrected","clean","recall","swap_ok","unknown","complete","pairs")},
+                         baseline=b["before"]["hits"]["ok"],hits=b["after"]["hits"]["ok"],hold=b["after"]["hold"]))
+    for f in sorted(DATA.glob("v2*/optics.json")):
+        d=read(f.relative_to(DATA).as_posix())
+        for k in ("baseline","candidate"):
+            for r in d[k]:
+                print_rows.append(dict(run=f.parent.name,seed=d["seed"],arm=k,stage=d["stage"],
+                             **subset(r,"style n correct alphabet prompt_errors")))
+    for stem,rows in (("read_drive",drive),("type",print_rows)):
+        if rows:
+            output(stem+".csv",rows)
+
+
 def report():
     pilots()
     continuous()
@@ -299,6 +323,7 @@ def report():
     buttons()
     devices()
     visual_pages()
+    interventions()
     controls={}
     for name in ("v2m0a","v2m0ra","v2m0rb","v2tiny"):
         r=read(name+"/summary.json")

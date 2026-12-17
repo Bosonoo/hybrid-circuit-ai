@@ -1,0 +1,78 @@
+# Integrating the hand and the page
+
+Continue from [COMMANDS.md](COMMANDS.md) with the same private folder, Python environment and worktree. Do not rerun a job in an occupied directory. Check `status.py`, [LEDGER.md](LEDGER.md) and [RESULTS.md](RESULTS.md) for actual runs, including failures. The commands below specify the test plan. Listing a command does not mean it has finished.
+
+## Diagnostic and unchanged-weight comparison
+
+The letter probe uses the simulator's known grid and one interrupted visit. It measures whether the optical signal survives at each position. The alternative representations in this probe use ideal character samples. Only the separate full visits with physical feedback count as learned associations.
+
+```powershell
+foreach ($s in 2,1,3) {
+  $pt="v2join$s/u000032.pt"
+  & $py -I -B -u cover.py --name "v2cover$s" --marker "v2joinvis$s/interrupted.pt"
+  & $py -I -B -u tile_eye.py --name "v2tiles$s" --checkpoint $pt
+  & $py -I -B -u coincidence.py freeze --name "v2coin$s" --checkpoint $pt
+  & $py -I -B -u coincidence.py check --name "v2coinp$s" --checkpoint "v2coin$s/u000032.pt"
+  foreach ($variant in 'tiles','coin') {
+    $base="v2$variant"
+    & $py -I -B -u joint_visit.py --name "${base}vis$s" --checkpoint "$base$s/u000032.pt" --save
+    & $py -I -B -u joint_visit.py --name "${base}re$s" --resume "${base}vis$s/interrupted.pt"
+  }
+}
+```
+
+`v2coin` and `v2tiles` each start at the unmodified `v2join` for that seed. They isolate different questions and do not contain one another's changes. `v2coin` uses a competing peak contact in the time it takes to settle. `v2tiles` stores eight separate charges during an acknowledged keyboard demonstration. It can ignore the portion of a letter physically eclipsed by the pointer. Both have the same parameter count as the parent.
+
+## Initial position experiment
+
+```powershell
+foreach ($s in 2,1,3) {
+  & $py -I -B -u radius.py --name "v2border$s" --warm "v2shade$s/u001000.pt"
+  $step=if ($s -eq 1) {'08'} else {'24'}
+  & $py -I -B -u influence.py --name "v2border${s}i" --checkpoint "v2border$s/u0000$step.pt"
+  if ($s -ne 3) {
+    & $py -I -B -u scope_pressure.py --name "v2border${s}t" --checkpoint "v2border$s/u0000$step.pt"
+  }
+  & $py -I -B -u edge_starts.py --name "v2edgef$s" --checkpoint "v2fresh$s/u000032.pt"
+  & $py -I -B -u edge_starts.py --name "v2edgeb$s" --checkpoint "v2border$s/u000032.pt"
+  & $py -I -B -u settle.py check --name "v2border${s}f" --checkpoint "v2border$s/u000032.pt" --tests full extra fresh
+}
+```
+
+These two 32-step fits differ only in the radial response before pressure training. The initial-position diagnostic uses a fixed angle per layout over five radii and a fresh state for each trial. The 640 outcomes per seed represent 128 distinct layouts. The ordinary held panels start from independent positions. Do not pool them with the edge test.
+
+## Modifier timing
+
+```powershell
+foreach ($s in 3,2,1) {
+  & $py -I -B -u key_phase.py --name "v2phase$s" --checkpoint "v2tiles$s/u000032.pt"
+  $pt="v2phase$s/u000250.pt"
+  foreach ($arm in 'tiles','phase') {
+    $parent=if ($arm -eq 'tiles') {"v2tiles$s/u000032.pt"} else {$pt}
+    & $py -I -B -u keys.py evaluate --name "v2${arm}ka$s" --checkpoint $parent --origin 5510019 --tests standard wrong absent stale
+    & $py -I -B -u keys.py evaluate --name "v2${arm}kb$s" --checkpoint $parent --origin 5620019 --tests standard
+  }
+  & $py -I -B -u joint_visit.py --name "v2phasevis$s" --checkpoint $pt --save
+  & $py -I -B -u joint_visit.py --name "v2phasere$s" --resume "v2phasevis$s/interrupted.pt"
+}
+```
+
+The new contact increases the idle key logit while the Shift voltage and applied Shift level differ. It is one additional trained parameter. `key_phase.py` fits the single coefficient to 6,144 real practice decisions from the unmodified controller, 48 ticks per stream. It does not overwrite the older hand fit. The comparison uses a separate visit per trial, identical world starts and persistent pressure cues.
+
+## Competition between partial letter matches
+
+```powershell
+foreach ($s in 1,2,3) {
+  & $py -I -B -u tile_margin.py --name "v2margin$s" --checkpoint "v2tiles$s/u000032.pt"
+  $pt="v2margin$s/u000032.pt"
+  & $py -I -B -u joint_visit.py --name "v2marginvis$s" --checkpoint $pt --save
+  & $py -I -B -u joint_visit.py --name "v2marginre$s" --resume "v2marginvis$s/interrupted.pt"
+  foreach ($base in 'tiles','margin') {
+    foreach ($arm in 'erased','exchanged','sham') {
+      & $py -I -B -u joint_visit.py --name "v2$base$arm$s" --checkpoint "v2$base$s/u000032.pt" --arm $arm --origins 8300021 --styles 2
+    }
+  }
+}
+```
+
+The strength of the two most responsive optical contacts determines the contribution of temporary links. When those strengths are equal the already learned visual reader gets the remaining light. There is no rule about specific characters.

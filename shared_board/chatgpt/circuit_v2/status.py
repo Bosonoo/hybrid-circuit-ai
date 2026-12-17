@@ -134,6 +134,19 @@ def one(base,verify):
     m=load(base/"influence.json")
     if m:
         print("   practice replay",m["passed"],"gap",max(m["gap"].values()),"eight largest",m["summary"]["top8"])
+    cases=load(base/"near.json")
+    if cases:
+        print("   initial radius/complete/early/stuck",[(x["summary"]["radius"],
+              x["summary"]["total"]["ok"],x["summary"]["early"],x["summary"]["stuck"])
+              for x in cases["cases"]])
+    cover=load(base/"cover.json")
+    if cover:
+        print("   aligned probe only, code/exact/obscured errors",[(x["code"],x["exact"],x["under"])
+              for x in cover["rows"] if x["mode"]=="visible"])
+    diag=load(base/"telemetry.json")
+    if diag:
+        for x in diag:
+            print("   pressure trace",x["case"],x["seed"],"downs",x["edges"],"mismatches",x["mismatch"])
     r=load(base/"replay.json")
     if r:
         print("   replay passed",r.get("passed",r.get("exact")),"events",r.get("events_exact","see fields"))

@@ -278,6 +278,11 @@ def visual_pages():
             for key,val in enumerate(result["language"]["turns"],1):
                 for field in ("seen","typed","complete","wrong","stuck","motion"):
                     row[f"turn{key}_{field}"]=val[field]
+            row.update(subset(obj,"style ticks"))
+            row.update(subset(result,"dialogue_and_hand calibration_ok prompt_correct drift"))
+            if "lesson" in result:
+                for k,value in subset(result["lesson"],"matched correct complete wrong moved invalid misorder held assigned").items():
+                    row["lesson_"+k]=value
             visits.append(row)
         elif "turns" in result:
             for j,turn in enumerate(result["turns"],1):
@@ -337,6 +342,46 @@ def live_lessons():
         output("influence.csv",rows)
 
 
+def incidents():
+    phases=[]
+    for path in sorted(DATA.glob("v2phase[0-9]/summary.json")):
+        obj=read(path.relative_to(DATA).as_posix())
+        phases.append(dict(run=path.parent.name,**subset(obj,"seed through verified seconds_recording"),
+                   **{name+"_"+k:v for name in ("before","after") for k,v in
+                      subset(obj[name],"phase loss missed excess samples").items()}))
+    if phases:
+        output("phase.csv",phases)
+    masks=[]
+    for f in sorted(DATA.glob("v2*/cover.json")):
+        obj=read(f.relative_to(DATA).as_posix())
+        for item in obj["rows"]:
+            masks.append(dict(run=f.parent.name,**subset(item,
+                         "seed style origin mode code n exact symbol_count errors under exposed observed_match")))
+    if masks:
+        output("cover.csv",masks)
+    rows=[]
+    for f in sorted(DATA.glob("v2*/telemetry.json")):
+        for d in read(f.relative_to(DATA).as_posix()):
+            attrs=dict(run=f.parent.name,**subset(d,"seed step case index origin group lane size role condition mismatch"))
+            for item in d["rows"]:
+                point=subset(item,"time raw applied wanted wrong early down up stable inside steady wear grip recovery competitor absolute same speed motion light loc near_px true_px after_px base adjusted pressure peak_dx peak_colour")
+                rows.append(dict(**attrs,**{k:round(v,7) for k,v in point.items()}))
+    if rows:
+        output("incidents.csv",rows)
+    near=[]
+    for f in sorted(DATA.glob("v2*/near.json")):
+        obj=read(f.relative_to(DATA).as_posix())
+        for z in obj["cases"]:
+            d=z["summary"]
+            record=dict(run=f.parent.name,**subset(obj,"seed origin"),
+                    **subset(d,"radius n early stuck wrong applied moved no_press"))
+            for k in ("single","double","drag","interrupted","total"):
+                record[k]=d[k]["ok"]
+            near.append(record)
+    if near:
+        output("near.csv",near)
+
+
 def report():
     pilots()
     continuous()
@@ -347,6 +392,7 @@ def report():
     visual_pages()
     interventions()
     live_lessons()
+    incidents()
     controls={}
     for name in ("v2m0a","v2m0ra","v2m0rb","v2tiny"):
         r=read(name+"/summary.json")

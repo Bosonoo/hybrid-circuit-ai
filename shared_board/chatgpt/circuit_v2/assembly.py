@@ -41,6 +41,21 @@ def architecture(stage):
     if stage=="rehearse_echo":
         from optical_links import Echo
         return Echo
+    if stage=="rehearse_phase":
+        from key_phase import Phased
+        return Phased
+    if stage=="pulse_margin":
+        from tile_margin import Margin
+        return Margin
+    if stage=="pulse_tiles":
+        from tile_eye import Tiled
+        return Tiled
+    if stage=="pulse_coincidence":
+        from coincidence import Coincident
+        return Coincident
+    if stage=="pulse_border":
+        from radius import Border
+        return Border
     if stage=="pulse_join":
         from joined import Joined
         return Joined

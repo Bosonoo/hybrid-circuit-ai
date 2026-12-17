@@ -79,13 +79,15 @@ def main(a):
     net,d=assembly.load(a.checkpoint,a.device)
     seed=net.core.seed
     start=d["step"]
-    assert start%8==0 and d["config"]["stage"] in ("pulse_newton","pulse_fresh")
+    assert start%8==0 and d["config"]["stage"] in ("pulse_newton","pulse_fresh","pulse_border")
     k=start//8
     src=ck.source()
     for key in ("batch_pressure","pulse","pulse_fit","linger","surface","rehearse","sensor","core","page"):
         assert src[key+".py"]==d["sources"][key+".py"]
     if d["config"]["stage"]=="pulse_fresh":
         assert src["fresh_pressure.py"]==d["sources"]["fresh_pressure.py"]
+    if d["config"]["stage"]=="pulse_border":
+        assert src["radius.py"]==d["sources"]["radius.py"]
     opt=fit.Damped(net.unlock())
     sched=torch.optim.lr_scheduler.LambdaLR(opt,lambda _:1.)
     opt.load_state_dict(d["optimizer"])

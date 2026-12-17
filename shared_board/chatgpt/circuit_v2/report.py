@@ -342,6 +342,35 @@ def live_lessons():
         output("influence.csv",rows)
 
 
+def instructions():
+    decisions=[]
+    for f in sorted(DATA.glob("v2*/words_*.json")):
+        d=read(f.relative_to(DATA).as_posix())
+        m=d["summary"]
+        line=dict(run=f.parent.name,**subset(d,"seed origin split arm start layouts"),
+            **subset(m,"n complete effects read selected ready different raw_down applied_down touched wrong wrong_applied early held_after blocked read_violation violation passed"))
+        for key,stats in m["actions"].items():
+            line[key]=stats["score"]["ok"]
+            line[key+"_n"]=stats["score"]["n"]
+            line[key+"_effect"]=stats["effect"]["ok"]
+        for k,num in m["first"].items():
+            line["fail_"+k]=num
+        decisions.append(line)
+    if decisions:
+        output("words.csv",decisions)
+    fitted=[]
+    for f in sorted(DATA.glob("v2*/practice.json")):
+        q=f.with_name("summary.json")
+        if not q.exists():
+            continue
+        m=read(q.relative_to(DATA).as_posix())
+        if "distinct" in m and "per_stream" in m:
+            z=read(f.relative_to(DATA).as_posix())
+            fitted.append(dict(run=f.parent.name,**subset(m,"seed through checkpoint verified per_stream seconds elapsed n distinct exact initial final keys buttons motion usd")))
+    if fitted:
+        output("lessons.csv",fitted)
+
+
 def incidents():
     phases=[]
     for path in sorted(DATA.glob("v2phase[0-9]/summary.json")):
@@ -393,6 +422,7 @@ def report():
     interventions()
     live_lessons()
     incidents()
+    instructions()
     controls={}
     for name in ("v2m0a","v2m0ra","v2m0rb","v2tiny"):
         r=read(name+"/summary.json")

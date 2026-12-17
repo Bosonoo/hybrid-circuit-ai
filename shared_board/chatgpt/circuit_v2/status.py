@@ -134,6 +134,11 @@ def one(base,verify):
     m=load(base/"influence.json")
     if m:
         print("   practice replay",m["passed"],"gap",max(m["gap"].values()),"eight largest",m["summary"]["top8"])
+    for f in sorted(base.glob("words_*.json")):
+        m=load(f).get("summary")
+        if m:
+            print("  ",f.stem,"exact read/choice/effect/whole",m["read"],m["selected"],m["effects"],
+                  m["complete"],"of",m["n"],"raw/forbidden/early",m["raw_down"],m["wrong"],m["early"])
     cases=load(base/"near.json")
     if cases:
         print("   initial radius/complete/early/stuck",[(x["summary"]["radius"],

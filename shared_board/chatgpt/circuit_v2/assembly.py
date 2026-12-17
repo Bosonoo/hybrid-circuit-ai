@@ -41,6 +41,12 @@ def architecture(stage):
     if stage=="rehearse_echo":
         from optical_links import Echo
         return Echo
+    if stage=="rehearse_power":
+        from word_power import Evidence
+        return Evidence
+    if stage=="rehearse_words":
+        from word_contact import Instructions
+        return Instructions
     if stage=="rehearse_phase":
         from key_phase import Phased
         return Phased

@@ -202,7 +202,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,11151,e4363197fa36d9e0f5d72b4c790043be
+index,methods.csv,11252,86681b5a0ca6563449d9584d3a46a2d8
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3DRIFTR,near_cell.py,3472,9d4fd18cfe76f6a17dbc0e88dfba9196
 R3DRIFTR,near_exam.py,3672,92de2dc18b73522d5cb2838c373c71d0
@@ -2381,6 +2381,8 @@ R3Z,results/R3Z/test_1.json,5163510,63af72fe1a56f053578a40b804f2e397
 R3Z,results/R3Z/test_2.json,5164023,87fc8ba17c5d827d713627742858f406
 R3Z,results/R3Z/test_3.json,5143362,10a1db748f29c124bada052c79ec62eb
 R3Z,results/R3Z/where.csv,11660,b54f7f878051edab998c6c6e3694b1c0
+R3ZOOM,results/R3ZOOM/CPE1_test.json,11916329,b4435f67ad5155b64f041f45ad48457a
+R3ZOOM,results/R3ZOOM/GPE1_test.json,11910127,5de0f64eb8cb8300a28b9792530a7cf0
 R3ZR,results/R3ZR/intervals.csv,244129,37bd797e82c3e06afaf36bb057468575
 R3ZR,results/R3ZR/paired.csv,41167,2becd609351863e7c615ce9d2517bf53
 R3ZR,results/R3ZR/per_panel.csv,3986,1a3c202e3116c3591a227dfae1a24d06
@@ -2464,6 +2466,11 @@ R3SLOW,slow_contact.py,7927,034b6e1489c65bf8c9a0fe1f6c336561
 R3SLOW,slow_days.py,6579,e815f12a43c6cac4ff5858657a54eb1b
 R3SLOW,slow_report.py,6438,3570266dcc3fac6bea413fee7973746d
 R3SLOW,slow_visits.py,5666,704627ef5f942f3e4e1eafd4ce72c139
+R3ROLER,span_cell.py,1500,2e98364bed7436fc770a3a025fa778bb
+R3ROLER,span_exam.py,2342,cd31510e22da6c0c0b4fddcf90177d8d
+R3ROLER,span_report.py,2862,8b81a57161f5ec4ac6de815c35823e5b
+R3ROLER,span_unit.py,1819,ace3cc9375879f3cee8aaf4903d927af
+R3ROLER,span_world.py,1704,514ccbb7ab6ed085c53a39cb51bebfeb
 R3Z,spelling_audit.py,2331,63bb2a6556199fb8bc04b5e7c6871e4f
 R3ZR,spelling_carrier.py,2359,76a9040ac270894658179c441faf8cc2
 R3Z,spelling_cases.py,3609,63347536e7ba4f224856895eb57386c2

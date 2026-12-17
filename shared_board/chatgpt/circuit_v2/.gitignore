@@ -1,0 +1,8 @@
+__pycache__/
+*.pt
+*.tar
+*.log
+*.png
+*.jpg
+*.mp4
+*.npz

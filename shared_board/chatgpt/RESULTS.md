@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3FIND](round3/results/R3FIND/per_panel.csv) Learn whether to ask using the two strongest hypotheses. Mixed 0/1/2 cases and both replies C 190/190/190, G 188/192/190 out of 192. Extra bicubic C 82/98/92, G 106/114/108. Too many early moves.
+
 - [R3ZOOMR](round3/results/R3ZOOMR/per_panel.csv) Predict projected light at the measured size. Small pictures C 182/183/185, G 182/183/188 out of 192. All main panels passed, one 8-point improvement missed. New bicubic resampling C 6/6/3, G 6/12/18.
 
 - [R3ROLER](round3/results/R3ROLER/per_panel.csv) A cue fades until a name spends it. For independently retaught names using one also as the action C 192/192/192 and G 188/192/192 of 192 in each of six frames, including both gap cases. All gates passed.

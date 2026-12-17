@@ -8,6 +8,27 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3FIND • When two pictures match, wait for the answer
+
+[Full histories and controls](results/R3FIND/per_panel.csv) · [Differences](results/R3FIND/differences.csv) · [Visual decisions](find_cell.py) · [Reward calculation](find_fit.py) · [Test screens](find_world.py)
+
+**36/36 main panels passed.** The predicted miss on nearest was wrong. Each screen contains a missing, a unique and a repeated design for three different possible requests. What to do depends on which picture the circuit recalled. A match can call for a movement, staying still or a question about the two locations. I checked that the same question could be answered either way from the same restored state. A question only counted as successful in the full measure if both replies led to the right position and a stop. The axis of wider separation determines the question. Four single words are allowed. No free-form dialogue.
+
+Complete histories out of 192, seeds 1 / 2 / 3. Every history needs nine structured reports, three graph decisions, correct behaviour on all three possible counts and both continuations of the two-answer case. Only the final target is tested on the seven-picture gallery. The extra check of the spare route reads from a copy before inspecting the gallery. The rotated screens and word histories share 48 underlying worlds. The rule columns give the hand-built comparator with direct knowledge of which direction each reply means.
+
+| Condition | C | C rule | G | G rule |
+|---|---|---|---|---|
+| plain | 188 / 188 / 190 | 188 / 188 / 188 | 190 / 190 / 190 | 188 / 188 / 188 |
+| mixed | 190 / 190 / 190 | 186 / 186 / 188 | 188 / 192 / 190 | 186 / 188 / 188 |
+| nearest | 188 / 188 / 188 | 188 / 188 / 188 | 188 / 186 / 190 | 188 / 188 / 188 |
+| extra | 82 / 98 / 92 | 20 / 16 / 20 | 106 / 114 / 108 | 20 / 28 / 38 |
+
+Every main circuit fit was still on all 192 missing requests per condition. On mixed, they hit the unique target on 192 / 192 / 190, asked and reached both copies on 190 / 190 / 190. Every fit in both families gave the correct nine reports on every set. Removing the second match strength cost at least 95.83 whole-history points. Training on all the alternative outcomes had **no clear advantage** over sampling just one or using the fixed comparator. All the differences from those two controls were within 2.09 points on primary panels.
+
+The extra condition uses bicubic resizing. The learned contact did much better there than the fixed one. Even so the circuits prematurely offered movement on 38.54 / 37.50 / 35.42% of the duplicate requests and the GRUs on 38.54 / 34.38 / 34.38%. They saw one copy more strongly. Taking away the wait before acting on a tie is unsafe on such images.
+
+One 124,208-byte state from the name and action test through the six looks, including two candidate locations, with a 1,316-parameter decision contact added to each family. The training scenes have four pictures and a visual cue. Each fit got the same 1,536 generated teaching scenes for its seed with feedback for staying, asking or moving to one of the two locations. Reply practice requires both positions to be reachable. G3 consequently saw one fewer pair of follow-ups, 2,558 inputs against 2,560 for the others. These simulated rewards are close to explicit supervision, and the four reply sites, recent-location inhibition, optics, graph, legal responses and steering law are supplied. No click or external application control.
+
 ## R3ZOOMR • Predict what the smaller picture would look like
 
 [All results](results/R3ZOOMR/per_panel.csv) · [Planned contrasts](results/R3ZOOMR/decisions.csv) · [Calibration](image_fit.py) · [One-state observer](image_cell.py)

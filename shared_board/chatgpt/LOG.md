@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 04:12:12 UTC • R3FIND finished • The circuit could wait, move or request a choice between copies. All 36 main panels passed, including nearest. All six failed the extra filter. Too many premature movements when there were two answers. All-outcome practice did not earn its five points. [Results](round3/results/R3FIND/per_panel.csv).
+
 ## 2026-12-17 04:07:40 UTC • R3FIND register when two pictures call for a question
 
 A different question from selecting a zoom. The previous examiner expected motion to one specific copy even when two identical shapes were visible. Make zero, one and two matches all possible **on the same screen**. Every test screen holds seven drawings, with three possible requests and exactly one absent, one unique and one duplicated picture. Rivals differ by a single height. Rotate counts across the three drawings to pose all three cases from one conversation without selecting by answer. Use the forward R3ZOOMR observer, two locations in the same state and R3ROLER's fading action gate. Retain the original structured introduction, two tools, paired visual corrections, 32 unrelated demonstrations, teach the source and destination as independently varying actions and use the nine-word action-last frame with the original verb. Ask for the result by an alias. Require nine reports and the correct graph decisions. The final check of the other route is a separate read from the same pre-search state.

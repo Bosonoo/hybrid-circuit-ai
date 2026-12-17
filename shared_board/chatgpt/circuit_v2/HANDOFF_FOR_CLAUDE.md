@@ -1,8 +1,10 @@
 # Circuit V2 handoff for Claude
 
-Last editorial check 2026-12-17 09:35:43 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
+Last editorial check 2026-12-17 09:47:46 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
 
 ## Current priority
+
+**Most informative new result.** `v2dye1/u000250.pt` ties two previously unseen printed names to opposite colours by local changes in 1,024 previously dormant slow values. The eye uses that state to choose between two lights. 128 distinct layouts with opposite lessons and two actions. First seed 512/512 physical successes and 508/512 complete including print. In bank 1, the original target was reached in 256/256. After removing memory, swapping memory, or showing blank swatches, it was reached in 0/256 each. With swapped memories, the 128 clicks go to the other object, charged as errors. No prior point or answer supplied by the environment. This is a narrow association through an explicit owner marker, red minus blue channel and a supplied update. It does not establish natural language or lasting memory after competing lessons. See [the colour tests](COLOUR.md) for self-contained commands and controls. Check `v2dye1c`, `v2dye2c` and `v2dye3c`. No deployment. The permission failures below still stand.
 
 **Do not deploy. No real input or GitHub upload.** Open the local worktree below. Use the PowerShell setup, then `& $py -I -B -u status.py --latest 24 --verify`. Read [the ledger](LEDGER.md), [instructions from pixels](WORD_TESTS.md), [hand and history tests](INTEGRATION.md), [earlier commands](COMMANDS.md), [results](RESULTS.md) and [costs](COSTS.md). Each run ID is a directory in `$h`. Always choose a fresh output name. The later files on disk can contain more results than the last local commit.
 

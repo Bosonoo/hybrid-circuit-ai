@@ -348,6 +348,23 @@ def live_lessons():
 
 
 def instructions():
+    colour=[]
+    for path in sorted(DATA.glob("v2*/colour_*.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        s=d.get("summary",{})
+        if "groups" not in s:
+            continue
+        info=dict(run=path.parent.name,**subset(d,"origin arm seed layouts distinct ticks fingerprint"),
+             **subset(s,"n complete effect selected hit100 read forbidden down proposed early wrong_target stuck learn_action drift held_energy screen"))
+        for k,z in s["groups"].items():
+            for metric,amount in z.items():
+                info[k+"_"+metric]=amount["ok"]
+                info[k+"_"+metric+"_n"]=amount["n"]
+        for key,val in s["first"].items():
+            info["first_"+key]=val
+        colour.append(info)
+    if colour:
+        output("colour.csv",colour)
     decisions=[]
     for f in sorted(DATA.glob("v2*/words_*.json")):
         d=read(f.relative_to(DATA).as_posix())

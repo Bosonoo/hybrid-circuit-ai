@@ -138,6 +138,11 @@ def one(base,verify):
     m=load(base/"influence.json")
     if m:
         print("   practice replay",m["passed"],"gap",max(m["gap"].values()),"eight largest",m["summary"]["top8"])
+    for f in sorted(base.glob("colour_*.json")):
+        v=load(f).get("summary")
+        if v and "selected" in v:
+            print("  ",f.stem,"chosen/landed/effect/whole",v["selected"],v["hit100"],v["effect"],
+                  v["complete"],"of",v["n"],"proposed/wrong-target/early",v["proposed"],v["wrong_target"],v["early"])
     for f in sorted(base.glob("words_*.json")):
         m=load(f).get("summary")
         if m:

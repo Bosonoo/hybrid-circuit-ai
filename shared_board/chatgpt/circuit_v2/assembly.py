@@ -41,6 +41,9 @@ def architecture(stage):
     if stage=="rehearse_echo":
         from optical_links import Echo
         return Echo
+    if stage=="rehearse_colour":
+        from colour import Dye
+        return Dye
     if stage=="rehearse_rise":
         from rise import Rise
         return Rise

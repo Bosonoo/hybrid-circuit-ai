@@ -164,6 +164,10 @@ R3S,local_chat.py,12130,ee0f870316d11ccde9533d390ae1a4db
 R3S,local_cooling.py,614,d794da38ab16ff692d81a9db36246795
 R3S,local_session.py,6862,e512aaad0ae71cc62c24845f9fed41a8
 R3D,long_visit.py,9822,453e3fce60ce4be6b2cd225fca98ffb7
+R3LEXR,lrv_cell.py,1952,dfb48d21ee590bc785b4c58968cfb0a4
+R3LEXR,lrv_exam.py,2803,83a5d775febe6c6c160d67d88be7c9fd
+R3LEXR,lrv_fit.py,3127,837446aa14ff91e1be8dc0a8b42fb7ae
+R3LEXR,lrv_report.py,7703,54e5ff640cdd5fb01e45bf75447298cd
 R3M,map_links.py,2808,ec497172227e5e4ee3737aa57017df57
 R3ZS,memory_chat.py,11355,adfa114135dd6ff4ae0f6f3f1013a86a
 R3ZS,memory_process.py,8542,4e206733a33b0901b25d5de39dad1427
@@ -175,7 +179,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,9453,a2d7ff2a00ff1b053607a483f6812bf8
+index,methods.csv,9534,2ec5ba7d5d3cbe3b415789f6fc36a8fb
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3X,overlap.py,6694,3177271b84e1ef49aa0dc2c898295817
 R3XR,overlap_challenge.py,5365,4fc1a029b84c906f832e127af7ae4a61

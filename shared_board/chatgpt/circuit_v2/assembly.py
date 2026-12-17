@@ -14,6 +14,12 @@ def architecture(stage):
         return Grounded
     if stage=="buttons":
         return Actuator
+    if stage=="rehearse_aperture":
+        from aperture import Aperture
+        return Aperture
+    if stage=="rehearse_wide_aperture":
+        from aperture import WideAperture
+        return WideAperture
     if stage=="tap":
         return terminal.Terminal
     if stage.startswith("rehearse_") and stage[9:] in ARMS:

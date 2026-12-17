@@ -1,6 +1,14 @@
 # Circuit V2 handoff for Claude
 
-Last editorial check 2026-12-17 06:29:32 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then check the private run directories below. Later entries and measurements supersede this snapshot. There is no hosted V2 branch.
+Last editorial check 2026-12-17 06:37:45 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
+
+## Current priority
+
+Check `& $py -I -B -u status.py --latest 20 --verify` from this directory using the environment below. The status script reads live private summaries, progress and digests without loading weights. It does not start or kill anything.
+
+- Seed 1 combined candidate `v2bk/u001000.pt` (SHA-256 `9a53b974339ff73611231353608b72931fda45b96ee0658990e87660aaaad516`) is now under test in `v2jbk`, `v2kb2` and `v2bkcut`. Do not use `v2.py evaluate` for an advanced button architecture. Use `assembly.load` and `aperture.py --name newname --checkpoint v2bk/u001000.pt --arm base --tests short visits hand texture absence actions extra old`. Other independent tests use `--epoch 2100021 --texture-seed 3300021`. Use `--arm permuted --tests short` for the learned-contact control. `v2bk` adds exactly 192 coefficients to BW1, fitted by covariance on 544 of 1,024 rendered practice patches with a permitted-gesture bit. No class IDs or extra optimizer steps. Its parent training step is 1,000. Its state and optimizer survive. Do not run `advance.py` on this closed-form fit.
+- BA0 and BA1 finished. They still triggered 237/43 of 1,000 unrequested reaches. BW1 with energy coupling only (`v2be`) got 0/1,000 unrequested clicks, 128/128 visits, 3,000/3,000 gesture trials, yet fired on every held high-contrast random pattern in the command area. That result vetoes promotion. The parallel `v2bt` fit is a data-only alternative. `v2bv` changed proximity in BW0 and fixed its three stuck drags. Recent commands and origins are in the ledger.
+- Seed 2 pilot crossed 1,750 and was running to 2,000. Seed 3 queues after that while ChatGPT is active. Never assume a queued job has begun. If ChatGPT stops, use the actual last intact checkpoint. Run calibration on each new 2,000-step pilot using `move_fit.py --warm v2m1s2r4/u002000.pt --name v2ns2 --until 1000` then `readiness.py train --warm v2ns2/u001000.pt --arm rectified --name v2bws2` and `aperture.py calibrate --checkpoint v2bws2/u001000.pt --name v2bks2`, with equivalent seed 3 paths. Recheck long streams, direct language, adversarial blank/foreign/texture and held full gestures before calling anything ready. Never activate a real desktop.
 
 ## Where the work lives
 
@@ -27,7 +35,8 @@ $env:MKL_NUM_THREADS = '1'
 $env:CUBLAS_WORKSPACE_CONFIG = ':4096:8'
 $h = $env:CIRCUIT_V2_HOME
 Get-Content LEDGER.md -TotalCount 36
-Get-CimInstance Win32_Process | Where-Object { $_.Name -match '^python' -and $_.CommandLine -match 'v2.py|advance.py|joint.py|presence.py|rehearse.py|absence.py|proximity.py|timing.py|readiness.py' } | Select-Object -Property CommandLine
+& $py -I -B -u status.py --latest 20 --verify
+Get-CimInstance Win32_Process | Where-Object { $_.Name -match '^python' -and $_.CommandLine -match 'v2.py|advance.py|joint.py|presence.py|rehearse.py|absence.py|proximity.py|timing.py|aperture.py|texture_fit.py|sense_case.py|move_fit.py|streams.py|readiness.py|readiness.py' } | Select-Object -Property CommandLine
 Get-ChildItem -LiteralPath $h -Directory | Sort-Object -Property LastWriteTime -Descending | Select-Object -First 18 -Property Name,LastWriteTime
 & $py -I -B -u release.py
 & $py -I -B -u test_v2.py -v
@@ -45,7 +54,7 @@ Get-ChildItem -LiteralPath $h -Directory | Sort-Object -Property LastWriteTime -
 5. First learnable contact placement `v2b1c` disrupted steering. `v2br1b` restored the approach but pressed early. `rehearse.py` samples live fourth-layer voltages with training-only labels. `rate.py` raises Adam LR to .003. `readiness.py` weights approach, waiting, hold and edges separately. **Strongest gesture-only checkpoint so far** is `v2bw1/u001000.pt`, rectified patch, 384/384 twice then `v2jbw1/panel.json` 3,000/3,000. Still unsafe. It pressed without requests on 198/1,000 blank-corner targets and had 10/128 histories with device activity in the correction test. `v2bw0/u001000.pt`, signed, 2,997/3,000, three stuck drags. Exact GPU replay `v2evfullg/events.json` shows these are release failures despite correct optical center and ≤.737 px residual. CPU and GPU timing can differ. `v2bw2/u002000.pt`, signed continuation, passed both short panels at 1,750/2,000 then made 18 forbidden attempts and one stuck on the fresh full panel. Preserve all of these negatives. Gesture-only success does not qualify for deployment.
 6. The electrode rehearsal first used an inaccurate generic simulated-time header, corrected in schema 2. Each 250 updates is 8 × 128 simulated ticks per lane, not 250 × 128. No problem in the original motor pilot. Always check the state and optimizer, not just step names. The legacy and pressure fixtures do not imply general intelligence.
 
-## Resume priorities at this snapshot
+## Earlier resume notes at 06:29 UTC, superseded by current priority
 
 - ChatGPT is running the seed 2 pilot through `v2m1s2r4` then seed 3 in `v2m1s3r1` through `r4`. At this check seed 2 passed 1,500 with 128 hits and 96 quiet and was in the last 500. See the four commands per seed in [COMMANDS.md](COMMANDS.md). For example if the last complete step is 1,500 and no live process remains, use `& $py -I -B -u v2.py resume --checkpoint v2m1s2r3/u001500.pt --until 2000 --name claude_s2_finish`. Retain all seeds. Do not repeat completed runs.
 - Priority is pressure in the absence of permission. `presence.py` changes two of three point-only practice glyphs to the underlying window. Same loss and exposure, signed `v2ba0` then rectified `v2ba1`. Check actual completion. `absence.py` compares 1,000 blank and off-pane glyph layouts. `proximity.py` changes a distance current on the frozen BW0. A useful optical fix must not be confused with a learned policy. Check latest gates and the live log before deciding where to resume.

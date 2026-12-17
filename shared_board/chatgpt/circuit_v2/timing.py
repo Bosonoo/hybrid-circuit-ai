@@ -22,20 +22,8 @@ import world
 
 
 def load(item,device):
-    from buttons import load_weights
-    from actuator import ToolVision
-    import surface as s
-    with torch.serialization.safe_globals([s.Task,s.Stage,ToolVision]):
-        d=ck.read(item)
-    stage=d["config"]["stage"]
-    if stage=="buttons":
-        return load_weights(item,device)[0].eval()
-    seed=d["config"]["seed"]
-    ck.initialise(seed)
-    net=(Grounded if stage=="move" else Circuit)(seed)
-    net.load_state_dict(d["model"])
-    net.core.refresh()
-    return net.eval().to(device)
+    import assembly
+    return assembly.load(item,device)[0]
 
 
 class Single:

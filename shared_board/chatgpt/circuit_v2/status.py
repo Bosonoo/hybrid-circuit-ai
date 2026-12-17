@@ -1,0 +1,119 @@
+"""Read-only handoff. Inspect local results without unpickling a checkpoint."""
+import argparse
+from datetime import datetime,timezone
+from pathlib import Path
+import json
+import os
+import hashlib
+import re
+
+ROOT=Path(os.environ.get("CIRCUIT_V2_HOME",Path.home()/"Documents/data/hybrid-circuit-v2")).resolve()
+
+
+def load(path):
+    if not path.is_file() or path.is_symlink():
+        return {}
+    try:
+        return json.loads(path.read_bytes())
+    except (OSError,ValueError):
+        return {}
+
+
+def newest(root):
+    times=[root.stat().st_mtime]
+    times.extend(f.stat().st_mtime for f in root.glob("*") if f.is_file())
+    return max(times)
+
+
+def tail(path):
+    if not path.exists():
+        return {}
+    with path.open("rb") as f:
+        f.seek(max(0,path.stat().st_size-32768))
+        for line in reversed(f.read().splitlines()):
+            try:
+                return json.loads(line)
+            except ValueError:
+                continue
+    return {}
+
+
+def stamp(t):
+    return datetime.fromtimestamp(t,timezone.utc).strftime("%d %b %H:%M:%S")
+
+
+def transitions(base,verify):
+    markers=sorted(base.glob("u*.sha256"))
+    for f in reversed(markers):
+        item=f.with_suffix(".pt")
+        if not item.is_file() or item.is_symlink() or not re.fullmatch("u[0-9]{6}",item.stem):
+            continue
+        key=f.read_text().strip()
+        if not re.fullmatch("[0-9a-f]{64}",key):
+            continue
+        if verify:
+            with item.open("rb") as stream:
+                if key!=hashlib.file_digest(stream,"sha256").hexdigest():
+                    print("  INVALID",item.name)
+                    continue
+        return base.name+"/"+item.name
+    return None
+
+
+def one(base,verify):
+    current=tail(base/"steps.jsonl")
+    info=load(base/"settings.json") or load(base/"setup.json")
+    cfg=info.get("config",{})
+    finished=load(base/"summary.json")
+    latest=transitions(base,verify)
+    final=info.get("last",info.get("end",cfg.get("horizon","?")))
+    seed=info.get("seed",cfg.get("seed","?"))
+    tag="finished" if finished else ("check process" if current else "evaluation or setup")
+    print(stamp(newest(base)),base.name,"seed",seed,tag,
+          str(current.get("step","-"))+"/"+str(final) if current else "",
+          latest or info.get("parent",info.get("checkpoint","")))
+    dev=sorted(base.glob("dev_*.json"))
+    for f in list(dev[-1:])+[base/"panel.json",base/"motion.json",base/"panel_extra.json"]+sorted(
+                (p for p in base.glob("panel_*.json") if p.stem!="panel_extra"),key=lambda x:x.stat().st_mtime)[-1:]:
+        item=load(f)
+        if not item:
+            continue
+        z=item.get("summary",{})
+        if "learned" in z:
+            m=z["learned"]
+            print("  ",f.name,"hit",m["hits"]["ok"],"quiet",m["quiet"]["ok"],"hold",round(m["median_hold"],3),
+                  "bell",round(m["bell"] or 0,3),"devices",m["raw_device"])
+        if "single" in z:
+            print("  ",f.name,"single double drag abort negative",
+                *[str(z[k]["ok"])+"/"+str(z[k]["n"]) for k in ("single","double","drag","interrupted","negative")],
+                "wrong early stuck",z["wrong"],z["early"],z["stuck"])
+    v=load(base/"visits.json").get("summary",{})
+    if "pairs" in v:
+        print("   paired histories",v["pairs"]["ok"],"of",v["pairs"]["n"],"complete",v["complete"]["ok"])
+    for r in load(base/"absence.json").get("summary",[]):
+        print("  ",r["condition"],"wrong",r["wrong"],"of",r["n"])
+    for r in load(base/"textures.json").get("tables",[]):
+        print("  ",r["name"],"wrong",r["raw"],"of",r["n"])
+    t=tail(base/"progress.jsonl")
+    if t and "i" in t:
+        print("   simulated",t["i"]+1,"intervals of 125 ticks")
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--latest",type=int,default=14)
+    p.add_argument("--verify",action="store_true",help="Verify latest weight hash per listed run")
+    p.add_argument("runs",nargs="*")
+    a=p.parse_args()
+    if not ROOT.exists():
+        raise SystemExit("Private results root unavailable")
+    dirs=[b for b in ROOT.glob("*") if b.is_dir() and not b.is_symlink() and b.resolve().parent==ROOT
+          and re.fullmatch("[a-zA-Z0-9_-]+",b.name)]
+    dirs=[b for b in dirs if b.name in a.runs] if a.runs else sorted(dirs,key=newest,reverse=True)[:a.latest]
+    print("UTC. A missing summary can also mean a stopped process. Check the live command line before resuming.")
+    for d in dirs:
+        one(d,a.verify)
+
+
+if __name__=="__main__":
+    main()

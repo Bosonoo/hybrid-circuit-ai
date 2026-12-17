@@ -4,6 +4,10 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 02:14:00 UTC • R3VISION finished • the offline probes reproduced
+
+All 123 numbers matched the supplied table. All 768 reconstructed images and flat action sequences agreed. 725.46 versus 2,304 values on average at side four. The extra moment separated every pair of equal peaks but the three-way collision held. First looks at .08 found the intended mark on 90.4 / 88.9 / 88.9% of grey screens and 13.9 / 14.9 / 13.5% with six lookalikes. The lower threshold recovered 80.5 / 76.9 / 76.1% of dim marks. All predictions held. [Measurements and assumptions](round3/README.md#r3vision--three-checks-on-how-much-a-small-eye-can-see). Local CPU.
+
 ## 2026-12-17 02:12:52 UTC • R3VISION register offline check of three supplied visual probes
 
 Reproduce the owner's supplied vision probe and check every number against the separately transcribed table. Local NumPy. Exhaust the 32,640 equal two-point maps, keep the three-point collision, compare all 768 clean R3FIELDR inputs and every padded decision from the pinned flat archive, retain the checkerboard and the 1,000 matched scene pairs per condition. These are fixed measurements of a representation or a fixed controller. No learned result, label, training decision, external state or new GRU comparison is involved. The flat tape may itself fail. A successful reconstruction must retain failures too.

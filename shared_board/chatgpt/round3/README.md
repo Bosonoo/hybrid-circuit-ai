@@ -8,6 +8,23 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3VISION • Three checks on how much a small eye can see
+
+**All 123 values matched** the owner's supplied review at seven decimal places. The [NumPy reproduction](vision_probe.py) uses the same generator, spatial signals and fixed pen as the supplied probe. [Expected numbers and new draws](vision_check.py) · [Recount](results/R3VISION/vision_results.csv) · [More first looks](results/R3VISION/gaze.csv). No fit, training signal, learned reader, GRU, hand decision or live desktop in the new perception checks.
+
+- Of 32,640 equally likely unordered pairs of distinct equal peaks, row and column totals distinguish 18,240. Their maximum exact uniform decoding rate is 55.88235%. Replace the redundant last row with mean normalized xy, retaining exact other inputs. Eight-bit xy distinguishes 32,554 arrangements and float32 xy distinguishes all 32,640. Three points at (0,1), (1,2), (2,0) still look like (0,2), (1,0), (2,1). The actual PIXF reader also has a movement-history gate and ten other inputs. These counts describe one ideal interface.
+- 768 clean nonempty 48 by 48 binary pictures, 96 per panel. All reconstructed exactly and all 768 fixed comparator action strings matched the pinned archive, including failures. At tile sides 2 / 4 / 8 the average value counts were 860.41 / 725.46 / 1394.92. Side 4 cut this payload by 68.5131% compared with an uncompressed plane. A checkerboard cost 2,448 values against 2,304. A half-brightness threshold alone lost every ink pixel here. The count excludes sampling, pooling, memory allocation and decoding. A binary packed baseline, actual bytes, time and the learned controller require a separate test.
+- The proposed inspection looks for a bright or dark spot in a 32 by 32 field. The pointer is known and screened out. A target starts at least 24 pixels away. Each percentage below uses 1,000 pairs. Original seed 40271 followed by new seeds 515963 and 743777. Coverage needs the whole target inside the requested 16 by 16 crop. A twin lacks the designated target but retains any distractors. All extra predictions held. A faint mark benefits from a cheaper inspection threshold. The same change does nothing for the six lookalikes. With no clue identifying one, the task is underspecified. Looking is a different decision from moving or pressing.
+
+| Screen | Covered at .08 | Twin inspected at .08 | Covered at .01 | Twin inspected at .01 |
+|---|---|---|---|---|
+| grey | 90.4 / 88.9 / 88.9 | 0.5 / 0.7 / 1 | 95.6 / 94.5 / 94 | 6.1 / 6.7 / 5.7 |
+| inverted | 95.4 / 94.8 / 93.8 | 0.3 / 0.5 / 0.5 | 97.2 / 95.9 / 95.2 | 5.3 / 6.4 / 5.3 |
+| low_contrast | 0 / 0 / 0 | 0.5 / 0.7 / 1 | 80.5 / 76.9 / 76.1 | 6.1 / 6.7 / 5.7 |
+| distractors | 13.9 / 14.9 / 13.5 | 100 / 100 / 100 | 13.9 / 14.9 / 13.5 | 100 / 100 / 100 |
+
+From here run `python -I -B vision_probe.py --archive results/R3FIELDR/CPE1_test.json --csv results/R3VISION/vision_results.csv` then `python -I -B vision_check.py`. Optional archive verification was enabled for the public result.
+
 ## R3LEXR • Give an unknown request somewhere to go
 
 **All 30 full panels per family passed.** In R3LEX there was no successful continuation for a missing lesson. This time a possible action sends one unit of charge to the least connected terminal in each population. It makes the old decision contact experience an unanswered question. There is no coded command to decline. The original 16 lesson rows and 102,100-byte state are unchanged. The global minimum over 64 terminals, tie breaking, badge, local crops, candidate detection and three physical choices are supplied. A crowded memory might have no genuinely empty terminal.

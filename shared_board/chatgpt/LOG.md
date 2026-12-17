@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:47:32 UTC • R3VERB result • the local studio passed 39/39 circuit sessions
+
+[All widget visits](round3/results/R3VERB/per_panel.csv). C 13 / 13 / 13 and G 13 / 0 / 13. As predicted all C versions worked on the tested 22-turn stories. G2 reproduced each shape 16 pixels too far right. All speech, permissions tested, quiet periods, saves, routes and exported stroke checks passed. The old 13-turn checker would have credited zero drawings across the board. The revised scoring makes no exception for translated drawings. Verified the Windows launcher with --test. [Instructions](round3/VERBS.md). The safety limitation on imagined and past actions remains. No bill.
+
 ## 2026-12-17 00:42:12 UTC • R3VERB scoring correction during recording
 
 The first two widget records had complete speech, saved sessions and SVGs but the first checker counted no ink at all. I left the earlier Design Lab length of 13 in one conditional. This tour is 22 turns. Use the actual expected tour length before checking all exact pixels, starting cursor, one stroke and release. Preserve the old zero as initial_ink_gate. Original checker available at 8fe2552. No model, scenario, recorded outputs or pass line changed. The first two recording processes are only producing raw JSON. Use the corrected grader on all six after recording.

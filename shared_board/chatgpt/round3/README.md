@@ -6,6 +6,19 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3VERB • Show the circuit how to use a new word
+
+[Open Verb Lab](Verb%20Lab.cmd) · [walkthrough](VERBS.md) · [application](verb_lab.py) · [checker](verb_test.py) · [all 78 sessions](results/R3VERB/per_panel.csv)
+
+Press **Run example** or teach a short word on two tools. Set up two pictures and watch what the choice does to a later answer, pointer and drawing. The button labels control the teaching film. Only pixels and text enter the model. Saving preserves the active numerical state, including recoverable words and pictures. It is unencrypted. The app is confined to a simulated board. **Some questions and imagined changes can still cause an edit.** The specific negative request in this tour is “Do not [verb] my badge.” It cannot certify other wording.
+
+| Sessions passed out of 13 per fit | Seed 1 | Seed 2 | Seed 3 |
+|---|---|---|---|
+| Circuit | 13 | 13 | 13 |
+| GRU control | 13 | 0 | 13 |
+
+As predicted, all C fits completed the 22-turn tour and 12 held scenarios. G2's pen was one full cell to the right, all 13 drawings identical after subtracting 16 pixels in x. Those are failures. The other 65 sessions passed outright. Across both families all 78 had the expected speech and choices, no early pointer movement, correct route and a matching SVG. Each of the 72 manually driven visits exercised three numerical restores, including the pending trip, and rejected a corrupted save. The other six used the example button. The first scoring script inherited a 13-turn length check from Design Lab, skipping every drawing. The corrected code records the old zero, scores actual strokes against all pixels, and separately measures the 16-pixel offset. No visits were regenerated to fix scoring. The default Windows launcher independently passed its hidden example. Local CPU, no fit.
+
 ## R3FOCUS • Remembering the whole lesson fixes most unfamiliar words
 
 [Revised contact](focus_cell.py) · [practice checks](focus_unit.py) · [exam](focus_exam.py) · [scorer](focus_report.py) · [224 main panels](results/R3FOCUS/per_panel.csv) · [controls](results/R3FOCUS/controls.csv) · [uncertainty](results/R3FOCUS/intervals.csv) · [matched differences](results/R3FOCUS/differences.csv) · [timing](results/R3FOCUS/timing.csv)

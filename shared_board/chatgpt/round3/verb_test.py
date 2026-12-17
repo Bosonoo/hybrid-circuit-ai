@@ -124,12 +124,13 @@ def grade(rec):
     decisions={9:drills[5][1],13:drills[11][1],15:drills[5][1]}
     applied=len(active)==22 and all(active[i]["event"]==(COMMIT if keep else PREVIEW) and
                         active[i]["changed"]==keep for i,keep in decisions.items())
-    ink=False
+    ink=right_of_goal=False
     if len(active)==len(expected) and rec["positions"]:
         trip=active[-1]["trace"]
         shown={48*y+x for x,y,j in trip if j is not None}
         p=np.flatnonzero(w.bits[first])
         goal=set(48*(16+p//16)+16+p%16)
+        right_of_goal=shown=={v+16 for v in goal}
         ink=(active[-1]["drawing"] and shown==goal and len(strokes(trip))==1 and
              not active[-1]["active"] and tuple(trip[0][:2])==tuple(rec["positions"][-1]))
     fields=[]
@@ -157,6 +158,7 @@ def grade(rec):
     result=dict(speech=voice,still=still,route=route,drawing=ink,hidden=rec["hidden"],
                 svg=rec["svg"],saved=save_ok,watched=admitted,held=held,edits=applied)
     result["passed"]=all(result.values())
+    result["right_by_16"]=bool(right_of_goal)
     # The first checker used the 13-turn Design Lab length for a 22-turn tour.
     result["initial_ink_gate"]=len(active)==13 and len(active)==len(expected) and ink
     return {k:int(v) for k,v in result.items()}

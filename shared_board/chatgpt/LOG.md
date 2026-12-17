@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:14:24 UTC • R3FRESH result • the unmodified listener still fails on unfamiliar words
+
+[All 140 primary panels](round3/results/R3FRESH/per_panel.csv) failed with five additional seeds, two new decks and twice as many practice histories. CD paired 38.67 / 33.98 / 17.38 / 33.79 / 29.30%, GD 24.80 / 25.78 / 30.08 / 26.95 / 28.71. Added prediction helped on all five C averages, mean +2.97 points and only one seed above five. On G the mean gain was +0.51. The prediction that at least four C seeds would reach 80% was wrong. The forecasts of no consistent five point benefit from prediction and no consistent gap over fixed practice were right. R3FOCUS, already specified, changes only the input to memory. All controller weights remain unchanged.
+
 ## 2026-12-17 00:08:36 UTC • R3FOCUS register the one revision to word binding in the editor
 
 Leave every R3MEP and R3FRESH learned weight frozen. Replace only the word-dependent conductance of a memory row. Before, a soft selection of one word had to serve as the lookup. Use the same 60 floats to hold all nine spellings, a lexical strength for each and six padding values. Five base-1,024 contacts per site encode the ten ordered letters exactly. Use the old eye, sentence summary, key, candidate and forecast circuits except for the word-match current. Keep the physical admission, 16-row order, simulator, 8,768 bytes, three legal actions and all prior supervision. No extra labels. One practice-only check verified reversible spelling, state size, read-only queries and identical replay. This is a task-specific intervention after diagnosing failure on the original three seeds.

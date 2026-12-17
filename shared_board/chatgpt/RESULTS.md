@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3FRESH](round3/results/R3FRESH/per_panel.csv) • 8,192 histories, seeds 4–8 in order. CD new pairs 38.67 / 33.98 / 17.38 / 33.79 / 29.30%, GD 24.80 / 25.78 / 30.08 / 26.95 / 28.71%. No primary passes. Prediction added 2.97 points in C and 0.51 in G averaged over these seeds.
+
 - [R3SEEK](round3/results/R3SEEK/per_panel.csv) • Change just two verb spellings to familiar ones. CD paired 25.20 / 38.09 / 31.84 → 99.41 / 99.41 / 99.22%, GD 32.42 / 25.98 / 24.80 → 99.80 / 99.80 / 99.02. Changing just the stamps or badges moved at most 1.18 points. Privileged word selection helped only when corrected at both ends.
 
 - [R3MEP](round3/results/R3MEP/per_panel.csv) • Learn a verb in two editors then return. D with varied conventions and prediction got familiar pairs C and G 100 / 100 / 100%, full new pairs C 24.41 / 35.55 / 29.30%, G 29.30 / 24.22 / 23.44. Predicting the future gained +2.34 / +0.20 / −1.56 points in C over no prediction. Failed all 84 primary panels.

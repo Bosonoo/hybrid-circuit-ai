@@ -119,7 +119,7 @@ def exam(tag):
             panels.append(dict(salt=salt,style=style,inputs=w.proof(),outputs=data))
             print(tag,salt,style,int(time.time())-started,flush=True)
     assert signature()==before
-    state=sum(z.numel()*z.element_size() for z in numeric(models["joint"].initial(1)))
+    state=sum(z.numel()*z.element_size() for z in numeric(models["future"].initial(1)))
     counts={a:dict(parameters=sum(t.numel() for t in m.parameters()),
                   buffers=sum(t.numel() for t in m.buffers())) for a,m in models.items()}
     store(OUT/CODE/(tag+"_test.json"),dict(tag=tag,started=started,ended=int(time.time()),

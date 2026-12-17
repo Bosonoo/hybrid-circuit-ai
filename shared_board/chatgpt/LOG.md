@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 01:25:58 UTC • R3TURNR recording failure, same examination rerun
+
+Both families fitted all three times. The first examination in each finished eight panels, then the size recorder looked for the obsolete model key joint instead of future. It raised KeyError before saving a single test result. There are no scores for those attempts. Change that recorder key only. Checked state size and frozen identities for all six on empty state. Repeat the registered examination and scorer on the same fits, no change to model, targets, design, predictions or thresholds. No cost.
+
 ## 2026-12-17 01:22:16 UTC • R3TURNR register one responsive-teacher revision
 
 The first responsive test exposed a loophole. Asking at tick zero earned full credit if the reply waited until tick eight. Test a contact that can inhibit any outgoing choice while the visual evidence is expected to change. The final model keeps one Pulse and the frozen R3TURN joint wiring, output, and forecasts. No new clock, conversation history, teacher schedule or task ID enters it. No other component selects an action. The extra hand-built inhibition asks for one more tick when a scalar exceeds .04, the earlier price of time. This threshold is a design decision. This is the sole revision of R3TURN. Leave the completed fixed-schedule R3PONDER comparison and word fits untouched.

@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 03:22:58 UTC • R3DRIFTR finished • The forecast of some visible misses was wrong. Removing the near exclusion recovered all 384/384 visible scroll triplets per fit. A hidden twin defeated every method receiving composed pixels. Permissive partial comparison caused 384/384 false starts. Separate layer 384/384 correct pairs, a different sensor. Hidden changes now took up to four ticks at p95. [Panels](round3/results/R3DRIFTR/per_panel.csv).
+
 ## 2026-12-17 03:16:53 UTC • R3DRIFTR register the sole revision for scrolling at the hand
 
 The original mixed review passed its triplets but lost the marker every time a scroll happened at rest. Unchanged R3LOOK coefficients in each C and GRU fit, same 16,497-byte state and inherited manual assumptions. Allow search inside the formerly excluded 12-pixel radius. Keep the marker pointer mask, coarse review mask, badge check and all other rules. A second problem is seeing through an opaque cursor. When scrolling left places the requested badge directly under the cursor, construct a matched foil by swapping two different pixels hidden beneath the cursor. The rendered frames agree until the first move. An honest observer cannot both move on cover and stay still on foil with those pixels alone.

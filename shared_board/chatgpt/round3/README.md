@@ -8,6 +8,25 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3DRIFTR • Searching near the cursor works. Guessing the hidden pixels does not.
+
+[All 144 panels](results/R3DRIFTR/per_panel.csv) · [Identical observations](near_world.py) · [Search change](near_cell.py) · [Scoring](near_report.py)
+
+Remove only the exclusion of the area within twelve pixels of the pointer. **Every C and G went from 0/384 to 384/384** on landing correctly after all three visible scrolls from the very same state. My forecast of some visible misses was wrong. The old keep, exchange and withdraw triplets stayed at 384/384 in all four conditions. This time review ran before the change and arrival was spread over four clock phases. Hidden switches took up to four ticks to notice at p95 in every panel. The earlier immediate cancellations reflected the choice of bookmark.
+
+When the movement puts a badge beneath the pointer, a second badge can differ in just two hidden pixels. The examiner proved that the two rendered images agree before a movement. The goals require moving in one and remaining still in the other. The same initial state and the same incoming pixels cannot determine those opposite actions.
+
+| Per fit, both families, out of 384 | All three visible scrolls | Arrived on covered target | Moved on its absent twin | Both twins correct |
+|---|---|---|---|---|
+| Original exclusion | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Allow near, verify all | 384 / 384 / 384 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Accept a visible fragment | 384 / 384 / 384 | 382 / 382 / 382 | 384 / 384 / 384 | 0 / 0 / 0 |
+| Separate pointer layer | 384 / 384 / 384 | 384 / 384 / 384 | 0 / 0 / 0 | 384 / 384 / 384 |
+
+The last line gives the simulated sensor access to the picture **before** adding the cursor. It has more evidence than the other three. No software has been shown to recover those concealed pixels from a composed image. This makes it important to state which layer the companion will actually see. A missing sample should not count as approval.
+
+R3DRIFT's one numerical state, fixed review and motion laws, supplied badge comparison and two frozen contacts. No additional labels or practice. Four-pixel translations only. The sensor change affects the continuation following the common bookmark. No clicks or live display access.
+
 ## R3STILL • Give the hand another chance to see a stationary target
 
 [Use Sight Lab](SIGHT.md) · [Results and denominators](results/R3STILL/per_panel.csv) · [CPU timings](results/R3STILL/latency.csv) · [Eye](still_cell.py) · [Practice](still_fit.py) · [Exam](still_exam.py)

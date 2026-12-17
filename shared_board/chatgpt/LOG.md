@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 01:35:02 UTC • R3REASONR finished, 48 complete viewer checks
+
+[Results](round3/results/R3REASONR/per_panel.csv) and [local guide](round3/REPLY.md). New rooms 581742–581749. C and G 8/8 in each seed and exact state recovery. Both questions include the correct names, positions and sketches. Both continuations, declining and replacing all correct. UI ran the hidden tests on the Windows launcher and rejected damaged states and long input. Predictions met. No cost. This is a fixed phrase around a choice of two model outputs.
+
 ## 2026-12-17 01:33:34 UTC • R3ASK finished, a question with two correct names and sketches
 
 [Outcomes](round3/results/R3ASK/per_panel.csv). Original 0/0/0% complete for both families. Motion and future each 100/100/100% proposals and both alternatives, even after rotating the pictures. Complete C 100/100/100, G 99.22/100/100. G1 missed two changes per wording. 256 worlds measured under three grammars, three seeds. No credit for sentence composition. A fixed phrase surrounds the model outputs, the conditional read and order are supplied. Eliminating the visual conditioning or current, or using rank three, gave zero proposals. Timing and controls as expected. Wrong prediction about a wording miss. No gains warranting more prediction machinery. No rental.

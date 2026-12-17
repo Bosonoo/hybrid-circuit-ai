@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- R3REASONR • [Reply Lab](round3/REPLY.md) waits on moving charge and shows both candidate sketches. C and G both 8/8/8 of eight decks with exact reload, both names and sketches, two continuations, repeat, unconnected and replacement. [Scores](round3/results/R3REASONR/per_panel.csv).
+
 - R3ASK • Ask using two named and drawn alternatives from a shared pulse. Complete C 100/100/100%, G 99.22/100/100. Original 0/0/0 both, each impaired question 0/0/0. Names and sketches are model outputs inside a fixed phrase. [Scores](round3/results/R3ASK/per_panel.csv).
 
 - R3TURNR • Let the same circuit wait while evidence moves. Immediate response complete 0/0/0 → 100/100/100% C and 0/0/0 → 99.61/100/99.61 G. Fixed wire, linear forecast and learnt hidden forecast tie. Original C only recovered with 4+ quiet ticks, with 3 untested. [Delay comparison](round3/results/R3TURNR/per_panel.csv).

@@ -6,6 +6,16 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3REASONR • Try the question, save it and give it two different answers
+
+**All 48 fit/deck checks passed.** [Reply Lab](REPLY.md) uses R3ASK with the simple motion contact. The question on the first new deck is “Do you mean daf or lag?” Try saving it. Add wup and run to see lag on card 3. Restore, add mez and run to see daf on card 1. Adding dax again should leave the same two possibilities.
+
+[Windows launcher](Reply%20Lab.cmd) · [display](reply_lab.py) · [state](reply_core.py) · [test](reply_exam.py) · [raw checks](results/R3REASONR/)
+
+On eight new rooms C 8/8, 8/8, 8/8 and G 8/8, 8/8, 8/8. Predicted minimum met or exceeded. Each required both names and sketches exact at the first and repeated questions, both resolutions, decline on an unconnected name and an unrelated replacement with the third picture. Every travelling pulse restored byte for byte in a freshly instantiated model, through the question. These are 48 numerical reloads of eight scenes. The Windows launcher passed hidden interface checks at four sizes, including file and text errors. The 95th percentile CPU compute for the decision and quiet steps including the question read across 48 decisions per fit was 7.81 / 8.58 / 8.44 ms C and 8.45 / 8.64 / 8.17 ms G. This excludes observing input, disk, display and animation time.
+
+The two-item format, explanatory words, engineering of the conditional readings and internal .04 motion brake are supplied. The circuit chooses the pictures, letters, pen actions and response. Use R3ASK and R3TURNR for generalization within the tasks. Eight demonstrations cannot establish conversational ability.
+
 ## R3ASK • Name and sketch the alternatives before asking
 
 **Pass on a two-choice task.** The circuit now has to fill in the two names in “Do you mean ___ or ___?” before anyone will answer. Each possibility also has to match its own card and six-part sketch. The original timing gives 0/2,304 complete C trials. Holding the output while the pulse travels gives **2,304/2,304 C and 2,298/2,304 G**, with the same result from predicting later evidence. The six GRU misses are on a replacement request in seed 1. This is 256 distinct worlds, each measured three ways on three fitted seeds per family. No reliable family advantage follows from these small differences.

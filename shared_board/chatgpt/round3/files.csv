@@ -170,6 +170,12 @@ R3S,local_chat.py,12130,ee0f870316d11ccde9533d390ae1a4db
 R3S,local_cooling.py,614,d794da38ab16ff692d81a9db36246795
 R3S,local_session.py,6862,e512aaad0ae71cc62c24845f9fed41a8
 R3D,long_visit.py,9822,453e3fce60ce4be6b2cd225fca98ffb7
+R3LOOK,look_cell.py,6468,f4d21f348cd898b2a3157df1cdb9824d
+R3LOOK,look_exam.py,4693,f9b767eb2c7d60e0836c5ffed1d27155
+R3LOOK,look_fit.py,4272,7f53729180d89b81f196a2b03e924844
+R3LOOK,look_report.py,3649,0b39e1d1bf678216f66ec066e1e7fc26
+R3LOOK,look_unit.py,1732,f72e0bcff10e6b5673fde85788c9d95b
+R3LOOK,look_world.py,3456,92e12444ec89d82bd5abcf60f9acf6b8
 R3LEXR,lrv_cell.py,1952,dfb48d21ee590bc785b4c58968cfb0a4
 R3LEXR,lrv_exam.py,2803,83a5d775febe6c6c160d67d88be7c9fd
 R3LEXR,lrv_fit.py,3127,837446aa14ff91e1be8dc0a8b42fb7ae
@@ -185,7 +191,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,10139,699d1f89412defe56a33ecb7643a2ac2
+index,methods.csv,10264,ccb7288e685d9ed59c9ef39754a1179b
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3X,overlap.py,6694,3177271b84e1ef49aa0dc2c898295817
 R3XR,overlap_challenge.py,5365,4fc1a029b84c906f832e127af7ae4a61
@@ -1679,8 +1685,12 @@ R3STILL,results/R3STILL/CPE1_shutter_blink.json,29633,7a32007153f635745dc59be3a1
 R3STILL,results/R3STILL/CPE1_shutter_both.json,174232,9cd1349188d776acff4ff78490e730e6
 R3STILL,results/R3STILL/CPE1_test.json,7319,dbfc94f9bd6ea53885c1613919b8ec4f
 R3STILL,results/R3STILL/CPE2_fit.json,565,ac74039c692f8658bd55c3c7164ebca8
+R3STILL,results/R3STILL/CPE2_grey_blink.json,902364,bfda8e25faa0cda081029d82f5d9e82d
 R3STILL,results/R3STILL/CPE2_grey_event.json,848416,bc151f6b89941bc6064486d5506fe8d0
+R3STILL,results/R3STILL/CPE2_grey_level.json,846044,f2003cb469ef6f75874c76327db8266e
+R3STILL,results/R3STILL/CPE2_night_blink.json,903452,4af6442373906726dbe3de3b0a845d1d
 R3STILL,results/R3STILL/CPE2_night_event.json,850434,f99a4a51a0269afbacb367b6b32d91b3
+R3STILL,results/R3STILL/CPE2_night_level.json,851890,12ae4bbea34ad9b4a0a171ee740caf4c
 R3STILL,results/R3STILL/CPE3_fit.json,565,1f16972ddf1b01cd3b6b3e6bf428b03a
 R3STILL,results/R3STILL/GPE1_faint_blink.json,11527,954f70401aa745dc1e8b71b4f5a8ff1a
 R3STILL,results/R3STILL/GPE1_faint_both.json,11526,0a5c3d1033477d4b74b4ab19d7284b97
@@ -1697,8 +1707,12 @@ R3STILL,results/R3STILL/GPE1_shutter_blink.json,29633,01913a4c41ec00c5ec2d86a30d
 R3STILL,results/R3STILL/GPE1_shutter_both.json,174232,9337da37e28e82a1560892965772004a
 R3STILL,results/R3STILL/GPE1_test.json,7319,304f9b2d50be676573afab0d5532dd83
 R3STILL,results/R3STILL/GPE2_fit.json,566,b8e613a7cd1f6a4dbc2c38474de5b427
+R3STILL,results/R3STILL/GPE2_grey_blink.json,901130,ad89671c759d865e993fa302e1f25fab
 R3STILL,results/R3STILL/GPE2_grey_event.json,846375,012826d5782186a7beb9301be7c73147
+R3STILL,results/R3STILL/GPE2_grey_level.json,845947,a7943dd4d362a68fbfee8bc880a0f151
+R3STILL,results/R3STILL/GPE2_night_blink.json,903695,d7067d3620c264b3ace1a4eeeb8a3cf0
 R3STILL,results/R3STILL/GPE2_night_event.json,850471,4e7c8e1895da1433a74eedb1c8787074
+R3STILL,results/R3STILL/GPE2_night_level.json,851890,9e2f258c61e02f2311288efca2ce0640
 R3STILL,results/R3STILL/GPE3_fit.json,569,7c264d52d15d154aeade174c6ac43aea
 R3STUDIO,results/R3STUDIO/C1_test.json,25266,a78ac449987e3d1157f7a3804742fd4d
 R3STUDIO,results/R3STUDIO/C2_test.json,26763,f9e1d4446cf33e805bd6dcc6271827cc

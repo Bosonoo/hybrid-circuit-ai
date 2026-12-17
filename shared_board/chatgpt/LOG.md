@@ -4,6 +4,14 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 04:19:43 UTC • R3GALLERY register an interactive single-visitor check
+
+Open the same optical and word circuit as R3FINDR. Present only one person's stream to the model at a time. For a fixed question, restore the state immediately before looking and change the arrangement of drawings. For a duplicate request, let a person choose either answer, restore the question and try again. Changing the lesson starts the matched timeline with the two first-tool releases in the opposite order. Visual checks compare the old and relative signals on identical looks. The lesson order changes the answer, while the same gallery is used. This measures the integration and the window's actual stepping code. The nearby-sketch comparison already missed registered absence gates. No retraining or attempt to change those results.
+
+Use Gallery Lab.cmd --test for a hidden-window control and text geometry check. During development controls were also checked outside scored sets. CPU gallery_exam.py then gallery_report.py on all six fits. New sets 1–12, salts 254363 + 37 times the zero-based set number. Use mixed and bicubic, original and nearby comparisons, both lesson orders, all three counts and either answer. Each session has exactly eight reports up to and including the target request and three change decisions. Other assumptions as in R3FINDR, 124,208 live bytes. The session can hold a pre-search and a pre-reply copy for user-controlled rewind. Never mix copies for inference.
+
+Require exact replay of every recorded question and identical looks across comparison rules. Check the locations against regenerated pictures, motion samples, stop, names, pen and edits. Per fit per visual style require nearby ≥21/24 correct all three ways and ≥10/12 whole pairs of lessons, with at most one premature move before a clarification. Predict at least one missing-picture error, a large loss for the old comparison on bicubic and successful restoration. Small check on a frozen model, no revision or replacement of the larger scores.
+
 ## 2026-12-17 04:18:17 UTC • R3FINDR finished • Zero early moves on duplicates. On bicubic C 188/188/190 and G 188/186/190 out of 192. Lost up to 8.33 points on previous screens with new false moves after removal. 35/48 main panels and 2/12 softer panels passed. [All contrasts](round3/results/R3FINDR/differences.csv).
 
 ## 2026-12-17 04:14:06 UTC • R3FINDR register the single revision for doubtful visual matches

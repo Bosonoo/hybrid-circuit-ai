@@ -348,6 +348,27 @@ def live_lessons():
 
 
 def instructions():
+    lines=[]
+    for path in sorted(DATA.glob("v2*/ink_*.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        if "board" not in d or not isinstance(d.get("summary"),dict):
+            continue
+        for key,row in d["summary"].items():
+            aux=dict(run=path.parent.name,kind=key,**subset(d,"origin seed layouts ticks board"))
+            aux.update({k:x for k,x in row.items() if not isinstance(x,dict)})
+            aux.update({"mean_"+k:x for k,x in row["mean"].items()})
+            aux.update({"first_"+k:x for k,x in row["first"].items()})
+            lines.append(aux)
+    if lines:
+        output("ink.csv",lines)
+    poles=[]
+    for path in sorted(DATA.glob("v2turn*/summary.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        if "values" in d and "fitted" in d:
+            poles.append(dict(run=path.parent.name,**subset(d,"seed checkpoint step n initial final distinct fitted verified elapsed reused usd"),
+                         **{"w"+str(i):v for i,v in enumerate(d["values"])}))
+    if poles:
+        output("turn.csv",poles)
     lives=[]
     for path in sorted(DATA.glob("v2*/life_*.json")):
         d=read(path.relative_to(DATA).as_posix())

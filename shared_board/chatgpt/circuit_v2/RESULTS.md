@@ -134,3 +134,9 @@ The three V2POWER printed-visit scores are **327/316/329 of 384**. All restored 
 ## Opposite lessons
 
 [Colour protocol](COLOUR.md). In V2DYE each of the three fits reached and acted correctly in 512/512 cases. Reading the whole lesson and command as well gave 508/512 in each. No press on 512 absent or 512 duplicate trials per seed. Erasing the association, exchanging it, or neutralising the two examples each changed original hits from 256 to zero on the first bank. Exchange caused 128 wrong clicks per seed. 128 distinct layouts repeated across seeds, alternate meanings and actions. Explicit owner strip, greyscale printed spelling, signed red-blue update and two-colour selection circuit are supplied. The hand is the previously trained one. [Per-bank evidence](metrics/colour.csv).
+
+## New hand, permission and memory tests
+
+- V2BALANCE printed visits scored 327/330/343 of 384. The revised reader in V2DETAIL on seed 2 reached 344. V2STILL on seed 2 added the pressure correction and reached 359 with no early press on this panel. See [printed visits and continuing checks](WORD_TESTS.md).
+- On the 1,000 distinct denial messages, V2SPLIT made 18/13/16 forbidden presses and earned 825/782/788 fully matched pairs. V2LOCAL made 1/197/1 with 713/582/791 pairs. The local pattern latch is not reliable across fits.
+- [The colour interference test](COLOUR.md) logged a change from 31/64 to 64/64 on the corrected meaning with V2DELTA in one bank. The protected word stayed at 63/64. The delayed errors remain important. [First ink and opposite-history control](INK.md). The 95-pixel movement succeeded in one direction only, despite a close endpoint in both.

@@ -138,6 +138,12 @@ def one(base,verify):
     m=load(base/"influence.json")
     if m:
         print("   practice replay",m["passed"],"gap",max(m["gap"].values()),"eight largest",m["summary"]["top8"])
+    for f in sorted(base.glob("ink_*.json")):
+        data=load(f)
+        if "board" in data:
+            for tag,z in data["summary"].items():
+                print("  ",f.stem,tag,"physical,whole",z["physical"],z["complete"],"of",z["n"],
+                      "wrong/early/forbidden",z["wrong"],z["early"],z["forbidden"])
     for f in sorted(base.glob("life_*.json")):
         obj=load(f)
         v=obj.get("summary")

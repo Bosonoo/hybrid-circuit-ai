@@ -44,6 +44,12 @@ def architecture(stage):
     if stage in ("rehearse_detail","rehearse_still"):
         from combine import Detail,Still
         return Detail if stage=="rehearse_detail" else Still
+    if stage=="rehearse_turn":
+        from turn import Turn
+        return Turn
+    if stage=="rehearse_weave":
+        from weave import Weave
+        return Weave
     if stage=="rehearse_delta":
         from residual import Residual
         return Residual

@@ -4,6 +4,12 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 02:42:01 UTC • R3SIGHT register the interactive moving-eye sandbox
+
+Use the frozen R3STILL models in one live Y8-like window. An observer sees only pixels, hand position and delayed detail availability. A 128 by 128 synthetic scene and the user's edits are the environment. Overlays, 32 trail points, the clock, signal meter and examiner errors have no route into the model. One user-requested in-memory branch may copy the scene and all visual state. The display can neither see nor click on the desktop. Same hand-coded geometry and trained-contact labels as R3STILL. No new practice.
+
+Local CPU. Run sight_lab.py --test with a hidden window, then sight_exam.py --jobs all six tag names and sight_exam.py to check records. Three C and three G, scene numbers 1–12 with seed prefix 120529, day, night, and faint. Compare event, blink, blink delayed eight frames, level and both delayed eight frames. No controller updates. At tick 11 in both, even during movement, save the original and compare staying with the initial target against moving the target to the other side. Run 40 further ticks in each branch. Restore the first and require identical decisions and voltages on replay. For each of day and night require at least 10/12 pairs per fit within one pixel at the end and no movement in the last five ticks in each continuation. Diagnostic faint. Predict zero event starts, weak delayed blink, good delayed both, and at least one miss on a paired day or night set. No promotion to a desktop agent. Exercised window bounds, state and control mechanics with random untrained coefficients in advance.
+
 ## 2026-12-17 02:38:51 UTC • R3BIND finished • a scaled joint signal separates pairs, carrying positions scales further
 
 On the close maps original joint C 92.79 / 96.52 / 83.10% complete layout pairs, G 97.84 / 98.81 / 93.45%. Axis totals zero. Normalized correlation gave 100% per fit, then zero complete triples. Ten joint locations passed every tested layout through six points, including shared rows. They lost two of twelve on overflow. All directional predictions held except an expected close miss with J was confined to C. Important aids include clean points, a supplied horizontal cue and distances. [Public scores](round3/results/R3BIND/per_panel.csv). Local CPU.

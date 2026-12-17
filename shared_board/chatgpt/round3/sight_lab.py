@@ -1,434 +1,307 @@
-"""R3VIEW. A local experiment with visible pointing, speaking and drawing."""
+"""Sight Lab. Watch a frozen visual circuit in a local pointing sandbox."""
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+import tkinter as tk
 from pathlib import Path
 import sys
-
+import time
+import numpy as np
 import torch
 
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
-from sight import Cards,Board,SIDE,STEPS,STOP,TOUCH,SAMPLES,positions,send,points
-from memory_session import standard,TAGS
+from sight_core import Sight,THEMES,TAGS,ARMS,WORDS
 
-DEEP="#102832"
-BLUE="#526DED"
-INK="#18363B"
-MUTED="#4D686E"
-MINT="#74E3BF"
-SEA="#096961"
-RED="#CD4036"
-SOFT="#ECF1ED"
-WHITE="#FFFFFF"
-RULE="#D0DCD7"
-SUN="#FFC571"
-
-
-def geometry(canvas,pad=8):
-    w=max(canvas.winfo_width(),10)
-    h=max(canvas.winfo_height(),10)
-    k=max(.05,(min(w,h)-pad*2)/SIDE)
-    return k,(w-k*SIDE)*.5,(h-k*SIDE)*.5
+W,H=1032,758
+PAPER="#f4f5f0"
+INK="#142f32"
+AQUA="#08665d"
+MUTE="#496365"
+LINE="#ccd8d2"
+DARK="#0e2429"
+WHITE="#ffffff"
+SKY="#44c9ff"
+LIME="#b7fa56"
+ORANGE="#fd9654"
+FILL="#d7eee0"
+SOFT="#e8ece6"
+SQUARE=512
+LEFT,TOP=36,124
 
 
-def dot(canvas,x,y,k,color,tag=None):
-    canvas.create_oval(x-k,y-k,x+k,y+k,fill=color,width=0,tags=tag or "")
-
-
-def line(canvas,ls,k,u,v,color):
-    if not ls:
-        return
-    if len(ls)==1:
-        x,y=ls[0]
-        dot(canvas,u+(x+.5)*k,v+(y+.5)*k,max(1.5,.45*k),color)
-        return
-    pts=[z for x,y in ls for z in (u+(x+.5)*k,v+(y+.5)*k)]
-    canvas.create_line(*pts,fill=color,width=max(2,k*.82),capstyle="round",joinstyle="round")
-
-
-def card(canvas,img,selected,index):
-    canvas.delete("all")
-    w,h=canvas.winfo_width(),canvas.winfo_height()
-    canvas.configure(bg=WHITE if img is not None else "#DFE7E4",
-                     highlightbackground=RED if selected else RULE,highlightthickness=2)
-    if img is None:
-        canvas.create_text(w*.5,h*.5,text="Blank",fill=MUTED,font=("Segoe UI",9))
-        return
-    k,u,v=geometry(canvas,10)
-    for y,x in img[0].gt(.5).nonzero().tolist():
-        a,b=u+k*x,v+k*y
-        canvas.create_rectangle(a,b,a+k+.55,b+k+.55,fill=INK,width=0)
-    y,x=img[1].argmax().item()//SIDE,img[1].argmax().item()%SIDE
-    dot(canvas,u+(x+.5)*k,v+(y+.5)*k,max(3,k*1.35),BLUE)
-    canvas.create_text(11,9,text=str(index+1),anchor="nw",fill=MUTED,font=("Segoe UI",9,"bold"))
-    if selected:
-        dot(canvas,w*.5,v+(SIDE-2.5)*k,5,RED)
-
-
-class Window:
-    def __init__(self,root,model):
-        import tkinter as tk
+class Desk:
+    def __init__(self,root,tag):
         self.root=root
-        self.model=model
-        self.tk=tk
-        self.thread=ThreadPoolExecutor(max_workers=1)
-        self.cards=Cards()
-        self.pending=None
-        self.timer=None
-        self.actions={}
-        self.photos=[]
-        self.receipt=None
-        self.strokes=[]
-        self.visible=0
-        self.sketch=False
-        self.dots=[]
-        self.pressed=False
-        self.testing=False
-        root.title("Circuit  /  Sight and ink")
-        root.configure(bg=SOFT)
-        w,h=root.winfo_screenwidth(),root.winfo_screenheight()
-        root.geometry(f"{min(1150,int(.95*w))}x{min(796,int(.90*h))}")
-        root.minsize(850,611)
+        self.s=Sight(tag)
+        root.title("Sight Lab   /   Hybrid Circuit AI")
+        sw,sh=root.winfo_screenwidth(),root.winfo_screenheight()
+        scale=min(1.16,.94*sw/W,.86*sh/H)
+        root.geometry(f"{round(W*scale)}x{round(H*scale)}")
+        root.minsize(740,544)
+        self.cv=tk.Canvas(root,width=W,height=H,highlightthickness=0,bg=PAPER)
+        self.cv.pack(fill="both",expand=True)
+        self.cv.bind("<Configure>",self.resize)
+        self.cv.bind("<Button-1>",self.click)
+        self.cv.bind("<Motion>",self.pointer)
+        root.bind("<Key>",self.key)
         root.protocol("WM_DELETE_WINDOW",self.close)
+        self.scale=1.
+        self.dx=self.dy=0.
+        self.job=None
+        self.buttons=[]
+        self.maps=[]
+        self.show=True
+        self.note="Press Run or Space. Click the scene to move its small target."
+        self.refresh()
 
-        def label(parent,text,fg,bg,size=10,bold=False,**kw):
-            face=("Segoe UI",size,"bold") if bold else ("Segoe UI",size)
-            return tk.Label(parent,text=text,fg=fg,bg=bg,font=face,**kw)
+    def resize(self,e):
+        self.scale=min(e.width/W,e.height/H)
+        self.dx=(e.width-W*self.scale)/2
+        self.dy=(e.height-H*self.scale)/2
+        self.refresh()
 
-        def button(dest,title,fn,primary=False):
-            b=tk.Button(dest,text=title,bg=SEA if primary else WHITE,
-                        fg=WHITE if primary else SEA,activebackground="#D9EAE2",activeforeground=DEEP,
-                        font=("Segoe UI",10,"bold"),relief="flat",bd=0,padx=10,pady=5,
-                        highlightthickness=0,cursor="hand2",command=fn)
-            self.actions[title]=b
-            return b
+    def loc(self,x,y):
+        return round(self.dx+x*self.scale),round(self.dy+y*self.scale)
 
-        top=tk.Frame(root,bg=DEEP,padx=18,pady=11)
-        top.pack(fill="x")
-        label(top,"Circuit",MINT,DEEP,17,True).pack(side="left")
-        label(top,"  /   Sight and ink",WHITE,DEEP,13).pack(side="left")
-        label(top,f"LOCAL     •     ONE STATE     /     {model.tag}",MINT,DEEP,9,True).pack(side="right")
-        status=tk.Frame(root,bg=SOFT,padx=17,pady=7)
-        status.pack(side="bottom",fill="x")
-        self.note=tk.StringVar(value="Click a card. The red dot is your pointer. The blue dot marks the start of a stroke.")
-        self.status=label(status,"",MUTED,SOFT,10,textvariable=self.note,justify="left",anchor="w")
-        self.status.pack(fill="x")
-        status.bind("<Configure>",lambda e:self.status.configure(wraplength=max(350,e.width-42)))
-        main=tk.Frame(root,bg=SOFT)
-        main.pack(fill="both",expand=True,padx=16,pady=(14,0))
-        main.grid_columnconfigure(0,weight=9,uniform="side")
-        main.grid_columnconfigure(1,weight=10,uniform="side")
-        main.grid_rowconfigure(0,weight=1)
-        chat=tk.Frame(main,bg=WHITE,highlightbackground=RULE,highlightthickness=1)
-        chat.grid(row=0,column=0,sticky="nsew",padx=(0,12))
-        desk=tk.Frame(main,bg=SOFT)
-        desk.grid(row=0,column=1,sticky="nsew")
-        bar=tk.Frame(chat,bg=WHITE,padx=4,pady=4)
-        bar.pack(fill="x")
-        for title,op in (("New","clear"),("Save","save"),("Resume latest","latest")):
-            button(bar,title,lambda key=op:self.manage(key)).pack(side="left")
-        tk.Frame(chat,bg=RULE,height=1).pack(fill="x")
-        keyline=tk.Frame(chat,bg=WHITE,padx=12,pady=10)
-        keyline.pack(fill="x",side="bottom")
-        self.entry=tk.Entry(keyline,bg=SOFT,fg=DEEP,font=("Segoe UI",12),insertbackground=SEA,
-            highlightthickness=1,highlightbackground=RULE,highlightcolor=SEA,relief="flat")
-        button(keyline,"Send",self.submit,True).pack(side="right",padx=(8,0))
-        self.entry.pack(fill="both",expand=True,ipady=5)
-        self.entry.bind("<Return>",lambda e:self.submit())
-        self.entry.focus_set()
-        samples=tk.Frame(chat,bg=SOFT,padx=6,pady=7)
-        samples.pack(fill="x",side="bottom")
-        for i,(title,phrase) in enumerate(SAMPLES):
-            button(samples,title,lambda s=phrase:self.insert(s)).grid(column=i%3,row=i//3,padx=1,pady=1,sticky="ew")
-        for i in range(3):
-            samples.grid_columnconfigure(i,weight=1,uniform="examples")
-        label(chat,"TRY A MESSAGE    /    EDIT BEFORE SENDING",MUTED,SOFT,9,True,
-              anchor="w",padx=10,pady=3).pack(fill="x",side="bottom")
-        scroll=tk.Scrollbar(chat)
-        scroll.pack(side="right",fill="y")
-        self.log=tk.Text(chat,state="disabled",wrap="word",font=("Segoe UI",11),bg=WHITE,fg=INK,
-                    padx=16,pady=10,height=5,width=18,bd=0,relief="flat",yscrollcommand=scroll.set)
-        scroll.configure(command=self.log.yview)
-        self.log.pack(fill="both",expand=True)
-        for name,c in (("You",MUTED),("Circuit",SEA),("Guide","#88551C")):
-            self.log.tag_configure(name,font=("Segoe UI",9,"bold"),foreground=c,spacing1=7,spacing3=2)
-        self.log.tag_configure("note",font=("Segoe UI",10),foreground=MUTED,spacing3=7)
-        self.log.tag_configure("chat",spacing3=6)
-        self.write("Guide","Teach a name with the red dot on one card. Shuffle, click the same shape and ask who it is. Blank the cards before asking for a drawing.")
-        self.write("Guide","Try one word up to 12 letters. The speaker knows dog, cat, friend, teacher, sister and brother. This lab works best with open strokes.")
-        self.write("Guide","Save keeps the model state, including names and drawings, on this computer. The chat shown here is never replayed.")
-        row=tk.Frame(desk,bg=SOFT)
-        row.pack(fill="x")
-        label(row,"SHOW",MUTED,SOFT,9,True).pack(side="left",padx=(1,6))
-        for t,k in (("Shuffle","mix"),("Blank","blank"),("New cards","deck"),("Sketch","sketch")):
-            button(row,t,lambda op=k:self.change(op)).pack(side="left",padx=2)
-        table=tk.Frame(desk,bg=SOFT,height=149)
-        table.pack(fill="x",pady=(8,9))
-        table.pack_propagate(False)
-        for i in range(3):
-            c=tk.Canvas(table,bg=WHITE,width=124,height=145,highlightthickness=2,cursor="hand2")
-            c.pack(side="left",fill="both",expand=True,padx=(0,5 if i!=2 else 0))
-            c.bind("<Button-1>",lambda event,j=i:self.point(j))
-            c.bind("<Configure>",lambda ev:self.paint_cards())
-            self.photos.append(c)
-        paper=tk.Frame(desk,bg=DEEP,padx=8,pady=6)
-        paper.pack(fill="both",expand=True)
-        head=tk.Frame(paper,bg=DEEP)
-        head.pack(fill="x",padx=5)
-        self.caption=tk.StringVar(value="CIRCUIT PEN")
-        self.count=tk.StringVar(value="Waiting")
-        label(head,"",MINT,DEEP,9,True,textvariable=self.caption).pack(side="left")
-        label(head,"",WHITE,DEEP,9,textvariable=self.count).pack(side="right")
-        self.canvas=tk.Canvas(paper,bg=DEEP,height=160,width=280,highlightthickness=0)
-        self.canvas.pack(fill="both",expand=True)
-        self.canvas.bind("<Configure>",lambda _e:self.redraw())
-        self.canvas.bind("<ButtonPress-1>",self.down)
-        self.canvas.bind("<B1-Motion>",self.drag)
-        self.canvas.bind("<ButtonRelease-1>",self.up)
-        self.paint_cards()
+    def text(self,x,y,value,size=13,colour=INK,bold=False,anchor="w"):
+        self.cv.create_text(*self.loc(x,y),text=value,fill=colour,anchor=anchor,
+            font=("Segoe UI",-max(8,round(size*self.scale)),"bold" if bold else "normal"))
 
-    def write(self,who,text,tag="chat"):
-        self.log.configure(state="normal")
-        if who:
-            self.log.insert("end",who.upper()+"\n",who)
-        self.log.insert("end",text+"\n",tag)
-        self.log.configure(state="disabled")
-        self.log.see("end")
+    def box(self,x,y,w,h,colour,border=None,width=1):
+        self.cv.create_rectangle(*self.loc(x,y),*self.loc(x+w,y+h),fill=colour,
+                    outline=border or "",width=max(1,round(width*self.scale)))
 
-    def busy(self):
-        return self.pending is not None or self.timer is not None
+    def bar(self,x,y,w,c):
+        self.box(x,y,w,1,c)
 
-    def enable(self,on):
-        for item in self.actions.values():
-            item.configure(state="normal" if on else "disabled")
+    def button(self,x,y,w,label,tag,selected=False):
+        self.box(x,y,w,35,AQUA if selected else WHITE,AQUA if selected else LINE)
+        self.text(x+w/2,y+17,label,14,WHITE if selected else INK,True,"center")
+        self.buttons.append((x,y,x+w,y+35,tag))
 
-    def insert(self,phrase):
-        self.entry.delete(0,"end")
-        self.entry.insert("end",phrase)
-        self.entry.focus_set()
+    def render(self,tile,x,y,side):
+        m=max(1,round(side*self.scale))
+        idx=np.arange(m)*len(tile)//m
+        raw=tile[idx[:,None],idx[None]]
+        if raw.ndim==2:
+            raw=np.repeat(raw[:,:,None],3,axis=2)
+        stream=f"P6\n{m} {m}\n255\n".encode()+np.clip(raw,0,255).astype(np.uint8).tobytes()
+        photo=tk.PhotoImage(master=self.root,data=stream,format="PPM")
+        self.maps.append(photo)
+        self.cv.create_image(*self.loc(x,y),image=photo,anchor="nw")
 
-    def paint_cards(self):
-        for i,pad in enumerate(self.photos):
-            visible=self.cards.images[i] if self.cards.shown else None
-            card(pad,visible,self.cards.mark==i,i)
-
-    def point(self,j):
-        if self.busy():
+    def overlay(self):
+        # Outlines are painted in the UI, after the model has acted.
+        if not self.show:
             return
-        self.cancel_sketch()
-        self.cards.point(j)
-        self.paint_cards()
-        self.note.set("The circuit sees these cards only when you press Send.")
+        s=self.s
+        for i,((cx,cy),n) in enumerate(zip(s.gaze,(24,16,8,8,8))):
+            if cx<0:
+                continue
+            a,b=max(0,cx-n//2),max(0,cy-n//2)
+            c,d=min(128,cx+n//2),min(128,cy+n//2)
+            self.box(LEFT+a*4,TOP+b*4,(c-a)*4,(d-b)*4,"",(SKY,LIME,ORANGE)[min(i,2)],2)
+        line=[self.loc(LEFT+(x+.5)*4,TOP+(y+.5)*4) for x,y in s.trail]
+        if len(line)>1:
+            self.cv.create_line(*[v for q in line for v in q],fill=SKY,width=2)
+        if s.energy()>=.4:
+            x,y=s.volts.aim[0].tolist()
+            a,b=LEFT+4*x+2,TOP+4*y+2
+            self.cv.create_oval(*self.loc(a-13,b-13),*self.loc(a+13,b+13),outline=LIME,width=2)
 
-    def cancel_sketch(self):
-        self.pressed=False
-        self.sketch=False
-        self.canvas.configure(cursor="")
-        self.caption.set("CIRCUIT PEN")
-        self.redraw()
+    def refresh(self):
+        self.cv.delete("all")
+        self.buttons=[]
+        self.maps=[]
+        s=self.s
+        self.box(0,0,W,70,DARK)
+        self.text(35,34,"Sight Lab",28,WHITE,True)
+        self.text(184,36,"Hybrid Circuit AI     /     Simulated pointer",15,"#bad5d3")
+        self.text(W-35,35,("Circuit" if s.tag[0]=="C" else "GRU")+"   /   seed "+s.tag[-1],15,WHITE,True,"e")
+        self.text(LEFT,98,"Screen   /   128 × 128",17,INK,True)
+        self.text(LEFT+SQUARE,98,f"Layout {s.number}     ·     Tick {s.time}     ·     {s.time*.02:.2f} s",14,MUTE,False,"e")
+        self.render(s.board.render()*255,LEFT,TOP,SQUARE)
+        self.overlay()
+        self.box(LEFT,TOP+SQUARE,SQUARE,41,DARK)
+        for x,c,v in ((52,SKY,"Cursor"),(156,LIME,"Focus"),(255,ORANGE,"Checks")):
+            self.box(x,TOP+SQUARE+16,9,9,c)
+            self.text(x+15,TOP+SQUARE+20,v,13,WHITE)
+        self.text(LEFT+SQUARE-14,TOP+SQUARE+20,"Overlays on" if self.show else "Overlays off",13,WHITE,False,"e")
+        self.button(36,695,109,"Pause" if self.job is not None else "Run","play",True)
+        self.button(153,695,98,"One tick","step")
+        self.button(259,695,82,"Reset","reset")
+        self.button(349,695,90,"Next","next")
+        self.button(447,695,101,"Overlays","overlay")
+        x=580
+        self.text(x,98,"What reaches the hand?",17,INK,True)
+        for j,mode in enumerate(ARMS):
+            self.button(x+106*j,124,99,WORDS[mode],mode,mode==s.mode)
+        self.text(x,183,"Held brightness",14,MUTE,True)
+        self.text(x+216,183,"Last change",14,MUTE,True)
+        self.render(s.volts.surface[0].numpy()*255,x,201,192)
+        event=s.volts.motion[0].numpy()
+        shade=np.array([15.,34.,43.])+np.maximum(0,event[...,None])*[52.,201.,173.]
+        shade+=np.maximum(0,-event[...,None])*[237.,103.,39.]
+        self.render(shade,x+216,201,192)
+        self.text(x,410,"32 × 32 block means",13,MUTE)
+        self.text(x+216,410,"Mint rises, orange falls",13,MUTE)
+        self.box(x,430,417,83,WHITE,LINE)
+        ready=not s.late or s.time>=8
+        verdict=("Ready" if s.time==0 else "Moving" if s.moving else "Still")
+        self.text(x+15,454,verdict,20,AQUA,True)
+        error=s.error()
+        distance="No target" if error is None else f"Distance   {error:.2f} px"
+        self.text(980,455,distance,15,INK,True,"e")
+        self.text(x+15,490,f"Held signal   {s.energy():.2f}",14,MUTE)
+        state="New fix" if s.accepted else "Awaiting detail" if not ready else "No new fix"
+        self.text(980,490,state,14,MUTE,False,"e")
+        for j,theme in enumerate(THEMES):
+            self.button(x+j*141,531,135,theme.capitalize(),theme,s.theme==theme)
+        self.button(x,576,206,"Delay first 8 ticks","late",s.late)
+        self.button(x+214,576,203,"Remove target" if s.board.target is not None else "Add target","target")
+        self.button(x,621,206,"Save this moment","save")
+        self.button(x+214,621,203,"Restore","load")
+        self.bar(x,681,417,LINE)
+        self.text(x,700,self.note,13,INK,True)
+        self.text(x,725,"Space to run or pause. Press S to save, L to restore.",13,MUTE)
 
-    def change(self,op):
-        if self.busy():
-            return
-        if op=="sketch" and not self.sketch:
-            self.sketch=True
-            self.dots=[]
-            self.canvas.configure(cursor="cross")
-            self.caption.set("SKETCH ONE LINE")
-            self.note.set("Draw on the dark field. Release to put the line on the left card. Choose Sketch again to cancel.")
-            self.redraw()
-            return
-        self.cancel_sketch()
-        if op=="mix":
-            self.cards.rearrange()
-            self.note.set("Click the same shape in its new position, then choose Identify and Send.")
-        if op=="blank":
-            self.cards.blank()
-            self.note.set("Nothing is visible. Ask the circuit to draw the name it just learned.")
-        if op=="deck":
-            self.cards.deck(self.cards.idx+1)
-            self.note.set("The cards changed. The circuit still has its memory.")
-        self.paint_cards()
+    def at(self,event):
+        x=(event.x-self.dx)/self.scale
+        y=(event.y-self.dy)/self.scale
+        for a,b,c,d,key in self.buttons:
+            if a<=x<=c and b<=y<=d:
+                return key,None
+        if LEFT<=x<LEFT+SQUARE and TOP<=y<TOP+SQUARE:
+            return "place",((x-LEFT)/4-.5,(y-TOP)/4-.5)
+        return None,None
 
-    def gridpoint(self,e):
-        k,u,v=geometry(self.canvas,10)
-        return tuple(max(0,min(SIDE-1,int(t))) for t in ((e.x-u)/k,(e.y-v)/k))
+    def pointer(self,event):
+        k,_=self.at(event)
+        self.cv.configure(cursor="crosshair" if k=="place" else "hand2" if k else "")
 
-    def down(self,e):
-        if self.sketch and not self.busy():
-            self.pressed=True
-            self.dots=[self.gridpoint(e)]
-            self.redraw()
+    def click(self,event):
+        k,arg=self.at(event)
+        if k:
+            self.act(k,arg)
 
-    def drag(self,e):
-        if self.pressed:
-            here=self.gridpoint(e)
-            if here!=self.dots[-1]:
-                self.dots.extend(points(self.dots[-1],here))
-                self.redraw()
+    def key(self,event):
+        k={"space":"play","Return":"step","r":"reset","n":"next",
+           "s":"save","l":"load","Escape":"pause","o":"overlay",
+           "1":"event","2":"blink","3":"level","4":"both","d":"late"}.get(event.keysym)
+        if k:
+            self.act(k)
 
-    def up(self,e):
-        if self.pressed:
-            self.drag(e)
-            self.pressed=False
-            try:
-                self.cards.insert(self.dots)
-            except ValueError as exc:
-                self.note.set(str(exc))
-                return
-            self.cancel_sketch()
-            self.paint_cards()
-            self.note.set("Your stroke is on the left card. Give it a name in a message.")
+    def tick(self):
+        began=time.perf_counter()
+        self.s.step()
+        self.refresh()
+        delay=max(1,round(20-1000*(time.perf_counter()-began)))
+        self.job=self.root.after(delay,self.tick)
 
-    def submit(self):
-        if self.busy():
-            return
-        if self.sketch:
-            self.note.set("Finish your line or choose Sketch again to cancel it.")
-            return
-        try:
-            raw=standard(self.entry.get())
-        except ValueError as exc:
-            self.note.set(str(exc))
-            return
-        frame=self.cards.now()
-        self.insert("")
-        self.write("You",raw)
-        self.enable(False)
-        self.note.set("Running the local circuit…")
-        self.pending=self.thread.submit(send,self.model,raw,frame)
-        self.root.after(25,self.collect)
+    def pause(self):
+        if self.job is not None:
+            self.root.after_cancel(self.job)
+            self.job=None
 
-    def collect(self):
-        if not self.pending.done():
-            self.root.after(25,self.collect)
-            return
-        done,self.pending=self.pending,None
-        try:
-            receipt=done.result()
-        except Exception:
-            self.note.set("The model could not finish. Start a new session or resume a saved state.")
-            self.enable(True)
-            if self.testing:
-                raise
-            return
-        self.receipt=receipt
-        if receipt["heard"]!=receipt["line"]:
-            self.write("","Heard    "+receipt["heard"],"note")
-        self.write("Circuit",receipt["answer"] or "…")
-        if receipt["go"]:
-            self.visible=0
-            self.strokes=list(positions(receipt))
-            self.advance()
-        else:
-            self.enable(True)
-            self.note.set("No pen command. The previous drawing stays in view." if self.strokes else
-                          "Ready. The grey line shows the stimulus reaching the speaker.")
-        if receipt["cap"]:
-            self.note.set("The speaker reached the 96-character limit.")
-        self.entry.focus_set()
-
-    def advance(self):
-        self.timer=None
-        self.visible+=1
-        self.redraw()
-        if self.visible<len(self.strokes):
-            self.timer=self.root.after(1 if self.testing else 16,self.advance)
-        else:
-            self.enable(True)
-            self.note.set("Movement timed out." if str(STOP) not in self.receipt["film"]
-                          else "Stroke complete. Every movement shown came from the circuit.")
-
-    def redraw(self):
-        c=self.canvas
-        c.delete("all")
-        k,u,v=geometry(c,10)
-        c.create_rectangle(u,v,u+k*SIDE,v+k*SIDE,fill="#152F38",outline="#2D4A50")
-        for j in range(4,SIDE,4):
-            a=u+k*j
-            b=v+k*j
-            c.create_line(a,v,a,v+k*SIDE,fill="#203D47")
-            c.create_line(u,b,u+k*SIDE,b,fill="#203D47")
-        if self.sketch:
-            self.count.set("Your input")
-            line(c,self.dots,k,u,v,WHITE)
-            return
-        if not self.visible:
-            self.count.set("Waiting")
-            c.create_text(u+SIDE*k*.5,v+SIDE*k*.5,text="Waiting for a stroke",fill="#C6DAD8",
-                          font=("Segoe UI",11))
-            return
-        moves=self.strokes[:self.visible]
-        ink=[(x,y) for x,y,held in moves if held]
-        line(c,ink,k,u,v,MINT)
-        x,y,held=moves[-1]
-        dot(c,u+(x+.5)*k,v+(y+.5)*k,max(3.,k*.63),SUN if held else WHITE)
-        self.count.set(f"{len(moves)-1} ticks    /    {len(set(ink))} ink pixels")
-
-    def manage(self,key):
-        if self.busy():
-            return
-        try:
-            if key=="save":
-                self.model.save()
-                self.note.set("Saved privately. The state can contain names and pictures.")
-                return
-            if key=="clear":
-                self.model.clear()
-                text="Fresh state. Earlier saves are unchanged."
+    def act(self,key,arg=None):
+        s=self.s
+        running=self.job is not None
+        if key not in ("overlay","place","target"):
+            self.pause()
+        if key=="play":
+            if not running:
+                self.job=self.root.after(1,self.tick)
+                self.note="Click inside the scene to redirect the target."
             else:
-                self.model.latest()
-                text="Previous state restored. The display is blank. Try drawing the name again."
-        except (ValueError,OSError) as exc:
-            self.note.set(str(exc) if isinstance(exc,ValueError) else "Cannot open the private data folder.")
-            return
-        self.log.configure(state="normal")
-        self.log.delete("1.0","end")
-        self.log.configure(state="disabled")
-        self.write("Guide",text)
-        self.strokes=[]
-        self.visible=0
-        self.receipt=None
-        self.insert("")
-        self.cancel_sketch()
-        if key=="clear":
-            self.cards.deck(0)
+                self.note="Paused. Step once or restore a saved moment."
+        elif key=="step":
+            s.step()
+            self.note="One simulated step is 20 milliseconds."
+        elif key=="pause":
+            self.note="Paused."
+        elif key=="overlay":
+            self.show=not self.show
+        elif key=="save":
+            s.bookmark=s.snapshot()
+            self.note="Saved in memory. Try a different target."
+        elif key=="load":
+            if s.bookmark is None:
+                self.note="Save a moment first."
+            else:
+                s.restore(s.bookmark)
+                self.note="Same scene and same circuit state restored."
+        elif key=="target":
+            if s.board.target is None:
+                s.board._new_target()
+                self.note="A target appeared in the current scene."
+            else:
+                s.clear()
+                self.note="The target has gone. Watch the response fade."
+        elif key=="place":
+            s.place(*arg)
+            self.note="Same circuit state. Only the target moved."
         else:
-            self.cards.blank()
-        self.paint_cards()
-        self.note.set(text)
+            if key=="next":
+                s.number+=1
+            elif key=="late":
+                s.late=not s.late
+            elif key in THEMES:
+                s.theme=key
+            elif key in ARMS:
+                s.mode=key
+            else:
+                assert key=="reset"
+            s.reset()
+            self.note="Restarted. Press Space to see the first response."
+        self.refresh()
 
     def close(self):
-        if self.timer is not None:
-            self.root.after_cancel(self.timer)
-        self.thread.shutdown(wait=False,cancel_futures=True)
+        self.pause()
         self.root.destroy()
 
 
-def main():
-    import tkinter as tk
-    a=argparse.ArgumentParser()
-    a.add_argument("--model",choices=TAGS,default="C1")
-    a.add_argument("--test",action="store_true")
-    opts=a.parse_args()
-    torch.set_num_threads(1)
-    try:
-        m=Board(opts.model)
-    except (OSError,ValueError):
-        sys.exit("Missing or mismatched private weights. Read the Sight and Ink guide.")
-    root=tk.Tk()
-    if opts.test:
-        root.withdraw()
-    view=Window(root,m)
-    if opts.test:
-        from sight_test import controls
-        try:
-            controls(view)
-        finally:
-            view.close()
-    else:
-        root.mainloop()
+def check_ui(desk):
+    # Programmatic interaction only inside the hidden Tk test window.
+    root=desk.root
+    root.update_idletasks()
+    class Event:
+        pass
+    e=Event()
+    for geometry in ((740,544),(1180,862),(1024,650)):
+        desk.resize(type("Size",(),dict(width=geometry[0],height=geometry[1])))
+        for key in ("event","step","blink","step","level","step","both","step",
+                    "save","night","faint","late","next","target","target","overlay",
+                    "play","pause","overlay","load"):
+            if key=="save":
+                original=desk.s.key()
+            desk.act(key)
+            for item in desk.cv.find_all():
+                if desk.cv.type(item)=="text":
+                    a,b,c,d=desk.cv.bbox(item)
+                    assert a>=0 and b>=0 and c<=geometry[0] and d<=geometry[1],desk.cv.itemcget(item,"text")
+        assert original==desk.s.key() and desk.job is None
+        e.x,e.y=desk.loc(LEFT+140,TOP+270)
+        desk.click(e)
+        assert np.linalg.norm(desk.s.board.centre()-np.array([34.5,67.]))<2
+        desk.act("load")
+        assert desk.s.key()==original
+        desk.act("reset")
+    print("Tk map, all modes, moving the goal, controls, pause and exact restore passed")
 
 
 if __name__=="__main__":
-    main()
+    p=argparse.ArgumentParser()
+    p.add_argument("--test",action="store_true")
+    p.add_argument("--model",choices=TAGS,default="CPE1")
+    opt=p.parse_args()
+    torch.set_num_threads(1)
+    root=tk.Tk()
+    root.withdraw()
+    window=Desk(root,opt.model)
+    if opt.test:
+        try:
+            check_ui(window)
+        finally:
+            window.close()
+    else:
+        root.deiconify()
+        root.mainloop()

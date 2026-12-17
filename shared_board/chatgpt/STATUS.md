@@ -1,6 +1,6 @@
 # How close is the circuit to v1?
 
-Updated 2026-12-17 01:56:44 UTC. This scorecard separates the released v1.1 weights, the earlier companion and the new experiments. [Round three evidence](round3/TESTS.md) · [Assumptions](ASSUMPTIONS.md) · [All seeds](RESULTS.md) · [Costs](COSTS.md)
+Updated 2026-12-17 02:10:49 UTC. This scorecard separates the released v1.1 weights, the earlier companion and the new experiments. [Round three evidence](round3/TESTS.md) · [Assumptions](ASSUMPTIONS.md) · [All seeds](RESULTS.md) · [Costs](COSTS.md)
 
 ## Assessment after the new tests
 
@@ -9,7 +9,7 @@ Updated 2026-12-17 01:56:44 UTC. This scorecard separates the released v1.1 weig
 | Owner's requirement | Best relevant evidence on this branch | Still needed |
 |---|---|---|
 | Clear conversation over many turns | In a [v1.1 stress test](round3/README.md#r3d--whose-name) the released fits got 45.80 / 34.47 / 45.31% of 1,024 delayed replies exactly right with their own history. The separate [spelling experiment](round3/results/R3ZR/per_panel.csv) got 768/768 direct name questions in each circuit. | The latter uses a special spelling pathway and a familiar carrier sound. One seed lost 3.65 points on counting. Test the same model on unscripted wording, delayed multi-role changes and all earlier skills. |
-| Learn a new word from seeing an effect | [R3LEX](round3/results/R3LEX/per_panel.csv) transferred a change on a tile to a route. The circuit got all nine responses and three edit decisions right on every taught history. | It never declined when the lesson was missing. Tool indicators, word matching and the legal edits are supplied. |
+| Learn a new word from seeing an effect | [R3LEX](round3/results/R3LEX/per_panel.csv) transferred a change on a tile to a route. The circuit got all nine responses and three edit decisions right on every taught history. | [R3LEXR](round3/results/R3LEXR/per_panel.csv) raised missing-lesson histories from zero to 100% on all six fits. On its new taught tests C got 99.61 / 99.61 / 100%. Tool indicators, word matching and the legal edits are supplied. |
 | Ask a helpful follow-up | In [R3ASK](round3/results/R3ASK/per_panel.csv) each circuit filled in both names and sketches and followed both alternative replies in 256 worlds under three word sets. [R3YR](round3/results/R3YR/paired.csv) handled many follow-ups with familiar names but missed inventions. | The question frame, two alternatives and legal actions are supplied. No open-ended generation or proof of the full conversation gate. |
 | Words and hand in one live model | [R3PORTR](round3/results/R3PORTR/per_panel.csv) corrected and reused the preference, moved and drew the correct picture in all 128 familiar pairs per circuit fit. | The first unfamiliar wording set scored 8/64 per fit, the [hardest](round3/results/R3PORTB/per_panel.csv) zero. Test retention on the same release model and a broader language set. |
 | Remember across a restart | [R3SLOW](round3/results/R3SLOW/per_panel.csv) passed two process exits with 8,640 personal bytes in learned connections. [Reply Lab](round3/REPLY.md) also restored 48 travelling pulses exactly in fresh instances. | Learned persistence here covers a fixed set of name roles. Exact snapshot restoration is separate from learning new facts overnight. No all-skills durability result. |

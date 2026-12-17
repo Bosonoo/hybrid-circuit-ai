@@ -8,6 +8,29 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3LEXR • Give an unknown request somewhere to go
+
+**All 30 full panels per family passed.** In R3LEX there was no successful continuation for a missing lesson. This time a possible action sends one unit of charge to the least connected terminal in each population. It makes the old decision contact experience an unanswered question. There is no coded command to decline. The original 16 lesson rows and 102,100-byte state are unchanged. The global minimum over 64 terminals, tie breaking, badge, local crops, candidate detection and three physical choices are supplied. A crowded memory might have no genuinely empty terminal.
+
+All six fits had exactly one winning action on all 1,024 practice histories. Testing all three choices effectively provides that action as a training label. The sampled comparison only saw one outcome and did just as well on the exam. So the new possibility matters here. There is no demonstrated benefit from paying for all three outcomes.
+
+| Fit | Task | proposed | recalled | complete | quartet |
+|---|---|---|---|---|---|
+| Call | english | 100 / 100 / 100 | 99.61 / 99.61 / 100 | 99.61 / 99.61 / 100 | 99.22 / 99.22 / 100 |
+| Call | mep | 100 / 100 / 100 | 99.61 / 99.61 / 100 | 99.61 / 99.61 / 100 | 99.22 / 99.22 / 100 |
+| Call | fresh | 100 / 100 / 100 | 99.61 / 99.61 / 100 | 99.61 / 99.61 / 100 | 99.22 / 99.22 / 100 |
+| Call | reverse | 100 / 100 / 100 | 99.61 / 99.61 / 100 | 99.61 / 99.61 / 100 | 99.22 / 99.22 / 100 |
+| Call | none | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| Gall | english | 100 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gall | mep | 100 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gall | fresh | 100 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gall | reverse | 100 / 100 / 100 | 99.61 / 100 / 100 | 99.61 / 100 / 100 | 99.22 / 100 / 100 |
+| Gall | none | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+
+Percentages in seed order, mean over two new sets of 64 quartets. Each history has nine exact physical responses and three write decisions. The same geometries recur across wording tests. All 512 missing-lesson histories per fit were fully right, including 1,536 refusals and the later route checks. The prior arm and the new fit with the connection cut each scored zero complete histories there. All four arms scored equally on the taught histories on each new set. A few requested changes were missed on the second set. Erasure preserved the old route and led to a refusal on every test. Giving the other history's lessons gave at least 99.21% agreement on each donor panel. All registered predictions held, including the lack of a five-point full-outcome benefit. This is a test of one simulator convention, with no advantage established over the GRU.
+
+Run [lrv_fit.py](lrv_fit.py), [lrv_exam.py](lrv_exam.py) and [lrv_report.py](lrv_report.py) with the [revised contact](lrv_cell.py). The first two require the private ancestors from R3LEX and the last checks the public recordings. [Training](results/R3LEXR/training.csv) · [All scores](results/R3LEXR/per_panel.csv) · [Interventions](results/R3LEXR/controls.csv) · [Paired differences](results/R3LEXR/differences.csv) · [Full records](results/R3LEXR)
+
 ## R3LEX • a demonstrated change travels from a picture to an instruction
 
 We gave a word a different meaning in each of two tools. In a short film a changed tile either stayed changed or sprang back on release. We then asked for a change to a network of paths. Both interpretations should show the proposed destination, but only the lasting one should change where a later clue leads. The third edit takes place back in the first tool. No demonstrations of editing a path during the test.

@@ -4,6 +4,10 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 02:10:49 UTC • R3LEXR finished • the revised pulse recovered refusals on every fit
+
+In [two fresh sets](round3/results/R3LEXR/per_panel.csv) all 30 full panels passed in both families. With no lesson, 100 / 100 / 100% whole histories in C and G versus zero with original discharge or the new fit with its connection cut. Per taught set C 99.61 / 99.61 / 100%, G 99.61 / 100 / 100% on average, matching prior. The new minimum-load wire made a winning action available on all 1,024 practice cases. All predictions held. Sampled practice matched exploring every choice. Local CPU. No further revision.
+
 ## 2026-12-17 01:59:17 UTC • R3LEXR register sole revision to the demonstration transfer test
 
 In R3LEX an absent lesson had no successful branch on which to learn. Replace only the discharge effect. Conserve one unit in each of the four pulse populations by sending it to whichever of its 64 terminals has least total occupancy and outgoing current. This is an engineered global minimum, including a tie break by position. There is no extra cell, refusal flag, answer rule or new decision readout. A terminal with no picture and no outgoing wire can produce the familiar experience of reaching an unknown destination. The decision is still made by the frozen H contact. A busy board could invalidate this assumption. Learn the same 42 coefficients from successful continuations using exactly the original data, verifying that the other two continuations are unchanged.

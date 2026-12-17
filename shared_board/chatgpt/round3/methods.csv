@@ -17,7 +17,7 @@ topic,code,files
 "Learning a new word",R3STAMPR,"consent_cell.py|consent_exam.py|consent_report.py|consent_world.py"
 "Learning a new word",R3VERB,"verb_lab.py|verb_test.py|Verb Lab.cmd|VERBS.md"
 "Learning a new word",R3LEX,"lex_cell.py|lex_exam.py|lex_fit.py|lex_report.py|lex_unit.py|lex_world.py"
-"Learning a new word",R3LEXR*,"lrv_cell.py|lrv_fit.py|lrv_exam.py|lrv_report.py"
+"Learning a new word",R3LEXR,"lrv_cell.py|lrv_fit.py|lrv_exam.py|lrv_report.py"
 "Conversations and memory",R3D,"stream_cfb.py|sample_check.py|long_visit.py"
 "Conversations and memory",R3P,"name_source.py"
 "Conversations and memory",R3M,"map_links.py"

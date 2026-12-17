@@ -10,6 +10,15 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage=="rehearse_hue_margin":
+        from hue_margin import Margin
+        return Margin
+    if stage=="rehearse_local_ease":
+        from local_ease import Local
+        return Local
+    if stage=="rehearse_hue":
+        from hue import Hue
+        return Hue
     if stage=="move":
         return Grounded
     if stage=="buttons":

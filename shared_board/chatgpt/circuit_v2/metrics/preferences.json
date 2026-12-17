@@ -1,0 +1,212 @@
+[
+ {
+  "checkpoint": "v2hue1/u000250.pt",
+  "coefficients": 6655,
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 396083,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "n": 128,
+  "parent": "v2tight1/u000250.pt",
+  "per_stream": 376,
+  "reading": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 128,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11852108,
+   "touched": 0
+  },
+  "run": "v2hue1",
+  "seconds": 132.649345599988,
+  "seed": 1,
+  "sha256": "69ebaca768fc0eef529d1f8ccba7cf6670e7058b18920bb8a29d89f3859829fb",
+  "solves": 2,
+  "training": {
+   "correct": 256,
+   "former": 1536,
+   "former_max": 2.364453621339635e-06,
+   "former_triggered": 0,
+   "max_error": 2.9280781745910645e-06,
+   "member_min": 0.9999995231628418,
+   "rms": 1.0672596317817806e-06,
+   "total": 256
+  },
+  "turns": [
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   },
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   }
+  ],
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2hue2/u000250.pt",
+  "coefficients": 6655,
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 396083,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "n": 128,
+  "parent": "v2tight2/u000250.pt",
+  "per_stream": 376,
+  "reading": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 128,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11852109,
+   "touched": 0
+  },
+  "run": "v2hue2",
+  "seconds": 138.174329499976,
+  "seed": 2,
+  "sha256": "52f33bf6fc76e8d291533a9279533250f1439f8e5bf87c2d5c99055790e4b2ca",
+  "solves": 2,
+  "training": {
+   "correct": 256,
+   "former": 1536,
+   "former_max": 2.2899077976035187e-06,
+   "former_triggered": 0,
+   "max_error": 5.7220458984375e-06,
+   "member_min": 0.9999995231628418,
+   "rms": 2.0102943381061777e-06,
+   "total": 256
+  },
+  "turns": [
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   },
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   }
+  ],
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2hue3/u000250.pt",
+  "coefficients": 6655,
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 396083,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "n": 128,
+  "parent": "v2tight3/u000250.pt",
+  "per_stream": 376,
+  "reading": {
+   "applied": 0,
+   "buttons": 0,
+   "exact": 128,
+   "gap": 0.0,
+   "keys": 0,
+   "motion": 0,
+   "origin": 11852110,
+   "touched": 0
+  },
+  "run": "v2hue3",
+  "seconds": 141.20066640002187,
+  "seed": 3,
+  "sha256": "0db9f081724e76e67365bc5e50a613438f7c95538e2ebef9d6d58d3b8c6903f5",
+  "solves": 2,
+  "training": {
+   "correct": 256,
+   "former": 1536,
+   "former_max": 4.715178420156008e-06,
+   "former_triggered": 0,
+   "max_error": 3.203749656677246e-06,
+   "member_min": 0.999999463558197,
+   "rms": 9.20738784770947e-07,
+   "total": 256
+  },
+  "turns": [
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   },
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   }
+  ],
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ }
+]

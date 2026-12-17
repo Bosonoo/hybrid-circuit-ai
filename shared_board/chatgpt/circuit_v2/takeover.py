@@ -51,6 +51,25 @@ def visits(m,i,level="integration"):
 
 
 def plan():
+    for i in (1,2,3):
+        yield Check("palette","v2huer"+str(i),"hue_margin",fitted("v2hue",i),"","margin.json",1)
+        yield Check("safety","v2easer"+str(i),"local_ease",fitted("v2tight",i),"","motion_fit.json",1)
+        yield Check("safety","v2easerlate"+str(i),"late_drag",fitted("v2easer",i),"","late.json",1)
+        yield Check("safety","v2easerhome"+str(i),"ease_test",fitted("v2easer",i),"","approach_*.json",2)
+    for arm in ("base","same","swapped","erased","cut","wide"):
+        for i in (1,2,3):
+            model="v2hue" if arm=="same" else "v2huer"
+            mode="base" if arm in ("wide","same") else arm
+            args="--origins 11890099 11910101 --arm "+mode+(" --wide" if arm=="wide" else "")
+            yield Check("palette","v2huer"+arm+str(i),"hue_test",fitted(model,i),args,"hue_*.json",2)
+    for i in (1,2,3):
+        yield Check("palette","v2hue"+str(i),"fit_hue",fitted("v2tight",i),"","pigment.json",1)
+    for arm in ("base","swapped","erased","cut","prior"):
+        for i in (1,2,3):
+            model="v2tight" if arm=="prior" else "v2hue"
+            yield Check("palette","v2hue"+arm+str(i),"hue_test",fitted(model,i),"--arm "+arm,"hue_*.json",2)
+    for m in ("v2tight","v2easea"):
+        yield Check("safety",m+"trace3","trace_late",fitted(m,3),"","late.json",1)
     for i in (3,1,2):
         for m in ("v2tight","v2easea"):
             yield Check("safety",m+"late"+str(i),"late_drag",fitted(m,i),"","late.json",1)
@@ -108,7 +127,7 @@ def main(a):
         raise SystemExit("Set CIRCUIT_V2_HOME to the private result directory first.")
     print("Read only. Do not duplicate a process or overwrite partial work. No paid resources.")
     if a.verify:
-        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave","v2tight","v2easea"):
+        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave","v2tight","v2easea","v2hue","v2easer","v2huer"):
             for i in (1,2,3):
                 parent=prefix+str(i)
                 pt=transitions(ROOT/parent,True)

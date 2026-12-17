@@ -677,7 +677,32 @@ def paper_results():
         output("blank_school.json",lessons)
 
 
+def preferences():
+    data=[]
+    for path in sorted(DATA.glob("v2*/pigment.json")):
+        values=read(path.relative_to(DATA).as_posix())
+        if "training" in values:
+            data.append(dict(run=path.parent.name,**values))
+    if data:
+        output("preferences.json",data)
+    rows=[]
+    families=[]
+    for path in sorted(DATA.glob("v2*/hue_*.json")):
+        data=read(path.relative_to(DATA).as_posix())
+        s=data["summary"]
+        hdr=dict(run=path.parent.name,**subset(data,"origin seed arm wide label_delta ticks layouts seconds proof"))
+        row=dict(**hdr,**{k:v for k,v in s.items() if k not in ("first","groups")})
+        row.update({"first_"+k:v for k,v in s["first"].items()})
+        rows.append(row)
+        for kind,item in s["groups"].items():
+            families.append(dict(**hdr,kind=kind,**item))
+    if rows:
+        output("palette.csv",rows)
+        output("palette_groups.csv",families)
+
+
 def report():
+    preferences()
     bending()
     paper_results()
     reading_checks()

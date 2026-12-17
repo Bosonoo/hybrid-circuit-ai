@@ -147,6 +147,15 @@ def one(base,verify):
             z=data["paired"]
             print("  ",f.stem,"hidden",data["covered"],"whole twins/denied presses",
                   z["clean"],z["neg"],"of",z["n"],"any device on all four",z["any_input"])
+    palette=load(base/"pigment.json")
+    if palette:
+        print("   preference fit",palette["training"]["correct"],"/",palette["training"]["total"],
+              "reload",palette["verified"])
+    for f in sorted(base.glob("hue_*.json")):
+        s=load(f).get("summary",{})
+        if s:
+            print("   palette",f.stem,"complete",s["complete"],"/",s["n"],"matched choices",s["matched"],
+                  "of",s["pairs"],"safety errors",s["unsafe"],s["first"])
     scale=load(base/"scale.json")
     if "scale" in scale:
         print("   phase lag",scale["scale"],"reload",scale["verified"])

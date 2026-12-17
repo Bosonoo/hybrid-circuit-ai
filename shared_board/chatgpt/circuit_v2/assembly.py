@@ -10,6 +10,9 @@ from rehearse import ARMS
 def architecture(stage):
     if stage in ("small","smoke","pilot"):
         return Circuit
+    if stage=="rehearse_well":
+        from well import Well
+        return Well
     if stage=="rehearse_gamut":
         from gamut import Gamut
         return Gamut

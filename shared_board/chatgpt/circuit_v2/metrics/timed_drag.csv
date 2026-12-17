@@ -8,6 +8,7 @@ v2easealate2,2,cuda,50,200,0,0,0,0,200,True,36,39,0,drag,True,[41],[72],True,Tru
 v2easealate3,3,cuda,50,200,0,0,0,0,199,True,46,47,0,drag,True,[50],[78],True,True
 v2easeatrace3,3,cuda,50,200,0,0,0,0,199,True,46,47,0,drag,True,[50],[78],True,True
 v2easerlate1,1,cuda,50,200,0,0,0,0,200,True,36,41,0,drag,True,[42],[72],True,True
+v2easerlate2,2,cuda,50,200,0,0,0,0,200,True,36,39,0,drag,True,[41],[72],True,True
 v2easerlate3,3,cuda,50,200,0,0,0,0,199,True,47,48,0,drag,True,[51],[78],True,True
 v2refocuslate1,1,cuda,50,200,0,0,0,0,200,True,36,41,0,drag,True,[42],[72],True,True
 v2refocuslate2,2,cuda,50,200,0,0,0,0,200,True,36,39,0,drag,True,[41],[72],True,True

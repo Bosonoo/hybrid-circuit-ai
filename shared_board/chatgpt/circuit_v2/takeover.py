@@ -51,6 +51,20 @@ def visits(m,i,level="integration"):
 
 
 def plan():
+    for arm in ("make","same","base","parent","swapped","jitter","duplicate","old"):
+        for i in (2,1,3):
+            if arm=="make":
+                yield Check("wells","v2well"+str(i),"well",fitted("v2gamut",i),"","neighbours.json",1)
+                continue
+            label="v2well"+arm+str(i)
+            if arm=="old":
+                yield Check("wells",label,"hue_test",fitted("v2well",i),"--arm base","hue_*.json",2)
+                continue
+            extra="--arm "+("base" if arm in ("same","parent") else arm)
+            if arm!="same":
+                extra+=" --origins 12410137 12430139"
+            yield Check("wells",label,"gamut_test",fitted("v2gamut" if arm=="parent" else "v2well",i),
+                        extra,"gamut_*.json",2)
     for i in (1,2,3):
         yield Check("timing","v2clockgraph"+str(i),"tensor_clock",fitted("v2pigment",i),
                     "--mode graph --ticks 3000 --verify","validation.json",1)
@@ -159,7 +173,7 @@ def main(a):
         raise SystemExit("Set CIRCUIT_V2_HOME to the private result directory first.")
     print("Read only. Do not duplicate a process or overwrite partial work. No paid resources.")
     if a.verify:
-        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave","v2tight","v2easea","v2hue","v2easer","v2huer","v2pigment","v2gamut"):
+        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus","v2wave","v2tight","v2easea","v2hue","v2easer","v2huer","v2pigment","v2gamut","v2well"):
             for i in (1,2,3):
                 parent=prefix+str(i)
                 pt=transitions(ROOT/parent,True)

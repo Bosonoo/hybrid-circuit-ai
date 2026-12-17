@@ -107,3 +107,4 @@ topic,code,files
 "Active vision and spatial memory",R3DRIFT,"drift_world.py|drift_cell.py|drift_exam.py|drift_report.py|drift_unit.py"
 "Active vision and spatial memory",R3DRIFTR,"near_world.py|near_cell.py|near_exam.py|near_report.py"
 "Active vision and spatial memory",R3GUIDE,"guide_world.py|guide_cell.py|guide_fit.py|guide_exam.py|guide_report.py|guide_unit.py"
+"Active vision and spatial memory",R3GUIDER*,"step_world.py|step_cell.py|step_fit.py|step_exam.py|step_report.py|step_unit.py"

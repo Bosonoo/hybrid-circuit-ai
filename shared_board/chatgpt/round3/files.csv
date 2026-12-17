@@ -202,7 +202,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,10814,983d29992391df4485f3503fcb7bf56c
+index,methods.csv,10941,eb615f9705955b72415e71a49ba4f065
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3DRIFTR,near_cell.py,3472,9d4fd18cfe76f6a17dbc0e88dfba9196
 R3DRIFTR,near_exam.py,3672,92de2dc18b73522d5cb2838c373c71d0
@@ -1955,6 +1955,8 @@ R3STILLR,results/R3STILLR/CPE3_shutter_edges.json,175458,918063fe8c4671dbe1f70a3
 R3STILLR,results/R3STILLR/CPE3_shutter_practice.json,175520,81cad5c6f4893b90b59a8a66204ca31d
 R3STILLR,results/R3STILLR/CPE3_shutter_previous.json,175520,746237bf63bf56194e77b6c1b2315b28
 R3STILLR,results/R3STILLR/CPE3_shutter_retry.json,184795,865102a43f3025839c1664db1c62647f
+R3STILLR,results/R3STILLR/CPE3_stream_retry.json,845393,085c45d9affa768cb24ce5a650d7d336
+R3STILLR,results/R3STILLR/CPE3_test.json,7480,6ba711970abfe11c2d2bc0c8a65f0eeb
 R3STILLR,results/R3STILLR/CPE3_trace_edges.json,61594,7cdb24ea1bf0a3a7fb7cda16ff70f36b
 R3STILLR,results/R3STILLR/CPE3_trace_practice.json,61388,5521caa92449f2c0e1395bdf47d09878
 R3STILLR,results/R3STILLR/CPE3_trace_previous.json,9553,9cae78fcce985e6f4eafc04a5eabfa12
@@ -2019,6 +2021,8 @@ R3STILLR,results/R3STILLR/GPE3_shutter_edges.json,175468,6ecefb40b684bd43aec38ec
 R3STILLR,results/R3STILLR/GPE3_shutter_practice.json,175521,3cd20b4884c86ddd668ecf0190eb1b9a
 R3STILLR,results/R3STILLR/GPE3_shutter_previous.json,175521,59601b2db100a24093a0a7e0d3b22e06
 R3STILLR,results/R3STILLR/GPE3_shutter_retry.json,184803,a4897bd616742b9eaa9c1db36d5aefb5
+R3STILLR,results/R3STILLR/GPE3_stream_retry.json,838465,c9c77a8a02cf78750731a2e0d1c2d015
+R3STILLR,results/R3STILLR/GPE3_test.json,7480,01e1622c44b81f7d526049f016d93df2
 R3STILLR,results/R3STILLR/GPE3_trace_edges.json,56976,64658cc3e30db927b2c6e8e54885da87
 R3STILLR,results/R3STILLR/GPE3_trace_practice.json,61388,0537c26588b32ee2bbca9a47ff4324a6
 R3STILLR,results/R3STILLR/GPE3_trace_previous.json,9553,a66a2245b3225d983371eaa3cadc5d24
@@ -2460,6 +2464,12 @@ R3DC,steady_fit.py,2775,ee08ece40e3ce7b03cfb8ad2ce8aaf38
 R3DC,steady_range.py,1493,97618d051bd1db8d4e179f8f31f215e3
 R3DC,steady_report.py,5233,3ffc401d59b09703b88a3912944dad75
 R3DC,steady_world.py,3275,67be58bf73d6680dbec637e5c2b44b9b
+R3GUIDER,step_cell.py,5255,6bec337478f6a85f8a0373b5fc52b41e
+R3GUIDER,step_exam.py,3930,ffdebcb5369747be767329969a36b88e
+R3GUIDER,step_fit.py,2227,6a05f16de7fe960d9cc6675ef74e6e47
+R3GUIDER,step_report.py,5322,b372f8590d6bc38759938078cf93f74f
+R3GUIDER,step_unit.py,2177,946aa1ace79c19343607537b1c3bf470
+R3GUIDER,step_world.py,2957,09d5200807e9a30c2acdf45f51facce5
 R3STILL,still_cell.py,7146,7717d18b2809ebe1f94a9cb52701443c
 R3STILL,still_exam.py,6582,7e8395fc1dc81f0a8bea539dc39761e2
 R3STILL,still_fit.py,2990,e137ebe8b6a5fe5e6ca2d053d158abb0

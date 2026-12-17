@@ -179,7 +179,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,9533,344698372011abf366409ef4d0979319
+index,methods.csv,9599,6a0f6dfde1dea952ef4b8dffafd186b6
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3X,overlap.py,6694,3177271b84e1ef49aa0dc2c898295817
 R3XR,overlap_challenge.py,5365,4fc1a029b84c906f832e127af7ae4a61
@@ -2079,6 +2079,8 @@ R3TURN,turn_report.py,6237,3ac2ca752773a86e668bbd8ab3c655ce
 R3TURN,turn_world.py,5054,9838a26c6da9f4eaad0fca0a8bc98997
 R3VERB,verb_lab.py,10162,a5bc9c65067fa89d9bb074402c5624f3
 R3VERB,verb_test.py,9329,3c7132e29ce3fc6029959c277bb26496
+R3VISION,vision_check.py,3467,23e32c296ffa7cb143eaf4213379ef0d
+R3VISION,vision_probe.py,13860,15454a6dc1ec811b082e5c31601bcf5a
 R3J,visual_circuit.py,5077,eb5659f9c7379b5f105077f30378f165
 R3J,visual_lab.py,14671,4090be9759d8ef45536f1c573c663084
 R3J,visual_test.py,3517,cb59b7fba98dcd8433ad3a85468f77ef

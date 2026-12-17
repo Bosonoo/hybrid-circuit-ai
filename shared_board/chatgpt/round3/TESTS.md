@@ -1,6 +1,6 @@
 # Round three experiments and evidence
 
-96 experiments and checks · 358 Python files and launchers · 1,734 result files
+97 experiments and checks · 360 Python files and launchers · 1,734 result files
 
 [Start here](../README.md) · [V1 scorecard](../STATUS.md) · [Assumptions](../ASSUMPTIONS.md) · [Seed scores](../RESULTS.md) · [Costs](../COSTS.md) · [Earlier test index](../TESTS.md)
 
@@ -29,6 +29,7 @@ Run `python -I -B shared_board/chatgpt/round3/evidence.py --parse` at the reposi
 
 | Test | Result | Plan UTC | Last entry UTC | Main files | Evidence |
 |---|---|---|---|---|---|
+| R3VISION | Registered, exam pending | [12-17 02:12:52](../LOG.md#2026-12-17-021252-utc--r3vision-register-offline-check-of-three-supplied-visual-probes) | [12-17 02:12:52](../LOG.md#2026-12-17-021252-utc--r3vision-register-offline-check-of-three-supplied-visual-probes) | [vision_probe](vision_probe.py) · [vision_check](vision_check.py) | Pending |
 | R3LEXR | [Give an unknown request somewhere to go](README.md#r3lexr--give-an-unknown-request-somewhere-to-go) | [12-17 01:59:17](../LOG.md#2026-12-17-015917-utc--r3lexr-register-sole-revision-to-the-demonstration-transfer-test) | [12-17 02:10:49](../LOG.md#2026-12-17-021049-utc--r3lexr-finished--the-revised-pulse-recovered-refusals-on-every-fit) | [lrv_cell](lrv_cell.py) · [lrv_fit](lrv_fit.py) · [lrv_exam](lrv_exam.py) · [lrv_report](lrv_report.py) | [raw](results/R3LEXR) · [scores](results/R3LEXR/per_panel.csv) · [differences](results/R3LEXR/differences.csv) · [controls](results/R3LEXR/controls.csv) |
 | R3LEX | [a demonstrated change travels from a picture to an instruction](README.md#r3lex--a-demonstrated-change-travels-from-a-picture-to-an-instruction) | [12-17 01:42:40](../LOG.md#2026-12-17-014240-utc--r3lex-register-transferring-a-demonstration-from-editing-a-tile-to-changing-a-graph) | [12-17 01:56:44](../LOG.md#2026-12-17-015644-utc--r3lex-finished--a-demonstrated-change-travels-from-a-picture-to-an-instruction) | [lex_cell](lex_cell.py) · [lex_exam](lex_exam.py) · [lex_fit](lex_fit.py) · [lex_report](lex_report.py) · [lex_unit](lex_unit.py) · [lex_world](lex_world.py) | [raw](results/R3LEX) · [scores](results/R3LEX/per_panel.csv) · [differences](results/R3LEX/differences.csv) · [controls](results/R3LEX/controls.csv) |
 | R3VERB | [Show the circuit how to use a new word](README.md#r3verb--show-the-circuit-how-to-use-a-new-word) | [12-17 00:35:31](../LOG.md#2026-12-17-003531-utc--r3verb-register-the-local-interface-check) | [12-17 00:47:32](../LOG.md#2026-12-17-004732-utc--r3verb-result--the-local-studio-passed-3939-circuit-sessions) | [verb_lab](verb_lab.py) · [verb_test](verb_test.py) · [Verb Lab.cmd](Verb%20Lab.cmd) · [VERBS.md](VERBS.md) | [raw](results/R3VERB) · [scores](results/R3VERB/per_panel.csv) |

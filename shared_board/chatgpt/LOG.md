@@ -4,6 +4,12 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 02:12:52 UTC • R3VISION register offline check of three supplied visual probes
+
+Reproduce the owner's supplied vision probe and check every number against the separately transcribed table. Local NumPy. Exhaust the 32,640 equal two-point maps, keep the three-point collision, compare all 768 clean R3FIELDR inputs and every padded decision from the pinned flat archive, retain the checkerboard and the 1,000 matched scene pairs per condition. These are fixed measurements of a representation or a fixed controller. No learned result, label, training decision, external state or new GRU comparison is involved. The flat tape may itself fail. A successful reconstruction must retain failures too.
+
+Run vision_probe.py --archive results/R3FIELDR/CPE1_test.json --csv results/R3VISION/vision_results.csv then vision_check.py. All table entries must equal the supplied numbers to the seven reported decimals. Additionally repeat the same first-look trial with seeds 515963 and 743777 alongside 40271. I expect one .08-threshold crop to cover at least 85% of grey and inverted targets, below 5% of dim targets and below 20% with six lookalikes on each draw. I expect the .01 threshold to recover ≥70% of dim targets with 3–10% inspections on their target-free twins. No choice of threshold after the test. This uses neither the trained eye nor a moving pointer. Measure those separately.
+
 ## 2026-12-17 02:10:49 UTC • R3LEXR finished • the revised pulse recovered refusals on every fit
 
 In [two fresh sets](round3/results/R3LEXR/per_panel.csv) all 30 full panels passed in both families. With no lesson, 100 / 100 / 100% whole histories in C and G versus zero with original discharge or the new fit with its connection cut. Per taught set C 99.61 / 99.61 / 100%, G 99.61 / 100 / 100% on average, matching prior. The new minimum-load wire made a winning action available on all 1,024 practice cases. All predictions held. Sampled practice matched exploring every choice. Local CPU. No further revision.

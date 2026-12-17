@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3ZOOM](round3/results/R3ZOOM/per_panel.csv) Estimate size and invert the lens. At 17 pixels C 190/190/187, G 186/190/185 of 192, up from C 21/16/20 and G 30/16/28. At 13 pixels C 126/130/125, G 124/128/86. All reduced panels failed.
+
 - [R3ROLE](round3/results/R3ROLE/per_panel.csv) Learned local word context from practice occurrences. With both names also taught as actions, 0 to C 190/192/192, G 192/192/192 out of 192 in each main frame. All six fell to zero with an intervening article.
 
 - [R3GUIDER](round3/results/R3GUIDER/per_panel.csv) predicted the view from adjacent pen choices and reused that pen to verify a match. C 190/190/190 and G 190/185/187 out of 192 complete visits on grid, off grid, reversed and lookalike sets. At 17 instead of 15 pixels C 11/19/6 and G 15/23/5.

@@ -8,6 +8,27 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3ZOOM • Larger pictures worked. Shrinking them still caused false refusals.
+
+[Registered checks](results/R3ZOOM/decisions.csv) · [All landings and reports](results/R3ZOOM/per_panel.csv) · [Eye](zoom_cell.py) · [Scene generator](zoom_world.py)
+
+**30 of 60 primary panels passed.** New screens, identical R3GUIDER weights. The entries are complete visits out of 192 for seeds 1 / 2 / 3. Each visit needs nine reports with names and pen plans, three graph decisions and three correct landings. The table compares a fixed 15-pixel lens and a choice of five sizes. Every arm gets the same sample budget.
+
+| Condition | C fixed | C zoom | G fixed | G zoom |
+|---|---|---|---|---|
+| normal | 190 / 190 / 187 | 190 / 190 / 187 | 186 / 190 / 185 | 186 / 190 / 185 |
+| enlarged | 21 / 16 / 20 | 190 / 190 / 187 | 30 / 16 / 28 | 186 / 190 / 185 |
+| reduced | 3 / 0 / 0 | 126 / 130 / 125 | 2 / 0 / 0 | 124 / 128 / 86 |
+| mixed | 6 / 8 / 3 | 163 / 157 / 157 | 3 / 2 / 2 | 152 / 147 / 132 |
+| twin | 6 / 6 / 3 | 161 / 150 / 151 | 3 / 2 / 2 | 152 / 145 / 130 |
+| nearest | 0 / 0 / 0 | 2 / 1 / 0 | 0 / 0 / 0 | 1 / 0 / 0 |
+
+All six fits retained the original 15-pixel totals at 17. Zoom gained at least 49.65 landing points over fixed on 17 and at least 59.72 on 13. At 13, all six fits chose the right size on their first sharp view every time and selected the required location on 99.65%. Yet the hand reached just 74.31–86.11%. Interpolation threw information away. The original demand for all six pen heights from the restored crop often closed the gate on a good location. The inverse still beat ordinary resizing by at least 18.75 points on reduced and mixed.
+
+The hope for most mixed panels was wrong. Just 4/12 mixed and 2/12 mixed with close twins passed, with zero of 12 reduced and zero of 12 diagnostic nearest. There was **no five-point advantage for choosing a new scale at each look**. A single choice based on the strongest coarse coincidence matched all mixed landings and was within 1.39 points on twins. Each request seeks one object. On these screens the best coarse match was usually it. Keeping the local scale unchanged during refinement worked similarly.
+
+Each size estimate costs comparisons at all 16 phases. Local search uses a 32 by 32 plane made by reading all pixels and six 23 by 23 sharp samples. One 124,192-byte state. Bilinear optics, five supplied sizes, blue marks, separated objects, greyscale background, static scene, supplied steering law, same criteria and observations as R3GUIDER. The matched GRU shares the same search and memory. No trained scaling perception, reading or device control shown.
+
 ## R3ROLE • A word can name the picture and tell us what to do
 
 [All panels](results/R3ROLE/per_panel.csv) · [Paired differences](results/R3ROLE/differences.csv) · [Use of context](role_cell.py) · [Examiners](role_report.py)

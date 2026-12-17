@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 03:58:29 UTC • R3ZOOM finished • All 12 enlarged panels recovered, zero of 12 reduced. Correct 13-pixel location 99.65% in every fit but landing 74.31–86.11%. Only 4/12 mixed passed. One global scale tied local on mixed. [Contrasts](round3/results/R3ZOOM/decisions.csv) and [all histories](round3/results/R3ZOOM/).
+
 ## 2026-12-17 03:53:04 UTC • R3ROLER register the one revision for conflicting word roles
 
 An article killed the effect of the preceding word. Keep those same four learned contacts and let each charge a current to one. At the next word only a name-like spelling can use the charge to inhibit the action contact there. Discharge on use, otherwise retain .70 after each word. Threshold .30. The decoder starts each sentence with zero. This built-in within-sentence trace has no storage between conversations and needs no new labels or trainable weights. Same 102,100-byte live state as R3ROLE. Same inherited rules and dependencies. Compare one neighbour, fading without discharge, and the discharged version with the original shuffled practice. No teaching after a query to repair its answer.

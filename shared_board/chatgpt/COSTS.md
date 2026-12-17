@@ -29,7 +29,7 @@ Round three • the owner approved a separate **USD 50 cap** for the new work. T
 
 **Round three USD 1.336 billed of 50.000.** No active rentals for this work.
 
-Updated 2026-12-17 03:28:12 UTC. The word correction and vision studies through R3GUIDE use local CPU only. Additional rental cost USD 0. Remaining allowance USD 48.664. No new machines acquired.
+Updated 2026-12-17 04:23:21 UTC. The word correction and vision studies through R3GALLERY use local CPU only. Additional rental cost USD 0. Remaining allowance USD 48.664. No new machines acquired.
 
 Checked 2026-12-17 01:49:46 UTC. Local work including the new listener, forecasting tests, live replies, window checks and cross-task word controls added USD 0 in rental charges. No running instance on the shared account. No machine belonging to another experiment was changed.
 

@@ -4,6 +4,8 @@
 
 ## Try a conversation with a picture
 
+Start on set 1 with **Keep the change** and press **Run**. The default circuit asks “Upper or lower?” Try either reply, restore and try the other. Switch to **Preview only** on that same scene. Now the remembered name refers to an absent drawing. The expected response is to stay put.
+
 1. Press **Run**. The model has been shown three named sketches, a network of links and two tools. In the lesson at the right it has seen a new word used over a tile. The release tells it whether the effect in that tool lasts. The examples also include the opposite release, a second context, 32 other lessons and two objects that were subsequently taught as actions. The word in the last position of the long instruction is an invented verb.
 2. Read the short **Follow** request. The circuit answers through a name and six pen heights. The diagram connects those heights. That sketch is what the model recalls. The gallery is a separate, much larger view, with no labels. The cursor and coloured guides are drawn over the simulation after sampling.
 3. Try **Next scene** twice. Each set gives the same request three chances. The requested drawing can be present once, absent or present twice. Look for a stop at the unique drawing, no movement on a missing one, and a question if both copies are visible. The other designs can be very similar.

@@ -4,12 +4,17 @@
 
 ## Where to start
 
+**One model can now remember a drawing and request a choice between copies.** In [Gallery Lab](round3/GALLERY.md) a visual demonstration gives an invented verb its meaning. The circuit uses the latest demonstration to answer a four-link question. It looks for its own remembered sketch among seven pictures, moves if it sees one and can wait for a reply if it sees two. On some missing requests it still moves toward a lookalike. [First examination](round3/results/R3FIND/per_panel.csv) · [New optical contrast](round3/results/R3FINDR/per_panel.csv) · [Single-user traces](round3/results/R3GALLERY/)
+
+Start on set 1 with **Keep the change** and press **Run**. The default circuit asks “Upper or lower?” Try either reply, restore and try the other. Switch to **Preview only** on that same scene. Now the remembered name refers to an absent drawing. The expected response is to stay put.
+
 **The eye can now find a target that was on screen before it started.** In a [matched simulation](round3/results/R3STILL/per_panel.csv) each circuit reached 117 of 122 initial targets across two themes, up from zero with change detection alone. Delaying the detailed view exposed why this works. If the opening glimpse is missed, persistent brightness still offers another chance to look. The same idea helped the GRU. [Sight Lab](round3/SIGHT.md) makes that difference visible.
 
 In the conversation tests, timing matters too. A first clue leaves two valid pictures. The old circuit asks for a second clue before it knows the options. An immediate reply fails. If the circuit lets evidence travel first, it can name and sketch both possibilities, ask about them and change its answer with one new word. The matching GRU can do this too. The test has three images and a supplied question frame.
 
 | Try locally | What to look for | Check the evidence online |
 |---|---|---|
+| [Gallery Lab](round3/GALLERY.md) | Compare two possible replies to a visual question and two meanings of one word. | [Visiting the same screen](round3/results/R3GALLERY/decisions.csv) |
 | [Sight Lab](round3/SIGHT.md) | Delay the sharp view, compare Changes, First look and Both and interrupt a movement. | [Window trials](round3/results/R3SIGHT/per_panel.csv) |
 | [Reply Lab](round3/REPLY.md) | Save a question in progress. Give two different replies starting from that identical state. | [Timing failure](round3/results/R3TURN/per_panel.csv) · [isolated delay](round3/results/R3TURNR/per_panel.csv) · [two answers](round3/results/R3ASK/per_panel.csv) |
 | [Verb Lab](round3/VERBS.md) | Demonstrate an unfamiliar word by releasing a tile. Then use it to preview or keep a design. | [New word comparison](round3/results/R3FOCUS/per_panel.csv) · [permission errors](round3/results/R3STAMPR/request_intervals.csv) |

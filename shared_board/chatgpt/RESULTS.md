@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3GALLERY](round3/GALLERY.md) A single-visitor demonstration. Restored all 536 two-way questions exactly. Mixed C 24/24/24, G 24/23/24, bicubic C and G 24/23/24 of 24. C2 mistook one missing picture. All 12 primary panels passed.
+
 - [R3FINDR](round3/results/R3FINDR/per_panel.csv) Compare each recalled pen plan with 30 close alternatives. Bicubic C 188/188/190, G 188/186/190 of 192. All primary duplicate replies correct but new errors on missing targets. 35/48 panels passed.
 
 - [R3FIND](round3/results/R3FIND/per_panel.csv) Learn whether to ask using the two strongest hypotheses. Mixed 0/1/2 cases and both replies C 190/190/190, G 188/192/190 out of 192. Extra bicubic C 82/98/92, G 106/114/108. Too many early moves.

@@ -8,6 +8,25 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3GALLERY • Try both replies to the same visual question
+
+[How to open Gallery Lab](GALLERY.md) · [Windows launcher](Gallery%20Lab.cmd) · [Regraded visits](results/R3GALLERY/per_panel.csv) · [Decisions](results/R3GALLERY/decisions.csv) · [Raw traces](results/R3GALLERY/)
+
+Start on set 1 with **Keep the change** and press **Run**. The default circuit asks “Upper or lower?” Try either reply, restore and try the other. Switch to **Preview only** on that same scene. Now the remembered name refers to an absent drawing. The expected response is to stay put. [The first two histories](results/R3GALLERY/CPE1_test.json) record those exact examples.
+
+**All 12 primary panels passed.** These are small single-visitor checks, each with 12 new sets and both possible orders of opposed lessons. Counts show complete visits out of 24. A visit includes eight structured reports, three graph decisions, all three visual cases and both replies when an answer is needed. The two filters and two controls share the same sets.
+
+| Comparison | Circuit 1 / 2 / 3 | GRU 1 / 2 / 3 |
+|---|---|---|
+| Original, mixed | 24 / 24 / 24 | 24 / 24 / 24 |
+| Nearby, mixed | 24 / 24 / 24 | 24 / 23 / 24 |
+| Original, bicubic | 13 / 14 / 17 | 16 / 20 / 19 |
+| Nearby, bicubic | 24 / 23 / 24 | 24 / 23 / 24 |
+
+Every prediction held. In the nearby comparison every unique and two-answer test passed. The circuit missed a missing picture in set 12, preview, bicubic, C2. G2 also made errors on missing pictures. All 536 questions across both methods replayed the first reply exactly after the alternative. The hidden Tk window passed checks of text layout, button responses and question restoration at three sizes. The Windows command ran successfully with default paths.
+
+One R3FINDR circuit or matched GRU with the same 124,208 live bytes, weights and inherited assumptions. One current visitor. The simulator has restart and reply bookmarks for the person using it. No ensemble or external answer data in the policy. The diagram is a visualization of six predicted heights. The simulated pointer is separate. Keep the failed R3FINDR absence checks on record alongside this small demonstration.
+
 ## R3FINDR • Thirty nearby sketches let the circuit recognize both copies, with a cost
 
 [Registered comparisons](results/R3FINDR/differences.csv) · [All panels](results/R3FINDR/per_panel.csv) · [Projection and margin](nearby_cell.py)

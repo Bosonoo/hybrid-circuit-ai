@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 04:23:21 UTC • R3GALLERY finished • All 12 primary panels passed. All 536 questions across both modes replayed the first reply exactly. Mixed C 24/24/24 and G 24/23/24, bicubic C and G 24/23/24 of 24. One missing case failed for C2, as expected. Default Windows launcher and three hidden layouts checked. [Window](round3/GALLERY.md), [scores](round3/results/R3GALLERY/per_panel.csv).
+
 ## 2026-12-17 04:19:43 UTC • R3GALLERY register an interactive single-visitor check
 
 Open the same optical and word circuit as R3FINDR. Present only one person's stream to the model at a time. For a fixed question, restore the state immediately before looking and change the arrangement of drawings. For a duplicate request, let a person choose either answer, restore the question and try again. Changing the lesson starts the matched timeline with the two first-tool releases in the opposite order. Visual checks compare the old and relative signals on identical looks. The lesson order changes the answer, while the same gallery is used. This measures the integration and the window's actual stepping code. The nearby-sketch comparison already missed registered absence gates. No retraining or attempt to change those results.

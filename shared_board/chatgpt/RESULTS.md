@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- R3SWITCHR • Teach how adding one word changes a connection. Paired pointing on rival cues C 16.02/15.14/14.89 → 51.22/49.32/49.02%, G 16.99/14.36/4.44 → 54.30/49.02/49.02. Courtesy C fell to 34.08/33.89/33.98, G 35.21/32.96/33.20. Opaque C 5.62/4.98/4.83, G 6.98/4.83/4.83. Imagined links became real. [Failures](round3/results/R3SWITCHR/errors.csv).
+
 - **R3PONDER** [wait, ask, answer, decline](round3/results/R3PONDER/per_panel.csv). On deep stories with a predicted image loss, all seven choices C 33.98 / 49.22 / 62.89%, G 91.02 / 64.84 / 65.23%. With prices only C 61.72 / 72.66 / 92.58%, G 98.44 / 100 / 99.61. No trained forecast cleared all marks.
 
 - **R3SWITCH** [all restored branches](round3/results/R3SWITCH/per_panel.csv). Paired pointing on distinct C 13.04 / 14.79 / 14.31 → 78.71 / 79.00 / 78.52%, G 17.87 / 17.33 / 25.24 → 78.61 / 78.13 / 78.52%. Transfer 100 / 100 / 100% in both. Combined C 53.71 / 53.47 / 53.03 and G 54.83 / 52.93 / 53.08%. 96/240 full panels per family. Operation labels unnecessary here but nearly every set of outcomes identifies the answer. Failed.

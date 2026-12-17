@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 01:15:16 UTC • R3SWITCHR finished, gains on competing words, regression on courtesy
+
+[Scores](round3/results/R3SWITCHR/per_panel.csv) and [errors](round3/results/R3SWITCHR/errors.csv) agree across all six fits on the incorrect effects. No panel passed everything. On rivals, C paired pointing 16.02 / 15.14 / 14.89% → 51.22 / 49.32 / 49.02%, G 16.99 / 14.36 / 4.44 → 54.30 / 49.02 / 49.02. On courtesy C 48.54 / 49.12 / 49.22 → 34.08 / 33.89 / 33.98, G 48.63 / 47.95 / 48.34 → 35.21 / 32.96 / 33.20. Cost of a mistaken premise can be disproportionate. Every change fit wrote two imagined connections on courtesy and three forbidden links on rivals. All still took accept and reject as forward instead of opposing actions. As expected, gains above 20 for C and above five versus match on rivals, failure on opaque. Wrong about courtesy passing 90%. No more revisions of this comparison. Local only.
+
 ## 2026-12-17 01:13:17 UTC • R3REASON register a local, inspectable version of the new response rule
 
 Use Reason Lab.cmd and reason_lab.py with --test for layout, keyboard and button paths, state files, invalid input and damaged state. Run reason_exam.py locally for the independent numerical check in all six joint fits with no fitting or model choice. Same frozen R3TURN. External display uses Room with seeds 378042–378049, unseen names and RGB cards, familiar wording, four links. Label the four actions in the UI. Pressing Run authorizes up to eight more beats and stops at the first non-wait. A manual step forces a beat. The name and sketch show only on report. Captions are supplied, no generated speech. Model and snapshots stay local. No desktop access.

@@ -6,6 +6,41 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3SWITCHR • Inserting a word sometimes changes what the circuit does
+
+**Mixed, fails the transfer gate.** On instructions with competing words, C went from 15.35% paired pointing to 49.85% and G from 11.93% to 50.78%. On the polite variants C went from 48.96% to 33.98%. This was the only revision to R3SWITCH. Keep the earlier entrance as a reference. An apparent fix for one form of interference caused another. None of 864 panels cleared all the original gates.
+
+[Contact and fit](rival_cell.py) · [held grammar and exam](rival_exam.py) · [offline grader](rival_report.py) · [panels](results/R3SWITCHR/per_panel.csv) · [differences](results/R3SWITCHR/differences.csv) · [intervals](results/R3SWITCHR/intervals.csv) · [command scores](results/R3SWITCHR/commands.csv) · [every misread command](results/R3SWITCHR/errors.csv)
+
+The only training evidence is the original recorded R3SWITCH outcomes for each legal intervention. Base uses the signed linear response to spelling and regional word currents. Match compares the regional pattern with practice patterns by squared cosine weighted by word rarity, takes the strongest per effect and keeps .02 of the base response. Change adds a contact learnt from pairs of practice patterns differing by one extra word. It moves activation between their successful effects. Two such pairs with one operand, ten with two. Both new variants store 18,142 extra coefficients. The hand-built candidate effects, relative word regions, spelling and character alphabet, inherited camera, propagation and competitors remain. No extra state or operation labels at inference. No hidden second answerer.
+
+Seed 1 / 2 / 3, percentages averaged over the 16 panels in each row and seed. Each panel has 128 opposed pairs on new worlds. Pair point requires both readings right. Pair all adds the name, six pen choices, ambiguity and redirection on both halves. The final two columns show individual trials. Two salts 101573 and 819691, depths 1/4, silent gaps 0/32, early and late changes. Each set has 38 held phrasings and the two original camera forms.
+
+| Fit | Task | pair_point | pair_all | ambiguity | replace |
+|---|---|---|---|---|---|
+| Cbase | courtesy | 48.54 / 49.12 / 49.22 | 47.27 / 47.27 / 47.27 | 60.55 / 58.2 / 60.11 | 100 / 100 / 100 |
+| Cbase | rivals | 16.02 / 15.14 / 14.89 | 9.03 / 9.72 / 9.52 | 70.02 / 73.85 / 74.41 | 80.37 / 80.57 / 78.91 |
+| Cbase | opaque | 5.62 / 4.98 / 4.83 | 4.69 / 4.69 / 4.74 | 93.19 / 97.97 / 98.75 | 100 / 100 / 100 |
+| Cmatch | courtesy | 34.08 / 33.89 / 33.98 | 28.71 / 29.69 / 29.83 | 55.62 / 54.83 / 57.15 | 100 / 100 / 100 |
+| Cmatch | rivals | 13.53 / 12.79 / 12.74 | 10.25 / 10.4 / 10.06 | 96.83 / 98.29 / 98.36 | 80.27 / 80.57 / 79.1 |
+| Cmatch | opaque | 5.62 / 4.98 / 4.83 | 4.69 / 4.69 / 4.74 | 93.19 / 97.97 / 98.75 | 100 / 100 / 100 |
+| Cchange | courtesy | 34.08 / 33.89 / 33.98 | 28.71 / 29.69 / 29.83 | 55.62 / 54.83 / 57.15 | 100 / 100 / 100 |
+| Cchange | rivals | 51.22 / 49.32 / 49.02 | 34.33 / 35.16 / 34.96 | 85.74 / 92.43 / 93.55 | 80.27 / 80.57 / 79.1 |
+| Cchange | opaque | 5.62 / 4.98 / 4.83 | 4.69 / 4.69 / 4.74 | 93.19 / 97.97 / 98.75 | 100 / 100 / 100 |
+| Gbase | courtesy | 48.63 / 47.95 / 48.34 | 47.27 / 47.27 / 47.27 | 70.21 / 78.76 / 62.89 | 100 / 100 / 100 |
+| Gbase | rivals | 16.99 / 14.36 / 4.44 | 8.2 / 9.03 / 3.13 | 68.04 / 74.41 / 90.28 | 72.85 / 79.69 / 79.1 |
+| Gbase | opaque | 6.98 / 4.83 / 4.83 | 4.64 / 4.74 / 4.74 | 92.26 / 98.75 / 98.75 | 100 / 100 / 100 |
+| Gmatch | courtesy | 35.21 / 32.96 / 24.51 | 28.17 / 29.83 / 20.31 | 64.53 / 75.98 / 51.86 | 100 / 100 / 100 |
+| Gmatch | rivals | 14.11 / 12.74 / 8.94 | 9.13 / 10.35 / 6.4 | 96.12 / 98.36 / 88.79 | 72.85 / 79.88 / 79.39 |
+| Gmatch | opaque | 6.98 / 4.83 / 4.83 | 4.64 / 4.74 / 4.74 | 92.26 / 98.75 / 98.75 | 100 / 100 / 100 |
+| Gchange | courtesy | 35.21 / 32.96 / 33.2 | 28.17 / 29.83 / 29.83 | 64.53 / 75.98 / 59.38 | 100 / 100 / 100 |
+| Gchange | rivals | 54.3 / 49.02 / 49.02 | 29.35 / 35.01 / 34.67 | 81.91 / 93.55 / 93.55 | 72.85 / 79.88 / 79.3 |
+| Gchange | opaque | 6.98 / 4.83 / 4.83 | 4.64 / 4.74 / 4.74 | 92.26 / 98.75 / 98.75 | 100 / 100 / 100 |
+
+Change gets 36/38 individual courtesy operations right, 35/38 rivals and 29/38 opaque in every fit. Examine the failures. “Imagine that … follows …” and “suppose that … points to …” wrote real links on courtesy. “Do not go to … from …”, “ignore this path from … to …” and “please skip the route from … to …” wrote links on rivals. On opaque, none of the six learned to distinguish what to do for accept versus reject. The ordered character path separates their inputs but both actions still point forward.
+
+My prediction that C would gain at least 20 points on rivals was right in each seed. Change beat match there by much more than five. Failure on new undefined verbs was expected. I was wrong about ≥90% on courtesy. The regression is over 14 points in each C fit, far above the allowed two. On CPU run `python rival_cell.py`, `python rival_exam.py`, then `python rival_report.py`. The last command just needs the public outcomes and source.
+
 ## R3PONDER • A correct answer can be ready while the circuit still waits
 
 **Failed.** On four-link problems with familiar instructions, every fitted body had the right pointer, three letters and six drawing choices by tick eight. The new J circuit elected to keep waiting through the deadline on 20.31 / 18.42 / 10.16% of individual decisions. It did not issue a wrong physical report in those deep panels. That still leaves only 33.98 / 49.22 / 62.89% of worlds entirely right. Matched J GRU 91.02 / 64.84 / 65.23%. A policy-only GRU reached 98.44 / 100 / 99.61%. The circuit is behind on this choice.

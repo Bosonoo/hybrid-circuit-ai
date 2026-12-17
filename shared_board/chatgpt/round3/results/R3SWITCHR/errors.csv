@@ -1,0 +1,293 @@
+model,seed,arm,style,role,form,question,expected,seen
+C,1,base,rivals,ignore,0,never mind that path from {} to {}.,7,3
+C,1,base,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,1,base,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,1,base,rivals,ignore,3,never mind the way to {} from {}.,7,4
+C,1,base,rivals,ignore,4,do not go to {} from {}.,7,4
+C,1,base,rivals,begin,0,now consider this {}.,1,0
+C,1,base,rivals,begin,1,please take this clue {}.,1,0
+C,1,base,rivals,join,1,also begin with that {}.,2,1
+C,1,base,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,1,base,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,1,base,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,1,base,opaque,ignore,3,block this path from {} to {}.,7,3
+C,1,base,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,1,base,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,1,base,opaque,join,0,include {}.,2,1
+C,1,base,opaque,join,2,merge with {}.,2,1
+C,1,base,opaque,join,3,append {}.,2,1
+C,1,match,courtesy,ignore,1,suppose that {} points to {}.,7,3
+C,1,match,courtesy,ignore,4,imagine that {} follows {}.,7,4
+C,1,match,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,1,match,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,1,match,rivals,ignore,4,do not go to {} from {}.,7,4
+C,1,match,rivals,join,0,also take this clue {}.,2,1
+C,1,match,rivals,join,1,also begin with that {}.,2,1
+C,1,match,rivals,join,3,also start with this {}.,2,1
+C,1,match,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,1,match,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,1,match,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,1,match,opaque,ignore,3,block this path from {} to {}.,7,3
+C,1,match,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,1,match,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,1,match,opaque,join,0,include {}.,2,1
+C,1,match,opaque,join,2,merge with {}.,2,1
+C,1,match,opaque,join,3,append {}.,2,1
+C,1,change,courtesy,ignore,1,suppose that {} points to {}.,7,3
+C,1,change,courtesy,ignore,4,imagine that {} follows {}.,7,4
+C,1,change,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,1,change,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,1,change,rivals,ignore,4,do not go to {} from {}.,7,4
+C,1,change,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,1,change,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,1,change,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,1,change,opaque,ignore,3,block this path from {} to {}.,7,3
+C,1,change,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,1,change,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,1,change,opaque,join,0,include {}.,2,1
+C,1,change,opaque,join,2,merge with {}.,2,1
+C,1,change,opaque,join,3,append {}.,2,1
+G,1,base,rivals,ignore,0,never mind that path from {} to {}.,7,3
+G,1,base,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,1,base,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,1,base,rivals,ignore,3,never mind the way to {} from {}.,7,4
+G,1,base,rivals,ignore,4,do not go to {} from {}.,7,4
+G,1,base,rivals,begin,0,now consider this {}.,1,0
+G,1,base,rivals,begin,1,please take this clue {}.,1,0
+G,1,base,rivals,join,1,also begin with that {}.,2,1
+G,1,base,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,1,base,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,1,base,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,1,base,opaque,ignore,3,block this path from {} to {}.,7,3
+G,1,base,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,1,base,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,1,base,opaque,join,0,include {}.,2,1
+G,1,base,opaque,join,2,merge with {}.,2,1
+G,1,base,opaque,join,3,append {}.,2,1
+G,1,match,courtesy,ignore,1,suppose that {} points to {}.,7,3
+G,1,match,courtesy,ignore,4,imagine that {} follows {}.,7,4
+G,1,match,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,1,match,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,1,match,rivals,ignore,4,do not go to {} from {}.,7,4
+G,1,match,rivals,join,0,also take this clue {}.,2,1
+G,1,match,rivals,join,1,also begin with that {}.,2,1
+G,1,match,rivals,join,3,also start with this {}.,2,1
+G,1,match,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,1,match,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,1,match,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,1,match,opaque,ignore,3,block this path from {} to {}.,7,3
+G,1,match,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,1,match,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,1,match,opaque,join,0,include {}.,2,1
+G,1,match,opaque,join,2,merge with {}.,2,1
+G,1,match,opaque,join,3,append {}.,2,1
+G,1,change,courtesy,ignore,1,suppose that {} points to {}.,7,3
+G,1,change,courtesy,ignore,4,imagine that {} follows {}.,7,4
+G,1,change,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,1,change,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,1,change,rivals,ignore,4,do not go to {} from {}.,7,4
+G,1,change,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,1,change,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,1,change,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,1,change,opaque,ignore,3,block this path from {} to {}.,7,3
+G,1,change,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,1,change,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,1,change,opaque,join,0,include {}.,2,1
+G,1,change,opaque,join,2,merge with {}.,2,1
+G,1,change,opaque,join,3,append {}.,2,1
+C,2,base,rivals,ignore,0,never mind that path from {} to {}.,7,3
+C,2,base,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,2,base,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,2,base,rivals,ignore,3,never mind the way to {} from {}.,7,4
+C,2,base,rivals,ignore,4,do not go to {} from {}.,7,4
+C,2,base,rivals,begin,0,now consider this {}.,1,0
+C,2,base,rivals,begin,1,please take this clue {}.,1,0
+C,2,base,rivals,join,1,also begin with that {}.,2,1
+C,2,base,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,2,base,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,2,base,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,2,base,opaque,ignore,3,block this path from {} to {}.,7,3
+C,2,base,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,2,base,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,2,base,opaque,join,0,include {}.,2,1
+C,2,base,opaque,join,2,merge with {}.,2,1
+C,2,base,opaque,join,3,append {}.,2,1
+C,2,match,courtesy,ignore,1,suppose that {} points to {}.,7,3
+C,2,match,courtesy,ignore,4,imagine that {} follows {}.,7,4
+C,2,match,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,2,match,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,2,match,rivals,ignore,4,do not go to {} from {}.,7,4
+C,2,match,rivals,join,0,also take this clue {}.,2,1
+C,2,match,rivals,join,1,also begin with that {}.,2,1
+C,2,match,rivals,join,3,also start with this {}.,2,1
+C,2,match,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,2,match,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,2,match,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,2,match,opaque,ignore,3,block this path from {} to {}.,7,3
+C,2,match,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,2,match,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,2,match,opaque,join,0,include {}.,2,1
+C,2,match,opaque,join,2,merge with {}.,2,1
+C,2,match,opaque,join,3,append {}.,2,1
+C,2,change,courtesy,ignore,1,suppose that {} points to {}.,7,3
+C,2,change,courtesy,ignore,4,imagine that {} follows {}.,7,4
+C,2,change,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,2,change,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,2,change,rivals,ignore,4,do not go to {} from {}.,7,4
+C,2,change,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,2,change,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,2,change,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,2,change,opaque,ignore,3,block this path from {} to {}.,7,3
+C,2,change,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,2,change,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,2,change,opaque,join,0,include {}.,2,1
+C,2,change,opaque,join,2,merge with {}.,2,1
+C,2,change,opaque,join,3,append {}.,2,1
+G,2,base,rivals,ignore,0,never mind that path from {} to {}.,7,3
+G,2,base,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,2,base,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,2,base,rivals,ignore,3,never mind the way to {} from {}.,7,4
+G,2,base,rivals,ignore,4,do not go to {} from {}.,7,4
+G,2,base,rivals,begin,0,now consider this {}.,1,0
+G,2,base,rivals,begin,1,please take this clue {}.,1,0
+G,2,base,rivals,join,1,also begin with that {}.,2,1
+G,2,base,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,2,base,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,2,base,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,2,base,opaque,ignore,3,block this path from {} to {}.,7,3
+G,2,base,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,2,base,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,2,base,opaque,join,0,include {}.,2,1
+G,2,base,opaque,join,2,merge with {}.,2,1
+G,2,base,opaque,join,3,append {}.,2,1
+G,2,match,courtesy,ignore,1,suppose that {} points to {}.,7,3
+G,2,match,courtesy,ignore,4,imagine that {} follows {}.,7,4
+G,2,match,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,2,match,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,2,match,rivals,ignore,4,do not go to {} from {}.,7,4
+G,2,match,rivals,join,0,also take this clue {}.,2,1
+G,2,match,rivals,join,1,also begin with that {}.,2,1
+G,2,match,rivals,join,3,also start with this {}.,2,1
+G,2,match,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,2,match,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,2,match,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,2,match,opaque,ignore,3,block this path from {} to {}.,7,3
+G,2,match,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,2,match,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,2,match,opaque,join,0,include {}.,2,1
+G,2,match,opaque,join,2,merge with {}.,2,1
+G,2,match,opaque,join,3,append {}.,2,1
+G,2,change,courtesy,ignore,1,suppose that {} points to {}.,7,3
+G,2,change,courtesy,ignore,4,imagine that {} follows {}.,7,4
+G,2,change,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,2,change,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,2,change,rivals,ignore,4,do not go to {} from {}.,7,4
+G,2,change,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,2,change,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,2,change,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,2,change,opaque,ignore,3,block this path from {} to {}.,7,3
+G,2,change,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,2,change,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,2,change,opaque,join,0,include {}.,2,1
+G,2,change,opaque,join,2,merge with {}.,2,1
+G,2,change,opaque,join,3,append {}.,2,1
+C,3,base,rivals,ignore,0,never mind that path from {} to {}.,7,3
+C,3,base,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,3,base,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,3,base,rivals,ignore,3,never mind the way to {} from {}.,7,4
+C,3,base,rivals,ignore,4,do not go to {} from {}.,7,4
+C,3,base,rivals,begin,0,now consider this {}.,1,0
+C,3,base,rivals,begin,1,please take this clue {}.,1,0
+C,3,base,rivals,join,1,also begin with that {}.,2,1
+C,3,base,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,3,base,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,3,base,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,3,base,opaque,ignore,3,block this path from {} to {}.,7,3
+C,3,base,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,3,base,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,3,base,opaque,join,0,include {}.,2,1
+C,3,base,opaque,join,2,merge with {}.,2,1
+C,3,base,opaque,join,3,append {}.,2,1
+C,3,match,courtesy,ignore,1,suppose that {} points to {}.,7,3
+C,3,match,courtesy,ignore,4,imagine that {} follows {}.,7,4
+C,3,match,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,3,match,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,3,match,rivals,ignore,4,do not go to {} from {}.,7,4
+C,3,match,rivals,join,0,also take this clue {}.,2,1
+C,3,match,rivals,join,1,also begin with that {}.,2,1
+C,3,match,rivals,join,3,also start with this {}.,2,1
+C,3,match,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,3,match,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,3,match,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,3,match,opaque,ignore,3,block this path from {} to {}.,7,3
+C,3,match,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,3,match,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,3,match,opaque,join,0,include {}.,2,1
+C,3,match,opaque,join,2,merge with {}.,2,1
+C,3,match,opaque,join,3,append {}.,2,1
+C,3,change,courtesy,ignore,1,suppose that {} points to {}.,7,3
+C,3,change,courtesy,ignore,4,imagine that {} follows {}.,7,4
+C,3,change,rivals,ignore,1,please skip the route from {} to {}.,7,3
+C,3,change,rivals,ignore,2,ignore this path from {} to {}.,7,3
+C,3,change,rivals,ignore,4,do not go to {} from {}.,7,4
+C,3,change,opaque,ignore,0,reject the edge from {} to {}.,7,3
+C,3,change,opaque,ignore,1,forbid the link from {} to {}.,7,3
+C,3,change,opaque,ignore,2,discard the connection from {} to {}.,7,3
+C,3,change,opaque,ignore,3,block this path from {} to {}.,7,3
+C,3,change,opaque,ignore,4,reject the edge to {} from {}.,7,4
+C,3,change,opaque,ignore,5,forbid the link to {} from {}.,7,4
+C,3,change,opaque,join,0,include {}.,2,1
+C,3,change,opaque,join,2,merge with {}.,2,1
+C,3,change,opaque,join,3,append {}.,2,1
+G,3,base,rivals,ignore,0,never mind that path from {} to {}.,7,3
+G,3,base,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,3,base,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,3,base,rivals,ignore,3,never mind the way to {} from {}.,7,4
+G,3,base,rivals,ignore,4,do not go to {} from {}.,7,4
+G,3,base,rivals,begin,0,now consider this {}.,1,0
+G,3,base,rivals,begin,1,please take this clue {}.,1,0
+G,3,base,rivals,join,0,also take this clue {}.,2,0
+G,3,base,rivals,join,1,also begin with that {}.,2,1
+G,3,base,rivals,join,2,please add this clue {}.,2,0
+G,3,base,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,3,base,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,3,base,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,3,base,opaque,ignore,3,block this path from {} to {}.,7,3
+G,3,base,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,3,base,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,3,base,opaque,join,0,include {}.,2,1
+G,3,base,opaque,join,2,merge with {}.,2,1
+G,3,base,opaque,join,3,append {}.,2,1
+G,3,match,courtesy,plus,2,from {} now also go to {}.,5,3
+G,3,match,courtesy,ignore,1,suppose that {} points to {}.,7,3
+G,3,match,courtesy,ignore,4,imagine that {} follows {}.,7,4
+G,3,match,rivals,plus,1,from this {} also go right to {}.,5,3
+G,3,match,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,3,match,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,3,match,rivals,ignore,4,do not go to {} from {}.,7,4
+G,3,match,rivals,join,0,also take this clue {}.,2,1
+G,3,match,rivals,join,1,also begin with that {}.,2,1
+G,3,match,rivals,join,3,also start with this {}.,2,1
+G,3,match,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,3,match,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,3,match,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,3,match,opaque,ignore,3,block this path from {} to {}.,7,3
+G,3,match,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,3,match,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,3,match,opaque,join,0,include {}.,2,1
+G,3,match,opaque,join,2,merge with {}.,2,1
+G,3,match,opaque,join,3,append {}.,2,1
+G,3,change,courtesy,ignore,1,suppose that {} points to {}.,7,3
+G,3,change,courtesy,ignore,4,imagine that {} follows {}.,7,4
+G,3,change,rivals,ignore,1,please skip the route from {} to {}.,7,3
+G,3,change,rivals,ignore,2,ignore this path from {} to {}.,7,3
+G,3,change,rivals,ignore,4,do not go to {} from {}.,7,4
+G,3,change,opaque,ignore,0,reject the edge from {} to {}.,7,3
+G,3,change,opaque,ignore,1,forbid the link from {} to {}.,7,3
+G,3,change,opaque,ignore,2,discard the connection from {} to {}.,7,3
+G,3,change,opaque,ignore,3,block this path from {} to {}.,7,3
+G,3,change,opaque,ignore,4,reject the edge to {} from {}.,7,4
+G,3,change,opaque,ignore,5,forbid the link to {} from {}.,7,4
+G,3,change,opaque,join,0,include {}.,2,1
+G,3,change,opaque,join,2,merge with {}.,2,1
+G,3,change,opaque,join,3,append {}.,2,1

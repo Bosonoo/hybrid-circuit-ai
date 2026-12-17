@@ -8,6 +8,28 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3LOOK • Knowing where to look saved about three ticks. Knowing where it had looked let it finish.
+
+[Decisions](results/R3LOOK/decisions.csv) · [Every control](results/R3LOOK/per_panel.csv) · [Raw visits](results/R3LOOK/) · [Eye](look_cell.py) · [Scenes](look_world.py)
+
+Show a new 4 by 4 badge once. Then ask for the corresponding button among seven, twice with different samples on identical screens. A third sample is absent but shares its mean with a visible badge. The practice screens had four buttons. The exact test patterns were excluded from practice. Two sets of 128 triplets in each of four styles give 1,024 paired decisions and 1,024 absence tests **per fit**. Repeated layouts across fits and corresponding day and night variants are deliberate controls.
+
+Every C and G landed correctly on both choices in **1,024/1,024** pairs and stayed still on **1,024/1,024** absent samples. All 48 main panels met their floors. First-step cue swaps and fourth-step restores agree exactly. On the varied screens the learned inspection beat the best of the four registered simple or scrambled controls by 81.25–85.94 percentage points on the first view. Correct with a single look meant an arrival after 14.96 ticks on average versus 17.92 for strongest tone and 19.32 for random. Both controls also got every pair eventually. The learned advantage is speed.
+
+| Per fit, two salts and both polarities | C1 / C2 / C3 | G1 / G2 / G3 |
+|---|---|---|
+| Correct first view, varying mean | 100 / 100 / 100% | 100 / 100 / 100% |
+| Same measure, one branch taught | 100 / 100 / 100% | 100 / 100 / 100% |
+| Same measure, scrambled credit | 10.45 / 5.27 / 9.77% | 12.70 / 5.08 / 12.40% |
+| Correct first view, all means identical | 14.94 / 15.72 / 13.57% | 14.75 / 11.72 / 14.75% |
+| Views for that harder case | 3.98 / 4.02 / 3.96 | 3.99 / 4.05 / 4.01 |
+| Hard pairs without the recent-site trace | 0 / 0 / 0% | 0 / 0 / 0% |
+| Hard wrong choices if released on coarse cues | 85.06 / 84.28 / 86.43% | 85.25 / 88.28 / 85.25% |
+
+**Counterfactual training did not earn its extra cost.** I expected at least one miss on the five-point comparison. The gain was zero on every varied panel. Training on just one forced outcome per scene and a hand-written calibrated mean comparison both tied the full method. Exactly equal averages leave no information in the coarse signal to distinguish the seven. No single-step selector can solve this uniformly from that signal. With 10 available inspections, an engineered fading trace at visited coordinates lets even a random selector exhaust the possibilities. Its absence defeated the greedy selector. Without fine verification all six fits moved on every absent request. Cursor-only failed by construction because every valid button starts far from the pointer.
+
+One live state of 16,461 bytes, two local contacts in the same transition, 2,626 learned parameters in each family. The R3STILL marker contact uses extra candidate labels. The second contact sees coarse currents and learns from whether the same hand came within a pixel after a forced inspection. The ten alternatives exist in training. Geometry, polarity, cue timing, registered cue, point brake and a literal comparison of the 16 badge samples are supplied. No learned equivalence of rotated or scaled patterns. A focus uses 256 sharp samples or 576 for the cursor control. The marker generator and checker agree on screen alignment. This cannot establish reading on a real desktop, independently learned permission, an advantage over the GRU or a need for a learned world model.
+
 ## R3SIGHT • A live view can recover from a late sample and a changed destination
 
 [Open Sight Lab](SIGHT.md) · [Scored visits](results/R3SIGHT/per_panel.csv) · [All continuations](results/R3SIGHT/)

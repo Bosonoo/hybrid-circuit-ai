@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3LOOK](round3/results/R3LOOK/per_panel.csv) asked the hand to teach a second focus on seven new badges. C and G each 1,024/1,024 pairs in seeds 1/2/3. Identical means cut first views to C 14.94/15.72/13.57%, G 14.75/11.72/14.75%. With no trace of past looks, hard pairs 0/0/0. No extra gain from training ten alternatives.
+
 - [R3SIGHT](round3/results/R3SIGHT/per_panel.csv) kept the image available after a late sample, then changed it at tick 11. In day and night C and G each settled on both alternatives 11/11/11 out of 12. Delayed single glance 0/0/0. Faint pairs 0/0/0. [Try it](round3/SIGHT.md).
 
 - [R3BIND](round3/results/R3BIND/per_panel.csv) Which row belongs to the supplied column after viewing two points? Close paired layouts with xy C 92.79 / 96.52 / 83.10%, G 97.84 / 98.81 / 93.45%. Normalized correlation all 100% then zero complete triples. Ten explicit locations 100 / 100 / 100% both families through six points, zero full twelve-point groups.

@@ -89,6 +89,18 @@ def read(item,device="cpu"):
     return d
 
 
+def position(cfg,done):
+    # Per-lane simulated ticks in this phase. The state also stores the
+    # time within the current world. A cached loss performs no new tick.
+    if cfg.stage=="move":
+        return 0
+    if cfg.stage.startswith("rehearse_"):
+        if done%250:
+            raise ValueError("Rehearsal checkpoints require a table refresh boundary")
+        return done//250*8*cfg.ticks
+    return done*cfg.ticks
+
+
 def save(folder,model,optim,sched,ctx,scene,cfg,done,source_hash,traces):
     stop=folder/f"u{done:06}.pt"
     tmp=stop.with_suffix(".part")
@@ -96,7 +108,7 @@ def save(folder,model,optim,sched,ctx,scene,cfg,done,source_hash,traces):
         raise FileExistsError(stop.name)
     obj=dict(stamp=cfg.stamp(),config=dataclasses.asdict(cfg),step=done,
              model=model.state_dict(),optimizer=optim.state_dict(),scheduler=sched.state_dict(),
-             ctx=ctx,scene=scene,stream_position=done*cfg.ticks,random=rng(cfg.device),
+             ctx=ctx,scene=scene,stream_position=position(cfg,done),position_schema=2,random=rng(cfg.device),
              release=release.MANIFEST,sources=source_hash,traces=traces)
     with tmp.open("xb") as fh:
         torch.save(obj,fh)

@@ -14,12 +14,13 @@ import torch
 import contract as io
 from companion import State, Circuit
 from core import Charge
+from clocked import Shared, Sample
 from sensor import Vision
 from world import TeacherState, Scenes
 from runtime import Context, tensors
 import release
 
-RECORDS = [State, Charge, Vision, io.Body, TeacherState, Scenes, Context]
+RECORDS = [Shared, Sample, State, Charge, Vision, io.Body, TeacherState, Scenes, Context]
 
 
 def initialise(seed):

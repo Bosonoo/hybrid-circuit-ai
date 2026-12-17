@@ -43,6 +43,13 @@ def main():
             cli.error("Use resume for continuation or --warm to start a new phase")
         if args.action=="resume" and args.warm:
             cli.error("Use one checkpoint")
+        if args.action=="resume":
+            import checkpoint as ck
+            stage=ck.read(args.checkpoint)["config"]["stage"]
+            if stage=="move":
+                import move_fit
+                move_fit.learn(args)
+                return
         import trainer
         trainer.train(args)
     else:

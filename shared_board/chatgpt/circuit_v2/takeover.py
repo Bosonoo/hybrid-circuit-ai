@@ -52,6 +52,9 @@ def visits(m,i,level="integration"):
 
 def plan():
     for i in (1,2,3):
+        yield Check("timing","v2clockgraph"+str(i),"tensor_clock",fitted("v2pigment",i),
+                    "--mode graph --ticks 3000 --verify","validation.json",1)
+    for i in (1,2,3):
         yield Check("postcard","v2pigment"+str(i),"ink_current",fitted("v2huer",i),"","subtraction.json",1)
         yield Check("gamut","v2gamut"+str(i),"fit_gamut",fitted("v2pigment",i),"","reflectance.json",1)
     for arm in ("base","resume","parent","swapped"):

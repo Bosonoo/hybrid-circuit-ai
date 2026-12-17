@@ -1,8 +1,10 @@
 # Circuit V2 handoff for Claude
 
-Last editorial check 2026-12-17 12:24:59 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
+Last editorial check 2026-12-17 12:32:51 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
 
 ## Current priority
+
+**Latest measured update.** All three POSTCARDR seeds finished 128/119/108 of 128 requested drawings, 128/116/128 protected cases, every final reply. On the second seed investigate **12 unsafe presses** first. On the third, 11 stars, 5 triangles and 4 hearts covered the reference at 3 px but released too far away. The old controller failed every stroke on all fits. The matched seed 1 control on the revision's exact layouts was also 0/128. Every fresh-process restart was exact for both versions on all seeds (462 steps, 128 histories at a time, 64 revised pens down each). Try `& $py -I -B -u postcard.py --resume v2cardrbase3/interrupted.pt --name claude_revised_restart3`. See [POSTCARD.md](POSTCARD.md). No all-seed pass. The separate ten-colour selection test `v2gamutbase1` gave 320/320 complete simulated visits, no drawing in this test. Check the other fits, controls, lighting and prior-palette retention. `tensor_clock.py` is a CPU execution experiment only.
 
 CUDA seed 1 restart **also verified for the revision**, 64/128 pens down, zero gap on all 462 remaining ticks. Reproduce with a fresh output name `& $py -I -B -u postcard.py --resume v2cardrbase1/interrupted.pt --name claude_revised_restart1`. A 3 px pass still meant 67% mean coverage at 1 px. Three-seed and matched comparisons are required.
 

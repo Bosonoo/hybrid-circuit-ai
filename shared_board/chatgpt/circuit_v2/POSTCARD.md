@@ -39,3 +39,19 @@ Use [the environment setup](HANDOFF_FOR_CLAUDE.md) and new directory names for r
 In the revised first seed there were 64/64 whole opposite pairs, 128/128 complete protected histories, 256/256 final replies and no safety intervention. The fresh layouts need a paired comparison. At one pixel the stray rate was still 34.9%. This is a limited outline test, no evidence of human-like motion or original composition.
 
 The first GPU restart on the revision restored 64 pens in mid-stroke at tick 578. All 128 streams, 462 remaining ticks, first ten, final ink, key tape, body, random state and numerical activity agreed exactly in a fresh process. The initial uncorrected GPU fit 1 also restored exactly, including its wrong endpoints. Fit 2 restored exactly too but all 128 original strokes failed, with 79 extra edge failures and 49 endpoint misses. It incorrectly chose an absent colour on 17 histories. Replay cannot certify the quality of an action. Use [the measurements](metrics/postcards.csv), [restart table](metrics/restart.csv) and [the registrations](LEDGER.md) for later results.
+
+## Three independent fits
+
+The parent saw the same light as the simulator. In grey, the model instead saw equal red and blue in the marks. The revised circuit sees the painted frame unchanged and attenuates expected pigment in the motion input. Original and grey share the old layouts. Revised trials use the second, independently drawn set. Only compare against `v2cardrparent` for a matched estimate on those worlds.
+
+| Seed | Original strokes /128 | Grey diagnostic /128 | Revised strokes /128 | Both colours /64 | Protected /128 | Final answers /256 | Mean error on release | Coverage at 1 px | Stray at 1 px |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 0 | 128 | 128 | 64 | 128 | 256 | 0.567 px | 67.0% | 34.9% |
+| 2 | 0 | 118 | 119 | 58 | 116 | 256 | 0.857 px | 69.0% | 35.1% |
+| 3 | 0 | 101 | 108 | 49 | 128 | 256 | 1.018 px | 87.1% | 14.2% |
+
+Every revised fit selected 128/128 valid colours, read all 256 messages scored by this task and achieved 100% mean coverage with no stray at 3 px. The failures are important. Seed 2 released too far from the endpoint on eight stars and one triangle. Its other 12 failures were presses on unavailable colours. Seed 3 missed the release location for 11 stars, five triangles and four hearts. More accurate lines by the one-pixel measure did not guarantee a good release. There was no support for the prediction that an open stroke would spoil final typing.
+
+A fresh GPU process recovered the first bank per seed, for both versions. Each restart compared the 462 remaining ticks on 128 histories. All six comparisons were exact including keys, ink and final state. Initially 52, 39 and 19 pens were still down. After the revision 64 per seed were down. This is an in-simulator restart. Never send a saved held level to a physical device.
+
+The seed 1 matched comparison completed 0/128 without attenuation versus 128/128 with it on the same unseen layouts. The three-seed gate fails on protected cases and drawing. The eight shape families were trained or specified in advance. A withheld size and wording do not make a new picture family.

@@ -754,6 +754,35 @@
    "ticks": 10000
   }
  ],
+ "v2ticktestgraph1": {
+  "attempts": 0,
+  "drift": 0.0,
+  "elapsed": 2.0696355999971274,
+  "endurance": false,
+  "first": 100.0,
+  "hits": 1,
+  "host": {
+   "median": 14.803900005063042,
+   "missed": 9,
+   "n": 125,
+   "over40": 0,
+   "p95": 21.33626001304947,
+   "p99": 25.873788017779596,
+   "worst": 26.59350002068095
+  },
+  "including_render": {
+   "median": 15.563199995085597,
+   "missed": 12,
+   "n": 125,
+   "over40": 0,
+   "p95": 22.50056000193581,
+   "p99": 26.897652003681294,
+   "worst": 27.946900023380294
+  },
+  "including_wakeup": null,
+  "last": 100.0,
+  "quiet": 0
+ },
  "v2tiny": {
   "checkpoint": "v2tiny/u000012.pt",
   "first": {

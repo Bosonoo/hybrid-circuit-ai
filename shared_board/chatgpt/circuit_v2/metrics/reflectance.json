@@ -53,5 +53,115 @@
   "updates": 0,
   "usd": 0,
   "verified": true
+ },
+ {
+  "checkpoint": "v2gamut2/u000250.pt",
+  "coefficients": 18432,
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "parent": "v2pigment2/u000250.pt",
+  "per_stream": 320,
+  "run": "v2gamut2",
+  "seconds": 191.37099970001145,
+  "seed": 2,
+  "sha256": "bb68a5bef1017bf4442b079a85e92b0930e814a759b7dd8ca48f32e5288f9ffb",
+  "solves": 1,
+  "training": {
+   "mean": 3.7149629861232825e-06,
+   "n": 256,
+   "within40": 256,
+   "worst": 1.9694556613103487e-05
+  },
+  "turns": [
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   },
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   }
+  ],
+  "updates": 0,
+  "usd": 0,
+  "verified": true
+ },
+ {
+  "checkpoint": "v2gamut3/u000250.pt",
+  "coefficients": 18432,
+  "dimensions": {
+   "active_legacy": 5009543,
+   "additions": 414515,
+   "state": {
+    "charges": 8242,
+    "contact": 1373,
+    "held": 69,
+    "page": 50,
+    "recent": 512,
+    "retina": 6420,
+    "slow": 2160
+   },
+   "stored": 5228203,
+   "trainable": 313731
+  },
+  "parent": "v2pigment3/u000250.pt",
+  "per_stream": 320,
+  "run": "v2gamut3",
+  "seconds": 179.67179069999838,
+  "seed": 3,
+  "sha256": "e210b314c2041153cb1461600d2a6a6c9406cdd43b62bbbdfe9cdf437b988d50",
+  "solves": 1,
+  "training": {
+   "mean": 3.5343950912647415e-06,
+   "n": 256,
+   "within40": 256,
+   "worst": 2.2450907636084594e-05
+  },
+  "turns": [
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   },
+   {
+    "button": 0,
+    "complete": 128,
+    "motion": 0,
+    "seen": 128,
+    "stuck": 0,
+    "typed": 128,
+    "wrong": 0
+   }
+  ],
+  "updates": 0,
+  "usd": 0,
+  "verified": true
  }
 ]

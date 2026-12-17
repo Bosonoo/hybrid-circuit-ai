@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- **R3STAMP** [word to drawing](round3/results/R3STAMP/per_panel.csv) and [guard failure](round3/results/R3STAMP/guards.csv). Frozen lesson plus design state. Complete opposite pairs C 64 / 64 / 64, G 63 / 56 / 64 of 64. Swapping the lesson reversed the target. Prohibited edits left a lasting change 50 / 50 / 50% in both, so failed overall.
+
 - [R3FRESH](round3/results/R3FRESH/per_panel.csv) • 8,192 histories, seeds 4–8 in order. CD new pairs 38.67 / 33.98 / 17.38 / 33.79 / 29.30%, GD 24.80 / 25.78 / 30.08 / 26.95 / 28.71%. No primary passes. Prediction added 2.97 points in C and 0.51 in G averaged over these seeds.
 
 - [R3SEEK](round3/results/R3SEEK/per_panel.csv) • Change just two verb spellings to familiar ones. CD paired 25.20 / 38.09 / 31.84 → 99.41 / 99.41 / 99.22%, GD 32.42 / 25.98 / 24.80 → 99.80 / 99.80 / 99.02. Changing just the stamps or badges moved at most 1.18 points. Privileged word selection helped only when corrected at both ends.

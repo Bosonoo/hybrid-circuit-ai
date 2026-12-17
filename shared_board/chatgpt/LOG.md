@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:26:17 UTC • R3STAMP result • the word reached the pen, but the refusal did not
+
+[Primary](round3/results/R3STAMP/per_panel.csv) passed 36/36 panels. Each circuit seed got 64/64 pairs all the way to exact ink, compared with 63 / 56 / 64 for the GRU. Same held visitors across seeds. Exchange of A lesson rows alone redirected both fits to donor goals. Both exchange and cut dropped original paired trips to zero. I underestimated the live circuit and two GRU seeds and was wrong to expect false matches after cut. The [four guard tests](round3/results/R3STAMP/guards.csv) passed only 12/48 panels. As predicted, over 30% of prohibitions left a lasting error. All six fits acted on every do-not instruction, hypothetical and past question, writing on 50% of each. Unknown verbs caused no writes. The combined gate failed. The spot opens an edit too easily. Keep this in simulation. No new rental.
+
 ## 2026-12-17 00:23:27 UTC • R3HEAR reproducibility note
 
 Added the [standalone NumPy version](round3/jepa_circuit_probe.py) with the requested flags. Both invocation modes worked. The 28 embedded rows matched the first 28 of the 92 full rows. All names, measurements, values and counts match the original independent public recount in order. No new fit, decision, prediction or charge.

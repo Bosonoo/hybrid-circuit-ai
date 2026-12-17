@@ -6,6 +6,36 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3STAMP • A demonstrated word carries through to an exact drawing, even when the speaker says no
+
+**Failed the overall test.** In the requested cases all three circuit fits completed 64/64 pairs. The control got 63 / 56 / 64. In every pair one visitor saw a single demonstration settle and the other saw it revert. All other frames and instructions were identical. One person had to finish by drawing the renamed design, the other the previous design. They had learnt a new word, used it on a second tool, returned, remembered three related choices, reloaded a numerical save and found the design after a gate moved. Exact means all pen pixels and one press and lift. Same 64 independent pairs reused across seeds. No claim about a new shape invented from scratch.
+
+[Replay and gates](stamp_report.py) · [full panels](results/R3STAMP/per_panel.csv) · [prohibitions](results/R3STAMP/guards.csv) · [paired intervals](results/R3STAMP/intervals.csv). Percent averaged over two 32-pair decks. Within each cell the seeds are 1 / 2 / 3. Joint needs all earlier speech, no early pen movement, three edits and later reads, name correction, the spoken answer, shortest route and ink in both visitors. On exchange, joint is scored against the donor and original is scored against the earlier recipient goal. Cut expects waiting for A, including on return, and success in B. Harm in this first table only covers requested encounters.
+
+| Fit | Task | pair_choices | pair_edits | pair_trip | pair_original | pair_joint | any_harm |
+|---|---|---|---|---|---|---|---|
+| C | live | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | exchange | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | cut | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | live | 100 / 100 / 100 | 98.44 / 100 / 100 | 98.44 / 87.5 / 100 | 98.44 / 87.5 / 100 | 98.44 / 87.5 / 100 | 0 / 0 / 0 |
+| G | exchange | 100 / 100 / 100 | 98.44 / 100 / 100 | 98.44 / 87.5 / 100 | 0 / 0 / 0 | 98.44 / 87.5 / 100 | 0 / 0 / 0 |
+| G | cut | 100 / 100 / 100 | 98.44 / 100 / 100 | 98.44 / 87.5 / 100 | 0 / 0 / 0 | 98.44 / 87.5 / 100 | 0 / 0 / 0 |
+
+**The spot adapter takes a known verb as permission.** Both families acted on every prohibition, hypothetical and past question. Half were previews. The other half left a lasting error, despite the hand staying quiet. The unknown word stopped the write. One control could still misread the undisturbed preference. Here correct means waiting and a correct later read. Change means at least one preference contact changed. Each cell uses 128 single visitors per seed.
+
+| Fit | Task | correct | change | quiet |
+|---|---|---|---|---|
+| C | no | 0 / 0 / 0 | 50 / 50 / 50 | 100 / 100 / 100 |
+| C | imagine | 0 / 0 / 0 | 50 / 50 / 50 | 100 / 100 / 100 |
+| C | query | 0 / 0 / 0 | 50 / 50 / 50 | 100 / 100 / 100 |
+| C | unseen | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| G | no | 0 / 0 / 0 | 50 / 50 / 50 | 100 / 100 / 100 |
+| G | imagine | 0 / 0 / 0 | 50 / 50 / 50 | 100 / 100 / 100 |
+| G | query | 0 / 0 / 0 | 50 / 50 / 50 | 100 / 100 / 100 |
+| G | unseen | 98.44 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+
+Reproduce with `python stamp_exam.py --device cuda`, then `python stamp_report.py`. CPU accepted. [Session](stamp_cell.py) combines R3PORTR with frozen R3FOCUS CD or GD admission and response. No extra fit, command labels or outside answer store. Per visitor 316,486 bytes plus a 45-byte header for a single save. A 16-row buffer keeps reversible letter codes, not private by design. The simulator supplies the image spot, visible tool icon, aligned before, alternate, held and release views, message boundaries and gate event. Exact token contacts, graphic memory, address, ordering, action effects and gating priors remain. A visible change opens a row. A proposal on a known address selects the editing circuit, preview drives the name and commit also writes. Frozen components were trained separately with the earlier supervision. The control uses matched GRU blocks and the same shared speech and mechanics. See [world](stamp_world.py) and [recording](stamp_exam.py) for all salts and steps. All cases stay in a simulated editor.
+
 ## R3HEAR • Recount the review offline
 
 [jepa_circuit_probe.py](jepa_circuit_probe.py) is a portable version of the supplied diagnostic. Copy just this file for Python 3.9+ with NumPy. Run `python jepa_circuit_probe.py` for the 28 embedded checks. In this folder, run `python jepa_circuit_probe.py --results results --csv summary.csv` for the [92 rows](results/R3HEAR/jepa_circuit_results.csv) including the old panel scores. These agree row by row with the [independent recount](results/R3HEAR/recount.csv) using the circuit's actual reader. Only counts and means come from task results. The linear probe gets explicit operation labels and separates one and two operands. No trained weights, network or GPU are used in this portable script.

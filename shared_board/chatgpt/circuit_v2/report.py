@@ -553,7 +553,33 @@ def incidents():
         output("near.csv",near)
 
 
+def reading_checks():
+    light=[]
+    for path in sorted(DATA.glob("v2unshade*/optical.json")):
+        d=read(path.relative_to(DATA).as_posix())
+        for r in d["rows"]:
+            light.append(dict(run=path.parent.name,seed=d["seed"],
+                **subset(r,"face practice n positions all_clear clean_hits prior updated enabled rescued lost bad_completion ties")))
+    if light:
+        output("masked_light.csv",light)
+    selected=[]
+    for name in ("v2repeat*","v2*light"):
+        for path in sorted(DATA.glob(name+"/v2*.json")):
+            if path.stem=="settings":
+                continue
+            d=json.loads(path.read_bytes())
+            if not (d.get("selected") is True and "compare" in d):
+                continue
+            read(path.relative_to(DATA).as_posix())
+            selected.append(dict(run=path.parent.name,**subset(d,"model seed source selected attempts applied"),
+                **subset(d["summary"],"n read selected_count effects complete violation"),
+                **{"changes_"+k:v for k,v in subset(d["compare"],"heard read choice proposed_ticks down up complete wrong_applied").items()}))
+    if selected:
+        output("repeat_light.csv",selected)
+
+
 def report():
+    reading_checks()
     pilots()
     continuous()
     vision()

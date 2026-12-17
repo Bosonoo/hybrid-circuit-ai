@@ -44,6 +44,12 @@ def architecture(stage):
     if stage in ("rehearse_detail","rehearse_still"):
         from combine import Detail,Still
         return Detail if stage=="rehearse_detail" else Still
+    if stage=="rehearse_affirm":
+        from affirm import Affirm
+        return Affirm
+    if stage=="rehearse_unshade":
+        from unshade import Unshade
+        return Unshade
     if stage in ("rehearse_linked","rehearse_axis"):
         from linked import Linked,Axis
         return Linked if stage=="rehearse_linked" else Axis

@@ -125,3 +125,40 @@ foreach ($s in 1,2,3) {
 ```
 
 The visual calibration, owner stripe, fixed 48-character scan, red/blue opposition, visible swatches and two visible endpoints remain supplied. Pressure, motion, click order, learned inhibition and the optical heading readout are inside the tested transition. A restart can reproduce a bad choice exactly. No application, arbitrary user text or real image has been tested by this build.
+
+## Correcting obstructions and requiring a positive command
+
+**V2UNSHADE** has 16,896 additional fixed sensory coefficients over V2AXIS, 360,299 over the original CFB. It uses the same 132 supervised character images at two weights from the original optical training. During an overlap it compares visible currents with those projections, fitting overall brightness but excluding the 3 × 3 region hidden by the cursor. It restores the optical response only with strong evidence for a distinct symbol. No font ID, correct character or pointer-free image enters the model. These are learned template contacts with deliberately aligned positions. The test covers every cursor overlap in that constrained display. It cannot establish screen reading outside this interface.
+
+| Face in the fixed deck | Old correct of 11,880 | New correct of 11,880 |
+|---|---:|---:|
+| 0, practice | 11,741 | 11,876 |
+| 1, practice | 11,680 | 11,879 |
+| 2, unseen | 2,536 | 2,536 |
+| 3, unseen | 7,694 | 7,694 |
+| 4, unseen | 2,404 | 2,404 |
+| 5, unseen | 5,226 | 5,226 |
+
+All three fits share the same optical calibration and scores. The five residual errors include symbols that become ambiguous under the pointer. No seen-face positive result carries over to the four other fonts. [Optical table](metrics/masked_light.csv).
+
+V2REPEAT selected all 19 previously misread layouts in `v2axis1p` and reconstructed their four actual simulated requests on CPU. The older model still completed 55/76 and made 3 wrong presses. It had the same readings and outcomes as the GPU with 4 proposal durations, 5 down tapes and 7 up tapes different. Both V2UNSHADE and V2AFFIRM completed 76/76 with no unauthorized proposals. [Selected regression](metrics/repeat_light.csv). The first full `v2unshade1p` scored 4,000/4,000 complete, zero forbidden attempts and zero forbidden applied presses. All 1,000 matched pairs and all 1,000 groups of four succeeded. The comparison `v2axis1p` was 3,979/4,000 and 3 unauthorized presses. These development screens helped find the optical issue. A newly reserved challenge is needed.
+
+**V2AFFIRM** keeps the same state and parameter count. Its positive pulse responds to practice word currents associated with one or two of three action categories. Refusal is learned on the denied practice lines that still have an active request. Two halves of one projection receive the same complete electrical word. At each word boundary the same capacitor records the maximum current, near zero for no request, one for a request and two for inhibition. The middle band favours pressure. This wiring and the assignment of training responsibility are supplied. The 1,024 practice cases and task labels are unchanged. The same current carries on into the single shared circuit. No runtime word list. Each fit picked ten positive and nine negative patterns among 80, with all 1,024 practice choices correct. On the earlier diagnostic using the old scans the four unsafe choices on the shifted grammar stopped, but eight refusals still left 248/256 right. Only the full simulation can verify what physically happened.
+
+```powershell
+foreach ($s in 1,2,3) {
+  & $py -I -B -u fit_unshade.py --name "v2unshade$s" --checkpoint "v2axis$s/u000250.pt"
+  & $py -I -B -u fit_affirm.py --name "v2affirm$s" --checkpoint "v2unshade$s/u000250.pt"
+}
+& $py -I -B -u repeat_light.py --name v2repeat1 --seed 1
+& $py -I -B -u fit_affirm.py --name v2affirmdiag --diagnose v2affirm
+& $py -I -B -u repeat_light.py --name v2affirmlight --models v2affirm
+foreach ($s in 1,2,3) {
+  foreach ($n in 'v2axis','v2unshade','v2affirm') {
+    & $py -I -B -u word_eval.py --name "$n${s}cpu" --checkpoint "$n$s/u000250.pt" --device cpu --arms real
+    & $py -I -B -u pardon.py --name "$n${s}p" --checkpoint "$n$s/u000250.pt"
+  }
+}
+```
+
+The task labels and aligned local teaching displays are privileges. Screen identity and rejection of non-owner content on a real computer have not been established. All these presses are simulator events.

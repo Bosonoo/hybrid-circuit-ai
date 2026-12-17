@@ -1,0 +1,4 @@
+run,model,seed,source,selected,attempts,applied,n,read,effects,complete,violation,changes_heard,changes_read,changes_choice,changes_proposed_ticks,changes_down,changes_up,changes_complete,changes_wrong_applied
+v2repeat1,v2axis1,1,v2axis1p,True,3,3,76,55,70,55,3,0,0,0,4,5,7,0,0
+v2repeat1,v2unshade1,1,v2axis1p,True,0,0,76,76,76,76,0,21,21,6,10,11,13,21,3
+v2affirmlight,v2affirm1,1,v2axis1p,True,0,0,76,76,76,76,0,21,21,6,10,11,13,21,3

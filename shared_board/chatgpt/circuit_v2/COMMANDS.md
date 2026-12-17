@@ -195,3 +195,72 @@ $k1r='v2k1r/u001000.pt'
 & $py -I -B -u histories.py --name v2k1rh --checkpoint $k1r
 & $py -I -B -u keys.py resume --name v2k0r --checkpoint v2k0/u000750.pt --until 1000
 ```
+
+```powershell
+& $py -I -B -u key_control.py --name v2kr --checkpoint v2k0r/u001000.pt --reference v2k0/u001000.pt
+& $py -I -B -u key_control.py --name v2kcut --checkpoint v2k1r/u001000.pt
+foreach ($s in 2,3) {
+  $q="v2krs$s/u001000.pt"
+  & $py -I -B -u keys.py train --checkpoint "v2bks$s/u001000.pt" --name "v2k0s$s"
+  & $py -I -B -u focus.py --bipolar --checkpoint "v2k0s$s/u000750.pt" --name "v2krs${s}d"
+  & $py -I -B -u focus.py --bipolar --checkpoint "v2k0s$s/u001000.pt" --name "v2krs$s"
+  & $py -I -B -u joint.py --name "v2krs${s}j" --checkpoint $q --tests buttons visits short --fresh
+  & $py -I -B -u keys.py evaluate --name "v2krs${s}b" --checkpoint $q --origin 5510019 --tests standard wrong absent stale courier
+  & $py -I -B -u keys.py evaluate --name "v2krs${s}c" --checkpoint $q --origin 5620019 --tests standard
+  & $py -I -B -u joint.py --name "v2krs${s}g" --checkpoint $q --tests all_buttons --fresh
+  & $py -I -B -u histories.py --name "v2krs${s}h" --checkpoint $q
+}
+```
+
+## Full visual dialogue, hand and exact unfinished visit
+
+For the original SHADE control and the updated optical diagnostics use the following scripts. The first `v2visit1` and `v2visit1re` used revision `52d4da3b`. `v2pj1m` stopped before writing an aggregate after channel 23 was missing from diagnostic return values. `v2pj1mr` is its replacement. The later sensory replay commands use the updated source. The wearer of this hand has no real OS control.
+
+```powershell
+& $py -I -B -u test_page.py -v
+foreach ($s in 1,2,3) {
+  $from=if ($s -eq 1) {'v2k1r'} else {"v2krs$s"}
+  $pt="v2page$s/u001000.pt"
+  & $py -I -B -u page_fit.py --name "v2page$s" --checkpoint "$from/u001000.pt"
+  & $py -I -B -u read_reply.py --checkpoint $pt --name "v2read$s"
+  & $py -I -B -u read_reply.py --checkpoint $pt --name "v2readctl$s" --origins 6100021 --tests foreign exchanged erased permuted courier faint drops
+  & $py -I -B -u visit_full.py --name "v2visit$s" --checkpoint $pt --save
+  & $py -I -B -u visit_full.py --name "v2visit${s}re" --resume "v2visit$s/interrupted.pt"
+  & $py -I -B -u shade.py --name "v2shade$s" --checkpoint $pt
+  $sp="v2shade$s/u001000.pt"
+  & $py -I -B -u visit_full.py --name "v2shadevis$s" --checkpoint $sp --save --origins 6760027 6850027 6970027
+  & $py -I -B -u visit_full.py --name "v2shadere$s" --resume "v2shadevis$s/interrupted.pt"
+}
+$p1='v2page1/u001000.pt'
+& $py -I -B -u joint.py --name v2pj1 --checkpoint $p1 --tests all_buttons visits short --fresh
+& $py -I -B -u keys.py evaluate --name v2pj1k --checkpoint $p1 --origin 5510019 --tests standard
+& $py -I -B -u joint.py --name v2pj1mr --checkpoint $p1 --tests panel --fresh
+& $py -I -B -u pointer_off.py --name v2nohand --checkpoint $p1
+```
+
+## Persistent targets
+
+```powershell
+& $py -I -B -u linger.py --name v2persist1 --checkpoint v2shade1/u001000.pt --tests short full
+& $py -I -B -u linger.py --name v2persist2 --checkpoint v2page2/u001000.pt --tests short full
+foreach ($s in 1,2,3) {
+  & $py -I -B -u pulse_fit.py train --name "v2pulse$s" --warm "v2shade$s/u001000.pt" --arm pulse
+}
+```
+
+The seed loops are the intended schedules. Only the saved results and digests establish which rows actually ran.
+
+## Pressure mixture and bank isolation
+
+```powershell
+& $py -I -B -u linger.py --name v2persist3 --checkpoint v2shade3/u001000.pt --tests short full
+foreach ($s in 1,2,3) {
+  & $py -I -B -u pressure_mix.py train --arm mix --name "v2mix$s" --warm "v2shade$s/u001000.pt"
+  $parent=if ($s -eq 1) {'v2bk'} else {"v2bks$s"}
+  & $py -I -B -u isolate_read.py --checkpoint "$parent/u001000.pt" --name "v2mread$s"
+}
+& $py -I -B -u status.py --latest 20 --verify
+& $py -I -B -u report.py
+```
+
+The schedule is prospective. A command here is not evidence it passed. Use the latest measurements.

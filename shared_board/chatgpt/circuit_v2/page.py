@@ -176,4 +176,4 @@ class Page(Bipolar):
         audit=torch.cat((page,here,read,encoded.argmax(1,keepdim=True),begin,
                   emit,reply.argmax(1,keepdim=True),feedback,back.argmax(1,keepdim=True),stop,
                   f,energy.amax(1,keepdim=True)),1)
-        return out,after,Packet(packet.local,audit,packet.body)
+        return out,after,Packet(packet.local,torch.cat((packet.optical[:,:32],audit),1),packet.body)

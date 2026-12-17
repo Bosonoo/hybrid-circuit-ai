@@ -1,0 +1,8 @@
+run,exact,maximum,updates,events_exact,passed,ticks,histories,first_ten,state_gap,tape_gap,rng
+v2kr,True,0.0,,,,,,,,,
+v2m0b,,0.0002593994140625,10,False,False,,,,,,
+v2m0rb,,0.0,10,True,True,,,,,,
+v2shadere1,,,,True,True,142,128,0.0,0.0,0.0,0.0
+v2shadere2,,,,True,True,142,128,0.0,0.0,0.0,0.0
+v2visit1re,,,,True,True,142,128,0.0,0.0,0.0,0.0
+v2visit2re,,,,True,True,142,128,0.0,0.0,0.0,0.0

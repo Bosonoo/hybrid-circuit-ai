@@ -86,6 +86,8 @@ class Pad(keyworld.Deck):
         face[:,16:64]+=col*printed
         return Screen(face,b,amp,f,twins(reveal),twins(repeat),focus,twins(lost),twins(pause))
 
+    show_cursor=True
+
     def observe(self,screen,s):
         visible=s.t>=screen.reveal
         age=s.t-screen.reveal-screen.pause
@@ -98,7 +100,8 @@ class Pad(keyworld.Deck):
         b=s.body
         x,y=b.cursor.round().unbind(1)
         cursor=((self.axis-x[:,None]).abs()<=1)[:,None]&((self.axis-y[:,None]).abs()<=1)[:,:,None]
-        frame=torch.where(cursor,.5,frame)
+        if self.show_cursor:
+            frame=torch.where(cursor,.5,frame)
         frame=torch.where(stale[:,None,None],s.previous,frame)
         obs=io.Observation(frame[:,None].expand(-1,3,-1,-1),b.cursor,b.displacement,b.buttons,
                  b.keys,screen.gain*0.+.02,stale.float()*.08,~stale)
@@ -148,7 +151,7 @@ def advance(net,pad,screen,s):
         invalid_order,bad,cmd.move,cmd.buttons.bool().any(1)|(cmd.wheel!=0),
         missed,actual.bool().any(1),(actual<s.body.keys).any(1),allowed,
         levels[:,:io.K].bool().any(1),levels[:,io.K].bool(),out.text.argmax(-1)),1)
-    return after,torch.cat((p.optical,audit),1)
+    return after,torch.cat((p.optical[:,-12:],audit),1)
 
 
 class Loop:

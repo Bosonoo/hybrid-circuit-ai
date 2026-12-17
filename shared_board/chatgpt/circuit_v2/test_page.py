@@ -73,7 +73,7 @@ class PageTests(unittest.TestCase):
         diff=pad.image(["A: What is my favourite colour?\nA: "]*n,6100021)
         visible,_,_=pad.observe(diff,st)
         rival=net.tick(visible,st.live)
-        self.assertTrue((expected[2].optical[:,3]!=rival[2].optical[:,3]).all())
+        self.assertTrue((expected[2].optical[:,-9]!=rival[2].optical[:,-9]).all())
         self.assertGreater(ck.differences(expected[1].charges,rival[1].charges),0)
         self.assertEqual(net.retina.checks.shape,(1024,2))
 
@@ -89,7 +89,7 @@ class PageTests(unittest.TestCase):
         _,live,_=net.tick(obs,s.live)
         stale=obs._replace(fresh=obs.fresh&False,age=obs.age+.08)
         y,z,p=net.tick(stale,live)
-        self.assertFalse(p.optical[:,2].bool().any())
+        self.assertFalse(p.optical[:,-10].bool().any())
         for field in ("links","lkey","v1","v_in"):
             self.assertTrue(torch.equal(getattr(live.charges,field),getattr(z.charges,field)))
         self.assertTrue(torch.equal(live.scan,z.scan))

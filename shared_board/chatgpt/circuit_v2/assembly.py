@@ -32,6 +32,12 @@ def architecture(stage):
     if stage=="rehearse_page":
         from page import Page
         return Page
+    if stage=="rehearse_shade":
+        from shade import Shade
+        return Shade
+    if stage in ("rehearse_pulse","rehearse_mix"):
+        from pulse import Pulse
+        return Pulse
     if stage=="tap":
         return terminal.Terminal
     if stage.startswith("rehearse_") and stage[9:] in ARMS:
@@ -40,7 +46,10 @@ def architecture(stage):
 
 
 def load(item,device):
-    d=terminal.read(item)
+    import torch
+    from page import PaperState
+    with torch.serialization.safe_globals([PaperState]):
+        d=terminal.read(item)
     seed=d["config"]["seed"]
     ck.initialise(seed)
     cls=architecture(d["config"]["stage"])

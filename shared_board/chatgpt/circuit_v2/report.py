@@ -174,7 +174,7 @@ def buttons():
             continue
         read(p.relative_to(DATA).as_posix())
         z=q["summary"]
-        u=dict(run=p.parent.name,record=p.name,**subset(q,"epoch full new shuffle arm seed"),
+        u=dict(run=p.parent.name,record=p.name,**subset(q,"epoch full new shuffle arm seed persistent"),
            **subset(z,"n wrong wrong_applied early stuck blocked violations drag_px dwell screen"))
         for k in ("single","double","drag","interrupted","negative"):
             u[k]=z[k]["ok"]
@@ -239,6 +239,58 @@ def devices():
             output(name+".csv",v)
 
 
+def visual_pages():
+    page=[]
+    visits=[]
+    restart=[]
+    checks=[]
+    for path in sorted(DATA.glob("v2*/*.json")):
+        f=path.name
+        if not (f.startswith(("visit_","page_")) or f in ("replay.json","calibration.json")):
+            continue
+        obj=read(path.relative_to(DATA).as_posix())
+        run=path.parent.name
+        hdr=dict(run=run,**subset(obj,"seed origin arm"))
+        if f=="calibration.json":
+            dims=obj.get("dimensions",obj.get("dims",{}))
+            detail=obj.get("fit",{})
+            if not isinstance(detail,dict):
+                detail={}
+            checks.append(dict(**hdr,**subset(obj,"parent checkpoint step parent_step updates positive axes"),
+                       **subset(dims,"active_legacy stored additions"),state=sum(dims.get("state",{}).values()),
+                       **subset(detail,"glyphs physical learned minimum_gap")))
+            continue
+        if f=="replay.json":
+            r=subset(obj,"ticks updates histories first_ten events_exact state_gap tape_gap passed rng exact")
+            if obj.get("gaps"):
+                r["maximum"]=max(obj["gaps"].values())
+            restart.append(dict(**hdr,**r))
+            continue
+        result=obj.get("summary",{})
+        if f.startswith("visit_"):
+            if "language" not in result:
+                continue
+            hand=result["hand"]
+            row=dict(**hdr,**subset(result,"n complete pairs passed failed_hand"),
+                **subset(hand,"wrong wrong_applied early stuck violations drag_px dwell"))
+            for k in ("single","double","drag","interrupted","negative"):
+                row[k]=hand[k]["ok"]
+            for key,val in enumerate(result["language"]["turns"],1):
+                for field in ("seen","typed","complete","wrong","stuck","motion"):
+                    row[f"turn{key}_{field}"]=val[field]
+            visits.append(row)
+        elif "turns" in result:
+            for j,turn in enumerate(result["turns"],1):
+                p=dict(**hdr,**subset(result,"n complete pairs passed"),turn=j)
+                for k,v in subset(turn,"seen internal typed complete early wrong applied_forbidden misorder motion button stuck invalid done taps lost bad_read acted presses").items():
+                    p["turn_"+k]=v
+                p.update({"failed_"+k:v for k,v in turn.get("failures",{}).items()})
+                page.append(p)
+    for stem,rows in (("pages",page),("visits",visits),("restart",restart),("calibration",checks)):
+        if rows:
+            output(stem+".csv",rows)
+
+
 def report():
     pilots()
     continuous()
@@ -246,6 +298,7 @@ def report():
     retention()
     buttons()
     devices()
+    visual_pages()
     controls={}
     for name in ("v2m0a","v2m0ra","v2m0rb","v2tiny"):
         r=read(name+"/summary.json")

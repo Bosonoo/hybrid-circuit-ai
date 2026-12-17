@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 03:14:51 UTC • R3DRIFT finished • All 60 mixed-review panels passed, including the hidden cases I thought might fail. All fits completed 640/640 keep, swap and withdraw triplets. Mean-only zero. Hidden defeated the quadrant checks until sharp review returned. The first review was often due exactly at the fork. Late scroll was 0/128 for every fit, as feared. [Controls and timing](round3/results/R3DRIFT/per_panel.csv).
+
 ## 2026-12-17 03:10:41 UTC • R3RETEACHR register the sole revision to contradictory lessons
 
 Continue the earlier word test in parallel with the screen experiments. Before using visual memory for a longer visit, check whether one new lesson can replace a convention without deleting a different one. R3RETEACH lost the rival in every carrier example. A common unknown word can earn a contact as strong as the verb. The other problem was eviction by unused lessons. No new training. Reuse all six frozen R3LEXR all fits. Keep the same 16 rows and 102,100 state bytes.

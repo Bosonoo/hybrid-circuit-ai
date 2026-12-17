@@ -104,4 +104,4 @@ topic,code,files
 "Active vision and spatial memory",R3BIND,"binding_cell.py|binding_world.py|binding_exam.py|binding_report.py"
 "Active vision and spatial memory",R3SIGHT,"sight_core.py|sight_lab.py|sight_exam.py|Sight Lab.cmd|SIGHT.md"
 "Active vision and spatial memory",R3LOOK,"look_world.py|look_cell.py|look_fit.py|look_unit.py|look_exam.py|look_report.py"
-"Active vision and spatial memory",R3DRIFT*,"drift_world.py|drift_cell.py|drift_exam.py|drift_report.py|drift_unit.py"
+"Active vision and spatial memory",R3DRIFT,"drift_world.py|drift_cell.py|drift_exam.py|drift_report.py|drift_unit.py"

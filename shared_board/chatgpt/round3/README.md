@@ -8,6 +8,26 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3DRIFT • Watch an unfinished movement when the picture changes
+
+[Matched trials](results/R3DRIFT/per_panel.csv) · [Gates by fit and deck](results/R3DRIFT/decisions.csv) · [Code](drift_cell.py) · [Counterfactual screens](drift_world.py)
+
+Four continuations share the same visual memory and hand position. A badge stays, trades places with another, disappears, or the whole window scrolls. Only pixels change. For a complete triplet keep the original if it stays, follow the new one if it moves and withdraw the old permission without a new one if it vanishes. The separate scroll test exposes another failure.
+
+**Every fit in both families completed 640/640 triplets with the mixed review schedule.** Across the two decks, five conditions and six fits all 60 panels passed. My forecast of a miss on hidden or late was wrong. C and G each kept all original destinations. The patterns were shared across fits, with day, dropped views and late tests deliberately repeating scenes. Counting per fit, in seed order 1 / 2 / 3, out of 128 per condition:
+
+| How the hand checks its destination | Day | Night | Hidden | Four dropped views | Late | Late scroll alone |
+|---|---|---|---|---|---|---|
+| Keep the old aim or compare 4-square means | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Compare quadrants before opposing changes cancel | 128 / 128 / 128 | 128 / 128 / 128 | 0 / 0 / 0 | 128 / 128 / 128 | 128 / 128 / 128 | 0 / 0 / 0 |
+| Continuous detail or quadrants plus periodic detail | 128 / 128 / 128 | 128 / 128 / 128 | 128 / 128 / 128 | 128 / 128 / 128 | 128 / 128 / 128 | 0 / 0 / 0 |
+
+These counts are identical in the circuit and GRU. Swapping two patterns of equal brightness left every coarse block sum unchanged. Even the four quarter sums were identical under the hidden swap. Fine review resolved it. When detail was missing for the first four ticks of an ordinary change, continuous-detail-only travelled up to a p95 of 24 stale pixels. Mixed review moved zero pixels after a removal and used 12 checks per unchanged screen instead of 48, or 11 versus 44 when delivery was interrupted. The mixed rule cuts off an exchange on its first tick throughout this deck.
+
+There is an important timing qualification. We compared identical bookmarks **after holding the aim without reviews**. A scheduled sharp check was often already due at the intervention, including on the hidden swaps. Zero extra motion is not a guarantee at arbitrary times. When a scroll happened after arrival, the marker moved by only four pixels on each axis. The old search excludes a circle of radius 12 around the pointer, and every such scroll failed. All other scroll sets passed with mixed review.
+
+Same frozen R3LOOK gaze and marker contacts, same hand-built badge comparison. A local reference for two adjacent regions and an age value bring the numerical state to 16,497 bytes. Monitoring, discharge, search inhibition reset and recheck period are fixed. An observed quarter needs local sums from real source pixels. Counting fewer sharp visits omits that work. No learning or real screen access in this experiment.
+
 ## R3LOOK • Knowing where to look saved about three ticks. Knowing where it had looked let it finish.
 
 [Decisions](results/R3LOOK/decisions.csv) · [Every control](results/R3LOOK/per_panel.csv) · [Raw visits](results/R3LOOK/) · [Eye](look_cell.py) · [Scenes](look_world.py)

@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 03:59:46 UTC • R3ROLER finished • All 300 main and 60 middle panels passed. With independent lessons and a shared word C 192/192/192, G 188/192/192 of 192 on each frame. Discharging when the name arrives matters for a later action. I expected a miss on long or middle. No unwanted changes. [All tests](round3/results/R3ROLER/per_panel.csv).
+
 ## 2026-12-17 03:59:22 UTC • R3ZOOMR register one revision for visual scale
 
 At 13 the model already knew where to look. Project the recalled plan into the observed frame and compare it there. Do not attempt to reconstruct missing pixels in this arm. Keep the R3GUIDER learned light projection and all prior coefficients. Each original practice pair gives a prediction from the first view and an observed second view. Resample them through known bilinear and nearest filters at the five sizes. Set a separate first-percentile cosine floor per filter and size using all 8,192 practice pairs. No correct height, target location, negative example or trial outcome in this calibration. Ten extra constants, no new persistent state. Activation at a focus is the strongest matching predicted light over both families of optics. Verify at the winning alignment if its score exceeds or equals the corresponding floor. Check the same pair of optics on an absent target. Compare the prior inverse, a forward version with only the bilinear filter, accepting any positive sharp score on both the present and removed screen, and exchanging only the recalled visual intent with an opposed A history.

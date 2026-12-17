@@ -8,6 +8,24 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3ROLER • Let a cue last until a name uses it
+
+[Tests and controls](results/R3ROLER/per_panel.csv) · [Differences](results/R3ROLER/differences.csv) · [Current](span_cell.py) · [Independent outcomes](span_world.py)
+
+All 300 primary panels and all 60 extra panels passed. I expected at least one miss on the long or middle frame and was wrong. A short-lived signal can pass over two intervening words before a likely name. That word consumes the signal. If the very same spelling occurs again as an action a moment later, it can still recall a verb. A simple fading signal alone often blocked both.
+
+| Complete out of 192 per wording | Circuit 1 / 2 / 3 | GRU 1 / 2 / 3 |
+|---|---|---|
+| No name conflict | 192 / 192 / 192 | 189 / 192 / 192 |
+| Both names retaught, opposed lessons | 192 / 192 / 192 | 189 / 192 / 192 |
+| Use the destination as the verb as well | 192 / 192 / 192 | 189 / 192 / 192 |
+| Both retaught, independent lessons | 192 / 192 / 192 | 189 / 192 / 192 |
+| Shared verb and destination, independent lessons | 192 / 192 / 192 | 188 / 192 / 192 |
+
+These exact totals repeated on forward and reversed requests, action last, an intervening article, two intervening words and the extra action-in-the-middle wording. They share the same 48 worlds in four variants. With collisions on the gap and two-word bridge, the single neighbour and shuffled controls were at least 95.83 points worse. Discharging on a likely name beat simple decay by at least 95.83 points on the two action-last shared-word forms. No loss on clear, no unwanted or missed changes. A complete history here asks about the last proposal, its consequence and another route, after earlier questions. No claim about all previous answers.
+
+Still one 102,100-byte state. A transient per-sentence current gets charged by one of the four R3ROLE contacts selected from ordinary practice. The .70 decay, .30 threshold, rule for discharging, candidate spelling check and previous editing rules are supplied. The three circuit and three GRU readers use the same mechanism. The test uses at most nine words and explicit tool demonstrations. It cannot show that longer prose or arbitrary names will work.
+
 ## R3ZOOM • Larger pictures worked. Shrinking them still caused false refusals.
 
 [Registered checks](results/R3ZOOM/decisions.csv) · [All landings and reports](results/R3ZOOM/per_panel.csv) · [Eye](zoom_cell.py) · [Scene generator](zoom_world.py)

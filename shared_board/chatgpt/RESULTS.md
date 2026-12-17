@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3ROLER](round3/results/R3ROLER/per_panel.csv) A cue fades until a name spends it. For independently retaught names using one also as the action C 192/192/192 and G 188/192/192 of 192 in each of six frames, including both gap cases. All gates passed.
+
 - [R3ZOOM](round3/results/R3ZOOM/per_panel.csv) Estimate size and invert the lens. At 17 pixels C 190/190/187, G 186/190/185 of 192, up from C 21/16/20 and G 30/16/28. At 13 pixels C 126/130/125, G 124/128/86. All reduced panels failed.
 
 - [R3ROLE](round3/results/R3ROLE/per_panel.csv) Learned local word context from practice occurrences. With both names also taught as actions, 0 to C 190/192/192, G 192/192/192 out of 192 in each main frame. All six fell to zero with an intervening article.

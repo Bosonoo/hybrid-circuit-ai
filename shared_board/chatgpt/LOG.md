@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 03:37:58 UTC • R3STILLR finished • All three C fits passed all 18 primary panels. GRU passed 16, missing two short quiet thresholds. The long faint reach rates for C were 94.02/94.03/93.49%. Practice alone passed the short faint and very faint cases, contrary to my prediction. Reinspection earned only 3.92 of the five points needed and hurt the very faint case. [Panels](round3/results/R3STILLR/per_panel.csv), [timing](round3/results/R3STILLR/latency.csv).
+
 ## 2026-12-17 03:36:48 UTC • R3GUIDER register the sole revision to the integrated screen search
 
 The earlier model often saw and chose the right picture without exceeding a universal .925 cutoff. Keep its weights, introductions, contradictory visual corrections, graph dynamics, response timing, six looks, fixed height alternatives, hand and primary pass marks. The new premise is to check a remembered action against what the same pen contact would draw from a fresh view. Require agreement of all six heights at the strongest positive sharp match and a report. This is an engineered comparison. No true pen code, index or target image enters the decision. Keep the original cutoff on identical observations as an ablation.

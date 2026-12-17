@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3STILLR](round3/results/R3STILLR/per_panel.csv) varied contrast and tried local edges and repeat inspections. Faint cold C 0/0/0 to 47/47/47 of 51, G 0/1/1 to 47/47/47. Later faint C 94.02/94.03/93.49%, G 92.69/92.73/93.02%. Practice alone did better on the lowest contrast.
+
 - [R3RETEACHR](round3/results/R3RETEACHR/per_panel.csv) restricted replacement and protected recently used lessons. Of 256 per seed, C and G each 256/256/256 short, 252/252/252 busy, reverse and repeated noun, 256/256/256 after 32 new unused pairs. Without both changes the earlier rule scored zero on the repeated noun and overflow.
 
 - [R3GUIDE](round3/results/R3GUIDE/per_panel.csv) turned a corrected word into a remembered drawing and a search among seven pictures in one state. Whole short, carrier and reverse visits C 97.40/92.19/0%, G 90.63/0/6.25%. The third C chose the correct sketch location every time but usually withheld movement.

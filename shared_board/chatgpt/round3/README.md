@@ -8,6 +8,33 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3STILLR • Practice on subtle contrasts fixed most of the misses
+
+[All counts and coverage](results/R3STILLR/per_panel.csv) · [Simulation timing](results/R3STILLR/latency.csv) · [New receptive fields](rim_cell.py) · [Practice worlds](rim_world.py)
+
+The same old eye covered 46 of the 51 faint starting targets, but every C rejected every one. Changing the practice mixture alone reached 44 / 45 / 44. The revised contact over local edge samples and revisiting the scene reached 47 in each fit. That final version passed all 18 primary circuit panels. G2 failed the stricter short-test quiet floors on faint and light, giving the GRUs 16 of 18 primary panels. All 18 full 1,500-tick panels across both families passed.
+
+| Measure | C1 / C2 / C3 | G1 / G2 / G3 |
+|---|---|---|
+| Faint local −.07 from rest, old, of 51 | 0 / 0 / 0 | 0 / 1 / 1 |
+| Same, different practice alone | 44 / 45 / 44 | 44 / 43 / 44 |
+| Same, offset practice and local edges | 45 / 45 / 45 | 45 / 45 / 45 |
+| Same, plus retries | 47 / 47 / 47 | 47 / 47 / 47 |
+| Positive +.07 with retries, of 51 | 48 / 48 / 48 | 48 / 48 / 48 |
+| Delayed, of 200 | 200 / 199 / 200 | 200 / 198 / 200 |
+| Very faint −.025, different practice alone, of 51 | 44 / 45 / 44 | 44 / 43 / 44 |
+| Very faint −.025 with retries | 34 / 35 / 35 | 33 / 34 / 34 |
+| Full grey, later arrivals | 100 / 100 / 99.37% | 99.26 / 99.37 / 99.58% |
+| Full night, later arrivals | 100 / 100 / 99.69% | 99.48 / 99.48 / 99.69% |
+| Full −.07 stream, later arrivals | 94.02 / 94.03 / 93.49% | 92.69 / 92.73 / 93.02% |
+| Full −.07 stream, present at start | 85 / 85 / 85% | 85 / 86.67 / 85% |
+| Full −.07 stream, quiet | 100 / 100 / 99.34% | 98.96 / 98.40 / 99.15% |
+| Single-stream CPU p95 including simulation | 3.05 / 3.15 / 2.87 ms | 3.52 / 4.33 / 2.69 ms |
+
+Practice alone passed **all** the short gates including the very faint test. I was wrong about needing more for those cases and about local edge improvements being uniform. The two extra wins with retries over edges were 3.92 points on each signed .07 test. That falls short of the registered five-point margin. Exposing more regions occasionally excited an idle response. In the full night runs C recorded 39 / 0 / 26 idle confirmations and G 73 / 77 / 78. A confirmation need not cause motion. Without a click action we cannot measure click safety. All 384 single-stream measurements per fit were under 20 ms on this computer. No timing comparison across changing CPU loads.
+
+The longer streams used only the final model and fresh layouts. Comparing their raw rates with a different earlier stream cannot measure the causal effect of any one change. The short comparisons used the same start scenes. Same 1,313 parameters each side, extra candidate-centre label, marker geometry in the tap spacing, supplied motion law, 16,397 state bytes using the edge readout and 12,301 for the old readout. The new sensor scores many more sites from the same 1,024-sample sharp budget. Changed search inhibition and higher spatial sensitivity are tested together.
+
 ## R3RETEACHR • Use stronger evidence to overwrite a lesson, then protect it when it is used
 
 [Recorded histories](results/R3RETEACHR/) · [Paired summary](results/R3RETEACHR/per_panel.csv) · [Changes](results/R3RETEACHR/differences.csv) · [Circuit update](rr_cell.py)

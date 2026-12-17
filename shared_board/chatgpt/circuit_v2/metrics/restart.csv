@@ -2,6 +2,8 @@ run,ticks,histories,first_ten,events_exact,state_gap,tape_gap,passed,rng,exact,m
 v2decre1,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2decre2,142,128,0.0,True,0.0,0.0,True,0.0,,,
 v2decre3,142,128,0.0,True,0.0,0.0,True,0.0,,,
+v2echomain1r,480,128,,True,0.0,0.0,True,0.0,,,
+v2echomain2r,480,128,,True,0.0,0.0,True,0.0,,,
 v2echopr,480,128,,True,0.0,0.0,True,0.0,,,
 v2kr,,,,,,,,,True,0.0,
 v2m0b,,,,False,,,False,,,0.0002593994140625,10

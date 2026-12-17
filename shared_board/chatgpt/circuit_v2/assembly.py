@@ -41,6 +41,9 @@ def architecture(stage):
     if stage=="rehearse_echo":
         from optical_links import Echo
         return Echo
+    if stage=="pulse_join":
+        from joined import Joined
+        return Joined
     if stage=="pulse_fresh":
         from fresh_pressure import Fresh
         return Fresh

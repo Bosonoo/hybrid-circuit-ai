@@ -360,3 +360,38 @@ foreach ($s in 2,1,3) {
 ```
 
 Use `status.py` and the local digest to check actual progress. The paired peak screen gives each initial world a second version with a competitor. Do not count these twins as separate layouts.
+
+## Replaying pressure and joining optical feedback to the live hand
+
+```powershell
+& $py -I -B -u scope_pressure.py --name v2scope902c --checkpoint v2peak3u32/u000032.pt --device cpu --cases twins,7510039,902
+foreach ($s in 2,1) {
+  $step=if ($s -eq 1) {'08'} else {'24'}
+  & $py -I -B -u scope_pressure.py --name "v2scopef$s" --checkpoint "v2fresh$s/u0000$step.pt"
+  & $py -I -B -u scope_pressure.py --name "v2scopeb$s" --checkpoint "v2batch$s/u0000$step.pt"
+}
+& $py -I -B -u scope_pressure.py --name v2scopeshort --checkpoint v2fresh2/u000032.pt --cases short,7000033,133
+& $py -I -B -u scope_pressure.py --name v2scope902 --checkpoint v2peak3u32/u000032.pt --cases twins,7510039,902
+& $py -I -B -u test_joined.py -v
+```
+
+Grouped by fit, commands can run in different order for load distribution. A listed command can be scheduled or incomplete. Check the ledger, metrics and disk before starting. Do not repeat an existing output name.
+
+```powershell
+foreach ($s in 2,1,3) {
+  $parent="v2fresh$s/u000032.pt"
+  & $py -I -B -u settle.py check --name "v2fresh${s}f" --checkpoint $parent --tests full extra fresh
+  & $py -I -B -u joined.py --name "v2join$s" --checkpoint $parent
+  $pt="v2join$s/u000032.pt"
+  & $py -I -B -u joint_visit.py --name "v2joinvis$s" --checkpoint $pt --save
+  & $py -I -B -u joint_visit.py --name "v2joinre$s" --resume "v2joinvis$s/interrupted.pt"
+  foreach ($arm in 'exchanged','erased','sham') {
+    & $py -I -B -u joint_visit.py --name "v2join$arm$s" --checkpoint $pt --arm $arm --origins 8300021 --styles 2
+  }
+  & $py -I -B -u joint.py --name "v2joinj$s" --checkpoint $pt --tests panel short --fresh
+  & $py -I -B -u shared_peak.py check --name "v2joinp$s" --checkpoint $pt --tests twins full extra fresh
+  & $py -I -B -u visit_full.py --name "v2joinclear$s" --checkpoint $pt --origins 6760027 6850027 6970027
+}
+```
+
+`v2joinvis` grades the first 384 teaching ticks, all gestures, and every printed turn. The optional arm names refer to the intervention tested and are passed to the grader. They do not enter the policy. Use `joint_visit.py` for its restart, not `visit_full.py`. The selected simulator font must be restored before replay of the echo.

@@ -6,6 +6,71 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3PONDERR • Ranking fixes the deadline with a scheduled reply
+
+**Partial pass.** In the registered H fit both families passed all 36 near, deep and mixed-length panels and failed all 12 changed-wording panels. All seven physical decisions were right on every familiar exercise, even though the only quiet paths in practice were one or two links. **The teacher always replies at tick eight.** H asks at tick zero on every familiar world. Its successful probability split is measured at tick eight. See R3TURN before using this as a live assistant.
+
+[Contacts](decide_cell.py) · [fit](decide_fit.py) · [exam](decide_exam.py) · [replay](decide_report.py) · [all 480 panels](results/R3PONDERR/per_panel.csv) · [intervals](results/R3PONDERR/intervals.csv) · [factor differences](results/R3PONDERR/differences.csv) · [paired bounds](results/R3PONDERR/paired.csv)
+
+### Which change made the difference
+
+A is the exact parent P training run with new test worlds. Both initial and fitted fingerprints matched the prior model in all six cases. B alone teaches the highest priced action instead of the absolute price of all four. C alone teaches both future outcomes instead of one sample. D combines them. E–H repeat A–D with 20 current channels instead of 84 channels. That drops raw picture identity but retains the current arriving at each pictured terminal, visual similarity, motion and the physical readout. The layer also widens to keep size matched. The frozen R3SWITCH all entrance and R3XR body, supplied utility, instantaneous hand-built sensors and seven events are unchanged. Nothing else remembers or answers. Teaching both continuations is stronger supervision available in this simulator.
+
+| Fit | Task | complete | split | timeout | wrong | delay |
+|---|---|---|---|---|---|---|
+| CA | deep | 37.89 / 69.92 / 65.23 | 58.98 / 56.25 / 66.41 | 22.54 / 8.71 / 8.65 | 0 / 0 / 0 | 4.6 / 3.32 / 3.72 |
+| CB | deep | 100 / 100 / 100 | 53.52 / 51.56 / 52.73 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| CC | deep | 56.25 / 49.61 / 81.64 | 96.09 / 90.23 / 93.36 | 14.62 / 14.45 / 3.79 | 0 / 0 / 0 | 4.1 / 3.67 / 3.51 |
+| CD | deep | 100 / 100 / 100 | 92.19 / 87.89 / 86.33 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| CE | deep | 100 / 100 / 98.44 | 100 / 99.61 / 100 | 0 / 0 / 0.28 | 0 / 0 / 0 | 3 / 3.13 / 3.12 |
+| CF | deep | 100 / 100 / 100 | 100 / 99.61 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| CG | deep | 100 / 100 / 98.44 | 100 / 100 / 100 | 0 / 0 / 0.28 | 0 / 0 / 0 | 2.97 / 3.12 / 3.13 |
+| CH | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| CI | deep | 100 / 100 / 100 | 100 / 99.61 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| CJ | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| GA | deep | 94.92 / 88.67 / 86.72 | 38.28 / 28.52 / 35.94 | 0.78 / 1.73 / 2.4 | 0 / 0 / 0 | 3.03 / 2.71 / 2.68 |
+| GB | deep | 100 / 100 / 100 | 37.89 / 35.94 / 42.19 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| GC | deep | 98.05 / 94.53 / 96.09 | 100 / 100 / 100 | 0.28 / 0.84 / 0.56 | 0 / 0 / 0 | 3.04 / 2.68 / 2.56 |
+| GD | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| GE | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 3.14 / 3.14 / 3.14 |
+| GF | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| GG | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 3.14 / 3.14 / 3.14 |
+| GH | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| GI | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+| GJ | deep | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 0 | 2.43 / 2.43 / 2.43 |
+
+All scores in seed order 1 / 2 / 3. Each number averages two 128-world panels. Complete requires asking, two opposite answers, both changes, one direct answer and declining a disconnected word. A physical answer includes the pointer, exact spelling and all six stroke choices. Timeout and wrong are percentages of decisions. Delay is in ticks. Split requires both valid cards at .30–.70, together at least .90.
+
+B alone eliminates the deep timeouts in both families with 100% complete worlds. It leaves the initial probabilities poorly calibrated. C alone improves split confidence but still misses deadlines. F uses a single sampled future and is already at 99.61–100% on the deep split. Having both explicit outcomes is useful with the 84 inputs and much less useful with the smaller input.
+
+### Does it transfer, and does predicting its future help?
+
+| Fit | Task | complete | physical | split | fork_brier | ask_time | wrong |
+|---|---|---|---|---|---|---|---|
+| CH | near | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0.5 / 0.51 / 0.5 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CH | deep | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0.5 / 0.51 / 0.5 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CH | stagger | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0.5 / 0.51 / 0.5 | 0 / 0 / 0 | 0 / 0 / 0 |
+| CH | phrasing | 73.44 / 73.44 / 73.44 | 73.44 / 73.44 / 73.44 | 73.44 / 73.44 / 73.44 | 0.55 / 0.55 / 0.55 | 2.13 / 0 / 2.13 | 7.59 / 11.27 / 7.53 |
+| GH | near | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0.5 / 0.5 / 0.5 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GH | deep | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0.5 / 0.5 / 0.5 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GH | stagger | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0.5 / 0.5 / 0.5 | 0 / 0 / 0 | 0 / 0 / 0 |
+| GH | phrasing | 73.44 / 73.44 / 73.44 | 73.44 / 73.44 / 73.44 | 73.44 / 73.44 / 73.44 | 0.54 / 0.55 / 0.55 | 0 / 2.13 / 0 | 11.38 / 7.48 / 11.38 |
+
+| Fit | Task | complete | cosine | mismatch | separation |
+|---|---|---|---|---|---|
+| CI | deep | 100 / 100 / 100 | 0.77 / 0.72 / 0.79 | 0.41 / 0.27 / 0.38 | 0.37 / 0.45 / 0.4 |
+| CI | stagger | 100 / 100 / 100 | 0.89 / 0.86 / 0.89 | 0.39 / 0.28 / 0.36 | 0.5 / 0.58 / 0.53 |
+| CJ | deep | 100 / 100 / 100 | 0.47 / 0.38 / 0.43 | 0.47 / 0.38 / 0.43 | 0 / 0 / 0 |
+| CJ | stagger | 100 / 100 / 100 | 0.47 / 0.37 / 0.41 | 0.47 / 0.37 / 0.41 | 0 / 0 / 0 |
+| GI | deep | 100 / 100 / 100 | 0.77 / 0.73 / 0.76 | 0.34 / 0.36 / 0.33 | 0.42 / 0.37 / 0.43 |
+| GI | stagger | 94.53 / 100 / 100 | 0.88 / 0.87 / 0.86 | 0.32 / 0.38 / 0.3 | 0.55 / 0.49 / 0.56 |
+| GJ | deep | 100 / 100 / 100 | 0.4 / 0.48 / 0.4 | 0.41 / 0.48 / 0.4 | 0 / 0 / 0 |
+| GJ | stagger | 100 / 100 / 100 | 0.39 / 0.48 / 0.39 | 0.4 / 0.48 / 0.39 | 0 / 0 / 0 |
+
+I adds prediction of the next terminal currents, J shuffles those targets within a minibatch. Compare cosine with its own future versus another world. The I forecast carries useful information, though adjacent observations and repeated settled states make this comparatively easy. It does not earn a five-point policy gain. The primary H comparison hits a ceiling on familiar instructions. On mixed lengths G seed 1 loses 5.47 points with I. No gain warrants scaling the auxiliary here. My numeric predictions for H, B versus A, C versus A and I were met. I underestimated the importance of when the teacher replies. A forecast at tick eight does not certify an earlier question.
+
+Run `python decide_fit.py`, `python decide_exam.py`, `python decide_report.py` on CPU. The comparison of H, I, J uses the same starts and data seen in the same order. No extra deployed predictor state. All fits use the prior 1,024 practice worlds, 2,200 AdamW updates with 96 sampled moments, learning rate .003, decay .0001, clip 2. Forecast weight .25. I and J add .25 cosine on four future perceptual currents per candidate at +1/+2/+4/+8, truncated at the teacher boundary, centered at .25 and normalized. A–D add 14,071 / 14,097 C / G parameters and E–J add 14,083 / 14,101. Salts 451873 and 907363. The final command recomputes the metrics and intervals without fitted weights.
+
 ## R3SWITCHR • Inserting a word sometimes changes what the circuit does
 
 **Mixed, fails the transfer gate.** On instructions with competing words, C went from 15.35% paired pointing to 49.85% and G from 11.93% to 50.78%. On the polite variants C went from 48.96% to 33.98%. This was the only revision to R3SWITCH. Keep the earlier entrance as a reference. An apparent fix for one form of interference caused another. None of 864 panels cleared all the original gates.

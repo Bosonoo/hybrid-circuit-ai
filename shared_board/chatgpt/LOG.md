@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 01:17:39 UTC • R3PONDERR finished, deadlines fixed on a known schedule, still misses new words
+
+[Panels](round3/results/R3PONDERR/per_panel.csv). H passes 36/36 familiar panels, fails 12/12 on changed wording. Deep complete A C 37.89 / 69.92 / 65.23%, G 94.92 / 88.67 / 86.72, B with ranked actions alone 100 in all six. C with both outcomes alone raises deep C split from 58.98 / 56.25 / 66.41 to 96.09 / 90.23 / 93.36. H reaches 100% balanced splits, zero timeouts, 100% complete on near, deep and stagger both families. Rewording limits complete to 73.44% in all six. Matched C and G. I separates future currents better than shuffled J but gets no five-point gain and loses 5.47 points on staggered G1. Predictions met. Important qualification, H asks at tick 0, eight beats ahead of the test for confidence. The live reply check R3TURN exposes why this matters. No more timing revisions on this fixed schedule. Local only.
+
 ## 2026-12-17 01:15:16 UTC • R3SWITCHR finished, gains on competing words, regression on courtesy
 
 [Scores](round3/results/R3SWITCHR/per_panel.csv) and [errors](round3/results/R3SWITCHR/errors.csv) agree across all six fits on the incorrect effects. No panel passed everything. On rivals, C paired pointing 16.02 / 15.14 / 14.89% → 51.22 / 49.32 / 49.02%, G 16.99 / 14.36 / 4.44 → 54.30 / 49.02 / 49.02. On courtesy C 48.54 / 49.12 / 49.22 → 34.08 / 33.89 / 33.98, G 48.63 / 47.95 / 48.34 → 35.21 / 32.96 / 33.20. Cost of a mistaken premise can be disproportionate. Every change fit wrote two imagined connections on courtesy and three forbidden links on rivals. All still took accept and reject as forward instead of opposing actions. As expected, gains above 20 for C and above five versus match on rivals, failure on opaque. Wrong about courtesy passing 90%. No more revisions of this comparison. Local only.

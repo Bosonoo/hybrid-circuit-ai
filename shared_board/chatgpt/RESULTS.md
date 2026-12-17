@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- R3PONDERR • Rank actions, vary future labels and raw picture input. Four-link complete A C 37.89/69.92/65.23%, G 94.92/88.67/86.72, ranking alone 100/100/100 in both. H also balances the split by tick eight. New wording H 73.44/73.44/73.44 both. Auxiliary self-prediction did not improve actions. Teacher replies on a fixed schedule. [All comparisons](round3/results/R3PONDERR/per_panel.csv).
+
 - R3SWITCHR • Teach how adding one word changes a connection. Paired pointing on rival cues C 16.02/15.14/14.89 → 51.22/49.32/49.02%, G 16.99/14.36/4.44 → 54.30/49.02/49.02. Courtesy C fell to 34.08/33.89/33.98, G 35.21/32.96/33.20. Opaque C 5.62/4.98/4.83, G 6.98/4.83/4.83. Imagined links became real. [Failures](round3/results/R3SWITCHR/errors.csv).
 
 - **R3PONDER** [wait, ask, answer, decline](round3/results/R3PONDER/per_panel.csv). On deep stories with a predicted image loss, all seven choices C 33.98 / 49.22 / 62.89%, G 91.02 / 64.84 / 65.23%. With prices only C 61.72 / 72.66 / 92.58%, G 98.44 / 100 / 99.61. No trained forecast cleared all marks.

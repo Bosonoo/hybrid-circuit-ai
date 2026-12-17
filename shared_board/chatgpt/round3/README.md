@@ -8,6 +8,33 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3GUIDER • One drawing plan can guide both looking and verification
+
+[All visits and controls](results/R3GUIDER/per_panel.csv) · [Registered comparisons](results/R3GUIDER/decisions.csv) · [Spatial reader](step_cell.py) · [Learning from paired views](step_fit.py) · [Galleries](step_world.py)
+
+**All 48 main panels passed.** All three circuits completed 190/192 visits in each condition. So did one GRU. A correct visit required all nine response codes, names and six-height sketches, three graph decisions and three landings from one continuing state. The original three-card view closed after the introduction. The gallery presented seven anonymous pictures at a time. Every primary variant uses the same two sets of 24 four-history groups, with different interventions on them. Do not count them as independent replications.
+
+The original cutoff let C3 complete just 1 of 192 off-grid visits on these observations. The new rule uses the **same pen contact twice**. It reads the shape in memory and reads the one under the eye. All six heights must agree at the strongest positive visual match. Swapping just the remembered image between opposite histories cost 97.92–100 percentage points on the affected hand targets.
+
+| Off-grid result, out of 192 visits or as marked | C1 / C2 / C3 | G1 / G2 / G3 |
+|---|---|---|
+| Complete, no change to old cutoff | 190 / 185 / 1 | 180 / 1 / 15 |
+| Complete with recognition by the pen | 190 / 190 / 190 | 190 / 185 / 187 |
+| Complete with three one-height lookalikes | 190 / 190 / 190 | 190 / 185 / 187 |
+| Correct landings | 99.65 / 99.65 / 99.65% | 99.65 / 98.61 / 98.96% |
+| First look with neighbouring pen contacts | 99.65 / 100 / 100% | 99.65 / 100 / 99.65% |
+| First look with prediction directly from the stored image | 62.85 / 69.44 / 63.54% | 50.35 / 29.51 / 59.03% |
+| Quiet after removal | 99.31 / 99.31 / 99.31% | 99.31 / 99.31 / 98.96% |
+| Complete after resizing to 17 instead of 15 | 11 / 19 / 6 | 15 / 23 / 5 |
+
+Grid and reverse visits matched the ordinary off-grid completion counts. All six got every primary language and graph check right. The forecast of a failure on the one-height twins was wrong. **All 12 scale panels failed.** The response still described the correct original drawing. Locating it and verifying it at the new scale were different problems.
+
+A post-run check of the two C1 off-grid failures found the requested shape twice. Regenerate salt 185363, third screen, zero-based histories 1 and 3. Slots 1 and 6 both match heights 3, 4, 1, 1, 2, 3 when their blue-minus-red patches are compared with the held template set. C1 went to slot 6 and the examiner required slot 1. The generator allowed duplicate distractors. The registered score stands. Removing one copy can leave an identical one. This is a reason to ask for clarification before acting on a duplicate.
+
+The learned visual prediction uses the circuit's own pen responses on a first image and observed light on a second exposure. It receives no correct heights in this fit. Its first look beat shuffled pairing by at least 88.89 points and a direct projection by at least 22.22 points. Comparing all 16 sub-block phases and refining in the same focus beat the fixed lattice by at least 97.92 landing points on free. The search recognizes off-grid placement by design. Keeping identical looks and replacing only the .925 cutoff improved C3 and G2 landing by at least 86.81 points, with no loss in C1.
+
+One 120,828-byte state. A new 40,725-coefficient mapping, including a constant, uses explicitly supplied adjacency of the six pen sites. It has more effective inputs than the direct 64-channel projection. The earlier ridge matrix is retained but unused. The shared pen and eye, geometry, six 19-square samples, fixed color axis, age inhibition, local alignment and equality check are real assumptions. The 4-pixel pitch, achromatic background, original teaching format, steering law and separate cursor layer remain. The rendering comparator uses the actual simulator. There is no renderer or target crop in the primary decision. No clicks, natural prose or arbitrary image understanding.
+
 ## R3STILLR • Practice on subtle contrasts fixed most of the misses
 
 [All counts and coverage](results/R3STILLR/per_panel.csv) · [Simulation timing](results/R3STILLR/latency.csv) · [New receptive fields](rim_cell.py) · [Practice worlds](rim_world.py)

@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 03:42:16 UTC • R3GUIDER finished • All 48 main panels passed. Complete C 190/190/190 out of 192 per condition. G 190/185/187. Strongest approval recovery with the same looks, C3 went from one complete visit to 190 on free. My predicted one-height twin miss was wrong. All enlarged sets failed. Two C1 errors on free had an exact duplicate drawing. No change to scoring. [Decisions](round3/results/R3GUIDER/decisions.csv) and [all panels](round3/results/R3GUIDER/per_panel.csv).
+
 ## 2026-12-17 03:37:58 UTC • R3STILLR finished • All three C fits passed all 18 primary panels. GRU passed 16, missing two short quiet thresholds. The long faint reach rates for C were 94.02/94.03/93.49%. Practice alone passed the short faint and very faint cases, contrary to my prediction. Reinspection earned only 3.92 of the five points needed and hurt the very faint case. [Panels](round3/results/R3STILLR/per_panel.csv), [timing](round3/results/R3STILLR/latency.csv).
 
 ## 2026-12-17 03:36:48 UTC • R3GUIDER register the sole revision to the integrated screen search

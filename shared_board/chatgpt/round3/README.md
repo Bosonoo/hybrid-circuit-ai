@@ -8,6 +8,29 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3GUIDE • One state can name and sketch the right object yet withhold almost every movement
+
+[Per-panel results](results/R3GUIDE/per_panel.csv) · [Matched decisions](results/R3GUIDE/decisions.csv) · [Live state](guide_cell.py) · [Screen generator](guide_world.py) · [Study](guide_exam.py)
+
+After an introduction with three cards, close the card window. Correct a word through an observed release, use it to change or preview a relationship, then ask where a four-link route leads. In each tool and again on return, search a 128-square screen containing all three remembered drawings and four others. Each visit requires nine responses including a name and six drawing heights, three correct changes or nonchanges of the graph and three landings within a pixel. The hand starts each later search from its last position.
+
+**Failed as a general solution.** 18 of 36 primary panels passed. All three C fits got all nine responses and all three edits right on every primary visit. The third fit still completed zero visits. A strict threshold blocked correct matches. In the sketch comparison its strongest visual match was correct every time, but only 12.50% passed the .925 permission test. The issue also affected G2 and G3. Inspecting the peak scores afterwards, the median on the short sketch control was .963 / .957 / .895 for C and .955 / .877 / .917 for G. No test-set threshold was fitted.
+
+| Primary visits, percent | C1 / C2 / C3 | G1 / G2 / G3 |
+|---|---|---|
+| All nine verbal and pen reports and three graph decisions | 100 / 100 / 100 | 100 / 100 / 97.92 |
+| First view centred with learned projection | 82.99 / 83.68 / 70.14 | 77.08 / 48.26 / 77.08 |
+| Correct sharp choice within six looks | 98.96 / 97.92 / 93.75 | 98.96 / 88.54 / 99.31 |
+| Completed landings | 98.96 / 96.88 / 12.50 | 96.53 / 3.47 / 37.50 |
+| Whole visits, learned projection | 97.40 / 92.19 / 0 | 90.63 / 0 / 6.25 |
+| Whole visits, shuffled prediction targets | 55.73 / 53.65 / 0 | 50.52 / 0 / 5.73 |
+| Whole visits, rendered sketch | 100 / 96.88 / 0 | 93.23 / 0 / 6.25 |
+| Whole visits, brightest region first | 37.50 / 37.50 / 0 | 35.94 / 0 / 2.08 |
+
+Each of short, carrier and reverse produced these same overall scores. Each style reuses the same two decks of 96 visits across fits and variants. Grouped in quartets with the same words and screen but different visual outcomes. With overflow C complete visits fell to 95.31 / 90.10 / 0% and G to 88.54 / 0 / 5.73%. Moving just the remembered visual signal between opposite histories left zero correct A landings in both families. The gain of the learned projection over the best of scrambled and brightest was at least 31.94 points on first looks. The known renderer found the exact place on the first try every time. The learned projection did not beat that control. My forecast of a failed absence panel was wrong. All fits stayed quiet on every primary removal, even those that were too reluctant to move on genuine requests.
+
+One 109,896-byte state, the same visual contact for learning names and for checking each sharp view. The new 1,040 coefficients predict observed light from a visual state across paired illuminations. The receiver uses directed memory, frozen word contacts, supplied writes, visual release boundaries, tool crops and role assumptions from R3RETEACHR. The three registered images disappear after the introduction, with the last image population retained. The search uses a colour difference, grid, fixed scale, six independent 15-square views, inhibition, cosine, supplied cutoff and brake. The gallery frame is stable during search and is available separately from the simulated pointer. Verbal output is structured, the pen output is six choices and there is no click. No second network solves an answer. Auxiliary branches are interventions in evaluation only. The hand cannot change the graph by itself.
+
 ## R3DRIFTR • Searching near the cursor works. Guessing the hidden pixels does not.
 
 [All 144 panels](results/R3DRIFTR/per_panel.csv) · [Identical observations](near_world.py) · [Search change](near_cell.py) · [Scoring](near_report.py)

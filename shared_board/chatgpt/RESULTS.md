@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3GUIDE](round3/results/R3GUIDE/per_panel.csv) turned a corrected word into a remembered drawing and a search among seven pictures in one state. Whole short, carrier and reverse visits C 97.40/92.19/0%, G 90.63/0/6.25%. The third C chose the correct sketch location every time but usually withheld movement.
+
 - [R3DRIFTR](round3/results/R3DRIFTR/per_panel.csv) allowed nearby inspection. Visible scroll sets improved from 0 to 384/384 each C/G seed 1/2/3. Occluded twin pairs 0/0/0 with composed pixels and 384/384/384 with a separate pointer layer. Matching fragments moved on every absent twin.
 
 - [R3STILL](round3/results/R3STILL/per_panel.csv) added a sustained surface to changes. Every C/G reached 1,871/1,871 new and 117/122 initial targets across grey and night. Quiet C 2152/2152/2152, G 2152/2148/2152 out of 2152. Delayed view 189/200 in each fit versus zero from a single glance. Faint C 1/0/1 and G 0/2/1 of 66.

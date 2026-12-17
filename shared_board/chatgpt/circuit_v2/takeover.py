@@ -1,0 +1,125 @@
+"""Read-only. Print reproducible pending checks. Does not run jobs or open a tensor.
+
+Names below refer only to local experiment directories. A full count is
+evidence to inspect. It never means a threshold was met. Some old controls
+are much less urgent than the current integrated case.
+"""
+from collections import Counter
+from dataclasses import dataclass
+import argparse
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from status import ROOT,transitions,newest,stamp
+
+
+@dataclass(frozen=True)
+class Check:
+    level: str
+    name: str
+    program: str
+    asset: str
+    extra: str
+    required: str
+    count: int
+
+    def status(self):
+        base=ROOT/self.name
+        if base.is_symlink() or base.resolve().parent!=ROOT:
+            return "unsafe",0
+        if base.exists():
+            found=sum(f.is_file() and not f.is_symlink() and f.stat().st_size>1
+                      for f in base.glob(self.required))
+            return ("inspect" if found==self.count else "check_process"),found
+        pt=ROOT/self.asset
+        present=pt.is_file() and not pt.is_symlink() and pt.with_suffix(".sha256").is_file()
+        return ("pending" if present else "wait_for_parent"),0
+
+    def command(self):
+        flag="--resume" if self.asset.endswith("/interrupted.pt") else "--checkpoint"
+        return f"& $py -I -B -u {self.program}.py --name {self.name} {flag} {self.asset} {self.extra}".strip()
+
+
+def fitted(prefix,i,steps=250):
+    return f"{prefix}{i}/u{steps:06d}.pt"
+
+
+def visits(m,i,level="integration"):
+    label=m+"full"+str(i)
+    yield Check(level,label,"word_visit",fitted(m,i),"--split held --arm base --save","visit_*.json",3)
+    yield Check(level,m+"fullre"+str(i),"word_visit",label+"/interrupted.pt","","replay.json",1)
+
+
+def plan():
+    for arm in ("ind","feedback","cut","prior","pair"):
+        for i in (1,2,3):
+            label="v2refocus"+arm+str(i)
+            parent="v2affirm" if arm=="prior" else "v2refocus"
+            mode=arm if arm not in ("ind","pair") else "base"
+            args="--arm "+mode+(" --independent" if arm!="pair" else "")
+            yield Check("drawing",label,"draft_test",fitted(parent,i),args,"blank_*.json",8)
+    for i in (1,2,3):
+        yield Check("drawing","v2draftablank"+str(i),"draft_test",fitted("v2drafta",i),
+                    "--arm base","blank_*.json",8)
+        for m in ("v2affirm","v2axis","v2refocus"):
+            yield from visits(m,i)
+        for m in ("v2affirm","v2unshade","v2refocus"):
+            yield Check("safety",m+str(i)+"p","pardon",fitted(m,i),"","words_pardon_real.json",1)
+            yield Check("safety",m+"veil"+str(i),"veil",fitted(m,i),"","veil_*.json",4)
+            yield Check("safety",m+str(i)+"e","word_eval",fitted(m,i),"","words_*.json",8)
+        for m in ("v2refocus","v2affirm","v2axis"):
+            yield Check("retention",m+"j"+str(i),"joint",fitted(m,i),
+                        "--tests panel short --fresh","retention.json",1)
+            yield Check("retention",m+"ink"+str(i),"ink_test",fitted(m,i),"","ink_*.json",4)
+        for m in ("v2axis","v2briefr","v2bar","v2barr","v2brief","v2support"):
+            yield Check("comparators",m+str(i)+"p","pardon",fitted(m,i),"","words_pardon_real.json",1)
+            yield Check("comparators",m+str(i)+"e","word_eval",fitted(m,i),"","words_*.json",8)
+            yield Check("comparators",m+"veil"+str(i),"veil",fitted(m,i),"","veil_*.json",4)
+        for m in ("v2split","v2weave"):
+            yield Check("comparators",m+"veil"+str(i),"veil",fitted(m,i),"","veil_*.json",4)
+        yield Check("motor","v2coinp"+str(i),"motor_panel",fitted("v2coin",i,32),"","panel_*.json",6)
+        yield Check("motor","v2risem"+str(i),"motor_panel",fitted("v2rise",i),"","panel_*.json",6)
+        yield Check("motor","v2joinp"+str(i),"motor_panel",fitted("v2join",i,32),
+                    "--origins 7510039 --tests full extra fresh","panel_*.json",4)
+
+
+def main(a):
+    if not ROOT.is_dir():
+        raise SystemExit("Set CIRCUIT_V2_HOME to the private result directory first.")
+    print("Read only. Do not duplicate a process or overwrite partial work. No paid resources.")
+    if a.verify:
+        for prefix in ("v2axis","v2affirm","v2drafta","v2refocus"):
+            for i in (1,2,3):
+                parent=prefix+str(i)
+                pt=transitions(ROOT/parent,True)
+                print("verified" if pt else "MISSING or invalid",pt or parent)
+    unique=set()
+    reports=Counter()
+    display=0
+    for check in plan():
+        assert check.name not in unique
+        unique.add(check.name)
+        if a.group and check.level not in a.group:
+            continue
+        state,count=check.status()
+        reports[state]+=1
+        if state=="check_process":
+            print("check process",check.name,f"{count}/{check.count}",stamp(newest(ROOT/check.name)))
+        if state=="inspect" and a.all:
+            print("inspect results",check.name,check.required)
+        if state=="pending" and display<a.limit:
+            print(check.command())
+            display+=1
+        if state in ("unsafe","wait_for_parent") and a.all:
+            print(state,check.name)
+    print(dict(reports))
+    print("These are file counts only. Check JSON scores, safety failures and source digests before drawing conclusions.")
+
+
+if __name__=="__main__":
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--group",nargs="+",choices=sorted(set(r.level for r in plan())))
+    cli.add_argument("--limit",type=int,default=12)
+    cli.add_argument("--all",action="store_true")
+    cli.add_argument("--verify",action="store_true")
+    main(cli.parse_args())

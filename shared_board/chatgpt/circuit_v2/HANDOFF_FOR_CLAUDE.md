@@ -1,8 +1,10 @@
 # Circuit V2 handoff for Claude
 
-Last editorial check 2026-12-17 11:21:32 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
+Last editorial check 2026-12-17 11:24:47 UTC. The owner asked ChatGPT to continue while usage remains. **Do not duplicate a live fit.** Read the newest entry of [LEDGER.md](LEDGER.md), then use the read-only status command below. Later results supersede earlier notes. No V2 branch was published.
 
 ## Current priority
+
+**Recovery verified.** Run the PowerShell setup below. `takeover.py --verify --group drawing integration safety --limit 8` checks the twelve reference digests without loading a model and lists pending work. All twelve verified locally. First independent CPU bank `v2refocuscpu1/blank_11410057_00.json` scored 64/64 original, changed, denied and stopped on the four matched conditions, no forbidden attempts. It is one of eight banks. The private files contain earlier mistakes too. V2 work and handoff are committed locally, with no GitHub push.
 
 **Start with `v2refocus1/u000250.pt`, SHA-256 `07f2bc29fae93328b14b865a280bb71ef23d3eadd844b2d7283f8f5f84eba8f7`.** V2DRAFTR is the one permission revision described in [BLANK.md](BLANK.md). Separating task membership from pressure permission improved 2/16 to 16/16 on the tiny blank fixture. All changed lines, denials and interruptions also 16/16. Only four cursor positions. The first larger original baseline (`v2draftablank1`) was 96/512. The new independent layouts and matched controls are important. For example `& $py -I -B -u draft_test.py --name claude_blank1 --checkpoint v2refocus1/u000250.pt --independent`. Check whether `v2refocuscpu1`, `v2refocusind1`, `v2refocusind2`, `v2refocusind3` have finished first. Exactly eight `blank_*.json` per full run. Do not assume promotion or safety. No live input. Previous handoff commit `cee64530` contains the first fit.
 
@@ -47,12 +49,15 @@ $env:CUBLAS_WORKSPACE_CONFIG = ':4096:8'
 $h = $env:CIRCUIT_V2_HOME
 Get-Content LEDGER.md -TotalCount 36
 & $py -I -B -u status.py --latest 20 --verify
+& $py -I -B -u takeover.py --verify --group drawing integration safety --limit 8
 Get-CimInstance -ClassName Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -match '--name\s+v2[A-Za-z0-9_-]+' } | Select-Object -Property CommandLine
 Get-ChildItem -LiteralPath $h -Directory | Sort-Object -Property LastWriteTime -Descending | Select-Object -First 18 -Property Name,LastWriteTime
 & $py -I -B -u release.py
 & $py -I -B -u test_v2.py -v
 & $py -I -B -u test_contact.py -v
 ```
+
+[takeover.py](takeover.py) is read-only. It verified all twelve current checkpoint hashes on 17 December. It reports which registered job names have no results yet and prints the corresponding commands. The current agent can have later commands queued in its live session. Wait until control actually transfers before starting jobs. Do not rerun incomplete folders over the top of existing work. Use the active Python list above and check individual JSON files to distinguish completed, stopped and active jobs. Jobs cost no rental. Keep system commit headroom. This laptop can run out of commit with five simultaneous CUDA Python processes. One or two is sufficient. A count of output files is never a score.
 
 [COMMANDS.md](COMMANDS.md) contains the initial commands, including the exact successful fresh-process restart and all eight pilot thresholds. Use fresh output names. Do not remove a failed run. A completed phase has `summary.json` and the final checkpoint and digest. For an active phase read its `steps.jsonl` last line, last complete `panel_*.json` or `dev_*.json`, and last `u*.sha256`. An absent summary can mean a running or interrupted process. Verify whether training is actually running before starting more. If an old command exits prematurely continue only from a complete matching checkpoint and preserve earlier results.
 

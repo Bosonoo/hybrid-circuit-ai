@@ -3,6 +3,10 @@
 Times are UTC. Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 00:38:30 UTC • R3STAMPR result • restored two opposite word orders, missed three types of non-request
+
+[36/36 integrated panels](round3/results/R3STAMPR/per_panel.csv) including donor and erased lessons passed. C 64 / 64 / 64 complete original pairs, G 64 / 52 / 59. Both word order tests passed [24/24](round3/results/R3STAMPR/both_orders.csv), the count-only arm got zero complete contrasts. I correctly predicted both order effects and a cost above 50 points from blocking unfamiliar words. “Kindly” lost 100 points. [156/204 first-request panels](round3/results/R3STAMPR/requests.csv) passed, including repeated original controls. I was wrong that all original guards would work. “Do not” stopped every edit. “Imagine you”, “did you” and “what if you” still changed preferences on half the visitors in every fit. In the practice frames “you” correlated with acting. Overall failed as predicted. No additional changes to this experiment. No new rental.
+
 ## 2026-12-17 00:35:31 UTC • R3VERB register the local interface check
 
 Expose the frozen R3STAMPR studio on Windows as Verb Lab. No model or intervention change. It sometimes treats a question as permission. Simulation only. A visible swatch strip can demonstrate either a lasting change or a preview on each of two tools. These controls generate the film. No flag or desired action reaches the circuit. The word entered for teaching is never consulted on use. A real edit here means a simulated numerical preference change only. An observer displays the edit drive and whether any preference contact actually changed. A save includes recoverable words and pictures. The display, board, paths and dialogue do not answer requests.

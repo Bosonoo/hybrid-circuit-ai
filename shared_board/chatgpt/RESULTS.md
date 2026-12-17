@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- **R3STAMPR** [relative word position and attempted change](round3/results/R3STAMPR/requests.csv). Complete pairs C 64 / 64 / 64, G 64 / 52 / 59 of 64. Both families got both orders 100 / 100 / 100%, versus zeros on global counts. “Do not” unwanted edits 0 / 0 / 0%, questions and hypotheticals 50 / 50 / 50%, “kindly” rejected throughout. Failed.
+
 - **R3STAMP** [word to drawing](round3/results/R3STAMP/per_panel.csv) and [guard failure](round3/results/R3STAMP/guards.csv). Frozen lesson plus design state. Complete opposite pairs C 64 / 64 / 64, G 63 / 56 / 64 of 64. Swapping the lesson reversed the target. Prohibited edits left a lasting change 50 / 50 / 50% in both, so failed overall.
 
 - [R3FRESH](round3/results/R3FRESH/per_panel.csv) • 8,192 histories, seeds 4–8 in order. CD new pairs 38.67 / 33.98 / 17.38 / 33.79 / 29.30%, GD 24.80 / 25.78 / 30.08 / 26.95 / 28.71%. No primary passes. Prediction added 2.97 points in C and 0.51 in G averaged over these seeds.

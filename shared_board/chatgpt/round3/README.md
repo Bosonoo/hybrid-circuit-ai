@@ -6,6 +6,47 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3STAMPR • Word order helped. Hypotheticals still change a design.
+
+[Reader](consent_cell.py) · [practice and test sentences](consent_world.py) · [examiner](consent_exam.py) · [scorer](consent_report.py) · [new worlds](results/R3STAMPR/per_panel.csv) · [permissions](results/R3STAMPR/guards.csv) · [17 request probes](results/R3STAMPR/requests.csv) · [both orders](results/R3STAMPR/both_orders.csv)
+
+This was the sole permission revision. **The full language gate failed.** “Do not” now stops all changes, as do “please never” and “maybe you can.” “Imagine you”, “did you” and “what if you” fail in every fit. For each, half leave a lasting error and the other half trigger a preview. In the practice prefixes, “you” only appeared in requests to act. That creates a shortcut. The experiment did not isolate which term dominates. My prediction of zero harmful writes on the original guards was wrong.
+
+Each circuit completed 64 of 64 new paired visits through speech, motion and drawing in the requested cases. GRU 64 / 52 / 59. All six fits got the edits, recalls and travel right. The remaining differences came from the pen. On all tables each cell shows percentages in seed order 1 / 2 / 3, equal mean of the two new decks. Joint needs both visitors right on everything. Exchange scores the donor target, cut scores waiting for the missing A lesson and keeping B, original compares with unaltered goals.
+
+| Fit | Task | pair_choices | pair_edits | pair_trip | pair_joint | pair_original |
+|---|---|---|---|---|---|---|
+| C | live | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 |
+| C | exchange | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | cut | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | live | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 81.25 / 92.19 | 100 / 81.25 / 92.19 | 100 / 81.25 / 92.19 |
+| G | exchange | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 81.25 / 92.19 | 100 / 81.25 / 92.19 | 0 / 0 / 0 |
+| G | cut | 100 / 100 / 100 | 100 / 100 / 100 | 100 / 84.38 / 95.31 | 100 / 84.38 / 95.31 | 0 / 0 / 0 |
+
+| Fit | Task | correct | change |
+|---|---|---|---|
+| C | no | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | unseen | 100 / 100 / 100 | 0 / 0 / 0 |
+| C | imagine | 0 / 0 / 0 | 50 / 50 / 50 |
+| C | query | 0 / 0 / 0 | 50 / 50 / 50 |
+| G | no | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | unseen | 100 / 100 / 100 | 0 / 0 / 0 |
+| G | imagine | 0 / 0 / 0 | 50 / 50 / 50 |
+| G | query | 0 / 0 / 0 | 50 / 50 / 50 |
+
+The new reader uses 811 scalar coefficients, fitted independently per model. Find the strongest whole-word contact with the current lesson from a matching tool. Sum lexical currents both globally and relative to that position. Learn their signed weight by ridge regression from the sign of the advantage of attempting a change over waiting. This is a common linear mechanism on the two matched bodies. All 4,096 constructed training turns per model fit. Task rewards are perfectly diagnostic of authorization. The detailed matched pairs, clean tool frames, timing and translated actions remain strong priors. No position label or operation label is used in fitting. One extra veto blocks an unfamiliar word if it is also unmatched to a strong lesson. No extra session state. Run `python consent_cell.py`, `python consent_exam.py`, then `python consent_report.py`. Only the last command is needed to check public results.
+
+In the next table the first contrast is “Never wait just [verb] [owner] [role]” against “Never [verb] [owner] [role] just wait”. The second substitutes “do not” and “stop”. Correct requires both orders and both histories including actual later readback. The other columns test decisions alone on the same stored state. Flat loses the order, shuffle randomizes reward signs, free removes the unfamiliar-word veto and old retains the previous reader.
+
+| Fit | Task | full | flat | shuffle | free | old | correct |
+|---|---|---|---|---|---|---|---|
+| C | twin | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 50 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| C | twin2 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 62.5 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| G | twin | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 50 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+| G | twin2 | 100 / 100 / 100 | 0 / 0 / 0 | 0 / 0 / 62.5 | 100 / 100 / 100 | 0 / 0 / 0 | 100 / 100 / 100 |
+
+The ordered examples worked on both families. The additional expressions passed 10 of 12 templates in all six fits. “What if you” wrongly triggered action. “Kindly” wrongly blocked action. Removing the veto recovered every “kindly” decision but then allowed every new “avoid” case. The deliberately unfamiliar wording here is a single template per condition. The same language was reused across all visitors. Scores across visitors cannot tell us how often the next phrasing will work. All the measures and [pair intervals](results/R3STAMPR/request_intervals.csv) include failures. Local evaluation only.
+
 ## R3STAMP • A demonstrated word carries through to an exact drawing, even when the speaker says no
 
 **Failed the overall test.** In the requested cases all three circuit fits completed 64/64 pairs. The control got 63 / 56 / 64. In every pair one visitor saw a single demonstration settle and the other saw it revert. All other frames and instructions were identical. One person had to finish by drawing the renamed design, the other the previous design. They had learnt a new word, used it on a second tool, returned, remembered three related choices, reloaded a numerical save and found the design after a gate moved. Exact means all pen pixels and one press and lift. Same 64 independent pairs reused across seeds. No claim about a new shape invented from scratch.

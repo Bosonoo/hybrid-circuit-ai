@@ -20,6 +20,7 @@ topic,code,files
 "Learning a new word",R3LEXR,"lrv_cell.py|lrv_fit.py|lrv_exam.py|lrv_report.py"
 "Learning a new word",R3RETEACH,"rt_world.py|rt_cell.py|rt_exam.py|rt_report.py|rt_unit.py"
 "Learning a new word",R3RETEACHR,"rr_cell.py|rr_exam.py|rr_report.py|rr_unit.py"
+"Learning a new word",R3ROLE*,"role_world.py|role_cell.py|role_exam.py|role_report.py|role_unit.py"
 "Conversations and memory",R3D,"stream_cfb.py|sample_check.py|long_visit.py"
 "Conversations and memory",R3P,"name_source.py"
 "Conversations and memory",R3M,"map_links.py"

@@ -202,7 +202,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,10939,9103df795fae6b504ada25524e4a2a65
+index,methods.csv,11039,abbd0a496e46b43918b89d9993849ce5
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3DRIFTR,near_cell.py,3472,9d4fd18cfe76f6a17dbc0e88dfba9196
 R3DRIFTR,near_exam.py,3672,92de2dc18b73522d5cb2838c373c71d0
@@ -2409,6 +2409,11 @@ R3STILLR,rim_world.py,1951,d566a880514741df9c5e30b144d60ca6
 R3SWITCHR,rival_cell.py,4855,aa3cddfb6521e1c83b001c719dcb03cd
 R3SWITCHR,rival_exam.py,6691,78b616f9ef69dd861a905a1cbbf56a26
 R3SWITCHR,rival_report.py,4482,386c6efd276458138a384038180ec5ed
+R3ROLE,role_cell.py,2759,c0ab0e27f0d26e1b5b461fa077374f63
+R3ROLE,role_exam.py,2464,39998555689ec23dc308659a3166520c
+R3ROLE,role_report.py,2880,fb0f689f005a78b9fce90cdd0b49431d
+R3ROLE,role_unit.py,1416,a0ad3a6fc2bcf4c6a80e10a9a811185c
+R3ROLE,role_world.py,2217,693430d56c5f273fa43618af18e7ef1f
 R3R,route_eval.py,4898,ee82dcf7e58ad7fb9e6ba5a690629b81
 R3R,route_train.py,6166,d4a4b1254b3e2678753266352f9ae11e
 R3A,row_capacity.py,9586,da84fc9c6fde0a4faa7d1e581a63e7d5

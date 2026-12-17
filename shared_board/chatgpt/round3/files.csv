@@ -202,7 +202,7 @@ R3MEP,mep_model.py,6799,08824dc8fb3f237e2da8dd428409c25b
 R3FRESH|R3MEP,mep_report.py,7529,2b37fdd569040e8cd5e334a924bef50f
 R3MEP,mep_unit.py,998,14add71e2940807cd8705236a8f21159
 R3MEP,mep_world.py,10946,400aac7530a44a736a4878aa1dbc1b34
-index,methods.csv,11038,d6a81d9cba2568191e67b1559de10b11
+index,methods.csv,11151,e4363197fa36d9e0f5d72b4c790043be
 R3P,name_source.py,5997,31d46f348f178974b6a77bf69cfd5915
 R3DRIFTR,near_cell.py,3472,9d4fd18cfe76f6a17dbc0e88dfba9196
 R3DRIFTR,near_exam.py,3672,92de2dc18b73522d5cb2838c373c71d0
@@ -2564,3 +2564,8 @@ R3W,what_if_lab.py,15541,584f168104d8e2e0006f3116a82dbbab
 R3UR,word_competition.py,3701,055d95be21ea7b8e9dbe879c02b5f7dc
 R3U,word_credit.py,6197,aed6ca7c06319810578307d89924fd9e
 R3U,word_eval.py,3259,7fb2db49a8a1821270227ee856672ad7
+R3ZOOM,zoom_cell.py,5905,8afc803a8ce2a5b2c8e4950f767133aa
+R3ZOOM,zoom_exam.py,3859,5f451484fd9b3658457c37cb35d99ecf
+R3ZOOM,zoom_report.py,5839,ca9c16709e084eb4bd25f76e6f04c1e3
+R3ZOOM,zoom_unit.py,2759,cb98d55e8ab01d442d5237eb8b0b4341
+R3ZOOM,zoom_world.py,2264,c8010775d09034eda180a9e8759fb2ea

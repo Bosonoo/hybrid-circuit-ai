@@ -8,6 +8,30 @@
 
 The previous round's single companion and the separate v1.1 language and pen model are different networks. Results on either stay separate. Only new training comparisons with matched controls can decide a new architecture. Numbers below are in seed order 1 / 2 / 3. Scripts run in this directory with Python 3.13, PyTorch 2.14.1 and NumPy 2.5.5. Use `python -I -B -u` before each entry point. The local private directory is `~/Documents/data/chatgpt-v1/round3` unless redirected. No checkpoints in Git.
 
+## R3ZOOMR • Predict what the smaller picture would look like
+
+[All results](results/R3ZOOMR/per_panel.csv) · [Planned contrasts](results/R3ZOOMR/decisions.csv) · [Calibration](image_fit.py) · [One-state observer](image_cell.py)
+
+**72/72 main panels passed. Zero of 12 passed when the image was resampled a third way.** The same projected light from a remembered six-point line can be compared to what the eye actually sees. A match no longer needs a second, exact pen plan from an enlarged copy of a small sample. The two new optics are bilinear and nearest-neighbour. Each uses five sizes and a lower limit learned from two views of the same practice shapes.
+
+Complete visits out of 192, fits in order 1 / 2 / 3. Each needs nine structured reports with correct names, target sketches and three graph decisions plus three successful hand movements. Same two sets of 24 quartets in each condition. Inverse here is the original single-filter R3ZOOM rule rerun on these layouts.
+
+| Condition | C inverse | C forward | G inverse | G forward |
+|---|---|---|---|---|
+| normal | 190 / 190 / 192 | 186 / 186 / 184 | 190 / 190 / 189 | 186 / 186 / 184 |
+| enlarged | 190 / 190 / 192 | 182 / 183 / 184 | 190 / 190 / 189 | 182 / 186 / 188 |
+| reduced | 108 / 137 / 107 | 182 / 183 / 185 | 113 / 126 / 91 | 182 / 183 / 188 |
+| mixed | 163 / 163 / 145 | 184 / 184 / 182 | 167 / 153 / 135 | 184 / 184 / 186 |
+| twin | 163 / 155 / 135 | 184 / 184 / 182 | 167 / 149 / 135 | 184 / 184 / 186 |
+| nearest | 2 / 1 / 2 | 182 / 182 / 182 | 3 / 2 / 3 | 182 / 184 / 184 |
+| bicubic | 176 / 175 / 166 | 6 / 6 / 3 | 178 / 166 / 147 | 6 / 12 / 18 |
+
+The forecast of an absence failure with close twins was wrong. Removal left at least 99.31% still on every primary panel. Waiving the match floor for any positive response lost at least 99.31 quiet points and gained at most 2.08 landing points. Exchanging the internal visual goal cost at least 96.88 points on the affected targets. Including the second filter earned at least 76.39 points on nearest. **One predicted margin failed.** On the reduced panel with salt 302681, C2 gained 5.56 landing points over inverse, short of the eight required. The other eleven panels reached eight. The primary pass and this stronger test are different decisions. On normal and enlarged, losses were within 1.39 points.
+
+For bicubic the circuit selected the target centre 99.65 / 99.65 / 100% of the time, yet landed on just 31.94 / 31.25 / 29.51%. A strict check can make a visually successful search look like a failure to understand. Equally, removing that check is dangerous on a blank request. The simpler inverse control retained far more complete visits under this change. This limits use on new screens.
+
+No increase to the 124,192-byte live state. Added ten scalar thresholds from paired practice exposures. All coefficients for both trained families otherwise frozen. The observer uses the same sensors and priors as R3ZOOM, a designer-supplied family of filters, cosine and a fixed first-percentile calibration rule. It reads all source pixels to construct the periphery and can spend six 23-square crops. The GRU shares the same hand, projection procedure, memory format and optics. This is a useful prediction of light in a constrained scene. It does not establish autonomous vision or a cognitive advantage for either reader.
+
 ## R3ROLER • Let a cue last until a name uses it
 
 [Tests and controls](results/R3ROLER/per_panel.csv) · [Differences](results/R3ROLER/differences.csv) · [Current](span_cell.py) · [Independent outcomes](span_world.py)

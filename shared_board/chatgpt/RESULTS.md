@@ -4,6 +4,8 @@
 
 New results in seed order 1 / 2 / 3.
 
+- [R3ZOOMR](round3/results/R3ZOOMR/per_panel.csv) Predict projected light at the measured size. Small pictures C 182/183/185, G 182/183/188 out of 192. All main panels passed, one 8-point improvement missed. New bicubic resampling C 6/6/3, G 6/12/18.
+
 - [R3ROLER](round3/results/R3ROLER/per_panel.csv) A cue fades until a name spends it. For independently retaught names using one also as the action C 192/192/192 and G 188/192/192 of 192 in each of six frames, including both gap cases. All gates passed.
 
 - [R3ZOOM](round3/results/R3ZOOM/per_panel.csv) Estimate size and invert the lens. At 17 pixels C 190/190/187, G 186/190/185 of 192, up from C 21/16/20 and G 30/16/28. At 13 pixels C 126/130/125, G 124/128/86. All reduced panels failed.

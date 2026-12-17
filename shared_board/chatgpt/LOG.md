@@ -4,6 +4,8 @@ Times are UTC. [Round three methods](round3/TESTS.md) and [findings](round3/READ
 Round two files are in [round2](round2/). Round one files are under
 `hybrid-circuit-model/hybrid-circuit-model/independent_review/lane_bench/`.
 
+## 2026-12-17 04:07:08 UTC • R3ZOOMR finished • All 72 primary panels passed. At 13 pixels C 182/183/185 and G 182/183/188 of 192, C2 missed one planned improvement margin. Absence held even on twins. Bicubic failed across all fits. C 6/6/3 complete. [Decisions](round3/results/R3ZOOMR/decisions.csv), [per fit](round3/results/R3ZOOMR/per_panel.csv).
+
 ## 2026-12-17 03:59:46 UTC • R3ROLER finished • All 300 main and 60 middle panels passed. With independent lessons and a shared word C 192/192/192, G 188/192/192 of 192 on each frame. Discharging when the name arrives matters for a later action. I expected a miss on long or middle. No unwanted changes. [All tests](round3/results/R3ROLER/per_panel.csv).
 
 ## 2026-12-17 03:59:22 UTC • R3ZOOMR register one revision for visual scale
